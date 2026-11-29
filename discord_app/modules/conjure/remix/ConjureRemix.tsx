@@ -1,11 +1,11 @@
-// === Module 11453: ConjureRemix ===
+// === Module 11454: ConjureRemix ===
 
-// Module 11453 (ConjureRemix)
+// Module 11454 (ConjureRemix)
 import _modDef4245 from "module_4245" /* 4245 */;
 import ConjureProjectTypes from "ConjureProjectTypes" /* 6935 */;
 import ConjureActionCreators from "ConjureActionCreators" /* 7667 */;
 import ConjureWorkerTickets from "ConjureWorkerTickets" /* 7674 */;
-import conjureRemixConnection from "conjureRemixConnection" /* 11454 */;
+import conjureRemixConnection from "conjureRemixConnection" /* 11455 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import GuildStore from "GuildStore" /* 4914 */;
 import Dispatcher from "Dispatcher" /* 572 */;
@@ -41,7 +41,7 @@ function startRemix(id, guildId, arg2, arg3) {
         const obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "HermesInternal", done: null };
+        return { value: "JSON", done: "JSON" };
       }
     } else {
       try {
@@ -167,7 +167,7 @@ function startRemix(id, guildId, arg2, arg3) {
   }
   closure_11 = tmp5;
   let obj = copy(7674);
-  nonce = copy(10071).createNonce();
+  nonce = copy(10072).createNonce();
   let result = map.set(nonce, (id, ws_ticket) => {
     map.delete(nonce);
     closure_7 = id;
@@ -183,7 +183,7 @@ function startRemix(id, guildId, arg2, arg3) {
       tmp9(id, closure_11);
     }
   });
-  const tmpResult3 = copy(10071);
+  const tmpResult3 = copy(10072);
   let obj3 = { name };
   if (null != tmp5) {
     let obj4 = { guild_id: tmp5 };
@@ -295,7 +295,7 @@ export function createConjureRemix(project, arg1, shareTicket) {
         const obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "HermesInternal", done: null };
+        return { value: "JSON", done: "JSON" };
       }
     } else {
       try {
@@ -322,7 +322,7 @@ export function createConjureRemix(project, arg1, shareTicket) {
             closure_131_6 = undefined;
             c7 = 1;
             c8 = 1;
-            return { value: "Path", done: true };
+            return { value: "formatToPlainString", done: true };
           }
         } else if (1 === tmp7) {
           if (arg0 === 1) {

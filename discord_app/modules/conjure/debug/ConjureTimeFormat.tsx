@@ -1,6 +1,6 @@
-// === Module 18900: ConjureTimeFormat ===
+// === Module 18912: ConjureTimeFormat ===
 
-// Module 18900 (ConjureTimeFormat)
+// Module 18912 (ConjureTimeFormat)
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/conjure/debug/ConjureTimeFormat.tsx");

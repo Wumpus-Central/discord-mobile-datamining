@@ -1,11 +1,11 @@
-// === Module 18878: ConjureHomeTargetPicker ===
+// === Module 18890: ConjureHomeTargetPicker ===
 
-// Module 18878 (ConjureHomeTargetPicker)
+// Module 18890 (ConjureHomeTargetPicker)
 import util from "util" /* 1112 */;
 import _modDef4245 from "module_4245" /* 4245 */;
 import components_Button_Button from "components/Button/Button" /* 5641 */;
-import ChevronSmallDownIcon from "ChevronSmallDownIcon" /* 9817 */;
-import UserIcon from "UserIcon" /* 12417 */;
+import ChevronSmallDownIcon from "ChevronSmallDownIcon" /* 9818 */;
+import UserIcon from "UserIcon" /* 12418 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
@@ -48,7 +48,7 @@ export default function ConjureHomeTargetPicker(target) {
       },
       ...guilds.map((label) => ({
         label: label.name,
-        IconComponent: target(11446).ServerIcon,
+        IconComponent: target(11447).ServerIcon,
         action() {
           return dependencyMap(label.id);
         }

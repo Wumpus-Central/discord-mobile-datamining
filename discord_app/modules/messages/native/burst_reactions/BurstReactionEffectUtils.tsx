@@ -27,7 +27,7 @@ let closure_7 = async function _generateAnimationSource(arg0, arg1, arg2, arg3) 
         const obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "HermesInternal", done: null };
+        return { value: "JSON", done: "JSON" };
       }
     } else {
       try {
@@ -195,7 +195,7 @@ let closure_8 = async function _generateAnimationSourceFromLocalImage(arg0) {
       const obj2 = { value, done: true };
       return obj2;
     } else {
-      return { value: "HermesInternal", done: null };
+      return { value: "JSON", done: "JSON" };
     }
   } else {
     try {
@@ -222,9 +222,10 @@ let closure_8 = async function _generateAnimationSourceFromLocalImage(arg0) {
           closure_129_7 = undefined;
           closure_129_8 = undefined;
           closure_129_9 = undefined;
+          closure_129_10 = undefined;
           c5 = 1;
           c6 = 1;
-          return { value: "Path", done: true };
+          return { value: "formatToPlainString", done: true };
         }
       } else if (1 === tmp7) {
         if (arg0 === 1) {
@@ -236,6 +237,7 @@ let closure_8 = async function _generateAnimationSourceFromLocalImage(arg0) {
           return obj4;
         } else {
           c4 = 1;
+          closure_129_2 = closure_130_0(closure_130_2[9]).loadLottieJson(closure_129_0);
           const _Array = Array;
           let tmp14 = closure_129_1;
           if (Array.isArray(closure_129_1)) {
@@ -243,9 +245,10 @@ let closure_8 = async function _generateAnimationSourceFromLocalImage(arg0) {
           } else {
             first = tmp14;
           }
-          closure_129_2 = closure_130_6.resolveAssetSource(first);
-          tmp14 = closure_129_2;
-          const avatarBase64 = closure_130_1(closure_130_2[6]).getAvatarBase64(closure_129_2);
+          closure_129_3 = closure_130_6.resolveAssetSource(first);
+          const obj12 = closure_130_0(closure_130_2[9]);
+          tmp14 = closure_129_3;
+          const avatarBase64 = closure_130_1(closure_130_2[6]).getAvatarBase64(closure_129_3);
           c5 = 3;
           c6 = 1;
           const obj5 = closure_130_1(closure_130_2[6]);
@@ -264,14 +267,14 @@ let closure_8 = async function _generateAnimationSourceFromLocalImage(arg0) {
           const obj6 = { value, done: true };
           return obj6;
         } else {
-          closure_129_3 = value;
+          closure_129_4 = value;
           const _HermesInternal = HermesInternal;
-          closure_129_0.assets[0].p = "data:image/png;base64," + closure_129_3;
+          closure_129_2.assets[0].p = "data:image/png;base64," + closure_129_4;
           const _JSON2 = JSON;
-          closure_129_4 = JSON.stringify(closure_129_0);
+          closure_129_5 = JSON.stringify(closure_129_2);
           c5 = 4;
           c6 = 1;
-          const obj7 = { value: closure_130_1(closure_130_2[6]).getDominantColors(closure_129_2), done: false };
+          const obj7 = { value: closure_130_1(closure_130_2[6]).getDominantColors(closure_129_3), done: false };
           return obj7;
         }
       } else if (arg0 === 1) {
@@ -283,17 +286,17 @@ let closure_8 = async function _generateAnimationSourceFromLocalImage(arg0) {
         const obj8 = { value, done: true };
         return obj8;
       } else {
-        closure_129_5 = value;
-        closure_129_6 = closure_130_4(closure_129_5[0], 3);
-        closure_129_7 = closure_129_6[0];
-        closure_129_8 = closure_129_6[1];
-        closure_129_9 = closure_129_6[2];
-        const obj10 = { r: closure_129_7, g: closure_129_8, b: closure_129_9 };
-        closure_129_4 = closure_130_0(closure_130_2[8]).replaceAnimationColors(closure_129_4, obj10);
+        closure_129_6 = value;
+        closure_129_7 = closure_130_4(closure_129_6[0], 3);
+        closure_129_8 = closure_129_7[0];
+        closure_129_9 = closure_129_7[1];
+        closure_129_10 = closure_129_7[2];
+        const obj10 = { r: closure_129_8, g: closure_129_9, b: closure_129_10 };
+        closure_129_5 = closure_130_0(closure_130_2[8]).replaceAnimationColors(closure_129_5, obj10);
         const _JSON = JSON;
         c4 = 0;
         c6 = 3;
-        const obj = { value: JSON.parse(closure_129_4), done: true };
+        const obj = { value: JSON.parse(closure_129_5), done: true };
         return obj;
       }
     } catch (tmp17) {
@@ -332,7 +335,7 @@ export function useBurstReactionAnimationSource(channelId) {
           const obj2 = { value, done: true };
           return obj2;
         } else {
-          return { value: "HermesInternal", done: null };
+          return { value: "JSON", done: "JSON" };
         }
       } else {
         try {
@@ -417,7 +420,7 @@ export function useSuperReactionAnimationSourceFromLocalImage(animationSource) {
           const obj2 = { value, done: true };
           return obj2;
         } else {
-          return { value: "HermesInternal", done: null };
+          return { value: "JSON", done: "JSON" };
         }
       } else {
         try {
@@ -463,7 +466,7 @@ export function useSuperReactionAnimationSourceFromLocalImage(animationSource) {
             closure_128_0 = value;
             v1(closure_128_0);
             c3 = 3;
-            return { value: "HermesInternal", done: null };
+            return { value: "JSON", done: "JSON" };
           }
         } catch (tmp14) {
           c3 = tmp;

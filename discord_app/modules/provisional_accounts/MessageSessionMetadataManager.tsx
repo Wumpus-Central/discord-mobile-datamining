@@ -1,6 +1,6 @@
-// === Module 19757: MessageSessionMetadataManager ===
+// === Module 19766: MessageSessionMetadataManager ===
 
-// Module 19757 (MessageSessionMetadataManager)
+// Module 19766 (MessageSessionMetadataManager)
 import Constants from "Constants" /* 1071 */;
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1256 */;
 import AutomaticLifecycleManager from "AutomaticLifecycleManager" /* 7475 */;

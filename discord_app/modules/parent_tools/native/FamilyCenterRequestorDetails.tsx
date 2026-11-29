@@ -1,11 +1,11 @@
-// === Module 16437: FamilyCenterRequestorDetails ===
+// === Module 16438: FamilyCenterRequestorDetails ===
 
-// Module 16437 (FamilyCenterRequestorDetails)
+// Module 16438 (FamilyCenterRequestorDetails)
 import nativeDefault from "native" /* 575 */;
 import native from "native" /* 1186 */;
 import Text_Text from "Text/Text" /* 5634 */;
 import useUserLinks from "useUserLinks" /* 8212 */;
-import FamilyCenterUsernameHeaderDefault from "FamilyCenterUsernameHeader" /* 16406 */;
+import FamilyCenterUsernameHeaderDefault from "FamilyCenterUsernameHeader" /* 16407 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
@@ -25,7 +25,7 @@ export default function FamilyCenterRequestorDetails(otherUser) {
   const tmp = closure_6();
   const obj2 = { style: tmp.container, children: null };
   const linkTimestampText = useUserLinks.useLinkTimestampText(otherUser.id, otherUser.status);
-  const obj3 = { avatarStyle: tmp.avatar, user: otherUser, guildId: "HermesInternal", disablePlaceholder: null, avatarDecoration: otherUser.avatarDecoration };
+  const obj3 = { avatarStyle: tmp.avatar, user: otherUser, guildId: "JSON", disablePlaceholder: null, avatarDecoration: otherUser.avatarDecoration };
   items = [React4(native.Avatar, obj3), ];
   const obj4 = { style: tmp.detailsContainer, children: null };
   const items1 = [React4(FamilyCenterUsernameHeaderDefault, { user: otherUser }), React4(Text_Text.Text, { variant: "body-xs/semibold", color: "text-muted", children: linkTimestampText })];

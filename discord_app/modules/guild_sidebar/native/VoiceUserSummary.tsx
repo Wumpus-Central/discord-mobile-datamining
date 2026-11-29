@@ -1,6 +1,6 @@
-// === Module 17863: VoiceUserSummary ===
+// === Module 17871: VoiceUserSummary ===
 
-// Module 17863 (VoiceUserSummary)
+// Module 17871 (VoiceUserSummary)
 import native from "native" /* 1186 */;
 import useIsUsingClientThemeDefault from "useIsUsingClientTheme" /* 9015 */;
 import noop from "module_19" /* 19 */;

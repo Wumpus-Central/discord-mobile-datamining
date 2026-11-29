@@ -1,6 +1,6 @@
-// === Module 14708: shouldShowVoiceChannelChangeConfirmation ===
+// === Module 14709: shouldShowVoiceChannelChangeConfirmation ===
 
-// Module 14708 (shouldShowVoiceChannelChangeConfirmation)
+// Module 14709 (shouldShowVoiceChannelChangeConfirmation)
 import GameConsoleStore from "GameConsoleStore" /* 5852 */;
 import UnsyncedUserSettingsStore from "UnsyncedUserSettingsStore" /* 1193 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;

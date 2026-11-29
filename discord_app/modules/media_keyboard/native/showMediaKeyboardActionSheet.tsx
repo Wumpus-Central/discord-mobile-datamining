@@ -1,6 +1,6 @@
-// === Module 11089: showMediaKeyboardActionSheet ===
+// === Module 11090: showMediaKeyboardActionSheet ===
 
-// Module 11089 (showMediaKeyboardActionSheet)
+// Module 11090 (showMediaKeyboardActionSheet)
 import asyncRequireImpl from "asyncRequireImpl" /* 2120 */;
 import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5257 */;
 import NativePermissionManagerModuleDefault from "NativePermissionManagerModule" /* 7879 */;
@@ -13,7 +13,7 @@ export function hideMediaKeyboardActionSheet() {
   ActionSheetActionCreatorsDefault.hideActionSheet(MEDIA_KEYBOARD_ACTION_SHEET);
 }
 export function showMediaKeyboardActionSheet(arg0) {
-  ActionSheetActionCreatorsDefault.openLazy(asyncRequireImpl(11090, dependencyMap.paths), MEDIA_KEYBOARD_ACTION_SHEET, arg0);
+  ActionSheetActionCreatorsDefault.openLazy(asyncRequireImpl(11091, dependencyMap.paths), MEDIA_KEYBOARD_ACTION_SHEET, arg0);
 }
 export function presentLimitedLibraryPicker() {
   return NativePermissionManagerModuleDefault.presentLimitedLibraryPicker();

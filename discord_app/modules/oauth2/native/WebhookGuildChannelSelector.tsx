@@ -1,6 +1,6 @@
-// === Module 14735: WebhookGuildChannelSelector ===
+// === Module 14736: WebhookGuildChannelSelector ===
 
-// Module 14735 (WebhookGuildChannelSelector)
+// Module 14736 (WebhookGuildChannelSelector)
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1112 */;
 import asyncRequireImpl from "asyncRequireImpl" /* 2120 */;
@@ -76,7 +76,7 @@ export default function WebhookGuildChannelSelector(selectedGuildId) {
           const obj2 = { value, done: true };
           return obj2;
         } else {
-          return { value: "HermesInternal", done: null };
+          return { value: "JSON", done: "JSON" };
         }
       } else {
         try {
@@ -118,7 +118,7 @@ export default function WebhookGuildChannelSelector(selectedGuildId) {
               ref.current = true;
             }
             v3 = 3;
-            return { value: "HermesInternal", done: null };
+            return { value: "JSON", done: "JSON" };
           }
         } catch (tmp20) {
           v3 = tmp;

@@ -4,13 +4,13 @@
 import util from "util" /* 1112 */;
 import UserSettings from "UserSettings" /* 4868 */;
 import UserSettingsUtils from "UserSettingsUtils" /* 7351 */;
-import useParentalControlSettings from "useParentalControlSettings" /* 16330 */;
+import useParentalControlSettings from "useParentalControlSettings" /* 16331 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
 const Constants = fn(1071);
 ({ AllFriendSourceFlags: c3, FriendSourceFlags: closure_4 } = Constants);
-const SettingBuilders = fn(11970);
+const SettingBuilders = fn(11972);
 const toggle = SettingBuilders.createToggle({
   useTitle() {
     const intl = util.intl;

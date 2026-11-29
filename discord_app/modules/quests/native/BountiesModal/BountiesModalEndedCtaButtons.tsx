@@ -6,7 +6,7 @@ import _modDef1654 from "module_1654" /* 1654 */;
 import QuestContent from "QuestContent" /* 6876 */;
 import AdCreativeType from "AdCreativeType" /* 6878 */;
 import AnalyticsTypes from "AnalyticsTypes" /* 8393 */;
-import QuestPlatformUtils from "QuestPlatformUtils" /* 9931 */;
+import QuestPlatformUtils from "QuestPlatformUtils" /* 9932 */;
 import jsxProd from "jsxProd" /* 21 */;
 import createStyles from "createStyles" /* 5043 */;
 import size from "module_2" /* 2 */;

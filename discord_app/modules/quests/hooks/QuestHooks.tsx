@@ -1,6 +1,6 @@
-// === Module 9893: hooks/QuestHooks ===
+// === Module 9894: hooks/QuestHooks ===
 
-// Module 9893 (hooks/QuestHooks)
+// Module 9894 (hooks/QuestHooks)
 import initialize from "initialize" /* 504 */;
 import DurationsDefault from "Durations" /* 1088 */;
 import util from "util" /* 1112 */;
@@ -24,14 +24,14 @@ import utils_QuestUtils from "utils/QuestUtils" /* 8388 */;
 import QuestTaskUtils from "QuestTaskUtils" /* 8390 */;
 import QuestType from "QuestType" /* 8392 */;
 import AnalyticsTypes from "AnalyticsTypes" /* 8393 */;
-import QuestActionCreators from "QuestActionCreators" /* 9895 */;
-import AssetUtils from "AssetUtils" /* 9904 */;
-import QuestRewardUtils from "QuestRewardUtils" /* 9909 */;
-import QuestPlatformUtils from "QuestPlatformUtils" /* 9931 */;
-import VideoQuestUtils from "VideoQuestUtils" /* 9990 */;
-import QuestMatchingUtils from "QuestMatchingUtils" /* 9993 */;
-import QuestConsoleStartError from "QuestConsoleStartError" /* 9995 */;
-import useRefocusOrLaunchActivityDefault from "useRefocusOrLaunchActivity" /* 9996 */;
+import QuestActionCreators from "QuestActionCreators" /* 9896 */;
+import AssetUtils from "AssetUtils" /* 9905 */;
+import QuestRewardUtils from "QuestRewardUtils" /* 9910 */;
+import QuestPlatformUtils from "QuestPlatformUtils" /* 9932 */;
+import VideoQuestUtils from "VideoQuestUtils" /* 9991 */;
+import QuestMatchingUtils from "QuestMatchingUtils" /* 9994 */;
+import QuestConsoleStartError from "QuestConsoleStartError" /* 9996 */;
+import useRefocusOrLaunchActivityDefault from "useRefocusOrLaunchActivity" /* 9997 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
@@ -75,7 +75,7 @@ function useQuests(arg0) {
   const isFetchingCurrentQuests = stateFromStoresObject.isFetchingCurrentQuests;
   lastFetchedCurrentQuests = stateFromStoresObject.lastFetchedCurrentQuests;
   const obj4 = obj(504);
-  isEligibleForQuests = obj(9894).getIsEligibleForQuests();
+  isEligibleForQuests = obj(9895).getIsEligibleForQuests();
   const items3 = [obj.fetchPolicy, isEligibleForQuests, hasFetched, isFetchingCurrentQuests, lastFetchedCurrentQuests, obj.callerSource];
   const effect = isEligibleForQuests.useEffect(() => {
     const fetchPolicy = obj.fetchPolicy;
@@ -1126,7 +1126,7 @@ export function useConnectedConsoleLinkOnClick(quest) {
   }
   c3 = isConsoleQuestResult;
   obj2 = quest(8390);
-  closure_4 = tmp(9929).useGetQuestImpressionId();
+  closure_4 = tmp(9930).useGetQuestImpressionId();
   return () => {
     const obj = QuestPlatformUtils;
     if (c3) {
@@ -1202,23 +1202,23 @@ export function useQuestPreviewActions(id) {
   items = [id];
   return noop.useMemo(() => ({
     handleComplete() {
-      return closure_0(9895).completeQuestPreview(id);
+      return closure_0(9896).completeQuestPreview(id);
     },
     handleProgress(random) {
-      return closure_0(9895).completeQuestPreview(id, random);
+      return closure_0(9896).completeQuestPreview(id, random);
     },
     handleResetStatusClick() {
-      return closure_0(9895).resetQuestPreviewStatus(id);
+      return closure_0(9896).resetQuestPreviewStatus(id);
     },
     handleResetDismissibilityClick() {
-      return closure_0(9895).resetQuestDismissibilityStatus(id);
+      return closure_0(9896).resetQuestDismissibilityStatus(id);
     },
     handleOverridePreviewClick(placement) {
-      return closure_0(9895).overrideQuestForPlacement(placement, id);
+      return closure_0(9896).overrideQuestForPlacement(placement, id);
     },
     handleResetHasBeenSeenClick() {
       items = [id];
-      return closure_0(9895).markAdContentUnseen(closure_0(6878).AdCreativeType.QUEST, items);
+      return closure_0(9896).markAdContentUnseen(closure_0(6878).AdCreativeType.QUEST, items);
     }
   }), items);
 }
@@ -1271,7 +1271,7 @@ export function useManuallyStartConsoleQuest(questId) {
         const obj3 = { value, done: true };
         return obj3;
       } else {
-        return { value: "HermesInternal", done: null };
+        return { value: "JSON", done: "JSON" };
       }
     } else {
       try {
@@ -1664,8 +1664,8 @@ export function useQuestWarningTips(userStatus) {
     tmp19 = null != completedAt;
     let tmp22 = require("PlatformUtils").isWeb() && tmp17;
     if (tmp22) {
-      tmp22 = !tmp11(9931).isQuestSupportedOnWeb(userStatus);
-      const tmp11Result3 = tmp11(9931);
+      tmp22 = !tmp11(9932).isQuestSupportedOnWeb(userStatus);
+      const tmp11Result3 = tmp11(9932);
     }
     const tmp11Result = require("PlatformUtils");
     let isMacResult = require("PlatformUtils").isMac();
@@ -2083,7 +2083,7 @@ export function useFetchQuestHomeBounties(arg0) {
   }
   const previewAdCreativeIds = obj.previewAdCreativeIds;
   dependencyMap = undefined;
-  const QuestHomeBountiesFeatureGateExperiment = previewAdCreativeIds(13840).QuestHomeBountiesFeatureGateExperiment;
+  const QuestHomeBountiesFeatureGateExperiment = previewAdCreativeIds(13841).QuestHomeBountiesFeatureGateExperiment;
   const enabled = QuestHomeBountiesFeatureGateExperiment.useConfig({ location: constants2.QUEST_HOME_MOBILE }).enabled;
   [tmp2, c2] = noop.useState(enabled);
   obj2 = { location: constants2.QUEST_HOME_MOBILE };
@@ -2119,7 +2119,7 @@ export function useFetchQuestHomeBounties(arg0) {
           obj2 = { value, done: true };
           return obj2;
         } else {
-          return { value: "HermesInternal", done: null };
+          return { value: "JSON", done: "JSON" };
         }
       } else {
         try {
@@ -2141,13 +2141,13 @@ export function useFetchQuestHomeBounties(arg0) {
                 if (arr.length > 0) {
                   c1 = 3;
                   c4 = 1;
-                  const obj6 = { value: previewAdCreativeIds(13841).fetchBountyPreview(arr, previewAdCreativeIds(6874).AdPlacement.VIDEO_MODAL_MOBILE), done: false };
+                  const obj6 = { value: previewAdCreativeIds(13842).fetchBountyPreview(arr, previewAdCreativeIds(6874).AdPlacement.VIDEO_MODAL_MOBILE), done: false };
                   return obj6;
                 }
               }
               c1 = 2;
               c4 = 1;
-              const obj7 = { value: previewAdCreativeIds(13841).fetchQuestHomeBounties(previewAdCreativeIds(6874).AdPlacement.VIDEO_MODAL_MOBILE), done: false };
+              const obj7 = { value: previewAdCreativeIds(13842).fetchQuestHomeBounties(previewAdCreativeIds(6874).AdPlacement.VIDEO_MODAL_MOBILE), done: false };
               return obj7;
             }
           } else if (1 === tmp7) {
@@ -2187,7 +2187,7 @@ export function useFetchQuestHomeBounties(arg0) {
               tmp34(false);
             }
             c4 = 3;
-            return { value: "HermesInternal", done: null };
+            return { value: "JSON", done: "JSON" };
           }
         } catch (tmp34) {
           if (tmp4 === c3) {

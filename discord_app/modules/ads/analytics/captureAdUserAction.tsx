@@ -1,6 +1,6 @@
-// === Module 9858: captureAdUserAction ===
+// === Module 9859: captureAdUserAction ===
 
-// Module 9858 (captureAdUserAction)
+// Module 9859 (captureAdUserAction)
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1256 */;
 import v1 from "v1" /* 1269 */;
 import PlatformUtils from "PlatformUtils" /* 1379 */;
@@ -12,8 +12,8 @@ import AnalyticsActions from "AnalyticsActions" /* 8383 */;
 import AnalyticsTypes from "AnalyticsTypes" /* 8393 */;
 import AdDataUtils from "AdDataUtils" /* 8394 */;
 import QuestHomeSearchSession from "QuestHomeSearchSession" /* 8399 */;
-import BrandSafetyContext from "BrandSafetyContext" /* 9859 */;
-import captureAdUserActionTypes from "captureAdUserActionTypes" /* 9862 */;
+import BrandSafetyContext from "BrandSafetyContext" /* 9860 */;
+import captureAdUserActionTypes from "captureAdUserActionTypes" /* 9863 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import QuestStore from "QuestStore" /* 8375 */;
 
@@ -39,7 +39,7 @@ let closure_7 = async function _emitClickEventWithCreative(arg0) {
       const obj5 = { value, done: true };
       return obj5;
     } else {
-      return { value: "HermesInternal", done: null };
+      return { value: "JSON", done: "JSON" };
     }
   } else {
     try {
@@ -164,7 +164,7 @@ let closure_8 = async function _handleClickInternalAction(arg0) {
         const obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "HermesInternal", done: null };
+        return { value: "JSON", done: "JSON" };
       }
     } else {
       try {
@@ -212,7 +212,7 @@ let closure_8 = async function _handleClickInternalAction(arg0) {
           return obj;
         }
         c3 = 3;
-        return { value: "HermesInternal", done: null };
+        return { value: "JSON", done: "JSON" };
       } catch (tmp9) {
         c3 = tmp;
         throw tmp9;
@@ -231,7 +231,7 @@ let closure_9 = async function _handleClickExternalAdvertiserCtaAction(arg0) {
       const obj2 = { value, done: true };
       return obj2;
     } else {
-      return { value: "HermesInternal", done: null };
+      return { value: "JSON", done: "JSON" };
     }
   } else {
     try {
@@ -259,7 +259,7 @@ let closure_9 = async function _handleClickExternalAdvertiserCtaAction(arg0) {
         return obj;
       } else {
         c1 = 3;
-        return { value: "HermesInternal", done: null };
+        return { value: "JSON", done: "JSON" };
       }
     } catch (tmp7) {
       c1 = tmp;
@@ -352,7 +352,7 @@ let closure_11 = async function _handleViewInternalSurfaceImpressionAction(arg0)
         const obj3 = { value, done: true };
         return obj3;
       } else {
-        return { value: "HermesInternal", done: null };
+        return { value: "JSON", done: "JSON" };
       }
     } else {
       try {

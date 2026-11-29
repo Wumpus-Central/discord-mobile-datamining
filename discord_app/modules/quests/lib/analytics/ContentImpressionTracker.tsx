@@ -1,6 +1,6 @@
-// === Module 13850: ContentImpressionTracker ===
+// === Module 13851: ContentImpressionTracker ===
 
-// Module 13850 (ContentImpressionTracker)
+// Module 13851 (ContentImpressionTracker)
 import MonitoringAgentDefault from "MonitoringAgent" /* 5811 */;
 import MetricEvents from "MetricEvents" /* 5816 */;
 import AdCreativeType from "AdCreativeType" /* 6878 */;
@@ -8,10 +8,10 @@ import QuestDataUtils from "QuestDataUtils" /* 8362 */;
 import getQuestLogger from "getQuestLogger" /* 8382 */;
 import AnalyticsActions from "AnalyticsActions" /* 8383 */;
 import AnalyticsTypes from "AnalyticsTypes" /* 8393 */;
-import IosAttributionEligibility from "IosAttributionEligibility" /* 9983 */;
-import IosAttributionNativeModule from "IosAttributionNativeModule" /* 9984 */;
-import IosAttributionImpressionRegistry from "IosAttributionImpressionRegistry" /* 9986 */;
-import IosAttributionMetrics from "IosAttributionMetrics" /* 9988 */;
+import IosAttributionEligibility from "IosAttributionEligibility" /* 9984 */;
+import IosAttributionNativeModule from "IosAttributionNativeModule" /* 9985 */;
+import IosAttributionImpressionRegistry from "IosAttributionImpressionRegistry" /* 9987 */;
+import IosAttributionMetrics from "IosAttributionMetrics" /* 9989 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import noop from "module_19" /* 19 */;
 import QuestStore from "QuestStore" /* 8375 */;
@@ -19,7 +19,7 @@ import QuestStore from "QuestStore" /* 8375 */;
 const require = globalThis.__r;
 
 require = fn;
-const ContentImpressionTrackerConstants = fn(9861);
+const ContentImpressionTrackerConstants = fn(9862);
 ({ HEARTBEAT_SECONDS: closure_6, MIN_QUEST_VIEW_TIME_SECONDS: metroImportDefault, MIN_QUEST_CONTENT_VISIBILITY_PERCENTAGE: closure_8 } = ContentImpressionTrackerConstants);
 const AnalyticEvents = fn(1071).AnalyticEvents;
 const jsx = fn(21).jsx;
@@ -97,7 +97,7 @@ class QuestContentImpression {
           let obj4 = { value, done: true };
           return obj4;
         } else {
-          return { value: "HermesInternal", done: null };
+          return { value: "JSON", done: "JSON" };
         }
       } else {
         try {
@@ -140,14 +140,14 @@ class QuestContentImpression {
                 }
                 if (!isQuestExpiredResult) {
                   items = [tmp6];
-                  tmp4(9895).markAdContentSeen(tmp4(6878).AdCreativeType.QUEST, items);
-                  const tmp4Result8 = tmp4(9895);
+                  tmp4(9896).markAdContentSeen(tmp4(6878).AdCreativeType.QUEST, items);
+                  const tmp4Result8 = tmp4(9896);
                 }
               }
               const shouldExtendSessionResult = adUser.shouldExtendSession(item);
               const obj = { type: null };
               const result = obj2(8362).isBillableQuestContent(adUser.questContent, adUser.entity.adCreativeType);
-              const AdUserActionType = tmp4(9862).AdUserActionType;
+              const AdUserActionType = tmp4(9863).AdUserActionType;
               if (result) {
                 obj.type = AdUserActionType.VIEW_EXTERNAL_PAID_AD_PLACEMENT_IMPRESSION;
                 let tmp13 = obj;
@@ -166,16 +166,16 @@ class QuestContentImpression {
                 const merged1 = Object.assign(obj2);
                 obj3.adCreativeType = adUser.entity.adCreativeType;
                 obj3.adCreativeId = adUser.entity.adContentIds[index];
-                tmp4(9858).captureAdUserAction(obj3);
-                const tmp4Result10 = tmp4(9858);
+                tmp4(9859).captureAdUserAction(obj3);
+                const tmp4Result10 = tmp4(9859);
               } else if (null != adUser.entity.relatedQuestId) {
                 const obj4 = {};
                 const merged2 = Object.assign(obj2);
                 obj4.adCreativeType = adUser.entity.adCreativeType;
                 obj4.adCreativeId = adUser.entity.adContentIds[index];
                 obj4.relatedQuestId = adUser.entity.relatedQuestId;
-                tmp4(9858).captureAdUserAction(obj4);
-                const tmp4Result11 = tmp4(9858);
+                tmp4(9859).captureAdUserAction(obj4);
+                const tmp4Result11 = tmp4(9859);
               } else {
                 const obj6 = {};
                 const merged3 = Object.assign(obj2);
@@ -188,8 +188,8 @@ class QuestContentImpression {
                   obj8 = {};
                 }
                 const merged4 = Object.assign(obj8);
-                tmp4(9858).captureAdUserAction(obj6);
-                const tmp4Result12 = tmp4(9858);
+                tmp4(9859).captureAdUserAction(obj6);
+                const tmp4Result12 = tmp4(9859);
               }
               const tmp4Result9 = obj2(8362);
               const questLogger = obj2(8382).getQuestLogger();
@@ -202,7 +202,7 @@ class QuestContentImpression {
               onImpressionCallback();
             }
             c3 = 3;
-            return { value: "HermesInternal", done: null };
+            return { value: "JSON", done: "JSON" };
           }
         } catch (tmp15) {
           c3 = tmp;
@@ -307,10 +307,10 @@ class QuestContentImpression {
           obj3 = { adCreativeType: closure_1_0.entity.adCreativeType, adCreativeId: closure_1_0.entity.adContentIds[index], relatedQuestId: closure_1_0.entity.relatedQuestId, noFillDecision: closure_1_0.entity.noFillDecision };
         }
         const obj = obj2(8362);
-        const tmpResult = obj2(9858);
+        const tmpResult = obj2(9859);
         const merged = Object.assign(obj3);
-        tmpResult.captureAdUserAction({ type: obj2(9862).AdUserActionType.END_CONTENT_LOAD, surfaceId: closure_1_0.questContent, sourceQuestContent: closure_1_0.sourceQuestContent, impressionId: closure_1_0.id, triggeredByStatusChange: closure_1_0.triggeredByStatusChange, trackGuildAndChannelMetadata: closure_1_0.trackGuildAndChannelMetadata, questContentPosition: closure_1_0.questContentPosition, questContentRowIndex: closure_1_0.questContentRowIndex });
-        const obj4 = { type: obj2(9862).AdUserActionType.END_CONTENT_LOAD, surfaceId: closure_1_0.questContent, sourceQuestContent: closure_1_0.sourceQuestContent, impressionId: closure_1_0.id, triggeredByStatusChange: closure_1_0.triggeredByStatusChange, trackGuildAndChannelMetadata: closure_1_0.trackGuildAndChannelMetadata, questContentPosition: closure_1_0.questContentPosition, questContentRowIndex: closure_1_0.questContentRowIndex };
+        tmpResult.captureAdUserAction({ type: obj2(9863).AdUserActionType.END_CONTENT_LOAD, surfaceId: closure_1_0.questContent, sourceQuestContent: closure_1_0.sourceQuestContent, impressionId: closure_1_0.id, triggeredByStatusChange: closure_1_0.triggeredByStatusChange, trackGuildAndChannelMetadata: closure_1_0.trackGuildAndChannelMetadata, questContentPosition: closure_1_0.questContentPosition, questContentRowIndex: closure_1_0.questContentRowIndex });
+        const obj4 = { type: obj2(9863).AdUserActionType.END_CONTENT_LOAD, surfaceId: closure_1_0.questContent, sourceQuestContent: closure_1_0.sourceQuestContent, impressionId: closure_1_0.id, triggeredByStatusChange: closure_1_0.triggeredByStatusChange, trackGuildAndChannelMetadata: closure_1_0.trackGuildAndChannelMetadata, questContentPosition: closure_1_0.questContentPosition, questContentRowIndex: closure_1_0.questContentRowIndex };
       });
       if (obj2.entity.adCreativeType !== AdCreativeType.AdCreativeType.NO_FILL) {
         obj2 = { name: MetricEvents.MetricEvents.QUEST_CONTENT_IMPRESSION, tags: null };

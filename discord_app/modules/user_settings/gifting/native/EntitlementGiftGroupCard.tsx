@@ -1,6 +1,6 @@
-// === Module 14043: EntitlementGiftGroupCard ===
+// === Module 14044: EntitlementGiftGroupCard ===
 
-// Module 14043 (EntitlementGiftGroupCard)
+// Module 14044 (EntitlementGiftGroupCard)
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1112 */;
 import native from "native" /* 1186 */;
@@ -9,14 +9,13 @@ import components_Button_Button from "components/Button/Button" /* 5641 */;
 import GameIconDefault from "GameIcon" /* 7519 */;
 import ChevronSmallRightIcon2 from "ChevronSmallRightIcon" /* 7558 */;
 import SlayerStorefrontUtils from "SlayerStorefrontUtils" /* 7588 */;
-import ChevronSmallDownIcon from "ChevronSmallDownIcon" /* 9817 */;
-import SlayerStorefrontItemCardDefault from "SlayerStorefrontItemCard" /* 11173 */;
-import _modDef11594 from "module_11594" /* 11594 */;
-import GiftCodeActionCreatorsDefault from "GiftCodeActionCreators" /* 11936 */;
-import SubscriptionUtils from "SubscriptionUtils" /* 11944 */;
-import _modDef14040 from "module_14040" /* 14040 */;
-import GiftCodeRowDefault from "GiftCodeRow" /* 14041 */;
-import _modDef14044 from "module_14044" /* 14044 */;
+import ChevronSmallDownIcon from "ChevronSmallDownIcon" /* 9818 */;
+import SlayerStorefrontItemCardDefault from "SlayerStorefrontItemCard" /* 11174 */;
+import _modDef11596 from "module_11596" /* 11596 */;
+import GiftCodeActionCreatorsDefault from "GiftCodeActionCreators" /* 11938 */;
+import SubscriptionUtils from "SubscriptionUtils" /* 11946 */;
+import _modDef14041 from "module_14041" /* 14041 */;
+import GiftCodeRowDefault from "GiftCodeRow" /* 14042 */;
 import _modDef14045 from "module_14045" /* 14045 */;
 import _modDef14046 from "module_14046" /* 14046 */;
 import _modDef14047 from "module_14047" /* 14047 */;
@@ -26,11 +25,12 @@ import _modDef14050 from "module_14050" /* 14050 */;
 import _modDef14051 from "module_14051" /* 14051 */;
 import _modDef14052 from "module_14052" /* 14052 */;
 import _modDef14053 from "module_14053" /* 14053 */;
-import getOneTimeGiftCodesDefault from "getOneTimeGiftCodes" /* 14054 */;
+import _modDef14054 from "module_14054" /* 14054 */;
+import getOneTimeGiftCodesDefault from "getOneTimeGiftCodes" /* 14055 */;
 import noop from "module_19" /* 19 */;
 import ApplicationStore from "ApplicationStore" /* 2165 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
-import GiftCodeStore from "GiftCodeStore" /* 11935 */;
+import GiftCodeStore from "GiftCodeStore" /* 11937 */;
 import SubscriptionPlanStore from "SubscriptionPlanStore" /* 2178 */;
 import SKUStore from "SKUStore" /* 6360 */;
 import initialize from "initialize" /* 504 */;
@@ -197,35 +197,35 @@ prototype["renderHeader"] = function renderHeader(source, children) {
 };
 prototype["getCardHeaderThumbnail"] = function getCardHeaderThumbnail(id, giftStyle) {
   if (constants2.STANDARD_BOX === giftStyle) {
-    return _modDef14044;
-  } else if (constants2.CAKE === giftStyle) {
     return _modDef14045;
-  } else if (constants2.CHEST === giftStyle) {
+  } else if (constants2.CAKE === giftStyle) {
     return _modDef14046;
-  } else if (constants2.COFFEE === giftStyle) {
+  } else if (constants2.CHEST === giftStyle) {
     return _modDef14047;
-  } else if (constants2.SEASONAL_STANDARD_BOX === giftStyle) {
+  } else if (constants2.COFFEE === giftStyle) {
     return _modDef14048;
-  } else if (constants2.SEASONAL_CAKE === giftStyle) {
+  } else if (constants2.SEASONAL_STANDARD_BOX === giftStyle) {
     return _modDef14049;
-  } else if (constants2.SEASONAL_CHEST === giftStyle) {
+  } else if (constants2.SEASONAL_CAKE === giftStyle) {
     return _modDef14050;
-  } else if (constants2.SEASONAL_COFFEE === giftStyle) {
+  } else if (constants2.SEASONAL_CHEST === giftStyle) {
     return _modDef14051;
+  } else if (constants2.SEASONAL_COFFEE === giftStyle) {
+    return _modDef14052;
   } else if (constants2.NITROWEEN_STANDARD === giftStyle) {
-    const obj = { uri: _modDef11594 };
+    const obj = { uri: _modDef11596 };
     return obj;
   } else if (TIER_0.TIER_0 === id) {
-    return _modDef14052;
-  } else if (TIER_0.TIER_1 === id) {
     return _modDef14053;
+  } else if (TIER_0.TIER_1 === id) {
+    return _modDef14054;
   } else {
     if (TIER_0.TIER_2 !== id) {
       if (TIER_0.LEGACY !== id) {
         return null;
       }
     }
-    return _modDef14040;
+    return _modDef14041;
   }
 };
 prototype["renderCardHeader"] = function renderCardHeader(sku) {

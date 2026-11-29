@@ -1,6 +1,6 @@
-// === Module 9857: BadgeArtImage ===
+// === Module 9858: BadgeArtImage ===
 
-// Module 9857 (BadgeArtImage)
+// Module 9858 (BadgeArtImage)
 import DurationsDefault from "Durations" /* 1088 */;
 import FastImageDefault from "FastImage" /* 5730 */;
 import TimeUtils from "TimeUtils" /* 5827 */;
@@ -53,7 +53,7 @@ function SvgArt(url) {
             const obj2 = { value, done: true };
             return obj2;
           } else {
-            return { value: "HermesInternal", done: null };
+            return { value: "JSON", done: "JSON" };
           }
         } else {
           try {

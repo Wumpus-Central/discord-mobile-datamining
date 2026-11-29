@@ -1,6 +1,6 @@
-// === Module 12989: SlowModeIndicator ===
+// === Module 12990: SlowModeIndicator ===
 
-// Module 12989 (SlowModeIndicator)
+// Module 12990 (SlowModeIndicator)
 import nativeDefault from "native" /* 575 */;
 import SlowmodeUtils from "SlowmodeUtils" /* 8352 */;
 import _slicedToArray from "module_32" /* 32 */;

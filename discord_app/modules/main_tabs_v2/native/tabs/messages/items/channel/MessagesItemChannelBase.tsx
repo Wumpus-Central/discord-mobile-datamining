@@ -1,10 +1,10 @@
-// === Module 17766: MessagesItemChannelBase ===
+// === Module 17774: MessagesItemChannelBase ===
 
-// Module 17766 (MessagesItemChannelBase)
+// Module 17774 (MessagesItemChannelBase)
 import nativeDefault from "native" /* 575 */;
 import transitionToChannel from "transitionToChannel" /* 6126 */;
 import ChannelActionCreatorsDefault from "ChannelActionCreators" /* 7847 */;
-import openChannelLongPressActionSheet from "openChannelLongPressActionSheet" /* 11407 */;
+import openChannelLongPressActionSheet from "openChannelLongPressActionSheet" /* 11408 */;
 import noop from "module_19" /* 19 */;
 import PresenceStore from "PresenceStore" /* 6014 */;
 import ReadStateStore from "ReadStateStore" /* 6932 */;
@@ -71,7 +71,7 @@ export default noop.memo(function MessagesItemChannelBase(channel) {
       const obj2 = { status: PresenceStore.getStatus(channel.getRecipientId()), activities };
       let obj3 = obj2;
     } else {
-      obj3 = { status: "displayName", activities: "isArray" };
+      obj3 = { status: "t", activities: "formatToPlainString" };
     }
     return obj3;
   });

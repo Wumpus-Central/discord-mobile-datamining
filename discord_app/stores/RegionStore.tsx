@@ -1,6 +1,6 @@
-// === Module 19158: RegionStore ===
+// === Module 19169: RegionStore ===
 
-// Module 19158 (RegionStore)
+// Module 19169 (RegionStore)
 import applyDefault from "apply" /* 12 */;
 import initializeDefault from "initialize" /* 504 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;

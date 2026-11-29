@@ -1,12 +1,12 @@
-// === Module 14446: GiftIntentSystemMessage ===
+// === Module 14447: GiftIntentSystemMessage ===
 
-// Module 14446 (GiftIntentSystemMessage)
+// Module 14447 (GiftIntentSystemMessage)
 import nativeDefault from "native" /* 575 */;
 import _modDef8599 from "module_8599" /* 8599 */;
 import renderer_EmbedUtils from "renderer/EmbedUtils" /* 8822 */;
-import createCommonMessageDefault from "createCommonMessage" /* 14380 */;
-import GiftIntentEmbed from "GiftIntentEmbed" /* 14447 */;
-import EphemeralIndication from "EphemeralIndication" /* 14448 */;
+import createCommonMessageDefault from "createCommonMessage" /* 14381 */;
+import GiftIntentEmbed from "GiftIntentEmbed" /* 14448 */;
+import EphemeralIndication from "EphemeralIndication" /* 14449 */;
 import createStyles from "createStyles" /* 5043 */;
 import size from "module_2" /* 2 */;
 

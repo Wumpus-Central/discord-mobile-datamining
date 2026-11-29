@@ -1,6 +1,6 @@
-// === Module 11264: CollectiblesShopPricePlaceholder ===
+// === Module 11265: CollectiblesShopPricePlaceholder ===
 
-// Module 11264 (CollectiblesShopPricePlaceholder)
+// Module 11265 (CollectiblesShopPricePlaceholder)
 import nativeDefault from "native" /* 575 */;
 import _mod1654 from "module_1654" /* 1654 */;
 import timing_timing from "timing/timing" /* 5253 */;

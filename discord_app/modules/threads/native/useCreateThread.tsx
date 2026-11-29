@@ -1,11 +1,11 @@
-// === Module 10776: useCreateThread ===
+// === Module 10777: useCreateThread ===
 
-// Module 10776 (useCreateThread)
+// Module 10777 (useCreateThread)
 import useAnalyticsLocationsDefault from "useAnalyticsLocations" /* 6379 */;
 import MessageActionCreatorsDefault from "MessageActionCreators" /* 8245 */;
 import MessageParserDefault from "MessageParser" /* 8345 */;
-import UploadAttachmentActionCreatorsDefault from "UploadAttachmentActionCreators" /* 10063 */;
-import handleUploadAttachmentErrors from "handleUploadAttachmentErrors" /* 10065 */;
+import UploadAttachmentActionCreatorsDefault from "UploadAttachmentActionCreators" /* 10064 */;
+import handleUploadAttachmentErrors from "handleUploadAttachmentErrors" /* 10066 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import noop from "module_19" /* 19 */;
 
@@ -20,7 +20,7 @@ const result = size.fileFinishedImporting("modules/threads/native/useCreateThrea
 export default function useCreateThread(arg0) {
   ({ parentChannel, parentMessageId, threadSettings, privateThreadMode, location: _location, onThreadCreated, useDefaultThreadName } = arg0);
   const analyticsLocations = useAnalyticsLocationsDefault().analyticsLocations;
-  return analyticsLocations(10061).useCreateThreadCommon({
+  return analyticsLocations(10062).useCreateThreadCommon({
     parentChannel,
     parentMessageId,
     threadSettings,
@@ -60,7 +60,7 @@ export function useCreateForumPost(parentChannel) {
     return (async (arg0) => {
       analyticsLocations = tmp4;
       closure_129_0 = guildId;
-      const obj7 = new analyticsLocations(10777)();
+      const obj7 = new analyticsLocations(10778)();
       closure_129_1 = obj7;
       const maxFileSizeResult = guildId(8133).maxFileSize(guildId.getGuildId());
       closure_129_2 = maxFileSizeResult;
@@ -69,13 +69,13 @@ export function useCreateForumPost(parentChannel) {
         if (currentSize.currentSize > closure_1_3) {
           analyticsLocations.cancel();
           const obj2 = { channelId: uploads.id, uploads, draftType: FirstThreadMessage.FirstThreadMessage, resetState: true };
-          analyticsLocations(10063).setUploads(obj2);
+          analyticsLocations(10064).setUploads(obj2);
           const obj3 = { file: currentSize, maxSize: tmp, baseMaxSize, guildId: null, analyticsLocations: null };
-          const obj = analyticsLocations(10063);
+          const obj = analyticsLocations(10064);
           obj3.guildId = uploads.getGuildId();
           obj3.analyticsLocations = analyticsLocations;
-          analyticsLocations(10066)(obj3);
-          const tmp10 = analyticsLocations(10066);
+          analyticsLocations(10067)(obj3);
+          const tmp10 = analyticsLocations(10067);
         }
       });
       await obj7.uploadFiles(guildId);

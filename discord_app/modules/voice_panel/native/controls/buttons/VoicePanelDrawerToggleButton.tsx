@@ -1,13 +1,13 @@
-// === Module 19597: VoicePanelDrawerToggleButton ===
+// === Module 19606: VoicePanelDrawerToggleButton ===
 
-// Module 19597 (VoicePanelDrawerToggleButton)
+// Module 19606 (VoicePanelDrawerToggleButton)
 import nativeDefault from "native" /* 575 */;
 import NativeViewDefault from "NativeView" /* 7055 */;
-import ChevronSmallDownIcon from "ChevronSmallDownIcon" /* 9817 */;
-import ChevronSmallUpIcon2 from "ChevronSmallUpIcon" /* 14062 */;
-import useDrawerToggleDefault from "useDrawerToggle" /* 19567 */;
-import VoicePanelStyles from "VoicePanelStyles" /* 19580 */;
-import VoicePanelAnimatedButtonWrapperDefault from "VoicePanelAnimatedButtonWrapper" /* 19581 */;
+import ChevronSmallDownIcon from "ChevronSmallDownIcon" /* 9818 */;
+import ChevronSmallUpIcon2 from "ChevronSmallUpIcon" /* 14063 */;
+import useDrawerToggleDefault from "useDrawerToggle" /* 19576 */;
+import VoicePanelStyles from "VoicePanelStyles" /* 19589 */;
+import VoicePanelAnimatedButtonWrapperDefault from "VoicePanelAnimatedButtonWrapper" /* 19590 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;

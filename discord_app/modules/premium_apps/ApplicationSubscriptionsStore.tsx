@@ -1,6 +1,6 @@
-// === Module 19996: ApplicationSubscriptionsStore ===
+// === Module 20005: ApplicationSubscriptionsStore ===
 
-// Module 19996 (ApplicationSubscriptionsStore)
+// Module 20005 (ApplicationSubscriptionsStore)
 import _modDef38 from "module_38" /* 38 */;
 import initializeAll from "initialize" /* 504 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;

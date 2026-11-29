@@ -1,6 +1,6 @@
-// === Module 18373: ICYMIServerRecommendationRow ===
+// === Module 18381: ICYMIServerRecommendationRow ===
 
-// Module 18373 (ICYMIServerRecommendationRow)
+// Module 18381 (ICYMIServerRecommendationRow)
 import initialize from "initialize" /* 504 */;
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1112 */;
@@ -11,7 +11,7 @@ import FastImageDefault from "FastImage" /* 5730 */;
 import GuildIconDefault from "GuildIcon" /* 7052 */;
 import FastestListDefault from "FastestList" /* 7411 */;
 import ClipViewDefault from "ClipView" /* 9421 */;
-import ICYMIShared from "ICYMIShared" /* 18349 */;
+import ICYMIShared from "ICYMIShared" /* 18357 */;
 import _slicedToArray from "module_32" /* 32 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import noop from "module_19" /* 19 */;
@@ -78,7 +78,7 @@ function FeaturedServer(guild) {
         const obj3 = { value, done: true };
         return obj3;
       } else {
-        return { value: "HermesInternal", done: null };
+        return { value: "JSON", done: "JSON" };
       }
     } else {
       try {
@@ -135,7 +135,7 @@ function FeaturedServer(guild) {
                   const obj2 = { value, done: true };
                   return obj2;
                 } else {
-                  return { value: "HermesInternal", done: null };
+                  return { value: "JSON", done: "JSON" };
                 }
               } else {
                 try {
@@ -179,7 +179,7 @@ function FeaturedServer(guild) {
                   } else {
                     const recommendedGuilds = v2(8924).getRecommendedGuilds();
                     dependencyMap = 3;
-                    return { value: "HermesInternal", done: null };
+                    return { value: "JSON", done: "JSON" };
                   }
                 } catch (tmp14) {
                   dependencyMap = tmp;
@@ -214,7 +214,7 @@ function FeaturedServer(guild) {
         } else {
           closure_129_1(false);
           c3 = 3;
-          return { value: "HermesInternal", done: null };
+          return { value: "JSON", done: "JSON" };
         }
       } catch (tmp36) {
         c3 = tmp;
@@ -267,7 +267,7 @@ const Constants = fn(1071);
 ({ AnalyticsObjects: closure_10, AnalyticsPages: closure_11, AnalyticsSections: closure_12, GuildFeatures: map1 } = Constants);
 const jsxProd = fn(21);
 ({ jsx: closure_14, jsxs: closure_15, Fragment: closure_16 } = jsxProd);
-const createICYMIStyles = fn(18310);
+const createICYMIStyles = fn(18318);
 let closure_17 = createICYMIStyles.createICYMIStyles((marginHorizontal) => {
   const obj = { container: { marginVertical: nativeDefault.space.PX_24 }, title: null, subtitle: null, featuredServerInnerContainer: null, buttonContainer: null, featuredServerTitle: null, guildIcon: null, bannerImage: null, emptyBanner: null, featuredServerContainer: null };
   const obj2 = { marginVertical: nativeDefault.space.PX_24 };

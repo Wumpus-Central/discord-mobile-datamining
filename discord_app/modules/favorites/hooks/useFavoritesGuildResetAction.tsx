@@ -1,12 +1,12 @@
-// === Module 17872: useFavoritesGuildResetAction ===
+// === Module 17880: useFavoritesGuildResetAction ===
 
-// Module 17872 (useFavoritesGuildResetAction)
+// Module 17880 (useFavoritesGuildResetAction)
 import router_utils from "router_utils" /* 1098 */;
 import util from "util" /* 1112 */;
 import _modDef3857 from "module_3857" /* 3857 */;
 import UserSettings from "UserSettings" /* 4868 */;
 import FavoritesUtils from "FavoritesUtils" /* 4917 */;
-import FavoritesActionCreators from "FavoritesActionCreators" /* 10742 */;
+import FavoritesActionCreators from "FavoritesActionCreators" /* 10743 */;
 import noop from "module_19" /* 19 */;
 import SelectedGuildStore from "SelectedGuildStore" /* 5076 */;
 

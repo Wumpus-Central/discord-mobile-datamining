@@ -1,6 +1,6 @@
-// === Module 11166: SKUPreview ===
+// === Module 11167: SKUPreview ===
 
-// Module 11166 (SKUPreview)
+// Module 11167 (SKUPreview)
 import nativeDefault from "native" /* 575 */;
 import GlobalUtils from "GlobalUtils" /* 1255 */;
 import CollectiblesItemType from "CollectiblesItemType" /* 2113 */;
@@ -10,10 +10,10 @@ import AvatarDecorationSampleV2Default from "AvatarDecorationSampleV2" /* 9418 *
 import useShopProductItems from "useShopProductItems" /* 9432 */;
 import BundleSampleV2Default from "BundleSampleV2" /* 9467 */;
 import ProfileEffectSampleV2Default from "ProfileEffectSampleV2" /* 9469 */;
-import WishlistItemCardBase from "WishlistItemCardBase" /* 11167 */;
-import ProfileFrameSamplePreviewDefault from "ProfileFrameSamplePreview" /* 11170 */;
-import NameplateCardPreviewDefault from "NameplateCardPreview" /* 11172 */;
-import SlayerStorefrontItemCardDefault from "SlayerStorefrontItemCard" /* 11173 */;
+import WishlistItemCardBase from "WishlistItemCardBase" /* 11168 */;
+import ProfileFrameSamplePreviewDefault from "ProfileFrameSamplePreview" /* 11171 */;
+import NameplateCardPreviewDefault from "NameplateCardPreview" /* 11173 */;
+import SlayerStorefrontItemCardDefault from "SlayerStorefrontItemCard" /* 11174 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
@@ -129,7 +129,7 @@ function CollectiblesSKUPreview(sku) {
   sku = sku.sku;
   let DEFAULT_ITEM_SIZE = sku.size;
   if (DEFAULT_ITEM_SIZE === undefined) {
-    DEFAULT_ITEM_SIZE = sku(11167).DEFAULT_ITEM_SIZE;
+    DEFAULT_ITEM_SIZE = sku(11168).DEFAULT_ITEM_SIZE;
   }
   items = [sku];
   const memo = noop.useMemo(() => closure_5(sku), items);
@@ -204,7 +204,7 @@ const React5 = createStyles.createStyles((width, height) => {
   obj.premiumRiveContainer = { width, height };
   return obj;
 });
-let size = { width: fn(11167).DEFAULT_ITEM_SIZE, height: fn(11167).DEFAULT_ITEM_SIZE };
+let size = { width: fn(11168).DEFAULT_ITEM_SIZE, height: fn(11168).DEFAULT_ITEM_SIZE };
 size = fn(2);
 const result = size.fileFinishedImporting("modules/skus/native/SKUPreview.tsx");
 

@@ -1,16 +1,16 @@
-// === Module 17617: ActivityPrivacyDefaultSharingSetting ===
+// === Module 17625: ActivityPrivacyDefaultSharingSetting ===
 
-// Module 17617 (ActivityPrivacyDefaultSharingSetting)
+// Module 17625 (ActivityPrivacyDefaultSharingSetting)
 import util from "util" /* 1112 */;
 import preloaded_user_settings from "preloaded_user_settings" /* 1195 */;
 import asyncRequireImpl from "asyncRequireImpl" /* 2120 */;
 import UserSettings from "UserSettings" /* 4868 */;
 import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5257 */;
-import ActivityPrivacyUpsellUtils from "ActivityPrivacyUpsellUtils" /* 16365 */;
+import ActivityPrivacyUpsellUtils from "ActivityPrivacyUpsellUtils" /* 16366 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
-const SettingBuilders = fn(11970);
+const SettingBuilders = fn(11972);
 const radio = SettingBuilders.createRadio({
   useTitle() {
     const intl = util.intl;
@@ -55,7 +55,7 @@ const radio = SettingBuilders.createRadio({
       const obj2 = { direction: null, affectedGuildIds: null, settingName: null };
       ({ direction: obj4.direction, affectedGuildIds: obj4.affectedGuildIds } = affectedGuilds);
       obj2.settingName = activityRestrictionSettingName;
-      ActionSheetActionCreatorsDefault.openLazy(asyncRequireImpl(17618, dependencyMap.paths), "ActivityPrivacyUpsellActionSheet", obj2);
+      ActionSheetActionCreatorsDefault.openLazy(asyncRequireImpl(17626, dependencyMap.paths), "ActivityPrivacyUpsellActionSheet", obj2);
     }
   }
 });

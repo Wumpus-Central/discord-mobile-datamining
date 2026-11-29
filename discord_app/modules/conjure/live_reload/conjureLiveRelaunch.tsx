@@ -1,6 +1,6 @@
-// === Module 11484: conjureLiveRelaunch ===
+// === Module 11486: conjureLiveRelaunch ===
 
-// Module 11484 (conjureLiveRelaunch)
+// Module 11486 (conjureLiveRelaunch)
 import ConjurePlatformUtilsDefault from "ConjurePlatformUtils" /* 7727 */;
 import size from "module_2" /* 2 */;
 

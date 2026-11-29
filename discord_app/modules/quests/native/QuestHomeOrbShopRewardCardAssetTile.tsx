@@ -1,6 +1,6 @@
-// === Module 16612: QuestHomeOrbShopRewardCardAssetTile ===
+// === Module 16614: QuestHomeOrbShopRewardCardAssetTile ===
 
-// Module 16612 (QuestHomeOrbShopRewardCardAssetTile)
+// Module 16614 (QuestHomeOrbShopRewardCardAssetTile)
 import _modDef38 from "module_38" /* 38 */;
 import nativeDefault from "native" /* 575 */;
 import CollectiblesItemType from "CollectiblesItemType" /* 2113 */;
@@ -11,8 +11,8 @@ import CollectiblesProductUtils from "CollectiblesProductUtils" /* 6322 */;
 import AvatarDecorationSampleV2 from "AvatarDecorationSampleV2" /* 9418 */;
 import _modDef9419 from "module_9419" /* 9419 */;
 import CutoutableAvatarDecorationDefault from "CutoutableAvatarDecoration" /* 9420 */;
-import CollectiblesShopCardV2 from "CollectiblesShopCardV2" /* 11212 */;
-import useDefaultVariantIndex from "useDefaultVariantIndex" /* 11213 */;
+import CollectiblesShopCardV2 from "CollectiblesShopCardV2" /* 11213 */;
+import useDefaultVariantIndex from "useDefaultVariantIndex" /* 11214 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
 
@@ -39,7 +39,7 @@ function ProductPreviewInner(cardHeight) {
   let tmp = closure_15();
   const shopProductItems = cardWidth(9432).useShopProductItems(product);
   ({ firstProfileEffect, firstAvatarDecoration, firstNameplate } = shopProductItems);
-  const tmp5 = cardWidth < cardWidth(11212).COLLECTIBLES_SHOP_CARD_WIDTH || cardHeight < cardWidth(11212).COLLECTIBLES_SHOP_CARD_HEIGHT;
+  const tmp5 = cardWidth < cardWidth(11213).COLLECTIBLES_SHOP_CARD_WIDTH || cardHeight < cardWidth(11213).COLLECTIBLES_SHOP_CARD_HEIGHT;
   dependencyMap = tmp5;
   items = [cardHeight, cardWidth, tmp5];
   const memo = noop.useMemo(() => {
@@ -69,15 +69,15 @@ function ProductPreviewInner(cardHeight) {
     return closure_7(cardHeight(9467), obj2);
   } else if (product.skuId === EXTERNAL_PRODUCT_SKU_IDS.ORB_PROFILE_BADGE) {
     const obj3 = { source: null, style: null };
-    const obj4 = { uri: cardHeight(11235) };
+    const obj4 = { uri: cardHeight(11236) };
     obj3.source = obj4;
     obj3.style = tmp.externalProductImage;
     return closure_7(cardHeight(5730), obj3);
   } else {
     const ALL = cardWidth(1074).FractionalPremiumSKUsSets.ALL;
     if (ALL.has(product.skuId)) {
-      size = { skuId: product.skuId, width: cardWidth(11236).FRACTIONAL_NITRO_COIN_SIZE.CARD, height: cardWidth(11236).FRACTIONAL_NITRO_COIN_SIZE.CARD };
-      return closure_7(cardWidth(11236).FractionalNitroCoinIllustration, size);
+      size = { skuId: product.skuId, width: cardWidth(11237).FRACTIONAL_NITRO_COIN_SIZE.CARD, height: cardWidth(11237).FRACTIONAL_NITRO_COIN_SIZE.CARD };
+      return closure_7(cardWidth(11237).FractionalNitroCoinIllustration, size);
     } else {
       const first = memo(product.items, 1)[0];
       let type;
@@ -120,7 +120,7 @@ function ProductPreviewInner(cardHeight) {
             prop = memo.profileFramePreviewWidth;
           }
           if (prop == null) {
-            prop = cardWidth(11212).COLLECTIBLES_SHOP_CARD_WIDTH - PX_32;
+            prop = cardWidth(11213).COLLECTIBLES_SHOP_CARD_WIDTH - PX_32;
           }
           obj10.previewWidth = prop;
           let prop1;
@@ -132,13 +132,13 @@ function ProductPreviewInner(cardHeight) {
           }
           obj10.previewHeight = prop1;
           obj10.profileBackgroundColor = cardHeight(575).colors.BACKGROUND_BASE_LOW;
-          obj9.children = closure_7(cardHeight(11170), obj10);
+          obj9.children = closure_7(cardHeight(11171), obj10);
           return closure_7(tmp15, obj9);
         }
         profileFrameContainer = tmp.profileFrameContainer;
       } else if (cardWidth(2113).CollectiblesItemType.NAMEPLATE === type) {
         const obj11 = { item: first };
-        return closure_7(cardHeight(11172), obj11);
+        return closure_7(cardHeight(11173), obj11);
       } else {
         return null;
       }
@@ -152,7 +152,7 @@ const EXTERNAL_PRODUCT_SKU_IDS = fn(1073).EXTERNAL_PRODUCT_SKU_IDS;
 const jsxProd = fn(21);
 ({ jsx: metroImportDefault, jsxs: closure_8 } = jsxProd);
 let c9 = 100;
-const diff = fn(11212).COLLECTIBLES_SHOP_CARD_HEIGHT - 2 * nativeDefault.space.PX_16;
+const diff = fn(11213).COLLECTIBLES_SHOP_CARD_HEIGHT - 2 * nativeDefault.space.PX_16;
 const PX_32 = nativeDefault.space.PX_32;
 let closure_12 = 2 * nativeDefault.space.PX_16;
 let createStyles = fn(5043);

@@ -1,6 +1,6 @@
-// === Module 13647: getChatPlaceholderRowHeight ===
+// === Module 13648: getChatPlaceholderRowHeight ===
 
-// Module 13647 (getChatPlaceholderRowHeight)
+// Module 13648 (getChatPlaceholderRowHeight)
 import nativeDefault from "native" /* 575 */;
 
 const PX_24 = nativeDefault.space.PX_24;

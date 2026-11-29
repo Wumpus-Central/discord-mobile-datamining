@@ -1,6 +1,6 @@
-// === Module 19211: ChannelSettingsEditForumTag ===
+// === Module 19222: ChannelSettingsEditForumTag ===
 
-// Module 19211 (ChannelSettingsEditForumTag)
+// Module 19222 (ChannelSettingsEditForumTag)
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1112 */;
 import actions_AlertActionCreatorsDefault from "actions/AlertActionCreators" /* 6047 */;
@@ -214,7 +214,7 @@ export default function ChannelSettingsEditForumTag(channelId) {
       };
       setOptions(obj);
     } else {
-      setOptions({ headerRight: "top" });
+      setOptions({ headerRight: "isArray" });
     }
   }, items5);
   const obj5 = { style: tmp.container, children: null };

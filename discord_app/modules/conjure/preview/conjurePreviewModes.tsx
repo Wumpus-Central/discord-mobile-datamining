@@ -1,6 +1,6 @@
-// === Module 11467: conjurePreviewModes ===
+// === Module 11469: conjurePreviewModes ===
 
-// Module 11467 (conjurePreviewModes)
+// Module 11469 (conjurePreviewModes)
 import ConjureProjectTypes from "ConjureProjectTypes" /* 6935 */;
 import conjurePreviewFrameSurfaces from "conjurePreviewFrameSurfaces" /* 7678 */;
 import size from "module_2" /* 2 */;

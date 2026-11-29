@@ -1,6 +1,6 @@
-// === Module 16879: AppearanceSetting ===
+// === Module 16887: AppearanceSetting ===
 
-// Module 16879 (AppearanceSetting)
+// Module 16887 (AppearanceSetting)
 import initialize from "initialize" /* 504 */;
 import util from "util" /* 1112 */;
 import ClientThemesUtils from "ClientThemesUtils" /* 1239 */;
@@ -39,14 +39,14 @@ function useAppearanceSettingTrailing() {
   }
 }
 const ActiveThemeType = fn(1194).ActiveThemeType;
-const SettingBuilders = fn(11970);
+const SettingBuilders = fn(11972);
 const route = SettingBuilders.createRoute({
   useTitle() {
     const intl = util.intl;
     return intl.string(util.t["iHH+ky"]);
   },
   parent: null,
-  IconComponent: fn(16880).PaintPaletteIcon,
+  IconComponent: fn(16888).PaintPaletteIcon,
   useTrailing: useAppearanceSettingTrailing,
   screen: {
     route: fn(1071).UserSettingsSections.APPEARANCE,

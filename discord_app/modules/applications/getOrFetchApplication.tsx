@@ -1,6 +1,6 @@
-// === Module 12300: getOrFetchApplication ===
+// === Module 12301: getOrFetchApplication ===
 
-// Module 12300 (getOrFetchApplication)
+// Module 12301 (getOrFetchApplication)
 import ApplicationActionCreators from "ApplicationActionCreators" /* 6971 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import ApplicationStore from "ApplicationStore" /* 2165 */;
@@ -17,7 +17,7 @@ let closure_4 = async function _getOrFetchApplication(arg0) {
       const obj3 = { value, done: true };
       return obj3;
     } else {
-      return { value: "HermesInternal", done: null };
+      return { value: "JSON", done: "JSON" };
     }
   } else {
     try {

@@ -1,11 +1,11 @@
-// === Module 19588: VoicePanelChatButton ===
+// === Module 19597: VoicePanelChatButton ===
 
-// Module 19588 (VoicePanelChatButton)
+// Module 19597 (VoicePanelChatButton)
 import nativeDefault from "native" /* 575 */;
 import NativeViewDefault from "NativeView" /* 7055 */;
 import ChatIcon from "ChatIcon" /* 7137 */;
-import trackVoicePanelTabOpened from "trackVoicePanelTabOpened" /* 18210 */;
-import CircleWithCutoutDefault from "CircleWithCutout" /* 19589 */;
+import trackVoicePanelTabOpened from "trackVoicePanelTabOpened" /* 18218 */;
+import CircleWithCutoutDefault from "CircleWithCutout" /* 19598 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;

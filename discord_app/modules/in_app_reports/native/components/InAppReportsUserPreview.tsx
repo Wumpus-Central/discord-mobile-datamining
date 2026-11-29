@@ -1,6 +1,6 @@
-// === Module 14562: InAppReportsUserPreview ===
+// === Module 14563: InAppReportsUserPreview ===
 
-// Module 14562 (InAppReportsUserPreview)
+// Module 14563 (InAppReportsUserPreview)
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1112 */;
 import native from "native" /* 1186 */;
@@ -33,7 +33,7 @@ export default function UserPreview(user) {
   const items1 = [tmp.userContainer, { borderColor: ColorUtils.hexWithOpacity(tmp.borderColor.color, 0.08) }];
   obj4.style = items1;
   const hexWithOpacityResult = ColorUtils.hexWithOpacity(tmp.borderColor.color, 0.08);
-  const items2 = [React3(native.Avatar, { size: native.AvatarSizes.LARGE_48, user, guildId: "Array" }), ];
+  const items2 = [React3(native.Avatar, { size: native.AvatarSizes.LARGE_48, user, guildId: "t" }), ];
   const obj6 = { style: tmp.userProfileInfo, children: null };
   let tmp7Result = null != user.globalName;
   if (tmp7Result) {

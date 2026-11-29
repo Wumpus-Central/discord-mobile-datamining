@@ -1,10 +1,10 @@
-// === Module 15016: LibraryApplicationStatisticsActionCreators ===
+// === Module 15017: LibraryApplicationStatisticsActionCreators ===
 
-// Module 15016 (LibraryApplicationStatisticsActionCreators)
+// Module 15017 (LibraryApplicationStatisticsActionCreators)
 import DurationsDefault from "Durations" /* 1088 */;
 import HTTPUtils from "HTTPUtils" /* 1285 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
-import LibraryApplicationStatisticsStore from "LibraryApplicationStatisticsStore" /* 15015 */;
+import LibraryApplicationStatisticsStore from "LibraryApplicationStatisticsStore" /* 15016 */;
 
 require = fn;
 let closure_7 = async function _fetchActivityStatistics() {
@@ -18,7 +18,7 @@ let closure_7 = async function _fetchActivityStatistics() {
       const obj2 = { value, done: true };
       return obj2;
     } else {
-      return { value: "HermesInternal", done: null };
+      return { value: "JSON", done: "JSON" };
     }
   } else {
     try {

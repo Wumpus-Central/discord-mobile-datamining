@@ -1,6 +1,6 @@
-// === Module 9895: QuestActionCreators ===
+// === Module 9896: QuestActionCreators ===
 
-// Module 9895 (QuestActionCreators)
+// Module 9896 (QuestActionCreators)
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import DurationsDefault from "Durations" /* 1088 */;
 import discord_common_AnalyticsUtils from "discord_common/AnalyticsUtils" /* 1264 */;
@@ -11,11 +11,11 @@ import QuestTypes from "QuestTypes" /* 6874 */;
 import AdCreativeType from "AdCreativeType" /* 6878 */;
 import QuestDataUtils from "QuestDataUtils" /* 8362 */;
 import AdDecisionUtils from "AdDecisionUtils" /* 8364 */;
-import captureAdUserAction from "captureAdUserAction" /* 9858 */;
-import captureAdUserActionTypes from "captureAdUserActionTypes" /* 9862 */;
-import VirtualCurrencyUtils from "VirtualCurrencyUtils" /* 9896 */;
-import EarnedDecisionRoundtripTrackerDefault from "EarnedDecisionRoundtripTracker" /* 9920 */;
-import QuestHomeHeroSharedAdRefreshExperiment2 from "QuestHomeHeroSharedAdRefreshExperiment" /* 9921 */;
+import captureAdUserAction from "captureAdUserAction" /* 9859 */;
+import captureAdUserActionTypes from "captureAdUserActionTypes" /* 9863 */;
+import VirtualCurrencyUtils from "VirtualCurrencyUtils" /* 9897 */;
+import EarnedDecisionRoundtripTrackerDefault from "EarnedDecisionRoundtripTracker" /* 9921 */;
+import QuestHomeHeroSharedAdRefreshExperiment2 from "QuestHomeHeroSharedAdRefreshExperiment" /* 9922 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import AdDeliveryStore from "AdDeliveryStore" /* 8363 */;
 import ExpandedGuildFolderStore from "ExpandedGuildFolderStore" /* 6165 */;
@@ -36,7 +36,7 @@ let closure_17 = async function _manuallyStartConsoleQuest(arg0) {
       const obj3 = { value, done: true };
       return obj3;
     } else {
-      return { value: "HermesInternal", done: null };
+      return { value: "JSON", done: "JSON" };
     }
   } else {
     try {
@@ -64,7 +64,7 @@ let closure_17 = async function _manuallyStartConsoleQuest(arg0) {
           closure_131_4 = undefined;
           c7 = 1;
           c8 = 1;
-          return { value: "Path", done: true };
+          return { value: "formatToPlainString", done: true };
         }
       } else if (1 === tmp7) {
         if (arg0 === 1) {
@@ -173,7 +173,7 @@ let closure_18 = async function _manualStopConsoleQuest(arg0) {
       const obj2 = { value, done: true };
       return obj2;
     } else {
-      return { value: "HermesInternal", done: null };
+      return { value: "JSON", done: "JSON" };
     }
   } else {
     try {
@@ -203,7 +203,7 @@ let closure_18 = async function _manualStopConsoleQuest(arg0) {
         return obj;
       } else {
         c1 = 3;
-        return { value: "HermesInternal", done: null };
+        return { value: "JSON", done: "JSON" };
       }
     } catch (tmp9) {
       c1 = tmp;
@@ -222,7 +222,7 @@ let closure_19 = async function _resetRecentQuestCompletions() {
       const obj2 = { value, done: true };
       return obj2;
     } else {
-      return { value: "HermesInternal", done: null };
+      return { value: "JSON", done: "JSON" };
     }
   } else {
     try {
@@ -252,7 +252,7 @@ let closure_19 = async function _resetRecentQuestCompletions() {
         return obj;
       } else {
         c0 = 3;
-        return { value: "HermesInternal", done: null };
+        return { value: "JSON", done: "JSON" };
       }
     } catch (tmp8) {
       c0 = tmp;
@@ -281,7 +281,7 @@ let closure_21 = async function _fetchCurrentQuests() {
       const obj3 = { value, done: true };
       return obj3;
     } else {
-      return { value: "HermesInternal", done: null };
+      return { value: "JSON", done: "JSON" };
     }
   } else {
     try {
@@ -404,7 +404,7 @@ let closure_22 = async function _sendHeartbeat(arg0) {
       const obj2 = { value, done: true };
       return obj2;
     } else {
-      return { value: "HermesInternal", done: null };
+      return { value: "JSON", done: "JSON" };
     }
   } else {
     try {
@@ -435,7 +435,7 @@ let closure_22 = async function _sendHeartbeat(arg0) {
           closure_130_6 = undefined;
           c6 = 1;
           c7 = 1;
-          return { value: "Path", done: true };
+          return { value: "formatToPlainString", done: true };
         }
       } else if (1 === tmp7) {
         if (arg0 === 1) {
@@ -526,7 +526,7 @@ let closure_24 = async function _enrollInQuest(arg0, arg1) {
         const obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "HermesInternal", done: null };
+        return { value: "JSON", done: "JSON" };
       }
     } else {
       try {
@@ -635,7 +635,7 @@ let closure_26 = async function _trackClaimQuestReward(arg0) {
       const obj2 = { value, done: true };
       return obj2;
     } else {
-      return { value: "HermesInternal", done: null };
+      return { value: "JSON", done: "JSON" };
     }
   } else {
     try {
@@ -716,7 +716,7 @@ let closure_27 = async function _performClaimQuestReward() {
         const obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "HermesInternal", done: null };
+        return { value: "JSON", done: "JSON" };
       }
     } else {
       try {
@@ -820,7 +820,7 @@ let closure_28 = async function _fetchQuestRewardCode() {
         const obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "HermesInternal", done: null };
+        return { value: "JSON", done: "JSON" };
       }
     } else {
       try {
@@ -904,7 +904,7 @@ let closure_29 = async function _dismissQuestContent() {
         const obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "HermesInternal", done: null };
+        return { value: "JSON", done: "JSON" };
       }
     } else {
       try {
@@ -1004,7 +1004,7 @@ let closure_30 = async function _completeQuestPreview(arg0) {
       const obj2 = { value, done: true };
       return obj2;
     } else {
-      return { value: "HermesInternal", done: null };
+      return { value: "JSON", done: "JSON" };
     }
   } else {
     try {
@@ -1030,7 +1030,7 @@ let closure_30 = async function _completeQuestPreview(arg0) {
           closure_130_2 = undefined;
           c6 = 1;
           c7 = 1;
-          return { value: "Path", done: true };
+          return { value: "formatToPlainString", done: true };
         }
       } else if (1 === tmp7) {
         if (arg0 === 1) {
@@ -1162,7 +1162,7 @@ let closure_33 = async function _fetchClaimedQuests() {
       const obj2 = { value, done: true };
       return obj2;
     } else {
-      return { value: "HermesInternal", done: null };
+      return { value: "JSON", done: "JSON" };
     }
   } else {
     try {
@@ -1551,7 +1551,7 @@ let closure_34 = async function _fetchQuestToDeliver(arg0) {
     }
     closure_134_0(closure_134_2[33]);
   }
-  await "HermesInternal";
+  await "JSON";
   const folderExpanded = tmp3;
   closure_133_0 = closure_0;
   closure_133_1 = closure_1;
@@ -1560,7 +1560,7 @@ let closure_34 = async function _fetchQuestToDeliver(arg0) {
     flag = false;
   }
   closure_133_2 = flag;
-  return "Path";
+  return "formatToPlainString";
 };
 let closure_35 = async function _fetchEarnedQuestToDeliver(arg0) {
   closure_0 = arg0;
@@ -1579,7 +1579,7 @@ let closure_35 = async function _fetchEarnedQuestToDeliver(arg0) {
         const obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "HermesInternal", done: null };
+        return { value: "JSON", done: "JSON" };
       }
     } else {
       try {
@@ -1743,7 +1743,7 @@ let closure_36 = async function _updateVideoProgress() {
         const obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "HermesInternal", done: null };
+        return { value: "JSON", done: "JSON" };
       }
     } else {
       try {
@@ -1786,7 +1786,7 @@ let closure_36 = async function _updateVideoProgress() {
           return obj;
         } else {
           c3 = 3;
-          return { value: "HermesInternal", done: null };
+          return { value: "JSON", done: "JSON" };
         }
       } catch (tmp6) {
         c3 = tmp;
@@ -1806,7 +1806,7 @@ let closure_37 = async function _fetchVideoTranscript(arg0) {
       const obj = { value, done: true };
       return obj;
     } else {
-      return { value: "HermesInternal", done: null };
+      return { value: "JSON", done: "JSON" };
     }
   } else {
     try {
@@ -1833,7 +1833,7 @@ let closure_37 = async function _fetchVideoTranscript(arg0) {
           closure_130_3 = undefined;
           c6 = 1;
           c7 = 1;
-          return { value: "Path", done: true };
+          return { value: "formatToPlainString", done: true };
         }
       } else {
         if (1 === tmp7) {
@@ -1921,7 +1921,7 @@ let closure_39 = async function _fetchQuestPreview() {
         const obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "HermesInternal", done: null };
+        return { value: "JSON", done: "JSON" };
       }
     } else {
       try {
@@ -2001,7 +2001,7 @@ let closure_41 = async function _fetchQuestHomeHero() {
       const obj3 = { value, done: true };
       return obj3;
     } else {
-      return { value: "HermesInternal", done: null };
+      return { value: "JSON", done: "JSON" };
     }
   } else {
     try {
@@ -2037,14 +2037,14 @@ let closure_41 = async function _fetchQuestHomeHero() {
                   AdDecisionUtils;
                 }
                 c7 = 3;
-                return { value: "HermesInternal", done: null };
+                return { value: "JSON", done: "JSON" };
               } else {
                 const lastFetchedQuestHomeHero = fetchingAdToDeliverByPlacement.getLastFetchedQuestHomeHero();
                 if (null != lastFetchedQuestHomeHero) {
                   const _Date2 = Date;
                   if (Date.now() - lastFetchedQuestHomeHero <= closure_2_40) {
                     c7 = 3;
-                    return { value: "HermesInternal", done: null };
+                    return { value: "JSON", done: "JSON" };
                   }
                 }
               }
@@ -2262,7 +2262,7 @@ let closure_42 = async function _fetchQuestHomeHeroPreview(arg0) {
       const obj3 = { value, done: true };
       return obj3;
     } else {
-      return { value: "HermesInternal", done: null };
+      return { value: "JSON", done: "JSON" };
     }
   } else {
     try {
@@ -2432,7 +2432,7 @@ let closure_42 = async function _fetchQuestHomeHeroPreview(arg0) {
         closure_132_1(closure_132_2[12]).dispatch(obj12);
         c6 = 0;
         c8 = 3;
-        return { value: "HermesInternal", done: null };
+        return { value: "JSON", done: "JSON" };
       }
     } catch (tmp74) {
       closure_5 = tmp74;
@@ -2456,7 +2456,7 @@ let closure_44 = async function _trackClaimQuestSeriesReward(arg0) {
       const obj2 = { value, done: true };
       return obj2;
     } else {
-      return { value: "HermesInternal", done: null };
+      return { value: "JSON", done: "JSON" };
     }
   } else {
     try {
@@ -2538,7 +2538,7 @@ let closure_45 = async function _performClaimQuestSeriesReward() {
         const obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "HermesInternal", done: null };
+        return { value: "JSON", done: "JSON" };
       }
     } else {
       try {
@@ -2656,7 +2656,7 @@ let closure_45 = async function _performClaimQuestSeriesReward() {
     }
   })();
 };
-const getVisibleGuildIdsMethod = fn(9860).getVisibleGuildIdsMethod;
+const getVisibleGuildIdsMethod = fn(9861).getVisibleGuildIdsMethod;
 const FetchStatus = fn(8377).FetchStatus;
 const QuestConstants = fn(6871);
 ({ ORBS_INTRO_QUEST_ID: closure_12, QuestsExperimentLocations: map1 } = QuestConstants);
@@ -2831,7 +2831,7 @@ export function fetchQuestToDeliver() {
   }
   return applyArgumentsResult;
 }
-export const clearQuestAdDecision = fn(9925).clearQuestAdDecision;
+export const clearQuestAdDecision = fn(9926).clearQuestAdDecision;
 export function fetchEarnedQuestToDeliver() {
   const self = this;
   const apply = closure_35.apply;

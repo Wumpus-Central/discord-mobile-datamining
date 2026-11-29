@@ -1,6 +1,6 @@
-// === Module 11686: PremiumGiftSuccess ===
+// === Module 11688: PremiumGiftSuccess ===
 
-// Module 11686 (PremiumGiftSuccess)
+// Module 11688 (PremiumGiftSuccess)
 import nativeDefault from "native" /* 575 */;
 import dismissible_content from "dismissible_content" /* 4876 */;
 import DismissibleContentUtils from "DismissibleContentUtils" /* 4877 */;

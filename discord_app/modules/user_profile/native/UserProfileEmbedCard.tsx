@@ -1,6 +1,6 @@
-// === Module 11981: UserProfileEmbedCard ===
+// === Module 11983: UserProfileEmbedCard ===
 
-// Module 11981 (UserProfileEmbedCard)
+// Module 11983 (UserProfileEmbedCard)
 import UserSettings from "UserSettings" /* 4868 */;
 import useDisplayProfile from "useDisplayProfile" /* 6162 */;
 import NicknameUtilsDefault from "NicknameUtils" /* 6807 */;

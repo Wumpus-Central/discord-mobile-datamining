@@ -1,6 +1,6 @@
-// === Module 18030: InterestGuildProfileSheetLayout ===
+// === Module 18038: InterestGuildProfileSheetLayout ===
 
-// Module 18030 (InterestGuildProfileSheetLayout)
+// Module 18038 (InterestGuildProfileSheetLayout)
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/waterwheels/interest/native/InterestGuildProfileSheetLayout.tsx");

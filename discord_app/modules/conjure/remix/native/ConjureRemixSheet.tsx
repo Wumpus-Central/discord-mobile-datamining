@@ -1,13 +1,13 @@
-// === Module 11451: ConjureRemixSheet ===
+// === Module 11452: ConjureRemixSheet ===
 
-// Module 11451 (ConjureRemixSheet)
+// Module 11452 (ConjureRemixSheet)
 import nativeDefault from "native" /* 575 */;
 import ActionSheetActionCreators from "ActionSheetActionCreators" /* 5257 */;
 import TableRowIcon from "TableRowIcon" /* 6155 */;
 import AppsIcon from "AppsIcon" /* 7172 */;
-import ConjureRemix from "ConjureRemix" /* 11453 */;
-import conjureCopyDefaultNameDefault from "conjureCopyDefaultName" /* 11455 */;
-import ConjureServerPickerSheetDefault from "ConjureServerPickerSheet" /* 11464 */;
+import ConjureRemix from "ConjureRemix" /* 11454 */;
+import conjureCopyDefaultNameDefault from "conjureCopyDefaultName" /* 11456 */;
+import ConjureServerPickerSheetDefault from "ConjureServerPickerSheet" /* 11466 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
@@ -133,7 +133,7 @@ export default function ConjureRemixSheet(project) {
         const obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "HermesInternal", done: null };
+        return { value: "JSON", done: "JSON" };
       }
     } else {
       try {
@@ -202,11 +202,11 @@ export default function ConjureRemixSheet(project) {
                 if (tmp85 != closure_129_0) {
                   if (closure_129_1.ok) {
                     c4 = 3;
-                    return { value: "HermesInternal", done: null };
+                    return { value: "JSON", done: "JSON" };
                   } else {
                     _var(tmp2[19]).presentError(closure_129_1.message);
                     if (!closure_129_1.kept) {
-                      const conjureRemixLeave = _var(tmp2[20]).requestConjureRemixLeave(closure_129_0);
+                      const conjureProjectLeave = _var(tmp2[20]).requestConjureProjectLeave(closure_129_0, { type: "remix_not_created" });
                       const obj9 = _var(tmp2[20]);
                     }
                     c4 = 3;

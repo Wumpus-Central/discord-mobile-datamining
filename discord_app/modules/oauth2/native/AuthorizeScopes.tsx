@@ -1,6 +1,6 @@
-// === Module 14733: AuthorizeScopes ===
+// === Module 14734: AuthorizeScopes ===
 
-// Module 14733 (AuthorizeScopes)
+// Module 14734 (AuthorizeScopes)
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1112 */;
 import noop from "module_19" /* 19 */;

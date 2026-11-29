@@ -1,6 +1,6 @@
-// === Module 17388: NativePhoenixLaunchModule ===
+// === Module 17396: NativePhoenixLaunchModule ===
 
-// Module 17388 (NativePhoenixLaunchModule)
+// Module 17396 (NativePhoenixLaunchModule)
 import _mod17 from "module_17" /* 17 */;
 import size from "module_2" /* 2 */;
 

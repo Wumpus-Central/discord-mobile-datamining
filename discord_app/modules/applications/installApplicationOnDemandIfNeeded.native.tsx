@@ -1,6 +1,6 @@
-// === Module 10111: installApplicationOnDemandIfNeeded ===
+// === Module 10112: installApplicationOnDemandIfNeeded ===
 
-// Module 10111 (installApplicationOnDemandIfNeeded)
+// Module 10112 (installApplicationOnDemandIfNeeded)
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import ApplicationRecord from "ApplicationRecord" /* 2143 */;
 import ApplicationStore from "ApplicationStore" /* 2165 */;
@@ -17,7 +17,7 @@ let closure_6 = async function _installApplicationOnDemandIfNeeded(arg0) {
       const obj2 = { value, done: true };
       return obj2;
     } else {
-      return { value: "HermesInternal", done: null };
+      return { value: "JSON", done: "JSON" };
     }
   } else {
     try {
@@ -44,7 +44,7 @@ let closure_6 = async function _installApplicationOnDemandIfNeeded(arg0) {
           closure_129_7 = undefined;
           c3 = 1;
           c4 = 1;
-          return { value: "Path", done: true };
+          return { value: "formatToPlainString", done: true };
         }
       } else {
         if (1 === tmp5) {
@@ -106,7 +106,7 @@ let closure_6 = async function _installApplicationOnDemandIfNeeded(arg0) {
           const clientId = arg0;
           closure_1_0(5228).dismissKeyboard();
           let obj = closure_1_0(5228);
-          closure_1_0(10112).openOAuth2Modal({
+          closure_1_0(10113).openOAuth2Modal({
             clientId,
             integrationType,
             scopes,

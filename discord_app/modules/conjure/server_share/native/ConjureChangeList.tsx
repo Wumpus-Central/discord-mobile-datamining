@@ -1,6 +1,6 @@
-// === Module 18519: ConjureChangeList ===
+// === Module 18851: ConjureChangeList ===
 
-// Module 18519 (ConjureChangeList)
+// Module 18851 (ConjureChangeList)
 import nativeDefault from "native" /* 575 */;
 import _modDef4245 from "module_4245" /* 4245 */;
 import Text_Text from "Text/Text" /* 5634 */;
@@ -13,7 +13,7 @@ require = fn;
 const View = fn(17).View;
 const jsxProd = fn(21);
 ({ jsx: closure_4, jsxs: hasOwnProperty } = jsxProd);
-let obj = { bots: fn(12278).RobotIcon, channels: fn(7172).AppsIcon, test_app: fn(17215).BeakerIcon, profile_widget: fn(7925).IdCardIcon, overlay: fn(7756).GameControllerIcon, automod: fn(10079).ShieldIcon, collaboration: fn(7155).GroupIcon, only_you: fn(12417).UserIcon, location: fn(11495).MagicWandIcon, server: fn(11446).ServerIcon, settings: fn(10455).SettingsIcon };
+let obj = { bots: fn(12279).RobotIcon, channels: fn(7172).AppsIcon, test_app: fn(17223).BeakerIcon, profile_widget: fn(7925).IdCardIcon, overlay: fn(7756).GameControllerIcon, automod: fn(10080).ShieldIcon, collaboration: fn(7155).GroupIcon, only_you: fn(12418).UserIcon, location: fn(11497).MagicWandIcon, server: fn(11447).ServerIcon, settings: fn(10456).SettingsIcon };
 const createStyles = fn(5043);
 let obj3 = { box: { padding: nativeDefault.space.PX_12, borderRadius: nativeDefault.radii.sm, backgroundColor: nativeDefault.colors.BACKGROUND_MOD_SUBTLE }, rowText: { flex: 1 } };
 let closure_7 = createStyles.createStyles(obj3);

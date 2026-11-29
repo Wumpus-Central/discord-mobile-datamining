@@ -1,10 +1,10 @@
-// === Module 12001: useConjureProjectLinkEmbeds ===
+// === Module 12003: useConjureProjectLinkEmbeds ===
 
-// Module 12001 (useConjureProjectLinkEmbeds)
-import conjureMessageAuthors from "conjureMessageAuthors" /* 11561 */;
-import conjureProjectLinkCard2 from "conjureProjectLinkCard" /* 12003 */;
-import conjureSharedProjectHome from "conjureSharedProjectHome" /* 12006 */;
-import loadConjureSharedProjectDefault from "loadConjureSharedProject" /* 12010 */;
+// Module 12003 (useConjureProjectLinkEmbeds)
+import conjureMessageAuthors from "conjureMessageAuthors" /* 11563 */;
+import conjureProjectLinkCard2 from "conjureProjectLinkCard" /* 12005 */;
+import conjureSharedProjectHome from "conjureSharedProjectHome" /* 12008 */;
+import loadConjureSharedProjectDefault from "loadConjureSharedProject" /* 12012 */;
 import noop from "module_19" /* 19 */;
 import AccessibilityStore from "AccessibilityStore" /* 5044 */;
 import ApplicationStore from "ApplicationStore" /* 2165 */;
@@ -14,7 +14,7 @@ import GuildStore from "GuildStore" /* 4914 */;
 import PermissionStore from "PermissionStore" /* 4975 */;
 import UserStore from "UserStore" /* 1387 */;
 import ConjureProjectStore from "ConjureProjectStore" /* 6934 */;
-import ConjureSharedProjectStore from "ConjureSharedProjectStore" /* 12002 */;
+import ConjureSharedProjectStore from "ConjureSharedProjectStore" /* 12004 */;
 
 const require = globalThis.__r;
 

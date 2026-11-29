@@ -1,6 +1,6 @@
-// === Module 17588: SafetyGuildSettingMessageRequests ===
+// === Module 17596: SafetyGuildSettingMessageRequests ===
 
-// Module 17588 (SafetyGuildSettingMessageRequests)
+// Module 17596 (SafetyGuildSettingMessageRequests)
 import util from "util" /* 1112 */;
 import UserSettings from "UserSettings" /* 4868 */;
 import AlertActionCreatorsDefault from "AlertActionCreators" /* 6046 */;
@@ -8,10 +8,10 @@ import common_AlertDefault from "common/Alert" /* 6118 */;
 import AgeVerificationAnalyticsUtils from "AgeVerificationAnalyticsUtils" /* 6828 */;
 import UserSettingsUtils from "UserSettingsUtils" /* 7351 */;
 import AgeVerificationActionCreatorsDefault from "AgeVerificationActionCreators" /* 7870 */;
-import useParentalControlSettings from "useParentalControlSettings" /* 16330 */;
-import DefultGuildsRestrictedSetting from "DefultGuildsRestrictedSetting" /* 17581 */;
-import useShouldDisableMessageRequestSettings from "useShouldDisableMessageRequestSettings" /* 17589 */;
-import DefaultDMSettingsExperiment from "DefaultDMSettingsExperiment" /* 17590 */;
+import useParentalControlSettings from "useParentalControlSettings" /* 16331 */;
+import DefultGuildsRestrictedSetting from "DefultGuildsRestrictedSetting" /* 17589 */;
+import useShouldDisableMessageRequestSettings from "useShouldDisableMessageRequestSettings" /* 17597 */;
+import DefaultDMSettingsExperiment from "DefaultDMSettingsExperiment" /* 17598 */;
 import GuildStore from "GuildStore" /* 4914 */;
 
 require = fn;
@@ -44,10 +44,10 @@ function showMessageRequestRestrictionModal(arg0) {
   };
   AlertActionCreatorsDefault.show(obj2);
 }
-const UserSettingsSafetySelectedGuildStore = fn(17578);
+const UserSettingsSafetySelectedGuildStore = fn(17586);
 ({ getSelectedGuildId: closure_4, useUserSafetySettingsSelectedGuildStore: hasOwnProperty } = UserSettingsSafetySelectedGuildStore);
-let closure_6 = fn(11971).GUILD_SELECT_ALL_SERVERS_OPTION_ID;
-const SettingBuilders = fn(11970);
+let closure_6 = fn(11973).GUILD_SELECT_ALL_SERVERS_OPTION_ID;
+const SettingBuilders = fn(11972);
 const toggle = SettingBuilders.createToggle({
   useTitle() {
     const intl = util.intl;

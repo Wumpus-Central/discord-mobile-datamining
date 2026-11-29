@@ -1,6 +1,6 @@
-// === Module 11369: ActivityStatusIcon ===
+// === Module 11370: ActivityStatusIcon ===
 
-// Module 11369 (ActivityStatusIcon)
+// Module 11370 (ActivityStatusIcon)
 import noop from "module_19" /* 19 */;
 
 const jsx = fn(21).jsx;

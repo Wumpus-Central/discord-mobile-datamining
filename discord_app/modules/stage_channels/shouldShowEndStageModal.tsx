@@ -1,6 +1,6 @@
-// === Module 10316: shouldShowEndStageModal ===
+// === Module 10317: shouldShowEndStageModal ===
 
-// Module 10316 (shouldShowEndStageModal)
+// Module 10317 (shouldShowEndStageModal)
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
 import StageChannelParticipantStore from "StageChannelParticipantStore" /* 6812 */;
 import StageChannelRoleStore from "StageChannelRoleStore" /* 6853 */;

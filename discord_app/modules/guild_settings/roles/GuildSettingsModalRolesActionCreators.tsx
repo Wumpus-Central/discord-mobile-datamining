@@ -1,6 +1,6 @@
-// === Module 20113: GuildSettingsModalRolesActionCreators ===
+// === Module 20122: GuildSettingsModalRolesActionCreators ===
 
-// Module 20113 (GuildSettingsModalRolesActionCreators)
+// Module 20122 (GuildSettingsModalRolesActionCreators)
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 
@@ -26,7 +26,7 @@ let closure_6 = async function _updateGuildRole(arg0) {
       const obj2 = { value, done: true };
       return obj2;
     } else {
-      return { value: "HermesInternal", done: null };
+      return { value: "JSON", done: "JSON" };
     }
   } else {
     try {
@@ -53,7 +53,7 @@ let closure_6 = async function _updateGuildRole(arg0) {
           closure_130_7 = undefined;
           c4 = 1;
           c5 = 1;
-          return { value: "Path", done: true };
+          return { value: "formatToPlainString", done: true };
         }
       } else if (1 === tmp5) {
         if (arg0 === 1) {

@@ -1,11 +1,11 @@
-// === Module 12376: prefetchGameOrganizationAccountLinkState ===
+// === Module 12377: prefetchGameOrganizationAccountLinkState ===
 
-// Module 12376 (prefetchGameOrganizationAccountLinkState)
+// Module 12377 (prefetchGameOrganizationAccountLinkState)
 import ApplicationActionCreatorsDefault from "ApplicationActionCreators" /* 6971 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import ApplicationStore from "ApplicationStore" /* 2165 */;
 import AuthorizedAppsStore from "AuthorizedAppsStore" /* 6389 */;
-import GameOrganizationInviteStore from "GameOrganizationInviteStore" /* 11924 */;
+import GameOrganizationInviteStore from "GameOrganizationInviteStore" /* 11926 */;
 
 const require = fn;
 let closure_9 = async function _prefetchGameOrganizationAccountLinkState(arg0) {
@@ -19,7 +19,7 @@ let closure_9 = async function _prefetchGameOrganizationAccountLinkState(arg0) {
       const obj3 = { value, done: true };
       return obj3;
     } else {
-      return { value: "HermesInternal", done: null };
+      return { value: "JSON", done: "JSON" };
     }
   } else {
     try {
@@ -59,7 +59,7 @@ let closure_9 = async function _prefetchGameOrganizationAccountLinkState(arg0) {
       } else if (1 === tmp7) {
         c4 = 0;
         c6 = 3;
-        return { value: "HermesInternal", done: null };
+        return { value: "JSON", done: "JSON" };
       } else if (arg0 === 1) {
         c6 = 3;
         throw value;
@@ -96,7 +96,7 @@ let closure_9 = async function _prefetchGameOrganizationAccountLinkState(arg0) {
   }
 };
 const FetchState = fn(6389).FetchState;
-let closure_8 = fn(11925).GameOrganizationInviteStates;
+let closure_8 = fn(11927).GameOrganizationInviteStates;
 const size = fn(2);
 const result = size.fileFinishedImporting("modules/game_organization_invites/prefetchGameOrganizationAccountLinkState.tsx");
 

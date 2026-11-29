@@ -1,12 +1,12 @@
-// === Module 11767: NewChannelFollower ===
+// === Module 11769: NewChannelFollower ===
 
-// Module 11767 (NewChannelFollower)
+// Module 11769 (NewChannelFollower)
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1112 */;
 import asyncRequireImpl from "asyncRequireImpl" /* 2120 */;
 import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5257 */;
-import openChannelPickerDefault from "openChannelPicker" /* 11770 */;
-import ChannelFollowerActionCreatorsDefault from "ChannelFollowerActionCreators" /* 11773 */;
+import openChannelPickerDefault from "openChannelPicker" /* 11772 */;
+import ChannelFollowerActionCreatorsDefault from "ChannelFollowerActionCreators" /* 11775 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
 import ChannelStore from "ChannelStore" /* 4892 */;
@@ -92,9 +92,9 @@ export default function NewChannelFollower(targetChannelId) {
   });
   const tmp12 = require("useChannelName")(sourceChannel);
   if (tmp5Result.isThemeDark(tmp9)) {
-    let tmp8Result = require("module_11768");
+    let tmp8Result = require("module_11770");
   } else {
-    tmp8Result = require("module_11769");
+    tmp8Result = require("module_11771");
   }
   const obj4 = { handleDisabled: true, startExpanded: true, scrollable: true, ref: bottomSheetRef, children: null };
   const obj5 = { style: tmp.header, children: null };

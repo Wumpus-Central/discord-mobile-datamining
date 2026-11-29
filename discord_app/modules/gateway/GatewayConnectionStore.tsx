@@ -7,10 +7,10 @@ import initializeDefault from "initialize" /* 504 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import PlatformUtils from "PlatformUtils" /* 1379 */;
 import DiscordAppStateDefault from "DiscordAppState" /* 6962 */;
-import GatewaySocketSingleton from "GatewaySocketSingleton" /* 15110 */;
-import ConnectionStateDefault from "ConnectionState" /* 15124 */;
-import PauseGatewaySocketAll from "PauseGatewaySocket" /* 15145 */;
-import dispatchSocketMessageDefault from "dispatchSocketMessage" /* 15153 */;
+import GatewaySocketSingleton from "GatewaySocketSingleton" /* 15111 */;
+import ConnectionStateDefault from "ConnectionState" /* 15125 */;
+import PauseGatewaySocketAll from "PauseGatewaySocket" /* 15146 */;
+import dispatchSocketMessageDefault from "dispatchSocketMessage" /* 15154 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import PassTheControllerStore from "PassTheControllerStore" /* 5850 */;
 import UserSettingsProtoStore from "UserSettingsProtoStore" /* 1231 */;
@@ -41,7 +41,7 @@ let closure_27 = async function _handleConnectionOpen(arg0) {
         const obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "HermesInternal", done: null };
+        return { value: "JSON", done: "JSON" };
       }
     } else {
       try {
@@ -187,7 +187,7 @@ function handleLocalPresenceChange() {
 const Constants = fn(1071);
 ({ RTCConnectionStates: closure_17, AppStates: closure_18 } = Constants);
 const UserSettingsTypes = fn(1081).UserSettingsTypes;
-fn(15110).socket.dispatcher.getDispatchHandler = dispatchSocketMessageDefault;
+fn(15111).socket.dispatcher.getDispatchHandler = dispatchSocketMessageDefault;
 let closure_21 = new LoggerDefault("ConnectionStore");
 let closure_22 = 0;
 let c23 = null;
@@ -522,9 +522,9 @@ const gatewayConnectionStore = new GatewayConnectionStore(DispatcherDefault, {
         const allActiveStreamKeys1 = StreamRTCConnectionStore.getAllActiveStreamKeys();
         const found = allActiveStreamKeys1.filter((item) => item !== closure_0);
         const item = found.forEach((item) => {
-          const socket = closure_0(15110).socket;
+          const socket = closure_0(15111).socket;
           if (socket.isSessionEstablished()) {
-            const socket2 = closure_0(15110).socket;
+            const socket2 = closure_0(15111).socket;
             socket2.streamDelete(item);
           }
         });

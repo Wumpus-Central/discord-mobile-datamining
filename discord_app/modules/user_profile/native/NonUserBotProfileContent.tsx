@@ -1,6 +1,6 @@
-// === Module 14861: NonUserBotProfileContent ===
+// === Module 14862: NonUserBotProfileContent ===
 
-// Module 14861 (NonUserBotProfileContent)
+// Module 14862 (NonUserBotProfileContent)
 import UserUtilsDefault from "UserUtils" /* 5099 */;
 import ToastUtils from "ToastUtils" /* 5724 */;
 import NicknameUtilsDefault from "NicknameUtils" /* 6807 */;
@@ -8,8 +8,8 @@ import ClipboardUtils from "ClipboardUtils" /* 7538 */;
 import useProfileThemeDefault from "useProfileTheme" /* 9486 */;
 import UserProfileSharedStylesDefault from "UserProfileSharedStyles" /* 9488 */;
 import useBadgesDefault from "useBadges" /* 9504 */;
-import useUserProfileBannerHeightDefault from "useUserProfileBannerHeight" /* 14856 */;
-import useUserProfileOverscrollStylesDefault from "useUserProfileOverscrollStyles" /* 14862 */;
+import useUserProfileBannerHeightDefault from "useUserProfileBannerHeight" /* 14857 */;
+import useUserProfileOverscrollStylesDefault from "useUserProfileOverscrollStyles" /* 14863 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
@@ -52,7 +52,7 @@ export default noop.memo(function NonUserBotProfileContent(scrollPosition) {
     return null;
   } else {
     const obj3 = { user, displayProfile, bannerHeight: tmp9, bannerAnimatedStyle, bannerImageAnimatedStyle, blurAnimatedProps, showBlur };
-    items = [closure_7(tmp(14863), obj3), ];
+    items = [closure_7(tmp(14864), obj3), ];
     const obj4 = { style: contentAnimatedStyle, children: null };
     const obj5 = { user, guildId: null, backgroundColor: null, disableStatus: true };
     let guildId;
@@ -97,7 +97,7 @@ export default noop.memo(function NonUserBotProfileContent(scrollPosition) {
       trackUserProfileAction({ action: "PRESS_PRONOUNS" });
       ToastUtils.presentUserPronouns();
     };
-    obj8.children = closure_7(tmp(9808), obj9);
+    obj8.children = closure_7(tmp(9809), obj9);
     const items3 = [closure_7(View, obj8), ];
     const obj11 = { style: tmp3.cards, children: null };
     const obj12 = { userId: user.id, displayProfile, channel, style: null };
@@ -105,7 +105,7 @@ export default noop.memo(function NonUserBotProfileContent(scrollPosition) {
     const obj13 = { backgroundColor: containerBackground };
     items4[1] = obj13;
     obj12.style = items4;
-    obj11.children = closure_7(tmp(13873), obj12);
+    obj11.children = closure_7(tmp(13874), obj12);
     items3[1] = closure_7(View, obj11);
     obj6.children = items3;
     items1[1] = closure_8(View, obj6);

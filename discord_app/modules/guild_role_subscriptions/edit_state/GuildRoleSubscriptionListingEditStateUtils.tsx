@@ -1,14 +1,14 @@
-// === Module 16843: GuildRoleSubscriptionListingEditStateUtils ===
+// === Module 16851: GuildRoleSubscriptionListingEditStateUtils ===
 
-// Module 16843 (GuildRoleSubscriptionListingEditStateUtils)
+// Module 16851 (GuildRoleSubscriptionListingEditStateUtils)
 import utils_ColorUtils from "utils/ColorUtils" /* 1089 */;
 import v1 from "v1" /* 1269 */;
 import RolePermissionUtils from "RolePermissionUtils" /* 4966 */;
 import StoreUtils from "StoreUtils" /* 5803 */;
-import GuildRoleSubscriptionsHooks from "GuildRoleSubscriptionsHooks" /* 16830 */;
-import useSubscriptionRoleDefault from "useSubscriptionRole" /* 16845 */;
-import Contants from "Contants" /* 16846 */;
-import useTrialIntervalOptionsDefault from "useTrialIntervalOptions" /* 16848 */;
+import GuildRoleSubscriptionsHooks from "GuildRoleSubscriptionsHooks" /* 16838 */;
+import useSubscriptionRoleDefault from "useSubscriptionRole" /* 16853 */;
+import Contants from "Contants" /* 16854 */;
+import useTrialIntervalOptionsDefault from "useTrialIntervalOptions" /* 16856 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
@@ -56,7 +56,7 @@ let closure_20 = async function _updateListingPeripheralsFromEditState(arg0) {
       let obj2 = { value, done: true };
       return obj2;
     } else {
-      return { value: "HermesInternal", done: null };
+      return { value: "JSON", done: "JSON" };
     }
   } else {
     try {
@@ -92,7 +92,7 @@ let closure_20 = async function _updateListingPeripheralsFromEditState(arg0) {
           closure_129_16 = undefined;
           c3 = 1;
           c4 = 1;
-          return { value: "Path", done: true };
+          return { value: "formatToPlainString", done: true };
         }
       } else {
         if (1 === tmp5) {
@@ -180,7 +180,7 @@ let closure_20 = async function _updateListingPeripheralsFromEditState(arg0) {
                   items = [];
                   items[HermesBuiltin.arraySpread(customEmojiById.roles, 0)] = dependencyMap;
                   obj2.roles = items;
-                  return guildId(9762).updateEmoji(obj2);
+                  return guildId(9763).updateEmoji(obj2);
                 }
               });
               closure_129_16 = closure_129_14.map((item) => {
@@ -190,11 +190,11 @@ let closure_20 = async function _updateListingPeripheralsFromEditState(arg0) {
                   const found = roles.filter((item) => item !== dependencyMap);
                   if (found.length > 0) {
                     const obj3 = { guildId, emojiId: customEmojiById.id, roles: found };
-                    let updateEmojiResult = guildId(9762).updateEmoji(obj3);
-                    const obj2 = guildId(9762);
+                    let updateEmojiResult = guildId(9763).updateEmoji(obj3);
+                    const obj2 = guildId(9763);
                   } else {
-                    updateEmojiResult = guildId(9762).deleteEmoji(guildId, customEmojiById.id);
-                    const obj = guildId(9762);
+                    updateEmojiResult = guildId(9763).deleteEmoji(guildId, customEmojiById.id);
+                    const obj = guildId(9763);
                   }
                   return updateEmojiResult;
                 }
@@ -212,7 +212,7 @@ let closure_20 = async function _updateListingPeripheralsFromEditState(arg0) {
             return obj;
           }
           c4 = 3;
-          return { value: "HermesInternal", done: null };
+          return { value: "JSON", done: "JSON" };
         }
         subscriptionTrial = closure_130_8.getSubscriptionTrial(id);
         let tmp25 = null != trialLimit;
@@ -251,7 +251,7 @@ let closure_21 = async function _createListingFromEditState(arg0) {
       const obj2 = { value, done: true };
       return obj2;
     } else {
-      return { value: "HermesInternal", done: null };
+      return { value: "JSON", done: "JSON" };
     }
   } else {
     try {
@@ -286,7 +286,7 @@ let closure_21 = async function _createListingFromEditState(arg0) {
           let templateTierCreationAnalyticsContext;
           c6 = 1;
           c7 = 1;
-          return { value: "Path", done: true };
+          return { value: "formatToPlainString", done: true };
         }
       } else {
         if (1 === tmp4) {
@@ -380,9 +380,9 @@ let closure_21 = async function _createListingFromEditState(arg0) {
     }
   }
 };
-const GuildRoleSubscriptionEditStore = fn(16844);
+const GuildRoleSubscriptionEditStore = fn(16852);
 ({ AllChannelAccessOptions: closure_9, useEditStateStore: closure_10 } = GuildRoleSubscriptionEditStore);
-let closure_11 = fn(16823).GuildRoleSubscriptionBenefitTypes;
+let closure_11 = fn(16831).GuildRoleSubscriptionBenefitTypes;
 const Constants = fn(1071);
 ({ CurrencyCodes: closure_12, DEFAULT_ROLE_COLOR: map1 } = Constants);
 const SubscriptionIntervalTypes = fn(1389).SubscriptionIntervalTypes;
@@ -669,7 +669,7 @@ export function useImage(editStateId, arg1) {
 }
 export function useApplicationId(listingId) {
   _require = listingId;
-  const f111669 = (application_id) => {
+  const f111724 = (application_id) => {
     application_id = undefined;
     if (application_id != null) {
       application_id = application_id.application_id;
@@ -678,7 +678,7 @@ export function useApplicationId(listingId) {
   };
   items = [GuildRoleSubscriptionsStore];
   const stateFromStores = require("initialize").useStateFromStores(items, () => GuildRoleSubscriptionsStore.getSubscriptionListing(closure_0));
-  const tmp2 = f111669(5622)(() => first);
+  const tmp2 = f111724(5622)(() => first);
   dependencyMap = tmp2;
   const items1 = [stateFromStores, tmp2];
   return noop.useMemo(() => closure_3(c2), items1);
@@ -784,7 +784,7 @@ export function useRole(listingId, guildId) {
   }, items);
 }
 export function useRoleColor(editStateId, guildId) {
-  const tmp = roleColor(16845)(guildId, editStateId);
+  const tmp = roleColor(16853)(guildId, editStateId);
   editStateId = tmp;
   items = [tmp];
   let memo = noop.useMemo(() => {
@@ -834,7 +834,7 @@ export function useRoleColor(editStateId, guildId) {
   return items2;
 }
 export function useChannelAccessFormat(editStateId, guildId) {
-  const tmp = channelAccessFormat(16845)(guildId, editStateId);
+  const tmp = channelAccessFormat(16853)(guildId, editStateId);
   items = [tmp];
   let memo = noop.useMemo(() => {
     if (null == closure_0) {
@@ -989,7 +989,7 @@ export function useIntangibleBenefits(listingId) {
 }
 export function useTierEmojiIds(listingId, guildId) {
   _require = guildId;
-  const tmp = tierEmojiIds(16845)(guildId, listingId);
+  const tmp = tierEmojiIds(16853)(guildId, listingId);
   items = [EmojiStore];
   const items1 = [guildId];
   const stateFromStoresArray = require("initialize").useStateFromStoresArray(items, () => EmojiStore.getGuildEmoji(closure_0), items1);
@@ -1280,7 +1280,7 @@ export function useCreateOrUpdateListingFromEditState() {
         let obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "HermesInternal", done: null };
+        return { value: "JSON", done: "JSON" };
       }
     } else {
       try {
@@ -1307,7 +1307,7 @@ export function useCreateOrUpdateListingFromEditState() {
             closure_129_7 = undefined;
             c5 = 1;
             c6 = 1;
-            return { value: "Path", done: true };
+            return { value: "formatToPlainString", done: true };
           }
         } else if (1 === tmp8) {
           if (arg0 === 1) {
@@ -1361,8 +1361,8 @@ export function useCreateOrUpdateListingFromEditState() {
                             if (null != channelBenefits) {
                               const benefits = subscriptionListing.role_benefits.benefits;
                               const benefits1 = subscriptionListing.role_benefits.benefits;
-                              const found = benefits.filter(closure_1_0(16847).isChannelBenefit);
-                              const found1 = benefits1.filter(closure_1_0(16847).isIntangibleBenefit);
+                              const found = benefits.filter(closure_1_0(16855).isChannelBenefit);
+                              const found1 = benefits1.filter(closure_1_0(16855).isIntangibleBenefit);
                               if (channelBenefits == null) {
                                 channelBenefits = found;
                               }
@@ -1416,7 +1416,7 @@ export function useCreateOrUpdateListingFromEditState() {
             c4 = 0;
             closure_0(false);
             c6 = 3;
-            return { value: "HermesInternal", done: null };
+            return { value: "JSON", done: "JSON" };
           } else {
             throw closure_129_8;
           }
@@ -1581,7 +1581,7 @@ export function useEditStateIds(groupListingId, guildId, arg2) {
         const obj = { name: item.name, description: item.description, priceTier: item.price_tier, image: item.image, intangibleBenefits: item.additional_perks, channelBenefits: null, roleIcon: null, roleColor: item.role_color, usedTemplate: item.category };
         const channels = item.channels;
         obj.channelBenefits = channels.map((id) => ({ ref_id: id.id, ref_type: constants.CHANNEL, description: id.description, name: id.name, emoji_name: id.emoji_name }));
-        const obj2 = { unicodeEmoji: "Array", icon: item.image };
+        const obj2 = { unicodeEmoji: "t", icon: item.image };
         obj.roleIcon = obj2;
         return obj;
       });

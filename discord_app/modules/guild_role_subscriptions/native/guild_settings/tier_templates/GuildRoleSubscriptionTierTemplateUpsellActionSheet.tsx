@@ -1,6 +1,6 @@
-// === Module 17984: GuildRoleSubscriptionTierTemplateUpsellActionSheet ===
+// === Module 17992: GuildRoleSubscriptionTierTemplateUpsellActionSheet ===
 
-// Module 17984 (GuildRoleSubscriptionTierTemplateUpsellActionSheet)
+// Module 17992 (GuildRoleSubscriptionTierTemplateUpsellActionSheet)
 import useStateFromStores from "useStateFromStores" /* 563 */;
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1112 */;
@@ -9,7 +9,7 @@ import Text_Text from "Text/Text" /* 5634 */;
 import components_Button_Button from "components/Button/Button" /* 5641 */;
 import Stack_Stack from "Stack/Stack" /* 6115 */;
 import GuildSettingsActionCreatorsDefault from "GuildSettingsActionCreators" /* 8574 */;
-import useIsScreenLandscape from "useIsScreenLandscape" /* 10043 */;
+import useIsScreenLandscape from "useIsScreenLandscape" /* 10044 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
 import AccessibilityStore from "AccessibilityStore" /* 5044 */;

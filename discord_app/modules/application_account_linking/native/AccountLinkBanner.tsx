@@ -1,6 +1,6 @@
-// === Module 17923: AccountLinkBanner ===
+// === Module 17931: AccountLinkBanner ===
 
-// Module 17923 (AccountLinkBanner)
+// Module 17931 (AccountLinkBanner)
 import nativeDefault from "native" /* 575 */;
 import ButtonConstants from "ButtonConstants" /* 5647 */;
 import useScaledTextLineHeight from "useScaledTextLineHeight" /* 6124 */;
@@ -45,7 +45,7 @@ function AccountLinkLargeBanner(arg0) {
     items3[2] = closure_6(View, obj9);
     obj6.children = items3;
     items2[1] = closure_7(View, obj6);
-    const obj10 = { user: stateFromStores, size: require("native").AvatarSizes.LARGE_48, guildId: "Array" };
+    const obj10 = { user: stateFromStores, size: require("native").AvatarSizes.LARGE_48, guildId: "t" };
     items2[2] = closure_6(require("native").Avatar, obj10);
     obj4.children = items2;
     items1[1] = closure_7(View, obj4);

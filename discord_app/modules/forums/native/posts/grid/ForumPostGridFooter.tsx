@@ -1,11 +1,11 @@
-// === Module 12463: ForumPostGridFooter ===
+// === Module 12464: ForumPostGridFooter ===
 
-// Module 12463 (ForumPostGridFooter)
+// Module 12464 (ForumPostGridFooter)
 import nativeDefault from "native" /* 575 */;
-import ForumPostReactions from "ForumPostReactions" /* 11910 */;
-import useTypingUsersIds from "useTypingUsersIds" /* 12464 */;
-import ForumPostMessageCountDefault from "ForumPostMessageCount" /* 12465 */;
-import ForumPostTypingUsersDefault from "ForumPostTypingUsers" /* 12466 */;
+import ForumPostReactions from "ForumPostReactions" /* 11912 */;
+import useTypingUsersIds from "useTypingUsersIds" /* 12465 */;
+import ForumPostMessageCountDefault from "ForumPostMessageCount" /* 12466 */;
+import ForumPostTypingUsersDefault from "ForumPostTypingUsers" /* 12467 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;

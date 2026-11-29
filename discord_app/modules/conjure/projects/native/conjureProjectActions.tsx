@@ -1,6 +1,6 @@
-// === Module 18616: conjureProjectActions ===
+// === Module 18624: conjureProjectActions ===
 
-// Module 18616 (conjureProjectActions)
+// Module 18624 (conjureProjectActions)
 import util from "util" /* 1112 */;
 import _modDef4245 from "module_4245" /* 4245 */;
 import ToastUtils from "ToastUtils" /* 5724 */;
@@ -9,8 +9,8 @@ import CopyIcon from "CopyIcon" /* 5743 */;
 import ChannelUtils from "ChannelUtils" /* 6801 */;
 import ClipboardUtils from "ClipboardUtils" /* 7538 */;
 import ConjureActionCreators from "ConjureActionCreators" /* 7667 */;
-import conjureRemoveApp from "conjureRemoveApp" /* 12516 */;
-import openConjureRemoveAppAlertDefault from "openConjureRemoveAppAlert" /* 18618 */;
+import conjureRemoveApp from "conjureRemoveApp" /* 12517 */;
+import openConjureRemoveAppAlertDefault from "openConjureRemoveAppAlert" /* 18626 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import UserStore from "UserStore" /* 1387 */;
 import ConjureConnectionStore_mod from "ConjureConnectionStore" /* 7693 */;
@@ -28,7 +28,7 @@ let closure_13 = async function _importIntoProject(arg0) {
       const obj3 = { value, done: true };
       return obj3;
     } else {
-      return { value: "HermesInternal", done: null };
+      return { value: "JSON", done: "JSON" };
     }
   } else {
     try {
@@ -86,7 +86,7 @@ let closure_13 = async function _importIntoProject(arg0) {
             closure_2_1();
           }
           const intl2 = tmp3(1112).intl;
-          await tmp3(18617).sendConjureArchiveImport(id.id, closure_2_2, intl2.string(v2(4245).Owerd3));
+          await tmp3(18625).sendConjureArchiveImport(id.id, closure_2_2, intl2.string(v2(4245).Owerd3));
           if (1 === tmp7) {
             dependencyMap = 0;
             const intl = tmp3(1112).intl;
@@ -161,6 +161,7 @@ let closure_15 = async function _loadConjureProjectActions(arg0) {
       const removeTarget = project.removeTarget;
       ({ openChat: closure_4, onOpenSettings } = project);
       c5 = undefined;
+      ({ onRemix, onMove } = project);
       const tmp2 = closure_11(project);
       items = [];
       let intl = project(muted[9]).intl;
@@ -188,14 +189,22 @@ let closure_15 = async function _loadConjureProjectActions(arg0) {
         const intl2 = tmp3(muted[9]).intl;
         obj2.label = intl2.string(tmp8(muted[10]).XWgAfc);
         obj2.IconComponent = tmp3(muted[21]).PaperPlusIcon;
-        obj2.action = project.onRemix;
+        obj2.action = onRemix;
         items.push(obj2);
       }
-      let obj3 = { label: null, IconComponent: null, action: null };
-      const intl3 = tmp3(muted[9]).intl;
-      obj3.label = intl3.string(tmp8(muted[10]).WsEEP7);
-      obj3.IconComponent = project(muted[22]).DownloadIcon;
-      obj3.action = function action() {
+      if (tmp2) {
+        let obj3 = { label: null, IconComponent: null, action: null };
+        const intl3 = tmp3(muted[9]).intl;
+        obj3.label = intl3.string(tmp8(muted[10]).J9OF2X);
+        obj3.IconComponent = tmp3(muted[22]).ArrowAngleRightUpIcon;
+        obj3.action = onMove;
+        items.push(obj3);
+      }
+      const obj4 = { label: null, IconComponent: null, action: null };
+      const intl4 = tmp3(muted[9]).intl;
+      obj4.label = intl4.string(tmp8(muted[10]).WsEEP7);
+      obj4.IconComponent = project(muted[23]).DownloadIcon;
+      obj4.action = function action() {
         if (currentUser != null) {
           tmp2();
         }
@@ -203,13 +212,13 @@ let closure_15 = async function _loadConjureProjectActions(arg0) {
         const intl = closure_2_0(1112).intl;
         closure_2_6(project.id, intl.string(closure_2_1(4245).oU20rd));
       };
-      items.push(obj3);
+      items.push(obj4);
       if (tmp2) {
-        const obj4 = { label: null, IconComponent: null, action: null };
-        const intl4 = tmp3(muted[9]).intl;
-        obj4.label = intl4.string(tmp8(muted[10]).rWGY3e);
-        obj4.IconComponent = tmp3(muted[23]).FileUpIcon;
-        obj4.action = function action() {
+        const obj5 = { label: null, IconComponent: null, action: null };
+        const intl5 = tmp3(muted[9]).intl;
+        obj5.label = intl5.string(tmp8(muted[10]).rWGY3e);
+        obj5.IconComponent = tmp3(muted[24]).FileUpIcon;
+        obj5.action = function action() {
           (function importIntoProject() {
             const self = this;
             const apply = closure_1_13.apply;
@@ -224,24 +233,24 @@ let closure_15 = async function _loadConjureProjectActions(arg0) {
             project(5724).presentError(intl.string(closure_1_1(4245)["Q+l4Hv"]));
           });
         };
-        items.push(obj4);
+        items.push(obj5);
       }
-      const obj5 = { label: null, IconComponent: null, action: null };
-      const intl5 = tmp3(muted[9]).intl;
-      obj5.label = intl5.string(project(muted[9]).t.WqhZss);
-      obj5.IconComponent = project(muted[24]).LinkIcon;
-      obj5.action = function action() {
+      const obj6 = { label: null, IconComponent: null, action: null };
+      const intl6 = tmp3(muted[9]).intl;
+      obj6.label = intl6.string(project(muted[9]).t.WqhZss);
+      obj6.IconComponent = project(muted[25]).LinkIcon;
+      obj6.action = function action() {
         const obj = closure_2_0(7538);
         obj.copy(closure_2_0(6801).getChannelPermalink(closure_1_1, constants.CONJURE_PROJECT, project.id));
         const obj2 = closure_2_0(6801);
         closure_2_0(5724).presentLinkCopied();
       };
-      items.push(obj5);
-      const obj6 = { label: null, IconComponent: null, action: null };
-      const intl6 = tmp3(muted[9]).intl;
-      obj6.label = intl6.string(tmp8(muted[10])["nm/zuU"]);
-      obj6.IconComponent = project(muted[25]).IdIcon;
-      obj6.action = function action() {
+      items.push(obj6);
+      const obj7 = { label: null, IconComponent: null, action: null };
+      const intl7 = tmp3(muted[9]).intl;
+      obj7.label = intl7.string(tmp8(muted[10])["nm/zuU"]);
+      obj7.IconComponent = project(muted[26]).IdIcon;
+      obj7.action = function action() {
         closure_2_0(7538).copy(project.id);
         const obj = closure_2_0(7538);
         const obj3 = { text: null, icon: null };
@@ -250,26 +259,26 @@ let closure_15 = async function _loadConjureProjectActions(arg0) {
         obj3.icon = closure_2_0(5743).CopyIcon;
         closure_2_1(5725).open("CONJURE_PROJECT_ID_COPIED", obj3);
       };
-      items.push(obj6);
-      let tmp15 = closure_9(project);
-      if (tmp15) {
-        tmp15 = null != onOpenSettings;
+      items.push(obj7);
+      let tmp16 = closure_9(project);
+      if (tmp16) {
+        tmp16 = null != onOpenSettings;
       }
-      if (tmp15) {
+      if (tmp16) {
         currentUser = currentUser.getCurrentUser();
         let id;
         if (currentUser != null) {
           id = currentUser.id;
         }
-        tmp15 = !accessRefused.isAccessRefused(project.id, id);
+        tmp16 = !accessRefused.isAccessRefused(project.id, id);
       }
-      if (tmp15) {
-        const obj7 = { label: null, IconComponent: null, action: null };
-        const intl7 = tmp3(muted[9]).intl;
-        obj7.label = intl7.string(tmp8(muted[10]).FzfmQ8);
-        obj7.IconComponent = tmp3(muted[26]).SettingsIcon;
-        obj7.action = onOpenSettings;
-        items.push(obj7);
+      if (tmp16) {
+        const obj8 = { label: null, IconComponent: null, action: null };
+        const intl8 = tmp3(muted[9]).intl;
+        obj8.label = intl8.string(tmp8(muted[10]).FzfmQ8);
+        obj8.IconComponent = tmp3(muted[27]).SettingsIcon;
+        obj8.action = onOpenSettings;
+        items.push(obj8);
       }
       let result1 = closure_11(project);
       if (result1) {
@@ -277,36 +286,36 @@ let closure_15 = async function _loadConjureProjectActions(arg0) {
         const tmp3Result = tmp3(muted[15]);
       }
       if (result1) {
-        const obj8 = { label: null, IconComponent: null, destructive: true, action: null };
-        const intl8 = tmp3(muted[9]).intl;
-        obj8.label = intl8.string(tmp8(muted[10]).jYAR58);
-        obj8.IconComponent = tmp3(muted[27]).EyeSlashIcon;
-        obj8.action = function action() {
-          return closure_2_1(18522)(project);
-        };
-        items.push(obj8);
-      }
-      const result = project(muted[29]).conjureAdminUnpublishTarget(project, removeTarget);
-      c5 = result;
-      if (null != result) {
         const obj9 = { label: null, IconComponent: null, destructive: true, action: null };
         const intl9 = tmp3(muted[9]).intl;
-        obj9.label = intl9.string(tmp8(muted[10]).mS61Dm);
-        obj9.IconComponent = tmp3(muted[27]).EyeSlashIcon;
+        obj9.label = intl9.string(tmp8(muted[10]).jYAR58);
+        obj9.IconComponent = tmp3(muted[28]).EyeSlashIcon;
         obj9.action = function action() {
-          return closure_2_1(18618)({ project, target, action: "remove" });
+          return closure_2_1(18523)(project);
         };
         items.push(obj9);
       }
-      if (tmp2) {
+      const result = project(muted[30]).conjureAdminUnpublishTarget(project, removeTarget);
+      c5 = result;
+      if (null != result) {
         const obj10 = { label: null, IconComponent: null, destructive: true, action: null };
         const intl10 = tmp3(muted[9]).intl;
-        obj10.label = intl10.string(tmp3(muted[9]).t.oyYWHE);
-        obj10.IconComponent = tmp3(muted[30]).TrashIcon;
+        obj10.label = intl10.string(tmp8(muted[10]).mS61Dm);
+        obj10.IconComponent = tmp3(muted[28]).EyeSlashIcon;
         obj10.action = function action() {
-          closure_2_14(project, removeTarget);
+          return closure_2_1(18626)({ project, target, action: "remove" });
         };
         items.push(obj10);
+      }
+      if (tmp2) {
+        const obj11 = { label: null, IconComponent: null, destructive: true, action: null };
+        const intl11 = tmp3(muted[9]).intl;
+        obj11.label = intl11.string(tmp3(muted[9]).t.oyYWHE);
+        obj11.IconComponent = tmp3(muted[31]).TrashIcon;
+        obj11.action = function action() {
+          closure_2_14(project, removeTarget);
+        };
+        items.push(obj11);
       }
       return items;
     })(obj);

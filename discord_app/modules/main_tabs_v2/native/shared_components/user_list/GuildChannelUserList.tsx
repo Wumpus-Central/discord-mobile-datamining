@@ -1,6 +1,6 @@
-// === Module 12092: GuildChannelUserList ===
+// === Module 12094: GuildChannelUserList ===
 
-// Module 12092 (GuildChannelUserList)
+// Module 12094 (GuildChannelUserList)
 import throttleDefault from "throttle" /* 550 */;
 import util from "util" /* 1112 */;
 import PermissionUtilsAll from "PermissionUtils" /* 4980 */;

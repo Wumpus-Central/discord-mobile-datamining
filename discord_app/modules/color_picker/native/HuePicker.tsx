@@ -1,6 +1,6 @@
-// === Module 16051: HuePicker ===
+// === Module 16052: HuePicker ===
 
-// Module 16051 (HuePicker)
+// Module 16052 (HuePicker)
 import nativeDefault from "native" /* 575 */;
 import _modDef1654 from "module_1654" /* 1654 */;
 import LinearGradientDefault from "LinearGradient" /* 5598 */;

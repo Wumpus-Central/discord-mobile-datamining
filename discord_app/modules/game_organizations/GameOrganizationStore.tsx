@@ -1,9 +1,9 @@
-// === Module 15325: GameOrganizationStore ===
+// === Module 15326: GameOrganizationStore ===
 
-// Module 15325 (GameOrganizationStore)
+// Module 15326 (GameOrganizationStore)
 import initializeDefault from "initialize" /* 504 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
-import GameOrganizationModels from "GameOrganizationModels" /* 11926 */;
+import GameOrganizationModels from "GameOrganizationModels" /* 11928 */;
 
 require = fn;
 let closure_2 = {};

@@ -1,6 +1,6 @@
-// === Module 18876: ConjureHomeFeatureList ===
+// === Module 18888: ConjureHomeFeatureList ===
 
-// Module 18876 (ConjureHomeFeatureList)
+// Module 18888 (ConjureHomeFeatureList)
 import nativeDefault from "native" /* 575 */;
 import _modDef671 from "module_671" /* 671 */;
 import util from "util" /* 1112 */;
@@ -8,8 +8,8 @@ import _modDef4245 from "module_4245" /* 4245 */;
 import LinearGradientDefault from "LinearGradient" /* 5598 */;
 import Text_Text from "Text/Text" /* 5634 */;
 import CircleCheckIcon from "CircleCheckIcon" /* 7525 */;
-import ShieldIcon from "ShieldIcon" /* 10079 */;
-import RobotIcon from "RobotIcon" /* 12278 */;
+import ShieldIcon from "ShieldIcon" /* 10080 */;
+import RobotIcon from "RobotIcon" /* 12279 */;
 import noop from "module_19" /* 19 */;
 
 const require = globalThis.__r;
@@ -131,7 +131,7 @@ const obj32 = { flexDirection: "row", alignItems: "center", gap: nativeDefault.s
 obj.speaking = { borderWidth: 2, borderColor: nativeDefault.colors.STATUS_ONLINE, backgroundColor: nativeDefault.colors.BACKGROUND_BRAND };
 const size12 = { width: 36, height: nativeDefault.space.PX_4 };
 obj.overlayName = size12;
-const rect2 = { top: "r", bottom: nativeDefault.space.PX_6, left: nativeDefault.space.PX_6 };
+const rect2 = { top: "isArray", bottom: nativeDefault.space.PX_6, left: nativeDefault.space.PX_6 };
 obj.overlayTimer = rect2;
 const size13 = { width: 20, height: nativeDefault.space.PX_4, backgroundColor: nativeDefault.colors.TEXT_OVERLAY_LIGHT };
 obj.overlayTimerValue = size13;
@@ -215,11 +215,11 @@ let closure_14 = {
     items5[1] = { right: nativeDefault.space.PX_6 };
     obj8.style = items5;
     const obj9 = { right: nativeDefault.space.PX_6 };
-    const items6 = [closure_5(styles(9789).HeartIcon, { size: "xxs", color: nativeDefault.colors.ICON_FEEDBACK_CRITICAL }), , ];
+    const items6 = [closure_5(styles(9790).HeartIcon, { size: "xxs", color: nativeDefault.colors.ICON_FEEDBACK_CRITICAL }), , ];
     const obj10 = { size: "xxs", color: nativeDefault.colors.ICON_FEEDBACK_CRITICAL };
-    items6[1] = closure_5(styles(9789).HeartIcon, { size: "xxs", color: nativeDefault.colors.ICON_FEEDBACK_CRITICAL });
+    items6[1] = closure_5(styles(9790).HeartIcon, { size: "xxs", color: nativeDefault.colors.ICON_FEEDBACK_CRITICAL });
     const obj11 = { size: "xxs", color: nativeDefault.colors.ICON_FEEDBACK_CRITICAL };
-    items6[2] = closure_5(styles(9789).HeartIcon, { size: "xxs", color: nativeDefault.colors.ICON_OVERLAY_LIGHT });
+    items6[2] = closure_5(styles(9790).HeartIcon, { size: "xxs", color: nativeDefault.colors.ICON_OVERLAY_LIGHT });
     obj8.children = items6;
     items1[5] = closure_6(closure_4, obj8);
     obj.children = items1;

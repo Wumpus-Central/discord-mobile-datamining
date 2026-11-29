@@ -1,6 +1,6 @@
-// === Module 16733: useVideoQuestPlayerAnalytics ===
+// === Module 16741: useVideoQuestPlayerAnalytics ===
 
-// Module 16733 (useVideoQuestPlayerAnalytics)
+// Module 16741 (useVideoQuestPlayerAnalytics)
 import MonitoringAgentDefault from "MonitoringAgent" /* 5811 */;
 import MetricEvents from "MetricEvents" /* 5816 */;
 import QuestTypes from "QuestTypes" /* 6874 */;
@@ -10,7 +10,7 @@ import DiscordVideoPlayerTypes from "DiscordVideoPlayerTypes" /* 8378 */;
 import AnalyticsActions from "AnalyticsActions" /* 8383 */;
 import AnalyticsTypes from "AnalyticsTypes" /* 8393 */;
 import AdDataUtils from "AdDataUtils" /* 8394 */;
-import VideoQuestUtils from "VideoQuestUtils" /* 9990 */;
+import VideoQuestUtils from "VideoQuestUtils" /* 9991 */;
 import AdsVideoTypes from "AdsVideoTypes" /* 16541 */;
 import AdsVideoUtils from "AdsVideoUtils" /* 16552 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
@@ -58,7 +58,7 @@ export default function useVideoQuestPlayerAnalytics(duration) {
           const obj5 = { value, done: true };
           return obj5;
         } else {
-          return { value: "HermesInternal", done: null };
+          return { value: "JSON", done: "JSON" };
         }
       } else {
         try {
@@ -154,7 +154,7 @@ export default function useVideoQuestPlayerAnalytics(duration) {
             obj13.trackQuestEvent(obj12);
             c6 = 0;
             c8 = 3;
-            return { value: "HermesInternal", done: null };
+            return { value: "JSON", done: "JSON" };
           }
         } catch (tmp53) {
           closure_5 = tmp53;

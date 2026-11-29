@@ -1,6 +1,6 @@
-// === Module 13240: GuildOnboardingHomeActionCreators ===
+// === Module 13241: GuildOnboardingHomeActionCreators ===
 
-// Module 13240 (GuildOnboardingHomeActionCreators)
+// Module 13241 (GuildOnboardingHomeActionCreators)
 import SnowflakeUtilsDefault from "SnowflakeUtils" /* 11 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1256 */;
@@ -24,7 +24,7 @@ let closure_10 = async function _fetchGuildHomeSettings() {
     const HTTP = HTTPUtils.HTTP;
     await HTTP.get({ url: closure_2_9.GUILD_HOME_SETTINGS(guildId), oldFormErrors: true, rejectWithError: true });
     closure_130_1(closure_130_2[6]).dispatch({ type: "GUILD_HOME_SETTINGS_FETCH_FAIL", guildId: closure_129_0 });
-    await "HermesInternal";
+    await "JSON";
     closure_129_1 = value;
     closure_129_2 = closure_130_0(closure_130_2[8]).settingsFromServer(closure_129_1.body);
     closure_130_0(closure_130_2[8]);
@@ -47,7 +47,7 @@ let closure_11 = async function _fetchNewMemberActions() {
         const obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "HermesInternal", done: null };
+        return { value: "JSON", done: "JSON" };
       }
     } else {
       try {

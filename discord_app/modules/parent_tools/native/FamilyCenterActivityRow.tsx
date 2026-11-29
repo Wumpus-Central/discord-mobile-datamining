@@ -1,6 +1,6 @@
-// === Module 16414: FamilyCenterActivityRow ===
+// === Module 16415: FamilyCenterActivityRow ===
 
-// Module 16414 (FamilyCenterActivityRow)
+// Module 16415 (FamilyCenterActivityRow)
 import SnowflakeUtilsDefault from "SnowflakeUtils" /* 11 */;
 import _modDef38 from "module_38" /* 38 */;
 import nativeDefault from "native" /* 575 */;
@@ -9,9 +9,9 @@ import UserUtilsDefault from "UserUtils" /* 5099 */;
 import GuildIconDefault from "GuildIcon" /* 7052 */;
 import GuildBadgeDefault from "GuildBadge" /* 7056 */;
 import FamilyCenterUtils from "FamilyCenterUtils" /* 8219 */;
-import FamilyCenterActivityPurchaseRowDefault from "FamilyCenterActivityPurchaseRow" /* 16415 */;
-import FamilyCenterActivityGiftRowUtils from "FamilyCenterActivityGiftRowUtils" /* 16418 */;
-import FamilyCenterActivityGiftRowDefault from "FamilyCenterActivityGiftRow" /* 16419 */;
+import FamilyCenterActivityPurchaseRowDefault from "FamilyCenterActivityPurchaseRow" /* 16416 */;
+import FamilyCenterActivityGiftRowUtils from "FamilyCenterActivityGiftRowUtils" /* 16419 */;
+import FamilyCenterActivityGiftRowDefault from "FamilyCenterActivityGiftRow" /* 16420 */;
 import noop from "module_19" /* 19 */;
 import UserStore from "UserStore" /* 1387 */;
 import FamilyCenterStore from "FamilyCenterStore" /* 8213 */;
@@ -43,7 +43,7 @@ const memoResult = noop.memo((action) => {
     const extractTimestampResult = SnowflakeUtilsDefault.extractTimestamp(action.event_id);
     const obj2 = { style: tmp.container, children: null };
     const obj3 = { style: tmp.avatarContainer, children: null };
-    const obj4 = { avatarStyle: tmp.avatar, user: stateFromStores, guildId: "HermesInternal", disablePlaceholder: null, avatarDecoration: stateFromStores.avatarDecoration };
+    const obj4 = { avatarStyle: tmp.avatar, user: stateFromStores, guildId: "JSON", disablePlaceholder: null, avatarDecoration: stateFromStores.avatarDecoration };
     obj3.children = closure_8(tmp6(1186).Avatar, obj4);
     const items1 = [closure_8(View, obj3), ];
     const obj5 = { style: tmp.textContainer, children: null };

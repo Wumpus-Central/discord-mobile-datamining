@@ -1,9 +1,9 @@
-// === Module 19660: AcceptInviteModal ===
+// === Module 19669: AcceptInviteModal ===
 
-// Module 19660 (AcceptInviteModal)
+// Module 19669 (AcceptInviteModal)
 import discord_common_AnalyticsUtils from "discord_common/AnalyticsUtils" /* 1264 */;
 import InviteCodeUtils from "InviteCodeUtils" /* 5763 */;
-import AcceptInviteContainerDefault from "AcceptInviteContainer" /* 13756 */;
+import AcceptInviteContainerDefault from "AcceptInviteContainer" /* 13757 */;
 import noop from "module_19" /* 19 */;
 
 const require = globalThis.__r;
@@ -29,7 +29,7 @@ export default function AcceptInviteModal(arg0) {
     obj2.render = function render() {
       const obj = {};
       const merged = Object.assign(closure_0);
-      obj.onPressClose = closure_0(14199).clearDisplayedInvite;
+      obj.onPressClose = closure_0(14200).clearDisplayedInvite;
       return jsx(AcceptInviteContainerDefault, {});
     };
     obj[CreateGuildModalStates.ACCEPT_INVITE] = obj2;

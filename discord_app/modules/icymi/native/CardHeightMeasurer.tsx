@@ -1,6 +1,6 @@
-// === Module 18377: CardHeightMeasurer ===
+// === Module 18385: CardHeightMeasurer ===
 
-// Module 18377 (CardHeightMeasurer)
+// Module 18385 (CardHeightMeasurer)
 import ICYMIActionCreatorsDefault from "ICYMIActionCreators" /* 8924 */;
 import noop from "module_19" /* 19 */;
 
@@ -15,5 +15,5 @@ export const CardHeightMeasurer = noop.memo(function CardHeightMeasurer(children
   items = [itemId];
   return <View onLayout={noop.useCallback((nativeEvent) => {
     ICYMIActionCreatorsDefault.setCardHeight(itemId, nativeEvent.nativeEvent.layout.height);
-  }, items)} pointerEvents="box-none" style={{ width: noop.useContext(itemId(18311).ICYMIContext).width, alignSelf: "center" }}>{children.children}</View>;
+  }, items)} pointerEvents="box-none" style={{ width: noop.useContext(itemId(18319).ICYMIContext).width, alignSelf: "center" }}>{children.children}</View>;
 });

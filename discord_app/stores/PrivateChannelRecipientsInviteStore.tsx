@@ -1,6 +1,6 @@
-// === Module 15252: PrivateChannelRecipientsInviteStore ===
+// === Module 15253: PrivateChannelRecipientsInviteStore ===
 
-// Module 15252 (PrivateChannelRecipientsInviteStore)
+// Module 15253 (PrivateChannelRecipientsInviteStore)
 import initializeDefault from "initialize" /* 504 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import StringUtils from "StringUtils" /* 2153 */;

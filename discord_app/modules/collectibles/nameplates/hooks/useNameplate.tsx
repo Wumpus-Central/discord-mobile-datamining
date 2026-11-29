@@ -1,6 +1,6 @@
-// === Module 11384: useNameplate ===
+// === Module 11385: useNameplate ===
 
-// Module 11384 (useNameplate)
+// Module 11385 (useNameplate)
 import utils from "utils" /* 2110 */;
 import noop from "module_19" /* 19 */;
 import GuildMemberStore from "GuildMemberStore" /* 4955 */;

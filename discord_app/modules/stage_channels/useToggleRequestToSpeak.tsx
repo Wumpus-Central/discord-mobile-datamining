@@ -1,6 +1,6 @@
-// === Module 10336: useToggleRequestToSpeak ===
+// === Module 10337: useToggleRequestToSpeak ===
 
-// Module 10336 (useToggleRequestToSpeak)
+// Module 10337 (useToggleRequestToSpeak)
 import useAudienceRequestToSpeakState from "useAudienceRequestToSpeakState" /* 6803 */;
 import AgeVerificationAnalyticsUtils from "AgeVerificationAnalyticsUtils" /* 6828 */;
 import useStageSpeakingForCurrentUser from "useStageSpeakingForCurrentUser" /* 6854 */;

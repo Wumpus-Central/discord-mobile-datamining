@@ -1,6 +1,6 @@
-// === Module 12616: jumpToReferencedMessage ===
+// === Module 12617: jumpToReferencedMessage ===
 
-// Module 12616 (jumpToReferencedMessage)
+// Module 12617 (jumpToReferencedMessage)
 import MessageActionCreatorsDefault from "MessageActionCreators" /* 8245 */;
 import size from "module_2" /* 2 */;
 

@@ -1,9 +1,9 @@
-// === Module 11507: ChannelNotificationIcon ===
+// === Module 11509: ChannelNotificationIcon ===
 
-// Module 11507 (ChannelNotificationIcon)
+// Module 11509 (ChannelNotificationIcon)
 import nativeDefault from "native" /* 575 */;
 import BaseIconImage from "BaseIconImage" /* 5729 */;
-import _mod11508 from "module_11508" /* 11508 */;
+import _mod11510 from "module_11510" /* 11510 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
@@ -18,5 +18,5 @@ export function ChannelNotificationIcon(color) {
   }
   const merged = Object.assign(color, Object.assign({ style: 0, color: 0 }));
   const merged1 = Object.assign(merged);
-  return jsx(BaseIconImage.BaseIconImage, { source: _mod11508, color: INTERACTIVE_ICON_DEFAULT, style: color.style });
+  return jsx(BaseIconImage.BaseIconImage, { source: _mod11510, color: INTERACTIVE_ICON_DEFAULT, style: color.style });
 }

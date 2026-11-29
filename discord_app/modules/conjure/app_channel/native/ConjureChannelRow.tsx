@@ -1,12 +1,12 @@
-// === Module 17945: ConjureChannelRow ===
+// === Module 17953: ConjureChannelRow ===
 
-// Module 17945 (ConjureChannelRow)
+// Module 17953 (ConjureChannelRow)
 import nativeDefault from "native" /* 575 */;
 import router_utils from "router_utils" /* 1098 */;
 import _modDef4245 from "module_4245" /* 4245 */;
-import BaseChannelItemDefault from "BaseChannelItem" /* 13351 */;
-import useConjureGuildUnreadSummaryDefault from "useConjureGuildUnreadSummary" /* 17946 */;
-import ConjureNumberBadgeDefault from "ConjureNumberBadge" /* 17947 */;
+import BaseChannelItemDefault from "BaseChannelItem" /* 13352 */;
+import useConjureGuildUnreadSummaryDefault from "useConjureGuildUnreadSummary" /* 17954 */;
+import ConjureNumberBadgeDefault from "ConjureNumberBadge" /* 17955 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
@@ -32,10 +32,10 @@ export default function ConjureChannelRow(selected) {
   }, items);
   ({ hasUnread, badgeCount } = useConjureGuildUnreadSummaryDefault(id));
   if (true === selected) {
-    let DEFAULT = id(13351).ChannelModes.SELECTED;
+    let DEFAULT = id(13352).ChannelModes.SELECTED;
     let tmp7 = id;
   } else {
-    const ChannelModes = id(13351).ChannelModes;
+    const ChannelModes = id(13352).ChannelModes;
     if (hasUnread) {
       DEFAULT = ChannelModes.UNREAD_IMPORTANT;
       tmp7 = tmp6;
@@ -55,9 +55,9 @@ export default function ConjureChannelRow(selected) {
   const intl2 = tmp7(1112).intl;
   obj2.name = intl2.string(_modDef4245.uk6jhJ);
   obj2.mode = DEFAULT;
-  obj.name = jsx(tmp7(13351).BaseChannelName, { name: null, mode: null });
+  obj.name = jsx(tmp7(13352).BaseChannelName, { name: null, mode: null });
   const tmp3Result = BaseChannelItemDefault;
-  obj.icon = jsx(tmp7(13351).BaseChannelIcon, { mode: DEFAULT, IconComponent: tmp7(11495).MagicWandIcon });
+  obj.icon = jsx(tmp7(13352).BaseChannelIcon, { mode: DEFAULT, IconComponent: tmp7(11497).MagicWandIcon });
   let tmp9Result = null;
   if (badgeCount > 0) {
     const obj4 = { style: tmp.badge, children: null };

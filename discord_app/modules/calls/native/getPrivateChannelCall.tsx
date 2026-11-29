@@ -1,6 +1,6 @@
-// === Module 11358: getPrivateChannelCall ===
+// === Module 11359: getPrivateChannelCall ===
 
-// Module 11358 (getPrivateChannelCall)
+// Module 11359 (getPrivateChannelCall)
 import CallsUtils from "CallsUtils" /* 8637 */;
 import VoiceStateStore from "VoiceStateStore" /* 5691 */;
 

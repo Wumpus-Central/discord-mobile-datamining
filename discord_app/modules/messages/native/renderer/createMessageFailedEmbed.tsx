@@ -1,13 +1,13 @@
-// === Module 14460: createMessageFailedEmbed ===
+// === Module 14461: createMessageFailedEmbed ===
 
-// Module 14460 (createMessageFailedEmbed)
+// Module 14461 (createMessageFailedEmbed)
 import Constants from "Constants" /* 1071 */;
 import util from "util" /* 1112 */;
 import FileUtils from "FileUtils" /* 8133 */;
 import RowGeneratorConstants from "RowGeneratorConstants" /* 8225 */;
 import renderer_EmbedUtils from "renderer/EmbedUtils" /* 8822 */;
 import _modDef9732 from "module_9732" /* 9732 */;
-import _modDef14461 from "module_14461" /* 14461 */;
+import _modDef14462 from "module_14462" /* 14462 */;
 import size from "module_2" /* 2 */;
 
 const MessageFailureState = RowGeneratorConstants.MessageFailureState;
@@ -51,6 +51,6 @@ export default function createMessageFailedEmbed(useAttachmentUploadPreview) {
   }
 };
 export function createAutomodBlockedMessageEmbed(errorMessage) {
-  const obj = { type: MessageEmbedTypes.TEXT, messageSendError: errorMessage.errorMessage, failureState: MessageFailureState.AUTO_MODERATION_BLOCKED_MESSAGE, disableBackgroundColor: true, bodyTextColor: errorMessage.colors.automodBlockedBodyTextColor, iconURL: renderer_EmbedUtils.getAssetUriForEmbed(_modDef14461) };
+  const obj = { type: MessageEmbedTypes.TEXT, messageSendError: errorMessage.errorMessage, failureState: MessageFailureState.AUTO_MODERATION_BLOCKED_MESSAGE, disableBackgroundColor: true, bodyTextColor: errorMessage.colors.automodBlockedBodyTextColor, iconURL: renderer_EmbedUtils.getAssetUriForEmbed(_modDef14462) };
   return obj;
 }

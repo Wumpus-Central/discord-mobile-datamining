@@ -1,6 +1,6 @@
-// === Module 11347: SelectedUserField ===
+// === Module 11348: SelectedUserField ===
 
-// Module 11347 (SelectedUserField)
+// Module 11348 (SelectedUserField)
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1112 */;
 import native from "native" /* 1186 */;
@@ -62,7 +62,7 @@ export default function SelectedUserField(onPress) {
   const items1 = [hasOwnProperty(MagnifyingGlassIcon.MagnifyingGlassIcon, { style: tmp.searchIcon, size: "xs", color: "interactive-text-default" }), ];
   if (null != selectedUser) {
     const obj6 = { style: tmp.userPill, children: null };
-    const obj7 = { user: selectedUser, guildId: "Array", size: native.AvatarSizes.XSMALL_20 };
+    const obj7 = { user: selectedUser, guildId: "t", size: native.AvatarSizes.XSMALL_20 };
     const items2 = [hasOwnProperty(native.Avatar, obj7), ];
     const obj8 = { variant: "body-md/medium", style: tmp.userPillText, children: UserUtilsDefault.getName(selectedUser) };
     items2[1] = hasOwnProperty(Text_Text.Text, obj8);

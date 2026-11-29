@@ -1,6 +1,6 @@
-// === Module 20068: IntegrationPermissionStore ===
+// === Module 20077: IntegrationPermissionStore ===
 
-// Module 20068 (IntegrationPermissionStore)
+// Module 20077 (IntegrationPermissionStore)
 import initializeDefault from "initialize" /* 504 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import ApplicationCommandUtils from "ApplicationCommandUtils" /* 8184 */;
@@ -23,11 +23,11 @@ prototype["getApplicationPermissions"] = function getApplicationPermissions() {
   return closure_3;
 };
 prototype["getCommands"] = function getCommands() {
-  return obj2;
+  return obj;
 };
 prototype["getCommand"] = function getCommand(commandId) {
   let tmp2;
-  if (obj2 != null) {
+  if (obj != null) {
     tmp2 = tmp[commandId];
   }
   return tmp2;
@@ -67,17 +67,18 @@ const integrationPermissionStore = new IntegrationPermissionStore(DispatcherDefa
     if (applicationId.applicationId !== applicationId) {
       return false;
     } else if (commandId !== tmp) {
-      if (null != obj2) {
+      if (null != obj) {
         if (null != tmp5) {
-          obj2 = {};
+          const obj2 = {};
           const merged = Object.assign(tmp5);
           obj2.permissions = IntegrationPermissionUtils.keyPermissions(permissions);
-          obj2[commandId] = obj2;
+          obj[commandId] = obj2;
         }
       }
       return false;
     } else {
-      closure_3 = IntegrationPermissionUtils.keyPermissions(permissions);
+      obj = IntegrationPermissionUtils;
+      closure_3 = obj.keyPermissions(permissions);
     }
   },
   INTEGRATION_PERMISSION_SETTINGS_EDIT: function handleIntegrationPermissionSettingsEdit(applicationId) {
@@ -87,7 +88,7 @@ const integrationPermissionStore = new IntegrationPermissionStore(DispatcherDefa
     } else if (commandId === tmp) {
       c5 = permissions;
     } else {
-      const obj = { commandId, permissions };
+      obj = { commandId, permissions };
       c6 = obj;
     }
   },
@@ -116,18 +117,18 @@ const integrationPermissionStore = new IntegrationPermissionStore(DispatcherDefa
       while (iter !== undefined) {
         let tmp4 = nextResult;
         if (nextResult.application_id === applicationId) {
-          let obj = ApplicationCommandUtils;
-          let obj3 = { rootCommand: null, command: null, applicationId: null };
-          obj3.rootCommand = tmp4;
-          obj3.command = tmp4;
-          obj3.applicationId = tmp4.application_id;
-          let command = obj.buildCommand(obj3);
-          let tmp10 = fromEntriesResult[tmp4.id];
-          if (null != tmp10) {
-            let tmp6Result = IntegrationPermissionUtils;
-            command.permissions = tmp6Result.keyPermissions(tmp11);
+          let obj3 = ApplicationCommandUtils;
+          let obj2 = { rootCommand: null, command: null, applicationId: null };
+          obj2.rootCommand = tmp4;
+          obj2.command = tmp4;
+          obj2.applicationId = tmp4.application_id;
+          let command = obj3.buildCommand(obj2);
+          let tmp18 = fromEntriesResult[tmp4.id];
+          if (null != tmp18) {
+            let tmp14Result = IntegrationPermissionUtils;
+            command.permissions = tmp14Result.keyPermissions(tmp19);
           }
-          obj2[tmp4.id] = command;
+          obj[tmp4.id] = command;
         }
         continue;
       }
@@ -136,7 +137,7 @@ const integrationPermissionStore = new IntegrationPermissionStore(DispatcherDefa
         ({ id: arr[0], permissions: arr[1] } = item);
         return items;
       }));
-      obj2 = {};
+      obj = {};
     }
   }
 });

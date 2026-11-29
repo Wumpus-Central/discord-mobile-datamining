@@ -1,15 +1,15 @@
-// === Module 14418: GuildAlertModeSystemMessage ===
+// === Module 14419: GuildAlertModeSystemMessage ===
 
-// Module 14418 (GuildAlertModeSystemMessage)
+// Module 14419 (GuildAlertModeSystemMessage)
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1112 */;
 import AvatarUtils from "AvatarUtils" /* 1413 */;
 import utils_AvatarUtils from "utils/AvatarUtils" /* 1416 */;
-import useAuthorWithProcessedColor from "useAuthorWithProcessedColor" /* 12008 */;
-import resolveMessageContentColorsDefault from "resolveMessageContentColors" /* 14375 */;
-import formatUsernameOnClickDefault from "formatUsernameOnClick" /* 14379 */;
-import createCommonMessageDefault from "createCommonMessage" /* 14380 */;
-import getTagPropertiesDefault from "getTagProperties" /* 14419 */;
+import useAuthorWithProcessedColor from "useAuthorWithProcessedColor" /* 12010 */;
+import resolveMessageContentColorsDefault from "resolveMessageContentColors" /* 14376 */;
+import formatUsernameOnClickDefault from "formatUsernameOnClick" /* 14380 */;
+import createCommonMessageDefault from "createCommonMessage" /* 14381 */;
+import getTagPropertiesDefault from "getTagProperties" /* 14420 */;
 import ChannelStore from "ChannelStore" /* 4892 */;
 
 require = fn;
@@ -55,7 +55,7 @@ export function createGuildAlertModeDisabledSystemMessage(roleStyle) {
   let automodUsernameColor = nativeStyleProperties(theme).automodUsernameColor;
   const tmp2 = resolveMessageContentColorsDefault(theme);
   const messageAuthorWithProcessedColor = useAuthorWithProcessedColor.getMessageAuthorWithProcessedColor(message);
-  const obj3 = { message, channel: "HermesInternal", isSystemDM: null, colors: tmp2 };
+  const obj3 = { message, channel: "JSON", isSystemDM: null, colors: tmp2 };
   const obj2 = { username: messageAuthorWithProcessedColor.nick, usernameOnClick: formatUsernameOnClickDefault({ message, author: messageAuthorWithProcessedColor, roleStyle: roleStyle.roleStyle }) };
   const obj4 = {};
   const merged = Object.assign(createCommonMessageDefault(roleStyle));

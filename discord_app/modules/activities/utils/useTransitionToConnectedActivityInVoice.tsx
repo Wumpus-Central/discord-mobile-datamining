@@ -1,6 +1,6 @@
-// === Module 19452: useTransitionToConnectedActivityInVoice ===
+// === Module 19463: useTransitionToConnectedActivityInVoice ===
 
-// Module 19452 (useTransitionToConnectedActivityInVoice)
+// Module 19463 (useTransitionToConnectedActivityInVoice)
 import ComponentDispatchUtils from "ComponentDispatchUtils" /* 1107 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import noop from "module_19" /* 19 */;
@@ -41,7 +41,7 @@ export default function useTransitionToConnectedActivityInVoice(onTransition) {
             const obj2 = { value, done: true };
             return obj2;
           } else {
-            return { value: "HermesInternal", done: null };
+            return { value: "JSON", done: "JSON" };
           }
         } else {
           try {
@@ -64,7 +64,7 @@ export default function useTransitionToConnectedActivityInVoice(onTransition) {
                 closure_129_3 = undefined;
                 c3 = 1;
                 c4 = 1;
-                return { value: "Path", done: true };
+                return { value: "formatToPlainString", done: true };
               }
             } else {
               if (1 === tmp5) {
@@ -83,13 +83,13 @@ export default function useTransitionToConnectedActivityInVoice(onTransition) {
                         const obj5 = { channelId: embeddedActivityLocationChannelId };
                         c3 = 2;
                         c4 = 1;
-                        const obj6 = { value: closure_2_1(10128)(obj5), done: false };
+                        const obj6 = { value: closure_2_1(10129)(obj5), done: false };
                         return obj6;
                       }
                     }
                   }
                   c4 = 3;
-                  return { value: "HermesInternal", done: null };
+                  return { value: "JSON", done: "JSON" };
                 }
               } else if (arg0 === 1) {
                 c4 = 3;
@@ -107,7 +107,7 @@ export default function useTransitionToConnectedActivityInVoice(onTransition) {
               closure_129_3 = guild_id;
               const _setTimeout = setTimeout;
               const timerId = setTimeout(() => {
-                closure_3_1(10008)(closure_1_3, _location);
+                closure_3_1(10009)(closure_1_3, _location);
                 if (closure_0 != null) {
                   closure_0();
                 }

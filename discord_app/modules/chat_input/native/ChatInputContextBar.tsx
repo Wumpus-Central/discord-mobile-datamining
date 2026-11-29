@@ -1,6 +1,6 @@
-// === Module 13400: ChatInputContextBar ===
+// === Module 13401: ChatInputContextBar ===
 
-// Module 13400 (ChatInputContextBar)
+// Module 13401 (ChatInputContextBar)
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1112 */;
 import native from "native" /* 1186 */;

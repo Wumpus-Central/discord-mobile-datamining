@@ -1,9 +1,9 @@
-// === Module 20358: OrbsArcadeFetchManager ===
+// === Module 20367: OrbsArcadeFetchManager ===
 
-// Module 20358 (OrbsArcadeFetchManager)
+// Module 20367 (OrbsArcadeFetchManager)
 import DurationsDefault from "Durations" /* 1088 */;
-import OrbsArcadeActionCreators from "OrbsArcadeActionCreators" /* 16642 */;
-import OrbsArcadeStore from "OrbsArcadeStore" /* 16635 */;
+import OrbsArcadeActionCreators from "OrbsArcadeActionCreators" /* 16650 */;
+import OrbsArcadeStore from "OrbsArcadeStore" /* 16643 */;
 import AutomaticLifecycleManager from "AutomaticLifecycleManager" /* 7475 */;
 
 require = fn;
@@ -62,13 +62,13 @@ class OrbsArcadeFetchManager extends tmp2 {
         }
         let result = !tmp4;
         if (!tmp4) {
-          const obj = applyArgumentsResult(16636);
-          result = obj.isOrbsArcadeEnrollmentOver(applyArgumentsResult(16637).orbsArcadeGameStateFromServer(game_state));
-          const obj2 = applyArgumentsResult(16637);
+          const obj = applyArgumentsResult(16644);
+          result = obj.isOrbsArcadeEnrollmentOver(applyArgumentsResult(16645).orbsArcadeGameStateFromServer(game_state));
+          const obj2 = applyArgumentsResult(16645);
         }
         if (tmp8) {
-          const orbsArcadeGames = applyArgumentsResult(16642).fetchOrbsArcadeGames();
-          const obj3 = applyArgumentsResult(16642);
+          const orbsArcadeGames = applyArgumentsResult(16650).fetchOrbsArcadeGames();
+          const obj3 = applyArgumentsResult(16650);
         }
         tmp8 = game.versionId !== game_state.game_version_id || result;
       }
@@ -123,7 +123,7 @@ class OrbsArcadeFetchManager extends tmp2 {
           applyArgumentsResult.boundaryRefetchTimerId = window.setTimeout(() => {
             closure_0.boundaryRefetchTimerId = null;
             closure_0.scheduledBoundaryAt = null;
-            const orbsArcadeGames = applyArgumentsResult(16642).fetchOrbsArcadeGames();
+            const orbsArcadeGames = applyArgumentsResult(16650).fetchOrbsArcadeGames();
           }, Math.min(diff + Math.floor(Math.random() * closure_5), DAY));
         }
       }

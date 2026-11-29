@@ -1,7 +1,7 @@
-// === Module 18294: ChannelPressableWrapper ===
+// === Module 18302: ChannelPressableWrapper ===
 
-// Module 18294 (ChannelPressableWrapper)
-import ChannelListLayout from "ChannelListLayout" /* 10644 */;
+// Module 18302 (ChannelPressableWrapper)
+import ChannelListLayout from "ChannelListLayout" /* 10645 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;

@@ -1,6 +1,6 @@
-// === Module 19896: ThreadManager ===
+// === Module 19905: ThreadManager ===
 
-// Module 19896 (ThreadManager)
+// Module 19905 (ThreadManager)
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import ForumActionCreatorsDefault from "ForumActionCreators" /* 9032 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;

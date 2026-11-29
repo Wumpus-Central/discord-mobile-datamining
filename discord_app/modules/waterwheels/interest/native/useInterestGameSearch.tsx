@@ -1,6 +1,6 @@
-// === Module 18056: useInterestGameSearch ===
+// === Module 18064: useInterestGameSearch ===
 
-// Module 18056 (useInterestGameSearch)
+// Module 18064 (useInterestGameSearch)
 import GameAutocompleteUtils from "GameAutocompleteUtils" /* 7175 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import _slicedToArray from "module_32" /* 32 */;
@@ -45,7 +45,7 @@ export default function useInterestGameSearch(name) {
             const obj2 = { value, done: true };
             return obj2;
           } else {
-            return { value: "HermesInternal", done: null };
+            return { value: "JSON", done: "JSON" };
           }
         } else {
           try {
@@ -71,7 +71,7 @@ export default function useInterestGameSearch(name) {
                 } else if (query.signal.aborted) {
                   c4 = 0;
                   c6 = 3;
-                  return { value: "HermesInternal", done: null };
+                  return { value: "JSON", done: "JSON" };
                 } else {
                   const results = GameAutocompleteStore.getResults(query, DEFAULT);
                   query = results;

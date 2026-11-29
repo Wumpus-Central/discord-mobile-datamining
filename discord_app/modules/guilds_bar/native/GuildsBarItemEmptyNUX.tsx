@@ -1,13 +1,13 @@
-// === Module 18144: GuildsBarItemEmptyNUX ===
+// === Module 18152: GuildsBarItemEmptyNUX ===
 
-// Module 18144 (GuildsBarItemEmptyNUX)
+// Module 18152 (GuildsBarItemEmptyNUX)
 import nativeDefault from "native" /* 575 */;
 import _modDef1654 from "module_1654" /* 1654 */;
 import FastImageDefault from "FastImage" /* 5730 */;
 import NativeViewDefault from "NativeView" /* 7055 */;
 import transitionToGuild from "transitionToGuild" /* 8601 */;
 import _modDef8802 from "module_8802" /* 8802 */;
-import usePressabilityDefault from "usePressability" /* 18091 */;
+import usePressabilityDefault from "usePressability" /* 18099 */;
 import noop from "module_19" /* 19 */;
 import SelectedGuildStore from "SelectedGuildStore" /* 5076 */;
 
@@ -19,7 +19,7 @@ function handlePress() {
 }
 get_ActivityIndicator = fn(17);
 ({ Pressable: closure_4, View: hasOwnProperty } = get_ActivityIndicator);
-const GuildsBarConstants = fn(18078);
+const GuildsBarConstants = fn(18086);
 ({ GUILD_ITEM_HIT_SLOP: metroImportDefault, useGuildWrapperSize: closure_8 } = GuildsBarConstants);
 const EMPTY_NUX_SERVER = fn(1071).EMPTY_NUX_SERVER;
 const MODE_CHANGE_PHYSICS = fn(9430).MODE_CHANGE_PHYSICS;
@@ -117,7 +117,7 @@ export default noop.memo(function GuildsBarEmptyNUX() {
     const intl2 = tmp(1112).intl;
     obj17.children = intl2.string(tmp(1112).t["3S2xmm"]);
     obj16.title = closure_11(tmp(5634).Text, obj17);
-    obj15.children = closure_11(tmp(18102).HomeDrawerSharedItem, obj16);
+    obj15.children = closure_11(tmp(18110).HomeDrawerSharedItem, obj16);
     tmp21Result = closure_11(tmp3(7055), obj15);
     const tmp3Result4 = tmp3(7055);
   }

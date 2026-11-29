@@ -1,9 +1,9 @@
-// === Module 11617: OrbCheckoutModalContext ===
+// === Module 11619: OrbCheckoutModalContext ===
 
-// Module 11617 (OrbCheckoutModalContext)
+// Module 11619 (OrbCheckoutModalContext)
 import jsxProd from "jsxProd" /* 21 */;
 import OrbCheckoutUtils from "OrbCheckoutUtils" /* 7597 */;
-import OrbCheckoutHooks from "OrbCheckoutHooks" /* 11618 */;
+import OrbCheckoutHooks from "OrbCheckoutHooks" /* 11620 */;
 import noop from "module_19" /* 19 */;
 import OrderRecord from "OrderRecord" /* 9120 */;
 import v1 from "v1" /* 1269 */;
@@ -11,7 +11,7 @@ import size from "module_2" /* 2 */;
 
 ({ useContext: c2, useMemo: c3 } = noop);
 const jsx = jsxProd.jsx;
-let obj = { skuId: "123", skuProductLine: null, skuApplicationId: "r", loadId: "Promise", analyticsLocations: null, analyticsSourceLocation: null, isRedeeming: null, isCreatingOrder: null, orbRedemptionError: false, orbCheckoutErrorMessage: null, orbProductContext: true, orbChargeAmount: null, isOrdersCheckout: 500, onRedeemVirtualCurrency: null };
+let obj = { skuId: "123", skuProductLine: null, skuApplicationId: "isArray", loadId: "String", analyticsLocations: null, analyticsSourceLocation: null, isRedeeming: null, isCreatingOrder: null, orbRedemptionError: false, orbCheckoutErrorMessage: null, orbProductContext: true, orbChargeAmount: null, isOrdersCheckout: 500, onRedeemVirtualCurrency: null };
 obj.loadId = v1.v4();
 obj.analyticsLocations = [];
 obj.onRedeemVirtualCurrency = function onRedeemVirtualCurrency() {

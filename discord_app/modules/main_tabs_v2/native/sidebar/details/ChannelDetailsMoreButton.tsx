@@ -1,9 +1,9 @@
-// === Module 19073: ChannelDetailsMoreButton ===
+// === Module 19084: ChannelDetailsMoreButton ===
 
-// Module 19073 (ChannelDetailsMoreButton)
+// Module 19084 (ChannelDetailsMoreButton)
 import _modDef8626 from "module_8626" /* 8626 */;
 import PressableNavigatorButtonWrapperDefault from "PressableNavigatorButtonWrapper" /* 9008 */;
-import openChannelLongPressActionSheet from "openChannelLongPressActionSheet" /* 11407 */;
+import openChannelLongPressActionSheet from "openChannelLongPressActionSheet" /* 11408 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;

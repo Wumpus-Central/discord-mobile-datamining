@@ -1,13 +1,13 @@
-// === Module 18991: renderChannelContent ===
+// === Module 19003: renderChannelContent ===
 
-// Module 18991 (renderChannelContent)
+// Module 19003 (renderChannelContent)
 import Text_Text from "Text/Text" /* 5634 */;
 import isRoleRequiredDefault from "isRoleRequired" /* 7128 */;
 import LockIcon from "LockIcon" /* 7161 */;
 import WarningIcon from "WarningIcon" /* 7942 */;
-import GuildRoleSubscriptionGatedChannelIconDefault from "GuildRoleSubscriptionGatedChannelIcon" /* 17853 */;
-import getLayoutStylesDefault from "getLayoutStyles" /* 18988 */;
-import ChannelTitleDefault from "ChannelTitle" /* 18992 */;
+import GuildRoleSubscriptionGatedChannelIconDefault from "GuildRoleSubscriptionGatedChannelIcon" /* 17861 */;
+import getLayoutStylesDefault from "getLayoutStyles" /* 19000 */;
+import ChannelTitleDefault from "ChannelTitle" /* 19004 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;

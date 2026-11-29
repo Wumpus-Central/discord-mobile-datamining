@@ -1,6 +1,6 @@
-// === Module 11160: PremiumGiftFeaturesCard ===
+// === Module 11161: PremiumGiftFeaturesCard ===
 
-// Module 11160 (PremiumGiftFeaturesCard)
+// Module 11161 (PremiumGiftFeaturesCard)
 import initialize from "initialize" /* 504 */;
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1112 */;
@@ -17,13 +17,13 @@ import PremiumFeaturesBackgroundDefault from "PremiumFeaturesBackground" /* 9709
 import PremiumFeaturesLogoDefault from "PremiumFeaturesLogo" /* 9711 */;
 import PremiumFeaturesWumpusDefault from "PremiumFeaturesWumpus" /* 9713 */;
 import PremiumFeatureListDefault from "PremiumFeatureList" /* 9718 */;
-import GiftPromotionReminderExperiment2 from "GiftPromotionReminderExperiment" /* 11152 */;
-import usePremiumProductPricingStringDefault from "usePremiumProductPricingString" /* 11161 */;
-import useShouldShowGiftingPromotionDecoDefault from "useShouldShowGiftingPromotionDeco" /* 11162 */;
-import MarketingComponentHooks from "MarketingComponentHooks" /* 11163 */;
-import SlayerStorefrontTimeUtils from "SlayerStorefrontTimeUtils" /* 11164 */;
-import PremiumGiftPromotionDetailsDefault from "PremiumGiftPromotionDetails" /* 11165 */;
-import PremiumGiftCountdownBadgeDefault from "PremiumGiftCountdownBadge" /* 11175 */;
+import GiftPromotionReminderExperiment2 from "GiftPromotionReminderExperiment" /* 11153 */;
+import usePremiumProductPricingStringDefault from "usePremiumProductPricingString" /* 11162 */;
+import useShouldShowGiftingPromotionDecoDefault from "useShouldShowGiftingPromotionDeco" /* 11163 */;
+import MarketingComponentHooks from "MarketingComponentHooks" /* 11164 */;
+import SlayerStorefrontTimeUtils from "SlayerStorefrontTimeUtils" /* 11165 */;
+import PremiumGiftPromotionDetailsDefault from "PremiumGiftPromotionDetails" /* 11166 */;
+import PremiumGiftCountdownBadgeDefault from "PremiumGiftCountdownBadge" /* 11176 */;
 import noop from "module_19" /* 19 */;
 import PromotionsStore from "PromotionsStore" /* 9163 */;
 

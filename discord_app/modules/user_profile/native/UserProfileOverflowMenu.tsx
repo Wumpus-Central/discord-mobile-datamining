@@ -1,6 +1,6 @@
-// === Module 14866: UserProfileOverflowMenu ===
+// === Module 14867: UserProfileOverflowMenu ===
 
-// Module 14866 (UserProfileOverflowMenu)
+// Module 14867 (UserProfileOverflowMenu)
 import asyncRequireImpl from "asyncRequireImpl" /* 2120 */;
 import UserUtilsDefault from "UserUtils" /* 5099 */;
 import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5257 */;
@@ -10,13 +10,13 @@ import showUserProfileActionSheetDefault from "showUserProfileActionSheet" /* 61
 import ClipboardUtils from "ClipboardUtils" /* 7538 */;
 import ChannelActionCreatorsDefault from "ChannelActionCreators" /* 7847 */;
 import CallActionCreatorsDefault from "CallActionCreators" /* 7849 */;
-import isGameOrganizationInviteRecipientDefault from "isGameOrganizationInviteRecipient" /* 12096 */;
-import openGameOrganizationInvitePickerDefault from "openGameOrganizationInvitePicker" /* 12130 */;
-import getApplicationInstallURL from "getApplicationInstallURL" /* 13100 */;
-import GuildInviteUtils from "GuildInviteUtils" /* 14867 */;
-import openShopThisLookActionSheet from "openShopThisLookActionSheet" /* 14876 */;
-import ShopThisLookAnalyticsUtils from "ShopThisLookAnalyticsUtils" /* 14880 */;
-import openUserContextMenuCommandsDefault from "openUserContextMenuCommands" /* 14886 */;
+import isGameOrganizationInviteRecipientDefault from "isGameOrganizationInviteRecipient" /* 12098 */;
+import openGameOrganizationInvitePickerDefault from "openGameOrganizationInvitePicker" /* 12132 */;
+import getApplicationInstallURL from "getApplicationInstallURL" /* 13101 */;
+import GuildInviteUtils from "GuildInviteUtils" /* 14868 */;
+import openShopThisLookActionSheet from "openShopThisLookActionSheet" /* 14877 */;
+import ShopThisLookAnalyticsUtils from "ShopThisLookAnalyticsUtils" /* 14881 */;
+import openUserContextMenuCommandsDefault from "openUserContextMenuCommands" /* 14887 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
 import ChannelRTCStore from "ChannelRTCStore" /* 6933 */;
@@ -318,7 +318,7 @@ export default function UserProfileOverflowMenu(user) {
         label: stringResult,
         action() {
               trackUserProfileAction({ action: "PRESS_SET_FRIEND_NICKNAME", analyticsLocations });
-              ModalActionCreatorsDefault.pushLazy(asyncRequireImpl(14883, dependencyMap.paths), { userId: id, showUserProfile: callback1 });
+              ModalActionCreatorsDefault.pushLazy(asyncRequireImpl(14884, dependencyMap.paths), { userId: id, showUserProfile: callback1 });
               const obj = { action: "PRESS_SET_FRIEND_NICKNAME", analyticsLocations };
               const obj3 = { userId: id, showUserProfile: callback1 };
               ActionSheetActionCreatorsDefault.hideActionSheet();

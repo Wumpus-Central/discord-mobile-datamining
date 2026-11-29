@@ -1,10 +1,10 @@
-// === Module 14416: ApplicationSubscriptionPurchaseSystemMessage ===
+// === Module 14417: ApplicationSubscriptionPurchaseSystemMessage ===
 
-// Module 14416 (ApplicationSubscriptionPurchaseSystemMessage)
-import ApplicationSubscriptionSystemMessageUtils from "ApplicationSubscriptionSystemMessageUtils" /* 10612 */;
-import useAuthorWithProcessedColor from "useAuthorWithProcessedColor" /* 12008 */;
-import formatUsernameOnClickDefault from "formatUsernameOnClick" /* 14379 */;
-import createCommonMessageDefault from "createCommonMessage" /* 14380 */;
+// Module 14417 (ApplicationSubscriptionPurchaseSystemMessage)
+import ApplicationSubscriptionSystemMessageUtils from "ApplicationSubscriptionSystemMessageUtils" /* 10613 */;
+import useAuthorWithProcessedColor from "useAuthorWithProcessedColor" /* 12010 */;
+import formatUsernameOnClickDefault from "formatUsernameOnClick" /* 14380 */;
+import createCommonMessageDefault from "createCommonMessage" /* 14381 */;
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/messages/native/renderer/system_messages/ApplicationSubscriptionPurchaseSystemMessage.tsx");

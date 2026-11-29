@@ -1,12 +1,12 @@
-// === Module 13377: ApplicationCommandDiscoveryManager ===
+// === Module 13378: ApplicationCommandDiscoveryManager ===
 
-// Module 13377 (ApplicationCommandDiscoveryManager)
+// Module 13378 (ApplicationCommandDiscoveryManager)
 import module_560 from "module_560" /* 560 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;
 
-const useCommandDiscoveryManager = module_560.create(() => ({ initialSectionId: "top" }));
+const useCommandDiscoveryManager = module_560.create(() => ({ initialSectionId: "isArray" }));
 const result = size.fileFinishedImporting("modules/application_commands/ApplicationCommandDiscoveryManager.tsx");
 
 export { useCommandDiscoveryManager };

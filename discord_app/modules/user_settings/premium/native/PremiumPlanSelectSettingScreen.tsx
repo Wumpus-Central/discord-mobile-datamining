@@ -2,7 +2,7 @@
 
 // Module 16504 (PremiumPlanSelectSettingScreen)
 import useSettingNavigationRoute from "useSettingNavigationRoute" /* 7350 */;
-import PremiumPlanSelectDefault from "PremiumPlanSelect" /* 14010 */;
+import PremiumPlanSelectDefault from "PremiumPlanSelect" /* 14011 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;

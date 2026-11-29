@@ -1,13 +1,13 @@
-// === Module 14229: GameProfileSimilarGames ===
+// === Module 14230: GameProfileSimilarGames ===
 
-// Module 14229 (GameProfileSimilarGames)
+// Module 14230 (GameProfileSimilarGames)
 import nativeDefault from "native" /* 575 */;
 import useWindowDimensionsDefault from "useWindowDimensions" /* 1495 */;
 import GameProfileActionCreatorsDefault from "GameProfileActionCreators" /* 8750 */;
 import GameProfileAnalyticUtils from "GameProfileAnalyticUtils" /* 8755 */;
-import GameProfileSkeleton from "GameProfileSkeleton" /* 14195 */;
-import GameProfileSkeletonCardRowDefault from "GameProfileSkeletonCardRow" /* 14201 */;
-import useSimilarGamesDefault from "useSimilarGames" /* 14230 */;
+import GameProfileSkeleton from "GameProfileSkeleton" /* 14196 */;
+import GameProfileSkeletonCardRowDefault from "GameProfileSkeletonCardRow" /* 14202 */;
+import useSimilarGamesDefault from "useSimilarGames" /* 14231 */;
 import noop from "module_19" /* 19 */;
 
 const GameProfileSkeletonDefault = GameProfileSkeleton;
@@ -123,7 +123,7 @@ let closure_16 = noop.memo(function GameProfileSimilarGamesSkeleton(cardWidth) {
   const obj = { style: tmp.container, headerStyle: tmp.header, showViewAllSkeleton: false, skeletonTitleWidth: 124, children: null };
   const obj2 = { contentContainerStyle: tmp.skeletonCards, children: Array.from({ length: 4 }, (arg0, key) => <closure_15 key={key} animationDelayMs={key * GameProfileSkeleton.SKELETON_CARD_ANIMATION_DELAY_MS} cardWidth={cardWidth} />) };
   obj.children = jsx(GameProfileSkeletonCardRowDefault, { contentContainerStyle: tmp.skeletonCards, children: Array.from({ length: 4 }, (arg0, key) => <closure_15 key={key} animationDelayMs={key * GameProfileSkeleton.SKELETON_CARD_ANIMATION_DELAY_MS} cardWidth={cardWidth} />) });
-  return jsx(cardWidth(14194).GameProfileSectionSkeleton, { style: tmp.container, headerStyle: tmp.header, showViewAllSkeleton: false, skeletonTitleWidth: 124, children: null });
+  return jsx(cardWidth(14195).GameProfileSectionSkeleton, { style: tmp.container, headerStyle: tmp.header, showViewAllSkeleton: false, skeletonTitleWidth: 124, children: null });
 });
 let size = fn(2);
 let result = size.fileFinishedImporting("modules/game_profile/native/components/GameProfileSimilarGames.tsx");
@@ -146,7 +146,7 @@ export default function GameProfileSimilarGames(trackAction) {
       obj3.title = intl.string(trackAction(1112).t["6rLyQB"]);
       const obj5 = {
         horizontal: true,
-        renderScrollComponent: tmp2(14174),
+        renderScrollComponent: tmp2(14175),
         data: similarGames,
         renderItem(game) {
               return <closure_14 game={game.item} trackAction={trackAction} cardWidth={cardWidth} />;
@@ -160,7 +160,7 @@ export default function GameProfileSimilarGames(trackAction) {
       };
       obj3.children = jsx(trackAction(7482).FlashList, {
         horizontal: true,
-        renderScrollComponent: tmp2(14174),
+        renderScrollComponent: tmp2(14175),
         data: similarGames,
         renderItem(game) {
               return <closure_14 game={game.item} trackAction={trackAction} cardWidth={cardWidth} />;
@@ -172,8 +172,8 @@ export default function GameProfileSimilarGames(trackAction) {
         decelerationRate: "fast",
         snapToInterval: result + tmp5
       });
-      tmp7 = jsx(tmp2(14194), { style: null, headerStyle: null, title: null, children: null });
-      const tmp2Result = tmp2(14194);
+      tmp7 = jsx(tmp2(14195), { style: null, headerStyle: null, title: null, children: null });
+      const tmp2Result = tmp2(14195);
     }
   }
   return tmp7;

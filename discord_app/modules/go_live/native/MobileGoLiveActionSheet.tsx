@@ -1,6 +1,6 @@
-// === Module 10359: MobileGoLiveActionSheet ===
+// === Module 10360: MobileGoLiveActionSheet ===
 
-// Module 10359 (MobileGoLiveActionSheet)
+// Module 10360 (MobileGoLiveActionSheet)
 import nativeDefault from "native" /* 575 */;
 import ConstantsIOS from "ConstantsIOS" /* 1091 */;
 import util from "util" /* 1112 */;
@@ -17,9 +17,9 @@ import MobilePhoneIcon from "MobilePhoneIcon" /* 7324 */;
 import StreamActionCreators from "StreamActionCreators" /* 8420 */;
 import PremiumUpsellUtilsDefault from "PremiumUpsellUtils" /* 9587 */;
 import _modDef9636 from "module_9636" /* 9636 */;
-import getStreamSettingsForPreset from "getStreamSettingsForPreset" /* 10360 */;
-import SpeedometerIcon from "SpeedometerIcon" /* 10376 */;
-import ImageSparkleIcon from "ImageSparkleIcon" /* 10378 */;
+import getStreamSettingsForPreset from "getStreamSettingsForPreset" /* 10361 */;
+import SpeedometerIcon from "SpeedometerIcon" /* 10377 */;
+import ImageSparkleIcon from "ImageSparkleIcon" /* 10379 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
 import ApplicationStreamingSettingsStore from "ApplicationStreamingSettingsStore" /* 6029 */;
@@ -312,5 +312,5 @@ export function showMobileGoLiveActionSheet(location_stack) {
   const obj = ActionSheetActionCreatorsDefault;
   obj2.impressionName = discord_common_AnalyticsUtils.ImpressionNames.MOBILE_GO_LIVE_ACTION_SHEET;
   obj2.impressionProperties = { location_stack };
-  obj.openLazy(asyncRequireImpl(10359, dependencyMap.paths), MobileGoLiveActionSheet, obj2);
+  obj.openLazy(asyncRequireImpl(10360, dependencyMap.paths), MobileGoLiveActionSheet, obj2);
 }

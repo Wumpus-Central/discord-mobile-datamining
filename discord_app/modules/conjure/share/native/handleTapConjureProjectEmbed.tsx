@@ -1,12 +1,12 @@
-// === Module 12379: handleTapConjureProjectEmbed ===
+// === Module 12380: handleTapConjureProjectEmbed ===
 
-// Module 12379 (handleTapConjureProjectEmbed)
-import openFrameDefault from "openFrame" /* 10104 */;
-import conjureSharedProjectCoverTargetDefault from "conjureSharedProjectCoverTarget" /* 12005 */;
-import launchConjureSharedProjectDefault from "launchConjureSharedProject" /* 12380 */;
+// Module 12380 (handleTapConjureProjectEmbed)
+import openFrameDefault from "openFrame" /* 10105 */;
+import conjureSharedProjectCoverTargetDefault from "conjureSharedProjectCoverTarget" /* 12007 */;
+import launchConjureSharedProjectDefault from "launchConjureSharedProject" /* 12381 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import ConjureProjectStore from "ConjureProjectStore" /* 6934 */;
-import ConjureSharedProjectStore from "ConjureSharedProjectStore" /* 12002 */;
+import ConjureSharedProjectStore from "ConjureSharedProjectStore" /* 12004 */;
 
 const require = fn;
 function runConjureSharedProjectCoverAction(applicationId, arg1, channelId) {
@@ -69,7 +69,7 @@ let closure_9 = async function _handleTapConjureProjectEmbed(arg0) {
       const obj3 = { value, done: true };
       return obj3;
     } else {
-      return { value: "HermesInternal", done: null };
+      return { value: "JSON", done: "JSON" };
     }
   } else {
     try {

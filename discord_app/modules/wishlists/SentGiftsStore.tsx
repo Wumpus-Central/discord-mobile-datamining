@@ -1,6 +1,6 @@
-// === Module 11675: SentGiftsStore ===
+// === Module 11677: SentGiftsStore ===
 
-// Module 11675 (SentGiftsStore)
+// Module 11677 (SentGiftsStore)
 import initializeDefault from "initialize" /* 504 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import _slicedToArray from "module_32" /* 32 */;

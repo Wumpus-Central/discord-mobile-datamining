@@ -1,14 +1,14 @@
-// === Module 18418: GuildFeedBanner ===
+// === Module 18426: GuildFeedBanner ===
 
-// Module 18418 (GuildFeedBanner)
+// Module 18426 (GuildFeedBanner)
 import nativeDefault from "native" /* 575 */;
 import PlatformUtils from "PlatformUtils" /* 1379 */;
 import AvatarUtilsDefault from "AvatarUtils" /* 1413 */;
 import timing_timing from "timing/timing" /* 5253 */;
 import timingPresets from "timingPresets" /* 5256 */;
-import GuildPopoutActionCreators from "GuildPopoutActionCreators" /* 15393 */;
+import GuildPopoutActionCreators from "GuildPopoutActionCreators" /* 15394 */;
 import noop from "module_19" /* 19 */;
-import GuildPopoutStore from "GuildPopoutStore" /* 15392 */;
+import GuildPopoutStore from "GuildPopoutStore" /* 15393 */;
 import GuildStore from "GuildStore" /* 4914 */;
 
 require = fn;
@@ -156,7 +156,7 @@ function GuildFeedBanner(guild) {
                   const obj2 = { text: null, icon: null };
                   const intl = _undefined(1112).intl;
                   obj2.text = intl.string(_undefined(1112).t.O8lDI2);
-                  obj2.icon = _undefined(11897).ExperimentalWebIcon;
+                  obj2.icon = _undefined(11899).ExperimentalWebIcon;
                   sharedValue(5725).open("DISCOVERABLE_GUILD_HEADER_PUBLIC_INFO", obj2);
                 },
           children: null
@@ -200,16 +200,16 @@ function GuildFeedBanner(guild) {
     return closure_11(tmp18, obj4);
   } else {
     if (tmp2Result6.isThemeDark(tmp10)) {
-      let tmp8Result2 = tmp8(18420);
+      let tmp8Result2 = tmp8(18428);
     } else {
-      tmp8Result2 = tmp8(18421);
+      tmp8Result2 = tmp8(18429);
     }
     tmp2Result6 = tmp2(5050);
   }
   const tmp2Result5 = require("useDrawerWidth");
 }
 const View = fn(17).View;
-const GuildFeedConstants = fn(18419);
+const GuildFeedConstants = fn(18427);
 const GUILD_FEED_CARD_MARGIN_HORIZONTAL = GuildFeedConstants.GUILD_FEED_CARD_MARGIN_HORIZONTAL;
 let closure_8 = GuildFeedConstants.GUILD_FEED_MIN_BANNER_HEIGHT;
 const GuildFeatures = fn(1071).GuildFeatures;

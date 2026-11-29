@@ -1,6 +1,6 @@
-// === Module 14232: GameProfileDetails ===
+// === Module 14233: GameProfileDetails ===
 
-// Module 14232 (GameProfileDetails)
+// Module 14233 (GameProfileDetails)
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1112 */;
 import Server from "Server" /* 2118 */;
@@ -34,11 +34,11 @@ const IGDB_ATTRIBUTION_LINK = fn(8762).IGDB_ATTRIBUTION_LINK;
 const jsxProd = fn(21);
 ({ jsx: closure_8, jsxs: closure_9 } = jsxProd);
 let obj = {};
-obj[fn(8759).PlatformType.DESKTOP] = fn(13364).ScreenIcon;
+obj[fn(8759).PlatformType.DESKTOP] = fn(13365).ScreenIcon;
 obj.mobile = fn(7324).MobilePhoneIcon;
 obj[fn(8759).PlatformType.XBOX] = fn(8784).XboxNeutralIcon;
-obj[fn(8759).PlatformType.PLAYSTATION] = fn(14233).PlaystationNeutralIcon;
-obj[fn(8759).PlatformType.NINTENDO] = fn(14235).NintendoSwitchNeutralIcon;
+obj[fn(8759).PlatformType.PLAYSTATION] = fn(14234).PlaystationNeutralIcon;
+obj[fn(8759).PlatformType.NINTENDO] = fn(14236).NintendoSwitchNeutralIcon;
 obj[fn(8759).PlatformType.ROBLOX] = fn(8774).RobloxNeutralIcon;
 const createStyles = fn(5043);
 let obj3 = { container: { gap: nativeDefault.space.PX_8 }, headerText: null, detailsContainer: null, detailsRow: null, detailsRowValue: null, detailsRowBottomBorder: null, platformsContainer: null, linksContainer: null };
@@ -131,7 +131,7 @@ export default function GameProfileDetails(game) {
               items.push(obj2);
             }
             if (length.length <= 0) {
-              const mapped3 = gameProfileLinks.map((item) => trackAction(14239)(item, trackAction(575).colors.ICON_SUBTLE));
+              const mapped3 = gameProfileLinks.map((item) => trackAction(14240)(item, trackAction(575).colors.ICON_SUBTLE));
               const found = mapped3.filter((item) => null != item);
               if (found.length > 0) {
                 const obj3 = { label: null, value: null };
@@ -169,7 +169,7 @@ export default function GameProfileDetails(game) {
               const obj8 = {
                 style: closure_2.platformsContainer,
                 children: length.map((item) => {
-                            obj = { size: "md", color: trackAction(575).colors.ICON_SUBTLE, accessibilityLabel: game(14238).getGameProfilePlatformText(item) };
+                            obj = { size: "md", color: trackAction(575).colors.ICON_SUBTLE, accessibilityLabel: game(14239).getGameProfilePlatformText(item) };
                             return closure_1_8(closure_1_10[item], obj, item);
                           })
               };

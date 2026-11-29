@@ -1,6 +1,6 @@
-// === Module 18202: useMeasureDockGlowOffset ===
+// === Module 18210: useMeasureDockGlowOffset ===
 
-// Module 18202 (useMeasureDockGlowOffset)
+// Module 18210 (useMeasureDockGlowOffset)
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
 

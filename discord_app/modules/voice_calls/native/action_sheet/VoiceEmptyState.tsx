@@ -1,12 +1,12 @@
-// === Module 14343: VoiceEmptyState ===
+// === Module 14344: VoiceEmptyState ===
 
-// Module 14343 (VoiceEmptyState)
+// Module 14344 (VoiceEmptyState)
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1112 */;
 import native from "native" /* 1186 */;
 import useSafeAreaInsetsDefault from "useSafeAreaInsets" /* 1629 */;
-import _modDef14344 from "module_14344" /* 14344 */;
-import JoinVoiceChannelButtonDefault from "JoinVoiceChannelButton" /* 14345 */;
+import _modDef14345 from "module_14345" /* 14345 */;
+import JoinVoiceChannelButtonDefault from "JoinVoiceChannelButton" /* 14346 */;
 import noop from "module_19" /* 19 */;
 import TextStyles_mod from "TextStyles" /* 6822 */;
 
@@ -43,8 +43,8 @@ export default function VoiceEmptyState(channel) {
   obj4.title = intl.string(util.t["/HABZo"]);
   const intl2 = util.intl;
   obj4.body = intl2.string(util.t["5Jy2FY"]);
-  obj4.lightSource = _modDef14344;
-  obj4.darkSource = _modDef14344;
+  obj4.lightSource = _modDef14345;
+  obj4.darkSource = _modDef14345;
   ({ emptyTitle: obj3.titleStyle, emptyBody: obj3.bodyStyle } = tmp);
   obj4.imageStyle = { marginBottom: 16, marginTop: 20 };
   const items1 = [React4(native.ThemedEmptyState, obj4), React4(JoinVoiceChannelButtonDefault, { channel: channel.channel, style: tmp.button })];

@@ -1,6 +1,6 @@
-// === Module 18364: ContentInventoryEntryContainer ===
+// === Module 18372: ContentInventoryEntryContainer ===
 
-// Module 18364 (ContentInventoryEntryContainer)
+// Module 18372 (ContentInventoryEntryContainer)
 import nativeDefault from "native" /* 575 */;
 import PlatformUtils from "PlatformUtils" /* 1379 */;
 import showUserProfileActionSheetDefault from "showUserProfileActionSheet" /* 6133 */;
@@ -12,7 +12,7 @@ require = fn;
 const View = fn(17).View;
 const jsxProd = fn(21);
 ({ jsx: closure_6, jsxs: metroImportDefault } = jsxProd);
-const createICYMIStyles = fn(18310);
+const createICYMIStyles = fn(18318);
 const iCYMIStyles = createICYMIStyles.createICYMIStyles((marginBottom, arg1) => {
   let num = 0;
   if (!arg1) {
@@ -91,7 +91,7 @@ export default function ContentInventoryEntryContainer(contentId) {
     items2[1] = screenshotContainer;
     obj4.style = items2;
     let obj5 = { style: tmp.header, children: null };
-    let obj6 = { animate: true, size: tmp3(tmp4[12]).AvatarSizes.NORMAL, user: stateFromStores, guildId: "Array" };
+    let obj6 = { animate: true, size: tmp3(tmp4[12]).AvatarSizes.NORMAL, user: stateFromStores, guildId: "t" };
     const items3 = [closure_6(tmp3(tmp4[12]).Avatar, obj6, stateFromStores.id), ];
     let obj7 = { style: tmp.headerInfo, children: null };
     const obj8 = { style: tmp.title, children: title };

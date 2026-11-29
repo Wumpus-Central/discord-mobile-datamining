@@ -1,9 +1,9 @@
-// === Module 14958: VideoSlashIcon ===
+// === Module 14959: VideoSlashIcon ===
 
-// Module 14958 (VideoSlashIcon)
+// Module 14959 (VideoSlashIcon)
 import nativeDefault from "native" /* 575 */;
 import BaseIconImage from "BaseIconImage" /* 5729 */;
-import _mod14959 from "module_14959" /* 14959 */;
+import _mod14960 from "module_14960" /* 14960 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
@@ -18,5 +18,5 @@ export function VideoSlashIcon(color) {
   }
   const merged = Object.assign(color, Object.assign({ style: 0, color: 0 }));
   const merged1 = Object.assign(merged);
-  return jsx(BaseIconImage.BaseIconImage, { source: _mod14959, color: INTERACTIVE_ICON_DEFAULT, style: color.style });
+  return jsx(BaseIconImage.BaseIconImage, { source: _mod14960, color: INTERACTIVE_ICON_DEFAULT, style: color.style });
 }

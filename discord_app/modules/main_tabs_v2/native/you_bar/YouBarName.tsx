@@ -1,13 +1,13 @@
-// === Module 18187: YouBarName ===
+// === Module 18195: YouBarName ===
 
-// Module 18187 (YouBarName)
+// Module 18195 (YouBarName)
 import nativeDefault from "native" /* 575 */;
 import GuildTagDefault from "GuildTag" /* 8723 */;
-import UsernameWithEffectsDefault from "UsernameWithEffects" /* 9809 */;
-import ChevronSmallDownIcon from "ChevronSmallDownIcon" /* 9817 */;
-import useDiscoverableApplicationStream from "useDiscoverableApplicationStream" /* 11366 */;
-import useUserVoiceActivity from "useUserVoiceActivity" /* 11367 */;
-import shouldShowActivityStatusDefault from "shouldShowActivityStatus" /* 18188 */;
+import UsernameWithEffectsDefault from "UsernameWithEffects" /* 9810 */;
+import ChevronSmallDownIcon from "ChevronSmallDownIcon" /* 9818 */;
+import useDiscoverableApplicationStream from "useDiscoverableApplicationStream" /* 11367 */;
+import useUserVoiceActivity from "useUserVoiceActivity" /* 11368 */;
+import shouldShowActivityStatusDefault from "shouldShowActivityStatus" /* 18196 */;
 import noop from "module_19" /* 19 */;
 import ApplicationStreamingStore from "ApplicationStreamingStore" /* 6813 */;
 import ChannelStore from "ChannelStore" /* 4892 */;
@@ -65,7 +65,7 @@ export default noop.memo(function YouName(username) {
   const obj5 = { style: tmp.statusRow, children: null };
   if (stateFromStores1) {
     const obj6 = { userId, emojiSize: 16, maxFontSizeMultiplier: 1.75 };
-    let tmp9Result = closure_11(stateFromStores(11364), obj6);
+    let tmp9Result = closure_11(stateFromStores(11365), obj6);
   } else {
     let emoji;
     if (customStatusActivity != null) {
@@ -74,7 +74,7 @@ export default noop.memo(function YouName(username) {
     let tmp11Result2 = null;
     if (null != emoji) {
       const obj7 = { size: 16, style: tmp.statusEmoji, emoji: customStatusActivity.emoji };
-      tmp11Result2 = closure_11(stateFromStores(11382), obj7);
+      tmp11Result2 = closure_11(stateFromStores(11383), obj7);
     }
     const items3 = [tmp11Result2, ];
     const obj8 = { variant: "body-xs/medium", color: "text-muted", lineClamp: 1, ellipsizeMode: "tail", maxFontSizeMultiplier: 1.75, style: tmp.statusText, children: null };

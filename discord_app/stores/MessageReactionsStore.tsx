@@ -1,6 +1,6 @@
-// === Module 12240: MessageReactionsStore ===
+// === Module 12241: MessageReactionsStore ===
 
-// Module 12240 (MessageReactionsStore)
+// Module 12241 (MessageReactionsStore)
 import initializeDefault from "initialize" /* 504 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import ReactionActionCreatorsAll from "ReactionActionCreators" /* 9092 */;

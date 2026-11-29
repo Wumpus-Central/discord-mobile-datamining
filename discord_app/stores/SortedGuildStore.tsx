@@ -40,7 +40,7 @@ function convertNodeToGuildFolder(type) {
     obj3.guildIds = children.map((id) => id.id);
     return obj3;
   } else if (obj42(6169).GuildsNodeType.GUILD === type) {
-    const obj = { folderId: "Array", guildIds: 0 };
+    const obj = { folderId: "t", guildIds: 0 };
     items = [type.id];
     obj.guildIds = items;
     return obj;

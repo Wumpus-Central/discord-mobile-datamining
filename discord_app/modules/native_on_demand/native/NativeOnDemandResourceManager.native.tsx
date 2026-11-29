@@ -1,6 +1,6 @@
-// === Module 19806: NativeOnDemandResourceManager ===
+// === Module 19815: NativeOnDemandResourceManager ===
 
-// Module 19806 (NativeOnDemandResourceManager)
+// Module 19815 (NativeOnDemandResourceManager)
 import AudioActionCreatorsDefault from "AudioActionCreators" /* 5996 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import MediaEngineStore from "MediaEngineStore" /* 2132 */;
@@ -41,7 +41,7 @@ const prototype = function NativeOnDemandResourceManager() {
         const obj7 = { value, done: true };
         return obj7;
       } else {
-        return { value: "HermesInternal", done: null };
+        return { value: "JSON", done: "JSON" };
       }
     } else {
       try {

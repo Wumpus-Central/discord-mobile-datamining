@@ -1,7 +1,7 @@
-// === Module 15099: acquireDatagramConnection ===
+// === Module 15100: acquireDatagramConnection ===
 
-// Module 15099 (acquireDatagramConnection)
-import DatagramConnectionRecoveryDefault from "DatagramConnectionRecovery" /* 15103 */;
+// Module 15100 (acquireDatagramConnection)
+import DatagramConnectionRecoveryDefault from "DatagramConnectionRecovery" /* 15104 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;

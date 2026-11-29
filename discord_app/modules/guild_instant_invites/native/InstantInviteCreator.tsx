@@ -1,10 +1,10 @@
-// === Module 11436: InstantInviteCreator ===
+// === Module 11437: InstantInviteCreator ===
 
-// Module 11436 (InstantInviteCreator)
+// Module 11437 (InstantInviteCreator)
 import nativeDefault from "native" /* 575 */;
 import native from "native" /* 1186 */;
 import Stack_Stack from "Stack/Stack" /* 6115 */;
-import DetailedGuildIdentityUserRow from "DetailedGuildIdentityUserRow" /* 11437 */;
+import DetailedGuildIdentityUserRow from "DetailedGuildIdentityUserRow" /* 11438 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;

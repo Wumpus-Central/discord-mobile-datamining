@@ -1,6 +1,6 @@
-// === Module 14456: transformEmbeds ===
+// === Module 14457: transformEmbeds ===
 
-// Module 14456 (transformEmbeds)
+// Module 14457 (transformEmbeds)
 import _mod17 from "module_17" /* 17 */;
 import Constants from "Constants" /* 1071 */;
 import utils_ColorUtils from "utils/ColorUtils" /* 1089 */;
@@ -15,10 +15,10 @@ import ExplicitMediaRedactionModels from "ExplicitMediaRedactionModels" /* 8817 
 import renderer_EmbedUtils from "renderer/EmbedUtils" /* 8822 */;
 import RowGeneratorUtilsDefault from "RowGeneratorUtils" /* 8849 */;
 import sanitizeMediaDimension from "sanitizeMediaDimension" /* 8850 */;
-import MarkupParsers from "MarkupParsers" /* 14424 */;
-import utils from "utils" /* 14457 */;
-import isConjureProjectLinkEmbedDefault from "isConjureProjectLinkEmbed" /* 14458 */;
-import NativeChatCapabilities from "NativeChatCapabilities" /* 14459 */;
+import MarkupParsers from "MarkupParsers" /* 14425 */;
+import utils from "utils" /* 14458 */;
+import isConjureProjectLinkEmbedDefault from "isConjureProjectLinkEmbed" /* 14459 */;
+import NativeChatCapabilities from "NativeChatCapabilities" /* 14460 */;
 import size from "module_2" /* 2 */;
 
 const processColor = _mod17.processColor;
@@ -226,14 +226,14 @@ export default function transformEmbeds(arg0) {
                             const mapped1 = fields.map((rawName) => {
                               let result = null;
                               if (null != rawName.rawName) {
-                                result = channelId(14424).parseEmbedTitleMarkup(rawName.rawName, channelId);
-                                const obj = channelId(14424);
+                                result = channelId(14425).parseEmbedTitleMarkup(rawName.rawName, channelId);
+                                const obj = channelId(14425);
                               }
                               let result1 = null;
                               if (null != rawName.rawValue) {
                                 const obj3 = { description: rawName.rawValue, channelId, isField: true, ignoreCache, replaceMap: { "\t": "" }, showListsAndHeaders, showMaskedLinks };
-                                result1 = channelId(14424).parseEmbedDescriptionMarkup(obj3);
-                                const obj2 = channelId(14424);
+                                result1 = channelId(14425).parseEmbedDescriptionMarkup(obj3);
+                                const obj2 = channelId(14425);
                               }
                               const obj4 = {};
                               const merged = Object.assign(rawName);

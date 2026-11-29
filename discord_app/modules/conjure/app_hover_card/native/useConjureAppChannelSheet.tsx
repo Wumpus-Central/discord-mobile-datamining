@@ -1,7 +1,7 @@
-// === Module 11558: useConjureAppChannelSheet ===
+// === Module 11560: useConjureAppChannelSheet ===
 
-// Module 11558 (useConjureAppChannelSheet)
-import ConjureAppChannelSheetHeaderDefault from "ConjureAppChannelSheetHeader" /* 11563 */;
+// Module 11560 (useConjureAppChannelSheet)
+import ConjureAppChannelSheetHeaderDefault from "ConjureAppChannelSheetHeader" /* 11565 */;
 import noop from "module_19" /* 19 */;
 import ConjureProjectStore from "ConjureProjectStore" /* 6934 */;
 

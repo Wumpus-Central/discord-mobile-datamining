@@ -1,6 +1,6 @@
-// === Module 13534: useAvailableBoostCountForPowerup ===
+// === Module 13535: useAvailableBoostCountForPowerup ===
 
-// Module 13534 (useAvailableBoostCountForPowerup)
+// Module 13535 (useAvailableBoostCountForPowerup)
 import noop from "module_19" /* 19 */;
 import GuildStore from "GuildStore" /* 4914 */;
 import GuildPowerupsStore from "GuildPowerupsStore" /* 8297 */;

@@ -1,6 +1,6 @@
-// === Module 16070: useGuildProfileEditForm ===
+// === Module 16071: useGuildProfileEditForm ===
 
-// Module 16070 (useGuildProfileEditForm)
+// Module 16071 (useGuildProfileEditForm)
 import _objectWithoutProperties from "_objectWithoutProperties" /* 109 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import noop from "module_19" /* 19 */;
@@ -114,7 +114,7 @@ export default function useGuildProfileEditForm() {
           const obj = { value, done: true };
           return obj;
         } else {
-          return { value: "HermesInternal", done: null };
+          return { value: "JSON", done: "JSON" };
         }
       } else {
         try {
@@ -202,7 +202,7 @@ export default function useGuildProfileEditForm() {
                 }
               }
               c6 = 3;
-              return { value: "HermesInternal", done: null };
+              return { value: "JSON", done: "JSON" };
             }
           } else if (1 === tmp6) {
             if (arg0 === 1) {
@@ -231,9 +231,9 @@ export default function useGuildProfileEditForm() {
                   items = [constants.DISPLAY_NAME_STYLE];
                   obj17.perks = items;
                   obj17.content = stateFromStores(6874).QuestContent.DISPLAY_NAME_STYLES_SETTINGS;
-                  obj17.contentSurface = stateFromStores(16067).HexagonCampaignContentSurface.GUILD_PROFILE;
-                  const result2 = stateFromStores(16067).trackHexagonCampaignPerkAction(obj17);
-                  const obj6 = stateFromStores(16067);
+                  obj17.contentSurface = stateFromStores(16068).HexagonCampaignContentSurface.GUILD_PROFILE;
+                  const result2 = stateFromStores(16068).trackHexagonCampaignPerkAction(obj17);
+                  const obj6 = stateFromStores(16068);
                 }
               } else {
                 let avatar;
@@ -251,9 +251,9 @@ export default function useGuildProfileEditForm() {
                     const intl = stateFromStores(1112).intl;
                     stateFromStores = intl.string(stateFromStores(1112).t.s35OuK);
                   }
-                  const result3 = stateFromStores(16068).showGenericGuildProfileUpdateFailureToast(stateFromStores);
+                  const result3 = stateFromStores(16069).showGenericGuildProfileUpdateFailureToast(stateFromStores);
                   closure_131_4 = true;
-                  const obj19 = stateFromStores(16068);
+                  const obj19 = stateFromStores(16069);
                 }
               }
               let tmp61 = closure_131_3;
@@ -287,9 +287,9 @@ export default function useGuildProfileEditForm() {
               const aPIError1 = new stateFromStores(5792).APIError(closure_131_9);
               firstFieldErrorMessage2 = aPIError1.getFirstFieldErrorMessage("banner");
               if (null != firstFieldErrorMessage2) {
-                const result4 = stateFromStores(16068).showGenericGuildProfileUpdateFailureToast(firstFieldErrorMessage2);
+                const result4 = stateFromStores(16069).showGenericGuildProfileUpdateFailureToast(firstFieldErrorMessage2);
                 closure_131_4 = true;
-                const obj2 = stateFromStores(16068);
+                const obj2 = stateFromStores(16069);
               }
             }
             let tmp24 = closure_131_3;
@@ -312,8 +312,8 @@ export default function useGuildProfileEditForm() {
           }
           if (!tmp82) {
             const intl2 = stateFromStores(1112).intl;
-            const result5 = stateFromStores(16068).showGenericGuildProfileUpdateFailureToast(intl2.string(stateFromStores(1112).t.s35OuK));
-            const obj11 = stateFromStores(16068);
+            const result5 = stateFromStores(16069).showGenericGuildProfileUpdateFailureToast(intl2.string(stateFromStores(1112).t.s35OuK));
+            const obj11 = stateFromStores(16069);
           }
           if (closure_131_3) {
             closure_132_13.delay();

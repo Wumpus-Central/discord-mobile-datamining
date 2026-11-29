@@ -1,6 +1,6 @@
-// === Module 10312: StageMusicActionCreators ===
+// === Module 10313: StageMusicActionCreators ===
 
-// Module 10312 (StageMusicActionCreators)
+// Module 10313 (StageMusicActionCreators)
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import size from "module_2" /* 2 */;
 

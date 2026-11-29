@@ -1,14 +1,14 @@
-// === Module 19889: StageSpeakInviteNotificationManager ===
+// === Module 19898: StageSpeakInviteNotificationManager ===
 
-// Module 19889 (StageSpeakInviteNotificationManager)
+// Module 19898 (StageSpeakInviteNotificationManager)
 import util from "util" /* 1112 */;
 import useChannelName from "useChannelName" /* 5659 */;
 import useAudienceRequestToSpeakState from "useAudienceRequestToSpeakState" /* 6803 */;
-import StageChannelUnifiedCallExperiment from "StageChannelUnifiedCallExperiment" /* 10272 */;
-import PushNotificationDefault from "PushNotification" /* 10278 */;
-import NotificationTextUtils from "NotificationTextUtils" /* 10604 */;
-import InAppNotificationUtils from "InAppNotificationUtils" /* 10627 */;
-import InAppNotificationActionCreatorsDefault from "InAppNotificationActionCreators" /* 10629 */;
+import StageChannelUnifiedCallExperiment from "StageChannelUnifiedCallExperiment" /* 10273 */;
+import PushNotificationDefault from "PushNotification" /* 10279 */;
+import NotificationTextUtils from "NotificationTextUtils" /* 10605 */;
+import InAppNotificationUtils from "InAppNotificationUtils" /* 10628 */;
+import InAppNotificationActionCreatorsDefault from "InAppNotificationActionCreators" /* 10630 */;
 import VoicePanelStore from "VoicePanelStore" /* 6965 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
 import ChannelStore from "ChannelStore" /* 4892 */;

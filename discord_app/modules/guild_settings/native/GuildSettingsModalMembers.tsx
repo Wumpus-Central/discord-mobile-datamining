@@ -1,6 +1,6 @@
-// === Module 18436: GuildSettingsModalMembers ===
+// === Module 18444: GuildSettingsModalMembers ===
 
-// Module 18436 (GuildSettingsModalMembers)
+// Module 18444 (GuildSettingsModalMembers)
 import apply from "apply" /* 12 */;
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1112 */;
@@ -8,7 +8,7 @@ import AccessibilityAnnouncer2 from "AccessibilityAnnouncer" /* 5052 */;
 import GuildActionCreatorsDefault from "GuildActionCreators" /* 6991 */;
 import MemberSafetyPermissionsUtils from "MemberSafetyPermissionsUtils" /* 7622 */;
 import sortByMatchScore from "sortByMatchScore" /* 8948 */;
-import RolePillDefault from "RolePill" /* 11442 */;
+import RolePillDefault from "RolePill" /* 11443 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
@@ -92,7 +92,7 @@ let closure_20 = noop.memo(function GuildSettingsModalMember(guild) {
     };
     obj4.start = start;
     obj4.end = end;
-    return closure_15(guildMember(11437), obj4);
+    return closure_15(guildMember(11438), obj4);
   }
   const obj = guild(1501);
 });

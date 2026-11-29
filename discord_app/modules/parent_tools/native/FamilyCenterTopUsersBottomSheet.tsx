@@ -1,6 +1,6 @@
-// === Module 16411: FamilyCenterTopUsersBottomSheet ===
+// === Module 16412: FamilyCenterTopUsersBottomSheet ===
 
-// Module 16411 (FamilyCenterTopUsersBottomSheet)
+// Module 16412 (FamilyCenterTopUsersBottomSheet)
 import util from "util" /* 1112 */;
 import native from "native" /* 1186 */;
 import _modDef2847 from "module_2847" /* 2847 */;
@@ -24,7 +24,7 @@ function UserRow(userActivity) {
     const obj2 = { label: null, subLabel: null, icon: null };
     obj2.label = UserUtilsDefault.getName(user);
     obj2.subLabel = topUserOrGuildDescription;
-    const obj4 = { size: native.AvatarSizes.SMALL, user, guildId: "Array" };
+    const obj4 = { size: native.AvatarSizes.SMALL, user, guildId: "t" };
     obj2.icon = React4(native.Avatar, obj4);
     return React4(TableRow.TableRow, obj2);
   }

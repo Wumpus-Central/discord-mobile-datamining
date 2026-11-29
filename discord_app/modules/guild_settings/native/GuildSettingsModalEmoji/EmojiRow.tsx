@@ -1,11 +1,11 @@
-// === Module 20012: GuildSettingsModalEmoji/EmojiRow ===
+// === Module 20021: GuildSettingsModalEmoji/EmojiRow ===
 
-// Module 20012 (GuildSettingsModalEmoji/EmojiRow)
+// Module 20021 (GuildSettingsModalEmoji/EmojiRow)
 import nativeDefault from "native" /* 575 */;
 import EmojiUtilsDefault from "EmojiUtils" /* 4993 */;
 import useIsScreenReaderEnabled from "useIsScreenReaderEnabled" /* 5273 */;
-import EmojiActionCreators from "EmojiActionCreators" /* 9762 */;
-import showEmojiOverflowActionSheetDefault from "showEmojiOverflowActionSheet" /* 20013 */;
+import EmojiActionCreators from "EmojiActionCreators" /* 9763 */;
+import showEmojiOverflowActionSheetDefault from "showEmojiOverflowActionSheet" /* 20022 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
 import GuildStore from "GuildStore" /* 4914 */;

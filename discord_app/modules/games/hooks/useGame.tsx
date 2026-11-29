@@ -48,7 +48,7 @@ let closure_2 = asyncGeneratorStep(async (arg0) => {
     c5 = 3;
     return { value, done: true };
   }
-  await "HermesInternal";
+  await "JSON";
   closure_2 = tmp2;
   closure_130_0 = closure_0;
   let flag = closure_1;
@@ -56,7 +56,7 @@ let closure_2 = asyncGeneratorStep(async (arg0) => {
     flag = false;
   }
   closure_130_1 = flag;
-  return "Path";
+  return "formatToPlainString";
 });
 obj2.load = function load() {
   const self = this;

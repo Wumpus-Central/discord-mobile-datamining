@@ -1,6 +1,6 @@
-// === Module 14970: UserProfileContent ===
+// === Module 14971: UserProfileContent ===
 
-// Module 14970 (UserProfileContent)
+// Module 14971 (UserProfileContent)
 import util from "util" /* 1112 */;
 import asyncRequireImpl from "asyncRequireImpl" /* 2120 */;
 import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5257 */;
@@ -10,29 +10,29 @@ import UserProfileRolesCardDefault from "UserProfileRolesCard" /* 7535 */;
 import ClipboardUtils from "ClipboardUtils" /* 7538 */;
 import RelationshipActionCreatorsDefault from "RelationshipActionCreators" /* 7850 */;
 import UserProfileSharedStylesDefault from "UserProfileSharedStyles" /* 9488 */;
-import closeVoicePanelsDefault from "closeVoicePanels" /* 9998 */;
-import UserProfileAlertUtils from "UserProfileAlertUtils" /* 13625 */;
-import ProvisionalAccountExplainer from "ProvisionalAccountExplainer" /* 13633 */;
-import UserProfileAboutMeCardDefault from "UserProfileAboutMeCard" /* 13873 */;
-import UserProfileActivityDefault from "UserProfileActivity" /* 14897 */;
-import UserProfileModeratorActionsDefault from "UserProfileModeratorActions" /* 14960 */;
-import UserProfileNoteDefault from "UserProfileNote" /* 14963 */;
-import WishlistUtils from "WishlistUtils" /* 14971 */;
-import UserProfileWidgetsBoardTabDefault from "UserProfileWidgetsBoardTab" /* 14995 */;
-import UserProfileActivityTabDefault from "UserProfileActivityTab" /* 15028 */;
-import PendingBadgeSettings from "PendingBadgeSettings" /* 15040 */;
-import UserProfilePrivateInfoBannerDefault from "UserProfilePrivateInfoBanner" /* 15043 */;
-import UserProfileDismissibleUpsellsDefault from "UserProfileDismissibleUpsells" /* 15044 */;
-import UserProfileGameFriendsCardDefault from "UserProfileGameFriendsCard" /* 15046 */;
-import UserProfileConnections from "UserProfileConnections" /* 15047 */;
-import CheckpointProfileEntrypointDefault from "CheckpointProfileEntrypoint" /* 15052 */;
-import UserProfileWishlistGrid from "UserProfileWishlistGrid" /* 15058 */;
-import UserProfileWishlistSuggestionsGridDefault from "UserProfileWishlistSuggestionsGrid" /* 15067 */;
-import UserProfileIncomingFriendRequestDefault from "UserProfileIncomingFriendRequest" /* 15076 */;
+import closeVoicePanelsDefault from "closeVoicePanels" /* 9999 */;
+import UserProfileAlertUtils from "UserProfileAlertUtils" /* 13626 */;
+import ProvisionalAccountExplainer from "ProvisionalAccountExplainer" /* 13634 */;
+import UserProfileAboutMeCardDefault from "UserProfileAboutMeCard" /* 13874 */;
+import UserProfileActivityDefault from "UserProfileActivity" /* 14898 */;
+import UserProfileModeratorActionsDefault from "UserProfileModeratorActions" /* 14961 */;
+import UserProfileNoteDefault from "UserProfileNote" /* 14964 */;
+import WishlistUtils from "WishlistUtils" /* 14972 */;
+import UserProfileWidgetsBoardTabDefault from "UserProfileWidgetsBoardTab" /* 14996 */;
+import UserProfileActivityTabDefault from "UserProfileActivityTab" /* 15029 */;
+import PendingBadgeSettings from "PendingBadgeSettings" /* 15041 */;
+import UserProfilePrivateInfoBannerDefault from "UserProfilePrivateInfoBanner" /* 15044 */;
+import UserProfileDismissibleUpsellsDefault from "UserProfileDismissibleUpsells" /* 15045 */;
+import UserProfileGameFriendsCardDefault from "UserProfileGameFriendsCard" /* 15047 */;
+import UserProfileConnections from "UserProfileConnections" /* 15048 */;
+import CheckpointProfileEntrypointDefault from "CheckpointProfileEntrypoint" /* 15053 */;
+import UserProfileWishlistGrid from "UserProfileWishlistGrid" /* 15059 */;
+import UserProfileWishlistSuggestionsGridDefault from "UserProfileWishlistSuggestionsGrid" /* 15068 */;
+import UserProfileIncomingFriendRequestDefault from "UserProfileIncomingFriendRequest" /* 15077 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
 import BadgeDirectoryStore from "BadgeDirectoryStore" /* 6383 */;
-import WishlistStore from "WishlistStore" /* 11117 */;
+import WishlistStore from "WishlistStore" /* 11118 */;
 import GuildStore from "GuildStore" /* 4914 */;
 import RelationshipStore from "RelationshipStore" /* 4985 */;
 import UserStore from "UserStore" /* 1387 */;
@@ -69,7 +69,7 @@ function CustomStatusBubble(guildId) {
   const items2 = [channelId, guildId, user];
   let tmp7 = null;
   const callback = noop.useCallback(() => {
-    ActionSheetActionCreatorsDefault.openLazy(asyncRequireImpl(9805, dependencyMap.paths), "UserProfileCustomStatusActionSheet", { user, guildId, channelId }, "stack");
+    ActionSheetActionCreatorsDefault.openLazy(asyncRequireImpl(9806, dependencyMap.paths), "UserProfileCustomStatusActionSheet", { user, guildId, channelId }, "stack");
   }, items2);
   if (null == customStatusActivity) {
     tmp7 = null;
@@ -130,7 +130,7 @@ function RemoveGameFriendIconButton(user) {
   const channelId = user.channelId;
   items = [channelId, guildId, user];
   const callback = noop.useCallback(() => {
-    ActionSheetActionCreatorsDefault.openLazy(asyncRequireImpl(14973, dependencyMap.paths), "UserProfileGameFriendActionSheet", { user, guildId, channelId }, "stack");
+    ActionSheetActionCreatorsDefault.openLazy(asyncRequireImpl(14974, dependencyMap.paths), "UserProfileGameFriendActionSheet", { user, guildId, channelId }, "stack");
   }, items);
   const obj = { size: "sm", variant: "secondary-overlay", icon: closure_19(user(channelId[33]).UserPlatformIcon, { size: "sm", color: "white" }), accessibilityLabel: null, onPress: null };
   const intl = user(channelId[30]).intl;
@@ -276,7 +276,7 @@ function EditSection(initialTab) {
   const obj3 = { style: tmp3.primaryButtons, maxWidth: ACTION_SHEET_MAX_WIDTH, primaryButton: null, secondaryButton: null };
   const obj2 = guildId(504);
   const obj4 = { variant: "primary", icon: null, text: null, onPress: null, grow: true };
-  const tmp7 = trackUserProfileAction(14895);
+  const tmp7 = trackUserProfileAction(14896);
   obj4.icon = closure_19(guildId(9625).PencilIcon, { size: "sm", color: trackUserProfileAction(575).colors.WHITE });
   if (null != stateFromStores) {
     const intl2 = tmp4(1112).intl;

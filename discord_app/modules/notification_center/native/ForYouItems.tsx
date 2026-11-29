@@ -1,6 +1,6 @@
-// === Module 18274: ForYouItems ===
+// === Module 18282: ForYouItems ===
 
-// Module 18274 (ForYouItems)
+// Module 18282 (ForYouItems)
 import nativeDefault from "native" /* 575 */;
 import _mod674 from "module_674" /* 674 */;
 import GlobalUtils from "GlobalUtils" /* 1255 */;
@@ -11,17 +11,17 @@ import parseURLDefault from "parseURL" /* 5758 */;
 import handleSupportedURLDefault from "handleSupportedURL" /* 5846 */;
 import CustomMarkupAll from "CustomMarkup" /* 6119 */;
 import NotificationCenterItemsTypes from "NotificationCenterItemsTypes" /* 6949 */;
-import ApplicationIconAndNameDefault from "ApplicationIconAndName" /* 13634 */;
-import NotificationCenterStoreActions from "NotificationCenterStoreActions" /* 18272 */;
-import ForYouMentionPlaceholder from "ForYouMentionPlaceholder" /* 18273 */;
-import ForYouReadSectionHeader from "ForYouReadSectionHeader" /* 18289 */;
-import ForYouRecentActivitySectionHeader from "ForYouRecentActivitySectionHeader" /* 18290 */;
-import ForYouHoistedItemsHeader from "ForYouHoistedItemsHeader" /* 18291 */;
-import ForYouSuggestedFriendsSectionHeaderDefault from "ForYouSuggestedFriendsSectionHeader" /* 18292 */;
-import ForYouSuggestedFriendRowDefault from "ForYouSuggestedFriendRow" /* 18293 */;
-import ForYouShowAllRow from "ForYouShowAllRow" /* 18299 */;
-import ForYouUnreadClearedState from "ForYouUnreadClearedState" /* 18300 */;
-import ForYouLoadMore from "ForYouLoadMore" /* 18301 */;
+import ApplicationIconAndNameDefault from "ApplicationIconAndName" /* 13635 */;
+import NotificationCenterStoreActions from "NotificationCenterStoreActions" /* 18280 */;
+import ForYouMentionPlaceholder from "ForYouMentionPlaceholder" /* 18281 */;
+import ForYouReadSectionHeader from "ForYouReadSectionHeader" /* 18297 */;
+import ForYouRecentActivitySectionHeader from "ForYouRecentActivitySectionHeader" /* 18298 */;
+import ForYouHoistedItemsHeader from "ForYouHoistedItemsHeader" /* 18299 */;
+import ForYouSuggestedFriendsSectionHeaderDefault from "ForYouSuggestedFriendsSectionHeader" /* 18300 */;
+import ForYouSuggestedFriendRowDefault from "ForYouSuggestedFriendRow" /* 18301 */;
+import ForYouShowAllRow from "ForYouShowAllRow" /* 18307 */;
+import ForYouUnreadClearedState from "ForYouUnreadClearedState" /* 18308 */;
+import ForYouLoadMore from "ForYouLoadMore" /* 18309 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
@@ -30,7 +30,7 @@ import ApplicationStore from "ApplicationStore" /* 2165 */;
 import ChannelStore from "ChannelStore" /* 4892 */;
 import GuildStore from "GuildStore" /* 4914 */;
 import UserStore from "UserStore" /* 1387 */;
-import NotificationCenterStore from "NotificationCenterStore" /* 18268 */;
+import NotificationCenterStore from "NotificationCenterStore" /* 18276 */;
 
 require = fn;
 function ForYouFooter(loading) {
@@ -120,11 +120,11 @@ function ForYouMessagePreviewV2(item) {
         first = embeds[0];
       }
     }
-    const tmp15 = guild_id(14431)(first);
+    const tmp15 = guild_id(14432)(first);
     let result = stringResult;
     if (null != tmp15) {
-      result = tmp2(12239).formatPollResultNotificationCenterText(tmp15);
-      const tmp2Result = tmp2(12239);
+      result = tmp2(12240).formatPollResultNotificationCenterText(tmp15);
+      const tmp2Result = tmp2(12240);
     }
   } else if (stickers.length > 0) {
     const intl6 = tmp2(1112).intl;
@@ -240,7 +240,7 @@ function ForYouMessagePreviewV2(item) {
   } else {
     const obj7 = { style: messagePreviewIconV2.messagePreviewIconV2Container, children: null };
     if (constants4.ATTACHMENT === ATTACHMENT) {
-      let tmp29 = guild_id(11704);
+      let tmp29 = guild_id(11706);
       const obj8 = { source: tmp29, size: null, style: null };
       SMALL = tmp2(1186).IconSizes.SMALL;
       obj8.size = SMALL;
@@ -254,7 +254,7 @@ function ForYouMessagePreviewV2(item) {
         tmp29 = guild_id(8085);
       }
     }
-    tmp29 = guild_id(10867);
+    tmp29 = guild_id(10868);
   }
   const tmp2Result10 = item(8819);
 }
@@ -416,12 +416,12 @@ let closure_35 = noop.memo(function ForYouRowWrapped(item) {
   const callback2 = str.useCallback(() => {
     items = [];
     if (item.type === item(notificationCenterItemAcked[33]).NotificationCenterItems.TRENDING_CONTENT) {
-      let obj = { label: null, icon: null, IconComponent: null, onPress: null };
-      let intl = tmp2(notificationCenterItemAcked[18]).intl;
-      obj.label = intl.string(tmp2(notificationCenterItemAcked[18]).t["gSMz/x"]);
-      obj.icon = rowIndex(notificationCenterItemAcked[35]);
-      obj.IconComponent = tmp2(notificationCenterItemAcked[36]).LightbulbIcon;
-      obj.onPress = function onPress() {
+      let obj2 = { label: null, icon: null, IconComponent: null, onPress: null };
+      const intl2 = tmp2(notificationCenterItemAcked[18]).intl;
+      obj2.label = intl2.string(tmp2(notificationCenterItemAcked[18]).t["gSMz/x"]);
+      obj2.icon = rowIndex(notificationCenterItemAcked[35]);
+      obj2.IconComponent = tmp2(notificationCenterItemAcked[36]).LightbulbIcon;
+      obj2.onPress = function onPress() {
         try {
           str = closure_0.deeplink;
           if (str == null) {
@@ -449,15 +449,15 @@ let closure_35 = noop.memo(function ForYouRowWrapped(item) {
           const obj = rowIndex(notificationCenterItemAcked[38]);
         }
       };
-      items.push(obj);
+      items.push(obj2);
       let tmp6 = rowIndex;
     } else {
-      let obj2 = { label: null, icon: null, IconComponent: null, onPress: null };
-      const intl2 = tmp2(notificationCenterItemAcked[18]).intl;
-      obj2.label = intl2.string(tmp2(notificationCenterItemAcked[18]).t["08rqg5"]);
-      obj2.icon = rowIndex(notificationCenterItemAcked[35]);
-      obj2.IconComponent = tmp2(notificationCenterItemAcked[36]).LightbulbIcon;
-      obj2.onPress = function onPress() {
+      let obj = { label: null, icon: null, IconComponent: null, onPress: null };
+      let intl = tmp2(notificationCenterItemAcked[18]).intl;
+      obj.label = intl.string(tmp2(notificationCenterItemAcked[18]).t["08rqg5"]);
+      obj.icon = rowIndex(notificationCenterItemAcked[35]);
+      obj.IconComponent = tmp2(notificationCenterItemAcked[36]).LightbulbIcon;
+      obj.onPress = function onPress() {
         try {
           const tmp5 = item(notificationCenterItemAcked[40])(notificationCenterItemAcked[39], notificationCenterItemAcked.paths);
           const obj2 = { notificationType: closure_0.type, location: constants.NOTIFICATION_CENTER };
@@ -471,7 +471,7 @@ let closure_35 = noop.memo(function ForYouRowWrapped(item) {
           const obj3 = rowIndex(notificationCenterItemAcked[38]);
         }
       };
-      items.push(obj2);
+      items.push(obj);
       tmp6 = rowIndex;
     }
     if (null == tmp.local_id) {
@@ -481,7 +481,7 @@ let closure_35 = noop.memo(function ForYouRowWrapped(item) {
       obj3.icon = tmp6(notificationCenterItemAcked[42]);
       obj3.IconComponent = tmp2(notificationCenterItemAcked[43]).TrashIcon;
       item = navigation(function*() {
-        yield tmp3(18270).deleteNotificationCenterItem(tmp3);
+        yield tmp3(18278).deleteNotificationCenterItem(tmp3);
         if (1 === tmp7) {
           c3 = 0;
           const obj7 = { text: null };

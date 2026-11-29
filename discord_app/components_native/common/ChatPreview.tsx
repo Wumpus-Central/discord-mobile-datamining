@@ -17,20 +17,20 @@ import messages_MessagesUtils from "messages/MessagesUtils" /* 9090 */;
 import ReactionActionCreators from "ReactionActionCreators" /* 9092 */;
 import reactions_ReactionUtils from "reactions/ReactionUtils" /* 9093 */;
 import canAddNewReactionsDefault from "canAddNewReactions" /* 9553 */;
-import GuildNSFWDefault from "GuildNSFW" /* 11785 */;
-import ChannelSpoilerDefault from "ChannelSpoiler" /* 11787 */;
-import NativeChatUtils from "NativeChatUtils" /* 12016 */;
-import computeScrollDataDefault from "computeScrollData" /* 12022 */;
-import handleMessagesTapImage from "handleMessagesTapImage" /* 12032 */;
-import MessageDataSnowflakeUtils from "MessageDataSnowflakeUtils" /* 12033 */;
-import handleMessagesTapChannel from "handleMessagesTapChannel" /* 12034 */;
-import handleMessagesLongPressChannel from "handleMessagesLongPressChannel" /* 12073 */;
-import showLongPressURLActionSheetDefault from "showLongPressURLActionSheet" /* 12074 */;
-import contentHandlers2 from "contentHandlers" /* 12076 */;
-import handleMessagesTapLink from "handleMessagesTapLink" /* 12166 */;
-import showLongPressMessageActionSheet from "showLongPressMessageActionSheet" /* 12211 */;
-import ChatDefault from "Chat" /* 12571 */;
-import isNewMessageGroupDefault from "isNewMessageGroup" /* 12955 */;
+import GuildNSFWDefault from "GuildNSFW" /* 11787 */;
+import ChannelSpoilerDefault from "ChannelSpoiler" /* 11789 */;
+import NativeChatUtils from "NativeChatUtils" /* 12018 */;
+import computeScrollDataDefault from "computeScrollData" /* 12024 */;
+import handleMessagesTapImage from "handleMessagesTapImage" /* 12034 */;
+import MessageDataSnowflakeUtils from "MessageDataSnowflakeUtils" /* 12035 */;
+import handleMessagesTapChannel from "handleMessagesTapChannel" /* 12036 */;
+import handleMessagesLongPressChannel from "handleMessagesLongPressChannel" /* 12075 */;
+import showLongPressURLActionSheetDefault from "showLongPressURLActionSheet" /* 12076 */;
+import contentHandlers2 from "contentHandlers" /* 12078 */;
+import handleMessagesTapLink from "handleMessagesTapLink" /* 12167 */;
+import showLongPressMessageActionSheet from "showLongPressMessageActionSheet" /* 12212 */;
+import ChatDefault from "Chat" /* 12572 */;
+import isNewMessageGroupDefault from "isNewMessageGroup" /* 12956 */;
 import noop from "module_19" /* 19 */;
 import AccessibilityStore from "AccessibilityStore" /* 5044 */;
 import ActionSheetStore from "ActionSheetStore" /* 5258 */;
@@ -222,7 +222,7 @@ class ChatPreviewBase extends PureComponent {
         const chatManager4 = applyArgumentsResult.chatManager;
         const jumpTargetId = tmp3.jumpTargetId;
         const previousRows = chatManager4.getPreviousRows();
-        let obj3 = { rows: previousRows, scrollToMessageId: jumpTargetId, jumpTargetId, jumpType: "Promise", shouldInitialScroll: "Array", animated: "open-zero-stats", scrollPosition: null, focusTargetId: null };
+        let obj3 = { rows: previousRows, scrollToMessageId: jumpTargetId, jumpTargetId, jumpType: "String", shouldInitialScroll: "t", animated: "getSoundmojiASTFromString", scrollPosition: "soundboard", focusTargetId: null };
         applyArgumentsResult.scrollData = computeScrollDataDefault(obj3);
         if (!tmp7) {
           if (applyArgumentsResult.didPositionInitialScroll) {
@@ -276,7 +276,7 @@ class ChatPreviewBase extends PureComponent {
       }
       let obj2 = {
         allowWithinModal: true,
-        chatInputRef: "a",
+        chatInputRef: "Array",
         handleTransitionToThread(arg0, arg1, source) {
           const jumpToChatProps = props.props.jumpToChatProps;
           const onBeforeJumpToMessage = jumpToChatProps.onBeforeJumpToMessage;
@@ -291,9 +291,9 @@ class ChatPreviewBase extends PureComponent {
           }
         },
         message: applyArgumentsResult.getMessage(data.messageId),
-        messageChannel: "CHANNEL_SELECT",
-        selectedChannelId: null,
-        tapLinkData: null
+        messageChannel: "&Agrave;",
+        selectedChannelId: "",
+        tapLinkData: ""
       };
       channel = applyArgumentsResult.props.channel;
       obj2.messageChannel = channel;
@@ -390,7 +390,7 @@ class ChatPreviewBase extends PureComponent {
       if (null != message) {
         channel = ChannelStore.getChannel(message.getChannelId());
         if (null != channel) {
-          const obj = { tapImageData: nativeEvent, allowWithinModal: true, message, messageChannel: channel, selectedChannelId: "HermesInternal", showContextName: null };
+          const obj = { tapImageData: nativeEvent, allowWithinModal: true, message, messageChannel: channel, selectedChannelId: "JSON", showContextName: null };
           const result = handleMessagesTapImage.handleMessagesTapImage(obj);
         }
       }

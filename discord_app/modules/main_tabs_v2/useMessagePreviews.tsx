@@ -1,9 +1,9 @@
-// === Module 16936: useMessagePreviews ===
+// === Module 16944: useMessagePreviews ===
 
-// Module 16936 (useMessagePreviews)
+// Module 16944 (useMessagePreviews)
 import UserSettings from "UserSettings" /* 4868 */;
 import useIsNsfwGatedDefault from "useIsNsfwGated" /* 9027 */;
-import useLatestChannelMessageDefault from "useLatestChannelMessage" /* 16937 */;
+import useLatestChannelMessageDefault from "useLatestChannelMessage" /* 16945 */;
 import UserSettingsProtoStore from "UserSettingsProtoStore" /* 1231 */;
 import ReadStateStore from "ReadStateStore" /* 6932 */;
 

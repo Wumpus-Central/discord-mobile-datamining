@@ -1,6 +1,6 @@
-// === Module 18260: useForLaterCoachmark ===
+// === Module 18268: useForLaterCoachmark ===
 
-// Module 18260 (useForLaterCoachmark)
+// Module 18268 (useForLaterCoachmark)
 import util from "util" /* 1112 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
@@ -29,7 +29,7 @@ export default function useForLaterCoachmark(targetRef) {
       dependencyMap(constants.USER_DISMISS);
     };
     obj.renderImgComponent = function renderImgComponent() {
-      return closure_1_5(first(11752).BookmarksSpotIllustration, { width: 120, height: 80, accessible: false });
+      return closure_1_5(first(11754).BookmarksSpotIllustration, { width: 120, height: 80, accessible: false });
     };
     return obj;
   }, items1);

@@ -1,6 +1,6 @@
-// === Module 13484: GuildPowerupMocks ===
+// === Module 13485: GuildPowerupMocks ===
 
-// Module 13484 (GuildPowerupMocks)
+// Module 13485 (GuildPowerupMocks)
 import GuildPowerupsConstants from "GuildPowerupsConstants" /* 8298 */;
 import size from "module_2" /* 2 */;
 

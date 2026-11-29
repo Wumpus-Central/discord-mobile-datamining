@@ -1,6 +1,6 @@
-// === Module 19635: updateDynamicSuperProperties ===
+// === Module 19644: updateDynamicSuperProperties ===
 
-// Module 19635 (updateDynamicSuperProperties)
+// Module 19644 (updateDynamicSuperProperties)
 import discord_common_AnalyticsUtils from "discord_common/AnalyticsUtils" /* 1264 */;
 import SessionHeartbeatScheduler from "SessionHeartbeatScheduler" /* 6795 */;
 import DiscordAppStateDefault from "DiscordAppState" /* 6962 */;

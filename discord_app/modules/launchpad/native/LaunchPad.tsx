@@ -1,6 +1,6 @@
-// === Module 19355: LaunchPad ===
+// === Module 19366: LaunchPad ===
 
-// Module 19355 (LaunchPad)
+// Module 19366 (LaunchPad)
 import nativeDefault from "native" /* 575 */;
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1256 */;
 import PlatformUtils from "PlatformUtils" /* 1379 */;
@@ -11,9 +11,9 @@ import Text_Text from "Text/Text" /* 5634 */;
 import Pressables from "Pressables" /* 6152 */;
 import AutocompleterDefault from "Autocompleter" /* 8949 */;
 import createAutocompleterResultForChannelIdDefault from "createAutocompleterResultForChannelId" /* 8960 */;
-import hideLaunchPadDefault from "hideLaunchPad" /* 11512 */;
-import RouteManagerDefault from "RouteManager" /* 13835 */;
-import DevToolsNavigator from "DevToolsNavigator" /* 16030 */;
+import hideLaunchPadDefault from "hideLaunchPad" /* 11514 */;
+import RouteManagerDefault from "RouteManager" /* 13836 */;
+import DevToolsNavigator from "DevToolsNavigator" /* 16031 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
 import ActionSheetStore from "ActionSheetStore" /* 5258 */;
@@ -25,7 +25,7 @@ import ChannelStore from "ChannelStore" /* 4892 */;
 import DeveloperExperimentStore from "DeveloperExperimentStore" /* 8385 */;
 import GuildReadStateStore from "GuildReadStateStore" /* 6976 */;
 import GuildStore from "GuildStore" /* 4914 */;
-import PrivateChannelReadStateStore from "PrivateChannelReadStateStore" /* 15251 */;
+import PrivateChannelReadStateStore from "PrivateChannelReadStateStore" /* 15252 */;
 import ReadStateStore from "ReadStateStore" /* 6932 */;
 import SortedGuildStore from "SortedGuildStore" /* 6164 */;
 import UserGuildSettingsStore from "UserGuildSettingsStore" /* 6167 */;
@@ -751,14 +751,14 @@ export default noop.memo(function LaunchPad(arg0) {
   let tmp59Result = 0 === str.trim().length && first3 === constants3.SEARCH;
   if (tmp59Result) {
     const obj9 = { selectedGuildId: first1, setSelectedGuild: tmp22, unreadPrivateChannelIds: stateFromStores, unreadGuilds: stateFromStoresArray, guildHistory: memo, visible };
-    tmp59Result = closure_27(tmp43(19356), obj9);
+    tmp59Result = closure_27(tmp43(19367), obj9);
   }
   items20[1] = tmp59Result;
   const obj10 = { style: tmp.launchPadContent, children: null };
   if (first3 === constants3.SEARCH) {
     if (tmp56) {
       const obj11 = { results, query: str };
-      let tmp59Result2 = closure_27(tmp16(19363).SearchResults, obj11);
+      let tmp59Result2 = closure_27(tmp16(19374).SearchResults, obj11);
     }
     obj10.children = tmp59Result2;
     items20[2] = closure_27(View, obj10);
@@ -785,13 +785,13 @@ export default noop.memo(function LaunchPad(arg0) {
     obj12.history = channelHistory;
     obj12.expandedHistory = tmp3;
     obj12.toggleExpandedHistory = callback;
-    tmp59Result2 = closure_27(tmp16(19363).InitialResults, obj12);
+    tmp59Result2 = closure_27(tmp16(19374).InitialResults, obj12);
   } else if (first3 === constants3.DEV_TOOLS) {
-    tmp59Result2 = closure_27(tmp43(17403), {});
+    tmp59Result2 = closure_27(tmp43(17411), {});
   } else if (first3 === constants3.MEMBERS) {
-    tmp59Result2 = closure_27(tmp43(19376), {});
+    tmp59Result2 = closure_27(tmp43(19387), {});
   } else {
-    tmp59Result2 = closure_27(tmp43(19377), {});
+    tmp59Result2 = closure_27(tmp43(19388), {});
   }
   tmp56 = str.trim().length > 0;
 });

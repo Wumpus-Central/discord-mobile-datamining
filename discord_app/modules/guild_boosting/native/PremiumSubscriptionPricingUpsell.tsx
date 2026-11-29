@@ -1,6 +1,6 @@
-// === Module 14005: PremiumSubscriptionPricingUpsell ===
+// === Module 14006: PremiumSubscriptionPricingUpsell ===
 
-// Module 14005 (PremiumSubscriptionPricingUpsell)
+// Module 14006 (PremiumSubscriptionPricingUpsell)
 import util from "util" /* 1112 */;
 import Text_Text from "Text/Text" /* 5634 */;
 import useSubscriptionPlansLoaded from "useSubscriptionPlansLoaded" /* 9377 */;

@@ -7,11 +7,11 @@ import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1256 */;
 import _modDef2387 from "module_2387" /* 2387 */;
 import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5257 */;
 import AnalyticsLocationDefault from "AnalyticsLocation" /* 6380 */;
-import OrbChallengeActionCreators from "OrbChallengeActionCreators" /* 15239 */;
+import OrbChallengeActionCreators from "OrbChallengeActionCreators" /* 15240 */;
 import OrbWalletCards from "OrbWalletCards" /* 16519 */;
 import noop from "module_19" /* 19 */;
 import UserStore from "UserStore" /* 1387 */;
-import OrbChallengesStore from "OrbChallengesStore" /* 15237 */;
+import OrbChallengesStore from "OrbChallengesStore" /* 15238 */;
 
 require = fn;
 function StatefulOrbChallengesCard(reopenWallet) {
@@ -174,7 +174,7 @@ function OrbWalletContent(reopenWallet) {
   return closure_12(challengesForOrbWallet, obj5);
 }
 const View = fn(17).View;
-let closure_7 = fn(15237).OrbChallengesDisplayErrorType;
+let closure_7 = fn(15238).OrbChallengesDisplayErrorType;
 let closure_8 = fn(16511).ORB_WALLET_ACTION_SHEET_KEY;
 const AnalyticEvents = fn(1071).AnalyticEvents;
 const PremiumTypes = fn(1389).PremiumTypes;

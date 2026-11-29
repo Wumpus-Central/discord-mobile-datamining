@@ -1,6 +1,6 @@
-// === Module 18880: useConjureServerProjects ===
+// === Module 18892: useConjureServerProjects ===
 
-// Module 18880 (useConjureServerProjects)
+// Module 18892 (useConjureServerProjects)
 import conjureServerProject from "conjureServerProject" /* 7575 */;
 import ConjureProjectStore from "ConjureProjectStore" /* 6934 */;
 

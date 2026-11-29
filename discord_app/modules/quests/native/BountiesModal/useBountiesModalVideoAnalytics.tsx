@@ -5,7 +5,7 @@ import MonitoringAgentDefault from "MonitoringAgent" /* 5811 */;
 import MetricEvents from "MetricEvents" /* 5816 */;
 import AdCreativeType from "AdCreativeType" /* 6878 */;
 import AnalyticsActions from "AnalyticsActions" /* 8383 */;
-import VideoQuestUtils from "VideoQuestUtils" /* 9990 */;
+import VideoQuestUtils from "VideoQuestUtils" /* 9991 */;
 import AdsVideoTypes from "AdsVideoTypes" /* 16541 */;
 import AdsVideoUtils from "AdsVideoUtils" /* 16552 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
@@ -98,7 +98,7 @@ export function useBountiesModalVideoAnalytics(bountyId) {
           const obj3 = { value, done: true };
           return obj3;
         } else {
-          return { value: "HermesInternal", done: null };
+          return { value: "JSON", done: "JSON" };
         }
       } else {
         try {
@@ -178,7 +178,7 @@ export function useBountiesModalVideoAnalytics(bountyId) {
             obj9.trackAdContentEvent(obj8);
             c4 = 0;
             c6 = 3;
-            return { value: "HermesInternal", done: null };
+            return { value: "JSON", done: "JSON" };
           }
         } catch (tmp35) {
           closure_3 = tmp35;

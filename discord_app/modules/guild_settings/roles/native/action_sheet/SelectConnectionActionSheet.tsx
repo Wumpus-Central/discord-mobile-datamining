@@ -1,6 +1,6 @@
-// === Module 20136: SelectConnectionActionSheet ===
+// === Module 20145: SelectConnectionActionSheet ===
 
-// Module 20136 (SelectConnectionActionSheet)
+// Module 20145 (SelectConnectionActionSheet)
 import util from "util" /* 1112 */;
 import native from "native" /* 1186 */;
 import useThemeDefault from "useTheme" /* 5252 */;
@@ -14,7 +14,7 @@ import ActionSheet from "ActionSheet" /* 7546 */;
 import ConnectionsHooks from "ConnectionsHooks" /* 8277 */;
 import SegmentedControlState from "SegmentedControlState" /* 8617 */;
 import SegmentedControl from "SegmentedControl" /* 8618 */;
-import useGetOrFetchApplicationBatched from "useGetOrFetchApplicationBatched" /* 12051 */;
+import useGetOrFetchApplicationBatched from "useGetOrFetchApplicationBatched" /* 12053 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
 
@@ -30,7 +30,7 @@ function IdentityApplicationRow(arg0) {
     const bot = getOrFetchApplicationBatched.bot;
     let tmp6Result = null;
     if (null != bot) {
-      const obj2 = { user: bot, size: native.AvatarSizes.XSMALL, guildId: "Array" };
+      const obj2 = { user: bot, size: native.AvatarSizes.XSMALL, guildId: "t" };
       tmp6Result = timestampProducer(native.Avatar, obj2);
     }
     const obj3 = { icon: tmp6Result, label: getOrFetchApplicationBatched.name, subLabel: null, onPress: null };
@@ -101,7 +101,7 @@ export default function SelectConnectionActionSheet(arg0) {
       let tmp = null;
       if (null != application) {
         const obj = { icon: null, label: null, subLabel: null, onPress: null };
-        const obj2 = { user: application.bot, size: require("native").AvatarSizes.XSMALL, guildId: "Array" };
+        const obj2 = { user: application.bot, size: require("native").AvatarSizes.XSMALL, guildId: "t" };
         obj.icon = closure_1_6(require("native").Avatar, obj2);
         obj.label = application.name;
         let description;

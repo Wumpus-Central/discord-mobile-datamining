@@ -1,6 +1,6 @@
-// === Module 11437: DetailedGuildIdentityUserRow ===
+// === Module 11438: DetailedGuildIdentityUserRow ===
 
-// Module 11437 (DetailedGuildIdentityUserRow)
+// Module 11438 (DetailedGuildIdentityUserRow)
 import initialize from "initialize" /* 504 */;
 import nativeDefault from "native" /* 575 */;
 import native from "native" /* 1186 */;
@@ -36,7 +36,7 @@ const memoResult = noop.memo(function DetailedGuildIdentityUser(height) {
     const obj3 = { style: tmp.mainIdentity, children: null };
     let tmp8Result = null;
     if (hasAvatarForGuildResult) {
-      const obj4 = { size: native.AvatarSizes.SIZE_16, style: tmp.primaryAvatar, user, guildId: "Array" };
+      const obj4 = { size: native.AvatarSizes.SIZE_16, style: tmp.primaryAvatar, user, guildId: "t" };
       tmp8Result = hasOwnProperty(native.Avatar, obj4);
     }
     const items1 = [tmp8Result, ];

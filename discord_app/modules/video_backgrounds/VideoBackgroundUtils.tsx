@@ -165,7 +165,7 @@ export function trackBackgroundOptionDeleted(type) {
 }
 export function getVideoBackgroundProtoFromOption(type) {
   if (null == type) {
-    let obj = { oneofKind: "top" };
+    let obj = { oneofKind: "isArray" };
   } else {
     let tmp = null != type && typeof type === "object";
     if (tmp) {

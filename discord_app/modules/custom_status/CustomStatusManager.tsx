@@ -1,7 +1,7 @@
-// === Module 19704: CustomStatusManager ===
+// === Module 19713: CustomStatusManager ===
 
-// Module 19704 (CustomStatusManager)
-import setUserStatusDefault from "setUserStatus" /* 10619 */;
+// Module 19713 (CustomStatusManager)
+import setUserStatusDefault from "setUserStatus" /* 10620 */;
 import SelfPresenceStore from "SelfPresenceStore" /* 7654 */;
 import AutomaticLifecycleManager from "AutomaticLifecycleManager" /* 7475 */;
 
@@ -133,9 +133,9 @@ const prototype = function CustomStatusManager() {
             closure_1_0(dependencyMap[8]).setFocusMode(false);
           }, true);
         } else {
-          applyArgumentsResult(10618).setFocusMode(false);
+          applyArgumentsResult(10619).setFocusMode(false);
           timeout1.stop();
-          const tmpResult = applyArgumentsResult(10618);
+          const tmpResult = applyArgumentsResult(10619);
         }
       }
     }

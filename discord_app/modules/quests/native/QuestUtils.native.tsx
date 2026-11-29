@@ -1,6 +1,6 @@
-// === Module 9890: QuestUtils ===
+// === Module 9891: QuestUtils ===
 
-// Module 9890 (QuestUtils)
+// Module 9891 (QuestUtils)
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1112 */;
 import Link from "Link" /* 1502 */;
@@ -16,26 +16,26 @@ import GameControllerIcon from "GameControllerIcon" /* 7756 */;
 import openUserSettings from "openUserSettings" /* 8109 */;
 import getQuestLogger from "getQuestLogger" /* 8382 */;
 import utils_QuestUtils from "utils/QuestUtils" /* 8388 */;
-import QuestActionCreators from "QuestActionCreators" /* 9895 */;
-import QuestRewardUtils from "QuestRewardUtils" /* 9909 */;
-import QuestOrbsRewardModal from "QuestOrbsRewardModal" /* 13851 */;
-import openQuestCollectibleRewardModal from "openQuestCollectibleRewardModal" /* 13856 */;
-import CloudIcon from "CloudIcon" /* 13857 */;
+import QuestActionCreators from "QuestActionCreators" /* 9896 */;
+import QuestRewardUtils from "QuestRewardUtils" /* 9910 */;
+import QuestOrbsRewardModal from "QuestOrbsRewardModal" /* 13852 */;
+import openQuestCollectibleRewardModal from "openQuestCollectibleRewardModal" /* 13857 */;
+import CloudIcon from "CloudIcon" /* 13858 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import noop from "module_19" /* 19 */;
-import QuestHomeNavigationStore from "QuestHomeNavigationStore" /* 9891 */;
+import QuestHomeNavigationStore from "QuestHomeNavigationStore" /* 9892 */;
 
 require = fn;
 function openRewardClaimBottomSheet(arg0) {
   ({ questId, questContent, questContentPosition, sourceQuestContent } = arg0);
-  return ActionSheetActionCreatorsDefault.openLazy(asyncRequireImpl(13844, dependencyMap.paths), timestampProducer, { questId, questContent, questContentPosition, sourceQuestContent });
+  return ActionSheetActionCreatorsDefault.openLazy(asyncRequireImpl(13845, dependencyMap.paths), timestampProducer, { questId, questContent, questContentPosition, sourceQuestContent });
 }
 function viewReward(quest) {
   quest = quest.quest;
   ({ product, questContent, questContentPosition, onSuccess, sourceQuestContent } = quest);
   if (obj.hasQuestRewardCode(quest.config)) {
     const obj2 = { questId: quest.id, questContent, questContentPosition, sourceQuestContent };
-    ActionSheetActionCreatorsDefault.openLazy(asyncRequireImpl(13844, dependencyMap.paths), timestampProducer, obj2);
+    ActionSheetActionCreatorsDefault.openLazy(asyncRequireImpl(13845, dependencyMap.paths), timestampProducer, obj2);
   } else {
     if (tmpResult.hasVirtualCurrencyReward(quest.config)) {
       const obj3 = { quest };
@@ -61,7 +61,7 @@ let closure_15 = async function _handleRewardClaim(arg0) {
       const obj3 = { value, done: true };
       return obj3;
     } else {
-      return { value: "HermesInternal", done: null };
+      return { value: "JSON", done: "JSON" };
     }
   } else {
     try {
@@ -132,7 +132,7 @@ let closure_16 = async function _handleRewardClaimThenView(arg0) {
       const obj2 = { value, done: true };
       return obj2;
     } else {
-      return { value: "HermesInternal", done: null };
+      return { value: "JSON", done: "JSON" };
     }
   } else {
     try {
@@ -161,7 +161,7 @@ let closure_16 = async function _handleRewardClaimThenView(arg0) {
           closure_129_9 = undefined;
           c3 = 1;
           c4 = 1;
-          return { value: "Path", done: true };
+          return { value: "formatToPlainString", done: true };
         }
       } else if (1 === tmp4) {
         if (arg0 === 1) {
@@ -248,7 +248,7 @@ const size = fn(2);
 let result = size.fileFinishedImporting("modules/quests/native/QuestUtils.native.tsx");
 
 export function openRewardDetailsBottomSheet(questId) {
-  return ActionSheetActionCreatorsDefault.openLazy(asyncRequireImpl(9892, dependencyMap.paths), metroImportDefault, { questId: questId.questId });
+  return ActionSheetActionCreatorsDefault.openLazy(asyncRequireImpl(9893, dependencyMap.paths), metroImportDefault, { questId: questId.questId });
 }
 export { viewReward };
 export function handleRewardClaimThenView() {

@@ -1,6 +1,6 @@
-// === Module 20167: useEnableCommunityModalIcons ===
+// === Module 20176: useEnableCommunityModalIcons ===
 
-// Module 20167 (useEnableCommunityModalIcons)
+// Module 20176 (useEnableCommunityModalIcons)
 import useThemeDefault from "useTheme" /* 5252 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
@@ -19,9 +19,9 @@ const prototype = EnableCommunityModalIcons.prototype;
 Object.defineProperty(prototype, "safetyCheck", {
   get: function safetyCheck() {
     if (obj.isThemeDark(this.theme)) {
-      let tmpResult = require("module_20168");
+      let tmpResult = require("module_20177");
     } else {
-      tmpResult = require("module_20169");
+      tmpResult = require("module_20178");
     }
     return tmpResult;
   },
@@ -36,9 +36,9 @@ Object.defineProperty(prototype, "channelSetup", {
 Object.defineProperty(prototype, "finishingTouches", {
   get: function finishingTouches() {
     if (obj.isThemeDark(this.theme)) {
-      let tmpResult = require("module_20174");
+      let tmpResult = require("module_20183");
     } else {
-      tmpResult = require("module_20175");
+      tmpResult = require("module_20184");
     }
     return tmpResult;
   },

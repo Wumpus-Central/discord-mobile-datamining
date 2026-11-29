@@ -1,11 +1,11 @@
-// === Module 12882: CheckpointCharacterUnavailableScreen ===
+// === Module 12883: CheckpointCharacterUnavailableScreen ===
 
-// Module 12882 (CheckpointCharacterUnavailableScreen)
+// Module 12883 (CheckpointCharacterUnavailableScreen)
 import util from "util" /* 1112 */;
 import _modDef3495 from "module_3495" /* 3495 */;
-import useCheckpointHasUserStatsDefault from "useCheckpointHasUserStats" /* 12857 */;
-import CheckpointTextDefault from "CheckpointText" /* 12860 */;
-import CheckpointUnavailableScreenDefault from "CheckpointUnavailableScreen" /* 12883 */;
+import useCheckpointHasUserStatsDefault from "useCheckpointHasUserStats" /* 12858 */;
+import CheckpointTextDefault from "CheckpointText" /* 12861 */;
+import CheckpointUnavailableScreenDefault from "CheckpointUnavailableScreen" /* 12884 */;
 import jsxProd from "jsxProd" /* 21 */;
 import size from "module_2" /* 2 */;
 

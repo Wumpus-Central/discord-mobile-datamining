@@ -1,6 +1,6 @@
-// === Module 17688: usePasswordScore ===
+// === Module 17696: usePasswordScore ===
 
-// Module 17688 (usePasswordScore)
+// Module 17696 (usePasswordScore)
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
@@ -27,7 +27,7 @@ export function usePasswordScore(password) {
           const obj3 = { value, done: true };
           return obj3;
         } else {
-          return { value: "HermesInternal", done: null };
+          return { value: "JSON", done: "JSON" };
         }
       } else {
         try {

@@ -1,6 +1,6 @@
-// === Module 11291: UserNameplateRow ===
+// === Module 11292: UserNameplateRow ===
 
-// Module 11291 (UserNameplateRow)
+// Module 11292 (UserNameplateRow)
 import nativeDefault from "native" /* 575 */;
 import useToken from "useToken" /* 5607 */;
 import TableRowDivider from "TableRowDivider" /* 6141 */;

@@ -1,6 +1,6 @@
-// === Module 19701: ConjureBackgroundFramesManager ===
+// === Module 19710: ConjureBackgroundFramesManager ===
 
-// Module 19701 (ConjureBackgroundFramesManager)
+// Module 19710 (ConjureBackgroundFramesManager)
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import AutomaticLifecycleManager from "AutomaticLifecycleManager" /* 7475 */;
 
@@ -26,7 +26,7 @@ let closure_4 = async function _handleFrameLaunchStart(arg0) {
       const obj2 = { value, done: true };
       return obj2;
     } else {
-      return { value: "HermesInternal", done: null };
+      return { value: "JSON", done: "JSON" };
     }
   } else {
     try {
@@ -48,7 +48,7 @@ let closure_4 = async function _handleFrameLaunchStart(arg0) {
           ({ applicationId: closure_129_0, frameId: closure_129_1, surface: closure_129_2 } = closure_0);
           c3 = 1;
           c4 = 1;
-          return { value: "Path", done: true };
+          return { value: "formatToPlainString", done: true };
         }
       } else {
         if (1 === tmp5) {

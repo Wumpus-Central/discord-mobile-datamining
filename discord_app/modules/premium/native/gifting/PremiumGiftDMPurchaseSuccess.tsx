@@ -1,12 +1,12 @@
-// === Module 11689: PremiumGiftDMPurchaseSuccess ===
+// === Module 11691: PremiumGiftDMPurchaseSuccess ===
 
-// Module 11689 (PremiumGiftDMPurchaseSuccess)
+// Module 11691 (PremiumGiftDMPurchaseSuccess)
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1112 */;
 import Text_Text from "Text/Text" /* 5634 */;
-import PremiumGiftModal from "PremiumGiftModal" /* 11115 */;
-import NativeGiftContext from "NativeGiftContext" /* 11143 */;
-import PremiumGiftBackgroundAnimationDefault from "PremiumGiftBackgroundAnimation" /* 11319 */;
+import PremiumGiftModal from "PremiumGiftModal" /* 11116 */;
+import NativeGiftContext from "NativeGiftContext" /* 11144 */;
+import PremiumGiftBackgroundAnimationDefault from "PremiumGiftBackgroundAnimation" /* 11320 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;

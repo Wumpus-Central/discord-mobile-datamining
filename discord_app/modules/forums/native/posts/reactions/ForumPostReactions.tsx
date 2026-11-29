@@ -1,10 +1,10 @@
-// === Module 11910: ForumPostReactions ===
+// === Module 11912: ForumPostReactions ===
 
-// Module 11910 (ForumPostReactions)
+// Module 11912 (ForumPostReactions)
 import nativeDefault from "native" /* 575 */;
 import ForumHooks from "ForumHooks" /* 9028 */;
-import ForumPostReactionButton from "ForumPostReactionButton" /* 10736 */;
-import useReactionPermissionsDefault from "useReactionPermissions" /* 11714 */;
+import ForumPostReactionButton from "ForumPostReactionButton" /* 10737 */;
+import useReactionPermissionsDefault from "useReactionPermissions" /* 11716 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
@@ -23,7 +23,7 @@ export function MaxForumPostReactions(thread) {
   ({ parentChannel, firstMessage, containerWidth, containerStyle } = thread);
   const tmp = closure_6();
   dependencyMap = tmp;
-  const disableReactionCreates = reactionContainerStyle(11714)(thread).disableReactionCreates;
+  const disableReactionCreates = reactionContainerStyle(11716)(thread).disableReactionCreates;
   let num = 28;
   if (disableReactionCreates) {
     num = 0;
@@ -51,13 +51,13 @@ export function MaxForumPostReactions(thread) {
     let tmp8 = additionalReactionCount > 0;
     if (tmp8) {
       const obj4 = { count: additionalReactionCount, containerStyle: reactionContainerStyle, threadId: thread.id };
-      tmp8 = closure_4(tmp3(10736).AdditionalReactionCount, obj4);
+      tmp8 = closure_4(tmp3(10737).AdditionalReactionCount, obj4);
     }
     items1[1] = tmp8;
     let tmp10 = !disableReactionCreates;
     if (!disableReactionCreates) {
       const obj5 = { containerStyle: reactionContainerStyle, threadId: thread.id };
-      tmp10 = closure_4(tmp3(10736).AddReactionButton, obj5);
+      tmp10 = closure_4(tmp3(10737).AddReactionButton, obj5);
     }
     items1[2] = tmp10;
     obj3.children = items1;
@@ -73,7 +73,7 @@ export function ForumPostActionBarReactions(thread) {
   ({ parentChannel, firstMessage, containerStyle } = thread);
   const tmp = closure_6();
   dependencyMap = tmp;
-  const disableReactionCreates = reactionContainerStyle(11714)(thread).disableReactionCreates;
+  const disableReactionCreates = reactionContainerStyle(11716)(thread).disableReactionCreates;
   const obj2 = { message: firstMessage, parentChannel, sorted: false, count: null };
   let num = 2;
   if (disableReactionCreates) {
@@ -106,7 +106,7 @@ export function ForumPostActionBarReactions(thread) {
       const items2 = [tmp.actionBarReaction, reactionContainerStyle];
       obj4.containerStyle = items2;
       obj4.threadId = thread.id;
-      tmp8 = closure_4(tmp3(10736).AdditionalReactionCount, obj4);
+      tmp8 = closure_4(tmp3(10737).AdditionalReactionCount, obj4);
     }
     items1[1] = tmp8;
     let tmp10 = !disableReactionCreates;
@@ -115,7 +115,7 @@ export function ForumPostActionBarReactions(thread) {
       const items3 = [tmp.actionBarReaction, reactionContainerStyle];
       obj5.containerStyle = items3;
       obj5.threadId = thread.id;
-      tmp10 = closure_4(tmp3(10736).AddReactionButton, obj5);
+      tmp10 = closure_4(tmp3(10737).AddReactionButton, obj5);
     }
     items1[2] = tmp10;
     obj3.children = items1;

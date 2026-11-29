@@ -1,6 +1,6 @@
-// === Module 16784: QuestBarRenderedTriggerPoint ===
+// === Module 16792: QuestBarRenderedTriggerPoint ===
 
-// Module 16784 (QuestBarRenderedTriggerPoint)
+// Module 16792 (QuestBarRenderedTriggerPoint)
 import ExperimentConstants from "ExperimentConstants" /* 5661 */;
 import Helpers from "Helpers" /* 9261 */;
 import size from "module_2" /* 2 */;

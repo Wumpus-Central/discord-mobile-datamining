@@ -1,8 +1,8 @@
-// === Module 10195: getEmbeddedActivityJoinability ===
+// === Module 10196: getEmbeddedActivityJoinability ===
 
-// Module 10195 (getEmbeddedActivityJoinability)
+// Module 10196 (getEmbeddedActivityJoinability)
 import ChannelUtils from "ChannelUtils" /* 6801 */;
-import isActivitySupportedOnClientPlatformDefault from "isActivitySupportedOnClientPlatform" /* 10196 */;
+import isActivitySupportedOnClientPlatformDefault from "isActivitySupportedOnClientPlatform" /* 10197 */;
 import ChannelStore from "ChannelStore" /* 4892 */;
 import GuildStore from "GuildStore" /* 4914 */;
 import PermissionStore from "PermissionStore" /* 4975 */;

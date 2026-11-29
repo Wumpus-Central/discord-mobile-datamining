@@ -1,6 +1,6 @@
-// === Module 18451: ConjureStandaloneScreen ===
+// === Module 18459: ConjureStandaloneScreen ===
 
-// Module 18451 (ConjureStandaloneScreen)
+// Module 18459 (ConjureStandaloneScreen)
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1112 */;
 import _modDef4245 from "module_4245" /* 4245 */;
@@ -9,11 +9,11 @@ import NavigatorHeader from "NavigatorHeader" /* 7191 */;
 import ConjureActivity from "ConjureActivity" /* 7576 */;
 import ConjureActionCreators from "ConjureActionCreators" /* 7667 */;
 import PressableNavigatorBackIcon from "PressableNavigatorBackIcon" /* 9007 */;
-import ConjureChatSceneDefault from "ConjureChatScene" /* 18452 */;
-import conjureStandaloneScenes from "conjureStandaloneScenes" /* 18459 */;
-import ConjureHomeLandingDefault from "ConjureHomeLanding" /* 18857 */;
-import ConjureProjectListDefault from "ConjureProjectList" /* 18879 */;
-import ConjureDebugSceneDefault from "ConjureDebugScene" /* 18895 */;
+import ConjureChatSceneDefault from "ConjureChatScene" /* 18460 */;
+import conjureStandaloneScenes from "conjureStandaloneScenes" /* 18467 */;
+import ConjureHomeLandingDefault from "ConjureHomeLanding" /* 18869 */;
+import ConjureProjectListDefault from "ConjureProjectList" /* 18891 */;
+import ConjureDebugSceneDefault from "ConjureDebugScene" /* 18907 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
 import GuildMemberStore from "GuildMemberStore" /* 4955 */;
@@ -59,7 +59,7 @@ function GlobalChatScene(projectId) {
     }
     return result;
   }, items1);
-  return closure_11(fallbackGuildId(18452), { guildId, projectId, entryPoint, onExit });
+  return closure_11(fallbackGuildId(18460), { guildId, projectId, entryPoint, onExit });
 }
 function RoutedProjectOpener(request) {
   request = request.request;
@@ -240,7 +240,7 @@ export default function ConjureStandaloneScreen(guildId) {
   obj3.render = function render() {
     let tmp4 = null;
     if (closure_5) {
-      const obj = { request: memo, sceneProjectId: "Array", handledKeyRef };
+      const obj = { request: memo, sceneProjectId: "t", handledKeyRef };
       tmp4 = closure_2_11(RoutedProjectOpener, obj);
     }
     const children = [tmp4, ];

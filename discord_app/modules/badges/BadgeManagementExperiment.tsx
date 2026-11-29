@@ -1,6 +1,6 @@
-// === Module 9863: BadgeManagementExperiment ===
+// === Module 9864: BadgeManagementExperiment ===
 
-// Module 9863 (BadgeManagementExperiment)
+// Module 9864 (BadgeManagementExperiment)
 import ApexExperiment from "ApexExperiment" /* 1451 */;
 import size from "module_2" /* 2 */;
 

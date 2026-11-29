@@ -1,10 +1,10 @@
-// === Module 13308: SearchQueryStore ===
+// === Module 13309: SearchQueryStore ===
 
-// Module 13308 (SearchQueryStore)
+// Module 13309 (SearchQueryStore)
 import initializeDefault from "initialize" /* 504 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
-import SearchUtils from "SearchUtils" /* 13301 */;
-import SearchQueryTagManagerDefault from "SearchQueryTagManager" /* 13309 */;
+import SearchUtils from "SearchUtils" /* 13302 */;
+import SearchQueryTagManagerDefault from "SearchQueryTagManager" /* 13310 */;
 import ChannelStore from "ChannelStore" /* 4892 */;
 import RelationshipStore from "RelationshipStore" /* 4985 */;
 import UserStore from "UserStore" /* 1387 */;
@@ -183,11 +183,11 @@ const prototype = function SearchQueryStateManager(type) {
       const intl = obj(1112).intl;
       const stringResult = intl.string(obj(1112).t.WNpFHa);
       let _HermesInternal = HermesInternal;
-      obj3.text = "" + stringResult + ": " + obj(13301).quoteChannelName(channelName);
+      obj3.text = "" + stringResult + ": " + obj(13302).quoteChannelName(channelName);
       obj3.channelId = type.channelId;
       obj3.location = SearchFilterAddLocations.CLIENT_AUTO_ADD;
       items1 = [obj3];
-      const obj4 = obj(13301);
+      const obj4 = obj(13302);
     }
     items = items1;
   }

@@ -1,6 +1,6 @@
-// === Module 19074: ChannelNameHeader ===
+// === Module 19085: ChannelNameHeader ===
 
-// Module 19074 (ChannelNameHeader)
+// Module 19085 (ChannelNameHeader)
 import nativeDefault from "native" /* 575 */;
 import native from "native" /* 1186 */;
 import _modDef4181 from "module_4181" /* 4181 */;
@@ -47,7 +47,7 @@ function DirectMessageIcon(channel) {
   }, items2);
   let tmp9Result = null;
   if (null != stateFromStores) {
-    const obj2 = { avatarDecoration: stateFromStores.avatarDecoration, user: stateFromStores, guildId: "Boolean", size: tmp2(1186).AvatarSizes.NORMAL, status: null, isMobileOnline: null, isVROnline: null, statusStyle: null };
+    const obj2 = { avatarDecoration: stateFromStores.avatarDecoration, user: stateFromStores, guildId: "Boolean", size: tmp2(1186).AvatarSizes.NORMAL, status: "done", isMobileOnline: true, isVROnline: null, statusStyle: "secondary" };
     let isSystemUserResult;
     if (stateFromStores != null) {
       isSystemUserResult = stateFromStores.isSystemUser();

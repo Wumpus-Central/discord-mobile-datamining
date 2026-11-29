@@ -1,9 +1,9 @@
-// === Module 17484: DesignSystemAIShimmerSetting ===
+// === Module 17492: DesignSystemAIShimmerSetting ===
 
-// Module 17484 (DesignSystemAIShimmerSetting)
+// Module 17492 (DesignSystemAIShimmerSetting)
 import Constants from "Constants" /* 1071 */;
 import SettingsConstants from "SettingsConstants" /* 9556 */;
-import SettingBuilders from "SettingBuilders" /* 11970 */;
+import SettingBuilders from "SettingBuilders" /* 11972 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;

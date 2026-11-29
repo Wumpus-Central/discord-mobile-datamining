@@ -1,6 +1,6 @@
-// === Module 10091: executeCommand ===
+// === Module 10092: executeCommand ===
 
-// Module 10091 (executeCommand)
+// Module 10092 (executeCommand)
 import ApplicationCommandTypes from "ApplicationCommandTypes" /* 5695 */;
 import UserActionCreatorsAll from "UserActionCreators" /* 6134 */;
 import MessageQueue from "MessageQueue" /* 6790 */;
@@ -8,7 +8,7 @@ import UploadUtils from "UploadUtils" /* 8128 */;
 import FileUtils from "FileUtils" /* 8133 */;
 import UploadLimits from "UploadLimits" /* 8148 */;
 import InteractionActionCreatorsAll from "InteractionActionCreators" /* 8830 */;
-import ApplicationCommandQueryApiAll from "ApplicationCommandQueryApi" /* 10096 */;
+import ApplicationCommandQueryApiAll from "ApplicationCommandQueryApi" /* 10097 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import EmojiStore from "EmojiStore" /* 6883 */;
 import LocaleStore from "LocaleStore" /* 2189 */;
@@ -36,7 +36,7 @@ let closure_16 = async function _executeCommand(arg0) {
         const obj4 = { value, done: true };
         return obj4;
       } else {
-        return { value: "HermesInternal", done: null };
+        return { value: "JSON", done: "JSON" };
       }
     } else {
       while (true) {
@@ -98,7 +98,7 @@ let closure_16 = async function _executeCommand(arg0) {
             closure_139_31 = undefined;
             c15 = 1;
             c16 = 1;
-            return { value: "Path", done: true };
+            return { value: "formatToPlainString", done: true };
           }
         } else {
           if (1 === tmp4) {
@@ -658,7 +658,7 @@ let closure_17 = async function _retryCommandMessage(arg0) {
         const obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "HermesInternal", done: null };
+        return { value: "JSON", done: "JSON" };
       }
     } else {
       try {
@@ -723,8 +723,8 @@ function enqueueCommandInteraction(interactionLifecycleOptions) {
     message = { applicationId, channelId: id, guildId: id1, data: tmp, nonce: null, attachments: null, maxSizeCallback: null, analytics_location: null, sectionName: null, source: null };
     let nonce = interactionLifecycleOptions.nonce;
     if (nonce == null) {
-      nonce = onMessageSuccess(10071).createNonce();
-      let obj2 = onMessageSuccess(10071);
+      nonce = onMessageSuccess(10072).createNonce();
+      let obj2 = onMessageSuccess(10072);
     }
     message.nonce = nonce;
     message.attachments = attachments;
@@ -832,7 +832,7 @@ let closure_20 = async function _displayInteractionLifecycleInChat(arg0, arg1, a
         let obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "HermesInternal", done: null };
+        return { value: "JSON", done: "JSON" };
       }
     } else {
       try {
@@ -1015,7 +1015,7 @@ let closure_23 = async function _getMaxAndTotalFileSize(arg0, arg1) {
         const obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "HermesInternal", done: null };
+        return { value: "JSON", done: "JSON" };
       }
     } else {
       while (true) {
@@ -1100,7 +1100,7 @@ let closure_24 = async function _stageAttachments(arg0) {
       let obj2 = { value, done: true };
       return obj2;
     } else {
-      return { value: "HermesInternal", done: null };
+      return { value: "JSON", done: "JSON" };
     }
   } else {
     try {

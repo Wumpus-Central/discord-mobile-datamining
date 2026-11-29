@@ -1,10 +1,10 @@
-// === Module 13507: useGuildPowerupRollbackModalConfig ===
+// === Module 13508: useGuildPowerupRollbackModalConfig ===
 
-// Module 13507 (useGuildPowerupRollbackModalConfig)
+// Module 13508 (useGuildPowerupRollbackModalConfig)
 import util from "util" /* 1112 */;
 import _modDef2879 from "module_2879" /* 2879 */;
 import dismissible_content from "dismissible_content" /* 4876 */;
-import getGuildPowerupFormattedDateStringDefault from "getGuildPowerupFormattedDateString" /* 13495 */;
+import getGuildPowerupFormattedDateStringDefault from "getGuildPowerupFormattedDateString" /* 13496 */;
 import noop from "module_19" /* 19 */;
 import GuildStore from "GuildStore" /* 4914 */;
 import GuildPowerupsStore from "GuildPowerupsStore" /* 8297 */;

@@ -1,6 +1,6 @@
-// === Module 19206: IntegrationsSettingsEditWebhook ===
+// === Module 19217: IntegrationsSettingsEditWebhook ===
 
-// Module 19206 (IntegrationsSettingsEditWebhook)
+// Module 19217 (IntegrationsSettingsEditWebhook)
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1112 */;
 import HTTPUtils from "HTTPUtils" /* 1285 */;
@@ -12,9 +12,9 @@ import common_AlertDefault from "common/Alert" /* 6118 */;
 import ClipboardUtils from "ClipboardUtils" /* 7538 */;
 import HeaderShared from "HeaderShared" /* 9005 */;
 import PressableNavigatorModalIconDefault from "PressableNavigatorModalIcon" /* 9012 */;
-import openChannelPickerDefault from "openChannelPicker" /* 11770 */;
-import WebhooksActionCreatorsDefault from "WebhooksActionCreators" /* 19199 */;
-import IconLabelBlockDefault from "IconLabelBlock" /* 19207 */;
+import openChannelPickerDefault from "openChannelPicker" /* 11772 */;
+import WebhooksActionCreatorsDefault from "WebhooksActionCreators" /* 19210 */;
+import IconLabelBlockDefault from "IconLabelBlock" /* 19218 */;
 import noop from "module_19" /* 19 */;
 import PermissionStore from "PermissionStore" /* 4975 */;
 import RelationshipStore from "RelationshipStore" /* 4985 */;
@@ -194,7 +194,7 @@ prototype["componentDidUpdate"] = function componentDidUpdate(arg0, submitting) 
       navigation.setOptions(obj2);
     } else {
       const obj3 = {
-        headerRight: "Array",
+        headerRight: "t",
         headerLeft() {
               return closure_2_11(PressableNavigatorModalIconDefault, { navigation, type: "back" });
             },

@@ -1,6 +1,6 @@
-// === Module 11138: ContentInventoryOutboxStore ===
+// === Module 11139: ContentInventoryOutboxStore ===
 
-// Module 11138 (ContentInventoryOutboxStore)
+// Module 11139 (ContentInventoryOutboxStore)
 import initializeDefault from "initialize" /* 504 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import matchUtils from "matchUtils" /* 8757 */;

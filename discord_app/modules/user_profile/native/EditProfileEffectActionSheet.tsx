@@ -1,14 +1,14 @@
-// === Module 16119: EditProfileEffectActionSheet ===
+// === Module 16120: EditProfileEffectActionSheet ===
 
-// Module 16119 (EditProfileEffectActionSheet)
+// Module 16120 (EditProfileEffectActionSheet)
 import nativeDefault from "native" /* 575 */;
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1256 */;
 import maybeFetchUserProfileDefault from "maybeFetchUserProfile" /* 6309 */;
 import AnalyticsLocationDefault from "AnalyticsLocation" /* 6380 */;
 import useShopProductItems from "useShopProductItems" /* 9432 */;
 import UserProfileActionCreators from "UserProfileActionCreators" /* 9435 */;
-import UserProfileSettingsActionCreators from "UserProfileSettingsActionCreators" /* 11954 */;
-import EditProfileEffectSection from "EditProfileEffectSection" /* 16121 */;
+import UserProfileSettingsActionCreators from "UserProfileSettingsActionCreators" /* 11956 */;
+import EditProfileEffectSection from "EditProfileEffectSection" /* 16122 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
 import CollectiblesPurchaseStore from "CollectiblesPurchaseStore" /* 6329 */;
@@ -109,7 +109,7 @@ function ProfileEffectSectionPreview(arg0) {
   let purchase;
   ({ previewSkuId, user, guildId } = arg0);
   const tmp = closure_12();
-  const tmp2 = purchase(14465)(previewSkuId);
+  const tmp2 = purchase(14466)(previewSkuId);
   const product = tmp2.product;
   c0 = product;
   purchase = tmp2.purchase;
@@ -239,7 +239,7 @@ export default function EditProfileEffectActionSheet(isTryItOut) {
   obj6.onApply = callback1;
   obj6.analyticsLocations = analyticsLocations;
   obj6.analyticsSource = isTryItOut(6380).EDIT_PROFILE_EFFECT_SHEET;
-  items3[1] = closure_9(isTryItOut(14464), obj6);
+  items3[1] = closure_9(isTryItOut(14465), obj6);
   obj3.children = items3;
   obj2.children = closure_10(guildId(5271).BottomSheet, obj3);
   return closure_9(guildId(6379).AnalyticsLocationProvider, obj2);

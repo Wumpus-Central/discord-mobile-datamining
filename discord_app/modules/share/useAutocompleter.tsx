@@ -1,6 +1,6 @@
-// === Module 11543: useAutocompleter ===
+// === Module 11545: useAutocompleter ===
 
-// Module 11543 (useAutocompleter)
+// Module 11545 (useAutocompleter)
 import sortByMatchScoreDefault from "sortByMatchScore" /* 8948 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;

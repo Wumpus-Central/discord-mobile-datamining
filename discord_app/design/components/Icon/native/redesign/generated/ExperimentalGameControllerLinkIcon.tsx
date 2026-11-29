@@ -1,9 +1,9 @@
-// === Module 11671: ExperimentalGameControllerLinkIcon ===
+// === Module 11673: ExperimentalGameControllerLinkIcon ===
 
-// Module 11671 (ExperimentalGameControllerLinkIcon)
+// Module 11673 (ExperimentalGameControllerLinkIcon)
 import nativeDefault from "native" /* 575 */;
 import BaseIconImage from "BaseIconImage" /* 5729 */;
-import _mod11672 from "module_11672" /* 11672 */;
+import _mod11674 from "module_11674" /* 11674 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
@@ -18,5 +18,5 @@ export function ExperimentalGameControllerLinkIcon(color) {
   }
   const merged = Object.assign(color, Object.assign({ style: 0, color: 0 }));
   const merged1 = Object.assign(merged);
-  return jsx(BaseIconImage.BaseIconImage, { source: _mod11672, color: INTERACTIVE_ICON_DEFAULT, style: color.style });
+  return jsx(BaseIconImage.BaseIconImage, { source: _mod11674, color: INTERACTIVE_ICON_DEFAULT, style: color.style });
 }

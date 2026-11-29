@@ -1,13 +1,13 @@
-// === Module 18430: GuildHomeResources ===
+// === Module 18438: GuildHomeResources ===
 
-// Module 18430 (GuildHomeResources)
+// Module 18438 (GuildHomeResources)
 import nativeDefault from "native" /* 575 */;
 import router_utils from "router_utils" /* 1098 */;
 import FastImageDefault from "FastImage" /* 5730 */;
 import MessageActionCreatorsDefault from "MessageActionCreators" /* 8245 */;
-import GuildOnboardingHomeActionCreators from "GuildOnboardingHomeActionCreators" /* 13240 */;
-import useResourceChannelsDefault from "useResourceChannels" /* 18424 */;
-import _modDef18432 from "module_18432" /* 18432 */;
+import GuildOnboardingHomeActionCreators from "GuildOnboardingHomeActionCreators" /* 13241 */;
+import useResourceChannelsDefault from "useResourceChannels" /* 18432 */;
+import _modDef18440 from "module_18440" /* 18440 */;
 import noop from "module_19" /* 19 */;
 import ChannelStore from "ChannelStore" /* 4892 */;
 import GuildChannelStore from "GuildChannelStore" /* 4973 */;
@@ -42,8 +42,8 @@ function ResourceChannelRow(channelId) {
     first = forumPostMediaProperties[0];
   }
   const obj6 = channelId(8930);
-  let flag = channelId(12455).useSharedMediaProps({ channel: stateFromStores, media: first }).shouldObscure;
-  const tmp11 = stateFromStores(18431)(firstResult);
+  let flag = channelId(12456).useSharedMediaProps({ channel: stateFromStores, media: first }).shouldObscure;
+  const tmp11 = stateFromStores(18439)(firstResult);
   const tmp12 = null != stateFromStores && null == stateFromStores2.first() && !stateFromStores2.loadingMore && !stateFromStores2.ready && !stateFromStores2.hasFetched;
   dependencyMap = tmp12;
   const items3 = [channelId, tmp12];
@@ -122,7 +122,7 @@ function ResourceChannelRow(channelId) {
               }
               obj17.firstMessageId = id;
               obj17.containerStyle = tmp.thumbnail;
-              tmp19Result6 = closure_11(tmp2(12455).ForumPostMediaThumbnail, obj17);
+              tmp19Result6 = closure_11(tmp2(12456).ForumPostMediaThumbnail, obj17);
               const tmp2Result2 = tmp2(8930);
             }
           }
@@ -156,7 +156,7 @@ export default function GuildHomeResources(guildId) {
     const intl = guildId(1112).intl;
     obj3.children = intl.string(guildId(1112).t.owvC9U);
     items = [closure_11(guildId(5634).Text, obj3), , ];
-    const obj4 = { style: tmp.emptyStateImage, source: _modDef18432 };
+    const obj4 = { style: tmp.emptyStateImage, source: _modDef18440 };
     items[1] = closure_11(FastImageDefault, obj4);
     const obj5 = {
       onPress() {

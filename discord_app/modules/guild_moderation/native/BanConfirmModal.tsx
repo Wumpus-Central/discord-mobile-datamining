@@ -1,7 +1,7 @@
-// === Module 12526: BanConfirmModal ===
+// === Module 12527: BanConfirmModal ===
 
-// Module 12526 (BanConfirmModal)
-import BanConfirmDefault from "BanConfirm" /* 12517 */;
+// Module 12527 (BanConfirmModal)
+import BanConfirmDefault from "BanConfirm" /* 12518 */;
 import noop from "module_19" /* 19 */;
 
 const require = globalThis.__r;

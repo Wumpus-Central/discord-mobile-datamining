@@ -1,11 +1,11 @@
-// === Module 19356: LaunchPadUnreadServers ===
+// === Module 19367: LaunchPadUnreadServers ===
 
-// Module 19356 (LaunchPadUnreadServers)
+// Module 19367 (LaunchPadUnreadServers)
 import nativeDefault from "native" /* 575 */;
 import transitionToChannel from "transitionToChannel" /* 6126 */;
 import ChannelActionCreatorsDefault from "ChannelActionCreators" /* 7847 */;
 import transitionToGuild from "transitionToGuild" /* 8601 */;
-import isGuildSelectableDefault from "isGuildSelectable" /* 19362 */;
+import isGuildSelectableDefault from "isGuildSelectable" /* 19373 */;
 import noop from "module_19" /* 19 */;
 import ChannelStore from "ChannelStore" /* 4892 */;
 import ReadStateStore from "ReadStateStore" /* 6932 */;
@@ -43,7 +43,7 @@ let closure_13 = noop.memo(function GuildItemInner(guildId) {
   const callback1 = noop.useCallback(() => {
     transitionToGuild.transitionToGuild(guildId);
   }, items1);
-  obj.children = closure_10(onGuildSelect(19357), { size: 48, borderRadius: 16, guildId, selected: guildId.selected, onPress: callback, onLongPress: callback1, backgroundColor: tmp.maskStrokeStyle.backgroundColor });
+  obj.children = closure_10(onGuildSelect(19368), { size: 48, borderRadius: 16, guildId, selected: guildId.selected, onPress: callback, onLongPress: callback1, backgroundColor: tmp.maskStrokeStyle.backgroundColor });
   return closure_10(closure_5, obj);
 });
 let closure_14 = noop.memo(function PrivateChannelItemInner(channelId) {
@@ -80,7 +80,7 @@ let closure_14 = noop.memo(function PrivateChannelItemInner(channelId) {
   }
   if (type === ChannelTypes.DM) {
     if (null != stateFromStores1) {
-      let obj2 = { style: tmp.privateChannelIcon, user: stateFromStores1, guildId: "Array", size: tmp2(tmp3[12]).AvatarSizes.LARGE_48 };
+      let obj2 = { style: tmp.privateChannelIcon, user: stateFromStores1, guildId: "t", size: tmp2(tmp3[12]).AvatarSizes.LARGE_48 };
       let tmp9Result = closure_10(tmp2(tmp3[12]).Avatar, obj2);
     }
     const items3 = [stateFromStores1, stateFromStores];

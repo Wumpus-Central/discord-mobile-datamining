@@ -1,14 +1,14 @@
-// === Module 15893: channels ===
+// === Module 15894: channels ===
 
-// Module 15893 (channels)
+// Module 15894 (channels)
 import OAuth2Scopes from "OAuth2Scopes" /* 5781 */;
 import getChannelIdForEmbeddedSurfaceDefault from "getChannelIdForEmbeddedSurface" /* 6939 */;
 import isPostMessageSocketDefault from "isPostMessageSocket" /* 7638 */;
 import RPCErrorDefault from "RPCError" /* 7644 */;
 import botScopedAccess from "botScopedAccess" /* 7647 */;
 import InstantInviteActionCreatorsDefault from "InstantInviteActionCreators" /* 7819 */;
-import RPCHelpers from "RPCHelpers" /* 10222 */;
-import guildVoice from "guildVoice" /* 15876 */;
+import RPCHelpers from "RPCHelpers" /* 10223 */;
+import guildVoice from "guildVoice" /* 15877 */;
 import _slicedToArray from "module_32" /* 32 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import ChannelStore from "ChannelStore" /* 4892 */;
@@ -30,10 +30,10 @@ let closure_18 = async function _validateUserAllowsJoiningVoice() {
   if ("granted" !== state) {
     throw new closure_130_1(closure_130_2[14])({ errorCode: closure_130_16.UNAUTHORIZED_FOR_APPLICATION }, "The user has not allowed this app to join voice channels");
   }
-  await "HermesInternal";
+  await "JSON";
   closure_1 = tmp2;
   ({ frame: closure_129_0, iframeId: closure_129_1 } = closure_0);
-  return "Path";
+  return "formatToPlainString";
 };
 let closure_19 = async function _getGuildVoiceSnapshot() {
   closure_2 = tmp5;
@@ -72,7 +72,7 @@ let Constants = fn(5797);
 Constants = fn(1071);
 ({ Routes: closure_14, Permissions: closure_15, RPCCommands, RPCErrors: closure_16, ChannelTypes: closure_17 } = Constants);
 let obj = {};
-let CONTEXT_MENU_ICON_NAMES = fn(15880);
+let CONTEXT_MENU_ICON_NAMES = fn(15881);
 let obj3 = { scope: null, validateAccess: null, handler: null };
 let obj4 = {};
 let items = [fn(5781).OAuth2Scopes.RPC, fn(5781).OAuth2Scopes.GUILDS, fn(5781).OAuth2Scopes.GUILDS_CHANNELS_READ, fn(5781).OAuth2Scopes.BOT, fn(5781).OAuth2Scopes.SDK_SOCIAL_LAYER];
@@ -143,7 +143,7 @@ obj3.handler = function handler(args) {
   obj2 = guildVoice;
 };
 obj[RPCCommands.GET_CHANNEL] = CONTEXT_MENU_ICON_NAMES.createRPCCommand(RPCCommands.GET_CHANNEL, obj3);
-CONTEXT_MENU_ICON_NAMES = fn(15880);
+CONTEXT_MENU_ICON_NAMES = fn(15881);
 let obj6 = { scope: null, validateAccess: null, handler: null };
 let obj7 = {};
 const items1 = [fn(5781).OAuth2Scopes.RPC, fn(5781).OAuth2Scopes.BOT, fn(5781).OAuth2Scopes.SDK_SOCIAL_LAYER];
@@ -171,7 +171,7 @@ obj6.handler = function handler(args) {
     const tmp19 = new guild(7644)(obj3, "Invalid guild");
     throw tmp19;
   }
-  obj = socket(15876);
+  obj = socket(15877);
   const tmp3 = guild;
   const values = guild(12).values(ChannelStore.loadAllGuildAndPrivateChannelsFromDisk());
   let found = values;
@@ -210,7 +210,7 @@ obj6.handler = function handler(args) {
   return obj5;
 };
 obj[RPCCommands.GET_CHANNELS] = CONTEXT_MENU_ICON_NAMES.createRPCCommand(RPCCommands.GET_CHANNELS, obj6);
-CONTEXT_MENU_ICON_NAMES = fn(15880);
+CONTEXT_MENU_ICON_NAMES = fn(15881);
 let obj9 = { scope: null, validateAccess: null, handler: null };
 let obj10 = {};
 const items2 = [fn(5781).OAuth2Scopes.GUILDS_MEMBERS_READ, fn(5781).OAuth2Scopes.GUILDS_CHANNELS_READ, fn(5781).OAuth2Scopes.BOT];
@@ -250,7 +250,7 @@ obj9.handler = function handler(socket) {
   }
 };
 obj[RPCCommands.GET_CHANNEL_PERMISSIONS] = CONTEXT_MENU_ICON_NAMES.createRPCCommand(RPCCommands.GET_CHANNEL_PERMISSIONS, obj9);
-CONTEXT_MENU_ICON_NAMES = fn(15880);
+CONTEXT_MENU_ICON_NAMES = fn(15881);
 let obj12 = { scope: null, handler: null };
 let obj13 = {};
 const items3 = [fn(5781).OAuth2Scopes.RPC, RPC_EMBEDDED_APP_SCOPE, fn(5781).OAuth2Scopes.SDK_SOCIAL_LAYER];
@@ -414,7 +414,7 @@ obj12.handler = function handler(args) {
                 const obj2 = { value, done: true };
                 return obj2;
               } else {
-                return { value: "HermesInternal", done: null };
+                return { value: "JSON", done: "JSON" };
               }
             } else {
               try {
@@ -458,7 +458,7 @@ obj12.handler = function handler(args) {
                     }
                     c5 = 1;
                     c6 = 1;
-                    return { value: "Path", done: true };
+                    return { value: "formatToPlainString", done: true };
                   }
                 } else {
                   if (1 === tmp5) {
@@ -568,7 +568,7 @@ obj12.handler = function handler(args) {
   obj = require("guildVoice");
 };
 obj[RPCCommands.SELECT_VOICE_CHANNEL] = CONTEXT_MENU_ICON_NAMES.createRPCCommand(RPCCommands.SELECT_VOICE_CHANNEL, obj12);
-CONTEXT_MENU_ICON_NAMES = fn(15880);
+CONTEXT_MENU_ICON_NAMES = fn(15881);
 const obj15 = { scope: null, handler: null };
 const obj16 = {};
 const items4 = [fn(5781).OAuth2Scopes.RPC, fn(5781).OAuth2Scopes.RPC_VOICE_READ];
@@ -589,7 +589,7 @@ obj15.handler = function handler(socket) {
   return transformChannelResult;
 };
 obj[RPCCommands.GET_SELECTED_VOICE_CHANNEL] = CONTEXT_MENU_ICON_NAMES.createRPCCommand(RPCCommands.GET_SELECTED_VOICE_CHANNEL, obj15);
-CONTEXT_MENU_ICON_NAMES = fn(15880);
+CONTEXT_MENU_ICON_NAMES = fn(15881);
 obj[RPCCommands.SELECT_TEXT_CHANNEL] = CONTEXT_MENU_ICON_NAMES.createRPCCommand(RPCCommands.SELECT_TEXT_CHANNEL, {
   scope: fn(5781).OAuth2Scopes.RPC,
   handler(args) {
@@ -665,7 +665,7 @@ obj[RPCCommands.SELECT_TEXT_CHANNEL] = CONTEXT_MENU_ICON_NAMES.createRPCCommand(
     return nextPromise1;
   }
 });
-CONTEXT_MENU_ICON_NAMES = fn(15880);
+CONTEXT_MENU_ICON_NAMES = fn(15881);
 const obj18 = {
   scope: fn(5781).OAuth2Scopes.RPC,
   handler(args) {

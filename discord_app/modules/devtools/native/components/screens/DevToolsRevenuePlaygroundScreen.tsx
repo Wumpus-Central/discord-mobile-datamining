@@ -1,6 +1,6 @@
-// === Module 17325: DevToolsRevenuePlaygroundScreen ===
+// === Module 17333: DevToolsRevenuePlaygroundScreen ===
 
-// Module 17325 (DevToolsRevenuePlaygroundScreen)
+// Module 17333 (DevToolsRevenuePlaygroundScreen)
 import useStateFromStores from "useStateFromStores" /* 563 */;
 import nativeDefault from "native" /* 575 */;
 import native from "native" /* 1186 */;
@@ -14,11 +14,11 @@ import Sheet_showSimpleActionSheet from "Sheet/showSimpleActionSheet" /* 7544 */
 import TableSwitchRow from "TableSwitchRow" /* 7549 */;
 import openPremiumPlanSelectionActionSheetDefault from "openPremiumPlanSelectionActionSheet" /* 9117 */;
 import IAPUtils from "IAPUtils" /* 9280 */;
-import BundleUpdaterDefault from "BundleUpdater" /* 12327 */;
+import BundleUpdaterDefault from "BundleUpdater" /* 12328 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
-import PremiumGiftingIntentStore from "PremiumGiftingIntentStore" /* 12027 */;
+import PremiumGiftingIntentStore from "PremiumGiftingIntentStore" /* 12029 */;
 import UserAffinitiesV2Store from "UserAffinitiesV2Store" /* 8323 */;
 import UserSettingsProtoStore from "UserSettingsProtoStore" /* 1231 */;
 import ChannelStore from "ChannelStore" /* 4892 */;
@@ -198,7 +198,7 @@ function FriendAnniversary() {
         const obj3 = { value, done: true };
         return obj3;
       } else {
-        return { value: "HermesInternal", done: null };
+        return { value: "JSON", done: "JSON" };
       }
     } else {
       try {
@@ -291,7 +291,7 @@ function FriendAnniversary() {
         const obj3 = { value, done: true };
         return obj3;
       } else {
-        return { value: "HermesInternal", done: null };
+        return { value: "JSON", done: "JSON" };
       }
     } else {
       try {
@@ -667,7 +667,7 @@ function TrialOfferSheetExample() {
 
             }
         };
-        ActionSheetActionCreatorsDefault.openLazy(asyncRequireImpl(17326, dependencyMap.paths), "PremiumTrialOfferActionSheet", obj2);
+        ActionSheetActionCreatorsDefault.openLazy(asyncRequireImpl(17334, dependencyMap.paths), "PremiumTrialOfferActionSheet", obj2);
       }
     }
   };
@@ -686,7 +686,7 @@ function TrialOfferSheetExample() {
 
             }
         };
-        ActionSheetActionCreatorsDefault.openLazy(asyncRequireImpl(17326, dependencyMap.paths), "PremiumTrialOfferActionSheet", obj2);
+        ActionSheetActionCreatorsDefault.openLazy(asyncRequireImpl(17334, dependencyMap.paths), "PremiumTrialOfferActionSheet", obj2);
       }
     }
   });

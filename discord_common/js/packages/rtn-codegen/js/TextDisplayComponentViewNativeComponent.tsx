@@ -1,6 +1,6 @@
-// === Module 12432: TextDisplayComponentViewNativeComponent ===
+// === Module 12433: TextDisplayComponentViewNativeComponent ===
 
-// Module 12432 (TextDisplayComponentViewNativeComponent)
+// Module 12433 (TextDisplayComponentViewNativeComponent)
 import weakSet from "weakSet" /* 106 */;
 import module_65 from "module_65" /* 65 */;
 import size from "module_2" /* 2 */;

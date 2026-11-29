@@ -1,6 +1,6 @@
-// === Module 18028: WaterwheelsDiscoverAnalytics ===
+// === Module 18036: WaterwheelsDiscoverAnalytics ===
 
-// Module 18028 (WaterwheelsDiscoverAnalytics)
+// Module 18036 (WaterwheelsDiscoverAnalytics)
 import Constants from "Constants" /* 1071 */;
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1256 */;
 import WaterwheelsCardTypes from "WaterwheelsCardTypes" /* 8933 */;

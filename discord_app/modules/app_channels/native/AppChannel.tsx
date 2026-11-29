@@ -1,6 +1,6 @@
-// === Module 18928: AppChannel ===
+// === Module 18940: AppChannel ===
 
-// Module 18928 (AppChannel)
+// Module 18940 (AppChannel)
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1112 */;
 import AvatarUtilsDefault from "AvatarUtils" /* 1413 */;
@@ -12,11 +12,11 @@ import conjureDMAppChannel from "conjureDMAppChannel" /* 6968 */;
 import ApplicationActionCreators from "ApplicationActionCreators" /* 6971 */;
 import ConjurePreviewActionCreators from "ConjurePreviewActionCreators" /* 7725 */;
 import openChannelSecondaryViewChat from "openChannelSecondaryViewChat" /* 9022 */;
-import ConjureAppIconTileDefault from "ConjureAppIconTile" /* 11565 */;
-import useChannelContentGate from "useChannelContentGate" /* 11782 */;
-import getInlineFramePresentationDefault from "getInlineFramePresentation" /* 18626 */;
-import FrameSurfaceState from "FrameSurfaceState" /* 18937 */;
-import useChannelAppFrameTeardownDefault from "useChannelAppFrameTeardown" /* 18939 */;
+import ConjureAppIconTileDefault from "ConjureAppIconTile" /* 11567 */;
+import useChannelContentGate from "useChannelContentGate" /* 11784 */;
+import getInlineFramePresentationDefault from "getInlineFramePresentation" /* 18634 */;
+import FrameSurfaceState from "FrameSurfaceState" /* 18949 */;
+import useChannelAppFrameTeardownDefault from "useChannelAppFrameTeardown" /* 18951 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
@@ -171,7 +171,7 @@ function AppChannel(arg0) {
   return tmp4Result;
 }
 const View = fn(17).View;
-let closure_5 = fn(18929).useConjureFrameUpdateAvailable;
+let closure_5 = fn(18941).useConjureFrameUpdateAvailable;
 const jsxProd = fn(21);
 ({ jsx: closure_6, jsxs: metroImportDefault } = jsxProd);
 let createStyles = fn(5043);

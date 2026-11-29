@@ -1,6 +1,6 @@
-// === Module 11143: NativeGiftContext ===
+// === Module 11144: NativeGiftContext ===
 
-// Module 11143 (NativeGiftContext)
+// Module 11144 (NativeGiftContext)
 import LoggerDefault from "Logger" /* 3 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import util from "util" /* 1112 */;
@@ -10,13 +10,13 @@ import actions_AlertActionCreatorsDefault from "actions/AlertActionCreators" /* 
 import AnalyticsLocationDefault from "AnalyticsLocation" /* 6380 */;
 import ContextUtilsDefault from "ContextUtils" /* 9123 */;
 import PremiumAnalyticsUtils from "PremiumAnalyticsUtils" /* 9230 */;
-import PremiumGiftingIntentActionCreators from "PremiumGiftingIntentActionCreators" /* 11153 */;
+import PremiumGiftingIntentActionCreators from "PremiumGiftingIntentActionCreators" /* 11154 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
 import BadgeDirectoryStore from "BadgeDirectoryStore" /* 6383 */;
 import PromotionsStore from "PromotionsStore" /* 9163 */;
-import GiftCodeRecord from "GiftCodeRecord" /* 11144 */;
+import GiftCodeRecord from "GiftCodeRecord" /* 11145 */;
 import UserStore from "UserStore" /* 1387 */;
 
 const require = globalThis.__r;
@@ -269,7 +269,7 @@ export function NativeGiftContextProvider(basePurchaseAnalytics) {
     closure_130_10 = tmp5;
     closure_130_11 = tmp9;
     closure_130_12 = tmp26;
-    let obj6 = { orderId: "a", planId: "Path", planSelection: "context", giftInfo: "nl-SX" };
+    let obj6 = { orderId: "Array", planId: "formatToPlainString", planSelection: "defineProperty", giftInfo: "nl-SR" };
     let obj7 = { premiumType, planInterval: first1 };
     obj6.planSelection = obj7;
     closure_130_13 = obj.useRef(obj6);
@@ -370,7 +370,7 @@ export function NativeGiftContextProvider(basePurchaseAnalytics) {
                         const obj2 = { value, done: true };
                         return obj2;
                       } else {
-                        return { value: "HermesInternal", done: null };
+                        return { value: "JSON", done: "JSON" };
                       }
                     } else {
                       try {
@@ -445,7 +445,7 @@ export function NativeGiftContextProvider(basePurchaseAnalytics) {
                               if (ref.current.orderId !== closure_129_6) {
                                 v0 = 0;
                                 c5 = 3;
-                                return { value: "HermesInternal", done: null };
+                                return { value: "JSON", done: "JSON" };
                               } else {
                                 revision = closure_128_0.revision;
                                 v0(closure_128_0);
@@ -465,7 +465,7 @@ export function NativeGiftContextProvider(basePurchaseAnalytics) {
                               if (ref.current.orderId !== closure_129_6) {
                                 v0 = 0;
                                 c5 = 3;
-                                return { value: "HermesInternal", done: null };
+                                return { value: "JSON", done: "JSON" };
                               }
                             }
                           } else if (arg0 === 1) {
@@ -489,7 +489,7 @@ export function NativeGiftContextProvider(basePurchaseAnalytics) {
                           v0 = 0;
                         }
                         c5 = 3;
-                        return { value: "HermesInternal", done: null };
+                        return { value: "JSON", done: "JSON" };
                       } catch (tmp70) {
                         if (tmp4 === v0) {
                           c5 = tmp2;
@@ -511,7 +511,7 @@ export function NativeGiftContextProvider(basePurchaseAnalytics) {
                         const obj2 = { value, done: true };
                         return obj2;
                       } else {
-                        return { value: "HermesInternal", done: null };
+                        return { value: "JSON", done: "JSON" };
                       }
                     } else {
                       try {
@@ -586,7 +586,7 @@ export function NativeGiftContextProvider(basePurchaseAnalytics) {
                               if (ref.current.orderId !== closure_129_6) {
                                 v0 = 0;
                                 c5 = 3;
-                                return { value: "HermesInternal", done: null };
+                                return { value: "JSON", done: "JSON" };
                               } else {
                                 revision = closure_128_0.revision;
                                 v0(closure_128_0);
@@ -606,7 +606,7 @@ export function NativeGiftContextProvider(basePurchaseAnalytics) {
                               if (ref.current.orderId !== closure_129_6) {
                                 v0 = 0;
                                 c5 = 3;
-                                return { value: "HermesInternal", done: null };
+                                return { value: "JSON", done: "JSON" };
                               }
                             }
                           } else if (arg0 === 1) {
@@ -630,7 +630,7 @@ export function NativeGiftContextProvider(basePurchaseAnalytics) {
                           v0 = 0;
                         }
                         c5 = 3;
-                        return { value: "HermesInternal", done: null };
+                        return { value: "JSON", done: "JSON" };
                       } catch (tmp70) {
                         if (tmp4 === v0) {
                           c5 = tmp2;
@@ -654,7 +654,7 @@ export function NativeGiftContextProvider(basePurchaseAnalytics) {
                         const obj2 = { value, done: true };
                         return obj2;
                       } else {
-                        return { value: "HermesInternal", done: null };
+                        return { value: "JSON", done: "JSON" };
                       }
                     } else {
                       try {
@@ -729,7 +729,7 @@ export function NativeGiftContextProvider(basePurchaseAnalytics) {
                               if (ref.current.orderId !== closure_129_6) {
                                 v0 = 0;
                                 c5 = 3;
-                                return { value: "HermesInternal", done: null };
+                                return { value: "JSON", done: "JSON" };
                               } else {
                                 revision = closure_128_0.revision;
                                 v0(closure_128_0);
@@ -749,7 +749,7 @@ export function NativeGiftContextProvider(basePurchaseAnalytics) {
                               if (ref.current.orderId !== closure_129_6) {
                                 v0 = 0;
                                 c5 = 3;
-                                return { value: "HermesInternal", done: null };
+                                return { value: "JSON", done: "JSON" };
                               }
                             }
                           } else if (arg0 === 1) {
@@ -773,7 +773,7 @@ export function NativeGiftContextProvider(basePurchaseAnalytics) {
                           v0 = 0;
                         }
                         c5 = 3;
-                        return { value: "HermesInternal", done: null };
+                        return { value: "JSON", done: "JSON" };
                       } catch (tmp70) {
                         if (tmp4 === v0) {
                           c5 = tmp2;
@@ -857,7 +857,7 @@ export function NativeGiftContextProvider(basePurchaseAnalytics) {
           const obj3 = { value, done: true };
           return obj3;
         } else {
-          return { value: "HermesInternal", done: null };
+          return { value: "JSON", done: "JSON" };
         }
       } else {
         try {
@@ -976,7 +976,7 @@ export function NativeGiftContextProvider(basePurchaseAnalytics) {
           const obj3 = { value, done: true };
           return obj3;
         } else {
-          return { value: "HermesInternal", done: null };
+          return { value: "JSON", done: "JSON" };
         }
       } else {
         try {
@@ -1109,7 +1109,7 @@ export function NativeGiftContextProvider(basePurchaseAnalytics) {
                       }
                       closure_2_1(572);
                     }
-                    yield "HermesInternal";
+                    yield "JSON";
                     if (1 === tmp7) {
                       c4 = 0;
                       closure_130_0 = closure_5;

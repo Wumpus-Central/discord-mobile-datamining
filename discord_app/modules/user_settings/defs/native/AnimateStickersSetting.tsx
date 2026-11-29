@@ -1,13 +1,13 @@
-// === Module 17041: AnimateStickersSetting ===
+// === Module 17049: AnimateStickersSetting ===
 
-// Module 17041 (AnimateStickersSetting)
+// Module 17049 (AnimateStickersSetting)
 import util from "util" /* 1112 */;
 import UserSettings from "UserSettings" /* 4868 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
 const StickerAnimationSettings = fn(4871).StickerAnimationSettings;
-const SettingBuilders = fn(11970);
+const SettingBuilders = fn(11972);
 const radio = SettingBuilders.createRadio({
   useTitle() {
     const intl = util.intl;

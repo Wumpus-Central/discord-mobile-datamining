@@ -1,10 +1,10 @@
-// === Module 19079: useBackgroundConjureAppChannelIds ===
+// === Module 19090: useBackgroundConjureAppChannelIds ===
 
-// Module 19079 (useBackgroundConjureAppChannelIds)
+// Module 19090 (useBackgroundConjureAppChannelIds)
 import initialize from "initialize" /* 504 */;
 import getChannelIdForEmbeddedSurfaceDefault from "getChannelIdForEmbeddedSurface" /* 6939 */;
 import conjurePreviewSurface from "conjurePreviewSurface" /* 7677 */;
-import conjureAppPictureInPictureFrames from "conjureAppPictureInPictureFrames" /* 15959 */;
+import conjureAppPictureInPictureFrames from "conjureAppPictureInPictureFrames" /* 15960 */;
 import size from "module_2" /* 2 */;
 
 function getChannelIds() {

@@ -5,7 +5,7 @@ import nativeDefault from "native" /* 575 */;
 import QuestContent from "QuestContent" /* 6876 */;
 import AdCreativeType from "AdCreativeType" /* 6878 */;
 import AnalyticsTypes from "AnalyticsTypes" /* 8393 */;
-import QuestPlatformUtils from "QuestPlatformUtils" /* 9931 */;
+import QuestPlatformUtils from "QuestPlatformUtils" /* 9932 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;

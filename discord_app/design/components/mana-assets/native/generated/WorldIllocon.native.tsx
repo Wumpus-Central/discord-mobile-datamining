@@ -1,20 +1,20 @@
-// === Module 13746: WorldIllocon ===
+// === Module 13747: WorldIllocon ===
 
-// Module 13746 (WorldIllocon)
+// Module 13747 (WorldIllocon)
 import FastImageDefault from "FastImage" /* 5730 */;
 import assetHelpers from "assetHelpers" /* 7261 */;
-import _modDef13747 from "module_13747" /* 13747 */;
 import _modDef13748 from "module_13748" /* 13748 */;
 import _modDef13749 from "module_13749" /* 13749 */;
+import _modDef13750 from "module_13750" /* 13750 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
 const jsx = fn(21).jsx;
-let obj = { 1: null, 2: { uri: _modDef13747 }, 3: null };
-const obj2 = { uri: _modDef13747 };
-obj[2] = { uri: _modDef13748 };
-const obj3 = { uri: _modDef13748 };
-obj[3] = { uri: _modDef13749 };
+let obj = { 1: null, 2: { uri: _modDef13748 }, 3: null };
+const obj2 = { uri: _modDef13748 };
+obj[2] = { uri: _modDef13749 };
+const obj3 = { uri: _modDef13749 };
+obj[3] = { uri: _modDef13750 };
 let size = fn(2);
 const result = size.fileFinishedImporting("design/components/mana-assets/native/generated/WorldIllocon.native.tsx");
 

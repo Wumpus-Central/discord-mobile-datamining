@@ -1,6 +1,6 @@
-// === Module 11260: useOrderSigning ===
+// === Module 11261: useOrderSigning ===
 
-// Module 11260 (useOrderSigning)
+// Module 11261 (useOrderSigning)
 import BillingErrorDefault from "BillingError" /* 5794 */;
 import ClientBillingError2 from "ClientBillingError" /* 5808 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
@@ -74,7 +74,7 @@ export function useOrderSigning(order) {
         const obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "HermesInternal", done: null };
+        return { value: "JSON", done: "JSON" };
       }
     } else {
       try {
@@ -105,7 +105,7 @@ export function useOrderSigning(order) {
             let orderSigningError;
             c5 = 1;
             c6 = 1;
-            return { value: "Path", done: true };
+            return { value: "formatToPlainString", done: true };
           }
         } else if (1 === tmp9) {
           if (arg0 === 1) {

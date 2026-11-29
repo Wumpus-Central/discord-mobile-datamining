@@ -1,9 +1,9 @@
-// === Module 19400: ConjureAppPictureInPictures ===
+// === Module 19411: ConjureAppPictureInPictures ===
 
-// Module 19400 (ConjureAppPictureInPictures)
-import conjureAppPictureInPictureFrames from "conjureAppPictureInPictureFrames" /* 15959 */;
-import conjureAppPictureInPictureLayout from "conjureAppPictureInPictureLayout" /* 19404 */;
-import useFloatConjureAppsOffScreenDefault from "useFloatConjureAppsOffScreen" /* 19408 */;
+// Module 19411 (ConjureAppPictureInPictures)
+import conjureAppPictureInPictureFrames from "conjureAppPictureInPictureFrames" /* 15960 */;
+import conjureAppPictureInPictureLayout from "conjureAppPictureInPictureLayout" /* 19415 */;
+import useFloatConjureAppsOffScreenDefault from "useFloatConjureAppsOffScreen" /* 19419 */;
 import noop from "module_19" /* 19 */;
 import FramesStore from "FramesStore" /* 6936 */;
 

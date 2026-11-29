@@ -25,7 +25,7 @@ let closure_9 = async function _fetchGuildJoinRequests(arg0) {
         const obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "HermesInternal", done: null };
+        return { value: "JSON", done: "JSON" };
       }
     } else {
       try {
@@ -68,7 +68,7 @@ let closure_9 = async function _fetchGuildJoinRequests(arg0) {
             closure_130_9 = undefined;
             c6 = 1;
             c7 = 1;
-            return { value: "Path", done: true };
+            return { value: "formatToPlainString", done: true };
           }
         } else if (1 === tmp7) {
           if (arg0 === 1) {
@@ -102,7 +102,7 @@ let closure_9 = async function _fetchGuildJoinRequests(arg0) {
               }
             }
             c7 = 3;
-            return { value: "HermesInternal", done: null };
+            return { value: "JSON", done: "JSON" };
           }
         } else if (2 === tmp7) {
           c5 = 0;
@@ -176,7 +176,7 @@ let closure_11 = async function _removeGuildJoinRequest(arg0) {
       const obj2 = { value, done: true };
       return obj2;
     } else {
-      return { value: "HermesInternal", done: null };
+      return { value: "JSON", done: "JSON" };
     }
   } else {
     try {
@@ -244,7 +244,7 @@ let closure_12 = async function _ackUserGuildJoinRequest(arg0) {
       const obj2 = { value, done: true };
       return obj2;
     } else {
-      return { value: "HermesInternal", done: null };
+      return { value: "JSON", done: "JSON" };
     }
   } else {
     try {
@@ -280,7 +280,7 @@ let closure_12 = async function _ackUserGuildJoinRequest(arg0) {
         const obj10 = { type: "ACK_APPROVED_GUILD_JOIN_REQUEST", id: closure_130_1, guildId: closure_130_0 };
         closure_131_1(closure_131_2[6]).dispatch(obj10);
         c7 = 3;
-        return { value: "HermesInternal", done: null };
+        return { value: "JSON", done: "JSON" };
       } else if (arg0 === 1) {
         c7 = 3;
         throw value;
@@ -340,7 +340,7 @@ let closure_13 = async function _updateGuildJoinRequest() {
   });
   closure_133_5 = value;
   closure_134_1(closure_134_2[6]).dispatch({ type: "GUILD_JOIN_REQUEST_UPDATE", guildId: closure_133_0, status: closure_133_5.body.application_status, request: closure_133_5.body });
-  await "HermesInternal";
+  await "JSON";
   closure_6 = tmp3;
   closure_5 = tmp2;
   closure_133_0 = closure_0;
@@ -352,7 +352,7 @@ let closure_13 = async function _updateGuildJoinRequest() {
   }
   closure_133_3 = APPROVED;
   closure_133_4 = closure_4;
-  return "Path";
+  return "formatToPlainString";
 };
 let closure_14 = async function _resetGuildJoinRequest(arg0) {
   if (c6 === 2) {
@@ -365,7 +365,7 @@ let closure_14 = async function _resetGuildJoinRequest(arg0) {
       const obj2 = { value, done: true };
       return obj2;
     } else {
-      return { value: "HermesInternal", done: null };
+      return { value: "JSON", done: "JSON" };
     }
   } else {
     try {
@@ -433,7 +433,7 @@ let closure_15 = async function _fetchRequestToJoinGuilds() {
       const obj2 = { value, done: true };
       return obj2;
     } else {
-      return { value: "HermesInternal", done: null };
+      return { value: "JSON", done: "JSON" };
     }
   } else {
     try {
@@ -469,7 +469,7 @@ let closure_15 = async function _fetchRequestToJoinGuilds() {
         const obj7 = { type: "USER_JOIN_REQUEST_GUILDS_FETCH", guilds: closure_128_0.body };
         closure_129_1(closure_129_2[6]).dispatch(obj7);
         c3 = 3;
-        return { value: "HermesInternal", done: null };
+        return { value: "JSON", done: "JSON" };
       }
     } catch (tmp12) {
       c3 = tmp;
@@ -498,7 +498,7 @@ let closure_17 = async function _createOrEnterJoinRequestInterview(arg0) {
       const obj2 = { value, done: true };
       return obj2;
     } else {
-      return { value: "HermesInternal", done: null };
+      return { value: "JSON", done: "JSON" };
     }
   } else {
     try {
@@ -525,7 +525,7 @@ let closure_17 = async function _createOrEnterJoinRequestInterview(arg0) {
           closure_130_3 = undefined;
           c4 = 1;
           c5 = 1;
-          return { value: "Path", done: true };
+          return { value: "formatToPlainString", done: true };
         }
       } else if (1 === tmp5) {
         if (arg0 === 1) {

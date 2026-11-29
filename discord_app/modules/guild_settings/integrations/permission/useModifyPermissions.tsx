@@ -1,13 +1,13 @@
-// === Module 20069: useModifyPermissions ===
+// === Module 20078: useModifyPermissions ===
 
-// Module 20069 (useModifyPermissions)
+// Module 20078 (useModifyPermissions)
 import applyDefault from "apply" /* 12 */;
 import _modDef38 from "module_38" /* 38 */;
 import GlobalUtils from "GlobalUtils" /* 1255 */;
 import ApplicationCommandTypes from "ApplicationCommandTypes" /* 5695 */;
 import ApplicationCommandUtils from "ApplicationCommandUtils" /* 8184 */;
 import IntegrationPermissionUtils from "IntegrationPermissionUtils" /* 8185 */;
-import IntegrationSettingsActionCreatorsDefault from "IntegrationSettingsActionCreators" /* 20070 */;
+import IntegrationSettingsActionCreatorsDefault from "IntegrationSettingsActionCreators" /* 20079 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
 import ChannelStore from "ChannelStore" /* 4892 */;
@@ -15,7 +15,7 @@ import GuildRoleStore from "GuildRoleStore" /* 4949 */;
 import GuildStore from "GuildStore" /* 4914 */;
 import PermissionStore from "PermissionStore" /* 4975 */;
 import UserStore from "UserStore" /* 1387 */;
-import IntegrationPermissionStore from "IntegrationPermissionStore" /* 20068 */;
+import IntegrationPermissionStore from "IntegrationPermissionStore" /* 20077 */;
 
 const require = globalThis.__r;
 

@@ -1,6 +1,6 @@
-// === Module 11421: useAnnounceAsyncCompletion ===
+// === Module 11422: useAnnounceAsyncCompletion ===
 
-// Module 11421 (useAnnounceAsyncCompletion)
+// Module 11422 (useAnnounceAsyncCompletion)
 import noop from "module_19" /* 19 */;
 
 const require = fn;

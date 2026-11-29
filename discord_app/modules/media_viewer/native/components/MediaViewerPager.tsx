@@ -1,10 +1,10 @@
-// === Module 14170: MediaViewerPager ===
+// === Module 14171: MediaViewerPager ===
 
-// Module 14170 (MediaViewerPager)
+// Module 14171 (MediaViewerPager)
 import PlatformUtils from "PlatformUtils" /* 1379 */;
 import LegacyBaseButton from "LegacyBaseButton" /* 5303 */;
 import useMediaViewerSources from "useMediaViewerSources" /* 8806 */;
-import MediaViewerItemPresenterDefault from "MediaViewerItemPresenter" /* 14166 */;
+import MediaViewerItemPresenterDefault from "MediaViewerItemPresenter" /* 14167 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
 

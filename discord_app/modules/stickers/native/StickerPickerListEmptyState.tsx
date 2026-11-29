@@ -1,6 +1,6 @@
-// === Module 10864: StickerPickerListEmptyState ===
+// === Module 10865: StickerPickerListEmptyState ===
 
-// Module 10864 (StickerPickerListEmptyState)
+// Module 10865 (StickerPickerListEmptyState)
 import nativeDefault from "native" /* 575 */;
 import noop from "module_19" /* 19 */;
 
@@ -39,7 +39,7 @@ export default noop.memo(function StickerPickerListEmptyState(insetBottom) {
   const intl = insetTop(1112).intl;
   obj5.body = intl.string(insetTop(1112).t.jyiGfc);
   ({ emptyStateBody: obj3.bodyStyle, emptyStateContainer: obj3.containerStyle, emptyStateImage: obj3.imageStyle } = tmp);
-  obj5.source = insetBottom(10865);
+  obj5.source = insetBottom(10866);
   obj5.titleStyle = { marginBottom: 0 };
   obj2.children = jsx(insetTop(1186).RefreshEmptyState, { body: null, bodyStyle: null, containerStyle: null, imageStyle: null, source: null, titleStyle: null });
   return <BottomSheetScrollView contentContainerStyle={memo} keyboardShouldPersistTaps="always" refreshControl={null}>{null}</BottomSheetScrollView>;

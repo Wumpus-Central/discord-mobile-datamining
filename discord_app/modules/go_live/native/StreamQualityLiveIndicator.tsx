@@ -1,6 +1,6 @@
-// === Module 10154: StreamQualityLiveIndicator ===
+// === Module 10155: StreamQualityLiveIndicator ===
 
-// Module 10154 (StreamQualityLiveIndicator)
+// Module 10155 (StreamQualityLiveIndicator)
 import nativeDefault from "native" /* 575 */;
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1256 */;
 import openPremiumModalDefault from "openPremiumModal" /* 9102 */;

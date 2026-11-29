@@ -1,11 +1,11 @@
-// === Module 17968: VoiceChannel ===
+// === Module 17976: VoiceChannel ===
 
-// Module 17968 (VoiceChannel)
+// Module 17976 (VoiceChannel)
 import nativeDefault from "native" /* 575 */;
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1256 */;
 import getChannelA11yLabelDefault from "getChannelA11yLabel" /* 8588 */;
-import openChannelLongPressActionSheet from "openChannelLongPressActionSheet" /* 11407 */;
-import useEmbeddedAppsForChannelDefault from "useEmbeddedAppsForChannel" /* 13030 */;
+import openChannelLongPressActionSheet from "openChannelLongPressActionSheet" /* 11408 */;
+import useEmbeddedAppsForChannelDefault from "useEmbeddedAppsForChannel" /* 13031 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import noop from "module_19" /* 19 */;
 import CollapsedVoiceChannelStore from "CollapsedVoiceChannelStore" /* 8286 */;
@@ -33,7 +33,7 @@ let closure_17 = async function _handleVoiceChannelPress(arg0) {
     }
     await require("asyncRequireImpl")(paths[15], paths.paths);
     value.openGuildVoiceModal(closure_129_0, "Channel List");
-    await "HermesInternal";
+    await "JSON";
     return value.openMemberVerificationModal(closure_129_1);
   })();
 };

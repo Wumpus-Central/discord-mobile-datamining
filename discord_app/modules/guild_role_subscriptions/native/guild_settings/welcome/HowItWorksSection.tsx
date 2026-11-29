@@ -1,13 +1,13 @@
-// === Module 20215: HowItWorksSection ===
+// === Module 20224: HowItWorksSection ===
 
-// Module 20215 (HowItWorksSection)
+// Module 20224 (HowItWorksSection)
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1112 */;
 import native from "native" /* 1186 */;
 import Text_Text from "Text/Text" /* 5634 */;
-import PerksTicketSpotIllustration from "PerksTicketSpotIllustration" /* 20216 */;
-import AnnouncementMegaphoneSpotIllustration from "AnnouncementMegaphoneSpotIllustration" /* 20220 */;
-import CoinsAndBagSpotIllustration from "CoinsAndBagSpotIllustration" /* 20224 */;
+import PerksTicketSpotIllustration from "PerksTicketSpotIllustration" /* 20225 */;
+import AnnouncementMegaphoneSpotIllustration from "AnnouncementMegaphoneSpotIllustration" /* 20229 */;
+import CoinsAndBagSpotIllustration from "CoinsAndBagSpotIllustration" /* 20233 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;

@@ -1,6 +1,6 @@
-// === Module 12282: UserActivitySpotify ===
+// === Module 12283: UserActivitySpotify ===
 
-// Module 12282 (UserActivitySpotify)
+// Module 12283 (UserActivitySpotify)
 import native from "native" /* 1186 */;
 import HTTPUtils from "HTTPUtils" /* 1285 */;
 import ClientInfoUtilsAll from "ClientInfoUtils" /* 1378 */;

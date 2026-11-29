@@ -1,6 +1,6 @@
-// === Module 11542: showChannelTabLimitToast ===
+// === Module 11544: showChannelTabLimitToast ===
 
-// Module 11542 (showChannelTabLimitToast)
+// Module 11544 (showChannelTabLimitToast)
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/tabs/showChannelTabLimitToast.native.tsx");

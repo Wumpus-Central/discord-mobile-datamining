@@ -1,9 +1,9 @@
-// === Module 12281: UploadActionCreators ===
+// === Module 12282: UploadActionCreators ===
 
-// Module 12281 (UploadActionCreators)
+// Module 12282 (UploadActionCreators)
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import DraftStore from "DraftStore" /* 8117 */;
-import UploadStore from "UploadStore" /* 11963 */;
+import UploadStore from "UploadStore" /* 11965 */;
 
 const DraftType = fn(8117).DraftType;
 const size = fn(2);

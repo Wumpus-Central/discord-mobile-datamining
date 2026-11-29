@@ -1,6 +1,6 @@
-// === Module 14058: GiftPurchaseButton ===
+// === Module 14059: GiftPurchaseButton ===
 
-// Module 14058 (GiftPurchaseButton)
+// Module 14059 (GiftPurchaseButton)
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import noop from "module_19" /* 19 */;
 import SubscriptionStore from "SubscriptionStore" /* 2179 */;
@@ -54,8 +54,8 @@ export default function GiftPurchaseButton(style) {
     const premiumTypeFromPlanId = planId(2174).getPremiumTypeFromPlanId(closure_129_0);
     const premiumType = premiumTypeFromPlanId.premiumType;
     const planInterval = premiumTypeFromPlanId.planInterval;
-    planId(11114).openGiftModal({ recipientUserId: closure_129_2, premiumType, planInterval, analyticsLocation: closure_129_1, analyticsLocations: closure_129_4, order: closure_128_0 });
-    yield "HermesInternal";
+    planId(11115).openGiftModal({ recipientUserId: closure_129_2, premiumType, planInterval, analyticsLocation: closure_129_1, analyticsLocations: closure_129_4, order: closure_128_0 });
+    yield "JSON";
     const obj7 = { title: null, body: null };
     const intl = planId(1112).intl;
     obj7.title = intl.string(planId(1112).t.R0RpRX);

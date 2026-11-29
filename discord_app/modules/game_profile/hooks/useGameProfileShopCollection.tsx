@@ -1,7 +1,7 @@
-// === Module 14228: useGameProfileShopCollection ===
+// === Module 14229: useGameProfileShopCollection ===
 
-// Module 14228 (useGameProfileShopCollection)
-import GameProfileHttpUtils from "GameProfileHttpUtils" /* 14223 */;
+// Module 14229 (useGameProfileShopCollection)
+import GameProfileHttpUtils from "GameProfileHttpUtils" /* 14224 */;
 import noop from "module_19" /* 19 */;
 import GameProfileStore from "GameProfileStore" /* 8752 */;
 import size from "module_2" /* 2 */;

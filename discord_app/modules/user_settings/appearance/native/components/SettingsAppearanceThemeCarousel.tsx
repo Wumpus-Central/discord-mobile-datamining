@@ -1,6 +1,6 @@
-// === Module 16891: SettingsAppearanceThemeCarousel ===
+// === Module 16899: SettingsAppearanceThemeCarousel ===
 
-// Module 16891 (SettingsAppearanceThemeCarousel)
+// Module 16899 (SettingsAppearanceThemeCarousel)
 import applyDefault from "apply" /* 12 */;
 import nativeDefault from "native" /* 575 */;
 import MobileThemesUtils from "MobileThemesUtils" /* 5249 */;
@@ -8,12 +8,12 @@ import timing_timing from "timing/timing" /* 5253 */;
 import timingPresets from "timingPresets" /* 5256 */;
 import HapticUtils from "HapticUtils" /* 5259 */;
 import _modDef9694 from "module_9694" /* 9694 */;
-import PaginationDefault from "Pagination" /* 11177 */;
-import HexagonCampaignThemeLegalDefault from "HexagonCampaignThemeLegal" /* 16626 */;
-import _modDef16896 from "module_16896" /* 16896 */;
+import PaginationDefault from "Pagination" /* 11178 */;
+import HexagonCampaignThemeLegalDefault from "HexagonCampaignThemeLegal" /* 16628 */;
+import _modDef16904 from "module_16904" /* 16904 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
-import SettingsAppearanceConstants from "SettingsAppearanceConstants" /* 16892 */;
+import SettingsAppearanceConstants from "SettingsAppearanceConstants" /* 16900 */;
 import module_1654 from "module_1654" /* 1654 */;
 
 const require = globalThis.__r;
@@ -129,7 +129,7 @@ export default function SettingsAppearanceThemeCarousel(themes) {
     }
     tmp18 = isThumbstickScrollDevice;
   }
-  const trackHexagonCampaignContentViewed = require("HexagonCampaignAnalytics").useTrackHexagonCampaignContentViewed(tmp2(6874).QuestContent.CLIENT_THEME_SETTINGS, tmp2(16067).HexagonCampaignContentSurface.THEME_PICKER, tmp18);
+  const trackHexagonCampaignContentViewed = require("HexagonCampaignAnalytics").useTrackHexagonCampaignContentViewed(tmp2(6874).QuestContent.CLIENT_THEME_SETTINGS, tmp2(16068).HexagonCampaignContentSurface.THEME_PICKER, tmp18);
   const tmp2Result = require("HexagonCampaignAnalytics");
   const hexagonCampaignPerkAvailability = require("HexagonCampaignPerkAvailability").useHexagonCampaignPerkAvailability(constants.CLIENT_THEME, "SettingsAppearanceThemeCarousel");
   const tmp20 = constants;
@@ -361,7 +361,7 @@ export default function SettingsAppearanceThemeCarousel(themes) {
       if (tmp40Result6) {
         const obj21 = { theme: ThemeTypes.DARK, children: null };
         const obj22 = { perk: tmp20.CLIENT_THEME, variant: "expressive" };
-        obj21.children = tmp40(tmp53(16105), obj22);
+        obj21.children = tmp40(tmp53(16106), obj22);
         tmp40Result6 = tmp40(tmp2(5104).ThemeContextProvider, obj21);
       }
       const obj23 = { children: null };
@@ -384,7 +384,7 @@ export default function SettingsAppearanceThemeCarousel(themes) {
       const obj28 = { style: null, source: null, size: null };
       const items20 = [tmp.arrowLeft, animatedStyles.iconInteractive];
       obj28.style = items20;
-      obj28.source = _modDef16896;
+      obj28.source = _modDef16904;
       obj28.size = tmp2(1186).IconSizes.REFRESH_SMALL_16;
       const items21 = [tmp40(rounded, obj28), ];
       const obj29 = { animated: true, style: null, variant: "body-sm/medium", maxFontSizeMultiplier: 1.5, children: null };

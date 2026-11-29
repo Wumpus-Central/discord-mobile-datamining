@@ -1,9 +1,9 @@
-// === Module 12104: getInvitableGameOrganizationsFullState ===
+// === Module 12106: getInvitableGameOrganizationsFullState ===
 
-// Module 12104 (getInvitableGameOrganizationsFullState)
+// Module 12106 (getInvitableGameOrganizationsFullState)
 import util from "util" /* 1112 */;
 import _modDef2651 from "module_2651" /* 2651 */;
-import isGameOrganizationFullDefault from "isGameOrganizationFull" /* 12105 */;
+import isGameOrganizationFullDefault from "isGameOrganizationFull" /* 12107 */;
 import _slicedToArray from "module_32" /* 32 */;
 
 require = fn;

@@ -1,11 +1,11 @@
-// === Module 18238: useSoundGrid ===
+// === Module 18246: useSoundGrid ===
 
-// Module 18238 (useSoundGrid)
+// Module 18246 (useSoundGrid)
 import SoundboardTypes from "SoundboardTypes" /* 7089 */;
 import useManageResourcePermissions from "useManageResourcePermissions" /* 8472 */;
-import GuildBoostingUtils from "GuildBoostingUtils" /* 10364 */;
-import useSoundOrganizer from "useSoundOrganizer" /* 18239 */;
-import TopSoundboardSoundsActionCreators from "TopSoundboardSoundsActionCreators" /* 18241 */;
+import GuildBoostingUtils from "GuildBoostingUtils" /* 10365 */;
+import useSoundOrganizer from "useSoundOrganizer" /* 18247 */;
+import TopSoundboardSoundsActionCreators from "TopSoundboardSoundsActionCreators" /* 18249 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
 import ChannelStore from "ChannelStore" /* 4892 */;

@@ -1,15 +1,15 @@
-// === Module 18618: openConjureRemoveAppAlert ===
+// === Module 18626: openConjureRemoveAppAlert ===
 
-// Module 18618 (openConjureRemoveAppAlert)
+// Module 18626 (openConjureRemoveAppAlert)
 import util from "util" /* 1112 */;
 import _modDef4245 from "module_4245" /* 4245 */;
 import Text_Text from "Text/Text" /* 5634 */;
 import useAlertStore from "useAlertStore" /* 6048 */;
 import AlertModal from "AlertModal" /* 6052 */;
 import Stack_Stack from "Stack/Stack" /* 6115 */;
-import ConjureRemovedItems from "ConjureRemovedItems" /* 12513 */;
-import useConjureRemoveFromServer from "useConjureRemoveFromServer" /* 12515 */;
-import conjureRemoveApp from "conjureRemoveApp" /* 12516 */;
+import ConjureRemovedItems from "ConjureRemovedItems" /* 12514 */;
+import useConjureRemoveFromServer from "useConjureRemoveFromServer" /* 12516 */;
+import conjureRemoveApp from "conjureRemoveApp" /* 12517 */;
 import _slicedToArray from "module_32" /* 32 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import noop from "module_19" /* 19 */;
@@ -32,7 +32,7 @@ function ConjureRemoveFromServerAlert(target) {
         const obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "HermesInternal", done: null };
+        return { value: "JSON", done: "JSON" };
       }
     } else {
       try {
@@ -70,7 +70,7 @@ function ConjureRemoveFromServerAlert(target) {
             const obj6 = { text: closure_128_0, variant: "success" };
             tmp5(5725).open("CONJURE_APP_REMOVED", obj6);
             c3 = 3;
-            return { value: "HermesInternal", done: null };
+            return { value: "JSON", done: "JSON" };
           }
         }
       } catch (tmp23) {
@@ -90,7 +90,7 @@ function ConjureRemoveFromServerAlert(target) {
   let tmp5Result = null;
   if (optionalItems.length > 0) {
     let obj5 = { items: [], optionalItems };
-    tmp5Result = closure_6(tmp(12513), obj5);
+    tmp5Result = closure_6(tmp(12514), obj5);
   }
   items = [tmp5Result, notes.map((children) => closure_1_6(_undefined(dependencyMap[12]).Text, { variant: "body-sm/normal", color: "text-muted", children }, children)), ];
   let tmp5Result2 = null;
@@ -137,7 +137,7 @@ function ConjureRemoveTestBotAlert(arg0) {
         const obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "HermesInternal", done: null };
+        return { value: "JSON", done: "JSON" };
       }
     } else {
       try {
@@ -179,7 +179,7 @@ function ConjureRemoveTestBotAlert(arg0) {
         } else {
           dependencyMap = 0;
           c4 = 3;
-          return { value: "HermesInternal", done: null };
+          return { value: "JSON", done: "JSON" };
         }
       } catch (tmp24) {
         if (tmp4 === dependencyMap) {
@@ -242,7 +242,7 @@ function ConjureDeleteProjectInServerAlert(arg0) {
         const obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "HermesInternal", done: null };
+        return { value: "JSON", done: "JSON" };
       }
     } else {
       try {
@@ -287,7 +287,7 @@ function ConjureDeleteProjectInServerAlert(arg0) {
             throw error;
           } else {
             c3 = 3;
-            return { value: "HermesInternal", done: null };
+            return { value: "JSON", done: "JSON" };
           }
         }
       } catch (tmp23) {
@@ -370,7 +370,7 @@ export function ConjureRemoveBotAlert(app) {
   app = app.app;
   let conjureServerApp;
   ({ applicationId, onPlainConfirm } = app);
-  conjureServerApp = conjureServerApp(12511).useConjureServerApp(app.guildId, applicationId);
+  conjureServerApp = conjureServerApp(12512).useConjureServerApp(app.guildId, applicationId);
   if (conjureServerApp == null) {
     conjureServerApp = app;
   }

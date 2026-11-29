@@ -1,6 +1,6 @@
-// === Module 15900: resolveGameForProfile ===
+// === Module 15901: resolveGameForProfile ===
 
-// Module 15900 (resolveGameForProfile)
+// Module 15901 (resolveGameForProfile)
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import ApplicationStore from "ApplicationStore" /* 2165 */;
 import GameStore from "GameStore" /* 2141 */;
@@ -17,7 +17,7 @@ let closure_6 = async function _resolveGameForProfile(arg0) {
       const obj2 = { value, done: true };
       return obj2;
     } else {
-      return { value: "HermesInternal", done: null };
+      return { value: "JSON", done: "JSON" };
     }
   } else {
     try {
@@ -40,7 +40,7 @@ let closure_6 = async function _resolveGameForProfile(arg0) {
           let application2;
           c5 = 1;
           c6 = 1;
-          return { value: "Path", done: true };
+          return { value: "formatToPlainString", done: true };
         }
       } else {
         if (1 === tmp5) {

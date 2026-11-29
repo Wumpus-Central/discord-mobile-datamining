@@ -1,6 +1,6 @@
-// === Module 12266: EmojiReactionRowButton ===
+// === Module 12267: EmojiReactionRowButton ===
 
-// Module 12266 (EmojiReactionRowButton)
+// Module 12267 (EmojiReactionRowButton)
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1112 */;
 import EmojiTypes from "EmojiTypes" /* 4992 */;

@@ -1,11 +1,11 @@
-// === Module 10027: usePipVideoOrStream ===
+// === Module 10028: usePipVideoOrStream ===
 
-// Module 10027 (usePipVideoOrStream)
+// Module 10028 (usePipVideoOrStream)
 import NavigationRouteUtils from "NavigationRouteUtils" /* 5219 */;
-import ChannelCallModalDefault from "ChannelCallModal" /* 10015 */;
+import ChannelCallModalDefault from "ChannelCallModal" /* 10016 */;
 import EmbeddedActivitiesStore from "EmbeddedActivitiesStore" /* 4891 */;
 import ChannelRTCStore from "ChannelRTCStore" /* 6933 */;
-import VideoSpeakerStore from "VideoSpeakerStore" /* 10028 */;
+import VideoSpeakerStore from "VideoSpeakerStore" /* 10029 */;
 import ApplicationStreamingStore from "ApplicationStreamingStore" /* 6813 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
 import ChannelStore from "ChannelStore" /* 4892 */;

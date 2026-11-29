@@ -1,6 +1,6 @@
-// === Module 11552: canManageChannelList ===
+// === Module 11554: canManageChannelList ===
 
-// Module 11552 (canManageChannelList)
+// Module 11554 (canManageChannelList)
 import ChannelStore from "ChannelStore" /* 4892 */;
 import PermissionStore from "PermissionStore" /* 4975 */;
 

@@ -1,11 +1,11 @@
-// === Module 11117: WishlistStore ===
+// === Module 11118: WishlistStore ===
 
-// Module 11117 (WishlistStore)
+// Module 11118 (WishlistStore)
 import initializeDefault from "initialize" /* 504 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import SentryUtilsDefault from "SentryUtils" /* 1242 */;
 import UserProfileStore from "UserProfileStore" /* 6163 */;
-import WishlistRecord_mod from "WishlistRecord" /* 11118 */;
+import WishlistRecord_mod from "WishlistRecord" /* 11119 */;
 import size from "module_2" /* 2 */;
 
 let WishlistRecord = WishlistRecord_mod;

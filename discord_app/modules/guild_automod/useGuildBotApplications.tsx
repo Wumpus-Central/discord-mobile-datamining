@@ -1,6 +1,6 @@
-// === Module 19964: useGuildBotApplications ===
+// === Module 19973: useGuildBotApplications ===
 
-// Module 19964 (useGuildBotApplications)
+// Module 19973 (useGuildBotApplications)
 import GlobalUtils from "GlobalUtils" /* 1255 */;
 import GuildSettingsFetchActionCreators from "GuildSettingsFetchActionCreators" /* 8583 */;
 import noop from "module_19" /* 19 */;

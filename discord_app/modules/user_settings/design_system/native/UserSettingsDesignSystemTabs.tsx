@@ -1,6 +1,6 @@
-// === Module 17437: UserSettingsDesignSystemTabs ===
+// === Module 17445: UserSettingsDesignSystemTabs ===
 
-// Module 17437 (UserSettingsDesignSystemTabs)
+// Module 17445 (UserSettingsDesignSystemTabs)
 import nativeDefault from "native" /* 575 */;
 import Text_Text from "Text/Text" /* 5634 */;
 import useMeasuredLayoutDefault from "useMeasuredLayout" /* 8487 */;
@@ -77,16 +77,16 @@ export default function UserSettingsDesignSystemTabs() {
   let obj2 = first(5607);
   items1[1] = first(5040).hexWithOpacity(token, 0);
   const obj4 = { style: tmp13.container, ref, onLayout, children: null };
-  const items2 = [closure_8(first(13619).Tabs, { state: segmentedControlState, grow: first1 }), ];
+  const items2 = [closure_8(first(13620).Tabs, { state: segmentedControlState, grow: first1 }), ];
   let tmp19Result = first2;
   if (first2) {
     const obj5 = { state: segmentedControlState, colors: items1 };
-    tmp19Result = closure_8(tmp(13806), obj5);
+    tmp19Result = closure_8(tmp(13807), obj5);
   }
   const obj6 = { children: null };
   const obj7 = { spacing: 24, children: null };
   items2[1] = tmp19Result;
-  const items3 = [closure_7(closure_5, { children: items2 }), closure_8(first(13622).SegmentedControlPages, { state: segmentedControlState }), , ];
+  const items3 = [closure_7(closure_5, { children: items2 }), closure_8(first(13623).SegmentedControlPages, { state: segmentedControlState }), , ];
   const obj8 = { spacing: 8, direction: "horizontal", children: null };
   const items4 = [
     closure_8(first(5641).Button, {

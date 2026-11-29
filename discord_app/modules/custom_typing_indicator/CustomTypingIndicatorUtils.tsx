@@ -1,6 +1,6 @@
-// === Module 12973: CustomTypingIndicatorUtils ===
+// === Module 12974: CustomTypingIndicatorUtils ===
 
-// Module 12973 (CustomTypingIndicatorUtils)
+// Module 12974 (CustomTypingIndicatorUtils)
 import initialize from "initialize" /* 504 */;
 import BigFlagUtilsAll from "BigFlagUtils" /* 1083 */;
 import user2 from "user" /* 1400 */;
@@ -74,7 +74,7 @@ export function getSurpriseMeEmojiPool() {
   HermesBuiltin.arraySpread(flattenedGuildIds.flatMap((item) => {
     usableGuildEmoji = usableGuildEmoji.getUsableGuildEmoji(item);
     const found = usableGuildEmoji.filter((emoji) => {
-      obj2 = { emoji, channel: null, guildId: "Array", intention: constants.TYPING_INDICATOR, bypassPremiumEmojiEntitlement: null };
+      obj2 = { emoji, channel: null, guildId: "t", intention: constants.TYPING_INDICATOR, bypassPremiumEmojiEntitlement: null };
       return null == closure_1_1(closure_1_3[11]).getEmojiUnavailableReason(obj2);
     });
     return found.map((id) => ({ id: id.id, name: id.name, animated: id.animated }));

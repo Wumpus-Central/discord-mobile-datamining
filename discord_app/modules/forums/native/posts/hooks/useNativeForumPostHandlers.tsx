@@ -1,6 +1,6 @@
-// === Module 10737: useNativeForumPostHandlers ===
+// === Module 10738: useNativeForumPostHandlers ===
 
-// Module 10737 (useNativeForumPostHandlers)
+// Module 10738 (useNativeForumPostHandlers)
 import _modDef38 from "module_38" /* 38 */;
 import PlatformUtils from "PlatformUtils" /* 1379 */;
 import ChatInputUtils from "ChatInputUtils" /* 5228 */;
@@ -14,14 +14,14 @@ import Tracking from "Tracking" /* 8116 */;
 import openMediaModal from "openMediaModal" /* 8805 */;
 import messages_MessagesUtils from "messages/MessagesUtils" /* 9090 */;
 import reactions_ReactionUtils from "reactions/ReactionUtils" /* 9093 */;
-import showLongPressForumPostActionSheetDefault from "showLongPressForumPostActionSheet" /* 10739 */;
+import showLongPressForumPostActionSheetDefault from "showLongPressForumPostActionSheet" /* 10740 */;
 import noop from "module_19" /* 19 */;
 import ActionSheetStore from "ActionSheetStore" /* 5258 */;
 import ChannelStore from "ChannelStore" /* 4892 */;
 import RelationshipStore from "RelationshipStore" /* 4985 */;
 import UserStore from "UserStore" /* 1387 */;
 import ForumPostMessagesStore from "ForumPostMessagesStore" /* 8119 */;
-import ForumPostRecentMessageStore from "ForumPostRecentMessageStore" /* 10738 */;
+import ForumPostRecentMessageStore from "ForumPostRecentMessageStore" /* 10739 */;
 
 require = fn;
 const Constants = fn(1071);

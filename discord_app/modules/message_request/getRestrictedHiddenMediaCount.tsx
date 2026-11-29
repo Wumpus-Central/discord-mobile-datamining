@@ -1,8 +1,8 @@
-// === Module 19257: getRestrictedHiddenMediaCount ===
+// === Module 19268: getRestrictedHiddenMediaCount ===
 
-// Module 19257 (getRestrictedHiddenMediaCount)
+// Module 19268 (getRestrictedHiddenMediaCount)
 import StickersUtils from "StickersUtils" /* 6779 */;
-import formatMessageForwards from "formatMessageForwards" /* 14376 */;
+import formatMessageForwards from "formatMessageForwards" /* 14377 */;
 import size from "module_2" /* 2 */;
 
 let result = size.fileFinishedImporting("modules/message_request/getRestrictedHiddenMediaCount.tsx");

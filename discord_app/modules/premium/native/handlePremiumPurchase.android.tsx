@@ -32,7 +32,7 @@ let closure_15 = async function _validatePurchase(arg0) {
       const obj2 = { value, done: true };
       return obj2;
     } else {
-      return { value: "HermesInternal", done: null };
+      return { value: "JSON", done: "JSON" };
     }
   } else {
     try {
@@ -57,7 +57,7 @@ let closure_15 = async function _validatePurchase(arg0) {
           ({ productId: closure_129_0, premiumSubscription: closure_129_1, offerId: closure_129_2, currency: closure_129_3, price: closure_129_4, isGift: closure_129_5 } = closure_0);
           c5 = 1;
           c6 = 1;
-          return { value: "Path", done: true };
+          return { value: "formatToPlainString", done: true };
         }
       } else if (1 === tmp8) {
         if (arg0 === 1) {
@@ -102,7 +102,7 @@ let closure_15 = async function _validatePurchase(arg0) {
       } else {
         c4 = 0;
         c6 = 3;
-        return { value: "HermesInternal", done: null };
+        return { value: "JSON", done: "JSON" };
       }
     } catch (tmp25) {
       closure_3 = tmp25;
@@ -429,7 +429,7 @@ export function useHandlePremiumPurchase() {
       c9 = 3;
       return { value, done: true };
     }
-    yield "HermesInternal";
+    yield "JSON";
     closure_5 = tmp4;
     ({ productId: closure_132_0, skuId: closure_132_1, analyticsLoadId: closure_132_2, analyticsLocation: closure_132_3, analyticsLocations: closure_132_4, analyticsData: closure_132_5, isGift } = premiumSubscription);
     if (isGift === undefined) {
@@ -447,7 +447,7 @@ export function useHandlePremiumPurchase() {
     }
     closure_132_8 = flag2;
     ({ applicationId: closure_132_9, giftInfoOptions: closure_132_10, googleOfferId: closure_132_11, onPurchaseComplete: closure_132_12, onPurchaseError: closure_132_13 } = premiumSubscription);
-    return "Path";
+    return "formatToPlainString";
   });
   const items1 = [null != stateFromStores, paymentGatewayPlanId, prop, id, premiumTrialOffer, premiumDiscountOffer, stateFromStores, isEligibleForBogoOffer];
   return paymentGatewayPlanId.useCallback(function() {

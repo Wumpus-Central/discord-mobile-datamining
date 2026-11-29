@@ -1,8 +1,8 @@
-// === Module 18233: useSoundboardConfig ===
+// === Module 18241: useSoundboardConfig ===
 
-// Module 18233 (useSoundboardConfig)
-import canChannelUseSoundboardDefault from "canChannelUseSoundboard" /* 10414 */;
-import soundboard_SoundboardActionCreators from "soundboard/SoundboardActionCreators" /* 18234 */;
+// Module 18241 (useSoundboardConfig)
+import canChannelUseSoundboardDefault from "canChannelUseSoundboard" /* 10415 */;
+import soundboard_SoundboardActionCreators from "soundboard/SoundboardActionCreators" /* 18242 */;
 import noop from "module_19" /* 19 */;
 import ChannelStore from "ChannelStore" /* 4892 */;
 import MediaEngineStore from "MediaEngineStore" /* 2132 */;

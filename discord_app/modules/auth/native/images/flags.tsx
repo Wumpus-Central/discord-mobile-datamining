@@ -1,14 +1,6 @@
-// === Module 17044: flags ===
+// === Module 17052: flags ===
 
-// Module 17044 (flags)
-import _mod17045 from "module_17045" /* 17045 */;
-import _mod17046 from "module_17046" /* 17046 */;
-import _mod17047 from "module_17047" /* 17047 */;
-import _mod17048 from "module_17048" /* 17048 */;
-import _mod17049 from "module_17049" /* 17049 */;
-import _mod17050 from "module_17050" /* 17050 */;
-import _mod17051 from "module_17051" /* 17051 */;
-import _mod17052 from "module_17052" /* 17052 */;
+// Module 17052 (flags)
 import _mod17053 from "module_17053" /* 17053 */;
 import _mod17054 from "module_17054" /* 17054 */;
 import _mod17055 from "module_17055" /* 17055 */;
@@ -32,8 +24,16 @@ import _mod17072 from "module_17072" /* 17072 */;
 import _mod17073 from "module_17073" /* 17073 */;
 import _mod17074 from "module_17074" /* 17074 */;
 import _mod17075 from "module_17075" /* 17075 */;
+import _mod17076 from "module_17076" /* 17076 */;
+import _mod17077 from "module_17077" /* 17077 */;
+import _mod17078 from "module_17078" /* 17078 */;
+import _mod17079 from "module_17079" /* 17079 */;
+import _mod17080 from "module_17080" /* 17080 */;
+import _mod17081 from "module_17081" /* 17081 */;
+import _mod17082 from "module_17082" /* 17082 */;
+import _mod17083 from "module_17083" /* 17083 */;
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/auth/native/images/flags.tsx");
 
-export const flags = { bg: _mod17045, cs: _mod17046, da: _mod17047, de: _mod17048, el: _mod17049, "en-GB": _mod17050, "en-US": _mod17051, "es-ES": _mod17052, "es-419": _mod17053, fi: _mod17054, fr: _mod17055, hi: _mod17056, hr: _mod17057, hu: _mod17058, it: _mod17059, ja: _mod17060, ko: _mod17061, lt: _mod17062, nl: _mod17063, no: _mod17064, pl: _mod17065, "pt-BR": _mod17066, ro: _mod17067, ru: _mod17068, "sv-SE": _mod17069, th: _mod17070, tr: _mod17071, uk: _mod17072, vi: _mod17073, "zh-CN": _mod17074, "zh-TW": _mod17075 };
+export const flags = { bg: _mod17053, cs: _mod17054, da: _mod17055, de: _mod17056, el: _mod17057, "en-GB": _mod17058, "en-US": _mod17059, "es-ES": _mod17060, "es-419": _mod17061, fi: _mod17062, fr: _mod17063, hi: _mod17064, hr: _mod17065, hu: _mod17066, it: _mod17067, ja: _mod17068, ko: _mod17069, lt: _mod17070, nl: _mod17071, no: _mod17072, pl: _mod17073, "pt-BR": _mod17074, ro: _mod17075, ru: _mod17076, "sv-SE": _mod17077, th: _mod17078, tr: _mod17079, uk: _mod17080, vi: _mod17081, "zh-CN": _mod17082, "zh-TW": _mod17083 };

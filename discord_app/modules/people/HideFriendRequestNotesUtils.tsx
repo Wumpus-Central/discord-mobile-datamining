@@ -1,6 +1,6 @@
-// === Module 15079: HideFriendRequestNotesUtils ===
+// === Module 15080: HideFriendRequestNotesUtils ===
 
-// Module 15079 (HideFriendRequestNotesUtils)
+// Module 15080 (HideFriendRequestNotesUtils)
 import UserSettings from "UserSettings" /* 4868 */;
 import useUserIsTeen from "useUserIsTeen" /* 8211 */;
 import RelationshipStore from "RelationshipStore" /* 4985 */;

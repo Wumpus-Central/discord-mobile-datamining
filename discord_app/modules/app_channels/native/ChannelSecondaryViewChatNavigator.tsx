@@ -1,12 +1,12 @@
-// === Module 19220: ChannelSecondaryViewChatNavigator ===
+// === Module 19231: ChannelSecondaryViewChatNavigator ===
 
-// Module 19220 (ChannelSecondaryViewChatNavigator)
+// Module 19231 (ChannelSecondaryViewChatNavigator)
 import nativeDefault from "native" /* 575 */;
 import PlatformUtils from "PlatformUtils" /* 1379 */;
 import HeaderShared from "HeaderShared" /* 9005 */;
-import ChannelContainer from "ChannelContainer" /* 10593 */;
-import ChatViewDefault from "ChatView" /* 11781 */;
-import PortalKeyboardRenderer from "PortalKeyboardRenderer" /* 18634 */;
+import ChannelContainer from "ChannelContainer" /* 10594 */;
+import ChatViewDefault from "ChatView" /* 11783 */;
+import PortalKeyboardRenderer from "PortalKeyboardRenderer" /* 18642 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;

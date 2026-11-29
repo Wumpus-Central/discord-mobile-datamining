@@ -1,6 +1,6 @@
-// === Module 13231: JumpToPresentButton ===
+// === Module 13232: JumpToPresentButton ===
 
-// Module 13231 (JumpToPresentButton)
+// Module 13232 (JumpToPresentButton)
 import nativeDefault from "native" /* 575 */;
 import useToken from "useToken" /* 5607 */;
 import noop from "module_19" /* 19 */;
@@ -55,10 +55,10 @@ export default function JumpToPresentButton(channelId) {
     return tmp;
   });
   const obj = channelId(504);
-  const isVoicePanelMounted = channelId(10271).useIsVoicePanelMounted(channelId);
-  const obj2 = channelId(10271);
-  const isVoicePanelOpen = channelId(10271).useIsVoicePanelOpen(channelId);
-  const obj3 = channelId(10271);
+  const isVoicePanelMounted = channelId(10272).useIsVoicePanelMounted(channelId);
+  const obj2 = channelId(10272);
+  const isVoicePanelOpen = channelId(10272).useIsVoicePanelOpen(channelId);
+  const obj3 = channelId(10272);
   const items1 = [MessageStore];
   const stateFromStores = channelId(504).useStateFromStores(items1, () => null != MessageStore.getMessages(channelId).jumpReturnTargetId);
   if (!tmp5) {
@@ -82,11 +82,11 @@ export default function JumpToPresentButton(channelId) {
   const items3 = [tmp.container, tmp10];
   obj5.style = items3;
   if (tmp5) {
-    const obj6 = { accessibilityLabel: stringResult, icon: screenIndex(13233), onPress: channelId.onJumpToPresent };
-    let tmp12Result = jsx(screenIndex(13232), { accessibilityLabel: stringResult, icon: screenIndex(13233), onPress: channelId.onJumpToPresent });
-    const tmp16 = screenIndex(13232);
+    const obj6 = { accessibilityLabel: stringResult, icon: screenIndex(13234), onPress: channelId.onJumpToPresent };
+    let tmp12Result = jsx(screenIndex(13233), { accessibilityLabel: stringResult, icon: screenIndex(13234), onPress: channelId.onJumpToPresent });
+    const tmp16 = screenIndex(13233);
   } else {
-    tmp12Result = jsx(tmp3(13234).MemoedVoicePanelDismissChatButton, {});
+    tmp12Result = jsx(tmp3(13235).MemoedVoicePanelDismissChatButton, {});
   }
   obj5.children = tmp12Result;
   return <View style={null}>{null}</View>;

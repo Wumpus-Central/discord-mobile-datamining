@@ -1,6 +1,6 @@
-// === Module 12554: AgeVerificationGetStartedModal ===
+// === Module 12555: AgeVerificationGetStartedModal ===
 
-// Module 12554 (AgeVerificationGetStartedModal)
+// Module 12555 (AgeVerificationGetStartedModal)
 import nativeDefault from "native" /* 575 */;
 import AgeVerificationAnalyticsUtils from "AgeVerificationAnalyticsUtils" /* 6828 */;
 import NavigatorHeader from "NavigatorHeader" /* 7191 */;

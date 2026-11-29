@@ -1,6 +1,6 @@
-// === Module 11146: useGiftStyles ===
+// === Module 11147: useGiftStyles ===
 
-// Module 11146 (useGiftStyles)
+// Module 11147 (useGiftStyles)
 import PremiumConstants from "PremiumConstants" /* 1389 */;
 import size from "module_2" /* 2 */;
 

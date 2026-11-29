@@ -1,15 +1,15 @@
-// === Module 19753: GuildPowerupsManager ===
+// === Module 19762: GuildPowerupsManager ===
 
-// Module 19753 (GuildPowerupsManager)
+// Module 19762 (GuildPowerupsManager)
 import FavoritesUtils from "FavoritesUtils" /* 4917 */;
 import shared_PlatformUtils from "shared/PlatformUtils" /* 5802 */;
 import GameServerExperiment2 from "GameServerExperiment" /* 7625 */;
-import actions_BoostingActionCreators from "actions/BoostingActionCreators" /* 10367 */;
-import GuildPowerupsActionCreators from "GuildPowerupsActionCreators" /* 13483 */;
-import ServerThemeExperiment2 from "ServerThemeExperiment" /* 13492 */;
-import ServerThemeApexShadowExperiment2 from "ServerThemeApexShadowExperiment" /* 13493 */;
-import useHasAllocateBoostPermission from "useHasAllocateBoostPermission" /* 13508 */;
-import useIsCurrentUserEligibleForPowerupUpsells from "useIsCurrentUserEligibleForPowerupUpsells" /* 17896 */;
+import actions_BoostingActionCreators from "actions/BoostingActionCreators" /* 10368 */;
+import GuildPowerupsActionCreators from "GuildPowerupsActionCreators" /* 13484 */;
+import ServerThemeExperiment2 from "ServerThemeExperiment" /* 13493 */;
+import ServerThemeApexShadowExperiment2 from "ServerThemeApexShadowExperiment" /* 13494 */;
+import useHasAllocateBoostPermission from "useHasAllocateBoostPermission" /* 13509 */;
+import useIsCurrentUserEligibleForPowerupUpsells from "useIsCurrentUserEligibleForPowerupUpsells" /* 17904 */;
 import GuildStore from "GuildStore" /* 4914 */;
 import PermissionStore from "PermissionStore" /* 4975 */;
 import SelectedGuildStore from "SelectedGuildStore" /* 5076 */;

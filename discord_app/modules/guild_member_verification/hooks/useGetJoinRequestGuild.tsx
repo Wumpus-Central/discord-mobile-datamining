@@ -1,6 +1,6 @@
-// === Module 14323: useGetJoinRequestGuild ===
+// === Module 14324: useGetJoinRequestGuild ===
 
-// Module 14323 (useGetJoinRequestGuild)
+// Module 14324 (useGetJoinRequestGuild)
 import GuildJoinRequestActionCreatorsDefault from "GuildJoinRequestActionCreators" /* 7005 */;
 import noop from "module_19" /* 19 */;
 import UserGuildJoinRequestStore from "UserGuildJoinRequestStore" /* 5077 */;

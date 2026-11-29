@@ -2,6 +2,7 @@
 
 // Module 1116 (AssetJsonUtils)
 import _mod1117 from "module_1117" /* 1117 */;
+import _mod1118 from "module_1118" /* 1118 */;
 import _mod1119 from "module_1119" /* 1119 */;
 import _mod1120 from "module_1120" /* 1120 */;
 import _mod1121 from "module_1121" /* 1121 */;
@@ -31,6 +32,7 @@ import _mod1144 from "module_1144" /* 1144 */;
 import _mod1145 from "module_1145" /* 1145 */;
 import _mod1146 from "module_1146" /* 1146 */;
 import _mod1147 from "module_1147" /* 1147 */;
+import NativeFileModuleDefault from "NativeFileModule" /* 1148 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 
 require = fn;
@@ -55,7 +57,7 @@ let closure_7 = async function _loadJsonAsset(arg0) {
       const obj2 = { value, done: true };
       return obj2;
     } else {
-      return { value: "HermesInternal", done: null };
+      return { value: "JSON", done: "JSON" };
     }
   } else {
     try {
@@ -83,7 +85,7 @@ let closure_7 = async function _loadJsonAsset(arg0) {
           closure_130_4 = undefined;
           c4 = 1;
           c5 = 1;
-          return { value: "Path", done: true };
+          return { value: "formatToPlainString", done: true };
         }
       } else if (1 === tmp5) {
         if (arg0 === 1) {
@@ -142,7 +144,7 @@ let closure_7 = async function _loadJsonAsset(arg0) {
   }
 };
 const Image = fn(17).Image;
-let closure_5 = {};
+const dependencyMap = {};
 const size = fn(2);
 const result = size.fileFinishedImporting("modules/asset_json/native/AssetJsonUtils.tsx");
 
@@ -238,4 +240,42 @@ export const jsonAssets = {
     return loadJsonAsset(_mod1147);
   }
 };
+export function loadJsonAssetSync(source) {
+  if (null != dependencyMap[source]) {
+    return dependencyMap[source];
+  } else {
+    const assetSync = NativeFileModuleDefault.readAssetSync(Image.resolveAssetSource(source).uri, "utf8");
+    if (null == assetSync) {
+      return null;
+    } else {
+      const _JSON = JSON;
+      const parsed = JSON.parse(assetSync);
+      dependencyMap[source] = parsed;
+      return parsed;
+    }
+  }
+}
+export function loadLottieJson(source) {
+  let tmp = source;
+  if (typeof source === "number") {
+    const assetByID = _mod1118.getAssetByID(source);
+    let type;
+    if (assetByID != null) {
+      type = assetByID.type;
+    }
+    tmp = source;
+    if ("lottiejson" === type) {
+      if (null != dependencyMap[source]) {
+      } else {
+        const assetSync = NativeFileModuleDefault.readAssetSync(Image.resolveAssetSource(source).uri, "utf8");
+        if (null != assetSync) {
+          const _JSON = JSON;
+          const parsed = JSON.parse(assetSync);
+          dependencyMap[source] = parsed;
+        }
+      }
+    }
+  }
+  return tmp;
+}
 export { loadJsonAsset };

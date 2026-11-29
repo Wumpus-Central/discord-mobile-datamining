@@ -1,9 +1,9 @@
-// === Module 10596: GuildIncidentsStore ===
+// === Module 10597: GuildIncidentsStore ===
 
-// Module 10596 (GuildIncidentsStore)
+// Module 10597 (GuildIncidentsStore)
 import initializeDefault from "initialize" /* 504 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
-import GuildAntiRaidUtils from "GuildAntiRaidUtils" /* 10597 */;
+import GuildAntiRaidUtils from "GuildAntiRaidUtils" /* 10598 */;
 import ExperimentStore from "ExperimentStore" /* 5660 */;
 import UserSettingsProtoStore from "UserSettingsProtoStore" /* 1231 */;
 import GuildStore from "GuildStore" /* 4914 */;

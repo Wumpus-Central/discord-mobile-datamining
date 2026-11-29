@@ -1,6 +1,6 @@
-// === Module 11152: GiftPromotionReminderExperiment ===
+// === Module 11153: GiftPromotionReminderExperiment ===
 
-// Module 11152 (GiftPromotionReminderExperiment)
+// Module 11153 (GiftPromotionReminderExperiment)
 import ApexExperiment from "ApexExperiment" /* 1451 */;
 import size from "module_2" /* 2 */;
 

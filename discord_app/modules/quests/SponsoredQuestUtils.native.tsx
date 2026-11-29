@@ -1,6 +1,6 @@
-// === Module 13847: SponsoredQuestUtils ===
+// === Module 13848: SponsoredQuestUtils ===
 
-// Module 13847 (SponsoredQuestUtils)
+// Module 13848 (SponsoredQuestUtils)
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/quests/SponsoredQuestUtils.native.tsx");

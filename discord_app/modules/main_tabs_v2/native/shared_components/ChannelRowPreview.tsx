@@ -1,6 +1,6 @@
-// === Module 10639: ChannelRowPreview ===
+// === Module 10640: ChannelRowPreview ===
 
-// Module 10639 (ChannelRowPreview)
+// Module 10640 (ChannelRowPreview)
 import UserSettings from "UserSettings" /* 4868 */;
 import createStyles from "createStyles" /* 5043 */;
 import useToken from "useToken" /* 5607 */;
@@ -12,10 +12,10 @@ import RowGeneratorTypes from "RowGeneratorTypes" /* 8839 */;
 import PhoneCallIcon from "PhoneCallIcon" /* 9023 */;
 import PhoneHangUpIcon from "PhoneHangUpIcon" /* 9025 */;
 import AttachmentIcon from "AttachmentIcon" /* 9619 */;
-import MusicIcon from "MusicIcon" /* 10310 */;
-import VideoIcon from "VideoIcon" /* 10640 */;
-import StickerIcon from "StickerIcon" /* 10642 */;
-import MessagePreviewMarkup from "MessagePreviewMarkup" /* 10649 */;
+import MusicIcon from "MusicIcon" /* 10311 */;
+import VideoIcon from "VideoIcon" /* 10641 */;
+import StickerIcon from "StickerIcon" /* 10643 */;
+import MessagePreviewMarkup from "MessagePreviewMarkup" /* 10650 */;
 import noop from "module_19" /* 19 */;
 import RelationshipStore from "RelationshipStore" /* 4985 */;
 

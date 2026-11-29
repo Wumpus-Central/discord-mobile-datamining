@@ -1,15 +1,15 @@
-// === Module 18110: HomeDrawerGuildRow ===
+// === Module 18118: HomeDrawerGuildRow ===
 
-// Module 18110 (HomeDrawerGuildRow)
+// Module 18118 (HomeDrawerGuildRow)
 import Text_Text from "Text/Text" /* 5634 */;
 import useChannelName from "useChannelName" /* 5659 */;
-import BellSlashIcon2 from "BellSlashIcon" /* 11505 */;
-import BellZIcon from "BellZIcon" /* 11744 */;
-import StreamingSubtitleDefault from "StreamingSubtitle" /* 18115 */;
-import VoiceSubtitleDefault from "VoiceSubtitle" /* 18116 */;
-import MentionSubtitleDefault from "MentionSubtitle" /* 18117 */;
-import TypingSubtitleDefault from "TypingSubtitle" /* 18119 */;
-import UnreadSubtitleDefault from "UnreadSubtitle" /* 18120 */;
+import BellSlashIcon2 from "BellSlashIcon" /* 11507 */;
+import BellZIcon from "BellZIcon" /* 11746 */;
+import StreamingSubtitleDefault from "StreamingSubtitle" /* 18123 */;
+import VoiceSubtitleDefault from "VoiceSubtitle" /* 18124 */;
+import MentionSubtitleDefault from "MentionSubtitle" /* 18125 */;
+import TypingSubtitleDefault from "TypingSubtitle" /* 18127 */;
+import UnreadSubtitleDefault from "UnreadSubtitle" /* 18128 */;
 import noop from "module_19" /* 19 */;
 import JoinedThreadsStore from "JoinedThreadsStore" /* 4977 */;
 import ChannelStore from "ChannelStore" /* 4892 */;
@@ -144,7 +144,7 @@ function GuildRowWrapper(guild) {
     const tmp = unreadChannel.getMutableGuildStates()[guild.id];
     guild = tmp;
     if (null == tmp) {
-      return { mentionChannel: "sa", mentionChannelName: "isArray", mentionChannelCount: null };
+      return { mentionChannel: "fileFinishedImporting", mentionChannelName: "AnalyticEvents", mentionChannelCount: null };
     } else {
       const keys = disableSubtitle(onActiveHookChange[25]).keys(tmp.mentionCounts);
       const found = keys.filter((item) => {

@@ -1,21 +1,21 @@
-// === Module 15906: links ===
+// === Module 15907: links ===
 
-// Module 15906 (links)
+// Module 15907 (links)
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1256 */;
 import PlatformUtils from "PlatformUtils" /* 1379 */;
 import embeddedActivityLocationUtils from "embeddedActivityLocationUtils" /* 4964 */;
 import CrossPlatformNativeUtilsDefault from "CrossPlatformNativeUtils" /* 5049 */;
 import RPCErrorDefault from "RPCError" /* 7644 */;
 import openUserSettings from "openUserSettings" /* 8109 */;
-import createRpcJoiSchemaObjectDefault from "createRpcJoiSchemaObject" /* 10219 */;
-import RPCHelpers from "RPCHelpers" /* 10222 */;
-import validateEmbeddedAppFrame from "validateEmbeddedAppFrame" /* 15873 */;
-import createSocketGateDefault from "createSocketGate" /* 15896 */;
-import getEmbeddedActivityPopoutWindowKeyDefault from "getEmbeddedActivityPopoutWindowKey" /* 15907 */;
-import internalDeepLinks from "internalDeepLinks" /* 15908 */;
-import fetchIsLinkTrusted from "fetchIsLinkTrusted" /* 15909 */;
-import openActivityShareLinkModal from "openActivityShareLinkModal" /* 15911 */;
-import getFrameChannelIdDefault from "getFrameChannelId" /* 15914 */;
+import createRpcJoiSchemaObjectDefault from "createRpcJoiSchemaObject" /* 10220 */;
+import RPCHelpers from "RPCHelpers" /* 10223 */;
+import validateEmbeddedAppFrame from "validateEmbeddedAppFrame" /* 15874 */;
+import createSocketGateDefault from "createSocketGate" /* 15897 */;
+import getEmbeddedActivityPopoutWindowKeyDefault from "getEmbeddedActivityPopoutWindowKey" /* 15908 */;
+import internalDeepLinks from "internalDeepLinks" /* 15909 */;
+import fetchIsLinkTrusted from "fetchIsLinkTrusted" /* 15910 */;
+import openActivityShareLinkModal from "openActivityShareLinkModal" /* 15912 */;
+import getFrameChannelIdDefault from "getFrameChannelId" /* 15915 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import EmbeddedActivitiesStore from "EmbeddedActivitiesStore" /* 4891 */;
 import ApplicationStore from "ApplicationStore" /* 2165 */;
@@ -58,7 +58,7 @@ let closure_12 = async function _openExternalLink(arg0, arg1) {
         let obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "HermesInternal", done: null };
+        return { value: "JSON", done: "JSON" };
       }
     } else {
       try {
@@ -236,7 +236,7 @@ const items = [, ];
 const set = new Set(items);
 let closure_10 = createSocketGateDefault({ cooldownMs: 1000 });
 let obj = {};
-let CONTEXT_MENU_ICON_NAMES = fn(15880);
+let CONTEXT_MENU_ICON_NAMES = fn(15881);
 let obj3 = {
   scope: null,
   handler(socket) {
@@ -283,16 +283,16 @@ let obj4 = {
 const items2 = [RPC_AUTHENTICATED_SCOPE];
 obj4.scope = { [RPC_SCOPE_CONFIG.ANY]: items2 };
 obj[RPCCommands.NAVIGATE_TO_CONNECTIONS] = obj4;
-CONTEXT_MENU_ICON_NAMES = fn(15880);
+CONTEXT_MENU_ICON_NAMES = fn(15881);
 let obj6 = {
   scope: null,
   handler(socket) {
     socket = socket.socket;
     ({ custom_id: importDefault, message: dependencyMap, link_id: asyncGeneratorStep } = socket.args);
-    let result = socket(10222).validatePostMessageTransport(socket.transport);
-    let obj = socket(10222);
+    let result = socket(10223).validatePostMessageTransport(socket.transport);
+    let obj = socket(10223);
     let tmp = socket;
-    const validateApplicationResult = socket(10222).validateApplication(socket.application);
+    const validateApplicationResult = socket(10223).validateApplication(socket.application);
     c4 = validateApplicationResult;
     if (null == validateApplicationResult) {
       const obj3 = { errorCode: constants.INVALID_COMMAND };
@@ -325,7 +325,7 @@ let obj6 = {
       }
       tmpResult = tmp(2151);
     }
-    let obj2 = socket(10222);
+    let obj2 = socket(10223);
   }
 };
 const items3 = [RPC_AUTHENTICATED_SCOPE];

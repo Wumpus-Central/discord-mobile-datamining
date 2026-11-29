@@ -1,6 +1,6 @@
-// === Module 12243: useFormattedExpirationLabel ===
+// === Module 12244: useFormattedExpirationLabel ===
 
-// Module 12243 (useFormattedExpirationLabel)
+// Module 12244 (useFormattedExpirationLabel)
 import util from "util" /* 1112 */;
 import _modDef2169 from "module_2169" /* 2169 */;
 import size from "module_2" /* 2 */;

@@ -1,10 +1,10 @@
-// === Module 19270: LeaveActivityButton ===
+// === Module 19281: LeaveActivityButton ===
 
-// Module 19270 (LeaveActivityButton)
+// Module 19281 (LeaveActivityButton)
 import util from "util" /* 1112 */;
 import components_Button_Button from "components/Button/Button" /* 5641 */;
-import leaveEmbeddedActivity from "leaveEmbeddedActivity" /* 10001 */;
-import _modDef10315 from "module_10315" /* 10315 */;
+import leaveEmbeddedActivity from "leaveEmbeddedActivity" /* 10002 */;
+import _modDef10316 from "module_10316" /* 10316 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;

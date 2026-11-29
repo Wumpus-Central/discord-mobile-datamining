@@ -1,10 +1,10 @@
-// === Module 12083: PlaintextFileMarkdownParser ===
+// === Module 12085: PlaintextFileMarkdownParser ===
 
-// Module 12083 (PlaintextFileMarkdownParser)
+// Module 12085 (PlaintextFileMarkdownParser)
 import findCodedLinks from "findCodedLinks" /* 5761 */;
 import UnicodeSanitizationUtils from "UnicodeSanitizationUtils" /* 5788 */;
 import MarkupLinkRule from "MarkupLinkRule" /* 7075 */;
-import _modDef12084 from "module_12084" /* 12084 */;
+import _modDef12086 from "module_12086" /* 12086 */;
 
 require = fn;
 function createLinkNode(arr) {
@@ -356,7 +356,7 @@ function parseMarkdownTokens(children1, remaining) {
   }
   return items[0].children;
 }
-let closure_2 = new _modDef12084({ html: false, linkify: false, typographer: false }).use(fn(12089).dollarmathPlugin, { allow_space: false, allow_digits: false, allow_labels: false });
+let closure_2 = new _modDef12086({ html: false, linkify: false, typographer: false }).use(fn(12091).dollarmathPlugin, { allow_space: false, allow_digits: false, allow_labels: false });
 const set = new Set(["h1", "h2", "h3", "h4", "h5", "h6", "p", "ul", "ol", "li", "em", "strong", "s", "blockquote", "table", "thead", "tbody", "tr", "th", "td"]);
 const re4 = /(?:https?|steam):\/\/[^\s<]/i;
 const size = fn(2);

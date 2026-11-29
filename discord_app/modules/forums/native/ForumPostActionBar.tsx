@@ -1,6 +1,6 @@
-// === Module 11909: ForumPostActionBar ===
+// === Module 11911: ForumPostActionBar ===
 
-// Module 11909 (ForumPostActionBar)
+// Module 11911 (ForumPostActionBar)
 import SnowflakeUtilsDefault from "SnowflakeUtils" /* 11 */;
 import nativeDefault from "native" /* 575 */;
 import Client from "Client" /* 6784 */;
@@ -35,8 +35,8 @@ export default function ForumPostActionBar(channel) {
   items = [ChannelStore];
   const stateFromStores = channel(504).useStateFromStores(items, () => ChannelStore.getChannel(channel.parent_id));
   let obj = channel(504);
-  const firstMessage = channel(11713).useFirstForumPostMessage(channel).firstMessage;
-  let obj2 = channel(11713);
+  const firstMessage = channel(11715).useFirstForumPostMessage(channel).firstMessage;
+  let obj2 = channel(11715);
   const items1 = [JoinedThreadsStore];
   const stateFromStores1 = channel(504).useStateFromStores(items1, () => JoinedThreadsStore.hasJoined(channel.id));
   dependencyMap = channel.getGuildId();
@@ -57,7 +57,7 @@ export default function ForumPostActionBar(channel) {
   if (tmp9) {
     const obj7 = { style: tmp.reactionRow, children: null };
     const obj8 = { thread: channel, parentChannel: stateFromStores, firstMessage };
-    obj7.children = closure_8(tmp2(11910).ForumPostActionBarReactions, obj8);
+    obj7.children = closure_8(tmp2(11912).ForumPostActionBarReactions, obj8);
     tmp9 = closure_8(View, obj7);
   }
   const items4 = [tmp9, ];
@@ -93,7 +93,7 @@ export default function ForumPostActionBar(channel) {
       obj2.jumpType = Client.JumpType.ANIMATED;
       obj.jumpToMessage(obj2);
     };
-    obj11.children = closure_8(tmp2(11911).ArrowLargeUpIcon, { size: "xs" });
+    obj11.children = closure_8(tmp2(11913).ArrowLargeUpIcon, { size: "xs" });
     items6[2] = closure_8(tmp2(6152).PressableOpacity, obj11);
     obj9.children = items6;
     items4[1] = closure_9(View, obj9);

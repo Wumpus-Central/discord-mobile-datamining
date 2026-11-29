@@ -14,10 +14,10 @@ import AdCreativeType from "AdCreativeType" /* 6878 */;
 import QuestDataUtils from "QuestDataUtils" /* 8362 */;
 import AnalyticsActions from "AnalyticsActions" /* 8383 */;
 import AnalyticsTypes from "AnalyticsTypes" /* 8393 */;
-import QuestActionCreators from "QuestActionCreators" /* 9895 */;
-import AppStoreOverlayTelemetryManager from "AppStoreOverlayTelemetryManager" /* 9932 */;
-import VideoQuestUtils from "VideoQuestUtils" /* 9990 */;
-import shared_ThemeTypes from "shared/ThemeTypes" /* 16098 */;
+import QuestActionCreators from "QuestActionCreators" /* 9896 */;
+import AppStoreOverlayTelemetryManager from "AppStoreOverlayTelemetryManager" /* 9933 */;
+import VideoQuestUtils from "VideoQuestUtils" /* 9991 */;
+import shared_ThemeTypes from "shared/ThemeTypes" /* 16099 */;
 import BountiesModalActionCreatorsDefault from "BountiesModalActionCreators" /* 16529 */;
 import BountiesScrollVideoItem from "BountiesScrollVideoItem" /* 16540 */;
 import BountiesScrollRecapPage from "BountiesScrollRecapPage" /* 16580 */;
@@ -945,7 +945,7 @@ function BountiesModalContentScrollInner(initialBountyId) {
               return closure_2_17(BountiesScrollRecapPage.BountiesScrollRecapPage, { orbAmount, onClose, style: { flex: 1 } });
             }
       };
-      obj16.children = tmp179(tmp5(13849).QuestContentImpressionTrackerNative, obj17);
+      obj16.children = tmp179(tmp5(13850).QuestContentImpressionTrackerNative, obj17);
       tmp179Result = tmp179(tmp2(1654).View, obj16);
     }
     const items70 = [tmp179Result, , , , , ];

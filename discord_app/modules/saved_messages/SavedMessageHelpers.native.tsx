@@ -1,8 +1,8 @@
-// === Module 11732: SavedMessageHelpers ===
+// === Module 11734: SavedMessageHelpers ===
 
-// Module 11732 (SavedMessageHelpers)
+// Module 11734 (SavedMessageHelpers)
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
-import SavedMessagesStore from "SavedMessagesStore" /* 11726 */;
+import SavedMessagesStore from "SavedMessagesStore" /* 11728 */;
 
 const require = fn;
 let closure_8 = async function _addOrUpdateSavedMessage(arg0) {
@@ -20,7 +20,7 @@ let closure_8 = async function _addOrUpdateSavedMessage(arg0) {
         const obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "HermesInternal", done: null };
+        return { value: "JSON", done: "JSON" };
       }
     } else {
       try {
@@ -45,7 +45,7 @@ let closure_8 = async function _addOrUpdateSavedMessage(arg0) {
             closure_129_4 = undefined;
             c3 = 1;
             c4 = 1;
-            return { value: "Path", done: true };
+            return { value: "formatToPlainString", done: true };
           }
         } else if (1 === tmp5) {
           if (arg0 === 1) {
@@ -83,8 +83,8 @@ let closure_8 = async function _addOrUpdateSavedMessage(arg0) {
                           const intl5 = tmp9(1112).intl;
                           obj3.cancelText = intl5.string(closure_0(1112).t.ZGbTcy);
                           obj3.onCancel = function onCancel() {
-                            const SavedMessageSortTypes = displayToast(11722).SavedMessageSortTypes;
-                            return displayToast(11721).showForLaterModal(closure_0 ? SavedMessageSortTypes.REMINDER : SavedMessageSortTypes.BOOKMARK);
+                            const SavedMessageSortTypes = displayToast(11724).SavedMessageSortTypes;
+                            return displayToast(11723).showForLaterModal(closure_0 ? SavedMessageSortTypes.REMINDER : SavedMessageSortTypes.BOOKMARK);
                           };
                           closure_1(6046).show(obj3);
                           return null;
@@ -166,7 +166,7 @@ let closure_9 = async function _removeSavedMessage(arg0) {
       const obj2 = { value, done: true };
       return obj2;
     } else {
-      return { value: "HermesInternal", done: null };
+      return { value: "JSON", done: "JSON" };
     }
   } else {
     try {
@@ -191,7 +191,7 @@ let closure_9 = async function _removeSavedMessage(arg0) {
           closure_129_4 = undefined;
           c3 = 1;
           c4 = 1;
-          return { value: "Path", done: true };
+          return { value: "formatToPlainString", done: true };
         }
       } else if (1 === tmp5) {
         if (arg0 === 1) {
@@ -268,7 +268,7 @@ let closure_9 = async function _removeSavedMessage(arg0) {
   }
 };
 const AbortCodes = fn(1071).AbortCodes;
-const SavedMessagesConstants = fn(11733);
+const SavedMessagesConstants = fn(11735);
 ({ SAVED_BOOKMARKS_MAX: closure_6, SAVED_REMINDERS_MAX: metroImportDefault } = SavedMessagesConstants);
 const size = fn(2);
 const result = size.fileFinishedImporting("modules/saved_messages/SavedMessageHelpers.native.tsx");

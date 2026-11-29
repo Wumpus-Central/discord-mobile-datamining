@@ -1,6 +1,6 @@
-// === Module 18314: ICYMICustomScoresOverviewScreen ===
+// === Module 18322: ICYMICustomScoresOverviewScreen ===
 
-// Module 18314 (ICYMICustomScoresOverviewScreen)
+// Module 18322 (ICYMICustomScoresOverviewScreen)
 import nativeDefault from "native" /* 575 */;
 import noop from "module_19" /* 19 */;
 import GuildStore from "GuildStore" /* 4914 */;

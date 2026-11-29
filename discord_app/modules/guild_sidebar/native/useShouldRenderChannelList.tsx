@@ -1,6 +1,6 @@
-// === Module 17995: useShouldRenderChannelList ===
+// === Module 18003: useShouldRenderChannelList ===
 
-// Module 17995 (useShouldRenderChannelList)
+// Module 18003 (useShouldRenderChannelList)
 import ComponentDispatchUtils from "ComponentDispatchUtils" /* 1107 */;
 import RootNavigationRef from "RootNavigationRef" /* 5220 */;
 import _slicedToArray from "module_32" /* 32 */;

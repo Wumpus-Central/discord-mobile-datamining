@@ -9,7 +9,7 @@ import _objectWithoutProperties from "_objectWithoutProperties" /* 109 */;
 require = fn;
 let closure_3 = ["_state", "_version"];
 const Store = fn(506).Store;
-let closure_6 = { _state: "displayName", _version: "isArray" };
+let closure_6 = { _state: "t", _version: "formatToPlainString" };
 let c7 = null;
 let PersistedStore;
 class PersistedStore extends r10016 {
@@ -224,7 +224,7 @@ PersistedStore["migrateAndReadStoreState"] = function migrateAndReadStoreState(E
     if (PersistedStore.shouldClear(c7, EmojiStore)) {
       const Storage2 = Storage3.Storage;
       Storage2.remove(EmojiStore);
-      return { state: "Path", requiresPersist: true };
+      return { state: "formatToPlainString", requiresPersist: true };
     }
   }
   value = null;

@@ -1,6 +1,6 @@
-// === Module 12008: useAuthorWithProcessedColor ===
+// === Module 12010: useAuthorWithProcessedColor ===
 
-// Module 12008 (useAuthorWithProcessedColor)
+// Module 12010 (useAuthorWithProcessedColor)
 import _mod17 from "module_17" /* 17 */;
 import useMessageAuthor from "useMessageAuthor" /* 6770 */;
 import enhanced_role_colors_EnhancedRoleColorUtils from "enhanced_role_colors/EnhancedRoleColorUtils" /* 9080 */;

@@ -1,10 +1,10 @@
-// === Module 14368: PoggermodeStore ===
+// === Module 14369: PoggermodeStore ===
 
-// Module 14368 (PoggermodeStore)
+// Module 14369 (PoggermodeStore)
 import initializeDefault from "initialize" /* 504 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import ComponentDispatchUtils from "ComponentDispatchUtils" /* 1107 */;
-import PoggermodeUtils from "PoggermodeUtils" /* 14369 */;
+import PoggermodeUtils from "PoggermodeUtils" /* 14370 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
 import SelectedChannelStore from "SelectedChannelStore" /* 4946 */;
 import PoggermodeSettingsStore from "PoggermodeSettingsStore" /* 8341 */;

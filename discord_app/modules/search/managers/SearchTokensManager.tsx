@@ -1,8 +1,8 @@
-// === Module 19878: SearchTokensManager ===
+// === Module 19887: SearchTokensManager ===
 
-// Module 19878 (SearchTokensManager)
+// Module 19887 (SearchTokensManager)
 import IntlLoaderStore from "IntlLoaderStore" /* 2190 */;
-import SearchUtils from "SearchUtils" /* 13301 */;
+import SearchUtils from "SearchUtils" /* 13302 */;
 import AutomaticLifecycleManager from "AutomaticLifecycleManager" /* 7475 */;
 import size from "module_2" /* 2 */;
 

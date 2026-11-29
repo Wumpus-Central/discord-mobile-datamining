@@ -1,16 +1,16 @@
-// === Module 14452: GuildSpaceLeaderboardSystemMessage ===
+// === Module 14453: GuildSpaceLeaderboardSystemMessage ===
 
-// Module 14452 (GuildSpaceLeaderboardSystemMessage)
+// Module 14453 (GuildSpaceLeaderboardSystemMessage)
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1112 */;
 import GuildLeaderboardTypes from "GuildLeaderboardTypes" /* 4963 */;
 import NicknameUtilsDefault from "NicknameUtils" /* 6807 */;
 import _modDef8801 from "module_8801" /* 8801 */;
 import renderer_EmbedUtils from "renderer/EmbedUtils" /* 8822 */;
-import GuildLeaderboardSystemMessageCopy from "GuildLeaderboardSystemMessageCopy" /* 10617 */;
-import useAuthorWithProcessedColor from "useAuthorWithProcessedColor" /* 12008 */;
-import formatUsernameOnClickDefault from "formatUsernameOnClick" /* 14379 */;
-import createCommonMessageDefault from "createCommonMessage" /* 14380 */;
+import GuildLeaderboardSystemMessageCopy from "GuildLeaderboardSystemMessageCopy" /* 10618 */;
+import useAuthorWithProcessedColor from "useAuthorWithProcessedColor" /* 12010 */;
+import formatUsernameOnClickDefault from "formatUsernameOnClick" /* 14380 */;
+import createCommonMessageDefault from "createCommonMessage" /* 14381 */;
 import ChannelStore from "ChannelStore" /* 4892 */;
 import UserStore from "UserStore" /* 1387 */;
 

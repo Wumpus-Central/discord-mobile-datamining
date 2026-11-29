@@ -1,6 +1,6 @@
-// === Module 11901: ChannelHeaderShared ===
+// === Module 11903: ChannelHeaderShared ===
 
-// Module 11901 (ChannelHeaderShared)
+// Module 11903 (ChannelHeaderShared)
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1112 */;
 import native from "native" /* 1186 */;
@@ -14,10 +14,10 @@ import Pressables from "Pressables" /* 6152 */;
 import utils_ChannelUtils from "utils/ChannelUtils" /* 7096 */;
 import BotTagDefault from "BotTag" /* 8633 */;
 import GroupDMAvatarDefault from "GroupDMAvatar" /* 9617 */;
-import UsernameWithEffectsDefault from "UsernameWithEffects" /* 9809 */;
-import ConjureAppIconTileDefault from "ConjureAppIconTile" /* 11565 */;
-import _modDef11902 from "module_11902" /* 11902 */;
-import GuildActionSheetMemberCountDefault from "GuildActionSheetMemberCount" /* 11903 */;
+import UsernameWithEffectsDefault from "UsernameWithEffects" /* 9810 */;
+import ConjureAppIconTileDefault from "ConjureAppIconTile" /* 11567 */;
+import _modDef11904 from "module_11904" /* 11904 */;
+import GuildActionSheetMemberCountDefault from "GuildActionSheetMemberCount" /* 11905 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
 import RelationshipStore from "RelationshipStore" /* 4985 */;
@@ -75,7 +75,7 @@ function ChannelTitle(guildId) {
   items[1] = tmp8;
   let tmp5Result = !disableArrow;
   if (!disableArrow) {
-    const obj6 = { source: _modDef11902, size: native.Icon.Sizes.REFRESH_SMALL_16, style: tmp.arrowIcon };
+    const obj6 = { source: _modDef11904, size: native.Icon.Sizes.REFRESH_SMALL_16, style: tmp.arrowIcon };
     tmp5Result = tmp5(native.Icon, obj6);
   }
   items[2] = tmp5Result;
@@ -97,7 +97,7 @@ function GroupDMIcon(channel) {
 function UserAvatar(user) {
   user = user.user;
   ({ status, isMobileOnline, isVROnline } = user);
-  const obj = { user, avatarDecoration: user.avatarDecoration, guildId: "Boolean", size: native.AvatarSizes.REFRESH_MEDIUM_32, status: null, isMobileOnline: null, isVROnline: null, style: null, autoStatusCutout: null };
+  const obj = { user, avatarDecoration: user.avatarDecoration, guildId: "Boolean", size: native.AvatarSizes.REFRESH_MEDIUM_32, status: "done", isMobileOnline: true, isVROnline: null, style: "secondary", autoStatusCutout: true };
   let tmp3 = null;
   if (!user.isSystemUser()) {
     tmp3 = status;

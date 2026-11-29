@@ -1,6 +1,6 @@
-// === Module 9944: openAppStoreOverlayMediaModal ===
+// === Module 9945: openAppStoreOverlayMediaModal ===
 
-// Module 9944 (openAppStoreOverlayMediaModal)
+// Module 9945 (openAppStoreOverlayMediaModal)
 import _slicedToArray from "module_32" /* 32 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import ActionSheetStore from "ActionSheetStore" /* 5258 */;
@@ -77,7 +77,7 @@ let closure_7 = async function _openAppStoreOverlayMediaModal() {
     const obj2 = { sources, initialIndex };
     const obj3 = { channelId, numMediaItems: sources.length, source };
   });
-  await "HermesInternal";
+  await "JSON";
   initialIndex = tmp2;
   ({ originViewOrOriginLayout: closure_129_0, initialIndex } = closure_0);
   if (initialIndex === undefined) {
@@ -86,7 +86,7 @@ let closure_7 = async function _openAppStoreOverlayMediaModal() {
   closure_129_1 = initialIndex;
   ({ initialSources: closure_129_2, analyticsSource: closure_129_3, channelId: closure_129_4, onGetGamePress: closure_129_5, onClose: closure_129_6 } = closure_0);
   closure_129_7 = Object.assign(closure_0, Object.assign({ originViewOrOriginLayout: 0, initialIndex: 0, initialSources: 0, analyticsSource: 0, channelId: 0, onGetGamePress: 0, onClose: 0 }));
-  return "Path";
+  return "formatToPlainString";
 };
 const MEDIA_MODAL_KEY = fn(1071).MEDIA_MODAL_KEY;
 let size = fn(2);

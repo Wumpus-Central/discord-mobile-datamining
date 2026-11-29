@@ -1,9 +1,9 @@
-// === Module 14936: UserProfileActivityVoiceChannelUsers ===
+// === Module 14937: UserProfileActivityVoiceChannelUsers ===
 
-// Module 14936 (UserProfileActivityVoiceChannelUsers)
+// Module 14937 (UserProfileActivityVoiceChannelUsers)
 import util from "util" /* 1112 */;
 import NicknameUtilsDefault from "NicknameUtils" /* 6807 */;
-import UserProfileStackedActionSheet from "UserProfileStackedActionSheet" /* 9807 */;
+import UserProfileStackedActionSheet from "UserProfileStackedActionSheet" /* 9808 */;
 import noop from "module_19" /* 19 */;
 import PresenceStore from "PresenceStore" /* 6014 */;
 

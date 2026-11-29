@@ -1,14 +1,14 @@
-// === Module 16386: FamilyCenterActivityPage ===
+// === Module 16387: FamilyCenterActivityPage ===
 
-// Module 16386 (FamilyCenterActivityPage)
+// Module 16387 (FamilyCenterActivityPage)
 import nativeDefault from "native" /* 575 */;
 import common_SafeAreaView from "common/SafeAreaView" /* 7480 */;
 import useUserLinks from "useUserLinks" /* 8212 */;
-import FamilyCenterDataConfirmationDefault from "FamilyCenterDataConfirmation" /* 12601 */;
-import FamilyCenterParentalConsentNoticeDefault from "FamilyCenterParentalConsentNotice" /* 16387 */;
-import FamilyCenterActivityBannerDefault from "FamilyCenterActivityBanner" /* 16389 */;
-import FamilyCenterFeatureRowDefault from "FamilyCenterFeatureRow" /* 16399 */;
-import FamilyCenterActivityCardDefault from "FamilyCenterActivityCard" /* 16403 */;
+import FamilyCenterDataConfirmationDefault from "FamilyCenterDataConfirmation" /* 12602 */;
+import FamilyCenterParentalConsentNoticeDefault from "FamilyCenterParentalConsentNotice" /* 16388 */;
+import FamilyCenterActivityBannerDefault from "FamilyCenterActivityBanner" /* 16390 */;
+import FamilyCenterFeatureRowDefault from "FamilyCenterFeatureRow" /* 16400 */;
+import FamilyCenterActivityCardDefault from "FamilyCenterActivityCard" /* 16404 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;

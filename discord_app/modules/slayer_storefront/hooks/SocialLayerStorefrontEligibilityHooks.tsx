@@ -1,10 +1,10 @@
-// === Module 11137: SocialLayerStorefrontEligibilityHooks ===
+// === Module 11138: SocialLayerStorefrontEligibilityHooks ===
 
-// Module 11137 (SocialLayerStorefrontEligibilityHooks)
+// Module 11138 (SocialLayerStorefrontEligibilityHooks)
 import initialize from "initialize" /* 504 */;
 import ContentInventoryTypes from "ContentInventoryTypes" /* 8758 */;
 import noop from "module_19" /* 19 */;
-import ContentInventoryOutboxStore from "ContentInventoryOutboxStore" /* 11138 */;
+import ContentInventoryOutboxStore from "ContentInventoryOutboxStore" /* 11139 */;
 import RunningGameStore from "RunningGameStore" /* 2140 */;
 import UserProfileStore from "UserProfileStore" /* 6163 */;
 import GuildStore from "GuildStore" /* 4914 */;

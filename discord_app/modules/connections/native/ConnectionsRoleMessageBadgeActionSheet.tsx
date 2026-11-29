@@ -1,6 +1,6 @@
-// === Module 12408: ConnectionsRoleMessageBadgeActionSheet ===
+// === Module 12409: ConnectionsRoleMessageBadgeActionSheet ===
 
-// Module 12408 (ConnectionsRoleMessageBadgeActionSheet)
+// Module 12409 (ConnectionsRoleMessageBadgeActionSheet)
 import applyDefault from "apply" /* 12 */;
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1112 */;
@@ -18,8 +18,8 @@ import ConnectionsUtils from "ConnectionsUtils" /* 6370 */;
 import GuildActionCreatorsDefault from "GuildActionCreators" /* 6991 */;
 import CheckmarkLargeIcon from "CheckmarkLargeIcon" /* 7186 */;
 import BotTagDefault from "BotTag" /* 8633 */;
-import OfficialConnectionIconDefault from "OfficialConnectionIcon" /* 12054 */;
-import GuildRoleConnectionsModalActionCreators from "GuildRoleConnectionsModalActionCreators" /* 12058 */;
+import OfficialConnectionIconDefault from "OfficialConnectionIcon" /* 12056 */;
+import GuildRoleConnectionsModalActionCreators from "GuildRoleConnectionsModalActionCreators" /* 12060 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
 import UserRecord from "UserRecord" /* 1406 */;
@@ -27,7 +27,7 @@ import AuthenticationStore from "AuthenticationStore" /* 502 */;
 import GuildMemberStore from "GuildMemberStore" /* 4955 */;
 import GuildRoleStore from "GuildRoleStore" /* 4949 */;
 import GuildStore from "GuildStore" /* 4914 */;
-import GuildRoleConnectionEligibilityStore from "GuildRoleConnectionEligibilityStore" /* 12409 */;
+import GuildRoleConnectionEligibilityStore from "GuildRoleConnectionEligibilityStore" /* 12410 */;
 
 require = fn;
 function PopoutCheck(arg0) {
@@ -137,7 +137,7 @@ class PopoutChecks {
               const items1 = [null, , , ];
               let tmp26 = null;
               if (null != tmp7) {
-                const obj6 = { style: closure_1.popoutCheckGroupPlatformIcon, user: tmp7, size: native.AvatarSizes.XSMALL, guildId: "Array" };
+                const obj6 = { style: closure_1.popoutCheckGroupPlatformIcon, user: tmp7, size: native.AvatarSizes.XSMALL, guildId: "t" };
                 tmp26 = closure_2_16(native.Avatar, obj6);
               }
               items1[1] = tmp26;

@@ -1,6 +1,6 @@
-// === Module 16067: HexagonCampaignAnalytics ===
+// === Module 16068: HexagonCampaignAnalytics ===
 
-// Module 16067 (HexagonCampaignAnalytics)
+// Module 16068 (HexagonCampaignAnalytics)
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1256 */;
 import AdCreativeType from "AdCreativeType" /* 6878 */;
 import getDeviceMetadataDefault from "getDeviceMetadata" /* 8249 */;
@@ -23,7 +23,7 @@ let closure_8 = async function _trackHexagonCampaignContentClicked(arg0) {
     obj5.properties = value;
     obj5.sourceQuestContent = closure_132_2;
     trackAdContentEvent(obj5);
-    await "HermesInternal";
+    await "JSON";
     closure_4 = tmp2;
     content = content.content;
     closure_132_0 = content;
@@ -32,7 +32,7 @@ let closure_8 = async function _trackHexagonCampaignContentClicked(arg0) {
       sourceQuestContent = content;
     }
     closure_132_2 = sourceQuestContent;
-    return "Path";
+    return "formatToPlainString";
   })();
   iter.next();
   return iter;

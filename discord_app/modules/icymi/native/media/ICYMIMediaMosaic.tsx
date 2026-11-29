@@ -1,6 +1,6 @@
-// === Module 18355: ICYMIMediaMosaic ===
+// === Module 18363: ICYMIMediaMosaic ===
 
-// Module 18355 (ICYMIMediaMosaic)
+// Module 18363 (ICYMIMediaMosaic)
 import apply from "apply" /* 12 */;
 import initialize from "initialize" /* 504 */;
 import nativeDefault from "native" /* 575 */;
@@ -14,8 +14,8 @@ import MediaSourceUtil from "MediaSourceUtil" /* 8811 */;
 import common_VideoDefault from "common/Video" /* 8881 */;
 import ICYMITypes from "ICYMITypes" /* 8918 */;
 import ICYMIActionCreatorsDefault from "ICYMIActionCreators" /* 8924 */;
-import ICYMIContext from "ICYMIContext" /* 18311 */;
-import ThumbhashUtils from "ThumbhashUtils" /* 18356 */;
+import ICYMIContext from "ICYMIContext" /* 18319 */;
+import ThumbhashUtils from "ThumbhashUtils" /* 18364 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
 import AccessibilityStore from "AccessibilityStore" /* 5044 */;
@@ -589,7 +589,7 @@ export default function ICYMIMediaMosaic(message) {
     ReadStateActionCreators.ack(message.channel_id, { page: constants3.ICYMI, object: constants2.ACK_MEDIA_VIEWED, objectType: constants.ACK_SEMI_AUTOMATIC }, true, true, message.id);
     _undefined(true);
     const obj5 = { page: constants3.ICYMI, object: constants2.ACK_MEDIA_VIEWED, objectType: constants.ACK_SEMI_AUTOMATIC };
-    const obj7 = { disableDownload: false, initialSources: allMediaSources, initialIndex, analyticsSource: "Channel", channelId: message.channel_id, contextName: null, contextIcon: "r", originViewOrOriginLayout: 0, onClose: "absolute" };
+    const obj7 = { disableDownload: false, initialSources: allMediaSources, initialIndex, analyticsSource: "Channel", channelId: message.channel_id, contextName: null, contextIcon: "isArray", originViewOrOriginLayout: 0, onClose: "absolute" };
     let str = "";
     if (null != stateFromStores) {
       str = useChannelName.computeChannelName(tmp7, UserStore, RelationshipStore);

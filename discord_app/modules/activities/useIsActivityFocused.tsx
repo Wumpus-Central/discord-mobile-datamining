@@ -1,6 +1,6 @@
-// === Module 10018: useIsActivityFocused ===
+// === Module 10019: useIsActivityFocused ===
 
-// Module 10018 (useIsActivityFocused)
+// Module 10019 (useIsActivityFocused)
 import ChannelRTCParticipants from "ChannelRTCParticipants" /* 6942 */;
 import ChannelRTCStore from "ChannelRTCStore" /* 6933 */;
 import EmbeddedActivitiesStore from "EmbeddedActivitiesStore" /* 4891 */;

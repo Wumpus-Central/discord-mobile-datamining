@@ -1,9 +1,9 @@
-// === Module 10137: useVideoStreamError ===
+// === Module 10138: useVideoStreamError ===
 
-// Module 10137 (useVideoStreamError)
+// Module 10138 (useVideoStreamError)
 import AVError from "AVError" /* 6035 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
-import AVErrorStore from "AVErrorStore" /* 10138 */;
+import AVErrorStore from "AVErrorStore" /* 10139 */;
 
 const require = globalThis.__r;
 

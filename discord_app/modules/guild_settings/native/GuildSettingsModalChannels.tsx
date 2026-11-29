@@ -1,6 +1,6 @@
-// === Module 17879: GuildSettingsModalChannels ===
+// === Module 17887: GuildSettingsModalChannels ===
 
-// Module 17879 (GuildSettingsModalChannels)
+// Module 17887 (GuildSettingsModalChannels)
 import initialize from "initialize" /* 504 */;
 import nativeDefault from "native" /* 575 */;
 import utils_ColorUtils from "utils/ColorUtils" /* 1089 */;
@@ -19,19 +19,19 @@ import showSimpleActionSheet from "showSimpleActionSheet" /* 7543 */;
 import HeaderActionButton from "HeaderActionButton" /* 7751 */;
 import Form from "Form" /* 8088 */;
 import ChannelSettingsActionCreators from "ChannelSettingsActionCreators" /* 8112 */;
-import FavoritesActionCreators from "FavoritesActionCreators" /* 10742 */;
-import ChannelSortingUtils from "ChannelSortingUtils" /* 11553 */;
-import _modDef12323 from "module_12323" /* 12323 */;
-import _modDef16917 from "module_16917" /* 16917 */;
-import GuildSettingsModalChannelsActionCreatorsDefault from "GuildSettingsModalChannelsActionCreators" /* 17878 */;
-import _modDef17882 from "module_17882" /* 17882 */;
+import FavoritesActionCreators from "FavoritesActionCreators" /* 10743 */;
+import ChannelSortingUtils from "ChannelSortingUtils" /* 11555 */;
+import _modDef12324 from "module_12324" /* 12324 */;
+import _modDef16925 from "module_16925" /* 16925 */;
+import GuildSettingsModalChannelsActionCreatorsDefault from "GuildSettingsModalChannelsActionCreators" /* 17886 */;
+import _modDef17890 from "module_17890" /* 17890 */;
 import noop from "module_19" /* 19 */;
 import ChannelStore from "ChannelStore" /* 4892 */;
 import GuildStore from "GuildStore" /* 4914 */;
 import PermissionStore from "PermissionStore" /* 4975 */;
 import RelationshipStore from "RelationshipStore" /* 4985 */;
 import UserStore from "UserStore" /* 1387 */;
-import GuildSettingsModalChannelsStore from "GuildSettingsModalChannelsStore" /* 17877 */;
+import GuildSettingsModalChannelsStore from "GuildSettingsModalChannelsStore" /* 17885 */;
 import TextStyles_mod from "TextStyles" /* 6822 */;
 
 require = fn;
@@ -106,7 +106,7 @@ function ChannelItem(isFavoritesGuild) {
   if (stateFromStores) {
     tmp7Result2 = null;
     if (sortingEnabled) {
-      const obj10 = { source: tmp13(17880), style: actionIconStyle };
+      const obj10 = { source: tmp13(17888), style: actionIconStyle };
       tmp7Result2 = closure_16(channel(8088).FormRow.Icon, obj10);
     }
   }
@@ -158,7 +158,7 @@ function CreateButton(guild) {
       obj2.options = items;
       const result = showSimpleActionSheet.showSimpleActionSheet(obj2);
     };
-    obj3.icon = closure_16(tmp(11269).PlusSmallIcon, { color: "white" });
+    obj3.icon = closure_16(tmp(11270).PlusSmallIcon, { color: "white" });
     obj2.children = closure_16(tmp(5641).Button, obj3);
     tmp5 = closure_16(closure_5, obj2);
   }
@@ -257,7 +257,7 @@ Category.prototype["render"] = function render() {
   } else {
     tmp3Result = null;
     if (null != sortHandlers) {
-      const obj6 = { source: tmp11(17880), style: actionIconStyle };
+      const obj6 = { source: tmp11(17888), style: actionIconStyle };
       tmp3Result = closure_1_16(native.Icon, obj6);
     }
   }
@@ -385,26 +385,26 @@ class GuildSettingsModalChannels extends PureComponent3 {
         const obj = { label: null, icon: null, onPress: null };
         const intl = util.intl;
         obj.label = intl.string(util.t.ffgJrs);
-        obj.icon = _modDef17882;
+        obj.icon = _modDef17890;
         obj.onPress = function onPress() {
-          closure_1_1(17878).startReordering(constants.GUILD_CATEGORY);
+          closure_1_1(17886).startReordering(constants.GUILD_CATEGORY);
         };
         items.push(obj);
       }
       const obj2 = { label: null, icon: null, onPress: null };
       const intl2 = util.intl;
       obj2.label = intl2.string(util.t.nIfr0Y);
-      obj2.icon = _modDef12323;
+      obj2.icon = _modDef12324;
       obj2.onPress = function onPress() {
-        closure_1_1(17878).startReordering(constants.GUILD_TEXT, constants.GUILD_ANNOUNCEMENT, constants.GUILD_FORUM, constants.GUILD_MEDIA, constants.GUILD_APP);
+        closure_1_1(17886).startReordering(constants.GUILD_TEXT, constants.GUILD_ANNOUNCEMENT, constants.GUILD_FORUM, constants.GUILD_MEDIA, constants.GUILD_APP);
       };
       items.push(obj2);
       const obj3 = { label: null, icon: null, onPress: null };
       const intl3 = util.intl;
       obj3.label = intl3.string(util.t.CYnO4s);
-      obj3.icon = _modDef16917;
+      obj3.icon = _modDef16925;
       obj3.onPress = function onPress() {
-        closure_1_1(17878).startReordering(constants.GUILD_VOICE, constants.GUILD_STAGE_VOICE);
+        closure_1_1(17886).startReordering(constants.GUILD_VOICE, constants.GUILD_STAGE_VOICE);
       };
       items.push(obj3);
       const obj5 = { key: "GuildSettingsChannelsSort", header: null, options: null, hasIcons: true };
@@ -474,8 +474,8 @@ class GuildSettingsModalChannels extends PureComponent3 {
                         if (null != channel) {
                           if (PermissionStore.can(constants2.MANAGE_ROLES, localChannel)) {
                             if (PermissionStore.can(constants2.MANAGE_ROLES, channel)) {
-                              const appChannelBotUserId = applyArgumentsResult(12126).getAppChannelBotUserId(localChannel);
-                              const obj2 = applyArgumentsResult(12126);
+                              const appChannelBotUserId = applyArgumentsResult(12128).getAppChannelBotUserId(localChannel);
+                              const obj2 = applyArgumentsResult(12128);
                               const areChannelsLockedResult = PermissionUtilsAll.areChannelsLocked(localChannel, channel, appChannelBotUserId);
                               let areChannelsLockedResult1 = PermissionUtilsAll.areChannelsLocked(localChannel, ChannelStore.getChannel(localChannel.parent_id), appChannelBotUserId);
                               let tmp9 = null == localChannel.parent_id && !areChannelsLockedResult;

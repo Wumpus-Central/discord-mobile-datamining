@@ -1,6 +1,6 @@
-// === Module 14336: StartStageChannelModal ===
+// === Module 14337: StartStageChannelModal ===
 
-// Module 14336 (StartStageChannelModal)
+// Module 14337 (StartStageChannelModal)
 import initialize from "initialize" /* 504 */;
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1112 */;
@@ -153,7 +153,7 @@ export default function StartStageChannelModal(arg0) {
         const obj3 = { value, done: true };
         return obj3;
       } else {
-        return { value: "HermesInternal", done: null };
+        return { value: "JSON", done: "JSON" };
       }
     } else {
       try {

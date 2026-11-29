@@ -1,6 +1,6 @@
-// === Module 13923: ReferralProgramUtils ===
+// === Module 13924: ReferralProgramUtils ===
 
-// Module 13923 (ReferralProgramUtils)
+// Module 13924 (ReferralProgramUtils)
 import SnowflakeUtilsDefault from "SnowflakeUtils" /* 11 */;
 import DurationsDefault from "Durations" /* 1088 */;
 import util from "util" /* 1112 */;

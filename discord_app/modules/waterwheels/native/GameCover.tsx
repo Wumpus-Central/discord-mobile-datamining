@@ -1,9 +1,9 @@
-// === Module 18036: GameCover ===
+// === Module 18044: GameCover ===
 
-// Module 18036 (GameCover)
+// Module 18044 (GameCover)
 import nativeDefault from "native" /* 575 */;
-import useCoverColor from "useCoverColor" /* 18038 */;
-import InterestPickerPerformance from "InterestPickerPerformance" /* 18040 */;
+import useCoverColor from "useCoverColor" /* 18046 */;
+import InterestPickerPerformance from "InterestPickerPerformance" /* 18048 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
 
@@ -51,7 +51,7 @@ function NoCover(arg0) {
       }
     }
   }, items);
-  const tmp13 = tmp4(18038)(gameId, iconURL1);
+  const tmp13 = tmp4(18046)(gameId, iconURL1);
   let tmp14 = !compact;
   if (!compact) {
     tmp14 = tmp11;
@@ -137,9 +137,9 @@ function NoCover(arg0) {
       num3 = 2;
     }
     obj11.maxLines = num3;
-    obj10.children = React5(tmp4(18039), obj11);
+    obj10.children = React5(tmp4(18047), obj11);
     tmp26Result = React5(timestampProducer, obj10);
-    const tmp4Result = tmp4(18039);
+    const tmp4Result = tmp4(18047);
   }
   items2[3] = tmp26Result;
   obj2.children = items2;
@@ -278,7 +278,7 @@ function GameCoverImage(gameId) {
 }
 get_ActivityIndicator = fn(17);
 ({ PixelRatio: hasOwnProperty, StyleSheet, View: closure_6 } = get_ActivityIndicator);
-const TILE_ASPECT_RATIO = fn(18037).TILE_ASPECT_RATIO;
+const TILE_ASPECT_RATIO = fn(18045).TILE_ASPECT_RATIO;
 const jsxProd = fn(21);
 ({ jsx: closure_8, jsxs: closure_9 } = jsxProd);
 const PX_6 = nativeDefault.space.PX_6;
@@ -307,7 +307,7 @@ let obj4 = { flex: 1, justifyContent: "center", alignItems: "center", gap: nativ
 obj2.icon = { borderRadius: nativeDefault.radii.xs };
 let obj6 = {};
 let merged1 = Object.assign(StyleSheet.absoluteFillObject);
-obj6.opacity = fn(18038).COVER_TEXTURE_OPACITY;
+obj6.opacity = fn(18046).COVER_TEXTURE_OPACITY;
 obj2.texture = obj6;
 const rect = { position: "absolute", top: 0, left: 0, right: 0, overflow: "hidden", alignItems: "center", justifyContent: "center", backgroundColor: nativeDefault.colors.BACKGROUND_BASE_LOWEST };
 obj2.art = rect;

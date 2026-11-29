@@ -1,6 +1,6 @@
-// === Module 17248: toggleDismissibleContentDismissState ===
+// === Module 17256: toggleDismissibleContentDismissState ===
 
-// Module 17248 (toggleDismissibleContentDismissState)
+// Module 17256 (toggleDismissibleContentDismissState)
 import SnowflakeUtilsDefault from "SnowflakeUtils" /* 11 */;
 import _mod19 from "module_19" /* 19 */;
 import SelectedGuildStore from "SelectedGuildStore" /* 5076 */;

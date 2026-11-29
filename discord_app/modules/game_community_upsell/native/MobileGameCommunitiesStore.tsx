@@ -1,6 +1,6 @@
-// === Module 17252: MobileGameCommunitiesStore ===
+// === Module 17260: MobileGameCommunitiesStore ===
 
-// Module 17252 (MobileGameCommunitiesStore)
+// Module 17260 (MobileGameCommunitiesStore)
 import initializeDefault from "initialize" /* 504 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import GuildDiscoveryUtils from "GuildDiscoveryUtils" /* 8936 */;

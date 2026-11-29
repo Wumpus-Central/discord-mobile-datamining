@@ -1,6 +1,6 @@
-// === Module 18501: ConjureViewPlacementSection ===
+// === Module 18509: ConjureViewPlacementSection ===
 
-// Module 18501 (ConjureViewPlacementSection)
+// Module 18509 (ConjureViewPlacementSection)
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1112 */;
 import _modDef4245 from "module_4245" /* 4245 */;
@@ -9,7 +9,7 @@ import TrashIcon from "TrashIcon" /* 5750 */;
 import TextInput from "TextInput" /* 7274 */;
 import ConjureViewsTypes from "ConjureViewsTypes" /* 7708 */;
 import IconButton from "IconButton" /* 7944 */;
-import ChevronLargeDownIcon from "ChevronLargeDownIcon" /* 14801 */;
+import ChevronLargeDownIcon from "ChevronLargeDownIcon" /* 14802 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
@@ -226,7 +226,7 @@ export default function ConjureViewPlacementSection(placement) {
     const obj14 = { variant: "secondary", size: "sm", text: null, icon: null, disabled: null, onPress: null };
     const intl8 = tmp5(1112).intl;
     obj14.text = intl8.string(tmp7(4245)["3g7BVY"]);
-    obj14.icon = closure_5(tmp5(11269).PlusSmallIcon, { size: "xs" });
+    obj14.icon = closure_5(tmp5(11270).PlusSmallIcon, { size: "xs" });
     if (!disabled) {
       disabled = !placement.canAddAppChannel;
     }

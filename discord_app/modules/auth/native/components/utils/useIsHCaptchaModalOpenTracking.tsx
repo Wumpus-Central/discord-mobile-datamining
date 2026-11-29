@@ -1,18 +1,18 @@
-// === Module 17715: useIsHCaptchaModalOpenTracking ===
+// === Module 17723: useIsHCaptchaModalOpenTracking ===
 
-// Module 17715 (useIsHCaptchaModalOpenTracking)
+// Module 17723 (useIsHCaptchaModalOpenTracking)
 import RootNavigationRef from "RootNavigationRef" /* 5220 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
-let closure_3 = fn(17663).doesRegistrationHaveIdentityType;
-const RegistrationConstants = fn(17664);
+let closure_3 = fn(17671).doesRegistrationHaveIdentityType;
+const RegistrationConstants = fn(17672);
 ({ RegisterTransitionSteps: closure_4, RegistrationTransitionActionTypes: hasOwnProperty } = RegistrationConstants);
 const size = fn(2);
 const result = size.fileFinishedImporting("modules/auth/native/components/utils/useIsHCaptchaModalOpenTracking.tsx");
 
 export function useIsHCaptchaModalOpenTracking() {
-  context = noop.useContext(context(17660).TrackRegistrationContext);
+  context = noop.useContext(context(17668).TrackRegistrationContext);
   items = [context];
   const layoutEffect = noop.useLayoutEffect(() => {
     const rootNavigationRef = RootNavigationRef.getRootNavigationRef();

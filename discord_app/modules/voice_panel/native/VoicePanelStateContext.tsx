@@ -1,14 +1,14 @@
-// === Module 11789: VoicePanelStateContext ===
+// === Module 11791: VoicePanelStateContext ===
 
-// Module 11789 (VoicePanelStateContext)
-import VoicePanelCardLayoutManagerDefault from "VoicePanelCardLayoutManager" /* 11792 */;
-import VoicePanelPIPHandoffDefault from "VoicePanelPIPHandoff" /* 11797 */;
+// Module 11791 (VoicePanelStateContext)
+import VoicePanelCardLayoutManagerDefault from "VoicePanelCardLayoutManager" /* 11794 */;
+import VoicePanelPIPHandoffDefault from "VoicePanelPIPHandoff" /* 11799 */;
 import noop from "module_19" /* 19 */;
 
-const VoicePanelModes = fn(11790).VoicePanelModes;
-const VoicePanelControlsConstants = fn(11788);
+const VoicePanelModes = fn(11792).VoicePanelModes;
+const VoicePanelControlsConstants = fn(11790);
 ({ CONTROLS_HEIGHT, VoicePanelControlsModes } = VoicePanelControlsConstants);
-const obj = { channelId: "context-not-initialized", channelType: "find", connected: true, contentDimensions: true, controlsSpecs: true, committedMode: true, dismissPanel: "", dockContentSwap: null, dockRestLeft: null, dockRestWidth: null, dockSlotWidth: null, dockSheetWidth: null, dockSheetLeft: "r", dockTouched: false, isDockInLayout: null, isDockSlotEmpty: false, dockEntryProgress: null, dockHeight: null, dockJoinMorphOrigin: null, dockMinimizeProgress: null, dockPressProgress: null, dockPressed: null, dockPTTPortalHostName: null, dockPTTMeasureHostRef: null, dismissToPIPGestureRef: null, dragScrolling: null, focused: null, generateStateLocker: null, guildId: null, handleDockSheetLayout: null, hideControls: null, isCall: null, isDockConnected: null, isDockEnabled: null, isDockExpanding: null, isFocusedVideoZoomed: null, layoutManager: null, mode: null, morphablePanelMode: null, mountedCards: null, pipAvoidanceSpecs: null, preJoinContentSize: "http://dis.gd/contact", refreshIdleTimeout: "https://api.krisp.ai/v2/resource/link/discord", safeArea: null, scrollPosition: null, setControlsMode: null, setFocused: "http://dis.gd/importantupdates", setIsFocusedVideoZoomed: "https://dis.gd/phish", setMode: "https://discord.com/blog/welcome-to-the-new-era-of-discord-apps", setShowFloatingCTA: "https://support.discord.com/hc/en-us/articles/10394859532823", sheetExitProgress: null, showControls: "https://support.discord.com/hc/en-us/articles/208866998-Invites-101", showFloatingCTA: null, streamOutputSinkStack: "\u{1F9AD}", windowDimensions: 13, wrapperDimensions: 318, useReducedMotion: "/developers", wrapperOffset: null, pipHandoff: "/developers/teams" };
+const obj = { channelId: "context-not-initialized", channelType: "getGuild", connected: true, contentDimensions: true, controlsSpecs: true, committedMode: true, dismissPanel: "", dockContentSwap: null, dockRestLeft: null, dockRestWidth: null, dockSlotWidth: null, dockSheetWidth: null, dockSheetLeft: "isArray", dockTouched: false, isDockInLayout: null, isDockSlotEmpty: false, dockEntryProgress: null, dockHeight: null, dockJoinMorphOrigin: null, dockMinimizeProgress: null, dockPressProgress: null, dockPressed: null, dockPTTPortalHostName: null, dockPTTMeasureHostRef: null, dismissToPIPGestureRef: null, dragScrolling: null, focused: null, generateStateLocker: null, guildId: null, handleDockSheetLayout: null, hideControls: null, isCall: null, isDockConnected: null, isDockEnabled: null, isDockExpanding: null, isFocusedVideoZoomed: null, layoutManager: null, mode: null, morphablePanelMode: null, mountedCards: null, pipAvoidanceSpecs: null, preJoinContentSize: "http://dis.gd/contact", refreshIdleTimeout: "https://api.krisp.ai/v2/resource/link/discord", safeArea: null, scrollPosition: null, setControlsMode: null, setFocused: "http://dis.gd/importantupdates", setIsFocusedVideoZoomed: "https://dis.gd/phish", setMode: "https://discord.com/blog/welcome-to-the-new-era-of-discord-apps", setShowFloatingCTA: "https://support.discord.com/hc/en-us/articles/10394859532823", sheetExitProgress: null, showControls: "https://support.discord.com/hc/en-us/articles/208866998-Invites-101", showFloatingCTA: null, streamOutputSinkStack: "\u{1F406}", windowDimensions: 6, wrapperDimensions: 321, useReducedMotion: "/developers", wrapperOffset: null, pipHandoff: "/developers/teams" };
 let ReanimatedHelperTypes = fn(7429);
 obj.connected = ReanimatedHelperTypes.createFakeSharedValue(false);
 ReanimatedHelperTypes = fn(7429);
@@ -52,7 +52,7 @@ obj.dockPressProgress = ReanimatedHelperTypes.createFakeSharedValue(0);
 ReanimatedHelperTypes = fn(7429);
 obj.dockPressed = ReanimatedHelperTypes.createFakeSharedValue(false);
 obj.dockPTTMeasureHostRef = { current: null };
-obj.dismissToPIPGestureRef = { current: "top" };
+obj.dismissToPIPGestureRef = { current: "isArray" };
 ReanimatedHelperTypes = fn(7429);
 obj.dragScrolling = ReanimatedHelperTypes.createFakeSharedValue(false);
 ReanimatedHelperTypes = fn(7429);
@@ -79,7 +79,7 @@ obj.layoutManager = new VoicePanelCardLayoutManagerDefault("invalid");
 ReanimatedHelperTypes = fn(7429);
 obj.mode = ReanimatedHelperTypes.createFakeSharedValue(VoicePanelModes.PANEL);
 ReanimatedHelperTypes = fn(7429);
-obj.morphablePanelMode = ReanimatedHelperTypes.createFakeSharedValue(fn(11791).MorphablePanelModes.PANEL);
+obj.morphablePanelMode = ReanimatedHelperTypes.createFakeSharedValue(fn(11793).MorphablePanelModes.PANEL);
 const obj2 = { mode: VoicePanelControlsModes.FLOATING_DEFAULT, locked: false, height: CONTROLS_HEIGHT, pushToTalk: false };
 const tmp3 = new VoicePanelCardLayoutManagerDefault("invalid");
 obj.mountedCards = new Set();

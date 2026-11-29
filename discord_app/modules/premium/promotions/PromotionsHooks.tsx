@@ -1,6 +1,6 @@
-// === Module 14029: PromotionsHooks ===
+// === Module 14030: PromotionsHooks ===
 
-// Module 14029 (PromotionsHooks)
+// Module 14030 (PromotionsHooks)
 import initialize from "initialize" /* 504 */;
 import PromotionsActionCreatorsDefault from "PromotionsActionCreators" /* 9401 */;
 import PromotionUtils from "PromotionUtils" /* 9402 */;

@@ -1,8 +1,8 @@
-// === Module 10030: useIsViewingActivity ===
+// === Module 10031: useIsViewingActivity ===
 
-// Module 10030 (useIsViewingActivity)
-import ChannelCallModalDefault from "ChannelCallModal" /* 10015 */;
-import useIsActivityFocusedDefault from "useIsActivityFocused" /* 10018 */;
+// Module 10031 (useIsViewingActivity)
+import ChannelCallModalDefault from "ChannelCallModal" /* 10016 */;
+import useIsActivityFocusedDefault from "useIsActivityFocused" /* 10019 */;
 import ChannelRTCStore from "ChannelRTCStore" /* 6933 */;
 
 const require = fn;

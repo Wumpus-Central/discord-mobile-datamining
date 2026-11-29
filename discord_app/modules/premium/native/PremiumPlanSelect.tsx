@@ -1,6 +1,6 @@
-// === Module 14010: PremiumPlanSelect ===
+// === Module 14011: PremiumPlanSelect ===
 
-// Module 14010 (PremiumPlanSelect)
+// Module 14011 (PremiumPlanSelect)
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1112 */;
 import native from "native" /* 1186 */;
@@ -21,13 +21,13 @@ import PaymentFlowStartedTriggerPoint from "PaymentFlowStartedTriggerPoint" /* 9
 import openPremiumPlanWhatYouLoseActionSheetDefault from "openPremiumPlanWhatYouLoseActionSheet" /* 9342 */;
 import PremiumPlanWhatYouLoseActionSheet from "PremiumPlanWhatYouLoseActionSheet" /* 9343 */;
 import NitroWheelIcon from "NitroWheelIcon" /* 9638 */;
-import TreasureChestBannerSpotIllustration from "TreasureChestBannerSpotIllustration" /* 14012 */;
-import _modDef14016 from "module_14016" /* 14016 */;
+import TreasureChestBannerSpotIllustration from "TreasureChestBannerSpotIllustration" /* 14013 */;
 import _modDef14017 from "module_14017" /* 14017 */;
 import _modDef14018 from "module_14018" /* 14018 */;
 import _modDef14019 from "module_14019" /* 14019 */;
 import _modDef14020 from "module_14020" /* 14020 */;
 import _modDef14021 from "module_14021" /* 14021 */;
+import _modDef14022 from "module_14022" /* 14022 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
@@ -181,21 +181,21 @@ function PlanRow(plan) {
     tmp20 = 0 !== plan.numPremiumGuild;
   }
   if (null == plan.premiumTier) {
-    let tmp7Result = require("module_14016");
+    let tmp7Result = require("module_14017");
   } else if (0 !== plan.numPremiumGuild) {
     if (plan.premiumTier === closure_19.TIER_1) {
-      tmp7Result = require("module_14020");
-    } else {
       tmp7Result = require("module_14021");
+    } else {
+      tmp7Result = require("module_14022");
     }
   } else {
     const premiumTier = plan.premiumTier;
     if (closure_19.TIER_0 === premiumTier) {
-      tmp7Result = require("module_14017");
-    } else if (closure_19.TIER_1 === premiumTier) {
       tmp7Result = require("module_14018");
-    } else if (closure_19.TIER_2 === premiumTier) {
+    } else if (closure_19.TIER_1 === premiumTier) {
       tmp7Result = require("module_14019");
+    } else if (closure_19.TIER_2 === premiumTier) {
+      tmp7Result = require("module_14020");
     }
   }
   const intl2 = tmp5(subscription[22]).intl;
@@ -420,7 +420,7 @@ function PlanSection(showBoostOnlyLabels) {
                   importer() {
                               return shouldShowModernBoostFlow(recommendedBoostCount[51])(recommendedBoostCount[50], recommendedBoostCount.paths).then((result) => {
                                 closure_0 = result.default;
-                                return /* F143237 */ function() { ... };
+                                return /* F143325 */ function() { ... };
                               });
                             },
                   hideActionSheet: true,
@@ -679,7 +679,7 @@ function PlanSections(showCurrentPlan) {
 get_ActivityIndicator = fn(17);
 ({ View: closure_6, ScrollView: metroImportDefault } = get_ActivityIndicator);
 let useNativeCheckoutStore = fn(9119).useNativeCheckoutStore;
-const PremiumPlanSelectStore = fn(14011);
+const PremiumPlanSelectStore = fn(14012);
 ({ setIsPurchasing: map1, usePremiumPlanSelectStore: closure_14 } = PremiumPlanSelectStore);
 const PremiumConstants = fn(1389);
 ({ GUILD_BOOST_COST_FOR_PREMIUM_USER_DISCOUNT_PERCENT: closure_15, NUM_FREE_GUILD_BOOSTS_WITH_PREMIUM: closure_16, PRICE_PLACEHOLDER: closure_17, PremiumSubscriptionSKUs: closure_18, PremiumTypes: closure_19, SubscriptionIntervalTypes: closure_20, SubscriptionPlans: closure_21 } = PremiumConstants);
@@ -727,7 +727,7 @@ obj2.nitroBannerText = { textAlign: "center" };
 let obj8 = { alignItems: "center", paddingTop: nativeDefault.space.PX_16, paddingHorizontal: USER_SETTINGS_CONTAINER_HORIZONTAL_PADDING };
 obj2.recommendedText = { color: nativeDefault.unsafe_rawColors.GUILD_BOOSTING_PINK };
 let closure_33 = createStyles.createStyles(obj2);
-let closure_36 = { [_modDef14019]: "imgWumpusNitro", [_modDef14021]: "imgWumpusNitroBoost", [_modDef14018]: "imgWumpusNitroClassic", [_modDef14020]: "imgWumpusNitroClassicBoost", [_modDef14017]: "imgWumpusNitroTier0", [_modDef14016]: "imgBoost" };
+let closure_36 = { [_modDef14020]: "imgWumpusNitro", [_modDef14022]: "imgWumpusNitroBoost", [_modDef14019]: "imgWumpusNitroClassic", [_modDef14021]: "imgWumpusNitroClassicBoost", [_modDef14018]: "imgWumpusNitroTier0", [_modDef14017]: "imgBoost" };
 let items = [
   {
     id: "premium",
@@ -869,7 +869,7 @@ function PremiumPlanSelect(isBoostPurchaseFlow) {
           let obj2 = { value, done: true };
           return obj2;
         } else {
-          return { value: "HermesInternal", done: null };
+          return { value: "JSON", done: "JSON" };
         }
       } else {
         try {
@@ -989,7 +989,7 @@ function PremiumPlanSelect(isBoostPurchaseFlow) {
               } else {
                 const obj3 = {
                   importer() {
-                        return premiumTypeSubscription(basePurchaseFlowAnalyticsFields[51])(basePurchaseFlowAnalyticsFields[58], basePurchaseFlowAnalyticsFields.paths).then(/* F143526 */ function() { ... });
+                        return premiumTypeSubscription(basePurchaseFlowAnalyticsFields[51])(basePurchaseFlowAnalyticsFields[58], basePurchaseFlowAnalyticsFields.paths).then(/* F143615 */ function() { ... });
                       },
                   isDismissable: false
                 };

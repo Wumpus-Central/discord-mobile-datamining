@@ -1,6 +1,6 @@
-// === Module 12032: handleMessagesTapImage ===
+// === Module 12034: handleMessagesTapImage ===
 
-// Module 12032 (handleMessagesTapImage)
+// Module 12034 (handleMessagesTapImage)
 import LinkingDefault from "Linking" /* 5722 */;
 import MediaSourceUtil from "MediaSourceUtil" /* 8811 */;
 import ReferencedMessageStore from "ReferencedMessageStore" /* 8302 */;
@@ -206,6 +206,6 @@ export function handleMessagesTapImage(tapImageData) {
       tmp12 = message1;
     }
   } else {
-    embedId(12030);
+    embedId(12032);
   }
 }

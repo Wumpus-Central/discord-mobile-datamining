@@ -1,6 +1,6 @@
-// === Module 11583: CollectiblesShopGiftPurchaseSection ===
+// === Module 11585: CollectiblesShopGiftPurchaseSection ===
 
-// Module 11583 (CollectiblesShopGiftPurchaseSection)
+// Module 11585 (CollectiblesShopGiftPurchaseSection)
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import nativeDefault from "native" /* 575 */;
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1256 */;
@@ -176,7 +176,7 @@ export default function CollectiblesShopGiftPurchaseSection(disabled) {
         const obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "HermesInternal", done: null };
+        return { value: "JSON", done: "JSON" };
       }
     } else {
       try {

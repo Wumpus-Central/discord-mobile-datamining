@@ -1,11 +1,11 @@
-// === Module 18599: ConjureNativeMarkdown ===
+// === Module 18606: ConjureNativeMarkdown ===
 
-// Module 18599 (ConjureNativeMarkdown)
+// Module 18606 (ConjureNativeMarkdown)
 import nativeDefault from "native" /* 575 */;
 import Text_Text from "Text/Text" /* 5634 */;
-import conjureMarkup from "conjureMarkup" /* 18534 */;
-import ConjureMarkdownBlocks from "ConjureMarkdownBlocks" /* 18600 */;
-import useConjureRevealedText from "useConjureRevealedText" /* 18601 */;
+import conjureMarkup from "conjureMarkup" /* 18535 */;
+import ConjureMarkdownBlocks from "ConjureMarkdownBlocks" /* 18607 */;
+import useConjureRevealedText from "useConjureRevealedText" /* 18608 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;

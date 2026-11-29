@@ -1,6 +1,6 @@
-// === Module 19903: UserOfferManager ===
+// === Module 19912: UserOfferManager ===
 
-// Module 19903 (UserOfferManager)
+// Module 19912 (UserOfferManager)
 import UserStore from "UserStore" /* 1387 */;
 import UserOfferStore from "UserOfferStore" /* 9140 */;
 import AutomaticLifecycleManager from "AutomaticLifecycleManager" /* 7475 */;
@@ -19,7 +19,7 @@ const prototype = function UserOfferManager() {
     currentUser = currentUser.getCurrentUser();
     const NitroACOMSubscriptionExperiment = applyArgumentsResult(dependencyMap[4]).NitroACOMSubscriptionExperiment;
     if (NitroACOMSubscriptionExperiment.getConfig({ location: "UserOfferManager.handlePostConnectionOpen" }).enabled) {
-      const obj = { offerId: "Array", paymentGatewayOverride: constants.APPLE_ADVANCED_COMMERCE };
+      const obj = { offerId: "t", paymentGatewayOverride: constants.APPLE_ADVANCED_COMMERCE };
       const tmp4 = obj;
     }
     let isPremiumResult = null == currentUser || !currentUser.verified;

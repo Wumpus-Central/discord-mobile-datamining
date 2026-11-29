@@ -1,6 +1,6 @@
-// === Module 12233: EditAttachmentActionSheet ===
+// === Module 12234: EditAttachmentActionSheet ===
 
-// Module 12233 (EditAttachmentActionSheet)
+// Module 12234 (EditAttachmentActionSheet)
 import util from "util" /* 1112 */;
 import FlagUtils from "FlagUtils" /* 1405 */;
 import AccessibilityAnnouncer2 from "AccessibilityAnnouncer" /* 5052 */;
@@ -20,7 +20,7 @@ import MessageStore from "MessageStore" /* 6391 */;
 require = fn;
 let closure_7 = fn(5048).LEGACY_SPOILER_ATTACHMENT_PREFIX;
 const MessageAttachmentFlags = fn(1071).MessageAttachmentFlags;
-let maxLength = fn(11699).MAX_ATTACHMENT_DESCRIPTION_LENGTH;
+let maxLength = fn(11701).MAX_ATTACHMENT_DESCRIPTION_LENGTH;
 const jsxProd = fn(21);
 ({ jsx: closure_10, jsxs: closure_11 } = jsxProd);
 const size = fn(2);
@@ -52,7 +52,7 @@ export default function EditAttachmentActionSheet(arg0) {
         const obj3 = { value, done: true };
         return obj3;
       } else {
-        return { value: "HermesInternal", done: null };
+        return { value: "JSON", done: "JSON" };
       }
     } else {
       try {

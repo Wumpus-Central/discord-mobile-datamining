@@ -1,6 +1,6 @@
-// === Module 9764: CustomEmojiContent ===
+// === Module 9765: CustomEmojiContent ===
 
-// Module 9764 (CustomEmojiContent)
+// Module 9765 (CustomEmojiContent)
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1112 */;
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1256 */;
@@ -11,10 +11,10 @@ import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5257
 import ToastActionCreatorsDefault from "ToastActionCreators" /* 5725 */;
 import openUserSettings from "openUserSettings" /* 8109 */;
 import openPremiumModalDefault from "openPremiumModal" /* 9102 */;
-import EmojiActionCreators from "EmojiActionCreators" /* 9762 */;
-import StarOutlineIcon from "StarOutlineIcon" /* 9766 */;
-import StarIcon from "StarIcon" /* 9768 */;
-import guild_GuildUtils from "guild/GuildUtils" /* 9771 */;
+import EmojiActionCreators from "EmojiActionCreators" /* 9763 */;
+import StarOutlineIcon from "StarOutlineIcon" /* 9767 */;
+import StarIcon from "StarIcon" /* 9769 */;
+import guild_GuildUtils from "guild/GuildUtils" /* 9772 */;
 import noop from "module_19" /* 19 */;
 import SubscriptionRoleStore from "SubscriptionRoleStore" /* 4998 */;
 import SelectedGuildStore from "SelectedGuildStore" /* 5076 */;
@@ -208,7 +208,7 @@ export default function CustomEmojiContent(emojiNode) {
     if (sourceType !== isFavoriteEmoji.PACK) {
       const obj17 = { accessibilityLabel: null, style: null, onPress: null, children: null };
       function handleOpenEmojiOptionsMenu() {
-        ActionSheetActionCreatorsDefault.openLazy(asyncRequireImpl(9770, dependencyMap.paths), "EmojiOptionsActionSheet", { emojiSrc: emojiNode.src }, "stack");
+        ActionSheetActionCreatorsDefault.openLazy(asyncRequireImpl(9771, dependencyMap.paths), "EmojiOptionsActionSheet", { emojiSrc: emojiNode.src }, "stack");
       }
       const intl4 = tmp2(nonce[27]).intl;
       obj17.accessibilityLabel = intl4.string(tmp2(nonce[27]).t.PdRCRg);
@@ -333,28 +333,23 @@ export default function CustomEmojiContent(emojiNode) {
       const obj32 = { children: null };
       obj31.variant = str;
       obj31.onPress = function handleAddRemoveFavorite() {
-        ActionSheetActionCreatorsDefault.hideAllActionSheets();
-        AnalyticsUtilsDefault.track(constants2.CLOSE_POPOUT, { nonce });
-        const obj4 = EmojiActionCreators;
+        const obj = EmojiActionCreators;
         if (isFavoriteEmoji) {
-          obj4.unfavoriteEmoji(customEmojiFromJoinedGuild);
-          const obj5 = { text: null, icon: null };
+          obj.unfavoriteEmoji(customEmojiFromJoinedGuild);
+          const obj3 = { text: null, icon: null };
           const intl2 = util.intl;
-          obj5.text = intl2.string(util.t.in1rga);
-          obj5.icon = StarOutlineIcon.StarOutlineIcon;
-          ToastActionCreatorsDefault.open("EMOJI_UNFAVORITED", obj5);
-          const tmpResult = ToastActionCreatorsDefault;
+          obj3.text = intl2.string(util.t.in1rga);
+          obj3.icon = StarOutlineIcon.StarOutlineIcon;
+          ToastActionCreatorsDefault.open("EMOJI_UNFAVORITED", obj3);
         } else {
-          obj4.favoriteEmoji(customEmojiFromJoinedGuild);
-          obj6 = { text: null, icon: null, iconColor: null };
+          obj.favoriteEmoji(customEmojiFromJoinedGuild);
+          const obj5 = { text: null, icon: null, iconColor: null };
           const intl = util.intl;
-          obj6.text = intl.string(util.t.mE2e8A);
-          obj6.icon = StarIcon.StarIcon;
-          obj6.iconColor = nativeDefault.colors.ICON_FEEDBACK_WARNING;
-          ToastActionCreatorsDefault.open("EMOJI_FAVORITED", obj6);
-          const tmpResult2 = ToastActionCreatorsDefault;
+          obj5.text = intl.string(util.t.mE2e8A);
+          obj5.icon = StarIcon.StarIcon;
+          obj5.iconColor = nativeDefault.colors.ICON_FEEDBACK_WARNING;
+          ToastActionCreatorsDefault.open("EMOJI_FAVORITED", obj5);
         }
-        const obj3 = { nonce };
       };
       obj30.children = closure_15(tmp2(nonce[34]).Button, obj31);
       items10[1] = closure_15(tmp27, obj30);

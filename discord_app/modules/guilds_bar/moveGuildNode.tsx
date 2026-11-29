@@ -1,6 +1,6 @@
-// === Module 18131: moveGuildNode ===
+// === Module 18139: moveGuildNode ===
 
-// Module 18131 (moveGuildNode)
+// Module 18139 (moveGuildNode)
 import UserSettingsActionCreators from "UserSettingsActionCreators" /* 6018 */;
 import GuildActionCreatorsDefault from "GuildActionCreators" /* 6991 */;
 import SortedGuildStore from "SortedGuildStore" /* 6164 */;

@@ -1,6 +1,6 @@
-// === Module 14481: InteractionStatus ===
+// === Module 14482: InteractionStatus ===
 
-// Module 14481 (InteractionStatus)
+// Module 14482 (InteractionStatus)
 import util from "util" /* 1112 */;
 import InteractionUtils from "InteractionUtils" /* 8829 */;
 import size from "module_2" /* 2 */;

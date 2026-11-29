@@ -1,7 +1,7 @@
-// === Module 11979: useUserProfileEmbedUsers ===
+// === Module 11981: useUserProfileEmbedUsers ===
 
-// Module 11979 (useUserProfileEmbedUsers)
-import UserProfileEmbedUsers from "UserProfileEmbedUsers" /* 11980 */;
+// Module 11981 (useUserProfileEmbedUsers)
+import UserProfileEmbedUsers from "UserProfileEmbedUsers" /* 11982 */;
 import noop from "module_19" /* 19 */;
 import UserSettingsProtoStore from "UserSettingsProtoStore" /* 1231 */;
 import ChannelStore from "ChannelStore" /* 4892 */;

@@ -1,9 +1,9 @@
-// === Module 12145: sendGameOrganizationInvite ===
+// === Module 12147: sendGameOrganizationInvite ===
 
-// Module 12145 (sendGameOrganizationInvite)
+// Module 12147 (sendGameOrganizationInvite)
 import util from "util" /* 1112 */;
 import shared from "shared" /* 5050 */;
-import GameOrganizationInviteSendActionCreatorsDefault from "GameOrganizationInviteSendActionCreators" /* 12146 */;
+import GameOrganizationInviteSendActionCreatorsDefault from "GameOrganizationInviteSendActionCreators" /* 12148 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 
 require = fn;
@@ -26,7 +26,7 @@ let closure_7 = async function _sendGameOrganizationInvite(arg0, arg1, arg2, arg
         const obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "HermesInternal", done: null };
+        return { value: "JSON", done: "JSON" };
       }
     } else {
       try {
@@ -116,7 +116,7 @@ let closure_7 = async function _sendGameOrganizationInvite(arg0, arg1, arg2, arg
     }
   })();
 };
-const setSendState = fn(10497).setSendState;
+const setSendState = fn(10498).setSendState;
 const InviteSendStates = fn(5776).InviteSendStates;
 const map = new Map();
 const size = fn(2);

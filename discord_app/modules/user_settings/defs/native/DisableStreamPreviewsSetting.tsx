@@ -1,10 +1,10 @@
-// === Module 17572: DisableStreamPreviewsSetting ===
+// === Module 17580: DisableStreamPreviewsSetting ===
 
-// Module 17572 (DisableStreamPreviewsSetting)
+// Module 17580 (DisableStreamPreviewsSetting)
 import util from "util" /* 1112 */;
 import UserSettings from "UserSettings" /* 4868 */;
 import SettingsConstants from "SettingsConstants" /* 9556 */;
-import SettingBuilders from "SettingBuilders" /* 11970 */;
+import SettingBuilders from "SettingBuilders" /* 11972 */;
 import size from "module_2" /* 2 */;
 
 const toggle = SettingBuilders.createToggle({

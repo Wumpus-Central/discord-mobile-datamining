@@ -1,7 +1,7 @@
-// === Module 10525: transferToXbox ===
+// === Module 10526: transferToXbox ===
 
-// Module 10525 (transferToXbox)
-import GameConsoleAlertUtilsDefault from "GameConsoleAlertUtils" /* 10516 */;
+// Module 10526 (transferToXbox)
+import GameConsoleAlertUtilsDefault from "GameConsoleAlertUtils" /* 10517 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import noop from "module_19" /* 19 */;
 
@@ -19,7 +19,7 @@ let closure_8 = async function _transferToXbox() {
   closure_130_2(closure_130_3[6]).waitForSession(closure_130_6.XBOX, closure_129_0.id, closure_129_1);
   closure_130_2(closure_130_3[6]);
   closure_130_2(closure_130_3[12]).stopOwnStream(false);
-  await "HermesInternal";
+  await "JSON";
   return closure_130_1(closure_130_3[8]).openLazy({
     importer() {
       return closure_1_0(paths[10])(paths[9], paths.paths).then((result) => {

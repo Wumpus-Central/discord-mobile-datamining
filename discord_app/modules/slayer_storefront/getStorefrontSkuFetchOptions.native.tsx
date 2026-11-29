@@ -1,6 +1,6 @@
-// === Module 15269: getStorefrontSkuFetchOptions ===
+// === Module 15270: getStorefrontSkuFetchOptions ===
 
-// Module 15269 (getStorefrontSkuFetchOptions)
+// Module 15270 (getStorefrontSkuFetchOptions)
 import utils_PlatformUtils from "utils/PlatformUtils" /* 1359 */;
 import GenericIAPStore from "GenericIAPStore" /* 9113 */;
 

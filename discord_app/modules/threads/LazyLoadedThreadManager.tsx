@@ -1,6 +1,6 @@
-// === Module 10756: LazyLoadedThreadManager ===
+// === Module 10757: LazyLoadedThreadManager ===
 
-// Module 10756 (LazyLoadedThreadManager)
+// Module 10757 (LazyLoadedThreadManager)
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import GatewayConnectionStore from "GatewayConnectionStore" /* 5849 */;
 import ChannelStore from "ChannelStore" /* 4892 */;
@@ -85,7 +85,7 @@ function loadThread(channelId) {
           }
         }).catch(() => {
           closure_11[id] = { type: "NOT_FOUND" };
-          const obj2 = { id, guild_id: null, parent_id: "Array" };
+          const obj2 = { id, guild_id: null, parent_id: "t" };
           let guildId;
           if (closure_1 != null) {
             const params = closure_1.params;

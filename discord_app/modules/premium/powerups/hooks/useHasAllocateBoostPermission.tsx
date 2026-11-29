@@ -1,6 +1,6 @@
-// === Module 13508: useHasAllocateBoostPermission ===
+// === Module 13509: useHasAllocateBoostPermission ===
 
-// Module 13508 (useHasAllocateBoostPermission)
+// Module 13509 (useHasAllocateBoostPermission)
 import GuildStore from "GuildStore" /* 4914 */;
 import PermissionStore from "PermissionStore" /* 4975 */;
 

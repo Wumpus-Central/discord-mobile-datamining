@@ -1,6 +1,6 @@
-// === Module 16750: QuestContextMenu ===
+// === Module 16758: QuestContextMenu ===
 
-// Module 16750 (QuestContextMenu)
+// Module 16758 (QuestContextMenu)
 import util from "util" /* 1112 */;
 import PlatformUtils from "PlatformUtils" /* 1379 */;
 import AccessibilityAnnouncer2 from "AccessibilityAnnouncer" /* 5052 */;
@@ -12,15 +12,15 @@ import CheckmarkLargeIcon2 from "CheckmarkLargeIcon" /* 7186 */;
 import _modDef7746 from "module_7746" /* 7746 */;
 import IconButton from "IconButton" /* 7944 */;
 import AnalyticsTypes from "AnalyticsTypes" /* 8393 */;
-import captureAdUserAction from "captureAdUserAction" /* 9858 */;
-import captureAdUserActionTypes from "captureAdUserActionTypes" /* 9862 */;
-import QuestUtils from "QuestUtils" /* 9890 */;
-import QuestActionCreators from "QuestActionCreators" /* 9895 */;
-import QuestCopyUtils from "QuestCopyUtils" /* 9914 */;
-import QuestPlatformUtils from "QuestPlatformUtils" /* 9931 */;
-import LinkExternalSmallIcon from "LinkExternalSmallIcon" /* 12484 */;
-import _modDef16676 from "module_16676" /* 16676 */;
-import QuestDisclosureModalActionCreatorsDefault from "QuestDisclosureModalActionCreators" /* 16706 */;
+import captureAdUserAction from "captureAdUserAction" /* 9859 */;
+import captureAdUserActionTypes from "captureAdUserActionTypes" /* 9863 */;
+import QuestUtils from "QuestUtils" /* 9891 */;
+import QuestActionCreators from "QuestActionCreators" /* 9896 */;
+import QuestCopyUtils from "QuestCopyUtils" /* 9915 */;
+import QuestPlatformUtils from "QuestPlatformUtils" /* 9932 */;
+import LinkExternalSmallIcon from "LinkExternalSmallIcon" /* 12485 */;
+import _modDef16684 from "module_16684" /* 16684 */;
+import QuestDisclosureModalActionCreatorsDefault from "QuestDisclosureModalActionCreators" /* 16714 */;
 import _objectWithoutProperties from "_objectWithoutProperties" /* 109 */;
 import noop from "module_19" /* 19 */;
 import QuestStore from "QuestStore" /* 8375 */;
@@ -133,7 +133,7 @@ export default noop.memo(function QuestContextMenu(children) {
     const intl = util.intl;
     obj2.label = intl.string(util.t.GcsZKJ);
     obj2.action = callback2;
-    obj2.iconSource = _modDef16676;
+    obj2.iconSource = _modDef16684;
     items[1] = obj2;
     if (flag) {
       const obj3 = { label: null, IconComponent: null, action: null };

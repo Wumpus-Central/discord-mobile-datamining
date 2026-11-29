@@ -1,6 +1,6 @@
-// === Module 16044: ProfileEditNitroUpsellRow ===
+// === Module 16045: ProfileEditNitroUpsellRow ===
 
-// Module 16044 (ProfileEditNitroUpsellRow)
+// Module 16045 (ProfileEditNitroUpsellRow)
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1256 */;
 import openPremiumUpsellActionSheetDefault from "openPremiumUpsellActionSheet" /* 9595 */;
 import EntitlementFeatureNames from "EntitlementFeatureNames" /* 9598 */;

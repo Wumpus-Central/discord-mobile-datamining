@@ -1,6 +1,6 @@
-// === Module 19197: IntegrationsSettingsWebhooksOverview ===
+// === Module 19208: IntegrationsSettingsWebhooksOverview ===
 
-// Module 19197 (IntegrationsSettingsWebhooksOverview)
+// Module 19208 (IntegrationsSettingsWebhooksOverview)
 import initialize from "initialize" /* 504 */;
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1112 */;
@@ -9,7 +9,7 @@ import HelpdeskUtilsDefault from "HelpdeskUtils" /* 2188 */;
 import NavScrim from "NavScrim" /* 5617 */;
 import Stack_Stack from "Stack/Stack" /* 6115 */;
 import Form from "Form" /* 8088 */;
-import WebhooksActionCreatorsDefault from "WebhooksActionCreators" /* 19199 */;
+import WebhooksActionCreatorsDefault from "WebhooksActionCreators" /* 19210 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import noop from "module_19" /* 19 */;
 import ChannelStore from "ChannelStore" /* 4892 */;
@@ -17,7 +17,7 @@ import GuildChannelStore_mod from "GuildChannelStore" /* 4973 */;
 import GuildStore from "GuildStore" /* 4914 */;
 import PermissionStore from "PermissionStore" /* 4975 */;
 import UserStore from "UserStore" /* 1387 */;
-import WebhooksStore from "WebhooksStore" /* 19198 */;
+import WebhooksStore from "WebhooksStore" /* 19209 */;
 
 require = fn;
 function WebhookItem(avatar) {
@@ -115,7 +115,7 @@ function CreateWebhookButton(guild) {
         const obj3 = { value, done: true };
         return obj3;
       } else {
-        return { value: "HermesInternal", done: null };
+        return { value: "JSON", done: "JSON" };
       }
     } else {
       try {
@@ -223,7 +223,7 @@ prototype["renderWebhooks"] = function renderWebhooks() {
   }
   items[1] = tmp4Result;
   if (0 === found.length) {
-    const obj2 = { Illustration: webhookType(19202).WebhookEmpty, title: null };
+    const obj2 = { Illustration: webhookType(19213).WebhookEmpty, title: null };
     if (webhookType === constants3.CHANNEL_FOLLOWER) {
       const intl2 = webhookType(1112).intl;
       dkHRkE = webhookType(1112).t.dkHRkE;

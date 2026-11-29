@@ -1,10 +1,10 @@
-// === Module 18788: ConjureNativeCollapsibleSection ===
+// === Module 18796: ConjureNativeCollapsibleSection ===
 
-// Module 18788 (ConjureNativeCollapsibleSection)
+// Module 18796 (ConjureNativeCollapsibleSection)
 import nativeDefault from "native" /* 575 */;
 import Text_Text from "Text/Text" /* 5634 */;
 import ChevronSmallRightIcon2 from "ChevronSmallRightIcon" /* 7558 */;
-import ChevronSmallDownIcon from "ChevronSmallDownIcon" /* 9817 */;
+import ChevronSmallDownIcon from "ChevronSmallDownIcon" /* 9818 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;

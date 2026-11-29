@@ -1,6 +1,6 @@
-// === Module 18856: ConjureMentionSuggestions ===
+// === Module 18868: ConjureMentionSuggestions ===
 
-// Module 18856 (ConjureMentionSuggestions)
+// Module 18868 (ConjureMentionSuggestions)
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1112 */;
 import _modDef4245 from "module_4245" /* 4245 */;
@@ -34,8 +34,8 @@ export default function ConjureMentionSuggestions(arg0) {
       obj.title = intl.string(_modDef4245.Vb3sUg);
       obj.children = found.map((user) => {
         closure_0 = user;
-        const obj = { icon: closure_1_3(projectId(fileThumbnail[8]).Avatar, { user: user.user, size: projectId(fileThumbnail[8]).AvatarSizes.XSMALL, guildId: "Array" }), label: null, subLabel: null, onPress: null };
-        const obj2 = { user: user.user, size: projectId(fileThumbnail[8]).AvatarSizes.XSMALL, guildId: "Array" };
+        const obj = { icon: closure_1_3(projectId(fileThumbnail[8]).Avatar, { user: user.user, size: projectId(fileThumbnail[8]).AvatarSizes.XSMALL, guildId: "t" }), label: null, subLabel: null, onPress: null };
+        const obj2 = { user: user.user, size: projectId(fileThumbnail[8]).AvatarSizes.XSMALL, guildId: "t" };
         obj.label = projectId(fileThumbnail[9]).getName(user.user);
         obj.subLabel = user.user.username;
         obj.onPress = function onPress() {

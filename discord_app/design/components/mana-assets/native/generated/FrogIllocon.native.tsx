@@ -1,20 +1,20 @@
-// === Module 18747: FrogIllocon ===
+// === Module 18755: FrogIllocon ===
 
-// Module 18747 (FrogIllocon)
+// Module 18755 (FrogIllocon)
 import FastImageDefault from "FastImage" /* 5730 */;
 import assetHelpers from "assetHelpers" /* 7261 */;
-import _modDef18748 from "module_18748" /* 18748 */;
-import _modDef18749 from "module_18749" /* 18749 */;
-import _modDef18750 from "module_18750" /* 18750 */;
+import _modDef18756 from "module_18756" /* 18756 */;
+import _modDef18757 from "module_18757" /* 18757 */;
+import _modDef18758 from "module_18758" /* 18758 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
 const jsx = fn(21).jsx;
-let obj = { 1: null, 2: { uri: _modDef18748 }, 3: null };
-const obj2 = { uri: _modDef18748 };
-obj[2] = { uri: _modDef18749 };
-const obj3 = { uri: _modDef18749 };
-obj[3] = { uri: _modDef18750 };
+let obj = { 1: null, 2: { uri: _modDef18756 }, 3: null };
+const obj2 = { uri: _modDef18756 };
+obj[2] = { uri: _modDef18757 };
+const obj3 = { uri: _modDef18757 };
+obj[3] = { uri: _modDef18758 };
 let size = fn(2);
 const result = size.fileFinishedImporting("design/components/mana-assets/native/generated/FrogIllocon.native.tsx");
 

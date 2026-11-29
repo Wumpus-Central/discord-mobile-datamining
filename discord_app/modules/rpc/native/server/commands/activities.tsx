@@ -1,9 +1,9 @@
-// === Module 15944: commands/activities ===
+// === Module 15945: commands/activities ===
 
-// Module 15944 (commands/activities)
+// Module 15945 (commands/activities)
 import RPCErrorDefault from "RPCError" /* 7644 */;
-import instant_invite_InstantInviteUtils from "instant_invite/InstantInviteUtils" /* 10429 */;
-import validateOpenInviteDialog from "validateOpenInviteDialog" /* 15905 */;
+import instant_invite_InstantInviteUtils from "instant_invite/InstantInviteUtils" /* 10430 */;
+import validateOpenInviteDialog from "validateOpenInviteDialog" /* 15906 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 
 require = fn;
@@ -13,7 +13,7 @@ Constants = fn(1071);
 ({ InstantInviteSources: closure_4, RPCCommands, RPCErrors: hasOwnProperty } = Constants);
 const NativePermissionTypes = fn(7872).NativePermissionTypes;
 let obj = {};
-let CONTEXT_MENU_ICON_NAMES = fn(15880);
+let CONTEXT_MENU_ICON_NAMES = fn(15881);
 let obj3 = { scope: null, handler: null };
 let obj4 = {};
 const items = [fn(5781).OAuth2Scopes.RPC, RPC_LOCAL_SCOPE, RPC_AUTHENTICATED_SCOPE];
@@ -35,7 +35,7 @@ obj3.handler = function handler(socket) {
   }
 };
 obj[RPCCommands.OPEN_INVITE_DIALOG] = CONTEXT_MENU_ICON_NAMES.createRPCCommand(RPCCommands.OPEN_INVITE_DIALOG, obj3);
-CONTEXT_MENU_ICON_NAMES = fn(15880);
+CONTEXT_MENU_ICON_NAMES = fn(15881);
 let obj6 = { scope: null, handler: null };
 let obj7 = {};
 const items1 = [fn(5781).OAuth2Scopes.RPC, RPC_LOCAL_SCOPE, RPC_AUTHENTICATED_SCOPE];
@@ -54,7 +54,7 @@ obj6.handler = function handler(socket) {
         const obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "HermesInternal", done: null };
+        return { value: "JSON", done: "JSON" };
       }
     } else {
       try {
@@ -128,7 +128,7 @@ obj6.handler = function handler(socket) {
               const obj12 = { name: closure_128_4.fileName, type: closure_128_4.type, uri: closure_128_4.uri };
               c3 = 4;
               c4 = 1;
-              const obj14 = { value: socket(10047).uploadImageAttachment(closure_128_0, closure_128_1, obj12), done: false };
+              const obj14 = { value: socket(10048).uploadImageAttachment(closure_128_0, closure_128_1, obj12), done: false };
               return obj14;
             }
           }

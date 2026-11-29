@@ -9,7 +9,7 @@ import openPremiumPlanSelectionActionSheetDefault from "openPremiumPlanSelection
 import cta_button from "cta_button" /* 9172 */;
 import navigateToSocialLayerStorefrontDefault from "navigateToSocialLayerStorefront" /* 9408 */;
 import showMarketingMomentRewardScreen from "showMarketingMomentRewardScreen" /* 9410 */;
-import utils_openGiftModal from "utils/openGiftModal" /* 11114 */;
+import utils_openGiftModal from "utils/openGiftModal" /* 11115 */;
 import PromotionsStore from "PromotionsStore" /* 9163 */;
 
 const require = globalThis.__r;

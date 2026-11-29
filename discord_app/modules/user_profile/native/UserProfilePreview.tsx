@@ -285,7 +285,7 @@ export default function UserProfilePreview(compact) {
   obj17.primaryGuildOverride = tmp46;
   obj17.guildId = guildId;
   obj17.hideBadges = flag3;
-  items8[1] = closure_9(isPremiumTryItOut(9808), obj17);
+  items8[1] = closure_9(isPremiumTryItOut(9809), obj17);
   let tmp28Result6 = !flag;
   if (!flag) {
     const obj18 = { userId: user.id, displayProfile: tmp5, themeType: constants.PREVIEW, style: null, bioLineClamp: 1 };
@@ -293,7 +293,7 @@ export default function UserProfilePreview(compact) {
     const obj19 = { backgroundColor: containerBackground };
     items9[2] = obj19;
     obj18.style = items9;
-    tmp28Result6 = closure_9(tmp4(13873), obj18);
+    tmp28Result6 = closure_9(tmp4(13874), obj18);
   }
   items8[2] = tmp28Result6;
   obj13.children = items8;
@@ -328,5 +328,5 @@ export default function UserProfilePreview(compact) {
     closure_9(tmp4(9471), obj22, skuId);
     const tmp4Result12 = tmp4(9471);
   }
-  const tmp4Result10 = isPremiumTryItOut(9808);
+  const tmp4Result10 = isPremiumTryItOut(9809);
 };

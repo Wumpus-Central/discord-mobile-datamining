@@ -1,8 +1,8 @@
-// === Module 11448: openFavoritesGuildMoveToCategoryActionSheet ===
+// === Module 11449: openFavoritesGuildMoveToCategoryActionSheet ===
 
-// Module 11448 (openFavoritesGuildMoveToCategoryActionSheet)
+// Module 11449 (openFavoritesGuildMoveToCategoryActionSheet)
 import Constants from "Constants" /* 1071 */;
-import FavoritesActionCreators from "FavoritesActionCreators" /* 10742 */;
+import FavoritesActionCreators from "FavoritesActionCreators" /* 10743 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;

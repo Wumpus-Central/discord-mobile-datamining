@@ -1,6 +1,6 @@
-// === Module 18840: useConjureServerChangeButtons ===
+// === Module 18848: useConjureServerChangeButtons ===
 
-// Module 18840 (useConjureServerChangeButtons)
+// Module 18848 (useConjureServerChangeButtons)
 import _modDef4245 from "module_4245" /* 4245 */;
 import GuildStore from "GuildStore" /* 4914 */;
 import ConjureChatStore from "ConjureChatStore" /* 7659 */;
@@ -15,12 +15,12 @@ let obj2 = { add_to_server: _modDef4245["Wy+mGW"], remove_from_server: _modDef42
 const size = fn(2);
 let result = size.fileFinishedImporting("modules/conjure/server_share/useConjureServerChangeButtons.tsx");
 
-export default function useConjureServerChangeButtons(projectId, action) {
-  _require = projectId;
+export default function useConjureServerChangeButtons(arg0, action) {
+  _require = arg0;
   importDefault = action;
   obj = require("initialize");
   items = [ConjureProjectStore];
-  const items1 = [projectId];
+  const items1 = [arg0];
   const stateFromStores = obj.useStateFromStores(items, () => ConjureProjectStore.getProject(closure_0), items1);
   obj2 = require("conjureServerProject");
   const result = obj2.conjureServerProjectGuildId(stateFromStores);
@@ -50,9 +50,9 @@ export default function useConjureServerChangeButtons(projectId, action) {
   }
   const tmpResult = require("initialize");
   const tmpResult3 = require("useConjureProjectServerChange");
-  let tmp8 = require("useConjureProjectServerChange").useConjureProjectServerCandidates(projectId).length > 0;
+  let tmp8 = require("useConjureProjectServerChange").useConjureProjectServerCandidates(arg0).length > 0;
   const items4 = [ConjureChatStore];
-  const items5 = [projectId, action, result];
+  const items5 = [arg0, action, result];
   let tmp9 = require("initialize").useStateFromStores(items4, () => (function doneLineHolds(messages, action, result) {
     closure_0 = action;
     const findIndexResult = messages.findIndex((serverChange) => serverChange.serverChange === closure_0);

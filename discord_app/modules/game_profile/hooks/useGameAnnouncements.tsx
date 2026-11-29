@@ -1,8 +1,8 @@
-// === Module 14222: useGameAnnouncements ===
+// === Module 14223: useGameAnnouncements ===
 
-// Module 14222 (useGameAnnouncements)
+// Module 14223 (useGameAnnouncements)
 import _mod19 from "module_19" /* 19 */;
-import GameProfileHttpUtils from "GameProfileHttpUtils" /* 14223 */;
+import GameProfileHttpUtils from "GameProfileHttpUtils" /* 14224 */;
 import GameProfileStore from "GameProfileStore" /* 8752 */;
 import size from "module_2" /* 2 */;
 

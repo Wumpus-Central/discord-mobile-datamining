@@ -1,18 +1,18 @@
-// === Module 17491: CollectiblesShopV2 ===
+// === Module 17499: CollectiblesShopV2 ===
 
-// Module 17491 (CollectiblesShopV2)
+// Module 17499 (CollectiblesShopV2)
 import SentryUtilsDefault from "SentryUtils" /* 1242 */;
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1256 */;
 import BillingPlatformUtils from "BillingPlatformUtils" /* 2186 */;
 import maybeFetchUserProfileDefault from "maybeFetchUserProfile" /* 6309 */;
 import CollectiblesPerfLogging from "CollectiblesPerfLogging" /* 6364 */;
 import NativePaymentHooksDefault from "NativePaymentHooks" /* 9270 */;
-import collectibles_CollectiblesUtils from "collectibles/CollectiblesUtils" /* 11246 */;
-import ImprovedMobileShopLoadingExperiment from "ImprovedMobileShopLoadingExperiment" /* 11266 */;
-import CollectiblesShopManager2 from "CollectiblesShopManager" /* 11611 */;
-import takeWhileDefault from "takeWhile" /* 17498 */;
-import ShopCategory from "ShopCategory" /* 17502 */;
-import CollectiblesShopFeaturedPageDefault from "CollectiblesShopFeaturedPage" /* 17504 */;
+import collectibles_CollectiblesUtils from "collectibles/CollectiblesUtils" /* 11247 */;
+import ImprovedMobileShopLoadingExperiment from "ImprovedMobileShopLoadingExperiment" /* 11267 */;
+import CollectiblesShopManager2 from "CollectiblesShopManager" /* 11613 */;
+import takeWhileDefault from "takeWhile" /* 17506 */;
+import ShopCategory from "ShopCategory" /* 17510 */;
+import CollectiblesShopFeaturedPageDefault from "CollectiblesShopFeaturedPage" /* 17512 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
 import DevSettingsStore from "DevSettingsStore" /* 5637 */;

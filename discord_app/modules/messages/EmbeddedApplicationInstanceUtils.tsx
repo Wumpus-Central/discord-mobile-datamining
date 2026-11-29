@@ -1,13 +1,13 @@
-// === Module 14535: EmbeddedApplicationInstanceUtils ===
+// === Module 14536: EmbeddedApplicationInstanceUtils ===
 
-// Module 14535 (EmbeddedApplicationInstanceUtils)
+// Module 14536 (EmbeddedApplicationInstanceUtils)
 import util from "util" /* 1112 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
 function getJoinOrStartButtonState(channel) {
   ({ embeddedActivity, joinability, currentEmbeddedActivity } = channel);
-  const obj = { disabled: false, isJoinAction: null != embeddedActivity, text: null, tooltip: "Array" };
+  const obj = { disabled: false, isJoinAction: null != embeddedActivity, text: null, tooltip: "t" };
   const intl = util.intl;
   const string = intl.string;
   const t = util.t;
@@ -19,7 +19,7 @@ function getJoinOrStartButtonState(channel) {
     tmp6 = require;
   }
   obj.text = stringResult;
-  const result = tmp6(10109).isActivitiesInTextEnabled(channel.channel);
+  const result = tmp6(10110).isActivitiesInTextEnabled(channel.channel);
   if (null != embeddedActivity) {
     if (null != currentEmbeddedActivity) {
       if (embeddedActivity.launchId === currentEmbeddedActivity.launchId) {
@@ -46,26 +46,26 @@ function getJoinOrStartButtonState(channel) {
     return obj3;
   } else {
     if (null != joinability) {
-      if (joinability !== tmp6(10195).EmbeddedActivityJoinability.CAN_JOIN) {
-        if (tmp6(10195).EmbeddedActivityJoinability.NO_USE_EMBEDDED_ACTIVITIES_PERMISSION === joinability) {
+      if (joinability !== tmp6(10196).EmbeddedActivityJoinability.CAN_JOIN) {
+        if (tmp6(10196).EmbeddedActivityJoinability.NO_USE_EMBEDDED_ACTIVITIES_PERMISSION === joinability) {
           const intl9 = tmp6(1112).intl;
           let stringResult2 = intl9.string(tmp6(1112).t.hHGrWz);
-        } else if (tmp6(10195).EmbeddedActivityJoinability.ACTIVITY_AGE_GATED === joinability) {
+        } else if (tmp6(10196).EmbeddedActivityJoinability.ACTIVITY_AGE_GATED === joinability) {
           const intl8 = tmp6(1112).intl;
           stringResult2 = intl8.string(tmp6(1112).t["4WuFRE"]);
-        } else if (tmp6(10195).EmbeddedActivityJoinability.CHANNEL_CONTENT_GATED === joinability) {
+        } else if (tmp6(10196).EmbeddedActivityJoinability.CHANNEL_CONTENT_GATED === joinability) {
           const intl7 = tmp6(1112).intl;
           stringResult2 = intl7.string(tmp6(1112).t.pKLV22);
-        } else if (tmp6(10195).EmbeddedActivityJoinability.ACTIVITIES_FEATURE_NOT_ENABLED_FOR_OS === joinability) {
+        } else if (tmp6(10196).EmbeddedActivityJoinability.ACTIVITIES_FEATURE_NOT_ENABLED_FOR_OS === joinability) {
           const intl6 = tmp6(1112).intl;
           stringResult2 = intl6.string(tmp6(1112).t.uGDCcw);
-        } else if (tmp6(10195).EmbeddedActivityJoinability.ACTIVITY_NOT_SUPPORTED_ON_OS === joinability) {
+        } else if (tmp6(10196).EmbeddedActivityJoinability.ACTIVITY_NOT_SUPPORTED_ON_OS === joinability) {
           const intl5 = tmp6(1112).intl;
           stringResult2 = intl5.string(tmp6(1112).t.UXoQTp);
-        } else if (tmp6(10195).EmbeddedActivityJoinability.CHANNEL_FULL === joinability) {
+        } else if (tmp6(10196).EmbeddedActivityJoinability.CHANNEL_FULL === joinability) {
           const intl4 = tmp6(1112).intl;
           stringResult2 = intl4.string(tmp6(1112).t.rZfiNq);
-        } else if (tmp6(10195).EmbeddedActivityJoinability.NO_CHANNEL_CONNECT_PERMISSION === joinability) {
+        } else if (tmp6(10196).EmbeddedActivityJoinability.NO_CHANNEL_CONNECT_PERMISSION === joinability) {
           const intl3 = tmp6(1112).intl;
           stringResult2 = intl3.string(tmp6(1112).t.w5SAps);
         } else {
@@ -81,7 +81,7 @@ function getJoinOrStartButtonState(channel) {
     }
     return obj;
   }
-  const tmp6Result = tmp6(10109);
+  const tmp6Result = tmp6(10110);
 }
 const size = fn(2);
 let result = size.fileFinishedImporting("modules/messages/EmbeddedApplicationInstanceUtils.tsx");

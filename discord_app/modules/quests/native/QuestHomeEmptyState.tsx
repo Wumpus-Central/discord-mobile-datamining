@@ -8,9 +8,8 @@ import useChatLayoutDefault from "useChatLayout" /* 5222 */;
 import LinearGradientDefault from "LinearGradient" /* 5598 */;
 import useToken from "useToken" /* 5607 */;
 import Text_Text from "Text/Text" /* 5634 */;
-import FastImageDefault from "FastImage" /* 5730 */;
 import common_SafeAreaView from "common/SafeAreaView" /* 7480 */;
-import _modDef16589 from "module_16589" /* 16589 */;
+import QuestHomeEmptyStateImage from "QuestHomeEmptyStateImage" /* 16589 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
@@ -18,7 +17,7 @@ get_ActivityIndicator = fn(17);
 ({ View: c3, StyleSheet } = get_ActivityIndicator);
 const VerticalGradient = fn(1071).VerticalGradient;
 const jsxProd = fn(21);
-({ jsx: hasOwnProperty, jsxs: closure_6, Fragment: metroImportDefault } = jsxProd);
+({ jsx: hasOwnProperty, Fragment: closure_6, jsxs: metroImportDefault } = jsxProd);
 const createStyles = fn(5043);
 let obj2 = { container: { flex: 1 }, emptyStateContainer: { justifyContent: "center", alignItems: "center", flex: 1 }, emptyStateContainerBelowContent: { justifyContent: "flex-start", paddingTop: nativeDefault.space.PX_16 }, emptyStateContentContainer: null, emptyStateContentContainerScreenCentered: null, emptyStateContentTitle: null, emptyStateContentDescription: null, emptyImage: null, backgroundImage: null, gradient: null, actionWrapper: null };
 const obj3 = { justifyContent: "flex-start", paddingTop: nativeDefault.space.PX_16 };
@@ -26,7 +25,7 @@ obj2.emptyStateContentContainer = { paddingHorizontal: nativeDefault.space.PX_32
 obj2.emptyStateContentContainerScreenCentered = { top: -55 };
 obj2.emptyStateContentTitle = { textAlign: "center" };
 obj2.emptyStateContentDescription = { textAlign: "center", marginTop: 4 };
-obj2.emptyImage = { flex: 1, width: "100%", aspectRatio: 1.6375545851528384, minWidth: "100%", position: "absolute", bottom: 0, zIndex: -1 };
+obj2.emptyImage = { flex: 1, width: "100%", aspectRatio: 1.6375545851528384, minWidth: "100%", position: "absolute", bottom: 0 };
 let obj5 = {};
 const merged = Object.assign(StyleSheet.absoluteFillObject);
 obj5.width = "100%";
@@ -66,41 +65,40 @@ export default function QuestHomeEmptyState(hasContentAbove) {
   }
   const obj5 = { style: items, children: null };
   items[1] = emptyStateContainerBelowContent;
-  const items1 = [tmp5.emptyStateContentContainer, ];
+  let tmp12Result = null;
+  if (!useChatLayoutDefault().isChatLockedOpen) {
+    const obj6 = { children: null };
+    const obj7 = { style: tmp5.emptyImage, children: null };
+    const obj8 = { style: tmp5.backgroundImage, resizeMode: "cover" };
+    obj7.children = hasOwnProperty(QuestHomeEmptyStateImage.QuestHomeEmptyStateImage, obj8);
+    const items1 = [hasOwnProperty(React3, obj7), ];
+    const obj10 = { style: tmp5.gradient, end: null, start: null, colors: null };
+    ({ END: obj9.end, START: obj9.start } = VerticalGradient);
+    const items2 = ["rgba(0, 0, 0, 0)", token];
+    obj10.colors = items2;
+    items1[1] = hasOwnProperty(LinearGradientDefault, obj10);
+    obj6.children = items1;
+    tmp12Result = metroImportDefault(timestampProducer, obj6);
+  }
+  const items3 = [tmp12Result, ];
+  const items4 = [tmp5.emptyStateContentContainer, ];
   let emptyStateContentContainerScreenCentered = !flag;
   if (!flag) {
     emptyStateContentContainerScreenCentered = tmp5.emptyStateContentContainerScreenCentered;
   }
-  const obj6 = { style: items1, children: null };
-  items1[1] = emptyStateContentContainerScreenCentered;
-  const items2 = [hasOwnProperty(Text_Text.Text, { variant: "heading-xl/semibold", color: "mobile-text-heading-primary", style: tmp5.emptyStateContentTitle, children: title }), hasOwnProperty(Text_Text.Text, { variant: "body-md/normal", color: "text-default", style: tmp5.emptyStateContentDescription, children: subtitle }), ];
+  const obj11 = { style: items4, children: null };
+  items4[1] = emptyStateContentContainerScreenCentered;
+  const items5 = [hasOwnProperty(Text_Text.Text, { variant: "heading-xl/semibold", color: "mobile-text-heading-primary", style: tmp5.emptyStateContentTitle, children: title }), hasOwnProperty(Text_Text.Text, { variant: "body-md/normal", color: "text-default", style: tmp5.emptyStateContentDescription, children: subtitle }), ];
   let tmp10Result = null != action;
   if (tmp10Result) {
-    const obj9 = { style: tmp5.actionWrapper, children: action };
-    tmp10Result = hasOwnProperty(React3, obj9);
+    const obj24 = { style: tmp5.actionWrapper, children: action };
+    tmp10Result = hasOwnProperty(React3, obj24);
   }
-  items2[2] = tmp10Result;
-  obj6.children = items2;
-  const items3 = [timestampProducer(React3, obj6), ];
-  let tmp12Result = null;
-  if (!useChatLayoutDefault().isChatLockedOpen) {
-    const obj10 = { children: null };
-    const obj11 = { style: tmp5.emptyImage, children: null };
-    const obj12 = { style: tmp5.backgroundImage, source: _modDef16589, resizeMode: "cover" };
-    obj11.children = hasOwnProperty(FastImageDefault, obj12);
-    const items4 = [hasOwnProperty(React3, obj11), ];
-    const obj24 = { style: tmp5.gradient, end: null, start: null, colors: null };
-    ({ END: obj13.end, START: obj13.start } = VerticalGradient);
-    const items5 = ["rgba(0, 0, 0, 0)", token];
-    obj24.colors = items5;
-    items4[1] = hasOwnProperty(LinearGradientDefault, obj24);
-    obj10.children = items4;
-    tmp12Result = timestampProducer(metroImportDefault, obj10);
-    const tmp8Result = FastImageDefault;
-  }
-  items3[1] = tmp12Result;
+  items5[2] = tmp10Result;
+  obj11.children = items5;
+  items3[1] = metroImportDefault(React3, obj11);
   obj5.children = items3;
-  obj4.children = timestampProducer(React3, obj5);
+  obj4.children = metroImportDefault(React3, obj5);
   obj2.children = hasOwnProperty(React3, obj4);
   return hasOwnProperty(common_SafeAreaView.SafeAreaPaddingView, obj2);
 };

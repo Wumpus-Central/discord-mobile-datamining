@@ -1,20 +1,20 @@
-// === Module 18739: SnailIllocon ===
+// === Module 18747: SnailIllocon ===
 
-// Module 18739 (SnailIllocon)
+// Module 18747 (SnailIllocon)
 import FastImageDefault from "FastImage" /* 5730 */;
 import assetHelpers from "assetHelpers" /* 7261 */;
-import _modDef18740 from "module_18740" /* 18740 */;
-import _modDef18741 from "module_18741" /* 18741 */;
-import _modDef18742 from "module_18742" /* 18742 */;
+import _modDef18748 from "module_18748" /* 18748 */;
+import _modDef18749 from "module_18749" /* 18749 */;
+import _modDef18750 from "module_18750" /* 18750 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
 const jsx = fn(21).jsx;
-let obj = { 1: null, 2: { uri: _modDef18740 }, 3: null };
-const obj2 = { uri: _modDef18740 };
-obj[2] = { uri: _modDef18741 };
-const obj3 = { uri: _modDef18741 };
-obj[3] = { uri: _modDef18742 };
+let obj = { 1: null, 2: { uri: _modDef18748 }, 3: null };
+const obj2 = { uri: _modDef18748 };
+obj[2] = { uri: _modDef18749 };
+const obj3 = { uri: _modDef18749 };
+obj[3] = { uri: _modDef18750 };
 let size = fn(2);
 const result = size.fileFinishedImporting("design/components/mana-assets/native/generated/SnailIllocon.native.tsx");
 

@@ -1,6 +1,6 @@
-// === Module 10053: CommandPermissionContext ===
+// === Module 10054: CommandPermissionContext ===
 
-// Module 10053 (CommandPermissionContext)
+// Module 10054 (CommandPermissionContext)
 import BigFlagUtilsAll from "BigFlagUtils" /* 1083 */;
 import Server from "Server" /* 2118 */;
 import AgeRestrictedContentSettingsUtils from "AgeRestrictedContentSettingsUtils" /* 7570 */;

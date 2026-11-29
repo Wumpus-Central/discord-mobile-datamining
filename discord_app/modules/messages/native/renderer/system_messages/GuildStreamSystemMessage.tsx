@@ -1,12 +1,12 @@
-// === Module 14396: GuildStreamSystemMessage ===
+// === Module 14397: GuildStreamSystemMessage ===
 
-// Module 14396 (GuildStreamSystemMessage)
+// Module 14397 (GuildStreamSystemMessage)
 import util from "util" /* 1112 */;
 import Constants from "Constants" /* 6814 */;
-import getHumanizedCallDurationDefault from "getHumanizedCallDuration" /* 10626 */;
-import useAuthorWithProcessedColor from "useAuthorWithProcessedColor" /* 12008 */;
-import formatUsernameOnClickDefault from "formatUsernameOnClick" /* 14379 */;
-import createCommonMessageDefault from "createCommonMessage" /* 14380 */;
+import getHumanizedCallDurationDefault from "getHumanizedCallDuration" /* 10627 */;
+import useAuthorWithProcessedColor from "useAuthorWithProcessedColor" /* 12010 */;
+import formatUsernameOnClickDefault from "formatUsernameOnClick" /* 14380 */;
+import createCommonMessageDefault from "createCommonMessage" /* 14381 */;
 import size from "module_2" /* 2 */;
 
 const StreamTypes = Constants.StreamTypes;

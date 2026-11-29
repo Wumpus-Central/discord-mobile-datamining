@@ -1,17 +1,17 @@
-// === Module 14531: createConjureProjectLinkEmbed ===
+// === Module 14532: createConjureProjectLinkEmbed ===
 
-// Module 14531 (createConjureProjectLinkEmbed)
+// Module 14532 (createConjureProjectLinkEmbed)
 import _mod17 from "module_17" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1112 */;
 import _modDef4245 from "module_4245" /* 4245 */;
-import conjureDefaultAppIcon2 from "conjureDefaultAppIcon" /* 11567 */;
-import conjureProjectLinkCard2 from "conjureProjectLinkCard" /* 12003 */;
-import conjureSharedProjectSurfaces from "conjureSharedProjectSurfaces" /* 12004 */;
-import getEmbedThemeColorsDefault from "getEmbedThemeColors" /* 12393 */;
-import CodedLinksConstants from "CodedLinksConstants" /* 12943 */;
-import CodedLinksTypes from "CodedLinksTypes" /* 12945 */;
-import resolveMessageContentColorsDefault from "resolveMessageContentColors" /* 14375 */;
+import conjureDefaultAppIcon2 from "conjureDefaultAppIcon" /* 11569 */;
+import conjureProjectLinkCard2 from "conjureProjectLinkCard" /* 12005 */;
+import conjureSharedProjectSurfaces from "conjureSharedProjectSurfaces" /* 12006 */;
+import getEmbedThemeColorsDefault from "getEmbedThemeColors" /* 12394 */;
+import CodedLinksConstants from "CodedLinksConstants" /* 12944 */;
+import CodedLinksTypes from "CodedLinksTypes" /* 12946 */;
+import resolveMessageContentColorsDefault from "resolveMessageContentColors" /* 14376 */;
 import createStyles from "createStyles" /* 5043 */;
 import size from "module_2" /* 2 */;
 

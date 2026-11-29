@@ -1,11 +1,11 @@
-// === Module 17201: DiskUsageManager ===
+// === Module 17209: DiskUsageManager ===
 
-// Module 17201 (DiskUsageManager)
+// Module 17209 (DiskUsageManager)
 import LoggerDefault from "Logger" /* 3 */;
 import Storage3 from "Storage" /* 510 */;
 import NativeClientInfoModule from "NativeClientInfoModule" /* 1357 */;
-import BackgroundTaskManagerDefault from "BackgroundTaskManager" /* 10779 */;
-import NativeDiskUsageModuleDefault from "NativeDiskUsageModule" /* 17202 */;
+import BackgroundTaskManagerDefault from "BackgroundTaskManager" /* 10780 */;
+import NativeDiskUsageModuleDefault from "NativeDiskUsageModule" /* 17210 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import UserStore from "UserStore" /* 1387 */;
 import AutomaticLifecycleManager from "AutomaticLifecycleManager" /* 7475 */;
@@ -35,7 +35,7 @@ let closure_11 = async function _measureAndReportInstallSize() {
       const obj2 = { value, done: true };
       return obj2;
     } else {
-      return { value: "HermesInternal", done: null };
+      return { value: "JSON", done: "JSON" };
     }
   } else {
     try {

@@ -1,13 +1,13 @@
-// === Module 16872: AndroidMobileOverlaySetting ===
+// === Module 16880: AndroidMobileOverlaySetting ===
 
-// Module 16872 (AndroidMobileOverlaySetting)
+// Module 16880 (AndroidMobileOverlaySetting)
 import initialize from "initialize" /* 504 */;
 import util from "util" /* 1112 */;
-import MobileVoiceOverlayActionCreatorsDefault from "MobileVoiceOverlayActionCreators" /* 10416 */;
-import MobileVoiceOverlayStore from "MobileVoiceOverlayStore" /* 10390 */;
+import MobileVoiceOverlayActionCreatorsDefault from "MobileVoiceOverlayActionCreators" /* 10417 */;
+import MobileVoiceOverlayStore from "MobileVoiceOverlayStore" /* 10391 */;
 
 require = fn;
-const SettingBuilders = fn(11970);
+const SettingBuilders = fn(11972);
 const toggle = SettingBuilders.createToggle({
   useTitle() {
     const intl = util.intl;
@@ -23,7 +23,7 @@ const toggle = SettingBuilders.createToggle({
     const intl = util.intl;
     return intl.string(util.t.Wfoivk);
   },
-  usePredicate: fn(10390).isMobileOverlaySupported
+  usePredicate: fn(10391).isMobileOverlaySupported
 });
 const size = fn(2);
 const result = size.fileFinishedImporting("modules/user_settings/defs/native/AndroidMobileOverlaySetting.tsx");

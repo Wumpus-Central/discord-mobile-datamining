@@ -1,13 +1,13 @@
-// === Module 18359: GamingLikeEntryRow ===
+// === Module 18367: GamingLikeEntryRow ===
 
-// Module 18359 (GamingLikeEntryRow)
+// Module 18367 (GamingLikeEntryRow)
 import nativeDefault from "native" /* 575 */;
 import asyncRequireImpl from "asyncRequireImpl" /* 2120 */;
 import utils from "utils" /* 8589 */;
 import ContentInventoryEntryType from "ContentInventoryEntryType" /* 8591 */;
 import ICYMIActionCreatorsDefault from "ICYMIActionCreators" /* 8924 */;
-import BadgesAll from "Badges" /* 14913 */;
-import TrendingType from "TrendingType" /* 14918 */;
+import BadgesAll from "Badges" /* 14914 */;
+import TrendingType from "TrendingType" /* 14919 */;
 import noop from "module_19" /* 19 */;
 import UserStore from "UserStore" /* 1387 */;
 
@@ -69,7 +69,7 @@ items[4] = {
     return true === utils.isEntryMarathon(entry);
   }
 };
-const createICYMIStyles = fn(18310);
+const createICYMIStyles = fn(18318);
 let closure_11 = createICYMIStyles.createICYMIStyles((gap) => {
   const obj = { card: null, cardInnerContainer: null, image: null, gameName: null, badges: null };
   const merged = Object.assign(nativeDefault.shadows.SHADOW_HIGH);
@@ -144,7 +144,7 @@ export default function GamingLikeEntryRow(content) {
   }, items2);
   const items3 = [content];
   const callback1 = noop.useCallback(() => {
-    asyncRequireImpl(18360, dependencyMap.paths).then((GameShareModal) => {
+    asyncRequireImpl(18368, dependencyMap.paths).then((GameShareModal) => {
       GameShareModal = GameShareModal.GameShareModal;
       if (null != GameShareModal) {
         author_id(openReplyActionSheet[19]).itemInteracted(content.id, "hotwheels_gaming_activity", "press_forward");

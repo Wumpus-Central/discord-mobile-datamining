@@ -1,11 +1,11 @@
-// === Module 13483: GuildPowerupsActionCreators ===
+// === Module 13484: GuildPowerupsActionCreators ===
 
-// Module 13483 (GuildPowerupsActionCreators)
+// Module 13484 (GuildPowerupsActionCreators)
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import Constants from "Constants" /* 1071 */;
 import GlobalUtils from "GlobalUtils" /* 1255 */;
 import HTTPUtils from "HTTPUtils" /* 1285 */;
-import storeListingToGuildPowerupDefault from "storeListingToGuildPowerup" /* 13485 */;
+import storeListingToGuildPowerupDefault from "storeListingToGuildPowerup" /* 13486 */;
 import GuildPowerupsConstants from "GuildPowerupsConstants" /* 8298 */;
 import size from "module_2" /* 2 */;
 

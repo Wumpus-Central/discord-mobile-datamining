@@ -1,7 +1,7 @@
-// === Module 19678: AudioSessionModeManager ===
+// === Module 19687: AudioSessionModeManager ===
 
-// Module 19678 (AudioSessionModeManager)
-import VoicePermissionManager from "VoicePermissionManager" /* 19679 */;
+// Module 19687 (AudioSessionModeManager)
+import VoicePermissionManager from "VoicePermissionManager" /* 19688 */;
 import EmbeddedActivitiesStore from "EmbeddedActivitiesStore" /* 4891 */;
 import StageChannelRoleStore from "StageChannelRoleStore" /* 6853 */;
 import ApplicationStreamingStore from "ApplicationStreamingStore" /* 6813 */;

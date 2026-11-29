@@ -1,10 +1,10 @@
-// === Module 18327: GuildDiscoveryCategoryActionCreators ===
+// === Module 18335: GuildDiscoveryCategoryActionCreators ===
 
-// Module 18327 (GuildDiscoveryCategoryActionCreators)
+// Module 18335 (GuildDiscoveryCategoryActionCreators)
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import LocaleStore from "LocaleStore" /* 2189 */;
-import GuildDiscoveryCategoryStore from "GuildDiscoveryCategoryStore" /* 18328 */;
+import GuildDiscoveryCategoryStore from "GuildDiscoveryCategoryStore" /* 18336 */;
 
 const require = globalThis.__r;
 
@@ -20,7 +20,7 @@ let closure_7 = async function _maybeFetchGuildDiscoveryCategories() {
       const obj2 = { value, done: true };
       return obj2;
     } else {
-      return { value: "HermesInternal", done: null };
+      return { value: "JSON", done: "JSON" };
     }
   } else {
     try {
@@ -78,7 +78,7 @@ let closure_8 = async function _fetchMetadataForGuild() {
   const HTTP = require("HTTPUtils").HTTP;
   await HTTP.get({ url: Endpoints.GUILD_DISCOVERY_METADATA(closure_0), oldFormErrors: true, rejectWithError: true });
   closure_131_1(closure_131_2[5]).dispatch({ type: "GUILD_DISCOVERY_METADATA_FETCH_FAIL" });
-  await "HermesInternal";
+  await "JSON";
   const body = value.body;
   const obj8 = { primaryCategoryId: body.primary_category_id, secondaryCategoryIds: body.category_ids, keywords: body.keywords, emojiDiscoverabilityEnabled: body.emoji_discoverability_enabled, partnerActionedTimestamp: body.partner_actioned_timestamp, partnerApplicationTimestamp: body.partner_application_timestamp, isPublished: body.is_published, automaticPages: null, reasonsToJoin: null, socialLinks: null, about: null };
   const automatic_pages = body.automatic_pages;
@@ -130,7 +130,7 @@ let closure_10 = async function _saveGuildMetadata(arg0) {
       const obj3 = { value, done: true };
       return obj3;
     } else {
-      return { value: "HermesInternal", done: null };
+      return { value: "JSON", done: "JSON" };
     }
   } else {
     try {
@@ -171,7 +171,7 @@ let closure_10 = async function _saveGuildMetadata(arg0) {
           let about;
           c6 = 1;
           c7 = 1;
-          return { value: "Path", done: true };
+          return { value: "formatToPlainString", done: true };
         }
       } else if (1 === tmp7) {
         if (arg0 === 1) {
@@ -245,7 +245,7 @@ let closure_10 = async function _saveGuildMetadata(arg0) {
         closure_131_1(closure_131_2[5]).dispatch(obj11);
         c5 = 0;
         c7 = 3;
-        return { value: "HermesInternal", done: null };
+        return { value: "JSON", done: "JSON" };
       }
     } catch (tmp36) {
       closure_4 = tmp36;

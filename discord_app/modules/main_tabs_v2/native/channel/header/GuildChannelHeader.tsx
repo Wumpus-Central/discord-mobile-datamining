@@ -1,16 +1,16 @@
-// === Module 14103: GuildChannelHeader ===
+// === Module 14104: GuildChannelHeader ===
 
-// Module 14103 (GuildChannelHeader)
+// Module 14104 (GuildChannelHeader)
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1112 */;
 import HelpdeskUtilsDefault from "HelpdeskUtils" /* 2188 */;
 import useChannelName from "useChannelName" /* 5659 */;
 import utils_ChannelUtils from "utils/ChannelUtils" /* 7096 */;
-import ChannelHeader from "ChannelHeader" /* 14094 */;
-import openConjureAppChannelSheetDefault from "openConjureAppChannelSheet" /* 14105 */;
+import ChannelHeader from "ChannelHeader" /* 14095 */;
+import openConjureAppChannelSheetDefault from "openConjureAppChannelSheet" /* 14106 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
-import ChannelMemberCountStore from "ChannelMemberCountStore" /* 14104 */;
+import ChannelMemberCountStore from "ChannelMemberCountStore" /* 14105 */;
 import GatewayConnectionStore from "GatewayConnectionStore" /* 5849 */;
 import ChannelMemberStore from "ChannelMemberStore" /* 7653 */;
 import ChannelStore from "ChannelStore" /* 4892 */;
@@ -69,7 +69,7 @@ function GuildChannelMemberCount(channel) {
     const count = ChannelMemberCountStore.requestCount(channel.guild_id, channel.id);
   }, items1);
   if (null == total) {
-    const tmpResult = tmp(11901);
+    const tmpResult = tmp(11903);
     return tmpResult.renderMemberCountText(online, total, flag, tmp(7293).ICON_SIZE[token]);
   }
   const obj2 = channel(504);

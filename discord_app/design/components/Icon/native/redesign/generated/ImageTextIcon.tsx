@@ -1,9 +1,9 @@
-// === Module 17077: ImageTextIcon ===
+// === Module 17085: ImageTextIcon ===
 
-// Module 17077 (ImageTextIcon)
+// Module 17085 (ImageTextIcon)
 import nativeDefault from "native" /* 575 */;
 import BaseIconImage from "BaseIconImage" /* 5729 */;
-import _mod17078 from "module_17078" /* 17078 */;
+import _mod17086 from "module_17086" /* 17086 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
@@ -18,5 +18,5 @@ export function ImageTextIcon(color) {
   }
   const merged = Object.assign(color, Object.assign({ style: 0, color: 0 }));
   const merged1 = Object.assign(merged);
-  return jsx(BaseIconImage.BaseIconImage, { source: _mod17078, color: INTERACTIVE_ICON_DEFAULT, style: color.style });
+  return jsx(BaseIconImage.BaseIconImage, { source: _mod17086, color: INTERACTIVE_ICON_DEFAULT, style: color.style });
 }

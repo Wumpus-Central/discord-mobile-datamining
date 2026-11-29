@@ -1,6 +1,6 @@
-// === Module 15306: RoleSubscriptionsOnboardingGuildPickerFeatureSpec ===
+// === Module 15307: RoleSubscriptionsOnboardingGuildPickerFeatureSpec ===
 
-// Module 15306 (RoleSubscriptionsOnboardingGuildPickerFeatureSpec)
+// Module 15307 (RoleSubscriptionsOnboardingGuildPickerFeatureSpec)
 import initialize from "initialize" /* 504 */;
 import util from "util" /* 1112 */;
 import ExperimentStore from "ExperimentStore" /* 5660 */;

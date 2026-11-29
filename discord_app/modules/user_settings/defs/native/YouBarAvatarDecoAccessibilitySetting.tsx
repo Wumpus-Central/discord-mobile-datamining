@@ -1,13 +1,13 @@
-// === Module 17030: YouBarAvatarDecoAccessibilitySetting ===
+// === Module 17038: YouBarAvatarDecoAccessibilitySetting ===
 
-// Module 17030 (YouBarAvatarDecoAccessibilitySetting)
+// Module 17038 (YouBarAvatarDecoAccessibilitySetting)
 import initialize from "initialize" /* 504 */;
 import util from "util" /* 1112 */;
-import AccessibilityActionCreators from "AccessibilityActionCreators" /* 15847 */;
+import AccessibilityActionCreators from "AccessibilityActionCreators" /* 15848 */;
 import AccessibilityStore from "AccessibilityStore" /* 5044 */;
 
 require = fn;
-const SettingBuilders = fn(11970);
+const SettingBuilders = fn(11972);
 const toggle = SettingBuilders.createToggle({
   useTitle() {
     const intl = util.intl;

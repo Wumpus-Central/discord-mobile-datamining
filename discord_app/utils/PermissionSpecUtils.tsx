@@ -1,6 +1,6 @@
-// === Module 18809: PermissionSpecUtils ===
+// === Module 18817: PermissionSpecUtils ===
 
-// Module 18809 (PermissionSpecUtils)
+// Module 18817 (PermissionSpecUtils)
 import util from "util" /* 1112 */;
 import HelpdeskUtilsDefault from "HelpdeskUtils" /* 2188 */;
 import ChannelRecord from "ChannelRecord" /* 4896 */;
@@ -10,9 +10,9 @@ import GuildOfficialMessagesExperimentDefault from "GuildOfficialMessagesExperim
 import ChannelPermissionsConstants from "ChannelPermissionsConstants" /* 7842 */;
 import Tracking from "Tracking" /* 8116 */;
 import GuildSettingsActionCreatorsDefault from "GuildSettingsActionCreators" /* 8574 */;
-import useGuildEligibleForStageChannels from "useGuildEligibleForStageChannels" /* 18810 */;
-import HangoutWindowExperiment from "HangoutWindowExperiment" /* 18811 */;
-import permissions_PermissionUtilsAll from "permissions/PermissionUtils" /* 18813 */;
+import useGuildEligibleForStageChannels from "useGuildEligibleForStageChannels" /* 18818 */;
+import HangoutWindowExperiment from "HangoutWindowExperiment" /* 18819 */;
+import permissions_PermissionUtilsAll from "permissions/PermissionUtils" /* 18821 */;
 import GuildStore from "GuildStore" /* 4914 */;
 import Constants from "Constants" /* 1071 */;
 import size from "module_2" /* 2 */;
@@ -68,7 +68,7 @@ export default {
     let obj2 = { guildId: guild_id, location: "3ad37d_1" };
     const tmp4Result = tmp4(6811);
     const isStageVideoEnabledResult = tmp4(6811).isStageVideoEnabled(guild_id);
-    let result = tmp4(18812).canCurrentUserManageMessageFilters(guild_id);
+    let result = tmp4(18820).canCurrentUserManageMessageFilters(guild_id);
     const isMediaChannelResult = stateFromStores.isMediaChannel();
     importDefault = isMediaChannelResult;
     set = new Set();
@@ -102,13 +102,13 @@ export default {
       items[4] = permissions_PermissionUtilsAll.generateChannelAppsSection(tmp3, intl27.string(tmp4(1112).t["rrh/W6"]));
       if (tmp.showStageChannelPermissions) {
         const intl28 = tmp4(1112).intl;
-        const items1 = [obj33(18813).generateChannelStageSection(tmp3, intl28.string(tmp4(1112).t.yniauk))];
+        const items1 = [obj33(18821).generateChannelStageSection(tmp3, intl28.string(tmp4(1112).t.yniauk))];
         let items2 = items1;
-        const obj33Result = obj33(18813);
+        const obj33Result = obj33(18821);
       } else {
         items2 = [];
       }
-      obj33 = obj33(18813);
+      obj33 = obj33(18821);
       const intl29 = tmp4(1112).intl;
       channelEventsSection = obj33.generateChannelEventsSection(tmp3, intl29.string(tmp4(1112).t.b8lplT));
       items[HermesBuiltin.arraySpread(items2, 5)] = channelEventsSection;
@@ -251,7 +251,7 @@ export default {
       }
       return mapped;
     }
-    const tmp4Result2 = tmp4(18812);
+    const tmp4Result2 = tmp4(18820);
   },
   generateGuildPermissionSpec(features) {
     set = new Set();

@@ -1,6 +1,6 @@
-// === Module 10095: PlaintextResolvers ===
+// === Module 10096: PlaintextResolvers ===
 
-// Module 10095 (PlaintextResolvers)
+// Module 10096 (PlaintextResolvers)
 import SnowflakeUtilsDefault from "SnowflakeUtils" /* 11 */;
 import UnicodeEmojisDefault from "UnicodeEmojis" /* 4989 */;
 import EmojiUtilsDefault from "EmojiUtils" /* 4993 */;

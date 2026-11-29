@@ -1,11 +1,11 @@
-// === Module 13532: useGuildPowerupOnActivate ===
+// === Module 13533: useGuildPowerupOnActivate ===
 
-// Module 13532 (useGuildPowerupOnActivate)
+// Module 13533 (useGuildPowerupOnActivate)
 import BoostingActionCreators from "BoostingActionCreators" /* 6864 */;
-import GuildBoostingUtils from "GuildBoostingUtils" /* 10364 */;
+import GuildBoostingUtils from "GuildBoostingUtils" /* 10365 */;
 import noop from "module_19" /* 19 */;
 import GuildStore from "GuildStore" /* 4914 */;
-import GuildBoostSlotStore from "GuildBoostSlotStore" /* 10365 */;
+import GuildBoostSlotStore from "GuildBoostSlotStore" /* 10366 */;
 
 const require = globalThis.__r;
 

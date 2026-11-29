@@ -1,14 +1,14 @@
-// === Module 14380: createCommonMessage ===
+// === Module 14381: createCommonMessage ===
 
-// Module 14380 (createCommonMessage)
+// Module 14381 (createCommonMessage)
 import nativeDefault from "native" /* 575 */;
 import DateUtils from "DateUtils" /* 4865 */;
 import ColorUtils from "ColorUtils" /* 5040 */;
 import shared from "shared" /* 5050 */;
 import renderer_EmbedUtils from "renderer/EmbedUtils" /* 8822 */;
 import _modDef9626 from "module_9626" /* 9626 */;
-import MessageAccessibilityActions from "MessageAccessibilityActions" /* 12615 */;
-import _modDef14381 from "module_14381" /* 14381 */;
+import MessageAccessibilityActions from "MessageAccessibilityActions" /* 12616 */;
+import _modDef14382 from "module_14382" /* 14382 */;
 import ChannelStore from "ChannelStore" /* 4892 */;
 
 require = fn;
@@ -36,7 +36,7 @@ export default function createCommonMessage(reactions) {
   obj.dark = shared.isThemeDark(theme);
   obj.highlightColor = tmp.highlightColor;
   obj.reactions = reactions.reactions;
-  obj.swipeToReplyIconUrl = renderer_EmbedUtils.getAssetUriForEmbed(_modDef14381);
+  obj.swipeToReplyIconUrl = renderer_EmbedUtils.getAssetUriForEmbed(_modDef14382);
   obj.swipeToEditIconUrl = renderer_EmbedUtils.getAssetUriForEmbed(_modDef9626);
   obj.accessibilityActions = MessageAccessibilityActions.createMessageAccessibilityActions(message, channel);
   return obj;

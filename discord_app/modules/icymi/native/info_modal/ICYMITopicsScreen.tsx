@@ -1,6 +1,6 @@
-// === Module 18334: ICYMITopicsScreen ===
+// === Module 18342: ICYMITopicsScreen ===
 
-// Module 18334 (ICYMITopicsScreen)
+// Module 18342 (ICYMITopicsScreen)
 import nativeDefault from "native" /* 575 */;
 import useSafeAreaInsetsDefault from "useSafeAreaInsets" /* 1629 */;
 import useA11yRolesNative from "useA11yRolesNative" /* 5105 */;
@@ -8,22 +8,22 @@ import components_Button_Button from "components/Button/Button" /* 5641 */;
 import BookCheckIcon from "BookCheckIcon" /* 7141 */;
 import ForumIcon from "ForumIcon" /* 7154 */;
 import GameControllerIcon from "GameControllerIcon" /* 7756 */;
-import FoodIcon from "FoodIcon" /* 9783 */;
-import BicycleIcon from "BicycleIcon" /* 9785 */;
-import MusicIcon from "MusicIcon" /* 10310 */;
-import TvIcon from "TvIcon" /* 11370 */;
-import PencilSparkleIcon from "PencilSparkleIcon" /* 11702 */;
-import RobotIcon from "RobotIcon" /* 12278 */;
-import MedalIcon from "MedalIcon" /* 12405 */;
-import PiggyBankIcon from "PiggyBankIcon" /* 12605 */;
-import ICYMIAnalytics2 from "ICYMIAnalytics" /* 15842 */;
-import PaintPaletteIcon from "PaintPaletteIcon" /* 16880 */;
-import ScienceIcon from "ScienceIcon" /* 18336 */;
-import PaintbrushThinIcon from "PaintbrushThinIcon" /* 18337 */;
+import FoodIcon from "FoodIcon" /* 9784 */;
+import BicycleIcon from "BicycleIcon" /* 9786 */;
+import MusicIcon from "MusicIcon" /* 10311 */;
+import TvIcon from "TvIcon" /* 11371 */;
+import PencilSparkleIcon from "PencilSparkleIcon" /* 11704 */;
+import RobotIcon from "RobotIcon" /* 12279 */;
+import MedalIcon from "MedalIcon" /* 12406 */;
+import PiggyBankIcon from "PiggyBankIcon" /* 12606 */;
+import ICYMIAnalytics2 from "ICYMIAnalytics" /* 15843 */;
+import PaintPaletteIcon from "PaintPaletteIcon" /* 16888 */;
+import ScienceIcon from "ScienceIcon" /* 18344 */;
+import PaintbrushThinIcon from "PaintbrushThinIcon" /* 18345 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
-import GuildDiscoveryCategoryStore from "GuildDiscoveryCategoryStore" /* 18328 */;
+import GuildDiscoveryCategoryStore from "GuildDiscoveryCategoryStore" /* 18336 */;
 
 require = fn;
 function WordTopic(categoryid) {
@@ -78,7 +78,7 @@ function WordTopic(categoryid) {
 }
 get_ActivityIndicator = fn(17);
 ({ View: closure_6, ScrollView: metroImportDefault, StyleSheet } = get_ActivityIndicator);
-const GuildPrimaryCategory = fn(18335).GuildPrimaryCategory;
+const GuildPrimaryCategory = fn(18343).GuildPrimaryCategory;
 const jsxProd = fn(21);
 ({ jsx: closure_10, Fragment: closure_11, jsxs: closure_12 } = jsxProd);
 const createStyles = fn(5043);
@@ -119,7 +119,7 @@ export default function ICYMITopicsScreen() {
         const obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "HermesInternal", done: null };
+        return { value: "JSON", done: "JSON" };
       }
     } else {
       try {

@@ -1,6 +1,6 @@
-// === Module 17975: SectionFooterHelpers ===
+// === Module 17983: SectionFooterHelpers ===
 
-// Module 17975 (SectionFooterHelpers)
+// Module 17983 (SectionFooterHelpers)
 import FavoritesUtils from "FavoritesUtils" /* 4917 */;
 import ChannelListState from "ChannelListState" /* 8287 */;
 import CategoryCollapseStore from "CategoryCollapseStore" /* 7474 */;

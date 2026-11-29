@@ -1,6 +1,6 @@
-// === Module 11534: QuickSwitcherActionCreators ===
+// === Module 11536: QuickSwitcherActionCreators ===
 
-// Module 11534 (QuickSwitcherActionCreators)
+// Module 11536 (QuickSwitcherActionCreators)
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1256 */;
 import transitionToChannel from "transitionToChannel" /* 6126 */;
@@ -16,15 +16,15 @@ import transitionToGuild from "transitionToGuild" /* 8601 */;
 import GameProfileActionCreatorsDefault from "GameProfileActionCreators" /* 8750 */;
 import GameProfileAnalyticUtils from "GameProfileAnalyticUtils" /* 8755 */;
 import sortByMatchScore from "sortByMatchScore" /* 8948 */;
-import ChannelTabRoutes from "ChannelTabRoutes" /* 11536 */;
-import TabsExperiment from "TabsExperiment" /* 11537 */;
-import ChannelTabsActionCreators from "ChannelTabsActionCreators" /* 11538 */;
-import DimensionActionCreatorsDefault from "DimensionActionCreators" /* 11540 */;
-import PlaygroundAccessExperiment from "PlaygroundAccessExperiment" /* 11541 */;
-import showChannelTabLimitToast from "showChannelTabLimitToast" /* 11542 */;
+import ChannelTabRoutes from "ChannelTabRoutes" /* 11538 */;
+import TabsExperiment from "TabsExperiment" /* 11539 */;
+import ChannelTabsActionCreators from "ChannelTabsActionCreators" /* 11540 */;
+import DimensionActionCreatorsDefault from "DimensionActionCreators" /* 11542 */;
+import PlaygroundAccessExperiment from "PlaygroundAccessExperiment" /* 11543 */;
+import showChannelTabLimitToast from "showChannelTabLimitToast" /* 11544 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import _slicedToArray from "module_32" /* 32 */;
-import ChannelTabsStore from "ChannelTabsStore" /* 11535 */;
+import ChannelTabsStore from "ChannelTabsStore" /* 11537 */;
 import ChannelStore from "ChannelStore" /* 4892 */;
 import LibraryApplicationStore from "LibraryApplicationStore" /* 2163 */;
 import SelectedChannelStore from "SelectedChannelStore" /* 4946 */;
@@ -325,7 +325,7 @@ let closure_28 = async function _openInviteFromQuickSwitcher(arg0) {
       const obj2 = { value, done: true };
       return obj2;
     } else {
-      return { value: "HermesInternal", done: null };
+      return { value: "JSON", done: "JSON" };
     }
   } else {
     try {
@@ -363,7 +363,7 @@ let closure_28 = async function _openInviteFromQuickSwitcher(arg0) {
           const obj = closure_130_1(closure_130_2[16]);
         }
         c4 = 3;
-        return { value: "HermesInternal", done: null };
+        return { value: "JSON", done: "JSON" };
       }
     } catch (tmp20) {
       c4 = tmp;
@@ -482,7 +482,7 @@ export function switchToResultInNewTab(type) {
                     const obj2 = { value, done: true };
                     return obj2;
                   } else {
-                    return { value: "HermesInternal", done: null };
+                    return { value: "JSON", done: "JSON" };
                   }
                 } else {
                   try {
@@ -514,11 +514,11 @@ export function switchToResultInNewTab(type) {
                       return obj7;
                     } else {
                       closure_128_0 = value;
-                      const obj = tmp5(11538);
+                      const obj = tmp5(11540);
                       const obj8 = { sourceTabId: closure_129_3, newTabPickerSelection: closure_129_2 };
                       obj.openChannelTabActive(closure_128_0, null, closure_129_1, obj8);
                       c3 = 3;
-                      return { value: "HermesInternal", done: null };
+                      return { value: "JSON", done: "JSON" };
                     }
                   } catch (tmp21) {
                     c3 = tmp;
@@ -539,7 +539,7 @@ export function switchToResultInNewTab(type) {
                     const obj2 = { value, done: true };
                     return obj2;
                   } else {
-                    return { value: "HermesInternal", done: null };
+                    return { value: "JSON", done: "JSON" };
                   }
                 } else {
                   try {
@@ -571,11 +571,11 @@ export function switchToResultInNewTab(type) {
                       return obj7;
                     } else {
                       closure_128_0 = value;
-                      const obj = tmp5(11538);
+                      const obj = tmp5(11540);
                       const obj8 = { sourceTabId: closure_129_3, newTabPickerSelection: closure_129_2 };
                       obj.openChannelTabActive(closure_128_0, null, closure_129_1, obj8);
                       c3 = 3;
-                      return { value: "HermesInternal", done: null };
+                      return { value: "JSON", done: "JSON" };
                     }
                   } catch (tmp21) {
                     c3 = tmp;

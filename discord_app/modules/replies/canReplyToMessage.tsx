@@ -1,6 +1,6 @@
-// === Module 12214: canReplyToMessage ===
+// === Module 12215: canReplyToMessage ===
 
-// Module 12214 (canReplyToMessage)
+// Module 12215 (canReplyToMessage)
 import MessageTypes from "MessageTypes" /* 1087 */;
 import ThreadHooks from "ThreadHooks" /* 7628 */;
 import useUserCommunicationDisabled from "useUserCommunicationDisabled" /* 8828 */;

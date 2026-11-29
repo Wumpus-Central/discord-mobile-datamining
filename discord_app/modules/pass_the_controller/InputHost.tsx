@@ -1,10 +1,10 @@
-// === Module 15106: InputHost ===
+// === Module 15107: InputHost ===
 
-// Module 15106 (InputHost)
+// Module 15107 (InputHost)
 import LoggerDefault from "Logger" /* 3 */;
 import RTCConnection from "RTCConnection" /* 5857 */;
-import InputEvent from "InputEvent" /* 15105 */;
-import PassTheControllerExperimentDefault from "PassTheControllerExperiment" /* 15108 */;
+import InputEvent from "InputEvent" /* 15106 */;
+import PassTheControllerExperimentDefault from "PassTheControllerExperiment" /* 15109 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 
 require = fn;
@@ -70,7 +70,7 @@ prototype["_connectHook"] = function _connectHook(pid) {
         const obj3 = { value, done: true };
         return obj3;
       } else {
-        return { value: "HermesInternal", done: null };
+        return { value: "JSON", done: "JSON" };
       }
     } else {
       try {
@@ -106,7 +106,7 @@ prototype["_connectHook"] = function _connectHook(pid) {
         } else {
           pid.hook = value;
           c2 = 3;
-          return { value: "HermesInternal", done: null };
+          return { value: "JSON", done: "JSON" };
         }
       } catch (tmp10) {
         c2 = tmp;

@@ -1,6 +1,6 @@
-// === Module 19834: InterestGuildsAPI ===
+// === Module 19843: InterestGuildsAPI ===
 
-// Module 19834 (InterestGuildsAPI)
+// Module 19843 (InterestGuildsAPI)
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 
 const require = globalThis.__r;
@@ -28,7 +28,7 @@ export function createInterestGuildsResource() {
           const obj3 = { value, done: true };
           return obj3;
         } else {
-          return { value: "HermesInternal", done: null };
+          return { value: "JSON", done: "JSON" };
         }
       } else {
         try {

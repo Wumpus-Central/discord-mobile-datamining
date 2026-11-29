@@ -1,6 +1,6 @@
-// === Module 19331: accountLinkUpsellExperimentConfig ===
+// === Module 19342: accountLinkUpsellExperimentConfig ===
 
-// Module 19331 (accountLinkUpsellExperimentConfig)
+// Module 19342 (accountLinkUpsellExperimentConfig)
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/application_account_linking/experiments/accountLinkUpsellExperimentConfig.tsx");

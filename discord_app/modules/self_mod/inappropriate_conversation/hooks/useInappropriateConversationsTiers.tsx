@@ -1,13 +1,13 @@
-// === Module 11519: useInappropriateConversationsTiers ===
+// === Module 11521: useInappropriateConversationsTiers ===
 
-// Module 11519 (useInappropriateConversationsTiers)
+// Module 11521 (useInappropriateConversationsTiers)
 import initialize from "initialize" /* 504 */;
-import SelfModInappropriateConversationExperiment from "SelfModInappropriateConversationExperiment" /* 11520 */;
-import useInappropriateConversationBannerForChannel from "useInappropriateConversationBannerForChannel" /* 11521 */;
+import SelfModInappropriateConversationExperiment from "SelfModInappropriateConversationExperiment" /* 11522 */;
+import useInappropriateConversationBannerForChannel from "useInappropriateConversationBannerForChannel" /* 11523 */;
 import UserStore from "UserStore" /* 1387 */;
 
 require = fn;
-const SafetyWarningTypes = fn(11409).SafetyWarningTypes;
+const SafetyWarningTypes = fn(11410).SafetyWarningTypes;
 const size = fn(2);
 const result = size.fileFinishedImporting("modules/self_mod/inappropriate_conversation/hooks/useInappropriateConversationsTiers.tsx");
 

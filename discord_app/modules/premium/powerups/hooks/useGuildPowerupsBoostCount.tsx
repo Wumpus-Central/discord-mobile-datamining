@@ -1,9 +1,9 @@
-// === Module 10370: useGuildPowerupsBoostCount ===
+// === Module 10371: useGuildPowerupsBoostCount ===
 
-// Module 10370 (useGuildPowerupsBoostCount)
+// Module 10371 (useGuildPowerupsBoostCount)
 import GameServerExperiment from "GameServerExperiment" /* 7625 */;
 import noop from "module_19" /* 19 */;
-import GameServerStore from "GameServerStore" /* 10371 */;
+import GameServerStore from "GameServerStore" /* 10372 */;
 import GuildStore from "GuildStore" /* 4914 */;
 import GuildPowerupsStore from "GuildPowerupsStore" /* 8297 */;
 

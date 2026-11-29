@@ -1,18 +1,18 @@
-// === Module 13326: SearchTabsLayoutStore ===
+// === Module 13327: SearchTabsLayoutStore ===
 
-// Module 13326 (SearchTabsLayoutStore)
+// Module 13327 (SearchTabsLayoutStore)
 import initializeDefault from "initialize" /* 504 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
-import SmartSearchUtils from "SmartSearchUtils" /* 13297 */;
-import SmartSearchResultsStoreDefault from "SmartSearchResultsStore" /* 13298 */;
-import SmartSearchTypes from "SmartSearchTypes" /* 13299 */;
-import SearchUtils from "SearchUtils" /* 13301 */;
+import SmartSearchUtils from "SmartSearchUtils" /* 13298 */;
+import SmartSearchResultsStoreDefault from "SmartSearchResultsStore" /* 13299 */;
+import SmartSearchTypes from "SmartSearchTypes" /* 13300 */;
+import SearchUtils from "SearchUtils" /* 13302 */;
 import ChannelStore from "ChannelStore" /* 4892 */;
 import SearchMessageStore from "SearchMessageStore" /* 6953 */;
-import SearchGuildChannelTabStore from "SearchGuildChannelTabStore" /* 13327 */;
-import SearchMemberTabStore from "SearchMemberTabStore" /* 13328 */;
-import SearchPeopleTabStore from "SearchPeopleTabStore" /* 13329 */;
-import SearchQueryStore from "SearchQueryStore" /* 13308 */;
+import SearchGuildChannelTabStore from "SearchGuildChannelTabStore" /* 13328 */;
+import SearchMemberTabStore from "SearchMemberTabStore" /* 13329 */;
+import SearchPeopleTabStore from "SearchPeopleTabStore" /* 13330 */;
+import SearchQueryStore from "SearchQueryStore" /* 13309 */;
 
 require = fn;
 function handleSearchQuery(searchContext) {

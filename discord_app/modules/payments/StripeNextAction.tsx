@@ -1,6 +1,6 @@
-// === Module 11263: StripeNextAction ===
+// === Module 11264: StripeNextAction ===
 
-// Module 11263 (StripeNextAction)
+// Module 11264 (StripeNextAction)
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 
 const require = fn;
@@ -68,11 +68,11 @@ let closure_7 = async function _handleStripeNextAction(arg0) {
       throw new closure_131_4(error.message);
     }
   }
-  await "HermesInternal";
+  await "JSON";
   closure_2 = tmp2;
   ({ client_secret: closure_130_0, instructions_url: closure_130_1 } = closure_0);
   closure_130_2 = closure_1;
-  return "Path";
+  return "formatToPlainString";
 };
 let closure_8 = async function _reopenStripeNextAction(arg0) {
   closure_3 = tmp3;

@@ -1,20 +1,20 @@
-// === Module 18767: DogIllocon ===
+// === Module 18775: DogIllocon ===
 
-// Module 18767 (DogIllocon)
+// Module 18775 (DogIllocon)
 import FastImageDefault from "FastImage" /* 5730 */;
 import assetHelpers from "assetHelpers" /* 7261 */;
-import _modDef18768 from "module_18768" /* 18768 */;
-import _modDef18769 from "module_18769" /* 18769 */;
-import _modDef18770 from "module_18770" /* 18770 */;
+import _modDef18776 from "module_18776" /* 18776 */;
+import _modDef18777 from "module_18777" /* 18777 */;
+import _modDef18778 from "module_18778" /* 18778 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
 const jsx = fn(21).jsx;
-let obj = { 1: null, 2: { uri: _modDef18768 }, 3: null };
-const obj2 = { uri: _modDef18768 };
-obj[2] = { uri: _modDef18769 };
-const obj3 = { uri: _modDef18769 };
-obj[3] = { uri: _modDef18770 };
+let obj = { 1: null, 2: { uri: _modDef18776 }, 3: null };
+const obj2 = { uri: _modDef18776 };
+obj[2] = { uri: _modDef18777 };
+const obj3 = { uri: _modDef18777 };
+obj[3] = { uri: _modDef18778 };
 let size = fn(2);
 const result = size.fileFinishedImporting("design/components/mana-assets/native/generated/DogIllocon.native.tsx");
 

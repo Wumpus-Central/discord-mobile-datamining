@@ -22,7 +22,7 @@ import MarketingSurfaceType from "MarketingSurfaceType" /* 9167 */;
 import useIsEligibleSenderForReferralProgram from "useIsEligibleSenderForReferralProgram" /* 9371 */;
 import usePromotionMarketingSurface from "usePromotionMarketingSurface" /* 9400 */;
 import useSelectedDismissibleContent from "useSelectedDismissibleContent" /* 9562 */;
-import ReferralProgramUtils from "ReferralProgramUtils" /* 13923 */;
+import ReferralProgramUtils from "ReferralProgramUtils" /* 13924 */;
 import _modDef16495 from "module_16495" /* 16495 */;
 import PremiumTabBadgeCopy from "PremiumTabBadgeCopy" /* 16496 */;
 import _slicedToArray from "module_32" /* 32 */;

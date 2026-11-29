@@ -1,6 +1,6 @@
-// === Module 17897: BoostProgressBarCoachmark ===
+// === Module 17905: BoostProgressBarCoachmark ===
 
-// Module 17897 (BoostProgressBarCoachmark)
+// Module 17905 (BoostProgressBarCoachmark)
 import util from "util" /* 1112 */;
 import _modDef2879 from "module_2879" /* 2879 */;
 import GuildSettingsActionCreatorsDefault from "GuildSettingsActionCreators" /* 8574 */;

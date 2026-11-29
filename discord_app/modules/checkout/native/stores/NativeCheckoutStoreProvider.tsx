@@ -162,10 +162,10 @@ export default function NativeCheckoutStoreProviderWrapper(orderRequired) {
       v2(closure_129_2);
     }
     closure_1_10(false);
-    yield "HermesInternal";
+    yield "JSON";
     paymentGateway = tmp2;
     ({ orderLineItems: closure_129_0, subscriptionFacet: closure_129_1 } = closure_0);
-    return "Path";
+    return "formatToPlainString";
   });
   items = [paymentGateway, onOrderCreated, isGift, mobileStoreFront, initialExternalGatewayFacet];
   callback = obj.useCallback(function() {

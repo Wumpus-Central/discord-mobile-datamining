@@ -1,6 +1,6 @@
-// === Module 18505: ConjureSettingsSheet ===
+// === Module 18513: ConjureSettingsSheet ===
 
-// Module 18505 (ConjureSettingsSheet)
+// Module 18513 (ConjureSettingsSheet)
 import nativeDefault from "native" /* 575 */;
 import _modDef4245 from "module_4245" /* 4245 */;
 import ActionSheetActionCreators from "ActionSheetActionCreators" /* 5257 */;
@@ -218,7 +218,7 @@ class ConjureSettingsSheet {
           const obj3 = { value, done: true };
           return obj3;
         } else {
-          return { value: "HermesInternal", done: null };
+          return { value: "JSON", done: "JSON" };
         }
       } else {
         try {

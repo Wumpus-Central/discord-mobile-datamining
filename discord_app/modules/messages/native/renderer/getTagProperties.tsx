@@ -1,12 +1,12 @@
-// === Module 14419: getTagProperties ===
+// === Module 14420: getTagProperties ===
 
-// Module 14419 (getTagProperties)
+// Module 14420 (getTagProperties)
 import _mod17 from "module_17" /* 17 */;
 import util from "util" /* 1112 */;
 import MessageConstants from "MessageConstants" /* 5048 */;
-import isCrosspostDefault from "isCrosspost" /* 12199 */;
-import PublicGuildsUtils from "PublicGuildsUtils" /* 12200 */;
-import _modDef14420 from "module_14420" /* 14420 */;
+import isCrosspostDefault from "isCrosspost" /* 12200 */;
+import PublicGuildsUtils from "PublicGuildsUtils" /* 12201 */;
+import _modDef14421 from "module_14421" /* 14421 */;
 import size from "module_2" /* 2 */;
 
 const Image = _mod17.Image;
@@ -35,7 +35,7 @@ export default function getTagProperties(arg0) {
           const intl = util.intl;
           let uri;
           if (isVerifiedBotResult) {
-            uri = Image.resolveAssetSource(_modDef14420).uri;
+            uri = Image.resolveAssetSource(_modDef14421).uri;
           }
           flag = isVerifiedBotResult;
           stringResult = intl.string(util.t["9RNkeF"]);
@@ -62,7 +62,7 @@ export default function getTagProperties(arg0) {
         const intl6 = util.intl;
         stringResult2 = intl6.string(util.t.fyE8sH);
       }
-      const obj2 = { tagText: stringResult, tagAccessibilityLabel: null, tagVerified: flag, tagTextColor: "Boolean", tagBackgroundColor: "__workletHash", tagType: SYSTEM_DM_TAG_SYSTEM_TYPE, tagIconUrl: tmp5, opTagText: stringResult2, opTagTextColor: 7422007, opTagBackgroundColor: 1090519040 };
+      const obj2 = { tagText: stringResult, tagAccessibilityLabel: null, tagVerified: flag, tagTextColor: "Boolean", tagBackgroundColor: "JSON", tagType: SYSTEM_DM_TAG_SYSTEM_TYPE, tagIconUrl: tmp5, opTagText: stringResult2, opTagTextColor: "NitroGem12", opTagBackgroundColor: "lottie" };
       ({ opTagTextColor: obj3.opTagTextColor, opTagBackgroundColor: obj3.opTagBackgroundColor } = colors);
       return obj2;
     } else {

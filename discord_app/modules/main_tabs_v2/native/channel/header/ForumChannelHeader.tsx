@@ -1,8 +1,8 @@
-// === Module 14102: ForumChannelHeader ===
+// === Module 14103: ForumChannelHeader ===
 
-// Module 14102 (ForumChannelHeader)
-import ForumChannelSearch from "ForumChannelSearch" /* 14088 */;
-import GuildChannelHeaderDefault from "GuildChannelHeader" /* 14103 */;
+// Module 14103 (ForumChannelHeader)
+import ForumChannelSearch from "ForumChannelSearch" /* 14089 */;
+import GuildChannelHeaderDefault from "GuildChannelHeader" /* 14104 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;

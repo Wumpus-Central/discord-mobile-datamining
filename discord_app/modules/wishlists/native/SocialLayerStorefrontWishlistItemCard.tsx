@@ -1,12 +1,12 @@
-// === Module 11677: SocialLayerStorefrontWishlistItemCard ===
+// === Module 11679: SocialLayerStorefrontWishlistItemCard ===
 
-// Module 11677 (SocialLayerStorefrontWishlistItemCard)
+// Module 11679 (SocialLayerStorefrontWishlistItemCard)
 import nativeDefault from "native" /* 575 */;
 import FastImageDefault from "FastImage" /* 5730 */;
-import SlayerStorefrontItemCardDefault from "SlayerStorefrontItemCard" /* 11173 */;
+import SlayerStorefrontItemCardDefault from "SlayerStorefrontItemCard" /* 11174 */;
 import noop from "module_19" /* 19 */;
 import ApplicationStore from "ApplicationStore" /* 2165 */;
-import SentGiftsStore from "SentGiftsStore" /* 11675 */;
+import SentGiftsStore from "SentGiftsStore" /* 11677 */;
 
 const require = fn;
 const jsxProd = fn(21);
@@ -15,7 +15,7 @@ const createStyles = fn(5043);
 let obj2 = { applicationIcon: null, nestedCard: null };
 let size = { position: "absolute", top: nativeDefault.space.PX_8, left: nativeDefault.space.PX_8, width: 24, height: 24, borderRadius: nativeDefault.radii.sm, zIndex: 1 };
 obj2.applicationIcon = size;
-let obj3 = { shadowColor: "Array", shadowOffset: { width: 0, height: 0 }, shadowOpacity: 0, shadowRadius: 0, elevation: "visible", overflow: null, borderRadius: nativeDefault.radii.none };
+let obj3 = { shadowColor: "t", shadowOffset: { width: 0, height: 0 }, shadowOpacity: 0, shadowRadius: 0, elevation: "visible", overflow: null, borderRadius: nativeDefault.radii.none };
 obj2.nestedCard = obj3;
 let closure_9 = createStyles.createStyles(obj2);
 size = fn(2);

@@ -1,6 +1,6 @@
-// === Module 10250: allowPopups ===
+// === Module 10251: allowPopups ===
 
-// Module 10250 (allowPopups)
+// Module 10251 (allowPopups)
 import Constants from "Constants" /* 2145 */;
 import size from "module_2" /* 2 */;
 

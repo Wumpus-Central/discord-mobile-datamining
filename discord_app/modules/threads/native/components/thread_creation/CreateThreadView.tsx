@@ -1,13 +1,13 @@
-// === Module 18924: CreateThreadView ===
+// === Module 18936: CreateThreadView ===
 
-// Module 18924 (CreateThreadView)
+// Module 18936 (CreateThreadView)
 import nativeDefault from "native" /* 575 */;
 import router_utils from "router_utils" /* 1098 */;
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1256 */;
 import Types from "Types" /* 5227 */;
 import AppAnalyticsUtils from "AppAnalyticsUtils" /* 6013 */;
 import DraftActionCreatorsDefault from "DraftActionCreators" /* 8180 */;
-import useCreateThreadViewPropsDefault from "useCreateThreadViewProps" /* 11822 */;
+import useCreateThreadViewPropsDefault from "useCreateThreadViewProps" /* 11824 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
@@ -73,7 +73,7 @@ function CreateThreadViewInner(screenIndex) {
   }
   obj4.location = str;
   obj4.onThreadCreated = callback;
-  const tmp12Result = parentChannel(10776)(obj4);
+  const tmp12Result = parentChannel(10777)(obj4);
   closure_129_6 = tmp12Result;
   _require = asyncGeneratorStep(async (arg0, arg1) => {
     closure_0 = arg0;
@@ -92,7 +92,7 @@ function CreateThreadViewInner(screenIndex) {
           const obj2 = { value, done: true };
           return obj2;
         } else {
-          return { value: "HermesInternal", done: null };
+          return { value: "JSON", done: "JSON" };
         }
       } else {
         try {
@@ -114,13 +114,13 @@ function CreateThreadViewInner(screenIndex) {
                 current(null);
                 c5 = 1;
                 if (null == parentMessageId.parentMessageId) {
-                  current(closure_0(18926).makeEmptyTitleError());
-                  const obj8 = closure_0(18926);
+                  current(closure_0(18938).makeEmptyTitleError());
+                  const obj8 = closure_0(18938);
                   closure_0(5228).dismissKeyboard();
                   tmp60.current = false;
                   c5 = 0;
                   c7 = 3;
-                  return { value: "HermesInternal", done: null };
+                  return { value: "JSON", done: "JSON" };
                 }
                 v2 = 2;
                 c7 = 1;
@@ -138,8 +138,8 @@ function CreateThreadViewInner(screenIndex) {
                 code = body.code;
               }
               if (code === constants.AUTOMOD_TITLE_BLOCKED) {
-                current(closure_0(18926).makeAutomodViolationError(closure_130_0.body, closure_0));
-                const obj5 = closure_0(18926);
+                current(closure_0(18938).makeAutomodViolationError(closure_130_0.body, closure_0));
+                const obj5 = closure_0(18938);
                 closure_0(5228).dismissKeyboard();
                 const obj6 = closure_0(5228);
               } else {
@@ -161,8 +161,8 @@ function CreateThreadViewInner(screenIndex) {
                   tmp23 = null != name;
                 }
                 if (tmp23) {
-                  current(closure_0(18926).makeApiNameRequiredError());
-                  const obj3 = closure_0(18926);
+                  current(closure_0(18938).makeApiNameRequiredError());
+                  const obj3 = closure_0(18938);
                   closure_0(5228).dismissKeyboard();
                   const obj4 = closure_0(5228);
                 }
@@ -209,13 +209,13 @@ function CreateThreadViewInner(screenIndex) {
     }
     return applyArgumentsResult;
   }, items2);
-  const tmp12 = parentChannel(10776);
+  const tmp12 = parentChannel(10777);
   const tmp11Result = parentChannel(6379);
   const tmp16 = parentChannel(1629)();
   const ref = noop.useRef(null);
   const ref1 = noop.useRef(null);
   let obj5 = { value: tmp11Result(parentChannel(6380).CREATE_THREAD).analyticsLocations, children: null };
-  const items3 = [closure_13(parentChannel(10592), { absolute: true }), ];
+  const items3 = [closure_13(parentChannel(10593), { absolute: true }), ];
   let obj6 = { style: null, children: null };
   const items4 = [tmp.container, { marginBottom: parentChannel(5618)({ isKeyboardAwareOnAndroid: false, includeKeyboardHeight: true }).insets.bottom - tmp16.bottom }];
   obj6.style = items4;
@@ -226,20 +226,20 @@ function CreateThreadViewInner(screenIndex) {
   const isForumLikeChannelResult = parentChannel.isForumLikeChannel();
   let obj7 = { style: tmp.expander };
   const tmp20 = null != threadSettingsDraft.parentMessageId;
-  const items6 = [closure_13(closure_6, { style: tmp.threadIconContainer, children: closure_13(require("ThreadIcon").ThreadIcon, { size: "lg" }) }), closure_13(parentChannel(18925), { ref: ref1, chatInputRef: ref, threadSettingsDraft, threadNameError: tmp6[0], optional: tmp20 }), ];
+  const items6 = [closure_13(closure_6, { style: tmp.threadIconContainer, children: closure_13(require("ThreadIcon").ThreadIcon, { size: "lg" }) }), closure_13(parentChannel(18937), { ref: ref1, chatInputRef: ref, threadSettingsDraft, threadNameError: tmp6[0], optional: tmp20 }), ];
   let tmp22Result = null;
   if (!isForumLikeChannelResult) {
     tmp22Result = null;
     if (null == threadSettingsDraft.parentMessageId) {
       tmp22Result = null;
-      if (privateThreadMode !== tmp2(10061).PrivateThreadMode.Disabled) {
+      if (privateThreadMode !== tmp2(10062).PrivateThreadMode.Disabled) {
         const obj12 = { style: tmp.optionPrivateThread, children: null };
-        const obj13 = { start: true, end: true, disabled: privateThreadMode !== tmp2(10061).PrivateThreadMode.Enabled, label: null, subLabel: null, value: null, onValueChange: null };
+        const obj13 = { start: true, end: true, disabled: privateThreadMode !== tmp2(10062).PrivateThreadMode.Enabled, label: null, subLabel: null, value: null, onValueChange: null };
         const intl = tmp2(1112).intl;
         obj13.label = intl.string(tmp2(1112).t.F1zyvU);
         const intl2 = tmp2(1112).intl;
         obj13.subLabel = intl2.string(tmp2(1112).t.Wy5RIQ);
-        obj13.value = tmp2(10061).getIsPrivate(threadSettingsDraft, privateThreadMode);
+        obj13.value = tmp2(10062).getIsPrivate(threadSettingsDraft, privateThreadMode);
         obj13.onValueChange = function onValueChange(isPrivate) {
           const parentChannelId = closure_0.parentChannelId;
           if (null != parentChannelId) {
@@ -249,7 +249,7 @@ function CreateThreadViewInner(screenIndex) {
         };
         obj12.children = closure_13(tmp2(7549).TableSwitchRow, obj13);
         tmp22Result = closure_13(closure_6, obj12);
-        const tmp2Result = tmp2(10061);
+        const tmp2Result = tmp2(10062);
       }
     }
   }
@@ -262,7 +262,7 @@ function CreateThreadViewInner(screenIndex) {
     const obj15 = { style: tmp.border };
     const items8 = [closure_13(closure_6, obj15), ];
     const obj16 = { channelId: parentChannel.id, messageId: threadSettingsDraft.parentMessageId };
-    items8[1] = closure_13(tmp2(18927).ThreadCreationStarterMessage, obj16);
+    items8[1] = closure_13(tmp2(18939).ThreadCreationStarterMessage, obj16);
     obj14.children = items8;
     tmp21Result = closure_14(closure_6, obj14);
   }
@@ -275,13 +275,13 @@ function CreateThreadViewInner(screenIndex) {
     const obj17 = { children: null };
     const obj18 = { style: tmp.typingWrapper, children: null };
     const obj19 = { channel: parentChannel, hasTypingText: false, slowmodeType: SlowmodeType.CreateThread };
-    obj18.children = closure_13(tmp11(12989), obj19);
+    obj18.children = closure_13(tmp11(12990), obj19);
     obj17.children = closure_13(closure_6, obj18);
     tmp22Result2 = closure_13(tmp2(5621).LayerScope, obj17);
   }
   items5[2] = tmp22Result2;
-  items5[3] = closure_13(parentChannel(12964), { ref, channel: parentChannel, onJumpToPresent, screenIndex: screenIndex.screenIndex, secondaryTextFieldRef: ref1, threadCreationCallback: callback1 });
-  items5[4] = closure_13(parentChannel(13649), { channelId: parentChannel.id });
+  items5[3] = closure_13(parentChannel(12965), { ref, channel: parentChannel, onJumpToPresent, screenIndex: screenIndex.screenIndex, secondaryTextFieldRef: ref1, threadCreationCallback: callback1 });
+  items5[4] = closure_13(parentChannel(13650), { channelId: parentChannel.id });
   obj6.children = items5;
   items3[1] = closure_14(closure_6, obj6);
   obj5.children = items3;

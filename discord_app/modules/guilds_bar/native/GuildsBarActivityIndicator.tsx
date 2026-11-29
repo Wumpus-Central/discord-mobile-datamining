@@ -1,6 +1,6 @@
-// === Module 18124: GuildsBarActivityIndicator ===
+// === Module 18132: GuildsBarActivityIndicator ===
 
-// Module 18124 (GuildsBarActivityIndicator)
+// Module 18132 (GuildsBarActivityIndicator)
 import nativeDefault from "native" /* 575 */;
 import native from "native" /* 1186 */;
 import useToken from "useToken" /* 5607 */;
@@ -12,12 +12,12 @@ import AppsIcon from "AppsIcon" /* 7172 */;
 import _modDef8107 from "module_8107" /* 8107 */;
 import _modDef8607 from "module_8607" /* 8607 */;
 import CalendarIcon from "CalendarIcon" /* 8609 */;
-import VideoIcon from "VideoIcon" /* 10640 */;
-import ScreenIcon from "ScreenIcon" /* 13364 */;
-import useGuildsBarGuildMediaStateDefault from "useGuildsBarGuildMediaState" /* 18123 */;
-import _modDef18125 from "module_18125" /* 18125 */;
-import _modDef18126 from "module_18126" /* 18126 */;
-import _modDef18127 from "module_18127" /* 18127 */;
+import VideoIcon from "VideoIcon" /* 10641 */;
+import ScreenIcon from "ScreenIcon" /* 13365 */;
+import useGuildsBarGuildMediaStateDefault from "useGuildsBarGuildMediaState" /* 18131 */;
+import _modDef18133 from "module_18133" /* 18133 */;
+import _modDef18134 from "module_18134" /* 18134 */;
+import _modDef18135 from "module_18135" /* 18135 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
@@ -29,13 +29,13 @@ function getMediaIcon(activeEvent) {
     const obj3 = { icon: StageIcon.StageIcon, source: _modDef8107 };
     tmp6 = obj3;
   } else if (tmp3) {
-    const obj4 = { icon: ScreenIcon.ScreenIcon, source: _modDef18125 };
+    const obj4 = { icon: ScreenIcon.ScreenIcon, source: _modDef18133 };
     tmp6 = obj4;
   } else if (tmp2) {
-    const obj5 = { icon: VideoIcon.VideoIcon, source: _modDef18126 };
+    const obj5 = { icon: VideoIcon.VideoIcon, source: _modDef18134 };
     tmp6 = obj5;
   } else if (tmp) {
-    const obj6 = { icon: VoiceNormalIcon.VoiceNormalIcon, source: _modDef18127 };
+    const obj6 = { icon: VoiceNormalIcon.VoiceNormalIcon, source: _modDef18135 };
     tmp6 = obj6;
   } else {
     tmp6 = null;

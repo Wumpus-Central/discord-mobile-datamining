@@ -1,6 +1,6 @@
-// === Module 11382: ActivityEmoji ===
+// === Module 11383: ActivityEmoji ===
 
-// Module 11382 (ActivityEmoji)
+// Module 11383 (ActivityEmoji)
 import AvatarUtilsDefault from "AvatarUtils" /* 1413 */;
 import EmojiDefault from "Emoji" /* 7488 */;
 import noop from "module_19" /* 19 */;

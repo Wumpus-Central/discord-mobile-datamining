@@ -1,6 +1,6 @@
-// === Module 10770: ForumComposer ===
+// === Module 10771: ForumComposer ===
 
-// Module 10770 (ForumComposer)
+// Module 10771 (ForumComposer)
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1112 */;
 import PlatformUtils from "PlatformUtils" /* 1379 */;
@@ -17,13 +17,13 @@ import Tracking from "Tracking" /* 8116 */;
 import DraftActionCreatorsDefault from "DraftActionCreators" /* 8180 */;
 import MessageParser from "MessageParser" /* 8345 */;
 import sanitizeThreadNameDefault from "sanitizeThreadName" /* 8534 */;
-import useFocusHandlers from "useFocusHandlers" /* 10787 */;
-import ForumGuidelinesActionSheet from "ForumGuidelinesActionSheet" /* 10795 */;
-import openExpressionPickerActionSheet from "openExpressionPickerActionSheet" /* 10799 */;
-import DismissibleActionSheet from "DismissibleActionSheet" /* 11077 */;
-import TagIcon from "TagIcon" /* 11078 */;
-import ImageCarouselDefault from "ImageCarousel" /* 11084 */;
-import MediaKeyboardUtils from "MediaKeyboardUtils" /* 11088 */;
+import useFocusHandlers from "useFocusHandlers" /* 10788 */;
+import ForumGuidelinesActionSheet from "ForumGuidelinesActionSheet" /* 10796 */;
+import openExpressionPickerActionSheet from "openExpressionPickerActionSheet" /* 10800 */;
+import DismissibleActionSheet from "DismissibleActionSheet" /* 11078 */;
+import TagIcon from "TagIcon" /* 11079 */;
+import ImageCarouselDefault from "ImageCarousel" /* 11085 */;
+import MediaKeyboardUtils from "MediaKeyboardUtils" /* 11089 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
@@ -122,7 +122,7 @@ function ActionBar(channel) {
       const items5 = [, ];
       ({ actionButton: arr9[0], mediaButton: arr9[1] } = tmp);
       obj6.style = items5;
-      obj6.IconComponent = tmp2(11078).TagIcon;
+      obj6.IconComponent = tmp2(11079).TagIcon;
       obj6.onPress = function handlePressTagsButton() {
         timestampProducer.dismiss();
         const obj2 = {
@@ -148,12 +148,12 @@ function ActionBar(channel) {
           }
           tmp4 = closure_1_7 !== channel(1627).KeyboardTypes.SYSTEM && closure_1_7 !== channel(1627).KeyboardTypes.EXPRESSION;
         };
-        obj.openLazy(asyncRequireImpl(11707, dependencyMap.paths), "ForumPostTagsActionSheet", obj2);
+        obj.openLazy(asyncRequireImpl(11709, dependencyMap.paths), "ForumPostTagsActionSheet", obj2);
       };
       tmp10 = closure_29(tmp2(7751).HeaderActionButton, obj6);
     }
     items4[1] = tmp10;
-    let tmp18 = lastInput === tmp2(10787).PostComposerInputs.CONTENT;
+    let tmp18 = lastInput === tmp2(10788).PostComposerInputs.CONTENT;
     if (tmp18) {
       const obj7 = { accessibilityLabel: null, style: null, IconComponent: null, onPress: null, foregroundRipple: true };
       const intl3 = tmp2(1112).intl;
@@ -199,7 +199,7 @@ function ActionBar(channel) {
     ({ actionButton: arr7[0], mediaButton: arr7[1] } = tmp);
     obj11.style = items6;
     if (tmp8) {
-      let ImageIcon = tmp2(11705).KeyboardIcon;
+      let ImageIcon = tmp2(11707).KeyboardIcon;
     } else {
       ImageIcon = tmp2(7153).ImageIcon;
     }
@@ -515,7 +515,7 @@ export default function ForumComposer(parentChannel) {
           const obj2 = { value, done: true };
           return obj2;
         } else {
-          return { value: "HermesInternal", done: null };
+          return { value: "JSON", done: "JSON" };
         }
       } else {
         try {
@@ -658,7 +658,7 @@ export default function ForumComposer(parentChannel) {
         const obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "HermesInternal", done: null };
+        return { value: "JSON", done: "JSON" };
       }
     } else {
       try {
@@ -679,7 +679,7 @@ export default function ForumComposer(parentChannel) {
             let content;
             c5 = 1;
             c6 = 1;
-            return { value: "Path", done: true };
+            return { value: "formatToPlainString", done: true };
           }
         } else {
           if (1 === tmp8) {

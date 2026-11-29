@@ -1,13 +1,13 @@
-// === Module 17856: VoiceUsers ===
+// === Module 17864: VoiceUsers ===
 
-// Module 17856 (VoiceUsers)
+// Module 17864 (VoiceUsers)
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1112 */;
 import Text_Text from "Text/Text" /* 5634 */;
 import useScaledTextLineHeight from "useScaledTextLineHeight" /* 6124 */;
 import useIsUsingClientThemeDefault from "useIsUsingClientTheme" /* 9015 */;
-import ChannelListLayout from "ChannelListLayout" /* 10644 */;
-import HeadphonesIcon from "HeadphonesIcon" /* 13525 */;
+import ChannelListLayout from "ChannelListLayout" /* 10645 */;
+import HeadphonesIcon from "HeadphonesIcon" /* 13526 */;
 import noop from "module_19" /* 19 */;
 import GuildMemberStore from "GuildMemberStore" /* 4955 */;
 
@@ -87,7 +87,7 @@ let closure_12 = noop.memo(function VoiceStateUserItem(voiceState) {
   obj7.sessionId = result.sessionId;
   obj7.channel = channel;
   obj7.isGuest = isGuest;
-  obj4.children = closure_6(tmp(17857), obj7, user.id);
+  obj4.children = closure_6(tmp(17865), obj7, user.id);
   return closure_6(View, obj4);
 });
 const size = fn(2);

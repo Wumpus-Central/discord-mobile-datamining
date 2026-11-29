@@ -1,6 +1,6 @@
-// === Module 13501: useBoostToUnlockFeaturedPowerup ===
+// === Module 13502: useBoostToUnlockFeaturedPowerup ===
 
-// Module 13501 (useBoostToUnlockFeaturedPowerup)
+// Module 13502 (useBoostToUnlockFeaturedPowerup)
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
 import GuildStore from "GuildStore" /* 4914 */;

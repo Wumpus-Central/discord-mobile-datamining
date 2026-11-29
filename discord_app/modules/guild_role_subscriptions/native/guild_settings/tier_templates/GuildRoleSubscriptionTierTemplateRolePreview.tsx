@@ -1,6 +1,6 @@
-// === Module 20330: GuildRoleSubscriptionTierTemplateRolePreview ===
+// === Module 20339: GuildRoleSubscriptionTierTemplateRolePreview ===
 
-// Module 20330 (GuildRoleSubscriptionTierTemplateRolePreview)
+// Module 20339 (GuildRoleSubscriptionTierTemplateRolePreview)
 import useStateFromStores from "useStateFromStores" /* 563 */;
 import nativeDefault from "native" /* 575 */;
 import utils_ColorUtilsAll from "utils/ColorUtils" /* 1089 */;

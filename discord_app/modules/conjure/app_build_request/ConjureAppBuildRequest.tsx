@@ -1,12 +1,12 @@
-// === Module 18666: ConjureAppBuildRequest ===
+// === Module 18674: ConjureAppBuildRequest ===
 
-// Module 18666 (ConjureAppBuildRequest)
+// Module 18674 (ConjureAppBuildRequest)
 import util from "util" /* 1112 */;
 import _modDef4245 from "module_4245" /* 4245 */;
-import createNonce from "createNonce" /* 10071 */;
-import conjureSendToProject from "conjureSendToProject" /* 11459 */;
-import conjureAttachmentDrafts from "conjureAttachmentDrafts" /* 18662 */;
-import useConjureProjectPickerOptionsDefault from "useConjureProjectPickerOptions" /* 18667 */;
+import createNonce from "createNonce" /* 10072 */;
+import conjureSendToProject from "conjureSendToProject" /* 11460 */;
+import conjureAttachmentDrafts from "conjureAttachmentDrafts" /* 18670 */;
+import useConjureProjectPickerOptionsDefault from "useConjureProjectPickerOptions" /* 18675 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
 import ConjureProjectStore from "ConjureProjectStore" /* 6934 */;

@@ -1,6 +1,6 @@
-// === Module 12508: TransferOwnership ===
+// === Module 12509: TransferOwnership ===
 
-// Module 12508 (TransferOwnership)
+// Module 12509 (TransferOwnership)
 import nativeDefault from "native" /* 575 */;
 import native from "native" /* 1186 */;
 import Text_Text from "Text/Text" /* 5634 */;
@@ -13,7 +13,7 @@ import UserStore from "UserStore" /* 1387 */;
 require = fn;
 get_ActivityIndicator = fn(17);
 ({ View: closure_6, ScrollView: metroImportDefault } = get_ActivityIndicator);
-const TransferOwnershipConstants = fn(12507);
+const TransferOwnershipConstants = fn(12508);
 ({ TransferOwnershipModalScenes: closure_9, TransferOwnershipVerificationTypes: closure_10 } = TransferOwnershipConstants);
 const NOOP = fn(1071).NOOP;
 const jsxProd = fn(21);
@@ -53,7 +53,7 @@ export default function TransferOwnership(guild) {
         const obj3 = { value, done: true };
         return obj3;
       } else {
-        return { value: "HermesInternal", done: null };
+        return { value: "JSON", done: "JSON" };
       }
     } else {
       try {
@@ -82,8 +82,8 @@ export default function TransferOwnership(guild) {
             }
             const obj4 = v1(8574);
             v1(8574).transferOwnership(user.id, id.id, MFA).then(() => {
-              v1(12505).close();
-              const obj = v1(12505);
+              v1(12506).close();
+              const obj = v1(12506);
               v1(8574).close();
               const obj2 = v1(8574);
               const result = closure_1_0(5724).showTransferOwnershipSuccess();
@@ -161,14 +161,14 @@ export default function TransferOwnership(guild) {
   const obj9 = { source: null, style: null };
   const obj7 = { paddingTop: toUser(575).space.PX_16, paddingHorizontal: token };
   const tmp12 = c7;
-  obj9.source = toUser(12509);
+  obj9.source = toUser(12510);
   obj9.style = tmp5.arrow;
   const items1 = [closure_12(toUser(5730), obj9), , , ];
   const obj10 = { style: tmp5.avatarsWrapper, children: null };
   const tmp15 = toUser(5730);
   const items2 = [closure_12(guild(1186).Avatar, { user: stateFromStores, guildId: guild.id, size: guild(1186).AvatarSizes.XXLARGE }), ];
   const obj12 = { style: tmp5.avatarFauxBorder, children: null };
-  const obj13 = { user: toUser, guildId: "r", size: guild(1186).AvatarSizes.XXLARGE, style: tmp5.otherUserAvatar };
+  const obj13 = { user: toUser, guildId: "isArray", size: guild(1186).AvatarSizes.XXLARGE, style: tmp5.otherUserAvatar };
   obj12.children = closure_12(guild(1186).Avatar, obj13);
   items2[1] = closure_12(nickname, obj12);
   obj10.children = items2;

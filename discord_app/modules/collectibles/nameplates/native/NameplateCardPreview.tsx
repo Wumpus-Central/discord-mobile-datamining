@@ -1,6 +1,6 @@
-// === Module 11172: NameplateCardPreview ===
+// === Module 11173: NameplateCardPreview ===
 
-// Module 11172 (NameplateCardPreview)
+// Module 11173 (NameplateCardPreview)
 import _mod17 from "module_17" /* 17 */;
 import _modDef38 from "module_38" /* 38 */;
 import nativeDefault from "native" /* 575 */;

@@ -1,6 +1,6 @@
-// === Module 11814: GestureConstants ===
+// === Module 11816: GestureConstants ===
 
-// Module 11814 (GestureConstants)
+// Module 11816 (GestureConstants)
 import _mod1654 from "module_1654" /* 1654 */;
 import size from "module_2" /* 2 */;
 

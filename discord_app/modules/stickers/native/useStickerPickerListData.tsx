@@ -1,14 +1,14 @@
-// === Module 10862: useStickerPickerListData ===
+// === Module 10863: useStickerPickerListData ===
 
-// Module 10862 (useStickerPickerListData)
+// Module 10863 (useStickerPickerListData)
 import applyDefault from "apply" /* 12 */;
 import StickersTypes from "StickersTypes" /* 6780 */;
 import age_gate_AgeGateUtils from "age_gate/AgeGateUtils" /* 9586 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
-let useStickerPickerStore = fn(10835).useStickerPickerStore;
-const StickerPickerConstants = fn(10801);
+let useStickerPickerStore = fn(10836).useStickerPickerStore;
+const StickerPickerConstants = fn(10802);
 ({ MIN_MARGIN: hasOwnProperty, ROW_HEIGHT: closure_6, STICKER_SIZE: metroImportDefault, LABEL_HEIGHT } = StickerPickerConstants);
 const StickerPickerSectionType = { STICKERS: 0, [0]: "STICKERS", NSFW: 1, [1]: "NSFW" };
 let closure_9 = LABEL_HEIGHT + 2 * fn(1227).PADDING_VERTICAL;

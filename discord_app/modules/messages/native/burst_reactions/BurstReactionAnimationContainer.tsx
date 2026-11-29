@@ -1,10 +1,10 @@
-// === Module 19275: BurstReactionAnimationContainer ===
+// === Module 19286: BurstReactionAnimationContainer ===
 
-// Module 19275 (BurstReactionAnimationContainer)
+// Module 19286 (BurstReactionAnimationContainer)
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import nativeDefault from "native" /* 575 */;
 import native from "native" /* 5104 */;
-import SelectedDismissibleContentDefault from "SelectedDismissibleContent" /* 11076 */;
+import SelectedDismissibleContentDefault from "SelectedDismissibleContent" /* 11077 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
 

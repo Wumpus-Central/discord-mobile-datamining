@@ -1,9 +1,9 @@
-// === Module 11418: ModalStackNavigator ===
+// === Module 11419: ModalStackNavigator ===
 
-// Module 11418 (ModalStackNavigator)
+// Module 11419 (ModalStackNavigator)
 import Navigator from "Navigator" /* 7355 */;
 import HeaderShared from "HeaderShared" /* 9005 */;
-import getNavigationModalPresentationDefault from "getNavigationModalPresentation" /* 11419 */;
+import getNavigationModalPresentationDefault from "getNavigationModalPresentation" /* 11420 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;

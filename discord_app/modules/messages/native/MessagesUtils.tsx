@@ -36,12 +36,12 @@ import MessageActionCreatorsDefault from "MessageActionCreators" /* 8245 */;
 import ExplicitMediaRedactionModels from "ExplicitMediaRedactionModels" /* 8817 */;
 import ReactionActionCreators from "ReactionActionCreators" /* 9092 */;
 import reactions_ReactionUtils from "reactions/ReactionUtils" /* 9093 */;
-import QuestActionCreators from "QuestActionCreators" /* 9895 */;
-import PopularMusicSystemMessageTypes from "PopularMusicSystemMessageTypes" /* 10615 */;
-import MessageImpressionAnalyticsHelpers from "MessageImpressionAnalyticsHelpers" /* 11988 */;
-import NativeChatUtilsDefault from "NativeChatUtils" /* 12016 */;
-import computeScrollData from "computeScrollData" /* 12022 */;
-import MediaPlaybackFacts from "MediaPlaybackFacts" /* 14069 */;
+import QuestActionCreators from "QuestActionCreators" /* 9896 */;
+import PopularMusicSystemMessageTypes from "PopularMusicSystemMessageTypes" /* 10616 */;
+import MessageImpressionAnalyticsHelpers from "MessageImpressionAnalyticsHelpers" /* 11990 */;
+import NativeChatUtilsDefault from "NativeChatUtils" /* 12018 */;
+import computeScrollData from "computeScrollData" /* 12024 */;
+import MediaPlaybackFacts from "MediaPlaybackFacts" /* 14070 */;
 import _slicedToArray from "module_32" /* 32 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import ReferencedMessageStore from "ReferencedMessageStore" /* 8302 */;
@@ -122,7 +122,7 @@ let closure_24 = async function _handleTapNavBar(arg0) {
       const obj3 = { value, done: true };
       return obj3;
     } else {
-      return { value: "HermesInternal", done: null };
+      return { value: "JSON", done: "JSON" };
     }
   } else {
     try {
@@ -157,7 +157,7 @@ let closure_24 = async function _handleTapNavBar(arg0) {
                 const findMessageIndexResult = findMessageIndex(SnowflakeUtilsDefault.castChannelIdAsMessageId(channel.id));
                 if (null == findMessageIndexResult) {
                   c3 = 3;
-                  return { value: "HermesInternal", done: null };
+                  return { value: "JSON", done: "JSON" };
                 } else {
                   const obj8 = { animated: !useReducedMotion };
                   NativeChatUtilsDefault.scrollTo(chatRef.current, findMessageIndexResult, obj8);
@@ -271,7 +271,7 @@ export function getLongPressSelectedMedia(message, mediaIndex, mediaType, tmpRes
     } else {
       if (tmp8.type === constants4.IMAGE) {
         if (null != tmp8.url) {
-          const obj3 = { sourceType: "embed", source: tmp8, mediaType: "image", mediaUrl: tmp8.url, contentType: "Array" };
+          const obj3 = { sourceType: "embed", source: tmp8, mediaType: "image", mediaUrl: tmp8.url, contentType: "t" };
           return obj3;
         }
       }

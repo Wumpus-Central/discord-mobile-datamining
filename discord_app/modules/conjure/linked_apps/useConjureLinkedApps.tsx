@@ -1,6 +1,6 @@
-// === Module 18553: useConjureLinkedApps ===
+// === Module 18554: useConjureLinkedApps ===
 
-// Module 18553 (useConjureLinkedApps)
+// Module 18554 (useConjureLinkedApps)
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
@@ -78,7 +78,7 @@ export default function useConjureLinkedApps(projectId, arg1) {
         } else {
           c2 = 0;
           c4 = 3;
-          return { value: "HermesInternal", done: null };
+          return { value: "JSON", done: "JSON" };
         }
       }
       return value;
@@ -197,7 +197,7 @@ export default function useConjureLinkedApps(projectId, arg1) {
           return tmp;
         }));
       }
-      await "HermesInternal";
+      await "JSON";
       if (ref.current === closure_0) {
         closure_1_7(true);
       }
@@ -225,7 +225,7 @@ export default function useConjureLinkedApps(projectId, arg1) {
       closure_1_8(true);
       v0((arr) => arr.filter((project_id) => project_id.project_id !== closure_1_0));
     }
-    await "HermesInternal";
+    await "JSON";
     v0 = 0;
     if (ref.current === current) {
       closure_1_7(true);

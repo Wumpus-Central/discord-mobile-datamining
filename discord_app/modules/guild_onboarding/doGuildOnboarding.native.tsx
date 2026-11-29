@@ -1,6 +1,7 @@
 // === Module 7450: doGuildOnboarding ===
 
 // Module 7450 (doGuildOnboarding)
+import AssetJsonUtils from "AssetJsonUtils" /* 1116 */;
 import AvatarUtilsDefault from "AvatarUtils" /* 1413 */;
 import getDevicePixelRatioDefault from "getDevicePixelRatio" /* 2023 */;
 import NativeImageManagerModuleDefault from "NativeImageManagerModule" /* 2024 */;
@@ -15,18 +16,18 @@ import GuildOnboardingStore from "GuildOnboardingStore" /* 7451 */;
 
 require = fn;
 function getBaseAnimationData() {
-  return JSON.parse(JSON.stringify(_mod7453));
+  return JSON.parse(JSON.stringify(AssetJsonUtils.loadLottieJson(_mod7453)));
 }
 let closure_14 = async function _doGuildOnboarding(arg0) {
   let guildId = arg0;
   c5 = 0;
   c6 = 0;
   let iter = (async (arg0) => {
-    closure_131_1(closure_131_2[8]).hideActionSheet();
-    closure_131_1(closure_131_2[8]);
-    closure_131_1(closure_131_2[9]).popAll();
+    closure_131_1(closure_131_2[9]).hideActionSheet();
     closure_131_1(closure_131_2[9]);
-    await closure_131_0(closure_131_2[10]).waitForGuild(guildId2);
+    closure_131_1(closure_131_2[10]).popAll();
+    closure_131_1(closure_131_2[10]);
+    await closure_131_0(closure_131_2[11]).waitForGuild(guildId2);
     if (2 === tmp5) {
       if (arg0 === 1) {
         c6 = 3;
@@ -45,7 +46,7 @@ let closure_14 = async function _doGuildOnboarding(arg0) {
         if (hasItem) {
           c5 = 3;
           c6 = 1;
-          return { value: closure_131_0(closure_131_2[11]).maybeFetchOnboardingPrompts(guildId2), done: false };
+          return { value: closure_131_0(closure_131_2[12]).maybeFetchOnboardingPrompts(guildId2), done: false };
         }
       }
     } else if (3 === tmp5) {
@@ -94,10 +95,10 @@ let closure_14 = async function _doGuildOnboarding(arg0) {
       c6 = 3;
       return { value, done: true };
     }
-    await "HermesInternal";
+    await "JSON";
     closure_3 = tmp2;
     guildId2 = guildId.guildId;
-    return "Path";
+    return "formatToPlainString";
   })();
   iter.next();
   return iter;
@@ -113,7 +114,7 @@ let closure_15 = async function _fetchLandingAsset(arg0) {
       const obj2 = { value, done: true };
       return obj2;
     } else {
-      return { value: "HermesInternal", done: null };
+      return { value: "JSON", done: "JSON" };
     }
   } else {
     try {
@@ -165,7 +166,7 @@ let closure_15 = async function _fetchLandingAsset(arg0) {
           closure_129_1 = value;
           c4 = 3;
           c5 = 1;
-          const obj9 = { value: closure_130_1(closure_130_2[14]).getDominantColors(closure_129_0), done: false };
+          const obj9 = { value: closure_130_1(closure_130_2[15]).getDominantColors(closure_129_0), done: false };
           return obj9;
         }
       } else if (arg0 === 1) {
@@ -183,7 +184,7 @@ let closure_15 = async function _fetchLandingAsset(arg0) {
         closure_129_5 = closure_129_3[1];
         closure_129_6 = closure_129_3[2];
         const _HermesInternal = HermesInternal;
-        const tmp31 = closure_130_1(closure_130_2[15]);
+        const tmp31 = closure_130_1(closure_130_2[16]);
         items = [closure_129_4, closure_129_5, closure_129_6];
         c3 = 0;
         c5 = 3;
@@ -235,8 +236,8 @@ function openAndWaitForOnboarding(guildId) {
       isFirstOpen: true
     }, closure_8).then(() => {
       if (guildId.getGuildId() !== closure_1_0) {
-        closure_0(dependencyMap[20]).transitionTo(closure_2_10.CHANNEL(tmp));
-        const obj = closure_0(dependencyMap[20]);
+        closure_0(dependencyMap[21]).transitionTo(closure_2_10.CHANNEL(tmp));
+        const obj = closure_0(dependencyMap[21]);
       }
     });
     const pushLazyResult = ModalActionCreatorsDefault.pushLazy(asyncRequireImpl(7478, dependencyMap.paths), {

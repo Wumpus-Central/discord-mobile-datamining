@@ -1,10 +1,10 @@
-// === Module 19931: editorUtils ===
+// === Module 19940: editorUtils ===
 
-// Module 19931 (editorUtils)
+// Module 19940 (editorUtils)
 import HTTPUtils from "HTTPUtils" /* 1285 */;
 import V6OrEarlierAPIError from "V6OrEarlierAPIError" /* 5792 */;
 import GuildSpaceTypes from "GuildSpaceTypes" /* 7586 */;
-import guildSpaceWidgetLayout from "guildSpaceWidgetLayout" /* 19932 */;
+import guildSpaceWidgetLayout from "guildSpaceWidgetLayout" /* 19941 */;
 import _slicedToArray from "module_32" /* 32 */;
 
 require = fn;

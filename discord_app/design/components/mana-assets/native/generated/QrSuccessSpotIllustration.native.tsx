@@ -1,19 +1,19 @@
-// === Module 15279: QrSuccessSpotIllustration ===
+// === Module 15280: QrSuccessSpotIllustration ===
 
-// Module 15279 (QrSuccessSpotIllustration)
+// Module 15280 (QrSuccessSpotIllustration)
 import assetHelpers from "assetHelpers" /* 7261 */;
-import _modDef15280 from "module_15280" /* 15280 */;
 import _modDef15281 from "module_15281" /* 15281 */;
 import _modDef15282 from "module_15282" /* 15282 */;
+import _modDef15283 from "module_15283" /* 15283 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
 const jsx = fn(21).jsx;
-let obj = { 1: null, 2: { uri: _modDef15280 }, 3: null };
-let obj2 = { uri: _modDef15280 };
-obj[2] = { uri: _modDef15281 };
-const obj3 = { uri: _modDef15281 };
-obj[3] = { uri: _modDef15282 };
+let obj = { 1: null, 2: { uri: _modDef15281 }, 3: null };
+let obj2 = { uri: _modDef15281 };
+obj[2] = { uri: _modDef15282 };
+const obj3 = { uri: _modDef15282 };
+obj[3] = { uri: _modDef15283 };
 let size = fn(2);
 const result = size.fileFinishedImporting("design/components/mana-assets/native/generated/QrSuccessSpotIllustration.native.tsx");
 

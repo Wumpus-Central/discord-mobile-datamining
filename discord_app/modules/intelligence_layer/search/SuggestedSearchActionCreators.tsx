@@ -1,11 +1,11 @@
-// === Module 13341: SuggestedSearchActionCreators ===
+// === Module 13342: SuggestedSearchActionCreators ===
 
-// Module 13341 (SuggestedSearchActionCreators)
+// Module 13342 (SuggestedSearchActionCreators)
 import BackoffDefault from "Backoff" /* 559 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
-import SmartSearchExperiments from "SmartSearchExperiments" /* 13340 */;
+import SmartSearchExperiments from "SmartSearchExperiments" /* 13341 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
-import SuggestedSearchStore from "SuggestedSearchStore" /* 13295 */;
+import SuggestedSearchStore from "SuggestedSearchStore" /* 13296 */;
 
 require = fn;
 function canFetchSuggestedSearches(guildId) {
@@ -41,7 +41,7 @@ let closure_11 = async function _performSuggestedSearchesFetch(arg0) {
       const obj3 = { value, done: true };
       return obj3;
     } else {
-      return { value: "HermesInternal", done: null };
+      return { value: "JSON", done: "JSON" };
     }
   } else {
     try {
@@ -73,7 +73,7 @@ let closure_11 = async function _performSuggestedSearchesFetch(arg0) {
           closure_132_8 = undefined;
           c8 = 1;
           c9 = 1;
-          return { value: "Path", done: true };
+          return { value: "formatToPlainString", done: true };
         }
       } else if (1 === tmp7) {
         if (arg0 === 1) {
@@ -175,7 +175,7 @@ let closure_12 = async function _fetchInitialSuggestedSearches(arg0) {
       const obj2 = { value, done: true };
       return obj2;
     } else {
-      return { value: "HermesInternal", done: null };
+      return { value: "JSON", done: "JSON" };
     }
   } else {
     try {
@@ -205,14 +205,14 @@ let closure_12 = async function _fetchInitialSuggestedSearches(arg0) {
         return obj;
       }
       c2 = 3;
-      return { value: "HermesInternal", done: null };
+      return { value: "JSON", done: "JSON" };
     } catch (tmp10) {
       c2 = tmp;
       throw tmp10;
     }
   }
 };
-const SmartSearchConstants = fn(13296);
+const SmartSearchConstants = fn(13297);
 ({ SUGGESTED_SEARCHES_REQUEST_LIMIT: hasOwnProperty, SUGGESTED_SEARCHES_RETRY_MIN_MS, SUGGESTED_SEARCHES_RETRY_MAX_MS } = SmartSearchConstants);
 const Constants = fn(1071);
 ({ Endpoints: closure_6, NOOP: metroImportDefault } = Constants);

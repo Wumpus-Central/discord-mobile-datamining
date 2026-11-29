@@ -1,9 +1,9 @@
-// === Module 12400: socialLayerStorefrontEmbedTap ===
+// === Module 12401: socialLayerStorefrontEmbedTap ===
 
-// Module 12400 (socialLayerStorefrontEmbedTap)
+// Module 12401 (socialLayerStorefrontEmbedTap)
 import storefrontCodedLink from "storefrontCodedLink" /* 5786 */;
-import SocialLayerStorefrontMobileEmbedExperiment from "SocialLayerStorefrontMobileEmbedExperiment" /* 11998 */;
-import SocialLayerStorefrontMobileMultiSkuEmbedExperiment from "SocialLayerStorefrontMobileMultiSkuEmbedExperiment" /* 11999 */;
+import SocialLayerStorefrontMobileEmbedExperiment from "SocialLayerStorefrontMobileEmbedExperiment" /* 12000 */;
+import SocialLayerStorefrontMobileMultiSkuEmbedExperiment from "SocialLayerStorefrontMobileMultiSkuEmbedExperiment" /* 12001 */;
 import _slicedToArray from "module_32" /* 32 */;
 
 require = fn;

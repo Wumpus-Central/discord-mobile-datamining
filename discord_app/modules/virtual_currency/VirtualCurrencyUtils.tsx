@@ -1,6 +1,6 @@
-// === Module 9896: VirtualCurrencyUtils ===
+// === Module 9897: VirtualCurrencyUtils ===
 
-// Module 9896 (VirtualCurrencyUtils)
+// Module 9897 (VirtualCurrencyUtils)
 import Constants from "Constants" /* 1071 */;
 import CollectiblesShopConstants from "CollectiblesShopConstants" /* 1073 */;
 import PremiumConstants from "PremiumConstants" /* 1389 */;

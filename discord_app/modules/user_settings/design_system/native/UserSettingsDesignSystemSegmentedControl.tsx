@@ -1,6 +1,6 @@
-// === Module 17435: UserSettingsDesignSystemSegmentedControl ===
+// === Module 17443: UserSettingsDesignSystemSegmentedControl ===
 
-// Module 17435 (UserSettingsDesignSystemSegmentedControl)
+// Module 17443 (UserSettingsDesignSystemSegmentedControl)
 import nativeDefault from "native" /* 575 */;
 import AccessibilityAnnouncer2 from "AccessibilityAnnouncer" /* 5052 */;
 import Text_Text from "Text/Text" /* 5634 */;
@@ -61,7 +61,7 @@ export default function UserSettingsDesignSystemSegmentedControl() {
   let obj2 = { children: null };
   let obj3 = { style: tmp5.container, ref, onLayout, children: null };
   const obj4 = { spacing: 24, children: null };
-  let items1 = [closure_8(first(8618).SegmentedControl, { state: segmentedControlState }), closure_8(first(13622).SegmentedControlPages, { state: segmentedControlState }), ];
+  let items1 = [closure_8(first(8618).SegmentedControl, { state: segmentedControlState }), closure_8(first(13623).SegmentedControlPages, { state: segmentedControlState }), ];
   const obj5 = { spacing: 8, direction: "horizontal", children: null };
   const items2 = [
     closure_8(first(5641).Button, {

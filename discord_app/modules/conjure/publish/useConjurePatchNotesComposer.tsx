@@ -1,8 +1,8 @@
-// === Module 18731: useConjurePatchNotesComposer ===
+// === Module 18739: useConjurePatchNotesComposer ===
 
-// Module 18731 (useConjurePatchNotesComposer)
+// Module 18739 (useConjurePatchNotesComposer)
 import ConjureUtils from "ConjureUtils" /* 7602 */;
-import ConjurePatchNotesChannel from "ConjurePatchNotesChannel" /* 18732 */;
+import ConjurePatchNotesChannel from "ConjurePatchNotesChannel" /* 18740 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
@@ -106,7 +106,7 @@ export default function useConjurePatchNotesComposer(projectId) {
           const obj2 = { value, done: true };
           return obj2;
         } else {
-          return { value: "HermesInternal", done: null };
+          return { value: "JSON", done: "JSON" };
         }
       } else {
         try {
@@ -133,7 +133,7 @@ export default function useConjurePatchNotesComposer(projectId) {
             c2 = 0;
             if (closure_129_0.cancelled) {
               c4 = 3;
-              return { value: "HermesInternal", done: null };
+              return { value: "JSON", done: "JSON" };
             } else {
               closure_1_10(false);
               closure_1_11(true);
@@ -230,7 +230,7 @@ export default function useConjurePatchNotesComposer(projectId) {
         const obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "HermesInternal", done: null };
+        return { value: "JSON", done: "JSON" };
       }
     } else {
       try {

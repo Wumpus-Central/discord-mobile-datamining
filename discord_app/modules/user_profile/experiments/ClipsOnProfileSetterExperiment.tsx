@@ -1,6 +1,6 @@
-// === Module 15004: ClipsOnProfileSetterExperiment ===
+// === Module 15005: ClipsOnProfileSetterExperiment ===
 
-// Module 15004 (ClipsOnProfileSetterExperiment)
+// Module 15005 (ClipsOnProfileSetterExperiment)
 import ApexExperiment from "ApexExperiment" /* 1451 */;
 import size from "module_2" /* 2 */;
 

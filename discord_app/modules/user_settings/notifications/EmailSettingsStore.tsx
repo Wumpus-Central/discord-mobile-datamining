@@ -1,6 +1,6 @@
-// === Module 15236: EmailSettingsStore ===
+// === Module 15237: EmailSettingsStore ===
 
-// Module 15236 (EmailSettingsStore)
+// Module 15237 (EmailSettingsStore)
 import initializeDefault from "initialize" /* 504 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
 

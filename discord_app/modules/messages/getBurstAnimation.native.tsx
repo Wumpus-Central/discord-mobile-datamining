@@ -187,71 +187,85 @@ const items1 = [
     }
   }
 ];
-let closure_0 = asyncGeneratorStepDefault(function*(arg0, arg1, arg2) {
-  if (c7 === 2) {
-    c7 = 3;
-    throw new TypeError("Generator functions may not be called on executing generators");
-  } else if (tmp4 === 3) {
-    if (arg0 === 1) {
-      throw value;
-    } else if (arg0 === 2) {
-      const obj2 = { value, done: true };
-      return obj2;
+let closure_0 = asyncGeneratorStepDefault((arg0, arg1, arg2) => {
+  closure_0 = arg0;
+  dependencyMap = arg1;
+  closure_2 = arg2;
+  c6 = 0;
+  c7 = 0;
+  const iter = (function*(arg0, value, arg2) {
+    if (c7 === 2) {
+      c7 = 3;
+      throw new TypeError("Generator functions may not be called on executing generators");
+    } else if (tmp4 === 3) {
+      if (arg0 === 1) {
+        throw value;
+      } else if (arg0 === 2) {
+        const obj2 = { value, done: true };
+        return obj2;
+      } else {
+        return { value: "JSON", done: "JSON" };
+      }
     } else {
-      return { value: "HermesInternal", done: null };
-    }
-  } else {
-    try {
-      c7 = 2;
-      if (0 === c6) {
-        if (arg0 === 1) {
+      try {
+        c7 = 2;
+        if (0 === c6) {
+          if (arg0 === 1) {
+            c7 = 3;
+            throw value;
+          } else if (arg0 === 2) {
+            c7 = 3;
+            const obj3 = { value, done: true };
+            return obj3;
+          } else {
+            closure_5 = tmp5;
+            closure_4 = tmp2;
+            closure_132_3 = undefined;
+            closure_132_0 = closure_0;
+            closure_132_1 = dependencyMap;
+            closure_132_2 = closure_2;
+            let flag = length;
+            if (length === undefined) {
+              flag = false;
+            }
+            closure_132_3 = flag;
+            let burstAnimationHash;
+            closure_132_5 = undefined;
+            c6 = 1;
+            c7 = 1;
+            return { value: "formatToPlainString", done: true };
+          }
+        } else if (arg0 === 1) {
           c7 = 3;
           throw value;
         } else if (arg0 === 2) {
           c7 = 3;
-          const obj3 = { value, done: true };
-          return obj3;
+          const obj4 = { value, done: true };
+          return obj4;
         } else {
-          closure_5 = tmp5;
-          closure_4 = tmp2;
-          closure_132_3 = undefined;
-          closure_132_0 = closure_0;
-          closure_132_1 = dependencyMap;
-          closure_132_2 = closure_2;
-          let flag = length;
-          if (length === undefined) {
-            flag = false;
+          const _HermesInternal = HermesInternal;
+          burstAnimationHash = closure_0(5039).getBurstAnimationHash("" + closure_132_0 + closure_132_1 + closure_132_2);
+          let loadResult = closure_5;
+          if (closure_132_3) {
+            let tmp6 = closure_2;
+          } else {
+            tmp6 = length;
           }
-          closure_132_3 = flag;
-          let burstAnimationHash;
-          c6 = 1;
-          c7 = 1;
-          return { value: "Path", done: true };
+          closure_132_5 = tmp6[burstAnimationHash % length.length];
+          const obj5 = closure_0(5039);
+          loadResult = closure_132_5.load();
+          const lottieJson = closure_0(1116).loadLottieJson(loadResult);
+          c7 = 3;
+          const obj = closure_0(1116);
         }
-      } else if (arg0 === 1) {
-        c7 = 3;
-        throw value;
-      } else if (arg0 === 2) {
-        c7 = 3;
-        const obj4 = { value, done: true };
-        return obj4;
-      } else {
-        const _HermesInternal = HermesInternal;
-        burstAnimationHash = closure_0(dependencyMap[37]).getBurstAnimationHash("" + closure_132_0 + closure_132_1 + closure_132_2);
-        if (closure_132_3) {
-          let tmp6 = closure_2;
-        } else {
-          tmp6 = length;
-        }
-        tmp6[burstAnimationHash % length.length].load();
-        c7 = 3;
-        const obj5 = closure_0(dependencyMap[37]);
+      } catch (tmp20) {
+        c7 = tmp;
+        throw tmp20;
       }
-    } catch (tmp16) {
-      c7 = tmp;
-      throw tmp16;
     }
-  }
+  })();
+  iter.next();
+  return iter;
 });
 const size = fn(2);
 const result = size.fileFinishedImporting("modules/messages/getBurstAnimation.native.tsx");

@@ -1,6 +1,6 @@
-// === Module 11420: ChatGDMCustomize ===
+// === Module 11421: ChatGDMCustomize ===
 
-// Module 11420 (ChatGDMCustomize)
+// Module 11421 (ChatGDMCustomize)
 import nativeDefault from "native" /* 575 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import _slicedToArray from "module_32" /* 32 */;
@@ -138,7 +138,7 @@ export default noop.memo(function ChatGDMCustomize(channelId) {
         const obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "HermesInternal", done: null };
+        return { value: "JSON", done: "JSON" };
       }
     } else {
       try {

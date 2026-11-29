@@ -1,9 +1,9 @@
-// === Module 12645: EmojiSlightlySmilingFaceIcon ===
+// === Module 12646: EmojiSlightlySmilingFaceIcon ===
 
-// Module 12645 (EmojiSlightlySmilingFaceIcon)
+// Module 12646 (EmojiSlightlySmilingFaceIcon)
 import nativeDefault from "native" /* 575 */;
 import BaseIconImage from "BaseIconImage" /* 5729 */;
-import _mod12646 from "module_12646" /* 12646 */;
+import _mod12647 from "module_12647" /* 12647 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
@@ -18,5 +18,5 @@ export function EmojiSlightlySmilingFaceIcon(color) {
   }
   const merged = Object.assign(color, Object.assign({ style: 0, color: 0 }));
   const merged1 = Object.assign(merged);
-  return jsx(BaseIconImage.BaseIconImage, { source: _mod12646, color: INTERACTIVE_ICON_DEFAULT, style: color.style });
+  return jsx(BaseIconImage.BaseIconImage, { source: _mod12647, color: INTERACTIVE_ICON_DEFAULT, style: color.style });
 }

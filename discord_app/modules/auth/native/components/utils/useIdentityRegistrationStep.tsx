@@ -1,6 +1,6 @@
-// === Module 17674: useIdentityRegistrationStep ===
+// === Module 17682: useIdentityRegistrationStep ===
 
-// Module 17674 (useIdentityRegistrationStep)
+// Module 17682 (useIdentityRegistrationStep)
 import util from "util" /* 1112 */;
 import PhoneOrEmailUtils from "PhoneOrEmailUtils" /* 7327 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
@@ -10,9 +10,9 @@ import noop from "module_19" /* 19 */;
 const require = globalThis.__r;
 
 require = fn;
-const RegistrationUIStore = fn(17663);
+const RegistrationUIStore = fn(17671);
 ({ setRegistrationErrors: closure_6, updateRegistrationOptions: metroImportDefault, useRegistrationUIStore: closure_8 } = RegistrationUIStore);
-const RegistrationConstants = fn(17664);
+const RegistrationConstants = fn(17672);
 ({ authStateToRegisterTransitionStep: closure_9, RegisterTransitionSteps: closure_10, RegistrationTransitionActionTypes: closure_11 } = RegistrationConstants);
 const AbortCodes = fn(1071).AbortCodes;
 const size = fn(2);
@@ -55,7 +55,7 @@ export function useIdentityRegistrationStep(REGISTER_IDENTITY, inputMode) {
           let obj3 = { value, done: true };
           return obj3;
         } else {
-          return { value: "HermesInternal", done: null };
+          return { value: "JSON", done: "JSON" };
         }
       } else {
         try {
@@ -76,7 +76,7 @@ export function useIdentityRegistrationStep(REGISTER_IDENTITY, inputMode) {
               closure_130_4 = undefined;
               const sum = ref.current + c6;
               closure_130_1 = sum;
-              const obj7 = { email: "Array", phone: sum };
+              const obj7 = { email: "t", phone: sum };
               v3(obj7);
               closure_130_2 = closure_9(sourceState);
               ref = 1;
@@ -91,7 +91,7 @@ export function useIdentityRegistrationStep(REGISTER_IDENTITY, inputMode) {
             closure_130_5 = closure_4;
             if (closure_130_5 instanceof sourceState(navigation[10]).CaptchaCancelError) {
               c7 = 3;
-              return { value: "HermesInternal", done: null };
+              return { value: "JSON", done: "JSON" };
             } else {
               authenticationErrorsFromAPIError = sourceState(navigation[11]).getAuthenticationErrorsFromAPIError(closure_130_5);
               first1(authenticationErrorsFromAPIError);
@@ -147,7 +147,7 @@ export function useIdentityRegistrationStep(REGISTER_IDENTITY, inputMode) {
             obj13.phone = closure_130_1;
             obj13.sourceState = sourceState;
             obj13.onPhoneTokenReceived = function onPhoneTokenReceived(phoneToken) {
-              const obj = { email: "r", phone, phoneToken };
+              const obj = { email: "isArray", phone, phoneToken };
               closure_7(obj);
               const obj2 = { step: constants.PHONE_VERIFICATION, toStep: closure_0(navigation[14]).getNextRegistrationTransitionStep(closure_0), actionType: constants2.SUCCESS };
               closure_3(obj2);
@@ -163,7 +163,7 @@ export function useIdentityRegistrationStep(REGISTER_IDENTITY, inputMode) {
             };
             tmp5.push(sourceState(navigation[13]).AuthStates.VERIFY_PHONE, obj13);
             c7 = 3;
-            return { value: "HermesInternal", done: null };
+            return { value: "JSON", done: "JSON" };
           }
         } catch (tmp55) {
           closure_4 = tmp55;

@@ -1,6 +1,6 @@
-// === Module 12434: FileUploadActionComponent ===
+// === Module 12435: FileUploadActionComponent ===
 
-// Module 12434 (FileUploadActionComponent)
+// Module 12435 (FileUploadActionComponent)
 import util from "util" /* 1112 */;
 import FileSizeUtils from "FileSizeUtils" /* 5798 */;
 import TableRow from "TableRow" /* 6144 */;
@@ -8,10 +8,10 @@ import InteractionComponentUtils from "InteractionComponentUtils" /* 6395 */;
 import XSmallIcon from "XSmallIcon" /* 7247 */;
 import CircleCheckIcon from "CircleCheckIcon" /* 7525 */;
 import IconButton from "IconButton" /* 7944 */;
-import UploadAttachmentActionCreatorsDefault from "UploadAttachmentActionCreators" /* 10063 */;
-import AttachmentPreview from "AttachmentPreview" /* 10714 */;
-import MediaKeyboardUtils from "MediaKeyboardUtils" /* 11088 */;
-import FileUpIcon from "FileUpIcon" /* 12435 */;
+import UploadAttachmentActionCreatorsDefault from "UploadAttachmentActionCreators" /* 10064 */;
+import AttachmentPreview from "AttachmentPreview" /* 10715 */;
+import MediaKeyboardUtils from "MediaKeyboardUtils" /* 11089 */;
+import FileUpIcon from "FileUpIcon" /* 12436 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import noop from "module_19" /* 19 */;
 import ChannelStore from "ChannelStore" /* 4892 */;
@@ -136,7 +136,7 @@ export default function FileUploadActionComponent(maxValues) {
         const obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "HermesInternal", done: null };
+        return { value: "JSON", done: "JSON" };
       }
     } else {
       while (true) {
@@ -172,7 +172,7 @@ export default function FileUploadActionComponent(maxValues) {
               }
             }
             c8 = 3;
-            return { value: "HermesInternal", done: null };
+            return { value: "JSON", done: "JSON" };
           }
         } else if (1 === tmp5) {
           let v1 = 0;
@@ -259,7 +259,7 @@ export default function FileUploadActionComponent(maxValues) {
       extensions: allowedExtensions,
       uploadLimit: InteractionModal,
       onDismissKeyboard() {
-        return InteractionModal(11089).hideMediaKeyboardActionSheet();
+        return InteractionModal(11090).hideMediaKeyboardActionSheet();
       },
       onRestoreKeyboard: effectiveUploadLimit,
       onSelectFiles(arg0) {
@@ -311,8 +311,8 @@ export default function FileUploadActionComponent(maxValues) {
             obj.handleViewAllDialog(obj2);
           },
         onManageLimited() {
-            obj = InteractionModal(11088);
-            const result = obj.handleLimitedPickerDialog({ onDismissKeyboard: InteractionModal(11089).hideMediaKeyboardActionSheet, onRestoreKeyboard });
+            obj = InteractionModal(11089);
+            const result = obj.handleLimitedPickerDialog({ onDismissKeyboard: InteractionModal(11090).hideMediaKeyboardActionSheet, onRestoreKeyboard });
           },
         onClose: tmp4(customId[29]).hideMediaKeyboardActionSheet,
         onBack: tmp4(customId[29]).hideMediaKeyboardActionSheet

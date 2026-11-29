@@ -1,6 +1,6 @@
-// === Module 11609: StorefrontProductStore ===
+// === Module 11611: StorefrontProductStore ===
 
-// Module 11609 (StorefrontProductStore)
+// Module 11611 (StorefrontProductStore)
 import initializeDefault from "initialize" /* 504 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import GenericIAPStore from "GenericIAPStore" /* 9113 */;

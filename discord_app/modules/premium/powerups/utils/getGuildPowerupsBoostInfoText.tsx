@@ -1,6 +1,6 @@
-// === Module 13552: getGuildPowerupsBoostInfoText ===
+// === Module 13553: getGuildPowerupsBoostInfoText ===
 
-// Module 13552 (getGuildPowerupsBoostInfoText)
+// Module 13553 (getGuildPowerupsBoostInfoText)
 import util from "util" /* 1112 */;
 import _modDef2879 from "module_2879" /* 2879 */;
 import GuildPowerupsConstants from "GuildPowerupsConstants" /* 8298 */;

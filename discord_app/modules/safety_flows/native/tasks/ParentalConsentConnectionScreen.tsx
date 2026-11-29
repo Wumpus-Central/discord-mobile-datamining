@@ -1,12 +1,12 @@
-// === Module 20423: ParentalConsentConnectionScreen ===
+// === Module 20432: ParentalConsentConnectionScreen ===
 
-// Module 20423 (ParentalConsentConnectionScreen)
+// Module 20432 (ParentalConsentConnectionScreen)
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1112 */;
 import asyncRequireImpl from "asyncRequireImpl" /* 2120 */;
 import _modDef3175 from "module_3175" /* 3175 */;
 import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5257 */;
-import shareGuardianConnectLink from "shareGuardianConnectLink" /* 16392 */;
+import shareGuardianConnectLink from "shareGuardianConnectLink" /* 16393 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
@@ -126,7 +126,7 @@ export default function ParentalConsentConnectionScreen() {
         const obj3 = { value, done: true };
         return obj3;
       } else {
-        return { value: "HermesInternal", done: null };
+        return { value: "JSON", done: "JSON" };
       }
     } else {
       try {
@@ -194,7 +194,7 @@ export default function ParentalConsentConnectionScreen() {
     obj2.title = intl.string(_modDef3175.dMMSA0);
     const intl2 = util.intl;
     obj2.body = intl2.format(_modDef3175["6GaRTu"], { link });
-    obj.openLazy(asyncRequireImpl(16393, dependencyMap.paths), closure_9, obj2);
+    obj.openLazy(asyncRequireImpl(16394, dependencyMap.paths), closure_9, obj2);
   }, items7);
   let obj4 = { title: null, subtitle: null, subtitleColor: "text-muted", submitting: null, footer: null, children: null };
   const tmp14Result = tmp14(noop.useState(false), 2);

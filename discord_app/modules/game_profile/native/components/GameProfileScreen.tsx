@@ -389,8 +389,8 @@ export default function GameProfileScreen(gameId) {
       let tmp77Result4 = selectedTab === tmp2(8787).GameProfileNavTab.COMMUNITIES;
       if (tmp77Result4) {
         const obj8 = { game: data, viewId, scrollY: sharedValue, trackAction: callback1, closeModal: tmp5(5257).hideAllActionSheets };
-        tmp77Result4 = tmp77(tmp5(14255), obj8);
-        const tmp5Result6 = tmp5(14255);
+        tmp77Result4 = tmp77(tmp5(14256), obj8);
+        const tmp5Result6 = tmp5(14256);
       }
       items24[1] = tmp77Result4;
       obj6.children = items24;
@@ -414,7 +414,7 @@ export default function GameProfileScreen(gameId) {
     }
     obj9.importantForAccessibility = str2;
     const obj10 = { game: data, headerRight: memo2 };
-    obj9.children = tmp77(tmp5(14265), obj10);
+    obj9.children = tmp77(tmp5(14266), obj10);
     items25[1] = tmp77(tmp5(1654).View, obj9);
     let tmp77Result6 = !isLoading;
     if (!isLoading) {
@@ -422,7 +422,7 @@ export default function GameProfileScreen(gameId) {
     }
     if (tmp77Result6) {
       const obj11 = { game: data, navigation, onLayout: callback2 };
-      tmp77Result6 = tmp77(tmp5(14266), obj11);
+      tmp77Result6 = tmp77(tmp5(14267), obj11);
     }
     items25[2] = tmp77Result6;
     const obj12 = { variant: "overlay", onPress: bottomSheetClose };

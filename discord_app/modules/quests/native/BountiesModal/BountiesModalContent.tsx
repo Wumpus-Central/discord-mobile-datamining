@@ -10,9 +10,9 @@ import AdCreativeType from "AdCreativeType" /* 6878 */;
 import QuestDataUtils from "QuestDataUtils" /* 8362 */;
 import AnalyticsActions from "AnalyticsActions" /* 8383 */;
 import AnalyticsTypes from "AnalyticsTypes" /* 8393 */;
-import AppStoreOverlayTelemetryManager from "AppStoreOverlayTelemetryManager" /* 9932 */;
-import VideoQuestUtils from "VideoQuestUtils" /* 9990 */;
-import QuestContentImpressionTracker from "QuestContentImpressionTracker" /* 13849 */;
+import AppStoreOverlayTelemetryManager from "AppStoreOverlayTelemetryManager" /* 9933 */;
+import VideoQuestUtils from "VideoQuestUtils" /* 9991 */;
+import QuestContentImpressionTracker from "QuestContentImpressionTracker" /* 13850 */;
 import BountiesModalActionCreatorsDefault from "BountiesModalActionCreators" /* 16529 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import _slicedToArray from "module_32" /* 32 */;
@@ -117,7 +117,7 @@ function BountiesModalContentInner(bounty) {
         let obj3 = { value, done: true };
         return obj3;
       } else {
-        return { value: "HermesInternal", done: null };
+        return { value: "JSON", done: "JSON" };
       }
     } else {
       try {
@@ -204,7 +204,7 @@ function BountiesModalContentInner(bounty) {
             }
           }
           c5 = 3;
-          return { value: "HermesInternal", done: null };
+          return { value: "JSON", done: "JSON" };
         }
       } catch (tmp39) {
         if (tmp4 === c3) {

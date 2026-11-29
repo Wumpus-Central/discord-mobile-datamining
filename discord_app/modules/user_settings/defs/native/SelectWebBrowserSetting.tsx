@@ -1,12 +1,12 @@
-// === Module 17098: SelectWebBrowserSetting ===
+// === Module 17106: SelectWebBrowserSetting ===
 
-// Module 17098 (SelectWebBrowserSetting)
+// Module 17106 (SelectWebBrowserSetting)
 import ConstantsIOS from "ConstantsIOS" /* 1091 */;
 import util from "util" /* 1112 */;
 import PlatformUtils from "PlatformUtils" /* 1379 */;
 import BrowserManager from "BrowserManager" /* 5754 */;
 import SettingsConstants from "SettingsConstants" /* 9556 */;
-import SettingBuilders from "SettingBuilders" /* 11970 */;
+import SettingBuilders from "SettingBuilders" /* 11972 */;
 import size from "module_2" /* 2 */;
 
 function useWebBrowserSettingOptions() {

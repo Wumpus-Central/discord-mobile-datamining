@@ -1,12 +1,12 @@
-// === Module 14262: useGameProfileCommunitiesLocaleOptions ===
+// === Module 14263: useGameProfileCommunitiesLocaleOptions ===
 
-// Module 14262 (useGameProfileCommunitiesLocaleOptions)
+// Module 14263 (useGameProfileCommunitiesLocaleOptions)
 import util from "util" /* 1112 */;
 import noop from "module_19" /* 19 */;
-import GameProfileCommunitiesLocaleFilterStore from "GameProfileCommunitiesLocaleFilterStore" /* 14260 */;
+import GameProfileCommunitiesLocaleFilterStore from "GameProfileCommunitiesLocaleFilterStore" /* 14261 */;
 
 require = fn;
-let closure_4 = fn(14260).useGameProfileCommunitiesLocaleFilterExclusions;
+let closure_4 = fn(14261).useGameProfileCommunitiesLocaleFilterExclusions;
 const size = fn(2);
 const result = size.fileFinishedImporting("modules/game_profile/hooks/useGameProfileCommunitiesLocaleOptions.tsx");
 

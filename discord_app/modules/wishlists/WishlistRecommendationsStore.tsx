@@ -1,6 +1,6 @@
-// === Module 11649: WishlistRecommendationsStore ===
+// === Module 11651: WishlistRecommendationsStore ===
 
-// Module 11649 (WishlistRecommendationsStore)
+// Module 11651 (WishlistRecommendationsStore)
 import initializeDefault from "initialize" /* 504 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import LocaleStore from "LocaleStore" /* 2189 */;

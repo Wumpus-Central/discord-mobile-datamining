@@ -1,11 +1,11 @@
-// === Module 14435: PremiumGroupInviteSystemMessage ===
+// === Module 14436: PremiumGroupInviteSystemMessage ===
 
-// Module 14435 (PremiumGroupInviteSystemMessage)
+// Module 14436 (PremiumGroupInviteSystemMessage)
 import nativeDefault from "native" /* 575 */;
 import renderer_EmbedUtils from "renderer/EmbedUtils" /* 8822 */;
 import _modDef9639 from "module_9639" /* 9639 */;
-import createCommonMessageDefault from "createCommonMessage" /* 14380 */;
-import PremiumGroupInviteEmbed from "PremiumGroupInviteEmbed" /* 14436 */;
+import createCommonMessageDefault from "createCommonMessage" /* 14381 */;
+import PremiumGroupInviteEmbed from "PremiumGroupInviteEmbed" /* 14437 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
 import ChannelStore from "ChannelStore" /* 4892 */;
 

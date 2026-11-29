@@ -1,13 +1,13 @@
-// === Module 15208: GuildMediaStateStore ===
+// === Module 15209: GuildMediaStateStore ===
 
-// Module 15208 (GuildMediaStateStore)
+// Module 15209 (GuildMediaStateStore)
 import SnowflakeUtilsDefault from "SnowflakeUtils" /* 11 */;
 import initializeDefault from "initialize" /* 504 */;
 import discord_common_shallowEqualDefault from "discord_common/shallowEqual" /* 558 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import ChannelTypes from "ChannelTypes" /* 1092 */;
 import embeddedActivityLocationUtils from "embeddedActivityLocationUtils" /* 4964 */;
-import BlockedUserUtils from "BlockedUserUtils" /* 15209 */;
+import BlockedUserUtils from "BlockedUserUtils" /* 15210 */;
 import EmbeddedActivitiesStore from "EmbeddedActivitiesStore" /* 4891 */;
 import GuildScheduledEventStore from "GuildScheduledEventStore" /* 5775 */;
 import StageInstanceStore from "StageInstanceStore" /* 4897 */;
@@ -256,7 +256,7 @@ function computeGuildMediaState(id) {
           _location = first.location;
         }
         let embeddedActivityLocationChannelId = obj5.getEmbeddedActivityLocationChannelId(_location);
-        let tmp29Result = tmp29(10109);
+        let tmp29Result = tmp29(10110);
         if (tmp29Result.isActivitiesInTextEnabled(ChannelStore.getChannel(embeddedActivityLocationChannelId))) {
           let someResult2 = found.length > 0;
         } else {

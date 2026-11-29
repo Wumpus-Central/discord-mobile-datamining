@@ -1,6 +1,6 @@
-// === Module 10432: utils/InstantInviteUtils ===
+// === Module 10433: utils/InstantInviteUtils ===
 
-// Module 10432 (utils/InstantInviteUtils)
+// Module 10433 (utils/InstantInviteUtils)
 import util from "util" /* 1112 */;
 import canViewInviteModal from "canViewInviteModal" /* 8595 */;
 import ChannelStore from "ChannelStore" /* 4892 */;

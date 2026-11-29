@@ -1,9 +1,9 @@
-// === Module 19114: SuggestedFriendsScreen ===
+// === Module 19125: SuggestedFriendsScreen ===
 
-// Module 19114 (SuggestedFriendsScreen)
+// Module 19125 (SuggestedFriendsScreen)
 import nativeDefault from "native" /* 575 */;
 import showUserProfileActionSheetDefault from "showUserProfileActionSheet" /* 6133 */;
-import ContactSuggestionRow from "ContactSuggestionRow" /* 19107 */;
+import ContactSuggestionRow from "ContactSuggestionRow" /* 19118 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;

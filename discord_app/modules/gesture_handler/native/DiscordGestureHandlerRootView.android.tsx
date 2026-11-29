@@ -1,8 +1,8 @@
-// === Module 16008: DiscordGestureHandlerRootView ===
+// === Module 16009: DiscordGestureHandlerRootView ===
 
-// Module 16008 (DiscordGestureHandlerRootView)
+// Module 16009 (DiscordGestureHandlerRootView)
 import LegacyBaseButton from "LegacyBaseButton" /* 5303 */;
-import DiscordGestureHandlerRootViewNativeComponentDefault from "DiscordGestureHandlerRootViewNativeComponent" /* 16009 */;
+import DiscordGestureHandlerRootViewNativeComponentDefault from "DiscordGestureHandlerRootViewNativeComponent" /* 16010 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;

@@ -1,6 +1,6 @@
-// === Module 14897: UserProfileActivity ===
+// === Module 14898: UserProfileActivity ===
 
-// Module 14897 (UserProfileActivity)
+// Module 14898 (UserProfileActivity)
 import nativeDefault from "native" /* 575 */;
 import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5257 */;
 import Text_Text from "Text/Text" /* 5634 */;
@@ -12,13 +12,13 @@ import isEmbeddedActivityDefault from "isEmbeddedActivity" /* 8401 */;
 import StreamActionCreators from "StreamActionCreators" /* 8420 */;
 import PrivateChannelCallUtils from "PrivateChannelCallUtils" /* 8450 */;
 import transitionToGuild from "transitionToGuild" /* 8601 */;
-import closeVoicePanelsDefault from "closeVoicePanels" /* 9998 */;
-import UserActivitySpotify from "UserActivitySpotify" /* 12282 */;
-import UserProfileActivityButtons from "UserProfileActivityButtons" /* 14941 */;
+import closeVoicePanelsDefault from "closeVoicePanels" /* 9999 */;
+import UserActivitySpotify from "UserActivitySpotify" /* 12283 */;
+import UserProfileActivityButtons from "UserProfileActivityButtons" /* 14942 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
 import ApplicationStore from "ApplicationStore" /* 2165 */;
-import RequestToStreamStore from "RequestToStreamStore" /* 14898 */;
+import RequestToStreamStore from "RequestToStreamStore" /* 14899 */;
 import ChannelStore from "ChannelStore" /* 4892 */;
 import GuildStore from "GuildStore" /* 4914 */;
 import PermissionStore from "PermissionStore" /* 4975 */;
@@ -686,7 +686,7 @@ function StreamActivityCard(user) {
   obj9.titleIcon = closure_21(user(activity[47]).LiveTag, {});
   const obj11 = { style: tmp.streamPreview, children: null };
   const obj12 = {
-    mode: "a",
+    mode: "Array",
     stream,
     disabled: !stateFromStores(obj6.useCanWatchStream(stateFromStores), 1)[0],
     onPress: function handlePressImage() {
@@ -727,7 +727,7 @@ function VoiceCallActivityCard(arg0) {
   ({ isInChannel, style } = arg0);
   const tmp = closure_24();
   const tmp5 = stateFromStores(5659)(channel);
-  const tmp4 = stateFromStores(14935)(channel);
+  const tmp4 = stateFromStores(14936)(channel);
   items = [GuildStore];
   stateFromStores = channel(504).useStateFromStores(items, () => GuildStore.getGuild(channel.guild_id));
   let obj = channel(504);
@@ -742,9 +742,9 @@ function VoiceCallActivityCard(arg0) {
   let obj2 = channel(504);
   const tmp9 = stateFromStores(6379);
   ({ newestAnalyticsLocation: c2, analyticsLocations } = stateFromStores(6379)(stateFromStores(6380).USER_PROFILE_VOICE_ACTIVITY_CARD));
-  const tmp11 = stateFromStores(14925)({ display: "voice", activity: { type: "VOICE" }, voiceChannelId: channel.id, user, analyticsLocations });
+  const tmp11 = stateFromStores(14926)({ display: "voice", activity: { type: "VOICE" }, voiceChannelId: channel.id, user, analyticsLocations });
   closure_3 = tmp11;
-  stateFromStores(14926)({ userId: user.id, onAction: tmp11 });
+  stateFromStores(14927)({ userId: user.id, onAction: tmp11 });
   const obj5 = { style: null, title: null, titleStyle: null, children: null };
   const items2 = [tmp.card, style];
   obj5.style = items2;
@@ -772,7 +772,7 @@ function VoiceCallActivityCard(arg0) {
       id = stateFromStores.id;
     }
     obj7.guildId = id;
-    const items3 = [closure_21(tmp2(14947), obj7), ];
+    const items3 = [closure_21(tmp2(14948), obj7), ];
     const obj8 = { style: tmp.voiceCallContent, children: null };
     if (stateFromStores1) {
       const obj9 = { accessibilityRole: "button", accessibilityLabel: null, accessibilityHint: null, onPress: null, children: null };
@@ -789,7 +789,7 @@ function VoiceCallActivityCard(arg0) {
       const obj11 = { variant: "body-md/semibold", color: "mobile-text-heading-primary", children: null };
       const obj12 = { style: tmp.voiceCallNameIconWrapper, children: null };
       const obj13 = { channel, size: "sm", color: "mobile-text-heading-primary" };
-      obj12.children = closure_21(tmp2(11381), obj13);
+      obj12.children = closure_21(tmp2(11382), obj13);
       const items4 = [closure_21(closure_7, obj12), tmp5];
       obj11.children = items4;
       obj9.children = closure_22(channel(5634).Text, obj11);
@@ -798,7 +798,7 @@ function VoiceCallActivityCard(arg0) {
       const obj14 = { variant: "body-md/semibold", color: "mobile-text-heading-primary", children: null };
       const obj15 = { style: tmp.voiceCallNameIconWrapper, children: null };
       const obj16 = { channel, size: "sm", color: "mobile-text-heading-primary" };
-      obj15.children = closure_21(tmp2(11381), obj16);
+      obj15.children = closure_21(tmp2(11382), obj16);
       const items5 = [closure_21(closure_7, obj15), tmp5];
       obj14.children = items5;
       tmp13Result = closure_22(channel(5634).Text, obj14);
@@ -831,7 +831,7 @@ function VoiceCallActivityCard(arg0) {
     obj6.children = items3;
     const items7 = [closure_22(closure_7, obj6), ];
     const obj21 = { channel, isInChannel, onAction: tmp11 };
-    items7[1] = closure_21(channel(14941).VoiceChannelButtons, obj21);
+    items7[1] = closure_21(channel(14942).VoiceChannelButtons, obj21);
     obj5.children = items7;
     return closure_22(tmp14, obj5);
   }

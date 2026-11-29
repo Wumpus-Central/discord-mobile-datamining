@@ -1,9 +1,9 @@
-// === Module 18068: FavoritesGuildChannelList ===
+// === Module 18076: FavoritesGuildChannelList ===
 
-// Module 18068 (FavoritesGuildChannelList)
+// Module 18076 (FavoritesGuildChannelList)
 import preloaded_user_settings from "preloaded_user_settings" /* 1195 */;
 import ChannelListState from "ChannelListState" /* 8287 */;
-import LazyLoadedThreadManagerDefault from "LazyLoadedThreadManager" /* 10756 */;
+import LazyLoadedThreadManagerDefault from "LazyLoadedThreadManager" /* 10757 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
 import EmbeddedActivitiesStore from "EmbeddedActivitiesStore" /* 4891 */;
@@ -98,7 +98,7 @@ function computeFavoritesState(favoriteChannels, arg1) {
   if (favoriteChannels == null) {
     favoriteChannels = FavoriteStore.getFavoriteChannels();
   }
-  new Set(favoriteChannels(10755).getAutoAddedThreadsCategoryIds(favoriteChannels));
+  new Set(favoriteChannels(10756).getAutoAddedThreadsCategoryIds(favoriteChannels));
   const isGuildCollapsedResult = UserGuildSettingsStore.isGuildCollapsed(id);
   dependencyMap = isGuildCollapsedResult;
   channel2 = ChannelStore.getChannel(SelectedChannelStore.getChannelId());
@@ -252,8 +252,8 @@ function computeFavoritesState(favoriteChannels, arg1) {
     },
     set: undefined
   });
-  let obj2 = favoriteChannels(10755);
-  const favoritesCategories = favoriteChannels(10743).getFavoritesCategories(favoriteChannels);
+  let obj2 = favoriteChannels(10756);
+  const favoritesCategories = favoriteChannels(10744).getFavoritesCategories(favoriteChannels);
   let found = favoritesCategories.filter((id) => null != id.id);
   let mapped = found.map((id) => {
     id = id.id;

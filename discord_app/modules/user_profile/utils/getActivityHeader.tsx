@@ -1,13 +1,13 @@
-// === Module 14919: getActivityHeader ===
+// === Module 14920: getActivityHeader ===
 
-// Module 14919 (getActivityHeader)
+// Module 14920 (getActivityHeader)
 import Constants from "Constants" /* 1071 */;
 import util from "util" /* 1112 */;
 import ActivityTypes from "ActivityTypes" /* 6015 */;
-import StageChannelRichPresenceUtils from "StageChannelRichPresenceUtils" /* 11379 */;
-import parseProviderRouteHeadlessSessionIdDefault from "parseProviderRouteHeadlessSessionId" /* 14920 */;
-import getActivityPlatformDefault from "getActivityPlatform" /* 14921 */;
-import getActivityPlatformDisplayNameDefault from "getActivityPlatformDisplayName" /* 14924 */;
+import StageChannelRichPresenceUtils from "StageChannelRichPresenceUtils" /* 11380 */;
+import parseProviderRouteHeadlessSessionIdDefault from "parseProviderRouteHeadlessSessionId" /* 14921 */;
+import getActivityPlatformDefault from "getActivityPlatform" /* 14922 */;
+import getActivityPlatformDisplayNameDefault from "getActivityPlatformDisplayName" /* 14925 */;
 import size from "module_2" /* 2 */;
 
 const PlatformTypes = Constants.PlatformTypes;
@@ -243,7 +243,7 @@ export default function getActivityHeader(session_id) {
             obj28.platformLabel = str;
             obj = obj28;
           } else {
-            obj = { text: "r", platformIcon: icon, platformLabel: str };
+            obj = { text: "isArray", platformIcon: icon, platformLabel: str };
           }
         }
       }

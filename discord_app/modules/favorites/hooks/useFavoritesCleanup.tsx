@@ -1,6 +1,6 @@
-// === Module 17874: useFavoritesCleanup ===
+// === Module 17882: useFavoritesCleanup ===
 
-// Module 17874 (useFavoritesCleanup)
+// Module 17882 (useFavoritesCleanup)
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
@@ -25,7 +25,7 @@ export default function useFavoritesCleanup(arg0) {
         const obj4 = { value, done: true };
         return obj4;
       } else {
-        return { value: "HermesInternal", done: null };
+        return { value: "JSON", done: "JSON" };
       }
     } else {
       try {
@@ -45,11 +45,11 @@ export default function useFavoritesCleanup(arg0) {
                 metroImportDefault(true);
                 React5(false);
                 c3 = 2;
-                const result = tmp4(10742).setFavoritesAutoAddJoinedThreads(autoAdd);
-                const obj2 = tmp4(10742);
+                const result = tmp4(10743).setFavoritesAutoAddJoinedThreads(autoAdd);
+                const obj2 = tmp4(10743);
                 dependencyMap = 3;
                 c4 = 1;
-                const obj6 = { value: tmp4(10742).setFavoritesPruneInactiveThreads(first1, first2, first3), done: false };
+                const obj6 = { value: tmp4(10743).setFavoritesPruneInactiveThreads(first1, first2, first3), done: false };
                 return obj6;
               }
             }

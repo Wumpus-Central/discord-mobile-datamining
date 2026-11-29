@@ -1,6 +1,6 @@
-// === Module 17556: SettingsSecureFramesScreen ===
+// === Module 17564: SettingsSecureFramesScreen ===
 
-// Module 17556 (SettingsSecureFramesScreen)
+// Module 17564 (SettingsSecureFramesScreen)
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1112 */;
 import Text_Text from "Text/Text" /* 5634 */;
@@ -37,7 +37,7 @@ function UserListItem(userId) {
   }, items3);
   let tmp8Result = null != stateFromStores;
   if (tmp8Result) {
-    const obj4 = { user: stateFromStores, guildId: "Array", size: tmp(tmp2[14]).AvatarSizes.REFRESH_MEDIUM_32 };
+    const obj4 = { user: stateFromStores, guildId: "t", size: tmp(tmp2[14]).AvatarSizes.REFRESH_MEDIUM_32 };
     tmp8Result = closure_7(tmp(tmp2[14]).Avatar, obj4);
   }
   const obj5 = { icon: tmp8Result, subLabel: null, label: null, start: null, end: null, onPress: null, onLongPress: null, trailing: null };

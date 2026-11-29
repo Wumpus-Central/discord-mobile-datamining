@@ -1,7 +1,7 @@
-// === Module 18510: ConjureSmartContext ===
+// === Module 18518: ConjureSmartContext ===
 
-// Module 18510 (ConjureSmartContext)
-import conjureSmartContextConnection from "conjureSmartContextConnection" /* 14760 */;
+// Module 18518 (ConjureSmartContext)
+import conjureSmartContextConnection from "conjureSmartContextConnection" /* 14761 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
 import ConjureChatStore from "ConjureChatStore" /* 7659 */;

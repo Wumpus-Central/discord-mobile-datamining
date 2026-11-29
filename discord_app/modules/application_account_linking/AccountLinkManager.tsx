@@ -1,11 +1,11 @@
-// === Module 19322: AccountLinkManager ===
+// === Module 19333: AccountLinkManager ===
 
-// Module 19322 (AccountLinkManager)
+// Module 19333 (AccountLinkManager)
 import DurationsDefault from "Durations" /* 1088 */;
 import _slicedToArray from "module_32" /* 32 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import AuthorizedAppsStore from "AuthorizedAppsStore" /* 6389 */;
-import AccountLinkStore from "AccountLinkStore" /* 19323 */;
+import AccountLinkStore from "AccountLinkStore" /* 19334 */;
 import AutomaticLifecycleManager from "AutomaticLifecycleManager" /* 7475 */;
 
 let require = fn;
@@ -41,10 +41,10 @@ let closure_9 = async function _claimIncentivizedAccountLinkingReward(arg0) {
       c4 = 0;
     }
   }
-  await "HermesInternal";
+  await "JSON";
   closure_2 = tmp3;
   ({ applicationId: closure_129_0, onSuccess: closure_129_1, onError: closure_129_2 } = closure_0);
-  return "Path";
+  return "formatToPlainString";
 };
 const Constants = fn(1071);
 ({ AppStates: closure_6, Endpoints: metroImportDefault } = Constants);

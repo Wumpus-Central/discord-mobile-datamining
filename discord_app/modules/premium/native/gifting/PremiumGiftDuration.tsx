@@ -1,14 +1,14 @@
-// === Module 11684: PremiumGiftDuration ===
+// === Module 11686: PremiumGiftDuration ===
 
-// Module 11684 (PremiumGiftDuration)
+// Module 11686 (PremiumGiftDuration)
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1112 */;
 import useA11yRolesNative from "useA11yRolesNative" /* 5105 */;
 import Text_Text from "Text/Text" /* 5634 */;
 import TableRow from "TableRow" /* 6144 */;
 import RowButton2 from "RowButton" /* 8090 */;
-import NativeGiftContext from "NativeGiftContext" /* 11143 */;
-import usePremiumProductPricingStringDefault from "usePremiumProductPricingString" /* 11161 */;
+import NativeGiftContext from "NativeGiftContext" /* 11144 */;
+import usePremiumProductPricingStringDefault from "usePremiumProductPricingString" /* 11162 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
@@ -100,7 +100,7 @@ const result = size.fileFinishedImporting("modules/premium/native/gifting/Premiu
 
 export default function PremiumGiftDuration() {
   const tmp = closure_11();
-  planInterval = planInterval(11143).useNativeGiftContext().planInterval;
+  planInterval = planInterval(11144).useNativeGiftContext().planInterval;
   const obj2 = { style: tmp.durationContainer, children: null };
   const obj3 = { style: tmp.durationTitle, variant: "body-sm/semibold", children: null };
   const intl = planInterval(1112).intl;

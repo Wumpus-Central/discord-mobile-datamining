@@ -1,6 +1,6 @@
-// === Module 10108: trackApplicationOpen ===
+// === Module 10109: trackApplicationOpen ===
 
-// Module 10108 (trackApplicationOpen)
+// Module 10109 (trackApplicationOpen)
 import Constants from "Constants" /* 1071 */;
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1256 */;
 import size from "module_2" /* 2 */;

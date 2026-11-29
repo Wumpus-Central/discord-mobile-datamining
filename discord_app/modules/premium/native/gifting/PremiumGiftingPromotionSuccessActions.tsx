@@ -1,9 +1,9 @@
-// === Module 11690: PremiumGiftingPromotionSuccessActions ===
+// === Module 11692: PremiumGiftingPromotionSuccessActions ===
 
-// Module 11690 (PremiumGiftingPromotionSuccessActions)
+// Module 11692 (PremiumGiftingPromotionSuccessActions)
 import nativeDefault from "native" /* 575 */;
 import ProductPurchaseSuccessActionCreatorsDefault from "ProductPurchaseSuccessActionCreators" /* 9411 */;
-import PremiumGiftModal from "PremiumGiftModal" /* 11115 */;
+import PremiumGiftModal from "PremiumGiftModal" /* 11116 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;

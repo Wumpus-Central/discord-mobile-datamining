@@ -1,6 +1,6 @@
-// === Module 14265: GameProfileNavigationHeader ===
+// === Module 14266: GameProfileNavigationHeader ===
 
-// Module 14265 (GameProfileNavigationHeader)
+// Module 14266 (GameProfileNavigationHeader)
 import nativeDefault from "native" /* 575 */;
 import AvatarUtils from "AvatarUtils" /* 1413 */;
 import timing_timing from "timing/timing" /* 5253 */;

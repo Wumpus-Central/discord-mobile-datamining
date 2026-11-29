@@ -1,15 +1,15 @@
-// === Module 15380: GameOrganizationInviteActionSheet ===
+// === Module 15381: GameOrganizationInviteActionSheet ===
 
-// Module 15380 (GameOrganizationInviteActionSheet)
+// Module 15381 (GameOrganizationInviteActionSheet)
 import nativeDefault from "native" /* 575 */;
 import _modDef2651 from "module_2651" /* 2651 */;
-import UserPlaceholderRowDefault from "UserPlaceholderRow" /* 10439 */;
-import useGameOrganizationInviteSuggestionsDefault from "useGameOrganizationInviteSuggestions" /* 15381 */;
-import useLinkedGameOrganizationInviteSenderDefault from "useLinkedGameOrganizationInviteSender" /* 15382 */;
-import GameOrganizationInviteNoFriendsDefault from "GameOrganizationInviteNoFriends" /* 15383 */;
-import GameOrganizationInviteListDefault from "GameOrganizationInviteList" /* 15384 */;
+import UserPlaceholderRowDefault from "UserPlaceholderRow" /* 10440 */;
+import useGameOrganizationInviteSuggestionsDefault from "useGameOrganizationInviteSuggestions" /* 15382 */;
+import useLinkedGameOrganizationInviteSenderDefault from "useLinkedGameOrganizationInviteSender" /* 15383 */;
+import GameOrganizationInviteNoFriendsDefault from "GameOrganizationInviteNoFriends" /* 15384 */;
+import GameOrganizationInviteListDefault from "GameOrganizationInviteList" /* 15385 */;
 import noop from "module_19" /* 19 */;
-import GameOrganizationStore from "GameOrganizationStore" /* 15325 */;
+import GameOrganizationStore from "GameOrganizationStore" /* 15326 */;
 
 const require = fn;
 function Loading() {
@@ -38,8 +38,8 @@ export default function GameOrganizationInviteActionSheet(guildId) {
   const tmp4 = useGameOrganizationInviteSuggestionsDefault();
   ({ getSendState, handleInvite } = useLinkedGameOrganizationInviteSenderDefault(guildId));
   const tmp5 = useLinkedGameOrganizationInviteSenderDefault(guildId);
-  const data = guildId(15378).useLinkedGameOrganization(guildId).data;
-  const obj = guildId(15378);
+  const data = guildId(15379).useLinkedGameOrganization(guildId).data;
+  const obj = guildId(15379);
   items = [GameOrganizationStore];
   const items1 = [guildId];
   const stateFromStores = guildId(504).useStateFromStores(items, () => GameOrganizationStore.getDisplayNounByGuildId(guildId), items1);

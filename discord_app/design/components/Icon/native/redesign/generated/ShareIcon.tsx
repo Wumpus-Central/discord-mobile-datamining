@@ -1,6 +1,6 @@
-// === Module 12879: ShareIcon ===
+// === Module 12880: ShareIcon ===
 
-// Module 12879 (ShareIcon)
+// Module 12880 (ShareIcon)
 import nativeDefault from "native" /* 575 */;
 import BaseIconImage from "BaseIconImage" /* 5729 */;
 import _mod8597 from "module_8597" /* 8597 */;

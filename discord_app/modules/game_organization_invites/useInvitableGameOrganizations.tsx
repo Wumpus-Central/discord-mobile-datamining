@@ -1,12 +1,12 @@
-// === Module 12100: useInvitableGameOrganizations ===
+// === Module 12102: useInvitableGameOrganizations ===
 
-// Module 12100 (useInvitableGameOrganizations)
+// Module 12102 (useInvitableGameOrganizations)
 import DurationsDefault from "Durations" /* 1088 */;
-import useCanInviteGuildIdsDefault from "useCanInviteGuildIds" /* 12097 */;
-import isRetryableFetchErrorDefault from "isRetryableFetchError" /* 12102 */;
-import GameOrganizationInviteActionCreatorsDefault from "GameOrganizationInviteActionCreators" /* 12103 */;
+import useCanInviteGuildIdsDefault from "useCanInviteGuildIds" /* 12099 */;
+import isRetryableFetchErrorDefault from "isRetryableFetchError" /* 12104 */;
+import GameOrganizationInviteActionCreatorsDefault from "GameOrganizationInviteActionCreators" /* 12105 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
-import InvitableGameOrganizationStore from "InvitableGameOrganizationStore" /* 12101 */;
+import InvitableGameOrganizationStore from "InvitableGameOrganizationStore" /* 12103 */;
 
 const initialize = fn(504);
 const obj2 = {
@@ -30,7 +30,7 @@ let closure_2 = asyncGeneratorStep(async (arg0) => {
       const obj3 = { value, done: true };
       return obj3;
     } else {
-      return { value: "HermesInternal", done: null };
+      return { value: "JSON", done: "JSON" };
     }
   } else {
     try {
@@ -58,7 +58,7 @@ let closure_2 = asyncGeneratorStep(async (arg0) => {
         return obj;
       } else {
         c1 = 3;
-        return { value: "HermesInternal", done: null };
+        return { value: "JSON", done: "JSON" };
       }
     } catch (tmp8) {
       c1 = tmp;

@@ -1,6 +1,6 @@
-// === Module 20054: useGuildTagBadgeCollection ===
+// === Module 20063: useGuildTagBadgeCollection ===
 
-// Module 20054 (useGuildTagBadgeCollection)
+// Module 20063 (useGuildTagBadgeCollection)
 import _mod19 from "module_19" /* 19 */;
 import GuildSettingsStore from "GuildSettingsStore" /* 8575 */;
 import GuildPowerupsStore from "GuildPowerupsStore" /* 8297 */;

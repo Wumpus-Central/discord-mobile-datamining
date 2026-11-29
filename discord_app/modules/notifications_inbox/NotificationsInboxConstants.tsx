@@ -37,7 +37,7 @@ export function getNotificationsInboxGuild(arg0) {
     const intl = util.intl;
     stringResult = intl.string(util.t.HcoRu0);
   }
-  const obj = { id: NOTIFICATIONS_INBOX, name: stringResult, description: "", icon: "Array", features: [] };
+  const obj = { id: NOTIFICATIONS_INBOX, name: stringResult, description: "", icon: "t", features: [] };
   return tmp2(4906).fromGuildBasic(obj);
 }
 export const MessageCategory = obj;

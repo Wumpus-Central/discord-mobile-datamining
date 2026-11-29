@@ -1,6 +1,6 @@
-// === Module 18219: VoicePanelSettingsOverview ===
+// === Module 18227: VoicePanelSettingsOverview ===
 
-// Module 18219 (VoicePanelSettingsOverview)
+// Module 18227 (VoicePanelSettingsOverview)
 import LogAggregator from "LogAggregator" /* 7 */;
 import initialize from "initialize" /* 504 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
@@ -23,16 +23,16 @@ import useIsSecureFramesVerified from "useIsSecureFramesVerified" /* 8662 */;
 import SecureFramesPlatformUtilsDefault from "SecureFramesPlatformUtils" /* 8685 */;
 import showShareActionSheet from "showShareActionSheet" /* 8691 */;
 import useIsSecureFramesUIEnabled from "useIsSecureFramesUIEnabled" /* 8708 */;
-import StageChannelUnifiedCallExperiment from "StageChannelUnifiedCallExperiment" /* 10272 */;
-import ChannelCallConnectingScreen from "ChannelCallConnectingScreen" /* 10388 */;
-import ShieldLockIcon from "ShieldLockIcon" /* 14324 */;
-import WrenchIcon from "WrenchIcon" /* 17192 */;
-import VoicePanelSettingsActionCreators from "VoicePanelSettingsActionCreators" /* 18217 */;
-import getChannelInfoSubtitleDefault from "getChannelInfoSubtitle" /* 18220 */;
+import StageChannelUnifiedCallExperiment from "StageChannelUnifiedCallExperiment" /* 10273 */;
+import ChannelCallConnectingScreen from "ChannelCallConnectingScreen" /* 10389 */;
+import ShieldLockIcon from "ShieldLockIcon" /* 14325 */;
+import WrenchIcon from "WrenchIcon" /* 17200 */;
+import VoicePanelSettingsActionCreators from "VoicePanelSettingsActionCreators" /* 18225 */;
+import getChannelInfoSubtitleDefault from "getChannelInfoSubtitle" /* 18228 */;
 import noop from "module_19" /* 19 */;
 import EmbeddedActivitiesStore from "EmbeddedActivitiesStore" /* 4891 */;
 import ChannelRTCStore from "ChannelRTCStore" /* 6933 */;
-import ChannelCallLifecycleStore from "ChannelCallLifecycleStore" /* 10023 */;
+import ChannelCallLifecycleStore from "ChannelCallLifecycleStore" /* 10024 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
 import ChannelStore from "ChannelStore" /* 4892 */;
 import MediaEngineStore from "MediaEngineStore" /* 2132 */;
@@ -250,7 +250,7 @@ export default noop.memo(function VoicePanelSettingsOverview(guildId) {
   }, items9);
   const items11 = [channelId, stateFromStores4];
   const callback4 = stateFromStores1.useCallback(() => {
-    ActionSheetActionCreatorsDefault.openLazy(asyncRequireImpl(18221, dependencyMap.paths), closure_17, { channelId });
+    ActionSheetActionCreatorsDefault.openLazy(asyncRequireImpl(18229, dependencyMap.paths), closure_17, { channelId });
   }, items10);
   const callback5 = stateFromStores1.useCallback(() => {
     if (null != stateFromStores4) {

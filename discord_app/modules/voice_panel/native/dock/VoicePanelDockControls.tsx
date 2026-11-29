@@ -1,19 +1,19 @@
-// === Module 18232: VoicePanelDockControls ===
+// === Module 18240: VoicePanelDockControls ===
 
-// Module 18232 (VoicePanelDockControls)
+// Module 18240 (VoicePanelDockControls)
 import native from "native" /* 575 */;
 import util from "util" /* 1112 */;
 import HapticUtils from "HapticUtils" /* 5259 */;
 import SelectedChannelActionCreatorsDefault from "SelectedChannelActionCreators" /* 6797 */;
 import IconButton from "IconButton" /* 7944 */;
 import _modDef9026 from "module_9026" /* 9026 */;
-import VoiceActionUtils from "VoiceActionUtils" /* 10503 */;
-import VoicePanelStateContextDefault from "VoicePanelStateContext" /* 11789 */;
-import _modDef13524 from "module_13524" /* 13524 */;
-import useDockBoxShadowDefault from "useDockBoxShadow" /* 18229 */;
-import useSoundboardConfig from "useSoundboardConfig" /* 18233 */;
-import VoicePanelDockPTTButtonDefault from "VoicePanelDockPTTButton" /* 18253 */;
-import VoicePanelDockButtonRimDefault from "VoicePanelDockButtonRim" /* 18256 */;
+import VoiceActionUtils from "VoiceActionUtils" /* 10504 */;
+import VoicePanelStateContextDefault from "VoicePanelStateContext" /* 11791 */;
+import _modDef13525 from "module_13525" /* 13525 */;
+import useDockBoxShadowDefault from "useDockBoxShadow" /* 18237 */;
+import useSoundboardConfig from "useSoundboardConfig" /* 18241 */;
+import VoicePanelDockPTTButtonDefault from "VoicePanelDockPTTButton" /* 18261 */;
+import VoicePanelDockButtonRimDefault from "VoicePanelDockButtonRim" /* 18264 */;
 import noop from "module_19" /* 19 */;
 import ChannelStore from "ChannelStore" /* 4892 */;
 import MediaEngineStore from "MediaEngineStore" /* 2132 */;
@@ -88,7 +88,7 @@ function DockSoundboardButton(arg0) {
   const obj = { accessibilityLabel: null, variant: "secondary", size: "sm", icon: null, onPress: null, disabled: null, accessibilityHint: null };
   const intl = util.intl;
   obj.accessibilityLabel = intl.string(util.t.ABjMWI);
-  obj.icon = _modDef13524;
+  obj.icon = _modDef13525;
   obj.onPress = onPress;
   obj.disabled = disabled;
   obj.accessibilityHint = disabledAccessibilityHint;
@@ -99,7 +99,7 @@ const InputModes = fn(1071).InputModes;
 const jsxProd = fn(21);
 ({ jsx: closure_9, jsxs: closure_10 } = jsxProd);
 const createStyles = fn(5043);
-let obj = { actions: { flexDirection: "row", alignItems: "center", gap: fn(11813).DOCK_GAP }, buttonShadow: { borderRadius: nativeDefault.modules.button.BORDER_RADIUS } };
+let obj = { actions: { flexDirection: "row", alignItems: "center", gap: fn(11815).DOCK_GAP }, buttonShadow: { borderRadius: nativeDefault.modules.button.BORDER_RADIUS } };
 let closure_11 = createStyles.createStyles(obj);
 let obj3 = { borderRadius: nativeDefault.modules.button.BORDER_RADIUS };
 const size = fn(2);

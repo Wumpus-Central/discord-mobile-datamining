@@ -1,6 +1,6 @@
-// === Module 18901: ConjurePerfTraceStats ===
+// === Module 18913: ConjurePerfTraceStats ===
 
-// Module 18901 (ConjurePerfTraceStats)
+// Module 18913 (ConjurePerfTraceStats)
 import ConjurePerfTraceLayout from "ConjurePerfTraceLayout" /* 7717 */;
 import size from "module_2" /* 2 */;
 
@@ -66,7 +66,7 @@ export function sumPerfTraceStats(memo) {
   const obj = { categories: null, busyMs: null, model: null };
   const PERF_CATEGORIES = ConjurePerfTraceLayout.PERF_CATEGORIES;
   obj.categories = PERF_CATEGORIES.map((category) => {
-    const f134358 = (categories) => {
+    const f134438 = (categories) => {
       categories = categories.categories;
       const found = categories.find((category) => category.category === closure_1_0);
       let num;
@@ -78,11 +78,11 @@ export function sumPerfTraceStats(memo) {
       }
       return num;
     };
-    return { category, ms: f116752.reduce((acc, item) => acc + f134358(item), 0) };
+    return { category, ms: f116827.reduce((acc, item) => acc + f134438(item), 0) };
   });
-  let f116752 = (busyMs) => busyMs.busyMs;
-  obj.busyMs = mapped.reduce((acc, item) => acc + f134358(item), 0);
-  f116752 = (model) => model.model.costUsd;
-  obj.model = { calls: mapped.reduce((acc, item) => acc + f134358(item), 0), input: mapped.reduce((acc, item) => acc + f134358(item), 0), output: mapped.reduce((acc, item) => acc + f134358(item), 0), cacheRead: mapped.reduce((acc, item) => acc + f134358(item), 0), cacheWrite: mapped.reduce((acc, item) => acc + f134358(item), 0), costUsd: mapped.reduce((acc, item) => acc + f134358(item), 0) };
+  let f116827 = (busyMs) => busyMs.busyMs;
+  obj.busyMs = mapped.reduce((acc, item) => acc + f134438(item), 0);
+  f116827 = (model) => model.model.costUsd;
+  obj.model = { calls: mapped.reduce((acc, item) => acc + f134438(item), 0), input: mapped.reduce((acc, item) => acc + f134438(item), 0), output: mapped.reduce((acc, item) => acc + f134438(item), 0), cacheRead: mapped.reduce((acc, item) => acc + f134438(item), 0), cacheWrite: mapped.reduce((acc, item) => acc + f134438(item), 0), costUsd: mapped.reduce((acc, item) => acc + f134438(item), 0) };
   return obj;
 }

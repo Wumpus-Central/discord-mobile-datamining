@@ -1,11 +1,11 @@
-// === Module 14384: RemoveRecipientSystemMessage ===
+// === Module 14385: RemoveRecipientSystemMessage ===
 
-// Module 14384 (RemoveRecipientSystemMessage)
+// Module 14385 (RemoveRecipientSystemMessage)
 import util from "util" /* 1112 */;
 import ChannelRecord from "ChannelRecord" /* 4896 */;
-import useAuthorWithProcessedColor from "useAuthorWithProcessedColor" /* 12008 */;
-import formatUsernameOnClickDefault from "formatUsernameOnClick" /* 14379 */;
-import createCommonMessageDefault from "createCommonMessage" /* 14380 */;
+import useAuthorWithProcessedColor from "useAuthorWithProcessedColor" /* 12010 */;
+import formatUsernameOnClickDefault from "formatUsernameOnClick" /* 14380 */;
+import createCommonMessageDefault from "createCommonMessage" /* 14381 */;
 import ChannelStore from "ChannelStore" /* 4892 */;
 import UserStore from "UserStore" /* 1387 */;
 import size from "module_2" /* 2 */;

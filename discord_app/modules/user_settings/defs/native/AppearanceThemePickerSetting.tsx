@@ -1,12 +1,12 @@
-// === Module 16885: AppearanceThemePickerSetting ===
+// === Module 16893: AppearanceThemePickerSetting ===
 
-// Module 16885 (AppearanceThemePickerSetting)
+// Module 16893 (AppearanceThemePickerSetting)
 import initialize from "initialize" /* 504 */;
 import util from "util" /* 1112 */;
 import ThemeStore from "ThemeStore" /* 1191 */;
 
 require = fn;
-const SettingBuilders = fn(11970);
+const SettingBuilders = fn(11972);
 const route = SettingBuilders.createRoute({
   useTitle() {
     const intl = util.intl;
@@ -17,7 +17,7 @@ const route = SettingBuilders.createRoute({
     items = [ThemeStore];
     return !initialize.useStateFromStores(items, () => sameAsDeviceThemeEnabled.isSameAsDeviceThemeEnabled());
   },
-  useTrailing: fn(16879).useAppearanceSettingTrailing,
+  useTrailing: fn(16887).useAppearanceSettingTrailing,
   screen: {
     route: fn(1071).UserSettingsSections.APPEARANCE_THEME_PICKER,
     getComponent() {

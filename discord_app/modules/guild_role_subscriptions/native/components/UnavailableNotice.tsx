@@ -1,10 +1,10 @@
-// === Module 18400: UnavailableNotice ===
+// === Module 18408: UnavailableNotice ===
 
-// Module 18400 (UnavailableNotice)
+// Module 18408 (UnavailableNotice)
 import nativeDefault from "native" /* 575 */;
 import Text_Text from "Text/Text" /* 5634 */;
 import FastImageDefault from "FastImage" /* 5730 */;
-import _modDef17978 from "module_17978" /* 17978 */;
+import _modDef17986 from "module_17986" /* 17986 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
@@ -32,7 +32,7 @@ export default function UnavailableNotice(brightTitle) {
   ({ container: arr[0], unavailableContainer: arr[1] } = tmp);
   obj.style = items;
   const obj2 = { style: tmp.unavailableInfo, children: null };
-  const obj3 = { source: _modDef17978 };
+  const obj3 = { source: _modDef17986 };
   const items1 = [React4(FastImageDefault, obj3), , ];
   const items2 = [tmp.joinCtaTitle, ];
   if (brightTitle) {

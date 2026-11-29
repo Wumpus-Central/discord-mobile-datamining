@@ -3,13 +3,11 @@
 // Module 9755 (openEmojiActionSheet)
 import EmojiConstants from "EmojiConstants" /* 1390 */;
 import AvatarUtilsDefault from "AvatarUtils" /* 1413 */;
-import KeyboardManagerUtils from "KeyboardManagerUtils" /* 2019 */;
-import asyncRequireImpl from "asyncRequireImpl" /* 2120 */;
-import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5257 */;
+import showEmojiActionSheetDefault from "showEmojiActionSheet" /* 9756 */;
 import size from "module_2" /* 2 */;
 
 const EMOJI_URL_BASE_SIZE = EmojiConstants.EMOJI_URL_BASE_SIZE;
-let result = size.fileFinishedImporting("modules/emoji_picker/native/components/openEmojiActionSheet.tsx");
+const result = size.fileFinishedImporting("modules/emoji_picker/native/components/openEmojiActionSheet.tsx");
 
 export function openEmojiActionSheet(uniqueName) {
   if (null != uniqueName.uniqueName) {
@@ -23,17 +21,14 @@ export function openEmojiActionSheet(uniqueName) {
         obj4.content = ":" + name + ":";
         let obj = obj4;
       }
-      const result = KeyboardManagerUtils.dismissGlobalKeyboard();
-      const obj6 = ActionSheetActionCreatorsDefault;
-      const obj7 = { emojiNode: obj };
-      obj6.openLazy(asyncRequireImpl(9756, dependencyMap.paths), "MessageEmojiActionSheet", obj7, "stack");
+      showEmojiActionSheetDefault(obj);
     }
     obj = { id: uniqueName.id, alt: name, src: null };
     if (null != uniqueName.id) {
-      const obj10 = { id: null, animated: null, size: null };
+      const obj6 = { id: null, animated: null, size: null };
       ({ id: obj3.id, animated: obj3.animated } = uniqueName);
-      obj10.size = EMOJI_URL_BASE_SIZE;
-      let url = AvatarUtilsDefault.getEmojiURL(obj10);
+      obj6.size = EMOJI_URL_BASE_SIZE;
+      let url = AvatarUtilsDefault.getEmojiURL(obj6);
     } else {
       url = uniqueName.url;
     }

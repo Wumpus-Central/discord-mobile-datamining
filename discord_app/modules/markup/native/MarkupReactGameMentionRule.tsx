@@ -1,6 +1,6 @@
-// === Module 10651: MarkupReactGameMentionRule ===
+// === Module 10652: MarkupReactGameMentionRule ===
 
-// Module 10651 (MarkupReactGameMentionRule)
+// Module 10652 (MarkupReactGameMentionRule)
 import nativeDefault from "native" /* 575 */;
 import useGame from "useGame" /* 8720 */;
 import GameProfileActionCreatorsDefault from "GameProfileActionCreators" /* 8750 */;

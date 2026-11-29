@@ -1,6 +1,6 @@
-// === Module 12503: CommunicationDisabledActionCreators ===
+// === Module 12504: CommunicationDisabledActionCreators ===
 
-// Module 12503 (CommunicationDisabledActionCreators)
+// Module 12504 (CommunicationDisabledActionCreators)
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 
 const size = fn(2);
@@ -25,7 +25,7 @@ export default {
           const obj3 = { value, done: true };
           return obj3;
         } else {
-          return { value: "HermesInternal", done: null };
+          return { value: "JSON", done: "JSON" };
         }
       } else {
         try {
@@ -60,7 +60,7 @@ export default {
             return obj;
           } else {
             guildId = 3;
-            return { value: "HermesInternal", done: null };
+            return { value: "JSON", done: "JSON" };
           }
         } catch (tmp15) {
           guildId = tmp;

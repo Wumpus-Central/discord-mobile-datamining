@@ -1,6 +1,6 @@
-// === Module 13579: getBoostLifecyclePhase ===
+// === Module 13580: getBoostLifecyclePhase ===
 
-// Module 13579 (getBoostLifecyclePhase)
+// Module 13580 (getBoostLifecyclePhase)
 import SnowflakeUtilsDefault from "SnowflakeUtils" /* 11 */;
 import size from "module_2" /* 2 */;
 

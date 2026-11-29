@@ -1,6 +1,6 @@
-// === Module 16439: FamilyCenterAvatarPair ===
+// === Module 16440: FamilyCenterAvatarPair ===
 
-// Module 16439 (FamilyCenterAvatarPair)
+// Module 16440 (FamilyCenterAvatarPair)
 import useStateFromStores from "useStateFromStores" /* 563 */;
 import nativeDefault from "native" /* 575 */;
 import native from "native" /* 1186 */;
@@ -28,7 +28,7 @@ export default function FamilyCenterAvatarPair(otherUser) {
     tmp5 = null;
     if (undefined !== otherUser) {
       const obj2 = { style: tmp.avatars, children: null };
-      const obj3 = { size: native.AvatarSizes.LARGE_48, user: stateFromStores, guildId: "Array", avatarDecoration: stateFromStores.avatarDecoration };
+      const obj3 = { size: native.AvatarSizes.LARGE_48, user: stateFromStores, guildId: "t", avatarDecoration: stateFromStores.avatarDecoration };
       const items1 = [React4(native.Avatar, obj3), , ];
       const obj4 = { style: null, size: null, source: null };
       const items2 = [tmp.icon, iconStyles];
@@ -36,7 +36,7 @@ export default function FamilyCenterAvatarPair(otherUser) {
       obj4.size = native.Icon.Sizes.EXTRA_SMALL;
       obj4.source = iconSrc;
       items1[1] = React4(native.Icon, obj4);
-      const obj5 = { size: native.AvatarSizes.LARGE_48, user: otherUser, guildId: "Array", avatarDecoration: otherUser.avatarDecoration };
+      const obj5 = { size: native.AvatarSizes.LARGE_48, user: otherUser, guildId: "t", avatarDecoration: otherUser.avatarDecoration };
       items1[2] = React4(native.Avatar, obj5);
       obj2.children = items1;
       tmp5 = hasOwnProperty(View, obj2);

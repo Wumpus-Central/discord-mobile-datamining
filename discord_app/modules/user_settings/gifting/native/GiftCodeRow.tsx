@@ -1,12 +1,12 @@
-// === Module 14041: GiftCodeRow ===
+// === Module 14042: GiftCodeRow ===
 
-// Module 14041 (GiftCodeRow)
+// Module 14042 (GiftCodeRow)
 import nativeDefault from "native" /* 575 */;
 import native from "native" /* 1186 */;
 import GiftCodeUtils from "GiftCodeUtils" /* 5790 */;
 import showShareActionSheet from "showShareActionSheet" /* 8691 */;
-import GiftCodeActionCreatorsDefault from "GiftCodeActionCreators" /* 11936 */;
-import copyGiftCodeDefault from "copyGiftCode" /* 14042 */;
+import GiftCodeActionCreatorsDefault from "GiftCodeActionCreators" /* 11938 */;
+import copyGiftCodeDefault from "copyGiftCode" /* 14043 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;

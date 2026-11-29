@@ -1,7 +1,7 @@
-// === Module 18482: useConjurePublishRemix ===
+// === Module 18490: useConjurePublishRemix ===
 
-// Module 18482 (useConjurePublishRemix)
-import useConjureSharingModeDefault from "useConjureSharingMode" /* 18483 */;
+// Module 18490 (useConjurePublishRemix)
+import useConjureSharingModeDefault from "useConjureSharingMode" /* 18491 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
 

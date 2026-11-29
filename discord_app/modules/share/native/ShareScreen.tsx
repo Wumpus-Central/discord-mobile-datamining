@@ -1,10 +1,10 @@
-// === Module 15313: ShareScreen ===
+// === Module 15314: ShareScreen ===
 
-// Module 15313 (ShareScreen)
+// Module 15314 (ShareScreen)
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1112 */;
-import ShareAttachmentsDefault from "ShareAttachments" /* 15317 */;
-import ShareEmbedDefault from "ShareEmbed" /* 15318 */;
+import ShareAttachmentsDefault from "ShareAttachments" /* 15318 */;
+import ShareEmbedDefault from "ShareEmbed" /* 15319 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
@@ -117,7 +117,7 @@ export default function ShareScreen(appEntryKey) {
         let obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "HermesInternal", done: null };
+        return { value: "JSON", done: "JSON" };
       }
     } else {
       try {
@@ -205,7 +205,7 @@ export default function ShareScreen(appEntryKey) {
                                   const obj2 = { value, done: true };
                                   return obj2;
                                 } else {
-                                  return { value: "HermesInternal", done: null };
+                                  return { value: "JSON", done: "JSON" };
                                 }
                               } else {
                                 try {
@@ -227,7 +227,7 @@ export default function ShareScreen(appEntryKey) {
                                       let channel2;
                                       c5 = 1;
                                       c6 = 1;
-                                      return { value: "Path", done: true };
+                                      return { value: "formatToPlainString", done: true };
                                     }
                                   } else if (1 === tmp7) {
                                     if (arg0 === 1) {
@@ -358,7 +358,7 @@ export default function ShareScreen(appEntryKey) {
             closure_129_6(false);
             closure_129_7.current = false;
             React = 3;
-            return { value: "HermesInternal", done: null };
+            return { value: "JSON", done: "JSON" };
           }
         } else if (arg0 === 1) {
           React = 3;

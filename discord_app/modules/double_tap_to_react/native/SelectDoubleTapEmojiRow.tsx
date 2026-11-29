@@ -1,6 +1,6 @@
-// === Module 13355: SelectDoubleTapEmojiRow ===
+// === Module 13356: SelectDoubleTapEmojiRow ===
 
-// Module 13355 (SelectDoubleTapEmojiRow)
+// Module 13356 (SelectDoubleTapEmojiRow)
 import nativeDefault from "native" /* 575 */;
 import AvatarUtilsDefault from "AvatarUtils" /* 1413 */;
 import MessageReactionsTypes from "MessageReactionsTypes" /* 5625 */;
@@ -121,7 +121,7 @@ export default noop.memo(function SelectDoubleTapEmojiRow(selectedEmoji) {
   items = [onPressEmoji];
   const stateFromStores = selectedEmoji(substr[9]).useStateFromStores(items, () => onPressEmoji.useReducedMotion);
   const found = frequentlyUsedReactionEmojis.filter((emoji) => {
-    const obj2 = { emoji, channel: "Array", intention: constants.DEFAULT_REACT_EMOJI };
+    const obj2 = { emoji, channel: "t", intention: constants.DEFAULT_REACT_EMOJI };
     return !onPressEmoji(substr[15]).isEmojiFilteredOrLocked(obj2);
   });
   substr = found.slice(0, rounded - 1);
@@ -152,7 +152,7 @@ export default noop.memo(function SelectDoubleTapEmojiRow(selectedEmoji) {
   const obj4 = {
     accessibilityRole: "button",
     onPress() {
-      const obj2 = { onPressEmoji, channel: "r", pickerIntention: constants.DEFAULT_REACT_EMOJI, reactionType: MessageReactionsTypes.ReactionTypes.NORMAL, startExpanded: null };
+      const obj2 = { onPressEmoji, channel: "isArray", pickerIntention: constants.DEFAULT_REACT_EMOJI, reactionType: MessageReactionsTypes.ReactionTypes.NORMAL, startExpanded: null };
       const result = openEmojiPickerActionSheet.openEmojiPickerActionSheet(obj2, "stack");
     },
     style: null,

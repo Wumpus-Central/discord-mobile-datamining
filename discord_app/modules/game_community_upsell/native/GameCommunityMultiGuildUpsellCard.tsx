@@ -1,6 +1,6 @@
-// === Module 18014: GameCommunityMultiGuildUpsellCard ===
+// === Module 18022: GameCommunityMultiGuildUpsellCard ===
 
-// Module 18014 (GameCommunityMultiGuildUpsellCard)
+// Module 18022 (GameCommunityMultiGuildUpsellCard)
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1112 */;
 import AvatarUtilsDefault from "AvatarUtils" /* 1413 */;
@@ -132,7 +132,7 @@ export default function GameCommunityMultiGuildUpsellCard(guild) {
         const obj3 = { value, done: true };
         return obj3;
       } else {
-        return { value: "HermesInternal", done: null };
+        return { value: "JSON", done: "JSON" };
       }
     } else {
       try {

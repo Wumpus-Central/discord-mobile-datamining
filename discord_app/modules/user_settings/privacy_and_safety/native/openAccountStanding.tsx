@@ -1,6 +1,6 @@
-// === Module 12591: openAccountStanding ===
+// === Module 12592: openAccountStanding ===
 
-// Module 12591 (openAccountStanding)
+// Module 12592 (openAccountStanding)
 import Constants from "Constants" /* 1071 */;
 import openUserSettings from "openUserSettings" /* 8109 */;
 import size from "module_2" /* 2 */;

@@ -1,6 +1,6 @@
-// === Module 19843: ? ===
+// === Module 19852: ? ===
 
-// Module 19843
+// Module 19852
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("../discord_assets/assets/mana/asset-library/generated/LanternSpotIllustration-3x.png.js");

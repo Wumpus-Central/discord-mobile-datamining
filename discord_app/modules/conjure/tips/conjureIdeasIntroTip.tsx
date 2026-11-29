@@ -1,7 +1,7 @@
-// === Module 18695: conjureIdeasIntroTip ===
+// === Module 18703: conjureIdeasIntroTip ===
 
-// Module 18695 (conjureIdeasIntroTip)
-import conjureBotPermissionsTip from "conjureBotPermissionsTip" /* 18692 */;
+// Module 18703 (conjureIdeasIntroTip)
+import conjureBotPermissionsTip from "conjureBotPermissionsTip" /* 18700 */;
 import size from "module_2" /* 2 */;
 
 function resolveIdeasIntroTip(agentIdle) {

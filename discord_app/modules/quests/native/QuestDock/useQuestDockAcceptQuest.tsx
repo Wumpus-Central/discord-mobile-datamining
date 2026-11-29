@@ -1,6 +1,6 @@
-// === Module 16799: useQuestDockAcceptQuest ===
+// === Module 16807: useQuestDockAcceptQuest ===
 
-// Module 16799 (useQuestDockAcceptQuest)
+// Module 16807 (useQuestDockAcceptQuest)
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import noop from "module_19" /* 19 */;
 import QuestStore from "QuestStore" /* 8375 */;

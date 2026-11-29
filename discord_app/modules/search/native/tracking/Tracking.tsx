@@ -1,14 +1,14 @@
-// === Module 13321: Tracking ===
+// === Module 13322: Tracking ===
 
-// Module 13321 (Tracking)
+// Module 13322 (Tracking)
 import v1 from "v1" /* 1269 */;
 import UserSettings from "UserSettings" /* 4868 */;
 import AppAnalyticsUtilsDefault from "AppAnalyticsUtils" /* 6013 */;
-import SearchUtils from "SearchUtils" /* 13301 */;
-import SearchSessionAnalyticsManagerDefault from "SearchSessionAnalyticsManager" /* 13322 */;
-import SmartSearchAnalyticsManagerDefault from "SmartSearchAnalyticsManager" /* 13324 */;
+import SearchUtils from "SearchUtils" /* 13302 */;
+import SearchSessionAnalyticsManagerDefault from "SearchSessionAnalyticsManager" /* 13323 */;
+import SmartSearchAnalyticsManagerDefault from "SmartSearchAnalyticsManager" /* 13325 */;
 import ChannelStore from "ChannelStore" /* 4892 */;
-import SearchQueryStore from "SearchQueryStore" /* 13308 */;
+import SearchQueryStore from "SearchQueryStore" /* 13309 */;
 
 require = fn;
 let closure_5 = fn(9019).SEARCH_HISTORY_TO_ANALYTICS_SEARCH_HISTORY;

@@ -1,9 +1,9 @@
-// === Module 17845: FavoritesGuildCategoryActionSheet ===
+// === Module 17853: FavoritesGuildCategoryActionSheet ===
 
-// Module 17845 (FavoritesGuildCategoryActionSheet)
+// Module 17853 (FavoritesGuildCategoryActionSheet)
 import ToastUtils from "ToastUtils" /* 5724 */;
 import ClipboardUtils from "ClipboardUtils" /* 7538 */;
-import openFavoritesGuildCategorySettingsModalDefault from "openFavoritesGuildCategorySettingsModal" /* 17846 */;
+import openFavoritesGuildCategorySettingsModalDefault from "openFavoritesGuildCategorySettingsModal" /* 17854 */;
 import noop from "module_19" /* 19 */;
 import FavoriteStore from "FavoriteStore" /* 4895 */;
 
@@ -11,7 +11,7 @@ require = fn;
 function FavoritesGuildCategoryActionSheetConnected(category) {
   category = category.category;
   const onClose = category.onClose;
-  const tmp3 = onClose(11527)(category);
+  const tmp3 = onClose(11529)(category);
   dependencyMap = tmp3;
   const DeveloperMode = category(4868).DeveloperMode;
   const setting = DeveloperMode.useSetting();
@@ -35,7 +35,7 @@ function FavoritesGuildCategoryActionSheetConnected(category) {
   const intl = tmp4(1112).intl;
   obj6.label = intl.string(category(1112).t.zdPFs9);
   const tmp2 = onClose(5659)(category, true);
-  obj6.icon = closure_5(category(7548).ActionSheetRow.Icon, { IconComponent: category(10455).SettingsIcon });
+  obj6.icon = closure_5(category(7548).ActionSheetRow.Icon, { IconComponent: category(10456).SettingsIcon });
   obj6.onPress = function onPress() {
     openFavoritesGuildCategorySettingsModalDefault(category.id);
     onClose();
@@ -48,7 +48,7 @@ function FavoritesGuildCategoryActionSheetConnected(category) {
     const obj9 = { label: null, icon: null, onPress: null };
     const intl2 = tmp4(1112).intl;
     obj9.label = intl2.string(tmp4(1112).t["2visC6"]);
-    const obj10 = { IconComponent: tmp4(11082).IdIcon };
+    const obj10 = { IconComponent: tmp4(11083).IdIcon };
     obj9.icon = closure_5(tmp4(7548).ActionSheetRow.Icon, obj10);
     obj9.onPress = function onPress() {
       ClipboardUtils.copy(category.id);

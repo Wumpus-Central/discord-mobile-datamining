@@ -6,19 +6,19 @@ import native from "native" /* 1186 */;
 import BillingPlatformUtils from "BillingPlatformUtils" /* 2186 */;
 import BlockedPaymentsCountryExperiment from "BlockedPaymentsCountryExperiment" /* 9110 */;
 import openBlockedPaymentsCountryActionSheetDefault from "openBlockedPaymentsCountryActionSheet" /* 9305 */;
-import PromotionsHooks from "PromotionsHooks" /* 14029 */;
+import PromotionsHooks from "PromotionsHooks" /* 14030 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
 const jsx = fn(21).jsx;
-const SettingBuilders = fn(11970);
+const SettingBuilders = fn(11972);
 const route = SettingBuilders.createRoute({
   useTitle() {
     const intl = util.intl;
     return intl.string(util.t["jcSP+g"]);
   },
   parent: null,
-  IconComponent: fn(11308).GiftIcon,
+  IconComponent: fn(11309).GiftIcon,
   usePredicate() {
     return BillingPlatformUtils.isPremiumGiftingSupported();
   },

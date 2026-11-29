@@ -1,6 +1,6 @@
-// === Module 13129: CommandDetailsOverflowMenu ===
+// === Module 13130: CommandDetailsOverflowMenu ===
 
-// Module 13129 (CommandDetailsOverflowMenu)
+// Module 13130 (CommandDetailsOverflowMenu)
 import ToastUtils from "ToastUtils" /* 5724 */;
 import ClipboardUtils from "ClipboardUtils" /* 7538 */;
 import _modDef7746 from "module_7746" /* 7746 */;
@@ -23,7 +23,7 @@ export default function CommandDetailsOverflowMenu(commandId) {
         ClipboardUtils.copy(commandId);
         ToastUtils.presentIdCopied();
       };
-      obj.IconComponent = tmp(11082).IdIcon;
+      obj.IconComponent = tmp(11083).IdIcon;
       items = [obj];
       const obj2 = {
         items,

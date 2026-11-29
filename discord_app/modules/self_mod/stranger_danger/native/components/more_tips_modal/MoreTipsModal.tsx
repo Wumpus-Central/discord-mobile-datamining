@@ -1,6 +1,6 @@
-// === Module 11839: MoreTipsModal ===
+// === Module 11841: MoreTipsModal ===
 
-// Module 11839 (MoreTipsModal)
+// Module 11841 (MoreTipsModal)
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1112 */;
 import native from "native" /* 1186 */;
@@ -9,11 +9,11 @@ import MonitoringAgentDefault from "MonitoringAgent" /* 5811 */;
 import MetricEvents from "MetricEvents" /* 5816 */;
 import HeaderActionButton from "HeaderActionButton" /* 7751 */;
 import _modDef7752 from "module_7752" /* 7752 */;
-import SafetyWarningUtils from "SafetyWarningUtils" /* 11834 */;
-import SafetyTipsSectionDefault from "SafetyTipsSection" /* 11840 */;
-import WasThisHelpfulSectionDefault from "WasThisHelpfulSection" /* 11846 */;
+import SafetyWarningUtils from "SafetyWarningUtils" /* 11836 */;
+import SafetyTipsSectionDefault from "SafetyTipsSection" /* 11842 */;
+import WasThisHelpfulSectionDefault from "WasThisHelpfulSection" /* 11848 */;
 import noop from "module_19" /* 19 */;
-import ChannelSafetyWarningsStore from "ChannelSafetyWarningsStore" /* 11409 */;
+import ChannelSafetyWarningsStore from "ChannelSafetyWarningsStore" /* 11410 */;
 
 require = fn;
 function MoreTipsModalScreen(learnMore) {

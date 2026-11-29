@@ -1,6 +1,6 @@
-// === Module 13991: GuildBoostingUpsell ===
+// === Module 13992: GuildBoostingUpsell ===
 
-// Module 13991 (GuildBoostingUpsell)
+// Module 13992 (GuildBoostingUpsell)
 import initialize from "initialize" /* 504 */;
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1112 */;
@@ -17,22 +17,22 @@ import useSubscriptionPlansLoaded from "useSubscriptionPlansLoaded" /* 9377 */;
 import UploadIcon from "UploadIcon" /* 9703 */;
 import ReactionIcon from "ReactionIcon" /* 9705 */;
 import PremiumFeatureListDefault from "PremiumFeatureList" /* 9718 */;
-import StarIcon from "StarIcon" /* 9768 */;
-import StickerIcon from "StickerIcon" /* 10642 */;
-import HeadphonesIcon from "HeadphonesIcon" /* 13525 */;
-import _modDef13970 from "module_13970" /* 13970 */;
-import _modDef13992 from "module_13992" /* 13992 */;
-import BoostTier3Icon from "BoostTier3Icon" /* 13993 */;
-import _modDef13995 from "module_13995" /* 13995 */;
+import StarIcon from "StarIcon" /* 9769 */;
+import StickerIcon from "StickerIcon" /* 10643 */;
+import HeadphonesIcon from "HeadphonesIcon" /* 13526 */;
+import _modDef13971 from "module_13971" /* 13971 */;
+import _modDef13993 from "module_13993" /* 13993 */;
+import BoostTier3Icon from "BoostTier3Icon" /* 13994 */;
 import _modDef13996 from "module_13996" /* 13996 */;
 import _modDef13997 from "module_13997" /* 13997 */;
 import _modDef13998 from "module_13998" /* 13998 */;
 import _modDef13999 from "module_13999" /* 13999 */;
 import _modDef14000 from "module_14000" /* 14000 */;
-import GuildSubscriptionNoGuilds from "GuildSubscriptionNoGuilds" /* 14001 */;
-import PremiumSubscriptionPricingUpsellDefault from "PremiumSubscriptionPricingUpsell" /* 14005 */;
-import GuildBoostingGuildListDefault from "GuildBoostingGuildList" /* 14006 */;
-import PremiumSubscriptionUpsellDefault from "PremiumSubscriptionUpsell" /* 14007 */;
+import _modDef14001 from "module_14001" /* 14001 */;
+import GuildSubscriptionNoGuilds from "GuildSubscriptionNoGuilds" /* 14002 */;
+import PremiumSubscriptionPricingUpsellDefault from "PremiumSubscriptionPricingUpsell" /* 14006 */;
+import GuildBoostingGuildListDefault from "GuildBoostingGuildList" /* 14007 */;
+import PremiumSubscriptionUpsellDefault from "PremiumSubscriptionUpsell" /* 14008 */;
 import noop from "module_19" /* 19 */;
 import SortedGuildStore from "SortedGuildStore" /* 6164 */;
 
@@ -131,30 +131,30 @@ export default function GuildBoostingUpsell(arg0) {
   const obj13 = { style: tmp.features, features: null };
   const obj14 = { icon: null, label: null, IconComponent: null, color: null };
   const tmp7Result7 = PremiumFeatureListDefault;
-  obj14.icon = _modDef13996;
+  obj14.icon = _modDef13997;
   const intl5 = util.intl;
   obj14.label = intl5.string(util.t.Ts7BVI);
   obj14.IconComponent = ReactionIcon.ReactionIcon;
   obj14.color = nativeDefault.unsafe_rawColors.PREMIUM_PERK_YELLOW;
   const items3 = [obj14, , , , ];
-  const obj15 = { icon: _modDef13997, label: null, IconComponent: null, color: null };
+  const obj15 = { icon: _modDef13998, label: null, IconComponent: null, color: null };
   const intl6 = util.intl;
   obj15.label = intl6.string(util.t.QcJbt6);
   obj15.IconComponent = StickerIcon.StickerIcon;
   obj15.color = nativeDefault.unsafe_rawColors.PREMIUM_PERK_PURPLE;
   items3[1] = obj15;
-  const obj16 = { icon: _modDef13998, label: null, color: "#4173da", IconComponent: null };
+  const obj16 = { icon: _modDef13999, label: null, color: "#4173da", IconComponent: null };
   const intl7 = util.intl;
   obj16.label = intl7.string(util.t.rFNkf5);
   obj16.IconComponent = HeadphonesIcon.HeadphonesIcon;
   items3[2] = obj16;
-  const obj17 = { icon: _modDef13999, label: null, IconComponent: null, color: null };
+  const obj17 = { icon: _modDef14000, label: null, IconComponent: null, color: null };
   const intl8 = util.intl;
   obj17.label = intl8.string(util.t["BpjjS/"]);
   obj17.IconComponent = UploadIcon.UploadIcon;
   obj17.color = nativeDefault.unsafe_rawColors.GUILD_BOOSTING_PINK;
   items3[3] = obj17;
-  const obj18 = { icon: _modDef14000, label: null, IconComponent: null, color: null };
+  const obj18 = { icon: _modDef14001, label: null, IconComponent: null, color: null };
   const intl9 = util.intl;
   obj18.label = intl9.string(util.t["9g5Lgb"]);
   obj18.IconComponent = StarIcon.StarIcon;

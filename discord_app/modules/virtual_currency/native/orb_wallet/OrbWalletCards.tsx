@@ -14,13 +14,13 @@ import _modDef7231 from "module_7231" /* 7231 */;
 import XSmallIcon from "XSmallIcon" /* 7247 */;
 import IconButton from "IconButton" /* 7944 */;
 import _modDef9639 from "module_9639" /* 9639 */;
-import _modDef13111 from "module_13111" /* 13111 */;
+import _modDef13112 from "module_13112" /* 13112 */;
 import VirtualCurrencyAnalyticsUtil from "VirtualCurrencyAnalyticsUtil" /* 16512 */;
 import OrbWalletUtils from "OrbWalletUtils" /* 16514 */;
 import LocalSvgDefault from "LocalSvg" /* 16522 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
-import OrbChallengesStore from "OrbChallengesStore" /* 15237 */;
+import OrbChallengesStore from "OrbChallengesStore" /* 15238 */;
 
 require = fn;
 function BaseOrbWalletPrimaryCard(buttonSize) {
@@ -90,7 +90,7 @@ function OrbWalletShopPrimaryCard(arg0) {
   obj.subTextDescription = intl3.string(_modDef2387.HACucK);
   const intl4 = util.intl;
   obj.buttonText = intl4.string(_modDef2387["7raRgL"]);
-  obj.buttonIcon = _modDef13111;
+  obj.buttonIcon = _modDef13112;
   obj.onCtaPress = onCtaPress;
   obj.onClose = onClose;
   return closure_1_11(BaseOrbWalletPrimaryCard, obj);
@@ -156,8 +156,8 @@ export function getWalletPrimaryCardType(isPremiumSubscriber, balance) {
 export function useOrbWalletPrimaryCard(balance) {
   let obj = orbWalletAnalyticsPage(16514);
   orbWalletAnalyticsPage = obj.useOrbWalletAnalyticsPage();
-  const isPremiumSubscriber = orbWalletAnalyticsPage(9820).useIsPremiumSubscriber(PremiumTypes.TIER_2);
-  obj2 = orbWalletAnalyticsPage(9820);
+  const isPremiumSubscriber = orbWalletAnalyticsPage(9821).useIsPremiumSubscriber(PremiumTypes.TIER_2);
+  obj2 = orbWalletAnalyticsPage(9821);
   items = [OrbChallengesStore];
   const stateFromStores = orbWalletAnalyticsPage(504).useStateFromStores(items, () => OrbChallengesStore.nitroGatedOrbMultiplier);
   if (isPremiumSubscriber) {

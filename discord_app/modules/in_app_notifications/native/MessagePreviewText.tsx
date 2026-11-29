@@ -1,6 +1,6 @@
-// === Module 10637: MessagePreviewText ===
+// === Module 10638: MessagePreviewText ===
 
-// Module 10637 (MessagePreviewText)
+// Module 10638 (MessagePreviewText)
 import nativeDefault from "native" /* 575 */;
 import utils_ColorUtils from "utils/ColorUtils" /* 1089 */;
 import MessageEmbedTypes from "MessageEmbedTypes" /* 1093 */;
@@ -10,12 +10,12 @@ import isForwardMessageDefault from "isForwardMessage" /* 5657 */;
 import ChannelListLayoutTypes from "ChannelListLayoutTypes" /* 5704 */;
 import FastImageDefault from "FastImage" /* 5730 */;
 import useMessageAuthor from "useMessageAuthor" /* 6770 */;
-import InAppNotificationUtils from "InAppNotificationUtils" /* 10627 */;
-import useTruncatedGradientColorsDefault from "useTruncatedGradientColors" /* 10638 */;
-import ChannelRowPreview from "ChannelRowPreview" /* 10639 */;
-import usePreviewableMedia from "usePreviewableMedia" /* 10659 */;
-import usePreviewableMediaText from "usePreviewableMediaText" /* 10664 */;
-import useGetInitialMessagePreview from "useGetInitialMessagePreview" /* 10665 */;
+import InAppNotificationUtils from "InAppNotificationUtils" /* 10628 */;
+import useTruncatedGradientColorsDefault from "useTruncatedGradientColors" /* 10639 */;
+import ChannelRowPreview from "ChannelRowPreview" /* 10640 */;
+import usePreviewableMedia from "usePreviewableMedia" /* 10660 */;
+import usePreviewableMediaText from "usePreviewableMediaText" /* 10665 */;
+import useGetInitialMessagePreview from "useGetInitialMessagePreview" /* 10666 */;
 import noop from "module_19" /* 19 */;
 import ChannelStore from "ChannelStore" /* 4892 */;
 
@@ -133,7 +133,7 @@ function EmbedCard(embed) {
   return React6(View, obj2);
 }
 const View = fn(17).View;
-const InAppNotificationConstants = fn(10628);
+const InAppNotificationConstants = fn(10629);
 ({ IN_APP_NOTIFICATION_MAX_HEIGHT: closure_6, NOTIFICATION_PREVIEW_LINE_CLAMP: metroImportDefault } = InAppNotificationConstants);
 const Fonts = fn(1082).Fonts;
 const jsxProd = fn(21);
@@ -150,7 +150,7 @@ let obj7 = { borderRadius: nativeDefault.radii.sm, paddingTop: nativeDefault.spa
 obj6.embedAccentBar = { width: 4, marginTop: -nativeDefault.space.PX_8, marginBottom: -nativeDefault.space.PX_8, alignSelf: "stretch" };
 let obj8 = { width: 4, marginTop: -nativeDefault.space.PX_8, marginBottom: -nativeDefault.space.PX_8, alignSelf: "stretch" };
 obj6.embedTextContainer = { flex: 1, gap: nativeDefault.space.PX_4, paddingVertical: nativeDefault.space.PX_4, paddingHorizontal: nativeDefault.space.PX_8 };
-let size = { borderRadius: nativeDefault.radii.xs, overflow: "hidden", height: 60, width: "HermesInternal" };
+let size = { borderRadius: nativeDefault.radii.xs, overflow: "hidden", height: 60, width: "JSON" };
 obj6.embedMediaContainer = size;
 obj6.embedMedia = { width: "100%", height: "100%" };
 let closure_11 = createStyles.createStyles(obj6);

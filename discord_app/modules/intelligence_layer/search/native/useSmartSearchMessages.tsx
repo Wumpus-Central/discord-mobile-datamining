@@ -1,10 +1,10 @@
-// === Module 19057: useSmartSearchMessages ===
+// === Module 19068: useSmartSearchMessages ===
 
-// Module 19057 (useSmartSearchMessages)
-import SmartSearchUtils from "SmartSearchUtils" /* 13297 */;
-import SmartSearchTypes from "SmartSearchTypes" /* 13299 */;
+// Module 19068 (useSmartSearchMessages)
+import SmartSearchUtils from "SmartSearchUtils" /* 13298 */;
+import SmartSearchTypes from "SmartSearchTypes" /* 13300 */;
 import noop from "module_19" /* 19 */;
-import SuggestedSearchStore from "SuggestedSearchStore" /* 13295 */;
+import SuggestedSearchStore from "SuggestedSearchStore" /* 13296 */;
 
 require = fn;
 const SearchListItemTypes = fn(9020).SearchListItemTypes;

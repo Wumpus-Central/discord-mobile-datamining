@@ -1,10 +1,10 @@
-// === Module 19450: VoicePanelContainer ===
+// === Module 19461: VoicePanelContainer ===
 
-// Module 19450 (VoicePanelContainer)
+// Module 19461 (VoicePanelContainer)
 import _mod4958 from "module_4958" /* 4958 */;
 import native from "native" /* 5104 */;
-import VoicePanelControllerDefault from "VoicePanelController" /* 19451 */;
-import VoicePanelUIDefault from "VoicePanelUI" /* 19473 */;
+import VoicePanelControllerDefault from "VoicePanelController" /* 19462 */;
+import VoicePanelUIDefault from "VoicePanelUI" /* 19484 */;
 import noop from "module_19" /* 19 */;
 import ChannelStore from "ChannelStore" /* 4892 */;
 import VoicePanelStore from "VoicePanelStore" /* 6965 */;

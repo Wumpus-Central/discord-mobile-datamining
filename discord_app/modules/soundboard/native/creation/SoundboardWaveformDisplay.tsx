@@ -1,12 +1,12 @@
-// === Module 20045: SoundboardWaveformDisplay ===
+// === Module 20054: SoundboardWaveformDisplay ===
 
-// Module 20045 (SoundboardWaveformDisplay)
+// Module 20054 (SoundboardWaveformDisplay)
 import nativeDefault from "native" /* 575 */;
-import downsampleWaveformDefault from "downsampleWaveform" /* 13221 */;
+import downsampleWaveformDefault from "downsampleWaveform" /* 13222 */;
 import noop from "module_19" /* 19 */;
 
 const View = fn(17).View;
-const WAVEFORM_WAVE_MAX_VALUE = fn(12967).WAVEFORM_WAVE_MAX_VALUE;
+const WAVEFORM_WAVE_MAX_VALUE = fn(12968).WAVEFORM_WAVE_MAX_VALUE;
 let jsx = fn(21).jsx;
 const createStyles = fn(5043);
 let obj2 = { container: { flexDirection: "row", alignItems: "center" }, bar: { flex: 1, marginHorizontal: 1, borderRadius: nativeDefault.radii.round }, barActive: null, barTrimmedOut: null };

@@ -1,6 +1,6 @@
-// === Module 12920: CheckpointSummaryStatsScreen ===
+// === Module 12921: CheckpointSummaryStatsScreen ===
 
-// Module 12920 (CheckpointSummaryStatsScreen)
+// Module 12921 (CheckpointSummaryStatsScreen)
 import initialize from "initialize" /* 504 */;
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1112 */;
@@ -17,17 +17,17 @@ import GuildIcon from "GuildIcon" /* 7052 */;
 import EmojiDefault from "Emoji" /* 7488 */;
 import UnknownGameIcon from "UnknownGameIcon" /* 8058 */;
 import useMeasuredLayoutDefault from "useMeasuredLayout" /* 8487 */;
-import FlagIcon from "FlagIcon" /* 9791 */;
-import CheckpointScreen from "CheckpointScreen" /* 12858 */;
-import CheckpointStatNumberDefault from "CheckpointStatNumber" /* 12859 */;
-import CheckpointTextDefault from "CheckpointText" /* 12860 */;
-import useIsCheckpointWideDefault from "useIsCheckpointWide" /* 12868 */;
-import CheckpointNumberUtils from "CheckpointNumberUtils" /* 12890 */;
-import CheckpointDisplayTextDefault from "CheckpointDisplayText" /* 12896 */;
-import CheckpointRecapCard from "CheckpointRecapCard" /* 12921 */;
+import FlagIcon from "FlagIcon" /* 9792 */;
+import CheckpointScreen from "CheckpointScreen" /* 12859 */;
+import CheckpointStatNumberDefault from "CheckpointStatNumber" /* 12860 */;
+import CheckpointTextDefault from "CheckpointText" /* 12861 */;
+import useIsCheckpointWideDefault from "useIsCheckpointWide" /* 12869 */;
+import CheckpointNumberUtils from "CheckpointNumberUtils" /* 12891 */;
+import CheckpointDisplayTextDefault from "CheckpointDisplayText" /* 12897 */;
+import CheckpointRecapCard from "CheckpointRecapCard" /* 12922 */;
 import noop from "module_19" /* 19 */;
 import AccessibilityStore from "AccessibilityStore" /* 5044 */;
-import CheckpointStore from "CheckpointStore" /* 12628 */;
+import CheckpointStore from "CheckpointStore" /* 12629 */;
 
 const GuildIconDefault = GuildIcon;
 const CheckpointScreenDefault = CheckpointScreen;

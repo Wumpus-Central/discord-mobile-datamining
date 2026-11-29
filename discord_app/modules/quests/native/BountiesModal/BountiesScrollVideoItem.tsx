@@ -3,7 +3,7 @@
 // Module 16540 (BountiesScrollVideoItem)
 import QuestContent from "QuestContent" /* 6876 */;
 import AdCreativeType from "AdCreativeType" /* 6878 */;
-import QuestContentImpressionTracker from "QuestContentImpressionTracker" /* 13849 */;
+import QuestContentImpressionTracker from "QuestContentImpressionTracker" /* 13850 */;
 import AdsVideoTypes from "AdsVideoTypes" /* 16541 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import _slicedToArray from "module_32" /* 32 */;
@@ -124,7 +124,7 @@ function BountiesScrollVideoItemInner(bounty) {
         const obj4 = { value, done: true };
         return obj4;
       } else {
-        return { value: "HermesInternal", done: null };
+        return { value: "JSON", done: "JSON" };
       }
     } else {
       try {
@@ -179,7 +179,7 @@ function BountiesScrollVideoItemInner(bounty) {
             });
           }
           c5 = 3;
-          return { value: "HermesInternal", done: null };
+          return { value: "JSON", done: "JSON" };
         }
       } catch (tmp27) {
         if (tmp4 === c3) {
@@ -310,7 +310,7 @@ export function BountiesScrollVideoItem(bounty) {
   if (flag4 === undefined) {
     flag4 = false;
   }
-  return flag3(bounty(13849).BillableAdPlacementImpressionTrackerNative, {
+  return flag3(bounty(13850).BillableAdPlacementImpressionTrackerNative, {
     adContentId: bounty.id,
     adCreativeType: bounty(6878).AdCreativeType.BOUNTY,
     questContent: bounty(6876).QuestContent.VIDEO_MODAL_MOBILE,

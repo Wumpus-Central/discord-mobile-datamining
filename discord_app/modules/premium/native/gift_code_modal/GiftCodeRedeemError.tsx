@@ -1,6 +1,6 @@
-// === Module 11960: GiftCodeRedeemError ===
+// === Module 11962: GiftCodeRedeemError ===
 
-// Module 11960 (GiftCodeRedeemError)
+// Module 11962 (GiftCodeRedeemError)
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1112 */;
 import Link from "Link" /* 1502 */;
@@ -9,8 +9,8 @@ import components_Button_Button from "components/Button/Button" /* 5641 */;
 import FastImageDefault from "FastImage" /* 5730 */;
 import ModalActionCreatorsDefault from "ModalActionCreators" /* 6130 */;
 import common_SafeAreaView from "common/SafeAreaView" /* 7480 */;
-import _modDef11961 from "module_11961" /* 11961 */;
-import _modDef11962 from "module_11962" /* 11962 */;
+import _modDef11963 from "module_11963" /* 11963 */;
+import _modDef11964 from "module_11964" /* 11964 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
@@ -30,9 +30,9 @@ export default function GiftCodeRedeemError(children) {
   const obj2 = { bottom: true, style: tmp.container, children: null };
   const obj3 = { contentContainerStyle: tmp.body, alwaysBounceVertical: false, children: null };
   if (theme.dark) {
-    let tmp8Result = _modDef11961;
+    let tmp8Result = _modDef11963;
   } else {
-    tmp8Result = _modDef11962;
+    tmp8Result = _modDef11964;
   }
   items = [hasOwnProperty(FastImageDefault, { source: tmp8Result }), , ];
   const obj4 = { variant: "heading-xl/semibold", style: tmp.header, children: null };

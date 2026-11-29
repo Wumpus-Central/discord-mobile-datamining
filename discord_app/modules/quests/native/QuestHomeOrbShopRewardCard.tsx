@@ -1,10 +1,10 @@
-// === Module 16611: QuestHomeOrbShopRewardCard ===
+// === Module 16613: QuestHomeOrbShopRewardCard ===
 
-// Module 16611 (QuestHomeOrbShopRewardCard)
+// Module 16613 (QuestHomeOrbShopRewardCard)
 import nativeDefault from "native" /* 575 */;
 import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5257 */;
 import CollectiblesProductUtils from "CollectiblesProductUtils" /* 6322 */;
-import openProductDetailsActionSheet from "openProductDetailsActionSheet" /* 11271 */;
+import openProductDetailsActionSheet from "openProductDetailsActionSheet" /* 11272 */;
 import noop from "module_19" /* 19 */;
 import UserStore from "UserStore" /* 1387 */;
 

@@ -1,11 +1,11 @@
-// === Module 14746: conjurePreviewGameCapture ===
+// === Module 14747: conjurePreviewGameCapture ===
 
-// Module 14746 (conjurePreviewGameCapture)
-import conjureMediaTickets from "conjureMediaTickets" /* 14749 */;
+// Module 14747 (conjurePreviewGameCapture)
+import conjureMediaTickets from "conjureMediaTickets" /* 14750 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import ConjureProjectStore from "ConjureProjectStore" /* 6934 */;
-import ConjureBuilderPreviewStore from "ConjureBuilderPreviewStore" /* 14747 */;
-import ConjureGameCapturesStore from "ConjureGameCapturesStore" /* 14748 */;
+import ConjureBuilderPreviewStore from "ConjureBuilderPreviewStore" /* 14748 */;
+import ConjureGameCapturesStore from "ConjureGameCapturesStore" /* 14749 */;
 
 require = fn;
 function getGameCaptureUrl() {
@@ -61,7 +61,7 @@ let closure_10 = async function _loadGameCapture(arg0) {
       const obj2 = { value, done: true };
       return obj2;
     } else {
-      return { value: "HermesInternal", done: null };
+      return { value: "JSON", done: "JSON" };
     }
   } else {
     try {
@@ -168,7 +168,7 @@ let closure_12 = async function _readConjurePreviewGameCapture(arg0) {
       const obj = { value, done: true };
       return obj;
     } else {
-      return { value: "HermesInternal", done: null };
+      return { value: "JSON", done: "JSON" };
     }
   } else {
     try {

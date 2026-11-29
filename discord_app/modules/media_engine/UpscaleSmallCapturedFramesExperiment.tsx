@@ -1,6 +1,6 @@
-// === Module 15505: UpscaleSmallCapturedFramesExperiment ===
+// === Module 15506: UpscaleSmallCapturedFramesExperiment ===
 
-// Module 15505 (UpscaleSmallCapturedFramesExperiment)
+// Module 15506 (UpscaleSmallCapturedFramesExperiment)
 import ApexExperiment from "ApexExperiment" /* 1451 */;
 import size from "module_2" /* 2 */;
 

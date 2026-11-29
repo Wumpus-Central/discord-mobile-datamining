@@ -1,7 +1,7 @@
-// === Module 11215: CollectiblesAnalyticsContext ===
+// === Module 11216: CollectiblesAnalyticsContext ===
 
-// Module 11215 (CollectiblesAnalyticsContext)
-import useShallowObjectMemoDefault from "useShallowObjectMemo" /* 11216 */;
+// Module 11216 (CollectiblesAnalyticsContext)
+import useShallowObjectMemoDefault from "useShallowObjectMemo" /* 11217 */;
 import noop from "module_19" /* 19 */;
 
 const jsx = fn(21).jsx;

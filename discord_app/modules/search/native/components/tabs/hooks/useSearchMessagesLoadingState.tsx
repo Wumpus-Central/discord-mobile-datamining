@@ -1,11 +1,11 @@
-// === Module 19041: useSearchMessagesLoadingState ===
+// === Module 19052: useSearchMessagesLoadingState ===
 
-// Module 19041 (useSearchMessagesLoadingState)
+// Module 19052 (useSearchMessagesLoadingState)
 import initialize from "initialize" /* 504 */;
-import SearchUtils from "SearchUtils" /* 13301 */;
-import usePlaceholderStyles from "usePlaceholderStyles" /* 18972 */;
+import SearchUtils from "SearchUtils" /* 13302 */;
+import usePlaceholderStyles from "usePlaceholderStyles" /* 18984 */;
 import SearchMessageStore from "SearchMessageStore" /* 6953 */;
-import SearchQueryStore from "SearchQueryStore" /* 13308 */;
+import SearchQueryStore from "SearchQueryStore" /* 13309 */;
 
 require = fn;
 let closure_4 = fn(9020).SEARCH_TABS_TO_SEARCH_QUERY_LIMITS;

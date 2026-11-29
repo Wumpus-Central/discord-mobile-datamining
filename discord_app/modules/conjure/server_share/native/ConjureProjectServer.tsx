@@ -1,17 +1,14 @@
-// === Module 18514: ConjureProjectServer ===
+// === Module 18522: ConjureProjectServer ===
 
-// Module 18514 (ConjureProjectServer)
-import showConjureProjectServerSheetDefault from "showConjureProjectServerSheet" /* 18518 */;
-import openConjureMakePersonalAlertDefault from "openConjureMakePersonalAlert" /* 18520 */;
-import openConjureUnpublishUserAppAlertDefault from "openConjureUnpublishUserAppAlert" /* 18522 */;
+// Module 18522 (ConjureProjectServer)
+import openConjureUnpublishUserAppAlertDefault from "openConjureUnpublishUserAppAlert" /* 18523 */;
 import noop from "module_19" /* 19 */;
 import GuildStore from "GuildStore" /* 4914 */;
 import ConjureProjectStore from "ConjureProjectStore" /* 6934 */;
 
 const require = fn;
 const isProjectOwner = fn(6934).isProjectOwner;
-const jsxProd = fn(21);
-({ jsx: closure_6, jsxs: metroImportDefault } = jsxProd);
+const jsx = fn(21).jsx;
 const size = fn(2);
 let result = size.fileFinishedImporting("modules/conjure/server_share/native/ConjureProjectServer.tsx");
 
@@ -34,68 +31,33 @@ export default function ConjureProjectServer(projectId) {
     }
     return name;
   }, items3);
-  const obj3 = projectId(504);
-  const tmp6 = projectId(18515).useConjureProjectServerCandidates(projectId).length > 0;
+  let tmp9Result = null;
   if (null != stateFromStores) {
+    tmp9Result = null;
     if (isProjectOwner(stateFromStores)) {
-      let stringResult;
-      if (!tmp6) {
-        const intl = tmp(1112).intl;
-        stringResult = intl.string(stateFromStores(4245).NXvmoQ);
-      }
-      const obj5 = { title: null, description: null, hasIcons: false, children: null };
-      const intl2 = tmp(1112).intl;
-      obj5.title = intl2.string(stateFromStores(4245).n431L5);
-      const intl3 = tmp(1112).intl;
+      tmp9Result = null;
       if ("guild" === stateFromStores.install_scope) {
-        let stringResult1 = stateFromStores1;
+        const obj4 = { title: null, description: null, hasIcons: false, children: null };
+        const intl3 = tmp(1112).intl;
+        obj4.title = intl3.string(stateFromStores(4245).n431L5);
+        const intl4 = tmp(1112).intl;
+        let stringResult = stateFromStores1;
         if (stateFromStores1 == null) {
-          const intl4 = tmp(1112).intl;
-          stringResult1 = intl4.string(tmp11(4245)["6bhivN"]);
+          const intl = tmp(1112).intl;
+          stringResult = intl.string(tmp10(4245)["6bhivN"]);
         }
-        const obj6 = { server: stringResult1 };
-        let formatToPlainStringResult = intl3.formatToPlainString(tmp11(4245)["KWBh/Q"], obj6);
-      } else {
-        formatToPlainStringResult = intl3.string(tmp11(4245)["JQ/7HT"]);
-      }
-      obj5.description = formatToPlainStringResult;
-      const intl5 = tmp(1112).intl;
-      const tmp11Result = stateFromStores(4245);
-      const obj7 = {
-        label: intl5.string("guild" === stateFromStores.install_scope ? tmp11Result["1E5/ay"] : tmp11Result["7SD3ul"]),
-        subLabel: stringResult,
-        arrow: true,
-        disabled: !tmp6,
-        onPress() {
-              return showConjureProjectServerSheetDefault({ projectId });
-            }
-      };
-      const items4 = [closure_6(tmp(6144).TableRow, obj7), , ];
-      let tmp14Result = null;
-      if ("guild" === stateFromStores.install_scope) {
-        const obj8 = { label: null, onPress: null };
-        const intl6 = tmp(1112).intl;
-        obj8.label = intl6.string(tmp11(4245).ErhKil);
-        obj8.onPress = function onPress() {
-          return openConjureMakePersonalAlertDefault({ project: stateFromStores });
-        };
-        tmp14Result = closure_6(tmp(6144).TableRow, obj8);
-      }
-      items4[1] = tmp14Result;
-      let tmp14Result2 = null;
-      if ("guild" === stateFromStores.install_scope) {
-        const obj9 = { label: null, variant: "danger", onPress: null };
-        const intl7 = tmp(1112).intl;
-        obj9.label = intl7.string(tmp11(4245).mS61Dm);
-        obj9.onPress = function onPress() {
+        const obj5 = { server: stringResult };
+        obj4.description = intl4.formatToPlainString(stateFromStores(4245)["KWBh/Q"], obj5);
+        const obj6 = { label: null, variant: "danger", onPress: null };
+        const intl2 = tmp(1112).intl;
+        obj6.label = intl2.string(stateFromStores(4245).mS61Dm);
+        obj6.onPress = function onPress() {
           return openConjureUnpublishUserAppAlertDefault(stateFromStores);
         };
-        tmp14Result2 = closure_6(tmp(6144).TableRow, obj9);
+        obj4.children = jsx(tmp(6144).TableRow, { label: null, variant: "danger", onPress: null });
+        tmp9Result = jsx(tmp(6140).TableRowGroup, { title: null, description: null, hasIcons: false, children: null });
       }
-      items4[2] = tmp14Result2;
-      obj5.children = items4;
-      return closure_7(tmp(6140).TableRowGroup, obj5);
     }
   }
-  return null;
+  return tmp9Result;
 };

@@ -1,12 +1,12 @@
-// === Module 17423: UserSettingsDesignSystemButtonGroup ===
+// === Module 17431: UserSettingsDesignSystemButtonGroup ===
 
-// Module 17423 (UserSettingsDesignSystemButtonGroup)
+// Module 17431 (UserSettingsDesignSystemButtonGroup)
 import Text_Text from "Text/Text" /* 5634 */;
 import components_Button_Button from "components/Button/Button" /* 5641 */;
 import Stack_Stack from "Stack/Stack" /* 6115 */;
 import ButtonGroup from "ButtonGroup" /* 6863 */;
 import IconButton from "IconButton" /* 7944 */;
-import _modDef10456 from "module_10456" /* 10456 */;
+import _modDef10457 from "module_10457" /* 10457 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
@@ -56,7 +56,7 @@ export default function UserSettingsDesignSystemButtonGroup() {
     hasOwnProperty(IconButton.IconButton, {
       accessibilityLabel: "Settings",
       variant: "secondary",
-      icon: _modDef10456,
+      icon: _modDef10457,
       onPress() {
 
       }
@@ -66,7 +66,7 @@ export default function UserSettingsDesignSystemButtonGroup() {
   const obj12 = {
     accessibilityLabel: "Settings",
     variant: "secondary",
-    icon: _modDef10456,
+    icon: _modDef10457,
     onPress() {
 
     }
@@ -88,7 +88,7 @@ export default function UserSettingsDesignSystemButtonGroup() {
   items4[1] = hasOwnProperty(IconButton.IconButton, {
     accessibilityLabel: "Settings",
     variant: "secondary",
-    icon: _modDef10456,
+    icon: _modDef10457,
     onPress() {
 
     }
@@ -116,7 +116,7 @@ export default function UserSettingsDesignSystemButtonGroup() {
   const obj13 = {
     accessibilityLabel: "Settings",
     variant: "secondary",
-    icon: _modDef10456,
+    icon: _modDef10457,
     onPress() {
 
     }
@@ -132,7 +132,7 @@ export default function UserSettingsDesignSystemButtonGroup() {
   items6[1] = hasOwnProperty(IconButton.IconButton, {
     accessibilityLabel: "Cancel",
     variant: "secondary",
-    icon: _modDef10456,
+    icon: _modDef10457,
     onPress() {
 
     }

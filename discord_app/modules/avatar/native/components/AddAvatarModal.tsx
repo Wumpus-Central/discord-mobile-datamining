@@ -1,6 +1,6 @@
-// === Module 19810: AddAvatarModal ===
+// === Module 19819: AddAvatarModal ===
 
-// Module 19810 (AddAvatarModal)
+// Module 19819 (AddAvatarModal)
 import initialize from "initialize" /* 504 */;
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1112 */;
@@ -12,9 +12,9 @@ import NavigatorHeader from "NavigatorHeader" /* 7191 */;
 import Navigator from "Navigator" /* 7355 */;
 import RecentAvatarUtils from "RecentAvatarUtils" /* 9503 */;
 import VideoBackground from "VideoBackground" /* 9513 */;
-import ProfilePendingImageUtils from "ProfilePendingImageUtils" /* 16041 */;
-import AddAvatarModalActionCreators from "AddAvatarModalActionCreators" /* 19808 */;
-import PresetAvatarSelect from "PresetAvatarSelect" /* 19811 */;
+import ProfilePendingImageUtils from "ProfilePendingImageUtils" /* 16042 */;
+import AddAvatarModalActionCreators from "AddAvatarModalActionCreators" /* 19817 */;
+import PresetAvatarSelect from "PresetAvatarSelect" /* 19820 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
@@ -34,7 +34,7 @@ function AddAvatarScreen() {
         const obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "HermesInternal", done: null };
+        return { value: "JSON", done: "JSON" };
       }
     } else {
       try {
@@ -71,15 +71,15 @@ function AddAvatarScreen() {
             pendingImage = undefined;
             if (null != base64) {
               const obj11 = { imageUri: base64, description: null };
-              const obj = tmp2(16041);
+              const obj = tmp2(16042);
               obj11.description = tmp2(9503).generateAvatarDescription();
               pendingImage = obj.createPendingImage(obj11);
               const obj3 = tmp2(9503);
             }
             closure_128_1 = pendingImage;
             const obj12 = { avatar: closure_128_1 };
-            tmp2(11954).setPendingChanges(obj12);
-            const obj4 = tmp2(11954);
+            tmp2(11956).setPendingChanges(obj12);
+            const obj4 = tmp2(11956);
             let str = "set";
             if (null == closure_128_1) {
               str = "remove";
@@ -142,7 +142,7 @@ function AddAvatarScreen() {
   obj5.children = items2;
   const items3 = [closure_10(View, obj5), , ];
   const memoizedImageSourceResult = VideoBackground.memoizedImageSource(imageUri);
-  items3[1] = closure_9(selectedAvatar(19820), {
+  items3[1] = closure_9(selectedAvatar(19829), {
     avatarSource: VideoBackground.memoizedImageSource(imageUri),
     showPendingAvatar: null != pendingImage,
     onSelectAvatar: function handleSelectAvatar() {
@@ -166,7 +166,7 @@ function AddAvatarScreen() {
   obj9.children = closure_9(native.LegacyText, obj10);
   items3[2] = closure_9(View, obj9);
   obj4.children = items3;
-  const items4 = [closure_10(View, obj4), closure_9(selectedAvatar(19811), { onAvatarSelect: tmp4[1], selectedAvatar }), ];
+  const items4 = [closure_10(View, obj4), closure_9(selectedAvatar(19820), { onAvatarSelect: tmp4[1], selectedAvatar }), ];
   let obj11 = { style: tmp.buttonContainer, children: null };
   let obj12 = { text: null, grow: true, onPress: null, disabled: null };
   const intl4 = util.intl;

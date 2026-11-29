@@ -1,11 +1,11 @@
-// === Module 14193: GameProfileLinkAccount ===
+// === Module 14194: GameProfileLinkAccount ===
 
-// Module 14193 (GameProfileLinkAccount)
+// Module 14194 (GameProfileLinkAccount)
 import nativeDefault from "native" /* 575 */;
 import useIsWindowLargeDefault from "useIsWindowLarge" /* 7309 */;
 import GameProfileAnalyticUtils from "GameProfileAnalyticUtils" /* 8755 */;
-import GameProfileSection from "GameProfileSection" /* 14194 */;
-import GameProfileSkeleton from "GameProfileSkeleton" /* 14195 */;
+import GameProfileSection from "GameProfileSection" /* 14195 */;
+import GameProfileSkeleton from "GameProfileSkeleton" /* 14196 */;
 import noop from "module_19" /* 19 */;
 import ApplicationStore from "ApplicationStore" /* 2165 */;
 import UserStore from "UserStore" /* 1387 */;
@@ -142,7 +142,7 @@ export default function GameProfileLinkAccount(analyticsLocations) {
                   items5[2] = closure_7(View, obj10);
                   obj7.children = items5;
                   items4[1] = closure_8(View, obj7);
-                  const obj11 = { size: trackAction(tmp3[15]).AvatarSizes.LARGE_48, user: stateFromStores, guildId: "Array", style: tmp.userAvatar };
+                  const obj11 = { size: trackAction(tmp3[15]).AvatarSizes.LARGE_48, user: stateFromStores, guildId: "t", style: tmp.userAvatar };
                   items4[2] = closure_7(trackAction(tmp3[15]).Avatar, obj11);
                   obj5.children = items4;
                   tmp16Result = closure_8(View, obj5);

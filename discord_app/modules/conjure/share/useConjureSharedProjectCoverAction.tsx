@@ -1,7 +1,7 @@
-// === Module 12384: useConjureSharedProjectCoverAction ===
+// === Module 12385: useConjureSharedProjectCoverAction ===
 
-// Module 12384 (useConjureSharedProjectCoverAction)
-import openFrameDefault from "openFrame" /* 10104 */;
+// Module 12385 (useConjureSharedProjectCoverAction)
+import openFrameDefault from "openFrame" /* 10105 */;
 import noop from "module_19" /* 19 */;
 
 const require = globalThis.__r;

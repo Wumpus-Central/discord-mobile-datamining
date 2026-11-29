@@ -1,19 +1,19 @@
-// === Module 16681: QuestHooks ===
+// === Module 16689: QuestHooks ===
 
-// Module 16681 (QuestHooks)
+// Module 16689 (QuestHooks)
 import QuestTypes from "QuestTypes" /* 6874 */;
 import AdCreativeType from "AdCreativeType" /* 6878 */;
 import ApplicationActionCreatorsDefault from "ApplicationActionCreators" /* 6971 */;
 import QuestTaskUtils from "QuestTaskUtils" /* 8390 */;
-import AssetUtils from "AssetUtils" /* 9904 */;
-import useQuestForPlacement from "useQuestForPlacement" /* 16713 */;
+import AssetUtils from "AssetUtils" /* 9905 */;
+import useQuestForPlacement from "useQuestForPlacement" /* 16721 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import noop from "module_19" /* 19 */;
 import ActionSheetStore from "ActionSheetStore" /* 5258 */;
 import ApplicationStore from "ApplicationStore" /* 2165 */;
 import BountyStore from "BountyStore" /* 8374 */;
 import QuestStore from "QuestStore" /* 8375 */;
-import PlayableStore from "PlayableStore" /* 16682 */;
+import PlayableStore from "PlayableStore" /* 16690 */;
 
 const require = globalThis.__r;
 
@@ -279,7 +279,7 @@ export function useMobileActivityQuest(quest) {
           const obj3 = { value, done: true };
           return obj3;
         } else {
-          return { value: "HermesInternal", done: null };
+          return { value: "JSON", done: "JSON" };
         }
       } else {
         try {
@@ -314,7 +314,7 @@ export function useMobileActivityQuest(quest) {
             return obj;
           }
           c0 = 3;
-          return { value: "HermesInternal", done: null };
+          return { value: "JSON", done: "JSON" };
         } catch (tmp12) {
           c0 = tmp;
           throw tmp12;

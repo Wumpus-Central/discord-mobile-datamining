@@ -1,6 +1,6 @@
-// === Module 17110: SystemNotificationsSetting ===
+// === Module 17118: SystemNotificationsSetting ===
 
-// Module 17110 (SystemNotificationsSetting)
+// Module 17118 (SystemNotificationsSetting)
 import util from "util" /* 1112 */;
 import NativePermissionManagerModuleDefault from "NativePermissionManagerModule" /* 7879 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
@@ -17,7 +17,7 @@ let closure_8 = async function _handleEnableSystemNotification() {
       let obj2 = { value, done: true };
       return obj2;
     } else {
-      return { value: "HermesInternal", done: null };
+      return { value: "JSON", done: "JSON" };
     }
   } else {
     try {
@@ -80,9 +80,9 @@ let closure_8 = async function _handleEnableSystemNotification() {
 };
 const AnalyticEvents = fn(1071).AnalyticEvents;
 let closure_5 = fn(7872).NotificationAuthorizationStatus;
-const NotificationPermissionConstants = fn(13390);
+const NotificationPermissionConstants = fn(13391);
 ({ EventActionType: closure_6, EventActionLocation: metroImportDefault } = NotificationPermissionConstants);
-const SettingBuilders = fn(11970);
+const SettingBuilders = fn(11972);
 const pressable = SettingBuilders.createPressable({
   useTitle() {
     const intl = util.intl;

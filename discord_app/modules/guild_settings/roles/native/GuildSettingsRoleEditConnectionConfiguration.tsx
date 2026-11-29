@@ -1,6 +1,6 @@
-// === Module 20134: GuildSettingsRoleEditConnectionConfiguration ===
+// === Module 20143: GuildSettingsRoleEditConnectionConfiguration ===
 
-// Module 20134 (GuildSettingsRoleEditConnectionConfiguration)
+// Module 20143 (GuildSettingsRoleEditConnectionConfiguration)
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1112 */;
 import native from "native" /* 1186 */;
@@ -13,8 +13,8 @@ import TableRow from "TableRow" /* 6144 */;
 import Pressables from "Pressables" /* 6152 */;
 import PlatformsDefault from "Platforms" /* 6178 */;
 import XSmallIcon from "XSmallIcon" /* 7247 */;
-import useGetOrFetchApplicationBatched from "useGetOrFetchApplicationBatched" /* 12051 */;
-import RoleConnectionRequirementUtils from "RoleConnectionRequirementUtils" /* 20135 */;
+import useGetOrFetchApplicationBatched from "useGetOrFetchApplicationBatched" /* 12053 */;
+import RoleConnectionRequirementUtils from "RoleConnectionRequirementUtils" /* 20144 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
 
@@ -37,7 +37,7 @@ function Header(arg0) {
     application2 = integration.application;
   }
   if (null != application2) {
-    const obj2 = { size: native.AvatarSizes.XSMALL, user: null, guildId: "Array" };
+    const obj2 = { size: native.AvatarSizes.XSMALL, user: null, guildId: "t" };
     let bot;
     if (integration != null) {
       const application = integration.application;
@@ -58,7 +58,7 @@ function Header(arg0) {
       }
       let tmp11;
       if (null != bot1) {
-        const obj3 = { size: native.AvatarSizes.XSMALL, user: getOrFetchApplicationBatched.bot, guildId: "Array" };
+        const obj3 = { size: native.AvatarSizes.XSMALL, user: getOrFetchApplicationBatched.bot, guildId: "t" };
         tmp11 = application_id(native.Avatar, obj3);
       }
       let name1;
@@ -175,7 +175,7 @@ function NumericalConfigRule(existingPendingConfiguration) {
   if (num == null) {
     num = -1;
   }
-  const realizedOperatorForResult = metadataField(20135).realizedOperatorFor(existingPendingConfiguration.operator);
+  const realizedOperatorForResult = metadataField(20144).realizedOperatorFor(existingPendingConfiguration.operator);
   c7 = realizedOperatorForResult;
   value = undefined;
   if (existingPendingConfiguration != null) {
@@ -183,9 +183,9 @@ function NumericalConfigRule(existingPendingConfiguration) {
       value = iter.value;
     }
   }
-  let obj = metadataField(20135);
-  const tmpResult = metadataField(20135);
-  str1 = metadataField(20135).displayedValueFor(value, realizedOperatorForResult).toString();
+  let obj = metadataField(20144);
+  const tmpResult = metadataField(20144);
+  str1 = metadataField(20144).displayedValueFor(value, realizedOperatorForResult).toString();
   let mapped = noop;
   [value] = noop.useState(str1);
   closure_10 = tmp9;
@@ -299,7 +299,7 @@ function NumericalConfigRule(existingPendingConfiguration) {
     };
     return onInputValueChange(metadataField(7549).TableSwitchRow, obj8, metadataField);
   }
-  const str = metadataField(20135).displayedValueFor(value, realizedOperatorForResult);
+  const str = metadataField(20144).displayedValueFor(value, realizedOperatorForResult);
 }
 function BlueskyMetadataRules(arg0) {
   ({ configMetadataMap, onConfigurationChange, locked } = arg0);
@@ -584,7 +584,7 @@ export default function GuildSettingsRoleEditConnectionConfiguration(configurati
       const obj2 = { hasIcons: true, children: null };
       const obj3 = {
         platform: null,
-        integration: "a",
+        integration: "Array",
         applicationId,
         onRemove() {
               return onConfigurationChange(null, configurationItems[0].index);

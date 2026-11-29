@@ -1,7 +1,7 @@
-// === Module 18630: FrameRenderTarget ===
+// === Module 18638: FrameRenderTarget ===
 
-// Module 18630 (FrameRenderTarget)
-import FramePoolManagerDefault from "FramePoolManager" /* 15961 */;
+// Module 18638 (FrameRenderTarget)
+import FramePoolManagerDefault from "FramePoolManager" /* 15962 */;
 import noop from "module_19" /* 19 */;
 
 const require = fn;

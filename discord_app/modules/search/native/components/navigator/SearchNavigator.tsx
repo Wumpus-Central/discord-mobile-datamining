@@ -1,16 +1,16 @@
-// === Module 19221: SearchNavigator ===
+// === Module 19232: SearchNavigator ===
 
-// Module 19221 (SearchNavigator)
+// Module 19232 (SearchNavigator)
 import utils_PlatformUtils from "utils/PlatformUtils" /* 1359 */;
 import ConversationNavigatorHeader from "ConversationNavigatorHeader" /* 9060 */;
-import TrackingDefault from "Tracking" /* 13321 */;
-import AppFrameContainerDefault from "AppFrameContainer" /* 19122 */;
-import SearchNavigatorPreviewHeaderDefault from "SearchNavigatorPreviewHeader" /* 19216 */;
+import TrackingDefault from "Tracking" /* 13322 */;
+import AppFrameContainerDefault from "AppFrameContainer" /* 19133 */;
+import SearchNavigatorPreviewHeaderDefault from "SearchNavigatorPreviewHeader" /* 19227 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
 let closure_4 = fn(9019).SearchEntrypointAnalyticsLocations;
-const SearchNavigatorScreens = fn(18969).SearchNavigatorScreens;
+const SearchNavigatorScreens = fn(18981).SearchNavigatorScreens;
 const SearchTypes = fn(1071).SearchTypes;
 const jsxProd = fn(21);
 ({ jsx: metroImportDefault, jsxs: closure_8 } = jsxProd);
@@ -46,7 +46,7 @@ export default noop.memo(function SearchNavigator(route) {
       name: SearchNavigatorScreens.SEARCH_TABS,
       options: { headerShown: false, fullScreenGestureEnabled: true },
       getComponent() {
-        return searchContext(19222).default;
+        return searchContext(19233).default;
       }
     }),
     closure_7(closure_9.Screen, {
@@ -65,7 +65,7 @@ export default noop.memo(function SearchNavigator(route) {
         return obj;
       },
       getComponent() {
-        return searchContext(19217).default;
+        return searchContext(19228).default;
       }
     }),
 
@@ -75,7 +75,7 @@ export default noop.memo(function SearchNavigator(route) {
     name: SearchNavigatorScreens.SEARCH_TABS,
     options: { headerShown: false, fullScreenGestureEnabled: true },
     getComponent() {
-      return searchContext(19222).default;
+      return searchContext(19233).default;
     }
   };
   const obj6 = {
@@ -94,7 +94,7 @@ export default noop.memo(function SearchNavigator(route) {
       return obj;
     },
     getComponent() {
-      return searchContext(19217).default;
+      return searchContext(19228).default;
     }
   };
   const tmp3 = AppFrameContainerDefault;

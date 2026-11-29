@@ -1,6 +1,6 @@
-// === Module 16467: UserSettingsAuthedApps ===
+// === Module 16468: UserSettingsAuthedApps ===
 
-// Module 16467 (UserSettingsAuthedApps)
+// Module 16468 (UserSettingsAuthedApps)
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1112 */;
 import Text_Text from "Text/Text" /* 5634 */;
@@ -10,7 +10,7 @@ import UserSettingsUtils from "UserSettingsUtils" /* 7351 */;
 import applications from "applications" /* 7735 */;
 import TableRowApplicationIconDefault from "TableRowApplicationIcon" /* 8538 */;
 import GlobeEarthIcon from "GlobeEarthIcon" /* 8547 */;
-import EmbedIcon from "EmbedIcon" /* 14738 */;
+import EmbedIcon from "EmbedIcon" /* 14739 */;
 import noop from "module_19" /* 19 */;
 import AuthorizedAppsStore from "AuthorizedAppsStore" /* 6389 */;
 

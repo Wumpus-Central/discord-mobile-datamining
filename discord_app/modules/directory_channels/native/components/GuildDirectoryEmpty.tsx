@@ -1,9 +1,9 @@
-// === Module 13800: GuildDirectoryEmpty ===
+// === Module 13801: GuildDirectoryEmpty ===
 
-// Module 13800 (GuildDirectoryEmpty)
+// Module 13801 (GuildDirectoryEmpty)
 import nativeDefault from "native" /* 575 */;
-import instant_invite_InstantInviteUtils from "instant_invite/InstantInviteUtils" /* 10429 */;
-import GuildDirectoryAddModalActionCreatorsDefault from "GuildDirectoryAddModalActionCreators" /* 13263 */;
+import instant_invite_InstantInviteUtils from "instant_invite/InstantInviteUtils" /* 10430 */;
+import GuildDirectoryAddModalActionCreatorsDefault from "GuildDirectoryAddModalActionCreators" /* 13264 */;
 import noop from "module_19" /* 19 */;
 import GuildChannelStore from "GuildChannelStore" /* 4973 */;
 
@@ -32,13 +32,13 @@ export default function GuildDirectoryEmpty(guild) {
   const obj = guild(504);
   const obj3 = { contentContainerStyle: null, children: null };
   const items1 = [tmp.container, ];
-  const obj2 = guild(13262);
+  const obj2 = guild(13263);
   items1[1] = { paddingBottom: channel(1629)().bottom + 16 };
   obj3.contentContainerStyle = items1;
   const canCreateOrAddGuildInDirectory = obj2.useCanCreateOrAddGuildInDirectory(channel);
   const obj5 = { source: null, style: null };
   const obj4 = { paddingBottom: channel(1629)().bottom + 16 };
-  obj5.source = channel(13801);
+  obj5.source = channel(13802);
   obj5.style = tmp.header;
   const items2 = [closure_6(channel(5730), obj5), , , , ];
   const obj6 = { style: tmp.title, accessibilityRole: "header", children: null };
@@ -56,7 +56,7 @@ export default function GuildDirectoryEmpty(guild) {
       onPress() {
           return GuildDirectoryAddModalActionCreatorsDefault.open({ directoryGuildName: guild.name, directoryGuildId: guild.id, directoryChannelId: channel.id });
         },
-      iconSource: tmp2(13802),
+      iconSource: tmp2(13803),
       title: null
     };
     const intl3 = tmp4(1112).intl;
@@ -69,7 +69,7 @@ export default function GuildDirectoryEmpty(guild) {
     onPress() {
       return instant_invite_InstantInviteUtils.handleOpenInviteActionsheet(guild, channel.id, closure_2, constants.HUB_EMPTY_STATE);
     },
-    iconSource: channel(13803),
+    iconSource: channel(13804),
     title: null
   };
   const intl4 = tmp4(1112).intl;

@@ -1,9 +1,9 @@
-// === Module 11952: usePendingAvatarSettings ===
+// === Module 11954: usePendingAvatarSettings ===
 
-// Module 11952 (usePendingAvatarSettings)
+// Module 11954 (usePendingAvatarSettings)
 import _mod19 from "module_19" /* 19 */;
 import ProfileCustomizationUtils from "ProfileCustomizationUtils" /* 6375 */;
-import UserProfileSettingsActionCreators from "UserProfileSettingsActionCreators" /* 11954 */;
+import UserProfileSettingsActionCreators from "UserProfileSettingsActionCreators" /* 11956 */;
 import UserProfileSettingsStore from "UserProfileSettingsStore" /* 6376 */;
 import size from "module_2" /* 2 */;
 
@@ -13,7 +13,7 @@ let result = size.fileFinishedImporting("modules/user_profile/hooks/usePendingAv
 export default function usePendingAvatarSettings(isTryItOut) {
   isTryItOut = isTryItOut.isTryItOut;
   const guildId = isTryItOut.guildId;
-  const tmp2 = guildId(11953)(isTryItOut.analyticsLocations);
+  const tmp2 = guildId(11955)(isTryItOut.analyticsLocations);
   dependencyMap = tmp2;
   items = [UserProfileSettingsStore];
   const stateFromStoresObject = isTryItOut(563).useStateFromStoresObject(items, () => {

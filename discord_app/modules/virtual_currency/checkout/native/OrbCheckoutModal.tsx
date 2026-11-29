@@ -1,13 +1,13 @@
-// === Module 11616: OrbCheckoutModal ===
+// === Module 11618: OrbCheckoutModal ===
 
-// Module 11616 (OrbCheckoutModal)
+// Module 11618 (OrbCheckoutModal)
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1256 */;
 import Stack_Stack from "Stack/Stack" /* 6115 */;
 import ModalActionCreatorsDefault from "ModalActionCreators" /* 6130 */;
 import PaymentFlowStartedTriggerPoint from "PaymentFlowStartedTriggerPoint" /* 9260 */;
-import VirtualCurrencyUtils from "VirtualCurrencyUtils" /* 9896 */;
-import OrbCheckoutModalContext from "OrbCheckoutModalContext" /* 11617 */;
-import OrbCheckoutModalComponents from "OrbCheckoutModalComponents" /* 11620 */;
+import VirtualCurrencyUtils from "VirtualCurrencyUtils" /* 9897 */;
+import OrbCheckoutModalContext from "OrbCheckoutModalContext" /* 11619 */;
+import OrbCheckoutModalComponents from "OrbCheckoutModalComponents" /* 11622 */;
 import "module_19";
 
 require = fn;

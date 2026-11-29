@@ -1,6 +1,6 @@
-// === Module 14591: useGameNameAndCoverImage ===
+// === Module 14592: useGameNameAndCoverImage ===
 
-// Module 14591 (useGameNameAndCoverImage)
+// Module 14592 (useGameNameAndCoverImage)
 import util from "util" /* 1112 */;
 import useGame from "useGame" /* 8720 */;
 import size from "module_2" /* 2 */;

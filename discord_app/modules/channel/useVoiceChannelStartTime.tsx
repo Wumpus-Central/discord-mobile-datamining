@@ -1,11 +1,11 @@
-// === Module 17967: useVoiceChannelStartTime ===
+// === Module 17975: useVoiceChannelStartTime ===
 
-// Module 17967 (useVoiceChannelStartTime)
-import ChannelInfoActionCreators from "ChannelInfoActionCreators" /* 11977 */;
+// Module 17975 (useVoiceChannelStartTime)
+import ChannelInfoActionCreators from "ChannelInfoActionCreators" /* 11979 */;
 import noop from "module_19" /* 19 */;
 import GatewayConnectionStore from "GatewayConnectionStore" /* 5849 */;
 import GuildAvailabilityStore from "GuildAvailabilityStore" /* 6166 */;
-import VoiceChannelStartTimeStore from "VoiceChannelStartTimeStore" /* 11923 */;
+import VoiceChannelStartTimeStore from "VoiceChannelStartTimeStore" /* 11925 */;
 
 const require = globalThis.__r;
 

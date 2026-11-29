@@ -12,7 +12,7 @@ import SubscriptionStore from "SubscriptionStore" /* 2179 */;
 
 require = fn;
 const jsx = fn(21).jsx;
-const SettingBuilders = fn(11970);
+const SettingBuilders = fn(11972);
 const route = SettingBuilders.createRoute({
   useTitle: function getPremiumSettingTitle() {
     const currentUser = UserStore.getCurrentUser();

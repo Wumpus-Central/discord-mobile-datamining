@@ -1,20 +1,20 @@
-// === Module 18771: SpiderIllocon ===
+// === Module 18779: SpiderIllocon ===
 
-// Module 18771 (SpiderIllocon)
+// Module 18779 (SpiderIllocon)
 import FastImageDefault from "FastImage" /* 5730 */;
 import assetHelpers from "assetHelpers" /* 7261 */;
-import _modDef18772 from "module_18772" /* 18772 */;
-import _modDef18773 from "module_18773" /* 18773 */;
-import _modDef18774 from "module_18774" /* 18774 */;
+import _modDef18780 from "module_18780" /* 18780 */;
+import _modDef18781 from "module_18781" /* 18781 */;
+import _modDef18782 from "module_18782" /* 18782 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
 const jsx = fn(21).jsx;
-let obj = { 1: null, 2: { uri: _modDef18772 }, 3: null };
-const obj2 = { uri: _modDef18772 };
-obj[2] = { uri: _modDef18773 };
-const obj3 = { uri: _modDef18773 };
-obj[3] = { uri: _modDef18774 };
+let obj = { 1: null, 2: { uri: _modDef18780 }, 3: null };
+const obj2 = { uri: _modDef18780 };
+obj[2] = { uri: _modDef18781 };
+const obj3 = { uri: _modDef18781 };
+obj[3] = { uri: _modDef18782 };
 let size = fn(2);
 const result = size.fileFinishedImporting("design/components/mana-assets/native/generated/SpiderIllocon.native.tsx");
 

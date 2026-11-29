@@ -1,7 +1,7 @@
-// === Module 18625: useEdgeOnlySwipeExit ===
+// === Module 18633: useEdgeOnlySwipeExit ===
 
-// Module 18625 (useEdgeOnlySwipeExit)
-import MainTabsNavigatorPanelContext from "MainTabsNavigatorPanelContext" /* 11815 */;
+// Module 18633 (useEdgeOnlySwipeExit)
+import MainTabsNavigatorPanelContext from "MainTabsNavigatorPanelContext" /* 11817 */;
 import noop from "module_19" /* 19 */;
 
 const MainTabsNavigatorPanelContextDefault = MainTabsNavigatorPanelContext;

@@ -1,6 +1,6 @@
-// === Module 13971: SubscriptionPlaceholderPattern ===
+// === Module 13972: SubscriptionPlaceholderPattern ===
 
-// Module 13971 (SubscriptionPlaceholderPattern)
+// Module 13972 (SubscriptionPlaceholderPattern)
 import shared from "shared" /* 5050 */;
 import FastImageDefault from "FastImage" /* 5730 */;
 import _mod8567 from "module_8567" /* 8567 */;
@@ -16,13 +16,13 @@ const result = size.fileFinishedImporting("design/components/Illustration/native
 export function getSubscriptionPlaceholderPatternSource(theme) {
   return _mod8567.getIllustrationSource(theme, {
     dark() {
-      return require("module_13972");
-    },
-    darker() {
       return require("module_13973");
     },
-    light() {
+    darker() {
       return require("module_13974");
+    },
+    light() {
+      return require("module_13975");
     }
   });
 }
@@ -30,13 +30,13 @@ export function useSubscriptionPlaceholderPatternSource() {
   const obj = shared;
   return _mod8567.getIllustrationSource(obj.useThemeContext().theme, {
     dark() {
-      return require("module_13972");
-    },
-    darker() {
       return require("module_13973");
     },
-    light() {
+    darker() {
       return require("module_13974");
+    },
+    light() {
+      return require("module_13975");
     }
   });
 }
@@ -44,25 +44,25 @@ export function SubscriptionPlaceholderPattern(arg0) {
   const obj = shared;
   const illustrationSource = _mod8567.getIllustrationSource(obj.useThemeContext().theme, {
     dark() {
-      return require("module_13972");
-    },
-    darker() {
       return require("module_13973");
     },
-    light() {
+    darker() {
       return require("module_13974");
+    },
+    light() {
+      return require("module_13975");
     }
   });
   const obj4 = {};
   const obj3 = {
     dark() {
-      return require("module_13972");
-    },
-    darker() {
       return require("module_13973");
     },
-    light() {
+    darker() {
       return require("module_13974");
+    },
+    light() {
+      return require("module_13975");
     }
   };
   const merged = Object.assign(arg0);

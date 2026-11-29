@@ -1,13 +1,13 @@
-// === Module 16707: QuestDisclosureModal ===
+// === Module 16715: QuestDisclosureModal ===
 
-// Module 16707 (QuestDisclosureModal)
+// Module 16715 (QuestDisclosureModal)
 import jsxProd from "jsxProd" /* 21 */;
 import util from "util" /* 1112 */;
 import Navigator from "Navigator" /* 7355 */;
 import HeaderActionButton from "HeaderActionButton" /* 7751 */;
 import _modDef7752 from "module_7752" /* 7752 */;
-import QuestDisclosureModalActionCreatorsDefault from "QuestDisclosureModalActionCreators" /* 16706 */;
-import QuestDisclosureModalInnerDefault from "QuestDisclosureModalInner" /* 16708 */;
+import QuestDisclosureModalActionCreatorsDefault from "QuestDisclosureModalActionCreators" /* 16714 */;
+import QuestDisclosureModalInnerDefault from "QuestDisclosureModalInner" /* 16716 */;
 import size from "module_2" /* 2 */;
 
 function CloseButton() {

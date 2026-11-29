@@ -1,8 +1,8 @@
-// === Module 14500: createActivityMessageEmbed ===
+// === Module 14501: createActivityMessageEmbed ===
 
-// Module 14500 (createActivityMessageEmbed)
-import createAppMessageEmbed from "createAppMessageEmbed" /* 12942 */;
-import CustomActivityLinkUtils from "CustomActivityLinkUtils" /* 14501 */;
+// Module 14501 (createActivityMessageEmbed)
+import createAppMessageEmbed from "createAppMessageEmbed" /* 12943 */;
+import CustomActivityLinkUtils from "CustomActivityLinkUtils" /* 14502 */;
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/applications/message_embed/native/createActivityMessageEmbed.tsx");

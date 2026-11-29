@@ -1,20 +1,20 @@
-// === Module 10015: ChannelCallModal ===
+// === Module 10016: ChannelCallModal ===
 
-// Module 10015 (ChannelCallModal)
+// Module 10016 (ChannelCallModal)
 import useWindowDimensionsDefault from "useWindowDimensions" /* 1495 */;
 import _mod1707 from "module_1707" /* 1707 */;
 import NavigationRouteUtils from "NavigationRouteUtils" /* 5219 */;
 import useAnalyticsLocationsDefault from "useAnalyticsLocations" /* 6379 */;
 import PrivateChannelCallUtils from "PrivateChannelCallUtils" /* 8450 */;
-import VoiceChatHooks from "VoiceChatHooks" /* 10013 */;
-import RevealProvider from "RevealProvider" /* 10017 */;
-import useIsActivityFocusedDefault from "useIsActivityFocused" /* 10018 */;
-import CameraPreviewDefault from "CameraPreview" /* 10022 */;
-import ChannelCallModalManagerDefault from "ChannelCallModalManager" /* 10256 */;
-import ChannelCallNavigatorDefault from "ChannelCallNavigator" /* 10257 */;
-import PanGestureAnimationsDefault from "PanGestureAnimations" /* 13827 */;
-import RouteManagerUtils from "RouteManagerUtils" /* 13828 */;
-import useModalPanGestureDefault from "useModalPanGesture" /* 13839 */;
+import VoiceChatHooks from "VoiceChatHooks" /* 10014 */;
+import RevealProvider from "RevealProvider" /* 10018 */;
+import useIsActivityFocusedDefault from "useIsActivityFocused" /* 10019 */;
+import CameraPreviewDefault from "CameraPreview" /* 10023 */;
+import ChannelCallModalManagerDefault from "ChannelCallModalManager" /* 10257 */;
+import ChannelCallNavigatorDefault from "ChannelCallNavigator" /* 10258 */;
+import PanGestureAnimationsDefault from "PanGestureAnimations" /* 13828 */;
+import RouteManagerUtils from "RouteManagerUtils" /* 13829 */;
+import useModalPanGestureDefault from "useModalPanGesture" /* 13840 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
 import ChannelRTCStore from "ChannelRTCStore" /* 6933 */;
@@ -56,10 +56,10 @@ class ChannelCallModal {
     return jsx(closure_30, obj);
   }
 }
-const ChannelCallStore = fn(10009);
+const ChannelCallStore = fn(10010);
 ({ useChannelCallOrientationHandlers: metroImportDefault, resetChannelCallStore: closure_8, useChannelCallStore: closure_9, setVoiceChatDrawerState: closure_10, useIsVoiceChatFocused: closure_11 } = ChannelCallStore);
-const VoiceChatDrawerState = fn(10010).VoiceChatDrawerState;
-const Constants = fn(10016);
+const VoiceChatDrawerState = fn(10011).VoiceChatDrawerState;
+const Constants = fn(10017);
 ({ PAN_GESTURE_FAIL_OFFSET_Y: map1, SWIPE_TO_CHAT_ACTIVE_OFFSET: closure_14 } = Constants);
 const jsxProd = fn(21);
 ({ jsx: closure_15, jsxs: closure_16 } = jsxProd);
@@ -71,10 +71,10 @@ let closure_18 = noop.memo(function NavigatorContainer(arg0) {
     if (null != first) {
       ChannelCallModalManagerDefault.initialize(tmp);
       return () => {
-        closure_1_1(10256).terminate();
-        const obj = closure_1_1(10256);
-        closure_1_1(10019).setHidden(false);
-        const obj2 = closure_1_1(10019);
+        closure_1_1(10257).terminate();
+        const obj = closure_1_1(10257);
+        closure_1_1(10020).setHidden(false);
+        const obj2 = closure_1_1(10020);
         if (!obj3.isModalOpen(closure_1_31)) {
           closure_1_8();
         }
@@ -406,7 +406,7 @@ let closure_30 = noop.memo(function SwipeableCallModal(channelId) {
     const obj15 = { channel: stateFromStores };
     items23[1] = closure_15(ChannelCallCameraPreview, obj15);
     obj12.children = items23;
-    obj11.children = closure_16(tmp(10131).VoiceChatNavigationContext.Provider, obj12);
+    obj11.children = closure_16(tmp(10132).VoiceChatNavigationContext.Provider, obj12);
     obj10.children = closure_15(tmp12(1654).View, obj11);
     obj9.children = closure_15(tmp(5303).GestureDetector, obj10);
     tmp63 = closure_15(tmp(6379).AnalyticsLocationProvider, obj9);

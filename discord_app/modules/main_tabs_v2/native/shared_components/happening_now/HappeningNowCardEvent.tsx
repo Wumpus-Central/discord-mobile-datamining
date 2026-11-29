@@ -1,6 +1,6 @@
-// === Module 17824: HappeningNowCardEvent ===
+// === Module 17832: HappeningNowCardEvent ===
 
-// Module 17824 (HappeningNowCardEvent)
+// Module 17832 (HappeningNowCardEvent)
 import nativeDefault from "native" /* 575 */;
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1256 */;
 import guild_scheduled_events_GuildScheduledEventModalActionCreators from "guild_scheduled_events/GuildScheduledEventModalActionCreators" /* 8614 */;
@@ -10,7 +10,7 @@ import UserStore from "UserStore" /* 1387 */;
 
 require = fn;
 const View = fn(17).View;
-const HappeningNowConstants = fn(16914);
+const HappeningNowConstants = fn(16922);
 const HAPPENING_NOW_CONTENT_HEIGHT = HappeningNowConstants.HAPPENING_NOW_CONTENT_HEIGHT;
 ({ HappeningNowCardTrackingType: closure_8, HAPPENING_NOW_CARD_HEIGHT: closure_9, HAPPENING_NOW_EVENT_BANNER_WIDTH } = HappeningNowConstants);
 const AnalyticEvents = fn(1071).AnalyticEvents;

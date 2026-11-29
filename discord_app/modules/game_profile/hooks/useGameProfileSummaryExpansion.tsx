@@ -1,6 +1,6 @@
-// === Module 14191: useGameProfileSummaryExpansion ===
+// === Module 14192: useGameProfileSummaryExpansion ===
 
-// Module 14191 (useGameProfileSummaryExpansion)
+// Module 14192 (useGameProfileSummaryExpansion)
 import GameProfileAnalyticUtils from "GameProfileAnalyticUtils" /* 8755 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;

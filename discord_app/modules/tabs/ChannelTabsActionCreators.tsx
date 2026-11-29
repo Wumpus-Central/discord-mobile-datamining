@@ -1,22 +1,22 @@
-// === Module 11538: ChannelTabsActionCreators ===
+// === Module 11540: ChannelTabsActionCreators ===
 
-// Module 11538 (ChannelTabsActionCreators)
+// Module 11540 (ChannelTabsActionCreators)
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import router_utils from "router_utils" /* 1098 */;
 import FavoritesUtils from "FavoritesUtils" /* 4917 */;
 import AppAnalyticsUtilsDefault from "AppAnalyticsUtils" /* 6013 */;
 import transitionToChannel from "transitionToChannel" /* 6126 */;
 import ChannelRTCActionCreatorsDefault from "ChannelRTCActionCreators" /* 6129 */;
-import ChannelTabRoutes from "ChannelTabRoutes" /* 11536 */;
-import TabsExperiment from "TabsExperiment" /* 11537 */;
+import ChannelTabRoutes from "ChannelTabRoutes" /* 11538 */;
+import TabsExperiment from "TabsExperiment" /* 11539 */;
 import ChannelStore from "ChannelStore" /* 4892 */;
 import ReadStateStore from "ReadStateStore" /* 6932 */;
 import RelationshipStore from "RelationshipStore" /* 4985 */;
 import SelectedChannelStore from "SelectedChannelStore" /* 4946 */;
-import TypingStore from "TypingStore" /* 11539 */;
+import TypingStore from "TypingStore" /* 11541 */;
 import UserGuildSettingsStore from "UserGuildSettingsStore" /* 6167 */;
 import UserStore from "UserStore" /* 1387 */;
-import ChannelTabsStore from "ChannelTabsStore" /* 11535 */;
+import ChannelTabsStore from "ChannelTabsStore" /* 11537 */;
 
 require = fn;
 function navigateToTabLocation(activeTab) {

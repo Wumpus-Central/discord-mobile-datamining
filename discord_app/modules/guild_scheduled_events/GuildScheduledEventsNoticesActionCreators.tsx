@@ -1,6 +1,6 @@
-// === Module 19457: GuildScheduledEventsNoticesActionCreators ===
+// === Module 19468: GuildScheduledEventsNoticesActionCreators ===
 
-// Module 19457 (GuildScheduledEventsNoticesActionCreators)
+// Module 19468 (GuildScheduledEventsNoticesActionCreators)
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import size from "module_2" /* 2 */;
 

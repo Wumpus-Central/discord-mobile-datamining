@@ -1,7 +1,7 @@
-// === Module 12854: useCheckpointCharacterGradientFadeIn ===
+// === Module 12855: useCheckpointCharacterGradientFadeIn ===
 
-// Module 12854 (useCheckpointCharacterGradientFadeIn)
-import _mod12855 from "module_12855" /* 12855 */;
+// Module 12855 (useCheckpointCharacterGradientFadeIn)
+import _mod12856 from "module_12856" /* 12856 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
 import AccessibilityStore from "AccessibilityStore" /* 5044 */;
@@ -44,7 +44,7 @@ export function useCheckpointCharacterGradientFadeIn(dataBinding) {
       let _requestAnimationFrame = requestAnimationFrame;
       function handleAnimationFrame() {
         const bound = Math.max(Math.min(Date.now() - closure_0, hasOwnProperty), 0);
-        closure_3(_mod12855.easeOutCubic(bound, 0, 1, hasOwnProperty));
+        closure_3(_mod12856.easeOutCubic(bound, 0, 1, hasOwnProperty));
         if (bound < hasOwnProperty) {
           const _requestAnimationFrame = requestAnimationFrame;
           closure_1 = requestAnimationFrame(handleAnimationFrame);

@@ -1,10 +1,10 @@
-// === Module 11115: PremiumGiftModal ===
+// === Module 11116: PremiumGiftModal ===
 
-// Module 11115 (PremiumGiftModal)
+// Module 11116 (PremiumGiftModal)
 import nativeDefault from "native" /* 575 */;
 import ModalActionCreatorsDefault from "ModalActionCreators" /* 6130 */;
 import PremiumAnalyticsUtils from "PremiumAnalyticsUtils" /* 9230 */;
-import PremiumGiftPlanSelectDefault from "PremiumGiftPlanSelect" /* 11142 */;
+import PremiumGiftPlanSelectDefault from "PremiumGiftPlanSelect" /* 11143 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
 import UserStore from "UserStore" /* 1387 */;
@@ -158,7 +158,7 @@ export default function PremiumGiftModal(analyticsLocations) {
           obj2 = { analyticsLocations: null };
           items = [analyticsLocations(6380).GIFTING_BADGE_POST_PURCHASE];
           obj2.analyticsLocations = items;
-          analyticsLocation(11114).openGiftModal(obj2);
+          analyticsLocation(11115).openGiftModal(obj2);
         }
       });
     };

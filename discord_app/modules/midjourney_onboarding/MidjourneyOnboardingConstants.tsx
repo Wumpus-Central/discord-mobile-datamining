@@ -1,6 +1,6 @@
-// === Module 15271: MidjourneyOnboardingConstants ===
+// === Module 15272: MidjourneyOnboardingConstants ===
 
-// Module 15271 (MidjourneyOnboardingConstants)
+// Module 15272 (MidjourneyOnboardingConstants)
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/midjourney_onboarding/MidjourneyOnboardingConstants.tsx");

@@ -1,13 +1,13 @@
-// === Module 14266: GameProfileFloatingNav ===
+// === Module 14267: GameProfileFloatingNav ===
 
-// Module 14266 (GameProfileFloatingNav)
+// Module 14267 (GameProfileFloatingNav)
 import nativeDefault from "native" /* 575 */;
 import _modDef671 from "module_671" /* 671 */;
 import useSafeAreaInsetsDefault from "useSafeAreaInsets" /* 1629 */;
 import Text_Text from "Text/Text" /* 5634 */;
 import native from "native" /* 8490 */;
-import YouBannerDecorations from "YouBannerDecorations" /* 14267 */;
-import YouScreenNavIconMeasurer from "YouScreenNavIconMeasurer" /* 14283 */;
+import YouBannerDecorations from "YouBannerDecorations" /* 14268 */;
+import YouScreenNavIconMeasurer from "YouScreenNavIconMeasurer" /* 14284 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
 
@@ -145,7 +145,7 @@ function FloatingNav(navigation) {
           }, tab);
         })
     };
-    items7[1] = closure_7(tmp4(14283).YouScreenNavIconMeasurer, obj11);
+    items7[1] = closure_7(tmp4(14284).YouScreenNavIconMeasurer, obj11);
     obj9.children = items7;
     items5[1] = closure_8(closure_5, obj9);
     obj7.children = items5;

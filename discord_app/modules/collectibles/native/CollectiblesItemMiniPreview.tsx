@@ -1,14 +1,14 @@
-// === Module 11286: CollectiblesItemMiniPreview ===
+// === Module 11287: CollectiblesItemMiniPreview ===
 
-// Module 11286 (CollectiblesItemMiniPreview)
+// Module 11287 (CollectiblesItemMiniPreview)
 import nativeDefault from "native" /* 575 */;
 import utils from "utils" /* 2110 */;
 import FastImageDefault from "FastImage" /* 5730 */;
 import AvatarDecorationSampleV2Default from "AvatarDecorationSampleV2" /* 9418 */;
 import ProfileEffectDefault from "ProfileEffect" /* 9471 */;
 import NameplateDefault from "Nameplate" /* 9480 */;
-import ProfileFrameSamplePreviewDefault from "ProfileFrameSamplePreview" /* 11170 */;
-import _modDef11171 from "module_11171" /* 11171 */;
+import ProfileFrameSamplePreviewDefault from "ProfileFrameSamplePreview" /* 11171 */;
+import _modDef11172 from "module_11172" /* 11172 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
@@ -54,7 +54,7 @@ export default noop.memo(function CollectiblesItemMiniPreview(arg0) {
     const obj7 = { style: items, children: null };
     const obj8 = { style: tmp.profileEffect, accessible: false, importantForAccessibility: "no", children: null };
     const obj9 = { source: null, style: null, resizeMode: "cover" };
-    const obj10 = { uri: _modDef11171 };
+    const obj10 = { uri: _modDef11172 };
     obj9.source = obj10;
     obj9.style = tmp.sampleProfile;
     const items1 = [React6(FastImageDefault, obj9), ];

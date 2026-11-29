@@ -1,14 +1,14 @@
-// === Module 12023: useScrollHandlers ===
+// === Module 12025: useScrollHandlers ===
 
-// Module 12023 (useScrollHandlers)
+// Module 12025 (useScrollHandlers)
 import LoggerDefault from "Logger" /* 3 */;
 import ReactBatchUpdates from "ReactBatchUpdates" /* 1263 */;
 import useIsScreenReaderEnabled from "useIsScreenReaderEnabled" /* 5273 */;
 import QuestTypes from "QuestTypes" /* 6874 */;
 import IOSAnchoredChatScrollerExperiment from "IOSAnchoredChatScrollerExperiment" /* 8339 */;
-import DimensionActionCreatorsDefault from "DimensionActionCreators" /* 11540 */;
-import NativeChatUtilsDefault from "NativeChatUtils" /* 12016 */;
-import ChatChangesetUpdateTracker from "ChatChangesetUpdateTracker" /* 12018 */;
+import DimensionActionCreatorsDefault from "DimensionActionCreators" /* 11542 */;
+import NativeChatUtilsDefault from "NativeChatUtils" /* 12018 */;
+import ChatChangesetUpdateTracker from "ChatChangesetUpdateTracker" /* 12020 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;

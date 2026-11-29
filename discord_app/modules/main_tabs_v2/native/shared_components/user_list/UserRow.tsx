@@ -1,6 +1,6 @@
-// === Module 11357: UserRow ===
+// === Module 11358: UserRow ===
 
-// Module 11357 (UserRow)
+// Module 11358 (UserRow)
 import initialize from "initialize" /* 504 */;
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1112 */;
@@ -18,12 +18,12 @@ import RelationshipActionCreatorsDefault from "RelationshipActionCreators" /* 78
 import FriendSuggestionActionCreatorsDefault from "FriendSuggestionActionCreators" /* 8327 */;
 import PhoneCallIcon from "PhoneCallIcon" /* 9023 */;
 import BoostGemIcon from "BoostGemIcon" /* 9366 */;
-import XLargeIcon from "XLargeIcon" /* 10762 */;
-import PeopleUtilsDefault from "PeopleUtils" /* 11359 */;
-import GameRelationshipActionCreatorsDefault from "GameRelationshipActionCreators" /* 11360 */;
-import ActivityStatusDefault from "ActivityStatus" /* 11364 */;
-import ActionButtonDefault from "ActionButton" /* 11383 */;
-import CrownIcon from "CrownIcon" /* 11385 */;
+import XLargeIcon from "XLargeIcon" /* 10763 */;
+import PeopleUtilsDefault from "PeopleUtils" /* 11360 */;
+import GameRelationshipActionCreatorsDefault from "GameRelationshipActionCreators" /* 11361 */;
+import ActivityStatusDefault from "ActivityStatus" /* 11365 */;
+import ActionButtonDefault from "ActionButton" /* 11384 */;
+import CrownIcon from "CrownIcon" /* 11386 */;
 import noop from "module_19" /* 19 */;
 import AccessibilityStore from "AccessibilityStore" /* 5044 */;
 import ApplicationStore from "ApplicationStore" /* 2165 */;
@@ -83,7 +83,7 @@ const jsxProd = fn(21);
 ({ jsx: closure_14, jsxs: closure_15, Fragment: closure_16 } = jsxProd);
 const PlatformUtils = fn(1359);
 if (PlatformUtils.isIOS()) {
-  let obj = { lineHeight: "top" };
+  let obj = { lineHeight: "isArray" };
 }
 let closure_18 = { CALL: "call", MESSAGE: "message", ACCEPT: "accept", DECLINE: "decline", CANCEL: "cancel", ACCEPT_SUGGESTION: "accept-suggestion", IGNORE_SUGGESTION: "ignore-suggestion", TOGGLE: "toggle" };
 let createStyles = fn(5043);
@@ -192,7 +192,7 @@ export default noop.memo(function UserRow(type) {
   const memo = flag2.useMemo(() => {
     items = [];
     if (NONE !== UserRowModes.ACTIONS) {
-      let obj2 = { accessibilityActions: items, actions: "Array" };
+      let obj2 = { accessibilityActions: items, actions: "isArray" };
       return obj2;
     } else {
       if (constants.PENDING_INCOMING === type) {
@@ -304,7 +304,7 @@ export default noop.memo(function UserRow(type) {
         const intl3 = util.intl;
         obj27.text = utils_StringUtils.truncateText(intl3.string(util.t.OYkgVk), 8);
         obj27.onPress = function onPress() {
-          const obj2 = { userId: closure_1_26.current.id, context: { location: isMobileOnline }, type: "HermesInternal", fromFriendSuggestion: null };
+          const obj2 = { userId: closure_1_26.current.id, context: { location: isMobileOnline }, type: "JSON", fromFriendSuggestion: null };
           user(NONE[20]).addRelationship(obj2);
           obj = user(NONE[20]);
           const obj3 = { location: isMobileOnline };
@@ -335,7 +335,7 @@ export default noop.memo(function UserRow(type) {
             channel = channel.getChannel(result);
             if (null != channel) {
               user(38)(channel.isPrivate(), "must be a DM");
-              const obj2 = user(11358)(channel, false);
+              const obj2 = user(11359)(channel, false);
               if (!obj2.inCall) {
                 obj2.onPress();
               }
@@ -385,7 +385,7 @@ export default noop.memo(function UserRow(type) {
         channel = channel.getChannel(result);
         if (null != channel) {
           user(38)(channel.isPrivate(), "must be a DM");
-          const obj2 = user(11358)(channel, false);
+          const obj2 = user(11359)(channel, false);
           if (!obj2.inCall) {
             obj2.onPress();
           }
@@ -423,7 +423,7 @@ export default noop.memo(function UserRow(type) {
       if (analyticsLocations.DECLINE !== actionName) {
         if (analyticsLocations.CANCEL !== actionName) {
           if (analyticsLocations.ACCEPT_SUGGESTION === actionName) {
-            const obj4 = { userId: user.id, context: null, type: "HermesInternal", fromFriendSuggestion: null };
+            const obj4 = { userId: user.id, context: null, type: "JSON", fromFriendSuggestion: null };
             const obj7 = { location: Friends_v2 };
             obj4.context = obj7;
             RelationshipActionCreatorsDefault.addRelationship(obj4);

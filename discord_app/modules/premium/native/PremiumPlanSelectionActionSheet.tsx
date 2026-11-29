@@ -440,7 +440,7 @@ function PremiumPlanSelectionActionSheet(premiumItems) {
         let obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "HermesInternal", done: null };
+        return { value: "JSON", done: "JSON" };
       }
     } else {
       try {
@@ -505,7 +505,7 @@ function PremiumPlanSelectionActionSheet(premiumItems) {
           c4 = 0;
           closure_130_23.current = false;
           c6 = 3;
-          return { value: "HermesInternal", done: null };
+          return { value: "JSON", done: "JSON" };
         }
         closure_130_22(closure_129_1);
         c4 = 0;
@@ -702,7 +702,7 @@ function PremiumPlanSelectionActionSheet(premiumItems) {
         const obj4 = { value, done: true };
         return obj4;
       } else {
-        return { value: "HermesInternal", done: null };
+        return { value: "JSON", done: "JSON" };
       }
     } else {
       try {
@@ -729,7 +729,7 @@ function PremiumPlanSelectionActionSheet(premiumItems) {
             let paymentFlowStepAnalyticsFields;
             c5 = 1;
             c6 = 1;
-            return { value: "Path", done: true };
+            return { value: "formatToPlainString", done: true };
           }
         } else {
           if (1 === tmp7) {

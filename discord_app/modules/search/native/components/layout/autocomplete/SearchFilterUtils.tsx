@@ -1,19 +1,19 @@
-// === Module 18949: SearchFilterUtils ===
+// === Module 18961: SearchFilterUtils ===
 
-// Module 18949 (SearchFilterUtils)
+// Module 18961 (SearchFilterUtils)
 import util from "util" /* 1112 */;
 import AtIcon from "AtIcon" /* 7156 */;
 import CalendarIcon from "CalendarIcon" /* 8609 */;
 import TrackingConstants from "TrackingConstants" /* 9019 */;
 import AttachmentIcon from "AttachmentIcon" /* 9619 */;
 import CalendarPlusIcon from "CalendarPlusIcon" /* 9622 */;
-import RobotIcon from "RobotIcon" /* 12278 */;
-import UserIcon from "UserIcon" /* 12417 */;
-import SearchPlatformUtils from "SearchPlatformUtils" /* 13294 */;
-import SearchTokens from "SearchTokens" /* 13302 */;
-import SearchPlatformActionCreatorsDefault from "SearchPlatformActionCreators" /* 13325 */;
-import ChannelListMagnifyingGlassIcon from "ChannelListMagnifyingGlassIcon" /* 15091 */;
-import CalendarMinusIcon from "CalendarMinusIcon" /* 18950 */;
+import RobotIcon from "RobotIcon" /* 12279 */;
+import UserIcon from "UserIcon" /* 12418 */;
+import SearchPlatformUtils from "SearchPlatformUtils" /* 13295 */;
+import SearchTokens from "SearchTokens" /* 13303 */;
+import SearchPlatformActionCreatorsDefault from "SearchPlatformActionCreators" /* 13326 */;
+import ChannelListMagnifyingGlassIcon from "ChannelListMagnifyingGlassIcon" /* 15092 */;
+import CalendarMinusIcon from "CalendarMinusIcon" /* 18962 */;
 import SearchConstants from "SearchConstants" /* 9020 */;
 import Constants from "Constants" /* 1071 */;
 import size from "module_2" /* 2 */;
@@ -213,7 +213,7 @@ export function getSearchTokenPressHandler(_undefined, token, CONTEXT_MENU) {
 export function getSearchFilterSuggestions(textInputValue) {
   closure_0 = textInputValue;
   items = [];
-  const keys = Object.keys(items(13302));
+  const keys = Object.keys(items(13303));
   const item = keys.forEach((token) => {
     if (obj.isSearchFilterTokenType(token)) {
       const plainText = SearchTokensDefault[token].plainText;

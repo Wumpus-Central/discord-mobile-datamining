@@ -1,6 +1,6 @@
-// === Module 11381: UserProfileVoiceActivityIcon ===
+// === Module 11382: UserProfileVoiceActivityIcon ===
 
-// Module 11381 (UserProfileVoiceActivityIcon)
+// Module 11382 (UserProfileVoiceActivityIcon)
 import isRoleRequiredDefault from "isRoleRequired" /* 7128 */;
 import noop from "module_19" /* 19 */;
 import PermissionStore from "PermissionStore" /* 4975 */;

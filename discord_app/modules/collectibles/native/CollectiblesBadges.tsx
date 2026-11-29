@@ -1,6 +1,6 @@
-// === Module 11225: CollectiblesBadges ===
+// === Module 11226: CollectiblesBadges ===
 
-// Module 11225 (CollectiblesBadges)
+// Module 11226 (CollectiblesBadges)
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1112 */;
 import Text_Text from "Text/Text" /* 5634 */;

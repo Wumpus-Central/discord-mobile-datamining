@@ -1,6 +1,6 @@
-// === Module 18967: SearchHistoryStore ===
+// === Module 18979: SearchHistoryStore ===
 
-// Module 18967 (SearchHistoryStore)
+// Module 18979 (SearchHistoryStore)
 import apply from "apply" /* 12 */;
 import initializeDefault from "initialize" /* 504 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;

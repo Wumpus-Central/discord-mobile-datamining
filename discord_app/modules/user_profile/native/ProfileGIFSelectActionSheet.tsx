@@ -1,12 +1,12 @@
-// === Module 16053: ProfileGIFSelectActionSheet ===
+// === Module 16054: ProfileGIFSelectActionSheet ===
 
-// Module 16053 (ProfileGIFSelectActionSheet)
+// Module 16054 (ProfileGIFSelectActionSheet)
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1112 */;
 import Sheet_BottomSheet from "Sheet/BottomSheet" /* 5271 */;
 import BottomSheetTitleHeader from "BottomSheetTitleHeader" /* 7507 */;
 import NitroWheelIcon from "NitroWheelIcon" /* 9638 */;
-import GIFPickerDefault from "GIFPicker" /* 10807 */;
+import GIFPickerDefault from "GIFPicker" /* 10808 */;
 import _slicedToArray from "module_32" /* 32 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import noop from "module_19" /* 19 */;
@@ -36,7 +36,7 @@ export default function ProfileGIFSelectActionSheet(arg0) {
         const obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "HermesInternal", done: null };
+        return { value: "JSON", done: "JSON" };
       }
     } else {
       try {
@@ -153,7 +153,7 @@ export default function ProfileGIFSelectActionSheet(arg0) {
             const obj6 = closure_0(tmp2[10]);
           } else {
             if (constants.BANNER === tmp64) {
-              const obj19 = { assetOrigin: closure_0(tmp2[14]).AssetOriginTypes.NEW_ASSET, imageUri: closure_130_5, description: "", originalAsset: "Array", originalMd5: closure_130_6 };
+              const obj19 = { assetOrigin: closure_0(tmp2[14]).AssetOriginTypes.NEW_ASSET, imageUri: closure_130_5, description: "", originalAsset: "t", originalMd5: closure_130_6 };
               closure_130_8 = closure_0(tmp2[9]).createPendingImage(obj19);
               if (closure_131_1 !== constants2.PROFILE_TRY_IT_OUT) {
                 const obj21 = { guildId: closure_131_2, banner: closure_130_8 };

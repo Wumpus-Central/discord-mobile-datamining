@@ -1,14 +1,14 @@
-// === Module 17610: ParentalControlsGoreMediaFiltersFriendsDMsSetting ===
+// === Module 17618: ParentalControlsGoreMediaFiltersFriendsDMsSetting ===
 
-// Module 17610 (ParentalControlsGoreMediaFiltersFriendsDMsSetting)
+// Module 17618 (ParentalControlsGoreMediaFiltersFriendsDMsSetting)
 import util from "util" /* 1112 */;
 import ExplicitMediaRedactionUtils from "ExplicitMediaRedactionUtils" /* 8938 */;
-import useParentalControlSettings from "useParentalControlSettings" /* 16330 */;
-import FamilyCenterControlledSettingsUtils from "FamilyCenterControlledSettingsUtils" /* 16334 */;
+import useParentalControlSettings from "useParentalControlSettings" /* 16331 */;
+import FamilyCenterControlledSettingsUtils from "FamilyCenterControlledSettingsUtils" /* 16335 */;
 import FamilyCenterStore from "FamilyCenterStore" /* 8213 */;
 
 require = fn;
-const SettingBuilders = fn(11970);
+const SettingBuilders = fn(11972);
 const pressable = SettingBuilders.createPressable({
   useTitle: function getTitle() {
     const intl = util.intl;
@@ -31,7 +31,7 @@ const pressable = SettingBuilders.createPressable({
   onPress: function onGoreContentFriendsDmOnPress() {
     const selectedTeenId = FamilyCenterStore.getSelectedTeenId();
     if (null != selectedTeenId) {
-      const obj = selectedTeenId(16334);
+      const obj = selectedTeenId(16335);
       const obj3 = { title: null, subtitle: null, handlePress: null, currentValue: null, excluded: null };
       const intl = selectedTeenId(1112).intl;
       obj3.title = intl.string(selectedTeenId(1112).t["16/3Bi"]);
@@ -43,8 +43,8 @@ const pressable = SettingBuilders.createPressable({
       obj3.currentValue = obj.getGoreContentSettingOrDefault(selectedTeenId).goreContentFriendDm;
       items = [selectedTeenId(1195).ExplicitContentRedaction.SHOW];
       obj3.excluded = items;
-      const result = selectedTeenId(16340).handleSensitiveMediaFilterPress(obj3);
-      const obj2 = selectedTeenId(16340);
+      const result = selectedTeenId(16341).handleSensitiveMediaFilterPress(obj3);
+      const obj2 = selectedTeenId(16341);
     }
   },
   unsearchable: true

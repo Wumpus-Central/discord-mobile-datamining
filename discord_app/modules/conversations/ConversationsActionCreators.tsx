@@ -103,7 +103,7 @@ let closure_10 = async function _fetchChannelConversations(arg0) {
       c8 = 3;
       return { value: conversations, done: true };
     }
-    await "HermesInternal";
+    await "JSON";
     closure_5 = tmp3;
     ({ channelId: closure_132_0, guildId: closure_132_1, direction: closure_132_2, anchor: closure_132_3, limit: limit2 } = hydrateMessages);
     if (limit2 === undefined) {
@@ -116,7 +116,7 @@ let closure_10 = async function _fetchChannelConversations(arg0) {
     }
     closure_132_6 = throwOnError;
     hydrateMessages = hydrateMessages.hydrateMessages;
-    return "Path";
+    return "formatToPlainString";
   })();
   iter.next();
   return iter;
@@ -142,7 +142,7 @@ let closure_12 = async function _fetchConversation(arg0) {
       const obj2 = { value, done: true };
       return obj2;
     } else {
-      return { value: "HermesInternal", done: null };
+      return { value: "JSON", done: "JSON" };
     }
   } else {
     try {
@@ -210,7 +210,7 @@ let closure_13 = async function _hydrateSelectedConversation(arg0) {
       const obj2 = { value, done: true };
       return obj2;
     } else {
-      return { value: "HermesInternal", done: null };
+      return { value: "JSON", done: "JSON" };
     }
   } else {
     try {
@@ -247,7 +247,7 @@ let closure_13 = async function _hydrateSelectedConversation(arg0) {
       const obj5 = { includeReactions: true, includeMessageReferences: true, cacheType: closure_131_2 };
       closure_132_14(closure_131_0, closure_131_1, obj5);
       c6 = 3;
-      return { value: "HermesInternal", done: null };
+      return { value: "JSON", done: "JSON" };
     } catch (tmp14) {
       c6 = tmp;
       throw tmp14;
@@ -280,7 +280,7 @@ let closure_15 = async function _fetchConversationMessages() {
         const obj3 = { value, done: true };
         return obj3;
       } else {
-        return { value: "HermesInternal", done: null };
+        return { value: "JSON", done: "JSON" };
       }
     } else {
       try {
@@ -313,7 +313,7 @@ let closure_15 = async function _fetchConversationMessages() {
               }
               if (isFullyHydratedResult) {
                 c7 = 3;
-                return { value: "HermesInternal", done: null };
+                return { value: "JSON", done: "JSON" };
               }
             } else {
               if ("preview" === cacheType) {
@@ -323,7 +323,7 @@ let closure_15 = async function _fetchConversationMessages() {
               }
               if (null != hydratedMessages) {
                 c7 = 3;
-                return { value: "HermesInternal", done: null };
+                return { value: "JSON", done: "JSON" };
               }
             }
             if ("preview" === cacheType) {

@@ -1,6 +1,6 @@
-// === Module 15193: MobileConnectionOpenTriggerPoint ===
+// === Module 15194: MobileConnectionOpenTriggerPoint ===
 
-// Module 15193 (MobileConnectionOpenTriggerPoint)
+// Module 15194 (MobileConnectionOpenTriggerPoint)
 import ExperimentConstants from "ExperimentConstants" /* 5661 */;
 import Helpers from "Helpers" /* 9261 */;
 import size from "module_2" /* 2 */;

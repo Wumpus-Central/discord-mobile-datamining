@@ -1,6 +1,6 @@
-// === Module 12539: AutomodQuarantineUtils ===
+// === Module 12540: AutomodQuarantineUtils ===
 
-// Module 12539 (AutomodQuarantineUtils)
+// Module 12540 (AutomodQuarantineUtils)
 import util from "util" /* 1112 */;
 import AutomodPermissionUtils from "AutomodPermissionUtils" /* 4981 */;
 import openUserSettings2 from "openUserSettings" /* 8109 */;
@@ -45,7 +45,7 @@ export function useGuildAutomodProfileQuarantineErrors(id) {
     if (closure_0 == null) {
       guildId = SelectedGuildStore.getGuildId();
     }
-    const obj = { nick: "displayName", bio: "isArray" };
+    const obj = { nick: "t", bio: "formatToPlainString" };
     guild = GuildStore.getGuild(guildId);
     if (null != guild) {
       if (null != guildId) {

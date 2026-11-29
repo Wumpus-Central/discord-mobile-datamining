@@ -1,6 +1,6 @@
-// === Module 13100: getApplicationInstallURL ===
+// === Module 13101: getApplicationInstallURL ===
 
-// Module 13100 (getApplicationInstallURL)
+// Module 13101 (getApplicationInstallURL)
 import Constants from "Constants" /* 1071 */;
 import size from "module_2" /* 2 */;
 

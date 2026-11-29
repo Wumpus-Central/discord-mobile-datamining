@@ -1,14 +1,14 @@
-// === Module 17614: ParentalControlsUseDataForQuestsSetting ===
+// === Module 17622: ParentalControlsUseDataForQuestsSetting ===
 
-// Module 17614 (ParentalControlsUseDataForQuestsSetting)
+// Module 17622 (ParentalControlsUseDataForQuestsSetting)
 import util from "util" /* 1112 */;
 import _modDef2847 from "module_2847" /* 2847 */;
-import ParentalControlledUserSettings from "ParentalControlledUserSettings" /* 16331 */;
-import FamilyCenterSaveErrorUtils from "FamilyCenterSaveErrorUtils" /* 16335 */;
+import ParentalControlledUserSettings from "ParentalControlledUserSettings" /* 16332 */;
+import FamilyCenterSaveErrorUtils from "FamilyCenterSaveErrorUtils" /* 16336 */;
 import FamilyCenterStore from "FamilyCenterStore" /* 8213 */;
 
 require = fn;
-const SettingBuilders = fn(11970);
+const SettingBuilders = fn(11972);
 const toggle = SettingBuilders.createToggle({
   useTitle: function useDataForQuestsSettingTitle() {
     const intl = util.intl;

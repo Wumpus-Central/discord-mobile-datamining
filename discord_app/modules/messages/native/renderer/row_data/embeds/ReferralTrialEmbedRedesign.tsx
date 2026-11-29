@@ -1,6 +1,6 @@
-// === Module 14439: ReferralTrialEmbedRedesign ===
+// === Module 14440: ReferralTrialEmbedRedesign ===
 
-// Module 14439 (ReferralTrialEmbedRedesign)
+// Module 14440 (ReferralTrialEmbedRedesign)
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1112 */;
 import MetaQuestUtils from "MetaQuestUtils" /* 1626 */;
@@ -12,8 +12,8 @@ import renderer_EmbedUtils from "renderer/EmbedUtils" /* 8822 */;
 import premium_ProductIds from "premium/ProductIds" /* 9114 */;
 import useTrialOffer from "useTrialOffer" /* 9139 */;
 import _modDef9639 from "module_9639" /* 9639 */;
-import ReferralProgramUtils from "ReferralProgramUtils" /* 13923 */;
-import _modDef14440 from "module_14440" /* 14440 */;
+import ReferralProgramUtils from "ReferralProgramUtils" /* 13924 */;
+import _modDef14441 from "module_14441" /* 14441 */;
 import ChannelStore from "ChannelStore" /* 4892 */;
 import UserStore from "UserStore" /* 1387 */;
 import SubscriptionStore from "SubscriptionStore" /* 2179 */;
@@ -64,7 +64,7 @@ export function createReferralTrialEmbedRedesign(message, theme, id, relevantUse
             obj4.helpdeskArticle = obj5;
             const obj6 = { titleText: formatToPlainStringResult, titleColor, headerImageUrl: null, headerText: null, headerColor: null, backgroundColor: null, borderColor: null, learnMoreLink: null };
             const tmp41Result9 = HelpdeskUtilsDefault;
-            obj6.headerImageUrl = _modDef14440;
+            obj6.headerImageUrl = _modDef14441;
             const intl12 = util.intl;
             obj6.headerText = intl12.string(util.t.HtTvXA);
             obj6.headerColor = headerTextColor;
@@ -223,7 +223,7 @@ export function createReferralTrialEmbedRedesign(message, theme, id, relevantUse
             const formatToPartsResult = intl11.formatToParts(util.t.yisueA, obj4);
           }
         }
-        const obj19 = { titleText: "", titleColor, headerImageUrl: _modDef14440, headerText: "", headerColor: headerTextColor, backgroundColor, borderColor: backgroundColor, bodyText: null, bodyTextColor: null, canBeAccepted: false };
+        const obj19 = { titleText: "", titleColor, headerImageUrl: _modDef14441, headerText: "", headerColor: headerTextColor, backgroundColor, borderColor: backgroundColor, bodyText: null, bodyTextColor: null, canBeAccepted: false };
         const intl9 = util.intl;
         obj19.bodyText = intl9.string(util.t.eEz1N5);
         obj19.bodyTextColor = bodyTextColor;

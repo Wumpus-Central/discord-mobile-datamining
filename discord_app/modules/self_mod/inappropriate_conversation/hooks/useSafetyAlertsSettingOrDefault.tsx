@@ -1,6 +1,6 @@
-// === Module 11522: useSafetyAlertsSettingOrDefault ===
+// === Module 11524: useSafetyAlertsSettingOrDefault ===
 
-// Module 11522 (useSafetyAlertsSettingOrDefault)
+// Module 11524 (useSafetyAlertsSettingOrDefault)
 import initialize from "initialize" /* 504 */;
 import useUserIsTeen from "useUserIsTeen" /* 8211 */;
 import UserSettingsProtoStore from "UserSettingsProtoStore" /* 1231 */;

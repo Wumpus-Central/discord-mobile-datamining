@@ -1,6 +1,6 @@
-// === Module 17784: DmGdmListRenderTriggerPoint ===
+// === Module 17792: DmGdmListRenderTriggerPoint ===
 
-// Module 17784 (DmGdmListRenderTriggerPoint)
+// Module 17792 (DmGdmListRenderTriggerPoint)
 import ExperimentConstants from "ExperimentConstants" /* 5661 */;
 import Helpers from "Helpers" /* 9261 */;
 import size from "module_2" /* 2 */;

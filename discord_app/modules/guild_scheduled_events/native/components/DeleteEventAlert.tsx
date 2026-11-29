@@ -1,6 +1,6 @@
-// === Module 14340: DeleteEventAlert ===
+// === Module 14341: DeleteEventAlert ===
 
-// Module 14340 (DeleteEventAlert)
+// Module 14341 (DeleteEventAlert)
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import noop from "module_19" /* 19 */;
 import GuildScheduledEventStore from "GuildScheduledEventStore" /* 5775 */;
@@ -29,7 +29,7 @@ export default function DeleteEventAlert(eventException) {
         const obj3 = { value, done: true };
         return obj3;
       } else {
-        return { value: "HermesInternal", done: null };
+        return { value: "JSON", done: "JSON" };
       }
     } else {
       try {
@@ -77,7 +77,7 @@ export default function DeleteEventAlert(eventException) {
           }
           v1(5257).hideActionSheet();
           dependencyMap = 3;
-          return { value: "HermesInternal", done: null };
+          return { value: "JSON", done: "JSON" };
         }
       } catch (tmp16) {
         dependencyMap = tmp;

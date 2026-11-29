@@ -1,9 +1,9 @@
-// === Module 14946: VoicePanelStreamPreview ===
+// === Module 14947: VoicePanelStreamPreview ===
 
-// Module 14946 (VoicePanelStreamPreview)
+// Module 14947 (VoicePanelStreamPreview)
 import nativeDefault from "native" /* 575 */;
 import StreamKeyUtils from "StreamKeyUtils" /* 6816 */;
-import useFetchStreamPreviewDefault from "useFetchStreamPreview" /* 10578 */;
+import useFetchStreamPreviewDefault from "useFetchStreamPreview" /* 10579 */;
 import noop from "module_19" /* 19 */;
 import ApplicationStreamingStore from "ApplicationStreamingStore" /* 6813 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;

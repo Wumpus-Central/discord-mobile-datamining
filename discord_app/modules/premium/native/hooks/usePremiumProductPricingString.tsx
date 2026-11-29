@@ -1,6 +1,6 @@
-// === Module 11161: usePremiumProductPricingString ===
+// === Module 11162: usePremiumProductPricingString ===
 
-// Module 11161 (usePremiumProductPricingString)
+// Module 11162 (usePremiumProductPricingString)
 import PremiumConstants from "PremiumConstants" /* 1389 */;
 import PremiumUtils from "PremiumUtils" /* 2174 */;
 import usePremiumPlanPriceDefault from "usePremiumPlanPrice" /* 9698 */;

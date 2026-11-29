@@ -1,11 +1,11 @@
-// === Module 13574: useGameServerPerk ===
+// === Module 13575: useGameServerPerk ===
 
-// Module 13574 (useGameServerPerk)
+// Module 13575 (useGameServerPerk)
 import util from "util" /* 1112 */;
 import _modDef3367 from "module_3367" /* 3367 */;
-import _modDef13576 from "module_13576" /* 13576 */;
+import _modDef13577 from "module_13577" /* 13577 */;
 import noop from "module_19" /* 19 */;
-import GameServerStore from "GameServerStore" /* 10371 */;
+import GameServerStore from "GameServerStore" /* 10372 */;
 
 const require = globalThis.__r;
 
@@ -39,8 +39,8 @@ export default function useGameServerPerk(guildId) {
         obj.cost = tmp2;
         obj.dependencies = [];
         obj.type = GuildPowerupType.PERK;
-        obj.animatedImageUrl = _modDef13576;
-        obj.staticImageUrl = _modDef13576;
+        obj.animatedImageUrl = _modDef13577;
+        obj.staticImageUrl = _modDef13577;
         tmp = obj;
       }
     }

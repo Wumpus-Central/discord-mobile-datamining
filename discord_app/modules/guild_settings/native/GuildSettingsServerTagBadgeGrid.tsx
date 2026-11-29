@@ -1,11 +1,11 @@
-// === Module 20053: GuildSettingsServerTagBadgeGrid ===
+// === Module 20062: GuildSettingsServerTagBadgeGrid ===
 
-// Module 20053 (GuildSettingsServerTagBadgeGrid)
+// Module 20062 (GuildSettingsServerTagBadgeGrid)
 import nativeDefault from "native" /* 575 */;
-import openGuildPowerupsModalDefault from "openGuildPowerupsModal" /* 13474 */;
-import useGuildTagBadgeCollectionDefault from "useGuildTagBadgeCollection" /* 20054 */;
-import GuildSettingsServerTagPickerCellDefault from "GuildSettingsServerTagPickerCell" /* 20055 */;
-import getGuildTagBadgeLabelDefault from "getGuildTagBadgeLabel" /* 20056 */;
+import openGuildPowerupsModalDefault from "openGuildPowerupsModal" /* 13475 */;
+import useGuildTagBadgeCollectionDefault from "useGuildTagBadgeCollection" /* 20063 */;
+import GuildSettingsServerTagPickerCellDefault from "GuildSettingsServerTagPickerCell" /* 20064 */;
+import getGuildTagBadgeLabelDefault from "getGuildTagBadgeLabel" /* 20065 */;
 import noop from "module_19" /* 19 */;
 
 const require = fn;
@@ -52,7 +52,7 @@ export default function GuildSettingsServerTagBadgeGrid(guildId) {
         children: null
       };
       size = { badge: badge.kind, width: GuildTagBadgeSize.SIZE_32, height: GuildTagBadgeSize.SIZE_32 };
-      obj.children = closure_1_7(guildId(15331).GuildBadge, size);
+      obj.children = closure_1_7(guildId(15332).GuildBadge, size);
       return closure_1_7(GuildSettingsServerTagPickerCellDefault, obj, badge.kind);
     })
   });
@@ -67,7 +67,7 @@ export default function GuildSettingsServerTagBadgeGrid(guildId) {
     const substr = lockedBadges.slice(0, 10);
     obj5.children = substr.map((badge) => {
       size = { badge: badge.kind, width: 21, height: 21 };
-      return closure_1_7(guildId(15331).GuildBadge, size, badge.kind);
+      return closure_1_7(guildId(15332).GuildBadge, size, badge.kind);
     });
     const items2 = [closure_7(closure_5, obj5), , ];
     const obj6 = { variant: "body-md/medium", color: "text-subtle", style: tmp.upsellText, children: null };

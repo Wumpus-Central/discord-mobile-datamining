@@ -1,6 +1,6 @@
-// === Module 16403: FamilyCenterActivityCard ===
+// === Module 16404: FamilyCenterActivityCard ===
 
-// Module 16403 (FamilyCenterActivityCard)
+// Module 16404 (FamilyCenterActivityCard)
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1112 */;
 import native from "native" /* 1186 */;
@@ -12,15 +12,15 @@ import useUserLinks from "useUserLinks" /* 8212 */;
 import useIsInAdultAgeGroupDefault from "useIsInAdultAgeGroup" /* 8217 */;
 import FamilyCenterUtils from "FamilyCenterUtils" /* 8219 */;
 import _modDef9360 from "module_9360" /* 9360 */;
-import TouchableHitBoxDefault from "TouchableHitBox" /* 12547 */;
-import useAgeSpecificText from "useAgeSpecificText" /* 12602 */;
-import _modDef16404 from "module_16404" /* 16404 */;
-import FamilyCenterUsernameHeaderDefault from "FamilyCenterUsernameHeader" /* 16406 */;
-import useSelectedTeenUser from "useSelectedTeenUser" /* 16407 */;
-import FamilyCenterActivityTotalDefault from "FamilyCenterActivityTotal" /* 16409 */;
-import FamilyCenterTopActivityDefault from "FamilyCenterTopActivity" /* 16410 */;
-import FamilyCenterActivitySectionDefault from "FamilyCenterActivitySection" /* 16413 */;
-import FamilyCenterSettingsControlsDefault from "FamilyCenterSettingsControls" /* 16420 */;
+import TouchableHitBoxDefault from "TouchableHitBox" /* 12548 */;
+import useAgeSpecificText from "useAgeSpecificText" /* 12603 */;
+import _modDef16405 from "module_16405" /* 16405 */;
+import FamilyCenterUsernameHeaderDefault from "FamilyCenterUsernameHeader" /* 16407 */;
+import useSelectedTeenUser from "useSelectedTeenUser" /* 16408 */;
+import FamilyCenterActivityTotalDefault from "FamilyCenterActivityTotal" /* 16410 */;
+import FamilyCenterTopActivityDefault from "FamilyCenterTopActivity" /* 16411 */;
+import FamilyCenterActivitySectionDefault from "FamilyCenterActivitySection" /* 16414 */;
+import FamilyCenterSettingsControlsDefault from "FamilyCenterSettingsControls" /* 16421 */;
 import noop from "module_19" /* 19 */;
 
 const require = globalThis.__r;
@@ -45,7 +45,7 @@ function FamilyCenterActivityCardPrefaceText() {
   let tmp14 = null;
   const ageSpecificText1 = obj6.useAgeSpecificText(intl3.string(_modDef2847.n6LOrh), intl4.string(_modDef2847.JNLpDZ));
   if (!tmp4) {
-    const obj8 = { color: tmp.icon.color, source: _modDef16404, style: tmp.icon };
+    const obj8 = { color: tmp.icon.color, source: _modDef16405, style: tmp.icon };
     tmp14 = React5(native.Icon, obj8);
   }
   items = [tmp14, , ];
@@ -242,7 +242,7 @@ const memoResult = noop.memo((arg0) => {
   }
   const obj = { style: tmp.header, children: null };
   const obj2 = { style: tmp.avatarContainer, children: null };
-  const obj3 = { avatarStyle: tmp.avatar, user, guildId: "HermesInternal", disablePlaceholder: null, avatarDecoration: user.avatarDecoration, size: NORMAL };
+  const obj3 = { avatarStyle: tmp.avatar, user, guildId: "JSON", disablePlaceholder: null, avatarDecoration: user.avatarDecoration, size: NORMAL };
   obj2.children = React5(tmp4(1186).Avatar, obj3);
   items = [React5(View, obj2), ];
   const items1 = [tmp.userHeader, ];

@@ -1,6 +1,6 @@
-// === Module 13987: TopPattern ===
+// === Module 13988: TopPattern ===
 
-// Module 13987 (TopPattern)
+// Module 13988 (TopPattern)
 import shared from "shared" /* 5050 */;
 import FastImageDefault from "FastImage" /* 5730 */;
 import _mod8567 from "module_8567" /* 8567 */;
@@ -16,13 +16,13 @@ const result = size.fileFinishedImporting("design/components/Illustration/native
 export function getTopPatternSource(theme) {
   return _mod8567.getIllustrationSource(theme, {
     dark() {
-      return require("module_13988");
-    },
-    darker() {
       return require("module_13989");
     },
-    light() {
+    darker() {
       return require("module_13990");
+    },
+    light() {
+      return require("module_13991");
     }
   });
 }
@@ -30,13 +30,13 @@ export function useTopPatternSource() {
   const obj = shared;
   return _mod8567.getIllustrationSource(obj.useThemeContext().theme, {
     dark() {
-      return require("module_13988");
-    },
-    darker() {
       return require("module_13989");
     },
-    light() {
+    darker() {
       return require("module_13990");
+    },
+    light() {
+      return require("module_13991");
     }
   });
 }
@@ -44,25 +44,25 @@ export function TopPattern(arg0) {
   const obj = shared;
   const illustrationSource = _mod8567.getIllustrationSource(obj.useThemeContext().theme, {
     dark() {
-      return require("module_13988");
-    },
-    darker() {
       return require("module_13989");
     },
-    light() {
+    darker() {
       return require("module_13990");
+    },
+    light() {
+      return require("module_13991");
     }
   });
   const obj4 = {};
   const obj3 = {
     dark() {
-      return require("module_13988");
-    },
-    darker() {
       return require("module_13989");
     },
-    light() {
+    darker() {
       return require("module_13990");
+    },
+    light() {
+      return require("module_13991");
     }
   };
   const merged = Object.assign(arg0);

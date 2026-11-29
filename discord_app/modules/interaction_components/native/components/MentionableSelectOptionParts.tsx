@@ -1,6 +1,6 @@
-// === Module 12416: MentionableSelectOptionParts ===
+// === Module 12417: MentionableSelectOptionParts ===
 
-// Module 12416 (MentionableSelectOptionParts)
+// Module 12417 (MentionableSelectOptionParts)
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1112 */;
 import native from "native" /* 1186 */;
@@ -10,7 +10,7 @@ import RoleIconUtils from "RoleIconUtils" /* 7537 */;
 import RoleIconDefault from "RoleIcon" /* 7554 */;
 import ShieldUserIcon from "ShieldUserIcon" /* 8557 */;
 import DiscordTagDefault from "DiscordTag" /* 8632 */;
-import UserIcon from "UserIcon" /* 12417 */;
+import UserIcon from "UserIcon" /* 12418 */;
 import noop from "module_19" /* 19 */;
 import GuildRoleStore from "GuildRoleStore" /* 4949 */;
 import PresenceStore from "PresenceStore" /* 6014 */;

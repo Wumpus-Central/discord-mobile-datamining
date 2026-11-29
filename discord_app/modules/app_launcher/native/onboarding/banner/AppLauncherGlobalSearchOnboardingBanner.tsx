@@ -1,6 +1,6 @@
-// === Module 13085: AppLauncherGlobalSearchOnboardingBanner ===
+// === Module 13086: AppLauncherGlobalSearchOnboardingBanner ===
 
-// Module 13085 (AppLauncherGlobalSearchOnboardingBanner)
+// Module 13086 (AppLauncherGlobalSearchOnboardingBanner)
 import nativeDefault from "native" /* 575 */;
 import AppsIcon from "AppsIcon" /* 7172 */;
 import noop from "module_19" /* 19 */;

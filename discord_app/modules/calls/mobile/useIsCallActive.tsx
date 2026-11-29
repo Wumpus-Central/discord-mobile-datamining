@@ -1,6 +1,6 @@
-// === Module 10622: useIsCallActive ===
+// === Module 10623: useIsCallActive ===
 
-// Module 10622 (useIsCallActive)
+// Module 10623 (useIsCallActive)
 import CallStore from "CallStore" /* 6940 */;
 import ChannelRTCStore from "ChannelRTCStore" /* 6933 */;
 

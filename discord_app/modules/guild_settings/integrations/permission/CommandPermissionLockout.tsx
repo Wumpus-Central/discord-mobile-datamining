@@ -1,6 +1,6 @@
-// === Module 20079: CommandPermissionLockout ===
+// === Module 20088: CommandPermissionLockout ===
 
-// Module 20079 (CommandPermissionLockout)
+// Module 20088 (CommandPermissionLockout)
 import util from "util" /* 1112 */;
 import ApplicationCommandTypes from "ApplicationCommandTypes" /* 5695 */;
 import ChannelPermissionsUtils from "ChannelPermissionsUtils" /* 8527 */;

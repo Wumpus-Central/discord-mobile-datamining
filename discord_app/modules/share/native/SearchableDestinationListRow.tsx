@@ -1,6 +1,6 @@
-// === Module 17932: SearchableDestinationListRow ===
+// === Module 17940: SearchableDestinationListRow ===
 
-// Module 17932 (SearchableDestinationListRow)
+// Module 17940 (SearchableDestinationListRow)
 import formatResults from "formatResults" /* 8946 */;
 import sortByMatchScore from "sortByMatchScore" /* 8948 */;
 import noop from "module_19" /* 19 */;
@@ -26,7 +26,7 @@ export default function SearchableDestinationListRow(result) {
       const obj = {};
       const merged1 = Object.assign(merged);
       obj.user = record;
-      const tmp18 = onPressDestination(11357);
+      const tmp18 = onPressDestination(11358);
       obj.type = tmp2(8325).getRelationshipType(record.id);
       obj.onPress = fn;
       return <tmp18 />;
@@ -35,7 +35,7 @@ export default function SearchableDestinationListRow(result) {
       const merged2 = Object.assign(merged);
       obj2.channel = record;
       obj2.onPress = fn;
-      return jsx(onPressDestination(11404), {});
+      return jsx(onPressDestination(11405), {});
     } else {
       if (tmp2(8948).AutocompleterResultTypes.TEXT_CHANNEL !== type) {
         if (tmp2(8948).AutocompleterResultTypes.VOICE_CHANNEL !== type) {
@@ -46,7 +46,7 @@ export default function SearchableDestinationListRow(result) {
       const merged3 = Object.assign(merged);
       obj3.channel = record;
       obj3.onPress = fn;
-      return jsx(onPressDestination(11406), {});
+      return jsx(onPressDestination(11407), {});
     }
   }
 };

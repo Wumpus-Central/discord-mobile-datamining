@@ -1,9 +1,9 @@
-// === Module 14510: GroupDMInvite ===
+// === Module 14511: GroupDMInvite ===
 
-// Module 14510 (GroupDMInvite)
+// Module 14511 (GroupDMInvite)
 import util from "util" /* 1112 */;
-import getEmbedThemeColorsDefault from "getEmbedThemeColors" /* 12393 */;
-import getChannelAndRecipientsFromInviteDefault from "getChannelAndRecipientsFromInvite" /* 14508 */;
+import getEmbedThemeColorsDefault from "getEmbedThemeColors" /* 12394 */;
+import getChannelAndRecipientsFromInviteDefault from "getChannelAndRecipientsFromInvite" /* 14509 */;
 import ChannelStore from "ChannelStore" /* 4892 */;
 import RelationshipStore from "RelationshipStore" /* 4985 */;
 import UserStore from "UserStore" /* 1387 */;
@@ -53,8 +53,8 @@ export function createGroupDMInvite(invite, arg1, theme) {
   }
   let channelIconSource = null;
   if (null != channel) {
-    channelIconSource = tmp8(14511).getChannelIconSource(channel);
-    const tmp8Result = tmp8(14511);
+    channelIconSource = tmp8(14512).getChannelIconSource(channel);
+    const tmp8Result = tmp8(14512);
   }
   let uri = null;
   if (null != channelIconSource) {

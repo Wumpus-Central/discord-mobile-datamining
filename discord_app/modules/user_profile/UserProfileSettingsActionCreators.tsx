@@ -1,6 +1,6 @@
-// === Module 11954: UserProfileSettingsActionCreators ===
+// === Module 11956: UserProfileSettingsActionCreators ===
 
-// Module 11954 (UserProfileSettingsActionCreators)
+// Module 11956 (UserProfileSettingsActionCreators)
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import _modDef5933 from "module_5933" /* 5933 */;
 import GuildTagUtils from "GuildTagUtils" /* 8579 */;

@@ -1,6 +1,6 @@
-// === Module 12006: conjureSharedProjectHome ===
+// === Module 12008: conjureSharedProjectHome ===
 
-// Module 12006 (conjureSharedProjectHome)
+// Module 12008 (conjureSharedProjectHome)
 import ConjureProjectTypes from "ConjureProjectTypes" /* 6935 */;
 import GuildStore from "GuildStore" /* 4914 */;
 

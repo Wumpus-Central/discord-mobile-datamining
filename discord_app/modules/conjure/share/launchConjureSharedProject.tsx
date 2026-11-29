@@ -1,7 +1,7 @@
-// === Module 12380: launchConjureSharedProject ===
+// === Module 12381: launchConjureSharedProject ===
 
-// Module 12380 (launchConjureSharedProject)
-import openFrameDefault from "openFrame" /* 10104 */;
+// Module 12381 (launchConjureSharedProject)
+import openFrameDefault from "openFrame" /* 10105 */;
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/conjure/share/launchConjureSharedProject.tsx");

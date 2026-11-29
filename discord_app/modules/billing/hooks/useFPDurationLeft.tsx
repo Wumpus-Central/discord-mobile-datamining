@@ -1,6 +1,6 @@
-// === Module 13922: useFPDurationLeft ===
+// === Module 13923: useFPDurationLeft ===
 
-// Module 13922 (useFPDurationLeft)
+// Module 13923 (useFPDurationLeft)
 import util from "util" /* 1112 */;
 import useCountdownDefault from "useCountdown" /* 9134 */;
 import size from "module_2" /* 2 */;

@@ -1,6 +1,6 @@
-// === Module 12357: GameOrganizationLinkedServerCard ===
+// === Module 12358: GameOrganizationLinkedServerCard ===
 
-// Module 12357 (GameOrganizationLinkedServerCard)
+// Module 12358 (GameOrganizationLinkedServerCard)
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1112 */;
 import AvatarUtilsDefault from "AvatarUtils" /* 1413 */;

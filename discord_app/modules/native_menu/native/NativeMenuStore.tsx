@@ -1,6 +1,6 @@
-// === Module 10275: NativeMenuStore ===
+// === Module 10276: NativeMenuStore ===
 
-// Module 10275 (NativeMenuStore)
+// Module 10276 (NativeMenuStore)
 import initializeDefault from "initialize" /* 504 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
 

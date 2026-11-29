@@ -1,10 +1,10 @@
-// === Module 20479: TTITestAction ===
+// === Module 20488: TTITestAction ===
 
-// Module 20479 (TTITestAction)
+// Module 20488 (TTITestAction)
 import LoggerDefault from "Logger" /* 3 */;
 import ProcessUtilsDefault from "ProcessUtils" /* 1373 */;
 import NativeTTIManagerModuleDefault from "NativeTTIManagerModule" /* 5226 */;
-import NativeJankStatsModuleDefault from "NativeJankStatsModule" /* 19782 */;
+import NativeJankStatsModuleDefault from "NativeJankStatsModule" /* 19791 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import ExperimentStore from "ExperimentStore" /* 5660 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
@@ -57,7 +57,7 @@ let closure_20 = async function _captureNavigationTTI(arg0) {
       const obj3 = { value, done: true };
       return obj3;
     } else {
-      return { value: "HermesInternal", done: null };
+      return { value: "JSON", done: "JSON" };
     }
   } else {
     try {
@@ -181,7 +181,7 @@ let closure_20 = async function _captureNavigationTTI(arg0) {
           }
           closure_132_18("error", "Artificial content delay requires a cold message cache");
           c6 = 3;
-          return { value: "HermesInternal", done: null };
+          return { value: "JSON", done: "JSON" };
         }
         c6 = 3;
       }
@@ -270,7 +270,7 @@ let closure_25 = async function _setupTTITest(arg0) {
       const obj2 = { value, done: true };
       return obj2;
     } else {
-      return { value: "HermesInternal", done: null };
+      return { value: "JSON", done: "JSON" };
     }
   } else {
     try {
@@ -308,7 +308,7 @@ let closure_25 = async function _setupTTITest(arg0) {
             closure_130_13 = undefined;
             c6 = 1;
             c7 = 1;
-            return { value: "Path", done: true };
+            return { value: "formatToPlainString", done: true };
           }
         break;
         case 1:
@@ -385,7 +385,7 @@ let closure_25 = async function _setupTTITest(arg0) {
           } else {
             closure_131_18("error", tmp143.message);
             c7 = 3;
-            return { value: "HermesInternal", done: null };
+            return { value: "JSON", done: "JSON" };
           }
         break;
         case 3:
@@ -502,7 +502,7 @@ let closure_25 = async function _setupTTITest(arg0) {
                 } else {
                   closure_131_18("error", closure_130_8.message);
                   c7 = 3;
-                  return { value: "HermesInternal", done: null };
+                  return { value: "JSON", done: "JSON" };
                 }
               } else {
                 if (!closure_130_1) {
@@ -552,7 +552,7 @@ let closure_25 = async function _setupTTITest(arg0) {
               } else {
                 closure_131_18("error", closure_130_13.message);
                 c7 = 3;
-                return { value: "HermesInternal", done: null };
+                return { value: "JSON", done: "JSON" };
               }
             } else {
               if (!closure_130_1) {
@@ -653,7 +653,7 @@ let closure_25 = async function _setupTTITest(arg0) {
             } else {
               closure_131_18("error", closure_130_12.message);
               c7 = 3;
-              return { value: "HermesInternal", done: null };
+              return { value: "JSON", done: "JSON" };
             }
           }
         break;
@@ -687,7 +687,7 @@ let closure_25 = async function _setupTTITest(arg0) {
               closure_131_18("success", "Setup Complete");
             }
             c7 = 3;
-            return { value: "HermesInternal", done: null };
+            return { value: "JSON", done: "JSON" };
           }
       }
     } catch (tmp191) {
@@ -722,7 +722,7 @@ let closure_27 = async function _apiLogin(arg0) {
       const obj2 = { value, done: true };
       return obj2;
     } else {
-      return { value: "HermesInternal", done: null };
+      return { value: "JSON", done: "JSON" };
     }
   } else {
     try {
@@ -866,13 +866,13 @@ let closure_27 = async function _apiLogin(arg0) {
         items = ["LOGIN_FAILURE", "PASSWORDLESS_FAILURE", "LOGIN_ACCOUNT_SCHEDULED_FOR_DELETION", "LOGIN_ACCOUNT_DISABLED", "LOGIN_PHONE_IP_AUTHORIZATION_REQUIRED"];
         function _loop(iter) {
           obj = password(572);
-          const f143349 = () => {
+          const f143438 = () => {
             const error = new Error("Unable to login " + login + ". Login failed with action '" + obj + "'");
             iter(error);
           };
           function handler(arg0) {
             obj.unsubscribe(closure_1, handler);
-            return f143349(arg0);
+            return f143438(arg0);
           }
           const subscription = obj.subscribe(iter, handler);
         }
@@ -900,11 +900,11 @@ function subscribeOnce(subscribe, arg1, arg2) {
   closure_2 = arg2;
   function handler(arg0) {
     obj.unsubscribe(closure_1, handler);
-    return f143349(arg0);
+    return f143438(arg0);
   }
   return subscribe.subscribe("LOGIN_SUCCESS", handler);
 }
-const applicationReady = fn(19630).applicationReady;
+const applicationReady = fn(19639).applicationReady;
 fn(5847).addPostConnectionCallback;
 const Constants = fn(1071);
 ({ ME: closure_11, Routes: closure_12 } = Constants);
@@ -967,34 +967,34 @@ let obj = {
     NativeTTIManagerModuleDefault.logToDevice(json);
   },
   () => {
-    const result = closure_0(10699).resetComponentProfiler();
+    const result = closure_0(10700).resetComponentProfiler();
     const merged = Object.assign(undefined);
     const json = JSON.stringify({ type: "response", status: "success", message: "reset-component-profiler" });
-    obj = closure_0(10699);
+    obj = closure_0(10700);
     const obj2 = { type: "response", status: "success", message: "reset-component-profiler" };
     NativeTTIManagerModuleDefault.logToDevice(json);
   },
   () => {
-    const result = closure_0(10699).pauseComponentProfiler();
+    const result = closure_0(10700).pauseComponentProfiler();
     const merged = Object.assign(undefined);
     const json = JSON.stringify({ type: "response", status: "success", message: "pause-component-profiler" });
-    obj = closure_0(10699);
+    obj = closure_0(10700);
     const obj2 = { type: "response", status: "success", message: "pause-component-profiler" };
     NativeTTIManagerModuleDefault.logToDevice(json);
   },
   () => {
-    const result = closure_0(10699).resumeComponentProfiler();
+    const result = closure_0(10700).resumeComponentProfiler();
     const merged = Object.assign(undefined);
     const json = JSON.stringify({ type: "response", status: "success", message: "resume-component-profiler" });
-    obj = closure_0(10699);
+    obj = closure_0(10700);
     const obj2 = { type: "response", status: "success", message: "resume-component-profiler" };
     NativeTTIManagerModuleDefault.logToDevice(json);
   },
   () => {
-    obj = { stats: closure_0(10699).dumpStats() };
+    obj = { stats: closure_0(10700).dumpStats() };
     const merged = Object.assign(obj);
     const json = JSON.stringify({ type: "response", status: "success", message: "dump-component-profiler-stats" });
-    const obj2 = closure_0(10699);
+    const obj2 = closure_0(10700);
     const obj3 = { type: "response", status: "success", message: "dump-component-profiler-stats" };
     NativeTTIManagerModuleDefault.logToDevice(json);
   },
@@ -1054,7 +1054,7 @@ let closure_16 = asyncGeneratorStep(async (arg0) => {
       let obj2 = { value, done: true };
       return obj2;
     } else {
-      return { value: "HermesInternal", done: null };
+      return { value: "JSON", done: "JSON" };
     }
   } else {
     try {
@@ -1077,7 +1077,7 @@ let closure_16 = asyncGeneratorStep(async (arg0) => {
           const obj4 = { ClientInfoUtils: null, ComponentProfiler: null, Dispatcher: null, ExperimentStore: null, NativeJankStats: null, ProcessUtils: null, AnalyticsUtils: null, TTITestAction: null };
           const obj5 = { getConstants: closure_0(1378).getConstants };
           obj4.ClientInfoUtils = obj5;
-          const obj6 = { resetComponentProfiler: closure_0(10699).resetComponentProfiler, resumeComponentProfiler: closure_0(10699).resumeComponentProfiler, pauseComponentProfiler: closure_0(10699).pauseComponentProfiler, dumpStats: closure_0(10699).dumpStats };
+          const obj6 = { resetComponentProfiler: closure_0(10700).resetComponentProfiler, resumeComponentProfiler: closure_0(10700).resumeComponentProfiler, pauseComponentProfiler: closure_0(10700).pauseComponentProfiler, dumpStats: closure_0(10700).dumpStats };
           obj4.ComponentProfiler = obj6;
           obj4.Dispatcher = Dispatcher;
           obj4.ExperimentStore = ExperimentStore;
@@ -1098,7 +1098,7 @@ let closure_16 = asyncGeneratorStep(async (arg0) => {
                 const obj2 = { value, done: true };
                 return obj2;
               } else {
-                return { value: "HermesInternal", done: null };
+                return { value: "JSON", done: "JSON" };
               }
             } else {
               try {
@@ -1112,7 +1112,7 @@ let closure_16 = asyncGeneratorStep(async (arg0) => {
                   return obj;
                 } else {
                   c0 = 3;
-                  return { value: "HermesInternal", done: null };
+                  return { value: "JSON", done: "JSON" };
                 }
               } catch (tmp4) {
                 c0 = tmp;

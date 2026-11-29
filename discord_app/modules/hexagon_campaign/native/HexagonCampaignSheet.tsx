@@ -1,13 +1,13 @@
-// === Module 16615: HexagonCampaignSheet ===
+// === Module 16617: HexagonCampaignSheet ===
 
-// Module 16615 (HexagonCampaignSheet)
+// Module 16617 (HexagonCampaignSheet)
 import nativeDefault from "native" /* 575 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
 import SelectivelySyncedUserSettingsStore from "SelectivelySyncedUserSettingsStore" /* 1192 */;
 import UserStore from "UserStore" /* 1387 */;
-import HexagonCampaignPersistedStore from "HexagonCampaignPersistedStore" /* 15837 */;
+import HexagonCampaignPersistedStore from "HexagonCampaignPersistedStore" /* 15838 */;
 
 const require = globalThis.__r;
 
@@ -96,7 +96,7 @@ export default function HexagonCampaignSheet() {
         const obj3 = { value, done: true };
         return obj3;
       } else {
-        return { value: "HermesInternal", done: null };
+        return { value: "JSON", done: "JSON" };
       }
     } else {
       try {
@@ -119,7 +119,7 @@ export default function HexagonCampaignSheet() {
                 didApply = false;
                 dependencyMap = 1;
                 const obj7 = { selection, displayNameStyles, premiumType: tmp67.premiumType, isThemeSynced, analyticsLocations };
-                const result = stateFromStores(16616).applyHexagonCampaignPerks(obj7);
+                const result = stateFromStores(16618).applyHexagonCampaignPerks(obj7);
                 HexagonCampaignPersistedStore.current = result;
                 c3 = 2;
                 c4 = 1;
@@ -161,9 +161,9 @@ export default function HexagonCampaignSheet() {
         obj12.perks = values.filter((item) => closure_1_5[item]);
         obj12.content = stateFromStores(6874).QuestContent.AD_PERK_MODAL;
         obj12.sourceQuestContent = stateFromStores(6874).QuestContent.QUEST_HOME_MOBILE;
-        const result1 = stateFromStores(16067).trackHexagonCampaignPerkAction(obj12);
-        const obj4 = stateFromStores(16067);
-        tmp3(5257).hideActionSheet(stateFromStores(16614).HEXAGON_CAMPAIGN_SHEET_KEY);
+        const result1 = stateFromStores(16068).trackHexagonCampaignPerkAction(obj12);
+        const obj4 = stateFromStores(16068);
+        tmp3(5257).hideActionSheet(stateFromStores(16616).HEXAGON_CAMPAIGN_SHEET_KEY);
         const _Object2 = Object;
         const values2 = Object.values(closure_129_5);
         const _Boolean = Boolean;

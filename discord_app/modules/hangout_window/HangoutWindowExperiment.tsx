@@ -1,6 +1,6 @@
-// === Module 18811: HangoutWindowExperiment ===
+// === Module 18819: HangoutWindowExperiment ===
 
-// Module 18811 (HangoutWindowExperiment)
+// Module 18819 (HangoutWindowExperiment)
 import ExperimentConstants from "ExperimentConstants" /* 5661 */;
 import createExperiment from "module_6044" /* 6044 */;
 import size from "module_2" /* 2 */;

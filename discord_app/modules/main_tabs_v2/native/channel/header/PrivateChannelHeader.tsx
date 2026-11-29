@@ -1,8 +1,8 @@
-// === Module 14097: PrivateChannelHeader ===
+// === Module 14098: PrivateChannelHeader ===
 
-// Module 14097 (PrivateChannelHeader)
+// Module 14098 (PrivateChannelHeader)
 import nativeDefault from "native" /* 575 */;
-import ChannelHeader from "ChannelHeader" /* 14094 */;
+import ChannelHeader from "ChannelHeader" /* 14095 */;
 import noop from "module_19" /* 19 */;
 import ChannelStore from "ChannelStore" /* 4892 */;
 import PresenceStore from "PresenceStore" /* 6014 */;

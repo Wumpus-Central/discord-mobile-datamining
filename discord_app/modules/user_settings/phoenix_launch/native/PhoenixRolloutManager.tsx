@@ -1,8 +1,8 @@
-// === Module 19864: PhoenixRolloutManager ===
+// === Module 19873: PhoenixRolloutManager ===
 
-// Module 19864 (PhoenixRolloutManager)
+// Module 19873 (PhoenixRolloutManager)
 import LoggerDefault from "Logger" /* 3 */;
-import NativePhoenixLaunchModuleDefault from "NativePhoenixLaunchModule" /* 17388 */;
+import NativePhoenixLaunchModuleDefault from "NativePhoenixLaunchModule" /* 17396 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
 import AutomaticLifecycleManager from "AutomaticLifecycleManager" /* 7475 */;
@@ -19,7 +19,7 @@ let closure_6 = async function _applyPhoenixRollout() {
       const obj5 = { value, done: true };
       return obj5;
     } else {
-      return { value: "HermesInternal", done: null };
+      return { value: "JSON", done: "JSON" };
     }
   } else {
     try {

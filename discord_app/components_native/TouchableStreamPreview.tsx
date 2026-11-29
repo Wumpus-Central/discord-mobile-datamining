@@ -1,6 +1,6 @@
-// === Module 10574: TouchableStreamPreview ===
+// === Module 10575: TouchableStreamPreview ===
 
-// Module 10574 (TouchableStreamPreview)
+// Module 10575 (TouchableStreamPreview)
 import nativeDefault from "native" /* 575 */;
 import ChannelRTCActionCreatorsDefault from "ChannelRTCActionCreators" /* 6129 */;
 import SelectedChannelActionCreatorsDefault from "SelectedChannelActionCreators" /* 6797 */;

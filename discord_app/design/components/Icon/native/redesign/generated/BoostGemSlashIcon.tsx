@@ -1,9 +1,9 @@
-// === Module 13582: BoostGemSlashIcon ===
+// === Module 13583: BoostGemSlashIcon ===
 
-// Module 13582 (BoostGemSlashIcon)
+// Module 13583 (BoostGemSlashIcon)
 import nativeDefault from "native" /* 575 */;
 import BaseIconImage from "BaseIconImage" /* 5729 */;
-import _mod13583 from "module_13583" /* 13583 */;
+import _mod13584 from "module_13584" /* 13584 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
@@ -18,5 +18,5 @@ export function BoostGemSlashIcon(c2) {
   }
   const merged = Object.assign(dependencyMap, Object.assign({ style: 0, color: 0 }));
   const merged1 = Object.assign(merged);
-  return jsx(BaseIconImage.BaseIconImage, { source: _mod13583, color: INTERACTIVE_ICON_DEFAULT, style: dependencyMap.style });
+  return jsx(BaseIconImage.BaseIconImage, { source: _mod13584, color: INTERACTIVE_ICON_DEFAULT, style: dependencyMap.style });
 }

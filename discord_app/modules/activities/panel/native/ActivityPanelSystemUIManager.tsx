@@ -1,10 +1,10 @@
-// === Module 19435: ActivityPanelSystemUIManager ===
+// === Module 19446: ActivityPanelSystemUIManager ===
 
-// Module 19435 (ActivityPanelSystemUIManager)
+// Module 19446 (ActivityPanelSystemUIManager)
 import PlatformUtils from "PlatformUtils" /* 1379 */;
-import StatusBarDefault from "StatusBar" /* 10019 */;
-import HomeIndicatorDefault from "HomeIndicator" /* 10021 */;
-import ActivityPanelStateContextDefault from "ActivityPanelStateContext" /* 19415 */;
+import StatusBarDefault from "StatusBar" /* 10020 */;
+import HomeIndicatorDefault from "HomeIndicator" /* 10022 */;
+import ActivityPanelStateContextDefault from "ActivityPanelStateContext" /* 19426 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;

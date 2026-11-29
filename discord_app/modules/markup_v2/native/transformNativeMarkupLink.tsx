@@ -1,12 +1,12 @@
-// === Module 14220: transformNativeMarkupLink ===
+// === Module 14221: transformNativeMarkupLink ===
 
-// Module 14220 (transformNativeMarkupLink)
+// Module 14221 (transformNativeMarkupLink)
 import UnicodeSanitizationUtils from "UnicodeSanitizationUtils" /* 5788 */;
 import MarkupTypes from "MarkupTypes" /* 6120 */;
 import MarkupChannelMentionRule from "MarkupChannelMentionRule" /* 7080 */;
 import MarkupAttachmentLinkRule from "MarkupAttachmentLinkRule" /* 7083 */;
-import transformNativeMarkupMention from "transformNativeMarkupMention" /* 14218 */;
-import ChannelLinkUrls from "ChannelLinkUrls" /* 14221 */;
+import transformNativeMarkupMention from "transformNativeMarkupMention" /* 14219 */;
+import ChannelLinkUrls from "ChannelLinkUrls" /* 14222 */;
 import size from "module_2" /* 2 */;
 
 function stripCredentialsForDisplay(url) {
@@ -69,7 +69,7 @@ export function transformNativeLink(value, channelId, transformNativeInline) {
       obj3.attachmentName = name;
       let obj5 = obj3;
     } else {
-      obj5 = { type: MarkupTypes.AST_KEY.LINK, content: null, target: null, title: "Array" };
+      obj5 = { type: MarkupTypes.AST_KEY.LINK, content: null, target: null, title: "t" };
       const obj6 = { type: MarkupTypes.AST_KEY.TEXT, content: stripCredentialsForDisplay(url) };
       const items1 = [obj6];
       obj5.content = items1;

@@ -1,6 +1,6 @@
-// === Module 12403: GiftIntentGifModal ===
+// === Module 12404: GiftIntentGifModal ===
 
-// Module 12403 (GiftIntentGifModal)
+// Module 12404 (GiftIntentGifModal)
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1112 */;
 import ModalActionCreatorsDefault from "ModalActionCreators" /* 6130 */;
@@ -51,13 +51,13 @@ let closure_13 = async function _sendGiftIntentGif(arg0) {
     obj12.location_stack = items;
     closure_130_1(closure_130_2[12]).track(closure_130_8.GIFT_INTENT_MESSAGE_SENT, obj12);
     c4 = 3;
-    return { value: "HermesInternal", done: null };
+    return { value: "JSON", done: "JSON" };
   }
   const id = closure_129_0.id;
   await closure_130_1(closure_130_2[10]).sendMessage(id, closure_130_1(closure_130_2[11]).parse(closure_129_0, closure_129_3.url), true, { location: closure_130_9.GIFTING });
   closure_1 = tmp2;
   ({ channel: closure_129_0, giftIntentType: closure_129_1, text: closure_129_2, gif: closure_129_3 } = closure_0);
-  return "Path";
+  return "formatToPlainString";
 };
 function GiftIntentGifModalBody(channelId) {
   channelId = channelId.channelId;

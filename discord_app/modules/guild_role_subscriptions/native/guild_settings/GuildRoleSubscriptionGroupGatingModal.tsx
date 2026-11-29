@@ -1,15 +1,15 @@
-// === Module 20290: GuildRoleSubscriptionGroupGatingModal ===
+// === Module 20299: GuildRoleSubscriptionGroupGatingModal ===
 
-// Module 20290 (GuildRoleSubscriptionGroupGatingModal)
+// Module 20299 (GuildRoleSubscriptionGroupGatingModal)
 import util from "util" /* 1112 */;
-import FormGuildGatingModeSelectorDefault from "FormGuildGatingModeSelector" /* 20272 */;
-import GuildRoleSubscriptionTierEditStepDefault from "GuildRoleSubscriptionTierEditStep" /* 20280 */;
+import FormGuildGatingModeSelectorDefault from "FormGuildGatingModeSelector" /* 20281 */;
+import GuildRoleSubscriptionTierEditStepDefault from "GuildRoleSubscriptionTierEditStep" /* 20289 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
-import RoleTierEditStore from "RoleTierEditStore" /* 20277 */;
+import RoleTierEditStore from "RoleTierEditStore" /* 20286 */;
 
 require = fn;
-const constants = fn(16823).GuildRoleSubscriptionsTierScenes;
+const constants = fn(16831).GuildRoleSubscriptionsTierScenes;
 const jsx = fn(21).jsx;
 const size = fn(2);
 const result = size.fileFinishedImporting("modules/guild_role_subscriptions/native/guild_settings/GuildRoleSubscriptionGroupGatingModal.tsx");

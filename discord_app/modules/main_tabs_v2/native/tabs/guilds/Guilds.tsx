@@ -1,6 +1,6 @@
-// === Module 17747: guilds/Guilds ===
+// === Module 17755: guilds/Guilds ===
 
-// Module 17747 (guilds/Guilds)
+// Module 17755 (guilds/Guilds)
 import TTITrackerDefault from "TTITracker" /* 9 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import ComponentDispatchUtils from "ComponentDispatchUtils" /* 1107 */;
@@ -21,11 +21,11 @@ const size = fn(2);
 const result = size.fileFinishedImporting("modules/main_tabs_v2/native/tabs/guilds/Guilds.tsx");
 
 export default noop.memo(function GuildsOnly() {
-  const trackTabPerformance = enabled(17748).useTrackTabPerformance(YouBarNavigatorScreens.GUILDS);
-  let obj = enabled(17748);
+  const trackTabPerformance = enabled(17756).useTrackTabPerformance(YouBarNavigatorScreens.GUILDS);
+  let obj = enabled(17756);
   const tmp5 = isChatBesideChannelList(5215)();
-  const isEligibleForQuests = enabled(9894).getIsEligibleForQuests();
-  const GuildsRenderExperiment = enabled(17749).GuildsRenderExperiment;
+  const isEligibleForQuests = enabled(9895).getIsEligibleForQuests();
+  const GuildsRenderExperiment = enabled(17757).GuildsRenderExperiment;
   enabled = GuildsRenderExperiment.useConfig({ location: "GuildsOnly" }).enabled;
   isChatBesideChannelList = undefined;
   dependencyMap = undefined;
@@ -105,16 +105,16 @@ export default noop.memo(function GuildsOnly() {
   }
   if (!enabled) {
     const obj3 = { gradient: tmp5, children: null };
-    const items1 = [closure_8(tmp4(17750), {}), closure_8(tmp4(18157), {}), closure_8(tmp4(18200), { placement: "channel-list" }), , ];
+    const items1 = [closure_8(tmp4(17758), {}), closure_8(tmp4(18165), {}), closure_8(tmp4(18208), { placement: "channel-list" }), , ];
     let tmp10Result = isEligibleForQuests;
     if (isEligibleForQuests) {
-      tmp10Result = closure_8(tmp4(16778), {});
+      tmp10Result = closure_8(tmp4(16786), {});
     }
     const obj4 = { children: null };
     items1[3] = tmp10Result;
-    items1[4] = closure_8(tmp(17732).BackgroundChatHost, {});
+    items1[4] = closure_8(tmp(17740).BackgroundChatHost, {});
     obj4.children = items1;
-    obj3.children = closure_9(tmp(16691).QuestDockExternalCoordinationContextProvider, obj4);
+    obj3.children = closure_9(tmp(16699).QuestDockExternalCoordinationContextProvider, obj4);
     let tmp10Result2 = closure_8(tmp(5104).ThemeContextProvider, obj3);
   } else {
     tmp10Result2 = null;

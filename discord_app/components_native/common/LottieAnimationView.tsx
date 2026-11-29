@@ -1,11 +1,13 @@
 // === Module 5628: LottieAnimationView ===
 
 // Module 5628 (LottieAnimationView)
+import AssetJsonUtils from "AssetJsonUtils" /* 1116 */;
 import _modDef5629 from "module_5629" /* 5629 */;
 import _objectWithoutProperties from "_objectWithoutProperties" /* 109 */;
 import noop from "module_19" /* 19 */;
 
-let closure_2 = ["source", "style", "collapsable"];
+require = fn;
+let closure_3 = ["source", "style", "collapsable"];
 const View = fn(17).View;
 const jsx = fn(21).jsx;
 const PureComponent = noop.PureComponent;
@@ -47,29 +49,31 @@ prototype["resume"] = function resume() {
 };
 prototype["render"] = function render() {
   const props = this.props;
-  ({ source, style } = props);
-  let json;
-  if (typeof source === "object") {
-    if (!source.uri) {
-      const _JSON = JSON;
-      json = JSON.stringify(source);
+  const style = props.style;
+  ({ source, collapsable } = props);
+  const tmp = _objectWithoutProperties(props, closure_3);
+  const lottieJson = AssetJsonUtils.loadLottieJson(source);
+  if (null == lottieJson) {
+    return null;
+  } else {
+    let tmp4;
+    if (typeof lottieJson === "object") {
+      if (!lottieJson.uri) {
+        const obj2 = { aspectRatio: lottieJson.w / lottieJson.h };
+        tmp4 = obj2;
+      }
     }
+    const obj3 = { style: null, collapsable: null, children: null };
+    items = [tmp4, style];
+    obj3.style = items;
+    obj3.collapsable = collapsable;
+    const obj4 = { ref: this.setRef, source: lottieJson, style: null };
+    const items1 = [tmp4, style];
+    obj4.style = items1;
+    const merged = Object.assign(tmp);
+    obj3.children = jsx(_modDef5629, { ref: this.setRef, source: lottieJson, style: null });
+    return <View style={null} collapsable={null}>{null}</View>;
   }
-  let tmp4;
-  if (undefined !== json) {
-    const obj = { aspectRatio: source.w / source.h };
-    tmp4 = obj;
-  }
-  const obj2 = { style: null, collapsable: props.collapsable, children: null };
-  items = [tmp4, style];
-  obj2.style = items;
-  const obj3 = { ref: this.setRef, source, style: null };
-  const items1 = [tmp4, style];
-  obj3.style = items1;
-  const tmp = _objectWithoutProperties(props, closure_2);
-  const merged = Object.assign(tmp);
-  obj2.children = jsx(_modDef5629, { ref: this.setRef, source, style: null });
-  return <View style={null} collapsable={props.collapsable}>{null}</View>;
 };
 LottieAnimationView.defaultProps = { autoPlay: true, loop: true, collapsable: false };
 const size = fn(2);

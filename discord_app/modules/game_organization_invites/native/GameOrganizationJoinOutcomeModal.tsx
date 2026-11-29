@@ -1,6 +1,6 @@
-// === Module 12348: GameOrganizationJoinOutcomeModal ===
+// === Module 12349: GameOrganizationJoinOutcomeModal ===
 
-// Module 12348 (GameOrganizationJoinOutcomeModal)
+// Module 12349 (GameOrganizationJoinOutcomeModal)
 import nativeDefault from "native" /* 575 */;
 import Text_Text from "Text/Text" /* 5634 */;
 import components_Button_Button from "components/Button/Button" /* 5641 */;
@@ -9,10 +9,10 @@ import ModalActionCreatorsDefault from "ModalActionCreators" /* 6130 */;
 import NavigatorHeader from "NavigatorHeader" /* 7191 */;
 import ModalScreen from "ModalScreen" /* 7888 */;
 import ModalContent from "ModalContent" /* 7890 */;
-import ModalFooter from "ModalFooter" /* 11623 */;
-import useGameOrganizationJoinOutcomeDefault from "useGameOrganizationJoinOutcome" /* 12349 */;
-import HighFiveSpotIllustration from "HighFiveSpotIllustration" /* 12350 */;
-import GameOrganizationJoinOutcomeChecklistDefault from "GameOrganizationJoinOutcomeChecklist" /* 12354 */;
+import ModalFooter from "ModalFooter" /* 11625 */;
+import useGameOrganizationJoinOutcomeDefault from "useGameOrganizationJoinOutcome" /* 12350 */;
+import HighFiveSpotIllustration from "HighFiveSpotIllustration" /* 12351 */;
+import GameOrganizationJoinOutcomeChecklistDefault from "GameOrganizationJoinOutcomeChecklist" /* 12355 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
@@ -47,7 +47,7 @@ function GameOrganizationJoinOutcomeScreen(arg0) {
   return timestampProducer(ModalScreen.ModalScreen, obj6);
 }
 const View = fn(17).View;
-let closure_4 = fn(11925).GAME_ORGANIZATION_JOIN_OUTCOME_MODAL_KEY;
+let closure_4 = fn(11927).GAME_ORGANIZATION_JOIN_OUTCOME_MODAL_KEY;
 const jsxProd = fn(21);
 ({ jsx: hasOwnProperty, jsxs: closure_6 } = jsxProd);
 const constants = { OUTCOME: "OUTCOME" };
@@ -75,5 +75,5 @@ export default function GameOrganizationJoinOutcomeModal(code) {
     obj[constants.OUTCOME] = obj2;
     return obj;
   }, items);
-  return closure_5(code(11626).Modal, { screens: navigatorScreens, initialRouteName: constants.OUTCOME, gradientColor: "purple" });
+  return closure_5(code(11628).Modal, { screens: navigatorScreens, initialRouteName: constants.OUTCOME, gradientColor: "purple" });
 };

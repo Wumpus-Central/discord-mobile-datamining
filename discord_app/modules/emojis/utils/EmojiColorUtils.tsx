@@ -1,6 +1,6 @@
-// === Module 11717: EmojiColorUtils ===
+// === Module 11719: EmojiColorUtils ===
 
-// Module 11717 (EmojiColorUtils)
+// Module 11719 (EmojiColorUtils)
 import _modDef671 from "module_671" /* 671 */;
 import EmojiUtilsPlatformedDefault from "EmojiUtilsPlatformed" /* 4999 */;
 import ColorUtils from "ColorUtils" /* 5040 */;

@@ -1,13 +1,13 @@
-// === Module 16222: AccountEmailSetting ===
+// === Module 16223: AccountEmailSetting ===
 
-// Module 16222 (AccountEmailSetting)
+// Module 16223 (AccountEmailSetting)
 import initialize from "initialize" /* 504 */;
 import util from "util" /* 1112 */;
 import EmailVerificationModalActionCreatorsDefault from "EmailVerificationModalActionCreators" /* 7188 */;
 import UserStore from "UserStore" /* 1387 */;
 
 require = fn;
-const SettingBuilders = fn(11970);
+const SettingBuilders = fn(11972);
 const pressable = SettingBuilders.createPressable({
   useTitle() {
     const intl = util.intl;

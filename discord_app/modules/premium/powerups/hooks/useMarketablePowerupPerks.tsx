@@ -1,6 +1,6 @@
-// === Module 14785: useMarketablePowerupPerks ===
+// === Module 14786: useMarketablePowerupPerks ===
 
-// Module 14785 (useMarketablePowerupPerks)
+// Module 14786 (useMarketablePowerupPerks)
 import Powerups from "Powerups" /* 8301 */;
 import noop from "module_19" /* 19 */;
 import GuildPowerupsStore from "GuildPowerupsStore" /* 8297 */;
@@ -29,7 +29,7 @@ export default function useMarketablePowerupPerks(guildId) {
     }
     return tmp2;
   });
-  let tmp2 = stateFromStores(13574)(guildId);
+  let tmp2 = stateFromStores(13575)(guildId);
   dependencyMap = tmp2;
   const obj = require("initialize");
   const serverThemeRollbackEnabled = require("ServerThemeExperiment").useServerThemeRollbackEnabled(guildId, "useMarketablePowerupPerks");

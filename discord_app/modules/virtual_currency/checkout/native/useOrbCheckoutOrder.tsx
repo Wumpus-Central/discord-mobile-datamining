@@ -1,6 +1,6 @@
-// === Module 11624: useOrbCheckoutOrder ===
+// === Module 11626: useOrbCheckoutOrder ===
 
-// Module 11624 (useOrbCheckoutOrder)
+// Module 11626 (useOrbCheckoutOrder)
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
@@ -18,8 +18,8 @@ export function useOrbCheckoutOrder(skuId) {
   c3 = undefined;
   _slicedToArray = undefined;
   noop = undefined;
-  isOrdersCheckout = isOrdersCheckout(11625).useConfig({ location: "orb_checkout_modal" }).enabled;
-  const obj = isOrdersCheckout(11625);
+  isOrdersCheckout = isOrdersCheckout(11627).useConfig({ location: "orb_checkout_modal" }).enabled;
+  const obj = isOrdersCheckout(11627);
   [tmp2, c2] = noop.useState(null);
   let tmp = _slicedToArray(noop.useState(null), 2);
   [tmp4, c3] = noop.useState(isOrdersCheckout);
@@ -49,7 +49,7 @@ export function useOrbCheckoutOrder(skuId) {
           const obj2 = { value, done: true };
           return obj2;
         } else {
-          return { value: "HermesInternal", done: null };
+          return { value: "JSON", done: "JSON" };
         }
       } else {
         try {

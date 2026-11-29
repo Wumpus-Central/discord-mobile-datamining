@@ -1,6 +1,6 @@
-// === Module 11681: GiftingSKUCardsGrid ===
+// === Module 11683: GiftingSKUCardsGrid ===
 
-// Module 11681 (GiftingSKUCardsGrid)
+// Module 11683 (GiftingSKUCardsGrid)
 import applyDefault from "apply" /* 12 */;
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1112 */;
@@ -12,7 +12,7 @@ import useToken from "useToken" /* 5607 */;
 import Text_Text from "Text/Text" /* 5634 */;
 import Pressables from "Pressables" /* 6152 */;
 import CheckmarkLargeBoldIcon from "CheckmarkLargeBoldIcon" /* 8709 */;
-import useFetchCollectiblesProduct from "useFetchCollectiblesProduct" /* 11619 */;
+import useFetchCollectiblesProduct from "useFetchCollectiblesProduct" /* 11621 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
@@ -30,14 +30,14 @@ function GiftingSKUCardItemPreview(arg0) {
   }, items);
   if (isNameplateRecord(item)) {
     const obj2 = { item, animate: isSelected };
-    let tmp8 = closure_10(currentUser(11172), obj2);
+    let tmp8 = closure_10(currentUser(11173), obj2);
   } else if (isAvatarDecorationRecord(item)) {
     const obj3 = { item, size, animate: isSelected, avatarSource: memo };
     tmp8 = closure_10(currentUser(9418), obj3);
   } else if (isProfileEffectRecord(item)) {
     const obj4 = { style: tmp.profileEffect, children: null };
     const obj5 = { source: null, style: null, resizeMode: "cover" };
-    const obj6 = { uri: currentUser(11171) };
+    const obj6 = { uri: currentUser(11172) };
     obj5.source = obj6;
     obj5.style = tmp.sampleProfile;
     const items1 = [closure_10(currentUser(5730), obj5), ];
@@ -51,9 +51,9 @@ function GiftingSKUCardItemPreview(arg0) {
     if (isProfileFrameRecord(item)) {
       const obj8 = { style: tmp.profileFrame, children: null };
       const obj9 = { profileFrame: item, previewWidth, previewHeight, profileBackgroundColor: currentUser(575).colors.BACKGROUND_BASE_LOW };
-      obj8.children = closure_10(currentUser(11170), obj9);
+      obj8.children = closure_10(currentUser(11171), obj9);
       tmp8 = closure_10(closure_4, obj8);
-      const tmp12 = currentUser(11170);
+      const tmp12 = currentUser(11171);
     }
   }
   return tmp8;

@@ -1,8 +1,8 @@
-// === Module 11261: OrderSigningDeferral ===
+// === Module 11262: OrderSigningDeferral ===
 
-// Module 11261 (OrderSigningDeferral)
-import Stripe3DSChallenge from "Stripe3DSChallenge" /* 11262 */;
-import StripeNextAction from "StripeNextAction" /* 11263 */;
+// Module 11262 (OrderSigningDeferral)
+import Stripe3DSChallenge from "Stripe3DSChallenge" /* 11263 */;
+import StripeNextAction from "StripeNextAction" /* 11264 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 
 require = fn;
@@ -32,7 +32,7 @@ let closure_8 = async function _performSigningDeferralAction(arg0) {
       const obj2 = { value, done: true };
       return obj2;
     } else {
-      return { value: "HermesInternal", done: null };
+      return { value: "JSON", done: "JSON" };
     }
   } else {
     try {
@@ -87,7 +87,7 @@ let closure_8 = async function _performSigningDeferralAction(arg0) {
         return obj;
       }
       c1 = 3;
-      return { value: "HermesInternal", done: null };
+      return { value: "JSON", done: "JSON" };
     } catch (tmp15) {
       c1 = tmp;
       throw tmp15;

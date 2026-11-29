@@ -1,6 +1,6 @@
-// === Module 18080: useGuildsBarGesture ===
+// === Module 18088: useGuildsBarGesture ===
 
-// Module 18080 (useGuildsBarGesture)
+// Module 18088 (useGuildsBarGesture)
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1112 */;
 import SentryUtilsDefault from "SentryUtils" /* 1242 */;
@@ -12,12 +12,12 @@ import useIsScreenReaderEnabled from "useIsScreenReaderEnabled" /* 5273 */;
 import LegacyBaseButton from "LegacyBaseButton" /* 5303 */;
 import FastList from "FastList" /* 7428 */;
 import ContextMenuState from "ContextMenuState" /* 9070 */;
-import roundToNearestPixelDefault from "roundToNearestPixel" /* 11544 */;
+import roundToNearestPixelDefault from "roundToNearestPixel" /* 11546 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import noop from "module_19" /* 19 */;
 import GuildStore from "GuildStore" /* 4914 */;
 import SortedGuildStore from "SortedGuildStore" /* 6164 */;
-import GuildsBarDnDStore from "GuildsBarDnDStore" /* 18081 */;
+import GuildsBarDnDStore from "GuildsBarDnDStore" /* 18089 */;
 import debounce from "debounce" /* 551 */;
 
 const require = globalThis.__r;
@@ -244,7 +244,7 @@ function getItemAndNodeFromTouchEvent(absoluteY, arg1, c4, map) {
     sectionItemFromPosition = current.getSectionItemFromPosition(bound, map);
   }
   if (sectionItemFromPosition == null) {
-    sectionItemFromPosition = { item: "sa", positionPercentage: false };
+    sectionItemFromPosition = { item: "fileFinishedImporting", positionPercentage: false };
   }
   const item = sectionItemFromPosition.item;
   if (null == item) {
@@ -277,7 +277,7 @@ function getItemAndNodeFromTouchEvent(absoluteY, arg1, c4, map) {
 }
 const Dimensions = fn(17).Dimensions;
 const GuildsNodeType = fn(6164).GuildsNodeType;
-const GuildsBarConstants = fn(18078);
+const GuildsBarConstants = fn(18086);
 ({ FastListRenderSections: closure_10, useGuildWrapperSize: closure_11 } = GuildsBarConstants);
 let c12 = 160;
 let obj = { pan: null, itemMeasurements: null, activeIndex: null };
@@ -592,7 +592,7 @@ export default function useGuildsBarGesture() {
         const close = menu.requestClose(-1 === activeIndex.get());
       }
     }
-    state1.setStateShallow({ dragSpecs: "displayName", overSpecs: "isArray" });
+    state1.setStateShallow({ dragSpecs: "t", overSpecs: "formatToPlainString" });
     value = gestureState.get();
     if (null != value.mode) {
       const obj11 = {};
@@ -712,7 +712,7 @@ export default function useGuildsBarGesture() {
             }
           }
         }
-        const obj9 = { dragSpecs: obj3, overSpecs: "Array", windowSize: sum };
+        const obj9 = { dragSpecs: obj3, overSpecs: "t", windowSize: sum };
         setStateShallow(obj9);
         const obj10 = { mode: "pressed", initialY: absoluteY, initialX: absoluteX, absoluteY, absoluteX };
         const result1 = gestureState.set(obj10);
@@ -992,7 +992,7 @@ export default function useGuildsBarGesture() {
   }, items4);
   let obj7 = require("module_1654");
   let items5 = [callback4];
-  const onFastListScrollWorklet = tmp(16691).useExternalScrollEventHandler({ id: "guilds" });
+  const onFastListScrollWorklet = tmp(16699).useExternalScrollEventHandler({ id: "guilds" });
   let items6 = [dragDropInProgress, dragRegion, gestureState, callback3, state, callback4, callback2, callback1, listInsets, scrollPosition, scrollerRef, windowSize, gesture];
   const onFastListScroll = obj4.useCallback(() => {
     const gestureState = GuildsBarDnDStore.getState().gestureState;

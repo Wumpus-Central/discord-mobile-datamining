@@ -1,8 +1,8 @@
-// === Module 16003: TouchEventAnalyticsManager ===
+// === Module 16004: TouchEventAnalyticsManager ===
 
-// Module 16003 (TouchEventAnalyticsManager)
+// Module 16004 (TouchEventAnalyticsManager)
 import ZoomedInAnalyticsExperiment from "ZoomedInAnalyticsExperiment" /* 2124 */;
-import NativeTouchEventAnalyticsModuleDefault from "NativeTouchEventAnalyticsModule" /* 16004 */;
+import NativeTouchEventAnalyticsModuleDefault from "NativeTouchEventAnalyticsModule" /* 16005 */;
 import UserStore from "UserStore" /* 1387 */;
 import LifecycleManager from "LifecycleManager" /* 2122 */;
 

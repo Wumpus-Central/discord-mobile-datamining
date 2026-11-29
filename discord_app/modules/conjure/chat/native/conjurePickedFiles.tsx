@@ -1,11 +1,11 @@
-// === Module 18826: conjurePickedFiles ===
+// === Module 18834: conjurePickedFiles ===
 
-// Module 18826 (conjurePickedFiles)
+// Module 18834 (conjurePickedFiles)
 import UploadDefault from "Upload" /* 8126 */;
 import UploadPlatform from "UploadPlatform" /* 8127 */;
 import utils_UploadUtils from "utils/UploadUtils" /* 8137 */;
 import ImagePickerDefault from "ImagePicker" /* 8138 */;
-import conjureAttachmentDrafts from "conjureAttachmentDrafts" /* 18662 */;
+import conjureAttachmentDrafts from "conjureAttachmentDrafts" /* 18670 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 
 require = fn;
@@ -23,7 +23,7 @@ let closure_4 = async function _pickConjurePhotos() {
         const obj3 = { value, done: true };
         return obj3;
       } else {
-        return { value: "HermesInternal", done: null };
+        return { value: "JSON", done: "JSON" };
       }
     } else {
       try {
@@ -129,7 +129,7 @@ let closure_7 = async function _uploadConjurePickedFile(arg0, arg1) {
         const obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "HermesInternal", done: null };
+        return { value: "JSON", done: "JSON" };
       }
     } else {
       try {

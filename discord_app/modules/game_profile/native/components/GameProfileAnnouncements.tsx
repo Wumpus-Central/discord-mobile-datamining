@@ -1,6 +1,6 @@
-// === Module 14200: GameProfileAnnouncements ===
+// === Module 14201: GameProfileAnnouncements ===
 
-// Module 14200 (GameProfileAnnouncements)
+// Module 14201 (GameProfileAnnouncements)
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1112 */;
 import DateUtils from "DateUtils" /* 4865 */;
@@ -10,12 +10,12 @@ import useIsWindowLargeDefault from "useIsWindowLarge" /* 7309 */;
 import GameProfileActionCreatorsDefault from "GameProfileActionCreators" /* 8750 */;
 import GameProfileAnalyticUtils from "GameProfileAnalyticUtils" /* 8755 */;
 import ReactionIcon from "ReactionIcon" /* 9705 */;
-import GameProfileSkeleton from "GameProfileSkeleton" /* 14195 */;
-import GameProfileSkeletonCardRowDefault from "GameProfileSkeletonCardRow" /* 14201 */;
-import AnnouncementMessageUtils from "AnnouncementMessageUtils" /* 14202 */;
-import ImageWithPlaceholder from "ImageWithPlaceholder" /* 14203 */;
-import AnnouncementMarkupDefault from "AnnouncementMarkup" /* 14205 */;
-import navigateToGameAnnouncementDefault from "navigateToGameAnnouncement" /* 14225 */;
+import GameProfileSkeleton from "GameProfileSkeleton" /* 14196 */;
+import GameProfileSkeletonCardRowDefault from "GameProfileSkeletonCardRow" /* 14202 */;
+import AnnouncementMessageUtils from "AnnouncementMessageUtils" /* 14203 */;
+import ImageWithPlaceholder from "ImageWithPlaceholder" /* 14204 */;
+import AnnouncementMarkupDefault from "AnnouncementMarkup" /* 14206 */;
+import navigateToGameAnnouncementDefault from "navigateToGameAnnouncement" /* 14226 */;
 import noop from "module_19" /* 19 */;
 
 const GameProfileSkeletonDefault = GameProfileSkeleton;
@@ -329,7 +329,7 @@ function PollAnnouncementCard(message) {
     const _Date = Date;
     const date = new Date(message.timestamp);
     obj9.createdAt = date;
-    obj9.expiryLabel = message(14202).getPollExpiryLabel(poll);
+    obj9.expiryLabel = message(14203).getPollExpiryLabel(poll);
     obj8.children = intl2.format(message(1112).t.t0FTsH, obj9);
     obj7.children = closure_7(message(5634).Text, obj8);
     items[2] = closure_7(closure_4, obj7);

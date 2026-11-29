@@ -1,9 +1,9 @@
-// === Module 10371: GameServerStore ===
+// === Module 10372: GameServerStore ===
 
-// Module 10371 (GameServerStore)
+// Module 10372 (GameServerStore)
 import initializeDefault from "initialize" /* 504 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
-import gameServerResponseToInstanceDefault from "gameServerResponseToInstance" /* 10373 */;
+import gameServerResponseToInstanceDefault from "gameServerResponseToInstance" /* 10374 */;
 
 function handleGameServerInstanceCreated(arg0) {
   ({ guildId, gameServer } = arg0);
@@ -24,7 +24,7 @@ function handleGameServerInstanceCreated(arg0) {
   }
 }
 let c2 = 86400000;
-let obj = { catalog: {}, hasFetchedCatalog: false, catalogLastFetchedAt: "r" };
+let obj = { catalog: {}, hasFetchedCatalog: false, catalogLastFetchedAt: "isArray" };
 const PersistedStore = initializeDefault.PersistedStore;
 class GameServerStore extends PersistedStore {
 }

@@ -1,10 +1,10 @@
-// === Module 14948: useUserProfileActivity ===
+// === Module 14949: useUserProfileActivity ===
 
-// Module 14948 (useUserProfileActivity)
+// Module 14949 (useUserProfileActivity)
 import _mod19 from "module_19" /* 19 */;
 import Constants from "Constants" /* 5855 */;
-import UserProfileStackedActivityCardUtils from "UserProfileStackedActivityCardUtils" /* 14949 */;
-import ContentInventoryOutboxStore from "ContentInventoryOutboxStore" /* 11138 */;
+import UserProfileStackedActivityCardUtils from "UserProfileStackedActivityCardUtils" /* 14950 */;
+import ContentInventoryOutboxStore from "ContentInventoryOutboxStore" /* 11139 */;
 import MediaEngineStore from "MediaEngineStore" /* 2132 */;
 import PresenceStore from "PresenceStore" /* 6014 */;
 import size from "module_2" /* 2 */;

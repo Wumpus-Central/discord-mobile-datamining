@@ -1,6 +1,6 @@
-// === Module 11714: useReactionPermissions ===
+// === Module 11716: useReactionPermissions ===
 
-// Module 11714 (useReactionPermissions)
+// Module 11716 (useReactionPermissions)
 import _slicedToArray from "module_32" /* 32 */;
 import LurkingStore from "LurkingStore" /* 4976 */;
 import GuildMemberStore from "GuildMemberStore" /* 4955 */;

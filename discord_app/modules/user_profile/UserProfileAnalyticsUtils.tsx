@@ -6,7 +6,7 @@ import AvatarUtils from "AvatarUtils" /* 1413 */;
 import AppAnalyticsUtils from "AppAnalyticsUtils" /* 6013 */;
 import ActivityTypes from "ActivityTypes" /* 6015 */;
 import useDisplayProfile from "useDisplayProfile" /* 6162 */;
-import UserProfilePerformanceAnalyticsExperiment from "UserProfilePerformanceAnalyticsExperiment" /* 14850 */;
+import UserProfilePerformanceAnalyticsExperiment from "UserProfilePerformanceAnalyticsExperiment" /* 14851 */;
 import BadgeDirectoryStore from "BadgeDirectoryStore" /* 6383 */;
 import AuthorizedAppsStore from "AuthorizedAppsStore" /* 6389 */;
 import UserAffinitiesV2Store from "UserAffinitiesV2Store" /* 8323 */;

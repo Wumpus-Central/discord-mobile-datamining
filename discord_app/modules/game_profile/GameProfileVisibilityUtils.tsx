@@ -1,6 +1,6 @@
-// === Module 14231: GameProfileVisibilityUtils ===
+// === Module 14232: GameProfileVisibilityUtils ===
 
-// Module 14231 (GameProfileVisibilityUtils)
+// Module 14232 (GameProfileVisibilityUtils)
 import useGameProfileObscured from "useGameProfileObscured" /* 7176 */;
 import useShouldOpenGameProfileModal from "useShouldOpenGameProfileModal" /* 8747 */;
 import size from "module_2" /* 2 */;

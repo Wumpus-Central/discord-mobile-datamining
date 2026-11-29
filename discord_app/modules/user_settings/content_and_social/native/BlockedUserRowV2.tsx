@@ -1,6 +1,6 @@
-// === Module 16316: BlockedUserRowV2 ===
+// === Module 16317: BlockedUserRowV2 ===
 
-// Module 16316 (BlockedUserRowV2)
+// Module 16317 (BlockedUserRowV2)
 import showUserProfileActionSheetDefault from "showUserProfileActionSheet" /* 6133 */;
 import RelationshipActionCreatorsDefault from "RelationshipActionCreators" /* 7850 */;
 import noop from "module_19" /* 19 */;
@@ -21,8 +21,8 @@ function BlockedUserRow(userRecord) {
   }
   const formatToPlainStringResult = intl.formatToPlainString(userRecord(1112).t.izBDZN, { name: username });
   let obj = { accessible: false, icon: null, label: null, onPress: null, trailing: null };
-  let obj2 = { user: userRecord, guildId: "Array", size: userRecord(1186).AvatarSizes.REFRESH_MEDIUM_32 };
-  obj.icon = jsx(userRecord(1186).Avatar, { user: userRecord, guildId: "Array", size: userRecord(1186).AvatarSizes.REFRESH_MEDIUM_32 });
+  let obj2 = { user: userRecord, guildId: "t", size: userRecord(1186).AvatarSizes.REFRESH_MEDIUM_32 };
+  obj.icon = jsx(userRecord(1186).Avatar, { user: userRecord, guildId: "t", size: userRecord(1186).AvatarSizes.REFRESH_MEDIUM_32 });
   const obj3 = {
     userRecord,
     accessibilityActions: null,
@@ -38,7 +38,7 @@ function BlockedUserRow(userRecord) {
   };
   items = [{ name: "activate" }, { name: "unblock", label: formatToPlainStringResult }];
   obj3.accessibilityActions = items;
-  obj.label = jsx(userRecord(16317).RestrictedUserRowLabel, {
+  obj.label = jsx(userRecord(16318).RestrictedUserRowLabel, {
     userRecord,
     accessibilityActions: null,
     onAccessibilityAction: function handleAccessibilityAction(nativeEvent) {

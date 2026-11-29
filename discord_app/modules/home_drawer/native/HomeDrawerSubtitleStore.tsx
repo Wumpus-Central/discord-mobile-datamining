@@ -1,6 +1,6 @@
-// === Module 17758: HomeDrawerSubtitleStore ===
+// === Module 17766: HomeDrawerSubtitleStore ===
 
-// Module 17758 (HomeDrawerSubtitleStore)
+// Module 17766 (HomeDrawerSubtitleStore)
 import module_560 from "module_560" /* 560 */;
 import size from "module_2" /* 2 */;
 

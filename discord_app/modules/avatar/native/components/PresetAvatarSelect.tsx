@@ -1,19 +1,19 @@
-// === Module 19811: PresetAvatarSelect ===
+// === Module 19820: PresetAvatarSelect ===
 
-// Module 19811 (PresetAvatarSelect)
+// Module 19820 (PresetAvatarSelect)
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1112 */;
 import Text_Text from "Text/Text" /* 5634 */;
 import FastImageDefault from "FastImage" /* 5730 */;
 import Pressables from "Pressables" /* 6152 */;
-import defaultAvatar1Default from "defaultAvatar1" /* 19812 */;
-import defaultAvatar2Default from "defaultAvatar2" /* 19813 */;
-import defaultAvatar3Default from "defaultAvatar3" /* 19814 */;
-import defaultAvatar4Default from "defaultAvatar4" /* 19815 */;
-import defaultAvatar5Default from "defaultAvatar5" /* 19816 */;
-import defaultAvatar6Default from "defaultAvatar6" /* 19817 */;
-import defaultAvatar7Default from "defaultAvatar7" /* 19818 */;
-import defaultAvatar8Default from "defaultAvatar8" /* 19819 */;
+import defaultAvatar1Default from "defaultAvatar1" /* 19821 */;
+import defaultAvatar2Default from "defaultAvatar2" /* 19822 */;
+import defaultAvatar3Default from "defaultAvatar3" /* 19823 */;
+import defaultAvatar4Default from "defaultAvatar4" /* 19824 */;
+import defaultAvatar5Default from "defaultAvatar5" /* 19825 */;
+import defaultAvatar6Default from "defaultAvatar6" /* 19826 */;
+import defaultAvatar7Default from "defaultAvatar7" /* 19827 */;
+import defaultAvatar8Default from "defaultAvatar8" /* 19828 */;
 import noop from "module_19" /* 19 */;
 
 const require = globalThis.__r;

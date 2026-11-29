@@ -1,7 +1,7 @@
-// === Module 13539: useGuildPowerupOnDeactivate ===
+// === Module 13540: useGuildPowerupOnDeactivate ===
 
-// Module 13539 (useGuildPowerupOnDeactivate)
-import useGuildPowerupOnToggleDefault from "useGuildPowerupOnToggle" /* 13533 */;
+// Module 13540 (useGuildPowerupOnDeactivate)
+import useGuildPowerupOnToggleDefault from "useGuildPowerupOnToggle" /* 13534 */;
 import noop from "module_19" /* 19 */;
 
 const size = fn(2);

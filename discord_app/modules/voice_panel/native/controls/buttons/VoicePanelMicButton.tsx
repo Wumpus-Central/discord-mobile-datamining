@@ -1,16 +1,16 @@
-// === Module 19579: VoicePanelMicButton ===
+// === Module 19588: VoicePanelMicButton ===
 
-// Module 19579 (VoicePanelMicButton)
+// Module 19588 (VoicePanelMicButton)
 import LoggerDefault from "Logger" /* 3 */;
 import _mod1707 from "module_1707" /* 1707 */;
 import HapticUtils from "HapticUtils" /* 5259 */;
 import LegacyBaseButton from "LegacyBaseButton" /* 5303 */;
 import MicrophoneDenyIcon from "MicrophoneDenyIcon" /* 8656 */;
-import MediaEngineActionCreators from "MediaEngineActionCreators" /* 10289 */;
-import useMuteStates from "useMuteStates" /* 10406 */;
-import VoiceActionUtils from "VoiceActionUtils" /* 10503 */;
-import VoicePanelRiveMicButton from "VoicePanelRiveMicButton" /* 10504 */;
-import useDeafStates from "useDeafStates" /* 10536 */;
+import MediaEngineActionCreators from "MediaEngineActionCreators" /* 10290 */;
+import useMuteStates from "useMuteStates" /* 10407 */;
+import VoiceActionUtils from "VoiceActionUtils" /* 10504 */;
+import VoicePanelRiveMicButton from "VoicePanelRiveMicButton" /* 10505 */;
+import useDeafStates from "useDeafStates" /* 10537 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
 import GameConsoleStore from "GameConsoleStore" /* 5852 */;

@@ -1,6 +1,6 @@
-// === Module 17904: ? ===
+// === Module 17912: ? ===
 
-// Module 17904
+// Module 17912
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("../discord_assets/assets/premium/powerups/guild_tag_badge_packs_wave_two_powerup_2x.png.js");

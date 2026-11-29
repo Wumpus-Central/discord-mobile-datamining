@@ -1,6 +1,6 @@
-// === Module 14853: useMaybeTrackProfileFrameViewed ===
+// === Module 14854: useMaybeTrackProfileFrameViewed ===
 
-// Module 14853 (useMaybeTrackProfileFrameViewed)
+// Module 14854 (useMaybeTrackProfileFrameViewed)
 import UserProfileAnalyticsUtils from "UserProfileAnalyticsUtils" /* 6382 */;
 import noop from "module_19" /* 19 */;
 import CollectiblesCategoryStore from "CollectiblesCategoryStore" /* 6311 */;

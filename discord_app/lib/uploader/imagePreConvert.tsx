@@ -1,6 +1,6 @@
-// === Module 10064: imagePreConvert ===
+// === Module 10065: imagePreConvert ===
 
-// Module 10064 (imagePreConvert)
+// Module 10065 (imagePreConvert)
 import asyncRequireImpl from "asyncRequireImpl" /* 2120 */;
 import UploadPlatform from "UploadPlatform" /* 8127 */;
 import imageFilename from "imageFilename" /* 8156 */;
@@ -46,7 +46,7 @@ let closure_5 = async function _maybePreConvertImageItem() {
         const obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "HermesInternal", done: null };
+        return { value: "JSON", done: "JSON" };
       }
     } else {
       try {

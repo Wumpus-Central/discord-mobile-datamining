@@ -1,6 +1,6 @@
-// === Module 19000: useSearchMessageTimestamp ===
+// === Module 19012: useSearchMessageTimestamp ===
 
-// Module 19000 (useSearchMessageTimestamp)
+// Module 19012 (useSearchMessageTimestamp)
 import SnowflakeUtilsDefault from "SnowflakeUtils" /* 11 */;
 import NotificationCenterUtils from "NotificationCenterUtils" /* 6950 */;
 import noop from "module_19" /* 19 */;

@@ -1,6 +1,6 @@
-// === Module 20119: GuildSettingsRoleEdit ===
+// === Module 20128: GuildSettingsRoleEdit ===
 
-// Module 20119 (GuildSettingsRoleEdit)
+// Module 20128 (GuildSettingsRoleEdit)
 import applyDefault from "apply" /* 12 */;
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1112 */;
@@ -19,13 +19,13 @@ import HeaderActionButton from "HeaderActionButton" /* 7751 */;
 import InlineNotice from "InlineNotice" /* 7941 */;
 import Form from "Form" /* 8088 */;
 import ChannelPermissionsUtils from "ChannelPermissionsUtils" /* 8527 */;
-import ConnectionsRoleActionCreators from "ConnectionsRoleActionCreators" /* 12062 */;
-import GuildSettingsRolesUtils from "GuildSettingsRolesUtils" /* 20110 */;
-import GuildSettingsRolesActionCreators from "GuildSettingsRolesActionCreators" /* 20120 */;
-import GuildSettingsRoleEditDisplayDefault from "GuildSettingsRoleEditDisplay" /* 20121 */;
-import GuildSettingsRoleEditPermissionsDefault from "GuildSettingsRoleEditPermissions" /* 20130 */;
-import GuildSettingsRoleMembersDefault from "GuildSettingsRoleMembers" /* 20132 */;
-import GuildSettingsRoleEditConnectionsControlsDefault from "GuildSettingsRoleEditConnectionsControls" /* 20133 */;
+import ConnectionsRoleActionCreators from "ConnectionsRoleActionCreators" /* 12064 */;
+import GuildSettingsRolesUtils from "GuildSettingsRolesUtils" /* 20119 */;
+import GuildSettingsRolesActionCreators from "GuildSettingsRolesActionCreators" /* 20129 */;
+import GuildSettingsRoleEditDisplayDefault from "GuildSettingsRoleEditDisplay" /* 20130 */;
+import GuildSettingsRoleEditPermissionsDefault from "GuildSettingsRoleEditPermissions" /* 20139 */;
+import GuildSettingsRoleMembersDefault from "GuildSettingsRoleMembers" /* 20141 */;
+import GuildSettingsRoleEditConnectionsControlsDefault from "GuildSettingsRoleEditConnectionsControls" /* 20142 */;
 import _objectWithoutProperties from "_objectWithoutProperties" /* 109 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import noop from "module_19" /* 19 */;
@@ -34,17 +34,17 @@ import GuildMemberStore from "GuildMemberStore" /* 4955 */;
 import GuildRoleStore from "GuildRoleStore" /* 4949 */;
 import GuildStore from "GuildStore" /* 4914 */;
 import GuildSettingsStore from "GuildSettingsStore" /* 8575 */;
-import GuildSettingsRolesStore from "GuildSettingsRolesStore" /* 20106 */;
+import GuildSettingsRolesStore from "GuildSettingsRolesStore" /* 20115 */;
 
 require = fn;
 let closure_4 = ["guild"];
 const View = fn(17).View;
 const isEveryoneRole = fn(4950).isEveryoneRole;
-const RoleColorsStyle = fn(20106).RoleColorsStyle;
-const constants = fn(20101).GuildSettingsRoleEditSections;
+const RoleColorsStyle = fn(20115).RoleColorsStyle;
+const constants = fn(20110).GuildSettingsRoleEditSections;
 const Constants = fn(1071);
 ({ AnalyticEvents: closure_18, DEFAULT_ROLE_COLOR: closure_19, GuildSettingsSections: closure_20 } = Constants);
-const HOLOGRAPHIC_ROLE_COLORS = fn(20108).HOLOGRAPHIC_ROLE_COLORS;
+const HOLOGRAPHIC_ROLE_COLORS = fn(20117).HOLOGRAPHIC_ROLE_COLORS;
 const jsxProd = fn(21);
 ({ jsx: closure_22, jsxs: closure_23, Fragment: closure_24 } = jsxProd);
 const createStyles = fn(5043);
@@ -172,10 +172,10 @@ class GuildSettingsRoleEdit extends PureComponent {
           closure_2 = editedRoleConnectionConfigurationsMap.get(id);
         }
         function success() {
-          applyArgumentsResult(20120).commitSectionChanges(id, effectiveSection);
+          applyArgumentsResult(20129).commitSectionChanges(id, effectiveSection);
           navigation.pop();
           closure_2_0.setState({ submitting: false, formErrors: {} });
-          const obj = applyArgumentsResult(20120);
+          const obj = applyArgumentsResult(20129);
           const obj3 = { text: null, variant: "success" };
           const intl = applyArgumentsResult(1112).intl;
           obj3.text = intl.string(applyArgumentsResult(1112).t.ulZn1j);
@@ -205,15 +205,15 @@ class GuildSettingsRoleEdit extends PureComponent {
           }
           updateRoleResult.then(() => {
             if (null != closure_1_2) {
-              const result = closure_3_0(12062).putRoleConnectionsConfigurations(closure_1_4, closure_1_5, tmp);
+              const result = closure_3_0(12064).putRoleConnectionsConfigurations(closure_1_4, closure_1_5, tmp);
               result.then(success, failure);
-              const obj5 = closure_3_0(12062);
+              const obj5 = closure_3_0(12064);
             } else if (typeof success === "function") {
-              closure_3_0(20120).commitSectionChanges(closure_1_5, effectiveSection);
+              closure_3_0(20129).commitSectionChanges(closure_1_5, effectiveSection);
               navigation.pop();
               const obj2 = { submitting: false, formErrors: {} };
               closure_0.setState(obj2);
-              const obj = closure_3_0(20120);
+              const obj = closure_3_0(20129);
               obj4 = { text: null, variant: "success" };
               const intl = closure_3_0(1112).intl;
               obj4.text = intl.string(closure_3_0(1112).t.ulZn1j);
@@ -271,7 +271,7 @@ class GuildSettingsRoleEdit extends PureComponent {
             const obj4 = { value, done: true };
             return obj4;
           } else {
-            return { value: "HermesInternal", done: null };
+            return { value: "JSON", done: "JSON" };
           }
         } else {
           try {
@@ -293,7 +293,7 @@ class GuildSettingsRoleEdit extends PureComponent {
                 if (null === guild_connections) {
                   v1 = 1;
                   c2 = 1;
-                  const obj6 = { value: tmp4(12062).putRoleConnectionsConfigurations(id.id, role.id, []), done: false };
+                  const obj6 = { value: tmp4(12064).putRoleConnectionsConfigurations(id.id, role.id, []), done: false };
                   return obj6;
                 }
               }
@@ -308,7 +308,7 @@ class GuildSettingsRoleEdit extends PureComponent {
             v1(6991).deleteRole(closure_128_1.id, closure_128_2.id);
             closure_128_3.pop();
             c2 = 3;
-            return { value: "HermesInternal", done: null };
+            return { value: "JSON", done: "JSON" };
           } catch (tmp18) {
             c2 = tmp;
             throw tmp18;
@@ -353,11 +353,11 @@ class GuildSettingsRoleEdit extends PureComponent {
             const id = closure_2_0.props.role.id;
             const effectiveSection = closure_2_0.getEffectiveSection();
             if (effectiveSection === constants.VERIFICATIONS) {
-              const result = applyArgumentsResult(20120).discardConnectionsChanges(id);
-              const obj2 = applyArgumentsResult(20120);
+              const result = applyArgumentsResult(20129).discardConnectionsChanges(id);
+              const obj2 = applyArgumentsResult(20129);
             } else {
-              const result1 = applyArgumentsResult(20120).discardSectionChanges(id, effectiveSection);
-              const obj = applyArgumentsResult(20120);
+              const result1 = applyArgumentsResult(20129).discardSectionChanges(id, effectiveSection);
+              const obj = applyArgumentsResult(20129);
             }
             closure_0(true);
           };

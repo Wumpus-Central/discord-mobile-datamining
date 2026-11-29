@@ -1,13 +1,13 @@
-// === Module 18912: ConjureDebugWorkerTab ===
+// === Module 18924: ConjureDebugWorkerTab ===
 
-// Module 18912 (ConjureDebugWorkerTab)
+// Module 18924 (ConjureDebugWorkerTab)
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1112 */;
 import _modDef4245 from "module_4245" /* 4245 */;
-import ConjureDebugLabels from "ConjureDebugLabels" /* 18908 */;
-import ConjureDebugFormat from "ConjureDebugFormat" /* 18909 */;
-import ConjureDebugPrimitives from "ConjureDebugPrimitives" /* 18911 */;
-import ConjureDebugAnalytics from "ConjureDebugAnalytics" /* 18913 */;
+import ConjureDebugLabels from "ConjureDebugLabels" /* 18920 */;
+import ConjureDebugFormat from "ConjureDebugFormat" /* 18921 */;
+import ConjureDebugPrimitives from "ConjureDebugPrimitives" /* 18923 */;
+import ConjureDebugAnalytics from "ConjureDebugAnalytics" /* 18925 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
@@ -151,11 +151,11 @@ function RuntimeEnvBlock(env) {
   let obj = { children: null };
   const obj2 = { label: null, value: null };
   let intl = env(1112).intl;
-  let obj3 = { env: env(18908).debugEnvLabel(env) };
+  let obj3 = { env: env(18920).debugEnvLabel(env) };
   obj2.label = intl.formatToPlainString(_modDef4245["92gVTm"], obj3);
-  let obj4 = env(18908);
-  obj2.value = env(18909).formatCount(runtime.connections);
-  items = [closure_5(env(18911).DebugStatRow, obj2), ];
+  let obj4 = env(18920);
+  obj2.value = env(18921).formatCount(runtime.connections);
+  items = [closure_5(env(18923).DebugStatRow, obj2), ];
   const schedules = runtime.schedules;
   items[1] = schedules.map((id) => {
     const obj = { label: null, value: null, hint: null };
@@ -319,15 +319,15 @@ function StorageSection(status) {
     let tmp4 = limits;
     let items1 = items;
   } else {
-    let obj = { key: "preview", label: limits(18908).debugEnvLabel("preview"), metrics: tmp };
+    let obj = { key: "preview", label: limits(18920).debugEnvLabel("preview"), metrics: tmp };
     items1 = [obj, ];
     let obj5 = { key: "stable", label: null, metrics: null };
-    let obj2 = limits(18908);
-    obj5.label = limits(18908).debugEnvLabel("stable");
+    let obj2 = limits(18920);
+    obj5.label = limits(18920).debugEnvLabel("stable");
     obj5.metrics = stable;
     items1[1] = obj5;
     tmp4 = limits;
-    let obj4 = limits(18908);
+    let obj4 = limits(18920);
   }
   let obj6 = { title: null, children: null };
   let intl2 = tmp4(1112).intl;
@@ -368,7 +368,7 @@ function StorageSection(status) {
     }
     return tmp18Result;
   });
-  return closure_5(tmp4(18911).DebugSection, obj6);
+  return closure_5(tmp4(18923).DebugSection, obj6);
 }
 const View = fn(17).View;
 const jsxProd = fn(21);

@@ -1,12 +1,12 @@
-// === Module 9897: QuestDecisionRoundtripTracker ===
+// === Module 9898: QuestDecisionRoundtripTracker ===
 
-// Module 9897 (QuestDecisionRoundtripTracker)
+// Module 9898 (QuestDecisionRoundtripTracker)
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1256 */;
 import NetStats from "NetStats" /* 6793 */;
 import AdCreativeType from "AdCreativeType" /* 6878 */;
 import getDeviceMetadataDefault from "getDeviceMetadata" /* 8249 */;
 import AdDecisionUtils from "AdDecisionUtils" /* 8364 */;
-import SessionForegroundUtils from "SessionForegroundUtils" /* 9898 */;
+import SessionForegroundUtils from "SessionForegroundUtils" /* 9899 */;
 import AdDeliveryStore from "AdDeliveryStore" /* 8363 */;
 import NetworkStore from "NetworkStore" /* 5981 */;
 

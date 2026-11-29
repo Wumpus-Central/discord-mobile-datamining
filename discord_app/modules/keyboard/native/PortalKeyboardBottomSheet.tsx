@@ -1,6 +1,6 @@
-// === Module 13049: PortalKeyboardBottomSheet ===
+// === Module 13050: PortalKeyboardBottomSheet ===
 
-// Module 13049 (PortalKeyboardBottomSheet)
+// Module 13050 (PortalKeyboardBottomSheet)
 import nativeDefault from "native" /* 575 */;
 import useWindowDimensionsDefault from "useWindowDimensions" /* 1495 */;
 import useSafeAreaInsetsDefault from "useSafeAreaInsets" /* 1629 */;
@@ -12,11 +12,11 @@ import BottomSheetModal from "BottomSheetModal" /* 5275 */;
 import useMountEffectDefault from "useMountEffect" /* 5604 */;
 import isChannelFocused from "isChannelFocused" /* 6963 */;
 import native from "native" /* 8490 */;
-import useCustomKeyboardBottomSheetConfigDefault from "useCustomKeyboardBottomSheetConfig" /* 13050 */;
-import useAndroidOrientationSheetResyncDefault from "useAndroidOrientationSheetResync" /* 13051 */;
+import useCustomKeyboardBottomSheetConfigDefault from "useCustomKeyboardBottomSheetConfig" /* 13051 */;
+import useAndroidOrientationSheetResyncDefault from "useAndroidOrientationSheetResync" /* 13052 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
-import NativeMenuStore from "NativeMenuStore" /* 10275 */;
+import NativeMenuStore from "NativeMenuStore" /* 10276 */;
 
 const require = globalThis.__r;
 const BottomSheetModalDefault = BottomSheetModal;

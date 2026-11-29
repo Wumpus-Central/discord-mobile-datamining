@@ -830,7 +830,7 @@ export const AdVideoPlayer = noop.memo(function AdVideoPlayer(initialProgress) {
         obj5.children = tmp82(tmp83, obj6);
         return tmp80(tmp81, obj5);
       }
-      tmp80Result9 = tmp80(tmp8(10686).RetryIcon, { size: "lg" });
+      tmp80Result9 = tmp80(tmp8(10687).RetryIcon, { size: "lg" });
     }
     K0e7M9 = tmp8(1112).t.K0e7M9;
   } else {

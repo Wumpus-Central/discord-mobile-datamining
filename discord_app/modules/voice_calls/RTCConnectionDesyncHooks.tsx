@@ -1,11 +1,11 @@
-// === Module 17969: RTCConnectionDesyncHooks ===
+// === Module 17977: RTCConnectionDesyncHooks ===
 
-// Module 17969 (RTCConnectionDesyncHooks)
-import VoiceConnectFeedbackExperimentDefault from "VoiceConnectFeedbackExperiment" /* 17970 */;
+// Module 17977 (RTCConnectionDesyncHooks)
+import VoiceConnectFeedbackExperimentDefault from "VoiceConnectFeedbackExperiment" /* 17978 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
-import RTCConnectionDesyncStore from "RTCConnectionDesyncStore" /* 15253 */;
+import RTCConnectionDesyncStore from "RTCConnectionDesyncStore" /* 15254 */;
 import RTCConnectionStore from "RTCConnectionStore" /* 5851 */;
 import VoiceStateStore from "VoiceStateStore" /* 5691 */;
 

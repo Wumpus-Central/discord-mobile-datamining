@@ -1,13 +1,13 @@
-// === Module 15594: ThumbnailImage ===
+// === Module 15595: ThumbnailImage ===
 
-// Module 15594 (ThumbnailImage)
+// Module 15595 (ThumbnailImage)
 import noop from "module_19" /* 19 */;
 
 let _default = fn(17).Image;
 const jsx = fn(21).jsx;
 const PlatformUtils = fn(1379);
 if (PlatformUtils.isAndroid()) {
-  _default = fn(15595).default;
+  _default = fn(15596).default;
 }
 const size = fn(2);
 const result = size.fileFinishedImporting("design/void/ThumbnailImage/native/ThumbnailImage.tsx");

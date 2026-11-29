@@ -1,6 +1,6 @@
-// === Module 19487: VoicePanelTitleButton ===
+// === Module 19498: VoicePanelTitleButton ===
 
-// Module 19487 (VoicePanelTitleButton)
+// Module 19498 (VoicePanelTitleButton)
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1112 */;
 import Text_Text from "Text/Text" /* 5634 */;
@@ -14,13 +14,13 @@ import _modDef7105 from "module_7105" /* 7105 */;
 import GroupIcon from "GroupIcon" /* 7155 */;
 import _modDef7500 from "module_7500" /* 7500 */;
 import native from "native" /* 8490 */;
-import MicrophoneIcon from "MicrophoneIcon" /* 10505 */;
-import VoicePanelStateContextDefault from "VoicePanelStateContext" /* 11789 */;
-import ShieldLockIcon from "ShieldLockIcon" /* 14324 */;
-import VoicePanelSettingsActionCreators from "VoicePanelSettingsActionCreators" /* 18217 */;
-import QuestActivityButtonDefault from "QuestActivityButton" /* 19430 */;
-import VoicePanelHeaderUserState from "VoicePanelHeaderUserState" /* 19485 */;
-import _modDef19488 from "module_19488" /* 19488 */;
+import MicrophoneIcon from "MicrophoneIcon" /* 10506 */;
+import VoicePanelStateContextDefault from "VoicePanelStateContext" /* 11791 */;
+import ShieldLockIcon from "ShieldLockIcon" /* 14325 */;
+import VoicePanelSettingsActionCreators from "VoicePanelSettingsActionCreators" /* 18225 */;
+import QuestActivityButtonDefault from "QuestActivityButton" /* 19441 */;
+import VoicePanelHeaderUserState from "VoicePanelHeaderUserState" /* 19496 */;
+import _modDef19499 from "module_19499" /* 19499 */;
 import noop from "module_19" /* 19 */;
 import ApplicationStore from "ApplicationStore" /* 2165 */;
 import StageInstanceStore from "StageInstanceStore" /* 4897 */;
@@ -71,7 +71,7 @@ function StreamButton(arg0) {
   const intl2 = util.intl;
   obj2.accessibilityLabel = intl2.formatToPlainString(util.t.I0mOAs, { username: name });
   obj2.text = name;
-  obj2.icon = _modDef19488;
+  obj2.icon = _modDef19499;
   obj2.onPress = onPress;
   return React6(native.HeaderButton, obj2);
 }
@@ -142,9 +142,9 @@ function StageButton(channelId) {
   const stateFromStores1 = channelId(504).useStateFromStores(items2, () => ChannelStore.getChannel(channelId));
   const obj2 = channelId(504);
   const tmp6 = useChannelNameDefault(stateFromStores1);
-  const isStageUnifiedCall = channelId(10272).useIsStageUnifiedCall(stateFromStores1, "VoicePanelTitleButton");
+  const isStageUnifiedCall = channelId(10273).useIsStageUnifiedCall(stateFromStores1, "VoicePanelTitleButton");
   let topic;
-  const obj3 = channelId(10272);
+  const obj3 = channelId(10273);
   if (stateFromStores != null) {
     topic = stateFromStores.topic;
   }
@@ -192,7 +192,7 @@ const size = fn(2);
 let result = size.fileFinishedImporting("modules/voice_panel/native/shared/VoicePanelTitleButton.tsx");
 
 export default noop.memo(function VoicePanelTitleButton() {
-  const context = noop.useContext(channelId(11789));
+  const context = noop.useContext(channelId(11791));
   const guildId = context.guildId;
   channelId = context.channelId;
   ({ channelType, focused } = context);
@@ -203,7 +203,7 @@ export default noop.memo(function VoicePanelTitleButton() {
     }
     return id;
   });
-  const tmp3 = channelId(19484)(derivedStateFromSharedValue, channelId, guildId);
+  const tmp3 = channelId(19495)(derivedStateFromSharedValue, channelId, guildId);
   items = [guildId, channelId];
   const onPress = noop.useCallback(() => {
     const result = VoicePanelSettingsActionCreators.openVoicePanelSettingsActionSheet(guildId, channelId);

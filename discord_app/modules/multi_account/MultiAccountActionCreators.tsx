@@ -1,6 +1,6 @@
-// === Module 13396: MultiAccountActionCreators ===
+// === Module 13397: MultiAccountActionCreators ===
 
-// Module 13396 (MultiAccountActionCreators)
+// Module 13397 (MultiAccountActionCreators)
 import LoggerDefault from "Logger" /* 3 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import TokenManagerAll from "TokenManager" /* 1097 */;
@@ -9,7 +9,7 @@ import AuthenticationActionCreatorsDefault from "AuthenticationActionCreators" /
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
 import SelectedChannelStore from "SelectedChannelStore" /* 4946 */;
-import MultiAccountStore from "MultiAccountStore" /* 13393 */;
+import MultiAccountStore from "MultiAccountStore" /* 13394 */;
 
 const require = fn;
 const Constants = fn(1071);
@@ -32,7 +32,7 @@ export function validateMultiAccountTokens() {
         const obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "HermesInternal", done: null };
+        return { value: "JSON", done: "JSON" };
       }
     } else {
       try {
@@ -57,7 +57,7 @@ export function validateMultiAccountTokens() {
             closure_130_5 = undefined;
             c6 = 1;
             c7 = 1;
-            return { value: "Path", done: true };
+            return { value: "formatToPlainString", done: true };
           }
         } else {
           if (1 === tmp7) {

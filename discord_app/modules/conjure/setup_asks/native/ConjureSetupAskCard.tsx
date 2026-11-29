@@ -1,12 +1,12 @@
-// === Module 18721: ConjureSetupAskCard ===
+// === Module 18729: ConjureSetupAskCard ===
 
-// Module 18721 (ConjureSetupAskCard)
+// Module 18729 (ConjureSetupAskCard)
 import nativeDefault from "native" /* 575 */;
 import _modDef4245 from "module_4245" /* 4245 */;
 import spring_spring from "spring/spring" /* 5644 */;
 import springPresets from "springPresets" /* 5645 */;
-import useConjureAppSettingsFormDefault from "useConjureAppSettingsForm" /* 18526 */;
-import openConjureSetupAskFormDefault from "openConjureSetupAskForm" /* 18723 */;
+import useConjureAppSettingsFormDefault from "useConjureAppSettingsForm" /* 18527 */;
+import openConjureSetupAskFormDefault from "openConjureSetupAskForm" /* 18731 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import noop from "module_19" /* 19 */;
 import AccessibilityStore from "AccessibilityStore" /* 5044 */;
@@ -26,7 +26,7 @@ function InlineSettingsForm(projectId) {
         const obj3 = { value, done: true };
         return obj3;
       } else {
-        return { value: "HermesInternal", done: null };
+        return { value: "JSON", done: "JSON" };
       }
     } else {
       try {
@@ -60,7 +60,7 @@ function InlineSettingsForm(projectId) {
           return obj;
         }
         c0 = 3;
-        return { value: "HermesInternal", done: null };
+        return { value: "JSON", done: "JSON" };
       } catch (tmp5) {
         c0 = tmp;
         throw tmp5;

@@ -1,9 +1,9 @@
-// === Module 11943: useGiftCodeErrorMessage ===
+// === Module 11945: useGiftCodeErrorMessage ===
 
-// Module 11943 (useGiftCodeErrorMessage)
+// Module 11945 (useGiftCodeErrorMessage)
 import _slicedToArray from "module_32" /* 32 */;
 import CollectiblesPurchaseStore from "CollectiblesPurchaseStore" /* 6329 */;
-import GiftCodeStore from "GiftCodeStore" /* 11935 */;
+import GiftCodeStore from "GiftCodeStore" /* 11937 */;
 
 const require = globalThis.__r;
 

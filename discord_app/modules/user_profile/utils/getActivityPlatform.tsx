@@ -1,15 +1,15 @@
-// === Module 14921: getActivityPlatform ===
+// === Module 14922: getActivityPlatform ===
 
-// Module 14921 (getActivityPlatform)
+// Module 14922 (getActivityPlatform)
 import Constants from "Constants" /* 1071 */;
 import PlatformsDefault from "Platforms" /* 6178 */;
 import isCrunchyrollActivityDefault from "isCrunchyrollActivity" /* 8761 */;
-import isListeningOnSpotifyDefault from "isListeningOnSpotify" /* 11378 */;
-import isOnXboxDefault from "isOnXbox" /* 14907 */;
-import isOnPlayStationDefault from "isOnPlayStation" /* 14908 */;
-import parseProviderRouteHeadlessSessionIdDefault from "parseProviderRouteHeadlessSessionId" /* 14920 */;
-import isOnMetaQuestDefault from "isOnMetaQuest" /* 14922 */;
-import isOnMetaHorizonDefault from "isOnMetaHorizon" /* 14923 */;
+import isListeningOnSpotifyDefault from "isListeningOnSpotify" /* 11379 */;
+import isOnXboxDefault from "isOnXbox" /* 14908 */;
+import isOnPlayStationDefault from "isOnPlayStation" /* 14909 */;
+import parseProviderRouteHeadlessSessionIdDefault from "parseProviderRouteHeadlessSessionId" /* 14921 */;
+import isOnMetaQuestDefault from "isOnMetaQuest" /* 14923 */;
+import isOnMetaHorizonDefault from "isOnMetaHorizon" /* 14924 */;
 import size from "module_2" /* 2 */;
 
 const PlatformTypes = Constants.PlatformTypes;

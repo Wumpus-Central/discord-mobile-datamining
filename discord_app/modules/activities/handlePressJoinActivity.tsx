@@ -1,10 +1,10 @@
-// === Module 10200: handlePressJoinActivity ===
+// === Module 10201: handlePressJoinActivity ===
 
-// Module 10200 (handlePressJoinActivity)
+// Module 10201 (handlePressJoinActivity)
 import util from "util" /* 1112 */;
 import AlertActionCreatorsDefault from "AlertActionCreators" /* 6046 */;
-import showActivitiesInvalidPermissionsAlert from "showActivitiesInvalidPermissionsAlert" /* 10127 */;
-import getEmbeddedActivityJoinability from "getEmbeddedActivityJoinability" /* 10195 */;
+import showActivitiesInvalidPermissionsAlert from "showActivitiesInvalidPermissionsAlert" /* 10128 */;
+import getEmbeddedActivityJoinability from "getEmbeddedActivityJoinability" /* 10196 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import ApplicationRecord from "ApplicationRecord" /* 2143 */;
 import ChannelStore from "ChannelStore" /* 4892 */;
@@ -129,7 +129,7 @@ let closure_12 = async function _maybeJoinEmbeddedActivity(arg0) {
       closure_130_1(closure_130_2[8]);
     }
   }
-  await "HermesInternal";
+  await "JSON";
   closure_1 = tmp2;
   ({ channelId: closure_129_0, applicationId: closure_129_1, launchId: closure_129_2, inputApplication: closure_129_3, analyticsLocations: closure_129_4, launchingComponentId: closure_129_5, sectionName: closure_129_6, inviterUserId: closure_129_7 } = closure_0);
   closure_129_13 = function _handleCanJoin() {
@@ -145,7 +145,7 @@ let closure_12 = async function _maybeJoinEmbeddedActivity(arg0) {
           const obj2 = { value, done: true };
           return obj2;
         } else {
-          return { value: "HermesInternal", done: null };
+          return { value: "JSON", done: "JSON" };
         }
       } else {
         try {
@@ -174,7 +174,7 @@ let closure_12 = async function _maybeJoinEmbeddedActivity(arg0) {
             return obj;
           }
           c0 = 3;
-          return { value: "HermesInternal", done: null };
+          return { value: "JSON", done: "JSON" };
         } catch (tmp13) {
           c0 = tmp;
           throw tmp13;
@@ -190,7 +190,7 @@ let closure_12 = async function _maybeJoinEmbeddedActivity(arg0) {
     }
     return applyArgumentsResult;
   };
-  return "Path";
+  return "formatToPlainString";
 };
 const size = fn(2);
 let result = size.fileFinishedImporting("modules/activities/handlePressJoinActivity.tsx");

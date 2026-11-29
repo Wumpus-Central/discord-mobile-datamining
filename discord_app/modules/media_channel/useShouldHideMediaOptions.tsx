@@ -1,6 +1,6 @@
-// === Module 12216: useShouldHideMediaOptions ===
+// === Module 12217: useShouldHideMediaOptions ===
 
-// Module 12216 (useShouldHideMediaOptions)
+// Module 12217 (useShouldHideMediaOptions)
 import ChannelStore from "ChannelStore" /* 4892 */;
 
 const require = globalThis.__r;

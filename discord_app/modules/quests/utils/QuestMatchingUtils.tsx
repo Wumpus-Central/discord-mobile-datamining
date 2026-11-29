@@ -1,11 +1,11 @@
-// === Module 9993: QuestMatchingUtils ===
+// === Module 9994: QuestMatchingUtils ===
 
-// Module 9993 (QuestMatchingUtils)
+// Module 9994 (QuestMatchingUtils)
 import ActivityGamePlatforms from "ActivityGamePlatforms" /* 7768 */;
 import QuestExpirationUtils from "QuestExpirationUtils" /* 8381 */;
 import utils_QuestUtils from "utils/QuestUtils" /* 8388 */;
 import QuestTaskUtils from "QuestTaskUtils" /* 8390 */;
-import getApplicationIdsForGameDefault from "getApplicationIdsForGame" /* 9994 */;
+import getApplicationIdsForGameDefault from "getApplicationIdsForGame" /* 9995 */;
 import _slicedToArray from "module_32" /* 32 */;
 import ApplicationStore from "ApplicationStore" /* 2165 */;
 import SocialSdkApplicationStore from "SocialSdkApplicationStore" /* 7656 */;

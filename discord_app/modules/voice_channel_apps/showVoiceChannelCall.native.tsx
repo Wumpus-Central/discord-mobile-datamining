@@ -1,7 +1,7 @@
-// === Module 12305: showVoiceChannelCall ===
+// === Module 12306: showVoiceChannelCall ===
 
-// Module 12305 (showVoiceChannelCall)
-import openChannelCallModalForChannelIdDefault from "openChannelCallModalForChannelId" /* 12306 */;
+// Module 12306 (showVoiceChannelCall)
+import openChannelCallModalForChannelIdDefault from "openChannelCallModalForChannelId" /* 12307 */;
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/voice_channel_apps/showVoiceChannelCall.native.tsx");

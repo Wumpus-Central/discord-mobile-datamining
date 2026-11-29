@@ -1,14 +1,14 @@
-// === Module 16073: useProfileEditorExitHandling ===
+// === Module 16074: useProfileEditorExitHandling ===
 
-// Module 16073 (useProfileEditorExitHandling)
+// Module 16074 (useProfileEditorExitHandling)
 import UserSettingsAccountActionCreators from "UserSettingsAccountActionCreators" /* 7338 */;
-import maybeShowUnsavedChangesAlertDefault from "maybeShowUnsavedChangesAlert" /* 9802 */;
-import WidgetActionCreatorsDefault from "WidgetActionCreators" /* 14579 */;
+import maybeShowUnsavedChangesAlertDefault from "maybeShowUnsavedChangesAlert" /* 9803 */;
+import WidgetActionCreatorsDefault from "WidgetActionCreators" /* 14580 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
 import ProfileCustomizationNavigationStore from "ProfileCustomizationNavigationStore" /* 9438 */;
-import WidgetStore from "WidgetStore" /* 14572 */;
+import WidgetStore from "WidgetStore" /* 14573 */;
 
 require = fn;
 function discardPendingChanges() {
@@ -35,7 +35,7 @@ export default function useProfileEditorExitHandling(location) {
     const result = _location(7338).resetAndCloseUserProfileForm();
     closure_1_6.resetState();
     const obj = _location(7338);
-    hasUnsavedChanges(14579).clearPendingWidgets();
+    hasUnsavedChanges(14580).clearPendingWidgets();
   }, []);
   items = [onSave];
   onSave = first.useCallback(onSave(function*() {

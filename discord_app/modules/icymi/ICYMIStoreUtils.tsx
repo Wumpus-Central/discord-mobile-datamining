@@ -1,7 +1,7 @@
-// === Module 18341: ICYMIStoreUtils ===
+// === Module 18349: ICYMIStoreUtils ===
 
-// Module 18341 (ICYMIStoreUtils)
-import ICYMIItemTypes from "ICYMIItemTypes" /* 18342 */;
+// Module 18349 (ICYMIStoreUtils)
+import ICYMIItemTypes from "ICYMIItemTypes" /* 18350 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import MessageStore from "MessageStore" /* 6391 */;
 import ICYMIStore from "ICYMIStore" /* 8914 */;
@@ -20,7 +20,7 @@ let closure_5 = async function _hydrateNextPage() {
       const obj2 = { value, done: true };
       return obj2;
     } else {
-      return { value: "HermesInternal", done: null };
+      return { value: "JSON", done: "JSON" };
     }
   } else {
     try {
@@ -55,7 +55,7 @@ let closure_5 = async function _hydrateNextPage() {
         return obj;
       } else {
         c0 = 3;
-        return { value: "HermesInternal", done: null };
+        return { value: "JSON", done: "JSON" };
       }
     } catch (tmp5) {
       c0 = tmp;

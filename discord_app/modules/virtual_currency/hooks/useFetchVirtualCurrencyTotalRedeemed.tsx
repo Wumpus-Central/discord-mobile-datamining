@@ -1,6 +1,6 @@
-// === Module 11258: useFetchVirtualCurrencyTotalRedeemed ===
+// === Module 11259: useFetchVirtualCurrencyTotalRedeemed ===
 
-// Module 11258 (useFetchVirtualCurrencyTotalRedeemed)
+// Module 11259 (useFetchVirtualCurrencyTotalRedeemed)
 import _mod19 from "module_19" /* 19 */;
 import VirtualCurrencyActionCreators from "VirtualCurrencyActionCreators" /* 9443 */;
 import VirtualCurrencyStore from "VirtualCurrencyStore" /* 9442 */;

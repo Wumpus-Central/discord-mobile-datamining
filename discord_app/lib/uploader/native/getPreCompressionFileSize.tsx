@@ -1,6 +1,6 @@
-// === Module 10782: getPreCompressionFileSize ===
+// === Module 10783: getPreCompressionFileSize ===
 
-// Module 10782 (getPreCompressionFileSize)
+// Module 10783 (getPreCompressionFileSize)
 import utils_UploadUtils from "utils/UploadUtils" /* 8137 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 
@@ -16,7 +16,7 @@ let closure_3 = async function _getPreCompressionFileSize(arg0) {
       const obj3 = { value, done: true };
       return obj3;
     } else {
-      return { value: "HermesInternal", done: null };
+      return { value: "JSON", done: "JSON" };
     }
   } else {
     try {

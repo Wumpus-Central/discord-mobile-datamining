@@ -1,6 +1,6 @@
-// === Module 11150: useFetchCollectiblesCategoriesAndPurchases ===
+// === Module 11151: useFetchCollectiblesCategoriesAndPurchases ===
 
-// Module 11150 (useFetchCollectiblesCategoriesAndPurchases)
+// Module 11151 (useFetchCollectiblesCategoriesAndPurchases)
 import CollectiblesActionCreators from "CollectiblesActionCreators" /* 6310 */;
 import useMaybeFetchCollectiblesCategoriesDefault from "useMaybeFetchCollectiblesCategories" /* 9426 */;
 import _slicedToArray from "module_32" /* 32 */;

@@ -1,6 +1,6 @@
-// === Module 11803: SummaryActionCreators ===
+// === Module 11805: SummaryActionCreators ===
 
-// Module 11803 (SummaryActionCreators)
+// Module 11805 (SummaryActionCreators)
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import DurationsDefault from "Durations" /* 1088 */;
 import HTTPUtils from "HTTPUtils" /* 1285 */;
@@ -8,7 +8,7 @@ import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import noop from "module_19" /* 19 */;
 import GatewayConnectionStore from "GatewayConnectionStore" /* 5849 */;
 import ChannelStore from "ChannelStore" /* 4892 */;
-import SummaryStore from "SummaryStore" /* 11804 */;
+import SummaryStore from "SummaryStore" /* 11806 */;
 
 require = fn;
 function fetchSummary() {
@@ -36,7 +36,7 @@ let closure_13 = async function _fetchSummary() {
         const obj3 = { value, done: true };
         return obj3;
       } else {
-        return { value: "HermesInternal", done: null };
+        return { value: "JSON", done: "JSON" };
       }
     } else {
       try {
@@ -141,7 +141,7 @@ let closure_14 = async function _fetchSummaries() {
         const obj4 = { value, done: true };
         return obj4;
       } else {
-        return { value: "HermesInternal", done: null };
+        return { value: "JSON", done: "JSON" };
       }
     } else {
       try {
@@ -305,7 +305,7 @@ let closure_16 = async function _fetchChannelAffinities() {
       const obj3 = { value, done: true };
       return obj3;
     } else {
-      return { value: "HermesInternal", done: null };
+      return { value: "JSON", done: "JSON" };
     }
   } else {
     try {
@@ -382,7 +382,7 @@ let closure_16 = async function _fetchChannelAffinities() {
         obj9.receivedAt = Date.now();
         closure_130_1(closure_130_2[7]).dispatch(obj9);
         c6 = 3;
-        return { value: "HermesInternal", done: null };
+        return { value: "JSON", done: "JSON" };
       }
     } catch (tmp38) {
       closure_3 = tmp38;
@@ -470,7 +470,7 @@ let closure_18 = async function _fetchSummariesBulk(arg0) {
   closure_131_6 = summaries;
   const _Date = Date;
   closure_132_1(closure_132_2[7]).dispatch({ type: "RECEIVE_CHANNEL_SUMMARIES_BULK", requestedAt: closure_131_3, receivedAt: Date.now(), summaries: closure_131_6, requestArgs: { channelIds: closure_131_0 }, error: closure_131_4 });
-  await "HermesInternal";
+  await "JSON";
   closure_4 = tmp3;
   closure_131_0 = closure_0;
   let obj5 = closure_1;
@@ -487,7 +487,7 @@ let closure_18 = async function _fetchSummariesBulk(arg0) {
     flag2 = true;
   }
   closure_131_2 = flag2;
-  return "Path";
+  return "formatToPlainString";
 };
 function useChannelSummaries(channelIds) {
   channelIds = channelIds.channelIds;
@@ -521,7 +521,7 @@ function useChannelSummaries(channelIds) {
           return { value, done: true };
         } else {
           c4 = 3;
-          return { value: "HermesInternal", done: null };
+          return { value: "JSON", done: "JSON" };
         }
       } else if (arg0 === 1) {
         c4 = 3;
@@ -569,7 +569,7 @@ let closure_19 = async function _deleteSummary(arg0) {
       const obj2 = { value, done: true };
       return obj2;
     } else {
-      return { value: "HermesInternal", done: null };
+      return { value: "JSON", done: "JSON" };
     }
   } else {
     try {
@@ -612,7 +612,7 @@ let closure_19 = async function _deleteSummary(arg0) {
         closure_130_1(closure_130_2[7]).dispatch(obj7);
         c4 = 0;
         c6 = 3;
-        return { value: "HermesInternal", done: null };
+        return { value: "JSON", done: "JSON" };
       }
     } catch (tmp25) {
       closure_3 = tmp25;
@@ -687,7 +687,7 @@ export function useMaybeFetchChannelAffinitiesAndSummaries() {
           return { value, done: true };
         } else {
           c4 = 3;
-          return { value: "HermesInternal", done: null };
+          return { value: "JSON", done: "JSON" };
         }
       } else if (arg0 === 1) {
         c4 = 3;

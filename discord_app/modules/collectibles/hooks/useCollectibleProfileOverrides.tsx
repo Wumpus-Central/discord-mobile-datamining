@@ -1,6 +1,6 @@
-// === Module 11276: useCollectibleProfileOverrides ===
+// === Module 11277: useCollectibleProfileOverrides ===
 
-// Module 11276 (useCollectibleProfileOverrides)
+// Module 11277 (useCollectibleProfileOverrides)
 import CollectiblesItemType from "CollectiblesItemType" /* 2113 */;
 import useShopProductItems from "useShopProductItems" /* 9432 */;
 import noop from "module_19" /* 19 */;

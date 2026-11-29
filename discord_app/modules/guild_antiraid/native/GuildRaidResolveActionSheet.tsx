@@ -1,6 +1,6 @@
-// === Module 12528: GuildRaidResolveActionSheet ===
+// === Module 12529: GuildRaidResolveActionSheet ===
 
-// Module 12528 (GuildRaidResolveActionSheet)
+// Module 12529 (GuildRaidResolveActionSheet)
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1112 */;
 import Text_Text from "Text/Text" /* 5634 */;
@@ -53,7 +53,7 @@ export default function GuildRaidResolveActionSheet(arg0) {
         const obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "HermesInternal", done: null };
+        return { value: "JSON", done: "JSON" };
       }
     } else {
       try {

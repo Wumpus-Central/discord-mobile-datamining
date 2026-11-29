@@ -1,6 +1,6 @@
-// === Module 13055: BrokenImage ===
+// === Module 13056: BrokenImage ===
 
-// Module 13055 (BrokenImage)
+// Module 13056 (BrokenImage)
 import inlineStyles from "inlineStyles" /* 7946 */;
 import noop from "module_19" /* 19 */;
 

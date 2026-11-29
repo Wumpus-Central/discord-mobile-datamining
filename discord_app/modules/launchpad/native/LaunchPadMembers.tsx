@@ -1,12 +1,12 @@
-// === Module 19376: LaunchPadMembers ===
+// === Module 19387: LaunchPadMembers ===
 
-// Module 19376 (LaunchPadMembers)
+// Module 19387 (LaunchPadMembers)
 import useStateFromStores from "useStateFromStores" /* 563 */;
 import util from "util" /* 1112 */;
 import Text_Text from "Text/Text" /* 5634 */;
-import GuildChannelUserListDefault from "GuildChannelUserList" /* 12092 */;
-import PrivateChannelUserListDefault from "PrivateChannelUserList" /* 13160 */;
-import ThreadChannelUserListDefault from "ThreadChannelUserList" /* 19034 */;
+import GuildChannelUserListDefault from "GuildChannelUserList" /* 12094 */;
+import PrivateChannelUserListDefault from "PrivateChannelUserList" /* 13161 */;
+import ThreadChannelUserListDefault from "ThreadChannelUserList" /* 19045 */;
 import noop from "module_19" /* 19 */;
 import ChannelStore from "ChannelStore" /* 4892 */;
 import SelectedChannelStore from "SelectedChannelStore" /* 4946 */;
@@ -42,7 +42,7 @@ export default noop.memo(function LaunchPadMembers() {
         }
       }
     }
-    return { channelId: "channel_id", type: "kind" };
+    return { channelId: "code", type: "<string:2941322148>" };
   });
   if ("private" === stateFromStoresObject.type) {
     let obj2 = { style: tmp.wrapper, children: null };

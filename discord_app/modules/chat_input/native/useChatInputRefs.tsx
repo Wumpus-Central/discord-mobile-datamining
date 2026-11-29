@@ -1,15 +1,15 @@
-// === Module 12994: useChatInputRefs ===
+// === Module 12995: useChatInputRefs ===
 
-// Module 12994 (useChatInputRefs)
+// Module 12995 (useChatInputRefs)
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1256 */;
 import ChatInputUtils from "ChatInputUtils" /* 5228 */;
 import StickersUtils from "StickersUtils" /* 6779 */;
 import DraftActionCreatorsDefault from "DraftActionCreators" /* 8180 */;
 import MessageActionCreatorsDefault from "MessageActionCreators" /* 8245 */;
-import LongPressMessageActionSheetUtils from "LongPressMessageActionSheetUtils" /* 12221 */;
-import PendingReplyActionCreators from "PendingReplyActionCreators" /* 12223 */;
-import ChatInputSendUtils from "ChatInputSendUtils" /* 12439 */;
-import ChatInputNativeCommandsDefault from "ChatInputNativeCommands" /* 12995 */;
+import LongPressMessageActionSheetUtils from "LongPressMessageActionSheetUtils" /* 12222 */;
+import PendingReplyActionCreators from "PendingReplyActionCreators" /* 12224 */;
+import ChatInputSendUtils from "ChatInputSendUtils" /* 12440 */;
+import ChatInputNativeCommandsDefault from "ChatInputNativeCommands" /* 12996 */;
 import noop from "module_19" /* 19 */;
 import ApplicationCommandStore from "ApplicationCommandStore" /* 8183 */;
 import StickersStore from "StickersStore" /* 6927 */;
@@ -364,7 +364,7 @@ export default function useChatInputRefs(chatInputProps) {
                 const merged = Object.assign(ref.current);
                 obj4.chatInputRef = chatInputRef;
                 obj2.params = obj4;
-                const result = threadCreationCallback(12439).chatInputSendApplicationCommand(obj2);
+                const result = threadCreationCallback(12440).chatInputSendApplicationCommand(obj2);
               });
             }
             if (!sendCommandResult) {
@@ -385,8 +385,8 @@ export default function useChatInputRefs(chatInputProps) {
                   tmp8 = chatInputRef;
                   obj3.chatInputRef = chatInputRef;
                   obj2.params = obj3;
-                  const result = chatInputProps(12439).chatInputHandleSendText(obj2);
-                  const obj = chatInputProps(12439);
+                  const result = chatInputProps(12440).chatInputHandleSendText(obj2);
+                  const obj = chatInputProps(12440);
                 }
                 const keyboardType = chatInputProps(5230).getKeyboardType();
                 if (keyboardType === chatInputProps(1627).KeyboardTypes.SYSTEM) {

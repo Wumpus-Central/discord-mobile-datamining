@@ -43,7 +43,7 @@ let closure_13 = async function _createCardToken(arg0, arg1) {
         const obj4 = { value, done: true };
         return obj4;
       } else {
-        return { value: "HermesInternal", done: null };
+        return { value: "JSON", done: "JSON" };
       }
     } else {
       try {
@@ -126,8 +126,8 @@ let closure_14 = async function _confirmEPS() {
   DispatcherDefault.dispatch({ type: "BILLING_PAYMENT_SOURCE_CREATE_START" });
   await BillingSharedActionCreators.validatePaymentSourceBillingAddress(closure_2);
   closure_132_12 = value;
-  const obj8 = { type: "eps", eps: { bank: closure_132_1 }, billing_details: { address: { line1: closure_132_6, line2: closure_132_7, city: closure_132_8, state: closure_132_9, postal_code: closure_132_10, country: closure_132_11 }, name: closure_132_5, email: closure_132_4 } };
-  await closure_132_0.createPaymentMethod(obj8);
+  const obj13 = { type: "eps", eps: { bank: closure_132_1 }, billing_details: { address: { line1: closure_132_6, line2: closure_132_7, city: closure_132_8, state: closure_132_9, postal_code: closure_132_10, country: closure_132_11 }, name: closure_132_5, email: closure_132_4 } };
+  await closure_132_0.createPaymentMethod(obj13);
   closure_132_13 = value;
   const paymentMethod = closure_132_13.paymentMethod;
   const error = closure_132_13.error;
@@ -165,8 +165,8 @@ let closure_15 = async function _confirmPrzelewy(arg0, arg1, arg2, arg3) {
     await BillingSharedActionCreators.validatePaymentSourceBillingAddress(user);
     closure_132_12 = value;
     const p24Bank = closure_132_1.p24Bank;
-    const obj8 = { type: "p24", p24: { bank: p24Bank }, billing_details: { address: { line1: closure_132_6, line2: closure_132_7, city: closure_132_8, state: closure_132_9, postal_code: closure_132_10, country: closure_132_11 }, name: closure_132_5, email: closure_132_4 } };
-    await closure_132_0.createPaymentMethod(obj8);
+    const obj12 = { type: "p24", p24: { bank: p24Bank }, billing_details: { address: { line1: closure_132_6, line2: closure_132_7, city: closure_132_8, state: closure_132_9, postal_code: closure_132_10, country: closure_132_11 }, name: closure_132_5, email: closure_132_4 } };
+    await closure_132_0.createPaymentMethod(obj12);
     closure_132_14 = value;
     const paymentMethod = closure_132_14.paymentMethod;
     const error = closure_132_14.error;
@@ -227,7 +227,7 @@ let closure_19 = async function _submitElementsForPaymentElement(arg0) {
       const obj2 = { value, done: true };
       return obj2;
     } else {
-      return { value: "HermesInternal", done: null };
+      return { value: "JSON", done: "JSON" };
     }
   } else {
     try {
@@ -253,7 +253,7 @@ let closure_19 = async function _submitElementsForPaymentElement(arg0) {
           closure_130_2 = undefined;
           c4 = 1;
           c5 = 1;
-          return { value: "Path", done: true };
+          return { value: "formatToPlainString", done: true };
         }
       } else if (1 === tmp5) {
         if (arg0 === 1) {
@@ -317,7 +317,7 @@ let closure_22 = async function _createStripePaymentMethodWithElements(arg0) {
       const obj2 = { value, done: true };
       return obj2;
     } else {
-      return { value: "HermesInternal", done: null };
+      return { value: "JSON", done: "JSON" };
     }
   } else {
     try {
@@ -346,7 +346,7 @@ let closure_22 = async function _createStripePaymentMethodWithElements(arg0) {
           let error;
           c5 = 1;
           c6 = 1;
-          return { value: "Path", done: true };
+          return { value: "formatToPlainString", done: true };
         }
       } else if (1 === tmp5) {
         if (arg0 === 1) {
@@ -421,7 +421,7 @@ let closure_24 = async function _createExpressCheckoutPaymentMethod(arg0) {
       const obj2 = { value, done: true };
       return obj2;
     } else {
-      return { value: "HermesInternal", done: null };
+      return { value: "JSON", done: "JSON" };
     }
   } else {
     try {
@@ -444,7 +444,7 @@ let closure_24 = async function _createExpressCheckoutPaymentMethod(arg0) {
           closure_129_3 = undefined;
           c3 = 1;
           c4 = 1;
-          return { value: "Path", done: true };
+          return { value: "formatToPlainString", done: true };
         }
       } else if (1 === tmp5) {
         if (arg0 === 1) {
@@ -497,7 +497,7 @@ let closure_26 = async function _confirmPaymentElementSource() {
         const obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "HermesInternal", done: null };
+        return { value: "JSON", done: "JSON" };
       }
     } else {
       try {
@@ -586,7 +586,7 @@ let closure_26 = async function _confirmPaymentElementSource() {
               let billing_details;
               c10 = 3;
               c11 = 1;
-              return { value: "Path", done: true };
+              return { value: "formatToPlainString", done: true };
             }
           break;
           case 1:
@@ -642,7 +642,7 @@ let closure_26 = async function _confirmPaymentElementSource() {
                 if (closure_135_25.has(closure_134_3)) {
                   current = closure_134_4.current;
                   if (null != current) {
-                    const obj8 = { setupIntent: current, error: "Array" };
+                    const obj8 = { setupIntent: current, error: "isArray" };
                     closure_134_10 = obj8;
                     error = closure_134_10.error;
                     if (!(function shouldRecreateSetupIntentForPaymentElement(code) {
@@ -843,7 +843,7 @@ let closure_27 = async function _confirmCardPaymentSource(arg0) {
       const obj2 = { value, done: true };
       return obj2;
     } else {
-      return { value: "HermesInternal", done: null };
+      return { value: "JSON", done: "JSON" };
     }
   } else {
     try {
@@ -873,7 +873,7 @@ let closure_27 = async function _confirmCardPaymentSource(arg0) {
           closure_129_10 = undefined;
           c5 = 1;
           c6 = 1;
-          return { value: "Path", done: true };
+          return { value: "formatToPlainString", done: true };
         }
       } else if (1 === tmp6) {
         if (arg0 === 1) {
@@ -1032,7 +1032,7 @@ let closure_30 = async function _createAdyenVaultablePaymentSource(arg0) {
       const obj2 = { value, done: true };
       return obj2;
     } else {
-      return { value: "HermesInternal", done: null };
+      return { value: "JSON", done: "JSON" };
     }
   } else {
     try {
@@ -1065,7 +1065,7 @@ let closure_30 = async function _createAdyenVaultablePaymentSource(arg0) {
           let adyen_redirect_url;
           c12 = 1;
           c13 = 1;
-          return { value: "Path", done: true };
+          return { value: "formatToPlainString", done: true };
         }
       } else if (1 === tmp7) {
         if (arg0 === 1) {
@@ -1204,7 +1204,7 @@ let closure_32 = async function _createStripePaymentSourceToken(arg0) {
         const obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "HermesInternal", done: null };
+        return { value: "JSON", done: "JSON" };
       }
     } else {
       try {

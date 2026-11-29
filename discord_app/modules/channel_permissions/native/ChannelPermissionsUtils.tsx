@@ -1,6 +1,6 @@
-// === Module 12124: channel_permissions/ChannelPermissionsUtils ===
+// === Module 12126: channel_permissions/ChannelPermissionsUtils ===
 
-// Module 12124 (channel_permissions/ChannelPermissionsUtils)
+// Module 12126 (channel_permissions/ChannelPermissionsUtils)
 import Constants from "Constants" /* 1071 */;
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1256 */;
 import asyncRequireImpl from "asyncRequireImpl" /* 2120 */;
@@ -22,5 +22,5 @@ export function openAddMembersActionSheet(stateFromStores) {
 export function openChannelMembersActionSheet(id, guild_id) {
   AnalyticsUtilsDefault.track(AnalyticEvents.OPEN_POPOUT, { type: "Manage Channel Access" });
   const obj2 = ActionSheetActionCreatorsDefault;
-  obj2.openLazy(asyncRequireImpl(12125, dependencyMap.paths), "channel-members-" + id, { channelId: id, guildId: guild_id });
+  obj2.openLazy(asyncRequireImpl(12127, dependencyMap.paths), "channel-members-" + id, { channelId: id, guildId: guild_id });
 }

@@ -1,14 +1,14 @@
-// === Module 11608: useCollectiblesShopProducts ===
+// === Module 11610: useCollectiblesShopProducts ===
 
-// Module 11608 (useCollectiblesShopProducts)
+// Module 11610 (useCollectiblesShopProducts)
 import CollectiblesActionCreators from "CollectiblesActionCreators" /* 6310 */;
-import CollectiblesShopManager2 from "CollectiblesShopManager" /* 11611 */;
-import StorefrontProductActionCreators from "StorefrontProductActionCreators" /* 11612 */;
-import StorefrontCollectionActionCreators from "StorefrontCollectionActionCreators" /* 11614 */;
+import CollectiblesShopManager2 from "CollectiblesShopManager" /* 11613 */;
+import StorefrontProductActionCreators from "StorefrontProductActionCreators" /* 11614 */;
+import StorefrontCollectionActionCreators from "StorefrontCollectionActionCreators" /* 11616 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
-import StorefrontCollectionStore from "StorefrontCollectionStore" /* 11281 */;
-import StorefrontProductStore from "StorefrontProductStore" /* 11609 */;
+import StorefrontCollectionStore from "StorefrontCollectionStore" /* 11282 */;
+import StorefrontProductStore from "StorefrontProductStore" /* 11611 */;
 import CollectiblesCategoryRecord from "CollectiblesCategoryRecord" /* 6312 */;
 import CollectiblesProductRecord from "CollectiblesProductRecord" /* 6313 */;
 

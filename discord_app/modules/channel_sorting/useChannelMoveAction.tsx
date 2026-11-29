@@ -1,8 +1,8 @@
-// === Module 11549: useChannelMoveAction ===
+// === Module 11551: useChannelMoveAction ===
 
-// Module 11549 (useChannelMoveAction)
-import getChannelMoveBlockerDefault from "getChannelMoveBlocker" /* 11551 */;
-import ChannelSortingUtils from "ChannelSortingUtils" /* 11553 */;
+// Module 11551 (useChannelMoveAction)
+import getChannelMoveBlockerDefault from "getChannelMoveBlocker" /* 11553 */;
+import ChannelSortingUtils from "ChannelSortingUtils" /* 11555 */;
 import GuildCategoryStore from "GuildCategoryStore" /* 7468 */;
 import GuildStore from "GuildStore" /* 4914 */;
 import PermissionStore from "PermissionStore" /* 4975 */;
@@ -10,7 +10,7 @@ import RelationshipStore from "RelationshipStore" /* 4985 */;
 import SelectedGuildStore from "SelectedGuildStore" /* 5076 */;
 import UserGuildSettingsStore from "UserGuildSettingsStore" /* 6167 */;
 import UserStore from "UserStore" /* 1387 */;
-import getChannelListRecord from "getChannelListRecord" /* 11550 */;
+import getChannelListRecord from "getChannelListRecord" /* 11552 */;
 
 const require = globalThis.__r;
 
@@ -62,8 +62,8 @@ export default function useChannelMoveAction(getGuildId) {
     let _categories = categories._categories;
     let found = _categories.filter((channel) => channel.channel.id !== NULL_STRING_CHANNEL_ID);
   } else {
-    found = tmp(11553).getSectionSiblings(listChannel, categories);
-    const tmpResult5 = tmp(11553);
+    found = tmp(11555).getSectionSiblings(listChannel, categories);
+    const tmpResult5 = tmp(11555);
   }
   let id1 = null;
   if (found.length > 1) {

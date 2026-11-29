@@ -1,6 +1,6 @@
-// === Module 18728: useConjureAutomodSettingsLink ===
+// === Module 18736: useConjureAutomodSettingsLink ===
 
-// Module 18728 (useConjureAutomodSettingsLink)
+// Module 18736 (useConjureAutomodSettingsLink)
 import _modDef4245 from "module_4245" /* 4245 */;
 import ConjureProjectTypes from "ConjureProjectTypes" /* 6935 */;
 import GuildSettingsActionCreatorsDefault from "GuildSettingsActionCreators" /* 8574 */;

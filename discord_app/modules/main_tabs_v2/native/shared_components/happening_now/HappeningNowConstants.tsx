@@ -1,6 +1,6 @@
-// === Module 16914: HappeningNowConstants ===
+// === Module 16922: HappeningNowConstants ===
 
-// Module 16914 (HappeningNowConstants)
+// Module 16922 (HappeningNowConstants)
 import native from "native" /* 1186 */;
 import size from "module_2" /* 2 */;
 

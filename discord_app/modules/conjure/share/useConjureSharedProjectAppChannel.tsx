@@ -1,8 +1,8 @@
-// === Module 12386: useConjureSharedProjectAppChannel ===
+// === Module 12387: useConjureSharedProjectAppChannel ===
 
-// Module 12386 (useConjureSharedProjectAppChannel)
-import conjureSharedProjectHome from "conjureSharedProjectHome" /* 12006 */;
-import findLoadedAppChannelDefault from "findLoadedAppChannel" /* 12007 */;
+// Module 12387 (useConjureSharedProjectAppChannel)
+import conjureSharedProjectHome from "conjureSharedProjectHome" /* 12008 */;
+import findLoadedAppChannelDefault from "findLoadedAppChannel" /* 12009 */;
 import noop from "module_19" /* 19 */;
 import ChannelStore from "ChannelStore" /* 4892 */;
 import GuildStore from "GuildStore" /* 4914 */;

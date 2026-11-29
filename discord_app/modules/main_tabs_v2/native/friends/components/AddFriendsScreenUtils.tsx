@@ -1,8 +1,8 @@
-// === Module 17778: AddFriendsScreenUtils ===
+// === Module 17786: AddFriendsScreenUtils ===
 
-// Module 17778 (AddFriendsScreenUtils)
+// Module 17786 (AddFriendsScreenUtils)
 import RelationshipActionCreatorsDefault from "RelationshipActionCreators" /* 7850 */;
-import PeopleUtilsDefault from "PeopleUtils" /* 11359 */;
+import PeopleUtilsDefault from "PeopleUtils" /* 11360 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import ChannelStore from "ChannelStore" /* 4892 */;
 
@@ -18,7 +18,7 @@ let closure_7 = async function _sendWave(arg0) {
       const obj2 = { value, done: true };
       return obj2;
     } else {
-      return { value: "HermesInternal", done: null };
+      return { value: "JSON", done: "JSON" };
     }
   } else {
     try {
@@ -46,7 +46,7 @@ let closure_7 = async function _sendWave(arg0) {
           let dMFromUserId;
           c7 = 1;
           c8 = 1;
-          return { value: "Path", done: true };
+          return { value: "formatToPlainString", done: true };
         }
       } else {
         if (1 === tmp8) {
@@ -162,6 +162,6 @@ export function sendWave() {
   return applyArgumentsResult;
 }
 export function addContactSuggestion(user) {
-  const obj2 = { userId: user.id, context: { location: AnalyticsSections.FRIENDS_ADD_FRIENDS_MODAL }, type: "HermesInternal", fromFriendSuggestion: null };
+  const obj2 = { userId: user.id, context: { location: AnalyticsSections.FRIENDS_ADD_FRIENDS_MODAL }, type: "JSON", fromFriendSuggestion: null };
   RelationshipActionCreatorsDefault.addRelationship(obj2);
 }

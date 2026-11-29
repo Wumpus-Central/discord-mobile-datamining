@@ -1,6 +1,6 @@
-// === Module 11170: ProfileFrameSamplePreview ===
+// === Module 11171: ProfileFrameSamplePreview ===
 
-// Module 11170 (ProfileFrameSamplePreview)
+// Module 11171 (ProfileFrameSamplePreview)
 import nativeDefault from "native" /* 575 */;
 import useToken from "useToken" /* 5607 */;
 import FastImageDefault from "FastImage" /* 5730 */;
@@ -8,7 +8,7 @@ import _modDef7231 from "module_7231" /* 7231 */;
 import ProfileFrameLayerOrder from "ProfileFrameLayerOrder" /* 9497 */;
 import scaleProfileFrameDefault from "scaleProfileFrame" /* 9505 */;
 import ProfileFrameDefault from "ProfileFrame" /* 9506 */;
-import _modDef11171 from "module_11171" /* 11171 */;
+import _modDef11172 from "module_11172" /* 11172 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
@@ -73,7 +73,7 @@ export default function ProfileFrameSamplePreview(previewWidth) {
   const obj8 = { style: { position: "absolute", top: overflowTop, bottom: overflowBottom, right: 0, width: overflowHorizontal, backgroundColor: "black" } };
   const obj9 = { style: { position: "absolute", top: overflowTop - xs, left: overflowHorizontal - xs, width: 2 * xs, height: 2 * xs, borderRadius: xs, backgroundColor: "black" } };
   tmp13 = _modDef7231;
-  obj18.uri = _modDef11171;
+  obj18.uri = _modDef11172;
   obj17.source = obj18;
   obj17.style = tmp.sampleProfile;
   obj16.children = timestampProducer(FastImageDefault, obj17);

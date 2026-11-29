@@ -1,6 +1,6 @@
-// === Module 14257: DiscoverableGuildsStore ===
+// === Module 14258: DiscoverableGuildsStore ===
 
-// Module 14257 (DiscoverableGuildsStore)
+// Module 14258 (DiscoverableGuildsStore)
 import initializeDefault from "initialize" /* 504 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import GlobalUtils from "GlobalUtils" /* 1255 */;

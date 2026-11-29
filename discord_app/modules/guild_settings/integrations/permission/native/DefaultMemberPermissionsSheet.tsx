@@ -1,6 +1,6 @@
-// === Module 20086: DefaultMemberPermissionsSheet ===
+// === Module 20095: DefaultMemberPermissionsSheet ===
 
-// Module 20086 (DefaultMemberPermissionsSheet)
+// Module 20095 (DefaultMemberPermissionsSheet)
 import noop from "module_19" /* 19 */;
 import GuildStore from "GuildStore" /* 4914 */;
 
@@ -22,7 +22,7 @@ export default function DefaultMemberPermissionsSheet(guildId) {
     obj3.title = intl.string(tmp(1112).t["4gMlpQ"]);
     obj2.header = jsx(tmp(7507).BottomSheetTitleHeader, { title: null });
     const obj4 = { guild: stateFromStores, permissions: tmp(8185).getRequiredPermissions(guildId.defaultMemberPermissions), granted: true };
-    obj2.children = jsx(tmp(20087).PermissionItems, { guild: stateFromStores, permissions: tmp(8185).getRequiredPermissions(guildId.defaultMemberPermissions), granted: true });
+    obj2.children = jsx(tmp(20096).PermissionItems, { guild: stateFromStores, permissions: tmp(8185).getRequiredPermissions(guildId.defaultMemberPermissions), granted: true });
     tmp4 = jsx(tmp(7546).ActionSheet, { header: null, children: null });
     const tmpResult = tmp(8185);
   }

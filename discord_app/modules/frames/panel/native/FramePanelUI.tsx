@@ -1,17 +1,17 @@
-// === Module 19439: FramePanelUI ===
+// === Module 19450: FramePanelUI ===
 
-// Module 19439 (FramePanelUI)
-import ActivityPanelUI from "ActivityPanelUI" /* 19416 */;
-import FramePanelStateContextDefault from "FramePanelStateContext" /* 19438 */;
-import FramePanelSystemUIManagerDefault from "FramePanelSystemUIManager" /* 19449 */;
+// Module 19450 (FramePanelUI)
+import ActivityPanelUI from "ActivityPanelUI" /* 19427 */;
+import FramePanelStateContextDefault from "FramePanelStateContext" /* 19449 */;
+import FramePanelSystemUIManagerDefault from "FramePanelSystemUIManager" /* 19460 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
 function renderActivityOrPIP(key, arg1, transitionState, transitionCleanUp) {
   if ("pip" === arg1) {
-    let tmp4 = 19440;
+    let tmp4 = 19451;
   } else {
-    tmp4 = 19441;
+    tmp4 = 19452;
   }
   return jsx(importDefault(tmp4), { transitionState, transitionCleanUp }, key);
 }

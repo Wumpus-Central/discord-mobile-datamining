@@ -1,6 +1,6 @@
-// === Module 15239: OrbChallengeActionCreators ===
+// === Module 15240: OrbChallengeActionCreators ===
 
-// Module 15239 (OrbChallengeActionCreators)
+// Module 15240 (OrbChallengeActionCreators)
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import HTTPUtils from "HTTPUtils" /* 1285 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
@@ -21,7 +21,7 @@ let closure_5 = async function _claimOrbChallenge() {
         const obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "HermesInternal", done: null };
+        return { value: "JSON", done: "JSON" };
       }
     } else {
       try {
@@ -106,7 +106,7 @@ let closure_6 = async function _fetchOrbChallenges(arg0) {
       const obj2 = { value, done: true };
       return obj2;
     } else {
-      return { value: "HermesInternal", done: null };
+      return { value: "JSON", done: "JSON" };
     }
   } else {
     try {
@@ -185,7 +185,7 @@ let closure_7 = async function _fetchOrbChallengesUnread() {
   closure_1 = tmp3;
   const HTTP = HTTPUtils.HTTP;
   await HTTP.get({ url: constants.ORB_USER_CHALLENGES_UNREAD_STATE, rejectWithError: false });
-  await "HermesInternal";
+  await "JSON";
   closure_128_0 = value;
   closure_129_1(closure_129_2[2]).dispatch({ type: "ORB_CHALLENGES_UNREAD_UPDATE", achievementUnreadState: closure_128_0.body });
   return closure_128_0.body;
@@ -195,7 +195,7 @@ let closure_8 = async function _ackOrbChallengesUnread() {
   DispatcherDefault.dispatch({ type: "ORB_CHALLENGES_UNREAD_ACK" });
   const HTTP = HTTPUtils.HTTP;
   await HTTP.post({ url: constants.ORB_USER_CHALLENGES_UNREAD_STATE_ACK, rejectWithError: false });
-  await "HermesInternal";
+  await "JSON";
   closure_128_0 = value;
   closure_129_1(closure_129_2[2]).dispatch({ type: "ORB_CHALLENGES_UNREAD_UPDATE", achievementUnreadState: closure_128_0.body });
   return closure_128_0.body;

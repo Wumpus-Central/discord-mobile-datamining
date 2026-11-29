@@ -1,6 +1,6 @@
-// === Module 10094: ApplicationCommandChoiceUtils ===
+// === Module 10095: ApplicationCommandChoiceUtils ===
 
-// Module 10094 (ApplicationCommandChoiceUtils)
+// Module 10095 (ApplicationCommandChoiceUtils)
 import ApplicationCommandAutocompleteStore from "ApplicationCommandAutocompleteStore" /* 8182 */;
 
 const ApplicationCommandConstants = fn(7073);

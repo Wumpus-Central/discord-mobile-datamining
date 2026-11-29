@@ -1,6 +1,6 @@
-// === Module 11167: WishlistItemCardBase ===
+// === Module 11168: WishlistItemCardBase ===
 
-// Module 11167 (WishlistItemCardBase)
+// Module 11168 (WishlistItemCardBase)
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1112 */;
 import GlobalUtils from "GlobalUtils" /* 1255 */;
@@ -11,9 +11,9 @@ import LockIcon from "LockIcon" /* 7161 */;
 import CheckmarkLargeBoldIcon from "CheckmarkLargeBoldIcon" /* 8709 */;
 import IndicatorDot from "IndicatorDot" /* 9457 */;
 import useUserProfileColors from "useUserProfileColors" /* 9490 */;
-import useWishlistHooks from "useWishlistHooks" /* 11116 */;
-import WishlistShopUnpublishUtils from "WishlistShopUnpublishUtils" /* 11168 */;
-import WishlistShopUnpublishLabelDefault from "WishlistShopUnpublishLabel" /* 11169 */;
+import useWishlistHooks from "useWishlistHooks" /* 11117 */;
+import WishlistShopUnpublishUtils from "WishlistShopUnpublishUtils" /* 11169 */;
+import WishlistShopUnpublishLabelDefault from "WishlistShopUnpublishLabel" /* 11170 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
@@ -27,7 +27,7 @@ function SourceIcon(toastText) {
     accessible: false,
     accessibilityElementsHidden: true,
     importantForAccessibility: "no-hide-descendants",
-    children: closure_5(toastText(9789).HeartIcon, { color: nativeDefault.colors.INTERACTIVE_ICON_DEFAULT, size: "md" })
+    children: closure_5(toastText(9790).HeartIcon, { color: nativeDefault.colors.INTERACTIVE_ICON_DEFAULT, size: "md" })
   };
   return closure_5(closure_3, obj);
 }

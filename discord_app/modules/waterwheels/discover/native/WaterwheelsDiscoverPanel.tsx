@@ -1,11 +1,11 @@
-// === Module 18015: WaterwheelsDiscoverPanel ===
+// === Module 18023: WaterwheelsDiscoverPanel ===
 
-// Module 18015 (WaterwheelsDiscoverPanel)
+// Module 18023 (WaterwheelsDiscoverPanel)
 import nativeDefault from "native" /* 575 */;
 import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5257 */;
 import WaterwheelsCardTypes from "WaterwheelsCardTypes" /* 8933 */;
-import WaterwheelsDiscoverCardDefault from "WaterwheelsDiscoverCard" /* 18034 */;
-import WaterwheelsDiscoverNavigation from "WaterwheelsDiscoverNavigation" /* 18042 */;
+import WaterwheelsDiscoverCardDefault from "WaterwheelsDiscoverCard" /* 18042 */;
+import WaterwheelsDiscoverNavigation from "WaterwheelsDiscoverNavigation" /* 18050 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
@@ -49,7 +49,7 @@ function WaterwheelsDiscoverFeed(enabled) {
   }, []);
   let obj = require("useYouBarTotalHeight");
   let waterwheelsActions = require("useWaterwheelsActions").useWaterwheelsActions(callback);
-  let tmp10 = joiningGuildIds(18019)(enabled);
+  let tmp10 = joiningGuildIds(18027)(enabled);
   ({ snapshot, entries } = tmp10);
   ({ status, retry } = tmp10);
   items = [entries];
@@ -72,7 +72,7 @@ function WaterwheelsDiscoverFeed(enabled) {
   }, items);
   const items1 = [joiningGuildIds, memo];
   const memo1 = memo.useMemo(() => ({ joiningGuildIds, serverRunStartKeys: memo }), items1);
-  const tmp13 = joiningGuildIds(18026)(snapshot.loadId, entries);
+  const tmp13 = joiningGuildIds(18034)(snapshot.loadId, entries);
   const trackAction = tmp13.trackAction;
   ({ visible, viewabilityConfigCallbackPairs } = tmp13);
   let obj2 = require("useWaterwheelsActions");
@@ -88,7 +88,7 @@ function WaterwheelsDiscoverFeed(enabled) {
         const obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "HermesInternal", done: null };
+        return { value: "JSON", done: "JSON" };
       }
     } else {
       try {
@@ -140,7 +140,7 @@ function WaterwheelsDiscoverFeed(enabled) {
             closure_131_1.dispose();
           }
           c8 = 3;
-          return { value: "HermesInternal", done: null };
+          return { value: "JSON", done: "JSON" };
         }
         v3 = 3;
         let onJoinSettled;
@@ -201,10 +201,10 @@ function WaterwheelsDiscoverFeed(enabled) {
             callback1(closure_0, type, arg1);
           }
       };
-      obj5.footerAction = closure_1_10(closure_0(18034).ServerActionButton, obj8);
-      obj3.content = closure_1_10(first(18029), obj5);
+      obj5.footerAction = closure_1_10(closure_0(18042).ServerActionButton, obj8);
+      obj3.content = closure_1_10(first(18037), obj5);
       obj2.showActionSheet(obj3);
-      const tmp10 = first(18029);
+      const tmp10 = first(18037);
     } catch (err) {
     }
   }, items3);
@@ -224,7 +224,7 @@ function WaterwheelsDiscoverFeed(enabled) {
     const items6 = [tmp.feed, memo2.contentContainer];
     obj4.style = items6;
     let obj5 = { status, onRetry: retry, retryAfterAt: snapshot.retryAfterAt };
-    obj4.children = closure_10(tmp9(18041), obj5);
+    obj4.children = closure_10(tmp9(18049), obj5);
     let obj6 = obj4;
   } else {
     obj6 = { style: tmp.feed, children: null };
@@ -232,7 +232,7 @@ function WaterwheelsDiscoverFeed(enabled) {
     let tmp19Result;
     if ("error" === snapshot.status) {
       const obj13 = { onRetry: retry, retryAfterAt: snapshot.retryAfterAt };
-      tmp19Result = closure_10(tmp2(18041).WaterwheelsDiscoverRefreshError, obj13);
+      tmp19Result = closure_10(tmp2(18049).WaterwheelsDiscoverRefreshError, obj13);
     }
     obj7.ListHeaderComponent = tmp19Result;
     ({ contentContainer: obj8.contentContainerStyle, scrollIndicator: obj8.scrollIndicatorInsets } = memo2);
@@ -291,12 +291,12 @@ export default function WaterwheelsDiscoverPanel(style) {
   const tmp7 = gateReady;
   if (waterwheelsDiscoverEnabled) {
     const obj4 = { style: tmp.content, children: null };
-    const items2 = [closure_10(tmp7(18044), {}), ];
+    const items2 = [closure_10(tmp7(18052), {}), ];
     const obj5 = { enabled: waterwheelsDiscoverEnabled };
     items2[1] = closure_10(WaterwheelsDiscoverFeed, obj5, stateFromStoresObject.userId);
     obj4.children = items2;
     tmp9 = closure_11(View, obj4);
   }
   obj3.children = tmp9;
-  return closure_10(gateReady(17785), obj3);
+  return closure_10(gateReady(17793), obj3);
 };

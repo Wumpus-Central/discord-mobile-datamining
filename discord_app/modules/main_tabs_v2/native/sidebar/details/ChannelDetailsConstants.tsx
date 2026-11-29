@@ -1,6 +1,6 @@
-// === Module 11410: ChannelDetailsConstants ===
+// === Module 11411: ChannelDetailsConstants ===
 
-// Module 11410 (ChannelDetailsConstants)
+// Module 11411 (ChannelDetailsConstants)
 import SearchConstants from "SearchConstants" /* 9020 */;
 import size from "module_2" /* 2 */;
 

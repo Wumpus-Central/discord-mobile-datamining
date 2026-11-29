@@ -1,6 +1,6 @@
-// === Module 19997: IntegrationSettingsConstants ===
+// === Module 20006: IntegrationSettingsConstants ===
 
-// Module 19997 (IntegrationSettingsConstants)
+// Module 20006 (IntegrationSettingsConstants)
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/integration_settings/IntegrationSettingsConstants.tsx");

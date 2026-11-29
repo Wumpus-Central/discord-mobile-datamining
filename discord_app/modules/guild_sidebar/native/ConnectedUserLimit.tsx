@@ -1,8 +1,8 @@
-// === Module 17854: ConnectedUserLimit ===
+// === Module 17862: ConnectedUserLimit ===
 
-// Module 17854 (ConnectedUserLimit)
+// Module 17862 (ConnectedUserLimit)
 import useChannelVideoLimitDefault from "useChannelVideoLimit" /* 8640 */;
-import VoiceChannelUserLimitDefault from "VoiceChannelUserLimit" /* 17855 */;
+import VoiceChannelUserLimitDefault from "VoiceChannelUserLimit" /* 17863 */;
 import noop from "module_19" /* 19 */;
 
 const jsx = fn(21).jsx;

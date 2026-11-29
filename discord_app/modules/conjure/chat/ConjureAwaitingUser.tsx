@@ -1,6 +1,6 @@
-// === Module 18735: chat/ConjureAwaitingUser ===
+// === Module 18743: chat/ConjureAwaitingUser ===
 
-// Module 18735 (chat/ConjureAwaitingUser)
+// Module 18743 (chat/ConjureAwaitingUser)
 import conjureChatTurns from "conjureChatTurns" /* 7660 */;
 import size from "module_2" /* 2 */;
 

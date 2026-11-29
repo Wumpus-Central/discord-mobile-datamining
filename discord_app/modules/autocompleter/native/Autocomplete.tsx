@@ -1,6 +1,6 @@
-// === Module 13359: Autocomplete ===
+// === Module 13360: Autocomplete ===
 
-// Module 13359 (Autocomplete)
+// Module 13360 (Autocomplete)
 import applyDefault from "apply" /* 12 */;
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1112 */;
@@ -17,11 +17,11 @@ import utils_ChannelUtils from "utils/ChannelUtils" /* 7096 */;
 import UnknownGameIcon from "UnknownGameIcon" /* 8058 */;
 import Form from "Form" /* 8088 */;
 import _modDef8837 from "module_8837" /* 8837 */;
-import StickerDefault from "Sticker" /* 10682 */;
-import StickersHooks from "StickersHooks" /* 10831 */;
-import ChannelAutocompleteEmojiUpsellDefault from "ChannelAutocompleteEmojiUpsell" /* 13360 */;
-import GameSearchRowExperimentDefault from "GameSearchRowExperiment" /* 13361 */;
-import GamePlatformBadgeRowDefault from "GamePlatformBadgeRow" /* 13362 */;
+import StickerDefault from "Sticker" /* 10683 */;
+import StickersHooks from "StickersHooks" /* 10832 */;
+import ChannelAutocompleteEmojiUpsellDefault from "ChannelAutocompleteEmojiUpsell" /* 13361 */;
+import GameSearchRowExperimentDefault from "GameSearchRowExperiment" /* 13362 */;
+import GamePlatformBadgeRowDefault from "GamePlatformBadgeRow" /* 13363 */;
 import noop from "module_19" /* 19 */;
 import GuildStore from "GuildStore" /* 4914 */;
 import RelationshipStore from "RelationshipStore" /* 4985 */;
@@ -38,8 +38,8 @@ const Constants = fn(1071);
 const jsxProd = fn(21);
 ({ jsx: closure_9, jsxs: closure_10 } = jsxProd);
 const createStyles = fn(5043);
-let obj2 = { row: { height: fn(10791).AUTOCOMPLETE_ROW_HEIGHT, paddingVertical: 0, backgroundColor: nativeDefault.colors.BACKGROUND_SURFACE_HIGH }, leading: null, trailing: null, username: null, emoji: null, emojiImage: null, emojiText: null, stickerContainer: null, commandChoiceLoadingContainer: null, commandChoiceLoadingItem: null, autocompleteIcon: null, gameIcon: null, gameIconBackground: null, labelRow: null };
-let obj3 = { height: fn(10791).AUTOCOMPLETE_ROW_HEIGHT, paddingVertical: 0, backgroundColor: nativeDefault.colors.BACKGROUND_SURFACE_HIGH };
+let obj2 = { row: { height: fn(10792).AUTOCOMPLETE_ROW_HEIGHT, paddingVertical: 0, backgroundColor: nativeDefault.colors.BACKGROUND_SURFACE_HIGH }, leading: null, trailing: null, username: null, emoji: null, emojiImage: null, emojiText: null, stickerContainer: null, commandChoiceLoadingContainer: null, commandChoiceLoadingItem: null, autocompleteIcon: null, gameIcon: null, gameIconBackground: null, labelRow: null };
+let obj3 = { height: fn(10792).AUTOCOMPLETE_ROW_HEIGHT, paddingVertical: 0, backgroundColor: nativeDefault.colors.BACKGROUND_SURFACE_HIGH };
 obj2.leading = { fontSize: 16, color: nativeDefault.colors.INTERACTIVE_TEXT_ACTIVE, fontFamily: Fonts.PRIMARY_SEMIBOLD };
 let obj4 = { fontSize: 16, color: nativeDefault.colors.INTERACTIVE_TEXT_ACTIVE, fontFamily: Fonts.PRIMARY_SEMIBOLD };
 obj2.trailing = { fontSize: 14, color: nativeDefault.colors.TEXT_MUTED };

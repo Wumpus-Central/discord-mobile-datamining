@@ -1,6 +1,6 @@
-// === Module 10061: ThreadCreationHooks ===
+// === Module 10062: ThreadCreationHooks ===
 
-// Module 10061 (ThreadCreationHooks)
+// Module 10062 (ThreadCreationHooks)
 import HTTPUtils from "HTTPUtils" /* 1285 */;
 import ThreadHooks from "ThreadHooks" /* 7628 */;
 import MessageParserDefault from "MessageParser" /* 8345 */;
@@ -461,7 +461,7 @@ export function useCreateThreadCommon(parentChannel) {
           let obj2 = { value, done: true };
           return obj2;
         } else {
-          return { value: "HermesInternal", done: null };
+          return { value: "JSON", done: "JSON" };
         }
       } else {
         try {
@@ -578,7 +578,7 @@ export function useCreateThreadCommon(parentChannel) {
             }
             parentMessageId(threadSettings[20]).clearAll(closure_0.id, DraftType.FirstThreadMessage);
             c7 = 3;
-            return { value: "HermesInternal", done: null };
+            return { value: "JSON", done: "JSON" };
           }
         } catch (tmp42) {
           c7 = tmp;
@@ -635,7 +635,7 @@ export function useCreateForumPostCommon(parentChannel) {
           const obj6 = { value, done: true };
           return obj6;
         } else {
-          return { value: "HermesInternal", done: null };
+          return { value: "JSON", done: "JSON" };
         }
       } else {
         try {

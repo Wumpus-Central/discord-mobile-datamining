@@ -1,9 +1,9 @@
-// === Module 14190: GameProfileSummary ===
+// === Module 14191: GameProfileSummary ===
 
-// Module 14190 (GameProfileSummary)
+// Module 14191 (GameProfileSummary)
 import GameProfileAnalyticUtils from "GameProfileAnalyticUtils" /* 8755 */;
-import findTextStart from "findTextStart" /* 9951 */;
-import GameProfileSummaryUtils from "GameProfileSummaryUtils" /* 14192 */;
+import findTextStart from "findTextStart" /* 9952 */;
+import GameProfileSummaryUtils from "GameProfileSummaryUtils" /* 14193 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
 

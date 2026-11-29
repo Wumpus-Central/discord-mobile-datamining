@@ -1,6 +1,6 @@
-// === Module 17933: handleFavoritesGuildAddSuggestedChannel ===
+// === Module 17941: handleFavoritesGuildAddSuggestedChannel ===
 
-// Module 17933 (handleFavoritesGuildAddSuggestedChannel)
+// Module 17941 (handleFavoritesGuildAddSuggestedChannel)
 import formatResults from "formatResults" /* 8946 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 
@@ -16,7 +16,7 @@ let closure_3 = async function _handleFavoritesGuildAddSuggestedChannel(arg0) {
       const obj3 = { value, done: true };
       return obj3;
     } else {
-      return { value: "HermesInternal", done: null };
+      return { value: "JSON", done: "JSON" };
     }
   } else {
     try {
@@ -70,7 +70,7 @@ let closure_3 = async function _handleFavoritesGuildAddSuggestedChannel(arg0) {
           return obj;
         }
         c4 = 3;
-        return { value: "HermesInternal", done: null };
+        return { value: "JSON", done: "JSON" };
       }
     } catch (tmp18) {
       c4 = tmp;

@@ -1,8 +1,8 @@
-// === Module 13818: useCreateGameInvitePost ===
+// === Module 13819: useCreateGameInvitePost ===
 
-// Module 13818 (useCreateGameInvitePost)
-import getCurrentUserPresenceActivityDefault from "getCurrentUserPresenceActivity" /* 12295 */;
-import GameInvitesChannelUtils from "GameInvitesChannelUtils" /* 12471 */;
+// Module 13819 (useCreateGameInvitePost)
+import getCurrentUserPresenceActivityDefault from "getCurrentUserPresenceActivity" /* 12296 */;
+import GameInvitesChannelUtils from "GameInvitesChannelUtils" /* 12472 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
@@ -129,7 +129,7 @@ export function useCreateGameInvitePost(parentChannel) {
         const obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "HermesInternal", done: null };
+        return { value: "JSON", done: "JSON" };
       }
     } else {
       try {

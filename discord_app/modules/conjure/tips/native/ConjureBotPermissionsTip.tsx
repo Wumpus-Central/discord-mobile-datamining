@@ -1,16 +1,16 @@
-// === Module 18687: ConjureBotPermissionsTip ===
+// === Module 18695: ConjureBotPermissionsTip ===
 
-// Module 18687 (ConjureBotPermissionsTip)
+// Module 18695 (ConjureBotPermissionsTip)
 import _modDef4245 from "module_4245" /* 4245 */;
-import ConjureTipHintDefault from "ConjureTipHint" /* 18688 */;
+import ConjureTipHintDefault from "ConjureTipHint" /* 18696 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import noop from "module_19" /* 19 */;
 
 const require = fn;
 function BotPermissionsHint(projectId) {
   projectId = projectId.projectId;
-  dependencyMap = noop.useContext(projectId(11469).ConjurePublishActionContext);
-  let obj = { icon: projectId(10079).ShieldIcon, children: null };
+  dependencyMap = noop.useContext(projectId(11471).ConjurePublishActionContext);
+  let obj = { icon: projectId(10080).ShieldIcon, children: null };
   const intl = projectId(1112).intl;
   const obj2 = { onReview: null };
   importDefault = asyncGeneratorStep(async () => {
@@ -24,7 +24,7 @@ function BotPermissionsHint(projectId) {
         const obj3 = { value, done: true };
         return obj3;
       } else {
-        return { value: "HermesInternal", done: null };
+        return { value: "JSON", done: "JSON" };
       }
     } else {
       try {
@@ -52,7 +52,7 @@ function BotPermissionsHint(projectId) {
           return obj;
         }
         v3 = 3;
-        return { value: "HermesInternal", done: null };
+        return { value: "JSON", done: "JSON" };
       } catch (tmp10) {
         v3 = tmp;
         throw tmp10;
@@ -70,11 +70,11 @@ function BotPermissionsHint(projectId) {
     return applyArgumentsResult;
   };
   obj.children = intl.format(_modDef4245["0S9HY8"], obj2);
-  return jsx(ConjureTipHintDefault, { icon: projectId(10079).ShieldIcon, children: null });
+  return jsx(ConjureTipHintDefault, { icon: projectId(10080).ShieldIcon, children: null });
 }
 const jsx = fn(21).jsx;
 let obj = {};
-const merged = Object.assign(fn(18692).CONJURE_BOT_PERMISSIONS_TIP_BASE);
+const merged = Object.assign(fn(18700).CONJURE_BOT_PERMISSIONS_TIP_BASE);
 obj.render = function render(arg0, context) {
   return <BotPermissionsHint projectId={context.context.projectId} />;
 };

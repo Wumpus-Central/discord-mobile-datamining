@@ -1,11 +1,11 @@
-// === Module 11627: OrbBadgeCollectedModal ===
+// === Module 11629: OrbBadgeCollectedModal ===
 
-// Module 11627 (OrbBadgeCollectedModal)
+// Module 11629 (OrbBadgeCollectedModal)
 import nativeDefault from "native" /* 575 */;
 import ModalActionCreatorsDefault from "ModalActionCreators" /* 6130 */;
 import NavigatorHeader from "NavigatorHeader" /* 7191 */;
 import BalanceWidgetPill from "BalanceWidgetPill" /* 9444 */;
-import _mod11257 from "module_11257" /* 11257 */;
+import _mod11258 from "module_11258" /* 11258 */;
 import noop from "module_19" /* 19 */;
 import AccessibilityStore from "AccessibilityStore" /* 5044 */;
 
@@ -50,7 +50,7 @@ function OrbBadgeCollectedRootScreen(modalKey) {
   const obj8 = { source: null, style: null };
   const obj9 = { uri: null };
   const obj = modalKey(504);
-  obj9.uri = tmp12(11235);
+  obj9.uri = tmp12(11236);
   obj8.source = obj9;
   obj8.style = tmp.orbBadge;
   const items4 = [tmp13(tmp12(5730), obj8), ];
@@ -129,7 +129,7 @@ export default function OrbBadgeCollectedModal(arg0) {
           return timestampProducer(NavigatorHeader.getHeaderCloseButton(() => onPressViewBadge(orbBalancePriorToPurchase[7]).popWithKey(closure_0)), { tintColor: "white" });
         },
         headerRight() {
-          return timestampProducer(BalanceWidgetPill.BalanceWidgetPill, { initialRenderedBalance: orbBalancePriorToPurchase, balance: _mod11257.useFetchVirtualCurrencyBalance().balance });
+          return timestampProducer(BalanceWidgetPill.BalanceWidgetPill, { initialRenderedBalance: orbBalancePriorToPurchase, balance: _mod11258.useFetchVirtualCurrencyBalance().balance });
         },
         title: ""
       }

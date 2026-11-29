@@ -1,7 +1,7 @@
-// === Module 13496: guildTheme ===
+// === Module 13497: guildTheme ===
 
-// Module 13496 (guildTheme)
-import usePowerupActiveStatusDefault from "usePowerupActiveStatus" /* 13497 */;
+// Module 13497 (guildTheme)
+import usePowerupActiveStatusDefault from "usePowerupActiveStatus" /* 13498 */;
 import GuildPowerupsStore from "GuildPowerupsStore" /* 8297 */;
 
 const require = globalThis.__r;

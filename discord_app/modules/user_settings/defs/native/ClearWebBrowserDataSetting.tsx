@@ -1,6 +1,6 @@
-// === Module 17100: ClearWebBrowserDataSetting ===
+// === Module 17108: ClearWebBrowserDataSetting ===
 
-// Module 17100 (ClearWebBrowserDataSetting)
+// Module 17108 (ClearWebBrowserDataSetting)
 import ConstantsIOS from "ConstantsIOS" /* 1091 */;
 import util from "util" /* 1112 */;
 import PlatformUtils from "PlatformUtils" /* 1379 */;
@@ -8,7 +8,7 @@ import BrowserManager from "BrowserManager" /* 5754 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 
 require = fn;
-const SettingBuilders = fn(11970);
+const SettingBuilders = fn(11972);
 const pressable = SettingBuilders.createPressable({
   useTitle() {
     const intl = util.intl;
@@ -35,7 +35,7 @@ const pressable = SettingBuilders.createPressable({
           const obj3 = { value, done: true };
           return obj3;
         } else {
-          return { value: "HermesInternal", done: null };
+          return { value: "JSON", done: "JSON" };
         }
       } else {
         try {
@@ -67,7 +67,7 @@ const pressable = SettingBuilders.createPressable({
             obj7.text = intl.string(tmp4(1112).t["zaEQz+"]);
             v1(5725).open("web-browser-data-cleared", obj7);
             dependencyMap = 3;
-            return { value: "HermesInternal", done: null };
+            return { value: "JSON", done: "JSON" };
           }
         } catch (tmp7) {
           dependencyMap = tmp;

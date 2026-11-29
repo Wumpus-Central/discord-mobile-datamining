@@ -13,8 +13,8 @@ import UserSettings from "UserSettings" /* 4868 */;
 import StreamKeyUtils from "StreamKeyUtils" /* 6816 */;
 import AndroidStopAndPauseVideoExperimentDefault from "AndroidStopAndPauseVideoExperiment" /* 8419 */;
 import StreamActionCreators from "StreamActionCreators" /* 8420 */;
-import PushNotificationDefault from "PushNotification" /* 10278 */;
-import useScreenshareUtils from "useScreenshareUtils" /* 10355 */;
+import PushNotificationDefault from "PushNotification" /* 10279 */;
+import useScreenshareUtils from "useScreenshareUtils" /* 10356 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import ApplicationStreamingStore from "ApplicationStreamingStore" /* 6813 */;
 import ChannelStore from "ChannelStore" /* 4892 */;
@@ -48,7 +48,7 @@ let closure_18 = async function _handleThumbnailUpload() {
         const obj3 = { value, done: true };
         return obj3;
       } else {
-        return { value: "HermesInternal", done: null };
+        return { value: "JSON", done: "JSON" };
       }
     } else {
       try {

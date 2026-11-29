@@ -1,17 +1,17 @@
-// === Module 12392: ExperimentEmbed ===
+// === Module 12393: ExperimentEmbed ===
 
-// Module 12392 (ExperimentEmbed)
+// Module 12393 (ExperimentEmbed)
 import ExperimentEmbedUtils from "ExperimentEmbedUtils" /* 5767 */;
 import ExperimentDevToolsUtils from "ExperimentDevToolsUtils" /* 5770 */;
 import renderer_EmbedUtils from "renderer/EmbedUtils" /* 8822 */;
-import useCodedLinksExperimentEmbeds from "useCodedLinksExperimentEmbeds" /* 11983 */;
-import useLegacyExperiments from "useLegacyExperiments" /* 11984 */;
-import useApexExperiments from "useApexExperiments" /* 11985 */;
-import getEmbedThemeColorsDefault from "getEmbedThemeColors" /* 12393 */;
-import _modDef12394 from "module_12394" /* 12394 */;
+import useCodedLinksExperimentEmbeds from "useCodedLinksExperimentEmbeds" /* 11985 */;
+import useLegacyExperiments from "useLegacyExperiments" /* 11986 */;
+import useApexExperiments from "useApexExperiments" /* 11987 */;
+import getEmbedThemeColorsDefault from "getEmbedThemeColors" /* 12394 */;
 import _modDef12395 from "module_12395" /* 12395 */;
-import useExperimentAssignments from "useExperimentAssignments" /* 12396 */;
-import _modDef12397 from "module_12397" /* 12397 */;
+import _modDef12396 from "module_12396" /* 12396 */;
+import useExperimentAssignments from "useExperimentAssignments" /* 12397 */;
+import _modDef12398 from "module_12398" /* 12398 */;
 import noop from "module_19" /* 19 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
 
@@ -169,7 +169,7 @@ export function createExperimentEmbed(url, theme) {
         obj5.titleColor = colors.titleColor;
         obj5.subtitle = label;
         obj5.subtitleColor = colors.subtitleColor;
-        obj5.thumbnailUrl = renderer_EmbedUtils.getAssetUriForEmbed(_modDef12397);
+        obj5.thumbnailUrl = renderer_EmbedUtils.getAssetUriForEmbed(_modDef12398);
         obj5.thumbnailBackgroundColor = colors.backgroundColor;
         obj5.acceptLabelColor = null != tmp12 && null != iter && tmp12.variantId === iter.value ? colors.clearLabelRedColor : colors.acceptLabelGreenColor;
         obj5.acceptLabelBackgroundColor = null != tmp12 && null != iter && tmp12.variantId === iter.value ? colors.clearLabelRedBackgroundColor : colors.acceptLabelGreenBackgroundColor;
@@ -198,7 +198,7 @@ export function createExperimentEmbed(url, theme) {
         }
         obj6.subtitle = combined1;
         obj6.subtitleColor = colors.subtitleColor;
-        obj6.thumbnailUrl = renderer_EmbedUtils.getAssetUriForEmbed(_modDef12397);
+        obj6.thumbnailUrl = renderer_EmbedUtils.getAssetUriForEmbed(_modDef12398);
         ({ backgroundColor: obj13.thumbnailBackgroundColor, acceptLabelGreenColor: obj13.acceptLabelColor, acceptLabelGreenBackgroundColor: obj13.acceptLabelBackgroundColor } = colors);
         obj6.acceptLabelText = "View Experiment Details";
         obj6.embedCanBeTapped = true;
@@ -222,9 +222,9 @@ export function createExperimentEmbed(url, theme) {
   obj7.bodyText = "This client is missing this experiment. You may need to open the surface where the experiment is used first.";
   obj7.bodyTextColor = colors.bodyTextColor;
   if (tmp4Result10.isThemeDark(theme)) {
-    let tmpResult = _modDef12394;
+    let tmpResult = _modDef12395;
   } else {
-    tmpResult = _modDef12395;
+    tmpResult = _modDef12396;
   }
   obj7.thumbnailUrl = Image.resolveAssetSource(tmpResult).uri;
   obj7.thumbnailBackgroundColor = colors.thumbnailBackgroundColor;

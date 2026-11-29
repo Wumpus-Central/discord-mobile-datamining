@@ -1,11 +1,11 @@
-// === Module 14400: NewThreadSystemMessage ===
+// === Module 14401: NewThreadSystemMessage ===
 
-// Module 14400 (NewThreadSystemMessage)
+// Module 14401 (NewThreadSystemMessage)
 import util from "util" /* 1112 */;
 import useChannelName from "useChannelName" /* 5659 */;
-import useAuthorWithProcessedColor from "useAuthorWithProcessedColor" /* 12008 */;
-import formatUsernameOnClickDefault from "formatUsernameOnClick" /* 14379 */;
-import createCommonMessageDefault from "createCommonMessage" /* 14380 */;
+import useAuthorWithProcessedColor from "useAuthorWithProcessedColor" /* 12010 */;
+import formatUsernameOnClickDefault from "formatUsernameOnClick" /* 14380 */;
+import createCommonMessageDefault from "createCommonMessage" /* 14381 */;
 import ChannelStore from "ChannelStore" /* 4892 */;
 import RelationshipStore from "RelationshipStore" /* 4985 */;
 import UserStore from "UserStore" /* 1387 */;
