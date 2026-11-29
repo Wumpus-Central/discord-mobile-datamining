@@ -1,28 +1,15 @@
 // _runtime/metro/20192__.js
-import _mod625 from "00625__.js";
-import _mod20193 from "20193__.js";
-import stringToArray from "../20194_stringToArray.js";
-import castSlice from "../20197_castSlice.js";
+import arrayReduce from "../05936_arrayReduce.js";
+import words from "../20193_words.js";
+import deburr from "../20197_deburr.js";
 
-export default function createCaseFirst(arg0) {
+let closure_2 = RegExp("['\u2019]", "g");
+
+export default function createCompounder(arg0) {
   closure_0 = arg0;
   return (arg0) => {
-    const str = _mod625(arg0);
-    let tmp3;
-    if (_mod20193(str)) {
-      tmp3 = stringToArray(str);
-    }
-    if (tmp3) {
-      let first = tmp3[0];
-    } else {
-      first = str.charAt(0);
-    }
-    if (tmp3) {
-      let joined = castSlice(tmp3, 1).join("");
-      const obj = castSlice(tmp3, 1);
-    } else {
-      joined = str.slice(1);
-    }
-    return first[closure_0]() + joined;
+    const tmp = arrayReduce;
+    const tmp2 = words;
+    return tmp(tmp2(deburr(arg0).replace(closure_2, "")), closure_0, "");
   };
 }

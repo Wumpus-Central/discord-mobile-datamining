@@ -6,8 +6,8 @@ export default registerAsset.registerAsset({
   httpServerLocation: "/assets/modules/guild_scheduled_events/native/images",
   width: 24,
   height: 24,
-  scales: [1, 2, 3],
-  hash: "60c832d89b9f9ddf8ba9ba1f90955760",
+  scales: [2, 3],
+  hash: "3eb1fefaa96739a5d635ae21a5cb2a48",
   name: "ic-location",
   type: "png",
 });

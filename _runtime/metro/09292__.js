@@ -15,7 +15,7 @@ let closure_0 = asyncGeneratorStep(async (arg0) => {
       const obj2 = { value, done: true };
       return obj2;
     } else {
-      return { value: "HermesInternal", done: null };
+      return { value: "JSON", done: "JSON" };
     }
   } else {
     try {
@@ -35,7 +35,7 @@ let closure_0 = asyncGeneratorStep(async (arg0) => {
           sku = closure_0.sku;
           c5 = 1;
           c6 = 1;
-          return { value: "Path", done: true };
+          return { value: "formatToPlainString", done: true };
         }
       } else if (1 === tmp5) {
         if (arg0 === 1) {
@@ -83,7 +83,7 @@ let closure_129_0 = asyncGeneratorStep(async (arg0) => {
       const obj2 = { value, done: true };
       return obj2;
     } else {
-      return { value: "HermesInternal", done: null };
+      return { value: "JSON", done: "JSON" };
     }
   } else {
     try {
@@ -108,7 +108,7 @@ let closure_129_0 = asyncGeneratorStep(async (arg0) => {
           closure_129_6 = undefined;
           c2 = 1;
           c3 = 1;
-          return { value: "Path", done: true };
+          return { value: "formatToPlainString", done: true };
         }
       } else if (1 === tmp5) {
         if (arg0 === 1) {

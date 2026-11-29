@@ -6,8 +6,8 @@ export default registerAsset.registerAsset({
   httpServerLocation: "/assets/modules/stage_channels/native/images",
   width: 24,
   height: 24,
-  scales: [1, 2, 3],
-  hash: "c08dbe4e409a6c5d300d5c847a8685e2",
+  scales: [2, 3],
+  hash: "c2bfc9306d1cc8c28c176a420fdc88d3",
   name: "ic_stage_channel_24px",
   type: "png",
 });

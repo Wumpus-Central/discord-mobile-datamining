@@ -1,10 +1,6 @@
 // _runtime/metro/10706__.js
-import _mod10705 from "10705__.js";
+import _mod17 from "00017__.js";
 
-require = arg1;
-const dependencyMap = arg6;
+const TurboModuleRegistry = _mod17.TurboModuleRegistry;
 
-export function keepLocalCopy(arg0) {
-  const NativeDocumentPicker = _mod10705.NativeDocumentPicker;
-  return NativeDocumentPicker.keepLocalCopy(arg0);
-}
+export const NativeDocumentPicker = TurboModuleRegistry.getEnforcing("RNDocumentPicker");

@@ -17,11 +17,7 @@ export function useRiveFile(src, arg1) {
   let str2;
   let uri;
   let riveFile;
-  [tmp2, c1] = str2({
-    riveFile: "HermesInternal",
-    isLoading: null,
-    error: "VENMO_MOBILE_POLLING_TOKENIZATION_EXPIRED",
-  });
+  [tmp2, c1] = str2({ riveFile: "JSON", isLoading: null, error: "body-sm/medium" });
   items = [obj.referencedAssets];
   let tmp3 = riveFile(() => {
     const referencedAssets = obj.referencedAssets;
@@ -120,7 +116,7 @@ export function useRiveFile(src, arg1) {
           const obj2 = { value, done: true };
           return obj2;
         } else {
-          return { value: "HermesInternal", done: null };
+          return { value: "JSON", done: "JSON" };
         }
       } else {
         try {

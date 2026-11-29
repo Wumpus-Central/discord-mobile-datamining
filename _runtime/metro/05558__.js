@@ -228,13 +228,13 @@ export function useRecyclerViewController(recyclerViewManager, arg1, arg2, arg3)
             current.scrollToEnd(obj);
           }
         }, 0);
-        yield "HermesInternal";
+        yield "JSON";
         let obj4 = engagedIndices;
         if (engagedIndices === undefined) {
           obj4 = {};
         }
         animated = obj4.animated;
-        return "Path";
+        return "formatToPlainString";
       })();
       iter.next();
       return iter;
@@ -322,7 +322,7 @@ export function useRecyclerViewController(recyclerViewManager, arg1, arg2, arg3)
                     if (horizontal) {
                       num5 = 300;
                     }
-                    closure_2_7(/* F143030 */ function() { ... }, num5);
+                    closure_2_7(/* F143118 */ function() { ... }, num5);
                   } else {
                     throw new TypeError("Trying to call a non-function");
                   }
@@ -332,7 +332,7 @@ export function useRecyclerViewController(recyclerViewManager, arg1, arg2, arg3)
                   } else {
                     sum = bound + arg0 / 4 * (maxScrollOffset - bound);
                   }
-                  closure_2_11(sum, /* F143029 */ function() { ... });
+                  closure_2_11(sum, /* F143117 */ function() { ... });
                 }
               }
               function finishScrollToIndex() {

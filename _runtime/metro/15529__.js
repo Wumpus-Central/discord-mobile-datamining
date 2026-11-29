@@ -1,7 +1,8 @@
 // _runtime/metro/15529__.js
-import _mod15528 from "15528__.js";
+import _mod15512 from "15512__.js";
 
-export default (arr, arg1) => {
-  closure_0 = arg1;
-  return arr.sort((arg0, arg1) => _mod15528(arg0, arg1, closure_0));
+export default (arg0, arg1, arg2) => {
+  const obj = new _mod15512(arg0, arg2);
+  const tmp = new _mod15512(arg1, arg2);
+  return obj.compare(tmp) || obj.compareBuild(tmp);
 };

@@ -105,10 +105,10 @@ function pnpm_decayTs3(arg0, arg1) {
       callback,
       velocity: null,
       initialVelocity: 0,
-      current: "dispatch",
+      current: "fill",
       lastTimestamp: null,
-      startTimestamp: "ACTIVITY_USER_ACTION",
-      reduceMotion: null,
+      startTimestamp: true,
+      reduceMotion: "/assets/design/components/Icon/native/redesign/generated/images",
     };
     let num = obj.velocity;
     if (num == null) {

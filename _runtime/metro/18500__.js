@@ -7,7 +7,7 @@ export default registerAsset.registerAsset({
   width: 24,
   height: 24,
   scales: [2, 3],
-  hash: "3ef4b3974aa9916e2392a41f76914807",
-  name: "ImagePlusIcon",
+  hash: "ac89766a028c9f052b0262b6a3fded9f",
+  name: "BadgeIcon",
   type: "png",
 });

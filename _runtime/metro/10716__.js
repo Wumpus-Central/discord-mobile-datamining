@@ -6,8 +6,8 @@ export default registerAsset.registerAsset({
   httpServerLocation: "/assets/images/native/icons",
   width: 24,
   height: 32,
-  scales: [1, 2, 3],
-  hash: "127a752466784cf57691500bcfc955ae",
-  name: "ic_file_small_acrobat",
+  scales: [2, 3],
+  hash: "1014f7d349b1ba1c4bb3f422466328a7",
+  name: "ic_file_small_archive",
   type: "png",
 });

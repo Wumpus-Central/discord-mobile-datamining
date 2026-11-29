@@ -4,10 +4,10 @@ import registerAsset from "01118__.js";
 export default registerAsset.registerAsset({
   __packager_asset: true,
   httpServerLocation: "/assets/images/native",
-  width: 192.33333333333334,
-  height: 416,
-  scales: [3],
-  hash: "313fd6dabf823cbd5c0b9608bb8b54d4",
-  name: "invite-bg",
+  width: 48,
+  height: 48,
+  scales: [2, 3],
+  hash: "0406d1cf6b9925d8481e48401f2fcd5a",
+  name: "ic_invites_disabled",
   type: "png",
 });

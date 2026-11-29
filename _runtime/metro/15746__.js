@@ -1,25 +1,19 @@
 // _runtime/metro/15746__.js
-import module_15747_mod from "15747__.js";
+import _mod15744 from "15744__.js";
+import _mod15747 from "15747__.js";
+import _mod15749 from "15749__.js";
 
-const call = prototype.call;
-let module_15747 = module_15747_mod;
-if (module_15747) {
-  const bind = prototype.bind;
-  module_15747 = bind.bind(call, call);
-}
-if (!module_15747) {
-  module_15747 = (arg0) => {
-    closure_0 = arg0;
-    return () => {
-      const apply = call.apply;
-      if (typeof apply === "unknown") {
-        let applyArgumentsResult = HermesBuiltin.applyArguments(closure_0);
-      } else {
-        applyArgumentsResult = apply(closure_0, arguments);
-      }
-      return applyArgumentsResult;
-    };
+let fn = Object;
+let closure_3 = _mod15747("".split);
+if (_mod15744(() => !Object("z").propertyIsEnumerable(0))) {
+  fn = (arg0) => {
+    if ("String" === _mod15749(arg0)) {
+      let tmp2 = closure_3(arg0, "");
+    } else {
+      tmp2 = Object(arg0);
+    }
+    return tmp2;
   };
 }
 
-export default module_15747;
+export default fn;

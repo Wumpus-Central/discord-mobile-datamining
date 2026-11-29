@@ -269,7 +269,7 @@ let closure_8 = async function _instrumentStream(arg0) {
         const obj3 = { value, done: true };
         return obj3;
       } else {
-        return { value: "HermesInternal", done: null };
+        return { value: "JSON", done: "JSON" };
       }
     } else {
       try {
@@ -300,9 +300,9 @@ let closure_8 = async function _instrumentStream(arg0) {
                 responseId: "",
                 responseModel: "",
                 responseTimestamp: 0,
-                promptTokens: "r",
-                completionTokens: "__workletHash",
-                totalTokens: "action",
+                promptTokens: "isArray",
+                completionTokens: "assign",
+                totalTokens: "__packager_asset",
                 chatCompletionToolCalls: {},
                 responsesApiToolCalls: [],
               };
@@ -514,7 +514,7 @@ let closure_8 = async function _instrumentStream(arg0) {
                 }
                 closure_146_0.end();
                 c22 = 3;
-                return { value: "HermesInternal", done: null };
+                return { value: "JSON", done: "JSON" };
               }
             }
             break;

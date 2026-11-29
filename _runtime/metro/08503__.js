@@ -6,8 +6,8 @@ export default registerAsset.registerAsset({
   httpServerLocation: "/assets/images/native/icons",
   width: 16,
   height: 16,
-  scales: [1, 2, 3],
-  hash: "597f6d42c10c1b83f08e644762fab88e",
+  scales: [2, 3],
+  hash: "446a4ab02defc70651eca2ecc999b6b2",
   name: "ic_voice_channel_16px",
   type: "png",
 });

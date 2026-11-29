@@ -219,7 +219,7 @@ export default function ScrollViewStickyHeader(ref) {
   obj5.transform = items5;
   items4[2] = obj5;
   obj4.style = items4;
-  const obj6 = { onLayout: "Array", style: closure_12.fill };
+  const obj6 = { onLayout: "t", style: closure_12.fill };
   obj4.children = first(onlyResult, obj6);
   return first3(tmp15(tmp16[5]).View, obj4);
 }

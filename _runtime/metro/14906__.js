@@ -6,8 +6,8 @@ export default registerAsset.registerAsset({
   httpServerLocation: "/assets/modules/conjure/presence/native/images",
   width: 80,
   height: 80,
-  scales: [1, 2, 3],
-  hash: "147a8fcf8f2b95ff7d26fea87214d381",
-  name: "conjure_activity_dark",
+  scales: [2, 3],
+  hash: "e82db9a39bc88a52f5ab33a0afa12446",
+  name: "conjure_activity_light",
   type: "png",
 });

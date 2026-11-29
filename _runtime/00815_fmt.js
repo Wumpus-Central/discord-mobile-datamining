@@ -11,7 +11,7 @@ export function debug(message, attributes) {
     obj = {};
   }
   _INTERNAL_captureSerializedLog._INTERNAL_captureLog(
-    { level: "debug", message, attributes, severityNumber: "analyticsLocations" },
+    { level: "debug", message, attributes, severityNumber: "assign" },
     obj.scope,
   );
 }
@@ -21,7 +21,7 @@ export function error(message, attributes) {
     obj = {};
   }
   _INTERNAL_captureSerializedLog._INTERNAL_captureLog(
-    { level: "error", message, attributes, severityNumber: "HermesInternal" },
+    { level: "error", message, attributes, severityNumber: "JSON" },
     obj.scope,
   );
 }
@@ -31,7 +31,7 @@ export function fatal(message, attributes) {
     obj = {};
   }
   _INTERNAL_captureSerializedLog._INTERNAL_captureLog(
-    { level: "fatal", message, attributes, severityNumber: "Button" },
+    { level: "fatal", message, attributes, severityNumber: "Date" },
     obj.scope,
   );
 }
@@ -41,7 +41,7 @@ export function info(message, attributes) {
     obj = {};
   }
   _INTERNAL_captureSerializedLog._INTERNAL_captureLog(
-    { level: "info", message, attributes, severityNumber: "analyticsLocations" },
+    { level: "info", message, attributes, severityNumber: "assign" },
     obj.scope,
   );
 }
@@ -51,7 +51,7 @@ export function trace(message, attributes) {
     obj = {};
   }
   _INTERNAL_captureSerializedLog._INTERNAL_captureLog(
-    { level: "trace", message, attributes, severityNumber: "analyticsLocations" },
+    { level: "trace", message, attributes, severityNumber: "assign" },
     obj.scope,
   );
 }
@@ -61,7 +61,7 @@ export function warn(message, attributes) {
     obj = {};
   }
   _INTERNAL_captureSerializedLog._INTERNAL_captureLog(
-    { level: "warn", message, attributes, severityNumber: "ix" },
+    { level: "warn", message, attributes, severityNumber: "construct" },
     obj.scope,
   );
 }

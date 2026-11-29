@@ -1,46 +1,32 @@
 // _runtime/metro/15759__.js
-import _mod15739 from "15739__.js";
+import _mod15740 from "15740__.js";
+import _mod15744 from "15744__.js";
 import _mod15760 from "15760__.js";
 
-let tmp = _mod15739.process && _mod15739.process.versions;
-if (!tmp) {
-  tmp = _mod15739.Deno && _mod15739.Deno.version;
-  const tmp2 = _mod15739.Deno && _mod15739.Deno.version;
-}
-let str = tmp;
-if (tmp) {
-  str = tmp.v8;
-}
-let tmp3;
-if (str) {
-  const parts = str.split(".");
-  if (parts[0] <= 0) {
-    let num3 = +parts[0] + parts[1];
-  } else {
-    num3 = 1;
-  }
-  tmp3 = num3;
-  let tmp4 = parts;
-}
-let _module = !tmp3;
-if (!tmp3) {
-  _module = _mod15760;
-}
-if (_module) {
-  const match = _mod15760.match(/Edge\/(\d+)/);
-  let tmp8 = !match;
-  if (match) {
-    tmp8 = match[1] >= 74;
-  }
-  _module = tmp8;
-  tmp4 = match;
-}
-if (_module) {
-  _module = _mod15760.match(/Chrome\/(\d+)/);
-  tmp4 = _module;
-}
-if (_module) {
-  tmp3 = +tmp4[1];
+let prop = Object.getOwnPropertySymbols;
+if (prop) {
+  prop = !_mod15744(() => {
+    const SymbolResult = Symbol("symbol detection");
+    const StringResult = _mod15740.String(SymbolResult);
+    let tmp5 = !StringResult;
+    if (StringResult) {
+      const _Object = Object;
+      const _Symbol = Symbol;
+      tmp5 = !(Object(SymbolResult) instanceof Symbol);
+    }
+    if (!tmp5) {
+      const _Symbol2 = Symbol;
+      let tmp2Result = !sham;
+      if (!sham) {
+        tmp2Result = _mod15760;
+      }
+      if (tmp2Result) {
+        tmp2Result = _mod15760 < 41;
+      }
+      tmp5 = tmp2Result;
+    }
+    return tmp5;
+  });
 }
 
-export default tmp3;
+export default prop;

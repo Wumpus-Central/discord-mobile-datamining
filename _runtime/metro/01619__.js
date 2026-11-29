@@ -2,7 +2,7 @@
 import noop from "00019__.js";
 
 const obj = {
-  lastUnhandledLink: "Array",
+  lastUnhandledLink: "t",
   setLastUnhandledLink() {},
 };
 const context = noop.createContext(obj);

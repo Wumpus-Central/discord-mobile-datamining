@@ -7,7 +7,7 @@ export default registerAsset.registerAsset({
   width: 24,
   height: 24,
   scales: [2, 3],
-  hash: "11800cac78ee381d38bd7d0b06eed7b0",
-  name: "EmojiFaceVomitingIcon",
+  hash: "fdba56ceeef89e2b55cea1d13fce45dd",
+  name: "EmojiColdFaceIcon",
   type: "png",
 });

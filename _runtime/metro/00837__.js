@@ -235,7 +235,7 @@ let closure_6 = async function _instrumentAsyncIterableStream(arg0) {
         const obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "HermesInternal", done: null };
+        return { value: "JSON", done: "JSON" };
       }
     } else {
       try {
@@ -263,10 +263,10 @@ let closure_6 = async function _instrumentAsyncIterableStream(arg0) {
                 finishReasons: [],
                 responseId: "",
                 responseModel: "",
-                promptTokens: "r",
-                completionTokens: "__d",
-                cacheCreationInputTokens: "padding",
-                cacheReadInputTokens: "to",
+                promptTokens: "isArray",
+                completionTokens: "fill",
+                cacheCreationInputTokens: "space",
+                cacheReadInputTokens: "window",
                 toolCalls: [],
                 activeToolBlocks: {},
               };
@@ -481,7 +481,7 @@ let closure_6 = async function _instrumentAsyncIterableStream(arg0) {
                 }
                 closure_136_0.end();
                 c12 = 3;
-                return { value: "HermesInternal", done: null };
+                return { value: "JSON", done: "JSON" };
               }
             }
             break;
@@ -1172,10 +1172,10 @@ export function instrumentMessageStream(applyResult, arg1, flag) {
     finishReasons: [],
     responseId: "",
     responseModel: "",
-    promptTokens: "r",
-    completionTokens: "__d",
-    cacheCreationInputTokens: "padding",
-    cacheReadInputTokens: "to",
+    promptTokens: "isArray",
+    completionTokens: "fill",
+    cacheCreationInputTokens: "space",
+    cacheReadInputTokens: "window",
     toolCalls: [],
     activeToolBlocks: {},
   };

@@ -6,8 +6,8 @@ export default registerAsset.registerAsset({
   httpServerLocation: "/assets/images/native/icons",
   width: 24,
   height: 32,
-  scales: [1, 2, 3],
-  hash: "317510f9e9255b233aed4b094f163966",
-  name: "ic_file_small_document",
+  scales: [2, 3],
+  hash: "709efdb89c0d4988abf2043104306f18",
+  name: "ic_file_small_code",
   type: "png",
 });

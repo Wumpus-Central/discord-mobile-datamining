@@ -1,15 +1,12 @@
 // _runtime/metro/15802__.js
-import _mod15754 from "15754__.js";
-import sum from "../15761_sum.js";
+import _mod15740 from "15740__.js";
+import all from "15766__.js";
 
-let closure_2 = _mod15754("keys");
+let _moduleResult = all(_mod15740.WeakMap);
+if (_moduleResult) {
+  const _String = String;
+  _moduleResult = /native code/.test(String(_mod15740.WeakMap));
+  const obj = /native code/;
+}
 
-export default (arg0) => {
-  let tmp2 = closure_2[arg0];
-  if (!tmp2) {
-    const tmp5 = sum(arg0);
-    tmp[arg0] = tmp5;
-    tmp2 = tmp5;
-  }
-  return tmp2;
-};
+export default _moduleResult;

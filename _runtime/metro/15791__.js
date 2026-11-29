@@ -1,11 +1,12 @@
 // _runtime/metro/15791__.js
-import _mod15764 from "15764__.js";
+import _mod15789 from "15789__.js";
 
-export default (arg0) => {
-  if (_mod15764(arg0)) {
-    return arg0;
+export default (arg0, arg1) => {
+  const tmp = _mod15789(arg0);
+  if (tmp < 0) {
+    let tmp3 = max(tmp + arg1, 0);
   } else {
-    const tmp5 = new TypeError(String(arg0) + " is not an object");
-    throw tmp5;
+    tmp3 = min(tmp, arg1);
   }
+  return tmp3;
 };

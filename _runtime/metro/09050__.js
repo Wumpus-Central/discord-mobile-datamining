@@ -191,7 +191,7 @@ function SceneView(arg0) {
   const items1 = [null != previousDescriptor || null != context1, title];
   const memo1 = obj3.useMemo(() => {
     if (closure_5) {
-      const obj = { href: "Array", title };
+      const obj = { href: "t", title };
       return obj;
     }
   }, items1);

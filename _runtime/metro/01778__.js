@@ -94,7 +94,7 @@ export function normalizeCSSTransitionProperties(prevTransitionProperties) {
       }
     }
     if (flag) {
-      const obj3 = { specificProperties: "Array", settings };
+      const obj3 = { specificProperties: "t", settings };
       let tmp24 = obj3;
     } else {
       tmp24 = null;

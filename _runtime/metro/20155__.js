@@ -3,11 +3,11 @@ import registerAsset from "01118__.js";
 
 export default registerAsset.registerAsset({
   __packager_asset: true,
-  httpServerLocation: "/assets/images/native/empties",
-  width: 250,
-  height: 200,
+  httpServerLocation: "/assets/design/components/Illustration/native/redesign/generated/images",
+  width: 256,
+  height: 130,
   scales: [2, 3],
-  hash: "3c95b7ec7d2eb4c8fde35f37e918dd98",
-  name: "img_bans_empty_light",
+  hash: "5bbcc6438e9b5eafb60d2e7f478ed717",
+  name: "img_invite_empty_darker",
   type: "png",
 });

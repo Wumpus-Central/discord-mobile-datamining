@@ -4,7 +4,7 @@ import appendTransformPropsDefault from "../07954_appendTransformProps.js";
 import extractPropsDefault from "../07961_extractProps.js";
 import extractFontDefault from "../07968_extractFont.js";
 import _modDef7970 from "07970__.js";
-import _modDef8046 from "08046__.js";
+import pointDefault from "../08046_point.js";
 import _classCallCheck from "00041__classCallCheck.js";
 import _createClass from "00042__createClass.js";
 import _getPrototypeOf from "../00095__getPrototypeOf.js";
@@ -90,7 +90,7 @@ const entry = {
     tmp2Result.ref = this.refMethod;
     const obj3 = {};
     const merged2 = Object.assign(tmp2Result);
-    return jsx(_modDef8046, {});
+    return jsx(pointDefault, {});
   },
 };
 let items = [entry];

@@ -81,10 +81,10 @@ export function VirtualDetector(children) {
             viewTag: tmp,
             handlerTags,
             methods: tmp2.gesture.detectorCallbacks,
-            viewRef: "a",
-            userSelect: 0,
-            touchAction: 1,
-            enableContextMenu: 4,
+            viewRef: "Array",
+            userSelect: true,
+            touchAction: "/assets/modules/nuf/native/components/notification",
+            enableContextMenu: 226.5,
           };
           ({
             userSelect: obj.userSelect,

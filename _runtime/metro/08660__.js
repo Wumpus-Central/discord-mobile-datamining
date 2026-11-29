@@ -4,10 +4,10 @@ import registerAsset from "01118__.js";
 export default registerAsset.registerAsset({
   __packager_asset: true,
   httpServerLocation: "/assets/modules/voice_panel/native/images",
-  width: 13,
+  width: 12,
   height: 12,
-  scales: [1, 2, 3, 4],
-  hash: "815e22c11ceae8ad126964a943379a27",
+  scales: [2, 3, 4],
+  hash: "237d1cfe7e141ade8ba8f7849419cff7",
   name: "badconnection",
   type: "png",
 });

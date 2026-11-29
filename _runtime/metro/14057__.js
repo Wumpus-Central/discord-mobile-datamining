@@ -4,10 +4,10 @@ import registerAsset from "01118__.js";
 export default registerAsset.registerAsset({
   __packager_asset: true,
   httpServerLocation: "/assets/images/native/premium/logos",
-  width: 185,
+  width: 157.5,
   height: 32,
   scales: [2, 3],
-  hash: "dba969ce1008f0b8964b0d6bd348ad3e",
-  name: "img_logo_premium_tier_1_full",
+  hash: "36d9703e2de5395d486bc2216f1d5930",
+  name: "img_logo_premium_tier_0_full",
   type: "png",
 });

@@ -1,5 +1,5 @@
 // _runtime/metro/15545__.js
-import _mod15511 from "15511__.js";
+import _mod15512 from "15512__.js";
 
 const require = globalThis.__r;
 
@@ -9,17 +9,17 @@ export default (arr, arg1, arg2) => {
   closure_2 = null;
   regex = null;
   try {
-    let tmp9 = new require("15540__.js")(arg1, arg2);
+    let tmp9 = new require("15541__.js")(arg1, arg2);
     regex = tmp9;
     const item = arr.forEach((item) => {
       if (regex.test(item)) {
         let tmp = closure_1;
         if (closure_1) {
-          tmp = 1 !== closure_2.compare(item);
+          tmp = -1 !== closure_2.compare(item);
         }
         if (!tmp) {
           closure_1 = item;
-          const tmp9 = new _mod15511(closure_1, closure_0);
+          const tmp9 = new _mod15512(closure_1, closure_0);
           closure_2 = tmp9;
         }
       }

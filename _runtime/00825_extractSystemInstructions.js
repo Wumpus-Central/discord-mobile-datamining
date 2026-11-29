@@ -30,7 +30,7 @@ export function extractSystemInstructions(arr) {
       return tmp;
     });
     if (-1 === findIndexResult) {
-      const obj2 = { systemInstructions: "Array", filteredMessages: arr };
+      const obj2 = { systemInstructions: "t", filteredMessages: arr };
       return obj2;
     } else {
       if (typeof arr[findIndexResult].content === "string") {
@@ -54,12 +54,12 @@ export function extractSystemInstructions(arr) {
         let obj5 = obj3;
         const arraySpreadResult = HermesBuiltin.arraySpread(arr.slice(0, findIndexResult), 0);
       } else {
-        obj5 = { systemInstructions: "Array", filteredMessages: arr };
+        obj5 = { systemInstructions: "t", filteredMessages: arr };
       }
       return obj5;
     }
   } else {
-    const obj = { systemInstructions: "Array", filteredMessages: arr };
+    const obj = { systemInstructions: "t", filteredMessages: arr };
     return obj;
   }
 }

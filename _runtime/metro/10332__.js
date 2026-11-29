@@ -6,8 +6,8 @@ export default registerAsset.registerAsset({
   httpServerLocation: "/assets/modules/stage_channels/native/images",
   width: 24,
   height: 24,
-  scales: [1, 2, 3],
-  hash: "bb061f50f0c26bcf1817896eee7a9443",
-  name: "ic_raised_hand_list",
+  scales: [2, 3],
+  hash: "e778e08fcba08e6a699ae345506bd7dd",
+  name: "ic_move_to_speaker",
   type: "png",
 });
