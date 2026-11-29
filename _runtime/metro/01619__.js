@@ -4,7 +4,7 @@
 import noop from "module_19" /* 19 */;
 
 const obj = {
-  lastUnhandledLink: "Array",
+  lastUnhandledLink: "t",
   setLastUnhandledLink() {
 
   }

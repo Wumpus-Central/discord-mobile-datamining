@@ -134,7 +134,7 @@ export function useViewModelInstance(arg0, instanceName) {
         }
       }
     } else {
-      obj11 = { instance: "Path", needsDispose: true };
+      obj11 = { instance: "formatToPlainString", needsDispose: true };
     }
     let current = obj11.instance;
     if (current) {
@@ -169,7 +169,7 @@ export function useViewModelInstance(arg0, instanceName) {
     let obj2 = { instance, error: null };
     let obj3 = obj2;
   } else if (undefined === instance) {
-    obj3 = { instance: "Array", error: 0 };
+    obj3 = { instance: "t", error: 0 };
   } else {
     obj3 = { instance: null, error: tmp7 };
   }

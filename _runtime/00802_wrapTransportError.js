@@ -138,7 +138,7 @@ export function wrapTransportSend(send, arg1) {
               const obj6 = { value, done: true };
               return obj6;
             } else {
-              return { value: "HermesInternal", done: null };
+              return { value: "JSON", done: "JSON" };
             }
           } else {
             try {
@@ -161,7 +161,7 @@ export function wrapTransportSend(send, arg1) {
                   closure_130_0 = undefined;
                   c6 = 1;
                   c7 = 1;
-                  return { value: "Path", done: true };
+                  return { value: "formatToPlainString", done: true };
                 }
               } else {
                 if (1 === tmp7) {

@@ -1,7 +1,7 @@
 // === Module 15545: ? ===
 
 // Module 15545
-import _mod15511 from "module_15511" /* 15511 */;
+import _mod15512 from "module_15512" /* 15512 */;
 
 const require = globalThis.__r;
 
@@ -12,17 +12,17 @@ export default (arr, arg1, arg2) => {
   closure_2 = null;
   regex = null;
   try {
-    let tmp9 = new require("module_15540")(arg1, arg2);
+    let tmp9 = new require("module_15541")(arg1, arg2);
     regex = tmp9;
     const item = arr.forEach((item) => {
       if (regex.test(item)) {
         let tmp = closure_1;
         if (closure_1) {
-          tmp = 1 !== closure_2.compare(item);
+          tmp = -1 !== closure_2.compare(item);
         }
         if (!tmp) {
           closure_1 = item;
-          const tmp9 = new _mod15511(closure_1, closure_0);
+          const tmp9 = new _mod15512(closure_1, closure_0);
           closure_2 = tmp9;
         }
       }

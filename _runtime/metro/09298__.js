@@ -72,7 +72,7 @@ export function withIAPContext(arg0) {
               const obj2 = { value, done: true };
               return obj2;
             } else {
-              return { value: "HermesInternal", done: null };
+              return { value: "JSON", done: "JSON" };
             }
           } else {
             try {
@@ -88,7 +88,7 @@ export function withIAPContext(arg0) {
                 setCurrentPurchaseError(undefined);
                 setCurrentPurchase(closure_0);
                 c1 = 3;
-                return { value: "HermesInternal", done: null };
+                return { value: "JSON", done: "JSON" };
               }
             } catch (tmp9) {
               c1 = tmp;
@@ -118,7 +118,7 @@ export function withIAPContext(arg0) {
               const obj2 = { value, done: true };
               return obj2;
             } else {
-              return { value: "HermesInternal", done: null };
+              return { value: "JSON", done: "JSON" };
             }
           } else {
             try {
@@ -142,7 +142,7 @@ export function withIAPContext(arg0) {
                 }
                 closure_1_15(transaction);
                 c1 = 3;
-                return { value: "HermesInternal", done: null };
+                return { value: "JSON", done: "JSON" };
               }
             } catch (tmp12) {
               c1 = tmp;
@@ -177,7 +177,7 @@ export function withIAPContext(arg0) {
               const obj2 = { value, done: true };
               return obj2;
             } else {
-              return { value: "HermesInternal", done: null };
+              return { value: "JSON", done: "JSON" };
             }
           } else {
             try {
@@ -219,7 +219,7 @@ export function withIAPContext(arg0) {
                   return items;
                 });
                 c3 = 3;
-                return { value: "HermesInternal", done: null };
+                return { value: "JSON", done: "JSON" };
               }
             } catch (tmp12) {
               c3 = tmp;

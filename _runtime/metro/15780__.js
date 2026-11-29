@@ -1,20 +1,24 @@
 // === Module 15780: ? ===
 
 // Module 15780
-import _mod15746 from "module_15746" /* 15746 */;
-import _mod15767 from "module_15767" /* 15767 */;
-import f2 from "f" /* 15781 */;
-import _mod15791 from "module_15791" /* 15791 */;
-import _mod15792 from "module_15792" /* 15792 */;
+import _mod15763 from "module_15763" /* 15763 */;
+import _mod15781 from "module_15781" /* 15781 */;
 
-let closure_2 = _mod15746([].concat);
 
-export default _mod15767("Reflect", "ownKeys") || (function ownKeys(arg0) {
-  const fResult = f2.f(_mod15791(arg0));
-  const f = _mod15792.f;
-  let tmp2 = fResult;
-  if (f) {
-    tmp2 = closure_2(fResult, f(arg0));
+export default (arg0, arg1, arg2) => {
+  const arr = _mod15781(arg1);
+  for (let num = 0; num < arr.length; num = num + 1) {
+    let tmp3 = arr[num];
+    let tmp6 = _mod15763(arg0, tmp3);
+    if (!tmp6) {
+      let tmp8 = arg2;
+      if (arg2) {
+        tmp8 = _mod15763(arg2, tmp3);
+      }
+      tmp6 = tmp8;
+    }
+    if (!tmp6) {
+      let tmpResult = tmp(arg0, tmp3, tmp2(arg1, tmp3));
+    }
   }
-  return tmp2;
-});
+};

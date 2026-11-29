@@ -1,34 +1,14 @@
 // === Module 15544: ? ===
 
 // Module 15544
-import _mod15511 from "module_15511" /* 15511 */;
-
-const require = globalThis.__r;
+import _mod15541 from "module_15541" /* 15541 */;
 
 
-export default (arr, arg1, arg2) => {
-  _require = arg2;
-  dependencyMap = null;
-  closure_2 = null;
-  regex = null;
-  try {
-    let tmp9 = new require("module_15540")(arg1, arg2);
-    regex = tmp9;
-    const item = arr.forEach((item) => {
-      if (regex.test(item)) {
-        let tmp = closure_1;
-        if (closure_1) {
-          tmp = -1 !== closure_2.compare(item);
-        }
-        if (!tmp) {
-          closure_1 = item;
-          const tmp9 = new _mod15511(closure_1, closure_0);
-          closure_2 = tmp9;
-        }
-      }
-    });
-    return dependencyMap;
-  } catch (err) {
-    return tmp;
-  }
+export default (arg0, arg1) => {
+  const tmp = new _mod15541(arg0, arg1);
+  return new _mod15541(arg0, arg1).set.map((arr) => {
+    const mapped = arr.map((value) => value.value);
+    const str = mapped.join(" ");
+    return mapped.join(" ").trim().split(" ");
+  });
 };

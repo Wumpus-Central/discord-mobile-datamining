@@ -1,10 +1,7 @@
 // === Module 15551: ? ===
 
 // Module 15551
-import _mod15540 from "module_15540" /* 15540 */;
+import _mod15549 from "module_15549" /* 15549 */;
 
 
-export default (arg0, arg1, arg2) => {
-  const obj = new _mod15540(arg0, arg2);
-  return obj.intersects(new _mod15540(arg1, arg2), arg2);
-};
+export default (arg0, arg1, arg2) => _mod15549(arg0, arg1, "<", arg2);

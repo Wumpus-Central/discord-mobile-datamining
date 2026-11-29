@@ -24,10 +24,10 @@ export () => {
     dependencyMap = closure_3;
     await closure_0(currentPurchaseError[3]).getProducts({ skus });
     dependencyMap(value);
-    await "HermesInternal";
+    await "JSON";
     closure_2 = tmp2;
     skus = closure_0.skus;
-    return "Path";
+    return "formatToPlainString";
   });
   items = [setProducts];
   _require = undefined;
@@ -36,10 +36,10 @@ export () => {
   asyncGeneratorStep(async (arg0) => {
     await closure_0(currentPurchaseError[3]).getSubscriptions({ skus });
     dependencyMap(value);
-    await "HermesInternal";
+    await "JSON";
     closure_2 = tmp2;
     skus = closure_0.skus;
-    return "Path";
+    return "formatToPlainString";
   });
   const items1 = [setSubscriptions];
   const tmp5 = setProducts(function(arg0) {
@@ -75,7 +75,7 @@ export () => {
         const obj3 = { value, done: true };
         return obj3;
       } else {
-        return { value: "HermesInternal", done: null };
+        return { value: "JSON", done: "JSON" };
       }
     } else {
       try {
@@ -105,7 +105,7 @@ export () => {
         } else {
           closure_0(value);
           c2 = 3;
-          return { value: "HermesInternal", done: null };
+          return { value: "JSON", done: "JSON" };
         }
       } catch (tmp10) {
         c2 = tmp;
@@ -124,7 +124,7 @@ export () => {
         const obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "HermesInternal", done: null };
+        return { value: "JSON", done: "JSON" };
       }
     } else {
       try {
@@ -145,7 +145,7 @@ export () => {
             ({ purchase: closure_129_0, isConsumable: closure_129_1, developerPayloadAndroid: closure_129_2 } = closure_0);
             c5 = 1;
             c6 = 1;
-            return { value: "Path", done: true };
+            return { value: "formatToPlainString", done: true };
           }
         } else if (1 === tmp9) {
           if (arg0 === 1) {
@@ -261,7 +261,7 @@ export () => {
         const obj3 = { value, done: true };
         return obj3;
       } else {
-        return { value: "HermesInternal", done: null };
+        return { value: "JSON", done: "JSON" };
       }
     } else {
       try {
@@ -291,7 +291,7 @@ export () => {
         } else {
           closure_0(value);
           c2 = 3;
-          return { value: "HermesInternal", done: null };
+          return { value: "JSON", done: "JSON" };
         }
       } catch (tmp10) {
         c2 = tmp;

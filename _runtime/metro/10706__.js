@@ -1,12 +1,8 @@
 // === Module 10706: ? ===
 
 // Module 10706
-import _mod10705 from "module_10705" /* 10705 */;
+import _mod17 from "module_17" /* 17 */;
 
-require = arg1;
-const dependencyMap = arg6;
+const TurboModuleRegistry = _mod17.TurboModuleRegistry;
 
-export function keepLocalCopy(arg0) {
-  const NativeDocumentPicker = _mod10705.NativeDocumentPicker;
-  return NativeDocumentPicker.keepLocalCopy(arg0);
-}
+export const NativeDocumentPicker = TurboModuleRegistry.getEnforcing("RNDocumentPicker");

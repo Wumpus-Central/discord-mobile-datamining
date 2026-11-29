@@ -39,7 +39,7 @@ export function makeOfflineTransport(makeFetchTransport) {
             const obj = { value, done: true };
             return obj;
           } else {
-            return { value: "HermesInternal", done: null };
+            return { value: "JSON", done: "JSON" };
           }
         } else {
           try {
@@ -81,7 +81,7 @@ export function makeOfflineTransport(makeFetchTransport) {
                 const promise = closure_129_7(closure_128_0, true);
               }
               c3 = 3;
-              return { value: "HermesInternal", done: null };
+              return { value: "JSON", done: "JSON" };
             }
           } catch (tmp18) {
             c3 = tmp;
@@ -115,7 +115,7 @@ export function makeOfflineTransport(makeFetchTransport) {
               const obj = { value, done: true };
               return obj;
             } else {
-              return { value: "HermesInternal", done: null };
+              return { value: "JSON", done: "JSON" };
             }
           } else {
             try {
@@ -157,7 +157,7 @@ export function makeOfflineTransport(makeFetchTransport) {
                   const promise = closure_129_7(closure_128_0, true);
                 }
                 c3 = 3;
-                return { value: "HermesInternal", done: null };
+                return { value: "JSON", done: "JSON" };
               }
             } catch (tmp18) {
               c3 = tmp;
@@ -352,7 +352,7 @@ export function makeOfflineTransport(makeFetchTransport) {
         flag = false;
       }
       closure_130_1 = flag;
-      return "Path";
+      return "formatToPlainString";
     };
     closure_1 = makeFetchTransport(createStore);
     if (createStore.createStore) {
@@ -376,7 +376,7 @@ export function makeOfflineTransport(makeFetchTransport) {
                 const obj = { value, done: true };
                 return obj;
               } else {
-                return { value: "HermesInternal", done: null };
+                return { value: "JSON", done: "JSON" };
               }
             } else {
               try {
@@ -418,7 +418,7 @@ export function makeOfflineTransport(makeFetchTransport) {
                     const promise = closure_129_7(closure_128_0, true);
                   }
                   c3 = 3;
-                  return { value: "HermesInternal", done: null };
+                  return { value: "JSON", done: "JSON" };
                 }
               } catch (tmp18) {
                 c3 = tmp;
@@ -458,7 +458,7 @@ export function makeOfflineTransport(makeFetchTransport) {
                     const obj = { value, done: true };
                     return obj;
                   } else {
-                    return { value: "HermesInternal", done: null };
+                    return { value: "JSON", done: "JSON" };
                   }
                 } else {
                   try {
@@ -500,7 +500,7 @@ export function makeOfflineTransport(makeFetchTransport) {
                         const promise = closure_129_7(closure_128_0, true);
                       }
                       c3 = 3;
-                      return { value: "HermesInternal", done: null };
+                      return { value: "JSON", done: "JSON" };
                     }
                   } catch (tmp18) {
                     c3 = tmp;

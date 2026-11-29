@@ -1,14 +1,7 @@
 // === Module 15764: ? ===
 
 // Module 15764
-import _mod15765 from "module_15765" /* 15765 */;
+import _mod15750 from "module_15750" /* 15750 */;
 
 
-export default (obj) => {
-  if (typeof obj === "object") {
-    let tmp2 = null !== obj;
-  } else {
-    tmp2 = _mod15765(obj);
-  }
-  return tmp2;
-};
+export default (arg0) => Object(_mod15750(arg0));

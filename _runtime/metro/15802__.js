@@ -1,17 +1,14 @@
 // === Module 15802: ? ===
 
 // Module 15802
-import _mod15754 from "module_15754" /* 15754 */;
-import sum from "sum" /* 15761 */;
+import _mod15740 from "module_15740" /* 15740 */;
+import all from "module_15766" /* 15766 */;
 
-let closure_2 = _mod15754("keys");
+let _moduleResult = all(_mod15740.WeakMap);
+if (_moduleResult) {
+  const _String = String;
+  _moduleResult = /native code/.test(String(_mod15740.WeakMap));
+  const obj = /native code/;
+}
 
-export default (arg0) => {
-  let tmp2 = closure_2[arg0];
-  if (!tmp2) {
-    const tmp5 = sum(arg0);
-    tmp[arg0] = tmp5;
-    tmp2 = tmp5;
-  }
-  return tmp2;
-};
+export default _moduleResult;

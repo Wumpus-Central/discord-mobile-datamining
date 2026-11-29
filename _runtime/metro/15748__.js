@@ -1,9 +1,17 @@
 // === Module 15748: ? ===
 
 // Module 15748
-import _mod15746 from "module_15746" /* 15746 */;
+import _mod15744 from "module_15744" /* 15744 */;
 
-let closure_0 = _mod15746({}.toString);
-let closure_1 = _mod15746("".slice);
 
-export default (arg0) => closure_1(closure_0(arg0), 8, -1);
+export default !_mod15744(() => {
+  const fn = () => {
+
+  };
+  const bindResult = fn.bind();
+  let hasOwnPropertyResult = typeof bindResult !== "function";
+  if (typeof bindResult === "function") {
+    hasOwnPropertyResult = bindResult.hasOwnProperty("prototype");
+  }
+  return hasOwnPropertyResult;
+});

@@ -52,7 +52,7 @@ export function wrapMcpServerWithSentry(arg0, recordInputs) {
                 const obj2 = { value, done: true };
                 return obj2;
               } else {
-                return { value: "HermesInternal", done: null };
+                return { value: "JSON", done: "JSON" };
               }
             } else {
               try {
@@ -74,7 +74,7 @@ export function wrapMcpServerWithSentry(arg0, recordInputs) {
                     closure_131_2 = undefined;
                     c6 = 1;
                     c7 = 1;
-                    return { value: "Path", done: true };
+                    return { value: "formatToPlainString", done: true };
                   }
                 } else if (1 === tmp5) {
                   if (arg0 === 1) {

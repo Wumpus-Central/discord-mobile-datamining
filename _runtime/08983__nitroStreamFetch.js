@@ -21,7 +21,7 @@ let closure_4 = async function _nitroStreamFetch(arg0) {
       const obj = { value, done: true };
       return obj;
     } else {
-      return { value: "HermesInternal", done: null };
+      return { value: "JSON", done: "JSON" };
     }
   } else {
     try {

@@ -154,7 +154,7 @@ export function useHeaderConfigProps(headerLargeTitle) {
   }
   let headerLeftResult;
   if (headerLeft != null) {
-    let obj5 = { tintColor: text, canGoBack: tmp18, label: null, href: "Array" };
+    let obj5 = { tintColor: text, canGoBack: tmp18, label: null, href: "t" };
     let tmp20 = headerBackTitle;
     if (headerBackTitle == null) {
       let title1;
@@ -281,7 +281,7 @@ export function useHeaderConfigProps(headerLargeTitle) {
     tmp44 = closure_10(colors(6054).ScreenStackHeaderSearchBarView, obj19);
   }
   items7[3] = tmp44;
-  const obj21 = { backButtonInCustomView: tmp24, backgroundColor, backTitle: headerBackTitle, backTitleVisible: "minimal" !== headerBackButtonDisplayMode, backButtonDisplayMode: "find", backTitleFontFamily: tmp10, backTitleFontSize: fontSize, blurEffect: headerBlurEffect, color: text, direction: obj.useLocale().direction, disableBackButtonMenu: false === headerBackButtonMenuEnabled, hidden: false === headerShown, hideBackButton: false === headerBackVisible, hideShadow: true, largeTitle: true, largeTitleBackgroundColor: true, largeTitleColor: true, largeTitleFontFamily: true, largeTitleFontSize: true, largeTitleFontWeight: true, largeTitleHideShadow: "RU", title: "TR", titleColor: "/assets/.cache/intl/bW9kdWxlcy9zdHJlYW1fZHJhd2luZy93ZWI=", titleFontFamily: null, titleFontSize: "9c5240005d856fa313c945ef8e176a40", titleFontWeight: "bg.messages.9c5240005d856fa313c945ef8e176a40.compiled.messages", topInsetEnabled: "jsona", disableTopInsetApplication: 3500000, disableLeftInsetApplication: true, disableRightInsetApplication: "/assets/.cache/intl/bW9kdWxlcy9zdHJlYW1fZHJhd2luZy93ZWI=", disableBottomInsetApplication: null, translucent: "16cb611ba20deba51d377fb8ca0dc019", children: "cs.messages.16cb611ba20deba51d377fb8ca0dc019.compiled.messages", headerLeftBarButtonItems: "jsona", headerRightBarButtonItems: true, experimental_userInterfaceStyle: "bandwidth_estimation/trendline-window-duration-3750,robust-estimator/" };
+  const obj21 = { backButtonInCustomView: tmp24, backgroundColor, backTitle: headerBackTitle, backTitleVisible: "minimal" !== headerBackButtonDisplayMode, backButtonDisplayMode: "getGuild", backTitleFontFamily: tmp10, backTitleFontSize: fontSize, blurEffect: headerBlurEffect, color: text, direction: obj.useLocale().direction, disableBackButtonMenu: false === headerBackButtonMenuEnabled, hidden: false === headerShown, hideBackButton: false === headerBackVisible, hideShadow: true, largeTitle: true, largeTitleBackgroundColor: true, largeTitleColor: true, largeTitleFontFamily: true, largeTitleFontSize: true, largeTitleFontWeight: true, largeTitleHideShadow: "AT", title: "AU", titleColor: "BE", titleFontFamily: "BG", titleFontSize: "CH", titleFontWeight: "CY", topInsetEnabled: "CZ", disableTopInsetApplication: "DE", disableLeftInsetApplication: "DK", disableRightInsetApplication: "EE", disableBottomInsetApplication: "EL", translucent: "ES", children: "FI", headerLeftBarButtonItems: "FR", headerRightBarButtonItems: "GR", experimental_userInterfaceStyle: "HR" };
   let tmp50 = false === headerShadowVisible;
   const tmpResult2 = colors(7198);
   if (!tmp50) {

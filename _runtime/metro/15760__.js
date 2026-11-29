@@ -1,13 +1,48 @@
 // === Module 15760: ? ===
 
 // Module 15760
-import _mod15739 from "module_15739" /* 15739 */;
+import _mod15740 from "module_15740" /* 15740 */;
+import _mod15761 from "module_15761" /* 15761 */;
 
-const tmp = _mod15739.navigator && _mod15739.navigator.userAgent;
-let str = "";
+let tmp = _mod15740.process && _mod15740.process.versions;
+if (!tmp) {
+  tmp = _mod15740.Deno && _mod15740.Deno.version;
+  const tmp2 = _mod15740.Deno && _mod15740.Deno.version;
+}
+let str = tmp;
 if (tmp) {
-  const _String = String;
-  str = String(tmp);
+  str = tmp.v8;
+}
+let tmp3;
+if (str) {
+  const parts = str.split(".");
+  if (parts[0] <= 0) {
+    let num3 = +parts[0] + parts[1];
+  } else {
+    num3 = 1;
+  }
+  tmp3 = num3;
+  let tmp4 = parts;
+}
+let _module = !tmp3;
+if (!tmp3) {
+  _module = _mod15761;
+}
+if (_module) {
+  const match = _mod15761.match(/Edge\/(\d+)/);
+  let tmp8 = !match;
+  if (match) {
+    tmp8 = match[1] >= 74;
+  }
+  _module = tmp8;
+  tmp4 = match;
+}
+if (_module) {
+  _module = _mod15761.match(/Chrome\/(\d+)/);
+  tmp4 = _module;
+}
+if (_module) {
+  tmp3 = +tmp4[1];
 }
 
-export default str;
+export default tmp3;

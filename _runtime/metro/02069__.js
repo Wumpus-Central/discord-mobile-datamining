@@ -461,7 +461,7 @@ let fn = function t() {
       order: 4,
       match: blockRegex(/^(?:    [^\n]+\n*)+(?:\n *)+\n/),
       parse(arg0, arg1, arg2) {
-          obj = { lang: "Array", content: arg0[0].replace(/^    /gm, "").replace(/\n+$/, "") };
+          obj = { lang: "t", content: arg0[0].replace(/^    /gm, "").replace(/\n+$/, "") };
           return obj;
         },
       react(children, arg1, key) {
@@ -864,7 +864,7 @@ let fn = function t() {
       requiredFirstCharacters: ["h"],
       match: inlineRegex(/^(https?:\/\/[^\s<]+[^<.,:;"')\]\s])/),
       parse(content, arg1, arg2) {
-          obj = { type: "link", content: null, target: content[1], title: "channel_id" };
+          obj = { type: "link", content: null, target: content[1], title: "code" };
           items = [{ type: "text", content: content[1] }];
           obj.content = items;
           return obj;
@@ -1722,7 +1722,7 @@ let fn = function t() {
                       obj = {};
                     }
                     if (Array.isArray(arr)) {
-                      let mapped = arr.map(/* F136855 */ function() { ... });
+                      let mapped = arr.map(/* F136936 */ function() { ... });
                       let joined = mapped.join("");
                     } else {
                       joined = closure_2_0(arr, closure_2_1, obj);

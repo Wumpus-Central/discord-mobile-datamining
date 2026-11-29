@@ -1,14 +1,9 @@
 // === Module 15749: ? ===
 
 // Module 15749
-import _mod15750 from "module_15750" /* 15750 */;
+import _mod15747 from "module_15747" /* 15747 */;
 
+let closure_0 = _mod15747({}.toString);
+let closure_1 = _mod15747("".slice);
 
-export default (arg0) => {
-  if (_mod15750(arg0)) {
-    const tmp4 = new TypeError("Can't call method on " + arg0);
-    throw tmp4;
-  } else {
-    return arg0;
-  }
-};
+export default (arg0) => closure_1(closure_0(arg0), 8, -1);

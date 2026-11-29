@@ -1,14 +1,15 @@
 // === Module 15791: ? ===
 
 // Module 15791
-import _mod15764 from "module_15764" /* 15764 */;
+import _mod15789 from "module_15789" /* 15789 */;
 
 
-export default (arg0) => {
-  if (_mod15764(arg0)) {
-    return arg0;
+export default (arg0, arg1) => {
+  const tmp = _mod15789(arg0);
+  if (tmp < 0) {
+    let tmp3 = max(tmp + arg1, 0);
   } else {
-    const tmp5 = new TypeError(String(arg0) + " is not an object");
-    throw tmp5;
+    tmp3 = min(tmp, arg1);
   }
+  return tmp3;
 };

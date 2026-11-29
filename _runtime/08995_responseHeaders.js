@@ -99,7 +99,7 @@ export function sendXMLHttpRequest(request, arg1) {
     }
     obj = {};
   };
-  let f126863 = () => {
+  let f126936 = () => {
     items = [...arguments];
     if (!responseHeaders) {
       try {
@@ -133,7 +133,7 @@ export function sendXMLHttpRequest(request, arg1) {
     }
     c9 = arg0;
   };
-  f126863 = () => {
+  f126936 = () => {
     items = [...arguments];
     if (!responseHeaders) {
       try {
@@ -164,7 +164,7 @@ export function sendXMLHttpRequest(request, arg1) {
     const uint8Array = new Uint8Array(substr);
     closure_1.onChunk(uint8Array, closure_14);
   };
-  f126863 = () => {
+  f126936 = () => {
     items = [...arguments];
     if (!responseHeaders) {
       try {
@@ -178,7 +178,7 @@ export function sendXMLHttpRequest(request, arg1) {
     }
   };
   function onData(arg0) {
-    f126863(arg0);
+    f126936(arg0);
     return !c3;
   }
   closure_17 = request.method.toUpperCase();
@@ -193,7 +193,7 @@ export function sendXMLHttpRequest(request, arg1) {
         const obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "HermesInternal", done: null };
+        return { value: "JSON", done: "JSON" };
       }
     } else {
       try {
@@ -275,21 +275,21 @@ export function sendXMLHttpRequest(request, arg1) {
               if (v0) {
                 v0 = 0;
                 c6 = 3;
-                return { value: "HermesInternal", done: null };
+                return { value: "JSON", done: "JSON" };
               } else {
                 if (!c6) {
                   respond(closure_129_0.status, v0(closure_129_0.headers), closure_129_0.url);
                   if (v0) {
                     v0 = 0;
                     c6 = 3;
-                    return { value: "HermesInternal", done: null };
+                    return { value: "JSON", done: "JSON" };
                   }
                 }
                 if (closure_1_13) {
                   tmp73("");
                   v0 = 0;
                   c6 = 3;
-                  return { value: "HermesInternal", done: null };
+                  return { value: "JSON", done: "JSON" };
                 } else if (fail(Uint8Array.responseType)) {
                   flushProgress();
                   _Uint8Array = Uint8Array;
@@ -335,7 +335,7 @@ export function sendXMLHttpRequest(request, arg1) {
               if (v0) {
                 v0 = 0;
                 c6 = 3;
-                return { value: "HermesInternal", done: null };
+                return { value: "JSON", done: "JSON" };
               } else {
                 if (65279 === closure_129_2.charCodeAt(0)) {
                   let substr = closure_129_2.slice(1);
@@ -346,7 +346,7 @@ export function sendXMLHttpRequest(request, arg1) {
                 if (v0) {
                   v0 = 0;
                   c6 = 3;
-                  return { value: "HermesInternal", done: null };
+                  return { value: "JSON", done: "JSON" };
                 } else {
                   flushProgress();
                 }
@@ -357,7 +357,7 @@ export function sendXMLHttpRequest(request, arg1) {
           }
           v0 = 0;
           c6 = 3;
-          return { value: "HermesInternal", done: null };
+          return { value: "JSON", done: "JSON" };
         }
       } catch (tmp73) {
         if (tmp4 === v0) {
