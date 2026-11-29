@@ -71,7 +71,7 @@ export default function SidekickMessageInput(user) {
         const obj4 = { value, done: true };
         return obj4;
       } else {
-        return { value: "HermesInternal", done: null };
+        return { value: "JSON", done: "JSON" };
       }
     } else {
       try {

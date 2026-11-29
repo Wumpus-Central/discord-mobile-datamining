@@ -283,10 +283,10 @@ class ChatPreviewBase extends PureComponent {
           rows: previousRows,
           scrollToMessageId: jumpTargetId,
           jumpTargetId,
-          jumpType: "Promise",
-          shouldInitialScroll: "Array",
-          animated: "open-zero-stats",
-          scrollPosition: null,
+          jumpType: "String",
+          shouldInitialScroll: "t",
+          animated: "getSoundmojiASTFromString",
+          scrollPosition: "soundboard",
           focusTargetId: null,
         };
         applyArgumentsResult.scrollData = computeScrollDataDefault(obj3);
@@ -350,7 +350,7 @@ class ChatPreviewBase extends PureComponent {
       }
       let obj2 = {
         allowWithinModal: true,
-        chatInputRef: "a",
+        chatInputRef: "Array",
         handleTransitionToThread(arg0, arg1, source) {
           const jumpToChatProps = props.props.jumpToChatProps;
           const onBeforeJumpToMessage = jumpToChatProps.onBeforeJumpToMessage;
@@ -365,9 +365,9 @@ class ChatPreviewBase extends PureComponent {
           }
         },
         message: applyArgumentsResult.getMessage(data.messageId),
-        messageChannel: "CHANNEL_SELECT",
-        selectedChannelId: null,
-        tapLinkData: null,
+        messageChannel: "&Agrave;",
+        selectedChannelId: "",
+        tapLinkData: "",
       };
       channel = applyArgumentsResult.props.channel;
       obj2.messageChannel = channel;
@@ -483,7 +483,7 @@ class ChatPreviewBase extends PureComponent {
             allowWithinModal: true,
             message,
             messageChannel: channel,
-            selectedChannelId: "HermesInternal",
+            selectedChannelId: "JSON",
             showContextName: null,
           };
           const result = handleMessagesTapImage.handleMessagesTapImage(obj);

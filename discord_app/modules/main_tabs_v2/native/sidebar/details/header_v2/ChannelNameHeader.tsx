@@ -54,10 +54,10 @@ function DirectMessageIcon(channel) {
       user: stateFromStores,
       guildId: "Boolean",
       size: tmp2(1186).AvatarSizes.NORMAL,
-      status: null,
-      isMobileOnline: null,
+      status: "done",
+      isMobileOnline: true,
       isVROnline: null,
-      statusStyle: null,
+      statusStyle: "secondary",
     };
     let isSystemUserResult;
     if (stateFromStores != null) {

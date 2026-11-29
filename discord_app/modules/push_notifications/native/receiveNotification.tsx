@@ -51,7 +51,7 @@ let closure_22 = async function _waitForDataOrConnection(arg0) {
       const obj2 = { value, done: true };
       return obj2;
     } else {
-      return { value: "HermesInternal", done: null };
+      return { value: "JSON", done: "JSON" };
     }
   } else {
     try {
@@ -132,7 +132,7 @@ let closure_24 = async function _waitForNavigationReady() {
       const obj2 = { value, done: true };
       return obj2;
     } else {
-      return { value: "HermesInternal", done: null };
+      return { value: "JSON", done: "JSON" };
     }
   } else {
     try {
@@ -175,7 +175,7 @@ let closure_24 = async function _waitForNavigationReady() {
         return obj;
       }
       c0 = 3;
-      return { value: "HermesInternal", done: null };
+      return { value: "JSON", done: "JSON" };
     } catch (tmp11) {
       c0 = tmp;
       throw tmp11;
@@ -224,7 +224,7 @@ let closure_27 = async function _handleStageNotification(arg0) {
       const obj2 = { value, done: true };
       return obj2;
     } else {
-      return { value: "HermesInternal", done: null };
+      return { value: "JSON", done: "JSON" };
     }
   } else {
     try {
@@ -252,7 +252,7 @@ let closure_27 = async function _handleStageNotification(arg0) {
         return obj;
       } else {
         c1 = 3;
-        return { value: "HermesInternal", done: null };
+        return { value: "JSON", done: "JSON" };
       }
     } catch (tmp7) {
       c1 = tmp;
@@ -271,7 +271,7 @@ let closure_28 = async function _handleGuildEventNotification(arg0) {
       let obj2 = { value, done: true };
       return obj2;
     } else {
-      return { value: "HermesInternal", done: null };
+      return { value: "JSON", done: "JSON" };
     }
   } else {
     try {
@@ -367,7 +367,7 @@ let closure_28 = async function _handleGuildEventNotification(arg0) {
         const obj = closure_130_0(closure_130_3[18]);
       }
       c4 = 3;
-      return { value: "HermesInternal", done: null };
+      return { value: "JSON", done: "JSON" };
     } catch (tmp31) {
       c4 = tmp;
       throw tmp31;
@@ -385,7 +385,7 @@ let closure_29 = async function _handleRelationshipAddNotification(arg0) {
       const obj2 = { value, done: true };
       return obj2;
     } else {
-      return { value: "HermesInternal", done: null };
+      return { value: "JSON", done: "JSON" };
     }
   } else {
     try {
@@ -482,7 +482,7 @@ let closure_30 = async function _handleCallRingNotification(arg0) {
       const obj2 = { value, done: true };
       return obj2;
     } else {
-      return { value: "HermesInternal", done: null };
+      return { value: "JSON", done: "JSON" };
     }
   } else {
     try {
@@ -517,7 +517,7 @@ let closure_30 = async function _handleCallRingNotification(arg0) {
       } else {
         closure_130_0(closure_130_3[18]).transitionToChannel(closure_129_0.channel_id);
         c4 = 3;
-        return { value: "HermesInternal", done: null };
+        return { value: "JSON", done: "JSON" };
       }
     } catch (tmp15) {
       c4 = tmp;
@@ -536,7 +536,7 @@ let closure_31 = async function _handleCallConnectNotification(arg0) {
       const obj2 = { value, done: true };
       return obj2;
     } else {
-      return { value: "HermesInternal", done: null };
+      return { value: "JSON", done: "JSON" };
     }
   } else {
     try {
@@ -616,7 +616,7 @@ let closure_31 = async function _handleCallConnectNotification(arg0) {
           closure_130_1(closure_130_3[31])(closure_129_0.channel_id);
         }
         c4 = 3;
-        return { value: "HermesInternal", done: null };
+        return { value: "JSON", done: "JSON" };
       }
     } catch (tmp50) {
       c4 = tmp;
@@ -635,7 +635,7 @@ let closure_32 = async function _handleFriendSuggestionCreateNotification(arg0) 
       const obj2 = { value, done: true };
       return obj2;
     } else {
-      return { value: "HermesInternal", done: null };
+      return { value: "JSON", done: "JSON" };
     }
   } else {
     try {
@@ -692,7 +692,7 @@ let closure_32 = async function _handleFriendSuggestionCreateNotification(arg0) 
         obj.sourceAnalyticsLocations = items;
         closure_130_1(closure_130_3[24])(obj);
         c4 = 3;
-        return { value: "HermesInternal", done: null };
+        return { value: "JSON", done: "JSON" };
       }
     } catch (tmp24) {
       c4 = tmp;
@@ -711,7 +711,7 @@ let closure_33 = async function _maybeAckNotificationCenter(arg0) {
       const obj2 = { value, done: true };
       return obj2;
     } else {
-      return { value: "HermesInternal", done: null };
+      return { value: "JSON", done: "JSON" };
     }
   } else {
     try {
@@ -841,8 +841,8 @@ function receiveNotification_(data, isAppStartupNavigation) {
               tracking_type = data.type;
             }
             if (tmp8) {
-              tmp(12177).receivedNotification(payload.messageId, payload.channelId, tracking_type);
-              const tmpResult = tmp(12177);
+              tmp(12178).receivedNotification(payload.messageId, payload.channelId, tracking_type);
+              const tmpResult = tmp(12178);
             }
             ({ guildId: obj8.guildId, channelId: obj8.channelId, messageId: obj8.messageId } = payload);
             const messages1 = tmp80(8967).fetchMessages({
@@ -3571,7 +3571,7 @@ const Constants = fn(1071);
 ({ AnalyticEvents: closure_11, ComponentActions: closure_12, RelationshipTypes: map1, Routes: closure_14 } = Constants);
 const StreamTypes = fn(6814).StreamTypes;
 let closure_16 = fn(4898).GuildScheduledEventEntityTypes;
-const constants = fn(13394).MultiAccountSwitchLocation;
+const constants = fn(13395).MultiAccountSwitchLocation;
 const logger = new LoggerDefault("receiveNotification");
 const size = fn(2);
 let result = size.fileFinishedImporting("modules/push_notifications/native/receiveNotification.tsx");
@@ -3592,9 +3592,9 @@ export default function receiveNotification(getData, arg1) {
         if (data.receiving_user_id !== AuthenticationStore.getId()) {
           tmp6(8251);
           tmp6(5849);
-          tmp6(15111);
+          tmp6(15112);
           let receiving_user_id = data.receiving_user_id;
-          receiving_user_id = tmp6(13396).switchAccount(
+          receiving_user_id = tmp6(13397).switchAccount(
             receiving_user_id,
             false,
             arg1 ? constants.PUSH_NOTIFICATION_INITIAL : constants.PUSH_NOTIFICATION,
@@ -3603,7 +3603,7 @@ export default function receiveNotification(getData, arg1) {
             const Emitter = initializeDefault.Emitter;
             Emitter.batched(() => receiveNotification_(data, closure_1_0));
           });
-          const tmp6Result4 = tmp6(13396);
+          const tmp6Result4 = tmp6(13397);
         }
       }
     }

@@ -192,7 +192,7 @@ prototype["_connect"] = function _connect() {
     if (obj.getIsPaused()) {
       logger.info("Skipping _connect because socket is paused");
     } else {
-      self.connectionState = identify(15124).CONNECTING;
+      self.connectionState = identify(15125).CONNECTING;
       self.nextReconnectIsImmediate = false;
       const algorithm = self.compressionHandler.getAlgorithm();
       name = name.getName();
@@ -412,7 +412,7 @@ prototype["_connect"] = function _connect() {
         }
       }
       if (null == tmp32) {
-        const tmp48 = tmp5(15115)(str1);
+        const tmp48 = tmp5(15116)(str1);
         tmp48.binaryType = "arraybuffer";
         tmp32 = tmp48;
       }
@@ -819,7 +819,7 @@ prototype["_doIdentify"] = function _doIdentify() {
         const obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "HermesInternal", done: null };
+        return { value: "JSON", done: "JSON" };
       }
     } else {
       try {
@@ -853,7 +853,7 @@ prototype["_doIdentify"] = function _doIdentify() {
             const handleIdentifyResult = self.handleIdentify();
             closure_128_0 = handleIdentifyResult;
             if (null !== handleIdentifyResult) {
-              self.connectionState = tmp2(15124).IDENTIFYING;
+              self.connectionState = tmp2(15125).IDENTIFYING;
               const _Date = Date;
               const timestamp = Date.now();
               closure_128_1 = timestamp;
@@ -921,7 +921,7 @@ prototype["_doIdentify"] = function _doIdentify() {
               obj = { guild_versions: {} };
             }
             closure_128_8 = obj;
-            if (closure_129_0.connectionState !== tmp2(15124).IDENTIFYING) {
+            if (closure_129_0.connectionState !== tmp2(15125).IDENTIFYING) {
               closure_1_9.warn("Skipping identify because connectionState or identifyStartTime has changed");
             }
             token = closure_128_0.token;
@@ -945,7 +945,7 @@ prototype["_doIdentify"] = function _doIdentify() {
               qos_token: null,
             };
             const obj19 = tmp3(500);
-            obj16.capabilities = tmp3(15146).getClientCapabilities();
+            obj16.capabilities = tmp3(15147).getClientCapabilities();
             obj16.properties = closure_128_11;
             obj16.presence = presence;
             obj16.compress = closure_129_0.compressionHandler.usesLegacyCompression();
@@ -956,14 +956,14 @@ prototype["_doIdentify"] = function _doIdentify() {
             closure_128_14 = JSON.stringify(closure_128_13);
             closure_129_0.identifyUncompressedByteSize = closure_128_14.length;
             const compressionHandler = closure_129_0.compressionHandler;
-            const obj5 = tmp3(15146);
-            closure_129_0.identifyCompressedByteSize = v1(15129).deflate(closure_128_14).length;
+            const obj5 = tmp3(15147);
+            closure_129_0.identifyCompressedByteSize = v1(15130).deflate(closure_128_14).length;
             closure_129_0.identifyCount = closure_129_0.identifyCount + num3;
             num3 = closure_129_0;
-            closure_129_0.send(tmp3(15116).Opcode.IDENTIFY, closure_128_13, false);
+            closure_129_0.send(tmp3(15117).Opcode.IDENTIFY, closure_128_13, false);
             tmp63 = tmp2(1256);
             tmp63.track(constants.SESSION_START_CLIENT, {});
-            const obj6 = v1(15129);
+            const obj6 = v1(15130);
           }
         }
         dependencyMap = 3;

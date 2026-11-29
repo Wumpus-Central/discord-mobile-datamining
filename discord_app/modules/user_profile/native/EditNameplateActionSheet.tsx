@@ -103,7 +103,7 @@ function NameplateActionSheetPreview(arg0) {
   let purchase;
   ({ previewSkuId, user, guildId } = arg0);
   const tmp = closure_13();
-  const tmp4 = purchase(14465)(previewSkuId);
+  const tmp4 = purchase(14466)(previewSkuId);
   const product = tmp4.product;
   _require = product;
   purchase = tmp4.purchase;
@@ -156,7 +156,7 @@ function NameplateActionSheetPreview(arg0) {
   obj3.children = items1;
   const items3 = [
     closure_11(View, obj3),
-    closure_10(tmp10(11951).NameplatePreview, { nameplate: memo, user, guildId, animate: true, "aria-hidden": true }),
+    closure_10(tmp10(11953).NameplatePreview, { nameplate: memo, user, guildId, animate: true, "aria-hidden": true }),
   ];
   const obj5 = { style: tmp.nameplateGradientContainer, children: null };
   const items4 = [
@@ -276,7 +276,7 @@ export default function EditNameplateActionSheet(arg0) {
   obj7.onApply = callback1;
   obj7.analyticsLocations = analyticsLocations;
   obj7.analyticsSource = tmp7(6380).EDIT_NAMEPLATE_SHEET;
-  items1[1] = closure_10(first(14464), obj7);
+  items1[1] = closure_10(first(14465), obj7);
   obj4.children = items1;
   obj3.children = closure_11(guildId(5271).BottomSheet, obj4);
   return closure_10(guildId(6379).AnalyticsLocationProvider, obj3);

@@ -11,7 +11,7 @@ const require = globalThis.__r;
 require = fn;
 const jsx = fn(21).jsx;
 const module_560 = fn(560);
-let obj4 = module_560.create(() => ({ controls: "Path", paused: true }));
+let obj4 = module_560.create(() => ({ controls: "formatToPlainString", paused: true }));
 const createStyles = fn(5043);
 let closure_8 = createStyles.createStyles({ slider: { marginBottom: 8 } });
 const size = fn(2);
@@ -70,7 +70,7 @@ export default function useVideoControls(index, portal, controls) {
 export const useVideoStateStore = obj4;
 export function initVideoStateStore() {
   ReactBatchUpdates.batchUpdates(() => {
-    state.setState({ controls: "Path", paused: true });
+    state.setState({ controls: "formatToPlainString", paused: true });
   });
 }
 export function setMuted(isMuted) {

@@ -234,7 +234,7 @@ export default function GameProfileLinkAccount(analyticsLocations) {
                   const obj11 = {
                     size: trackAction(tmp3[15]).AvatarSizes.LARGE_48,
                     user: stateFromStores,
-                    guildId: "Array",
+                    guildId: "t",
                     style: tmp.userAvatar,
                   };
                   items4[2] = closure_7(trackAction(tmp3[15]).Avatar, obj11);

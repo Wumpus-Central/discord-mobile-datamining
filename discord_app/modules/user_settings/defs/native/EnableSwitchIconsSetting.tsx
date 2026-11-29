@@ -8,7 +8,7 @@ function useEnableSwitchIconsSettingValue() {
   items = [AccessibilityStore];
   return initialize.useStateFromStores(items, () => isSwitchIconsEnabled.isSwitchIconsEnabled);
 }
-const SettingBuilders = fn(11970);
+const SettingBuilders = fn(11972);
 const toggle = SettingBuilders.createToggle({
   useTitle() {
     const intl = util.intl;
@@ -16,7 +16,7 @@ const toggle = SettingBuilders.createToggle({
   },
   parent: fn(9556).MobileUserSettings.ACCESSIBILITY,
   useValue: useEnableSwitchIconsSettingValue,
-  onValueChange: fn(15847).setSwitchIconsEnabled,
+  onValueChange: fn(15848).setSwitchIconsEnabled,
   hasIcon: true,
 });
 const size = fn(2);

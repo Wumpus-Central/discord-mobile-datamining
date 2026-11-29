@@ -95,12 +95,12 @@ function UserResult(user) {
   const items5 = [closure_12(UnreadBadgeDefault, { unread, resolvedUnreadSetting: UnreadSetting.ALL_MESSAGES }), ,];
   const obj7 = {
     user,
-    guildId: "Button",
+    guildId: "Date",
     isMobileOnline,
     isVROnline,
     status: null,
-    streaming: "64531c056858ca55f59d97d370d15b9a",
-    style: "nl.messages.64531c056858ca55f59d97d370d15b9a.compiled.messages",
+    streaming: "9fa15bfa930ac7d15224a1ec649e8bef",
+    style: "ro.messages.9fa15bfa930ac7d15224a1ec649e8bef.compiled.messages",
     size: "jsona",
     animate: "ConjureAppPictureInPicture",
     typing: null,
@@ -154,7 +154,7 @@ function UserResult(user) {
         muted: flag,
         layout: tmp6(5704).ChannelListLayoutTypes.COMPACT,
       };
-      tmp14Result = closure_12(tmp6(10639).ChannelRowPreview, obj9);
+      tmp14Result = closure_12(tmp6(10640).ChannelRowPreview, obj9);
     }
   }
   const obj10 = { children: null };
@@ -186,7 +186,7 @@ function UserResultWithChannel(arg0) {
   const obj4 = {};
   const merged = Object.assign(arg0);
   obj4.channel = channel;
-  obj4.lastMessage = channel(16936)(channel, { unread });
+  obj4.lastMessage = channel(16944)(channel, { unread });
   obj4.unread = unread;
   obj4.mentionCount = mentionCount;
   obj4.muted = stateFromStores;

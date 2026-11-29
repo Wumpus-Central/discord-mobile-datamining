@@ -68,7 +68,7 @@ export default function UserSettingsPushNotificationLogs() {
           const obj2 = { value, done: true };
           return obj2;
         } else {
-          return { value: "HermesInternal", done: null };
+          return { value: "JSON", done: "JSON" };
         }
       } else {
         try {
@@ -101,7 +101,7 @@ export default function UserSettingsPushNotificationLogs() {
             closure_128_0 = value;
             v1(closure_128_0);
             c3 = 3;
-            return { value: "HermesInternal", done: null };
+            return { value: "JSON", done: "JSON" };
           }
         } catch (tmp13) {
           c3 = tmp;
@@ -181,7 +181,7 @@ export default function UserSettingsPushNotificationLogs() {
         const obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "HermesInternal", done: null };
+        return { value: "JSON", done: "JSON" };
       }
     } else {
       try {
@@ -198,7 +198,7 @@ export default function UserSettingsPushNotificationLogs() {
             closure_128_0 = undefined;
             dependencyMap = 1;
             c3 = 1;
-            const obj4 = { value: tmp5(10696)(), done: false };
+            const obj4 = { value: tmp5(10697)(), done: false };
             return obj4;
           }
         } else if (arg0 === 1) {
@@ -210,10 +210,10 @@ export default function UserSettingsPushNotificationLogs() {
           return obj5;
         } else {
           closure_128_0 = value;
-          const obj6 = { message: tmp5(10697)(closure_128_0, false) };
+          const obj6 = { message: tmp5(10698)(closure_128_0, false) };
           tmp2(8691).showShareActionSheet(obj6, "push-notification-logs");
           c3 = 3;
-          return { value: "HermesInternal", done: null };
+          return { value: "JSON", done: "JSON" };
         }
       } catch (tmp16) {
         c3 = tmp;
@@ -221,7 +221,7 @@ export default function UserSettingsPushNotificationLogs() {
       }
     }
   });
-  obj3.children = closure_7(defaultValue(12879).ShareIcon, {});
+  obj3.children = closure_7(defaultValue(12880).ShareIcon, {});
   items1[1] = closure_7(defaultValue(6152).PressableOpacity, obj3);
   obj2.children = items1;
   let items2 = [closure_8(View, obj2)];

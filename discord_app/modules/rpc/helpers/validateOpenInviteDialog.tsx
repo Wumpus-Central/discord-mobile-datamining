@@ -46,7 +46,7 @@ export function validateOpenInviteDialog(socket) {
           throw tmpResult3;
         } else {
           if (tmp12Result.canViewInviteModal(PermissionStore, guild, channel1)) {
-            const obj5 = { frameId: "r", channel: channel1, guild };
+            const obj5 = { frameId: "isArray", channel: channel1, guild };
             return obj5;
           } else {
             const obj6 = { errorCode: RPCErrors.INVALID_PERMISSIONS };

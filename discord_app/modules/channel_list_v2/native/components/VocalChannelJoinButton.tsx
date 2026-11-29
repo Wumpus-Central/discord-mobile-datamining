@@ -80,8 +80,8 @@ export default noop.memo(function VocalChannelJoinButton(channel) {
   const tmp2 = voiceStates(5252)();
   let joinButtonText = closure_11(tmp, channel(5050).isThemeLight(tmp2));
   const obj = channel(5050);
-  const isConnectedToVoiceChannel = channel(10013).useIsConnectedToVoiceChannel(channel);
-  const obj2 = channel(10013);
+  const isConnectedToVoiceChannel = channel(10014).useIsConnectedToVoiceChannel(channel);
+  const obj2 = channel(10014);
   items = [PermissionStore];
   const stateFromStores = channel(563).useStateFromStores(
     items,
@@ -112,9 +112,9 @@ export default noop.memo(function VocalChannelJoinButton(channel) {
     tmp12 = tmp8;
   }
   const tmp3Result = channel(563);
-  const connectedUserLimit = channel(13249).useConnectedUserLimit({ channel, video: tmp12 });
-  const tmp3Result3 = channel(13249);
-  let connectedUserLimitFormatted = channel(13249).useConnectedUserLimitFormatted({
+  const connectedUserLimit = channel(13250).useConnectedUserLimit({ channel, video: tmp12 });
+  const tmp3Result3 = channel(13250);
+  let connectedUserLimitFormatted = channel(13250).useConnectedUserLimitFormatted({
     channel,
     video: tmp12,
     userCount: sum,
@@ -242,5 +242,5 @@ export default noop.memo(function VocalChannelJoinButton(channel) {
       formatted = str(toUpperCase.VJlc0S);
     }
   }
-  const tmp3Result4 = channel(13249);
+  const tmp3Result4 = channel(13250);
 });

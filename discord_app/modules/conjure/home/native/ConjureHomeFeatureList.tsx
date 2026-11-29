@@ -425,7 +425,7 @@ obj.speaking = {
 };
 const size12 = { width: 36, height: nativeDefault.space.PX_4 };
 obj.overlayName = size12;
-const rect2 = { top: "r", bottom: nativeDefault.space.PX_6, left: nativeDefault.space.PX_6 };
+const rect2 = { top: "isArray", bottom: nativeDefault.space.PX_6, left: nativeDefault.space.PX_6 };
 obj.overlayTimer = rect2;
 const size13 = {
   width: 20,
@@ -551,13 +551,13 @@ let closure_14 = {
     obj8.style = items5;
     const obj9 = { right: nativeDefault.space.PX_6 };
     const items6 = [
-      closure_5(styles(9789).HeartIcon, { size: "xxs", color: nativeDefault.colors.ICON_FEEDBACK_CRITICAL }),
+      closure_5(styles(9790).HeartIcon, { size: "xxs", color: nativeDefault.colors.ICON_FEEDBACK_CRITICAL }),
       ,
     ];
     const obj10 = { size: "xxs", color: nativeDefault.colors.ICON_FEEDBACK_CRITICAL };
-    items6[1] = closure_5(styles(9789).HeartIcon, { size: "xxs", color: nativeDefault.colors.ICON_FEEDBACK_CRITICAL });
+    items6[1] = closure_5(styles(9790).HeartIcon, { size: "xxs", color: nativeDefault.colors.ICON_FEEDBACK_CRITICAL });
     const obj11 = { size: "xxs", color: nativeDefault.colors.ICON_FEEDBACK_CRITICAL };
-    items6[2] = closure_5(styles(9789).HeartIcon, { size: "xxs", color: nativeDefault.colors.ICON_OVERLAY_LIGHT });
+    items6[2] = closure_5(styles(9790).HeartIcon, { size: "xxs", color: nativeDefault.colors.ICON_OVERLAY_LIGHT });
     obj8.children = items6;
     items1[5] = closure_6(closure_4, obj8);
     obj.children = items1;

@@ -13,7 +13,7 @@ import apply from "../../../../_runtime/00012_apply.js";
 const require = globalThis.__r;
 
 require = fn;
-const ChannelCallConstants = fn(10010);
+const ChannelCallConstants = fn(10011);
 ({ VoiceCallOverlayType, VoiceChatDrawerState } = ChannelCallConstants);
 const ParticipantTypes = fn(5693).ParticipantTypes;
 const timeout = new fn(4887).Timeout();
@@ -26,25 +26,25 @@ let obj = {
 };
 let obj2 = {};
 let size = {
-  x: "Array",
-  y: "s",
-  width: "channel_id",
-  height: "HTTP",
+  x: "t",
+  y: "Symbol",
+  width: "fill",
+  height: "",
   screenOrientation: fn(8911).OrientationType.PORTRAIT,
-  hasUserInteractedSinceOrientationChange: null,
-  isInitialized: null,
-  isVisible: null,
+  hasUserInteractedSinceOrientationChange: -820489984,
+  isInitialized: 99569921,
+  isVisible: -2061584335,
 };
 obj2[VoiceCallOverlayType.VOICE_CONTROLS_TOGGLE_BUTTON] = size;
 const size1 = {
-  x: "Array",
-  y: "s",
-  width: "channel_id",
-  height: "HTTP",
+  x: "t",
+  y: "Symbol",
+  width: "fill",
+  height: "",
   screenOrientation: fn(8911).OrientationType.PORTRAIT,
-  hasUserInteractedSinceOrientationChange: null,
-  isInitialized: null,
-  isVisible: null,
+  hasUserInteractedSinceOrientationChange: -820489984,
+  isInitialized: 99569921,
+  isVisible: -2061584335,
 };
 obj2[VoiceCallOverlayType.CAMERA_PREVIEW_PICTURE_IN_PICTURE] = size1;
 obj.voiceCallOverlayLayoutStates = obj2;

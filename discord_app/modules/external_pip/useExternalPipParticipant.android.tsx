@@ -57,13 +57,13 @@ function getExternalPipSelectedParticipant(batchedStoreListener, selectedPartici
   }
 }
 const ParticipantTypes = fn(5693).ParticipantTypes;
-const VoicePanelModes = fn(11790).VoicePanelModes;
+const VoicePanelModes = fn(11792).VoicePanelModes;
 let closure_9 = {
-  participantType: "Path",
-  selectedParticipantId: "text",
+  participantType: "formatToPlainString",
+  selectedParticipantId: "delete",
   selectedParticipantSpeaking: 0,
   selectedParticipantStreamId: null,
-  selectedParticipantUserId: "absolute",
+  selectedParticipantUserId: 0.565,
 };
 let items = [ChannelRTCStore, ApplicationStreamingStore, AuthenticationStore, MediaEngineStore];
 const size = fn(2);

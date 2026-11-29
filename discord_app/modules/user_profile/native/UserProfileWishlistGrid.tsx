@@ -53,8 +53,8 @@ class WishlistEmptyState {
   }
 }
 const View = fn(17).View;
-let closure_10 = fn(11120).isCollectiblesWishlistItemRecord;
-const getWishlistProductLines = fn(11118).getWishlistProductLines;
+let closure_10 = fn(11121).isCollectiblesWishlistItemRecord;
+const getWishlistProductLines = fn(11119).getWishlistProductLines;
 let Constants = fn(6137);
 ({ TrackUserProfileWishlistActions: closure_15, UserProfileSections: closure_16 } = Constants);
 Constants = fn(1071);
@@ -358,7 +358,7 @@ export default function UserProfileWishlistGrid(wishlistId) {
           const obj3 = { value, done: true };
           return obj3;
         } else {
-          return { value: "HermesInternal", done: null };
+          return { value: "JSON", done: "JSON" };
         }
       } else {
         try {
@@ -714,7 +714,7 @@ export default function UserProfileWishlistGrid(wishlistId) {
     obj.productLines = tmp4;
     trackUserProfileWishlistAction(obj);
     ActionSheetActionCreatorsDefault.openLazy(
-      asyncRequireImpl(15066, dependencyMap.paths),
+      asyncRequireImpl(15067, dependencyMap.paths),
       "EditWishlistActionSheet",
       { wishlistId, analyticsContext: context, analyticsLocations },
       "stack",

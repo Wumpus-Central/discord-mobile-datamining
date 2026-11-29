@@ -72,7 +72,7 @@ let closure_7 = async function _openMediaModal() {
     const obj4 = { sources, initialIndex: tmp24 };
     const obj5 = { channelId, numMediaItems: sources.length, source };
   });
-  await "HermesInternal";
+  await "JSON";
   initialIndex = tmp2;
   ({ originViewOrOriginLayout: closure_129_0, initialIndex } = closure_0);
   if (initialIndex === undefined) {
@@ -102,7 +102,7 @@ let closure_7 = async function _openMediaModal() {
       openAs: 0,
     }),
   );
-  return "Path";
+  return "formatToPlainString";
 };
 const MEDIA_MODAL_KEY = fn(1071).MEDIA_MODAL_KEY;
 let size = fn(2);

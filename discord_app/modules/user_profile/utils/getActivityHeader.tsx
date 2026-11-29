@@ -241,7 +241,7 @@ export default function getActivityHeader(session_id) {
             obj28.platformLabel = str;
             obj = obj28;
           } else {
-            obj = { text: "r", platformIcon: icon, platformLabel: str };
+            obj = { text: "isArray", platformIcon: icon, platformLabel: str };
           }
         }
       }

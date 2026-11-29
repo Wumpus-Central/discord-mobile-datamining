@@ -59,7 +59,7 @@ function FailedUserRow(user) {
       isMobileOnline: false,
       isVROnline: null,
       size: true,
-      avatarDecoration: 6,
+      avatarDecoration: false,
       autoStatusCutout: null,
     };
     let tmp13 = null;
@@ -98,11 +98,11 @@ function FailedChannelRow(channel) {
   const obj = channel(504);
   const tmp3 = useChannelNameDefault(channel);
   const items1 = [
-    closure_10(channel(11573).GuildIconWithChannelType, {
+    closure_10(channel(11575).GuildIconWithChannelType, {
       "aria-label": "",
       guild: stateFromStores,
       channel,
-      size: channel(11573).GuildIconWithChannelTypeSizes.SMALL_32,
+      size: channel(11575).GuildIconWithChannelTypeSizes.SMALL_32,
     }),
     closure_10(channel(5634).Text, {
       style: tmp.label,

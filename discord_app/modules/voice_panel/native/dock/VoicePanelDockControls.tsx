@@ -7,7 +7,7 @@ import IconButton from "../../../../design/components/Button/native/IconButton.n
 import _modDef9026 from "../../../../../_runtime/metro/09026__.js";
 import VoiceActionUtils from "../../../video_calls/native/VoiceActionUtils.tsx";
 import VoicePanelStateContextDefault from "../VoicePanelStateContext.tsx";
-import _modDef13524 from "../../../../../_runtime/metro/13524__.js";
+import _modDef13525 from "../../../../../_runtime/metro/13525__.js";
 import useDockBoxShadowDefault from "useDockBoxShadow.tsx";
 import useSoundboardConfig from "../hooks/useSoundboardConfig.tsx";
 import VoicePanelDockPTTButtonDefault from "VoicePanelDockPTTButton.tsx";
@@ -106,7 +106,7 @@ function DockSoundboardButton(arg0) {
   };
   const intl = util.intl;
   obj.accessibilityLabel = intl.string(util.t.ABjMWI);
-  obj.icon = _modDef13524;
+  obj.icon = _modDef13525;
   obj.onPress = onPress;
   obj.disabled = disabled;
   obj.accessibilityHint = disabledAccessibilityHint;
@@ -118,7 +118,7 @@ const jsxProd = fn(21);
 ({ jsx: closure_9, jsxs: closure_10 } = jsxProd);
 const createStyles = fn(5043);
 let obj = {
-  actions: { flexDirection: "row", alignItems: "center", gap: fn(11813).DOCK_GAP },
+  actions: { flexDirection: "row", alignItems: "center", gap: fn(11815).DOCK_GAP },
   buttonShadow: { borderRadius: nativeDefault.modules.button.BORDER_RADIUS },
 };
 let closure_11 = createStyles.createStyles(obj);

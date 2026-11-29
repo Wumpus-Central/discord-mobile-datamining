@@ -40,7 +40,7 @@ export default noop.memo(function UserSettingsAppIcons() {
         const obj3 = { value, done: true };
         return obj3;
       } else {
-        return { value: "HermesInternal", done: null };
+        return { value: "JSON", done: "JSON" };
       }
     } else {
       try {
@@ -62,7 +62,7 @@ export default noop.memo(function UserSettingsAppIcons() {
             c7 = 2;
             c8 = 1;
             const obj6 = {
-              value: stateFromStores(16066).ensureHexagonCampaignEnrollment(constants.APP_ICON),
+              value: stateFromStores(16067).ensureHexagonCampaignEnrollment(constants.APP_ICON),
               done: false,
             };
             return obj6;
@@ -82,12 +82,12 @@ export default noop.memo(function UserSettingsAppIcons() {
             const obj7 = { value, done: true };
             return obj7;
           } else if (value) {
-            const tmp51 = stateFromStores(16066);
+            const tmp51 = stateFromStores(16067);
             dependencyMap = tmp51;
             closure_1 = tmp51.saveHexagonCampaignPreviousAppIcon;
             c7 = 3;
             c8 = 1;
-            const obj9 = { value: stateFromStores(13908).fetchCurrentAppIcon(), done: false };
+            const obj9 = { value: stateFromStores(13909).fetchCurrentAppIcon(), done: false };
             return obj9;
           } else {
             const obj10 = { text: null };
@@ -118,7 +118,7 @@ export default noop.memo(function UserSettingsAppIcons() {
             }
             c7 = 4;
             c8 = 1;
-            const obj15 = { value: stateFromStores(13908).setAppIcon(closure_131_0, premiumType), done: false };
+            const obj15 = { value: stateFromStores(13909).setAppIcon(closure_131_0, premiumType), done: false };
             return obj15;
           }
         } else if (arg0 === 1) {
@@ -132,20 +132,20 @@ export default noop.memo(function UserSettingsAppIcons() {
           return obj16;
         } else {
           if (value) {
-            const result = stateFromStores(16066).markHexagonCampaignPerkApplied(constants.APP_ICON);
-            const obj = stateFromStores(16066);
+            const result = stateFromStores(16067).markHexagonCampaignPerkApplied(constants.APP_ICON);
+            const obj = stateFromStores(16067);
             const obj17 = { perks: null, content: null, contentSurface: null };
             items = [constants.APP_ICON];
             obj17.perks = items;
             obj17.content = stateFromStores(6874).QuestContent.APP_ICON_SETTINGS;
-            obj17.contentSurface = stateFromStores(16067).HexagonCampaignContentSurface.APP_ICON_PICKER;
-            const result1 = stateFromStores(16067).trackHexagonCampaignPerkAction(obj17);
-            const obj2 = stateFromStores(16067);
+            obj17.contentSurface = stateFromStores(16068).HexagonCampaignContentSurface.APP_ICON_PICKER;
+            const result1 = stateFromStores(16068).trackHexagonCampaignPerkAction(obj17);
+            const obj2 = stateFromStores(16068);
           }
           c5 = 0;
           closure_132_7(null);
           c8 = 3;
-          return { value: "HermesInternal", done: null };
+          return { value: "JSON", done: "JSON" };
         }
       } catch (tmp68) {
         closure_6 = tmp68;
@@ -169,7 +169,7 @@ export default noop.memo(function UserSettingsAppIcons() {
         const obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "HermesInternal", done: null };
+        return { value: "JSON", done: "JSON" };
       }
     } else {
       try {
@@ -241,7 +241,7 @@ export default noop.memo(function UserSettingsAppIcons() {
                     }
                     dependencyMap = 2;
                     v3 = num2;
-                    const obj10 = { value: tmp8(13908).setAppIcon(id, premiumType), done: false };
+                    const obj10 = { value: tmp8(13909).setAppIcon(id, premiumType), done: false };
                     return obj10;
                   }
                   tmp8Result3 = tmp8(5071);
@@ -253,7 +253,7 @@ export default noop.memo(function UserSettingsAppIcons() {
                   dependencyMap = 3;
                   v3 = num2;
                   const obj11 = {
-                    value: stateFromStores(13908).setAppIcon(
+                    value: stateFromStores(13909).setAppIcon(
                       stateFromStores(5069).FreemiumAppIconIds.DEFAULT,
                       premiumType1,
                     ),
@@ -305,8 +305,8 @@ export default noop.memo(function UserSettingsAppIcons() {
   items = [setPending];
   stateFromStores = stateFromStores(504).useStateFromStores(items, () => setPending.getCurrentUser());
   let obj = stateFromStores(504);
-  importDefault = stateFromStores(13908).useCurrentAppIcon();
-  let obj2 = stateFromStores(13908);
+  importDefault = stateFromStores(13909).useCurrentAppIcon();
+  let obj2 = stateFromStores(13909);
   const isPremiumResult = stateFromStores(2109).isPremium(stateFromStores);
   dependencyMap = isPremiumResult;
   const analyticsLocations = useAnalyticsLocationsDefault().analyticsLocations;

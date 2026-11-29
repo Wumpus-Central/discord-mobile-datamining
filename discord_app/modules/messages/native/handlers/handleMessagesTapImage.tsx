@@ -225,6 +225,6 @@ export function handleMessagesTapImage(tapImageData) {
       tmp12 = message1;
     }
   } else {
-    embedId(12030);
+    embedId(12032);
   }
 }

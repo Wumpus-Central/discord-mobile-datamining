@@ -1,6 +1,6 @@
 // discord_app/modules/conjure/server_share/native/ConjureServerChangeButtons.tsx
-import showConjureProjectServerSheetDefault from "showConjureProjectServerSheet.tsx";
 import openConjureMakePersonalAlertDefault from "openConjureMakePersonalAlert.tsx";
+import showConjureProjectServerSheetDefault from "showConjureProjectServerSheet.tsx";
 import noop from "../../../../../_runtime/metro/00019__.js";
 
 const require = fn;
@@ -14,7 +14,7 @@ export default function ConjureServerChangeButtons(projectId) {
   ({ change, current, onReply } = projectId);
   dependencyMap = undefined;
   action = undefined;
-  const iter = onReply(18840)(projectId, change);
+  const iter = onReply(18848)(projectId, change);
   ({ project: c2, action } = iter);
   let done = iter.done;
   const keep_label = change.keep_label;

@@ -32,7 +32,7 @@ let closure_24 = async function _runPrimaryAppCommandOrJoinEmbeddedActivity(arg0
       const obj2 = { value, done: true };
       return obj2;
     } else {
-      return { value: "HermesInternal", done: null };
+      return { value: "JSON", done: "JSON" };
     }
   } else {
     try {
@@ -77,7 +77,7 @@ let closure_24 = async function _runPrimaryAppCommandOrJoinEmbeddedActivity(arg0
           closure_140_25 = undefined;
           c16 = 1;
           c17 = 1;
-          return { value: "Path", done: true };
+          return { value: "formatToPlainString", done: true };
         }
       } else if (1 === tmp7) {
         if (arg0 === 1) {
@@ -289,7 +289,7 @@ let closure_24 = async function _runPrimaryAppCommandOrJoinEmbeddedActivity(arg0
                 application = application.getApplication(arg0);
                 const result = closure_1_0(2151).supportsEmbeddedSurface(application, closure_1_0(5687).EmbeddedSurfaceType.MAIN);
                 const obj = closure_1_0(2151);
-                const result1 = closure_1_0(10109).isActivityInTextSupportedForChannel(type);
+                const result1 = closure_1_0(10110).isActivityInTextSupportedForChannel(type);
                 if (tmp2) {
                   tmp2 = result;
                 }
@@ -421,7 +421,7 @@ let closure_26 = async function _maybeSendPrimaryAppCommand(arg0) {
       let obj2 = { value, done: true };
       return obj2;
     } else {
-      return { value: "HermesInternal", done: null };
+      return { value: "JSON", done: "JSON" };
     }
   } else {
     try {
@@ -458,7 +458,7 @@ let closure_26 = async function _maybeSendPrimaryAppCommand(arg0) {
           let currentUser;
           c5 = 1;
           c6 = 1;
-          return { value: "Path", done: true };
+          return { value: "formatToPlainString", done: true };
         }
       } else if (1 === tmp7) {
         if (arg0 === 1) {
@@ -608,7 +608,7 @@ let closure_26 = async function _maybeSendPrimaryAppCommand(arg0) {
                     };
                   }
                 };
-                nonce(10091)(obj);
+                nonce(10092)(obj);
               });
               c5 = 7;
               c6 = 1;
@@ -708,7 +708,7 @@ let closure_28 = async function _joinEmbeddedActivity(arg0) {
       const obj2 = { value, done: true };
       return obj2;
     } else {
-      return { value: "HermesInternal", done: null };
+      return { value: "JSON", done: "JSON" };
     }
   } else {
     try {
@@ -743,7 +743,7 @@ let closure_28 = async function _joinEmbeddedActivity(arg0) {
           closure_130_15 = undefined;
           c4 = 1;
           c5 = 1;
-          return { value: "Path", done: true };
+          return { value: "formatToPlainString", done: true };
         }
       } else if (1 === tmp5) {
         if (arg0 === 1) {
@@ -1007,7 +1007,7 @@ let closure_30 = async function _uploadImageAttachment(arg0) {
         const obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "HermesInternal", done: null };
+        return { value: "JSON", done: "JSON" };
       }
     } else {
       try {
@@ -1085,10 +1085,10 @@ let closure_31 = async function _sendEmbeddedActivityInvite() {
     closure_130_1(closure_130_2[56]).sendInvite(closure_129_1, closure_129_5.code, closure_129_3, closure_129_4);
     closure_130_1(closure_130_2[56]);
   }
-  await "HermesInternal";
+  await "JSON";
   closure_1 = tmp2;
   ({ activityChannelId: closure_129_0, invitedChannelId: closure_129_1, applicationId: closure_129_2, location: closure_129_3, inviteAnalyticsMetadata: closure_129_4 } = closure_0);
-  return "Path";
+  return "formatToPlainString";
 };
 let closure_32 = async function _sendEmbeddedActivityInviteUser() {
   await closure_130_1(closure_130_2[54]).createInvite(closure_129_0, { target_type: closure_130_0(closure_130_2[55]).InviteTargetTypes.EMBEDDED_APPLICATION, target_application_id: closure_129_1 }, closure_129_3);
@@ -1107,10 +1107,10 @@ let closure_32 = async function _sendEmbeddedActivityInviteUser() {
   }
   { target_type: closure_130_0(closure_130_2[55]).InviteTargetTypes.EMBEDDED_APPLICATION, target_application_id: closure_129_1 };
   closure_130_1(closure_130_2[56]).sendInvite(closure_129_7, closure_129_6.code, closure_129_3, closure_129_4, content);
-  await "HermesInternal";
+  await "JSON";
   closure_1 = tmp2;
   ({ channelId: closure_129_0, applicationId: closure_129_1, userId: closure_129_2, location: closure_129_3, inviteAnalyticsMetadata: closure_129_4, prefixedContent: closure_129_5 } = closure_0);
-  return "Path";
+  return "formatToPlainString";
 };
 let closure_33 = async function _validateTestMode(arg0) {
   if (c1 === 2) {
@@ -1123,7 +1123,7 @@ let closure_33 = async function _validateTestMode(arg0) {
       const obj2 = { value, done: true };
       return obj2;
     } else {
-      return { value: "HermesInternal", done: null };
+      return { value: "JSON", done: "JSON" };
     }
   } else {
     try {
@@ -1189,7 +1189,7 @@ let closure_34 = async function _refreshProxyTicket() {
         const obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "HermesInternal", done: null };
+        return { value: "JSON", done: "JSON" };
       }
     } else {
       try {
@@ -1305,7 +1305,7 @@ let closure_34 = async function _refreshProxyTicket() {
     }
   })();
 };
-let closure_5 = fn(10048).getOrFetchApplicationCommandIndexForTarget;
+let closure_5 = fn(10049).getOrFetchApplicationCommandIndexForTarget;
 let closure_16 = fn(2145).SUPPORTED_ACTIVITY_IN_TEXT_CHANNEL_TYPES;
 const Constants = fn(1071);
 ({ AnalyticEvents: closure_17, AnalyticsGameOpenTypes: closure_18, ChannelTypes: closure_19, Endpoints: closure_20, PopoutWindowKeys: closure_21 } = Constants);

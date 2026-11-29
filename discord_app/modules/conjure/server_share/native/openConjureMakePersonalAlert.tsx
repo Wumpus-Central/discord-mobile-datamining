@@ -1,8 +1,8 @@
 // discord_app/modules/conjure/server_share/native/openConjureMakePersonalAlert.tsx
 import _modDef4245 from "../../intl/ConjureUntranslated.messages.js";
 import useAlertStore from "../../../../design/components/AlertModal/native/useAlertStore.native.tsx";
-import ConjureChangeListDefault from "ConjureChangeList.tsx";
 import useConjureMakePersonalDefault from "../useConjureMakePersonal.tsx";
+import ConjureChangeListDefault from "ConjureChangeList.tsx";
 import asyncGeneratorStep from "../../../../../_runtime/00005_asyncGeneratorStep.js";
 import noop from "../../../../../_runtime/metro/00019__.js";
 
@@ -19,7 +19,7 @@ function ConjureMakePersonalAlert(project) {
         const obj3 = { value, done: true };
         return obj3;
       } else {
-        return { value: "HermesInternal", done: null };
+        return { value: "JSON", done: "JSON" };
       }
     } else {
       try {
@@ -59,7 +59,7 @@ function ConjureMakePersonalAlert(project) {
             const obj7 = { text: closure_128_0, variant: "success" };
             tmp5(5725).open("CONJURE_MADE_PERSONAL", obj7);
             c3 = 3;
-            return { value: "HermesInternal", done: null };
+            return { value: "JSON", done: "JSON" };
           }
         }
       } catch (tmp19) {

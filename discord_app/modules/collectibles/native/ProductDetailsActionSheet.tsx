@@ -473,15 +473,15 @@ function ManagedProductDetailsActionSheetInner(skuId) {
   const initialVariantIndex = skuId.initialVariantIndex;
   let ref1;
   ({ analyticsLocations, stageCollectibleChangeForEditProfile } = skuId);
-  const collectiblesShopProduct = skuId(11608).useCollectiblesShopProduct(skuId, {
+  const collectiblesShopProduct = skuId(11610).useCollectiblesShopProduct(skuId, {
     needsCategory: false,
     seedCategoryStore: true,
   });
   const product = collectiblesShopProduct.product;
   dependencyMap = product;
   ({ state, retry } = collectiblesShopProduct);
-  let obj = skuId(11608);
-  const getOrFetchPurchases = skuId(11150).useGetOrFetchPurchases();
+  let obj = skuId(11610);
+  const getOrFetchPurchases = skuId(11151).useGetOrFetchPurchases();
   items = [product];
   ({ hasPreviouslyFetched, fetchPurchasesError } = getOrFetchPurchases);
   const obj3 = closure_6(() => {
@@ -493,7 +493,7 @@ function ManagedProductDetailsActionSheetInner(skuId) {
     }
     return googleSkuIds;
   }, items);
-  const obj2 = skuId(11150);
+  const obj2 = skuId(11151);
   const tmp5 = initialVariantIndex;
   initialVariantIndex(9270).useLoadedGoogleSkuIds(obj3);
   const obj4 = initialVariantIndex(9270);
@@ -541,7 +541,7 @@ function ManagedProductDetailsActionSheetInner(skuId) {
     }
   }
   if ("error" === state) {
-    const obj7 = { Illustration: tmp(11604).NoResults, body: null, children: null };
+    const obj7 = { Illustration: tmp(11606).NoResults, body: null, children: null };
     const intl = tmp(1112).intl;
     obj7.body = intl.string(tmp(1112).t.eAn6z2);
     const obj8 = { text: null, onPress: null };
@@ -553,7 +553,7 @@ function ManagedProductDetailsActionSheetInner(skuId) {
     tmp10 = closure_14;
   } else {
     tmp10 = closure_14;
-    tmp11 = closure_14(tmp5(11644), {});
+    tmp11 = closure_14(tmp5(11646), {});
   }
   ref = ref1.useRef(null);
 }

@@ -8,10 +8,10 @@ require = fn;
 function formatFontScale(arg0) {
   return 100 * FontScales[Math.round(Math, arg0)] + "%";
 }
-const useFontScaleStore = fn(16883).useFontScaleStore;
+const useFontScaleStore = fn(16891).useFontScaleStore;
 const FontScales = fn(1081).FontScales;
 const jsx = fn(21).jsx;
-const SettingBuilders = fn(11970);
+const SettingBuilders = fn(11972);
 const slider = SettingBuilders.createSlider({
   useTitle() {
     const intl = util.intl;

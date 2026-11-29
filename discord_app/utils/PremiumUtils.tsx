@@ -2431,35 +2431,35 @@ const frozen = Object.freeze({
   calculateYearlyPlanMonthlyRateAmount,
   getDaysSincePremium,
   getDaysRemainingUntilSubscriptionCurrentPeriodEnds,
-  canUseAnimatedEmojis: fn(9822).canUseAnimatedEmojis,
-  canUseEmojisEverywhere: fn(9822).canUseEmojisEverywhere,
-  canUseSoundboardEverywhere: fn(9822).canUseSoundboardEverywhere,
-  canUseCustomCallSounds: fn(9822).canUseCustomCallSounds,
-  canUploadLargeFiles: fn(9822).canUploadLargeFiles,
-  canUseBadges: fn(9822).canUseBadges,
-  canUseHighVideoUploadQuality: fn(9822).canUseHighVideoUploadQuality,
-  canEditDiscriminator: fn(9822).canEditDiscriminator,
-  hasBoostDiscount: fn(9822).hasBoostDiscount,
-  canUseAnimatedAvatar: fn(9822).canUseAnimatedAvatar,
-  canInstallPremiumApplications: fn(9822).canInstallPremiumApplications,
-  canUseIncreasedMessageLength: fn(9822).canUseIncreasedMessageLength,
-  canUseIncreasedGuildCap: fn(9822).canUseIncreasedGuildCap,
-  canRedeemPremiumPerks: fn(9822).canRedeemPremiumPerks,
-  canUsePremiumProfileCustomization: fn(9822).canUsePremiumProfileCustomization,
-  canUsePremiumAppIcons: fn(9822).canUsePremiumAppIcons,
-  canUsePremiumGuildMemberProfile: fn(9822).canUsePremiumGuildMemberProfile,
-  canUseClientThemes: fn(9822).canUseClientThemes,
-  canStreamQuality: fn(9822).canStreamQuality,
-  canUseQuestOrbMultiplier: fn(9822).canUseQuestOrbMultiplier,
-  hasFreeBoosts: fn(9822).hasFreeBoosts,
-  canUseCustomStickersEverywhere: fn(9822).canUseCustomStickersEverywhere,
-  canUseCustomBackgrounds: fn(9822).canUseCustomBackgrounds,
-  canUseCollectibles: fn(9822).canUseCollectibles,
-  canUseMonthlyOrbs: fn(9822).canUseMonthlyOrbs,
-  canUseShopDiscounts: fn(9822).canUseShopDiscounts,
-  canUseMoreQuestOrbs: fn(9822).canUseMoreQuestOrbs,
+  canUseAnimatedEmojis: fn(9823).canUseAnimatedEmojis,
+  canUseEmojisEverywhere: fn(9823).canUseEmojisEverywhere,
+  canUseSoundboardEverywhere: fn(9823).canUseSoundboardEverywhere,
+  canUseCustomCallSounds: fn(9823).canUseCustomCallSounds,
+  canUploadLargeFiles: fn(9823).canUploadLargeFiles,
+  canUseBadges: fn(9823).canUseBadges,
+  canUseHighVideoUploadQuality: fn(9823).canUseHighVideoUploadQuality,
+  canEditDiscriminator: fn(9823).canEditDiscriminator,
+  hasBoostDiscount: fn(9823).hasBoostDiscount,
+  canUseAnimatedAvatar: fn(9823).canUseAnimatedAvatar,
+  canInstallPremiumApplications: fn(9823).canInstallPremiumApplications,
+  canUseIncreasedMessageLength: fn(9823).canUseIncreasedMessageLength,
+  canUseIncreasedGuildCap: fn(9823).canUseIncreasedGuildCap,
+  canRedeemPremiumPerks: fn(9823).canRedeemPremiumPerks,
+  canUsePremiumProfileCustomization: fn(9823).canUsePremiumProfileCustomization,
+  canUsePremiumAppIcons: fn(9823).canUsePremiumAppIcons,
+  canUsePremiumGuildMemberProfile: fn(9823).canUsePremiumGuildMemberProfile,
+  canUseClientThemes: fn(9823).canUseClientThemes,
+  canStreamQuality: fn(9823).canStreamQuality,
+  canUseQuestOrbMultiplier: fn(9823).canUseQuestOrbMultiplier,
+  hasFreeBoosts: fn(9823).hasFreeBoosts,
+  canUseCustomStickersEverywhere: fn(9823).canUseCustomStickersEverywhere,
+  canUseCustomBackgrounds: fn(9823).canUseCustomBackgrounds,
+  canUseCollectibles: fn(9823).canUseCollectibles,
+  canUseMonthlyOrbs: fn(9823).canUseMonthlyOrbs,
+  canUseShopDiscounts: fn(9823).canUseShopDiscounts,
+  canUseMoreQuestOrbs: fn(9823).canUseMoreQuestOrbs,
   formatPriceString,
-  StreamQuality: fn(9822).StreamQuality,
+  StreamQuality: fn(9823).StreamQuality,
 });
 const size = fn(2);
 let result = size.fileFinishedImporting("utils/PremiumUtils.tsx");
@@ -3462,8 +3462,8 @@ export const isPremiumAtLeast = fn(2109).isPremiumAtLeast;
 export const isPremiumAtMost = fn(2109).isPremiumAtMost;
 export const isPremium = fn(2109).isPremium;
 export const isPremiumExactly = fn(2109).isPremiumExactly;
-export const getMaxFileSizeForPremiumType = fn(9822).getMaxFileSizeForPremiumType;
-export const StreamQuality = fn(9822).StreamQuality;
+export const getMaxFileSizeForPremiumType = fn(9823).getMaxFileSizeForPremiumType;
+export const StreamQuality = fn(9823).StreamQuality;
 export function useHasTier2Premium() {
   items = [UserStore];
   const stateFromStores = initialize.useStateFromStores(items, () => currentUser.getCurrentUser());

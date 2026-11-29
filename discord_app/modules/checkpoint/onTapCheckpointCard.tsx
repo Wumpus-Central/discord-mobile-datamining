@@ -31,10 +31,10 @@ let closure_4 = async function _onTapCheckpointCard(arg0) {
     c4 = 3;
     return { value, done: true };
   }
-  await "HermesInternal";
+  await "JSON";
   closure_1 = tmp2;
   ({ message: closure_129_0, authorId: closure_129_1 } = closure_0);
-  return "Path";
+  return "formatToPlainString";
 };
 const size = fn(2);
 let result = size.fileFinishedImporting("modules/checkpoint/onTapCheckpointCard.tsx");

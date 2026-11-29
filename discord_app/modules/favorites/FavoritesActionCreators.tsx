@@ -271,7 +271,7 @@ let closure_36 = async function _addFavoriteChannelsToParent(arg0) {
       let obj2 = { value, done: true };
       return obj2;
     } else {
-      return { value: "HermesInternal", done: null };
+      return { value: "JSON", done: "JSON" };
     }
   } else {
     try {
@@ -304,7 +304,7 @@ let closure_36 = async function _addFavoriteChannelsToParent(arg0) {
           closure_132_5 = undefined;
           c6 = 1;
           c7 = 1;
-          return { value: "Path", done: true };
+          return { value: "formatToPlainString", done: true };
         }
       } else {
         if (1 === tmp5) {
@@ -394,7 +394,7 @@ let closure_36 = async function _addFavoriteChannelsToParent(arg0) {
                       let tmp43 = closure_2_26(favoriteChannels.favoriteChannels);
                       let tmp46 = closure_2_27(favoriteChannels.favoriteChannels, tmp7);
                       flag = true;
-                      let obj3 = closure_0(10753);
+                      let obj3 = closure_0(10754);
                       let type;
                       if (tmp31 != null) {
                         type = tmp31.type;
@@ -418,7 +418,7 @@ let closure_36 = async function _addFavoriteChannelsToParent(arg0) {
                     if (flag) {
                       let BoolValue = closure_0(1226).BoolValue;
                       favoriteChannels.guildVisible = BoolValue.create({ value: true });
-                      let obj4 = closure_0(10753);
+                      let obj4 = closure_0(10754);
                       let str = "auto";
                       let result1 = obj4.trackFavoritesGuildVisibilitySettingToggled("auto", true);
                     }
@@ -461,10 +461,10 @@ let closure_37 = async function _addFavoriteChannels() {
     parentId = null;
   }
   await closure_131_35(closure_130_0, { parentId }, closure_130_2);
-  await "HermesInternal";
+  await "JSON";
   closure_2 = tmp2;
   ({ channelIds: closure_130_0, parentId: closure_130_1, source: closure_130_2 } = closure_0);
-  return "Path";
+  return "formatToPlainString";
 };
 function removeFavoriteChannel(id, arg1) {
   _require = id;
@@ -562,7 +562,7 @@ let closure_40 = async function _removeInactiveFavoriteThreads(arg0) {
       let obj2 = { value, done: true };
       return obj2;
     } else {
-      return { value: "HermesInternal", done: null };
+      return { value: "JSON", done: "JSON" };
     }
   } else {
     try {
@@ -581,7 +581,7 @@ let closure_40 = async function _removeInactiveFavoriteThreads(arg0) {
           const obj4 = {
             update(favoriteChannels) {
               const favoritesCleanupCandidates =
-                favoriteChannels(10755).getFavoritesCleanupCandidates(favoriteChannels);
+                favoriteChannels(10756).getFavoritesCleanupCandidates(favoriteChannels);
               const found = favoritesCleanupCandidates.filter((id) => {
                 let hasItem = set.has(id.id);
                 if (hasItem) {
@@ -599,7 +599,7 @@ let closure_40 = async function _removeInactiveFavoriteThreads(arg0) {
                   favoriteChannels = arg0.favoriteChannels;
                   let id = item10015.id;
                   delete tmp2[tmp];
-                  let obj2 = favoriteChannels(10753);
+                  let obj2 = favoriteChannels(10754);
                   let result = obj2.trackFavoritesGuildRemoveFromFavorites(
                     item10015.type,
                     closure_1_28(arg0.favoriteChannels),
@@ -607,7 +607,7 @@ let closure_40 = async function _removeInactiveFavoriteThreads(arg0) {
                   continue;
                 }
               }
-              const obj = favoriteChannels(10755);
+              const obj = favoriteChannels(10756);
             },
           };
           c3 = 1;
@@ -624,7 +624,7 @@ let closure_40 = async function _removeInactiveFavoriteThreads(arg0) {
         return obj;
       } else {
         c2 = 3;
-        return { value: "HermesInternal", done: null };
+        return { value: "JSON", done: "JSON" };
       }
     } catch (tmp13) {
       c2 = tmp;
@@ -646,7 +646,7 @@ let closure_44 = async function _pruneInactiveFavoriteThreads() {
       const obj2 = { value, done: true };
       return obj2;
     } else {
-      return { value: "HermesInternal", done: null };
+      return { value: "JSON", done: "JSON" };
     }
   } else {
     try {
@@ -733,7 +733,7 @@ let closure_44 = async function _pruneInactiveFavoriteThreads() {
         return obj;
       }
       c3 = 3;
-      return { value: "HermesInternal", done: null };
+      return { value: "JSON", done: "JSON" };
     } catch (tmp27) {
       c3 = tmp;
       throw tmp27;
@@ -751,7 +751,7 @@ let closure_45 = async function _addFavoriteCategory(arg0) {
       let obj2 = { value, done: true };
       return obj2;
     } else {
-      return { value: "HermesInternal", done: null };
+      return { value: "JSON", done: "JSON" };
     }
   } else {
     try {
@@ -781,7 +781,7 @@ let closure_45 = async function _addFavoriteCategory(arg0) {
                   const obj2 = { limit: tmp5, canUpsell: false };
                   let tmp6 = obj2;
                 } else {
-                  const favoritesLimits = closure_0(10743).getFavoritesLimits();
+                  const favoritesLimits = closure_0(10744).getFavoritesLimits();
                   ({ favoriteLimit, canUpsellFavoriteLimit } = favoritesLimits);
                   tmp6 = null;
                   if (closure_0(1195).FavoriteChannelType.CATEGORY !== closure_0(1195).FavoriteChannelType.CATEGORY) {
@@ -797,12 +797,12 @@ let closure_45 = async function _addFavoriteCategory(arg0) {
                     }
                     tmp4Result = closure_1(12);
                   }
-                  const tmpResult = closure_0(10743);
+                  const tmpResult = closure_0(10744);
                 }
                 if (null != tmp6) {
                   const limit = tmp6.limit;
                   if (tmp6.canUpsell) {
-                    closure_1(10745)(limit);
+                    closure_1(10746)(limit);
                   } else {
                     const obj4 = { title: null, body: null };
                     const intl = closure_0(1112).intl;
@@ -854,10 +854,10 @@ let closure_45 = async function _addFavoriteCategory(arg0) {
 };
 let closure_46 = async function _addFavoriteChannelsToCategory() {
   await closure_130_35(closure_129_0, { categoryName: closure_129_1 }, closure_129_2);
-  await "HermesInternal";
+  await "JSON";
   closure_1 = tmp2;
   ({ channelIds: closure_129_0, categoryName: closure_129_1, source: closure_129_2 } = closure_0);
-  return "Path";
+  return "formatToPlainString";
 };
 let closure_47 = async function _autoAddJoinedThreadToFavorites(arg0) {
   if (c2 === 2) {
@@ -870,7 +870,7 @@ let closure_47 = async function _autoAddJoinedThreadToFavorites(arg0) {
       const obj2 = { value, done: true };
       return obj2;
     } else {
-      return { value: "HermesInternal", done: null };
+      return { value: "JSON", done: "JSON" };
     }
   } else {
     try {
@@ -941,7 +941,7 @@ let closure_47 = async function _autoAddJoinedThreadToFavorites(arg0) {
         return obj;
       }
       c2 = 3;
-      return { value: "HermesInternal", done: null };
+      return { value: "JSON", done: "JSON" };
     } catch (tmp16) {
       c2 = tmp;
       throw tmp16;
@@ -1128,7 +1128,7 @@ export function setFavoritesAutoAddJoinedThreads(autoAdd) {
               tmp10(6046).show(obj);
               const tmp10Result2 = tmp10(6046);
             }
-            str = tmp10(10745)(CATEGORY);
+            str = tmp10(10746)(CATEGORY);
             obj5 = applyDefault;
           }
         }

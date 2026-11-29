@@ -80,13 +80,13 @@ const PremiumConstants = fn(1389);
 const OfferTriggerTypes = fn(1082).OfferTriggerTypes;
 let closure_17 = performance.now();
 let cooldownExpirationTimestamps = {
-  userOffersLastFetchedAtDate: "r",
+  userOffersLastFetchedAtDate: "isArray",
   userTrialOffers: {},
   userDiscountOffers: {},
-  userDiscounts: "\u{1F9D1}\u{1F3FB}\u200D\u{1F3ED}",
+  userDiscounts: "\u{1F9B5}\u{1F3FC}",
   isFetching: true,
   lastFetchSuccessful: null,
-  shouldTriggerOffer: 12.1,
+  shouldTriggerOffer: 11,
   cooldownExpirationTimestamps: {
     [OfferTriggerTypes.CHANNEL_OPENED]: 0,
     [OfferTriggerTypes.JOIN_VOICE_CHANNEL]: 0,

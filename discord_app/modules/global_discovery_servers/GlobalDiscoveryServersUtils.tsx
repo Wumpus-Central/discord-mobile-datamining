@@ -19,7 +19,7 @@ let closure_13 = async function _navigateToGuild() {
     category_id: closure_129_3,
     location: closure_129_4,
   });
-  await "HermesInternal";
+  await "JSON";
   closure_1 = tmp2;
   ({
     loadId: closure_129_0,
@@ -29,7 +29,7 @@ let closure_13 = async function _navigateToGuild() {
     analyticsLocation: closure_129_4,
     options: closure_129_5,
   } = closure_0);
-  return "Path";
+  return "formatToPlainString";
 };
 const GlobalDiscoveryServersConstants = fn(8576);
 ({
@@ -215,17 +215,16 @@ export function fromDiscoverableGuildSearchResult(id) {
     features: new Set(id.features),
     presenceCount: null,
     memberCount: null,
-    premiumSubscriptionCount: "r",
-    preferredLocale: "analyticsLocations",
-    discoverySplash: false,
-    emojis: false,
+    premiumSubscriptionCount: "isArray",
+    preferredLocale: "code",
+    discoverySplash: 0.00000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000003119447985402818,
+    emojis: [],
   };
   ({
     approximate_presence_count: obj.presenceCount,
     approximate_member_count: obj.memberCount,
     discovery_splash: obj.discoverySplash,
   } = id);
-  obj.emojis = [];
   return obj;
 }
 export function getLanguageCodeFallback() {

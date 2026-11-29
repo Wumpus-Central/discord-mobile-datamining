@@ -16,14 +16,14 @@ export default function resolveUserProfileCodedLink(arg0, arg1) {
   let guild_id;
   if (flag) {
     let isUserProfileEmbedRenderingMobileEnabled =
-      tmp(11982).getIsUserProfileEmbedRenderingMobileEnabled(MessageCodedLinkManager);
+      tmp(11984).getIsUserProfileEmbedRenderingMobileEnabled(MessageCodedLinkManager);
     let tmp6 = tmp;
-    const tmpResult = tmp(11982);
+    const tmpResult = tmp(11984);
   } else {
     isUserProfileEmbedRenderingMobileEnabled =
-      tmp(19795).getIsUserProfileEmbedRenderingEnabled(MessageCodedLinkManager);
+      tmp(19804).getIsUserProfileEmbedRenderingEnabled(MessageCodedLinkManager);
     tmp6 = tmp;
-    const tmpResult2 = tmp(19795);
+    const tmpResult2 = tmp(19804);
   }
   if (isUserProfileEmbedRenderingMobileEnabled) {
     let tmp10;
@@ -36,7 +36,7 @@ export default function resolveUserProfileCodedLink(arg0, arg1) {
       tmp10 = guild_id;
     }
     guild_id = tmp10;
-    const result = tmp6(19787).queueMessageLinkFetch(
+    const result = tmp6(19796).queueMessageLinkFetch(
       asyncGeneratorStep(async () => {
         c2 = 1;
         await v2(c2[5])(closure_0, undefined, { guildId: guild_id, withMutualGuilds: true, withMutualFriends: true });
@@ -53,6 +53,6 @@ export default function resolveUserProfileCodedLink(arg0, arg1) {
         return value;
       }),
     );
-    const tmp6Result = tmp6(19787);
+    const tmp6Result = tmp6(19796);
   }
 }

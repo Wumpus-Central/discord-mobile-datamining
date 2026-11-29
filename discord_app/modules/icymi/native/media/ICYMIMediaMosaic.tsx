@@ -765,7 +765,7 @@ export default function ICYMIMediaMosaic(message) {
       analyticsSource: "Channel",
       channelId: message.channel_id,
       contextName: null,
-      contextIcon: "r",
+      contextIcon: "isArray",
       originViewOrOriginLayout: 0,
       onClose: "absolute",
     };

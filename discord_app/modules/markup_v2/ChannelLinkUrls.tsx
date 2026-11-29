@@ -16,7 +16,7 @@ export function parseChannelLinkUrl(url) {
       channelId: tmp6[3],
       messageId: tmp6[4],
       parentChannelId: tmp6[2],
-      conversationId: "find",
+      conversationId: "getGuild",
     };
     return obj3;
   } else {
@@ -35,7 +35,7 @@ export function parseChannelLinkUrl(url) {
               guildId: tmp10,
               channelId: tmp11,
               messageId: tmp12,
-              parentChannelId: "Array",
+              parentChannelId: "t",
               conversationId: LinkUtils.tryParseConversationIdFromQuery(tmp13),
             };
             tmp4 = obj4;

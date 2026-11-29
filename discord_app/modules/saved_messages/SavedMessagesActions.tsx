@@ -41,7 +41,7 @@ let closure_10 = async function _fetchSavedMessages() {
     bookmarkIds: [],
     messages: [],
   });
-  await "HermesInternal";
+  await "JSON";
   closure_128_0 = value;
   const body = closure_128_0.body;
   const obj13 = {
@@ -66,7 +66,7 @@ let closure_11 = async function _fetchBookmarks() {
       const obj2 = { value, done: true };
       return obj2;
     } else {
-      return { value: "HermesInternal", done: null };
+      return { value: "JSON", done: "JSON" };
     }
   } else {
     try {
@@ -98,7 +98,7 @@ let closure_11 = async function _fetchBookmarks() {
           let body;
           c6 = 1;
           c7 = 1;
-          return { value: "Path", done: true };
+          return { value: "formatToPlainString", done: true };
         }
       } else if (1 === tmp6) {
         if (arg0 === 1) {

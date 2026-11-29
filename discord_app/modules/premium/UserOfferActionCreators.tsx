@@ -33,7 +33,7 @@ let closure_12 = async function _fetchUserOffer(arg0) {
       const obj5 = { value, done: true };
       return obj5;
     } else {
-      return { value: "HermesInternal", done: null };
+      return { value: "JSON", done: "JSON" };
     }
   } else {
     try {
@@ -61,7 +61,7 @@ let closure_12 = async function _fetchUserOffer(arg0) {
           closure_136_1 = flag;
           let obj8 = closure_2;
           if (closure_2 === undefined) {
-            obj8 = { offerId: "displayName", paymentGatewayOverride: "isArray" };
+            obj8 = { offerId: "t", paymentGatewayOverride: "formatToPlainString" };
           }
           closure_136_2 = obj8;
           closure_136_3 = closure_3;
@@ -77,7 +77,7 @@ let closure_12 = async function _fetchUserOffer(arg0) {
           closure_136_13 = undefined;
           c12 = 1;
           c13 = 1;
-          return { value: "Path", done: true };
+          return { value: "formatToPlainString", done: true };
         }
       } else if (1 === tmp7) {
         if (arg0 === 1) {
@@ -245,7 +245,7 @@ let closure_13 = async function _fetchExistingChurnDiscountOffer() {
   const HTTP = require("HTTPUtils").HTTP;
   await HTTP.get({ url: constants.CHURN_USER_OFFER, rejectWithError: true });
   closure_130_1(closure_130_2[7]).dispatch({ type: "BILLING_USER_OFFER_FETCH_FAIL" });
-  await "HermesInternal";
+  await "JSON";
   const offer = value.body.offer;
   c0 = offer;
   if (offer == null) {

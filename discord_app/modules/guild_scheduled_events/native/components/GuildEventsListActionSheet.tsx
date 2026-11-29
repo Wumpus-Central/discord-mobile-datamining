@@ -120,7 +120,7 @@ export default function GuildEventsListActionSheet(guild) {
   const obj2 = { eventCount: events.length, guild };
   const ref = noop.useRef(ReadStateStore.ackMessageId(guild.id, ReadStateTypes.GUILD_EVENT));
   obj4.lastAckedId = events(7054)(ref);
-  obj3.children = jsx(events(14329), {
+  obj3.children = jsx(events(14330), {
     inActionSheet: true,
     events,
     onPressEvent: callback1,

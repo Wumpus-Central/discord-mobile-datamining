@@ -21,13 +21,13 @@ let obj = {
   CONTEXT_MENU_OPENED: "number_context_menu_opened",
 };
 let obj2 = {
-  guildId: "sa",
-  channelId: "isArray",
-  channelType: "isArray",
-  numMediaItems: "Array",
-  hasMediaOptions: "channel_id",
-  source: "AdTopic",
-  incrementableActions: "startSpecial",
+  guildId: "fileFinishedImporting",
+  channelId: "AnalyticEvents",
+  channelType: "AnalyticEvents",
+  numMediaItems: "t",
+  hasMediaOptions: "code",
+  source: "<string:141623569>",
+  incrementableActions: "<string:1375731712>",
 };
 const values = Object.values(obj);
 obj2.incrementableActions = Object.fromEntries(

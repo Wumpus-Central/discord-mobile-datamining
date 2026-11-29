@@ -5,7 +5,7 @@ import FileUtils from "../../../../utils/FileUtils.tsx";
 import RowGeneratorConstants from "RowGeneratorConstants.tsx";
 import renderer_EmbedUtils from "EmbedUtils.tsx";
 import _modDef9732 from "../../../../../_runtime/metro/09732__.js";
-import _modDef14461 from "../../../../../_runtime/metro/14461__.js";
+import _modDef14462 from "../../../../../_runtime/metro/14462__.js";
 import size from "../../../../../_runtime/metro/00002__.js";
 
 const MessageFailureState = RowGeneratorConstants.MessageFailureState;
@@ -74,7 +74,7 @@ export function createAutomodBlockedMessageEmbed(errorMessage) {
     failureState: MessageFailureState.AUTO_MODERATION_BLOCKED_MESSAGE,
     disableBackgroundColor: true,
     bodyTextColor: errorMessage.colors.automodBlockedBodyTextColor,
-    iconURL: renderer_EmbedUtils.getAssetUriForEmbed(_modDef14461),
+    iconURL: renderer_EmbedUtils.getAssetUriForEmbed(_modDef14462),
   };
   return obj;
 }

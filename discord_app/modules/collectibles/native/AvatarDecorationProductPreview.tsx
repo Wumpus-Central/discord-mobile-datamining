@@ -34,14 +34,14 @@ export default function AvatarDecorationProductPreview(product) {
     obj3.accessibilityLabel = intl.formatToPlainString(util.t.Do2lxE, obj4);
     const obj5 = {
       user: currentUser,
-      guildId: "r",
+      guildId: "isArray",
       size: native.AvatarSizes.GIFT_START,
       avatarDecoration: firstAvatarDecoration,
       animate: null,
     };
     obj3.children = jsx(native.Avatar, {
       user: currentUser,
-      guildId: "r",
+      guildId: "isArray",
       size: native.AvatarSizes.GIFT_START,
       avatarDecoration: firstAvatarDecoration,
       animate: null,

@@ -315,7 +315,7 @@ export function useMobileActivityQuest(quest) {
             const obj3 = { value, done: true };
             return obj3;
           } else {
-            return { value: "HermesInternal", done: null };
+            return { value: "JSON", done: "JSON" };
           }
         } else {
           try {
@@ -350,7 +350,7 @@ export function useMobileActivityQuest(quest) {
               return obj;
             }
             c0 = 3;
-            return { value: "HermesInternal", done: null };
+            return { value: "JSON", done: "JSON" };
           } catch (tmp12) {
             c0 = tmp;
             throw tmp12;

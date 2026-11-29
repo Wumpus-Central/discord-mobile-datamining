@@ -173,7 +173,7 @@ export function filterByUserId(id, guildId) {
       if (!tmp5) {
         if (null != guildId) {
           DispatcherDefault.dispatch({ type: "AUDIT_LOG_FETCH_START" });
-          const obj2 = { userId: id, action: "Array", targetId: "isArray" };
+          const obj2 = { userId: id, action: "t", targetId: "round" };
           const tmp10Result = DispatcherDefault;
           nextPromise = makeRequest(guildId, obj2).then(
             (body) => {
@@ -218,7 +218,7 @@ export function filterByTargetId(targetId, arg1) {
       if (!tmp5) {
         if (null != arg1) {
           DispatcherDefault.dispatch({ type: "AUDIT_LOG_FETCH_START" });
-          const obj2 = { userId: null, action: "Array", targetId };
+          const obj2 = { userId: null, action: "t", targetId };
           const tmp10Result = DispatcherDefault;
           nextPromise = makeRequest(arg1, obj2).then(
             (body) => {

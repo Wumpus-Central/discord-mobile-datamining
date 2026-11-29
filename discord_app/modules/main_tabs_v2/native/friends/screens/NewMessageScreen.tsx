@@ -16,7 +16,7 @@ import AnalyticsLocationDefault from "../../../../app_analytics/AnalyticsLocatio
 import FakePlaceholderPrivateChannel from "../../../../channel/FakePlaceholderPrivateChannel.tsx";
 import ChannelActionCreatorsDefault from "../../../../../actions/ChannelActionCreators.tsx";
 import HeaderShared from "../../shared_components/HeaderShared.tsx";
-import _modDef10549 from "../../../../../../_runtime/metro/10549__.js";
+import _modDef10550 from "../../../../../../_runtime/metro/10550__.js";
 import GroupPlusIcon from "../../../../../design/components/Icon/native/redesign/generated/GroupPlusIcon.tsx";
 import NoResultsDefault from "../../shared_components/user_list/NoResults.tsx";
 import ChatViewDefault from "../../../../chat/native/ChatView.tsx";
@@ -96,7 +96,7 @@ let closure_23 = async function _findMatchingPrivateChannelId(arg0) {
       const obj2 = { value, done: true };
       return obj2;
     } else {
-      return { value: "HermesInternal", done: null };
+      return { value: "JSON", done: "JSON" };
     }
   } else {
     try {
@@ -259,7 +259,7 @@ function ChatPreview(channelId) {
     secondaryTextFieldRef: channelId.tagListInputRef,
   };
   obj4.portal = channelId(1379).isAndroid();
-  items2[1] = closure_17(channelId(18634).PortalKeyboardRenderer, obj4);
+  items2[1] = closure_17(channelId(18642).PortalKeyboardRenderer, obj4);
   obj2.children = items2;
   obj.children = closure_18(View, obj2);
   return closure_17(View, obj);
@@ -399,7 +399,7 @@ export default function NewMessageScreen(navigation) {
           const obj2 = { value, done: true };
           return obj2;
         } else {
-          return { value: "HermesInternal", done: null };
+          return { value: "JSON", done: "JSON" };
         }
       } else {
         try {
@@ -507,8 +507,8 @@ export default function NewMessageScreen(navigation) {
           const obj = source_page(572);
           obj2.channel = {
             id: navigation(7579).FAKE_PLACEHOLDER_PRIVATE_CHANNEL_ID,
-            guild_id: "Array",
-            parent_id: "isArray",
+            guild_id: "t",
+            parent_id: "round",
           };
           obj.dispatch(obj2);
         };
@@ -531,7 +531,7 @@ export default function NewMessageScreen(navigation) {
         hasMoreBefore: false,
         hasMoreAfter: false,
         limit: 0,
-        jump: "Path",
+        jump: "formatToPlainString",
         isStale: "custom",
       };
       DispatcherDefault.dispatch(obj2);
@@ -548,8 +548,8 @@ export default function NewMessageScreen(navigation) {
   require("GroupDMNitroUpsellModel");
   enabled = config.enabled;
   if (enabled) {
-    enabled = tmp13(12107).isGroupDMNitroUpsellAudience(tmp23);
-    const tmp13Result = tmp13(12107);
+    enabled = tmp13(12109).isGroupDMNitroUpsellAudience(tmp23);
+    const tmp13Result = tmp13(12109);
   }
   const items7 = [navigation, selectedUserIds.length, FAKE_PLACEHOLDER_PRIVATE_CHANNEL_ID, tmp20, result];
   const layoutEffect = obj.useLayoutEffect(() => {
@@ -593,7 +593,7 @@ export default function NewMessageScreen(navigation) {
         const obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "HermesInternal", done: null };
+        return { value: "JSON", done: "JSON" };
       }
     } else {
       try {
@@ -714,7 +714,7 @@ export default function NewMessageScreen(navigation) {
     if (constants) {
       if (stateFromStores1) {
         const obj = {
-          icon: _modDef10549,
+          icon: _modDef10550,
           IconComponent: GroupPlusIcon.GroupPlusIcon,
           label: null,
           iconVariant: "default",

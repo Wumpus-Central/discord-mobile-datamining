@@ -41,7 +41,7 @@ export default function FamilyCenterRequestorDetails(otherUser) {
   const obj3 = {
     avatarStyle: tmp.avatar,
     user: otherUser,
-    guildId: "HermesInternal",
+    guildId: "JSON",
     disablePlaceholder: null,
     avatarDecoration: otherUser.avatarDecoration,
   };

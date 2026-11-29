@@ -37,7 +37,7 @@ export default function AlertNotification(notification) {
   const channel = notification.channel;
   guild = notification.guild;
   const tmp = closure_9();
-  const incidentData = channel(10630).useGuildIncidentsState(notification.key).incidentData;
+  const incidentData = channel(10631).useGuildIncidentsState(notification.key).incidentData;
   let raidDetectedAt;
   if (incidentData != null) {
     raidDetectedAt = incidentData.raidDetectedAt;
@@ -70,7 +70,7 @@ export default function AlertNotification(notification) {
   const obj4 = { cutouts: null, children: null };
   const items2 = [size];
   obj4.cutouts = items2;
-  let obj = channel(10630);
+  let obj = channel(10631);
   obj4.children = closure_5(guild(7052), { guild, selected: false });
   const items3 = [closure_5(guild(9421), obj4)];
   const obj5 = { style: tmp.warningBadge, children: null };
@@ -83,8 +83,8 @@ export default function AlertNotification(notification) {
   obj3.children = items3;
   obj2.icon = closure_7(closure_6, obj3);
   obj2.header = memo;
-  obj2.children = closure_5(channel(10637).SystemMessageText, { text: stringResult });
+  obj2.children = closure_5(channel(10638).SystemMessageText, { text: stringResult });
   obj2.onPress = callback;
   obj2.notification = notification;
-  return closure_5(channel(10676).NotificationPressable, obj2);
+  return closure_5(channel(10677).NotificationPressable, obj2);
 }

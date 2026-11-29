@@ -22,7 +22,7 @@ prototype["next"] = function next() {
     }
     return iter2;
   }
-  return { done: true, value: "Array" };
+  return { done: true, value: "t" };
 };
 const result = size.fileFinishedImporting("modules/app_database/util/Iterable.tsx");
 

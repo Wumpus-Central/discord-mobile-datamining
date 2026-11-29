@@ -96,7 +96,7 @@ export default function ChannelSettingsPermissionsOverrides(channelId) {
   let obj2 = channelId(504);
   const appChannelApplication = channelId(7603).useAppChannelApplication(stateFromStores);
   let obj3 = channelId(7603);
-  const appChannelBotUserId = channelId(12126).useAppChannelBotUserId(stateFromStores);
+  const appChannelBotUserId = channelId(12128).useAppChannelBotUserId(stateFromStores);
   let tmp9 = null;
   if (appChannelBotUserId === id) {
     tmp9 = appChannelApplication;
@@ -129,7 +129,7 @@ export default function ChannelSettingsPermissionsOverrides(channelId) {
                       const obj2 = { value, done: true };
                       return obj2;
                     } else {
-                      return { value: "HermesInternal", done: null };
+                      return { value: "JSON", done: "JSON" };
                     }
                   } else {
                     try {
@@ -308,12 +308,12 @@ export default function ChannelSettingsPermissionsOverrides(channelId) {
     }
   }, items3);
   let obj5 = { variant: "body-md/medium", color: "text-muted", children: null };
-  let obj4 = channelId(12126);
+  let obj4 = channelId(12128);
   obj5.children = channelId(5659).computeChannelName(stateFromStores, UserStore, RelationshipStore, true);
   const tmp12 = closure_20(channelId(5634).Text, obj5);
   if (channelId.type === constants.MEMBER) {
     let obj6 = { userId: id, guildId: stateFromStores.guild_id, start: true, end: true, trailing: tmp12 };
-    let tmp11Result = closure_20(tmp5(11437), obj6);
+    let tmp11Result = closure_20(tmp5(11438), obj6);
   } else {
     let role = GuildRoleStore.getRole(stateFromStores.guild_id, id);
     let str;
@@ -357,7 +357,7 @@ export default function ChannelSettingsPermissionsOverrides(channelId) {
         const obj = {
           variant: "body-xs/medium",
           color: "text-subtle",
-          children: channelId(18813).renderDescription(description.description),
+          children: channelId(18821).renderDescription(description.description),
         };
         items = [closure_2_20(channelId(5634).Text, obj)];
         let tmp5Result = null;
@@ -369,7 +369,7 @@ export default function ChannelSettingsPermissionsOverrides(channelId) {
           }
         }
         items[1] = tmp5Result;
-        const obj2 = channelId(18813);
+        const obj2 = channelId(18821);
         const tmp3Result = closure_2_22(closure_2_21, { children: items });
         const tmp6Result = channelId(1379);
         const obj4 = {
@@ -389,7 +389,7 @@ export default function ChannelSettingsPermissionsOverrides(channelId) {
           onValueChange: null,
         };
         const tmp10 = channelId(1379).isAndroid() || undefined;
-        obj5.savedValue = channelId(19189).getChannelPermissionOverwriteValue(
+        obj5.savedValue = channelId(19200).getChannelPermissionOverwriteValue(
           permissionOverwrites.permissionOverwrites[overwriteId],
           flag,
         );

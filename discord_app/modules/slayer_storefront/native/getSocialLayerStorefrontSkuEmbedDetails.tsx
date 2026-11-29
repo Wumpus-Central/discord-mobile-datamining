@@ -2,7 +2,7 @@
 import _mod17 from "../../../../_runtime/metro/00017__.js";
 import util from "../../../intl/index.native.tsx";
 import SlayerStorefrontUtils from "../SlayerStorefrontUtils.tsx";
-import _modDef11663 from "../../../../_runtime/metro/11663__.js";
+import _modDef11665 from "../../../../_runtime/metro/11665__.js";
 import size from "../../../../_runtime/metro/00002__.js";
 
 const Image = _mod17.Image;
@@ -53,7 +53,7 @@ export function getSocialLayerStorefrontSkuEmbedDetails(value, application) {
   obj.badgeText = formatted;
   let uri;
   if (value.exclusive) {
-    uri = Image.resolveAssetSource(_modDef11663).uri;
+    uri = Image.resolveAssetSource(_modDef11665).uri;
   }
   obj.badgeIconUrl = uri;
   return obj;

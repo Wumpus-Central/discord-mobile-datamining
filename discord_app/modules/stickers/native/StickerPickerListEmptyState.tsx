@@ -53,7 +53,7 @@ export default noop.memo(function StickerPickerListEmptyState(insetBottom) {
     emptyStateContainer: obj3.containerStyle,
     emptyStateImage: obj3.imageStyle,
   } = tmp);
-  obj5.source = insetBottom(10865);
+  obj5.source = insetBottom(10866);
   obj5.titleStyle = { marginBottom: 0 };
   obj2.children = jsx(insetTop(1186).RefreshEmptyState, {
     body: null,

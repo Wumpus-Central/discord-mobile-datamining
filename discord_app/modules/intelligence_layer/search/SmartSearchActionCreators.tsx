@@ -18,7 +18,7 @@ let closure_9 = async function _fetchAnswer(arg0) {
       const obj3 = { value, done: true };
       return obj3;
     } else {
-      return { value: "HermesInternal", done: null };
+      return { value: "JSON", done: "JSON" };
     }
   } else {
     try {
@@ -58,7 +58,7 @@ let closure_9 = async function _fetchAnswer(arg0) {
           let status3;
           c5 = 1;
           c6 = 1;
-          return { value: "Path", done: true };
+          return { value: "formatToPlainString", done: true };
         }
       } else {
         if (1 === tmp7) {
@@ -190,18 +190,18 @@ let closure_9 = async function _fetchAnswer(arg0) {
           })(closure_129_11.body.message_citations);
           closure_129_13 = (function resolveSearchStatus(search_status, length) {
             if ("not_qualified" === search_status) {
-              return closure_1_0(13299).SmartSearchStatus.NOT_QUALIFIED;
+              return closure_1_0(13300).SmartSearchStatus.NOT_QUALIFIED;
             } else if ("no_results" === search_status) {
-              return closure_1_0(13299).SmartSearchStatus.EMPTY;
+              return closure_1_0(13300).SmartSearchStatus.EMPTY;
             } else if ("success" === search_status) {
               if (length > 0) {
-                let EMPTY = closure_1_0(13299).SmartSearchStatus.LOADED;
+                let EMPTY = closure_1_0(13300).SmartSearchStatus.LOADED;
               } else {
-                EMPTY = closure_1_0(13299).SmartSearchStatus.EMPTY;
+                EMPTY = closure_1_0(13300).SmartSearchStatus.EMPTY;
               }
               return EMPTY;
             } else {
-              return closure_1_0(13299).SmartSearchStatus.ERROR;
+              return closure_1_0(13300).SmartSearchStatus.ERROR;
             }
           })(closure_129_11.body.search_status, closure_129_12.length);
           const obj15 = {
@@ -253,7 +253,7 @@ let closure_9 = async function _fetchAnswer(arg0) {
   }
 };
 SmartSearchResultsStoreDefault;
-let closure_7 = fn(13296).SMART_SEARCH_REQUEST_TIMEOUT_MS;
+let closure_7 = fn(13297).SMART_SEARCH_REQUEST_TIMEOUT_MS;
 const Endpoints = fn(1071).Endpoints;
 const size = fn(2);
 let result = size.fileFinishedImporting("modules/intelligence_layer/search/SmartSearchActionCreators.tsx");

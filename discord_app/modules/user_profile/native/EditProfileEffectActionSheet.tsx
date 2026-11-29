@@ -116,7 +116,7 @@ function ProfileEffectSectionPreview(arg0) {
   let purchase;
   ({ previewSkuId, user, guildId } = arg0);
   const tmp = closure_12();
-  const tmp2 = purchase(14465)(previewSkuId);
+  const tmp2 = purchase(14466)(previewSkuId);
   const product = tmp2.product;
   c0 = product;
   purchase = tmp2.purchase;
@@ -289,7 +289,7 @@ export default function EditProfileEffectActionSheet(isTryItOut) {
   obj6.onApply = callback1;
   obj6.analyticsLocations = analyticsLocations;
   obj6.analyticsSource = isTryItOut(6380).EDIT_PROFILE_EFFECT_SHEET;
-  items3[1] = closure_9(isTryItOut(14464), obj6);
+  items3[1] = closure_9(isTryItOut(14465), obj6);
   obj3.children = items3;
   obj2.children = closure_10(guildId(5271).BottomSheet, obj3);
   return closure_9(guildId(6379).AnalyticsLocationProvider, obj2);

@@ -60,7 +60,7 @@ function OrbsArcadePaidPlayLabel(count) {
   );
 }
 const View = fn(17).View;
-const QuestHomeSection = fn(9891).QuestHomeSection;
+const QuestHomeSection = fn(9892).QuestHomeSection;
 const jsx = fn(21).jsx;
 const createStyles = fn(5043);
 let closure_9 = createStyles.createStyles({
@@ -127,7 +127,7 @@ export default function OrbsArcadePlayButton(game) {
         variant: "primary",
         text: null,
         disabled: true,
-        onPress: "a",
+        onPress: "t",
       };
       const intl3 = tmp5(tmp3[6]).intl;
       const obj4 = { count: tmp5(tmp3[18]).getOrbsArcadeClaimableRewards(game.rewards, stateFromStores).length };
@@ -138,7 +138,7 @@ export default function OrbsArcadePlayButton(game) {
         variant: "primary",
         text: null,
         disabled: true,
-        onPress: "a",
+        onPress: "t",
       });
       const tmp5Result3 = tmp5(tmp3[18]);
     }
@@ -151,7 +151,7 @@ export default function OrbsArcadePlayButton(game) {
       variant: "primary",
       text: null,
       disabled: true,
-      onPress: "a",
+      onPress: "t",
     };
     if (null != result.timeUntilNextRound) {
       const intl2 = tmp5(tmp3[6]).intl;
@@ -171,7 +171,7 @@ export default function OrbsArcadePlayButton(game) {
       variant: "primary",
       text: null,
       disabled: true,
-      onPress: "a",
+      onPress: "t",
     });
   } else if (canAffordPlay) {
     const obj7 = {

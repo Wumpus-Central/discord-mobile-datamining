@@ -346,7 +346,7 @@ function PollAnnouncementCard(message) {
     const _Date = Date;
     const date = new Date(message.timestamp);
     obj9.createdAt = date;
-    obj9.expiryLabel = message(14202).getPollExpiryLabel(poll);
+    obj9.expiryLabel = message(14203).getPollExpiryLabel(poll);
     obj8.children = intl2.format(message(1112).t.t0FTsH, obj9);
     obj7.children = closure_7(message(5634).Text, obj8);
     items[2] = closure_7(closure_4, obj7);

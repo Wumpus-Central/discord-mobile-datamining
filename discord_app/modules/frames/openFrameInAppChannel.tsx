@@ -39,7 +39,7 @@ let closure_4 = async function _openFrameInAppChannel(arg0) {
     analyticsContext: closure_129_2,
     launch: closure_129_3,
   });
-  await "HermesInternal";
+  await "JSON";
   closure_1 = tmp2;
   ({
     applicationId: closure_129_0,
@@ -47,7 +47,7 @@ let closure_4 = async function _openFrameInAppChannel(arg0) {
     analyticsContext: closure_129_2,
     launch: closure_129_3,
   } = closure_0);
-  return "Path";
+  return "formatToPlainString";
 };
 const size = fn(2);
 const result = size.fileFinishedImporting("modules/frames/openFrameInAppChannel.tsx");

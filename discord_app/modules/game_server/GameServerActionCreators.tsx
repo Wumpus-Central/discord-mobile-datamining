@@ -267,7 +267,7 @@ export function optimisticallyMarkGameServerResizing(arg0) {
   const gameServers = OwnedGameServersStore.getGameServers();
   const found = gameServers.find((subscription_id) => subscription_id.subscription_id === closure_0);
   if (null != found) {
-    const obj2 = { type: "GAME_SERVER_UPDATE", guildId: "Array", gameServer: "FRAME_SERVICE_FRAME_CLOSED" };
+    const obj2 = { type: "GAME_SERVER_UPDATE", guildId: "t", gameServer: "explicit" };
     const obj3 = {};
     const merged = Object.assign(found);
     obj3.status = GameServerStatus.GameServerStatus.STARTING;
@@ -282,7 +282,7 @@ export function updateMyGameServerName(arg0, name) {
   if (null == found) {
     let resolved = Promise.resolve();
   } else {
-    const obj2 = { type: "GAME_SERVER_UPDATE", guildId: "Array", gameServer: "FRAME_SERVICE_FRAME_CLOSED" };
+    const obj2 = { type: "GAME_SERVER_UPDATE", guildId: "t", gameServer: "explicit" };
     const obj3 = {};
     const merged = Object.assign(found);
     obj3.name = name;
@@ -357,7 +357,7 @@ export function wakeMyGameServer(arg0) {
   const gameServers = OwnedGameServersStore.getGameServers();
   const found = gameServers.find((id) => id.id === closure_0);
   if (null != found) {
-    let obj2 = { type: "GAME_SERVER_UPDATE", guildId: "Array", gameServer: "FRAME_SERVICE_FRAME_CLOSED" };
+    let obj2 = { type: "GAME_SERVER_UPDATE", guildId: "t", gameServer: "explicit" };
     let obj3 = {};
     let merged = Object.assign(found);
     obj3.status = require("GameServerStatus").GameServerStatus.STARTING;
@@ -371,13 +371,13 @@ export function wakeMyGameServer(arg0) {
     .then((body) => {
       body = body.body;
       let tmp3 = body;
-      if (body.status === closure_0(13480).GameServerStatus.SLEEPING) {
+      if (body.status === closure_0(13481).GameServerStatus.SLEEPING) {
         const obj2 = {};
         const merged = Object.assign(body);
-        obj2.status = closure_0(13480).GameServerStatus.STARTING;
+        obj2.status = closure_0(13481).GameServerStatus.STARTING;
         tmp3 = obj2;
       }
-      const obj3 = { type: "GAME_SERVER_UPDATE", guildId: "Array", gameServer: tmp3 };
+      const obj3 = { type: "GAME_SERVER_UPDATE", guildId: "t", gameServer: tmp3 };
       DispatcherDefault.dispatch(obj3);
     })
     .catch((error) => {

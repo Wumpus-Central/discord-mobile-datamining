@@ -95,7 +95,7 @@ export function getSurpriseMeEmojiPool() {
         obj2 = {
           emoji,
           channel: null,
-          guildId: "Array",
+          guildId: "t",
           intention: constants.TYPING_INDICATOR,
           bypassPremiumEmojiEntitlement: null,
         };

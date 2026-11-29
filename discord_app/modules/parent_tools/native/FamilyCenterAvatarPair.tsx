@@ -40,7 +40,7 @@ export default function FamilyCenterAvatarPair(otherUser) {
       const obj3 = {
         size: native.AvatarSizes.LARGE_48,
         user: stateFromStores,
-        guildId: "Array",
+        guildId: "t",
         avatarDecoration: stateFromStores.avatarDecoration,
       };
       const items1 = [React4(native.Avatar, obj3), ,];
@@ -53,7 +53,7 @@ export default function FamilyCenterAvatarPair(otherUser) {
       const obj5 = {
         size: native.AvatarSizes.LARGE_48,
         user: otherUser,
-        guildId: "Array",
+        guildId: "t",
         avatarDecoration: otherUser.avatarDecoration,
       };
       items1[2] = React4(native.Avatar, obj5);

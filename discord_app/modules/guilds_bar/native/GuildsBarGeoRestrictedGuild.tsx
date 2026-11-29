@@ -13,7 +13,7 @@ import noop from "../../../../_runtime/metro/00019__.js";
 const GuildIconDefault = GuildIcon;
 
 require = fn;
-const GUILD_ITEM_BADGE_SIZE = fn(18078).GUILD_ITEM_BADGE_SIZE;
+const GUILD_ITEM_BADGE_SIZE = fn(18086).GUILD_ITEM_BADGE_SIZE;
 const jsx = fn(21).jsx;
 const createStyles = fn(5043);
 let obj = { guildIcon: null, geoRestrictedBadge: null };
@@ -38,7 +38,7 @@ export default noop.memo(function GuildsBarGeoRestrictedGuild(restrictedGuild) {
   restrictedGuild = restrictedGuild.restrictedGuild;
   const tmp = closure_5();
   let animatableSourceWithFallback = null;
-  let obj = restrictedGuild(18090);
+  let obj = restrictedGuild(18098);
   const tmp2 = restrictedGuild;
   if (null != restrictedGuild.icon) {
     animatableSourceWithFallback = AvatarUtilsDefault.getAnimatableSourceWithFallback(false, (canAnimate) => {
@@ -75,7 +75,7 @@ export default noop.memo(function GuildsBarGeoRestrictedGuild(restrictedGuild) {
     selected: false,
     unread: false,
     circle: false,
-    styles: restrictedGuild(18090).useGuildsBarAnimatedWrapperStyles({
+    styles: restrictedGuild(18098).useGuildsBarAnimatedWrapperStyles({
       disableSelectedColor: true,
       disableBGColor: true,
     }),
@@ -83,12 +83,12 @@ export default noop.memo(function GuildsBarGeoRestrictedGuild(restrictedGuild) {
     isDragTarget: false,
     config: memo,
     cutouts: items,
-    overState: "a",
-    externalChildren: "FRAME_CLEAR_MAIN_SLOT",
-    expandedChildren: null,
-    children: "Backquote",
+    overState: "Array",
+    externalChildren: "M4 1V8H5V2H6V7H7V2H12V1H4Z",
+    expandedChildren: "white",
+    children: "buildGuildProfileFromInvite",
   };
-  const guildsBarAnimatedWrapperStyles = restrictedGuild(18090).useGuildsBarAnimatedWrapperStyles({
+  const guildsBarAnimatedWrapperStyles = restrictedGuild(18098).useGuildsBarAnimatedWrapperStyles({
     disableSelectedColor: true,
     disableBGColor: true,
   });
@@ -121,7 +121,7 @@ export default noop.memo(function GuildsBarGeoRestrictedGuild(restrictedGuild) {
     selected: false,
     unread: false,
     circle: false,
-    styles: restrictedGuild(18090).useGuildsBarAnimatedWrapperStyles({
+    styles: restrictedGuild(18098).useGuildsBarAnimatedWrapperStyles({
       disableSelectedColor: true,
       disableBGColor: true,
     }),
@@ -129,9 +129,9 @@ export default noop.memo(function GuildsBarGeoRestrictedGuild(restrictedGuild) {
     isDragTarget: false,
     config: memo,
     cutouts: items,
-    overState: "a",
-    externalChildren: "FRAME_CLEAR_MAIN_SLOT",
-    expandedChildren: null,
-    children: "Backquote",
+    overState: "Array",
+    externalChildren: "M4 1V8H5V2H6V7H7V2H12V1H4Z",
+    expandedChildren: "white",
+    children: "buildGuildProfileFromInvite",
   });
 });

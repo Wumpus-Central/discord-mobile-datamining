@@ -22,7 +22,7 @@ let size = {
 };
 obj2.applicationIcon = size;
 let obj3 = {
-  shadowColor: "Array",
+  shadowColor: "t",
   shadowOffset: { width: 0, height: 0 },
   shadowOpacity: 0,
   shadowRadius: 0,

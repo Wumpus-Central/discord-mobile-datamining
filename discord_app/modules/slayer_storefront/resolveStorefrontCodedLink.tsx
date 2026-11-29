@@ -38,7 +38,7 @@ export default function resolveStorefrontCodedLink(arg0, code) {
                 const obj2 = { value, done: true };
                 return obj2;
               } else {
-                return { value: "HermesInternal", done: null };
+                return { value: "JSON", done: "JSON" };
               }
             } else {
               try {
@@ -88,7 +88,7 @@ export default function resolveStorefrontCodedLink(arg0, code) {
                     return obj;
                   }
                   v3 = 3;
-                  return { value: "HermesInternal", done: null };
+                  return { value: "JSON", done: "JSON" };
                 }
               } catch (tmp9) {
                 v3 = tmp;
@@ -98,7 +98,7 @@ export default function resolveStorefrontCodedLink(arg0, code) {
           });
           if (!set.has(combined)) {
             set.add(combined);
-            const result1 = tmp(19787).queueMessageLinkFetch(
+            const result1 = tmp(19796).queueMessageLinkFetch(
               asyncGeneratorStep(async () => {
                 if (c4 === 2) {
                   c4 = 3;
@@ -110,7 +110,7 @@ export default function resolveStorefrontCodedLink(arg0, code) {
                     const obj2 = { value, done: true };
                     return obj2;
                   } else {
-                    return { value: "HermesInternal", done: null };
+                    return { value: "JSON", done: "JSON" };
                   }
                 } else {
                   try {
@@ -148,7 +148,7 @@ export default function resolveStorefrontCodedLink(arg0, code) {
                       c3 = 0;
                       set.delete(closure_128_0);
                       c4 = 3;
-                      return { value: "HermesInternal", done: null };
+                      return { value: "JSON", done: "JSON" };
                     }
                   } catch (tmp23) {
                     closure_2 = tmp23;
@@ -162,12 +162,12 @@ export default function resolveStorefrontCodedLink(arg0, code) {
                 }
               }),
             );
-            const tmpResult6 = tmp(19787);
+            const tmpResult6 = tmp(19796);
           }
         }
-        tmpResult5 = tmp(11999);
+        tmpResult5 = tmp(12001);
       }
-      tmpResult = tmp(11998);
+      tmpResult = tmp(12000);
     } else {
       const skuId = _slicedToArray(result.skuIds, 1)[0];
       if (!tmp4) {
@@ -188,7 +188,7 @@ export default function resolveStorefrontCodedLink(arg0, code) {
               const obj2 = { value, done: true };
               return obj2;
             } else {
-              return { value: "HermesInternal", done: null };
+              return { value: "JSON", done: "JSON" };
             }
           } else {
             try {
@@ -245,7 +245,7 @@ export default function resolveStorefrontCodedLink(arg0, code) {
                   return obj;
                 }
                 v3 = 3;
-                return { value: "HermesInternal", done: null };
+                return { value: "JSON", done: "JSON" };
               }
             } catch (tmp9) {
               v3 = tmp;
@@ -255,7 +255,7 @@ export default function resolveStorefrontCodedLink(arg0, code) {
         });
         if (!set.has(storefrontCodedLink)) {
           set.add(storefrontCodedLink);
-          const result2 = tmp(19787).queueMessageLinkFetch(
+          const result2 = tmp(19796).queueMessageLinkFetch(
             asyncGeneratorStep(async () => {
               if (c4 === 2) {
                 c4 = 3;
@@ -267,7 +267,7 @@ export default function resolveStorefrontCodedLink(arg0, code) {
                   const obj2 = { value, done: true };
                   return obj2;
                 } else {
-                  return { value: "HermesInternal", done: null };
+                  return { value: "JSON", done: "JSON" };
                 }
               } else {
                 try {
@@ -305,7 +305,7 @@ export default function resolveStorefrontCodedLink(arg0, code) {
                     c3 = 0;
                     set.delete(closure_128_0);
                     c4 = 3;
-                    return { value: "HermesInternal", done: null };
+                    return { value: "JSON", done: "JSON" };
                   }
                 } catch (tmp23) {
                   closure_2 = tmp23;
@@ -319,7 +319,7 @@ export default function resolveStorefrontCodedLink(arg0, code) {
               }
             }),
           );
-          const tmpResult8 = tmp(19787);
+          const tmpResult8 = tmp(19796);
         }
         const tmpResult7 = tmp(5786);
       }

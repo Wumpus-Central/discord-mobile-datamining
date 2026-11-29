@@ -5,7 +5,7 @@ import AnalyticsUtilsDefault from "../../../utils/AnalyticsUtils.tsx";
 import CollectiblesActionCreators from "../CollectiblesActionCreators.tsx";
 import AnalyticsLocationDefault from "../../app_analytics/AnalyticsLocation.tsx";
 import collectibles_CollectiblesUtils from "CollectiblesUtils.tsx";
-import uniqByDefault from "../../../../_runtime/17516_uniqBy.js";
+import uniqByDefault from "../../../../_runtime/17524_uniqBy.js";
 import noop from "../../../../_runtime/metro/00019__.js";
 import AccessibilityStore from "../../a11y/AccessibilityStore.tsx";
 import ThemeStore from "../../user_settings/ThemeStore.tsx";
@@ -88,17 +88,17 @@ export default function _default(screen) {
   items = [memo];
   const stateFromStores = screen(504).useStateFromStores(items, () => screen(closure_2[10]).isThemeDark(memo.theme));
   let obj2 = screen(504);
-  const isInImprovedMobileShopLoading = screen(11266).useIsInImprovedMobileShopLoading();
-  const tmp5 = isInImprovedMobileShopLoading(17515)();
+  const isInImprovedMobileShopLoading = screen(11267).useIsInImprovedMobileShopLoading();
+  const tmp5 = isInImprovedMobileShopLoading(17523)();
   dependencyMap = tmp5;
-  let tmp6 = isInImprovedMobileShopLoading(17496)(feedBlock);
+  let tmp6 = isInImprovedMobileShopLoading(17504)(feedBlock);
   const shownSkuIds = tmp6.shownSkuIds;
   ({ resolvedSkuIds, isPersonalized } = tmp6);
   if (!isInImprovedMobileShopLoading) {
     resolvedSkuIds = closure_11;
   }
-  let obj3 = screen(11266);
-  collectiblesShopProducts = screen(11608).useCollectiblesShopProducts(resolvedSkuIds);
+  let obj3 = screen(11267);
+  collectiblesShopProducts = screen(11610).useCollectiblesShopProducts(resolvedSkuIds);
   const items1 = [isInImprovedMobileShopLoading, tmp5, shownSkuIds, resolvedSkuIds, collectiblesShopProducts];
   memo = shownSkuIds.useMemo(() => {
     if (isInImprovedMobileShopLoading) {
@@ -134,7 +134,7 @@ export default function _default(screen) {
     }
     return googleSkuIds;
   }, items3);
-  const tmpResult = screen(11608);
+  const tmpResult = screen(11610);
   loadedGoogleSkuIds = isInImprovedMobileShopLoading(9270).useLoadedGoogleSkuIds(memo1);
   const items4 = [isInImprovedMobileShopLoading, memo, loadedGoogleSkuIds];
   const memo2 = shownSkuIds.useMemo(() => {
@@ -150,13 +150,13 @@ export default function _default(screen) {
     return found;
   }, items4);
   const tmp4Result = isInImprovedMobileShopLoading(9270);
-  const tmpResult4 = screen(16600);
+  const tmpResult4 = screen(16602);
   const filteredAndSortedProducts = tmpResult4.useFilteredAndSortedProducts({
     products: memo2,
-    maxProducts: screen(17496).MAX_FEED_PRODUCTS,
+    maxProducts: screen(17504).MAX_FEED_PRODUCTS,
     screen,
   });
-  let obj4 = { products: memo2, maxProducts: screen(17496).MAX_FEED_PRODUCTS, screen };
+  let obj4 = { products: memo2, maxProducts: screen(17504).MAX_FEED_PRODUCTS, screen };
   const items5 = [collectiblesShopProducts];
   const stateFromStores1 = screen(504).useStateFromStores(items5, () => collectiblesShopProducts.useReducedMotion);
   const tmpResult5 = screen(504);
@@ -164,7 +164,7 @@ export default function _default(screen) {
     tmp4(6380).COLLECTIBLES_SHOP_POPULAR_PICKS,
   ).analyticsLocations;
   const tmp4Result3 = isInImprovedMobileShopLoading(6379);
-  closure_9 = screen(11215).useCollectiblesAnalyticsContext();
+  closure_9 = screen(11216).useCollectiblesAnalyticsContext();
   const intl = tmp(1112).intl;
   const string = intl.string;
   const t = tmp(1112).t;
@@ -252,12 +252,12 @@ export default function _default(screen) {
     accessibilityLabel: null,
     disableBundleStaticBackground: null,
   };
-  const tmpResult6 = screen(11215);
-  obj11.loadingCardsNum = screen(17496).MAX_FEED_PRODUCTS;
+  const tmpResult6 = screen(11216);
+  obj11.loadingCardsNum = screen(17504).MAX_FEED_PRODUCTS;
   obj11.preferVCPrice = preferVCPrice;
   obj11.accessibilityLabel = stringResult;
   obj11.disableBundleStaticBackground = disableBundleStaticBackground;
-  items8[1] = closure_9(isInImprovedMobileShopLoading(17528), obj11);
+  items8[1] = closure_9(isInImprovedMobileShopLoading(17536), obj11);
   const obj12 = { style: feedFooterOrbImage.feedFooter, children: null };
   const obj13 = { variant: "heading-lg/semibold", accessibilityRole: "header", children: null };
   const intl4 = tmp(1112).intl;
@@ -312,12 +312,12 @@ export default function _default(screen) {
       accessibilityElementsHidden: true,
       importantForAccessibility: "no-hide-descendants",
     };
-    const obj15 = { uri: tmp4(stateFromStores1 ? 17535 : 17536) };
+    const obj15 = { uri: tmp4(stateFromStores1 ? 17543 : 17544) };
     obj.source = obj15;
     obj.enableAnimation = !stateFromStores1;
     feedFooterOrbImage = feedFooterOrbImage.feedFooterOrbImage;
     obj.style = feedFooterOrbImage;
-    const tmp25 = stateFromStores1 ? 17535 : 17536;
+    const tmp25 = stateFromStores1 ? 17543 : 17544;
   } else {
     const obj16 = {
       source: null,
@@ -326,11 +326,11 @@ export default function _default(screen) {
       importantForAccessibility: "no-hide-descendants",
     };
     if (stateFromStores) {
-      obj16.source = tmp(17537);
+      obj16.source = tmp(17545);
       obj16.style = feedFooterOrbImage.feedFooterImage;
       let tmp24 = obj16;
     } else {
-      obj16.source = tmp(17538);
+      obj16.source = tmp(17546);
       obj16.style = feedFooterOrbImage.feedFooterImage;
       tmp24 = obj16;
     }
@@ -341,5 +341,5 @@ export default function _default(screen) {
     obj5.children = closure_10(tmp19, obj6);
     return tmp17(tmp(6379).AnalyticsLocationProvider, obj5);
   }
-  const tmp4Result4 = isInImprovedMobileShopLoading(17528);
+  const tmp4Result4 = isInImprovedMobileShopLoading(17536);
 }

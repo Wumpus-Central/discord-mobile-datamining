@@ -21,16 +21,16 @@ import HeadphonesSlashIcon from "../../../../design/components/Icon/native/redes
 import useCanSpeakInChannelDefault from "../../../stage_channels/useCanSpeakInChannel.tsx";
 import ChannelCallConnectingScreen from "../../../video_calls/native/components/ChannelCallConnectingScreen.tsx";
 import VolumeSliderDefault from "../../../../components_native/common/VolumeSlider.tsx";
-import _modDef10501 from "../../../../../_runtime/metro/10501__.js";
+import _modDef10502 from "../../../../../_runtime/metro/10502__.js";
 import useMuteAwareLocalVolumeDefault from "../../../media_engine/useMuteAwareLocalVolume.tsx";
 import GroupPlusIcon from "../../../../design/components/Icon/native/redesign/generated/GroupPlusIcon.tsx";
 import speakOnStageDefault from "../../../stage_channels/native/speakOnStage.tsx";
-import _modDef11837 from "../../../../../_runtime/metro/11837__.js";
+import _modDef11839 from "../../../../../_runtime/metro/11839__.js";
 import SoundboardIcon from "../../../../design/components/Icon/native/redesign/generated/SoundboardIcon.tsx";
 import useCanInviteMembers from "../hooks/useCanInviteMembers.tsx";
 import useInviteMembersCallback from "../hooks/useInviteMembersCallback.tsx";
-import _modDef18224 from "../../../../../_runtime/metro/18224__.js";
-import _modDef18225 from "../../../../../_runtime/metro/18225__.js";
+import _modDef18232 from "../../../../../_runtime/metro/18232__.js";
+import _modDef18233 from "../../../../../_runtime/metro/18233__.js";
 import useSoundboardConfigDefault from "../hooks/useSoundboardConfig.tsx";
 import useHideSelfVideoDefault from "../../../calls/useHideSelfVideo.tsx";
 import ChannelCallUtils from "../../../video_calls/native/ChannelCallUtils.tsx";
@@ -220,7 +220,7 @@ function toggleDeaf() {
 }
 const Constants = fn(1071);
 ({ AnalyticEvents: closure_14, PlatformTypes: closure_15 } = Constants);
-let closure_16 = fn(19609).SelfStreamAndVideoAlertType;
+let closure_16 = fn(19618).SelfStreamAndVideoAlertType;
 const MediaEngineContextTypes = fn(5855).MediaEngineContextTypes;
 const jsxProd = fn(21);
 ({ jsx: closure_18, jsxs: closure_19 } = jsxProd);
@@ -230,7 +230,7 @@ let result = size.fileFinishedImporting("modules/voice_panel/native/controls/Voi
 export function GameConsoles(channel) {
   channel = channel.channel;
   const connected = channel.connected;
-  const arr = connected(10509)();
+  const arr = connected(10510)();
   let tmp2 = null;
   if (!channel.isGuildStageVoice()) {
     let tmp3 = null;
@@ -251,7 +251,7 @@ export { GameConsoleAccountButton };
 export function ActivitiesButton(openTab) {
   openTab = openTab.openTab;
   let dismissPanel;
-  dismissPanel = noop.useContext(dismissPanel(11789)).dismissPanel;
+  dismissPanel = noop.useContext(dismissPanel(11791)).dismissPanel;
   items = [dismissPanel, openTab];
   const callback = noop.useCallback(() => {
     dismissPanel();
@@ -328,7 +328,7 @@ export function DeafenSwitch() {
   const obj2 = { icon: null, accessibilityHint: null, value: null, onValueChange: null, label: null, subLabel: null };
   obj2.icon = collapsedCategories(TableRowIcon.TableRowIcon, {
     IconComponent: HeadphonesSlashIcon.HeadphonesSlashIcon,
-    source: _modDef18225,
+    source: _modDef18233,
   });
   const intl = util.intl;
   obj2.accessibilityHint = intl.string(util.t.wjcRFX);
@@ -366,7 +366,7 @@ export function InviteButton(channel) {
       tmp8 = null;
       if (channel.connected) {
         const obj2 = { onPress: tmp7, icon: null, label: null, trailing: null };
-        const obj3 = { IconComponent: GroupPlusIcon.GroupPlusIcon, source: _modDef10501 };
+        const obj3 = { IconComponent: GroupPlusIcon.GroupPlusIcon, source: _modDef10502 };
         obj2.icon = collapsedCategories(TableRowIcon.TableRowIcon, obj3);
         const intl = util.intl;
         obj2.label = intl.string(util.t["f1+QIK"]);
@@ -390,8 +390,8 @@ export function HideNonVideoParticipants(channelId) {
   const obj2 = { icon: null, accessibilityHint: null, value: null, onValueChange: null, label: null, subLabel: null };
   const obj = channelId(504);
   obj2.icon = closure_18(channelId(6155).TableRowIcon, {
-    IconComponent: channelId(10640).VideoIcon,
-    source: stateFromStores(10354),
+    IconComponent: channelId(10641).VideoIcon,
+    source: stateFromStores(10355),
   });
   const intl = channelId(1112).intl;
   obj2.accessibilityHint = intl.string(channelId(1112).t.ZMTRyc);
@@ -422,7 +422,7 @@ export function HideSelfVideo() {
       if (!paths) {
         if (!VIDEO) {
           VIDEO = constants.VIDEO;
-          const f135339 = () => f135339(!VIDEO);
+          const f135419 = () => f135419(!VIDEO);
           const obj2 = {
             importer() {
               return VIDEO(paths[17])(paths[16], paths.paths).then((result) => {
@@ -451,7 +451,7 @@ export function HideSelfVideo() {
 }
 export function LeaveActivitiesButton() {
   const obj = {
-    icon: collapsedCategories(TableRowIcon.TableRowIcon, { source: _modDef11837 }),
+    icon: collapsedCategories(TableRowIcon.TableRowIcon, { source: _modDef11839 }),
     label: null,
     onPress: null,
   };
@@ -507,7 +507,7 @@ export function VoiceSettingsButton(guildId) {
   }, items);
   const obj = {
     onPress: callback,
-    icon: closure_18(guildId(6155).TableRowIcon, { IconComponent: guildId(10455).SettingsIcon, source: _modDef18224 }),
+    icon: closure_18(guildId(6155).TableRowIcon, { IconComponent: guildId(10456).SettingsIcon, source: _modDef18232 }),
     label: null,
     subLabel: null,
     trailing: null,
@@ -544,7 +544,7 @@ export function RTCDebugPanelButton() {
 export function StageButtons(channel) {
   channel = channel.channel;
   const tmp2 = useCanSpeakInChannelDefault(channel.id);
-  const obj = channel(10263);
+  const obj = channel(10264);
   items = [PermissionStore];
   const stateFromStores = channel(504).useStateFromStores(items, () =>
     PermissionStore.can(StageChannelPermissions.MODERATE_STAGE_CHANNEL_PERMISSIONS, channel),
@@ -561,7 +561,7 @@ export function StageButtons(channel) {
       tmp8 = null;
       if (!isStageSpeakingDisabledForCurrentUser) {
         const obj5 = { icon: null, label: null, onPress: null };
-        const obj6 = { IconComponent: tmp3(10320).MicrophoneArrowRightIcon };
+        const obj6 = { IconComponent: tmp3(10321).MicrophoneArrowRightIcon };
         obj5.icon = closure_18(tmp3(6155).TableRowIcon, obj6);
         const intl = tmp3(1112).intl;
         obj5.label = intl.string(tmp3(1112).t["8Joh+p"]);

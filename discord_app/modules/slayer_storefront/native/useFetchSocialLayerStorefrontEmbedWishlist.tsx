@@ -12,10 +12,10 @@ const require = globalThis.__r;
 
 require = fn;
 let closure_8 = {
-  user: "a",
-  profile: "Path",
-  wishlistId: "context",
-  wishlist: "nl-SX",
+  user: "Array",
+  profile: "formatToPlainString",
+  wishlistId: "defineProperty",
+  wishlist: "nl-SR",
   updatedAt: "nl",
   storedUpdatedAt: false,
   fetching: null,

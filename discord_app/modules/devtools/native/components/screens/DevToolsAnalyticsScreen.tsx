@@ -26,7 +26,7 @@ function LoggedEvent(arg0) {
   let tmp6Result2 = dependencyMap;
   let obj = {
     arrow: !tmp2,
-    icon: closure_8(fingerprint(10828).AnalyticsIcon, {}),
+    icon: closure_8(fingerprint(10829).AnalyticsIcon, {}),
     label: event,
     subLabel: null,
     onPress: null,
@@ -222,14 +222,14 @@ export default function DevToolsAnalyticsScreen() {
   const str2 = str.toLowerCase();
   const items2 = [
     closure_8(trimmed(7549).TableSwitchRow, {
-      icon: closure_8(trimmed(13125).ArrowsUpDownIcon, {}),
+      icon: closure_8(trimmed(13126).ArrowsUpDownIcon, {}),
       label: "Reverse Events",
       value: first,
       onValueChange: tmp5[1],
     }),
   ];
   const obj4 = {
-    icon: closure_8(trimmed(13125).ArrowsUpDownIcon, {}),
+    icon: closure_8(trimmed(13126).ArrowsUpDownIcon, {}),
     label: "Reverse Events",
     value: first,
     onValueChange: tmp5[1],
@@ -239,7 +239,7 @@ export default function DevToolsAnalyticsScreen() {
     variant: "danger",
     icon: closure_8(trimmed(5750).TrashIcon, { color: "text-feedback-critical" }),
     label: "Clear Analytics Log",
-    onPress: trimmed(17208).clearAnalyticsLog,
+    onPress: trimmed(17216).clearAnalyticsLog,
   });
   obj3.children = items2;
   const items3 = [closure_9(trimmed(6140).TableRowGroup, obj3), ,];
@@ -248,7 +248,7 @@ export default function DevToolsAnalyticsScreen() {
     variant: "danger",
     icon: closure_8(trimmed(5750).TrashIcon, { color: "text-feedback-critical" }),
     label: "Clear Analytics Log",
-    onPress: trimmed(17208).clearAnalyticsLog,
+    onPress: trimmed(17216).clearAnalyticsLog,
   };
   items3[1] = closure_8(View, {
     style: tmp.searchFieldContainer,

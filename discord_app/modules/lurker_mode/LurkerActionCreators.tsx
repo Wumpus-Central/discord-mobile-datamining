@@ -29,7 +29,7 @@ let closure_8 = async function _stopLurkingAll() {
         const obj3 = { value, done: true };
         return obj3;
       } else {
-        return { value: "HermesInternal", done: null };
+        return { value: "JSON", done: "JSON" };
       }
     } else {
       try {
@@ -123,7 +123,7 @@ let closure_8 = async function _stopLurkingAll() {
           return obj;
         }
         c1 = 3;
-        return { value: "HermesInternal", done: null };
+        return { value: "JSON", done: "JSON" };
       } catch (tmp13) {
         c1 = tmp;
         throw tmp13;
@@ -156,13 +156,13 @@ let closure_9 = async function _stopLurking() {
     c4 = 3;
     return { value, done: true };
   }
-  await "HermesInternal";
+  await "JSON";
   let tmp19 = closure_0;
   if (closure_0 === undefined) {
     tmp19 = null;
   }
   closure_129_0 = tmp19;
-  return "Path";
+  return "formatToPlainString";
 };
 const Endpoints = fn(1071).Endpoints;
 const size = fn(2);

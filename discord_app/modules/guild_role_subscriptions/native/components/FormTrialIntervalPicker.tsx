@@ -26,8 +26,8 @@ export default function FormTrialIntervalPicker(interval) {
     const intl3 = tmp2(1112).intl;
     let stringResult = intl3.string(tmp2(1112).t.WZG1BU);
   } else {
-    stringResult = tmp2(16847).formatPlanIntervalDuration(interval);
-    const tmp2Result = tmp2(16847);
+    stringResult = tmp2(16855).formatPlanIntervalDuration(interval);
+    const tmp2Result = tmp2(16855);
   }
   obj.trailing = jsx(interval(6144).TableRow.TrailingText, { text: stringResult });
   obj.onPress = function handleSelectTrialInterval() {

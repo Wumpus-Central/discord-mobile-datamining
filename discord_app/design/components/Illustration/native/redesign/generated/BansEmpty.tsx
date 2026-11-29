@@ -14,13 +14,13 @@ const result = size.fileFinishedImporting("design/components/Illustration/native
 export function getBansEmptySource(theme) {
   return _mod8567.getIllustrationSource(theme, {
     dark() {
-      return require("../../../../../../../_runtime/metro/20153__.js");
+      return require("../../../../../../../_runtime/metro/20162__.js");
     },
     darker() {
-      return require("../../../../../../../_runtime/metro/20154__.js");
+      return require("../../../../../../../_runtime/metro/20163__.js");
     },
     light() {
-      return require("../../../../../../../_runtime/metro/20155__.js");
+      return require("../../../../../../../_runtime/metro/20164__.js");
     },
   });
 }
@@ -28,13 +28,13 @@ export function useBansEmptySource() {
   const obj = shared;
   return _mod8567.getIllustrationSource(obj.useThemeContext().theme, {
     dark() {
-      return require("../../../../../../../_runtime/metro/20153__.js");
+      return require("../../../../../../../_runtime/metro/20162__.js");
     },
     darker() {
-      return require("../../../../../../../_runtime/metro/20154__.js");
+      return require("../../../../../../../_runtime/metro/20163__.js");
     },
     light() {
-      return require("../../../../../../../_runtime/metro/20155__.js");
+      return require("../../../../../../../_runtime/metro/20164__.js");
     },
   });
 }
@@ -42,25 +42,25 @@ export function BansEmpty(arg0) {
   const obj = shared;
   const illustrationSource = _mod8567.getIllustrationSource(obj.useThemeContext().theme, {
     dark() {
-      return require("../../../../../../../_runtime/metro/20153__.js");
+      return require("../../../../../../../_runtime/metro/20162__.js");
     },
     darker() {
-      return require("../../../../../../../_runtime/metro/20154__.js");
+      return require("../../../../../../../_runtime/metro/20163__.js");
     },
     light() {
-      return require("../../../../../../../_runtime/metro/20155__.js");
+      return require("../../../../../../../_runtime/metro/20164__.js");
     },
   });
   const obj4 = {};
   const obj3 = {
     dark() {
-      return require("../../../../../../../_runtime/metro/20153__.js");
+      return require("../../../../../../../_runtime/metro/20162__.js");
     },
     darker() {
-      return require("../../../../../../../_runtime/metro/20154__.js");
+      return require("../../../../../../../_runtime/metro/20163__.js");
     },
     light() {
-      return require("../../../../../../../_runtime/metro/20155__.js");
+      return require("../../../../../../../_runtime/metro/20164__.js");
     },
   };
   const merged = Object.assign(arg0);

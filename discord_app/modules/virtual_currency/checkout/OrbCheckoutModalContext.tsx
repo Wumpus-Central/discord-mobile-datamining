@@ -12,8 +12,8 @@ const jsx = jsxProd.jsx;
 let obj = {
   skuId: "123",
   skuProductLine: null,
-  skuApplicationId: "r",
-  loadId: "Promise",
+  skuApplicationId: "isArray",
+  loadId: "String",
   analyticsLocations: null,
   analyticsSourceLocation: null,
   isRedeeming: null,

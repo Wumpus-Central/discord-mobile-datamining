@@ -6,7 +6,7 @@ import useAnalyticsLocationsDefault from "../../../app_analytics/useAnalyticsLoc
 import Form from "../../../../design/void/Form/native/index.tsx";
 import GuildEventVoiceBannerDefault from "../../../guild_scheduled_events/native/components/GuildEventVoiceBanner.tsx";
 import instant_invite_InstantInviteUtils from "../../../instant_invite/native/InstantInviteUtils.tsx";
-import _modDef10549 from "../../../../../_runtime/metro/10549__.js";
+import _modDef10550 from "../../../../../_runtime/metro/10550__.js";
 import openGroupDMAddMembersDefault from "../../../group_dm/native/openGroupDMAddMembers.tsx";
 import VoiceMemberUser from "VoiceMemberUser.tsx";
 import _slicedToArray from "../../../../../_runtime/metro/00032__.js";
@@ -78,7 +78,7 @@ function VoiceSectionRow(arg0) {
           const obj2 = { value, done: true };
           return obj2;
         } else {
-          return { value: "HermesInternal", done: null };
+          return { value: "JSON", done: "JSON" };
         }
       } else {
         try {
@@ -152,13 +152,13 @@ function VoiceSectionRow(arg0) {
       },
       isActionSheet,
     };
-    return closure_21(tmp2(14347), obj2);
+    return closure_21(tmp2(14348), obj2);
   } else {
     let obj3 = {};
     const merged = Object.assign(item);
     obj3.onPress = onPressUser;
     obj3.isActionSheet = isActionSheet;
-    return closure_21(tmp2(14348), obj3);
+    return closure_21(tmp2(14349), obj3);
   }
   let obj = isActionSheet(9754);
   tmp3 = undefined !== item.url && undefined !== item.applicationId;
@@ -198,9 +198,9 @@ let closure_26 = noop.memo(function Footer(channel) {
       const obj3 = { accessibilityLabel: null, accessibilityHidden: true, source: null, size: null };
       const intl = tmp4(1112).intl;
       obj3.accessibilityLabel = intl.string(tmp4(1112).t["6Qgrev"]);
-      obj3.source = _modDef10549;
-      obj3.size = tmp4(13929).CircularIconButton.Sizes.MEDIUM_32;
-      obj2.leading = closure_21(tmp4(13929).CircularIconButton, obj3);
+      obj3.source = _modDef10550;
+      obj3.size = tmp4(13930).CircularIconButton.Sizes.MEDIUM_32;
+      obj2.leading = closure_21(tmp4(13930).CircularIconButton, obj3);
       const intl2 = tmp4(1112).intl;
       obj2.label = intl2.string(tmp4(1112).t["6Qgrev"]);
       obj2.onPress = function onPress() {
@@ -398,7 +398,7 @@ export default function VoiceMemberList(channel) {
               return sum;
             } else {
               if (tmp) {
-                tmp4 = tmp4(14347);
+                tmp4 = tmp4(14348);
                 calculateActivityRowHeight = tmp4.calculateActivityRowHeight;
                 let result = calculateActivityRowHeight(closure_4);
               } else {

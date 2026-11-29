@@ -111,7 +111,7 @@ function getButtons(c1, stateFromStores, c2, memo) {
     arr2 = items1;
   }
 }
-const VoicePanelControlsConstants = fn(11788);
+const VoicePanelControlsConstants = fn(11790);
 ({ CONTROLS_BUTTON_SIZE_LARGE: closure_6, CONTROLS_BUTTON_SIZE_NORMAL: metroImportDefault } =
   VoicePanelControlsConstants);
 const InputModes = fn(1071).InputModes;

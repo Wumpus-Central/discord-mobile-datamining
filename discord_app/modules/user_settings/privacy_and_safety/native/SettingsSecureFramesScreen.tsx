@@ -35,7 +35,7 @@ function UserListItem(userId) {
   }, items3);
   let tmp8Result = null != stateFromStores;
   if (tmp8Result) {
-    const obj4 = { user: stateFromStores, guildId: "Array", size: tmp(tmp2[14]).AvatarSizes.REFRESH_MEDIUM_32 };
+    const obj4 = { user: stateFromStores, guildId: "t", size: tmp(tmp2[14]).AvatarSizes.REFRESH_MEDIUM_32 };
     tmp8Result = closure_7(tmp(tmp2[14]).Avatar, obj4);
   }
   const obj5 = {

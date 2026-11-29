@@ -51,7 +51,7 @@ export default function GuildSettingsModalIntegrationBotPermissions(arg0) {
   navigation = navigation(1501).useNavigation();
   let obj = navigation(1501);
   const tmp5 = name;
-  ({ guild, integration } = name(20065)(applicationId));
+  ({ guild, integration } = name(20074)(applicationId));
   let application;
   if (integration != null) {
     application = integration.application;

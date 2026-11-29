@@ -46,7 +46,7 @@ export default function HexagonCampaignThemeLegal(animatedStyles) {
   }
   items = [headerSecondary, flag ? tmp.legalText : tmp.legal];
   obj.style = items;
-  const intl = animatedStyles(1112).intl;
+  const intl = tmp4(1112).intl;
   obj.children = intl.format(_modDef4663.y2YmJv, {
     nonPremiumEndDate,
     premiumEndDate,
@@ -76,14 +76,13 @@ export default function HexagonCampaignThemeLegal(animatedStyles) {
     },
   });
   const tmp3Result = closure_6(animatedStyles(5634).Text, obj);
-  let tmp9 = tmp3Result;
+  let tmp8 = tmp3Result;
   if (flag) {
     const obj3 = { style: tmp.legalWithLogo, children: null };
-    const obj4 = { source: tmp7(16627), style: tmp.logo, resizeMode: "contain", accessible: false };
-    const items1 = [closure_6(tmp7(5730), obj4), tmp3Result];
+    const obj4 = { style: tmp.logo, resizeMode: "contain", accessible: false };
+    const items1 = [closure_6(tmp4(16629).HexagonCampaignLegalLogoImage, obj4), tmp3Result];
     obj3.children = items1;
-    tmp9 = closure_7(View, obj3);
-    const tmp7Result = tmp7(5730);
+    tmp8 = closure_7(View, obj3);
   }
-  return tmp9;
+  return tmp8;
 }

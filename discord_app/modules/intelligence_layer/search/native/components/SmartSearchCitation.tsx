@@ -33,7 +33,7 @@ export function SmartSearchCitation(smartSearchQuery) {
           const obj2 = { value, done: true };
           return obj2;
         } else {
-          return { value: "HermesInternal", done: null };
+          return { value: "JSON", done: "JSON" };
         }
       } else {
         try {
@@ -49,7 +49,7 @@ export function SmartSearchCitation(smartSearchQuery) {
             } else {
               closure_0 = tmp3;
               const obj4 = { smartSearchQuery, citation, index, numCitationsPresented };
-              const result = v2(13324).trackSmartSearchCitationOpened(obj4, v2(13322));
+              const result = v2(13325).trackSmartSearchCitationOpened(obj4, v2(13323));
               if ("conversation" === citation.sourceType) {
                 dependencyMap = 1;
                 v2 = 2;
@@ -57,7 +57,7 @@ export function SmartSearchCitation(smartSearchQuery) {
                 const obj5 = { value: onPressConversationCitation(citation), done: false };
                 return obj5;
               }
-              const obj6 = v2(13324);
+              const obj6 = v2(13325);
             }
           } else if (1 === tmp7) {
             dependencyMap = 0;

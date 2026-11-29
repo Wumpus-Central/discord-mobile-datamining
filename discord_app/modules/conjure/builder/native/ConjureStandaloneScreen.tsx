@@ -61,7 +61,7 @@ function GlobalChatScene(projectId) {
     },
     items1,
   );
-  return closure_11(fallbackGuildId(18452), { guildId, projectId, entryPoint, onExit });
+  return closure_11(fallbackGuildId(18460), { guildId, projectId, entryPoint, onExit });
 }
 function RoutedProjectOpener(request) {
   request = request.request;
@@ -256,7 +256,7 @@ export default function ConjureStandaloneScreen(guildId) {
   obj3.render = function render() {
     let tmp4 = null;
     if (closure_5) {
-      const obj = { request: memo, sceneProjectId: "Array", handledKeyRef };
+      const obj = { request: memo, sceneProjectId: "t", handledKeyRef };
       tmp4 = closure_2_11(RoutedProjectOpener, obj);
     }
     const children = [tmp4];

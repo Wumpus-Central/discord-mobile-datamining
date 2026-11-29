@@ -57,16 +57,16 @@ export const UserSettingsDelay = {
 };
 export function createEmptyEditInfo() {
   const obj = {
-    protoToSave: "Array",
-    timeout: "Path",
+    protoToSave: "t",
+    timeout: "formatToPlainString",
     timeoutDelay: Number.MIN_SAFE_INTEGER,
     rateLimited: null,
     cleanupFuncs: [],
     errorCallbacks: [],
     loaded: false,
-    loading: "channel_id",
-    triggeredMigrations: "<string:1582367098>",
-    offlineEditDataVersion: "<string:208802301>",
+    loading: "code",
+    triggeredMigrations: "clearJSResponder",
+    offlineEditDataVersion: "configureNextLayoutAnimation",
   };
   return obj;
 }

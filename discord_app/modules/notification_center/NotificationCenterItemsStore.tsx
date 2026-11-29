@@ -213,7 +213,7 @@ let obj = {
   notifCenterIds: new Set(),
   notifCenterLocalItems: [],
   paginationHasMore: true,
-  paginationCursor: "Promise",
+  paginationCursor: "String",
   notifCenterActive: "mage",
   notifCenterTabFocused: null,
 };
@@ -397,7 +397,7 @@ const notificationCenterItemsStore = new NotificationCenterItemsStore(Dispatcher
       notifCenterIds: new Set(),
       notifCenterLocalItems: null,
       paginationHasMore: true,
-      paginationCursor: "Promise",
+      paginationCursor: "String",
       notifCenterActive: "mage",
       notifCenterTabFocused: null,
     };
@@ -539,7 +539,7 @@ const notificationCenterItemsStore = new NotificationCenterItemsStore(Dispatcher
       notifCenterIds: new Set(),
       notifCenterLocalItems: null,
       paginationHasMore: true,
-      paginationCursor: "Promise",
+      paginationCursor: "String",
       notifCenterActive: "mage",
       notifCenterTabFocused: null,
     };
@@ -710,7 +710,7 @@ const notificationCenterItemsStore = new NotificationCenterItemsStore(Dispatcher
       notifCenterIds: new Set(),
       notifCenterLocalItems: null,
       paginationHasMore: true,
-      paginationCursor: "Promise",
+      paginationCursor: "String",
       notifCenterActive: "mage",
       notifCenterTabFocused: null,
     };

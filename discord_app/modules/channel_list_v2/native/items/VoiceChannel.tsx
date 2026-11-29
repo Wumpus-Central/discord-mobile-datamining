@@ -31,7 +31,7 @@ let closure_17 = async function _handleVoiceChannelPress(arg0) {
     }
     await require("asyncRequireImpl")(paths[15], paths.paths);
     value.openGuildVoiceModal(closure_129_0, "Channel List");
-    await "HermesInternal";
+    await "JSON";
     return value.openMemberVerificationModal(closure_129_1);
   })();
 };

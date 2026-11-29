@@ -73,7 +73,7 @@ let closure_8 = async function _updateApplicationCommandPermissions(arg0) {
       const obj2 = { value, done: true };
       return obj2;
     } else {
-      return { value: "HermesInternal", done: null };
+      return { value: "JSON", done: "JSON" };
     }
   } else {
     try {
@@ -107,7 +107,7 @@ let closure_8 = async function _updateApplicationCommandPermissions(arg0) {
           closure_129_7 = undefined;
           c3 = 1;
           c4 = 1;
-          return { value: "Path", done: true };
+          return { value: "formatToPlainString", done: true };
         }
       } else if (1 === tmp5) {
         if (arg0 === 1) {
@@ -168,7 +168,7 @@ let closure_8 = async function _updateApplicationCommandPermissions(arg0) {
         };
         closure_130_1(closure_130_3[2]).dispatch(obj7);
         c4 = 3;
-        return { value: "HermesInternal", done: null };
+        return { value: "JSON", done: "JSON" };
       }
     } catch (tmp30) {
       c4 = tmp;

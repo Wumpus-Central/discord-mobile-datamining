@@ -68,7 +68,7 @@ export default function GetStartedScreen(onComplete) {
   const items1 = [closure_8(closure_5, obj5), ,];
   const obj10 = { hasIcons: true, children: null };
   const obj9 = modalSessionId(6825);
-  const ageVerificationGetStartedSteps = modalSessionId(12556).getAgeVerificationGetStartedSteps(modalSessionId);
+  const ageVerificationGetStartedSteps = modalSessionId(12557).getAgeVerificationGetStartedSteps(modalSessionId);
   obj10.children = ageVerificationGetStartedSteps.map((children, index) => {
     const description = children.description;
     const obj = {
@@ -86,7 +86,7 @@ export default function GetStartedScreen(onComplete) {
       tmpResult = closure_1_7(modalSessionId(5634).Text, obj2);
     }
     obj.description = tmpResult;
-    return closure_1_7(initiateAgeVerification(11845), obj, index);
+    return closure_1_7(initiateAgeVerification(11847), obj, index);
   });
   items1[1] = closure_7(modalSessionId(6140).TableRowGroup, obj10);
   const obj12 = { style: tmp.ageGroupLearnMoreContainer, children: null };
@@ -134,7 +134,7 @@ export default function GetStartedScreen(onComplete) {
         const obj3 = { value, done: true };
         return obj3;
       } else {
-        return { value: "HermesInternal", done: null };
+        return { value: "JSON", done: "JSON" };
       }
     } else {
       try {
@@ -167,7 +167,7 @@ export default function GetStartedScreen(onComplete) {
           return obj;
         } else {
           v3 = 3;
-          return { value: "HermesInternal", done: null };
+          return { value: "JSON", done: "JSON" };
         }
       } catch (tmp10) {
         v3 = tmp;
@@ -175,7 +175,7 @@ export default function GetStartedScreen(onComplete) {
       }
     }
   });
-  const obj11 = modalSessionId(12556);
+  const obj11 = modalSessionId(12557);
   const obj14 = {
     handleOnHelpUrlHook() {
       const obj = AgeVerificationActionCreatorsDefault;
@@ -187,7 +187,7 @@ export default function GetStartedScreen(onComplete) {
       );
     },
   };
-  obj17.icon = closure_7(modalSessionId(12484).LinkExternalSmallIcon, {
+  obj17.icon = closure_7(modalSessionId(12485).LinkExternalSmallIcon, {
     color: initiateAgeVerification(575).colors.WHITE,
   });
   obj17.loading = initiateAgeVerification.loading;

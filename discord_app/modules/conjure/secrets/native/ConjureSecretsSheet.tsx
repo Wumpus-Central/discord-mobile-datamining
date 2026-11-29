@@ -91,7 +91,7 @@ export default function ConjureSecretsSheet(arg0) {
         const obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "HermesInternal", done: null };
+        return { value: "JSON", done: "JSON" };
       }
     } else {
       try {
@@ -412,7 +412,7 @@ export default function ConjureSecretsSheet(arg0) {
     tmp19Result3 = null;
     if ("" !== request.note) {
       let obj12 = { text: request.note, variant: "body-sm/normal", color: "text-default", shortLinks: true };
-      tmp19Result3 = tmp19(request(18533), obj12);
+      tmp19Result3 = tmp19(request(18534), obj12);
     }
   }
   const items2 = [tmp19Result3, , ,];
@@ -503,7 +503,7 @@ export default function ConjureSecretsSheet(arg0) {
   } else {
     ekefN9 = request(4245)["xEfQj/"];
   }
-  const tmpResult = request(18551);
+  const tmpResult = request(18552);
   items2[2] = loading(tmpResult, { title: intl6.string(ekefN9), children: mapped1 });
   let tmp19Result4 = null;
   if (tmp13) {

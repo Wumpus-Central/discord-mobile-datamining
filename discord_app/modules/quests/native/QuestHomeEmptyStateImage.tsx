@@ -1,0 +1,27 @@
+// discord_app/modules/quests/native/QuestHomeEmptyStateImage.tsx
+import FastImageDefault from "../../../components_native/common/FastImage.tsx";
+import assetHelpers from "../../../design/components/mana-assets/native/assetHelpers.native.tsx";
+import _modDef16590 from "../../../../discord_assets/assets/images/native/empties/empty_quest_home-2x.png.js";
+import _modDef16591 from "../../../../discord_assets/assets/images/native/empties/empty_quest_home-3x.png.js";
+import noop from "../../../../_runtime/metro/00019__.js";
+
+require = fn;
+const jsx = fn(21).jsx;
+let obj = { 1: null, 2: { uri: _modDef16590 }, 3: null };
+const obj2 = { uri: _modDef16590 };
+obj[2] = { uri: _modDef16590 };
+const obj3 = { uri: _modDef16590 };
+obj[3] = { uri: _modDef16591 };
+let closure_5 = { width: 375, height: 229 };
+const size = fn(2);
+const result = size.fileFinishedImporting("modules/quests/native/QuestHomeEmptyStateImage.tsx");
+
+export function QuestHomeEmptyStateImage(arg0) {
+  ({ resizeMode, style } = arg0);
+  obj = { fadeDuration: 0, source: null, style: null, resizeMode: null };
+  obj.source = assetHelpers.getAssetSource(obj);
+  items = [closure_5, style];
+  obj.style = items;
+  obj.resizeMode = resizeMode;
+  return <tmp fadeDuration={0} source={null} style={null} resizeMode={null} />;
+}

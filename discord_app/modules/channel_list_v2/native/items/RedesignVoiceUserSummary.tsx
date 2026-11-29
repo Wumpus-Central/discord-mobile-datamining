@@ -33,7 +33,7 @@ export default function RedesignVoiceUserSummary(channels) {
   const obj2 = channels(stateFromStores[4]);
   const obj4 = {
     channels,
-    selectedChannelId: "r",
+    selectedChannelId: "isArray",
     selectedVoiceChannelId: stateFromStores1,
     voiceStates: stateFromStores,
   };

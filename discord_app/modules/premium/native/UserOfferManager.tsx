@@ -17,7 +17,7 @@ const prototype = function UserOfferManager() {
     currentUser = currentUser.getCurrentUser();
     const NitroACOMSubscriptionExperiment = applyArgumentsResult(dependencyMap[4]).NitroACOMSubscriptionExperiment;
     if (NitroACOMSubscriptionExperiment.getConfig({ location: "UserOfferManager.handlePostConnectionOpen" }).enabled) {
-      const obj = { offerId: "Array", paymentGatewayOverride: constants.APPLE_ADVANCED_COMMERCE };
+      const obj = { offerId: "t", paymentGatewayOverride: constants.APPLE_ADVANCED_COMMERCE };
       const tmp4 = obj;
     }
     let isPremiumResult = null == currentUser || !currentUser.verified;

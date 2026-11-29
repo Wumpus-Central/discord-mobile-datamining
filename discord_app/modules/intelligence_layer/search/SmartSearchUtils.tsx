@@ -13,7 +13,7 @@ function isUnsupportedFilterToken(type) {
   return tmp;
 }
 SmartSearchResultsStoreDefault;
-const SmartSearchConstants = fn(13296);
+const SmartSearchConstants = fn(13297);
 ({ MAX_PRESENTED_CITATIONS: c3, SUGGESTED_SEARCH_CHANNEL_KEY_DELIMITER: closure_4 } = SmartSearchConstants);
 const Constants = fn(1071);
 ({ SearchTokenTypes, SearchTypes: hasOwnProperty } = Constants);

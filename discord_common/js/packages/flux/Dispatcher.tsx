@@ -266,8 +266,8 @@ class Dispatcher {
       _processingWaitQueue: false,
       _currentDispatchActionType: null,
       _actionHandlers: null,
-      _sentryUtils: "Array",
-      functionCache: "acrobat",
+      _sentryUtils: "t",
+      functionCache: "\u{1F469}\u{1F3FF}\u200D\u{1F9AF}",
     });
     merged[0] = [];
     merged[1] = {};

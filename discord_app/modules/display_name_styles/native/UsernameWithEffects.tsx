@@ -121,7 +121,7 @@ export default noop.memo(function UsernameWithEffects(userName) {
   let STATIC = userName.effectDisplayType;
   ({ userId, guildId } = userName);
   if (STATIC === undefined) {
-    STATIC = userName(9810).EffectDisplayType.STATIC;
+    STATIC = userName(9811).EffectDisplayType.STATIC;
   }
   ({ defaultColor, containerStyle, ignoreDisabledStylesSetting, pendingDisplayNameStyles } = userName);
   if (ignoreDisabledStylesSetting === undefined) {
@@ -150,7 +150,7 @@ export default noop.memo(function UsernameWithEffects(userName) {
   });
   let tmp10;
   if (null != displayNameStylesFont) {
-    const obj3 = { fontFamily: displayNameStylesFont, lineHeight: "Array" };
+    const obj3 = { fontFamily: displayNameStylesFont, lineHeight: "isArray" };
     tmp10 = obj3;
   }
   let num = merged.lineClamp;
@@ -171,7 +171,7 @@ export default noop.memo(function UsernameWithEffects(userName) {
   const tmp7Result = userName(5607);
   const token1 = userName(5607).useToken(tmp4(575).colors.WHITE);
   const tmp7Result6 = userName(5607);
-  const displayNameStylesAccessibleColors = userName(9811).useDisplayNameStylesAccessibleColors({
+  const displayNameStylesAccessibleColors = userName(9812).useDisplayNameStylesAccessibleColors({
     displayNameStyles: tmp6,
     backgroundColor: token,
   });
@@ -246,14 +246,14 @@ export default noop.memo(function UsernameWithEffects(userName) {
   const tmp26Result = closure_12(str, num2);
   if (displayNameStylesEnabled) {
     if (null != tmp6) {
-      if (STATIC !== tmp7(9810).EffectDisplayType.PLAIN) {
+      if (STATIC !== tmp7(9811).EffectDisplayType.PLAIN) {
         if (null != colorVariants) {
           const items1 = [merged.style, tmp11];
           if (tmp7Result9.doesEffectImpactLayout(effectId)) {
             const layoutImpact = tmp26Result.layoutImpact;
           }
           if (effectId === tmp7(1398).DisplayNameEffect.GUMMY) {
-            const tmp4Result = tmp4(9814);
+            const tmp4Result = tmp4(9815);
             let str3 = tmp7(5209).getNodeText(userName);
             if (str3 == null) {
               str3 = "";

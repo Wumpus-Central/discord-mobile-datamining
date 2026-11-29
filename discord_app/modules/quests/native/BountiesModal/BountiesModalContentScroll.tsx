@@ -1138,7 +1138,7 @@ function BountiesModalContentScrollInner(initialBountyId) {
           });
         },
       };
-      obj16.children = tmp179(tmp5(13849).QuestContentImpressionTrackerNative, obj17);
+      obj16.children = tmp179(tmp5(13850).QuestContentImpressionTrackerNative, obj17);
       tmp179Result = tmp179(tmp2(1654).View, obj16);
     }
     const items70 = [tmp179Result, , , , ,];

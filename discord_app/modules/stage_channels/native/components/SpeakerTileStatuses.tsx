@@ -2,7 +2,7 @@
 import nativeDefault from "../../../../../discord_common/js/packages/tokens/native.tsx";
 import native from "../../../../design/void/native.tsx";
 import _modDef7289 from "../../../../../_runtime/metro/07289__.js";
-import _modDef10568 from "../../../../../_runtime/metro/10568__.js";
+import _modDef10569 from "../../../../../_runtime/metro/10569__.js";
 import noop from "../../../../../_runtime/metro/00019__.js";
 import MediaEngineStore from "../../../../stores/MediaEngineStore.tsx";
 import VoiceStateStore from "../../../../stores/VoiceStateStore.tsx";
@@ -73,15 +73,15 @@ const memoResult = noop.memo(function VoiceStatus(userId) {
     flag2 = false;
   }
   if (stateFromStores) {
-    let tmp6 = channelId(10507);
+    let tmp6 = channelId(10508);
     let flag3 = true;
   } else if (flag2) {
-    tmp6 = channelId(10186);
+    tmp6 = channelId(10187);
     flag3 = false;
   } else {
     flag3 = false;
     if (flag) {
-      tmp6 = channelId(10187);
+      tmp6 = channelId(10188);
       flag3 = false;
     }
   }
@@ -118,7 +118,7 @@ export const ModeratorStatus = noop.memo(function ModeratorStatus(userId) {
   const items1 = [channelId, userId];
   let tmp4;
   if (obj.useStateFromStores(items, () => StageChannelRoleStore.isModerator(userId, channelId), items1)) {
-    tmp4 = channelId(10567);
+    tmp4 = channelId(10568);
   }
   let tmp6 = null;
   if (null != tmp4) {
@@ -139,7 +139,7 @@ export function BlockedStatus() {
   const tmp = closure_8();
   return jsx(native.Icon, {
     style: closure_8().restricted,
-    source: _modDef10568,
+    source: _modDef10569,
     size: native.Icon.Sizes.EXTRA_SMALL,
     color: nativeDefault.unsafe_rawColors.RED_400,
   });

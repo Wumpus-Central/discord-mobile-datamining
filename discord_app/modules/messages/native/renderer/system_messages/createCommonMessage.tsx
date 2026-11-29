@@ -6,7 +6,7 @@ import shared from "../../../../../design/shared.tsx";
 import renderer_EmbedUtils from "../EmbedUtils.tsx";
 import _modDef9626 from "../../../../../../_runtime/metro/09626__.js";
 import MessageAccessibilityActions from "../../MessageAccessibilityActions.tsx";
-import _modDef14381 from "../../../../../../_runtime/metro/14381__.js";
+import _modDef14382 from "../../../../../../_runtime/metro/14382__.js";
 import ChannelStore from "../../../../../stores/ChannelStore.tsx";
 
 require = fn;
@@ -50,7 +50,7 @@ export default function createCommonMessage(reactions) {
   obj.dark = shared.isThemeDark(theme);
   obj.highlightColor = tmp.highlightColor;
   obj.reactions = reactions.reactions;
-  obj.swipeToReplyIconUrl = renderer_EmbedUtils.getAssetUriForEmbed(_modDef14381);
+  obj.swipeToReplyIconUrl = renderer_EmbedUtils.getAssetUriForEmbed(_modDef14382);
   obj.swipeToEditIconUrl = renderer_EmbedUtils.getAssetUriForEmbed(_modDef9626);
   obj.accessibilityActions = MessageAccessibilityActions.createMessageAccessibilityActions(message, channel);
   return obj;

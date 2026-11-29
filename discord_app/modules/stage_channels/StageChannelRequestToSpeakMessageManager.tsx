@@ -32,12 +32,12 @@ StageChannelRequestToSpeakMessageManager.prototype["handleVoiceStateUpdates"] = 
               if (null != requestToSpeakTimestamp) {
                 user = user.getUser(userId);
                 if (null != user) {
-                  const result = userId(19888).sendStageRequestToSpeakEphemeralMessage(
+                  const result = userId(19897).sendStageRequestToSpeakEphemeralMessage(
                     channelId,
                     user,
                     requestToSpeakTimestamp,
                   );
-                  const tmp11Result = userId(19888);
+                  const tmp11Result = userId(19897);
                 }
               } else {
                 messages = messages.getMessages(channelId);

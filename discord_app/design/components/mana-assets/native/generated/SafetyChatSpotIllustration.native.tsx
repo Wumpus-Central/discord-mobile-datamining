@@ -1,17 +1,17 @@
 // discord_app/design/components/mana-assets/native/generated/SafetyChatSpotIllustration.native.tsx
 import assetHelpers from "../assetHelpers.native.tsx";
-import _modDef17368 from "../../../../../../discord_assets/assets/mana/asset-library/generated/SafetyChatSpotIllustration-1x.png.js";
-import _modDef17369 from "../../../../../../discord_assets/assets/mana/asset-library/generated/SafetyChatSpotIllustration-2x.png.js";
-import _modDef17370 from "../../../../../../discord_assets/assets/mana/asset-library/generated/SafetyChatSpotIllustration-3x.png.js";
+import _modDef17376 from "../../../../../../discord_assets/assets/mana/asset-library/generated/SafetyChatSpotIllustration-1x.png.js";
+import _modDef17377 from "../../../../../../discord_assets/assets/mana/asset-library/generated/SafetyChatSpotIllustration-2x.png.js";
+import _modDef17378 from "../../../../../../discord_assets/assets/mana/asset-library/generated/SafetyChatSpotIllustration-3x.png.js";
 import noop from "../../../../../../_runtime/metro/00019__.js";
 
 require = fn;
 const jsx = fn(21).jsx;
-let obj = { 1: null, 2: { uri: _modDef17368 }, 3: null };
-let obj2 = { uri: _modDef17368 };
-obj[2] = { uri: _modDef17369 };
-const obj3 = { uri: _modDef17369 };
-obj[3] = { uri: _modDef17370 };
+let obj = { 1: null, 2: { uri: _modDef17376 }, 3: null };
+let obj2 = { uri: _modDef17376 };
+obj[2] = { uri: _modDef17377 };
+const obj3 = { uri: _modDef17377 };
+obj[3] = { uri: _modDef17378 };
 let size = fn(2);
 const result = size.fileFinishedImporting(
   "design/components/mana-assets/native/generated/SafetyChatSpotIllustration.native.tsx",

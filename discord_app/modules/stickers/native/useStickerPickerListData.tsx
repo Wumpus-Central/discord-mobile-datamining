@@ -5,8 +5,8 @@ import age_gate_AgeGateUtils from "../../age_gate/native/AgeGateUtils.tsx";
 import noop from "../../../../_runtime/metro/00019__.js";
 
 require = fn;
-let useStickerPickerStore = fn(10835).useStickerPickerStore;
-const StickerPickerConstants = fn(10801);
+let useStickerPickerStore = fn(10836).useStickerPickerStore;
+const StickerPickerConstants = fn(10802);
 ({
   MIN_MARGIN: hasOwnProperty,
   ROW_HEIGHT: closure_6,

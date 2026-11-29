@@ -59,7 +59,7 @@ let closure_13 = noop.memo(function GuildItemInner(guildId) {
   const callback1 = noop.useCallback(() => {
     transitionToGuild.transitionToGuild(guildId);
   }, items1);
-  obj.children = closure_10(onGuildSelect(19357), {
+  obj.children = closure_10(onGuildSelect(19368), {
     size: 48,
     borderRadius: 16,
     guildId,
@@ -109,7 +109,7 @@ let closure_14 = noop.memo(function PrivateChannelItemInner(channelId) {
       let obj2 = {
         style: tmp.privateChannelIcon,
         user: stateFromStores1,
-        guildId: "Array",
+        guildId: "t",
         size: tmp2(tmp3[12]).AvatarSizes.LARGE_48,
       };
       let tmp9Result = closure_10(tmp2(tmp3[12]).Avatar, obj2);

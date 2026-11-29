@@ -198,7 +198,7 @@ export default function SoundboardSoundCreationPreview(source) {
   const effect = obj.useEffect(() => {
     closure_1 = async function _load() {
       closure_1 = tmp3;
-      await closure_2_0(20036).loadSoundboardAudioPreview(c4, closure_2_0(20036).WAVEFORM_BAR_COUNT);
+      await closure_2_0(20045).loadSoundboardAudioPreview(c4, closure_2_0(20045).WAVEFORM_BAR_COUNT);
       if (1 === tmp7) {
         c2 = 0;
         if (!closure_129_0) {
@@ -322,7 +322,7 @@ export default function SoundboardSoundCreationPreview(source) {
           const obj2 = { value, done: true };
           return obj2;
         } else {
-          return { value: "HermesInternal", done: null };
+          return { value: "JSON", done: "JSON" };
         }
       } else {
         try {
@@ -419,7 +419,7 @@ export default function SoundboardSoundCreationPreview(source) {
                   closure_129_12(false);
                 }
                 c5 = 3;
-                return { value: "HermesInternal", done: null };
+                return { value: "JSON", done: "JSON" };
               }
             }
             c3 = 0;

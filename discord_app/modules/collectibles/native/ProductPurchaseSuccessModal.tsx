@@ -495,12 +495,12 @@ export default function ProductPurchaseSuccessModal(stageCollectibleChangeForEdi
       tmp39Result2 = tmp39(tmp4(9484), obj16);
     } else if (tmp2(2113).CollectiblesItemType.PROFILE_FRAME === type) {
       const obj17 = { user: currentUser, profileFrame: product.items[0] };
-      tmp39Result2 = tmp39(tmp4(11288), obj17);
+      tmp39Result2 = tmp39(tmp4(11289), obj17);
     } else {
       tmp39Result2 = null;
       if (tmp2(2113).CollectiblesItemType.NAMEPLATE === type) {
         const obj18 = { user: currentUser, nameplate: product.items[0], animate: true };
-        tmp39Result2 = tmp39(tmp2(11951).NameplatePreview, obj18);
+        tmp39Result2 = tmp39(tmp2(11953).NameplatePreview, obj18);
       }
     }
     obj12.children = tmp39Result2;

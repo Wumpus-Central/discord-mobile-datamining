@@ -175,15 +175,15 @@ class QuestProgressManager extends tmp4 {
                   executablePath,
                   executableFingerprint: prop,
                 };
-                timerId(9895).sendHeartbeat(obj2);
-                const timerIdResult1 = timerId(9895);
+                timerId(9896).sendHeartbeat(obj2);
+                const timerIdResult1 = timerId(9896);
               }
             } else {
               const _HermesInternal2 = HermesInternal;
               logger.log("~ initiateHeartbeat -> Sending heartbeat for questId: " + questId);
               const obj3 = { questId, applicationId, executablePath, executableFingerprint: prop };
-              timerId(9895).sendHeartbeat(obj3);
-              const timerIdResult2 = timerId(9895);
+              timerId(9896).sendHeartbeat(obj3);
+              const timerIdResult2 = timerId(9896);
             }
             prop = applyArgumentsResult.calculateHeartbeatDurationMs(questId);
             const _window = window;
@@ -363,10 +363,10 @@ class QuestProgressManager extends tmp4 {
         }
         return !hasItem;
       });
-      await "HermesInternal";
+      await "JSON";
       closure_1 = tmp2;
       applicationId = applyArgumentsResult.applicationId;
-      return "Path";
+      return "formatToPlainString";
     });
     obj1.FRAME_LAUNCH = function FRAME_LAUNCH(arg0) {
       const self = this;

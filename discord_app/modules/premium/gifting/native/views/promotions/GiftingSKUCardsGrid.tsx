@@ -28,14 +28,14 @@ function GiftingSKUCardItemPreview(arg0) {
   }, items);
   if (isNameplateRecord(item)) {
     const obj2 = { item, animate: isSelected };
-    let tmp8 = closure_10(currentUser(11172), obj2);
+    let tmp8 = closure_10(currentUser(11173), obj2);
   } else if (isAvatarDecorationRecord(item)) {
     const obj3 = { item, size, animate: isSelected, avatarSource: memo };
     tmp8 = closure_10(currentUser(9418), obj3);
   } else if (isProfileEffectRecord(item)) {
     const obj4 = { style: tmp.profileEffect, children: null };
     const obj5 = { source: null, style: null, resizeMode: "cover" };
-    const obj6 = { uri: currentUser(11171) };
+    const obj6 = { uri: currentUser(11172) };
     obj5.source = obj6;
     obj5.style = tmp.sampleProfile;
     const items1 = [closure_10(currentUser(5730), obj5)];
@@ -54,9 +54,9 @@ function GiftingSKUCardItemPreview(arg0) {
         previewHeight,
         profileBackgroundColor: currentUser(575).colors.BACKGROUND_BASE_LOW,
       };
-      obj8.children = closure_10(currentUser(11170), obj9);
+      obj8.children = closure_10(currentUser(11171), obj9);
       tmp8 = closure_10(closure_4, obj8);
-      const tmp12 = currentUser(11170);
+      const tmp12 = currentUser(11171);
     }
   }
   return tmp8;

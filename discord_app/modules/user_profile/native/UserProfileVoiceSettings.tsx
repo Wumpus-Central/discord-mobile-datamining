@@ -317,7 +317,7 @@ function CurrentUserVoiceSettings(channel) {
     if (stateFromStores) {
       let MicrophoneIcon = tmp2(8658).MicrophoneSlashIcon;
     } else {
-      MicrophoneIcon = tmp2(10505).MicrophoneIcon;
+      MicrophoneIcon = tmp2(10506).MicrophoneIcon;
     }
     const obj6 = { children: null };
     obj5.icon = MicrophoneIcon;

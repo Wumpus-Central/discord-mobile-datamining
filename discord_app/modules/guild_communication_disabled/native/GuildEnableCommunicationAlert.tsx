@@ -45,7 +45,7 @@ export default function GuildEnableCommunicationAlert(guildId) {
         const obj3 = { value, done: true };
         return obj3;
       } else {
-        return { value: "HermesInternal", done: null };
+        return { value: "JSON", done: "JSON" };
       }
     } else {
       try {
@@ -61,7 +61,7 @@ export default function GuildEnableCommunicationAlert(guildId) {
           } else {
             v1 = 1;
             dependencyMap = 1;
-            const obj5 = { value: v1(12503).setCommunicationDisabledDuration(guildId, userId), done: false };
+            const obj5 = { value: v1(12504).setCommunicationDisabledDuration(guildId, userId), done: false };
             return obj5;
           }
         } else if (arg0 === 1) {
@@ -77,7 +77,7 @@ export default function GuildEnableCommunicationAlert(guildId) {
           obj7.text = intl.string(tmp4(1112).t["/Mmbfv"]);
           v1(5725).open("GUILD_ENABLE_COMMUNICATION_SUCCESS", obj7);
           dependencyMap = 3;
-          return { value: "HermesInternal", done: null };
+          return { value: "JSON", done: "JSON" };
         }
       } catch (tmp9) {
         dependencyMap = tmp;

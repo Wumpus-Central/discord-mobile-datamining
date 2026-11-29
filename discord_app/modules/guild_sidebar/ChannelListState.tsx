@@ -283,9 +283,9 @@ class ChannelListImpl {
       sortedNamedCategories: null,
       sections: null,
       rows: null,
-      firstVoiceChannel: "Array",
+      firstVoiceChannel: "t",
       allChannelsById: 0,
-      version: "CHANNEL_SELECT",
+      version: "&Agrave;",
     });
     merged.id = global;
     obj = closure_25;

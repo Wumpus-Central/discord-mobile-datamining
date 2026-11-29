@@ -6,24 +6,24 @@ import noop from "../../../../../_runtime/metro/00019__.js";
 
 require = fn;
 const QuestsExperimentLocations = fn(6871).QuestsExperimentLocations;
-const expandedHeight = fn(16687).QUEST_DOCK_LANDSCAPE_MEDIA_EXPANDED_HEIGHT;
+const expandedHeight = fn(16695).QUEST_DOCK_LANDSCAPE_MEDIA_EXPANDED_HEIGHT;
 const jsx = fn(21).jsx;
 const NEUTRAL_79 = nativeDefault.unsafe_rawColors.NEUTRAL_79;
 const size = fn(2);
 const result = size.fileFinishedImporting("modules/quests/native/QuestDock/QuestDockUnenrolledBackground.tsx");
 
 export default noop.memo(function QuestDockUnenrolledBackground() {
-  const questDockQuest = handleAcceptQuest(16721).useQuestDockQuest();
-  const obj = handleAcceptQuest(16721);
-  const questDockHeroAsset = handleAcceptQuest(16681).useQuestDockHeroAsset(questDockQuest);
+  const questDockQuest = handleAcceptQuest(16729).useQuestDockQuest();
+  const obj = handleAcceptQuest(16729);
+  const questDockHeroAsset = handleAcceptQuest(16689).useQuestDockHeroAsset(questDockQuest);
   ({ videoAsset, staticUrl } = questDockHeroAsset);
-  const QuestBarStartQuestOnClickExperiment = handleAcceptQuest(16802).QuestBarStartQuestOnClickExperiment;
+  const QuestBarStartQuestOnClickExperiment = handleAcceptQuest(16810).QuestBarStartQuestOnClickExperiment;
   let isEnrolling = QuestBarStartQuestOnClickExperiment.useConfig({
     location: QuestsExperimentLocations.QUESTS_BAR_MOBILE,
   }).enabled;
-  const obj2 = handleAcceptQuest(16681);
+  const obj2 = handleAcceptQuest(16689);
   const obj3 = { location: QuestsExperimentLocations.QUESTS_BAR_MOBILE };
-  const questDockAcceptQuest = handleAcceptQuest(16799).useQuestDockAcceptQuest();
+  const questDockAcceptQuest = handleAcceptQuest(16807).useQuestDockAcceptQuest();
   handleAcceptQuest = questDockAcceptQuest.handleAcceptQuest;
   items = [handleAcceptQuest];
   const callback = noop.useCallback(() => {
@@ -39,7 +39,7 @@ export default noop.memo(function QuestDockUnenrolledBackground() {
     disabled: null,
   };
   let url;
-  const obj4 = handleAcceptQuest(16799);
+  const obj4 = handleAcceptQuest(16807);
   if (videoAsset != null) {
     url = videoAsset.url;
   }

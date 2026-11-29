@@ -4,14 +4,14 @@ import DispatcherDefault from "../../Dispatcher.tsx";
 import DurationsDefault from "../../utils/Durations.tsx";
 import privDefault from "../../../_runtime/01455_priv.js";
 
-let closure_2 = { taken: null, error: "HermesInternal", rateLimited: null };
+let closure_2 = { taken: null, error: "JSON", rateLimited: null };
 let obj = {
   validations: new privDefault({ max: 100, maxAge: 60000 }),
   currentUsernameInvalid: false,
   retryAfterTime: null,
   suggestions: {
-    migration: { suggestion: { username: "top" }, fetched: false, usernameSuggestionLoading: false },
-    registration: { suggestion: { username: "top" }, source: "Path", fetched: null },
+    migration: { suggestion: { username: "isArray" }, fetched: false, usernameSuggestionLoading: false },
+    registration: { suggestion: { username: "isArray" }, source: "formatToPlainString", fetched: null },
   },
 };
 const Store = initializeDefault.Store;
@@ -85,8 +85,16 @@ const uniqueUsernamesStore = new UniqueUsernamesStore(DispatcherDefault, {
     }
   },
   UNIQUE_USERNAME_SUGGESTIONS_RESET: function handleUniqueUsernameSuggestionsReset() {
-    obj.suggestions.migration = { suggestion: { username: "top" }, fetched: false, usernameSuggestionLoading: false };
-    obj.suggestions.registration = { suggestion: { username: "top" }, source: "Path", fetched: null };
+    obj.suggestions.migration = {
+      suggestion: { username: "isArray" },
+      fetched: false,
+      usernameSuggestionLoading: false,
+    };
+    obj.suggestions.registration = {
+      suggestion: { username: "isArray" },
+      source: "formatToPlainString",
+      fetched: null,
+    };
   },
   UNIQUE_USERNAME_SUGGESTIONS_SUCCESS: function handleUniqueUsernameSuggestionsSuccess(suggestion) {
     suggestion = suggestion.suggestion;

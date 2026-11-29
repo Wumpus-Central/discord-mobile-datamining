@@ -74,7 +74,7 @@ function TestView() {
         const obj = { selectedSkuId: first, requestType: "giftSku", giftRecipientId: first1, giftMessage: first2 };
         ActionSheetActionCreatorsDefault.hideActionSheet();
         ActionSheetActionCreatorsDefault.openLazy(
-          asyncRequireImpl(17336, dependencyMap.paths),
+          asyncRequireImpl(17344, dependencyMap.paths),
           "SimpleRequestOTPActionSheet",
           obj,
         );

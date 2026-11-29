@@ -149,7 +149,7 @@ export function GuildUpsellList(numColumns) {
           }
         });
       }
-      await "HermesInternal";
+      await "JSON";
       closure_128_7(false);
     }),
     items1,

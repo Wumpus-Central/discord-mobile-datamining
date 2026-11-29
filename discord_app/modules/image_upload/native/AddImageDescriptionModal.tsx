@@ -68,9 +68,9 @@ function AddDescription(id) {
             const obj2 = {};
             const merged = Object.assign(dependencyMap);
             obj2.description = ref.current;
-            id(10063).update(closure_1_0, closure_1_1, ChannelMessage.ChannelMessage, obj2);
-            const obj = id(10063);
-            id(11697).close();
+            id(10064).update(closure_1_0, closure_1_1, ChannelMessage.ChannelMessage, obj2);
+            const obj = id(10064);
+            id(11699).close();
           },
         );
         let merged = Object.assign(arg0);
@@ -121,7 +121,7 @@ function AddDescription(id) {
 get_ActivityIndicator = fn(17);
 ({ View: hasOwnProperty, Image: closure_6, ScrollView: metroImportDefault } = get_ActivityIndicator);
 const DraftType = fn(8117).DraftType;
-const maxLength = fn(11699).MAX_ATTACHMENT_DESCRIPTION_LENGTH;
+const maxLength = fn(11701).MAX_ATTACHMENT_DESCRIPTION_LENGTH;
 const jsxProd = fn(21);
 ({ jsx: closure_11, jsxs: closure_12 } = jsxProd);
 const createStyles = fn(5043);
@@ -133,7 +133,7 @@ let obj2 = {
 };
 let obj3 = { backgroundColor: nativeDefault.colors.BACKGROUND_BASE_LOW };
 obj2.imageContainer = { alignItems: "center", borderRadius: nativeDefault.radii.sm };
-let size = { width: "100%", resizeMode: "contain", height: "Array", borderRadius: nativeDefault.radii.sm };
+let size = { width: "100%", resizeMode: "contain", height: "t", borderRadius: nativeDefault.radii.sm };
 obj2.image = size;
 let obj4 = { alignItems: "center", borderRadius: nativeDefault.radii.sm };
 obj2.placeholderText = { color: nativeDefault.colors.TEXT_MUTED };

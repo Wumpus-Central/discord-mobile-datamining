@@ -16,8 +16,8 @@ import GuildScheduledEventHeaderUtils from "../../../../../../guild_scheduled_ev
 import renderer_EmbedUtils from "../../../EmbedUtils.tsx";
 import icons_ShareDefault from "../../../../../../icons/native/Share.tsx";
 import getEmbedThemeColorsDefault from "../getEmbedThemeColors.tsx";
-import _modDef14514 from "../../../../../../../../_runtime/metro/14514__.js";
 import _modDef14515 from "../../../../../../../../_runtime/metro/14515__.js";
+import _modDef14516 from "../../../../../../../../_runtime/metro/14516__.js";
 import asyncGeneratorStep from "../../../../../../../../_runtime/00005_asyncGeneratorStep.js";
 import _slicedToArray from "../../../../../../../../_runtime/metro/00032__.js";
 import GuildScheduledEventStore_mod from "../../../../../../guild_scheduled_events/GuildScheduledEventStore.tsx";
@@ -88,7 +88,7 @@ function createGuildScheduledEventEmbed(type) {
       const acceptLabelActiveBackgroundColor2 = colors.acceptLabelActiveBackgroundColor;
     } else if (result1) {
       acceptLabelActiveBackgroundColor = colors.backgroundColor;
-      let assetUriForEmbed3 = renderer_EmbedUtils.getAssetUriForEmbed(_modDef14514);
+      let assetUriForEmbed3 = renderer_EmbedUtils.getAssetUriForEmbed(_modDef14515);
       acceptLabelGreenColor = colors.acceptLabelDisabledTextColor;
       let tmp21 = assetUriForEmbed2;
       let stringResult2 = stringResult;
@@ -168,7 +168,7 @@ function createGuildScheduledEventEmbed(type) {
   }
   obj8.badgeCount = toLocaleStringResult;
   const tmpResult4 = GuildScheduledEventManagerDefault;
-  obj8.badgeIcon = renderer_EmbedUtils.getAssetUriForEmbed(_modDef14515);
+  obj8.badgeIcon = renderer_EmbedUtils.getAssetUriForEmbed(_modDef14516);
   let assetUriForEmbed4;
   if (null != eventLocationIconSource) {
     assetUriForEmbed4 = renderer_EmbedUtils.getAssetUriForEmbed(eventLocationIconSource);
@@ -221,7 +221,7 @@ let GuildScheduledEventStore = fn(5775);
 ({ isGuildEventEnded: closure_6, isGuildScheduledEventActive: metroImportDefault } = GuildScheduledEventStore);
 let GuildScheduledEventStore = GuildScheduledEventStore_mod;
 const getGuildIconSource = fn(4910).getGuildIconSource;
-const CodedLinkExtendedType = fn(12943).CodedLinkExtendedType;
+const CodedLinkExtendedType = fn(12944).CodedLinkExtendedType;
 const constants = fn(4898).GuildScheduledEventEntityTypes;
 const InviteTypes = fn(5776).InviteTypes;
 let closure_17 = MarkupUtils.astParserFor(MarkupUtils.guildEventLocationRules);
@@ -349,7 +349,7 @@ export function createGuildScheduledEventLinkEmbed(code, theme) {
             const obj2 = { value, done: true };
             return obj2;
           } else {
-            return { value: "HermesInternal", done: null };
+            return { value: "JSON", done: "JSON" };
           }
         } else {
           try {

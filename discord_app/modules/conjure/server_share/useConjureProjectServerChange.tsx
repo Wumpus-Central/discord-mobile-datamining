@@ -5,11 +5,13 @@ import conjureChangeRows from "conjureChangeRows.tsx";
 import asyncGeneratorStep from "../../../../_runtime/00005_asyncGeneratorStep.js";
 import _slicedToArray from "../../../../_runtime/metro/00032__.js";
 import noop from "../../../../_runtime/metro/00019__.js";
+import GuildStore from "../../../stores/GuildStore.tsx";
 import ConjureProjectStore from "../projects/ConjureProjectStore.tsx";
 
 const require = globalThis.__r;
 
 require = fn;
+const GuildFeatures = fn(1071).GuildFeatures;
 const size = fn(2);
 let result = size.fileFinishedImporting("modules/conjure/server_share/useConjureProjectServerChange.tsx");
 
@@ -35,8 +37,43 @@ export default function useConjureProjectServerChange(id) {
     items3,
   );
   closure_129_2 = stateFromStores1;
-  const items4 = [conjureEligibleGuilds, stateFromStores1];
-  const memo = target.useMemo(() => stateFromStores.filter((id) => id.id !== moving), items4);
+  let obj3 = require("initialize");
+  const items4 = [GuildStore];
+  const items5 = [stateFromStores1];
+  const stateFromStores2 = require("initialize").useStateFromStores(
+    items4,
+    () => {
+      guild = null;
+      if (null != first) {
+        guild = GuildStore.getGuild(tmp);
+      }
+      let hasItem = null;
+      if (null != guild) {
+        const features = guild.features;
+        hasItem = features.has(GuildFeatures.INTERNAL_EMPLOYEE_ONLY);
+      }
+      return hasItem;
+    },
+    items5,
+  );
+  closure_129_3 = stateFromStores2;
+  const items6 = [conjureEligibleGuilds, stateFromStores1, stateFromStores2];
+  const memo = target.useMemo(
+    () =>
+      stateFromStores.filter((id) => {
+        let tmp = id.id !== moving;
+        if (tmp) {
+          let tmp4 = null == conjureRemoveTarget;
+          if (!tmp4) {
+            const features = id.features;
+            tmp4 = features.has(found.INTERNAL_EMPLOYEE_ONLY) === tmp2;
+          }
+          tmp = tmp4;
+        }
+        return tmp;
+      }),
+    items6,
+  );
   moving = _slicedToArray(
     target.useState(() => {
       let install_scope;
@@ -48,37 +85,37 @@ export default function useConjureProjectServerChange(id) {
     1,
   )[0];
   const first1 = _slicedToArray(target.useState(memo), 1)[0];
-  const items5 = [moving, id];
+  const items7 = [moving, id];
   const effect = target.useEffect(() => {
     if (first) {
       const result = ConjureActionCreators.refreshConjureInstallState(closure_0);
     }
-  }, items5);
-  let obj3 = require("initialize");
-  let tmp8 = null;
+  }, items7);
+  let obj4 = require("initialize");
+  let tmp9 = null;
   if (moving) {
-    tmp8 = id;
+    tmp9 = id;
   }
-  const conjureRemoveTarget = require("conjureRemoveApp").useConjureRemoveTarget(tmp8);
-  let obj5 = require("conjureRemoveApp");
-  [tmp11, _slicedToArray] = target.useState(null);
+  const conjureRemoveTarget = require("conjureRemoveApp").useConjureRemoveTarget(tmp9);
+  let obj6 = require("conjureRemoveApp");
+  [tmp12, _slicedToArray] = target.useState(null);
   target = conjureRemoveTarget;
-  if (null != tmp11) {
-    target = tmp11.target;
+  if (null != tmp12) {
+    target = tmp12.target;
   }
-  const tmp5Result = _slicedToArray(target.useState(null), 2);
-  [ConjureProjectStore, closure_7] = target.useState(null);
-  let found = first1.find((id) => id.id === ConjureProjectStore);
+  const tmp6Result = _slicedToArray(target.useState(null), 2);
+  [GuildStore, ConjureProjectStore] = target.useState(null);
+  let found = first1.find((id) => id.id === GuildStore);
   if (found == null) {
     found = first1[0];
   }
   if (found == null) {
     found = null;
   }
-  const tmp5Result4 = _slicedToArray(target.useState(null), 2);
-  [tmp15, closure_9] = target.useState(false);
-  const tmp5Result6 = _slicedToArray(target.useState(null), 2);
-  closure_10 = tmp5Result6[1];
+  const tmp6Result4 = _slicedToArray(target.useState(null), 2);
+  [tmp16, closure_9] = target.useState(false);
+  const tmp6Result6 = _slicedToArray(target.useState(null), 2);
+  closure_10 = tmp6Result6[1];
   let str;
   if (stateFromStores != null) {
     str = stateFromStores.name;
@@ -86,8 +123,8 @@ export default function useConjureProjectServerChange(id) {
   if (str == null) {
     str = "";
   }
-  const items6 = [stateFromStores, found, moving, target];
-  const memo1 = obj4.useMemo(() => {
+  const items8 = [stateFromStores, found, moving, target];
+  const memo1 = obj5.useMemo(() => {
     if (null != stateFromStores) {
       if (null != found) {
         const obj = conjureChangeRows;
@@ -99,13 +136,13 @@ export default function useConjureProjectServerChange(id) {
       }
       return [];
     }
-  }, items6);
-  const callback = obj4.useCallback((arg0) => {
-    closure_1_7(arg0);
+  }, items8);
+  const callback = obj5.useCallback((arg0) => {
+    ConjureProjectStore(arg0);
     closure_10(null);
   }, []);
-  const items7 = [str, found, conjureRemoveTarget, moving, stateFromStores, id];
-  const tmp5Result5 = _slicedToArray(target.useState(false), 2);
+  const items9 = [str, found, conjureRemoveTarget, moving, stateFromStores, id];
+  const tmp6Result5 = _slicedToArray(target.useState(false), 2);
   return {
     appName: str,
     moving,
@@ -113,8 +150,8 @@ export default function useConjureProjectServerChange(id) {
     guild: found,
     pickGuild: callback,
     rows: memo1,
-    pending: tmp15,
-    error: tmp5Result6[0],
+    pending: tmp16,
+    error: tmp6Result6[0],
     submit: target.useCallback(
       conjureRemoveTarget(function* () {
         if (c5 === 2) {
@@ -127,7 +164,7 @@ export default function useConjureProjectServerChange(id) {
             const obj2 = { value, done: true };
             return obj2;
           } else {
-            return { value: "HermesInternal", done: null };
+            return { value: "JSON", done: "JSON" };
           }
         } else {
           try {
@@ -138,8 +175,8 @@ export default function useConjureProjectServerChange(id) {
                 throw value;
               } else if (arg0 === 2) {
                 c5 = 3;
-                const obj3 = { value, done: true };
-                return obj3;
+                const obj4 = { value, done: true };
+                return obj4;
               } else {
                 id = tmp7;
                 closure_128_0 = undefined;
@@ -151,18 +188,22 @@ export default function useConjureProjectServerChange(id) {
                   closure_10(null);
                   const obj5 = { target: conjureRemoveTarget };
                   _slicedToArray(obj5);
+                  const result = id(tmp46[12]).startConjureMoveSettling(id);
                   c3 = 1;
+                  const obj8 = id(tmp46[12]);
                   c4 = 2;
                   c5 = 1;
-                  const obj6 = { value: id(tmp50[7]).setConjureProjectServer(id, found.id), done: false };
+                  const obj6 = { value: id(tmp46[9]).setConjureProjectServer(id, found.id), done: false };
                   return obj6;
                 }
               }
             } else if (1 === tmp7) {
               c3 = 0;
+              closure_128_1 = tmp46;
+              const result1 = id(tmp46[12]).cancelConjureMoveSettling(closure_129_0);
               let message;
-              if (tmp50 != null) {
-                const body = tmp50.body;
+              if (closure_128_1 != null) {
+                const body = closure_128_1.body;
                 if (body != null) {
                   message = body.message;
                 }
@@ -171,12 +212,12 @@ export default function useConjureProjectServerChange(id) {
               if (typeof closure_128_0 === "string") {
                 let stringResult = closure_128_0;
               } else {
-                const intl2 = id(tmp50[10]).intl;
-                const tmp68 = tmp3(tmp50[11]);
+                const intl2 = id(tmp46[13]).intl;
+                const tmp64 = tmp3(tmp46[14]);
                 if (closure_129_2) {
-                  let qDjkvv = tmp68.mdrXGt;
+                  let qDjkvv = tmp64.mdrXGt;
                 } else {
-                  qDjkvv = tmp68.qDjkvv;
+                  qDjkvv = tmp64.qDjkvv;
                 }
                 stringResult = intl2.string(qDjkvv);
               }
@@ -184,6 +225,7 @@ export default function useConjureProjectServerChange(id) {
               closure_129_4(null);
               closure_129_9(false);
               c5 = 3;
+              const obj3 = id(tmp46[12]);
             } else if (arg0 === 1) {
               c5 = 3;
               throw value;
@@ -200,11 +242,11 @@ export default function useConjureProjectServerChange(id) {
                 if (closure_129_2) {
                   str = "moved";
                 }
-                tmp3(tmp50[12])(closure_129_1, str);
-                const tmp11 = tmp3(tmp50[12]);
+                tmp3(tmp46[15])(closure_129_1, str);
+                const tmp11 = tmp3(tmp46[15]);
               }
-              const intl = id(tmp50[10]).intl;
-              let obj = tmp3(tmp50[11]);
+              const intl = id(tmp46[13]).intl;
+              let obj = tmp3(tmp46[14]);
               if (closure_129_2) {
                 let yHhjsi = obj["B+Xtjy"];
               } else {
@@ -214,31 +256,69 @@ export default function useConjureProjectServerChange(id) {
               intl.formatToPlainString(yHhjsi, obj);
               c5 = 3;
             }
-          } catch (tmp50) {
+          } catch (tmp46) {
             if (tmp4 === c3) {
               c5 = tmp2;
-              throw tmp50;
+              throw tmp46;
             } else {
               c4 = tmp;
             }
           }
         }
       }),
-      items7,
+      items9,
     ),
   };
 }
-export function useConjureProjectServerCandidates(projectId) {
-  _require = projectId;
+export function isConjureStaffOnlyServer(features) {
+  features = features.features;
+  return features.has(GuildFeatures.INTERNAL_EMPLOYEE_ONLY);
+}
+export function useConjureProjectServerCandidates(arg0) {
+  _require = arg0;
   const conjureEligibleGuilds = require("useConjureProjects").useConjureEligibleGuilds("ConjureProjectServerChange");
   const obj = require("useConjureProjects");
   items = [ConjureProjectStore];
-  const items1 = [projectId];
+  const items1 = [arg0];
   stateFromStores = require("initialize").useStateFromStores(
     items,
     () => conjureServerProject.conjureServerProjectGuildId(ConjureProjectStore.getProject(closure_0)),
     items1,
   );
-  const items2 = [conjureEligibleGuilds, stateFromStores];
-  return noop.useMemo(() => stateFromStores.filter((id) => id.id !== moving), items2);
+  const obj2 = require("initialize");
+  const items2 = [GuildStore];
+  const items3 = [stateFromStores];
+  const stateFromStores1 = require("initialize").useStateFromStores(
+    items2,
+    () => {
+      guild = null;
+      if (null != first) {
+        guild = GuildStore.getGuild(tmp);
+      }
+      let hasItem = null;
+      if (null != guild) {
+        const features = guild.features;
+        hasItem = features.has(GuildFeatures.INTERNAL_EMPLOYEE_ONLY);
+      }
+      return hasItem;
+    },
+    items3,
+  );
+  const items4 = [conjureEligibleGuilds, stateFromStores, stateFromStores1];
+  return noop.useMemo(
+    () =>
+      stateFromStores.filter((id) => {
+        let tmp = id.id !== moving;
+        if (tmp) {
+          let tmp4 = null == conjureRemoveTarget;
+          if (!tmp4) {
+            const features = id.features;
+            tmp4 = features.has(found.INTERNAL_EMPLOYEE_ONLY) === tmp2;
+          }
+          tmp = tmp4;
+        }
+        return tmp;
+      }),
+    items4,
+  );
 }

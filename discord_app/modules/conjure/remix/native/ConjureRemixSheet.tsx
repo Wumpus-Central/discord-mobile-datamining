@@ -147,7 +147,7 @@ export default function ConjureRemixSheet(project) {
           const obj2 = { value, done: true };
           return obj2;
         } else {
-          return { value: "HermesInternal", done: null };
+          return { value: "JSON", done: "JSON" };
         }
       } else {
         try {
@@ -220,11 +220,13 @@ export default function ConjureRemixSheet(project) {
                   if (tmp85 != closure_129_0) {
                     if (closure_129_1.ok) {
                       c4 = 3;
-                      return { value: "HermesInternal", done: null };
+                      return { value: "JSON", done: "JSON" };
                     } else {
                       _var(tmp2[19]).presentError(closure_129_1.message);
                       if (!closure_129_1.kept) {
-                        const conjureRemixLeave = _var(tmp2[20]).requestConjureRemixLeave(closure_129_0);
+                        const conjureProjectLeave = _var(tmp2[20]).requestConjureProjectLeave(closure_129_0, {
+                          type: "remix_not_created",
+                        });
                         const obj9 = _var(tmp2[20]);
                       }
                       c4 = 3;

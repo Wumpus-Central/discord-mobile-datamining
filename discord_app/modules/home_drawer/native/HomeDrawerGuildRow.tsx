@@ -170,7 +170,11 @@ function GuildRowWrapper(guild) {
       const tmp = unreadChannel.getMutableGuildStates()[guild.id];
       guild = tmp;
       if (null == tmp) {
-        return { mentionChannel: "sa", mentionChannelName: "isArray", mentionChannelCount: null };
+        return {
+          mentionChannel: "fileFinishedImporting",
+          mentionChannelName: "AnalyticEvents",
+          mentionChannelCount: null,
+        };
       } else {
         const keys = disableSubtitle(onActiveHookChange[25]).keys(tmp.mentionCounts);
         const found = keys.filter((item) => {

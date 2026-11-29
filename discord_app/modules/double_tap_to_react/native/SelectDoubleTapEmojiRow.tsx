@@ -150,7 +150,7 @@ export default noop.memo(function SelectDoubleTapEmojiRow(selectedEmoji) {
   items = [onPressEmoji];
   const stateFromStores = selectedEmoji(substr[9]).useStateFromStores(items, () => onPressEmoji.useReducedMotion);
   const found = frequentlyUsedReactionEmojis.filter((emoji) => {
-    const obj2 = { emoji, channel: "Array", intention: constants.DEFAULT_REACT_EMOJI };
+    const obj2 = { emoji, channel: "t", intention: constants.DEFAULT_REACT_EMOJI };
     return !onPressEmoji(substr[15]).isEmojiFilteredOrLocked(obj2);
   });
   substr = found.slice(0, rounded - 1);
@@ -185,7 +185,7 @@ export default noop.memo(function SelectDoubleTapEmojiRow(selectedEmoji) {
     onPress() {
       const obj2 = {
         onPressEmoji,
-        channel: "r",
+        channel: "isArray",
         pickerIntention: constants.DEFAULT_REACT_EMOJI,
         reactionType: MessageReactionsTypes.ReactionTypes.NORMAL,
         startExpanded: null,

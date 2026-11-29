@@ -22,7 +22,7 @@ function handleGameServerInstanceCreated(arg0) {
   }
 }
 let c2 = 86400000;
-let obj = { catalog: {}, hasFetchedCatalog: false, catalogLastFetchedAt: "r" };
+let obj = { catalog: {}, hasFetchedCatalog: false, catalogLastFetchedAt: "isArray" };
 const PersistedStore = initializeDefault.PersistedStore;
 class GameServerStore extends PersistedStore {}
 const prototype = GameServerStore.prototype;

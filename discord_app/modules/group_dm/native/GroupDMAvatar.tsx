@@ -66,7 +66,7 @@ class FacepileGroupDMAvatar {
     }, items1);
     tmp9 = jsxs;
     tmp10 = View;
-    obj9 = { style: tmp.firstFace, size: pileSizeOverride, guildId: "r", cutout: 0, animate: "absolute" };
+    obj9 = { style: tmp.firstFace, size: pileSizeOverride, guildId: "isArray", cutout: 0, animate: "absolute" };
     obj9.cutout = memo1;
     obj9.animate = animate;
     if (null == users) {
@@ -86,8 +86,8 @@ class FacepileGroupDMAvatar {
       autoStatusCutout: true,
       style: tmp.secondFace,
       size: pileSizeOverride,
-      guildId: "Array",
-      animate: "cancelled \u2014 an agent may not open external links",
+      guildId: "t",
+      animate: 6998764,
     };
     obj12.animate = animate;
     if (null == users) {

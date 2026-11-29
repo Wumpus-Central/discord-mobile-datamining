@@ -144,7 +144,7 @@ function ChangeSpendingLimitScreen(teenId) {
       items4[1] = closure_7(tmp2(5641).Button, obj15);
       obj14.children = items4;
       obj13.children = closure_8(tmp2(6863).ButtonGroup, obj14);
-      items3[1] = closure_7(tmp2(11623).ModalFooter, obj13);
+      items3[1] = closure_7(tmp2(11625).ModalFooter, obj13);
       obj12.children = items3;
       return closure_8(tmp2(7888).ModalScreen, obj12);
     } else if (isOverspending) {
@@ -179,7 +179,7 @@ function ChangeSpendingLimitScreen(teenId) {
     obj26.text = intl.string(tmp2(1112).t["ETE/oC"]);
     obj26.onPress = ModalActionCreatorsDefault.pop;
     obj25.children = closure_7(tmp2(5641).Button, obj26);
-    items6[1] = closure_7(tmp2(11623).ModalFooter, obj25);
+    items6[1] = closure_7(tmp2(11625).ModalFooter, obj25);
     obj22.children = items6;
     return closure_8(tmp2(7888).ModalScreen, obj22);
   }
@@ -232,5 +232,5 @@ export default function ChangeSpendingLimitModal(teenId) {
   let obj = { initialRouteName: "CHANGE_SPENDING_LIMIT", screens: memo, headerBackTitle: null };
   let intl = teenId(1112).intl;
   obj.headerBackTitle = intl.string(teenId(1112).t["13/7kX"]);
-  return closure_7(teenId(11626).Modal, obj);
+  return closure_7(teenId(11628).Modal, obj);
 }

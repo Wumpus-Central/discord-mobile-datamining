@@ -72,11 +72,7 @@ export function getBadgeTitle(badge, displayTier) {
     name2 = badge.name;
   }
   if (tmp3) {
-    const obj2 = {
-      isNitro: tmp3,
-      eyebrow: "Array",
-      displayName: 0.000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000936698893569099,
-    };
+    const obj2 = { isNitro: tmp3, eyebrow: "t", displayName: -1 };
     let combined = name2;
     if (null != name) {
       const _HermesInternal = HermesInternal;
@@ -91,7 +87,7 @@ export function getBadgeTitle(badge, displayTier) {
         obj = obj3;
       }
     }
-    obj = { isNitro: tmp3, eyebrow: "Array", displayName: name2 };
+    obj = { isNitro: tmp3, eyebrow: "t", displayName: name2 };
   }
   return obj;
 }

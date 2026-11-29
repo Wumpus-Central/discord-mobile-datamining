@@ -81,7 +81,7 @@ const jsxProd = fn(21);
 ({ jsx: closure_14, jsxs: closure_15, Fragment: closure_16 } = jsxProd);
 const PlatformUtils = fn(1359);
 if (PlatformUtils.isIOS()) {
-  let obj = { lineHeight: "top" };
+  let obj = { lineHeight: "isArray" };
 }
 let closure_18 = {
   CALL: "call",
@@ -245,7 +245,7 @@ export default noop.memo(function UserRow(type) {
   const memo = flag2.useMemo(() => {
     items = [];
     if (NONE !== UserRowModes.ACTIONS) {
-      let obj2 = { accessibilityActions: items, actions: "Array" };
+      let obj2 = { accessibilityActions: items, actions: "isArray" };
       return obj2;
     } else {
       if (constants.PENDING_INCOMING === type) {
@@ -378,7 +378,7 @@ export default noop.memo(function UserRow(type) {
           const obj2 = {
             userId: closure_1_26.current.id,
             context: { location: isMobileOnline },
-            type: "HermesInternal",
+            type: "JSON",
             fromFriendSuggestion: null,
           };
           user(NONE[20]).addRelationship(obj2);
@@ -419,7 +419,7 @@ export default noop.memo(function UserRow(type) {
               channel = channel.getChannel(result);
               if (null != channel) {
                 user(38)(channel.isPrivate(), "must be a DM");
-                const obj2 = user(11358)(channel, false);
+                const obj2 = user(11359)(channel, false);
                 if (!obj2.inCall) {
                   obj2.onPress();
                 }
@@ -475,7 +475,7 @@ export default noop.memo(function UserRow(type) {
         channel = channel.getChannel(result);
         if (null != channel) {
           user(38)(channel.isPrivate(), "must be a DM");
-          const obj2 = user(11358)(channel, false);
+          const obj2 = user(11359)(channel, false);
           if (!obj2.inCall) {
             obj2.onPress();
           }
@@ -513,7 +513,7 @@ export default noop.memo(function UserRow(type) {
       if (analyticsLocations.DECLINE !== actionName) {
         if (analyticsLocations.CANCEL !== actionName) {
           if (analyticsLocations.ACCEPT_SUGGESTION === actionName) {
-            const obj4 = { userId: user.id, context: null, type: "HermesInternal", fromFriendSuggestion: null };
+            const obj4 = { userId: user.id, context: null, type: "JSON", fromFriendSuggestion: null };
             const obj7 = { location: Friends_v2 };
             obj4.context = obj7;
             RelationshipActionCreatorsDefault.addRelationship(obj4);

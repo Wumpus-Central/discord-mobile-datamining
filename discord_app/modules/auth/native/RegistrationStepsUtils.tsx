@@ -42,7 +42,7 @@ let closure_19 = async function _handleNextOrSubmitRegistration(arg0) {
       const obj2 = { value, done: true };
       return obj2;
     } else {
-      return { value: "HermesInternal", done: null };
+      return { value: "JSON", done: "JSON" };
     }
   } else {
     try {
@@ -79,7 +79,7 @@ let closure_19 = async function _handleNextOrSubmitRegistration(arg0) {
         return obj;
       }
       c3 = 3;
-      return { value: "HermesInternal", done: null };
+      return { value: "JSON", done: "JSON" };
     } catch (tmp12) {
       c3 = tmp;
       throw tmp12;
@@ -103,21 +103,21 @@ let closure_21 = async function _handleRegistrationSubmit(arg0) {
   closure_131_2 = closure_2;
   const result = UniqueUsernamesStore.registrationUsernameSuggestion();
   const registrationOptions = state2.getState().registrationOptions;
-  let tmp49 = null;
+  let tmp37 = null;
   if (!obj10.isNullOrEmpty(result)) {
-    tmp49 = registrationOptions.username === result;
+    tmp37 = registrationOptions.username === result;
   }
-  const obj5 = {};
+  const obj6 = {};
   const merged = Object.assign(registrationOptions);
-  obj5.usedUsernameSuggestion = tmp49;
-  closure_131_3 = obj5;
+  obj6.usedUsernameSuggestion = tmp37;
+  closure_131_3 = obj6;
   state = state.getState();
   if (state.required) {
-    obj5.promoEmailConsent = state;
+    obj6.promoEmailConsent = state;
   }
   metroImportDefault(true);
   timestampProducer({});
-  await auth_register.registerFull(obj5);
+  await auth_register.registerFull(obj6);
   if (1 === tmp7) {
     c6 = 0;
     closure_131_6 = closure_5;
@@ -133,7 +133,7 @@ let closure_21 = async function _handleRegistrationSubmit(arg0) {
       closure_132_0(closure_132_2[28]);
     } else {
       c8 = 3;
-      return { value: "HermesInternal", done: null };
+      return { value: "JSON", done: "JSON" };
     }
   } else if (arg0 === 1) {
     c8 = 3;
@@ -147,9 +147,9 @@ let closure_21 = async function _handleRegistrationSubmit(arg0) {
   return value;
 };
 const usePromoEmailConsentStore = fn(6840).usePromoEmailConsentStore;
-const RegistrationUIStore = fn(17663);
+const RegistrationUIStore = fn(17671);
 ({ setRegistrationErrors: closure_6, setSubmitting: metroImportDefault, useRegistrationUIStore: closure_8, clearRegistrationErrorMessage: closure_9 } = RegistrationUIStore);
-const RegistrationConstants = fn(17664);
+const RegistrationConstants = fn(17672);
 ({ authStateToRegisterTransitionStep: closure_10, RegisterTransitionSteps: closure_11, RegistrationSteps: closure_12, RegistrationTransitionActionTypes: map1 } = RegistrationConstants);
 const AuthStates = fn(1071).AuthStates;
 const jsx = fn(21).jsx;

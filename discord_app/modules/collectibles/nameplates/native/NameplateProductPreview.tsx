@@ -48,12 +48,12 @@ function NameplateUser(arg0) {
   const icon = noop.useMemo(() => {
     const obj = {
       user: currentUser,
-      guildId: "a",
+      guildId: "Array",
       size: native.AvatarSizes.NORMAL,
       avatarDecoration,
       animate: !stateFromStores,
-      autoStatusCutout: null,
-      "aria-hidden": true,
+      autoStatusCutout: "subtle",
+      "aria-hidden": null,
     };
     return timestampProducer(native.Avatar, obj);
   }, items1);

@@ -164,7 +164,7 @@ let closure_11 = async function _startLurking(arg0) {
   if (onSuccess != null) {
     tmp116();
   }
-  await "HermesInternal";
+  await "JSON";
   closure_5 = tmp2;
   closure_133_0 = closure_0;
   closure_133_1 = closure_1;
@@ -174,7 +174,7 @@ let closure_11 = async function _startLurking(arg0) {
   }
   closure_133_2 = obj5;
   closure_133_3 = closure_3;
-  return "Path";
+  return "formatToPlainString";
 };
 function makeDiscoverableGuild(body) {
   const obj = {
@@ -225,7 +225,7 @@ let closure_13 = async function _getDiscoverableGuild() {
         const obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "HermesInternal", done: null };
+        return { value: "JSON", done: "JSON" };
       }
     } else {
       try {
@@ -305,7 +305,7 @@ let closure_14 = async function _fetchPublicDiscoveryGuild(arg0) {
       const obj2 = { value, done: true };
       return obj2;
     } else {
-      return { value: "HermesInternal", done: null };
+      return { value: "JSON", done: "JSON" };
     }
   } else {
     try {

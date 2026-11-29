@@ -258,7 +258,7 @@ export function PlayOnSpotifyButton(arg0) {
   ({ activity, onAction: require } = arg0);
   const sync_id = activity.sync_id;
   let tmp4 = null;
-  if (sync_id(11378)(activity)) {
+  if (sync_id(11379)(activity)) {
     tmp4 = null;
     if (null != sync_id) {
       let obj = { text: null, icon: null, variant: "secondary", onPress: null };
@@ -283,7 +283,7 @@ export function PlayOnSpotifyButton(arg0) {
             const obj2 = { value, done: true };
             return obj2;
           } else {
-            return { value: "HermesInternal", done: null };
+            return { value: "JSON", done: "JSON" };
           }
         } else {
           try {
@@ -309,7 +309,7 @@ export function PlayOnSpotifyButton(arg0) {
             } else if (1 === tmp7) {
               c3 = 0;
               c5 = 3;
-              return { value: "HermesInternal", done: null };
+              return { value: "JSON", done: "JSON" };
             } else if (arg0 === 1) {
               c5 = 3;
               throw value;
@@ -531,7 +531,7 @@ export function CustomActivityButton(index) {
               const obj3 = { value, done: true };
               return obj3;
             } else {
-              return { value: "HermesInternal", done: null };
+              return { value: "JSON", done: "JSON" };
             }
           } else {
             try {
@@ -574,13 +574,13 @@ export function CustomActivityButton(index) {
                   if (closure_128_0.button_urls.length <= closure_129_2) {
                     c3 = 0;
                     c5 = 3;
-                    return { value: "HermesInternal", done: null };
+                    return { value: "JSON", done: "JSON" };
                   } else {
                     closure_128_1 = closure_128_0.button_urls[closure_129_2];
                     if (typeof closure_128_1 !== "string") {
                       c3 = 0;
                       c5 = 3;
-                      return { value: "HermesInternal", done: null };
+                      return { value: "JSON", done: "JSON" };
                     } else {
                       closure_128_2 = tmp3(tmp20[47]).safeParseWithQuery(closure_128_1);
                       let protocol;
@@ -613,7 +613,7 @@ export function CustomActivityButton(index) {
                 }
                 c3 = 0;
                 c5 = 3;
-                return { value: "HermesInternal", done: null };
+                return { value: "JSON", done: "JSON" };
               }
             } catch (tmp20) {
               if (tmp4 === c3) {
@@ -640,7 +640,7 @@ export function CustomActivityButton(index) {
               const obj3 = { value, done: true };
               return obj3;
             } else {
-              return { value: "HermesInternal", done: null };
+              return { value: "JSON", done: "JSON" };
             }
           } else {
             try {
@@ -683,13 +683,13 @@ export function CustomActivityButton(index) {
                   if (closure_128_0.button_urls.length <= closure_129_2) {
                     c3 = 0;
                     c5 = 3;
-                    return { value: "HermesInternal", done: null };
+                    return { value: "JSON", done: "JSON" };
                   } else {
                     closure_128_1 = closure_128_0.button_urls[closure_129_2];
                     if (typeof closure_128_1 !== "string") {
                       c3 = 0;
                       c5 = 3;
-                      return { value: "HermesInternal", done: null };
+                      return { value: "JSON", done: "JSON" };
                     } else {
                       closure_128_2 = tmp3(tmp20[47]).safeParseWithQuery(closure_128_1);
                       let protocol;
@@ -722,7 +722,7 @@ export function CustomActivityButton(index) {
                 }
                 c3 = 0;
                 c5 = 3;
-                return { value: "HermesInternal", done: null };
+                return { value: "JSON", done: "JSON" };
               }
             } catch (tmp20) {
               if (tmp4 === c3) {

@@ -29,7 +29,7 @@ let closure_14 = async function _syncContacts(arg0) {
       const obj3 = { value, done: true };
       return obj3;
     } else {
-      return { value: "HermesInternal", done: null };
+      return { value: "JSON", done: "JSON" };
     }
   } else {
     try {
@@ -134,7 +134,7 @@ let closure_16 = async function _updateFriendSync(arg0) {
       const obj2 = { value, done: true };
       return obj2;
     } else {
-      return { value: "HermesInternal", done: null };
+      return { value: "JSON", done: "JSON" };
     }
   } else {
     try {
@@ -208,7 +208,7 @@ let closure_16 = async function _updateFriendSync(arg0) {
     }
   }
 };
-const ContactSyncPersistedStore = fn(13680);
+const ContactSyncPersistedStore = fn(13681);
 ({ deleteStoredContacts: hasOwnProperty, setStoredContacts: closure_6 } = ContactSyncPersistedStore);
 const Constants = fn(1071);
 ({ AnalyticEvents: metroImportDefault, FriendDiscoveryFlags: closure_8, AnalyticsSections: closure_9 } = Constants);
@@ -218,8 +218,8 @@ const size = fn(2);
 let result = size.fileFinishedImporting("modules/contact_sync/native/components/ContactSyncSettings.tsx");
 
 export default function ContactSyncSettings() {
-  contactSyncAccount = contactSyncAccount(13681).useContactSyncAccount();
-  let obj = contactSyncAccount(13681);
+  contactSyncAccount = contactSyncAccount(13682).useContactSyncAccount();
+  let obj = contactSyncAccount(13682);
   items = [UserStore];
   const stateFromStores = contactSyncAccount(504).useStateFromStores(items, () => currentUser.getCurrentUser());
   let phone;
@@ -231,10 +231,10 @@ export default function ContactSyncSettings() {
     isStaffResult = stateFromStores.isStaff();
   }
   let obj2 = contactSyncAccount(504);
-  const tmpResult = contactSyncAccount(13681);
+  const tmpResult = contactSyncAccount(13682);
   const FriendDiscoverySettings = tmp(4868).FriendDiscoverySettings;
   const setting = FriendDiscoverySettings.useSetting();
-  const isContactSyncEnabledResult = contactSyncAccount(13681).isContactSyncEnabled(contactSyncAccount);
+  const isContactSyncEnabledResult = contactSyncAccount(13682).isContactSyncEnabled(contactSyncAccount);
   const hasFlagResult = contactSyncAccount(1405).hasFlag(setting, constants2.FIND_BY_PHONE);
   dependencyMap = hasFlagResult;
   const tmpResult3 = contactSyncAccount(1405);
@@ -248,7 +248,7 @@ export default function ContactSyncSettings() {
     const obj5 = {
       label: "STAFF ONLY - Find your friends deletion",
       value: true,
-      onValueChange: tmp(13681).adminDeleteContactSync,
+      onValueChange: tmp(13682).adminDeleteContactSync,
     };
     const items1 = [closure_10(tmp(8088).FormSwitchRow, obj5), closure_10(tmp(8088).FormDivider, {})];
     obj4.children = items1;
@@ -301,7 +301,7 @@ export default function ContactSyncSettings() {
   const intl4 = tmp(1112).intl;
   const hasFlagResult1 = contactSyncAccount(1405).hasFlag(setting, constants2.FIND_BY_EMAIL);
   obj11.children = intl4.format(contactSyncAccount(1112).t.BoR0dO, {
-    onClick: contactSyncAccount(13681).handleOpenLearnMoreLink,
+    onClick: contactSyncAccount(13682).handleOpenLearnMoreLink,
   });
   items4[1] = closure_10(contactSyncAccount(8088).FormHint, obj11);
   const obj13 = { children: null };

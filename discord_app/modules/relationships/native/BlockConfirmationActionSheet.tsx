@@ -40,7 +40,7 @@ function BlockedInformationTable() {
 }
 const View = fn(17).View;
 const UserRemediationAction = fn(7851).UserRemediationAction;
-const RestrictionConfirmationConstants = fn(11851);
+const RestrictionConfirmationConstants = fn(11853);
 ({
   BLOCK_CONFIRMATION_ACTION_SHEET_KEY: closure_11,
   IGNORE_CONFIRMATION_ACTION_SHEET_KEY: closure_12,
@@ -193,7 +193,7 @@ export default noop.memo(function BlockConfirmationActionSheet(userId) {
   items = [channelId(6380).IGNORE_CONFIRMATION_ACTION_SHEET];
   const tmp4 = channelId(6379);
   [tmp6, c5] = noop.useState(false);
-  closure_6 = channelId(11421)();
+  closure_6 = channelId(11422)();
   const tmp5 = _slicedToArray(noop.useState(false), 2);
   const items1 = [UserStore];
   const items2 = [userId];
@@ -251,7 +251,7 @@ export default noop.memo(function BlockConfirmationActionSheet(userId) {
     const obj7 = { style: tmp.header, children: null };
     let obj8 = { style: tmp.avatarContainer, children: null };
     const obj9 = {
-      guildId: "Array",
+      guildId: "t",
       user: stateFromStores,
       animate: null,
       size: tmp7(1186).AvatarSizes.XLARGE,
@@ -311,7 +311,7 @@ export default noop.memo(function BlockConfirmationActionSheet(userId) {
         });
         const obj2 = { action: UserRemediationAction.GOTO_IGNORE, location: "user-profile-context-menu" };
         const obj3 = ActionSheetActionCreatorsDefault;
-        const tmp2 = asyncRequireImpl(11853, dependencyMap.paths);
+        const tmp2 = asyncRequireImpl(11855, dependencyMap.paths);
         obj3.openLazy(
           tmp2,
           application_id,
@@ -355,7 +355,7 @@ export default noop.memo(function BlockConfirmationActionSheet(userId) {
               const obj4 = { value, done: true };
               return obj4;
             } else {
-              return { value: "HermesInternal", done: null };
+              return { value: "JSON", done: "JSON" };
             }
           } else {
             try {
@@ -398,7 +398,7 @@ export default noop.memo(function BlockConfirmationActionSheet(userId) {
               }
               v1(5257).hideActionSheet(closure_1_11);
               dependencyMap = 3;
-              return { value: "HermesInternal", done: null };
+              return { value: "JSON", done: "JSON" };
             } catch (tmp24) {
               dependencyMap = tmp;
               throw tmp24;

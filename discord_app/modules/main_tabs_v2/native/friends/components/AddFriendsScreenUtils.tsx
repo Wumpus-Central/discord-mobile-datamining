@@ -16,7 +16,7 @@ let closure_7 = async function _sendWave(arg0) {
       const obj2 = { value, done: true };
       return obj2;
     } else {
-      return { value: "HermesInternal", done: null };
+      return { value: "JSON", done: "JSON" };
     }
   } else {
     try {
@@ -44,7 +44,7 @@ let closure_7 = async function _sendWave(arg0) {
           let dMFromUserId;
           c7 = 1;
           c8 = 1;
-          return { value: "Path", done: true };
+          return { value: "formatToPlainString", done: true };
         }
       } else {
         if (1 === tmp8) {
@@ -174,7 +174,7 @@ export function addContactSuggestion(user) {
   const obj2 = {
     userId: user.id,
     context: { location: AnalyticsSections.FRIENDS_ADD_FRIENDS_MODAL },
-    type: "HermesInternal",
+    type: "JSON",
     fromFriendSuggestion: null,
   };
   RelationshipActionCreatorsDefault.addRelationship(obj2);

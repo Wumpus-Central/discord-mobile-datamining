@@ -43,7 +43,7 @@ let closure_23 = async function _handleShare() {
   });
   obj8.location = closure_130_14.ADD_FRIENDS_MODAL;
   closure_129_0(obj8);
-  await "HermesInternal";
+  await "JSON";
   const intl = closure_130_0(closure_130_2[16]).intl;
   closure_130_0(closure_130_2[15]).presentError(intl.string(closure_130_0(closure_130_2[16]).t.R0RpRX));
   {
@@ -71,7 +71,7 @@ function areHydratedGameFriendRequestRowStatesEqual(arr, arg1) {
 }
 get_ActivityIndicator = fn(17);
 ({ View: closure_6, ScrollView: metroImportDefault } = get_ActivityIndicator);
-const Sections = fn(13701).Sections;
+const Sections = fn(13702).Sections;
 const Constants = fn(1071);
 ({
   AnalyticEvents: closure_12,
@@ -79,7 +79,7 @@ const Constants = fn(1071);
   InstantInviteSources: closure_14,
   RelationshipTypes: closure_15,
 } = Constants);
-const ContactPermissions = fn(13679).ContactPermissions;
+const ContactPermissions = fn(13680).ContactPermissions;
 const jsxProd = fn(21);
 ({ jsx: closure_17, jsxs: closure_18 } = jsxProd);
 let closure_19 = {

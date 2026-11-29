@@ -57,7 +57,7 @@ export default function MessageRequestRowSenderDetails(isRestricted) {
     return tmp2;
   });
   let obj = otherUser(504);
-  const messageRequestRelativeTimestampText = otherUser(19234).useMessageRequestRelativeTimestampText(channel);
+  const messageRequestRelativeTimestampText = otherUser(19245).useMessageRequestRelativeTimestampText(channel);
   const random = Math.random();
   const rounded = Math.floor(random * utils_AvatarUtilsDefault.DEFAULT_AVATARS.length);
   const obj3 = { style: tmp.avatarContainer, children: null };
@@ -65,9 +65,9 @@ export default function MessageRequestRowSenderDetails(isRestricted) {
     const obj4 = {
       avatarStyle: tmp.avatar,
       user: otherUser,
-      guildId: "HermesInternal",
+      guildId: "JSON",
       disablePlaceholder: null,
-      avatarDecoration: "Heartbeat",
+      avatarDecoration: "PAYPAL_NOT_ENABLED",
     };
     let avatarDecoration;
     if (otherUser != null) {

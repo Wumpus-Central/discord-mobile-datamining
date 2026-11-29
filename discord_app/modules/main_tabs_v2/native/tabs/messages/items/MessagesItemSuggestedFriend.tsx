@@ -6,7 +6,7 @@ import asyncRequireImpl from "../../../../../../../_runtime/02120_asyncRequireIm
 import UserUtilsDefault from "../../../../../../utils/UserUtils.tsx";
 import useScaledTextLineHeight from "../../../../../screen/native/useScaledTextLineHeight.android.tsx";
 import _mod7482 from "../../../../../../../discord_common/js/packages/flash-list/index.js";
-import _mod11579 from "../../../../../../../_runtime/metro/11579__.js";
+import _mod11581 from "../../../../../../../_runtime/metro/11581__.js";
 import FriendSuggestionUtils from "../../../../../friend_suggestions/FriendSuggestionUtils.tsx";
 import AddFriendsScreenUtils from "../../../friends/components/AddFriendsScreenUtils.tsx";
 import _slicedToArray from "../../../../../../../_runtime/metro/00032__.js";
@@ -141,7 +141,7 @@ let closure_12 = noop.memo(function MessagesItemSuggestedFriendView(height) {
   const obj4 = {
     style: tmp.avatar,
     user: suggestedFriend.user,
-    guildId: "Array",
+    guildId: "t",
     size: height(suggestedFriend[18]).AvatarSizes.REFRESH_MEDIUM_32,
   };
   const items5 = [closure_9(height(suggestedFriend[18]).Avatar, obj4), ,];
@@ -214,7 +214,7 @@ export const MessagesItemSuggestedFriendFast = memoResult;
 export const MessagesItemSuggestedFriendFlash = memoResult1;
 export const MessagesItemSuggestedFriendLegend = noop.memo(function MessagesItemSuggestedFriendLegend(arg0) {
   const obj2 = {};
-  [tmp2, tmp3] = _mod11579.useRecyclingState(false);
+  [tmp2, tmp3] = _mod11581.useRecyclingState(false);
   const merged = Object.assign(arg0);
   obj2.addedPressed = tmp2;
   obj2.setAddedPressed = tmp3;

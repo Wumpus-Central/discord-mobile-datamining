@@ -31,10 +31,10 @@ export default noop.memo(function GuildsBarFavorites() {
   const memo = noop.useMemo(
     () => ({
       onPress() {
-        closure_1_1(18043)(closure_1_5);
+        closure_1_1(18051)(closure_1_5);
       },
       onLongPress() {
-        closure_1_1(17869)();
+        closure_1_1(17877)();
       },
     }),
     [],
@@ -60,14 +60,14 @@ export default noop.memo(function GuildsBarFavorites() {
     unread,
     styles: guildsBarAnimatedWrapperStyles,
     cutouts,
-    overState: "l",
+    overState: "DARK",
     config: memo,
     accessibilityActions,
     onAccessibilityAction,
-    label: true,
-    externalChildren: true,
-    expandedChildren: true,
-    children: true,
+    label: 0,
+    externalChildren: null,
+    expandedChildren: null,
+    children: null,
   };
   const tmp5 = useGuildsBarBottomRightBadgeDefault({ mentionCount: badge });
   let intl = util.intl;
@@ -84,13 +84,13 @@ export default noop.memo(function GuildsBarFavorites() {
     unread,
     styles: guildsBarAnimatedWrapperStyles,
     cutouts,
-    overState: "l",
+    overState: "DARK",
     config: memo,
     accessibilityActions,
     onAccessibilityAction,
-    label: true,
-    externalChildren: true,
-    expandedChildren: true,
-    children: true,
+    label: 0,
+    externalChildren: null,
+    expandedChildren: null,
+    children: null,
   });
 });

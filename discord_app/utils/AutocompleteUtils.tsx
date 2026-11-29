@@ -1854,8 +1854,8 @@ export default {
     const obj2 = {
       query: channelTypes.query,
       guildId: channel.getGuildId(),
-      limit: "r",
-      fuzzy: "HermesInternal",
+      limit: "isArray",
+      fuzzy: "JSON",
       filter(type) {
         let hasItem = null == channelTypes;
         if (!hasItem) {
@@ -1869,8 +1869,8 @@ export default {
     obj.channels = this.queryChannels({
       query: channelTypes.query,
       guildId: channel.getGuildId(),
-      limit: "r",
-      fuzzy: "HermesInternal",
+      limit: "isArray",
+      fuzzy: "JSON",
       filter(type) {
         let hasItem = null == channelTypes;
         if (!hasItem) {
@@ -2056,7 +2056,7 @@ export default {
                   closure_2_5.push(obj);
                 }
               }
-              obj2 = flag(10833);
+              obj2 = flag(10834);
             }
           });
         });

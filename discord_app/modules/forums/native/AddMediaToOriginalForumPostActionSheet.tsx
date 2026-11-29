@@ -23,7 +23,7 @@ let closure_16 = async function _upload2(arg0) {
       let obj2 = { value, done: true };
       return obj2;
     } else {
-      return { value: "HermesInternal", done: null };
+      return { value: "JSON", done: "JSON" };
     }
   } else {
     try {
@@ -59,7 +59,7 @@ let closure_16 = async function _upload2(arg0) {
           closure_132_10 = undefined;
           c8 = 1;
           c9 = 1;
-          return { value: "Path", done: true };
+          return { value: "formatToPlainString", done: true };
         }
       } else if (1 === tmp9) {
         if (arg0 === 1) {
@@ -90,7 +90,7 @@ let closure_16 = async function _upload2(arg0) {
                 guildId: id.id,
                 analyticsLocations,
               };
-              closure_1(10066)(obj4);
+              closure_1(10067)(obj4);
               const obj3 = closure_1(5257);
             }
             const obj2 = closure_0(8148);
@@ -101,8 +101,8 @@ let closure_16 = async function _upload2(arg0) {
           });
           closure_132_5.on("complete", () => {
             dependencyMap(false);
-            closure_1(10063).clearAll(closure_1_0, ChannelMessage.ChannelMessage);
-            const obj = closure_1(10063);
+            closure_1(10064).clearAll(closure_1_0, ChannelMessage.ChannelMessage);
+            const obj = closure_1(10064);
             closure_1(5257).hideActionSheet();
           });
           const messages = closure_133_10.getMessages(closure_132_0);

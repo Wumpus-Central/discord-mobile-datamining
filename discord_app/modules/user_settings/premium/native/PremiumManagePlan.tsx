@@ -424,7 +424,7 @@ function SubscriptionAndBillingInfo(subscription) {
             const obj3 = { value, done: true };
             return obj3;
           } else {
-            return { value: "HermesInternal", done: null };
+            return { value: "JSON", done: "JSON" };
           }
         } else {
           try {
@@ -462,7 +462,7 @@ function SubscriptionAndBillingInfo(subscription) {
               c3 = 0;
               closure_128_8(false);
               c4 = 3;
-              return { value: "HermesInternal", done: null };
+              return { value: "JSON", done: "JSON" };
             }
           } catch (tmp24) {
             if (tmp4 === c3) {
@@ -871,8 +871,8 @@ export default function PremiumManagePlan() {
   const tmp = closure_31();
   const rect = useSafeAreaInsetsDefault();
   const top = rect.top;
-  const youBarSettingsOutsideSafeAreaTop = navigation(13920).useYouBarSettingsOutsideSafeAreaTop();
-  let obj = navigation(13920);
+  const youBarSettingsOutsideSafeAreaTop = navigation(13921).useYouBarSettingsOutsideSafeAreaTop();
+  let obj = navigation(13921);
   navigation = navigation(1501).useNavigation();
   items = [navigation];
   const layoutEffect = noop.useLayoutEffect(() => {
@@ -918,7 +918,7 @@ export default function PremiumManagePlan() {
   const obj6 = navigation(504);
   let isInReverseTrial = navigation(9375).useIsInReverseTrial();
   const obj8 = navigation(9375);
-  const tmp15Result = useFPDurationLeftDefault(tmp12.endsAt, navigation(13922).CountDownMessageTypes.SHORT_TIME);
+  const tmp15Result = useFPDurationLeftDefault(tmp12.endsAt, navigation(13923).CountDownMessageTypes.SHORT_TIME);
   const unactivatedFractionalPremiumDurationString =
     navigation(2174).getUnactivatedFractionalPremiumDurationString(tmp12);
   if (null !== tmp10) {

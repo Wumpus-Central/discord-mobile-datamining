@@ -181,7 +181,7 @@ export default function PremiumGiftModal(analyticsLocations) {
           obj2 = { analyticsLocations: null };
           items = [analyticsLocations(6380).GIFTING_BADGE_POST_PURCHASE];
           obj2.analyticsLocations = items;
-          analyticsLocation(11114).openGiftModal(obj2);
+          analyticsLocation(11115).openGiftModal(obj2);
         },
       });
     };

@@ -126,8 +126,8 @@ export default function HexagonCampaignQuestHomeHeader() {
   if (isHexagonCampaignQuestHomeHeaderEnabled) {
     let obj4 = { style: tmp.container, children: null };
     const obj5 = { style: tmp.banner, children: null };
-    const obj6 = { source: tmp5(16628), style: tmp.bannerImage, resizeMode: "cover", accessible: false };
-    const items2 = [closure_8(tmp5(5730), obj6), , ,];
+    const obj6 = { style: tmp.bannerImage, resizeMode: "cover", accessible: false };
+    const items2 = [closure_8(tmp2(16632).HexagonCampaignHeroBackgroundImage, obj6), , ,];
     const obj7 = {
       colors: memo,
       locations: [0.716, 0.823, 1],
@@ -135,11 +135,8 @@ export default function HexagonCampaignQuestHomeHeader() {
       pointerEvents: "none",
     };
     items2[1] = closure_8(tmp5(5598), obj7);
-    const obj8 = { source: null, style: null, resizeMode: "contain", accessible: false };
-    const tmp5Result = tmp5(5730);
-    obj8.source = tmp5(16629);
-    obj8.style = tmp.logo;
-    items2[2] = closure_8(tmp5(5730), obj8);
+    const obj8 = { style: tmp.logo, resizeMode: "contain", accessible: false };
+    items2[2] = closure_8(tmp2(16635).HexagonCampaignLogoImage, obj8);
     const obj9 = { style: tmp.sponsoredTag, children: null };
     const obj10 = { variant: "body-sm/semibold", color: "text-overlay-light", children: null };
     const intl = tmp2(1112).intl;
@@ -150,7 +147,7 @@ export default function HexagonCampaignQuestHomeHeader() {
     const items3 = [closure_9(closure_5, obj5)];
     const obj11 = { style: tmp.cardShadow, children: null };
     const obj12 = { style: tmp.card, children: null };
-    const obj13 = { style: tmp.cardArt, children: closure_8(tmp2(16630).BundleAbstractUI, { accessible: false }) };
+    const obj13 = { style: tmp.cardArt, children: closure_8(tmp2(16638).BundleAbstractUI, { accessible: false }) };
     const items4 = [closure_8(closure_5, obj13)];
     const obj14 = { direction: "vertical", spacing: tmp5(575).space.PX_12, style: tmp.cardContent, children: null };
     const obj15 = { direction: "vertical", spacing: tmp5(575).space.PX_8, children: null };
@@ -175,7 +172,7 @@ export default function HexagonCampaignQuestHomeHeader() {
             variant: "body-xs/medium",
             color: "text-link",
             accessibilityRole: "link",
-            onPress: isHexagonCampaignQuestHomeHeaderEnabled(16101).openHexagonCampaignLearnMore,
+            onPress: isHexagonCampaignQuestHomeHeaderEnabled(16102).openHexagonCampaignLearnMore,
             children,
           },
           arg1,
@@ -186,7 +183,6 @@ export default function HexagonCampaignQuestHomeHeader() {
     items6[1] = closure_8(tmp2(5634).Text, obj19);
     obj15.children = items6;
     const items7 = [closure_9(tmp2(6115).Stack, obj15)];
-    const tmp5Result2 = tmp5(5730);
     let str = "primary-overlay";
     if (tmp2Result.isThemeLight(obj.useThemeContext().theme)) {
       str = "primary";

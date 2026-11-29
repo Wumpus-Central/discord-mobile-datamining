@@ -11,7 +11,7 @@ let closure_5 = async function _fetchWelcomeScreen() {
   const HTTP = HTTPUtils.HTTP;
   await HTTP.get({ url: Endpoints.GUILD_WELCOME_SCREEN(closure_0), oldFormErrors: true, rejectWithError: true });
   closure_130_1(closure_130_2[2]).dispatch({ type: "WELCOME_SCREEN_FETCH_FAIL" });
-  await "HermesInternal";
+  await "JSON";
   closure_129_1 = value;
   closure_130_1(closure_130_2[2]).dispatch({
     type: "WELCOME_SCREEN_FETCH_SUCCESS",

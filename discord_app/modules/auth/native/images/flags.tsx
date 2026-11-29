@@ -1,12 +1,4 @@
 // discord_app/modules/auth/native/images/flags.tsx
-import _mod17045 from "../../../../../_runtime/metro/17045__.js";
-import _mod17046 from "../../../../../_runtime/metro/17046__.js";
-import _mod17047 from "../../../../../_runtime/metro/17047__.js";
-import _mod17048 from "../../../../../_runtime/metro/17048__.js";
-import _mod17049 from "../../../../../_runtime/metro/17049__.js";
-import _mod17050 from "../../../../../_runtime/metro/17050__.js";
-import _mod17051 from "../../../../../_runtime/metro/17051__.js";
-import _mod17052 from "../../../../../_runtime/metro/17052__.js";
 import _mod17053 from "../../../../../_runtime/metro/17053__.js";
 import _mod17054 from "../../../../../_runtime/metro/17054__.js";
 import _mod17055 from "../../../../../_runtime/metro/17055__.js";
@@ -30,40 +22,48 @@ import _mod17072 from "../../../../../_runtime/metro/17072__.js";
 import _mod17073 from "../../../../../_runtime/metro/17073__.js";
 import _mod17074 from "../../../../../_runtime/metro/17074__.js";
 import _mod17075 from "../../../../../_runtime/metro/17075__.js";
+import _mod17076 from "../../../../../_runtime/metro/17076__.js";
+import _mod17077 from "../../../../../_runtime/metro/17077__.js";
+import _mod17078 from "../../../../../_runtime/metro/17078__.js";
+import _mod17079 from "../../../../../_runtime/metro/17079__.js";
+import _mod17080 from "../../../../../_runtime/metro/17080__.js";
+import _mod17081 from "../../../../../_runtime/metro/17081__.js";
+import _mod17082 from "../../../../../_runtime/metro/17082__.js";
+import _mod17083 from "../../../../../_runtime/metro/17083__.js";
 import size from "../../../../../_runtime/metro/00002__.js";
 
 const result = size.fileFinishedImporting("modules/auth/native/images/flags.tsx");
 
 export const flags = {
-  bg: _mod17045,
-  cs: _mod17046,
-  da: _mod17047,
-  de: _mod17048,
-  el: _mod17049,
-  "en-GB": _mod17050,
-  "en-US": _mod17051,
-  "es-ES": _mod17052,
-  "es-419": _mod17053,
-  fi: _mod17054,
-  fr: _mod17055,
-  hi: _mod17056,
-  hr: _mod17057,
-  hu: _mod17058,
-  it: _mod17059,
-  ja: _mod17060,
-  ko: _mod17061,
-  lt: _mod17062,
-  nl: _mod17063,
-  no: _mod17064,
-  pl: _mod17065,
-  "pt-BR": _mod17066,
-  ro: _mod17067,
-  ru: _mod17068,
-  "sv-SE": _mod17069,
-  th: _mod17070,
-  tr: _mod17071,
-  uk: _mod17072,
-  vi: _mod17073,
-  "zh-CN": _mod17074,
-  "zh-TW": _mod17075,
+  bg: _mod17053,
+  cs: _mod17054,
+  da: _mod17055,
+  de: _mod17056,
+  el: _mod17057,
+  "en-GB": _mod17058,
+  "en-US": _mod17059,
+  "es-ES": _mod17060,
+  "es-419": _mod17061,
+  fi: _mod17062,
+  fr: _mod17063,
+  hi: _mod17064,
+  hr: _mod17065,
+  hu: _mod17066,
+  it: _mod17067,
+  ja: _mod17068,
+  ko: _mod17069,
+  lt: _mod17070,
+  nl: _mod17071,
+  no: _mod17072,
+  pl: _mod17073,
+  "pt-BR": _mod17074,
+  ro: _mod17075,
+  ru: _mod17076,
+  "sv-SE": _mod17077,
+  th: _mod17078,
+  tr: _mod17079,
+  uk: _mod17080,
+  vi: _mod17081,
+  "zh-CN": _mod17082,
+  "zh-TW": _mod17083,
 };

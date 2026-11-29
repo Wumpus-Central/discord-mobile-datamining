@@ -68,7 +68,7 @@ export default function GuildDirectoryMoreMenu(entry) {
     const obj3 = { label: null, IconComponent: null, variant: "destructive", action: null };
     let intl3 = entry(1112).intl;
     obj3.label = intl3.string(entry(1112).t.Aen9eh);
-    obj3.IconComponent = entry(9791).FlagIcon;
+    obj3.IconComponent = entry(9792).FlagIcon;
     obj3.action = function handleReport() {
       const result = ReportModals.showReportModalForGuildDirectoryEntry(entry);
     };

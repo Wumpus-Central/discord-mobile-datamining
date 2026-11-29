@@ -68,7 +68,7 @@ export default function ScheduledMessageEditContentModal(scheduledMessage) {
           const obj2 = { value, done: true };
           return obj2;
         } else {
-          return { value: "HermesInternal", done: null };
+          return { value: "JSON", done: "JSON" };
         }
       } else {
         try {
@@ -108,7 +108,7 @@ export default function ScheduledMessageEditContentModal(scheduledMessage) {
               const arr = v1(6130);
             }
             dependencyMap = 3;
-            return { value: "HermesInternal", done: null };
+            return { value: "JSON", done: "JSON" };
           }
         } catch (tmp9) {
           dependencyMap = tmp;

@@ -127,7 +127,7 @@ const ChannelRecord = fn(4896);
   GUILD_WEBHOOK_CHANNEL_TYPES: closure_14,
 } = ChannelRecord);
 const isGuildNSFW = fn(4910).isGuildNSFW;
-let closure_25 = fn(19159).ChannelSettingsAutoFocusElement;
+let closure_25 = fn(19170).ChannelSettingsAutoFocusElement;
 const Constants = fn(1071);
 ({
   AnalyticEvents: closure_26,
@@ -418,7 +418,7 @@ class ChannelSettingsOverview extends PureComponent {
           let obj2 = { value, done: true };
           return obj2;
         } else {
-          return { value: "HermesInternal", done: null };
+          return { value: "JSON", done: "JSON" };
         }
       } else {
         try {
@@ -532,7 +532,7 @@ class ChannelSettingsOverview extends PureComponent {
                 closure_128_6 = tmp2(7602).conjureChannelAppId(closure_128_1);
                 if (tmp65 != guild2) {
                   if (tmp65 != closure_128_6) {
-                    const conjureServerApp = tmp2(12511).loadConjureServerApp(guild2.id, closure_128_6);
+                    const conjureServerApp = tmp2(12512).loadConjureServerApp(guild2.id, closure_128_6);
                     tmp65 = closure_128_5;
                     conjureServerApp.then((app) => {
                       if (null == app) {
@@ -545,7 +545,7 @@ class ChannelSettingsOverview extends PureComponent {
                       }
                       return tmp6;
                     }, closure_128_5);
-                    const obj9 = tmp2(12511);
+                    const obj9 = tmp2(12512);
                   }
                 }
                 closure_128_5();
@@ -900,7 +900,7 @@ prototype["renderSlowmode"] = function renderSlowmode() {
       obj2.maxValue = length.length - 1;
       obj2.onChange = self.handleSlowmodeChange;
       obj2.formatValue = formatSlowmodeCooldown;
-      obj.children = closure_1_47(tmp8(14952).TableSliderRow, obj2);
+      obj.children = closure_1_47(tmp8(14953).TableSliderRow, obj2);
       items.push(closure_1_47(tmp8(6140).TableRowGroup, obj, "slowmode-section"));
       return items;
     } else {
@@ -941,7 +941,7 @@ prototype["renderAutoArchiveDuration"] = function renderAutoArchiveDuration() {
       obj.selected = autoArchiveDuration;
       obj.channel = channel;
       obj.onSelectDuration = this.handleAutoArchiveDurationChange;
-      return closure_1_47(tmp5(19165).AutoArchiveDurationOptions, obj);
+      return closure_1_47(tmp5(19176).AutoArchiveDurationOptions, obj);
     }
   }
   return null;
@@ -1405,7 +1405,7 @@ prototype["renderDefaultForumLayout"] = function renderDefaultForumLayout() {
     const obj4 = { text: stringResult };
     obj3.trailing = closure_47(self(6144).TableRow.TrailingText, obj4);
     if (channel.defaultForumLayout === GridSquareIcon(4902).ForumLayout.GRID) {
-      GridSquareIcon = GridSquareIcon(19173).GridSquareIcon;
+      GridSquareIcon = GridSquareIcon(19184).GridSquareIcon;
       obj = {};
       let tmpResult = closure_47(GridSquareIcon, obj);
     } else {
@@ -1675,7 +1675,7 @@ prototype["renderForumTags"] = function renderForumTags() {
         const obj4 = { style: tmp.addTagIconButtonWrapper, children: null };
         const obj5 = { icon: null, size: "sm", onPress: null, accessibilityLabel: null };
         const obj6 = { size: "sm", color: self(575).colors.WHITE };
-        obj5.icon = closure_47(canManageChannels(11269).PlusSmallIcon, obj6);
+        obj5.icon = closure_47(canManageChannels(11270).PlusSmallIcon, obj6);
         obj5.onPress = function onPress() {
           return self.handlePressTag();
         };
@@ -1768,7 +1768,7 @@ prototype["renderCategory"] = function renderCategory() {
         const obj = self(5659);
       }
       const obj2 = {
-        icon: closure_47(tmp7(17886).FolderPlusIcon, {}),
+        icon: closure_47(tmp7(17894).FolderPlusIcon, {}),
         label: null,
         trailing: null,
         arrow: null,

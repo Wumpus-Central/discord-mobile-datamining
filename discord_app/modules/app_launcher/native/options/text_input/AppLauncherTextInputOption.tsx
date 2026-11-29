@@ -129,7 +129,7 @@ export default function AppLauncherTextInputOption(initialValue) {
     autoFocus: false,
     value,
     style: null,
-    selectionColor: "Array",
+    selectionColor: "t",
     maxLength: "off",
     autoComplete: null,
     onChangeText: null,
@@ -141,7 +141,7 @@ export default function AppLauncherTextInputOption(initialValue) {
     returnKeyType: true,
     multiline: null,
     keyboardType: null,
-    onPressIn: 383.185,
+    onPressIn: "H:mm",
   };
   const items4 = [inputStyles.text, tmp.stringOptionInput];
   obj6.style = items4;

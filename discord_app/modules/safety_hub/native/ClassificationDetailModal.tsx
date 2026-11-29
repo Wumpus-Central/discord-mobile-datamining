@@ -22,14 +22,14 @@ export default function ClassificationDetailModal(classificationId) {
   }
   const tmp = closure_7();
   dependencyMap = tmp;
-  const safetyHubInitialized = classificationId(12592).useSafetyHubInitialized();
+  const safetyHubInitialized = classificationId(12593).useSafetyHubInitialized();
   items = [safetyHubInitialized];
   const effect = safetyHubInitialized.useEffect(() => {
     if (!safetyHubInitialized) {
       const safetyHubData = SafetyHubActionCreatorsAll.getSafetyHubData();
     }
   }, items);
-  let obj = classificationId(12592);
+  let obj = classificationId(12593);
   const isFocused = classificationId(1502).useIsFocused();
   const items1 = [classificationId, flag, tmp, source];
   const memo = safetyHubInitialized.useMemo(() => {
@@ -44,21 +44,21 @@ export default function ClassificationDetailModal(classificationId) {
         return closure_1(6130).pop();
       }),
       render() {
-        return jsx(source(12546), {
+        return jsx(source(12547), {
           classificationId,
           source,
           onClose() {
             closure_1(6130).pop();
             if (closure_1_1) {
-              closure_0(12591).openAccountStanding();
-              const obj = closure_0(12591);
+              closure_0(12592).openAccountStanding();
+              const obj = closure_0(12592);
             }
             const arr = closure_1(6130);
           },
           onError() {
             closure_1_1(6130).pop();
             const arr = closure_1_1(6130);
-            classificationId(12591).openAccountStanding();
+            classificationId(12592).openAccountStanding();
           },
         });
       },

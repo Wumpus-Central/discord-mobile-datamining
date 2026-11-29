@@ -567,7 +567,7 @@ function GamePoster(game) {
   };
   const obj4 = {
     style: tmp.posterClip,
-    children: closure_11(game(18036).GameCoverFromURLs, {
+    children: closure_11(game(18044).GameCoverFromURLs, {
       gameId: game.gameId,
       name: game.name,
       coverUrl: game.coverUrl,
@@ -594,7 +594,7 @@ function GamePoster(game) {
     const obj10 = { rank: game.l30Rank };
     obj9.text = intl3.formatToPlainString(tmp2(1112).t.UA6RoE, obj10);
     obj8.type = obj9;
-    obj8.icon = tmp2(14310).FireIcon;
+    obj8.icon = tmp2(14311).FireIcon;
     obj7.children = closure_11(tmp2(6159).Badge, obj8);
     tmp9Result = closure_11(closure_7, obj7);
   }

@@ -3,7 +3,7 @@ import nativeDefault from "../../../../discord_common/js/packages/tokens/native.
 import ModalActionCreatorsDefault from "../../../actions/ModalActionCreators.tsx";
 import NavigatorHeader from "../../../design/components/Navigator/native/NavigatorHeader.native.tsx";
 import BalanceWidgetPill from "../../virtual_currency/native/index.tsx";
-import _mod11257 from "../../virtual_currency/hooks/index.tsx";
+import _mod11258 from "../../virtual_currency/hooks/index.tsx";
 import noop from "../../../../_runtime/metro/00019__.js";
 import AccessibilityStore from "../../a11y/AccessibilityStore.tsx";
 
@@ -56,7 +56,7 @@ function OrbBadgeCollectedRootScreen(modalKey) {
   const obj8 = { source: null, style: null };
   const obj9 = { uri: null };
   const obj = modalKey(504);
-  obj9.uri = tmp12(11235);
+  obj9.uri = tmp12(11236);
   obj8.source = obj9;
   obj8.style = tmp.orbBadge;
   const items4 = [tmp13(tmp12(5730), obj8)];
@@ -164,7 +164,7 @@ export default function OrbBadgeCollectedModal(arg0) {
         headerRight() {
           return timestampProducer(BalanceWidgetPill.BalanceWidgetPill, {
             initialRenderedBalance: orbBalancePriorToPurchase,
-            balance: _mod11257.useFetchVirtualCurrencyBalance().balance,
+            balance: _mod11258.useFetchVirtualCurrencyBalance().balance,
           });
         },
         title: "",

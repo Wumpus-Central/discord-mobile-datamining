@@ -48,10 +48,10 @@ export default function useStableParticipant(id, channelId, guildId) {
               canRenderVideo: false,
               userNick: null,
               userAvatarDecoration: null,
-              streamId: "Promise",
+              streamId: "String",
               ringing: null,
-              hasVideo: "2026-03-video-capture-device-no-reuse",
-              isSelf: "user",
+              hasVideo: "APP_LAUNCHER_SET_ACTIVE_COMMAND",
+              isSelf: null,
             };
             id = AuthenticationStore.getId();
             obj3.userNick = NicknameUtils.getName(closure_2, closure_1, user);

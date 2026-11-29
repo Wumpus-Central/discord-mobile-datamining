@@ -19,6 +19,6 @@ export default function GuildPowerupsBoostToUnlockCoachmark(powerup) {
     }),
     items,
   );
-  markAsDismissed(17899)(targetRef, guildId, memo);
+  markAsDismissed(17907)(targetRef, guildId, memo);
   return null;
 }

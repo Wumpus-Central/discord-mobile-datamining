@@ -53,7 +53,7 @@ export function closeExpressionPicker(arg0, arg1) {
   if (!tmp2) {
     if (null !== state.activeView) {
       state(1263).batchUpdates(() => {
-        const obj = { activeView: null, activeViewType: null, activeChannelId: null, showEmojiPacks: false, showSelectedEmojiPackId: "Array", lastActiveView: activeView.activeView };
+        const obj = { activeView: null, activeViewType: null, activeChannelId: null, showEmojiPacks: false, showSelectedEmojiPackId: "t", lastActiveView: activeView.activeView };
         return withEqualityFnResult.setState(obj);
       });
       const obj = state(1263);
@@ -95,7 +95,7 @@ export function toggleMultiExpressionPicker(arg0, arg1) {
         state1 = withEqualityFnResult.getState();
         if (null !== state1.activeView) {
           state1(1263).batchUpdates(() => {
-            const obj = { activeView: null, activeViewType: null, activeChannelId: null, showEmojiPacks: false, showSelectedEmojiPackId: "Array", lastActiveView: activeView.activeView };
+            const obj = { activeView: null, activeViewType: null, activeChannelId: null, showEmojiPacks: false, showSelectedEmojiPackId: "t", lastActiveView: activeView.activeView };
             return withEqualityFnResult.setState(obj);
           });
           const obj4 = state1(1263);
@@ -136,7 +136,7 @@ export function toggleExpressionPicker(activeView, activeViewType, activeChannel
         closure_129_0 = state1;
         if (null !== state1.activeView) {
           require("ReactBatchUpdates").batchUpdates(() => {
-            const obj = { activeView: null, activeViewType: null, activeChannelId: null, showEmojiPacks: false, showSelectedEmojiPackId: "Array", lastActiveView: activeView.activeView };
+            const obj = { activeView: null, activeViewType: null, activeChannelId: null, showEmojiPacks: false, showSelectedEmojiPackId: "t", lastActiveView: activeView.activeView };
             return withEqualityFnResult.setState(obj);
           });
           const obj3 = require("ReactBatchUpdates");
@@ -168,11 +168,11 @@ export function toggleExpressionPicker(activeView, activeViewType, activeChannel
 }
 export function setExpressionPickerView(activeView) {
   _require = activeView;
-  require("ReactBatchUpdates").batchUpdates(() => withEqualityFnResult.setState({ activeView, lastActiveView: withEqualityFnResult.getState().activeView, showEmojiPacks: false, showSelectedEmojiPackId: "url" }));
+  require("ReactBatchUpdates").batchUpdates(() => withEqualityFnResult.setState({ activeView, lastActiveView: withEqualityFnResult.getState().activeView, showEmojiPacks: false, showSelectedEmojiPackId: "assign" }));
 }
 export function setShowEmojiPacks(showEmojiPacks) {
   _require = showEmojiPacks;
-  require("ReactBatchUpdates").batchUpdates(() => withEqualityFnResult.setState({ showEmojiPacks, showSelectedEmojiPackId: "Array" }));
+  require("ReactBatchUpdates").batchUpdates(() => withEqualityFnResult.setState({ showEmojiPacks, showSelectedEmojiPackId: "isArray" }));
 }
 export function setSearchQuery(searchQuery) {
   _require = searchQuery;

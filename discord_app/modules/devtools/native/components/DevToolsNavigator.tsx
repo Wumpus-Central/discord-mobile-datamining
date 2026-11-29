@@ -48,7 +48,7 @@ let closure_8 = noop.memo(function DevToolsNavigator(screenKey) {
         return {
           headerTitle() {
             const obj = { style: { flexDirection: "row" }, children: null };
-            items = [closure_1_4(closure_1_0(12523).HammerIcon, { size: "sm" })];
+            items = [closure_1_4(closure_1_0(12524).HammerIcon, { size: "sm" })];
             const obj2 = {
               style: { marginLeft: closure_1_1(575).space.PX_8 },
               variant: "heading-sm/semibold",
@@ -65,8 +65,8 @@ let closure_8 = noop.memo(function DevToolsNavigator(screenKey) {
     }),
     ,
   ];
-  let merged = Object.assign(tmp(17212).DevToolsScreens);
-  let merged1 = Object.assign(tmp(17212).PerformanceTestingScreens);
+  let merged = Object.assign(tmp(17220).DevToolsScreens);
+  let merged1 = Object.assign(tmp(17220).PerformanceTestingScreens);
   const entries = Object.entries({});
   items1[1] = entries.map((item) => {
     [tmp] = item;
@@ -90,7 +90,7 @@ let closure_8 = noop.memo(function DevToolsNavigator(screenKey) {
       return {
         headerTitle() {
           const obj = { style: { flexDirection: "row" }, children: null };
-          items = [closure_1_4(closure_1_0(12523).HammerIcon, { size: "sm" })];
+          items = [closure_1_4(closure_1_0(12524).HammerIcon, { size: "sm" })];
           const obj2 = {
             style: { marginLeft: closure_1_1(575).space.PX_8 },
             variant: "heading-sm/semibold",

@@ -39,7 +39,7 @@ function startRemix(id, guildId, arg2, arg3) {
         const obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "HermesInternal", done: null };
+        return { value: "JSON", done: "JSON" };
       }
     } else {
       try {
@@ -165,7 +165,7 @@ function startRemix(id, guildId, arg2, arg3) {
   }
   closure_11 = tmp5;
   let obj = copy(7674);
-  nonce = copy(10071).createNonce();
+  nonce = copy(10072).createNonce();
   let result = map.set(nonce, (id, ws_ticket) => {
     map.delete(nonce);
     closure_7 = id;
@@ -181,7 +181,7 @@ function startRemix(id, guildId, arg2, arg3) {
       tmp9(id, closure_11);
     }
   });
-  const tmpResult3 = copy(10071);
+  const tmpResult3 = copy(10072);
   let obj3 = { name };
   if (null != tmp5) {
     let obj4 = { guild_id: tmp5 };
@@ -293,7 +293,7 @@ export function createConjureRemix(project, arg1, shareTicket) {
         const obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "HermesInternal", done: null };
+        return { value: "JSON", done: "JSON" };
       }
     } else {
       try {
@@ -320,7 +320,7 @@ export function createConjureRemix(project, arg1, shareTicket) {
             closure_131_6 = undefined;
             c7 = 1;
             c8 = 1;
-            return { value: "Path", done: true };
+            return { value: "formatToPlainString", done: true };
           }
         } else if (1 === tmp7) {
           if (arg0 === 1) {

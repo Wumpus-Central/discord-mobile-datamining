@@ -11,7 +11,7 @@ import premium_ProductIds from "../../../../../premium/native/ProductIds.android
 import useTrialOffer from "../../../../../premium/useTrialOffer.tsx";
 import _modDef9639 from "../../../../../../../_runtime/metro/09639__.js";
 import ReferralProgramUtils from "../../../../../premium/referral_program/ReferralProgramUtils.tsx";
-import _modDef14440 from "../../../../../../../discord_assets/assets/premium/referral_program/trialExchange.png.js";
+import _modDef14441 from "../../../../../../../discord_assets/assets/premium/referral_program/trialExchange.png.js";
 import ChannelStore from "../../../../../../stores/ChannelStore.tsx";
 import UserStore from "../../../../../../stores/UserStore.tsx";
 import SubscriptionStore from "../../../../../../stores/billing/SubscriptionStore.tsx";
@@ -82,7 +82,7 @@ export function createReferralTrialEmbedRedesign(message, theme, id, relevantUse
               learnMoreLink: null,
             };
             const tmp41Result9 = HelpdeskUtilsDefault;
-            obj6.headerImageUrl = _modDef14440;
+            obj6.headerImageUrl = _modDef14441;
             const intl12 = util.intl;
             obj6.headerText = intl12.string(util.t.HtTvXA);
             obj6.headerColor = headerTextColor;
@@ -252,7 +252,7 @@ export function createReferralTrialEmbedRedesign(message, theme, id, relevantUse
         const obj19 = {
           titleText: "",
           titleColor,
-          headerImageUrl: _modDef14440,
+          headerImageUrl: _modDef14441,
           headerText: "",
           headerColor: headerTextColor,
           backgroundColor,

@@ -212,16 +212,16 @@ export function handleClick(href, preventDefault, arg2) {
       }
       tmp3(7816).trackLinkClicked(tmp8);
       if (null == onClick) {
-        const obj7 = { skipExtensionCheck: "a", analyticsLocations: items, messageId, channelId };
+        const obj7 = { skipExtensionCheck: "Array", analyticsLocations: items, messageId, channelId };
         require("getOnClick").default(tmp8, obj7);
       }
       if (null !== guild_id1.isBlockedDomain(tmp8)) {
         if (preventDefault != null) {
           preventDefault.preventDefault();
         }
-        tmp3(14720).show(tmp8);
+        tmp3(14721).show(tmp8);
         onCancel();
-        const tmp3Result11 = tmp3(14720);
+        const tmp3Result11 = tmp3(14721);
       } else {
         let trustedResult = trusted;
         if (typeof trusted === "function") {
@@ -260,14 +260,14 @@ export function handleClick(href, preventDefault, arg2) {
           if (tmp56) {
             const obj8 = {
               url: tmp8,
-              trustUrl: tmp53(14727).trustProtocol,
+              trustUrl: tmp53(14728).trustProtocol,
               onConfirm: handleConfirm,
               onCancel,
               isProtocol: true,
               contextKey,
             };
-            tmp3(14725).show(obj8);
-            const tmp3Result12 = tmp3(14725);
+            tmp3(14726).show(obj8);
+            const tmp3Result12 = tmp3(14726);
           } else {
             const punycodeLinkResult = tmp53(7075).punycodeLink(tmp8);
             let displayTarget = tmp8;
@@ -277,14 +277,14 @@ export function handleClick(href, preventDefault, arg2) {
             const tmp53Result = tmp53(7075);
             const obj9 = {
               url: displayTarget,
-              trustUrl: tmp53(14727).trustDomain,
+              trustUrl: tmp53(14728).trustDomain,
               onConfirm: handleConfirm,
               onCancel,
               isProtocol: false,
               contextKey,
             };
-            tmp3(14725).show(obj9);
-            const tmp3Result13 = tmp3(14725);
+            tmp3(14726).show(obj9);
+            const tmp3Result13 = tmp3(14726);
           }
         }
         if (null == preventDefault) {

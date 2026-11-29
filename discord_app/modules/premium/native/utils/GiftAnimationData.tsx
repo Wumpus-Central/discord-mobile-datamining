@@ -1,7 +1,6 @@
 // discord_app/modules/premium/native/utils/GiftAnimationData.tsx
 import PremiumConstants from "../../PremiumConstants.tsx";
 import PremiumGiftingUtils from "../../PremiumGiftingUtils.tsx";
-import _mod11322 from "../../../../../_runtime/metro/11322__.js";
 import _mod11323 from "../../../../../_runtime/metro/11323__.js";
 import _mod11324 from "../../../../../_runtime/metro/11324__.js";
 import _mod11325 from "../../../../../_runtime/metro/11325__.js";
@@ -25,6 +24,7 @@ import _mod11342 from "../../../../../_runtime/metro/11342__.js";
 import _mod11343 from "../../../../../_runtime/metro/11343__.js";
 import _mod11344 from "../../../../../_runtime/metro/11344__.js";
 import _mod11345 from "../../../../../_runtime/metro/11345__.js";
+import _mod11346 from "../../../../../_runtime/metro/11346__.js";
 import size from "../../../../../_runtime/metro/00002__.js";
 
 const PremiumGiftStyles = PremiumConstants.PremiumGiftStyles;
@@ -43,67 +43,67 @@ export function getLottieType(giftStyle) {
 export function getGiftAnimationData(giftStyle, ACTION) {
   if (PremiumGiftStyles.STANDARD_BOX === giftStyle) {
     if (PremiumGiftingUtils.AnimationState.IDLE === ACTION) {
-      return _mod11322;
-    } else if (PremiumGiftingUtils.AnimationState.LOOP === ACTION) {
       return _mod11323;
-    } else {
+    } else if (PremiumGiftingUtils.AnimationState.LOOP === ACTION) {
       return _mod11324;
+    } else {
+      return _mod11325;
     }
   } else if (PremiumGiftStyles.CAKE === giftStyle) {
     if (PremiumGiftingUtils.AnimationState.IDLE === ACTION) {
-      return _mod11325;
-    } else if (PremiumGiftingUtils.AnimationState.LOOP === ACTION) {
       return _mod11326;
-    } else {
+    } else if (PremiumGiftingUtils.AnimationState.LOOP === ACTION) {
       return _mod11327;
+    } else {
+      return _mod11328;
     }
   } else if (PremiumGiftStyles.CHEST === giftStyle) {
     if (PremiumGiftingUtils.AnimationState.IDLE === ACTION) {
-      return _mod11328;
-    } else if (PremiumGiftingUtils.AnimationState.LOOP === ACTION) {
       return _mod11329;
-    } else {
+    } else if (PremiumGiftingUtils.AnimationState.LOOP === ACTION) {
       return _mod11330;
+    } else {
+      return _mod11331;
     }
   } else if (PremiumGiftStyles.COFFEE === giftStyle) {
     if (PremiumGiftingUtils.AnimationState.IDLE === ACTION) {
-      return _mod11331;
-    } else if (PremiumGiftingUtils.AnimationState.LOOP === ACTION) {
       return _mod11332;
-    } else {
+    } else if (PremiumGiftingUtils.AnimationState.LOOP === ACTION) {
       return _mod11333;
+    } else {
+      return _mod11334;
     }
   } else if (PremiumGiftStyles.SEASONAL_STANDARD_BOX === giftStyle) {
     if (PremiumGiftingUtils.AnimationState.IDLE === ACTION) {
-      return _mod11334;
-    } else if (PremiumGiftingUtils.AnimationState.LOOP === ACTION) {
       return _mod11335;
-    } else {
+    } else if (PremiumGiftingUtils.AnimationState.LOOP === ACTION) {
       return _mod11336;
+    } else {
+      return _mod11337;
     }
   } else if (PremiumGiftStyles.SEASONAL_CAKE === giftStyle) {
     if (PremiumGiftingUtils.AnimationState.IDLE === ACTION) {
-      return _mod11337;
-    } else if (PremiumGiftingUtils.AnimationState.LOOP === ACTION) {
       return _mod11338;
-    } else {
+    } else if (PremiumGiftingUtils.AnimationState.LOOP === ACTION) {
       return _mod11339;
+    } else {
+      return _mod11340;
     }
   } else if (PremiumGiftStyles.SEASONAL_CHEST === giftStyle) {
     if (PremiumGiftingUtils.AnimationState.IDLE === ACTION) {
-      return _mod11340;
-    } else if (PremiumGiftingUtils.AnimationState.LOOP === ACTION) {
       return _mod11341;
-    } else {
+    } else if (PremiumGiftingUtils.AnimationState.LOOP === ACTION) {
       return _mod11342;
+    } else {
+      return _mod11343;
     }
   } else if (PremiumGiftStyles.SEASONAL_COFFEE === giftStyle) {
     if (PremiumGiftingUtils.AnimationState.IDLE === ACTION) {
-      return _mod11343;
-    } else if (PremiumGiftingUtils.AnimationState.LOOP === ACTION) {
       return _mod11344;
-    } else {
+    } else if (PremiumGiftingUtils.AnimationState.LOOP === ACTION) {
       return _mod11345;
+    } else {
+      return _mod11346;
     }
   } else {
     if (PremiumGiftStyles.SNOWGLOBE !== giftStyle) {

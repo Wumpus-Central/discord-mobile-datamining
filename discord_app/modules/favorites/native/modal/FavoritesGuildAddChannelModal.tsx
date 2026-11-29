@@ -24,7 +24,7 @@ export default function FavoritesGuildAddChannelModal(parentId) {
   dependencyMap = undefined;
   let height;
   const tmp = closure_11();
-  first(11531)(parentId.source);
+  first(11533)(parentId.source);
   [first, dependencyMap] = noop.useState([]);
   const callback = noop.useCallback((arg0) => {
     closure_2(arg0);
@@ -42,7 +42,7 @@ export default function FavoritesGuildAddChannelModal(parentId) {
           const obj3 = { value, done: true };
           return obj3;
         } else {
-          return { value: "HermesInternal", done: null };
+          return { value: "JSON", done: "JSON" };
         }
       } else {
         try {
@@ -83,10 +83,10 @@ export default function FavoritesGuildAddChannelModal(parentId) {
                 parentId = null;
               }
               obj8.parentId = parentId;
-              parentId(10742).addFavoriteChannels(obj8);
-              const obj2 = parentId(10742);
-              const result = parentId(11528).closeFavoritesGuildAddChannelModal();
-              const obj4 = parentId(11528);
+              parentId(10743).addFavoriteChannels(obj8);
+              const obj2 = parentId(10743);
+              const result = parentId(11530).closeFavoritesGuildAddChannelModal();
+              const obj4 = parentId(11530);
             } else {
               const intl = parentId(1112).intl;
               parentId(5724).presentError(intl.string(parentId(1112).t.R0RpRX));
@@ -113,13 +113,13 @@ export default function FavoritesGuildAddChannelModal(parentId) {
   };
   let obj2 = { title: null, onClose: null };
   const tmp2 = first;
-  const tmp4 = first(11530)();
+  const tmp4 = first(11532)();
   let intl = parentId(1112).intl;
   obj2.title = intl.string(first(3857).Rp35U1);
-  obj2.onClose = parentId(11528).closeFavoritesGuildAddChannelModal;
+  obj2.onClose = parentId(11530).closeFavoritesGuildAddChannelModal;
   const items2 = [closure_9(first(9004), obj2)];
   let obj3 = { style: tmp.container, children: null };
-  const items3 = [closure_9(first(10592), { absolute: true }), ,];
+  const items3 = [closure_9(first(10593), { absolute: true }), ,];
   let obj4 = {
     rowMode: UserRowModes.TOGGLE,
     initialSelectedDestinations: [],
@@ -137,17 +137,17 @@ export default function FavoritesGuildAddChannelModal(parentId) {
   }
   obj4.insetEnd = num;
   obj4.disableSelection = first.length >= closure_7;
-  items3[1] = closure_9(first(11532), obj4);
+  items3[1] = closure_9(first(11534), obj4);
   let obj5 = {
     isVisible: first.length > 0,
     floatingBackgroundColor: tmp.container.backgroundColor,
     text: null,
     onPress: null,
   };
-  const tmp14 = first(11532);
-  obj5.text = parentId(11548).getFavoritesAddButtonLabel(first.length);
+  const tmp14 = first(11534);
+  obj5.text = parentId(11550).getFavoritesAddButtonLabel(first.length);
   obj5.onPress = callback1;
-  items3[2] = closure_9(parentId(11546).ModalFloatingAction, obj5);
+  items3[2] = closure_9(parentId(11548).ModalFloatingAction, obj5);
   obj3.children = items3;
   items2[1] = closure_10(View, obj3);
   obj.children = items2;

@@ -41,7 +41,7 @@ class GuildProgressHeader {
   }
 }
 const View = fn(17).View;
-const GuildProgressConstants = fn(13461);
+const GuildProgressConstants = fn(13462);
 ({ AnalyticsSetupTypes: closure_8, AnalyticsActions: closure_9 } = GuildProgressConstants);
 const Constants = fn(1071);
 ({
@@ -79,7 +79,7 @@ export default function GuildProgressActionSheet(guild) {
         const obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "HermesInternal", done: null };
+        return { value: "JSON", done: "JSON" };
       }
     } else {
       try {
@@ -96,8 +96,8 @@ export default function GuildProgressActionSheet(guild) {
             let base64;
             tmp5(8574).init(View);
             const obj6 = tmp5(8574);
-            tmp2(13466).hideActionSheet(id.id);
-            const obj7 = tmp2(13466);
+            tmp2(13467).hideActionSheet(id.id);
+            const obj7 = tmp2(13467);
             const obj4 = { size };
             dependencyMap = 1;
             c3 = 1;
@@ -118,7 +118,7 @@ export default function GuildProgressActionSheet(guild) {
             const obj = tmp5(8574);
           }
           c3 = 3;
-          return { value: "HermesInternal", done: null };
+          return { value: "JSON", done: "JSON" };
         }
       } catch (tmp16) {
         c3 = tmp;

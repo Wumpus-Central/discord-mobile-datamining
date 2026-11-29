@@ -26,10 +26,10 @@ export function createDefaultReaction(arg0) {
         }
         const obj4 = {
           id: emojiId,
-          name: "a",
+          name: "Array",
           animated: customGuildEmoji.animated,
           src: true,
-          displayName: "getCellMetrics",
+          displayName: "secondary",
         };
         const obj5 = { id: emojiId, animated: customGuildEmoji.animated, size: 48 };
         obj4.src = emojiId(str2[10]).getEmojiURL(obj5);
@@ -55,16 +55,16 @@ export function createDefaultReaction(arg0) {
         str = "";
       }
       const obj = {
-        id: "Array",
+        id: "t",
         name: emojiName,
         animated: null,
         src: emojiId(str2[13]).getURL(emojiName),
-        displayName: 0,
+        displayName: false,
       };
       let obj2 = emojiId(str2[13]);
       const obj9 = {
         expensive() {
-          const obj2 = { id: "Array", name: str, animated: null };
+          const obj2 = { id: "t", name: str, animated: null };
           return ReactionUtils.getAccessibleEmojiDisplayName(false, 0, obj2);
         },
         cheap: str,
@@ -120,7 +120,7 @@ export function createForumPostActions(arg0) {
       const intl4 = tmp8(1112).intl;
       obj.cta = intl4.string(tmp8(1112).t.C5UQC9);
       const tmp6Result = tmp6(2188);
-      obj.icon = tmp8(8822).getAssetUriForEmbed(tmp6(14374));
+      obj.icon = tmp8(8822).getAssetUriForEmbed(tmp6(14375));
       const tmp8Result3 = tmp8(8822);
       obj.closeIcon = tmp8(8822).getAssetUriForEmbed(tmp6(7444));
       tmp14 = obj;

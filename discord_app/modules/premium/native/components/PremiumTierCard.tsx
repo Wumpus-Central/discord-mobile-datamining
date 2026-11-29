@@ -9,8 +9,8 @@ import _modDef9148 from "../../../../../_runtime/metro/09148__.js";
 import _modDef9149 from "../../../../../_runtime/metro/09149__.js";
 import _modDef9240 from "../../../../../_runtime/metro/09240__.js";
 import _modDef9245 from "../../../../../_runtime/metro/09245__.js";
-import _modDef14056 from "../../../../../_runtime/metro/14056__.js";
 import _modDef14057 from "../../../../../_runtime/metro/14057__.js";
+import _modDef14058 from "../../../../../_runtime/metro/14058__.js";
 import noop from "../../../../../_runtime/metro/00019__.js";
 
 require = fn;
@@ -63,9 +63,9 @@ export default function _default(premiumType) {
   }
   obj2.style = textLogoTier2;
   if (PremiumTypes.TIER_0 === premiumType) {
-    let tmp5Result = _modDef14056;
+    let tmp5Result = _modDef14057;
   } else if (PremiumTypes.TIER_1 === premiumType) {
-    tmp5Result = _modDef14057;
+    tmp5Result = _modDef14058;
   } else if (PremiumTypes.TIER_2 === premiumType) {
     tmp5Result = _modDef9245;
   }

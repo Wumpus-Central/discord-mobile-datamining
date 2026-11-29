@@ -3,7 +3,7 @@ import util from "../../../intl/index.native.tsx";
 import noop from "../../../../_runtime/metro/00019__.js";
 
 require = fn;
-const VoiceMessagesUIStore = fn(12966);
+const VoiceMessagesUIStore = fn(12967);
 ({
   hideVoiceMessagesTooltip: closure_4,
   showVoiceMessagesTooltip: hasOwnProperty,
@@ -14,7 +14,7 @@ const result = size.fileFinishedImporting("modules/voice_messages/native/useVoic
 
 export default function useVoiceMessageTooltip() {
   const ref = noop.useRef(null);
-  targetBottomInset = targetBottomInset(13223)().targetBottomInset;
+  targetBottomInset = targetBottomInset(13224)().targetBottomInset;
   let tmp3 = targetBottomInset(6831)(targetBottomInset);
   if (tmp3 == null) {
     tmp3 = targetBottomInset;

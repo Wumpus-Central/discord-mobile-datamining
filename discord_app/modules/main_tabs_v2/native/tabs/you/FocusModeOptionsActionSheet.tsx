@@ -76,7 +76,7 @@ items[4] = {
   },
 };
 const obj6 = {
-  duration: "Array",
+  duration: "t",
   label() {
     const intl = util.intl;
     return intl.string(util.t["46dqJY"]);
@@ -88,7 +88,7 @@ const result = size.fileFinishedImporting("modules/main_tabs_v2/native/tabs/you/
 
 export default function FocusModeOptionsActionSheet(onSelect) {
   onSelect = onSelect.onSelect;
-  const focusModeEnabled = onSelect(10618).useFocusModeEnabled();
+  const focusModeEnabled = onSelect(10619).useFocusModeEnabled();
   const obj2 = { title: null, hasIcons: false, children: null };
   const intl = onSelect(1112).intl;
   obj2.title = intl.string(onSelect(1112).t["sNX1E+"]);

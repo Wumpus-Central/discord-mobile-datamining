@@ -5,7 +5,7 @@ import ActionSheetActionCreatorsDefault from "../../action_sheet/native/ActionSh
 import FastImageDefault from "../../../components_native/common/FastImage.tsx";
 import _modDef9636 from "../../../../_runtime/metro/09636__.js";
 import AppIconUtils from "AppIconUtils.tsx";
-import _modDef19292 from "../../../../_runtime/metro/19292__.js";
+import _modDef19303 from "../../../../_runtime/metro/19303__.js";
 import noop from "../../../../_runtime/metro/00019__.js";
 import UserStore from "../../../stores/UserStore.tsx";
 
@@ -53,7 +53,7 @@ export default function AppIconsCoachmarkActionSheet(markAsDismissed) {
   const obj4 = { style: tmp.info, children: null };
   const obj5 = { source: null, style: null };
   const isPremiumResult = PremiumUtilsDefault.isPremium(stateFromStores);
-  obj5.source = _modDef19292;
+  obj5.source = _modDef19303;
   obj5.style = tmp.image;
   const items2 = [closure_7(FastImageDefault, obj5), ,];
   const obj6 = { style: tmp.titleContainer, children: null };

@@ -120,7 +120,7 @@ function ReportContent(applicationId) {
     obj6.children = intl4.string(tmp2(tmp3[12]).t.IQHicr);
     const items3 = [tmp16(tmp2(tmp3[16]).Text, obj6)];
     const obj7 = {
-      value: "Array",
+      value: "t",
       onChange(arg0) {
         closure_0 = arg0;
         const timerId = setTimeout(() => {
@@ -132,7 +132,7 @@ function ReportContent(applicationId) {
         }, 100);
       },
       hasIcons: null,
-      children: "GUILD_MEMBER_UPDATE_LOCAL",
+      children: "voice",
     };
     const obj8 = { value: "wrong_game_shown", label: null };
     const intl5 = tmp2(tmp3[12]).intl;

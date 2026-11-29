@@ -1,18 +1,18 @@
-// discord_app/modules/conjure/remix/conjureRemixLeaveRequests.tsx
+// discord_app/modules/conjure/builder/conjureProjectLeaveRequests.tsx
 import noop from "../../../../_runtime/metro/00019__.js";
 
 const set = new Set();
 const size = fn(2);
-const result = size.fileFinishedImporting("modules/conjure/remix/conjureRemixLeaveRequests.tsx");
+const result = size.fileFinishedImporting("modules/conjure/builder/conjureProjectLeaveRequests.tsx");
 
-export function requestConjureRemixLeave(arg0) {
+export function requestConjureProjectLeave(id, arg1) {
   items = [...set];
-  for (const item10010 of items) {
-    let item10010Result = item10010(arg0);
+  for (const item10011 of items) {
+    let item10011Result = item10011(arg0, arg1);
     continue;
   }
 }
-export function useConjureRemixLeaveRequests(projectId, current) {
+export function useConjureProjectLeaveRequests(projectId, current) {
   noop = projectId;
   closure_2 = noop.useRef(current);
   const layoutEffect = noop.useLayoutEffect(() => {
@@ -20,9 +20,9 @@ export function useConjureRemixLeaveRequests(projectId, current) {
   });
   items = [projectId];
   const effect = noop.useEffect(() => {
-    function listener(arg0) {
+    function listener(arg0, AUTO_DISMISS) {
       if (arg0 === listener) {
-        ref.current();
+        ref.current(AUTO_DISMISS);
       }
     }
     current.add(listener);

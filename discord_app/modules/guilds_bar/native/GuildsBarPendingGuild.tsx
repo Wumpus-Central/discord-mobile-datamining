@@ -153,14 +153,14 @@ export default noop.memo(function GuildsBarPendingGuild(guildId) {
     selected: stateFromStores,
     sharedId: sharedValue,
     circle: !stateFromStores,
-    overState: "Path",
+    overState: "formatToPlainString",
     unread: null,
     label: null,
     config: null,
     styles: null,
     externalChildren: null,
     expandedChildren: null,
-    children: "Tonga",
+    children: "flex",
   };
   let str = guildName;
   const tmp2Result2 = guildId(stateFromStores[19]);
@@ -199,13 +199,13 @@ export default noop.memo(function GuildsBarPendingGuild(guildId) {
     selected: stateFromStores,
     sharedId: sharedValue,
     circle: !stateFromStores,
-    overState: "Path",
+    overState: "formatToPlainString",
     unread: null,
     label: null,
     config: null,
     styles: null,
     externalChildren: null,
     expandedChildren: null,
-    children: "Tonga",
+    children: "flex",
   });
 });

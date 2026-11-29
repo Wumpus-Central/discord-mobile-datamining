@@ -46,7 +46,7 @@ export default function ConjureHomeTargetPicker(target) {
       },
       ...guilds.map((label) => ({
         label: label.name,
-        IconComponent: target(11446).ServerIcon,
+        IconComponent: target(11447).ServerIcon,
         action() {
           return dependencyMap(label.id);
         },

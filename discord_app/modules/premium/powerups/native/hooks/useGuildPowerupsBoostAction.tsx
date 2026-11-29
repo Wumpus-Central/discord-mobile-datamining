@@ -43,7 +43,7 @@ export default function useGuildPowerupsBoostAction(arg0, arg1, arg2, arg3, arg4
           const obj4 = { value, done: true };
           return obj4;
         } else {
-          return { value: "HermesInternal", done: null };
+          return { value: "JSON", done: "JSON" };
         }
       } else {
         try {
@@ -66,7 +66,7 @@ export default function useGuildPowerupsBoostAction(arg0, arg1, arg2, arg3, arg4
                   if (!handleMobileWebRedirectCheckout.hasFetched) {
                     items = [tmp2(9112).init()];
                     let obj2 = tmp2(9112);
-                    items[1] = tmp3(10367).fetchGuildBoostSlots();
+                    items[1] = tmp3(10368).fetchGuildBoostSlots();
                     dependencyMap = 1;
                     c3 = 1;
                     const obj8 = { value: Promise.all(items), done: false };
@@ -91,7 +91,7 @@ export default function useGuildPowerupsBoostAction(arg0, arg1, arg2, arg3, arg4
             PERK = constants.PERK;
           }
           closure_128_0 = PERK;
-          availableGuildBoostSlots = tmp3(10364).getAvailableGuildBoostSlots(
+          availableGuildBoostSlots = tmp3(10365).getAvailableGuildBoostSlots(
             handleMobileWebRedirectCheckout.boostSlots,
           );
           if (availableGuildBoostSlots.length >= closure_129_2) {
@@ -122,10 +122,10 @@ export default function useGuildPowerupsBoostAction(arg0, arg1, arg2, arg3, arg4
               }
               const obj = guildId(dependencyMap[9]);
             };
-            const result = tmp3(13536).launchGuildBoostFlowOrAlert(obj10);
-            const obj6 = tmp3(13536);
+            const result = tmp3(13537).launchGuildBoostFlowOrAlert(obj10);
+            const obj6 = tmp3(13537);
           }
-          const obj5 = tmp3(10364);
+          const obj5 = tmp3(10365);
         } catch (tmp50) {
           c3 = tmp;
           throw tmp50;

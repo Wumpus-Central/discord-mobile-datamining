@@ -43,7 +43,7 @@ export default function ProfileGIFSelectActionSheet(arg0) {
         const obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "HermesInternal", done: null };
+        return { value: "JSON", done: "JSON" };
       }
     } else {
       try {
@@ -166,7 +166,7 @@ export default function ProfileGIFSelectActionSheet(arg0) {
                 assetOrigin: closure_0(tmp2[14]).AssetOriginTypes.NEW_ASSET,
                 imageUri: closure_130_5,
                 description: "",
-                originalAsset: "Array",
+                originalAsset: "t",
                 originalMd5: closure_130_6,
               };
               closure_130_8 = closure_0(tmp2[9]).createPendingImage(obj19);

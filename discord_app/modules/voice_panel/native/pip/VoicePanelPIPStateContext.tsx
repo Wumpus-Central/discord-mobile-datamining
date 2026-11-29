@@ -2,12 +2,12 @@
 import noop from "../../../../../_runtime/metro/00019__.js";
 
 let size = {
-  id: "displayName",
-  mode: "isArray",
+  id: "find",
+  mode: "AnalyticEvents",
   width: false,
   height: null,
-  containerHeight: 0,
-  showSecondaryPIP: false,
+  containerHeight: "box-none",
+  showSecondaryPIP: null,
   scale: null,
 };
 const ReanimatedHelperTypes = fn(7429);

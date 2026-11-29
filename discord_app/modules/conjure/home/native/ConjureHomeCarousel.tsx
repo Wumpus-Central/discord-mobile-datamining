@@ -29,10 +29,10 @@ const PX_24 = nativeDefault.space.PX_24;
 let obj = {
   games: fn(7756).GameControllerIcon,
   apps: fn(7172).AppsIcon,
-  profile_widget: fn(18859).WidgetsIcon,
-  overlay_widget: fn(13364).ScreenIcon,
-  automod: fn(10079).ShieldIcon,
-  chat_bot: fn(12278).RobotIcon,
+  profile_widget: fn(18871).WidgetsIcon,
+  overlay_widget: fn(13365).ScreenIcon,
+  automod: fn(10080).ShieldIcon,
+  chat_bot: fn(12279).RobotIcon,
 };
 const createStyles = fn(5043);
 let obj2 = {

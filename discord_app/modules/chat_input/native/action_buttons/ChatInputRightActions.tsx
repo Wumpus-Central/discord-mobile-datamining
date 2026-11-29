@@ -120,13 +120,13 @@ function LeftSlot(state) {
     canStartThreads: false,
     channel,
     onPress,
-    styleButton: "Path",
-    shouldShowThread: "Suomi",
+    styleButton: "formatToPlainString",
+    shouldShowThread: 272,
   });
   return metroImportDefault(_modDef1654.View, obj2);
 }
 const View = fn(17).View;
-const enterDelayMs = fn(12968).CHAT_INPUT_FLOATING_BOUNCE_ENTER_DELAY_MS;
+const enterDelayMs = fn(12969).CHAT_INPUT_FLOATING_BOUNCE_ENTER_DELAY_MS;
 const jsxProd = fn(21);
 ({ jsx: metroImportDefault, jsxs: closure_8 } = jsxProd);
 const createStyles = fn(5043);

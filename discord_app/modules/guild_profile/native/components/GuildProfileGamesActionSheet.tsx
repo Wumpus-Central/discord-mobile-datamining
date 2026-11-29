@@ -47,8 +47,8 @@ export default function GuildProfileGamesActionSheet(profile) {
   const id = profile.id;
   const gameActivity = profile.gameActivity;
   const tmp = closure_7();
-  const allGuildProfileGames = id(14312).useAllGuildProfileGames(profile);
-  let obj = id(14312);
+  const allGuildProfileGames = id(14313).useAllGuildProfileGames(profile);
+  let obj = id(14313);
   const intl = id(1112).intl;
   const obj2 = id(8725);
   items = [id];

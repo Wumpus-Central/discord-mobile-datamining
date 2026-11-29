@@ -11,12 +11,12 @@ import noop from "../../../../../_runtime/metro/00019__.js";
 
 const require = globalThis.__r;
 
-const LaunchPadGestureRefContextDefault = tmp(17735);
+const LaunchPadGestureRefContextDefault = tmp(17743);
 require = fn;
-const LaunchPadTypes = fn(11966).LaunchPadTypes;
+const LaunchPadTypes = fn(11968).LaunchPadTypes;
 let PlatformUtils = fn(1379);
 PlatformUtils = PlatformUtils.isAndroid();
-const PanelsConfig = fn(17734);
+const PanelsConfig = fn(17742);
 let closure_6 = PlatformUtils
   ? PanelsConfig.ANDROID_PANELS_ANIMATION_CONFIG
   : PanelsConfig.DEFAULT_PANELS_ANIMATION_CONFIG;

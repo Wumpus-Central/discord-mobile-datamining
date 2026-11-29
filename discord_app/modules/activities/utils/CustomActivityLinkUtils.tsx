@@ -26,7 +26,7 @@ let closure_7 = async function _fetchCustomActivityLink(arg0) {
       const obj2 = { value, done: true };
       return obj2;
     } else {
-      return { value: "HermesInternal", done: null };
+      return { value: "JSON", done: "JSON" };
     }
   } else {
     try {
@@ -115,7 +115,7 @@ let closure_8 = async function _getCustomActivityLinkParams(arg0) {
       const obj2 = { value, done: true };
       return obj2;
     } else {
-      return { value: "HermesInternal", done: null };
+      return { value: "JSON", done: "JSON" };
     }
   } else {
     try {
@@ -156,7 +156,7 @@ let closure_8 = async function _getCustomActivityLinkParams(arg0) {
       } else if (1 === tmp6) {
         c6 = 0;
         c7 = 3;
-        const obj9 = { value: { customId: "top" }, done: true };
+        const obj9 = { value: { customId: "isArray" }, done: true };
         return obj9;
       } else if (arg0 === 1) {
         c7 = 3;
@@ -201,7 +201,7 @@ let closure_10 = async function _loadCustomActivityLink() {
     return Promise.reject("fetchCustomActivityLink body is null");
   }
   closure_131_1(closure_131_2[5]).dispatch({ type: "CUSTOM_ACTIVITY_LINK_FETCH_SUCCESS", applicationId: closure_130_0, link: closure_130_1 });
-  await "HermesInternal";
+  await "JSON";
   closure_3 = tmp5;
   closure_2 = tmp2;
   closure_130_0 = closure_0;

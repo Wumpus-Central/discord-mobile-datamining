@@ -6,7 +6,10 @@ import size from "../../../../../_runtime/metro/00002__.js";
 const result = size.fileFinishedImporting("modules/messages/native/emoji/showEmojiActionSheet.tsx");
 
 export default function showEmojiActionSheet(emojiNode) {
-  ActionSheetActionCreatorsDefault.openLazy(asyncRequireImpl(9756, dependencyMap.paths), "MessageEmojiActionSheet", {
-    emojiNode,
-  });
+  ActionSheetActionCreatorsDefault.openLazy(
+    asyncRequireImpl(9757, dependencyMap.paths),
+    "MessageEmojiActionSheet",
+    { emojiNode },
+    "stack",
+  );
 }

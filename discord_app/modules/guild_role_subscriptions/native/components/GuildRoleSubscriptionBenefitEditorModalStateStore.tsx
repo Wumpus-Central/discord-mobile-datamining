@@ -6,10 +6,10 @@ import size from "../../../../../_runtime/metro/00002__.js";
 
 let closure_2 = Object.freeze({
   name: "",
-  emojiId: "application",
-  emojiName: "Error",
-  description: "data",
-  refId: "Array",
+  emojiId: "round",
+  emojiName: "match",
+  description: "IconComponent",
+  refId: "t",
 });
 let closure_3 = identity.createWithEqualityFn((arg0) => {
   closure_0 = arg0;

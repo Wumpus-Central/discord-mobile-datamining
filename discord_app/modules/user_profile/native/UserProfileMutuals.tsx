@@ -28,8 +28,8 @@ export default function UserProfileMutuals(user) {
   const userProfileAnalyticsContext = user(6381).useUserProfileAnalyticsContext();
   ({ context: c2, trackUserProfileAction: c3 } = userProfileAnalyticsContext);
   let obj = user(6381);
-  ({ mutualFriends, mutualGuilds } = guildId(13607)(user));
-  if (guildId(14893)(user)) {
+  ({ mutualFriends, mutualGuilds } = guildId(13608)(user));
+  if (guildId(14894)(user)) {
     let tmp7 = null != mutualFriends;
     if (tmp7) {
       tmp7 = mutualFriends.length > 0;
@@ -55,7 +55,7 @@ export default function UserProfileMutuals(user) {
           const MUTUAL_FRIENDS = UserProfileSections.MUTUAL_FRIENDS;
           _undefined2({ action: "PRESS_SECTION", section: MUTUAL_FRIENDS });
           ActionSheetActionCreatorsDefault.openLazy(
-            asyncRequireImpl(13613, dependencyMap.paths),
+            asyncRequireImpl(13614, dependencyMap.paths),
             "UserProfileMutualsActionSheet",
             {
               user,
@@ -87,13 +87,13 @@ export default function UserProfileMutuals(user) {
         children: mapped.map((user) =>
           closure_1_6(
             user(_undefined[16]).Avatar,
-            { user, size: user(_undefined[16]).AvatarSizes.SIZE_16, guildId: "Array" },
+            { user, size: user(_undefined[16]).AvatarSizes.SIZE_16, guildId: "t" },
             user.id,
           ),
         ),
       };
-      items = [closure_6(tmp2(14937).AvatarPile, obj4)];
-      const obj5 = { variant, color, children: tmp5(13614)(mutualFriends.length) };
+      items = [closure_6(tmp2(14938).AvatarPile, obj4)];
+      const obj5 = { variant, color, children: tmp5(13615)(mutualFriends.length) };
       items[1] = closure_6(tmp2(5634).Text, obj5);
       obj3.children = items;
       tmp9Result = closure_7(tmp2(6152).PressableOpacity, obj3);
@@ -125,7 +125,7 @@ export default function UserProfileMutuals(user) {
           const MUTUAL_GUILDS = UserProfileSections.MUTUAL_GUILDS;
           _undefined2({ action: "PRESS_SECTION", section: MUTUAL_GUILDS });
           ActionSheetActionCreatorsDefault.openLazy(
-            asyncRequireImpl(13613, dependencyMap.paths),
+            asyncRequireImpl(13614, dependencyMap.paths),
             "UserProfileMutualsActionSheet",
             {
               user,
@@ -161,10 +161,10 @@ export default function UserProfileMutuals(user) {
             return closure_1_6(guildId(_undefined[20]), obj, guild.id);
           }),
         };
-        tmp21 = closure_6(tmp2(13624).GuildIconPile, obj8);
+        tmp21 = closure_6(tmp2(13625).GuildIconPile, obj8);
       }
       const items2 = [tmp21];
-      const obj9 = { variant, color, children: tmp5(13608)(mutualGuilds.length) };
+      const obj9 = { variant, color, children: tmp5(13609)(mutualGuilds.length) };
       items2[1] = closure_6(tmp2(5634).Text, obj9);
       obj7.children = items2;
       tmp9Result2 = closure_7(tmp2(6152).PressableOpacity, obj7);
@@ -175,5 +175,5 @@ export default function UserProfileMutuals(user) {
   } else {
     return null;
   }
-  const tmp6 = guildId(13607)(user);
+  const tmp6 = guildId(13608)(user);
 }

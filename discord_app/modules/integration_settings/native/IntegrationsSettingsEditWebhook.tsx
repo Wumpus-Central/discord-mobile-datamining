@@ -222,7 +222,7 @@ prototype["componentDidUpdate"] = function componentDidUpdate(arg0, submitting) 
       navigation.setOptions(obj2);
     } else {
       const obj3 = {
-        headerRight: "Array",
+        headerRight: "t",
         headerLeft() {
           return closure_2_11(PressableNavigatorModalIconDefault, { navigation, type: "back" });
         },

@@ -182,11 +182,11 @@ function PreviewItem(overState) {
         const element = {
           type: GuildsNodeType.FOLDER,
           id: -1,
-          parentId: "Path",
-          name: "Array",
-          color: "analyticsLocations",
-          expanded: "r",
-          children: "isArray",
+          parentId: "formatToPlainString",
+          name: "t",
+          color: "assign",
+          expanded: "isArray",
+          children: "AnalyticEvents",
         };
         items = [tmp2];
         element.children = items;
@@ -398,7 +398,7 @@ function AnimatedItemPreview(cleanUp) {
     };
     ({ id: obj7.id, expanded: obj7.expanded, color: obj7.color, name: obj7.name, children: obj7.childNodes } = node);
     obj5.hideExpandedChildren = !isHomeDrawerEnabled;
-    let tmp22Result = tmp22(tmp4(18089), obj5);
+    let tmp22Result = tmp22(tmp4(18097), obj5);
   } else {
     let obj6 = { guildId: node.id, isDragPreview: true, hideExpandedChildren: null };
     let tmp25 = !isHomeDrawerEnabled;
@@ -406,14 +406,14 @@ function AnimatedItemPreview(cleanUp) {
       tmp25 = transitionState === tmp2(5104).TransitionStates.YEETED;
     }
     obj6.hideExpandedChildren = tmp25;
-    tmp22Result = tmp22(tmp4(18109), obj6);
-    const tmp4Result = tmp4(18109);
+    tmp22Result = tmp22(tmp4(18117), obj6);
+    const tmp4Result = tmp4(18117);
   }
   obj4.children = tmp22Result;
   return jsx(_modDef1654.View, obj4);
 }
 let GuildsNodeType = fn(6164).GuildsNodeType;
-const GUILD_ITEM_INSET_LEFT = fn(18078).GUILD_ITEM_INSET_LEFT;
+const GUILD_ITEM_INSET_LEFT = fn(18086).GUILD_ITEM_INSET_LEFT;
 let jsx = fn(21).jsx;
 let createStyles = fn(5043);
 let closure_8 = createStyles.createStyles({
@@ -504,13 +504,13 @@ export default noop.memo(function GuildsBarDragPreview() {
             draggedHeight: null,
             overState: null,
             overNode: null,
-            dropPosition: "o",
-            gestureState: "absolute",
-            scrollPosition: "50%",
-            dragRegion: "50%",
-            windowSize: -12,
-            dropComplete: -12,
-            listInsets: "row",
+            dropPosition: "Button",
+            gestureState: true,
+            scrollPosition: "/assets/design/components/Icon/native/redesign/generated/images",
+            dragRegion: 24,
+            windowSize: 24,
+            dropComplete: null,
+            listInsets: "36842ff43e56d815a37333dfec1ce713",
           };
           ({ node: obj.draggedNode, itemSize: obj.draggedHeight } = dragSpecs);
           obj.overState = state;

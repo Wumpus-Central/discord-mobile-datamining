@@ -19,17 +19,17 @@ export default function FormEmojiPicker(emoji) {
     emojiId = onChange(4989).convertSurrogateToName(emojiName, false);
     let obj = onChange(4989);
   }
-  const emojiByIdOrName = guildId(16858).useEmojiByIdOrName(guildId, emojiId);
+  const emojiByIdOrName = guildId(16866).useEmojiByIdOrName(guildId, emojiId);
   let allEmojiNamesString = null;
   if (null != emojiByIdOrName) {
     allEmojiNamesString = tmp3(4993).getAllEmojiNamesString(emojiByIdOrName);
     const tmp3Result = tmp3(4993);
   }
   const intl = tmp3(1112).intl;
-  let obj2 = guildId(16858);
+  let obj2 = guildId(16866);
   if (null != emojiId) {
     const obj3 = { guildId, id: emojiId };
-    let tmp9 = jsx(onChange(16857), { guildId, id: emojiId });
+    let tmp9 = jsx(onChange(16865), { guildId, id: emojiId });
     let tmp8 = jsx;
   } else {
     tmp8 = jsx;

@@ -53,7 +53,7 @@ export default function RedesignAddAvatarModal(route) {
         const obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "HermesInternal", done: null };
+        return { value: "JSON", done: "JSON" };
       }
     } else {
       try {
@@ -90,15 +90,15 @@ export default function RedesignAddAvatarModal(route) {
             pendingImage = undefined;
             if (null != base64) {
               const obj11 = { imageUri: base64, description: null };
-              const obj = tmp2(16041);
+              const obj = tmp2(16042);
               obj11.description = tmp2(9503).generateAvatarDescription();
               pendingImage = obj.createPendingImage(obj11);
               const obj3 = tmp2(9503);
             }
             closure_128_1 = pendingImage;
             const obj12 = { avatar: closure_128_1 };
-            tmp2(11954).setPendingChanges(obj12);
-            const obj4 = tmp2(11954);
+            tmp2(11956).setPendingChanges(obj12);
+            const obj4 = tmp2(11956);
             let str = "set";
             if (null == closure_128_1) {
               str = "remove";

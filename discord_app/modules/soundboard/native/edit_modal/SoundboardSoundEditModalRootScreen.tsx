@@ -65,7 +65,7 @@ export default function SoundboardSoundEditModalRootScreen(localSource) {
         const obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "HermesInternal", done: null };
+        return { value: "JSON", done: "JSON" };
       }
     } else {
       try {
@@ -101,7 +101,7 @@ export default function SoundboardSoundEditModalRootScreen(localSource) {
               obj5.localSource = tmp90;
               obj5.durationMs = durationMs;
               obj5.trim = trim;
-              ref.current = emojiId(20035).createSoundboardSound(obj5);
+              ref.current = emojiId(20044).createSoundboardSound(obj5);
               c6 = 3;
               c7 = 1;
               const obj8 = { value: ref.current, done: false };
@@ -120,7 +120,7 @@ export default function SoundboardSoundEditModalRootScreen(localSource) {
               obj9.emojiName = emojiName;
               c6 = 4;
               c7 = 1;
-              const obj10 = { value: emojiId(10407).updateSound(obj9), done: false };
+              const obj10 = { value: emojiId(10408).updateSound(obj9), done: false };
               return obj10;
             }
           }
@@ -184,7 +184,7 @@ export default function SoundboardSoundEditModalRootScreen(localSource) {
             closure_131_3();
           }
           c7 = 3;
-          return { value: "HermesInternal", done: null };
+          return { value: "JSON", done: "JSON" };
         }
       } catch (tmp78) {
         closure_4 = tmp78;
@@ -261,7 +261,7 @@ export default function SoundboardSoundEditModalRootScreen(localSource) {
           const obj2 = { value, done: true };
           return obj2;
         } else {
-          return { value: "HermesInternal", done: null };
+          return { value: "JSON", done: "JSON" };
         }
       } else {
         while (true) {

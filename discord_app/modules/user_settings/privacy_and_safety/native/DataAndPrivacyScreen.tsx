@@ -18,13 +18,13 @@ export default function DataAndPrivacySettings() {
   stackNavigation = stackNavigation(1501).useStackNavigation();
   closure_129_0 = stackNavigation;
   let obj = stackNavigation(1501);
-  const pinotDataPrivacySections = stackNavigation(17566).usePinotDataPrivacySections();
+  const pinotDataPrivacySections = stackNavigation(17574).usePinotDataPrivacySections();
   let obj3 = { settings: null, subLabel: null };
   items = [MobileUserSettings.USE_DATA_TO_IMPROVE_DISCORD];
   obj3.settings = items;
   let intl = stackNavigation(1112).intl;
   let obj4 = { helpdeskArticle: null };
-  let obj2 = stackNavigation(17566);
+  let obj2 = stackNavigation(17574);
   obj4.helpdeskArticle = items1(2188).getArticleURL(constants.DATA_PRIVACY_CONTROLS);
   obj3.subLabel = intl.format(stackNavigation(1112).t["igTSG/"], obj4);
   items1 = [obj3, , ,];
@@ -83,11 +83,11 @@ export default function DataAndPrivacySettings() {
   items1.push(obj20);
   const effect = noop.useEffect(() => {
     if (!fetchedConsents.fetchedConsents) {
-      const consents = stackNavigation(16369).fetchConsents();
-      const obj = stackNavigation(16369);
+      const consents = stackNavigation(16370).fetchConsents();
+      const obj = stackNavigation(16370);
     }
-    const harvestStatus = stackNavigation(16372).fetchHarvestStatus();
-    const obj2 = stackNavigation(16372);
+    const harvestStatus = stackNavigation(16373).fetchHarvestStatus();
+    const obj2 = stackNavigation(16373);
   }, []);
   const items8 = [stackNavigation, items1];
   const obj21 = { children: null };
@@ -132,8 +132,8 @@ export default function DataAndPrivacySettings() {
       return stackNavigation.navigate(constants2.CONTENT_AND_SOCIAL);
     },
   };
-  obj22.screen = stackNavigation(16326).SettingsScreen.DATA_AND_PRIVACY;
-  const items9 = [closure_8(items1(16326), obj22), closure_8(items1(16197), { node: memo })];
+  obj22.screen = stackNavigation(16327).SettingsScreen.DATA_AND_PRIVACY;
+  const items9 = [closure_8(items1(16327), obj22), closure_8(items1(16198), { node: memo })];
   obj21.children = items9;
   return closure_10(closure_9, obj21);
 }

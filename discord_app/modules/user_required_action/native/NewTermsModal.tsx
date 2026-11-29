@@ -95,7 +95,7 @@ export default function NewTermsModal() {
           const obj3 = { value, done: true };
           return obj3;
         } else {
-          return { value: "HermesInternal", done: null };
+          return { value: "JSON", done: "JSON" };
         }
       } else {
         try {
@@ -127,7 +127,7 @@ export default function NewTermsModal() {
             closure_128_0 = value;
             closure_129_1(closure_128_0);
             c3 = 3;
-            return { value: "HermesInternal", done: null };
+            return { value: "JSON", done: "JSON" };
           }
         } catch (tmp15) {
           c3 = tmp;
@@ -219,10 +219,10 @@ export default function NewTermsModal() {
     obj21.onPress = handleMoreActions;
     const intl9 = tmp6(1112).intl;
     obj21.accessibilityLabel = intl9.string(tmp6(1112).t["UKOtz+"]);
-    items2[2] = closure_12(tmp2(12547), obj21);
+    items2[2] = closure_12(tmp2(12548), obj21);
     obj3.children = items2;
     tmp10 = closure_13(closure_6, obj3);
-    const tmp2Result = tmp2(12547);
+    const tmp2Result = tmp2(12548);
   }
   return tmp10;
 }

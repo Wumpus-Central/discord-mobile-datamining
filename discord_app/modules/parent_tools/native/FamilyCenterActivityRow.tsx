@@ -65,7 +65,7 @@ const memoResult = noop.memo((action) => {
     const obj4 = {
       avatarStyle: tmp.avatar,
       user: stateFromStores,
-      guildId: "HermesInternal",
+      guildId: "JSON",
       disablePlaceholder: null,
       avatarDecoration: stateFromStores.avatarDecoration,
     };

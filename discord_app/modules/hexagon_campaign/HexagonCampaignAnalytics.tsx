@@ -28,7 +28,7 @@ let closure_8 = async function _trackHexagonCampaignContentClicked(arg0) {
     obj5.properties = value;
     obj5.sourceQuestContent = closure_132_2;
     trackAdContentEvent(obj5);
-    await "HermesInternal";
+    await "JSON";
     closure_4 = tmp2;
     content = content.content;
     closure_132_0 = content;
@@ -37,7 +37,7 @@ let closure_8 = async function _trackHexagonCampaignContentClicked(arg0) {
       sourceQuestContent = content;
     }
     closure_132_2 = sourceQuestContent;
-    return "Path";
+    return "formatToPlainString";
   })();
   iter.next();
   return iter;

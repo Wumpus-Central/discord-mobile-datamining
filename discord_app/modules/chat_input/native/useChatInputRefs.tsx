@@ -393,7 +393,7 @@ export default function useChatInputRefs(chatInputProps) {
                   const merged = Object.assign(ref.current);
                   obj4.chatInputRef = chatInputRef;
                   obj2.params = obj4;
-                  const result = threadCreationCallback(12439).chatInputSendApplicationCommand(obj2);
+                  const result = threadCreationCallback(12440).chatInputSendApplicationCommand(obj2);
                 },
               );
             }
@@ -418,8 +418,8 @@ export default function useChatInputRefs(chatInputProps) {
                     tmp8 = chatInputRef;
                     obj3.chatInputRef = chatInputRef;
                     obj2.params = obj3;
-                    const result = chatInputProps(12439).chatInputHandleSendText(obj2);
-                    const obj = chatInputProps(12439);
+                    const result = chatInputProps(12440).chatInputHandleSendText(obj2);
+                    const obj = chatInputProps(12440);
                   }
                   const keyboardType = chatInputProps(5230).getKeyboardType();
                   if (keyboardType === chatInputProps(1627).KeyboardTypes.SYSTEM) {

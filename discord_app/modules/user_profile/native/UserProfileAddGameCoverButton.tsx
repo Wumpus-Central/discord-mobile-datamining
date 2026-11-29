@@ -8,8 +8,8 @@ const jsx = fn(21).jsx;
 const createStyles = fn(5043);
 const obj2 = {
   button: {
-    aspectRatio: fn(14565).GAME_COVER_ASPECT_RATIO,
-    borderRadius: fn(14565).GAME_COVER_BORDER_RADIUS,
+    aspectRatio: fn(14566).GAME_COVER_ASPECT_RATIO,
+    borderRadius: fn(14566).GAME_COVER_BORDER_RADIUS,
     backgroundColor: nativeDefault.colors.BACKGROUND_MOD_SUBTLE,
     alignItems: "center",
     justifyContent: "center",

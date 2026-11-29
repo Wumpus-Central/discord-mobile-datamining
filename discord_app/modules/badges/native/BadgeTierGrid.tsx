@@ -67,8 +67,8 @@ export default function BadgeTierGrid(badge) {
   if (tiers == null) {
     tiers = [];
   }
-  const tmp9 = isViewingOtherUser(9774);
-  obj4.children = isViewingOtherUser(9774)(tiers, 3).map((arr) =>
+  const tmp9 = isViewingOtherUser(9775);
+  obj4.children = isViewingOtherUser(9775)(tiers, 3).map((arr) =>
     React4(
       View,
       {
@@ -84,7 +84,7 @@ export default function BadgeTierGrid(badge) {
           if (complex_icon_static_url == null) {
             complex_icon_static_url = owned.complex_icon_static_url;
           }
-          const tierRowSubtitle = badge(9871).getTierRowSubtitle({
+          const tierRowSubtitle = badge(9872).getTierRowSubtitle({
             tier: owned,
             isUnlocked: owned,
             isViewingOtherUser,
@@ -110,8 +110,8 @@ export default function BadgeTierGrid(badge) {
             }
             items1[1] = dimmedIcon;
             obj4.style = items1;
-            tmp9Result = closure_2_4(isViewingOtherUser(9857), obj4);
-            const tmp11 = isViewingOtherUser(9857);
+            tmp9Result = closure_2_4(isViewingOtherUser(9858), obj4);
+            const tmp11 = isViewingOtherUser(9858);
           }
           const items2 = [tmp9Result, ,];
           let tmp13Result = null != owned.name;

@@ -1020,7 +1020,7 @@ prototype["getStats"] = function getStats() {
         const obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "HermesInternal", done: null };
+        return { value: "JSON", done: "JSON" };
       }
     } else {
       try {
@@ -2013,7 +2013,7 @@ prototype["setStreamParameters"] = function setStreamParameters(arg0) {
         const _Error = Error;
         const error = new Error("Invalid rid");
         iter(error);
-        return { v: "top" };
+        return { v: "isArray" };
       } else {
         items = [];
         if (!_modDef5933(self.videoStreamParameters[findIndexResult], closure_1[findIndexResult])) {

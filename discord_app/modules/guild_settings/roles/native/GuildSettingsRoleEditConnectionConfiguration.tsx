@@ -35,7 +35,7 @@ function Header(arg0) {
     application2 = integration.application;
   }
   if (null != application2) {
-    const obj2 = { size: native.AvatarSizes.XSMALL, user: null, guildId: "Array" };
+    const obj2 = { size: native.AvatarSizes.XSMALL, user: null, guildId: "t" };
     let bot;
     if (integration != null) {
       const application = integration.application;
@@ -56,7 +56,7 @@ function Header(arg0) {
       }
       let tmp11;
       if (null != bot1) {
-        const obj3 = { size: native.AvatarSizes.XSMALL, user: getOrFetchApplicationBatched.bot, guildId: "Array" };
+        const obj3 = { size: native.AvatarSizes.XSMALL, user: getOrFetchApplicationBatched.bot, guildId: "t" };
         tmp11 = application_id(native.Avatar, obj3);
       }
       let name1;
@@ -187,7 +187,7 @@ function NumericalConfigRule(existingPendingConfiguration) {
   if (num == null) {
     num = -1;
   }
-  const realizedOperatorForResult = metadataField(20135).realizedOperatorFor(existingPendingConfiguration.operator);
+  const realizedOperatorForResult = metadataField(20144).realizedOperatorFor(existingPendingConfiguration.operator);
   c7 = realizedOperatorForResult;
   value = undefined;
   if (existingPendingConfiguration != null) {
@@ -195,9 +195,9 @@ function NumericalConfigRule(existingPendingConfiguration) {
       value = iter.value;
     }
   }
-  let obj = metadataField(20135);
-  const tmpResult = metadataField(20135);
-  str1 = metadataField(20135).displayedValueFor(value, realizedOperatorForResult).toString();
+  let obj = metadataField(20144);
+  const tmpResult = metadataField(20144);
+  str1 = metadataField(20144).displayedValueFor(value, realizedOperatorForResult).toString();
   let mapped = noop;
   [value] = noop.useState(str1);
   closure_10 = tmp9;
@@ -330,7 +330,7 @@ function NumericalConfigRule(existingPendingConfiguration) {
     };
     return onInputValueChange(metadataField(7549).TableSwitchRow, obj8, metadataField);
   }
-  const str = metadataField(20135).displayedValueFor(value, realizedOperatorForResult);
+  const str = metadataField(20144).displayedValueFor(value, realizedOperatorForResult);
 }
 function BlueskyMetadataRules(arg0) {
   ({ configMetadataMap, onConfigurationChange, locked } = arg0);
@@ -989,7 +989,7 @@ export default function GuildSettingsRoleEditConnectionConfiguration(configurati
       const obj2 = { hasIcons: true, children: null };
       const obj3 = {
         platform: null,
-        integration: "a",
+        integration: "Array",
         applicationId,
         onRemove() {
           return onConfigurationChange(null, configurationItems[0].index);

@@ -533,7 +533,7 @@ export default function ConjureImageOptions(projectId) {
           const obj2 = { value, done: true };
           return obj2;
         } else {
-          return { value: "HermesInternal", done: null };
+          return { value: "JSON", done: "JSON" };
         }
       } else {
         try {
@@ -552,7 +552,7 @@ export default function ConjureImageOptions(projectId) {
               closure_128_1 = undefined;
               dependencyMap = 1;
               c3 = 1;
-              const obj5 = { value: tmp2(18826).pickConjurePhotos("photo", 1), done: false };
+              const obj5 = { value: tmp2(18834).pickConjurePhotos("photo", 1), done: false };
               return obj5;
             }
           } else if (arg0 === 1) {
@@ -566,11 +566,11 @@ export default function ConjureImageOptions(projectId) {
             closure_128_0 = value;
             closure_128_1 = own(closure_128_0, 1)[0];
             if (null != closure_128_1) {
-              closure_129_4.onUpload(tmp2(18826).uploadConjurePickedFile(closure_129_0, closure_128_1));
-              const obj = tmp2(18826);
+              closure_129_4.onUpload(tmp2(18834).uploadConjurePickedFile(closure_129_0, closure_128_1));
+              const obj = tmp2(18834);
             }
             c3 = 3;
-            return { value: "HermesInternal", done: null };
+            return { value: "JSON", done: "JSON" };
           }
         } catch (tmp16) {
           c3 = tmp;

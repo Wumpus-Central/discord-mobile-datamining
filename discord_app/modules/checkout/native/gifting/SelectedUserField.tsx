@@ -114,7 +114,7 @@ export default function SelectedUserField(onPress) {
   ];
   if (null != selectedUser) {
     const obj6 = { style: tmp.userPill, children: null };
-    const obj7 = { user: selectedUser, guildId: "Array", size: native.AvatarSizes.XSMALL_20 };
+    const obj7 = { user: selectedUser, guildId: "t", size: native.AvatarSizes.XSMALL_20 };
     const items2 = [hasOwnProperty(native.Avatar, obj7)];
     const obj8 = {
       variant: "body-md/medium",

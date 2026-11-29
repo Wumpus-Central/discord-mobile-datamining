@@ -145,7 +145,7 @@ export function MediaModalOverlayHeader(arg0) {
           obj.accessibilityLabel = intl.string(_undefined(1112).t.PdRCRg);
           const tmp4 = _undefined2(8699);
           if (obj2.isAndroid()) {
-            let tmp2Result = closure_1_6(_undefined(14139).MoreVerticalIcon, {
+            let tmp2Result = closure_1_6(_undefined(14140).MoreVerticalIcon, {
               size: "md",
               color: "interactive-text-active",
             });
