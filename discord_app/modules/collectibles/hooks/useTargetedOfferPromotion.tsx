@@ -2,7 +2,7 @@
 
 // Module 11249 (useTargetedOfferPromotion)
 import Constants from "Constants" /* 1071 */;
-import StorefrontTypes from "StorefrontTypes" /* 7595 */;
+import StorefrontTypes from "StorefrontTypes" /* 7596 */;
 import usePromotionForApplicationDefault from "usePromotionForApplication" /* 11250 */;
 import CollectiblesTargetedOfferPromotionUtils from "CollectiblesTargetedOfferPromotionUtils" /* 11251 */;
 import CollectiblesPricingPromotionUtils from "CollectiblesPricingPromotionUtils" /* 11252 */;

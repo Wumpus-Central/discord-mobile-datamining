@@ -3,17 +3,17 @@
 // Module 11769 (NewChannelFollower)
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1112 */;
-import asyncRequireImpl from "asyncRequireImpl" /* 2120 */;
-import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5257 */;
+import asyncRequireImpl from "asyncRequireImpl" /* 2121 */;
+import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5258 */;
 import openChannelPickerDefault from "openChannelPicker" /* 11772 */;
 import ChannelFollowerActionCreatorsDefault from "ChannelFollowerActionCreators" /* 11775 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
-import ChannelStore from "ChannelStore" /* 4892 */;
-import GuildChannelStore from "GuildChannelStore" /* 4973 */;
-import GuildStore from "GuildStore" /* 4914 */;
-import PermissionStore from "PermissionStore" /* 4975 */;
-import SortedGuildStore from "SortedGuildStore" /* 6164 */;
+import ChannelStore from "ChannelStore" /* 4893 */;
+import GuildChannelStore from "GuildChannelStore" /* 4974 */;
+import GuildStore from "GuildStore" /* 4915 */;
+import PermissionStore from "PermissionStore" /* 4976 */;
+import SortedGuildStore from "SortedGuildStore" /* 6165 */;
 
 const require = globalThis.__r;
 
@@ -28,13 +28,13 @@ function canFollowIntoChannel(channel) {
 }
 get_ActivityIndicator = fn(17);
 ({ View: hasOwnProperty, StyleSheet } = get_ActivityIndicator);
-fn(4896).GUILD_FOLLOW_DESTINATION_CHANNEL_TYPES;
-let closure_9 = fn(4973).GUILD_SELECTABLE_CHANNELS_KEY;
+fn(4897).GUILD_FOLLOW_DESTINATION_CHANNEL_TYPES;
+let closure_9 = fn(4974).GUILD_SELECTABLE_CHANNELS_KEY;
 const Constants = fn(1071);
 ({ AbortCodes: map1, Permissions: closure_14 } = Constants);
 const jsxProd = fn(21);
 ({ jsx: closure_15, jsxs: closure_16 } = jsxProd);
-const createStyles = fn(5043);
+const createStyles = fn(5044);
 let obj2 = { container: { flex: 1, flexDirection: "column", alignItems: "stretch", paddingHorizontal: 16, paddingVertical: 24 }, header: { flex: 1, flexDirection: "row", justifyContent: "center", alignItems: "center", height: 96 }, headerBackground: null, headerContent: null, headerGuildIcon: null, headerChannelContainer: null, headerChannel: null, headerChannelIcon: null, headerChannelName: null, ctaHeader: null, ctaSubhead: null, channelIcon: null };
 let obj3 = {};
 const merged = Object.assign(StyleSheet.absoluteFillObject);
@@ -180,8 +180,8 @@ export default function NewChannelFollower(targetChannelId) {
     obj2.onClose = function onClose() {
       closure_1_4(targetGuildId, targetChannelId);
     };
-    obj.openLazy(asyncRequireImpl(8500, dependencyMap.paths), "NewChannelFollowerGuildPicker", obj2);
-    const tmp = asyncRequireImpl(8500, dependencyMap.paths);
+    obj.openLazy(asyncRequireImpl(8501, dependencyMap.paths), "NewChannelFollowerGuildPicker", obj2);
+    const tmp = asyncRequireImpl(8501, dependencyMap.paths);
   };
   obj16.children = closure_15(require("TableRow").TableRow, obj17);
   const items8 = [closure_15(require("TableRowGroup").TableRowGroup, obj16), ];

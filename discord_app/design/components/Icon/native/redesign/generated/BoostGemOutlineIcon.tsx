@@ -2,7 +2,7 @@
 
 // Module 20031 (BoostGemOutlineIcon)
 import nativeDefault from "native" /* 575 */;
-import BaseIconImage from "BaseIconImage" /* 5729 */;
+import BaseIconImage from "BaseIconImage" /* 5730 */;
 import _mod20032 from "module_20032" /* 20032 */;
 import noop from "module_19" /* 19 */;
 

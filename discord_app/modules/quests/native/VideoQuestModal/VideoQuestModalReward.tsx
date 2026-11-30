@@ -9,7 +9,7 @@ import noop from "module_19" /* 19 */;
 require = fn;
 const jsxProd = fn(21);
 ({ jsx: closure_4, jsxs: hasOwnProperty } = jsxProd);
-const createStyles = fn(5043);
+const createStyles = fn(5044);
 let closure_6 = createStyles.createStyles({ questName: { textAlign: "center" } });
 let size = fn(2);
 let result = size.fileFinishedImporting("modules/quests/native/VideoQuestModal/VideoQuestModalReward.tsx");
@@ -44,18 +44,18 @@ export default noop.memo(function VideoQuestModalReward(style) {
     const intl = tmp3(1112).intl;
     const obj7 = { questName: quest.config.messages.questName };
     obj6.children = intl.formatToPlainString(tmp3(1112).t.EAYZAr, obj7);
-    tmp = closure_4(tmp3(5634).Text, obj6);
+    tmp = closure_4(tmp3(5635).Text, obj6);
   }
   const items2 = [tmp, ];
   if (tmp9Result) {
     const obj8 = { variant: "heading-xs/medium", color: "text-subtle", children: null };
     const intl2 = tmp3(1112).intl;
     obj8.children = intl2.string(tmp3(1112).t["1Wvve2"]);
-    tmp9Result = closure_4(tmp3(5634).Text, obj8);
+    tmp9Result = closure_4(tmp3(5635).Text, obj8);
   }
   items2[1] = tmp9Result;
   obj5.children = items2;
-  items1[1] = closure_5(quest(6115).Stack, obj5);
+  items1[1] = closure_5(quest(6116).Stack, obj5);
   obj3.children = items1;
-  return closure_5(quest(6115).Stack, obj3);
+  return closure_5(quest(6116).Stack, obj3);
 });

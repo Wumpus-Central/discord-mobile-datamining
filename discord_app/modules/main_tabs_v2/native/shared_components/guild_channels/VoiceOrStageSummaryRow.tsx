@@ -2,8 +2,8 @@
 
 // Module 18994 (guild_channels/VoiceOrStageSummaryRow)
 import nativeDefault from "native" /* 575 */;
-import native from "native" /* 1186 */;
-import Text_Text from "Text/Text" /* 5634 */;
+import native from "native" /* 1187 */;
+import Text_Text from "Text/Text" /* 5635 */;
 import noop from "module_19" /* 19 */;
 
 const require = globalThis.__r;
@@ -12,7 +12,7 @@ require = fn;
 const View = fn(17).View;
 const jsxProd = fn(21);
 ({ jsx: closure_4, jsxs: hasOwnProperty } = jsxProd);
-const createStyles = fn(5043);
+const createStyles = fn(5044);
 let closure_6 = createStyles.createStyles((height) => {
   const obj = { container: { flexDirection: "row", alignItems: "center", marginLeft: -2 }, overflowCircle: null, wrapper: null, badge: null, audienceBadge: null };
   const size = { backgroundColor: nativeDefault.colors.BACKGROUND_MOD_STRONG, borderRadius: nativeDefault.radii.round, display: "flex", flexDirection: "row", alignItems: "center", justifyContent: "center", height, width: height };

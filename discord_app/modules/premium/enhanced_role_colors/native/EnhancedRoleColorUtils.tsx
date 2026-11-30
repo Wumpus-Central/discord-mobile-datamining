@@ -2,11 +2,11 @@
 
 // Module 9080 (enhanced_role_colors/EnhancedRoleColorUtils)
 import _modDef671 from "module_671" /* 671 */;
-import GlobalUtils from "GlobalUtils" /* 1255 */;
-import useHasEnhancedRoleColors from "useHasEnhancedRoleColors" /* 7077 */;
+import GlobalUtils from "GlobalUtils" /* 1256 */;
+import useHasEnhancedRoleColors from "useHasEnhancedRoleColors" /* 7078 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
-import ThemeStore from "ThemeStore" /* 1191 */;
+import ThemeStore from "ThemeStore" /* 1192 */;
 
 const useHasEnhancedRoleColorsDefault = useHasEnhancedRoleColors;
 

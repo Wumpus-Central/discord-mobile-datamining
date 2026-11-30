@@ -3,7 +3,7 @@
 // Module 19981 (ExemptRolesActionSheet)
 import RoleNameDefault from "RoleName" /* 12499 */;
 import noop from "module_19" /* 19 */;
-import GuildRoleStore from "GuildRoleStore" /* 4949 */;
+import GuildRoleStore from "GuildRoleStore" /* 4950 */;
 
 const require = fn;
 function renderRoleName(role) {
@@ -15,7 +15,7 @@ function getRoleId(id) {
 function getRoleName(name) {
   return name.name;
 }
-const isEveryoneRole = fn(4950).isEveryoneRole;
+const isEveryoneRole = fn(4951).isEveryoneRole;
 const jsx = fn(21).jsx;
 const size = fn(2);
 const result = size.fileFinishedImporting("modules/guild_automod/native/components/ExemptRolesActionSheet.tsx");

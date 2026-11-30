@@ -1,7 +1,7 @@
 // === Module 18911: ConjurePerfTraceFormat ===
 
 // Module 18911 (ConjurePerfTraceFormat)
-import ConjurePerfTraceLayout from "ConjurePerfTraceLayout" /* 7717 */;
+import ConjurePerfTraceLayout from "ConjurePerfTraceLayout" /* 7718 */;
 import ConjureTimeFormat from "ConjureTimeFormat" /* 18912 */;
 import _slicedToArray from "module_32" /* 32 */;
 

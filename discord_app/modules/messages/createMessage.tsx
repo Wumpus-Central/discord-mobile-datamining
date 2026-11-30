@@ -3,12 +3,12 @@
 // Module 10098 (createMessage)
 import _modDef38 from "module_38" /* 38 */;
 import createNonce from "createNonce" /* 10072 */;
-import ReferencedMessageStore from "ReferencedMessageStore" /* 8302 */;
-import UserRecord from "UserRecord" /* 1406 */;
-import UserStore from "UserStore" /* 1387 */;
+import ReferencedMessageStore from "ReferencedMessageStore" /* 8303 */;
+import UserRecord from "UserRecord" /* 1407 */;
+import UserStore from "UserStore" /* 1388 */;
 
 require = fn;
-const ReferencedMessageState = fn(8302).ReferencedMessageState;
+const ReferencedMessageState = fn(8303).ReferencedMessageState;
 const Constants = fn(1071);
 ({ MessageStates: metroImportDefault, MessageTypes: closure_8, LOCAL_BOT_ID: closure_9, NON_USER_BOT_DISCRIMINATOR: closure_10, MessageFlags: closure_11 } = Constants);
 const size = fn(2);

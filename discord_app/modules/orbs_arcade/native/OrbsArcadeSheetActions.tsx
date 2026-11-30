@@ -1,7 +1,7 @@
 // === Module 16663: OrbsArcadeSheetActions ===
 
 // Module 16663 (OrbsArcadeSheetActions)
-import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5257 */;
+import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5258 */;
 import OrbsArcadeRewardUtils from "OrbsArcadeRewardUtils" /* 16644 */;
 import openOrbsArcadeSheets from "openOrbsArcadeSheets" /* 16654 */;
 import OrbsArcadeClaimRewardButtonDefault from "OrbsArcadeClaimRewardButton" /* 16664 */;
@@ -12,7 +12,7 @@ import OrbsArcadeStore from "OrbsArcadeStore" /* 16643 */;
 require = fn;
 const jsxProd = fn(21);
 ({ jsx: closure_4, jsxs: hasOwnProperty } = jsxProd);
-const createStyles = fn(5043);
+const createStyles = fn(5044);
 let closure_6 = createStyles.createStyles({ buttonGroup: { paddingVertical: 0 } });
 let obj2 = { PLAY: "PLAY", CLAIM: "CLAIM" };
 let obj3 = { CLOSE: "CLOSE", HOW_TO_PLAY: "HOW_TO_PLAY" };
@@ -74,7 +74,7 @@ export default function OrbsArcadeSheetActions(game) {
       let tmp19 = null;
       if (null != tmp7) {
         ({ text: obj6.text, onPress: obj6.onPress } = tmp7);
-        tmp19 = closure_4(tmp10(5641).Button, { grow: true, size: "lg", variant: "secondary", text: null, onPress: null });
+        tmp19 = closure_4(tmp10(5642).Button, { grow: true, size: "lg", variant: "secondary", text: null, onPress: null });
         const obj5 = { grow: true, size: "lg", variant: "secondary", text: null, onPress: null };
       }
       items3[1] = tmp19;

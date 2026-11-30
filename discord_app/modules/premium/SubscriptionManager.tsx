@@ -2,14 +2,14 @@
 
 // Module 19902 (SubscriptionManager)
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
-import UserStore from "UserStore" /* 1387 */;
-import BillingInfoStore from "BillingInfoStore" /* 2175 */;
-import SubscriptionStore from "SubscriptionStore" /* 2179 */;
-import EntitlementStore from "EntitlementStore" /* 6359 */;
-import AutomaticLifecycleManager from "AutomaticLifecycleManager" /* 7475 */;
+import UserStore from "UserStore" /* 1388 */;
+import BillingInfoStore from "BillingInfoStore" /* 2176 */;
+import SubscriptionStore from "SubscriptionStore" /* 2180 */;
+import EntitlementStore from "EntitlementStore" /* 6360 */;
+import AutomaticLifecycleManager from "AutomaticLifecycleManager" /* 7476 */;
 
 let require = fn;
-const PremiumConstants = fn(1389);
+const PremiumConstants = fn(1390);
 ({ PREMIUM_SUBSCRIPTION_APPLICATION: metroImportDefault, PremiumTypes: closure_8 } = PremiumConstants);
 const prototype = function SubscriptionManager() {
   let applyArgumentsResult = HermesBuiltin.applyArguments(new.target, new.target);
@@ -57,7 +57,7 @@ const prototype = function SubscriptionManager() {
               if (!isSubscriptionFetching) {
                 c2 = 1;
                 currentUser = 1;
-                const obj6 = { value: tmp2(5806).fetchSubscriptions(), done: false };
+                const obj6 = { value: tmp2(5807).fetchSubscriptions(), done: false };
                 return obj6;
               }
             }
@@ -94,7 +94,7 @@ const prototype = function SubscriptionManager() {
         if (!hasItem) {
           c2 = 2;
           currentUser = 1;
-          const obj8 = { value: tmp2(6363).fetchUserEntitlementsForApplication(closure_1_7), done: false };
+          const obj8 = { value: tmp2(6364).fetchUserEntitlementsForApplication(closure_1_7), done: false };
           return obj8;
         }
       } catch (tmp22) {
@@ -213,7 +213,7 @@ const prototype = function SubscriptionManager() {
             applyArgumentsResult = tmp4;
             dependencyMap = 1;
             c2 = 1;
-            const obj6 = { value: applyArgumentsResult(5806).fetchIpCountryCode(), done: false };
+            const obj6 = { value: applyArgumentsResult(5807).fetchIpCountryCode(), done: false };
             return obj6;
           }
         } else {
@@ -228,7 +228,7 @@ const prototype = function SubscriptionManager() {
             } else if (null != ipCountryCode.ipCountryCode) {
               dependencyMap = 2;
               c2 = 1;
-              const obj8 = { value: applyArgumentsResult(5806).fetchPaymentSources(), done: false };
+              const obj8 = { value: applyArgumentsResult(5807).fetchPaymentSources(), done: false };
               return obj8;
             }
           } else if (arg0 === 1) {

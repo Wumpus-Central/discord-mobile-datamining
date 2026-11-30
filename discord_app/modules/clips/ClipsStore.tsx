@@ -1,17 +1,17 @@
-// === Module 2139: ClipsStore ===
+// === Module 2140: ClipsStore ===
 
-// Module 2139 (ClipsStore)
+// Module 2140 (ClipsStore)
 import initializeDefault from "initialize" /* 504 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
-import FlagUtils from "FlagUtils" /* 1405 */;
-import DiscordNativeDefault from "DiscordNative" /* 4854 */;
+import FlagUtils from "FlagUtils" /* 1406 */;
+import DiscordNativeDefault from "DiscordNative" /* 4855 */;
 import ClipsDefaultSettingsUtils from "ClipsDefaultSettingsUtils" /* 15492 */;
 import clipPOVOverlap from "clipPOVOverlap" /* 15494 */;
 import DistributedClipsExperimentDefault from "DistributedClipsExperiment" /* 15496 */;
 import AutoclippingDefaultOverrideExperiment2 from "AutoclippingDefaultOverrideExperiment" /* 15497 */;
 import _slicedToArray from "module_32" /* 32 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
-import RunningGameStore from "RunningGameStore" /* 2140 */;
+import RunningGameStore from "RunningGameStore" /* 2141 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
 
 require = fn;
@@ -283,11 +283,11 @@ function trackClipMessage(message) {
   }
   obj = DistributedClipsExperimentDefault;
 }
-const ClipsConstants = fn(8131);
+const ClipsConstants = fn(8132);
 ({ CLIPS_HARDWARE_CLASSIFICATION_VERSION: metroImportDefault, ClipSaveTypes: closure_8, ClipsUserEducationType: closure_9, ClipsLogger: closure_10, MAX_SIMULTANEOUS_SAVE_CLIP_OPERATIONS: closure_11, ClipsHardwareClassification: closure_12, ClipsSaveNoOpReason: map1, ClipsEnabledSettingsSource: closure_14, ClipsLengthSettings, DEFAULT_CLIPS_BITRATE_PERCENT } = ClipsConstants);
 const Constants = fn(1071);
 ({ MessageAttachmentFlags: closure_15, MessageReferenceTypes: closure_16, VoiceFlags: closure_17 } = Constants);
-const StreamSettingsConstants = fn(5943);
+const StreamSettingsConstants = fn(5944);
 const ApplicationStreamFPS = StreamSettingsConstants.ApplicationStreamFPS;
 let c19 = "default";
 let c20 = "Discord Clips";

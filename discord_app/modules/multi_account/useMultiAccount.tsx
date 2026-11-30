@@ -4,7 +4,7 @@
 import initialize from "initialize" /* 504 */;
 import MultiAccountActionCreatorsAll from "MultiAccountActionCreators" /* 13397 */;
 import noop from "module_19" /* 19 */;
-import UserStore from "UserStore" /* 1387 */;
+import UserStore from "UserStore" /* 1388 */;
 import MultiAccountStore from "MultiAccountStore" /* 13394 */;
 
 require = fn;

@@ -2,8 +2,8 @@
 
 // Module 16212 (SettingSearchBar)
 import nativeDefault from "native" /* 575 */;
-import KeyboardManagerUtils from "KeyboardManagerUtils" /* 2019 */;
-import Search_SearchBar from "Search/SearchBar" /* 7406 */;
+import KeyboardManagerUtils from "KeyboardManagerUtils" /* 2020 */;
+import Search_SearchBar from "Search/SearchBar" /* 7407 */;
 import Tracking from "Tracking" /* 16206 */;
 import noop from "module_19" /* 19 */;
 import UserSettingSearchStore from "UserSettingSearchStore" /* 16200 */;
@@ -11,7 +11,7 @@ import UserSettingSearchStore from "UserSettingSearchStore" /* 16200 */;
 require = fn;
 const View = fn(17).View;
 const jsx = fn(21).jsx;
-const createStyles = fn(5043);
+const createStyles = fn(5044);
 const obj2 = { container: { marginTop: nativeDefault.modules.mobile.SETTINGS_PADDING_TOP } };
 let closure_6 = createStyles.createStyles(obj2);
 const size = fn(2);

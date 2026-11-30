@@ -2,7 +2,7 @@
 
 // Module 14189 (OpenCriticRatingCircle)
 import jsxProd from "jsxProd" /* 21 */;
-import inlineStyles from "inlineStyles" /* 7946 */;
+import inlineStyles from "inlineStyles" /* 7947 */;
 import size from "module_2" /* 2 */;
 
 const inlineStylesDefault = inlineStyles;

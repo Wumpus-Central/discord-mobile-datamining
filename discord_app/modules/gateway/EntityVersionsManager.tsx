@@ -5,14 +5,14 @@ import LoggerDefault from "Logger" /* 3 */;
 import SnowflakeUtilsDefault from "SnowflakeUtils" /* 11 */;
 import initializeDefault from "initialize" /* 504 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
-import GuildsRequiringDeletedIdsSyncDefault from "GuildsRequiringDeletedIdsSync" /* 8315 */;
-import EmojiStore from "EmojiStore" /* 6883 */;
-import StickersStore from "StickersStore" /* 6927 */;
-import ChannelStore from "ChannelStore" /* 4892 */;
-import GuildRoleStore from "GuildRoleStore" /* 4949 */;
-import GuildStore from "GuildStore" /* 4914 */;
-import GatewayConnectionStore from "GatewayConnectionStore" /* 5849 */;
-import AutomaticLifecycleManager from "AutomaticLifecycleManager" /* 7475 */;
+import GuildsRequiringDeletedIdsSyncDefault from "GuildsRequiringDeletedIdsSync" /* 8316 */;
+import EmojiStore from "EmojiStore" /* 6884 */;
+import StickersStore from "StickersStore" /* 6928 */;
+import ChannelStore from "ChannelStore" /* 4893 */;
+import GuildRoleStore from "GuildRoleStore" /* 4950 */;
+import GuildStore from "GuildStore" /* 4915 */;
+import GatewayConnectionStore from "GatewayConnectionStore" /* 5850 */;
+import AutomaticLifecycleManager from "AutomaticLifecycleManager" /* 7476 */;
 
 function handleDeletedEntityIds(guild_id) {
   importDefault = guild_id;
@@ -99,20 +99,20 @@ function handleConnectionOpen() {
         closure_2_8.fileOnly("requesting deleted guild entities (id: " + closure_0 + ", name: " + name + ")");
         const keys = Object.keys(mutableBasicGuildChannelsForGuild.getMutableBasicGuildChannelsForGuild(closure_0));
         const sorted = keys.sort();
-        const obj2 = closure_2_0(1251);
-        const str = closure_2_0(1251).v3(sorted.join(","));
+        const obj2 = closure_2_0(1252);
+        const str = closure_2_0(1252).v3(sorted.join(","));
         sortedRoles = sortedRoles.getSortedRoles(closure_0);
         const mapped = sortedRoles.map((id) => id.id);
-        const str1 = closure_2_0(1251).v3(sorted.join(",")).toString();
+        const str1 = closure_2_0(1252).v3(sorted.join(",")).toString();
         const sorted1 = mapped.sort();
-        const obj5 = closure_2_0(1251);
-        const str2 = closure_2_0(1251).v3(sorted1.join(","));
+        const obj5 = closure_2_0(1252);
+        const str2 = closure_2_0(1252).v3(sorted1.join(","));
         guildEmoji = guildEmoji.getGuildEmoji(closure_0);
         const mapped1 = guildEmoji.map((id) => id.id);
-        const str5 = closure_2_0(1251).v3(sorted1.join(",")).toString();
+        const str5 = closure_2_0(1252).v3(sorted1.join(",")).toString();
         const sorted2 = mapped1.sort();
-        const obj8 = closure_2_0(1251);
-        const str3 = closure_2_0(1251).v3(sorted2.join(","));
+        const obj8 = closure_2_0(1252);
+        const str3 = closure_2_0(1252).v3(sorted2.join(","));
         stickersByGuildId = stickersByGuildId.getStickersByGuildId(closure_0);
         let mapped2;
         if (stickersByGuildId != null) {
@@ -121,13 +121,13 @@ function handleConnectionOpen() {
         if (mapped2 == null) {
           mapped2 = [];
         }
-        const str6 = closure_2_0(1251).v3(sorted2.join(",")).toString();
+        const str6 = closure_2_0(1252).v3(sorted2.join(",")).toString();
         const sorted3 = mapped2.sort();
-        const tmp5Result = closure_2_0(1251);
-        const str4 = closure_2_0(1251).v3(sorted3.join(","));
+        const tmp5Result = closure_2_0(1252);
+        const str4 = closure_2_0(1252).v3(sorted3.join(","));
         socket = socket.getSocket();
-        const deletedEntityIdsNotMatchingHash = socket.getDeletedEntityIdsNotMatchingHash(closure_0, str1, str5, str6, closure_2_0(1251).v3(sorted3.join(",")).toString());
-        const str7 = closure_2_0(1251).v3(sorted3.join(",")).toString();
+        const deletedEntityIdsNotMatchingHash = socket.getDeletedEntityIdsNotMatchingHash(closure_0, str1, str5, str6, closure_2_0(1252).v3(sorted3.join(",")).toString());
+        const str7 = closure_2_0(1252).v3(sorted3.join(",")).toString();
       }, Math.ceil(2000 * Math.random()));
     });
   });
@@ -148,20 +148,20 @@ function handleGuildCreate(guild) {
       closure_2_8.fileOnly("requesting deleted guild entities (id: " + closure_0 + ", name: " + name + ")");
       const keys = Object.keys(mutableBasicGuildChannelsForGuild.getMutableBasicGuildChannelsForGuild(closure_0));
       const sorted = keys.sort();
-      const obj2 = closure_2_0(1251);
-      const str = closure_2_0(1251).v3(sorted.join(","));
+      const obj2 = closure_2_0(1252);
+      const str = closure_2_0(1252).v3(sorted.join(","));
       sortedRoles = sortedRoles.getSortedRoles(closure_0);
       const mapped = sortedRoles.map((id) => id.id);
-      const str1 = closure_2_0(1251).v3(sorted.join(",")).toString();
+      const str1 = closure_2_0(1252).v3(sorted.join(",")).toString();
       const sorted1 = mapped.sort();
-      const obj5 = closure_2_0(1251);
-      const str2 = closure_2_0(1251).v3(sorted1.join(","));
+      const obj5 = closure_2_0(1252);
+      const str2 = closure_2_0(1252).v3(sorted1.join(","));
       guildEmoji = guildEmoji.getGuildEmoji(closure_0);
       const mapped1 = guildEmoji.map((id) => id.id);
-      const str5 = closure_2_0(1251).v3(sorted1.join(",")).toString();
+      const str5 = closure_2_0(1252).v3(sorted1.join(",")).toString();
       const sorted2 = mapped1.sort();
-      const obj8 = closure_2_0(1251);
-      const str3 = closure_2_0(1251).v3(sorted2.join(","));
+      const obj8 = closure_2_0(1252);
+      const str3 = closure_2_0(1252).v3(sorted2.join(","));
       stickersByGuildId = stickersByGuildId.getStickersByGuildId(closure_0);
       let mapped2;
       if (stickersByGuildId != null) {
@@ -170,13 +170,13 @@ function handleGuildCreate(guild) {
       if (mapped2 == null) {
         mapped2 = [];
       }
-      const str6 = closure_2_0(1251).v3(sorted2.join(",")).toString();
+      const str6 = closure_2_0(1252).v3(sorted2.join(",")).toString();
       const sorted3 = mapped2.sort();
-      const tmp5Result = closure_2_0(1251);
-      const str4 = closure_2_0(1251).v3(sorted3.join(","));
+      const tmp5Result = closure_2_0(1252);
+      const str4 = closure_2_0(1252).v3(sorted3.join(","));
       socket = socket.getSocket();
-      const deletedEntityIdsNotMatchingHash = socket.getDeletedEntityIdsNotMatchingHash(closure_0, str1, str5, str6, closure_2_0(1251).v3(sorted3.join(",")).toString());
-      const str7 = closure_2_0(1251).v3(sorted3.join(",")).toString();
+      const deletedEntityIdsNotMatchingHash = socket.getDeletedEntityIdsNotMatchingHash(closure_0, str1, str5, str6, closure_2_0(1252).v3(sorted3.join(",")).toString());
+      const str7 = closure_2_0(1252).v3(sorted3.join(",")).toString();
     }, Math.ceil(2000 * Math.random()));
   }
 }

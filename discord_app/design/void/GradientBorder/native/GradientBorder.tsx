@@ -2,8 +2,8 @@
 
 // Module 15588 (GradientBorder)
 import nativeDefault from "native" /* 575 */;
-import LinearGradientDefault from "LinearGradient" /* 5598 */;
-import _mod5836 from "module_5836" /* 5836 */;
+import LinearGradientDefault from "LinearGradient" /* 5599 */;
+import _mod5837 from "module_5837" /* 5837 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;

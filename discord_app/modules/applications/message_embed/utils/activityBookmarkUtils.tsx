@@ -1,7 +1,7 @@
-// === Module 8355: activityBookmarkUtils ===
+// === Module 8356: activityBookmarkUtils ===
 
-// Module 8355 (activityBookmarkUtils)
-import URLUtilsDefault from "URLUtils" /* 1380 */;
+// Module 8356 (activityBookmarkUtils)
+import URLUtilsDefault from "URLUtils" /* 1381 */;
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/applications/message_embed/utils/activityBookmarkUtils.tsx");

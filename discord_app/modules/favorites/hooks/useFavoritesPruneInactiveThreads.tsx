@@ -3,8 +3,8 @@
 // Module 18077 (useFavoritesPruneInactiveThreads)
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import noop from "module_19" /* 19 */;
-import GatewayConnectionStore from "GatewayConnectionStore" /* 5849 */;
-import FavoriteStore from "FavoriteStore" /* 4895 */;
+import GatewayConnectionStore from "GatewayConnectionStore" /* 5850 */;
+import FavoriteStore from "FavoriteStore" /* 4896 */;
 
 const require = fn;
 const size = fn(2);

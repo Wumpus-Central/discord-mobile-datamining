@@ -1,8 +1,8 @@
 // === Module 18820: guild_automod/PermissionUtils ===
 
 // Module 18820 (guild_automod/PermissionUtils)
-import GuildStore from "GuildStore" /* 4914 */;
-import PermissionStore from "PermissionStore" /* 4975 */;
+import GuildStore from "GuildStore" /* 4915 */;
+import PermissionStore from "PermissionStore" /* 4976 */;
 
 const require = globalThis.__r;
 

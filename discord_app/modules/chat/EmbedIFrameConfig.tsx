@@ -2,7 +2,7 @@
 
 // Module 14156 (EmbedIFrameConfig)
 import Constants from "Constants" /* 1071 */;
-import URLUtilsDefault from "URLUtils" /* 1380 */;
+import URLUtilsDefault from "URLUtils" /* 1381 */;
 import size from "module_2" /* 2 */;
 
 const obj = { YOUTUBE: "YouTube", TIKTOK: "TikTok", TWITCH: "Twitch" };

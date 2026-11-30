@@ -2,13 +2,13 @@
 
 // Module 13389 (ChatInputNotificationNudge)
 import nativeDefault from "native" /* 575 */;
-import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1256 */;
+import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1257 */;
 import useIsAppDMDefault from "useIsAppDM" /* 13118 */;
 import NotificationPermissionUtil from "NotificationPermissionUtil" /* 13392 */;
 import PushNotificationActionCreators from "PushNotificationActionCreators" /* 13393 */;
 import _slicedToArray from "module_32" /* 32 */;
-import JoinedThreadsStore from "JoinedThreadsStore" /* 4977 */;
-import UserGuildSettingsStore from "UserGuildSettingsStore" /* 6167 */;
+import JoinedThreadsStore from "JoinedThreadsStore" /* 4978 */;
+import UserGuildSettingsStore from "UserGuildSettingsStore" /* 6168 */;
 
 const PostReactionPermissionNudgeExperimentDefault = tmp4(13400);
 require = fn;
@@ -69,12 +69,12 @@ const View = fn(17).View;
 const PermissionPromptType = fn(13390).PermissionPromptType;
 const Constants = fn(1071);
 ({ AnalyticEvents: closure_10, NOOP: closure_11 } = Constants);
-const ContentDismissActionType = fn(4889).ContentDismissActionType;
+const ContentDismissActionType = fn(4890).ContentDismissActionType;
 const NotificationPermissionConstants = fn(13391);
 ({ EventActionLocation: map1, EventActionType: closure_14, NotificationNudgeAnalyticsAction: closure_15, NotificationNudgeSurface: closure_16 } = NotificationPermissionConstants);
 const jsxProd = fn(21);
 ({ jsx: closure_17, jsxs: closure_18 } = jsxProd);
-const createStyles = fn(5043);
+const createStyles = fn(5044);
 let closure_19 = createStyles.createStyles(() => {
   const obj = { container: { display: "flex", flexDirection: "row", padding: nativeDefault.space.PX_12, backgroundColor: nativeDefault.colors.MOBILE_FLOATING_ACCESSORY_BACKGROUND, alignItems: "center", borderTopWidth: nativeDefault.modules.mobile.CHAT_INPUT_FLOATING_ACCESSORY_TOP_BORDER_WIDTH, borderColor: nativeDefault.colors.MOBILE_FLOATING_ACCESSORY_BORDER, borderRadius: nativeDefault.modules.mobile.CHAT_INPUT_FLOATING_BORDER_RADIUS, borderWidth: nativeDefault.modules.mobile.CHAT_INPUT_FLOATING_ACCESSORY_BORDER_WIDTH, marginBottom: nativeDefault.modules.mobile.CHAT_INPUT_FLOATING_ACCESSORY_MARGIN_BOTTOM, gap: 12 }, containerRefreshShadow: null, iconContainer: null, contentContainer: null, ctaButton: null };
   const merged = Object.assign(nativeDefault.shadows.SHADOW_MEDIUM);
@@ -118,7 +118,7 @@ export default function ChatInputNotificationNudge(channel) {
   if (tmp5) {
     prop = null;
     if (shouldShowPushNotificationNudgeByPromptType) {
-      prop = tmp(4876).DismissibleContent.NOTIFICATION_NUDGE_CHAT_BOTTOM_BANNER;
+      prop = tmp(4877).DismissibleContent.NOTIFICATION_NUDGE_CHAT_BOTTOM_BANNER;
     }
   }
   const obj2 = { cooldownDurationMs };
@@ -134,7 +134,7 @@ export default function ChatInputNotificationNudge(channel) {
       if (shouldShowPushNotificationNudgeByPromptType1) {
         prop1 = null;
         if (null == tmp13) {
-          prop1 = tmp(4876).DismissibleContent.NOTIFICATION_NUDGE_POST_REACTION_BANNER;
+          prop1 = tmp(4877).DismissibleContent.NOTIFICATION_NUDGE_POST_REACTION_BANNER;
         }
       }
     }
@@ -146,7 +146,7 @@ export default function ChatInputNotificationNudge(channel) {
   const obj3 = { cooldownDurationMs };
   const tmpResult6 = channel(9562);
   const tmp18 = closure_4(() => _undefined(ContentDismissActionType.USER_DISMISS), items1);
-  if (tmp13 === channel(4876).DismissibleContent.NOTIFICATION_NUDGE_CHAT_BOTTOM_BANNER) {
+  if (tmp13 === channel(4877).DismissibleContent.NOTIFICATION_NUDGE_CHAT_BOTTOM_BANNER) {
     const obj4 = { promptType: PermissionPromptType.CHANNEL_BANNER, location: constants2.CHANNEL_BANNER, surface: constants5.CHANNEL_BANNER, body: null, onDismiss: null };
     const intl2 = tmp(1112).intl;
     obj4.body = intl2.string(tmp(1112).t["/6SnPw"]);
@@ -154,7 +154,7 @@ export default function ChatInputNotificationNudge(channel) {
     let tmp24 = closure_17(ChatInputNotificationNudgeImpl, obj4);
   } else {
     tmp24 = null;
-    if (tmp11Result[0] === tmp(4876).DismissibleContent.NOTIFICATION_NUDGE_POST_REACTION_BANNER) {
+    if (tmp11Result[0] === tmp(4877).DismissibleContent.NOTIFICATION_NUDGE_POST_REACTION_BANNER) {
       const obj5 = { promptType: PermissionPromptType.POST_REACTION_BANNER, location: constants2.POST_REACTION, surface: constants5.POST_REACTION_BANNER, body: null, onDismiss: null };
       const intl = tmp(1112).intl;
       obj5.body = intl.string(tmp(1112).t.VS6ey0);

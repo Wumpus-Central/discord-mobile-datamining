@@ -1,25 +1,25 @@
-// === Module 8137: utils/UploadUtils ===
+// === Module 8138: utils/UploadUtils ===
 
-// Module 8137 (utils/UploadUtils)
+// Module 8138 (utils/UploadUtils)
 import LoggerDefault from "Logger" /* 3 */;
 import NativeFileModuleDefault from "NativeFileModule" /* 1148 */;
-import PlatformUtils from "PlatformUtils" /* 1379 */;
-import NativeMediaManagerModuleDefault from "NativeMediaManagerModule" /* 1443 */;
-import PremiumUtilsDefault from "PremiumUtils" /* 2174 */;
-import NativePermissionUtilsDefault from "NativePermissionUtils" /* 7873 */;
-import UploadPlatform from "UploadPlatform" /* 8127 */;
-import UploadUtils from "UploadUtils" /* 8128 */;
-import FileUtils from "FileUtils" /* 8133 */;
-import ImagePickerDefault from "ImagePicker" /* 8138 */;
-import ImageConversionDecision from "ImageConversionDecision" /* 8145 */;
-import VideoUploadUtils from "VideoUploadUtils" /* 8147 */;
-import UploadLimits from "UploadLimits" /* 8148 */;
-import utils_TimeUtils from "utils/TimeUtils" /* 8155 */;
+import PlatformUtils from "PlatformUtils" /* 1380 */;
+import NativeMediaManagerModuleDefault from "NativeMediaManagerModule" /* 1444 */;
+import PremiumUtilsDefault from "PremiumUtils" /* 2175 */;
+import NativePermissionUtilsDefault from "NativePermissionUtils" /* 7874 */;
+import UploadPlatform from "UploadPlatform" /* 8128 */;
+import UploadUtils from "UploadUtils" /* 8129 */;
+import FileUtils from "FileUtils" /* 8134 */;
+import ImagePickerDefault from "ImagePicker" /* 8139 */;
+import ImageConversionDecision from "ImageConversionDecision" /* 8146 */;
+import VideoUploadUtils from "VideoUploadUtils" /* 8148 */;
+import UploadLimits from "UploadLimits" /* 8149 */;
+import utils_TimeUtils from "utils/TimeUtils" /* 8156 */;
 import _objectWithoutProperties from "_objectWithoutProperties" /* 109 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
-import UnsyncedUserSettingsStore_mod from "UnsyncedUserSettingsStore" /* 1193 */;
-import NetworkStore from "NetworkStore" /* 5981 */;
-import UserStore from "UserStore" /* 1387 */;
+import UnsyncedUserSettingsStore_mod from "UnsyncedUserSettingsStore" /* 1194 */;
+import NetworkStore from "NetworkStore" /* 5982 */;
+import UserStore from "UserStore" /* 1388 */;
 
 require = fn;
 function openImagePickerUnhandled() {
@@ -1889,7 +1889,7 @@ let closure_39 = async function _tryConvertImage(arg0) {
           } else {
             closure_130_10 = value;
             if ((function shouldConvertBase64ToJPG(str) {
-              let isIOSResult = closure_1_0(1379).isIOS();
+              let isIOSResult = closure_1_0(1380).isIOS();
               if (isIOSResult) {
                 isIOSResult = null != str.match(closure_1_20);
               }
@@ -1901,7 +1901,7 @@ let closure_39 = async function _tryConvertImage(arg0) {
               const obj9 = { value: closure_131_27(closure_131_1(closure_131_2[16]).convertBase64ToJPEG, closure_130_0.replace(closure_131_20, ""), obj8), done: false };
               return obj9;
             } else if ((function shouldConvertBase64ToGIF(str) {
-              let isIOSResult = closure_1_0(1379).isIOS();
+              let isIOSResult = closure_1_0(1380).isIOS();
               if (isIOSResult) {
                 isIOSResult = null != str.match(closure_1_21);
               }
@@ -1934,7 +1934,7 @@ let closure_39 = async function _tryConvertImage(arg0) {
                 const obj16 = closure_131_0(closure_131_2[20]);
                 if (!obj16.shouldConvertToJPG(closure_130_0, closure_130_1, closure_130_2, closure_130_4, closure_130_7)) {
                   if ((function shouldConvertToGifFilepath(str, str2) {
-                    const isIOSResult = closure_1_0(1379).isIOS();
+                    const isIOSResult = closure_1_0(1380).isIOS();
                     if (!isIOSResult) {
                       return isIOSResult;
                     } else {
@@ -1947,9 +1947,9 @@ let closure_39 = async function _tryConvertImage(arg0) {
                       } else {
                         tmp7 = null != str.match(/^assets-library:\/\/.+&ext=gif$/i);
                       }
-                      tmpResult = closure_1_0(8145);
+                      tmpResult = closure_1_0(8146);
                     }
-                    const obj = closure_1_0(1379);
+                    const obj = closure_1_0(1380);
                   })(closure_130_0, closure_130_1)) {
                     c4 = 2;
                     c6 = 10;
@@ -2590,13 +2590,13 @@ let closure_45 = async function _calculateImageQualityMetrics(arg0) {
 };
 let closure_3 = ["filename"];
 const Image = fn(17).Image;
-let UnsyncedUserSettingsStore = fn(1193);
+let UnsyncedUserSettingsStore = fn(1194);
 ({ VideoCompressionQuality: metroImportDefault, VideoQualitySettings: closure_8 } = UnsyncedUserSettingsStore);
 let UnsyncedUserSettingsStore = UnsyncedUserSettingsStore_mod;
 const Constants = fn(1071);
 ({ Base64PNGPrefix: closure_12, Base64GIFPrefix } = Constants);
 ({ NetworkConnectionTypes: closure_14, CompressionQuality: closure_15, Base64WEBPPrefix: closure_16, Base64AVIFPrefix: closure_17, Base64JPEGPrefix } = Constants);
-const NativePermissionTypes = fn(7872).NativePermissionTypes;
+const NativePermissionTypes = fn(7873).NativePermissionTypes;
 let closure_19 = new LoggerDefault("UploadUtils.tsx");
 const regExp = new RegExp("^" + Base64JPEGPrefix, "i");
 const regExp1 = new RegExp("^" + Base64GIFPrefix, "i");
@@ -2665,8 +2665,8 @@ export function getFileSize(uri) {
 }
 export { getAppDir };
 export { getFileInfo };
-export const shouldConvertToJPG = fn(8145).shouldConvertToJPG;
-export const shouldForceConvertToJPG = fn(8145).shouldForceConvertToJPG;
+export const shouldConvertToJPG = fn(8146).shouldConvertToJPG;
+export const shouldForceConvertToJPG = fn(8146).shouldForceConvertToJPG;
 export function shouldResolveToMediaFilePath(str) {
   let isAndroidResult = PlatformUtils.isAndroid();
   if (isAndroidResult) {

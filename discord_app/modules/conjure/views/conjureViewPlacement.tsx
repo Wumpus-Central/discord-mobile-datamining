@@ -1,7 +1,7 @@
 // === Module 18480: conjureViewPlacement ===
 
 // Module 18480 (conjureViewPlacement)
-import ConjureViewsTypes from "ConjureViewsTypes" /* 7708 */;
+import ConjureViewsTypes from "ConjureViewsTypes" /* 7709 */;
 import conjureAppChannelNameDefault from "conjureAppChannelName" /* 18481 */;
 import _slicedToArray from "module_32" /* 32 */;
 
@@ -110,7 +110,7 @@ export function initialConjureViewPlacement(views, buildAppChannels) {
               items1 = [obj];
             }
             return items1;
-          }).slice(0, set(7708).CONJURE_MAX_VIEW_APP_CHANNELS);
+          }).slice(0, set(7709).CONJURE_MAX_VIEW_APP_CHANNELS);
           tmp14 = obj;
           const flatMapResult = found.flatMap((name) => {
             items = [name.name.trim(), name.id];
@@ -253,7 +253,7 @@ export function initialConjureViewPlacement(views, buildAppChannels) {
               let merged = Object.assign(tmp14);
               let items1 = [];
               HermesBuiltin.arraySpread(flatMapResult1, HermesBuiltin.arraySpread(tmp14.appChannels, 0));
-              obj4.appChannels = items1.slice(0, set(7708).CONJURE_MAX_VIEW_APP_CHANNELS);
+              obj4.appChannels = items1.slice(0, set(7709).CONJURE_MAX_VIEW_APP_CHANNELS);
               tmp25 = obj4;
             }
             tmp22 = tmp25;
@@ -267,7 +267,7 @@ export function initialConjureViewPlacement(views, buildAppChannels) {
   closure_130_0 = channelName;
   const obj5 = { activity: mounts.activity, voiceChannel: mounts.voiceChannel, appChannels: null };
   const appChannels1 = mounts.appChannels;
-  const substr = appChannels1.slice(0, set(7708).CONJURE_MAX_VIEW_APP_CHANNELS);
+  const substr = appChannels1.slice(0, set(7709).CONJURE_MAX_VIEW_APP_CHANNELS);
   obj5.appChannels = substr.map((name) => {
     name = name.name;
     let tmp = set(name.id);

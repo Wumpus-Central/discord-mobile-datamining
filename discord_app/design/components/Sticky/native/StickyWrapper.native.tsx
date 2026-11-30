@@ -1,7 +1,7 @@
 // === Module 11826: StickyWrapper ===
 
 // Module 11826 (StickyWrapper)
-import utils_PlatformUtils from "utils/PlatformUtils" /* 1359 */;
+import utils_PlatformUtils from "utils/PlatformUtils" /* 1360 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;

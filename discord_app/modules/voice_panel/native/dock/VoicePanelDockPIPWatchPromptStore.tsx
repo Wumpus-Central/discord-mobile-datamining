@@ -3,10 +3,10 @@
 // Module 19564 (VoicePanelDockPIPWatchPromptStore)
 import initializeDefault from "initialize" /* 504 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
-import StreamKeyUtils from "StreamKeyUtils" /* 6816 */;
-import ApplicationStreamingStore from "ApplicationStreamingStore" /* 6813 */;
+import StreamKeyUtils from "StreamKeyUtils" /* 6817 */;
+import ApplicationStreamingStore from "ApplicationStreamingStore" /* 6814 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
-import SelectedChannelStore from "SelectedChannelStore" /* 4946 */;
+import SelectedChannelStore from "SelectedChannelStore" /* 4947 */;
 
 require = fn;
 function markWatched(ownerId) {

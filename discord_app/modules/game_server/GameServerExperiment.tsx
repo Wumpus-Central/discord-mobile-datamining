@@ -1,7 +1,7 @@
-// === Module 7625: GameServerExperiment ===
+// === Module 7626: GameServerExperiment ===
 
-// Module 7625 (GameServerExperiment)
-import createExperiment from "module_6044" /* 6044 */;
+// Module 7626 (GameServerExperiment)
+import createExperiment from "module_6045" /* 6045 */;
 import size from "module_2" /* 2 */;
 
 const obj = { kind: "guild", id: "2025-08_portkey_enabled", label: "GameServer Enabled", defaultConfig: { enabled: false }, treatments: null };

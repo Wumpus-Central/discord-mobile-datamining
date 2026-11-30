@@ -1,13 +1,13 @@
-// === Module 8594: useCanInviteForGuildEvent ===
+// === Module 8595: useCanInviteForGuildEvent ===
 
-// Module 8594 (useCanInviteForGuildEvent)
-import PermissionUtilsAll from "PermissionUtils" /* 4980 */;
-import canViewInviteModal from "canViewInviteModal" /* 8595 */;
-import StageInstanceStore from "StageInstanceStore" /* 4897 */;
-import ChannelStore from "ChannelStore" /* 4892 */;
-import GuildChannelStore from "GuildChannelStore" /* 4973 */;
-import GuildStore from "GuildStore" /* 4914 */;
-import PermissionStore from "PermissionStore" /* 4975 */;
+// Module 8595 (useCanInviteForGuildEvent)
+import PermissionUtilsAll from "PermissionUtils" /* 4981 */;
+import canViewInviteModal from "canViewInviteModal" /* 8596 */;
+import StageInstanceStore from "StageInstanceStore" /* 4898 */;
+import ChannelStore from "ChannelStore" /* 4893 */;
+import GuildChannelStore from "GuildChannelStore" /* 4974 */;
+import GuildStore from "GuildStore" /* 4915 */;
+import PermissionStore from "PermissionStore" /* 4976 */;
 
 const require = globalThis.__r;
 
@@ -67,8 +67,8 @@ function isGuildEventInvitable(guildEvent) {
     return canViewInviteModalResult;
   }
 }
-const isGuildEventEnded = fn(5775).isGuildEventEnded;
-const constants = fn(4898).GuildScheduledEventEntityTypes;
+const isGuildEventEnded = fn(5776).isGuildEventEnded;
+const constants = fn(4899).GuildScheduledEventEntityTypes;
 const Permissions = fn(1071).Permissions;
 const size = fn(2);
 const result = size.fileFinishedImporting("modules/guild_scheduled_events/useCanInviteForGuildEvent.tsx");

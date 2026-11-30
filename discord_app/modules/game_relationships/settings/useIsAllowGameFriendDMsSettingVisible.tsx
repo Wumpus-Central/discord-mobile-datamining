@@ -2,7 +2,7 @@
 
 // Module 17605 (useIsAllowGameFriendDMsSettingVisible)
 import initialize from "initialize" /* 504 */;
-import GameRelationshipStore from "GameRelationshipStore" /* 8322 */;
+import GameRelationshipStore from "GameRelationshipStore" /* 8323 */;
 
 require = fn;
 const size = fn(2);

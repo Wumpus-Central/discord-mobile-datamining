@@ -2,15 +2,15 @@
 
 // Module 16626 (AppIcon)
 import nativeDefault from "native" /* 575 */;
-import useThemeDefault from "useTheme" /* 5252 */;
-import FastImageDefault from "FastImage" /* 5730 */;
+import useThemeDefault from "useTheme" /* 5253 */;
+import FastImageDefault from "FastImage" /* 5731 */;
 import noop from "module_19" /* 19 */;
 
 const require = fn;
 const View = fn(17).View;
 const getIconById = fn(9659).getIconById;
 const jsx = fn(21).jsx;
-const createStyles = fn(5043);
+const createStyles = fn(5044);
 let obj2 = { container: { overflow: "hidden", borderColor: nativeDefault.colors.BACKGROUND_BASE_LOWEST }, image: { resizeMode: "contain", height: "100%", width: "100%" } };
 let closure_6 = createStyles.createStyles(obj2);
 const size = fn(2);

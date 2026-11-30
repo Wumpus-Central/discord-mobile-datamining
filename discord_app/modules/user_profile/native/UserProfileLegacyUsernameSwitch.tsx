@@ -1,7 +1,7 @@
 // === Module 16136: UserProfileLegacyUsernameSwitch ===
 
 // Module 16136 (UserProfileLegacyUsernameSwitch)
-import UserSettingsAccountActionCreators from "UserSettingsAccountActionCreators" /* 7338 */;
+import UserSettingsAccountActionCreators from "UserSettingsAccountActionCreators" /* 7339 */;
 import UserProfileSettingsActionCreators from "UserProfileSettingsActionCreators" /* 11956 */;
 import noop from "module_19" /* 19 */;
 
@@ -13,7 +13,7 @@ let result = size.fileFinishedImporting("modules/user_profile/native/UserProfile
 export default function UserProfileLegacyUsernameSwitch(pendingLegacyUsernameDisabled) {
   pendingLegacyUsernameDisabled = pendingLegacyUsernameDisabled.pendingLegacyUsernameDisabled;
   let setting;
-  const LegacyUsernameDisabled = setting(4868).LegacyUsernameDisabled;
+  const LegacyUsernameDisabled = setting(4869).LegacyUsernameDisabled;
   setting = LegacyUsernameDisabled.useSetting();
   let tmp4 = setting;
   if (undefined !== pendingLegacyUsernameDisabled) {

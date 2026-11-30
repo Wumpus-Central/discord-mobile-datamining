@@ -1,7 +1,7 @@
 // === Module 19120: CompassSpotIllustration ===
 
 // Module 19120 (CompassSpotIllustration)
-import assetHelpers from "assetHelpers" /* 7261 */;
+import assetHelpers from "assetHelpers" /* 7262 */;
 import _modDef19121 from "module_19121" /* 19121 */;
 import _modDef19122 from "module_19122" /* 19122 */;
 import _modDef19123 from "module_19123" /* 19123 */;

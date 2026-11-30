@@ -1,29 +1,29 @@
-// === Module 6013: AppAnalyticsUtils ===
+// === Module 6014: AppAnalyticsUtils ===
 
-// Module 6013 (AppAnalyticsUtils)
+// Module 6014 (AppAnalyticsUtils)
 import BigFlagUtilsAll from "BigFlagUtils" /* 1083 */;
-import ChannelRecord from "ChannelRecord" /* 4896 */;
-import ChannelConstants from "ChannelConstants" /* 4899 */;
-import PermissionUtilsAll from "PermissionUtils" /* 4980 */;
+import ChannelRecord from "ChannelRecord" /* 4897 */;
+import ChannelConstants from "ChannelConstants" /* 4900 */;
+import PermissionUtilsAll from "PermissionUtils" /* 4981 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
-import ChannelStore from "ChannelStore" /* 4892 */;
-import GuildChannelStore_mod from "GuildChannelStore" /* 4973 */;
-import GuildMemberCountStore from "GuildMemberCountStore" /* 5664 */;
-import GuildMemberStore from "GuildMemberStore" /* 4955 */;
-import GuildRoleStore from "GuildRoleStore" /* 4949 */;
-import GuildStore from "GuildStore" /* 4914 */;
-import MediaEngineStore from "MediaEngineStore" /* 2132 */;
-import PermissionStore from "PermissionStore" /* 4975 */;
-import PresenceStore from "PresenceStore" /* 6014 */;
-import RTCConnectionStore from "RTCConnectionStore" /* 5851 */;
-import RelationshipStore from "RelationshipStore" /* 4985 */;
-import SelectedChannelStore from "SelectedChannelStore" /* 4946 */;
-import SelectedGuildStore from "SelectedGuildStore" /* 5076 */;
-import VoiceStateStore from "VoiceStateStore" /* 5691 */;
+import ChannelStore from "ChannelStore" /* 4893 */;
+import GuildChannelStore_mod from "GuildChannelStore" /* 4974 */;
+import GuildMemberCountStore from "GuildMemberCountStore" /* 5665 */;
+import GuildMemberStore from "GuildMemberStore" /* 4956 */;
+import GuildRoleStore from "GuildRoleStore" /* 4950 */;
+import GuildStore from "GuildStore" /* 4915 */;
+import MediaEngineStore from "MediaEngineStore" /* 2133 */;
+import PermissionStore from "PermissionStore" /* 4976 */;
+import PresenceStore from "PresenceStore" /* 6015 */;
+import RTCConnectionStore from "RTCConnectionStore" /* 5852 */;
+import RelationshipStore from "RelationshipStore" /* 4986 */;
+import SelectedChannelStore from "SelectedChannelStore" /* 4947 */;
+import SelectedGuildStore from "SelectedGuildStore" /* 5077 */;
+import VoiceStateStore from "VoiceStateStore" /* 5692 */;
 import Constants from "Constants" /* 1071 */;
 import size from "module_2" /* 2 */;
 
-const AnalyticsUtilsDefault = track(1256);
+const AnalyticsUtilsDefault = track(1257);
 function collectGuildAnalyticsMetadata(guildId) {
   if (null == guildId) {
     return null;
@@ -259,7 +259,7 @@ export function collectVoiceAnalyticsMetadata(id) {
       });
       const merged = Object.assign(obj3);
       const tmp9Result = obj3(12)(VoiceStateStore.getVoiceStates(guildId));
-      const merged1 = Object.assign(id(6017).getVoiceAnalyticsMetadataAdditional());
+      const merged1 = Object.assign(id(6018).getVoiceAnalyticsMetadataAdditional());
       return obj;
     }
   }

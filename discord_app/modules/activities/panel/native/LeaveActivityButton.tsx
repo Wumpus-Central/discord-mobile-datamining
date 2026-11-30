@@ -2,7 +2,7 @@
 
 // Module 19281 (LeaveActivityButton)
 import util from "util" /* 1112 */;
-import components_Button_Button from "components/Button/Button" /* 5641 */;
+import components_Button_Button from "components/Button/Button" /* 5642 */;
 import leaveEmbeddedActivity from "leaveEmbeddedActivity" /* 10002 */;
 import _modDef10316 from "module_10316" /* 10316 */;
 import noop from "module_19" /* 19 */;
@@ -18,7 +18,7 @@ class BaseLeaveActivityButton {
     return jsx(closure_0(closure_2[3]).Button, obj);
   }
 }
-const ActivityPanelModes = fn(5669).ActivityPanelModes;
+const ActivityPanelModes = fn(5670).ActivityPanelModes;
 const jsx = fn(21).jsx;
 const size = fn(2);
 let result = size.fileFinishedImporting("modules/activities/panel/native/LeaveActivityButton.tsx");

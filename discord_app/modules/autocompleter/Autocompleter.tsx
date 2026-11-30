@@ -2,19 +2,19 @@
 
 // Module 8949 (Autocompleter)
 import applyDefault from "apply" /* 12 */;
-import URLUtilsDefault from "URLUtils" /* 1380 */;
-import _modDef2069 from "module_2069" /* 2069 */;
-import StringUtils from "StringUtils" /* 2153 */;
-import findCodedLinks from "findCodedLinks" /* 5761 */;
-import CodedLink from "CodedLink" /* 5765 */;
-import AutocompleteUtils from "AutocompleteUtils" /* 6869 */;
-import autocompleter_sortByMatchScoreDefault from "autocompleter/sortByMatchScore" /* 6989 */;
-import GuildUtilsDefault from "GuildUtils" /* 6990 */;
+import URLUtilsDefault from "URLUtils" /* 1381 */;
+import _modDef2070 from "module_2070" /* 2070 */;
+import StringUtils from "StringUtils" /* 2154 */;
+import findCodedLinks from "findCodedLinks" /* 5762 */;
+import CodedLink from "CodedLink" /* 5766 */;
+import AutocompleteUtils from "AutocompleteUtils" /* 6870 */;
+import autocompleter_sortByMatchScoreDefault from "autocompleter/sortByMatchScore" /* 6990 */;
+import GuildUtilsDefault from "GuildUtils" /* 6991 */;
 import UserSearchManagerDefault from "UserSearchManager" /* 8951 */;
-import ThreadMemberListStore from "ThreadMemberListStore" /* 7629 */;
+import ThreadMemberListStore from "ThreadMemberListStore" /* 7630 */;
 import LinkRecord from "LinkRecord" /* 8950 */;
-import RelationshipStore from "RelationshipStore" /* 4985 */;
-import UserStore from "UserStore" /* 1387 */;
+import RelationshipStore from "RelationshipStore" /* 4986 */;
+import UserStore from "UserStore" /* 1388 */;
 
 const AutocompleteUtilsDefault = AutocompleteUtils;
 
@@ -27,8 +27,8 @@ function getAutocompleterBoosterMap(USER, options) {
   }
   return boosterMap;
 }
-const GUILD_VOCAL_CHANNELS_KEY = fn(4973).GUILD_VOCAL_CHANNELS_KEY;
-fn(6986).AutocompleterResultTypes;
+const GUILD_VOCAL_CHANNELS_KEY = fn(4974).GUILD_VOCAL_CHANNELS_KEY;
+fn(6987).AutocompleterResultTypes;
 const React6 = Object.freeze({});
 const size = fn(2);
 let result = size.fileFinishedImporting("modules/autocompleter/Autocompleter.tsx");
@@ -545,7 +545,7 @@ prototype["queryLink"] = function queryLink(query) {
       items = [obj2];
       return items;
     } else {
-      const sanitizeUrlResult = _modDef2069.sanitizeUrl(query);
+      const sanitizeUrlResult = _modDef2070.sanitizeUrl(query);
       try {
         const _URL = URL;
         const uRL = new URL(sanitizeUrlResult);

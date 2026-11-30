@@ -4,14 +4,14 @@
 import _mod17 from "module_17" /* 17 */;
 import jsxProd from "jsxProd" /* 21 */;
 import initialize from "initialize" /* 504 */;
-import AvatarUtilsDefault from "AvatarUtils" /* 1413 */;
-import useWindowDimensionsDefault from "useWindowDimensions" /* 1495 */;
-import UserUtils from "UserUtils" /* 5099 */;
-import CheckpointFriendsRive from "CheckpointFriendsRive" /* 5180 */;
-import CheckpointConstants from "CheckpointConstants" /* 6396 */;
-import UserStore from "UserStore" /* 1387 */;
-import PlatformUtils from "utils/PlatformUtils" /* 1359 */;
-import createStyles from "createStyles" /* 5043 */;
+import AvatarUtilsDefault from "AvatarUtils" /* 1414 */;
+import useWindowDimensionsDefault from "useWindowDimensions" /* 1496 */;
+import UserUtils from "UserUtils" /* 5100 */;
+import CheckpointFriendsRive from "CheckpointFriendsRive" /* 5181 */;
+import CheckpointConstants from "CheckpointConstants" /* 6397 */;
+import UserStore from "UserStore" /* 1388 */;
+import PlatformUtils from "utils/PlatformUtils" /* 1360 */;
+import createStyles from "createStyles" /* 5044 */;
 import size from "module_2" /* 2 */;
 
 const View = _mod17.View;

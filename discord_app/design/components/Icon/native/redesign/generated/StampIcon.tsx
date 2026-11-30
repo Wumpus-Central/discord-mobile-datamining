@@ -2,7 +2,7 @@
 
 // Module 12273 (StampIcon)
 import nativeDefault from "native" /* 575 */;
-import BaseIconImage from "BaseIconImage" /* 5729 */;
+import BaseIconImage from "BaseIconImage" /* 5730 */;
 import _mod12274 from "module_12274" /* 12274 */;
 import noop from "module_19" /* 19 */;
 

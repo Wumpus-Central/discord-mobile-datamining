@@ -111,7 +111,7 @@ let closure_4 = createSocketGateDefault({ cooldownMs: 1000 });
 let obj = {};
 const CONTEXT_MENU_ICON_NAMES = fn(15881);
 obj[RPCCommands.OPEN_USER_PROFILE] = CONTEXT_MENU_ICON_NAMES.createRPCCommand(RPCCommands.OPEN_USER_PROFILE, {
-  scope: fn(5797).RPC_EMBEDDED_APP_SCOPE,
+  scope: fn(5798).RPC_EMBEDDED_APP_SCOPE,
   handler(socket) {
     return openUserProfileForSocket(socket.socket, socket.args.user_id);
   }

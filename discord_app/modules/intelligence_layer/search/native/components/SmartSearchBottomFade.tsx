@@ -2,14 +2,14 @@
 
 // Module 19037 (SmartSearchBottomFade)
 import _modDef671 from "module_671" /* 671 */;
-import LinearGradientDefault from "LinearGradient" /* 5598 */;
+import LinearGradientDefault from "LinearGradient" /* 5599 */;
 import noop from "module_19" /* 19 */;
 
 const require = fn;
 const VerticalGradient = fn(1071).VerticalGradient;
 const jsx = fn(21).jsx;
 const locations = [0, 0.8];
-const createStyles = fn(5043);
+const createStyles = fn(5044);
 let closure_7 = createStyles.createStyles((height) => {
   const obj = { fade: null };
   const rect = { position: "absolute", left: 0, right: 0, bottom: 0, height };

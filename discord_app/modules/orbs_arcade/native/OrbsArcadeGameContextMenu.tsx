@@ -7,7 +7,7 @@ import RefreshIcon from "RefreshIcon" /* 14085 */;
 import OrbsArcadeActionCreators from "OrbsArcadeActionCreators" /* 16650 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import noop from "module_19" /* 19 */;
-import UserStore from "UserStore" /* 1387 */;
+import UserStore from "UserStore" /* 1388 */;
 
 require = fn;
 let closure_7 = async function _handleResetGame(arg0) {
@@ -98,12 +98,12 @@ export default function OrbsArcadeGameContextMenu(game) {
       const merged1 = Object.assign(merged);
       obj.variant = "secondary-overlay";
       obj.size = "sm";
-      obj.icon = surface(7746);
+      obj.icon = surface(7747);
       const intl = game(1112).intl;
       obj.accessibilityLabel = intl.string(game(1112).t.reWgFH);
       const intl2 = game(1112).intl;
       obj.accessibilityHint = intl2.string(game(1112).t.hd0b7t);
-      return jsx(game(7944).IconButton, { ref: ref.ref });
+      return jsx(game(7945).IconButton, { ref: ref.ref });
     }
   });
 };

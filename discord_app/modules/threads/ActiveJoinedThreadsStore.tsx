@@ -1,20 +1,20 @@
-// === Module 6931: ActiveJoinedThreadsStore ===
+// === Module 6932: ActiveJoinedThreadsStore ===
 
-// Module 6931 (ActiveJoinedThreadsStore)
+// Module 6932 (ActiveJoinedThreadsStore)
 import SnowflakeUtilsDefault from "SnowflakeUtils" /* 11 */;
 import applyDefault from "apply" /* 12 */;
 import initializeDefault from "initialize" /* 504 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
-import ChannelConstants from "ChannelConstants" /* 4899 */;
-import AgeGateUtils from "AgeGateUtils" /* 6833 */;
-import getThreadAutoArchiveTimeOnceDefault from "getThreadAutoArchiveTimeOnce" /* 6984 */;
-import ChannelRecord from "ChannelRecord" /* 4896 */;
-import ChannelStore from "ChannelStore" /* 4892 */;
-import GuildStore from "GuildStore" /* 4914 */;
-import ReadStateStore from "ReadStateStore" /* 6932 */;
-import SelectedChannelStore from "SelectedChannelStore" /* 4946 */;
-import ActiveThreadsStore from "ActiveThreadsStore" /* 6951 */;
-import JoinedThreadsStore from "JoinedThreadsStore" /* 4977 */;
+import ChannelConstants from "ChannelConstants" /* 4900 */;
+import AgeGateUtils from "AgeGateUtils" /* 6834 */;
+import getThreadAutoArchiveTimeOnceDefault from "getThreadAutoArchiveTimeOnce" /* 6985 */;
+import ChannelRecord from "ChannelRecord" /* 4897 */;
+import ChannelStore from "ChannelStore" /* 4893 */;
+import GuildStore from "GuildStore" /* 4915 */;
+import ReadStateStore from "ReadStateStore" /* 6933 */;
+import SelectedChannelStore from "SelectedChannelStore" /* 4947 */;
+import ActiveThreadsStore from "ActiveThreadsStore" /* 6952 */;
+import JoinedThreadsStore from "JoinedThreadsStore" /* 4978 */;
 import size from "module_2" /* 2 */;
 
 function rebuild() {

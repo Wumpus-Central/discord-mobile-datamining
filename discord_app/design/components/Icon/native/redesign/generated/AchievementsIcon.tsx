@@ -2,7 +2,7 @@
 
 // Module 17229 (AchievementsIcon)
 import nativeDefault from "native" /* 575 */;
-import BaseIconImage from "BaseIconImage" /* 5729 */;
+import BaseIconImage from "BaseIconImage" /* 5730 */;
 import _mod17230 from "module_17230" /* 17230 */;
 import noop from "module_19" /* 19 */;
 

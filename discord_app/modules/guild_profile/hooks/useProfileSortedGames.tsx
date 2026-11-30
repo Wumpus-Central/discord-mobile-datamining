@@ -2,7 +2,7 @@
 
 // Module 14575 (useProfileSortedGames)
 import applyDefault from "apply" /* 12 */;
-import GlobalUtils from "GlobalUtils" /* 1255 */;
+import GlobalUtils from "GlobalUtils" /* 1256 */;
 import noop from "module_19" /* 19 */;
 
 const require = globalThis.__r;

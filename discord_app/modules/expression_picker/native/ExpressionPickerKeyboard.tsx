@@ -1,10 +1,10 @@
 // === Module 18650: ExpressionPickerKeyboard ===
 
 // Module 18650 (ExpressionPickerKeyboard)
-import KeyboardTypes from "KeyboardTypes" /* 1627 */;
-import _modDef1654 from "module_1654" /* 1654 */;
-import KeyboardManagerUtils from "KeyboardManagerUtils" /* 2019 */;
-import native from "native" /* 5104 */;
+import KeyboardTypes from "KeyboardTypes" /* 1628 */;
+import _modDef1655 from "module_1655" /* 1655 */;
+import KeyboardManagerUtils from "KeyboardManagerUtils" /* 2020 */;
+import native from "native" /* 5105 */;
 import ExpressionPickerDefault from "ExpressionPicker" /* 10804 */;
 import useKeyboardActionSheetHeightDefault from "useKeyboardActionSheetHeight" /* 11820 */;
 import PortalKeyboardBottomSheetDefault from "PortalKeyboardBottomSheet" /* 13050 */;
@@ -30,12 +30,12 @@ export default noop.memo(function ExpressionPickerKeyboard(channel) {
   const transitionState = channel.transitionState;
   dependencyMap = transitionState;
   let isScreenReaderEnabled;
-  const sharedValue = require("module_1654").useSharedValue(-1);
-  let obj = require("module_1654");
+  const sharedValue = require("module_1655").useSharedValue(-1);
+  let obj = require("module_1655");
   let tmp = _require;
-  const sharedValue1 = require("module_1654").useSharedValue(0);
+  const sharedValue1 = require("module_1655").useSharedValue(0);
   const ref = isScreenReaderEnabled.useRef(null);
-  const obj2 = require("module_1654");
+  const obj2 = require("module_1655");
   isScreenReaderEnabled = require("useIsScreenReaderEnabled").useIsScreenReaderEnabled();
   const tmp7 = ref(isScreenReaderEnabled.useState(false), 2);
   const animationConfigs = tmp7[0];
@@ -91,8 +91,8 @@ export default noop.memo(function ExpressionPickerKeyboard(channel) {
   ExpressionPickerKeyboardTsx1.__closure = items5;
   ExpressionPickerKeyboardTsx1.__workletHash = 15440201615969;
   ExpressionPickerKeyboardTsx1.__initData = tmp16;
-  const derivedValue = require("module_1654").useDerivedValue(ExpressionPickerKeyboardTsx1);
-  const obj6 = require("module_1654");
+  const derivedValue = require("module_1655").useDerivedValue(ExpressionPickerKeyboardTsx1);
+  const obj6 = require("module_1655");
   const items6 = [closure_8, derivedValue, maximum, minimum];
   _require = undefined;
   importDefault = undefined;
@@ -109,7 +109,7 @@ export default noop.memo(function ExpressionPickerKeyboard(channel) {
   ExpressionPickerKeyboardTsx2.__workletHash = 10164343902621;
   ExpressionPickerKeyboardTsx2.__initData = tmp19;
   const items8 = [isScreenReaderEnabled, chatInputRef];
-  const animatedStyle = tmp(1654).useAnimatedStyle(ExpressionPickerKeyboardTsx2);
+  const animatedStyle = tmp(1655).useAnimatedStyle(ExpressionPickerKeyboardTsx2);
   const items9 = [animationConfigs, onClose, transitionState];
   const callback4 = obj3.useCallback(() => {
     closure_6(true);
@@ -130,8 +130,8 @@ export default noop.memo(function ExpressionPickerKeyboard(channel) {
     }
   }, items9);
   const obj7 = { ref, animatedIndex: sharedValue, animatedPosition: sharedValue1, forceMaxHeight: isScreenReaderEnabled, chatInputRef, animationConfigs, onClose: callback4, renderExpressionFooter: true, transitionState, children: null };
-  const tmpResult = tmp(1654);
+  const tmpResult = tmp(1655);
   const tmp14Result = PortalKeyboardBottomSheetDefault;
-  obj7.children = jsx(_modDef1654.View, { nativeID: "expression-picker-sheet", style: animatedStyle, children: jsx(ExpressionPickerDefault, { bottomSheetRef: ref, bottomSheetIndex: sharedValue, onBackspace: callback3, onPressEmoji: callback, onPressGIF: callback1, onPressSticker: callback2, channel: channel.channel, expressionType: type, suggestedEmojis, inPortalKeyboard: true }) });
+  obj7.children = jsx(_modDef1655.View, { nativeID: "expression-picker-sheet", style: animatedStyle, children: jsx(ExpressionPickerDefault, { bottomSheetRef: ref, bottomSheetIndex: sharedValue, onBackspace: callback3, onPressEmoji: callback, onPressGIF: callback1, onPressSticker: callback2, channel: channel.channel, expressionType: type, suggestedEmojis, inPortalKeyboard: true }) });
   return <tmp14Result key={"expression-picker-" + isScreenReaderEnabled} ref={ref} animatedIndex={sharedValue} animatedPosition={sharedValue1} forceMaxHeight={isScreenReaderEnabled} chatInputRef={chatInputRef} animationConfigs={animationConfigs} onClose={callback4} renderExpressionFooter transitionState={transitionState}>{null}</tmp14Result>;
 });

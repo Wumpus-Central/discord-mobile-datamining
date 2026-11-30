@@ -3,7 +3,7 @@
 // Module 14856 (useMaybeFetchEquippedCollectibleProducts)
 import StorefrontProductActionCreators from "StorefrontProductActionCreators" /* 11614 */;
 import noop from "module_19" /* 19 */;
-import UserStore from "UserStore" /* 1387 */;
+import UserStore from "UserStore" /* 1388 */;
 
 require = fn;
 function useEquippedCollectibleSkuIds(id, guildId) {

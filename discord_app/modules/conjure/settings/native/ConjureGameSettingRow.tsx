@@ -2,8 +2,8 @@
 
 // Module 18546 (ConjureGameSettingRow)
 import nativeDefault from "native" /* 575 */;
-import _modDef4245 from "module_4245" /* 4245 */;
-import ActionSheetActionCreators from "ActionSheetActionCreators" /* 5257 */;
+import _modDef4246 from "module_4246" /* 4246 */;
+import ActionSheetActionCreators from "ActionSheetActionCreators" /* 5258 */;
 import ConjureGamePickerSheetDefault from "ConjureGamePickerSheet" /* 18549 */;
 import noop from "module_19" /* 19 */;
 
@@ -11,7 +11,7 @@ require = fn;
 const View = fn(17).View;
 const jsxProd = fn(21);
 ({ jsx: closure_4, jsxs: hasOwnProperty } = jsxProd);
-const createStyles = fn(5043);
+const createStyles = fn(5044);
 let obj2 = { container: { gap: nativeDefault.space.PX_8 } };
 let closure_6 = createStyles.createStyles(obj2);
 const size = fn(2);
@@ -35,7 +35,7 @@ export default function ConjureGameSettingRow(def) {
   }
   if (def.key === def(18548).CONJURE_OVERLAY_GAMES_SETTING_KEY) {
     const intl = tmp2(1112).intl;
-    hint = intl.string(_modDef4245.cqWCNY);
+    hint = intl.string(_modDef4246.cqWCNY);
   } else if (hint == null) {
     hint = def.label;
   }
@@ -48,11 +48,11 @@ export default function ConjureGameSettingRow(def) {
   });
   let joined = mapped.join(", ");
   let obj2 = { style: tmp.container, children: null };
-  const items1 = [items(def(5634).Text, { variant: "body-sm/normal", color: "text-default", children: hint }), , ];
+  const items1 = [items(def(5635).Text, { variant: "body-sm/normal", color: "text-default", children: hint }), , ];
   const obj3 = { label: def.label, subLabel: null, arrow: true, disabled: null, onPress: null };
   if ("" === joined) {
     const intl2 = tmp2(1112).intl;
-    joined = intl2.string(_modDef4245["74Afoq"]);
+    joined = intl2.string(_modDef4246["74Afoq"]);
   }
   const obj4 = { hasIcons: false, children: null };
   obj3.subLabel = joined;
@@ -78,25 +78,25 @@ export default function ConjureGameSettingRow(def) {
     };
     ActionSheetActionCreators.showActionSheet(obj2);
   };
-  const items2 = [items(def(6144).TableRow, obj3), ];
+  const items2 = [items(def(6145).TableRow, obj3), ];
   const obj5 = { label: null, checked: null, disabled: null, onPress: null };
   const intl3 = tmp2(1112).intl;
-  obj5.label = intl3.string(_modDef4245.dbuk9m);
+  obj5.label = intl3.string(_modDef4246.dbuk9m);
   obj5.checked = isArray;
   obj5.disabled = disabled;
   obj5.onPress = function onPress(arg0) {
     dependencyMap(!arg0);
     importDefault([]);
   };
-  items2[1] = items(def(7181).TableCheckboxRow, obj5);
+  items2[1] = items(def(7182).TableCheckboxRow, obj5);
   obj4.children = items2;
-  items1[1] = closure_5(def(6140).TableRowGroup, obj4);
+  items1[1] = closure_5(def(6141).TableRowGroup, obj4);
   let tmp10Result = null;
   if (pickingEmpty) {
     const obj6 = { variant: "body-xs/normal", color: "text-feedback-critical", accessibilityRole: "alert", children: null };
     const intl4 = tmp2(1112).intl;
-    obj6.children = intl4.string(_modDef4245["/++Pf+"]);
-    tmp10Result = tmp10(tmp2(5634).Text, obj6);
+    obj6.children = intl4.string(_modDef4246["/++Pf+"]);
+    tmp10Result = tmp10(tmp2(5635).Text, obj6);
   }
   items1[2] = tmp10Result;
   obj2.children = items1;

@@ -2,9 +2,9 @@
 
 // Module 14176 (GameProfileStoreLinks)
 import nativeDefault from "native" /* 575 */;
-import ActionSheetActionCreators from "ActionSheetActionCreators" /* 5257 */;
-import components_Button_Button from "components/Button/Button" /* 5641 */;
-import LinkingDefault from "Linking" /* 5722 */;
+import ActionSheetActionCreators from "ActionSheetActionCreators" /* 5258 */;
+import components_Button_Button from "components/Button/Button" /* 5642 */;
+import LinkingDefault from "Linking" /* 5723 */;
 import useOpenExternalUrlFromGameProfileDefault from "useOpenExternalUrlFromGameProfile" /* 8753 */;
 import GameProfileStoreLinksActionSheet from "GameProfileStoreLinksActionSheet" /* 8788 */;
 import noop from "module_19" /* 19 */;
@@ -30,7 +30,7 @@ function WebsiteGameStoreLinkButton(data) {
 const View = fn(17).View;
 const jsxProd = fn(21);
 ({ jsx: closure_4, jsxs: hasOwnProperty } = jsxProd);
-const createStyles = fn(5043);
+const createStyles = fn(5044);
 let obj2 = { container: { flexDirection: "column", gap: nativeDefault.space.PX_8 } };
 let closure_6 = createStyles.createStyles(obj2);
 const size = fn(2);

@@ -2,7 +2,7 @@
 
 // Module 17398 (PhoenixRolloutExperiment)
 import LaunchClient from "LaunchClient" /* 17397 */;
-import ApexExperiment from "ApexExperiment" /* 1451 */;
+import ApexExperiment from "ApexExperiment" /* 1452 */;
 import size from "module_2" /* 2 */;
 
 const obj = { name: "2026-11-phoenix-rollout", kind: "user", defaultConfig: { forcedClient: null }, variations: null };

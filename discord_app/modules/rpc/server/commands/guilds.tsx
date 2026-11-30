@@ -1,15 +1,15 @@
 // === Module 15903: guilds ===
 
 // Module 15903 (guilds)
-import GuildRecord from "GuildRecord" /* 4910 */;
-import OAuth2Scopes from "OAuth2Scopes" /* 5781 */;
-import Constants2 from "Constants" /* 5797 */;
-import RPCErrorDefault from "RPCError" /* 7644 */;
-import botScopedAccess from "botScopedAccess" /* 7647 */;
+import GuildRecord from "GuildRecord" /* 4911 */;
+import OAuth2Scopes from "OAuth2Scopes" /* 5782 */;
+import Constants2 from "Constants" /* 5798 */;
+import RPCErrorDefault from "RPCError" /* 7645 */;
+import botScopedAccess from "botScopedAccess" /* 7648 */;
 import RPCHelpers from "RPCHelpers" /* 10223 */;
-import GuildMemberStore from "GuildMemberStore" /* 4955 */;
-import GuildRoleStore from "GuildRoleStore" /* 4949 */;
-import GuildStore from "GuildStore" /* 4914 */;
+import GuildMemberStore from "GuildMemberStore" /* 4956 */;
+import GuildRoleStore from "GuildRoleStore" /* 4950 */;
+import GuildStore from "GuildStore" /* 4915 */;
 import Constants from "Constants" /* 1071 */;
 import CONTEXT_MENU_ICON_NAMES_mod from "CONTEXT_MENU_ICON_NAMES" /* 15881 */;
 import size from "module_2" /* 2 */;

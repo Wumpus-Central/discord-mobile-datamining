@@ -1,13 +1,13 @@
 // === Module 8936: GuildDiscoveryUtils ===
 
 // Module 8936 (GuildDiscoveryUtils)
-import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1256 */;
-import HTTPUtils from "HTTPUtils" /* 1285 */;
-import _modDef1489 from "module_1489" /* 1489 */;
+import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1257 */;
+import HTTPUtils from "HTTPUtils" /* 1286 */;
+import _modDef1490 from "module_1490" /* 1490 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
-import LurkingStore from "LurkingStore" /* 4976 */;
-import GuildMemberCountStore from "GuildMemberCountStore" /* 5664 */;
-import GuildStore from "GuildStore" /* 4914 */;
+import LurkingStore from "LurkingStore" /* 4977 */;
+import GuildMemberCountStore from "GuildMemberCountStore" /* 5665 */;
+import GuildStore from "GuildStore" /* 4915 */;
 
 require = fn;
 let closure_11 = async function _startLurking(arg0) {
@@ -193,7 +193,7 @@ let closure_13 = async function _getDiscoverableGuild() {
             const HTTP = HTTPUtils.HTTP;
             const request = { url: constants.GUILD_DISCOVERY, query: null, oldFormErrors: true, rejectWithError: true };
             const obj4 = { guild_ids };
-            request.query = _modDef1489.stringify(obj4);
+            request.query = _modDef1490.stringify(obj4);
             c5 = 2;
             c6 = 1;
             const obj5 = { value: HTTP.get(request), done: false };

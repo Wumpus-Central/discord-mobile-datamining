@@ -1,9 +1,9 @@
 // === Module 12422: useIsComponentTreeLoading ===
 
 // Module 12422 (useIsComponentTreeLoading)
-import InteractionComponentUtils from "InteractionComponentUtils" /* 6395 */;
-import InteractionComponentTypes from "InteractionComponentTypes" /* 6405 */;
-import usePreviousDefault from "usePrevious" /* 6831 */;
+import InteractionComponentUtils from "InteractionComponentUtils" /* 6396 */;
+import InteractionComponentTypes from "InteractionComponentTypes" /* 6406 */;
+import usePreviousDefault from "usePrevious" /* 6832 */;
 import noop from "module_19" /* 19 */;
 
 const require = globalThis.__r;

@@ -1,10 +1,10 @@
-// === Module 6772: useDisplayNameStylesEnabled ===
+// === Module 6773: useDisplayNameStylesEnabled ===
 
-// Module 6772 (useDisplayNameStylesEnabled)
+// Module 6773 (useDisplayNameStylesEnabled)
 import _mod19 from "module_19" /* 19 */;
 import initialize from "initialize" /* 504 */;
-import DisplayNameStylesContext from "DisplayNameStylesContext" /* 6773 */;
-import AccessibilityStore from "AccessibilityStore" /* 5044 */;
+import DisplayNameStylesContext from "DisplayNameStylesContext" /* 6774 */;
+import AccessibilityStore from "AccessibilityStore" /* 5045 */;
 import size from "module_2" /* 2 */;
 
 const useContext = _mod19.useContext;

@@ -2,7 +2,7 @@
 
 // Module 18622 (ExperimentalDirectSelectIcon)
 import nativeDefault from "native" /* 575 */;
-import BaseIconImage from "BaseIconImage" /* 5729 */;
+import BaseIconImage from "BaseIconImage" /* 5730 */;
 import _mod18623 from "module_18623" /* 18623 */;
 import noop from "module_19" /* 19 */;
 

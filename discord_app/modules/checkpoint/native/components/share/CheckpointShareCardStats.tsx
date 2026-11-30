@@ -2,13 +2,13 @@
 
 // Module 12653 (CheckpointShareCardStats)
 import nativeDefault from "native" /* 575 */;
-import AvatarUtilsDefault from "AvatarUtils" /* 1413 */;
-import getDevicePixelRatioDefault from "getDevicePixelRatio" /* 2023 */;
-import Text_Text from "Text/Text" /* 5634 */;
-import FastImageDefault from "FastImage" /* 5730 */;
-import ChatIcon from "ChatIcon" /* 7137 */;
-import GameControllerIcon from "GameControllerIcon" /* 7756 */;
-import UnknownGameIcon from "UnknownGameIcon" /* 8058 */;
+import AvatarUtilsDefault from "AvatarUtils" /* 1414 */;
+import getDevicePixelRatioDefault from "getDevicePixelRatio" /* 2024 */;
+import Text_Text from "Text/Text" /* 5635 */;
+import FastImageDefault from "FastImage" /* 5731 */;
+import ChatIcon from "ChatIcon" /* 7138 */;
+import GameControllerIcon from "GameControllerIcon" /* 7757 */;
+import UnknownGameIcon from "UnknownGameIcon" /* 8059 */;
 import ReactionIcon from "ReactionIcon" /* 9705 */;
 import MicrophoneIcon from "MicrophoneIcon" /* 10506 */;
 import ServerIcon from "ServerIcon" /* 11447 */;
@@ -58,7 +58,7 @@ function StatRow(stat) {
 const View = fn(17).View;
 const jsxProd = fn(21);
 ({ jsx: hasOwnProperty, jsxs: closure_6 } = jsxProd);
-const createStyles = fn(5043);
+const createStyles = fn(5044);
 let obj2 = { statRow: { flexDirection: "row", alignItems: "center", paddingHorizontal: nativeDefault.space.PX_4 }, statText: null, statImage: null, guildAcronym: null, unicodeEmoji: null };
 let obj3 = { flexDirection: "row", alignItems: "center", paddingHorizontal: nativeDefault.space.PX_4 };
 obj2.statText = { flexShrink: 1, color: nativeDefault.colors.BLACK };

@@ -1,7 +1,7 @@
 // === Module 15369: GuildBadgeMaple ===
 
 // Module 15369 (GuildBadgeMaple)
-import inlineStyles from "inlineStyles" /* 7946 */;
+import inlineStyles from "inlineStyles" /* 7947 */;
 import GuildBadgeUtils from "GuildBadgeUtils" /* 15334 */;
 import noop from "module_19" /* 19 */;
 

@@ -5,15 +5,15 @@ import YouScreenNavIconDefault from "YouScreenNavIcon" /* 14282 */;
 import MobileShopButtonCoachmarkDefault from "MobileShopButtonCoachmark" /* 14307 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
-import CollectiblesMarketingsStore from "CollectiblesMarketingsStore" /* 5696 */;
+import CollectiblesMarketingsStore from "CollectiblesMarketingsStore" /* 5697 */;
 
 const require = fn;
 function CoachmarkVariant(shopButtonRef) {
   ({ marketing, navigateToShop } = shopButtonRef);
   shopButtonRef = shopButtonRef.shopButtonRef;
-  const tmp = _slicedToArray(navigateToShop(9562).useSelectedVersionedDismissibleContent(navigateToShop(4876).DismissibleContent.COLLECTIBLES_SHOP_ENTRY_MARKETING, marketing.version, undefined, true), 2);
+  const tmp = _slicedToArray(navigateToShop(9562).useSelectedVersionedDismissibleContent(navigateToShop(4877).DismissibleContent.COLLECTIBLES_SHOP_ENTRY_MARKETING, marketing.version, undefined, true), 2);
   importDefault = tmp2;
-  const tmp3 = tmp[0] === navigateToShop(4876).DismissibleContent.COLLECTIBLES_SHOP_ENTRY_MARKETING;
+  const tmp3 = tmp[0] === navigateToShop(4877).DismissibleContent.COLLECTIBLES_SHOP_ENTRY_MARKETING;
   dependencyMap = tmp3;
   const obj2 = { children: null };
   const obj3 = { ref: shopButtonRef, IconComponent: null, accessibilityLabel: null, onPress: null, showRedDot: null };
@@ -32,7 +32,7 @@ function CoachmarkVariant(shopButtonRef) {
   obj2.children = items;
   return closure_8(closure_7, obj2);
 }
-const ContentDismissActionType = fn(4889).ContentDismissActionType;
+const ContentDismissActionType = fn(4890).ContentDismissActionType;
 const jsxProd = fn(21);
 ({ jsx: closure_6, Fragment: metroImportDefault, jsxs: closure_8 } = jsxProd);
 const size = fn(2);
@@ -42,19 +42,19 @@ export default function CollectiblesShopEntryButton(navigateToShop) {
   navigateToShop = navigateToShop.navigateToShop;
   const shopButtonRef = navigateToShop.shopButtonRef;
   items = [CollectiblesMarketingsStore];
-  const stateFromStores = navigateToShop(563).useStateFromStores(items, () => marketingBySurface.getMarketingBySurface(navigateToShop(5697).CollectiblesMarketingSurface.MOBILE_SHOP_BUTTON));
+  const stateFromStores = navigateToShop(563).useStateFromStores(items, () => marketingBySurface.getMarketingBySurface(navigateToShop(5698).CollectiblesMarketingSurface.MOBILE_SHOP_BUTTON));
   let tmp4 = null != stateFromStores;
   if (tmp4) {
     tmp4 = "dismissibleContent" in stateFromStores;
   }
   if (tmp4) {
-    tmp4 = stateFromStores.dismissibleContent === tmp(4876).DismissibleContent.COLLECTIBLES_SHOP_ENTRY_MARKETING;
+    tmp4 = stateFromStores.dismissibleContent === tmp(4877).DismissibleContent.COLLECTIBLES_SHOP_ENTRY_MARKETING;
   }
   let type;
   if (stateFromStores != null) {
     type = stateFromStores.type;
   }
-  if (type === navigateToShop(6336).CollectiblesMarketingType.COACHMARK) {
+  if (type === navigateToShop(6337).CollectiblesMarketingType.COACHMARK) {
     const obj2 = { marketing: stateFromStores, navigateToShop, shopButtonRef };
     return closure_6(CoachmarkVariant, obj2);
   } else {
@@ -79,8 +79,8 @@ export default function CollectiblesShopEntryButton(navigateToShop) {
         type1 = stateFromStores.type;
       }
       let prop = null;
-      if (type1 === tmp(6336).CollectiblesMarketingType.BADGE) {
-        prop = tmp(4876).DismissibleContent.COLLECTIBLES_SHOP_ENTRY_MARKETING;
+      if (type1 === tmp(6337).CollectiblesMarketingType.BADGE) {
+        prop = tmp(4877).DismissibleContent.COLLECTIBLES_SHOP_ENTRY_MARKETING;
       }
       const obj3 = { contentType: prop, latestVersion: null, children: null };
       let num;
@@ -98,7 +98,7 @@ export default function CollectiblesShopEntryButton(navigateToShop) {
       if (stateFromStores != null) {
         type2 = stateFromStores.type;
       }
-      if (type2 === tmp(6336).CollectiblesMarketingType.BADGE) {
+      if (type2 === tmp(6337).CollectiblesMarketingType.BADGE) {
         let dismissibleContent;
         if (stateFromStores != null) {
           dismissibleContent = stateFromStores.dismissibleContent;

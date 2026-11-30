@@ -2,10 +2,10 @@
 
 // Module 17956 (GuildPowerupsChannelRow)
 import nativeDefault from "native" /* 575 */;
-import native from "native" /* 1186 */;
-import LayerContext from "LayerContext" /* 5623 */;
-import AnalyticsLocationDefault from "AnalyticsLocation" /* 6380 */;
-import CircleErrorIcon from "CircleErrorIcon" /* 7278 */;
+import native from "native" /* 1187 */;
+import LayerContext from "LayerContext" /* 5624 */;
+import AnalyticsLocationDefault from "AnalyticsLocation" /* 6381 */;
+import CircleErrorIcon from "CircleErrorIcon" /* 7279 */;
 import openGuildPowerupsModalDefault from "openGuildPowerupsModal" /* 13475 */;
 import GuildPowerupsNotification from "GuildPowerupsNotification" /* 13491 */;
 import SidebarCoachmarkOverlay from "SidebarCoachmarkOverlay" /* 17753 */;
@@ -49,8 +49,8 @@ function GuildPowerupsCoachmark(arg0) {
 const View = fn(17).View;
 const jsxProd = fn(21);
 ({ jsx: hasOwnProperty, jsxs: closure_6 } = jsxProd);
-const createStyles = fn(5043);
-let obj2 = { container: { marginVertical: fn(6123).CHANNEL_MARGIN_VERTICAL, marginHorizontal: 8, borderRadius: nativeDefault.radii.md } };
+const createStyles = fn(5044);
+let obj2 = { container: { marginVertical: fn(6124).CHANNEL_MARGIN_VERTICAL, marginHorizontal: 8, borderRadius: nativeDefault.radii.md } };
 let closure_8 = createStyles.createStyles(obj2);
 const size = fn(2);
 const result = size.fileFinishedImporting("modules/premium/powerups/native/GuildPowerupsChannelRow.tsx");
@@ -104,11 +104,11 @@ export default function GuildPowerupsChannelRow(guildId) {
   const obj4 = { onPress: callback, style: tmp.container, accessible: true, mode: DEFAULT, unread: true === showUnread, accessibilityLabel: null, accessibilityState: null, name: null, icon: null, channelInfo: null };
   const tmp6 = dismissNewBadgeIfShown(13506);
   const intl = tmp14(1112).intl;
-  obj4.accessibilityLabel = intl.string(dismissNewBadgeIfShown(2879).yv3DJJ);
+  obj4.accessibilityLabel = intl.string(dismissNewBadgeIfShown(2880).yv3DJJ);
   obj4.accessibilityState = { selected: false };
   const obj5 = { name: null, mode: null };
   const intl2 = tmp14(1112).intl;
-  obj5.name = intl2.string(dismissNewBadgeIfShown(2879).yv3DJJ);
+  obj5.name = intl2.string(dismissNewBadgeIfShown(2880).yv3DJJ);
   obj5.mode = DEFAULT;
   obj4.name = closure_5(tmp14(13352).BaseChannelName, obj5);
   const tmp3Result = dismissNewBadgeIfShown(13352);
@@ -128,5 +128,5 @@ export default function GuildPowerupsChannelRow(guildId) {
   items1[1] = closure_5(tmp3Result, obj4);
   obj2.children = items1;
   obj8.children = closure_6(View, obj2);
-  return closure_5(tmp14(5621).LayerScope, obj8);
+  return closure_5(tmp14(5622).LayerScope, obj8);
 };

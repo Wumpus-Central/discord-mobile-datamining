@@ -1,13 +1,13 @@
-// === Module 8068: AppStoreAgeSignalCache ===
+// === Module 8069: AppStoreAgeSignalCache ===
 
-// Module 8068 (AppStoreAgeSignalCache)
+// Module 8069 (AppStoreAgeSignalCache)
 import Storage2 from "Storage" /* 510 */;
-import SentryUtilsDefault from "SentryUtils" /* 1242 */;
-import ClientInfoUtils from "ClientInfoUtils" /* 1378 */;
-import AppStoreConsentReinstateEndpointExperiment from "AppStoreConsentReinstateEndpointExperiment" /* 8067 */;
-import _asyncLoop from "_asyncLoop" /* 8069 */;
-import _mod8072 from "module_8072" /* 8072 */;
-import UserStore from "UserStore" /* 1387 */;
+import SentryUtilsDefault from "SentryUtils" /* 1243 */;
+import ClientInfoUtils from "ClientInfoUtils" /* 1379 */;
+import AppStoreConsentReinstateEndpointExperiment from "AppStoreConsentReinstateEndpointExperiment" /* 8068 */;
+import _asyncLoop from "_asyncLoop" /* 8070 */;
+import _mod8073 from "module_8073" /* 8073 */;
+import UserStore from "UserStore" /* 1388 */;
 
 require = fn;
 function isAgeSignalCacheEnabled() {
@@ -68,7 +68,7 @@ function hashAgeSignal(ageUpper) {
   items[7] = str6;
   const joined = items.join("|");
   const obj = _asyncLoop;
-  const obj2 = _mod8072;
+  const obj2 = _mod8073;
   return obj.bytesToHex(obj2.sha256(_asyncLoop.utf8ToBytes(joined)));
 }
 const set = new Set(["no_change", "stronger_verification", "underage_banned", "no_age_signal", "auto_collected_outside_mandate"]);

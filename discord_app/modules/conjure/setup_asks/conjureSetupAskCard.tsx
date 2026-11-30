@@ -3,7 +3,7 @@
 // Module 18730 (conjureSetupAskCard)
 import conjureSettingsAsks from "conjureSettingsAsks" /* 18664 */;
 import noop from "module_19" /* 19 */;
-import ConjureSettingsStore from "ConjureSettingsStore" /* 7710 */;
+import ConjureSettingsStore from "ConjureSettingsStore" /* 7711 */;
 
 const require = globalThis.__r;
 
@@ -49,7 +49,7 @@ export function useConjureSetupAskCard(projectId, merged) {
     obj4.ask = obj5;
     ({ cardId, awaiting } = merged);
     const intl = tmp2(1112).intl;
-    obj4.body = intl.string(askId1(4245).MPGSHL);
+    obj4.body = intl.string(askId1(4246).MPGSHL);
     const fields = request.fields;
     obj4.keys = fields.map((name) => name.name);
     const fields1 = request.fields;
@@ -69,7 +69,7 @@ export function useConjureSetupAskCard(projectId, merged) {
     ({ saved: obj13.saved, superseded: obj13.superseded } = conjureSettingsAskSource);
     obj6.ask = obj7;
     const intl6 = tmp2(1112).intl;
-    obj6.body = intl6.string(askId1(4245).XuOf5s);
+    obj6.body = intl6.string(askId1(4246).XuOf5s);
     obj6.keys = request2.keys;
     obj6.tags = [];
     obj6.summary = summary.join(" \u00B7 ");
@@ -118,13 +118,13 @@ export function useConjureSetupAskCard(projectId, merged) {
   const obj8 = { state: conjureSetupAskStateResult, copy: null, awaiting: null, note: null, tags: null, summary: null, editForm: null, entering: null, transitionId: null, markSaved: null };
   const obj9 = { title: null, open: null, saved: null, superseded: null };
   const intl2 = tmp2(1112).intl;
-  obj9.title = intl2.string(tmp9(4245)["jZjP+I"]);
+  obj9.title = intl2.string(tmp9(4246)["jZjP+I"]);
   const intl3 = tmp2(1112).intl;
-  obj9.open = intl3.string(tmp9(4245).d49riY);
+  obj9.open = intl3.string(tmp9(4246).d49riY);
   const intl4 = tmp2(1112).intl;
-  obj9.saved = intl4.string(tmp9(4245).AxBLLy);
+  obj9.saved = intl4.string(tmp9(4246).AxBLLy);
   const intl5 = tmp2(1112).intl;
-  obj9.superseded = intl5.string(tmp9(4245)["+uXDk+"]);
+  obj9.superseded = intl5.string(tmp9(4246)["+uXDk+"]);
   obj8.copy = obj9;
   obj8.awaiting = obj6.awaiting;
   if (note == null) {

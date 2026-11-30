@@ -2,11 +2,11 @@
 
 // Module 19567 (VoicePanelPIP)
 import util from "util" /* 1112 */;
-import _mod1707 from "module_1707" /* 1707 */;
-import embeddedActivityLocationUtils from "embeddedActivityLocationUtils" /* 4964 */;
-import native from "native" /* 5104 */;
-import LegacyBaseButton from "LegacyBaseButton" /* 5303 */;
-import ExternalPipDefault from "ExternalPip" /* 5952 */;
+import _mod1708 from "module_1708" /* 1708 */;
+import embeddedActivityLocationUtils from "embeddedActivityLocationUtils" /* 4965 */;
+import native from "native" /* 5105 */;
+import LegacyBaseButton from "LegacyBaseButton" /* 5304 */;
+import ExternalPipDefault from "ExternalPip" /* 5953 */;
 import FramesActionCreatorsDefault from "FramesActionCreators" /* 9998 */;
 import EmbeddedActivitiesActionCreatorsAll from "EmbeddedActivitiesActionCreators" /* 10048 */;
 import VoicePanelStateContextDefault from "VoicePanelStateContext" /* 11791 */;
@@ -17,9 +17,9 @@ import VoicePanelPIPUtils from "VoicePanelPIPUtils" /* 19409 */;
 import VoicePanelPIPScaleCache from "VoicePanelPIPScaleCache" /* 19478 */;
 import utils_triggerIOSHapticDefault from "utils/triggerIOSHaptic" /* 19486 */;
 import noop from "module_19" /* 19 */;
-import EmbeddedActivitiesStore from "EmbeddedActivitiesStore" /* 4891 */;
-import FramesStore from "FramesStore" /* 6936 */;
-import VoicePanelStore from "VoicePanelStore" /* 6965 */;
+import EmbeddedActivitiesStore from "EmbeddedActivitiesStore" /* 4892 */;
+import FramesStore from "FramesStore" /* 6937 */;
+import VoicePanelStore from "VoicePanelStore" /* 6966 */;
 
 require = fn;
 class VoicePanelPIPTiles {
@@ -471,7 +471,7 @@ class VoicePanelPIPTiles {
         constructor(arg0) {
           closure_0 = arg0;
           allTouches = arg0.allTouches;
-          found = allTouches.filter(/* F143401 */ function() { ... });
+          found = allTouches.filter(/* F143416 */ function() { ... });
           if (0 !== found.length) {
             tmp4 = closure_2;
             tmp5 = closure_2(found);
@@ -495,7 +495,7 @@ class VoicePanelPIPTiles {
       VoicePanelPIPTsx8.__workletHash = 6786919878348;
       VoicePanelPIPTsx8.__initData = tmp14;
       const onTouchesDownResult = result.onTouchesDown(VoicePanelPIPTsx7);
-      const items4 = [closure_29, getTouchesCentroid, getTouchesSpread, closure_1_17, callback2, 8, closure_1_16, VoicePanelPIPUtils.clampPIPScale, c11, c7, c6, LegacyBaseButton.State, 10, VoicePanelPIPUtils.getClampedPIPPosition, c12, VoicePanelPIPUtils.getScaledPIPContainerHeight, c15, updateSharedValueIfChangedDefault, c13, _mod1707.scheduleOnRN, utils_triggerIOSHapticDefault];
+      const items4 = [closure_29, getTouchesCentroid, getTouchesSpread, closure_1_17, callback2, 8, closure_1_16, VoicePanelPIPUtils.clampPIPScale, c11, c7, c6, LegacyBaseButton.State, 10, VoicePanelPIPUtils.getClampedPIPPosition, c12, VoicePanelPIPUtils.getScaledPIPContainerHeight, c15, updateSharedValueIfChangedDefault, c13, _mod1708.scheduleOnRN, utils_triggerIOSHapticDefault];
       c0 = undefined;
       c1 = undefined;
       c2 = undefined;
@@ -630,7 +630,7 @@ class VoicePanelPIPTiles {
       VoicePanelPIPTsx9.__workletHash = 14940261768507;
       VoicePanelPIPTsx9.__initData = tmp23;
       const onTouchesUpResult = result.onTouchesDown(VoicePanelPIPTsx7).onTouchesUp(VoicePanelPIPTsx8);
-      const items6 = [closure_30, closure_1_17, closure_1_19, c15, updateSharedValueIfChangedDefault, c13, closure_22, _mod1707.scheduleOnRN, ExternalPipDefault.updateSourceTrackingView, callback2, VoicePanelPIPScaleCache.setVoicePanelPIPScaleCached, closure_1_16];
+      const items6 = [closure_30, closure_1_17, closure_1_19, c15, updateSharedValueIfChangedDefault, c13, closure_22, _mod1708.scheduleOnRN, ExternalPipDefault.updateSourceTrackingView, callback2, VoicePanelPIPScaleCache.setVoicePanelPIPScaleCached, closure_1_16];
       c0 = undefined;
       c1 = undefined;
       c2 = undefined;
@@ -704,7 +704,7 @@ class VoicePanelPIPTiles {
       const TapResult = Gesture2.Tap();
       const tmp3 = c1;
       const enabledResult = Gesture2.Tap().enabled(tmp4);
-      items = [closure_32, _mod1707.scheduleOnRN, c8];
+      items = [closure_32, _mod1708.scheduleOnRN, c8];
       c0 = undefined;
       c1 = undefined;
       [tmp7, tmp8, tmp9] = items;
@@ -724,7 +724,7 @@ class VoicePanelPIPTiles {
       const numberOfTapsResult = Gesture2.Tap().enabled(tmp4).maxDistance(30).onStart(VoicePanelPIPTsx12).numberOfTaps(2);
       const TapResult1 = Gesture3.Tap();
       const enabledResult1 = Gesture3.Tap().enabled(true);
-      const items2 = [closure_33, tmp3, _mod1707.scheduleOnRN, c0, state, c9, constants, c4, VoicePanelControlsModes, c10, c5];
+      const items2 = [closure_33, tmp3, _mod1708.scheduleOnRN, c0, state, c9, constants, c4, VoicePanelControlsModes, c10, c5];
       c0 = undefined;
       c1 = undefined;
       c2 = undefined;
@@ -819,7 +819,7 @@ class VoicePanelPIPTiles {
     memo2 = obj.useMemo(() => {
       const Gesture = LegacyBaseButton.Gesture;
       const TapResult = Gesture.Tap();
-      items = [closure_34, _mod1707.scheduleOnRN, closure_1_22];
+      items = [closure_34, _mod1708.scheduleOnRN, closure_1_22];
       c0 = undefined;
       c1 = undefined;
       [tmp, tmp2, tmp3] = items;
@@ -1138,11 +1138,11 @@ const VoicePanelConstants = fn(11792);
 const VoicePanelControlsModes = fn(11790).VoicePanelControlsModes;
 const VoicePanelPIPConstants = fn(19410);
 ({ PIP_FIRST_FRAME_DELAY_MS: closure_12, VoicePanelPIPModes: map1 } = VoicePanelPIPConstants);
-const ActivityPanelModes = fn(5669).ActivityPanelModes;
-const isLaunched = fn(6937).isLaunched;
+const ActivityPanelModes = fn(5670).ActivityPanelModes;
+const isLaunched = fn(6938).isLaunched;
 const jsxProd = fn(21);
 ({ jsx: closure_16, jsxs: closure_17 } = jsxProd);
-const createStyles = fn(5043);
+const createStyles = fn(5044);
 let obj = { container: { position: "absolute", zIndex: 10 }, pipContentWrapper: { backgroundColor: "black" }, inAppElevationShadow: {}, pipMask: null, multiPipContainer: null, pushToTalkContainer: null };
 let obj3 = {};
 let merged = Object.assign(StyleSheet.absoluteFillObject);

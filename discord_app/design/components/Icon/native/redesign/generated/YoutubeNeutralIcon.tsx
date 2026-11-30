@@ -2,7 +2,7 @@
 
 // Module 13320 (YoutubeNeutralIcon)
 import nativeDefault from "native" /* 575 */;
-import BaseIconImage from "BaseIconImage" /* 5729 */;
+import BaseIconImage from "BaseIconImage" /* 5730 */;
 import _mod13321 from "module_13321" /* 13321 */;
 import noop from "module_19" /* 19 */;
 

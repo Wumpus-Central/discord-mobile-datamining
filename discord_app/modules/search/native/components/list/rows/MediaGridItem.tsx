@@ -2,9 +2,9 @@
 
 // Module 19006 (MediaGridItem)
 import nativeDefault from "native" /* 575 */;
-import _modDef1654 from "module_1654" /* 1654 */;
+import _modDef1655 from "module_1655" /* 1655 */;
 import noop from "module_19" /* 19 */;
-import ChannelStore from "ChannelStore" /* 4892 */;
+import ChannelStore from "ChannelStore" /* 4893 */;
 
 const require = globalThis.__r;
 
@@ -14,7 +14,7 @@ get_ActivityIndicator = fn(17);
 const SearchMediaTypes = fn(9020).SearchMediaTypes;
 const jsxProd = fn(21);
 ({ jsx: closure_9, jsxs: closure_10 } = jsxProd);
-const createStyles = fn(5043);
+const createStyles = fn(5044);
 const obj = { container: { borderRadius: nativeDefault.radii.xs, overflow: "hidden", backgroundColor: nativeDefault.colors.BORDER_SUBTLE }, avatar: { position: "absolute", top: 8, right: 8 }, card: { padding: 0 } };
 let closure_11 = createStyles.createStyles(obj);
 let closure_12 = { HIDDEN: 0, [0]: "HIDDEN", VISIBLE: 1, [1]: "VISIBLE" };
@@ -57,8 +57,8 @@ export default noop.memo(function MediaGridItem(media) {
     _undefined2({ media, originView: ref.current });
   }, items2);
   const obj2 = require("initialize");
-  sharedValue = require("module_1654").useSharedValue(animate ? constants.HIDDEN : constants.VISIBLE);
-  const tmp3Result = require("module_1654");
+  sharedValue = require("module_1655").useSharedValue(animate ? constants.HIDDEN : constants.VISIBLE);
+  const tmp3Result = require("module_1655");
   const items3 = [closure_13, require("timing/timing").withTiming, sharedValue, require("timingPresets").timingStandard];
   _require = undefined;
   importDefault = undefined;
@@ -75,7 +75,7 @@ export default noop.memo(function MediaGridItem(media) {
   MediaGridItemTsx1.__workletHash = 6522710444704;
   MediaGridItemTsx1.__initData = tmp11;
   const items5 = [sharedValue];
-  const animatedStyle = require("module_1654").useAnimatedStyle(MediaGridItemTsx1);
+  const animatedStyle = require("module_1655").useAnimatedStyle(MediaGridItemTsx1);
   const effect = obj.useEffect(() => {
     const result = sharedValue.set(constants.VISIBLE);
   }, items5);
@@ -132,13 +132,13 @@ export default noop.memo(function MediaGridItem(media) {
   if (tmp18Result8) {
     const obj11 = { style: tmp.avatar, children: null };
     const obj12 = { shadow: "low", style: tmp.card, children: null };
-    const obj13 = { source: memo, size: tmp3(1186).AvatarSizes.XSMALL, avatarDecoration: media.author.avatarDecoration };
-    obj12.children = closure_9(tmp3(1186).Avatar, obj13);
-    obj11.children = closure_9(tmp3(6145).Card, obj12);
+    const obj13 = { source: memo, size: tmp3(1187).AvatarSizes.XSMALL, avatarDecoration: media.author.avatarDecoration };
+    obj12.children = closure_9(tmp3(1187).Avatar, obj13);
+    obj11.children = closure_9(tmp3(6146).Card, obj12);
     tmp18Result8 = closure_9(stateFromStores, obj11);
   }
   items8[4] = tmp18Result8;
   obj4.children = items8;
   obj3.children = closure_10(sharedValue, obj4);
-  return closure_9(_modDef1654.View, obj3);
+  return closure_9(_modDef1655.View, obj3);
 });

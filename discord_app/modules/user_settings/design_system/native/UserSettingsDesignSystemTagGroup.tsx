@@ -2,10 +2,10 @@
 
 // Module 17472 (UserSettingsDesignSystemTagGroup)
 import nativeDefault from "native" /* 575 */;
-import useToken from "useToken" /* 5607 */;
-import Text_Text from "Text/Text" /* 5634 */;
-import Stack_Stack from "Stack/Stack" /* 6115 */;
-import Card from "Card" /* 6145 */;
+import useToken from "useToken" /* 5608 */;
+import Text_Text from "Text/Text" /* 5635 */;
+import Stack_Stack from "Stack/Stack" /* 6116 */;
+import Card from "Card" /* 6146 */;
 import TagGroup from "TagGroup" /* 15465 */;
 import noop from "module_19" /* 19 */;
 
@@ -14,7 +14,7 @@ get_ActivityIndicator = fn(17);
 ({ ScrollView: c3, View: closure_4 } = get_ActivityIndicator);
 const jsxProd = fn(21);
 ({ jsx: hasOwnProperty, jsxs: closure_6 } = jsxProd);
-const createStyles = fn(5043);
+const createStyles = fn(5044);
 let obj2 = { container: { padding: nativeDefault.space.PX_16 }, narrow: { width: "60%" } };
 let closure_7 = createStyles.createStyles(obj2);
 let items = [{ id: "art", label: "Art" }, { id: "music", label: "Music" }];

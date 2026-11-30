@@ -1,7 +1,7 @@
 // === Module 18071: CheersSpotIllustration ===
 
 // Module 18071 (CheersSpotIllustration)
-import assetHelpers from "assetHelpers" /* 7261 */;
+import assetHelpers from "assetHelpers" /* 7262 */;
 import _modDef18072 from "module_18072" /* 18072 */;
 import _modDef18073 from "module_18073" /* 18073 */;
 import _modDef18074 from "module_18074" /* 18074 */;

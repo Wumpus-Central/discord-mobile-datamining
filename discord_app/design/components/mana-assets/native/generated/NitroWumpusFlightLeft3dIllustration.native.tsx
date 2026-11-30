@@ -1,7 +1,7 @@
 // === Module 13936: NitroWumpusFlightLeft3dIllustration ===
 
 // Module 13936 (NitroWumpusFlightLeft3dIllustration)
-import assetHelpers from "assetHelpers" /* 7261 */;
+import assetHelpers from "assetHelpers" /* 7262 */;
 import _modDef13937 from "module_13937" /* 13937 */;
 import _modDef13938 from "module_13938" /* 13938 */;
 import _modDef13939 from "module_13939" /* 13939 */;

@@ -6,21 +6,21 @@ import discord_common_shallowEqualDefault from "discord_common/shallowEqual" /* 
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import Constants from "Constants" /* 1071 */;
 import Constants2 from "Constants" /* 1082 */;
-import ReactBatchUpdates from "ReactBatchUpdates" /* 1263 */;
-import PlatformUtils from "PlatformUtils" /* 1379 */;
-import RootNavigationRef from "RootNavigationRef" /* 5220 */;
-import ActivityPanelConstants from "ActivityPanelConstants" /* 5669 */;
-import MessageActionCreatorsDefault from "MessageActionCreators" /* 8245 */;
+import ReactBatchUpdates from "ReactBatchUpdates" /* 1264 */;
+import PlatformUtils from "PlatformUtils" /* 1380 */;
+import RootNavigationRef from "RootNavigationRef" /* 5221 */;
+import ActivityPanelConstants from "ActivityPanelConstants" /* 5670 */;
+import MessageActionCreatorsDefault from "MessageActionCreators" /* 8246 */;
 import get_ActivityIndicator from "module_17" /* 17 */;
-import EmbeddedActivitiesStore from "EmbeddedActivitiesStore" /* 4891 */;
-import VoicePanelStore from "VoicePanelStore" /* 6965 */;
-import ChannelStore from "ChannelStore" /* 4892 */;
-import MessageStore from "MessageStore" /* 6391 */;
-import PermissionStore from "PermissionStore" /* 4975 */;
-import AppStateStore from "AppStateStore" /* 2119 */;
+import EmbeddedActivitiesStore from "EmbeddedActivitiesStore" /* 4892 */;
+import VoicePanelStore from "VoicePanelStore" /* 6966 */;
+import ChannelStore from "ChannelStore" /* 4893 */;
+import MessageStore from "MessageStore" /* 6392 */;
+import PermissionStore from "PermissionStore" /* 4976 */;
+import AppStateStore from "AppStateStore" /* 2120 */;
 import MediaPlaybackPanelConstants from "MediaPlaybackPanelConstants" /* 15992 */;
 import module_560 from "module_560" /* 560 */;
-import LifecycleManager from "LifecycleManager" /* 2122 */;
+import LifecycleManager from "LifecycleManager" /* 2123 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;
@@ -41,12 +41,12 @@ const useMediaPlayerManagerStore = module_560.create((arg0) => {
     wasPipClosedByUser: null,
     progress: null,
     rate: "formatToPlainString",
-    showPip: 272,
+    showPip: "Djibouti",
     closePip() {
       ReactBatchUpdates.batchUpdates(() => closure_1_0({ showPip: false }));
     },
     displayedMediaItemIdsPerChannel: {},
-    currentlyDisplayedChannelId: 0.45
+    currentlyDisplayedChannelId: null
   };
   return obj;
 });
@@ -117,7 +117,7 @@ prototype["_initialize"] = function _initialize() {
 };
 prototype["updateMediaPermissions"] = function updateMediaPermissions() {
   const self = this;
-  self(1263).batchUpdates(() => {
+  self(1264).batchUpdates(() => {
     const activeMediaPlayerSource = obj.getState().activeMediaPlayerSource;
     let channelId;
     if (activeMediaPlayerSource != null) {
@@ -173,7 +173,7 @@ prototype["userDidClosePip"] = function userDidClosePip() {
 };
 prototype["pauseAndClosePip"] = function pauseAndClosePip() {
   const self = this;
-  self(1263).batchUpdates(() => {
+  self(1264).batchUpdates(() => {
     self.pauseCurrentPlayer();
     obj.setState({ wasPipClosedByUser: true, showPip: false });
   });
@@ -277,7 +277,7 @@ prototype["handleMediaPlayerPlaybackProgressUpdated"] = function handleMediaPlay
 prototype["handleMediaPlayerPlaybackSourceChanged"] = function handleMediaPlayerPlaybackSourceChanged(source) {
   const self = this;
   source = source.source;
-  source(1263).batchUpdates(() => {
+  source(1264).batchUpdates(() => {
     let id;
     state = obj.getState();
     if (source != null) {

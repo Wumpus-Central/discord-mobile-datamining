@@ -1,7 +1,7 @@
 // === Module 20010: AppMagnifierSpotIllustration ===
 
 // Module 20010 (AppMagnifierSpotIllustration)
-import assetHelpers from "assetHelpers" /* 7261 */;
+import assetHelpers from "assetHelpers" /* 7262 */;
 import _modDef20011 from "module_20011" /* 20011 */;
 import _modDef20012 from "module_20012" /* 20012 */;
 import _modDef20013 from "module_20013" /* 20013 */;

@@ -1,7 +1,7 @@
 // === Module 17252: GeneratedTestUsersModels ===
 
 // Module 17252 (GeneratedTestUsersModels)
-import Record from "Record" /* 1407 */;
+import Record from "Record" /* 1408 */;
 
 let GeneratedTestPoolRecord;
 class GeneratedTestPoolRecord extends tmp2 {

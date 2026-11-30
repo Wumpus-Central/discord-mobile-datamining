@@ -3,11 +3,11 @@
 // Module 8843 (useHeroColors)
 import _modDef671 from "module_671" /* 671 */;
 import utils_ColorUtils from "utils/ColorUtils" /* 1089 */;
-import tinycolorDefault from "tinycolor" /* 6321 */;
+import tinycolorDefault from "tinycolor" /* 6322 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
-import AccessibilityStore from "AccessibilityStore" /* 5044 */;
-import ThemeStore from "ThemeStore" /* 1191 */;
+import AccessibilityStore from "AccessibilityStore" /* 5045 */;
+import ThemeStore from "ThemeStore" /* 1192 */;
 
 require = fn;
 let c7 = 0.725;
@@ -23,7 +23,7 @@ export default function useHeroColors(pendingAvatarSrc) {
   let obj2 = first(504);
   const fallbackHeroColor = first(8844).getFallbackHeroColor(stateFromStores1, stateFromStores);
   let obj3 = first(8844);
-  let tmp4 = _slicedToArray(first(6369).useAvatarColors(pendingAvatarSrc, fallbackHeroColor), 2);
+  let tmp4 = _slicedToArray(first(6370).useAvatarColors(pendingAvatarSrc, fallbackHeroColor), 2);
   first = tmp4[0];
   closure_1 = tmp6;
   const items2 = [first, tmp4[1]];
@@ -82,7 +82,7 @@ export function getHeroColors(game_name) {
   if (AccessibilityStore.desaturateUserColors) {
     num = AccessibilityStore.saturation;
   }
-  const useColorStore = tmp2(6369).useColorStore;
+  const useColorStore = tmp2(6370).useColorStore;
   const arr = useColorStore.getState().palette[game_name];
   let mapped;
   if (arr != null) {

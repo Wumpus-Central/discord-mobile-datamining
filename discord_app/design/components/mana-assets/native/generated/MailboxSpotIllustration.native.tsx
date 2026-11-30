@@ -1,7 +1,7 @@
 // === Module 18311: MailboxSpotIllustration ===
 
 // Module 18311 (MailboxSpotIllustration)
-import assetHelpers from "assetHelpers" /* 7261 */;
+import assetHelpers from "assetHelpers" /* 7262 */;
 import _modDef18312 from "module_18312" /* 18312 */;
 import _modDef18313 from "module_18313" /* 18313 */;
 import _modDef18314 from "module_18314" /* 18314 */;

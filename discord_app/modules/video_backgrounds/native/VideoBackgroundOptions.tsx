@@ -2,17 +2,17 @@
 
 // Module 10427 (VideoBackgroundOptions)
 import nativeDefault from "native" /* 575 */;
-import FastImageDefault from "FastImage" /* 5730 */;
-import getDefaultBackgroundDataDefault from "getDefaultBackgroundData" /* 6019 */;
+import FastImageDefault from "FastImage" /* 5731 */;
+import getDefaultBackgroundDataDefault from "getDefaultBackgroundData" /* 6020 */;
 import noop from "module_19" /* 19 */;
 
 const require = globalThis.__r;
 
 const require = fn;
-const BLUR_BACKGROUND_OPTION = fn(6008).BLUR_BACKGROUND_OPTION;
+const BLUR_BACKGROUND_OPTION = fn(6009).BLUR_BACKGROUND_OPTION;
 const jsx = fn(21).jsx;
 const none = "none";
-const createStyles = fn(5043);
+const createStyles = fn(5044);
 let obj2 = { imageThumbnail: null };
 let size = { width: nativeDefault.modules.mobile.TABLE_ROW_ICON_SIZE, height: nativeDefault.modules.mobile.TABLE_ROW_ICON_SIZE, borderRadius: nativeDefault.radii.lg };
 obj2.imageThumbnail = size;

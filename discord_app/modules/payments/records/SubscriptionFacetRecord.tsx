@@ -1,7 +1,7 @@
 // === Module 9122: SubscriptionFacetRecord ===
 
 // Module 9122 (SubscriptionFacetRecord)
-import Record from "Record" /* 1407 */;
+import Record from "Record" /* 1408 */;
 
 const prototype = function SubscriptionFacetRecord(subscriptionId) {
   const tmp = new prototype(new.target, new.target);

@@ -2,25 +2,25 @@
 
 // Module 18216 (useVoicePanelVideoToggle)
 import util from "util" /* 1112 */;
-import useAlertStore from "useAlertStore" /* 6048 */;
-import StreamPermissionUtils from "StreamPermissionUtils" /* 6823 */;
-import CallsUtils from "CallsUtils" /* 8637 */;
+import useAlertStore from "useAlertStore" /* 6049 */;
+import StreamPermissionUtils from "StreamPermissionUtils" /* 6824 */;
+import CallsUtils from "CallsUtils" /* 8638 */;
 import openIgnoreThermalStateAlert from "openIgnoreThermalStateAlert" /* 10046 */;
 import VoicePanelVideoGuardErrorAlert from "VoicePanelVideoGuardErrorAlert" /* 14094 */;
 import VoicePanelNoVideoPermissionsAlert from "VoicePanelNoVideoPermissionsAlert" /* 18217 */;
 import noop from "module_19" /* 19 */;
 import ChannelCallLifecycleStore from "ChannelCallLifecycleStore" /* 10024 */;
-import ChannelStore from "ChannelStore" /* 4892 */;
-import GuildStore from "GuildStore" /* 4914 */;
-import MediaEngineStore from "MediaEngineStore" /* 2132 */;
-import PermissionStore from "PermissionStore" /* 4975 */;
+import ChannelStore from "ChannelStore" /* 4893 */;
+import GuildStore from "GuildStore" /* 4915 */;
+import MediaEngineStore from "MediaEngineStore" /* 2133 */;
+import PermissionStore from "PermissionStore" /* 4976 */;
 
 const require = globalThis.__r;
 const VoicePanelVideoGuardErrorAlertDefault = VoicePanelVideoGuardErrorAlert;
 const VoicePanelNoVideoPermissionsAlertDefault = VoicePanelNoVideoPermissionsAlert;
 
 require = fn;
-const Features = fn(5855).Features;
+const Features = fn(5856).Features;
 const jsx = fn(21).jsx;
 const size = fn(2);
 let result = size.fileFinishedImporting("modules/voice_panel/native/controls/buttons/useVoicePanelVideoToggle.tsx");

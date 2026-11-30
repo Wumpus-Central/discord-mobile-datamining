@@ -3,9 +3,9 @@
 // Module 15028 (ConjureCustomWidgetAddOption)
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1112 */;
-import _modDef4245 from "module_4245" /* 4245 */;
-import ActionSheetActionCreators from "ActionSheetActionCreators" /* 5257 */;
-import RowButton from "RowButton" /* 8090 */;
+import _modDef4246 from "module_4246" /* 4246 */;
+import ActionSheetActionCreators from "ActionSheetActionCreators" /* 5258 */;
+import RowButton from "RowButton" /* 8091 */;
 import ConjureMobileExperiment from "ConjureMobileExperiment" /* 11465 */;
 import MagicWandIcon from "MagicWandIcon" /* 11497 */;
 import ConjureCustomWidget from "ConjureCustomWidget" /* 15021 */;
@@ -16,7 +16,7 @@ require = fn;
 const View = fn(17).View;
 const jsx = fn(21).jsx;
 const ConjureCustomWidgetAddOption = "ConjureCustomWidgetAddOption";
-const createStyles = fn(5043);
+const createStyles = fn(5044);
 const obj2 = { container: { marginBottom: nativeDefault.space.PX_16 } };
 let closure_7 = createStyles.createStyles(obj2);
 const size = fn(2);
@@ -33,9 +33,9 @@ export default function ConjureCustomWidgetAddOption() {
     const obj5 = { IconComponent: MagicWandIcon.MagicWandIcon, variant: "secondary" };
     obj4.icon = jsx(RowButton.RowButton.Icon, { IconComponent: MagicWandIcon.MagicWandIcon, variant: "secondary" });
     const intl = util.intl;
-    obj4.label = intl.string(_modDef4245["5WHmVU"]);
+    obj4.label = intl.string(_modDef4246["5WHmVU"]);
     const intl2 = util.intl;
-    obj4.subLabel = intl2.string(_modDef4245.yI85oV);
+    obj4.subLabel = intl2.string(_modDef4246.yI85oV);
     obj4.onPress = tmp6;
     obj3.children = jsx(RowButton.RowButton, { icon: null, label: null, subLabel: null, onPress: null });
     tmp7 = <View style={tmp.container}>{null}</View>;

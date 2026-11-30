@@ -2,18 +2,18 @@
 
 // Module 18175 (useYouBarAccessibilityLabel)
 import util from "util" /* 1112 */;
-import UserUtils from "UserUtils" /* 5099 */;
+import UserUtils from "UserUtils" /* 5100 */;
 import useDiscoverableApplicationStream from "useDiscoverableApplicationStream" /* 11367 */;
 import useUserVoiceActivity from "useUserVoiceActivity" /* 11368 */;
 import isGameActivityDefault from "isGameActivity" /* 11374 */;
 import getActivityStatusTextDefault from "getActivityStatusText" /* 11376 */;
-import ApplicationStreamingStore from "ApplicationStreamingStore" /* 6813 */;
-import ChannelStore from "ChannelStore" /* 4892 */;
-import PermissionStore from "PermissionStore" /* 4975 */;
-import PresenceStore from "PresenceStore" /* 6014 */;
-import RelationshipStore from "RelationshipStore" /* 4985 */;
-import SelfPresenceStore from "SelfPresenceStore" /* 7654 */;
-import VoiceStateStore from "VoiceStateStore" /* 5691 */;
+import ApplicationStreamingStore from "ApplicationStreamingStore" /* 6814 */;
+import ChannelStore from "ChannelStore" /* 4893 */;
+import PermissionStore from "PermissionStore" /* 4976 */;
+import PresenceStore from "PresenceStore" /* 6015 */;
+import RelationshipStore from "RelationshipStore" /* 4986 */;
+import SelfPresenceStore from "SelfPresenceStore" /* 7655 */;
+import VoiceStateStore from "VoiceStateStore" /* 5692 */;
 
 const require = globalThis.__r;
 
@@ -23,7 +23,7 @@ const size = fn(2);
 const result = size.fileFinishedImporting("modules/main_tabs_v2/native/you_bar/hooks/useYouBarAccessibilityLabel.tsx");
 
 export function useYouBarAccessibilityLabel(stateFromStores) {
-  _require = id(5099).useName(stateFromStores);
+  _require = id(5100).useName(stateFromStores);
   id = undefined;
   if (stateFromStores != null) {
     id = stateFromStores.id;
@@ -34,7 +34,7 @@ export function useYouBarAccessibilityLabel(stateFromStores) {
   if (setting != null) {
     text = setting.text;
   }
-  let obj = id(5099);
+  let obj = id(5100);
   let tmp6 = null;
   if ("" !== text) {
     tmp6 = text;

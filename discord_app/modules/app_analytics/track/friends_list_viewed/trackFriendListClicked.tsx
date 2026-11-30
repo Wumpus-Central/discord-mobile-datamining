@@ -2,7 +2,7 @@
 
 // Module 19107 (trackFriendListClicked)
 import Constants from "Constants" /* 1071 */;
-import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1256 */;
+import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1257 */;
 import getTrackFriendsListViewedDataDefault from "getTrackFriendsListViewedData" /* 19105 */;
 import size from "module_2" /* 2 */;
 

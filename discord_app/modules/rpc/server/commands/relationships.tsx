@@ -2,11 +2,11 @@
 
 // Module 15919 (relationships)
 import BigFlagUtilsAll from "BigFlagUtils" /* 1083 */;
-import RPCErrorDefault from "RPCError" /* 7644 */;
+import RPCErrorDefault from "RPCError" /* 7645 */;
 import RPCHelpers from "RPCHelpers" /* 10223 */;
 import _slicedToArray from "module_32" /* 32 */;
-import RelationshipStore from "RelationshipStore" /* 4985 */;
-import UserStore from "UserStore" /* 1387 */;
+import RelationshipStore from "RelationshipStore" /* 4986 */;
+import UserStore from "UserStore" /* 1388 */;
 
 require = fn;
 const Constants = fn(1071);
@@ -15,8 +15,8 @@ let obj = {};
 const CONTEXT_MENU_ICON_NAMES = fn(15881);
 let obj3 = { scope: null, handler: null };
 let obj4 = {};
-let items = [fn(5781).OAuth2Scopes.RELATIONSHIPS_READ];
-obj4[fn(5797).RPC_SCOPE_CONFIG.ANY] = items;
+let items = [fn(5782).OAuth2Scopes.RELATIONSHIPS_READ];
+obj4[fn(5798).RPC_SCOPE_CONFIG.ANY] = items;
 obj3.scope = obj4;
 obj3.handler = function handler(socket) {
   const deserializer = BigFlagUtilsAll;

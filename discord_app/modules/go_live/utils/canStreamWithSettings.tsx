@@ -3,7 +3,7 @@
 // Module 10362 (canStreamWithSettings)
 import GoLiveAutoQualityExperiment from "GoLiveAutoQualityExperiment" /* 10363 */;
 import canUseStreamSettingDefault from "canUseStreamSetting" /* 10364 */;
-import StreamSettingsConstants from "StreamSettingsConstants" /* 5943 */;
+import StreamSettingsConstants from "StreamSettingsConstants" /* 5944 */;
 import size from "module_2" /* 2 */;
 
 ({ ApplicationStreamSettingRequirements: c3, ApplicationStreamPresets: closure_4 } = StreamSettingsConstants);

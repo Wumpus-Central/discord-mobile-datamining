@@ -3,19 +3,19 @@
 // Module 14453 (GuildSpaceLeaderboardSystemMessage)
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1112 */;
-import GuildLeaderboardTypes from "GuildLeaderboardTypes" /* 4963 */;
-import NicknameUtilsDefault from "NicknameUtils" /* 6807 */;
+import GuildLeaderboardTypes from "GuildLeaderboardTypes" /* 4964 */;
+import NicknameUtilsDefault from "NicknameUtils" /* 6808 */;
 import _modDef8801 from "module_8801" /* 8801 */;
 import renderer_EmbedUtils from "renderer/EmbedUtils" /* 8822 */;
 import GuildLeaderboardSystemMessageCopy from "GuildLeaderboardSystemMessageCopy" /* 10618 */;
 import useAuthorWithProcessedColor from "useAuthorWithProcessedColor" /* 12010 */;
 import formatUsernameOnClickDefault from "formatUsernameOnClick" /* 14380 */;
 import createCommonMessageDefault from "createCommonMessage" /* 14381 */;
-import ChannelStore from "ChannelStore" /* 4892 */;
-import UserStore from "UserStore" /* 1387 */;
+import ChannelStore from "ChannelStore" /* 4893 */;
+import UserStore from "UserStore" /* 1388 */;
 
 require = fn;
-const createStyles = fn(5043);
+const createStyles = fn(5044);
 let closure_5 = createStyles.createNativeStyleProperties({ iconTintColor: nativeDefault.colors.ICON_MUTED });
 const size = fn(2);
 let result = size.fileFinishedImporting("modules/messages/native/renderer/system_messages/GuildSpaceLeaderboardSystemMessage.tsx");

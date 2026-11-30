@@ -2,12 +2,12 @@
 
 // Module 12448 (ForumChannelStore)
 import _modDef38 from "module_38" /* 38 */;
-import ForumChannelAnalyticsManagerDefault from "ForumChannelAnalyticsManager" /* 8166 */;
-import ChannelStore from "ChannelStore" /* 4892 */;
+import ForumChannelAnalyticsManagerDefault from "ForumChannelAnalyticsManager" /* 8167 */;
+import ChannelStore from "ChannelStore" /* 4893 */;
 
 const require = fn;
 let set = new Set();
-let obj = { layoutType: fn(4902).ForumLayout.LIST, sortOrder: fn(4901).ThreadSortOrder.CREATION_DATE, tagFilter: set, tagSetting: fn(4903).ThreadSearchTagSetting.MATCH_SOME };
+let obj = { layoutType: fn(4903).ForumLayout.LIST, sortOrder: fn(4902).ThreadSortOrder.CREATION_DATE, tagFilter: set, tagSetting: fn(4904).ThreadSearchTagSetting.MATCH_SOME };
 let closure_6 = function ForumChannelStoreState(set, get) {
   obj = Object.create(new.target.prototype);
   obj.channelStates = {};

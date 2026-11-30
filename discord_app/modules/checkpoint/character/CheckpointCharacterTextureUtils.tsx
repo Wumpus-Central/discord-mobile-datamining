@@ -1,7 +1,7 @@
 // === Module 12681: CheckpointCharacterTextureUtils ===
 
 // Module 12681 (CheckpointCharacterTextureUtils)
-import getDevicePixelRatioDefault from "getDevicePixelRatio" /* 2023 */;
+import getDevicePixelRatioDefault from "getDevicePixelRatio" /* 2024 */;
 import CheckpointCharacterTextureAssets from "CheckpointCharacterTextureAssets" /* 12682 */;
 import size from "module_2" /* 2 */;
 

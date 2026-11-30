@@ -3,18 +3,18 @@
 // Module 15630
 import AssetJsonUtils from "AssetJsonUtils" /* 1116 */;
 import _mod15631 from "module_15631" /* 15631 */;
-import module_1151_mod from "module_1151" /* 1151 */;
+import module_1152_mod from "module_1152" /* 1152 */;
 import size from "module_2" /* 2 */;
 
-let module_1151 = module_1151_mod;
-const loader = module_1151.createLoader({
+let module_1152 = module_1152_mod;
+const loader = module_1152.createLoader({
   () => {
     const jsonAsset = AssetJsonUtils.loadJsonAsset(_mod15631);
     return jsonAsset.then((result) => ({ default: result }));
   }
 }, "en-US");
-let module_1151 = module_1151_mod;
-const messagesProxy = module_1151.makeMessagesProxy(loader);
+let module_1152 = module_1152_mod;
+const messagesProxy = module_1152.makeMessagesProxy(loader);
 const result = size.fileFinishedImporting("intl/messages/international.messages.js");
 
 export default messagesProxy;

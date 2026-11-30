@@ -1,12 +1,12 @@
-// === Module 5754: BrowserManager ===
+// === Module 5755: BrowserManager ===
 
-// Module 5754 (BrowserManager)
+// Module 5755 (BrowserManager)
 import ConstantsIOS from "ConstantsIOS" /* 1091 */;
-import GlobalUtils from "GlobalUtils" /* 1255 */;
-import PlatformUtils2 from "PlatformUtils" /* 1379 */;
-import LinkingDefault from "Linking" /* 5722 */;
-import NativeBrowserManagerModule from "NativeBrowserManagerModule" /* 5755 */;
-import NativeBrowserManagerModuleIOSDefault from "NativeBrowserManagerModuleIOS" /* 5756 */;
+import GlobalUtils from "GlobalUtils" /* 1256 */;
+import PlatformUtils2 from "PlatformUtils" /* 1380 */;
+import LinkingDefault from "Linking" /* 5723 */;
+import NativeBrowserManagerModule from "NativeBrowserManagerModule" /* 5756 */;
+import NativeBrowserManagerModuleIOSDefault from "NativeBrowserManagerModuleIOS" /* 5757 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 
 const NativeBrowserManagerModuleDefault = NativeBrowserManagerModule;
@@ -62,7 +62,7 @@ let closure_8 = async function _browserManagerClearWebsiteData() {
   }
 };
 const AppState = fn(17).AppState;
-const PlatformUtils = fn(1379);
+const PlatformUtils = fn(1380);
 if (PlatformUtils.isAndroid()) {
   let importDefaultResult = NativeBrowserManagerModuleDefault;
 } else {

@@ -2,17 +2,17 @@
 
 // Module 10137 (StreamTile)
 import nativeDefault from "native" /* 575 */;
-import native from "native" /* 1186 */;
-import LegacyBaseButton from "LegacyBaseButton" /* 5303 */;
-import Text_Text from "Text/Text" /* 5634 */;
-import Pressables from "Pressables" /* 6152 */;
+import native from "native" /* 1187 */;
+import LegacyBaseButton from "LegacyBaseButton" /* 5304 */;
+import Text_Text from "Text/Text" /* 5635 */;
+import Pressables from "Pressables" /* 6153 */;
 import useParticipantTileTapGestureDefault from "useParticipantTileTapGesture" /* 10135 */;
 import useVideoStreamErrorDefault from "useVideoStreamError" /* 10138 */;
 import VideoRenderer from "VideoRenderer" /* 10145 */;
 import StreamQualityLiveIndicatorDefault from "StreamQualityLiveIndicator" /* 10155 */;
 import _modDef10157 from "module_10157" /* 10157 */;
 import noop from "module_19" /* 19 */;
-import ApplicationStreamingStore from "ApplicationStreamingStore" /* 6813 */;
+import ApplicationStreamingStore from "ApplicationStreamingStore" /* 6814 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
 
 require = fn;
@@ -44,10 +44,10 @@ class StreamTextOverlay {
 get_ActivityIndicator = fn(17);
 ({ View: closure_4, StyleSheet } = get_ActivityIndicator);
 const ApplicationStreamStates = fn(1071).ApplicationStreamStates;
-const MediaEngineContextTypes = fn(5855).MediaEngineContextTypes;
+const MediaEngineContextTypes = fn(5856).MediaEngineContextTypes;
 const jsxProd = fn(21);
 ({ jsx: closure_10, jsxs: closure_11, Fragment: closure_12 } = jsxProd);
-const createStyles = fn(5043);
+const createStyles = fn(5044);
 let obj = { container: { flex: 1, alignItems: "center", justifyContent: "center", overflow: "hidden", width: "100%", backgroundColor: nativeDefault.colors.BLACK }, screenMessageContainer: null, screenMessageText: null, screenMessageSubtext: null, statusWrapper: null, liveTag: null };
 let obj4 = {};
 const merged = Object.assign(StyleSheet.absoluteFillObject);
@@ -55,14 +55,14 @@ obj4.flex = 1;
 obj4.padding = 8;
 obj4.alignItems = "center";
 obj4.justifyContent = "center";
-let ColorUtils = fn(5040);
+let ColorUtils = fn(5041);
 obj4.backgroundColor = ColorUtils.hexWithOpacity(nativeDefault.unsafe_rawColors.BLACK, 0.7);
 obj.screenMessageContainer = obj4;
 obj.screenMessageText = { lineHeight: 18 };
 let obj3 = { flex: 1, alignItems: "center", justifyContent: "center", overflow: "hidden", width: "100%", backgroundColor: nativeDefault.colors.BLACK };
 obj.screenMessageSubtext = { color: nativeDefault.unsafe_rawColors.PRIMARY_300, fontSize: 14, lineHeight: 18, textAlign: "center" };
 let size = { position: "absolute", bottom: 8, right: 8, backgroundColor: null, borderRadius: null, width: 24, height: 24, justifyContent: "center", alignItems: "center" };
-ColorUtils = fn(5040);
+ColorUtils = fn(5041);
 size.backgroundColor = ColorUtils.hexWithOpacity(nativeDefault.unsafe_rawColors.PRIMARY_700, 0.5);
 size.borderRadius = nativeDefault.radii.md;
 obj.statusWrapper = size;
@@ -97,10 +97,10 @@ let closure_15 = noop.memo(function StreamContent(participant) {
           const intl2 = tmp(1112).intl;
           obj5.title = intl2.string(tmp(1112).t["5q17w5"]);
           const intl3 = tmp(1112).intl;
-          const obj6 = { username: tmp4(6807).getName(stateFromStores.guildId, stateFromStores.channelId, user) };
+          const obj6 = { username: tmp4(6808).getName(stateFromStores.guildId, stateFromStores.channelId, user) };
           obj5.subtext = intl3.formatToPlainString(tmp(1112).t.meVVlb, obj6);
           tmp9 = closure_10(StreamTextOverlay, obj5);
-          const tmp4Result6 = tmp4(6807);
+          const tmp4Result6 = tmp4(6808);
         }
       }
       if (null != tmp5) {

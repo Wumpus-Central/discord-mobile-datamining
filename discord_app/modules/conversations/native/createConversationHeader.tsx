@@ -2,11 +2,11 @@
 
 // Module 12960 (createConversationHeader)
 import util from "util" /* 1112 */;
-import _modDef4147 from "module_4147" /* 4147 */;
+import _modDef4148 from "module_4148" /* 4148 */;
 import renderer_EmbedUtils from "renderer/EmbedUtils" /* 8822 */;
 import computeScrollData from "computeScrollData" /* 12024 */;
 import _modDef12961 from "module_12961" /* 12961 */;
-import RowGeneratorConstants from "RowGeneratorConstants" /* 8225 */;
+import RowGeneratorConstants from "RowGeneratorConstants" /* 8226 */;
 import size from "module_2" /* 2 */;
 
 ({ RowType: c3, SeparatorType: closure_4 } = RowGeneratorConstants);
@@ -15,7 +15,7 @@ const result = size.fileFinishedImporting("modules/conversations/native/createCo
 export default function createConversationHeader(conversationId) {
   const obj = { conversationId: conversationId.id, channelId: conversationId.channelId, startMessageId: conversationId.startMessageId, title: conversationId.title, expandIconUrl: renderer_EmbedUtils.getAssetUriForEmbed(_modDef12961), expandAccessibilityLabel: null };
   const intl = util.intl;
-  obj.expandAccessibilityLabel = intl.string(_modDef4147.pU5Dut);
+  obj.expandAccessibilityLabel = intl.string(_modDef4148.pU5Dut);
   return obj;
 };
 export function findConversationHeaderRowIndex(previousRows, startMessageId) {

@@ -2,7 +2,7 @@
 
 // Module 19253 (useSpamMessageRequestsCount)
 import initialize from "initialize" /* 504 */;
-import SpamMessageRequestStore from "SpamMessageRequestStore" /* 6947 */;
+import SpamMessageRequestStore from "SpamMessageRequestStore" /* 6948 */;
 
 require = fn;
 const size = fn(2);

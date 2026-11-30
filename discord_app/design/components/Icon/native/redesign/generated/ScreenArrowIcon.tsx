@@ -2,7 +2,7 @@
 
 // Module 13528 (ScreenArrowIcon)
 import nativeDefault from "native" /* 575 */;
-import BaseIconImage from "BaseIconImage" /* 5729 */;
+import BaseIconImage from "BaseIconImage" /* 5730 */;
 import _mod10382 from "module_10382" /* 10382 */;
 import noop from "module_19" /* 19 */;
 

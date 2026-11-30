@@ -2,12 +2,12 @@
 
 // Module 19701 (ChannelCallManager)
 import SoundpackStore from "SoundpackStore" /* 10301 */;
-import CallStore from "CallStore" /* 6940 */;
+import CallStore from "CallStore" /* 6941 */;
 import NotificationSettingsStore from "NotificationSettingsStore" /* 10601 */;
-import StreamerModeStore from "StreamerModeStore" /* 5100 */;
-import VoiceStateStore from "VoiceStateStore" /* 5691 */;
-import SortedVoiceStateStore from "SortedVoiceStateStore" /* 5854 */;
-import AutomaticLifecycleManager from "AutomaticLifecycleManager" /* 7475 */;
+import StreamerModeStore from "StreamerModeStore" /* 5101 */;
+import VoiceStateStore from "VoiceStateStore" /* 5692 */;
+import SortedVoiceStateStore from "SortedVoiceStateStore" /* 5855 */;
+import AutomaticLifecycleManager from "AutomaticLifecycleManager" /* 7476 */;
 
 let require = fn;
 const SoundUtils = fn(10300);

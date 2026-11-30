@@ -1,6 +1,6 @@
-// === Module 7711: ConjureSpendLimitStore ===
+// === Module 7712: ConjureSpendLimitStore ===
 
-// Module 7711 (ConjureSpendLimitStore)
+// Module 7712 (ConjureSpendLimitStore)
 import initializeDefault from "initialize" /* 504 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
 

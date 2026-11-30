@@ -2,7 +2,7 @@
 
 // Module 20442 (UserApplicationIdentityManager)
 import UserApplicationIdentityActionCreators from "UserApplicationIdentityActionCreators" /* 14674 */;
-import AutomaticLifecycleManager from "AutomaticLifecycleManager" /* 7475 */;
+import AutomaticLifecycleManager from "AutomaticLifecycleManager" /* 7476 */;
 
 require = fn;
 function handleUserApplicationIdentityGatewayEvent(user_id) {

@@ -1,7 +1,7 @@
 // === Module 11892: useIsPinotMemberCoachmarkEligible ===
 
 // Module 11892 (useIsPinotMemberCoachmarkEligible)
-import PinotExperiment from "PinotExperiment" /* 8553 */;
+import PinotExperiment from "PinotExperiment" /* 8554 */;
 import useIsChannelPinotPromotable from "useIsChannelPinotPromotable" /* 11887 */;
 import useCanMessageInPinotChannel from "useCanMessageInPinotChannel" /* 11890 */;
 import PinotMemberSettingState from "PinotMemberSettingState" /* 11893 */;

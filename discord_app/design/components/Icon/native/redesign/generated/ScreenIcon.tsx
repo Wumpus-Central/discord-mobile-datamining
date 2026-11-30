@@ -2,7 +2,7 @@
 
 // Module 13365 (ScreenIcon)
 import nativeDefault from "native" /* 575 */;
-import BaseIconImage from "BaseIconImage" /* 5729 */;
+import BaseIconImage from "BaseIconImage" /* 5730 */;
 import _mod13366 from "module_13366" /* 13366 */;
 import noop from "module_19" /* 19 */;
 

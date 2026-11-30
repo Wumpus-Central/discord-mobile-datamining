@@ -1,8 +1,8 @@
 // === Module 10145: VideoRenderer ===
 
 // Module 10145 (VideoRenderer)
-import PlatformUtils from "PlatformUtils" /* 1379 */;
-import useWindowDimensions from "useWindowDimensions" /* 1495 */;
+import PlatformUtils from "PlatformUtils" /* 1380 */;
+import useWindowDimensions from "useWindowDimensions" /* 1496 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
 
@@ -11,7 +11,7 @@ get_ActivityIndicator = fn(17);
 ({ View: hasOwnProperty, StyleSheet: closure_6, ScrollView: metroImportDefault } = get_ActivityIndicator);
 const jsxProd = fn(21);
 ({ jsx: closure_8, jsxs: closure_9 } = jsxProd);
-const createStyles = fn(5043);
+const createStyles = fn(5044);
 let closure_10 = createStyles.createStyles({ spinner: { height: 32, width: 32 }, center: { alignItems: "center", justifyContent: "center" }, zoomLayoutAndroid: { flex: 1 } });
 const ResizeMode = { COVER: 0, [0]: "COVER", CONTAIN: 1, [1]: "CONTAIN", AUTO: 2, [2]: "AUTO" };
 let size = fn(2);
@@ -35,7 +35,7 @@ export default noop.memo(function VideoRenderer(gestureEnabled) {
   c9 = undefined;
   let onReady;
   const tmp2 = onReady();
-  const surfaceDirectRendererExperiment = resizeMode(5968).useSurfaceDirectRendererExperiment(userId, { location: "VideoRenderer" });
+  const surfaceDirectRendererExperiment = resizeMode(5969).useSurfaceDirectRendererExperiment(userId, { location: "VideoRenderer" });
   let tmp6 = first1(noop.useState(0), 2);
   let width = tmp6[0];
   dependencyMap = tmp6[1];
@@ -48,7 +48,7 @@ export default noop.memo(function VideoRenderer(gestureEnabled) {
   const tmp13 = first1(noop.useState(0), 2);
   const first3 = tmp13[0];
   closure_8 = tmp15;
-  let obj = resizeMode(5968);
+  let obj = resizeMode(5969);
   [tmp17, c9] = first1(noop.useState(true), 2);
   width(10146)({ location: "VideoRenderer", videoSpinnerContext, userId, streamId, paused, loading: tmp17 });
   onReady = width(10148)({ streamId, userId, videoSpinnerContext, paused, loading: tmp17, streamKey }).onReady;
@@ -79,7 +79,7 @@ export default noop.memo(function VideoRenderer(gestureEnabled) {
     const layout = nativeEvent.nativeEvent.layout;
     width = layout.width;
     const height = layout.height;
-    let isAndroidResult = resizeMode(1379).isAndroid();
+    let isAndroidResult = resizeMode(1380).isAndroid();
     if (!isAndroidResult) {
       isAndroidResult = null == ref.current;
     }
@@ -107,7 +107,7 @@ export default noop.memo(function VideoRenderer(gestureEnabled) {
       });
       tmp5 = width <= 0 || height <= 0;
     }
-    const obj = resizeMode(1379);
+    const obj = resizeMode(1380);
   }, []);
   const memo = noop.useMemo(() => {
     if (0 !== first) {

@@ -2,7 +2,7 @@
 
 // Module 19014 (FormRowPlaceholder)
 import nativeDefault from "native" /* 575 */;
-import _modDef1654 from "module_1654" /* 1654 */;
+import _modDef1655 from "module_1655" /* 1655 */;
 import usePlaceholderStyles from "usePlaceholderStyles" /* 18984 */;
 import noop from "module_19" /* 19 */;
 
@@ -10,7 +10,7 @@ require = fn;
 const View = fn(17).View;
 const jsxProd = fn(21);
 ({ jsx: closure_4, jsxs: hasOwnProperty } = jsxProd);
-const createStyles = fn(5043);
+const createStyles = fn(5044);
 let obj2 = { itemContainer: { flexDirection: "row", paddingHorizontal: 16, overflow: "hidden", height: 64, paddingVertical: fn(9020).SEARCH_ROW_TAP_STATE_PADDING, alignItems: "center" }, avatar: null, innerContainer: null, upperText: null, lowerText: null };
 let size = { height: 48, width: 48, borderRadius: nativeDefault.radii.xl, marginRight: 16, backgroundColor: nativeDefault.colors.BORDER_SUBTLE };
 obj2.avatar = size;
@@ -35,5 +35,5 @@ export default function FormRowPlaceholderItem(style) {
   obj4.children = items2;
   items1[1] = hasOwnProperty(View, obj4);
   obj2.children = items1;
-  return hasOwnProperty(_modDef1654.View, obj2);
+  return hasOwnProperty(_modDef1655.View, obj2);
 };

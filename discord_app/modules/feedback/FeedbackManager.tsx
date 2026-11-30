@@ -3,11 +3,11 @@
 // Module 19739 (feedback/FeedbackManager)
 import apply from "apply" /* 12 */;
 import Storage2 from "Storage" /* 510 */;
-import UserSettings from "UserSettings" /* 4868 */;
+import UserSettings from "UserSettings" /* 4869 */;
 import FeedbackConfig from "FeedbackConfig" /* 19741 */;
-import HotspotStore from "hotspot/HotspotStore" /* 7563 */;
+import HotspotStore from "hotspot/HotspotStore" /* 7564 */;
 import FeedbackOverrideStore from "FeedbackOverrideStore" /* 19740 */;
-import AutomaticLifecycleManager from "AutomaticLifecycleManager" /* 7475 */;
+import AutomaticLifecycleManager from "AutomaticLifecycleManager" /* 7476 */;
 
 require = fn;
 function optOutEligibilityCheck(hotspot) {

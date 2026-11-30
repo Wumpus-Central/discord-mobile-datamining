@@ -2,9 +2,9 @@
 
 // Module 20096 (GuildSettingsModalIntegrationPermissionList)
 import nativeDefault from "native" /* 575 */;
-import Text_Text from "Text/Text" /* 5634 */;
-import Stack_Stack from "Stack/Stack" /* 6115 */;
-import TableRowGroup from "TableRowGroup" /* 6140 */;
+import Text_Text from "Text/Text" /* 5635 */;
+import Stack_Stack from "Stack/Stack" /* 6116 */;
+import TableRowGroup from "TableRowGroup" /* 6141 */;
 import getGuildPermissionNameDefault from "getGuildPermissionName" /* 18808 */;
 import PermissionSpecUtilsDefault from "PermissionSpecUtils" /* 18817 */;
 import noop from "module_19" /* 19 */;
@@ -56,7 +56,7 @@ class PermissionItems {
 }
 const jsxProd = fn(21);
 ({ jsx: closure_4, jsxs: hasOwnProperty } = jsxProd);
-const createStyles = fn(5043);
+const createStyles = fn(5044);
 const timestampProducer = createStyles.createStyles({ permissionName: { flexShrink: 1 } });
 const size = fn(2);
 const result = size.fileFinishedImporting("modules/guild_settings/integrations/native/GuildSettingsModalIntegrationPermissionList.tsx");

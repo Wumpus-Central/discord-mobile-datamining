@@ -3,9 +3,9 @@
 // Module 17803 (HappeningNow)
 import apply from "apply" /* 12 */;
 import nativeDefault from "native" /* 575 */;
-import GlobalUtils from "GlobalUtils" /* 1255 */;
-import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1256 */;
-import LegacyBaseButton from "LegacyBaseButton" /* 5303 */;
+import GlobalUtils from "GlobalUtils" /* 1256 */;
+import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1257 */;
+import LegacyBaseButton from "LegacyBaseButton" /* 5304 */;
 import updateSharedValueIfChanged from "updateSharedValueIfChanged" /* 11796 */;
 import HappeningNowAnalytics from "HappeningNowAnalytics" /* 17804 */;
 import happeningNowRankingUtils from "happeningNowRankingUtils" /* 17812 */;
@@ -177,12 +177,12 @@ const HappeningNowConstants = fn(16922);
 ({ HAPPENING_NOW_CARD_WIDTH_NORMAL_WITH_MARGIN: metroImportDefault, HAPPENING_NOW_CARD_WIDTH_XSMALL_WITH_MARGIN: closure_8, HAPPENING_NOW_PANELS_CONTAINER_PADDING, HappeningNowKindIds: closure_9 } = HappeningNowConstants);
 const AnalyticEvents = fn(1071).AnalyticEvents;
 const jsx = fn(21).jsx;
-const ReanimatedHelperTypes = fn(7429);
+const ReanimatedHelperTypes = fn(7430);
 const context = noop.createContext(ReanimatedHelperTypes.createFakeSharedValue([]));
-const createStyles = fn(5043);
+const createStyles = fn(5044);
 let obj = { containerInner: { paddingLeft: HAPPENING_NOW_PANELS_CONTAINER_PADDING, paddingRight: HAPPENING_NOW_PANELS_CONTAINER_PADDING }, loading: { paddingHorizontal: nativeDefault.space.PX_8, flex: 1 } };
 let closure_13 = createStyles.createStyles(obj);
-const Gesture = fn(5303).Gesture;
+const Gesture = fn(5304).Gesture;
 let obj4 = { paddingHorizontal: nativeDefault.space.PX_8, flex: 1 };
 const gesture = Gesture.Native().disallowInterruption(true);
 const maintainVisibleContentPosition = { disabled: true };
@@ -200,7 +200,7 @@ export default noop.memo(function HappeningNow(listRef) {
   let callback2;
   let tmp = closure_13();
   const isFocused1 = listRef(children[14]).useIsFocused();
-  const obj2 = { withoutUserCards: "JSON", guildId: "t", showMultipleActivitiesPerChannel: 272, isFocused: isFocused1 };
+  const obj2 = { withoutUserCards: "JSON", guildId: "t", showMultipleActivitiesPerChannel: "1f3fe", isFocused: isFocused1 };
   const tmp7 = _slicedToArray(isFocused1(children[15])(listRef.cards, obj2), 2);
   children = tmp7[0];
   _slicedToArray = tmp8;

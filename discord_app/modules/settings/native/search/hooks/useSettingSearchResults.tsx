@@ -6,7 +6,7 @@ import SettingRendererUtils from "SettingRendererUtils" /* 16202 */;
 import UserSettingSearchManagerDefault from "UserSettingSearchManager" /* 16209 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
-import LocaleStore from "LocaleStore" /* 2189 */;
+import LocaleStore from "LocaleStore" /* 2190 */;
 import UserSettingSearchStore from "UserSettingSearchStore" /* 16200 */;
 import SettingBlocklistStore from "SettingBlocklistStore" /* 16033 */;
 

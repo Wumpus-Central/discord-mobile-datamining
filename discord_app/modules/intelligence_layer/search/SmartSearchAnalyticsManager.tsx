@@ -2,7 +2,7 @@
 
 // Module 13325 (SmartSearchAnalyticsManager)
 import discord_common_shallowEqualDefault from "discord_common/shallowEqual" /* 558 */;
-import AppAnalyticsUtilsDefault from "AppAnalyticsUtils" /* 6013 */;
+import AppAnalyticsUtilsDefault from "AppAnalyticsUtils" /* 6014 */;
 import SearchUtils from "SearchUtils" /* 13302 */;
 import SuggestedSearchStore from "SuggestedSearchStore" /* 13296 */;
 

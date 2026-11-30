@@ -1,9 +1,9 @@
 // === Module 19610: VoicePanelLeaveStageButton ===
 
 // Module 19610 (VoicePanelLeaveStageButton)
-import StageChannelActionCreators from "StageChannelActionCreators" /* 7839 */;
+import StageChannelActionCreators from "StageChannelActionCreators" /* 7840 */;
 import noop from "module_19" /* 19 */;
-import ChannelStore from "ChannelStore" /* 4892 */;
+import ChannelStore from "ChannelStore" /* 4893 */;
 
 require = fn;
 const jsx = fn(21).jsx;

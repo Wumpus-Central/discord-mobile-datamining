@@ -12,11 +12,11 @@ const result = size.fileFinishedImporting("modules/user_profile/native/UserProfi
 export default function UserProfileWidgetEditOptionsButton(widget) {
   widget = widget.widget;
   const ref = noop.useRef(null);
-  const obj = { ref, size: "sm", variant: "secondary", icon: jsx(widget(7745).MoreHorizontalIcon, { size: "sm", color: ref(575).colors.ICON_DEFAULT }), accessibilityLabel: null, onPress: null };
+  const obj = { ref, size: "sm", variant: "secondary", icon: jsx(widget(7746).MoreHorizontalIcon, { size: "sm", color: ref(575).colors.ICON_DEFAULT }), accessibilityLabel: null, onPress: null };
   const intl = widget(1112).intl;
   obj.accessibilityLabel = intl.string(widget(1112).t.xpSHSk);
   obj.onPress = function onPress() {
     return openUserProfileWidgetEditOptionsActionSheetDefault({ widget, returnFocusRef: ref });
   };
-  return jsx(widget(7944).IconButton, { ref, size: "sm", variant: "secondary", icon: jsx(widget(7745).MoreHorizontalIcon, { size: "sm", color: ref(575).colors.ICON_DEFAULT }), accessibilityLabel: null, onPress: null });
+  return jsx(widget(7945).IconButton, { ref, size: "sm", variant: "secondary", icon: jsx(widget(7746).MoreHorizontalIcon, { size: "sm", color: ref(575).colors.ICON_DEFAULT }), accessibilityLabel: null, onPress: null });
 };

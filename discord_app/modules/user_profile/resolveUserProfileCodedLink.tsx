@@ -2,7 +2,7 @@
 
 // Module 19803 (resolveUserProfileCodedLink)
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
-import ChannelStore from "ChannelStore" /* 4892 */;
+import ChannelStore from "ChannelStore" /* 4893 */;
 
 const require = fn;
 const MessageCodedLinkManager = "MessageCodedLinkManager";

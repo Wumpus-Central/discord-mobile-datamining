@@ -2,7 +2,7 @@
 
 // Module 11673 (ExperimentalGameControllerLinkIcon)
 import nativeDefault from "native" /* 575 */;
-import BaseIconImage from "BaseIconImage" /* 5729 */;
+import BaseIconImage from "BaseIconImage" /* 5730 */;
 import _mod11674 from "module_11674" /* 11674 */;
 import noop from "module_19" /* 19 */;
 

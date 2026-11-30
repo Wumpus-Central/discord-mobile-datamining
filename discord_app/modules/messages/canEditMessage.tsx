@@ -1,9 +1,9 @@
 // === Module 12281: canEditMessage ===
 
 // Module 12281 (canEditMessage)
-import isForwardMessageDefault from "isForwardMessage" /* 5657 */;
-import MessageRecordUtils from "MessageRecordUtils" /* 6393 */;
-import isSystemMessageDefault from "isSystemMessage" /* 6978 */;
+import isForwardMessageDefault from "isForwardMessage" /* 5658 */;
+import MessageRecordUtils from "MessageRecordUtils" /* 6394 */;
+import isSystemMessageDefault from "isSystemMessage" /* 6979 */;
 import Constants from "Constants" /* 1071 */;
 import size from "module_2" /* 2 */;
 

@@ -3,12 +3,12 @@
 // Module 17209 (DiskUsageManager)
 import LoggerDefault from "Logger" /* 3 */;
 import Storage3 from "Storage" /* 510 */;
-import NativeClientInfoModule from "NativeClientInfoModule" /* 1357 */;
+import NativeClientInfoModule from "NativeClientInfoModule" /* 1358 */;
 import BackgroundTaskManagerDefault from "BackgroundTaskManager" /* 10780 */;
 import NativeDiskUsageModuleDefault from "NativeDiskUsageModule" /* 17210 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
-import UserStore from "UserStore" /* 1387 */;
-import AutomaticLifecycleManager from "AutomaticLifecycleManager" /* 7475 */;
+import UserStore from "UserStore" /* 1388 */;
+import AutomaticLifecycleManager from "AutomaticLifecycleManager" /* 7476 */;
 
 require = fn;
 function isStable() {

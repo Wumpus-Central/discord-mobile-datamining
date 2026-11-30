@@ -1,9 +1,9 @@
 // === Module 14035: useOutboundPromotionRedemptionEndDate ===
 
 // Module 14035 (useOutboundPromotionRedemptionEndDate)
-import DateUtils from "DateUtils" /* 4865 */;
+import DateUtils from "DateUtils" /* 4866 */;
 import noop from "module_19" /* 19 */;
-import hooks from "module_2169" /* 2169 */;
+import hooks from "module_2170" /* 2170 */;
 
 require = fn;
 let closure_4 = hooks.duration(30, "days");

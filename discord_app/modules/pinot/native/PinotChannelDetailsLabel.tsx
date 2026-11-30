@@ -2,14 +2,14 @@
 
 // Module 19086 (PinotChannelDetailsLabel)
 import nativeDefault from "native" /* 575 */;
-import _modDef3563 from "module_3563" /* 3563 */;
-import ToastActionCreatorsDefault from "ToastActionCreators" /* 5725 */;
+import _modDef3564 from "module_3564" /* 3564 */;
+import ToastActionCreatorsDefault from "ToastActionCreators" /* 5726 */;
 import noop from "module_19" /* 19 */;
 
 const require = fn;
 const jsx = fn(21).jsx;
 const hitSlop = { top: 8, bottom: 8, left: 4, right: 8 };
-const createStyles = fn(5043);
+const createStyles = fn(5044);
 let obj2 = { label: { alignSelf: "flex-start", alignItems: "center", justifyContent: "center", minHeight: nativeDefault.space.PX_24, paddingHorizontal: nativeDefault.space.PX_8, borderWidth: 1, borderRadius: nativeDefault.radii.round, borderColor: nativeDefault.colors.CONTROL_SECONDARY_BORDER_DEFAULT, backgroundColor: nativeDefault.colors.CONTROL_SECONDARY_BACKGROUND_DEFAULT }, text: null };
 let obj3 = { alignSelf: "flex-start", alignItems: "center", justifyContent: "center", minHeight: nativeDefault.space.PX_24, paddingHorizontal: nativeDefault.space.PX_8, borderWidth: 1, borderRadius: nativeDefault.radii.round, borderColor: nativeDefault.colors.CONTROL_SECONDARY_BORDER_DEFAULT, backgroundColor: nativeDefault.colors.CONTROL_SECONDARY_BACKGROUND_DEFAULT };
 obj2.text = { color: nativeDefault.colors.CONTROL_SECONDARY_TEXT_DEFAULT };
@@ -22,9 +22,9 @@ export function PinotChannelDetailsLabel(channel) {
   const tmp = closure_5();
   if (obj.useIsPinotChannelLabelVisible(channel.channel, "mobile_channel_details_label")) {
     const intl = tmp2(1112).intl;
-    const stringResult = intl.string(_modDef3563.uneDIi);
+    const stringResult = intl.string(_modDef3564.uneDIi);
     const intl2 = tmp2(1112).intl;
-    stringResult1 = intl2.string(_modDef3563["01KOls"]);
+    stringResult1 = intl2.string(_modDef3564["01KOls"]);
     const obj2 = {
       onPress: function handlePress() {
           ToastActionCreatorsDefault.open("PINOT_CHANNEL_DETAILS_LABEL", { text: stringResult1 });
@@ -37,8 +37,8 @@ export function PinotChannelDetailsLabel(channel) {
       children: null
     };
     const obj3 = { variant: "body-xs/medium", color: "none", style: tmp.text, children: stringResult };
-    obj2.children = jsx(tmp2(5634).Text, { variant: "body-xs/medium", color: "none", style: tmp.text, children: stringResult });
-    return jsx(tmp2(6152).PressableOpacity, {
+    obj2.children = jsx(tmp2(5635).Text, { variant: "body-xs/medium", color: "none", style: tmp.text, children: stringResult });
+    return jsx(tmp2(6153).PressableOpacity, {
       onPress: function handlePress() {
           ToastActionCreatorsDefault.open("PINOT_CHANNEL_DETAILS_LABEL", { text: stringResult1 });
         },

@@ -1,8 +1,8 @@
 // === Module 18387: AppFreezer ===
 
 // Module 18387 (AppFreezer)
-import Suspender from "Suspender" /* 6077 */;
-import NativeViewDefault from "NativeView" /* 7055 */;
+import Suspender from "Suspender" /* 6078 */;
+import NativeViewDefault from "NativeView" /* 7056 */;
 import noop from "module_19" /* 19 */;
 import AppFreezeStore from "AppFreezeStore" /* 8872 */;
 

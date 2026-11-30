@@ -3,14 +3,14 @@
 // Module 13215 (chat_input/ChatInputNativeComponent)
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1112 */;
-import PlatformUtils from "PlatformUtils" /* 1379 */;
-import ColorUtils from "ColorUtils" /* 5040 */;
-import shared from "shared" /* 5050 */;
-import useTheme from "useTheme" /* 5252 */;
+import PlatformUtils from "PlatformUtils" /* 1380 */;
+import ColorUtils from "ColorUtils" /* 5041 */;
+import shared from "shared" /* 5051 */;
+import useTheme from "useTheme" /* 5253 */;
 import ChatInputNativeComponent2 from "ChatInputNativeComponent" /* 12997 */;
 import MobileMarkdownFormatMenuExperiment from "MobileMarkdownFormatMenuExperiment" /* 13216 */;
 import noop from "module_19" /* 19 */;
-import ClientThemesBackgroundStore from "ClientThemesBackgroundStore" /* 5067 */;
+import ClientThemesBackgroundStore from "ClientThemesBackgroundStore" /* 5068 */;
 
 require = fn;
 class ChatInputNativeComponent {
@@ -94,7 +94,7 @@ class ChatInputNativeComponent {
   }
 }
 const jsx = fn(21).jsx;
-const createStyles = fn(5043);
+const createStyles = fn(5044);
 let obj2 = { style: { flex: 1 }, textColor: { color: nativeDefault.colors.TEXT_DEFAULT }, placeholderColor: null };
 let obj3 = { color: nativeDefault.colors.TEXT_DEFAULT };
 obj2.placeholderColor = { color: nativeDefault.colors.TEXT_MUTED };

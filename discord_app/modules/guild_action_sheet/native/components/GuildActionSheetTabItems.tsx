@@ -1,19 +1,19 @@
 // === Module 15398: GuildActionSheetTabItems ===
 
 // Module 15398 (GuildActionSheetTabItems)
-import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5257 */;
-import AppAnalyticsUtilsDefault from "AppAnalyticsUtils" /* 6013 */;
-import BoostingActionCreatorsAll from "BoostingActionCreators" /* 6864 */;
-import NotificationSettingsModalActionCreatorsDefault from "NotificationSettingsModalActionCreators" /* 7476 */;
-import GuildSettingsActionCreatorsDefault from "GuildSettingsActionCreators" /* 8574 */;
+import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5258 */;
+import AppAnalyticsUtilsDefault from "AppAnalyticsUtils" /* 6014 */;
+import BoostingActionCreatorsAll from "BoostingActionCreators" /* 6865 */;
+import NotificationSettingsModalActionCreatorsDefault from "NotificationSettingsModalActionCreators" /* 7477 */;
+import GuildSettingsActionCreatorsDefault from "GuildSettingsActionCreators" /* 8575 */;
 import instant_invite_InstantInviteUtils from "instant_invite/InstantInviteUtils" /* 10430 */;
 import utils_InstantInviteUtils from "utils/InstantInviteUtils" /* 10433 */;
 import GuildActionSheetAnalyticsUtils from "GuildActionSheetAnalyticsUtils" /* 15399 */;
 import GuildActionSheetTypes from "GuildActionSheetTypes" /* 15400 */;
 import noop from "module_19" /* 19 */;
-import ChannelStore from "ChannelStore" /* 4892 */;
-import GuildChannelStore from "GuildChannelStore" /* 4973 */;
-import SelectedChannelStore from "SelectedChannelStore" /* 4946 */;
+import ChannelStore from "ChannelStore" /* 4893 */;
+import GuildChannelStore from "GuildChannelStore" /* 4974 */;
+import SelectedChannelStore from "SelectedChannelStore" /* 4947 */;
 
 require = fn;
 const Constants = fn(1071);
@@ -66,7 +66,7 @@ export default function GuildActionSheetTabItems(guild) {
     ActionSheetActionCreatorsDefault.hideActionSheet();
     BoostingActionCreatorsAll.openApplyBoostModal(guild.id);
   };
-  const items2 = [closure_12(guild(7944).IconButton, obj6), , , , ];
+  const items2 = [closure_12(guild(7945).IconButton, obj6), , , , ];
   if (shouldRenderInviteResult) {
     const obj8 = { variant: "secondary", label: null, icon: null, grow: true, onPress: null };
     const intl3 = tmp(1112).intl;
@@ -79,13 +79,13 @@ export default function GuildActionSheetTabItems(guild) {
       ActionSheetActionCreatorsDefault.hideActionSheet();
       closure_3();
     };
-    shouldRenderInviteResult = closure_12(tmp(7944).IconButton, obj8);
+    shouldRenderInviteResult = closure_12(tmp(7945).IconButton, obj8);
   }
   items2[1] = shouldRenderInviteResult;
   const obj9 = { variant: "secondary", label: null, icon: null, grow: true, onPress: null };
   const intl4 = tmp(1112).intl;
   obj9.label = intl4.string(guild(1112).t.HcoRu0);
-  obj9.icon = canAccessSettings(8599);
+  obj9.icon = canAccessSettings(8600);
   obj9.onPress = function onPress() {
     const obj = GuildActionSheetAnalyticsUtils;
     const result = obj.trackGuildActionSheetOptionPressed({ guildId: guild.id, option: GuildActionSheetTypes.GuildActionSheetOptions.NOTIFICATIONS, canAccessSettings });
@@ -93,7 +93,7 @@ export default function GuildActionSheetTabItems(guild) {
     ActionSheetActionCreatorsDefault.hideActionSheet();
     NotificationSettingsModalActionCreatorsDefault.open(guild.id);
   };
-  items2[2] = closure_12(guild(7944).IconButton, obj9);
+  items2[2] = closure_12(guild(7945).IconButton, obj9);
   if (canAccessSettings) {
     const obj10 = { variant: "secondary", label: null, icon: null, grow: true, onPress: null };
     const intl5 = tmp(1112).intl;
@@ -106,10 +106,10 @@ export default function GuildActionSheetTabItems(guild) {
       ActionSheetActionCreatorsDefault.hideActionSheet();
       GuildSettingsActionCreatorsDefault.open(guild.id);
     };
-    canAccessSettings = closure_12(tmp(7944).IconButton, obj10);
+    canAccessSettings = closure_12(tmp(7945).IconButton, obj10);
   }
   items2[3] = canAccessSettings;
   items2[4] = closure_12(canAccessSettings(15401), { guild });
   obj4.children = items2;
-  return closure_13(guild(6863).ButtonGroup, obj4);
+  return closure_13(guild(6864).ButtonGroup, obj4);
 };

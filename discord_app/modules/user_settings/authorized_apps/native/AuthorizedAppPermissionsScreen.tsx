@@ -1,7 +1,7 @@
 // === Module 16473: AuthorizedAppPermissionsScreen ===
 
 // Module 16473 (AuthorizedAppPermissionsScreen)
-import useSettingNavigationRoute from "useSettingNavigationRoute" /* 7350 */;
+import useSettingNavigationRoute from "useSettingNavigationRoute" /* 7351 */;
 import UserSettingsAuthedAppPermissionsDefault from "UserSettingsAuthedAppPermissions" /* 16474 */;
 import noop from "module_19" /* 19 */;
 

@@ -1,7 +1,7 @@
 // === Module 11163: useShouldShowGiftingPromotionDeco ===
 
 // Module 11163 (useShouldShowGiftingPromotionDeco)
-import PremiumConstants from "PremiumConstants" /* 1389 */;
+import PremiumConstants from "PremiumConstants" /* 1390 */;
 import NativeGiftContext from "NativeGiftContext" /* 11144 */;
 import size from "module_2" /* 2 */;
 

@@ -1,18 +1,18 @@
-// === Module 7461: GuildOnboardingUtils ===
+// === Module 7462: GuildOnboardingUtils ===
 
-// Module 7461 (GuildOnboardingUtils)
+// Module 7462 (GuildOnboardingUtils)
 import discord_common_shallowEqualDefault from "discord_common/shallowEqual" /* 558 */;
-import GlobalUtils from "GlobalUtils" /* 1255 */;
-import FlagUtilsAll from "FlagUtils" /* 1405 */;
-import StringUtils from "StringUtils" /* 2153 */;
-import PermissionUtilsAll from "PermissionUtils" /* 4980 */;
-import isRoleRequiredDefault from "isRoleRequired" /* 7128 */;
-import DefaultChannelUtils from "DefaultChannelUtils" /* 7457 */;
-import ChannelStore from "ChannelStore" /* 4892 */;
-import ConnectedAccountsStore from "ConnectedAccountsStore" /* 7462 */;
-import GuildChannelStore from "GuildChannelStore" /* 4973 */;
-import GuildStore from "GuildStore" /* 4914 */;
-import PermissionStore from "PermissionStore" /* 4975 */;
+import GlobalUtils from "GlobalUtils" /* 1256 */;
+import FlagUtilsAll from "FlagUtils" /* 1406 */;
+import StringUtils from "StringUtils" /* 2154 */;
+import PermissionUtilsAll from "PermissionUtils" /* 4981 */;
+import isRoleRequiredDefault from "isRoleRequired" /* 7129 */;
+import DefaultChannelUtils from "DefaultChannelUtils" /* 7458 */;
+import ChannelStore from "ChannelStore" /* 4893 */;
+import ConnectedAccountsStore from "ConnectedAccountsStore" /* 7463 */;
+import GuildChannelStore from "GuildChannelStore" /* 4974 */;
+import GuildStore from "GuildStore" /* 4915 */;
+import PermissionStore from "PermissionStore" /* 4976 */;
 
 const require = globalThis.__r;
 
@@ -79,11 +79,11 @@ function areStatesEqual(arg0, arg1) {
   }
   return tmp;
 }
-let closure_7 = fn(4973).GUILD_SELECTABLE_CHANNELS_KEY;
-const OnboardingConnectionType = fn(7456).OnboardingConnectionType;
+let closure_7 = fn(4974).GUILD_SELECTABLE_CHANNELS_KEY;
+const OnboardingConnectionType = fn(7457).OnboardingConnectionType;
 const Constants = fn(1071);
 ({ GuildFeatures: closure_11, Permissions: closure_12 } = Constants);
-const GuildMemberFlags = fn(4961).GuildMemberFlags;
+const GuildMemberFlags = fn(4962).GuildMemberFlags;
 let date = new Date(1682488800000);
 const size = fn(2);
 const result = size.fileFinishedImporting("modules/guild_onboarding/GuildOnboardingUtils.tsx");

@@ -2,9 +2,9 @@
 
 // Module 16794 (QuestDockEnrolledHeader)
 import nativeDefault from "native" /* 575 */;
-import Text_Text from "Text/Text" /* 5634 */;
-import useScaledTextLineHeight from "useScaledTextLineHeight" /* 6124 */;
-import QuestTypes from "QuestTypes" /* 6874 */;
+import Text_Text from "Text/Text" /* 5635 */;
+import useScaledTextLineHeight from "useScaledTextLineHeight" /* 6125 */;
+import QuestTypes from "QuestTypes" /* 6875 */;
 import hooks_QuestHooks from "hooks/QuestHooks" /* 9894 */;
 import QuestCopyHooks from "QuestCopyHooks" /* 13847 */;
 import QuestDockCreativeContext from "QuestDockCreativeContext" /* 16729 */;
@@ -20,7 +20,7 @@ const PX_8 = nativeDefault.space.PX_8;
 let c7 = "heading-sm/semibold";
 let c8 = "body-sm/medium";
 let closure_9 = fn(16695).QUEST_DOCK_COLLAPSED_HEIGHT - 2 * PX_8;
-const createStyles = fn(5043);
+const createStyles = fn(5044);
 let closure_10 = createStyles.createStyles({ wrapper: { alignItems: "center", display: "flex", flexDirection: "row", flexGrow: 1, flexShrink: 1, gap: 8, justifyContent: "center", padding: PX_8 }, progressIndicatorWrapper: { flexGrow: 0, flexShrink: 0 }, copy: { flexGrow: 1, flexShrink: 1, minWidth: 0 } });
 const size = fn(2);
 const result = size.fileFinishedImporting("modules/quests/native/QuestDock/QuestDockEnrolledHeader.tsx");

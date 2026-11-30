@@ -2,11 +2,11 @@
 
 // Module 19409 (VoicePanelPIPUtils)
 import nativeDefault from "native" /* 575 */;
-import isActivityParticipantCurrentUserCurrentSession from "isActivityParticipantCurrentUserCurrentSession" /* 5688 */;
-import StreamKeyUtils from "StreamKeyUtils" /* 6816 */;
+import isActivityParticipantCurrentUserCurrentSession from "isActivityParticipantCurrentUserCurrentSession" /* 5689 */;
+import StreamKeyUtils from "StreamKeyUtils" /* 6817 */;
 import participantHasVideo from "participantHasVideo" /* 10158 */;
-import ChannelRTCStore from "ChannelRTCStore" /* 6933 */;
-import ApplicationStreamingStore from "ApplicationStreamingStore" /* 6813 */;
+import ChannelRTCStore from "ChannelRTCStore" /* 6934 */;
+import ApplicationStreamingStore from "ApplicationStreamingStore" /* 6814 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
 
 require = fn;
@@ -17,7 +17,7 @@ const VoicePanelPIPConstants = fn(19410);
 ({ VoicePanelPIPModes: metroImportDefault, PIPReferenceDimensions } = VoicePanelPIPConstants);
 const SquarePIPReferenceDimensions = VoicePanelPIPConstants.SquarePIPReferenceDimensions;
 const SquareActivityPIPReferenceDimensions = VoicePanelPIPConstants.SquareActivityPIPReferenceDimensions;
-const ParticipantTypes = fn(5693).ParticipantTypes;
+const ParticipantTypes = fn(5694).ParticipantTypes;
 const MorphablePanelConstants = fn(11793);
 ({ MIN_PIP_TOSS_VELOCITY, PIP_WINDOW_OFFSET } = MorphablePanelConstants);
 let set = new Set();

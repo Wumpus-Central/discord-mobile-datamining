@@ -3,18 +3,18 @@
 // Module 19454 (PlayableActivityFrameHeader)
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1112 */;
-import AlertModal from "AlertModal" /* 6052 */;
+import AlertModal from "AlertModal" /* 6053 */;
 import noop from "module_19" /* 19 */;
 
 const require = globalThis.__r;
 
 require = fn;
 const View = fn(17).View;
-const ActivityPanelModes = fn(5669).ActivityPanelModes;
-const orbAmount = fn(6871).PLAYABLE_REWARD_ORB_QUANTITY;
+const ActivityPanelModes = fn(5670).ActivityPanelModes;
+const orbAmount = fn(6872).PLAYABLE_REWARD_ORB_QUANTITY;
 const jsxProd = fn(21);
 ({ jsx: metroImportDefault, jsxs: closure_8 } = jsxProd);
-const createStyles = fn(5043);
+const createStyles = fn(5044);
 let obj2 = { header: null, handleWrapper: null, handle: null, info: null, titleGroup: null, textShadow: null, subtitle: null };
 const rect = { position: "absolute", top: 0, left: 0, right: 0, height: 56, flexDirection: "row", alignItems: "center", justifyContent: "space-between", paddingHorizontal: nativeDefault.space.PX_12, gap: nativeDefault.space.PX_12, paddingTop: nativeDefault.space.PX_8 };
 obj2.header = rect;

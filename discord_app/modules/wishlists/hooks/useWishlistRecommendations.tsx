@@ -3,15 +3,15 @@
 // Module 11650 (useWishlistRecommendations)
 import apply from "apply" /* 12 */;
 import DurationsDefault from "Durations" /* 1088 */;
-import GlobalUtils from "GlobalUtils" /* 1255 */;
-import maybeFetchUserProfileDefault from "maybeFetchUserProfile" /* 6309 */;
+import GlobalUtils from "GlobalUtils" /* 1256 */;
+import maybeFetchUserProfileDefault from "maybeFetchUserProfile" /* 6310 */;
 import WishlistActionCreatorsDefault from "WishlistActionCreators" /* 11125 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
-import UserProfileStore from "UserProfileStore" /* 6163 */;
+import UserProfileStore from "UserProfileStore" /* 6164 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
 import WishlistRecommendationsStore from "WishlistRecommendationsStore" /* 11651 */;
-import WishlistRecommendationRecord from "WishlistRecommendationRecord" /* 7589 */;
+import WishlistRecommendationRecord from "WishlistRecommendationRecord" /* 7590 */;
 
 require = fn;
 function useWishlistRecommendationsWithWishlists(userIdsAndWishlistIds) {
@@ -225,7 +225,7 @@ function useWishlistRecommendationsWithWishlists(userIdsAndWishlistIds) {
   const getOrFetchStorefrontPricesForSkuIds = userIdsAndWishlistIds(memo3[13]).useGetOrFetchStorefrontPricesForSkuIds({ skuIds: memo7 });
   return { recommendations, wishlistAndRecommendations, skusToUserAndReason: skusToUserAndReason.combinedSkusToUserAndReason, status };
 }
-let closure_8 = fn(7589).WishlistRecommendationReason;
+let closure_8 = fn(7590).WishlistRecommendationReason;
 let closure_9 = 30 * DurationsDefault.Millis.MINUTE;
 let combinedSkusToUserAndReason = { state: "success", data: new WishlistRecommendationRecord({ skus: [], skus_to_user_and_reason: {}, applications: [] }), fetchedAt: 0 };
 const size = fn(2);

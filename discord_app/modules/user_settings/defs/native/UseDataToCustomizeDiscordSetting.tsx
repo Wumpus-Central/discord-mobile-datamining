@@ -3,12 +3,12 @@
 // Module 16372 (UseDataToCustomizeDiscordSetting)
 import initialize from "initialize" /* 504 */;
 import util from "util" /* 1112 */;
-import AlertActionCreatorsDefault from "AlertActionCreators" /* 6046 */;
-import common_AlertDefault from "common/Alert" /* 6118 */;
+import AlertActionCreatorsDefault from "AlertActionCreators" /* 6047 */;
+import common_AlertDefault from "common/Alert" /* 6119 */;
 import useParentalControlSettings from "useParentalControlSettings" /* 16331 */;
 import ConsentActionCreators from "ConsentActionCreators" /* 16370 */;
 import showDataPrivacyRateLimitAlert from "showDataPrivacyRateLimitAlert" /* 16371 */;
-import ConsentStore from "ConsentStore" /* 6841 */;
+import ConsentStore from "ConsentStore" /* 6842 */;
 
 require = fn;
 const Consents = fn(1071).Consents;

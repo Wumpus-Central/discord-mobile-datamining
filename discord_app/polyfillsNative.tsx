@@ -1,8 +1,8 @@
 // === Module 15736: polyfillsNative ===
 
 // Module 15736 (polyfillsNative)
-import q from "q" /* 1248 */;
-import Buffer from "Buffer" /* 1267 */;
+import q from "q" /* 1249 */;
+import Buffer from "Buffer" /* 1268 */;
 import _mod15831 from "module_15831" /* 15831 */;
 import Logger from "Logger" /* 3 */;
 import module_15737 from "module_15737" /* 15737 */;

@@ -2,7 +2,7 @@
 
 // Module 10195 (useCurrentEmbeddedActivity)
 import initialize from "initialize" /* 504 */;
-import EmbeddedActivitiesStore from "EmbeddedActivitiesStore" /* 4891 */;
+import EmbeddedActivitiesStore from "EmbeddedActivitiesStore" /* 4892 */;
 
 require = fn;
 const size = fn(2);

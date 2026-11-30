@@ -2,13 +2,13 @@
 
 // Module 16867 (GuildRoleSubscriptionBenefitRow)
 import nativeDefault from "native" /* 575 */;
-import native from "native" /* 1186 */;
-import Text_Text from "Text/Text" /* 5634 */;
-import useChannelNameDefault from "useChannelName" /* 5659 */;
+import native from "native" /* 1187 */;
+import Text_Text from "Text/Text" /* 5635 */;
+import useChannelNameDefault from "useChannelName" /* 5660 */;
 import EmojiIconDefault from "EmojiIcon" /* 16865 */;
 import GuildRoleSubscriptionBenefitUtils from "GuildRoleSubscriptionBenefitUtils" /* 16868 */;
 import noop from "module_19" /* 19 */;
-import ChannelStore from "ChannelStore" /* 4892 */;
+import ChannelStore from "ChannelStore" /* 4893 */;
 
 require = fn;
 function BenefitRow(description) {
@@ -33,7 +33,7 @@ function BenefitRow(description) {
 const View = fn(17).View;
 const jsxProd = fn(21);
 ({ jsx: hasOwnProperty, jsxs: closure_6 } = jsxProd);
-const createStyles = fn(5043);
+const createStyles = fn(5044);
 let obj2 = { container: { flexDirection: "row", justifyContent: "flex-start" }, textContainer: { flex: 1, justifyContent: "center" }, description: { marginTop: 2 }, channelTitle: { flexDirection: "row", alignItems: "center" }, channelIcon: { marginEnd: nativeDefault.space.PX_8 } };
 let closure_7 = createStyles.createStyles(obj2);
 const size = fn(2);
@@ -49,13 +49,13 @@ export function ChannelBenefitRow(benefit) {
   const obj2 = { variant: "body-md/semibold", color: "mobile-text-heading-primary", children: null };
   const intl = benefit(1112).intl;
   obj2.children = "[" + intl.string(benefit(1112).t.bz1PZX) + "]";
-  let tmp7 = closure_5(benefit(5634).Text, obj2);
+  let tmp7 = closure_5(benefit(5635).Text, obj2);
   if (null != stateFromStores) {
     const obj3 = { style: tmp.channelTitle, children: null };
     const obj4 = { style: tmp.channelIcon, size: "xs", color: "interactive-text-default" };
     const items2 = [tmp2(16868).renderChannelIcon(stateFromStores, obj4), ];
     const obj5 = { variant: "body-md/medium", color: "mobile-text-heading-primary", children: tmp5 };
-    items2[1] = closure_5(tmp2(5634).Text, obj5);
+    items2[1] = closure_5(tmp2(5635).Text, obj5);
     obj3.children = items2;
     tmp7 = closure_6(View, obj3);
     const tmp2Result = tmp2(16868);

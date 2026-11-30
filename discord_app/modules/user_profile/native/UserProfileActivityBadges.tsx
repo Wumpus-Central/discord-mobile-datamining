@@ -2,14 +2,14 @@
 
 // Module 14911 (UserProfileActivityBadges)
 import nativeDefault from "native" /* 575 */;
-import Text_Text from "Text/Text" /* 5634 */;
-import ActivityTypes from "ActivityTypes" /* 6015 */;
-import GroupIcon from "GroupIcon" /* 7155 */;
-import AppsIcon2 from "AppsIcon" /* 7172 */;
-import conjurePresenceActivity from "conjurePresenceActivity" /* 7666 */;
-import GameControllerIcon from "GameControllerIcon" /* 7756 */;
-import isEmbeddedActivityDefault from "isEmbeddedActivity" /* 8401 */;
-import utils from "utils" /* 8589 */;
+import Text_Text from "Text/Text" /* 5635 */;
+import ActivityTypes from "ActivityTypes" /* 6016 */;
+import GroupIcon from "GroupIcon" /* 7156 */;
+import AppsIcon2 from "AppsIcon" /* 7173 */;
+import conjurePresenceActivity from "conjurePresenceActivity" /* 7667 */;
+import GameControllerIcon from "GameControllerIcon" /* 7757 */;
+import isEmbeddedActivityDefault from "isEmbeddedActivity" /* 8402 */;
+import utils from "utils" /* 8590 */;
 import MusicIcon from "MusicIcon" /* 10311 */;
 import TvIcon from "TvIcon" /* 11371 */;
 import TopicsIcon from "TopicsIcon" /* 12208 */;
@@ -22,7 +22,7 @@ require = fn;
 const View = fn(17).View;
 const jsxProd = fn(21);
 ({ jsx: closure_4, jsxs: hasOwnProperty } = jsxProd);
-const createStyles = fn(5043);
+const createStyles = fn(5044);
 let closure_6 = createStyles.createStyles({ container: { display: "flex", flexDirection: "row", alignItems: "center", gap: 4 }, bold: { fontWeight: "bold" } });
 const size = fn(2);
 const result = size.fileFinishedImporting("modules/user_profile/native/UserProfileActivityBadges.tsx");

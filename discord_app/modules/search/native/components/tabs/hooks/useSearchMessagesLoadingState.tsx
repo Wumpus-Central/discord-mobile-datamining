@@ -4,7 +4,7 @@
 import initialize from "initialize" /* 504 */;
 import SearchUtils from "SearchUtils" /* 13302 */;
 import usePlaceholderStyles from "usePlaceholderStyles" /* 18984 */;
-import SearchMessageStore from "SearchMessageStore" /* 6953 */;
+import SearchMessageStore from "SearchMessageStore" /* 6954 */;
 import SearchQueryStore from "SearchQueryStore" /* 13309 */;
 
 require = fn;

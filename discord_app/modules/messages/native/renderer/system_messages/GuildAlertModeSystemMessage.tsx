@@ -3,17 +3,17 @@
 // Module 14419 (GuildAlertModeSystemMessage)
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1112 */;
-import AvatarUtils from "AvatarUtils" /* 1413 */;
-import utils_AvatarUtils from "utils/AvatarUtils" /* 1416 */;
+import AvatarUtils from "AvatarUtils" /* 1414 */;
+import utils_AvatarUtils from "utils/AvatarUtils" /* 1417 */;
 import useAuthorWithProcessedColor from "useAuthorWithProcessedColor" /* 12010 */;
 import resolveMessageContentColorsDefault from "resolveMessageContentColors" /* 14376 */;
 import formatUsernameOnClickDefault from "formatUsernameOnClick" /* 14380 */;
 import createCommonMessageDefault from "createCommonMessage" /* 14381 */;
 import getTagPropertiesDefault from "getTagProperties" /* 14420 */;
-import ChannelStore from "ChannelStore" /* 4892 */;
+import ChannelStore from "ChannelStore" /* 4893 */;
 
 require = fn;
-const createStyles = fn(5043);
+const createStyles = fn(5044);
 const nativeStyleProperties = createStyles.createNativeStyleProperties({ automodUsernameColor: nativeDefault.colors.TEXT_BRAND });
 const size = fn(2);
 const result = size.fileFinishedImporting("modules/messages/native/renderer/system_messages/GuildAlertModeSystemMessage.tsx");

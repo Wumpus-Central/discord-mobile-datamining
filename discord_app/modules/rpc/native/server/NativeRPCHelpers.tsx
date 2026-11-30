@@ -3,7 +3,7 @@
 // Module 10222 (NativeRPCHelpers)
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 
-const TransportTypes = fn(5797).TransportTypes;
+const TransportTypes = fn(5798).TransportTypes;
 const RPCCloseCodes = fn(1071).RPCCloseCodes;
 let closure_0 = asyncGeneratorStep(async (arg0, arg1, arg2) => {
   closure_0 = arg0;
@@ -43,7 +43,7 @@ let closure_0 = asyncGeneratorStep(async (arg0, arg1, arg2) => {
             const result = closure_0(10223).validateOriginAndUpdateSocket(closure_0, closure_1);
             if (null == dependencyMap) {
               const obj5 = { closeCode: constants.INVALID_CLIENTID };
-              const tmp23 = new closure_1(7644)(obj5, "No Client ID Specified");
+              const tmp23 = new closure_1(7645)(obj5, "No Client ID Specified");
               c6 = 3;
               const obj6 = { value: Promise.reject(tmp23), done: true };
               return obj6;

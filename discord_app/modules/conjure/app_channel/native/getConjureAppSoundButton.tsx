@@ -1,7 +1,7 @@
 // === Module 11516: getConjureAppSoundButton ===
 
 // Module 11516 (getConjureAppSoundButton)
-import _modDef4245 from "module_4245" /* 4245 */;
+import _modDef4246 from "module_4246" /* 4246 */;
 import FramesActionCreatorsDefault from "FramesActionCreators" /* 9998 */;
 import size from "module_2" /* 2 */;
 
@@ -13,10 +13,10 @@ export default function getConjureAppSoundButton(arg0, arg1) {
   _require = arg0;
   importDefault = arg1;
   const intl = require("util").intl;
-  const tmp3 = _modDef4245;
+  const tmp3 = _modDef4246;
   const obj = { label: intl.string(arg1 ? tmp3.bd0Ufh : tmp3.dxBzpe), IconComponent: null, onPress: null };
   if (arg1) {
-    let VoiceXIcon = tmp(7167).VoiceNormalIcon;
+    let VoiceXIcon = tmp(7168).VoiceNormalIcon;
   } else {
     VoiceXIcon = tmp(10403).VoiceXIcon;
   }

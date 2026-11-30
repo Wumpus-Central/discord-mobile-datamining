@@ -3,19 +3,19 @@
 // Module 14344 (VoiceEmptyState)
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1112 */;
-import native from "native" /* 1186 */;
-import useSafeAreaInsetsDefault from "useSafeAreaInsets" /* 1629 */;
+import native from "native" /* 1187 */;
+import useSafeAreaInsetsDefault from "useSafeAreaInsets" /* 1630 */;
 import _modDef14345 from "module_14345" /* 14345 */;
 import JoinVoiceChannelButtonDefault from "JoinVoiceChannelButton" /* 14346 */;
 import noop from "module_19" /* 19 */;
-import TextStyles_mod from "TextStyles" /* 6822 */;
+import TextStyles_mod from "TextStyles" /* 6823 */;
 
 require = fn;
 const View = fn(17).View;
 const Fonts = fn(1071).Fonts;
 const jsxProd = fn(21);
 ({ jsx: closure_4, jsxs: hasOwnProperty } = jsxProd);
-const createStyles = fn(5043);
+const createStyles = fn(5044);
 const obj2 = { container: { justifyContent: "center" }, button: { paddingHorizontal: 12, paddingTop: 16 }, emptyTitle: null, emptyBody: null };
 const obj3 = {};
 let TextStyles = TextStyles_mod;

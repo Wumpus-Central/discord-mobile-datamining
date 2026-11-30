@@ -2,8 +2,8 @@
 
 // Module 11455 (conjureRemixConnection)
 import DispatcherDefault from "Dispatcher" /* 572 */;
-import conjureProjectSockets from "conjureProjectSockets" /* 7673 */;
-import ConjureWorkerTickets from "ConjureWorkerTickets" /* 7674 */;
+import conjureProjectSockets from "conjureProjectSockets" /* 7674 */;
+import ConjureWorkerTickets from "ConjureWorkerTickets" /* 7675 */;
 import _slicedToArray from "module_32" /* 32 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 

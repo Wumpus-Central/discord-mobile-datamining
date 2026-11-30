@@ -1,7 +1,7 @@
-// === Module 5802: shared/PlatformUtils ===
+// === Module 5803: shared/PlatformUtils ===
 
-// Module 5802 (shared/PlatformUtils)
-import format_mod from "format" /* 1355 */;
+// Module 5803 (shared/PlatformUtils)
+import format_mod from "format" /* 1356 */;
 
 const set1 = new Set(["Android", "iOS", "Windows Phone"]);
 let platform;

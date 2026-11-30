@@ -1,11 +1,11 @@
 // === Module 11517: closeFrame ===
 
 // Module 11517 (closeFrame)
-import EmbeddedSurfaceType from "EmbeddedSurfaceType" /* 5687 */;
-import leaveFrame from "leaveFrame" /* 7691 */;
+import EmbeddedSurfaceType from "EmbeddedSurfaceType" /* 5688 */;
+import leaveFrame from "leaveFrame" /* 7692 */;
 import closeFramePopoutDefault from "closeFramePopout" /* 11518 */;
 import VoiceChannelAppActionCreators from "VoiceChannelAppActionCreators" /* 11519 */;
-import FramesStore from "FramesStore" /* 6936 */;
+import FramesStore from "FramesStore" /* 6937 */;
 
 require = fn;
 const size = fn(2);

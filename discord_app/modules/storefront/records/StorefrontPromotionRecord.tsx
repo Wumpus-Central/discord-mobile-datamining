@@ -6,7 +6,7 @@ import CollectiblesPromotionIcon from "CollectiblesPromotionIcon" /* 11131 */;
 import CollectiblesPromotionBlockTarget from "CollectiblesPromotionBlockTarget" /* 11132 */;
 import CollectiblesPromotionBlockStyle2 from "CollectiblesPromotionBlockStyle" /* 11133 */;
 import CollectiblesPromotionCountdownUnit from "CollectiblesPromotionCountdownUnit" /* 11134 */;
-import Record from "Record" /* 1407 */;
+import Record from "Record" /* 1408 */;
 
 require = fn;
 function isEnumValue(CollectiblesPromotionBlockStyle, countdown_unit) {

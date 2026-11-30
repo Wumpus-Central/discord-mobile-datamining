@@ -2,7 +2,7 @@
 
 // Module 9707 (UserSquareIcon)
 import nativeDefault from "native" /* 575 */;
-import BaseIconImage from "BaseIconImage" /* 5729 */;
+import BaseIconImage from "BaseIconImage" /* 5730 */;
 import _mod9708 from "module_9708" /* 9708 */;
 import noop from "module_19" /* 19 */;
 

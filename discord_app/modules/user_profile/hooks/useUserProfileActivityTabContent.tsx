@@ -6,10 +6,10 @@ import ContentInventoryTypes from "ContentInventoryTypes" /* 8758 */;
 import maybeFetchContentInventoryOutboxDefault from "maybeFetchContentInventoryOutbox" /* 15031 */;
 import noop from "module_19" /* 19 */;
 import ContentInventoryOutboxStore from "ContentInventoryOutboxStore" /* 11139 */;
-import PresenceStore from "PresenceStore" /* 6014 */;
-import SelfPresenceStore from "SelfPresenceStore" /* 7654 */;
-import VoiceStateStore from "VoiceStateStore" /* 5691 */;
-import UserProfileStore from "UserProfileStore" /* 6163 */;
+import PresenceStore from "PresenceStore" /* 6015 */;
+import SelfPresenceStore from "SelfPresenceStore" /* 7655 */;
+import VoiceStateStore from "VoiceStateStore" /* 5692 */;
+import UserProfileStore from "UserProfileStore" /* 6164 */;
 
 require = fn;
 const StatusTypes = fn(1071).StatusTypes;

@@ -3,21 +3,21 @@
 // Module 18260 (SoundboardSoundPickerCategories)
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1112 */;
-import native from "native" /* 1186 */;
-import HapticUtils from "HapticUtils" /* 5259 */;
-import haptics_HapticFeedbackTypesDefault from "haptics/HapticFeedbackTypes" /* 5260 */;
-import LegacyBaseButton from "LegacyBaseButton" /* 5303 */;
-import ClockIcon from "ClockIcon" /* 5752 */;
-import Pressables from "Pressables" /* 6152 */;
-import GuildIconDefault from "GuildIcon" /* 7052 */;
-import SoundboardTypes from "SoundboardTypes" /* 7089 */;
-import LockIcon from "LockIcon" /* 7161 */;
+import native from "native" /* 1187 */;
+import HapticUtils from "HapticUtils" /* 5260 */;
+import haptics_HapticFeedbackTypesDefault from "haptics/HapticFeedbackTypes" /* 5261 */;
+import LegacyBaseButton from "LegacyBaseButton" /* 5304 */;
+import ClockIcon from "ClockIcon" /* 5753 */;
+import Pressables from "Pressables" /* 6153 */;
+import GuildIconDefault from "GuildIcon" /* 7053 */;
+import SoundboardTypes from "SoundboardTypes" /* 7090 */;
+import LockIcon from "LockIcon" /* 7162 */;
 import TrophyIcon from "TrophyIcon" /* 8800 */;
 import PremiumFeatureUpsellUtils from "PremiumFeatureUpsellUtils" /* 9653 */;
 import _modDef10838 from "module_10838" /* 10838 */;
 import _modDef18258 from "module_18258" /* 18258 */;
 import noop from "module_19" /* 19 */;
-import UserStore from "UserStore" /* 1387 */;
+import UserStore from "UserStore" /* 1388 */;
 
 require = fn;
 function SoundCategoryItem(style) {
@@ -123,7 +123,7 @@ const Constants = fn(1071);
 ({ NODE_SIZE, NODE_MARGIN } = Constants);
 const jsxProd = fn(21);
 ({ jsx: closure_10, jsxs: closure_11 } = jsxProd);
-const createStyles = fn(5043);
+const createStyles = fn(5044);
 let obj = { container: { borderTopWidth: StyleSheet.hairlineWidth, paddingHorizontal: 8, flexDirection: "row", alignItems: "center", backgroundColor: nativeDefault.colors.BACKGROUND_SURFACE_HIGH, borderTopColor: nativeDefault.colors.BACKGROUND_BASE_LOWEST }, list: { flex: 1, height: EXPRESSION_FOOTER_HEIGHT }, item: null, fadedItem: { opacity: 0.5 }, activeItem: null, guildItem: null, keyboardItem: null, lockContainer: null, lock: null };
 let size = { margin: NODE_MARGIN, height: NODE_SIZE, width: NODE_SIZE, borderRadius: NODE_SIZE / 2, alignItems: "center", justifyContent: "center" };
 obj.item = size;

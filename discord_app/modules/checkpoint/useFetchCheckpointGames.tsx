@@ -6,7 +6,7 @@ import noop from "module_19" /* 19 */;
 import CheckpointStore from "CheckpointStore" /* 12629 */;
 
 require = fn;
-let closure_4 = fn(6396).CHECKPOINT_GLOBAL_GAME_CATEGORIES;
+let closure_4 = fn(6397).CHECKPOINT_GLOBAL_GAME_CATEGORIES;
 const size = fn(2);
 const result = size.fileFinishedImporting("modules/checkpoint/useFetchCheckpointGames.tsx");
 

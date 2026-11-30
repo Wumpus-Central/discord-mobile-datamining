@@ -3,7 +3,7 @@
 // Module 17328 (OverridePremiumTypeActions)
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import createMessage from "createMessage" /* 10098 */;
-import UserStore from "UserStore" /* 1387 */;
+import UserStore from "UserStore" /* 1388 */;
 
 require = fn;
 const size = fn(2);

@@ -2,16 +2,16 @@
 
 // Module 12176 (GuildHighlightsNotificationsActionSheet)
 import nativeDefault from "native" /* 575 */;
-import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5257 */;
-import Text_Text from "Text/Text" /* 5634 */;
-import GuildIcon from "GuildIcon" /* 7052 */;
-import NotificationSettingsUtils from "NotificationSettingsUtils" /* 7471 */;
-import NotificationSettingsModalActionCreatorsDefault from "NotificationSettingsModalActionCreators" /* 7476 */;
+import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5258 */;
+import Text_Text from "Text/Text" /* 5635 */;
+import GuildIcon from "GuildIcon" /* 7053 */;
+import NotificationSettingsUtils from "NotificationSettingsUtils" /* 7472 */;
+import NotificationSettingsModalActionCreatorsDefault from "NotificationSettingsModalActionCreators" /* 7477 */;
 import PushFeedbackActions from "PushFeedbackActions" /* 12178 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
-import GuildStore from "GuildStore" /* 4914 */;
-import UserGuildSettingsStore from "UserGuildSettingsStore" /* 6167 */;
+import GuildStore from "GuildStore" /* 4915 */;
+import UserGuildSettingsStore from "UserGuildSettingsStore" /* 6168 */;
 
 const GuildIconDefault = GuildIcon;
 
@@ -38,10 +38,10 @@ const Constants = fn(1071);
 const FeedbackRating = fn(12177).FeedbackRating;
 const jsxProd = fn(21);
 ({ jsx: closure_11, jsxs: closure_12 } = jsxProd);
-let createStyles = fn(5043);
+let createStyles = fn(5044);
 let obj2 = { contentContainer: { padding: 24, alignItems: "center", justifyContent: "center" }, header: { alignItems: "center", paddingBottom: 24 }, headerTitle: { marginBottom: 4 }, centerText: { textAlign: "center" }, feedback: { marginTop: 16, alignItems: "stretch", alignSelf: "stretch", paddingBottom: 16 }, thanks: { height: 40, textAlign: "center", textAlignVertical: "center" }, settings: { flex: 1, backgroundColor: nativeDefault.colors.BACKGROUND_SURFACE_HIGH, marginVertical: 8, padding: 0 } };
 let closure_13 = createStyles.createStyles(obj2);
-createStyles = fn(5043);
+createStyles = fn(5044);
 let obj5 = { guildPill: null, guildName: null };
 let obj3 = { flex: 1, backgroundColor: nativeDefault.colors.BACKGROUND_SURFACE_HIGH, marginVertical: 8, padding: 0 };
 const merged = Object.assign(nativeDefault.shadows.SHADOW_LOW);

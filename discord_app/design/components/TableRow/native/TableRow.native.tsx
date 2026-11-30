@@ -1,18 +1,18 @@
-// === Module 6144: TableRow ===
+// === Module 6145: TableRow ===
 
-// Module 6144 (TableRow)
+// Module 6145 (TableRow)
 import nativeDefault from "native" /* 575 */;
-import PlatformUtils from "PlatformUtils" /* 1379 */;
-import useToken from "useToken" /* 5607 */;
-import Text_Text from "Text/Text" /* 5634 */;
-import useFontScale from "useFontScale" /* 5649 */;
-import TableRowDivider from "TableRowDivider" /* 6141 */;
-import TableRowGroupContext from "TableRowGroupContext" /* 6143 */;
-import Card from "Card" /* 6145 */;
-import TableRowArrow from "TableRowArrow" /* 6156 */;
-import TableRowTrailingText from "TableRowTrailingText" /* 6158 */;
-import Badge from "Badge" /* 6159 */;
-import TableRowBadge from "TableRowBadge" /* 6161 */;
+import PlatformUtils from "PlatformUtils" /* 1380 */;
+import useToken from "useToken" /* 5608 */;
+import Text_Text from "Text/Text" /* 5635 */;
+import useFontScale from "useFontScale" /* 5650 */;
+import TableRowDivider from "TableRowDivider" /* 6142 */;
+import TableRowGroupContext from "TableRowGroupContext" /* 6144 */;
+import Card from "Card" /* 6146 */;
+import TableRowArrow from "TableRowArrow" /* 6157 */;
+import TableRowTrailingText from "TableRowTrailingText" /* 6159 */;
+import Badge from "Badge" /* 6160 */;
+import TableRowBadge from "TableRowBadge" /* 6162 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
@@ -255,7 +255,7 @@ class TableRowInner {
 const View = fn(17).View;
 const jsxProd = fn(21);
 ({ jsx: hasOwnProperty, Fragment: closure_6, jsxs: metroImportDefault } = jsxProd);
-const createStyles = fn(5043);
+const createStyles = fn(5044);
 const React5 = createStyles.createStyles((arg0, arg1, arg2, arg3) => {
   const obj = { padding: nativeDefault.modules.mobile.TABLE_ROW_PADDING, paddingStart: null, minHeight: null, flexDirection: "row", alignItems: "center", opacity: null, borderRadius: null };
   let num;
@@ -321,9 +321,9 @@ const React5 = createStyles.createStyles((arg0, arg1, arg2, arg3) => {
   obj2.trailingText = { flexShrink: 1, marginStart: num5 };
   return obj2;
 });
-TableRow.Icon = fn(6155).TableRowIcon;
-TableRow.Arrow = fn(6156).TableRowArrow;
-TableRow.TrailingText = fn(6158).TableRowTrailingText;
+TableRow.Icon = fn(6156).TableRowIcon;
+TableRow.Arrow = fn(6157).TableRowArrow;
+TableRow.TrailingText = fn(6159).TableRowTrailingText;
 const size = fn(2);
 const result = size.fileFinishedImporting("design/components/TableRow/native/TableRow.native.tsx");
 

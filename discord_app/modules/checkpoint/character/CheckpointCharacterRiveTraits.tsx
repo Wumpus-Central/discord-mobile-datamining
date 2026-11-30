@@ -1,11 +1,11 @@
 // === Module 12848: CheckpointCharacterRiveTraits ===
 
 // Module 12848 (CheckpointCharacterRiveTraits)
-import CheckpointCharacterBase from "CheckpointCharacterBase" /* 6445 */;
-import CheckpointCharacterOutfit from "CheckpointCharacterOutfit" /* 6505 */;
-import CheckpointCharacterHat from "CheckpointCharacterHat" /* 6677 */;
-import CheckpointCharacterWearable from "CheckpointCharacterWearable" /* 6706 */;
-import CheckpointCharacterAura from "CheckpointCharacterAura" /* 6735 */;
+import CheckpointCharacterBase from "CheckpointCharacterBase" /* 6446 */;
+import CheckpointCharacterOutfit from "CheckpointCharacterOutfit" /* 6506 */;
+import CheckpointCharacterHat from "CheckpointCharacterHat" /* 6678 */;
+import CheckpointCharacterWearable from "CheckpointCharacterWearable" /* 6707 */;
+import CheckpointCharacterAura from "CheckpointCharacterAura" /* 6736 */;
 import CheckpointCharacterTextureAssets from "CheckpointCharacterTextureAssets" /* 12682 */;
 import size from "module_2" /* 2 */;
 

@@ -1,8 +1,8 @@
 // === Module 8757: matchUtils ===
 
 // Module 8757 (matchUtils)
-import SpotifyConstants from "SpotifyConstants" /* 7632 */;
-import CrunchyrollConnectionConstants from "CrunchyrollConnectionConstants" /* 7802 */;
+import SpotifyConstants from "SpotifyConstants" /* 7633 */;
+import CrunchyrollConnectionConstants from "CrunchyrollConnectionConstants" /* 7803 */;
 import ContentInventoryTypes from "ContentInventoryTypes" /* 8758 */;
 import ContentInventoryListenedMediaProvider from "ContentInventoryListenedMediaProvider" /* 8760 */;
 import isCrunchyrollActivityDefault from "isCrunchyrollActivity" /* 8761 */;
@@ -126,10 +126,10 @@ export function findMatchingEntry(entries, activity) {
       }
       return tmp;
     });
-  } else if (activity.type === tmp(6015).ActivityTypes.LISTENING) {
+  } else if (activity.type === tmp(6016).ActivityTypes.LISTENING) {
     const found3 = found.filter(tmp(8758).isListenedSessionEntry);
     found2 = found3.find((item) => isMatchingListeningActivity(item, closure_0));
-  } else if (activity.type === tmp(6015).ActivityTypes.WATCHING) {
+  } else if (activity.type === tmp(6016).ActivityTypes.WATCHING) {
     const found4 = entries.filter(tmp(8758).isWatchedMediaEntry);
     found2 = found4.find((extra) => {
       const tmp3 = isCrunchyrollActivityDefault(activity);

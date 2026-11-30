@@ -1,11 +1,11 @@
-// === Module 2166: EntitlementRecord ===
+// === Module 2167: EntitlementRecord ===
 
-// Module 2166 (EntitlementRecord)
-import PremiumUtilsDefault from "PremiumUtils" /* 2174 */;
+// Module 2167 (EntitlementRecord)
+import PremiumUtilsDefault from "PremiumUtils" /* 2175 */;
 import EntitlementTenantFulfillmentStatus from "EntitlementTenantFulfillmentStatus" /* 15490 */;
-import Record from "Record" /* 1407 */;
-import SKURecord from "SKURecord" /* 2167 */;
-import UserRecord from "UserRecord" /* 1406 */;
+import Record from "Record" /* 1408 */;
+import SKURecord from "SKURecord" /* 2168 */;
+import UserRecord from "UserRecord" /* 1407 */;
 
 require = fn;
 let EntitlementRecord;

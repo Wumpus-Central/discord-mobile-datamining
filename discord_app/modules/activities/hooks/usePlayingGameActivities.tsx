@@ -4,8 +4,8 @@
 import isPlayingGameActivityDefault from "isPlayingGameActivity" /* 8718 */;
 import noop from "module_19" /* 19 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
-import PresenceStore from "PresenceStore" /* 6014 */;
-import SelfPresenceStore from "SelfPresenceStore" /* 7654 */;
+import PresenceStore from "PresenceStore" /* 6015 */;
+import SelfPresenceStore from "SelfPresenceStore" /* 7655 */;
 
 const require = globalThis.__r;
 

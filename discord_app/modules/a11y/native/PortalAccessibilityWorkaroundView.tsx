@@ -6,7 +6,7 @@ import noop from "module_19" /* 19 */;
 const require = fn;
 let _default = fn(17).View;
 const jsx = fn(21).jsx;
-const PlatformUtils = fn(1379);
+const PlatformUtils = fn(1380);
 if (PlatformUtils.isIOS()) {
   _default = fn(13644).default;
 }

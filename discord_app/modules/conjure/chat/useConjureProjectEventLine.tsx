@@ -3,8 +3,8 @@
 // Module 18725 (useConjureProjectEventLine)
 import conjureMessageAuthors from "conjureMessageAuthors" /* 11563 */;
 import noop from "module_19" /* 19 */;
-import GuildStore from "GuildStore" /* 4914 */;
-import UserStore from "UserStore" /* 1387 */;
+import GuildStore from "GuildStore" /* 4915 */;
+import UserStore from "UserStore" /* 1388 */;
 
 const require = globalThis.__r;
 

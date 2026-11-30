@@ -1,11 +1,11 @@
-// === Module 6000: CertifiedDeviceStore ===
+// === Module 6001: CertifiedDeviceStore ===
 
-// Module 6000 (CertifiedDeviceStore)
+// Module 6001 (CertifiedDeviceStore)
 import applyDefault from "apply" /* 12 */;
 import initializeDefault from "initialize" /* 504 */;
 import Storage2 from "Storage" /* 510 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
-import Constants from "Constants" /* 5855 */;
+import Constants from "Constants" /* 5856 */;
 import size from "module_2" /* 2 */;
 
 const DeviceTypes = Constants.DeviceTypes;

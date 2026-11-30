@@ -1,7 +1,7 @@
 // === Module 15248: getApplicationIdForActivity ===
 
 // Module 15248 (getApplicationIdForActivity)
-import Constants from "Constants" /* 2145 */;
+import Constants from "Constants" /* 2146 */;
 import isStreamingDefault from "isStreaming" /* 9524 */;
 import isListeningOnSpotifyDefault from "isListeningOnSpotify" /* 11379 */;
 import SpotifyApplicationRecord from "SpotifyApplicationRecord" /* 14538 */;

@@ -2,15 +2,15 @@
 
 // Module 17988 (GenericUpsellActionSheet)
 import nativeDefault from "native" /* 575 */;
-import FastImageDefault from "FastImage" /* 5730 */;
+import FastImageDefault from "FastImage" /* 5731 */;
 import noop from "module_19" /* 19 */;
 
 const require = fn;
 const View = fn(17).View;
-const ContentDismissActionType = fn(4889).ContentDismissActionType;
+const ContentDismissActionType = fn(4890).ContentDismissActionType;
 const jsxProd = fn(21);
 ({ jsx: hasOwnProperty, jsxs: closure_6 } = jsxProd);
-const createStyles = fn(5043);
+const createStyles = fn(5044);
 let obj2 = { image: { width: "100%" }, content: { paddingHorizontal: nativeDefault.space.PX_16, marginBottom: nativeDefault.space.PX_16 }, description: null };
 let obj3 = { paddingHorizontal: nativeDefault.space.PX_16, marginBottom: nativeDefault.space.PX_16 };
 obj2.description = { marginBottom: nativeDefault.space.PX_16, flex: 1 };
@@ -35,12 +35,12 @@ export default function GenericUpsellActionSheet(markAsDismissed) {
     children: null
   };
   const obj3 = { children: null };
-  items = [closure_5(FastImageDefault, { source: imageSource, style: tmp.image }), closure_5(markAsDismissed(5606).ActionSheetHeaderBar, { variant: "floating", onPress: bottomSheetClose })];
+  items = [closure_5(FastImageDefault, { source: imageSource, style: tmp.image }), closure_5(markAsDismissed(5607).ActionSheetHeaderBar, { variant: "floating", onPress: bottomSheetClose })];
   obj3.children = items;
   obj2.header = closure_6(View, obj3);
   const obj5 = { style: tmp.content, children: null };
-  const items1 = [closure_5(markAsDismissed(5634).Text, { accessibilityRole: "header", variant: "heading-xl/medium", color: "mobile-text-heading-primary", children: header }), closure_5(markAsDismissed(1186).Spacer, { size: 12 }), closure_5(markAsDismissed(5634).Text, { style: tmp.description, variant: "body-sm/medium", color: "text-default", children: body }), closure_5(markAsDismissed(5641).Button, { variant: "primary", grow: true, onPress: onCTAPress, text: cta })];
+  const items1 = [closure_5(markAsDismissed(5635).Text, { accessibilityRole: "header", variant: "heading-xl/medium", color: "mobile-text-heading-primary", children: header }), closure_5(markAsDismissed(1187).Spacer, { size: 12 }), closure_5(markAsDismissed(5635).Text, { style: tmp.description, variant: "body-sm/medium", color: "text-default", children: body }), closure_5(markAsDismissed(5642).Button, { variant: "primary", grow: true, onPress: onCTAPress, text: cta })];
   obj5.children = items1;
   obj2.children = closure_6(View, obj5);
-  return closure_5(markAsDismissed(5271).BottomSheet, obj2);
+  return closure_5(markAsDismissed(5272).BottomSheet, obj2);
 };

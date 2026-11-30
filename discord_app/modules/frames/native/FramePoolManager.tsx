@@ -1,7 +1,7 @@
 // === Module 15962: FramePoolManager ===
 
 // Module 15962 (FramePoolManager)
-import leaveFrame from "leaveFrame" /* 7691 */;
+import leaveFrame from "leaveFrame" /* 7692 */;
 import FrameStackLevel from "FrameStackLevel" /* 15964 */;
 import FramePoolActionCreators from "FramePoolActionCreators" /* 15965 */;
 import AbstractFramePoolManager from "AbstractFramePoolManager" /* 15963 */;

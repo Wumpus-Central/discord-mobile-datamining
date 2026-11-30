@@ -2,9 +2,9 @@
 
 // Module 14542 (InviteEmbedTextUtils)
 import util from "util" /* 1112 */;
-import _modDef3399 from "module_3399" /* 3399 */;
-import NicknameUtils from "NicknameUtils" /* 6807 */;
-import UserStore from "UserStore" /* 1387 */;
+import _modDef3400 from "module_3400" /* 3400 */;
+import NicknameUtils from "NicknameUtils" /* 6808 */;
+import UserStore from "UserStore" /* 1388 */;
 
 require = fn;
 function getAskToJoinText(author, appName, isPrivate, id1, arg4) {
@@ -72,7 +72,7 @@ export function getHeaderText(name, type3, arg2) {
     return stringResult;
   } else if (ActivityActionTypes.STREAM_REQUEST === type3) {
     const intl2 = util.intl;
-    return intl2.string(_modDef3399.DKHhec);
+    return intl2.string(_modDef3400.DKHhec);
   } else {
     const JOIN_REQUEST = ActivityActionTypes.JOIN_REQUEST;
     const intl = util.intl;
@@ -82,33 +82,33 @@ export function getHeaderText(name, type3, arg2) {
 export function getRequestToStreamText(author, guild_id, id) {
   if (author.author.id === id) {
     const intl2 = util.intl;
-    let stringResult = intl2.string(_modDef3399["8B3U5O"]);
+    let stringResult = intl2.string(_modDef3400["8B3U5O"]);
   } else {
     const intl = util.intl;
     const obj = { username: NicknameUtils.getName(guild_id.guild_id, guild_id.id, author.author) };
-    stringResult = intl.formatToPlainString(_modDef3399["d/qbC0"], obj);
+    stringResult = intl.formatToPlainString(_modDef3400["d/qbC0"], obj);
   }
   return stringResult;
 }
 export function getRequestToStreamFormattedText(author, guild_id, arg2) {
   if (author.author.id === arg2) {
     const intl2 = util.intl;
-    let stringResult = intl2.string(_modDef3399["8B3U5O"]);
+    let stringResult = intl2.string(_modDef3400["8B3U5O"]);
   } else {
     const intl = util.intl;
     const obj = { username: NicknameUtils.getName(guild_id.guild_id, guild_id.id, author.author) };
-    stringResult = intl.format(_modDef3399["d/qbC0"], obj);
+    stringResult = intl.format(_modDef3400["d/qbC0"], obj);
   }
   return stringResult;
 }
 export function getRequestToStreamTextParts(author, guild_id, id) {
   if (author.author.id === id) {
     const intl2 = util.intl;
-    let stringResult = intl2.string(_modDef3399["8B3U5O"]);
+    let stringResult = intl2.string(_modDef3400["8B3U5O"]);
   } else {
     const intl = util.intl;
     const obj = { username: NicknameUtils.getName(guild_id.guild_id, guild_id.id, author.author) };
-    stringResult = intl.formatToParts(_modDef3399["d/qbC0"], obj);
+    stringResult = intl.formatToParts(_modDef3400["d/qbC0"], obj);
   }
   return stringResult;
 }
@@ -125,11 +125,11 @@ export function getDeadGameInviteText(activity, name_override, guild_id, id1, ar
         if (ActivityActionTypes.STREAM_REQUEST === type) {
           if (activity.author.id === id1) {
             const intl2 = util.intl;
-            let stringResult = intl2.string(_modDef3399["8B3U5O"]);
+            let stringResult = intl2.string(_modDef3400["8B3U5O"]);
           } else {
             const intl = util.intl;
             const obj = { username: NicknameUtils.getName(guild_id.guild_id, guild_id.id, activity.author) };
-            stringResult = intl.formatToPlainString(_modDef3399["d/qbC0"], obj);
+            stringResult = intl.formatToPlainString(_modDef3400["d/qbC0"], obj);
           }
           return stringResult;
         } else {

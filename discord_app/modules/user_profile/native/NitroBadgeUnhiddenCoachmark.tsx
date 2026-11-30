@@ -6,7 +6,7 @@ import noop from "module_19" /* 19 */;
 
 require = fn;
 const HelpdeskArticles = fn(1071).HelpdeskArticles;
-const ContentDismissActionType = fn(4889).ContentDismissActionType;
+const ContentDismissActionType = fn(4890).ContentDismissActionType;
 const size = fn(2);
 const result = size.fileFinishedImporting("modules/user_profile/native/NitroBadgeUnhiddenCoachmark.tsx");
 
@@ -31,8 +31,8 @@ export default function NitroBadgeUnhiddenCoachmark(markAsDismissed) {
     obj.buttonLabel = intl3.string(util.t.hvVgAZ);
     obj.onButtonPress = function onButtonPress() {
       closure_1_1(constants2.TAKE_ACTION);
-      const obj = markAsDismissed(5722);
-      obj.openURL(markAsDismissed(2188).getArticleURL(constants.PROFILE_BADGES_MANAGEMENT));
+      const obj = markAsDismissed(5723);
+      obj.openURL(markAsDismissed(2189).getArticleURL(constants.PROFILE_BADGES_MANAGEMENT));
     };
     return obj;
   }, items);

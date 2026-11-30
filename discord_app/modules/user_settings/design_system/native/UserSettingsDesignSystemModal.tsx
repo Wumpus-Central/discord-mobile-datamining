@@ -2,13 +2,13 @@
 
 // Module 17464 (UserSettingsDesignSystemModal)
 import nativeDefault from "native" /* 575 */;
-import Text_Text from "Text/Text" /* 5634 */;
-import components_Button_Button from "components/Button/Button" /* 5641 */;
-import ModalActionCreatorsDefault from "ModalActionCreators" /* 6130 */;
-import NavigatorHeader from "NavigatorHeader" /* 7191 */;
-import Navigator from "Navigator" /* 7355 */;
-import ModalScreen from "ModalScreen" /* 7888 */;
-import ModalContent from "ModalContent" /* 7890 */;
+import Text_Text from "Text/Text" /* 5635 */;
+import components_Button_Button from "components/Button/Button" /* 5642 */;
+import ModalActionCreatorsDefault from "ModalActionCreators" /* 6131 */;
+import NavigatorHeader from "NavigatorHeader" /* 7192 */;
+import Navigator from "Navigator" /* 7356 */;
+import ModalScreen from "ModalScreen" /* 7889 */;
+import ModalContent from "ModalContent" /* 7891 */;
 import ModalActionButton from "ModalActionButton" /* 11549 */;
 import ModalFooter from "ModalFooter" /* 11625 */;
 import Modal from "Modal" /* 11628 */;
@@ -27,11 +27,11 @@ function DemoModal() {
         const obj = { text: null, onPress: null };
         const intl = closure_1_0(1112).intl;
         obj.text = intl.string(closure_1_0(1112).t["5Wxrcd"]);
-        obj.onPress = closure_1_1(6130).pop;
-        return closure_1_7(closure_1_0(7751).HeaderActionButton, obj);
+        obj.onPress = closure_1_1(6131).pop;
+        return closure_1_7(closure_1_0(7752).HeaderActionButton, obj);
       },
       headerTitle() {
-        return closure_1_7(closure_1_0(7191).NavigatorHeader, { title: constants.START, subtitle: "I said come on fhqwhgads" });
+        return closure_1_7(closure_1_0(7192).NavigatorHeader, { title: constants.START, subtitle: "I said come on fhqwhgads" });
       },
       render(arg0, arg1) {
         closure_0 = arg1;
@@ -43,7 +43,7 @@ function DemoModal() {
             return closure_0.push(constants.WHO_DAT);
           },
           secondaryAction: "Maybe later",
-          onSecondaryAction: closure_1(6130).pop,
+          onSecondaryAction: closure_1(6131).pop,
           disclaimer: "I said come on fhqwhgads."
         });
       }
@@ -53,7 +53,7 @@ function DemoModal() {
     obj4.headerLeft = NavigatorHeader.getHeaderBackButton();
     obj4.headerRight = NavigatorHeader.getHeaderCloseButton(ModalActionCreatorsDefault.pop);
     obj4.headerTitle = function headerTitle() {
-      return closure_1_7(closure_1_0(7191).NavigatorHeader, { title: constants.WHO_DAT });
+      return closure_1_7(closure_1_0(7192).NavigatorHeader, { title: constants.WHO_DAT });
     };
     obj4.render = function render(arg0, arg1) {
       closure_0 = arg1;
@@ -64,7 +64,7 @@ function DemoModal() {
         onAction() {
           return closure_0.push(constants.EVERYBODY);
         },
-        children: closure_7(closure_0(7274).TextInput, { placeholder: "My friend Jake" })
+        children: closure_7(closure_0(7275).TextInput, { placeholder: "My friend Jake" })
       });
     };
     obj[constants.WHO_DAT] = obj4;
@@ -72,7 +72,7 @@ function DemoModal() {
     obj7.headerLeft = NavigatorHeader.getHeaderBackButton();
     obj7.headerRight = NavigatorHeader.getHeaderCloseButton(ModalActionCreatorsDefault.pop);
     obj7.headerTitle = function headerTitle() {
-      return closure_1_7(closure_1_0(7191).NavigatorHeader, { title: constants.EVERYBODY });
+      return closure_1_7(closure_1_0(7192).NavigatorHeader, { title: constants.EVERYBODY });
     };
     obj7.render = function render(arg0, arg1) {
       closure_0 = arg1;
@@ -87,7 +87,7 @@ function DemoModal() {
     obj10.headerLeft = NavigatorHeader.getHeaderBackButton();
     obj10.headerRight = NavigatorHeader.getHeaderCloseButton(ModalActionCreatorsDefault.pop);
     obj10.headerTitle = function headerTitle() {
-      return closure_1_7(closure_1_0(7191).NavigatorHeader, { title: constants.JOCKIN, subtitle: "Tryin' to play like, you know me" });
+      return closure_1_7(closure_1_0(7192).NavigatorHeader, { title: constants.JOCKIN, subtitle: "Tryin' to play like, you know me" });
     };
     obj10.render = function render(arg0, arg1) {
       closure_0 = arg1;
@@ -105,17 +105,17 @@ function DemoModal() {
     const obj13 = { headerLeft: null, headerRight: null, headerTitle: null, render: null };
     obj13.headerLeft = NavigatorHeader.getHeaderBackButton();
     obj13.headerRight = function headerRight() {
-      return closure_1_7(closure_1_0(7191).HeaderSubmittingIndicator, {});
+      return closure_1_7(closure_1_0(7192).HeaderSubmittingIndicator, {});
     };
     obj13.headerTitle = function headerTitle() {
-      return closure_1_7(closure_1_0(7191).NavigatorHeader, { title: constants.LIMIT });
+      return closure_1_7(closure_1_0(7192).NavigatorHeader, { title: constants.LIMIT });
     };
     obj13.render = function render() {
       return closure_1_7(closure_1_15, {
         title: "Everybody to the limit.",
         emoji: "\u{1F44F}",
         action: "Everybody come on fhqwhgads!",
-        onAction: closure_1_1(6130).pop,
+        onAction: closure_1_1(6131).pop,
         secondaryAction: "Push that fh-h-h-h-wqhgad",
         onSecondaryAction() {
           return closure_1_1(dependencyMap[12]).openURL("https://www.youtube.com/watch?v=votBDwhTu1E");
@@ -137,11 +137,11 @@ function DemoStepModal() {
         const obj = { text: null, onPress: null };
         const intl = closure_1_0(1112).intl;
         obj.text = intl.string(closure_1_0(1112).t["5Wxrcd"]);
-        obj.onPress = closure_1_1(6130).pop;
-        return closure_1_7(closure_1_0(7751).HeaderActionButton, obj);
+        obj.onPress = closure_1_1(6131).pop;
+        return closure_1_7(closure_1_0(7752).HeaderActionButton, obj);
       },
       headerTitle() {
-        return closure_1_7(closure_1_0(7191).NavigatorHeader, { title: constants.START, subtitle: "I said come on fhqwhgads" });
+        return closure_1_7(closure_1_0(7192).NavigatorHeader, { title: constants.START, subtitle: "I said come on fhqwhgads" });
       },
       render(arg0, arg1) {
         closure_0 = arg1;
@@ -153,7 +153,7 @@ function DemoStepModal() {
             return closure_0.push(constants.WHO_DAT);
           },
           secondaryAction: "Maybe later",
-          onSecondaryAction: closure_1(6130).pop,
+          onSecondaryAction: closure_1(6131).pop,
           disclaimer: "I said come on fhqwhgads."
         });
       }
@@ -163,7 +163,7 @@ function DemoStepModal() {
     obj4.headerLeft = NavigatorHeader.getHeaderBackButton();
     obj4.headerRight = NavigatorHeader.getHeaderCloseButton(ModalActionCreatorsDefault.pop);
     obj4.headerTitle = function headerTitle() {
-      return closure_1_7(closure_1_0(7191).NavigatorHeader, { title: constants.WHO_DAT });
+      return closure_1_7(closure_1_0(7192).NavigatorHeader, { title: constants.WHO_DAT });
     };
     obj4.render = function render(arg0, arg1) {
       closure_0 = arg1;
@@ -174,7 +174,7 @@ function DemoStepModal() {
         onAction() {
           return closure_0.push(constants.EVERYBODY);
         },
-        children: closure_7(closure_0(7274).TextInput, { placeholder: "My friend Jake" })
+        children: closure_7(closure_0(7275).TextInput, { placeholder: "My friend Jake" })
       });
     };
     obj[constants.WHO_DAT] = obj4;
@@ -182,7 +182,7 @@ function DemoStepModal() {
     obj7.headerLeft = NavigatorHeader.getHeaderBackButton();
     obj7.headerRight = NavigatorHeader.getHeaderCloseButton(ModalActionCreatorsDefault.pop);
     obj7.headerTitle = function headerTitle() {
-      return closure_1_7(closure_1_0(7191).NavigatorHeader, { title: constants.EVERYBODY });
+      return closure_1_7(closure_1_0(7192).NavigatorHeader, { title: constants.EVERYBODY });
     };
     obj7.render = function render(arg0, arg1) {
       closure_0 = arg1;
@@ -197,7 +197,7 @@ function DemoStepModal() {
     obj10.headerLeft = NavigatorHeader.getHeaderBackButton();
     obj10.headerRight = NavigatorHeader.getHeaderCloseButton(ModalActionCreatorsDefault.pop);
     obj10.headerTitle = function headerTitle() {
-      return closure_1_7(closure_1_0(7191).NavigatorHeader, { title: constants.JOCKIN, subtitle: "Tryin' to play like, you know me" });
+      return closure_1_7(closure_1_0(7192).NavigatorHeader, { title: constants.JOCKIN, subtitle: "Tryin' to play like, you know me" });
     };
     obj10.render = function render(arg0, arg1) {
       closure_0 = arg1;
@@ -215,17 +215,17 @@ function DemoStepModal() {
     const obj13 = { headerLeft: null, headerRight: null, headerTitle: null, render: null };
     obj13.headerLeft = NavigatorHeader.getHeaderBackButton();
     obj13.headerRight = function headerRight() {
-      return closure_1_7(closure_1_0(7191).HeaderSubmittingIndicator, {});
+      return closure_1_7(closure_1_0(7192).HeaderSubmittingIndicator, {});
     };
     obj13.headerTitle = function headerTitle() {
-      return closure_1_7(closure_1_0(7191).NavigatorHeader, { title: constants.LIMIT });
+      return closure_1_7(closure_1_0(7192).NavigatorHeader, { title: constants.LIMIT });
     };
     obj13.render = function render() {
       return closure_1_7(closure_1_15, {
         title: "Everybody to the limit.",
         emoji: "\u{1F44F}",
         action: "Everybody come on fhqwhgads!",
-        onAction: closure_1_1(6130).pop,
+        onAction: closure_1_1(6131).pop,
         secondaryAction: "Push that fh-h-h-h-wqhgad",
         onSecondaryAction() {
           return closure_1_1(dependencyMap[12]).openURL("https://www.youtube.com/watch?v=votBDwhTu1E");
@@ -252,11 +252,11 @@ function DemoGradientStepModal() {
         const obj = { text: null, onPress: null };
         const intl = closure_1_0(1112).intl;
         obj.text = intl.string(closure_1_0(1112).t["5Wxrcd"]);
-        obj.onPress = closure_1_1(6130).pop;
-        return closure_1_7(closure_1_0(7751).HeaderActionButton, obj);
+        obj.onPress = closure_1_1(6131).pop;
+        return closure_1_7(closure_1_0(7752).HeaderActionButton, obj);
       },
       headerTitle() {
-        return closure_1_7(closure_1_0(7191).NavigatorHeader, { title: constants.START, subtitle: "I said come on fhqwhgads" });
+        return closure_1_7(closure_1_0(7192).NavigatorHeader, { title: constants.START, subtitle: "I said come on fhqwhgads" });
       },
       render(arg0, arg1) {
         closure_0 = arg1;
@@ -268,7 +268,7 @@ function DemoGradientStepModal() {
             return closure_0.push(constants.WHO_DAT);
           },
           secondaryAction: "Maybe later",
-          onSecondaryAction: closure_1(6130).pop,
+          onSecondaryAction: closure_1(6131).pop,
           disclaimer: "I said come on fhqwhgads."
         });
       }
@@ -278,7 +278,7 @@ function DemoGradientStepModal() {
     obj4.headerLeft = NavigatorHeader.getHeaderBackButton();
     obj4.headerRight = NavigatorHeader.getHeaderCloseButton(ModalActionCreatorsDefault.pop);
     obj4.headerTitle = function headerTitle() {
-      return closure_1_7(closure_1_0(7191).NavigatorHeader, { title: constants.WHO_DAT });
+      return closure_1_7(closure_1_0(7192).NavigatorHeader, { title: constants.WHO_DAT });
     };
     obj4.render = function render(arg0, arg1) {
       closure_0 = arg1;
@@ -289,7 +289,7 @@ function DemoGradientStepModal() {
         onAction() {
           return closure_0.push(constants.EVERYBODY);
         },
-        children: closure_7(closure_0(7274).TextInput, { placeholder: "My friend Jake" })
+        children: closure_7(closure_0(7275).TextInput, { placeholder: "My friend Jake" })
       });
     };
     obj[constants.WHO_DAT] = obj4;
@@ -297,7 +297,7 @@ function DemoGradientStepModal() {
     obj7.headerLeft = NavigatorHeader.getHeaderBackButton();
     obj7.headerRight = NavigatorHeader.getHeaderCloseButton(ModalActionCreatorsDefault.pop);
     obj7.headerTitle = function headerTitle() {
-      return closure_1_7(closure_1_0(7191).NavigatorHeader, { title: constants.EVERYBODY });
+      return closure_1_7(closure_1_0(7192).NavigatorHeader, { title: constants.EVERYBODY });
     };
     obj7.render = function render(arg0, arg1) {
       closure_0 = arg1;
@@ -312,7 +312,7 @@ function DemoGradientStepModal() {
     obj10.headerLeft = NavigatorHeader.getHeaderBackButton();
     obj10.headerRight = NavigatorHeader.getHeaderCloseButton(ModalActionCreatorsDefault.pop);
     obj10.headerTitle = function headerTitle() {
-      return closure_1_7(closure_1_0(7191).NavigatorHeader, { title: constants.JOCKIN, subtitle: "Tryin' to play like, you know me" });
+      return closure_1_7(closure_1_0(7192).NavigatorHeader, { title: constants.JOCKIN, subtitle: "Tryin' to play like, you know me" });
     };
     obj10.render = function render(arg0, arg1) {
       closure_0 = arg1;
@@ -330,17 +330,17 @@ function DemoGradientStepModal() {
     const obj13 = { headerLeft: null, headerRight: null, headerTitle: null, render: null };
     obj13.headerLeft = NavigatorHeader.getHeaderBackButton();
     obj13.headerRight = function headerRight() {
-      return closure_1_7(closure_1_0(7191).HeaderSubmittingIndicator, {});
+      return closure_1_7(closure_1_0(7192).HeaderSubmittingIndicator, {});
     };
     obj13.headerTitle = function headerTitle() {
-      return closure_1_7(closure_1_0(7191).NavigatorHeader, { title: constants.LIMIT });
+      return closure_1_7(closure_1_0(7192).NavigatorHeader, { title: constants.LIMIT });
     };
     obj13.render = function render() {
       return closure_1_7(closure_1_15, {
         title: "Everybody to the limit.",
         emoji: "\u{1F44F}",
         action: "Everybody come on fhqwhgads!",
-        onAction: closure_1_1(6130).pop,
+        onAction: closure_1_1(6131).pop,
         secondaryAction: "Push that fh-h-h-h-wqhgad",
         onSecondaryAction() {
           return closure_1_1(dependencyMap[12]).openURL("https://www.youtube.com/watch?v=votBDwhTu1E");
@@ -367,11 +367,11 @@ function DemoGradientModal() {
         const obj = { text: null, onPress: null };
         const intl = closure_1_0(1112).intl;
         obj.text = intl.string(closure_1_0(1112).t["5Wxrcd"]);
-        obj.onPress = closure_1_1(6130).pop;
-        return closure_1_7(closure_1_0(7751).HeaderActionButton, obj);
+        obj.onPress = closure_1_1(6131).pop;
+        return closure_1_7(closure_1_0(7752).HeaderActionButton, obj);
       },
       headerTitle() {
-        return closure_1_7(closure_1_0(7191).NavigatorHeader, { title: constants.START, subtitle: "I said come on fhqwhgads" });
+        return closure_1_7(closure_1_0(7192).NavigatorHeader, { title: constants.START, subtitle: "I said come on fhqwhgads" });
       },
       render(arg0, arg1) {
         closure_0 = arg1;
@@ -383,7 +383,7 @@ function DemoGradientModal() {
             return closure_0.push(constants.WHO_DAT);
           },
           secondaryAction: "Maybe later",
-          onSecondaryAction: closure_1(6130).pop,
+          onSecondaryAction: closure_1(6131).pop,
           disclaimer: "I said come on fhqwhgads."
         });
       }
@@ -393,7 +393,7 @@ function DemoGradientModal() {
     obj4.headerLeft = NavigatorHeader.getHeaderBackButton();
     obj4.headerRight = NavigatorHeader.getHeaderCloseButton(ModalActionCreatorsDefault.pop);
     obj4.headerTitle = function headerTitle() {
-      return closure_1_7(closure_1_0(7191).NavigatorHeader, { title: constants.WHO_DAT });
+      return closure_1_7(closure_1_0(7192).NavigatorHeader, { title: constants.WHO_DAT });
     };
     obj4.render = function render(arg0, arg1) {
       closure_0 = arg1;
@@ -404,7 +404,7 @@ function DemoGradientModal() {
         onAction() {
           return closure_0.push(constants.EVERYBODY);
         },
-        children: closure_7(closure_0(7274).TextInput, { placeholder: "My friend Jake" })
+        children: closure_7(closure_0(7275).TextInput, { placeholder: "My friend Jake" })
       });
     };
     obj[constants.WHO_DAT] = obj4;
@@ -412,7 +412,7 @@ function DemoGradientModal() {
     obj7.headerLeft = NavigatorHeader.getHeaderBackButton();
     obj7.headerRight = NavigatorHeader.getHeaderCloseButton(ModalActionCreatorsDefault.pop);
     obj7.headerTitle = function headerTitle() {
-      return closure_1_7(closure_1_0(7191).NavigatorHeader, { title: constants.EVERYBODY });
+      return closure_1_7(closure_1_0(7192).NavigatorHeader, { title: constants.EVERYBODY });
     };
     obj7.render = function render(arg0, arg1) {
       closure_0 = arg1;
@@ -427,7 +427,7 @@ function DemoGradientModal() {
     obj10.headerLeft = NavigatorHeader.getHeaderBackButton();
     obj10.headerRight = NavigatorHeader.getHeaderCloseButton(ModalActionCreatorsDefault.pop);
     obj10.headerTitle = function headerTitle() {
-      return closure_1_7(closure_1_0(7191).NavigatorHeader, { title: constants.JOCKIN, subtitle: "Tryin' to play like, you know me" });
+      return closure_1_7(closure_1_0(7192).NavigatorHeader, { title: constants.JOCKIN, subtitle: "Tryin' to play like, you know me" });
     };
     obj10.render = function render(arg0, arg1) {
       closure_0 = arg1;
@@ -445,17 +445,17 @@ function DemoGradientModal() {
     const obj13 = { headerLeft: null, headerRight: null, headerTitle: null, render: null };
     obj13.headerLeft = NavigatorHeader.getHeaderBackButton();
     obj13.headerRight = function headerRight() {
-      return closure_1_7(closure_1_0(7191).HeaderSubmittingIndicator, {});
+      return closure_1_7(closure_1_0(7192).HeaderSubmittingIndicator, {});
     };
     obj13.headerTitle = function headerTitle() {
-      return closure_1_7(closure_1_0(7191).NavigatorHeader, { title: constants.LIMIT });
+      return closure_1_7(closure_1_0(7192).NavigatorHeader, { title: constants.LIMIT });
     };
     obj13.render = function render() {
       return closure_1_7(closure_1_15, {
         title: "Everybody to the limit.",
         emoji: "\u{1F44F}",
         action: "Everybody come on fhqwhgads!",
-        onAction: closure_1_1(6130).pop,
+        onAction: closure_1_1(6131).pop,
         secondaryAction: "Push that fh-h-h-h-wqhgad",
         onSecondaryAction() {
           return closure_1_1(dependencyMap[12]).openURL("https://www.youtube.com/watch?v=votBDwhTu1E");
@@ -519,7 +519,7 @@ function SwitchesScreen(onAction) {
   obj.footer = closure_7(parts(11548).ModalFloatingAction, { isVisible: arr2.some((item) => item), floatingBackgroundColor: tmp.screen.backgroundColor, text: "Come on fhqwhgads", onPress: onAction.onAction });
   const obj3 = { style: tmp.tableRows, children: null };
   const obj2 = { isVisible: arr2.some((item) => item), floatingBackgroundColor: tmp.screen.backgroundColor, text: "Come on fhqwhgads", onPress: onAction.onAction };
-  obj3.children = closure_7(parts(6140).TableRowGroup, {
+  obj3.children = closure_7(parts(6141).TableRowGroup, {
     hasIcons: false,
     children: arr2.map((value, index) => {
       parts = index;
@@ -559,7 +559,7 @@ get_ActivityIndicator = fn(17);
 ({ View: hasOwnProperty, ScrollView: closure_6 } = get_ActivityIndicator);
 const jsxProd = fn(21);
 ({ jsx: metroImportDefault, jsxs: closure_8 } = jsxProd);
-const createStyles = fn(5043);
+const createStyles = fn(5044);
 let obj2 = { container: { flex: 1, alignItems: "center", padding: 16, gap: 16 }, screen: { backgroundColor: nativeDefault.colors.BACKGROUND_SURFACE_HIGH }, emojiContainer: null, emoji: null, title: null, tableRows: null };
 let size = { alignItems: "center", justifyContent: "center", width: 80, height: 80, borderRadius: nativeDefault.radii.round, backgroundColor: nativeDefault.colors.BACKGROUND_MOD_SUBTLE, marginBottom: 16 };
 obj2.emojiContainer = size;

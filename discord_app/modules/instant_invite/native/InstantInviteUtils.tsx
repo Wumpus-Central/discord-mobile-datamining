@@ -2,26 +2,26 @@
 
 // Module 10430 (instant_invite/InstantInviteUtils)
 import _modDef38 from "module_38" /* 38 */;
-import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1256 */;
-import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5257 */;
-import ToastUtils from "ToastUtils" /* 5724 */;
-import InviteCodeUtils from "InviteCodeUtils" /* 5763 */;
-import InviteTargetTypes from "InviteTargetTypes" /* 5777 */;
-import ClipboardUtils from "ClipboardUtils" /* 7538 */;
-import StreamerApplicationSelectors from "StreamerApplicationSelectors" /* 8400 */;
-import DCDSendUtils from "DCDSendUtils" /* 8414 */;
-import showShareActionSheet from "showShareActionSheet" /* 8691 */;
+import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1257 */;
+import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5258 */;
+import ToastUtils from "ToastUtils" /* 5725 */;
+import InviteCodeUtils from "InviteCodeUtils" /* 5764 */;
+import InviteTargetTypes from "InviteTargetTypes" /* 5778 */;
+import ClipboardUtils from "ClipboardUtils" /* 7539 */;
+import StreamerApplicationSelectors from "StreamerApplicationSelectors" /* 8401 */;
+import DCDSendUtils from "DCDSendUtils" /* 8415 */;
+import showShareActionSheet from "showShareActionSheet" /* 8692 */;
 import utils_InstantInviteUtils from "utils/InstantInviteUtils" /* 10433 */;
 import CreateInviteModalActionCreatorsDefault from "CreateInviteModalActionCreators" /* 10437 */;
 import openInstantInviteActionSheetDefault from "openInstantInviteActionSheet" /* 10438 */;
 import getInviteURLDefault from "getInviteURL" /* 10441 */;
-import GuildTemplateStore from "GuildTemplateStore" /* 8247 */;
-import ChannelStore from "ChannelStore" /* 4892 */;
+import GuildTemplateStore from "GuildTemplateStore" /* 8248 */;
+import ChannelStore from "ChannelStore" /* 4893 */;
 import CreateInviteModalStore from "CreateInviteModalStore" /* 10431 */;
-import GuildChannelStore from "GuildChannelStore" /* 4973 */;
-import InviteStore from "InviteStore" /* 5762 */;
-import PresenceStore from "PresenceStore" /* 6014 */;
-import UserStore from "UserStore" /* 1387 */;
+import GuildChannelStore from "GuildChannelStore" /* 4974 */;
+import InviteStore from "InviteStore" /* 5763 */;
+import PresenceStore from "PresenceStore" /* 6015 */;
+import UserStore from "UserStore" /* 1388 */;
 import DisplayedInviteStore from "DisplayedInviteStore" /* 10435 */;
 
 require = fn;
@@ -160,7 +160,7 @@ function trackOptionClicked(code, channel, COPY, _location) {
   obj2.track(constants.INSTANT_INVITE_OPTION_CLICKED, obj3);
   const tmpResult = InviteCodeUtils;
 }
-const ChannelRecordBase = fn(4896).ChannelRecordBase;
+const ChannelRecordBase = fn(4897).ChannelRecordBase;
 const IOS_COPY_TO_PASTEBOARD = fn(10436).IOS_COPY_TO_PASTEBOARD;
 const Constants = fn(1071);
 ({ AnalyticEvents: map1, InviteOptionsType: closure_14, Permissions: closure_15 } = Constants);

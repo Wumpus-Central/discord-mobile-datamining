@@ -2,9 +2,9 @@
 
 // Module 10041 (fetchShelf)
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
-import ApplicationStore from "ApplicationStore" /* 2165 */;
-import ApplicationRecord from "ApplicationRecord" /* 2143 */;
-import EmbeddedActivitiesStore from "EmbeddedActivitiesStore" /* 4891 */;
+import ApplicationStore from "ApplicationStore" /* 2166 */;
+import ApplicationRecord from "ApplicationRecord" /* 2144 */;
+import EmbeddedActivitiesStore from "EmbeddedActivitiesStore" /* 4892 */;
 
 const require = fn;
 function handleFetchDone(arg0, fn, guildId) {

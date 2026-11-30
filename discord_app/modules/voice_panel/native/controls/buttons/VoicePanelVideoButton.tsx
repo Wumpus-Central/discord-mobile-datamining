@@ -1,7 +1,7 @@
 // === Module 19601: VoicePanelVideoButton ===
 
 // Module 19601 (VoicePanelVideoButton)
-import CameraRive from "CameraRive" /* 5174 */;
+import CameraRive from "CameraRive" /* 5175 */;
 import VideoIcon from "VideoIcon" /* 10641 */;
 import VideoSlashIcon2 from "VideoSlashIcon" /* 14959 */;
 import noop from "module_19" /* 19 */;

@@ -2,15 +2,15 @@
 
 // Module 16124 (EditProfileFrameActionSheet)
 import nativeDefault from "native" /* 575 */;
-import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1256 */;
-import maybeFetchUserProfileDefault from "maybeFetchUserProfile" /* 6309 */;
-import AnalyticsLocationDefault from "AnalyticsLocation" /* 6380 */;
+import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1257 */;
+import maybeFetchUserProfileDefault from "maybeFetchUserProfile" /* 6310 */;
+import AnalyticsLocationDefault from "AnalyticsLocation" /* 6381 */;
 import useShopProductItems from "useShopProductItems" /* 9432 */;
 import UserProfileSettingsActionCreators from "UserProfileSettingsActionCreators" /* 11956 */;
 import EditProfileFrameSection from "EditProfileFrameSection" /* 16126 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
-import CollectiblesPurchaseStore from "CollectiblesPurchaseStore" /* 6329 */;
+import CollectiblesPurchaseStore from "CollectiblesPurchaseStore" /* 6330 */;
 
 const require = globalThis.__r;
 
@@ -134,17 +134,17 @@ function ProfileFrameSectionPreview(arg0) {
   const obj2 = { style: tmp.previewGradient, start: { x: 0, y: 0.6 }, end: { x: 0, y: 1 }, colors: null };
   const items2 = ["" + tmp.previewGradient.color + "00", tmp.previewGradient.color];
   obj2.colors = items2;
-  items1[1] = closure_9(purchase(5598), obj2);
+  items1[1] = closure_9(purchase(5599), obj2);
   obj.children = items1;
   return closure_10(closure_5, obj);
 }
 get_ActivityIndicator = fn(17);
 ({ View: hasOwnProperty, StyleSheet } = get_ActivityIndicator);
-const isProfileFrameRecord = fn(6318).isProfileFrameRecord;
+const isProfileFrameRecord = fn(6319).isProfileFrameRecord;
 const AnalyticEvents = fn(1071).AnalyticEvents;
 const jsxProd = fn(21);
 ({ jsx: closure_9, jsxs: closure_10, Fragment: closure_11 } = jsxProd);
-const createStyles = fn(5043);
+const createStyles = fn(5044);
 let obj2 = { container: { flex: 1 }, previewContainer: { overflow: "hidden", height: 300, alignItems: "center" }, previewGradient: null };
 let obj3 = {};
 let merged = Object.assign(StyleSheet.absoluteFillObject);

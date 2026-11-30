@@ -1,20 +1,20 @@
-// === Module 7349: UserSettingsConfirmPassword ===
+// === Module 7350: UserSettingsConfirmPassword ===
 
-// Module 7349 (UserSettingsConfirmPassword)
+// Module 7350 (UserSettingsConfirmPassword)
 import initialize from "initialize" /* 504 */;
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1112 */;
-import Text_Text from "Text/Text" /* 5634 */;
-import components_Button_Button from "components/Button/Button" /* 5641 */;
-import TextInput from "TextInput" /* 7274 */;
-import FreeFormErrorLabelDefault from "FreeFormErrorLabel" /* 7304 */;
-import useSettingNavigationRoute from "useSettingNavigationRoute" /* 7350 */;
-import UserSettingsUtils from "UserSettingsUtils" /* 7351 */;
-import UserSettingsAccountUnverifiedHeaderDefault from "UserSettingsAccountUnverifiedHeader" /* 7353 */;
+import Text_Text from "Text/Text" /* 5635 */;
+import components_Button_Button from "components/Button/Button" /* 5642 */;
+import TextInput from "TextInput" /* 7275 */;
+import FreeFormErrorLabelDefault from "FreeFormErrorLabel" /* 7305 */;
+import useSettingNavigationRoute from "useSettingNavigationRoute" /* 7351 */;
+import UserSettingsUtils from "UserSettingsUtils" /* 7352 */;
+import UserSettingsAccountUnverifiedHeaderDefault from "UserSettingsAccountUnverifiedHeader" /* 7354 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
-import UserStore from "UserStore" /* 1387 */;
+import UserStore from "UserStore" /* 1388 */;
 
 require = fn;
 get_ActivityIndicator = fn(17);
@@ -22,7 +22,7 @@ get_ActivityIndicator = fn(17);
 const UserSettingsSections = fn(1071).UserSettingsSections;
 const jsxProd = fn(21);
 ({ jsx: closure_10, jsxs: closure_11 } = jsxProd);
-const createStyles = fn(5043);
+const createStyles = fn(5044);
 let obj2 = { background: { backgroundColor: nativeDefault.colors.BACKGROUND_BASE_LOW }, container: { paddingVertical: 12, paddingHorizontal: 16 }, title: { textAlign: "center" }, prompt: { marginTop: 8, lineHeight: 18, textAlign: "center" }, input: { marginTop: 24 }, button: { marginTop: 16 }, hint: null };
 let obj3 = { backgroundColor: nativeDefault.colors.BACKGROUND_BASE_LOW };
 obj2.hint = { color: nativeDefault.unsafe_rawColors.RED_400 };

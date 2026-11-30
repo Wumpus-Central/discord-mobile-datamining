@@ -1,15 +1,15 @@
-// === Module 7583: useIsNewMember ===
+// === Module 7584: useIsNewMember ===
 
-// Module 7583 (useIsNewMember)
+// Module 7584 (useIsNewMember)
 import DurationsDefault from "Durations" /* 1088 */;
-import FlagUtils from "FlagUtils" /* 1405 */;
-import ImpersonateStore from "ImpersonateStore" /* 4948 */;
-import GuildMemberStore from "GuildMemberStore" /* 4955 */;
+import FlagUtils from "FlagUtils" /* 1406 */;
+import ImpersonateStore from "ImpersonateStore" /* 4949 */;
+import GuildMemberStore from "GuildMemberStore" /* 4956 */;
 
 const require = globalThis.__r;
 
 require = fn;
-const GuildMemberFlags = fn(4961).GuildMemberFlags;
+const GuildMemberFlags = fn(4962).GuildMemberFlags;
 const size = fn(2);
 const result = size.fileFinishedImporting("modules/guild_onboarding_home/useIsNewMember.tsx");
 

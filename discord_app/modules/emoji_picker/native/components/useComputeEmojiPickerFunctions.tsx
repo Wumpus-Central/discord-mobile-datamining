@@ -2,8 +2,8 @@
 
 // Module 9585 (useComputeEmojiPickerFunctions)
 import applyDefault from "apply" /* 12 */;
-import FunctionUtils from "FunctionUtils" /* 2161 */;
-import UnicodeEmojisDefault from "UnicodeEmojis" /* 4989 */;
+import FunctionUtils from "FunctionUtils" /* 2162 */;
+import UnicodeEmojisDefault from "UnicodeEmojis" /* 4990 */;
 import EmojiPickerUtils from "EmojiPickerUtils" /* 9542 */;
 import age_gate_AgeGateUtils from "age_gate/AgeGateUtils" /* 9586 */;
 import _slicedToArray from "module_32" /* 32 */;
@@ -191,7 +191,7 @@ function pushNativeCategory(emojiSections) {
   emojiSections = emojiSections.emojiSections;
   emojiSections.push(emojiSections.renderingData);
 }
-const EmojiPickerConstants = fn(6886);
+const EmojiPickerConstants = fn(6887);
 ({ EmojiCategories: hasOwnProperty, EmojiCategoryTypes: closure_6 } = EmojiPickerConstants);
 const constants3 = fn(9541).EmojiPickerRenderingDataType;
 const size = fn(2);

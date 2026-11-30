@@ -4,7 +4,7 @@
 import conjureSetupAsk from "conjureSetupAsk" /* 18663 */;
 import conjureRemixSettingsRequest from "conjureRemixSettingsRequest" /* 18665 */;
 import noop from "module_19" /* 19 */;
-import ConjureSettingsStore from "ConjureSettingsStore" /* 7710 */;
+import ConjureSettingsStore from "ConjureSettingsStore" /* 7711 */;
 
 const require = globalThis.__r;
 

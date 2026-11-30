@@ -2,12 +2,12 @@
 
 // Module 17758 (MainChannels)
 import nativeDefault from "native" /* 575 */;
-import useSafeAreaInsetsDefault from "useSafeAreaInsets" /* 1629 */;
-import _modDef1654 from "module_1654" /* 1654 */;
-import useChatLayoutDefault from "useChatLayout" /* 5222 */;
-import HomeDrawerExperiment from "HomeDrawerExperiment" /* 5225 */;
-import LayerScope from "LayerScope" /* 5621 */;
-import useRefValueDefault from "useRefValue" /* 7054 */;
+import useSafeAreaInsetsDefault from "useSafeAreaInsets" /* 1630 */;
+import _modDef1655 from "module_1655" /* 1655 */;
+import useChatLayoutDefault from "useChatLayout" /* 5223 */;
+import HomeDrawerExperiment from "HomeDrawerExperiment" /* 5226 */;
+import LayerScope from "LayerScope" /* 5622 */;
+import useRefValueDefault from "useRefValue" /* 7055 */;
 import StartupProfiler from "StartupProfiler" /* 12013 */;
 import useAppFrameDefault from "useAppFrame" /* 17736 */;
 import isJankScreenReportingEnabled from "isJankScreenReportingEnabled" /* 17745 */;
@@ -98,7 +98,7 @@ function LeftPanelContent(panelStyles) {
     const items7 = [memo, panelStyles];
     obj7.style = items7;
     obj7.children = tmp15Result;
-    tmp16Result2 = closure_1_11(_modDef1654.View, obj7);
+    tmp16Result2 = closure_1_11(_modDef1655.View, obj7);
   }
   items6[1] = tmp16Result2;
   obj5.children = application_id(LayerScope.LayerScope, { children: items6 });
@@ -138,7 +138,7 @@ const Constants = fn(1071);
 const HOME_DRAWER_SCREEN = fn(17748).HOME_DRAWER_SCREEN;
 const jsxProd = fn(21);
 ({ jsx: closure_11, jsxs: closure_12, Fragment: map1 } = jsxProd);
-const createStyles = fn(5043);
+const createStyles = fn(5044);
 let closure_14 = createStyles.createStyles(() => {
   let flag = arg0;
   if (arg0 === undefined) {

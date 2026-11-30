@@ -2,16 +2,16 @@
 
 // Module 11789 (ChannelSpoiler)
 import nativeDefault from "native" /* 575 */;
-import RootNavigationRef from "RootNavigationRef" /* 5220 */;
-import useChannelNameDefault from "useChannelName" /* 5659 */;
-import ChannelRTCActionCreatorsDefault from "ChannelRTCActionCreators" /* 6129 */;
-import GuildActionCreatorsDefault from "GuildActionCreators" /* 6991 */;
+import RootNavigationRef from "RootNavigationRef" /* 5221 */;
+import useChannelNameDefault from "useChannelName" /* 5660 */;
+import ChannelRTCActionCreatorsDefault from "ChannelRTCActionCreators" /* 6130 */;
+import GuildActionCreatorsDefault from "GuildActionCreators" /* 6992 */;
 import GatedContentDefault from "GatedContent" /* 11788 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
-import ChannelRTCStore from "ChannelRTCStore" /* 6933 */;
-import ChannelStore from "ChannelStore" /* 4892 */;
-import GuildStore from "GuildStore" /* 4914 */;
+import ChannelRTCStore from "ChannelRTCStore" /* 6934 */;
+import ChannelStore from "ChannelStore" /* 4893 */;
+import GuildStore from "GuildStore" /* 4915 */;
 
 const require = globalThis.__r;
 
@@ -20,7 +20,7 @@ const View = fn(17).View;
 const VoicePanelControlsModes = fn(11790).VoicePanelControlsModes;
 const jsxProd = fn(21);
 ({ jsx: closure_10, jsxs: closure_11 } = jsxProd);
-const createStyles = fn(5043);
+const createStyles = fn(5044);
 let obj2 = { subtitle: { textAlign: "center", lineHeight: 22 }, subtitleContainer: { alignItems: "center" }, divider: null, subtitleMeasure: null };
 let size = { height: 1, width: "100%", backgroundColor: nativeDefault.colors.BORDER_SUBTLE, marginVertical: 16 };
 obj2.divider = size;
@@ -73,14 +73,14 @@ export default function ChannelSpoiler(channelId) {
     }
   }, items3);
   if (null != stateFromStores1) {
-    channelIconComponent = tmp(7096).getChannelIconComponent(stateFromStores1);
-    const tmpResult = tmp(7096);
+    channelIconComponent = tmp(7097).getChannelIconComponent(stateFromStores1);
+    const tmpResult = tmp(7097);
   }
   if (null != channelIconComponent) {
     let obj3 = { style: { flexDirection: "row", alignItems: "center", gap: 4, flexShrink: 1 }, children: null };
     const items4 = [closure_10(channelIconComponent, { size: "lg", color: "mobile-text-heading-primary" }), ];
     const obj5 = { variant: "heading-xxl/semibold", color: "mobile-text-heading-primary", lineClamp: 1, style: { flexShrink: 1 }, children: tmp7 };
-    items4[1] = closure_10(tmp(5634).Text, obj5);
+    items4[1] = closure_10(tmp(5635).Text, obj5);
     obj3.children = items4;
     let stringResult = closure_11(View, obj3);
   } else {
@@ -99,29 +99,29 @@ export default function ChannelSpoiler(channelId) {
       const obj7 = { style: tmp4.subtitleMeasure, pointerEvents: "none", children: null };
       const obj8 = { variant: "body-md/medium", maxFontSizeMultiplier: 2, onTextLayout: callback1, children: null };
       const obj9 = { channelId: stateFromStores1.id };
-      obj8.children = tmp6(7067).parseTopic(stateFromStores1.topic, true, obj9);
-      obj7.children = closure_10(tmp(5634).Text, obj8);
+      obj8.children = tmp6(7068).parseTopic(stateFromStores1.topic, true, obj9);
+      obj7.children = closure_10(tmp(5635).Text, obj8);
       const items5 = [closure_10(View, obj7), , , ];
       const obj10 = { color: "text-muted", variant: "body-md/medium", style: tmp4.subtitle, maxFontSizeMultiplier: 2, lineClamp: 3, children: null };
-      const tmp6Result = tmp6(7067);
+      const tmp6Result = tmp6(7068);
       const obj11 = { channelId: stateFromStores1.id };
-      obj10.children = tmp6(7067).parseTopic(stateFromStores1.topic, true, obj11);
-      items5[1] = closure_10(tmp(5634).Text, obj10);
+      obj10.children = tmp6(7068).parseTopic(stateFromStores1.topic, true, obj11);
+      items5[1] = closure_10(tmp(5635).Text, obj10);
       let tmp24Result = null;
       if (tmp5[0]) {
         const obj12 = { onPress: callback2, accessibilityRole: "button", children: null };
         const obj13 = { variant: "body-sm/medium", color: "text-brand", style: { textDecorationLine: "underline" }, children: null };
         const intl2 = tmp(1112).intl;
         obj13.children = intl2.string(tmp(1112).t["/QvRak"]);
-        obj12.children = closure_10(tmp(5634).Text, obj13);
-        tmp24Result = closure_10(tmp(6152).PressableHighlight, obj12);
+        obj12.children = closure_10(tmp(5635).Text, obj13);
+        tmp24Result = closure_10(tmp(6153).PressableHighlight, obj12);
       }
       items5[2] = tmp24Result;
       const obj14 = { style: tmp4.divider };
       items5[3] = closure_10(View, obj14);
       obj6.children = items5;
-      tmp23Result = closure_11(tmp(6115).Stack, obj6);
-      const tmp6Result3 = tmp6(7067);
+      tmp23Result = closure_11(tmp(6116).Stack, obj6);
+      const tmp6Result3 = tmp6(7068);
     }
     str = stateFromStores1.topic;
   }

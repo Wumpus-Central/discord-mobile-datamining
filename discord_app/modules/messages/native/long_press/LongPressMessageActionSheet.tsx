@@ -1,29 +1,29 @@
 // === Module 12213: LongPressMessageActionSheet ===
 
 // Module 12213 (LongPressMessageActionSheet)
-import FlagUtils from "FlagUtils" /* 1405 */;
-import MetaQuestUtils from "MetaQuestUtils" /* 1626 */;
-import AppAnalyticsUtilsDefault from "AppAnalyticsUtils" /* 6013 */;
-import useAnalyticsLocations from "useAnalyticsLocations" /* 6379 */;
-import ActionSheet from "ActionSheet" /* 7546 */;
+import FlagUtils from "FlagUtils" /* 1406 */;
+import MetaQuestUtils from "MetaQuestUtils" /* 1627 */;
+import AppAnalyticsUtilsDefault from "AppAnalyticsUtils" /* 6014 */;
+import useAnalyticsLocations from "useAnalyticsLocations" /* 6380 */;
+import ActionSheet from "ActionSheet" /* 7547 */;
 import showLongPressMessageActionSheet from "showLongPressMessageActionSheet" /* 12212 */;
 import LongPressMessageActionSheetUtils from "LongPressMessageActionSheetUtils" /* 12222 */;
 import EmojiRowUtils from "EmojiRowUtils" /* 12264 */;
 import EmojiRowDefault from "EmojiRow" /* 12265 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
-import GuildAutomodMessageStore from "GuildAutomodMessageStore" /* 8230 */;
+import GuildAutomodMessageStore from "GuildAutomodMessageStore" /* 8231 */;
 import ReportToModStore from "ReportToModStore" /* 12214 */;
 import SavedMessagesStore from "SavedMessagesStore" /* 11728 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
-import GuildStore from "GuildStore" /* 4914 */;
-import PermissionStore from "PermissionStore" /* 4975 */;
+import GuildStore from "GuildStore" /* 4915 */;
+import PermissionStore from "PermissionStore" /* 4976 */;
 
 const require = globalThis.__r;
 
 require = fn;
-let isMessageComponentsV2 = fn(4986).isMessageComponentsV2;
-const FileUploadErrorTypes = fn(5048).FileUploadErrorTypes;
+let isMessageComponentsV2 = fn(4987).isMessageComponentsV2;
+const FileUploadErrorTypes = fn(5049).FileUploadErrorTypes;
 const Constants = fn(1071);
 ({ AnalyticEvents: map1, AnalyticsPages: closure_14, ChannelTypes: closure_15, GuildFeatures: closure_16, LOCAL_BOT_ID: closure_17, MessageAttachmentFlags: closure_18, MessageFlags: closure_19, MessageStates: closure_20, MessageTypes: closure_21, MessageTypesSets: closure_22, Permissions: closure_23 } = Constants);
 const jsx = fn(21).jsx;

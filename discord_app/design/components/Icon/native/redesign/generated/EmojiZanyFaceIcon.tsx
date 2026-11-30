@@ -2,7 +2,7 @@
 
 // Module 17029 (EmojiZanyFaceIcon)
 import nativeDefault from "native" /* 575 */;
-import BaseIconImage from "BaseIconImage" /* 5729 */;
+import BaseIconImage from "BaseIconImage" /* 5730 */;
 import _mod17030 from "module_17030" /* 17030 */;
 import noop from "module_19" /* 19 */;
 

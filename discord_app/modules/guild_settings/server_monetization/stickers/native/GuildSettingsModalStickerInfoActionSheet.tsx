@@ -5,7 +5,7 @@ import showGuildSettingsStickerCreateModalDefault from "showGuildSettingsSticker
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
-import StickersStore from "StickersStore" /* 6927 */;
+import StickersStore from "StickersStore" /* 6928 */;
 
 const require = globalThis.__r;
 

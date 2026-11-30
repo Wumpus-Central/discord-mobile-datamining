@@ -2,7 +2,7 @@
 
 // Module 18833 (MaximizeIcon)
 import nativeDefault from "native" /* 575 */;
-import BaseIconImage from "BaseIconImage" /* 5729 */;
+import BaseIconImage from "BaseIconImage" /* 5730 */;
 import _mod12961 from "module_12961" /* 12961 */;
 import noop from "module_19" /* 19 */;
 

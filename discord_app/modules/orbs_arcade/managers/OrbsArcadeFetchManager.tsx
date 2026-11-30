@@ -4,7 +4,7 @@
 import DurationsDefault from "Durations" /* 1088 */;
 import OrbsArcadeActionCreators from "OrbsArcadeActionCreators" /* 16650 */;
 import OrbsArcadeStore from "OrbsArcadeStore" /* 16643 */;
-import AutomaticLifecycleManager from "AutomaticLifecycleManager" /* 7475 */;
+import AutomaticLifecycleManager from "AutomaticLifecycleManager" /* 7476 */;
 
 require = fn;
 const MINUTE = DurationsDefault.Millis.MINUTE;

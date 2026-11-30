@@ -3,15 +3,15 @@
 // Module 12384 (useConjureSharedProject)
 import loadConjureSharedProjectDefault from "loadConjureSharedProject" /* 12012 */;
 import noop from "module_19" /* 19 */;
-import ApplicationStore from "ApplicationStore" /* 2165 */;
-import UserStore from "UserStore" /* 1387 */;
-import ConjureProjectStore from "ConjureProjectStore" /* 6934 */;
+import ApplicationStore from "ApplicationStore" /* 2166 */;
+import UserStore from "UserStore" /* 1388 */;
+import ConjureProjectStore from "ConjureProjectStore" /* 6935 */;
 import ConjureSharedProjectStore from "ConjureSharedProjectStore" /* 12004 */;
 
 const require = globalThis.__r;
 
 const require = fn;
-const canRemixProject = fn(6934).canRemixProject;
+const canRemixProject = fn(6935).canRemixProject;
 const size = fn(2);
 const result = size.fileFinishedImporting("modules/conjure/share/useConjureSharedProject.tsx");
 

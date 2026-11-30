@@ -2,7 +2,7 @@
 
 // Module 17413 (ArrowSmallUpIcon)
 import nativeDefault from "native" /* 575 */;
-import BaseIconImage from "BaseIconImage" /* 5729 */;
+import BaseIconImage from "BaseIconImage" /* 5730 */;
 import _mod17414 from "module_17414" /* 17414 */;
 import noop from "module_19" /* 19 */;
 

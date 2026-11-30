@@ -3,16 +3,16 @@
 // Module 16519 (OrbWalletCards)
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1112 */;
-import _modDef2387 from "module_2387" /* 2387 */;
-import LinearGradientDefault from "LinearGradient" /* 5598 */;
-import useToken from "useToken" /* 5607 */;
-import Text_Text from "Text/Text" /* 5634 */;
-import components_Button_Button from "components/Button/Button" /* 5641 */;
-import Card from "Card" /* 6145 */;
-import AnalyticsLocationDefault from "AnalyticsLocation" /* 6380 */;
-import _modDef7231 from "module_7231" /* 7231 */;
-import XSmallIcon from "XSmallIcon" /* 7247 */;
-import IconButton from "IconButton" /* 7944 */;
+import _modDef2388 from "module_2388" /* 2388 */;
+import LinearGradientDefault from "LinearGradient" /* 5599 */;
+import useToken from "useToken" /* 5608 */;
+import Text_Text from "Text/Text" /* 5635 */;
+import components_Button_Button from "components/Button/Button" /* 5642 */;
+import Card from "Card" /* 6146 */;
+import AnalyticsLocationDefault from "AnalyticsLocation" /* 6381 */;
+import _modDef7232 from "module_7232" /* 7232 */;
+import XSmallIcon from "XSmallIcon" /* 7248 */;
+import IconButton from "IconButton" /* 7945 */;
 import _modDef9639 from "module_9639" /* 9639 */;
 import _modDef13112 from "module_13112" /* 13112 */;
 import VirtualCurrencyAnalyticsUtil from "VirtualCurrencyAnalyticsUtil" /* 16512 */;
@@ -76,20 +76,20 @@ function OrbWalletNitroGlow() {
   const obj3 = { style: tmp.nitroGlow, pointerEvents: "none", maskElement: null, children: null };
   obj3.maskElement = closure_1_11(LinearGradientDefault, { style: hasOwnProperty.absoluteFill, colors: ["black", "transparent"], start: obj2.VERTICAL_START, end: obj2.VERTICAL_END });
   obj3.children = closure_1_11(LinearGradientDefault, { style: hasOwnProperty.absoluteFill, colors: memo, start: obj2.HORIZONTAL_START, end: obj2.HORIZONTAL_END });
-  return closure_1_11(_modDef7231, obj3);
+  return closure_1_11(_modDef7232, obj3);
 }
 function OrbWalletShopPrimaryCard(arg0) {
   const obj = { title: null, graphic: null, graphicAccessibilityLabel: null, subTextDescription: null, buttonText: null, buttonIcon: null, buttonVariant: "primary", buttonSize: "sm", onCtaPress: null, onClose: null };
   ({ onCtaPress, onClose } = arg0);
   const intl = util.intl;
-  obj.title = intl.string(_modDef2387.v8QrJf);
+  obj.title = intl.string(_modDef2388.v8QrJf);
   obj.graphic = size1;
   const intl2 = util.intl;
-  obj.graphicAccessibilityLabel = intl2.string(_modDef2387.qa1xyr);
+  obj.graphicAccessibilityLabel = intl2.string(_modDef2388.qa1xyr);
   const intl3 = util.intl;
-  obj.subTextDescription = intl3.string(_modDef2387.HACucK);
+  obj.subTextDescription = intl3.string(_modDef2388.HACucK);
   const intl4 = util.intl;
-  obj.buttonText = intl4.string(_modDef2387["7raRgL"]);
+  obj.buttonText = intl4.string(_modDef2388["7raRgL"]);
   obj.buttonIcon = _modDef13112;
   obj.onCtaPress = onCtaPress;
   obj.onClose = onClose;
@@ -99,15 +99,15 @@ function OrbWalletNitroUpsellPrimaryCard(arg0) {
   const obj = { title: null, graphic: null, backdrop: null, graphicAccessibilityLabel: null, subTextDescription: null, buttonText: null, buttonIcon: null, buttonVariant: "expressive", onCtaPress: null, onClose: null };
   ({ onCtaPress, onClose, multiplier } = arg0);
   const intl = util.intl;
-  obj.title = intl.string(_modDef2387.ZqCAos);
+  obj.title = intl.string(_modDef2388.ZqCAos);
   obj.graphic = size;
   obj.backdrop = closure_1_11(OrbWalletNitroGlow, {});
   const intl2 = util.intl;
-  obj.graphicAccessibilityLabel = intl2.string(_modDef2387.FkfrRH);
+  obj.graphicAccessibilityLabel = intl2.string(_modDef2388.FkfrRH);
   const intl3 = util.intl;
-  obj.subTextDescription = intl3.format(_modDef2387.BzzCNE, { multiplier });
+  obj.subTextDescription = intl3.format(_modDef2388.BzzCNE, { multiplier });
   const intl4 = util.intl;
-  obj.buttonText = intl4.string(_modDef2387.U9UQJE);
+  obj.buttonText = intl4.string(_modDef2388.U9UQJE);
   obj.buttonIcon = _modDef9639;
   obj.onCtaPress = onCtaPress;
   obj.onClose = onClose;
@@ -115,14 +115,14 @@ function OrbWalletNitroUpsellPrimaryCard(arg0) {
 }
 get_ActivityIndicator = fn(17);
 ({ StyleSheet: hasOwnProperty, View: closure_6 } = get_ActivityIndicator);
-const DismissibleContentConstants = fn(4889);
+const DismissibleContentConstants = fn(4890);
 ({ ContentDismissActionType: closure_8, DismissibleContentGroupName: closure_9 } = DismissibleContentConstants);
-const PremiumTypes = fn(1389).PremiumTypes;
+const PremiumTypes = fn(1390).PremiumTypes;
 const jsxProd = fn(21);
 ({ jsx: closure_11, jsxs: closure_12 } = jsxProd);
 const OrbWalletPrimaryCardType = { NITRO_UPSELL: "nitro_upsell", SHOP_ORBS: "shop_orbs" };
 let obj2 = { NITRO_GLOW_HEIGHT: 72, HORIZONTAL_START: { x: 0, y: 0.5 }, HORIZONTAL_END: { x: 1, y: 0.5 }, VERTICAL_START: { x: 0.5, y: 0 }, VERTICAL_END: { x: 0.5, y: 1 } };
-const createStyles = fn(5043);
+const createStyles = fn(5044);
 let obj4 = { primaryCard: { gap: nativeDefault.space.PX_16, overflow: "hidden" }, nitroGlow: { position: "absolute", top: 0, left: 0, right: 0, height: obj2.NITRO_GLOW_HEIGHT }, primaryCardContent: null, primaryCardGraphic: null, primaryCardText: null, primaryCardCloseButton: null };
 let obj5 = { gap: nativeDefault.space.PX_16, overflow: "hidden" };
 obj4.primaryCardContent = { flexDirection: "row", alignItems: "center", gap: nativeDefault.space.PX_12, paddingEnd: nativeDefault.space.PX_24 };
@@ -173,13 +173,13 @@ export function useOrbWalletPrimaryCard(balance) {
     NITRO_UPSELL = obj.NITRO_UPSELL;
   }
   if (NITRO_UPSELL === obj.SHOP_ORBS) {
-    let prop = tmp(4876).DismissibleContent.ORB_WALLET_SHOP_CTA_CARD_MOBILE;
+    let prop = tmp(4877).DismissibleContent.ORB_WALLET_SHOP_CTA_CARD_MOBILE;
   } else {
     prop = null;
     if (NITRO_UPSELL === tmp11.NITRO_UPSELL) {
       prop = null;
       if (null != stateFromStores) {
-        prop = tmp(4876).DismissibleContent.ORB_WALLET_NITRO_UPSELL_CTA_CARD_MOBILE;
+        prop = tmp(4877).DismissibleContent.ORB_WALLET_NITRO_UPSELL_CTA_CARD_MOBILE;
       }
     }
   }
@@ -198,13 +198,13 @@ export function useOrbWalletPrimaryCard(balance) {
   }
   const obj4 = { groupName: constants2.ORB_WALLET, bypassAutoDismiss: true };
   let tmpResult = orbWalletAnalyticsPage(9562);
-  analyticsLocations = NITRO_UPSELL(6379)(NITRO_UPSELL(6380).ORB_WALLET_PRIMARY_CARD).analyticsLocations;
-  const tmp18 = NITRO_UPSELL(6379);
-  const openNitroCheckoutFromOrbWallet = orbWalletAnalyticsPage(16514).useOpenNitroCheckoutFromOrbWallet(NITRO_UPSELL(6380).ORB_WALLET_PRIMARY_CARD_NITRO_UPSELL_CTA);
+  analyticsLocations = NITRO_UPSELL(6380)(NITRO_UPSELL(6381).ORB_WALLET_PRIMARY_CARD).analyticsLocations;
+  const tmp18 = NITRO_UPSELL(6380);
+  const openNitroCheckoutFromOrbWallet = orbWalletAnalyticsPage(16514).useOpenNitroCheckoutFromOrbWallet(NITRO_UPSELL(6381).ORB_WALLET_PRIMARY_CARD_NITRO_UPSELL_CTA);
   if (NITRO_UPSELL === obj.SHOP_ORBS) {
-    let ORB_WALLET_PRIMARY_CARD_NITRO_UPSELL_CTA = tmp17(6380).ORB_WALLET_SHOP_CTA;
+    let ORB_WALLET_PRIMARY_CARD_NITRO_UPSELL_CTA = tmp17(6381).ORB_WALLET_SHOP_CTA;
   } else {
-    ORB_WALLET_PRIMARY_CARD_NITRO_UPSELL_CTA = tmp17(6380).ORB_WALLET_PRIMARY_CARD_NITRO_UPSELL_CTA;
+    ORB_WALLET_PRIMARY_CARD_NITRO_UPSELL_CTA = tmp17(6381).ORB_WALLET_PRIMARY_CARD_NITRO_UPSELL_CTA;
   }
   const obj5 = { onCtaPress: null, onClose: null, visibleCardType: tmp16, nitroGatedOrbMultiplier: stateFromStores };
   const items3 = [orbWalletAnalyticsPage, ORB_WALLET_PRIMARY_CARD_NITRO_UPSELL_CTA, NITRO_UPSELL, analyticsLocations, openNitroCheckoutFromOrbWallet, tmp14[1]];

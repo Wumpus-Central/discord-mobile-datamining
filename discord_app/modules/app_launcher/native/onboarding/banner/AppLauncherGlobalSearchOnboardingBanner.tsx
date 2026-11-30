@@ -2,15 +2,15 @@
 
 // Module 13086 (AppLauncherGlobalSearchOnboardingBanner)
 import nativeDefault from "native" /* 575 */;
-import AppsIcon from "AppsIcon" /* 7172 */;
+import AppsIcon from "AppsIcon" /* 7173 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
 const View = fn(17).View;
-const DEFAULT_CONTENT_PADDING = fn(1500).DEFAULT_CONTENT_PADDING;
-const ContentDismissActionType = fn(4889).ContentDismissActionType;
+const DEFAULT_CONTENT_PADDING = fn(1501).DEFAULT_CONTENT_PADDING;
+const ContentDismissActionType = fn(4890).ContentDismissActionType;
 const jsx = fn(21).jsx;
-const createStyles = fn(5043);
+const createStyles = fn(5044);
 const obj2 = { appsIcon: null, appsIconImage: null };
 let size = { height: 40, width: 40, backgroundColor: nativeDefault.colors.BACKGROUND_BRAND, borderRadius: nativeDefault.radii.round, alignItems: "center", justifyContent: "center" };
 obj2.appsIcon = size;

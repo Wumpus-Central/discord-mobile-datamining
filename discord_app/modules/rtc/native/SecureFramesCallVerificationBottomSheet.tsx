@@ -1,11 +1,11 @@
 // === Module 18229: SecureFramesCallVerificationBottomSheet ===
 
 // Module 18229 (SecureFramesCallVerificationBottomSheet)
-import SecureFramesTracking from "SecureFramesTracking" /* 8684 */;
-import showShareActionSheet from "showShareActionSheet" /* 8691 */;
-import SecureFramesVerificationBottomSheetDefault from "SecureFramesVerificationBottomSheet" /* 8705 */;
+import SecureFramesTracking from "SecureFramesTracking" /* 8685 */;
+import showShareActionSheet from "showShareActionSheet" /* 8692 */;
+import SecureFramesVerificationBottomSheetDefault from "SecureFramesVerificationBottomSheet" /* 8706 */;
 import noop from "module_19" /* 19 */;
-import RTCConnectionStore from "RTCConnectionStore" /* 5851 */;
+import RTCConnectionStore from "RTCConnectionStore" /* 5852 */;
 
 require = fn;
 const AnalyticsSections = fn(1071).AnalyticsSections;
@@ -38,7 +38,7 @@ export default function SecureFramesCallVerificationBottomSheet(channelId) {
   obj2.subtitle = intl2.string(channelId(1112).t["MPp7+C"]);
   const intl3 = channelId(1112).intl;
   const obj3 = { helpArticle: null };
-  obj3.helpArticle = channelId(8681).getSecureFramesHelpdeskArticle();
+  obj3.helpArticle = channelId(8682).getSecureFramesHelpdeskArticle();
   obj2.footer = intl3.format(channelId(1112).t.wKxADe, obj3);
   obj2.epochAuthenticator = stateFromStores;
   obj2.onShareClick = callback;

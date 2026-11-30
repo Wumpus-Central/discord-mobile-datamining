@@ -2,7 +2,7 @@
 
 // Module 16088 (useScrollToUserProfileEditFormSection)
 import noop from "module_19" /* 19 */;
-import AccessibilityStore from "AccessibilityStore" /* 5044 */;
+import AccessibilityStore from "AccessibilityStore" /* 5045 */;
 import ProfileCustomizationNavigationStore from "ProfileCustomizationNavigationStore" /* 9438 */;
 
 const require = globalThis.__r;

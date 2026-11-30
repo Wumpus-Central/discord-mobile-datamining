@@ -2,7 +2,7 @@
 
 // Module 14973 (UserCheckIcon)
 import nativeDefault from "native" /* 575 */;
-import BaseIconImage from "BaseIconImage" /* 5729 */;
+import BaseIconImage from "BaseIconImage" /* 5730 */;
 import _mod14446 from "module_14446" /* 14446 */;
 import noop from "module_19" /* 19 */;
 

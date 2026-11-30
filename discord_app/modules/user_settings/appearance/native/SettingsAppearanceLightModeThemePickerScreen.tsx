@@ -6,7 +6,7 @@ import SettingsAppearanceThemePickerScreenDefault from "SettingsAppearanceThemeP
 import noop from "module_19" /* 19 */;
 
 require = fn;
-const SystemTheme = fn(1194).SystemTheme;
+const SystemTheme = fn(1195).SystemTheme;
 const jsx = fn(21).jsx;
 const size = fn(2);
 const result = size.fileFinishedImporting("modules/user_settings/appearance/native/SettingsAppearanceLightModeThemePickerScreen.tsx");

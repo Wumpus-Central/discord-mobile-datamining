@@ -3,20 +3,20 @@
 // Module 16040 (ChangeBannerActionSheet)
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1112 */;
-import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5257 */;
-import useAnalyticsLocationsDefault from "useAnalyticsLocations" /* 6379 */;
+import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5258 */;
+import useAnalyticsLocationsDefault from "useAnalyticsLocations" /* 6380 */;
 import UserProfileSettingsActionCreators from "UserProfileSettingsActionCreators" /* 11956 */;
 import showCustomColorPickerActionSheetDefault from "showCustomColorPickerActionSheet" /* 16046 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import noop from "module_19" /* 19 */;
-import UserProfileSettingsStore from "UserProfileSettingsStore" /* 6376 */;
+import UserProfileSettingsStore from "UserProfileSettingsStore" /* 6377 */;
 
-const TableRowGroup = tmp4(6140);
-const TableRow = tmp4(6144);
-const useAnalyticsLocations = tmp4(6379);
-const BottomSheetTitleHeader = tmp4(7507);
-const ActionSheet = tmp4(7546);
-const Form = tmp4(8088);
+const TableRowGroup = tmp4(6141);
+const TableRow = tmp4(6145);
+const useAnalyticsLocations = tmp4(6380);
+const BottomSheetTitleHeader = tmp4(7508);
+const ActionSheet = tmp4(7547);
+const Form = tmp4(8089);
 const NitroWheelIcon = tmp4(9638);
 const ProfileEditSheetNitroUpdatesExperiment = tmp4(16041);
 require = fn;
@@ -34,7 +34,7 @@ function ChangeBannerColorRow(arg0) {
   ({ pendingAccentColor, pendingAvatar } = stateFromStoresObject);
   const obj = require("initialize");
   let pendingAvatarSrc = require("RecentAvatarUtils").getPendingAvatarSrc({ userId: user.id, image: pendingAvatar });
-  const tmp7 = pendingAccentColor(6162)(user.id);
+  const tmp7 = pendingAccentColor(6163)(user.id);
   if (pendingAvatarSrc == null) {
     pendingAvatarSrc = user.getAvatarURL(undefined, 80);
   }
@@ -74,14 +74,14 @@ function ChangeBannerColorRow(arg0) {
     const obj5 = { style: tmp.label, text: null };
     const intl2 = tmp2(1112).intl;
     obj5.text = intl2.string(tmp2(1112).t.xzNfPz);
-    obj4.label = closure_9(tmp2(8088).FormLabel, obj5);
+    obj4.label = closure_9(tmp2(8089).FormLabel, obj5);
     const obj6 = { style: tmp.selectedColor, children: null };
     const obj7 = { style: tmp.bannerColor, color: pendingAccentColor };
     const items2 = [closure_9(tmp6(16048), obj7), , ];
     const obj8 = { style: tmp.selectedColorHex, variant: "body-md/medium", color: "interactive-text-default", children: tmp2(1089).int2hex(pendingAccentColor) };
-    items2[1] = closure_9(tmp2(5634).Text, obj8);
-    const obj9 = { style: tmp.rowArrow, size: tmp2(1186).Icon.Sizes.CUSTOM, source: tmp6(16053) };
-    items2[2] = closure_9(tmp2(1186).Icon, obj9);
+    items2[1] = closure_9(tmp2(5635).Text, obj8);
+    const obj9 = { style: tmp.rowArrow, size: tmp2(1187).Icon.Sizes.CUSTOM, source: tmp6(16053) };
+    items2[2] = closure_9(tmp2(1187).Icon, obj9);
     obj6.children = items2;
     obj4.trailing = closure_10(View, obj6);
     obj4.onPress = handleChangeColor;
@@ -105,7 +105,7 @@ const Constants = fn(1071);
 ({ AnalyticsObjects: metroImportDefault, UPLOAD_BANNER_SIZE: closure_8 } = Constants);
 const jsxProd = fn(21);
 ({ jsx: closure_9, jsxs: closure_10, Fragment: closure_11 } = jsxProd);
-const createStyles = fn(5043);
+const createStyles = fn(5044);
 let obj2 = { label: { color: nativeDefault.colors.INTERACTIVE_TEXT_ACTIVE, alignItems: "center", flexDirection: "row" }, sublabel: null, nitroWheel: null, bannerColor: null, selectedColor: null, selectedColorHex: null, rowArrow: null, upsellButton: null, remove: null, titleWrapper: null, titleContainer: null };
 let obj3 = { color: nativeDefault.colors.INTERACTIVE_TEXT_ACTIVE, alignItems: "center", flexDirection: "row" };
 obj2.sublabel = { color: nativeDefault.colors.TEXT_DEFAULT };
@@ -164,11 +164,11 @@ export default function ChangeBannerActionSheet(isTryItOut) {
             closure_128_0 = undefined;
             let base64;
             let originalMd5;
-            tmp5(5257).hideActionSheet();
-            const obj4 = tmp5(5257);
+            tmp5(5258).hideActionSheet();
+            const obj4 = tmp5(5258);
             dependencyMap = 1;
             c3 = 1;
-            const obj6 = { value: tmp5(8137).openImagePicker(closure_1_8), done: false };
+            const obj6 = { value: tmp5(8138).openImagePicker(closure_1_8), done: false };
             return obj6;
           }
         } else if (dependencyMap === 1) {
@@ -183,7 +183,7 @@ export default function ChangeBannerActionSheet(isTryItOut) {
           base64 = closure_128_0.base64;
           originalMd5 = closure_128_0.originalMd5;
           if (null != base64) {
-            const obj8 = { assetOrigin: tmp2(7346).AssetOriginTypes.NEW_ASSET, imageUri: base64, description: "", originalAsset: "t", originalMd5 };
+            const obj8 = { assetOrigin: tmp2(7347).AssetOriginTypes.NEW_ASSET, imageUri: base64, description: "", originalAsset: "t", originalMd5 };
             closure_129_0(tmp2(16042).createPendingImage(obj8));
             const obj = tmp2(16042);
           }
@@ -199,8 +199,8 @@ export default function ChangeBannerActionSheet(isTryItOut) {
   const tmp = closure_12();
   const analyticsLocations2 = useAnalyticsLocationsDefault(analyticsLocations).analyticsLocations;
   if (!flag) {
-    flag = tmp2(2174).canUsePremiumProfileCustomization(user);
-    const tmp2Result = tmp2(2174);
+    flag = tmp2(2175).canUsePremiumProfileCustomization(user);
+    const tmp2Result = tmp2(2175);
   }
   if (null != guildId) {
     if (null != user.banner) {

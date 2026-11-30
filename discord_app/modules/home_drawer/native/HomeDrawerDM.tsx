@@ -1,18 +1,18 @@
 // === Module 18142: HomeDrawerDM ===
 
 // Module 18142 (HomeDrawerDM)
-import HomeDrawerExperiment from "HomeDrawerExperiment" /* 5225 */;
-import Text_Text from "Text/Text" /* 5634 */;
-import useChannelName from "useChannelName" /* 5659 */;
-import ChannelListLayoutTypes from "ChannelListLayoutTypes" /* 5704 */;
+import HomeDrawerExperiment from "HomeDrawerExperiment" /* 5226 */;
+import Text_Text from "Text/Text" /* 5635 */;
+import useChannelName from "useChannelName" /* 5660 */;
+import ChannelListLayoutTypes from "ChannelListLayoutTypes" /* 5705 */;
 import ChannelRowPreview from "ChannelRowPreview" /* 10640 */;
 import BellSlashIcon2 from "BellSlashIcon" /* 11507 */;
 import BellZIcon from "BellZIcon" /* 11746 */;
 import useMessagePreviewsDefault from "useMessagePreviews" /* 16944 */;
 import noop from "module_19" /* 19 */;
-import RelationshipStore from "RelationshipStore" /* 4985 */;
-import UserGuildSettingsStore from "UserGuildSettingsStore" /* 6167 */;
-import UserStore from "UserStore" /* 1387 */;
+import RelationshipStore from "RelationshipStore" /* 4986 */;
+import UserGuildSettingsStore from "UserGuildSettingsStore" /* 6168 */;
+import UserStore from "UserStore" /* 1388 */;
 
 require = fn;
 function HomeDrawerDMExpandedChildren(channel) {
@@ -98,11 +98,11 @@ function HomeDrawerDMExpandedChildren(channel) {
   return closure_10(channel(18110).HomeDrawerSharedItem, { title, subtitle });
 }
 const View = fn(17).View;
-const isMultiUserDM = fn(4896).isMultiUserDM;
+const isMultiUserDM = fn(4897).isMultiUserDM;
 const NOOP = fn(1082).NOOP;
 const jsxProd = fn(21);
 ({ jsx: closure_10, jsxs: closure_11 } = jsxProd);
-const createStyles = fn(5043);
+const createStyles = fn(5044);
 let closure_12 = createStyles.createStyles({ title: { flexDirection: "row", alignItems: "center", gap: 4 }, titleText: { flexShrink: 1 } });
 const size = fn(2);
 const result = size.fileFinishedImporting("modules/home_drawer/native/HomeDrawerDM.tsx");

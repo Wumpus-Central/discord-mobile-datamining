@@ -3,18 +3,18 @@
 // Module 12478 (ForumPostPlaceholder)
 import initialize from "initialize" /* 504 */;
 import nativeDefault from "native" /* 575 */;
-import _mod1654 from "module_1654" /* 1654 */;
-import timing_timing from "timing/timing" /* 5253 */;
-import Card from "Card" /* 6145 */;
+import _mod1655 from "module_1655" /* 1655 */;
+import timing_timing from "timing/timing" /* 5254 */;
+import Card from "Card" /* 6146 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
-import AccessibilityStore from "AccessibilityStore" /* 5044 */;
+import AccessibilityStore from "AccessibilityStore" /* 5045 */;
 
-const _modDef1654 = _mod1654;
+const _modDef1655 = _mod1655;
 
 require = fn;
 const jsx = fn(21).jsx;
-const createStyles = fn(5043);
+const createStyles = fn(5044);
 let obj = { postPlaceholder: { height: 2 * nativeDefault.space.PX_64, marginBottom: nativeDefault.space.PX_12 } };
 let closure_7 = createStyles.createStyles(obj);
 let closure_8 = { code: "(function ForumPostPlaceholderTsx1(){let[reducedMotion,ROW_OPACITY_END,withDelay,INITIAL_DELAY_MS,withRepeat,withSequence,withTiming,timingConfig]=this.__closure;if(reducedMotion){return{opacity:ROW_OPACITY_END};}return{opacity:withDelay(INITIAL_DELAY_MS,withRepeat(withSequence(withTiming(ROW_OPACITY_END,timingConfig),withTiming(1,timingConfig)),-1,true))};})" };
@@ -30,10 +30,10 @@ export default noop.memo(function ForumPostPlaceholder() {
     closure_8,
     stateFromStores,
     0.55,
-    _mod1654.withDelay,
+    _mod1655.withDelay,
     1000,
-    _mod1654.withRepeat,
-    _mod1654.withSequence,
+    _mod1655.withRepeat,
+    _mod1655.withSequence,
     timing_timing.withTiming,
     _slicedToArray(noop.useState(() => {
       const obj = { timingConfig: null };
@@ -82,7 +82,7 @@ export default noop.memo(function ForumPostPlaceholder() {
   ForumPostPlaceholderTsx1.__closure = items2;
   ForumPostPlaceholderTsx1.__workletHash = 3389663500091;
   ForumPostPlaceholderTsx1.__initData = tmp5;
-  const animatedStyle = _mod1654.useAnimatedStyle(ForumPostPlaceholderTsx1);
+  const animatedStyle = _mod1655.useAnimatedStyle(ForumPostPlaceholderTsx1);
   const obj3 = { style: animatedStyle, pointerEvents: "none", children: jsx(Card.Card, { variant: "secondary", style: tmp.postPlaceholder }) };
-  return jsx(_modDef1654.View, { style: animatedStyle, pointerEvents: "none", children: jsx(Card.Card, { variant: "secondary", style: tmp.postPlaceholder }) });
+  return jsx(_modDef1655.View, { style: animatedStyle, pointerEvents: "none", children: jsx(Card.Card, { variant: "secondary", style: tmp.postPlaceholder }) });
 });

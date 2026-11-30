@@ -2,8 +2,8 @@
 
 // Module 17782 (MessagesItemChannelWave)
 import util from "util" /* 1112 */;
-import Text_Text from "Text/Text" /* 5634 */;
-import components_Button_Button from "components/Button/Button" /* 5641 */;
+import Text_Text from "Text/Text" /* 5635 */;
+import components_Button_Button from "components/Button/Button" /* 5642 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;

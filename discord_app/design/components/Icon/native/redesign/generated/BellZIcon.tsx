@@ -2,7 +2,7 @@
 
 // Module 11746 (BellZIcon)
 import nativeDefault from "native" /* 575 */;
-import BaseIconImage from "BaseIconImage" /* 5729 */;
+import BaseIconImage from "BaseIconImage" /* 5730 */;
 import _mod11747 from "module_11747" /* 11747 */;
 import noop from "module_19" /* 19 */;
 

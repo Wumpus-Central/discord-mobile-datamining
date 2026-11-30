@@ -2,13 +2,13 @@
 
 // Module 10615 (GuildSpaceSystemMessageUtils)
 import util from "util" /* 1112 */;
-import GuildLeaderboardTypes from "GuildLeaderboardTypes" /* 4963 */;
-import NicknameUtilsDefault from "NicknameUtils" /* 6807 */;
+import GuildLeaderboardTypes from "GuildLeaderboardTypes" /* 4964 */;
+import NicknameUtilsDefault from "NicknameUtils" /* 6808 */;
 import PopularMusicSystemMessageTypes from "PopularMusicSystemMessageTypes" /* 10616 */;
 import PopularMusicSystemMessageCopy from "PopularMusicSystemMessageCopy" /* 10617 */;
 import GuildLeaderboardSystemMessageCopy from "GuildLeaderboardSystemMessageCopy" /* 10618 */;
-import MessageRecord from "MessageRecord" /* 4986 */;
-import UserStore from "UserStore" /* 1387 */;
+import MessageRecord from "MessageRecord" /* 4987 */;
+import UserStore from "UserStore" /* 1388 */;
 
 require = fn;
 const size = fn(2);

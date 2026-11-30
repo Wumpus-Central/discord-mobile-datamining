@@ -1,17 +1,17 @@
-// === Module 4987: ReactionUtils ===
+// === Module 4988: ReactionUtils ===
 
-// Module 4987 (ReactionUtils)
+// Module 4988 (ReactionUtils)
 import util from "util" /* 1112 */;
-import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1256 */;
-import UserSettings from "UserSettings" /* 4868 */;
-import UnicodeEmojisDefault from "UnicodeEmojis" /* 4989 */;
-import MessageReactionsTypes from "MessageReactionsTypes" /* 5625 */;
+import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1257 */;
+import UserSettings from "UserSettings" /* 4869 */;
+import UnicodeEmojisDefault from "UnicodeEmojis" /* 4990 */;
+import MessageReactionsTypes from "MessageReactionsTypes" /* 5626 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
 
 require = fn;
 const Constants = fn(1071);
 ({ AnalyticsSections: closure_4, AnalyticEvents: hasOwnProperty } = Constants);
-const constants3 = fn(4988).NotificationSettingsUpdateType;
+const constants3 = fn(4989).NotificationSettingsUpdateType;
 const size = fn(2);
 let result = size.fileFinishedImporting("modules/reactions/ReactionUtils.tsx");
 

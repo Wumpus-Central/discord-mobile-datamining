@@ -2,7 +2,7 @@
 
 // Module 10506 (MicrophoneIcon)
 import nativeDefault from "native" /* 575 */;
-import BaseIconImage from "BaseIconImage" /* 5729 */;
+import BaseIconImage from "BaseIconImage" /* 5730 */;
 import _mod10507 from "module_10507" /* 10507 */;
 import noop from "module_19" /* 19 */;
 

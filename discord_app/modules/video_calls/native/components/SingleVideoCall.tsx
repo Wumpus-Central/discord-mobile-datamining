@@ -1,8 +1,8 @@
 // === Module 10545: SingleVideoCall ===
 
 // Module 10545 (SingleVideoCall)
-import ChannelRTCActionCreatorsDefault from "ChannelRTCActionCreators" /* 6129 */;
-import showUserProfileActionSheetDefault from "showUserProfileActionSheet" /* 6133 */;
+import ChannelRTCActionCreatorsDefault from "ChannelRTCActionCreators" /* 6130 */;
+import showUserProfileActionSheetDefault from "showUserProfileActionSheet" /* 6134 */;
 import noop from "module_19" /* 19 */;
 
 const require = fn;

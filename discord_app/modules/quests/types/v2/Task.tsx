@@ -1,10 +1,10 @@
-// === Module 8367: Task ===
+// === Module 8368: Task ===
 
-// Module 8367 (Task)
-import FirstPartyQuestTaskTypes from "FirstPartyQuestTaskTypes" /* 6879 */;
-import QuestTaskConfigTypes from "QuestTaskConfigTypes" /* 8368 */;
-import v2_Video from "v2/Video" /* 8369 */;
-import QuestTaskJoinOperator from "QuestTaskJoinOperator" /* 8370 */;
+// Module 8368 (Task)
+import FirstPartyQuestTaskTypes from "FirstPartyQuestTaskTypes" /* 6880 */;
+import QuestTaskConfigTypes from "QuestTaskConfigTypes" /* 8369 */;
+import v2_Video from "v2/Video" /* 8370 */;
+import QuestTaskJoinOperator from "QuestTaskJoinOperator" /* 8371 */;
 import size from "module_2" /* 2 */;
 
 function _firstPartyTasksFromServer(tasks) {

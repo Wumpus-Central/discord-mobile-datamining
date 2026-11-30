@@ -2,13 +2,13 @@
 
 // Module 17365 (DevToolsTogglesScreen)
 import nativeDefault from "native" /* 575 */;
-import useSafeAreaInsetsKeyboardAwareDefault from "useSafeAreaInsetsKeyboardAware" /* 5618 */;
-import ToastActionCreatorsDefault from "ToastActionCreators" /* 5725 */;
-import fuzzysearchDefault from "fuzzysearch" /* 6988 */;
+import useSafeAreaInsetsKeyboardAwareDefault from "useSafeAreaInsetsKeyboardAware" /* 5619 */;
+import ToastActionCreatorsDefault from "ToastActionCreators" /* 5726 */;
+import fuzzysearchDefault from "fuzzysearch" /* 6989 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
-import DesignTogglesStore from "DesignTogglesStore" /* 7194 */;
-import DevSettingsStore from "DevSettingsStore" /* 5637 */;
+import DesignTogglesStore from "DesignTogglesStore" /* 7195 */;
+import DevSettingsStore from "DevSettingsStore" /* 5638 */;
 
 const require = fn;
 function fuzzySearchToggle(str, str2, str3) {
@@ -29,7 +29,7 @@ function ToggleTableRow(toggleName) {
   toggleName = toggleName.toggleName;
   const description = toggleName.description;
   ({ value, onValueChange } = toggleName);
-  return closure_9(toggleName(6144).TableRow, {
+  return closure_9(toggleName(6145).TableRow, {
     label: description,
     labelLineClamp: 1,
     subLabel: toggleName,
@@ -37,7 +37,7 @@ function ToggleTableRow(toggleName) {
     onPress() {
       ToastActionCreatorsDefault.open(toggleName, { text: description });
     },
-    trailing: closure_9(toggleName(7550).FormSwitch, { value, onValueChange })
+    trailing: closure_9(toggleName(7551).FormSwitch, { value, onValueChange })
   }, toggleName);
 }
 function DevTogglesForCategory(title) {
@@ -65,15 +65,15 @@ function DevTogglesForCategory(title) {
           }, tmp);
         })
     };
-    tmp3 = closure_9(category(6140).TableRowGroup, obj2);
+    tmp3 = closure_9(category(6141).TableRowGroup, obj2);
   }
   return tmp3;
 }
 const ScrollView = fn(17).ScrollView;
-const CATEGORY_LABELS = fn(5637).CATEGORY_LABELS;
+const CATEGORY_LABELS = fn(5638).CATEGORY_LABELS;
 const jsxProd = fn(21);
 ({ jsx: closure_9, jsxs: closure_10 } = jsxProd);
-const createStyles = fn(5043);
+const createStyles = fn(5044);
 let obj2 = { wrap: { backgroundColor: nativeDefault.colors.BACKGROUND_BASE_LOW, paddingHorizontal: nativeDefault.space.PX_16 }, container: null };
 let obj3 = { backgroundColor: nativeDefault.colors.BACKGROUND_BASE_LOW, paddingHorizontal: nativeDefault.space.PX_16 };
 obj2.container = { paddingVertical: nativeDefault.space.PX_16 };
@@ -112,7 +112,7 @@ export default function DevToolsTogglesScreen() {
   obj3.contentContainerStyle = items2;
   const obj5 = { title: "Actions", hasIcons: false, children: null };
   const items3 = [
-    closure_9(query(6144).TableRow, {
+    closure_9(query(6145).TableRow, {
       label: "Clear All",
       variant: "danger",
       onPress() {
@@ -135,9 +135,9 @@ export default function DevToolsTogglesScreen() {
     },
     arrow: true
   };
-  items3[1] = closure_9(query(6144).TableRow, { label: closure_9(query(7406).SearchBar, { size: "md", placeholder: "Search design toggles", onChange: tmp3[1] }) });
+  items3[1] = closure_9(query(6145).TableRow, { label: closure_9(query(7407).SearchBar, { size: "md", placeholder: "Search design toggles", onChange: tmp3[1] }) });
   obj5.children = items3;
-  const items4 = [closure_10(query(6140).TableRowGroup, obj5), , ];
+  const items4 = [closure_10(query(6141).TableRowGroup, obj5), , ];
   let tmp7Result = null;
   if (stateFromStores.length > 0) {
     const obj8 = {
@@ -155,7 +155,7 @@ export default function DevToolsTogglesScreen() {
           }, tmp);
         })
     };
-    tmp7Result = closure_9(tmp5(6140).TableRowGroup, obj8);
+    tmp7Result = closure_9(tmp5(6141).TableRowGroup, obj8);
   }
   const obj9 = { spacing: 16, children: null };
   items4[1] = tmp7Result;
@@ -165,6 +165,6 @@ export default function DevToolsTogglesScreen() {
     return React6(DevTogglesForCategory, { category: parseInt(tmp), title: tmp2, query }, tmp);
   });
   obj9.children = items4;
-  obj3.children = closure_10(query(6115).Stack, obj9);
+  obj3.children = closure_10(query(6116).Stack, obj9);
   return closure_9(ScrollView, obj3);
 };

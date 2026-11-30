@@ -2,8 +2,8 @@
 
 // Module 16942 (AndroidClassicChatFontScaleSetting)
 import util from "util" /* 1112 */;
-import PlatformUtils from "PlatformUtils" /* 1379 */;
-import _mod4958 from "module_4958" /* 4958 */;
+import PlatformUtils from "PlatformUtils" /* 1380 */;
+import _mod4959 from "module_4959" /* 4959 */;
 import SettingsConstants from "SettingsConstants" /* 9556 */;
 import FontScaleStore from "FontScaleStore" /* 16891 */;
 import SettingBuilders from "SettingBuilders" /* 11972 */;
@@ -19,7 +19,7 @@ const toggle = SettingBuilders.createToggle({
   },
   parent: SettingsConstants.MobileUserSettings.APPEARANCE,
   useValue: function useClassicChatFontScaleValue() {
-    return useFontScaleStore((isClassicChatFontScaleEnabled) => isClassicChatFontScaleEnabled.isClassicChatFontScaleEnabled, _mod4958.shallow);
+    return useFontScaleStore((isClassicChatFontScaleEnabled) => isClassicChatFontScaleEnabled.isClassicChatFontScaleEnabled, _mod4959.shallow);
   },
   onValueChange: function onClassicChatFontScaleChange(isClassicChatFontScaleEnabled) {
     _require = isClassicChatFontScaleEnabled;

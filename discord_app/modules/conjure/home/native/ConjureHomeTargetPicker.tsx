@@ -2,8 +2,8 @@
 
 // Module 18890 (ConjureHomeTargetPicker)
 import util from "util" /* 1112 */;
-import _modDef4245 from "module_4245" /* 4245 */;
-import components_Button_Button from "components/Button/Button" /* 5641 */;
+import _modDef4246 from "module_4246" /* 4246 */;
+import components_Button_Button from "components/Button/Button" /* 5642 */;
 import ChevronSmallDownIcon from "ChevronSmallDownIcon" /* 9818 */;
 import UserIcon from "UserIcon" /* 12418 */;
 import noop from "module_19" /* 19 */;
@@ -63,7 +63,7 @@ export default function ConjureHomeTargetPicker(target) {
     ({ ref, onPress, accessibilityActions, onAccessibilityAction } = arg0);
     const obj = { ref, variant: "tertiary", size: "sm", shrink: true, text: name, icon: jsx(ChevronSmallDownIcon.ChevronSmallDownIcon, { size: "xs" }), iconPosition: "end", onPress, accessibilityLabel: null, accessibilityActions: null, onAccessibilityAction: null };
     const intl = util.intl;
-    obj.accessibilityLabel = intl.formatToPlainString(_modDef4245.Lyx6pW, { name });
+    obj.accessibilityLabel = intl.formatToPlainString(_modDef4246.Lyx6pW, { name });
     obj.accessibilityActions = accessibilityActions;
     obj.onAccessibilityAction = onAccessibilityAction;
     return jsx(components_Button_Button.Button, { ref, variant: "tertiary", size: "sm", shrink: true, text: name, icon: jsx(ChevronSmallDownIcon.ChevronSmallDownIcon, { size: "xs" }), iconPosition: "end", onPress, accessibilityLabel: null, accessibilityActions: null, onAccessibilityAction: null });

@@ -2,7 +2,7 @@
 
 // Module 20035 (GuildSettingsStickerCreateModal)
 import util from "util" /* 1112 */;
-import Link from "Link" /* 1502 */;
+import Link from "Link" /* 1503 */;
 import GuildSettingsStickerCreateDefault from "GuildSettingsStickerCreate" /* 20036 */;
 import noop from "module_19" /* 19 */;
 
@@ -18,7 +18,7 @@ export default function GuildSettingsStickerCreateModal(arg0) {
   ({ onGoBack: c2, ref: c3 } = stickerId(11416)());
   const tmp2 = stickerId(11416)();
   const isFocused = Link.useIsFocused();
-  stickerId(6110)(() => {
+  stickerId(6111)(() => {
     onFinish(true);
     return true;
   }, isFocused);

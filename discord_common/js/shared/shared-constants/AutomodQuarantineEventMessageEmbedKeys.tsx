@@ -1,6 +1,6 @@
-// === Module 8236: AutomodQuarantineEventMessageEmbedKeys ===
+// === Module 8237: AutomodQuarantineEventMessageEmbedKeys ===
 
-// Module 8236 (AutomodQuarantineEventMessageEmbedKeys)
+// Module 8237 (AutomodQuarantineEventMessageEmbedKeys)
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("../discord_common/js/shared/shared-constants/AutomodQuarantineEventMessageEmbedKeys.tsx");

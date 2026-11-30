@@ -1,6 +1,6 @@
-// === Module 6707: ? ===
+// === Module 6708: ? ===
 
-// Module 6707
+// Module 6708
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("../discord_assets/assets/checkpoint/2026/character/layer/wearable/angel_wings.png.js");

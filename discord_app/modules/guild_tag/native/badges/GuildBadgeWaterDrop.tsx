@@ -1,7 +1,7 @@
 // === Module 15336: GuildBadgeWaterDrop ===
 
 // Module 15336 (GuildBadgeWaterDrop)
-import inlineStyles from "inlineStyles" /* 7946 */;
+import inlineStyles from "inlineStyles" /* 7947 */;
 import GuildBadgeUtils from "GuildBadgeUtils" /* 15334 */;
 import noop from "module_19" /* 19 */;
 

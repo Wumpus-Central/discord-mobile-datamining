@@ -2,7 +2,7 @@
 
 // Module 11309 (GiftIcon)
 import nativeDefault from "native" /* 575 */;
-import BaseIconImage from "BaseIconImage" /* 5729 */;
+import BaseIconImage from "BaseIconImage" /* 5730 */;
 import _mod11310 from "module_11310" /* 11310 */;
 import noop from "module_19" /* 19 */;
 

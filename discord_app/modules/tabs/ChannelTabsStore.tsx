@@ -3,13 +3,13 @@
 // Module 11537 (ChannelTabsStore)
 import initializeDefault from "initialize" /* 504 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
-import FrecencyDefault from "Frecency" /* 5859 */;
+import FrecencyDefault from "Frecency" /* 5860 */;
 import _slicedToArray from "module_32" /* 32 */;
-import ApexExperimentStore from "ApexExperimentStore" /* 1246 */;
-import DefaultRouteStore from "DefaultRouteStore" /* 5080 */;
-import SelectedChannelStore from "SelectedChannelStore" /* 4946 */;
-import SelectedGuildStore from "SelectedGuildStore" /* 5076 */;
-import UserStore from "UserStore" /* 1387 */;
+import ApexExperimentStore from "ApexExperimentStore" /* 1247 */;
+import DefaultRouteStore from "DefaultRouteStore" /* 5081 */;
+import SelectedChannelStore from "SelectedChannelStore" /* 4947 */;
+import SelectedGuildStore from "SelectedGuildStore" /* 5077 */;
+import UserStore from "UserStore" /* 1388 */;
 
 let handleChannelSelect = fn;
 function pruneOpenedChannels() {
@@ -406,7 +406,7 @@ function handleChannelDelete(channel) {
   }
 }
 const Routes = fn(1071).Routes;
-const isStaticChannelRoute = fn(4899).isStaticChannelRoute;
+const isStaticChannelRoute = fn(4900).isStaticChannelRoute;
 let tabs = [];
 let c11 = null;
 let c12 = null;

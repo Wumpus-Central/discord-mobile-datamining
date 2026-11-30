@@ -1,8 +1,8 @@
 // === Module 19585: useControlsTranslation ===
 
 // Module 19585 (useControlsTranslation)
-import _mod1654 from "module_1654" /* 1654 */;
-import spring_spring from "spring/spring" /* 5644 */;
+import _mod1655 from "module_1655" /* 1655 */;
+import spring_spring from "spring/spring" /* 5645 */;
 import VoicePanelStateContextDefault from "VoicePanelStateContext" /* 11791 */;
 import noop from "module_19" /* 19 */;
 
@@ -42,5 +42,5 @@ export default function useControlsTranslation(arg0, arg1, arg2) {
   useControlsTranslationTsx1.__closure = items1;
   useControlsTranslationTsx1.__workletHash = 16744357992443;
   useControlsTranslationTsx1.__initData = tmp;
-  return _mod1654.useAnimatedStyle(useControlsTranslationTsx1);
+  return _mod1655.useAnimatedStyle(useControlsTranslationTsx1);
 };

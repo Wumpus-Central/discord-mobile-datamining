@@ -2,7 +2,7 @@
 
 // Module 17015 (EmojiSalutingFaceIcon)
 import nativeDefault from "native" /* 575 */;
-import BaseIconImage from "BaseIconImage" /* 5729 */;
+import BaseIconImage from "BaseIconImage" /* 5730 */;
 import _mod17016 from "module_17016" /* 17016 */;
 import noop from "module_19" /* 19 */;
 

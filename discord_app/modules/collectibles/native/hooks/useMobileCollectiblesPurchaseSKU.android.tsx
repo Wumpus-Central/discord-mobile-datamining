@@ -4,7 +4,7 @@
 import initialize from "initialize" /* 504 */;
 import collectibles_CollectiblesUtils from "collectibles/CollectiblesUtils" /* 11247 */;
 import useMobilePurchaseSKUDefault from "useMobilePurchaseSKU" /* 11588 */;
-import UserStore from "UserStore" /* 1387 */;
+import UserStore from "UserStore" /* 1388 */;
 
 require = fn;
 const size = fn(2);

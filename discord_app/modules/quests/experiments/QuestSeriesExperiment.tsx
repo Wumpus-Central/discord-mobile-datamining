@@ -1,7 +1,7 @@
 // === Module 9924: QuestSeriesExperiment ===
 
 // Module 9924 (QuestSeriesExperiment)
-import ApexExperiment from "ApexExperiment" /* 1451 */;
+import ApexExperiment from "ApexExperiment" /* 1452 */;
 import size from "module_2" /* 2 */;
 
 const obj = { name: "2026-11-multiquest-client", kind: "user", defaultConfig: { enabled: false }, variations: null };

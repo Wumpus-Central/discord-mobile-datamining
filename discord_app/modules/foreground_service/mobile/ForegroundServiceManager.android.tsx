@@ -3,7 +3,7 @@
 // Module 10357 (ForegroundServiceManager)
 import _mod17 from "module_17" /* 17 */;
 import RequestGatewaySocketAll from "RequestGatewaySocket" /* 10358 */;
-import LifecycleManager from "LifecycleManager" /* 2122 */;
+import LifecycleManager from "LifecycleManager" /* 2123 */;
 import size from "module_2" /* 2 */;
 
 let obj = importDefault;
@@ -73,7 +73,7 @@ prototype["updateServiceHandler"] = function updateServiceHandler(arg0, usesGate
       const result = serviceNotifications.set(arg0, usesGateway);
       self.handleChange();
     }
-    tmp16 = obj(1344);
+    tmp16 = obj(1345);
   }
 };
 prototype["removeServiceHandler"] = function removeServiceHandler(arg0) {

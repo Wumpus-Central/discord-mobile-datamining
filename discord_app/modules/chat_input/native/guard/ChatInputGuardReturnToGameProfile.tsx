@@ -3,15 +3,15 @@
 // Module 13447 (ChatInputGuardReturnToGameProfile)
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1112 */;
-import AvatarUtils from "AvatarUtils" /* 1413 */;
-import FastImageDefault from "FastImage" /* 5730 */;
+import AvatarUtils from "AvatarUtils" /* 1414 */;
+import FastImageDefault from "FastImage" /* 5731 */;
 import ArrowSmallLeftIcon from "ArrowSmallLeftIcon" /* 12876 */;
 import ChatInputGuardDefault from "ChatInputGuard" /* 13440 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
 const jsx = fn(21).jsx;
-const createStyles = fn(5043);
+const createStyles = fn(5044);
 let obj = { icon: null };
 let size = { height: 40, width: 40, resizeMode: "contain", borderRadius: nativeDefault.radii.md };
 obj.icon = size;

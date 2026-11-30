@@ -3,12 +3,12 @@
 // Module 10795 (ForumComposerHeader)
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1112 */;
-import Text_Text from "Text/Text" /* 5634 */;
-import useChannelNameDefault from "useChannelName" /* 5659 */;
-import Pressables from "Pressables" /* 6152 */;
-import BookCheckIcon from "BookCheckIcon" /* 7141 */;
-import ForumIcon from "ForumIcon" /* 7154 */;
-import XSmallIcon from "XSmallIcon" /* 7247 */;
+import Text_Text from "Text/Text" /* 5635 */;
+import useChannelNameDefault from "useChannelName" /* 5660 */;
+import Pressables from "Pressables" /* 6153 */;
+import BookCheckIcon from "BookCheckIcon" /* 7142 */;
+import ForumIcon from "ForumIcon" /* 7155 */;
+import XSmallIcon from "XSmallIcon" /* 7248 */;
 import noop from "module_19" /* 19 */;
 
 const require = globalThis.__r;
@@ -18,7 +18,7 @@ get_ActivityIndicator = fn(17);
 ({ StyleSheet: c3, View: closure_4 } = get_ActivityIndicator);
 const jsxProd = fn(21);
 ({ jsx: hasOwnProperty, jsxs: closure_6 } = jsxProd);
-const createStyles = fn(5043);
+const createStyles = fn(5044);
 let closure_7 = createStyles.createStyles((height) => {
   const obj = { headerBar: { height, flexDirection: "row", alignItems: "center" }, headerBarContent: { flexDirection: "row", alignItems: "center", flex: 1 }, headerBarText: { marginHorizontal: nativeDefault.space.PX_16 }, headerBarSeparator: null, button: null };
   const obj4 = {};

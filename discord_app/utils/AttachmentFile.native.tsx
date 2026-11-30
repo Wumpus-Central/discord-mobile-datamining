@@ -1,10 +1,10 @@
-// === Module 8136: AttachmentFile ===
+// === Module 8137: AttachmentFile ===
 
-// Module 8136 (AttachmentFile)
+// Module 8137 (AttachmentFile)
 import LoggerDefault from "Logger" /* 3 */;
 import _modDef38 from "module_38" /* 38 */;
-import UploadPlatform from "UploadPlatform" /* 8127 */;
-import utils_UploadUtils from "utils/UploadUtils" /* 8137 */;
+import UploadPlatform from "UploadPlatform" /* 8128 */;
+import utils_UploadUtils from "utils/UploadUtils" /* 8138 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 
 require = fn;

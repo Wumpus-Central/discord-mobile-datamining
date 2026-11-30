@@ -37,7 +37,7 @@ const route = SettingBuilders.createRoute({
       return flag;
     }, []);
   },
-  usePredicate: fn(2174).useHasPremiumSubscriptionToDisplay,
+  usePredicate: fn(2175).useHasPremiumSubscriptionToDisplay,
   screen: {
     route: fn(1071).UserSettingsSections.PREMIUM_MANAGE_PLAN,
     getComponent() {

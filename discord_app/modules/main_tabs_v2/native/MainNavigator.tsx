@@ -1,10 +1,10 @@
 // === Module 17665: MainNavigator ===
 
 // Module 17665 (MainNavigator)
-import PlatformUtils2 from "PlatformUtils" /* 1379 */;
-import KeyboardUIStore from "KeyboardUIStore" /* 1499 */;
-import KeyboardTypes from "KeyboardTypes" /* 1627 */;
-import ChatInputUtils from "ChatInputUtils" /* 5228 */;
+import PlatformUtils2 from "PlatformUtils" /* 1380 */;
+import KeyboardUIStore from "KeyboardUIStore" /* 1500 */;
+import KeyboardTypes from "KeyboardTypes" /* 1628 */;
+import ChatInputUtils from "ChatInputUtils" /* 5229 */;
 import GlobalStatusIndicatorDefault from "GlobalStatusIndicator" /* 10275 */;
 import getNavigationModalPresentationDefault from "getNavigationModalPresentation" /* 11420 */;
 import StartupProfiler from "StartupProfiler" /* 12013 */;
@@ -89,13 +89,13 @@ const Constants = fn(1071);
 const jsxProd = fn(21);
 ({ jsx: closure_10, jsxs: closure_11, Fragment: closure_12 } = jsxProd);
 const mainNavigator = "mainNavigator";
-const createStyles = fn(5043);
+const createStyles = fn(5044);
 let closure_14 = createStyles.createStyles({ flex: { flex: 1 } });
-let PlatformUtils = fn(1379);
+let PlatformUtils = fn(1380);
 PlatformUtils = PlatformUtils.isIOS();
 if (PlatformUtils) {
-  PlatformUtils = fn(5000).getSystemVersionMajor() <= 15;
-  let obj4 = fn(5000);
+  PlatformUtils = fn(5001).getSystemVersionMajor() <= 15;
+  let obj4 = fn(5001);
 }
 function getChannelScreen() {
   let animation = arg0;
@@ -110,9 +110,9 @@ function getChannelScreen() {
     listeners: {
       beforeRemove(data) {
         if (null != obj.getBestActiveInput()) {
-          const obj2 = { type: animation(1627).KeyboardTypes.SYSTEM };
-          animation(1499).setKeyboardType(obj2);
-          const tmpResult = animation(1499);
+          const obj2 = { type: animation(1628).KeyboardTypes.SYSTEM };
+          animation(1500).setKeyboardType(obj2);
+          const tmpResult = animation(1500);
         }
         data = data.data;
         let type;
@@ -122,14 +122,14 @@ function getChannelScreen() {
             type = action.type;
           }
         }
-        obj = animation(5228);
+        obj = animation(5229);
         if ("GO_BACK" === type) {
           let SWIPE = constants2.BACK_BUTTON;
         } else {
           SWIPE = constants2.SWIPE;
         }
-        closure_1_1(6013).trackWithMetadata(constants.CHANNEL_BACK_NAVIGATED, { source: SWIPE });
-        const obj4 = closure_1_1(6013);
+        closure_1_1(6014).trackWithMetadata(constants.CHANNEL_BACK_NAVIGATED, { source: SWIPE });
+        const obj4 = closure_1_1(6014);
       }
     },
     options(arg0) {
@@ -226,9 +226,9 @@ export default noop.memo(function StackNavigator() {
             listeners: {
               beforeRemove(data) {
                 if (null != obj.getBestActiveInput()) {
-                  const obj2 = { type: animation(1627).KeyboardTypes.SYSTEM };
-                  animation(1499).setKeyboardType(obj2);
-                  const tmpResult = animation(1499);
+                  const obj2 = { type: animation(1628).KeyboardTypes.SYSTEM };
+                  animation(1500).setKeyboardType(obj2);
+                  const tmpResult = animation(1500);
                 }
                 data = data.data;
                 let type;
@@ -238,14 +238,14 @@ export default noop.memo(function StackNavigator() {
                     type = action.type;
                   }
                 }
-                obj = animation(5228);
+                obj = animation(5229);
                 if ("GO_BACK" === type) {
                   let SWIPE = constants2.BACK_BUTTON;
                 } else {
                   SWIPE = constants2.SWIPE;
                 }
-                closure_1_1(6013).trackWithMetadata(constants.CHANNEL_BACK_NAVIGATED, { source: SWIPE });
-                const obj4 = closure_1_1(6013);
+                closure_1_1(6014).trackWithMetadata(constants.CHANNEL_BACK_NAVIGATED, { source: SWIPE });
+                const obj4 = closure_1_1(6014);
               }
             },
             options(arg0) {
@@ -437,9 +437,9 @@ export default noop.memo(function StackNavigator() {
           listeners: {
             beforeRemove(data) {
               if (null != obj.getBestActiveInput()) {
-                const obj2 = { type: animation(1627).KeyboardTypes.SYSTEM };
-                animation(1499).setKeyboardType(obj2);
-                const tmpResult = animation(1499);
+                const obj2 = { type: animation(1628).KeyboardTypes.SYSTEM };
+                animation(1500).setKeyboardType(obj2);
+                const tmpResult = animation(1500);
               }
               data = data.data;
               let type;
@@ -449,14 +449,14 @@ export default noop.memo(function StackNavigator() {
                   type = action.type;
                 }
               }
-              obj = animation(5228);
+              obj = animation(5229);
               if ("GO_BACK" === type) {
                 let SWIPE = constants2.BACK_BUTTON;
               } else {
                 SWIPE = constants2.SWIPE;
               }
-              closure_1_1(6013).trackWithMetadata(constants.CHANNEL_BACK_NAVIGATED, { source: SWIPE });
-              const obj4 = closure_1_1(6013);
+              closure_1_1(6014).trackWithMetadata(constants.CHANNEL_BACK_NAVIGATED, { source: SWIPE });
+              const obj4 = closure_1_1(6014);
             }
           },
           options(arg0) {
@@ -507,7 +507,7 @@ export default noop.memo(function StackNavigator() {
           if (!tmp3Result.isDuo()) {
             obj2 = { presentation: "modal" };
           }
-          tmp3Result = styles(5000);
+          tmp3Result = styles(5001);
         }
         const obj3 = {};
         const merged = Object.assign(tmp2(obj2));
@@ -533,7 +533,7 @@ export default noop.memo(function StackNavigator() {
           if (!tmp3Result.isDuo()) {
             obj2 = { presentation: "modal" };
           }
-          tmp3Result = styles(5000);
+          tmp3Result = styles(5001);
         }
         const obj3 = {};
         const merged = Object.assign(tmp2(obj2));

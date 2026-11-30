@@ -2,7 +2,7 @@
 
 // Module 14074 (ChannelOverflowMenu)
 import util from "util" /* 1112 */;
-import MoreHorizontalIcon from "MoreHorizontalIcon" /* 7745 */;
+import MoreHorizontalIcon from "MoreHorizontalIcon" /* 7746 */;
 import ContextMenu from "ContextMenu" /* 9068 */;
 import IconActionButtonDefault from "IconActionButton" /* 14075 */;
 import useAppChannelOverflowMenuItemsDefault from "useAppChannelOverflowMenuItems" /* 14076 */;

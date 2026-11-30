@@ -1,15 +1,15 @@
-// === Module 8230: GuildAutomodMessageStore ===
+// === Module 8231: GuildAutomodMessageStore ===
 
-// Module 8230 (GuildAutomodMessageStore)
+// Module 8231 (GuildAutomodMessageStore)
 import SnowflakeUtilsDefault from "SnowflakeUtils" /* 11 */;
 import initializeDefault from "initialize" /* 504 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
-import MessageRecordUtils from "MessageRecordUtils" /* 6393 */;
-import MessageQueue from "MessageQueue" /* 6790 */;
-import AutomodErrorUtils from "AutomodErrorUtils" /* 8231 */;
-import AutomodMessageUtils from "AutomodMessageUtils" /* 8232 */;
-import ChannelStore from "ChannelStore" /* 4892 */;
-import MessageStore from "MessageStore" /* 6391 */;
+import MessageRecordUtils from "MessageRecordUtils" /* 6394 */;
+import MessageQueue from "MessageQueue" /* 6791 */;
+import AutomodErrorUtils from "AutomodErrorUtils" /* 8232 */;
+import AutomodMessageUtils from "AutomodMessageUtils" /* 8233 */;
+import ChannelStore from "ChannelStore" /* 4893 */;
+import MessageStore from "MessageStore" /* 6392 */;
 
 require = fn;
 function handleMessageSendFailedAutomod(messageData) {

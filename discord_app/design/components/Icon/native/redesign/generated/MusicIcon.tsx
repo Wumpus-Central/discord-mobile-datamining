@@ -2,7 +2,7 @@
 
 // Module 10311 (MusicIcon)
 import nativeDefault from "native" /* 575 */;
-import BaseIconImage from "BaseIconImage" /* 5729 */;
+import BaseIconImage from "BaseIconImage" /* 5730 */;
 import _mod10312 from "module_10312" /* 10312 */;
 import noop from "module_19" /* 19 */;
 

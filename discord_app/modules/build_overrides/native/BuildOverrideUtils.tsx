@@ -1,7 +1,7 @@
 // === Module 12326: build_overrides/BuildOverrideUtils ===
 
 // Module 12326 (build_overrides/BuildOverrideUtils)
-import BuildOverrideUtils from "BuildOverrideUtils" /* 1376 */;
+import BuildOverrideUtils from "BuildOverrideUtils" /* 1377 */;
 import ApplyBuildOverrideUtils from "ApplyBuildOverrideUtils" /* 12327 */;
 import BundleUpdaterDefault from "BundleUpdater" /* 12328 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
@@ -320,7 +320,7 @@ let closure_12 = async function _setBuildOverrideFromLink(arg0) {
     }
   }
 };
-const PlatformUtils = fn(1379);
+const PlatformUtils = fn(1380);
 let str = "discord_ios";
 if (PlatformUtils.isAndroid()) {
   str = "discord_android";

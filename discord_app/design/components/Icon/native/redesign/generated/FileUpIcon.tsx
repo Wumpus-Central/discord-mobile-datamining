@@ -2,7 +2,7 @@
 
 // Module 12436 (FileUpIcon)
 import nativeDefault from "native" /* 575 */;
-import BaseIconImage from "BaseIconImage" /* 5729 */;
+import BaseIconImage from "BaseIconImage" /* 5730 */;
 import _mod12437 from "module_12437" /* 12437 */;
 import noop from "module_19" /* 19 */;
 

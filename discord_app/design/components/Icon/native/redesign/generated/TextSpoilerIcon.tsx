@@ -1,9 +1,9 @@
-// === Module 7143: TextSpoilerIcon ===
+// === Module 7144: TextSpoilerIcon ===
 
-// Module 7143 (TextSpoilerIcon)
+// Module 7144 (TextSpoilerIcon)
 import nativeDefault from "native" /* 575 */;
-import BaseIconImage from "BaseIconImage" /* 5729 */;
-import _mod7113 from "module_7113" /* 7113 */;
+import BaseIconImage from "BaseIconImage" /* 5730 */;
+import _mod7114 from "module_7114" /* 7114 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
@@ -18,5 +18,5 @@ export function TextSpoilerIcon(color) {
   }
   const merged = Object.assign(color, Object.assign({ style: 0, color: 0 }));
   const merged1 = Object.assign(merged);
-  return jsx(BaseIconImage.BaseIconImage, { source: _mod7113, color: INTERACTIVE_ICON_DEFAULT, style: color.style });
+  return jsx(BaseIconImage.BaseIconImage, { source: _mod7114, color: INTERACTIVE_ICON_DEFAULT, style: color.style });
 }

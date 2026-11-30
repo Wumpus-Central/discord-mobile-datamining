@@ -2,20 +2,20 @@
 
 // Module 10637 (MessageNotification)
 import util from "util" /* 1112 */;
-import asyncRequireImpl from "asyncRequireImpl" /* 2120 */;
-import AccessibilityAnnouncer2 from "AccessibilityAnnouncer" /* 5052 */;
-import transitionToChannel from "transitionToChannel" /* 6126 */;
-import ModalActionCreatorsDefault from "ModalActionCreators" /* 6130 */;
-import MessageParserDefault from "MessageParser" /* 8345 */;
+import asyncRequireImpl from "asyncRequireImpl" /* 2121 */;
+import AccessibilityAnnouncer2 from "AccessibilityAnnouncer" /* 5053 */;
+import transitionToChannel from "transitionToChannel" /* 6127 */;
+import ModalActionCreatorsDefault from "ModalActionCreators" /* 6131 */;
+import MessageParserDefault from "MessageParser" /* 8346 */;
 import MessagePreviewTextDefault from "MessagePreviewText" /* 10638 */;
 import noop from "module_19" /* 19 */;
-import AccessibilityStore from "AccessibilityStore" /* 5044 */;
+import AccessibilityStore from "AccessibilityStore" /* 5045 */;
 
 require = fn;
 const InAppNotificationConstants = fn(10629);
 ({ IN_APP_NOTIFICATION_MAX_HEIGHT: hasOwnProperty, NOTIFICATION_PREVIEW_LINE_CLAMP: closure_6 } = InAppNotificationConstants);
 const jsx = fn(21).jsx;
-const createStyles = fn(5043);
+const createStyles = fn(5044);
 let closure_8 = createStyles.createStyles({ newContainerRoleDot: { paddingRight: 4, paddingTop: 0 } });
 let closure_9 = noop.memo(function MessagePreview(message) {
   return jsx(MessagePreviewTextDefault, { message: message.message, lineClamp, maxHeight });

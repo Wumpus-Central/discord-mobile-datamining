@@ -2,13 +2,13 @@
 
 // Module 16956 (SettingsAccessibilityScreen)
 import util from "util" /* 1112 */;
-import HelpdeskUtilsDefault from "HelpdeskUtils" /* 2188 */;
-import _modDef3303 from "module_3303" /* 3303 */;
+import HelpdeskUtilsDefault from "HelpdeskUtils" /* 2189 */;
+import _modDef3304 from "module_3304" /* 3304 */;
 import SettingBuilders from "SettingBuilders" /* 11972 */;
 import getSettingsOverrideReasonDefault from "getSettingsOverrideReason" /* 16957 */;
 import noop from "module_19" /* 19 */;
-import AccessibilityStore from "AccessibilityStore" /* 5044 */;
-import UserSettingsOverridesStore from "UserSettingsOverridesStore" /* 4869 */;
+import AccessibilityStore from "AccessibilityStore" /* 5045 */;
+import UserSettingsOverridesStore from "UserSettingsOverridesStore" /* 4870 */;
 
 require = fn;
 const MobileUserSettings = fn(9556).MobileUserSettings;
@@ -51,7 +51,7 @@ export default function SettingsAccessibilityScreen() {
     const items3 = [MobileUserSettings.DISPLAY_NAME_STYLES_ACCESSIBILITY];
     obj6.settings = items3;
     const intl3 = util.intl;
-    obj6.subLabel = intl3.format(_modDef3303.L8U56h, {
+    obj6.subLabel = intl3.format(_modDef3304.L8U56h, {
       onClickOpenModal() {
         closure_0(animateEmojiOverrideReason[9]).openUserSettings({ screen: constants.PROFILE_CUSTOMIZATION }, () => {
           closure_1_0(closure_1_2[10]).runAfterInteractions(() => {

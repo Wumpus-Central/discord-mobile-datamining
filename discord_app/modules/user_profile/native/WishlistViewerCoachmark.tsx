@@ -2,7 +2,7 @@
 
 // Module 15087 (WishlistViewerCoachmark)
 import util from "util" /* 1112 */;
-import FastImageDefault from "FastImage" /* 5730 */;
+import FastImageDefault from "FastImage" /* 5731 */;
 import _modDef15088 from "module_15088" /* 15088 */;
 import noop from "module_19" /* 19 */;
 
@@ -18,9 +18,9 @@ function CoachmarkImage() {
   return <View style={tmp.imageContainer}>{null}</View>;
 }
 const View = fn(17).View;
-const ContentDismissActionType = fn(4889).ContentDismissActionType;
+const ContentDismissActionType = fn(4890).ContentDismissActionType;
 const jsx = fn(21).jsx;
-const createStyles = fn(5043);
+const createStyles = fn(5044);
 let closure_7 = createStyles.createStyles({ imageContainer: { alignItems: "center", justifyContent: "center" }, image: { width: 160, height: 106 } });
 const size = fn(2);
 const result = size.fileFinishedImporting("modules/user_profile/native/WishlistViewerCoachmark.tsx");

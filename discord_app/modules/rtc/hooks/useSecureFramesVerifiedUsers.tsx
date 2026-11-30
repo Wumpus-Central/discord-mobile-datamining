@@ -2,7 +2,7 @@
 
 // Module 17563 (useSecureFramesVerifiedUsers)
 import initialize from "initialize" /* 504 */;
-import VerifiedKeyStore from "VerifiedKeyStore" /* 8665 */;
+import VerifiedKeyStore from "VerifiedKeyStore" /* 8666 */;
 
 require = fn;
 const size = fn(2);

@@ -2,7 +2,7 @@
 
 // Module 13800 (PlusMediumIcon)
 import nativeDefault from "native" /* 575 */;
-import BaseIconImage from "BaseIconImage" /* 5729 */;
+import BaseIconImage from "BaseIconImage" /* 5730 */;
 import _mod13174 from "module_13174" /* 13174 */;
 import noop from "module_19" /* 19 */;
 

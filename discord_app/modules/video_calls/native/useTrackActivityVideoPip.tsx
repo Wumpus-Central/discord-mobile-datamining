@@ -1,7 +1,7 @@
 // === Module 10256: useTrackActivityVideoPip ===
 
 // Module 10256 (useTrackActivityVideoPip)
-import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1256 */;
+import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1257 */;
 import noop from "module_19" /* 19 */;
 import ChannelCallLifecycleStore from "ChannelCallLifecycleStore" /* 10024 */;
 
@@ -16,7 +16,7 @@ export default function useTrackActivityPip(arg0) {
   _require = arg0;
   items = [ChannelCallLifecycleStore];
   const stateFromStores = require("useStateFromStores").useStateFromStores(items, () => pipEnabledWhileFocusedOnActivityOrStream.isPipEnabledWhileFocusedOnActivityOrStream());
-  const tmp2 = stateFromStores(6831)(stateFromStores);
+  const tmp2 = stateFromStores(6832)(stateFromStores);
   dependencyMap = tmp2;
   let tmp3 = stateFromStores(10195)();
   noop = tmp3;

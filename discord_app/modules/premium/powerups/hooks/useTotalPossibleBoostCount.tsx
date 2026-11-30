@@ -2,7 +2,7 @@
 
 // Module 17961 (useTotalPossibleBoostCount)
 import _mod19 from "module_19" /* 19 */;
-import GuildPowerupsConstants from "GuildPowerupsConstants" /* 8298 */;
+import GuildPowerupsConstants from "GuildPowerupsConstants" /* 8299 */;
 import Constants from "Constants" /* 1071 */;
 import size from "module_2" /* 2 */;
 

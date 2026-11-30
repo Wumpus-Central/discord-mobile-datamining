@@ -3,9 +3,9 @@
 // Module 19697 (ChangelogManager)
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import _slicedToArray from "module_32" /* 32 */;
-import LocaleStore from "LocaleStore" /* 2189 */;
-import ChangelogStore from "ChangelogStore" /* 7848 */;
-import AutomaticLifecycleManager from "AutomaticLifecycleManager" /* 7475 */;
+import LocaleStore from "LocaleStore" /* 2190 */;
+import ChangelogStore from "ChangelogStore" /* 7849 */;
+import AutomaticLifecycleManager from "AutomaticLifecycleManager" /* 7476 */;
 
 let require = fn;
 const prototype = function ChangelogManager() {

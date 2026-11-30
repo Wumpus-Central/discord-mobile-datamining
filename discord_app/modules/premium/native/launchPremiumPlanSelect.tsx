@@ -2,8 +2,8 @@
 
 // Module 9353 (launchPremiumPlanSelect)
 import Constants from "Constants" /* 1071 */;
-import asyncRequireImpl from "asyncRequireImpl" /* 2120 */;
-import UserSettingsUtils from "UserSettingsUtils" /* 7351 */;
+import asyncRequireImpl from "asyncRequireImpl" /* 2121 */;
+import UserSettingsUtils from "UserSettingsUtils" /* 7352 */;
 import PremiumModal from "PremiumModal" /* 9103 */;
 import PremiumBundledPlansUtils from "PremiumBundledPlansUtils" /* 9152 */;
 import size from "module_2" /* 2 */;
@@ -46,7 +46,7 @@ export function launchPremiumPlanSelect(isBoostPurchaseFlow) {
     navigation.push(PREMIUM_PLAN_SELECT, obj);
   } else {
     const obj4 = { initialRoute: PREMIUM_PLAN_SELECT, analyticsLocation, analyticsLocations, predicate: wrappedPredicate, showCurrentPlan, isBoostPurchaseFlow: flag, planId, applicationId, guildId, onBack: tmp, onPaymentSuccess, onPaymentDismiss };
-    const obj3 = flag2(6130);
+    const obj3 = flag2(6131);
     obj3.pushLazy(asyncRequireImpl(9103, dependencyMap.paths), obj4, PremiumModal.PREMIUM_KEY);
     const tmp7 = asyncRequireImpl(9103, dependencyMap.paths);
   }

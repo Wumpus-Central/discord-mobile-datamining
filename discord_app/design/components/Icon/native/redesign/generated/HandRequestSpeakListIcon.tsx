@@ -2,7 +2,7 @@
 
 // Module 10334 (HandRequestSpeakListIcon)
 import nativeDefault from "native" /* 575 */;
-import BaseIconImage from "BaseIconImage" /* 5729 */;
+import BaseIconImage from "BaseIconImage" /* 5730 */;
 import _mod10335 from "module_10335" /* 10335 */;
 import noop from "module_19" /* 19 */;
 

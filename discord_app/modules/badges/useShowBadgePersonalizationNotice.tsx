@@ -3,7 +3,7 @@
 // Module 9879 (useShowBadgePersonalizationNotice)
 import initialize from "initialize" /* 504 */;
 import BadgeUtils from "BadgeUtils" /* 9872 */;
-import ConsentStore from "ConsentStore" /* 6841 */;
+import ConsentStore from "ConsentStore" /* 6842 */;
 
 require = fn;
 const Consents = fn(1071).Consents;

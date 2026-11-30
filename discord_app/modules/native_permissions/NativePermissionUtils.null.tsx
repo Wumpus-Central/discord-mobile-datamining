@@ -1,7 +1,7 @@
-// === Module 7874: requestPermissionCore ===
+// === Module 7875: requestPermissionCore ===
 
-// Module 7874 (requestPermissionCore)
-import NativePermissionBaseUtils2 from "NativePermissionBaseUtils" /* 7875 */;
+// Module 7875 (requestPermissionCore)
+import NativePermissionBaseUtils2 from "NativePermissionBaseUtils" /* 7876 */;
 import size from "module_2" /* 2 */;
 
 const NativePermissionBaseUtils = NativePermissionBaseUtils2.NativePermissionBaseUtils;

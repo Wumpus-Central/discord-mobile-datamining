@@ -3,9 +3,9 @@
 // Module 12475 (useNativeForumPostContent)
 import Constants from "Constants" /* 1071 */;
 import util from "util" /* 1112 */;
-import StickersUtils from "StickersUtils" /* 6779 */;
-import isSystemMessageDefault from "isSystemMessage" /* 6978 */;
-import createStyles from "createStyles" /* 5043 */;
+import StickersUtils from "StickersUtils" /* 6780 */;
+import isSystemMessageDefault from "isSystemMessage" /* 6979 */;
+import createStyles from "createStyles" /* 5044 */;
 import size from "module_2" /* 2 */;
 
 const MessageFlags = Constants.MessageFlags;

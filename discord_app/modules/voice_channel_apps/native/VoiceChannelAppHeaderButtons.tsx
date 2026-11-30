@@ -1,7 +1,7 @@
 // === Module 19509: VoiceChannelAppHeaderButtons ===
 
 // Module 19509 (VoiceChannelAppHeaderButtons)
-import _modDef4343 from "module_4343" /* 4343 */;
+import _modDef4344 from "module_4344" /* 4344 */;
 import _modDef10316 from "module_10316" /* 10316 */;
 import VoiceChannelAppActionCreators from "VoiceChannelAppActionCreators" /* 11519 */;
 import VoicePanelIconButtonDefault from "VoicePanelIconButton" /* 19445 */;
@@ -24,12 +24,12 @@ export default function VoiceChannelAppHeaderButtons(arg0) {
   id = channel.id;
   let tmp7Result = null;
   if (voiceChannelAppAvailable) {
-    const obj4 = { icon: importDefault(voiceChannelAppVisible ? 17448 : 7101), accessibilityLabel: null, onPress: null };
+    const obj4 = { icon: importDefault(voiceChannelAppVisible ? 17448 : 7102), accessibilityLabel: null, onPress: null };
     const intl = tmp(1112).intl;
     if (voiceChannelAppVisible) {
       let ZtYyOx = tmp(1112).t["3jrUBj"];
     } else {
-      ZtYyOx = _modDef4343.ZtYyOx;
+      ZtYyOx = _modDef4344.ZtYyOx;
     }
     obj4.accessibilityLabel = intl.string(ZtYyOx);
     obj4.onPress = function onPress() {
@@ -40,7 +40,7 @@ export default function VoiceChannelAppHeaderButtons(arg0) {
     if (voiceChannelAppOpen) {
       const obj5 = { icon: _modDef10316, accessibilityLabel: null, onPress: null };
       const intl2 = tmp(1112).intl;
-      obj5.accessibilityLabel = intl2.string(_modDef4343["D+wwh8"]);
+      obj5.accessibilityLabel = intl2.string(_modDef4344["D+wwh8"]);
       obj5.onPress = function onPress() {
         return VoiceChannelAppActionCreators.closeVoiceChannelApp(id);
       };

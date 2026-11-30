@@ -3,10 +3,10 @@
 // Module 19792 (JSWatchdogManager)
 import LoggerDefault from "Logger" /* 3 */;
 import DurationsDefault from "Durations" /* 1088 */;
-import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1256 */;
-import TTIAnalyticsUtils from "TTIAnalyticsUtils" /* 8250 */;
+import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1257 */;
+import TTIAnalyticsUtils from "TTIAnalyticsUtils" /* 8251 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
-import AutomaticLifecycleManager from "AutomaticLifecycleManager" /* 7475 */;
+import AutomaticLifecycleManager from "AutomaticLifecycleManager" /* 7476 */;
 
 require = fn;
 const Constants = fn(1071);
@@ -323,11 +323,11 @@ prototype["getCurrentSessionId"] = function getCurrentSessionId() {
                 const uuid = closure_129_0._cachedSession.uuid;
                 c3 = 3;
               }
-              obj2 = tmp2(8387);
+              obj2 = tmp2(8388);
             }
             dependencyMap = 1;
             c3 = 1;
-            const obj6 = { value: tmp2(6795).getSession(), done: false };
+            const obj6 = { value: tmp2(6796).getSession(), done: false };
             return obj6;
           }
         } else if (arg0 === 1) {

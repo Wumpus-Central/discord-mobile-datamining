@@ -2,7 +2,7 @@
 
 // Module 14113 (VideoDenyIcon)
 import nativeDefault from "native" /* 575 */;
-import BaseIconImage from "BaseIconImage" /* 5729 */;
+import BaseIconImage from "BaseIconImage" /* 5730 */;
 import _mod14114 from "module_14114" /* 14114 */;
 import noop from "module_19" /* 19 */;
 

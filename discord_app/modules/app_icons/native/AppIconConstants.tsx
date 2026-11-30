@@ -2,9 +2,9 @@
 
 // Module 9659 (AppIconConstants)
 import util from "util" /* 1112 */;
-import _modDef4663 from "module_4663" /* 4663 */;
-import AppIconTypes from "AppIconTypes" /* 5069 */;
-import HexagonCampaignUtils from "HexagonCampaignUtils" /* 5071 */;
+import _modDef4664 from "module_4664" /* 4664 */;
+import AppIconTypes from "AppIconTypes" /* 5070 */;
+import HexagonCampaignUtils from "HexagonCampaignUtils" /* 5072 */;
 import _modDef9660 from "module_9660" /* 9660 */;
 import _modDef9661 from "module_9661" /* 9661 */;
 import _modDef9662 from "module_9662" /* 9662 */;
@@ -31,7 +31,7 @@ import _modDef9682 from "module_9682" /* 9682 */;
 import _modDef9683 from "module_9683" /* 9683 */;
 import _modDef9684 from "module_9684" /* 9684 */;
 import _modDef9685 from "module_9685" /* 9685 */;
-import HexagonCampaignConstants from "HexagonCampaignConstants" /* 5068 */;
+import HexagonCampaignConstants from "HexagonCampaignConstants" /* 5069 */;
 import size from "module_2" /* 2 */;
 
 function getLimitedAlternateIcons() {
@@ -41,7 +41,7 @@ function getLimitedAlternateIcons() {
   } else {
     const obj2 = { id: AppIconTypes.LimitedTimeAppIconIds.HEXAGON, iconSource: _modDef9685, isPremium: HexagonCampaignUtils.isHexagonCampaignPerkPremiumOnly(constants.APP_ICON), expiresAt, name: null };
     const intl = util.intl;
-    obj2.name = intl.string(_modDef4663.JC4Pii);
+    obj2.name = intl.string(_modDef4664.JC4Pii);
     items1 = [obj2];
     const tmp2Result = HexagonCampaignUtils;
   }

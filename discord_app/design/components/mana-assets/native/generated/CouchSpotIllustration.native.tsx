@@ -1,7 +1,7 @@
 // === Module 10141: CouchSpotIllustration ===
 
 // Module 10141 (CouchSpotIllustration)
-import assetHelpers from "assetHelpers" /* 7261 */;
+import assetHelpers from "assetHelpers" /* 7262 */;
 import _modDef10142 from "module_10142" /* 10142 */;
 import _modDef10143 from "module_10143" /* 10143 */;
 import _modDef10144 from "module_10144" /* 10144 */;

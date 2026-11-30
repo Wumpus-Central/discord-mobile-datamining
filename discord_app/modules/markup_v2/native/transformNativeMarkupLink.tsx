@@ -1,10 +1,10 @@
 // === Module 14221: transformNativeMarkupLink ===
 
 // Module 14221 (transformNativeMarkupLink)
-import UnicodeSanitizationUtils from "UnicodeSanitizationUtils" /* 5788 */;
-import MarkupTypes from "MarkupTypes" /* 6120 */;
-import MarkupChannelMentionRule from "MarkupChannelMentionRule" /* 7080 */;
-import MarkupAttachmentLinkRule from "MarkupAttachmentLinkRule" /* 7083 */;
+import UnicodeSanitizationUtils from "UnicodeSanitizationUtils" /* 5789 */;
+import MarkupTypes from "MarkupTypes" /* 6121 */;
+import MarkupChannelMentionRule from "MarkupChannelMentionRule" /* 7081 */;
+import MarkupAttachmentLinkRule from "MarkupAttachmentLinkRule" /* 7084 */;
 import transformNativeMarkupMention from "transformNativeMarkupMention" /* 14219 */;
 import ChannelLinkUrls from "ChannelLinkUrls" /* 14222 */;
 import size from "module_2" /* 2 */;

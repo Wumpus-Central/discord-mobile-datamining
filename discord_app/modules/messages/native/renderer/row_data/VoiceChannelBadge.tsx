@@ -3,13 +3,13 @@
 // Module 14487 (VoiceChannelBadge)
 import _mod17 from "module_17" /* 17 */;
 import Constants from "Constants" /* 1071 */;
-import shouldAgeVerifyForAgeGate from "shouldAgeVerifyForAgeGate" /* 6824 */;
-import AgeGateUtils from "AgeGateUtils" /* 6833 */;
-import utils_ChannelUtils from "utils/ChannelUtils" /* 7096 */;
+import shouldAgeVerifyForAgeGate from "shouldAgeVerifyForAgeGate" /* 6825 */;
+import AgeGateUtils from "AgeGateUtils" /* 6834 */;
+import utils_ChannelUtils from "utils/ChannelUtils" /* 7097 */;
 import VoiceChannelBadgeExperiment from "VoiceChannelBadgeExperiment" /* 14488 */;
-import ChannelStore from "ChannelStore" /* 4892 */;
-import PermissionStore from "PermissionStore" /* 4975 */;
-import VoiceStateStore from "VoiceStateStore" /* 5691 */;
+import ChannelStore from "ChannelStore" /* 4893 */;
+import PermissionStore from "PermissionStore" /* 4976 */;
+import VoiceStateStore from "VoiceStateStore" /* 5692 */;
 import size from "module_2" /* 2 */;
 
 const Image = _mod17.Image;

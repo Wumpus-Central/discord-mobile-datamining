@@ -2,7 +2,7 @@
 
 // Module 9782 (NatureIcon)
 import nativeDefault from "native" /* 575 */;
-import BaseIconImage from "BaseIconImage" /* 5729 */;
+import BaseIconImage from "BaseIconImage" /* 5730 */;
 import _mod9783 from "module_9783" /* 9783 */;
 import noop from "module_19" /* 19 */;
 

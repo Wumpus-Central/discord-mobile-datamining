@@ -2,10 +2,10 @@
 
 // Module 11423 (IconUploader)
 import util from "util" /* 1112 */;
-import AvatarUtils from "AvatarUtils" /* 1413 */;
-import FastImageDefault from "FastImage" /* 5730 */;
-import Pressables from "Pressables" /* 6152 */;
-import GuildIcon from "GuildIcon" /* 7052 */;
+import AvatarUtils from "AvatarUtils" /* 1414 */;
+import FastImageDefault from "FastImage" /* 5731 */;
+import Pressables from "Pressables" /* 6153 */;
+import GuildIcon from "GuildIcon" /* 7053 */;
 import _modDef11424 from "module_11424" /* 11424 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import noop from "module_19" /* 19 */;
@@ -17,7 +17,7 @@ const View = fn(17).View;
 const UPLOAD_MEDIUM_SIZE = fn(1071).UPLOAD_MEDIUM_SIZE;
 const jsxProd = fn(21);
 ({ jsx: metroImportDefault, Fragment: closure_8, jsxs: closure_9 } = jsxProd);
-const createStyles = fn(5043);
+const createStyles = fn(5044);
 let closure_10 = createStyles.createStyles({ uploadIcon: { position: "absolute", right: -7, top: -7 }, avatar: { height: 64, width: 64, borderRadius: 32 } });
 const size = fn(2);
 const result = size.fileFinishedImporting("components_native/common/IconUploader.tsx");

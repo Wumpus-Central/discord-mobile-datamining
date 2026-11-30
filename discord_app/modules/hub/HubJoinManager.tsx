@@ -2,9 +2,9 @@
 
 // Module 13786 (HubJoinManager)
 import DispatcherDefault from "Dispatcher" /* 572 */;
-import transitionToGuild from "transitionToGuild" /* 8601 */;
-import GuildStore from "GuildStore" /* 4914 */;
-import LifecycleManager from "LifecycleManager" /* 2122 */;
+import transitionToGuild from "transitionToGuild" /* 8602 */;
+import GuildStore from "GuildStore" /* 4915 */;
+import LifecycleManager from "LifecycleManager" /* 2123 */;
 
 require = fn;
 const GuildFeatures = fn(1071).GuildFeatures;

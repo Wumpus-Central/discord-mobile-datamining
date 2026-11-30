@@ -1,9 +1,9 @@
 // === Module 18957: SearchScreenSearchBar ===
 
 // Module 18957 (SearchScreenSearchBar)
-import KeyboardManagerUtils from "KeyboardManagerUtils" /* 2019 */;
-import mergeProps from "mergeProps" /* 5210 */;
-import useKeyboardIsOpen from "useKeyboardIsOpen" /* 7298 */;
+import KeyboardManagerUtils from "KeyboardManagerUtils" /* 2020 */;
+import mergeProps from "mergeProps" /* 5211 */;
+import useKeyboardIsOpen from "useKeyboardIsOpen" /* 7299 */;
 import layout_SearchBarDefault from "layout/SearchBar" /* 18958 */;
 import SearchFilterSuggestionsDefault from "SearchFilterSuggestions" /* 18960 */;
 import SearchFilterButtonDefault from "SearchFilterButton" /* 18965 */;
@@ -13,7 +13,7 @@ require = fn;
 const View = fn(17).View;
 const jsxProd = fn(21);
 ({ jsx: hasOwnProperty, jsxs: closure_6 } = jsxProd);
-const createStyles = fn(5043);
+const createStyles = fn(5044);
 let closure_7 = createStyles.createStyles({ header: { flexDirection: "row", alignItems: "center", paddingLeft: 16, zIndex: 10 }, headerWithBackButton: { paddingLeft: 0 }, headerSearch: { flex: 1, flexGrow: 1 }, headerControlsRight: { paddingRight: 16, paddingLeft: 12 }, suggestionsAnchor: { height: 0 }, suggestions: { position: "absolute", left: 0, right: -50, top: 8 }, suggestionsWithBackButton: { left: -28 } });
 const size = fn(2);
 let result = size.fileFinishedImporting("modules/search/native/components/layout/SearchScreenSearchBar.tsx");

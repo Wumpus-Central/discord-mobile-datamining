@@ -2,12 +2,12 @@
 
 // Module 13852 (QuestOrbsRewardModal)
 import nativeDefault from "native" /* 575 */;
-import useWindowDimensionsDefault from "useWindowDimensions" /* 1495 */;
-import useSafeAreaInsetsDefault from "useSafeAreaInsets" /* 1629 */;
-import NativeImageManagerModuleDefault from "NativeImageManagerModule" /* 2024 */;
-import FastImageDefault from "FastImage" /* 5730 */;
-import ModalActionCreatorsDefault from "ModalActionCreators" /* 6130 */;
-import XSmallIcon from "XSmallIcon" /* 7247 */;
+import useWindowDimensionsDefault from "useWindowDimensions" /* 1496 */;
+import useSafeAreaInsetsDefault from "useSafeAreaInsets" /* 1630 */;
+import NativeImageManagerModuleDefault from "NativeImageManagerModule" /* 2025 */;
+import FastImageDefault from "FastImage" /* 5731 */;
+import ModalActionCreatorsDefault from "ModalActionCreators" /* 6131 */;
+import XSmallIcon from "XSmallIcon" /* 7248 */;
 import OrbsIcon from "OrbsIcon" /* 9466 */;
 import _modDef13853 from "module_13853" /* 13853 */;
 import _modDef13854 from "module_13854" /* 13854 */;
@@ -15,9 +15,9 @@ import _modDef13855 from "module_13855" /* 13855 */;
 import _slicedToArray from "module_32" /* 32 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import noop from "module_19" /* 19 */;
-import AccessibilityStore from "AccessibilityStore" /* 5044 */;
-import UserStore from "UserStore" /* 1387 */;
-import AppStateStore from "AppStateStore" /* 2119 */;
+import AccessibilityStore from "AccessibilityStore" /* 5045 */;
+import UserStore from "UserStore" /* 1388 */;
+import AppStateStore from "AppStateStore" /* 2120 */;
 
 const require = globalThis.__r;
 
@@ -50,7 +50,7 @@ function CancelButton(alignEnd) {
   const intl = require("util").intl;
   obj.accessibilityLabel = intl.string(require("util").t.cpT0Cq);
   obj.style = flag ? tmp.closeButtonWide : tmp.closeButton;
-  return closure_14(require("module_7198").HeaderBackButton, obj);
+  return closure_14(require("module_7199").HeaderBackButton, obj);
 }
 function StaticOrb() {
   const obj = { style: { width: "100%", height: "100%" }, children: null };
@@ -130,19 +130,19 @@ function AnimatedOrbContainer(isAppActive) {
 }
 get_ActivityIndicator = fn(17);
 ({ ActivityIndicator: closure_6, StyleSheet: metroImportDefault, View: closure_8 } = get_ActivityIndicator);
-const QuestConstants = fn(6871);
+const QuestConstants = fn(6872);
 ({ DEFAULT_PORTRAIT_ASPECT_RATIO: closure_12, RewardFilterTypes: map1 } = QuestConstants);
 const jsxProd = fn(21);
 ({ jsx: closure_14, Fragment: closure_15, jsxs: closure_16 } = jsxProd);
 const QuestOrbsRewardModal = "QuestOrbsRewardModal";
-let createStyles = fn(5043);
+let createStyles = fn(5044);
 let obj = { closeButton: { alignSelf: "flex-start", marginHorizontal: nativeDefault.space.PX_16, zIndex: 999 }, closeButtonWide: null, closeButtonIcon: null };
 let obj3 = { alignSelf: "flex-start", marginHorizontal: nativeDefault.space.PX_16, zIndex: 999 };
 obj.closeButtonWide = { alignSelf: "flex-end", marginTop: nativeDefault.space.PX_16, marginRight: nativeDefault.space.PX_16, zIndex: 999 };
 let obj4 = { alignSelf: "flex-end", marginTop: nativeDefault.space.PX_16, marginRight: nativeDefault.space.PX_16, zIndex: 999 };
 obj.closeButtonIcon = { tintColor: nativeDefault.colors.WHITE };
 let closure_18 = createStyles.createStyles(obj);
-createStyles = fn(5043);
+createStyles = fn(5044);
 let closure_19 = createStyles.createStyles(() => {
   const obj = { root: { flex: 1, backgroundColor: nativeDefault.colors.BACKGROUND_BASE_LOW }, background: metroImportDefault.absoluteFillObject, loading: null, header: null, main: null, content: null, mainColumn: null, centeredLockup: null, animation: null, animationInLockup: null, body: null, bodyInLockup: null, title: null, buttonsContainer: null };
   const obj2 = { flex: 1, backgroundColor: nativeDefault.colors.BACKGROUND_BASE_LOW };
@@ -166,7 +166,7 @@ let closure_19 = createStyles.createStyles(() => {
   obj.buttonsContainer = { padding: nativeDefault.space.PX_24, gap: nativeDefault.space.PX_16 };
   return obj;
 });
-createStyles = fn(5043);
+createStyles = fn(5044);
 let obj6 = { orbsIcon: null, spacer: { width: 2 } };
 let obj9 = { transform: null };
 let items = [{ translateY: 3 }];
@@ -193,7 +193,7 @@ let closure_24 = noop.memo(function AnimatedOrb(animate) {
   }
   return gesture(React5, { style, renderToHardwareTextureAndroid: true, needsOffscreenAlphaCompositing: true, children: gesture(closure_23, { uri, onLoad, animate: flag }) });
 });
-createStyles = fn(5043);
+createStyles = fn(5044);
 let closure_25 = createStyles.createStyles({ animatedOrb: { position: "absolute", height: "130%", width: "130%", left: "-15%", top: "-15%", pointerEvents: "none" } });
 let size = fn(2);
 let result = size.fileFinishedImporting("modules/quests/native/QuestOrbsRewardModal.native.tsx");
@@ -303,7 +303,7 @@ export default function QuestOrbsRewardModal(quest) {
     }
     const obj18 = { count: num2 };
     obj17.children = intl.format(tmp5(1112).t.FIilK5, obj18);
-    const items9 = [closure_14(tmp5(5634).Heading, obj17), ];
+    const items9 = [closure_14(tmp5(5635).Heading, obj17), ];
     let obj19 = { variant: "body-md/normal", color: "text-overlay-light", style: tmp.title, children: null };
     if (num == null) {
       num = 0;
@@ -332,14 +332,14 @@ export default function QuestOrbsRewardModal(quest) {
       formatResult = intl2.format(tmp5(1112).t.rKHvlX, obj21);
     }
     obj19.children = formatResult;
-    obj19 = closure_14(tmp5(5634).Text, obj19);
+    obj19 = closure_14(tmp5(5635).Text, obj19);
     items9[1] = obj19;
     obj16.children = items9;
     items8[1] = closure_16(closure_8, obj16);
     obj13.children = items8;
     items7[1] = closure_16(closure_8, obj13);
     const obj22 = { style: tmp.buttonsContainer, children: null };
-    items8 = tmp5(5641).Button;
+    items8 = tmp5(5642).Button;
     const obj23 = { onPress: string, variant: "primary-overlay", size: "lg", text: null };
     obj16 = tmp5(1112).intl;
     string = obj16.string;
@@ -353,7 +353,7 @@ export default function QuestOrbsRewardModal(quest) {
     obj11 = closure_16(closure_8, obj11);
     items5[1] = obj11;
     rect.children = items5;
-    closure_16(tmp5(7480).SafeAreaPaddingView, rect);
+    closure_16(tmp5(7481).SafeAreaPaddingView, rect);
   }
   const obj5 = num(504);
   const obj8 = { style: tmp.background, onReady: callback };

@@ -5,8 +5,8 @@ import useVoiceStateForRemoteSessionDefault from "useVoiceStateForRemoteSession"
 import getConsoleIconDefault from "getConsoleIcon" /* 14328 */;
 import useShouldDisplayCancelConsoleTransferDefault from "useShouldDisplayCancelConsoleTransfer" /* 19579 */;
 import getConsoleColorDefault from "getConsoleColor" /* 19581 */;
-import GameConsoleStore from "GameConsoleStore" /* 5852 */;
-import SessionsStore from "SessionsStore" /* 5853 */;
+import GameConsoleStore from "GameConsoleStore" /* 5853 */;
+import SessionsStore from "SessionsStore" /* 5854 */;
 
 const require = globalThis.__r;
 

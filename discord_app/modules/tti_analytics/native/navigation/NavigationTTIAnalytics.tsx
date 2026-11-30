@@ -3,7 +3,7 @@
 // Module 12576 (NavigationTTIAnalytics)
 import LoggerDefault from "Logger" /* 3 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
-import DeveloperOptionsStore from "DeveloperOptionsStore" /* 1361 */;
+import DeveloperOptionsStore from "DeveloperOptionsStore" /* 1362 */;
 
 let obj = new LoggerDefault("NavTTIAnalytics");
 obj.enableNativeLogger(true);

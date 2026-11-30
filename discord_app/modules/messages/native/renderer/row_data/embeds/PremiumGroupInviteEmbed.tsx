@@ -3,12 +3,12 @@
 // Module 14437 (PremiumGroupInviteEmbed)
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1112 */;
-import _modDef3691 from "module_3691" /* 3691 */;
-import createStyles from "createStyles" /* 5043 */;
+import _modDef3692 from "module_3692" /* 3692 */;
+import createStyles from "createStyles" /* 5044 */;
 import renderer_EmbedUtils from "renderer/EmbedUtils" /* 8822 */;
 import PremiumGroupUtils from "PremiumGroupUtils" /* 9700 */;
 import _modDef14438 from "module_14438" /* 14438 */;
-import PremiumGroupConstants from "PremiumGroupConstants" /* 2187 */;
+import PremiumGroupConstants from "PremiumGroupConstants" /* 2188 */;
 import size from "module_2" /* 2 */;
 
 ({ HELP_CENTER_LINK: c3, PremiumGroupInviteState: closure_4 } = PremiumGroupConstants);
@@ -31,7 +31,7 @@ export function createPremiumGroupInviteEmbed(message, theme, id, channel) {
       obj.learnMoreLinkOnClick = obj5;
       const obj8 = { headerText: header, headerColor: headerTextColor, backgroundColor, borderColor: backgroundColor, headerImageUrl: assetUriForEmbed, betaPillText: null, betaPillTextColor: null, betaPillBackgroundColor: null, bodyText: null, bodyTextColor: null, learnMoreLink: null };
       const intl2 = util.intl;
-      const formatToPartsResult = intl.formatToParts(_modDef3691["9VTnfI"], obj);
+      const formatToPartsResult = intl.formatToParts(_modDef3692["9VTnfI"], obj);
       obj8.betaPillText = intl2.string(util.t.oW0eUd).toUpperCase();
       obj8.betaPillTextColor = betaPillTextColor;
       obj8.betaPillBackgroundColor = betaPillBackgroundColor;

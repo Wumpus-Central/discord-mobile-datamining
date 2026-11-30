@@ -1,7 +1,7 @@
 // === Module 11843: SafetyBookletSpotIllustration ===
 
 // Module 11843 (SafetyBookletSpotIllustration)
-import assetHelpers from "assetHelpers" /* 7261 */;
+import assetHelpers from "assetHelpers" /* 7262 */;
 import _modDef11844 from "module_11844" /* 11844 */;
 import _modDef11845 from "module_11845" /* 11845 */;
 import _modDef11846 from "module_11846" /* 11846 */;

@@ -2,14 +2,14 @@
 
 // Module 19649 (captcha/CaptchaUtils)
 import initialize from "initialize" /* 504 */;
-import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5257 */;
-import SharedCaptchaUtils from "SharedCaptchaUtils" /* 5809 */;
-import ActionSheetStore from "ActionSheetStore" /* 5258 */;
+import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5258 */;
+import SharedCaptchaUtils from "SharedCaptchaUtils" /* 5810 */;
+import ActionSheetStore from "ActionSheetStore" /* 5259 */;
 
 const require = globalThis.__r;
 
 require = fn;
-const CAPTCHA_MODAL_KEY = fn(5817).CAPTCHA_MODAL_KEY;
+const CAPTCHA_MODAL_KEY = fn(5818).CAPTCHA_MODAL_KEY;
 const size = fn(2);
 const result = size.fileFinishedImporting("modules/captcha/CaptchaUtils.native.tsx");
 

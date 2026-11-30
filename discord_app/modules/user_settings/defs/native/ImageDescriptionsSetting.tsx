@@ -2,9 +2,9 @@
 
 // Module 17090 (ImageDescriptionsSetting)
 import util from "util" /* 1112 */;
-import UserSettings from "UserSettings" /* 4868 */;
+import UserSettings from "UserSettings" /* 4869 */;
 import UserSettingsText from "UserSettingsText" /* 17091 */;
-import UnsyncedUserSettingsStore from "UnsyncedUserSettingsStore" /* 1193 */;
+import UnsyncedUserSettingsStore from "UnsyncedUserSettingsStore" /* 1194 */;
 
 require = fn;
 function onImageDescriptionSettingValueChange(viewImageDescriptions) {

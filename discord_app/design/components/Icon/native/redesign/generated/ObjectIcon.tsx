@@ -2,7 +2,7 @@
 
 // Module 9788 (ObjectIcon)
 import nativeDefault from "native" /* 575 */;
-import BaseIconImage from "BaseIconImage" /* 5729 */;
+import BaseIconImage from "BaseIconImage" /* 5730 */;
 import _mod9789 from "module_9789" /* 9789 */;
 import noop from "module_19" /* 19 */;
 

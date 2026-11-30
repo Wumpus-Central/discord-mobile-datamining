@@ -2,20 +2,20 @@
 
 // Module 17945 (GuildActionRows)
 import nativeDefault from "native" /* 575 */;
-import asyncRequireImpl from "asyncRequireImpl" /* 2120 */;
-import ModalActionCreatorsDefault from "ModalActionCreators" /* 6130 */;
-import ChannelListState from "ChannelListState" /* 8287 */;
+import asyncRequireImpl from "asyncRequireImpl" /* 2121 */;
+import ModalActionCreatorsDefault from "ModalActionCreators" /* 6131 */;
+import ChannelListState from "ChannelListState" /* 8288 */;
 import noop from "module_19" /* 19 */;
-import NewChannelsStore from "NewChannelsStore" /* 8291 */;
-import ReadStateStore from "ReadStateStore" /* 6932 */;
+import NewChannelsStore from "NewChannelsStore" /* 8292 */;
+import ReadStateStore from "ReadStateStore" /* 6933 */;
 
 require = fn;
 const View = fn(17).View;
-let closure_7 = fn(7452).CHANNELS_AND_ROLES_MODAL_KEY;
-const ReadStateTypes = fn(6168).ReadStateTypes;
+let closure_7 = fn(7453).CHANNELS_AND_ROLES_MODAL_KEY;
+const ReadStateTypes = fn(6169).ReadStateTypes;
 const jsx = fn(21).jsx;
-const createStyles = fn(5043);
-let obj2 = { container: { marginVertical: fn(6123).CHANNEL_MARGIN_VERTICAL, marginHorizontal: 8, borderRadius: nativeDefault.radii.md }, channelInfoContainer: { paddingStart: 4 } };
+const createStyles = fn(5044);
+let obj2 = { container: { marginVertical: fn(6124).CHANNEL_MARGIN_VERTICAL, marginHorizontal: 8, borderRadius: nativeDefault.radii.md }, channelInfoContainer: { paddingStart: 4 } };
 let closure_10 = createStyles.createStyles(obj2);
 const size = fn(2);
 let result = size.fileFinishedImporting("modules/guild_sidebar/native/GuildActionRows.tsx");
@@ -27,8 +27,8 @@ export function GuildRolesAndChannelsRow(guild) {
   const tmp = closure_10();
   const tmp4 = id(12039)(guild);
   id = guild.id;
-  const result = guild(5075).useIsDismissibleContentDismissed_UNSAFE(guild(4876).DismissibleContent.CHANNEL_BROWSER_NEW_BADGE_NUX);
-  const obj = guild(5075);
+  const result = guild(5076).useIsDismissibleContentDismissed_UNSAFE(guild(4877).DismissibleContent.CHANNEL_BROWSER_NEW_BADGE_NUX);
+  const obj = guild(5076);
   const tmp2 = id;
   items = [ReadStateStore];
   const stateFromStores = guild(563).useStateFromStores(items, () => ReadStateStore.hasUnread(guild.id, ReadStateTypes.GUILD_ONBOARDING_QUESTION));

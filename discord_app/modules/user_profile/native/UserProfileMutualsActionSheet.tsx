@@ -2,19 +2,19 @@
 
 // Module 13614 (UserProfileMutualsActionSheet)
 import nativeDefault from "native" /* 575 */;
-import native from "native" /* 1186 */;
-import Text_Text from "Text/Text" /* 5634 */;
-import TableRow from "TableRow" /* 6144 */;
-import NicknameUtilsDefault from "NicknameUtils" /* 6807 */;
-import GuildIcon from "GuildIcon" /* 7052 */;
-import useMeasuredLayoutDefault from "useMeasuredLayout" /* 8487 */;
+import native from "native" /* 1187 */;
+import Text_Text from "Text/Text" /* 5635 */;
+import TableRow from "TableRow" /* 6145 */;
+import NicknameUtilsDefault from "NicknameUtils" /* 6808 */;
+import GuildIcon from "GuildIcon" /* 7053 */;
+import useMeasuredLayoutDefault from "useMeasuredLayout" /* 8488 */;
 import UserProfileStackedActionSheetDefault from "UserProfileStackedActionSheet" /* 9808 */;
 import ActivityStatusDefault from "ActivityStatus" /* 11365 */;
 import useUserProfileMutualsDefault from "useUserProfileMutuals" /* 13608 */;
 import getMutualGuildsLabelDefault from "getMutualGuildsLabel" /* 13609 */;
 import getMutualFriendsLabelDefault from "getMutualFriendsLabel" /* 13615 */;
 import noop from "module_19" /* 19 */;
-import PresenceStore from "PresenceStore" /* 6014 */;
+import PresenceStore from "PresenceStore" /* 6015 */;
 
 require = fn;
 function MutualFriendRow(mutualFriend) {
@@ -22,20 +22,20 @@ function MutualFriendRow(mutualFriend) {
   const guildId = mutualFriend.guildId;
   ({ onPress, start, end } = mutualFriend);
   const tmp = closure_9();
-  const avatarDecoration = user(6944).useAvatarDecoration(user);
-  const obj = user(6944);
+  const avatarDecoration = user(6945).useAvatarDecoration(user);
+  const obj = user(6945);
   items = [PresenceStore];
   const stateFromStoresObject = user(504).useStateFromStoresObject(items, () => ({ status: PresenceStore.getStatus(user.id), isMobileOnline: PresenceStore.isMobileOnline(user.id), isVROnline: PresenceStore.isVROnline(user.id) }));
   ({ status, isMobileOnline, isVROnline } = stateFromStoresObject);
   const obj3 = { onPress, icon: null, label: null, subLabel: null, start: null, end: null };
   const obj2 = user(504);
-  obj3.icon = closure_7(user(1186).Avatar, { user, size: user(1186).AvatarSizes.REFRESH_MEDIUM_32, avatarDecoration, status, guildId, isMobileOnline, isVROnline, autoStatusCutout: true });
-  const obj4 = { user, size: user(1186).AvatarSizes.REFRESH_MEDIUM_32, avatarDecoration, status, guildId, isMobileOnline, isVROnline, autoStatusCutout: true };
+  obj3.icon = closure_7(user(1187).Avatar, { user, size: user(1187).AvatarSizes.REFRESH_MEDIUM_32, avatarDecoration, status, guildId, isMobileOnline, isVROnline, autoStatusCutout: true });
+  const obj4 = { user, size: user(1187).AvatarSizes.REFRESH_MEDIUM_32, avatarDecoration, status, guildId, isMobileOnline, isVROnline, autoStatusCutout: true };
   obj3.label = NicknameUtilsDefault.getName(guildId, undefined, user);
   obj3.subLabel = closure_7(ActivityStatusDefault, { userId: user.id, guildId, textStyle: tmp.activityStatusText });
   obj3.start = start;
   obj3.end = end;
-  return closure_7(user(6144).TableRow, obj3, user.id);
+  return closure_7(user(6145).TableRow, obj3, user.id);
 }
 class MutualGuildRow {
   constructor(arg0) {
@@ -89,10 +89,10 @@ class MutualGuildRow {
 }
 get_ActivityIndicator = fn(17);
 ({ View: c3, ActivityIndicator: closure_4 } = get_ActivityIndicator);
-const UserProfileSections = fn(6137).UserProfileSections;
+const UserProfileSections = fn(6138).UserProfileSections;
 const jsxProd = fn(21);
 ({ jsx: metroImportDefault, jsxs: closure_8 } = jsxProd);
-const createStyles = fn(5043);
+const createStyles = fn(5044);
 let obj2 = { container: { flex: 1, gap: 20, paddingTop: nativeDefault.space.PX_8 }, loadingState: null, emptyState: null, activityStatusText: null, mutualGuildSubLabel: null };
 let obj3 = { flex: 1, gap: 20, paddingTop: nativeDefault.space.PX_8 };
 obj2.loadingState = { paddingTop: nativeDefault.space.PX_8, alignItems: "center" };
@@ -125,7 +125,7 @@ export default function UserProfileMutualsActionSheet(user) {
   }
   obj2.defaultIndex = num2;
   length = undefined;
-  const obj = user(8617);
+  const obj = user(8618);
   if (mutualFriends != null) {
     length = mutualFriends.length;
   }

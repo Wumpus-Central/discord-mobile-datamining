@@ -3,9 +3,9 @@
 // Module 14282 (YouScreenNavIcon)
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1112 */;
-import mergeProps from "mergeProps" /* 5210 */;
-import Text_Text from "Text/Text" /* 5634 */;
-import native from "native" /* 8490 */;
+import mergeProps from "mergeProps" /* 5211 */;
+import Text_Text from "Text/Text" /* 5635 */;
+import native from "native" /* 8491 */;
 import ClipViewDefault from "ClipView" /* 9421 */;
 import YouScreenNavIconMeasurer from "YouScreenNavIconMeasurer" /* 14284 */;
 import noop from "module_19" /* 19 */;
@@ -19,7 +19,7 @@ const padding = (nativeDefault.space.PX_32 - md) / 2;
 const TEXT_DEFAULT = nativeDefault.colors.TEXT_DEFAULT;
 const point = { shape: fn(9421).CutoutShape.Circle, x: md - 8 - 4, y: -4, size: 16 };
 let items = [point];
-const createStyles = fn(5043);
+const createStyles = fn(5044);
 let closure_9 = createStyles.createStyles((width) => {
   const obj = { borderRadius: nativeDefault.modules.button.BORDER_RADIUS, width, minWidth: nativeDefault.space.PX_48, maxWidth: nativeDefault.space.PX_80, flexShrink: null, flexDirection: "column", alignItems: "center", padding: null };
   let num = 1;

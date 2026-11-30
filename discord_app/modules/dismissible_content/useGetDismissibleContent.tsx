@@ -1,18 +1,18 @@
 // === Module 9563: useGetDismissibleContent ===
 
 // Module 9563 (useGetDismissibleContent)
-import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1256 */;
-import Uint8ArrayUtils from "Uint8ArrayUtils" /* 4875 */;
-import dismissible_content from "dismissible_content" /* 4876 */;
-import DismissibleContentUtils from "DismissibleContentUtils" /* 4877 */;
+import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1257 */;
+import Uint8ArrayUtils from "Uint8ArrayUtils" /* 4876 */;
+import dismissible_content from "dismissible_content" /* 4877 */;
+import DismissibleContentUtils from "DismissibleContentUtils" /* 4878 */;
 import DismissibleContentAvailability from "DismissibleContentAvailability" /* 9566 */;
 import markScopedDismissibleContentAsDismissed from "markScopedDismissibleContentAsDismissed" /* 9567 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
-import UserSettingsProtoStore from "UserSettingsProtoStore" /* 1231 */;
-import SelectedGuildStore from "SelectedGuildStore" /* 5076 */;
-import DismissibleContentFrameworkStore from "DismissibleContentFrameworkStore" /* 4879 */;
-import DismissibleContentShownStateStore from "DismissibleContentShownStateStore" /* 4884 */;
+import UserSettingsProtoStore from "UserSettingsProtoStore" /* 1232 */;
+import SelectedGuildStore from "SelectedGuildStore" /* 5077 */;
+import DismissibleContentFrameworkStore from "DismissibleContentFrameworkStore" /* 4880 */;
+import DismissibleContentShownStateStore from "DismissibleContentShownStateStore" /* 4885 */;
 
 const require = globalThis.__r;
 
@@ -167,8 +167,8 @@ function useScopedDismissibleContentSelection(items1, groupName, deduplicateImpr
   closure_130_7 = tmp13;
   let result = null != content;
   if (result) {
-    result = tmp(4877).isDismissibleContentBlockedByOverlay(content, first, tmp13);
-    const tmpResult9 = tmp(4877);
+    result = tmp(4878).isDismissibleContentBlockedByOverlay(content, first, tmp13);
+    const tmpResult9 = tmp(4878);
   }
   const tmpResult8 = require("OverlayTrackingUtils");
   const items5 = [DismissibleContentFrameworkStore];
@@ -240,7 +240,7 @@ function useScopedDismissibleContentSelection(items1, groupName, deduplicateImpr
     }, items7)
   };
 }
-const removeCandidateContent = fn(4884).removeCandidateContent;
+const removeCandidateContent = fn(4885).removeCandidateContent;
 const AnalyticEvents = fn(1071).AnalyticEvents;
 const UserSettingsTypes = fn(1081).UserSettingsTypes;
 let closure_12 = {};

@@ -2,7 +2,7 @@
 
 // Module 11386 (CrownIcon)
 import nativeDefault from "native" /* 575 */;
-import BaseIconImage from "BaseIconImage" /* 5729 */;
+import BaseIconImage from "BaseIconImage" /* 5730 */;
 import _mod11387 from "module_11387" /* 11387 */;
 import noop from "module_19" /* 19 */;
 

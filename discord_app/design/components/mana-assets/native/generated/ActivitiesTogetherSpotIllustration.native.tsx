@@ -1,7 +1,7 @@
 // === Module 17796: ActivitiesTogetherSpotIllustration ===
 
 // Module 17796 (ActivitiesTogetherSpotIllustration)
-import assetHelpers from "assetHelpers" /* 7261 */;
+import assetHelpers from "assetHelpers" /* 7262 */;
 import _modDef17797 from "module_17797" /* 17797 */;
 import _modDef17798 from "module_17798" /* 17798 */;
 import _modDef17799 from "module_17799" /* 17799 */;

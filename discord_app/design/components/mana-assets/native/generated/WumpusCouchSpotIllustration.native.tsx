@@ -1,7 +1,7 @@
 // === Module 16717: WumpusCouchSpotIllustration ===
 
 // Module 16717 (WumpusCouchSpotIllustration)
-import assetHelpers from "assetHelpers" /* 7261 */;
+import assetHelpers from "assetHelpers" /* 7262 */;
 import _modDef16718 from "module_16718" /* 16718 */;
 import _modDef16719 from "module_16719" /* 16719 */;
 import _modDef16720 from "module_16720" /* 16720 */;

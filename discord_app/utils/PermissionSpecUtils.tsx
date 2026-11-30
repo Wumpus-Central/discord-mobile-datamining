@@ -2,18 +2,18 @@
 
 // Module 18817 (PermissionSpecUtils)
 import util from "util" /* 1112 */;
-import HelpdeskUtilsDefault from "HelpdeskUtils" /* 2188 */;
-import ChannelRecord from "ChannelRecord" /* 4896 */;
-import SoundmojiRenderingExperiment from "SoundmojiRenderingExperiment" /* 7086 */;
-import useIsCreatorMonetizationEnabledGuild from "useIsCreatorMonetizationEnabledGuild" /* 7608 */;
-import GuildOfficialMessagesExperimentDefault from "GuildOfficialMessagesExperiment" /* 7627 */;
-import ChannelPermissionsConstants from "ChannelPermissionsConstants" /* 7842 */;
-import Tracking from "Tracking" /* 8116 */;
-import GuildSettingsActionCreatorsDefault from "GuildSettingsActionCreators" /* 8574 */;
+import HelpdeskUtilsDefault from "HelpdeskUtils" /* 2189 */;
+import ChannelRecord from "ChannelRecord" /* 4897 */;
+import SoundmojiRenderingExperiment from "SoundmojiRenderingExperiment" /* 7087 */;
+import useIsCreatorMonetizationEnabledGuild from "useIsCreatorMonetizationEnabledGuild" /* 7609 */;
+import GuildOfficialMessagesExperimentDefault from "GuildOfficialMessagesExperiment" /* 7628 */;
+import ChannelPermissionsConstants from "ChannelPermissionsConstants" /* 7843 */;
+import Tracking from "Tracking" /* 8117 */;
+import GuildSettingsActionCreatorsDefault from "GuildSettingsActionCreators" /* 8575 */;
 import useGuildEligibleForStageChannels from "useGuildEligibleForStageChannels" /* 18818 */;
 import HangoutWindowExperiment from "HangoutWindowExperiment" /* 18819 */;
 import permissions_PermissionUtilsAll from "permissions/PermissionUtils" /* 18821 */;
-import GuildStore from "GuildStore" /* 4914 */;
+import GuildStore from "GuildStore" /* 4915 */;
 import Constants from "Constants" /* 1071 */;
 import size from "module_2" /* 2 */;
 
@@ -60,14 +60,14 @@ export default {
     const tmp3 = closure_11(stateFromStores, arg2, obj);
     const tmp4 = set;
     let channelEventsSection = dependencyMap;
-    const VoiceInThreadsExperiment = set(7628).VoiceInThreadsExperiment;
+    const VoiceInThreadsExperiment = set(7629).VoiceInThreadsExperiment;
     let enabled = VoiceInThreadsExperiment.getCurrentConfig({ guildId: guild_id, location: "3ad37d_1" }).enabled;
     if (enabled) {
       enabled = set.has(stateFromStores.type);
     }
     let obj2 = { guildId: guild_id, location: "3ad37d_1" };
-    const tmp4Result = tmp4(6811);
-    const isStageVideoEnabledResult = tmp4(6811).isStageVideoEnabled(guild_id);
+    const tmp4Result = tmp4(6812);
+    const isStageVideoEnabledResult = tmp4(6812).isStageVideoEnabled(guild_id);
     let result = tmp4(18820).canCurrentUserManageMessageFilters(guild_id);
     const isMediaChannelResult = stateFromStores.isMediaChannel();
     importDefault = isMediaChannelResult;

@@ -2,7 +2,7 @@
 
 // Module 11509 (ChannelNotificationIcon)
 import nativeDefault from "native" /* 575 */;
-import BaseIconImage from "BaseIconImage" /* 5729 */;
+import BaseIconImage from "BaseIconImage" /* 5730 */;
 import _mod11510 from "module_11510" /* 11510 */;
 import noop from "module_19" /* 19 */;
 

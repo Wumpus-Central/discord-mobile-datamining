@@ -4,9 +4,9 @@
 import SnowflakeUtilsDefault from "SnowflakeUtils" /* 11 */;
 import initializeDefault from "initialize" /* 504 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
-import ApplicationCommandTypes from "ApplicationCommandTypes" /* 5695 */;
+import ApplicationCommandTypes from "ApplicationCommandTypes" /* 5696 */;
 import useCanShowAppLauncherOnboarding from "useCanShowAppLauncherOnboarding" /* 13015 */;
-import UserStore from "UserStore" /* 1387 */;
+import UserStore from "UserStore" /* 1388 */;
 
 require = fn;
 const Store = initializeDefault.Store;

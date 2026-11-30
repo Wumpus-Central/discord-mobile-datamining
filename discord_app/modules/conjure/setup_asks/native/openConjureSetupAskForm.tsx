@@ -18,7 +18,7 @@ export default function openConjureSetupAskForm(projectId, kind) {
     ({ keys: obj5.scopeKeys, note: obj5.note } = request);
     obj2.notifyAgent = null != askId;
     let fn;
-    const obj4 = askId(5257);
+    const obj4 = askId(5258);
     if (null != askId) {
       fn = () => conjureSettingsAsks.markSettingsRequestSaved(askId);
     }
@@ -32,7 +32,7 @@ export default function openConjureSetupAskForm(projectId, kind) {
     const obj10 = { projectId, request: kind.request };
     obj6.content = jsx(ConjureSecretsSheetDefault, { projectId, request: kind.request });
     obj6.key = askId(18732).CONJURE_SECRETS_SHEET_KEY;
-    askId(5257).showActionSheet(obj6);
-    const obj = askId(5257);
+    askId(5258).showActionSheet(obj6);
+    const obj = askId(5258);
   }
 };

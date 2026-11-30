@@ -1,7 +1,7 @@
 // === Module 12141: CharacterFallbackAbstractUI ===
 
 // Module 12141 (CharacterFallbackAbstractUI)
-import assetHelpers from "assetHelpers" /* 7261 */;
+import assetHelpers from "assetHelpers" /* 7262 */;
 import _modDef12142 from "module_12142" /* 12142 */;
 import _modDef12143 from "module_12143" /* 12143 */;
 import _modDef12144 from "module_12144" /* 12144 */;

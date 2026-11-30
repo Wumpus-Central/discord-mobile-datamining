@@ -1,9 +1,9 @@
-// === Module 7923: VideoSelfieIcon ===
+// === Module 7924: VideoSelfieIcon ===
 
-// Module 7923 (VideoSelfieIcon)
+// Module 7924 (VideoSelfieIcon)
 import nativeDefault from "native" /* 575 */;
-import BaseIconImage from "BaseIconImage" /* 5729 */;
-import _mod7924 from "module_7924" /* 7924 */;
+import BaseIconImage from "BaseIconImage" /* 5730 */;
+import _mod7925 from "module_7925" /* 7925 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
@@ -18,5 +18,5 @@ export function VideoSelfieIcon(color) {
   }
   const merged = Object.assign(color, Object.assign({ style: 0, color: 0 }));
   const merged1 = Object.assign(merged);
-  return jsx(BaseIconImage.BaseIconImage, { source: _mod7924, color: INTERACTIVE_ICON_DEFAULT, style: color.style });
+  return jsx(BaseIconImage.BaseIconImage, { source: _mod7925, color: INTERACTIVE_ICON_DEFAULT, style: color.style });
 }

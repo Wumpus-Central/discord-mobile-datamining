@@ -2,8 +2,8 @@
 
 // Module 18495 (conjureProjectNameError)
 import util from "util" /* 1112 */;
-import _modDef4245 from "module_4245" /* 4245 */;
-import ConjureProjectTypes from "ConjureProjectTypes" /* 6935 */;
+import _modDef4246 from "module_4246" /* 4246 */;
+import ConjureProjectTypes from "ConjureProjectTypes" /* 6936 */;
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/conjure/settings/conjureProjectNameError.tsx");
@@ -11,7 +11,7 @@ const result = size.fileFinishedImporting("modules/conjure/settings/conjureProje
 export function conjureProjectNameError(trimmed) {
   if ("" === trimmed) {
     const intl2 = util.intl;
-    let stringResult = intl2.string(_modDef4245.l669D8);
+    let stringResult = intl2.string(_modDef4246.l669D8);
   } else {
     stringResult = null;
     if (trimmed.length < ConjureProjectTypes.MIN_PROJECT_NAME_LENGTH) {

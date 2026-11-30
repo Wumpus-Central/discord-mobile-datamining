@@ -2,7 +2,7 @@
 
 // Module 19171 (SecondsSliderUtils)
 import util from "util" /* 1112 */;
-import _modDef2169 from "module_2169" /* 2169 */;
+import _modDef2170 from "module_2170" /* 2170 */;
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("utils/SecondsSliderUtils.tsx");
@@ -17,7 +17,7 @@ export function getSecondsSliderLabel(length, arg1) {
     intl = util.intl;
     stringResult = intl.string(util.t.Yl1D84);
   }
-  const time = _modDef2169.duration(length, "seconds");
+  const time = _modDef2170.duration(length, "seconds");
   if (time.days() > 0) {
     const intl6 = util.intl;
     const t = { days: time.days() };

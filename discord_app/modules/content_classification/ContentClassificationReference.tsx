@@ -1,7 +1,7 @@
-// === Module 5671: ContentClassificationReference ===
+// === Module 5672: ContentClassificationReference ===
 
-// Module 5671 (ContentClassificationReference)
-import utils from "utils" /* 5672 */;
+// Module 5672 (ContentClassificationReference)
+import utils from "utils" /* 5673 */;
 import size from "module_2" /* 2 */;
 
 let result = size.fileFinishedImporting("modules/content_classification/ContentClassificationReference.tsx");

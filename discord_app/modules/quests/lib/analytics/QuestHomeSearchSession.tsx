@@ -1,8 +1,8 @@
-// === Module 8399: QuestHomeSearchSession ===
+// === Module 8400: QuestHomeSearchSession ===
 
-// Module 8399 (QuestHomeSearchSession)
-import v1 from "v1" /* 1269 */;
-import SessionUtils from "SessionUtils" /* 8387 */;
+// Module 8400 (QuestHomeSearchSession)
+import v1 from "v1" /* 1270 */;
+import SessionUtils from "SessionUtils" /* 8388 */;
 import size from "module_2" /* 2 */;
 
 let c2 = null;

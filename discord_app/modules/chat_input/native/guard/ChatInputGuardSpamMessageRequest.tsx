@@ -2,7 +2,7 @@
 
 // Module 13441 (ChatInputGuardSpamMessageRequest)
 import noop from "module_19" /* 19 */;
-import UserStore from "UserStore" /* 1387 */;
+import UserStore from "UserStore" /* 1388 */;
 
 const require = fn;
 const jsx = fn(21).jsx;
@@ -13,8 +13,8 @@ export default noop.memo(function ChatInputGuardSpamMessageRequest(channel) {
   channel = channel.channel;
   noop = undefined;
   c4 = undefined;
-  const navigation = channel(1501).useNavigation();
-  const obj = channel(1501);
+  const navigation = channel(1502).useNavigation();
+  const obj = channel(1502);
   items = [c4];
   const stateFromStores = channel(504).useStateFromStores(items, () => UserStore.getUser(channel.getRecipientId()));
   let obj2 = channel(504);
@@ -30,7 +30,7 @@ export default noop.memo(function ChatInputGuardSpamMessageRequest(channel) {
       const obj2 = { text: null, variant: "critical" };
       const intl = channel(1112).intl;
       obj2.text = intl.string(channel(1112).t["EDYbS+"]);
-      navigation(5725).open("MESSAGE_REQUEST_REQUEST_ERROR_ALERT_TITLE", obj2);
+      navigation(5726).open("MESSAGE_REQUEST_REQUEST_ERROR_ALERT_TITLE", obj2);
     },
     onRejectSuccess: callback
   });
@@ -50,7 +50,7 @@ export default noop.memo(function ChatInputGuardSpamMessageRequest(channel) {
       const obj2 = { text: null, variant: "critical" };
       const intl = channel(1112).intl;
       obj2.text = intl.string(channel(1112).t["EDYbS+"]);
-      navigation(5725).open("MESSAGE_REQUEST_REQUEST_ERROR_ALERT_TITLE", obj2);
+      navigation(5726).open("MESSAGE_REQUEST_REQUEST_ERROR_ALERT_TITLE", obj2);
     },
     onRejectSuccess: callback
   };

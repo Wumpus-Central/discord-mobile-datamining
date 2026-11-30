@@ -1,7 +1,7 @@
 // === Module 9730: getEmojiPickerDataRowItemSlimEmoji ===
 
 // Module 9730 (getEmojiPickerDataRowItemSlimEmoji)
-import EmojiTypes from "EmojiTypes" /* 4992 */;
+import EmojiTypes from "EmojiTypes" /* 4993 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;

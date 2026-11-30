@@ -2,10 +2,10 @@
 
 // Module 20353 (VoicePanelManager)
 import StageChannelUnifiedCallExperiment from "StageChannelUnifiedCallExperiment" /* 10273 */;
-import ChannelStore from "ChannelStore" /* 4892 */;
-import RTCConnectionStore from "RTCConnectionStore" /* 5851 */;
-import VoicePanelStore from "VoicePanelStore" /* 6965 */;
-import AutomaticLifecycleManager from "AutomaticLifecycleManager" /* 7475 */;
+import ChannelStore from "ChannelStore" /* 4893 */;
+import RTCConnectionStore from "RTCConnectionStore" /* 5852 */;
+import VoicePanelStore from "VoicePanelStore" /* 6966 */;
+import AutomaticLifecycleManager from "AutomaticLifecycleManager" /* 7476 */;
 
 require = fn;
 const prototype = function VoicePanelManager() {

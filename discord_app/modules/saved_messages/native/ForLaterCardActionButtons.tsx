@@ -2,10 +2,10 @@
 
 // Module 11740 (ForLaterCardActionButtons)
 import util from "util" /* 1112 */;
-import asyncRequireImpl from "asyncRequireImpl" /* 2120 */;
-import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5257 */;
-import _modDef7746 from "module_7746" /* 7746 */;
-import IconButton from "IconButton" /* 7944 */;
+import asyncRequireImpl from "asyncRequireImpl" /* 2121 */;
+import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5258 */;
+import _modDef7747 from "module_7747" /* 7747 */;
+import IconButton from "IconButton" /* 7945 */;
 import ContextMenu from "ContextMenu" /* 9068 */;
 import SavedMessageHelpers from "SavedMessageHelpers" /* 11734 */;
 import noop from "module_19" /* 19 */;
@@ -13,7 +13,7 @@ import noop from "module_19" /* 19 */;
 require = fn;
 const View = fn(17).View;
 const jsx = fn(21).jsx;
-const createStyles = fn(5043);
+const createStyles = fn(5044);
 let closure_6 = createStyles.createStyles({ actionGroup: { flexDirection: "row", gap: 8 } });
 const size = fn(2);
 const result = size.fileFinishedImporting("modules/saved_messages/native/ForLaterCardActionButtons.tsx");
@@ -34,7 +34,7 @@ export default function ForLaterCardActionButtons(items) {
       const intl = util.intl;
       obj.accessibilityLabel = intl.string(util.t.e1heBD);
       obj.size = "sm";
-      obj.icon = _modDef7746;
+      obj.icon = _modDef7747;
       return jsx(IconButton.IconButton, { ref: ref.ref });
     }
   });
@@ -75,7 +75,7 @@ export function useForLaterCardMenuItems(savedMessage) {
   }
   items1[1] = {
     label: intl2.string(SvXS1Z),
-    IconComponent: savedMessage(7247).XSmallIcon,
+    IconComponent: savedMessage(7248).XSmallIcon,
     action() {
       return SavedMessageHelpers.removeSavedMessage(savedMessage.saveData);
     },

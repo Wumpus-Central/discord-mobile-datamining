@@ -7,8 +7,8 @@ import DispatcherDefault from "Dispatcher" /* 572 */;
 import util from "util" /* 1112 */;
 import useUserListData from "useUserListData" /* 11352 */;
 import NewMessageUserList from "NewMessageUserList" /* 13331 */;
-import ChannelStore from "ChannelStore" /* 4892 */;
-import FrecencyStore from "FrecencyStore" /* 6985 */;
+import ChannelStore from "ChannelStore" /* 4893 */;
+import FrecencyStore from "FrecencyStore" /* 6986 */;
 
 require = fn;
 let closure_5 = [];

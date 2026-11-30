@@ -2,7 +2,7 @@
 
 // Module 20293 (useArchiveOrDelete)
 import util from "util" /* 1112 */;
-import ToastUtilsAll from "ToastUtils" /* 5724 */;
+import ToastUtilsAll from "ToastUtils" /* 5725 */;
 import GuildRoleSubscriptionListingEditStateUtilsAll from "GuildRoleSubscriptionListingEditStateUtils" /* 16851 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import _slicedToArray from "module_32" /* 32 */;
@@ -45,10 +45,10 @@ export default function useArchiveOrDelete(guildId, groupListingId, editStateId,
             const obj3 = { value, done: true };
             return obj3;
           } else {
-            const obj4 = { title, body, confirmText, confirmColor: tmp2(1186).ButtonColors.RED };
+            const obj4 = { title, body, confirmText, confirmColor: tmp2(1187).ButtonColors.RED };
             v2 = 1;
             c2 = 1;
-            const obj5 = { value: v2(6047).confirm(obj4), done: false };
+            const obj5 = { value: v2(6048).confirm(obj4), done: false };
             return obj5;
           }
         } else {

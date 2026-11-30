@@ -4,11 +4,11 @@
 import initializeDefault from "initialize" /* 504 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
-import ChannelStore from "ChannelStore" /* 4892 */;
-import MediaEngineStore from "MediaEngineStore" /* 2132 */;
-import PermissionStore from "PermissionStore" /* 4975 */;
-import RTCConnectionStore from "RTCConnectionStore" /* 5851 */;
-import VoiceStateStore from "VoiceStateStore" /* 5691 */;
+import ChannelStore from "ChannelStore" /* 4893 */;
+import MediaEngineStore from "MediaEngineStore" /* 2133 */;
+import PermissionStore from "PermissionStore" /* 4976 */;
+import RTCConnectionStore from "RTCConnectionStore" /* 5852 */;
+import VoiceStateStore from "VoiceStateStore" /* 5692 */;
 
 function handleUpdateVADPermission() {
   const channelId = RTCConnectionStore.getChannelId();

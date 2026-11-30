@@ -1,7 +1,7 @@
 // === Module 10837: StickerCategoryUtils ===
 
 // Module 10837 (StickerCategoryUtils)
-import StickersTypes from "StickersTypes" /* 6780 */;
+import StickersTypes from "StickersTypes" /* 6781 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;

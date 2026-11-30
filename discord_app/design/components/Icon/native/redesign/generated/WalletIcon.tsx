@@ -2,7 +2,7 @@
 
 // Module 19936 (WalletIcon)
 import nativeDefault from "native" /* 575 */;
-import BaseIconImage from "BaseIconImage" /* 5729 */;
+import BaseIconImage from "BaseIconImage" /* 5730 */;
 import _mod19937 from "module_19937" /* 19937 */;
 import noop from "module_19" /* 19 */;
 

@@ -2,7 +2,7 @@
 
 // Module 10661 (WaveformIcon)
 import nativeDefault from "native" /* 575 */;
-import BaseIconImage from "BaseIconImage" /* 5729 */;
+import BaseIconImage from "BaseIconImage" /* 5730 */;
 import _mod10662 from "module_10662" /* 10662 */;
 import noop from "module_19" /* 19 */;
 

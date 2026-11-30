@@ -1,6 +1,6 @@
-// === Module 8683: SecureFramesActionCreators ===
+// === Module 8684: SecureFramesActionCreators ===
 
-// Module 8683 (SecureFramesActionCreators)
+// Module 8684 (SecureFramesActionCreators)
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import size from "module_2" /* 2 */;
 

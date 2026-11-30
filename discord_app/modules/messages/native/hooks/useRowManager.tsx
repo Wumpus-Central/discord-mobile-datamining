@@ -1,7 +1,7 @@
 // === Module 12953: useRowManager ===
 
 // Module 12953 (useRowManager)
-import Client from "Client" /* 6784 */;
+import Client from "Client" /* 6785 */;
 import NativeChatUtilsDefault from "NativeChatUtils" /* 12018 */;
 import createChannelStreamDefault from "createChannelStream" /* 12954 */;
 import size from "module_2" /* 2 */;

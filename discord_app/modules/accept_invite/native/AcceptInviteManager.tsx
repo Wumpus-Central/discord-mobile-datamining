@@ -2,22 +2,22 @@
 
 // Module 19668 (AcceptInviteManager)
 import router_utils from "router_utils" /* 1098 */;
-import asyncRequireImpl from "asyncRequireImpl" /* 2120 */;
-import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5257 */;
-import InviteTypeUtils from "InviteTypeUtils" /* 5774 */;
-import ModalActionCreatorsDefault from "ModalActionCreators" /* 6130 */;
+import asyncRequireImpl from "asyncRequireImpl" /* 2121 */;
+import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5258 */;
+import InviteTypeUtils from "InviteTypeUtils" /* 5775 */;
+import ModalActionCreatorsDefault from "ModalActionCreators" /* 6131 */;
 import DisplayedInviteActionCreators from "DisplayedInviteActionCreators" /* 14200 */;
 import FriendInviteUtils from "FriendInviteUtils" /* 19670 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
-import ChannelStore from "ChannelStore" /* 4892 */;
-import GuildMemberStore from "GuildMemberStore" /* 4955 */;
-import GuildStore from "GuildStore" /* 4914 */;
-import InviteStore from "InviteStore" /* 5762 */;
-import PermissionStore from "PermissionStore" /* 4975 */;
-import AutomaticLifecycleManager from "AutomaticLifecycleManager" /* 7475 */;
+import ChannelStore from "ChannelStore" /* 4893 */;
+import GuildMemberStore from "GuildMemberStore" /* 4956 */;
+import GuildStore from "GuildStore" /* 4915 */;
+import InviteStore from "InviteStore" /* 5763 */;
+import PermissionStore from "PermissionStore" /* 4976 */;
+import AutomaticLifecycleManager from "AutomaticLifecycleManager" /* 7476 */;
 
 require = fn;
-const ACCEPT_INVITE_MODAL_KEY = fn(8334).ACCEPT_INVITE_MODAL_KEY;
+const ACCEPT_INVITE_MODAL_KEY = fn(8335).ACCEPT_INVITE_MODAL_KEY;
 const Constants = fn(1071);
 ({ InviteStates: closure_10, Permissions: closure_11, Routes: closure_12 } = Constants);
 const prototype = function AcceptInviteManager() {

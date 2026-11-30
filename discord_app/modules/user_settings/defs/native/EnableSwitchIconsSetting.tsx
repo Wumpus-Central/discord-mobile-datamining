@@ -3,7 +3,7 @@
 // Module 17040 (EnableSwitchIconsSetting)
 import initialize from "initialize" /* 504 */;
 import util from "util" /* 1112 */;
-import AccessibilityStore from "AccessibilityStore" /* 5044 */;
+import AccessibilityStore from "AccessibilityStore" /* 5045 */;
 
 require = fn;
 function useEnableSwitchIconsSettingValue() {

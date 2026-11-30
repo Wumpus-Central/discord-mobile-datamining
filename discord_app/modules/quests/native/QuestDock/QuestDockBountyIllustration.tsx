@@ -2,14 +2,14 @@
 
 // Module 16796 (QuestDockBountyIllustration)
 import initialize from "initialize" /* 504 */;
-import native from "native" /* 5104 */;
-import FastImageDefault from "FastImage" /* 5730 */;
+import native from "native" /* 5105 */;
+import FastImageDefault from "FastImage" /* 5731 */;
 import BountiesMobileQuestBarExperiment2 from "BountiesMobileQuestBarExperiment" /* 9900 */;
 import QuestDockHooks from "QuestDockHooks" /* 16692 */;
 import useIsQuestDockContentVisibleDefault from "useIsQuestDockContentVisible" /* 16797 */;
 import _modDef16798 from "module_16798" /* 16798 */;
 import noop from "module_19" /* 19 */;
-import AccessibilityStore from "AccessibilityStore" /* 5044 */;
+import AccessibilityStore from "AccessibilityStore" /* 5045 */;
 
 require = fn;
 function useRivePlaybackGateRef() {
@@ -108,11 +108,11 @@ class QuestDockBountyOrbIllustration {
   }
 }
 const View = fn(17).View;
-const QuestsExperimentLocations = fn(6871).QuestsExperimentLocations;
+const QuestsExperimentLocations = fn(6872).QuestsExperimentLocations;
 const QuestDockConstants = fn(16695);
 ({ QUEST_DOCK_COLLAPSED_HEIGHT, QUEST_DOCK_COLLAPSED_HEADER_PADDING_RIGHT } = QuestDockConstants);
 const jsx = fn(21).jsx;
-const createStyles = fn(5043);
+const createStyles = fn(5044);
 let obj = { frame: { marginRight: -QUEST_DOCK_COLLAPSED_HEADER_PADDING_RIGHT + 5 }, hands: null, orbs: null, fill: { flex: 1 } };
 let size = { width: 124, height: QUEST_DOCK_COLLAPSED_HEIGHT, transform: null };
 let items = [{ translateY: -2 }];

@@ -1,10 +1,10 @@
-// === Module 6826: AgeVerificationStore ===
+// === Module 6827: AgeVerificationStore ===
 
-// Module 6826 (AgeVerificationStore)
+// Module 6827 (AgeVerificationStore)
 import initializeDefault from "initialize" /* 504 */;
 import Storage2 from "Storage" /* 510 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
-import UserStore from "UserStore" /* 1387 */;
+import UserStore from "UserStore" /* 1388 */;
 
 require = fn;
 function invalidateAgeVerificationMethodsV2() {

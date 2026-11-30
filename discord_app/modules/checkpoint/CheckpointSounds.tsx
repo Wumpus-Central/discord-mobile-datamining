@@ -1,7 +1,7 @@
 // === Module 12664: CheckpointSounds ===
 
 // Module 12664 (CheckpointSounds)
-import CheckpointNavigation from "CheckpointNavigation" /* 6767 */;
+import CheckpointNavigation from "CheckpointNavigation" /* 6768 */;
 import _modDef12665 from "module_12665" /* 12665 */;
 import _modDef12666 from "module_12666" /* 12666 */;
 import _modDef12667 from "module_12667" /* 12667 */;

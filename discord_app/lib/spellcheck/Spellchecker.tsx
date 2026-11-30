@@ -1,14 +1,14 @@
-// === Module 7019: Spellchecker ===
+// === Module 7020: Spellchecker ===
 
-// Module 7019 (Spellchecker)
+// Module 7020 (Spellchecker)
 import LoggerDefault from "Logger" /* 3 */;
-import DOMUtils from "DOMUtils" /* 2156 */;
-import fallbackLocalesDefault from "fallbackLocales" /* 7020 */;
-import _mod7021 from "module_7021" /* 7021 */;
+import DOMUtils from "DOMUtils" /* 2157 */;
+import fallbackLocalesDefault from "fallbackLocales" /* 7021 */;
+import _mod7022 from "module_7022" /* 7022 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import _slicedToArray from "module_32" /* 32 */;
-import LocaleStore from "LocaleStore" /* 2189 */;
-import DiscordNative from "DiscordNative" /* 4854 */;
+import LocaleStore from "LocaleStore" /* 2190 */;
+import DiscordNative from "DiscordNative" /* 4855 */;
 import apply from "apply" /* 12 */;
 
 require = fn;
@@ -59,7 +59,7 @@ class Spellchecker {
       if (str2 == null) {
         str2 = str;
       }
-      obj = _mod7021;
+      obj = _mod7022;
       const parsed = obj.parse(str2.replace(/[_-]/g, "-"));
       if (null != parsed) {
         if (null != parsed.langtag.language) {
@@ -226,7 +226,7 @@ prototype["applyLanguages"] = function applyLanguages(locale) {
     if (str2 == null) {
       str2 = str;
     }
-    const parsed = _mod7021.parse(str2.replace(/[_-]/g, "-"));
+    const parsed = _mod7022.parse(str2.replace(/[_-]/g, "-"));
     if (null != parsed) {
       if (null != parsed.langtag.language) {
         if (null != parsed.langtag.region) {
@@ -251,7 +251,7 @@ prototype["applyLanguages"] = function applyLanguages(locale) {
     }
     logger.error("" + str2 + " is not a valid locale.");
   });
-  const arr = Array.from(new Set(mapped.filter(mapped1(1255).isNotNullish)));
+  const arr = Array.from(new Set(mapped.filter(mapped1(1256).isNotNullish)));
   if (0 !== arr.length) {
     mapped1 = arr.map((item) => {
       let tmp = self.rawLocaleByNormalized[item];
@@ -284,7 +284,7 @@ prototype["applyLanguages"] = function applyLanguages(locale) {
     let _HermesInternal = HermesInternal;
     logger.info("No spellcheck languages resolved from candidates: " + items.join(", "));
   }
-  set = new Set(mapped.filter(mapped1(1255).isNotNullish));
+  set = new Set(mapped.filter(mapped1(1256).isNotNullish));
 };
 prototype["buildLanguageIndex"] = function buildLanguageIndex(items) {
   const obj = {};

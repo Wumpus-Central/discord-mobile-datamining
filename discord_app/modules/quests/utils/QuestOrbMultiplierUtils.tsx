@@ -1,9 +1,9 @@
 // === Module 9913: QuestOrbMultiplierUtils ===
 
 // Module 9913 (QuestOrbMultiplierUtils)
-import PerksStateUtils from "PerksStateUtils" /* 1393 */;
-import user from "user" /* 1400 */;
-import PremiumUtilsDefault from "PremiumUtils" /* 2174 */;
+import PerksStateUtils from "PerksStateUtils" /* 1394 */;
+import user from "user" /* 1401 */;
+import PremiumUtilsDefault from "PremiumUtils" /* 2175 */;
 import size from "module_2" /* 2 */;
 
 let obj = { UPSELL: "UPSELL", NITRO: "NITRO", XBOX_GAME_PASS: "XBOX_GAME_PASS", INELIGIBLE: "INELIGIBLE" };

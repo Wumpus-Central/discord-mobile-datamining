@@ -1,7 +1,7 @@
 // === Module 11255: CollectiblesSequencedOfferPromotionUtils ===
 
 // Module 11255 (CollectiblesSequencedOfferPromotionUtils)
-import StorefrontTypes from "StorefrontTypes" /* 7595 */;
+import StorefrontTypes from "StorefrontTypes" /* 7596 */;
 import CollectiblesPromoPriceUtils from "CollectiblesPromoPriceUtils" /* 11253 */;
 import CollectiblesPromotionDiscountUtils from "CollectiblesPromotionDiscountUtils" /* 11256 */;
 import StorefrontPromotionRecord from "StorefrontPromotionRecord" /* 11129 */;

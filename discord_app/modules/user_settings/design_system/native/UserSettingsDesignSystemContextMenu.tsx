@@ -3,11 +3,11 @@
 // Module 17447 (UserSettingsDesignSystemContextMenu)
 import apply from "apply" /* 12 */;
 import nativeDefault from "native" /* 575 */;
-import Text_Text from "Text/Text" /* 5634 */;
-import components_Button_Button from "components/Button/Button" /* 5641 */;
-import _modDef5753 from "module_5753" /* 5753 */;
-import Card from "Card" /* 6145 */;
-import _modDef7449 from "module_7449" /* 7449 */;
+import Text_Text from "Text/Text" /* 5635 */;
+import components_Button_Button from "components/Button/Button" /* 5642 */;
+import _modDef5754 from "module_5754" /* 5754 */;
+import Card from "Card" /* 6146 */;
+import _modDef7450 from "module_7450" /* 7450 */;
 import _modDef9626 from "module_9626" /* 9626 */;
 import _modDef12054 from "module_12054" /* 12054 */;
 import _modDef12059 from "module_12059" /* 12059 */;
@@ -103,9 +103,9 @@ get_ActivityIndicator = fn(17);
 ({ View: c3, ScrollView: closure_4 } = get_ActivityIndicator);
 const jsxProd = fn(21);
 ({ jsx: hasOwnProperty, jsxs: closure_6 } = jsxProd);
-let items = [_modDef13820, _modDef7449, _modDef9626, _modDef12059, _modDef5753, _modDef17448, _modDef17449, _modDef12054];
+let items = [_modDef13820, _modDef7450, _modDef9626, _modDef12059, _modDef5754, _modDef17448, _modDef17449, _modDef12054];
 let closure_8 = ["Launch Probe!", "Activate Laser", "Teleport Widget", "Engage Hyperdrive", "Deploy Robots", "Initiate Time Warp", "Beam Up Snacks", "Hack Database", "Trigger Cosmic Boom", "Unleash Space Vortex", "Activate Cloaking Device"];
-const createStyles = fn(5043);
+const createStyles = fn(5044);
 let obj2 = { container: { flexDirection: "column", gap: 12, padding: 16 }, card: { gap: 12 }, divider: { height: 1, backgroundColor: nativeDefault.colors.BORDER_SUBTLE, marginVertical: 12 } };
 let closure_9 = createStyles.createStyles(obj2);
 const size = fn(2);

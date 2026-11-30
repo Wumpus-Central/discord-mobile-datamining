@@ -5,7 +5,7 @@ import getHumanizedCallDurationDefault from "getHumanizedCallDuration" /* 10627 
 import useAuthorWithProcessedColor from "useAuthorWithProcessedColor" /* 12010 */;
 import formatUsernameOnClickDefault from "formatUsernameOnClick" /* 14380 */;
 import createCommonMessageDefault from "createCommonMessage" /* 14381 */;
-import ChannelStore from "ChannelStore" /* 4892 */;
+import ChannelStore from "ChannelStore" /* 4893 */;
 
 const require = globalThis.__r;
 

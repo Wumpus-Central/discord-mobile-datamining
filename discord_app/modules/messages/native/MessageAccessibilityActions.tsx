@@ -2,7 +2,7 @@
 
 // Module 12616 (MessageAccessibilityActions)
 import util from "util" /* 1112 */;
-import UserSettings from "UserSettings" /* 4868 */;
+import UserSettings from "UserSettings" /* 4869 */;
 import DoubleTapToReactUtils from "DoubleTapToReactUtils" /* 9550 */;
 import canAddNewReactionsDefault from "canAddNewReactions" /* 9553 */;
 import size from "module_2" /* 2 */;

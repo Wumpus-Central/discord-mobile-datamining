@@ -3,7 +3,7 @@
 // Module 17194 (AppVersionSetting)
 import util from "util" /* 1112 */;
 import CopyClientInfoSetting from "CopyClientInfoSetting" /* 17195 */;
-import ClientInfoUtils from "ClientInfoUtils" /* 1378 */;
+import ClientInfoUtils from "ClientInfoUtils" /* 1379 */;
 
 require = fn;
 const constants = ClientInfoUtils.getConstants();
@@ -28,7 +28,7 @@ let obj = {
     }
     return combined;
   },
-  usePredicate: fn(4868).DeveloperMode.useSetting
+  usePredicate: fn(4869).DeveloperMode.useSetting
 };
 const size = fn(2);
 const result = size.fileFinishedImporting("modules/user_settings/defs/native/AppVersionSetting.tsx");
@@ -53,5 +53,5 @@ export default SettingBuilders.createStatic({
     }
     return combined;
   },
-  usePredicate: fn(4868).DeveloperMode.useSetting
+  usePredicate: fn(4869).DeveloperMode.useSetting
 });

@@ -1,8 +1,8 @@
 // === Module 18787: BotIllocon ===
 
 // Module 18787 (BotIllocon)
-import FastImageDefault from "FastImage" /* 5730 */;
-import assetHelpers from "assetHelpers" /* 7261 */;
+import FastImageDefault from "FastImage" /* 5731 */;
+import assetHelpers from "assetHelpers" /* 7262 */;
 import _modDef18788 from "module_18788" /* 18788 */;
 import _modDef18789 from "module_18789" /* 18789 */;
 import _modDef18790 from "module_18790" /* 18790 */;
@@ -30,7 +30,7 @@ export function BotIllocon(size) {
     return assetHelpers.getAssetSizeStyle(size);
   }, items);
   obj = { fadeDuration: 0, source: null, style: null, accessible: null, accessibilityLabel: null, resizeMode: null };
-  obj.source = num(7261).getAssetSource(obj);
+  obj.source = num(7262).getAssetSource(obj);
   obj.style = memo;
   obj.accessible = accessible;
   obj.accessibilityLabel = accessibilityLabel;

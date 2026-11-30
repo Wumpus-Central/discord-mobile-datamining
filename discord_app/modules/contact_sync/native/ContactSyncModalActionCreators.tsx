@@ -2,16 +2,16 @@
 
 // Module 13678 (ContactSyncModalActionCreators)
 import ConstantsIOS from "ConstantsIOS" /* 1091 */;
-import asyncRequireImpl from "asyncRequireImpl" /* 2120 */;
-import ModalActionCreatorsDefault from "ModalActionCreators" /* 6130 */;
-import PhoneActionCreatorsDefault from "PhoneActionCreators" /* 7401 */;
+import asyncRequireImpl from "asyncRequireImpl" /* 2121 */;
+import ModalActionCreatorsDefault from "ModalActionCreators" /* 6131 */;
+import PhoneActionCreatorsDefault from "PhoneActionCreators" /* 7402 */;
 import instant_invite_InstantInviteUtils from "instant_invite/InstantInviteUtils" /* 10430 */;
 import ContactSyncUtils from "ContactSyncUtils" /* 13682 */;
 import ContactSyncAnalyticsUtils from "ContactSyncAnalyticsUtils" /* 13684 */;
 import NUFActionCreators from "NUFActionCreators" /* 13707 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
-import ConnectedAccountsStore from "ConnectedAccountsStore" /* 7462 */;
-import UserStore from "UserStore" /* 1387 */;
+import ConnectedAccountsStore from "ConnectedAccountsStore" /* 7463 */;
+import UserStore from "UserStore" /* 1388 */;
 
 const require = globalThis.__r;
 
@@ -557,14 +557,14 @@ function closeContactSyncModal(skip) {
       let obj = flag2(13684);
     }
     if (tmp2) {
-      let updateAnimation = back(6130).updateAnimation;
+      let updateAnimation = back(6131).updateAnimation;
       let ModalAnimation = flag2(1091).ModalAnimation;
       if (back) {
         updateAnimation(closure_20, ModalAnimation.SLIDE_IN_OUT_REVERSE);
       } else {
         updateAnimation(closure_20, ModalAnimation.SLIDE_IN_OUT);
       }
-      const tmp8 = back(6130);
+      const tmp8 = back(6131);
     }
     const _setTimeout = setTimeout;
     const timerId1 = setTimeout(() => {
@@ -595,7 +595,7 @@ const ContactSyncConstants = fn(13680);
 ({ ContactPermissions: closure_18, ContactSyncScenes: closure_19, CONTACT_SYNC_MODAL_KEY: closure_20 } = ContactSyncConstants);
 const Constants = fn(1071);
 ({ AnalyticEvents: closure_21, PlatformTypes: closure_22 } = Constants);
-const NativePermissionConstants = fn(7872);
+const NativePermissionConstants = fn(7873);
 ({ NativePermissionStates: closure_23, NativePermissionTypes: closure_24 } = NativePermissionConstants);
 const size = fn(2);
 let result = size.fileFinishedImporting("modules/contact_sync/native/ContactSyncModalActionCreators.tsx");

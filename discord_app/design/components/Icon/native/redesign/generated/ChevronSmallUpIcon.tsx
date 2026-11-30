@@ -2,7 +2,7 @@
 
 // Module 14063 (ChevronSmallUpIcon)
 import nativeDefault from "native" /* 575 */;
-import BaseIconImage from "BaseIconImage" /* 5729 */;
+import BaseIconImage from "BaseIconImage" /* 5730 */;
 import _mod13654 from "module_13654" /* 13654 */;
 import noop from "module_19" /* 19 */;
 

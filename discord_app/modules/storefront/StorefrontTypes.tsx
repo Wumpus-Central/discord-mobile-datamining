@@ -1,6 +1,6 @@
-// === Module 7595: StorefrontTypes ===
+// === Module 7596: StorefrontTypes ===
 
-// Module 7595 (StorefrontTypes)
+// Module 7596 (StorefrontTypes)
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/storefront/StorefrontTypes.tsx");

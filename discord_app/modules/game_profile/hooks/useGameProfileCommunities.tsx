@@ -4,7 +4,7 @@
 import DurationsDefault from "Durations" /* 1088 */;
 import DiscoverableGuildsActionCreators from "DiscoverableGuildsActionCreators" /* 14259 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
-import GameStore from "GameStore" /* 2141 */;
+import GameStore from "GameStore" /* 2142 */;
 import DiscoverableGuildsStore from "DiscoverableGuildsStore" /* 14258 */;
 
 require = fn;

@@ -3,11 +3,11 @@
 // Module 18379 (CaughtUpRow)
 import nativeDefault from "native" /* 575 */;
 import _modDef671 from "module_671" /* 671 */;
-import LinearGradientDefault from "LinearGradient" /* 5598 */;
+import LinearGradientDefault from "LinearGradient" /* 5599 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
-import module_1654 from "module_1654" /* 1654 */;
+import module_1655 from "module_1655" /* 1655 */;
 
 const require = globalThis.__r;
 
@@ -15,7 +15,7 @@ const require = fn;
 const View = fn(17).View;
 const jsxProd = fn(21);
 ({ jsx: metroImportDefault, jsxs: closure_8 } = jsxProd);
-let closure_9 = module_1654.createAnimatedComponent(fn(5634).Text);
+let closure_9 = module_1655.createAnimatedComponent(fn(5635).Text);
 const createICYMIStyles = fn(18318);
 let closure_10 = createICYMIStyles.createICYMIStyles((margin) => {
   const obj = { container: { flex: 1, display: "flex", alignItems: "center", justifyContent: "center", marginVertical: nativeDefault.space.PX_32 }, textContainer: null, recommendedGuildsContainer: null, iconWrapper: null, icon: null, headerText: null, subtitleText: null, buttonContainer: null, gradient: null };
@@ -44,7 +44,7 @@ export default function ExploreServersRow(visible) {
   visible = visible.visible;
   _require = visible;
   const tmp = closure_10();
-  const sharedValue = require("module_1654").useSharedValue(false);
+  const sharedValue = require("module_1655").useSharedValue(false);
   items = [visible, sharedValue];
   const effect = noop.useEffect(() => {
     let tmp2 = c0;
@@ -129,8 +129,8 @@ export default function ExploreServersRow(visible) {
       rootNavigationRef.navigate("tabs", { screen: "guilds" });
     }
   }, []);
-  let obj = require("module_1654");
-  const items1 = [closure_11, sharedValue, require("timing/timing").withTiming, require("module_1654").Easing];
+  let obj = require("module_1655");
+  const items1 = [closure_11, sharedValue, require("timing/timing").withTiming, require("module_1655").Easing];
   _require = undefined;
   importDefault = undefined;
   dependencyMap = undefined;
@@ -179,9 +179,9 @@ export default function ExploreServersRow(visible) {
   CaughtUpRowTsx1.__closure = items2;
   CaughtUpRowTsx1.__workletHash = 808134122268;
   CaughtUpRowTsx1.__initData = tmp9;
-  const animatedStyle = require("module_1654").useAnimatedStyle(CaughtUpRowTsx1);
-  let obj2 = require("module_1654");
-  const items3 = [closure_12, sharedValue, require("module_1654").withDelay, require("module_1654").withSequence, require("timing/timing").withTiming, require("module_1654").Easing];
+  const animatedStyle = require("module_1655").useAnimatedStyle(CaughtUpRowTsx1);
+  let obj2 = require("module_1655");
+  const items3 = [closure_12, sharedValue, require("module_1655").withDelay, require("module_1655").withSequence, require("timing/timing").withTiming, require("module_1655").Easing];
   _require = undefined;
   importDefault = undefined;
   dependencyMap = undefined;
@@ -216,9 +216,9 @@ export default function ExploreServersRow(visible) {
   CaughtUpRowTsx2.__closure = items4;
   CaughtUpRowTsx2.__workletHash = 5492465188513;
   CaughtUpRowTsx2.__initData = tmp14;
-  const animatedStyle1 = require("module_1654").useAnimatedStyle(CaughtUpRowTsx2);
-  const tmp2Result = require("module_1654");
-  const items5 = [closure_13, sharedValue, require("module_1654").withDelay, require("module_1654").withSequence, require("timing/timing").withTiming, require("module_1654").Easing];
+  const animatedStyle1 = require("module_1655").useAnimatedStyle(CaughtUpRowTsx2);
+  const tmp2Result = require("module_1655");
+  const items5 = [closure_13, sharedValue, require("module_1655").withDelay, require("module_1655").withSequence, require("timing/timing").withTiming, require("module_1655").Easing];
   _require = undefined;
   importDefault = undefined;
   dependencyMap = undefined;
@@ -253,8 +253,8 @@ export default function ExploreServersRow(visible) {
   CaughtUpRowTsx3.__closure = items6;
   CaughtUpRowTsx3.__workletHash = 13859124718008;
   CaughtUpRowTsx3.__initData = tmp21;
-  const animatedStyle2 = require("module_1654").useAnimatedStyle(CaughtUpRowTsx3);
-  const tmp2Result3 = require("module_1654");
+  const animatedStyle2 = require("module_1655").useAnimatedStyle(CaughtUpRowTsx3);
+  const tmp2Result3 = require("module_1655");
   const token = require("useToken").useToken(nativeDefault.colors.BACKGROUND_BRAND);
   let obj3 = { children: null };
   let obj4 = { style: tmp.container, children: null };
@@ -262,7 +262,7 @@ export default function ExploreServersRow(visible) {
   let obj6 = { style: null, children: closure_7(require("FlashIcon").FlashIcon, { size: "custom", style: tmp.icon, color: "background-brand" }) };
   const items7 = [tmp.iconWrapper, animatedStyle];
   obj6.style = items7;
-  const items8 = [closure_7(module_1654.View, obj6), , ];
+  const items8 = [closure_7(module_1655.View, obj6), , ];
   const obj8 = { variant: "heading-lg/semibold", color: "mobile-text-heading-primary", style: null, children: null };
   const items9 = [tmp.headerText, animatedStyle1];
   obj8.style = items9;

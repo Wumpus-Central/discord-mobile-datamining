@@ -3,20 +3,20 @@
 // Module 13464 (ChannelAccessInfo)
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1112 */;
-import GlobalUtils from "GlobalUtils" /* 1255 */;
-import ChannelPermissionsUtils from "ChannelPermissionsUtils" /* 8527 */;
+import GlobalUtils from "GlobalUtils" /* 1256 */;
+import ChannelPermissionsUtils from "ChannelPermissionsUtils" /* 8528 */;
 import channel_permissions_ChannelPermissionsUtils from "channel_permissions/ChannelPermissionsUtils" /* 12126 */;
 import noop from "module_19" /* 19 */;
-import GuildMemberStore from "GuildMemberStore" /* 4955 */;
-import GuildRoleStore from "GuildRoleStore" /* 4949 */;
+import GuildMemberStore from "GuildMemberStore" /* 4956 */;
+import GuildRoleStore from "GuildRoleStore" /* 4950 */;
 
 require = fn;
 const View = fn(17).View;
-const isGuildOwner = fn(4910).isGuildOwner;
+const isGuildOwner = fn(4911).isGuildOwner;
 const jsxProd = fn(21);
 ({ jsx: closure_8, jsxs: closure_9, Fragment: closure_10 } = jsxProd);
 let c11 = 100;
-const createStyles = fn(5043);
+const createStyles = fn(5044);
 let obj2 = { section: { alignItems: "center", backgroundColor: nativeDefault.colors.BACKGROUND_SURFACE_HIGH, borderRadius: nativeDefault.radii.sm, color: nativeDefault.colors.TEXT_DEFAULT, flexDirection: "row", marginBottom: 8, marginTop: 8, padding: 16 }, sectionContent: { alignItems: "center", flexDirection: "row", flexGrow: 1 }, avatar: { marginRight: 8 }, labelDetail: { marginRight: 12 }, sectionIcon: { marginRight: 6 } };
 let closure_12 = createStyles.createStyles(obj2);
 const constants = { MEMBERS: 0, [0]: "MEMBERS", ROLES: 1, [1]: "ROLES" };
@@ -39,7 +39,7 @@ export default function ChannelAccessInfo(guild) {
   }
   const memberIds = GuildMemberStore.getMemberIds(id);
   let obj = guild(504);
-  const existingMembers = guild(8527).getExistingMembers(memberIds, channel, guild, channel.accessPermissions);
+  const existingMembers = guild(8528).getExistingMembers(memberIds, channel, guild, channel.accessPermissions);
   let tmp8 = 0 === stateFromStoresArray.length;
   if (tmp8) {
     tmp8 = 1 === existingMembers.length;
@@ -51,7 +51,7 @@ export default function ChannelAccessInfo(guild) {
   if (tmp8) {
     first = existingMembers[0];
   }
-  const items2 = [closure_8(guild(5634).Text, { variant: "body-sm/medium", children: stringResult }), ];
+  const items2 = [closure_8(guild(5635).Text, { variant: "body-sm/medium", children: stringResult }), ];
   let obj2 = {
     accessibilityLabel: stringResult,
     accessibilityRole: "button",
@@ -64,15 +64,15 @@ export default function ChannelAccessInfo(guild) {
   let obj3 = { style: tmp.sectionContent, children: null };
   if (null != first) {
     let obj4 = { children: null };
-    let obj5 = { style: tmp.avatar, user: first, guildId: guild.id, size: tmp2(1186).AvatarSizes.XSMALL };
-    const items3 = [closure_8(tmp2(1186).Avatar, obj5), ];
+    let obj5 = { style: tmp.avatar, user: first, guildId: guild.id, size: tmp2(1187).AvatarSizes.XSMALL };
+    const items3 = [closure_8(tmp2(1187).Avatar, obj5), ];
     let obj6 = { children: null };
     let obj7 = { variant: "body-sm/semibold", children: first.tag };
-    const items4 = [closure_8(tmp2(5634).Text, obj7), ];
+    const items4 = [closure_8(tmp2(5635).Text, obj7), ];
     let obj8 = { variant: "body-xs/medium", children: null };
     let intl2 = tmp2(1112).intl;
     obj8.children = intl2.string(tmp2(1112).t.rt0ERW);
-    items4[1] = closure_8(tmp2(5634).Text, obj8);
+    items4[1] = closure_8(tmp2(5635).Text, obj8);
     obj6.children = items4;
     items3[1] = closure_9(View, obj6);
     obj4.children = items3;
@@ -114,7 +114,7 @@ export default function ChannelAccessInfo(guild) {
         const obj7 = { size: "sm", style: closure_2.sectionIcon };
         items = [React5(GroupIcon, obj7), ];
         const obj8 = { style: closure_2.labelDetail, variant: "body-sm/medium", children: tmp5 };
-        items[1] = React5(tmp4(5634).Text, obj8);
+        items[1] = React5(tmp4(5635).Text, obj8);
         obj6.children = items;
         return React6(noop.Fragment, obj6);
       }
@@ -122,19 +122,19 @@ export default function ChannelAccessInfo(guild) {
     obj9 = { children: null };
     const MEMBERS = constants.MEMBERS;
     channel(13463);
-    const items5 = [renderCounts(MEMBERS, existingMembers.length, 0, tmp2(7155).GroupIcon), ];
+    const items5 = [renderCounts(MEMBERS, existingMembers.length, 0, tmp2(7156).GroupIcon), ];
     const ROLES = constants.ROLES;
-    channel(8560);
-    items5[1] = renderCounts(ROLES, stateFromStoresArray.length, 0, tmp2(8557).ShieldUserIcon);
+    channel(8561);
+    items5[1] = renderCounts(ROLES, stateFromStoresArray.length, 0, tmp2(8558).ShieldUserIcon);
     obj9.children = items5;
   }
   const obj10 = { children: null };
   obj3.children = closure_9(closure_10, obj9);
   const items6 = [closure_8(View, obj3), ];
-  const tmp2Result = guild(8527);
-  items6[1] = closure_8(guild(1186).Icon, { source: channel(10348), size: guild(1186).Icon.Sizes.SMALL });
+  const tmp2Result = guild(8528);
+  items6[1] = closure_8(guild(1187).Icon, { source: channel(10348), size: guild(1187).Icon.Sizes.SMALL });
   obj2.children = items6;
-  items2[1] = closure_9(guild(6152).PressableOpacity, obj2);
+  items2[1] = closure_9(guild(6153).PressableOpacity, obj2);
   obj10.children = items2;
   return closure_9(closure_10, obj10);
 };

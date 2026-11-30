@@ -1,22 +1,22 @@
-// === Module 6323: CollectiblesUtils ===
+// === Module 6324: CollectiblesUtils ===
 
-// Module 6323 (CollectiblesUtils)
+// Module 6324 (CollectiblesUtils)
 import apply from "apply" /* 12 */;
 import Constants2 from "Constants" /* 1082 */;
 import util from "util" /* 1112 */;
-import PlatformUtils from "PlatformUtils" /* 1379 */;
-import PerksStateUtils from "PerksStateUtils" /* 1393 */;
-import user from "user" /* 1400 */;
-import NameplateRecord from "NameplateRecord" /* 2111 */;
-import CollectiblesItemType from "CollectiblesItemType" /* 2113 */;
-import EntitlementTypes from "EntitlementTypes" /* 2173 */;
-import PremiumUtilsDefault from "PremiumUtils" /* 2174 */;
-import AvatarDecorationRecord from "AvatarDecorationRecord" /* 6316 */;
-import ProfileEffectRecord from "ProfileEffectRecord" /* 6317 */;
-import ProfileFrameRecord from "ProfileFrameRecord" /* 6318 */;
-import CollectiblesProductUtils from "CollectiblesProductUtils" /* 6322 */;
-import ShopAssetConfigRecord from "ShopAssetConfigRecord" /* 6324 */;
-import PriceUtils from "PriceUtils" /* 6325 */;
+import PlatformUtils from "PlatformUtils" /* 1380 */;
+import PerksStateUtils from "PerksStateUtils" /* 1394 */;
+import user from "user" /* 1401 */;
+import NameplateRecord from "NameplateRecord" /* 2112 */;
+import CollectiblesItemType from "CollectiblesItemType" /* 2114 */;
+import EntitlementTypes from "EntitlementTypes" /* 2174 */;
+import PremiumUtilsDefault from "PremiumUtils" /* 2175 */;
+import AvatarDecorationRecord from "AvatarDecorationRecord" /* 6317 */;
+import ProfileEffectRecord from "ProfileEffectRecord" /* 6318 */;
+import ProfileFrameRecord from "ProfileFrameRecord" /* 6319 */;
+import CollectiblesProductUtils from "CollectiblesProductUtils" /* 6323 */;
+import ShopAssetConfigRecord from "ShopAssetConfigRecord" /* 6325 */;
+import PriceUtils from "PriceUtils" /* 6326 */;
 import CollectiblesShopConstants from "CollectiblesShopConstants" /* 1073 */;
 import Constants from "Constants" /* 1071 */;
 import size from "module_2" /* 2 */;
@@ -284,7 +284,7 @@ export function getBundleItemsPriceSum(bundledProducts, arg1) {
         return acc + num;
       }, 0);
     } else {
-      tmp(1379);
+      tmp(1380);
     }
     DEFAULT = constants2.DEFAULT;
     obj = require("PlatformUtils");
@@ -393,7 +393,7 @@ export function getProductDiscount(product, hasShopDiscount, DISCORD_ORB) {
           return acc + num;
         }, 0);
       } else {
-        tmp(1379);
+        tmp(1380);
       }
       DEFAULT = constants2.DEFAULT;
       obj = require("PlatformUtils");

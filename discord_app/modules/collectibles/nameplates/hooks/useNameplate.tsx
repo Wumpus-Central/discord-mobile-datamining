@@ -1,9 +1,9 @@
 // === Module 11385: useNameplate ===
 
 // Module 11385 (useNameplate)
-import utils from "utils" /* 2110 */;
+import utils from "utils" /* 2111 */;
 import noop from "module_19" /* 19 */;
-import GuildMemberStore from "GuildMemberStore" /* 4955 */;
+import GuildMemberStore from "GuildMemberStore" /* 4956 */;
 
 require = fn;
 const size = fn(2);

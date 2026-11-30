@@ -3,9 +3,9 @@
 // Module 18325 (ICYMIContentSettingControl)
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1112 */;
-import native from "native" /* 1186 */;
-import SegmentedControlState from "SegmentedControlState" /* 8617 */;
-import SegmentedControl from "SegmentedControl" /* 8618 */;
+import native from "native" /* 1187 */;
+import SegmentedControlState from "SegmentedControlState" /* 8618 */;
+import SegmentedControl from "SegmentedControl" /* 8619 */;
 import ICYMIUtils from "ICYMIUtils" /* 8923 */;
 import _modDef18326 from "module_18326" /* 18326 */;
 import _modDef18327 from "module_18327" /* 18327 */;
@@ -13,7 +13,7 @@ import _modDef18328 from "module_18328" /* 18328 */;
 import NativeICYMIActionCreatorsDefault from "NativeICYMIActionCreators" /* 18329 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
-import UserGuildSettingsStore from "UserGuildSettingsStore" /* 6167 */;
+import UserGuildSettingsStore from "UserGuildSettingsStore" /* 6168 */;
 import ICYMIStore from "ICYMIStore" /* 8914 */;
 
 require = fn;
@@ -102,7 +102,7 @@ function ContentSettingsControl(initialValue) {
 const View = fn(17).View;
 const jsxProd = fn(21);
 ({ jsx: closure_8, jsxs: closure_9 } = jsxProd);
-const createStyles = fn(5043);
+const createStyles = fn(5044);
 let obj2 = { customScoreWrapper: { marginVertical: nativeDefault.space.PX_16 }, warningText: null, icon: null, iconSelected: null, muted: null };
 let obj3 = { marginVertical: nativeDefault.space.PX_16 };
 obj2.warningText = { marginTop: nativeDefault.space.PX_8, marginHorizontal: nativeDefault.space.PX_12 };
@@ -152,11 +152,11 @@ export function GuildScoreSettings(guild) {
   let obj3 = { variant: "body-sm/semibold", color: "text-default", children: null };
   const intl = id(1112).intl;
   obj3.children = intl.string(id(1112).t.Clq6km);
-  const items3 = [closure_8(id(5634).Text, obj3), , , , ];
+  const items3 = [closure_8(id(5635).Text, obj3), , , , ];
   const obj4 = { variant: "body-xs/normal", color: "text-default", children: null };
   const intl2 = id(1112).intl;
   obj4.children = intl2.format(id(1112).t["0DhU2P"], { guildName: guild.name });
-  items3[1] = closure_8(id(5634).Text, obj4);
+  items3[1] = closure_8(id(5635).Text, obj4);
   let tmp11Result = null;
   if (!tmp5) {
     const obj6 = { style: tmp8.customScoreWrapper, children: null };
@@ -174,12 +174,12 @@ export function GuildScoreSettings(guild) {
   const obj10 = { value: !tmp5, onValueChange: callback, label: null, start: true, end: true };
   const intl3 = tmp(1112).intl;
   obj10.label = intl3.string(id(1112).t.oujX73);
-  obj9.children = closure_8(id(7549).TableSwitchRow, obj10);
+  obj9.children = closure_8(id(7550).TableSwitchRow, obj10);
   items3[3] = closure_8(View, obj9);
   const obj11 = { variant: "body-xs/normal", color: "text-muted", style: tmp8.warningText, children: null };
   const intl4 = tmp(1112).intl;
   obj11.children = intl4.string(id(1112).t.vRVs07);
-  items3[4] = closure_8(id(5634).Text, obj11);
+  items3[4] = closure_8(id(5635).Text, obj11);
   obj8.children = items3;
   return closure_9(View, obj8);
 }

@@ -2,7 +2,7 @@
 
 // Module 13560 (useGuildPowerupsWarningConfig)
 import util from "util" /* 1112 */;
-import _modDef2879 from "module_2879" /* 2879 */;
+import _modDef2880 from "module_2880" /* 2880 */;
 import noop from "module_19" /* 19 */;
 import AppliedGuildBoostStore from "AppliedGuildBoostStore" /* 13561 */;
 
@@ -50,10 +50,10 @@ export default function useGuildPowerupsWarningConfig(arg0, arg1) {
     } else {
       obj = { shouldShow: true, title: null, description: null, requiredBoostCount: null };
       const intl = util.intl;
-      obj.title = intl.string(_modDef2879.n5hQhc);
+      obj.title = intl.string(_modDef2880.n5hQhc);
       const intl2 = util.intl;
       const obj2 = { boostCount: diff, perksString: closure_1.join(", ") };
-      obj.description = intl2.formatToPlainString(_modDef2879.iAaAiG, obj2);
+      obj.description = intl2.formatToPlainString(_modDef2880.iAaAiG, obj2);
       obj.requiredBoostCount = diff;
     }
     return obj;

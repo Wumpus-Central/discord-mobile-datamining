@@ -2,13 +2,13 @@
 
 // Module 15392 (GuildActionSheetHeader)
 import nativeDefault from "native" /* 575 */;
-import GuildRecordUtils from "GuildRecordUtils" /* 4906 */;
-import ToastActionCreatorsDefault from "ToastActionCreators" /* 5725 */;
+import GuildRecordUtils from "GuildRecordUtils" /* 4907 */;
+import ToastActionCreatorsDefault from "ToastActionCreators" /* 5726 */;
 import GuildPopoutActionCreators from "GuildPopoutActionCreators" /* 15394 */;
 import noop from "module_19" /* 19 */;
 import GuildPopoutStore from "GuildPopoutStore" /* 15393 */;
-import GuildStore from "GuildStore" /* 4914 */;
-import GuildSubscriptionsStore from "GuildSubscriptionsStore" /* 7630 */;
+import GuildStore from "GuildStore" /* 4915 */;
+import GuildSubscriptionsStore from "GuildSubscriptionsStore" /* 7631 */;
 
 const require = globalThis.__r;
 
@@ -38,7 +38,7 @@ function CommunityPill(guildVisibility) {
     let tmp10 = closure_9;
   } else {
     const obj3 = { style: tmp.communityPillIcon, source: ExperimentalWebIcon(8741), disableColor: true };
-    tmp7Result = closure_9(tmp2(1186).Icon, obj3);
+    tmp7Result = closure_9(tmp2(1187).Icon, obj3);
     tmp10 = closure_9;
   }
   items = [tmp7Result, ];
@@ -54,7 +54,7 @@ const View = fn(17).View;
 const GuildFeatures = fn(1071).GuildFeatures;
 const jsxProd = fn(21);
 ({ jsx: closure_9, jsxs: closure_10 } = jsxProd);
-const createStyles = fn(5043);
+const createStyles = fn(5044);
 let obj2 = { content: { padding: 16 }, avatar: { borderRadius: 14.117647058823529, height: 60, width: 60 }, headerContainer: { backgroundColor: nativeDefault.colors.MOBILE_ACTIONSHEET_BACKGROUND }, avatarBackground: null, description: null, memberInfo: null, nameRow: null, communityPill: null, communityPillIcon: null, communityPillText: null, guildBanner: null };
 let size = { height: 68, width: 68, marginBottom: 12, marginLeft: -4, padding: 4, borderRadius: 16, alignContent: "center", justifyContent: "center", backgroundColor: nativeDefault.colors.MOBILE_ACTIONSHEET_BACKGROUND };
 obj2.avatarBackground = size;
@@ -64,7 +64,7 @@ obj2.nameRow = { flexDirection: "row", alignItems: "center", marginTop: 8 };
 let obj3 = { backgroundColor: nativeDefault.colors.MOBILE_ACTIONSHEET_BACKGROUND };
 obj2.communityPill = { flexDirection: "row", alignItems: "center", backgroundColor: nativeDefault.colors.INTERACTIVE_BACKGROUND_HOVER, paddingTop: 4, paddingRight: 8, paddingBottom: 4, paddingLeft: 6, borderRadius: nativeDefault.radii.round };
 obj2.communityPillIcon = { width: 16, height: 16, marginRight: 6 };
-const PlatformUtils = fn(1359);
+const PlatformUtils = fn(1360);
 let num;
 if (PlatformUtils.isAndroid()) {
   num = 14;

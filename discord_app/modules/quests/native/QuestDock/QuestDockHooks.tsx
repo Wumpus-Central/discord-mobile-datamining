@@ -3,14 +3,14 @@
 // Module 16692 (QuestDockHooks)
 import initialize from "initialize" /* 504 */;
 import nativeDefault from "native" /* 575 */;
-import useWindowDimensionsDefault from "useWindowDimensions" /* 1495 */;
-import _mod1654 from "module_1654" /* 1654 */;
-import _mod1707 from "module_1707" /* 1707 */;
-import asyncRequireImpl from "asyncRequireImpl" /* 2120 */;
-import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5257 */;
-import useToken from "useToken" /* 5607 */;
-import QuestTypes from "QuestTypes" /* 6874 */;
-import AnalyticsTypes from "AnalyticsTypes" /* 8393 */;
+import useWindowDimensionsDefault from "useWindowDimensions" /* 1496 */;
+import _mod1655 from "module_1655" /* 1655 */;
+import _mod1708 from "module_1708" /* 1708 */;
+import asyncRequireImpl from "asyncRequireImpl" /* 2121 */;
+import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5258 */;
+import useToken from "useToken" /* 5608 */;
+import QuestTypes from "QuestTypes" /* 6875 */;
+import AnalyticsTypes from "AnalyticsTypes" /* 8394 */;
 import ClientThemesOverrides from "ClientThemesOverrides" /* 9014 */;
 import cheapWorkletShallowEqual from "cheapWorkletShallowEqual" /* 9797 */;
 import captureAdUserAction from "captureAdUserAction" /* 9859 */;
@@ -30,7 +30,7 @@ import QuestDockStore from "QuestDockStore" /* 16693 */;
 const require = globalThis.__r;
 
 require = fn;
-const QuestConstants = fn(6871);
+const QuestConstants = fn(6872);
 ({ DEFAULT_PORTRAIT_ASPECT_RATIO: closure_6, QuestDockMode: metroImportDefault } = QuestConstants);
 const QuestDockConstants = fn(16695);
 ({ QUEST_DOCK_CLOSED_HEIGHT: closure_8, QUEST_DOCK_COLLAPSED_HEIGHT: closure_9, QUEST_DOCK_EXTERNAL_OFFSET_CLOSED: closure_10, QUEST_DOCK_EXTERNAL_OFFSET_COLLAPSED_WITH_YOU_BAR: closure_11, QUEST_DOCK_EXTERNAL_OFFSET_EXPANDED_WITH_YOU_BAR: closure_12, QUEST_DOCK_VERTICAL_EDGE_GUTTER_EXPANDED: map1 } = QuestDockConstants);
@@ -68,7 +68,7 @@ export function useQuestDockModeAnimatedReaction() {
   QuestDockHooksTsx1.__closure = items1;
   QuestDockHooksTsx1.__workletHash = 11315308449480;
   QuestDockHooksTsx1.__initData = tmp8;
-  const items2 = [closure_15, cheapWorkletShallowEqual.cheapWorkletShallowEqual, height, _mod1707.scheduleOnRN, setRestingQuestDockMode, questDockWrapperSpecs, QuestDockUtils.getQuestDockCollapsedWidth, youBarHorizontalMargin, React6, activeQuestDockMode, QuestDockUtils.getQuestDockClosedWidth, React5, QuestDockUtils.getQuestDockExpandedHeightLimits, youBarTotalHeight, state, QuestDockUtils.getQuestDockExpandedWidth];
+  const items2 = [closure_15, cheapWorkletShallowEqual.cheapWorkletShallowEqual, height, _mod1708.scheduleOnRN, setRestingQuestDockMode, questDockWrapperSpecs, QuestDockUtils.getQuestDockCollapsedWidth, youBarHorizontalMargin, React6, activeQuestDockMode, QuestDockUtils.getQuestDockClosedWidth, React5, QuestDockUtils.getQuestDockExpandedHeightLimits, youBarTotalHeight, state, QuestDockUtils.getQuestDockExpandedWidth];
   c0 = undefined;
   c1 = undefined;
   c2 = undefined;
@@ -193,7 +193,7 @@ export function useQuestDockModeAnimatedReaction() {
   QuestDockHooksTsx2.__closure = items3;
   QuestDockHooksTsx2.__workletHash = 14570820956228;
   QuestDockHooksTsx2.__initData = tmp14;
-  const animatedReaction = _mod1654.useAnimatedReaction(QuestDockHooksTsx1, QuestDockHooksTsx2);
+  const animatedReaction = _mod1655.useAnimatedReaction(QuestDockHooksTsx1, QuestDockHooksTsx2);
 }
 export function useQuestDockExternalOffset() {
   items = [QuestDockStore];

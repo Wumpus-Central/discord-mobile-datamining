@@ -1,7 +1,7 @@
 // === Module 19267: RestrictedMessagePreviewLayout ===
 
 // Module 19267 (RestrictedMessagePreviewLayout)
-import native from "native" /* 1186 */;
+import native from "native" /* 1187 */;
 import size from "module_2" /* 2 */;
 
 const tmp2 = native.AVATAR_SIZE_MAP[native.AvatarSizes.NORMAL];

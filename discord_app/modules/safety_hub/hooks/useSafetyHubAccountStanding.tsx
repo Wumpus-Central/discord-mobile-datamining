@@ -2,7 +2,7 @@
 
 // Module 12551 (useSafetyHubAccountStanding)
 import initialize from "initialize" /* 504 */;
-import SafetyHubStore from "SafetyHubStore" /* 7912 */;
+import SafetyHubStore from "SafetyHubStore" /* 7913 */;
 
 require = fn;
 const size = fn(2);

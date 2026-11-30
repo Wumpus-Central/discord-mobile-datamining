@@ -3,7 +3,7 @@
 // Module 17228 (GeneratedTestUsersStore)
 import initializeDefault from "initialize" /* 504 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
-import UserRecord from "UserRecord" /* 1406 */;
+import UserRecord from "UserRecord" /* 1407 */;
 
 function handleAddUser(id) {
   if (null == closure_1.users) {

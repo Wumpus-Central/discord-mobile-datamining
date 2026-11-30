@@ -2,7 +2,7 @@
 
 // Module 11371 (TvIcon)
 import nativeDefault from "native" /* 575 */;
-import BaseIconImage from "BaseIconImage" /* 5729 */;
+import BaseIconImage from "BaseIconImage" /* 5730 */;
 import _mod11372 from "module_11372" /* 11372 */;
 import noop from "module_19" /* 19 */;
 

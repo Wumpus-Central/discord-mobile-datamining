@@ -2,8 +2,8 @@
 
 // Module 11220 (CollectiblesWishlistUtils)
 import util from "util" /* 1112 */;
-import CollectiblesItemType from "CollectiblesItemType" /* 2113 */;
-import CollectiblesUtils from "CollectiblesUtils" /* 6323 */;
+import CollectiblesItemType from "CollectiblesItemType" /* 2114 */;
+import CollectiblesUtils from "CollectiblesUtils" /* 6324 */;
 import size from "module_2" /* 2 */;
 
 let result = size.fileFinishedImporting("modules/wishlists/CollectiblesWishlistUtils.tsx");

@@ -1,8 +1,8 @@
-// === Module 5647: ButtonConstants ===
+// === Module 5648: ButtonConstants ===
 
-// Module 5647 (ButtonConstants)
+// Module 5648 (ButtonConstants)
 import nativeDefault from "native" /* 575 */;
-import Icon_mod from "Icon" /* 5643 */;
+import Icon_mod from "Icon" /* 5644 */;
 import size from "module_2" /* 2 */;
 
 const SMALL = Icon.IconSizes.SMALL;

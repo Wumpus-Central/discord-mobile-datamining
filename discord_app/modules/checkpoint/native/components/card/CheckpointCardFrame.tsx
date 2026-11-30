@@ -2,8 +2,8 @@
 
 // Module 12643 (CheckpointCardFrame)
 import nativeDefault from "native" /* 575 */;
-import CheckpointCardColors from "CheckpointCardColors" /* 6422 */;
-import inlineStyles from "inlineStyles" /* 7946 */;
+import CheckpointCardColors from "CheckpointCardColors" /* 6423 */;
+import inlineStyles from "inlineStyles" /* 7947 */;
 import ClydeIcon from "ClydeIcon" /* 11664 */;
 import _modDef12644 from "module_12644" /* 12644 */;
 import CheckpointCharacterCompositeDefault from "CheckpointCharacterComposite" /* 12645 */;
@@ -21,7 +21,7 @@ let c10 = 0;
 let c11 = 432;
 let c12 = 326;
 const styles = { x: -1, y: 0, width: 433, height: 469 };
-const createStyles = fn(5043);
+const createStyles = fn(5044);
 let closure_14 = createStyles.createStyles({ canvas: { overflow: "hidden", transformOrigin: "top left" }, layer: { position: "absolute", top: 0, left: 0 }, cardTexture: { isolation: "isolate" }, textureOverlay: { mixBlendMode: "overlay" }, logo: { position: "absolute", top: 0, left: 0, width: 44, height: 44, alignItems: "center", justifyContent: "center" } });
 let size = fn(2);
 const result = size.fileFinishedImporting("modules/checkpoint/native/components/card/CheckpointCardFrame.tsx");

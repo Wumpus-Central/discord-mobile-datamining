@@ -2,7 +2,7 @@
 
 // Module 13883 (useNextTenureBadge)
 import useTenureBadging from "useTenureBadging" /* 9852 */;
-import PremiumConstants from "PremiumConstants" /* 1389 */;
+import PremiumConstants from "PremiumConstants" /* 1390 */;
 import size from "module_2" /* 2 */;
 
 ({ TIERED_TENURE_BADGE_ORDER: c2, TENURE_BADGES: c3 } = PremiumConstants);

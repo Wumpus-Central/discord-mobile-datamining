@@ -1,7 +1,7 @@
 // === Module 10040: useIsPrivateChannelWithEnabledActivities ===
 
 // Module 10040 (useIsPrivateChannelWithEnabledActivities)
-import ChannelStore from "ChannelStore" /* 4892 */;
+import ChannelStore from "ChannelStore" /* 4893 */;
 
 const require = globalThis.__r;
 

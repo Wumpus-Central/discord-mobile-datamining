@@ -2,15 +2,15 @@
 
 // Module 13419 (useVoicePanelDockLevelProps)
 import noop from "module_19" /* 19 */;
-import ChannelStore from "ChannelStore" /* 4892 */;
-import MediaEngineStore from "MediaEngineStore" /* 2132 */;
-import SelectedChannelStore from "SelectedChannelStore" /* 4946 */;
-import SpeakingStore from "SpeakingStore" /* 6852 */;
+import ChannelStore from "ChannelStore" /* 4893 */;
+import MediaEngineStore from "MediaEngineStore" /* 2133 */;
+import SelectedChannelStore from "SelectedChannelStore" /* 4947 */;
+import SpeakingStore from "SpeakingStore" /* 6853 */;
 
 const require = globalThis.__r;
 
 const require = fn;
-const DEFAULT_VAD_THRESHOLD = fn(2132).DEFAULT_VAD_THRESHOLD;
+const DEFAULT_VAD_THRESHOLD = fn(2133).DEFAULT_VAD_THRESHOLD;
 let closure_9 = fn(13420).VoicePanelDockHiddenContext;
 const InputModes = fn(1071).InputModes;
 let closure_11 = { tween: true, riseDurationMs: 90, fallDurationMs: 180, tweenFrameRate: 20 };

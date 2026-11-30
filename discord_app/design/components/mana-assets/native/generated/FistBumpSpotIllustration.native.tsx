@@ -1,7 +1,7 @@
 // === Module 13897: FistBumpSpotIllustration ===
 
 // Module 13897 (FistBumpSpotIllustration)
-import assetHelpers from "assetHelpers" /* 7261 */;
+import assetHelpers from "assetHelpers" /* 7262 */;
 import _modDef13898 from "module_13898" /* 13898 */;
 import _modDef13899 from "module_13899" /* 13899 */;
 import _modDef13900 from "module_13900" /* 13900 */;

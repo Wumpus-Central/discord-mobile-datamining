@@ -1,7 +1,7 @@
-// === Module 7718: ConjurePerfTraceFrameLaunch ===
+// === Module 7719: ConjurePerfTraceFrameLaunch ===
 
-// Module 7718 (ConjurePerfTraceFrameLaunch)
-import FrameLaunchTimingTypes from "FrameLaunchTimingTypes" /* 7685 */;
+// Module 7719 (ConjurePerfTraceFrameLaunch)
+import FrameLaunchTimingTypes from "FrameLaunchTimingTypes" /* 7686 */;
 import size from "module_2" /* 2 */;
 
 function frameLaunchTraceId(launchId) {

@@ -2,14 +2,14 @@
 
 // Module 16273 (TwoFASetupScan)
 import nativeDefault from "native" /* 575 */;
-import ClipboardUtils from "ClipboardUtils" /* 7538 */;
+import ClipboardUtils from "ClipboardUtils" /* 7539 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
 const jsxProd = fn(21);
 ({ jsx: closure_4, jsxs: hasOwnProperty } = jsxProd);
-const createStyles = fn(5043);
+const createStyles = fn(5044);
 let obj2 = { container: { flex: 1, alignItems: "center", justifyContent: "center" }, copy: { color: nativeDefault.colors.TEXT_BRAND } };
 let closure_6 = createStyles.createStyles(obj2);
 const size = fn(2);
@@ -33,15 +33,15 @@ export default function TwoFASetupScan(totpSecret) {
   obj3.style = items1;
   const intl = totpSecret(1112).intl;
   obj3.children = intl.string(totpSecret(1112).t["hg/+aT"]);
-  const items2 = [closure_4(totpSecret(1186).LegacyText, obj3), , , ];
+  const items2 = [closure_4(totpSecret(1187).LegacyText, obj3), , , ];
   const obj4 = { style: null, children: null };
   const items3 = [, ];
   ({ modalBody: arr4[0], text: arr4[1] } = twoFASetupStyles);
   obj4.style = items3;
   const intl2 = totpSecret(1112).intl;
   obj4.children = intl2.string(totpSecret(1112).t["UQR+Qy"]);
-  items2[1] = closure_4(totpSecret(1186).LegacyText, obj4);
-  items2[2] = closure_4(totpSecret(5634).Text, { variant: "body-md/semibold", style: { textAlign: "center" }, children: totpSecret });
+  items2[1] = closure_4(totpSecret(1187).LegacyText, obj4);
+  items2[2] = closure_4(totpSecret(5635).Text, { variant: "body-md/semibold", style: { textAlign: "center" }, children: totpSecret });
   const obj5 = { accessibilityRole: "button", onPress: callback, children: null };
   const obj6 = { style: tmp.copy, children: null };
   const intl3 = totpSecret(1112).intl;
@@ -54,9 +54,9 @@ export default function TwoFASetupScan(totpSecret) {
   }
   const obj7 = { children: null };
   obj6.children = stringResult;
-  obj5.children = closure_4(totpSecret(1186).LegacyText, obj6);
-  items2[3] = closure_4(totpSecret(6152).PressableOpacity, obj5);
+  obj5.children = closure_4(totpSecret(1187).LegacyText, obj6);
+  items2[3] = closure_4(totpSecret(6153).PressableOpacity, obj5);
   obj2.children = items2;
-  obj7.children = closure_5(totpSecret(7480).SafeAreaPaddingView, obj2);
+  obj7.children = closure_5(totpSecret(7481).SafeAreaPaddingView, obj2);
   return closure_4(totpSecret(16267).TwoFASetupModalScreen, obj7);
 };

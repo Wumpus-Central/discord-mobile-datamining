@@ -1,8 +1,8 @@
 // === Module 19737: reportMalformedStorageValues ===
 
 // Module 19737 (reportMalformedStorageValues)
-import SentryUtilsDefault from "SentryUtils" /* 1242 */;
-import _mod4922 from "module_4922" /* 4922 */;
+import SentryUtilsDefault from "SentryUtils" /* 1243 */;
+import _mod4923 from "module_4923" /* 4923 */;
 import size from "module_2" /* 2 */;
 
 let c3 = false;
@@ -10,9 +10,9 @@ const result = size.fileFinishedImporting("modules/app_database/app/reportMalfor
 
 export default function reportMalformedStorageValues(source) {
   if (!c3) {
-    const Stats = _mod4922.Stats;
+    const Stats = _mod4923.Stats;
     const malformedValueCountResult = Stats.malformedValueCount();
-    const Stats2 = _mod4922.Stats;
+    const Stats2 = _mod4923.Stats;
     const malformedEntryCountResult = Stats2.malformedEntryCount();
     if (!tmp5) {
       c3 = true;

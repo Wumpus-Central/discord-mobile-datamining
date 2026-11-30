@@ -3,16 +3,16 @@
 // Module 11903 (ChannelHeaderShared)
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1112 */;
-import native from "native" /* 1186 */;
-import PlatformUtils from "PlatformUtils" /* 1379 */;
-import AvatarUtilsDefault from "AvatarUtils" /* 1413 */;
-import useToken from "useToken" /* 5607 */;
-import Text_Text from "Text/Text" /* 5634 */;
-import useChannelName from "useChannelName" /* 5659 */;
-import FastImageDefault from "FastImage" /* 5730 */;
-import Pressables from "Pressables" /* 6152 */;
-import utils_ChannelUtils from "utils/ChannelUtils" /* 7096 */;
-import BotTagDefault from "BotTag" /* 8633 */;
+import native from "native" /* 1187 */;
+import PlatformUtils from "PlatformUtils" /* 1380 */;
+import AvatarUtilsDefault from "AvatarUtils" /* 1414 */;
+import useToken from "useToken" /* 5608 */;
+import Text_Text from "Text/Text" /* 5635 */;
+import useChannelName from "useChannelName" /* 5660 */;
+import FastImageDefault from "FastImage" /* 5731 */;
+import Pressables from "Pressables" /* 6153 */;
+import utils_ChannelUtils from "utils/ChannelUtils" /* 7097 */;
+import BotTagDefault from "BotTag" /* 8634 */;
 import GroupDMAvatarDefault from "GroupDMAvatar" /* 9617 */;
 import UsernameWithEffectsDefault from "UsernameWithEffects" /* 9810 */;
 import ConjureAppIconTileDefault from "ConjureAppIconTile" /* 11567 */;
@@ -20,8 +20,8 @@ import _modDef11904 from "module_11904" /* 11904 */;
 import GuildActionSheetMemberCountDefault from "GuildActionSheetMemberCount" /* 11905 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
-import RelationshipStore from "RelationshipStore" /* 4985 */;
-import UserStore from "UserStore" /* 1387 */;
+import RelationshipStore from "RelationshipStore" /* 4986 */;
+import UserStore from "UserStore" /* 1388 */;
 
 require = fn;
 function TitleWrapper(headerAccessibilityLabel) {
@@ -97,7 +97,7 @@ function GroupDMIcon(channel) {
 function UserAvatar(user) {
   user = user.user;
   ({ status, isMobileOnline, isVROnline } = user);
-  const obj = { user, avatarDecoration: user.avatarDecoration, guildId: "Boolean", size: native.AvatarSizes.REFRESH_MEDIUM_32, status: "done", isMobileOnline: true, isVROnline: null, style: "secondary", autoStatusCutout: true };
+  const obj = { user, avatarDecoration: user.avatarDecoration, guildId: "Boolean", size: native.AvatarSizes.REFRESH_MEDIUM_32, status: null, isMobileOnline: null, isVROnline: null, style: null, autoStatusCutout: null };
   let tmp3 = null;
   if (!user.isSystemUser()) {
     tmp3 = status;
@@ -215,7 +215,7 @@ get_ActivityIndicator = fn(17);
 const jsxProd = fn(21);
 ({ jsx: closure_8, jsxs: closure_9, Fragment: closure_10 } = jsxProd);
 let c11 = 16;
-const createStyles = fn(5043);
+const createStyles = fn(5044);
 let closure_12 = createStyles.createStyles(() => {
   const obj = { wrapper: { flex: 1, alignItems: "center", flexShrink: 1, flexDirection: "row", paddingEnd: 8 }, channelContent: { flex: 1, flexShrink: 1, justifyContent: "center", marginTop: 4 }, nameWithArrow: { flexDirection: "row", alignItems: "center", flexShrink: 1 }, channelNameContainer: { flexShrink: 1 }, channelName: { flexShrink: 1 }, arrowIcon: { tintColor: nativeDefault.colors.INTERACTIVE_TEXT_DEFAULT, flexShrink: 0, flexGrow: 0, marginTop: 2, marginLeft: 2 }, channelIcon: { marginRight: 12, flexShrink: 0 }, channelIconWrapper: { width: 32, height: 32, justifyContent: "center", alignItems: "center" }, guildChannelIcon: null, subTitleContainer: null, appSubTitle: null, appIcon: null, appName: null, noApp: null, skeletonIcon: null, skeletonName: null, parentChannelName: null };
   const obj2 = { tintColor: nativeDefault.colors.INTERACTIVE_TEXT_DEFAULT, flexShrink: 0, flexGrow: 0, marginTop: 2, marginLeft: 2 };

@@ -2,7 +2,7 @@
 
 // Module 11869 (SafetyToolsCrisisTextLineActionSheet)
 import nativeDefault from "native" /* 575 */;
-import LinkingDefault from "Linking" /* 5722 */;
+import LinkingDefault from "Linking" /* 5723 */;
 import SafetyWarningUtils from "SafetyWarningUtils" /* 11836 */;
 import SafetyToolsActionSheetWrapperDefault from "SafetyToolsActionSheetWrapper" /* 11870 */;
 import noop from "module_19" /* 19 */;
@@ -13,7 +13,7 @@ const Constants = fn(11829);
 ({ CRISIS_TEXT_LINE_SMS_URI: closure_4, CRISIS_TEXT_LINE_URL: hasOwnProperty } = Constants);
 const jsxProd = fn(21);
 ({ jsx: closure_6, jsxs: metroImportDefault } = jsxProd);
-const createStyles = fn(5043);
+const createStyles = fn(5044);
 let obj2 = { container: { display: "flex", alignItems: "center", gap: nativeDefault.space.PX_16, padding: nativeDefault.space.PX_16, paddingTop: 0 }, description: null };
 let obj3 = { display: "flex", alignItems: "center", gap: nativeDefault.space.PX_16, padding: nativeDefault.space.PX_16, paddingTop: 0 };
 obj2.description = { textAlign: "center", marginBottom: nativeDefault.space.PX_8, maxWidth: 300 };
@@ -34,7 +34,7 @@ export default function SafetyToolsCrisisTextLineActionSheet(trackAnalyticsEvent
   const obj3 = { variant: "body-md/medium", color: "text-default", style: tmp.description, children: null };
   const intl2 = trackAnalyticsEvent(1112).intl;
   obj3.children = intl2.string(trackAnalyticsEvent(1112).t.uicS5l);
-  items = [closure_6(trackAnalyticsEvent(5634).Text, obj3), , ];
+  items = [closure_6(trackAnalyticsEvent(5635).Text, obj3), , ];
   const obj4 = { variant: "secondary", size: "lg", text: null, grow: true, onPress: null };
   const intl3 = trackAnalyticsEvent(1112).intl;
   obj4.text = intl3.string(trackAnalyticsEvent(1112).t.lkUb4S);
@@ -42,7 +42,7 @@ export default function SafetyToolsCrisisTextLineActionSheet(trackAnalyticsEvent
     LinkingDefault.openURL(React4);
     trackAnalyticsEvent(SafetyWarningUtils.CtaEventTypes.USER_SAFETY_TOOLS_CTL_SMS);
   };
-  items[1] = closure_6(trackAnalyticsEvent(5641).Button, obj4);
+  items[1] = closure_6(trackAnalyticsEvent(5642).Button, obj4);
   const obj5 = { variant: "secondary", size: "lg", text: null, grow: true, onPress: null };
   const intl4 = trackAnalyticsEvent(1112).intl;
   obj5.text = intl4.string(trackAnalyticsEvent(1112).t.ogLlvy);
@@ -50,7 +50,7 @@ export default function SafetyToolsCrisisTextLineActionSheet(trackAnalyticsEvent
     LinkingDefault.openURL(hasOwnProperty);
     trackAnalyticsEvent(SafetyWarningUtils.CtaEventTypes.USER_SAFETY_TOOLS_CTL_WEB);
   };
-  items[2] = closure_6(trackAnalyticsEvent(5641).Button, obj5);
+  items[2] = closure_6(trackAnalyticsEvent(5642).Button, obj5);
   obj2.children = items;
   obj.children = closure_7(View, obj2);
   return closure_6(SafetyToolsActionSheetWrapperDefault, obj);

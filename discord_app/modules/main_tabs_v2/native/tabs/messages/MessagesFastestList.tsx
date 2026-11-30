@@ -2,8 +2,8 @@
 
 // Module 17845 (MessagesFastestList)
 import nativeDefault from "native" /* 575 */;
-import FastestListPropsPlaceholder from "FastestListPropsPlaceholder" /* 7418 */;
-import FastestListItemTypeDefault from "FastestListItemType" /* 7420 */;
+import FastestListPropsPlaceholder from "FastestListPropsPlaceholder" /* 7419 */;
+import FastestListItemTypeDefault from "FastestListItemType" /* 7421 */;
 import MessagesItemChannel from "MessagesItemChannel" /* 17773 */;
 import MessagesItemPlaceholderDefault from "MessagesItemPlaceholder" /* 17783 */;
 import MessagesItemSuggestedFriend from "MessagesItemSuggestedFriend" /* 17784 */;
@@ -15,7 +15,7 @@ const MessagesItemSeparatorDefault = MessagesItemSeparator;
 
 require = fn;
 const jsx = fn(21).jsx;
-const createStyles = fn(5043);
+const createStyles = fn(5044);
 let closure_5 = createStyles.createStyles(() => {
   const obj = { placeholder: { backgroundColor: nativeDefault.colors.BORDER_SUBTLE } };
   return obj;

@@ -2,11 +2,11 @@
 
 // Module 17483 (UserSettingsDesignSystemAnimatedAsset)
 import nativeDefault from "native" /* 575 */;
-import asyncRequireImpl from "asyncRequireImpl" /* 2120 */;
-import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5257 */;
-import Text_Text from "Text/Text" /* 5634 */;
-import TableRadioGroup from "TableRadioGroup" /* 7251 */;
-import TableRadioRow from "TableRadioRow" /* 7253 */;
+import asyncRequireImpl from "asyncRequireImpl" /* 2121 */;
+import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5258 */;
+import Text_Text from "Text/Text" /* 5635 */;
+import TableRadioGroup from "TableRadioGroup" /* 7252 */;
+import TableRadioRow from "TableRadioRow" /* 7254 */;
 import valuesAll from "values" /* 17484 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
@@ -295,10 +295,10 @@ let c10 = "Asset default";
 let c11 = "UserSettingsDesignSystemAnimatedAssetPicker";
 let closure_12 = { "100%": "100%", "75%": "75%", "50%": "50%" };
 let closure_13 = { "Fill the width": {}, "Width 50%": { width: "50%" }, "Width 200": { width: 200 }, "Height 120": { height: 120 }, "300 × 300": { width: 300, height: 300 }, "340 × 120": { width: 340, height: 120 } };
-let closure_14 = { "Asset's own": "color", "1/1": -1454778898439547000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000, "16/9": 16476495177582117000000000000000000000000000000000000000000000000000000000000000000, "4/3": 0.00000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000004585641774332, "9/16": 0.000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000008630548333096192 };
+let closure_14 = { "Asset's own": "color", "1/1": -22198164591761140000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000, "16/9": 0.00000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000192894200178636, "4/3": 0.00000000000000000000000000000000000000000000000000000000000004133487280263098, "9/16": 16093846170754830000000000000000000000000000000000000000000000000000000000000000000000000 };
 let items = ["Asset default", "center", "top", "bottom", "left", "right", "top-left", "top-right", "bottom-left", "bottom-right"];
-let obj = { "Asset default": "color", Transparent: true, "Opaque #5865f2": true, "Translucent #5865f280": true, "Translucent red #ff000080": true, "Token: background base low": nativeDefault.colors.BACKGROUND_BASE_LOW };
-const createStyles = fn(5043);
+let obj = { "Asset default": "color", Transparent: false, "Opaque #5865f2": false, "Translucent #5865f280": false, "Translucent red #ff000080": false, "Token: background base low": nativeDefault.colors.BACKGROUND_BASE_LOW };
+const createStyles = fn(5044);
 let obj3 = { container: { padding: nativeDefault.space.PX_16 }, stage: null, greyStage: null, measure: null, boxEdge: null };
 let obj4 = { padding: nativeDefault.space.PX_16 };
 obj3.stage = { padding: nativeDefault.space.PX_8, borderRadius: nativeDefault.radii.sm };
@@ -308,7 +308,7 @@ obj3.measure = { alignItems: "flex-start" };
 const rect = { position: "absolute", top: 0, left: 0, borderWidth: 1, borderStyle: "dashed", borderColor: nativeDefault.colors.BORDER_STRONG };
 obj3.boxEdge = rect;
 let closure_17 = createStyles.createStyles(obj3);
-const PlatformUtils = fn(1359);
+const PlatformUtils = fn(1360);
 let str = "android";
 if (PlatformUtils.isIOS()) {
   str = "ios";

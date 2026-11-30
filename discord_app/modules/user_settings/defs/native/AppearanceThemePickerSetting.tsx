@@ -3,7 +3,7 @@
 // Module 16893 (AppearanceThemePickerSetting)
 import initialize from "initialize" /* 504 */;
 import util from "util" /* 1112 */;
-import ThemeStore from "ThemeStore" /* 1191 */;
+import ThemeStore from "ThemeStore" /* 1192 */;
 
 require = fn;
 const SettingBuilders = fn(11972);

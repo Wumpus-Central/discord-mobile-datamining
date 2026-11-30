@@ -3,11 +3,11 @@
 // Module 17335 (PremiumTrialOfferActionSheetContent)
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1112 */;
-import PremiumUtils from "PremiumUtils" /* 2174 */;
-import Text_Text from "Text/Text" /* 5634 */;
-import components_Button_Button from "components/Button/Button" /* 5641 */;
-import FolderIcon from "FolderIcon" /* 7140 */;
-import NitroFileUploadExperiments from "NitroFileUploadExperiments" /* 8129 */;
+import PremiumUtils from "PremiumUtils" /* 2175 */;
+import Text_Text from "Text/Text" /* 5635 */;
+import components_Button_Button from "components/Button/Button" /* 5642 */;
+import FolderIcon from "FolderIcon" /* 7141 */;
+import NitroFileUploadExperiments from "NitroFileUploadExperiments" /* 8130 */;
 import NitroWheelIcon from "NitroWheelIcon" /* 9638 */;
 import UserIcon from "UserIcon" /* 12418 */;
 import ChatSmileIcon from "ChatSmileIcon" /* 14731 */;
@@ -17,10 +17,10 @@ import noop from "module_19" /* 19 */;
 
 require = fn;
 const View = fn(17).View;
-const PremiumTypes = fn(1389).PremiumTypes;
+const PremiumTypes = fn(1390).PremiumTypes;
 const jsxProd = fn(21);
 ({ jsx: hasOwnProperty, jsxs: closure_6 } = jsxProd);
-const createStyles = fn(5043);
+const createStyles = fn(5044);
 let closure_7 = createStyles.createStyles({ contentContainer: { paddingHorizontal: 36, paddingTop: 18, paddingBottom: 36, width: "100%", alignItems: "flex-start", display: "flex", flexDirection: "column", gap: 0 }, buttonContainer: { marginVertical: 6, width: "100%", height: 48 }, title: { width: "100%", textAlign: "center" }, heroIllustrationContainer: { alignItems: "center", justifyContent: "center", height: 188, width: "100%" } });
 const size = fn(2);
 const result = size.fileFinishedImporting("modules/premium/native/trials/PremiumTrialOfferActionSheetContent.tsx");

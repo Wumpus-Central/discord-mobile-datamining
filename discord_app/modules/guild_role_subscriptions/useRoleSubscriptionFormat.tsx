@@ -2,13 +2,13 @@
 
 // Module 20278 (useRoleSubscriptionFormat)
 import noop from "module_19" /* 19 */;
-import GuildRoleStore from "GuildRoleStore" /* 4949 */;
-import GuildStore from "GuildStore" /* 4914 */;
+import GuildRoleStore from "GuildRoleStore" /* 4950 */;
+import GuildStore from "GuildStore" /* 4915 */;
 
 const require = globalThis.__r;
 
 const require = fn;
-const hasPermission = fn(4950).hasPermission;
+const hasPermission = fn(4951).hasPermission;
 const constants = fn(16831).GuildRoleSubscriptionFormat;
 const Permissions = fn(1071).Permissions;
 const size = fn(2);

@@ -2,12 +2,12 @@
 
 // Module 13508 (useGuildPowerupRollbackModalConfig)
 import util from "util" /* 1112 */;
-import _modDef2879 from "module_2879" /* 2879 */;
-import dismissible_content from "dismissible_content" /* 4876 */;
+import _modDef2880 from "module_2880" /* 2880 */;
+import dismissible_content from "dismissible_content" /* 4877 */;
 import getGuildPowerupFormattedDateStringDefault from "getGuildPowerupFormattedDateString" /* 13496 */;
 import noop from "module_19" /* 19 */;
-import GuildStore from "GuildStore" /* 4914 */;
-import GuildPowerupsStore from "GuildPowerupsStore" /* 8297 */;
+import GuildStore from "GuildStore" /* 4915 */;
+import GuildPowerupsStore from "GuildPowerupsStore" /* 8298 */;
 
 const require = globalThis.__r;
 
@@ -23,11 +23,11 @@ function getGuildThemeRollbackModalConfig(storeRemovalDate) {
       const intl = util.intl;
       const obj2 = { dateString: tmp3 };
       const _HermesInternal = HermesInternal;
-      obj.header = "" + storeRemovalDate.title + " " + intl.formatToPlainString(_modDef2879["6e2ry1"], obj2);
+      obj.header = "" + storeRemovalDate.title + " " + intl.formatToPlainString(_modDef2880["6e2ry1"], obj2);
       const intl2 = util.intl;
       const obj5 = { startDate: tmp3, endDate: tmp3, perkName: null, boostCount: null };
       ({ title: obj3.perkName, cost: obj3.boostCount } = storeRemovalDate);
-      items = [intl2.formatToPlainString(_modDef2879.jd8fki, obj5)];
+      items = [intl2.formatToPlainString(_modDef2880.jd8fki, obj5)];
       obj.bodies = items;
       return obj;
     }

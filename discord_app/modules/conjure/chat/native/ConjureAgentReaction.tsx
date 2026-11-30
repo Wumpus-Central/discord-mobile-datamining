@@ -2,16 +2,16 @@
 
 // Module 18722 (ConjureAgentReaction)
 import nativeDefault from "native" /* 575 */;
-import AvatarUtilsDefault from "AvatarUtils" /* 1413 */;
-import UserSettings from "UserSettings" /* 4868 */;
-import EmojiDefault from "Emoji" /* 7488 */;
-import conjureAgentReaction from "conjureAgentReaction" /* 7663 */;
+import AvatarUtilsDefault from "AvatarUtils" /* 1414 */;
+import UserSettings from "UserSettings" /* 4869 */;
+import EmojiDefault from "Emoji" /* 7489 */;
+import conjureAgentReaction from "conjureAgentReaction" /* 7664 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
 const View = fn(17).View;
 const jsx = fn(21).jsx;
-const createStyles = fn(5043);
+const createStyles = fn(5044);
 let obj2 = { pill: { alignSelf: "flex-start", alignItems: "center", justifyContent: "center", marginTop: nativeDefault.space.PX_4, paddingHorizontal: nativeDefault.space.PX_6, paddingVertical: 2, borderWidth: 1, borderColor: nativeDefault.colors.BORDER_MUTED, borderRadius: nativeDefault.radii.sm, backgroundColor: nativeDefault.colors.BACKGROUND_MOD_SUBTLE }, emoji: { width: 18, height: 18 } };
 let closure_5 = createStyles.createStyles(obj2);
 const size = fn(2);

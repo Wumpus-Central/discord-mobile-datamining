@@ -3,11 +3,11 @@
 // Module 15203 (OnlineFriendsStore)
 import initializeDefault from "initialize" /* 504 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
-import ApexExperiment from "ApexExperiment" /* 1451 */;
-import SetUtils from "SetUtils" /* 4909 */;
-import FriendsSidebarExperimentDefault from "FriendsSidebarExperiment" /* 6955 */;
-import PresenceStore from "PresenceStore" /* 6014 */;
-import RelationshipStore from "RelationshipStore" /* 4985 */;
+import ApexExperiment from "ApexExperiment" /* 1452 */;
+import SetUtils from "SetUtils" /* 4910 */;
+import FriendsSidebarExperimentDefault from "FriendsSidebarExperiment" /* 6956 */;
+import PresenceStore from "PresenceStore" /* 6015 */;
+import RelationshipStore from "RelationshipStore" /* 4986 */;
 
 require = fn;
 function isEnabled() {

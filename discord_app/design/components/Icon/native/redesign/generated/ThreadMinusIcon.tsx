@@ -2,7 +2,7 @@
 
 // Module 14962 (ThreadMinusIcon)
 import nativeDefault from "native" /* 575 */;
-import BaseIconImage from "BaseIconImage" /* 5729 */;
+import BaseIconImage from "BaseIconImage" /* 5730 */;
 import _mod14963 from "module_14963" /* 14963 */;
 import noop from "module_19" /* 19 */;
 

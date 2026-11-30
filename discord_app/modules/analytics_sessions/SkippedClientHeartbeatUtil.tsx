@@ -2,7 +2,7 @@
 
 // Module 14847 (SkippedClientHeartbeatUtil)
 import sampleWithUserId from "sampleWithUserId" /* 14848 */;
-import UserStore from "UserStore" /* 1387 */;
+import UserStore from "UserStore" /* 1388 */;
 
 require = fn;
 const size = fn(2);

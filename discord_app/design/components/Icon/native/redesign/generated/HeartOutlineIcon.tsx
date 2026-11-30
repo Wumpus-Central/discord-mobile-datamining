@@ -2,7 +2,7 @@
 
 // Module 11231 (HeartOutlineIcon)
 import nativeDefault from "native" /* 575 */;
-import BaseIconImage from "BaseIconImage" /* 5729 */;
+import BaseIconImage from "BaseIconImage" /* 5730 */;
 import _mod11232 from "module_11232" /* 11232 */;
 import noop from "module_19" /* 19 */;
 

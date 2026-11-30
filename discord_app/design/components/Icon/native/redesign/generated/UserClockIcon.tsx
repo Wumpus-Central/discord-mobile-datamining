@@ -2,7 +2,7 @@
 
 // Module 15084 (UserClockIcon)
 import nativeDefault from "native" /* 575 */;
-import BaseIconImage from "BaseIconImage" /* 5729 */;
+import BaseIconImage from "BaseIconImage" /* 5730 */;
 import _mod15085 from "module_15085" /* 15085 */;
 import noop from "module_19" /* 19 */;
 

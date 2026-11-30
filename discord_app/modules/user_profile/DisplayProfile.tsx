@@ -1,9 +1,9 @@
-// === Module 6374: DisplayProfile ===
+// === Module 6375: DisplayProfile ===
 
-// Module 6374 (DisplayProfile)
-import PremiumConstants from "PremiumConstants" /* 1389 */;
-import AvatarUtils from "AvatarUtils" /* 1413 */;
-import ProfileCustomizationUtils from "ProfileCustomizationUtils" /* 6375 */;
+// Module 6375 (DisplayProfile)
+import PremiumConstants from "PremiumConstants" /* 1390 */;
+import AvatarUtils from "AvatarUtils" /* 1414 */;
+import ProfileCustomizationUtils from "ProfileCustomizationUtils" /* 6376 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;

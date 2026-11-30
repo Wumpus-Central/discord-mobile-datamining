@@ -2,7 +2,7 @@
 
 // Module 11702 (generated/SpoilerIcon)
 import nativeDefault from "native" /* 575 */;
-import BaseIconImage from "BaseIconImage" /* 5729 */;
+import BaseIconImage from "BaseIconImage" /* 5730 */;
 import _mod11703 from "module_11703" /* 11703 */;
 import noop from "module_19" /* 19 */;
 

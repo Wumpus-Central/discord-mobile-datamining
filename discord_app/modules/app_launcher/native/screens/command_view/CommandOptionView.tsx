@@ -2,21 +2,21 @@
 
 // Module 13135 (CommandOptionView)
 import nativeDefault from "native" /* 575 */;
-import _modDef1654 from "module_1654" /* 1654 */;
+import _modDef1655 from "module_1655" /* 1655 */;
 import AppLauncherCommandOptionDefault from "AppLauncherCommandOption" /* 13138 */;
 import noop from "module_19" /* 19 */;
-import AccessibilityStore from "AccessibilityStore" /* 5044 */;
+import AccessibilityStore from "AccessibilityStore" /* 5045 */;
 
 const require = fn;
 const View = fn(17).View;
 const jsxProd = fn(21);
 ({ jsx: hasOwnProperty, jsxs: closure_6 } = jsxProd);
-let items = [fn(2118).ApplicationCommandOptionType.STRING, fn(2118).ApplicationCommandOptionType.INTEGER, fn(2118).ApplicationCommandOptionType.ATTACHMENT, fn(2118).ApplicationCommandOptionType.BOOLEAN, fn(2118).ApplicationCommandOptionType.MENTIONABLE, fn(2118).ApplicationCommandOptionType.USER, fn(2118).ApplicationCommandOptionType.ROLE, fn(2118).ApplicationCommandOptionType.CHANNEL, fn(2118).ApplicationCommandOptionType.NUMBER];
+let items = [fn(2119).ApplicationCommandOptionType.STRING, fn(2119).ApplicationCommandOptionType.INTEGER, fn(2119).ApplicationCommandOptionType.ATTACHMENT, fn(2119).ApplicationCommandOptionType.BOOLEAN, fn(2119).ApplicationCommandOptionType.MENTIONABLE, fn(2119).ApplicationCommandOptionType.USER, fn(2119).ApplicationCommandOptionType.ROLE, fn(2119).ApplicationCommandOptionType.CHANNEL, fn(2119).ApplicationCommandOptionType.NUMBER];
 const set = new Set(items);
-const createStyles = fn(5043);
+const createStyles = fn(5044);
 let obj2 = { optionDescription: { marginTop: 4 }, optionErrorContainer: { flexDirection: "row", alignItems: "flex-start", gap: nativeDefault.space.PX_4, marginTop: 4 }, labelText: { marginBottom: 8 } };
 let closure_8 = createStyles.createStyles(obj2);
-let items1 = [fn(2118).ApplicationCommandOptionType.STRING, fn(2118).ApplicationCommandOptionType.INTEGER, fn(2118).ApplicationCommandOptionType.NUMBER];
+let items1 = [fn(2119).ApplicationCommandOptionType.STRING, fn(2119).ApplicationCommandOptionType.INTEGER, fn(2119).ApplicationCommandOptionType.NUMBER];
 const size = fn(2);
 const result = size.fileFinishedImporting("modules/app_launcher/native/screens/command_view/CommandOptionView.tsx");
 
@@ -27,7 +27,7 @@ export default function CommandOptionView(option) {
   const tmp = closure_8();
   items = [AccessibilityStore];
   const stateFromStores = option(504).useStateFromStores(items, () => AccessibilityStore.useReducedMotion);
-  const ReduceMotion = option(1654).ReduceMotion;
+  const ReduceMotion = option(1655).ReduceMotion;
   const tmp5 = stateFromStores ? ReduceMotion.Always : ReduceMotion.Never;
   const obj = option(504);
   const optionEnteringAnimation = option(13136).useOptionEnteringAnimation();
@@ -36,8 +36,8 @@ export default function CommandOptionView(option) {
     if (option.required || isPreSelectedOption) {
       fn = (fn) => fn();
     }
-    const FadeOut = tmp2(1654).FadeOut;
-    const FadeInUp = tmp2(1654).FadeInUp;
+    const FadeOut = tmp2(1655).FadeOut;
+    const FadeInUp = tmp2(1655).FadeInUp;
     const obj2 = { transform: null };
     items1 = [{ translateY: -10 }];
     obj2.transform = items1;
@@ -70,7 +70,7 @@ export default function CommandOptionView(option) {
     const obj6 = { collapsable: false, style, children: null };
     if (hasItem1) {
       const obj7 = { style: tmp.labelText, variant: "body-sm/semibold", color: "text-subtle", children: option.displayName };
-      hasItem1 = closure_5(tmp2(5634).Text, obj7);
+      hasItem1 = closure_5(tmp2(5635).Text, obj7);
     }
     const items2 = [hasItem1, , , ];
     const obj8 = {
@@ -96,21 +96,21 @@ export default function CommandOptionView(option) {
     };
     items2[1] = closure_5(AppLauncherCommandOptionDefault, obj8);
     const obj9 = { style: tmp.optionDescription, variant: "body-xs/medium", color: "text-muted", children: option.displayDescription };
-    items2[2] = closure_5(tmp2(5634).Text, obj9);
+    items2[2] = closure_5(tmp2(5635).Text, obj9);
     if (hasItem) {
       const obj10 = { collapsable: false, entering: reduceMotionResult1, exiting: reduceMotionResult, style: tmp.optionErrorContainer, children: null };
-      const items3 = [closure_5(tmp2(7278).CircleErrorIcon, { size: "xs", color: "text-feedback-critical" }), ];
+      const items3 = [closure_5(tmp2(7279).CircleErrorIcon, { size: "xs", color: "text-feedback-critical" }), ];
       const obj11 = { variant: "body-xs/medium", color: "text-feedback-critical", children: optionValidationResults[option.name].error };
-      items3[1] = closure_5(tmp2(5634).Text, obj11);
+      items3[1] = closure_5(tmp2(5635).Text, obj11);
       obj10.children = items3;
-      hasItem = closure_6(_modDef1654.View, obj10);
+      hasItem = closure_6(_modDef1655.View, obj10);
     }
     items2[3] = hasItem;
     obj6.children = items2;
     obj5.children = closure_6(View, obj6);
-    obj4.children = closure_5(_modDef1654.View, obj5);
+    obj4.children = closure_5(_modDef1655.View, obj5);
     obj3.children = closure_5(tmp2(13137).AwaitAnimationContext, obj4);
-    return closure_5(tmp2(1654).LayoutAnimationConfig, obj3);
+    return closure_5(tmp2(1655).LayoutAnimationConfig, obj3);
   } else {
     return null;
   }

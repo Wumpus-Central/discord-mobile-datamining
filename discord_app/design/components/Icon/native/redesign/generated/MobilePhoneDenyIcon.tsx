@@ -2,7 +2,7 @@
 
 // Module 19604 (MobilePhoneDenyIcon)
 import nativeDefault from "native" /* 575 */;
-import BaseIconImage from "BaseIconImage" /* 5729 */;
+import BaseIconImage from "BaseIconImage" /* 5730 */;
 import _mod19605 from "module_19605" /* 19605 */;
 import noop from "module_19" /* 19 */;
 

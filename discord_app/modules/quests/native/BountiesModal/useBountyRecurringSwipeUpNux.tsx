@@ -1,7 +1,7 @@
 // === Module 16537: useBountyRecurringSwipeUpNux ===
 
 // Module 16537 (useBountyRecurringSwipeUpNux)
-import dismissible_content from "dismissible_content" /* 4876 */;
+import dismissible_content from "dismissible_content" /* 4877 */;
 import useSelectedDismissibleContent from "useSelectedDismissibleContent" /* 9562 */;
 import _slicedToArray from "module_32" /* 32 */;
 

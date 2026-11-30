@@ -1,14 +1,14 @@
-// === Module 6383: BadgeDirectoryStore ===
+// === Module 6384: BadgeDirectoryStore ===
 
-// Module 6383 (BadgeDirectoryStore)
+// Module 6384 (BadgeDirectoryStore)
 import initializeDefault from "initialize" /* 504 */;
 import BackoffDefault from "Backoff" /* 559 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import DurationsDefault from "Durations" /* 1088 */;
-import privDefault from "priv" /* 1455 */;
-import BadgeIdResolution from "BadgeIdResolution" /* 6384 */;
-import BadgeDirectoryActionCreators from "BadgeDirectoryActionCreators" /* 6388 */;
-import UserStore from "UserStore" /* 1387 */;
+import privDefault from "priv" /* 1456 */;
+import BadgeIdResolution from "BadgeIdResolution" /* 6385 */;
+import BadgeDirectoryActionCreators from "BadgeDirectoryActionCreators" /* 6389 */;
+import UserStore from "UserStore" /* 1388 */;
 
 require = fn;
 const HOUR = DurationsDefault.Millis.HOUR;

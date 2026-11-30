@@ -2,8 +2,8 @@
 
 // Module 12654 (CheckpointShareCardFooter)
 import nativeDefault from "native" /* 575 */;
-import Text_Text from "Text/Text" /* 5634 */;
-import inlineStyles from "inlineStyles" /* 7946 */;
+import Text_Text from "Text/Text" /* 5635 */;
+import inlineStyles from "inlineStyles" /* 7947 */;
 import CheckpointShareCardContext from "CheckpointShareCardContext" /* 12652 */;
 import noop from "module_19" /* 19 */;
 
@@ -15,7 +15,7 @@ get_ActivityIndicator = fn(17);
 const jsxProd = fn(21);
 ({ jsx: closure_6, jsxs: metroImportDefault } = jsxProd);
 let size = { width: 121, height: 28 };
-const createStyles = fn(5043);
+const createStyles = fn(5044);
 let obj = { footer: null, portraitFooter: null, characterAndStatsFooter: null, footerTitle: null };
 const obj3 = {};
 const merged = Object.assign(size);

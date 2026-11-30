@@ -1,8 +1,8 @@
 // === Module 13038: AppLauncherSearchUtils ===
 
 // Module 13038 (AppLauncherSearchUtils)
-import Server from "Server" /* 2118 */;
-import ApplicationIntegrationType from "ApplicationIntegrationType" /* 5658 */;
+import Server from "Server" /* 2119 */;
+import ApplicationIntegrationType from "ApplicationIntegrationType" /* 5659 */;
 import CommandPermissionContext from "CommandPermissionContext" /* 10054 */;
 import AppLauncherUtils from "AppLauncherUtils" /* 10089 */;
 import SearchAppsRequestSource from "SearchAppsRequestSource" /* 13040 */;
@@ -29,7 +29,7 @@ function useApplicationsInContext(allowFetch) {
   if ("channel" === context.type) {
     channel = context.channel;
   }
-  items = [onlyWithCommands(2118).ApplicationCommandType.CHAT];
+  items = [onlyWithCommands(2119).ApplicationCommandType.CHAT];
   const hasBaseAccessPermissions = onlyWithCommands(10054).usePermissionContext(channel, items).hasBaseAccessPermissions;
   const tmp2 = closure_9(context, hasBaseAccessPermissions, flag);
   let tmp3 = closure_10(hasBaseAccessPermissions, flag);
@@ -136,8 +136,8 @@ function sortCommandsAlpha(displayName, displayName2) {
 const ApplicationCommandIndexStore = fn(10049);
 ({ appLauncherOnlyCompareNames: metroImportDefault, getSection: closure_8, useContextIndexState: closure_9, useUserIndexState: closure_10 } = ApplicationCommandIndexStore);
 const FetchState = fn(13039).FetchState;
-const BuiltInSectionId = fn(7073).BuiltInSectionId;
-const COMMAND_SENTINEL = fn(7074).COMMAND_SENTINEL;
+const BuiltInSectionId = fn(7074).BuiltInSectionId;
+const COMMAND_SENTINEL = fn(7075).COMMAND_SENTINEL;
 const size = fn(2);
 let result = size.fileFinishedImporting("modules/app_launcher/utils/AppLauncherSearchUtils.tsx");
 

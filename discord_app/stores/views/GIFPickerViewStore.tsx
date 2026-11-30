@@ -5,7 +5,7 @@ import initializeDefault from "initialize" /* 504 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import Constants from "Constants" /* 1071 */;
 import util from "util" /* 1112 */;
-import frecency_user_settings from "frecency_user_settings" /* 1232 */;
+import frecency_user_settings from "frecency_user_settings" /* 1233 */;
 import size from "module_2" /* 2 */;
 
 function getFormatFromUrl(src) {

@@ -1,14 +1,14 @@
 // === Module 12432: TextDisplayComponent ===
 
 // Module 12432 (TextDisplayComponent)
-import MarkupUtilsDefault from "MarkupUtils" /* 7067 */;
+import MarkupUtilsDefault from "MarkupUtils" /* 7068 */;
 import renderMessageMarkup from "renderMessageMarkup" /* 8819 */;
 import handleMessagesTapLink from "handleMessagesTapLink" /* 12167 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
-import AccessibilityStore from "AccessibilityStore" /* 5044 */;
-import ChannelStore from "ChannelStore" /* 4892 */;
-import SelectedChannelStore from "SelectedChannelStore" /* 4946 */;
+import AccessibilityStore from "AccessibilityStore" /* 5045 */;
+import ChannelStore from "ChannelStore" /* 4893 */;
+import SelectedChannelStore from "SelectedChannelStore" /* 4947 */;
 
 require = fn;
 let closure_8 = fn(8824).TEXT_DISPLAY_COMPONENT_MARKDOWN_RENDER_OPTIONS;

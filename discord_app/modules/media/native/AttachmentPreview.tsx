@@ -2,11 +2,11 @@
 
 // Module 10715 (AttachmentPreview)
 import nativeDefault from "native" /* 575 */;
-import native from "native" /* 1186 */;
-import PlatformUtils from "PlatformUtils" /* 1379 */;
-import Text_Text from "Text/Text" /* 5634 */;
-import FastImageDefault from "FastImage" /* 5730 */;
-import FileUtils from "FileUtils" /* 8133 */;
+import native from "native" /* 1187 */;
+import PlatformUtils from "PlatformUtils" /* 1380 */;
+import Text_Text from "Text/Text" /* 5635 */;
+import FastImageDefault from "FastImage" /* 5731 */;
+import FileUtils from "FileUtils" /* 8134 */;
 import common_Video from "common/Video" /* 8881 */;
 import _modDef10716 from "module_10716" /* 10716 */;
 import _modDef10717 from "module_10717" /* 10717 */;
@@ -91,7 +91,7 @@ function DefaultAttachmentPreview(fileName) {
 const View = fn(17).View;
 const jsxProd = fn(21);
 ({ jsx: hasOwnProperty, jsxs: closure_6 } = jsxProd);
-const createStyles = fn(5043);
+const createStyles = fn(5044);
 let obj = { fileInfoAttachmentPreviewFile: { flexDirection: "row", alignItems: "center", overflow: "hidden", borderRadius: nativeDefault.radii.sm, height: 75, padding: 12, flex: 1, gap: nativeDefault.space.PX_8 }, attachmentFileIcon: { height: 32, width: 24 }, attachmentFileName: { paddingRight: 4, paddingLeft: 4, maxWidth: 136 }, videoIcon: { position: "absolute", top: 0, left: 0, right: 0, bottom: 0, alignItems: "center", justifyContent: "center" } };
 const metroImportDefault = createStyles.createStyles(obj);
 let obj4 = { archive: _modDef10716, acrobat: _modDef10717, ae: _modDef10718, ai: _modDef10719, audio: _modDef10720, code: _modDef10721, document: _modDef10722, image: _modDef10723, photoshop: _modDef10724, sketch: _modDef10725, spreadsheet: _modDef10726, unknown: _modDef10727, video: _modDef10728, webcode: _modDef10729 };

@@ -2,7 +2,7 @@
 
 // Module 17415 (ArrowSmallDownIcon)
 import nativeDefault from "native" /* 575 */;
-import BaseIconImage from "BaseIconImage" /* 5729 */;
+import BaseIconImage from "BaseIconImage" /* 5730 */;
 import _mod17416 from "module_17416" /* 17416 */;
 import noop from "module_19" /* 19 */;
 

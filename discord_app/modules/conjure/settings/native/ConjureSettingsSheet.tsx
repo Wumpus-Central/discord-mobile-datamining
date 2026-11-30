@@ -2,14 +2,14 @@
 
 // Module 18513 (ConjureSettingsSheet)
 import nativeDefault from "native" /* 575 */;
-import _modDef4245 from "module_4245" /* 4245 */;
-import ActionSheetActionCreators from "ActionSheetActionCreators" /* 5257 */;
+import _modDef4246 from "module_4246" /* 4246 */;
+import ActionSheetActionCreators from "ActionSheetActionCreators" /* 5258 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
-import ConjureConnectionStore from "ConjureConnectionStore" /* 7693 */;
-import ConjureModelSettingsStore from "ConjureModelSettingsStore" /* 7703 */;
-import ConjureProjectStore_mod from "ConjureProjectStore" /* 6934 */;
+import ConjureConnectionStore from "ConjureConnectionStore" /* 7694 */;
+import ConjureModelSettingsStore from "ConjureModelSettingsStore" /* 7704 */;
+import ConjureProjectStore_mod from "ConjureProjectStore" /* 6935 */;
 
 const ActionSheetActionCreatorsDefault = ActionSheetActionCreators;
 
@@ -552,14 +552,14 @@ function SettingsTabStrip(tabs) {
   return closure_12(View, obj3);
 }
 const View = fn(17).View;
-let ConjureProjectStore = fn(6934);
+let ConjureProjectStore = fn(6935);
 ({ canPublishProject: closure_9, isProjectOwner: closure_10 } = ConjureProjectStore);
 let ConjureProjectStore = ConjureProjectStore_mod;
 const jsxProd = fn(21);
 ({ jsx: closure_12, jsxs: map1 } = jsxProd);
 const ConjureSettingsSheet = "ConjureSettingsSheet";
-let obj = { project: _modDef4245.W0eQfN, app: _modDef4245.lFaJYF, secrets: _modDef4245.vDpCPU, model: _modDef4245.Rs3qc9, linked: _modDef4245.fBEHdq, experimental: _modDef4245["0Pe9uw"] };
-const createStyles = fn(5043);
+let obj = { project: _modDef4246.W0eQfN, app: _modDef4246.lFaJYF, secrets: _modDef4246.vDpCPU, model: _modDef4246.Rs3qc9, linked: _modDef4246.fBEHdq, experimental: _modDef4246["0Pe9uw"] };
+const createStyles = fn(5044);
 let closure_16 = createStyles.createStyles((paddingBottom) => {
   obj = { container: { gap: nativeDefault.space.PX_16, paddingBottom }, footer: null };
   const obj2 = { gap: nativeDefault.space.PX_16, paddingBottom };

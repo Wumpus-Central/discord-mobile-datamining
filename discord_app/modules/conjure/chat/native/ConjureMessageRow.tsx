@@ -2,7 +2,7 @@
 
 // Module 18706 (ConjureMessageRow)
 import nativeDefault from "native" /* 575 */;
-import conjureChatTurns from "conjureChatTurns" /* 7660 */;
+import conjureChatTurns from "conjureChatTurns" /* 7661 */;
 import ConjureVersionRestoreConfirm from "ConjureVersionRestoreConfirm" /* 18598 */;
 import ConjureNativeMarkdown from "ConjureNativeMarkdown" /* 18606 */;
 import ConjureDesignFeedback from "ConjureDesignFeedback" /* 18620 */;
@@ -14,7 +14,7 @@ import ConjureMessageActionSheet from "ConjureMessageActionSheet" /* 18712 */;
 import ConjureChatRestore from "ConjureChatRestore" /* 18717 */;
 import ConjureActivityBox from "ConjureActivityBox" /* 18745 */;
 import noop from "module_19" /* 19 */;
-import UserStore from "UserStore" /* 1387 */;
+import UserStore from "UserStore" /* 1388 */;
 
 const ConjureActivityBoxDefault = ConjureActivityBox;
 
@@ -23,7 +23,7 @@ get_ActivityIndicator = fn(17);
 ({ Pressable: closure_4, View: hasOwnProperty } = get_ActivityIndicator);
 const jsxProd = fn(21);
 ({ jsx: metroImportDefault, jsxs: closure_8, Fragment: closure_9 } = jsxProd);
-const createStyles = fn(5043);
+const createStyles = fn(5044);
 let obj = { row: { position: "relative", paddingLeft: fn(18698).MESSAGE_CONTENT_INSET, paddingRight: fn(18698).MESSAGE_EDGE_INSET, paddingVertical: fn(18707).ROW_PAD, gap: fn(18707).BLOCK_GAP }, rowGroupStart: null, boundaryRow: null, avatar: null, spoken: null, avatarSpoken: null, avatarSpokenReplying: null, header: null, activityBox: null };
 let obj3 = { position: "relative", paddingLeft: fn(18698).MESSAGE_CONTENT_INSET, paddingRight: fn(18698).MESSAGE_EDGE_INSET, paddingVertical: fn(18707).ROW_PAD, gap: fn(18707).BLOCK_GAP };
 obj.rowGroupStart = { marginTop: fn(18707).GROUP_GAP };

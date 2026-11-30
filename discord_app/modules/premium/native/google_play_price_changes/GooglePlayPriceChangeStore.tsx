@@ -3,8 +3,8 @@
 // Module 19307 (GooglePlayPriceChangeStore)
 import initializeDefault from "initialize" /* 504 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
-import PlatformUtils from "PlatformUtils" /* 1379 */;
-import SubscriptionStore from "SubscriptionStore" /* 2179 */;
+import PlatformUtils from "PlatformUtils" /* 1380 */;
+import SubscriptionStore from "SubscriptionStore" /* 2180 */;
 
 require = fn;
 function onInitializeSync() {

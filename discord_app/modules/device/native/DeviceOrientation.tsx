@@ -1,9 +1,9 @@
 // === Module 8911: DeviceOrientation ===
 
 // Module 8911 (DeviceOrientation)
-import ReactBatchUpdates from "ReactBatchUpdates" /* 1263 */;
-import PlatformUtils from "PlatformUtils" /* 1379 */;
-import DeviceUtils from "DeviceUtils" /* 5000 */;
+import ReactBatchUpdates from "ReactBatchUpdates" /* 1264 */;
+import PlatformUtils from "PlatformUtils" /* 1380 */;
+import DeviceUtils from "DeviceUtils" /* 5001 */;
 import noop from "module_19" /* 19 */;
 import get_ActivityIndicator_mod from "module_8912" /* 8912 */;
 

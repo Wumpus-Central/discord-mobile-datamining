@@ -7,7 +7,7 @@ import ApplicationSubscriptionsStore from "ApplicationSubscriptionsStore" /* 200
 const require = fn;
 const jsxProd = fn(21);
 ({ jsx: closure_4, jsxs: hasOwnProperty } = jsxProd);
-const createStyles = fn(5043);
+const createStyles = fn(5044);
 let closure_6 = createStyles.createStyles({ name: { flexShrink: 1 } });
 const size = fn(2);
 let result = size.fileFinishedImporting("modules/guild_settings/integrations/native/GuildSettingsModalIntegrationsApps.tsx");
@@ -18,10 +18,10 @@ export default function GuildSettingsModalIntegrationsApps(guildId) {
   ({ commandSections: dependencyMap, webhookApplicationIds: ApplicationSubscriptionsStore, onPress: closure_4, renderIcon: closure_5 } = guildId);
   let name;
   name = name();
-  const variant = guildId(5607).useToken(apps(575).modules.mobile.TABLE_ROW_LABEL_TEXT_STYLE);
-  let obj = guildId(5607);
-  const color = guildId(5607).useToken(apps(575).modules.mobile.TABLE_ROW_LABEL_COLOR);
-  let obj2 = guildId(5607);
+  const variant = guildId(5608).useToken(apps(575).modules.mobile.TABLE_ROW_LABEL_TEXT_STYLE);
+  let obj = guildId(5608);
+  const color = guildId(5608).useToken(apps(575).modules.mobile.TABLE_ROW_LABEL_COLOR);
+  let obj2 = guildId(5608);
   items = [ApplicationSubscriptionsStore];
   let items1 = [apps, guildId];
   closure_9 = guildId(504).useStateFromStoresArray(items, () => {
@@ -29,7 +29,7 @@ export default function GuildSettingsModalIntegrationsApps(guildId) {
     return found.map((application) => application.application.id);
   }, items1);
   let obj3 = guildId(504);
-  return closure_4(guildId(6140).TableRowGroup, {
+  return closure_4(guildId(6141).TableRowGroup, {
     title: guildId.title,
     hasIcons: true,
     children: apps.map((integrationId) => {
@@ -45,16 +45,16 @@ export default function GuildSettingsModalIntegrationsApps(guildId) {
       }
       if (tmp6 == null) {
         const obj3 = { application };
-        tmp6 = closure_1_4(apps(8538), obj3);
+        tmp6 = closure_1_4(apps(8539), obj3);
       }
       if (closure_9.includes(application.id)) {
         const obj4 = { direction: "horizontal", align: "center", spacing: apps(575).space.PX_4, children: null };
         const obj5 = { variant, color, lineClamp: 1, style: name.name, children: application.name };
-        items = [closure_1_4(guildId(5634).Text, obj5), ];
+        items = [closure_1_4(guildId(5635).Text, obj5), ];
         const obj6 = { size: "xs", color: apps(575).colors.ICON_SUBTLE };
         items[1] = closure_1_4(guildId(16833).TicketIcon, obj6);
         obj4.children = items;
-        name = closure_1_5(guildId(6115).Stack, obj4);
+        name = closure_1_5(guildId(6116).Stack, obj4);
       } else {
         name = application.name;
       }
@@ -67,7 +67,7 @@ export default function GuildSettingsModalIntegrationsApps(guildId) {
         obj7.onPress = function onPress() {
           return closure_2_4(closure_0);
         };
-        return closure_1_4(guildId(6144).TableRow, obj7, integrationId.integrationId);
+        return closure_1_4(guildId(6145).TableRow, obj7, integrationId.integrationId);
       }
       const obj8 = { direction: "horizontal", align: "center", spacing: apps(575).space.PX_8, children: null };
       let tmp9Result = null;
@@ -90,7 +90,7 @@ export default function GuildSettingsModalIntegrationsApps(guildId) {
       items1[2] = tmp9Result4;
       obj8.children = items1;
       const tmpResult = guildId(20016);
-      tmp16Result = closure_1_5(guildId(6115).Stack, obj8);
+      tmp16Result = closure_1_5(guildId(6116).Stack, obj8);
     })
   });
 };

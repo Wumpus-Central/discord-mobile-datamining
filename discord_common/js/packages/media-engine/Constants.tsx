@@ -1,7 +1,7 @@
-// === Module 5855: Constants ===
+// === Module 5856: Constants ===
 
-// Module 5855 (Constants)
-import discord_common_DiscordNative from "discord_common/DiscordNative" /* 5856 */;
+// Module 5856 (Constants)
+import discord_common_DiscordNative from "discord_common/DiscordNative" /* 5857 */;
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("../discord_common/js/packages/media-engine/Constants.tsx");

@@ -3,7 +3,7 @@
 // Module 14420 (getTagProperties)
 import _mod17 from "module_17" /* 17 */;
 import util from "util" /* 1112 */;
-import MessageConstants from "MessageConstants" /* 5048 */;
+import MessageConstants from "MessageConstants" /* 5049 */;
 import isCrosspostDefault from "isCrosspost" /* 12200 */;
 import PublicGuildsUtils from "PublicGuildsUtils" /* 12201 */;
 import _modDef14421 from "module_14421" /* 14421 */;
@@ -62,7 +62,7 @@ export default function getTagProperties(arg0) {
         const intl6 = util.intl;
         stringResult2 = intl6.string(util.t.fyE8sH);
       }
-      const obj2 = { tagText: stringResult, tagAccessibilityLabel: null, tagVerified: flag, tagTextColor: "Boolean", tagBackgroundColor: "JSON", tagType: SYSTEM_DM_TAG_SYSTEM_TYPE, tagIconUrl: tmp5, opTagText: stringResult2, opTagTextColor: "NitroGem12", opTagBackgroundColor: "lottie" };
+      const obj2 = { tagText: stringResult, tagAccessibilityLabel: null, tagVerified: flag, tagTextColor: "Boolean", tagBackgroundColor: "code", tagType: SYSTEM_DM_TAG_SYSTEM_TYPE, tagIconUrl: tmp5, opTagText: stringResult2, opTagTextColor: false, opTagBackgroundColor: false };
       ({ opTagTextColor: obj3.opTagTextColor, opTagBackgroundColor: obj3.opTagBackgroundColor } = colors);
       return obj2;
     } else {

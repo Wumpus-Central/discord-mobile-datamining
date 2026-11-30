@@ -3,8 +3,8 @@
 // Module 11288 (IndividualProductPreview)
 import nativeDefault from "native" /* 575 */;
 import FractionalPremiumSKUs from "FractionalPremiumSKUs" /* 1074 */;
-import CollectiblesItemType from "CollectiblesItemType" /* 2113 */;
-import LinearGradientDefault from "LinearGradient" /* 5598 */;
+import CollectiblesItemType from "CollectiblesItemType" /* 2114 */;
+import LinearGradientDefault from "LinearGradient" /* 5599 */;
 import useCurrentUser from "useCurrentUser" /* 9416 */;
 import ProfileEffectUserPreviewDefault from "ProfileEffectUserPreview" /* 9484 */;
 import ProfileFrameUserPreviewDefault from "ProfileFrameUserPreview" /* 11289 */;
@@ -81,7 +81,7 @@ const CollectiblesShopConstants = fn(1073);
 ({ EXTERNAL_PRODUCT_SKU_IDS: hasOwnProperty, ShopCtaEnum: closure_6 } = CollectiblesShopConstants);
 const jsxProd = fn(21);
 ({ jsx: metroImportDefault, jsxs: closure_8 } = jsxProd);
-const createStyles = fn(5043);
+const createStyles = fn(5044);
 let obj2 = { collectiblePreview: { marginTop: nativeDefault.space.PX_12, position: "relative", height: 280 }, profilePreviewContainer: { position: "relative", flex: 1, alignItems: "center", overflow: "hidden" }, profilePreview: { width: "66%" }, profilePreviewGradient: null };
 let obj4 = {};
 const merged = Object.assign(StyleSheet.absoluteFillObject);

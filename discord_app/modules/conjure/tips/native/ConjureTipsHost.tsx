@@ -7,7 +7,7 @@ import noop from "module_19" /* 19 */;
 const require = fn;
 const View = fn(17).View;
 const jsx = fn(21).jsx;
-const createStyles = fn(5043);
+const createStyles = fn(5044);
 const obj2 = { tips: { gap: nativeDefault.space.PX_8, paddingTop: nativeDefault.space.PX_20, paddingBottom: nativeDefault.space.PX_4 } };
 let closure_6 = createStyles.createStyles(obj2);
 const size = fn(2);

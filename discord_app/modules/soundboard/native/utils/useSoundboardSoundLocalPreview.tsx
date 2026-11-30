@@ -4,7 +4,7 @@
 import SoundboardActionCreators from "SoundboardActionCreators" /* 10408 */;
 import noop from "module_19" /* 19 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
-import SoundboardStore from "SoundboardStore" /* 6923 */;
+import SoundboardStore from "SoundboardStore" /* 6924 */;
 
 const require = globalThis.__r;
 

@@ -2,9 +2,9 @@
 
 // Module 16490 (FriendRequestsMutualFriendsSetting)
 import util from "util" /* 1112 */;
-import FlagUtilsAll from "FlagUtils" /* 1405 */;
-import UserSettings from "UserSettings" /* 4868 */;
-import UserSettingsUtils from "UserSettingsUtils" /* 7351 */;
+import FlagUtilsAll from "FlagUtils" /* 1406 */;
+import UserSettings from "UserSettings" /* 4869 */;
+import UserSettingsUtils from "UserSettingsUtils" /* 7352 */;
 import useParentalControlSettings from "useParentalControlSettings" /* 16331 */;
 import noop from "module_19" /* 19 */;
 
@@ -18,7 +18,7 @@ const toggle = SettingBuilders.createToggle({
   },
   parent: fn(9556).MobileUserSettings.CONTENT_AND_SOCIAL_DISCORD,
   useValue: function useFriendRequestsMutualFriendsSettingValue() {
-    const FriendSourceFlagsSetting = setting(4868).FriendSourceFlagsSetting;
+    const FriendSourceFlagsSetting = setting(4869).FriendSourceFlagsSetting;
     setting = FriendSourceFlagsSetting.useSetting();
     items = [setting];
     return noop.useMemo(() => UserSettingsUtils.computeFlags(setting), items).mutualFriends;

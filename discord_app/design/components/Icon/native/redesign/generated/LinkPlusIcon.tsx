@@ -2,7 +2,7 @@
 
 // Module 18586 (LinkPlusIcon)
 import nativeDefault from "native" /* 575 */;
-import BaseIconImage from "BaseIconImage" /* 5729 */;
+import BaseIconImage from "BaseIconImage" /* 5730 */;
 import _mod18587 from "module_18587" /* 18587 */;
 import noop from "module_19" /* 19 */;
 

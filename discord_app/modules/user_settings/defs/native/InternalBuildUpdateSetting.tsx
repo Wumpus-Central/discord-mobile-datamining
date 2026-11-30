@@ -2,8 +2,8 @@
 
 // Module 17409 (InternalBuildUpdateSetting)
 import initialize from "initialize" /* 504 */;
-import _modDef2169 from "module_2169" /* 2169 */;
-import DownloadIcon from "DownloadIcon" /* 5745 */;
+import _modDef2170 from "module_2170" /* 2170 */;
+import DownloadIcon from "DownloadIcon" /* 5746 */;
 import RefreshIcon2 from "RefreshIcon" /* 14085 */;
 import MobileNativeUpdateUtilsAll from "MobileNativeUpdateUtils" /* 15321 */;
 import useIsStaffOrDeveloperSettingPredicate from "useIsStaffOrDeveloperSettingPredicate" /* 16357 */;
@@ -45,8 +45,8 @@ const pressable = SettingBuilders.createPressable({
       str = "Never refreshed";
       if (null != stateFromStores1) {
         const _HermesInternal = HermesInternal;
-        str = "Last refreshed " + _modDef2169(stateFromStores1).fromNow();
-        const obj3 = _modDef2169(stateFromStores1);
+        str = "Last refreshed " + _modDef2170(stateFromStores1).fromNow();
+        const obj3 = _modDef2170(stateFromStores1);
       }
     }
     return str;

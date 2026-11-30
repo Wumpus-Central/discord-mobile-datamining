@@ -3,17 +3,17 @@
 // Module 9733 (EmojiPickerListRow)
 import nativeDefault from "native" /* 575 */;
 import _modDef671 from "module_671" /* 671 */;
-import native from "native" /* 1186 */;
-import PlatformUtils2 from "PlatformUtils" /* 1379 */;
-import shared from "shared" /* 5050 */;
-import FastImageDefault from "FastImage" /* 5730 */;
-import Pressables from "Pressables" /* 6152 */;
-import LockIcon from "LockIcon" /* 7161 */;
-import _modDef7490 from "module_7490" /* 7490 */;
+import native from "native" /* 1187 */;
+import PlatformUtils2 from "PlatformUtils" /* 1380 */;
+import shared from "shared" /* 5051 */;
+import FastImageDefault from "FastImage" /* 5731 */;
+import Pressables from "Pressables" /* 6153 */;
+import LockIcon from "LockIcon" /* 7162 */;
+import _modDef7491 from "module_7491" /* 7491 */;
 import getEmojiItemUrlDefault from "getEmojiItemUrl" /* 9734 */;
 import EmojiPickerListRowViewDefault from "EmojiPickerListRowView" /* 9735 */;
 import noop from "module_19" /* 19 */;
-import ThemeStore from "ThemeStore" /* 1191 */;
+import ThemeStore from "ThemeStore" /* 1192 */;
 
 require = fn;
 function EmojiItemLockedOverlay() {
@@ -94,12 +94,12 @@ get_ActivityIndicator = fn(17);
 ({ View: c3, StyleSheet } = get_ActivityIndicator);
 const EmojiPickerListConstants = fn(9541);
 const IMAGE_SIZE = EmojiPickerListConstants.IMAGE_SIZE;
-const PADDING_VERTICAL = fn(1227).PADDING_VERTICAL;
+const PADDING_VERTICAL = fn(1228).PADDING_VERTICAL;
 const jsxProd = fn(21);
 ({ jsx: metroImportDefault, jsxs: closure_8 } = jsxProd);
-const createStyles = fn(5043);
+const createStyles = fn(5044);
 let obj = { image: { height: IMAGE_SIZE, width: IMAGE_SIZE }, surrogatesFrame: { height: IMAGE_SIZE, width: IMAGE_SIZE, alignItems: "center", justifyContent: "center" }, disabledOverlay: { borderRadius: nativeDefault.radii.sm, overflow: "hidden" }, surrogates: null, row: null, lockContainer: null, lock: null };
-const PlatformUtils = fn(1379);
+const PlatformUtils = fn(1380);
 let num = 28;
 if (PlatformUtils.isAndroid()) {
   num = 26;

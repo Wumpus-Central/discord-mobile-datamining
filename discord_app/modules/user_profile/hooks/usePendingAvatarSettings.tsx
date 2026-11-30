@@ -2,9 +2,9 @@
 
 // Module 11954 (usePendingAvatarSettings)
 import _mod19 from "module_19" /* 19 */;
-import ProfileCustomizationUtils from "ProfileCustomizationUtils" /* 6375 */;
+import ProfileCustomizationUtils from "ProfileCustomizationUtils" /* 6376 */;
 import UserProfileSettingsActionCreators from "UserProfileSettingsActionCreators" /* 11956 */;
-import UserProfileSettingsStore from "UserProfileSettingsStore" /* 6376 */;
+import UserProfileSettingsStore from "UserProfileSettingsStore" /* 6377 */;
 import size from "module_2" /* 2 */;
 
 _mod19.useCallback;

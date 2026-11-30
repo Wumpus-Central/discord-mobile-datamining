@@ -3,12 +3,12 @@
 // Module 17880 (useFavoritesGuildResetAction)
 import router_utils from "router_utils" /* 1098 */;
 import util from "util" /* 1112 */;
-import _modDef3857 from "module_3857" /* 3857 */;
-import UserSettings from "UserSettings" /* 4868 */;
-import FavoritesUtils from "FavoritesUtils" /* 4917 */;
+import _modDef3858 from "module_3858" /* 3858 */;
+import UserSettings from "UserSettings" /* 4869 */;
+import FavoritesUtils from "FavoritesUtils" /* 4918 */;
 import FavoritesActionCreators from "FavoritesActionCreators" /* 10743 */;
 import noop from "module_19" /* 19 */;
-import SelectedGuildStore from "SelectedGuildStore" /* 5076 */;
+import SelectedGuildStore from "SelectedGuildStore" /* 5077 */;
 
 require = fn;
 const Routes = fn(1071).Routes;
@@ -29,9 +29,9 @@ export default function useFavoritesGuildResetAction() {
     const tmpResult2 = FavoritesActionCreators;
   }, []);
   const intl = util.intl;
-  obj.label = intl.string(_modDef3857.YkET6R);
+  obj.label = intl.string(_modDef3858.YkET6R);
   const intl2 = util.intl;
-  obj.subLabel = intl2.string(_modDef3857.ZzcwNk);
+  obj.subLabel = intl2.string(_modDef3858.ZzcwNk);
   obj.perform = callback;
   return obj;
 };

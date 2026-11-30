@@ -1,7 +1,7 @@
 // === Module 16653: OrbsArcadeAnalytics ===
 
 // Module 16653 (OrbsArcadeAnalytics)
-import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1256 */;
+import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1257 */;
 import VirtualCurrencyStore from "VirtualCurrencyStore" /* 9442 */;
 import OrbsArcadeStore from "OrbsArcadeStore" /* 16643 */;
 

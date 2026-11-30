@@ -1,7 +1,7 @@
 // === Module 19849: LanternSpotIllustration ===
 
 // Module 19849 (LanternSpotIllustration)
-import assetHelpers from "assetHelpers" /* 7261 */;
+import assetHelpers from "assetHelpers" /* 7262 */;
 import _modDef19850 from "module_19850" /* 19850 */;
 import _modDef19851 from "module_19851" /* 19851 */;
 import _modDef19852 from "module_19852" /* 19852 */;

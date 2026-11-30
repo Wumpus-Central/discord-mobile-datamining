@@ -1,17 +1,17 @@
 // === Module 18389: GuildOpenNotificationNudge ===
 
 // Module 18389 (GuildOpenNotificationNudge)
-import asyncRequireImpl from "asyncRequireImpl" /* 2120 */;
-import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5257 */;
-import GuildOnboardingUtils from "GuildOnboardingUtils" /* 7461 */;
+import asyncRequireImpl from "asyncRequireImpl" /* 2121 */;
+import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5258 */;
+import GuildOnboardingUtils from "GuildOnboardingUtils" /* 7462 */;
 import PushNotificationActionCreators from "PushNotificationActionCreators" /* 13393 */;
 import NotificationNudgeBottomSheetDefault from "NotificationNudgeBottomSheet" /* 18390 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
-import GuildMemberStore from "GuildMemberStore" /* 4955 */;
-import GuildStore from "GuildStore" /* 4914 */;
-import SelectedGuildStore from "SelectedGuildStore" /* 5076 */;
-import UserGuildSettingsStore from "UserGuildSettingsStore" /* 6167 */;
+import GuildMemberStore from "GuildMemberStore" /* 4956 */;
+import GuildStore from "GuildStore" /* 4915 */;
+import SelectedGuildStore from "SelectedGuildStore" /* 5077 */;
+import UserGuildSettingsStore from "UserGuildSettingsStore" /* 6168 */;
 import PushNotificationPermissionStore from "PushNotificationPermissionStore" /* 13390 */;
 
 require = fn;
@@ -125,8 +125,8 @@ export function useGuildOpenNudge() {
     return tmp2;
   });
   if (tmp12) {
-    tmp12 = !tmp(5094).isPseudoGuildId(stateFromStores);
-    const tmpResult = tmp(5094);
+    tmp12 = !tmp(5095).isPseudoGuildId(stateFromStores);
+    const tmpResult = tmp(5095);
   }
   if (tmp12) {
     tmp12 = !obj2.useConfig({ location: "useGuildOpenNudge" }).inHoldout;
@@ -149,7 +149,7 @@ export function useGuildOpenNudge() {
   const obj8 = stateFromStores(504);
   let prop = null;
   if (tmp12) {
-    prop = tmp(4876).DismissibleContent.NOTIFICATION_NUDGE_GUILD_OPEN_PER_GUILD;
+    prop = tmp(4877).DismissibleContent.NOTIFICATION_NUDGE_GUILD_OPEN_PER_GUILD;
   }
   let tmp15 = stateFromStores;
   if (stateFromStores == null) {

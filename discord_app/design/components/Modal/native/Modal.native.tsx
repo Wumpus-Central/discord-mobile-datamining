@@ -1,10 +1,10 @@
 // === Module 11628: Modal ===
 
 // Module 11628 (Modal)
-import useSafeAreaInsetsDefault from "useSafeAreaInsets" /* 1629 */;
-import NavigatorHeader from "NavigatorHeader" /* 7191 */;
-import Navigator from "Navigator" /* 7355 */;
-import NavigatorBackgroundContext from "NavigatorBackgroundContext" /* 7357 */;
+import useSafeAreaInsetsDefault from "useSafeAreaInsets" /* 1630 */;
+import NavigatorHeader from "NavigatorHeader" /* 7192 */;
+import Navigator from "Navigator" /* 7356 */;
+import NavigatorBackgroundContext from "NavigatorBackgroundContext" /* 7358 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;

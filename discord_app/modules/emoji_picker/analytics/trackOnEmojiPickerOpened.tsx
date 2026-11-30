@@ -1,14 +1,14 @@
 // === Module 9584: trackOnEmojiPickerOpened ===
 
 // Module 9584 (trackOnEmojiPickerOpened)
-import EmojiUtilsDefault from "EmojiUtils" /* 4993 */;
-import AppAnalyticsUtilsDefault from "AppAnalyticsUtils" /* 6013 */;
+import EmojiUtilsDefault from "EmojiUtils" /* 4994 */;
+import AppAnalyticsUtilsDefault from "AppAnalyticsUtils" /* 6014 */;
 import useTopAndNewlyAddedEmojis from "useTopAndNewlyAddedEmojis" /* 9546 */;
 import useEmojiHotrail from "useEmojiHotrail" /* 9547 */;
 import noop from "module_19" /* 19 */;
-import EmojiStore from "EmojiStore" /* 6883 */;
-import ChannelStore from "ChannelStore" /* 4892 */;
-import SelectedChannelStore from "SelectedChannelStore" /* 4946 */;
+import EmojiStore from "EmojiStore" /* 6884 */;
+import ChannelStore from "ChannelStore" /* 4893 */;
+import SelectedChannelStore from "SelectedChannelStore" /* 4947 */;
 
 require = fn;
 function trackOnEmojiPickerOpened(current) {
@@ -141,8 +141,8 @@ function trackOnEmojiPickerOpened(current) {
   };
 }
 const AnalyticEvents = fn(1071).AnalyticEvents;
-const EmojiIntention = fn(1390).EmojiIntention;
-const ExpressionPickerViewType = fn(1227).ExpressionPickerViewType;
+const EmojiIntention = fn(1391).EmojiIntention;
+const ExpressionPickerViewType = fn(1228).ExpressionPickerViewType;
 const size = fn(2);
 const result = size.fileFinishedImporting("modules/emoji_picker/analytics/trackOnEmojiPickerOpened.tsx");
 

@@ -1,7 +1,7 @@
 // === Module 9491: useMaybeFetchProfileFrame ===
 
 // Module 9491 (useMaybeFetchProfileFrame)
-import CollectiblesActionCreators from "CollectiblesActionCreators" /* 6310 */;
+import CollectiblesActionCreators from "CollectiblesActionCreators" /* 6311 */;
 import useFramePreviewOverrideFrameDefault from "useFramePreviewOverrideFrame" /* 9492 */;
 import useProfileFrameDefault from "useProfileFrame" /* 9502 */;
 import noop from "module_19" /* 19 */;

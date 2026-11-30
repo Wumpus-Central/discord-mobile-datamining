@@ -1,8 +1,8 @@
-// === Module 5759: MobileNativeUpdateConstants ===
+// === Module 5760: MobileNativeUpdateConstants ===
 
-// Module 5759 (MobileNativeUpdateConstants)
-import URLUtilsDefault from "URLUtils" /* 1380 */;
-import hooks from "module_2169" /* 2169 */;
+// Module 5760 (MobileNativeUpdateConstants)
+import URLUtilsDefault from "URLUtils" /* 1381 */;
+import hooks from "module_2170" /* 2170 */;
 
 let tmp3 = null;
 if (undefined !== process.env.INTERNAL_UPDATE_URL) {
@@ -15,13 +15,13 @@ if (undefined !== process.env.INTERNAL_UPDATE_URL) {
       const importDefaultResult1 = URLUtilsDefault;
     } else {
       toURLSafeResult = null;
-      const obj3 = fn(1379);
+      const obj3 = fn(1380);
     }
     tmp3 = toURLSafeResult;
-    obj2 = fn(1379);
+    obj2 = fn(1380);
   }
 }
-let ClientInfoUtils = fn(1378);
+let ClientInfoUtils = fn(1379);
 ClientInfoUtils = ClientInfoUtils.getConstants();
 let Build;
 if (ClientInfoUtils != null) {
@@ -41,7 +41,7 @@ if (!Number.isNaN(parsed)) {
     }
   }
 }
-ClientInfoUtils = fn(1378);
+ClientInfoUtils = fn(1379);
 ClientInfoUtils = ClientInfoUtils.getConstants();
 let Version;
 if (ClientInfoUtils != null) {

@@ -2,8 +2,8 @@
 
 // Module 10328 (useStageSummary)
 import util from "util" /* 1112 */;
-import StageChannelParticipants from "StageChannelParticipants" /* 6855 */;
-import StageChannelParticipantStoreHooks from "StageChannelParticipantStoreHooks" /* 6861 */;
+import StageChannelParticipants from "StageChannelParticipants" /* 6856 */;
+import StageChannelParticipantStoreHooks from "StageChannelParticipantStoreHooks" /* 6862 */;
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/stage_channels/useStageSummary.tsx");

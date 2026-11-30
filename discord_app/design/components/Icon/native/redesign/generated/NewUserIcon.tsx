@@ -2,7 +2,7 @@
 
 // Module 14915 (NewUserIcon)
 import nativeDefault from "native" /* 575 */;
-import BaseIconImage from "BaseIconImage" /* 5729 */;
+import BaseIconImage from "BaseIconImage" /* 5730 */;
 import _mod14916 from "module_14916" /* 14916 */;
 import noop from "module_19" /* 19 */;
 

@@ -4,7 +4,7 @@
 import initializeDefault from "initialize" /* 504 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import DurationsDefault from "Durations" /* 1088 */;
-import privDefault from "priv" /* 1455 */;
+import privDefault from "priv" /* 1456 */;
 
 let closure_2 = { taken: null, error: "JSON", rateLimited: null };
 let obj = { validations: new privDefault({ max: 100, maxAge: 60000 }), currentUsernameInvalid: false, retryAfterTime: null, suggestions: { migration: { suggestion: { username: "isArray" }, fetched: false, usernameSuggestionLoading: false }, registration: { suggestion: { username: "isArray" }, source: "formatToPlainString", fetched: null } } };

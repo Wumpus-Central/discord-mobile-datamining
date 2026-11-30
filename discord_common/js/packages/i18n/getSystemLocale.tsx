@@ -1,6 +1,6 @@
-// === Module 1350: getSystemLocale ===
+// === Module 1351: getSystemLocale ===
 
-// Module 1350 (getSystemLocale)
+// Module 1351 (getSystemLocale)
 import NativeDeviceLocaleModule from "NativeDeviceLocaleModule" /* 1113 */;
 import size from "module_2" /* 2 */;
 

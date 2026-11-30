@@ -1,9 +1,9 @@
 // === Module 10689: ForumThreadCreatedNotification ===
 
 // Module 10689 (ForumThreadCreatedNotification)
-import asyncRequireImpl from "asyncRequireImpl" /* 2120 */;
-import transitionToChannel from "transitionToChannel" /* 6126 */;
-import ModalActionCreatorsDefault from "ModalActionCreators" /* 6130 */;
+import asyncRequireImpl from "asyncRequireImpl" /* 2121 */;
+import transitionToChannel from "transitionToChannel" /* 6127 */;
+import ModalActionCreatorsDefault from "ModalActionCreators" /* 6131 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;

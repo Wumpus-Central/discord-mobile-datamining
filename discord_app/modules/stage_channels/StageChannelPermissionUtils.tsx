@@ -1,20 +1,20 @@
-// === Module 6809: StageChannelPermissionUtils ===
+// === Module 6810: StageChannelPermissionUtils ===
 
-// Module 6809 (StageChannelPermissionUtils)
+// Module 6810 (StageChannelPermissionUtils)
 import BigFlagUtilsAll from "BigFlagUtils" /* 1083 */;
-import StageChannelPermissions from "StageChannelPermissions" /* 4900 */;
-import PermissionUtilsAll from "PermissionUtils" /* 4980 */;
-import LurkingStore from "LurkingStore" /* 4976 */;
+import StageChannelPermissions from "StageChannelPermissions" /* 4901 */;
+import PermissionUtilsAll from "PermissionUtils" /* 4981 */;
+import LurkingStore from "LurkingStore" /* 4977 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
-import ChannelStore from "ChannelStore" /* 4892 */;
-import GuildStore from "GuildStore" /* 4914 */;
-import PermissionStore from "PermissionStore" /* 4975 */;
-import StageInstanceStore from "StageInstanceStore" /* 4897 */;
+import ChannelStore from "ChannelStore" /* 4893 */;
+import GuildStore from "GuildStore" /* 4915 */;
+import PermissionStore from "PermissionStore" /* 4976 */;
+import StageInstanceStore from "StageInstanceStore" /* 4898 */;
 
 const require = globalThis.__r;
 
 require = fn;
-const isGuildOwner = fn(4910).isGuildOwner;
+const isGuildOwner = fn(4911).isGuildOwner;
 const Constants = fn(1071);
 ({ GuildFeatures: closure_10, Permissions: closure_11 } = Constants);
 const size = fn(2);

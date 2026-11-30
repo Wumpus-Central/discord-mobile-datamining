@@ -3,13 +3,13 @@
 // Module 15950 (setRunsInBackground)
 import FramesActionCreatorsDefault from "FramesActionCreators" /* 9998 */;
 import validateConjureAppFrameDefault from "validateConjureAppFrame" /* 15873 */;
-import FramesStore from "FramesStore" /* 6936 */;
+import FramesStore from "FramesStore" /* 6937 */;
 
-const Constants = fn(5797);
+const Constants = fn(5798);
 ({ RPC_AUTHENTICATED_SCOPE, RPC_EMBEDDED_APP_SCOPE, RPC_SCOPE_CONFIG } = Constants);
 const RPCCommands = fn(1071).RPCCommands;
-const ActivityPanelModes = fn(5669).ActivityPanelModes;
-const FrameIntent = fn(6937).FrameIntent;
+const ActivityPanelModes = fn(5670).ActivityPanelModes;
+const FrameIntent = fn(6938).FrameIntent;
 const obj = {};
 const CONTEXT_MENU_ICON_NAMES = fn(15881);
 const obj3 = {

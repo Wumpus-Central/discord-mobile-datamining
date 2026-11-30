@@ -2,7 +2,7 @@
 
 // Module 17239 (TeacupIcon)
 import nativeDefault from "native" /* 575 */;
-import BaseIconImage from "BaseIconImage" /* 5729 */;
+import BaseIconImage from "BaseIconImage" /* 5730 */;
 import _mod17240 from "module_17240" /* 17240 */;
 import noop from "module_19" /* 19 */;
 

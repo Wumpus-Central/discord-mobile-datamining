@@ -3,11 +3,11 @@
 // Module 18042 (WaterwheelsDiscoverCard)
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1112 */;
-import _modDef2655 from "module_2655" /* 2655 */;
-import GuildRecordUtils from "GuildRecordUtils" /* 4906 */;
-import Text_Text from "Text/Text" /* 5634 */;
-import FastImageDefault from "FastImage" /* 5730 */;
-import GameControllerIcon from "GameControllerIcon" /* 7756 */;
+import _modDef2656 from "module_2656" /* 2656 */;
+import GuildRecordUtils from "GuildRecordUtils" /* 4907 */;
+import Text_Text from "Text/Text" /* 5635 */;
+import FastImageDefault from "FastImage" /* 5731 */;
+import GameControllerIcon from "GameControllerIcon" /* 7757 */;
 import GuildBadgeV2Default from "GuildBadgeV2" /* 8736 */;
 import WaterwheelsCardTypes from "WaterwheelsCardTypes" /* 8933 */;
 import ServerIcon from "ServerIcon" /* 11447 */;
@@ -18,8 +18,8 @@ import WaterwheelsSectionLabelDefault from "WaterwheelsSectionLabel" /* 18032 */
 import selectDiscoverServerAction from "selectDiscoverServerAction" /* 18043 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
-import GameStore from "GameStore" /* 2141 */;
-import GuildStore from "GuildStore" /* 4914 */;
+import GameStore from "GameStore" /* 2142 */;
+import GuildStore from "GuildStore" /* 4915 */;
 
 require = fn;
 function ServerIdentity(server) {
@@ -29,11 +29,11 @@ function ServerIdentity(server) {
     flag = false;
   }
   const onAction = server.onAction;
-  const fontScale = server(5649).useFontScale();
+  const fontScale = server(5650).useFontScale();
   const tmp4 = closure_17();
   const guildId = server.guildId;
   closure_129_0 = guildId;
-  let obj = server(5649);
+  let obj = server(5650);
   items = [GuildStore];
   const items1 = [guildId];
   const stateFromStores = server(504).useStateFromStores(items, () => selectDiscoverServerAction.selectDiscoverServerAction(GuildStore.getGuild(guildId)), items1);
@@ -49,8 +49,8 @@ function ServerIdentity(server) {
     const obj3 = { id: null, name: null, icon: null, features: null };
     ({ guildId: obj5.id, name: obj5.name } = server);
     obj3.features = set;
-    result = tmp(4906).constructFromPartialGuildRecord(obj3);
-    const tmpResult = tmp(4906);
+    result = tmp(4907).constructFromPartialGuildRecord(obj3);
+    const tmpResult = tmp(4907);
   }
   const obj2 = server(504);
   if (null != server.iconUrl) {
@@ -64,9 +64,9 @@ function ServerIdentity(server) {
     obj4.style = items2;
     const obj6 = { uri: server.iconUrl };
     obj4.source = obj6;
-    let tmp14Result4 = closure_11(onAction(5730), obj4);
+    let tmp14Result4 = closure_11(onAction(5731), obj4);
     let tmp14 = closure_11;
-    const tmp19 = onAction(5730);
+    const tmp19 = onAction(5731);
   } else {
     tmp14 = closure_11;
     const items3 = [tmp4.icon, ];
@@ -82,7 +82,7 @@ function ServerIdentity(server) {
   const items4 = [tmp14Result4, ];
   const obj8 = { style: tmp4.identityCopy, children: null };
   const obj9 = { style: tmp4.nameRow, children: null };
-  const tmpResult2 = server(5634);
+  const tmpResult2 = server(5635);
   if (flag) {
     const obj10 = { variant: "body-sm/semibold", color: "text-strong", lineClamp: 1, style: tmp4.name, children: server.name };
     let tmp14Result = tmp14(tmpResult2.Text, obj10);
@@ -101,7 +101,7 @@ function ServerIdentity(server) {
   let tmp14Result6 = null;
   if (tmp25) {
     const obj13 = { size: "xxs", color: onAction(575).colors.ICON_MUTED };
-    tmp14Result6 = tmp14(tmp(7558).ChevronSmallRightIcon, obj13);
+    tmp14Result6 = tmp14(tmp(7559).ChevronSmallRightIcon, obj13);
   }
   items5[2] = tmp14Result6;
   obj9.children = items5;
@@ -112,7 +112,7 @@ function ServerIdentity(server) {
   const obj17 = { variant: "body-xs/medium", color: "text-subtle", style: tmp4.metaText, children: null };
   const intl = tmp(1112).intl;
   obj17.children = intl.format(server(1112).t["LC+S+m"], { membersOnline: server.online });
-  items7[1] = tmp14(server(5634).Text, obj17);
+  items7[1] = tmp14(server(5635).Text, obj17);
   obj15.children = items7;
   const items8 = [closure_12(closure_7, obj15), ];
   let tmp12Result = null;
@@ -127,7 +127,7 @@ function ServerIdentity(server) {
     const intl2 = tmp(1112).intl;
     const obj22 = { count: server.members };
     obj21.children = intl2.format(tmp(1112).t.zRl6XR, obj22);
-    items10[1] = tmp14(tmp(5634).Text, obj21);
+    items10[1] = tmp14(tmp(5635).Text, obj21);
     obj19.children = items10;
     tmp12Result = closure_12(closure_7, obj19);
   }
@@ -271,14 +271,14 @@ function ServerRowCard(server) {
     const obj8 = { size: "sm", color: nativeDefault.colors.ICON_MUTED, accessible: false };
     obj7.icon = closure_1_11(ServerIcon.ServerIcon, obj8);
     const intl3 = util.intl;
-    obj7.text = intl3.string(_modDef2655["2iP+h2"]);
+    obj7.text = intl3.string(_modDef2656["2iP+h2"]);
     tmp14 = closure_1_11(WaterwheelsSectionLabelDefault, obj7);
   }
   const items2 = [tmp14, ];
   const obj9 = { style: tmp.serverCard, children: null };
   const obj10 = { accessibilityRole: "button", accessibilityLabel: joined, accessibilityHint: null, onPress: null, children: null };
   const intl4 = util.intl;
-  obj10.accessibilityHint = intl4.string(_modDef2655.nkweXX);
+  obj10.accessibilityHint = intl4.string(_modDef2656.nkweXX);
   obj10.onPress = function openProfile() {
     onProfileOpen(server);
   };
@@ -491,13 +491,13 @@ function GamePoster(game) {
   if (null != game.l30Rank) {
     const intl = tmp2(1112).intl;
     const obj2 = { rank: game.l30Rank };
-    formatToPlainStringResult = intl.formatToPlainString(onAction(2655).mnK52O, obj2);
+    formatToPlainStringResult = intl.formatToPlainString(onAction(2656).mnK52O, obj2);
   }
   const items2 = [game.name, formatToPlainStringResult, game.description];
   const found = items2.filter((item) => null != item);
   const obj3 = { style: tmp.poster, accessibilityRole: "button", accessibilityLabel: found.join(", "), accessibilityHint: null, onPress: null, children: null };
   const intl2 = tmp2(1112).intl;
-  obj3.accessibilityHint = intl2.string(onAction(2655).xH6QTw);
+  obj3.accessibilityHint = intl2.string(onAction(2656).xH6QTw);
   obj3.onPress = function onPress() {
     const obj = { type: WaterwheelsCardTypes.WaterwheelsActionType.OPEN_GAME, value: { game_id: game.gameId } };
     return onAction(obj, "identity");
@@ -514,7 +514,7 @@ function GamePoster(game) {
     obj9.text = intl3.formatToPlainString(tmp2(1112).t.UA6RoE, obj10);
     obj8.type = obj9;
     obj8.icon = tmp2(14311).FireIcon;
-    obj7.children = closure_11(tmp2(6159).Badge, obj8);
+    obj7.children = closure_11(tmp2(6160).Badge, obj8);
     tmp9Result = closure_11(closure_7, obj7);
   }
   items3[2] = tmp9Result;
@@ -611,7 +611,7 @@ const PX_40 = nativeDefault.space.PX_40;
 const PX_64 = nativeDefault.space.PX_64;
 const PX_16 = nativeDefault.space.PX_16;
 const colors = ["rgba(0,0,0,0.65)", "rgba(0,0,0,0.85)"];
-let createStyles = fn(5043);
+let createStyles = fn(5044);
 let obj2 = { row: { paddingTop: nativeDefault.space.PX_16, paddingHorizontal: nativeDefault.space.PX_16, paddingBottom: nativeDefault.space.PX_12, gap: nativeDefault.space.PX_8 }, carouselSection: null, carouselContent: null, poster: null, posterClip: null, posterBorder: null, posterRank: null, serverRow: null, serverProfile: null, serverCard: null, serverBanner: null, serverContent: null, serverContentWithoutBanner: null, serverIcon: null, serverIconOverlap: null, serverCopy: null, serverTitle: null, serverMeta: null, serverOnlineDot: null, serverOfflineDot: null, badge: null, identity: null, identityCompact: null, identityCopy: null, nameRow: null, name: null, icon: null, iconCompact: null, meta: null, metaItem: null, metaText: null, dot: null, mutedDot: null, hero: null, heroBody: null, heroArt: null, heroImage: null, heroTop: null, heroTitle: null, heroRank: null, cover: null, heroCta: null, heroServer: null };
 let obj3 = { paddingTop: nativeDefault.space.PX_16, paddingHorizontal: nativeDefault.space.PX_16, paddingBottom: nativeDefault.space.PX_12, gap: nativeDefault.space.PX_8 };
 obj2.carouselSection = { paddingTop: nativeDefault.space.PX_16, paddingHorizontal: PX_16, paddingBottom: nativeDefault.space.PX_12, gap: nativeDefault.space.PX_8 };
@@ -701,7 +701,7 @@ obj2.heroCta = { flexDirection: "row", alignItems: "center", justifyContent: "sp
 const obj30 = { flexDirection: "row", alignItems: "center", justifyContent: "space-between", borderTopWidth: 1, borderTopColor: nativeDefault.colors.BORDER_SUBTLE, paddingTop: nativeDefault.space.PX_12 };
 obj2.heroServer = { flexDirection: "row", flexWrap: "wrap", alignItems: "center", gap: nativeDefault.space.PX_8, paddingHorizontal: nativeDefault.space.PX_16, paddingVertical: nativeDefault.space.PX_12, borderTopWidth: 1, borderTopColor: nativeDefault.colors.BORDER_SUBTLE };
 let closure_17 = createStyles.createStyles(obj2);
-createStyles = fn(5043);
+createStyles = fn(5044);
 let closure_18 = createStyles.createStyles((arg0, arg1) => {
   let num = 180;
   if (arg1) {

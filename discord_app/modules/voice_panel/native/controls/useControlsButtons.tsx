@@ -17,13 +17,13 @@ import VoicePanelStageAudienceButtonDefault from "VoicePanelStageAudienceButton"
 import VoicePanelLeaveStageButtonDefault from "VoicePanelLeaveStageButton" /* 19610 */;
 import useShowConnectedControlsDefault from "useShowConnectedControls" /* 19611 */;
 import noop from "module_19" /* 19 */;
-import ChannelStore from "ChannelStore" /* 4892 */;
-import MediaEngineStore from "MediaEngineStore" /* 2132 */;
+import ChannelStore from "ChannelStore" /* 4893 */;
+import MediaEngineStore from "MediaEngineStore" /* 2133 */;
 
 const require = globalThis.__r;
 const MobileGoLiveEntrypointExperimentDefault = MobileGoLiveEntrypointExperiment;
 
-const useStateFromSharedValueDefault = tmp(8620);
+const useStateFromSharedValueDefault = tmp(8621);
 require = fn;
 function getButtons(c1, stateFromStores, c2, memo) {
   if (c1) {
@@ -222,7 +222,7 @@ export default function useControlsButtons() {
   useControlsButtonsTsx1.__closure = items5;
   useControlsButtonsTsx1.__workletHash = 5736026634823;
   useControlsButtonsTsx1.__initData = tmp13;
-  const derivedValue = require("module_1654").useDerivedValue(useControlsButtonsTsx1);
+  const derivedValue = require("module_1655").useDerivedValue(useControlsButtonsTsx1);
   const tmp18 = useStateFromSharedValueDefault(derivedValue);
   constants = tmp18;
   const items6 = [tmp4, stateFromStores, tmp18, treatment, memo];

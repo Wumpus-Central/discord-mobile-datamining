@@ -3,9 +3,9 @@
 // Module 20137 (InRolePromptNotice)
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1112 */;
-import native from "native" /* 1186 */;
-import FlagUtils from "FlagUtils" /* 1405 */;
-import Text_Text from "Text/Text" /* 5634 */;
+import native from "native" /* 1187 */;
+import FlagUtils from "FlagUtils" /* 1406 */;
+import Text_Text from "Text/Text" /* 5635 */;
 import _modDef10185 from "module_10185" /* 10185 */;
 import GuildSettingsUtils from "GuildSettingsUtils" /* 20138 */;
 import noop from "module_19" /* 19 */;
@@ -15,7 +15,7 @@ const View = fn(17).View;
 const RoleFlags = fn(1071).RoleFlags;
 const jsxProd = fn(21);
 ({ jsx: hasOwnProperty, jsxs: closure_6 } = jsxProd);
-const createStyles = fn(5043);
+const createStyles = fn(5044);
 let obj2 = { promptRow: { paddingHorizontal: nativeDefault.space.PX_16, paddingBottom: nativeDefault.space.PX_4, flexDirection: "row", alignItems: "center" }, promptText: null, icon: null };
 let obj3 = { paddingHorizontal: nativeDefault.space.PX_16, paddingBottom: nativeDefault.space.PX_4, flexDirection: "row", alignItems: "center" };
 obj2.promptText = { marginLeft: nativeDefault.space.PX_4 };

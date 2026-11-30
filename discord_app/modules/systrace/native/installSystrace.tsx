@@ -2,7 +2,7 @@
 
 // Module 15834 (installSystrace)
 import _mod17 from "module_17" /* 17 */;
-import PlatformUtils from "PlatformUtils" /* 1379 */;
+import PlatformUtils from "PlatformUtils" /* 1380 */;
 import NativeSystraceModule from "NativeSystraceModule" /* 15835 */;
 import size from "module_2" /* 2 */;
 

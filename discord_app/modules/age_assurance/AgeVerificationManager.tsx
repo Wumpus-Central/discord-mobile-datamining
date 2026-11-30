@@ -3,17 +3,17 @@
 // Module 19680 (AgeVerificationManager)
 import LoggerDefault from "Logger" /* 3 */;
 import MessageEmbedTypes from "MessageEmbedTypes" /* 1093 */;
-import ChannelMessagesDefault from "ChannelMessages" /* 6782 */;
-import AgeVerificationUtils from "AgeVerificationUtils" /* 6825 */;
-import ManualReviewActionCreators from "ManualReviewActionCreators" /* 8083 */;
-import MessageActionCreatorsDefault from "MessageActionCreators" /* 8245 */;
+import ChannelMessagesDefault from "ChannelMessages" /* 6783 */;
+import AgeVerificationUtils from "AgeVerificationUtils" /* 6826 */;
+import ManualReviewActionCreators from "ManualReviewActionCreators" /* 8084 */;
+import MessageActionCreatorsDefault from "MessageActionCreators" /* 8246 */;
 import AgeVerificationSystemNotificationUtils from "AgeVerificationSystemNotificationUtils" /* 12596 */;
-import ChannelSectionStore from "ChannelSectionStore" /* 6952 */;
-import ChannelStore from "ChannelStore" /* 4892 */;
-import MessageStore from "MessageStore" /* 6391 */;
-import SelectedChannelStore from "SelectedChannelStore" /* 4946 */;
-import UserStore from "UserStore" /* 1387 */;
-import AutomaticLifecycleManager from "AutomaticLifecycleManager" /* 7475 */;
+import ChannelSectionStore from "ChannelSectionStore" /* 6953 */;
+import ChannelStore from "ChannelStore" /* 4893 */;
+import MessageStore from "MessageStore" /* 6392 */;
+import SelectedChannelStore from "SelectedChannelStore" /* 4947 */;
+import UserStore from "UserStore" /* 1388 */;
+import AutomaticLifecycleManager from "AutomaticLifecycleManager" /* 7476 */;
 
 require = fn;
 function handleMessageCreate(channelId) {
@@ -55,7 +55,7 @@ function handleMessageCreate(channelId) {
 function handleLoadChannelMessages(channelId) {
   const messages = MessageActionCreatorsDefault.fetchMessages({ channelId, limit });
 }
-const transformUser = fn(1387).transformUser;
+const transformUser = fn(1388).transformUser;
 const Constants = fn(1071);
 ({ ChannelTypes: closure_9, MAX_MESSAGES_PER_CHANNEL: closure_10 } = Constants);
 let closure_11 = new LoggerDefault("AgeVerificationManager");
@@ -88,7 +88,7 @@ const prototype = function AgeVerificationManager() {
     }
     try {
       if (isAdultStatusResult) {
-        const item = ChannelMessagesDefault.forEach((channelId) => closure_1_1(6782).clear(channelId.channelId));
+        const item = ChannelMessagesDefault.forEach((channelId) => closure_1_1(6783).clear(channelId.channelId));
         const channelId = SelectedChannelStore.getChannelId();
         if (null != channelId) {
           handleLoadChannelMessages(tmp17);

@@ -1,14 +1,14 @@
 // === Module 15057: CheckpointTestingOptions ===
 
 // Module 15057 (CheckpointTestingOptions)
-import _modDef3497 from "module_3497" /* 3497 */;
+import _modDef3498 from "module_3498" /* 3498 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 
 let closure_2 = fn(15055).getCheckpointMitigationMock;
 const items = [
   {
     id: "open",
-    label: _modDef3497.yLZjcu,
+    label: _modDef3498.yLZjcu,
     action() {
       const tmp = c2();
       const merged = Object.assign(tmp);
@@ -23,7 +23,7 @@ const items = [
 ,
 
 ];
-const obj2 = { id: "reset-all", label: _modDef3497.WM19oT, action: null };
+const obj2 = { id: "reset-all", label: _modDef3498.WM19oT, action: null };
 let closure_4 = asyncGeneratorStep(async () => {
   if (c2 === 2) {
     c2 = 3;
@@ -95,7 +95,7 @@ obj2.action = function action() {
 items[1] = obj2;
 let obj = {
   id: "open",
-  label: _modDef3497.yLZjcu,
+  label: _modDef3498.yLZjcu,
   action() {
     const tmp = c2();
     const merged = Object.assign(tmp);
@@ -105,7 +105,7 @@ let obj = {
 };
 items[2] = {
   id: "reset-progress",
-  label: _modDef3497.HYMZmZ,
+  label: _modDef3498.HYMZmZ,
   action() {
     const result = UNAVAILABLE(12637).resetCheckpointProgress();
     const obj = UNAVAILABLE(12637);
@@ -113,7 +113,7 @@ items[2] = {
     const result1 = UNAVAILABLE(15058).showCheckpointTestingToast(intl.string(UNAVAILABLE(1112).t.i4jeWR), "success");
   }
 };
-let obj4 = { id: "reset-character", label: _modDef3497.Q9JHSs, action: null };
+let obj4 = { id: "reset-character", label: _modDef3498.Q9JHSs, action: null };
 let closure_3 = asyncGeneratorStep(async () => {
   if (c2 === 2) {
     c2 = 3;
@@ -186,7 +186,7 @@ items[3] = obj4;
 fn(15056).CheckpointMocks.FAKE_DATA;
 items[4] = {
   id: "open-fake-data",
-  label: _modDef3497.kPBZ5M,
+  label: _modDef3498.kPBZ5M,
   action() {
     const tmp = c2();
     const merged = Object.assign(tmp);
@@ -197,7 +197,7 @@ items[4] = {
 fn(15056).CheckpointMocks.GLOBAL_STATS;
 items[5] = {
   id: "open-global-stats",
-  label: _modDef3497.UwiUbM,
+  label: _modDef3498.UwiUbM,
   action() {
     const tmp = c2();
     const merged = Object.assign(tmp);
@@ -208,7 +208,7 @@ items[5] = {
 fn(15056).CheckpointMocks.ZERO_STATS;
 items[6] = {
   id: "open-zero-stats",
-  label: _modDef3497.BYW9oX,
+  label: _modDef3498.BYW9oX,
   action() {
     const tmp = c2();
     const merged = Object.assign(tmp);
@@ -220,7 +220,7 @@ const items1 = [...items];
 const UNAVAILABLE = fn(15056).CheckpointMocks.UNAVAILABLE;
 let obj3 = {
   id: "reset-progress",
-  label: _modDef3497.HYMZmZ,
+  label: _modDef3498.HYMZmZ,
   action() {
     const result = UNAVAILABLE(12637).resetCheckpointProgress();
     const obj = UNAVAILABLE(12637);
@@ -231,7 +231,7 @@ let obj3 = {
 const items2 = [
   {
     id: "open-unavailable",
-    label: _modDef3497["58TARv"],
+    label: _modDef3498["58TARv"],
     action() {
       const tmp = c2();
       const merged = Object.assign(tmp);

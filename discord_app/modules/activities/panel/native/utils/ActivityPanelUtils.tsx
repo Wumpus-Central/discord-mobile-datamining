@@ -3,14 +3,14 @@
 // Module 19421 (ActivityPanelUtils)
 import initialize from "initialize" /* 504 */;
 import ChannelTypes from "ChannelTypes" /* 1092 */;
-import embeddedActivityLocationUtils from "embeddedActivityLocationUtils" /* 4964 */;
-import isVoiceEmbeddedActivityDefault from "isVoiceEmbeddedActivity" /* 5690 */;
-import ChannelStore from "ChannelStore" /* 4892 */;
-import SelectedChannelStore from "SelectedChannelStore" /* 4946 */;
-import EmbeddedActivitiesStore from "EmbeddedActivitiesStore" /* 4891 */;
+import embeddedActivityLocationUtils from "embeddedActivityLocationUtils" /* 4965 */;
+import isVoiceEmbeddedActivityDefault from "isVoiceEmbeddedActivity" /* 5691 */;
+import ChannelStore from "ChannelStore" /* 4893 */;
+import SelectedChannelStore from "SelectedChannelStore" /* 4947 */;
+import EmbeddedActivitiesStore from "EmbeddedActivitiesStore" /* 4892 */;
 
 require = fn;
-const ActivityPanelModes = fn(5669).ActivityPanelModes;
+const ActivityPanelModes = fn(5670).ActivityPanelModes;
 const size = fn(2);
 const result = size.fileFinishedImporting("modules/activities/panel/native/utils/ActivityPanelUtils.tsx");
 

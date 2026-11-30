@@ -1,9 +1,9 @@
-// === Module 5793: APIError ===
+// === Module 5794: APIError ===
 
-// Module 5793 (APIError)
+// Module 5794 (APIError)
 import Constants from "Constants" /* 1071 */;
 import util from "util" /* 1112 */;
-import HTTPUtils from "HTTPUtils" /* 1285 */;
+import HTTPUtils from "HTTPUtils" /* 1286 */;
 import size from "module_2" /* 2 */;
 
 const Links = Constants.Links;

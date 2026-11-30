@@ -1,6 +1,6 @@
-// === Module 8241: AutomodAlert ===
+// === Module 8242: AutomodAlert ===
 
-// Module 8241 (AutomodAlert)
+// Module 8242 (AutomodAlert)
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/guild_automod/AutomodAlert.tsx");

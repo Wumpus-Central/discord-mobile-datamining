@@ -2,9 +2,9 @@
 
 // Module 20172 (EnableCommunityModal)
 import util from "util" /* 1112 */;
-import NavigatorHeader from "NavigatorHeader" /* 7191 */;
-import useNavigatorBackPressHandler from "useNavigatorBackPressHandler" /* 7197 */;
-import Navigator from "Navigator" /* 7355 */;
+import NavigatorHeader from "NavigatorHeader" /* 7192 */;
+import useNavigatorBackPressHandler from "useNavigatorBackPressHandler" /* 7198 */;
+import Navigator from "Navigator" /* 7356 */;
 import EnableCommunityModalActionCreatorsDefault from "EnableCommunityModalActionCreators" /* 20171 */;
 import EnableCommunitySharedNavigation from "EnableCommunitySharedNavigation" /* 20173 */;
 import noop from "module_19" /* 19 */;
@@ -28,10 +28,10 @@ const result = size.fileFinishedImporting("modules/public_guilds/native/componen
 export default function EnableCommunityModal() {
   const memo = noop.useMemo(() => {
     function headerRight() {
-      const obj = { source: closure_1_1(7752), onPress, accessibilityLabel: null };
+      const obj = { source: closure_1_1(7753), onPress, accessibilityLabel: null };
       const intl = closure_1_0(1112).intl;
       obj.accessibilityLabel = intl.string(closure_1_0(1112).t.cpT0Cq);
-      return closure_1_4(closure_1_0(7751).HeaderActionButton, obj);
+      return closure_1_4(closure_1_0(7752).HeaderActionButton, obj);
     }
     return {
       [closure_1_0(closure_1_2[8]).EnableCommunityModalSteps.STEP_1]: {

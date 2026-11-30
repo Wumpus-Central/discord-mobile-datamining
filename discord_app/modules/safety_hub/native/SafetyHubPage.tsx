@@ -4,23 +4,23 @@
 import initialize from "initialize" /* 504 */;
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1112 */;
-import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1256 */;
-import asyncRequireImpl from "asyncRequireImpl" /* 2120 */;
-import _modDef3595 from "module_3595" /* 3595 */;
-import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5257 */;
-import Text_Text from "Text/Text" /* 5634 */;
-import MonitoringAgentDefault from "MonitoringAgent" /* 5811 */;
-import MetricEvents from "MetricEvents" /* 5816 */;
-import AuthenticationActionCreatorsDefault from "AuthenticationActionCreators" /* 6839 */;
-import InlineNotice from "InlineNotice" /* 7941 */;
-import ManualReviewActionCreators from "ManualReviewActionCreators" /* 8083 */;
+import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1257 */;
+import asyncRequireImpl from "asyncRequireImpl" /* 2121 */;
+import _modDef3596 from "module_3596" /* 3596 */;
+import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5258 */;
+import Text_Text from "Text/Text" /* 5635 */;
+import MonitoringAgentDefault from "MonitoringAgent" /* 5812 */;
+import MetricEvents from "MetricEvents" /* 5817 */;
+import AuthenticationActionCreatorsDefault from "AuthenticationActionCreators" /* 6840 */;
+import InlineNotice from "InlineNotice" /* 7942 */;
+import ManualReviewActionCreators from "ManualReviewActionCreators" /* 8084 */;
 import SafetyHubActionCreatorsAll from "SafetyHubActionCreators" /* 12550 */;
 import AutomatedUnderageAppealModalActionCreatorsDefault from "AutomatedUnderageAppealModalActionCreators" /* 12553 */;
 import useAvailableAgeVerificationMethods from "useAvailableAgeVerificationMethods" /* 16252 */;
 import useShouldShowInitialGoogleWalletBanner from "useShouldShowInitialGoogleWalletBanner" /* 16253 */;
 import noop from "module_19" /* 19 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
-import SafetyHubStore from "SafetyHubStore" /* 7912 */;
+import SafetyHubStore from "SafetyHubStore" /* 7913 */;
 
 const require = globalThis.__r;
 
@@ -67,7 +67,7 @@ function ManualOrAutomatedReviewBanner() {
   _require = closure_24();
   const obj = { type: "critical", message: null, role: "alert", action: null };
   const intl = require("util").intl;
-  obj.message = intl.format(_modDef3595.vPoM8y, {
+  obj.message = intl.format(_modDef3596.vPoM8y, {
     manualReviewHook(children, arg1) {
       return state(Text_Text.Text, { onPress: handleManualReviewClick, style: link.link, variant: "body-sm/normal", color: "text-default", children }, arg1);
     }
@@ -169,12 +169,12 @@ function AutomatedUnderageAppealStatus() {
 }
 get_ActivityIndicator = fn(17);
 ({ View: hasOwnProperty, ActivityIndicator: closure_6, ScrollView: metroImportDefault } = get_ActivityIndicator);
-const AgeCheckStatus = fn(7886).AgeCheckStatus;
+const AgeCheckStatus = fn(7887).AgeCheckStatus;
 const Constants = fn(1071);
 ({ AnalyticEvents: closure_11, Routes: closure_12 } = Constants);
 const jsxProd = fn(21);
 ({ jsx: map1, jsxs: closure_14 } = jsxProd);
-const createStyles = fn(5043);
+const createStyles = fn(5044);
 let obj2 = { container: { paddingHorizontal: nativeDefault.space.PX_12, paddingVertical: nativeDefault.space.PX_12 }, loadingIndicator: { display: "flex", justifyContent: "center", alignItems: "center" }, body: null, link: null };
 let obj3 = { paddingHorizontal: nativeDefault.space.PX_12, paddingVertical: nativeDefault.space.PX_12 };
 obj2.body = { gap: nativeDefault.space.PX_8 };

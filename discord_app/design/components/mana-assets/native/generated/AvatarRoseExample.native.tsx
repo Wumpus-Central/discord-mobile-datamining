@@ -1,7 +1,7 @@
 // === Module 20238: AvatarRoseExample ===
 
 // Module 20238 (AvatarRoseExample)
-import assetHelpers from "assetHelpers" /* 7261 */;
+import assetHelpers from "assetHelpers" /* 7262 */;
 import _modDef20239 from "module_20239" /* 20239 */;
 import _modDef20240 from "module_20240" /* 20240 */;
 import _modDef20241 from "module_20241" /* 20241 */;

@@ -2,8 +2,8 @@
 
 // Module 10552 (useMyCurrentStageChannelRole)
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
-import SelectedChannelStore from "SelectedChannelStore" /* 4946 */;
-import StageChannelRoleStore from "StageChannelRoleStore" /* 6853 */;
+import SelectedChannelStore from "SelectedChannelStore" /* 4947 */;
+import StageChannelRoleStore from "StageChannelRoleStore" /* 6854 */;
 
 const require = globalThis.__r;
 

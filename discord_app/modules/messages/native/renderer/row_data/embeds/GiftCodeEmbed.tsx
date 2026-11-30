@@ -3,10 +3,10 @@
 // Module 14494 (GiftCodeEmbed)
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1112 */;
-import _modDef2169 from "module_2169" /* 2169 */;
-import _modDef2911 from "module_2911" /* 2911 */;
-import shared from "shared" /* 5050 */;
-import RowGeneratorStyleSheet from "RowGeneratorStyleSheet" /* 8228 */;
+import _modDef2170 from "module_2170" /* 2170 */;
+import _modDef2912 from "module_2912" /* 2912 */;
+import shared from "shared" /* 5051 */;
+import RowGeneratorStyleSheet from "RowGeneratorStyleSheet" /* 8229 */;
 import renderer_EmbedUtils from "renderer/EmbedUtils" /* 8822 */;
 import _modDef11596 from "module_11596" /* 11596 */;
 import GiftSubscriptionCodeUtils from "GiftSubscriptionCodeUtils" /* 11943 */;
@@ -32,10 +32,10 @@ import _modDef14499 from "module_14499" /* 14499 */;
 import get_ActivityIndicator from "module_17" /* 17 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
 import GiftCodeStore from "GiftCodeStore" /* 11937 */;
-import UserStore from "UserStore" /* 1387 */;
-import SKUStore from "SKUStore" /* 6360 */;
+import UserStore from "UserStore" /* 1388 */;
+import SKUStore from "SKUStore" /* 6361 */;
 import Constants from "Constants" /* 1071 */;
-import PremiumConstants from "PremiumConstants" /* 1389 */;
+import PremiumConstants from "PremiumConstants" /* 1390 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;
@@ -170,12 +170,12 @@ export function createGiftCodeEmbed(message, forcedTheme) {
               if (tmp15) {
                 if (null != value.expiresAt) {
                   const expiresAt = value.expiresAt;
-                  const diffResult = expiresAt.diff(_modDef2169(), "h");
+                  const diffResult = expiresAt.diff(_modDef2170(), "h");
                   if (tmp13) {
                     if (obj3.isPendingGiftSubscriptionCode(value)) {
                       const intl3 = util.intl;
                       const obj4 = { hours: diffResult };
-                      let formatToPlainStringResult = intl3.formatToPlainString(_modDef2911.P9ZU7b, obj4);
+                      let formatToPlainStringResult = intl3.formatToPlainString(_modDef2912.P9ZU7b, obj4);
                     }
                     obj3 = GiftSubscriptionCodeUtils;
                   }
@@ -318,7 +318,7 @@ export function createGiftCodeEmbed(message, forcedTheme) {
                   }
                   let tmp96 = assetUriForEmbed5;
                   if (tmp56Result.isGameItemSKU(value2)) {
-                    const str3 = tmp56(7588).getGameItemThumbnailUrl(value2);
+                    const str3 = tmp56(7589).getGameItemThumbnailUrl(value2);
                     let str1;
                     if (str3 != null) {
                       str1 = str3.toString();
@@ -327,19 +327,19 @@ export function createGiftCodeEmbed(message, forcedTheme) {
                       str1 = assetUriForEmbed5;
                     }
                     tmp96 = str1;
-                    const tmp56Result2 = tmp56(7588);
+                    const tmp56Result2 = tmp56(7589);
                   }
                   const obj8 = {};
                   const merged1 = Object.assign(GiftCodeStore);
                   if (message.type === constants2.CUSTOM_GIFT) {
                     if (!tmp13) {
                       const intl11 = tmp56(1112).intl;
-                      let str4 = tmp53(5099).getName(currentUser);
+                      let str4 = tmp53(5100).getName(currentUser);
                       if (str4 == null) {
                         str4 = "";
                       }
                       const obj10 = { recipientDisplayName: str4 };
-                      const tmp53Result = tmp53(5099);
+                      const tmp53Result = tmp53(5100);
                       obj8.headerText = intl11.formatToPlainString(tmp56(1112).t.t1SOId, obj10).toUpperCase();
                       let formatToPlainStringResult2;
                       if (null != value) {
@@ -352,13 +352,13 @@ export function createGiftCodeEmbed(message, forcedTheme) {
                         } else {
                           const user = UserStore.getUser(value.userId);
                           const intl13 = tmp56(1112).intl;
-                          let str7 = tmp53(5099).getName(user);
+                          let str7 = tmp53(5100).getName(user);
                           if (str7 == null) {
                             str7 = "";
                           }
                           const obj11 = { sender: str7 };
                           formatToPlainStringResult2 = intl13.formatToPlainString(tmp56(1112).t.DDO4Wz, obj11);
-                          const tmp53Result4 = tmp53(5099);
+                          const tmp53Result4 = tmp53(5100);
                         }
                       }
                       obj8.titleText = formatToPlainStringResult2;
@@ -388,8 +388,8 @@ export function createGiftCodeEmbed(message, forcedTheme) {
                       }
                       obj8.splashUrl = tmp112;
                       const str5 = intl11.formatToPlainString(tmp56(1112).t.t1SOId, obj10);
-                      obj8.splashHasRadialGradient = !tmp53(2174).isPremiumSku(value.skuId);
-                      const tmp53Result5 = tmp53(2174);
+                      obj8.splashHasRadialGradient = !tmp53(2175).isPremiumSku(value.skuId);
+                      const tmp53Result5 = tmp53(2175);
                       let num5 = 0.97;
                       if (tmp53Result6.isPremiumSku(value.skuId)) {
                         num5 = 0.8;
@@ -408,7 +408,7 @@ export function createGiftCodeEmbed(message, forcedTheme) {
                   }
                   toUpperCase = str6.toUpperCase;
                   const formatted = toUpperCase();
-                  tmp56Result = tmp56(7588);
+                  tmp56Result = tmp56(7589);
                 }
               }
             }

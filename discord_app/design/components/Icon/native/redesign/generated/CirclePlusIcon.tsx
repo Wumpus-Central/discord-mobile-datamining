@@ -2,7 +2,7 @@
 
 // Module 13104 (CirclePlusIcon)
 import nativeDefault from "native" /* 575 */;
-import BaseIconImage from "BaseIconImage" /* 5729 */;
+import BaseIconImage from "BaseIconImage" /* 5730 */;
 import _mod13105 from "module_13105" /* 13105 */;
 import _mod13106 from "module_13106" /* 13106 */;
 import noop from "module_19" /* 19 */;

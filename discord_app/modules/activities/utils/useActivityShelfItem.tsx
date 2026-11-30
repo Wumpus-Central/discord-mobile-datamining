@@ -1,13 +1,13 @@
 // === Module 13029: useActivityShelfItem ===
 
 // Module 13029 (useActivityShelfItem)
-import PlatformUtils from "PlatformUtils" /* 1379 */;
-import Server from "Server" /* 2118 */;
-import embeddedActivityLocationUtils from "embeddedActivityLocationUtils" /* 4964 */;
-import getPlatformDefault from "getPlatform" /* 5694 */;
-import useAnalyticsLocationsDefault from "useAnalyticsLocations" /* 6379 */;
-import ApplicationFlagUtils from "ApplicationFlagUtils" /* 6973 */;
-import useGetOrFetchApplications from "useGetOrFetchApplications" /* 7515 */;
+import PlatformUtils from "PlatformUtils" /* 1380 */;
+import Server from "Server" /* 2119 */;
+import embeddedActivityLocationUtils from "embeddedActivityLocationUtils" /* 4965 */;
+import getPlatformDefault from "getPlatform" /* 5695 */;
+import useAnalyticsLocationsDefault from "useAnalyticsLocations" /* 6380 */;
+import ApplicationFlagUtils from "ApplicationFlagUtils" /* 6974 */;
+import useGetOrFetchApplications from "useGetOrFetchApplications" /* 7516 */;
 import leaveEmbeddedActivity from "leaveEmbeddedActivity" /* 10002 */;
 import useCurrentEmbeddedApplicationDefault from "useCurrentEmbeddedApplication" /* 10194 */;
 import useCurrentEmbeddedActivityDefault from "useCurrentEmbeddedActivity" /* 10195 */;
@@ -15,7 +15,7 @@ import useEmbeddedActivityBackgroundDefault from "useEmbeddedActivityBackground"
 import getPreviewVideoAssetUrlDefault from "getPreviewVideoAssetUrl" /* 13030 */;
 import useEmbeddedAppsForChannelDefault from "useEmbeddedAppsForChannel" /* 13031 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
-import EmbeddedActivitiesStore from "EmbeddedActivitiesStore" /* 4891 */;
+import EmbeddedActivitiesStore from "EmbeddedActivitiesStore" /* 4892 */;
 
 require = fn;
 function useActivityAction(applicationId) {
@@ -252,7 +252,7 @@ function useOnActivityItemSelected(arg0) {
     }) : undefined;
   }
 }
-const STAFF_RELEASE_PHASES = fn(2145).STAFF_RELEASE_PHASES;
+const STAFF_RELEASE_PHASES = fn(2146).STAFF_RELEASE_PHASES;
 const ApplicationFlags = fn(1071).ApplicationFlags;
 const ActivityAction = { START: 0, [0]: "START", JOIN: 1, [1]: "JOIN", LEAVE: 2, [2]: "LEAVE" };
 const size = fn(2);

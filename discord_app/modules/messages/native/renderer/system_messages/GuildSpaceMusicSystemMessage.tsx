@@ -3,7 +3,7 @@
 // Module 14454 (GuildSpaceMusicSystemMessage)
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1112 */;
-import NicknameUtilsDefault from "NicknameUtils" /* 6807 */;
+import NicknameUtilsDefault from "NicknameUtils" /* 6808 */;
 import renderer_EmbedUtils from "renderer/EmbedUtils" /* 8822 */;
 import _modDef10312 from "module_10312" /* 10312 */;
 import PopularMusicSystemMessageTypes from "PopularMusicSystemMessageTypes" /* 10616 */;
@@ -11,12 +11,12 @@ import PopularMusicSystemMessageCopy from "PopularMusicSystemMessageCopy" /* 106
 import useAuthorWithProcessedColor from "useAuthorWithProcessedColor" /* 12010 */;
 import formatUsernameOnClickDefault from "formatUsernameOnClick" /* 14380 */;
 import createCommonMessageDefault from "createCommonMessage" /* 14381 */;
-import ChannelStore from "ChannelStore" /* 4892 */;
-import GuildMemberRequesterStore from "GuildMemberRequesterStore" /* 6856 */;
-import UserStore from "UserStore" /* 1387 */;
+import ChannelStore from "ChannelStore" /* 4893 */;
+import GuildMemberRequesterStore from "GuildMemberRequesterStore" /* 6857 */;
+import UserStore from "UserStore" /* 1388 */;
 
 require = fn;
-const createStyles = fn(5043);
+const createStyles = fn(5044);
 let closure_6 = createStyles.createNativeStyleProperties({ iconTintColor: nativeDefault.colors.ICON_MUTED });
 const size = fn(2);
 let result = size.fileFinishedImporting("modules/messages/native/renderer/system_messages/GuildSpaceMusicSystemMessage.tsx");

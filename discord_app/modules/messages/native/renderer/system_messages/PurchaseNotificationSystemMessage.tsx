@@ -1,7 +1,7 @@
 // === Module 14410: PurchaseNotificationSystemMessage ===
 
 // Module 14410 (PurchaseNotificationSystemMessage)
-import Server from "Server" /* 2118 */;
+import Server from "Server" /* 2119 */;
 import GuildProductPurchaseSystemMessage from "GuildProductPurchaseSystemMessage" /* 14411 */;
 import size from "module_2" /* 2 */;
 

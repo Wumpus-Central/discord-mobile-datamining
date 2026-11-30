@@ -2,7 +2,7 @@
 
 // Module 11870 (SafetyToolsActionSheetWrapper)
 import noop from "module_19" /* 19 */;
-import ChannelStore from "ChannelStore" /* 4892 */;
+import ChannelStore from "ChannelStore" /* 4893 */;
 
 const require = fn;
 const jsx = fn(21).jsx;

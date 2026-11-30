@@ -2,7 +2,7 @@
 
 // Module 12406 (MedalIcon)
 import nativeDefault from "native" /* 575 */;
-import BaseIconImage from "BaseIconImage" /* 5729 */;
+import BaseIconImage from "BaseIconImage" /* 5730 */;
 import _mod12407 from "module_12407" /* 12407 */;
 import noop from "module_19" /* 19 */;
 

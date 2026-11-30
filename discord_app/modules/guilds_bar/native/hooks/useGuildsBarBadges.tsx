@@ -1,18 +1,18 @@
 // === Module 18130: useGuildsBarBadges ===
 
 // Module 18130 (useGuildsBarBadges)
-import native from "native" /* 1186 */;
-import GuildJoinRequestUtils from "GuildJoinRequestUtils" /* 5078 */;
+import native from "native" /* 1187 */;
+import GuildJoinRequestUtils from "GuildJoinRequestUtils" /* 5079 */;
 import computeGuildsBarCutoutDefault from "computeGuildsBarCutout" /* 18102 */;
 import GuildsBarActivityIndicator from "GuildsBarActivityIndicator" /* 18132 */;
 import _objectWithoutProperties from "_objectWithoutProperties" /* 109 */;
 import noop from "module_19" /* 19 */;
 import GuildIncidentsStore from "GuildIncidentsStore" /* 10597 */;
-import UserGuildJoinRequestStore from "UserGuildJoinRequestStore" /* 5077 */;
-import GuildMemberStore from "GuildMemberStore" /* 4955 */;
-import GuildStore from "GuildStore" /* 4914 */;
-import PermissionStore from "PermissionStore" /* 4975 */;
-import UserStore from "UserStore" /* 1387 */;
+import UserGuildJoinRequestStore from "UserGuildJoinRequestStore" /* 5078 */;
+import GuildMemberStore from "GuildMemberStore" /* 4956 */;
+import GuildStore from "GuildStore" /* 4915 */;
+import PermissionStore from "PermissionStore" /* 4976 */;
+import UserStore from "UserStore" /* 1388 */;
 
 const require = globalThis.__r;
 
@@ -21,7 +21,7 @@ let closure_3 = ["guildActivityIndicatorSource"];
 const Constants = fn(1071);
 ({ GuildFeatures: closure_12, Permissions: map1 } = Constants);
 const jsx = fn(21).jsx;
-const createStyles = fn(5043);
+const createStyles = fn(5044);
 let closure_15 = createStyles.createStyles({ topRightBadge: { position: "absolute", right: 9, backgroundColor: "transparent", borderColor: "transparent" } });
 const size = fn(2);
 const result = size.fileFinishedImporting("modules/guilds_bar/native/hooks/useGuildsBarBadges.tsx");

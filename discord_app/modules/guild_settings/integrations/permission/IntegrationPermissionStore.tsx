@@ -3,8 +3,8 @@
 // Module 20077 (IntegrationPermissionStore)
 import initializeDefault from "initialize" /* 504 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
-import ApplicationCommandUtils from "ApplicationCommandUtils" /* 8184 */;
-import IntegrationPermissionUtils from "IntegrationPermissionUtils" /* 8185 */;
+import ApplicationCommandUtils from "ApplicationCommandUtils" /* 8185 */;
+import IntegrationPermissionUtils from "IntegrationPermissionUtils" /* 8186 */;
 
 require = fn;
 function handleClear() {

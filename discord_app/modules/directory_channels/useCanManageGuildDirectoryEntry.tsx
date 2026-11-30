@@ -1,9 +1,9 @@
 // === Module 13263: useCanManageGuildDirectoryEntry ===
 
 // Module 13263 (useCanManageGuildDirectoryEntry)
-import ChannelStore from "ChannelStore" /* 4892 */;
-import GuildStore from "GuildStore" /* 4914 */;
-import PermissionStore from "PermissionStore" /* 4975 */;
+import ChannelStore from "ChannelStore" /* 4893 */;
+import GuildStore from "GuildStore" /* 4915 */;
+import PermissionStore from "PermissionStore" /* 4976 */;
 
 const require = globalThis.__r;
 

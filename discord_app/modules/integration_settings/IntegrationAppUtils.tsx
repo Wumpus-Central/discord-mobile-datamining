@@ -3,8 +3,8 @@
 // Module 20016 (IntegrationAppUtils)
 import SnowflakeUtilsDefault from "SnowflakeUtils" /* 11 */;
 import util from "util" /* 1112 */;
-import UserUtilsDefault from "UserUtils" /* 5099 */;
-import OAuth2Scopes from "OAuth2Scopes" /* 5781 */;
+import UserUtilsDefault from "UserUtils" /* 5100 */;
+import OAuth2Scopes from "OAuth2Scopes" /* 5782 */;
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/integration_settings/IntegrationAppUtils.tsx");

@@ -3,7 +3,7 @@
 // Module 13296 (SuggestedSearchStore)
 import initializeDefault from "initialize" /* 504 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
-import privDefault from "priv" /* 1455 */;
+import privDefault from "priv" /* 1456 */;
 import SmartSearchUtils from "SmartSearchUtils" /* 13298 */;
 import SmartSearchConstants from "SmartSearchConstants" /* 13297 */;
 import size from "module_2" /* 2 */;

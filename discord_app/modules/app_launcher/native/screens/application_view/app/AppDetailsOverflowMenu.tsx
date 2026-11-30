@@ -1,8 +1,8 @@
 // === Module 13102: AppDetailsOverflowMenu ===
 
 // Module 13102 (AppDetailsOverflowMenu)
-import ToastUtils from "ToastUtils" /* 5724 */;
-import ClipboardUtils from "ClipboardUtils" /* 7538 */;
+import ToastUtils from "ToastUtils" /* 5725 */;
+import ClipboardUtils from "ClipboardUtils" /* 7539 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
@@ -31,7 +31,7 @@ export default function AppDetailsOverflowMenu(application) {
     obj3.IconComponent = tmp(13104).CirclePlusIcon;
     items.push(obj3);
   }
-  const DeveloperMode = tmp(4868).DeveloperMode;
+  const DeveloperMode = tmp(4869).DeveloperMode;
   if (DeveloperMode.getSetting()) {
     const obj4 = { label: null, action: null, IconComponent: null };
     const intl2 = tmp(1112).intl;

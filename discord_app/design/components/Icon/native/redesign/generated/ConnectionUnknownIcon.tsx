@@ -2,7 +2,7 @@
 
 // Module 18204 (ConnectionUnknownIcon)
 import nativeDefault from "native" /* 575 */;
-import BaseIconImage from "BaseIconImage" /* 5729 */;
+import BaseIconImage from "BaseIconImage" /* 5730 */;
 import _mod18205 from "module_18205" /* 18205 */;
 import noop from "module_19" /* 19 */;
 

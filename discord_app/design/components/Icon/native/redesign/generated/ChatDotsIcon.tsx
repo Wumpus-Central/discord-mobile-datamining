@@ -2,7 +2,7 @@
 
 // Module 16985 (ChatDotsIcon)
 import nativeDefault from "native" /* 575 */;
-import BaseIconImage from "BaseIconImage" /* 5729 */;
+import BaseIconImage from "BaseIconImage" /* 5730 */;
 import _mod16986 from "module_16986" /* 16986 */;
 import noop from "module_19" /* 19 */;
 

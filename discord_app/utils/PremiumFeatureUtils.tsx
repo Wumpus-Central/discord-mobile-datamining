@@ -1,8 +1,8 @@
 // === Module 9693: PremiumFeatureUtils ===
 
 // Module 9693 (PremiumFeatureUtils)
-import PremiumTypeUtils from "PremiumTypeUtils" /* 2109 */;
-import OverridePremiumTypeStore from "OverridePremiumTypeStore" /* 1388 */;
+import PremiumTypeUtils from "PremiumTypeUtils" /* 2110 */;
+import OverridePremiumTypeStore from "OverridePremiumTypeStore" /* 1389 */;
 
 require = fn;
 function getUserMaxFileSize(currentUser) {
@@ -20,7 +20,7 @@ function getUserMaxFileSize(currentUser) {
       PremiumTypeUtils;
     }
     if (currentUser.premiumType === TIER_2.TIER_2) {
-      const nitroFileUploadLimitBytes = getNitroFileUploadLimitBytes(8129);
+      const nitroFileUploadLimitBytes = getNitroFileUploadLimitBytes(8130);
       getNitroFileUploadLimitBytes = nitroFileUploadLimitBytes.getNitroFileUploadLimitBytes;
       obj = { location: "getUserMaxFileSize" };
       let fileSize = getNitroFileUploadLimitBytes(obj);
@@ -32,7 +32,7 @@ function getUserMaxFileSize(currentUser) {
 }
 const Constants = fn(1071);
 ({ MAX_ATTACHMENT_SIZE: c3, MAX_STAFF_ATTACHMENT_SIZE: closure_4 } = Constants);
-const PremiumConstants = fn(1389);
+const PremiumConstants = fn(1390);
 ({ PremiumTypes: hasOwnProperty, PremiumUserLimits: closure_6 } = PremiumConstants);
 const size = fn(2);
 const result = size.fileFinishedImporting("utils/PremiumFeatureUtils.tsx");

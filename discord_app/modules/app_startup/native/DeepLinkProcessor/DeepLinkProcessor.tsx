@@ -1,7 +1,7 @@
 // === Module 20455: DeepLinkProcessor ===
 
 // Module 20455 (DeepLinkProcessor)
-import PlatformUtils from "PlatformUtils" /* 1379 */;
+import PlatformUtils from "PlatformUtils" /* 1380 */;
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/app_startup/native/DeepLinkProcessor/DeepLinkProcessor.tsx");

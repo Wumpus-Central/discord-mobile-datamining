@@ -2,8 +2,8 @@
 
 // Module 19547 (VoicePanelGamesSection)
 import util from "util" /* 1112 */;
-import TableRow from "TableRow" /* 6144 */;
-import FormComponents from "FormComponents" /* 8648 */;
+import TableRow from "TableRow" /* 6145 */;
+import FormComponents from "FormComponents" /* 8649 */;
 import useGame from "useGame" /* 8720 */;
 import GameActivityIconDefault from "GameActivityIcon" /* 8722 */;
 import useOpenGameProfileModalDefault from "useOpenGameProfileModal" /* 8746 */;

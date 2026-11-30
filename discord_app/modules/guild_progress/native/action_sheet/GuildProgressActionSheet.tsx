@@ -3,21 +3,21 @@
 // Module 13469 (GuildProgressActionSheet)
 import nativeDefault from "native" /* 575 */;
 import ComponentDispatchUtils from "ComponentDispatchUtils" /* 1107 */;
-import native from "native" /* 1186 */;
-import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1256 */;
-import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5257 */;
-import Text_Text from "Text/Text" /* 5634 */;
-import ToastUtils from "ToastUtils" /* 5724 */;
-import transitionToChannel from "transitionToChannel" /* 6126 */;
-import AnalyticsLocationDefault from "AnalyticsLocation" /* 6380 */;
+import native from "native" /* 1187 */;
+import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1257 */;
+import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5258 */;
+import Text_Text from "Text/Text" /* 5635 */;
+import ToastUtils from "ToastUtils" /* 5725 */;
+import transitionToChannel from "transitionToChannel" /* 6127 */;
+import AnalyticsLocationDefault from "AnalyticsLocation" /* 6381 */;
 import instant_invite_InstantInviteUtils from "instant_invite/InstantInviteUtils" /* 10430 */;
 import GuildProgressUtils from "GuildProgressUtils" /* 13467 */;
 import GuildProgressActionCreatorsDefault from "GuildProgressActionCreators" /* 13470 */;
 import openGuildPowerupsModalDefault from "openGuildPowerupsModal" /* 13475 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import noop from "module_19" /* 19 */;
-import GuildSettingsStore from "GuildSettingsStore" /* 8575 */;
-import GuildChannelStore from "GuildChannelStore" /* 4973 */;
+import GuildSettingsStore from "GuildSettingsStore" /* 8576 */;
+import GuildChannelStore from "GuildChannelStore" /* 4974 */;
 
 const require = globalThis.__r;
 
@@ -43,7 +43,7 @@ const Constants = fn(1071);
 ({ UPLOAD_MEDIUM_SIZE: closure_10, AnalyticEvents: closure_11, ComponentActions: closure_12, InstantInviteSources: map1 } = Constants);
 const jsxProd = fn(21);
 ({ jsx: closure_14, jsxs: closure_15 } = jsxProd);
-const createStyles = fn(5043);
+const createStyles = fn(5044);
 let obj2 = { container: { padding: 16 }, header: { alignItems: "center", paddingTop: 8, paddingBottom: 16 }, headerTitle: { marginBottom: 8, textAlign: "center" }, headerSubtitle: { fontSize: 14, fontWeight: "500", color: nativeDefault.colors.TEXT_SUBTLE }, footer: { marginTop: 4 }, center: { alignItems: "center" } };
 const value = createStyles.createStyles(obj2);
 const size = fn(2);
@@ -78,14 +78,14 @@ export default function GuildProgressActionSheet(guild) {
             return obj3;
           } else {
             let base64;
-            tmp5(8574).init(View);
-            const obj6 = tmp5(8574);
+            tmp5(8575).init(View);
+            const obj6 = tmp5(8575);
             tmp2(13467).hideActionSheet(id.id);
             const obj7 = tmp2(13467);
             const obj4 = { size };
             dependencyMap = 1;
             c3 = 1;
-            const obj5 = { value: tmp5(8137).openImagePicker(obj4), done: false };
+            const obj5 = { value: tmp5(8138).openImagePicker(obj4), done: false };
             return obj5;
           }
         } else if (arg0 === 1) {
@@ -98,8 +98,8 @@ export default function GuildProgressActionSheet(guild) {
         } else {
           base64 = value.base64;
           if (null != base64) {
-            tmp5(8574).updateIcon(closure_129_5, base64);
-            const obj = tmp5(8574);
+            tmp5(8575).updateIcon(closure_129_5, base64);
+            const obj = tmp5(8575);
           }
           c3 = 3;
           return { value: "JSON", done: "JSON" };

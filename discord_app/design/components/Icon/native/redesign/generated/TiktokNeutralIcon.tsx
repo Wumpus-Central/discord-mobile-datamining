@@ -2,7 +2,7 @@
 
 // Module 13312 (TiktokNeutralIcon)
 import nativeDefault from "native" /* 575 */;
-import BaseIconImage from "BaseIconImage" /* 5729 */;
+import BaseIconImage from "BaseIconImage" /* 5730 */;
 import _mod13313 from "module_13313" /* 13313 */;
 import noop from "module_19" /* 19 */;
 

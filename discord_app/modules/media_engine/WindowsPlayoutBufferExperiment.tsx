@@ -1,7 +1,7 @@
 // === Module 15570: WindowsPlayoutBufferExperiment ===
 
 // Module 15570 (WindowsPlayoutBufferExperiment)
-import ApexExperiment from "ApexExperiment" /* 1451 */;
+import ApexExperiment from "ApexExperiment" /* 1452 */;
 import size from "module_2" /* 2 */;
 
 const obj = { kind: "user", name: "2026-10-windows-playout-buffer-duration", defaultConfig: { windowsOutputBufferDurationMs: null }, variations: null };

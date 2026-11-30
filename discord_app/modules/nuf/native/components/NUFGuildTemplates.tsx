@@ -2,13 +2,13 @@
 
 // Module 13709 (NUFGuildTemplates)
 import util from "util" /* 1112 */;
-import discord_common_AnalyticsUtils from "discord_common/AnalyticsUtils" /* 1264 */;
-import GuildActionCreatorsDefault from "GuildActionCreators" /* 6991 */;
-import NavigatorHeader from "NavigatorHeader" /* 7191 */;
-import Navigator from "Navigator" /* 7355 */;
+import discord_common_AnalyticsUtils from "discord_common/AnalyticsUtils" /* 1265 */;
+import GuildActionCreatorsDefault from "GuildActionCreators" /* 6992 */;
+import NavigatorHeader from "NavigatorHeader" /* 7192 */;
+import Navigator from "Navigator" /* 7356 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import noop from "module_19" /* 19 */;
-import DefaultRouteStore from "DefaultRouteStore" /* 5080 */;
+import DefaultRouteStore from "DefaultRouteStore" /* 5081 */;
 
 require = fn;
 function onCreateGuild() {
@@ -139,10 +139,10 @@ const Keyboard = fn(17).Keyboard;
 const Constants = fn(1071);
 ({ AnalyticEvents: metroImportDefault, AnalyticsSections: closure_8, NOOP: closure_9 } = Constants);
 const GuildTemplateId = fn(13710).GuildTemplateId;
-const CreateGuildConstants = fn(7335);
+const CreateGuildConstants = fn(7336);
 ({ CreateGuildModalStates: closure_11, GuildTemplateTriggers: closure_12, NUXGuildTemplatesAnalytics: map1 } = CreateGuildConstants);
 const jsx = fn(21).jsx;
-let obj = { impression_group: fn(1264).ImpressionGroups.GUILD_ADD_FLOW };
+let obj = { impression_group: fn(1265).ImpressionGroups.GUILD_ADD_FLOW };
 const size = fn(2);
 let result = size.fileFinishedImporting("modules/nuf/native/components/NUFGuildTemplates.tsx");
 

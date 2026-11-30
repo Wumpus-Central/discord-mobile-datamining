@@ -3,15 +3,15 @@
 // Module 10231 (BaseEmbeddedAppWebView)
 import LoggerDefault from "Logger" /* 3 */;
 import util from "util" /* 1112 */;
-import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1256 */;
-import URLUtilsDefault from "URLUtils" /* 1380 */;
-import AlertActionCreatorsDefault from "AlertActionCreators" /* 6046 */;
-import WebView from "WebView" /* 7896 */;
+import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1257 */;
+import URLUtilsDefault from "URLUtils" /* 1381 */;
+import AlertActionCreatorsDefault from "AlertActionCreators" /* 6047 */;
+import WebView from "WebView" /* 7897 */;
 import useEmbeddedAppCSPDefault from "useEmbeddedAppCSP" /* 10232 */;
 import _slicedToArray from "module_32" /* 32 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import noop from "module_19" /* 19 */;
-import DeveloperActivityShelfStore from "DeveloperActivityShelfStore" /* 5686 */;
+import DeveloperActivityShelfStore from "DeveloperActivityShelfStore" /* 5687 */;
 
 require = fn;
 function getSafeArea(arg0, arg1) {
@@ -466,7 +466,7 @@ function BaseEmbeddedAppWebViewContent(shellBridgeSecret) {
 }
 const AnalyticEvents = fn(1071).AnalyticEvents;
 const jsx = fn(21).jsx;
-const createStyles = fn(5043);
+const createStyles = fn(5044);
 let closure_10 = createStyles.createStyles({ webView: { backgroundColor: "transparent" } });
 let closure_11 = new LoggerDefault("BaseEmbeddedAppWebView");
 const size = fn(2);

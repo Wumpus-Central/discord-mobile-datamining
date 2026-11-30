@@ -7,7 +7,7 @@ import MessageAccessibilityActions from "MessageAccessibilityActions" /* 12616 *
 import resolveMessageContentColorsDefault from "resolveMessageContentColors" /* 14376 */;
 import formatUsernameOnClickDefault from "formatUsernameOnClick" /* 14380 */;
 import createCommonMessageDefault from "createCommonMessage" /* 14381 */;
-import ChannelStore from "ChannelStore" /* 4892 */;
+import ChannelStore from "ChannelStore" /* 4893 */;
 
 require = fn;
 const size = fn(2);

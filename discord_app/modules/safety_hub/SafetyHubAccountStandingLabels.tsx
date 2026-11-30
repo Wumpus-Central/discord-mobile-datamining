@@ -2,7 +2,7 @@
 
 // Module 16249 (SafetyHubAccountStandingLabels)
 import util from "util" /* 1112 */;
-import SafetyHubModels from "SafetyHubModels" /* 7887 */;
+import SafetyHubModels from "SafetyHubModels" /* 7888 */;
 import size from "module_2" /* 2 */;
 
 const obj = {};

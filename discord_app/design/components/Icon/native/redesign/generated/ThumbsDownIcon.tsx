@@ -2,7 +2,7 @@
 
 // Module 9064 (ThumbsDownIcon)
 import nativeDefault from "native" /* 575 */;
-import BaseIconImage from "BaseIconImage" /* 5729 */;
+import BaseIconImage from "BaseIconImage" /* 5730 */;
 import _mod9065 from "module_9065" /* 9065 */;
 import noop from "module_19" /* 19 */;
 

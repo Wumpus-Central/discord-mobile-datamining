@@ -1,8 +1,8 @@
 // === Module 17497: CollectiblesShopScreen ===
 
 // Module 17497 (CollectiblesShopScreen)
-import AnalyticsLocationDefault from "AnalyticsLocation" /* 6380 */;
-import useSettingNavigationRoute from "useSettingNavigationRoute" /* 7350 */;
+import AnalyticsLocationDefault from "AnalyticsLocation" /* 6381 */;
+import useSettingNavigationRoute from "useSettingNavigationRoute" /* 7351 */;
 import useGiftCardMobileConsumptionHalfsheet from "useGiftCardMobileConsumptionHalfsheet" /* 13913 */;
 import useShopOrientationLock from "useShopOrientationLock" /* 17498 */;
 import CollectiblesShopV2 from "CollectiblesShopV2" /* 17499 */;

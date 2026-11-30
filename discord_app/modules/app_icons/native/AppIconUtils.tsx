@@ -3,10 +3,10 @@
 // Module 13909 (AppIconUtils)
 import LoggerDefault from "Logger" /* 3 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
-import MetaQuestUtils from "MetaQuestUtils" /* 1626 */;
-import AppIconTypes from "AppIconTypes" /* 5069 */;
-import useMountEffectDefault from "useMountEffect" /* 5604 */;
-import openUserSettings from "openUserSettings" /* 8109 */;
+import MetaQuestUtils from "MetaQuestUtils" /* 1627 */;
+import AppIconTypes from "AppIconTypes" /* 5070 */;
+import useMountEffectDefault from "useMountEffect" /* 5605 */;
+import openUserSettings from "openUserSettings" /* 8110 */;
 import NativeAppIconModuleDefault from "NativeAppIconModule" /* 13910 */;
 import _slicedToArray from "module_32" /* 32 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
@@ -200,7 +200,7 @@ const AppIconConstants = fn(9659);
 ({ getDefaultIcon: closure_6, getIconById: metroImportDefault, getLimitedAlternateIcons: closure_8, getOfficialAlternateIcons: closure_9 } = AppIconConstants);
 const Constants = fn(1071);
 ({ AnalyticEvents: closure_10, UserSettingsSections: closure_11 } = Constants);
-const PremiumTypes = fn(1389).PremiumTypes;
+const PremiumTypes = fn(1390).PremiumTypes;
 let closure_13 = new LoggerDefault("AppIconUtils");
 const size = fn(2);
 const result = size.fileFinishedImporting("modules/app_icons/native/AppIconUtils.tsx");

@@ -2,11 +2,11 @@
 
 // Module 19480 (calculatePIPState)
 import VoicePanelPIPUtils from "VoicePanelPIPUtils" /* 19409 */;
-import ChannelRTCStore from "ChannelRTCStore" /* 6933 */;
+import ChannelRTCStore from "ChannelRTCStore" /* 6934 */;
 
 require = fn;
 const VoicePanelModes = fn(11792).VoicePanelModes;
-const ParticipantTypes = fn(5693).ParticipantTypes;
+const ParticipantTypes = fn(5694).ParticipantTypes;
 const size = fn(2);
 const result = size.fileFinishedImporting("modules/voice_panel/native/utils/calculatePIPState.tsx");
 

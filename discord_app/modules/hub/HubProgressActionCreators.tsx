@@ -1,8 +1,8 @@
 // === Module 10442: HubProgressActionCreators ===
 
 // Module 10442 (HubProgressActionCreators)
-import FlagUtils from "FlagUtils" /* 1405 */;
-import GuildStore from "GuildStore" /* 4914 */;
+import FlagUtils from "FlagUtils" /* 1406 */;
+import GuildStore from "GuildStore" /* 4915 */;
 
 const require = globalThis.__r;
 
@@ -22,7 +22,7 @@ export function setHubProgressActionComplete(guildId, JOIN_GUILD) {
     }
     if (hasItem) {
       items = [JOIN_GUILD];
-      const result = items(4873).updateUserGuildSettings(guildId, (hubProgress) => {
+      const result = items(4874).updateUserGuildSettings(guildId, (hubProgress) => {
         let flag = false;
         for (const item10008 of closure_0) {
           let obj = FlagUtils;
@@ -34,8 +34,8 @@ export function setHubProgressActionComplete(guildId, JOIN_GUILD) {
           continue;
         }
         return flag;
-      }, items(4873).UserSettingsDelay.INFREQUENT_USER_ACTION);
-      const obj = items(4873);
+      }, items(4874).UserSettingsDelay.INFREQUENT_USER_ACTION);
+      const obj = items(4874);
     }
   }
 }

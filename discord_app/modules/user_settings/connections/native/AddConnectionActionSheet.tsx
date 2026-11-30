@@ -2,14 +2,14 @@
 
 // Module 16469 (AddConnectionActionSheet)
 import Constants from "Constants" /* 1071 */;
-import AvatarUtils from "AvatarUtils" /* 1413 */;
-import UserApplicationIdentityConstants from "UserApplicationIdentityConstants" /* 2149 */;
-import shared from "shared" /* 5050 */;
-import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5257 */;
-import TableRow from "TableRow" /* 6144 */;
+import AvatarUtils from "AvatarUtils" /* 1414 */;
+import UserApplicationIdentityConstants from "UserApplicationIdentityConstants" /* 2150 */;
+import shared from "shared" /* 5051 */;
+import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5258 */;
+import TableRow from "TableRow" /* 6145 */;
 import jsxProd from "jsxProd" /* 21 */;
-import createStyles from "createStyles" /* 5043 */;
-import native from "native" /* 1186 */;
+import createStyles from "createStyles" /* 5044 */;
+import native from "native" /* 1187 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;
@@ -19,10 +19,10 @@ function AddApplicationIdentityTableRow(application) {
   _require = undefined;
   let analyticsLocations;
   ({ start, end } = application);
-  ({ startAuthorization: c0, canStartAuthorization } = analyticsLocations(7512)(application));
-  const tmp2 = analyticsLocations(7512)(application);
-  analyticsLocations = analyticsLocations(6379)(analyticsLocations(6380).ACTION_SHEET).analyticsLocations;
-  const tmp3 = analyticsLocations(6379);
+  ({ startAuthorization: c0, canStartAuthorization } = analyticsLocations(7513)(application));
+  const tmp2 = analyticsLocations(7513)(application);
+  analyticsLocations = analyticsLocations(6380)(analyticsLocations(6381).ACTION_SHEET).analyticsLocations;
+  const tmp3 = analyticsLocations(6380);
   const tmp4 = closure_7();
   const iconSource = application.getIconSource(require("native").getIconSize(require("native").IconSizes.LARGE));
   const obj2 = {
@@ -40,7 +40,7 @@ function AddApplicationIdentityTableRow(application) {
   let tmp7Result = null;
   if (null != iconSource) {
     const obj3 = { source: iconSource, style: tmp4.icon, disableColor: true };
-    tmp7Result = closure_5(tmp5(1186).Icon, obj3);
+    tmp7Result = closure_5(tmp5(1187).Icon, obj3);
   }
   obj2.icon = tmp7Result;
   obj2.trailing = closure_5(require("TableRow").TableRow.Arrow, {});

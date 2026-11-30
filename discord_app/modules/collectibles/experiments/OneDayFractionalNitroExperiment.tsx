@@ -2,7 +2,7 @@
 
 // Module 11647 (OneDayFractionalNitroExperiment)
 import PremiumGroupExperimentDefault from "PremiumGroupExperiment" /* 11648 */;
-import ApexExperiment from "ApexExperiment" /* 1451 */;
+import ApexExperiment from "ApexExperiment" /* 1452 */;
 import size from "module_2" /* 2 */;
 
 const apexExperiment = ApexExperiment.createApexExperiment({ name: "2026-04-one-day-fractional-nitro", kind: "user", defaultConfig: false, variations: { 1: true } });

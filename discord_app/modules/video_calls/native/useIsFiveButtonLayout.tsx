@@ -1,8 +1,8 @@
 // === Module 10037: useIsFiveButtonLayout ===
 
 // Module 10037 (useIsFiveButtonLayout)
-import ChannelStore from "ChannelStore" /* 4892 */;
-import GuildStore from "GuildStore" /* 4914 */;
+import ChannelStore from "ChannelStore" /* 4893 */;
+import GuildStore from "GuildStore" /* 4915 */;
 
 const require = globalThis.__r;
 

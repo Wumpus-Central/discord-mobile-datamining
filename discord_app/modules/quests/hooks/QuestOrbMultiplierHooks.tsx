@@ -2,9 +2,9 @@
 
 // Module 9912 (QuestOrbMultiplierHooks)
 import initialize from "initialize" /* 504 */;
-import PremiumUtilsDefault from "PremiumUtils" /* 2174 */;
+import PremiumUtilsDefault from "PremiumUtils" /* 2175 */;
 import QuestOrbMultiplierUtils from "QuestOrbMultiplierUtils" /* 9913 */;
-import UserStore from "UserStore" /* 1387 */;
+import UserStore from "UserStore" /* 1388 */;
 
 require = fn;
 function getQuestOrbMultiplierEligibilityForUser(isFractionalPremiumWithNoStandardSub) {

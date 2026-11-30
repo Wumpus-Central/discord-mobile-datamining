@@ -2,11 +2,11 @@
 
 // Module 10388 (useIsVideoMode)
 import initialize from "initialize" /* 504 */;
-import ApplicationStreamingStore from "ApplicationStreamingStore" /* 6813 */;
-import ChannelStore from "ChannelStore" /* 4892 */;
-import MediaEngineStore from "MediaEngineStore" /* 2132 */;
-import SelectedChannelStore from "SelectedChannelStore" /* 4946 */;
-import VoiceStateStore from "VoiceStateStore" /* 5691 */;
+import ApplicationStreamingStore from "ApplicationStreamingStore" /* 6814 */;
+import ChannelStore from "ChannelStore" /* 4893 */;
+import MediaEngineStore from "MediaEngineStore" /* 2133 */;
+import SelectedChannelStore from "SelectedChannelStore" /* 4947 */;
+import VoiceStateStore from "VoiceStateStore" /* 5692 */;
 
 require = fn;
 const size = fn(2);

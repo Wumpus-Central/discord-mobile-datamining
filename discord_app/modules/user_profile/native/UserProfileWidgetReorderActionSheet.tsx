@@ -2,7 +2,7 @@
 
 // Module 16179 (UserProfileWidgetReorderActionSheet)
 import nativeDefault from "native" /* 575 */;
-import useGetOrFetchApplications from "useGetOrFetchApplications" /* 7515 */;
+import useGetOrFetchApplications from "useGetOrFetchApplications" /* 7516 */;
 import WidgetUtils from "WidgetUtils" /* 14578 */;
 import useGameCoverLayoutDefault from "useGameCoverLayout" /* 14583 */;
 import UserProfileWidgetDraggableCardDefault from "UserProfileWidgetDraggableCard" /* 14590 */;
@@ -77,9 +77,9 @@ function CompactApplicationWidget(widget) {
   return <tmp5 title={name} titleLeadingIcon={jsx(UserProfileApplicationWidgetIconDefault, { application: getOrFetchApplication })} />;
 }
 const View = fn(17).View;
-const widgetShowsGameDetails = fn(6172).widgetShowsGameDetails;
+const widgetShowsGameDetails = fn(6173).widgetShowsGameDetails;
 const jsx = fn(21).jsx;
-const createStyles = fn(5043);
+const createStyles = fn(5044);
 let obj = { list: { gap: nativeDefault.space.PX_16 } };
 let closure_8 = createStyles.createStyles(obj);
 let closure_12 = noop.memo(function CompactWidgetRenderer(widget) {

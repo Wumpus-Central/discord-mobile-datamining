@@ -2,19 +2,19 @@
 
 // Module 11655 (SocialLayerStorefrontNativeActionCreators)
 import util from "util" /* 1112 */;
-import asyncRequireImpl from "asyncRequireImpl" /* 2120 */;
-import BillingPlatformUtils from "BillingPlatformUtils" /* 2186 */;
-import _modDef4145 from "module_4145" /* 4145 */;
-import actions_AlertActionCreatorsDefault from "actions/AlertActionCreators" /* 6047 */;
-import ModalActionCreatorsDefault from "ModalActionCreators" /* 6130 */;
+import asyncRequireImpl from "asyncRequireImpl" /* 2121 */;
+import BillingPlatformUtils from "BillingPlatformUtils" /* 2187 */;
+import _modDef4146 from "module_4146" /* 4146 */;
+import actions_AlertActionCreatorsDefault from "actions/AlertActionCreators" /* 6048 */;
+import ModalActionCreatorsDefault from "ModalActionCreators" /* 6131 */;
 import SocialLayerStorefrontActionCreators from "SocialLayerStorefrontActionCreators" /* 9409 */;
 import WishlistActionCreatorsDefault from "WishlistActionCreators" /* 11125 */;
 import redirectToSlayerStorefrontWebDefault from "redirectToSlayerStorefrontWeb" /* 11660 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
-import UserProfileStore from "UserProfileStore" /* 6163 */;
+import UserProfileStore from "UserProfileStore" /* 6164 */;
 import WishlistStore from "WishlistStore" /* 11118 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
-import SKUStore from "SKUStore" /* 6360 */;
+import SKUStore from "SKUStore" /* 6361 */;
 
 require = fn;
 let closure_11 = async function _toggleSocialLayerStorefrontWishlist(arg0) {
@@ -100,9 +100,9 @@ export const SOCIAL_LAYER_STOREFRONT_GIFT_PURCHASE_SUCCESS_MODAL_KEY = "social-l
 export function openSocialLayerStorefrontUnsupportedOnMobileAlert() {
   const obj2 = { title: null, body: null };
   const intl = util.intl;
-  obj2.title = intl.string(_modDef4145.XjhkM5);
+  obj2.title = intl.string(_modDef4146.XjhkM5);
   const intl2 = util.intl;
-  obj2.body = intl2.string(_modDef4145.NBFa62);
+  obj2.body = intl2.string(_modDef4146.NBFa62);
   actions_AlertActionCreatorsDefault.show(obj2);
 }
 export function toggleSocialLayerStorefrontWishlist() {

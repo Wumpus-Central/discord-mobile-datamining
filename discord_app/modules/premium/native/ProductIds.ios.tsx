@@ -2,7 +2,7 @@
 
 // Module 9108 (ProductIds)
 import AppleProductIds from "AppleProductIds" /* 9109 */;
-import PremiumConstants from "PremiumConstants" /* 1389 */;
+import PremiumConstants from "PremiumConstants" /* 1390 */;
 import size from "module_2" /* 2 */;
 
 ({ PremiumTypes, SubscriptionIntervalTypes, SubscriptionPlans } = PremiumConstants);

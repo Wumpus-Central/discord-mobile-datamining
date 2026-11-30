@@ -2,9 +2,9 @@
 
 // Module 20088 (CommandPermissionLockout)
 import util from "util" /* 1112 */;
-import ApplicationCommandTypes from "ApplicationCommandTypes" /* 5695 */;
-import ChannelPermissionsUtils from "ChannelPermissionsUtils" /* 8527 */;
-import GuildRoleStore from "GuildRoleStore" /* 4949 */;
+import ApplicationCommandTypes from "ApplicationCommandTypes" /* 5696 */;
+import ChannelPermissionsUtils from "ChannelPermissionsUtils" /* 8528 */;
+import GuildRoleStore from "GuildRoleStore" /* 4950 */;
 
 require = fn;
 const InvalidAction = { REMOVE_SELF: 0, [0]: "REMOVE_SELF", REMOVE_ROLE: 1, [1]: "REMOVE_ROLE", DENY_ROLE: 2, [2]: "DENY_ROLE" };

@@ -1,6 +1,6 @@
-// === Module 7815: MaskedLinkStoreMethodsAdditional ===
+// === Module 7816: MaskedLinkStoreMethodsAdditional ===
 
-// Module 7815 (MaskedLinkStoreMethodsAdditional)
+// Module 7816 (MaskedLinkStoreMethodsAdditional)
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("stores/MaskedLinkStoreMethodsAdditional.native.tsx");

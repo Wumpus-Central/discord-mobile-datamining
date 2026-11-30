@@ -1,7 +1,7 @@
 // === Module 19415: conjureAppPictureInPictureLayout ===
 
 // Module 19415 (conjureAppPictureInPictureLayout)
-import EmbeddedActivityOrientationLockState from "EmbeddedActivityOrientationLockState" /* 2146 */;
+import EmbeddedActivityOrientationLockState from "EmbeddedActivityOrientationLockState" /* 2147 */;
 import MorphablePanelConstants from "MorphablePanelConstants" /* 11793 */;
 import size from "module_2" /* 2 */;
 

@@ -4,13 +4,13 @@
 import router_utils from "router_utils" /* 1098 */;
 import useConjurePublishAction from "useConjurePublishAction" /* 11471 */;
 import noop from "module_19" /* 19 */;
-import ConjureProjectStore from "ConjureProjectStore" /* 6934 */;
-import ConjurePublishStatusStore from "ConjurePublishStatusStore" /* 7706 */;
+import ConjureProjectStore from "ConjureProjectStore" /* 6935 */;
+import ConjurePublishStatusStore from "ConjurePublishStatusStore" /* 7707 */;
 
 const require = globalThis.__r;
 
 require = fn;
-const canPublishProject = fn(6934).canPublishProject;
+const canPublishProject = fn(6935).canPublishProject;
 const Routes = fn(1071).Routes;
 const size = fn(2);
 const result = size.fileFinishedImporting("modules/conjure/publish/useConjurePatchNotesLink.tsx");

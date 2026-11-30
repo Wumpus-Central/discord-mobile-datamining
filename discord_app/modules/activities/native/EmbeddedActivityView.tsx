@@ -2,14 +2,14 @@
 
 // Module 10202 (EmbeddedActivityView)
 import DispatcherDefault from "Dispatcher" /* 572 */;
-import ChannelRTCActionCreatorsDefault from "ChannelRTCActionCreators" /* 6129 */;
+import ChannelRTCActionCreatorsDefault from "ChannelRTCActionCreators" /* 6130 */;
 import leaveEmbeddedActivity from "leaveEmbeddedActivity" /* 10002 */;
 import doesOrientationMatchLockStateDefault from "doesOrientationMatchLockState" /* 10203 */;
 import activityWebViewController from "activityWebViewController" /* 10206 */;
 import _objectWithoutProperties from "_objectWithoutProperties" /* 109 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
-import EmbeddedActivitiesStore from "EmbeddedActivitiesStore" /* 4891 */;
+import EmbeddedActivitiesStore from "EmbeddedActivitiesStore" /* 4892 */;
 
 require = fn;
 function useBaseActivityView(orientationLockState) {
@@ -107,12 +107,12 @@ function EmbeddedActivityWebView(applicationId) {
 let closure_3 = ["ui_density"];
 get_ActivityIndicator = fn(17);
 ({ ActivityIndicator: metroImportDefault, View: closure_8 } = get_ActivityIndicator);
-const ActivityScreenOrientation = fn(2145).ActivityScreenOrientation;
-fn(1364).OBEY_SILENT_HARDWARE_SWITCH_APP_IDS;
+const ActivityScreenOrientation = fn(2146).ActivityScreenOrientation;
+fn(1365).OBEY_SILENT_HARDWARE_SWITCH_APP_IDS;
 const ActivityLayoutMode = fn(10193).ActivityLayoutMode;
 const jsxProd = fn(21);
 ({ jsx: map1, jsxs: closure_14 } = jsxProd);
-const createStyles = fn(5043);
+const createStyles = fn(5044);
 const colors = createStyles.createStyles({ loadingContainer: { flex: 1, justifyContent: "center" } });
 const memoResult = noop.memo(function EmbeddedActivityViewInner(channel) {
   channel = channel.channel;

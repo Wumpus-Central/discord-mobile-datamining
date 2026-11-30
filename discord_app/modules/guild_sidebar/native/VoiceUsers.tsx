@@ -3,13 +3,13 @@
 // Module 17864 (VoiceUsers)
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1112 */;
-import Text_Text from "Text/Text" /* 5634 */;
-import useScaledTextLineHeight from "useScaledTextLineHeight" /* 6124 */;
+import Text_Text from "Text/Text" /* 5635 */;
+import useScaledTextLineHeight from "useScaledTextLineHeight" /* 6125 */;
 import useIsUsingClientThemeDefault from "useIsUsingClientTheme" /* 9015 */;
 import ChannelListLayout from "ChannelListLayout" /* 10645 */;
 import HeadphonesIcon from "HeadphonesIcon" /* 13526 */;
 import noop from "module_19" /* 19 */;
-import GuildMemberStore from "GuildMemberStore" /* 4955 */;
+import GuildMemberStore from "GuildMemberStore" /* 4956 */;
 
 require = fn;
 function AudienceItem(arg0) {
@@ -33,7 +33,7 @@ const jsxProd = fn(21);
 let closure_8 = {};
 let closure_9 = [];
 let c10 = "body-sm/medium";
-const createStyles = fn(5043);
+const createStyles = fn(5044);
 let closure_11 = createStyles.createStyles((arg0) => {
   colors = nativeDefault.colors;
   if (arg0) {
@@ -61,9 +61,9 @@ let closure_12 = noop.memo(function VoiceStateUserItem(voiceState) {
   const collapsed = voiceState.collapsed;
   const tmp = channel;
   const tmp3 = closure_11(channel(9015)());
-  const obj = user(8651);
-  const result = obj.withLocalSelfMuteDeaf(voiceState.voiceState, user(8651).useLocalSelfMuteDeaf());
-  const obj2 = user(8651);
+  const obj = user(8652);
+  const result = obj.withLocalSelfMuteDeaf(voiceState.voiceState, user(8652).useLocalSelfMuteDeaf());
+  const obj2 = user(8652);
   items = [GuildMemberStore];
   const items1 = [channel.guild_id, user.id];
   const stateFromStoresObject = user(504).useStateFromStoresObject(items, () => ({ storeMember: GuildMemberStore.getMember(channel.guild_id, user.id), isGuest: GuildMemberStore.isGuestOrLurker(channel.guild_id, user.id) }), items1);

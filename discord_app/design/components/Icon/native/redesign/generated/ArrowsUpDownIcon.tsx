@@ -2,7 +2,7 @@
 
 // Module 13126 (ArrowsUpDownIcon)
 import nativeDefault from "native" /* 575 */;
-import BaseIconImage from "BaseIconImage" /* 5729 */;
+import BaseIconImage from "BaseIconImage" /* 5730 */;
 import _mod13127 from "module_13127" /* 13127 */;
 import noop from "module_19" /* 19 */;
 

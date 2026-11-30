@@ -1,10 +1,10 @@
 // === Module 13557: useGetExpiringGuildPowerups ===
 
 // Module 13557 (useGetExpiringGuildPowerups)
-import GlobalUtils from "GlobalUtils" /* 1255 */;
+import GlobalUtils from "GlobalUtils" /* 1256 */;
 import getExpiringGuildEntitlements from "getExpiringGuildEntitlements" /* 13489 */;
 import noop from "module_19" /* 19 */;
-import GuildPowerupsStore from "GuildPowerupsStore" /* 8297 */;
+import GuildPowerupsStore from "GuildPowerupsStore" /* 8298 */;
 
 const require = globalThis.__r;
 

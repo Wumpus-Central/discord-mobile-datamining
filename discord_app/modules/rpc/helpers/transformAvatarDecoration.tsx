@@ -1,7 +1,7 @@
-// === Module 7643: transformAvatarDecoration ===
+// === Module 7644: transformAvatarDecoration ===
 
-// Module 7643 (transformAvatarDecoration)
-import AvatarDecorationUtils from "AvatarDecorationUtils" /* 2105 */;
+// Module 7644 (transformAvatarDecoration)
+import AvatarDecorationUtils from "AvatarDecorationUtils" /* 2106 */;
 import size from "module_2" /* 2 */;
 
 let result = size.fileFinishedImporting("modules/rpc/helpers/transformAvatarDecoration.tsx");

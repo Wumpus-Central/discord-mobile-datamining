@@ -2,7 +2,7 @@
 
 // Module 16482 (VrHeadsetIcon)
 import nativeDefault from "native" /* 575 */;
-import BaseIconImage from "BaseIconImage" /* 5729 */;
+import BaseIconImage from "BaseIconImage" /* 5730 */;
 import _mod10583 from "module_10583" /* 10583 */;
 import noop from "module_19" /* 19 */;
 

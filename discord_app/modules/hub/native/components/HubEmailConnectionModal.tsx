@@ -2,11 +2,11 @@
 
 // Module 13770 (HubEmailConnectionModal)
 import util from "util" /* 1112 */;
-import useNavigation from "useNavigation" /* 1501 */;
-import useInitialValueDefault from "useInitialValue" /* 5622 */;
-import NavigatorHeader from "NavigatorHeader" /* 7191 */;
-import Navigator from "Navigator" /* 7355 */;
-import common_SafeAreaView from "common/SafeAreaView" /* 7480 */;
+import useNavigation from "useNavigation" /* 1502 */;
+import useInitialValueDefault from "useInitialValue" /* 5623 */;
+import NavigatorHeader from "NavigatorHeader" /* 7192 */;
+import Navigator from "Navigator" /* 7356 */;
+import common_SafeAreaView from "common/SafeAreaView" /* 7481 */;
 import noop from "module_19" /* 19 */;
 
 const require = globalThis.__r;
@@ -14,8 +14,8 @@ const require = globalThis.__r;
 require = fn;
 const HubEmailConnectionSteps = fn(13762).HubEmailConnectionSteps;
 let jsx = fn(21).jsx;
-const createStyles = fn(5043);
-let obj2 = { safeArea: { marginTop: fn(5597).NAV_BAR_HEIGHT, flex: 1 } };
+const createStyles = fn(5044);
+let obj2 = { safeArea: { marginTop: fn(5598).NAV_BAR_HEIGHT, flex: 1 } };
 let closure_5 = createStyles.createStyles(obj2);
 const size = fn(2);
 const result = size.fileFinishedImporting("modules/hub/native/components/HubEmailConnectionModal.tsx");
@@ -64,7 +64,7 @@ export default function HubEmailConnectionModal(arg0) {
     const obj5 = { screens: null, initialRouteStack: null };
     const obj6 = { [closure_2_3.STUDENT_PROMPT]: obj7 };
     obj6[HubEmailConnectionSteps.VERIFY_EMAIL] = {
-      impressionName: tmp9(1264).ImpressionNames.HUB_EMAIL_SIGNUP,
+      impressionName: tmp9(1265).ImpressionNames.HUB_EMAIL_SIGNUP,
       impressionProperties(invite) {
         return { has_invite: null != invite.invite };
       },

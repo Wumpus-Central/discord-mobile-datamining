@@ -2,7 +2,7 @@
 
 // Module 16557 (ClosedCaptionsIcon)
 import nativeDefault from "native" /* 575 */;
-import BaseIconImage from "BaseIconImage" /* 5729 */;
+import BaseIconImage from "BaseIconImage" /* 5730 */;
 import _mod16558 from "module_16558" /* 16558 */;
 import noop from "module_19" /* 19 */;
 

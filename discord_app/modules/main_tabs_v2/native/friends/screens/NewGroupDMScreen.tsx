@@ -3,19 +3,19 @@
 // Module 19111 (NewGroupDMScreen)
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1112 */;
-import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1256 */;
-import ToastUtils from "ToastUtils" /* 5724 */;
-import ChannelActionCreatorsDefault from "ChannelActionCreators" /* 7847 */;
+import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1257 */;
+import ToastUtils from "ToastUtils" /* 5725 */;
+import ChannelActionCreatorsDefault from "ChannelActionCreators" /* 7848 */;
 import HeaderShared from "HeaderShared" /* 9005 */;
 import openGroupDMNitroCapLimitSheetDefault from "openGroupDMNitroCapLimitSheet" /* 12113 */;
 import GroupDMRecipientLimitTitleDefault from "GroupDMRecipientLimitTitle" /* 19110 */;
 import _slicedToArray from "module_32" /* 32 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import noop from "module_19" /* 19 */;
-import ChannelStore from "ChannelStore" /* 4892 */;
+import ChannelStore from "ChannelStore" /* 4893 */;
 import PrivateChannelRecipientsInviteStore from "PrivateChannelRecipientsInviteStore" /* 15253 */;
-import RTCConnectionStore from "RTCConnectionStore" /* 5851 */;
-import UserStore from "UserStore" /* 1387 */;
+import RTCConnectionStore from "RTCConnectionStore" /* 5852 */;
+import UserStore from "UserStore" /* 1388 */;
 
 const require = globalThis.__r;
 
@@ -148,7 +148,7 @@ let closure_22 = async function _handleInviteUsers(arg0) {
                               const obj5 = { value: closure_1_20(length, closure_2_2), done: false };
                               return obj5;
                             } else {
-                              const obj6 = v3(7847);
+                              const obj6 = v3(7848);
                               v3 = 1;
                               dependencyMap = 1;
                               const obj7 = { value: obj6.addRecipients(id.id, length, undefined, closure_2_2), done: false };
@@ -182,7 +182,7 @@ let closure_22 = async function _handleInviteUsers(arg0) {
                             const obj = { value, done: true };
                             return obj;
                           } else {
-                            const tmp8 = v3(7849);
+                            const tmp8 = v3(7850);
                             const call = tmp8.call;
                             if (typeof call === "unknown") {
                               tmp8(false, true);
@@ -196,7 +196,7 @@ let closure_22 = async function _handleInviteUsers(arg0) {
                           closure_128_3 = value;
                           v3 = 3;
                           dependencyMap = 1;
-                          const obj10 = { value: id(8450).monkeyPatchCall(), done: false };
+                          const obj10 = { value: id(8451).monkeyPatchCall(), done: false };
                           return obj10;
                         }
                       } catch (tmp26) {
@@ -283,7 +283,7 @@ const Constants = fn(1071);
 ({ InstantInviteSources: map1, AnalyticEvents: closure_14, AnalyticsSections: closure_15, NEW_GROUP_DM_POPOUT_ID: closure_16 } = Constants);
 const jsxProd = fn(21);
 ({ jsx: closure_17, jsxs: closure_18 } = jsxProd);
-const createStyles = fn(5043);
+const createStyles = fn(5044);
 let obj2 = { button: { color: nativeDefault.colors.INTERACTIVE_TEXT_ACTIVE }, container: { height: "100%", display: "flex" }, instantInviteView: null, nameInputContainer: null, nameInput: null };
 let obj3 = { color: nativeDefault.colors.INTERACTIVE_TEXT_ACTIVE };
 obj2.instantInviteView = { flexShrink: 1, backgroundColor: nativeDefault.colors.MOBILE_ACTIONSHEET_BACKGROUND };

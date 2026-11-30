@@ -1,10 +1,10 @@
 // === Module 19910: FavoriteManager ===
 
 // Module 19910 (FavoriteManager)
-import FavoritesUtils from "FavoritesUtils" /* 4917 */;
+import FavoritesUtils from "FavoritesUtils" /* 4918 */;
 import FavoritesActionCreators from "FavoritesActionCreators" /* 10743 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
-import AutomaticLifecycleManager from "AutomaticLifecycleManager" /* 7475 */;
+import AutomaticLifecycleManager from "AutomaticLifecycleManager" /* 7476 */;
 
 require = fn;
 function handleChannelDelete(channel) {

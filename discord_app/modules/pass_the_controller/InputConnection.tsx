@@ -4,7 +4,7 @@
 import LoggerDefault from "Logger" /* 3 */;
 import DatagramEvent from "DatagramEvent" /* 15102 */;
 import InputEvent from "InputEvent" /* 15106 */;
-import TypedEventEmitter from "TypedEventEmitter" /* 5871 */;
+import TypedEventEmitter from "TypedEventEmitter" /* 5872 */;
 
 require = fn;
 _instance_members_initializer_InputConnection_ = function() {

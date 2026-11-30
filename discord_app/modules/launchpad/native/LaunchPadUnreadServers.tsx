@@ -2,14 +2,14 @@
 
 // Module 19367 (LaunchPadUnreadServers)
 import nativeDefault from "native" /* 575 */;
-import transitionToChannel from "transitionToChannel" /* 6126 */;
-import ChannelActionCreatorsDefault from "ChannelActionCreators" /* 7847 */;
-import transitionToGuild from "transitionToGuild" /* 8601 */;
+import transitionToChannel from "transitionToChannel" /* 6127 */;
+import ChannelActionCreatorsDefault from "ChannelActionCreators" /* 7848 */;
+import transitionToGuild from "transitionToGuild" /* 8602 */;
 import isGuildSelectableDefault from "isGuildSelectable" /* 19373 */;
 import noop from "module_19" /* 19 */;
-import ChannelStore from "ChannelStore" /* 4892 */;
-import ReadStateStore from "ReadStateStore" /* 6932 */;
-import UserStore from "UserStore" /* 1387 */;
+import ChannelStore from "ChannelStore" /* 4893 */;
+import ReadStateStore from "ReadStateStore" /* 6933 */;
+import UserStore from "UserStore" /* 1388 */;
 
 require = fn;
 function HistorySeparator() {
@@ -25,7 +25,7 @@ get_ActivityIndicator = fn(17);
 const ChannelTypes = fn(1071).ChannelTypes;
 const jsxProd = fn(21);
 ({ jsx: closure_10, jsxs: closure_11 } = jsxProd);
-const createStyles = fn(5043);
+const createStyles = fn(5044);
 let obj = { listWrapper: { marginTop: 8 }, list: { marginBottom: 4, flexShrink: 0 }, maskStrokeStyle: { backgroundColor: nativeDefault.colors.BACKGROUND_BASE_LOW }, privateChannelWrapper: { position: "relative", paddingVertical: 2, justifyContent: "center", alignItems: "center" }, privateChannelIcon: { width: 48, height: 48, borderRadius: 24, overflow: "hidden" }, badgeWrapper: { position: "absolute", top: "50%", left: "50%", marginLeft: 6, marginTop: 6 }, guildWrapper: { paddingVertical: 2, justifyContent: "center", alignItems: "center" }, guildHistorySeparatorWrapper: { flex: 1, justifyContent: "center", alignItems: "center" }, guildHistorySeparator: null };
 let size = { width: 2, height: 32, borderRadius: nativeDefault.radii.round, backgroundColor: nativeDefault.colors.BACKGROUND_MOD_STRONG };
 obj.guildHistorySeparator = size;

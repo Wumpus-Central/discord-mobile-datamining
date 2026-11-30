@@ -2,10 +2,10 @@
 
 // Module 17923 (useLiveStageChannels)
 import SnowflakeUtilsDefault from "SnowflakeUtils" /* 11 */;
-import GlobalUtils from "GlobalUtils" /* 1255 */;
-import ChannelStore from "ChannelStore" /* 4892 */;
-import PermissionStore from "PermissionStore" /* 4975 */;
-import StageInstanceStore from "StageInstanceStore" /* 4897 */;
+import GlobalUtils from "GlobalUtils" /* 1256 */;
+import ChannelStore from "ChannelStore" /* 4893 */;
+import PermissionStore from "PermissionStore" /* 4976 */;
+import StageInstanceStore from "StageInstanceStore" /* 4898 */;
 
 const require = globalThis.__r;
 

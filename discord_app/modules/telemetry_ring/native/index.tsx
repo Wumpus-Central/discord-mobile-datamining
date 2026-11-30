@@ -1,10 +1,10 @@
-// === Module 1244: TelemetryRingLifecycle ===
+// === Module 1245: TelemetryRingLifecycle ===
 
-// Module 1244 (TelemetryRingLifecycle)
-import telemetry_ring_TelemetryRingLifecycleDefault from "telemetry_ring/TelemetryRingLifecycle" /* 1245 */;
-import ZoomedInTelemetryDefault from "ZoomedInTelemetry" /* 2123 */;
-import ZoomedInAnalyticsExperiment from "ZoomedInAnalyticsExperiment" /* 2124 */;
-import TelemetryRingNative from "TelemetryRingNative" /* 2127 */;
+// Module 1245 (TelemetryRingLifecycle)
+import telemetry_ring_TelemetryRingLifecycleDefault from "telemetry_ring/TelemetryRingLifecycle" /* 1246 */;
+import ZoomedInTelemetryDefault from "ZoomedInTelemetry" /* 2124 */;
+import ZoomedInAnalyticsExperiment from "ZoomedInAnalyticsExperiment" /* 2125 */;
+import TelemetryRingNative from "TelemetryRingNative" /* 2128 */;
 import SentryTelemetryDefault from "SentryTelemetry" /* 15575 */;
 import NormalTelemetryDefault from "NormalTelemetry" /* 15576 */;
 import size from "module_2" /* 2 */;

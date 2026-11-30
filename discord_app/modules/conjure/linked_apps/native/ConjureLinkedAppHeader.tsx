@@ -2,8 +2,8 @@
 
 // Module 18562 (ConjureLinkedAppHeader)
 import nativeDefault from "native" /* 575 */;
-import Text_Text from "Text/Text" /* 5634 */;
-import AppsIcon from "AppsIcon" /* 7172 */;
+import Text_Text from "Text/Text" /* 5635 */;
+import AppsIcon from "AppsIcon" /* 7173 */;
 import ConjureProjectIconDefault from "ConjureProjectIcon" /* 14295 */;
 import conjureLinkedAppData from "conjureLinkedAppData" /* 18561 */;
 import ConjureLinkedAppConnectorDefault from "ConjureLinkedAppConnector" /* 18563 */;
@@ -32,7 +32,7 @@ function AppName(children) {
 const View = fn(17).View;
 const jsxProd = fn(21);
 ({ jsx: closure_4, jsxs: hasOwnProperty } = jsxProd);
-const createStyles = fn(5043);
+const createStyles = fn(5044);
 let obj2 = { header: { flexDirection: "row", alignItems: "center", gap: nativeDefault.space.PX_8 }, app: null, name: null, iconPlaceholder: null };
 let obj3 = { flexDirection: "row", alignItems: "center", gap: nativeDefault.space.PX_8 };
 obj2.app = { flexDirection: "row", alignItems: "center", flexShrink: 1, gap: nativeDefault.space.PX_8 };

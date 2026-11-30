@@ -2,8 +2,8 @@
 
 // Module 8736 (GuildBadgeV2)
 import nativeDefault from "native" /* 575 */;
-import native from "native" /* 1186 */;
-import shared from "shared" /* 5050 */;
+import native from "native" /* 1187 */;
+import shared from "shared" /* 5051 */;
 import GuildTraits from "GuildTraits" /* 8734 */;
 import BadgeCategory from "BadgeCategory" /* 8735 */;
 import ExperimentalWebBadgeIcon from "ExperimentalWebBadgeIcon" /* 8737 */;
@@ -12,7 +12,7 @@ import noop from "module_19" /* 19 */;
 
 require = fn;
 const jsx = fn(21).jsx;
-const createStyles = fn(5043);
+const createStyles = fn(5044);
 let closure_4 = createStyles.createStyles({ icon: { marginRight: 8 } });
 const size = fn(2);
 const result = size.fileFinishedImporting("modules/guild/native/GuildBadgeV2.tsx");

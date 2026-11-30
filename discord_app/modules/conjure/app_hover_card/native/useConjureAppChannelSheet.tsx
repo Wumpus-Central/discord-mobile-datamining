@@ -3,7 +3,7 @@
 // Module 11560 (useConjureAppChannelSheet)
 import ConjureAppChannelSheetHeaderDefault from "ConjureAppChannelSheetHeader" /* 11565 */;
 import noop from "module_19" /* 19 */;
-import ConjureProjectStore from "ConjureProjectStore" /* 6934 */;
+import ConjureProjectStore from "ConjureProjectStore" /* 6935 */;
 
 const require = fn;
 const jsx = fn(21).jsx;

@@ -1,15 +1,15 @@
-// === Module 7554: RoleIcon ===
+// === Module 7555: RoleIcon ===
 
-// Module 7554 (RoleIcon)
-import PlatformUtils2 from "PlatformUtils" /* 1379 */;
-import Text_Text from "Text/Text" /* 5634 */;
-import FastImageDefault from "FastImage" /* 5730 */;
+// Module 7555 (RoleIcon)
+import PlatformUtils2 from "PlatformUtils" /* 1380 */;
+import Text_Text from "Text/Text" /* 5635 */;
+import FastImageDefault from "FastImage" /* 5731 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
 const View = fn(17).View;
 const jsx = fn(21).jsx;
-const PlatformUtils = fn(1379);
+const PlatformUtils = fn(1380);
 let c6 = 1.25;
 const size = fn(2);
 let result = size.fileFinishedImporting("modules/roles/native/RoleIcon.tsx");

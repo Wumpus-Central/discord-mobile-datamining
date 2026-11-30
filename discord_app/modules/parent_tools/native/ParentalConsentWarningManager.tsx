@@ -1,14 +1,14 @@
 // === Module 19861: ParentalConsentWarningManager ===
 
 // Module 19861 (ParentalConsentWarningManager)
-import asyncRequireImpl from "asyncRequireImpl" /* 2120 */;
-import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5257 */;
+import asyncRequireImpl from "asyncRequireImpl" /* 2121 */;
+import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5258 */;
 import ParentalConsentWarningTypes from "ParentalConsentWarningTypes" /* 16383 */;
 import ParentalConsentWarningActionCreators from "ParentalConsentWarningActionCreators" /* 19868 */;
-import ActionSheetStore from "ActionSheetStore" /* 5258 */;
-import FamilyCenterStore from "FamilyCenterStore" /* 8213 */;
+import ActionSheetStore from "ActionSheetStore" /* 5259 */;
+import FamilyCenterStore from "FamilyCenterStore" /* 8214 */;
 import ParentalConsentWarningStore from "ParentalConsentWarningStore" /* 16382 */;
-import AutomaticLifecycleManager from "AutomaticLifecycleManager" /* 7475 */;
+import AutomaticLifecycleManager from "AutomaticLifecycleManager" /* 7476 */;
 
 require = fn;
 function maybePresentModal(daysRemaining) {
@@ -49,7 +49,7 @@ function maybePresentModal(daysRemaining) {
     ActionSheetActionCreatorsDefault.openLazy(asyncRequireImpl(19862, dependencyMap.paths), "ParentalConsentWarningModal", obj);
   }
 }
-const FamilyCenterConstants = fn(8214);
+const FamilyCenterConstants = fn(8215);
 ({ UserLinkStatus: metroImportDefault, UserLinkType: closure_8 } = FamilyCenterConstants);
 const AppStates = fn(1071).AppStates;
 const prototype = function ParentalConsentWarningManager() {

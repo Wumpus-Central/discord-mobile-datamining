@@ -2,7 +2,7 @@
 
 // Module 17406 (BugIcon)
 import nativeDefault from "native" /* 575 */;
-import BaseIconImage from "BaseIconImage" /* 5729 */;
+import BaseIconImage from "BaseIconImage" /* 5730 */;
 import _mod17407 from "module_17407" /* 17407 */;
 import noop from "module_19" /* 19 */;
 

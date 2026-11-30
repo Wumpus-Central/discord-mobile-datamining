@@ -3,10 +3,10 @@
 // Module 20262 (CreatorHighlightSection)
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1112 */;
-import native from "native" /* 1186 */;
-import Text_Text from "Text/Text" /* 5634 */;
-import LinkingDefault from "Linking" /* 5722 */;
-import _mod7482 from "module_7482" /* 7482 */;
+import native from "native" /* 1187 */;
+import Text_Text from "Text/Text" /* 5635 */;
+import LinkingDefault from "Linking" /* 5723 */;
+import _mod7483 from "module_7483" /* 7483 */;
 import _modDef9723 from "module_9723" /* 9723 */;
 import EmojiIconDefault from "EmojiIcon" /* 16865 */;
 import noop from "module_19" /* 19 */;
@@ -51,7 +51,7 @@ function CreatorGuildCard(highlightedCreatorGuild) {
     const obj4 = { style: tmp.guildIcon, source: null };
     const obj5 = { uri: guildAvatarUrl };
     obj4.source = obj5;
-    const items1 = [closure_5(tmp2(5730), obj4), ];
+    const items1 = [closure_5(tmp2(5731), obj4), ];
     const obj6 = { style: tmp.cardHeaderContainer, children: null };
     const obj7 = { variant: "heading-sm/semibold", color: "mobile-text-heading-primary", lineClamp: 1, lineBreakMode: "tail", children: guildName };
     const items2 = [closure_5(require("Text/Text").Text, obj7), ];
@@ -86,7 +86,7 @@ function CreatorGuildCard(highlightedCreatorGuild) {
       const obj13 = { style: tmp.premiumEmojisTitle, variant: "body-sm/medium", color: "text-default", children: null };
       const intl3 = tmp10(1112).intl;
       obj13.children = intl3.string(tmp10(1112).t.wg53L8);
-      const items4 = [closure_5(tmp10(5634).Text, obj13), ];
+      const items4 = [closure_5(tmp10(5635).Text, obj13), ];
       const obj14 = { style: null, children: null };
       const items5 = [, ];
       ({ horizontalContainer: arr6[0], emojiContainer: arr6[1] } = tmp);
@@ -106,7 +106,7 @@ function CreatorGuildCard(highlightedCreatorGuild) {
         const obj15 = { style: tmp.emojiListItem, variant: "body-sm/semibold", color: "text-default", children: null };
         const _HermesInternal = HermesInternal;
         obj15.children = "+" + notShownEmojiCount;
-        tmp9Result2 = closure_5(tmp10(5634).Text, obj15);
+        tmp9Result2 = closure_5(tmp10(5635).Text, obj15);
       }
       items6[1] = tmp9Result2;
       obj14.children = items6;
@@ -133,7 +133,7 @@ function CreatorGuildCard(highlightedCreatorGuild) {
 const View = fn(17).View;
 const jsxProd = fn(21);
 ({ jsx: hasOwnProperty, jsxs: closure_6 } = jsxProd);
-const createStyles = fn(5043);
+const createStyles = fn(5044);
 let obj2 = { horizontalContainer: { flexDirection: "row" }, serverSubscriberCount: { marginTop: 8 }, subscriberCountContainer: { alignItems: "center", backgroundColor: nativeDefault.unsafe_rawColors.BRAND_530, paddingEnd: 8, borderRadius: nativeDefault.radii.xs, overflow: "hidden" }, subscriberCount: null, subscriberCountIcon: null, cardContainer: null, cardHeaderContainer: null, guildIcon: null, ownerQuote: null, ownerUsername: null, premiumEmojisTitle: null, viewServerButtonContainer: null, viewServerButton: null, emojiSectionContainer: null, emojiContainer: null, emojiListItem: null, emoji: null };
 let obj3 = { alignItems: "center", backgroundColor: nativeDefault.unsafe_rawColors.BRAND_530, paddingEnd: 8, borderRadius: nativeDefault.radii.xs, overflow: "hidden" };
 obj2.subscriberCount = { backgroundColor: nativeDefault.unsafe_rawColors.BRAND_630, paddingHorizontal: 8, paddingVertical: 4 };
@@ -161,7 +161,7 @@ const size = fn(2);
 const result = size.fileFinishedImporting("modules/guild_role_subscriptions/native/guild_settings/welcome/CreatorHighlightSection.tsx");
 
 export default function CreatorHighlightSection(data) {
-  return hasOwnProperty(_mod7482.FlashList, {
+  return hasOwnProperty(_mod7483.FlashList, {
     data: data.highlightedCreators,
     horizontal: true,
     keyExtractor(guild_id) {

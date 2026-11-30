@@ -2,7 +2,7 @@
 
 // Module 18501 (WindowTopIcon)
 import nativeDefault from "native" /* 575 */;
-import BaseIconImage from "BaseIconImage" /* 5729 */;
+import BaseIconImage from "BaseIconImage" /* 5730 */;
 import _mod18502 from "module_18502" /* 18502 */;
 import noop from "module_19" /* 19 */;
 

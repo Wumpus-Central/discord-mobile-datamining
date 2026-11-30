@@ -41,8 +41,8 @@ export default function JankSlidingSurfaceReporter(resolveOpenName) {
     }
     obj.setScreenContext(getJankSurfaceName.composeJankSurfaceName(resolveClosedName), arg1);
   }, []);
-  const sharedValue = require("module_1654").useSharedValue(0);
-  let obj = require("module_1654");
+  const sharedValue = require("module_1655").useSharedValue(0);
+  let obj = require("module_1655");
   const tmp3 = _require;
   const items1 = [c6, position];
   _require = undefined;
@@ -56,7 +56,7 @@ export default function JankSlidingSurfaceReporter(resolveOpenName) {
   JankSlidingSurfaceReporterNativeTsx1.__closure = items2;
   JankSlidingSurfaceReporterNativeTsx1.__workletHash = 2008471193072;
   JankSlidingSurfaceReporterNativeTsx1.__initData = tmp6;
-  const items3 = [c7, openAt, closedAt, 1, 2, 3, sharedValue, tmp3(1707).scheduleOnRN, callback, c4, c5];
+  const items3 = [c7, openAt, closedAt, 1, 2, 3, sharedValue, tmp3(1708).scheduleOnRN, callback, c4, c5];
   _require = undefined;
   c1 = undefined;
   dependencyMap = undefined;
@@ -115,6 +115,6 @@ export default function JankSlidingSurfaceReporter(resolveOpenName) {
   JankSlidingSurfaceReporterNativeTsx2.__closure = items4;
   JankSlidingSurfaceReporterNativeTsx2.__workletHash = 17561289534023;
   JankSlidingSurfaceReporterNativeTsx2.__initData = tmp8;
-  const animatedReaction = require("module_1654").useAnimatedReaction(JankSlidingSurfaceReporterNativeTsx1, JankSlidingSurfaceReporterNativeTsx2);
+  const animatedReaction = require("module_1655").useAnimatedReaction(JankSlidingSurfaceReporterNativeTsx1, JankSlidingSurfaceReporterNativeTsx2);
   return null;
 };

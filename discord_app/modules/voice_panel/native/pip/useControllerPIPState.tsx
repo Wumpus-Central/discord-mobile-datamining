@@ -1,16 +1,16 @@
 // === Module 19477: useControllerPIPState ===
 
 // Module 19477 (useControllerPIPState)
-import embeddedActivityLocationUtils from "embeddedActivityLocationUtils" /* 4964 */;
+import embeddedActivityLocationUtils from "embeddedActivityLocationUtils" /* 4965 */;
 import ActivitiesInTextUtils from "ActivitiesInTextUtils" /* 10110 */;
 import useIsConnectedToVoiceChannelDefault from "useIsConnectedToVoiceChannel" /* 18263 */;
 import useSelfHasVideoDefault from "useSelfHasVideo" /* 19479 */;
 import calculatePIPStateDefault from "calculatePIPState" /* 19480 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
-import EmbeddedActivitiesStore from "EmbeddedActivitiesStore" /* 4891 */;
-import FramesStore from "FramesStore" /* 6936 */;
-import ChannelStore from "ChannelStore" /* 4892 */;
+import EmbeddedActivitiesStore from "EmbeddedActivitiesStore" /* 4892 */;
+import FramesStore from "FramesStore" /* 6937 */;
+import ChannelStore from "ChannelStore" /* 4893 */;
 import PIPSpeakerStore from "PIPSpeakerStore" /* 15241 */;
 
 const require = globalThis.__r;
@@ -18,8 +18,8 @@ const require = globalThis.__r;
 const useExternalPipSelectedTileDefault = tmp6(19481);
 require = fn;
 const VoicePanelModes = fn(11792).VoicePanelModes;
-const ActivityPanelModes = fn(5669).ActivityPanelModes;
-const asLaunched = fn(6937).asLaunched;
+const ActivityPanelModes = fn(5670).ActivityPanelModes;
+const asLaunched = fn(6938).asLaunched;
 let closure_12 = { code: "(function useControllerPIPStateTsx1(){let[scale,pipAvoidanceSpecs,windowDimensions,safeArea]=this.__closure;return{scale:scale.get(),pipAvoidanceSpecs:pipAvoidanceSpecs.get(),windowDimensions:windowDimensions.get(),safeArea:safeArea.get()};})" };
 let closure_13 = { code: "(function useControllerPIPStateTsx2(current){let[clampPIPScale,pipState,scale]=this.__closure;const newScale=clampPIPScale({scale:current.scale,width:pipState.width,containerHeight:pipState.containerHeight,showSecondaryPIP:pipState.showSecondaryPIP,windowDimensions:current.windowDimensions,safeArea:current.safeArea,pipAvoidanceSpecs:current.pipAvoidanceSpecs});if(current.scale!==newScale){scale.set(newScale);}})" };
 const size = fn(2);
@@ -35,7 +35,7 @@ export function useControllerPIPState(channelId) {
   const mode = channelId.mode;
   _slicedToArray = undefined;
   ({ windowDimensions, pipAvoidanceSpecs, safeArea } = channelId);
-  let obj = require("module_1654");
+  let obj = require("module_1655");
   const sharedValue = obj.useSharedValue(require("VoicePanelPIPScaleCache").getVoicePanelPIPScaleCached());
   const ref = noop.useRef({ id: "find", mode: "AnalyticEvents", width: false, height: null, containerHeight: "box-none", showSecondaryPIP: null, scale: sharedValue });
   const obj2 = require("VoicePanelPIPScaleCache");
@@ -150,7 +150,7 @@ export function useControllerPIPState(channelId) {
   useControllerPIPStateTsx2.__closure = items6;
   useControllerPIPStateTsx2.__workletHash = 16873305114518;
   useControllerPIPStateTsx2.__initData = tmp24;
-  const animatedReaction = require("module_1654").useAnimatedReaction(useControllerPIPStateTsx1, useControllerPIPStateTsx2);
+  const animatedReaction = require("module_1655").useAnimatedReaction(useControllerPIPStateTsx1, useControllerPIPStateTsx2);
   const items7 = [focusedId, layoutManager, tmp11];
   const effect1 = noop.useEffect(() => {
     _undefined3((safeAreaState) => {

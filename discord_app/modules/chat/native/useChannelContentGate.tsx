@@ -1,8 +1,8 @@
 // === Module 11784: useChannelContentGate ===
 
 // Module 11784 (useChannelContentGate)
-import AgeGateUtils from "AgeGateUtils" /* 6833 */;
-import SpoilerChannelUtils from "SpoilerChannelUtils" /* 6849 */;
+import AgeGateUtils from "AgeGateUtils" /* 6834 */;
+import SpoilerChannelUtils from "SpoilerChannelUtils" /* 6850 */;
 import age_gate_AgeGateUtils from "age_gate/AgeGateUtils" /* 9586 */;
 import NsfwGateChatDefault from "NsfwGateChat" /* 11785 */;
 import GuildNSFWDefault from "GuildNSFW" /* 11787 */;

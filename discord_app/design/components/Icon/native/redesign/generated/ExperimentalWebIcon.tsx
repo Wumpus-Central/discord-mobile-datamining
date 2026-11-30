@@ -2,7 +2,7 @@
 
 // Module 11899 (ExperimentalWebIcon)
 import nativeDefault from "native" /* 575 */;
-import BaseIconImage from "BaseIconImage" /* 5729 */;
+import BaseIconImage from "BaseIconImage" /* 5730 */;
 import _mod11900 from "module_11900" /* 11900 */;
 import noop from "module_19" /* 19 */;
 

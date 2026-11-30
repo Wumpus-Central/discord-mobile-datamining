@@ -1,16 +1,16 @@
 // === Module 14089: ForumChannelSearch ===
 
 // Module 14089 (ForumChannelSearch)
-import Tracking from "Tracking" /* 8116 */;
+import Tracking from "Tracking" /* 8117 */;
 import ForumActionCreatorsDefault from "ForumActionCreators" /* 9032 */;
 import noop from "module_19" /* 19 */;
-import ChannelStore from "ChannelStore" /* 4892 */;
-import ForumSearchStore from "ForumSearchStore" /* 8120 */;
+import ChannelStore from "ChannelStore" /* 4893 */;
+import ForumSearchStore from "ForumSearchStore" /* 8121 */;
 
 require = fn;
 const View = fn(17).View;
 const jsx = fn(21).jsx;
-const createStyles = fn(5043);
+const createStyles = fn(5044);
 let closure_8 = createStyles.createStyles({ inputContainer: { flexGrow: 1, marginLeft: 8 }, cancelButtonContainer: { paddingLeft: 8 } });
 const memoResult = noop.memo(function SearchButton(channelId) {
   channelId = channelId.channelId;

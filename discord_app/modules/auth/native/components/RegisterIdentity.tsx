@@ -2,7 +2,7 @@
 
 // Module 17681 (RegisterIdentity)
 import util from "util" /* 1112 */;
-import PhoneOrEmailUtils from "PhoneOrEmailUtils" /* 7327 */;
+import PhoneOrEmailUtils from "PhoneOrEmailUtils" /* 7328 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
@@ -119,13 +119,13 @@ function RegisterIdentityBase(inputMode) {
     }
   };
   ({ headerText, controlComponent, subheader } = inputMode);
-  const tmp2 = closure_16(45 * Math.min(2, inputMode(5649).useFontScale()));
-  let obj = inputMode(5649);
-  const tmp4 = setInputMode(7308)();
-  dependencyMap = inputMode(1501).useNavigation();
+  const tmp2 = closure_16(45 * Math.min(2, inputMode(5650).useFontScale()));
+  let obj = inputMode(5650);
+  const tmp4 = setInputMode(7309)();
+  dependencyMap = inputMode(1502).useNavigation();
   const tmp5 = closure_11((errors) => errors.errors);
   let message = tmp5;
-  let obj2 = inputMode(1501);
+  let obj2 = inputMode(1502);
   const identityRegistrationStep = inputMode(17682).useIdentityRegistrationStep(inputMode(1091).AuthStates.REGISTER_IDENTITY, inputMode);
   const loginEmail = identityRegistrationStep.loginEmail;
   const identityErrorMessage = identityRegistrationStep.identityErrorMessage;
@@ -147,7 +147,7 @@ function RegisterIdentityBase(inputMode) {
   const tmp10 = setInputMode(17688);
   const tmp12 = setInputMode(17689);
   tmp12(inputMode(17670).getPreviousRegistrationTransitionStep(inputMode(1091).AuthStates.REGISTER_IDENTITY));
-  setInputMode(5604)(() => {
+  setInputMode(5605)(() => {
     closure_9({ step: constants.ACCOUNT_IDENTITY, actionType: constants2.VIEWED });
   });
   let obj5 = { headerText, subHeader: subheader, children: null };
@@ -161,24 +161,24 @@ function RegisterIdentityBase(inputMode) {
   obj8.text = intl.string(inputMode(1112).t.PDTjLN);
   obj8.onPress = handleSubmit;
   obj8.disabled = preventSubmitIdentity;
-  obj7.children = closure_14(inputMode(5641).Button, obj8);
+  obj7.children = closure_14(inputMode(5642).Button, obj8);
   items1[2] = closure_14(c6, obj7);
   let tmp15Result = null;
   if (null != memo) {
     tmp15Result = null;
     if ("" !== memo) {
       const obj9 = { style: tmp2.errors, children: memo };
-      tmp15Result = closure_14(tmp3(7304), obj9);
+      tmp15Result = closure_14(tmp3(7305), obj9);
     }
   }
   items1[3] = tmp15Result;
   obj6.children = items1;
   obj5.children = closure_15(c7, obj6);
-  const tmp15Result3 = closure_14(setInputMode(7330), obj5);
+  const tmp15Result3 = closure_14(setInputMode(7331), obj5);
   let tmp15Result4 = tmp15Result3;
   if (!tmp4) {
     const obj10 = { style: tmp2.page, children: tmp15Result3 };
-    tmp15Result4 = closure_14(tmp3(7048), obj10);
+    tmp15Result4 = closure_14(tmp3(7049), obj10);
   }
   return tmp15Result4;
 }
@@ -190,7 +190,7 @@ const RegistrationConstants = fn(17672);
 ({ RegisterTransitionSteps: closure_12, RegistrationTransitionActionTypes: map1 } = RegistrationConstants);
 const jsxProd = fn(21);
 ({ jsx: closure_14, jsxs: closure_15 } = jsxProd);
-const createStyles = fn(5043);
+const createStyles = fn(5044);
 let closure_16 = createStyles.createStyles((minHeight) => {
   const obj = { container: { marginTop: 24, flex: 1 }, page: { flex: 1 }, button: { width: "100%", marginTop: 24 }, errors: { marginTop: 4 }, segmentedControl: { minHeight, marginBottom: 24 }, scrollContent: { paddingBottom: 128 } };
   return obj;
@@ -199,8 +199,8 @@ const size = fn(2);
 let result = size.fileFinishedImporting("modules/auth/native/components/RegisterIdentity.tsx");
 
 export function RegisterIdentity() {
-  let obj = hasItem(5649);
-  const tmp3 = closure_16(45 * Math.min(2, hasItem(5649).useFontScale()));
+  let obj = hasItem(5650);
+  const tmp3 = closure_16(45 * Math.min(2, hasItem(5650).useFontScale()));
   const deviceCountry = hasItem(17691).getDeviceCountry();
   hasItem = null != deviceCountry;
   if (hasItem) {
@@ -235,7 +235,7 @@ export function RegisterIdentity() {
     dependencyMap(memo[arg0].mode);
   }, items1);
   let obj2 = hasItem(17691);
-  const tmpResult = hasItem(8617);
+  const tmpResult = hasItem(8618);
   const segmentedControlState = tmpResult.useSegmentedControlState({
     pageWidth: 0,
     defaultIndex: 0,
@@ -277,7 +277,7 @@ export function RegisterIdentity() {
       return obj;
     })
   };
-  obj4.controlComponent = closure_14(closure_6, { style: tmp3.segmentedControl, children: closure_14(hasItem(8618).SegmentedControl, { state: segmentedControlState, keyboardShouldPersistTaps: "handled" }) });
+  obj4.controlComponent = closure_14(closure_6, { style: tmp3.segmentedControl, children: closure_14(hasItem(8619).SegmentedControl, { state: segmentedControlState, keyboardShouldPersistTaps: "handled" }) });
   let intl = tmp(1112).intl;
   obj4.headerText = intl.string(hasItem(1112).t.WEdDgv);
   return closure_14(RegisterIdentityBase, obj4);

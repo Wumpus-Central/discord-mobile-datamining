@@ -2,7 +2,7 @@
 
 // Module 14574 (useUserProfileWidgets)
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
-import UserProfileStore from "UserProfileStore" /* 6163 */;
+import UserProfileStore from "UserProfileStore" /* 6164 */;
 import WidgetStore from "WidgetStore" /* 14573 */;
 
 const require = globalThis.__r;

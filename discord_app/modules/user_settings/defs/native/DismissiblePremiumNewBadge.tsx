@@ -3,16 +3,16 @@
 // Module 16233 (DismissiblePremiumNewBadge)
 import nativeDefault from "native" /* 575 */;
 import ConstantsIOS from "ConstantsIOS" /* 1091 */;
-import native from "native" /* 1186 */;
-import PlatformUtils from "PlatformUtils" /* 1379 */;
-import LinearGradientDefault from "LinearGradient" /* 5598 */;
+import native from "native" /* 1187 */;
+import PlatformUtils from "PlatformUtils" /* 1380 */;
+import LinearGradientDefault from "LinearGradient" /* 5599 */;
 import SelectedDismissibleContentDefault from "SelectedDismissibleContent" /* 11077 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
 const Gradients = fn(9127).Gradients;
 const jsx = fn(21).jsx;
-const createStyles = fn(5043);
+const createStyles = fn(5044);
 let obj2 = { newTag: { backgroundColor: "transparent" }, newTagContainer: { borderRadius: nativeDefault.radii.sm, marginLeft: nativeDefault.space.PX_4 } };
 let closure_5 = createStyles.createStyles(obj2);
 const size = fn(2);

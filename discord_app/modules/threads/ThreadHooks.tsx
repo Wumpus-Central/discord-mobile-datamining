@@ -1,21 +1,21 @@
-// === Module 7628: ThreadHooks ===
+// === Module 7629: ThreadHooks ===
 
-// Module 7628 (ThreadHooks)
+// Module 7629 (ThreadHooks)
 import SnowflakeUtilsDefault from "SnowflakeUtils" /* 11 */;
 import applyDefault from "apply" /* 12 */;
 import BigFlagUtilsAll from "BigFlagUtils" /* 1083 */;
-import isSystemMessageDefault from "isSystemMessage" /* 6978 */;
+import isSystemMessageDefault from "isSystemMessage" /* 6979 */;
 import useIsRemoteDefault from "useIsRemote" /* 10042 */;
 import GuildSubscriptionsActionCreators from "GuildSubscriptionsActionCreators" /* 12095 */;
 import GuildChannelSubscriptions from "GuildChannelSubscriptions" /* 12096 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
-import createExperiment from "createExperiment" /* 5840 */;
+import createExperiment from "createExperiment" /* 5841 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
-import ChannelStore from "ChannelStore" /* 4892 */;
-import PermissionStore from "PermissionStore" /* 4975 */;
-import ActiveJoinedThreadsStore from "ActiveJoinedThreadsStore" /* 6931 */;
-import ThreadMemberListStore from "ThreadMemberListStore" /* 7629 */;
+import ChannelStore from "ChannelStore" /* 4893 */;
+import PermissionStore from "PermissionStore" /* 4976 */;
+import ActiveJoinedThreadsStore from "ActiveJoinedThreadsStore" /* 6932 */;
+import ThreadMemberListStore from "ThreadMemberListStore" /* 7630 */;
 
 const require = globalThis.__r;
 
@@ -138,7 +138,7 @@ function canUnarchiveThread(stateFromStores) {
   }
   return tmp10;
 }
-const THREADED_CHANNEL_TYPES = fn(4896).THREADED_CHANNEL_TYPES;
+const THREADED_CHANNEL_TYPES = fn(4897).THREADED_CHANNEL_TYPES;
 const Constants = fn(1071);
 ({ Permissions: closure_12, MessageFlags: map1, ChannelTypes: closure_14 } = Constants);
 let obj = { id: "2022-07_voice_in_threads", label: "Voice in Threads", kind: "guild", defaultConfig: { enabled: false }, treatments: null };
@@ -566,8 +566,8 @@ export function useCanJoinThreadVoice(channel) {
   const tmp3Result = require("GameInvitesChannelUtils");
   let shouldAgeVerifyForAgeGate = require("shouldAgeVerifyForAgeGate").useShouldAgeVerifyForAgeGate();
   if (shouldAgeVerifyForAgeGate) {
-    shouldAgeVerifyForAgeGate = tmp3(6833).shouldShowAgeGateForChannelId(channel.id);
-    const tmp3Result4 = tmp3(6833);
+    shouldAgeVerifyForAgeGate = tmp3(6834).shouldShowAgeGateForChannelId(channel.id);
+    const tmp3Result4 = tmp3(6834);
   }
   let isVocalThreadResult = !tmp2;
   if (!tmp2) {

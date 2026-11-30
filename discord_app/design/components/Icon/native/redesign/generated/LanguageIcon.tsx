@@ -2,7 +2,7 @@
 
 // Module 14264 (LanguageIcon)
 import nativeDefault from "native" /* 575 */;
-import BaseIconImage from "BaseIconImage" /* 5729 */;
+import BaseIconImage from "BaseIconImage" /* 5730 */;
 import _mod14265 from "module_14265" /* 14265 */;
 import noop from "module_19" /* 19 */;
 

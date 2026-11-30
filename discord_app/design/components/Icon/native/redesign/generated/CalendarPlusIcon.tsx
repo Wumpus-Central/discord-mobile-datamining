@@ -2,7 +2,7 @@
 
 // Module 9622 (CalendarPlusIcon)
 import nativeDefault from "native" /* 575 */;
-import BaseIconImage from "BaseIconImage" /* 5729 */;
+import BaseIconImage from "BaseIconImage" /* 5730 */;
 import _mod9623 from "module_9623" /* 9623 */;
 import noop from "module_19" /* 19 */;
 

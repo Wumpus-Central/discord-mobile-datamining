@@ -3,11 +3,11 @@
 // Module 12080 (PlaintextFilePreviewModal)
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1112 */;
-import Text_Text from "Text/Text" /* 5634 */;
-import ModalActionCreatorsDefault from "ModalActionCreators" /* 6130 */;
-import ActivityIndicator_ActivityIndicator from "ActivityIndicator/ActivityIndicator" /* 7047 */;
-import NavigatorHeader from "NavigatorHeader" /* 7191 */;
-import CheckmarkSmallIcon2 from "CheckmarkSmallIcon" /* 7491 */;
+import Text_Text from "Text/Text" /* 5635 */;
+import ModalActionCreatorsDefault from "ModalActionCreators" /* 6131 */;
+import ActivityIndicator_ActivityIndicator from "ActivityIndicator/ActivityIndicator" /* 7048 */;
+import NavigatorHeader from "NavigatorHeader" /* 7192 */;
+import CheckmarkSmallIcon2 from "CheckmarkSmallIcon" /* 7492 */;
 import openPlaintextFilePreview from "openPlaintextFilePreview" /* 12079 */;
 import useDownloadedFile from "useDownloadedFile" /* 12083 */;
 import PlaintextFileMarkdownPreviewDefault from "PlaintextFileMarkdownPreview" /* 12084 */;
@@ -68,7 +68,7 @@ get_ActivityIndicator = fn(17);
 ({ ScrollView: hasOwnProperty, View: closure_6 } = get_ActivityIndicator);
 const jsx = fn(21).jsx;
 let closure_8 = { PREVIEW: "PREVIEW" };
-const createStyles = fn(5043);
+const createStyles = fn(5044);
 let obj2 = { container: { flex: 1, backgroundColor: nativeDefault.colors.BACKGROUND_BASE_LOW }, loadingContainer: { flex: 1, alignItems: "center", justifyContent: "center" }, scroller: { flex: 1 }, scrollerContent: null, code: null, errorContainer: null };
 let obj3 = { flex: 1, backgroundColor: nativeDefault.colors.BACKGROUND_BASE_LOW };
 obj2.scrollerContent = { padding: nativeDefault.space.PX_16 };
@@ -162,12 +162,12 @@ export default function PlaintextFilePreviewModal(url) {
           items,
           children(ref) {
             const merged = Object.assign(ref, Object.assign({ ref: 0 }));
-            const obj = { IconComponent: url(7745).MoreHorizontalIcon, accessibilityLabel: null, ref: null };
+            const obj = { IconComponent: url(7746).MoreHorizontalIcon, accessibilityLabel: null, ref: null };
             const intl = url(1112).intl;
             obj.accessibilityLabel = intl.string(url(1112).t.PdRCRg);
             obj.ref = ref.ref;
             const merged1 = Object.assign(merged);
-            return renderMarkdown(url(7751).HeaderActionButton, obj);
+            return renderMarkdown(url(7752).HeaderActionButton, obj);
           }
         });
       },

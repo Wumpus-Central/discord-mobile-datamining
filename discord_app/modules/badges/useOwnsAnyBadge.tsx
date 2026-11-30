@@ -2,8 +2,8 @@
 
 // Module 19157 (useOwnsAnyBadge)
 import useBadgesDefault from "useBadges" /* 9504 */;
-import UserStore from "UserStore" /* 1387 */;
-import BadgeDirectoryStore from "BadgeDirectoryStore" /* 6383 */;
+import UserStore from "UserStore" /* 1388 */;
+import BadgeDirectoryStore from "BadgeDirectoryStore" /* 6384 */;
 
 const require = fn;
 const size = fn(2);

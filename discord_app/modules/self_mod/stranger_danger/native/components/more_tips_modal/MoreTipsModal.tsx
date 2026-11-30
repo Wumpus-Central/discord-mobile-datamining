@@ -3,12 +3,12 @@
 // Module 11841 (MoreTipsModal)
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1112 */;
-import native from "native" /* 1186 */;
-import Text_Text from "Text/Text" /* 5634 */;
-import MonitoringAgentDefault from "MonitoringAgent" /* 5811 */;
-import MetricEvents from "MetricEvents" /* 5816 */;
-import HeaderActionButton from "HeaderActionButton" /* 7751 */;
-import _modDef7752 from "module_7752" /* 7752 */;
+import native from "native" /* 1187 */;
+import Text_Text from "Text/Text" /* 5635 */;
+import MonitoringAgentDefault from "MonitoringAgent" /* 5812 */;
+import MetricEvents from "MetricEvents" /* 5817 */;
+import HeaderActionButton from "HeaderActionButton" /* 7752 */;
+import _modDef7753 from "module_7753" /* 7753 */;
 import SafetyWarningUtils from "SafetyWarningUtils" /* 11836 */;
 import SafetyTipsSectionDefault from "SafetyTipsSection" /* 11842 */;
 import WasThisHelpfulSectionDefault from "WasThisHelpfulSection" /* 11848 */;
@@ -49,7 +49,7 @@ get_ActivityIndicator = fn(17);
 const AnalyticEvents = fn(1071).AnalyticEvents;
 const jsxProd = fn(21);
 ({ jsx: closure_8, jsxs: closure_9 } = jsxProd);
-const createStyles = fn(5043);
+const createStyles = fn(5044);
 let obj2 = { scroll: { backgroundColor: nativeDefault.colors.BACKGROUND_BASE_LOWER }, contentContainer: null, tipsContainer: null, learnMore: null, header: null };
 let obj3 = { backgroundColor: nativeDefault.colors.BACKGROUND_BASE_LOWER };
 obj2.contentContainer = { marginHorizontal: nativeDefault.space.PX_16, marginBottom: nativeDefault.space.PX_16, gap: nativeDefault.space.PX_16 };
@@ -89,7 +89,7 @@ export default function MoreTipsModal(headerStyle) {
             onPress() {
               return warningId(senderId[12]).popWithKey(channelId);
             },
-            source: _modDef7752,
+            source: _modDef7753,
             iconSize: native.IconSizes.MEDIUM,
             accessibilityLabel: null
           };

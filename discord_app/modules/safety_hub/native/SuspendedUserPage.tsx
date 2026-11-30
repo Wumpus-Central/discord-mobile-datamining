@@ -5,23 +5,23 @@ import initialize from "initialize" /* 504 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1112 */;
-import Text_Text from "Text/Text" /* 5634 */;
-import LinkingDefault from "Linking" /* 5722 */;
-import AuthenticationActionCreatorsDefault from "AuthenticationActionCreators" /* 6839 */;
-import common_SafeAreaView from "common/SafeAreaView" /* 7480 */;
-import _modDef7752 from "module_7752" /* 7752 */;
-import IconButton from "IconButton" /* 7944 */;
+import Text_Text from "Text/Text" /* 5635 */;
+import LinkingDefault from "Linking" /* 5723 */;
+import AuthenticationActionCreatorsDefault from "AuthenticationActionCreators" /* 6840 */;
+import common_SafeAreaView from "common/SafeAreaView" /* 7481 */;
+import _modDef7753 from "module_7753" /* 7753 */;
+import IconButton from "IconButton" /* 7945 */;
 import SafetyHubPageDefault from "SafetyHubPage" /* 16251 */;
 import noop from "module_19" /* 19 */;
-import SafetyHubStore from "SafetyHubStore" /* 7912 */;
+import SafetyHubStore from "SafetyHubStore" /* 7913 */;
 
 require = fn;
 const View = fn(17).View;
-const SafetyHubConstants = fn(7886);
+const SafetyHubConstants = fn(7887);
 ({ AgeCheckStatus: closure_6, SafetyHubLinks: metroImportDefault } = SafetyHubConstants);
 const jsxProd = fn(21);
 ({ jsx: closure_8, jsxs: closure_9 } = jsxProd);
-const createStyles = fn(5043);
+const createStyles = fn(5044);
 let obj2 = { container: { backgroundColor: nativeDefault.colors.BACKGROUND_BASE_LOW, display: "flex", flexDirection: "column", height: "100%" }, header: null, text: null, link: null };
 let obj3 = { backgroundColor: nativeDefault.colors.BACKGROUND_BASE_LOW, display: "flex", flexDirection: "column", height: "100%" };
 obj2.header = { backgroundColor: nativeDefault.colors.CONTROL_CRITICAL_PRIMARY_BACKGROUND_DEFAULT, flexDirection: "row", paddingVertical: nativeDefault.space.PX_8, alignItems: "center" };
@@ -54,7 +54,7 @@ export default function SuspendedUserSafetyHubPage() {
     obj4.onPress = function onClose() {
       AuthenticationActionCreatorsDefault.closeSuspendedUser();
     };
-    obj4.icon = _modDef7752;
+    obj4.icon = _modDef7753;
     const items1 = [React5(IconButton.IconButton, obj4), ];
     const obj5 = {
       style: tmp.text,

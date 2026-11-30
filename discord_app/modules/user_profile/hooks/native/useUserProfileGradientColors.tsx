@@ -3,7 +3,7 @@
 // Module 9527 (useUserProfileGradientColors)
 import UserProfileGradientUtils from "UserProfileGradientUtils" /* 9415 */;
 import noop from "module_19" /* 19 */;
-import AccessibilityStore from "AccessibilityStore" /* 5044 */;
+import AccessibilityStore from "AccessibilityStore" /* 5045 */;
 
 const require = globalThis.__r;
 

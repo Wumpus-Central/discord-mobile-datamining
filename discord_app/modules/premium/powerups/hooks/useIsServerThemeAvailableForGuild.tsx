@@ -1,7 +1,7 @@
 // === Module 15327: useIsServerThemeAvailableForGuild ===
 
 // Module 15327 (useIsServerThemeAvailableForGuild)
-import GuildThemeResolver from "GuildThemeResolver" /* 5246 */;
+import GuildThemeResolver from "GuildThemeResolver" /* 5247 */;
 import ServerThemeExperiment from "ServerThemeExperiment" /* 13493 */;
 import size from "module_2" /* 2 */;
 

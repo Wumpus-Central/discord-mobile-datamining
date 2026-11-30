@@ -2,7 +2,7 @@
 
 // Module 10428 (BlurBackgroundIcon)
 import nativeDefault from "native" /* 575 */;
-import BaseIconImage from "BaseIconImage" /* 5729 */;
+import BaseIconImage from "BaseIconImage" /* 5730 */;
 import _mod10429 from "module_10429" /* 10429 */;
 import noop from "module_19" /* 19 */;
 

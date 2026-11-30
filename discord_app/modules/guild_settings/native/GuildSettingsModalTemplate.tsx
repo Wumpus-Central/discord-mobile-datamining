@@ -3,27 +3,27 @@
 // Module 20156 (GuildSettingsModalTemplate)
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1112 */;
-import Text_Text from "Text/Text" /* 5634 */;
-import components_Button_Button from "components/Button/Button" /* 5641 */;
-import ToastUtils from "ToastUtils" /* 5724 */;
-import CopyIcon2 from "CopyIcon" /* 5743 */;
-import AlertModal from "AlertModal" /* 6052 */;
-import Stack_Stack from "Stack/Stack" /* 6115 */;
-import Card from "Card" /* 6145 */;
-import Input from "Input" /* 7275 */;
-import CircleXIcon2 from "CircleXIcon" /* 7284 */;
-import CircleCheckIcon from "CircleCheckIcon" /* 7525 */;
-import ClipboardUtils from "ClipboardUtils" /* 7538 */;
-import HeaderActionButton from "HeaderActionButton" /* 7751 */;
-import native from "native" /* 8490 */;
+import Text_Text from "Text/Text" /* 5635 */;
+import components_Button_Button from "components/Button/Button" /* 5642 */;
+import ToastUtils from "ToastUtils" /* 5725 */;
+import CopyIcon2 from "CopyIcon" /* 5744 */;
+import AlertModal from "AlertModal" /* 6053 */;
+import Stack_Stack from "Stack/Stack" /* 6116 */;
+import Card from "Card" /* 6146 */;
+import Input from "Input" /* 7276 */;
+import CircleXIcon2 from "CircleXIcon" /* 7285 */;
+import CircleCheckIcon from "CircleCheckIcon" /* 7526 */;
+import ClipboardUtils from "ClipboardUtils" /* 7539 */;
+import HeaderActionButton from "HeaderActionButton" /* 7752 */;
+import native from "native" /* 8491 */;
 import guild_templates_GuildTemplateActionCreatorsDefault from "guild_templates/GuildTemplateActionCreators" /* 12312 */;
 import GuildTemplateSettingsUtils from "GuildTemplateSettingsUtils" /* 20157 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
 
-const SceneLoadingIndicator = Text(7395);
-const Form = Text(8088);
+const SceneLoadingIndicator = Text(7396);
+const Form = Text(8089);
 require = fn;
 function TemplateForm(guildId) {
   guildId = guildId.guildId;
@@ -126,7 +126,7 @@ function TemplateForm(guildId) {
         obj2.onCloseCallback = function onCloseCallback() {
           return closure_0(false);
         };
-        guildId(6052).showConfirmModal(obj2);
+        guildId(6053).showConfirmModal(obj2);
       });
     } else {
       _Promise1 = _Promise.resolve(true);
@@ -202,7 +202,7 @@ function TemplateForm(guildId) {
             if (1 === tmp7) {
               c3 = 0;
               closure_128_0 = closure_2;
-              const aPIError = new handleSave(5792).APIError(closure_128_0);
+              const aPIError = new handleSave(5793).APIError(closure_128_0);
               closure_1_7(aPIError);
             } else if (arg0 === 1) {
               c5 = 3;
@@ -356,14 +356,14 @@ function CopyRow(children) {
     tmp10 = importDefault;
   }
   const tmp = closure_10();
-  items = [metroImportDefault(CircleXIcon, { size: "sm", color: ICON_FEEDBACK_CRITICAL, secondaryColor: tmp10(575).colors.WHITE }), metroImportDefault(tmp4(5634).Text, { variant: "body-sm/normal", children: children.label })];
+  items = [metroImportDefault(CircleXIcon, { size: "sm", color: ICON_FEEDBACK_CRITICAL, secondaryColor: tmp10(575).colors.WHITE }), metroImportDefault(tmp4(5635).Text, { variant: "body-sm/normal", children: children.label })];
   obj.children = items;
   return React5(View, obj);
 }
 const View = fn(17).View;
 const jsxProd = fn(21);
 ({ jsx: metroImportDefault, jsxs: closure_8, Fragment: closure_9 } = jsxProd);
-const createStyles = fn(5043);
+const createStyles = fn(5044);
 let obj = { container: { flex: 1 }, containerContent: { paddingTop: nativeDefault.space.PX_16, paddingHorizontal: nativeDefault.space.PX_16 }, copyRow: null };
 let obj3 = { paddingTop: nativeDefault.space.PX_16, paddingHorizontal: nativeDefault.space.PX_16 };
 obj.copyRow = { flexDirection: "row", alignItems: "center", gap: nativeDefault.space.PX_8 };

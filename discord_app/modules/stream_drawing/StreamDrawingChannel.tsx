@@ -1,9 +1,9 @@
 // === Module 15152: StreamDrawingChannel ===
 
 // Module 15152 (StreamDrawingChannel)
-import StreamKeyUtils from "StreamKeyUtils" /* 6816 */;
-import ChannelStore from "ChannelStore" /* 4892 */;
-import GuildStore from "GuildStore" /* 4914 */;
+import StreamKeyUtils from "StreamKeyUtils" /* 6817 */;
+import ChannelStore from "ChannelStore" /* 4893 */;
+import GuildStore from "GuildStore" /* 4915 */;
 
 require = fn;
 const size = fn(2);

@@ -3,13 +3,13 @@
 // Module 9060 (ConversationNavigatorHeader)
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1112 */;
-import utils_PlatformUtils from "utils/PlatformUtils" /* 1359 */;
-import useToken from "useToken" /* 5607 */;
-import useChannelNameDefault from "useChannelName" /* 5659 */;
+import utils_PlatformUtils from "utils/PlatformUtils" /* 1360 */;
+import useToken from "useToken" /* 5608 */;
+import useChannelNameDefault from "useChannelName" /* 5660 */;
 import HeaderShared from "HeaderShared" /* 9005 */;
 import ConversationNavigatorMoreMenuDefault from "ConversationNavigatorMoreMenu" /* 9061 */;
 import noop from "module_19" /* 19 */;
-import ChannelStore from "ChannelStore" /* 4892 */;
+import ChannelStore from "ChannelStore" /* 4893 */;
 
 const require = globalThis.__r;
 
@@ -46,7 +46,7 @@ function HeaderWithBorder(shouldHandleSafeArea) {
 }
 const View = fn(17).View;
 const jsx = fn(21).jsx;
-const createStyles = fn(5043);
+const createStyles = fn(5044);
 let closure_6 = createStyles.createStyles((arg0) => {
   const container = { flex: 1, paddingVertical: nativeDefault.space.PX_16, paddingRight: null, alignItems: "center", justifyContent: "center" };
   let num = 0;

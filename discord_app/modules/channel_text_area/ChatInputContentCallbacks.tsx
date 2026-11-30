@@ -7,7 +7,7 @@ import GuildSubscriptionsActionCreators from "GuildSubscriptionsActionCreators" 
 import GuildChannelSubscriptions from "GuildChannelSubscriptions" /* 12096 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
-import ChannelMemberStore from "ChannelMemberStore" /* 7653 */;
+import ChannelMemberStore from "ChannelMemberStore" /* 7654 */;
 
 require = fn;
 let c6 = "@here";

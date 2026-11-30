@@ -2,7 +2,7 @@
 
 // Module 17727 (RedesignNotificationModal)
 import nativeDefault from "native" /* 575 */;
-import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1256 */;
+import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1257 */;
 import NotificationPermissionUtil from "NotificationPermissionUtil" /* 13392 */;
 import PushNotificationActionCreators from "PushNotificationActionCreators" /* 13393 */;
 import NewUserPermissionsOnboardingDefault from "NewUserPermissionsOnboarding" /* 13690 */;
@@ -51,7 +51,7 @@ const NotificationPermissionConstants = fn(13391);
 ({ EventActionLocation: closure_6, EventActionType: metroImportDefault } = NotificationPermissionConstants);
 const AnalyticEvents = fn(1071).AnalyticEvents;
 const jsx = fn(21).jsx;
-const createStyles = fn(5043);
+const createStyles = fn(5044);
 let obj2 = { container: { flex: 1, backgroundColor: nativeDefault.colors.BACKGROUND_BASE_LOW, paddingTop: nativeDefault.space.PX_48 } };
 const refs = createStyles.createStyles(obj2);
 const size = fn(2);

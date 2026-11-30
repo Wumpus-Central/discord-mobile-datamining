@@ -1,8 +1,8 @@
-// === Module 7783: PlayStationLinkModalActionCreators ===
+// === Module 7784: PlayStationLinkModalActionCreators ===
 
-// Module 7783 (PlayStationLinkModalActionCreators)
-import asyncRequireImpl from "asyncRequireImpl" /* 2120 */;
-import ModalActionCreatorsDefault from "ModalActionCreators" /* 6130 */;
+// Module 7784 (PlayStationLinkModalActionCreators)
+import asyncRequireImpl from "asyncRequireImpl" /* 2121 */;
+import ModalActionCreatorsDefault from "ModalActionCreators" /* 6131 */;
 import size from "module_2" /* 2 */;
 
 let c3 = "USER_SETTINGS_CONNECTIONS_PS_LINK_MODAL_KEY";
@@ -18,7 +18,7 @@ export default {
     if (flag === undefined) {
       flag = false;
     }
-    ModalActionCreatorsDefault.pushLazy(asyncRequireImpl(7784, dependencyMap.paths), { locationStack, platformType, startAtSignIn: flag }, c3);
+    ModalActionCreatorsDefault.pushLazy(asyncRequireImpl(7785, dependencyMap.paths), { locationStack, platformType, startAtSignIn: flag }, c3);
   },
   hideModal() {
     ModalActionCreatorsDefault.popWithKey(c3);

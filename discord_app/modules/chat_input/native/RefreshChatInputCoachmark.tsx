@@ -2,7 +2,7 @@
 
 // Module 12992 (RefreshChatInputCoachmark)
 import util from "util" /* 1112 */;
-import OmnibuttonCoachmarkRive from "OmnibuttonCoachmarkRive" /* 5196 */;
+import OmnibuttonCoachmarkRive from "OmnibuttonCoachmarkRive" /* 5197 */;
 import useCoachmark from "useCoachmark" /* 9569 */;
 import _modDef12993 from "module_12993" /* 12993 */;
 import _slicedToArray from "module_32" /* 32 */;
@@ -11,7 +11,7 @@ import noop from "module_19" /* 19 */;
 const require = globalThis.__r;
 
 require = fn;
-const ContentDismissActionType = fn(4889).ContentDismissActionType;
+const ContentDismissActionType = fn(4890).ContentDismissActionType;
 const size = fn(2);
 const result = size.fileFinishedImporting("modules/chat_input/native/RefreshChatInputCoachmark.tsx");
 

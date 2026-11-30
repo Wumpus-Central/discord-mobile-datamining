@@ -2,8 +2,8 @@
 
 // Module 18103 (GuildsBarGuildJoinRequestBadge)
 import nativeDefault from "native" /* 575 */;
-import MemberVerificationTypes from "MemberVerificationTypes" /* 5079 */;
-import FastImageDefault from "FastImage" /* 5730 */;
+import MemberVerificationTypes from "MemberVerificationTypes" /* 5080 */;
+import FastImageDefault from "FastImage" /* 5731 */;
 import _modDef13245 from "module_13245" /* 13245 */;
 import _modDef18104 from "module_18104" /* 18104 */;
 import _modDef18105 from "module_18105" /* 18105 */;
@@ -13,11 +13,11 @@ import noop from "module_19" /* 19 */;
 require = fn;
 const View = fn(17).View;
 const jsx = fn(21).jsx;
-const createStyles = fn(5043);
+const createStyles = fn(5044);
 let obj2 = { badgeImageContainer: null, badgeImage: null };
 let size = { position: "absolute", bottom: -3, right: -3, height: 22, width: 22, borderColor: nativeDefault.colors.BACKGROUND_BASE_LOWEST, borderWidth: 3, borderRadius: 11, justifyContent: "center", alignItems: "center", overflow: "hidden" };
 obj2.badgeImageContainer = size;
-const size1 = { height: 16, width: 16, opacity: fn(6868).DARK_1_LIGHT_08 };
+const size1 = { height: 16, width: 16, opacity: fn(6869).DARK_1_LIGHT_08 };
 obj2.badgeImage = size1;
 let closure_5 = createStyles.createStyles(obj2);
 size = fn(2);

@@ -2,7 +2,7 @@
 
 // Module 16897 (ThemeMidnightIcon)
 import nativeDefault from "native" /* 575 */;
-import BaseIconImage from "BaseIconImage" /* 5729 */;
+import BaseIconImage from "BaseIconImage" /* 5730 */;
 import _mod16898 from "module_16898" /* 16898 */;
 import noop from "module_19" /* 19 */;
 

@@ -2,7 +2,7 @@
 
 // Module 9886 (ExperimentalEpicIcon)
 import nativeDefault from "native" /* 575 */;
-import BaseIconImage from "BaseIconImage" /* 5729 */;
+import BaseIconImage from "BaseIconImage" /* 5730 */;
 import _mod9887 from "module_9887" /* 9887 */;
 import noop from "module_19" /* 19 */;
 

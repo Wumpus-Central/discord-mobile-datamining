@@ -11,7 +11,7 @@ let closure_3 = {};
 let closure_4 = {};
 let closure_5 = {};
 let closure_6 = 10 * DurationsDefault.Millis.MINUTE;
-const secondaryIndexMap = new fn(4970).SecondaryIndexMap((guild_id) => {
+const secondaryIndexMap = new fn(4971).SecondaryIndexMap((guild_id) => {
   items = ["guild:" + guild_id.guild_id];
   if (guild_id.published) {
     const _HermesInternal = HermesInternal;

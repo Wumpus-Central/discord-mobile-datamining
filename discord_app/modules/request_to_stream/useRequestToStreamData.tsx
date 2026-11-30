@@ -4,7 +4,7 @@
 import ActivitiesActionCreatorsDefault from "ActivitiesActionCreators" /* 11976 */;
 import RequestToStreamActionCreators from "RequestToStreamActionCreators" /* 14932 */;
 import noop from "module_19" /* 19 */;
-import ApplicationStreamingStore from "ApplicationStreamingStore" /* 6813 */;
+import ApplicationStreamingStore from "ApplicationStreamingStore" /* 6814 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
 
 const require = globalThis.__r;

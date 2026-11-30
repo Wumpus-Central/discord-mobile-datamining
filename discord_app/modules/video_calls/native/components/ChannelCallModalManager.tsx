@@ -1,10 +1,10 @@
 // === Module 10257: ChannelCallModalManager ===
 
 // Module 10257 (ChannelCallModalManager)
-import PrivateChannelCallUtils from "PrivateChannelCallUtils" /* 8450 */;
-import UserStore from "UserStore" /* 1387 */;
-import VoiceStateStore from "VoiceStateStore" /* 5691 */;
-import LifecycleManager from "LifecycleManager" /* 2122 */;
+import PrivateChannelCallUtils from "PrivateChannelCallUtils" /* 8451 */;
+import UserStore from "UserStore" /* 1388 */;
+import VoiceStateStore from "VoiceStateStore" /* 5692 */;
+import LifecycleManager from "LifecycleManager" /* 2123 */;
 
 require = fn;
 class ChannelCallModalManager extends tmp2 {

@@ -3,13 +3,13 @@
 // Module 13132 (ApplicationCommandValidators)
 import _modDef38 from "module_38" /* 38 */;
 import util from "util" /* 1112 */;
-import Server from "Server" /* 2118 */;
-import ApplicationCommandUtils from "ApplicationCommandUtils" /* 8184 */;
+import Server from "Server" /* 2119 */;
+import ApplicationCommandUtils from "ApplicationCommandUtils" /* 8185 */;
 import ApplicationCommandOptionUtilsAll from "ApplicationCommandOptionUtils" /* 10093 */;
 import ApplicationCommandChoiceUtils from "ApplicationCommandChoiceUtils" /* 10095 */;
 import PlaintextResolvers from "PlaintextResolvers" /* 10096 */;
-import LocaleStore from "LocaleStore" /* 2189 */;
-import UploadAttachmentStore from "UploadAttachmentStore" /* 8124 */;
+import LocaleStore from "LocaleStore" /* 2190 */;
+import UploadAttachmentStore from "UploadAttachmentStore" /* 8125 */;
 
 require = fn;
 function validateNumericOptionRange(NumberResult, minValue, _8Y5zsp, CyRLmH, VD3Q_S) {
@@ -51,9 +51,9 @@ const size = fn(2);
 const result = size.fileFinishedImporting("modules/application_commands/ApplicationCommandValidators.tsx");
 
 export default {
-  [fn(2118).ApplicationCommandOptionType.SUB_COMMAND]: () => ({ success: false }),
-  [fn(2118).ApplicationCommandOptionType.SUB_COMMAND_GROUP]: () => ({ success: false }),
-  [fn(2118).ApplicationCommandOptionType.BOOLEAN]: (type) => {
+  [fn(2119).ApplicationCommandOptionType.SUB_COMMAND]: () => ({ success: false }),
+  [fn(2119).ApplicationCommandOptionType.SUB_COMMAND_GROUP]: () => ({ success: false }),
+  [fn(2119).ApplicationCommandOptionType.BOOLEAN]: (type) => {
     if ("text" !== type.type) {
       return { success: false };
     } else {
@@ -63,7 +63,7 @@ export default {
       return obj;
     }
   },
-  [fn(2118).ApplicationCommandOptionType.STRING]: (type, type2, id) => {
+  [fn(2119).ApplicationCommandOptionType.STRING]: (type, type2, id) => {
     _modDef38(type2.type === Server.ApplicationCommandOptionType.STRING, "option type must match validator type");
     type = type.type;
     if ("emoji" === type) {
@@ -143,7 +143,7 @@ export default {
       return { success: true };
     }
   },
-  [fn(2118).ApplicationCommandOptionType.INTEGER]: (type, type2, id) => {
+  [fn(2119).ApplicationCommandOptionType.INTEGER]: (type, type2, id) => {
     _modDef38(type2.type === Server.ApplicationCommandOptionType.INTEGER, "option type must match validator type");
     let trimmed = null;
     if ("text" === type.type) {
@@ -182,7 +182,7 @@ export default {
     }
     return { success: false };
   },
-  [fn(2118).ApplicationCommandOptionType.NUMBER]: (type, type2, id) => {
+  [fn(2119).ApplicationCommandOptionType.NUMBER]: (type, type2, id) => {
     _modDef38(type2.type === Server.ApplicationCommandOptionType.NUMBER, "option type must match validator type");
     let trimmed = null;
     if ("text" === type.type) {
@@ -219,7 +219,7 @@ export default {
     }
     return { success: false };
   },
-  [fn(2118).ApplicationCommandOptionType.USER]: (type, arg1, id2, id) => {
+  [fn(2119).ApplicationCommandOptionType.USER]: (type, arg1, id2, id) => {
     if ("text" === type.type) {
       if (obj2.isSnowflake(type.text)) {
         return { success: true };
@@ -239,7 +239,7 @@ export default {
       return obj;
     }
   },
-  [fn(2118).ApplicationCommandOptionType.CHANNEL]: (type, arg1, id2, id) => {
+  [fn(2119).ApplicationCommandOptionType.CHANNEL]: (type, arg1, id2, id) => {
     if ("text" === type.type) {
       if (obj2.isSnowflake(type.text)) {
         return { success: true };
@@ -258,7 +258,7 @@ export default {
       return obj;
     }
   },
-  [fn(2118).ApplicationCommandOptionType.ROLE]: (type, arg1, id2, id) => {
+  [fn(2119).ApplicationCommandOptionType.ROLE]: (type, arg1, id2, id) => {
     if ("text" === type.type) {
       if (obj2.isSnowflake(type.text)) {
         return { success: true };
@@ -286,7 +286,7 @@ export default {
       return obj;
     }
   },
-  [fn(2118).ApplicationCommandOptionType.MENTIONABLE]: (type, arg1, id2, id) => {
+  [fn(2119).ApplicationCommandOptionType.MENTIONABLE]: (type, arg1, id2, id) => {
     if ("text" === type.type) {
       if (obj2.isSnowflake(type.text)) {
         return { success: true };
@@ -329,7 +329,7 @@ export default {
       return obj;
     }
   },
-  [fn(2118).ApplicationCommandOptionType.ATTACHMENT]: (type, name, channelId, arg3, arg4) => {
+  [fn(2119).ApplicationCommandOptionType.ATTACHMENT]: (type, name, channelId, arg3, arg4) => {
     if ("text" !== type.type) {
       return { success: false };
     } else {

@@ -2,8 +2,8 @@
 
 // Module 17651 (RedesignSettingsCategoryFriendsActivityScreen)
 import util from "util" /* 1112 */;
-import _modDef3207 from "module_3207" /* 3207 */;
-import useMountEffectDefault from "useMountEffect" /* 5604 */;
+import _modDef3208 from "module_3208" /* 3208 */;
+import useMountEffectDefault from "useMountEffect" /* 5605 */;
 import SettingBuilders from "SettingBuilders" /* 11972 */;
 import FamilyCenterAgeGroupPrefetch from "FamilyCenterAgeGroupPrefetch" /* 17115 */;
 import MobileNotifSettingsRouteBuilders from "MobileNotifSettingsRouteBuilders" /* 17641 */;
@@ -32,14 +32,14 @@ export default noop.memo(function RedesignSettingsCategoryFriendsActivityScreen(
     const obj7 = {};
     const merged = Object.assign(friendActivityTitleSettingsSection);
     const intl2 = util.intl;
-    obj7.label = intl2.string(_modDef3207.B0OBFd);
+    obj7.label = intl2.string(_modDef3208.B0OBFd);
     const items2 = [...items];
     obj7.settings = items2;
     const items3 = [obj7, , ];
     const obj8 = {};
     const merged1 = Object.assign(categoryFriendsActivitySettingsSection);
     const intl3 = util.intl;
-    obj8.label = intl3.string(_modDef3207.wB1ASV);
+    obj8.label = intl3.string(_modDef3208.wB1ASV);
     items3[1] = obj8;
     items3[2] = obj3;
     obj6.sections = items3;
@@ -47,7 +47,7 @@ export default noop.memo(function RedesignSettingsCategoryFriendsActivityScreen(
     const obj10 = { sections: null };
     const obj11 = { label: null, settings: null };
     const intl4 = util.intl;
-    obj11.label = intl4.string(_modDef3207.B0OBFd);
+    obj11.label = intl4.string(_modDef3208.B0OBFd);
     obj11.settings = items;
     const items4 = [obj11, obj3];
     obj10.sections = items4;

@@ -1,7 +1,7 @@
 // === Module 16680: ChestLogoSpotIllustration ===
 
 // Module 16680 (ChestLogoSpotIllustration)
-import assetHelpers from "assetHelpers" /* 7261 */;
+import assetHelpers from "assetHelpers" /* 7262 */;
 import _modDef16681 from "module_16681" /* 16681 */;
 import _modDef16682 from "module_16682" /* 16682 */;
 import _modDef16683 from "module_16683" /* 16683 */;

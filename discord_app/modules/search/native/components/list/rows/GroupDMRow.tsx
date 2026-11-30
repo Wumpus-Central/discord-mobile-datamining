@@ -1,9 +1,9 @@
 // === Module 18990: rows/GroupDMRow ===
 
 // Module 18990 (rows/GroupDMRow)
-import native from "native" /* 1186 */;
-import Text_Text from "Text/Text" /* 5634 */;
-import useChannelNameDefault from "useChannelName" /* 5659 */;
+import native from "native" /* 1187 */;
+import Text_Text from "Text/Text" /* 5635 */;
+import useChannelNameDefault from "useChannelName" /* 5660 */;
 import GroupDMAvatarDefault from "GroupDMAvatar" /* 9617 */;
 import useRecipientsLabel from "useRecipientsLabel" /* 11406 */;
 import SearchListRow from "SearchListRow" /* 18974 */;

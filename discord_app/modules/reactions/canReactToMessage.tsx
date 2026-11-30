@@ -1,13 +1,13 @@
 // === Module 9552: canReactToMessage ===
 
 // Module 9552 (canReactToMessage)
-import FlagUtils from "FlagUtils" /* 1405 */;
-import CommunicationDisabledUtils from "CommunicationDisabledUtils" /* 4962 */;
+import FlagUtils from "FlagUtils" /* 1406 */;
+import CommunicationDisabledUtils from "CommunicationDisabledUtils" /* 4963 */;
 import canAddNewReactionsDefault from "canAddNewReactions" /* 9553 */;
-import GuildMemberStore from "GuildMemberStore" /* 4955 */;
-import GuildVerificationStore from "GuildVerificationStore" /* 6799 */;
-import PermissionStore from "PermissionStore" /* 4975 */;
-import UserStore from "UserStore" /* 1387 */;
+import GuildMemberStore from "GuildMemberStore" /* 4956 */;
+import GuildVerificationStore from "GuildVerificationStore" /* 6800 */;
+import PermissionStore from "PermissionStore" /* 4976 */;
+import UserStore from "UserStore" /* 1388 */;
 
 const require = globalThis.__r;
 

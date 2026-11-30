@@ -1,7 +1,7 @@
 // === Module 9146: UserDiscountOfferRecord ===
 
 // Module 9146 (UserDiscountOfferRecord)
-import Record from "Record" /* 1407 */;
+import Record from "Record" /* 1408 */;
 import DiscountRecord from "DiscountRecord" /* 9141 */;
 
 let UserDiscountOfferRecord;

@@ -2,7 +2,7 @@
 
 // Module 19928 (ChannelListIcon)
 import nativeDefault from "native" /* 575 */;
-import BaseIconImage from "BaseIconImage" /* 5729 */;
+import BaseIconImage from "BaseIconImage" /* 5730 */;
 import _mod19929 from "module_19929" /* 19929 */;
 import noop from "module_19" /* 19 */;
 

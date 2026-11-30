@@ -2,17 +2,17 @@
 
 // Module 17976 (VoiceChannel)
 import nativeDefault from "native" /* 575 */;
-import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1256 */;
-import getChannelA11yLabelDefault from "getChannelA11yLabel" /* 8588 */;
+import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1257 */;
+import getChannelA11yLabelDefault from "getChannelA11yLabel" /* 8589 */;
 import openChannelLongPressActionSheet from "openChannelLongPressActionSheet" /* 11408 */;
 import useEmbeddedAppsForChannelDefault from "useEmbeddedAppsForChannel" /* 13031 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import noop from "module_19" /* 19 */;
-import CollapsedVoiceChannelStore from "CollapsedVoiceChannelStore" /* 8286 */;
-import PermissionStore from "PermissionStore" /* 4975 */;
-import ReadStateStore from "ReadStateStore" /* 6932 */;
-import UserGuildSettingsStore from "UserGuildSettingsStore" /* 6167 */;
-import SortedVoiceStateStore from "SortedVoiceStateStore" /* 5854 */;
+import CollapsedVoiceChannelStore from "CollapsedVoiceChannelStore" /* 8287 */;
+import PermissionStore from "PermissionStore" /* 4976 */;
+import ReadStateStore from "ReadStateStore" /* 6933 */;
+import UserGuildSettingsStore from "UserGuildSettingsStore" /* 6168 */;
+import SortedVoiceStateStore from "SortedVoiceStateStore" /* 5855 */;
 
 require = fn;
 let closure_17 = async function _handleVoiceChannelPress(arg0) {
@@ -38,8 +38,8 @@ let closure_17 = async function _handleVoiceChannelPress(arg0) {
   })();
 };
 const View = fn(17).View;
-const NO_VOICE_STATES = fn(5854).NO_VOICE_STATES;
-const RedesignChannelListConstants = fn(6123);
+const NO_VOICE_STATES = fn(5855).NO_VOICE_STATES;
+const RedesignChannelListConstants = fn(6124);
 ({ CHANNEL_SUBTITLE_TEXT_VARIANT: closure_12, CHANNEL_MARGIN_VERTICAL } = RedesignChannelListConstants);
 const Constants = fn(1071);
 ({ AnalyticEvents: map1, Permissions: closure_14 } = Constants);

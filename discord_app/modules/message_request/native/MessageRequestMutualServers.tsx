@@ -1,14 +1,14 @@
 // === Module 19247: MessageRequestMutualServers ===
 
 // Module 19247 (MessageRequestMutualServers)
-import GuildIconDefault from "GuildIcon" /* 7052 */;
+import GuildIconDefault from "GuildIcon" /* 7053 */;
 import noop from "module_19" /* 19 */;
 
 const require = fn;
 const View = fn(17).View;
 const jsxProd = fn(21);
 ({ jsx: closure_4, jsxs: hasOwnProperty } = jsxProd);
-const createStyles = fn(5043);
+const createStyles = fn(5044);
 let closure_6 = createStyles.createStyles({ container: { flexDirection: "row", alignItems: "center", gap: 4 }, label: { flexShrink: 1 } });
 const size = fn(2);
 const result = size.fileFinishedImporting("modules/message_request/native/MessageRequestMutualServers.tsx");
@@ -17,7 +17,7 @@ export default function MessageRequestMutualServers(textVariant) {
   ({ onPress, iconSize } = textVariant);
   ({ userId, style } = textVariant);
   if (iconSize === undefined) {
-    iconSize = iconSize(7052).GuildIconSizes.XXSMALL_12;
+    iconSize = iconSize(7053).GuildIconSizes.XXSMALL_12;
   }
   let str = textVariant.textVariant;
   if (str === undefined) {
@@ -51,7 +51,7 @@ export default function MessageRequestMutualServers(textVariant) {
     combined = "" + formatResult + " \u00B7 " + suffix;
   }
   obj5.children = combined;
-  items1[1] = closure_4(iconSize(5634).Text, obj5);
+  items1[1] = closure_4(iconSize(5635).Text, obj5);
   obj3.children = items1;
   const tmp7Result = closure_5(View, obj3);
   let tmp11Result = tmp7Result;
@@ -59,7 +59,7 @@ export default function MessageRequestMutualServers(textVariant) {
     tmp11Result = tmp7Result;
     if (length > 0) {
       const obj6 = { accessibilityRole: "button", onPress, children: tmp7Result };
-      tmp11Result = closure_4(tmp4(6152).PressableOpacity, obj6);
+      tmp11Result = closure_4(tmp4(6153).PressableOpacity, obj6);
     }
   }
   return tmp11Result;

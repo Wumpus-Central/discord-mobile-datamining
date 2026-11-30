@@ -2,11 +2,11 @@
 
 // Module 11482 (conjureVoiceChannelPin)
 import DispatcherDefault from "Dispatcher" /* 572 */;
-import conjureProjectSockets from "conjureProjectSockets" /* 7673 */;
-import ChannelSettingsActionCreators from "ChannelSettingsActionCreators" /* 8112 */;
+import conjureProjectSockets from "conjureProjectSockets" /* 7674 */;
+import ChannelSettingsActionCreators from "ChannelSettingsActionCreators" /* 8113 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
-import ChannelStore from "ChannelStore" /* 4892 */;
-import PermissionStore from "PermissionStore" /* 4975 */;
+import ChannelStore from "ChannelStore" /* 4893 */;
+import PermissionStore from "PermissionStore" /* 4976 */;
 
 require = fn;
 function canPinVoiceChannel(arg0) {

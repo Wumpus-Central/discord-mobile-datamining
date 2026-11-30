@@ -2,9 +2,9 @@
 
 // Module 11519 (VoiceChannelAppActionCreators)
 import DispatcherDefault from "Dispatcher" /* 572 */;
-import leaveFrame from "leaveFrame" /* 7691 */;
+import leaveFrame from "leaveFrame" /* 7692 */;
 import voiceChannelAppSession from "voiceChannelAppSession" /* 11520 */;
-import FramesStore from "FramesStore" /* 6936 */;
+import FramesStore from "FramesStore" /* 6937 */;
 
 require = fn;
 const size = fn(2);

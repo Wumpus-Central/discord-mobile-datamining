@@ -2,12 +2,12 @@
 
 // Module 17534 (WishlistButtonCoachmark)
 import util from "util" /* 1112 */;
-import dismissible_content from "dismissible_content" /* 4876 */;
+import dismissible_content from "dismissible_content" /* 4877 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
-const ContentDismissActionType = fn(4889).ContentDismissActionType;
+const ContentDismissActionType = fn(4890).ContentDismissActionType;
 const size = fn(2);
 const result = size.fileFinishedImporting("modules/collectibles/native/WishlistButtonCoachmark.tsx");
 
@@ -29,7 +29,7 @@ export default function WishlistButtonCoachmark(anchorRef) {
   let obj = hasNeverWishlisted(11221);
   const tmp3 = _slicedToArray(hasNeverWishlisted(9562).useSelectedDismissibleContent(memo), 2);
   dependencyMap = tmp4;
-  const tmp5 = tmp3[0] === hasNeverWishlisted(4876).DismissibleContent.WISHLIST_MOBILE_NUX_PRODUCT_CARD_COACHMARK;
+  const tmp5 = tmp3[0] === hasNeverWishlisted(4877).DismissibleContent.WISHLIST_MOBILE_NUX_PRODUCT_CARD_COACHMARK;
   _slicedToArray = tmp5;
   const obj2 = hasNeverWishlisted(9562);
   registerDismiss = hasNeverWishlisted(17521).useCollectiblesCoachmarkScrollDismissContext().registerDismiss;

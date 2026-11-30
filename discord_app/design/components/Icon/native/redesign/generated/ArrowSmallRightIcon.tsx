@@ -2,7 +2,7 @@
 
 // Module 11430 (ArrowSmallRightIcon)
 import nativeDefault from "native" /* 575 */;
-import BaseIconImage from "BaseIconImage" /* 5729 */;
+import BaseIconImage from "BaseIconImage" /* 5730 */;
 import _mod11431 from "module_11431" /* 11431 */;
 import noop from "module_19" /* 19 */;
 

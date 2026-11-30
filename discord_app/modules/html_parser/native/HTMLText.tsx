@@ -1,8 +1,8 @@
 // === Module 9981: html_parser/HTMLText ===
 
 // Module 9981 (html_parser/HTMLText)
-import Text_Text from "Text/Text" /* 5634 */;
-import MaskedLinkUtils from "MaskedLinkUtils" /* 7812 */;
+import Text_Text from "Text/Text" /* 5635 */;
+import MaskedLinkUtils from "MaskedLinkUtils" /* 7813 */;
 import groupHTMLTextRuns from "groupHTMLTextRuns" /* 9983 */;
 import noop from "module_19" /* 19 */;
 
@@ -87,7 +87,7 @@ function RunGroup(arg0) {
   return tmp3;
 }
 const jsx = fn(21).jsx;
-const createStyles = fn(5043);
+const createStyles = fn(5044);
 let closure_4 = createStyles.createStyles({ italic: { fontStyle: "italic" }, underline: { textDecorationLine: "underline" } });
 const size = fn(2);
 const result = size.fileFinishedImporting("modules/html_parser/native/HTMLText.tsx");

@@ -2,10 +2,10 @@
 
 // Module 17816 (useLiveStageData)
 import applyDefault from "apply" /* 12 */;
-import StageChannelParticipants from "StageChannelParticipants" /* 6855 */;
+import StageChannelParticipants from "StageChannelParticipants" /* 6856 */;
 import noop from "module_19" /* 19 */;
-import StageChannelParticipantStore from "StageChannelParticipantStore" /* 6812 */;
-import ChannelStore from "ChannelStore" /* 4892 */;
+import StageChannelParticipantStore from "StageChannelParticipantStore" /* 6813 */;
+import ChannelStore from "ChannelStore" /* 4893 */;
 
 const require = globalThis.__r;
 

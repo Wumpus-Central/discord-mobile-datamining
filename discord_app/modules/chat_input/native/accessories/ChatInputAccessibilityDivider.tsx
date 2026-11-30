@@ -2,7 +2,7 @@
 
 // Module 13228 (ChatInputAccessibilityDivider)
 import util from "util" /* 1112 */;
-import PlatformUtils from "PlatformUtils" /* 1379 */;
+import PlatformUtils from "PlatformUtils" /* 1380 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;

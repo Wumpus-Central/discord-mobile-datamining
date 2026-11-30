@@ -1,7 +1,7 @@
 // === Module 19432: triggerIOSHaptic ===
 
 // Module 19432 (triggerIOSHaptic)
-import HapticUtils from "HapticUtils" /* 5259 */;
+import HapticUtils from "HapticUtils" /* 5260 */;
 import MorphablePanelConstants from "MorphablePanelConstants" /* 11793 */;
 import size from "module_2" /* 2 */;
 

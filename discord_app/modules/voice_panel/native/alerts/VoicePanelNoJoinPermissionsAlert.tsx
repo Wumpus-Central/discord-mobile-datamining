@@ -2,7 +2,7 @@
 
 // Module 19592 (VoicePanelNoJoinPermissionsAlert)
 import util from "util" /* 1112 */;
-import AlertModal from "AlertModal" /* 6052 */;
+import AlertModal from "AlertModal" /* 6053 */;
 import VoicePanelLockedIconDefault from "VoicePanelLockedIcon" /* 19593 */;
 import noop from "module_19" /* 19 */;
 

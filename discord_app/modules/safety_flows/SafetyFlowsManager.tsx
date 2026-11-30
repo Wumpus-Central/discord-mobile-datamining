@@ -2,7 +2,7 @@
 
 // Module 20415 (SafetyFlowsManager)
 import openSafetyFlow from "openSafetyFlow" /* 20416 */;
-import AutomaticLifecycleManager from "AutomaticLifecycleManager" /* 7475 */;
+import AutomaticLifecycleManager from "AutomaticLifecycleManager" /* 7476 */;
 
 require = fn;
 function handleConnectionOpenSupplemental() {

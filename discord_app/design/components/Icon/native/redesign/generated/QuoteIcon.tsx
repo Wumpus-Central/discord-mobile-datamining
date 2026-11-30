@@ -2,7 +2,7 @@
 
 // Module 14599 (QuoteIcon)
 import nativeDefault from "native" /* 575 */;
-import BaseIconImage from "BaseIconImage" /* 5729 */;
+import BaseIconImage from "BaseIconImage" /* 5730 */;
 import _mod14600 from "module_14600" /* 14600 */;
 import noop from "module_19" /* 19 */;
 

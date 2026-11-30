@@ -1,7 +1,7 @@
 // === Module 13345: useCanSeeEventsInChannelList ===
 
 // Module 13345 (useCanSeeEventsInChannelList)
-import useCanCreateAnEventDefault from "useCanCreateAnEvent" /* 8613 */;
+import useCanCreateAnEventDefault from "useCanCreateAnEvent" /* 8614 */;
 import useIsHubForGuildDefault from "useIsHubForGuild" /* 13346 */;
 import size from "module_2" /* 2 */;
 

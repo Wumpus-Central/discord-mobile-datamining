@@ -2,7 +2,7 @@
 
 // Module 9767 (StarOutlineIcon)
 import nativeDefault from "native" /* 575 */;
-import BaseIconImage from "BaseIconImage" /* 5729 */;
+import BaseIconImage from "BaseIconImage" /* 5730 */;
 import _mod9768 from "module_9768" /* 9768 */;
 import noop from "module_19" /* 19 */;
 

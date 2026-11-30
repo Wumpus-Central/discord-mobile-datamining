@@ -2,16 +2,16 @@
 
 // Module 15153 (StreamDrawingExperiment)
 import StreamDrawingChannel from "StreamDrawingChannel" /* 15152 */;
-import ChannelStore from "ChannelStore" /* 4892 */;
-import GuildStore from "GuildStore" /* 4914 */;
+import ChannelStore from "ChannelStore" /* 4893 */;
+import GuildStore from "GuildStore" /* 4915 */;
 
 const require = globalThis.__r;
 
 require = fn;
 const EMPTY_STRING_SNOWFLAKE_ID = fn(1071).EMPTY_STRING_SNOWFLAKE_ID;
-let ApexExperiment = fn(1451);
+let ApexExperiment = fn(1452);
 const apexExperiment = ApexExperiment.createApexExperiment({ name: "2026-11-stream-drawing", kind: "user", defaultConfig: { enabled: false }, variations: { 0: { enabled: false }, 1: { enabled: true } } });
-ApexExperiment = fn(1451);
+ApexExperiment = fn(1452);
 const apexExperiment1 = ApexExperiment.createApexExperiment({ name: "2026-11-stream-drawing-guild", kind: "guild", defaultConfig: { enabled: false }, variations: { 0: { enabled: false }, 1: { enabled: true } } });
 const size = fn(2);
 const result = size.fileFinishedImporting("modules/stream_drawing/StreamDrawingExperiment.tsx");

@@ -2,11 +2,11 @@
 
 // Module 18835 (ConjureClarificationEntityPicker)
 import util from "util" /* 1112 */;
-import _modDef4245 from "module_4245" /* 4245 */;
-import ActionSheetActionCreators from "ActionSheetActionCreators" /* 5257 */;
-import TableRowGroup from "TableRowGroup" /* 6140 */;
-import TableRow from "TableRow" /* 6144 */;
-import ConjureUtils from "ConjureUtils" /* 7602 */;
+import _modDef4246 from "module_4246" /* 4246 */;
+import ActionSheetActionCreators from "ActionSheetActionCreators" /* 5258 */;
+import TableRowGroup from "TableRowGroup" /* 6141 */;
+import TableRow from "TableRow" /* 6145 */;
+import ConjureUtils from "ConjureUtils" /* 7603 */;
 import ConjureServerPickerSheetDefault from "ConjureServerPickerSheet" /* 11466 */;
 import ChannelPickerActionSheetDefault from "ChannelPickerActionSheet" /* 11773 */;
 import ConjureGuildPickerSheetDefault from "ConjureGuildPickerSheet" /* 18553 */;
@@ -14,8 +14,8 @@ import ConjureClarification from "ConjureClarification" /* 18658 */;
 import useConjureProjectPickerOptionsDefault from "useConjureProjectPickerOptions" /* 18675 */;
 import ConjureClarificationProjectSheetDefault from "ConjureClarificationProjectSheet" /* 18836 */;
 import noop from "module_19" /* 19 */;
-import GuildChannelStore from "GuildChannelStore" /* 4973 */;
-import GuildStore from "GuildStore" /* 4914 */;
+import GuildChannelStore from "GuildChannelStore" /* 4974 */;
+import GuildStore from "GuildStore" /* 4915 */;
 
 require = fn;
 function ServerPicker(onChange) {
@@ -207,7 +207,7 @@ function GuildEntityPicker(value) {
                                     let obj = { content: null, key: null, stackingBehavior: "stack" };
                                     obj4.selectedChannel = found;
                                     const intl = util.intl;
-                                    obj4.noChannelOptionLabel = intl.string(_modDef4245["jtBVV+"]);
+                                    obj4.noChannelOptionLabel = intl.string(_modDef4246["jtBVV+"]);
                                     obj4.onSelect = function onSelect(stateFromStores1) {
                                       if (null == stateFromStores1) {
                                         items = [];

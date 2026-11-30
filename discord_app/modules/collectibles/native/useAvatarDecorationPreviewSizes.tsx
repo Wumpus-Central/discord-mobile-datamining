@@ -1,7 +1,7 @@
 // === Module 9417: useAvatarDecorationPreviewSizes ===
 
 // Module 9417 (useAvatarDecorationPreviewSizes)
-import useWindowDimensionsDefault from "useWindowDimensions" /* 1495 */;
+import useWindowDimensionsDefault from "useWindowDimensions" /* 1496 */;
 import AvatarDecorationSampleV2 from "AvatarDecorationSampleV2" /* 9418 */;
 import size from "module_2" /* 2 */;
 

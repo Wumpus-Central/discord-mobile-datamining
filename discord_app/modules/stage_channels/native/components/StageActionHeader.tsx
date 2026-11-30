@@ -3,23 +3,23 @@
 // Module 10546 (StageActionHeader)
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1112 */;
-import native from "native" /* 1186 */;
-import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1256 */;
-import useSafeAreaInsetsDefault from "useSafeAreaInsets" /* 1629 */;
-import _modDef4375 from "module_4375" /* 4375 */;
-import NavigatorConstants from "NavigatorConstants" /* 5597 */;
-import LinearGradientDefault from "LinearGradient" /* 5598 */;
-import Text_Text from "Text/Text" /* 5634 */;
-import useChannelNameDefault from "useChannelName" /* 5659 */;
-import AppAnalyticsUtils from "AppAnalyticsUtils" /* 6013 */;
-import ChannelRTCActionCreatorsDefault from "ChannelRTCActionCreators" /* 6129 */;
-import ModalActionCreatorsDefault from "ModalActionCreators" /* 6130 */;
-import StageChannelParticipants from "StageChannelParticipants" /* 6855 */;
-import StageChannelParticipantStoreHooks from "StageChannelParticipantStoreHooks" /* 6861 */;
-import StageChannelActionCreatorExtras from "StageChannelActionCreatorExtras" /* 7835 */;
-import _modDef8085 from "module_8085" /* 8085 */;
-import _modDef8107 from "module_8107" /* 8107 */;
-import PrivateChannelCallUtils from "PrivateChannelCallUtils" /* 8450 */;
+import native from "native" /* 1187 */;
+import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1257 */;
+import useSafeAreaInsetsDefault from "useSafeAreaInsets" /* 1630 */;
+import _modDef4376 from "module_4376" /* 4376 */;
+import NavigatorConstants from "NavigatorConstants" /* 5598 */;
+import LinearGradientDefault from "LinearGradient" /* 5599 */;
+import Text_Text from "Text/Text" /* 5635 */;
+import useChannelNameDefault from "useChannelName" /* 5660 */;
+import AppAnalyticsUtils from "AppAnalyticsUtils" /* 6014 */;
+import ChannelRTCActionCreatorsDefault from "ChannelRTCActionCreators" /* 6130 */;
+import ModalActionCreatorsDefault from "ModalActionCreators" /* 6131 */;
+import StageChannelParticipants from "StageChannelParticipants" /* 6856 */;
+import StageChannelParticipantStoreHooks from "StageChannelParticipantStoreHooks" /* 6862 */;
+import StageChannelActionCreatorExtras from "StageChannelActionCreatorExtras" /* 7836 */;
+import _modDef8086 from "module_8086" /* 8086 */;
+import _modDef8108 from "module_8108" /* 8108 */;
+import PrivateChannelCallUtils from "PrivateChannelCallUtils" /* 8451 */;
 import StatusBarDefault from "StatusBar" /* 10020 */;
 import StageMusicActionCreators from "StageMusicActionCreators" /* 10313 */;
 import ChannelCallNavigatorIconDefault from "ChannelCallNavigatorIcon" /* 10331 */;
@@ -30,11 +30,11 @@ import _modDef10549 from "module_10549" /* 10549 */;
 import useMyCurrentStageChannelRoleDefault from "useMyCurrentStageChannelRole" /* 10552 */;
 import ChannelCallHeaderButtons from "ChannelCallHeaderButtons" /* 10553 */;
 import noop from "module_19" /* 19 */;
-import ChannelRTCStore from "ChannelRTCStore" /* 6933 */;
-import ChannelStore from "ChannelStore" /* 4892 */;
-import GuildReadStateStore from "GuildReadStateStore" /* 6976 */;
-import GuildStore from "GuildStore" /* 4914 */;
-import StageInstanceStore from "StageInstanceStore" /* 4897 */;
+import ChannelRTCStore from "ChannelRTCStore" /* 6934 */;
+import ChannelStore from "ChannelStore" /* 4893 */;
+import GuildReadStateStore from "GuildReadStateStore" /* 6977 */;
+import GuildStore from "GuildStore" /* 4915 */;
+import StageInstanceStore from "StageInstanceStore" /* 4898 */;
 import StageMusicStore from "StageMusicStore" /* 10297 */;
 
 require = fn;
@@ -59,7 +59,7 @@ function HideStageChannelCallIcon(channel) {
     const participant = ChannelRTCActionCreatorsDefault.selectParticipant(channel.id, null);
   };
   obj2.containerStyle = tmp.iconBackground;
-  obj2.children = closure_13(channel(1186).MaskedBadge, { value: stateFromStores, maskStyle: {} });
+  obj2.children = closure_13(channel(1187).MaskedBadge, { value: stateFromStores, maskStyle: {} });
   return closure_13(ChannelCallNavigatorIconDefault, obj2);
 }
 function StageParticipantCounts(channelId) {
@@ -68,9 +68,9 @@ function StageParticipantCounts(channelId) {
   const actualStageSpeakerCount = StageChannelParticipantStoreHooks.useActualStageSpeakerCount(channelId);
   const stageParticipantsCount = StageChannelParticipantStoreHooks.useStageParticipantsCount(channelId, StageChannelParticipants.StageChannelParticipantNamedIndex.AUDIENCE);
   const intl = util.intl;
-  const obj3 = { style: tmp.counts, pointerEvents: "none", accessible: true, accessibilityLabel: intl.formatToPlainString(_modDef4375.TdMGe4, { speakerCount: actualStageSpeakerCount, audienceCount: stageParticipantsCount }), children: null };
-  items = [state(native.Icon, { source: _modDef8085, size: native.Icon.Sizes.SMALL, style: tmp.icon }), state(Text_Text.Text, { variant: "body-xs/normal", children: actualStageSpeakerCount }), , ];
-  const obj4 = { source: _modDef8085, size: native.Icon.Sizes.SMALL, style: tmp.icon };
+  const obj3 = { style: tmp.counts, pointerEvents: "none", accessible: true, accessibilityLabel: intl.formatToPlainString(_modDef4376.TdMGe4, { speakerCount: actualStageSpeakerCount, audienceCount: stageParticipantsCount }), children: null };
+  items = [state(native.Icon, { source: _modDef8086, size: native.Icon.Sizes.SMALL, style: tmp.icon }), state(Text_Text.Text, { variant: "body-xs/normal", children: actualStageSpeakerCount }), , ];
+  const obj4 = { source: _modDef8086, size: native.Icon.Sizes.SMALL, style: tmp.icon };
   items[2] = state(native.Icon, { source: _modDef10548, size: native.Icon.Sizes.SMALL, style: tmp.icon });
   items[3] = state(Text_Text.Text, { variant: "body-xs/normal", children: stageParticipantsCount });
   obj3.children = items;
@@ -311,10 +311,10 @@ const Constants = fn(1071);
 const jsxProd = fn(21);
 ({ jsx: map1, jsxs: closure_14 } = jsxProd);
 let items = [nativeDefault.unsafe_rawColors.TRANSPARENT, nativeDefault.unsafe_rawColors.BLACK];
-let createStyles = fn(5043);
+let createStyles = fn(5044);
 let obj = { content: { marginStart: nativeDefault.space.PX_12, flex: 1, flexDirection: "row", alignItems: "center", alignSelf: "stretch" }, leftTitleContainer: { flex: 1, minWidth: 0, alignSelf: "stretch", justifyContent: "center", overflow: "hidden" }, iconBackground: null, settingsButton: null, stageInfo: null, stageInfoTopic: null, counts: null, icon: null };
 let obj4 = { backgroundColor: null };
-const ColorUtils = fn(5040);
+const ColorUtils = fn(5041);
 obj4.backgroundColor = ColorUtils.hexWithOpacity(nativeDefault.unsafe_rawColors.WHITE, 0.1);
 obj.iconBackground = obj4;
 let obj3 = { marginStart: nativeDefault.space.PX_12, flex: 1, flexDirection: "row", alignItems: "center", alignSelf: "stretch" };
@@ -327,7 +327,7 @@ obj.counts = { flexDirection: "row", alignItems: "center", flexShrink: 0, margin
 let obj8 = { flexDirection: "row", alignItems: "center", flexShrink: 0, marginEnd: nativeDefault.space.PX_8 };
 obj.icon = { marginStart: nativeDefault.space.PX_8, marginEnd: nativeDefault.space.PX_4, tintColor: nativeDefault.colors.TEXT_SUBTLE };
 const value = createStyles.createStyles(obj);
-createStyles = fn(5043);
+createStyles = fn(5044);
 let closure_17 = createStyles.createStyles((arg0, arg1) => {
   const space = nativeDefault.space;
   if (arg0) {

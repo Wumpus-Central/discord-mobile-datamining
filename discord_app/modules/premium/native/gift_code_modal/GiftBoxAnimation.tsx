@@ -2,15 +2,15 @@
 
 // Module 11957 (GiftBoxAnimation)
 import initialize from "initialize" /* 504 */;
-import LottieAnimationViewDefault from "LottieAnimationView" /* 5628 */;
-import _mod5836 from "module_5836" /* 5836 */;
+import LottieAnimationViewDefault from "LottieAnimationView" /* 5629 */;
+import _mod5837 from "module_5837" /* 5837 */;
 import noop from "module_19" /* 19 */;
-import AccessibilityStore from "AccessibilityStore" /* 5044 */;
+import AccessibilityStore from "AccessibilityStore" /* 5045 */;
 
 const require = globalThis.__r;
 
 require = fn;
-const PremiumGiftStyles = fn(1389).PremiumGiftStyles;
+const PremiumGiftStyles = fn(1390).PremiumGiftStyles;
 const jsx = fn(21).jsx;
 const size = fn(2);
 const result = size.fileFinishedImporting("modules/premium/native/gift_code_modal/GiftBoxAnimation.tsx");
@@ -22,7 +22,7 @@ export default function GiftBoxAnimation(giftStyle) {
   if (null == giftStyle) {
     return null;
   } else {
-    const match = _mod5836.match(giftStyle);
+    const match = _mod5837.match(giftStyle);
     const withResult = match.with(PremiumGiftStyles.SNOWGLOBE, () => require("module_11958"));
     const withResult1 = match.with(PremiumGiftStyles.SNOWGLOBE, () => require("module_11958")).with(PremiumGiftStyles.BOX, () => require("module_11959"));
     const withResult2 = match.with(PremiumGiftStyles.SNOWGLOBE, () => require("module_11958")).with(PremiumGiftStyles.BOX, () => require("module_11959")).with(PremiumGiftStyles.CUP, () => require("module_11960"));

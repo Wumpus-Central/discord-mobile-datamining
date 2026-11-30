@@ -2,10 +2,10 @@
 
 // Module 16130 (useNameplateSections)
 import util from "util" /* 1112 */;
-import CollectiblesUtils from "CollectiblesUtils" /* 6323 */;
+import CollectiblesUtils from "CollectiblesUtils" /* 6324 */;
 import _slicedToArray from "module_32" /* 32 */;
-import CollectiblesCategoryStore from "CollectiblesCategoryStore" /* 6311 */;
-import CollectiblesPurchaseStore from "CollectiblesPurchaseStore" /* 6329 */;
+import CollectiblesCategoryStore from "CollectiblesCategoryStore" /* 6312 */;
+import CollectiblesPurchaseStore from "CollectiblesPurchaseStore" /* 6330 */;
 
 require = fn;
 const useMemo = fn(19).useMemo;

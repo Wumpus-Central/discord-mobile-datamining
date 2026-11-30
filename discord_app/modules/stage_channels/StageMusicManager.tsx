@@ -1,15 +1,15 @@
 // === Module 10299: StageMusicManager ===
 
 // Module 10299 (StageMusicManager)
-import StageChannelParticipants from "StageChannelParticipants" /* 6855 */;
-import ChannelStore from "ChannelStore" /* 4892 */;
-import MediaEngineStore from "MediaEngineStore" /* 2132 */;
-import SelectedChannelStore from "SelectedChannelStore" /* 4946 */;
-import VoiceStateStore from "VoiceStateStore" /* 5691 */;
-import StageChannelParticipantStore from "StageChannelParticipantStore" /* 6812 */;
-import StageInstanceStore from "StageInstanceStore" /* 4897 */;
+import StageChannelParticipants from "StageChannelParticipants" /* 6856 */;
+import ChannelStore from "ChannelStore" /* 4893 */;
+import MediaEngineStore from "MediaEngineStore" /* 2133 */;
+import SelectedChannelStore from "SelectedChannelStore" /* 4947 */;
+import VoiceStateStore from "VoiceStateStore" /* 5692 */;
+import StageChannelParticipantStore from "StageChannelParticipantStore" /* 6813 */;
+import StageInstanceStore from "StageInstanceStore" /* 4898 */;
 import StageMusicStore from "StageMusicStore" /* 10297 */;
-import AutomaticLifecycleManager from "AutomaticLifecycleManager" /* 7475 */;
+import AutomaticLifecycleManager from "AutomaticLifecycleManager" /* 7476 */;
 
 const require = globalThis.__r;
 

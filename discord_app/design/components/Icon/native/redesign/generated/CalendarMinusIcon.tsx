@@ -2,7 +2,7 @@
 
 // Module 18962 (CalendarMinusIcon)
 import nativeDefault from "native" /* 575 */;
-import BaseIconImage from "BaseIconImage" /* 5729 */;
+import BaseIconImage from "BaseIconImage" /* 5730 */;
 import _mod18963 from "module_18963" /* 18963 */;
 import noop from "module_19" /* 19 */;
 

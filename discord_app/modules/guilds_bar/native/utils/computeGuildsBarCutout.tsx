@@ -2,7 +2,7 @@
 
 // Module 18102 (computeGuildsBarCutout)
 import _mod17 from "module_17" /* 17 */;
-import native from "native" /* 1186 */;
+import native from "native" /* 1187 */;
 import ClipView from "ClipView" /* 9421 */;
 import GuildsBarConstants from "GuildsBarConstants" /* 18086 */;
 import size from "module_2" /* 2 */;

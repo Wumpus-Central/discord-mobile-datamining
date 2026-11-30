@@ -2,7 +2,7 @@
 
 // Module 14469 (useRecommendedCollectiblesSections)
 import _mod19 from "module_19" /* 19 */;
-import useInitialValueDefault from "useInitialValue" /* 5622 */;
+import useInitialValueDefault from "useInitialValue" /* 5623 */;
 import CollectiblesRecommendationStore from "CollectiblesRecommendationStore" /* 14470 */;
 import size from "module_2" /* 2 */;
 

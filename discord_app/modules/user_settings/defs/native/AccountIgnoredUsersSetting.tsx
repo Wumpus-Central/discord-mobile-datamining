@@ -3,12 +3,12 @@
 // Module 16319 (AccountIgnoredUsersSetting)
 import initialize from "initialize" /* 504 */;
 import util from "util" /* 1112 */;
-import RelationshipStore from "RelationshipStore" /* 4985 */;
+import RelationshipStore from "RelationshipStore" /* 4986 */;
 
 require = fn;
 const SettingBuilders = fn(11972);
 const route = SettingBuilders.createRoute({
-  IconComponent: fn(7288).EyeSlashIcon,
+  IconComponent: fn(7289).EyeSlashIcon,
   useTitle() {
     const intl = util.intl;
     return intl.string(util.t["93ZDWE"]);

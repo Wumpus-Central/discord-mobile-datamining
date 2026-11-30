@@ -2,7 +2,7 @@
 
 // Module 14922 (getActivityPlatform)
 import Constants from "Constants" /* 1071 */;
-import PlatformsDefault from "Platforms" /* 6178 */;
+import PlatformsDefault from "Platforms" /* 6179 */;
 import isCrunchyrollActivityDefault from "isCrunchyrollActivity" /* 8761 */;
 import isListeningOnSpotifyDefault from "isListeningOnSpotify" /* 11379 */;
 import isOnXboxDefault from "isOnXbox" /* 14908 */;

@@ -5,35 +5,35 @@ import SnowflakeUtilsDefault from "SnowflakeUtils" /* 11 */;
 import nativeDefault from "native" /* 575 */;
 import utils_ColorUtils from "utils/ColorUtils" /* 1089 */;
 import util from "util" /* 1112 */;
-import AvatarUtilsDefault from "AvatarUtils" /* 1413 */;
-import getDevicePixelRatioDefault from "getDevicePixelRatio" /* 2023 */;
-import GuildRoleUtils from "GuildRoleUtils" /* 4953 */;
-import RoleIconUtils from "RoleIconUtils" /* 7537 */;
-import RowGeneratorStyleSheet from "RowGeneratorStyleSheet" /* 8228 */;
+import AvatarUtilsDefault from "AvatarUtils" /* 1414 */;
+import getDevicePixelRatioDefault from "getDevicePixelRatio" /* 2024 */;
+import GuildRoleUtils from "GuildRoleUtils" /* 4954 */;
+import RoleIconUtils from "RoleIconUtils" /* 7538 */;
+import RowGeneratorStyleSheet from "RowGeneratorStyleSheet" /* 8229 */;
 import getEmbedThemeColorsDefault from "getEmbedThemeColors" /* 12394 */;
 import _slicedToArray from "module_32" /* 32 */;
-import LocaleStore from "LocaleStore" /* 2189 */;
+import LocaleStore from "LocaleStore" /* 2190 */;
 
 require = fn;
 const CodedLinkExtendedType = fn(12944).CodedLinkExtendedType;
 const GuildFeatures = fn(1071).GuildFeatures;
-const InviteTypes = fn(5776).InviteTypes;
+const InviteTypes = fn(5777).InviteTypes;
 const size = fn(2);
 let result = size.fileFinishedImporting("modules/messages/native/renderer/row_data/embeds/coded_links/invite/GuildProfileInvite.tsx");
 
 export function createGuildProfileInvite(invite, theme) {
   const tmp3 = getEmbedThemeColorsDefault(theme);
-  const guildProfileFromInvite = id(7012).buildGuildProfileFromInvite(invite);
-  let obj = id(7012);
-  let obj2 = id(5050);
+  const guildProfileFromInvite = id(7013).buildGuildProfileFromInvite(invite);
+  let obj = id(7013);
+  let obj2 = id(5051);
   const unsafe_rawColors = nativeDefault.unsafe_rawColors;
   let fromGuildProfileResult = null;
-  const isThemeDarkResult = id(5050).isThemeDark(theme);
+  const isThemeDarkResult = id(5051).isThemeDark(theme);
   if (null != guildProfileFromInvite) {
-    fromGuildProfileResult = tmp4(4906).fromGuildProfile(guildProfileFromInvite);
-    const tmp4Result = tmp4(4906);
+    fromGuildProfileResult = tmp4(4907).fromGuildProfile(guildProfileFromInvite);
+    const tmp4Result = tmp4(4907);
   }
-  const tmp7 = id(5050).isThemeDark(theme) ? unsafe_rawColors.PRIMARY_660 : unsafe_rawColors.PRIMARY_160;
+  const tmp7 = id(5051).isThemeDark(theme) ? unsafe_rawColors.PRIMARY_660 : unsafe_rawColors.PRIMARY_160;
   let profilePrimaryColor = id(8731).getProfilePrimaryColor(guildProfileFromInvite);
   const tmp4Result10 = id(8731);
   if (profilePrimaryColor == null) {
@@ -72,8 +72,8 @@ export function createGuildProfileInvite(invite, theme) {
     if (str == null) {
       str = "";
     }
-    const acronym = tmp4(2154).getAcronym(str);
-    const tmp4Result12 = tmp4(2154);
+    const acronym = tmp4(2155).getAcronym(str);
+    const tmp4Result12 = tmp4(2155);
   }
   let hasItem;
   if (fromGuildProfileResult != null) {
@@ -168,7 +168,7 @@ export function createGuildProfileInvite(invite, theme) {
   }
   let formatToPlainStringResult2;
   if (null != guildProfileFromInvite) {
-    const tmp4Result15 = tmp4(5778);
+    const tmp4Result15 = tmp4(5779);
     const establishedDate = tmp4Result15.getEstablishedDate(SnowflakeUtilsDefault.extractTimestamp(guildProfileFromInvite.id), LocaleStore.locale);
     const intl8 = tmp4(1112).intl;
     let obj7 = { createdAtDate: establishedDate };
@@ -182,7 +182,7 @@ export function createGuildProfileInvite(invite, theme) {
         id = invite.guild.id;
         items = [];
         HermesBuiltin.arraySpread(invite.roles, 0);
-        const sorted = items.sort(tmp4(4953).sortInviteRoles);
+        const sorted = items.sort(tmp4(4954).sortInviteRoles);
         mapped = sorted.map((color) => {
           const result = GuildRoleUtils.inviteRoleToDisplayData(id, color);
           const roleIconData = RoleIconUtils.getRoleIconData(result, 16);
@@ -248,9 +248,9 @@ export function createGuildProfileInvite(invite, theme) {
   obj9.type = GUILD;
   obj9.inviteSplash = tmp20;
   const tmp10 = _slicedToArray(id(8729).getBackgroundForProfile(theme, profilePrimaryColor), 2);
-  obj9.bannerColor = id(8228).processColorOrThrow(tmp11);
-  const tmp4Result16 = id(8228);
-  obj9.bannerColorSecondary = id(8228).processColorOrThrow(tmp12);
+  obj9.bannerColor = id(8229).processColorOrThrow(tmp11);
+  const tmp4Result16 = id(8229);
+  obj9.bannerColorSecondary = id(8229).processColorOrThrow(tmp12);
   if (found == null) {
     found = [];
   }

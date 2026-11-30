@@ -3,11 +3,11 @@
 // Module 19347 (useMainViewTooltipActionSheetEligibilityMap)
 import initialize from "initialize" /* 504 */;
 import DurationsDefault from "Durations" /* 1088 */;
-import MetaQuestUtils from "MetaQuestUtils" /* 1626 */;
-import dismissible_content from "dismissible_content" /* 4876 */;
-import DismissibleContentUnsafeUtils from "DismissibleContentUnsafeUtils" /* 5075 */;
-import useGetOrFetchApplications from "useGetOrFetchApplications" /* 7515 */;
-import useAuthorizedAppsToken from "useAuthorizedAppsToken" /* 7516 */;
+import MetaQuestUtils from "MetaQuestUtils" /* 1627 */;
+import dismissible_content from "dismissible_content" /* 4877 */;
+import DismissibleContentUnsafeUtils from "DismissibleContentUnsafeUtils" /* 5076 */;
+import useGetOrFetchApplications from "useGetOrFetchApplications" /* 7516 */;
+import useAuthorizedAppsToken from "useAuthorizedAppsToken" /* 7517 */;
 import usePremiumTrialOffer from "usePremiumTrialOffer" /* 9137 */;
 import hooks_usePremiumDiscountOffer from "hooks/usePremiumDiscountOffer" /* 9160 */;
 import MarketingSurfaceType from "MarketingSurfaceType" /* 9167 */;
@@ -28,16 +28,16 @@ import useNitroFileUploadMarketingEligible from "useNitroFileUploadMarketingElig
 import useLaunchAccountLinkingCampaignDefault from "useLaunchAccountLinkingCampaign" /* 19353 */;
 import useHexagonCampaignExpirySheetEligibility from "useHexagonCampaignExpirySheetEligibility" /* 19354 */;
 import _slicedToArray from "module_32" /* 32 */;
-import ApexExperimentStore from "ApexExperimentStore" /* 1246 */;
+import ApexExperimentStore from "ApexExperimentStore" /* 1247 */;
 import ReferralTrialStore from "ReferralTrialStore" /* 9142 */;
 import GooglePlayPriceChangeStore from "GooglePlayPriceChangeStore" /* 19307 */;
 import PromotionsStore from "PromotionsStore" /* 9163 */;
-import UserSettingsProtoStore from "UserSettingsProtoStore" /* 1231 */;
-import UserRequiredActionStore from "UserRequiredActionStore" /* 4886 */;
+import UserSettingsProtoStore from "UserSettingsProtoStore" /* 1232 */;
+import UserRequiredActionStore from "UserRequiredActionStore" /* 4887 */;
 
 require = fn;
-let closure_10 = fn(7513).ApplicationAccountLinkingConstants;
-const PremiumConstants = fn(1389);
+let closure_10 = fn(7514).ApplicationAccountLinkingConstants;
+const PremiumConstants = fn(1390);
 ({ PREMIUM_TIER_0_LIKELIHOOD_TRIAL_ID, PREMIUM_TIER_2_HFU_TWO_WEEK_TRIAL_ID, PREMIUM_TIER_2_LIKELIHOOD_TRIAL_ID, PREMIUM_TIER_2_REACTIVATION_TRIAL_ID } = PremiumConstants);
 const UserSettingsTypes = fn(1081).UserSettingsTypes;
 const MainViewTooltipActionSheets = "MainViewTooltipActionSheets";

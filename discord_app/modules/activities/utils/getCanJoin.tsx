@@ -1,8 +1,8 @@
 // === Module 12286: getCanJoin ===
 
 // Module 12286 (getCanJoin)
-import PlatformUtils from "PlatformUtils" /* 1379 */;
-import hasFlagDefault from "hasFlag" /* 8402 */;
+import PlatformUtils from "PlatformUtils" /* 1380 */;
+import hasFlagDefault from "hasFlag" /* 8403 */;
 import isInviteActiveDefault from "isInviteActive" /* 12287 */;
 import getPartySize from "getPartySize" /* 12289 */;
 import isPartyFull from "isPartyFull" /* 12291 */;

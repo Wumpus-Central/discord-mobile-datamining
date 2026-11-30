@@ -2,7 +2,7 @@
 
 // Module 19456 (FramePanelHeader)
 import initialize from "initialize" /* 504 */;
-import useGetOrFetchApplicationsDefault from "useGetOrFetchApplications" /* 7515 */;
+import useGetOrFetchApplicationsDefault from "useGetOrFetchApplications" /* 7516 */;
 import ActivityPanelHeader from "ActivityPanelHeader" /* 19434 */;
 import InviteActivityButtonDefault from "InviteActivityButton" /* 19436 */;
 import MinimizeActivityButtonDefault from "MinimizeActivityButton" /* 19440 */;
@@ -11,7 +11,7 @@ import FramePanelStateContextDefault from "FramePanelStateContext" /* 19449 */;
 import panel_LeaveActivityButtonDefault from "panel/LeaveActivityButton" /* 19457 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
-import FramesStore from "FramesStore" /* 6936 */;
+import FramesStore from "FramesStore" /* 6937 */;
 
 require = fn;
 function FramePanelHeaderContentInner(arg0) {
@@ -61,7 +61,7 @@ function FramePanelHeaderContentInner(arg0) {
   return React5(ActivityPanelHeader.BaseActivityPanelContent, obj3);
 }
 const View = fn(17).View;
-const asLaunched = fn(6937).asLaunched;
+const asLaunched = fn(6938).asLaunched;
 const jsxProd = fn(21);
 ({ jsx: metroImportDefault, jsxs: closure_8 } = jsxProd);
 let closure_10 = noop.memo(function FramePanelHeaderContent(arg0) {

@@ -2,16 +2,16 @@
 
 // Module 11347 (LockedRecipientField)
 import nativeDefault from "native" /* 575 */;
-import native from "native" /* 1186 */;
-import UserUtilsDefault from "UserUtils" /* 5099 */;
-import Text_Text from "Text/Text" /* 5634 */;
+import native from "native" /* 1187 */;
+import UserUtilsDefault from "UserUtils" /* 5100 */;
+import Text_Text from "Text/Text" /* 5635 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
 const View = fn(17).View;
 const jsxProd = fn(21);
 ({ jsx: closure_4, jsxs: hasOwnProperty } = jsxProd);
-const createStyles = fn(5043);
+const createStyles = fn(5044);
 let obj2 = { container: { flexDirection: "row", alignItems: "center", marginLeft: nativeDefault.space.PX_16 }, avatar: null };
 let obj3 = { flexDirection: "row", alignItems: "center", marginLeft: nativeDefault.space.PX_16 };
 obj2.avatar = { marginEnd: nativeDefault.space.PX_8 };

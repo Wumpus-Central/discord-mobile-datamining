@@ -1,7 +1,7 @@
 // === Module 18485: useConjurePublishReview ===
 
 // Module 18485 (useConjurePublishReview)
-import ChannelPermissionsUtils from "ChannelPermissionsUtils" /* 8527 */;
+import ChannelPermissionsUtils from "ChannelPermissionsUtils" /* 8528 */;
 import conjurePublishReview from "conjurePublishReview" /* 18479 */;
 import useConjureAppIdentityDraftDefault from "useConjureAppIdentityDraft" /* 18486 */;
 import useConjurePreviewDevicePermissionsDefault from "useConjurePreviewDevicePermissions" /* 18489 */;
@@ -9,19 +9,19 @@ import useConjurePublishRemixDefault from "useConjurePublishRemix" /* 18490 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
-import GuildStore from "GuildStore" /* 4914 */;
-import PermissionStore from "PermissionStore" /* 4975 */;
-import UserStore from "UserStore" /* 1387 */;
-import ConjurePublishStatusStore from "ConjurePublishStatusStore" /* 7706 */;
+import GuildStore from "GuildStore" /* 4915 */;
+import PermissionStore from "PermissionStore" /* 4976 */;
+import UserStore from "UserStore" /* 1388 */;
+import ConjurePublishStatusStore from "ConjurePublishStatusStore" /* 7707 */;
 
 const require = globalThis.__r;
 
 const useConjureViewPlacementDefault = tmp(18496);
 require = fn;
-let isProjectOwner = fn(6934).isProjectOwner;
+let isProjectOwner = fn(6935).isProjectOwner;
 const Constants = fn(1071);
 ({ ChannelTypes: closure_11, Permissions: closure_12 } = Constants);
-let items = ["app_channel", fn(6935).ConjureSupportedSurface.ACTIVITY, fn(6935).ConjureSupportedSurface.VOICE_CHANNEL];
+let items = ["app_channel", fn(6936).ConjureSupportedSurface.ACTIVITY, fn(6936).ConjureSupportedSurface.VOICE_CHANNEL];
 const set = new Set(items);
 const size = fn(2);
 let result = size.fileFinishedImporting("modules/conjure/publish/useConjurePublishReview.tsx");

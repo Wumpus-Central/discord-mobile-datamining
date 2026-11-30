@@ -2,7 +2,7 @@
 
 // Module 10614 (PrivateChannelIntegrationSystemMessageUtils)
 import util from "util" /* 1112 */;
-import HelpdeskUtilsDefault from "HelpdeskUtils" /* 2188 */;
+import HelpdeskUtilsDefault from "HelpdeskUtils" /* 2189 */;
 import Constants from "Constants" /* 1071 */;
 import size from "module_2" /* 2 */;
 

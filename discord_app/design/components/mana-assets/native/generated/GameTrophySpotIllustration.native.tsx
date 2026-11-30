@@ -1,7 +1,7 @@
 // === Module 16675: GameTrophySpotIllustration ===
 
 // Module 16675 (GameTrophySpotIllustration)
-import assetHelpers from "assetHelpers" /* 7261 */;
+import assetHelpers from "assetHelpers" /* 7262 */;
 import _modDef16676 from "module_16676" /* 16676 */;
 import _modDef16677 from "module_16677" /* 16677 */;
 import _modDef16678 from "module_16678" /* 16678 */;

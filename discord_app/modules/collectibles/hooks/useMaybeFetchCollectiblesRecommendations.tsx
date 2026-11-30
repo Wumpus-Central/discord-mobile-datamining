@@ -3,7 +3,7 @@
 // Module 16063 (useMaybeFetchCollectiblesRecommendations)
 import _mod19 from "module_19" /* 19 */;
 import CollectiblesRecommendationActionCreators from "CollectiblesRecommendationActionCreators" /* 16064 */;
-import UserStore from "UserStore" /* 1387 */;
+import UserStore from "UserStore" /* 1388 */;
 import CollectiblesRecommendationStore from "CollectiblesRecommendationStore" /* 14470 */;
 import size from "module_2" /* 2 */;
 

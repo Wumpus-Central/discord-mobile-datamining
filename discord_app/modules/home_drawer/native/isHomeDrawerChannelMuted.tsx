@@ -2,11 +2,11 @@
 
 // Module 18119 (isHomeDrawerChannelMuted)
 import initialize from "initialize" /* 504 */;
-import JoinedThreadsStore from "JoinedThreadsStore" /* 4977 */;
-import UserGuildSettingsStore from "UserGuildSettingsStore" /* 6167 */;
+import JoinedThreadsStore from "JoinedThreadsStore" /* 4978 */;
+import UserGuildSettingsStore from "UserGuildSettingsStore" /* 6168 */;
 
 require = fn;
-const isThread = fn(4896).isThread;
+const isThread = fn(4897).isThread;
 const size = fn(2);
 let result = size.fileFinishedImporting("modules/home_drawer/native/isHomeDrawerChannelMuted.tsx");
 

@@ -1,10 +1,10 @@
-// === Module 8146: IosImageTypesManager ===
+// === Module 8147: IosImageTypesManager ===
 
-// Module 8146 (IosImageTypesManager)
+// Module 8147 (IosImageTypesManager)
 import LoggerDefault from "Logger" /* 3 */;
-import NativeMediaManagerModuleDefault from "NativeMediaManagerModule" /* 1443 */;
+import NativeMediaManagerModuleDefault from "NativeMediaManagerModule" /* 1444 */;
 import _slicedToArray from "module_32" /* 32 */;
-import LifecycleManager from "LifecycleManager" /* 2122 */;
+import LifecycleManager from "LifecycleManager" /* 2123 */;
 
 const logger = new LoggerDefault("IosImageTypesManager");
 let closure_4 = null;

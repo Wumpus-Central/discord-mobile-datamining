@@ -1,22 +1,22 @@
-// === Module 6801: ChannelUtils ===
+// === Module 6802: ChannelUtils ===
 
-// Module 6801 (ChannelUtils)
+// Module 6802 (ChannelUtils)
 import SnowflakeUtilsDefault from "SnowflakeUtils" /* 11 */;
 import BigFlagUtilsAll from "BigFlagUtils" /* 1083 */;
 import util from "util" /* 1112 */;
-import PremiumConstants from "PremiumConstants" /* 1389 */;
-import Server from "Server" /* 2118 */;
-import PermissionUtilsAll from "PermissionUtils" /* 4980 */;
-import UserUtilsDefault from "UserUtils" /* 5099 */;
-import ChannelListUtils from "ChannelListUtils" /* 6802 */;
-import useAudienceRequestToSpeakState from "useAudienceRequestToSpeakState" /* 6803 */;
-import sanitizeGuildTextChannelNameDefault from "sanitizeGuildTextChannelName" /* 6808 */;
-import ChannelRecord from "ChannelRecord" /* 4896 */;
-import ChannelStore from "ChannelStore" /* 4892 */;
-import GuildChannelStore from "GuildChannelStore" /* 4973 */;
-import PermissionStore from "PermissionStore" /* 4975 */;
-import SelectedChannelStore from "SelectedChannelStore" /* 4946 */;
-import SortedVoiceStateStore from "SortedVoiceStateStore" /* 5854 */;
+import PremiumConstants from "PremiumConstants" /* 1390 */;
+import Server from "Server" /* 2119 */;
+import PermissionUtilsAll from "PermissionUtils" /* 4981 */;
+import UserUtilsDefault from "UserUtils" /* 5100 */;
+import ChannelListUtils from "ChannelListUtils" /* 6803 */;
+import useAudienceRequestToSpeakState from "useAudienceRequestToSpeakState" /* 6804 */;
+import sanitizeGuildTextChannelNameDefault from "sanitizeGuildTextChannelName" /* 6809 */;
+import ChannelRecord from "ChannelRecord" /* 4897 */;
+import ChannelStore from "ChannelStore" /* 4893 */;
+import GuildChannelStore from "GuildChannelStore" /* 4974 */;
+import PermissionStore from "PermissionStore" /* 4976 */;
+import SelectedChannelStore from "SelectedChannelStore" /* 4947 */;
+import SortedVoiceStateStore from "SortedVoiceStateStore" /* 5855 */;
 import Constants from "Constants" /* 1071 */;
 import size from "module_2" /* 2 */;
 

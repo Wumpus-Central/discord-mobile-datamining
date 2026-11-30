@@ -2,7 +2,7 @@
 
 // Module 17217 (StaffBadgeIcon)
 import nativeDefault from "native" /* 575 */;
-import BaseIconImage from "BaseIconImage" /* 5729 */;
+import BaseIconImage from "BaseIconImage" /* 5730 */;
 import _mod17218 from "module_17218" /* 17218 */;
 import noop from "module_19" /* 19 */;
 

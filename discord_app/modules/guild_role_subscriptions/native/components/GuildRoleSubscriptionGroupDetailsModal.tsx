@@ -3,9 +3,9 @@
 // Module 20285 (GuildRoleSubscriptionGroupDetailsModal)
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1112 */;
-import Text_Text from "Text/Text" /* 5634 */;
-import TableRowGroup from "TableRowGroup" /* 6140 */;
-import TextArea from "TextArea" /* 7440 */;
+import Text_Text from "Text/Text" /* 5635 */;
+import TableRowGroup from "TableRowGroup" /* 6141 */;
+import TextArea from "TextArea" /* 7441 */;
 import FormSeparatorDefault from "FormSeparator" /* 16843 */;
 import RoleSubscriptionSettingsDisabledContext from "RoleSubscriptionSettingsDisabledContext" /* 20282 */;
 import FormStylesDefault from "FormStyles" /* 20287 */;
@@ -60,7 +60,7 @@ const GuildRoleSubscriptionsConstants = fn(16831);
 const UPLOAD_BANNER_SIZE = fn(1071).UPLOAD_BANNER_SIZE;
 const jsxProd = fn(21);
 ({ jsx: closure_9, jsxs: closure_10 } = jsxProd);
-const createStyles = fn(5043);
+const createStyles = fn(5044);
 let obj2 = { coverPhoto: { height: 114, width: "100%" }, coverDescription: { marginTop: nativeDefault.space.PX_16 } };
 let closure_11 = createStyles.createStyles(obj2);
 const size = fn(2);

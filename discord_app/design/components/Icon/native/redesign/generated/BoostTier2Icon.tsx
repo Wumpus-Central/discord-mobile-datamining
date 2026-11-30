@@ -2,7 +2,7 @@
 
 // Module 17957 (BoostTier2Icon)
 import nativeDefault from "native" /* 575 */;
-import BaseIconImage from "BaseIconImage" /* 5729 */;
+import BaseIconImage from "BaseIconImage" /* 5730 */;
 import _mod17958 from "module_17958" /* 17958 */;
 import noop from "module_19" /* 19 */;
 

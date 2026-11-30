@@ -2,7 +2,7 @@
 
 // Module 10263 (useCurrentUserStageRoles)
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
-import StageChannelRoleStore from "StageChannelRoleStore" /* 6853 */;
+import StageChannelRoleStore from "StageChannelRoleStore" /* 6854 */;
 
 const require = globalThis.__r;
 

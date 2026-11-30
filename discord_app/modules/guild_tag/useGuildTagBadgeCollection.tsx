@@ -2,9 +2,9 @@
 
 // Module 20063 (useGuildTagBadgeCollection)
 import _mod19 from "module_19" /* 19 */;
-import GuildSettingsStore from "GuildSettingsStore" /* 8575 */;
-import GuildPowerupsStore from "GuildPowerupsStore" /* 8297 */;
-import GuildTagConstants from "GuildTagConstants" /* 8580 */;
+import GuildSettingsStore from "GuildSettingsStore" /* 8576 */;
+import GuildPowerupsStore from "GuildPowerupsStore" /* 8298 */;
+import GuildTagConstants from "GuildTagConstants" /* 8581 */;
 import size from "module_2" /* 2 */;
 
 const useMemo = _mod19.useMemo;

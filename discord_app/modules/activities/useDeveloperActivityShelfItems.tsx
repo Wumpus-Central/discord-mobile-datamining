@@ -2,10 +2,10 @@
 
 // Module 13014 (useDeveloperActivityShelfItems)
 import noop from "module_19" /* 19 */;
-import DeveloperActivityShelfStore from "DeveloperActivityShelfStore" /* 5686 */;
+import DeveloperActivityShelfStore from "DeveloperActivityShelfStore" /* 5687 */;
 
 const require = fn;
-let closure_4 = fn(2145).DEFAULT_EMBEDDED_ACTIVITY_CONFIG;
+let closure_4 = fn(2146).DEFAULT_EMBEDDED_ACTIVITY_CONFIG;
 const size = fn(2);
 const result = size.fileFinishedImporting("modules/activities/useDeveloperActivityShelfItems.tsx");
 

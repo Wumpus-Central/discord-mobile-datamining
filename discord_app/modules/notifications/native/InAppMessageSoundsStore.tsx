@@ -2,8 +2,8 @@
 
 // Module 10635 (InAppMessageSoundsStore)
 import Storage2 from "Storage" /* 510 */;
-import _mod4958 from "module_4958" /* 4958 */;
-import identity from "module_1258" /* 1258 */;
+import _mod4959 from "module_4959" /* 4959 */;
+import identity from "module_1259" /* 1259 */;
 import size from "module_2" /* 2 */;
 
 const InAppMessageSoundsEnabled = "InAppMessageSoundsEnabled";
@@ -26,5 +26,5 @@ export function setInAppMessageSoundsEnabled(isEnabled) {
   closure_3.setState({ isEnabled });
 }
 export function useInAppMessageSoundsEnabled() {
-  return closure_3((isEnabled) => isEnabled.isEnabled, _mod4958.shallow);
+  return closure_3((isEnabled) => isEnabled.isEnabled, _mod4959.shallow);
 }

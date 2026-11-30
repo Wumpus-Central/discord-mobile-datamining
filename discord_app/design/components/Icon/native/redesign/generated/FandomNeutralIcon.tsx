@@ -2,7 +2,7 @@
 
 // Module 14251 (FandomNeutralIcon)
 import nativeDefault from "native" /* 575 */;
-import BaseIconImage from "BaseIconImage" /* 5729 */;
+import BaseIconImage from "BaseIconImage" /* 5730 */;
 import _mod14252 from "module_14252" /* 14252 */;
 import noop from "module_19" /* 19 */;
 

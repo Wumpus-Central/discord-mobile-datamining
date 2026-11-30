@@ -1,9 +1,9 @@
 // === Module 18266: useVoicePanelDockMicLive ===
 
 // Module 18266 (useVoicePanelDockMicLive)
-import timing_timing from "timing/timing" /* 5253 */;
+import timing_timing from "timing/timing" /* 5254 */;
 import noop from "module_19" /* 19 */;
-import ChannelStore from "ChannelStore" /* 4892 */;
+import ChannelStore from "ChannelStore" /* 4893 */;
 
 const require = globalThis.__r;
 
@@ -22,7 +22,7 @@ export default function useVoicePanelDockMicLive(arg0) {
   if (mute) {
     num = 0;
   }
-  sharedValue = require("module_1654").useSharedValue(num);
+  sharedValue = require("module_1655").useSharedValue(num);
   const items1 = [mute, sharedValue];
   const effect = noop.useEffect(() => {
     let num = 1;

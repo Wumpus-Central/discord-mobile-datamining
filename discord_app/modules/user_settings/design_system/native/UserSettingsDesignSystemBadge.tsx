@@ -2,15 +2,15 @@
 
 // Module 17474 (UserSettingsDesignSystemBadge)
 import nativeDefault from "native" /* 575 */;
-import native from "native" /* 1186 */;
-import Text_Text from "Text/Text" /* 5634 */;
-import Stack_Stack from "Stack/Stack" /* 6115 */;
-import Card from "Card" /* 6145 */;
-import Badge from "Badge" /* 6159 */;
-import LockIcon from "LockIcon" /* 7161 */;
-import TableRadioGroup from "TableRadioGroup" /* 7251 */;
-import TextInput from "TextInput" /* 7274 */;
-import TableSwitchRow from "TableSwitchRow" /* 7549 */;
+import native from "native" /* 1187 */;
+import Text_Text from "Text/Text" /* 5635 */;
+import Stack_Stack from "Stack/Stack" /* 6116 */;
+import Card from "Card" /* 6146 */;
+import Badge from "Badge" /* 6160 */;
+import LockIcon from "LockIcon" /* 7162 */;
+import TableRadioGroup from "TableRadioGroup" /* 7252 */;
+import TextInput from "TextInput" /* 7275 */;
+import TableSwitchRow from "TableSwitchRow" /* 7550 */;
 import StarIcon3 from "StarIcon" /* 9769 */;
 import ExperimentalCommonIcon from "ExperimentalCommonIcon" /* 9882 */;
 import ExperimentalRareIcon from "ExperimentalRareIcon" /* 9884 */;
@@ -260,7 +260,7 @@ get_ActivityIndicator = fn(17);
 ({ ScrollView: hasOwnProperty, View: closure_6 } = get_ActivityIndicator);
 const jsxProd = fn(21);
 ({ jsx: metroImportDefault, jsxs: closure_8 } = jsxProd);
-const createStyles = fn(5043);
+const createStyles = fn(5044);
 let obj2 = { container: { padding: nativeDefault.space.PX_16 }, preview: null, badgeRow: null, narrow: null, comparisonLabel: null, comparisonCell: null, layoutCase: null, inlineRow: null, trailingRow: null, inlineBadge: null, selfStart: null, selfStartParent: null };
 let obj3 = { padding: nativeDefault.space.PX_16 };
 obj2.preview = { minHeight: nativeDefault.space.PX_32, alignItems: "center", justifyContent: "center" };

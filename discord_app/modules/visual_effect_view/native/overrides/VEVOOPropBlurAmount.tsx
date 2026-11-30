@@ -1,18 +1,18 @@
 // === Module 17660: VEVOOPropBlurAmount ===
 
 // Module 17660 (VEVOOPropBlurAmount)
-import FormSwitch from "FormSwitch" /* 7550 */;
-import Form from "Form" /* 8088 */;
+import FormSwitch from "FormSwitch" /* 7551 */;
+import Form from "Form" /* 8089 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
 
 const require = globalThis.__r;
 
 require = fn;
-const VEVOOStore = fn(5612);
+const VEVOOStore = fn(5613);
 ({ getVisualEffectViewOverrides: hasOwnProperty, setVisualEffectViewOverides: closure_6 } = VEVOOStore);
 const jsx = fn(21).jsx;
-const createStyles = fn(5043);
+const createStyles = fn(5044);
 let closure_8 = createStyles.createStyles({ enabledSwitchStyle: { alignSelf: "flex-start" } });
 const size = fn(2);
 const result = size.fileFinishedImporting("modules/visual_effect_view/native/overrides/VEVOOPropBlurAmount.tsx");

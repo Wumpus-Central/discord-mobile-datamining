@@ -3,16 +3,16 @@
 // Module 10445 (InviteSuggestionsStore)
 import initializeDefault from "initialize" /* 504 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
-import InviteTargetTypes from "InviteTargetTypes" /* 5777 */;
-import autocompleter_sortByMatchScoreDefault from "autocompleter/sortByMatchScore" /* 6989 */;
+import InviteTargetTypes from "InviteTargetTypes" /* 5778 */;
+import autocompleter_sortByMatchScoreDefault from "autocompleter/sortByMatchScore" /* 6990 */;
 import InstantInviteUtils from "InstantInviteUtils" /* 10432 */;
 import QuickSwitcherStore from "QuickSwitcherStore" /* 8947 */;
-import UserAffinitiesV2Store from "UserAffinitiesV2Store" /* 8323 */;
-import ChannelStore from "ChannelStore" /* 4892 */;
-import GuildMemberRequesterStore from "GuildMemberRequesterStore" /* 6856 */;
-import GuildMemberStore from "GuildMemberStore" /* 4955 */;
-import PermissionStore from "PermissionStore" /* 4975 */;
-import RelationshipStore from "RelationshipStore" /* 4985 */;
+import UserAffinitiesV2Store from "UserAffinitiesV2Store" /* 8324 */;
+import ChannelStore from "ChannelStore" /* 4893 */;
+import GuildMemberRequesterStore from "GuildMemberRequesterStore" /* 6857 */;
+import GuildMemberStore from "GuildMemberStore" /* 4956 */;
+import PermissionStore from "PermissionStore" /* 4976 */;
+import RelationshipStore from "RelationshipStore" /* 4986 */;
 
 require = fn;
 function compareRowsByMatchScore(score, score2) {
@@ -102,10 +102,10 @@ const inviteSuggestionsStore = new InviteSuggestionsStore(DispatcherDefault, {
         continue;
       }
       set1 = new Set();
-      if (inviteTargetType === set1(5777).InviteTargetTypes.EMBEDDED_APPLICATION) {
+      if (inviteTargetType === set1(5778).InviteTargetTypes.EMBEDDED_APPLICATION) {
         channelHistory = channelHistory.getChannelHistory();
         const mapped = channelHistory.map((item) => channel.getChannel(item));
-        const found = mapped.filter(tmp9(1255).isNotNullish);
+        const found = mapped.filter(tmp9(1256).isNotNullish);
         const found1 = found.filter((type) => type.type === constants.GUILD_TEXT);
         const found2 = found1.filter((item) => closure_1_14.can(constants2.SEND_MESSAGES, item));
         const substr = found2.slice(0, 3);
@@ -163,10 +163,10 @@ const inviteSuggestionsStore = new InviteSuggestionsStore(DispatcherDefault, {
         continue;
       }
       set1 = new Set();
-      if (inviteTargetType === set1(5777).InviteTargetTypes.EMBEDDED_APPLICATION) {
+      if (inviteTargetType === set1(5778).InviteTargetTypes.EMBEDDED_APPLICATION) {
         channelHistory = channelHistory.getChannelHistory();
         const mapped = channelHistory.map((item) => channel.getChannel(item));
-        const found = mapped.filter(tmp9(1255).isNotNullish);
+        const found = mapped.filter(tmp9(1256).isNotNullish);
         const found1 = found.filter((type) => type.type === constants.GUILD_TEXT);
         const found2 = found1.filter((item) => closure_1_14.can(constants2.SEND_MESSAGES, item));
         const substr = found2.slice(0, 3);
@@ -217,10 +217,10 @@ const inviteSuggestionsStore = new InviteSuggestionsStore(DispatcherDefault, {
         continue;
       }
       set1 = new Set();
-      if (inviteTargetType === set1(5777).InviteTargetTypes.EMBEDDED_APPLICATION) {
+      if (inviteTargetType === set1(5778).InviteTargetTypes.EMBEDDED_APPLICATION) {
         channelHistory = channelHistory.getChannelHistory();
         const mapped = channelHistory.map((item) => channel.getChannel(item));
-        const found = mapped.filter(tmp9(1255).isNotNullish);
+        const found = mapped.filter(tmp9(1256).isNotNullish);
         const found1 = found.filter((type) => type.type === constants.GUILD_TEXT);
         const found2 = found1.filter((item) => closure_1_14.can(constants2.SEND_MESSAGES, item));
         const substr = found2.slice(0, 3);
@@ -278,10 +278,10 @@ const inviteSuggestionsStore = new InviteSuggestionsStore(DispatcherDefault, {
             continue;
           }
           set1 = new Set();
-          if (inviteTargetType === set1(5777).InviteTargetTypes.EMBEDDED_APPLICATION) {
+          if (inviteTargetType === set1(5778).InviteTargetTypes.EMBEDDED_APPLICATION) {
             channelHistory = channelHistory.getChannelHistory();
             const mapped = channelHistory.map((item) => channel.getChannel(item));
-            const found = mapped.filter(tmp9(1255).isNotNullish);
+            const found = mapped.filter(tmp9(1256).isNotNullish);
             const found1 = found.filter((type) => type.type === constants.GUILD_TEXT);
             const found2 = found1.filter((item) => closure_1_14.can(constants2.SEND_MESSAGES, item));
             const substr = found2.slice(0, 3);
@@ -311,10 +311,10 @@ const inviteSuggestionsStore = new InviteSuggestionsStore(DispatcherDefault, {
             continue;
           }
           set1 = new Set();
-          if (inviteTargetType === set1(5777).InviteTargetTypes.EMBEDDED_APPLICATION) {
+          if (inviteTargetType === set1(5778).InviteTargetTypes.EMBEDDED_APPLICATION) {
             channelHistory = channelHistory.getChannelHistory();
             const mapped = channelHistory.map((item) => channel.getChannel(item));
-            const found = mapped.filter(tmp9(1255).isNotNullish);
+            const found = mapped.filter(tmp9(1256).isNotNullish);
             const found1 = found.filter((type) => type.type === constants.GUILD_TEXT);
             const found2 = found1.filter((item) => closure_1_14.can(constants2.SEND_MESSAGES, item));
             const substr = found2.slice(0, 3);

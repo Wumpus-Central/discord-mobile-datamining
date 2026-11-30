@@ -2,7 +2,7 @@
 
 // Module 14569 (RibbonIcon)
 import nativeDefault from "native" /* 575 */;
-import BaseIconImage from "BaseIconImage" /* 5729 */;
+import BaseIconImage from "BaseIconImage" /* 5730 */;
 import _mod14570 from "module_14570" /* 14570 */;
 import noop from "module_19" /* 19 */;
 

@@ -3,16 +3,16 @@
 // Module 16175 (EditableTileAvatarButton)
 import initialize from "initialize" /* 504 */;
 import util from "util" /* 1112 */;
-import native from "native" /* 1186 */;
-import AvatarUtils from "AvatarUtils" /* 1413 */;
-import UserSettings from "UserSettings" /* 4868 */;
+import native from "native" /* 1187 */;
+import AvatarUtils from "AvatarUtils" /* 1414 */;
+import UserSettings from "UserSettings" /* 4869 */;
 import RecentAvatarUtils from "RecentAvatarUtils" /* 9503 */;
 import SpinAnimationDefault from "SpinAnimation" /* 16061 */;
 import UserProfileEditingAccessibilityUtils from "UserProfileEditingAccessibilityUtils" /* 16166 */;
 import UserProfileEditableTileBaseDefault from "UserProfileEditableTileBase" /* 16174 */;
 import noop from "module_19" /* 19 */;
-import AccessibilityStore from "AccessibilityStore" /* 5044 */;
-import UserProfileSettingsStore from "UserProfileSettingsStore" /* 6376 */;
+import AccessibilityStore from "AccessibilityStore" /* 5045 */;
+import UserProfileSettingsStore from "UserProfileSettingsStore" /* 6377 */;
 
 require = fn;
 class EditableTileAvatarButtonBase {

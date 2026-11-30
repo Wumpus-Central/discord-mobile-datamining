@@ -1,17 +1,17 @@
 // === Module 15958: conjureBackgroundFramePlatform ===
 
 // Module 15958 (conjureBackgroundFramePlatform)
-import EmbeddedSurfaceType from "EmbeddedSurfaceType" /* 5687 */;
-import transitionToChannel from "transitionToChannel" /* 6126 */;
+import EmbeddedSurfaceType from "EmbeddedSurfaceType" /* 5688 */;
+import transitionToChannel from "transitionToChannel" /* 6127 */;
 import FramesActionCreatorsDefault from "FramesActionCreators" /* 9998 */;
 import isConjureAppChannelFrameDefault from "isConjureAppChannelFrame" /* 15959 */;
 import conjureAppPictureInPictureFrames from "conjureAppPictureInPictureFrames" /* 15960 */;
 import FramePoolManagerDefault from "FramePoolManager" /* 15962 */;
-import FramesStore from "FramesStore" /* 6936 */;
+import FramesStore from "FramesStore" /* 6937 */;
 
 require = fn;
-const ActivityPanelModes = fn(5669).ActivityPanelModes;
-const FramesConstants = fn(6937);
+const ActivityPanelModes = fn(5670).ActivityPanelModes;
+const FramesConstants = fn(6938);
 ({ asLaunched: hasOwnProperty, FrameLayoutModes: closure_6 } = FramesConstants);
 const size = fn(2);
 let result = size.fileFinishedImporting("modules/conjure/background_frames/conjureBackgroundFramePlatform.native.tsx");

@@ -1,8 +1,8 @@
 // === Module 14164: MediaViewerItem ===
 
 // Module 14164 (MediaViewerItem)
-import PlatformUtils2 from "PlatformUtils" /* 1379 */;
-import LegacyBaseButton from "LegacyBaseButton" /* 5303 */;
+import PlatformUtils2 from "PlatformUtils" /* 1380 */;
+import LegacyBaseButton from "LegacyBaseButton" /* 5304 */;
 import useMediaViewerSources from "useMediaViewerSources" /* 8806 */;
 import useEntranceAnimation from "useEntranceAnimation" /* 14166 */;
 import _slicedToArray from "module_32" /* 32 */;
@@ -11,7 +11,7 @@ import noop from "module_19" /* 19 */;
 require = fn;
 const ScrollView = fn(17).ScrollView;
 const jsx = fn(21).jsx;
-const PlatformUtils = fn(1379);
+const PlatformUtils = fn(1380);
 let closure_7 = PlatformUtils.isAndroid();
 let size = fn(2);
 let result = size.fileFinishedImporting("modules/media_viewer/native/components/MediaViewerItem.tsx");

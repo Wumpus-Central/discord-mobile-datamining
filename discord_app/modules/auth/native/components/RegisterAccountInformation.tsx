@@ -2,18 +2,18 @@
 
 // Module 17694 (RegisterAccountInformation)
 import nativeDefault from "native" /* 575 */;
-import _modDef1654 from "module_1654" /* 1654 */;
-import KeyboardAwareViewDefault from "KeyboardAwareView" /* 7048 */;
-import FreeFormErrorLabelDefault from "FreeFormErrorLabel" /* 7304 */;
-import useWideAuthViewDefault from "useWideAuthView" /* 7308 */;
-import AuthFormViewDefault from "AuthFormView" /* 7330 */;
+import _modDef1655 from "module_1655" /* 1655 */;
+import KeyboardAwareViewDefault from "KeyboardAwareView" /* 7049 */;
+import FreeFormErrorLabelDefault from "FreeFormErrorLabel" /* 7305 */;
+import useWideAuthViewDefault from "useWideAuthView" /* 7309 */;
+import AuthFormViewDefault from "AuthFormView" /* 7331 */;
 import useInitialRegistrationStepDefault from "useInitialRegistrationStep" /* 17688 */;
 import useAuthFlowBackHandlerDefault from "useAuthFlowBackHandler" /* 17689 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
-import ConsentStore from "ConsentStore" /* 6841 */;
-import InviteStore from "InviteStore" /* 5762 */;
+import ConsentStore from "ConsentStore" /* 6842 */;
+import InviteStore from "InviteStore" /* 5763 */;
 import DisplayedInviteStore from "DisplayedInviteStore" /* 10435 */;
 
 const require = fn;
@@ -26,7 +26,7 @@ const RegistrationConstants = fn(17672);
 const AuthStates = fn(1071).AuthStates;
 const jsxProd = fn(21);
 ({ jsx: closure_17, jsxs: closure_18 } = jsxProd);
-const createStyles = fn(5043);
+const createStyles = fn(5044);
 let closure_19 = createStyles.createStyles((arg0) => {
   const obj = { container: { marginTop: nativeDefault.space.PX_24 }, password: { marginTop: 24 }, button: null, errors: null, page: null };
   let num = 50;
@@ -39,9 +39,9 @@ let closure_19 = createStyles.createStyles((arg0) => {
   return obj;
 });
 let obj2 = { layout: null };
-const LinearTransition = fn(1654).LinearTransition;
-const Easing = fn(1654).Easing;
-obj2.layout = LinearTransition.easing(Easing.inOut(fn(1654).Easing.quad)).duration(300);
+const LinearTransition = fn(1655).LinearTransition;
+const Easing = fn(1655).Easing;
+obj2.layout = LinearTransition.easing(Easing.inOut(fn(1655).Easing.quad)).duration(300);
 const size = fn(2);
 let result = size.fileFinishedImporting("modules/auth/native/components/RegisterAccountInformation.tsx");
 
@@ -229,7 +229,7 @@ export default function RegisterAccountInformation() {
   }
   obj12.returnKeyType = str;
   obj11.children = closure_17(context(17699).RegisterPasswordInput, obj12);
-  items4[1] = closure_17(_modDef1654.View, obj11);
+  items4[1] = closure_17(_modDef1655.View, obj11);
   const obj13 = { style: tmp4.button };
   const merged2 = Object.assign(obj2);
   if (!tmp8) {
@@ -240,7 +240,7 @@ export default function RegisterAccountInformation() {
     preventSubmitUsername = preventSubmitPassword;
   }
   obj14.disabled = preventSubmitUsername;
-  const items5 = [closure_17(context(5641).Button, obj14), ];
+  const items5 = [closure_17(context(5642).Button, obj14), ];
   let tmp27Result = null;
   if (null != tmp11.message) {
     tmp27Result = null;
@@ -251,7 +251,7 @@ export default function RegisterAccountInformation() {
   }
   items5[1] = tmp27Result;
   obj13.children = items5;
-  items4[2] = closure_18(_modDef1654.View, obj13);
+  items4[2] = closure_18(_modDef1655.View, obj13);
   obj9.children = items4;
   obj8.children = closure_18(obj6, obj9);
   const tmp27Result3 = closure_17(tmpResult2, obj8);

@@ -1,6 +1,6 @@
-// === Module 1374: ProcessUtilsBase ===
+// === Module 1375: ProcessUtilsBase ===
 
-// Module 1374 (ProcessUtilsBase)
+// Module 1375 (ProcessUtilsBase)
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("utils/ProcessUtilsBase.tsx");

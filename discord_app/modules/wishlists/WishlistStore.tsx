@@ -3,8 +3,8 @@
 // Module 11118 (WishlistStore)
 import initializeDefault from "initialize" /* 504 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
-import SentryUtilsDefault from "SentryUtils" /* 1242 */;
-import UserProfileStore from "UserProfileStore" /* 6163 */;
+import SentryUtilsDefault from "SentryUtils" /* 1243 */;
+import UserProfileStore from "UserProfileStore" /* 6164 */;
 import WishlistRecord_mod from "WishlistRecord" /* 11119 */;
 import size from "module_2" /* 2 */;
 

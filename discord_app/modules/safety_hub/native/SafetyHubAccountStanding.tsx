@@ -3,45 +3,45 @@
 // Module 16256 (SafetyHubAccountStanding)
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1112 */;
-import Text_Text from "Text/Text" /* 5634 */;
-import CircleErrorIcon from "CircleErrorIcon" /* 7278 */;
-import CircleXIcon from "CircleXIcon" /* 7284 */;
-import _modDef7303 from "module_7303" /* 7303 */;
-import CircleCheckIcon from "CircleCheckIcon" /* 7525 */;
-import SafetyHubModels from "SafetyHubModels" /* 7887 */;
+import Text_Text from "Text/Text" /* 5635 */;
+import CircleErrorIcon from "CircleErrorIcon" /* 7279 */;
+import CircleXIcon from "CircleXIcon" /* 7285 */;
+import _modDef7304 from "module_7304" /* 7304 */;
+import CircleCheckIcon from "CircleCheckIcon" /* 7526 */;
+import SafetyHubModels from "SafetyHubModels" /* 7888 */;
 import _modDef10185 from "module_10185" /* 10185 */;
 import SafetyHubAccountStandingLabels from "SafetyHubAccountStandingLabels" /* 16249 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
-import UserStore from "UserStore" /* 1387 */;
-import SafetyHubStore from "SafetyHubStore" /* 7912 */;
+import UserStore from "UserStore" /* 1388 */;
+import SafetyHubStore from "SafetyHubStore" /* 7913 */;
 
 require = fn;
 const View = fn(17).View;
-const SafetyHubLinks = fn(7886).SafetyHubLinks;
+const SafetyHubLinks = fn(7887).SafetyHubLinks;
 const jsxProd = fn(21);
 ({ jsx: closure_9, jsxs: closure_10 } = jsxProd);
-let obj = { [fn(7887).AccountStandingState.ALL_GOOD]: { left: "0%" } };
+let obj = { [fn(7888).AccountStandingState.ALL_GOOD]: { left: "0%" } };
 let obj2 = { left: "25%", transform: null };
 let items = [{ translateX: -0.5 * fn(16257).SUBWAY_MARKER_WIDTH }];
 obj2.transform = items;
-obj[fn(7887).AccountStandingState.LIMITED] = obj2;
+obj[fn(7888).AccountStandingState.LIMITED] = obj2;
 let obj4 = { left: "50%", transform: null };
 let obj3 = { translateX: -0.5 * fn(16257).SUBWAY_MARKER_WIDTH };
 let items1 = [{ translateX: -0.5 * fn(16257).SUBWAY_MARKER_WIDTH }];
 obj4.transform = items1;
-obj[fn(7887).AccountStandingState.VERY_LIMITED] = obj4;
+obj[fn(7888).AccountStandingState.VERY_LIMITED] = obj4;
 let obj6 = { left: "75%", transform: null };
 let obj5 = { translateX: -0.5 * fn(16257).SUBWAY_MARKER_WIDTH };
 let items2 = [{ translateX: -0.5 * fn(16257).SUBWAY_MARKER_WIDTH }];
 obj6.transform = items2;
-obj[fn(7887).AccountStandingState.AT_RISK] = obj6;
+obj[fn(7888).AccountStandingState.AT_RISK] = obj6;
 let obj8 = { left: "100%", transform: null };
 let obj7 = { translateX: -0.5 * fn(16257).SUBWAY_MARKER_WIDTH };
 let items3 = [{ translateX: -fn(16257).SUBWAY_MARKER_WIDTH }];
 obj8.transform = items3;
-obj[fn(7887).AccountStandingState.SUSPENDED] = obj8;
-const createStyles = fn(5043);
+obj[fn(7888).AccountStandingState.SUSPENDED] = obj8;
+const createStyles = fn(5044);
 const obj11 = { container: null, avatarBackground: null, good: null, limited: null, veryLimited: null, atRisk: null, suspended: null, body: null, bodyText: null, health: null, line: null, subwayMarker: null, icon: null };
 const obj9 = { translateX: -fn(16257).SUBWAY_MARKER_WIDTH };
 obj11.container = { display: "flex", flexDirection: "column", rowGap: 12, padding: 24, alignItems: "center", justifyContent: "center", backgroundColor: nativeDefault.colors.CARD_BACKGROUND_DEFAULT, borderRadius: nativeDefault.radii.md };
@@ -114,7 +114,7 @@ export default function SafetyHubAccountStanding() {
     obj7.status = SafetyHubAccountStandingLabels.ACCOUNT_STANDING_SHORT_STATUS[SafetyHubModels.AccountStandingState.SUSPENDED];
     obj7.style = closure_3.suspended;
     obj7.CustomIcon = CircleXIcon.CircleXIcon;
-    obj7.iconSource = _modDef7303;
+    obj7.iconSource = _modDef7304;
     obj[SafetyHubModels.AccountStandingState.SUSPENDED] = obj7;
     return obj;
   }, items);
@@ -152,8 +152,8 @@ export default function SafetyHubAccountStanding() {
   const items2 = [UserStore];
   const stateFromStores = accountStanding(504).useStateFromStores(items2, () => currentUser.getCurrentUser());
   if (null != stateFromStores) {
-    let userAvatarSource = height(1413).getUserAvatarSource(stateFromStores);
-    let obj2 = height(1413);
+    let userAvatarSource = height(1414).getUserAvatarSource(stateFromStores);
+    let obj2 = height(1414);
   } else {
     userAvatarSource = height(9419);
   }
@@ -161,7 +161,7 @@ export default function SafetyHubAccountStanding() {
   let obj3 = { style: tmp4.container, children: null };
   let obj4 = { style: tmp4.avatarBackground, children: null };
   ({ title, description } = memo[accountStanding.state]);
-  let obj5 = { source: userAvatarSource, size: accountStanding(1186).AvatarSizes.XXLARGE, "aria-label": null };
+  let obj5 = { source: userAvatarSource, size: accountStanding(1187).AvatarSizes.XXLARGE, "aria-label": null };
   let str;
   if (stateFromStores != null) {
     str = stateFromStores.username;
@@ -170,7 +170,7 @@ export default function SafetyHubAccountStanding() {
     str = "";
   }
   obj5["aria-label"] = str;
-  obj4.children = closure_9(accountStanding(1186).Avatar, obj5);
+  obj4.children = closure_9(accountStanding(1187).Avatar, obj5);
   const items3 = [closure_9(style, obj4), ];
   let obj6 = { style: tmp4.body, children: null };
   let obj7 = { style: tmp4.bodyText, children: null };
@@ -181,7 +181,7 @@ export default function SafetyHubAccountStanding() {
       return React6(Text_Text.Text, { style, variant: "heading-lg/semibold", children }, arg1);
     }
   });
-  const items4 = [closure_9(accountStanding(5634).Text, obj8), closure_9(accountStanding(5634).Text, { variant: "body-sm/medium", color: "text-muted", style: { textAlign: "center" }, children: description })];
+  const items4 = [closure_9(accountStanding(5635).Text, obj8), closure_9(accountStanding(5635).Text, { variant: "body-sm/medium", color: "text-muted", style: { textAlign: "center" }, children: description })];
   obj7.children = items4;
   const items5 = [closure_10(style, obj7), ];
   const obj10 = { style: null, children: null };

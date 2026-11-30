@@ -78,7 +78,7 @@ export default function useFetchShareEmbed(arg0) {
                 throw value;
               } else if (arg0 === 2) {
                 c3 = 0;
-                current(1263).batchUpdates(() => {
+                current(1264).batchUpdates(() => {
                   c3(true);
                   if (ref.current === closure_1_0) {
                     closure_2(false);
@@ -91,7 +91,7 @@ export default function useFetchShareEmbed(arg0) {
                 closure_128_1 = value;
                 if (ref.current !== closure_128_0) {
                   c3 = 0;
-                  current(1263).batchUpdates(() => {
+                  current(1264).batchUpdates(() => {
                     c3(true);
                     if (ref.current === closure_1_0) {
                       closure_2(false);
@@ -102,7 +102,7 @@ export default function useFetchShareEmbed(arg0) {
                 } else if (0 === closure_128_1.embeds.length) {
                   tmp4(undefined);
                   c3 = 0;
-                  current(1263).batchUpdates(() => {
+                  current(1264).batchUpdates(() => {
                     c3(true);
                     if (ref.current === closure_1_0) {
                       closure_2(false);
@@ -118,16 +118,16 @@ export default function useFetchShareEmbed(arg0) {
                 }
               }
               c3 = 0;
-              current(1263).batchUpdates(() => {
+              current(1264).batchUpdates(() => {
                 c3(true);
                 if (ref.current === closure_1_0) {
                   closure_2(false);
                 }
               });
-              const obj7 = current(1263);
+              const obj7 = current(1264);
             }
             c3 = 0;
-            current(1263).batchUpdates(() => {
+            current(1264).batchUpdates(() => {
               c3(true);
               if (ref.current === closure_1_0) {
                 closure_2(false);
@@ -157,7 +157,7 @@ export default function useFetchShareEmbed(arg0) {
     };
     if (null != closure_0) {
       if ("" !== str) {
-        const match = str.match(timeout(1380).URL_REGEX);
+        const match = str.match(timeout(1381).URL_REGEX);
         let atResult;
         if (match != null) {
           atResult = match.at(0);

@@ -1,8 +1,8 @@
 // === Module 18763: CatIllocon ===
 
 // Module 18763 (CatIllocon)
-import FastImageDefault from "FastImage" /* 5730 */;
-import assetHelpers from "assetHelpers" /* 7261 */;
+import FastImageDefault from "FastImage" /* 5731 */;
+import assetHelpers from "assetHelpers" /* 7262 */;
 import _modDef18764 from "module_18764" /* 18764 */;
 import _modDef18765 from "module_18765" /* 18765 */;
 import _modDef18766 from "module_18766" /* 18766 */;
@@ -30,7 +30,7 @@ export function CatIllocon(size) {
     return assetHelpers.getAssetSizeStyle(size);
   }, items);
   obj = { fadeDuration: 0, source: null, style: null, accessible: null, accessibilityLabel: null, resizeMode: null };
-  obj.source = num(7261).getAssetSource(obj);
+  obj.source = num(7262).getAssetSource(obj);
   obj.style = memo;
   obj.accessible = accessible;
   obj.accessibilityLabel = accessibilityLabel;

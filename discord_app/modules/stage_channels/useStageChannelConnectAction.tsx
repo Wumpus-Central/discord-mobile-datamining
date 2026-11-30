@@ -1,7 +1,7 @@
 // === Module 10264: useStageChannelConnectAction ===
 
 // Module 10264 (useStageChannelConnectAction)
-import useStateChannelIsLiveDefault from "useStateChannelIsLive" /* 7837 */;
+import useStateChannelIsLiveDefault from "useStateChannelIsLive" /* 7838 */;
 import useCurrentUserStageRolesDefault from "useCurrentUserStageRoles" /* 10263 */;
 import size from "module_2" /* 2 */;
 

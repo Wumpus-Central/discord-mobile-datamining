@@ -2,24 +2,24 @@
 
 // Module 12977 (CustomTypingIndicatorAnnounceActionSheet)
 import nativeDefault from "native" /* 575 */;
-import UserSettingsProtoActionCreators from "UserSettingsProtoActionCreators" /* 4873 */;
-import dismissible_content from "dismissible_content" /* 4876 */;
-import openUserSettings from "openUserSettings" /* 8109 */;
+import UserSettingsProtoActionCreators from "UserSettingsProtoActionCreators" /* 4874 */;
+import dismissible_content from "dismissible_content" /* 4877 */;
+import openUserSettings from "openUserSettings" /* 8110 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
 const View = fn(17).View;
 const UserSettingsSections = fn(1071).UserSettingsSections;
-const ContentDismissActionType = fn(4889).ContentDismissActionType;
+const ContentDismissActionType = fn(4890).ContentDismissActionType;
 const jsxProd = fn(21);
 ({ jsx: closure_8, jsxs: closure_9 } = jsxProd);
 let obj = { launch: null, new_presets: null };
-let items = [fn(1400).TypingSuggestion.UNSPECIFIED, fn(1400).TypingSuggestion.YAPPING, fn(1400).TypingSuggestion.OVERSHARING];
+let items = [fn(1401).TypingSuggestion.UNSPECIFIED, fn(1401).TypingSuggestion.YAPPING, fn(1401).TypingSuggestion.OVERSHARING];
 obj.launch = items;
-let items1 = [fn(1400).TypingSuggestion.CHIRPING, fn(1400).TypingSuggestion.KEYSMASHING, fn(1400).TypingSuggestion.PURRING];
+let items1 = [fn(1401).TypingSuggestion.CHIRPING, fn(1401).TypingSuggestion.KEYSMASHING, fn(1401).TypingSuggestion.PURRING];
 obj.new_presets = items1;
-const createStyles = fn(5043);
+const createStyles = fn(5044);
 let closure_11 = createStyles.createStyles(() => {
   obj = { content: { alignItems: "center", paddingHorizontal: nativeDefault.space.PX_16 }, examples: null, newBadge: null, title: null, body: null, actions: null, row: null, outerRow: null, innerRow: null, outerStack: null, innerStack: null };
   const obj2 = { alignItems: "center", paddingHorizontal: nativeDefault.space.PX_16 };

@@ -2,19 +2,19 @@
 
 // Module 20118 (GuildSettingsRoleTemplate)
 import nativeDefault from "native" /* 575 */;
-import native from "native" /* 1186 */;
-import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1256 */;
-import useWindowDimensionsDefault from "useWindowDimensions" /* 1495 */;
-import Text_Text from "Text/Text" /* 5634 */;
-import AppAnalyticsUtils from "AppAnalyticsUtils" /* 6013 */;
-import useIsWindowLargeDefault from "useIsWindowLarge" /* 7309 */;
+import native from "native" /* 1187 */;
+import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1257 */;
+import useWindowDimensionsDefault from "useWindowDimensions" /* 1496 */;
+import Text_Text from "Text/Text" /* 5635 */;
+import AppAnalyticsUtils from "AppAnalyticsUtils" /* 6014 */;
+import useIsWindowLargeDefault from "useIsWindowLarge" /* 7310 */;
 import _modDef8860 from "module_8860" /* 8860 */;
 import PaginationDefault from "Pagination" /* 11178 */;
 import _modDef12054 from "module_12054" /* 12054 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
-import AccessibilityStore from "AccessibilityStore" /* 5044 */;
-import GuildStore from "GuildStore" /* 4914 */;
+import AccessibilityStore from "AccessibilityStore" /* 5045 */;
+import GuildStore from "GuildStore" /* 4915 */;
 
 const require = globalThis.__r;
 
@@ -28,7 +28,7 @@ const Constants = fn(1071);
 const jsxProd = fn(21);
 ({ jsx: closure_14, jsxs: closure_15 } = jsxProd);
 let width = Dimensions.get("window").width;
-const createStyles = fn(5043);
+const createStyles = fn(5044);
 let obj2 = { container: { backgroundColor: nativeDefault.colors.BACKGROUND_BASE_LOWER, flex: 1 }, carousel: { flex: 1 }, cardWrapper: { width: 300, alignSelf: "center", paddingHorizontal: 10, flex: 1 }, card: null, templateTitle: null, templateSubtitle: null, templateContentWrapper: null, templateContent: null, templateContentText: null, templateButton: null, sliderContainer: null, slider: null, sliderLabels: null, sliderLabel: null };
 let obj3 = { backgroundColor: nativeDefault.colors.BACKGROUND_BASE_LOWER, flex: 1 };
 obj2.card = { backgroundColor: nativeDefault.colors.BACKGROUND_BASE_LOW, borderColor: nativeDefault.colors.BACKGROUND_BASE_LOWEST, borderRadius: nativeDefault.radii.sm, borderStyle: "solid", borderWidth: 1, flex: 1, flexDirection: "column", marginVertical: 16, padding: 16, paddingTop: 20 };
@@ -92,7 +92,7 @@ export default function GuildSettingsRoleTemplate(arg0) {
       });
     }
   }, items);
-  let items1 = [closure_18, require("module_1654").interpolate, tmp10, bound, require("module_1654").Extrapolation, num];
+  let items1 = [closure_18, require("module_1655").interpolate, tmp10, bound, require("module_1655").Extrapolation, num];
   _require = undefined;
   importDefault = undefined;
   dependencyMap = undefined;

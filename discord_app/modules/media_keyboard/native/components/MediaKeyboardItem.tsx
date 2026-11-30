@@ -3,19 +3,19 @@
 // Module 11102 (MediaKeyboardItem)
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1112 */;
-import native from "native" /* 1186 */;
-import useWindowDimensionsDefault from "useWindowDimensions" /* 1495 */;
-import _mod1654 from "module_1654" /* 1654 */;
-import timing_timing from "timing/timing" /* 5253 */;
-import Text_Text from "Text/Text" /* 5634 */;
-import ImageIcon from "ImageIcon" /* 7153 */;
+import native from "native" /* 1187 */;
+import useWindowDimensionsDefault from "useWindowDimensions" /* 1496 */;
+import _mod1655 from "module_1655" /* 1655 */;
+import timing_timing from "timing/timing" /* 5254 */;
+import Text_Text from "Text/Text" /* 5635 */;
+import ImageIcon from "ImageIcon" /* 7154 */;
 import AttachmentIcon from "AttachmentIcon" /* 9619 */;
 import _modDef10844 from "module_10844" /* 10844 */;
 import CameraIcon from "CameraIcon" /* 11107 */;
 import noop from "module_19" /* 19 */;
-import UploadAttachmentStore from "UploadAttachmentStore" /* 8124 */;
+import UploadAttachmentStore from "UploadAttachmentStore" /* 8125 */;
 
-const module_1654 = _mod1654;
+const module_1655 = _mod1655;
 
 require = fn;
 function NewCaption(arg0) {
@@ -229,10 +229,10 @@ function MediaKeyboardSpecialButton(arg0) {
   ({ size, disabled, index, totalNumItems, numItemsPerRow } = arg0);
   ({ onPress, accessibilityLabel, children } = arg0);
   const tmp = closure_12();
-  const sharedValue = _mod1654.useSharedValue(0);
+  const sharedValue = _mod1655.useSharedValue(0);
   ({ backgroundColor, pressedBackgroundColor } = closure_16());
   const tmp3 = closure_16();
-  items = [closure_17, timing_timing.withTiming, _mod1654.interpolateColor, sharedValue, backgroundColor, pressedBackgroundColor, _mod1654.Easing];
+  items = [closure_17, timing_timing.withTiming, _mod1655.interpolateColor, sharedValue, backgroundColor, pressedBackgroundColor, _mod1655.Easing];
   index = undefined;
   numItemsPerRow = undefined;
   totalNumItems = undefined;
@@ -258,7 +258,7 @@ function MediaKeyboardSpecialButton(arg0) {
   MediaKeyboardItemTsx1.__workletHash = 14962449975931;
   MediaKeyboardItemTsx1.__initData = tmp4;
   const items2 = [index, numItemsPerRow, totalNumItems];
-  const animatedStyle = _mod1654.useAnimatedStyle(MediaKeyboardItemTsx1);
+  const animatedStyle = _mod1655.useAnimatedStyle(MediaKeyboardItemTsx1);
   const obj3 = {
     disabled,
     accessibilityRole: "button",
@@ -337,13 +337,13 @@ const DeviceConstants = fn(11103);
 ({ ALAssetsType: metroImportDefault, DeviceMediaType: closure_8 } = DeviceConstants);
 const jsxProd = fn(21);
 ({ jsx: closure_9, jsxs: closure_10 } = jsxProd);
-let closure_11 = module_1654.createAnimatedComponent(Pressable);
-let createStyles = fn(5043);
+let closure_11 = module_1655.createAnimatedComponent(Pressable);
+let createStyles = fn(5044);
 let obj = { container: { flexDirection: "row", paddingHorizontal: 12, alignItems: "center" }, image: { backgroundColor: nativeDefault.colors.MOBILE_KEYBOARD_PANEL_BACKGROUND }, imageContainer: null, labelContainer: null, mediaKeyboardItemLabelContainer: null, icon: null, checkIcon: null, checkIconContainer: null, selectedOverlay: null, specialButton: null, disabled: null, imageDisabled: null };
 let obj2 = { backgroundColor: nativeDefault.colors.MOBILE_KEYBOARD_PANEL_BACKGROUND };
 obj.imageContainer = { borderRadius: nativeDefault.radii.xs, overflow: "hidden", position: "relative" };
 const rect = { flexDirection: "row", alignItems: "center", backgroundColor: null, borderRadius: null, paddingHorizontal: 5, paddingVertical: 4, position: "absolute", left: 8, bottom: 8 };
-let ColorUtils = fn(5040);
+let ColorUtils = fn(5041);
 rect.backgroundColor = ColorUtils.hexWithOpacity(nativeDefault.unsafe_rawColors.PRIMARY_700, 0.6);
 rect.borderRadius = nativeDefault.radii.xs;
 obj.labelContainer = rect;
@@ -353,20 +353,20 @@ obj.icon = size;
 let size1 = { width: 14, height: 14, color: nativeDefault.colors.BACKGROUND_BRAND };
 obj.checkIcon = size1;
 let size2 = { width: 24, height: 24, position: "absolute", justifyContent: "center", alignItems: "center", right: 6, top: 6, borderRadius: nativeDefault.radii.round, backgroundColor: nativeDefault.colors.WHITE, borderWidth: 1, borderColor: null };
-ColorUtils = fn(5040);
+ColorUtils = fn(5041);
 size2.borderColor = ColorUtils.hexWithOpacity(nativeDefault.unsafe_rawColors.BLACK, 0.1);
 obj.checkIconContainer = size2;
 let obj5 = {};
 const merged = Object.assign(get_ActivityIndicator.StyleSheet.absoluteFillObject);
 obj5.borderRadius = nativeDefault.radii.xs;
-ColorUtils = fn(5040);
+ColorUtils = fn(5041);
 obj5.backgroundColor = ColorUtils.hexWithOpacity(nativeDefault.unsafe_rawColors.BLACK, 0.3);
 obj.selectedOverlay = obj5;
 obj.specialButton = { flexDirection: "column", justifyContent: "center", alignItems: "center", gap: 8 };
 obj.disabled = { opacity: 0.4 };
 obj.imageDisabled = { opacity: 0.2 };
 let closure_12 = createStyles.createStyles(obj);
-createStyles = fn(5043);
+createStyles = fn(5044);
 let obj4 = { borderRadius: nativeDefault.radii.xs, overflow: "hidden", position: "relative" };
 let closure_16 = createStyles.createStyleProperties({ backgroundColor: nativeDefault.colors.CONTROL_SECONDARY_BACKGROUND_DEFAULT, pressedBackgroundColor: nativeDefault.colors.CONTROL_SECONDARY_BACKGROUND_ACTIVE });
 let closure_17 = { code: "(function MediaKeyboardItemTsx1(){let[withTiming,interpolateColor,pressed,backgroundColor,pressedBackgroundColor,Easing]=this.__closure;return{backgroundColor:withTiming(interpolateColor(pressed.get(),[0,1],[backgroundColor,pressedBackgroundColor]),{duration:200,easing:Easing.out(Easing.quad)})};})" };

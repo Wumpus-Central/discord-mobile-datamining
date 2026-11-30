@@ -1,14 +1,14 @@
 // === Module 18465: useUserApplicationWidgetData ===
 
 // Module 18465 (useUserApplicationWidgetData)
-import maybeFetchUserProfileDefault from "maybeFetchUserProfile" /* 6309 */;
+import maybeFetchUserProfileDefault from "maybeFetchUserProfile" /* 6310 */;
 import UserApplicationIdentityActionCreatorsDefault from "UserApplicationIdentityActionCreators" /* 14674 */;
 import useApplicationWidgetConfigsDefault from "useApplicationWidgetConfigs" /* 14675 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
-import ApplicationStore from "ApplicationStore" /* 2165 */;
+import ApplicationStore from "ApplicationStore" /* 2166 */;
 import UserApplicationIdentityStore from "UserApplicationIdentityStore" /* 14673 */;
-import UserProfileStore from "UserProfileStore" /* 6163 */;
+import UserProfileStore from "UserProfileStore" /* 6164 */;
 import ApplicationWidgetConfigStore from "ApplicationWidgetConfigStore" /* 11485 */;
 
 const require = globalThis.__r;

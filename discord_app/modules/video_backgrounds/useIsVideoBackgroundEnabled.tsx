@@ -1,7 +1,7 @@
 // === Module 10394: useIsVideoBackgroundEnabled ===
 
 // Module 10394 (useIsVideoBackgroundEnabled)
-import PlatformUtils from "PlatformUtils" /* 1379 */;
+import PlatformUtils from "PlatformUtils" /* 1380 */;
 import useIsVideoBackgroundSupportedDefault from "useIsVideoBackgroundSupported" /* 10395 */;
 import size from "module_2" /* 2 */;
 

@@ -1,14 +1,14 @@
-// === Module 7676: prefetchConjurePreviewFrame ===
+// === Module 7677: prefetchConjurePreviewFrame ===
 
-// Module 7676 (prefetchConjurePreviewFrame)
-import conjurePreviewSurface2 from "conjurePreviewSurface" /* 7677 */;
-import frameLaunchSteps from "frameLaunchSteps" /* 7679 */;
-import FrameLaunchTimingTypes from "FrameLaunchTimingTypes" /* 7685 */;
-import ConjureLastIntegrationStatusStore from "ConjureLastIntegrationStatusStore" /* 7668 */;
-import ConjureProjectStore from "ConjureProjectStore" /* 6934 */;
+// Module 7677 (prefetchConjurePreviewFrame)
+import conjurePreviewSurface2 from "conjurePreviewSurface" /* 7678 */;
+import frameLaunchSteps from "frameLaunchSteps" /* 7680 */;
+import FrameLaunchTimingTypes from "FrameLaunchTimingTypes" /* 7686 */;
+import ConjureLastIntegrationStatusStore from "ConjureLastIntegrationStatusStore" /* 7669 */;
+import ConjureProjectStore from "ConjureProjectStore" /* 6935 */;
 
 require = fn;
-const isLaunched = fn(6937).isLaunched;
+const isLaunched = fn(6938).isLaunched;
 const size = fn(2);
 const result = size.fileFinishedImporting("modules/conjure/preview/prefetchConjurePreviewFrame.tsx");
 

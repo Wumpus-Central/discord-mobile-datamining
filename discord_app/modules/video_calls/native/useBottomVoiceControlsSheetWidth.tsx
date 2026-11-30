@@ -1,7 +1,7 @@
 // === Module 10035: useBottomVoiceControlsSheetWidth ===
 
 // Module 10035 (useBottomVoiceControlsSheetWidth)
-import useWindowDimensionsDefault from "useWindowDimensions" /* 1495 */;
+import useWindowDimensionsDefault from "useWindowDimensions" /* 1496 */;
 import ChannelCallConstants from "ChannelCallConstants" /* 10011 */;
 import size from "module_2" /* 2 */;
 

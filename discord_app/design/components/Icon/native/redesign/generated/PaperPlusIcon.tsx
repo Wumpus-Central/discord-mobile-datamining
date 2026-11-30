@@ -2,7 +2,7 @@
 
 // Module 11450 (PaperPlusIcon)
 import nativeDefault from "native" /* 575 */;
-import BaseIconImage from "BaseIconImage" /* 5729 */;
+import BaseIconImage from "BaseIconImage" /* 5730 */;
 import _mod11451 from "module_11451" /* 11451 */;
 import noop from "module_19" /* 19 */;
 

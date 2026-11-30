@@ -2,16 +2,16 @@
 
 // Module 18491 (useConjureSharingMode)
 import util from "util" /* 1112 */;
-import _modDef4245 from "module_4245" /* 4245 */;
+import _modDef4246 from "module_4246" /* 4246 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
-import ConjureProjectStore from "ConjureProjectStore" /* 6934 */;
+import ConjureProjectStore from "ConjureProjectStore" /* 6935 */;
 
 const require = globalThis.__r;
 
 require = fn;
-let isProjectOwner = fn(6934).isProjectOwner;
+let isProjectOwner = fn(6935).isProjectOwner;
 const size = fn(2);
 let result = size.fileFinishedImporting("modules/conjure/share/useConjureSharingMode.tsx");
 
@@ -199,15 +199,15 @@ export default function useConjureSharingMode(arg0) {
 export function conjureSharingOptions() {
   const obj = { value: "collaborators", label: null };
   const intl = util.intl;
-  obj.label = intl.string(_modDef4245["a/Tlqf"]);
+  obj.label = intl.string(_modDef4246["a/Tlqf"]);
   items = [obj, , ];
   const obj2 = { value: "link", label: null };
   const intl2 = util.intl;
-  obj2.label = intl2.string(_modDef4245.e0VakN);
+  obj2.label = intl2.string(_modDef4246.e0VakN);
   items[1] = obj2;
   const obj3 = { value: "public", label: null };
   const intl3 = util.intl;
-  obj3.label = intl3.string(_modDef4245["98MAcX"]);
+  obj3.label = intl3.string(_modDef4246["98MAcX"]);
   items[2] = obj3;
   return items;
 }

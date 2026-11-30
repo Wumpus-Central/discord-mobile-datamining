@@ -1,12 +1,12 @@
-// === Module 5685: TestModeStore ===
+// === Module 5686: TestModeStore ===
 
-// Module 5685 (TestModeStore)
+// Module 5686 (TestModeStore)
 import initializeDefault from "initialize" /* 504 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
-import UserSettings from "UserSettings" /* 4868 */;
-import SelectivelySyncedUserSettingsStore from "SelectivelySyncedUserSettingsStore" /* 1192 */;
-import UserSettingsProtoStore from "UserSettingsProtoStore" /* 1231 */;
-import LibraryApplicationStore from "LibraryApplicationStore" /* 2163 */;
+import UserSettings from "UserSettings" /* 4869 */;
+import SelectivelySyncedUserSettingsStore from "SelectivelySyncedUserSettingsStore" /* 1193 */;
+import UserSettingsProtoStore from "UserSettingsProtoStore" /* 1232 */;
+import LibraryApplicationStore from "LibraryApplicationStore" /* 2164 */;
 
 require = fn;
 function reset() {

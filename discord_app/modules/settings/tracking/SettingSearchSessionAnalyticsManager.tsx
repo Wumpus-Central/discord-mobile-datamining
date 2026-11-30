@@ -1,9 +1,9 @@
-// === Module 7352: SettingSearchSessionAnalyticsManager ===
+// === Module 7353: SettingSearchSessionAnalyticsManager ===
 
-// Module 7352 (SettingSearchSessionAnalyticsManager)
+// Module 7353 (SettingSearchSessionAnalyticsManager)
 import Constants from "Constants" /* 1071 */;
-import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1256 */;
-import v1 from "v1" /* 1269 */;
+import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1257 */;
+import v1 from "v1" /* 1270 */;
 import size from "module_2" /* 2 */;
 
 const AnalyticEvents = Constants.AnalyticEvents;

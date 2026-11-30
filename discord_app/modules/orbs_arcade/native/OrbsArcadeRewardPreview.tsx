@@ -2,8 +2,8 @@
 
 // Module 16659 (OrbsArcadeRewardPreview)
 import nativeDefault from "native" /* 575 */;
-import CollectiblesAssetUtils from "CollectiblesAssetUtils" /* 2107 */;
-import FastImageDefault from "FastImage" /* 5730 */;
+import CollectiblesAssetUtils from "CollectiblesAssetUtils" /* 2108 */;
+import FastImageDefault from "FastImage" /* 5731 */;
 import AvatarDecorationSampleV2 from "AvatarDecorationSampleV2" /* 9418 */;
 import _modDef9419 from "module_9419" /* 9419 */;
 import NitroCoinSpotIllustration from "NitroCoinSpotIllustration" /* 11238 */;
@@ -34,7 +34,7 @@ function CollectibleRewardPreview(size) {
 const View = fn(17).View;
 const jsxProd = fn(21);
 ({ jsx: closure_4, jsxs: hasOwnProperty } = jsxProd);
-const createStyles = fn(5043);
+const createStyles = fn(5044);
 let closure_6 = createStyles.createStyles((width) => {
   const obj = { container: { width, height: width, alignItems: "center", justifyContent: "center" }, avatar: null, decoration: null };
   const size = { width: width * AvatarDecorationSampleV2.avatarPlaceholderSizeRatio, height: width * AvatarDecorationSampleV2.avatarPlaceholderSizeRatio, borderRadius: width * AvatarDecorationSampleV2.avatarPlaceholderSizeRatio / 2, opacity: 0.8, backgroundColor: nativeDefault.colors.BACKGROUND_BASE_LOWER };

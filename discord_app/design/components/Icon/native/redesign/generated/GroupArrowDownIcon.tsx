@@ -2,7 +2,7 @@
 
 // Module 10319 (GroupArrowDownIcon)
 import nativeDefault from "native" /* 575 */;
-import BaseIconImage from "BaseIconImage" /* 5729 */;
+import BaseIconImage from "BaseIconImage" /* 5730 */;
 import _mod10320 from "module_10320" /* 10320 */;
 import noop from "module_19" /* 19 */;
 

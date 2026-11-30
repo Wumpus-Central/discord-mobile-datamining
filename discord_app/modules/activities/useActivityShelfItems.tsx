@@ -2,7 +2,7 @@
 
 // Module 13011 (useActivityShelfItems)
 import noop from "module_19" /* 19 */;
-import DeveloperActivityShelfStore from "DeveloperActivityShelfStore" /* 5686 */;
+import DeveloperActivityShelfStore from "DeveloperActivityShelfStore" /* 5687 */;
 
 const require = fn;
 const size = fn(2);

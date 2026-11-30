@@ -2,12 +2,12 @@
 
 // Module 10105 (openFrame)
 import router_utils from "router_utils" /* 1098 */;
-import EmbeddedSurfaceType from "EmbeddedSurfaceType" /* 5687 */;
+import EmbeddedSurfaceType from "EmbeddedSurfaceType" /* 5688 */;
 import FramesActionCreatorsDefault from "FramesActionCreators" /* 9998 */;
-import FramesStore from "FramesStore" /* 6936 */;
+import FramesStore from "FramesStore" /* 6937 */;
 
 require = fn;
-const FramesConstants = fn(6937);
+const FramesConstants = fn(6938);
 ({ MAIN_SURFACE: closure_4, makeFrameId: hasOwnProperty } = FramesConstants);
 const Routes = fn(1071).Routes;
 const size = fn(2);

@@ -2,9 +2,9 @@
 
 // Module 11575 (GuildIconWithChannelType)
 import nativeDefault from "native" /* 575 */;
-import native from "native" /* 1186 */;
-import GuildIcon from "GuildIcon" /* 7052 */;
-import utils_ChannelUtils from "utils/ChannelUtils" /* 7096 */;
+import native from "native" /* 1187 */;
+import GuildIcon from "GuildIcon" /* 7053 */;
+import utils_ChannelUtils from "utils/ChannelUtils" /* 7097 */;
 import ClipView from "ClipView" /* 9421 */;
 import Pile from "Pile" /* 11576 */;
 import noop from "module_19" /* 19 */;
@@ -17,10 +17,10 @@ const jsxProd = fn(21);
 ({ jsx: hasOwnProperty, jsxs: closure_6 } = jsxProd);
 let obj = { SMALL_32: "SMALL_32" };
 let obj2 = {};
-obj2[obj.SMALL_32] = { pileSize: 32, guildIconSize: fn(7052).GuildIconSizes.XSMALL, typeIconSize: 12, typeIconPadding: 4, gap: 3 };
-const createStyles = fn(5043);
+obj2[obj.SMALL_32] = { pileSize: 32, guildIconSize: fn(7053).GuildIconSizes.XSMALL, typeIconSize: 12, typeIconPadding: 4, gap: 3 };
+const createStyles = fn(5044);
 const obj5 = { typeIconWrapper: null };
-let obj3 = { pileSize: 32, guildIconSize: fn(7052).GuildIconSizes.XSMALL, typeIconSize: 12, typeIconPadding: 4, gap: 3 };
+let obj3 = { pileSize: 32, guildIconSize: fn(7053).GuildIconSizes.XSMALL, typeIconSize: 12, typeIconPadding: 4, gap: 3 };
 obj5.typeIconWrapper = { backgroundColor: nativeDefault.colors.BACKGROUND_MOD_STRONG, borderRadius: nativeDefault.radii.round, width: 20 };
 let closure_8 = createStyles.createStyles(obj5);
 let size = fn(2);

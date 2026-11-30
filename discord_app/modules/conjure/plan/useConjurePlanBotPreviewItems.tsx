@@ -2,14 +2,14 @@
 
 // Module 18812 (useConjurePlanBotPreviewItems)
 import util from "util" /* 1112 */;
-import _modDef4245 from "module_4245" /* 4245 */;
-import UserActionCreators from "UserActionCreators" /* 6134 */;
+import _modDef4246 from "module_4246" /* 4246 */;
+import UserActionCreators from "UserActionCreators" /* 6135 */;
 import conjurePlanBot from "conjurePlanBot" /* 18813 */;
 import noop from "module_19" /* 19 */;
-import ApplicationStore from "ApplicationStore" /* 2165 */;
-import UserRecord from "UserRecord" /* 1406 */;
-import UserStore from "UserStore" /* 1387 */;
-import ConjureProjectStore from "ConjureProjectStore" /* 6934 */;
+import ApplicationStore from "ApplicationStore" /* 2166 */;
+import UserRecord from "UserRecord" /* 1407 */;
+import UserStore from "UserStore" /* 1388 */;
+import ConjureProjectStore from "ConjureProjectStore" /* 6935 */;
 
 const require = globalThis.__r;
 
@@ -60,7 +60,7 @@ function mentionMember(str, username) {
 }
 const Constants = fn(1071);
 ({ MessageStates: closure_8, MessageTypes: closure_9 } = Constants);
-const guildTextChannelRecord = new fn(4896).GuildTextChannelRecord({ id: "1337", guild_id: "1337", type: Constants.ChannelTypes.GUILD_TEXT, name: "preview" });
+const guildTextChannelRecord = new fn(4897).GuildTextChannelRecord({ id: "1337", guild_id: "1337", type: Constants.ChannelTypes.GUILD_TEXT, name: "preview" });
 const re12 = /^@\S+/;
 const size = fn(2);
 const result = size.fileFinishedImporting("modules/conjure/plan/useConjurePlanBotPreviewItems.tsx");
@@ -79,11 +79,11 @@ export function useConjurePlanBotExchanges(proposal) {
       } else {
         const obj2 = { message: null, reply: null, event: null };
         const intl = util.intl;
-        obj2.message = intl.string(_modDef4245.J7qggf);
+        obj2.message = intl.string(_modDef4246.J7qggf);
         const intl2 = util.intl;
-        obj2.reply = intl2.string(_modDef4245.nqYtiy);
+        obj2.reply = intl2.string(_modDef4246.nqYtiy);
         const intl3 = util.intl;
-        obj2.event = intl3.string(_modDef4245["05lU9W"]);
+        obj2.event = intl3.string(_modDef4246["05lU9W"]);
         items = conjurePlanBot.getConjurePlanBotExchanges(closure_0, tmp, obj2);
       }
       return items;
@@ -100,11 +100,11 @@ export function useConjurePlanCommandExchanges(proposal) {
       obj.bot = undefined;
       const obj2 = { message: null, reply: null, event: null };
       const intl = util.intl;
-      obj2.message = intl.string(_modDef4245.J7qggf);
+      obj2.message = intl.string(_modDef4246.J7qggf);
       const intl2 = util.intl;
-      obj2.reply = intl2.string(_modDef4245.nqYtiy);
+      obj2.reply = intl2.string(_modDef4246.nqYtiy);
       const intl3 = util.intl;
-      obj2.event = intl3.string(_modDef4245["05lU9W"]);
+      obj2.event = intl3.string(_modDef4246["05lU9W"]);
       let conjurePlanBotExchanges = conjurePlanBot.getConjurePlanBotExchanges(obj, "commands", obj2);
       const tmp2Result = conjurePlanBot;
     } else {
@@ -153,7 +153,7 @@ export function useConjurePlanBotPreviewItems(projectId, exchanges) {
   }
   if (name == null) {
     let intl = tmp(tmp2[13]).intl;
-    name = intl.string(require("module_4245").JEYq8M);
+    name = intl.string(require("module_4246").JEYq8M);
   }
   const tmpResult = require("initialize");
   const items4 = [tmp3];
@@ -174,7 +174,7 @@ export function useConjurePlanBotPreviewItems(projectId, exchanges) {
     obj6 = stateFromStores3;
   }
   let intl2 = tmp(tmp2[13]).intl;
-  const tmp14Result = useSampleUser("31338", intl2.string(require("module_4245")["9iAOsw"]), { discriminator: "0003" });
+  const tmp14Result = useSampleUser("31338", intl2.string(require("module_4246")["9iAOsw"]), { discriminator: "0003" });
   closure_5 = tmp14Result;
   let obj3 = { bot: true, enabled: true !== bot };
   const tmpResult3 = require("initialize");
@@ -194,9 +194,9 @@ export function useConjurePlanBotPreviewItems(projectId, exchanges) {
             let obj = { bot: tmp4, currentUser: tmp, viewer: tmp3, member: tmp5 };
             let obj2 = { targetMessage: null, memberMessage: null };
             const intl = util.intl;
-            obj2.targetMessage = intl.string(_modDef4245["y+QYes"]);
+            obj2.targetMessage = intl.string(_modDef4246["y+QYes"]);
             const intl2 = util.intl;
-            obj2.memberMessage = intl2.string(_modDef4245.BUTRDc);
+            obj2.memberMessage = intl2.string(_modDef4246.BUTRDc);
             (function buildPreviewItems(arg0, arg1, memberMessage) {
               ({ bot, currentUser } = arg1);
               ({ viewer, member } = arg1);
@@ -208,7 +208,7 @@ export function useConjurePlanBotPreviewItems(projectId, exchanges) {
                 ({ interactionName, messageType } = obj);
                 const StringResult = String(items.length + 1);
                 const obj3 = { channelId: id.id, content: bot, author: bot2, type: null };
-                const obj2 = projectId(6393);
+                const obj2 = projectId(6394);
                 if (messageType == null) {
                   messageType = constants2.DEFAULT;
                 }
@@ -219,7 +219,7 @@ export function useConjurePlanBotPreviewItems(projectId, exchanges) {
                 obj4.state = constants.SENT;
                 if (null != interactionName) {
                   const obj5 = { interaction: null };
-                  obj6 = { id: StringResult, name: interactionName, type: projectId(6400).InteractionTypes.APPLICATION_COMMAND, user: projectId(10098).userRecordToServer(currentUser) };
+                  obj6 = { id: StringResult, name: interactionName, type: projectId(6401).InteractionTypes.APPLICATION_COMMAND, user: projectId(10098).userRecordToServer(currentUser) };
                   obj5.interaction = obj6;
                   let obj7 = obj5;
                   const tmp2Result = projectId(10098);

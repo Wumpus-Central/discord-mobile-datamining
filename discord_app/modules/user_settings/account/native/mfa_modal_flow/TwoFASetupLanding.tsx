@@ -2,9 +2,9 @@
 
 // Module 16270 (TwoFASetupLanding)
 import util from "util" /* 1112 */;
-import Text_Text from "Text/Text" /* 5634 */;
-import FastImageDefault from "FastImage" /* 5730 */;
-import common_SafeAreaView from "common/SafeAreaView" /* 7480 */;
+import Text_Text from "Text/Text" /* 5635 */;
+import FastImageDefault from "FastImage" /* 5731 */;
+import common_SafeAreaView from "common/SafeAreaView" /* 7481 */;
 import TwoFASetupModal from "TwoFASetupModal" /* 16267 */;
 import TwoFASetupStyles from "TwoFASetupStyles" /* 16271 */;
 import _modDef16272 from "module_16272" /* 16272 */;
@@ -14,7 +14,7 @@ require = fn;
 const View = fn(17).View;
 const jsxProd = fn(21);
 ({ jsx: closure_4, jsxs: hasOwnProperty } = jsxProd);
-const createStyles = fn(5043);
+const createStyles = fn(5044);
 let closure_6 = createStyles.createStyles({ container: { flex: 1, alignItems: "center", justifyContent: "center" }, authIcon: { width: 120, height: 120, marginBottom: 32 } });
 const size = fn(2);
 const result = size.fileFinishedImporting("modules/user_settings/account/native/mfa_modal_flow/TwoFASetupLanding.tsx");

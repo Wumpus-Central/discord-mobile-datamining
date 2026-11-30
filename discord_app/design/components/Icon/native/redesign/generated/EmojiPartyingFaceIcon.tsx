@@ -2,7 +2,7 @@
 
 // Module 17013 (EmojiPartyingFaceIcon)
 import nativeDefault from "native" /* 575 */;
-import BaseIconImage from "BaseIconImage" /* 5729 */;
+import BaseIconImage from "BaseIconImage" /* 5730 */;
 import _mod17014 from "module_17014" /* 17014 */;
 import noop from "module_19" /* 19 */;
 

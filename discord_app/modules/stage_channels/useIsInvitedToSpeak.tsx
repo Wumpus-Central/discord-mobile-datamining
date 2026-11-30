@@ -2,9 +2,9 @@
 
 // Module 10268 (useIsInvitedToSpeak)
 import initialize from "initialize" /* 504 */;
-import useAudienceRequestToSpeakState from "useAudienceRequestToSpeakState" /* 6803 */;
+import useAudienceRequestToSpeakState from "useAudienceRequestToSpeakState" /* 6804 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
-import SelectedChannelStore from "SelectedChannelStore" /* 4946 */;
+import SelectedChannelStore from "SelectedChannelStore" /* 4947 */;
 
 const useAudienceRequestToSpeakStateDefault = useAudienceRequestToSpeakState;
 

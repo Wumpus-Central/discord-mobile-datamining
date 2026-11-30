@@ -3,9 +3,9 @@
 // Module 19242 (MessageRequestsScreenWithTabs)
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1112 */;
-import useMeasuredLayoutDefault from "useMeasuredLayout" /* 8487 */;
-import SegmentedControlState from "SegmentedControlState" /* 8617 */;
-import SegmentedControl from "SegmentedControl" /* 8618 */;
+import useMeasuredLayoutDefault from "useMeasuredLayout" /* 8488 */;
+import SegmentedControlState from "SegmentedControlState" /* 8618 */;
+import SegmentedControl from "SegmentedControl" /* 8619 */;
 import TTIFirstContentfulPaint from "TTIFirstContentfulPaint" /* 12580 */;
 import SegmentedControlPages from "SegmentedControlPages" /* 13623 */;
 import MessageRequestListDefault from "MessageRequestList" /* 19243 */;
@@ -17,7 +17,7 @@ const View = fn(17).View;
 const jsxProd = fn(21);
 ({ jsx: hasOwnProperty, jsxs: closure_6 } = jsxProd);
 const constants = { REQUEST: "REQUEST", SPAM: "SPAM" };
-const createStyles = fn(5043);
+const createStyles = fn(5044);
 let obj = { container: { flex: 1, backgroundColor: nativeDefault.colors.BACKGROUND_BASE_LOW }, messageRequestContent: { flex: 1 }, tabContainer: null };
 let obj3 = { flex: 1, backgroundColor: nativeDefault.colors.BACKGROUND_BASE_LOW };
 obj.tabContainer = { minHeight: 32, paddingHorizontal: nativeDefault.space.PX_16, paddingTop: nativeDefault.space.PX_8, paddingBottom: nativeDefault.space.PX_4 };

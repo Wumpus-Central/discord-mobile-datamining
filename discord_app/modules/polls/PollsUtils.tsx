@@ -3,23 +3,23 @@
 // Module 12240 (PollsUtils)
 import DurationsDefault from "Durations" /* 1088 */;
 import util from "util" /* 1112 */;
-import v1 from "v1" /* 1269 */;
-import utils_StringUtils from "utils/StringUtils" /* 2154 */;
-import useMessageAuthor from "useMessageAuthor" /* 6770 */;
-import NicknameUtilsDefault from "NicknameUtils" /* 6807 */;
-import FakePlaceholderPrivateChannel from "FakePlaceholderPrivateChannel" /* 7579 */;
-import ChannelStore from "ChannelStore" /* 4892 */;
+import v1 from "v1" /* 1270 */;
+import utils_StringUtils from "utils/StringUtils" /* 2155 */;
+import useMessageAuthor from "useMessageAuthor" /* 6771 */;
+import NicknameUtilsDefault from "NicknameUtils" /* 6808 */;
+import FakePlaceholderPrivateChannel from "FakePlaceholderPrivateChannel" /* 7580 */;
+import ChannelStore from "ChannelStore" /* 4893 */;
 import MessageReactionsStore from "MessageReactionsStore" /* 12241 */;
-import MessageStore from "MessageStore" /* 6391 */;
-import PermissionStore from "PermissionStore" /* 4975 */;
-import RelationshipStore from "RelationshipStore" /* 4985 */;
+import MessageStore from "MessageStore" /* 6392 */;
+import PermissionStore from "PermissionStore" /* 4976 */;
+import RelationshipStore from "RelationshipStore" /* 4986 */;
 
 const require = globalThis.__r;
 
 require = fn;
 function getSampleOfVoterUsernamesForAnswer(message, id) {
   const channelId = message.getChannelId();
-  const reactions = MessageReactionsStore.getReactions(channelId, message.id, { id, name: "", animated: false }, closure_9, channel(5625).ReactionTypes.VOTE);
+  const reactions = MessageReactionsStore.getReactions(channelId, message.id, { id, name: "", animated: false }, closure_9, channel(5626).ReactionTypes.VOTE);
   channel = ChannelStore.getChannel(channelId);
   let guildId = null;
   if (null != channel) {

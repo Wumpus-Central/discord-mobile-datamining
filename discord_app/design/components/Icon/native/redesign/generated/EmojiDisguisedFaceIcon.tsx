@@ -2,7 +2,7 @@
 
 // Module 16999 (EmojiDisguisedFaceIcon)
 import nativeDefault from "native" /* 575 */;
-import BaseIconImage from "BaseIconImage" /* 5729 */;
+import BaseIconImage from "BaseIconImage" /* 5730 */;
 import _mod17000 from "module_17000" /* 17000 */;
 import noop from "module_19" /* 19 */;
 

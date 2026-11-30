@@ -1,9 +1,9 @@
 // === Module 16923: HappeningNowCard ===
 
 // Module 16923 (HappeningNowCard)
-import Text_Text from "Text/Text" /* 5634 */;
-import Card from "Card" /* 6145 */;
-import useIsWindowLargeDefault from "useIsWindowLarge" /* 7309 */;
+import Text_Text from "Text/Text" /* 5635 */;
+import Card from "Card" /* 6146 */;
+import useIsWindowLargeDefault from "useIsWindowLarge" /* 7310 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
@@ -15,7 +15,7 @@ const HAPPENING_NOW_CARD_MARGIN_RIGHT = HappeningNowConstants.HAPPENING_NOW_CARD
 const jsxProd = fn(21);
 ({ jsx: closure_18, jsxs: closure_19 } = jsxProd);
 let closure_20 = HAPPENING_NOW_PANELS_CONTAINER_PADDING + HAPPENING_NOW_CARD_MARGIN_RIGHT;
-let createStyles = fn(5043);
+let createStyles = fn(5044);
 let closure_21 = createStyles.createStyles((arg0, arg1, arg2) => {
   if ("small" === arg0) {
     const obj2 = { minWidth, maxWidth };
@@ -58,7 +58,7 @@ let closure_21 = createStyles.createStyles((arg0, arg1, arg2) => {
   obj6.cardBadge = size;
   return obj6;
 });
-createStyles = fn(5043);
+createStyles = fn(5044);
 let obj3 = { cardHeaderMargin: { marginRight: HAPPENING_NOW_BADGE_SIZE + 4 } };
 let closure_22 = createStyles.createStyles(obj3);
 let size = fn(2);

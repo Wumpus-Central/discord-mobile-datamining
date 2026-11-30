@@ -3,25 +3,25 @@
 // Module 15067 (EditWishlistActionSheet)
 import Discord from "Discord" /* 0 */;
 import nativeDefault from "native" /* 575 */;
-import UserProfileAnalyticsUtils from "UserProfileAnalyticsUtils" /* 6382 */;
+import UserProfileAnalyticsUtils from "UserProfileAnalyticsUtils" /* 6383 */;
 import WishlistActionCreatorsDefault from "WishlistActionCreators" /* 11125 */;
 import WishlistVisibility2 from "WishlistVisibility" /* 15038 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
-import AccessibilityStore from "AccessibilityStore" /* 5044 */;
+import AccessibilityStore from "AccessibilityStore" /* 5045 */;
 import WishlistStore from "WishlistStore" /* 11118 */;
-import UserStore from "UserStore" /* 1387 */;
-import UserProfileStore from "UserProfileStore" /* 6163 */;
+import UserStore from "UserStore" /* 1388 */;
+import UserProfileStore from "UserProfileStore" /* 6164 */;
 
 require = fn;
 get_ActivityIndicator = fn(17);
 ({ ActivityIndicator: hasOwnProperty, View: closure_6 } = get_ActivityIndicator);
 const getWishlistProductLines = fn(11119).getWishlistProductLines;
-let closure_12 = fn(6137).TrackUserProfileWishlistActions;
-const ACTION_SHEET_MAX_WIDTH = fn(5272).ACTION_SHEET_MAX_WIDTH;
+let closure_12 = fn(6138).TrackUserProfileWishlistActions;
+const ACTION_SHEET_MAX_WIDTH = fn(5273).ACTION_SHEET_MAX_WIDTH;
 const jsxProd = fn(21);
 ({ jsx: closure_14, jsxs: closure_15 } = jsxProd);
-const createStyles = fn(5043);
+const createStyles = fn(5044);
 let obj2 = { container: { flex: 1, paddingHorizontal: nativeDefault.space.PX_16 }, loadingContainer: null, toggleRow: null, itemsContainer: null, itemWrapper: null, deleteButton: null };
 let obj3 = { flex: 1, paddingHorizontal: nativeDefault.space.PX_16 };
 obj2.loadingContainer = { flex: 1, justifyContent: "center", alignItems: "center", paddingTop: nativeDefault.space.PX_48 };
@@ -32,12 +32,12 @@ obj2.itemWrapper = { position: "relative" };
 const rect = { position: "absolute", top: nativeDefault.space.PX_8, right: nativeDefault.space.PX_8, zIndex: 1 };
 obj2.deleteButton = rect;
 let closure_16 = createStyles.createStyles(obj2);
-const LinearTransition = fn(1654).LinearTransition;
+const LinearTransition = fn(1655).LinearTransition;
 let obj5 = { marginBottom: nativeDefault.space.PX_16 };
 const springifyResult = LinearTransition.springify();
 const massResult = LinearTransition.springify().mass(0.8);
 let closure_17 = LinearTransition.springify().mass(0.8).damping(100).stiffness(300);
-let items = [{ code: "(function exitingAnimation_EditWishlistActionSheetTsx1(_values){let[withTiming]=this.__closure;return{animations:{opacity:withTiming(0,{duration:150}),transform:[{scale:withTiming(0.8,{duration:150})}]},initialValues:{opacity:1,transform:[{scale:1}]}};})" }, fn(5253).withTiming];
+let items = [{ code: "(function exitingAnimation_EditWishlistActionSheetTsx1(_values){let[withTiming]=this.__closure;return{animations:{opacity:withTiming(0,{duration:150}),transform:[{scale:withTiming(0.8,{duration:150})}]},initialValues:{opacity:1,transform:[{scale:1}]}};})" }, fn(5254).withTiming];
 let closure_129_0;
 [tmp4, tmp5] = items;
 function exitingAnimation() {
@@ -78,9 +78,9 @@ export default function EditWishlistActionSheet(wishlistId) {
   if (analyticsLocations1 == null) {
     analyticsLocations1 = [];
   }
-  analyticsLocations = analyticsContext(6379)(analyticsLocations1, tmp4(6380).USER_PROFILE_EDIT_WISHLIST_ACTION_SHEET).analyticsLocations;
+  analyticsLocations = analyticsContext(6380)(analyticsLocations1, tmp4(6381).USER_PROFILE_EDIT_WISHLIST_ACTION_SHEET).analyticsLocations;
   let obj2 = { maxWidth: ACTION_SHEET_MAX_WIDTH };
-  let tmp5 = analyticsContext(6379);
+  let tmp5 = analyticsContext(6380);
   ({ cardWidth: c5, rowWidth } = analyticsContext(14882)({ maxWidth: ACTION_SHEET_MAX_WIDTH }));
   if (null != rowWidth) {
     let obj3 = { width: rowWidth };
@@ -155,7 +155,7 @@ export default function EditWishlistActionSheet(wishlistId) {
   const tmp2Result4 = wishlistId(504);
   let intl = tmp2(1112).intl;
   obj4.title = intl.string(wishlistId(1112).t["OEgx/4"]);
-  let obj5 = { contentContainerStyle: { paddingBottom: analyticsContext(1629)().bottom }, children: null };
+  let obj5 = { contentContainerStyle: { paddingBottom: analyticsContext(1630)().bottom }, children: null };
   let obj6 = { style: tmp.container, children: null };
   const obj8 = { style: tmp.toggleRow, children: null };
   const obj9 = { hasIcons: false, children: null };
@@ -166,8 +166,8 @@ export default function EditWishlistActionSheet(wishlistId) {
   obj10.subLabel = intl3.string(wishlistId(1112).t.dw58pE);
   obj10.value = value;
   obj10.onValueChange = callback;
-  obj9.children = closure_14(wishlistId(7549).TableSwitchRow, obj10);
-  obj8.children = closure_14(wishlistId(6140).TableRowGroup, obj9);
+  obj9.children = closure_14(wishlistId(7550).TableSwitchRow, obj10);
+  obj8.children = closure_14(wishlistId(6141).TableRowGroup, obj9);
   const items8 = [closure_14(stateFromStores, obj8), ];
   if (stateFromStores1) {
     if (null == stateFromStores) {
@@ -177,7 +177,7 @@ export default function EditWishlistActionSheet(wishlistId) {
     items8[1] = tmp16Result;
     obj6.children = items8;
     obj5.children = closure_15(tmp19, obj6);
-    obj4.children = closure_14(tmp2(5275).BottomSheetScrollView, obj5);
+    obj4.children = closure_14(tmp2(5276).BottomSheetScrollView, obj5);
     return closure_14(tmp4Result, obj4);
   }
   tmp16Result = null;

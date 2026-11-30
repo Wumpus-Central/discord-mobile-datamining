@@ -2,10 +2,10 @@
 
 // Module 18978 (RecentScreen)
 import util from "util" /* 1112 */;
-import Text_Text from "Text/Text" /* 5634 */;
-import Pressables from "Pressables" /* 6152 */;
-import AgeVerificationAnalyticsUtils from "AgeVerificationAnalyticsUtils" /* 6828 */;
-import AgeVerificationActionCreatorsDefault from "AgeVerificationActionCreators" /* 7870 */;
+import Text_Text from "Text/Text" /* 5635 */;
+import Pressables from "Pressables" /* 6153 */;
+import AgeVerificationAnalyticsUtils from "AgeVerificationAnalyticsUtils" /* 6829 */;
+import AgeVerificationActionCreatorsDefault from "AgeVerificationActionCreators" /* 7871 */;
 import SearchPlatformUtils from "SearchPlatformUtils" /* 13295 */;
 import SmartSearchUtils from "SmartSearchUtils" /* 13298 */;
 import SearchUtils from "SearchUtils" /* 13302 */;
@@ -15,7 +15,7 @@ import ExplicitMediaRedactionNativeUtils from "ExplicitMediaRedactionNativeUtils
 import _slicedToArray from "module_32" /* 32 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import noop from "module_19" /* 19 */;
-import SearchMessageStore from "SearchMessageStore" /* 6953 */;
+import SearchMessageStore from "SearchMessageStore" /* 6954 */;
 import SearchGuildChannelTabStore from "SearchGuildChannelTabStore" /* 13328 */;
 import SearchHistoryStore from "SearchHistoryStore" /* 18979 */;
 import SearchQueryStore from "SearchQueryStore" /* 13309 */;
@@ -37,8 +37,8 @@ function ClearAllHistory(searchContext) {
   const obj2 = { variant: "body-sm/semibold", color: "text-brand", children: null };
   const intl2 = searchContext(1112).intl;
   obj2.children = intl2.string(searchContext(1112).t.LFTAUp);
-  obj.children = jsx(searchContext(5634).Text, { variant: "body-sm/semibold", color: "text-brand", children: null });
-  return jsx(searchContext(6152).PressableHighlight, {
+  obj.children = jsx(searchContext(5635).Text, { variant: "body-sm/semibold", color: "text-brand", children: null });
+  return jsx(searchContext(6153).PressableHighlight, {
     onPress() {
       return SearchPlatformActionCreatorsDefault.clearSearchHistory(searchContext);
     },

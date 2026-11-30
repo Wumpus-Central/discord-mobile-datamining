@@ -1,9 +1,9 @@
 // === Module 14944: getActivityJoinability ===
 
 // Module 14944 (getActivityJoinability)
-import PlatformUtils from "PlatformUtils" /* 1379 */;
-import EmbeddedSurfaceType from "EmbeddedSurfaceType" /* 5687 */;
-import hasFlagDefault from "hasFlag" /* 8402 */;
+import PlatformUtils from "PlatformUtils" /* 1380 */;
+import EmbeddedSurfaceType from "EmbeddedSurfaceType" /* 5688 */;
+import hasFlagDefault from "hasFlag" /* 8403 */;
 import useIsActivitiesEnabledForCurrentPlatform from "useIsActivitiesEnabledForCurrentPlatform" /* 10039 */;
 import getFrameSurfaces from "getFrameSurfaces" /* 10088 */;
 import getEmbeddedActivityJoinability from "getEmbeddedActivityJoinability" /* 10196 */;

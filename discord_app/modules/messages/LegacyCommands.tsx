@@ -1,16 +1,16 @@
 // === Module 12441: LegacyCommands ===
 
 // Module 12441 (LegacyCommands)
-import UserSettings from "UserSettings" /* 4868 */;
-import ReactionUtils from "ReactionUtils" /* 4987 */;
-import AppAnalyticsUtilsDefault from "AppAnalyticsUtils" /* 6013 */;
-import MessageActionCreatorsDefault from "MessageActionCreators" /* 8245 */;
+import UserSettings from "UserSettings" /* 4869 */;
+import ReactionUtils from "ReactionUtils" /* 4988 */;
+import AppAnalyticsUtilsDefault from "AppAnalyticsUtils" /* 6014 */;
+import MessageActionCreatorsDefault from "MessageActionCreators" /* 8246 */;
 import ReactionActionCreators from "ReactionActionCreators" /* 9092 */;
 import ChangeNicknameActionCreatorsDefault from "ChangeNicknameActionCreators" /* 10061 */;
 import _slicedToArray from "module_32" /* 32 */;
-import EmojiStore from "EmojiStore" /* 6883 */;
-import MessageStore from "MessageStore" /* 6391 */;
-import t_mod from "module_2069" /* 2069 */;
+import EmojiStore from "EmojiStore" /* 6884 */;
+import MessageStore from "MessageStore" /* 6392 */;
+import t_mod from "module_2070" /* 2070 */;
 
 require = fn;
 const Constants = fn(1071);

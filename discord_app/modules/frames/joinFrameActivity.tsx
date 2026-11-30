@@ -1,12 +1,12 @@
 // === Module 12305: joinFrameActivity ===
 
 // Module 12305 (joinFrameActivity)
-import ChannelActionCreatorsDefault from "ChannelActionCreators" /* 7847 */;
+import ChannelActionCreatorsDefault from "ChannelActionCreators" /* 7848 */;
 import UserActivityActionCreators from "UserActivityActionCreators" /* 12285 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
-import ApplicationStore from "ApplicationStore" /* 2165 */;
-import ChannelStore from "ChannelStore" /* 4892 */;
-import VoiceStateStore from "VoiceStateStore" /* 5691 */;
+import ApplicationStore from "ApplicationStore" /* 2166 */;
+import ChannelStore from "ChannelStore" /* 4893 */;
+import VoiceStateStore from "VoiceStateStore" /* 5692 */;
 
 require = fn;
 let closure_12 = async function _joinFrameActivity(arg0) {
@@ -507,7 +507,7 @@ let closure_14 = async function _getActivityChannelId() {
   }
   return channel_id1;
 };
-const makeFrameId = fn(6937).makeFrameId;
+const makeFrameId = fn(6938).makeFrameId;
 const Constants = fn(1071);
 ({ AbortCodes: closure_8, ChannelTypes: closure_9, RPCEvents: closure_10 } = Constants);
 const ActivityIntent = fn(10193).ActivityIntent;

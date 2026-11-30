@@ -2,7 +2,7 @@
 
 // Module 17790 (useMessagesScrollToTop)
 import noop from "module_19" /* 19 */;
-import AccessibilityStore from "AccessibilityStore" /* 5044 */;
+import AccessibilityStore from "AccessibilityStore" /* 5045 */;
 
 const require = fn;
 const size = fn(2);
@@ -40,5 +40,5 @@ export default function useMessagesScrollToTop(listRef) {
       }
     }
   }), items));
-  const scrollToTop = listRef(1502).useScrollToTop(ref);
+  const scrollToTop = listRef(1503).useScrollToTop(ref);
 };

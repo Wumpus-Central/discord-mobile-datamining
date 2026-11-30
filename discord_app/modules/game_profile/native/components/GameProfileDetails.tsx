@@ -3,10 +3,10 @@
 // Module 14233 (GameProfileDetails)
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1112 */;
-import Server from "Server" /* 2118 */;
-import DateUtilsAll from "DateUtils" /* 4865 */;
-import Text_Text from "Text/Text" /* 5634 */;
-import LinkingDefault from "Linking" /* 5722 */;
+import Server from "Server" /* 2119 */;
+import DateUtilsAll from "DateUtils" /* 4866 */;
+import Text_Text from "Text/Text" /* 5635 */;
+import LinkingDefault from "Linking" /* 5723 */;
 import SKUUtils from "SKUUtils" /* 8795 */;
 import noop from "module_19" /* 19 */;
 
@@ -35,12 +35,12 @@ const jsxProd = fn(21);
 ({ jsx: closure_8, jsxs: closure_9 } = jsxProd);
 let obj = {};
 obj[fn(8759).PlatformType.DESKTOP] = fn(13365).ScreenIcon;
-obj.mobile = fn(7324).MobilePhoneIcon;
+obj.mobile = fn(7325).MobilePhoneIcon;
 obj[fn(8759).PlatformType.XBOX] = fn(8784).XboxNeutralIcon;
 obj[fn(8759).PlatformType.PLAYSTATION] = fn(14234).PlaystationNeutralIcon;
 obj[fn(8759).PlatformType.NINTENDO] = fn(14236).NintendoSwitchNeutralIcon;
 obj[fn(8759).PlatformType.ROBLOX] = fn(8774).RobloxNeutralIcon;
-const createStyles = fn(5043);
+const createStyles = fn(5044);
 let obj3 = { container: { gap: nativeDefault.space.PX_8 }, headerText: null, detailsContainer: null, detailsRow: null, detailsRowValue: null, detailsRowBottomBorder: null, platformsContainer: null, linksContainer: null };
 let obj4 = { gap: nativeDefault.space.PX_8 };
 obj3.headerText = { paddingHorizontal: nativeDefault.space.PX_8 };

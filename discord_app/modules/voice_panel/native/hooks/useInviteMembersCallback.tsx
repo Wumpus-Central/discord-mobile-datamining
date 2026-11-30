@@ -4,7 +4,7 @@
 import instant_invite_InstantInviteUtils from "instant_invite/InstantInviteUtils" /* 10430 */;
 import openGroupDMAddMembersDefault from "openGroupDMAddMembers" /* 12108 */;
 import noop from "module_19" /* 19 */;
-import ChannelStore from "ChannelStore" /* 4892 */;
+import ChannelStore from "ChannelStore" /* 4893 */;
 
 require = fn;
 const Constants = fn(1071);

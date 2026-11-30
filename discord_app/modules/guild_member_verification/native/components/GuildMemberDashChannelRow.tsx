@@ -3,18 +3,18 @@
 // Module 17951 (GuildMemberDashChannelRow)
 import nativeDefault from "native" /* 575 */;
 import router_utils from "router_utils" /* 1098 */;
-import MemberVerificationTypes from "MemberVerificationTypes" /* 5079 */;
-import GuildJoinRequestActionCreatorsDefault from "GuildJoinRequestActionCreators" /* 7005 */;
+import MemberVerificationTypes from "MemberVerificationTypes" /* 5080 */;
+import GuildJoinRequestActionCreatorsDefault from "GuildJoinRequestActionCreators" /* 7006 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
 const Constants = fn(1071);
 ({ GuildFeatures: closure_4, Routes: hasOwnProperty } = Constants);
-const StaticChannelRoute = fn(4899).StaticChannelRoute;
+const StaticChannelRoute = fn(4900).StaticChannelRoute;
 const jsx = fn(21).jsx;
-const createStyles = fn(5043);
-let obj2 = { container: { marginVertical: fn(6123).CHANNEL_MARGIN_VERTICAL, marginHorizontal: 8, borderRadius: nativeDefault.radii.md }, badge: null, badgeText: null };
-let obj3 = { marginVertical: fn(6123).CHANNEL_MARGIN_VERTICAL, marginHorizontal: 8, borderRadius: nativeDefault.radii.md };
+const createStyles = fn(5044);
+let obj2 = { container: { marginVertical: fn(6124).CHANNEL_MARGIN_VERTICAL, marginHorizontal: 8, borderRadius: nativeDefault.radii.md }, badge: null, badgeText: null };
+let obj3 = { marginVertical: fn(6124).CHANNEL_MARGIN_VERTICAL, marginHorizontal: 8, borderRadius: nativeDefault.radii.md };
 obj2.badge = { backgroundColor: nativeDefault.colors.BADGE_SECONDARY_BACKGROUND };
 const obj4 = { backgroundColor: nativeDefault.colors.BADGE_SECONDARY_BACKGROUND };
 obj2.badgeText = { color: nativeDefault.colors.BADGE_SECONDARY_TEXT };
@@ -58,13 +58,13 @@ export default function GuildMemberDashChannelRow(arg0) {
   obj3.mode = tmp7;
   obj2.name = jsx(id(13352).BaseChannelName, { name: null, mode: null });
   const tmp9 = hasItem(13352);
-  obj2.icon = jsx(id(13352).BaseChannelIcon, { mode: tmp7, IconComponent: id(7155).GroupIcon });
+  obj2.icon = jsx(id(13352).BaseChannelIcon, { mode: tmp7, IconComponent: id(7156).GroupIcon });
   let tmp8Result = null;
   if (num > 0) {
     const obj9 = { style: null, textStyle: null, value: null };
     ({ badge: obj5.style, badgeText: obj5.textStyle } = tmp);
     obj9.value = num;
-    tmp8Result = jsx(tmp2(1186).Badge, { style: null, textStyle: null, value: null });
+    tmp8Result = jsx(tmp2(1187).Badge, { style: null, textStyle: null, value: null });
   }
   obj2.channelInfo = tmp8Result;
   return <tmp9 onPress={callback} style={tmp.container} accessible accessibilityLabel={null} accessibilityState={null} mode={null} name={null} icon={null} channelInfo={null} />;

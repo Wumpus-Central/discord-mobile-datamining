@@ -2,15 +2,15 @@
 
 // Module 10192 (ActivityTile)
 import nativeDefault from "native" /* 575 */;
-import native from "native" /* 1186 */;
-import GlobalUtils from "GlobalUtils" /* 1255 */;
-import native2 from "native" /* 5104 */;
+import native from "native" /* 1187 */;
+import GlobalUtils from "GlobalUtils" /* 1256 */;
+import native2 from "native" /* 5105 */;
 import handlePressJoinActivityDefault from "handlePressJoinActivity" /* 10201 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
-import EmbeddedActivitiesStore from "EmbeddedActivitiesStore" /* 4891 */;
-import UserStore from "UserStore" /* 1387 */;
+import EmbeddedActivitiesStore from "EmbeddedActivitiesStore" /* 4892 */;
+import UserStore from "UserStore" /* 1388 */;
 
 require = fn;
 function ActivityTileInner(participant) {
@@ -246,9 +246,9 @@ const Constants = fn(1071);
 let ActivityLayoutMode = fn(10193).ActivityLayoutMode;
 const jsxProd = fn(21);
 ({ jsx: closure_10, jsxs: closure_11 } = jsxProd);
-const XSMALL = fn(1186).AvatarSizes.XSMALL;
-const androidRippleConfig = fn(1190).getThemedRippleConfig({ foreground: true });
-const createStyles = fn(5043);
+const XSMALL = fn(1187).AvatarSizes.XSMALL;
+const androidRippleConfig = fn(1191).getThemedRippleConfig({ foreground: true });
+const createStyles = fn(5044);
 let obj2 = { pressableOpacity: null, activityPreview: null, activityViewContainer: null, titleText: null, subtitleText: null, overflow: null, buttonWrapper: null, buttonPill: null };
 let size = { width: "100%", height: "100%", backgroundColor: nativeDefault.colors.BACKGROUND_SURFACE_HIGH, justifyContent: "center", alignItems: "center" };
 obj2.pressableOpacity = size;
@@ -258,7 +258,7 @@ let obj3 = { flex: 1, backgroundColor: nativeDefault.colors.BACKGROUND_SURFACE_H
 obj2.titleText = { fontSize: 16, lineHeight: 24, color: nativeDefault.colors.TEXT_DEFAULT, fontFamily: Fonts.DISPLAY_EXTRABOLD, textAlign: "center", marginLeft: 16, marginRight: 16 };
 obj2.subtitleText = { textAlign: "center", marginLeft: 16, marginRight: 16 };
 let obj4 = { fontSize: 16, lineHeight: 24, color: nativeDefault.colors.TEXT_DEFAULT, fontFamily: Fonts.DISPLAY_EXTRABOLD, textAlign: "center", marginLeft: 16, marginRight: 16 };
-obj2.overflow = { height: fn(1186).AVATAR_SIZE_MAP[XSMALL], backgroundColor: nativeDefault.colors.BACKGROUND_MOD_NORMAL };
+obj2.overflow = { height: fn(1187).AVATAR_SIZE_MAP[XSMALL], backgroundColor: nativeDefault.colors.BACKGROUND_MOD_NORMAL };
 obj2.buttonWrapper = { marginTop: 8, alignSelf: "center" };
 obj2.buttonPill = { borderRadius: 100 };
 let closure_14 = createStyles.createStyles(obj2);

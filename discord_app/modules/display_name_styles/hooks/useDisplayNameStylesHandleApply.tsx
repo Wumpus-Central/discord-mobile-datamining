@@ -4,11 +4,11 @@
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
-import UserStore from "UserStore" /* 1387 */;
+import UserStore from "UserStore" /* 1388 */;
 
 const require = fn;
 const AnalyticEvents = fn(1071).AnalyticEvents;
-const HexagonCampaignConstants = fn(5068);
+const HexagonCampaignConstants = fn(5069);
 ({ HEXAGON_CAMPAIGN_DISPLAY_NAME_FONT: closure_8, HexagonCampaignPerk: closure_9 } = HexagonCampaignConstants);
 const size = fn(2);
 let result = size.fileFinishedImporting("modules/display_name_styles/hooks/useDisplayNameStylesHandleApply.tsx");
@@ -119,15 +119,15 @@ export function useDisplayNameStylesHandleApply(hasChanges) {
                               if (currentUser != null) {
                                 displayNameStyles = currentUser.displayNameStyles;
                               }
-                              tmp70 = !displayNameStyles(5071).hasHexagonCampaignDisplayNameFont(displayNameStyles);
-                              const obj13 = displayNameStyles(5071);
+                              tmp70 = !displayNameStyles(5072).hasHexagonCampaignDisplayNameFont(displayNameStyles);
+                              const obj13 = displayNameStyles(5072);
                             }
                             closure_128_0 = tmp70;
                             c3 = 2;
                             const obj4 = { displayNameStyles };
                             colors = 3;
                             c5 = 1;
-                            const obj5 = { value: displayNameStyles(7338).saveProfileAndAccountChanges(obj4), done: false };
+                            const obj5 = { value: displayNameStyles(7339).saveProfileAndAccountChanges(obj4), done: false };
                             return obj5;
                           } else if (closure_1_7) {
                             const result1 = tmp41(9435).setTryItOutDisplayNameStyles(displayNameStyles);
@@ -181,7 +181,7 @@ export function useDisplayNameStylesHandleApply(hasChanges) {
                             const obj15 = { perks: null, content: null, contentSurface: null };
                             items = [constants2.DISPLAY_NAME_STYLE];
                             obj15.perks = items;
-                            obj15.content = displayNameStyles(6874).QuestContent.DISPLAY_NAME_STYLES_SETTINGS;
+                            obj15.content = displayNameStyles(6875).QuestContent.DISPLAY_NAME_STYLES_SETTINGS;
                             obj15.contentSurface = displayNameStyles(16068).HexagonCampaignContentSurface.USER_PROFILE;
                             const result2 = displayNameStyles(16068).trackHexagonCampaignPerkAction(obj15);
                             const obj = displayNameStyles(16068);
@@ -190,8 +190,8 @@ export function useDisplayNameStylesHandleApply(hasChanges) {
                           closure_1_12.current = false;
                         }
                       }
-                      const obj16 = { font_name: displayNameStyles(1397).DisplayNameFont[closure_2], effect_name: displayNameStyles(1398).DisplayNameEffect[c3], colors, entry_point };
-                      closure_2_1(1256).track(constants.DISPLAY_NAME_STYLES_APPLIED, obj16);
+                      const obj16 = { font_name: displayNameStyles(1398).DisplayNameFont[closure_2], effect_name: displayNameStyles(1399).DisplayNameEffect[c3], colors, entry_point };
+                      closure_2_1(1257).track(constants.DISPLAY_NAME_STYLES_APPLIED, obj16);
                       if (closure_129_1) {
                         const result3 = displayNameStyles(16067).markHexagonCampaignPerkApplied(constants2.DISPLAY_NAME_STYLE);
                         const obj12 = displayNameStyles(16067);

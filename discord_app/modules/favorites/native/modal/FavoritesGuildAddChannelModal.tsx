@@ -8,11 +8,11 @@ import noop from "module_19" /* 19 */;
 
 const require = fn;
 const View = fn(17).View;
-let closure_7 = fn(4905).MAX_FAVORITES_ADD_CHANNEL_COUNT;
+let closure_7 = fn(4906).MAX_FAVORITES_ADD_CHANNEL_COUNT;
 const UserRowModes = fn(8945).UserRowModes;
 const jsxProd = fn(21);
 ({ jsx: closure_9, jsxs: closure_10 } = jsxProd);
-const createStyles = fn(5043);
+const createStyles = fn(5044);
 let obj2 = { container: { flex: 1, display: "flex", backgroundColor: nativeDefault.colors.MOBILE_ACTIONSHEET_BACKGROUND } };
 let closure_11 = createStyles.createStyles(obj2);
 const size = fn(2);
@@ -71,7 +71,7 @@ export default function FavoritesGuildAddChannelModal(parentId) {
           const obj7 = { value, done: true };
           return obj7;
         } else {
-          closure_129_0 = value.filter(parentId(1255).isNotNullish);
+          closure_129_0 = value.filter(parentId(1256).isNotNullish);
           if (0 !== closure_129_0.length) {
             const obj8 = { channelIds: closure_129_0, parentId: null, source: "modal" };
             parentId = closure_130_0;
@@ -85,8 +85,8 @@ export default function FavoritesGuildAddChannelModal(parentId) {
             const obj4 = parentId(11530);
           } else {
             const intl = parentId(1112).intl;
-            parentId(5724).presentError(intl.string(parentId(1112).t.R0RpRX));
-            const obj = parentId(5724);
+            parentId(5725).presentError(intl.string(parentId(1112).t.R0RpRX));
+            const obj = parentId(5725);
           }
           c4 = 3;
         }
@@ -96,7 +96,7 @@ export default function FavoritesGuildAddChannelModal(parentId) {
       }
     }
   }), items);
-  height = first(1495)({ ignoreKeyboard: true }).height;
+  height = first(1496)({ ignoreKeyboard: true }).height;
   const items1 = [height];
   let obj = {
     style: noop.useMemo(() => {
@@ -109,7 +109,7 @@ export default function FavoritesGuildAddChannelModal(parentId) {
   const tmp2 = first;
   const tmp4 = first(11532)();
   let intl = parentId(1112).intl;
-  obj2.title = intl.string(first(3857).Rp35U1);
+  obj2.title = intl.string(first(3858).Rp35U1);
   obj2.onClose = parentId(11530).closeFavoritesGuildAddChannelModal;
   const items2 = [closure_9(first(9004), obj2), ];
   let obj3 = { style: tmp.container, children: null };

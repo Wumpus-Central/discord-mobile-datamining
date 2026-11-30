@@ -1,7 +1,7 @@
 // === Module 15320: ShareScreenFooter ===
 
 // Module 15320 (ShareScreenFooter)
-import components_Button_Button from "components/Button/Button" /* 5641 */;
+import components_Button_Button from "components/Button/Button" /* 5642 */;
 import useShareChatInputActions from "useShareChatInputActions" /* 14116 */;
 import ShareFooterLayoutDefault from "ShareFooterLayout" /* 14117 */;
 import ShareChatInputDefault from "ShareChatInput" /* 14128 */;

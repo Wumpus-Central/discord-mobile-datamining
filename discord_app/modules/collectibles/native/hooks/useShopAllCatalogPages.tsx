@@ -6,7 +6,7 @@ import StorefrontCollectionActionCreators from "StorefrontCollectionActionCreato
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
 import StorefrontCollectionStore from "StorefrontCollectionStore" /* 11282 */;
-import CollectiblesCategoryRecord from "CollectiblesCategoryRecord" /* 6312 */;
+import CollectiblesCategoryRecord from "CollectiblesCategoryRecord" /* 6313 */;
 
 require = fn;
 function getCategoryForCollection(id) {

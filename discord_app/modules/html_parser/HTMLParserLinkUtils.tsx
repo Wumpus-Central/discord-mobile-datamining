@@ -1,11 +1,11 @@
 // === Module 9979: HTMLParserLinkUtils ===
 
 // Module 9979 (HTMLParserLinkUtils)
-import UnicodeSanitizationUtils from "UnicodeSanitizationUtils" /* 5788 */;
-import MarkupLinkRule2 from "MarkupLinkRule" /* 7075 */;
+import UnicodeSanitizationUtils from "UnicodeSanitizationUtils" /* 5789 */;
+import MarkupLinkRule2 from "MarkupLinkRule" /* 7076 */;
 import HTMLParserRunUtils from "HTMLParserRunUtils" /* 9978 */;
 import _objectWithoutProperties from "_objectWithoutProperties" /* 109 */;
-import t from "module_2069" /* 2069 */;
+import t from "module_2070" /* 2070 */;
 
 const require = globalThis.__r;
 const MarkupLinkRuleDefault = MarkupLinkRule2;

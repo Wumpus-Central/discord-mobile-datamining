@@ -1,18 +1,18 @@
 // === Module 16058: EditUserProfileAvatar ===
 
 // Module 16058 (EditUserProfileAvatar)
-import asyncRequireImpl from "asyncRequireImpl" /* 2120 */;
-import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5257 */;
-import ProfileCustomizationUtils from "ProfileCustomizationUtils" /* 6375 */;
+import asyncRequireImpl from "asyncRequireImpl" /* 2121 */;
+import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5258 */;
+import ProfileCustomizationUtils from "ProfileCustomizationUtils" /* 6376 */;
 import noop from "module_19" /* 19 */;
-import AccessibilityStore from "AccessibilityStore" /* 5044 */;
-import GuildMemberStore from "GuildMemberStore" /* 4955 */;
+import AccessibilityStore from "AccessibilityStore" /* 5045 */;
+import GuildMemberStore from "GuildMemberStore" /* 4956 */;
 
 require = fn;
 const View = fn(17).View;
 const jsxProd = fn(21);
 ({ jsx: metroImportDefault, jsxs: closure_8 } = jsxProd);
-const createStyles = fn(5043);
+const createStyles = fn(5044);
 let closure_9 = createStyles.createStyles({ editIcon: { position: "absolute", right: -3 }, editButton: { position: "absolute", top: -8, right: -8 } });
 const size = fn(2);
 let result = size.fileFinishedImporting("modules/user_profile/native/EditUserProfileAvatar.tsx");

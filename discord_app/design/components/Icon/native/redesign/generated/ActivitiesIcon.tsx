@@ -2,7 +2,7 @@
 
 // Module 18223 (ActivitiesIcon)
 import nativeDefault from "native" /* 575 */;
-import BaseIconImage from "BaseIconImage" /* 5729 */;
+import BaseIconImage from "BaseIconImage" /* 5730 */;
 import _mod18224 from "module_18224" /* 18224 */;
 import noop from "module_19" /* 19 */;
 

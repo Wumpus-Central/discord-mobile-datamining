@@ -4,8 +4,8 @@
 import _mod17 from "module_17" /* 17 */;
 import Constants from "Constants" /* 1071 */;
 import util from "util" /* 1112 */;
-import SafetyHubConstants from "SafetyHubConstants" /* 7886 */;
-import _modDef7943 from "module_7943" /* 7943 */;
+import SafetyHubConstants from "SafetyHubConstants" /* 7887 */;
+import _modDef7944 from "module_7944" /* 7944 */;
 import renderer_EmbedUtils from "renderer/EmbedUtils" /* 8822 */;
 import SafetyWarningAgeUtils from "SafetyWarningAgeUtils" /* 14557 */;
 import SafetyWarningAgeTextExperiment from "SafetyWarningAgeTextExperiment" /* 14558 */;
@@ -56,7 +56,7 @@ export function createSafetyPolicyNoticeEmbed(message) {
             const obj = { titleText: null, titleIcon: null, subtitleText: null, descriptionText: null, ctaText: null, classificationId: null };
             const intl = util.intl;
             obj.titleText = intl.string(util.t["4CxGXi"]);
-            obj.titleIcon = renderer_EmbedUtils.getAssetUriForEmbed(Image.resolveAssetSource(_modDef7943));
+            obj.titleIcon = renderer_EmbedUtils.getAssetUriForEmbed(Image.resolveAssetSource(_modDef7944));
             const obj3 = SafetyWarningAgeUtils;
             const daysAgo = SafetyWarningAgeUtils.getDaysAgo(parsed);
             obj.subtitleText = obj3.formatSafetyWarningAge(daysAgo, SafetyWarningAgeTextExperiment.getIsSafetyWarningAgeTextEnabled("safety_warning_system_message"));

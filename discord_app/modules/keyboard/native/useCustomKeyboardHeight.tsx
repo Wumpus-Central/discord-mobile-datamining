@@ -1,8 +1,8 @@
-// === Module 5619: useCustomKeyboardHeight ===
+// === Module 5620: useCustomKeyboardHeight ===
 
-// Module 5619 (useCustomKeyboardHeight)
-import AppEntryKeyContext from "AppEntryKeyContext" /* 1498 */;
-import KeyboardUIStoreDefault from "KeyboardUIStore" /* 1499 */;
+// Module 5620 (useCustomKeyboardHeight)
+import AppEntryKeyContext from "AppEntryKeyContext" /* 1499 */;
+import KeyboardUIStoreDefault from "KeyboardUIStore" /* 1500 */;
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/keyboard/native/useCustomKeyboardHeight.tsx");

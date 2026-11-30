@@ -1,7 +1,7 @@
 // === Module 18689: conjureTipTurn ===
 
 // Module 18689 (conjureTipTurn)
-import conjureChatTurns from "conjureChatTurns" /* 7660 */;
+import conjureChatTurns from "conjureChatTurns" /* 7661 */;
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/conjure/tips/conjureTipTurn.tsx");

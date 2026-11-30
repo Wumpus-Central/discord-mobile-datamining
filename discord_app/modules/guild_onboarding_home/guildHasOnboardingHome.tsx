@@ -1,7 +1,7 @@
-// === Module 7584: guildHasOnboardingHome ===
+// === Module 7585: guildHasOnboardingHome ===
 
-// Module 7584 (guildHasOnboardingHome)
-import FavoritesUtils from "FavoritesUtils" /* 4917 */;
+// Module 7585 (guildHasOnboardingHome)
+import FavoritesUtils from "FavoritesUtils" /* 4918 */;
 import Constants from "Constants" /* 1071 */;
 import size from "module_2" /* 2 */;
 

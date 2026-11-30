@@ -1,9 +1,9 @@
 // === Module 19887: SearchTokensManager ===
 
 // Module 19887 (SearchTokensManager)
-import IntlLoaderStore from "IntlLoaderStore" /* 2190 */;
+import IntlLoaderStore from "IntlLoaderStore" /* 2191 */;
 import SearchUtils from "SearchUtils" /* 13302 */;
-import AutomaticLifecycleManager from "AutomaticLifecycleManager" /* 7475 */;
+import AutomaticLifecycleManager from "AutomaticLifecycleManager" /* 7476 */;
 import size from "module_2" /* 2 */;
 
 let closure_2 = IntlLoaderStore.subscribeToIntlLoadingSuccess;

@@ -259,7 +259,7 @@ export function getLeftWidgetSpecs(arg0, arg1, width) {
     point = { x: 0, y: 0 };
   }
   ({ width, height } = arg1);
-  const rect = { top: top + point.y, left: left + point.x, bottom: "isArray", right: "JSON" };
+  const rect = { top: top + point.y, left: left + point.x, bottom: "isArray", right: "AnalyticEvents" };
   ({ width: width2, height: height2 } = width);
   let num = 0;
   if (typeof width === "number") {
@@ -346,7 +346,7 @@ export function getRightWidgetSpecs(arg0, arg1, width) {
     point = { x: 0, y: 0 };
   }
   ({ width, height } = arg1);
-  const rect = { top: top + point.y, left: "t", bottom: "round", right: right - point.x };
+  const rect = { top: top + point.y, left: "t", bottom: "assign", right: right - point.x };
   ({ width: width2, height: height2 } = width);
   let num = 0;
   if (typeof width === "number") {
@@ -427,7 +427,7 @@ export function getRightWidgetSpecs(arg0, arg1, width) {
   return items;
 }
 export function convertFullCordsToMatchingOrientedCoords(top, top2) {
-  const rect = { top: "t", bottom: "Symbol", left: "fill", right: "" };
+  const rect = { top: "t", bottom: "Symbol", left: "code", right: "accessible" };
   if (null != top2.top) {
     rect.top = top.top;
   }

@@ -2,12 +2,12 @@
 
 // Module 16492 (ScanQrCodeSetting)
 import util from "util" /* 1112 */;
-import MetaQuestUtils from "MetaQuestUtils" /* 1626 */;
-import NativePermissionUtilsDefault from "NativePermissionUtils" /* 7873 */;
+import MetaQuestUtils from "MetaQuestUtils" /* 1627 */;
+import NativePermissionUtilsDefault from "NativePermissionUtils" /* 7874 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 
 require = fn;
-const NativePermissionTypes = fn(7872).NativePermissionTypes;
+const NativePermissionTypes = fn(7873).NativePermissionTypes;
 const apply = fn(12);
 const SettingBuilders = fn(11972);
 const debounceResult = apply.debounce(asyncGeneratorStep(async () => {

@@ -3,13 +3,13 @@
 // Module 19266 (RestrictedMessagePreviewList)
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1112 */;
-import DateUtils from "DateUtils" /* 4865 */;
-import Text_Text from "Text/Text" /* 5634 */;
-import showUserProfileActionSheetDefault from "showUserProfileActionSheet" /* 6133 */;
-import ImageWarningIcon from "ImageWarningIcon" /* 7147 */;
+import DateUtils from "DateUtils" /* 4866 */;
+import Text_Text from "Text/Text" /* 5635 */;
+import showUserProfileActionSheetDefault from "showUserProfileActionSheet" /* 6134 */;
+import ImageWarningIcon from "ImageWarningIcon" /* 7148 */;
 import RestrictedBlockedMessageGroupDefault from "RestrictedBlockedMessageGroup" /* 19269 */;
 import noop from "module_19" /* 19 */;
-import MessageStore from "MessageStore" /* 6391 */;
+import MessageStore from "MessageStore" /* 6392 */;
 
 const require = globalThis.__r;
 
@@ -46,7 +46,7 @@ const View = fn(17).View;
 const jsxProd = fn(21);
 ({ jsx: closure_6, jsxs: metroImportDefault, Fragment: closure_8 } = jsxProd);
 let closure_9 = { renderEmbeds: false, renderReactions: false, inlineEmbedMedia: false, inlineAttachmentMedia: false, animateEmoji: false, gifAutoPlay: false, timestampHourCycle: 0, renderCodedLinks: false, renderGiftCode: false, renderActivityInstanceEmbed: false, renderActivityInviteEmbed: false, renderComponents: false, renderThreadEmbeds: false, renderReplies: false, renderCommunicationDisabled: false, renderAttachments: false, renderExecutedCommands: false, renderPolls: false, renderSharedClientTheme: false, renderForumPostActions: false, ignoreMentioned: false, ignoreEmbedDescriptionCache: false, forceHideSimpleEmbedContent: false, enableSwipeActions: false, useAlternateEmbedColors: false, restrictedPreview: true };
-const createStyles = fn(5043);
+const createStyles = fn(5044);
 let obj2 = { container: { flexDirection: "column" }, hiddenMedia: { marginLeft: fn(19267).RESTRICTED_CONTENT_INSET }, messageRow: { position: "relative" }, avatarHitbox: null, dateDivider: null, dividerLine: null, mediaPlaceholderCard: null, mediaHiddenRow: null };
 let size = { position: "absolute", top: 0, left: 0, width: fn(19267).RESTRICTED_CONTENT_INSET, height: fn(19267).RESTRICTED_AVATAR_SIZE };
 obj2.avatarHitbox = size;

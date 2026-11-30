@@ -2,14 +2,14 @@
 
 // Module 9722 (ShinyButton)
 import nativeDefault from "native" /* 575 */;
-import native from "native" /* 1186 */;
-import BaseTextButton from "BaseTextButton" /* 5642 */;
+import native from "native" /* 1187 */;
+import BaseTextButton from "BaseTextButton" /* 5643 */;
 import _modDef9723 from "module_9723" /* 9723 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
 const jsx = fn(21).jsx;
-const createStyles = fn(5043);
+const createStyles = fn(5044);
 let obj2 = { container: { borderRadius: nativeDefault.radii.sm, backgroundColor: nativeDefault.colors.CONTROL_PRIMARY_BACKGROUND_DEFAULT }, sparkleIcon: null, disabled: null };
 const obj3 = { borderRadius: nativeDefault.radii.sm, backgroundColor: nativeDefault.colors.CONTROL_PRIMARY_BACKGROUND_DEFAULT };
 obj2.sparkleIcon = { marginRight: 4, tintColor: nativeDefault.colors.WHITE };

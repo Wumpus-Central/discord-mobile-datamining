@@ -3,16 +3,16 @@
 // Module 20143 (GuildSettingsRoleEditConnectionConfiguration)
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1112 */;
-import native from "native" /* 1186 */;
-import AvatarUtils from "AvatarUtils" /* 1413 */;
-import shared from "shared" /* 5050 */;
-import useThemeDefault from "useTheme" /* 5252 */;
-import Text_Text from "Text/Text" /* 5634 */;
-import TableRowGroup from "TableRowGroup" /* 6140 */;
-import TableRow from "TableRow" /* 6144 */;
-import Pressables from "Pressables" /* 6152 */;
-import PlatformsDefault from "Platforms" /* 6178 */;
-import XSmallIcon from "XSmallIcon" /* 7247 */;
+import native from "native" /* 1187 */;
+import AvatarUtils from "AvatarUtils" /* 1414 */;
+import shared from "shared" /* 5051 */;
+import useThemeDefault from "useTheme" /* 5253 */;
+import Text_Text from "Text/Text" /* 5635 */;
+import TableRowGroup from "TableRowGroup" /* 6141 */;
+import TableRow from "TableRow" /* 6145 */;
+import Pressables from "Pressables" /* 6153 */;
+import PlatformsDefault from "Platforms" /* 6179 */;
+import XSmallIcon from "XSmallIcon" /* 7248 */;
 import useGetOrFetchApplicationBatched from "useGetOrFetchApplicationBatched" /* 12053 */;
 import RoleConnectionRequirementUtils from "RoleConnectionRequirementUtils" /* 20144 */;
 import _slicedToArray from "module_32" /* 32 */;
@@ -132,7 +132,7 @@ function BooleanConfigRule(metadataField) {
     }
     _slicedToArray(tmp, num);
   };
-  return closure_12(metadataField(7549).TableSwitchRow, obj, metadataField);
+  return closure_12(metadataField(7550).TableSwitchRow, obj, metadataField);
 }
 function NumericalConfigRule(existingPendingConfiguration) {
   ({ fieldText, fieldTextHook, metadataField } = existingPendingConfiguration);
@@ -209,7 +209,7 @@ function NumericalConfigRule(existingPendingConfiguration) {
   }
   closure_11 = tmp14;
   if (undefined !== fieldTextHook) {
-    closure_13 = metadataField(1379).isIOS() ? map.numericalInputContainerIOSInline : map.numericalInputContainerAndroidInline;
+    closure_13 = metadataField(1380).isIOS() ? map.numericalInputContainerIOSInline : map.numericalInputContainerAndroidInline;
     const intl = metadataField(1112).intl;
     let obj2 = {
       metadataHook() {
@@ -227,7 +227,7 @@ function NumericalConfigRule(existingPendingConfiguration) {
         }
     };
     const obj3 = { style: map.metadataRow, children: null };
-    const tmpResult2 = metadataField(1379);
+    const tmpResult2 = metadataField(1380);
     fieldTextHook = mapped.Children;
     map = fieldTextHook.map;
     mapped = map(intl.format(fieldTextHook, obj2), (children, arg1) => {
@@ -258,10 +258,10 @@ function NumericalConfigRule(existingPendingConfiguration) {
       obj6.editable = !tmp14;
       obj6.value = value;
       obj6.onChangeText = onInputValueChange;
-      obj5.children = onInputValueChange(metadataField(1186).TextInput, obj6, metadataField);
+      obj5.children = onInputValueChange(metadataField(1187).TextInput, obj6, metadataField);
       let items1 = [onInputValueChange(map, obj5, "_numericalInputContainer"), ];
       const obj7 = { variant: "body-md/semibold", style: map.appNumericalInputText, children: fieldText };
-      items1[1] = onInputValueChange(metadataField(5634).Text, obj7);
+      items1[1] = onInputValueChange(metadataField(5635).Text, obj7);
       obj4.children = items1;
       tmp21Result = closure_13(tmp22, obj4);
     }
@@ -297,7 +297,7 @@ function NumericalConfigRule(existingPendingConfiguration) {
           _slicedToArray(tmp3, num);
         }
     };
-    return onInputValueChange(metadataField(7549).TableSwitchRow, obj8, metadataField);
+    return onInputValueChange(metadataField(7550).TableSwitchRow, obj8, metadataField);
   }
   const str = metadataField(20144).displayedValueFor(value, realizedOperatorForResult);
 }
@@ -523,11 +523,11 @@ function ApplicationMetadataRules(arg0) {
 }
 const View = fn(17).View;
 const PlatformTypes = fn(1071).PlatformTypes;
-const Constants = fn(6371);
+const Constants = fn(6372);
 ({ MetadataFields: metroImportDefault, OperatorTypes: closure_8, MetadataItemTypes: closure_9, GUILD_ROLE_CONNECTION_APPLICATION_CONNECTION_TYPE: closure_10, GUILD_ROLE_CONNECTION_APPLICATION_IDENTITY_CONNECTION_TYPE: closure_11 } = Constants);
 const jsxProd = fn(21);
 ({ jsx: closure_12, jsxs: map1, Fragment: closure_14 } = jsxProd);
-const createStyles = fn(5043);
+const createStyles = fn(5044);
 let obj2 = { numericalInputContainerIOSInline: { marginTop: -2 }, numericalInputContainerAndroidInline: null, numericalInputContainerBase: { backgroundColor: nativeDefault.colors.BACKGROUND_BASE_LOW, borderRadius: nativeDefault.radii.sm }, numericalInput: null, appNumericalInput: null, appNumericalInputContainer: null, appNumericalInputText: null, numericalInputDisabled: null, metadataRow: null, metadataRowText: null };
 let obj3 = { transform: null };
 let items = [{ translateY: 10 }];

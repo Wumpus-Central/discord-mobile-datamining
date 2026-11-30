@@ -2,7 +2,7 @@
 
 // Module 16566 (FullscreenEnterIcon)
 import nativeDefault from "native" /* 575 */;
-import BaseIconImage from "BaseIconImage" /* 5729 */;
+import BaseIconImage from "BaseIconImage" /* 5730 */;
 import _mod16567 from "module_16567" /* 16567 */;
 import noop from "module_19" /* 19 */;
 

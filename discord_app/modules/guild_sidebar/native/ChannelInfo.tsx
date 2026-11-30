@@ -1,7 +1,7 @@
 // === Module 17969: ChannelInfo ===
 
 // Module 17969 (ChannelInfo)
-import StageMediaHooks from "StageMediaHooks" /* 6811 */;
+import StageMediaHooks from "StageMediaHooks" /* 6812 */;
 import useEmbeddedAppsForChannelDefault from "useEmbeddedAppsForChannel" /* 13031 */;
 import Badges from "Badges" /* 14914 */;
 import GuildRoleSubscriptionGatedChannelIconDefault from "GuildRoleSubscriptionGatedChannelIcon" /* 17861 */;
@@ -10,11 +10,11 @@ import ChannelBadgeDefault from "ChannelBadge" /* 17971 */;
 import ChannelItemEmbeddedActivitiesDefault from "ChannelItemEmbeddedActivities" /* 17974 */;
 import useVoiceChannelStartTime from "useVoiceChannelStartTime" /* 17975 */;
 import noop from "module_19" /* 19 */;
-import NewChannelsStore from "NewChannelsStore" /* 8291 */;
-import GuildStore from "GuildStore" /* 4914 */;
-import PermissionStore from "PermissionStore" /* 4975 */;
-import ReadStateStore from "ReadStateStore" /* 6932 */;
-import VoiceStateStore from "VoiceStateStore" /* 5691 */;
+import NewChannelsStore from "NewChannelsStore" /* 8292 */;
+import GuildStore from "GuildStore" /* 4915 */;
+import PermissionStore from "PermissionStore" /* 4976 */;
+import ReadStateStore from "ReadStateStore" /* 6933 */;
+import VoiceStateStore from "VoiceStateStore" /* 5692 */;
 
 require = fn;
 function LimitAndDurationInfo(channel) {
@@ -69,7 +69,7 @@ function DurationInfo(channel) {
 const Constants = fn(1071);
 ({ GuildFeatures: closure_8, Permissions: closure_9, Fonts } = Constants);
 const jsx = fn(21).jsx;
-const createStyles = fn(5043);
+const createStyles = fn(5044);
 let closure_11 = createStyles.createStyles({ activeTimestamp: { fontFamily: Fonts.CODE_NORMAL, fontSize: 12, lineHeight: 16 } });
 const size = fn(2);
 const result = size.fileFinishedImporting("modules/guild_sidebar/native/ChannelInfo.tsx");
@@ -103,9 +103,9 @@ export default function ChannelInfo(channel) {
         }
         if (hasItem) {
           if (tmpResult.hasStream(voiceStates)) {
-            tmp11Result = jsx(tmp(1186).LiveTag, {});
+            tmp11Result = jsx(tmp(1187).LiveTag, {});
           }
-          tmpResult = tmp(6802);
+          tmpResult = tmp(6803);
         }
       }
     }

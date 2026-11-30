@@ -1,7 +1,7 @@
 // === Module 11578: UsersListImplExperiment ===
 
 // Module 11578 (UsersListImplExperiment)
-import ApexExperiment from "ApexExperiment" /* 1451 */;
+import ApexExperiment from "ApexExperiment" /* 1452 */;
 import size from "module_2" /* 2 */;
 
 const obj = { kind: "user", name: "2026-10-users-list-impl", defaultConfig: { list: "fast" }, variations: null };

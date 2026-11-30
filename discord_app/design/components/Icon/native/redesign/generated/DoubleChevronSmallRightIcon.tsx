@@ -2,7 +2,7 @@
 
 // Module 18713 (DoubleChevronSmallRightIcon)
 import nativeDefault from "native" /* 575 */;
-import BaseIconImage from "BaseIconImage" /* 5729 */;
+import BaseIconImage from "BaseIconImage" /* 5730 */;
 import _mod18714 from "module_18714" /* 18714 */;
 import noop from "module_19" /* 19 */;
 

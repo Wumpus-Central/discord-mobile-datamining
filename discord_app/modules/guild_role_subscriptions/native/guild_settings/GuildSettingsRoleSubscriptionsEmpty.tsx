@@ -1,11 +1,11 @@
 // === Module 20210: GuildSettingsRoleSubscriptionsEmpty ===
 
 // Module 20210 (GuildSettingsRoleSubscriptionsEmpty)
-import useNavigation from "useNavigation" /* 1501 */;
+import useNavigation from "useNavigation" /* 1502 */;
 import PlaceholderDefault from "Placeholder" /* 20212 */;
 import GuildSettingsRoleSubscriptionWelcomeViewDefault from "GuildSettingsRoleSubscriptionWelcomeView" /* 20213 */;
 import noop from "module_19" /* 19 */;
-import GuildStore from "GuildStore" /* 4914 */;
+import GuildStore from "GuildStore" /* 4915 */;
 
 require = fn;
 function GuildSettingsRoleSubscriptionsEmptyContent(guild) {
@@ -34,7 +34,7 @@ function GuildSettingsRoleSubscriptionsEmptyContent(guild) {
 }
 const Constants = fn(1071);
 ({ GuildFeatures: closure_4, GuildSettingsSections: hasOwnProperty } = Constants);
-const ApplicationTypes = fn(1364).ApplicationTypes;
+const ApplicationTypes = fn(1365).ApplicationTypes;
 const jsx = fn(21).jsx;
 const size = fn(2);
 const result = size.fileFinishedImporting("modules/guild_role_subscriptions/native/guild_settings/GuildSettingsRoleSubscriptionsEmpty.tsx");

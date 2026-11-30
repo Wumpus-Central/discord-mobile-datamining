@@ -3,16 +3,16 @@
 // Module 8836 (NativeSearchableSelectActionComponentUtils)
 import nativeDefault from "native" /* 575 */;
 import utils_ColorUtils from "utils/ColorUtils" /* 1089 */;
-import utils_AvatarUtils from "utils/AvatarUtils" /* 1416 */;
-import InteractionComponentTypes from "InteractionComponentTypes" /* 6405 */;
-import utils_ChannelUtils from "utils/ChannelUtils" /* 7096 */;
-import RoleIconUtils from "RoleIconUtils" /* 7537 */;
-import _modDef8558 from "module_8558" /* 8558 */;
+import utils_AvatarUtils from "utils/AvatarUtils" /* 1417 */;
+import InteractionComponentTypes from "InteractionComponentTypes" /* 6406 */;
+import utils_ChannelUtils from "utils/ChannelUtils" /* 7097 */;
+import RoleIconUtils from "RoleIconUtils" /* 7538 */;
+import _modDef8559 from "module_8559" /* 8559 */;
 import _modDef8837 from "module_8837" /* 8837 */;
-import ChannelStore from "ChannelStore" /* 4892 */;
-import GuildRoleStore from "GuildRoleStore" /* 4949 */;
-import GuildStore from "GuildStore" /* 4914 */;
-import UserStore from "UserStore" /* 1387 */;
+import ChannelStore from "ChannelStore" /* 4893 */;
+import GuildRoleStore from "GuildRoleStore" /* 4950 */;
+import GuildStore from "GuildStore" /* 4915 */;
+import UserStore from "UserStore" /* 1388 */;
 
 const require = globalThis.__r;
 
@@ -55,7 +55,7 @@ export function transformSearchableSelectOptions(initialSnowflakeSelectOptions, 
           if (null == roleIconData) {
             const obj2 = {};
             const merged1 = Object.assign(type);
-            obj2.iconSrc = utils_AvatarUtils.ensureAvatarSource(_modDef8558).uri;
+            obj2.iconSrc = utils_AvatarUtils.ensureAvatarSource(_modDef8559).uri;
             if (null != role.colorString) {
               let hex2intResult = utils_ColorUtils.hex2int(role.colorString);
               const tmpResult10 = utils_ColorUtils;

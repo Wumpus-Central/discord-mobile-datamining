@@ -1,9 +1,9 @@
-// === Module 8185: IntegrationPermissionUtils ===
+// === Module 8186: IntegrationPermissionUtils ===
 
-// Module 8185 (IntegrationPermissionUtils)
+// Module 8186 (IntegrationPermissionUtils)
 import BigFlagUtilsAll from "BigFlagUtils" /* 1083 */;
-import Server from "Server" /* 2118 */;
-import ApplicationCommandTypes from "ApplicationCommandTypes" /* 5695 */;
+import Server from "Server" /* 2119 */;
+import ApplicationCommandTypes from "ApplicationCommandTypes" /* 5696 */;
 import _slicedToArray from "module_32" /* 32 */;
 
 const require = globalThis.__r;

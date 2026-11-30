@@ -2,13 +2,13 @@
 
 // Module 20362 (FriendOnlineTimer)
 import DurationsDefault from "Durations" /* 1088 */;
-import HTTPUtils from "HTTPUtils" /* 1285 */;
-import UserSettings from "UserSettings" /* 4868 */;
+import HTTPUtils from "HTTPUtils" /* 1286 */;
+import UserSettings from "UserSettings" /* 4869 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
-import SelfPresenceStore from "SelfPresenceStore" /* 7654 */;
+import SelfPresenceStore from "SelfPresenceStore" /* 7655 */;
 import FriendOnlineTimerStore from "FriendOnlineTimerStore" /* 20363 */;
-import AutomaticLifecycleManager from "AutomaticLifecycleManager" /* 7475 */;
+import AutomaticLifecycleManager from "AutomaticLifecycleManager" /* 7476 */;
 
 require = fn;
 let closure_10 = async function _reportSessionMeaningfullyOnline() {

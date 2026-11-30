@@ -1,7 +1,7 @@
 // === Module 12561: GoogleWalletExperiment ===
 
 // Module 12561 (GoogleWalletExperiment)
-import ApexExperiment from "ApexExperiment" /* 1451 */;
+import ApexExperiment from "ApexExperiment" /* 1452 */;
 import size from "module_2" /* 2 */;
 
 const obj = { kind: "user", name: "2026-03-age-verification-google-wallet", defaultConfig: { enabled: false }, variations: null };

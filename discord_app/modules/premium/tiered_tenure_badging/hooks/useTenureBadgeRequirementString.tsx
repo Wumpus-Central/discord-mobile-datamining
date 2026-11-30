@@ -2,8 +2,8 @@
 
 // Module 9851 (useTenureBadgeRequirementString)
 import util from "util" /* 1112 */;
-import PremiumConstants from "PremiumConstants" /* 1389 */;
-import TieredTenureBadgeUtils from "TieredTenureBadgeUtils" /* 6176 */;
+import PremiumConstants from "PremiumConstants" /* 1390 */;
+import TieredTenureBadgeUtils from "TieredTenureBadgeUtils" /* 6177 */;
 import useTenureBadging from "useTenureBadging" /* 9852 */;
 import size from "module_2" /* 2 */;
 

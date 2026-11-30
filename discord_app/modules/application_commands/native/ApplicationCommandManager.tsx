@@ -2,13 +2,13 @@
 
 // Module 13387 (ApplicationCommandManager)
 import applyDefault from "apply" /* 12 */;
-import Server from "Server" /* 2118 */;
-import HapticUtils from "HapticUtils" /* 5259 */;
-import RegexUtilsDefault from "RegexUtils" /* 5668 */;
-import ApplicationCommandTypes from "ApplicationCommandTypes" /* 5695 */;
-import AppAnalyticsUtils from "AppAnalyticsUtils" /* 6013 */;
-import ApplicationCommandActionCreators from "ApplicationCommandActionCreators" /* 8181 */;
-import ApplicationCommandUtils from "ApplicationCommandUtils" /* 8184 */;
+import Server from "Server" /* 2119 */;
+import HapticUtils from "HapticUtils" /* 5260 */;
+import RegexUtilsDefault from "RegexUtils" /* 5669 */;
+import ApplicationCommandTypes from "ApplicationCommandTypes" /* 5696 */;
+import AppAnalyticsUtils from "AppAnalyticsUtils" /* 6014 */;
+import ApplicationCommandActionCreators from "ApplicationCommandActionCreators" /* 8182 */;
+import ApplicationCommandUtils from "ApplicationCommandUtils" /* 8185 */;
 import UploadAttachmentActionCreatorsDefault from "UploadAttachmentActionCreators" /* 10064 */;
 import ApplicationCommandOptionUtils from "ApplicationCommandOptionUtils" /* 10093 */;
 import ApplicationCommandQueryApiAll from "ApplicationCommandQueryApi" /* 10097 */;
@@ -20,18 +20,18 @@ import useCommandContext from "useCommandContext" /* 12479 */;
 import DraftCommandUtils from "DraftCommandUtils" /* 12999 */;
 import application_commands_ApplicationCommandValidationUtils from "application_commands/ApplicationCommandValidationUtils" /* 13133 */;
 import _slicedToArray from "module_32" /* 32 */;
-import DraftStore from "DraftStore" /* 8117 */;
-import ApplicationCommandStore from "ApplicationCommandStore" /* 8183 */;
+import DraftStore from "DraftStore" /* 8118 */;
+import ApplicationCommandStore from "ApplicationCommandStore" /* 8184 */;
 
 const ApplicationCommandActionCreatorsAll = ApplicationCommandActionCreators;
 
 require = fn;
-const DraftType = fn(8117).DraftType;
+const DraftType = fn(8118).DraftType;
 const Constants = fn(1071);
 ({ AnalyticEvents: closure_8, AutoCompleteResultTypes: closure_9, WHITESPACE_RE: closure_10 } = Constants);
-const ChannelAutocompleteConstants = fn(7074);
+const ChannelAutocompleteConstants = fn(7075);
 ({ COMMAND_SENTINEL: closure_11, formatGameMentionRaw: closure_12 } = ChannelAutocompleteConstants);
-const MediaKeyboardTarget = fn(1625).MediaKeyboardTarget;
+const MediaKeyboardTarget = fn(1626).MediaKeyboardTarget;
 const constants3 = { FULL_COMMAND: 0, [0]: "FULL_COMMAND", PARTIAL_COMMAND: 1, [1]: "PARTIAL_COMMAND" };
 const size = fn(2);
 let result = size.fileFinishedImporting("modules/application_commands/native/ApplicationCommandManager.tsx");
@@ -357,7 +357,7 @@ class ApplicationCommandManager {
           if (data != null) {
             type = data.option.type;
           }
-          return type === obj(2118).ApplicationCommandOptionType.ATTACHMENT;
+          return type === obj(2119).ApplicationCommandOptionType.ATTACHMENT;
         }
       });
       const parser3 = obj.parser;
@@ -377,7 +377,7 @@ class ApplicationCommandManager {
           if (data != null) {
             type = data.option.type;
           }
-          return type === obj(2118).ApplicationCommandOptionType.ATTACHMENT;
+          return type === obj(2119).ApplicationCommandOptionType.ATTACHMENT;
         }
       };
       parser3.addRule({
@@ -722,7 +722,7 @@ class ApplicationCommandManager {
                     function _loop() {
                       const substr = parts.slice(0, parts.length - c6);
                       const joined = substr.join(" ");
-                      const obj2 = obj(8184);
+                      const obj2 = obj(8185);
                       let tmp3 = obj;
                       const regExp = new RegExp("^" + RegexUtilsDefault.escape(joined), "i");
                       const matchingGroupCommands = obj2.getMatchingGroupCommands(contextCommands.contextCommands, regExp, closure_4, 2);
@@ -741,7 +741,7 @@ class ApplicationCommandManager {
                           tmp7 = null != dependencyMap;
                         }
                         obj = { channel, type: "channel" };
-                        const cachedApplicationSection = ApplicationCommandQueryApiAll.getCachedApplicationSection(obj, tmp3(2118).ApplicationCommandType.CHAT, first.applicationId);
+                        const cachedApplicationSection = ApplicationCommandQueryApiAll.getCachedApplicationSection(obj, tmp3(2119).ApplicationCommandType.CHAT, first.applicationId);
                         if (null == cachedApplicationSection) {
                           let obj5 = { v: null };
                         } else {
@@ -1248,9 +1248,9 @@ prototype["mergePropsAndUpdate"] = function mergePropsAndUpdate(editId) {
     if (tmp84) {
       let focused2 = editId.focused;
       if (!focused2) {
-        const keyboardType = obj10(5230).getKeyboardType();
-        focused2 = keyboardType !== obj10(1627).KeyboardTypes.SYSTEM;
-        const obj6 = obj10(5230);
+        const keyboardType = obj10(5231).getKeyboardType();
+        focused2 = keyboardType !== obj10(1628).KeyboardTypes.SYSTEM;
+        const obj6 = obj10(5231);
       }
       currentOption = self.getCurrentOption(focused2, editId.selectionStart);
       activeOption = currentOption;
@@ -1426,10 +1426,10 @@ prototype["mergePropsAndUpdate"] = function mergePropsAndUpdate(editId) {
       if (activeOption != null) {
         type = activeOption.type;
       }
-      if (type === tmp113(2118).ApplicationCommandOptionType.ATTACHMENT) {
+      if (type === tmp113(2119).ApplicationCommandOptionType.ATTACHMENT) {
         if (!self.optionValidationResults[activeOption.name].success) {
           const current2 = self.ref.current;
-          let obj2 = { type: tmp113(1627).KeyboardTypes.MEDIA, context: null };
+          let obj2 = { type: tmp113(1628).KeyboardTypes.MEDIA, context: null };
           let obj3 = { target: MediaKeyboardTarget.COMMAND, option: activeOption };
           obj2.context = obj3;
           current2.openCustomKeyboard(obj2);
@@ -1572,12 +1572,12 @@ prototype["mergePropsAndUpdate"] = function mergePropsAndUpdate(editId) {
       tmp140 = null != activeOption;
     }
     if (tmp140) {
-      tmp140 = activeOption.type !== tmp113(2118).ApplicationCommandOptionType.ATTACHMENT;
+      tmp140 = activeOption.type !== tmp113(2119).ApplicationCommandOptionType.ATTACHMENT;
     }
     if (tmp140) {
-      const keyboardType1 = tmp113(5230).getKeyboardType();
-      tmp140 = keyboardType1 !== tmp113(1627).KeyboardTypes.SYSTEM;
-      const tmp113Result2 = tmp113(5230);
+      const keyboardType1 = tmp113(5231).getKeyboardType();
+      tmp140 = keyboardType1 !== tmp113(1628).KeyboardTypes.SYSTEM;
+      const tmp113Result2 = tmp113(5231);
     }
     if (tmp140) {
       const current3 = self.ref.current;
@@ -1759,7 +1759,7 @@ prototype["mergePropsAndUpdate"] = function mergePropsAndUpdate(editId) {
           }
           if (!tmp60) {
             delete tmp[tmp2];
-            if (tmp56.type === obj10(2118).ApplicationCommandOptionType.ATTACHMENT) {
+            if (tmp56.type === obj10(2119).ApplicationCommandOptionType.ATTACHMENT) {
               let arr = items3.push(tmp57);
             }
           }

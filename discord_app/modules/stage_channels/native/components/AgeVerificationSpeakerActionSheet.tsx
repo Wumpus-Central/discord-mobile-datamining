@@ -2,17 +2,17 @@
 
 // Module 10340 (AgeVerificationSpeakerActionSheet)
 import nativeDefault from "native" /* 575 */;
-import useSafeAreaInsetsDefault from "useSafeAreaInsets" /* 1629 */;
-import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5257 */;
-import AgeVerificationAnalyticsUtils from "AgeVerificationAnalyticsUtils" /* 6828 */;
-import AgeVerificationActionCreatorsDefault from "AgeVerificationActionCreators" /* 7870 */;
+import useSafeAreaInsetsDefault from "useSafeAreaInsets" /* 1630 */;
+import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5258 */;
+import AgeVerificationAnalyticsUtils from "AgeVerificationAnalyticsUtils" /* 6829 */;
+import AgeVerificationActionCreatorsDefault from "AgeVerificationActionCreators" /* 7871 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
 const View = fn(17).View;
 const jsxProd = fn(21);
 ({ jsx: closure_4, jsxs: hasOwnProperty } = jsxProd);
-const createStyles = fn(5043);
+const createStyles = fn(5044);
 let obj2 = { container: { paddingVertical: nativeDefault.space.PX_12, gap: nativeDefault.space.PX_24 }, header: { alignItems: "center" }, title: { textAlign: "center" }, footer: null };
 let obj3 = { paddingVertical: nativeDefault.space.PX_12, gap: nativeDefault.space.PX_24 };
 obj2.footer = { gap: nativeDefault.space.PX_12 };
@@ -27,12 +27,12 @@ export default function AgeVerificationSpeakerActionSheet(onClose) {
     ActionSheetActionCreatorsDefault.hideActionSheet();
   }
   const tmp = closure_6();
-  let obj = { startExpanded: true, onDismiss: handleDismiss, contentStyles: { paddingBottom: useSafeAreaInsetsDefault().bottom }, header: closure_4(View, { style: tmp.header, children: closure_4(onClose(7257).TrafficConeSpotIllustration, { width: 120, height: 120 }) }), children: null };
+  let obj = { startExpanded: true, onDismiss: handleDismiss, contentStyles: { paddingBottom: useSafeAreaInsetsDefault().bottom }, header: closure_4(View, { style: tmp.header, children: closure_4(onClose(7258).TrafficConeSpotIllustration, { width: 120, height: 120 }) }), children: null };
   const obj3 = { style: tmp.container, children: null };
   const obj4 = { variant: "heading-lg/semibold", color: "mobile-text-heading-primary", style: tmp.title, children: null };
   const intl = onClose(1112).intl;
   obj4.children = intl.string(onClose(1112).t.zvubnM);
-  items = [closure_4(onClose(5634).Text, obj4), ];
+  items = [closure_4(onClose(5635).Text, obj4), ];
   const obj5 = { style: tmp.footer, children: null };
   const obj6 = {
     size: "lg",
@@ -47,15 +47,15 @@ export default function AgeVerificationSpeakerActionSheet(onClose) {
   };
   const intl2 = onClose(1112).intl;
   obj6.text = intl2.string(onClose(1112).t.KXVgjt);
-  const items1 = [closure_4(onClose(5641).Button, obj6), ];
+  const items1 = [closure_4(onClose(5642).Button, obj6), ];
   const obj7 = { size: "lg", onPress: handleDismiss, text: null, variant: "secondary" };
   const intl3 = onClose(1112).intl;
   obj7.text = intl3.string(onClose(1112).t.WAI6xu);
-  items1[1] = closure_4(onClose(5641).Button, obj7);
+  items1[1] = closure_4(onClose(5642).Button, obj7);
   obj5.children = items1;
   items[1] = closure_5(View, obj5);
   obj3.children = items;
   obj.children = closure_5(View, obj3);
-  return closure_4(onClose(7546).ActionSheet, obj);
+  return closure_4(onClose(7547).ActionSheet, obj);
 };
 export const AGE_VERIFICATION_SPEAKER_SHEET_KEY = "AgeVerificationSpeakerActionSheet";

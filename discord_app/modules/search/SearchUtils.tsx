@@ -5,19 +5,19 @@ import SnowflakeUtilsDefault from "SnowflakeUtils" /* 11 */;
 import applyDefault from "apply" /* 12 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import util from "util" /* 1112 */;
-import _modDef2169 from "module_2169" /* 2169 */;
-import UserUtilsDefault from "UserUtils" /* 5099 */;
-import useChannelName from "useChannelName" /* 5659 */;
+import _modDef2170 from "module_2170" /* 2170 */;
+import UserUtilsDefault from "UserUtils" /* 5100 */;
+import useChannelName from "useChannelName" /* 5660 */;
 import QueryTokenizerDefault from "QueryTokenizer" /* 13301 */;
 import SearchTokens from "SearchTokens" /* 13303 */;
 import _slicedToArray from "module_32" /* 32 */;
-import ChannelStore from "ChannelStore" /* 4892 */;
-import GuildChannelStore from "GuildChannelStore" /* 4973 */;
-import GuildNSFWAgreeStore from "GuildNSFWAgreeStore" /* 6834 */;
-import GuildStore from "GuildStore" /* 4914 */;
-import RelationshipStore from "RelationshipStore" /* 4985 */;
-import SelectedChannelStore from "SelectedChannelStore" /* 4946 */;
-import UserStore from "UserStore" /* 1387 */;
+import ChannelStore from "ChannelStore" /* 4893 */;
+import GuildChannelStore from "GuildChannelStore" /* 4974 */;
+import GuildNSFWAgreeStore from "GuildNSFWAgreeStore" /* 6835 */;
+import GuildStore from "GuildStore" /* 4915 */;
+import RelationshipStore from "RelationshipStore" /* 4986 */;
+import SelectedChannelStore from "SelectedChannelStore" /* 4947 */;
+import UserStore from "UserStore" /* 1388 */;
 
 const SearchTokensDefault = SearchTokens;
 
@@ -87,7 +87,7 @@ export function getSearchTabFetchId(searchContext, MESSAGES, searchResultsQuery)
   return "" + channelId + "-" + MESSAGES + "-" + searchResultsQuery;
 }
 export function getChannelActiveAgoTimestamp(arg0) {
-  const diffResult = _modDef2169().diff(_modDef2169(arg0), "s");
+  const diffResult = _modDef2170().diff(_modDef2170(arg0), "s");
   if (diffResult > c19) {
     const _Math5 = Math;
     const rounded = Math.round(diffResult / tmp3);
@@ -125,7 +125,7 @@ export function getChannelActiveAgoTimestamp(arg0) {
     const intl = util.intl;
     return intl.string(util.t["5Ldpkc"]);
   }
-  const obj = _modDef2169();
+  const obj = _modDef2170();
 }
 export function getIndexingErrorText(searchContext) {
   const type = searchContext.type;

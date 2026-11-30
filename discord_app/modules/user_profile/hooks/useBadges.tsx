@@ -3,9 +3,9 @@
 // Module 9504 (useBadges)
 import useStateFromStores from "useStateFromStores" /* 563 */;
 import util from "util" /* 1112 */;
-import UserSettings from "UserSettings" /* 4868 */;
-import StreamerModeStore from "StreamerModeStore" /* 5100 */;
-import UserStore from "UserStore" /* 1387 */;
+import UserSettings from "UserSettings" /* 4869 */;
+import StreamerModeStore from "StreamerModeStore" /* 5101 */;
+import UserStore from "UserStore" /* 1388 */;
 
 require = fn;
 const legacy_username = "legacy_username";

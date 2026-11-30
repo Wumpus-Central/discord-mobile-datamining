@@ -3,20 +3,20 @@
 // Module 16961 (DisplayNameStylesEditScreen)
 import discord_common_shallowEqual from "discord_common/shallowEqual" /* 558 */;
 import nativeDefault from "native" /* 575 */;
-import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1256 */;
-import DisplayNameStylesUtils from "DisplayNameStylesUtils" /* 1395 */;
-import DisplayNameEffect from "DisplayNameEffect" /* 1398 */;
-import useSafeAreaInsetsDefault from "useSafeAreaInsets" /* 1629 */;
-import _modDef1654 from "module_1654" /* 1654 */;
-import asyncRequireImpl from "asyncRequireImpl" /* 2120 */;
-import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5257 */;
-import HapticUtils from "HapticUtils" /* 5259 */;
+import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1257 */;
+import DisplayNameStylesUtils from "DisplayNameStylesUtils" /* 1396 */;
+import DisplayNameEffect from "DisplayNameEffect" /* 1399 */;
+import useSafeAreaInsetsDefault from "useSafeAreaInsets" /* 1630 */;
+import _modDef1655 from "module_1655" /* 1655 */;
+import asyncRequireImpl from "asyncRequireImpl" /* 2121 */;
+import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5258 */;
+import HapticUtils from "HapticUtils" /* 5260 */;
 import UserProfileActionCreators from "UserProfileActionCreators" /* 9435 */;
 import UserProfileSettingsActionCreators from "UserProfileSettingsActionCreators" /* 11956 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
-import AccessibilityStore from "AccessibilityStore" /* 5044 */;
-import UserStore from "UserStore" /* 1387 */;
+import AccessibilityStore from "AccessibilityStore" /* 5045 */;
+import UserStore from "UserStore" /* 1388 */;
 
 require = fn;
 function ApplyButton(onPress) {
@@ -42,8 +42,8 @@ function ApplyButton(onPress) {
   DisplayNameStylesEditScreenTsx1.__closure = items2;
   DisplayNameStylesEditScreenTsx1.__workletHash = 11149120055604;
   DisplayNameStylesEditScreenTsx1.__initData = tmp5;
-  const animatedProps = require("module_1654").useAnimatedProps(DisplayNameStylesEditScreenTsx1);
-  const obj2 = require("module_1654");
+  const animatedProps = require("module_1655").useAnimatedProps(DisplayNameStylesEditScreenTsx1);
+  const obj2 = require("module_1655");
   const items3 = [closure_19, visible, nativeDefault, stateFromStores, require("spring/spring").withSpring, closure_12];
   _require = undefined;
   importDefault = undefined;
@@ -99,7 +99,7 @@ function ApplyButton(onPress) {
   DisplayNameStylesEditScreenTsx2.__workletHash = 4978276148126;
   DisplayNameStylesEditScreenTsx2.__initData = tmp8;
   const items5 = [onPress];
-  const animatedStyle = require("module_1654").useAnimatedStyle(DisplayNameStylesEditScreenTsx2);
+  const animatedStyle = require("module_1655").useAnimatedStyle(DisplayNameStylesEditScreenTsx2);
   const callback = noop.useCallback(() => {
     const result = HapticUtils.triggerHapticFeedback(HapticUtils.HapticFeedbackTypes.IMPACT_MEDIUM);
     _undefined();
@@ -111,19 +111,19 @@ function ApplyButton(onPress) {
   obj5.text = intl.string(require("util").t["1Qm822"]);
   obj5.loading = onPress.loading;
   obj4.children = closure_13(require("components/Button/Button").Button, obj5);
-  obj3.children = closure_13(_modDef1654.View, obj4);
-  return closure_13(_modDef1654.View, obj3);
+  obj3.children = closure_13(_modDef1655.View, obj4);
+  return closure_13(_modDef1655.View, obj3);
 }
 get_ActivityIndicator = fn(17);
 ({ View: hasOwnProperty, ScrollView: closure_6, Pressable: metroImportDefault } = get_ActivityIndicator);
-const EFFECT_ORDER = fn(1396).EFFECT_ORDER;
+const EFFECT_ORDER = fn(1397).EFFECT_ORDER;
 const AnalyticEvents = fn(1071).AnalyticEvents;
-let closure_12 = fn(1625).MEDIA_PICKER_SEND_BUTTON_SPRING;
+let closure_12 = fn(1626).MEDIA_PICKER_SEND_BUTTON_SPRING;
 const jsxProd = fn(21);
 ({ jsx: map1, jsxs: closure_14 } = jsxProd);
-let items = [fn(1398).DisplayNameEffect.GRADIENT, fn(1398).DisplayNameEffect.GUMMY, fn(1398).DisplayNameEffect.PRISM];
+let items = [fn(1399).DisplayNameEffect.GRADIENT, fn(1399).DisplayNameEffect.GUMMY, fn(1399).DisplayNameEffect.PRISM];
 let closure_16 = { overrideSettings: true };
-const createStyles = fn(5043);
+const createStyles = fn(5044);
 let obj2 = { container: { flex: 1, backgroundColor: nativeDefault.colors.BACKGROUND_BASE_LOW }, contentContainer: null, fieldButtonGroup: null, fieldButton: null, fieldButtonBorder: null, fieldButtonLabel: null, fieldButtonChevron: null, fieldButtonTrailing: null, buttonContainer: null };
 let obj3 = { flex: 1, backgroundColor: nativeDefault.colors.BACKGROUND_BASE_LOW };
 obj2.contentContainer = { padding: nativeDefault.space.PX_16 };

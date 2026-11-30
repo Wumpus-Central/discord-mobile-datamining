@@ -3,13 +3,13 @@
 // Module 14901 (ContentInventoryActivityImageUtils)
 import _mod19 from "module_19" /* 19 */;
 import util from "util" /* 1112 */;
-import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1256 */;
-import AvatarUtilsDefault from "AvatarUtils" /* 1413 */;
-import Constants2 from "Constants" /* 2145 */;
-import PlatformsDefault from "Platforms" /* 6178 */;
-import useGetOrFetchApplications from "useGetOrFetchApplications" /* 7515 */;
-import ApplicationAssetUtils from "ApplicationAssetUtils" /* 7651 */;
-import conjurePresenceActivity from "conjurePresenceActivity" /* 7666 */;
+import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1257 */;
+import AvatarUtilsDefault from "AvatarUtils" /* 1414 */;
+import Constants2 from "Constants" /* 2146 */;
+import PlatformsDefault from "Platforms" /* 6179 */;
+import useGetOrFetchApplications from "useGetOrFetchApplications" /* 7516 */;
+import ApplicationAssetUtils from "ApplicationAssetUtils" /* 7652 */;
+import conjurePresenceActivity from "conjurePresenceActivity" /* 7667 */;
 import useGame from "useGame" /* 8720 */;
 import ContentInventoryTypes from "ContentInventoryTypes" /* 8758 */;
 import isCrunchyrollActivityDefault from "isCrunchyrollActivity" /* 8761 */;
@@ -17,7 +17,7 @@ import StageChannelRichPresenceUtils from "StageChannelRichPresenceUtils" /* 113
 import useEntryActivityAndApplicationDefault from "useEntryActivityAndApplication" /* 14902 */;
 import isOnXboxDefault from "isOnXbox" /* 14908 */;
 import isOnPlayStationDefault from "isOnPlayStation" /* 14909 */;
-import ApplicationStore from "ApplicationStore" /* 2165 */;
+import ApplicationStore from "ApplicationStore" /* 2166 */;
 import Constants from "Constants" /* 1071 */;
 import size from "module_2" /* 2 */;
 
@@ -214,7 +214,7 @@ function useRichImageForActivity(activity, activityApplication) {
   }
   const data = useGame.useGame(canonicalGameId).data;
   if (null == activity) {
-    return { largeImage: "t", smallImage: "formatToPlainString" };
+    return { largeImage: "find", smallImage: "AnalyticEvents" };
   } else {
     let large_image;
     if (activity != null) {

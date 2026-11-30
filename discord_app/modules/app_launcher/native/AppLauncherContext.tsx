@@ -1,7 +1,7 @@
 // === Module 12154: AppLauncherContext ===
 
 // Module 12154 (AppLauncherContext)
-import _mod1654 from "module_1654" /* 1654 */;
+import _mod1655 from "module_1655" /* 1655 */;
 import AppLauncherTypes from "AppLauncherTypes" /* 10091 */;
 import useDefaultAppLauncherWidth from "useDefaultAppLauncherWidth" /* 12155 */;
 import noop from "module_19" /* 19 */;
@@ -54,9 +54,9 @@ export function useRequiredAppLauncherContext() {
 export function useAppLauncherContext() {
   noop.useRef(obj.DISMISSED);
   const bottomSheetExpandReasonRef = noop.useRef(undefined);
-  obj = _mod1654;
+  obj = _mod1655;
   const sharedValue = obj.useSharedValue(-1);
-  const sharedValue1 = _mod1654.useSharedValue(0);
+  const sharedValue1 = _mod1655.useSharedValue(0);
   const TEXT = AppLauncherTypes.AppLauncherEntrypoint.TEXT;
   const defaultAppLauncherWidth = useDefaultAppLauncherWidth.useDefaultAppLauncherWidth(TEXT);
   c0 = false;

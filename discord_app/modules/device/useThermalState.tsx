@@ -1,8 +1,8 @@
 // === Module 15878: useThermalState ===
 
 // Module 15878 (useThermalState)
-import PlatformUtils from "PlatformUtils" /* 1379 */;
-import ThermalUtilsDefault from "ThermalUtils" /* 6041 */;
+import PlatformUtils from "PlatformUtils" /* 1380 */;
+import ThermalUtilsDefault from "ThermalUtils" /* 6042 */;
 import ThermalStates from "ThermalStates" /* 15879 */;
 import size from "module_2" /* 2 */;
 

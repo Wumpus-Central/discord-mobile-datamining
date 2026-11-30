@@ -3,9 +3,9 @@
 // Module 10119 (getCachedOrFetchActivityApplicationForLaunch)
 import fetchShelf from "fetchShelf" /* 10041 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
-import ApplicationStore from "ApplicationStore" /* 2165 */;
-import ApplicationRecord from "ApplicationRecord" /* 2143 */;
-import ChannelStore from "ChannelStore" /* 4892 */;
+import ApplicationStore from "ApplicationStore" /* 2166 */;
+import ApplicationRecord from "ApplicationRecord" /* 2144 */;
+import ChannelStore from "ChannelStore" /* 4893 */;
 
 require = fn;
 let closure_7 = async function _getCachedOrFetchActivityApplicationForLaunch() {

@@ -5,7 +5,7 @@ import Storage3 from "Storage" /* 510 */;
 import useConjureServerWidgetOffersDefault from "useConjureServerWidgetOffers" /* 15001 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
-import GuildStore from "GuildStore" /* 4914 */;
+import GuildStore from "GuildStore" /* 4915 */;
 import ConjureServerWidgetStore from "ConjureServerWidgetStore" /* 15000 */;
 
 const require = globalThis.__r;

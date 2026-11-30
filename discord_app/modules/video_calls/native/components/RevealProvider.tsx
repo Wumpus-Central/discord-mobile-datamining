@@ -6,8 +6,8 @@ import useIsActivityFocusedDefault from "useIsActivityFocused" /* 10019 */;
 import StatusBarDefault from "StatusBar" /* 10020 */;
 import HomeIndicatorDefault from "HomeIndicator" /* 10022 */;
 import noop from "module_19" /* 19 */;
-import ActionSheetStore from "ActionSheetStore" /* 5258 */;
-import GameConsoleStore from "GameConsoleStore" /* 5852 */;
+import ActionSheetStore from "ActionSheetStore" /* 5259 */;
+import GameConsoleStore from "GameConsoleStore" /* 5853 */;
 
 const require = globalThis.__r;
 
@@ -40,7 +40,7 @@ function useRevealProviderValue(arg0, channel) {
   }
   stateFromStores1 = tmp;
   const tmp8 = useIsActivityFocusedDefault(channel.id);
-  const tmp10 = tmp2(1379).isIOS() && tmp8;
+  const tmp10 = tmp2(1380).isIOS() && tmp8;
   importDefault = tmp10;
   const items2 = [tmp, tmp10];
   return noop.useMemo(() => ({ reveal: stateFromStores1, prefersDeferringSystemGestures }), items2);

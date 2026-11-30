@@ -1,7 +1,7 @@
 // === Module 16299: useAnnounceError ===
 
 // Module 16299 (useAnnounceError)
-import AccessibilityAnnouncer2 from "AccessibilityAnnouncer" /* 5052 */;
+import AccessibilityAnnouncer2 from "AccessibilityAnnouncer" /* 5053 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;

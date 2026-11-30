@@ -3,8 +3,8 @@
 // Module 17975 (useVoiceChannelStartTime)
 import ChannelInfoActionCreators from "ChannelInfoActionCreators" /* 11979 */;
 import noop from "module_19" /* 19 */;
-import GatewayConnectionStore from "GatewayConnectionStore" /* 5849 */;
-import GuildAvailabilityStore from "GuildAvailabilityStore" /* 6166 */;
+import GatewayConnectionStore from "GatewayConnectionStore" /* 5850 */;
+import GuildAvailabilityStore from "GuildAvailabilityStore" /* 6167 */;
 import VoiceChannelStartTimeStore from "VoiceChannelStartTimeStore" /* 11925 */;
 
 const require = globalThis.__r;

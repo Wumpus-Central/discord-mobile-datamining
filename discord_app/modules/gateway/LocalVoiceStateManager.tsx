@@ -1,25 +1,25 @@
 // === Module 15151: LocalVoiceStateManager ===
 
 // Module 15151 (LocalVoiceStateManager)
-import FlagUtils from "FlagUtils" /* 1405 */;
-import UserSettings from "UserSettings" /* 4868 */;
-import StreamKeyUtils from "StreamKeyUtils" /* 6816 */;
+import FlagUtils from "FlagUtils" /* 1406 */;
+import UserSettings from "UserSettings" /* 4869 */;
+import StreamKeyUtils from "StreamKeyUtils" /* 6817 */;
 import isClipsEnabled from "isClipsEnabled" /* 14364 */;
 import StreamDrawingChannel from "StreamDrawingChannel" /* 15152 */;
 import StreamDrawingExperiment from "StreamDrawingExperiment" /* 15153 */;
-import PassTheControllerStore from "PassTheControllerStore" /* 5850 */;
-import ApplicationStreamingSettingsStore from "ApplicationStreamingSettingsStore" /* 6029 */;
+import PassTheControllerStore from "PassTheControllerStore" /* 5851 */;
+import ApplicationStreamingSettingsStore from "ApplicationStreamingSettingsStore" /* 6030 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
-import ChannelStore from "ChannelStore" /* 4892 */;
-import GuildStore from "GuildStore" /* 4914 */;
-import MediaEngineStore from "MediaEngineStore" /* 2132 */;
-import RTCRegionStore from "RTCRegionStore" /* 5942 */;
+import ChannelStore from "ChannelStore" /* 4893 */;
+import GuildStore from "GuildStore" /* 4915 */;
+import MediaEngineStore from "MediaEngineStore" /* 2133 */;
+import RTCRegionStore from "RTCRegionStore" /* 5943 */;
 import StateManager from "StateManager" /* 15149 */;
 
 require = fn;
 const Constants = fn(1071);
 ({ ChannelTypes: closure_9, VoiceFlags: closure_10 } = Constants);
-const StreamTypes = fn(6814).StreamTypes;
+const StreamTypes = fn(6815).StreamTypes;
 class LocalVoiceStateManager extends tmp3 {
   constructor(arg0) {
     tmp = new LocalVoiceStateManager(new.target);

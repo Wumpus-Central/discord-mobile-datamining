@@ -5,9 +5,9 @@ import initialize from "initialize" /* 504 */;
 import nativeDefault from "native" /* 575 */;
 import DurationsDefault from "Durations" /* 1088 */;
 import util from "util" /* 1112 */;
-import Text_Text from "Text/Text" /* 5634 */;
-import GameControllerIcon from "GameControllerIcon" /* 7756 */;
-import utils from "utils" /* 8589 */;
+import Text_Text from "Text/Text" /* 5635 */;
+import GameControllerIcon from "GameControllerIcon" /* 7757 */;
+import utils from "utils" /* 8590 */;
 import TrophyIcon from "TrophyIcon" /* 8800 */;
 import RetryIcon from "RetryIcon" /* 10687 */;
 import TimerIcon from "TimerIcon" /* 12123 */;
@@ -16,7 +16,7 @@ import NewUserIcon from "NewUserIcon" /* 14915 */;
 import FlashIcon from "FlashIcon" /* 14917 */;
 import TrendingType from "TrendingType" /* 14919 */;
 import noop from "module_19" /* 19 */;
-import LocaleStore from "LocaleStore" /* 2189 */;
+import LocaleStore from "LocaleStore" /* 2190 */;
 
 require = fn;
 class ActiveTimestamp {
@@ -62,7 +62,7 @@ const jsxProd = fn(21);
 let obj = { overlay: { text: "content-inventory-overlay-text-secondary", icon: nativeDefault.colors.CONTENT_INVENTORY_OVERLAY_TEXT_SECONDARY }, "user-profile": null };
 let obj2 = { text: "content-inventory-overlay-text-secondary", icon: nativeDefault.colors.CONTENT_INVENTORY_OVERLAY_TEXT_SECONDARY };
 obj["user-profile"] = { text: "text-subtle", icon: nativeDefault.colors.TEXT_SUBTLE };
-const createStyles = fn(5043);
+const createStyles = fn(5044);
 let closure_10 = createStyles.createStyles((arg0) => {
   obj = { icon: { width: 16, height: 16 }, badgeContainer: null };
   let tmp = null;

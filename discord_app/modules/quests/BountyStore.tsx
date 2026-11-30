@@ -1,9 +1,9 @@
-// === Module 8374: BountyStore ===
+// === Module 8375: BountyStore ===
 
-// Module 8374 (BountyStore)
+// Module 8375 (BountyStore)
 import initializeDefault from "initialize" /* 504 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
-import AdCreativeType from "AdCreativeType" /* 6878 */;
+import AdCreativeType from "AdCreativeType" /* 6879 */;
 
 require = fn;
 function resetStateForDeliveredBounties(items) {

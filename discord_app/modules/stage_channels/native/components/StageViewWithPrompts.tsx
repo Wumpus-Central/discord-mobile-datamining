@@ -2,8 +2,8 @@
 
 // Module 10265 (StageViewWithPrompts)
 import nativeDefault from "native" /* 575 */;
-import useSafeAreaInsetsDefault from "useSafeAreaInsets" /* 1629 */;
-import Text_Text from "Text/Text" /* 5634 */;
+import useSafeAreaInsetsDefault from "useSafeAreaInsets" /* 1630 */;
+import Text_Text from "Text/Text" /* 5635 */;
 import FocusedControls from "FocusedControls" /* 10267 */;
 import MicrophoneSpotIllustration from "MicrophoneSpotIllustration" /* 10291 */;
 import noop from "module_19" /* 19 */;
@@ -14,7 +14,7 @@ get_ActivityIndicator = fn(17);
 const jsxProd = fn(21);
 ({ jsx: hasOwnProperty, jsxs: closure_6 } = jsxProd);
 let closure_7 = fn(10266).CALL_ACTION_BAR_HEIGHT + 8;
-const createStyles = fn(5043);
+const createStyles = fn(5044);
 let obj2 = { scrollView: { flex: 1 }, container: { paddingHorizontal: 16, alignItems: "center" }, illustration: { marginTop: nativeDefault.space.PX_48, marginBottom: nativeDefault.space.PX_16 }, title: { marginTop: 16, marginBottom: 8, textAlign: "center" }, body: { fontSize: 14, textAlign: "center" }, prompts: { marginTop: 24, display: "flex", flexDirection: "column", width: "100%" } };
 const styles = createStyles.createStyles(obj2);
 const size = fn(2);

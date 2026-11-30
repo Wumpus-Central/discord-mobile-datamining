@@ -3,10 +3,10 @@
 // Module 17842 (MessagesItemAddFriendsWidget)
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1112 */;
-import RootNavigationRef from "RootNavigationRef" /* 5220 */;
-import Text_Text from "Text/Text" /* 5634 */;
-import Pressables from "Pressables" /* 6152 */;
-import InstantInviteActionCreatorsDefault from "InstantInviteActionCreators" /* 7819 */;
+import RootNavigationRef from "RootNavigationRef" /* 5221 */;
+import Text_Text from "Text/Text" /* 5635 */;
+import Pressables from "Pressables" /* 6153 */;
+import InstantInviteActionCreatorsDefault from "InstantInviteActionCreators" /* 7820 */;
 import IconActionButtonDefault from "IconActionButton" /* 14075 */;
 import _modDef15266 from "module_15266" /* 15266 */;
 import _modDef17843 from "module_17843" /* 17843 */;
@@ -223,7 +223,7 @@ const InstantInviteSources = fn(1071).InstantInviteSources;
 const jsxProd = fn(21);
 ({ jsx: metroImportDefault, jsxs: closure_8 } = jsxProd);
 const sum = fn(14075).ICON_ACTION_BUTTON_SIZE + nativeDefault.space.PX_16;
-const createStyles = fn(5043);
+const createStyles = fn(5044);
 let obj = { container: { height: sum, paddingHorizontal: nativeDefault.space.PX_8, justifyContent: "space-between", flexDirection: "row", alignItems: "center" }, title: null, actions: null, actionIcon: null };
 let obj3 = { height: sum, paddingHorizontal: nativeDefault.space.PX_8, justifyContent: "space-between", flexDirection: "row", alignItems: "center" };
 obj.title = { flexDirection: "row", alignItems: "center", borderRadius: nativeDefault.radii.md, paddingHorizontal: nativeDefault.space.PX_8, paddingVertical: nativeDefault.space.PX_12 };

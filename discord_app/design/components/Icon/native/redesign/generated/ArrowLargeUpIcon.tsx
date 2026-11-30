@@ -2,7 +2,7 @@
 
 // Module 11913 (ArrowLargeUpIcon)
 import nativeDefault from "native" /* 575 */;
-import BaseIconImage from "BaseIconImage" /* 5729 */;
+import BaseIconImage from "BaseIconImage" /* 5730 */;
 import _mod11914 from "module_11914" /* 11914 */;
 import noop from "module_19" /* 19 */;
 

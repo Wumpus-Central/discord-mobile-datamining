@@ -2,7 +2,7 @@
 
 // Module 9638 (NitroWheelIcon)
 import nativeDefault from "native" /* 575 */;
-import BaseIconImage from "BaseIconImage" /* 5729 */;
+import BaseIconImage from "BaseIconImage" /* 5730 */;
 import _mod9639 from "module_9639" /* 9639 */;
 import noop from "module_19" /* 19 */;
 

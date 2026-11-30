@@ -2,8 +2,8 @@
 
 // Module 19807 (setupLoadFromMessageManagerHandlers)
 import DurationsDefault from "Durations" /* 1088 */;
-import ChannelSectionStore from "ChannelSectionStore" /* 6952 */;
-import SelectedChannelStore from "SelectedChannelStore" /* 4946 */;
+import ChannelSectionStore from "ChannelSectionStore" /* 6953 */;
+import SelectedChannelStore from "SelectedChannelStore" /* 4947 */;
 
 let closure_2 = 5 * DurationsDefault.Millis.SECOND;
 const size = fn(2);

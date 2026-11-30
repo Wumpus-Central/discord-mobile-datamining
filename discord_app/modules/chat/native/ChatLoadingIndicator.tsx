@@ -4,22 +4,22 @@
 import initialize from "initialize" /* 504 */;
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1112 */;
-import _mod1654 from "module_1654" /* 1654 */;
-import timing_timing from "timing/timing" /* 5253 */;
-import Text_Text from "Text/Text" /* 5634 */;
-import actions_AlertActionCreatorsDefault from "actions/AlertActionCreators" /* 6047 */;
-import Pressables from "Pressables" /* 6152 */;
+import _mod1655 from "module_1655" /* 1655 */;
+import timing_timing from "timing/timing" /* 5254 */;
+import Text_Text from "Text/Text" /* 5635 */;
+import actions_AlertActionCreatorsDefault from "actions/AlertActionCreators" /* 6048 */;
+import Pressables from "Pressables" /* 6153 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
-import AccessibilityStore from "AccessibilityStore" /* 5044 */;
-import GatewayConnectionStore from "GatewayConnectionStore" /* 5849 */;
-import MessageStore from "MessageStore" /* 6391 */;
-import SelectedChannelStore from "SelectedChannelStore" /* 4946 */;
-import UserStore from "UserStore" /* 1387 */;
-import AppStateStore from "AppStateStore" /* 2119 */;
+import AccessibilityStore from "AccessibilityStore" /* 5045 */;
+import GatewayConnectionStore from "GatewayConnectionStore" /* 5850 */;
+import MessageStore from "MessageStore" /* 6392 */;
+import SelectedChannelStore from "SelectedChannelStore" /* 4947 */;
+import UserStore from "UserStore" /* 1388 */;
+import AppStateStore from "AppStateStore" /* 2120 */;
 
 const require = globalThis.__r;
-const _modDef1654 = _mod1654;
+const _modDef1655 = _mod1655;
 
 require = fn;
 function openLoadingIndicatorDebugBody() {
@@ -58,7 +58,7 @@ const View = fn(17).View;
 const AppStates = fn(1071).AppStates;
 const jsxProd = fn(21);
 ({ jsx: map1, jsxs: closure_14, Fragment: closure_15 } = jsxProd);
-const createStyles = fn(5043);
+const createStyles = fn(5044);
 let obj = { container: { flexDirection: "row", alignItems: "center", gap: 4 }, pulse: null };
 let size = { height: 8, width: 8, borderRadius: nativeDefault.radii.round, backgroundColor: nativeDefault.colors.BACKGROUND_BRAND };
 obj.pulse = size;
@@ -237,7 +237,7 @@ export function ChannelHeaderLoadingIndicator() {
     }
     return isStaffResult;
   });
-  const items2 = [closure_19, stateFromStores, _mod1654.withRepeat, _mod1654.withSequence, timing_timing.withTiming, _mod1654.Easing];
+  const items2 = [closure_19, stateFromStores, _mod1655.withRepeat, _mod1655.withSequence, timing_timing.withTiming, _mod1655.Easing];
   c0 = undefined;
   c1 = undefined;
   c2 = undefined;
@@ -289,11 +289,11 @@ export function ChannelHeaderLoadingIndicator() {
   ChatLoadingIndicatorTsx1.__workletHash = 6182376502575;
   ChatLoadingIndicatorTsx1.__initData = tmp6;
   let obj4 = { style: tmp.container, children: null };
-  const animatedStyle = _mod1654.useAnimatedStyle(ChatLoadingIndicatorTsx1);
+  const animatedStyle = _mod1655.useAnimatedStyle(ChatLoadingIndicatorTsx1);
   const obj5 = { style: null };
   const items4 = [tmp.pulse, animatedStyle];
   obj5.style = items4;
-  const items5 = [state(_modDef1654.View, obj5), ];
+  const items5 = [state(_modDef1655.View, obj5), ];
   const obj6 = { variant: "body-xs/medium", color: "text-muted", children: null };
   const intl = util.intl;
   obj6.children = intl.string(util.t.JwIJMV);

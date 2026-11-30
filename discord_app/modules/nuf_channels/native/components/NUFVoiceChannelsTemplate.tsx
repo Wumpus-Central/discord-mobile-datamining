@@ -1,11 +1,11 @@
-// === Module 8460: NUFVoiceChannelsTemplate ===
+// === Module 8461: NUFVoiceChannelsTemplate ===
 
-// Module 8460 (NUFVoiceChannelsTemplate)
-import KeyboardManagerUtilsAll from "KeyboardManagerUtils" /* 2019 */;
-import SelectedChannelActionCreatorsDefault from "SelectedChannelActionCreators" /* 6797 */;
-import NUFChannelsManagerDefault from "NUFChannelsManager" /* 8453 */;
-import NUFTemplateDefault from "NUFTemplate" /* 8461 */;
-import _modDef8462 from "module_8462" /* 8462 */;
+// Module 8461 (NUFVoiceChannelsTemplate)
+import KeyboardManagerUtilsAll from "KeyboardManagerUtils" /* 2020 */;
+import SelectedChannelActionCreatorsDefault from "SelectedChannelActionCreators" /* 6798 */;
+import NUFChannelsManagerDefault from "NUFChannelsManager" /* 8454 */;
+import NUFTemplateDefault from "NUFTemplate" /* 8462 */;
+import _modDef8463 from "module_8463" /* 8463 */;
 import noop from "module_19" /* 19 */;
 
 const require = fn;
@@ -20,7 +20,7 @@ export default function NUFVoiceChannelsTemplate(channel) {
   obj.title = intl.string(channel(1112).t.w5HAll);
   const intl2 = channel(1112).intl;
   obj.description = intl2.string(channel(1112).t.Ww4hhq);
-  obj.imageSrc = _modDef8462;
+  obj.imageSrc = _modDef8463;
   const intl3 = channel(1112).intl;
   obj.CTALabel = intl3.string(channel(1112).t.eIi3Om);
   obj.onCTAPress = function onCTAPress() {

@@ -2,16 +2,16 @@
 
 // Module 9720 (RoleSubscriptionEmojiUpsellAlert)
 import util from "util" /* 1112 */;
-import GuildActionCreatorsDefault from "GuildActionCreators" /* 6991 */;
+import GuildActionCreatorsDefault from "GuildActionCreators" /* 6992 */;
 import _modDef9588 from "module_9588" /* 9588 */;
 import CreatorRevenueButton from "CreatorRevenueButton" /* 9721 */;
 import noop from "module_19" /* 19 */;
-import GuildStore from "GuildStore" /* 4914 */;
+import GuildStore from "GuildStore" /* 4915 */;
 
 const require = globalThis.__r;
 
 require = fn;
-const StaticChannelRoute = fn(4899).StaticChannelRoute;
+const StaticChannelRoute = fn(4900).StaticChannelRoute;
 const jsx = fn(21).jsx;
 let size = fn(2);
 let result = size.fileFinishedImporting("modules/guild_role_subscriptions/native/emoji_upsell/RoleSubscriptionEmojiUpsellAlert.tsx");

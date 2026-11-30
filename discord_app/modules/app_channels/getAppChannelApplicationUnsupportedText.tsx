@@ -1,8 +1,8 @@
-// === Module 8540: getAppChannelApplicationUnsupportedText ===
+// === Module 8541: getAppChannelApplicationUnsupportedText ===
 
-// Module 8540 (getAppChannelApplicationUnsupportedText)
+// Module 8541 (getAppChannelApplicationUnsupportedText)
 import util from "util" /* 1112 */;
-import GuildEmbeddedApplicationUnsupportedReason from "GuildEmbeddedApplicationUnsupportedReason" /* 8541 */;
+import GuildEmbeddedApplicationUnsupportedReason from "GuildEmbeddedApplicationUnsupportedReason" /* 8542 */;
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/app_channels/getAppChannelApplicationUnsupportedText.tsx");

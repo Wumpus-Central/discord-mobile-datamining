@@ -2,7 +2,7 @@
 
 // Module 10315 (DoorExitIcon)
 import nativeDefault from "native" /* 575 */;
-import BaseIconImage from "BaseIconImage" /* 5729 */;
+import BaseIconImage from "BaseIconImage" /* 5730 */;
 import _mod10316 from "module_10316" /* 10316 */;
 import noop from "module_19" /* 19 */;
 

@@ -2,10 +2,10 @@
 
 // Module 12025 (useScrollHandlers)
 import LoggerDefault from "Logger" /* 3 */;
-import ReactBatchUpdates from "ReactBatchUpdates" /* 1263 */;
-import useIsScreenReaderEnabled from "useIsScreenReaderEnabled" /* 5273 */;
-import QuestTypes from "QuestTypes" /* 6874 */;
-import IOSAnchoredChatScrollerExperiment from "IOSAnchoredChatScrollerExperiment" /* 8339 */;
+import ReactBatchUpdates from "ReactBatchUpdates" /* 1264 */;
+import useIsScreenReaderEnabled from "useIsScreenReaderEnabled" /* 5274 */;
+import QuestTypes from "QuestTypes" /* 6875 */;
+import IOSAnchoredChatScrollerExperiment from "IOSAnchoredChatScrollerExperiment" /* 8340 */;
 import DimensionActionCreatorsDefault from "DimensionActionCreators" /* 11542 */;
 import NativeChatUtilsDefault from "NativeChatUtils" /* 12018 */;
 import ChatChangesetUpdateTracker from "ChatChangesetUpdateTracker" /* 12020 */;

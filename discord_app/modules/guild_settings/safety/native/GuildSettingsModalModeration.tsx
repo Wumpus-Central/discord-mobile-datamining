@@ -3,20 +3,20 @@
 // Module 19945 (GuildSettingsModalModeration)
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1112 */;
-import HelpdeskUtilsDefault from "HelpdeskUtils" /* 2188 */;
-import NavScrim from "NavScrim" /* 5617 */;
-import Text_Text from "Text/Text" /* 5634 */;
-import Stack_Stack from "Stack/Stack" /* 6115 */;
-import TableRowGroup from "TableRowGroup" /* 6140 */;
-import TableRadioRow from "TableRadioRow" /* 7253 */;
-import TableSwitchRow from "TableSwitchRow" /* 7549 */;
-import HeaderActionButton from "HeaderActionButton" /* 7751 */;
-import Form from "Form" /* 8088 */;
-import useUserIsTeen from "useUserIsTeen" /* 8211 */;
-import GuildSettingsActionCreatorsDefault from "GuildSettingsActionCreators" /* 8574 */;
+import HelpdeskUtilsDefault from "HelpdeskUtils" /* 2189 */;
+import NavScrim from "NavScrim" /* 5618 */;
+import Text_Text from "Text/Text" /* 5635 */;
+import Stack_Stack from "Stack/Stack" /* 6116 */;
+import TableRowGroup from "TableRowGroup" /* 6141 */;
+import TableRadioRow from "TableRadioRow" /* 7254 */;
+import TableSwitchRow from "TableSwitchRow" /* 7550 */;
+import HeaderActionButton from "HeaderActionButton" /* 7752 */;
+import Form from "Form" /* 8089 */;
+import useUserIsTeen from "useUserIsTeen" /* 8212 */;
+import GuildSettingsActionCreatorsDefault from "GuildSettingsActionCreators" /* 8575 */;
 import noop from "module_19" /* 19 */;
-import PermissionStore from "PermissionStore" /* 4975 */;
-import GuildSettingsStore from "GuildSettingsStore" /* 8575 */;
+import PermissionStore from "PermissionStore" /* 4976 */;
+import GuildSettingsStore from "GuildSettingsStore" /* 8576 */;
 
 require = fn;
 function GuildSettingsOwnerConfiguredContentLevel(guild) {
@@ -57,7 +57,7 @@ const Constants = fn(1071);
 ({ GuildFeatures: closure_6, HelpdeskArticles: metroImportDefault, Permissions: closure_8, GuildNSFWContentLevel: closure_9 } = Constants);
 const jsxProd = fn(21);
 ({ jsx: closure_10, jsxs: closure_11, Fragment: closure_12 } = jsxProd);
-const createStyles = fn(5043);
+const createStyles = fn(5044);
 let obj2 = { stack: { paddingHorizontal: nativeDefault.modules.mobile.TABLE_ROW_PADDING } };
 let closure_13 = createStyles.createLegacyClassComponentStyles(obj2);
 const PureComponent = noop.PureComponent;
@@ -138,7 +138,7 @@ prototype["renderVerificationLevelSection"] = function renderVerificationLevelSe
     obj.disabled = tmp5;
     return refs(TableRadioRow.TableRadioRow, obj, "level-" + value);
   });
-  return closure_10(self(7251).TableRadioGroup, obj, "level-section");
+  return closure_10(self(7252).TableRadioGroup, obj, "level-section");
 };
 prototype["renderExplicitContentFilter"] = function renderExplicitContentFilter() {
   const self = this;
@@ -167,7 +167,7 @@ prototype["renderExplicitContentFilter"] = function renderExplicitContentFilter(
     obj.disabled = tmp2;
     return refs(TableRadioRow.TableRadioRow, obj, "filter-" + value);
   });
-  return closure_10(self(7251).TableRadioGroup, obj, "filter-section");
+  return closure_10(self(7252).TableRadioGroup, obj, "filter-section");
 };
 prototype["render"] = function render() {
   const props = this.props;
@@ -201,14 +201,14 @@ prototype["handleVerificationLevelChange"] = function handleVerificationLevelCha
 prototype["handleExplicitContentFilterChange"] = function handleExplicitContentFilterChange(explicitContentFilter) {
   GuildSettingsActionCreatorsDefault.updateGuild({ explicitContentFilter });
 };
-GuildSettingsModalModeration.contextType = fn(5104).ThemeContext;
+GuildSettingsModalModeration.contextType = fn(5105).ThemeContext;
 const size = fn(2);
 const result = size.fileFinishedImporting("modules/guild_settings/safety/native/GuildSettingsModalModeration.tsx");
 
 export default function ConnectedGuildSettingsModalModeration(contentContainerStyle) {
   guild = undefined;
-  const navigation = guild(1501).useNavigation();
-  const obj = guild(1501);
+  const navigation = guild(1502).useNavigation();
+  const obj = guild(1502);
   items = [GuildSettingsStore];
   const stateFromStoresObject = guild(504).useStateFromStoresObject(items, () => {
     props = props.getProps();

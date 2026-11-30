@@ -3,14 +3,14 @@
 // Module 19537 (ActivityShelfItem)
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1112 */;
-import native from "native" /* 1186 */;
-import getDevicePixelRatioDefault from "getDevicePixelRatio" /* 2023 */;
-import native2 from "native" /* 5104 */;
-import Text_Text from "Text/Text" /* 5634 */;
-import ApplicationCommandTypes from "ApplicationCommandTypes" /* 5695 */;
-import Pressables from "Pressables" /* 6152 */;
-import NicknameUtilsDefault from "NicknameUtils" /* 6807 */;
-import NativeViewDefault from "NativeView" /* 7055 */;
+import native from "native" /* 1187 */;
+import getDevicePixelRatioDefault from "getDevicePixelRatio" /* 2024 */;
+import native2 from "native" /* 5105 */;
+import Text_Text from "Text/Text" /* 5635 */;
+import ApplicationCommandTypes from "ApplicationCommandTypes" /* 5696 */;
+import Pressables from "Pressables" /* 6153 */;
+import NicknameUtilsDefault from "NicknameUtils" /* 6808 */;
+import NativeViewDefault from "NativeView" /* 7056 */;
 import TestModeUtils from "TestModeUtils" /* 9314 */;
 import useEmbeddedActivityBackgroundDefault from "useEmbeddedActivityBackground" /* 10253 */;
 import useActivityShelfItem from "useActivityShelfItem" /* 13029 */;
@@ -90,13 +90,13 @@ function ParticipantsText(arg0) {
   return React5(tmp2Result, obj2);
 }
 const ThemeTypes = fn(1071).ThemeTypes;
-const ANDROID_FOREGROUND_RIPPLE = fn(1190).ANDROID_FOREGROUND_RIPPLE;
+const ANDROID_FOREGROUND_RIPPLE = fn(1191).ANDROID_FOREGROUND_RIPPLE;
 const jsxProd = fn(21);
 ({ jsx: closure_6, Fragment: metroImportDefault, jsxs: closure_8 } = jsxProd);
-const createStyles = fn(5043);
+const createStyles = fn(5044);
 let obj2 = { container: { borderRadius: nativeDefault.radii.md, overflow: "hidden", height: 120, position: "relative", backgroundColor: "black", justifyContent: "center" }, imageOuterContainer: { justifyContent: "center", alignItems: "center" }, ongoingActivityJoinedContainer: { position: "absolute", width: "100%", height: "100%", backgroundColor: "rgba(255,255,255,0.5)", zIndex: 1 }, overlayBubble: null, participantsContainer: null, participantsText: null, developerIconContainer: null, developerIconColor: null };
 let obj4 = { backgroundColor: null, borderRadius: null };
-const ColorUtils = fn(5040);
+const ColorUtils = fn(5041);
 obj4.backgroundColor = ColorUtils.hexWithOpacity(nativeDefault.unsafe_rawColors.BLACK, 0.5);
 obj4.borderRadius = nativeDefault.radii.round;
 obj2.overlayBubble = obj4;

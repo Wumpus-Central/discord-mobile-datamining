@@ -1,14 +1,14 @@
-// === Module 6794: stores/AnalyticsTrackingStore ===
+// === Module 6795: stores/AnalyticsTrackingStore ===
 
-// Module 6794 (stores/AnalyticsTrackingStore)
+// Module 6795 (stores/AnalyticsTrackingStore)
 import DispatcherDefault from "Dispatcher" /* 572 */;
-import AnalyticsUtils2 from "AnalyticsUtils" /* 1256 */;
-import discord_common_AnalyticsUtils from "discord_common/AnalyticsUtils" /* 1264 */;
-import SessionHeartbeatScheduler from "SessionHeartbeatScheduler" /* 6795 */;
+import AnalyticsUtils2 from "AnalyticsUtils" /* 1257 */;
+import discord_common_AnalyticsUtils from "discord_common/AnalyticsUtils" /* 1265 */;
+import SessionHeartbeatScheduler from "SessionHeartbeatScheduler" /* 6796 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
 
 require = fn;
-const AnalyticsUtils = fn(1264);
+const AnalyticsUtils = fn(1265);
 const obj2 = {
   dispatcher: DispatcherDefault,
   actionHandler: {

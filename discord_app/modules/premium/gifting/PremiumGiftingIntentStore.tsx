@@ -4,15 +4,15 @@
 import applyDefault from "apply" /* 12 */;
 import initializeDefault from "initialize" /* 504 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
-import UserSettings from "UserSettings" /* 4868 */;
+import UserSettings from "UserSettings" /* 4869 */;
 import FriendAnniversaryUtils from "FriendAnniversaryUtils" /* 12030 */;
 import FriendAnniversaryGate from "FriendAnniversaryGate" /* 12031 */;
-import ExperimentStore from "ExperimentStore" /* 5660 */;
-import ApexExperimentStore from "ApexExperimentStore" /* 1246 */;
-import UserAffinitiesV2Store from "UserAffinitiesV2Store" /* 8323 */;
-import UserSettingsProtoStore from "UserSettingsProtoStore" /* 1231 */;
-import ConsentStore from "ConsentStore" /* 6841 */;
-import RelationshipStore from "RelationshipStore" /* 4985 */;
+import ExperimentStore from "ExperimentStore" /* 5661 */;
+import ApexExperimentStore from "ApexExperimentStore" /* 1247 */;
+import UserAffinitiesV2Store from "UserAffinitiesV2Store" /* 8324 */;
+import UserSettingsProtoStore from "UserSettingsProtoStore" /* 1232 */;
+import ConsentStore from "ConsentStore" /* 6842 */;
+import RelationshipStore from "RelationshipStore" /* 4986 */;
 
 require = fn;
 function getCurrentTime() {
@@ -101,7 +101,7 @@ function generateFriendAnniversaries(c15) {
   highAffinity = dependencyMap;
   set1 = new Set();
   if (obj2.getFriendAnniversaryGateConfig({ location: "PremiumGiftingIntentStore generateFriendAnniversaries" }).enabled) {
-    const EnableFriendAnniversaryNotifications = highestAffinity(4868).EnableFriendAnniversaryNotifications;
+    const EnableFriendAnniversaryNotifications = highestAffinity(4869).EnableFriendAnniversaryNotifications;
     if (EnableFriendAnniversaryNotifications.getSetting()) {
       closure_15 = c15;
       const friendIDs = RelationshipStore.getFriendIDs();

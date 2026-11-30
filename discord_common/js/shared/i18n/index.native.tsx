@@ -1,92 +1,92 @@
-// === Module 2027: ? ===
+// === Module 2028: ? ===
 
-// Module 2027
-import i18nDefault from "i18n" /* 2028 */;
+// Module 2028
+import i18nDefault from "i18n" /* 2029 */;
 
 const require = globalThis.__r;
 
 const require = fn;
 let closure_2 = {
   bg() {
-    return require("module_2072");
-  },
-  cs() {
     return require("module_2073");
   },
-  da() {
+  cs() {
     return require("module_2074");
   },
-  de() {
+  da() {
     return require("module_2075");
   },
-  el() {
+  de() {
     return require("module_2076");
   },
-  () => require("module_2077"),
+  el() {
+    return require("module_2077");
+  },
   () => require("module_2078"),
   () => require("module_2079"),
   () => require("module_2080"),
+  () => require("module_2081"),
   fi() {
-    return require("module_2081");
-  },
-  fr() {
     return require("module_2082");
   },
-  hi() {
+  fr() {
     return require("module_2083");
   },
-  hr() {
+  hi() {
     return require("module_2084");
   },
-  hu() {
+  hr() {
     return require("module_2085");
   },
-  id() {
+  hu() {
     return require("module_2086");
   },
-  it() {
+  id() {
     return require("module_2087");
   },
-  ja() {
+  it() {
     return require("module_2088");
   },
-  ko() {
+  ja() {
     return require("module_2089");
   },
-  lt() {
+  ko() {
     return require("module_2090");
   },
-  nl() {
+  lt() {
     return require("module_2091");
   },
-  no() {
+  nl() {
     return require("module_2092");
   },
-  pl() {
+  no() {
     return require("module_2093");
   },
-  () => require("module_2094"),
-  ro() {
-    return require("module_2095");
+  pl() {
+    return require("module_2094");
   },
-  ru() {
+  () => require("module_2095"),
+  ro() {
     return require("module_2096");
   },
-  () => require("module_2097"),
-  th() {
-    return require("module_2098");
+  ru() {
+    return require("module_2097");
   },
-  tr() {
+  () => require("module_2098"),
+  th() {
     return require("module_2099");
   },
-  uk() {
+  tr() {
     return require("module_2100");
   },
-  vi() {
+  uk() {
     return require("module_2101");
   },
-  () => require("module_2102"),
-  () => require("module_2103")
+  vi() {
+    return require("module_2102");
+  },
+  () => require("module_2103"),
+  () => require("module_2104")
 };
 const size = fn(2);
 const result = size.fileFinishedImporting("../discord_common/js/shared/i18n/index.native.tsx");
@@ -103,6 +103,6 @@ export default new i18nDefault({
     }
   },
   getLanguages() {
-    return require("module_2104");
+    return require("module_2105");
   }
 });

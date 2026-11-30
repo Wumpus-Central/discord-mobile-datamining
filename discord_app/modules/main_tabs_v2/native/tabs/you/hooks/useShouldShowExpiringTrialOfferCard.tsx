@@ -9,7 +9,7 @@ import NoticeStore from "NoticeStore" /* 15220 */;
 
 require = fn;
 const NoticeTypes = fn(1071).NoticeTypes;
-const PremiumSubscriptionSKUs = fn(1389).PremiumSubscriptionSKUs;
+const PremiumSubscriptionSKUs = fn(1390).PremiumSubscriptionSKUs;
 let closure_6 = 10 * DurationsDefault.Millis.SECOND;
 const size = fn(2);
 const result = size.fileFinishedImporting("modules/main_tabs_v2/native/tabs/you/hooks/useShouldShowExpiringTrialOfferCard.tsx");

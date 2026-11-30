@@ -6,7 +6,7 @@ import DispatcherDefault from "Dispatcher" /* 572 */;
 import DurationsDefault from "Durations" /* 1088 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import StorefrontPromotionOverrideStore from "StorefrontPromotionOverrideStore" /* 9313 */;
-import SocialLayerStorefrontStore from "SocialLayerStorefrontStore" /* 7590 */;
+import SocialLayerStorefrontStore from "SocialLayerStorefrontStore" /* 7591 */;
 
 const require = globalThis.__r;
 

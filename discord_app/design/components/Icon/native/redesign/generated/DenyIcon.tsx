@@ -2,7 +2,7 @@
 
 // Module 9077 (DenyIcon)
 import nativeDefault from "native" /* 575 */;
-import BaseIconImage from "BaseIconImage" /* 5729 */;
+import BaseIconImage from "BaseIconImage" /* 5730 */;
 import _mod9078 from "module_9078" /* 9078 */;
 import noop from "module_19" /* 19 */;
 

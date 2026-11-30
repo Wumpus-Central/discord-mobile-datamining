@@ -5,7 +5,7 @@ import initialize from "initialize" /* 504 */;
 import DevToolsActionCreators from "DevToolsActionCreators" /* 17216 */;
 import DevToolsScreens from "DevToolsScreens" /* 17220 */;
 import _slicedToArray from "module_32" /* 32 */;
-import DevToolsSettingsStore from "DevToolsSettingsStore" /* 8384 */;
+import DevToolsSettingsStore from "DevToolsSettingsStore" /* 8385 */;
 
 require = fn;
 function getSortedDevToolsScreens() {

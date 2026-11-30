@@ -6,7 +6,7 @@ import validateConjureAppFrameDefault from "validateConjureAppFrame" /* 15873 */
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 
 require = fn;
-const Constants = fn(5797);
+const Constants = fn(5798);
 ({ RPC_AUTHENTICATED_SCOPE, RPC_EMBEDDED_APP_SCOPE, RPC_SCOPE_CONFIG } = Constants);
 const RPCCommands = fn(1071).RPCCommands;
 let obj = { [RPC_SCOPE_CONFIG.ANY]: items };

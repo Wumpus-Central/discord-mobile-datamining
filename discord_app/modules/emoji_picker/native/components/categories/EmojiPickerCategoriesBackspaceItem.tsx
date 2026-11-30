@@ -2,7 +2,7 @@
 
 // Module 9798 (EmojiPickerCategoriesBackspaceItem)
 import util from "util" /* 1112 */;
-import Timers from "Timers" /* 4887 */;
+import Timers from "Timers" /* 4888 */;
 import BackspaceIcon from "BackspaceIcon" /* 9799 */;
 import noop from "module_19" /* 19 */;
 

@@ -3,7 +3,7 @@
 // Module 14380 (formatUsernameOnClick)
 import enhanced_role_colors_EnhancedRoleColorUtils from "enhanced_role_colors/EnhancedRoleColorUtils" /* 9080 */;
 import createDisplayNameStylesMobile from "createDisplayNameStylesMobile" /* 12011 */;
-import UserStore from "UserStore" /* 1387 */;
+import UserStore from "UserStore" /* 1388 */;
 
 require = fn;
 const size = fn(2);

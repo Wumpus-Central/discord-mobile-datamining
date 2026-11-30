@@ -5,7 +5,7 @@ import initializeDefault from "initialize" /* 504 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import conjureOverlayApps from "conjureOverlayApps" /* 15182 */;
 import LayoutStore from "LayoutStore" /* 15176 */;
-import ConjureProjectStore from "ConjureProjectStore" /* 6934 */;
+import ConjureProjectStore from "ConjureProjectStore" /* 6935 */;
 
 require = fn;
 function syncProjects() {

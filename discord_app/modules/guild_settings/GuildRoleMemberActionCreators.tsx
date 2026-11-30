@@ -1,11 +1,11 @@
-// === Module 7487: GuildRoleMemberActionCreators ===
+// === Module 7488: GuildRoleMemberActionCreators ===
 
-// Module 7487 (GuildRoleMemberActionCreators)
+// Module 7488 (GuildRoleMemberActionCreators)
 import DispatcherDefault from "Dispatcher" /* 572 */;
-import privDefault from "priv" /* 1455 */;
-import GuildActionCreatorsDefault from "GuildActionCreators" /* 6991 */;
+import privDefault from "priv" /* 1456 */;
+import GuildActionCreatorsDefault from "GuildActionCreators" /* 6992 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
-import GuildRoleMemberCountStore from "GuildRoleMemberCountStore" /* 7486 */;
+import GuildRoleMemberCountStore from "GuildRoleMemberCountStore" /* 7487 */;
 
 const require = globalThis.__r;
 

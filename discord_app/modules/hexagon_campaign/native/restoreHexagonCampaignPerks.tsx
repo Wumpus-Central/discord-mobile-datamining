@@ -1,9 +1,9 @@
 // === Module 16625: restoreHexagonCampaignPerks ===
 
 // Module 16625 (restoreHexagonCampaignPerks)
-import PremiumUtilsDefault from "PremiumUtils" /* 2174 */;
-import HexagonCampaignUtils from "HexagonCampaignUtils" /* 5071 */;
-import isPerModeThemingActive from "isPerModeThemingActive" /* 5102 */;
+import PremiumUtilsDefault from "PremiumUtils" /* 2175 */;
+import HexagonCampaignUtils from "HexagonCampaignUtils" /* 5072 */;
+import isPerModeThemingActive from "isPerModeThemingActive" /* 5103 */;
 import AppIconUtils from "AppIconUtils" /* 13909 */;
 import HexagonActionCreators from "HexagonActionCreators" /* 16067 */;
 import getAppliedHexagonCampaignPerks from "getAppliedHexagonCampaignPerks" /* 16619 */;
@@ -11,9 +11,9 @@ import HexagonCampaignPreviousPerkValues from "HexagonCampaignPreviousPerkValues
 import UserSettingsAppearanceThemeUtils from "UserSettingsAppearanceThemeUtils" /* 16621 */;
 import saveHexagonCampaignDisplayNameStyles from "saveHexagonCampaignDisplayNameStyles" /* 16624 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
-import SelectivelySyncedUserSettingsStore from "SelectivelySyncedUserSettingsStore" /* 1192 */;
-import ThemeStore from "ThemeStore" /* 1191 */;
-import UserStore from "UserStore" /* 1387 */;
+import SelectivelySyncedUserSettingsStore from "SelectivelySyncedUserSettingsStore" /* 1193 */;
+import ThemeStore from "ThemeStore" /* 1192 */;
+import UserStore from "UserStore" /* 1388 */;
 import HexagonCampaignPersistedStore from "HexagonCampaignPersistedStore" /* 15838 */;
 
 require = fn;
@@ -93,7 +93,7 @@ let closure_12 = async function _restoreExpiredHexagonCampaignPerks() {
   const _Boolean = Boolean;
   return value.every(Boolean);
 };
-const HexagonCampaignConstants = fn(5068);
+const HexagonCampaignConstants = fn(5069);
 ({ DEFAULT_HEXAGON_CAMPAIGN_APP_ICON_ID: closure_8, HexagonCampaignPerk: closure_9 } = HexagonCampaignConstants);
 const size = fn(2);
 let result = size.fileFinishedImporting("modules/hexagon_campaign/native/restoreHexagonCampaignPerks.tsx");

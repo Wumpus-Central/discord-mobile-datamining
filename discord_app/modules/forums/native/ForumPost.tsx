@@ -5,8 +5,8 @@ import ForumPostGridHeaderDefault from "ForumPostGridHeader" /* 12449 */;
 import ForumPostGridBodyDefault from "ForumPostGridBody" /* 12453 */;
 import ForumPostGridFooterDefault from "ForumPostGridFooter" /* 12464 */;
 import noop from "module_19" /* 19 */;
-import ChannelStore from "ChannelStore" /* 4892 */;
-import RelationshipStore from "RelationshipStore" /* 4985 */;
+import ChannelStore from "ChannelStore" /* 4893 */;
+import RelationshipStore from "RelationshipStore" /* 4986 */;
 
 const require = fn;
 function ForumPostGrid(arg0) {

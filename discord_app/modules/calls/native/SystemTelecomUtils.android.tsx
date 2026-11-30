@@ -2,7 +2,7 @@
 
 // Module 15854 (SystemTelecomUtils)
 import NativeSystemTelecomModuleDefault from "NativeSystemTelecomModule" /* 15852 */;
-import ChannelStore from "ChannelStore" /* 4892 */;
+import ChannelStore from "ChannelStore" /* 4893 */;
 
 const ChannelTypes = fn(1071).ChannelTypes;
 const size = fn(2);

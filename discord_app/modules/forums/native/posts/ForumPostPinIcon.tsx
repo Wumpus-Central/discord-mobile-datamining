@@ -2,14 +2,14 @@
 
 // Module 12450 (ForumPostPinIcon)
 import nativeDefault from "native" /* 575 */;
-import native from "native" /* 1186 */;
+import native from "native" /* 1187 */;
 import _modDef12451 from "module_12451" /* 12451 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
 const View = fn(17).View;
 const jsx = fn(21).jsx;
-const createStyles = fn(5043);
+const createStyles = fn(5044);
 const obj2 = { pin: null, pinIcon: null };
 let size = { display: "flex", flexDirection: "row", alignItems: "center", justifyContent: "center", borderRadius: nativeDefault.radii.round, width: 23, height: 23, marginEnd: 4, backgroundColor: nativeDefault.colors.BACKGROUND_BRAND };
 obj2.pin = size;

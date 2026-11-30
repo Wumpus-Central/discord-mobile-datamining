@@ -3,9 +3,9 @@
 // Module 17036 (DisplayNameStylesAccessibilitySetting)
 import initialize from "initialize" /* 504 */;
 import util from "util" /* 1112 */;
-import _modDef3303 from "module_3303" /* 3303 */;
+import _modDef3304 from "module_3304" /* 3304 */;
 import AccessibilityActionCreators from "AccessibilityActionCreators" /* 15848 */;
-import AccessibilityStore from "AccessibilityStore" /* 5044 */;
+import AccessibilityStore from "AccessibilityStore" /* 5045 */;
 
 require = fn;
 function useValue() {
@@ -19,7 +19,7 @@ const SettingBuilders = fn(11972);
 const toggle = SettingBuilders.createToggle({
   useTitle() {
     const intl = util.intl;
-    return intl.string(_modDef3303["2gFUEw"]);
+    return intl.string(_modDef3304["2gFUEw"]);
   },
   parent: fn(9556).MobileUserSettings.ACCESSIBILITY,
   useValue,

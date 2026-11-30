@@ -1,9 +1,9 @@
 // === Module 9420: CutoutableAvatarDecoration ===
 
 // Module 9420 (CutoutableAvatarDecoration)
-import AvatarUtils from "AvatarUtils" /* 1413 */;
+import AvatarUtils from "AvatarUtils" /* 1414 */;
 import noop from "module_19" /* 19 */;
-import AccessibilityStore from "AccessibilityStore" /* 5044 */;
+import AccessibilityStore from "AccessibilityStore" /* 5045 */;
 
 require = fn;
 const jsx = fn(21).jsx;

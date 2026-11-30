@@ -3,16 +3,16 @@
 // Module 12583 (AppealIngestionPolicySummary)
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1112 */;
-import ColorUtils from "ColorUtils" /* 5040 */;
-import Text_Text from "Text/Text" /* 5634 */;
-import SafetyHubUtils from "SafetyHubUtils" /* 7885 */;
+import ColorUtils from "ColorUtils" /* 5041 */;
+import Text_Text from "Text/Text" /* 5635 */;
+import SafetyHubUtils from "SafetyHubUtils" /* 7886 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
 const View = fn(17).View;
 const jsxProd = fn(21);
 ({ jsx: c3, jsxs: closure_4 } = jsxProd);
-const createStyles = fn(5043);
+const createStyles = fn(5044);
 let obj2 = { sectionTitle: { marginBottom: 8 }, policy: { marginBottom: 16 }, borderColor: { color: nativeDefault.colors.MOBILE_TEXT_HEADING_PRIMARY }, userContainer: null };
 let obj3 = { color: nativeDefault.colors.MOBILE_TEXT_HEADING_PRIMARY };
 obj2.userContainer = { marginTop: 8, justifyContent: "flex-start", minHeight: 40, borderRadius: nativeDefault.radii.sm, borderWidth: 1, padding: 18 };

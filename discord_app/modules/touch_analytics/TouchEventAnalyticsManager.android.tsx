@@ -1,10 +1,10 @@
 // === Module 16004: TouchEventAnalyticsManager ===
 
 // Module 16004 (TouchEventAnalyticsManager)
-import ZoomedInAnalyticsExperiment from "ZoomedInAnalyticsExperiment" /* 2124 */;
+import ZoomedInAnalyticsExperiment from "ZoomedInAnalyticsExperiment" /* 2125 */;
 import NativeTouchEventAnalyticsModuleDefault from "NativeTouchEventAnalyticsModule" /* 16005 */;
-import UserStore from "UserStore" /* 1387 */;
-import LifecycleManager from "LifecycleManager" /* 2122 */;
+import UserStore from "UserStore" /* 1388 */;
+import LifecycleManager from "LifecycleManager" /* 2123 */;
 
 require = fn;
 function updateEnabledState() {

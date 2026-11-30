@@ -2,7 +2,7 @@
 
 // Module 10829 (AnalyticsIcon)
 import nativeDefault from "native" /* 575 */;
-import BaseIconImage from "BaseIconImage" /* 5729 */;
+import BaseIconImage from "BaseIconImage" /* 5730 */;
 import _mod10830 from "module_10830" /* 10830 */;
 import noop from "module_19" /* 19 */;
 

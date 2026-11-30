@@ -2,16 +2,16 @@
 
 // Module 18132 (GuildsBarActivityIndicator)
 import nativeDefault from "native" /* 575 */;
-import native from "native" /* 1186 */;
-import useToken from "useToken" /* 5607 */;
-import NativeViewDefault from "NativeView" /* 7055 */;
-import _modDef7101 from "module_7101" /* 7101 */;
-import StageIcon from "StageIcon" /* 7163 */;
-import VoiceNormalIcon from "VoiceNormalIcon" /* 7167 */;
-import AppsIcon from "AppsIcon" /* 7172 */;
-import _modDef8107 from "module_8107" /* 8107 */;
-import _modDef8607 from "module_8607" /* 8607 */;
-import CalendarIcon from "CalendarIcon" /* 8609 */;
+import native from "native" /* 1187 */;
+import useToken from "useToken" /* 5608 */;
+import NativeViewDefault from "NativeView" /* 7056 */;
+import _modDef7102 from "module_7102" /* 7102 */;
+import StageIcon from "StageIcon" /* 7164 */;
+import VoiceNormalIcon from "VoiceNormalIcon" /* 7168 */;
+import AppsIcon from "AppsIcon" /* 7173 */;
+import _modDef8108 from "module_8108" /* 8108 */;
+import _modDef8608 from "module_8608" /* 8608 */;
+import CalendarIcon from "CalendarIcon" /* 8610 */;
 import VideoIcon from "VideoIcon" /* 10641 */;
 import ScreenIcon from "ScreenIcon" /* 13365 */;
 import useGuildsBarGuildMediaStateDefault from "useGuildsBarGuildMediaState" /* 18131 */;
@@ -23,10 +23,10 @@ import noop from "module_19" /* 19 */;
 require = fn;
 function getMediaIcon(activeEvent) {
   if (activeEvent.activeEvent) {
-    const obj2 = { icon: CalendarIcon.CalendarIcon, source: _modDef8607 };
+    const obj2 = { icon: CalendarIcon.CalendarIcon, source: _modDef8608 };
     let tmp6 = obj2;
   } else if (tmp4) {
-    const obj3 = { icon: StageIcon.StageIcon, source: _modDef8107 };
+    const obj3 = { icon: StageIcon.StageIcon, source: _modDef8108 };
     tmp6 = obj3;
   } else if (tmp3) {
     const obj4 = { icon: ScreenIcon.ScreenIcon, source: _modDef18133 };
@@ -40,14 +40,14 @@ function getMediaIcon(activeEvent) {
   } else {
     tmp6 = null;
     if (tmp5) {
-      const obj = { icon: AppsIcon.AppsIcon, source: _modDef7101 };
+      const obj = { icon: AppsIcon.AppsIcon, source: _modDef7102 };
       tmp6 = obj;
     }
   }
   return tmp6;
 }
 const jsx = fn(21).jsx;
-const createStyles = fn(5043);
+const createStyles = fn(5044);
 let obj = { activityWrapper: null, activityIconWrapper: null, activityIconWrapperActive: null, activityIcon: null };
 let size = { position: "absolute", top: -3, right: -3, justifyContent: "center", width: 22, height: 22, padding: 3, borderRadius: nativeDefault.radii.md, backgroundColor: nativeDefault.colors.BACKGROUND_BASE_LOWEST };
 obj.activityWrapper = size;

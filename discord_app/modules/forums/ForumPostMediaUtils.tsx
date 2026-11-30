@@ -3,17 +3,17 @@
 // Module 8930 (ForumPostMediaUtils)
 import SnowflakeUtilsDefault from "SnowflakeUtils" /* 11 */;
 import utils_ColorUtils from "utils/ColorUtils" /* 1089 */;
-import GlobalUtils from "GlobalUtils" /* 1255 */;
-import URLUtilsDefault from "URLUtils" /* 1380 */;
-import FlagUtils from "FlagUtils" /* 1405 */;
-import UserSettings from "UserSettings" /* 4868 */;
-import InteractionComponentUtils from "InteractionComponentUtils" /* 6395 */;
-import MediaFormatTesters from "MediaFormatTesters" /* 6403 */;
+import GlobalUtils from "GlobalUtils" /* 1256 */;
+import URLUtilsDefault from "URLUtils" /* 1381 */;
+import FlagUtils from "FlagUtils" /* 1406 */;
+import UserSettings from "UserSettings" /* 4869 */;
+import InteractionComponentUtils from "InteractionComponentUtils" /* 6396 */;
+import MediaFormatTesters from "MediaFormatTesters" /* 6404 */;
 import noop from "module_19" /* 19 */;
-import ThreadMessageStore from "ThreadMessageStore" /* 8123 */;
-import ChannelStore from "ChannelStore" /* 4892 */;
-import MessageStore from "MessageStore" /* 6391 */;
-import UserStore from "UserStore" /* 1387 */;
+import ThreadMessageStore from "ThreadMessageStore" /* 8124 */;
+import ChannelStore from "ChannelStore" /* 4893 */;
+import MessageStore from "MessageStore" /* 6392 */;
+import UserStore from "UserStore" /* 1388 */;
 
 const require = globalThis.__r;
 
@@ -204,7 +204,7 @@ function useForumPostEmbeds(embeds, hasSpoilerEmbeds) {
             }
             tmp = null == thumbnail && null != image.images;
           });
-          let found = mapped.filter(tmp(1255).isNotNullish);
+          let found = mapped.filter(tmp(1256).isNotNullish);
         }
         return found;
       }

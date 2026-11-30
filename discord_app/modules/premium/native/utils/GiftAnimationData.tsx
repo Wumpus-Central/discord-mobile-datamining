@@ -1,7 +1,7 @@
 // === Module 11322: GiftAnimationData ===
 
 // Module 11322 (GiftAnimationData)
-import PremiumConstants from "PremiumConstants" /* 1389 */;
+import PremiumConstants from "PremiumConstants" /* 1390 */;
 import PremiumGiftingUtils from "PremiumGiftingUtils" /* 11321 */;
 import _mod11323 from "module_11323" /* 11323 */;
 import _mod11324 from "module_11324" /* 11324 */;

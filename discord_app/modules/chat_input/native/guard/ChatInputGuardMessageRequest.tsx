@@ -4,7 +4,7 @@
 import ChatInputGuardDefault from "ChatInputGuard" /* 13440 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import noop from "module_19" /* 19 */;
-import UserStore from "UserStore" /* 1387 */;
+import UserStore from "UserStore" /* 1388 */;
 
 const require = fn;
 const jsx = fn(21).jsx;
@@ -113,8 +113,8 @@ export default noop.memo(function ChatInputGuardMessageRequest(channel) {
       }
     }
   };
-  importDefault = channel(1501).useNavigation();
-  let obj = channel(1501);
+  importDefault = channel(1502).useNavigation();
+  let obj = channel(1502);
   const isMessageRequestRestrictedViewer = channel(13433).useIsMessageRequestRestrictedViewer();
   let obj2 = channel(13433);
   items = [closure_4];

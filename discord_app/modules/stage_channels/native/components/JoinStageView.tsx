@@ -2,9 +2,9 @@
 
 // Module 10349 (JoinStageView)
 import util from "util" /* 1112 */;
-import StageChannelParticipants from "StageChannelParticipants" /* 6855 */;
-import StageChannelParticipantStoreHooks from "StageChannelParticipantStoreHooks" /* 6861 */;
-import StageChannelUtils from "StageChannelUtils" /* 7841 */;
+import StageChannelParticipants from "StageChannelParticipants" /* 6856 */;
+import StageChannelParticipantStoreHooks from "StageChannelParticipantStoreHooks" /* 6862 */;
+import StageChannelUtils from "StageChannelUtils" /* 7842 */;
 import StageViewWithPromptsDefault from "StageViewWithPrompts" /* 10265 */;
 import StageActionBarButtons from "StageActionBarButtons" /* 10296 */;
 import noop from "module_19" /* 19 */;

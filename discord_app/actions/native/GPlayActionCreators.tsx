@@ -526,11 +526,11 @@ let closure_40 = async function _verifyPurchase(arg0) {
             }
             if (tmp53) {
               const obj4 = { source: "verifyPurchase", sku_id: closure_0.productId };
-              _true(1256).track(constants.GIFT_INFO_OPTIONS_MISSING, obj4);
-              const obj8 = _true(1256);
+              _true(1257).track(constants.GIFT_INFO_OPTIONS_MISSING, obj4);
+              const obj8 = _true(1257);
             }
             c6 = 1;
-            const HTTP = closure_2_0(1285).HTTP;
+            const HTTP = closure_2_0(1286).HTTP;
             const request = { url: constants2.VERIFY_PURCHASE, body: null, rejectWithError: false };
             const obj5 = { purchase_token: closure_0.purchaseToken, user_id: id, package_name: closure_0.packageName, subscription_sku_id: tmp52, one_time_purchase_sku_id: tmp51, gift_info_options, one_time_purchase_options: { consume_on_validate: true }, load_id: null };
             load_id = undefined;
@@ -705,7 +705,7 @@ let Constants = fn(1071);
 Constants = fn(9106);
 const GPlayBillingResult = Constants.GPlayBillingResult;
 const GPlaySkusType = Constants.GPlaySkusType;
-const PremiumConstants = fn(1389);
+const PremiumConstants = fn(1390);
 ({ PremiumSubscriptionSKUs: closure_18, SubscriptionPlanInfo: closure_19 } = PremiumConstants);
 const PaymentGateways = fn(1082).PaymentGateways;
 const BillingManager = fn(17).NativeModules.BillingManager;

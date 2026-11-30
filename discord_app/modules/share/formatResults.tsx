@@ -2,15 +2,15 @@
 
 // Module 8946 (formatResults)
 import apply2 from "apply" /* 12 */;
-import GlobalUtils from "GlobalUtils" /* 1255 */;
-import ChannelActionCreatorsDefault from "ChannelActionCreators" /* 7847 */;
+import GlobalUtils from "GlobalUtils" /* 1256 */;
+import ChannelActionCreatorsDefault from "ChannelActionCreators" /* 7848 */;
 import sortByMatchScore from "sortByMatchScore" /* 8948 */;
 import createAutocompleterResultForChannelIdDefault from "createAutocompleterResultForChannelId" /* 8960 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import QuickSwitcherStore from "QuickSwitcherStore" /* 8947 */;
-import ChannelStore from "ChannelStore" /* 4892 */;
-import PermissionStore from "PermissionStore" /* 4975 */;
-import UserStore from "UserStore" /* 1387 */;
+import ChannelStore from "ChannelStore" /* 4893 */;
+import PermissionStore from "PermissionStore" /* 4976 */;
+import UserStore from "UserStore" /* 1388 */;
 
 require = fn;
 function getChannelIdFromDestinationId(type) {
@@ -339,7 +339,7 @@ export function formatResultsWithHeaders(hasNonEmptyQuery) {
     return items2;
   } else {
     const mapped = frequentChannels.map((id) => createAutocompleterResultForChannelIdDefault(id.id));
-    const found = mapped.filter(queryMode(1255).isNotNullish);
+    const found = mapped.filter(queryMode(1256).isNotNullish);
     const found1 = found.filter(isAllowedType);
     if (null != queryMode) {
       const items3 = [headerResult];

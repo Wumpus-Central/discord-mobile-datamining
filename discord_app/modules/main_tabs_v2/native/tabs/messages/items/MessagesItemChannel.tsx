@@ -3,14 +3,14 @@
 // Module 17773 (MessagesItemChannel)
 import initialize from "initialize" /* 504 */;
 import nativeDefault from "native" /* 575 */;
-import useScaledTextLineHeight from "useScaledTextLineHeight" /* 6124 */;
-import _mod7482 from "module_7482" /* 7482 */;
+import useScaledTextLineHeight from "useScaledTextLineHeight" /* 6125 */;
+import _mod7483 from "module_7483" /* 7483 */;
 import _mod11581 from "module_11581" /* 11581 */;
 import MessagesItemChannelBase from "MessagesItemChannelBase" /* 17774 */;
 import MessagesItemPlaceholderDefault from "MessagesItemPlaceholder" /* 17783 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
-import ChannelStore from "ChannelStore" /* 4892 */;
+import ChannelStore from "ChannelStore" /* 4893 */;
 
 const MessagesItemChannelBaseDefault = MessagesItemChannelBase;
 
@@ -44,7 +44,7 @@ const memoResult = noop.memo(function MessagesItemChannelFast(arg0) {
 });
 const memoResult1 = noop.memo(function MessagesItemChannelFlash(channelId) {
   items = [channelId.channelId];
-  const tmp = _slicedToArray(_mod7482.useRecyclingState(false, items), 2);
+  const tmp = _slicedToArray(_mod7483.useRecyclingState(false, items), 2);
   closure_0 = tmp2;
   const items1 = [tmp[1]];
   const obj2 = {};

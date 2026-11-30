@@ -1,13 +1,13 @@
 // === Module 11990: MessageImpressionAnalyticsHelpers ===
 
 // Module 11990 (MessageImpressionAnalyticsHelpers)
-import InviteCodeUtils from "InviteCodeUtils" /* 5763 */;
-import CodedLink from "CodedLink" /* 5765 */;
-import InviteTypeUtils from "InviteTypeUtils" /* 5774 */;
+import InviteCodeUtils from "InviteCodeUtils" /* 5764 */;
+import CodedLink from "CodedLink" /* 5766 */;
+import InviteTypeUtils from "InviteTypeUtils" /* 5775 */;
 import MessageViewTrackingManager from "MessageViewTrackingManager" /* 11991 */;
 import noop from "module_19" /* 19 */;
-import InviteStore from "InviteStore" /* 5762 */;
-import SortedVoiceStateStore from "SortedVoiceStateStore" /* 5854 */;
+import InviteStore from "InviteStore" /* 5763 */;
+import SortedVoiceStateStore from "SortedVoiceStateStore" /* 5855 */;
 
 const require = globalThis.__r;
 
@@ -42,8 +42,8 @@ function shouldTrackVoiceInviteEmbed(state) {
 }
 const Constants = fn(1071);
 ({ ChannelTypes: closure_6, GuildFeatures: metroImportDefault, InviteStates: closure_8, MessageFlags: closure_9 } = Constants);
-const LinkType = fn(8353).LinkType;
-const InviteTypes = fn(5776).InviteTypes;
+const LinkType = fn(8354).LinkType;
+const InviteTypes = fn(5777).InviteTypes;
 const size = fn(2);
 let result = size.fileFinishedImporting("modules/messages/native/MessageImpressionAnalyticsHelpers.tsx");
 

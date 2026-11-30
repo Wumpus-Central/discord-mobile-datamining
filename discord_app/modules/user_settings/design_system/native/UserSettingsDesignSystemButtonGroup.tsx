@@ -1,11 +1,11 @@
 // === Module 17431: UserSettingsDesignSystemButtonGroup ===
 
 // Module 17431 (UserSettingsDesignSystemButtonGroup)
-import Text_Text from "Text/Text" /* 5634 */;
-import components_Button_Button from "components/Button/Button" /* 5641 */;
-import Stack_Stack from "Stack/Stack" /* 6115 */;
-import ButtonGroup from "ButtonGroup" /* 6863 */;
-import IconButton from "IconButton" /* 7944 */;
+import Text_Text from "Text/Text" /* 5635 */;
+import components_Button_Button from "components/Button/Button" /* 5642 */;
+import Stack_Stack from "Stack/Stack" /* 6116 */;
+import ButtonGroup from "ButtonGroup" /* 6864 */;
+import IconButton from "IconButton" /* 7945 */;
 import _modDef10457 from "module_10457" /* 10457 */;
 import noop from "module_19" /* 19 */;
 
@@ -14,7 +14,7 @@ get_ActivityIndicator = fn(17);
 ({ View: c3, ScrollView: closure_4 } = get_ActivityIndicator);
 const jsxProd = fn(21);
 ({ jsx: hasOwnProperty, jsxs: closure_6 } = jsxProd);
-const createStyles = fn(5043);
+const createStyles = fn(5044);
 let closure_7 = createStyles.createStyles({ container: { padding: 16, paddingBottom: 64 } });
 const size = fn(2);
 const result = size.fileFinishedImporting("modules/user_settings/design_system/native/UserSettingsDesignSystemButtonGroup.tsx");

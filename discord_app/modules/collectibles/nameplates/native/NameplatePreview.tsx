@@ -2,17 +2,17 @@
 
 // Module 11953 (NameplatePreview)
 import nativeDefault from "native" /* 575 */;
-import native from "native" /* 1186 */;
+import native from "native" /* 1187 */;
 import profile_customization_ProfileCustomizationUtils from "profile_customization/ProfileCustomizationUtils" /* 9512 */;
 import noop from "module_19" /* 19 */;
-import AccessibilityStore from "AccessibilityStore" /* 5044 */;
-import GuildMemberStore from "GuildMemberStore" /* 4955 */;
+import AccessibilityStore from "AccessibilityStore" /* 5045 */;
+import GuildMemberStore from "GuildMemberStore" /* 4956 */;
 
 require = fn;
 const View = fn(17).View;
 const jsxProd = fn(21);
 ({ jsx: metroImportDefault, jsxs: closure_8 } = jsxProd);
-const createStyles = fn(5043);
+const createStyles = fn(5044);
 let closure_9 = createStyles.createStyles((arg0) => {
   let num = 0;
   if (arg0) {

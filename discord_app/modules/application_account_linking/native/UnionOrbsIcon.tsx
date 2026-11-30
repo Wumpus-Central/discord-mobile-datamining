@@ -2,8 +2,8 @@
 
 // Module 19344 (UnionOrbsIcon)
 import nativeDefault from "native" /* 575 */;
-import FastImageDefault from "FastImage" /* 5730 */;
-import Stack_Stack from "Stack/Stack" /* 6115 */;
+import FastImageDefault from "FastImage" /* 5731 */;
+import Stack_Stack from "Stack/Stack" /* 6116 */;
 import _modDef17543 from "module_17543" /* 17543 */;
 import noop from "module_19" /* 19 */;
 
@@ -11,7 +11,7 @@ require = fn;
 const View = fn(17).View;
 const jsxProd = fn(21);
 ({ jsx: closure_4, jsxs: hasOwnProperty } = jsxProd);
-const createStyles = fn(5043);
+const createStyles = fn(5044);
 const obj2 = { container: { width: "auto" }, dot: null, orb: null };
 let size = { width: 5, height: 5, borderRadius: nativeDefault.radii.round, backgroundColor: nativeDefault.colors.ICON_SUBTLE };
 obj2.dot = size;

@@ -2,15 +2,15 @@
 
 // Module 14411 (GuildProductPurchaseSystemMessage)
 import util from "util" /* 1112 */;
-import AvatarUtils from "AvatarUtils" /* 1413 */;
-import utils_AvatarUtils from "utils/AvatarUtils" /* 1416 */;
-import useMessageAuthor from "useMessageAuthor" /* 6770 */;
+import AvatarUtils from "AvatarUtils" /* 1414 */;
+import utils_AvatarUtils from "utils/AvatarUtils" /* 1417 */;
+import useMessageAuthor from "useMessageAuthor" /* 6771 */;
 import GuildProductSystemMessageUtils from "GuildProductSystemMessageUtils" /* 10612 */;
 import useAuthorWithProcessedColor from "useAuthorWithProcessedColor" /* 12010 */;
 import formatUsernameOnClickDefault from "formatUsernameOnClick" /* 14380 */;
 import createCommonMessageDefault from "createCommonMessage" /* 14381 */;
-import MessageRecord from "MessageRecord" /* 4986 */;
-import ChannelStore from "ChannelStore" /* 4892 */;
+import MessageRecord from "MessageRecord" /* 4987 */;
+import ChannelStore from "ChannelStore" /* 4893 */;
 
 require = fn;
 const MessageTypes = fn(1071).MessageTypes;

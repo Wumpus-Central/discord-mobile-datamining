@@ -2,8 +2,8 @@
 
 // Module 20223 (EligibilityChecklist)
 import nativeDefault from "native" /* 575 */;
-import CircleXIcon from "CircleXIcon" /* 7284 */;
-import CircleCheckIcon from "CircleCheckIcon" /* 7525 */;
+import CircleXIcon from "CircleXIcon" /* 7285 */;
+import CircleCheckIcon from "CircleCheckIcon" /* 7526 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
@@ -28,12 +28,12 @@ function EligibilityChecklistRow(item) {
   const items1 = [tmp.rowTextColumn, ];
   const obj4 = { style: items1, children: null };
   items1[1] = item.checked && tmp.eligibleRow;
-  const items2 = [tmp13(tmp10(5634).Text, { style: tmp.rowLabel, variant: "body-md/semibold", color: "mobile-text-heading-primary", children: item.checked ? item.checkedLabel : item.uncheckedLabel }), tmp13(tmp10(5634).Text, { variant: "body-sm/normal", color: "interactive-text-default", children: item.description }), ];
+  const items2 = [tmp13(tmp10(5635).Text, { style: tmp.rowLabel, variant: "body-md/semibold", color: "mobile-text-heading-primary", children: item.checked ? item.checkedLabel : item.uncheckedLabel }), tmp13(tmp10(5635).Text, { variant: "body-sm/normal", color: "interactive-text-default", children: item.description }), ];
   let tmp13Result = null != item.actionHandler && null != item.actionLabel;
   if (tmp13Result) {
     const obj7 = { style: tmp.actionButtonWrapper, children: null };
     ({ actionLabel: obj8.text, actionHandler: obj8.onPress } = item);
-    obj7.children = tmp13(tmp10(5641).Button, { text: null, onPress: null, grow: true });
+    obj7.children = tmp13(tmp10(5642).Button, { text: null, onPress: null, grow: true });
     tmp13Result = tmp13(View, obj7);
     const obj9 = { text: null, onPress: null, grow: true };
   }
@@ -56,7 +56,7 @@ function EligibilityChecklistRow(item) {
 const View = fn(17).View;
 const jsxProd = fn(21);
 ({ jsx: closure_4, jsxs: hasOwnProperty, Fragment: closure_6 } = jsxProd);
-const createStyles = fn(5043);
+const createStyles = fn(5044);
 let closure_7 = createStyles.createStyles({ row: { paddingHorizontal: 24, paddingTop: 16, flex: 0, flexDirection: "row" }, eligibleRow: { opacity: 0.8 }, rowStatusIcon: { height: 20, width: 20, marginRight: 16 }, rowTextColumn: { flex: 1, flexDirection: "column" }, rowLabel: { marginBottom: 4 }, actionButtonWrapper: { marginTop: 12 }, divider: { marginHorizontal: 24 }, lastRowSpacer: { height: 16 } });
 const size = fn(2);
 const result = size.fileFinishedImporting("modules/guild_role_subscriptions/native/components/EligibilityChecklist.tsx");

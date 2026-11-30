@@ -1,7 +1,7 @@
 // === Module 13752: HelloWumpusSpotIllustration ===
 
 // Module 13752 (HelloWumpusSpotIllustration)
-import assetHelpers from "assetHelpers" /* 7261 */;
+import assetHelpers from "assetHelpers" /* 7262 */;
 import _modDef13753 from "module_13753" /* 13753 */;
 import _modDef13754 from "module_13754" /* 13754 */;
 import _modDef13755 from "module_13755" /* 13755 */;

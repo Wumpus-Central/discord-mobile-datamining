@@ -2,9 +2,9 @@
 
 // Module 19249 (useSortedMessageRequests)
 import noop from "module_19" /* 19 */;
-import ChannelStore from "ChannelStore" /* 4892 */;
-import UserStore from "UserStore" /* 1387 */;
-import MessageRequestStore from "MessageRequestStore" /* 6946 */;
+import ChannelStore from "ChannelStore" /* 4893 */;
+import UserStore from "UserStore" /* 1388 */;
+import MessageRequestStore from "MessageRequestStore" /* 6947 */;
 
 const require = fn;
 const size = fn(2);

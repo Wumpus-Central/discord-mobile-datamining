@@ -2,7 +2,7 @@
 
 // Module 14226 (navigateToGameAnnouncement)
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
-import GuildStore from "GuildStore" /* 4914 */;
+import GuildStore from "GuildStore" /* 4915 */;
 
 const require = fn;
 let closure_8 = async function _navigateToGameAnnouncement(arg0) {

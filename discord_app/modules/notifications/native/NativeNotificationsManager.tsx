@@ -2,12 +2,12 @@
 
 // Module 20361 (NativeNotificationsManager)
 import LoggerDefault from "Logger" /* 3 */;
-import PlatformUtils from "PlatformUtils" /* 1379 */;
+import PlatformUtils from "PlatformUtils" /* 1380 */;
 import PushNotificationDefault from "PushNotification" /* 10279 */;
 import NativeNotificationManagerModuleDefault from "NativeNotificationManagerModule" /* 10282 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
-import GuildReadStateStore from "GuildReadStateStore" /* 6976 */;
-import AutomaticLifecycleManager from "AutomaticLifecycleManager" /* 7475 */;
+import GuildReadStateStore from "GuildReadStateStore" /* 6977 */;
+import AutomaticLifecycleManager from "AutomaticLifecycleManager" /* 7476 */;
 
 require = fn;
 const AnalyticEvents = fn(1071).AnalyticEvents;

@@ -4,30 +4,30 @@
 import _modDef38 from "module_38" /* 38 */;
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1112 */;
-import native from "native" /* 1186 */;
-import CommunicationDisabledUtils from "CommunicationDisabledUtils" /* 4962 */;
-import PermissionUtilsAll from "PermissionUtils" /* 4980 */;
-import UserUtilsDefault from "UserUtils" /* 5099 */;
-import Text_Text from "Text/Text" /* 5634 */;
-import ToastUtils from "ToastUtils" /* 5724 */;
-import Stack_Stack from "Stack/Stack" /* 6115 */;
-import TableRowGroup2 from "TableRowGroup" /* 6140 */;
-import TableRow2 from "TableRow" /* 6144 */;
-import NavigatorHeader from "NavigatorHeader" /* 7191 */;
-import TextInput from "TextInput" /* 7274 */;
-import HeaderActionButton from "HeaderActionButton" /* 7751 */;
-import Form from "Form" /* 8088 */;
-import BotTagDefault from "BotTag" /* 8633 */;
+import native from "native" /* 1187 */;
+import CommunicationDisabledUtils from "CommunicationDisabledUtils" /* 4963 */;
+import PermissionUtilsAll from "PermissionUtils" /* 4981 */;
+import UserUtilsDefault from "UserUtils" /* 5100 */;
+import Text_Text from "Text/Text" /* 5635 */;
+import ToastUtils from "ToastUtils" /* 5725 */;
+import Stack_Stack from "Stack/Stack" /* 6116 */;
+import TableRowGroup2 from "TableRowGroup" /* 6141 */;
+import TableRow2 from "TableRow" /* 6145 */;
+import NavigatorHeader from "NavigatorHeader" /* 7192 */;
+import TextInput from "TextInput" /* 7275 */;
+import HeaderActionButton from "HeaderActionButton" /* 7752 */;
+import Form from "Form" /* 8089 */;
+import BotTagDefault from "BotTag" /* 8634 */;
 import useCanToggleCommunicationDisableOnUser from "useCanToggleCommunicationDisableOnUser" /* 10083 */;
 import GuildSettingsModalMembersActionCreatorsDefault from "GuildSettingsModalMembersActionCreators" /* 12500 */;
 import GuildDisableCommunicationActionCreators from "GuildDisableCommunicationActionCreators" /* 12501 */;
 import TransferOwnershipModalActionCreatorsDefault from "TransferOwnershipModalActionCreators" /* 12506 */;
 import noop from "module_19" /* 19 */;
-import GuildMemberStore from "GuildMemberStore" /* 4955 */;
-import GuildRoleStore from "GuildRoleStore" /* 4949 */;
-import GuildStore from "GuildStore" /* 4914 */;
-import PermissionStore from "PermissionStore" /* 4975 */;
-import UserStore from "UserStore" /* 1387 */;
+import GuildMemberStore from "GuildMemberStore" /* 4956 */;
+import GuildRoleStore from "GuildRoleStore" /* 4950 */;
+import GuildStore from "GuildStore" /* 4915 */;
+import PermissionStore from "PermissionStore" /* 4976 */;
+import UserStore from "UserStore" /* 1388 */;
 import GuildSettingsModalMembersStore from "GuildSettingsModalMembersStore" /* 12498 */;
 
 require = fn;
@@ -155,14 +155,14 @@ class GuildSettingsModalMemberEditScene {
   }
 }
 const View = fn(17).View;
-const GuildRecord = fn(4910);
+const GuildRecord = fn(4911);
 ({ isGuildOwner: closure_6, isGuildOwnerWithRequiredMfaLevel: metroImportDefault } = GuildRecord);
-const isEveryoneRole = fn(4950).isEveryoneRole;
+const isEveryoneRole = fn(4951).isEveryoneRole;
 const Constants = fn(1071);
 ({ Permissions: closure_15, GuildFeatures: closure_16, GuildSettingsSections: closure_17 } = Constants);
 const jsxProd = fn(21);
 ({ jsx: closure_18, jsxs: closure_19, Fragment: closure_20 } = jsxProd);
-const createStyles = fn(5043);
+const createStyles = fn(5044);
 let obj2 = { form: { flex: 1 }, formContent: { paddingTop: 16 }, stackPadding: { paddingHorizontal: nativeDefault.modules.mobile.TABLE_ROW_PADDING }, userInfo: { height: 63 }, avatar: { width: 40, height: 40 }, rowLabel: { flexDirection: "row" }, ctaButton: { marginTop: 8, marginBottom: 8 }, actionButtonLeft: { marginRight: 0, marginLeft: 0, paddingRight: 0, paddingLeft: 16 }, actionButtonRight: { marginRight: 0, marginLeft: 0, paddingRight: 16, paddingLeft: 0 }, actionButtonContainer: { flexBasis: "auto" } };
 let closure_21 = createStyles.createLegacyClassComponentStyles(obj2);
 const PureComponent = noop.PureComponent;
@@ -337,8 +337,8 @@ prototype["updateNavigator"] = function updateNavigator(submitting) {
         return collapsedCategories(HeaderActionButton.HeaderActionButton, obj);
       };
     } else if (null != onClose) {
-      fn = self(7191).getHeaderCloseButton(onClose);
-      let obj = self(7191);
+      fn = self(7192).getHeaderCloseButton(onClose);
+      let obj = self(7192);
     }
     let obj2 = { headerLeft: fn, headerRight: null, headerTitle: null };
     if (submitting) {
@@ -507,7 +507,7 @@ prototype["render"] = function render() {
     }
   }
 };
-GuildSettingsModalMemberEdit.contextType = fn(5104).ThemeContext;
+GuildSettingsModalMemberEdit.contextType = fn(5105).ThemeContext;
 const size = fn(2);
 let result = size.fileFinishedImporting("modules/guild_settings/native/GuildSettingsModalMemberEdit.tsx");
 
@@ -515,7 +515,7 @@ export default function MemberModalEdit(onClose) {
   onClose = onClose.onClose;
   const onRemove = onClose.onRemove;
   ({ guildId, userId } = onClose);
-  const tmp = onRemove(5622)(guildId);
+  const tmp = onRemove(5623)(guildId);
   closure_2 = tmp;
   items = [onClose, onRemove, tmp];
   const memo = noop.useMemo(() => {
@@ -560,6 +560,6 @@ export default function MemberModalEdit(onClose) {
   let obj = { screens: memo, initialRouteName: constants3.MEMBER_EDIT, initialRouteStack: null };
   const items1 = [{ name: constants3.MEMBER_EDIT, params: { userId } }];
   obj.initialRouteStack = items1;
-  return closure_18(onClose(7355).Navigator, obj);
+  return closure_18(onClose(7356).Navigator, obj);
 };
 export { GuildSettingsModalMemberEditScene };

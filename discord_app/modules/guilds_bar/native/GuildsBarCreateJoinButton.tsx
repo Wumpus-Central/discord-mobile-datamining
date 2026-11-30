@@ -9,7 +9,7 @@ import GuildsBarAnimatedItemWrapper from "GuildsBarAnimatedItemWrapper" /* 18098
 import HomeDrawerAddServerRow from "HomeDrawerAddServerRow" /* 18155 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import noop from "module_19" /* 19 */;
-import SelectedGuildStore from "SelectedGuildStore" /* 5076 */;
+import SelectedGuildStore from "SelectedGuildStore" /* 5077 */;
 
 const GuildsBarAnimatedItemWrapperDefault = GuildsBarAnimatedItemWrapper;
 
@@ -98,9 +98,9 @@ let closure_14 = async function _handleCreateJoinGuildPress() {
 const View = fn(17).View;
 const Constants = fn(1071);
 ({ AnalyticsPages: metroImportDefault, MOBILE_GUILD_UPSELL_LIST: closure_8, TooltipNames: closure_9, UpsellTypes: closure_10 } = Constants);
-const PremiumUpsellTypes = fn(1389).PremiumUpsellTypes;
+const PremiumUpsellTypes = fn(1390).PremiumUpsellTypes;
 const jsx = fn(21).jsx;
-const createStyles = fn(5043);
+const createStyles = fn(5044);
 let closure_13 = createStyles.createStyles({ stretch: { alignSelf: "stretch" } });
 const size = fn(2);
 let result = size.fileFinishedImporting("modules/guilds_bar/native/GuildsBarCreateJoinButton.tsx");

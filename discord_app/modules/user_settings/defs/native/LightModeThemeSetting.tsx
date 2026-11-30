@@ -4,10 +4,10 @@
 import initialize from "initialize" /* 504 */;
 import util from "util" /* 1112 */;
 import useSyncedModeThemeName from "useSyncedModeThemeName" /* 16932 */;
-import ThemeStore from "ThemeStore" /* 1191 */;
+import ThemeStore from "ThemeStore" /* 1192 */;
 
 require = fn;
-const SystemTheme = fn(1194).SystemTheme;
+const SystemTheme = fn(1195).SystemTheme;
 const SettingBuilders = fn(11972);
 const route = SettingBuilders.createRoute({
   useTitle() {

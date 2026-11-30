@@ -2,8 +2,8 @@
 
 // Module 19239 (modal/ModalScreen)
 import nativeDefault from "native" /* 575 */;
-import useTrackImpressionDefault from "useTrackImpression" /* 6116 */;
-import useIsWindowLargeDefault from "useIsWindowLarge" /* 7309 */;
+import useTrackImpressionDefault from "useTrackImpression" /* 6117 */;
+import useIsWindowLargeDefault from "useIsWindowLarge" /* 7310 */;
 import useAppFrameDefault from "useAppFrame" /* 17736 */;
 import _objectWithoutProperties from "_objectWithoutProperties" /* 109 */;
 import noop from "module_19" /* 19 */;
@@ -15,7 +15,7 @@ get_ActivityIndicator = fn(17);
 const NOOP = fn(1071).NOOP;
 const jsxProd = fn(21);
 ({ jsx: closure_9, jsxs: closure_10 } = jsxProd);
-const createStyles = fn(5043);
+const createStyles = fn(5044);
 let closure_11 = createStyles.createStyles((paddingLeft, paddingRight) => {
   const obj = { containerWithPadding: { backgroundColor: nativeDefault.colors.BACKGROUND_BASE_LOWEST, paddingLeft, paddingRight }, content: { flex: 1 } };
   return obj;
@@ -29,8 +29,8 @@ export default function Modal(route) {
   importDefault = undefined;
   let isIpadOSResult = useIsWindowLargeDefault();
   if (isIpadOSResult) {
-    isIpadOSResult = modal(5000).isIpadOS();
-    const obj = modal(5000);
+    isIpadOSResult = modal(5001).isIpadOS();
+    const obj = modal(5001);
   }
   if (isIpadOSResult) {
     isIpadOSResult = "modal" === params.presentation;
@@ -49,11 +49,11 @@ export default function Modal(route) {
   const obj3 = { enabled: !isIpadOSResult };
   const tmp6 = useAppFrameDefault({ enabled: !isIpadOSResult });
   const callback = noop.useCallback(() => {
-    closure_1(6130).pop();
+    closure_1(6131).pop();
   }, []);
   const obj4 = { type: null, name: null, properties: null };
   const tmp9 = _objectWithoutProperties(props, closure_3);
-  obj4.type = modal(1264).ImpressionTypes.MODAL;
+  obj4.type = modal(1265).ImpressionTypes.MODAL;
   obj4.name = impressionName;
   obj4.properties = impressionProperties;
   useTrackImpressionDefault(obj4);
@@ -79,7 +79,7 @@ export default function Modal(route) {
     }
     return currentResult;
   }, []);
-  const layoutEffect = noop.useLayoutEffect(() => modal(8250).trackAppUIViewed("ModalScreen"), []);
+  const layoutEffect = noop.useLayoutEffect(() => modal(8251).trackAppUIViewed("ModalScreen"), []);
   items = [absoluteFillObject.absoluteFillObject, , ];
   let containerWithPadding;
   if (!isIpadOSResult) {
@@ -89,7 +89,7 @@ export default function Modal(route) {
   items[1] = containerWithPadding;
   items[2] = styles.container;
   if (modal.closable) {
-    let pop = tmp(6130).pop;
+    let pop = tmp(6131).pop;
   } else {
     pop = NOOP;
   }
@@ -116,8 +116,8 @@ export default function Modal(route) {
   obj7.children = items3;
   const items4 = [closure_10(closure_6, obj7), ];
   const tmpResult = useTrackImpressionDefault;
-  const tmp12Result = modal(1379);
-  items4[1] = modal(1379).isIOS() && closure_9(modal(18642).PortalKeyboardRenderer, { portal: false });
+  const tmp12Result = modal(1380);
+  items4[1] = modal(1380).isIOS() && closure_9(modal(18642).PortalKeyboardRenderer, { portal: false });
   obj6.children = closure_10(modal(16029).SafeAreaProvider, { children: items4 });
   return closure_9(closure_6, obj6);
 };

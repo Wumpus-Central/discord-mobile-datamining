@@ -4,10 +4,10 @@
 import initializeDefault from "initialize" /* 504 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import ReactionActionCreatorsAll from "ReactionActionCreators" /* 9092 */;
-import LurkingStore from "LurkingStore" /* 4976 */;
-import UserRecord from "UserRecord" /* 1406 */;
-import ChannelStore from "ChannelStore" /* 4892 */;
-import UserStore from "UserStore" /* 1387 */;
+import LurkingStore from "LurkingStore" /* 4977 */;
+import UserRecord from "UserRecord" /* 1407 */;
+import ChannelStore from "ChannelStore" /* 4893 */;
+import UserStore from "UserStore" /* 1388 */;
 
 function handleReaction(userId) {
   userId = userId.userId;

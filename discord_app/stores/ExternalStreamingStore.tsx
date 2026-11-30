@@ -4,12 +4,12 @@
 import initializeDefault from "initialize" /* 504 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import DurationsDefault from "Durations" /* 1088 */;
-import HTTPUtils from "HTTPUtils" /* 1285 */;
-import _modDef1344 from "module_1344" /* 1344 */;
-import ConnectedAccountsActionCreatorsDefault from "ConnectedAccountsActionCreators" /* 7532 */;
+import HTTPUtils from "HTTPUtils" /* 1286 */;
+import _modDef1345 from "module_1345" /* 1345 */;
+import ConnectedAccountsActionCreatorsDefault from "ConnectedAccountsActionCreators" /* 7533 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
-import ConnectedAccountsStore from "ConnectedAccountsStore" /* 7462 */;
-import StreamerModeStore from "StreamerModeStore" /* 5100 */;
+import ConnectedAccountsStore from "ConnectedAccountsStore" /* 7463 */;
+import StreamerModeStore from "StreamerModeStore" /* 5101 */;
 
 require = fn;
 function makeTwitchRequest(arg0, query, arg2) {
@@ -499,7 +499,7 @@ prototype2["getStream"] = function getStream() {
 ExternalStreamingStore.displayName = "ExternalStreamingStore";
 const externalStreamingStore = new ExternalStreamingStore(DispatcherDefault, {
   STREAMING_UPDATE: function streamUpdate(stream) {
-    if (_modDef1344(stream.stream, stream)) {
+    if (_modDef1345(stream.stream, stream)) {
       return false;
     } else {
       stream = stream.stream;

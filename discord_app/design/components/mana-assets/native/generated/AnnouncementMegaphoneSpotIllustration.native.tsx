@@ -1,7 +1,7 @@
 // === Module 20229: AnnouncementMegaphoneSpotIllustration ===
 
 // Module 20229 (AnnouncementMegaphoneSpotIllustration)
-import assetHelpers from "assetHelpers" /* 7261 */;
+import assetHelpers from "assetHelpers" /* 7262 */;
 import _modDef20230 from "module_20230" /* 20230 */;
 import _modDef20231 from "module_20231" /* 20231 */;
 import _modDef20232 from "module_20232" /* 20232 */;

@@ -4,7 +4,7 @@
 import VoiceActionUtils from "VoiceActionUtils" /* 10504 */;
 import useDeafStates from "useDeafStates" /* 10537 */;
 import HeadlessTaskUtilsDefault from "HeadlessTaskUtils" /* 20490 */;
-import ChannelStore from "ChannelStore" /* 4892 */;
+import ChannelStore from "ChannelStore" /* 4893 */;
 
 require = fn;
 const size = fn(2);

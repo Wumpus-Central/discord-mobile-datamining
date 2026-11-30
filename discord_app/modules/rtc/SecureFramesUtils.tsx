@@ -1,27 +1,27 @@
-// === Module 8681: SecureFramesUtils ===
+// === Module 8682: SecureFramesUtils ===
 
-// Module 8681 (SecureFramesUtils)
+// Module 8682 (SecureFramesUtils)
 import _modDef38 from "module_38" /* 38 */;
 import byteLengthDefault from "byteLength" /* 206 */;
 import DurationsDefault from "Durations" /* 1088 */;
 import util from "util" /* 1112 */;
-import _modDef2169 from "module_2169" /* 2169 */;
-import HelpdeskUtilsDefault from "HelpdeskUtils" /* 2188 */;
-import UserUtilsDefault from "UserUtils" /* 5099 */;
-import AlertActionCreatorsDefault from "AlertActionCreators" /* 6046 */;
-import NicknameUtilsDefault from "NicknameUtils" /* 6807 */;
-import _mod8666 from "module_8666" /* 8666 */;
-import SecureFramesActionCreatorsDefault from "SecureFramesActionCreators" /* 8683 */;
-import SecureFramesTracking from "SecureFramesTracking" /* 8684 */;
-import SecureFramesPlatformUtilsDefault from "SecureFramesPlatformUtils" /* 8685 */;
+import _modDef2170 from "module_2170" /* 2170 */;
+import HelpdeskUtilsDefault from "HelpdeskUtils" /* 2189 */;
+import UserUtilsDefault from "UserUtils" /* 5100 */;
+import AlertActionCreatorsDefault from "AlertActionCreators" /* 6047 */;
+import NicknameUtilsDefault from "NicknameUtils" /* 6808 */;
+import _mod8667 from "module_8667" /* 8667 */;
+import SecureFramesActionCreatorsDefault from "SecureFramesActionCreators" /* 8684 */;
+import SecureFramesTracking from "SecureFramesTracking" /* 8685 */;
+import SecureFramesPlatformUtilsDefault from "SecureFramesPlatformUtils" /* 8686 */;
 import _slicedToArray from "module_32" /* 32 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
-import MediaEngineStore from "MediaEngineStore" /* 2132 */;
-import RTCConnectionStore from "RTCConnectionStore" /* 5851 */;
-import StreamRTCConnectionStore from "StreamRTCConnectionStore" /* 8404 */;
-import UserStore from "UserStore" /* 1387 */;
-import SecureFramesPersistedStore from "SecureFramesPersistedStore" /* 5861 */;
+import MediaEngineStore from "MediaEngineStore" /* 2133 */;
+import RTCConnectionStore from "RTCConnectionStore" /* 5852 */;
+import StreamRTCConnectionStore from "StreamRTCConnectionStore" /* 8405 */;
+import UserStore from "UserStore" /* 1388 */;
+import SecureFramesPersistedStore from "SecureFramesPersistedStore" /* 5862 */;
 
 const require = globalThis.__r;
 
@@ -419,7 +419,7 @@ function getIsSecureFramesKeyInconsistent(userId, items) {
   }
   const tmp = _slicedToArray(items, 2);
 }
-const SecureFramesConstants = fn(8682);
+const SecureFramesConstants = fn(8683);
 ({ AnalyticsSecureFramesUserVerification: closure_11, SECURE_FRAMES_PUBLIC_KEY_VERSION: closure_12 } = SecureFramesConstants);
 const Constants = fn(1071);
 ({ LinkingTypes: map1, Routes: closure_14, Endpoints: closure_15, HelpdeskArticles: closure_16 } = Constants);
@@ -449,7 +449,7 @@ export function deleteVerification(userId, arg1, isOtherUserKeyPersistent) {
   if (isOtherUserKeyPersistent) {
     const _Uint8Array = Uint8Array;
     const uint8Array = new Uint8Array(arg1);
-    const serializeKeyResult = _mod8666.serializeKey(uint8Array);
+    const serializeKeyResult = _mod8667.serializeKey(uint8Array);
     const result = SecureFramesActionCreatorsDefault.deleteSecureFramesVerifiedKey(userId, serializeKeyResult);
   } else {
     const result1 = SecureFramesActionCreatorsDefault.deleteSecureFramesTransientKey(userId);
@@ -485,8 +485,8 @@ export function deleteUserPersistentVerifications(userId) {
   let result = SecureFramesPlatformUtilsDefault.openSecureFramesUpdateConfirmation(obj3);
 }
 export function getSecureFramesUserVerifiedTimestamp(timestamp) {
-  const tmp3 = _modDef2169(timestamp);
-  const diffResult = _modDef2169().diff(tmp3, "s");
+  const tmp3 = _modDef2170(timestamp);
+  const diffResult = _modDef2170().diff(tmp3, "s");
   if (diffResult > 12 * DurationsDefault.Seconds.DAYS_30) {
     const _Math6 = Math;
     const rounded = Math.round(diffResult / (12 * DurationsDefault.Seconds.DAYS_30));
@@ -528,7 +528,7 @@ export function getSecureFramesUserVerifiedTimestamp(timestamp) {
     const obj8 = { count: diffResult };
     return intl.formatToPlainString(util.t["/w0Qpw"], obj8);
   }
-  const obj = _modDef2169();
+  const obj = _modDef2170();
 }
 export function getUserVerificationDeeplink(userId, arg1) {
   return "" + location.protocol + "//" + location.host + gesture.FEATURE(constants2.DAVE_PROTOCOL_VERIFICATION) + "?userId=" + userId + "&fingerprint=" + encodeURIComponent(arg1);

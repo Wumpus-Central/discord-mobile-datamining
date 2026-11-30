@@ -1,9 +1,9 @@
 // === Module 15264: AddFriendModalActionCreators ===
 
 // Module 15264 (AddFriendModalActionCreators)
-import asyncRequireImpl from "asyncRequireImpl" /* 2120 */;
-import ModalActionCreatorsDefault from "ModalActionCreators" /* 6130 */;
-import UserStore from "UserStore" /* 1387 */;
+import asyncRequireImpl from "asyncRequireImpl" /* 2121 */;
+import ModalActionCreatorsDefault from "ModalActionCreators" /* 6131 */;
+import UserStore from "UserStore" /* 1388 */;
 
 require = fn;
 const size = fn(2);

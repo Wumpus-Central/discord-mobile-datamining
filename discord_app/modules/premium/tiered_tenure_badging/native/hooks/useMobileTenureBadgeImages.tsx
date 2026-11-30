@@ -1,7 +1,7 @@
 // === Module 9826: useMobileTenureBadgeImages ===
 
 // Module 9826 (useMobileTenureBadgeImages)
-import PremiumConstants from "PremiumConstants" /* 1389 */;
+import PremiumConstants from "PremiumConstants" /* 1390 */;
 import _modDef9827 from "module_9827" /* 9827 */;
 import _modDef9828 from "module_9828" /* 9828 */;
 import _modDef9829 from "module_9829" /* 9829 */;

@@ -3,14 +3,14 @@
 // Module 13149 (ChatInputExpressionButton)
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1112 */;
-import native from "native" /* 1186 */;
-import useToken from "useToken" /* 5607 */;
-import Pressables from "Pressables" /* 6152 */;
+import native from "native" /* 1187 */;
+import useToken from "useToken" /* 5608 */;
+import Pressables from "Pressables" /* 6153 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
 const jsx = fn(21).jsx;
-const createStyles = fn(5043);
+const createStyles = fn(5044);
 let closure_5 = createStyles.createStyles((height) => {
   const obj = { expressionButton: null, expressionButtonIconTint: null };
   const size = { borderRadius: nativeDefault.radii.sm, height, width: height, alignItems: "center", justifyContent: "center" };

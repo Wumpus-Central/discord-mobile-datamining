@@ -3,25 +3,25 @@
 // Module 14517 (EmbeddedActivityInviteEmbed)
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import util from "util" /* 1112 */;
-import useChannelName from "useChannelName" /* 5659 */;
-import InviteTargetTypes from "InviteTargetTypes" /* 5777 */;
-import utils_ChannelUtils from "utils/ChannelUtils" /* 7096 */;
-import ApplicationAssetUtils from "ApplicationAssetUtils" /* 7651 */;
+import useChannelName from "useChannelName" /* 5660 */;
+import InviteTargetTypes from "InviteTargetTypes" /* 5778 */;
+import utils_ChannelUtils from "utils/ChannelUtils" /* 7097 */;
+import ApplicationAssetUtils from "ApplicationAssetUtils" /* 7652 */;
 import getEmbedThemeColorsDefault from "getEmbedThemeColors" /* 12394 */;
 import useEmbeddedActivityParticipantAvatarUris from "useEmbeddedActivityParticipantAvatarUris" /* 14518 */;
 import _slicedToArray from "module_32" /* 32 */;
-import EmbeddedActivitiesStore from "EmbeddedActivitiesStore" /* 4891 */;
-import ApplicationAssetsStore from "ApplicationAssetsStore" /* 7652 */;
-import ApplicationStore from "ApplicationStore" /* 2165 */;
+import EmbeddedActivitiesStore from "EmbeddedActivitiesStore" /* 4892 */;
+import ApplicationAssetsStore from "ApplicationAssetsStore" /* 7653 */;
+import ApplicationStore from "ApplicationStore" /* 2166 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
-import ChannelStore from "ChannelStore" /* 4892 */;
-import InviteStore from "InviteStore" /* 5762 */;
-import RelationshipStore from "RelationshipStore" /* 4985 */;
-import UserStore from "UserStore" /* 1387 */;
+import ChannelStore from "ChannelStore" /* 4893 */;
+import InviteStore from "InviteStore" /* 5763 */;
+import RelationshipStore from "RelationshipStore" /* 4986 */;
+import UserStore from "UserStore" /* 1388 */;
 
 require = fn;
 const Image = fn(17).Image;
-const FetchState = fn(7652).FetchState;
+const FetchState = fn(7653).FetchState;
 const CodedLinkExtendedType = fn(12944).CodedLinkExtendedType;
 let closure_15 = ["embedded_cover"];
 const size = fn(2);

@@ -1,8 +1,8 @@
 // === Module 11970: SwipeToMemberListUtils ===
 
 // Module 11970 (SwipeToMemberListUtils)
-import preloaded_user_settings from "preloaded_user_settings" /* 1195 */;
-import hasSecondaryViewChatDefault from "hasSecondaryViewChat" /* 6967 */;
+import preloaded_user_settings from "preloaded_user_settings" /* 1196 */;
+import hasSecondaryViewChatDefault from "hasSecondaryViewChat" /* 6968 */;
 import ChatGestureSettings from "ChatGestureSettings" /* 11971 */;
 import size from "module_2" /* 2 */;
 

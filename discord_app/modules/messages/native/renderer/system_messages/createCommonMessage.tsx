@@ -2,17 +2,17 @@
 
 // Module 14381 (createCommonMessage)
 import nativeDefault from "native" /* 575 */;
-import DateUtils from "DateUtils" /* 4865 */;
-import ColorUtils from "ColorUtils" /* 5040 */;
-import shared from "shared" /* 5050 */;
+import DateUtils from "DateUtils" /* 4866 */;
+import ColorUtils from "ColorUtils" /* 5041 */;
+import shared from "shared" /* 5051 */;
 import renderer_EmbedUtils from "renderer/EmbedUtils" /* 8822 */;
 import _modDef9626 from "module_9626" /* 9626 */;
 import MessageAccessibilityActions from "MessageAccessibilityActions" /* 12616 */;
 import _modDef14382 from "module_14382" /* 14382 */;
-import ChannelStore from "ChannelStore" /* 4892 */;
+import ChannelStore from "ChannelStore" /* 4893 */;
 
 require = fn;
-let createStyles = fn(5043);
+let createStyles = fn(5044);
 const result = createStyles.experimental_createToken((theme) => {
   let str = "rgba(201,210,240,0.6)";
   if (obj.isThemeDark(theme.theme)) {
@@ -21,7 +21,7 @@ const result = createStyles.experimental_createToken((theme) => {
   }
   return str;
 });
-createStyles = fn(5043);
+createStyles = fn(5044);
 let closure_4 = createStyles.createNativeStyleProperties({ timestampColor: nativeDefault.colors.TEXT_MUTED, highlightColor: result });
 const size = fn(2);
 const result1 = size.fileFinishedImporting("modules/messages/native/renderer/system_messages/createCommonMessage.tsx");

@@ -2,7 +2,7 @@
 
 // Module 14325 (ShieldLockIcon)
 import nativeDefault from "native" /* 575 */;
-import BaseIconImage from "BaseIconImage" /* 5729 */;
+import BaseIconImage from "BaseIconImage" /* 5730 */;
 import _mod14326 from "module_14326" /* 14326 */;
 import noop from "module_19" /* 19 */;
 

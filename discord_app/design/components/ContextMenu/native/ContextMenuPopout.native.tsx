@@ -4,16 +4,16 @@
 import logAppStart from "logAppStart" /* 1 */;
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1112 */;
-import PlatformUtils from "PlatformUtils" /* 1379 */;
-import useWindowDimensionsDefault from "useWindowDimensions" /* 1495 */;
-import _modDef1654 from "module_1654" /* 1654 */;
-import _mod1707 from "module_1707" /* 1707 */;
-import native from "native" /* 5104 */;
-import LegacyBaseButton from "LegacyBaseButton" /* 5303 */;
-import Backdrop from "Backdrop" /* 5609 */;
-import useSafeAreaInsetsKeyboardAwareDefault from "useSafeAreaInsetsKeyboardAware" /* 5618 */;
-import spring_spring from "spring/spring" /* 5644 */;
-import useBackPressHandlerDefault from "useBackPressHandler" /* 6110 */;
+import PlatformUtils from "PlatformUtils" /* 1380 */;
+import useWindowDimensionsDefault from "useWindowDimensions" /* 1496 */;
+import _modDef1655 from "module_1655" /* 1655 */;
+import _mod1708 from "module_1708" /* 1708 */;
+import native from "native" /* 5105 */;
+import LegacyBaseButton from "LegacyBaseButton" /* 5304 */;
+import Backdrop from "Backdrop" /* 5610 */;
+import useSafeAreaInsetsKeyboardAwareDefault from "useSafeAreaInsetsKeyboardAware" /* 5619 */;
+import spring_spring from "spring/spring" /* 5645 */;
+import useBackPressHandlerDefault from "useBackPressHandler" /* 6111 */;
 import ContextMenuConstants from "ContextMenuConstants" /* 9069 */;
 import ContextMenuState from "ContextMenuState" /* 9070 */;
 import _slicedToArray from "module_32" /* 32 */;
@@ -60,13 +60,13 @@ function ContextMenuBackdrop(hasEntered) {
   }
   obj2.accessibilityLabel = stringResult;
   obj.children = metroImportDefault(Backdrop.Backdrop, obj2);
-  return metroImportDefault(_modDef1654.View, obj);
+  return metroImportDefault(_modDef1655.View, obj);
 }
 get_ActivityIndicator = fn(17);
 ({ View: hasOwnProperty, StyleSheet } = get_ActivityIndicator);
 const jsxProd = fn(21);
 ({ jsx: metroImportDefault, Fragment: closure_8, jsxs: closure_9 } = jsxProd);
-let createStyles = fn(5043);
+let createStyles = fn(5044);
 let obj2 = { container: null, titleContainer: null, divider: null };
 const merged = Object.assign(nativeDefault.shadows.SHADOW_HIGH);
 obj2.container = { position: "absolute", backgroundColor: nativeDefault.colors.BACKGROUND_SURFACE_HIGHEST, borderWidth: 1, borderColor: nativeDefault.colors.BORDER_SUBTLE, borderRadius: nativeDefault.radii.lg, minWidth: fn(9069).CONTEXT_MENU_MIN_WIDTH };
@@ -103,14 +103,14 @@ let closure_13 = { code: "(function ContextMenuPopoutNativeTsx3(values){let[getC
 let closure_14 = { code: "(function ContextMenuPopoutNativeTsx4(values){let[getCollapsedOffset,positionX,positionY,hasEnteredSV,withSpring,CONTEXT_MENU_SPRING,CONTEXT_MENU_MIN_SCALE,scheduleOnRN,onClose]=this.__closure;const{translateX:translateX,translateY:translateY}=getCollapsedOffset(values.currentWidth,values.currentHeight,positionX,positionY);return{initialValues:hasEnteredSV.get()?{opacity:1,transform:[{translateX:0},{translateY:0},{scale:1}]}:{},animations:{opacity:withSpring(0,CONTEXT_MENU_SPRING),transform:[{translateX:withSpring(translateX,CONTEXT_MENU_SPRING)},{translateY:withSpring(translateY,CONTEXT_MENU_SPRING)},{scale:withSpring(CONTEXT_MENU_MIN_SCALE,CONTEXT_MENU_SPRING)}]},callback:function(finished){if(finished){scheduleOnRN(onClose);}}};})" };
 let closure_15 = { code: "(function update_ContextMenuPopoutNativeTsx5(e){let[updateContextMenuState,state]=this.__closure;updateContextMenuState(e.absoluteX,e.absoluteY,state);})" };
 let closure_16 = { code: "(function ContextMenuPopoutNativeTsx6(){let[state,scheduleOnRN,requestClose]=this.__closure;const{activeIndex:activeIndex}=state;const isDismiss=activeIndex.get()===-1;scheduleOnRN(requestClose,isDismiss);})" };
-createStyles = fn(5043);
+createStyles = fn(5044);
 let obj7 = { accessibleDismiss: null };
 let obj8 = {};
 const merged1 = Object.assign(StyleSheet.absoluteFillObject);
 obj8.height = "auto";
 obj7.accessibleDismiss = obj8;
 let closure_18 = createStyles.createStyles(obj7);
-let items2 = [{ code: "(function backdropEnteringAnimation_ContextMenuPopoutNativeTsx7(){let[withSpring,CONTEXT_MENU_SPRING]=this.__closure;return{initialValues:{opacity:0},animations:{opacity:withSpring(1,CONTEXT_MENU_SPRING)}};})" }, fn(5644).withSpring, fn(9069).CONTEXT_MENU_SPRING];
+let items2 = [{ code: "(function backdropEnteringAnimation_ContextMenuPopoutNativeTsx7(){let[withSpring,CONTEXT_MENU_SPRING]=this.__closure;return{initialValues:{opacity:0},animations:{opacity:withSpring(1,CONTEXT_MENU_SPRING)}};})" }, fn(5645).withSpring, fn(9069).CONTEXT_MENU_SPRING];
 let closure_130_0;
 let closure_130_1;
 [tmp8, tmp9, tmp10] = items2;
@@ -211,8 +211,8 @@ export function ContextMenuPopout(cleanUp) {
   let obj4 = require("useKeyboardDuration");
   [tmp23, tmp24] = scale(noop.useState(false), 2);
   const tmp19Result = scale(noop.useState(false), 2);
-  const sharedValue = require("module_1654").useSharedValue(false);
-  const items5 = [closure_13, callback5, positionX, positionY, require("ContextMenuConstants").CONTEXT_MENU_MIN_SCALE, require("spring/spring").withSpring, require("ContextMenuConstants").CONTEXT_MENU_SPRING, sharedValue, require("module_1707").scheduleOnRN, tmp24];
+  const sharedValue = require("module_1655").useSharedValue(false);
+  const items5 = [closure_13, callback5, positionX, positionY, require("ContextMenuConstants").CONTEXT_MENU_MIN_SCALE, require("spring/spring").withSpring, require("ContextMenuConstants").CONTEXT_MENU_SPRING, sharedValue, require("module_1708").scheduleOnRN, tmp24];
   _require = undefined;
   importDefault = undefined;
   dependencyMap = undefined;
@@ -265,7 +265,7 @@ export function ContextMenuPopout(cleanUp) {
   items8[5] = require("spring/spring").withSpring;
   items8[6] = require("ContextMenuConstants").CONTEXT_MENU_SPRING;
   items8[7] = require("ContextMenuConstants").CONTEXT_MENU_MIN_SCALE;
-  items8[8] = require("module_1707").scheduleOnRN;
+  items8[8] = require("module_1708").scheduleOnRN;
   items8[9] = onClose;
   _require = undefined;
   importDefault = undefined;
@@ -333,7 +333,7 @@ export function ContextMenuPopout(cleanUp) {
     const PanResult = Gesture.Pan();
     const enabledResult = Gesture.Pan().enabled(!c8);
     const onStartResult = Gesture.Pan().enabled(!c8).onStart(update);
-    const items2 = [closure_16, c3, _mod1707.scheduleOnRN, c4];
+    const items2 = [closure_16, c3, _mod1708.scheduleOnRN, c4];
     c0 = undefined;
     c1 = undefined;
     c2 = undefined;
@@ -428,7 +428,7 @@ export function ContextMenuPopout(cleanUp) {
     if (!tmp6Result2.isAndroid()) {
       tmp58 = callback;
     }
-    tmp6Result2 = tmp6(1379);
+    tmp6Result2 = tmp6(1380);
   }
   obj7.layout = tmp58;
   obj7.keyboardShouldPersistTaps = str;
@@ -437,7 +437,7 @@ export function ContextMenuPopout(cleanUp) {
     const obj8 = { children: null };
     const obj9 = { style: tmp2.titleContainer, children: null };
     const obj10 = { variant: "body-md/semibold", color: "mobile-text-heading-primary", accessibilityRole: "header", children: title };
-    obj9.children = tmp57(tmp6(5634).Text, obj10);
+    obj9.children = tmp57(tmp6(5635).Text, obj10);
     const items18 = [tmp57(c5, obj9), tmp57(ContextMenuDivider, {})];
     obj8.children = items18;
     tmp55Result = tmp55(tmp56, obj8);
@@ -445,7 +445,7 @@ export function ContextMenuPopout(cleanUp) {
   const obj11 = { children: null };
   const items19 = [tmp55Result, memo1];
   obj7.children = items19;
-  obj6.children = closure_9(_modDef1654.ScrollView, obj7);
+  obj6.children = closure_9(_modDef1655.ScrollView, obj7);
   items16[1] = c7(require("LegacyBaseButton").GestureDetector, obj6);
   obj11.children = items16;
   return closure_9(c8, obj11);

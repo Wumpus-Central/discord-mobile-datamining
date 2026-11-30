@@ -3,12 +3,12 @@
 // Module 13845 (QuestRewardCodeClaimBottomSheet)
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1112 */;
-import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5257 */;
-import ToastActionCreatorsDefault from "ToastActionCreators" /* 5725 */;
-import ClipboardUtils from "ClipboardUtils" /* 7538 */;
+import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5258 */;
+import ToastActionCreatorsDefault from "ToastActionCreators" /* 5726 */;
+import ClipboardUtils from "ClipboardUtils" /* 7539 */;
 import QuestRewardUtils from "QuestRewardUtils" /* 9910 */;
 import noop from "module_19" /* 19 */;
-import QuestStore from "QuestStore" /* 8375 */;
+import QuestStore from "QuestStore" /* 8376 */;
 
 const require = globalThis.__r;
 
@@ -98,8 +98,8 @@ function QuestRewardCodeClaimBottomSheet(quest) {
         const obj2 = { text: null, icon: null };
         const intl = quest(1112).intl;
         obj2.text = intl.string(quest(1112).t.MSaeTe);
-        obj2.icon = quest(5743).CopyIcon;
-        rewardCode(5725).open("TOAST_QUEST_REWARD_CODE_COPIED", obj2);
+        obj2.icon = quest(5744).CopyIcon;
+        rewardCode(5726).open("TOAST_QUEST_REWARD_CODE_COPIED", obj2);
       });
     }
   }, items4);
@@ -195,10 +195,10 @@ function QuestRewardCodeClaimBottomSheet(quest) {
 }
 get_ActivityIndicator = fn(17);
 ({ ActivityIndicator: closure_4, View: hasOwnProperty } = get_ActivityIndicator);
-const REWARD_CODE_PLACEHOLDER = fn(6871).REWARD_CODE_PLACEHOLDER;
+const REWARD_CODE_PLACEHOLDER = fn(6872).REWARD_CODE_PLACEHOLDER;
 const jsxProd = fn(21);
 ({ jsx: closure_8, jsxs: closure_9 } = jsxProd);
-const createStyles = fn(5043);
+const createStyles = fn(5044);
 let closure_10 = createStyles.createStyles((paddingBottom) => {
   const obj = { wrapper: { display: "flex", paddingHorizontal: nativeDefault.space.PX_16, gap: nativeDefault.space.PX_24 }, footer: { paddingBottom }, claimingIndicator: { position: "absolute", left: "50%", top: "50%", marginLeft: -12, marginTop: -12 }, codeCopyWrapperLoading: { opacity: 0.5 }, redemptionInstructions: { marginBottom: 24 } };
   return obj;

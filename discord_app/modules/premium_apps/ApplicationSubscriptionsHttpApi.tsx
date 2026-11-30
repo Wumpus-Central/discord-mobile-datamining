@@ -2,7 +2,7 @@
 
 // Module 10121 (ApplicationSubscriptionsHttpApi)
 import DispatcherDefault from "Dispatcher" /* 572 */;
-import APIErrorDefault from "APIError" /* 5793 */;
+import APIErrorDefault from "APIError" /* 5794 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 
 const require = globalThis.__r;

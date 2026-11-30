@@ -2,7 +2,7 @@
 
 // Module 18477 (useConjurePublishButton)
 import util from "util" /* 1112 */;
-import _modDef4245 from "module_4245" /* 4245 */;
+import _modDef4246 from "module_4246" /* 4246 */;
 import useConjurePublishActionDefault from "useConjurePublishAction" /* 11471 */;
 import noop from "module_19" /* 19 */;
 
@@ -33,7 +33,7 @@ export default function useConjurePublishButton(arg0, guildId, busy, platform) {
   obj.variant = str3;
   if (tmp5) {
     const intl2 = util.intl;
-    let stringResult = intl2.string(_modDef4245.kAfbEN);
+    let stringResult = intl2.string(_modDef4246.kAfbEN);
   } else {
     stringResult = undefined;
     if (tmp4 != null) {
@@ -41,7 +41,7 @@ export default function useConjurePublishButton(arg0, guildId, busy, platform) {
     }
     if (stringResult == null) {
       const intl = util.intl;
-      stringResult = intl.string(_modDef4245["120EFN"]);
+      stringResult = intl.string(_modDef4246["120EFN"]);
     }
   }
   obj.text = stringResult;
@@ -57,7 +57,7 @@ export default function useConjurePublishButton(arg0, guildId, busy, platform) {
   let stringResult1 = null;
   if ("auto_synced" === str) {
     const intl3 = util.intl;
-    stringResult1 = intl3.string(_modDef4245.W4LzCY);
+    stringResult1 = intl3.string(_modDef4246.W4LzCY);
   }
   obj.hint = stringResult1;
   let tmp11 = null != tmp4;

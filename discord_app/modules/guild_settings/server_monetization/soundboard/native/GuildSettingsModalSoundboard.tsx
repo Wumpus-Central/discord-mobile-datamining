@@ -3,17 +3,17 @@
 // Module 20043 (GuildSettingsModalSoundboard)
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1112 */;
-import NicknameUtilsDefault from "NicknameUtils" /* 6807 */;
-import EmojiDefault from "Emoji" /* 7488 */;
+import NicknameUtilsDefault from "NicknameUtils" /* 6808 */;
+import EmojiDefault from "Emoji" /* 7489 */;
 import GuildBoostingUtils from "GuildBoostingUtils" /* 10365 */;
 import getSoundboardEmojiUrlDefault from "getSoundboardEmojiUrl" /* 12622 */;
 import SoundboardCreationUtils from "SoundboardCreationUtils" /* 20044 */;
 import showGuildSettingsModalSoundboardSoundInfoActionSheet from "showGuildSettingsModalSoundboardSoundInfoActionSheet" /* 20056 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import noop from "module_19" /* 19 */;
-import SoundboardStore from "SoundboardStore" /* 6923 */;
-import GuildStore from "GuildStore" /* 4914 */;
-import UserStore from "UserStore" /* 1387 */;
+import SoundboardStore from "SoundboardStore" /* 6924 */;
+import GuildStore from "GuildStore" /* 4915 */;
+import UserStore from "UserStore" /* 1388 */;
 
 require = fn;
 function SoundboardSoundRow(arg0) {
@@ -26,20 +26,20 @@ function SoundboardSoundRow(arg0) {
   const obj2 = { style: tmp.soundEmoji, children: null };
   if (null == sound.emojiId) {
     if (null == sound.emojiName) {
-      let tmp5Result = closure_11(sound(7153).ImageIcon, { size: "lg", color: "icon-subtle" });
+      let tmp5Result = closure_11(sound(7154).ImageIcon, { size: "lg", color: "icon-subtle" });
     }
     const obj3 = { icon: null, label: null, trailing: null, onPress: null };
     obj2.children = tmp5Result;
     obj3.icon = closure_11(closure_6, obj2);
     const obj4 = { variant: "heading-xs/semibold", color: "text-strong", style: tmp.name, children: sound.name };
-    const items2 = [closure_11(sound(5634).Text, obj4), ];
+    const items2 = [closure_11(sound(5635).Text, obj4), ];
     let tmp12Result = null;
     if (null != stateFromStores) {
       const obj5 = { style: tmp.userRow, children: null };
-      const obj6 = { user: stateFromStores, size: sound(1186).AvatarSizes.XSMALL_20, guildId };
-      const items3 = [closure_11(sound(1186).Avatar, obj6), ];
+      const obj6 = { user: stateFromStores, size: sound(1187).AvatarSizes.XSMALL_20, guildId };
+      const items3 = [closure_11(sound(1187).Avatar, obj6), ];
       const obj7 = { variant: "body-sm/medium", color: "text-subtle", children: NicknameUtilsDefault.getName(guildId, undefined, stateFromStores) };
-      items3[1] = closure_11(sound(5634).Text, obj7);
+      items3[1] = closure_11(sound(5635).Text, obj7);
       obj5.children = items3;
       tmp12Result = closure_12(closure_6, obj5);
     }
@@ -49,7 +49,7 @@ function SoundboardSoundRow(arg0) {
     obj3.label = closure_12(closure_6, obj8);
     let tmp5Result2;
     if (canManage) {
-      tmp5Result2 = closure_11(sound(6156).TableRowArrow, {});
+      tmp5Result2 = closure_11(sound(6157).TableRowArrow, {});
     }
     obj3.trailing = tmp5Result2;
     obj3.onPress = onPress;
@@ -76,7 +76,7 @@ function AddSoundButton(guildId) {
   obj2.onPress = function onPress() {
     return SoundboardCreationUtils.showAddSoundboardSoundOptions(guildId);
   };
-  obj.children = closure_11(guildId(5641).Button, obj2);
+  obj.children = closure_11(guildId(5642).Button, obj2);
   return closure_11(closure_6, obj);
 }
 get_ActivityIndicator = fn(17);
@@ -84,17 +84,17 @@ get_ActivityIndicator = fn(17);
 const BoostedGuildTiers = fn(1071).BoostedGuildTiers;
 const jsxProd = fn(21);
 ({ jsx: closure_11, jsxs: closure_12 } = jsxProd);
-let createStyles = fn(5043);
+let createStyles = fn(5044);
 let closure_13 = createStyles.createStyles((arg0) => {
   const obj = { container: { padding: nativeDefault.space.PX_16, paddingBottom: nativeDefault.space.PX_16 + arg0 }, label: null };
   const obj2 = { padding: nativeDefault.space.PX_16, paddingBottom: nativeDefault.space.PX_16 + arg0 };
   obj.label = { marginBottom: nativeDefault.space.PX_8 };
   return obj;
 });
-createStyles = fn(5043);
+createStyles = fn(5044);
 let obj = { addSoundButton: { marginTop: nativeDefault.space.PX_8, marginBottom: nativeDefault.space.PX_16 } };
 let closure_14 = createStyles.createStyles(obj);
-createStyles = fn(5043);
+createStyles = fn(5044);
 let obj5 = { soundEmoji: null, soundEmojiImage: null, soundEmojiText: null, name: null, userRow: null };
 let size = { width: nativeDefault.space.PX_48, height: nativeDefault.space.PX_48, alignItems: "center", justifyContent: "center" };
 obj5.soundEmoji = size;

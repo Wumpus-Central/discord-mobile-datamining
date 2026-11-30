@@ -3,7 +3,7 @@
 // Module 14978 (BadgeDirectoryNuxGraphicUtils)
 import _slicedToArray from "module_32" /* 32 */;
 
-let items = [fn(6138).BadgeId.STREAMING, fn(6138).BadgeId.GAME_VARIETY, fn(6138).BadgeId.GAME_TIME, fn(6138).BadgeId.ACCOUNT_AGE];
+let items = [fn(6139).BadgeId.STREAMING, fn(6139).BadgeId.GAME_VARIETY, fn(6139).BadgeId.GAME_TIME, fn(6139).BadgeId.ACCOUNT_AGE];
 const size = fn(2);
 const result = size.fileFinishedImporting("modules/badges/BadgeDirectoryNuxGraphicUtils.tsx");
 

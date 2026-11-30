@@ -2,7 +2,7 @@
 
 // Module 11497 (MagicWandIcon)
 import nativeDefault from "native" /* 575 */;
-import BaseIconImage from "BaseIconImage" /* 5729 */;
+import BaseIconImage from "BaseIconImage" /* 5730 */;
 import _mod11498 from "module_11498" /* 11498 */;
 import noop from "module_19" /* 19 */;
 

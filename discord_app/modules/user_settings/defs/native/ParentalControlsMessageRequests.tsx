@@ -2,15 +2,15 @@
 
 // Module 17612 (ParentalControlsMessageRequests)
 import util from "util" /* 1112 */;
-import _modDef2847 from "module_2847" /* 2847 */;
-import AgeVerificationAnalyticsUtils from "AgeVerificationAnalyticsUtils" /* 6828 */;
-import AgeVerificationActionCreatorsDefault from "AgeVerificationActionCreators" /* 7870 */;
-import useSelectedTeen from "useSelectedTeen" /* 8218 */;
+import _modDef2848 from "module_2848" /* 2848 */;
+import AgeVerificationAnalyticsUtils from "AgeVerificationAnalyticsUtils" /* 6829 */;
+import AgeVerificationActionCreatorsDefault from "AgeVerificationActionCreators" /* 7871 */;
+import useSelectedTeen from "useSelectedTeen" /* 8219 */;
 import useParentalControlSettings from "useParentalControlSettings" /* 16331 */;
 import ParentalControlledUserSettings from "ParentalControlledUserSettings" /* 16332 */;
 import FamilyCenterSaveErrorUtils from "FamilyCenterSaveErrorUtils" /* 16336 */;
 import DefaultDMSettingsExperiment from "DefaultDMSettingsExperiment" /* 17598 */;
-import FamilyCenterStore from "FamilyCenterStore" /* 8213 */;
+import FamilyCenterStore from "FamilyCenterStore" /* 8214 */;
 
 require = fn;
 const SettingBuilders = fn(11972);
@@ -21,7 +21,7 @@ const toggle = SettingBuilders.createToggle({
   },
   useDescription() {
     const intl = util.intl;
-    return intl.string(_modDef2847["7aYkh1"]);
+    return intl.string(_modDef2848["7aYkh1"]);
   },
   parent: fn(9556).MobileUserSettings.FAMILY_CENTER_PARENTAL_CONTROLS_SETTINGS,
   useValue() {

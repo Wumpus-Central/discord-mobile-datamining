@@ -1,9 +1,9 @@
 // === Module 16497: PremiumSettingScreen ===
 
 // Module 16497 (PremiumSettingScreen)
-import useNavigation from "useNavigation" /* 1501 */;
-import UserSettingsModalActionCreatorsDefault from "UserSettingsModalActionCreators" /* 7347 */;
-import useSettingNavigationRoute from "useSettingNavigationRoute" /* 7350 */;
+import useNavigation from "useNavigation" /* 1502 */;
+import UserSettingsModalActionCreatorsDefault from "UserSettingsModalActionCreators" /* 7348 */;
+import useSettingNavigationRoute from "useSettingNavigationRoute" /* 7351 */;
 import UserSettingsPremiumDefault from "UserSettingsPremium" /* 9104 */;
 import noop from "module_19" /* 19 */;
 

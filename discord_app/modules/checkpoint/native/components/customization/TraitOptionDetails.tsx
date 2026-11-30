@@ -2,8 +2,8 @@
 
 // Module 12930 (TraitOptionDetails)
 import nativeDefault from "native" /* 575 */;
-import _modDef3495 from "module_3495" /* 3495 */;
-import Text_Text from "Text/Text" /* 5634 */;
+import _modDef3496 from "module_3496" /* 3496 */;
+import Text_Text from "Text/Text" /* 5635 */;
 import RarityBadgeDefault from "RarityBadge" /* 12931 */;
 import noop from "module_19" /* 19 */;
 
@@ -22,7 +22,7 @@ function OptionDescription(option) {
             style: subscribeLink.subscribeLink,
             onPress() {
               const obj = { analyticsLocations: null };
-              items = [closure_1_1(6380).CHECKPOINT, closure_1_1(6380).CHECKPOINT_TRAIT];
+              items = [closure_1_1(6381).CHECKPOINT, closure_1_1(6381).CHECKPOINT_TRAIT];
               obj.analyticsLocations = items;
               return closure_1_1(9102)(obj);
             },
@@ -31,17 +31,17 @@ function OptionDescription(option) {
           }, arg1);
         }
     };
-    let formatResult = intl.format(_modDef3495.E6AfCb, obj);
+    let formatResult = intl.format(_modDef3496.E6AfCb, obj);
   } else {
-    formatResult = tmp2(6765).getPlaintextAssetDescription(option);
-    const tmp2Result = tmp2(6765);
+    formatResult = tmp2(6766).getPlaintextAssetDescription(option);
+    const tmp2Result = tmp2(6766);
   }
   return closure_4(require("Text/Text").Text, { variant: "body-md/medium", color: "text-subtle", style: tmp.description, accessibilityElementsHidden: null == formatResult, children: formatResult });
 }
 const View = fn(17).View;
 const jsxProd = fn(21);
 ({ jsx: closure_4, jsxs: hasOwnProperty, Fragment: closure_6 } = jsxProd);
-const createStyles = fn(5043);
+const createStyles = fn(5044);
 let obj2 = { titleRow: { flexDirection: "row", alignItems: "center", gap: nativeDefault.space.PX_8 }, title: { textTransform: "capitalize" }, description: null, subscribeLink: null };
 let obj3 = { flexDirection: "row", alignItems: "center", gap: nativeDefault.space.PX_8 };
 obj2.description = { marginTop: nativeDefault.space.PX_4 };

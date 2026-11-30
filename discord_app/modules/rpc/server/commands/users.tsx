@@ -1,10 +1,10 @@
 // === Module 15934: users ===
 
 // Module 15934 (users)
-import transformUserDefault from "transformUser" /* 7642 */;
-import UserStore from "UserStore" /* 1387 */;
+import transformUserDefault from "transformUser" /* 7643 */;
+import UserStore from "UserStore" /* 1388 */;
 
-const Constants = fn(5797);
+const Constants = fn(5798);
 ({ RPC_EMBEDDED_APP_SCOPE, RPC_LOCAL_SCOPE, RPC_SCOPE_CONFIG } = Constants);
 const RPCCommands = fn(1071).RPCCommands;
 const obj = {};

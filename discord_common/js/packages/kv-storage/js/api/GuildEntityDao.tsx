@@ -1,8 +1,8 @@
-// === Module 4934: GuildEntityDao ===
+// === Module 4935: GuildEntityDao ===
 
-// Module 4934 (GuildEntityDao)
-import Table from "Table" /* 4926 */;
-import TableId from "TableId" /* 4928 */;
+// Module 4935 (GuildEntityDao)
+import Table from "Table" /* 4927 */;
+import TableId from "TableId" /* 4929 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;

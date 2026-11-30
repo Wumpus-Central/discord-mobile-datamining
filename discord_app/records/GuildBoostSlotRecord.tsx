@@ -1,7 +1,7 @@
 // === Module 10370: GuildBoostSlotRecord ===
 
 // Module 10370 (GuildBoostSlotRecord)
-import Record from "Record" /* 1407 */;
+import Record from "Record" /* 1408 */;
 
 let GuildBoostSlotRecord;
 class GuildBoostSlotRecord extends tmp2 {

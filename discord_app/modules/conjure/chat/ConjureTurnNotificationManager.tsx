@@ -1,21 +1,21 @@
 // === Module 19712: ConjureTurnNotificationManager ===
 
 // Module 19712 (ConjureTurnNotificationManager)
-import UserSettings from "UserSettings" /* 4868 */;
-import ConjureUtils from "ConjureUtils" /* 7602 */;
-import conjureProjectMute from "conjureProjectMute" /* 7670 */;
-import ConjurePlatformUtilsDefault from "ConjurePlatformUtils" /* 7727 */;
+import UserSettings from "UserSettings" /* 4869 */;
+import ConjureUtils from "ConjureUtils" /* 7603 */;
+import conjureProjectMute from "conjureProjectMute" /* 7671 */;
+import ConjurePlatformUtilsDefault from "ConjurePlatformUtils" /* 7728 */;
 import SoundUtils from "SoundUtils" /* 10300 */;
 import conjureMentions from "conjureMentions" /* 18709 */;
-import FamilyCenterStore from "FamilyCenterStore" /* 8213 */;
-import UserSettingsProtoStore from "UserSettingsProtoStore" /* 1231 */;
+import FamilyCenterStore from "FamilyCenterStore" /* 8214 */;
+import UserSettingsProtoStore from "UserSettingsProtoStore" /* 1232 */;
 import NotificationSettingsStore from "NotificationSettingsStore" /* 10601 */;
-import SelectedChannelStore from "SelectedChannelStore" /* 4946 */;
-import SelectedGuildStore from "SelectedGuildStore" /* 5076 */;
-import SelfPresenceStore from "SelfPresenceStore" /* 7654 */;
-import ConjurePagesStore from "ConjurePagesStore" /* 7665 */;
-import ConjureProjectStore from "ConjureProjectStore" /* 6934 */;
-import AutomaticLifecycleManager from "AutomaticLifecycleManager" /* 7475 */;
+import SelectedChannelStore from "SelectedChannelStore" /* 4947 */;
+import SelectedGuildStore from "SelectedGuildStore" /* 5077 */;
+import SelfPresenceStore from "SelfPresenceStore" /* 7655 */;
+import ConjurePagesStore from "ConjurePagesStore" /* 7666 */;
+import ConjureProjectStore from "ConjureProjectStore" /* 6935 */;
+import AutomaticLifecycleManager from "AutomaticLifecycleManager" /* 7476 */;
 
 require = fn;
 function handleConjureTurnSettled(projectId) {
@@ -99,7 +99,7 @@ function notifyTurn(projectId, guildId, title, body, nonce) {
 }
 const Constants = fn(1071);
 ({ Routes: closure_11, StatusTypes: closure_12 } = Constants);
-const StaticChannelRoute = fn(4899).StaticChannelRoute;
+const StaticChannelRoute = fn(4900).StaticChannelRoute;
 const prototype = function ConjureTurnNotificationManager() {
   const applyArgumentsResult = HermesBuiltin.applyArguments(new.target, new.target);
   applyArgumentsResult.actions = { CONJURE_TURN_SETTLED: handleConjureTurnSettled, CONJURE_TURN_NOTIFICATION: handleConjureTurnNotification, LOGOUT: handleLogout };

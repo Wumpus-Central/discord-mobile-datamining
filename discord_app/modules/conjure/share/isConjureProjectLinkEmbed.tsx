@@ -2,7 +2,7 @@
 
 // Module 14459 (isConjureProjectLinkEmbed)
 import Constants from "Constants" /* 1071 */;
-import conjureProjectLink from "conjureProjectLink" /* 5787 */;
+import conjureProjectLink from "conjureProjectLink" /* 5788 */;
 import size from "module_2" /* 2 */;
 
 const MessageEmbedTypes = Constants.MessageEmbedTypes;

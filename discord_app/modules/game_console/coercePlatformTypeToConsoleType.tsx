@@ -2,7 +2,7 @@
 
 // Module 10511 (coercePlatformTypeToConsoleType)
 import Constants from "Constants" /* 1071 */;
-import GameConsoleConstants from "GameConsoleConstants" /* 7767 */;
+import GameConsoleConstants from "GameConsoleConstants" /* 7768 */;
 import size from "module_2" /* 2 */;
 
 const GameConsoleTypes = GameConsoleConstants.GameConsoleTypes;

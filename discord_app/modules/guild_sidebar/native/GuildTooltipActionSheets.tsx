@@ -1,9 +1,9 @@
 // === Module 17984: GuildTooltipActionSheets ===
 
 // Module 17984 (GuildTooltipActionSheets)
-import _mod1707 from "module_1707" /* 1707 */;
-import asyncRequireImpl from "asyncRequireImpl" /* 2120 */;
-import dismissible_content from "dismissible_content" /* 4876 */;
+import _mod1708 from "module_1708" /* 1708 */;
+import asyncRequireImpl from "asyncRequireImpl" /* 2121 */;
+import dismissible_content from "dismissible_content" /* 4877 */;
 import SelectedDismissibleContentDefault from "SelectedDismissibleContent" /* 11077 */;
 import DismissibleActionSheet from "DismissibleActionSheet" /* 11078 */;
 import useIsGuildEligibleForRoleSubscriptionsUpsellDefault from "useIsGuildEligibleForRoleSubscriptionsUpsell" /* 17994 */;
@@ -71,7 +71,7 @@ class GuildTooltipActionSheets {
     return jsx(tmp4(tmp2[14]), obj1);
   }
 }
-const hasOwnProperty = fn(4889).DismissibleContentGroupName;
+const hasOwnProperty = fn(4890).DismissibleContentGroupName;
 const jsx = fn(21).jsx;
 const GuildTooltipActionSheet = "GuildTooltipActionSheet";
 let closure_13 = { code: "(function GuildTooltipActionSheetsTsx1(){let[scheduleOnRN,setShouldRender]=this.__closure;return scheduleOnRN(setShouldRender,true);})" };
@@ -81,7 +81,7 @@ const result = size.fileFinishedImporting("modules/guild_sidebar/native/GuildToo
 export default function GuildTooltipActionSheetsGuard(arg0) {
   [tmp2, require] = noop.useState(false);
   const effect = noop.useEffect(() => {
-    items = [closure_13, _mod1707.scheduleOnRN, closure_1_0];
+    items = [closure_13, _mod1708.scheduleOnRN, closure_1_0];
     c0 = undefined;
     c1 = undefined;
     [tmp, tmp2, tmp3] = items;
@@ -94,7 +94,7 @@ export default function GuildTooltipActionSheetsGuard(arg0) {
     GuildTooltipActionSheetsTsx1.__closure = items1;
     GuildTooltipActionSheetsTsx1.__workletHash = 14288497747211;
     GuildTooltipActionSheetsTsx1.__initData = tmp;
-    _mod1707.scheduleOnUI(GuildTooltipActionSheetsTsx1);
+    _mod1708.scheduleOnUI(GuildTooltipActionSheetsTsx1);
   }, []);
   let tmp4 = null;
   if (tmp2) {

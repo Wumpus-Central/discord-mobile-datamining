@@ -2,13 +2,13 @@
 
 // Module 10574 (CallTile)
 import nativeDefault from "native" /* 575 */;
-import native from "native" /* 1186 */;
-import useSafeAreaInsetsDefault from "useSafeAreaInsets" /* 1629 */;
-import _mod1654 from "module_1654" /* 1654 */;
-import timing_timing from "timing/timing" /* 5253 */;
-import ChannelRTCActionCreatorsDefault from "ChannelRTCActionCreators" /* 6129 */;
-import showUserProfileActionSheetDefault from "showUserProfileActionSheet" /* 6133 */;
-import _modDef7773 from "module_7773" /* 7773 */;
+import native from "native" /* 1187 */;
+import useSafeAreaInsetsDefault from "useSafeAreaInsets" /* 1630 */;
+import _mod1655 from "module_1655" /* 1655 */;
+import timing_timing from "timing/timing" /* 5254 */;
+import ChannelRTCActionCreatorsDefault from "ChannelRTCActionCreators" /* 6130 */;
+import showUserProfileActionSheetDefault from "showUserProfileActionSheet" /* 6134 */;
+import _modDef7774 from "module_7774" /* 7774 */;
 import RevealProvider from "RevealProvider" /* 10018 */;
 import TouchableStreamPreviewDefault from "TouchableStreamPreview" /* 10575 */;
 import _modDef10580 from "module_10580" /* 10580 */;
@@ -17,8 +17,8 @@ import _modDef10582 from "module_10582" /* 10582 */;
 import _modDef10583 from "module_10583" /* 10583 */;
 import ParticipantTitleDefault from "ParticipantTitle" /* 10584 */;
 import noop from "module_19" /* 19 */;
-import ApplicationStreamingStore from "ApplicationStreamingStore" /* 6813 */;
-import UserStore from "UserStore" /* 1387 */;
+import ApplicationStreamingStore from "ApplicationStreamingStore" /* 6814 */;
+import UserStore from "UserStore" /* 1388 */;
 
 require = fn;
 class StreamPreviewTile {
@@ -51,7 +51,7 @@ function ParticipantIcon(participant) {
     if (constants2.MOBILE === voicePlatform) {
       tmp3 = _modDef10581;
     } else if (constants2.XBOX === voicePlatform) {
-      tmp3 = _modDef7773;
+      tmp3 = _modDef7774;
     } else if (constants2.PLAYSTATION === voicePlatform) {
       tmp3 = _modDef10582;
     } else if (constants2.QUEST === voicePlatform) {
@@ -159,14 +159,14 @@ get_ActivityIndicator = fn(17);
 ({ StyleSheet: closure_4, View: hasOwnProperty } = get_ActivityIndicator);
 const ChannelCallStore = fn(10010);
 ({ resetFocus: closure_8, toggleFocus: closure_9 } = ChannelCallStore);
-const CallConstants = fn(5693);
+const CallConstants = fn(5694);
 ({ ParticipantTypes: closure_10, isStreamParticipant: closure_11, VoicePlatforms: closure_12 } = CallConstants);
 const jsxProd = fn(21);
 ({ jsx: map1, Fragment: closure_14, jsxs: closure_15 } = jsxProd);
-const createStyles = fn(5043);
+const createStyles = fn(5044);
 let obj = { liveContainer: { position: "absolute", top: 8, right: 8 }, titleIcon: { marginRight: 6 }, usernameContainer: null, usernamePosition: null, streamPreview: null, screenshareContainer: null, stageStreamContainer: null };
 let obj3 = { flexDirection: "row", alignItems: "center", alignSelf: "flex-start", backgroundColor: null, borderRadius: null, paddingHorizontal: 8, paddingVertical: 4 };
-const ColorUtils = fn(5040);
+const ColorUtils = fn(5041);
 obj3.backgroundColor = ColorUtils.hexOpacityToRgba(nativeDefault.unsafe_rawColors.PRIMARY_700, 0.5);
 obj3.borderRadius = nativeDefault.radii.sm;
 obj.usernameContainer = obj3;

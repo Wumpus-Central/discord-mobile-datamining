@@ -2,12 +2,12 @@
 
 // Module 18865 (conjureComposerPills)
 import util from "util" /* 1112 */;
-import _modDef4245 from "module_4245" /* 4245 */;
-import UserUtils from "UserUtils" /* 5099 */;
+import _modDef4246 from "module_4246" /* 4246 */;
+import UserUtils from "UserUtils" /* 5100 */;
 import _modDef10664 from "module_10664" /* 10664 */;
 import ChatInputParser from "ChatInputParser" /* 12443 */;
 import _slicedToArray from "module_32" /* 32 */;
-import UserStore from "UserStore" /* 1387 */;
+import UserStore from "UserStore" /* 1388 */;
 import ConjureStoredAttachmentStore from "ConjureStoredAttachmentStore" /* 18539 */;
 
 require = fn;
@@ -77,7 +77,7 @@ export function decodeConjurePills(draft) {
         }
         if (combined == null) {
           const intl = util.intl;
-          combined = intl.string(_modDef4245.ff9Q4C);
+          combined = intl.string(_modDef4246.ff9Q4C);
         }
       }
       const combined1 = "\u2060" + combined;

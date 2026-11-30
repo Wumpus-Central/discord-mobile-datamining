@@ -1,12 +1,12 @@
 // === Module 19436: InviteActivityButton ===
 
 // Module 19436 (InviteActivityButton)
-import asyncRequireImpl from "asyncRequireImpl" /* 2120 */;
-import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5257 */;
+import asyncRequireImpl from "asyncRequireImpl" /* 2121 */;
+import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5258 */;
 import getCurrentUserPresenceActivityDefault from "getCurrentUserPresenceActivity" /* 12296 */;
 import noop from "module_19" /* 19 */;
-import LocalActivityStore from "LocalActivityStore" /* 7655 */;
-import SelfPresenceStore from "SelfPresenceStore" /* 7654 */;
+import LocalActivityStore from "LocalActivityStore" /* 7656 */;
+import SelfPresenceStore from "SelfPresenceStore" /* 7655 */;
 
 require = fn;
 const jsx = fn(21).jsx;
@@ -37,7 +37,7 @@ export default noop.memo(function InviteActivityButton(applicationId) {
     obj2.text = intl.string(tmp(1112).t["OzOM/q"]);
     const intl2 = tmp(1112).intl;
     obj2.accessibilityLabel = intl2.string(tmp(1112).t["OzOM/q"]);
-    tmp4 = jsx(tmp(5641).Button, {
+    tmp4 = jsx(tmp(5642).Button, {
       onPress() {
           const obj = ActionSheetActionCreatorsDefault;
           obj.openLazy(asyncRequireImpl(19437, dependencyMap.paths), "ActivityInviteSheet-" + stateFromStores.session_id, { activity: stateFromStores });

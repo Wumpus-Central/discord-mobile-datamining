@@ -1,8 +1,8 @@
 // === Module 18682: ConjureDither ===
 
 // Module 18682 (ConjureDither)
-import _modDef1654 from "module_1654" /* 1654 */;
-import inlineStyles from "inlineStyles" /* 7946 */;
+import _modDef1655 from "module_1655" /* 1655 */;
+import inlineStyles from "inlineStyles" /* 7947 */;
 import _mod18683 from "module_18683" /* 18683 */;
 import noop from "module_19" /* 19 */;
 
@@ -105,19 +105,19 @@ export default function ConjureDither(width) {
   let sharedValue2;
   closure_6 = undefined;
   closure_7 = undefined;
-  const sharedValue = require("module_1654").useSharedValue(0);
-  let obj = require("module_1654");
+  const sharedValue = require("module_1655").useSharedValue(0);
+  let obj = require("module_1655");
   let num = 1;
   let num2 = 1;
   if (thinking) {
     num2 = 3;
   }
-  const sharedValue1 = require("module_1654").useSharedValue(num2);
-  const obj2 = require("module_1654");
+  const sharedValue1 = require("module_1655").useSharedValue(num2);
+  const obj2 = require("module_1655");
   if (thinking) {
     num = 3;
   }
-  sharedValue2 = require("module_1654").useSharedValue(num);
+  sharedValue2 = require("module_1655").useSharedValue(num);
   items = [sharedValue2, thinking];
   const effect = noop.useEffect(() => {
     let num = 1;
@@ -126,7 +126,7 @@ export default function ConjureDither(width) {
     }
     const result = sharedValue2.set(num);
   }, items);
-  const tmpResult = require("module_1654");
+  const tmpResult = require("module_1655");
   const items1 = [closure_10, 80, sharedValue1, sharedValue2, sharedValue, 9000];
   _require = undefined;
   c1 = undefined;
@@ -155,8 +155,8 @@ export default function ConjureDither(width) {
   ConjureDitherAndroidTsx1.__closure = items2;
   ConjureDitherAndroidTsx1.__workletHash = 13577503851898;
   ConjureDitherAndroidTsx1.__initData = tmp7;
-  require("module_1654").useFrameCallback(ConjureDitherAndroidTsx1);
-  const tmpResult4 = require("module_1654");
+  require("module_1655").useFrameCallback(ConjureDitherAndroidTsx1);
+  const tmpResult4 = require("module_1655");
   const items3 = [closure_11, sharedValue];
   _require = undefined;
   [tmp14, tmp15] = items3;
@@ -170,8 +170,8 @@ export default function ConjureDither(width) {
   ConjureDitherAndroidTsx2.__closure = items4;
   ConjureDitherAndroidTsx2.__workletHash = 2589685812342;
   ConjureDitherAndroidTsx2.__initData = tmp14;
-  closure_6 = require("module_1654").useAnimatedStyle(ConjureDitherAndroidTsx2);
-  const tmpResult5 = require("module_1654");
+  closure_6 = require("module_1655").useAnimatedStyle(ConjureDitherAndroidTsx2);
+  const tmpResult5 = require("module_1655");
   const items5 = [closure_12, sharedValue];
   _require = undefined;
   [tmp16, tmp17] = items5;
@@ -185,7 +185,7 @@ export default function ConjureDither(width) {
   ConjureDitherAndroidTsx3.__closure = items6;
   ConjureDitherAndroidTsx3.__workletHash = 9176560266449;
   ConjureDitherAndroidTsx3.__initData = tmp16;
-  closure_7 = require("module_1654").useAnimatedStyle(ConjureDitherAndroidTsx3);
+  closure_7 = require("module_1655").useAnimatedStyle(ConjureDitherAndroidTsx3);
   let tmp18 = null;
   if (width > 0) {
     const obj3 = { style: absoluteFill.absoluteFill, pointerEvents: "none", children: null };
@@ -196,7 +196,7 @@ export default function ConjureDither(width) {
       items[1] = 0 === state ? closure_6 : closure_7;
       const size = { band: index, state, width: index, height, fill, fillOpacity };
       obj.children = timestampProducer(BandPicture, size);
-      return timestampProducer(_modDef1654.View, obj, "" + index + "-" + state);
+      return timestampProducer(_modDef1655.View, obj, "" + index + "-" + state);
     }));
     tmp18 = closure_6(sharedValue2, obj3);
   }

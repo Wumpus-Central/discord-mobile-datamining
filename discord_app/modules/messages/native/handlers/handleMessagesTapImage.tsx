@@ -1,11 +1,11 @@
 // === Module 12034: handleMessagesTapImage ===
 
 // Module 12034 (handleMessagesTapImage)
-import LinkingDefault from "Linking" /* 5722 */;
+import LinkingDefault from "Linking" /* 5723 */;
 import MediaSourceUtil from "MediaSourceUtil" /* 8811 */;
-import ReferencedMessageStore from "ReferencedMessageStore" /* 8302 */;
-import RelationshipStore from "RelationshipStore" /* 4985 */;
-import UserStore from "UserStore" /* 1387 */;
+import ReferencedMessageStore from "ReferencedMessageStore" /* 8303 */;
+import RelationshipStore from "RelationshipStore" /* 4986 */;
+import UserStore from "UserStore" /* 1388 */;
 
 require = fn;
 const MessageTypes = fn(1071).MessageTypes;
@@ -89,14 +89,14 @@ export function handleMessagesTapImage(tapImageData) {
           const obj3 = { disableDownload: tmp47, initialSources: found2, initialIndex: importDefault, originViewOrOriginLayout: tapImageData.layout, analyticsSource: "Channel", channelId: messageChannel.id, contextName: null, contextIcon: null };
           let channelName;
           if (showContextName) {
-            const tmp25Result3 = tmp25(5659);
+            const tmp25Result3 = tmp25(5660);
             channelName = tmp25Result3.computeChannelName(messageChannel, UserStore, RelationshipStore, false);
           }
           obj3.contextName = channelName;
           let channelIcon;
           if (showContextName) {
-            channelIcon = tmp25(7096).getChannelIcon(messageChannel);
-            const tmp25Result4 = tmp25(7096);
+            channelIcon = tmp25(7097).getChannelIcon(messageChannel);
+            const tmp25Result4 = tmp25(7097);
           }
           obj3.contextIcon = channelIcon;
           tmp25(8805).openMediaModal(obj3);
@@ -132,7 +132,7 @@ export function handleMessagesTapImage(tapImageData) {
             if (null != components) {
               if (0 !== components.length) {
                 const tmp10Result13 = embedId(8811);
-                const result2 = tmp10Result13.extractMediaSourcesFromComponent(tmp7, components, messageChannel.guild_id, embedId(6405).asComponentId(componentId), componentMediaIndex);
+                const result2 = tmp10Result13.extractMediaSourcesFromComponent(tmp7, components, messageChannel.guild_id, embedId(6406).asComponentId(componentId), componentMediaIndex);
                 if (null != result2) {
                   ({ sources, initialIndex: closure_1 } = result2);
                   embedId(8811).setMediaSourcePortal(sources[importDefault], portal);
@@ -140,7 +140,7 @@ export function handleMessagesTapImage(tapImageData) {
                   tmp25 = embedId;
                   const tmp10Result15 = embedId(8811);
                 }
-                const tmp10Result14 = embedId(6405);
+                const tmp10Result14 = embedId(6406);
               }
             }
           }

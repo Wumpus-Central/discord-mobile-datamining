@@ -1,7 +1,7 @@
 // === Module 19523: useCameraEncodeError ===
 
 // Module 19523 (useCameraEncodeError)
-import AVError from "AVError" /* 6035 */;
+import AVError from "AVError" /* 6036 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
 import AVErrorStore from "AVErrorStore" /* 10139 */;
 

@@ -2,8 +2,8 @@
 
 // Module 13602 (isSocialLayerApplication)
 import Constants from "Constants" /* 1071 */;
-import scopes2 from "scopes" /* 5780 */;
-import ApplicationFlagUtils from "ApplicationFlagUtils" /* 6973 */;
+import scopes2 from "scopes" /* 5781 */;
+import ApplicationFlagUtils from "ApplicationFlagUtils" /* 6974 */;
 import size from "module_2" /* 2 */;
 
 const ApplicationFlags = Constants.ApplicationFlags;

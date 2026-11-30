@@ -2,7 +2,7 @@
 
 // Module 14834 (SequencedLottieAnimationView)
 import AssetJsonUtils from "AssetJsonUtils" /* 1116 */;
-import _modDef5629 from "module_5629" /* 5629 */;
+import _modDef5630 from "module_5630" /* 5630 */;
 import _objectWithoutProperties from "_objectWithoutProperties" /* 109 */;
 import noop from "module_19" /* 19 */;
 
@@ -32,7 +32,16 @@ class SequencedLottieAnimationView extends PureComponent {
 }
 const prototype = SequencedLottieAnimationView.prototype;
 prototype["componentDidMount"] = function componentDidMount() {
-  this.playScene(this.props.nextScene);
+  const self = this;
+  const props = this.props;
+  this.playScene(props.nextScene);
+  this.stopWaiting = AssetJsonUtils.waitForLottieJson(props.source, () => self.forceUpdate(() => self.playScene(self.currentScene)));
+};
+prototype["componentWillUnmount"] = function componentWillUnmount() {
+  const stopWaiting = this.stopWaiting;
+  if (stopWaiting != null) {
+    stopWaiting();
+  }
 };
 prototype["componentDidUpdate"] = function componentDidUpdate() {
   const self = this;
@@ -78,7 +87,7 @@ prototype["render"] = function render() {
     obj7.style = items1;
     const merged = Object.assign(tmp);
     ({ handleSetRef: obj4.ref, handleComplete: obj4.onAnimationFinish } = this);
-    obj3.children = jsx(_modDef5629, { source: lottieJson, style: null });
+    obj3.children = jsx(_modDef5630, { source: lottieJson, style: null });
     return <View style={null}>{null}</View>;
   }
 };

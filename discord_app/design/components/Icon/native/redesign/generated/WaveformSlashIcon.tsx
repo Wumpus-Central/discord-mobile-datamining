@@ -2,7 +2,7 @@
 
 // Module 17966 (WaveformSlashIcon)
 import nativeDefault from "native" /* 575 */;
-import BaseIconImage from "BaseIconImage" /* 5729 */;
+import BaseIconImage from "BaseIconImage" /* 5730 */;
 import _mod17967 from "module_17967" /* 17967 */;
 import noop from "module_19" /* 19 */;
 

@@ -1,8 +1,8 @@
 // === Module 18087: GuildsBar ===
 
 // Module 18087 (GuildsBar)
-import NativeViewDefault from "NativeView" /* 7055 */;
-import FastListDefault from "FastList" /* 7428 */;
+import NativeViewDefault from "NativeView" /* 7056 */;
+import FastListDefault from "FastList" /* 7429 */;
 import StartupProfilerDefault from "StartupProfiler" /* 12013 */;
 import registerSidebarVisibilityMethods from "registerSidebarVisibilityMethods" /* 17917 */;
 import useGuildsBarGestureDefault from "useGuildsBarGesture" /* 18088 */;
@@ -13,7 +13,7 @@ import noop from "module_19" /* 19 */;
 require = fn;
 const jsxProd = fn(21);
 ({ jsx: closure_4, jsxs: hasOwnProperty } = jsxProd);
-const createStyles = fn(5043);
+const createStyles = fn(5044);
 let closure_6 = createStyles.createStyles({ wrapper: { position: "relative", overflow: "visible", flex: 1 } });
 const size = fn(2);
 let result = size.fileFinishedImporting("modules/guilds_bar/native/GuildsBar.tsx");
@@ -107,6 +107,6 @@ export default noop.memo(function GuildsBar(enableHome) {
   const items2 = [closure_4(FastListDefault, obj4), closure_4(GuildsBarDragPreviewDefault, {})];
   obj3.children = items2;
   obj2.children = closure_5(tmp12, obj3);
-  obj.children = closure_4(fastListRef(5303).GestureDetector, obj2);
+  obj.children = closure_4(fastListRef(5304).GestureDetector, obj2);
   return closure_4(tmp10, obj);
 });

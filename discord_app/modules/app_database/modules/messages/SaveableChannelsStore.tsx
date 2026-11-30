@@ -1,17 +1,17 @@
-// === Module 8253: SaveableChannelsStore ===
+// === Module 8254: SaveableChannelsStore ===
 
-// Module 8253 (SaveableChannelsStore)
-import ExtendedMemoryLru from "ExtendedMemoryLru" /* 8255 */;
-import Lru from "Lru" /* 8256 */;
-import isPrivateChannel from "isPrivateChannel" /* 8258 */;
-import isReadableChannel from "isReadableChannel" /* 8259 */;
-import isLimitedChannel from "isLimitedChannel" /* 8260 */;
-import withFallbacks from "withFallbacks" /* 8261 */;
-import ChannelStore from "ChannelStore" /* 4892 */;
-import GuildMemberCountStore from "GuildMemberCountStore" /* 5664 */;
+// Module 8254 (SaveableChannelsStore)
+import ExtendedMemoryLru from "ExtendedMemoryLru" /* 8256 */;
+import Lru from "Lru" /* 8257 */;
+import isPrivateChannel from "isPrivateChannel" /* 8259 */;
+import isReadableChannel from "isReadableChannel" /* 8260 */;
+import isLimitedChannel from "isLimitedChannel" /* 8261 */;
+import withFallbacks from "withFallbacks" /* 8262 */;
+import ChannelStore from "ChannelStore" /* 4893 */;
+import GuildMemberCountStore from "GuildMemberCountStore" /* 5665 */;
 import MobileCacheSnapshotStore from "MobileCacheSnapshotStore" /* 1070 */;
-import SelectedChannelStore from "SelectedChannelStore" /* 4946 */;
-import FileSystemStore from "FileSystemStore" /* 8254 */;
+import SelectedChannelStore from "SelectedChannelStore" /* 4947 */;
+import FileSystemStore from "FileSystemStore" /* 8255 */;
 
 require = fn;
 function handleSelectedChannelStoreChanged() {
@@ -85,9 +85,9 @@ function handleCacheLoadedLazyNoCache() {
 }
 let lastChannel = null;
 const bound = Math.max(25, 25, 1);
-let extendedMemoryLru = new fn(8255).ExtendedMemoryLru(750, 500);
+let extendedMemoryLru = new fn(8256).ExtendedMemoryLru(750, 500);
 let global = extendedMemoryLru;
-let lru = new fn(8256).Lru(15);
+let lru = new fn(8257).Lru(15);
 let c9 = false;
 let SaveableChannelsStore;
 class SaveableChannelsStore extends tmp3 {

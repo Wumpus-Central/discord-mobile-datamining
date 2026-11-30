@@ -3,9 +3,9 @@
 // Module 18240 (VoicePanelDockControls)
 import native from "native" /* 575 */;
 import util from "util" /* 1112 */;
-import HapticUtils from "HapticUtils" /* 5259 */;
-import SelectedChannelActionCreatorsDefault from "SelectedChannelActionCreators" /* 6797 */;
-import IconButton from "IconButton" /* 7944 */;
+import HapticUtils from "HapticUtils" /* 5260 */;
+import SelectedChannelActionCreatorsDefault from "SelectedChannelActionCreators" /* 6798 */;
+import IconButton from "IconButton" /* 7945 */;
 import _modDef9026 from "module_9026" /* 9026 */;
 import VoiceActionUtils from "VoiceActionUtils" /* 10504 */;
 import VoicePanelStateContextDefault from "VoicePanelStateContext" /* 11791 */;
@@ -15,9 +15,9 @@ import useSoundboardConfig from "useSoundboardConfig" /* 18241 */;
 import VoicePanelDockPTTButtonDefault from "VoicePanelDockPTTButton" /* 18261 */;
 import VoicePanelDockButtonRimDefault from "VoicePanelDockButtonRim" /* 18264 */;
 import noop from "module_19" /* 19 */;
-import ChannelStore from "ChannelStore" /* 4892 */;
-import MediaEngineStore from "MediaEngineStore" /* 2132 */;
-import VoicePanelStore from "VoicePanelStore" /* 6965 */;
+import ChannelStore from "ChannelStore" /* 4893 */;
+import MediaEngineStore from "MediaEngineStore" /* 2133 */;
+import VoicePanelStore from "VoicePanelStore" /* 6966 */;
 
 const nativeDefault = native;
 const useSoundboardConfigDefault = useSoundboardConfig;
@@ -81,7 +81,7 @@ function DockHangUpButton(channelId) {
   obj.accessibilityLabel = intl.string(channelId(1112).t["6vrfgt"]);
   obj.icon = _modDef9026;
   obj.onPress = callback;
-  return closure_9(channelId(7944).IconButton, obj);
+  return closure_9(channelId(7945).IconButton, obj);
 }
 function DockSoundboardButton(arg0) {
   ({ onPress, disabled, disabledAccessibilityHint } = arg0);
@@ -98,7 +98,7 @@ const View = fn(17).View;
 const InputModes = fn(1071).InputModes;
 const jsxProd = fn(21);
 ({ jsx: closure_9, jsxs: closure_10 } = jsxProd);
-const createStyles = fn(5043);
+const createStyles = fn(5044);
 let obj = { actions: { flexDirection: "row", alignItems: "center", gap: fn(11815).DOCK_GAP }, buttonShadow: { borderRadius: nativeDefault.modules.button.BORDER_RADIUS } };
 let closure_11 = createStyles.createStyles(obj);
 let obj3 = { borderRadius: nativeDefault.modules.button.BORDER_RADIUS };

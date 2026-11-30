@@ -7,7 +7,7 @@ import ObscureMediaModels from "ObscureMediaModels" /* 8816 */;
 import ExplicitMediaRedactionModels from "ExplicitMediaRedactionModels" /* 8817 */;
 import computeGlobalSpoilerDisplayDefault from "computeGlobalSpoilerDisplay" /* 8854 */;
 import ForumPostMediaUtils from "ForumPostMediaUtils" /* 8930 */;
-import PermissionStore from "PermissionStore" /* 4975 */;
+import PermissionStore from "PermissionStore" /* 4976 */;
 
 require = fn;
 function getForumPostShouldObscure(media, arg1, enabledHarmTypesBitmaskForChannelType) {
@@ -149,7 +149,7 @@ export function useShouldObscure(channel) {
     }
     return canResult;
   });
-  const RenderSpoilers = channel(4868).RenderSpoilers;
+  const RenderSpoilers = channel(4869).RenderSpoilers;
   const setting = RenderSpoilers.useSetting();
   const obj = channel(563);
   const enabledHarmTypesBitmaskForChannelType = channel(8812).getEnabledHarmTypesBitmaskForChannelType(channel(8817).ContentHarmTypeChannel.GUILD);

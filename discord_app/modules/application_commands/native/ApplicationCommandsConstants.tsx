@@ -1,7 +1,7 @@
 // === Module 10792: ApplicationCommandsConstants ===
 
 // Module 10792 (ApplicationCommandsConstants)
-import PlatformUtils from "PlatformUtils" /* 1379 */;
+import PlatformUtils from "PlatformUtils" /* 1380 */;
 import size from "module_2" /* 2 */;
 
 let num = 56;

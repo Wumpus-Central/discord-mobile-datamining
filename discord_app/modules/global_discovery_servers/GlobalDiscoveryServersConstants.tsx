@@ -1,6 +1,6 @@
-// === Module 8576: GlobalDiscoveryServersConstants ===
+// === Module 8577: GlobalDiscoveryServersConstants ===
 
-// Module 8576 (GlobalDiscoveryServersConstants)
+// Module 8577 (GlobalDiscoveryServersConstants)
 import DurationsDefault from "Durations" /* 1088 */;
 import util from "util" /* 1112 */;
 

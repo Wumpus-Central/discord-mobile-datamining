@@ -2,9 +2,9 @@
 
 // Module 10317 (shouldShowEndStageModal)
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
-import StageChannelParticipantStore from "StageChannelParticipantStore" /* 6812 */;
-import StageChannelRoleStore from "StageChannelRoleStore" /* 6853 */;
-import StageInstanceStore from "StageInstanceStore" /* 4897 */;
+import StageChannelParticipantStore from "StageChannelParticipantStore" /* 6813 */;
+import StageChannelRoleStore from "StageChannelRoleStore" /* 6854 */;
+import StageInstanceStore from "StageInstanceStore" /* 4898 */;
 
 const require = globalThis.__r;
 

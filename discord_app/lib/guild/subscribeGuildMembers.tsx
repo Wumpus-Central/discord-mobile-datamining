@@ -3,7 +3,7 @@
 // Module 12473 (subscribeGuildMembers)
 import applyDefault from "apply" /* 12 */;
 import noop from "module_19" /* 19 */;
-import GuildMemberRequesterStore from "GuildMemberRequesterStore" /* 6856 */;
+import GuildMemberRequesterStore from "GuildMemberRequesterStore" /* 6857 */;
 
 const require = fn;
 let c5 = false;
@@ -26,8 +26,8 @@ export function useSubscribeGuildMembers(memo, AddMembersActionSheet) {
         const obj2 = { extra: null };
         const obj3 = { count: userIds.length, guildId, reason };
         obj2.extra = obj3;
-        reason(1242).captureMessage("SubscribeGuildMembers called with more than 50 userIds.", obj2);
-        const obj = reason(1242);
+        reason(1243).captureMessage("SubscribeGuildMembers called with more than 50 userIds.", obj2);
+        const obj = reason(1243);
       }
       closure_0(12095).subscribeMembers(guildId, userIds);
       const obj4 = closure_0(12095);
@@ -68,8 +68,8 @@ export function useEnsureHydratedGuildUsers(guild_id, items1) {
         const obj2 = { extra: null };
         const obj3 = { count: userIds.length, guildId, reason };
         obj2.extra = obj3;
-        reason(1242).captureMessage("SubscribeGuildMembers called with more than 50 userIds.", obj2);
-        const obj = reason(1242);
+        reason(1243).captureMessage("SubscribeGuildMembers called with more than 50 userIds.", obj2);
+        const obj = reason(1243);
       }
       closure_0(12095).subscribeMembers(guildId, userIds);
       const obj4 = closure_0(12095);

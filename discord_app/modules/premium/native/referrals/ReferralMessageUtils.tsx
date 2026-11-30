@@ -1,7 +1,7 @@
 // === Module 12402: ReferralMessageUtils ===
 
 // Module 12402 (ReferralMessageUtils)
-import SubscriptionStore from "SubscriptionStore" /* 2179 */;
+import SubscriptionStore from "SubscriptionStore" /* 2180 */;
 import UserOfferStore from "UserOfferStore" /* 9140 */;
 
 const size = fn(2);

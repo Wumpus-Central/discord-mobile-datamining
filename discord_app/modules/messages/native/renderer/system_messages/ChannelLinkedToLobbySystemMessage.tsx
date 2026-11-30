@@ -2,12 +2,12 @@
 
 // Module 14433 (ChannelLinkedToLobbySystemMessage)
 import util from "util" /* 1112 */;
-import HelpdeskUtilsDefault from "HelpdeskUtils" /* 2188 */;
+import HelpdeskUtilsDefault from "HelpdeskUtils" /* 2189 */;
 import useAuthorWithProcessedColor from "useAuthorWithProcessedColor" /* 12010 */;
 import resolveMessageContentColorsDefault from "resolveMessageContentColors" /* 14376 */;
 import formatUsernameOnClickDefault from "formatUsernameOnClick" /* 14380 */;
 import createCommonMessageDefault from "createCommonMessage" /* 14381 */;
-import ApplicationStore from "ApplicationStore" /* 2165 */;
+import ApplicationStore from "ApplicationStore" /* 2166 */;
 
 require = fn;
 const HelpdeskArticles = fn(1071).HelpdeskArticles;

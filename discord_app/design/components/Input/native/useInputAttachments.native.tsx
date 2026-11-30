@@ -1,8 +1,8 @@
-// === Module 7292: useInputAttachments ===
+// === Module 7293: useInputAttachments ===
 
-// Module 7292 (useInputAttachments)
-import Text_Text from "Text/Text" /* 5634 */;
-import IconSize from "IconSize" /* 7293 */;
+// Module 7293 (useInputAttachments)
+import Text_Text from "Text/Text" /* 5635 */;
+import IconSize from "IconSize" /* 7294 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
 

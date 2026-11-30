@@ -1,10 +1,10 @@
 // === Module 12350: useGameOrganizationJoinOutcome ===
 
 // Module 12350 (useGameOrganizationJoinOutcome)
-import transitionToGuild from "transitionToGuild" /* 8601 */;
+import transitionToGuild from "transitionToGuild" /* 8602 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
-import GuildStore from "GuildStore" /* 4914 */;
+import GuildStore from "GuildStore" /* 4915 */;
 
 const require = globalThis.__r;
 

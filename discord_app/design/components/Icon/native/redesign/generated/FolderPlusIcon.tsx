@@ -2,7 +2,7 @@
 
 // Module 17894 (FolderPlusIcon)
 import nativeDefault from "native" /* 575 */;
-import BaseIconImage from "BaseIconImage" /* 5729 */;
+import BaseIconImage from "BaseIconImage" /* 5730 */;
 import _mod17426 from "module_17426" /* 17426 */;
 import noop from "module_19" /* 19 */;
 

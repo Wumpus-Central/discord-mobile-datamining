@@ -1,7 +1,7 @@
 // === Module 19401: ExternalPipView ===
 
 // Module 19401 (ExternalPipView)
-import ExternalPipDefault from "ExternalPip" /* 5952 */;
+import ExternalPipDefault from "ExternalPip" /* 5953 */;
 import ExternalPipAutoEnterExperiment from "ExternalPipAutoEnterExperiment" /* 19404 */;
 import ExternalPipViewVideoDefault from "ExternalPipViewVideo" /* 19405 */;
 import _slicedToArray from "module_32" /* 32 */;
@@ -33,10 +33,10 @@ const result = size.fileFinishedImporting("modules/external_pip/ExternalPipView.
 export default function ExternalPipView() {
   let obj = { disabled: null };
   const tmp = callback(19402);
-  obj.disabled = !callback(5952).isSupported();
+  obj.disabled = !callback(5953).isSupported();
   const externalPipEnabled = tmp(obj).externalPipEnabled;
   closure_129_0 = undefined;
-  let obj2 = callback(5952);
+  let obj2 = callback(5953);
   [tmp3, closure_129_0] = noop.useState(false);
   callback = noop.useCallback((arg0) => {
     externalPipEnabled(arg0);
@@ -59,7 +59,7 @@ export default function ExternalPipView() {
   }, items);
   const items1 = [callback];
   const effect2 = noop.useEffect(() => {
-    closure_0 = callback(5952).addOnPipModeChangedListener((arg0) => {
+    closure_0 = callback(5953).addOnPipModeChangedListener((arg0) => {
       callback(arg0);
     });
     return () => {
@@ -72,7 +72,7 @@ export default function ExternalPipView() {
   }, items1);
   const items2 = [callback];
   const effect3 = noop.useEffect(() => {
-    closure_0 = callback(5952).addOnPipModeWillChangeListener(() => {
+    closure_0 = callback(5953).addOnPipModeWillChangeListener(() => {
       callback(true);
     });
     return () => {

@@ -1,14 +1,14 @@
-// === Module 8074: AppStoreAgeSignalAttestation ===
+// === Module 8075: AppStoreAgeSignalAttestation ===
 
-// Module 8074 (AppStoreAgeSignalAttestation)
+// Module 8075 (AppStoreAgeSignalAttestation)
 import Storage3 from "Storage" /* 510 */;
-import PlatformUtils from "PlatformUtils" /* 1379 */;
-import TimeUtils from "TimeUtils" /* 5827 */;
-import AppStoreAgeSignalActionCreators from "AppStoreAgeSignalActionCreators" /* 8075 */;
-import NativeAppAttestModuleDefault from "NativeAppAttestModule" /* 8076 */;
-import NativePlayIntegrityModuleDefault from "NativePlayIntegrityModule" /* 8077 */;
+import PlatformUtils from "PlatformUtils" /* 1380 */;
+import TimeUtils from "TimeUtils" /* 5828 */;
+import AppStoreAgeSignalActionCreators from "AppStoreAgeSignalActionCreators" /* 8076 */;
+import NativeAppAttestModuleDefault from "NativeAppAttestModule" /* 8077 */;
+import NativePlayIntegrityModuleDefault from "NativePlayIntegrityModule" /* 8078 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
-import UserStore from "UserStore" /* 1387 */;
+import UserStore from "UserStore" /* 1388 */;
 
 require = fn;
 function getPlayIntegrityCloudProjectNumber() {

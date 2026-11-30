@@ -1,8 +1,8 @@
 // === Module 13718: ControllerIllocon ===
 
 // Module 13718 (ControllerIllocon)
-import FastImageDefault from "FastImage" /* 5730 */;
-import assetHelpers from "assetHelpers" /* 7261 */;
+import FastImageDefault from "FastImage" /* 5731 */;
+import assetHelpers from "assetHelpers" /* 7262 */;
 import _modDef13719 from "module_13719" /* 13719 */;
 import _modDef13720 from "module_13720" /* 13720 */;
 import _modDef13721 from "module_13721" /* 13721 */;
@@ -30,7 +30,7 @@ export function ControllerIllocon(size) {
     return assetHelpers.getAssetSizeStyle(size);
   }, items);
   obj = { fadeDuration: 0, source: null, style: null, accessible: null, accessibilityLabel: null, resizeMode: null };
-  obj.source = num(7261).getAssetSource(obj);
+  obj.source = num(7262).getAssetSource(obj);
   obj.style = memo;
   obj.accessible = accessible;
   obj.accessibilityLabel = accessibilityLabel;

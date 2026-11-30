@@ -2,7 +2,7 @@
 
 // Module 12208 (TopicsIcon)
 import nativeDefault from "native" /* 575 */;
-import BaseIconImage from "BaseIconImage" /* 5729 */;
+import BaseIconImage from "BaseIconImage" /* 5730 */;
 import _mod12209 from "module_12209" /* 12209 */;
 import noop from "module_19" /* 19 */;
 

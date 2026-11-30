@@ -2,7 +2,7 @@
 
 // Module 16351 (DirectMessageSpamFilterSetting)
 import util from "util" /* 1112 */;
-import UserSettings from "UserSettings" /* 4868 */;
+import UserSettings from "UserSettings" /* 4869 */;
 import ModerationUtils from "ModerationUtils" /* 16352 */;
 import noop from "module_19" /* 19 */;
 

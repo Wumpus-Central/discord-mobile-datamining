@@ -2,7 +2,7 @@
 
 // Module 9045 (PaperIcon)
 import nativeDefault from "native" /* 575 */;
-import BaseIconImage from "BaseIconImage" /* 5729 */;
+import BaseIconImage from "BaseIconImage" /* 5730 */;
 import _mod9046 from "module_9046" /* 9046 */;
 import noop from "module_19" /* 19 */;
 

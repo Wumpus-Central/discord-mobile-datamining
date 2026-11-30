@@ -2,15 +2,15 @@
 
 // Module 18991 (SearchHistoryRow)
 import nativeDefault from "native" /* 575 */;
-import Text_Text from "Text/Text" /* 5634 */;
-import UserActionCreators from "UserActionCreators" /* 6134 */;
+import Text_Text from "Text/Text" /* 5635 */;
+import UserActionCreators from "UserActionCreators" /* 6135 */;
 import TrackingDefault from "Tracking" /* 13322 */;
 import SearchPlatformActionCreatorsDefault from "SearchPlatformActionCreators" /* 13326 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import noop from "module_19" /* 19 */;
-import ChannelStore from "ChannelStore" /* 4892 */;
-import ReadStateStore from "ReadStateStore" /* 6932 */;
-import UserStore from "UserStore" /* 1387 */;
+import ChannelStore from "ChannelStore" /* 4893 */;
+import ReadStateStore from "ReadStateStore" /* 6933 */;
+import UserStore from "UserStore" /* 1388 */;
 
 require = fn;
 function SearchHistoryRemoveIcon(searchContext) {
@@ -20,7 +20,7 @@ function SearchHistoryRemoveIcon(searchContext) {
   const callback = noop.useCallback(() => {
     const result = SearchPlatformActionCreatorsDefault.removeSearchHistoryItem(searchContext, searchHistoryItem);
   }, items);
-  return closure_10(searchContext(6152).PressableHighlight, { onPress: callback, accessibilityRole: "button", unstable_pressDelay: 130, style: { marginLeft: 16 }, hitSlop: { bottom: 16, left: 16, right: 16, top: 16 }, children: closure_10(searchContext(7247).XSmallIcon, { size: "sm", color: "interactive-text-default" }) });
+  return closure_10(searchContext(6153).PressableHighlight, { onPress: callback, accessibilityRole: "button", unstable_pressDelay: 130, style: { marginLeft: 16 }, hitSlop: { bottom: 16, left: 16, right: 16, top: 16 }, children: closure_10(searchContext(7248).XSmallIcon, { size: "sm", color: "interactive-text-default" }) });
 }
 function SearchHistoryTextRow(searchContext) {
   searchContext = searchContext.searchContext;
@@ -44,7 +44,7 @@ function SearchHistoryTextRow(searchContext) {
     });
   }
   const obj3 = { label: null, onPress: null, trailing: null, iconContainerStyle: null, icon: null };
-  const items1 = [mapped, closure_10(searchContext(5634).Text, { lineClamp: 1, variant: "body-md/semibold", color: "mobile-text-heading-primary", style: tmp.text, children: searchHistoryItem.text })];
+  const items1 = [mapped, closure_10(searchContext(5635).Text, { lineClamp: 1, variant: "body-md/semibold", color: "mobile-text-heading-primary", style: tmp.text, children: searchHistoryItem.text })];
   obj2.children = items1;
   obj3.label = closure_11(View, obj2);
   obj3.onPress = callback;
@@ -52,7 +52,7 @@ function SearchHistoryTextRow(searchContext) {
   obj3.iconContainerStyle = tmp.textIconContainer;
   let obj = searchContext(18980);
   const obj4 = { lineClamp: 1, variant: "body-md/semibold", color: "mobile-text-heading-primary", style: tmp.text, children: searchHistoryItem.text };
-  obj3.icon = closure_10(View, { style: tmp.iconContainer, children: closure_10(searchContext(7407).MagnifyingGlassIcon, { size: "sm", color: "interactive-text-default" }) });
+  obj3.icon = closure_10(View, { style: tmp.iconContainer, children: closure_10(searchContext(7408).MagnifyingGlassIcon, { size: "sm", color: "interactive-text-default" }) });
   return closure_10(searchContext(18974).SearchListRow, obj3);
 }
 function SearchHistoryGroupDMRow(searchContext) {
@@ -290,7 +290,7 @@ const View = fn(17).View;
 const SearchHistoryItemTypes = fn(9020).SearchHistoryItemTypes;
 const jsxProd = fn(21);
 ({ jsx: closure_10, jsxs: closure_11 } = jsxProd);
-const createStyles = fn(5043);
+const createStyles = fn(5044);
 let obj = { iconContainer: null, text: null, textContainer: null, textIconContainer: null, tag: null };
 let size = { height: 48, width: 48, borderRadius: nativeDefault.radii.xl, backgroundColor: nativeDefault.colors.INPUT_BACKGROUND_DEFAULT, alignItems: "center", justifyContent: "center" };
 obj.iconContainer = size;

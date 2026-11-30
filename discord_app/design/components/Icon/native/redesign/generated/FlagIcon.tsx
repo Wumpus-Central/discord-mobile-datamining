@@ -2,7 +2,7 @@
 
 // Module 9792 (FlagIcon)
 import nativeDefault from "native" /* 575 */;
-import BaseIconImage from "BaseIconImage" /* 5729 */;
+import BaseIconImage from "BaseIconImage" /* 5730 */;
 import _mod9793 from "module_9793" /* 9793 */;
 import noop from "module_19" /* 19 */;
 

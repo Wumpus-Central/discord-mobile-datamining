@@ -3,8 +3,8 @@
 // Module 17754 (YouBarStackNavigator)
 import notifications_Notifications from "notifications/Notifications" /* 18267 */;
 import noop from "module_19" /* 19 */;
-import SelectedChannelStore from "SelectedChannelStore" /* 4946 */;
-import SelectedGuildStore from "SelectedGuildStore" /* 5076 */;
+import SelectedChannelStore from "SelectedChannelStore" /* 4947 */;
+import SelectedGuildStore from "SelectedGuildStore" /* 5077 */;
 
 require = fn;
 function getGuildsComponent() {

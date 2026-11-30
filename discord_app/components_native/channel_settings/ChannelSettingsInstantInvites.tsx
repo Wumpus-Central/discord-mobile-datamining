@@ -2,17 +2,17 @@
 
 // Module 19188 (ChannelSettingsInstantInvites)
 import nativeDefault from "native" /* 575 */;
-import useSafeAreaInsetsDefault from "useSafeAreaInsets" /* 1629 */;
+import useSafeAreaInsetsDefault from "useSafeAreaInsets" /* 1630 */;
 import InstantInvite from "InstantInvite" /* 11427 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
-import ChannelSettingsStore from "ChannelSettingsStore" /* 8113 */;
-import ChannelStore from "ChannelStore" /* 4892 */;
+import ChannelSettingsStore from "ChannelSettingsStore" /* 8114 */;
+import ChannelStore from "ChannelStore" /* 4893 */;
 
 const require = globalThis.__r;
 const InstantInviteDefault = InstantInvite;
 
-const FastestListDefault = tmp2(7411);
+const FastestListDefault = tmp2(7412);
 const _modDef11445 = tmp2(11445);
 const _modDef11446 = tmp2(11446);
 const InstantInviteSelfMeasurerDefault = tmp2(19189);
@@ -21,7 +21,7 @@ const View = fn(17).View;
 const ChannelSettingsSections = fn(1071).ChannelSettingsSections;
 const jsxProd = fn(21);
 ({ jsx: closure_9, jsxs: closure_10 } = jsxProd);
-const createStyles = fn(5043);
+const createStyles = fn(5044);
 let obj2 = { content: { paddingHorizontal: nativeDefault.space.PX_16, backgroundColor: nativeDefault.colors.BACKGROUND_BASE_LOWER, flex: 1 }, gap: null };
 let obj3 = { paddingHorizontal: nativeDefault.space.PX_16, backgroundColor: nativeDefault.colors.BACKGROUND_BASE_LOWER, flex: 1 };
 obj2.gap = { height: nativeDefault.space.PX_16 };
@@ -110,7 +110,7 @@ export default function ConnectedChannelSettingsInstantInvites() {
       obj5.title = intl.string(tmpResult(1112).t["+nLJkZ"]);
       const intl2 = tmpResult(1112).intl;
       obj5.body = intl2.string(tmpResult(1112).t.F53CAc);
-      return closure_9(tmpResult(1186).EmptyState, obj5);
+      return closure_9(tmpResult(1187).EmptyState, obj5);
     }
   }
   if (!loading) {
@@ -123,7 +123,7 @@ export default function ConnectedChannelSettingsInstantInvites() {
   }
   const obj8 = { style: tmp.content, children: null };
   tmp = closure_9;
-  const items8 = [closure_9(tmpResult(7395).SceneLoadingIndicator, {}), ];
+  const items8 = [closure_9(tmpResult(7396).SceneLoadingIndicator, {}), ];
   tmpResult = null;
   if (memo1.length > 0) {
     tmp2 = InstantInviteSelfMeasurerDefault;

@@ -2,7 +2,7 @@
 
 // Module 10229 (BaseSocket)
 import applyDefault from "apply" /* 12 */;
-import RPCErrorDefault from "RPCError" /* 7644 */;
+import RPCErrorDefault from "RPCError" /* 7645 */;
 import Constants from "Constants" /* 1071 */;
 import size from "module_2" /* 2 */;
 

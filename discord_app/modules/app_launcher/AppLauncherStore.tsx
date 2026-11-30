@@ -28,7 +28,7 @@ function handleSetActiveCommand() {
   obj.initialState = undefined;
   obj.activeChannelId = null;
 }
-const obj = { show: false, entrypoint: fn(10091).AppLauncherEntrypoint.NONE, lastShownEntrypoint: fn(10091).AppLauncherEntrypoint.NONE, activeViewType: null, activeChannelId: null, closeReason: fn(10091).AppLauncherCloseReason.DISMISSED, initialState: "d" };
+const obj = { show: false, entrypoint: fn(10091).AppLauncherEntrypoint.NONE, lastShownEntrypoint: fn(10091).AppLauncherEntrypoint.NONE, activeViewType: null, activeChannelId: null, closeReason: fn(10091).AppLauncherCloseReason.DISMISSED, initialState: "code" };
 const Store = initializeDefault.Store;
 class AppLauncherStore extends Store {
 }

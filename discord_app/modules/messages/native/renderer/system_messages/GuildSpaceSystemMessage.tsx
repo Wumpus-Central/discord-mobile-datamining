@@ -1,14 +1,14 @@
 // === Module 14452: GuildSpaceSystemMessage ===
 
 // Module 14452 (GuildSpaceSystemMessage)
-import GlobalUtils from "GlobalUtils" /* 1255 */;
-import _modDef2719 from "module_2719" /* 2719 */;
+import GlobalUtils from "GlobalUtils" /* 1256 */;
+import _modDef2720 from "module_2720" /* 2720 */;
 import formatUsernameOnClickDefault from "formatUsernameOnClick" /* 14380 */;
 import GuildSpaceLeaderboardSystemMessage from "GuildSpaceLeaderboardSystemMessage" /* 14453 */;
 import GuildSpaceMusicSystemMessage from "GuildSpaceMusicSystemMessage" /* 14454 */;
 import _slicedToArray from "module_32" /* 32 */;
-import ChannelStore from "ChannelStore" /* 4892 */;
-import UserStore from "UserStore" /* 1387 */;
+import ChannelStore from "ChannelStore" /* 4893 */;
+import UserStore from "UserStore" /* 1388 */;
 
 require = fn;
 const size = fn(2);
@@ -50,7 +50,7 @@ export function createGuildSpaceSystemMessage(message) {
         }
         obj3.username2OnClick = tmp11;
         obj3.additionalCount = diff;
-        let formatToPartsResult = intl2.formatToParts(_modDef2719.zUiZPF, obj3);
+        let formatToPartsResult = intl2.formatToParts(_modDef2720.zUiZPF, obj3);
         const stringResult1 = string(12010);
       }
       const obj6 = { content: formatToPartsResult };
@@ -58,7 +58,7 @@ export function createGuildSpaceSystemMessage(message) {
     }
     const intl = string(1112).intl;
     string = intl.string;
-    formatToPartsResult = string(_modDef2719.Sxxqdx);
+    formatToPartsResult = string(_modDef2720.Sxxqdx);
     tmp14 = importDefault;
   } else {
     const guildSpaceData3 = message.message.guildSpaceData;

@@ -3,13 +3,13 @@
 // Module 15882 (definitions)
 import Constants2 from "Constants" /* 1082 */;
 import ChannelTypes from "ChannelTypes" /* 1092 */;
-import EmbeddedActivityOrientationLockState2 from "EmbeddedActivityOrientationLockState" /* 2146 */;
-import EntitlementTypes from "EntitlementTypes" /* 2173 */;
-import EmbeddedSurfaceType from "EmbeddedSurfaceType" /* 5687 */;
-import InviteTargetTypes from "InviteTargetTypes" /* 5777 */;
-import OAuth2Scopes from "OAuth2Scopes" /* 5781 */;
-import ActivityTypes from "ActivityTypes" /* 6015 */;
-import ActivityGamePlatforms from "ActivityGamePlatforms" /* 7768 */;
+import EmbeddedActivityOrientationLockState2 from "EmbeddedActivityOrientationLockState" /* 2147 */;
+import EntitlementTypes from "EntitlementTypes" /* 2174 */;
+import EmbeddedSurfaceType from "EmbeddedSurfaceType" /* 5688 */;
+import InviteTargetTypes from "InviteTargetTypes" /* 5778 */;
+import OAuth2Scopes from "OAuth2Scopes" /* 5782 */;
+import ActivityTypes from "ActivityTypes" /* 6016 */;
+import ActivityGamePlatforms from "ActivityGamePlatforms" /* 7769 */;
 import ActivityPlatform from "ActivityPlatform" /* 10219 */;
 import StatusDisplayTypes from "StatusDisplayTypes" /* 11377 */;
 import ThermalStates from "ThermalStates" /* 15879 */;

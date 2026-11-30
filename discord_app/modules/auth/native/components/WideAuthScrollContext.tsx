@@ -1,6 +1,6 @@
-// === Module 7331: WideAuthScrollContext ===
+// === Module 7332: WideAuthScrollContext ===
 
-// Module 7331 (WideAuthScrollContext)
+// Module 7332 (WideAuthScrollContext)
 import noop from "module_19" /* 19 */;
 
 const context = noop.createContext(() => {

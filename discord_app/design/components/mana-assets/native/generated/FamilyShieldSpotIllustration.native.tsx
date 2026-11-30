@@ -1,7 +1,7 @@
 // === Module 12612: FamilyShieldSpotIllustration ===
 
 // Module 12612 (FamilyShieldSpotIllustration)
-import assetHelpers from "assetHelpers" /* 7261 */;
+import assetHelpers from "assetHelpers" /* 7262 */;
 import _modDef12613 from "module_12613" /* 12613 */;
 import _modDef12614 from "module_12614" /* 12614 */;
 import _modDef12615 from "module_12615" /* 12615 */;

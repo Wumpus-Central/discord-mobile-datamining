@@ -2,7 +2,7 @@
 
 // Module 13333 (ChevronLargeRightIcon)
 import nativeDefault from "native" /* 575 */;
-import BaseIconImage from "BaseIconImage" /* 5729 */;
+import BaseIconImage from "BaseIconImage" /* 5730 */;
 import _mod13334 from "module_13334" /* 13334 */;
 import noop from "module_19" /* 19 */;
 

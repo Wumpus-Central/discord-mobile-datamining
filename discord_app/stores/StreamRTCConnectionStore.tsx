@@ -1,20 +1,20 @@
-// === Module 8404: StreamRTCConnectionStore ===
+// === Module 8405: StreamRTCConnectionStore ===
 
-// Module 8404 (StreamRTCConnectionStore)
+// Module 8405 (StreamRTCConnectionStore)
 import applyDefault from "apply" /* 12 */;
 import _modDef38 from "module_38" /* 38 */;
 import initializeDefault from "initialize" /* 504 */;
-import PlatformUtils from "PlatformUtils" /* 1379 */;
-import BaseConnectionEvent from "BaseConnectionEvent" /* 5868 */;
-import StreamKeyUtils from "StreamKeyUtils" /* 6816 */;
-import canSpectateDefault from "canSpectate" /* 6851 */;
-import StreamerApplicationSelectors from "StreamerApplicationSelectors" /* 8400 */;
-import StreamRTCConnection from "StreamRTCConnection" /* 8405 */;
-import RunningGameStore from "RunningGameStore" /* 2140 */;
+import PlatformUtils from "PlatformUtils" /* 1380 */;
+import BaseConnectionEvent from "BaseConnectionEvent" /* 5869 */;
+import StreamKeyUtils from "StreamKeyUtils" /* 6817 */;
+import canSpectateDefault from "canSpectate" /* 6852 */;
+import StreamerApplicationSelectors from "StreamerApplicationSelectors" /* 8401 */;
+import StreamRTCConnection from "StreamRTCConnection" /* 8406 */;
+import RunningGameStore from "RunningGameStore" /* 2141 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
-import MediaEngineStore from "MediaEngineStore" /* 2132 */;
-import PresenceStore from "PresenceStore" /* 6014 */;
-import RTCConnectionStore from "RTCConnectionStore" /* 5851 */;
+import MediaEngineStore from "MediaEngineStore" /* 2133 */;
+import PresenceStore from "PresenceStore" /* 6015 */;
+import RTCConnectionStore from "RTCConnectionStore" /* 5852 */;
 import Dispatcher from "Dispatcher" /* 572 */;
 
 const StreamRTCConnectionDefault = StreamRTCConnection;
@@ -22,7 +22,7 @@ const StreamRTCConnectionDefault = StreamRTCConnection;
 require = fn;
 const Constants = fn(1071);
 ({ RTCConnectionQuality: closure_9, StreamLayouts } = Constants);
-const StreamTypes = fn(6814).StreamTypes;
+const StreamTypes = fn(6815).StreamTypes;
 const dependencyMap = {};
 const dependencyMap2 = {};
 const dependencyMap3 = {};

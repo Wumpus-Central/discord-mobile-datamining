@@ -1,8 +1,8 @@
 // === Module 13734: PaintIllocon ===
 
 // Module 13734 (PaintIllocon)
-import FastImageDefault from "FastImage" /* 5730 */;
-import assetHelpers from "assetHelpers" /* 7261 */;
+import FastImageDefault from "FastImage" /* 5731 */;
+import assetHelpers from "assetHelpers" /* 7262 */;
 import _modDef13735 from "module_13735" /* 13735 */;
 import _modDef13736 from "module_13736" /* 13736 */;
 import _modDef13737 from "module_13737" /* 13737 */;
@@ -30,7 +30,7 @@ export function PaintIllocon(size) {
     return assetHelpers.getAssetSizeStyle(size);
   }, items);
   obj = { fadeDuration: 0, source: null, style: null, accessible: null, accessibilityLabel: null, resizeMode: null };
-  obj.source = num(7261).getAssetSource(obj);
+  obj.source = num(7262).getAssetSource(obj);
   obj.style = memo;
   obj.accessible = accessible;
   obj.accessibilityLabel = accessibilityLabel;

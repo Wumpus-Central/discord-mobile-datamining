@@ -3,8 +3,8 @@
 // Module 13907 (RewardGrantNotice)
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1112 */;
-import Text_Text from "Text/Text" /* 5634 */;
-import CheckmarkSmallIcon from "CheckmarkSmallIcon" /* 7491 */;
+import Text_Text from "Text/Text" /* 5635 */;
+import CheckmarkSmallIcon from "CheckmarkSmallIcon" /* 7492 */;
 import BalanceWidgetPill from "BalanceWidgetPill" /* 9444 */;
 import PremiumReferralIncentivesExperiment from "PremiumReferralIncentivesExperiment" /* 13888 */;
 import noop from "module_19" /* 19 */;
@@ -40,7 +40,7 @@ const Constants = fn(13886);
 ({ REFERRAL_INCENTIVE_DISCOUNT_PERCENTAGE: closure_4, REFERRAL_INCENTIVE_ORBS_PER_CONVERSION: hasOwnProperty } = Constants);
 const jsxProd = fn(21);
 ({ jsx: closure_6, jsxs: metroImportDefault } = jsxProd);
-const createStyles = fn(5043);
+const createStyles = fn(5044);
 let obj2 = { container: { flexDirection: "row", alignItems: "center", gap: nativeDefault.space.PX_4, marginTop: nativeDefault.space.PX_8, alignSelf: "flex-start" }, orbsPillContainer: null, balancePillOverride: null };
 let obj3 = { flexDirection: "row", alignItems: "center", gap: nativeDefault.space.PX_4, marginTop: nativeDefault.space.PX_8, alignSelf: "flex-start" };
 obj2.orbsPillContainer = { flexDirection: "row", alignItems: "center", marginTop: nativeDefault.space.PX_8, alignSelf: "flex-start" };

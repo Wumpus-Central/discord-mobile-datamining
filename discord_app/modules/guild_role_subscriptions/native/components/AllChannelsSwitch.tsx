@@ -2,9 +2,9 @@
 
 // Module 20315 (AllChannelsSwitch)
 import util from "util" /* 1112 */;
-import TableRow from "TableRow" /* 6144 */;
-import TableRadioGroup from "TableRadioGroup" /* 7251 */;
-import TableRadioRow from "TableRadioRow" /* 7253 */;
+import TableRow from "TableRow" /* 6145 */;
+import TableRadioGroup from "TableRadioGroup" /* 7252 */;
+import TableRadioRow from "TableRadioRow" /* 7254 */;
 import _modDef20316 from "module_20316" /* 20316 */;
 import _modDef20317 from "module_20317" /* 20317 */;
 import noop from "module_19" /* 19 */;

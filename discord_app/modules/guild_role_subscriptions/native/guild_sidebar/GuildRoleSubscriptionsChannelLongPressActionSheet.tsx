@@ -3,10 +3,10 @@
 // Module 17943 (GuildRoleSubscriptionsChannelLongPressActionSheet)
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1112 */;
-import native from "native" /* 1186 */;
-import BottomSheetTitleHeader from "BottomSheetTitleHeader" /* 7507 */;
-import ActionSheet from "ActionSheet" /* 7546 */;
-import Form from "Form" /* 8088 */;
+import native from "native" /* 1187 */;
+import BottomSheetTitleHeader from "BottomSheetTitleHeader" /* 7508 */;
+import ActionSheet from "ActionSheet" /* 7547 */;
+import Form from "Form" /* 8089 */;
 import ChannelActionSheetUtils from "ChannelActionSheetUtils" /* 11501 */;
 import _modDef13826 from "module_13826" /* 13826 */;
 import _modDef17843 from "module_17843" /* 17843 */;
@@ -14,10 +14,10 @@ import noop from "module_19" /* 19 */;
 
 require = fn;
 const View = fn(17).View;
-const StaticChannelRoute = fn(4899).StaticChannelRoute;
+const StaticChannelRoute = fn(4900).StaticChannelRoute;
 const jsxProd = fn(21);
 ({ jsx: hasOwnProperty, jsxs: closure_6 } = jsxProd);
-const createStyles = fn(5043);
+const createStyles = fn(5044);
 let obj2 = { headerIcon: null };
 let size = { marginRight: 16, tintColor: nativeDefault.colors.CHANNEL_ICON, width: 20, height: 20 };
 obj2.headerIcon = size;

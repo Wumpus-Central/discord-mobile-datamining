@@ -2,7 +2,7 @@
 
 // Module 14739 (EmbedIcon)
 import nativeDefault from "native" /* 575 */;
-import BaseIconImage from "BaseIconImage" /* 5729 */;
+import BaseIconImage from "BaseIconImage" /* 5730 */;
 import _mod14740 from "module_14740" /* 14740 */;
 import noop from "module_19" /* 19 */;
 

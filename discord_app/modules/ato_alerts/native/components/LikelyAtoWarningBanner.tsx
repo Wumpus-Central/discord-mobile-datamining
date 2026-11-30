@@ -3,11 +3,11 @@
 // Module 11834 (LikelyAtoWarningBanner)
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1112 */;
-import asyncRequireImpl from "asyncRequireImpl" /* 2120 */;
-import Text_Text from "Text/Text" /* 5634 */;
-import LinkingDefault from "Linking" /* 5722 */;
-import ModalActionCreatorsDefault from "ModalActionCreators" /* 6130 */;
-import SafetyToastsActionCreatorsDefault from "SafetyToastsActionCreators" /* 7845 */;
+import asyncRequireImpl from "asyncRequireImpl" /* 2121 */;
+import Text_Text from "Text/Text" /* 5635 */;
+import LinkingDefault from "Linking" /* 5723 */;
+import ModalActionCreatorsDefault from "ModalActionCreators" /* 6131 */;
+import SafetyToastsActionCreatorsDefault from "SafetyToastsActionCreators" /* 7846 */;
 import MuteSettingsUtils from "MuteSettingsUtils" /* 10672 */;
 import SafetyWarningUtils from "SafetyWarningUtils" /* 11836 */;
 import ChannelSafetyWarningsActionCreators from "ChannelSafetyWarningsActionCreators" /* 11837 */;
@@ -76,7 +76,7 @@ class LikelyAtoWarningBanner {
       const tmp = asyncRequireImpl(11841, dependencyMap.paths);
       obj2.safetyTips = hasOwnProperty().map((children, index) => {
         const obj = { children: null };
-        items = [closure_1_10(channelId(5634).Text, { variant: "body-md/medium", color: "mobile-text-heading-primary", children: children.title }, index), closure_1_10(channelId(5634).Text, { variant: "body-xs/medium", color: "text-subtle", children: children.description }, index)];
+        items = [closure_1_10(channelId(5635).Text, { variant: "body-md/medium", color: "mobile-text-heading-primary", children: children.title }, index), closure_1_10(channelId(5635).Text, { variant: "body-xs/medium", color: "text-subtle", children: children.description }, index)];
         obj.children = items;
         return closure_1_12(closure_1_11, obj);
       });
@@ -122,7 +122,7 @@ const AnalyticEvents = fn(1071).AnalyticEvents;
 const MuteUntilSeconds = fn(1081).MuteUntilSeconds;
 const jsxProd = fn(21);
 ({ jsx: closure_10, Fragment: closure_11, jsxs: closure_12 } = jsxProd);
-const createStyles = fn(5043);
+const createStyles = fn(5044);
 let obj2 = { moreTipsHeader: { backgroundColor: nativeDefault.colors.BACKGROUND_BASE_LOWER, shadowColor: "transparent" } };
 const state = createStyles.createStyles(obj2);
 const size = fn(2);

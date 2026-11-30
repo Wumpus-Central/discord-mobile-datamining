@@ -2,9 +2,9 @@
 
 // Module 14203 (AnnouncementMessageUtils)
 import util from "util" /* 1112 */;
-import URLUtilsDefault from "URLUtils" /* 1380 */;
-import ImageLoaderUtils from "ImageLoaderUtils" /* 1448 */;
-import MessageRecord from "MessageRecord" /* 4986 */;
+import URLUtilsDefault from "URLUtils" /* 1381 */;
+import ImageLoaderUtils from "ImageLoaderUtils" /* 1449 */;
+import MessageRecord from "MessageRecord" /* 4987 */;
 import useFormattedExpirationLabel from "useFormattedExpirationLabel" /* 12244 */;
 import size from "module_2" /* 2 */;
 

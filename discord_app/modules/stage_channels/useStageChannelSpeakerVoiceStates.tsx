@@ -2,11 +2,11 @@
 
 // Module 17980 (useStageChannelSpeakerVoiceStates)
 import SnowflakeUtilsDefault from "SnowflakeUtils" /* 11 */;
-import GlobalUtils from "GlobalUtils" /* 1255 */;
+import GlobalUtils from "GlobalUtils" /* 1256 */;
 import _slicedToArray from "module_32" /* 32 */;
-import FavoriteStore from "FavoriteStore" /* 4895 */;
-import ChannelStore from "ChannelStore" /* 4892 */;
-import StageChannelParticipantStore from "StageChannelParticipantStore" /* 6812 */;
+import FavoriteStore from "FavoriteStore" /* 4896 */;
+import ChannelStore from "ChannelStore" /* 4893 */;
+import StageChannelParticipantStore from "StageChannelParticipantStore" /* 6813 */;
 
 const require = globalThis.__r;
 
@@ -15,7 +15,7 @@ function transformParticipantToSortedVoiceState(user) {
   ({ voiceState, userNick } = user);
   return { user: user.user, voiceState, nick: userNick, comparator: getComparator(voiceState, userNick) };
 }
-const getComparator = fn(5854).getComparator;
+const getComparator = fn(5855).getComparator;
 const size = fn(2);
 const result = size.fileFinishedImporting("modules/stage_channels/useStageChannelSpeakerVoiceStates.tsx");
 

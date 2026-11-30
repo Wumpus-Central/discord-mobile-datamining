@@ -3,15 +3,15 @@
 // Module 15987 (EmbeddedActivitiesManager)
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import ComponentDispatchUtils from "ComponentDispatchUtils" /* 1107 */;
-import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1256 */;
-import v1 from "v1" /* 1269 */;
-import StringUtils from "StringUtils" /* 2153 */;
-import embeddedActivityLocationUtils from "embeddedActivityLocationUtils" /* 4964 */;
-import getURLForApplication from "getURLForApplication" /* 5684 */;
-import isVoiceEmbeddedActivityDefault from "isVoiceEmbeddedActivity" /* 5690 */;
-import ThermalUtilsDefault from "ThermalUtils" /* 6041 */;
-import ChannelRTCActionCreatorsDefault from "ChannelRTCActionCreators" /* 6129 */;
-import AnalyticsLocationDefault from "AnalyticsLocation" /* 6380 */;
+import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1257 */;
+import v1 from "v1" /* 1270 */;
+import StringUtils from "StringUtils" /* 2154 */;
+import embeddedActivityLocationUtils from "embeddedActivityLocationUtils" /* 4965 */;
+import getURLForApplication from "getURLForApplication" /* 5685 */;
+import isVoiceEmbeddedActivityDefault from "isVoiceEmbeddedActivity" /* 5691 */;
+import ThermalUtilsDefault from "ThermalUtils" /* 6042 */;
+import ChannelRTCActionCreatorsDefault from "ChannelRTCActionCreators" /* 6130 */;
+import AnalyticsLocationDefault from "AnalyticsLocation" /* 6381 */;
 import FramesActionCreatorsDefault from "FramesActionCreators" /* 9998 */;
 import CommandPermissionContext from "CommandPermissionContext" /* 10054 */;
 import canLaunchContextlessFrame from "canLaunchContextlessFrame" /* 10087 */;
@@ -20,16 +20,16 @@ import pendingFrameLaunch from "pendingFrameLaunch" /* 10107 */;
 import getShelfItemDataDefault from "getShelfItemData" /* 10120 */;
 import ActivitySessionAnalytics from "ActivitySessionAnalytics" /* 15890 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
-import ApplicationStore from "ApplicationStore" /* 2165 */;
-import ChannelRTCStore from "ChannelRTCStore" /* 6933 */;
+import ApplicationStore from "ApplicationStore" /* 2166 */;
+import ChannelRTCStore from "ChannelRTCStore" /* 6934 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
-import ChannelStore from "ChannelStore" /* 4892 */;
-import RTCConnectionStore from "RTCConnectionStore" /* 5851 */;
-import SelectedChannelStore from "SelectedChannelStore" /* 4946 */;
-import UserStore from "UserStore" /* 1387 */;
+import ChannelStore from "ChannelStore" /* 4893 */;
+import RTCConnectionStore from "RTCConnectionStore" /* 5852 */;
+import SelectedChannelStore from "SelectedChannelStore" /* 4947 */;
+import UserStore from "UserStore" /* 1388 */;
 import ActivityShelfStore from "ActivityShelfStore" /* 15891 */;
-import EmbeddedActivitiesStore from "EmbeddedActivitiesStore" /* 4891 */;
-import LifecycleManager from "LifecycleManager" /* 2122 */;
+import EmbeddedActivitiesStore from "EmbeddedActivitiesStore" /* 4892 */;
+import LifecycleManager from "LifecycleManager" /* 2123 */;
 
 require = fn;
 function clearAwaitingAnalyticsContextImmediate(arg0, arg1) {
@@ -346,7 +346,7 @@ function handleOpenEmbeddedActivity(applicationId) {
   }
   obj3 = tryLaunchAsFrame;
 }
-const GUILD_VOCAL_CHANNEL_TYPES = fn(4896).GUILD_VOCAL_CHANNEL_TYPES;
+const GUILD_VOCAL_CHANNEL_TYPES = fn(4897).GUILD_VOCAL_CHANNEL_TYPES;
 const Constants = fn(1071);
 ({ AnalyticEvents: closure_14, RPCCloseCodes: closure_15, Endpoints: closure_16, RTCConnectionStates: closure_17, ComponentActions: closure_18 } = Constants);
 let closure_19 = {};
@@ -365,7 +365,7 @@ class EmbeddedActivitiesManager extends tmp3 {
       const iter = values[Symbol.iterator]();
       while (iter !== undefined) {
         ({ location: _location, applicationId } = nextResult);
-        let obj2 = applyArgumentsResult(4964);
+        let obj2 = applyArgumentsResult(4965);
         let embeddedActivityLocationChannelId = obj2.getEmbeddedActivityLocationChannelId(_location);
         let tmp8 = embeddedActivityLocationChannelId;
         let tmp9 = null != embeddedActivityLocationChannelId;
@@ -608,7 +608,7 @@ class EmbeddedActivitiesManager extends tmp3 {
                     if (getChannel !== closure_131_1) {
                       c5 = 2;
                       set = 1;
-                      const obj6 = { value: getChannel(6971).fetchApplication(closure_131_1), done: false };
+                      const obj6 = { value: getChannel(6972).fetchApplication(closure_131_1), done: false };
                       return obj6;
                     }
                   } else {
@@ -782,13 +782,13 @@ class EmbeddedActivitiesManager extends tmp3 {
     applyArgumentsResult.handleInteractionQueue = function handleInteractionQueue(arg0) {
       ({ nonce, data } = arg0);
       if (null == applyArgumentsResult(15890).awaitingAnalyticsContext[data.applicationId]) {
-        if (data.interactionType === applyArgumentsResult(6400).InteractionTypes.APPLICATION_COMMAND) {
+        if (data.interactionType === applyArgumentsResult(6401).InteractionTypes.APPLICATION_COMMAND) {
           items = [AnalyticsLocationDefault.INTERACTION_APPLICATION_COMMAND];
           let tmp3 = items;
-        } else if (data.interactionType === applyArgumentsResult(6400).InteractionTypes.MESSAGE_COMPONENT) {
+        } else if (data.interactionType === applyArgumentsResult(6401).InteractionTypes.MESSAGE_COMPONENT) {
           const items1 = [AnalyticsLocationDefault.INTERACTION_MESSAGE_COMPONENT];
           tmp3 = items1;
-        } else if (data.interactionType === applyArgumentsResult(6400).InteractionTypes.MODAL_SUBMIT) {
+        } else if (data.interactionType === applyArgumentsResult(6401).InteractionTypes.MODAL_SUBMIT) {
           const items2 = [AnalyticsLocationDefault.INTERACTION_MODAL_SUBMIT];
           tmp3 = items2;
         }

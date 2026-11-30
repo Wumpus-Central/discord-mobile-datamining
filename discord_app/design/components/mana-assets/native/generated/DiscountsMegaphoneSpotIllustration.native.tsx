@@ -1,7 +1,7 @@
 // === Module 11303: DiscountsMegaphoneSpotIllustration ===
 
 // Module 11303 (DiscountsMegaphoneSpotIllustration)
-import assetHelpers from "assetHelpers" /* 7261 */;
+import assetHelpers from "assetHelpers" /* 7262 */;
 import _modDef11304 from "module_11304" /* 11304 */;
 import _modDef11305 from "module_11305" /* 11305 */;
 import _modDef11306 from "module_11306" /* 11306 */;

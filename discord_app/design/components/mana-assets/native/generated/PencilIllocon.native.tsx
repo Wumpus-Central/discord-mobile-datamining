@@ -1,8 +1,8 @@
 // === Module 13715: PencilIllocon ===
 
 // Module 13715 (PencilIllocon)
-import FastImageDefault from "FastImage" /* 5730 */;
-import assetHelpers from "assetHelpers" /* 7261 */;
+import FastImageDefault from "FastImage" /* 5731 */;
+import assetHelpers from "assetHelpers" /* 7262 */;
 import _modDef13591 from "module_13591" /* 13591 */;
 import _modDef13716 from "module_13716" /* 13716 */;
 import _modDef13717 from "module_13717" /* 13717 */;
@@ -30,7 +30,7 @@ export function PencilIllocon(size) {
     return assetHelpers.getAssetSizeStyle(size);
   }, items);
   obj = { fadeDuration: 0, source: null, style: null, accessible: null, accessibilityLabel: null, resizeMode: null };
-  obj.source = num(7261).getAssetSource(obj);
+  obj.source = num(7262).getAssetSource(obj);
   obj.style = memo;
   obj.accessible = accessible;
   obj.accessibilityLabel = accessibilityLabel;

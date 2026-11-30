@@ -2,8 +2,8 @@
 
 // Module 16098 (HexagonCampaignDisplayNameStylePromo)
 import nativeDefault from "native" /* 575 */;
-import _modDef4663 from "module_4663" /* 4663 */;
-import Text_Text from "Text/Text" /* 5634 */;
+import _modDef4664 from "module_4664" /* 4664 */;
+import Text_Text from "Text/Text" /* 5635 */;
 import HexagonCampaignPromoGradientDefault from "HexagonCampaignPromoGradient" /* 16100 */;
 import openHexagonCampaignLearnMore from "openHexagonCampaignLearnMore" /* 16102 */;
 import noop from "module_19" /* 19 */;
@@ -14,7 +14,7 @@ require = fn;
 const View = fn(17).View;
 const jsxProd = fn(21);
 ({ jsx: closure_4, jsxs: hasOwnProperty } = jsxProd);
-const createStyles = fn(5043);
+const createStyles = fn(5044);
 let obj2 = { promo: { height: 32, justifyContent: "center", paddingBottom: 2, paddingLeft: nativeDefault.space.PX_12, paddingRight: nativeDefault.space.PX_8 }, link: { textDecorationLine: "underline" } };
 let closure_6 = createStyles.createStyles(obj2);
 const size = fn(2);
@@ -37,9 +37,9 @@ export default function HexagonCampaignDisplayNameStylePromo(showLearnMore) {
           return React4(Text_Text.Text, { variant: "footnote/medium", color: "text-strong", style: link.link, accessibilityRole: "link", onPress: openHexagonCampaignLearnMore.openHexagonCampaignLearnMore, children }, arg1);
         }
     };
-    let formatResult = intl.format(_modDef4663.eb99JA, obj3);
+    let formatResult = intl.format(_modDef4664.eb99JA, obj3);
   } else {
-    formatResult = intl.string(_modDef4663.WyZOg3);
+    formatResult = intl.string(_modDef4664.WyZOg3);
   }
   items[1] = closure_4(require("Text/Text").Text, { variant: "footnote/medium", color: "text-default", lineClamp: 1, children: formatResult });
   obj2.children = items;

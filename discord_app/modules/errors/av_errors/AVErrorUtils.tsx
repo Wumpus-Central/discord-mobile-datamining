@@ -2,8 +2,8 @@
 
 // Module 20390 (AVErrorUtils)
 import DurationsDefault from "Durations" /* 1088 */;
-import WindowVisibilityVideoManager3 from "WindowVisibilityVideoManager" /* 5951 */;
-import MediaEngineStatsStore from "MediaEngineStatsStore" /* 5860 */;
+import WindowVisibilityVideoManager3 from "WindowVisibilityVideoManager" /* 5952 */;
+import MediaEngineStatsStore from "MediaEngineStatsStore" /* 5861 */;
 
 require = fn;
 let closure_3 = 10 * DurationsDefault.Millis.SECOND;

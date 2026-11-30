@@ -1,7 +1,7 @@
-// === Module 8154: MobileImageEncodingLadderExperiment ===
+// === Module 8155: MobileImageEncodingLadderExperiment ===
 
-// Module 8154 (MobileImageEncodingLadderExperiment)
-import ApexExperiment from "ApexExperiment" /* 1451 */;
+// Module 8155 (MobileImageEncodingLadderExperiment)
+import ApexExperiment from "ApexExperiment" /* 1452 */;
 import size from "module_2" /* 2 */;
 
 const config = ApexExperiment.createApexExperiment({ name: "2026-01-image-optimized-encoding-ladder", kind: "user", defaultConfig: { useImageEncodingLadder: false }, variations: { 0: { useImageEncodingLadder: false }, 1: { useImageEncodingLadder: true } } });

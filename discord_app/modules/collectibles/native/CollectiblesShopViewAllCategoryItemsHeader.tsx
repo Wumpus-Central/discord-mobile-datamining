@@ -2,8 +2,8 @@
 
 // Module 17560 (CollectiblesShopViewAllCategoryItemsHeader)
 import util from "util" /* 1112 */;
-import useNavigation from "useNavigation" /* 1501 */;
-import FastImageDefault from "FastImage" /* 5730 */;
+import useNavigation from "useNavigation" /* 1502 */;
+import FastImageDefault from "FastImage" /* 5731 */;
 import HeaderShared from "HeaderShared" /* 9005 */;
 import _modDef9009 from "module_9009" /* 9009 */;
 import useYouBarSettingsSafeArea from "useYouBarSettingsSafeArea" /* 13921 */;
@@ -13,7 +13,7 @@ require = fn;
 const View = fn(17).View;
 const jsxProd = fn(21);
 ({ jsx: closure_4, jsxs: hasOwnProperty } = jsxProd);
-const createStyles = fn(5043);
+const createStyles = fn(5044);
 let closure_6 = createStyles.createStyles({ headerContainer: { flexDirection: "row", justifyContent: "space-between", alignItems: "center", paddingBottom: 12, paddingLeft: 8 }, backButton: { flex: 1 }, logo: { flex: 2, height: 36 }, dummyRightButton: { flex: 1 } });
 const size = fn(2);
 const result = size.fileFinishedImporting("modules/collectibles/native/CollectiblesShopViewAllCategoryItemsHeader.tsx");

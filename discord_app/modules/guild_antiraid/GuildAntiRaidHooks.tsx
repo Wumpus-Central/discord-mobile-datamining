@@ -3,14 +3,14 @@
 // Module 10631 (GuildAntiRaidHooks)
 import SnowflakeUtilsDefault from "SnowflakeUtils" /* 11 */;
 import BigFlagUtilsAll from "BigFlagUtils" /* 1083 */;
-import PermissionUtilsAll from "PermissionUtils" /* 4980 */;
+import PermissionUtilsAll from "PermissionUtils" /* 4981 */;
 import GuildAntiRaidUtils from "GuildAntiRaidUtils" /* 10598 */;
 import GuildAntiRaidPermissionsUtils from "GuildAntiRaidPermissionsUtils" /* 10632 */;
-import UserSettingsProtoStore from "UserSettingsProtoStore" /* 1231 */;
-import GuildStore from "GuildStore" /* 4914 */;
-import PermissionStore from "PermissionStore" /* 4975 */;
-import SelectedGuildStore from "SelectedGuildStore" /* 5076 */;
-import UserStore from "UserStore" /* 1387 */;
+import UserSettingsProtoStore from "UserSettingsProtoStore" /* 1232 */;
+import GuildStore from "GuildStore" /* 4915 */;
+import PermissionStore from "PermissionStore" /* 4976 */;
+import SelectedGuildStore from "SelectedGuildStore" /* 5077 */;
+import UserStore from "UserStore" /* 1388 */;
 import GuildIncidentsStore from "GuildIncidentsStore" /* 10597 */;
 
 const require = globalThis.__r;

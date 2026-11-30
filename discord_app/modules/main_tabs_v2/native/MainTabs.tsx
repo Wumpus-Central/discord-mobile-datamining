@@ -2,9 +2,9 @@
 
 // Module 17735 (MainTabs)
 import nativeDefault from "native" /* 575 */;
-import native from "native" /* 5104 */;
-import useColorThemeBackgroundDefault from "useColorThemeBackground" /* 5215 */;
-import useToken from "useToken" /* 5607 */;
+import native from "native" /* 5105 */;
+import useColorThemeBackgroundDefault from "useColorThemeBackground" /* 5216 */;
+import useToken from "useToken" /* 5608 */;
 import useActiveTheme from "useActiveTheme" /* 9016 */;
 import ThemedGradientDefault from "ThemedGradient" /* 10593 */;
 import useAppFrameDefault from "useAppFrame" /* 17736 */;
@@ -17,7 +17,7 @@ get_ActivityIndicator = fn(17);
 ({ StyleSheet: c3, View: closure_4 } = get_ActivityIndicator);
 const jsxProd = fn(21);
 ({ jsx: hasOwnProperty, jsxs: closure_6 } = jsxProd);
-const createStyles = fn(5043);
+const createStyles = fn(5044);
 let closure_7 = createStyles.createStyles((paddingLeft, paddingRight, top) => {
   const obj = { container: { flex: 1, backgroundColor: nativeDefault.colors.BACKGROUND_BASE_LOWER, paddingLeft, paddingRight }, content: { flex: 1 }, frameBorderClip: null, frameBorderOffset: null };
   const obj3 = {};

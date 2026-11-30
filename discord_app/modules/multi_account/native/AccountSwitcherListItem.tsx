@@ -4,17 +4,17 @@
 import initialize from "initialize" /* 504 */;
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1112 */;
-import native from "native" /* 1186 */;
-import UserUtilsDefault from "UserUtils" /* 5099 */;
-import useA11yRolesNative from "useA11yRolesNative" /* 5105 */;
-import Text_Text from "Text/Text" /* 5634 */;
-import CircleInformationIcon from "CircleInformationIcon" /* 5747 */;
-import Pressables from "Pressables" /* 6152 */;
-import CircleCheckIcon from "CircleCheckIcon" /* 7525 */;
+import native from "native" /* 1187 */;
+import UserUtilsDefault from "UserUtils" /* 5100 */;
+import useA11yRolesNative from "useA11yRolesNative" /* 5106 */;
+import Text_Text from "Text/Text" /* 5635 */;
+import CircleInformationIcon from "CircleInformationIcon" /* 5748 */;
+import Pressables from "Pressables" /* 6153 */;
+import CircleCheckIcon from "CircleCheckIcon" /* 7526 */;
 import noop from "module_19" /* 19 */;
-import UserRecord from "UserRecord" /* 1406 */;
-import StreamerModeStore from "StreamerModeStore" /* 5100 */;
-import UserStore from "UserStore" /* 1387 */;
+import UserRecord from "UserRecord" /* 1407 */;
+import StreamerModeStore from "StreamerModeStore" /* 5101 */;
+import UserStore from "UserStore" /* 1388 */;
 
 require = fn;
 class AccountStatusIcon {
@@ -55,7 +55,7 @@ get_ActivityIndicator = fn(17);
 const MultiAccountTokenStatus = fn(13394).MultiAccountTokenStatus;
 const jsxProd = fn(21);
 ({ jsx: closure_9, jsxs: closure_10 } = jsxProd);
-const createStyles = fn(5043);
+const createStyles = fn(5044);
 let closure_11 = createStyles.createStyles({ accountListTag: { marginLeft: 12, flex: 1 }, tagContainer: { display: "flex", flexDirection: "row" }, accountSwitcherListItem: { display: "flex", flexDirection: "row", justifyContent: "flex-start", alignItems: "center", paddingVertical: 8, paddingHorizontal: 16 }, username: { flexShrink: 1 }, accountInfo: { flex: 1, minWidth: "30%", display: "flex", flexDirection: "row", alignItems: "center" } });
 const size = fn(2);
 const result = size.fileFinishedImporting("modules/multi_account/native/AccountSwitcherListItem.tsx");

@@ -2,12 +2,12 @@
 
 // Module 17683 (auth/register)
 import DispatcherDefault from "Dispatcher" /* 572 */;
-import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1256 */;
-import discord_common_AnalyticsUtils from "discord_common/AnalyticsUtils" /* 1264 */;
-import _modDef2169 from "module_2169" /* 2169 */;
-import APIErrorDefault from "APIError" /* 5793 */;
-import SharedCaptchaUtils from "SharedCaptchaUtils" /* 5809 */;
-import TrackedHTTPUtilsDefault from "TrackedHTTPUtils" /* 6135 */;
+import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1257 */;
+import discord_common_AnalyticsUtils from "discord_common/AnalyticsUtils" /* 1265 */;
+import _modDef2170 from "module_2170" /* 2170 */;
+import APIErrorDefault from "APIError" /* 5794 */;
+import SharedCaptchaUtils from "SharedCaptchaUtils" /* 5810 */;
+import TrackedHTTPUtilsDefault from "TrackedHTTPUtils" /* 6136 */;
 import trackAgeGateSubmittedDefault from "trackAgeGateSubmitted" /* 17685 */;
 import formatDateForAPIDefault from "formatDateForAPI" /* 17686 */;
 import AgeGateActionCreatorsAll from "AgeGateActionCreators" /* 17687 */;
@@ -207,7 +207,7 @@ function registerFull(giftCodeSKUId) {
     let obj2 = { source: constants5.REGISTER, action: constants4.AGE_GATE_SUBMITTED };
     AnalyticsUtilsDefault.track(constants.AGE_GATE_ACTION, obj2);
     const tmp4Result = AnalyticsUtilsDefault;
-    const diffResult = _modDef2169().diff(birthday, "years");
+    const diffResult = _modDef2170().diff(birthday, "years");
     if (diffResult >= 13) {
       if (diffResult < 13) {
         let str3 = "23+";
@@ -225,7 +225,7 @@ function registerFull(giftCodeSKUId) {
       AnalyticsUtilsDefault.track(constants.USER_AGE_SUBMITTED, obj3);
       const tmp4Result3 = AnalyticsUtilsDefault;
     }
-    const obj11 = _modDef2169();
+    const obj11 = _modDef2170();
   }
   const request = { url: constants3.REGISTER, body: null, trackedActionData: null, rejectWithError: false };
   const user = { fingerprint: AuthenticationStore.getFingerprint(), email, username, global_name: globalName, password, invite, consent, phone_token: phoneToken, date_of_birth: null, gift_code_sku_id: null, guild_template_code: null, promotional_email_opt_in: null };

@@ -2,7 +2,7 @@
 
 // Module 17162 (SettingsItemAppIcon)
 import nativeDefault from "native" /* 575 */;
-import AppIconTypes from "AppIconTypes" /* 5069 */;
+import AppIconTypes from "AppIconTypes" /* 5070 */;
 import ClydeIcon from "ClydeIcon" /* 11664 */;
 import AppIconUtils from "AppIconUtils" /* 13909 */;
 import AppIconDefault from "AppIcon" /* 16626 */;
@@ -11,7 +11,7 @@ import noop from "module_19" /* 19 */;
 require = fn;
 const getIconById = fn(9659).getIconById;
 const jsx = fn(21).jsx;
-const createStyles = fn(5043);
+const createStyles = fn(5044);
 let obj2 = { icon: { borderRadius: nativeDefault.radii.round } };
 let closure_5 = createStyles.createStyles(obj2);
 const size = fn(2);

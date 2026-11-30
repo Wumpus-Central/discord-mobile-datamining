@@ -1,8 +1,8 @@
 // === Module 11969: useLaunchPadType ===
 
 // Module 11969 (useLaunchPadType)
-import preloaded_user_settings from "preloaded_user_settings" /* 1195 */;
-import UserSettings from "UserSettings" /* 4868 */;
+import preloaded_user_settings from "preloaded_user_settings" /* 1196 */;
+import UserSettings from "UserSettings" /* 4869 */;
 import LaunchPadConstants from "LaunchPadConstants" /* 11968 */;
 import size from "module_2" /* 2 */;
 

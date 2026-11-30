@@ -2,7 +2,7 @@
 
 // Module 16295 (AuthSessionsUtils)
 import util from "util" /* 1112 */;
-import _modDef2169 from "module_2169" /* 2169 */;
+import _modDef2170 from "module_2170" /* 2170 */;
 import noop from "module_19" /* 19 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
 import AuthSessionsStore from "AuthSessionsStore" /* 16296 */;
@@ -40,8 +40,8 @@ export function formatDate(arg0) {
     const intl = util.intl;
     let stringResult = intl.string(util.t.TXCmfL);
   } else {
-    stringResult = _modDef2169(arg0).fromNow();
-    const obj = _modDef2169(arg0);
+    stringResult = _modDef2170(arg0).fromNow();
+    const obj = _modDef2170(arg0);
   }
   return stringResult;
 }

@@ -2,7 +2,7 @@
 
 // Module 16488 (ClipsOptOutOfVoiceRecordingSetting)
 import util from "util" /* 1112 */;
-import UserSettings from "UserSettings" /* 4868 */;
+import UserSettings from "UserSettings" /* 4869 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 
 require = fn;
@@ -67,7 +67,7 @@ const toggle = SettingBuilders.createToggle({
     return intl.string(util.t["wW9/zQ"]);
   },
   parent: fn(9556).MobileUserSettings.CLIPS,
-  useValue: fn(4868).ClipsAllowVoiceRecording.useSetting,
+  useValue: fn(4869).ClipsAllowVoiceRecording.useSetting,
   onValueChange: function updateClipsAllowVoiceRecording() {
     const self = this;
     const apply = closure_4.apply;

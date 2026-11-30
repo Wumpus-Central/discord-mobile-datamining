@@ -1,8 +1,8 @@
 // === Module 9059: ConversationNavigatorUtils ===
 
 // Module 9059 (ConversationNavigatorUtils)
-import RootNavigationRef from "RootNavigationRef" /* 5220 */;
-import transitionToChannel from "transitionToChannel" /* 6126 */;
+import RootNavigationRef from "RootNavigationRef" /* 5221 */;
+import transitionToChannel from "transitionToChannel" /* 6127 */;
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/conversations/components/native/ConversationNavigatorUtils.tsx");

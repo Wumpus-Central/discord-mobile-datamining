@@ -1,9 +1,9 @@
 // === Module 16667: OrbsArcadePlayButton ===
 
 // Module 16667 (OrbsArcadePlayButton)
-import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5257 */;
-import Text_Text from "Text/Text" /* 5634 */;
-import ButtonConstants from "ButtonConstants" /* 5647 */;
+import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5258 */;
+import Text_Text from "Text/Text" /* 5635 */;
+import ButtonConstants from "ButtonConstants" /* 5648 */;
 import OrbsArcadeAnalytics from "OrbsArcadeAnalytics" /* 16653 */;
 import launchOrbsArcadeGameDefault from "launchOrbsArcadeGame" /* 16670 */;
 import noop from "module_19" /* 19 */;
@@ -40,7 +40,7 @@ function OrbsArcadePaidPlayLabel(count) {
 const View = fn(17).View;
 const QuestHomeSection = fn(9892).QuestHomeSection;
 const jsx = fn(21).jsx;
-const createStyles = fn(5043);
+const createStyles = fn(5044);
 let closure_9 = createStyles.createStyles({ paidPlayLabel: { flexDirection: "row", alignItems: "center" }, paidPlayText: { flexShrink: 1 } });
 let size = fn(2);
 let result = size.fileFinishedImporting("modules/orbs_arcade/native/OrbsArcadePlayButton.tsx");

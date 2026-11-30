@@ -2,12 +2,12 @@
 
 // Module 12078 (contentHandlers)
 import SnowflakeUtilsDefault from "SnowflakeUtils" /* 11 */;
-import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5257 */;
-import ToastUtils from "ToastUtils" /* 5724 */;
-import AlertActionCreatorsDefault from "AlertActionCreators" /* 6046 */;
-import showUserProfileActionSheetDefault from "showUserProfileActionSheet" /* 6133 */;
-import AnalyticsLocationDefault from "AnalyticsLocation" /* 6380 */;
-import ClipboardUtils from "ClipboardUtils" /* 7538 */;
+import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5258 */;
+import ToastUtils from "ToastUtils" /* 5725 */;
+import AlertActionCreatorsDefault from "AlertActionCreators" /* 6047 */;
+import showUserProfileActionSheetDefault from "showUserProfileActionSheet" /* 6134 */;
+import AnalyticsLocationDefault from "AnalyticsLocation" /* 6381 */;
+import ClipboardUtils from "ClipboardUtils" /* 7539 */;
 import showEmojiActionSheetDefault from "showEmojiActionSheet" /* 9756 */;
 import showLongPressURLActionSheetDefault from "showLongPressURLActionSheet" /* 12076 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
@@ -322,21 +322,21 @@ obj.onTapMention = function onTapMention(nativeEvent) {
     if (null != roleId) {
       if (null != guildId) {
         const obj3 = { guildId, roleId, channelId };
-        ActionSheetActionCreatorsDefault.openLazy(parsedUserId(2120)(12093, dependencyMap.paths), "RoleMembersActionSheet", obj3);
+        ActionSheetActionCreatorsDefault.openLazy(parsedUserId(2121)(12093, dependencyMap.paths), "RoleMembersActionSheet", obj3);
       }
     }
     if ("@everyone" === roleName) {
       if (null != guildId) {
         const obj5 = { guildId, roleId: null, channelId: null };
         const obj6 = ActionSheetActionCreatorsDefault;
-        const tmp10 = parsedUserId(2120)(12093, dependencyMap.paths);
+        const tmp10 = parsedUserId(2121)(12093, dependencyMap.paths);
         obj5.roleId = SnowflakeUtilsDefault.castGuildIdAsEveryoneGuildRoleId(guildId);
         obj5.channelId = channelId;
         obj6.openLazy(tmp10, "RoleMembersActionSheet", obj5);
       }
     }
     if (null == roleName) {
-      const DeveloperMode = parsedUserId(4868).DeveloperMode;
+      const DeveloperMode = parsedUserId(4869).DeveloperMode;
       if (DeveloperMode.getSetting()) {
         if (null != parsedUserId) {
           const obj7 = { secondaryConfirmText: null, onConfirmSecondary: null };

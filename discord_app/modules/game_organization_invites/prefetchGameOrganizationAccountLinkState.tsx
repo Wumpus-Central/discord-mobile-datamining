@@ -1,10 +1,10 @@
 // === Module 12377: prefetchGameOrganizationAccountLinkState ===
 
 // Module 12377 (prefetchGameOrganizationAccountLinkState)
-import ApplicationActionCreatorsDefault from "ApplicationActionCreators" /* 6971 */;
+import ApplicationActionCreatorsDefault from "ApplicationActionCreators" /* 6972 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
-import ApplicationStore from "ApplicationStore" /* 2165 */;
-import AuthorizedAppsStore from "AuthorizedAppsStore" /* 6389 */;
+import ApplicationStore from "ApplicationStore" /* 2166 */;
+import AuthorizedAppsStore from "AuthorizedAppsStore" /* 6390 */;
 import GameOrganizationInviteStore from "GameOrganizationInviteStore" /* 11926 */;
 
 const require = fn;
@@ -95,7 +95,7 @@ let closure_9 = async function _prefetchGameOrganizationAccountLinkState(arg0) {
     }
   }
 };
-const FetchState = fn(6389).FetchState;
+const FetchState = fn(6390).FetchState;
 let closure_8 = fn(11927).GameOrganizationInviteStates;
 const size = fn(2);
 const result = size.fileFinishedImporting("modules/game_organization_invites/prefetchGameOrganizationAccountLinkState.tsx");

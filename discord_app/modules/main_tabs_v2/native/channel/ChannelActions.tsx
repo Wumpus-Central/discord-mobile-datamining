@@ -3,11 +3,11 @@
 // Module 9017 (ChannelActions)
 import nativeDefault from "native" /* 575 */;
 import ComponentDispatchUtils from "ComponentDispatchUtils" /* 1107 */;
-import PlatformUtils from "PlatformUtils" /* 1379 */;
-import RootNavigationRef from "RootNavigationRef" /* 5220 */;
-import ChatInputUtils from "ChatInputUtils" /* 5228 */;
-import VoiceNormalIcon from "VoiceNormalIcon" /* 7167 */;
-import PrivateChannelCallUtils from "PrivateChannelCallUtils" /* 8450 */;
+import PlatformUtils from "PlatformUtils" /* 1380 */;
+import RootNavigationRef from "RootNavigationRef" /* 5221 */;
+import ChatInputUtils from "ChatInputUtils" /* 5229 */;
+import VoiceNormalIcon from "VoiceNormalIcon" /* 7168 */;
+import PrivateChannelCallUtils from "PrivateChannelCallUtils" /* 8451 */;
 import openChannelSecondaryViewChatDefault from "openChannelSecondaryViewChat" /* 9022 */;
 import PhoneCallIcon from "PhoneCallIcon" /* 9023 */;
 import PhoneHangUpIcon from "PhoneHangUpIcon" /* 9025 */;
@@ -21,9 +21,9 @@ import IconActionButtonDefault from "IconActionButton" /* 14075 */;
 import ConversationCoachmark from "ConversationCoachmark" /* 14088 */;
 import PrivateChannelButtonsDefault from "PrivateChannelButtons" /* 14090 */;
 import noop from "module_19" /* 19 */;
-import ActiveThreadsStore from "ActiveThreadsStore" /* 6951 */;
-import ChannelStore from "ChannelStore" /* 4892 */;
-import VoiceStateStore from "VoiceStateStore" /* 5691 */;
+import ActiveThreadsStore from "ActiveThreadsStore" /* 6952 */;
+import ChannelStore from "ChannelStore" /* 4893 */;
+import VoiceStateStore from "VoiceStateStore" /* 5692 */;
 
 require = fn;
 function JoinCallIcon() {
@@ -332,7 +332,7 @@ function WrappedChannelNavButtons(channelId) {
   ({ screenIndex, showCreateThread } = channelId);
   items = [ChannelStore];
   const stateFromStores = channelId(504).useStateFromStores(items, () => ChannelStore.getChannel(channelId));
-  channelId(6833);
+  channelId(6834);
   let tmp4 = null;
   if (null != stateFromStores) {
     tmp4 = null;
@@ -347,7 +347,7 @@ function WrappedChannelNavButtons(channelId) {
   return tmp4;
 }
 const View = fn(17).View;
-const ChannelRecord = fn(4896);
+const ChannelRecord = fn(4897);
 ({ THREADED_CHANNEL_TYPES: hasOwnProperty, isChannelChatInSidebar: closure_6 } = ChannelRecord);
 let closure_9 = fn(9018).setIsChannelDetailsSearchActive;
 const Constants = fn(1071);
@@ -356,7 +356,7 @@ let closure_13 = fn(9019).SearchEntrypointAnalyticsLocations;
 const jsxProd = fn(21);
 ({ jsx: closure_14, jsxs: closure_15 } = jsxProd);
 const createElement = fn(19).createElement;
-const createStyles = fn(5043);
+const createStyles = fn(5044);
 let closure_17 = createStyles.createStyles({ actionWrapper: { flexShrink: 0, flexDirection: "row", alignItems: "center" } });
 const size = fn(2);
 let result = size.fileFinishedImporting("modules/main_tabs_v2/native/channel/ChannelActions.tsx");

@@ -1,11 +1,11 @@
 // === Module 11420: getNavigationModalPresentation ===
 
 // Module 11420 (getNavigationModalPresentation)
-import useWindowDimensions from "useWindowDimensions" /* 1495 */;
-import DeviceUtils from "DeviceUtils" /* 5000 */;
-import useIsWindowLarge from "useIsWindowLarge" /* 7309 */;
+import useWindowDimensions from "useWindowDimensions" /* 1496 */;
+import DeviceUtils from "DeviceUtils" /* 5001 */;
+import useIsWindowLarge from "useIsWindowLarge" /* 7310 */;
 import DeviceOrientation from "DeviceOrientation" /* 8911 */;
-import PlatformUtils_mod from "PlatformUtils" /* 1379 */;
+import PlatformUtils_mod from "PlatformUtils" /* 1380 */;
 import size from "module_2" /* 2 */;
 
 let PlatformUtils = PlatformUtils_mod;

@@ -2,8 +2,8 @@
 
 // Module 18745 (ConjureActivityBox)
 import nativeDefault from "native" /* 575 */;
-import Text_Text from "Text/Text" /* 5634 */;
-import WarningIcon from "WarningIcon" /* 7942 */;
+import Text_Text from "Text/Text" /* 5635 */;
+import WarningIcon from "WarningIcon" /* 7943 */;
 import ConjureNativeStatusLineDefault from "ConjureNativeStatusLine" /* 18698 */;
 import ConjureSubagentMark from "ConjureSubagentMark" /* 18746 */;
 import _slicedToArray from "module_32" /* 32 */;
@@ -205,7 +205,7 @@ function TimelineRow(inGutter) {
   let tmp4Result = null;
   if (null != node.durationMs) {
     let obj3 = { variant: "body-xs/normal", color: "text-subtle", children: node(11496).describeDuration(node.durationMs) };
-    tmp4Result = closure_6(node(5634).Text, obj3);
+    tmp4Result = closure_6(node(5635).Text, obj3);
     const tmp8Result = node(11496);
   }
   obj.trailing = tmp4Result;
@@ -256,7 +256,7 @@ function TimelineRow(inGutter) {
 const View = fn(17).View;
 const jsxProd = fn(21);
 ({ jsx: closure_6, jsxs: metroImportDefault } = jsxProd);
-const createStyles = fn(5043);
+const createStyles = fn(5044);
 let obj2 = { activityBox: { marginLeft: -fn(18707).RAIL_INDENT }, activityDetail: null, stepDetail: null, stepLine: null, stepCommand: null };
 let obj3 = { marginLeft: -fn(18707).RAIL_INDENT };
 obj2.activityDetail = { paddingLeft: fn(18707).RAIL_INDENT };

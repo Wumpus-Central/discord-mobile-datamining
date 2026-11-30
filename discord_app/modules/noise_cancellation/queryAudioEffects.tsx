@@ -1,8 +1,8 @@
 // === Module 15566: queryAudioEffects ===
 
 // Module 15566 (queryAudioEffects)
-import utils_PlatformUtils from "utils/PlatformUtils" /* 1359 */;
-import DiscordNativeDefault from "DiscordNative" /* 4854 */;
+import utils_PlatformUtils from "utils/PlatformUtils" /* 1360 */;
+import DiscordNativeDefault from "DiscordNative" /* 4855 */;
 import _modDef15510 from "module_15510" /* 15510 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 

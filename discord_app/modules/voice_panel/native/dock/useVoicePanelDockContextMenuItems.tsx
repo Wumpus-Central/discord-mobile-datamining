@@ -3,9 +3,9 @@
 // Module 18212 (useVoicePanelDockContextMenuItems)
 import ComponentDispatchUtils from "ComponentDispatchUtils" /* 1107 */;
 import util from "util" /* 1112 */;
-import _modDef3431 from "module_3431" /* 3431 */;
-import UserPlusIcon from "UserPlusIcon" /* 5733 */;
-import ChatIcon from "ChatIcon" /* 7137 */;
+import _modDef3432 from "module_3432" /* 3432 */;
+import UserPlusIcon from "UserPlusIcon" /* 5734 */;
+import ChatIcon from "ChatIcon" /* 7138 */;
 import SettingsIcon from "SettingsIcon" /* 10456 */;
 import VideoIcon2 from "VideoIcon" /* 10641 */;
 import VideoSlashIcon from "VideoSlashIcon" /* 14959 */;
@@ -127,7 +127,7 @@ export default function useVoicePanelDockContextMenuItems(id, arg1) {
         let onPress2 = closure_7;
         const intl2 = util.intl;
         const string = intl2.string;
-        const tmp23 = _modDef3431;
+        const tmp23 = _modDef3432;
         if (closure_7.isVideoEnabled) {
           let stringResult = string(tmp23.q0eP6a);
         } else {

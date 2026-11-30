@@ -2,8 +2,8 @@
 
 // Module 10118 (confirmActivityLaunchChecks)
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
-import ChannelStore from "ChannelStore" /* 4892 */;
-import EmbeddedActivitiesStore from "EmbeddedActivitiesStore" /* 4891 */;
+import ChannelStore from "ChannelStore" /* 4893 */;
+import EmbeddedActivitiesStore from "EmbeddedActivitiesStore" /* 4892 */;
 
 const require = fn;
 function getOrFetchApplicationForLaunch() {
@@ -171,7 +171,7 @@ let closure_9 = async function _confirmActivityChange(arg0) {
               if (value != null) {
                 _location = value.location;
               }
-              channel = channel.getChannel(closure_1_0(4964).getEmbeddedActivityLocationChannelId(_location));
+              channel = channel.getChannel(closure_1_0(4965).getEmbeddedActivityLocationChannelId(_location));
               if (null != value) {
                 if (null != channel) {
                   if (dependencyMap != null) {
@@ -184,7 +184,7 @@ let closure_9 = async function _confirmActivityChange(arg0) {
                 }
               }
               fn(true);
-              const obj2 = closure_1_0(4964);
+              const obj2 = closure_1_0(4965);
             });
             c2 = 2;
             c3 = 1;

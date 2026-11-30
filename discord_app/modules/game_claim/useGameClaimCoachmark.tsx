@@ -1,7 +1,7 @@
 // === Module 18008: useGameClaimCoachmark ===
 
 // Module 18008 (useGameClaimCoachmark)
-import PermissionStore from "PermissionStore" /* 4975 */;
+import PermissionStore from "PermissionStore" /* 4976 */;
 
 const require = globalThis.__r;
 

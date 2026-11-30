@@ -1,8 +1,8 @@
 // === Module 13189: EditPollCreationImageAltTextModalActionCreators ===
 
 // Module 13189 (EditPollCreationImageAltTextModalActionCreators)
-import asyncRequireImpl from "asyncRequireImpl" /* 2120 */;
-import ModalActionCreatorsDefault from "ModalActionCreators" /* 6130 */;
+import asyncRequireImpl from "asyncRequireImpl" /* 2121 */;
+import ModalActionCreatorsDefault from "ModalActionCreators" /* 6131 */;
 import size from "module_2" /* 2 */;
 
 let c3 = "edit-poll-creation-image-alt-text-modal";

@@ -2,7 +2,7 @@
 
 // Module 17247 (PawPrintIcon)
 import nativeDefault from "native" /* 575 */;
-import BaseIconImage from "BaseIconImage" /* 5729 */;
+import BaseIconImage from "BaseIconImage" /* 5730 */;
 import _mod17248 from "module_17248" /* 17248 */;
 import noop from "module_19" /* 19 */;
 

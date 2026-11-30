@@ -1,7 +1,7 @@
 // === Module 11393: MedalFirstBadge ===
 
 // Module 11393 (MedalFirstBadge)
-import assetHelpers from "assetHelpers" /* 7261 */;
+import assetHelpers from "assetHelpers" /* 7262 */;
 import _modDef11394 from "module_11394" /* 11394 */;
 import _modDef11395 from "module_11395" /* 11395 */;
 import _modDef11396 from "module_11396" /* 11396 */;

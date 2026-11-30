@@ -2,19 +2,19 @@
 
 // Module 12435 (FileUploadActionComponent)
 import util from "util" /* 1112 */;
-import FileSizeUtils from "FileSizeUtils" /* 5798 */;
-import TableRow from "TableRow" /* 6144 */;
-import InteractionComponentUtils from "InteractionComponentUtils" /* 6395 */;
-import XSmallIcon from "XSmallIcon" /* 7247 */;
-import CircleCheckIcon from "CircleCheckIcon" /* 7525 */;
-import IconButton from "IconButton" /* 7944 */;
+import FileSizeUtils from "FileSizeUtils" /* 5799 */;
+import TableRow from "TableRow" /* 6145 */;
+import InteractionComponentUtils from "InteractionComponentUtils" /* 6396 */;
+import XSmallIcon from "XSmallIcon" /* 7248 */;
+import CircleCheckIcon from "CircleCheckIcon" /* 7526 */;
+import IconButton from "IconButton" /* 7945 */;
 import UploadAttachmentActionCreatorsDefault from "UploadAttachmentActionCreators" /* 10064 */;
 import AttachmentPreview from "AttachmentPreview" /* 10715 */;
 import MediaKeyboardUtils from "MediaKeyboardUtils" /* 11089 */;
 import FileUpIcon from "FileUpIcon" /* 12436 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import noop from "module_19" /* 19 */;
-import ChannelStore from "ChannelStore" /* 4892 */;
+import ChannelStore from "ChannelStore" /* 4893 */;
 
 const require = globalThis.__r;
 const AttachmentPreviewDefault = AttachmentPreview;
@@ -71,11 +71,11 @@ function File(upload) {
   return React6(TableRow.TableRow, obj);
 }
 const View = fn(17).View;
-const DraftType = fn(8117).DraftType;
+const DraftType = fn(8118).DraftType;
 const NOOP = fn(1071).NOOP;
 const jsxProd = fn(21);
 ({ jsx: closure_9, jsxs: closure_10 } = jsxProd);
-const createStyles = fn(5043);
+const createStyles = fn(5044);
 let closure_11 = createStyles.createStyles({ defaultAttachmentIconWrapper: { width: 32, alignItems: "center" } });
 let size = fn(2);
 let result = size.fileFinishedImporting("modules/interaction_components/native/actions/FileUploadActionComponent.tsx");
@@ -291,7 +291,7 @@ export default function FileUploadActionComponent(maxValues) {
             item = item.item;
             const result = InteractionModal(customId[29]).hideMediaKeyboardActionSheet();
             if (item.isIncluded) {
-              const found = currentUploads.find((item) => InteractionModal(8135).doesImageMatchUpload(item.node.image, item));
+              const found = currentUploads.find((item) => InteractionModal(8136).doesImageMatchUpload(item.node.image, item));
               if (null != found) {
                 callback1(found.id);
               }

@@ -2,7 +2,7 @@
 
 // Module 500 (QosToken)
 import LoggerDefault from "Logger" /* 3 */;
-import ProtoUtils from "ProtoUtils" /* 1234 */;
+import ProtoUtils from "ProtoUtils" /* 1235 */;
 import qos_token from "qos_token" /* 15638 */;
 import DerivedQosDataStore from "DerivedQosDataStore" /* 501 */;
 

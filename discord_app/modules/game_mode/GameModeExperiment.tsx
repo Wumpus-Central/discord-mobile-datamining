@@ -1,7 +1,7 @@
-// === Module 5047: GameModeExperiment ===
+// === Module 5048: GameModeExperiment ===
 
-// Module 5047 (GameModeExperiment)
-import ApexExperiment from "ApexExperiment" /* 1451 */;
+// Module 5048 (GameModeExperiment)
+import ApexExperiment from "ApexExperiment" /* 1452 */;
 import size from "module_2" /* 2 */;
 
 const obj = { name: "2026-08-game-mode", kind: "user", defaultConfig: { enabled: false }, variations: null };

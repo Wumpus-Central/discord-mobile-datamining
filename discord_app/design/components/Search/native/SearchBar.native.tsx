@@ -1,9 +1,9 @@
-// === Module 7406: Search/SearchBar ===
+// === Module 7407: Search/SearchBar ===
 
-// Module 7406 (Search/SearchBar)
+// Module 7407 (Search/SearchBar)
 import util from "util" /* 1112 */;
-import TextField from "TextField" /* 7281 */;
-import MagnifyingGlassIcon from "MagnifyingGlassIcon" /* 7407 */;
+import TextField from "TextField" /* 7282 */;
+import MagnifyingGlassIcon from "MagnifyingGlassIcon" /* 7408 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;

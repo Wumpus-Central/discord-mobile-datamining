@@ -1,6 +1,6 @@
-// === Module 6354: CollectiblesShopStore ===
+// === Module 6355: CollectiblesShopStore ===
 
-// Module 6354 (CollectiblesShopStore)
+// Module 6355 (CollectiblesShopStore)
 import initializeDefault from "initialize" /* 504 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
 

@@ -1,7 +1,7 @@
 // === Module 9946: useMediaModalFooterAction ===
 
 // Module 9946 (useMediaModalFooterAction)
-import ReactBatchUpdates from "ReactBatchUpdates" /* 1263 */;
+import ReactBatchUpdates from "ReactBatchUpdates" /* 1264 */;
 import module_560 from "module_560" /* 560 */;
 import size from "module_2" /* 2 */;
 

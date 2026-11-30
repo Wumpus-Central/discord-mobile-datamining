@@ -2,7 +2,7 @@
 
 // Module 20360 (MidjourneyOnboardingManager)
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
-import AutomaticLifecycleManager from "AutomaticLifecycleManager" /* 7475 */;
+import AutomaticLifecycleManager from "AutomaticLifecycleManager" /* 7476 */;
 
 const require = fn;
 const MIDJOURNEY_GUILD_ID = fn(15272).MIDJOURNEY_GUILD_ID;
@@ -55,8 +55,8 @@ MidjourneyOnboardingManager.prototype["handleChannelCreate"] = function handleCh
           dependencyMap = 3;
           throw value;
         } else if (arg0 !== 2) {
-          v1(7604)(Routes.CHANNEL(null, closure_128_0.id));
-          const tmp9 = v1(7604);
+          v1(7605)(Routes.CHANNEL(null, closure_128_0.id));
+          const tmp9 = v1(7605);
         }
         dependencyMap = 3;
         const obj = { value, done: true };

@@ -3,11 +3,11 @@
 // Module 15027 (UserProfileWidgetsBoardEditNotice)
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1112 */;
-import dismissible_content from "dismissible_content" /* 4876 */;
-import Text_Text from "Text/Text" /* 5634 */;
-import CircleInformationIcon from "CircleInformationIcon" /* 5747 */;
-import Pressables from "Pressables" /* 6152 */;
-import XSmallIcon from "XSmallIcon" /* 7247 */;
+import dismissible_content from "dismissible_content" /* 4877 */;
+import Text_Text from "Text/Text" /* 5635 */;
+import CircleInformationIcon from "CircleInformationIcon" /* 5748 */;
+import Pressables from "Pressables" /* 6153 */;
+import XSmallIcon from "XSmallIcon" /* 7248 */;
 import UserProfileSharedStylesDefault from "UserProfileSharedStyles" /* 9488 */;
 import SelectedDismissibleContentDefault from "SelectedDismissibleContent" /* 11077 */;
 import noop from "module_19" /* 19 */;
@@ -16,10 +16,10 @@ const require = globalThis.__r;
 
 require = fn;
 const View = fn(17).View;
-const ContentDismissActionType = fn(4889).ContentDismissActionType;
+const ContentDismissActionType = fn(4890).ContentDismissActionType;
 const jsxProd = fn(21);
 ({ jsx: hasOwnProperty, jsxs: closure_6 } = jsxProd);
-const createStyles = fn(5043);
+const createStyles = fn(5044);
 let obj2 = { container: { flexDirection: "row", alignItems: "flex-start", gap: nativeDefault.space.PX_8, marginBottom: nativeDefault.space.PX_16 }, icon: { flexShrink: 0, marginTop: 2 }, text: { flex: 1 }, closeButton: { flexShrink: 0 } };
 let closure_7 = createStyles.createStyles(obj2);
 const size = fn(2);

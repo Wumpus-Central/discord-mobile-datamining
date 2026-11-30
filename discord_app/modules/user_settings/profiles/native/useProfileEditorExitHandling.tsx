@@ -1,7 +1,7 @@
 // === Module 16074: useProfileEditorExitHandling ===
 
 // Module 16074 (useProfileEditorExitHandling)
-import UserSettingsAccountActionCreators from "UserSettingsAccountActionCreators" /* 7338 */;
+import UserSettingsAccountActionCreators from "UserSettingsAccountActionCreators" /* 7339 */;
 import maybeShowUnsavedChangesAlertDefault from "maybeShowUnsavedChangesAlert" /* 9803 */;
 import WidgetActionCreatorsDefault from "WidgetActionCreators" /* 14580 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
@@ -17,7 +17,7 @@ function discardPendingChanges() {
 }
 let closure_8 = fn(1081).ProfileCustomizationSubsection;
 const RootNavigatorScreen = fn(9430).RootNavigatorScreen;
-const UserProfileSections = fn(6137).UserProfileSections;
+const UserProfileSections = fn(6138).UserProfileSections;
 const size = fn(2);
 let result = size.fileFinishedImporting("modules/user_settings/profiles/native/useProfileEditorExitHandling.tsx");
 
@@ -32,9 +32,9 @@ export default function useProfileEditorExitHandling(location) {
   first = tmp2[0];
   closure_6 = tmp2[1];
   const effect = first.useEffect(() => () => {
-    const result = _location(7338).resetAndCloseUserProfileForm();
+    const result = _location(7339).resetAndCloseUserProfileForm();
     closure_1_6.resetState();
-    const obj = _location(7338);
+    const obj = _location(7339);
     hasUnsavedChanges(14580).clearPendingWidgets();
   }, []);
   items = [onSave];

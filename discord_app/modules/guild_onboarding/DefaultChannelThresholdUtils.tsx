@@ -1,11 +1,11 @@
-// === Module 8529: DefaultChannelThresholdUtils ===
+// === Module 8530: DefaultChannelThresholdUtils ===
 
-// Module 8529 (DefaultChannelThresholdUtils)
+// Module 8530 (DefaultChannelThresholdUtils)
 import BigFlagUtilsAll from "BigFlagUtils" /* 1083 */;
-import GuildOnboardingPromptsActionCreators from "GuildOnboardingPromptsActionCreators" /* 7454 */;
+import GuildOnboardingPromptsActionCreators from "GuildOnboardingPromptsActionCreators" /* 7455 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
-import GuildStore from "GuildStore" /* 4914 */;
-import GuildOnboardingPromptsStore from "GuildOnboardingPromptsStore" /* 7455 */;
+import GuildStore from "GuildStore" /* 4915 */;
+import GuildOnboardingPromptsStore from "GuildOnboardingPromptsStore" /* 7456 */;
 
 require = fn;
 let closure_10 = async function _isDefaultChannelThresholdMetAfterDelete(arg0) {
@@ -329,7 +329,7 @@ let closure_13 = async function _checkChattableChannelThresholdMetAfterChannelPe
     }
   })();
 };
-let closure_7 = fn(7456).NUM_DEFAULT_CHATTABLE_CHANNELS_MIN;
+let closure_7 = fn(7457).NUM_DEFAULT_CHATTABLE_CHANNELS_MIN;
 const Constants = fn(1071);
 ({ GuildFeatures: closure_8, GuildSettingsSections, Permissions: closure_9 } = Constants);
 const size = fn(2);

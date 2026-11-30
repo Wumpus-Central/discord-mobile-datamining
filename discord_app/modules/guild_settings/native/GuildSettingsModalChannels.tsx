@@ -5,20 +5,20 @@ import initialize from "initialize" /* 504 */;
 import nativeDefault from "native" /* 575 */;
 import utils_ColorUtils from "utils/ColorUtils" /* 1089 */;
 import util from "util" /* 1112 */;
-import native from "native" /* 1186 */;
-import useNavigation from "useNavigation" /* 1501 */;
-import FavoritesUtils from "FavoritesUtils" /* 4917 */;
-import PermissionUtilsAll from "PermissionUtils" /* 4980 */;
-import shared from "shared" /* 5050 */;
-import useFontScale from "useFontScale" /* 5649 */;
-import useChannelName from "useChannelName" /* 5659 */;
-import AlertActionCreatorsDefault from "AlertActionCreators" /* 6046 */;
-import Pressables from "Pressables" /* 6152 */;
-import GuildActionCreatorsDefault from "GuildActionCreators" /* 6991 */;
-import showSimpleActionSheet from "showSimpleActionSheet" /* 7543 */;
-import HeaderActionButton from "HeaderActionButton" /* 7751 */;
-import Form from "Form" /* 8088 */;
-import ChannelSettingsActionCreators from "ChannelSettingsActionCreators" /* 8112 */;
+import native from "native" /* 1187 */;
+import useNavigation from "useNavigation" /* 1502 */;
+import FavoritesUtils from "FavoritesUtils" /* 4918 */;
+import PermissionUtilsAll from "PermissionUtils" /* 4981 */;
+import shared from "shared" /* 5051 */;
+import useFontScale from "useFontScale" /* 5650 */;
+import useChannelName from "useChannelName" /* 5660 */;
+import AlertActionCreatorsDefault from "AlertActionCreators" /* 6047 */;
+import Pressables from "Pressables" /* 6153 */;
+import GuildActionCreatorsDefault from "GuildActionCreators" /* 6992 */;
+import showSimpleActionSheet from "showSimpleActionSheet" /* 7544 */;
+import HeaderActionButton from "HeaderActionButton" /* 7752 */;
+import Form from "Form" /* 8089 */;
+import ChannelSettingsActionCreators from "ChannelSettingsActionCreators" /* 8113 */;
 import FavoritesActionCreators from "FavoritesActionCreators" /* 10743 */;
 import ChannelSortingUtils from "ChannelSortingUtils" /* 11555 */;
 import _modDef12324 from "module_12324" /* 12324 */;
@@ -26,13 +26,13 @@ import _modDef16925 from "module_16925" /* 16925 */;
 import GuildSettingsModalChannelsActionCreatorsDefault from "GuildSettingsModalChannelsActionCreators" /* 17886 */;
 import _modDef17890 from "module_17890" /* 17890 */;
 import noop from "module_19" /* 19 */;
-import ChannelStore from "ChannelStore" /* 4892 */;
-import GuildStore from "GuildStore" /* 4914 */;
-import PermissionStore from "PermissionStore" /* 4975 */;
-import RelationshipStore from "RelationshipStore" /* 4985 */;
-import UserStore from "UserStore" /* 1387 */;
+import ChannelStore from "ChannelStore" /* 4893 */;
+import GuildStore from "GuildStore" /* 4915 */;
+import PermissionStore from "PermissionStore" /* 4976 */;
+import RelationshipStore from "RelationshipStore" /* 4986 */;
+import UserStore from "UserStore" /* 1388 */;
 import GuildSettingsModalChannelsStore from "GuildSettingsModalChannelsStore" /* 17885 */;
-import TextStyles_mod from "TextStyles" /* 6822 */;
+import TextStyles_mod from "TextStyles" /* 6823 */;
 
 require = fn;
 function ChannelItem(isFavoritesGuild) {
@@ -40,9 +40,9 @@ function ChannelItem(isFavoritesGuild) {
   isFavoritesGuild = isFavoritesGuild.isFavoritesGuild;
   ({ sortingEnabled, onPress: importAll, sortHandlers } = isFavoritesGuild);
   ({ style, actionIconStyle } = isFavoritesGuild);
-  const legacyClassComponentStyles = channel(5043).useLegacyClassComponentStyles(closure_18);
-  let obj = channel(5043);
-  let obj2 = channel(5050);
+  const legacyClassComponentStyles = channel(5044).useLegacyClassComponentStyles(closure_18);
+  let obj = channel(5044);
+  let obj2 = channel(5051);
   items = [PermissionStore];
   const items1 = [channel, isFavoritesGuild];
   const stateFromStores = channel(504).useStateFromStores(items, () => {
@@ -62,12 +62,12 @@ function ChannelItem(isFavoritesGuild) {
     }
   }, items1);
   const obj3 = channel(504);
-  const channelIcon = channel(7096).getChannelIcon(channel);
-  const tmpResult = channel(7096);
-  const channelIconComponent = channel(7096).getChannelIconComponent(channel);
-  const tmpResult5 = channel(7096);
-  const tmpResult6 = channel(5050);
-  const isThemeDarkResult = channel(5050).isThemeDark(obj2.useThemeContext().theme);
+  const channelIcon = channel(7097).getChannelIcon(channel);
+  const tmpResult = channel(7097);
+  const channelIconComponent = channel(7097).getChannelIconComponent(channel);
+  const tmpResult5 = channel(7097);
+  const tmpResult6 = channel(5051);
+  const isThemeDarkResult = channel(5051).isThemeDark(obj2.useThemeContext().theme);
   const hex2rgb = channel(1089).hex2rgb;
   const unsafe_rawColors = isFavoritesGuild(575).unsafe_rawColors;
   if (isThemeDarkResult) {
@@ -91,12 +91,12 @@ function ChannelItem(isFavoritesGuild) {
     const obj7 = { style: channelIconStyle, size: "sm" };
     let tmp7Result = closure_16(channelIconComponent, obj7);
   } else {
-    const obj8 = { size: channel(1186).Icon.Sizes.SMALL_20, source: channelIcon, style: channelIconStyle };
-    tmp7Result = closure_16(channel(8088).FormRow.Icon, obj8);
+    const obj8 = { size: channel(1187).Icon.Sizes.SMALL_20, source: channelIcon, style: channelIconStyle };
+    tmp7Result = closure_16(channel(8089).FormRow.Icon, obj8);
   }
   const obj9 = { leading: tmp7Result, style: legacyClassComponentStyles.formRowStyle, label: null, onPress: null, trailing: null, numberOfLines: null };
   const tmpResult7 = channel(1089);
-  obj9.label = channel(5659).computeChannelName(channel, UserStore, RelationshipStore);
+  obj9.label = channel(5660).computeChannelName(channel, UserStore, RelationshipStore);
   let fn;
   if (!sortingEnabled) {
     fn = () => importAll(channel.id);
@@ -107,7 +107,7 @@ function ChannelItem(isFavoritesGuild) {
     tmp7Result2 = null;
     if (sortingEnabled) {
       const obj10 = { source: tmp13(17888), style: actionIconStyle };
-      tmp7Result2 = closure_16(channel(8088).FormRow.Icon, obj10);
+      tmp7Result2 = closure_16(channel(8089).FormRow.Icon, obj10);
     }
   }
   obj9.trailing = tmp7Result2;
@@ -116,15 +116,15 @@ function ChannelItem(isFavoritesGuild) {
     num3 = 1;
   }
   obj9.numberOfLines = num3;
-  obj6.children = closure_16(channel(8088).FormRow, obj9);
+  obj6.children = closure_16(channel(8089).FormRow, obj9);
   obj4.children = closure_16(closure_5, obj6);
   return closure_16(closure_6, obj4);
 }
 function CreateButton(guild) {
   guild = guild.guild;
   let bottom;
-  const legacyClassComponentStyles = guild(5043).useLegacyClassComponentStyles(closure_18);
-  bottom = bottom(1629)().bottom;
+  const legacyClassComponentStyles = guild(5044).useLegacyClassComponentStyles(closure_18);
+  bottom = bottom(1630)().bottom;
   items = [bottom];
   const memo = noop.useMemo(() => ({ bottom: 16 + bottom }), items);
   let tmp5 = null;
@@ -145,21 +145,21 @@ function CreateButton(guild) {
       const intl2 = util.intl;
       obj4.label = intl2.string(util.t.vHCZwr);
       obj4.onPress = function onPress() {
-        bottom(8530).open(constants.GUILD_CATEGORY, user.id, null, null);
+        bottom(8531).open(constants.GUILD_CATEGORY, user.id, null, null);
       };
       items = [obj4, ];
       const obj5 = { label: null, onPress: null };
       const intl3 = util.intl;
       obj5.label = intl3.string(util.t.GK18KJ);
       obj5.onPress = function onPress() {
-        bottom(8530).open(null, user.id, null, null);
+        bottom(8531).open(null, user.id, null, null);
       };
       items[1] = obj5;
       obj2.options = items;
       const result = showSimpleActionSheet.showSimpleActionSheet(obj2);
     };
     obj3.icon = closure_16(tmp(11270).PlusSmallIcon, { color: "white" });
-    obj2.children = closure_16(tmp(5641).Button, obj3);
+    obj2.children = closure_16(tmp(5642).Button, obj3);
     tmp5 = closure_16(closure_5, obj2);
   }
   return tmp5;
@@ -170,7 +170,7 @@ const Constants = fn(1071);
 ({ ChannelTypes: map1, Permissions: closure_14, Fonts, NULL_STRING_CHANNEL_ID: closure_15 } = Constants);
 const jsxProd = fn(21);
 ({ jsx: closure_16, jsxs: closure_17 } = jsxProd);
-const createStyles = fn(5043);
+const createStyles = fn(5044);
 let obj2 = { headerRight: null, containerView: null, categoryText: null, categoryView: null, sortingCategoryView: null, edit: null, row: null, formRowStyle: null, dropHighlight: null, floatingActionButtonContainer: null };
 let obj3 = {};
 let TextStyles = TextStyles_mod;
@@ -265,7 +265,7 @@ Category.prototype["render"] = function render() {
   obj.children = closure_1_16(hasOwnProperty, { children: closure_1_16(Form.FormTitle, obj4) });
   return closure_1_16(timestampProducer, obj);
 };
-Category.contextType = fn(5104).ThemeContext;
+Category.contextType = fn(5105).ThemeContext;
 const PureComponent2 = noop.PureComponent;
 class SectionEditAction extends PureComponent2 {
 }
@@ -278,7 +278,7 @@ SectionEditAction.prototype["render"] = function render() {
   obj.children = closure_1_16(native.LegacyText, obj2);
   return closure_1_16(Pressables.PressableOpacity, obj);
 };
-SectionEditAction.contextType = fn(5104).ThemeContext;
+SectionEditAction.contextType = fn(5105).ThemeContext;
 const PureComponent3 = noop.PureComponent;
 class GuildSettingsModalChannels extends PureComponent3 {
   constructor() {
@@ -659,7 +659,7 @@ prototype["render"] = function render() {
 prototype["handleChannelPress"] = function handleChannelPress(id) {
   ChannelSettingsActionCreators.open(id);
 };
-GuildSettingsModalChannels.contextType = fn(5104).ThemeContext;
+GuildSettingsModalChannels.contextType = fn(5105).ThemeContext;
 const size = fn(2);
 let result = size.fileFinishedImporting("modules/guild_settings/native/GuildSettingsModalChannels.tsx");
 
@@ -682,7 +682,7 @@ export default function GuildSettingsModalChannelsConnected(onDone) {
   const stateFromStores4 = initialize.useStateFromStores(items4, () => GuildSettingsModalChannelsStore.order);
   const items5 = [GuildSettingsModalChannelsStore];
   const stateFromStores5 = initialize.useStateFromStores(items5, () => GuildSettingsModalChannelsStore.sortingType);
-  const tmp8 = contentContainerStyle(1629)();
+  const tmp8 = contentContainerStyle(1630)();
   dependencyMap = tmp8;
   const items6 = [contentContainerStyle, tmp8.bottom, stateFromStores5];
   const memo = noop.useMemo(() => {

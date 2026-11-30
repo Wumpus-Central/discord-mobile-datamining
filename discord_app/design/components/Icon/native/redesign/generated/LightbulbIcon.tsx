@@ -2,7 +2,7 @@
 
 // Module 9780 (LightbulbIcon)
 import nativeDefault from "native" /* 575 */;
-import BaseIconImage from "BaseIconImage" /* 5729 */;
+import BaseIconImage from "BaseIconImage" /* 5730 */;
 import _mod9781 from "module_9781" /* 9781 */;
 import noop from "module_19" /* 19 */;
 

@@ -2,10 +2,10 @@
 
 // Module 11167 (SKUPreview)
 import nativeDefault from "native" /* 575 */;
-import GlobalUtils from "GlobalUtils" /* 1255 */;
-import CollectiblesItemType from "CollectiblesItemType" /* 2113 */;
-import ThemeAwareNitroWishlistingWumpusRive from "ThemeAwareNitroWishlistingWumpusRive" /* 5204 */;
-import useToken from "useToken" /* 5607 */;
+import GlobalUtils from "GlobalUtils" /* 1256 */;
+import CollectiblesItemType from "CollectiblesItemType" /* 2114 */;
+import ThemeAwareNitroWishlistingWumpusRive from "ThemeAwareNitroWishlistingWumpusRive" /* 5205 */;
+import useToken from "useToken" /* 5608 */;
 import AvatarDecorationSampleV2Default from "AvatarDecorationSampleV2" /* 9418 */;
 import useShopProductItems from "useShopProductItems" /* 9432 */;
 import BundleSampleV2Default from "BundleSampleV2" /* 9467 */;
@@ -185,10 +185,10 @@ class PremiumSKUPreview {
   }
 }
 const View = fn(17).View;
-let closure_5 = fn(6315).transformSKUToCollectiblesItem;
+let closure_5 = fn(6316).transformSKUToCollectiblesItem;
 const SKUProductLines = fn(1071).SKUProductLines;
 const jsx = fn(21).jsx;
-const createStyles = fn(5043);
+const createStyles = fn(5044);
 const React5 = createStyles.createStyles((width, height) => {
   const obj = { container: { width: "100%", height: "100%", display: "flex", justifyContent: "center", alignItems: "center" }, scaler: null, bundleContainer: null, socialLayerStorefrontContainer: null, profileFrameContainer: null, premiumRiveContainer: null };
   size = { width: WishlistItemCardBase.DEFAULT_ITEM_SIZE, height: WishlistItemCardBase.DEFAULT_ITEM_SIZE, justifyContent: "center", alignItems: "center", transform: null };

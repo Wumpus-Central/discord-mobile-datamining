@@ -3,8 +3,8 @@
 // Module 15257 (HubLinkNoticeStore)
 import initializeDefault from "initialize" /* 504 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
-import HotspotStore from "hotspot/HotspotStore" /* 7563 */;
-import GuildStore from "GuildStore" /* 4914 */;
+import HotspotStore from "hotspot/HotspotStore" /* 7564 */;
+import GuildStore from "GuildStore" /* 4915 */;
 
 function checkGuildIsHub(id) {
   guild = GuildStore.getGuild(id);

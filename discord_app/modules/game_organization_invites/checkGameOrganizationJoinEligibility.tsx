@@ -3,7 +3,7 @@
 // Module 12334 (checkGameOrganizationJoinEligibility)
 import withGameOrganizationJoinFlowPendingDefault from "withGameOrganizationJoinFlowPending" /* 12336 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
-import SelectedChannelStore from "SelectedChannelStore" /* 4946 */;
+import SelectedChannelStore from "SelectedChannelStore" /* 4947 */;
 import GameOrganizationCharacterEligibilityStore from "GameOrganizationCharacterEligibilityStore" /* 12335 */;
 import GameOrganizationInviteStore from "GameOrganizationInviteStore" /* 11926 */;
 

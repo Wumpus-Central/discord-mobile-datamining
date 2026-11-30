@@ -5,10 +5,10 @@ import LoggerDefault from "Logger" /* 3 */;
 import getSoundsForPackDefault from "getSoundsForPack" /* 10303 */;
 import sound_playback_SoundUtils from "sound_playback/SoundUtils" /* 10304 */;
 import SoundpackStore from "SoundpackStore" /* 10301 */;
-import StreamerModeStore from "StreamerModeStore" /* 5100 */;
+import StreamerModeStore from "StreamerModeStore" /* 5101 */;
 
 require = fn;
-const SoundOutputChannel = fn(6001).SoundOutputChannel;
+const SoundOutputChannel = fn(6002).SoundOutputChannel;
 const logger = new LoggerDefault("SoundUtils");
 const size = fn(2);
 const result = size.fileFinishedImporting("modules/sound_playback/SoundUtils.tsx");

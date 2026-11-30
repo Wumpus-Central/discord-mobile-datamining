@@ -1,10 +1,10 @@
 // === Module 19003: renderChannelContent ===
 
 // Module 19003 (renderChannelContent)
-import Text_Text from "Text/Text" /* 5634 */;
-import isRoleRequiredDefault from "isRoleRequired" /* 7128 */;
-import LockIcon from "LockIcon" /* 7161 */;
-import WarningIcon from "WarningIcon" /* 7942 */;
+import Text_Text from "Text/Text" /* 5635 */;
+import isRoleRequiredDefault from "isRoleRequired" /* 7129 */;
+import LockIcon from "LockIcon" /* 7162 */;
+import WarningIcon from "WarningIcon" /* 7943 */;
 import GuildRoleSubscriptionGatedChannelIconDefault from "GuildRoleSubscriptionGatedChannelIcon" /* 17861 */;
 import getLayoutStylesDefault from "getLayoutStyles" /* 19000 */;
 import ChannelTitleDefault from "ChannelTitle" /* 19004 */;
@@ -150,19 +150,19 @@ function ChannelContent(arg0) {
   return metroImportDefault(View, obj2);
 }
 const View = fn(17).View;
-const SUBTITLE_OPACITY_NORMAL = fn(6123).SUBTITLE_OPACITY_NORMAL;
-const UnreadSetting = fn(6168).UnreadSetting;
+const SUBTITLE_OPACITY_NORMAL = fn(6124).SUBTITLE_OPACITY_NORMAL;
+const UnreadSetting = fn(6169).UnreadSetting;
 const jsxProd = fn(21);
 ({ jsx: metroImportDefault, jsxs: closure_8 } = jsxProd);
-const createStyles = fn(5043);
-let PlatformUtils = fn(1379);
+const createStyles = fn(5044);
+let PlatformUtils = fn(1380);
 let num = -1;
 if (PlatformUtils.isIOS()) {
   num = 2;
 }
 let obj3 = { channelContent: { flex: 1, marginTop: num }, channelContainer: { display: "flex", flexDirection: "row", alignItems: "center", justifyContent: "space-between" }, leftBox: { flexDirection: "column", alignItems: "flex-start", flexShrink: 1 }, rightBox: { flexDirection: "column", alignItems: "flex-end" }, rightContentAbsolute: { position: "absolute", right: 0, top: 0 }, channelTraits: { display: "flex", flexDirection: "row", alignItems: "center" }, channelTraitIcon: null };
 let obj4 = { opacity: SUBTITLE_OPACITY_NORMAL, marginRight: 4, marginTop: null };
-PlatformUtils = fn(1379);
+PlatformUtils = fn(1380);
 let num2 = 0;
 if (PlatformUtils.isAndroid()) {
   num2 = 2;

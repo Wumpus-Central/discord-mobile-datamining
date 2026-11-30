@@ -2,7 +2,7 @@
 
 // Module 17001 (EmojiFaceVomitingIcon)
 import nativeDefault from "native" /* 575 */;
-import BaseIconImage from "BaseIconImage" /* 5729 */;
+import BaseIconImage from "BaseIconImage" /* 5730 */;
 import _mod17002 from "module_17002" /* 17002 */;
 import noop from "module_19" /* 19 */;
 

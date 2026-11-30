@@ -1,14 +1,14 @@
 // === Module 19830: RedesignNewUserManager ===
 
 // Module 19830 (RedesignNewUserManager)
-import NavigationRouteUtils from "NavigationRouteUtils" /* 5219 */;
-import RootNavigationRef from "RootNavigationRef" /* 5220 */;
+import NavigationRouteUtils from "NavigationRouteUtils" /* 5220 */;
+import RootNavigationRef from "RootNavigationRef" /* 5221 */;
 import isFullScreenVerificationModalRequiredDefault from "isFullScreenVerificationModalRequired" /* 19831 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
-import UserRequiredActionStore from "UserRequiredActionStore" /* 4886 */;
-import NewUserStore from "NewUserStore" /* 5848 */;
-import AutomaticLifecycleManager from "AutomaticLifecycleManager" /* 7475 */;
+import UserRequiredActionStore from "UserRequiredActionStore" /* 4887 */;
+import NewUserStore from "NewUserStore" /* 5849 */;
+import AutomaticLifecycleManager from "AutomaticLifecycleManager" /* 7476 */;
 
 require = fn;
 function isBlockedByVerification() {

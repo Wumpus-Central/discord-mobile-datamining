@@ -2,20 +2,20 @@
 
 // Module 20087 (useCommandPermissionSections)
 import applyDefault from "apply" /* 12 */;
-import ApplicationCommandTypes from "ApplicationCommandTypes" /* 5695 */;
-import ApplicationCommandUtils from "ApplicationCommandUtils" /* 8184 */;
+import ApplicationCommandTypes from "ApplicationCommandTypes" /* 5696 */;
+import ApplicationCommandUtils from "ApplicationCommandUtils" /* 8185 */;
 import IntegrationPermissionActionCreatorsAll from "IntegrationPermissionActionCreators" /* 20080 */;
 import CommandPermissionLockout from "CommandPermissionLockout" /* 20088 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
-import GuildMemberStore from "GuildMemberStore" /* 4955 */;
-import GuildStore from "GuildStore" /* 4914 */;
-import PermissionStore from "PermissionStore" /* 4975 */;
+import GuildMemberStore from "GuildMemberStore" /* 4956 */;
+import GuildStore from "GuildStore" /* 4915 */;
+import PermissionStore from "PermissionStore" /* 4976 */;
 import IntegrationPermissionStore from "IntegrationPermissionStore" /* 20077 */;
 
 require = fn;
 const Permissions = fn(1071).Permissions;
-let closure_11 = fn(7073).APPLICATION_COMMAND_PERMISSIONS_LIMIT;
+let closure_11 = fn(7074).APPLICATION_COMMAND_PERMISSIONS_LIMIT;
 const size = fn(2);
 const result = size.fileFinishedImporting("modules/guild_settings/integrations/permission/useCommandPermissionSections.tsx");
 

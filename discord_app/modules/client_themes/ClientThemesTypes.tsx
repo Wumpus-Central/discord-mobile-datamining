@@ -1,10 +1,10 @@
-// === Module 1241: ClientThemesTypes ===
+// === Module 1242: ClientThemesTypes ===
 
-// Module 1241 (ClientThemesTypes)
-import ThemeConstants from "ThemeConstants" /* 1194 */;
-import preloaded_user_settings from "preloaded_user_settings" /* 1195 */;
-import SentryUtilsDefault from "SentryUtils" /* 1242 */;
-import design_shared from "design/shared" /* 5051 */;
+// Module 1242 (ClientThemesTypes)
+import ThemeConstants from "ThemeConstants" /* 1195 */;
+import preloaded_user_settings from "preloaded_user_settings" /* 1196 */;
+import SentryUtilsDefault from "SentryUtils" /* 1243 */;
+import design_shared from "design/shared" /* 5052 */;
 import size from "module_2" /* 2 */;
 
 let closure_3 = ThemeConstants.PROTO_THEME_MAP_WEB_REFRESH;

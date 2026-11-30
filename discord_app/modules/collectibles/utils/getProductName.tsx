@@ -2,8 +2,8 @@
 
 // Module 11266 (getProductName)
 import util from "util" /* 1112 */;
-import CollectiblesItemType from "CollectiblesItemType" /* 2113 */;
-import CollectiblesProductUtils from "CollectiblesProductUtils" /* 6322 */;
+import CollectiblesItemType from "CollectiblesItemType" /* 2114 */;
+import CollectiblesProductUtils from "CollectiblesProductUtils" /* 6323 */;
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/collectibles/utils/getProductName.tsx");

@@ -2,7 +2,7 @@
 
 // Module 17099 (ShowSpoilersSetting)
 import util from "util" /* 1112 */;
-import UserSettings from "UserSettings" /* 4868 */;
+import UserSettings from "UserSettings" /* 4869 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
@@ -14,7 +14,7 @@ const radio = SettingBuilders.createRadio({
     return intl.string(util.t.QgwmVz);
   },
   parent: fn(9556).MobileUserSettings.CHAT,
-  useValue: fn(4868).RenderSpoilers.useSetting,
+  useValue: fn(4869).RenderSpoilers.useSetting,
   onValueChange: function onShowSpoilersChange(arg0) {
     const RenderSpoilers = UserSettings.RenderSpoilers;
     RenderSpoilers.updateSetting(arg0);

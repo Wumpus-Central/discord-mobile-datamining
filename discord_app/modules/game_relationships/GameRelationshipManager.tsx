@@ -2,8 +2,8 @@
 
 // Module 16000 (GameRelationshipManager)
 import DispatcherDefault from "Dispatcher" /* 572 */;
-import GameRelationshipStore from "GameRelationshipStore" /* 8322 */;
-import LifecycleManager from "LifecycleManager" /* 2122 */;
+import GameRelationshipStore from "GameRelationshipStore" /* 8323 */;
+import LifecycleManager from "LifecycleManager" /* 2123 */;
 
 const RelationshipTypes = fn(1071).RelationshipTypes;
 class GameRelationshipManager extends tmp2 {

@@ -2,8 +2,8 @@
 
 // Module 17196 (DeviceInfoSetting)
 import util from "util" /* 1112 */;
-import UserSettings from "UserSettings" /* 4868 */;
-import DeviceUtils from "DeviceUtils" /* 5000 */;
+import UserSettings from "UserSettings" /* 4869 */;
+import DeviceUtils from "DeviceUtils" /* 5001 */;
 import CopyClientInfoSetting from "CopyClientInfoSetting" /* 17195 */;
 import MobilePhoneSettingsIcon from "MobilePhoneSettingsIcon" /* 17197 */;
 import SettingBuilders from "SettingBuilders" /* 11972 */;

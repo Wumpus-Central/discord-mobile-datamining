@@ -1,7 +1,7 @@
-// === Module 8327: FriendSuggestionActionCreators ===
+// === Module 8328: FriendSuggestionActionCreators ===
 
-// Module 8327 (FriendSuggestionActionCreators)
-import HTTPUtils from "HTTPUtils" /* 1285 */;
+// Module 8328 (FriendSuggestionActionCreators)
+import HTTPUtils from "HTTPUtils" /* 1286 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 
 require = fn;

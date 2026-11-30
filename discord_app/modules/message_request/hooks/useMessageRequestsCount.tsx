@@ -2,7 +2,7 @@
 
 // Module 19252 (useMessageRequestsCount)
 import initialize from "initialize" /* 504 */;
-import MessageRequestStore from "MessageRequestStore" /* 6946 */;
+import MessageRequestStore from "MessageRequestStore" /* 6947 */;
 
 require = fn;
 const size = fn(2);

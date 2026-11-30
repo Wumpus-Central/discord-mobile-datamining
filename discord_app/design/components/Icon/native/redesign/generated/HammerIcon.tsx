@@ -2,7 +2,7 @@
 
 // Module 12524 (HammerIcon)
 import nativeDefault from "native" /* 575 */;
-import BaseIconImage from "BaseIconImage" /* 5729 */;
+import BaseIconImage from "BaseIconImage" /* 5730 */;
 import _mod12525 from "module_12525" /* 12525 */;
 import noop from "module_19" /* 19 */;
 

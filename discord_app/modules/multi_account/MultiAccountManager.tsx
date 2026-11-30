@@ -2,13 +2,13 @@
 
 // Module 19812 (MultiAccountManager)
 import DispatcherDefault from "Dispatcher" /* 572 */;
-import transitionToChannel from "transitionToChannel" /* 6126 */;
+import transitionToChannel from "transitionToChannel" /* 6127 */;
 import GatewaySocket from "GatewaySocket" /* 15113 */;
-import ChannelStore from "ChannelStore" /* 4892 */;
-import UserStore from "UserStore" /* 1387 */;
+import ChannelStore from "ChannelStore" /* 4893 */;
+import UserStore from "UserStore" /* 1388 */;
 import MultiAccountStore from "MultiAccountStore" /* 13394 */;
 import MultiAccountSwitchStore from "MultiAccountSwitchStore" /* 15112 */;
-import AutomaticLifecycleManager from "AutomaticLifecycleManager" /* 7475 */;
+import AutomaticLifecycleManager from "AutomaticLifecycleManager" /* 7476 */;
 
 require = fn;
 class MultiAccountManager extends tmp2 {

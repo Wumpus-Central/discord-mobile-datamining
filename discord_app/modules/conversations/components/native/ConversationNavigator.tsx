@@ -2,7 +2,7 @@
 
 // Module 9047 (ConversationNavigator)
 import nativeDefault from "native" /* 575 */;
-import RootNavigationRef from "RootNavigationRef" /* 5220 */;
+import RootNavigationRef from "RootNavigationRef" /* 5221 */;
 import ConversationsActionCreators from "ConversationsActionCreators" /* 9041 */;
 import useSelectedConversationDefault from "useSelectedConversation" /* 9058 */;
 import _slicedToArray from "module_32" /* 32 */;

@@ -2,7 +2,7 @@
 
 // Module 11744 (ChatArrowRightIcon)
 import nativeDefault from "native" /* 575 */;
-import BaseIconImage from "BaseIconImage" /* 5729 */;
+import BaseIconImage from "BaseIconImage" /* 5730 */;
 import _mod11745 from "module_11745" /* 11745 */;
 import noop from "module_19" /* 19 */;
 

@@ -1,8 +1,8 @@
 // === Module 12393: ExperimentEmbed ===
 
 // Module 12393 (ExperimentEmbed)
-import ExperimentEmbedUtils from "ExperimentEmbedUtils" /* 5767 */;
-import ExperimentDevToolsUtils from "ExperimentDevToolsUtils" /* 5770 */;
+import ExperimentEmbedUtils from "ExperimentEmbedUtils" /* 5768 */;
+import ExperimentDevToolsUtils from "ExperimentDevToolsUtils" /* 5771 */;
 import renderer_EmbedUtils from "renderer/EmbedUtils" /* 8822 */;
 import useCodedLinksExperimentEmbeds from "useCodedLinksExperimentEmbeds" /* 11985 */;
 import useLegacyExperiments from "useLegacyExperiments" /* 11986 */;
@@ -69,8 +69,8 @@ function ExperimentOverrideActionSheet(override) {
   return jsx(id(memo[19]).BottomSheet, { header: jsx(id(memo[20]).BottomSheetTitleHeader, { title: experiment.title, subtitle: id }), children: jsx(id(memo[21]).ExperimentDetails, { experiment, override: override.override, id, options: memo1, onCopyLink: callback }) });
 }
 const Image = fn(17).Image;
-const ExperimentEmbedType = fn(5661).ExperimentEmbedType;
-const InviteTypes = fn(5776).InviteTypes;
+const ExperimentEmbedType = fn(5662).ExperimentEmbedType;
+const InviteTypes = fn(5777).InviteTypes;
 const jsx = fn(21).jsx;
 const size = fn(2);
 let result = size.fileFinishedImporting("modules/messages/native/renderer/row_data/embeds/coded_links/ExperimentEmbed.tsx");

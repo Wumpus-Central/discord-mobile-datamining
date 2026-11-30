@@ -1,7 +1,7 @@
 // === Module 12847: CheckpointCharacterDataBinding ===
 
 // Module 12847 (CheckpointCharacterDataBinding)
-import CheckpointNavigation from "CheckpointNavigation" /* 6767 */;
+import CheckpointNavigation from "CheckpointNavigation" /* 6768 */;
 import CheckpointCharacterTextureUtils from "CheckpointCharacterTextureUtils" /* 12681 */;
 import CheckpointCharacterRiveTraits from "CheckpointCharacterRiveTraits" /* 12848 */;
 import size from "module_2" /* 2 */;

@@ -3,7 +3,7 @@
 // Module 12662 (useIsChangingCustomizationRoute)
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
-import AccessibilityStore from "AccessibilityStore" /* 5044 */;
+import AccessibilityStore from "AccessibilityStore" /* 5045 */;
 
 const require = fn;
 let closure_5 = fn(12640).CHECKPOINT_CHARACTER_STAGE_FADE;
@@ -18,9 +18,9 @@ export default function useIsChangingCustomizationRoute(stepName) {
   [first1] = noop.useState(false);
   dependencyMap = tmp8;
   if (stepName !== first) {
-    const result = tmp(6767).isCheckpointCustomizationRoute(first);
-    const tmpResult = tmp(6767);
-    const result1 = tmp(6767).isCheckpointCustomizationRoute(stepName);
+    const result = tmp(6768).isCheckpointCustomizationRoute(first);
+    const tmpResult = tmp(6768);
+    const result1 = tmp(6768).isCheckpointCustomizationRoute(stepName);
     tmp4[1](stepName);
     let tmp12 = !stateFromStores;
     if (!stateFromStores) {
@@ -30,7 +30,7 @@ export default function useIsChangingCustomizationRoute(stepName) {
       tmp12 = result1;
     }
     tmp8(tmp12);
-    const tmpResult2 = tmp(6767);
+    const tmpResult2 = tmp(6768);
   }
   const items1 = [first1, stepName];
   const effect = noop.useEffect(() => {

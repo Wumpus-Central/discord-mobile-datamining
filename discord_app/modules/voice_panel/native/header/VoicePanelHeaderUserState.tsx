@@ -2,15 +2,15 @@
 
 // Module 19496 (VoicePanelHeaderUserState)
 import nativeDefault from "native" /* 575 */;
-import NativeViewDefault from "NativeView" /* 7055 */;
-import native from "native" /* 8490 */;
-import VoiceStateIcons from "VoiceStateIcons" /* 8649 */;
+import NativeViewDefault from "NativeView" /* 7056 */;
+import native from "native" /* 8491 */;
+import VoiceStateIcons from "VoiceStateIcons" /* 8650 */;
 import VoicePanelStateContextDefault from "VoicePanelStateContext" /* 11791 */;
 import useStableParticipant from "useStableParticipant" /* 19495 */;
 import useVoicePanelCardUserStateIcons from "useVoicePanelCardUserStateIcons" /* 19497 */;
 import noop from "module_19" /* 19 */;
-import ChannelRTCStore from "ChannelRTCStore" /* 6933 */;
-import module_1654 from "module_1654" /* 1654 */;
+import ChannelRTCStore from "ChannelRTCStore" /* 6934 */;
+import module_1655 from "module_1655" /* 1655 */;
 
 const require = globalThis.__r;
 const useStableParticipantDefault = useStableParticipant;
@@ -67,9 +67,9 @@ function useVoicePanelHeaderUserStateIcons(participant, guildId, userIcons) {
   const tmp4Result = tmp4(type, id, guildId);
 }
 const jsx = fn(21).jsx;
-let closure_6 = module_1654.createAnimatedComponent(fn(8490).BackgroundBlurView);
+let closure_6 = module_1655.createAnimatedComponent(fn(8491).BackgroundBlurView);
 let closure_7 = { duration: 100 };
-const createStyles = fn(5043);
+const createStyles = fn(5044);
 let obj = { container: null, iconContainer: null, floatingIconWrapper: null, floatingIcon: null, leftMargin: null };
 const rect = { position: "absolute", top: 0, left: 0, borderRadius: nativeDefault.radii.round, padding: 6 };
 obj.container = rect;
@@ -100,7 +100,7 @@ export default noop.memo(function VoicePanelHeaderUserState(isHeaderHidden) {
     return id;
   });
   const tmp4 = useVoicePanelHeaderUserStateIcons(useStableParticipantDefault(stateFromStores, channelId, guildId), guildId);
-  require("module_1654");
+  require("module_1655");
   const items1 = [closure_10, require("timing/timing").withTiming, isHeaderHidden.isHeaderHidden, closure_7];
   _require = undefined;
   importDefault = undefined;

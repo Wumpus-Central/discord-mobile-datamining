@@ -12,12 +12,12 @@ import FramePanelHeaderDefault from "FramePanelHeader" /* 19456 */;
 import PlayableFrameImpressionTrackerDefault from "PlayableFrameImpressionTracker" /* 19458 */;
 import PlayableFrameBannerDefault from "PlayableFrameBanner" /* 19459 */;
 import noop from "module_19" /* 19 */;
-import FramesStore from "FramesStore" /* 6936 */;
+import FramesStore from "FramesStore" /* 6937 */;
 
 require = fn;
-const FramesConstants = fn(6937);
+const FramesConstants = fn(6938);
 ({ asLaunched: hasOwnProperty, FrameLayoutModes: closure_6 } = FramesConstants);
-const ActivityPanelModes = fn(5669).ActivityPanelModes;
+const ActivityPanelModes = fn(5670).ActivityPanelModes;
 const jsxProd = fn(21);
 ({ jsx: closure_8, jsxs: closure_9 } = jsxProd);
 const size = fn(2);

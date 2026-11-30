@@ -1,10 +1,10 @@
-// === Module 7889: ExpressiveGradient ===
+// === Module 7890: ExpressiveGradient ===
 
-// Module 7889 (ExpressiveGradient)
+// Module 7890 (ExpressiveGradient)
 import nativeDefault from "native" /* 575 */;
 import _modDef671 from "module_671" /* 671 */;
-import LinearGradientDefault from "LinearGradient" /* 5598 */;
-import useToken from "useToken" /* 5607 */;
+import LinearGradientDefault from "LinearGradient" /* 5599 */;
+import useToken from "useToken" /* 5608 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;

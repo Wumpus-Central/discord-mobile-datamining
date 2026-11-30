@@ -1,11 +1,11 @@
 // === Module 8871: MediaModal ===
 
 // Module 8871 (MediaModal)
-import PlatformUtils from "PlatformUtils" /* 1379 */;
-import asyncRequireImpl from "asyncRequireImpl" /* 2120 */;
-import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5257 */;
-import HapticUtils from "HapticUtils" /* 5259 */;
-import haptics_HapticFeedbackTypesDefault from "haptics/HapticFeedbackTypes" /* 5260 */;
+import PlatformUtils from "PlatformUtils" /* 1380 */;
+import asyncRequireImpl from "asyncRequireImpl" /* 2121 */;
+import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5258 */;
+import HapticUtils from "HapticUtils" /* 5260 */;
+import haptics_HapticFeedbackTypesDefault from "haptics/HapticFeedbackTypes" /* 5261 */;
 import MediaSourceUtil from "MediaSourceUtil" /* 8811 */;
 import MediaModalPortal from "MediaModalPortal" /* 8851 */;
 import MediaModalTiktok from "MediaModalTiktok" /* 8878 */;
@@ -18,7 +18,7 @@ import MediaModalVideoDefault from "MediaModalVideo" /* 14157 */;
 import MediaModalImageDefault from "MediaModalImage" /* 14161 */;
 import noop from "module_19" /* 19 */;
 import AppFreezeStore from "AppFreezeStore" /* 8872 */;
-import AppStateStore from "AppStateStore" /* 2119 */;
+import AppStateStore from "AppStateStore" /* 2120 */;
 
 const MediaModalPortalDefault = MediaModalPortal;
 const MediaModalTiktokDefault = MediaModalTiktok;

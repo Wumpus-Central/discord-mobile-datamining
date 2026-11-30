@@ -1,7 +1,7 @@
 // === Module 9147: PremiumOfferReminderExperiment ===
 
 // Module 9147 (PremiumOfferReminderExperiment)
-import ApexExperiment from "ApexExperiment" /* 1451 */;
+import ApexExperiment from "ApexExperiment" /* 1452 */;
 import size from "module_2" /* 2 */;
 
 const obj = { name: "2026-02-premium-offer-reminder-xp", kind: "user", defaultConfig: { enabled: false }, variations: null };

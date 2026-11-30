@@ -2,8 +2,8 @@
 
 // Module 15905 (invites)
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
-import EmbeddedActivitiesStore from "EmbeddedActivitiesStore" /* 4891 */;
-import ChannelStore from "ChannelStore" /* 4892 */;
+import EmbeddedActivitiesStore from "EmbeddedActivitiesStore" /* 4892 */;
+import ChannelStore from "ChannelStore" /* 4893 */;
 
 const require = fn;
 const InstantInviteSources = fn(1071).InstantInviteSources;
@@ -13,8 +13,8 @@ let obj = {};
 const CONTEXT_MENU_ICON_NAMES = fn(15881);
 let obj3 = { scope: null, handler: null };
 let obj4 = {};
-const items = [fn(5781).OAuth2Scopes.DM_CHANNELS_MESSAGES_WRITE, fn(5781).OAuth2Scopes.ACTIVITIES_INVITES_WRITE];
-obj4[fn(5797).RPC_SCOPE_CONFIG.ANY] = items;
+const items = [fn(5782).OAuth2Scopes.DM_CHANNELS_MESSAGES_WRITE, fn(5782).OAuth2Scopes.ACTIVITIES_INVITES_WRITE];
+obj4[fn(5798).RPC_SCOPE_CONFIG.ANY] = items;
 obj3.scope = obj4;
 obj3.handler = function handler(arg0) {
   ({ socket: require, args } = arg0);
@@ -47,13 +47,13 @@ obj3.handler = function handler(arg0) {
             const id = application.application.id;
             if (null == id) {
               const obj4 = { errorCode: constants2.INVALID_COMMAND };
-              const rPCError = new tmp3(7645).RPCError(obj4, "No application.");
+              const rPCError = new tmp3(7646).RPCError(obj4, "No application.");
               throw rPCError;
             } else {
               connectedActivityLocation = connectedActivityLocation.getConnectedActivityLocation();
               if (null == connectedActivityLocation) {
                 const obj7 = { errorCode: constants2.NO_ELIGIBLE_ACTIVITY };
-                const rPCError1 = new tmp3(7645).RPCError(obj7, "No eligible activity for application. Ensure an activity was set using setActivity.");
+                const rPCError1 = new tmp3(7646).RPCError(obj7, "No eligible activity for application. Ensure an activity was set using setActivity.");
                 throw rPCError1;
               } else {
                 const kind = connectedActivityLocation.kind;
@@ -62,18 +62,18 @@ obj3.handler = function handler(arg0) {
                     if (tmp3(10108).EmbeddedActivityLocationKind.PRIVATE_CHANNEL !== kind) {
                       if (tmp3(10108).EmbeddedActivityLocationKind.PRIVATE_CHANNEL_MESSAGE !== kind) {
                         const obj8 = { errorCode: constants2.NO_ELIGIBLE_ACTIVITY };
-                        const rPCError2 = new tmp3(7645).RPCError(obj8, "Unsupported activity location");
+                        const rPCError2 = new tmp3(7646).RPCError(obj8, "Unsupported activity location");
                         throw rPCError2;
                       }
                     }
                     channel = channel.getChannel(connectedActivityLocation.channel_id);
                     if (null == channel) {
                       const obj9 = { errorCode: constants2.INVALID_CHANNEL };
-                      const rPCError3 = new tmp3(7645).RPCError(obj9, "Invalid channel");
+                      const rPCError3 = new tmp3(7646).RPCError(obj9, "Invalid channel");
                       throw rPCError3;
                     } else if (channel.type === tmp3(1092).ChannelTypes.DM) {
                       const obj10 = { errorCode: constants2.INVALID_CHANNEL };
-                      const rPCError4 = new tmp3(7645).RPCError(obj10, "Cannot send invite to a DM");
+                      const rPCError4 = new tmp3(7646).RPCError(obj10, "Cannot send invite to a DM");
                       throw rPCError4;
                     }
                   }
@@ -94,7 +94,7 @@ obj3.handler = function handler(arg0) {
         } else if (1 === tmp7) {
           c2 = 0;
           const obj14 = { errorCode: constants2.UNKNOWN_ERROR };
-          const rPCError5 = new tmp3(7645).RPCError(obj14, "Failed to invite user");
+          const rPCError5 = new tmp3(7646).RPCError(obj14, "Failed to invite user");
           throw rPCError5;
         } else if (arg0 === 1) {
           connectedActivityLocation = 3;

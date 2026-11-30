@@ -1,7 +1,7 @@
 // === Module 15573: VideoCaptureDeviceNoReuse ===
 
 // Module 15573 (VideoCaptureDeviceNoReuse)
-import ApexExperiment from "ApexExperiment" /* 1451 */;
+import ApexExperiment from "ApexExperiment" /* 1452 */;
 import size from "module_2" /* 2 */;
 
 const obj = { name: "2026-03-video-capture-device-no-reuse", kind: "user", defaultConfig: { overrideDeviceReuse: false }, variations: null };

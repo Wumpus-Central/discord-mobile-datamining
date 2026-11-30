@@ -1,23 +1,23 @@
-// === Module 7573: getGuildTransitionRoute ===
+// === Module 7574: getGuildTransitionRoute ===
 
-// Module 7573 (getGuildTransitionRoute)
-import FavoritesUtils from "FavoritesUtils" /* 4917 */;
-import OnboardingHomeUtils from "OnboardingHomeUtils" /* 7580 */;
-import SlayerStorefrontUtils from "SlayerStorefrontUtils" /* 7588 */;
-import ConjureUtils from "ConjureUtils" /* 7602 */;
-import ConjureServerProjectRouteStore from "ConjureServerProjectRouteStore" /* 7574 */;
-import FavoriteStore from "FavoriteStore" /* 4895 */;
-import GuildOnboardingStore from "GuildOnboardingStore" /* 7451 */;
-import ChannelStore from "ChannelStore" /* 4892 */;
-import GuildChannelStore from "GuildChannelStore" /* 4973 */;
-import GuildStore from "GuildStore" /* 4914 */;
-import SelectedChannelStore from "SelectedChannelStore" /* 4946 */;
-import PrivateChannelSortStore from "PrivateChannelSortStore" /* 7578 */;
+// Module 7574 (getGuildTransitionRoute)
+import FavoritesUtils from "FavoritesUtils" /* 4918 */;
+import OnboardingHomeUtils from "OnboardingHomeUtils" /* 7581 */;
+import SlayerStorefrontUtils from "SlayerStorefrontUtils" /* 7589 */;
+import ConjureUtils from "ConjureUtils" /* 7603 */;
+import ConjureServerProjectRouteStore from "ConjureServerProjectRouteStore" /* 7575 */;
+import FavoriteStore from "FavoriteStore" /* 4896 */;
+import GuildOnboardingStore from "GuildOnboardingStore" /* 7452 */;
+import ChannelStore from "ChannelStore" /* 4893 */;
+import GuildChannelStore from "GuildChannelStore" /* 4974 */;
+import GuildStore from "GuildStore" /* 4915 */;
+import SelectedChannelStore from "SelectedChannelStore" /* 4947 */;
+import PrivateChannelSortStore from "PrivateChannelSortStore" /* 7579 */;
 
 require = fn;
 const Constants = fn(1071);
 ({ ME: closure_10, WATERWHEELS: closure_11 } = Constants);
-const StaticChannelRoute = fn(4899).StaticChannelRoute;
+const StaticChannelRoute = fn(4900).StaticChannelRoute;
 const CONJURE_PROJECT = StaticChannelRoute.CONJURE_PROJECT;
 const size = fn(2);
 const result = size.fileFinishedImporting("modules/routing/getGuildTransitionRoute.tsx");

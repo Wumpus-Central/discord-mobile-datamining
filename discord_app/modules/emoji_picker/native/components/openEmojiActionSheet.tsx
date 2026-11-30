@@ -1,8 +1,8 @@
 // === Module 9755: openEmojiActionSheet ===
 
 // Module 9755 (openEmojiActionSheet)
-import EmojiConstants from "EmojiConstants" /* 1390 */;
-import AvatarUtilsDefault from "AvatarUtils" /* 1413 */;
+import EmojiConstants from "EmojiConstants" /* 1391 */;
+import AvatarUtilsDefault from "AvatarUtils" /* 1414 */;
 import showEmojiActionSheetDefault from "showEmojiActionSheet" /* 9756 */;
 import size from "module_2" /* 2 */;
 

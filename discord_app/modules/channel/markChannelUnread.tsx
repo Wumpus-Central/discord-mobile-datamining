@@ -2,12 +2,12 @@
 
 // Module 10761 (markChannelUnread)
 import markUnreadDefault from "markUnread" /* 10762 */;
-import ReadStateStore from "ReadStateStore" /* 6932 */;
+import ReadStateStore from "ReadStateStore" /* 6933 */;
 
 const require = globalThis.__r;
 
 const require = fn;
-const ReadState = fn(6932).ReadState;
+const ReadState = fn(6933).ReadState;
 const size = fn(2);
 const result = size.fileFinishedImporting("modules/channel/markChannelUnread.tsx");
 

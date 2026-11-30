@@ -3,25 +3,25 @@
 // Module 20149 (GuildSettingsModalVanityURL)
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1112 */;
-import Text_Text from "Text/Text" /* 5634 */;
-import FastImageDefault from "FastImage" /* 5730 */;
-import TextInput from "TextInput" /* 7274 */;
-import HeaderActionButton from "HeaderActionButton" /* 7751 */;
+import Text_Text from "Text/Text" /* 5635 */;
+import FastImageDefault from "FastImage" /* 5731 */;
+import TextInput from "TextInput" /* 7275 */;
+import HeaderActionButton from "HeaderActionButton" /* 7752 */;
 import getInviteURLDefault from "getInviteURL" /* 10441 */;
 import GuildSettingsVanityURLUtils from "GuildSettingsVanityURLUtils" /* 19930 */;
 import ChangeVanityURLActionCreatorsDefault from "ChangeVanityURLActionCreators" /* 20151 */;
 import _modDef20152 from "module_20152" /* 20152 */;
 import noop from "module_19" /* 19 */;
 import ChangeVanityURLModalStore from "ChangeVanityURLModalStore" /* 20150 */;
-import GuildStore from "GuildStore" /* 4914 */;
-import GuildSettingsStore from "GuildSettingsStore" /* 8575 */;
+import GuildStore from "GuildStore" /* 4915 */;
+import GuildSettingsStore from "GuildSettingsStore" /* 8576 */;
 
 require = fn;
 const View = fn(17).View;
 const GuildFeatures = fn(1071).GuildFeatures;
 const jsxProd = fn(21);
 ({ jsx: closure_8, jsxs: closure_9, Fragment: closure_10 } = jsxProd);
-const createStyles = fn(5043);
+const createStyles = fn(5044);
 let obj2 = { wrapper: { flex: 1, justifyContent: "space-between", paddingTop: nativeDefault.space.PX_32 }, section: null, hints: null, center: null, image: null };
 let obj3 = { flex: 1, justifyContent: "space-between", paddingTop: nativeDefault.space.PX_32 };
 obj2.section = { paddingHorizontal: nativeDefault.space.PX_12 };
@@ -92,8 +92,8 @@ prototype["updateNavigator"] = function updateNavigator(submitting, isEditing) {
     if (submitting) {
       let fn = () => null;
     } else if (isEditing) {
-      fn = self(7191).getHeaderConditionalBackButton(this.handleCancel);
-      let obj = self(7191);
+      fn = self(7192).getHeaderConditionalBackButton(this.handleCancel);
+      let obj = self(7192);
     }
     let obj2 = { headerLeft: fn, headerRight: null };
     if (submitting) {
@@ -203,8 +203,8 @@ export default function ConnectedGuildSettingsModalVanityURL(guildId) {
   guildId = guildId.guildId;
   const tmp = closure_11();
   const tmp2 = guildId;
-  const navigation = guildId(1501).useNavigation();
-  const obj = guildId(1501);
+  const navigation = guildId(1502).useNavigation();
+  const obj = guildId(1502);
   items = [GuildStore];
   const stateFromStores = guildId(504).useStateFromStores(items, () => GuildStore.getGuild(guildId));
   const obj2 = guildId(504);
@@ -220,7 +220,7 @@ export default function ConnectedGuildSettingsModalVanityURL(guildId) {
   if (null != stateFromStores) {
     const obj5 = { children: null };
     const obj6 = { guild: stateFromStores, vanityURLCode: stateFromStores1, submitting: tmp8, errorDetails: tmp9, navigation, styles: tmp, contentContainerStyle: guildId.contentContainerStyle };
-    const items3 = [closure_8(GuildSettingsModalVanityURL, obj6), closure_8(tmp2(5617).NavScrim, {})];
+    const items3 = [closure_8(GuildSettingsModalVanityURL, obj6), closure_8(tmp2(5618).NavScrim, {})];
     obj5.children = items3;
     tmp10 = closure_9(closure_10, obj5);
   }

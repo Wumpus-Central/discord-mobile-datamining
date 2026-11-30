@@ -2,16 +2,16 @@
 
 // Module 18023 (WaterwheelsDiscoverPanel)
 import nativeDefault from "native" /* 575 */;
-import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5257 */;
+import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5258 */;
 import WaterwheelsCardTypes from "WaterwheelsCardTypes" /* 8933 */;
 import WaterwheelsDiscoverCardDefault from "WaterwheelsDiscoverCard" /* 18042 */;
 import WaterwheelsDiscoverNavigation from "WaterwheelsDiscoverNavigation" /* 18050 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
-import ApexExperimentStore from "ApexExperimentStore" /* 1246 */;
+import ApexExperimentStore from "ApexExperimentStore" /* 1247 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
-import UserStore from "UserStore" /* 1387 */;
+import UserStore from "UserStore" /* 1388 */;
 
 require = fn;
 function keyExtractor(key) {
@@ -189,7 +189,7 @@ function WaterwheelsDiscoverFeed(enabled) {
       const obj3 = { key: text, content: null };
       const obj5 = { guildId: null, guildName: null, footerAction: null };
       ({ guildId: obj4.guildId, name: obj4.guildName } = guildId);
-      const obj2 = closure_0(5257);
+      const obj2 = closure_0(5258);
       const obj8 = {
         server: guildId,
         variant: "primary",
@@ -238,12 +238,12 @@ function WaterwheelsDiscoverFeed(enabled) {
     ({ contentContainer: obj8.contentContainerStyle, scrollIndicator: obj8.scrollIndicatorInsets } = memo2);
     obj7.viewabilityConfigCallbackPairs = viewabilityConfigCallbackPairs;
     const intl = tmp2(1112).intl;
-    obj7.accessibilityLabel = intl.string(tmp9(2655)["EZRv/H"]);
+    obj7.accessibilityLabel = intl.string(tmp9(2656)["EZRv/H"]);
     let loadId = snapshot.loadId;
     if (loadId == null) {
       loadId = WaterwheelsDiscoverPanel;
     }
-    obj6.children = closure_10(tmp2(7482).FlashList, obj7, loadId);
+    obj6.children = closure_10(tmp2(7483).FlashList, obj7, loadId);
   }
   return closure_10(trackAction, obj6);
 }
@@ -252,7 +252,7 @@ const jsxProd = fn(21);
 ({ jsx: closure_10, jsxs: closure_11 } = jsxProd);
 const WaterwheelsDiscoverPanel = "WaterwheelsDiscoverPanel";
 let c13 = 0;
-const createStyles = fn(5043);
+const createStyles = fn(5044);
 let obj2 = { content: { flex: 1 }, feed: { flex: 1 }, separator: { height: 1, backgroundColor: nativeDefault.colors.BORDER_SUBTLE } };
 let closure_14 = createStyles.createStyles(obj2);
 const size = fn(2);

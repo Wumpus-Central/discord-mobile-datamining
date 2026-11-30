@@ -3,10 +3,10 @@
 // Module 12359 (GameOrganizationBenefitsCarousel)
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1112 */;
-import useWindowDimensionsDefault from "useWindowDimensions" /* 1495 */;
-import Text_Text from "Text/Text" /* 5634 */;
-import Stack_Stack from "Stack/Stack" /* 6115 */;
-import Card from "Card" /* 6145 */;
+import useWindowDimensionsDefault from "useWindowDimensions" /* 1496 */;
+import Text_Text from "Text/Text" /* 5635 */;
+import Stack_Stack from "Stack/Stack" /* 6116 */;
+import Card from "Card" /* 6146 */;
 import GameOrganizationBenefits from "GameOrganizationBenefits" /* 12360 */;
 import GameOrganizationBenefitIllustrations from "GameOrganizationBenefitIllustrations" /* 12361 */;
 import _slicedToArray from "module_32" /* 32 */;
@@ -102,7 +102,7 @@ function BenefitsCarousel(cardWidth) {
       tmp10Result = null;
       if (tmp7[0] > tmp6) {
         const obj3 = { containerStyle: tmp2.pagination, numberOfItems: tmp13(12360).GAME_ORGANIZATION_BENEFITS.length, currentIndex: tmp4 };
-        tmp10Result = closure_6(tmp13(1186).CarouselPagination, obj3);
+        tmp10Result = closure_6(tmp13(1187).CarouselPagination, obj3);
       }
     }
   }
@@ -114,7 +114,7 @@ const jsxProd = fn(21);
 ({ jsx: closure_6, jsxs: metroImportDefault } = jsxProd);
 const PX_16 = nativeDefault.space.PX_16;
 const PX_12 = nativeDefault.space.PX_12;
-const createStyles = fn(5043);
+const createStyles = fn(5044);
 let closure_10 = createStyles.createStyles((width) => {
   const obj = { carouselContainer: { marginHorizontal: -PX_16 }, carousel: { alignItems: "stretch" }, carouselContent: { paddingHorizontal: PX_16 }, card: { padding: nativeDefault.space.PX_16, width, backgroundColor: nativeDefault.colors.BACKGROUND_MOD_MUTED }, cardSpacing: { marginRight: PX_12 }, pagination: { paddingBottom: 0 } };
   return obj;

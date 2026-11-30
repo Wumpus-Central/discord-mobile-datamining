@@ -3,7 +3,7 @@
 // Module 14894 (useShouldShowMutualInfo)
 import initialize from "initialize" /* 504 */;
 import useIsUserProfileObfuscatedDefault from "useIsUserProfileObfuscated" /* 14895 */;
-import UserStore from "UserStore" /* 1387 */;
+import UserStore from "UserStore" /* 1388 */;
 
 require = fn;
 const size = fn(2);

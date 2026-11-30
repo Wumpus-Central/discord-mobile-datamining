@@ -3,8 +3,8 @@
 // Module 17676 (ChooseAccount)
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1112 */;
-import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1256 */;
-import actions_AlertActionCreatorsDefault from "actions/AlertActionCreators" /* 6047 */;
+import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1257 */;
+import actions_AlertActionCreatorsDefault from "actions/AlertActionCreators" /* 6048 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import noop from "module_19" /* 19 */;
 
@@ -19,7 +19,7 @@ Constants = fn(1071);
 ({ AnalyticEvents: closure_9, AuthStates: closure_10 } = Constants);
 const jsxProd = fn(21);
 ({ jsx: closure_11, jsxs: closure_12 } = jsxProd);
-const createStyles = fn(5043);
+const createStyles = fn(5044);
 let obj2 = { container: { backgroundColor: nativeDefault.colors.BACKGROUND_BASE_LOW, borderRadius: nativeDefault.radii.sm, paddingTop: nativeDefault.space.PX_16, margin: nativeDefault.space.PX_16 }, mainCard: null, addAccountLabel: null };
 let obj3 = { backgroundColor: nativeDefault.colors.BACKGROUND_BASE_LOW, borderRadius: nativeDefault.radii.sm, paddingTop: nativeDefault.space.PX_16, margin: nativeDefault.space.PX_16 };
 obj2.mainCard = { marginVertical: nativeDefault.space.PX_16, borderRadius: nativeDefault.radii.sm, flexDirection: "column", alignItems: "stretch", alignSelf: "stretch", display: "flex" };
@@ -74,14 +74,14 @@ export default function ChooseAccount() {
             obj5.body = intl(intl2, obj6);
             intl = closure_0(1112).intl;
             obj5.confirmText = intl.string(closure_0(1112).t.N86XcP);
-            obj5.confirmColor = closure_0(1186).ButtonColors.RED;
+            obj5.confirmColor = closure_0(1187).ButtonColors.RED;
             intl2 = closure_0(1112).intl;
             string = intl2.string;
             obj5.cancelText = string(closure_0(1112).t["ETE/oC"]);
-            obj5 = tmp2(6047).confirm(obj5);
+            obj5 = tmp2(6048).confirm(obj5);
             dependencyMap = 1;
             c4 = 1;
-            const obj8 = tmp2(6047);
+            const obj8 = tmp2(6048);
           }
         } else if (arg0 === 1) {
           c4 = 3;
@@ -92,8 +92,8 @@ export default function ChooseAccount() {
           return obj7;
         } else {
           if (value) {
-            tmp2(5257).hideActionSheet();
-            const obj = tmp2(5257);
+            tmp2(5258).hideActionSheet();
+            const obj = tmp2(5258);
             tmp5(13397).removeAccount(closure_129_0.id);
             const obj2 = tmp5(13397);
           }
@@ -118,7 +118,7 @@ export default function ChooseAccount() {
   let intl2 = require("util").intl;
   obj4.children = intl2.string(require("util").t["0M5fN7"]);
   obj3.subHeader = closure_11(require("Text/Text").Text, obj4);
-  obj3.background = closure_11(multiAccountUsers(7040), {});
+  obj3.background = closure_11(multiAccountUsers(7041), {});
   obj3.contentStyle = tmp.container;
   let obj5 = { style: tmp.mainCard, children: null };
   items = [
@@ -128,8 +128,8 @@ export default function ChooseAccount() {
         onPressUser() {
           if (user.tokenStatus === constants.INVALID) {
             user.push(constants4.LOGIN);
-            multiAccountUsers(1256).track(constants3.LOGIN_VIEWED, { source: "choose_account_user_invalid" });
-            const obj2 = multiAccountUsers(1256);
+            multiAccountUsers(1257).track(constants3.LOGIN_VIEWED, { source: "choose_account_user_invalid" });
+            const obj2 = multiAccountUsers(1257);
           } else {
             closure_1_2(13397).switchAccount(tmp.id, undefined, constants2.CHOOSE_ACCOUNT);
             const obj = closure_1_2(13397);
@@ -141,8 +141,8 @@ export default function ChooseAccount() {
       let obj2 = {
         accessibilityRole: "button",
         onPress() {
-          multiAccountUsers(5257).hideActionSheet();
-          let obj = multiAccountUsers(5257);
+          multiAccountUsers(5258).hideActionSheet();
+          let obj = multiAccountUsers(5258);
           const obj3 = { key: "RemoveAccount", options: null, hasIcons: false };
           const obj4 = { label: null, onPress: null };
           const intl = user(1112).intl;
@@ -150,8 +150,8 @@ export default function ChooseAccount() {
           obj4.onPress = function onPress() {
             if (closure_0.tokenStatus === constants.INVALID) {
               closure_0.push(constants4.LOGIN);
-              closure_1_1(1256).track(constants3.LOGIN_VIEWED, { source: "choose_account_user_invalid" });
-              const obj2 = closure_1_1(1256);
+              closure_1_1(1257).track(constants3.LOGIN_VIEWED, { source: "choose_account_user_invalid" });
+              const obj2 = closure_1_1(1257);
             } else {
               closure_1_2(13397).switchAccount(tmp.id, undefined, constants2.CHOOSE_ACCOUNT);
               const obj = closure_1_2(13397);
@@ -176,19 +176,19 @@ export default function ChooseAccount() {
           };
           items[1] = obj5;
           obj3.options = items;
-          const result = user(7543).showSimpleActionSheet(obj3);
+          const result = user(7544).showSimpleActionSheet(obj3);
         },
         children: null
       };
       const tmp = multiAccountUsers(17678);
-      obj2.children = closure_1_11(user(1186).Icon, { size: user(1186).Icon.Sizes.SMALL_20, source: multiAccountUsers(8626), disableColor: true });
-      obj.trailing = closure_1_11(user(6152).PressableOpacity, obj2);
+      obj2.children = closure_1_11(user(1187).Icon, { size: user(1187).Icon.Sizes.SMALL_20, source: multiAccountUsers(8627), disableColor: true });
+      obj.trailing = closure_1_11(user(6153).PressableOpacity, obj2);
       return closure_1_11(tmp, obj, user.id);
     }),
 
   ];
   let obj6 = { leading: null, label: null, labelStyle: null, onPress: null };
-  const tmp2 = multiAccountUsers(7330);
+  const tmp2 = multiAccountUsers(7331);
   obj6.leading = closure_11(require("Form").FormRow.Icon, { themedColor: multiAccountUsers(575).colors.TEXT_LINK, size: require("native").Icon.Sizes.SMALL_20, source: multiAccountUsers(17679) });
   let intl3 = require("util").intl;
   obj6.label = intl3.string(require("util").t.bPP34Q);

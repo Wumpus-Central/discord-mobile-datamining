@@ -1,9 +1,9 @@
 // === Module 16812: useIsQuestDockModeActiveOrExiting ===
 
 // Module 16812 (useIsQuestDockModeActiveOrExiting)
-import _mod1654 from "module_1654" /* 1654 */;
-import spring_spring from "spring/spring" /* 5644 */;
-import useStateFromSharedValueDefault from "useStateFromSharedValue" /* 8620 */;
+import _mod1655 from "module_1655" /* 1655 */;
+import spring_spring from "spring/spring" /* 5645 */;
+import useStateFromSharedValueDefault from "useStateFromSharedValue" /* 8621 */;
 import QuestDockGestureContext from "QuestDockGestureContext" /* 16696 */;
 import noop from "module_19" /* 19 */;
 
@@ -17,8 +17,8 @@ let result = size.fileFinishedImporting("modules/quests/native/QuestDock/useIsQu
 
 export default function useIsQuestDockModeActiveOrExiting(arg0) {
   const activeQuestDockMode = noop.useContext(QuestDockGestureContext.QuestDockGestureContext).activeQuestDockMode;
-  const sharedValue = _mod1654.useSharedValue(activeQuestDockMode.get() === arg0);
-  const sharedValue1 = _mod1654.useSharedValue(0);
+  const sharedValue = _mod1655.useSharedValue(activeQuestDockMode.get() === arg0);
+  const sharedValue1 = _mod1655.useSharedValue(0);
   items = [closure_5, activeQuestDockMode, arg0];
   [tmp5, tmp6, tmp7] = items;
   function useIsQuestDockModeActiveOrExitingTsx1() {
@@ -75,6 +75,6 @@ export default function useIsQuestDockModeActiveOrExiting(arg0) {
   useIsQuestDockModeActiveOrExitingTsx3.__closure = items3;
   useIsQuestDockModeActiveOrExitingTsx3.__workletHash = 14421846937413;
   useIsQuestDockModeActiveOrExitingTsx3.__initData = tmp8;
-  const animatedReaction = _mod1654.useAnimatedReaction(useIsQuestDockModeActiveOrExitingTsx1, useIsQuestDockModeActiveOrExitingTsx3);
+  const animatedReaction = _mod1655.useAnimatedReaction(useIsQuestDockModeActiveOrExitingTsx1, useIsQuestDockModeActiveOrExitingTsx3);
   return useStateFromSharedValueDefault(sharedValue);
 };

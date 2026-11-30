@@ -8,7 +8,7 @@ import useCommunicationDisabledCountdownCleanup from "useCommunicationDisabledCo
 import noop from "module_19" /* 19 */;
 
 require = fn;
-const link = fn(4957).GUILD_COMMUNICATION_DISABLED_RESOURCE_LINK;
+const link = fn(4958).GUILD_COMMUNICATION_DISABLED_RESOURCE_LINK;
 const jsx = fn(21).jsx;
 const size = fn(2);
 const result = size.fileFinishedImporting("modules/chat_input/native/guard/ChatInputGuardGuildCommunicationDisabled.tsx");

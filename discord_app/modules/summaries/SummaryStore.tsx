@@ -10,14 +10,14 @@ import sortByMatchScore from "sortByMatchScore" /* 8948 */;
 import ChannelSummariesExperiment from "ChannelSummariesExperiment" /* 11808 */;
 import Summary from "Summary" /* 11809 */;
 import _slicedToArray from "module_32" /* 32 */;
-import ExperimentStore from "ExperimentStore" /* 5660 */;
+import ExperimentStore from "ExperimentStore" /* 5661 */;
 import QuickSwitcherStore from "QuickSwitcherStore" /* 8947 */;
-import ChannelStore from "ChannelStore" /* 4892 */;
-import GuildStore from "GuildStore" /* 4914 */;
-import ReadStateStore from "ReadStateStore" /* 6932 */;
-import SelectedChannelStore from "SelectedChannelStore" /* 4946 */;
-import UserGuildSettingsStore from "UserGuildSettingsStore" /* 6167 */;
-import UserStore from "UserStore" /* 1387 */;
+import ChannelStore from "ChannelStore" /* 4893 */;
+import GuildStore from "GuildStore" /* 4915 */;
+import ReadStateStore from "ReadStateStore" /* 6933 */;
+import SelectedChannelStore from "SelectedChannelStore" /* 4947 */;
+import UserGuildSettingsStore from "UserGuildSettingsStore" /* 6168 */;
+import UserStore from "UserStore" /* 1388 */;
 
 require = fn;
 function handleQuickSwitcherUpdate() {

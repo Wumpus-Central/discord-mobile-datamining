@@ -2,8 +2,8 @@
 
 // Module 19859 (ParentalConsentManager)
 import Constants from "Constants" /* 1071 */;
-import AppStoreAgeSignalReport from "AppStoreAgeSignalReport" /* 8062 */;
-import AutomaticLifecycleManager from "AutomaticLifecycleManager" /* 7475 */;
+import AppStoreAgeSignalReport from "AppStoreAgeSignalReport" /* 8063 */;
+import AutomaticLifecycleManager from "AutomaticLifecycleManager" /* 7476 */;
 import size from "module_2" /* 2 */;
 
 const AppStates = Constants.AppStates;
@@ -15,12 +15,12 @@ class ParentalConsentManager extends tmp2 {
       CONNECTION_OPEN_SUPPLEMENTAL() {
             const result = applyArgumentsResult(19860).isAppStoreConsentReinstatementEnabledForSession();
             const obj = applyArgumentsResult(19860);
-            const result1 = applyArgumentsResult(8062).beginAppStoreAgeSignalReport(result);
-            const obj2 = applyArgumentsResult(8062);
+            const result1 = applyArgumentsResult(8063).beginAppStoreAgeSignalReport(result);
+            const obj2 = applyArgumentsResult(8063);
             const result2 = applyArgumentsResult(19860).beginAppStoreConsentReinstatement();
           },
       POST_CONNECTION_OPEN() {
-            return applyArgumentsResult(8062).startPendingAppStoreAgeSignalReport();
+            return applyArgumentsResult(8063).startPendingAppStoreAgeSignalReport();
           },
       APP_STATE_UPDATE(arg0) {
             return applyArgumentsResult.handleAppStateUpdate(arg0);

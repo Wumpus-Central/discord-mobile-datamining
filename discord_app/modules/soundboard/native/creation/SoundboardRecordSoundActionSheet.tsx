@@ -4,17 +4,17 @@
 import applyDefault from "apply" /* 12 */;
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1112 */;
-import Text_Text from "Text/Text" /* 5634 */;
-import components_Button_Button from "components/Button/Button" /* 5641 */;
-import ActionSheet from "ActionSheet" /* 7546 */;
-import utils_TimeUtils from "utils/TimeUtils" /* 8155 */;
-import useAccessibilityPressDefault from "useAccessibilityPress" /* 8565 */;
+import Text_Text from "Text/Text" /* 5635 */;
+import components_Button_Button from "components/Button/Button" /* 5642 */;
+import ActionSheet from "ActionSheet" /* 7547 */;
+import utils_TimeUtils from "utils/TimeUtils" /* 8156 */;
+import useAccessibilityPressDefault from "useAccessibilityPress" /* 8566 */;
 import SoundboardRecordingWaveformDefault from "SoundboardRecordingWaveform" /* 20047 */;
 import showSoundboardSoundEditModalDefault from "showSoundboardSoundEditModal" /* 20048 */;
 import _slicedToArray from "module_32" /* 32 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import noop from "module_19" /* 19 */;
-import MediaEngineStore from "MediaEngineStore" /* 2132 */;
+import MediaEngineStore from "MediaEngineStore" /* 2133 */;
 
 require = fn;
 function getRecordedLevels(arg0) {
@@ -115,12 +115,12 @@ function stopSoundboardRecording(arg0, items, arg2) {
   });
 }
 const View = fn(17).View;
-const NativePermissionTypes = fn(7872).NativePermissionTypes;
+const NativePermissionTypes = fn(7873).NativePermissionTypes;
 const VoiceMessageConstants = fn(12968);
 ({ VOICE_RECORDING_MAX_DB: closure_9, VOICE_RECORDING_MIN_DURATION_MILLIS: closure_10, WAVEFORM_WAVE_MAX_VALUE: closure_11 } = VoiceMessageConstants);
 const jsxProd = fn(21);
 ({ jsx: closure_12, jsxs: map1 } = jsxProd);
-const createStyles = fn(5043);
+const createStyles = fn(5044);
 let obj2 = { container: { padding: nativeDefault.space.PX_16, alignItems: "center" }, title: null, waveform: null, elapsed: null, button: null, nextButton: null };
 let obj3 = { padding: nativeDefault.space.PX_16, alignItems: "center" };
 obj2.title = { marginBottom: nativeDefault.space.PX_16 };
@@ -337,7 +337,7 @@ export default function SoundboardRecordSoundActionSheet(arg0) {
                   ref3.current = true;
                   c3 = 1;
                   c4 = 1;
-                  const obj5 = { value: tmp3(7873).requestPermission(ref.AUDIO), done: false };
+                  const obj5 = { value: tmp3(7874).requestPermission(ref.AUDIO), done: false };
                   return obj5;
                 }
               }
@@ -399,7 +399,7 @@ export default function SoundboardRecordSoundActionSheet(arg0) {
             closure_129_8.current = null;
             closure_129_2(false);
             closure_129_5(closure_129_13.current);
-            const result = guildId(5724).showVoiceRecordingFailed();
+            const result = guildId(5725).showVoiceRecordingFailed();
             c4 = 3;
             const obj9 = { value: undefined, done: true };
             return obj9;
@@ -458,7 +458,7 @@ export default function SoundboardRecordSoundActionSheet(arg0) {
       items = [];
       c1 = false;
       mediaEngine = mediaEngine.getMediaEngine();
-      mediaEngine.removeListener(guildId(5868).MediaEngineEvent.VoiceActivity, callback);
+      mediaEngine.removeListener(guildId(5869).MediaEngineEvent.VoiceActivity, callback);
       closure_2 = guildId(13221).generateBase64EncodedWaveform(items);
       new Promise((arg0) => {
         closure_0 = arg0;

@@ -5,9 +5,9 @@ import initializeDefault from "initialize" /* 504 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import SearchUtils from "SearchUtils" /* 13302 */;
 import SearchQueryTagManagerDefault from "SearchQueryTagManager" /* 13310 */;
-import ChannelStore from "ChannelStore" /* 4892 */;
-import RelationshipStore from "RelationshipStore" /* 4985 */;
-import UserStore from "UserStore" /* 1387 */;
+import ChannelStore from "ChannelStore" /* 4893 */;
+import RelationshipStore from "RelationshipStore" /* 4986 */;
+import UserStore from "UserStore" /* 1388 */;
 
 require = fn;
 const SearchConstants = fn(9020);
@@ -173,8 +173,8 @@ const prototype = function SearchQueryStateManager(type) {
   } else {
     let channelName;
     if (null != channel) {
-      channelName = obj(5659).computeChannelName(channel, UserStore, RelationshipStore);
-      const obj2 = obj(5659);
+      channelName = obj(5660).computeChannelName(channel, UserStore, RelationshipStore);
+      const obj2 = obj(5660);
     }
     if (null == channelName) {
       let items1 = [];
@@ -193,7 +193,7 @@ const prototype = function SearchQueryStateManager(type) {
   }
 }.prototype;
 const map = new Map();
-const FunctionUtils = fn(2161);
+const FunctionUtils = fn(2162);
 let closure_13 = FunctionUtils.cachedFunction((arg0) => new prototype(arg0));
 const Store = initializeDefault.Store;
 class NativeSearchQueryStore extends Store {

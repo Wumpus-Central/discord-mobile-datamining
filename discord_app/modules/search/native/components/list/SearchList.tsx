@@ -2,8 +2,8 @@
 
 // Module 18988 (SearchList)
 import util from "util" /* 1112 */;
-import useSafeAreaInsetsDefault from "useSafeAreaInsets" /* 1629 */;
-import _mod7482 from "module_7482" /* 7482 */;
+import useSafeAreaInsetsDefault from "useSafeAreaInsets" /* 1630 */;
+import _mod7483 from "module_7483" /* 7483 */;
 import SuggestedSearchRowDefault from "SuggestedSearchRow" /* 18973 */;
 import pages_ErrorScreenDefault from "pages/ErrorScreen" /* 18975 */;
 import MediaGridPlaceholderDefault from "MediaGridPlaceholder" /* 18985 */;
@@ -206,7 +206,7 @@ const SearchConstants = fn(9020);
 ({ SearchHistoryItemTypes: closure_6, SearchListItemTypes: metroImportDefault } = SearchConstants);
 const jsxProd = fn(21);
 ({ jsx: closure_8, jsxs: closure_9 } = jsxProd);
-const createStyles = fn(5043);
+const createStyles = fn(5044);
 let closure_10 = createStyles.createStyles({ container: { flex: 1 } });
 const size = fn(2);
 const result = size.fileFinishedImporting("modules/search/native/components/list/SearchList.tsx");
@@ -271,7 +271,7 @@ export default noop.memo(function SearchList(arg0) {
   obj4.ItemSeparatorComponent = ItemSeparatorComponent;
   obj4.numColumns = numColumns;
   obj4.viewabilityConfigCallbackPairs = viewabilityConfigCallbackPairs;
-  items1[1] = React5(_mod7482.AnimatedFlashList, obj4);
+  items1[1] = React5(_mod7483.AnimatedFlashList, obj4);
   obj.children = items1;
   return React6(React4, obj);
 });

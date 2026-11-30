@@ -1,7 +1,7 @@
 // === Module 12677: CheckpointCharacterStageLayer ===
 
 // Module 12677 (CheckpointCharacterStageLayer)
-import usePrevious from "usePrevious" /* 6831 */;
+import usePrevious from "usePrevious" /* 6832 */;
 import CheckpointFadeLayerDefault from "CheckpointFadeLayer" /* 12678 */;
 import CheckpointCharacterStageDefault from "CheckpointCharacterStage" /* 12680 */;
 import _slicedToArray from "module_32" /* 32 */;

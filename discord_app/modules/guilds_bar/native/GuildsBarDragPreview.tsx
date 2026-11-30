@@ -2,9 +2,9 @@
 
 // Module 18162 (GuildsBarDragPreview)
 import nativeDefault from "native" /* 575 */;
-import _modDef1654 from "module_1654" /* 1654 */;
-import _mod4958 from "module_4958" /* 4958 */;
-import native from "native" /* 5104 */;
+import _modDef1655 from "module_1655" /* 1655 */;
+import _mod4959 from "module_4959" /* 4959 */;
+import native from "native" /* 5105 */;
 import noop from "module_19" /* 19 */;
 import GuildsBarDnDStore from "GuildsBarDnDStore" /* 18089 */;
 
@@ -39,8 +39,8 @@ function PreviewItem(overState) {
   GuildsBarDragPreviewTsx1.__closure = items1;
   GuildsBarDragPreviewTsx1.__workletHash = 1882650321947;
   GuildsBarDragPreviewTsx1.__initData = tmp5;
-  const derivedValue = require("module_1654").useDerivedValue(GuildsBarDragPreviewTsx1);
-  const obj2 = require("module_1654");
+  const derivedValue = require("module_1655").useDerivedValue(GuildsBarDragPreviewTsx1);
+  const obj2 = require("module_1655");
   const items2 = [closure_12, scrollPosition, windowSize, listInsets, dragRegion, draggedHeight];
   _require = undefined;
   importDefault = undefined;
@@ -72,9 +72,9 @@ function PreviewItem(overState) {
   GuildsBarDragPreviewTsx2.__closure = items3;
   GuildsBarDragPreviewTsx2.__workletHash = 14975465511473;
   GuildsBarDragPreviewTsx2.__initData = tmp10;
-  const derivedValue1 = require("module_1654").useDerivedValue(GuildsBarDragPreviewTsx2);
-  const tmp2Result = require("module_1654");
-  const items4 = [closure_14, dropPosition, scrollPosition, gestureState, draggedHeight, derivedValue, derivedValue1, windowSize, require("spring/spring").withSpring, c10, closure_13, require("module_1707").scheduleOnRN, dropComplete];
+  const derivedValue1 = require("module_1655").useDerivedValue(GuildsBarDragPreviewTsx2);
+  const tmp2Result = require("module_1655");
+  const items4 = [closure_14, dropPosition, scrollPosition, gestureState, draggedHeight, derivedValue, derivedValue1, windowSize, require("spring/spring").withSpring, c10, closure_13, require("module_1708").scheduleOnRN, dropComplete];
   _require = undefined;
   importDefault = undefined;
   dependencyMap = undefined;
@@ -163,11 +163,11 @@ function PreviewItem(overState) {
   GuildsBarDragPreviewTsx4.__workletHash = 1941615705344;
   GuildsBarDragPreviewTsx4.__initData = tmp17;
   const items6 = [overState, overNode];
-  const animatedStyle = require("module_1654").useAnimatedStyle(GuildsBarDragPreviewTsx4);
+  const animatedStyle = require("module_1655").useAnimatedStyle(GuildsBarDragPreviewTsx4);
   const memo = noop.useMemo(() => {
     if ("convert-after" === c1) {
       if (null != c0) {
-        const element = { type: GuildsNodeType.FOLDER, id: -1, parentId: "formatToPlainString", name: "t", color: "assign", expanded: "isArray", children: "AnalyticEvents" };
+        const element = { type: GuildsNodeType.FOLDER, id: -1, parentId: "formatToPlainString", name: "t", color: "assign", expanded: 18939905, children: 25105217 };
         items = [tmp2];
         element.children = items;
         return element;
@@ -190,7 +190,7 @@ function PreviewItem(overState) {
   obj4.items = items8;
   obj4.getItemKey = getItemPreviewKey;
   obj3.children = jsx(require("native").TransitionGroup, obj4);
-  return jsx(_modDef1654.View, obj3);
+  return jsx(_modDef1655.View, obj3);
 }
 function getItemPreviewKey(id) {
   return "" + id.id;
@@ -211,14 +211,14 @@ function AnimatedItemPreview(cleanUp) {
   if (transitionState === require("native").TransitionStates.ENTERED) {
     num = 0;
   }
-  const sharedValue = require("module_1654").useSharedValue(num);
+  const sharedValue = require("module_1655").useSharedValue(num);
   importDefault = sharedValue;
   if (isHomeDrawerEnabled) {
     isHomeDrawerEnabled = !tmp9;
   }
-  let obj3 = require("module_1654");
+  let obj3 = require("module_1655");
   const tmp8 = GuildsNodeType;
-  items = [closure_19, node.type === GuildsNodeType.FOLDER, sharedValue, require("spring/spring").withSpring, closure_10, closure_18, transitionState, require("native").TransitionStates, require("module_1707").scheduleOnRN, cleanUp.cleanUp];
+  items = [closure_19, node.type === GuildsNodeType.FOLDER, sharedValue, require("spring/spring").withSpring, closure_10, closure_18, transitionState, require("native").TransitionStates, require("module_1708").scheduleOnRN, cleanUp.cleanUp];
   _require = undefined;
   importDefault = undefined;
   dependencyMap = undefined;
@@ -339,7 +339,7 @@ function AnimatedItemPreview(cleanUp) {
   GuildsBarDragPreviewTsx6.__closure = items1;
   GuildsBarDragPreviewTsx6.__workletHash = 9452285169812;
   GuildsBarDragPreviewTsx6.__initData = tmp10;
-  const animatedStyle = require("module_1654").useAnimatedStyle(GuildsBarDragPreviewTsx6);
+  const animatedStyle = require("module_1655").useAnimatedStyle(GuildsBarDragPreviewTsx6);
   const effect = noop.useEffect(() => {
     let num = 1;
     if (c0 === native.TransitionStates.YEETED) {
@@ -364,21 +364,21 @@ function AnimatedItemPreview(cleanUp) {
     let obj6 = { guildId: node.id, isDragPreview: true, hideExpandedChildren: null };
     let tmp25 = !isHomeDrawerEnabled;
     if (isHomeDrawerEnabled) {
-      tmp25 = transitionState === tmp2(5104).TransitionStates.YEETED;
+      tmp25 = transitionState === tmp2(5105).TransitionStates.YEETED;
     }
     obj6.hideExpandedChildren = tmp25;
     tmp22Result = tmp22(tmp4(18117), obj6);
     const tmp4Result = tmp4(18117);
   }
   obj4.children = tmp22Result;
-  return jsx(_modDef1654.View, obj4);
+  return jsx(_modDef1655.View, obj4);
 }
-let GuildsNodeType = fn(6164).GuildsNodeType;
+let GuildsNodeType = fn(6165).GuildsNodeType;
 const GUILD_ITEM_INSET_LEFT = fn(18086).GUILD_ITEM_INSET_LEFT;
 let jsx = fn(21).jsx;
-let createStyles = fn(5043);
+let createStyles = fn(5044);
 let closure_8 = createStyles.createStyles({ dragPreview: { position: "absolute", left: 0 }, animatedPreviewStyle: { position: "absolute" }, dragPreviewHome: { right: 0 } });
-createStyles = fn(5043);
+createStyles = fn(5044);
 let closure_9 = createStyles.createStyles((arg0) => {
   const obj = { animatedPreviewStyleHome: null };
   const rect = { left: 0, right: 0, transformOrigin: null };
@@ -422,7 +422,7 @@ export default noop.memo(function GuildsBarDragPreview() {
       if (null != dragSpecs) {
         if (null != overSpecs) {
           state = overSpecs.state;
-          const obj = { draggedNode: null, draggedHeight: null, overState: null, overNode: null, dropPosition: "Button", gestureState: true, scrollPosition: "/assets/design/components/Icon/native/redesign/generated/images", dragRegion: 24, windowSize: 24, dropComplete: null, listInsets: "36842ff43e56d815a37333dfec1ce713" };
+          const obj = { draggedNode: null, draggedHeight: null, overState: null, overNode: null, dropPosition: "Button", gestureState: true, scrollPosition: "/assets/design/components/Icon/native/redesign/generated/images", dragRegion: 24, windowSize: 24, dropComplete: null, listInsets: "38e1b93a52067f9cce24c90cbb1af007" };
           ({ node: obj.draggedNode, itemSize: obj.draggedHeight } = dragSpecs);
           obj.overState = state;
           let node;
@@ -441,7 +441,7 @@ export default noop.memo(function GuildsBarDragPreview() {
       }
       return null;
     }
-  }, _mod4958.shallow);
+  }, _mod4959.shallow);
   let tmp2 = null;
   if (null != tmp) {
     let obj = {};

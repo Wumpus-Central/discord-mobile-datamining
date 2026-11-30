@@ -3,14 +3,14 @@
 // Module 10778 (CloudUploader)
 import LoggerDefault from "Logger" /* 3 */;
 import applyDefault from "apply" /* 12 */;
-import UploadPlatform from "UploadPlatform" /* 8127 */;
+import UploadPlatform from "UploadPlatform" /* 8128 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import UploaderBase from "UploaderBase" /* 10779 */;
 
 require = fn;
 const Constants = fn(1071);
 ({ AbortCodes: closure_4, NOOP: hasOwnProperty } = Constants);
-const FileUploadErrorTypes = fn(5048).FileUploadErrorTypes;
+const FileUploadErrorTypes = fn(5049).FileUploadErrorTypes;
 let closure_7 = new LoggerDefault("CloudUploader(Native).tsx");
 class CloudUploader extends tmp4 {
   constructor() {
@@ -195,7 +195,7 @@ prototype["uploadFiles"] = function uploadFiles(guildId) {
           closure_131_0._file.totalPreCompressionSize = closure_130_4;
           closure_131_0._file.currentSize = closure_130_4;
           if (!closure_130_3) {
-            uploadTarget = _self(8158).getUploadTarget(closure_130_5.item.target);
+            uploadTarget = _self(8159).getUploadTarget(closure_130_5.item.target);
             if (closure_130_6 > uploadTarget.getMaxFileSize(closure_130_5.channelId)) {
               const obj6 = { code: tmp63.ENTITY_TOO_LARGE, reason: null };
               let obj7 = { type: constants.PRECOMPRESSION_INDIVIDUAL_FILE_TOO_LARGE };
@@ -219,7 +219,7 @@ prototype["uploadFiles"] = function uploadFiles(guildId) {
               const obj14 = { value: closure_130_2, done: true };
               return obj14;
             }
-            let obj = _self(8158);
+            let obj = _self(8159);
           }
           c5 = 1;
           if (_self === undefined) {
@@ -411,7 +411,7 @@ prototype["observeCompressionProgress"] = function observeCompressionProgress(fi
     }
   });
   let mediaEventSubscriptions = this.mediaEventSubscriptions;
-  let result = mediaEventSubscriptions.set(this._file.id, self(1443).onCompressionProgress((uri) => {
+  let result = mediaEventSubscriptions.set(this._file.id, self(1444).onCompressionProgress((uri) => {
     uri = uri.uri;
     const uploadItems = self.uploadItems;
     if (uploadItems.has(uri)) {

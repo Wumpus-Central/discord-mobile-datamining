@@ -1,8 +1,8 @@
-// === Module 8145: ImageConversionDecision ===
+// === Module 8146: ImageConversionDecision ===
 
-// Module 8145 (ImageConversionDecision)
-import PlatformUtils from "PlatformUtils" /* 1379 */;
-import IosImageTypesManagerDefault from "IosImageTypesManager" /* 8146 */;
+// Module 8146 (ImageConversionDecision)
+import PlatformUtils from "PlatformUtils" /* 1380 */;
+import IosImageTypesManagerDefault from "IosImageTypesManager" /* 8147 */;
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/media_uploads/native/ImageConversionDecision.tsx");

@@ -3,13 +3,13 @@
 // Module 17668 (Auth)
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1112 */;
-import utils_PlatformUtils from "utils/PlatformUtils" /* 1359 */;
-import KeyboardChatScrollView from "KeyboardChatScrollView" /* 1643 */;
-import BackgroundImageDefault from "BackgroundImage" /* 7042 */;
-import useWideAuthViewDefault from "useWideAuthView" /* 7308 */;
-import WideAuthScrollContext from "WideAuthScrollContext" /* 7331 */;
-import Navigator from "Navigator" /* 7355 */;
-import StackNavigator from "StackNavigator" /* 7358 */;
+import utils_PlatformUtils from "utils/PlatformUtils" /* 1360 */;
+import KeyboardChatScrollView from "KeyboardChatScrollView" /* 1644 */;
+import BackgroundImageDefault from "BackgroundImage" /* 7043 */;
+import useWideAuthViewDefault from "useWideAuthView" /* 7309 */;
+import WideAuthScrollContext from "WideAuthScrollContext" /* 7332 */;
+import Navigator from "Navigator" /* 7356 */;
+import StackNavigator from "StackNavigator" /* 7359 */;
 import RegistrationHandoff from "RegistrationHandoff" /* 17669 */;
 import useShouldShowChooseAccountDefault from "useShouldShowChooseAccount" /* 17675 */;
 import RegistrationUtils from "RegistrationUtils" /* 17680 */;
@@ -72,7 +72,7 @@ function NavigatorWithCaptchaHook() {
     if (tmp9 === AuthStates.WELCOME) {
       tmp18Result = null;
       if (tmp7) {
-        tmp18Result = closure_9(tmp4(7040), {});
+        tmp18Result = closure_9(tmp4(7041), {});
       }
     }
   }
@@ -198,13 +198,13 @@ const screens = Object.fromEntries(RegistrationStepsUtils.map((item) => {
   return items;
 }));
 let num = 540;
-if (fn(7315).hasWebAuthn) {
+if (fn(7316).hasWebAuthn) {
   num = 600;
 }
 let obj = {};
 obj[AuthStates.LOGIN] = num;
 obj[AuthStates.MFA] = 600;
-const createStyles = fn(5043);
+const createStyles = fn(5044);
 let obj3 = { transparent: { backgroundColor: "transparent" }, cardContainer: { flex: 1, position: "relative", backgroundColor: "transparent" }, wideOuterContainer: { flex: 1, justifyContent: "center" }, wideCard: null, wideHeaderFlat: null, wideHeader: null };
 let size = { backgroundColor: "transparent", borderRadius: nativeDefault.radii.lg, maxWidth: 600, alignSelf: "center", width: "100%", maxHeight: "90%", overflow: "hidden", height: 520 };
 obj3.wideCard = size;
@@ -224,7 +224,7 @@ export default noop.memo(function Auth() {
     AuthManagerDefault.initialize();
     return () => closure_1_1(dependencyMap[25]).terminate();
   }, []);
-  const layoutEffect = noop.useLayoutEffect(() => closure_0(8250).trackAppUIViewed(), []);
+  const layoutEffect = noop.useLayoutEffect(() => closure_0(8251).trackAppUIViewed(), []);
   useOrientationLockDefault();
   closure_0 = noop.useRef(undefined);
   return closure_9(context.Provider, { value: noop.useMemo(() => RegistrationUtils.getTrackRegTransition(closure_0), []), children: closure_9(NavigatorWithCaptchaHook, {}) });

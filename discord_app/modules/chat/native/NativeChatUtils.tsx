@@ -1,8 +1,8 @@
 // === Module 12018: NativeChatUtils ===
 
 // Module 12018 (NativeChatUtils)
-import SentryUtilsDefault from "SentryUtils" /* 1242 */;
-import PlatformUtils from "PlatformUtils" /* 1379 */;
+import SentryUtilsDefault from "SentryUtils" /* 1243 */;
+import PlatformUtils from "PlatformUtils" /* 1380 */;
 import ChatNativeComponent from "ChatNativeComponent" /* 12019 */;
 import ChatChangesetUpdateTracker from "ChatChangesetUpdateTracker" /* 12020 */;
 import NativeChatModuleDefault from "NativeChatModule" /* 12021 */;

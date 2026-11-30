@@ -2,8 +2,8 @@
 
 // Module 15901 (resolveGameForProfile)
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
-import ApplicationStore from "ApplicationStore" /* 2165 */;
-import GameStore from "GameStore" /* 2141 */;
+import ApplicationStore from "ApplicationStore" /* 2166 */;
+import GameStore from "GameStore" /* 2142 */;
 
 const require = fn;
 let closure_6 = async function _resolveGameForProfile(arg0) {

@@ -4,15 +4,15 @@
 import apply from "apply" /* 12 */;
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1112 */;
-import native from "native" /* 1186 */;
-import AvatarUtilsDefault from "AvatarUtils" /* 1413 */;
-import asyncRequireImpl from "asyncRequireImpl" /* 2120 */;
-import Text_Text from "Text/Text" /* 5634 */;
-import isForwardMessageDefault from "isForwardMessage" /* 5657 */;
-import transitionToChannel from "transitionToChannel" /* 6126 */;
-import ModalActionCreatorsDefault from "ModalActionCreators" /* 6130 */;
-import GuildIcon from "GuildIcon" /* 7052 */;
-import EmojiDefault from "Emoji" /* 7488 */;
+import native from "native" /* 1187 */;
+import AvatarUtilsDefault from "AvatarUtils" /* 1414 */;
+import asyncRequireImpl from "asyncRequireImpl" /* 2121 */;
+import Text_Text from "Text/Text" /* 5635 */;
+import isForwardMessageDefault from "isForwardMessage" /* 5658 */;
+import transitionToChannel from "transitionToChannel" /* 6127 */;
+import ModalActionCreatorsDefault from "ModalActionCreators" /* 6131 */;
+import GuildIcon from "GuildIcon" /* 7053 */;
+import EmojiDefault from "Emoji" /* 7489 */;
 import GroupDMAvatarDefault from "GroupDMAvatar" /* 9617 */;
 import InAppNotificationUtils from "InAppNotificationUtils" /* 10628 */;
 import InAppNotificationActionCreatorsDefault from "InAppNotificationActionCreators" /* 10630 */;
@@ -21,7 +21,7 @@ import ChannelRowPreview from "ChannelRowPreview" /* 10640 */;
 import usePreviewableMedia from "usePreviewableMedia" /* 10660 */;
 import ForumPostReactionButton from "ForumPostReactionButton" /* 10737 */;
 import noop from "module_19" /* 19 */;
-import AccessibilityStore from "AccessibilityStore" /* 5044 */;
+import AccessibilityStore from "AccessibilityStore" /* 5045 */;
 
 const GuildIconDefault = GuildIcon;
 
@@ -67,7 +67,7 @@ function ReactionNotificationBodyWrapper(arg0) {
   dependencyMap = tmp3;
   const tmp4 = closure_13();
   noop = tmp4;
-  const AnimateEmoji = message(4868).AnimateEmoji;
+  const AnimateEmoji = message(4869).AnimateEmoji;
   const setting = AnimateEmoji.useSetting();
   const previewableMedia = message(10660).usePreviewableMedia(message);
   items = [setting, reaction, , , ];
@@ -271,16 +271,16 @@ const Constants = fn(1071);
 const Fonts = fn(1082).Fonts;
 const jsxProd = fn(21);
 ({ jsx: closure_10, Fragment: closure_11, jsxs: closure_12 } = jsxProd);
-const createStyles = fn(5043);
+const createStyles = fn(5044);
 let obj2 = { newContainerRoleDot: { paddingRight: 4, paddingTop: 0 }, container: { flexDirection: "column" }, textEmoji: { fontSize: 12 }, imageEmoji: null, italic: null, guildIcon: null };
-let PlatformUtils = fn(1359);
+let PlatformUtils = fn(1360);
 let tmp5;
 if (!PlatformUtils.isIOS()) {
   let items = [{ translateY: 2 }];
   tmp5 = items;
 }
 obj2.imageEmoji = { height: 16, width: 16, transform: tmp5 };
-PlatformUtils = fn(1359);
+PlatformUtils = fn(1360);
 obj2.italic = { fontStyle: "italic", fontFamily: PlatformUtils.isIOS() ? Fonts.PRIMARY_NORMAL_ITALIC : Fonts.PRIMARY_MEDIUM_ITALIC };
 let obj5 = { fontStyle: "italic", fontFamily: PlatformUtils.isIOS() ? Fonts.PRIMARY_NORMAL_ITALIC : Fonts.PRIMARY_MEDIUM_ITALIC };
 obj2.guildIcon = { borderRadius: nativeDefault.radii.sm };

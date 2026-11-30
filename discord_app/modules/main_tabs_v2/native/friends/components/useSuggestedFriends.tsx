@@ -4,7 +4,7 @@
 import applyDefault from "apply" /* 12 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
-import FriendSuggestionStore from "FriendSuggestionStore" /* 8326 */;
+import FriendSuggestionStore from "FriendSuggestionStore" /* 8327 */;
 
 const require = fn;
 const SuggestedFriendSource = fn(13702).SuggestedFriendSource;
@@ -35,9 +35,9 @@ export default function useSuggestedFriends(arg0) {
         return obj;
       });
       return applyDefault.unionBy(found, mapped, (user) => user.user.id).sort((user, user2) => {
-        const name = added(5099).getName(user.user);
-        const obj = added(5099);
-        return name.localeCompare(added(5099).getName(user2.user));
+        const name = added(5100).getName(user.user);
+        const obj = added(5100);
+        return name.localeCompare(added(5100).getName(user2.user));
       });
     } else {
       return [];

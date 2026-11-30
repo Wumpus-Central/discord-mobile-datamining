@@ -3,7 +3,7 @@
 // Module 9427
 import initialize from "initialize" /* 504 */;
 import useMaybeFetchCollectiblesCategoriesShared from "useMaybeFetchCollectiblesCategoriesShared" /* 9428 */;
-import DevSettingsStore from "DevSettingsStore" /* 5637 */;
+import DevSettingsStore from "DevSettingsStore" /* 5638 */;
 
 require = fn;
 const size = fn(2);

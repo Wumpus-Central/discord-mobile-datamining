@@ -2,18 +2,18 @@
 
 // Module 18980 (useOnPressSearchItem)
 import util from "util" /* 1112 */;
-import URLUtilsDefault from "URLUtils" /* 1380 */;
-import LinkingDefault from "Linking" /* 5722 */;
-import ToastUtils from "ToastUtils" /* 5724 */;
-import MaskedLinkUtils from "MaskedLinkUtils" /* 7812 */;
-import ChannelActionCreatorsDefault from "ChannelActionCreators" /* 7847 */;
+import URLUtilsDefault from "URLUtils" /* 1381 */;
+import LinkingDefault from "Linking" /* 5723 */;
+import ToastUtils from "ToastUtils" /* 5725 */;
+import MaskedLinkUtils from "MaskedLinkUtils" /* 7813 */;
+import ChannelActionCreatorsDefault from "ChannelActionCreators" /* 7848 */;
 import SearchPlatformUtils from "SearchPlatformUtils" /* 13295 */;
 import TrackingDefault from "Tracking" /* 13322 */;
 import SearchPlatformActionCreatorsDefault from "SearchPlatformActionCreators" /* 13326 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import noop from "module_19" /* 19 */;
-import ConversationPreviewStore from "ConversationPreviewStore" /* 8306 */;
-import ChannelStore from "ChannelStore" /* 4892 */;
+import ConversationPreviewStore from "ConversationPreviewStore" /* 8307 */;
+import ChannelStore from "ChannelStore" /* 4893 */;
 import SearchQueryStore from "SearchQueryStore" /* 13309 */;
 
 const require = globalThis.__r;
@@ -99,7 +99,7 @@ const SearchNavigatorScreens = fn(18981).SearchNavigatorScreens;
 const SearchFilterAddLocations = fn(9019).SearchFilterAddLocations;
 const Constants = fn(1071);
 ({ Routes: map1, ComponentActions: closure_14, ME: closure_15, SearchTypes: closure_16 } = Constants);
-const StaticChannelRoute = fn(4899).StaticChannelRoute;
+const StaticChannelRoute = fn(4900).StaticChannelRoute;
 const size = fn(2);
 let result = size.fileFinishedImporting("modules/search/native/hooks/useOnPressSearchItem.tsx");
 
@@ -397,7 +397,7 @@ export function useOnPressMediaItem(searchContext) {
 }
 export function useOnPressGroupDMItem(searchContext) {
   searchContext = searchContext.searchContext;
-  const navigation = searchContext(1501).useNavigation();
+  const navigation = searchContext(1502).useNavigation();
   items = [navigation, searchContext];
   return noop.useCallback((channelId) => {
     closure_0 = searchContext;
@@ -420,7 +420,7 @@ export function useOnPressGroupDMItem(searchContext) {
 }
 export function useOnPressDMItem(searchContext) {
   searchContext = searchContext.searchContext;
-  const navigation = searchContext(1501).useNavigation();
+  const navigation = searchContext(1502).useNavigation();
   items = [navigation, searchContext];
   return noop.useCallback((userId, arg1) => {
     closure_0 = searchContext;

@@ -3,8 +3,8 @@
 // Module 19103 (useFriendRequestCounts)
 import initialize from "initialize" /* 504 */;
 import _slicedToArray from "module_32" /* 32 */;
-import GameRelationshipStore from "GameRelationshipStore" /* 8322 */;
-import RelationshipStore from "RelationshipStore" /* 4985 */;
+import GameRelationshipStore from "GameRelationshipStore" /* 8323 */;
+import RelationshipStore from "RelationshipStore" /* 4986 */;
 
 require = fn;
 const size = fn(2);

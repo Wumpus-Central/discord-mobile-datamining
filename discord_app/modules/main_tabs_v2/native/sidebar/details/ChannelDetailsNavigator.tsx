@@ -2,13 +2,13 @@
 
 // Module 19166 (ChannelDetailsNavigator)
 import util from "util" /* 1112 */;
-import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1256 */;
+import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1257 */;
 import HeaderShared from "HeaderShared" /* 9005 */;
 import navigateToThreadCreation from "navigateToThreadCreation" /* 11694 */;
 import _modDef13820 from "module_13820" /* 13820 */;
 import ChannelSettingsModal from "ChannelSettingsModal" /* 19167 */;
 import noop from "module_19" /* 19 */;
-import ChannelStore from "ChannelStore" /* 4892 */;
+import ChannelStore from "ChannelStore" /* 4893 */;
 
 require = fn;
 function ConnectedCreateThreadHeaderButton(channelId) {
@@ -25,7 +25,7 @@ function ConnectedCreateThreadHeaderButton(channelId) {
 function CreateThreadHeaderButton(channel) {
   channel = channel.channel;
   [][0] = channel;
-  const canStartThread = channel(7628).useCanStartThread(channel);
+  const canStartThread = channel(7629).useCanStartThread(channel);
   let tmp5 = null;
   if (canStartThread) {
     const obj2 = { accessibilityLabel: null, onPress: null, source: null };
@@ -132,7 +132,7 @@ export default noop.memo(function ChannelDetailsNavigator(navigation) {
             const obj2 = {};
             const merged = Object.assign(arg0);
             const obj = route(9005);
-            obj2.shouldHandleSafeArea = route(1379).isAndroid();
+            obj2.shouldHandleSafeArea = route(1380).isAndroid();
             return obj.renderHeader(obj2);
           },
           headerTitle() {
@@ -170,7 +170,7 @@ export default noop.memo(function ChannelDetailsNavigator(navigation) {
           const obj2 = {};
           const merged = Object.assign(arg0);
           const obj = route(9005);
-          obj2.shouldHandleSafeArea = route(1379).isAndroid();
+          obj2.shouldHandleSafeArea = route(1380).isAndroid();
           return obj.renderHeader(obj2);
         },
         headerTitle() {

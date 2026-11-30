@@ -1,8 +1,8 @@
 // === Module 17557: CollectiblesShopViewAllCategoryItemsScreen ===
 
 // Module 17557 (CollectiblesShopViewAllCategoryItemsScreen)
-import useNavigation from "useNavigation" /* 1501 */;
-import useSettingNavigationRoute from "useSettingNavigationRoute" /* 7350 */;
+import useNavigation from "useNavigation" /* 1502 */;
+import useSettingNavigationRoute from "useSettingNavigationRoute" /* 7351 */;
 import CollectiblesShopViewAllCategoryItemsDefault from "CollectiblesShopViewAllCategoryItems" /* 17558 */;
 import noop from "module_19" /* 19 */;
 

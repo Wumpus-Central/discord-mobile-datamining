@@ -1,8 +1,8 @@
 // === Module 13225: useChatInputFloatingWidth ===
 
 // Module 13225 (useChatInputFloatingWidth)
-import _mod1654 from "module_1654" /* 1654 */;
-import timing_timing from "timing/timing" /* 5253 */;
+import _mod1655 from "module_1655" /* 1655 */;
+import timing_timing from "timing/timing" /* 5254 */;
 import noop from "module_19" /* 19 */;
 
 const require = globalThis.__r;
@@ -27,13 +27,13 @@ export default function useChatInputFloatingWidth(expanded) {
   if (expanded) {
     num2 = 1;
   }
-  const sharedValue = require("module_1654").useSharedValue(num2);
+  const sharedValue = require("module_1655").useSharedValue(num2);
   noop = sharedValue;
   items = [expanded, num, sharedValue];
   const effect = noop.useEffect(() => {
     if (c0) {
       if (c1 > 0) {
-        const obj2 = _mod1654;
+        const obj2 = _mod1655;
         const result = _undefined.set(obj2.withDelay(tmp2, timing_timing.withTiming(1, closure_3, "respect-motion-settings")));
       }
     }
@@ -43,7 +43,7 @@ export default function useChatInputFloatingWidth(expanded) {
     }
     const result1 = _undefined.set(timing_timing.withTiming(num2, closure_3, "respect-motion-settings"));
   }, items);
-  let obj = require("module_1654");
+  let obj = require("module_1655");
   const items1 = [closure_4, collapsedWidth, expandedWidth, sharedValue];
   _require = undefined;
   dependencyMap = undefined;
@@ -59,6 +59,6 @@ export default function useChatInputFloatingWidth(expanded) {
   useChatInputFloatingWidthTsx1.__closure = items2;
   useChatInputFloatingWidthTsx1.__workletHash = 7676837604130;
   useChatInputFloatingWidthTsx1.__initData = tmp5;
-  const tmpResult = require("module_1654");
-  return { animatedStyle: require("module_1654").useAnimatedStyle(useChatInputFloatingWidthTsx1) };
+  const tmpResult = require("module_1655");
+  return { animatedStyle: require("module_1655").useAnimatedStyle(useChatInputFloatingWidthTsx1) };
 };

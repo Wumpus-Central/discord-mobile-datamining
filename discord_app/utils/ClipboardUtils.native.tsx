@@ -1,7 +1,7 @@
-// === Module 7538: ClipboardUtils ===
+// === Module 7539: ClipboardUtils ===
 
-// Module 7538 (ClipboardUtils)
-import _modDef7539 from "module_7539" /* 7539 */;
+// Module 7539 (ClipboardUtils)
+import _modDef7540 from "module_7540" /* 7540 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 
 let closure_3 = async function _copy(arg0) {
@@ -29,7 +29,7 @@ let closure_3 = async function _copy(arg0) {
           const obj4 = { value, done: true };
           return obj4;
         } else {
-          _modDef7539.setString(closure_0);
+          _modDef7540.setString(closure_0);
           if (dependencyMap != null) {
             dependencyMap();
           }
@@ -70,5 +70,5 @@ export function copy() {
   return applyArgumentsResult;
 }
 export function getString() {
-  return _modDef7539.getString();
+  return _modDef7540.getString();
 }

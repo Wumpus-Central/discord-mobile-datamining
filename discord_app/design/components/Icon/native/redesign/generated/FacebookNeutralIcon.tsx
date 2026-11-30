@@ -2,7 +2,7 @@
 
 // Module 13318 (FacebookNeutralIcon)
 import nativeDefault from "native" /* 575 */;
-import BaseIconImage from "BaseIconImage" /* 5729 */;
+import BaseIconImage from "BaseIconImage" /* 5730 */;
 import _mod13319 from "module_13319" /* 13319 */;
 import noop from "module_19" /* 19 */;
 

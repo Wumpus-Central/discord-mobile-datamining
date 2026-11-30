@@ -2,9 +2,9 @@
 
 // Module 12295 (ActivityFlagUtils)
 import Storage2 from "Storage" /* 510 */;
-import FlagUtils from "FlagUtils" /* 1405 */;
-import UserSettings from "UserSettings" /* 4868 */;
-import isEmbeddedActivityDefault from "isEmbeddedActivity" /* 8401 */;
+import FlagUtils from "FlagUtils" /* 1406 */;
+import UserSettings from "UserSettings" /* 4869 */;
+import isEmbeddedActivityDefault from "isEmbeddedActivity" /* 8402 */;
 import Constants from "Constants" /* 1071 */;
 import size from "module_2" /* 2 */;
 

@@ -1,12 +1,12 @@
 // === Module 12313: AcceptGuildTemplateModal ===
 
 // Module 12313 (AcceptGuildTemplateModal)
-import NavigatorHeader from "NavigatorHeader" /* 7191 */;
+import NavigatorHeader from "NavigatorHeader" /* 7192 */;
 import AcceptGuildTemplateActionCreatorsDefault from "AcceptGuildTemplateActionCreators" /* 12325 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
-import GuildTemplateStore from "GuildTemplateStore" /* 8247 */;
+import GuildTemplateStore from "GuildTemplateStore" /* 8248 */;
 
 require = fn;
 function ConnectedAcceptGuildTemplate(code) {
@@ -20,7 +20,7 @@ function ConnectedAcceptGuildTemplate(code) {
   items = [GuildTemplateStore];
   const stateFromStores = code(504).useStateFromStores(items, () => GuildTemplateStore.getGuildTemplate(code));
   let obj = code(504);
-  [name, dependencyMap] = noop.useState(name(6990).getGuildNameSuggestion());
+  [name, dependencyMap] = noop.useState(name(6991).getGuildNameSuggestion());
   [first1, _slicedToArray] = noop.useState(null);
   const tmp7 = _slicedToArray(noop.useState(null), 2);
   noop = tmp7[1];
@@ -38,7 +38,7 @@ function ConnectedAcceptGuildTemplate(code) {
     chooseIcon: null,
     createServer: null
   };
-  const obj2 = name(6990);
+  const obj2 = name(6991);
   obj4.chooseIcon = first1(function*() {
     if (dependencyMap === 2) {
       dependencyMap = 3;
@@ -111,12 +111,12 @@ function ConnectedAcceptGuildTemplate(code) {
     chooseIcon: null,
     createServer: null
   });
-  return jsx(code(7480).SafeAreaPaddingView, { top: true, style: tmp.container, children: null });
+  return jsx(code(7481).SafeAreaPaddingView, { top: true, style: tmp.container, children: null });
 }
 const UPLOAD_MEDIUM_SIZE = fn(1071).UPLOAD_MEDIUM_SIZE;
 const jsx = fn(21).jsx;
-const createStyles = fn(5043);
-let obj2 = { container: { flex: 1, marginTop: fn(5597).NAV_BAR_HEIGHT } };
+const createStyles = fn(5044);
+let obj2 = { container: { flex: 1, marginTop: fn(5598).NAV_BAR_HEIGHT } };
 let closure_10 = createStyles.createStyles(obj2);
 const ACCEPT_GUILD_TEMPLATE = "ACCEPT_GUILD_TEMPLATE";
 const size = fn(2);
@@ -141,5 +141,5 @@ export default function AcceptGuildTemplateModal(code) {
     obj2[ACCEPT_GUILD_TEMPLATE] = obj3;
     return obj2;
   }, items);
-  return jsx(code(7355).Navigator, { initialRouteName: ACCEPT_GUILD_TEMPLATE, screens: memo });
+  return jsx(code(7356).Navigator, { initialRouteName: ACCEPT_GUILD_TEMPLATE, screens: memo });
 };

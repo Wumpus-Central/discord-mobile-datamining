@@ -1,12 +1,12 @@
 // === Module 10262: ModeratorStartStageView ===
 
 // Module 10262 (ModeratorStartStageView)
-import useCanCreateAnEventDefault from "useCanCreateAnEvent" /* 8613 */;
+import useCanCreateAnEventDefault from "useCanCreateAnEvent" /* 8614 */;
 import useCurrentUserStageRolesDefault from "useCurrentUserStageRoles" /* 10263 */;
 import StageViewWithPromptsDefault from "StageViewWithPrompts" /* 10265 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
-import GuildStore from "GuildStore" /* 4914 */;
+import GuildStore from "GuildStore" /* 4915 */;
 
 const require = fn;
 const jsxProd = fn(21);
@@ -21,14 +21,14 @@ export default function ModeratorStartStageView(channel) {
   const items1 = [guild_id];
   const stateFromStores = guild_id(504).useStateFromStores(items, () => GuildStore.getGuild(guild_id), items1);
   const obj = guild_id(504);
-  const first = _slicedToArray(guild_id(8464).useGuildChannelScheduledEvents(channel.id), 1)[0];
-  const obj2 = guild_id(8464);
-  const obj3 = guild_id(8472);
-  const canManageGuildEventResult = guild_id(8472).useManageResourcePermissions(channel).canManageGuildEvent(first);
+  const first = _slicedToArray(guild_id(8465).useGuildChannelScheduledEvents(channel.id), 1)[0];
+  const obj2 = guild_id(8465);
+  const obj3 = guild_id(8473);
+  const canManageGuildEventResult = guild_id(8473).useManageResourcePermissions(channel).canManageGuildEvent(first);
   const tmp7 = useCanCreateAnEventDefault(guild_id);
   const isLive = guild_id(10264).useStageChannelStartEvent(channel.id).isLive;
   const obj4 = guild_id(10264);
-  const nextRecurrenceIdInEvent = guild_id(8467).getNextRecurrenceIdInEvent(first);
+  const nextRecurrenceIdInEvent = guild_id(8468).getNextRecurrenceIdInEvent(first);
   let tmp10Result6 = null;
   if (null != stateFromStores) {
     const obj6 = { title: null, body: null, children: null };

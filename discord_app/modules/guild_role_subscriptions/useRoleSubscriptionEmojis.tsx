@@ -2,7 +2,7 @@
 
 // Module 20305 (useRoleSubscriptionEmojis)
 import noop from "module_19" /* 19 */;
-import EmojiStore from "EmojiStore" /* 6883 */;
+import EmojiStore from "EmojiStore" /* 6884 */;
 
 const require = globalThis.__r;
 

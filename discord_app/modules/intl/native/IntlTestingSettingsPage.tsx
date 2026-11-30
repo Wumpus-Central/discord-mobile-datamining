@@ -4,16 +4,16 @@
 import initialize from "initialize" /* 504 */;
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1112 */;
-import _mod1151 from "module_1151" /* 1151 */;
-import _modDef2169 from "module_2169" /* 2169 */;
-import TableRowGroup from "TableRowGroup" /* 6140 */;
-import TableRow from "TableRow" /* 6144 */;
+import _mod1152 from "module_1152" /* 1152 */;
+import _modDef2170 from "module_2170" /* 2170 */;
+import TableRowGroup from "TableRowGroup" /* 6141 */;
+import TableRow from "TableRow" /* 6145 */;
 import _modDef17263 from "module_17263" /* 17263 */;
 import _modDef17295 from "module_17295" /* 17295 */;
 import _slicedToArray from "module_32" /* 32 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import noop from "module_19" /* 19 */;
-import LocaleStore from "LocaleStore" /* 2189 */;
+import LocaleStore from "LocaleStore" /* 2190 */;
 
 const require = globalThis.__r;
 
@@ -91,15 +91,15 @@ function LocaleInfo() {
     return items;
   }), 2);
   const first = tmp[0];
-  [tmp4, require] = noop.useState(_modDef2169.locale);
+  [tmp4, require] = noop.useState(_modDef2170.locale);
   const items1 = [first];
   const effect = noop.useEffect(() => {
     const timerId = setTimeout(() => {
-      closure_1_0(_modDef2169.locale());
+      closure_1_0(_modDef2170.locale());
     }, 0);
   }, items1);
-  const tmp3 = _slicedToArray(noop.useState(_modDef2169.locale), 2);
-  const obj2 = _modDef2169;
+  const tmp3 = _slicedToArray(noop.useState(_modDef2170.locale), 2);
+  const obj2 = _modDef2170;
   const items2 = [closure_10(TableRow.TableRow, { label: "Active System", trailing: closure_10(TableRow.TableRow.TrailingText, { text: "@discord/intl" }) }), , , , ];
   const obj3 = { label: "Active System", trailing: closure_10(TableRow.TableRow.TrailingText, { text: "@discord/intl" }) };
   items2[1] = closure_10(TableRow.TableRow, { label: "App locale", trailing: closure_10(TableRow.TableRow.TrailingText, { text: first }) });
@@ -122,10 +122,10 @@ function LocaleInfo() {
 }
 get_ActivityIndicator = fn(17);
 ({ View: closure_6, ScrollView: metroImportDefault } = get_ActivityIndicator);
-const setAppLocale = fn(2190).setAppLocale;
+const setAppLocale = fn(2191).setAppLocale;
 const jsxProd = fn(21);
 ({ jsx: closure_10, jsxs: closure_11 } = jsxProd);
-const createStyles = fn(5043);
+const createStyles = fn(5044);
 let obj2 = { wrap: { backgroundColor: nativeDefault.colors.BACKGROUND_BASE_LOW }, container: { padding: 16 } };
 let closure_12 = createStyles.createStyles(obj2);
 const size = fn(2);
@@ -136,7 +136,7 @@ export default function IntlTestingSettingsPage() {
   const syncExternalStore = noop.useSyncExternalStore(require("util").intl.onLocaleChange, () => closure_0(1112).intl.currentLocale);
   _require = _slicedToArray(noop.useState({}), 2)[1];
   const effect = noop.useEffect(() => {
-    const result = _mod1151.waitForAllDefaultIntlMessagesLoaded();
+    const result = _mod1152.waitForAllDefaultIntlMessagesLoaded();
     result.then(() => {
       closure_1_0({});
     });
@@ -173,7 +173,7 @@ export default function IntlTestingSettingsPage() {
   obj9.children = intl6.format(_modDef17263.XOdbAy, {
     username: "some user",
     usernameHook(children) {
-      const obj = { style: { backgroundColor: "green", borderRadius: 4, paddingHorizontal: 6, paddingVertical: 0 }, children: closure_1_10(closure_0(5634).Text, { variant: "body-sm/normal", color: "text-overlay-light", children }) };
+      const obj = { style: { backgroundColor: "green", borderRadius: 4, paddingHorizontal: 6, paddingVertical: 0 }, children: closure_1_10(closure_0(5635).Text, { variant: "body-sm/normal", color: "text-overlay-light", children }) };
       return closure_1_10(closure_1_6, obj);
     }
   });

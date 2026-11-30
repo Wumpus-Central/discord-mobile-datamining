@@ -1,10 +1,10 @@
 // === Module 11272: openProductDetailsActionSheet ===
 
 // Module 11272 (openProductDetailsActionSheet)
-import asyncRequireImpl from "asyncRequireImpl" /* 2120 */;
-import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5257 */;
-import CollectiblesActionCreators from "CollectiblesActionCreators" /* 6310 */;
-import CollectiblesProductUtils from "CollectiblesProductUtils" /* 6322 */;
+import asyncRequireImpl from "asyncRequireImpl" /* 2121 */;
+import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5258 */;
+import CollectiblesActionCreators from "CollectiblesActionCreators" /* 6311 */;
+import CollectiblesProductUtils from "CollectiblesProductUtils" /* 6323 */;
 import size from "module_2" /* 2 */;
 
 let c3 = "Shop Product Preview";

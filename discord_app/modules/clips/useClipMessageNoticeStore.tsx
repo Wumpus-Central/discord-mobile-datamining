@@ -1,6 +1,6 @@
-// === Module 8246: useClipMessageNoticeStore ===
+// === Module 8247: useClipMessageNoticeStore ===
 
-// Module 8246 (useClipMessageNoticeStore)
+// Module 8247 (useClipMessageNoticeStore)
 import module_560_mod from "module_560" /* 560 */;
 import Dispatcher from "Dispatcher" /* 572 */;
 import size from "module_2" /* 2 */;

@@ -1,7 +1,7 @@
-// === Module 5692: VoiceStateRecord ===
+// === Module 5693: VoiceStateRecord ===
 
-// Module 5692 (VoiceStateRecord)
-import Record from "Record" /* 1407 */;
+// Module 5693 (VoiceStateRecord)
+import Record from "Record" /* 1408 */;
 
 const size = fn(2);
 const result = size.fileFinishedImporting("records/VoiceStateRecord.tsx");

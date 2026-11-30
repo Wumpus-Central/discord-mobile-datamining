@@ -1,6 +1,6 @@
-// === Module 6324: ShopAssetConfigRecord ===
+// === Module 6325: ShopAssetConfigRecord ===
 
-// Module 6324 (ShopAssetConfigRecord)
+// Module 6325 (ShopAssetConfigRecord)
 import size from "module_2" /* 2 */;
 
 let AssetDisplayConfigRecord;

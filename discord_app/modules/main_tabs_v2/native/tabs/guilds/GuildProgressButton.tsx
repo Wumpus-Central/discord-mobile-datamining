@@ -2,7 +2,7 @@
 
 // Module 17934 (GuildProgressButton)
 import nativeDefault from "native" /* 575 */;
-import useScaledTextLineHeight from "useScaledTextLineHeight" /* 6124 */;
+import useScaledTextLineHeight from "useScaledTextLineHeight" /* 6125 */;
 import MobileVisualRefreshExperiment from "MobileVisualRefreshExperiment" /* 13162 */;
 import GuildProgressUtils from "GuildProgressUtils" /* 13467 */;
 import GuildProgressActionCreatorsDefault from "GuildProgressActionCreators" /* 13470 */;
@@ -33,13 +33,13 @@ export default function GuildProgressButton(guild) {
   }, items1);
   let obj2 = { icon: null, label: null, subLabel: null, onPress: null, trailing: null };
   let obj = guild(13467);
-  obj2.icon = jsx(guild(8090).RowButton.Icon, { source: completed(17935) });
+  obj2.icon = jsx(guild(8091).RowButton.Icon, { source: completed(17935) });
   const intl = guild(1112).intl;
   obj2.label = intl.string(guild(1112).t.o3HK3d);
   obj2.subLabel = subtitle;
   obj2.onPress = callback;
   obj2.trailing = jsx(completed(13592), { percent: percentComplete });
-  return jsx(guild(8090).RowButton, { icon: null, label: null, subLabel: null, onPress: null, trailing: null });
+  return jsx(guild(8091).RowButton, { icon: null, label: null, subLabel: null, onPress: null, trailing: null });
 };
 export function getScaledGuildProgressButtonHeight(fontScale) {
   const refreshToken = MobileVisualRefreshExperiment.resolveRefreshToken(nativeDefault.modules.mobile.TABLE_ROW_PADDING);

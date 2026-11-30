@@ -2,7 +2,7 @@
 
 // Module 16939 (CircleMinusIcon)
 import nativeDefault from "native" /* 575 */;
-import BaseIconImage from "BaseIconImage" /* 5729 */;
+import BaseIconImage from "BaseIconImage" /* 5730 */;
 import _mod16940 from "module_16940" /* 16940 */;
 import _mod16941 from "module_16941" /* 16941 */;
 import noop from "module_19" /* 19 */;

@@ -2,9 +2,9 @@
 
 // Module 16553 (BountyVideo)
 import nativeDefault from "native" /* 575 */;
-import timing_timing from "timing/timing" /* 5253 */;
-import timingPresets from "timingPresets" /* 5256 */;
-import LinearGradientDefault from "LinearGradient" /* 5598 */;
+import timing_timing from "timing/timing" /* 5254 */;
+import timingPresets from "timingPresets" /* 5257 */;
+import LinearGradientDefault from "LinearGradient" /* 5599 */;
 import AssetUtils from "AssetUtils" /* 9905 */;
 import BountiesModalProgress from "BountiesModalProgress" /* 16554 */;
 import pickBountyVideoRendition from "pickBountyVideoRendition" /* 16555 */;
@@ -12,7 +12,7 @@ import BountiesModalAdvertiserCtaDefault from "BountiesModalAdvertiserCta" /* 16
 import BountiesModalTimerDefault from "BountiesModalTimer" /* 16574 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
-import module_1654 from "module_1654" /* 1654 */;
+import module_1655 from "module_1655" /* 1655 */;
 import n_mod from "module_671" /* 671 */;
 
 const require = globalThis.__r;
@@ -25,10 +25,10 @@ const BountiesModalConstants = fn(16533);
 ({ getBountyVideoEndPeekClipHeight: closure_9, getBountyVideoEndPeekScale: closure_10 } = BountiesModalConstants);
 const jsxProd = fn(21);
 ({ jsx: closure_11, jsxs: closure_12, Fragment: map1 } = jsxProd);
-const PlatformUtils = fn(1359);
+const PlatformUtils = fn(1360);
 const contentInsets = { top: 48, bottom: 16, left: 16, right: 16 };
 const lg = nativeDefault.radii.lg;
-const LinearGradient = module_1654.createAnimatedComponent(LinearGradientDefault);
+const LinearGradient = module_1655.createAnimatedComponent(LinearGradientDefault);
 const start = { x: 0, y: 0 };
 const end = { x: 0, y: 1 };
 let n = n_mod;
@@ -38,7 +38,7 @@ let n = n_mod;
 const alphaResult = n(nativeDefault.unsafe_rawColors.PLUM_23).alpha(0.4);
 const importDefaultResult2Result = n(nativeDefault.unsafe_rawColors.PLUM_23);
 items[1] = n(nativeDefault.unsafe_rawColors.PLUM_23).alpha(0).hex();
-const createStyles = fn(5043);
+const createStyles = fn(5044);
 let closure_21 = createStyles.createStyles(() => {
   const obj = { videoContainer: null, leftRow: null, progress: null, poster: null, scrimGradient: null };
   const obj2 = {};
@@ -120,7 +120,7 @@ export function BountyVideo(handleVideoProgress) {
   c7 = tmp6;
   ref = height.useRef(null);
   const tmp2 = width(height.useState(false), 2);
-  sharedValue = require("module_1654").useSharedValue(1);
+  sharedValue = require("module_1655").useSharedValue(1);
   videoHls = bounty.videoHls;
   videoRenditions = bounty.videoRenditions;
   items = [videoHls, videoRenditions];
@@ -137,7 +137,7 @@ export function BountyVideo(handleVideoProgress) {
     const size = { assetUrl: memo, width, height };
     return AssetUtils.getScaledFirstFrameImageUrl(size);
   }, items1);
-  let obj2 = require("module_1654");
+  let obj2 = require("module_1655");
   const token = require("useToken").useToken(nativeDefault.colors.TEXT_DEFAULT);
   const combined = "" + bounty.id + ":" + shouldLoadHls + ":" + memo;
   const tmp14 = width(height.useState(combined), 2);
@@ -210,8 +210,8 @@ export function BountyVideo(handleVideoProgress) {
   BountyVideoTsx1.__closure = items8;
   BountyVideoTsx1.__workletHash = 8043995477166;
   BountyVideoTsx1.__initData = tmp24;
-  const animatedStyle = require("module_1654").useAnimatedStyle(BountyVideoTsx1);
-  const tmp7Result = require("module_1654");
+  const animatedStyle = require("module_1655").useAnimatedStyle(BountyVideoTsx1);
+  const tmp7Result = require("module_1655");
   const items9 = [closure_23, isScrollingInBoundsSharedValue, require("timing/timing").withTiming, isActive, require("timingPresets").timingStandard];
   _require = undefined;
   importDefault = undefined;
@@ -241,8 +241,8 @@ export function BountyVideo(handleVideoProgress) {
   BountyVideoTsx2.__closure = items10;
   BountyVideoTsx2.__workletHash = 13062892827356;
   BountyVideoTsx2.__initData = tmp27;
-  const animatedStyle1 = require("module_1654").useAnimatedStyle(BountyVideoTsx2);
-  const tmp7Result5 = require("module_1654");
+  const animatedStyle1 = require("module_1655").useAnimatedStyle(BountyVideoTsx2);
+  const tmp7Result5 = require("module_1655");
   const bountyVideoEndAppStoreContext = require("useBountyVideoEndAppStoreOverlay").useBountyVideoEndAppStoreContext();
   let tmp34;
   if (isActive) {
@@ -308,9 +308,9 @@ export function BountyVideo(handleVideoProgress) {
   BountyVideoTsx3.__closure = items12;
   BountyVideoTsx3.__workletHash = 9514254449235;
   BountyVideoTsx3.__initData = tmp38;
-  const animatedStyle2 = require("module_1654").useAnimatedStyle(BountyVideoTsx3);
+  const animatedStyle2 = require("module_1655").useAnimatedStyle(BountyVideoTsx3);
   const tmp37 = sharedValue;
-  const tmp7Result7 = require("module_1654");
+  const tmp7Result7 = require("module_1655");
   const items13 = [closure_25, tmp34, absoluteFillObject, tmp37, width, height];
   _require = undefined;
   importDefault = undefined;
@@ -346,7 +346,7 @@ export function BountyVideo(handleVideoProgress) {
   BountyVideoTsx4.__workletHash = 10206614241485;
   BountyVideoTsx4.__initData = tmp48;
   let prop1 = null;
-  const animatedStyle3 = require("module_1654").useAnimatedStyle(BountyVideoTsx4);
+  const animatedStyle3 = require("module_1655").useAnimatedStyle(BountyVideoTsx4);
   if (true === isActive) {
     let prop;
     if (bountyVideoEndAppStoreContext != null) {
@@ -420,7 +420,7 @@ export function BountyVideo(handleVideoProgress) {
     const obj10 = { style: tmp36.absoluteFillObject, source: null, resizeMode: "cover" };
     const obj11 = { uri: memo1 };
     obj10.source = obj11;
-    const items17 = [tmp60(tmp11(5730), obj10), ];
+    const items17 = [tmp60(tmp11(5731), obj10), ];
     let tmp60Result3 = !first;
     if (!first) {
       const obj12 = { animating: true, size: "small", color: token };
@@ -428,12 +428,12 @@ export function BountyVideo(handleVideoProgress) {
     }
     items17[1] = tmp60Result3;
     obj9.children = items17;
-    let tmp60Result4 = tmp58(tmp11(1654).View, obj9);
+    let tmp60Result4 = tmp58(tmp11(1655).View, obj9);
   } else {
     const obj13 = { style: null, pointerEvents: "none" };
     const items18 = [tmp.poster, animatedStyle];
     obj13.style = items18;
-    tmp60Result4 = tmp60(tmp11(1654).View, obj13);
+    tmp60Result4 = tmp60(tmp11(1655).View, obj13);
   }
   items15[1] = tmp60Result4;
   const obj14 = { start, end, style: null, colors: items, pointerEvents: "none" };
@@ -472,7 +472,7 @@ export function BountyVideo(handleVideoProgress) {
   const obj18 = { bounty, visible: null, sourceQuestContent: null };
   const tmp59 = callback;
   const tmp61 = c5;
-  const tmp7Result8 = require("module_1654");
+  const tmp7Result8 = require("module_1655");
   if (isCtaVisible) {
     isCtaVisible = !isEndCardVisible;
   }
@@ -480,22 +480,22 @@ export function BountyVideo(handleVideoProgress) {
   obj18.visible = isCtaVisible;
   obj18.sourceQuestContent = sourceQuestContent;
   obj17.children = videoRenditions(BountiesModalAdvertiserCtaDefault, obj18);
-  items15[6] = videoRenditions(module_1654.View, obj17);
+  items15[6] = videoRenditions(module_1655.View, obj17);
   obj6.children = items15;
   const items21 = [memo(tmp61, obj6), ];
   const obj20 = { style: null, children: videoRenditions(BountiesModalProgressDefault, { progress: normalizedProgress, visible: isProgressBarVisible }) };
   const items22 = [tmp.progress, animatedStyle1];
   obj20.style = items22;
-  items21[1] = videoRenditions(module_1654.View, obj20);
+  items21[1] = videoRenditions(module_1655.View, obj20);
   obj5.children = items21;
-  obj3.children = memo(module_1654.View, obj5);
-  const items23 = [videoRenditions(module_1654.View, obj3), ];
+  obj3.children = memo(module_1655.View, obj5);
+  const items23 = [videoRenditions(module_1655.View, obj3), ];
   const obj21 = { style: null, children: null };
   const items24 = [tmp.leftRow, animatedStyle1];
   obj21.style = items24;
   const items25 = [videoRenditions(BountiesModalTimerDefault, { isCompleted, totalSeconds: rewardTotalSeconds, remainingSeconds: rewardRemainingSeconds }), videoRenditions(require("virtual_currency/BalanceWidgetPill").BalanceWidgetPill, { balance: orbsBalance }, balanceWidgetPillResetKey)];
   obj21.children = items25;
-  items23[1] = memo(module_1654.View, obj21);
+  items23[1] = memo(module_1655.View, obj21);
   obj19.children = items23;
   return memo(tmp59, obj19);
 }

@@ -2,10 +2,10 @@
 
 // Module 9378 (useIsUserEligibleForThirdPartyPerks)
 import initialize from "initialize" /* 504 */;
-import PremiumTypeUtils from "PremiumTypeUtils" /* 2109 */;
+import PremiumTypeUtils from "PremiumTypeUtils" /* 2110 */;
 import ThirdPartyPerkUtils from "ThirdPartyPerkUtils" /* 9379 */;
-import UserStore from "UserStore" /* 1387 */;
-import SubscriptionStore from "SubscriptionStore" /* 2179 */;
+import UserStore from "UserStore" /* 1388 */;
+import SubscriptionStore from "SubscriptionStore" /* 2180 */;
 
 require = fn;
 const size = fn(2);

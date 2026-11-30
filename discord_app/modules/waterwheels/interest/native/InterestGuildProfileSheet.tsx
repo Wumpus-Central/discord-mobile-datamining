@@ -3,13 +3,13 @@
 // Module 18037 (InterestGuildProfileSheet)
 import nativeDefault from "native" /* 575 */;
 import _modDef671 from "module_671" /* 671 */;
-import useWindowDimensionsDefault from "useWindowDimensions" /* 1495 */;
-import useSafeAreaInsetsDefault from "useSafeAreaInsets" /* 1629 */;
-import useThemeDefault from "useTheme" /* 5252 */;
-import Sheet_BottomSheet from "Sheet/BottomSheet" /* 5271 */;
-import BottomSheetModal from "BottomSheetModal" /* 5275 */;
-import LinearGradientDefault from "LinearGradient" /* 5598 */;
-import ActionSheetHeaderBar from "ActionSheetHeaderBar" /* 5606 */;
+import useWindowDimensionsDefault from "useWindowDimensions" /* 1496 */;
+import useSafeAreaInsetsDefault from "useSafeAreaInsets" /* 1630 */;
+import useThemeDefault from "useTheme" /* 5253 */;
+import Sheet_BottomSheet from "Sheet/BottomSheet" /* 5272 */;
+import BottomSheetModal from "BottomSheetModal" /* 5276 */;
+import LinearGradientDefault from "LinearGradient" /* 5599 */;
+import ActionSheetHeaderBar from "ActionSheetHeaderBar" /* 5607 */;
 import GuildProfileSheetBodyDefault from "GuildProfileSheetBody" /* 8726 */;
 import InterestGuildJoinButtonDefault from "InterestGuildJoinButton" /* 18040 */;
 import _slicedToArray from "module_32" /* 32 */;
@@ -20,7 +20,7 @@ const View = fn(17).View;
 const VerticalGradient = fn(1071).VerticalGradient;
 const jsxProd = fn(21);
 ({ jsx: metroImportDefault, jsxs: closure_8 } = jsxProd);
-const createStyles = fn(5043);
+const createStyles = fn(5044);
 let closure_9 = createStyles.createStyles((paddingBottom, paddingBottom2) => {
   const obj = { body: { paddingBottom: nativeDefault.space.PX_8 }, footer: { paddingBottom }, footerContent: null, footerStack: null, scrollView: null, scrollContent: null };
   const obj2 = { paddingBottom: nativeDefault.space.PX_8 };
@@ -47,10 +47,10 @@ export default function InterestGuildProfileSheet(guildId) {
   let onLayout2;
   colors = undefined;
   const tmp3 = useThemeDefault();
-  const backgroundColor = guildId(5607).useToken(nativeDefault.colors.INTERACTIVE_TEXT_HOVER, tmp3);
-  let obj = guildId(5607);
-  const token = guildId(5607).useToken(nativeDefault.colors.BACKGROUND_BASE_LOW);
-  let obj2 = guildId(5607);
+  const backgroundColor = guildId(5608).useToken(nativeDefault.colors.INTERACTIVE_TEXT_HOVER, tmp3);
+  let obj = guildId(5608);
+  const token = guildId(5608).useToken(nativeDefault.colors.BACKGROUND_BASE_LOW);
+  let obj2 = guildId(5608);
   const bottomSheetRef1 = guildId(8725).useBottomSheetRef();
   const bottomSheetRef = bottomSheetRef1.bottomSheetRef;
   const bottomSheetClose = bottomSheetRef1.bottomSheetClose;

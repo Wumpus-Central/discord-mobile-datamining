@@ -5,7 +5,7 @@ import nativeDefault from "native" /* 575 */;
 import GuildSettingsAnalyticsCardDefault from "GuildSettingsAnalyticsCard" /* 20208 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import noop from "module_19" /* 19 */;
-import LocaleStore from "LocaleStore" /* 2189 */;
+import LocaleStore from "LocaleStore" /* 2190 */;
 
 const require = fn;
 const ScrollView = fn(17).ScrollView;
@@ -13,7 +13,7 @@ const Constants = fn(1071);
 ({ AnalyticEvents: metroImportDefault, RelativeMarketingURLs: closure_8 } = Constants);
 const jsxProd = fn(21);
 ({ jsx: closure_9, jsxs: closure_10, Fragment: closure_11 } = jsxProd);
-const createStyles = fn(5043);
+const createStyles = fn(5044);
 let obj2 = { container: { flex: 1 }, content: { padding: nativeDefault.space.PX_16 } };
 let closure_12 = createStyles.createStyles(obj2);
 const size = fn(2);
@@ -57,8 +57,8 @@ export default function GuildSettingsModalAnalytics(guildId) {
             return obj3;
           } else {
             const obj4 = { guild_id: guildId };
-            v1(1256).track(constants.GUILD_INSIGHTS_SETTINGS_CTA_CLICKED, obj4);
-            const obj5 = v1(1256);
+            v1(1257).track(constants.GUILD_INSIGHTS_SETTINGS_CTA_CLICKED, obj4);
+            const obj5 = v1(1257);
             const result = closure_1_8.DEVELOPER_PORTAL_GUILD_ANALYTICS(guildId);
             v1 = 1;
             v3 = 1;
@@ -87,23 +87,23 @@ export default function GuildSettingsModalAnalytics(guildId) {
   const intl = guildId(1112).intl;
   let obj2 = guildId(20189);
   obj5.children = intl.string(guildId(1112).t.NIZ60a).trim();
-  const items3 = [closure_9(guildId(5634).Text, obj5), , , , ];
+  const items3 = [closure_9(guildId(5635).Text, obj5), , , , ];
   let tmp9Result = null;
   if (null != notice) {
     ({ type: obj6.type, message: obj6.message, role: obj6.role } = notice);
-    tmp9Result = closure_9(tmp2(7941).InlineNotice, { type: null, message: null, role: null });
+    tmp9Result = closure_9(tmp2(7942).InlineNotice, { type: null, message: null, role: null });
     const obj7 = { type: null, message: null, role: null };
   }
   items3[1] = tmp9Result;
   const obj8 = { variant: "body-sm/medium", color: "text-muted", children: null };
   const intl2 = tmp2(1112).intl;
   obj8.children = intl2.string(guildId(1112).t.A5vswv);
-  items3[2] = closure_9(guildId(5634).Text, obj8);
+  items3[2] = closure_9(guildId(5635).Text, obj8);
   const obj9 = { text: null, onPress: null };
   const intl3 = tmp2(1112).intl;
   obj9.text = intl3.string(guildId(1112).t.Uskgxx);
   obj9.onPress = callback;
-  items3[3] = closure_9(guildId(5641).Button, obj9);
+  items3[3] = closure_9(guildId(5642).Button, obj9);
   let tmp7Result = null;
   if (null != analytics) {
     const obj10 = { spacing: nativeDefault.space.PX_8, children: null };
@@ -141,14 +141,14 @@ export default function GuildSettingsModalAnalytics(guildId) {
     const merged3 = Object.assign(tmp2Result6.getGuildAnalyticsCardProps(analytics.pctRetained, analytics.pctRetainedChange, stateFromStores, true));
     items4[3] = closure_9(GuildSettingsAnalyticsCardDefault, obj14);
     obj10.children = items4;
-    tmp7Result = closure_10(tmp2(6115).Stack, obj10);
+    tmp7Result = closure_10(tmp2(6116).Stack, obj10);
     const tmp11Result6 = GuildSettingsAnalyticsCardDefault;
   }
   const obj15 = { children: null };
   items3[4] = tmp7Result;
   obj4.children = items3;
-  obj3.children = closure_10(guildId(6115).Stack, obj4);
-  const items5 = [closure_9(ScrollView, obj3), closure_9(guildId(5617).NavScrim, {})];
+  obj3.children = closure_10(guildId(6116).Stack, obj4);
+  const items5 = [closure_9(ScrollView, obj3), closure_9(guildId(5618).NavScrim, {})];
   obj15.children = items5;
   return closure_10(closure_11, obj15);
 };

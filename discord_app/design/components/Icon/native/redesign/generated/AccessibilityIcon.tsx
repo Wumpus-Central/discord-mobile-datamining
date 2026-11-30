@@ -2,7 +2,7 @@
 
 // Module 16954 (AccessibilityIcon)
 import nativeDefault from "native" /* 575 */;
-import BaseIconImage from "BaseIconImage" /* 5729 */;
+import BaseIconImage from "BaseIconImage" /* 5730 */;
 import _mod16955 from "module_16955" /* 16955 */;
 import noop from "module_19" /* 19 */;
 

@@ -1,7 +1,7 @@
 // === Module 19490: voicePanelLayoutTransition ===
 
 // Module 19490 (voicePanelLayoutTransition)
-import spring_spring from "spring/spring" /* 5644 */;
+import spring_spring from "spring/spring" /* 5645 */;
 import VoicePanelConstants from "VoicePanelConstants" /* 11792 */;
 import size from "module_2" /* 2 */;
 

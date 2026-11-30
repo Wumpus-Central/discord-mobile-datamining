@@ -2,7 +2,7 @@
 
 // Module 19184 (GridSquareIcon)
 import nativeDefault from "native" /* 575 */;
-import BaseIconImage from "BaseIconImage" /* 5729 */;
+import BaseIconImage from "BaseIconImage" /* 5730 */;
 import _mod17448 from "module_17448" /* 17448 */;
 import noop from "module_19" /* 19 */;
 

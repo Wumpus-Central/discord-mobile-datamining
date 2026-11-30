@@ -2,17 +2,17 @@
 
 // Module 14409 (RoleSubscriptionPurchaseSystemMessage)
 import util from "util" /* 1112 */;
-import AvatarUtils from "AvatarUtils" /* 1413 */;
-import utils_AvatarUtils from "utils/AvatarUtils" /* 1416 */;
-import useMessageAuthor from "useMessageAuthor" /* 6770 */;
+import AvatarUtils from "AvatarUtils" /* 1414 */;
+import utils_AvatarUtils from "utils/AvatarUtils" /* 1417 */;
+import useMessageAuthor from "useMessageAuthor" /* 6771 */;
 import GuildRoleSubscriptionSystemMessageUtils from "GuildRoleSubscriptionSystemMessageUtils" /* 10610 */;
 import useAuthorWithProcessedColor from "useAuthorWithProcessedColor" /* 12010 */;
 import formatUsernameOnClickDefault from "formatUsernameOnClick" /* 14380 */;
 import createCommonMessageDefault from "createCommonMessage" /* 14381 */;
 import useIsStickerReplyEnabled from "useIsStickerReplyEnabled" /* 14391 */;
 import transformSticker from "transformSticker" /* 14392 */;
-import ChannelStore from "ChannelStore" /* 4892 */;
-import GuildStore from "GuildStore" /* 4914 */;
+import ChannelStore from "ChannelStore" /* 4893 */;
+import GuildStore from "GuildStore" /* 4915 */;
 
 require = fn;
 const SystemChannelFlags = fn(1071).SystemChannelFlags;

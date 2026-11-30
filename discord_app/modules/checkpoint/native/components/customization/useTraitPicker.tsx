@@ -8,7 +8,7 @@ import useAutoSelectTraitOption from "useAutoSelectTraitOption" /* 12935 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
-const rarityOrder = fn(6396).CHECKPOINT_RARITY_ORDER_MOBILE;
+const rarityOrder = fn(6397).CHECKPOINT_RARITY_ORDER_MOBILE;
 const size = fn(2);
 const result = size.fileFinishedImporting("modules/checkpoint/native/components/customization/useTraitPicker.tsx");
 

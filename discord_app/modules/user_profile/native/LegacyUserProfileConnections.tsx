@@ -3,18 +3,18 @@
 // Module 12065 (LegacyUserProfileConnections)
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1112 */;
-import native from "native" /* 1186 */;
-import HapticUtils from "HapticUtils" /* 5259 */;
-import Text_Text from "Text/Text" /* 5634 */;
-import ToastUtils from "ToastUtils" /* 5724 */;
-import PlatformsDefault from "Platforms" /* 6178 */;
-import ClipboardUtils from "ClipboardUtils" /* 7538 */;
-import MaskedLinkUtils from "MaskedLinkUtils" /* 7812 */;
+import native from "native" /* 1187 */;
+import HapticUtils from "HapticUtils" /* 5260 */;
+import Text_Text from "Text/Text" /* 5635 */;
+import ToastUtils from "ToastUtils" /* 5725 */;
+import PlatformsDefault from "Platforms" /* 6179 */;
+import ClipboardUtils from "ClipboardUtils" /* 7539 */;
+import MaskedLinkUtils from "MaskedLinkUtils" /* 7813 */;
 import noop from "module_19" /* 19 */;
-import LocaleStore from "LocaleStore" /* 2189 */;
-import UserRecord from "UserRecord" /* 1406 */;
-import StreamerModeStore from "StreamerModeStore" /* 5100 */;
-import UserProfileStore from "UserProfileStore" /* 6163 */;
+import LocaleStore from "LocaleStore" /* 2190 */;
+import UserRecord from "UserRecord" /* 1407 */;
+import StreamerModeStore from "StreamerModeStore" /* 5101 */;
+import UserProfileStore from "UserProfileStore" /* 6164 */;
 
 const require = globalThis.__r;
 
@@ -213,10 +213,10 @@ class ConnectedUserAccount {
             href: tmp,
             trusted: account.type !== constants.DOMAIN,
             onConfirm() {
-                account(6013).trackWithMetadata(constants.CONNECTED_ACCOUNT_VIEWED, { platform_type: type.type, other_user_id });
-                const obj = account(6013);
+                account(6014).trackWithMetadata(constants.CONNECTED_ACCOUNT_VIEWED, { platform_type: type.type, other_user_id });
+                const obj = account(6014);
                 const obj2 = { platform_type: type.type, other_user_id };
-                userId(5722).openURL(platformUserUrl);
+                userId(5723).openURL(platformUserUrl);
               }
           };
           MaskedLinkUtils.handleClick(obj2);
@@ -388,12 +388,12 @@ get_ActivityIndicator = fn(17);
 ({ Pressable: closure_4, View: hasOwnProperty } = get_ActivityIndicator);
 const Constants = fn(1071);
 ({ AnalyticEvents: closure_10, PlatformTypes: closure_11, ThemeTypes: closure_12 } = Constants);
-const MetadataFields = fn(6371).MetadataFields;
+const MetadataFields = fn(6372).MetadataFields;
 const jsxProd = fn(21);
 ({ jsx: closure_14, jsxs: closure_15, Fragment: closure_16 } = jsxProd);
-const createStyles = fn(5043);
-let obj = { connectedAccountContainer: { paddingHorizontal: 10, paddingVertical: fn(1190).FORM_ROW_VERTICAL_PADDING / 2 }, connectedAccount: { flexDirection: "row", alignItems: "center" }, connectedAccountNameContainer: { flex: 1, marginLeft: 8 }, connectedAccountName: { flexDirection: "row", alignItems: "center" }, connectedAccountNameText: null, connectedAccountNameCreatedAtText: null, connectedAccountOpenLink: null, connectedAccountOpenHide: null, verifiedCheckContainer: null, verifiedCheck: null, connectedAccountChildren: null, metadataItem: null, appConnectionNameContainer: null, connectedAccountPoweredByContainer: null, connectedAccountPoweredByAvatar: null, connectedAccountPoweredByText: null };
-let obj3 = { paddingHorizontal: 10, paddingVertical: fn(1190).FORM_ROW_VERTICAL_PADDING / 2 };
+const createStyles = fn(5044);
+let obj = { connectedAccountContainer: { paddingHorizontal: 10, paddingVertical: fn(1191).FORM_ROW_VERTICAL_PADDING / 2 }, connectedAccount: { flexDirection: "row", alignItems: "center" }, connectedAccountNameContainer: { flex: 1, marginLeft: 8 }, connectedAccountName: { flexDirection: "row", alignItems: "center" }, connectedAccountNameText: null, connectedAccountNameCreatedAtText: null, connectedAccountOpenLink: null, connectedAccountOpenHide: null, verifiedCheckContainer: null, verifiedCheck: null, connectedAccountChildren: null, metadataItem: null, appConnectionNameContainer: null, connectedAccountPoweredByContainer: null, connectedAccountPoweredByAvatar: null, connectedAccountPoweredByText: null };
+let obj3 = { paddingHorizontal: 10, paddingVertical: fn(1191).FORM_ROW_VERTICAL_PADDING / 2 };
 obj.connectedAccountNameText = { color: nativeDefault.colors.INTERACTIVE_TEXT_ACTIVE };
 let obj4 = { color: nativeDefault.colors.INTERACTIVE_TEXT_ACTIVE };
 obj.connectedAccountNameCreatedAtText = { color: nativeDefault.colors.TEXT_SUBTLE };
@@ -460,8 +460,8 @@ export default function LegacyUserProfileConnections(user) {
   }, items3);
   closure_129_0 = undefined;
   const obj2 = user(504);
-  const theme = user(5104).useThemeContext().theme;
-  const tmpResult = user(5104);
+  const theme = user(5105).useThemeContext().theme;
+  const tmpResult = user(5105);
   const items4 = [LocaleStore];
   closure_129_2 = user(504).useStateFromStores(items4, () => LocaleStore.locale);
   const mapped = memo.map((applicationRoleConnection, index) => {
@@ -471,12 +471,12 @@ export default function LegacyUserProfileConnections(user) {
   const id = user.id;
   closure_130_1 = undefined;
   const tmpResult5 = user(504);
-  const theme2 = user(5104).useThemeContext().theme;
-  const tmpResult6 = user(5104);
+  const theme2 = user(5105).useThemeContext().theme;
+  const tmpResult6 = user(5105);
   const items5 = [LocaleStore];
   closure_130_3 = user(504).useStateFromStores(items5, () => LocaleStore.locale);
   const tmpResult7 = user(504);
-  closure_130_4 = user(8277).usePlatformAllowed({ forUserProfile: true });
+  closure_130_4 = user(8278).usePlatformAllowed({ forUserProfile: true });
   const found = memo1.filter((type) => {
     value = PlatformsDefault.get(type.type);
     let tmp2 = null != value;

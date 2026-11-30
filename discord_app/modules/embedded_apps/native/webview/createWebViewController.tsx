@@ -2,7 +2,7 @@
 
 // Module 10208 (createWebViewController)
 import ComponentDispatchUtils from "ComponentDispatchUtils" /* 1107 */;
-import SentryUtilsDefault from "SentryUtils" /* 1242 */;
+import SentryUtilsDefault from "SentryUtils" /* 1243 */;
 import WebViewPostMessageTransportDefault from "WebViewPostMessageTransport" /* 10214 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 
@@ -11,7 +11,7 @@ const require = globalThis.__r;
 require = fn;
 let closure_4 = fn(10209).EMBEDDED_APP_DISALLOWED_NAVIGATION_MESSAGE;
 let ComponentActions = fn(1071).ComponentActions;
-const Constants = fn(5797);
+const Constants = fn(5798);
 ({ MAX_POST_MESSAGE_STRING_LENGTH: closure_6, TransportTypes: metroImportDefault } = Constants);
 const size = fn(2);
 let result = size.fileFinishedImporting("modules/embedded_apps/native/webview/createWebViewController.tsx");
@@ -35,9 +35,9 @@ export default function createWebViewController(id, contextSource) {
     if (1 === tmp7) {
       c5 = 0;
       closure_130_0 = closure_4;
-      closure_1(1242).captureException(closure_130_0);
+      closure_1(1243).captureException(closure_130_0);
       c7 = 3;
-      closure_1(1242);
+      closure_1(1243);
     } else if (arg0 === 1) {
       c7 = 3;
       throw value;

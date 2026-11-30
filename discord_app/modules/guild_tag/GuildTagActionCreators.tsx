@@ -1,9 +1,9 @@
 // === Module 15330: GuildTagActionCreators ===
 
 // Module 15330 (GuildTagActionCreators)
-import HTTPUtils from "HTTPUtils" /* 1285 */;
+import HTTPUtils from "HTTPUtils" /* 1286 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
-import UserStore from "UserStore" /* 1387 */;
+import UserStore from "UserStore" /* 1388 */;
 
 require = fn;
 let closure_6 = async function _adoptGuildIdentity() {

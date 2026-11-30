@@ -2,14 +2,14 @@
 
 // Module 10874 (TimestampSuggestionUtils)
 import util from "util" /* 1112 */;
-import _modDef2169 from "module_2169" /* 2169 */;
+import _modDef2170 from "module_2170" /* 2170 */;
 import _mod10875 from "module_10875" /* 10875 */;
 import _slicedToArray from "module_32" /* 32 */;
-import LocaleStore from "LocaleStore" /* 2189 */;
+import LocaleStore from "LocaleStore" /* 2190 */;
 
 require = fn;
 let items = ["h:mm:ssa", "h:mm:ss a", "H:mm:ss", "h:mma", "h:mm a", "H:mm", "HHmm", "ha", "h a", "H", "LT", "LTS"];
-let items1 = [_modDef2169.ISO_8601];
+let items1 = [_modDef2170.ISO_8601];
 const items2 = [...items];
 HermesBuiltin.arraySpread(new Set(items2), 1);
 const size = fn(2);
@@ -21,7 +21,7 @@ export function preloadTimestampParser() {
 export function queryTimestampSuggestions(arg0) {
   let obj = cloneResult1;
   if (cloneResult1 === undefined) {
-    obj = _modDef2169();
+    obj = _modDef2170();
   }
   if ("" === arg0) {
     let parsed;
@@ -48,7 +48,7 @@ export function queryTimestampSuggestions(arg0) {
     if (tmp14) {
       tmp14 = first.text === arg0;
     }
-    const obj2 = _modDef2169;
+    const obj2 = _modDef2170;
     if (tmp14) {
       const start = first.start;
       let invalidResult = obj2(start.date());
@@ -76,7 +76,7 @@ export function queryTimestampSuggestions(arg0) {
           if (!start2.isCertain("hour")) {
             const _Math = Math;
             const result = Math.round(cloneResult.valueOf() / 900000) * 900000;
-            obj5 = tmp20(2169)(result);
+            obj5 = tmp20(2170)(result);
           }
         }
         if (tmp14) {

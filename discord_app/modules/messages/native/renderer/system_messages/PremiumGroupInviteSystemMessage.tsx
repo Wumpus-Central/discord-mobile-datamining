@@ -7,10 +7,10 @@ import _modDef9639 from "module_9639" /* 9639 */;
 import createCommonMessageDefault from "createCommonMessage" /* 14381 */;
 import PremiumGroupInviteEmbed from "PremiumGroupInviteEmbed" /* 14437 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
-import ChannelStore from "ChannelStore" /* 4892 */;
+import ChannelStore from "ChannelStore" /* 4893 */;
 
 require = fn;
-const createStyles = fn(5043);
+const createStyles = fn(5044);
 let closure_5 = createStyles.createNativeStyleProperties({ iconTintColor: nativeDefault.colors.ICON_STRONG, iconDividerColor: nativeDefault.colors.ICON_STRONG });
 const size = fn(2);
 const result = size.fileFinishedImporting("modules/messages/native/renderer/system_messages/PremiumGroupInviteSystemMessage.tsx");

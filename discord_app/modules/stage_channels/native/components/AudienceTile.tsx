@@ -2,11 +2,11 @@
 
 // Module 10587 (AudienceTile)
 import nativeDefault from "native" /* 575 */;
-import native from "native" /* 1186 */;
-import useAudienceRequestToSpeakState from "useAudienceRequestToSpeakState" /* 6803 */;
-import StageChannelModalActionCreators from "StageChannelModalActionCreators" /* 7834 */;
+import native from "native" /* 1187 */;
+import useAudienceRequestToSpeakState from "useAudienceRequestToSpeakState" /* 6804 */;
+import StageChannelModalActionCreators from "StageChannelModalActionCreators" /* 7835 */;
 import noop from "module_19" /* 19 */;
-import GuildMemberStore from "GuildMemberStore" /* 4955 */;
+import GuildMemberStore from "GuildMemberStore" /* 4956 */;
 
 require = fn;
 function RaisedHandIcon(rtsState) {
@@ -31,7 +31,7 @@ function RaisedHandIcon(rtsState) {
 const View = fn(17).View;
 const jsxProd = fn(21);
 ({ jsx: hasOwnProperty, jsxs: closure_6 } = jsxProd);
-const createStyles = fn(5043);
+const createStyles = fn(5044);
 let obj = { touchableContainer: { overflow: "visible" }, container: { alignItems: "center" }, avatarContainer: { position: "relative", padding: 8, paddingTop: 0, paddingBottom: 4 }, raisedHandContainer: null, activeBackground: null, raisedHand: null, nameplateContainer: null, usernameText: null, faded: null };
 let size = { position: "absolute", top: -8, right: 0, height: 24, width: 24, alignItems: "center", justifyContent: "center", borderRadius: 12, borderWidth: 2, borderColor: nativeDefault.unsafe_rawColors.PRIMARY_800, backgroundColor: nativeDefault.colors.WHITE };
 obj.raisedHandContainer = size;

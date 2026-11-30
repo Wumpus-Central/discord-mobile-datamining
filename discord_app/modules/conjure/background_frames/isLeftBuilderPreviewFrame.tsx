@@ -1,8 +1,8 @@
 // === Module 15961: isLeftBuilderPreviewFrame ===
 
 // Module 15961 (isLeftBuilderPreviewFrame)
-import isConjureApplicationDefault from "isConjureApplication" /* 6945 */;
-import conjurePreviewSurface from "conjurePreviewSurface" /* 7677 */;
+import isConjureApplicationDefault from "isConjureApplication" /* 6946 */;
+import conjurePreviewSurface from "conjurePreviewSurface" /* 7678 */;
 import ConjureBuilderPreviewStore from "ConjureBuilderPreviewStore" /* 14748 */;
 
 require = fn;

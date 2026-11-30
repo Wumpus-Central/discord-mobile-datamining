@@ -2,9 +2,9 @@
 
 // Module 14374 (ForumPostActions)
 import Constants from "Constants" /* 1071 */;
-import ReactionUtils from "ReactionUtils" /* 4987 */;
-import _modDef7187 from "module_7187" /* 7187 */;
-import _modDef8599 from "module_8599" /* 8599 */;
+import ReactionUtils from "ReactionUtils" /* 4988 */;
+import _modDef7188 from "module_7188" /* 7188 */;
+import _modDef8600 from "module_8600" /* 8600 */;
 import renderer_EmbedUtils from "renderer/EmbedUtils" /* 8822 */;
 import size from "module_2" /* 2 */;
 
@@ -46,7 +46,7 @@ export function createDefaultReaction(arg0) {
       if (emojiName == null) {
         str = "";
       }
-      const obj = { id: "t", name: emojiName, animated: null, src: emojiId(str2[13]).getURL(emojiName), displayName: false };
+      const obj = { id: "t", name: emojiName, animated: null, src: emojiId(str2[13]).getURL(emojiName), displayName: "t" };
       let obj2 = emojiId(str2[13]);
       const obj9 = {
         expensive() {
@@ -72,17 +72,17 @@ export function createForumPostActions(arg0) {
   ({ hasReactions, showMediaPostSharePrompt } = arg0);
   const getAssetUriForEmbed = renderer_EmbedUtils.getAssetUriForEmbed;
   if (isFollowing) {
-    let assetUriForEmbed = getAssetUriForEmbed(_modDef7187);
+    let assetUriForEmbed = getAssetUriForEmbed(_modDef7188);
     let tmp6 = importDefault;
     let tmp8 = require;
   } else {
-    assetUriForEmbed = getAssetUriForEmbed(_modDef8599);
+    assetUriForEmbed = getAssetUriForEmbed(_modDef8600);
     tmp6 = importDefault;
     tmp8 = require;
   }
   if (null != assetUriForEmbed) {
     let stringResult;
-    const assetUriForEmbed1 = tmp8(8822).getAssetUriForEmbed(tmp6(5740));
+    const assetUriForEmbed1 = tmp8(8822).getAssetUriForEmbed(tmp6(5741));
     if (!hasReactions) {
       let emoji;
       if (defaultReaction != null) {
@@ -100,15 +100,15 @@ export function createForumPostActions(arg0) {
       obj.title = intl2.string(tmp8(1112).t["5uAO7d"]);
       const intl3 = tmp8(1112).intl;
       const obj2 = { helpArticleUrl: null };
-      const obj3 = { url: tmp6(2188).getCreatorSupportArticleURL(HelpdeskArticles.MEDIA_CHANNEL) };
+      const obj3 = { url: tmp6(2189).getCreatorSupportArticleURL(HelpdeskArticles.MEDIA_CHANNEL) };
       obj2.helpArticleUrl = obj3;
       obj.subtitle = intl3.formatToParts(tmp8(1112).t.YtCu5p, obj2);
       const intl4 = tmp8(1112).intl;
       obj.cta = intl4.string(tmp8(1112).t.C5UQC9);
-      const tmp6Result = tmp6(2188);
+      const tmp6Result = tmp6(2189);
       obj.icon = tmp8(8822).getAssetUriForEmbed(tmp6(14375));
       const tmp8Result3 = tmp8(8822);
-      obj.closeIcon = tmp8(8822).getAssetUriForEmbed(tmp6(7444));
+      obj.closeIcon = tmp8(8822).getAssetUriForEmbed(tmp6(7445));
       tmp14 = obj;
       const tmp8Result4 = tmp8(8822);
     }
@@ -131,7 +131,7 @@ export function createForumPostActions(arg0) {
     return obj4;
   } else {
     const _HermesInternal = HermesInternal;
-    tmp6(1242).captureMessage("Forum follow is null. isFollowing: " + isFollowing + " icon: " + tmp6(isFollowing ? 7187 : 8599));
-    const tmp6Result2 = tmp6(1242);
+    tmp6(1243).captureMessage("Forum follow is null. isFollowing: " + isFollowing + " icon: " + tmp6(isFollowing ? 7188 : 8600));
+    const tmp6Result2 = tmp6(1243);
   }
 }

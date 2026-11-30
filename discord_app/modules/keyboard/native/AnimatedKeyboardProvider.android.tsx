@@ -2,7 +2,7 @@
 
 // Module 16026 (AnimatedKeyboardProvider)
 import AnimatedKeyboardProviderControllerDefault from "AnimatedKeyboardProviderController" /* 16027 */;
-import NativeSafeAreaInsetsModule from "NativeSafeAreaInsetsModule" /* 1641 */;
+import NativeSafeAreaInsetsModule from "NativeSafeAreaInsetsModule" /* 1642 */;
 
 const result = NativeSafeAreaInsetsModule.setNavigationBarContrastEnforced(false);
 const size = fn(2);

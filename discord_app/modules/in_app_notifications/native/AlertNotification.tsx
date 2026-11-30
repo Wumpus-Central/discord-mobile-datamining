@@ -3,15 +3,15 @@
 // Module 10735 (AlertNotification)
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1112 */;
-import transitionToChannel from "transitionToChannel" /* 6126 */;
+import transitionToChannel from "transitionToChannel" /* 6127 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
 const View = fn(17).View;
 const jsxProd = fn(21);
 ({ jsx: hasOwnProperty, Fragment: closure_6, jsxs: metroImportDefault } = jsxProd);
-let size = { shape: fn(9421).CutoutShape.RoundedRect, x: fn(7052).ImageSizes[fn(undefined, 7052).GuildIconSizes.NORMAL] - -6 - 24, y: -6, width: 24, height: 24, cornerRadius: nativeDefault.radii.sm };
-const createStyles = fn(5043);
+let size = { shape: fn(9421).CutoutShape.RoundedRect, x: fn(7053).ImageSizes[fn(undefined, 7053).GuildIconSizes.NORMAL] - -6 - 24, y: -6, width: 24, height: 24, cornerRadius: nativeDefault.radii.sm };
+const createStyles = fn(5044);
 let closure_9 = createStyles.createStyles({ warningBadge: { position: "absolute", top: -6, right: -6, width: 24, height: 24, alignItems: "center", justifyContent: "center" }, warningIcon: { width: 16, height: 16 } });
 size = fn(2);
 const result = size.fileFinishedImporting("modules/in_app_notifications/native/AlertNotification.tsx");
@@ -55,11 +55,11 @@ export default function AlertNotification(notification) {
   const items2 = [size];
   obj4.cutouts = items2;
   let obj = channel(10631);
-  obj4.children = closure_5(guild(7052), { guild, selected: false });
+  obj4.children = closure_5(guild(7053), { guild, selected: false });
   const items3 = [closure_5(guild(9421), obj4), ];
   const obj5 = { style: tmp.warningBadge, children: null };
   const tmp8 = guild(9421);
-  obj5.children = closure_5(channel(7942).WarningIcon, { style: tmp.warningIcon, color: guild(575).colors.ICON_FEEDBACK_WARNING });
+  obj5.children = closure_5(channel(7943).WarningIcon, { style: tmp.warningIcon, color: guild(575).colors.ICON_FEEDBACK_WARNING });
   items3[1] = closure_5(View, obj5);
   obj3.children = items3;
   obj2.icon = closure_7(closure_6, obj3);

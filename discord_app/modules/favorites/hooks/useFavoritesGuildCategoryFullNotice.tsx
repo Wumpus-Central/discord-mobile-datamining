@@ -3,13 +3,13 @@
 // Module 17850 (useFavoritesGuildCategoryFullNotice)
 import initialize from "initialize" /* 504 */;
 import util from "util" /* 1112 */;
-import _modDef3857 from "module_3857" /* 3857 */;
-import FavoritesUtils from "FavoritesUtils" /* 4917 */;
+import _modDef3858 from "module_3858" /* 3858 */;
+import FavoritesUtils from "FavoritesUtils" /* 4918 */;
 import FavoritesHooks from "FavoritesHooks" /* 10744 */;
-import FavoriteStore from "FavoriteStore" /* 4895 */;
+import FavoriteStore from "FavoriteStore" /* 4896 */;
 
 require = fn;
-const FavoritesConstants = fn(4905);
+const FavoritesConstants = fn(4906);
 ({ FAVORITES_AUTO_ADD_THREADS_OWN_CATEGORY: closure_4, FAVORITES_AUTO_ADDED_THREADS_CATEGORY_NAME: hasOwnProperty } = FavoritesConstants);
 const ChannelTypes = fn(1071).ChannelTypes;
 const size = fn(2);
@@ -35,9 +35,9 @@ export default function useFavoritesGuildCategoryFullNotice(getGuildId, str) {
             if (formatted === hasOwnProperty.toLowerCase()) {
               const obj2 = { label: null, tooltip: null };
               const intl = util.intl;
-              obj2.label = intl.string(_modDef3857.WsUrMD);
+              obj2.label = intl.string(_modDef3858.WsUrMD);
               const intl2 = util.intl;
-              obj2.tooltip = intl2.string(_modDef3857.dW9Kov);
+              obj2.tooltip = intl2.string(_modDef3858.dW9Kov);
               tmp6 = obj2;
             }
           }

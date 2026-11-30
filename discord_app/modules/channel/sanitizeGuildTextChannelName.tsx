@@ -1,6 +1,6 @@
-// === Module 6808: sanitizeGuildTextChannelName ===
+// === Module 6809: sanitizeGuildTextChannelName ===
 
-// Module 6808 (sanitizeGuildTextChannelName)
+// Module 6809 (sanitizeGuildTextChannelName)
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/channel/sanitizeGuildTextChannelName.tsx");

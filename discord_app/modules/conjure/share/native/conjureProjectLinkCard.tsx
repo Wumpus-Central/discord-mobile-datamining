@@ -8,11 +8,11 @@ import conjureSharedProjectCoverTargetDefault from "conjureSharedProjectCoverTar
 import useAuthorWithProcessedColor from "useAuthorWithProcessedColor" /* 12010 */;
 import createDisplayNameStylesMobile from "createDisplayNameStylesMobile" /* 12011 */;
 import _objectWithoutProperties from "_objectWithoutProperties" /* 109 */;
-import AccessibilityStore from "AccessibilityStore" /* 5044 */;
-import ApplicationStore from "ApplicationStore" /* 2165 */;
-import ChannelStore from "ChannelStore" /* 4892 */;
-import UserStore from "UserStore" /* 1387 */;
-import ConjureProjectStore from "ConjureProjectStore" /* 6934 */;
+import AccessibilityStore from "AccessibilityStore" /* 5045 */;
+import ApplicationStore from "ApplicationStore" /* 2166 */;
+import ChannelStore from "ChannelStore" /* 4893 */;
+import UserStore from "UserStore" /* 1388 */;
+import ConjureProjectStore from "ConjureProjectStore" /* 6935 */;
 import ConjureSharedProjectStore from "ConjureSharedProjectStore" /* 12004 */;
 
 require = fn;
@@ -109,7 +109,7 @@ function readConjureProjectLinkCard(applicationId, ticket, memo2) {
   return null;
 }
 let closure_3 = ["application"];
-const canRemixProject = fn(6934).canRemixProject;
+const canRemixProject = fn(6935).canRemixProject;
 const size = fn(2);
 const result = size.fileFinishedImporting("modules/conjure/share/native/conjureProjectLinkCard.tsx");
 

@@ -2,7 +2,7 @@
 
 // Module 8778 (RiotGamesNeutralIcon)
 import nativeDefault from "native" /* 575 */;
-import BaseIconImage from "BaseIconImage" /* 5729 */;
+import BaseIconImage from "BaseIconImage" /* 5730 */;
 import _mod8779 from "module_8779" /* 8779 */;
 import noop from "module_19" /* 19 */;
 

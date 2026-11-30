@@ -3,13 +3,13 @@
 // Module 19916 (NotificationSettingsModalStore)
 import initializeDefault from "initialize" /* 504 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
-import ChannelRecord from "ChannelRecord" /* 4896 */;
-import getFlattedChannelListDefault from "getFlattedChannelList" /* 7469 */;
-import GuildCategoryStore from "GuildCategoryStore" /* 7468 */;
-import GuildChannelStore from "GuildChannelStore" /* 4973 */;
-import GuildMemberCountStore from "GuildMemberCountStore" /* 5664 */;
-import GuildStore from "GuildStore" /* 4914 */;
-import UserGuildSettingsStore from "UserGuildSettingsStore" /* 6167 */;
+import ChannelRecord from "ChannelRecord" /* 4897 */;
+import getFlattedChannelListDefault from "getFlattedChannelList" /* 7470 */;
+import GuildCategoryStore from "GuildCategoryStore" /* 7469 */;
+import GuildChannelStore from "GuildChannelStore" /* 4974 */;
+import GuildMemberCountStore from "GuildMemberCountStore" /* 5665 */;
+import GuildStore from "GuildStore" /* 4915 */;
+import UserGuildSettingsStore from "UserGuildSettingsStore" /* 6168 */;
 import Constants from "Constants" /* 1071 */;
 import size from "module_2" /* 2 */;
 

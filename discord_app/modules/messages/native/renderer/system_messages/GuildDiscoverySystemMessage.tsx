@@ -3,8 +3,8 @@
 // Module 14398 (GuildDiscoverySystemMessage)
 import util from "util" /* 1112 */;
 import createCommonMessageDefault from "createCommonMessage" /* 14381 */;
-import ChannelStore from "ChannelStore" /* 4892 */;
-import GuildStore from "GuildStore" /* 4914 */;
+import ChannelStore from "ChannelStore" /* 4893 */;
+import GuildStore from "GuildStore" /* 4915 */;
 
 require = fn;
 const size = fn(2);

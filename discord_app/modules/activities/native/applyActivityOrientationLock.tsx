@@ -1,7 +1,7 @@
 // === Module 19423: applyActivityOrientationLock ===
 
 // Module 19423 (applyActivityOrientationLock)
-import EmbeddedActivityOrientationLockState from "EmbeddedActivityOrientationLockState" /* 2146 */;
+import EmbeddedActivityOrientationLockState from "EmbeddedActivityOrientationLockState" /* 2147 */;
 import applyOrientationLock from "applyOrientationLock" /* 13856 */;
 import size from "module_2" /* 2 */;
 

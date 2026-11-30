@@ -3,16 +3,16 @@
 // Module 11918 (ChatBanner)
 import SnowflakeUtilsDefault from "SnowflakeUtils" /* 11 */;
 import nativeDefault from "native" /* 575 */;
-import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1256 */;
-import AppAnalyticsUtils from "AppAnalyticsUtils" /* 6013 */;
-import ReadStateActionCreators from "ReadStateActionCreators" /* 7467 */;
-import OptInChannelsActionCreators from "OptInChannelsActionCreators" /* 7470 */;
-import ThreadActionCreatorsDefault from "ThreadActionCreators" /* 8114 */;
+import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1257 */;
+import AppAnalyticsUtils from "AppAnalyticsUtils" /* 6014 */;
+import ReadStateActionCreators from "ReadStateActionCreators" /* 7468 */;
+import OptInChannelsActionCreators from "OptInChannelsActionCreators" /* 7471 */;
+import ThreadActionCreatorsDefault from "ThreadActionCreators" /* 8115 */;
 import useShowChannelOptInNoticeDefault from "useShowChannelOptInNotice" /* 11920 */;
 import useAllowedChatOverlaysDefault from "useAllowedChatOverlays" /* 11921 */;
 import noop from "module_19" /* 19 */;
-import GatewayConnectionStore from "GatewayConnectionStore" /* 5849 */;
-import ReadStateStore from "ReadStateStore" /* 6932 */;
+import GatewayConnectionStore from "GatewayConnectionStore" /* 5850 */;
+import ReadStateStore from "ReadStateStore" /* 6933 */;
 
 require = fn;
 class OptInChannelBanner {
@@ -81,10 +81,10 @@ function ArchivedLockedThreadChatBanner(channel) {
     obj2.banner_type = "thread";
     obj.track(constants3.CHANNEL_BANNER_VIEWED, obj2);
   }, items);
-  let canUnarchiveThread = channel(7628).useCanUnarchiveThread(channel);
+  let canUnarchiveThread = channel(7629).useCanUnarchiveThread(channel);
   let obj2 = { style: tmp.threadBannerContainer, children: null };
   let obj3 = { lineClamp: 4, style: tmp.threadBannerTitle, variant: "body-sm/medium", color: "text-default", children: null };
-  let obj = channel(7628);
+  let obj = channel(7629);
   const intl = channel(1112).intl;
   const string = intl.string;
   const t = channel(1112).t;
@@ -94,7 +94,7 @@ function ArchivedLockedThreadChatBanner(channel) {
     stringResult = string(t.rEeodK);
   }
   obj3.children = stringResult;
-  const items1 = [closure_12(channel(5634).Text, obj3), ];
+  const items1 = [closure_12(channel(5635).Text, obj3), ];
   if (canUnarchiveThread) {
     let obj4 = { style: tmp.threadBannerButton, children: null };
     const obj5 = { variant: "secondary", size: "sm", text: null, onPress: null };
@@ -110,7 +110,7 @@ function ArchivedLockedThreadChatBanner(channel) {
       obj.track(constants3.CHANNEL_BANNER_CTA_CLICKED, obj2);
       ThreadActionCreatorsDefault.unarchiveThread(channel, false);
     };
-    obj4.children = closure_12(tmp3(5641).Button, obj5);
+    obj4.children = closure_12(tmp3(5642).Button, obj5);
     canUnarchiveThread = closure_12(closure_4, obj4);
   }
   items1[1] = canUnarchiveThread;
@@ -129,10 +129,10 @@ function LockedThreadChatBanner(channel) {
     obj2.banner_type = "thread";
     obj.track(constants3.CHANNEL_BANNER_VIEWED, obj2);
   }, items);
-  let isThreadModerator = channel(7628).useIsThreadModerator(channel);
+  let isThreadModerator = channel(7629).useIsThreadModerator(channel);
   let obj2 = { style: tmp.threadBannerContainer, children: null };
   let obj3 = { lineClamp: 4, style: tmp.threadBannerTitle, variant: "body-sm/medium", color: "text-default", children: null };
-  let obj = channel(7628);
+  let obj = channel(7629);
   const intl = channel(1112).intl;
   const string = intl.string;
   const t = channel(1112).t;
@@ -142,7 +142,7 @@ function LockedThreadChatBanner(channel) {
     stringResult = string(t["V/JF2N"]);
   }
   obj3.children = stringResult;
-  const items1 = [closure_12(channel(5634).Text, obj3), ];
+  const items1 = [closure_12(channel(5635).Text, obj3), ];
   if (isThreadModerator) {
     let obj4 = { style: tmp.threadBannerButton, children: null };
     const obj5 = { variant: "secondary", size: "sm", text: null, onPress: null };
@@ -158,7 +158,7 @@ function LockedThreadChatBanner(channel) {
       obj.track(constants3.CHANNEL_BANNER_CTA_CLICKED, obj2);
       ThreadActionCreatorsDefault.unlockThread(channel);
     };
-    obj4.children = closure_12(tmp3(5641).Button, obj5);
+    obj4.children = closure_12(tmp3(5642).Button, obj5);
     isThreadModerator = closure_12(closure_4, obj4);
   }
   items1[1] = isThreadModerator;
@@ -185,9 +185,9 @@ function NewMessagesChatBar(channel) {
       const intl = XSmallBoldIcon(1112).intl;
       const obj4 = { count: unreadCount, timestamp: channel.oldestUnreadTimestamp };
       obj3.children = intl.format(ReadStateStore.isEstimated(channel.id) ? t.wvtbbG : t["BctFH/"], obj4);
-      obj2.children = closure_12(XSmallBoldIcon(5634).Text, obj3);
-      const items1 = [closure_12(XSmallBoldIcon(6152).PressableOpacity, obj2), ];
-      handleScrollToNewMessages = XSmallBoldIcon(6152).PressableOpacity;
+      obj2.children = closure_12(XSmallBoldIcon(5635).Text, obj3);
+      const items1 = [closure_12(XSmallBoldIcon(6153).PressableOpacity, obj2), ];
+      handleScrollToNewMessages = XSmallBoldIcon(6153).PressableOpacity;
       const obj5 = { style: stringResult.newMessageBarCloseButton, accessibilityRole: "button", accessibilityLabel: null, onPress: null, children: null };
       const intl2 = XSmallBoldIcon(1112).intl;
       stringResult = intl2.string(XSmallBoldIcon(1112).t.e6RscS);
@@ -215,7 +215,7 @@ const Constants = fn(1071);
 ({ AnalyticsObjectTypes: closure_8, AnalyticsObjects: closure_9, AnalyticEvents: closure_10, AnalyticsSections: closure_11 } = Constants);
 const jsxProd = fn(21);
 ({ jsx: closure_12, jsxs: map1 } = jsxProd);
-const createStyles = fn(5043);
+const createStyles = fn(5044);
 let obj2 = { threadBannerContainer: { alignSelf: "stretch", minHeight: 60, flexDirection: "row", paddingHorizontal: 16, paddingVertical: 12, alignItems: "center", flexGrow: 0, zIndex: 100, backgroundColor: nativeDefault.colors.BACKGROUND_SURFACE_HIGH }, threadBannerTitle: { flex: 1, lineHeight: 18 }, threadBannerButton: { flexGrow: 0, paddingVertical: 7, paddingHorizontal: 16, marginLeft: 16 }, newMessageBar: null, newMessageBarTextContainer: null, newMessageBarCloseButton: null, optInChannelBannerContainer: null, topBorder: null, optInChannelBannerText: null, optInChannelBannerButtonContainer: null };
 let obj3 = { alignSelf: "stretch", minHeight: 60, flexDirection: "row", paddingHorizontal: 16, paddingVertical: 12, alignItems: "center", flexGrow: 0, zIndex: 100, backgroundColor: nativeDefault.colors.BACKGROUND_SURFACE_HIGH };
 obj2.newMessageBar = { backgroundColor: nativeDefault.colors.BACKGROUND_BRAND, flexDirection: "row", justifyContent: "center", alignItems: "center", overflow: "hidden", zIndex: 100, minHeight: 45 };

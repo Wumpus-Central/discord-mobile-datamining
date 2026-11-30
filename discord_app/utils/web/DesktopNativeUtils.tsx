@@ -1,14 +1,14 @@
-// === Module 7024: DesktopNativeUtils ===
+// === Module 7025: DesktopNativeUtils ===
 
-// Module 7024 (DesktopNativeUtils)
+// Module 7025 (DesktopNativeUtils)
 import logger_Logger from "logger/Logger" /* 4 */;
 import Storage3 from "Storage" /* 510 */;
-import discord_common_DiscordNative from "discord_common/DiscordNative" /* 5856 */;
-import Client from "Client" /* 6784 */;
-import DomainMigrationUtils from "DomainMigrationUtils" /* 7025 */;
-import GameDetectionDebugLevel from "GameDetectionDebugLevel" /* 7026 */;
-import IPCEvents from "IPCEvents" /* 7027 */;
-import FileExtensionUtils from "FileExtensionUtils" /* 7028 */;
+import discord_common_DiscordNative from "discord_common/DiscordNative" /* 5857 */;
+import Client from "Client" /* 6785 */;
+import DomainMigrationUtils from "DomainMigrationUtils" /* 7026 */;
+import GameDetectionDebugLevel from "GameDetectionDebugLevel" /* 7027 */;
+import IPCEvents from "IPCEvents" /* 7028 */;
+import FileExtensionUtils from "FileExtensionUtils" /* 7029 */;
 import _slicedToArray from "module_32" /* 32 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 
@@ -882,7 +882,7 @@ obj2.copyImage = function copyImage(arg0, arg1) {
             closure_129_0 = undefined;
             closure_129_1 = undefined;
             closure_129_2 = undefined;
-            tmp2(38)(closure_0(1379).isPlatformEmbedded, "Copy image method called outside native app");
+            tmp2(38)(closure_0(1380).isPlatformEmbedded, "Copy image method called outside native app");
             tmp2(38)(typeof DiscordNative.clipboard.copyImage === "function", "Copy image not supported");
             c3 = 1;
             c4 = 1;
@@ -899,7 +899,7 @@ obj2.copyImage = function copyImage(arg0, arg1) {
             return obj5;
           } else {
             closure_129_0 = value;
-            closure_129_1 = closure_0(7028).decideFileExtension(closure_130_0, closure_130_1);
+            closure_129_1 = closure_0(7029).decideFileExtension(closure_130_0, closure_130_1);
             if (null != closure_129_1) {
               if (set2.has(closure_129_1)) {
                 closure_0 = closure_130_1;
@@ -936,7 +936,7 @@ obj2.copyImage = function copyImage(arg0, arg1) {
             }
             const _HermesInternal = HermesInternal;
             combined = "image." + closure_129_1;
-            const obj11 = closure_0(7028);
+            const obj11 = closure_0(7029);
           }
         } else if (2 === tmp5) {
           if (arg0 === 1) {
@@ -1105,10 +1105,10 @@ obj2.saveImage = function saveImage(arg0, arg1, arg2) {
             closure_133_3 = undefined;
             closure_133_4 = undefined;
             closure_133_5 = undefined;
-            png(38)(unknown(1379).isPlatformEmbedded, "Save image method called outside native app");
+            png(38)(unknown(1380).isPlatformEmbedded, "Save image method called outside native app");
             const tmp84 = png(38);
             let tmp54 = closure_0;
-            const toURLSafeResult = png(1380).toURLSafe(closure_0);
+            const toURLSafeResult = png(1381).toURLSafe(closure_0);
             if (null == toURLSafeResult) {
               c10 = 3;
               const obj4 = { value: constants.ERRORED, done: true };
@@ -1133,7 +1133,7 @@ obj2.saveImage = function saveImage(arg0, arg1, arg2) {
                 }
                 const str3 = str2.replace(closure_1_21, "");
               } else if (!str.includes(".")) {
-                const decideFileExtensionResult = unknown(7028).decideFileExtension(tmp54, closure_1);
+                const decideFileExtensionResult = unknown(7029).decideFileExtension(tmp54, closure_1);
                 dependencyMap = decideFileExtensionResult;
                 png = dependencyMap;
                 if (dependencyMap == null) {
@@ -1141,13 +1141,13 @@ obj2.saveImage = function saveImage(arg0, arg1, arg2) {
                 }
                 const _HermesInternal = HermesInternal;
                 closure_133_0 = "" + str + "." + png;
-                const obj9 = unknown(7028);
+                const obj9 = unknown(7029);
               }
               tmp54 = getImageData(tmp54);
               c9 = 1;
               c10 = 1;
             }
-            const obj13 = png(1380);
+            const obj13 = png(1381);
           }
         } else if (1 === tmp8) {
           if (arg0 === 1) {
@@ -1357,8 +1357,8 @@ obj2.downloadMLModelFile = function downloadMLModelFile(arg0, arg1, arg2) {
   closure_1 = arg1;
   closure_2 = arg2;
   return (async () => {
-    v1(38)(v3(1379).isPlatformEmbedded, "Download ML model file method called outside native app");
-    v1(38)(null != v1(1380).toURLSafe(closure_0), "Could not download ML model, fileSrc was not a valid path");
+    v1(38)(v3(1380).isPlatformEmbedded, "Download ML model file method called outside native app");
+    v1(38)(null != v1(1381).toURLSafe(closure_0), "Could not download ML model, fileSrc was not a valid path");
     fileManager = fileManager.fileManager;
     await fileManager.maybeDownloadMLModelFile(closure_0, closure_1, closure_2);
     return value;
@@ -1392,8 +1392,8 @@ obj2.downloadClipsFile = function downloadClipsFile(arg0, arg1, arg2) {
   closure_1 = arg1;
   closure_2 = arg2;
   return (async () => {
-    v1(38)(v3(1379).isPlatformEmbedded, "Download clips file method called outside native app");
-    v1(38)(null != v1(1380).toURLSafe(closure_0), "Could not download clips file, fileSrc was not a valid path");
+    v1(38)(v3(1380).isPlatformEmbedded, "Download clips file method called outside native app");
+    v1(38)(null != v1(1381).toURLSafe(closure_0), "Could not download clips file, fileSrc was not a valid path");
     fileManager = fileManager.fileManager;
     await fileManager.maybeDownloadClipsFile(closure_0, closure_1, closure_2);
     return value;
@@ -1434,8 +1434,8 @@ obj2.downloadOpenH264 = function downloadOpenH264(arg0, arg1, arg2, arg3) {
   closure_2 = arg2;
   closure_3 = arg3;
   return (async () => {
-    v1(38)(v3(1379).isPlatformEmbedded, "Download OpenH264 file method called outside native app");
-    v1(38)(null != v1(1380).toURLSafe(closure_0), "Could not download OpenH264, fileSrc was not a valid path");
+    v1(38)(v3(1380).isPlatformEmbedded, "Download OpenH264 file method called outside native app");
+    v1(38)(null != v1(1381).toURLSafe(closure_0), "Could not download OpenH264, fileSrc was not a valid path");
     fileManager = fileManager.fileManager;
     await fileManager.maybeDownloadOpenH264(closure_0, closure_1, closure_2, closure_3);
     return value;

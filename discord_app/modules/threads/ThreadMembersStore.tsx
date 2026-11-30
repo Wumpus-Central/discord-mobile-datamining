@@ -1,11 +1,11 @@
-// === Module 8122: ThreadMembersStore ===
+// === Module 8123: ThreadMembersStore ===
 
-// Module 8122 (ThreadMembersStore)
+// Module 8123 (ThreadMembersStore)
 import applyDefault from "apply" /* 12 */;
 import initializeDefault from "initialize" /* 504 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
-import ChannelRecord from "ChannelRecord" /* 4896 */;
-import ChannelStore from "ChannelStore" /* 4892 */;
+import ChannelRecord from "ChannelRecord" /* 4897 */;
+import ChannelStore from "ChannelStore" /* 4893 */;
 import size from "module_2" /* 2 */;
 
 function updateFromGuild(threads) {

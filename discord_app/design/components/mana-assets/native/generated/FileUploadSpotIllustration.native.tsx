@@ -1,7 +1,7 @@
 // === Module 19326: FileUploadSpotIllustration ===
 
 // Module 19326 (FileUploadSpotIllustration)
-import assetHelpers from "assetHelpers" /* 7261 */;
+import assetHelpers from "assetHelpers" /* 7262 */;
 import _modDef19327 from "module_19327" /* 19327 */;
 import _modDef19328 from "module_19328" /* 19328 */;
 import _modDef19329 from "module_19329" /* 19329 */;

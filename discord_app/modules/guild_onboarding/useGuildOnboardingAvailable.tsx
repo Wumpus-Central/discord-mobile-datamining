@@ -1,7 +1,7 @@
 // === Module 12039: useGuildOnboardingAvailable ===
 
 // Module 12039 (useGuildOnboardingAvailable)
-import ImpersonateStore from "ImpersonateStore" /* 4948 */;
+import ImpersonateStore from "ImpersonateStore" /* 4949 */;
 
 const require = globalThis.__r;
 

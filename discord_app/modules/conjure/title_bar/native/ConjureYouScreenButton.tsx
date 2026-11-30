@@ -3,8 +3,8 @@
 // Module 14275 (ConjureYouScreenButton)
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1112 */;
-import Link from "Link" /* 1502 */;
-import _modDef4245 from "module_4245" /* 4245 */;
+import Link from "Link" /* 1503 */;
+import _modDef4246 from "module_4246" /* 4246 */;
 import MagicWandIcon from "MagicWandIcon" /* 11497 */;
 import useConjureWandStatusDefault from "useConjureWandStatus" /* 14276 */;
 import YouScreenNavIconDefault from "YouScreenNavIcon" /* 14282 */;
@@ -15,7 +15,7 @@ import noop from "module_19" /* 19 */;
 
 require = fn;
 const jsx = fn(21).jsx;
-const createStyles = fn(5043);
+const createStyles = fn(5044);
 let obj = { dot: { backgroundColor: nativeDefault.colors.BACKGROUND_BRAND } };
 let closure_4 = createStyles.createStyles(obj);
 let obj3 = { backgroundColor: nativeDefault.colors.BACKGROUND_BRAND };
@@ -38,7 +38,7 @@ export default noop.memo(function ConjureYouScreenButton() {
   obj2.icon = tmp7Result;
   obj2.accessibilityLabel = accessibilityLabel;
   const intl = util.intl;
-  obj2.label = intl.string(_modDef4245.uk6jhJ);
+  obj2.label = intl.string(_modDef4246.uk6jhJ);
   obj2.onPress = openConjureProjectsSheetDefault;
   obj2.showRedDot = hasBadge;
   obj2.dotStyle = tmp.dot;

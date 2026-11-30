@@ -3,11 +3,11 @@
 // Module 13170 (AppLauncherViewAllScreen)
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1112 */;
-import native from "native" /* 1186 */;
-import Text_Text from "Text/Text" /* 5634 */;
-import ApplicationCommandTypes from "ApplicationCommandTypes" /* 5695 */;
-import Pressables from "Pressables" /* 6152 */;
-import ArrowLargeLeftIcon from "ArrowLargeLeftIcon" /* 7195 */;
+import native from "native" /* 1187 */;
+import Text_Text from "Text/Text" /* 5635 */;
+import ApplicationCommandTypes from "ApplicationCommandTypes" /* 5696 */;
+import Pressables from "Pressables" /* 6153 */;
+import ArrowLargeLeftIcon from "ArrowLargeLeftIcon" /* 7196 */;
 import AppLauncherContext from "AppLauncherContext" /* 12154 */;
 import AppLauncherNativeUtils from "AppLauncherNativeUtils" /* 13023 */;
 import AppLauncherBackButton from "AppLauncherBackButton" /* 13100 */;
@@ -15,13 +15,13 @@ import noop from "module_19" /* 19 */;
 
 require = fn;
 const View = fn(17).View;
-const AppLauncherNativeConstants = fn(1500);
+const AppLauncherNativeConstants = fn(1501);
 const DEFAULT_CONTENT_PADDING = AppLauncherNativeConstants.DEFAULT_CONTENT_PADDING;
 let closure_6 = AppLauncherNativeConstants.FLASH_LIST_ITEM_IMPRESSION_VIEWABILITY_CONFIG;
 const jsxProd = fn(21);
 ({ jsx: metroImportDefault, jsxs: closure_8 } = jsxProd);
 let closure_9 = { bottom: 4 };
-const createStyles = fn(5043);
+const createStyles = fn(5044);
 let obj2 = { container: { height: "100%", backgroundColor: nativeDefault.colors.MOBILE_KEYBOARD_PANEL_BACKGROUND, flex: 1, flexDirection: "column", paddingBottom: 12 }, header: null, list: null, backButton: null };
 let obj3 = { height: "100%", backgroundColor: nativeDefault.colors.MOBILE_KEYBOARD_PANEL_BACKGROUND, flex: 1, flexDirection: "column", paddingBottom: 12 };
 obj2.header = { flexDirection: "row", alignItems: "center", justifyContent: "space-between", height: 24, backgroundColor: nativeDefault.colors.MOBILE_KEYBOARD_PANEL_BACKGROUND, paddingHorizontal: DEFAULT_CONTENT_PADDING, marginBottom: 12 };

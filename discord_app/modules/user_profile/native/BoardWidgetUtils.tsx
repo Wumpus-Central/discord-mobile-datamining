@@ -1,8 +1,8 @@
 // === Module 14686: BoardWidgetUtils ===
 
 // Module 14686 (BoardWidgetUtils)
-import UserProfileGameWidgetTypes from "UserProfileGameWidgetTypes" /* 6171 */;
-import UserProfileApplicationWidgetTypes from "UserProfileApplicationWidgetTypes" /* 6174 */;
+import UserProfileGameWidgetTypes from "UserProfileGameWidgetTypes" /* 6172 */;
+import UserProfileApplicationWidgetTypes from "UserProfileApplicationWidgetTypes" /* 6175 */;
 import WidgetUtils from "WidgetUtils" /* 14578 */;
 import size from "module_2" /* 2 */;
 

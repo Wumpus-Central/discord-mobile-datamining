@@ -2,8 +2,8 @@
 
 // Module 10277 (GlobalStatusContent)
 import nativeDefault from "native" /* 575 */;
-import useSafeAreaInsetsDefault from "useSafeAreaInsets" /* 1629 */;
-import useThemeDefault from "useTheme" /* 5252 */;
+import useSafeAreaInsetsDefault from "useSafeAreaInsets" /* 1630 */;
+import useThemeDefault from "useTheme" /* 5253 */;
 import ChannelCallModalDefault from "ChannelCallModal" /* 10016 */;
 import StatusBarDefault from "StatusBar" /* 10020 */;
 import useCanSpeakInChannelDefault from "useCanSpeakInChannel" /* 10043 */;
@@ -11,10 +11,10 @@ import useIsInvitedToSpeakDefault from "useIsInvitedToSpeak" /* 10268 */;
 import useVoiceStateForRemoteSessionDefault from "useVoiceStateForRemoteSession" /* 10271 */;
 import GlobalStageChannelStatusDefault from "GlobalStageChannelStatus" /* 10278 */;
 import noop from "module_19" /* 19 */;
-import ChannelStore from "ChannelStore" /* 4892 */;
-import GuildStore from "GuildStore" /* 4914 */;
-import RTCConnectionStore from "RTCConnectionStore" /* 5851 */;
-import SessionsStore from "SessionsStore" /* 5853 */;
+import ChannelStore from "ChannelStore" /* 4893 */;
+import GuildStore from "GuildStore" /* 4915 */;
+import RTCConnectionStore from "RTCConnectionStore" /* 5852 */;
+import SessionsStore from "SessionsStore" /* 5854 */;
 
 const require = globalThis.__r;
 
@@ -24,7 +24,7 @@ const RTC_PANEL_HEIGHT = fn(10270).RTC_PANEL_HEIGHT;
 const RTCConnectionStates = fn(1071).RTCConnectionStates;
 const jsxProd = fn(21);
 ({ jsx: closure_10, jsxs: closure_11 } = jsxProd);
-const createStyles = fn(5043);
+const createStyles = fn(5044);
 let obj2 = { bgNeutral: { backgroundColor: nativeDefault.colors.BACKGROUND_BASE_LOWEST }, bg: null, container: null };
 const obj3 = { backgroundColor: nativeDefault.colors.BACKGROUND_BASE_LOWEST };
 obj2.bg = { backgroundColor: nativeDefault.unsafe_rawColors.GREEN_360 };
@@ -105,12 +105,12 @@ export default function ConnectivityGlobalStatusContent() {
   const isThemeDarkResult = require("shared").isThemeDark(useThemeDefault());
   let isScreenLandscape = require("useIsScreenLandscape").useIsScreenLandscape();
   if (isScreenLandscape) {
-    isScreenLandscape = tmp5(5219).isModalOpen(ChannelCallModalDefault);
-    const tmp5Result5 = tmp5(5219);
+    isScreenLandscape = tmp5(5220).isModalOpen(ChannelCallModalDefault);
+    const tmp5Result5 = tmp5(5220);
   }
   if (isScreenLandscape) {
-    isScreenLandscape = tmp5(1379).isAndroid();
-    const tmp5Result6 = tmp5(1379);
+    isScreenLandscape = tmp5(1380).isAndroid();
+    const tmp5Result6 = tmp5(1380);
   }
   let num = 0;
   if (!isScreenLandscape) {

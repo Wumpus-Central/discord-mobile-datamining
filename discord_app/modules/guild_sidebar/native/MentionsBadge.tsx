@@ -1,7 +1,7 @@
 // === Module 17972: MentionsBadge ===
 
 // Module 17972 (MentionsBadge)
-import native from "native" /* 1186 */;
+import native from "native" /* 1187 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;

@@ -9,8 +9,8 @@ import formatUsernameOnClickDefault from "formatUsernameOnClick" /* 14380 */;
 import createCommonMessageDefault from "createCommonMessage" /* 14381 */;
 import useIsStickerReplyEnabled from "useIsStickerReplyEnabled" /* 14391 */;
 import transformSticker from "transformSticker" /* 14392 */;
-import ChannelStore from "ChannelStore" /* 4892 */;
-import GuildStore from "GuildStore" /* 4914 */;
+import ChannelStore from "ChannelStore" /* 4893 */;
+import GuildStore from "GuildStore" /* 4915 */;
 
 require = fn;
 const SystemChannelFlags = fn(1071).SystemChannelFlags;

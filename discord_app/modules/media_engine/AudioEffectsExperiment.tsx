@@ -1,7 +1,7 @@
 // === Module 15565: AudioEffectsExperiment ===
 
 // Module 15565 (AudioEffectsExperiment)
-import ApexExperiment from "ApexExperiment" /* 1451 */;
+import ApexExperiment from "ApexExperiment" /* 1452 */;
 import size from "module_2" /* 2 */;
 
 const obj = { probeAudioEffects: false };

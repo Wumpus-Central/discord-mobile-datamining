@@ -4,14 +4,14 @@
 import _mod17 from "module_17" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1112 */;
-import CollectiblesItemType from "CollectiblesItemType" /* 2113 */;
-import Text_Text from "Text/Text" /* 5634 */;
-import CollectiblesUtils from "CollectiblesUtils" /* 6323 */;
+import CollectiblesItemType from "CollectiblesItemType" /* 2114 */;
+import Text_Text from "Text/Text" /* 5635 */;
+import CollectiblesUtils from "CollectiblesUtils" /* 6324 */;
 import useProductPurchaseState from "useProductPurchaseState" /* 11233 */;
 import useProductDescription from "useProductDescription" /* 11298 */;
 import InlinePriceTagDefault from "InlinePriceTag" /* 11299 */;
 import jsxProd from "jsxProd" /* 21 */;
-import createStyles from "createStyles" /* 5043 */;
+import createStyles from "createStyles" /* 5044 */;
 import size from "module_2" /* 2 */;
 
 function ProductNameAndDescription(product) {

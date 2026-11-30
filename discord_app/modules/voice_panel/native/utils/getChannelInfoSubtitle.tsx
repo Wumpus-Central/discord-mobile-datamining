@@ -2,7 +2,7 @@
 
 // Module 18228 (getChannelInfoSubtitle)
 import util from "util" /* 1112 */;
-import NicknameUtilsDefault from "NicknameUtils" /* 6807 */;
+import NicknameUtilsDefault from "NicknameUtils" /* 6808 */;
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/voice_panel/native/utils/getChannelInfoSubtitle.tsx");

@@ -3,11 +3,11 @@
 // Module 9503 (RecentAvatarUtils)
 import Constants from "Constants" /* 1071 */;
 import util from "util" /* 1112 */;
-import GlobalUtils from "GlobalUtils" /* 1255 */;
-import AvatarUtils from "AvatarUtils" /* 1413 */;
-import ImageLoaderUtils from "ImageLoaderUtils" /* 1448 */;
-import _modDef1489 from "module_1489" /* 1489 */;
-import ProfilePendingImageTypes from "ProfilePendingImageTypes" /* 7346 */;
+import GlobalUtils from "GlobalUtils" /* 1256 */;
+import AvatarUtils from "AvatarUtils" /* 1414 */;
+import ImageLoaderUtils from "ImageLoaderUtils" /* 1449 */;
+import _modDef1490 from "module_1490" /* 1490 */;
+import ProfilePendingImageTypes from "ProfilePendingImageTypes" /* 7347 */;
 import size from "module_2" /* 2 */;
 
 function getArchivedAvatarURL(allowWebp) {
@@ -59,7 +59,7 @@ function getArchivedAvatarURL(allowWebp) {
     }
     const ARCHIVED_AVATARResult = Endpoints.ARCHIVED_AVATAR(userId, avatarId, storageHash, str2);
     const _HermesInternal2 = HermesInternal;
-    return "" + combined + ARCHIVED_AVATARResult + "?" + _modDef1489.stringify(obj2);
+    return "" + combined + ARCHIVED_AVATARResult + "?" + _modDef1490.stringify(obj2);
   }
   str2 = "jpg";
   if (null != window.GLOBAL_ENV.CDN_HOST) {

@@ -2,8 +2,8 @@
 
 // Module 12379 (usePendingFolderGuildIds)
 import initialize from "initialize" /* 504 */;
-import UserGuildJoinRequestStore from "UserGuildJoinRequestStore" /* 5077 */;
-import GuildStore from "GuildStore" /* 4914 */;
+import UserGuildJoinRequestStore from "UserGuildJoinRequestStore" /* 5078 */;
+import GuildStore from "GuildStore" /* 4915 */;
 
 require = fn;
 const size = fn(2);

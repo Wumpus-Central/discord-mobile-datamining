@@ -3,10 +3,10 @@
 // Module 17938 (FavoritesGuildSuggestedChannels)
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1112 */;
-import _modDef3857 from "module_3857" /* 3857 */;
-import components_Button_Button from "components/Button/Button" /* 5641 */;
-import XSmallIcon from "XSmallIcon" /* 7247 */;
-import useScaledRowHeightDefault from "useScaledRowHeight" /* 7405 */;
+import _modDef3858 from "module_3858" /* 3858 */;
+import components_Button_Button from "components/Button/Button" /* 5642 */;
+import XSmallIcon from "XSmallIcon" /* 7248 */;
+import useScaledRowHeightDefault from "useScaledRowHeight" /* 7406 */;
 import SearchableDestinationListRowDefault from "SearchableDestinationListRow" /* 17940 */;
 import handleFavoritesGuildAddSuggestedChannelDefault from "handleFavoritesGuildAddSuggestedChannel" /* 17941 */;
 import noop from "module_19" /* 19 */;
@@ -16,12 +16,12 @@ const View = fn(17).View;
 const FavoritesGuildSuggestionsStore = fn(17939);
 ({ useFavoritesGuildSuggestions: hasOwnProperty, useFavoritesGuildSuggestionsDismissal: closure_6 } = FavoritesGuildSuggestionsStore);
 const NOOP = fn(1071).NOOP;
-let closure_8 = fn(6123).getScaledCategoryRowHeight;
+let closure_8 = fn(6124).getScaledCategoryRowHeight;
 const jsxProd = fn(21);
 ({ jsx: closure_9, jsxs: closure_10 } = jsxProd);
 const PX_8 = nativeDefault.space.PX_8;
 const PX_4 = nativeDefault.space.PX_4;
-const createStyles = fn(5043);
+const createStyles = fn(5044);
 let closure_13 = createStyles.createStyles({ container: { marginTop: PX_4 }, rows: { paddingHorizontal: nativeDefault.space.PX_16, paddingBottom: PX_8 } });
 const size = fn(2);
 const result = size.fileFinishedImporting("modules/favorites/native/FavoritesGuildSuggestedChannels.tsx");
@@ -36,7 +36,7 @@ export default function FavoritesGuildSuggestedChannels() {
   const memo = noop.useMemo(() => {
     const obj = { label: null, perform: null, Icon: null };
     const intl = util.intl;
-    obj.label = intl.string(_modDef3857.F3dWTe);
+    obj.label = intl.string(_modDef3858.F3dWTe);
     obj.perform = perform;
     obj.Icon = XSmallIcon.XSmallIcon;
     return obj;
@@ -50,7 +50,7 @@ export default function FavoritesGuildSuggestedChannels() {
     let obj2 = { style: tmp.container, children: null };
     let obj3 = { name: null, withMarginTop: false, styles: null, trailingAction: null };
     let intl = tmp2(1112).intl;
-    obj3.name = intl.string(_modDef3857.oHWnLy);
+    obj3.name = intl.string(_modDef3858.oHWnLy);
     obj3.styles = categoryStyles;
     obj3.trailingAction = memo;
     const items2 = [tmp2(17849).renderCategoryItem(obj3), ];

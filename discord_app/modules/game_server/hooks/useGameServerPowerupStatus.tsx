@@ -2,7 +2,7 @@
 
 // Module 13574 (useGameServerPowerupStatus)
 import util from "util" /* 1112 */;
-import _modDef2879 from "module_2879" /* 2879 */;
+import _modDef2880 from "module_2880" /* 2880 */;
 import noop from "module_19" /* 19 */;
 import GameServerStore from "GameServerStore" /* 10372 */;
 
@@ -39,7 +39,7 @@ export default function useGameServerPowerupStatus(arg0) {
       } else {
         obj3 = { type: "active", statusText: null };
         const intl = util.intl;
-        obj3.statusText = intl.string(_modDef2879.FFLkmx);
+        obj3.statusText = intl.string(_modDef2880.FFLkmx);
       }
       return obj3;
     }

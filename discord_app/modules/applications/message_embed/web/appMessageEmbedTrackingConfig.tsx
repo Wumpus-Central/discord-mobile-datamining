@@ -1,9 +1,9 @@
-// === Module 8358: appMessageEmbedTrackingConfig ===
+// === Module 8359: appMessageEmbedTrackingConfig ===
 
-// Module 8358 (appMessageEmbedTrackingConfig)
+// Module 8359 (appMessageEmbedTrackingConfig)
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
 
-const LinkType = fn(8353).LinkType;
+const LinkType = fn(8354).LinkType;
 const size = fn(2);
 const result = size.fileFinishedImporting("modules/applications/message_embed/web/appMessageEmbedTrackingConfig.tsx");
 

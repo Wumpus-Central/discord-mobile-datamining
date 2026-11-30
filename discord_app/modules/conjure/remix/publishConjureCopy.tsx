@@ -2,11 +2,11 @@
 
 // Module 11468 (publishConjureCopy)
 import router_utils from "router_utils" /* 1098 */;
-import transitionToGuild from "transitionToGuild" /* 8601 */;
+import transitionToGuild from "transitionToGuild" /* 8602 */;
 import conjurePreviewModes from "conjurePreviewModes" /* 11469 */;
 import useConjurePublishAction from "useConjurePublishAction" /* 11471 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
-import ConjureProjectStore from "ConjureProjectStore" /* 6934 */;
+import ConjureProjectStore from "ConjureProjectStore" /* 6935 */;
 
 require = fn;
 function needsInstallConsent(arg0) {

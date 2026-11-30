@@ -3,18 +3,18 @@
 // Module 11978 (MessagesHooks)
 import applyDefault from "apply" /* 12 */;
 import discord_common_shallowEqual from "discord_common/shallowEqual" /* 558 */;
-import GlobalUtils from "GlobalUtils" /* 1255 */;
-import InviteTypeUtils from "InviteTypeUtils" /* 5774 */;
-import ApplicationActionCreatorsDefault from "ApplicationActionCreators" /* 6971 */;
+import GlobalUtils from "GlobalUtils" /* 1256 */;
+import InviteTypeUtils from "InviteTypeUtils" /* 5775 */;
+import ApplicationActionCreatorsDefault from "ApplicationActionCreators" /* 6972 */;
 import messages_MessagesUtils from "messages/MessagesUtils" /* 9090 */;
 import ChannelInfoActionCreators from "ChannelInfoActionCreators" /* 11979 */;
 import ChatUpdatesQueueDefault from "ChatUpdatesQueue" /* 11980 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
 import VoiceChannelStartTimeStore from "VoiceChannelStartTimeStore" /* 11925 */;
-import GuildAvailabilityStore from "GuildAvailabilityStore" /* 6166 */;
-import GuildStore from "GuildStore" /* 4914 */;
-import PresenceStore from "PresenceStore" /* 6014 */;
+import GuildAvailabilityStore from "GuildAvailabilityStore" /* 6167 */;
+import GuildStore from "GuildStore" /* 4915 */;
+import PresenceStore from "PresenceStore" /* 6015 */;
 
 const require = globalThis.__r;
 

@@ -1,7 +1,7 @@
 // === Module 14013: TreasureChestBannerSpotIllustration ===
 
 // Module 14013 (TreasureChestBannerSpotIllustration)
-import assetHelpers from "assetHelpers" /* 7261 */;
+import assetHelpers from "assetHelpers" /* 7262 */;
 import _modDef14014 from "module_14014" /* 14014 */;
 import _modDef14015 from "module_14015" /* 14015 */;
 import _modDef14016 from "module_14016" /* 14016 */;

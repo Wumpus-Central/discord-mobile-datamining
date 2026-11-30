@@ -1,6 +1,6 @@
-// === Module 1192: SelectivelySyncedUserSettingsStore ===
+// === Module 1193: SelectivelySyncedUserSettingsStore ===
 
-// Module 1192 (SelectivelySyncedUserSettingsStore)
+// Module 1193 (SelectivelySyncedUserSettingsStore)
 import applyDefault from "apply" /* 12 */;
 import initializeDefault from "initialize" /* 504 */;
 import Storage4 from "Storage" /* 510 */;

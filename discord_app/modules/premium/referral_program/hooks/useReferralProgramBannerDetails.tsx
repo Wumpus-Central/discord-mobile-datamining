@@ -2,7 +2,7 @@
 
 // Module 13887 (useReferralProgramBannerDetails)
 import noop from "module_19" /* 19 */;
-import UserStore from "UserStore" /* 1387 */;
+import UserStore from "UserStore" /* 1388 */;
 import ReferralTrialStore from "ReferralTrialStore" /* 9142 */;
 
 const require = fn;

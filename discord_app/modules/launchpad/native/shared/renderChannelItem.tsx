@@ -3,18 +3,18 @@
 // Module 18999 (renderChannelItem)
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1112 */;
-import useChannelName from "useChannelName" /* 5659 */;
-import NotificationCenterUtils from "NotificationCenterUtils" /* 6950 */;
-import GuildIconDefault from "GuildIcon" /* 7052 */;
-import getChannelA11yLabelDefault from "getChannelA11yLabel" /* 8588 */;
+import useChannelName from "useChannelName" /* 5660 */;
+import NotificationCenterUtils from "NotificationCenterUtils" /* 6951 */;
+import GuildIconDefault from "GuildIcon" /* 7053 */;
+import getChannelA11yLabelDefault from "getChannelA11yLabel" /* 8589 */;
 import GroupDMAvatarDefault from "GroupDMAvatar" /* 9617 */;
 import getLayoutStylesDefault from "getLayoutStyles" /* 19000 */;
 import renderChannelWrapperDefault from "renderChannelWrapper" /* 19001 */;
 import renderChannelContentDefault from "renderChannelContent" /* 19003 */;
 import noop from "module_19" /* 19 */;
-import GuildStore from "GuildStore" /* 4914 */;
-import RelationshipStore from "RelationshipStore" /* 4985 */;
-import UserStore from "UserStore" /* 1387 */;
+import GuildStore from "GuildStore" /* 4915 */;
+import RelationshipStore from "RelationshipStore" /* 4986 */;
+import UserStore from "UserStore" /* 1388 */;
 
 require = fn;
 function LaunchpadChannelIcon(channel) {
@@ -31,10 +31,10 @@ function LaunchpadChannelIcon(channel) {
   return closure_10(closure_9, obj2);
 }
 const View = fn(17).View;
-const UnreadSetting = fn(6168).UnreadSetting;
+const UnreadSetting = fn(6169).UnreadSetting;
 const jsxProd = fn(21);
 ({ jsx: closure_8, Fragment: closure_9, jsxs: closure_10 } = jsxProd);
-const createStyles = fn(5043);
+const createStyles = fn(5044);
 let closure_11 = createStyles.createStyles(() => {
   const obj = { guildBadgeIcon: null };
   const rect = { position: "absolute", zIndex: 1, bottom: -4, right: -4, borderColor: nativeDefault.colors.BACKGROUND_BASE_LOW, borderWidth: 2, borderRadius: 6 };

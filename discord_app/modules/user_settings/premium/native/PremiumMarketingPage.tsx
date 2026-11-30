@@ -2,14 +2,14 @@
 
 // Module 13927 (PremiumMarketingPage)
 import nativeDefault from "native" /* 575 */;
-import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1256 */;
-import useSafeAreaInsetsDefault from "useSafeAreaInsets" /* 1629 */;
-import PremiumUtilsDefault from "PremiumUtils" /* 2174 */;
-import dismissible_content from "dismissible_content" /* 4876 */;
-import DismissibleContentUtils from "DismissibleContentUtils" /* 4877 */;
-import DismissibleContentUnsafeUtils from "DismissibleContentUnsafeUtils" /* 5075 */;
-import useAnalyticsLocationsDefault from "useAnalyticsLocations" /* 6379 */;
-import UserSettingsAccountUnverifiedHeaderDefault from "UserSettingsAccountUnverifiedHeader" /* 7353 */;
+import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1257 */;
+import useSafeAreaInsetsDefault from "useSafeAreaInsets" /* 1630 */;
+import PremiumUtilsDefault from "PremiumUtils" /* 2175 */;
+import dismissible_content from "dismissible_content" /* 4877 */;
+import DismissibleContentUtils from "DismissibleContentUtils" /* 4878 */;
+import DismissibleContentUnsafeUtils from "DismissibleContentUnsafeUtils" /* 5076 */;
+import useAnalyticsLocationsDefault from "useAnalyticsLocations" /* 6380 */;
+import UserSettingsAccountUnverifiedHeaderDefault from "UserSettingsAccountUnverifiedHeader" /* 7354 */;
 import MarketingPageBannerTileDefault from "MarketingPageBannerTile" /* 9406 */;
 import PremiumFeaturesCardsDefault from "PremiumFeaturesCards" /* 9696 */;
 import _modDef13242 from "module_13242" /* 13242 */;
@@ -21,7 +21,7 @@ import PlanSelectCardsDefault from "PlanSelectCards" /* 13935 */;
 import PremiumMarketingFloatingSubscribeButtonDefault from "PremiumMarketingFloatingSubscribeButton" /* 13965 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
-import UserStore from "UserStore" /* 1387 */;
+import UserStore from "UserStore" /* 1388 */;
 
 require = fn;
 function NitroMobileRefreshGate(children) {
@@ -30,10 +30,10 @@ function NitroMobileRefreshGate(children) {
 get_ActivityIndicator = fn(17);
 ({ View: hasOwnProperty, ScrollView: closure_6 } = get_ActivityIndicator);
 const AnalyticEvents = fn(1071).AnalyticEvents;
-const ContentDismissActionType = fn(4889).ContentDismissActionType;
+const ContentDismissActionType = fn(4890).ContentDismissActionType;
 const jsxProd = fn(21);
 ({ Fragment: closure_10, jsx: closure_11, jsxs: closure_12 } = jsxProd);
-const createStyles = fn(5043);
+const createStyles = fn(5044);
 let obj2 = { container: { display: "flex" }, scrollContainer: { flexDirection: "column", alignItems: "center", marginTop: 16 }, arrowIcon: { tintColor: nativeDefault.colors.TEXT_DEFAULT }, backButton: null, sectionWithTopMargin: { marginTop: 48 }, sectionWithPadding: { paddingHorizontal: 12 }, planSelectCardsSection: null, sectionWidth: null, accountCreditContainer: null, accountCreditContainerWithSpacing: null, themedBackground: null, backButtonBackground: null };
 let obj4 = { transform: null, position: "absolute", left: 16 };
 let items = [{ scaleX: -1 }];
@@ -45,9 +45,9 @@ obj2.sectionWidth = { maxWidth: 464 };
 obj2.accountCreditContainer = { width: "100%" };
 obj2.accountCreditContainerWithSpacing = { marginTop: 24, marginBottom: 20 };
 let obj5 = { paddingHorizontal: nativeDefault.space.PX_16 };
-obj2.themedBackground = { backgroundColor: fn(6868).DARK_PRIMARY_700_LIGHT_WHITE_500 };
-let obj6 = { backgroundColor: fn(6868).DARK_PRIMARY_700_LIGHT_WHITE_500 };
-obj2.backButtonBackground = { backgroundColor: fn(6868).TIER_0_MARKETING_PAGE_BACK_BUTTON_BG };
+obj2.themedBackground = { backgroundColor: fn(6869).DARK_PRIMARY_700_LIGHT_WHITE_500 };
+let obj6 = { backgroundColor: fn(6869).DARK_PRIMARY_700_LIGHT_WHITE_500 };
+obj2.backButtonBackground = { backgroundColor: fn(6869).TIER_0_MARKETING_PAGE_BACK_BUTTON_BG };
 let closure_13 = createStyles.createStyles(obj2);
 const size = fn(2);
 let result = size.fileFinishedImporting("modules/user_settings/premium/native/PremiumMarketingPage.tsx");
@@ -76,9 +76,9 @@ export default function PremiumMarketingPage(userHasSubscription) {
   const tmp4 = bottom();
   closure_8 = tmp4;
   let obj = userHasSubscription(13911);
-  const navigation = userHasSubscription(1501).useNavigation();
+  const navigation = userHasSubscription(1502).useNavigation();
   const analyticsLocations = useAnalyticsLocationsDefault().analyticsLocations;
-  let obj2 = userHasSubscription(1501);
+  let obj2 = userHasSubscription(1502);
   [c11, c12] = noop.useState(false);
   const tmp7 = _slicedToArray(noop.useState(false), 2);
   let top = userHasSubscription(13921).useYouBarSettingsCustomHeaderPaddingTop();
@@ -100,7 +100,7 @@ export default function PremiumMarketingPage(userHasSubscription) {
   noop.useRef(0);
   noop.useRef(0);
   const tmp6Result = PremiumMarketingFloatingSubscribeExperimentDefault;
-  sharedValue = userHasSubscription(1654).useSharedValue(false);
+  sharedValue = userHasSubscription(1655).useSharedValue(false);
   onLayout = noop.useCallback((nativeEvent) => {
     const layout = nativeEvent.nativeEvent.layout;
     const y = layout.y;
@@ -114,7 +114,7 @@ export default function PremiumMarketingPage(userHasSubscription) {
   const layoutEffect = noop.useLayoutEffect(() => {
     navigation.setOptions({ headerShown: userHasSubscription });
   }, items);
-  const tmpResult = userHasSubscription(1654);
+  const tmpResult = userHasSubscription(1655);
   promotionMarketingSurface = userHasSubscription(9400).usePromotionMarketingSurface(tmp(9167).MarketingSurfaceType.PREMIUM_TAB);
   let items1 = [promotionMarketingSurface];
   const effect = noop.useEffect(() => {

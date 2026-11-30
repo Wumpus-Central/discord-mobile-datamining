@@ -2,11 +2,11 @@
 
 // Module 18984 (usePlaceholderStyles)
 import initialize from "initialize" /* 504 */;
-import native from "native" /* 1186 */;
-import useWindowDimensionsDefault from "useWindowDimensions" /* 1495 */;
-import _mod1654 from "module_1654" /* 1654 */;
-import timing_timing from "timing/timing" /* 5253 */;
-import AccessibilityStore from "AccessibilityStore" /* 5044 */;
+import native from "native" /* 1187 */;
+import useWindowDimensionsDefault from "useWindowDimensions" /* 1496 */;
+import _mod1655 from "module_1655" /* 1655 */;
+import timing_timing from "timing/timing" /* 5254 */;
+import AccessibilityStore from "AccessibilityStore" /* 5045 */;
 
 require = fn;
 let closure_4 = fn(9020).FADE_LAYOUT_ANIMATION_DURATION;
@@ -21,7 +21,7 @@ export function useFullscreenPlaceholderCount(arg0) {
 export function usePlaceholderAnimatedStyle(visible) {
   items = [AccessibilityStore];
   const stateFromStores = initialize.useStateFromStores(items, () => _undefined2.useReducedMotion);
-  const items1 = [easing, stateFromStores, visible, _mod1654.withRepeat, _mod1654.withSequence, timing_timing.withTiming, native.STANDARD_EASING, _undefined3];
+  const items1 = [easing, stateFromStores, visible, _mod1655.withRepeat, _mod1655.withSequence, timing_timing.withTiming, native.STANDARD_EASING, _undefined3];
   c0 = undefined;
   c1 = undefined;
   c2 = undefined;
@@ -57,5 +57,5 @@ export function usePlaceholderAnimatedStyle(visible) {
   usePlaceholderStylesTsx1.__closure = items2;
   usePlaceholderStylesTsx1.__workletHash = 3033147489043;
   usePlaceholderStylesTsx1.__initData = tmp2;
-  return _mod1654.useAnimatedStyle(usePlaceholderStylesTsx1);
+  return _mod1655.useAnimatedStyle(usePlaceholderStylesTsx1);
 }

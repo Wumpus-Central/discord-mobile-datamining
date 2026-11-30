@@ -2,7 +2,7 @@
 
 // Module 20081 (confirmDiscardIntegrationChanges)
 import util from "util" /* 1112 */;
-import AlertModal from "AlertModal" /* 6052 */;
+import AlertModal from "AlertModal" /* 6053 */;
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/guild_settings/integrations/native/confirmDiscardIntegrationChanges.tsx");

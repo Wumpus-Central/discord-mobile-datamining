@@ -33,10 +33,10 @@ function QuestDockBackgroundSmokeArt() {
   return tmp9;
 }
 const View = fn(17).View;
-const QuestDockMode = fn(6871).QuestDockMode;
+const QuestDockMode = fn(6872).QuestDockMode;
 const expandedHeight = fn(16695).QUEST_DOCK_PORTRAIT_MEDIA_EXPANDED_HEIGHT;
 const jsx = fn(21).jsx;
-const createStyles = fn(5043);
+const createStyles = fn(5044);
 let closure_9 = createStyles.createStyles({ smokeArtWrapper: { position: "absolute", left: 0, bottom: 0 } });
 let size = fn(2);
 const result = size.fileFinishedImporting("modules/quests/native/QuestDock/QuestDockPlayableBackground.tsx");
@@ -48,11 +48,11 @@ export default noop.memo(function QuestDockPlayableBackground(imageUrl) {
   items = [questDockPlayable.videoPreview];
   const memo = noop.useMemo(() => AssetUtils.getMimetype(questDockPlayable.videoPreview), items);
   let obj = questDockPlayable(16729);
-  token = questDockPlayable(5607).useToken(token(575).colors.BACKGROUND_BRAND);
+  token = questDockPlayable(5608).useToken(token(575).colors.BACKGROUND_BRAND);
   const items1 = [token];
   const memo1 = noop.useMemo(() => _modDef671.mix(token, nativeDefault.unsafe_rawColors.BLACK, 0.77, "rgb").hex(), items1);
   const obj3 = { imageUrl: imageUrl.previewImageUrl, videoUrl: questDockPlayable.videoPreview, videoMimetype: memo, collapsedMediaMode: null, gradientBaseColor: null, backdropColor: null, expandedHeight: null, foregroundContent: null };
-  const obj2 = questDockPlayable(5607);
+  const obj2 = questDockPlayable(5608);
   obj3.collapsedMediaMode = questDockPlayable(16811).QuestDockBackgroundCollapsedMediaMode.HIDDEN;
   obj3.gradientBaseColor = memo1;
   obj3.backdropColor = memo1;

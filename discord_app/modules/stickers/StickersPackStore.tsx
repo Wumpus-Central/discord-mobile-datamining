@@ -1,8 +1,8 @@
-// === Module 6929: StickersPackStore ===
+// === Module 6930: StickersPackStore ===
 
-// Module 6929 (StickersPackStore)
+// Module 6930 (StickersPackStore)
 import DurationsDefault from "Durations" /* 1088 */;
-import StickersTypes from "StickersTypes" /* 6780 */;
+import StickersTypes from "StickersTypes" /* 6781 */;
 import _slicedToArray from "module_32" /* 32 */;
 
 require = fn;
@@ -37,8 +37,8 @@ function ingestStickerPack(item10017, packStickersDatabase, packsDatabase, premi
     return obj;
   })(item10017.stickers));
 }
-const TypeTag = fn(4908).TypeTag;
-const LibdiscoreStore = fn(4915).LibdiscoreStore;
+const TypeTag = fn(4909).TypeTag;
+const LibdiscoreStore = fn(4916).LibdiscoreStore;
 let c4 = false;
 let closure_5 = null;
 const HOUR = DurationsDefault.Millis.HOUR;

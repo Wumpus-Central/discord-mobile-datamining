@@ -1,8 +1,8 @@
 // === Module 18075: FavoritesGuildChannels ===
 
 // Module 18075 (FavoritesGuildChannels)
-import useFontScale from "useFontScale" /* 5649 */;
-import useScaledRowHeightDefault from "useScaledRowHeight" /* 7405 */;
+import useFontScale from "useFontScale" /* 5650 */;
+import useScaledRowHeightDefault from "useScaledRowHeight" /* 7406 */;
 import RedesignChannelList from "RedesignChannelList" /* 17846 */;
 import FavoritesGuildSuggestedChannels from "FavoritesGuildSuggestedChannels" /* 17938 */;
 import useShouldRenderChannelList from "useShouldRenderChannelList" /* 18003 */;

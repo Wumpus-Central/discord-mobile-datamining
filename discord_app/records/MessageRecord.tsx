@@ -1,12 +1,12 @@
-// === Module 4986: MessageRecord ===
+// === Module 4987: MessageRecord ===
 
-// Module 4986 (MessageRecord)
-import FlagUtils from "FlagUtils" /* 1405 */;
-import ReactionUtils from "ReactionUtils" /* 4987 */;
-import MessageReactionsTypes from "MessageReactionsTypes" /* 5625 */;
-import isForwardMessageDefault from "isForwardMessage" /* 5657 */;
-import ApplicationIntegrationType from "ApplicationIntegrationType" /* 5658 */;
-import Record from "Record" /* 1407 */;
+// Module 4987 (MessageRecord)
+import FlagUtils from "FlagUtils" /* 1406 */;
+import ReactionUtils from "ReactionUtils" /* 4988 */;
+import MessageReactionsTypes from "MessageReactionsTypes" /* 5626 */;
+import isForwardMessageDefault from "isForwardMessage" /* 5658 */;
+import ApplicationIntegrationType from "ApplicationIntegrationType" /* 5659 */;
+import Record from "Record" /* 1408 */;
 
 require = fn;
 const Constants = fn(1071);

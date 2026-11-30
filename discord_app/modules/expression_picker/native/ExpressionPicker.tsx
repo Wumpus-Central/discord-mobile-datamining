@@ -2,7 +2,7 @@
 
 // Module 10804 (ExpressionPicker)
 import nativeDefault from "native" /* 575 */;
-import AppAnalyticsUtilsDefault from "AppAnalyticsUtils" /* 6013 */;
+import AppAnalyticsUtilsDefault from "AppAnalyticsUtils" /* 6014 */;
 import TopEmojisUtils from "TopEmojisUtils" /* 9544 */;
 import trackOnEmojiPickerOpenedDefault from "trackOnEmojiPickerOpened" /* 9584 */;
 import noop from "module_19" /* 19 */;
@@ -11,13 +11,13 @@ const require = globalThis.__r;
 
 require = fn;
 const View = fn(17).View;
-const ExpressionPickerConstants = fn(1227);
+const ExpressionPickerConstants = fn(1228);
 ({ ExpressionPickerViewType: hasOwnProperty, ExpressionPickerOrder: closure_6, PADDING_HORIZONTAL } = ExpressionPickerConstants);
 const AnalyticEvents = fn(1071).AnalyticEvents;
-const EmojiIntention = fn(1390).EmojiIntention;
+const EmojiIntention = fn(1391).EmojiIntention;
 const jsxProd = fn(21);
 ({ jsx: closure_9, jsxs: closure_10 } = jsxProd);
-const createStyles = fn(5043);
+const createStyles = fn(5044);
 let obj = { expressionPickerContainer: { flex: 1, overflow: "hidden", backgroundColor: nativeDefault.colors.MOBILE_EXPRESSION_PICKER_BACKGROUND_DEFAULT, position: "relative", paddingHorizontal: PADDING_HORIZONTAL }, expressionPickerContent: { flex: 1 }, segmentedControl: { paddingTop: 2 * PADDING_HORIZONTAL, paddingHorizontal: 0 }, segmentedControlUnpadded: { paddingHorizontal: 0 } };
 let closure_11 = createStyles.createStyles(obj);
 let obj3 = { flex: 1, overflow: "hidden", backgroundColor: nativeDefault.colors.MOBILE_EXPRESSION_PICKER_BACKGROUND_DEFAULT, position: "relative", paddingHorizontal: PADDING_HORIZONTAL };

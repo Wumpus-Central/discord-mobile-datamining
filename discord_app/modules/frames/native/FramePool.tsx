@@ -2,14 +2,14 @@
 
 // Module 19393 (FramePool)
 import initialize from "initialize" /* 504 */;
-import useWindowDimensionsDefault from "useWindowDimensions" /* 1495 */;
+import useWindowDimensionsDefault from "useWindowDimensions" /* 1496 */;
 import FramesActionCreatorsDefault from "FramesActionCreators" /* 9998 */;
 import makeIframeIdDefault from "makeIframeId" /* 10207 */;
 import WebViewContext from "WebViewContext" /* 10233 */;
 import FramePoolManagerDefault from "FramePoolManager" /* 15962 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
-import FramesStore from "FramesStore" /* 6936 */;
+import FramesStore from "FramesStore" /* 6937 */;
 
 const require = globalThis.__r;
 
@@ -57,10 +57,10 @@ function PooledFrame(frame) {
   return jsx(proxyTicket(19394), { frame, iframeId, onActivityCrash: callback, presentation: null }, iframeId);
 }
 const View = fn(17).View;
-const FramesConstants = fn(6937);
+const FramesConstants = fn(6938);
 ({ FrameLayoutModes: metroImportDefault, isLaunched: closure_8 } = FramesConstants);
 const jsx = fn(21).jsx;
-const createStyles = fn(5043);
+const createStyles = fn(5044);
 let closure_10 = createStyles.createStyles({ pool: { position: "absolute", opacity: 0 } });
 const size = fn(2);
 const result = size.fileFinishedImporting("modules/frames/native/FramePool.tsx");

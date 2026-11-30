@@ -2,7 +2,7 @@
 
 // Module 17050 (LanguageSetting)
 import util from "util" /* 1112 */;
-import LocaleStore from "LocaleStore" /* 2189 */;
+import LocaleStore from "LocaleStore" /* 2190 */;
 
 require = fn;
 const SettingBuilders = fn(11972);

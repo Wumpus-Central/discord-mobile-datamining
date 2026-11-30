@@ -3,9 +3,9 @@
 // Module 20080 (IntegrationPermissionActionCreators)
 import applyDefault from "apply" /* 12 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
-import ApplicationCommandTypes from "ApplicationCommandTypes" /* 5695 */;
-import ApplicationCommandUtils from "ApplicationCommandUtils" /* 8184 */;
-import IntegrationPermissionUtils from "IntegrationPermissionUtils" /* 8185 */;
+import ApplicationCommandTypes from "ApplicationCommandTypes" /* 5696 */;
+import ApplicationCommandUtils from "ApplicationCommandUtils" /* 8185 */;
+import IntegrationPermissionUtils from "IntegrationPermissionUtils" /* 8186 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 
 const require = globalThis.__r;

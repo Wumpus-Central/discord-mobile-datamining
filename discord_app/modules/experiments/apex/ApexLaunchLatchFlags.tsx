@@ -1,7 +1,7 @@
-// === Module 1252: ApexLaunchLatchFlags ===
+// === Module 1253: ApexLaunchLatchFlags ===
 
-// Module 1252 (ApexLaunchLatchFlags)
-import ApexUnitUtils from "ApexUnitUtils" /* 1253 */;
+// Module 1253 (ApexLaunchLatchFlags)
+import ApexUnitUtils from "ApexUnitUtils" /* 1254 */;
 import size from "module_2" /* 2 */;
 
 let obj = { writer: true, reads: false, exposures: false, suppressions: false };

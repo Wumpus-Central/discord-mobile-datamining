@@ -1,8 +1,8 @@
 // === Module 14860: UserProfileFixedBackground ===
 
 // Module 14860 (UserProfileFixedBackground)
-import native from "native" /* 5104 */;
-import LinearGradientDefault from "LinearGradient" /* 5598 */;
+import native from "native" /* 5105 */;
+import LinearGradientDefault from "LinearGradient" /* 5599 */;
 import useUserProfileColors from "useUserProfileColors" /* 9490 */;
 import useUserProfileGradientColors from "useUserProfileGradientColors" /* 9527 */;
 import _slicedToArray from "module_32" /* 32 */;

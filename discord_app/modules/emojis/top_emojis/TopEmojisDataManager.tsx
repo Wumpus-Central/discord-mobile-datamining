@@ -2,11 +2,11 @@
 
 // Module 19723 (TopEmojisDataManager)
 import TopEmojisUtils from "TopEmojisUtils" /* 9544 */;
-import SelectedGuildStore from "SelectedGuildStore" /* 5076 */;
-import AutomaticLifecycleManager from "AutomaticLifecycleManager" /* 7475 */;
+import SelectedGuildStore from "SelectedGuildStore" /* 5077 */;
+import AutomaticLifecycleManager from "AutomaticLifecycleManager" /* 7476 */;
 
 require = fn;
-const EmojiInteractionPoint = fn(1390).EmojiInteractionPoint;
+const EmojiInteractionPoint = fn(1391).EmojiInteractionPoint;
 class TopEmojisDataManager extends tmp2 {
   constructor() {
     applyArgumentsResult = HermesBuiltin.applyArguments(new.target, new.target);

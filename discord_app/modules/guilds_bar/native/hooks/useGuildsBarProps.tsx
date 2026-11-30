@@ -1,20 +1,20 @@
 // === Module 18096: useGuildsBarProps ===
 
 // Module 18096 (useGuildsBarProps)
-import useWindowDimensions from "useWindowDimensions" /* 1495 */;
+import useWindowDimensions from "useWindowDimensions" /* 1496 */;
 import GuildsBarFooterWrapperDefault from "GuildsBarFooterWrapper" /* 18150 */;
 import noop from "module_19" /* 19 */;
-import GatewayConnectionStore from "GatewayConnectionStore" /* 5849 */;
-import LurkingStore from "LurkingStore" /* 4976 */;
-import MessageRequestStore from "MessageRequestStore" /* 6946 */;
-import SpamMessageRequestStore from "SpamMessageRequestStore" /* 6947 */;
+import GatewayConnectionStore from "GatewayConnectionStore" /* 5850 */;
+import LurkingStore from "LurkingStore" /* 4977 */;
+import MessageRequestStore from "MessageRequestStore" /* 6947 */;
+import SpamMessageRequestStore from "SpamMessageRequestStore" /* 6948 */;
 import GeoRestrictedGuildStore from "GeoRestrictedGuildStore" /* 15245 */;
-import GuildAvailabilityStore from "GuildAvailabilityStore" /* 6166 */;
-import GuildMemberStore from "GuildMemberStore" /* 4955 */;
-import GuildStore from "GuildStore" /* 4914 */;
+import GuildAvailabilityStore from "GuildAvailabilityStore" /* 6167 */;
+import GuildMemberStore from "GuildMemberStore" /* 4956 */;
+import GuildStore from "GuildStore" /* 4915 */;
 import PrivateChannelReadStateStore from "PrivateChannelReadStateStore" /* 15252 */;
-import SelectedGuildStore from "SelectedGuildStore" /* 5076 */;
-import SortedGuildStore from "SortedGuildStore" /* 6164 */;
+import SelectedGuildStore from "SelectedGuildStore" /* 5077 */;
+import SortedGuildStore from "SortedGuildStore" /* 6165 */;
 import GuildsBarDnDStore from "GuildsBarDnDStore" /* 18089 */;
 
 const require = globalThis.__r;
@@ -75,7 +75,7 @@ function isAnchorIdEqual(arg0, arg1, arg2) {
   }
   return tmp;
 }
-const GuildsNodeType = fn(6164).GuildsNodeType;
+const GuildsNodeType = fn(6165).GuildsNodeType;
 const GuildsBarConstants = fn(18086);
 ({ FastListRenderSections: closure_17, useGuildWrapperSize: closure_18 } = GuildsBarConstants);
 const jsx = fn(21).jsx;

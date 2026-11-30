@@ -1,7 +1,7 @@
 // === Module 16552: AdsVideoUtils ===
 
 // Module 16552 (AdsVideoUtils)
-import PlatformUtils from "PlatformUtils" /* 1379 */;
+import PlatformUtils from "PlatformUtils" /* 1380 */;
 import size from "module_2" /* 2 */;
 
 let closure_2 = [-1000, -1003, -1004, -1008];

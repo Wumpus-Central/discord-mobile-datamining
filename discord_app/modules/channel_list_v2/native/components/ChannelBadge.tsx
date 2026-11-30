@@ -2,9 +2,9 @@
 
 // Module 13248 (components/ChannelBadge)
 import util from "util" /* 1112 */;
-import native from "native" /* 1186 */;
-import NumberUtils from "NumberUtils" /* 2026 */;
-import Text_Text from "Text/Text" /* 5634 */;
+import native from "native" /* 1187 */;
+import NumberUtils from "NumberUtils" /* 2027 */;
+import Text_Text from "Text/Text" /* 5635 */;
 import renderChannelBadge from "renderChannelBadge" /* 13247 */;
 import noop from "module_19" /* 19 */;
 

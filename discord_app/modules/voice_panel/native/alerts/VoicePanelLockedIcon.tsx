@@ -2,14 +2,14 @@
 
 // Module 19593 (VoicePanelLockedIcon)
 import nativeDefault from "native" /* 575 */;
-import native from "native" /* 1186 */;
-import NativeViewDefault from "NativeView" /* 7055 */;
+import native from "native" /* 1187 */;
+import NativeViewDefault from "NativeView" /* 7056 */;
 import _modDef19594 from "module_19594" /* 19594 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
 const jsx = fn(21).jsx;
-const createStyles = fn(5043);
+const createStyles = fn(5044);
 const obj2 = { container: null, icon: null };
 let size = { alignItems: "center", justifyContent: "center", alignSelf: "center", width: 64, height: 64, backgroundColor: nativeDefault.colors.BACKGROUND_SURFACE_HIGH, borderRadius: nativeDefault.radii.round };
 obj2.container = size;

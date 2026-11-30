@@ -1,7 +1,7 @@
 // === Module 14147: MediaViewerEntranceJankExperiment ===
 
 // Module 14147 (MediaViewerEntranceJankExperiment)
-import ApexExperiment from "ApexExperiment" /* 1451 */;
+import ApexExperiment from "ApexExperiment" /* 1452 */;
 import size from "module_2" /* 2 */;
 
 const obj = { name: "2026-10-media-viewer-entrance-jank", kind: "user", defaultConfig: { enabled: false }, variations: null };

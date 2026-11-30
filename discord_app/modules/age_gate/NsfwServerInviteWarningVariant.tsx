@@ -3,8 +3,8 @@
 // Module 12164 (NsfwServerInviteWarningVariant)
 import Constants from "Constants" /* 1071 */;
 import util from "util" /* 1112 */;
-import AgeVerificationUtils from "AgeVerificationUtils" /* 6825 */;
-import getAgeNoticeWarningDescriptions from "getAgeNoticeWarningDescriptions" /* 6835 */;
+import AgeVerificationUtils from "AgeVerificationUtils" /* 6826 */;
+import getAgeNoticeWarningDescriptions from "getAgeNoticeWarningDescriptions" /* 6836 */;
 import useAgeGroupPresentation from "useAgeGroupPresentation" /* 12165 */;
 import size from "module_2" /* 2 */;
 

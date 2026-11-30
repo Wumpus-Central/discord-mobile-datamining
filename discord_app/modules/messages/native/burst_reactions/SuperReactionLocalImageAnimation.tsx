@@ -1,8 +1,8 @@
 // === Module 14064: SuperReactionLocalImageAnimation ===
 
 // Module 14064 (SuperReactionLocalImageAnimation)
-import burst_reactions_BurstReactionEffectUtils from "burst_reactions/BurstReactionEffectUtils" /* 5001 */;
-import FadeOutLottieAnimationDefault from "FadeOutLottieAnimation" /* 5627 */;
+import burst_reactions_BurstReactionEffectUtils from "burst_reactions/BurstReactionEffectUtils" /* 5002 */;
+import FadeOutLottieAnimationDefault from "FadeOutLottieAnimation" /* 5628 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;

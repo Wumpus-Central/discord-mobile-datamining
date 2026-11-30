@@ -2,7 +2,7 @@
 
 // Module 12520 (ClockWarningIcon)
 import nativeDefault from "native" /* 575 */;
-import BaseIconImage from "BaseIconImage" /* 5729 */;
+import BaseIconImage from "BaseIconImage" /* 5730 */;
 import _mod12521 from "module_12521" /* 12521 */;
 import noop from "module_19" /* 19 */;
 

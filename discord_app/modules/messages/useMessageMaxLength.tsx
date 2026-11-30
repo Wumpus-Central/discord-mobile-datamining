@@ -2,8 +2,8 @@
 
 // Module 9641 (useMessageMaxLength)
 import initialize from "initialize" /* 504 */;
-import PremiumUtilsDefault from "PremiumUtils" /* 2174 */;
-import UserStore from "UserStore" /* 1387 */;
+import PremiumUtilsDefault from "PremiumUtils" /* 2175 */;
+import UserStore from "UserStore" /* 1388 */;
 
 require = fn;
 const Constants = fn(1071);

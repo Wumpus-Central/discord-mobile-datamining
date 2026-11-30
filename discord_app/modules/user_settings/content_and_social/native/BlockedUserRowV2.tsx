@@ -1,16 +1,16 @@
 // === Module 16317: BlockedUserRowV2 ===
 
 // Module 16317 (BlockedUserRowV2)
-import showUserProfileActionSheetDefault from "showUserProfileActionSheet" /* 6133 */;
-import RelationshipActionCreatorsDefault from "RelationshipActionCreators" /* 7850 */;
+import showUserProfileActionSheetDefault from "showUserProfileActionSheet" /* 6134 */;
+import RelationshipActionCreatorsDefault from "RelationshipActionCreators" /* 7851 */;
 import noop from "module_19" /* 19 */;
-import UserStore from "UserStore" /* 1387 */;
+import UserStore from "UserStore" /* 1388 */;
 
 const require = fn;
 function BlockedUserRow(userRecord) {
   userRecord = userRecord.userRecord;
   let analyticsLocations;
-  analyticsLocations = analyticsLocations(6379)().analyticsLocations;
+  analyticsLocations = analyticsLocations(6380)().analyticsLocations;
   const intl = userRecord(1112).intl;
   let username = userRecord.globalName;
   if (username == null) {
@@ -21,8 +21,8 @@ function BlockedUserRow(userRecord) {
   }
   const formatToPlainStringResult = intl.formatToPlainString(userRecord(1112).t.izBDZN, { name: username });
   let obj = { accessible: false, icon: null, label: null, onPress: null, trailing: null };
-  let obj2 = { user: userRecord, guildId: "t", size: userRecord(1186).AvatarSizes.REFRESH_MEDIUM_32 };
-  obj.icon = jsx(userRecord(1186).Avatar, { user: userRecord, guildId: "t", size: userRecord(1186).AvatarSizes.REFRESH_MEDIUM_32 });
+  let obj2 = { user: userRecord, guildId: "t", size: userRecord(1187).AvatarSizes.REFRESH_MEDIUM_32 };
+  obj.icon = jsx(userRecord(1187).Avatar, { user: userRecord, guildId: "t", size: userRecord(1187).AvatarSizes.REFRESH_MEDIUM_32 });
   const obj3 = {
     userRecord,
     accessibilityActions: null,
@@ -59,8 +59,8 @@ function BlockedUserRow(userRecord) {
   obj4.onPress = function onPress() {
     RelationshipActionCreatorsDefault.unblockUser(userRecord.id, { location: "blocked-users-list-mobile-v2" });
   };
-  obj.trailing = jsx(userRecord(5641).Button, { size: "sm", variant: "secondary", text: null, accessibilityLabel: null, onPress: null });
-  return jsx(userRecord(6144).TableRow, { accessible: false, icon: null, label: null, onPress: null, trailing: null });
+  obj.trailing = jsx(userRecord(5642).Button, { size: "sm", variant: "secondary", text: null, accessibilityLabel: null, onPress: null });
+  return jsx(userRecord(6145).TableRow, { accessible: false, icon: null, label: null, onPress: null, trailing: null });
 }
 const jsx = fn(21).jsx;
 const size = fn(2);

@@ -3,27 +3,27 @@
 // Module 15913 (ActivityShareLinkModal)
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1112 */;
-import ToastUtils from "ToastUtils" /* 5724 */;
-import LinkIcon from "LinkIcon" /* 5739 */;
-import ClipboardUtils from "ClipboardUtils" /* 7538 */;
-import HeaderActionButton from "HeaderActionButton" /* 7751 */;
+import ToastUtils from "ToastUtils" /* 5725 */;
+import LinkIcon from "LinkIcon" /* 5740 */;
+import ClipboardUtils from "ClipboardUtils" /* 7539 */;
+import HeaderActionButton from "HeaderActionButton" /* 7752 */;
 import formatResults from "formatResults" /* 8946 */;
 import getApplicationInstallURL from "getApplicationInstallURL" /* 13101 */;
 import openActivityShareLinkModal from "openActivityShareLinkModal" /* 15912 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
-import ChannelStore from "ChannelStore" /* 4892 */;
-import UserStore from "UserStore" /* 1387 */;
-import EmbeddedActivitiesStore from "EmbeddedActivitiesStore" /* 4891 */;
+import ChannelStore from "ChannelStore" /* 4893 */;
+import UserStore from "UserStore" /* 1388 */;
+import EmbeddedActivitiesStore from "EmbeddedActivitiesStore" /* 4892 */;
 
 require = fn;
 const View = fn(17).View;
 const UserRowModes = fn(8945).UserRowModes;
-const MessageSendLocation = fn(5048).MessageSendLocation;
+const MessageSendLocation = fn(5049).MessageSendLocation;
 const jsxProd = fn(21);
 ({ jsx: closure_12, jsxs: map1 } = jsxProd);
-const createStyles = fn(5043);
+const createStyles = fn(5044);
 let obj2 = { container: { flex: 1, display: "flex", backgroundColor: nativeDefault.colors.MOBILE_ACTIONSHEET_BACKGROUND } };
 let closure_14 = createStyles.createStyles(obj2);
 const size = fn(2);
@@ -129,7 +129,7 @@ export default function ActivityShareLinkModal(applicationId) {
           c3 = 3;
           throw value;
         } else if (arg0 !== 2) {
-          closure_128_0 = value.filter(tmp2(1255).isNotNullish);
+          closure_128_0 = value.filter(tmp2(1256).isNotNullish);
           closure_128_1 = tmp2(15914).resolveActivityShareMessageContent(closure_129_4, closure_129_15, closure_129_13);
           closure_129_7(true);
           const item = closure_128_0.forEach((() => {
@@ -160,11 +160,11 @@ export default function ActivityShareLinkModal(applicationId) {
                     } else {
                       channel = channel.getChannel(closure_0);
                       if (null != channel) {
-                        const obj2 = closure_2_1(8245);
+                        const obj2 = closure_2_1(8246);
                         const obj6 = { location: constants.ACTIVITY_SHARE };
                         c2 = 1;
                         c1 = 1;
-                        const obj7 = { value: obj2.sendMessage(closure_0, closure_2_1(8345).parse(channel, c1), false, obj6), done: false };
+                        const obj7 = { value: obj2.sendMessage(closure_0, closure_2_1(8346).parse(channel, c1), false, obj6), done: false };
                         return obj7;
                       }
                     }
@@ -200,9 +200,9 @@ export default function ActivityShareLinkModal(applicationId) {
           const intl = tmp2(1112).intl;
           const obj8 = { applicationName: closure_129_15.name };
           obj7.text = intl.formatToPlainString(tmp2(1112).t.jQULqL, obj8);
-          tmp3(5725).open("ACTIVITY_SHARE_LINK_SUCCESS", obj7);
+          tmp3(5726).open("ACTIVITY_SHARE_LINK_SUCCESS", obj7);
           closure_129_5(true, closure_129_8);
-          let obj6 = tmp3(5725);
+          let obj6 = tmp3(5726);
           const result = tmp2(15912).closeActivityShareLinkModal();
           const obj9 = tmp2(15912);
         }

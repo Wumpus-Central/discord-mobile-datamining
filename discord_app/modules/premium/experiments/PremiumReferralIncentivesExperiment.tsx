@@ -1,7 +1,7 @@
 // === Module 13888: PremiumReferralIncentivesExperiment ===
 
 // Module 13888 (PremiumReferralIncentivesExperiment)
-import ApexExperiment from "ApexExperiment" /* 1451 */;
+import ApexExperiment from "ApexExperiment" /* 1452 */;
 import size from "module_2" /* 2 */;
 
 const obj = { ORBS: "orbs", DISCOUNT: "discount" };

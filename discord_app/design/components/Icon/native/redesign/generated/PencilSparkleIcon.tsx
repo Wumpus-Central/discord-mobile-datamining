@@ -2,7 +2,7 @@
 
 // Module 11704 (PencilSparkleIcon)
 import nativeDefault from "native" /* 575 */;
-import BaseIconImage from "BaseIconImage" /* 5729 */;
+import BaseIconImage from "BaseIconImage" /* 5730 */;
 import _mod11705 from "module_11705" /* 11705 */;
 import noop from "module_19" /* 19 */;
 

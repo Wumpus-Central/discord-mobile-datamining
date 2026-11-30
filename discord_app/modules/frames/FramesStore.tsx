@@ -1,15 +1,15 @@
-// === Module 6936: FramesStore ===
+// === Module 6937: FramesStore ===
 
-// Module 6936 (FramesStore)
+// Module 6937 (FramesStore)
 import initializeDefault from "initialize" /* 504 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import Constants from "Constants" /* 1082 */;
-import URLUtilsDefault from "URLUtils" /* 1380 */;
-import ActivityPanelConstants from "ActivityPanelConstants" /* 5669 */;
-import getURLForApplicationDefault from "getURLForApplication" /* 5684 */;
-import EmbeddedAppTypes from "EmbeddedAppTypes" /* 6938 */;
-import getChannelIdForEmbeddedSurfaceDefault from "getChannelIdForEmbeddedSurface" /* 6939 */;
-import FramesConstants from "FramesConstants" /* 6937 */;
+import URLUtilsDefault from "URLUtils" /* 1381 */;
+import ActivityPanelConstants from "ActivityPanelConstants" /* 5670 */;
+import getURLForApplicationDefault from "getURLForApplication" /* 5685 */;
+import EmbeddedAppTypes from "EmbeddedAppTypes" /* 6939 */;
+import getChannelIdForEmbeddedSurfaceDefault from "getChannelIdForEmbeddedSurface" /* 6940 */;
+import FramesConstants from "FramesConstants" /* 6938 */;
 import size from "module_2" /* 2 */;
 
 function computeMuted(poolVisibility, userMuted) {

@@ -1,6 +1,6 @@
-// === Module 7074: ChannelAutocompleteConstants ===
+// === Module 7075: ChannelAutocompleteConstants ===
 
-// Module 7074 (ChannelAutocompleteConstants)
+// Module 7075 (ChannelAutocompleteConstants)
 import size from "module_2" /* 2 */;
 
 let closure_0 = [];

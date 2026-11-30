@@ -1,11 +1,11 @@
 // === Module 11405: GroupDMRow ===
 
 // Module 11405 (GroupDMRow)
-import native from "native" /* 1186 */;
-import Text_Text from "Text/Text" /* 5634 */;
-import useChannelNameDefault from "useChannelName" /* 5659 */;
-import TableRow from "TableRow" /* 6144 */;
-import TableCheckboxRow from "TableCheckboxRow" /* 7181 */;
+import native from "native" /* 1187 */;
+import Text_Text from "Text/Text" /* 5635 */;
+import useChannelNameDefault from "useChannelName" /* 5660 */;
+import TableRow from "TableRow" /* 6145 */;
+import TableCheckboxRow from "TableCheckboxRow" /* 7182 */;
 import GroupDMAvatarDefault from "GroupDMAvatar" /* 9617 */;
 import useRecipientsLabel from "useRecipientsLabel" /* 11406 */;
 import noop from "module_19" /* 19 */;

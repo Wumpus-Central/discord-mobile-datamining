@@ -5,7 +5,7 @@ import initialize from "initialize" /* 504 */;
 import PromotionsActionCreatorsDefault from "PromotionsActionCreators" /* 9401 */;
 import PromotionUtils from "PromotionUtils" /* 9402 */;
 import noop from "module_19" /* 19 */;
-import UserStore from "UserStore" /* 1387 */;
+import UserStore from "UserStore" /* 1388 */;
 import PromotionsStore from "PromotionsStore" /* 9163 */;
 
 const require = globalThis.__r;
@@ -59,7 +59,7 @@ function useEligibleActiveOutboundPromotions(arg0) {
     });
   }, items3);
 }
-const PremiumTypes = fn(1389).PremiumTypes;
+const PremiumTypes = fn(1390).PremiumTypes;
 const size = fn(2);
 let result = size.fileFinishedImporting("modules/premium/promotions/PromotionsHooks.tsx");
 

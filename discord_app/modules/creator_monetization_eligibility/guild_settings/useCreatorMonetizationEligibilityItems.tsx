@@ -2,7 +2,7 @@
 
 // Module 20219 (useCreatorMonetizationEligibilityItems)
 import util from "util" /* 1112 */;
-import HelpdeskUtilsDefault from "HelpdeskUtils" /* 2188 */;
+import HelpdeskUtilsDefault from "HelpdeskUtils" /* 2189 */;
 import formatDurationFromDaysDefault from "formatDurationFromDays" /* 20222 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import noop from "module_19" /* 19 */;
@@ -135,8 +135,8 @@ export default function useCreatorMonetizationEligibilityItems(arg0) {
       let handleContactSupportClick;
       if (!noRecentViolations) {
         handleContactSupportClick = function handleContactSupportClick() {
-          const tmp = onEligibilityBecameStale(5718);
-          return tmp(onEligibilityBecameStale(2188).getSubmitRequestURL());
+          const tmp = onEligibilityBecameStale(5719);
+          return tmp(onEligibilityBecameStale(2189).getSubmitRequestURL());
         };
       }
       obj2.actionHandler = handleContactSupportClick;

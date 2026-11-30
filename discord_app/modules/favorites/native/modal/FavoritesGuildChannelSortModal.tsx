@@ -2,14 +2,14 @@
 
 // Module 17884 (FavoritesGuildChannelSortModal)
 import util from "util" /* 1112 */;
-import useSafeAreaInsetsDefault from "useSafeAreaInsets" /* 1629 */;
+import useSafeAreaInsetsDefault from "useSafeAreaInsets" /* 1630 */;
 import GuildSettingsModalChannelsActionCreatorsDefault from "GuildSettingsModalChannelsActionCreators" /* 17886 */;
 import GuildSettingsModalChannelsDefault from "GuildSettingsModalChannels" /* 17887 */;
 import noop from "module_19" /* 19 */;
 import GuildSettingsModalChannelsStore from "GuildSettingsModalChannelsStore" /* 17885 */;
 
 require = fn;
-const ALL_CHANNEL_TYPES = fn(4896).ALL_CHANNEL_TYPES;
+const ALL_CHANNEL_TYPES = fn(4897).ALL_CHANNEL_TYPES;
 const FAVORITES = fn(1071).FAVORITES;
 const jsx = fn(21).jsx;
 const size = fn(2);
@@ -40,5 +40,5 @@ export default function FavoritesGuildChannelSortModal() {
     obj.FAVORITES_GUILD_CHANNEL_SORT = obj2;
     return obj;
   }, items);
-  return jsx(bottom(7355).Navigator, { screens, initialRouteName: "FAVORITES_GUILD_CHANNEL_SORT" });
+  return jsx(bottom(7356).Navigator, { screens, initialRouteName: "FAVORITES_GUILD_CHANNEL_SORT" });
 };

@@ -1,9 +1,9 @@
 // === Module 19392: AppComponents ===
 
 // Module 19392 (AppComponents)
-import AccessibilityAnnouncerLiveRegion from "AccessibilityAnnouncerLiveRegion" /* 5053 */;
-import PortalKeyboard from "PortalKeyboard" /* 5234 */;
-import AlertModal from "AlertModal" /* 6052 */;
+import AccessibilityAnnouncerLiveRegion from "AccessibilityAnnouncerLiveRegion" /* 5054 */;
+import PortalKeyboard from "PortalKeyboard" /* 5235 */;
+import AlertModal from "AlertModal" /* 6053 */;
 import common_NotificationsDefault from "common/Notifications" /* 10595 */;
 import ContextMenuContainer from "ContextMenuContainer" /* 15471 */;
 import PortalKeyboardRenderer from "PortalKeyboardRenderer" /* 18642 */;
@@ -17,7 +17,7 @@ import FramePanelContainerDefault from "FramePanelContainer" /* 19447 */;
 import VoicePanelContainerDefault from "VoicePanelContainer" /* 19461 */;
 import MediaPlaybackPanelContainerDefault from "MediaPlaybackPanelContainer" /* 19629 */;
 import jsxProd from "jsxProd" /* 21 */;
-import PlatformUtils_mod from "PlatformUtils" /* 1379 */;
+import PlatformUtils_mod from "PlatformUtils" /* 1380 */;
 import AppFreezer_mod from "AppFreezer" /* 18387 */;
 import size from "module_2" /* 2 */;
 

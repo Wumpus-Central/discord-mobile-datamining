@@ -2,9 +2,9 @@
 
 // Module 9555 (DoubleTapNitroAlert)
 import util from "util" /* 1112 */;
-import AlertModal from "AlertModal" /* 6052 */;
-import CircleErrorIcon from "CircleErrorIcon" /* 7278 */;
-import openUserSettings from "openUserSettings" /* 8109 */;
+import AlertModal from "AlertModal" /* 6053 */;
+import CircleErrorIcon from "CircleErrorIcon" /* 7279 */;
+import openUserSettings from "openUserSettings" /* 8110 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
@@ -14,7 +14,7 @@ const UserSettingsSections = fn(1071).UserSettingsSections;
 const MobileUserSettings = fn(9556).MobileUserSettings;
 const jsxProd = fn(21);
 ({ jsx: metroImportDefault, Fragment: closure_8, jsxs: closure_9 } = jsxProd);
-const createStyles = fn(5043);
+const createStyles = fn(5044);
 let closure_10 = createStyles.createStyles({ icon: { alignItems: "center", justifyContent: "center" } });
 const size = fn(2);
 const result = size.fileFinishedImporting("modules/double_tap_to_react/native/DoubleTapNitroAlert.tsx");

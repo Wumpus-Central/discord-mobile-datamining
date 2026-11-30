@@ -9,7 +9,7 @@ import VoicePanelStateContextDefault from "VoicePanelStateContext" /* 11791 */;
 import VoicePanelStyles from "VoicePanelStyles" /* 19589 */;
 import VoicePanelAnimatedButtonWrapperDefault from "VoicePanelAnimatedButtonWrapper" /* 19590 */;
 import noop from "module_19" /* 19 */;
-import ChannelStore from "ChannelStore" /* 4892 */;
+import ChannelStore from "ChannelStore" /* 4893 */;
 
 require = fn;
 function RaiseHandButtonInner(arg0) {

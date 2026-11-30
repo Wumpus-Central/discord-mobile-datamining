@@ -1,7 +1,7 @@
 // === Module 20250: AvatarMoatmonsturrExample ===
 
 // Module 20250 (AvatarMoatmonsturrExample)
-import assetHelpers from "assetHelpers" /* 7261 */;
+import assetHelpers from "assetHelpers" /* 7262 */;
 import _modDef20251 from "module_20251" /* 20251 */;
 import _modDef20252 from "module_20252" /* 20252 */;
 import _modDef20253 from "module_20253" /* 20253 */;

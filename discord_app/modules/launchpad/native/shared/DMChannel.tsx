@@ -2,14 +2,14 @@
 
 // Module 19383 (shared/DMChannel)
 import nativeDefault from "native" /* 575 */;
-import transitionToChannel from "transitionToChannel" /* 6126 */;
+import transitionToChannel from "transitionToChannel" /* 6127 */;
 import openChannelLongPressActionSheet from "openChannelLongPressActionSheet" /* 11408 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
-const UnreadSetting = fn(6168).UnreadSetting;
+const UnreadSetting = fn(6169).UnreadSetting;
 const jsx = fn(21).jsx;
-const createStyles = fn(5043);
+const createStyles = fn(5044);
 let obj = { pressable: { flex: 1 }, pressableUnderlayColor: { backgroundColor: nativeDefault.colors.INTERACTIVE_BACKGROUND_ACTIVE } };
 let closure_6 = createStyles.createStyles(obj);
 let obj3 = { backgroundColor: nativeDefault.colors.INTERACTIVE_BACKGROUND_ACTIVE };
@@ -43,8 +43,8 @@ export default noop.memo(function DMChannel(navigationReplace) {
     }
   }
   const obj = channel(18143);
-  const fontScale = channel(5649).useFontScale();
-  const tmp5Result = channel(5649);
+  const fontScale = channel(5650).useFontScale();
+  const tmp5Result = channel(5650);
   const obj2 = { style: null, underlayColor: tmp.pressableUnderlayColor.backgroundColor };
   items = [tmp.pressable, { borderRadius: tmp4.container.borderRadius }];
   obj2.style = items;
@@ -61,13 +61,13 @@ export default noop.memo(function DMChannel(navigationReplace) {
   obj4.unreadBadge = jsx(flag(19376), { unread, resolvedUnreadSetting: UnreadSetting.ALL_MESSAGES, muted });
   let tmp11Result = null != tmp7;
   if (tmp11Result) {
-    const obj6 = { channel, message: tmp7, color: str, muted, layout: channel(5704).ChannelListLayoutTypes.COMPACT };
-    tmp11Result = jsx(channel(10640).ChannelRowPreview, { channel, message: tmp7, color: str, muted, layout: channel(5704).ChannelListLayoutTypes.COMPACT });
+    const obj6 = { channel, message: tmp7, color: str, muted, layout: channel(5705).ChannelListLayoutTypes.COMPACT };
+    tmp11Result = jsx(channel(10640).ChannelRowPreview, { channel, message: tmp7, color: str, muted, layout: channel(5705).ChannelListLayoutTypes.COMPACT });
   }
   obj4.subtitle = tmp11Result;
   obj4.latestMessageTimestamp = extractTimestampResult;
-  obj4.channelName = flag(5659)(channel);
+  obj4.channelName = flag(5660)(channel);
   obj4.fontScale = fontScale;
   obj2.children = flag(18999)(obj4);
-  return tmp2Result3(jsx(channel(6152).PressableHighlight, { style: null, underlayColor: tmp.pressableUnderlayColor.backgroundColor }));
+  return tmp2Result3(jsx(channel(6153).PressableHighlight, { style: null, underlayColor: tmp.pressableUnderlayColor.backgroundColor }));
 });

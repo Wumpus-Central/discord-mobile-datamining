@@ -2,17 +2,17 @@
 
 // Module 8722 (GameActivityIcon)
 import nativeDefault from "native" /* 575 */;
-import AvatarUtils from "AvatarUtils" /* 1413 */;
-import shared from "shared" /* 5050 */;
-import native from "native" /* 5104 */;
-import FastImageDefault from "FastImage" /* 5730 */;
-import UnknownGameIcon from "UnknownGameIcon" /* 8058 */;
+import AvatarUtils from "AvatarUtils" /* 1414 */;
+import shared from "shared" /* 5051 */;
+import native from "native" /* 5105 */;
+import FastImageDefault from "FastImage" /* 5731 */;
+import UnknownGameIcon from "UnknownGameIcon" /* 8059 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
 const View = fn(17).View;
 const jsx = fn(21).jsx;
-const createStyles = fn(5043);
+const createStyles = fn(5044);
 let obj = { icon: { borderRadius: nativeDefault.radii.xs } };
 let closure_6 = createStyles.createStyles(obj);
 let obj3 = { borderRadius: nativeDefault.radii.xs };

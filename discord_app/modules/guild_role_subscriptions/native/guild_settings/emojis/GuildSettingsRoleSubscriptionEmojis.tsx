@@ -1,13 +1,13 @@
 // === Module 20332: GuildSettingsRoleSubscriptionEmojis ===
 
 // Module 20332 (GuildSettingsRoleSubscriptionEmojis)
-import asyncRequireImpl from "asyncRequireImpl" /* 2120 */;
-import RoleSubscriptionEmojiUtils from "RoleSubscriptionEmojiUtils" /* 4997 */;
-import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5257 */;
+import asyncRequireImpl from "asyncRequireImpl" /* 2121 */;
+import RoleSubscriptionEmojiUtils from "RoleSubscriptionEmojiUtils" /* 4998 */;
+import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5258 */;
 import GuildSettingsRoleSubscriptionContainerDefault from "GuildSettingsRoleSubscriptionContainer" /* 20290 */;
 import getMaxRoleSubscriptionEmojiSlotsDefault from "getMaxRoleSubscriptionEmojiSlots" /* 20333 */;
 import noop from "module_19" /* 19 */;
-import GuildStore from "GuildStore" /* 4914 */;
+import GuildStore from "GuildStore" /* 4915 */;
 import apply from "apply" /* 12 */;
 
 require = fn;
@@ -40,11 +40,11 @@ function GuildSettingsRoleSubscriptionEmojisInner(guildId) {
                 guildId: stateFromStores.id,
                 emoji: dependencyMap,
                 onSave(arg0) {
-                  stateFromStores(5257).hideActionSheet();
+                  stateFromStores(5258).hideActionSheet();
                   closure_0(arg0);
                 },
                 onCancel() {
-                  stateFromStores(5257).hideActionSheet();
+                  stateFromStores(5258).hideActionSheet();
                   const error = new Error("User cancelled");
                   closure_1(error);
                 }
@@ -73,11 +73,11 @@ function GuildSettingsRoleSubscriptionEmojisInner(guildId) {
                 guildId: stateFromStores.id,
                 emoji: dependencyMap,
                 onSave(arg0) {
-                  stateFromStores(5257).hideActionSheet();
+                  stateFromStores(5258).hideActionSheet();
                   closure_0(arg0);
                 },
                 onCancel() {
-                  stateFromStores(5257).hideActionSheet();
+                  stateFromStores(5258).hideActionSheet();
                   const error = new Error("User cancelled");
                   closure_1(error);
                 }

@@ -3,16 +3,16 @@
 // Module 9368 (PremiumNitroHome)
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1112 */;
-import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1256 */;
-import useNavigation from "useNavigation" /* 1501 */;
-import _mod1654 from "module_1654" /* 1654 */;
-import dismissible_content from "dismissible_content" /* 4876 */;
-import DismissibleContentUtils from "DismissibleContentUtils" /* 4877 */;
-import DismissibleContentUnsafeUtils from "DismissibleContentUnsafeUtils" /* 5075 */;
-import Text_Text from "Text/Text" /* 5634 */;
-import spring_spring from "spring/spring" /* 5644 */;
-import Pressables from "Pressables" /* 6152 */;
-import ArrowLargeLeftIcon from "ArrowLargeLeftIcon" /* 7195 */;
+import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1257 */;
+import useNavigation from "useNavigation" /* 1502 */;
+import _mod1655 from "module_1655" /* 1655 */;
+import dismissible_content from "dismissible_content" /* 4877 */;
+import DismissibleContentUtils from "DismissibleContentUtils" /* 4878 */;
+import DismissibleContentUnsafeUtils from "DismissibleContentUnsafeUtils" /* 5076 */;
+import Text_Text from "Text/Text" /* 5635 */;
+import spring_spring from "spring/spring" /* 5645 */;
+import Pressables from "Pressables" /* 6153 */;
+import ArrowLargeLeftIcon from "ArrowLargeLeftIcon" /* 7196 */;
 import PremiumReferralTrialPill from "PremiumReferralTrialPill" /* 9370 */;
 import PremiumPerkCardDefault from "PremiumPerkCard" /* 9376 */;
 import useScrollToSectionDefault from "useScrollToSection" /* 9404 */;
@@ -22,8 +22,8 @@ import PremiumPerkCarouselDefault from "PremiumPerkCarousel" /* 13908 */;
 import ReferralProgramUtils from "ReferralProgramUtils" /* 13924 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
-import AccessibilityStore from "AccessibilityStore" /* 5044 */;
-import SubscriptionStore from "SubscriptionStore" /* 2179 */;
+import AccessibilityStore from "AccessibilityStore" /* 5045 */;
+import SubscriptionStore from "SubscriptionStore" /* 2180 */;
 import PremiumNitroNavigationStore from "PremiumNitroNavigationStore" /* 9369 */;
 import n from "module_671" /* 671 */;
 
@@ -217,8 +217,8 @@ get_ActivityIndicator = fn(17);
 const NitroHomeSectionId = fn(9369).NitroHomeSectionId;
 const Constants = fn(1071);
 ({ AnalyticEvents: closure_11, HorizontalGradient: closure_12, ThemeTypes: map1 } = Constants);
-const ContentDismissActionType = fn(4889).ContentDismissActionType;
-const FractionalPremiumStates = fn(1389).FractionalPremiumStates;
+const ContentDismissActionType = fn(4890).ContentDismissActionType;
+const FractionalPremiumStates = fn(1390).FractionalPremiumStates;
 const jsxProd = fn(21);
 ({ jsx: closure_16, jsxs: closure_17 } = jsxProd);
 NewTab = "NewTab";
@@ -226,7 +226,7 @@ PerksTab = "PerksTab";
 const importDefaultResultResult = n(nativeDefault.unsafe_rawColors.PLUM_24);
 let closure_20 = n(nativeDefault.unsafe_rawColors.PLUM_24).alpha(0.6).hex();
 let closure_21 = { CAROUSEL_SECTION_NAME_1: "NitroFavorites", CAROUSEL_SECTION_NAME_2: "MakeDiscordYours", CAROUSEL_SECTION_NAME_3: "EnjoyAnUpgradedDiscord", CAROUSEL_SECTION_NAME_4: "ShowUpTheWayYouWant" };
-let createStyles = fn(5043);
+let createStyles = fn(5044);
 let obj = { container: null, background: null, tabContent: null, featureCardsContainer: null, segmentedControlActual: null, segmentedControlVirtual: null, androidSegmentedControlBackground: null, backSwipeSensor: null };
 let size = { display: "flex", width: "100%", height: "100%", backgroundColor: nativeDefault.colors.BACKGROUND_BASE_LOWER };
 obj.container = size;
@@ -240,19 +240,19 @@ const alphaResult = n(nativeDefault.unsafe_rawColors.PLUM_24).alpha(0.6);
 obj.androidSegmentedControlBackground = { backgroundColor: nativeDefault.colors.BACKGROUND_SURFACE_HIGH };
 obj.backSwipeSensor = { position: "absolute", top: 0, left: 0, height: "100%", width: "10%" };
 let closure_22 = createStyles.createStyles(obj);
-createStyles = fn(5043);
+createStyles = fn(5044);
 let obj4 = { headerContainer: { display: "flex", flexDirection: "row", alignItems: "center", paddingHorizontal: 16, paddingVertical: 8, justifyContent: "space-between", gap: 8 }, contentContainer: { display: "flex", flexDirection: "column" }, backButtonWrapper: null, headerText: null, pillParent: null };
 const size1 = { width: 24, height: 24, borderRadius: nativeDefault.radii.lg, alignItems: "center", justifyContent: "center" };
 obj4.backButtonWrapper = size1;
 obj4.headerText = { textAlign: "center", width: "80%", lineHeight: 28 };
 obj4.pillParent = { display: "flex", flexDirection: "column", alignItems: "center" };
 let closure_23 = createStyles.createStyles(obj4);
-createStyles = fn(5043);
+createStyles = fn(5044);
 let obj5 = { featureCardsContainer: { display: "flex", flexDirection: "column", rowGap: 16, alignItems: "center", paddingTop: 24 }, marketingBannerCard: null };
 let obj2 = { backgroundColor: nativeDefault.colors.BACKGROUND_SURFACE_HIGH };
 obj5.marketingBannerCard = { backgroundColor: nativeDefault.colors.BACKGROUND_SURFACE_HIGH, borderRadius: nativeDefault.radii.sm };
 let closure_25 = createStyles.createStyles(obj5);
-createStyles = fn(5043);
+createStyles = fn(5044);
 let closure_27 = createStyles.createStyles({ featureCardsContainer: { display: "flex", flexDirection: "column", rowGap: 24, paddingTop: 24 } });
 let closure_29 = { code: "(function PremiumNitroHomeTsx1(){let[floatTabBottomOffset]=this.__closure;return{bottom:floatTabBottomOffset.get()};})" };
 size = fn(2);
@@ -271,7 +271,7 @@ export default function PremiumNitroHome(onClose) {
   let obj = require("useCommonTriggerPoint");
   const giftCardMobileConsumptionHalfsheet = require("useGiftCardMobileConsumptionHalfsheet").useGiftCardMobileConsumptionHalfsheet();
   const tmp5 = closure_22();
-  const bottom = navigation(1629)().bottom;
+  const bottom = navigation(1630)().bottom;
   _require = bottom;
   let obj2 = require("useGiftCardMobileConsumptionHalfsheet");
   const youBarSettingsCustomHeaderPaddingTop = require("useYouBarSettingsSafeArea").useYouBarSettingsCustomHeaderPaddingTop();
@@ -281,7 +281,7 @@ export default function PremiumNitroHome(onClose) {
   const layoutEffect = noop.useLayoutEffect(() => {
     navigation.setOptions({ headerShown: false });
   }, items);
-  const tmp10 = navigation(8487)();
+  const tmp10 = navigation(8488)();
   const width = tmp10.width;
   let num = 0;
   ({ ref, onLayout } = tmp10);
@@ -312,7 +312,7 @@ export default function PremiumNitroHome(onClose) {
       _undefined3(false);
     }
   }, []);
-  const tmp19 = navigation(6358)();
+  const tmp19 = navigation(6359)();
   const tmpResult12 = require("initialize");
   const isInReverseTrial = require("ReverseTrialUtils").useIsInReverseTrial();
   const tmpResult13 = require("ReverseTrialUtils");
@@ -352,8 +352,8 @@ export default function PremiumNitroHome(onClose) {
   if (stateFromStores) {
     num2 = bottom + 8;
   }
-  sharedValue = require("module_1654").useSharedValue(num2);
-  const tmpResult16 = require("module_1654");
+  sharedValue = require("module_1655").useSharedValue(num2);
+  const tmpResult16 = require("module_1655");
   const items4 = [closure_29, sharedValue];
   _require = undefined;
   [tmp28, tmp29] = items4;
@@ -368,14 +368,14 @@ export default function PremiumNitroHome(onClose) {
   PremiumNitroHomeTsx1.__workletHash = 8299776735080;
   PremiumNitroHomeTsx1.__initData = tmp28;
   const items6 = [sharedValue, bottom, stateFromStores];
-  const animatedStyle = require("module_1654").useAnimatedStyle(PremiumNitroHomeTsx1);
+  const animatedStyle = require("module_1655").useAnimatedStyle(PremiumNitroHomeTsx1);
   const effect1 = obj5.useEffect(() => {
     if (!stateFromStores) {
-      const obj = _mod1654;
+      const obj = _mod1655;
       const result = sharedValue.set(obj.withDelay(500, spring_spring.withSpring(c0 + 8, { duration: 1333, dampingRatio: 0.4 })));
     }
   }, items6);
-  const tmpResult17 = require("module_1654");
+  const tmpResult17 = require("module_1655");
   const theme = require("shared").useThemeContext().theme;
   const tmpResult18 = require("shared");
   const isThemeDarkResult = require("shared").isThemeDark(theme);
@@ -428,7 +428,7 @@ export default function PremiumNitroHome(onClose) {
   const obj12 = { style: tmp5.background, source: null };
   const tmpResult21 = require("usePromotionMarketingSurface");
   obj12.source = navigation(13925);
-  const items10 = [closure_16(navigation(5730), obj12), closure_16(NitroHomeHeader, { onClose: onClose.onClose, subscription: stateFromStores1 }), , , ];
+  const items10 = [closure_16(navigation(5731), obj12), closure_16(NitroHomeHeader, { onClose: onClose.onClose, subscription: stateFromStores1 }), , , ];
   let tmp24Result = tmp19.fractionalState !== FractionalPremiumStates.NONE && !isInReverseTrial;
   if (tmp24Result) {
     const obj13 = { countdownText: tmp6ResultResult };
@@ -445,7 +445,7 @@ export default function PremiumNitroHome(onClose) {
   obj14.children = items11;
   items10[3] = closure_17(sharedValue, obj14);
   const obj16 = { style: animatedStyle, onLayout: callback, children: null };
-  const tmp6Result3 = navigation(5730);
+  const tmp6Result3 = navigation(5731);
   const items12 = [closure_16(sharedValue, { style: tmp5.segmentedControlActual, ref, onLayout, children: closure_16(require("SegmentedControl").SegmentedControl, { state: segmentedControlState, variant: "experimental_Small" }) }), , ];
   let tmp24Result5 = !isThemeDarkResult;
   if (!isThemeDarkResult) {
@@ -456,7 +456,7 @@ export default function PremiumNitroHome(onClose) {
     const obj19 = { height: tmp12, zIndex: 2 };
     items13[1] = obj19;
     obj18.style = items13;
-    tmp24Result5 = closure_16(tmp6(5598), obj18);
+    tmp24Result5 = closure_16(tmp6(5599), obj18);
   }
   items12[1] = tmp24Result5;
   const obj17 = { style: tmp5.segmentedControlActual, ref, onLayout, children: closure_16(require("SegmentedControl").SegmentedControl, { state: segmentedControlState, variant: "experimental_Small" }) };
@@ -484,12 +484,12 @@ export default function PremiumNitroHome(onClose) {
       tmp47 = closure_20;
     }
     obj22.tintColor = tmp47;
-    tmp24Result6 = closure_16(tmp6(5610), obj22);
-    const tmp6Result4 = tmp6(5610);
+    tmp24Result6 = closure_16(tmp6(5611), obj22);
+    const tmp6Result4 = tmp6(5611);
   }
   items12[2] = tmp24Result6;
   obj16.children = items12;
-  items10[4] = closure_17(navigation(1654).View, obj16);
+  items10[4] = closure_17(navigation(1655).View, obj16);
   obj11.children = items10;
   return closure_17(sharedValue, obj11);
 };

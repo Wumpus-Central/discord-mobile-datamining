@@ -1,22 +1,22 @@
 // === Module 16621: UserSettingsAppearanceThemeUtils ===
 
 // Module 16621 (UserSettingsAppearanceThemeUtils)
-import preloaded_user_settings from "preloaded_user_settings" /* 1195 */;
-import ClientThemesUtils from "ClientThemesUtils" /* 1239 */;
-import ClientThemesTypes from "ClientThemesTypes" /* 1241 */;
-import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1256 */;
-import ThemeActionCreators from "ThemeActionCreators" /* 5103 */;
-import UserSettingsActionCreators from "UserSettingsActionCreators" /* 6018 */;
+import preloaded_user_settings from "preloaded_user_settings" /* 1196 */;
+import ClientThemesUtils from "ClientThemesUtils" /* 1240 */;
+import ClientThemesTypes from "ClientThemesTypes" /* 1242 */;
+import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1257 */;
+import ThemeActionCreators from "ThemeActionCreators" /* 5104 */;
+import UserSettingsActionCreators from "UserSettingsActionCreators" /* 6019 */;
 import CustomThemeMobileActionCreators from "CustomThemeMobileActionCreators" /* 12951 */;
 import ClientThemesBackgroundActionCreators from "ClientThemesBackgroundActionCreators" /* 16622 */;
 import SameAsDeviceThemeUtils from "SameAsDeviceThemeUtils" /* 16623 */;
-import CustomThemeMobileStore from "CustomThemeMobileStore" /* 1238 */;
-import ThemeStore from "ThemeStore" /* 1191 */;
+import CustomThemeMobileStore from "CustomThemeMobileStore" /* 1239 */;
+import ThemeStore from "ThemeStore" /* 1192 */;
 
 require = fn;
-const SystemThemeState = fn(1194).SystemThemeState;
+const SystemThemeState = fn(1195).SystemThemeState;
 const AnalyticEvents = fn(1071).AnalyticEvents;
-const constants = fn(1389).AnalyticsPremiumFeatureNames;
+const constants = fn(1390).AnalyticsPremiumFeatureNames;
 const size = fn(2);
 let result = size.fileFinishedImporting("modules/user_settings/appearance/native/UserSettingsAppearanceThemeUtils.tsx");
 
@@ -168,7 +168,7 @@ export function getUserThemeIndex(userPreset, c1, memo1, c3, c4) {
   } else {
     if (c4) {
       if (tmp >= 0) {
-        return memo1.findIndex((type) => type.type === userPreset(1241).ClientThemeType.CUSTOM_BACKGROUND_GRADIENT);
+        return memo1.findIndex((type) => type.type === userPreset(1242).ClientThemeType.CUSTOM_BACKGROUND_GRADIENT);
       }
     }
     const str = "system";

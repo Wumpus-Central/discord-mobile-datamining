@@ -4,12 +4,12 @@
 import _modDef38 from "module_38" /* 38 */;
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1112 */;
-import PremiumUtils from "PremiumUtils" /* 2174 */;
-import _modDef3691 from "module_3691" /* 3691 */;
-import Text_Text from "Text/Text" /* 5634 */;
-import PriceUtils from "PriceUtils" /* 6325 */;
-import useFractionalPremiumInfoDefault from "useFractionalPremiumInfo" /* 6358 */;
-import useAnalyticsLocationsDefault from "useAnalyticsLocations" /* 6379 */;
+import PremiumUtils from "PremiumUtils" /* 2175 */;
+import _modDef3692 from "module_3692" /* 3692 */;
+import Text_Text from "Text/Text" /* 5635 */;
+import PriceUtils from "PriceUtils" /* 6326 */;
+import useFractionalPremiumInfoDefault from "useFractionalPremiumInfo" /* 6359 */;
+import useAnalyticsLocationsDefault from "useAnalyticsLocations" /* 6380 */;
 import openPremiumPlanSelectionActionSheetDefault from "openPremiumPlanSelectionActionSheet" /* 9117 */;
 import usePremiumPlanPrice from "usePremiumPlanPrice" /* 9698 */;
 import PremiumGroupUtils from "PremiumGroupUtils" /* 9700 */;
@@ -21,10 +21,10 @@ import PremiumFeaturesWumpusDefault from "PremiumFeaturesWumpus" /* 9713 */;
 import PremiumFeatureListDefault from "PremiumFeatureList" /* 9718 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
-import AccessibilityStore from "AccessibilityStore" /* 5044 */;
-import SubscriptionPlanStore from "SubscriptionPlanStore" /* 2178 */;
-import SubscriptionStore from "SubscriptionStore" /* 2179 */;
-import TextStyles_mod from "TextStyles" /* 6822 */;
+import AccessibilityStore from "AccessibilityStore" /* 5045 */;
+import SubscriptionPlanStore from "SubscriptionPlanStore" /* 2179 */;
+import SubscriptionStore from "SubscriptionStore" /* 2180 */;
+import TextStyles_mod from "TextStyles" /* 6823 */;
 
 const PremiumUtilsDefault = PremiumUtils;
 const usePremiumPlanPriceDefault = usePremiumPlanPrice;
@@ -33,7 +33,7 @@ require = fn;
 const View = fn(17).View;
 const Constants = fn(1071);
 ({ AnalyticsPages, AnalyticsSections, AnalyticsObjectTypes } = Constants);
-const PremiumConstants = fn(1389);
+const PremiumConstants = fn(1390);
 ({ ANNUAL_DISCOUNT_PERCENTAGE_FALLBACK: closure_8, DISCOUNT_DURATION_FALLBACK: closure_9, DISCOUNT_PERCENTAGE_FALLBACK: closure_10, PREMIUM_TIER_2_REFERRAL_INCENTIVE_DISCOUNT_ID: closure_11, PRICE_PLACEHOLDER: closure_12, PremiumSubscriptionSKUs: map1, PremiumSubscriptionSKUToPremiumType: closure_14, PremiumTypes } = PremiumConstants);
 ({ PremiumTypeToActivePremiumSubscriptionSKU: closure_16, SubscriptionIntervalTypes: closure_17, SubscriptionPlanInfo: closure_18, SubscriptionPlans: closure_19 } = PremiumConstants);
 const Fonts = fn(1082).Fonts;
@@ -42,7 +42,7 @@ const jsxProd = fn(21);
 let items = [, ];
 ({ TIER_0: arr[0], TIER_2: arr[1] } = PremiumTypes);
 const set = new Set(items);
-const createStyles = fn(5043);
+const createStyles = fn(5044);
 let obj2 = { containerWrapper: { position: "relative" }, card: { display: "flex", justifyContent: "flex-start", width: "100%", padding: 24, backgroundColor: "transparent", overflow: "hidden", borderRadius: nativeDefault.radii.lg }, logoContainer: { marginBottom: 8 }, logo: { marginRight: 4 }, priceContainer: { display: "flex", flexWrap: "wrap", flexDirection: "row", maxWidth: "50%" }, discountPriceText: { maxWidth: "62%", includeFontPadding: true }, featureList: { marginTop: 8 }, featureLabel: null, featureRow: null, featureIcon: null, button: null, currentPlanLabel: null, trialSubTextContainer: null, trialSubText: null, pill: null, buttonIcon: null };
 let obj4 = {};
 let TextStyles = TextStyles_mod;
@@ -148,7 +148,7 @@ function PriceText(fractionalPremiumInfo) {
             priceString1 = application_id;
           }
           obj7.regularPrice = priceString1;
-          formatResult = intl6.format(_modDef3691.FwjZzr, obj7);
+          formatResult = intl6.format(_modDef3692.FwjZzr, obj7);
           const tmp7Result6 = PremiumGroupUtils;
         }
       }
@@ -260,7 +260,7 @@ export default function PremiumFeaturesCard(premiumType) {
   }
   let UNSPECIFIED = premiumType.premiumGroupRole;
   if (UNSPECIFIED === undefined) {
-    UNSPECIFIED = premiumType(1400).PremiumSubscriptionGroupRole.UNSPECIFIED;
+    UNSPECIFIED = premiumType(1401).PremiumSubscriptionGroupRole.UNSPECIFIED;
   }
   let analyticsLocations;
   let useReducedMotion;
@@ -280,7 +280,7 @@ export default function PremiumFeaturesCard(premiumType) {
   if (premiumTrialOffer != null) {
     subscriptionTrial = premiumTrialOffer.subscriptionTrial;
   }
-  premiumType(2174);
+  premiumType(2175);
   let interval;
   if (subscriptionTrial != null) {
     interval = subscriptionTrial.interval;
@@ -320,8 +320,8 @@ export default function PremiumFeaturesCard(premiumType) {
       isBoostOnly = first.isBoostOnly;
     }
     if (isBoostOnly) {
-      isBoostOnly = tmp8(1626).isMetaQuest();
-      const tmp8Result12 = tmp8(1626);
+      isBoostOnly = tmp8(1627).isMetaQuest();
+      const tmp8Result12 = tmp8(1627);
     }
     let tmp36 = null;
     if (null != first) {
@@ -366,8 +366,8 @@ export default function PremiumFeaturesCard(premiumType) {
         const planIdFromItems = first.planIdFromItems;
         let tmp44 = null != planIdFromItems;
         if (tmp44) {
-          tmp44 = tmp8(2174).getPremiumType(planIdFromItems) === premiumType;
-          const tmp8Result15 = tmp8(2174);
+          tmp44 = tmp8(2175).getPremiumType(planIdFromItems) === premiumType;
+          const tmp8Result15 = tmp8(2175);
         }
         flag4 = tmp44;
       }
@@ -427,7 +427,7 @@ export default function PremiumFeaturesCard(premiumType) {
         }
         obj16.price = priceString;
         obj15.children = intl6.format(tmp8(1112).t.pC4tcv, obj16);
-        obj14.children = closure_20(tmp8(5634).Text, obj15);
+        obj14.children = closure_20(tmp8(5635).Text, obj15);
         tmp48Result6 = closure_20(tmp47, obj14);
       }
       items6[1] = tmp48Result6;
@@ -441,7 +441,7 @@ export default function PremiumFeaturesCard(premiumType) {
         const obj18 = { variant: "body-md/semibold", color: "text-overlay-light", children: null };
         const intl5 = tmp8(1112).intl;
         obj18.children = intl5.string(tmp8(1112).t["j+wlhy"]);
-        obj17.children = closure_20(tmp8(5634).Text, obj18);
+        obj17.children = closure_20(tmp8(5635).Text, obj18);
         let obj19 = obj17;
       } else {
         obj19 = { style: tmp3.button, children: null };

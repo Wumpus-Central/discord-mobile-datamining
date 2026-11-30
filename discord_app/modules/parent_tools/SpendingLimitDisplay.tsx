@@ -3,12 +3,12 @@
 // Module 16425 (SpendingLimitDisplay)
 import initialize from "initialize" /* 504 */;
 import util from "util" /* 1112 */;
-import _modDef2847 from "module_2847" /* 2847 */;
-import PriceUtils from "PriceUtils" /* 6325 */;
-import utils_PriceUtils from "utils/PriceUtils" /* 6326 */;
+import _modDef2848 from "module_2848" /* 2848 */;
+import PriceUtils from "PriceUtils" /* 6326 */;
+import utils_PriceUtils from "utils/PriceUtils" /* 6327 */;
 import SpendingLimitUtils from "SpendingLimitUtils" /* 16334 */;
-import UserSettingsProtoStore from "UserSettingsProtoStore" /* 1231 */;
-import FamilyCenterStore from "FamilyCenterStore" /* 8213 */;
+import UserSettingsProtoStore from "UserSettingsProtoStore" /* 1232 */;
+import FamilyCenterStore from "FamilyCenterStore" /* 8214 */;
 
 require = fn;
 function getSpendingLimitDisplayState(amount, arg1) {
@@ -33,7 +33,7 @@ function getSpendingLimitDisplayState(amount, arg1) {
         const obj3 = { kind: "close-to-limit", monthlyText: formatRateResult, remainingText: null };
         const intl = util.intl;
         const obj4 = { amount: PriceUtils.formatPrice(diff, currency) };
-        obj3.remainingText = intl.formatToPlainString(_modDef2847["+Q+bU1"], obj4);
+        obj3.remainingText = intl.formatToPlainString(_modDef2848["+Q+bU1"], obj4);
         let obj = obj3;
         const tmp5Result = PriceUtils;
       } else {
@@ -43,7 +43,7 @@ function getSpendingLimitDisplayState(amount, arg1) {
     }
   }
 }
-const SubscriptionIntervalTypes = fn(1389).SubscriptionIntervalTypes;
+const SubscriptionIntervalTypes = fn(1390).SubscriptionIntervalTypes;
 const size = fn(2);
 const result = size.fileFinishedImporting("modules/parent_tools/SpendingLimitDisplay.tsx");
 

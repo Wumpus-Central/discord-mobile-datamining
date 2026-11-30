@@ -4,8 +4,8 @@
 import initializeDefault from "initialize" /* 504 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import handleBlockedOrIgnoredUserVoiceChannelJoinDefault from "handleBlockedOrIgnoredUserVoiceChannelJoin" /* 15231 */;
-import RelationshipStore from "RelationshipStore" /* 4985 */;
-import VoiceStateStore from "VoiceStateStore" /* 5691 */;
+import RelationshipStore from "RelationshipStore" /* 4986 */;
+import VoiceStateStore from "VoiceStateStore" /* 5692 */;
 
 function init() {
   closure_4 = {};

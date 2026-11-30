@@ -2,7 +2,7 @@
 
 // Module 19606 (VoicePanelDrawerToggleButton)
 import nativeDefault from "native" /* 575 */;
-import NativeViewDefault from "NativeView" /* 7055 */;
+import NativeViewDefault from "NativeView" /* 7056 */;
 import ChevronSmallDownIcon from "ChevronSmallDownIcon" /* 9818 */;
 import ChevronSmallUpIcon2 from "ChevronSmallUpIcon" /* 14063 */;
 import useDrawerToggleDefault from "useDrawerToggle" /* 19576 */;
@@ -13,7 +13,7 @@ import noop from "module_19" /* 19 */;
 require = fn;
 const jsxProd = fn(21);
 ({ jsx: c3, jsxs: closure_4 } = jsxProd);
-const createStyles = fn(5043);
+const createStyles = fn(5044);
 let obj2 = { circle: null, iconContainer: null };
 let size = { width: "100%", height: "100%", borderRadius: nativeDefault.radii.round };
 obj2.circle = size;

@@ -3,8 +3,8 @@
 // Module 14537 (ActivityRichPresenceInviteEmbed)
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1112 */;
-import _modDef3399 from "module_3399" /* 3399 */;
-import ColorUtils from "ColorUtils" /* 5040 */;
+import _modDef3400 from "module_3400" /* 3400 */;
+import ColorUtils from "ColorUtils" /* 5041 */;
 import isInviteActiveDefault from "isInviteActive" /* 12287 */;
 import RequestToStreamNonGamesExperimentDefault from "RequestToStreamNonGamesExperiment" /* 12288 */;
 import getCurrentUserPresenceActivityDefault from "getCurrentUserPresenceActivity" /* 12296 */;
@@ -12,17 +12,17 @@ import nativeAppMessageEmbedUtil from "nativeAppMessageEmbedUtil" /* 12948 */;
 import InviteEmbedTextUtils from "InviteEmbedTextUtils" /* 14542 */;
 import getCoverImageFromActivityDefault from "getCoverImageFromActivity" /* 14545 */;
 import getRequestToStreamCTAAndIsDisabledDefault from "getRequestToStreamCTAAndIsDisabled" /* 14551 */;
-import ApplicationStore from "ApplicationStore" /* 2165 */;
-import SpotifyStore from "SpotifyStore" /* 7631 */;
-import UserRecord from "UserRecord" /* 1406 */;
+import ApplicationStore from "ApplicationStore" /* 2166 */;
+import SpotifyStore from "SpotifyStore" /* 7632 */;
+import UserRecord from "UserRecord" /* 1407 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
-import ChannelStore from "ChannelStore" /* 4892 */;
+import ChannelStore from "ChannelStore" /* 4893 */;
 import GamePartyStore from "GamePartyStore" /* 14539 */;
-import LocalActivityStore from "LocalActivityStore" /* 7655 */;
-import MessageStore from "MessageStore" /* 6391 */;
-import PresenceStore from "PresenceStore" /* 6014 */;
-import SelfPresenceStore from "SelfPresenceStore" /* 7654 */;
-import UserStore from "UserStore" /* 1387 */;
+import LocalActivityStore from "LocalActivityStore" /* 7656 */;
+import MessageStore from "MessageStore" /* 6392 */;
+import PresenceStore from "PresenceStore" /* 6015 */;
+import SelfPresenceStore from "SelfPresenceStore" /* 7655 */;
+import UserStore from "UserStore" /* 1388 */;
 import ActivityLauncherStore from "ActivityLauncherStore" /* 11966 */;
 
 const require = globalThis.__r;
@@ -104,7 +104,7 @@ function createActivityStreamRequestInviteEmbed(application, guildId, forcedThem
     let stringResult;
     if (!enabled) {
       const intl = util.intl;
-      stringResult = intl.string(_modDef3399.nAyuPp);
+      stringResult = intl.string(_modDef3400.nAyuPp);
     }
     obj5.headerText = stringResult;
     obj5.iconSrc = appIconSrc;
@@ -125,7 +125,7 @@ function createActivityStreamRequestInviteEmbed(application, guildId, forcedThem
 const SpotifyApplication = fn(14538).SpotifyApplication;
 const Constants = fn(1071);
 ({ ActivityActionStates: closure_16, ActivityActionTypes: closure_17 } = Constants);
-const SpotifyConstants = fn(7632);
+const SpotifyConstants = fn(7633);
 ({ isSpotifyParty: closure_18, SPOTIFY_PLATFORM_NAME: closure_19 } = SpotifyConstants);
 const EmbedDisplayType = { ACTIVE: "active", DEAD: "dead", DEAD_COMPACT: "dead_compact", BLOCKED: "blocked" };
 const size = fn(2);
@@ -166,8 +166,8 @@ export function createActivityRichPresenceInviteEmbed(message, channel, forcedTh
             tmp15 = false === ApplicationStore.isFetchingApplication(id);
           }
           if (tmp15) {
-            const application3 = tmp4(6971).fetchApplication(id, false);
-            const tmp4Result22 = tmp4(6971);
+            const application3 = tmp4(6972).fetchApplication(id, false);
+            const tmp4Result22 = tmp4(6972);
           }
           if (application1 == null) {
             application1 = applicationFromMessage;
@@ -238,8 +238,8 @@ export function createActivityRichPresenceInviteEmbed(message, channel, forcedTh
               }
               let assetImage = null;
               if (null != icon_override) {
-                assetImage = tmp4(7651).getAssetImage(application1.id, message.activity.icon_override);
-                const tmp4Result24 = tmp4(7651);
+                assetImage = tmp4(7652).getAssetImage(application1.id, message.activity.icon_override);
+                const tmp4Result24 = tmp4(7652);
               }
               const tmp34 = !tmp33;
               const tmp4Result23 = tmp4(12293);
@@ -315,8 +315,8 @@ export function createActivityRichPresenceInviteEmbed(message, channel, forcedTh
                 if (null != start) {
                   const obj4 = { start, end };
                   const _Date = Date;
-                  str2 = tmp4(8589).formatActiveTimestamp(obj4, Date.now());
-                  const tmp4Result32 = tmp4(8589);
+                  str2 = tmp4(8590).formatActiveTimestamp(obj4, Date.now());
+                  const tmp4Result32 = tmp4(8590);
                 }
                 if (assetImage == null) {
                   let appIconSrc = null;
@@ -473,7 +473,7 @@ export function createActivityRichPresenceInviteEmbed(message, channel, forcedTh
                     obj12.label = intl10.string(tmp4(1112).t.KC26NR);
                     obj16 = obj12;
                   } else if (isAskToJoin) {
-                    const obj13 = { label: "formatToPlainString", disabled: null, footerLabel: "\u{1F6B5}\u{1F3FE}\u200D\u2642\uFE0F" };
+                    const obj13 = { label: "formatToPlainString", disabled: null, footerLabel: "\u{1F6B5}\u{1F3FD}\u200D\u2642\uFE0F" };
                     const intl9 = tmp4(1112).intl;
                     const obj14 = { username: message.author.globalName, appName: name_override };
                     obj13.footerLabel = intl9.formatToPlainString(tmp4(1112).t.gYVkSW, obj14);
@@ -487,7 +487,7 @@ export function createActivityRichPresenceInviteEmbed(message, channel, forcedTh
                         obj16 = obj15;
                       }
                     }
-                    obj16 = { label: "formatToPlainString", disabled: null, footerLabel: "\u{1F6B5}\u{1F3FE}\u200D\u2642\uFE0F" };
+                    obj16 = { label: "formatToPlainString", disabled: null, footerLabel: "\u{1F6B5}\u{1F3FD}\u200D\u2642\uFE0F" };
                     const intl7 = tmp4(1112).intl;
                     obj16.footerLabel = intl7.string(tmp4(1112).t.OAB5TK);
                   }
@@ -615,7 +615,7 @@ export function createActivityRichPresenceInviteEmbed(message, channel, forcedTh
               return null;
             }
           }
-          const obj20 = { displayType: obj.BLOCKED, headerText: null, subtitle: null, ctaButtonEnabled: false, ctaButtonText: "formatToPlainString", ctaButtonIsLoading: "t", footerLabel: "String", gradientColors: 0, iconSrc: null, isPlatformSupported: "t", isSpotifyParty: "body", maxPartySize: "opacity", partyMemberAvatarURIs: "Math", partySizeText: null, platformIconKeys: 574404522827430900000000000000, coverImageUrl: -0.00000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000033619003926678805, detailsText: 0.000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000009775796452109087, title: 0.0051269576831749495 };
+          const obj20 = { displayType: obj.BLOCKED, headerText: null, subtitle: null, ctaButtonEnabled: false, ctaButtonText: "formatToPlainString", ctaButtonIsLoading: "t", footerLabel: "String", gradientColors: 0, iconSrc: null, isPlatformSupported: "t", isSpotifyParty: "fill", maxPartySize: "PX_12", partyMemberAvatarURIs: "AnalyticEvents", partySizeText: false, platformIconKeys: false, coverImageUrl: false, detailsText: false, title: false };
           const intl = tmp4(1112).intl;
           obj20.headerText = intl.string(tmp4(1112).t.pkq6Vq);
           if (contentClassificationVisibility === tmp4(12945).ContentClassificationVisibility.BLOCK_UNDERAGE) {

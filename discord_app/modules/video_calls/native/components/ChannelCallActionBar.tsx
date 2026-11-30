@@ -2,12 +2,12 @@
 
 // Module 10351 (ChannelCallActionBar)
 import util from "util" /* 1112 */;
-import ChannelRTCActionCreatorsDefault from "ChannelRTCActionCreators" /* 6129 */;
-import useAnalyticsLocations from "useAnalyticsLocations" /* 6379 */;
-import AnalyticsLocationDefault from "AnalyticsLocation" /* 6380 */;
-import StreamKeyUtils from "StreamKeyUtils" /* 6816 */;
-import StreamActionCreators from "StreamActionCreators" /* 8420 */;
-import CallsUtils from "CallsUtils" /* 8637 */;
+import ChannelRTCActionCreatorsDefault from "ChannelRTCActionCreators" /* 6130 */;
+import useAnalyticsLocations from "useAnalyticsLocations" /* 6380 */;
+import AnalyticsLocationDefault from "AnalyticsLocation" /* 6381 */;
+import StreamKeyUtils from "StreamKeyUtils" /* 6817 */;
+import StreamActionCreators from "StreamActionCreators" /* 8421 */;
+import CallsUtils from "CallsUtils" /* 8638 */;
 import leaveEmbeddedActivity from "leaveEmbeddedActivity" /* 10002 */;
 import VoiceChatHooks from "VoiceChatHooks" /* 10014 */;
 import CallBarActionAll from "CallBarAction" /* 10034 */;
@@ -23,12 +23,12 @@ import ChannelCallConnectingScreen from "ChannelCallConnectingScreen" /* 10389 *
 import ChannelCallMicButton from "ChannelCallMicButton" /* 10503 */;
 import DisconnectRemoteButton from "DisconnectRemoteButton" /* 10531 */;
 import noop from "module_19" /* 19 */;
-import EmbeddedActivitiesStore from "EmbeddedActivitiesStore" /* 4891 */;
-import ChannelRTCStore from "ChannelRTCStore" /* 6933 */;
-import GameConsoleStore from "GameConsoleStore" /* 5852 */;
-import ApplicationStreamingStore from "ApplicationStreamingStore" /* 6813 */;
+import EmbeddedActivitiesStore from "EmbeddedActivitiesStore" /* 4892 */;
+import ChannelRTCStore from "ChannelRTCStore" /* 6934 */;
+import GameConsoleStore from "GameConsoleStore" /* 5853 */;
+import ApplicationStreamingStore from "ApplicationStreamingStore" /* 6814 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
-import MediaEngineStore from "MediaEngineStore" /* 2132 */;
+import MediaEngineStore from "MediaEngineStore" /* 2133 */;
 import ChannelCallLifecycleStore from "ChannelCallLifecycleStore" /* 10024 */;
 
 const useAnalyticsLocationsDefault = useAnalyticsLocations;
@@ -339,11 +339,11 @@ function useActionBarPrimaryButtons(channel) {
   return obj6;
 }
 const View = fn(17).View;
-const ParticipantTypes = fn(5693).ParticipantTypes;
-const Features = fn(5855).Features;
+const ParticipantTypes = fn(5694).ParticipantTypes;
+const Features = fn(5856).Features;
 const jsxProd = fn(21);
 ({ jsx: closure_15, Fragment: closure_16, jsxs: closure_17 } = jsxProd);
-const createStyles = fn(5043);
+const createStyles = fn(5044);
 let obj2 = { container: { height: fn(10033).CALL_ACTION_BAR_HEIGHT, justifyContent: "center", alignItems: "center", flexDirection: "row" }, containerForFiveButtonLayout: null };
 let obj3 = { height: fn(10033).CALL_ACTION_BAR_HEIGHT, justifyContent: "center", alignItems: "center", flexDirection: "row" };
 obj2.containerForFiveButtonLayout = { height: fn(10033).FIVE_BUTTON_LAYOUT_ACTION_BAR_HEIGHT, paddingHorizontal: 16, paddingTop: fn(10033).FIVE_BUTTON_CONTAINER_PADDING_TOP, paddingBottom: fn(10033).FIVE_BUTTON_CONTAINER_PADDING_BOTTOM, justifyContent: "center", flexDirection: "row" };

@@ -2,7 +2,7 @@
 
 // Module 16078 (useNotificationsTabBadge)
 import noop from "module_19" /* 19 */;
-import NotificationCenterItemsStore from "NotificationCenterItemsStore" /* 6948 */;
+import NotificationCenterItemsStore from "NotificationCenterItemsStore" /* 6949 */;
 
 const require = fn;
 const size = fn(2);

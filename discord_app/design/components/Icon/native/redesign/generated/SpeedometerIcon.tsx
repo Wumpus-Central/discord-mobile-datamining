@@ -2,7 +2,7 @@
 
 // Module 10377 (SpeedometerIcon)
 import nativeDefault from "native" /* 575 */;
-import BaseIconImage from "BaseIconImage" /* 5729 */;
+import BaseIconImage from "BaseIconImage" /* 5730 */;
 import _mod10378 from "module_10378" /* 10378 */;
 import noop from "module_19" /* 19 */;
 

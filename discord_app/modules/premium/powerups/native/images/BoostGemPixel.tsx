@@ -1,7 +1,7 @@
 // === Module 14024: BoostGemPixel ===
 
 // Module 14024 (BoostGemPixel)
-import inlineStyles from "inlineStyles" /* 7946 */;
+import inlineStyles from "inlineStyles" /* 7947 */;
 import noop from "module_19" /* 19 */;
 
 const inlineStylesDefault = inlineStyles;

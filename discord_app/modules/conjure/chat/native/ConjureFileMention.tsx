@@ -10,7 +10,7 @@ get_ActivityIndicator = fn(17);
 ({ Pressable: hasOwnProperty, View: closure_6 } = get_ActivityIndicator);
 const jsxProd = fn(21);
 ({ jsx: metroImportDefault, jsxs: closure_8 } = jsxProd);
-const createStyles = fn(5043);
+const createStyles = fn(5044);
 let obj2 = { chip: null, thumbnail: null, name: null };
 let obj3 = { flexDirection: "row", alignItems: "center", gap: nativeDefault.space.PX_4, paddingHorizontal: 2, borderRadius: nativeDefault.radii.xs, backgroundColor: nativeDefault.colors.MENTION_BACKGROUND, transform: null };
 let items = [{ translateY: nativeDefault.space.PX_4 }];
@@ -45,10 +45,10 @@ export default function ConjureFileMention(variant) {
   }
   if (name == null) {
     const intl = tmp2(1112).intl;
-    name = intl.string(tmp9(4245).ff9Q4C);
+    name = intl.string(tmp9(4246).ff9Q4C);
   }
   obj4.children = name;
-  items[1] = closure_7(context(5634).Text, obj4);
+  items[1] = closure_7(context(5635).Text, obj4);
   obj2.children = items;
   const tmp6Result = closure_8(closure_6, obj2);
   let tmp8Result = tmp6Result;
@@ -131,7 +131,7 @@ export default function ConjureFileMention(variant) {
         };
         const intl2 = tmp2(1112).intl;
         let obj6 = { name: conjureStoredAttachment.name };
-        obj5.accessibilityLabel = intl2.formatToPlainString(tmp9(4245).GtNukg, obj6);
+        obj5.accessibilityLabel = intl2.formatToPlainString(tmp9(4246).GtNukg, obj6);
         obj5.children = tmp6Result;
         tmp8Result = closure_7(closure_5, obj5);
       }

@@ -1,6 +1,6 @@
-// === Module 7605: DiceRollActionCreators ===
+// === Module 7606: DiceRollActionCreators ===
 
-// Module 7605 (DiceRollActionCreators)
+// Module 7606 (DiceRollActionCreators)
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import size from "module_2" /* 2 */;
 

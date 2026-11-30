@@ -1,34 +1,34 @@
 // === Module 9093: reactions/ReactionUtils ===
 
 // Module 9093 (reactions/ReactionUtils)
-import asyncRequireImpl from "asyncRequireImpl" /* 2120 */;
-import ReactionUtils from "ReactionUtils" /* 4987 */;
-import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5257 */;
-import HapticUtils from "HapticUtils" /* 5259 */;
-import haptics_HapticFeedbackTypesDefault from "haptics/HapticFeedbackTypes" /* 5260 */;
-import AppAnalyticsUtilsDefault from "AppAnalyticsUtils" /* 6013 */;
-import AlertActionCreatorsDefault from "AlertActionCreators" /* 6046 */;
+import asyncRequireImpl from "asyncRequireImpl" /* 2121 */;
+import ReactionUtils from "ReactionUtils" /* 4988 */;
+import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5258 */;
+import HapticUtils from "HapticUtils" /* 5260 */;
+import haptics_HapticFeedbackTypesDefault from "haptics/HapticFeedbackTypes" /* 5261 */;
+import AppAnalyticsUtilsDefault from "AppAnalyticsUtils" /* 6014 */;
+import AlertActionCreatorsDefault from "AlertActionCreators" /* 6047 */;
 import ReactionActionCreators from "ReactionActionCreators" /* 9092 */;
 import _modDef14068 from "module_14068" /* 14068 */;
 import _modDef14069 from "module_14069" /* 14069 */;
-import ChannelStore from "ChannelStore" /* 4892 */;
-import MessageStore from "MessageStore" /* 6391 */;
-import SelectedGuildStore from "SelectedGuildStore" /* 5076 */;
-import UserStore from "UserStore" /* 1387 */;
+import ChannelStore from "ChannelStore" /* 4893 */;
+import MessageStore from "MessageStore" /* 6392 */;
+import SelectedGuildStore from "SelectedGuildStore" /* 5077 */;
+import UserStore from "UserStore" /* 1388 */;
 
 const require = globalThis.__r;
 
 require = fn;
 const Constants = fn(1071);
 ({ AnalyticEvents: metroImportDefault, AnalyticsPages: closure_8, AnalyticsSections: closure_9 } = Constants);
-const EmojiIntention = fn(1390).EmojiIntention;
+const EmojiIntention = fn(1391).EmojiIntention;
 const jsx = fn(21).jsx;
 let obj = {};
-obj[fn(5625).ReactionTypes.NORMAL] = _modDef14068;
-obj[fn(5625).ReactionTypes.BURST] = _modDef14069;
+obj[fn(5626).ReactionTypes.NORMAL] = _modDef14068;
+obj[fn(5626).ReactionTypes.BURST] = _modDef14069;
 let obj2 = {};
-obj2[fn(5625).ReactionTypes.NORMAL] = fn(9705).ReactionIcon;
-obj2[fn(5625).ReactionTypes.BURST] = fn(9560).SuperReactionIcon;
+obj2[fn(5626).ReactionTypes.NORMAL] = fn(9705).ReactionIcon;
+obj2[fn(5626).ReactionTypes.BURST] = fn(9560).SuperReactionIcon;
 const size = fn(2);
 let result = size.fileFinishedImporting("modules/reactions/native/ReactionUtils.tsx");
 

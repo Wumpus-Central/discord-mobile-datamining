@@ -1,7 +1,7 @@
 // === Module 20233: CoinsAndBagSpotIllustration ===
 
 // Module 20233 (CoinsAndBagSpotIllustration)
-import assetHelpers from "assetHelpers" /* 7261 */;
+import assetHelpers from "assetHelpers" /* 7262 */;
 import _modDef20234 from "module_20234" /* 20234 */;
 import _modDef20235 from "module_20235" /* 20235 */;
 import _modDef20236 from "module_20236" /* 20236 */;

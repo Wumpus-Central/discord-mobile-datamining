@@ -4,8 +4,8 @@
 import jsxProd from "jsxProd" /* 21 */;
 import Constants from "Constants" /* 1071 */;
 import util from "util" /* 1112 */;
-import _modDef4729 from "module_4729" /* 4729 */;
-import Badge from "Badge" /* 6159 */;
+import _modDef4730 from "module_4730" /* 4730 */;
+import Badge from "Badge" /* 6160 */;
 import NitroWheelIcon from "NitroWheelIcon" /* 9638 */;
 import FireIcon from "FireIcon" /* 14311 */;
 import PhoenixEntrypoint from "PhoenixEntrypoint" /* 17394 */;
@@ -18,7 +18,7 @@ const jsx = jsxProd.jsx;
 const route = SettingBuilders.createRoute({
   useTitle() {
     const intl = util.intl;
-    return intl.string(_modDef4729["3uRAgZ"]);
+    return intl.string(_modDef4730["3uRAgZ"]);
   },
   useSearchTerms() {
     const intl = util.intl;

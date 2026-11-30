@@ -2,7 +2,7 @@
 
 // Module 10309 (MusicSlashIcon)
 import nativeDefault from "native" /* 575 */;
-import BaseIconImage from "BaseIconImage" /* 5729 */;
+import BaseIconImage from "BaseIconImage" /* 5730 */;
 import _mod10310 from "module_10310" /* 10310 */;
 import noop from "module_19" /* 19 */;
 

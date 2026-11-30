@@ -2,18 +2,18 @@
 
 // Module 16391 (FamilyCenterBannerButton)
 import nativeDefault from "native" /* 575 */;
-import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1256 */;
-import MetaQuestUtils from "MetaQuestUtils" /* 1626 */;
-import asyncRequireImpl from "asyncRequireImpl" /* 2120 */;
-import _modDef2847 from "module_2847" /* 2847 */;
-import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5257 */;
-import components_Button_Button from "components/Button/Button" /* 5641 */;
-import NativePermissionUtilsDefault from "NativePermissionUtils" /* 7873 */;
+import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1257 */;
+import MetaQuestUtils from "MetaQuestUtils" /* 1627 */;
+import asyncRequireImpl from "asyncRequireImpl" /* 2121 */;
+import _modDef2848 from "module_2848" /* 2848 */;
+import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5258 */;
+import components_Button_Button from "components/Button/Button" /* 5642 */;
+import NativePermissionUtilsDefault from "NativePermissionUtils" /* 7874 */;
 import shareGuardianConnectLink from "shareGuardianConnectLink" /* 16393 */;
 import QrCodeIcon from "QrCodeIcon" /* 16397 */;
 import noop from "module_19" /* 19 */;
-import UserStore from "UserStore" /* 1387 */;
-import FamilyCenterStore from "FamilyCenterStore" /* 8213 */;
+import UserStore from "UserStore" /* 1388 */;
+import FamilyCenterStore from "FamilyCenterStore" /* 8214 */;
 
 const require = globalThis.__r;
 
@@ -98,16 +98,16 @@ class FamilyCenterBannerButton {
   }
 }
 const View = fn(17).View;
-const FamilyCenterConstants = fn(8214);
+const FamilyCenterConstants = fn(8215);
 ({ CONNECT_GUARDIAN_BOTTOM_SHEET_KEY: metroImportDefault, FAMILY_CENTER_LINK_REQUEST_REGEX: closure_8, FamilyCenterAction: closure_9 } = FamilyCenterConstants);
 const AnalyticEvents = fn(1071).AnalyticEvents;
-const NativePermissionTypes = fn(7872).NativePermissionTypes;
+const NativePermissionTypes = fn(7873).NativePermissionTypes;
 const jsxProd = fn(21);
 ({ jsx: closure_12, jsxs: map1 } = jsxProd);
-let createStyles = fn(5043);
+let createStyles = fn(5044);
 let obj2 = { container: { marginTop: nativeDefault.space.PX_16 } };
 let closure_14 = createStyles.createStyles(obj2);
-createStyles = fn(5043);
+createStyles = fn(5044);
 const value = createStyles.createStyles({ button: { height: 50, width: "100%", marginTop: 16 }, art: { width: 18, height: 18, marginRight: 6 } });
 const size = fn(2);
 let result = size.fileFinishedImporting("modules/parent_tools/native/FamilyCenterBannerButton.tsx");
@@ -151,7 +151,7 @@ export function FamilyCenterParentQRCodeButton() {
   } else {
     let obj2 = { text: null, onPress: null };
     const intl = tmp(1112).intl;
-    obj2.text = intl.string(_modDef2847.z4a9HP);
+    obj2.text = intl.string(_modDef2848.z4a9HP);
     obj2.onPress = function onPress() {
       AnalyticsUtilsDefault.track(AnalyticEvents.FAMILY_CENTER_ACTION, { action: React6.ScanQRCodeButton });
       let obj2 = { action: React6.ScanQRCodeButton };
@@ -168,6 +168,6 @@ export function FamilyCenterParentQRCodeButton() {
     };
     return closure_12(FamilyCenterBannerButton, obj2);
   }
-  obj = handleQrCodeScanSucess(8212);
+  obj = handleQrCodeScanSucess(8213);
   tmp = handleQrCodeScanSucess;
 }

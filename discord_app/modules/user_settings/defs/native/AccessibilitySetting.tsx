@@ -2,15 +2,15 @@
 
 // Module 16953 (AccessibilitySetting)
 import util from "util" /* 1112 */;
-import Badge from "Badge" /* 6159 */;
+import Badge from "Badge" /* 6160 */;
 import useSelectedDismissibleContent from "useSelectedDismissibleContent" /* 9562 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
-const ContentDismissActionType = fn(4889).ContentDismissActionType;
+const ContentDismissActionType = fn(4890).ContentDismissActionType;
 const jsx = fn(21).jsx;
-let items = [fn(4876).DismissibleContent.MOBILE_ACCESSIBILITY_COLOR_SETTINGS];
+let items = [fn(4877).DismissibleContent.MOBILE_ACCESSIBILITY_COLOR_SETTINGS];
 const SettingBuilders = fn(11972);
 const route = SettingBuilders.createRoute({
   useTitle() {

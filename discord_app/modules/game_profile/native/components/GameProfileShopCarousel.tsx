@@ -2,8 +2,8 @@
 
 // Module 14227 (GameProfileShopCarousel)
 import nativeDefault from "native" /* 575 */;
-import CollectiblesActionCreators from "CollectiblesActionCreators" /* 6310 */;
-import AnalyticsLocationDefault from "AnalyticsLocation" /* 6380 */;
+import CollectiblesActionCreators from "CollectiblesActionCreators" /* 6311 */;
+import AnalyticsLocationDefault from "AnalyticsLocation" /* 6381 */;
 import GameProfileAnalyticUtils from "GameProfileAnalyticUtils" /* 8755 */;
 import CollectiblesShopCardV2 from "CollectiblesShopCardV2" /* 11213 */;
 import GameProfileSection from "GameProfileSection" /* 14195 */;
@@ -64,7 +64,7 @@ function GameProfileShopCarouselContent(trackAction) {
         decelerationRate: "fast",
         snapToInterval: closeModal(11213).COLLECTIBLES_SHOP_CARD_WIDTH + closeModal(11213).COLLECTIBLES_SHOP_CARD_GAP
       };
-      obj3.children = jsx(closeModal(7482).FlashList, {
+      obj3.children = jsx(closeModal(7483).FlashList, {
         horizontal: true,
         renderScrollComponent: trackAction(14175),
         data: products,
@@ -103,7 +103,7 @@ function GameProfileShopCarouselContent(trackAction) {
 }
 const View = fn(17).View;
 const jsx = fn(21).jsx;
-const createStyles = fn(5043);
+const createStyles = fn(5044);
 let obj = { container: { gap: nativeDefault.space.PX_8, marginHorizontal: -1 * nativeDefault.space.PX_16 }, header: null, card: null, skeletonCards: null, horizontalSpacing: null };
 let obj3 = { gap: nativeDefault.space.PX_8, marginHorizontal: -1 * nativeDefault.space.PX_16 };
 obj.header = { paddingHorizontal: nativeDefault.space.PX_8, marginHorizontal: nativeDefault.space.PX_16 };

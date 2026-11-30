@@ -2,7 +2,7 @@
 
 // Module 16993 (EmojiColdFaceIcon)
 import nativeDefault from "native" /* 575 */;
-import BaseIconImage from "BaseIconImage" /* 5729 */;
+import BaseIconImage from "BaseIconImage" /* 5730 */;
 import _mod16994 from "module_16994" /* 16994 */;
 import noop from "module_19" /* 19 */;
 

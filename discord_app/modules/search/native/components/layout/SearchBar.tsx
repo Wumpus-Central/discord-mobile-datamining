@@ -2,16 +2,16 @@
 
 // Module 18958 (layout/SearchBar)
 import util from "util" /* 1112 */;
-import AccessibilityAnnouncer2 from "AccessibilityAnnouncer" /* 5052 */;
-import useChannelName from "useChannelName" /* 5659 */;
+import AccessibilityAnnouncer2 from "AccessibilityAnnouncer" /* 5053 */;
+import useChannelName from "useChannelName" /* 5660 */;
 import SearchPlatformUtils from "SearchPlatformUtils" /* 13295 */;
 import TrackingDefault from "Tracking" /* 13322 */;
 import SearchPlatformActionCreatorsDefault from "SearchPlatformActionCreators" /* 13326 */;
 import noop from "module_19" /* 19 */;
-import ChannelStore from "ChannelStore" /* 4892 */;
-import GuildStore from "GuildStore" /* 4914 */;
-import RelationshipStore from "RelationshipStore" /* 4985 */;
-import UserStore from "UserStore" /* 1387 */;
+import ChannelStore from "ChannelStore" /* 4893 */;
+import GuildStore from "GuildStore" /* 4915 */;
+import RelationshipStore from "RelationshipStore" /* 4986 */;
+import UserStore from "UserStore" /* 1388 */;
 import SearchQueryStore from "SearchQueryStore" /* 13309 */;
 
 const SearchPlatformUtilsDefault = SearchPlatformUtils;
@@ -23,7 +23,7 @@ const SearchConstants = fn(9020);
 const SearchFilterAddLocations = fn(9019).SearchFilterAddLocations;
 const SearchTypes = fn(1071).SearchTypes;
 const jsx = fn(21).jsx;
-const createStyles = fn(5043);
+const createStyles = fn(5044);
 let closure_15 = createStyles.createStyles((minHeight) => {
   const obj = { searchBar: { minHeight: minHeight + 2 }, icon: { width: 32, minHeight, justifyContent: "center", zIndex: 10 } };
   return obj;

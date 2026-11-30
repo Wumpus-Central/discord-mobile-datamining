@@ -1,7 +1,7 @@
 // === Module 16814: QuestDockBountySmokeLayer ===
 
 // Module 16814 (QuestDockBountySmokeLayer)
-import FastImageDefault from "FastImage" /* 5730 */;
+import FastImageDefault from "FastImage" /* 5731 */;
 import QuestDockUtils from "QuestDockUtils" /* 16694 */;
 import QuestDockVisibilityContextDefault from "QuestDockVisibilityContext" /* 16785 */;
 import useIsQuestDockContentVisibleDefault from "useIsQuestDockContentVisible" /* 16797 */;
@@ -10,7 +10,7 @@ import _modDef16816 from "module_16816" /* 16816 */;
 import _modDef16817 from "module_16817" /* 16817 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
-import AccessibilityStore from "AccessibilityStore" /* 5044 */;
+import AccessibilityStore from "AccessibilityStore" /* 5045 */;
 
 require = fn;
 function QuestDockBountySmokePlaceholder() {
@@ -163,8 +163,8 @@ function QuestDockBountySmokeLayerAndroidAnimated(paused) {
     const obj6 = { uri: tmp4(16815) };
     obj5.source = obj6;
     obj5.style = StyleSheet.absoluteFillObject;
-    tmp30 = closure_7(tmp4(5730), obj5);
-    const tmp4Result2 = tmp4(5730);
+    tmp30 = closure_7(tmp4(5731), obj5);
+    const tmp4Result2 = tmp4(5731);
   }
   children[1] = tmp30;
   return closure_9(closure_8, { children });

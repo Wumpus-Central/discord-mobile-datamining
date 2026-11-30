@@ -1,9 +1,9 @@
-// === Module 6388: BadgeDirectoryActionCreators ===
+// === Module 6389: BadgeDirectoryActionCreators ===
 
-// Module 6388 (BadgeDirectoryActionCreators)
-import HTTPUtils from "HTTPUtils" /* 1285 */;
+// Module 6389 (BadgeDirectoryActionCreators)
+import HTTPUtils from "HTTPUtils" /* 1286 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
-import UserStore from "UserStore" /* 1387 */;
+import UserStore from "UserStore" /* 1388 */;
 import Dispatcher from "Dispatcher" /* 572 */;
 
 require = fn;

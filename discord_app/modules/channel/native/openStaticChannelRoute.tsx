@@ -1,21 +1,21 @@
 // === Module 12037: openStaticChannelRoute ===
 
 // Module 12037 (openStaticChannelRoute)
-import GlobalUtils from "GlobalUtils" /* 1255 */;
-import asyncRequireImpl from "asyncRequireImpl" /* 2120 */;
-import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5257 */;
-import ModalActionCreatorsDefault from "ModalActionCreators" /* 6130 */;
-import safeTransitionToDefault from "safeTransitionTo" /* 7604 */;
-import GuildMemberStore from "GuildMemberStore" /* 4955 */;
-import GuildRoleStore from "GuildRoleStore" /* 4949 */;
-import GuildStore from "GuildStore" /* 4914 */;
+import GlobalUtils from "GlobalUtils" /* 1256 */;
+import asyncRequireImpl from "asyncRequireImpl" /* 2121 */;
+import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5258 */;
+import ModalActionCreatorsDefault from "ModalActionCreators" /* 6131 */;
+import safeTransitionToDefault from "safeTransitionTo" /* 7605 */;
+import GuildMemberStore from "GuildMemberStore" /* 4956 */;
+import GuildRoleStore from "GuildRoleStore" /* 4950 */;
+import GuildStore from "GuildStore" /* 4915 */;
 
 require = fn;
-const StaticChannelRoute = fn(4899).StaticChannelRoute;
+const StaticChannelRoute = fn(4900).StaticChannelRoute;
 const Constants = fn(1071);
 ({ GuildFeatures: metroImportDefault, Routes: closure_8 } = Constants);
-const GuildOnboardingTab = fn(7456).GuildOnboardingTab;
-let closure_10 = fn(7452).CHANNELS_AND_ROLES_MODAL_KEY;
+const GuildOnboardingTab = fn(7457).GuildOnboardingTab;
+let closure_10 = fn(7453).CHANNELS_AND_ROLES_MODAL_KEY;
 const size = fn(2);
 const result = size.fileFinishedImporting("modules/channel/native/openStaticChannelRoute.tsx");
 

@@ -3,7 +3,7 @@
 // Module 18335 (GuildDiscoveryCategoryActionCreators)
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
-import LocaleStore from "LocaleStore" /* 2189 */;
+import LocaleStore from "LocaleStore" /* 2190 */;
 import GuildDiscoveryCategoryStore from "GuildDiscoveryCategoryStore" /* 18336 */;
 
 const require = globalThis.__r;

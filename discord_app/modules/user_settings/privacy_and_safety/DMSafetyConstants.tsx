@@ -1,7 +1,7 @@
-// === Module 4870: DMSafetyConstants ===
+// === Module 4871: DMSafetyConstants ===
 
-// Module 4870 (DMSafetyConstants)
-import preloaded_user_settings from "preloaded_user_settings" /* 1195 */;
+// Module 4871 (DMSafetyConstants)
+import preloaded_user_settings from "preloaded_user_settings" /* 1196 */;
 import size from "module_2" /* 2 */;
 
 const obj = { DISABLED: 0, [0]: "DISABLED", NON_FRIENDS: 1, [1]: "NON_FRIENDS", FRIENDS_AND_NON_FRIENDS: 2, [2]: "FRIENDS_AND_NON_FRIENDS" };

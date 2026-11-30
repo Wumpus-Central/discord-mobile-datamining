@@ -2,7 +2,7 @@
 
 // Module 8772 (EpicGamesNeutralIcon)
 import nativeDefault from "native" /* 575 */;
-import BaseIconImage from "BaseIconImage" /* 5729 */;
+import BaseIconImage from "BaseIconImage" /* 5730 */;
 import _mod8773 from "module_8773" /* 8773 */;
 import noop from "module_19" /* 19 */;
 

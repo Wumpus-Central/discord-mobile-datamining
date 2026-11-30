@@ -1,7 +1,7 @@
 // === Module 11642: SimpleLoadingModal ===
 
 // Module 11642 (SimpleLoadingModal)
-import ModalActionCreatorsDefault from "ModalActionCreators" /* 6130 */;
+import ModalActionCreatorsDefault from "ModalActionCreators" /* 6131 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;

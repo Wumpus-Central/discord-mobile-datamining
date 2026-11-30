@@ -1,7 +1,7 @@
 // === Module 12608: EnvelopeSpotIllustration ===
 
 // Module 12608 (EnvelopeSpotIllustration)
-import assetHelpers from "assetHelpers" /* 7261 */;
+import assetHelpers from "assetHelpers" /* 7262 */;
 import _modDef12609 from "module_12609" /* 12609 */;
 import _modDef12610 from "module_12610" /* 12610 */;
 import _modDef12611 from "module_12611" /* 12611 */;

@@ -1,8 +1,8 @@
 // === Module 19491: useControlsHoverGesture ===
 
 // Module 19491 (useControlsHoverGesture)
-import _mod1707 from "module_1707" /* 1707 */;
-import LegacyBaseButton from "LegacyBaseButton" /* 5303 */;
+import _mod1708 from "module_1708" /* 1708 */;
+import LegacyBaseButton from "LegacyBaseButton" /* 5304 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
@@ -23,7 +23,7 @@ export default function useControlsHoverGesture() {
   items = [connected, mode, controlsSpecs, sharedValue, refreshIdleTimeout, showControls];
   return refreshIdleTimeout.useMemo(() => {
     const Gesture = LegacyBaseButton.Gesture;
-    items = [closure_6, connected, mode, VoicePanelModes, controlsSpecs, VoicePanelControlsModes, _mod1707.scheduleOnRN, showControls, sharedValue, 500, refreshIdleTimeout];
+    items = [closure_6, connected, mode, VoicePanelModes, controlsSpecs, VoicePanelControlsModes, _mod1708.scheduleOnRN, showControls, sharedValue, 500, refreshIdleTimeout];
     c0 = undefined;
     c1 = undefined;
     c2 = undefined;

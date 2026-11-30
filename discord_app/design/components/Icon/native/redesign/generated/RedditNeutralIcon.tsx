@@ -2,7 +2,7 @@
 
 // Module 14245 (RedditNeutralIcon)
 import nativeDefault from "native" /* 575 */;
-import BaseIconImage from "BaseIconImage" /* 5729 */;
+import BaseIconImage from "BaseIconImage" /* 5730 */;
 import _mod14246 from "module_14246" /* 14246 */;
 import noop from "module_19" /* 19 */;
 

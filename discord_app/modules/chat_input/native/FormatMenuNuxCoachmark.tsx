@@ -3,7 +3,7 @@
 // Module 13410 (FormatMenuNuxCoachmark)
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1112 */;
-import useKeyboardIsOpenDefault from "useKeyboardIsOpen" /* 7298 */;
+import useKeyboardIsOpenDefault from "useKeyboardIsOpen" /* 7299 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
 
@@ -12,11 +12,11 @@ const require = globalThis.__r;
 const useChatInputKeyboardOffsetDefault = tmp5(13411);
 require = fn;
 const View = fn(17).View;
-const ContentDismissActionType = fn(4889).ContentDismissActionType;
+const ContentDismissActionType = fn(4890).ContentDismissActionType;
 const jsx = fn(21).jsx;
-const createStyles = fn(5043);
+const createStyles = fn(5044);
 const rect = { position: "absolute", top: -nativeDefault.space.PX_8, bottom: 0, left: null, width: 0 };
-const PlatformUtils = fn(1379);
+const PlatformUtils = fn(1380);
 let num = 5;
 if (PlatformUtils.isAndroid()) {
   num = 4;
@@ -34,11 +34,11 @@ export default function FormatMenuNuxCoachmark() {
   require("useSelectedDismissibleContent");
   if (isMobileMarkdownFormatMenuEnabled) {
     if (tmp6) {
-      items = [tmp2(4876).DismissibleContent.MOBILE_MARKDOWN_FORMAT_MENU_COACHMARK];
+      items = [tmp2(4877).DismissibleContent.MOBILE_MARKDOWN_FORMAT_MENU_COACHMARK];
     }
     const tmp11 = _slicedToArray(tmp8([]), 2);
     importDefault = tmp12;
-    const tmp13 = tmp11[0] === tmp2(4876).DismissibleContent.MOBILE_MARKDOWN_FORMAT_MENU_COACHMARK;
+    const tmp13 = tmp11[0] === tmp2(4877).DismissibleContent.MOBILE_MARKDOWN_FORMAT_MENU_COACHMARK;
     dependencyMap = tmp13;
     const tmp14 = useChatInputKeyboardOffsetDefault();
     _slicedToArray = tmp14;

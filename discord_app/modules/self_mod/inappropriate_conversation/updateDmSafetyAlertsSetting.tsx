@@ -1,7 +1,7 @@
 // === Module 16350: updateDmSafetyAlertsSetting ===
 
 // Module 16350 (updateDmSafetyAlertsSetting)
-import wrappers from "wrappers" /* 1226 */;
+import wrappers from "wrappers" /* 1227 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;

@@ -1,7 +1,7 @@
 // === Module 14101: ChatLoadingIndicatorExperiment ===
 
 // Module 14101 (ChatLoadingIndicatorExperiment)
-import ApexExperiment from "ApexExperiment" /* 1451 */;
+import ApexExperiment from "ApexExperiment" /* 1452 */;
 import size from "module_2" /* 2 */;
 
 const obj = { name: "2026-01-chat-loading-indicator", kind: "user", defaultConfig: { enabled: false }, variations: null };

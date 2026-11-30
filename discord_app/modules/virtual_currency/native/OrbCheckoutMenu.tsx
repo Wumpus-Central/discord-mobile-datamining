@@ -1,15 +1,15 @@
 // === Module 17349: OrbCheckoutMenu ===
 
 // Module 17349 (OrbCheckoutMenu)
-import asyncRequireImpl from "asyncRequireImpl" /* 2120 */;
-import ModalActionCreatorsDefault from "ModalActionCreators" /* 6130 */;
+import asyncRequireImpl from "asyncRequireImpl" /* 2121 */;
+import ModalActionCreatorsDefault from "ModalActionCreators" /* 6131 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
 const jsxProd = fn(21);
 ({ jsx: hasOwnProperty, jsxs: closure_6 } = jsxProd);
-const createStyles = fn(5043);
+const createStyles = fn(5044);
 let closure_7 = createStyles.createStyles({ textInput: { marginBottom: 16 }, title: { marginBottom: 8 } });
 const size = fn(2);
 const result = size.fileFinishedImporting("modules/virtual_currency/native/OrbCheckoutMenu.tsx");
@@ -32,8 +32,8 @@ export default function OrbCheckoutMenu() {
   }, items);
   let obj = { children: null };
   const items1 = [
-    closure_5(value(5634).Text, { style: tmp.title, variant: "body-md/semibold", children: "Redeem SKU for Orbs" }),
-    closure_5(value(7274).TextInput, {
+    closure_5(value(5635).Text, { style: tmp.title, variant: "body-md/semibold", children: "Redeem SKU for Orbs" }),
+    closure_5(value(7275).TextInput, {
       containerStyle: tmp.textInput,
       label: "SKU ID",
       value,
@@ -42,9 +42,9 @@ export default function OrbCheckoutMenu() {
       },
       clearable: true
     }),
-    closure_5(value(5634).Text, { style: tmp.title, variant: "body-md/semibold", children: "Checkout will open with the orb price of the product, if it exists" }),
-    closure_5(value(5641).Button, { text: "Open Orbs Checkout", variant: "primary", onPress: callback, disabled: null == value })
+    closure_5(value(5635).Text, { style: tmp.title, variant: "body-md/semibold", children: "Checkout will open with the orb price of the product, if it exists" }),
+    closure_5(value(5642).Button, { text: "Open Orbs Checkout", variant: "primary", onPress: callback, disabled: null == value })
   ];
   obj.children = items1;
-  return closure_6(value(6145).Card, obj);
+  return closure_6(value(6146).Card, obj);
 };

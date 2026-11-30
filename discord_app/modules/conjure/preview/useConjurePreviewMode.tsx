@@ -1,19 +1,19 @@
 // === Module 18464: useConjurePreviewMode ===
 
 // Module 18464 (useConjurePreviewMode)
-import EmbeddedSurfaceType from "EmbeddedSurfaceType" /* 5687 */;
-import conjurePreviewSurface from "conjurePreviewSurface" /* 7677 */;
-import conjurePreviewFrameSurfaces from "conjurePreviewFrameSurfaces" /* 7678 */;
-import leaveFrame from "leaveFrame" /* 7691 */;
+import EmbeddedSurfaceType from "EmbeddedSurfaceType" /* 5688 */;
+import conjurePreviewSurface from "conjurePreviewSurface" /* 7678 */;
+import conjurePreviewFrameSurfaces from "conjurePreviewFrameSurfaces" /* 7679 */;
+import leaveFrame from "leaveFrame" /* 7692 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
 
 require = fn;
-const isLaunched = fn(6937).isLaunched;
+const isLaunched = fn(6938).isLaunched;
 let closure_7 = [];
 let closure_8 = [];
-let items = [fn(5687).EmbeddedSurfaceType.APP_CHANNEL];
+let items = [fn(5688).EmbeddedSurfaceType.APP_CHANNEL];
 const size = fn(2);
 let result = size.fileFinishedImporting("modules/conjure/preview/useConjurePreviewMode.tsx");
 

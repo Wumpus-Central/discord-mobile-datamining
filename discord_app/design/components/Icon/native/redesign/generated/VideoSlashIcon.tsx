@@ -2,7 +2,7 @@
 
 // Module 14959 (VideoSlashIcon)
 import nativeDefault from "native" /* 575 */;
-import BaseIconImage from "BaseIconImage" /* 5729 */;
+import BaseIconImage from "BaseIconImage" /* 5730 */;
 import _mod14960 from "module_14960" /* 14960 */;
 import noop from "module_19" /* 19 */;
 

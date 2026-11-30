@@ -1,7 +1,7 @@
 // === Module 11152: GiftingPromotionPlanEligibility ===
 
 // Module 11152 (GiftingPromotionPlanEligibility)
-import PremiumConstants from "PremiumConstants" /* 1389 */;
+import PremiumConstants from "PremiumConstants" /* 1390 */;
 import size from "module_2" /* 2 */;
 
 const SubscriptionPlans = PremiumConstants.SubscriptionPlans;

@@ -3,10 +3,10 @@
 // Module 14201 (GameProfileAnnouncements)
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1112 */;
-import DateUtils from "DateUtils" /* 4865 */;
-import Text_Text from "Text/Text" /* 5634 */;
-import FastImageDefault from "FastImage" /* 5730 */;
-import useIsWindowLargeDefault from "useIsWindowLarge" /* 7309 */;
+import DateUtils from "DateUtils" /* 4866 */;
+import Text_Text from "Text/Text" /* 5635 */;
+import FastImageDefault from "FastImage" /* 5731 */;
+import useIsWindowLargeDefault from "useIsWindowLarge" /* 7310 */;
 import GameProfileActionCreatorsDefault from "GameProfileActionCreators" /* 8750 */;
 import GameProfileAnalyticUtils from "GameProfileAnalyticUtils" /* 8755 */;
 import ReactionIcon from "ReactionIcon" /* 9705 */;
@@ -297,7 +297,7 @@ function PollAnnouncementCard(message) {
     };
     const obj3 = { style: tmp.cardBody, children: null };
     const obj4 = { variant: "body-md/semibold", color: "mobile-text-heading-primary", children: poll.question.text };
-    items = [closure_7(message(5634).Text, obj4), , ];
+    items = [closure_7(message(5635).Text, obj4), , ];
     const obj5 = { style: tmp.pollAnswers, children: null };
     const items1 = [
       substr.map((poll_media) => {
@@ -317,7 +317,7 @@ function PollAnnouncementCard(message) {
       const intl = tmp13(1112).intl;
       const obj6 = { count: diff };
       obj.children = intl.format(tmp13(1112).t["mv/nIa"], obj6);
-      tmp9Result = closure_7(tmp13(5634).Text, obj);
+      tmp9Result = closure_7(tmp13(5635).Text, obj);
     }
     items1[1] = tmp9Result;
     obj5.children = items1;
@@ -331,7 +331,7 @@ function PollAnnouncementCard(message) {
     obj9.createdAt = date;
     obj9.expiryLabel = message(14203).getPollExpiryLabel(poll);
     obj8.children = intl2.format(message(1112).t.t0FTsH, obj9);
-    obj7.children = closure_7(message(5634).Text, obj8);
+    obj7.children = closure_7(message(5635).Text, obj8);
     items[2] = closure_7(closure_4, obj7);
     obj3.children = items;
     obj2.children = closure_8(closure_4, obj3);
@@ -343,7 +343,7 @@ get_ActivityIndicator = fn(17);
 const MAX_VISIBLE_ANNOUNCEMENTS = fn(8792).MAX_VISIBLE_ANNOUNCEMENTS;
 const jsxProd = fn(21);
 ({ jsx: metroImportDefault, jsxs: closure_8 } = jsxProd);
-const createStyles = fn(5043);
+const createStyles = fn(5044);
 let obj = { smallCardsScroller: { marginHorizontal: -nativeDefault.space.PX_16, overflow: "visible" }, skeletonCardsScroller: null, smallCardsContainer: null, skeletonCardsContainer: null, card: null, cardBody: null, smallCardMedia: null, mediaImage: null, metadataRow: null, reactionInfo: null, embedContentArea: null, embedAuthorRow: null, embedAuthorIcon: null, embedProviderIcon: null, embedMedia: null, pollAnswers: null, pollAnswerOption: null, pollMoreOptions: null, skeletonCard: null, skeletonCardLarge: null, skeletonAnimationRoot: null, skeletonCardImage: null, skeletonCardBody: null, skeletonCardContent: null, skeletonCardMetadata: null };
 let obj3 = { marginHorizontal: -nativeDefault.space.PX_16, overflow: "visible" };
 obj.skeletonCardsScroller = { marginHorizontal: -nativeDefault.space.PX_16 };

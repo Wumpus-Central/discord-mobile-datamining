@@ -2,7 +2,7 @@
 
 // Module 19206 (ChannelsFollowedIcon)
 import nativeDefault from "native" /* 575 */;
-import BaseIconImage from "BaseIconImage" /* 5729 */;
+import BaseIconImage from "BaseIconImage" /* 5730 */;
 import _mod19207 from "module_19207" /* 19207 */;
 import noop from "module_19" /* 19 */;
 

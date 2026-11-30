@@ -1,7 +1,7 @@
 // === Module 9645: NitroScheduleMessageSpotIllustration ===
 
 // Module 9645 (NitroScheduleMessageSpotIllustration)
-import assetHelpers from "assetHelpers" /* 7261 */;
+import assetHelpers from "assetHelpers" /* 7262 */;
 import _modDef9646 from "module_9646" /* 9646 */;
 import _modDef9647 from "module_9647" /* 9647 */;
 import _modDef9648 from "module_9648" /* 9648 */;

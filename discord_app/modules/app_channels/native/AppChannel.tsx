@@ -3,14 +3,14 @@
 // Module 18940 (AppChannel)
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1112 */;
-import AvatarUtilsDefault from "AvatarUtils" /* 1413 */;
-import components_Button_Button from "components/Button/Button" /* 5641 */;
-import EmbeddedSurfaceType from "EmbeddedSurfaceType" /* 5687 */;
-import FastImageDefault from "FastImage" /* 5730 */;
-import transitionToChannel from "transitionToChannel" /* 6126 */;
-import conjureDMAppChannel from "conjureDMAppChannel" /* 6968 */;
-import ApplicationActionCreators from "ApplicationActionCreators" /* 6971 */;
-import ConjurePreviewActionCreators from "ConjurePreviewActionCreators" /* 7725 */;
+import AvatarUtilsDefault from "AvatarUtils" /* 1414 */;
+import components_Button_Button from "components/Button/Button" /* 5642 */;
+import EmbeddedSurfaceType from "EmbeddedSurfaceType" /* 5688 */;
+import FastImageDefault from "FastImage" /* 5731 */;
+import transitionToChannel from "transitionToChannel" /* 6127 */;
+import conjureDMAppChannel from "conjureDMAppChannel" /* 6969 */;
+import ApplicationActionCreators from "ApplicationActionCreators" /* 6972 */;
+import ConjurePreviewActionCreators from "ConjurePreviewActionCreators" /* 7726 */;
 import openChannelSecondaryViewChat from "openChannelSecondaryViewChat" /* 9022 */;
 import ConjureAppIconTileDefault from "ConjureAppIconTile" /* 11567 */;
 import useChannelContentGate from "useChannelContentGate" /* 11784 */;
@@ -174,12 +174,12 @@ const View = fn(17).View;
 let closure_5 = fn(18941).useConjureFrameUpdateAvailable;
 const jsxProd = fn(21);
 ({ jsx: closure_6, jsxs: metroImportDefault } = jsxProd);
-let createStyles = fn(5043);
+let createStyles = fn(5044);
 let obj2 = { icon: null };
 let size = { width: 64, height: 64, borderRadius: nativeDefault.radii.lg, overflow: "hidden" };
 obj2.icon = size;
 let closure_8 = createStyles.createStyles(obj2);
-createStyles = fn(5043);
+createStyles = fn(5044);
 let closure_9 = createStyles.createStyles((paddingBottom) => {
   const obj = { container: { flex: 1, paddingBottom } };
   return obj;

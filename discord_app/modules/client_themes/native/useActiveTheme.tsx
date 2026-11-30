@@ -2,10 +2,10 @@
 
 // Module 9016 (useActiveTheme)
 import initialize from "initialize" /* 504 */;
-import useRoutedActiveGuildThemeDefault from "useRoutedActiveGuildTheme" /* 5218 */;
-import UnsyncedUserSettingsStore from "UnsyncedUserSettingsStore" /* 1193 */;
-import ClientThemesBackgroundStore from "ClientThemesBackgroundStore" /* 5067 */;
-import CustomThemeMobileStore from "CustomThemeMobileStore" /* 1238 */;
+import useRoutedActiveGuildThemeDefault from "useRoutedActiveGuildTheme" /* 5219 */;
+import UnsyncedUserSettingsStore from "UnsyncedUserSettingsStore" /* 1194 */;
+import ClientThemesBackgroundStore from "ClientThemesBackgroundStore" /* 5068 */;
+import CustomThemeMobileStore from "CustomThemeMobileStore" /* 1239 */;
 
 require = fn;
 function useActiveThemeType() {
@@ -41,7 +41,7 @@ function useActiveThemeType() {
   }
   return DEFAULT;
 }
-const ThemeConstants = fn(1194);
+const ThemeConstants = fn(1195);
 ({ SystemThemeState: closure_6, ActiveThemeType: metroImportDefault } = ThemeConstants);
 const size = fn(2);
 const result = size.fileFinishedImporting("modules/client_themes/native/useActiveTheme.tsx");

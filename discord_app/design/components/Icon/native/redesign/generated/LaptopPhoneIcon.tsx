@@ -2,7 +2,7 @@
 
 // Module 16476 (LaptopPhoneIcon)
 import nativeDefault from "native" /* 575 */;
-import BaseIconImage from "BaseIconImage" /* 5729 */;
+import BaseIconImage from "BaseIconImage" /* 5730 */;
 import _mod16477 from "module_16477" /* 16477 */;
 import noop from "module_19" /* 19 */;
 

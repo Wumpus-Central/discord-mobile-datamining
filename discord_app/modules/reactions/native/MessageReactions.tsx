@@ -1,10 +1,10 @@
 // === Module 14066: MessageReactions ===
 
 // Module 14066 (MessageReactions)
-import useAnalyticsLocationsDefault from "useAnalyticsLocations" /* 6379 */;
-import AnalyticsLocationDefault from "AnalyticsLocation" /* 6380 */;
+import useAnalyticsLocationsDefault from "useAnalyticsLocations" /* 6380 */;
+import AnalyticsLocationDefault from "AnalyticsLocation" /* 6381 */;
 import noop from "module_19" /* 19 */;
-import MessageStore from "MessageStore" /* 6391 */;
+import MessageStore from "MessageStore" /* 6392 */;
 
 const require = fn;
 const jsx = fn(21).jsx;
@@ -73,5 +73,5 @@ export default function MessageReactions(emoji) {
     tmp9Result = jsx(tmp4(12251).MessageReactionsEmpty, {});
   }
   obj2.children = tmp9Result;
-  return jsx(items3(6379).AnalyticsLocationProvider, { value: tmp3(AnalyticsLocationDefault.MESSAGE_REACTIONS).analyticsLocations, children: null });
+  return jsx(items3(6380).AnalyticsLocationProvider, { value: tmp3(AnalyticsLocationDefault.MESSAGE_REACTIONS).analyticsLocations, children: null });
 };

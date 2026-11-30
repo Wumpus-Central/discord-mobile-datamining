@@ -35,10 +35,94 @@ import _mod1147 from "module_1147" /* 1147 */;
 import NativeFileModuleDefault from "NativeFileModule" /* 1148 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 
+const require = globalThis.__r;
+
 require = fn;
-function loadJsonAsset() {
+let closure_6 = async function _loadDeliveredJsonAsset(arg0) {
+  if (c6 === 2) {
+    c6 = 3;
+    throw new TypeError("Generator functions may not be called on executing generators");
+  } else if (tmp7 === 3) {
+    if (arg0 === 1) {
+      throw value;
+    } else if (arg0 === 2) {
+      const obj2 = { value, done: true };
+      return obj2;
+    } else {
+      return { value: "JSON", done: "JSON" };
+    }
+  } else {
+    try {
+      c6 = 2;
+      if (0 === c5) {
+        if (arg0 === 1) {
+          c6 = 3;
+          throw value;
+        } else if (arg0 === 2) {
+          c6 = 3;
+          const obj3 = { value, done: true };
+          return obj3;
+        } else {
+          closure_3 = tmp3;
+          closure_2 = tmp5;
+          closure_130_0 = closure_0;
+          closure_130_1 = closure_1;
+          c4 = 1;
+          c5 = 3;
+          c6 = 1;
+          const obj4 = { value: loadJsonAsset(closure_0), done: false };
+          return obj4;
+        }
+      } else if (1 === tmp8) {
+        c4 = 0;
+        c5 = 2;
+        c6 = 1;
+        const obj6 = { value: closure_131_1(closure_131_2[34]).fetchOnDemandResource(closure_130_1), done: false };
+        return obj6;
+      } else if (2 === tmp8) {
+        if (arg0 === 1) {
+          c6 = 3;
+          throw value;
+        } else if (arg0 === 2) {
+          c6 = 3;
+          const obj7 = { value, done: true };
+          return obj7;
+        } else {
+          let tmp9 = null;
+          if (value) {
+            tmp9 = closure_131_7(closure_130_0);
+          }
+          c6 = 3;
+          const obj8 = { value: tmp9, done: true };
+          return obj8;
+        }
+      } else if (arg0 === 1) {
+        c6 = 3;
+        throw value;
+      } else if (arg0 === 2) {
+        c4 = 0;
+        c6 = 3;
+        const obj9 = { value, done: true };
+        return obj9;
+      } else {
+        c4 = 0;
+        c6 = 3;
+        const obj = { value, done: true };
+        return obj;
+      }
+    } catch (tmp22) {
+      if (tmp4 === c4) {
+        c6 = tmp2;
+        throw tmp22;
+      } else {
+        c5 = tmp;
+      }
+    }
+  }
+};
+function loadJsonAsset(arg0) {
   const self = this;
-  const apply = closure_7.apply;
+  const apply = closure_8.apply;
   if (typeof apply === "unknown") {
     let applyArgumentsResult = HermesBuiltin.applyArguments(self);
   } else {
@@ -46,7 +130,7 @@ function loadJsonAsset() {
   }
   return applyArgumentsResult;
 }
-let closure_7 = async function _loadJsonAsset(arg0) {
+let closure_8 = async function _loadJsonAsset(arg0) {
   if (c5 === 2) {
     c5 = 3;
     throw new TypeError("Generator functions may not be called on executing generators");
@@ -144,7 +228,7 @@ let closure_7 = async function _loadJsonAsset(arg0) {
   }
 };
 const Image = fn(17).Image;
-const dependencyMap = {};
+const dependencyMap2 = {};
 const size = fn(2);
 const result = size.fileFinishedImporting("modules/asset_json/native/AssetJsonUtils.tsx");
 
@@ -241,8 +325,8 @@ export const jsonAssets = {
   }
 };
 export function loadJsonAssetSync(source) {
-  if (null != dependencyMap[source]) {
-    return dependencyMap[source];
+  if (null != dependencyMap2[source]) {
+    return dependencyMap2[source];
   } else {
     const assetSync = NativeFileModuleDefault.readAssetSync(Image.resolveAssetSource(source).uri, "utf8");
     if (null == assetSync) {
@@ -250,32 +334,96 @@ export function loadJsonAssetSync(source) {
     } else {
       const _JSON = JSON;
       const parsed = JSON.parse(assetSync);
-      dependencyMap[source] = parsed;
+      dependencyMap2[source] = parsed;
       return parsed;
     }
   }
 }
 export function loadLottieJson(source) {
-  let tmp = source;
+  let tmp = typeof source === "number";
   if (typeof source === "number") {
     const assetByID = _mod1118.getAssetByID(source);
     let type;
     if (assetByID != null) {
       type = assetByID.type;
     }
-    tmp = source;
-    if ("lottiejson" === type) {
-      if (null != dependencyMap[source]) {
-      } else {
-        const assetSync = NativeFileModuleDefault.readAssetSync(Image.resolveAssetSource(source).uri, "utf8");
-        if (null != assetSync) {
-          const _JSON = JSON;
-          const parsed = JSON.parse(assetSync);
-          dependencyMap[source] = parsed;
-        }
-      }
+    tmp = "lottiejson" === type;
+  }
+  if (!tmp) {
+    return source;
+  } else if (null != dependencyMap2[source]) {
+  } else {
+    const assetSync = NativeFileModuleDefault.readAssetSync(Image.resolveAssetSource(source).uri, "utf8");
+    if (null != assetSync) {
+      const _JSON = JSON;
+      const parsed = JSON.parse(assetSync);
+      dependencyMap2[source] = parsed;
     }
   }
-  return tmp;
+}
+export function waitForLottieJson(source, arg1) {
+  _require = arg1;
+  dependencyMap = async function _wait() {
+    closure_0 = tmp3;
+    c2 = 1;
+    await v2(c2[34]).fetchOnDemandResource("lottie");
+    if (1 === tmp7) {
+      c2 = 0;
+      c3 = 3;
+    } else if (arg0 === 1) {
+      c3 = 3;
+      throw value;
+    } else if (arg0 !== 2) {
+      let tmp8 = value;
+      if (value) {
+        tmp8 = closure_128_1;
+      }
+      if (tmp8) {
+        closure_128_0();
+      }
+      c2 = 0;
+    }
+    c2 = 0;
+    return value;
+  };
+  let tmp = typeof source === "number";
+  if (typeof source === "number") {
+    const assetByID = require("module_1118").getAssetByID(source);
+    let type;
+    if (assetByID != null) {
+      type = assetByID.type;
+    }
+    tmp = "lottiejson" === type;
+    const obj = require("module_1118");
+  }
+  if (tmp) {
+    tmp = null == dependencyMap2[source];
+  }
+  c1 = tmp;
+  if (tmp) {
+    (function wait() {
+      const self = this;
+      const apply = closure_2.apply;
+      if (typeof apply === "unknown") {
+        let applyArgumentsResult = HermesBuiltin.applyArguments(self);
+      } else {
+        applyArgumentsResult = apply(self, arguments);
+      }
+      return applyArgumentsResult;
+    })();
+  }
+  return () => {
+    c1 = false;
+  };
+}
+export function loadDeliveredJsonAsset(registerAsset, emoji_terms) {
+  const self = this;
+  const apply = closure_6.apply;
+  if (typeof apply === "unknown") {
+    let applyArgumentsResult = HermesBuiltin.applyArguments(self);
+  } else {
+    applyArgumentsResult = apply(self, arguments);
+  }
+  return applyArgumentsResult;
 }
 export { loadJsonAsset };

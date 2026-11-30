@@ -3,10 +3,10 @@
 // Module 13329 (SearchMemberTabStore)
 import initializeDefault from "initialize" /* 504 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
-import PermissionUtilsAll from "PermissionUtils" /* 4980 */;
-import GuildUtilsDefault from "GuildUtils" /* 6990 */;
+import PermissionUtilsAll from "PermissionUtils" /* 4981 */;
+import GuildUtilsDefault from "GuildUtils" /* 6991 */;
 import sortByMatchScoreDefault from "sortByMatchScore" /* 8948 */;
-import ChannelStore from "ChannelStore" /* 4892 */;
+import ChannelStore from "ChannelStore" /* 4893 */;
 
 const require = fn;
 const Permissions = fn(1071).Permissions;

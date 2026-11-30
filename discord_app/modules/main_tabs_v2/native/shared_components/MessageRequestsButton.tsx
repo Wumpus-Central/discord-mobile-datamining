@@ -3,14 +3,14 @@
 // Module 17771 (MessageRequestsButton)
 import initialize from "initialize" /* 504 */;
 import util from "util" /* 1112 */;
-import components_Button_Button from "components/Button/Button" /* 5641 */;
-import IconButton from "IconButton" /* 7944 */;
+import components_Button_Button from "components/Button/Button" /* 5642 */;
+import IconButton from "IconButton" /* 7945 */;
 import _modDef10487 from "module_10487" /* 10487 */;
 import IconActionButton from "IconActionButton" /* 14075 */;
 import _mod17772 from "module_17772" /* 17772 */;
 import noop from "module_19" /* 19 */;
-import MessageRequestStore from "MessageRequestStore" /* 6946 */;
-import SpamMessageRequestStore from "SpamMessageRequestStore" /* 6947 */;
+import MessageRequestStore from "MessageRequestStore" /* 6947 */;
+import SpamMessageRequestStore from "SpamMessageRequestStore" /* 6948 */;
 
 const IconActionButtonDefault = IconActionButton;
 
@@ -37,7 +37,7 @@ function MessageRequestAnimation(color) {
 const View = fn(17).View;
 const jsxProd = fn(21);
 ({ jsx: metroImportDefault, jsxs: closure_8 } = jsxProd);
-const createStyles = fn(5043);
+const createStyles = fn(5044);
 let closure_9 = createStyles.createStyles({ buttonContainer: { position: "relative" } });
 const size = fn(2);
 const result = size.fileFinishedImporting("modules/main_tabs_v2/native/shared_components/MessageRequestsButton.tsx");

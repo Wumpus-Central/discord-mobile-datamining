@@ -3,14 +3,14 @@
 // Module 20308 (GuildRoleSubscriptionBenefitEditorModal)
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1112 */;
-import components_Button_Button from "components/Button/Button" /* 5641 */;
-import useChannelName from "useChannelName" /* 5659 */;
-import TrashIcon from "TrashIcon" /* 5750 */;
+import components_Button_Button from "components/Button/Button" /* 5642 */;
+import useChannelName from "useChannelName" /* 5660 */;
+import TrashIcon from "TrashIcon" /* 5751 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
-import RelationshipStore from "RelationshipStore" /* 4985 */;
-import UserStore from "UserStore" /* 1387 */;
+import RelationshipStore from "RelationshipStore" /* 4986 */;
+import UserStore from "UserStore" /* 1388 */;
 import GuildRoleSubscriptionBenefitEditorModalStateStore from "GuildRoleSubscriptionBenefitEditorModalStateStore" /* 20307 */;
 
 require = fn;
@@ -28,7 +28,7 @@ const GuildRoleSubscriptionsConstants = fn(16831);
 ({ GuildRoleSubscriptionBenefitTypes: closure_10, MAX_SUBSCRIPTION_BENEFIT_DESCRIPTION_LENGTH: closure_11, MAX_SUBSCRIPTION_BENEFIT_NAME_LENGTH: closure_12 } = GuildRoleSubscriptionsConstants);
 const jsxProd = fn(21);
 ({ jsx: map1, jsxs: closure_14 } = jsxProd);
-const createStyles = fn(5043);
+const createStyles = fn(5044);
 let obj2 = { container: { backgroundColor: nativeDefault.colors.BACKGROUND_BASE_LOW, display: "flex", flexDirection: "column", justifyContent: "space-between", height: "100%" }, scrollContainer: { flexGrow: 1 } };
 let closure_15 = createStyles.createStyles(obj2);
 const size = fn(2);
@@ -192,14 +192,14 @@ export default function GuildRoleSubscriptionBenefitEditorModal(arg0) {
             }
       };
       obj2.children = closure_13(tmp3(20309), obj3);
-      let tmp27 = closure_13(tmp21(6140).TableRowGroup, obj2);
+      let tmp27 = closure_13(tmp21(6141).TableRowGroup, obj2);
       let tmp28 = closure_13;
     } else {
       let obj = { label: stringResult1, maxLength: maxLength2, value, placeholder: null, onChange: null, returnKeyType: "done", autoFocus: true, clearable: true };
       const intl7 = tmp21(1112).intl;
       obj.placeholder = intl7.string(tmp21(1112).t["kV54/Y"]);
       obj.onChange = tmp7;
-      tmp27 = closure_13(tmp21(7274).TextInput, obj);
+      tmp27 = closure_13(tmp21(7275).TextInput, obj);
       tmp28 = closure_13;
     }
     let obj4 = { style: tmp2.container, children: null };
@@ -223,7 +223,7 @@ export default function GuildRoleSubscriptionBenefitEditorModal(arg0) {
     const obj6 = { keyboardShouldPersistTaps: "handled", showsVerticalScrollIndicator: false, alwaysBounceVertical: false, contentContainerStyle: null, children: null };
     const items1 = [tmp2.scrollContainer, tmp5.container, ];
     const obj7 = { paddingBottom: null };
-    const sum = value(1629)().bottom + tmp3(575).space.PX_32;
+    const sum = value(1630)().bottom + tmp3(575).space.PX_32;
     obj7.paddingBottom = sum + tmp3(575).space.PX_16;
     items1[2] = obj7;
     obj6.contentContainerStyle = items1;
@@ -240,7 +240,7 @@ export default function GuildRoleSubscriptionBenefitEditorModal(arg0) {
       closure_6(emojiId.emojiName);
     };
     obj8.children = tmp28(tmp3(20312), obj9);
-    items2[1] = tmp28(tmp21(6140).TableRowGroup, obj8);
+    items2[1] = tmp28(tmp21(6141).TableRowGroup, obj8);
     const obj11 = { label: null, maxLength: null, value: null, onChange: null, placeholder: null };
     const intl9 = tmp21(1112).intl;
     obj11.label = intl9.string(tmp21(1112).t["74JctW"]);
@@ -248,7 +248,7 @@ export default function GuildRoleSubscriptionBenefitEditorModal(arg0) {
     obj11.value = first3;
     obj11.onChange = tmp10[1];
     obj11.placeholder = stringResult2;
-    items2[2] = tmp28(tmp21(7440).TextArea, obj11);
+    items2[2] = tmp28(tmp21(7441).TextArea, obj11);
     let tmp28Result = null;
     if (null != merged.onDelete) {
       const obj12 = {

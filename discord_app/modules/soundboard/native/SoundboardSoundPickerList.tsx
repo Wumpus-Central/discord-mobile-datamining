@@ -3,13 +3,13 @@
 // Module 18250 (SoundboardSoundPickerList)
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1112 */;
-import native from "native" /* 1186 */;
-import PremiumUtilsDefault from "PremiumUtils" /* 2174 */;
-import Text_Text from "Text/Text" /* 5634 */;
-import ClockIcon from "ClockIcon" /* 5752 */;
-import GuildIcon from "GuildIcon" /* 7052 */;
-import SoundboardTypes from "SoundboardTypes" /* 7089 */;
-import FastListDefault from "FastList" /* 7428 */;
+import native from "native" /* 1187 */;
+import PremiumUtilsDefault from "PremiumUtils" /* 2175 */;
+import Text_Text from "Text/Text" /* 5635 */;
+import ClockIcon from "ClockIcon" /* 5753 */;
+import GuildIcon from "GuildIcon" /* 7053 */;
+import SoundboardTypes from "SoundboardTypes" /* 7090 */;
+import FastListDefault from "FastList" /* 7429 */;
 import TrophyIcon from "TrophyIcon" /* 8800 */;
 import PremiumFeatureUpsellUtils from "PremiumFeatureUpsellUtils" /* 9653 */;
 import PremiumUpsellSectionDivider from "PremiumUpsellSectionDivider" /* 9728 */;
@@ -19,7 +19,7 @@ import _modDef10838 from "module_10838" /* 10838 */;
 import SoundButton from "SoundButton" /* 18251 */;
 import _modDef18258 from "module_18258" /* 18258 */;
 import noop from "module_19" /* 19 */;
-import UserStore from "UserStore" /* 1387 */;
+import UserStore from "UserStore" /* 1388 */;
 
 const GuildIconDefault = GuildIcon;
 const PremiumUpsellSectionDividerDefault = PremiumUpsellSectionDivider;
@@ -100,7 +100,7 @@ const SoundboardStyleConstants = fn(18245);
 const jsxProd = fn(21);
 ({ jsx: metroImportDefault, jsxs: closure_8 } = jsxProd);
 let sum = SOUND_BUTTON_HEIGHT + 8;
-const createStyles = fn(5043);
+const createStyles = fn(5044);
 let obj = { row: { height: sum, display: "flex", flexDirection: "row", paddingHorizontal: SOUND_ROW_HORIZONTAL_PADDING }, sectionHeader: { flex: 1, display: "flex", flexDirection: "row", alignItems: "center", paddingTop: 16, paddingBottom: 8, backgroundColor: nativeDefault.colors.MOBILE_ACTIONSHEET_BACKGROUND, paddingHorizontal: SOUND_ROW_HORIZONTAL_PADDING }, sectionIcon: { height: 16, width: 16, borderRadius: 8, marginRight: 4 }, soundButtonNotFirst: { marginLeft: SOUND_ROW_SPACING } };
 let closure_10 = createStyles.createStyles(obj);
 let obj3 = { flex: 1, display: "flex", flexDirection: "row", alignItems: "center", paddingTop: 16, paddingBottom: 8, backgroundColor: nativeDefault.colors.MOBILE_ACTIONSHEET_BACKGROUND, paddingHorizontal: SOUND_ROW_HORIZONTAL_PADDING };
@@ -158,8 +158,8 @@ export const SoundboardSoundPickerList = noop.memo(function SoundboardSoundPicke
     START = END;
   }
   const currentUser = closure_10();
-  const fontScale = channel(5649).useFontScale();
-  let obj = channel(5649);
+  const fontScale = channel(5650).useFontScale();
+  let obj = channel(5650);
   const tmp3 = (function getFastListSectionsFromCategories(categories, arg1, fontScale) {
     items = [];
     const iter = categories[Symbol.iterator]();

@@ -4,11 +4,11 @@
 import applyDefault from "apply" /* 12 */;
 import initializeDefault from "initialize" /* 504 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
-import ActivityTypes from "ActivityTypes" /* 6015 */;
-import utils from "utils" /* 8589 */;
+import ActivityTypes from "ActivityTypes" /* 6016 */;
+import utils from "utils" /* 8590 */;
 import matchUtils from "matchUtils" /* 8757 */;
 import ContentInventoryTypes from "ContentInventoryTypes" /* 8758 */;
-import PresenceStore from "PresenceStore" /* 6014 */;
+import PresenceStore from "PresenceStore" /* 6015 */;
 import ContentInventoryStore from "ContentInventoryStore" /* 8756 */;
 
 require = fn;
@@ -45,7 +45,7 @@ function getMatchingActivity(author_type) {
       }
     }
     tmp3 = found;
-    tmpResult = tmp(8589);
+    tmpResult = tmp(8590);
   }
   return tmp3;
 }
@@ -111,7 +111,7 @@ function handlePresenceUpdates() {
   }
   set = new Set();
 }
-let items = [fn(8591).ContentInventoryEntryType.LISTENED_SESSION];
+let items = [fn(8592).ContentInventoryEntryType.LISTENED_SESSION];
 let set = new Set(items);
 const map = new Map();
 const Store = initializeDefault.Store;

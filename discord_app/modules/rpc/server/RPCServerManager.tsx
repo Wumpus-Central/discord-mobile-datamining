@@ -2,13 +2,13 @@
 
 // Module 15871 (RPCServerManager)
 import DispatcherDefault from "Dispatcher" /* 572 */;
-import GlobalUtils from "GlobalUtils" /* 1255 */;
-import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1256 */;
-import PlatformUtils from "PlatformUtils" /* 1379 */;
-import frameDeepLinks from "frameDeepLinks" /* 5845 */;
-import getSocketFrameDefault from "getSocketFrame" /* 7637 */;
-import transformUserDefault from "transformUser" /* 7642 */;
-import QuestTaskUtils from "QuestTaskUtils" /* 8390 */;
+import GlobalUtils from "GlobalUtils" /* 1256 */;
+import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1257 */;
+import PlatformUtils from "PlatformUtils" /* 1380 */;
+import frameDeepLinks from "frameDeepLinks" /* 5846 */;
+import getSocketFrameDefault from "getSocketFrame" /* 7638 */;
+import transformUserDefault from "transformUser" /* 7643 */;
+import QuestTaskUtils from "QuestTaskUtils" /* 8391 */;
 import RPCHelpers from "RPCHelpers" /* 10223 */;
 import transformMessage from "transformMessage" /* 10224 */;
 import getRemoteIconURLDefault from "getRemoteIconURL" /* 10225 */;
@@ -16,25 +16,25 @@ import ConjureVoiceSessionCoordinatorDefault from "ConjureVoiceSessionCoordinato
 import useThermalState from "useThermalState" /* 15878 */;
 import activityInstanceConnectedParticipants from "activityInstanceConnectedParticipants" /* 15880 */;
 import _slicedToArray from "module_32" /* 32 */;
-import QuestStore from "QuestStore" /* 8375 */;
-import ChannelStore from "ChannelStore" /* 4892 */;
-import GuildMemberStore from "GuildMemberStore" /* 4955 */;
-import GuildStore from "GuildStore" /* 4914 */;
-import MediaEngineStore from "MediaEngineStore" /* 2132 */;
-import PresenceStore from "PresenceStore" /* 6014 */;
-import RTCConnectionStore from "RTCConnectionStore" /* 5851 */;
-import RelationshipStore from "RelationshipStore" /* 4985 */;
-import SelectedChannelStore from "SelectedChannelStore" /* 4946 */;
-import UserStore from "UserStore" /* 1387 */;
-import VoiceStateStore from "VoiceStateStore" /* 5691 */;
+import QuestStore from "QuestStore" /* 8376 */;
+import ChannelStore from "ChannelStore" /* 4893 */;
+import GuildMemberStore from "GuildMemberStore" /* 4956 */;
+import GuildStore from "GuildStore" /* 4915 */;
+import MediaEngineStore from "MediaEngineStore" /* 2133 */;
+import PresenceStore from "PresenceStore" /* 6015 */;
+import RTCConnectionStore from "RTCConnectionStore" /* 5852 */;
+import RelationshipStore from "RelationshipStore" /* 4986 */;
+import SelectedChannelStore from "SelectedChannelStore" /* 4947 */;
+import UserStore from "UserStore" /* 1388 */;
+import VoiceStateStore from "VoiceStateStore" /* 5692 */;
 
 require = fn;
-const TransportTypes = fn(5797).TransportTypes;
+const TransportTypes = fn(5798).TransportTypes;
 const Constants = fn(1071);
 ({ ActivityActionTypes: closure_16, RelationshipTypes: closure_17, AnalyticEvents: closure_18, RPCCommands: closure_19, RPCEvents: closure_20, RPCCloseCodes: closure_21, ChannelTypes: closure_22 } = Constants);
-const FrameLayoutModes = fn(6937).FrameLayoutModes;
+const FrameLayoutModes = fn(6938).FrameLayoutModes;
 const ActivityLayoutMode = fn(10193).ActivityLayoutMode;
-const MediaEngineContextTypes = fn(5855).MediaEngineContextTypes;
+const MediaEngineContextTypes = fn(5856).MediaEngineContextTypes;
 const size = fn(2);
 let result = size.fileFinishedImporting("modules/rpc/server/RPCServerManager.tsx");
 class RPCServerManager {
@@ -248,7 +248,7 @@ class RPCServerManager {
       if (subscriptions.some((evt) => {
         let tmp = evt.evt === constants2.FRAME_DEEP_LINK;
         if (tmp) {
-          obj = obj(5845);
+          obj = obj(5846);
           tmp = obj.getFrameDeepLinkChannelId(getSocketFrameDefault(evt.socket)) === channelId;
         }
         return tmp;
@@ -259,7 +259,7 @@ class RPCServerManager {
           const rpcServer = tmp.rpcServer;
           const obj2 = { hash: takeFrameDeepLinkResult };
           const result = rpcServer.dispatchToSubscriptions(constants3.FRAME_DEEP_LINK, function targetsChannelFrame(socket) {
-            obj = obj(5845);
+            obj = obj(5846);
             return obj.getFrameDeepLinkChannelId(getSocketFrameDefault(socket.socket)) === channelId;
           }, obj2);
         }

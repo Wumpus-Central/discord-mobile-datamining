@@ -1,7 +1,7 @@
 // === Module 17671: RegistrationUIStore ===
 
 // Module 17671 (RegistrationUIStore)
-import ReactBatchUpdates from "ReactBatchUpdates" /* 1263 */;
+import ReactBatchUpdates from "ReactBatchUpdates" /* 1264 */;
 import module_560 from "module_560" /* 560 */;
 import size from "module_2" /* 2 */;
 
@@ -22,7 +22,7 @@ export function clearRegistrationErrorMessage() {
   let errors = {};
   const merged = Object.assign(errors.getState().errors);
   delete tmp2[tmp];
-  errors(1263).batchUpdates(() => {
+  errors(1264).batchUpdates(() => {
     errors = { errors };
     errors.setState(errors);
   });

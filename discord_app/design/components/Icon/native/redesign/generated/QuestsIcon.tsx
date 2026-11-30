@@ -2,7 +2,7 @@
 
 // Module 14304 (QuestsIcon)
 import nativeDefault from "native" /* 575 */;
-import BaseIconImage from "BaseIconImage" /* 5729 */;
+import BaseIconImage from "BaseIconImage" /* 5730 */;
 import _mod14305 from "module_14305" /* 14305 */;
 import noop from "module_19" /* 19 */;
 

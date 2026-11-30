@@ -1,7 +1,7 @@
 // === Module 12075: handleMessagesLongPressChannel ===
 
 // Module 12075 (handleMessagesLongPressChannel)
-import ChannelUtils from "ChannelUtils" /* 6801 */;
+import ChannelUtils from "ChannelUtils" /* 6802 */;
 import showLongPressURLActionSheetDefault from "showLongPressURLActionSheet" /* 12076 */;
 import size from "module_2" /* 2 */;
 

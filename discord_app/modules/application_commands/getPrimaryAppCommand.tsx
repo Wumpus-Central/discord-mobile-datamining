@@ -1,13 +1,13 @@
 // === Module 10111: getPrimaryAppCommand ===
 
 // Module 10111 (getPrimaryAppCommand)
-import Server from "Server" /* 2118 */;
-import ApplicationIntegrationType from "ApplicationIntegrationType" /* 5658 */;
+import Server from "Server" /* 2119 */;
+import ApplicationIntegrationType from "ApplicationIntegrationType" /* 5659 */;
 import ApplicationCommandIndexActionCreators from "ApplicationCommandIndexActionCreators" /* 10053 */;
 import ApplicationCommandQueryTypes from "ApplicationCommandQueryTypes" /* 10055 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import noop from "module_19" /* 19 */;
-import ChannelStore from "ChannelStore" /* 4892 */;
+import ChannelStore from "ChannelStore" /* 4893 */;
 import ApplicationCommandIndexStore_mod from "ApplicationCommandIndexStore" /* 10049 */;
 
 const require = globalThis.__r;
@@ -102,7 +102,7 @@ let ApplicationCommandIndexStore = fn(10049);
 ({ getOrFetchApplicationCommandIndexForTarget: hasOwnProperty, useQueryState: closure_6 } = ApplicationCommandIndexStore);
 let ApplicationCommandIndexStore = ApplicationCommandIndexStore_mod;
 let c8 = "no primary app command for application";
-let items = [fn(2118).ApplicationCommandType.PRIMARY_ENTRY_POINT];
+let items = [fn(2119).ApplicationCommandType.PRIMARY_ENTRY_POINT];
 const size = fn(2);
 const result = size.fileFinishedImporting("modules/application_commands/getPrimaryAppCommand.tsx");
 

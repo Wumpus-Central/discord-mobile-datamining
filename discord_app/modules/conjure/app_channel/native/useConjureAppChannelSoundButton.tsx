@@ -2,18 +2,18 @@
 
 // Module 14071 (useConjureAppChannelSoundButton)
 import util from "util" /* 1112 */;
-import _modDef4245 from "module_4245" /* 4245 */;
-import EmbeddedSurfaceType from "EmbeddedSurfaceType" /* 5687 */;
-import ToastActionCreatorsDefault from "ToastActionCreators" /* 5725 */;
+import _modDef4246 from "module_4246" /* 4246 */;
+import EmbeddedSurfaceType from "EmbeddedSurfaceType" /* 5688 */;
+import ToastActionCreatorsDefault from "ToastActionCreators" /* 5726 */;
 import FramesActionCreatorsDefault from "FramesActionCreators" /* 9998 */;
 import VoiceXIcon from "VoiceXIcon" /* 10403 */;
 import noop from "module_19" /* 19 */;
-import FramesStore from "FramesStore" /* 6936 */;
+import FramesStore from "FramesStore" /* 6937 */;
 
 const require = globalThis.__r;
 
 require = fn;
-const isLaunched = fn(6937).isLaunched;
+const isLaunched = fn(6938).isLaunched;
 const size = fn(2);
 const result = size.fileFinishedImporting("modules/conjure/app_channel/native/useConjureAppChannelSoundButton.tsx");
 
@@ -62,7 +62,7 @@ export default function useConjureAppChannelSoundButton(application_id, arg1) {
           if (stateFromStores) {
             const obj = { text: null, icon: null };
             const intl = util.intl;
-            obj.text = intl.string(_modDef4245.W8Q9fy);
+            obj.text = intl.string(_modDef4246.W8Q9fy);
             obj.icon = VoiceXIcon.VoiceXIcon;
             ToastActionCreatorsDefault.open("CONJURE_APP_CHANNEL_DEVICE_SILENCED", obj);
             const tmpResult = ToastActionCreatorsDefault;

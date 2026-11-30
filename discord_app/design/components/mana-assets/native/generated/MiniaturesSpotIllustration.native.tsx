@@ -1,7 +1,7 @@
 // === Module 18016: MiniaturesSpotIllustration ===
 
 // Module 18016 (MiniaturesSpotIllustration)
-import assetHelpers from "assetHelpers" /* 7261 */;
+import assetHelpers from "assetHelpers" /* 7262 */;
 import _modDef18017 from "module_18017" /* 18017 */;
 import _modDef18018 from "module_18018" /* 18018 */;
 import _modDef18019 from "module_18019" /* 18019 */;

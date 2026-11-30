@@ -1,20 +1,20 @@
-// === Module 5067: ClientThemesBackgroundStore ===
+// === Module 5068: ClientThemesBackgroundStore ===
 
-// Module 5067 (ClientThemesBackgroundStore)
+// Module 5068 (ClientThemesBackgroundStore)
 import initializeDefault from "initialize" /* 504 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
-import ClientThemesUtils from "ClientThemesUtils" /* 1239 */;
-import PremiumUtilsDefault from "PremiumUtils" /* 2174 */;
-import dismissible_content from "dismissible_content" /* 4876 */;
-import DismissibleContentUnsafeUtils from "DismissibleContentUnsafeUtils" /* 5075 */;
-import UserUtils from "UserUtils" /* 5099 */;
-import ThemeActionCreators from "ThemeActionCreators" /* 5103 */;
-import SelectivelySyncedUserSettingsStore from "SelectivelySyncedUserSettingsStore" /* 1192 */;
-import ThemeStore from "ThemeStore" /* 1191 */;
-import UnsyncedUserSettingsStore from "UnsyncedUserSettingsStore" /* 1193 */;
-import UserSettingsProtoStore from "UserSettingsProtoStore" /* 1231 */;
-import ChannelStore from "ChannelStore" /* 4892 */;
-import UserStore from "UserStore" /* 1387 */;
+import ClientThemesUtils from "ClientThemesUtils" /* 1240 */;
+import PremiumUtilsDefault from "PremiumUtils" /* 2175 */;
+import dismissible_content from "dismissible_content" /* 4877 */;
+import DismissibleContentUnsafeUtils from "DismissibleContentUnsafeUtils" /* 5076 */;
+import UserUtils from "UserUtils" /* 5100 */;
+import ThemeActionCreators from "ThemeActionCreators" /* 5104 */;
+import SelectivelySyncedUserSettingsStore from "SelectivelySyncedUserSettingsStore" /* 1193 */;
+import ThemeStore from "ThemeStore" /* 1192 */;
+import UnsyncedUserSettingsStore from "UnsyncedUserSettingsStore" /* 1194 */;
+import UserSettingsProtoStore from "UserSettingsProtoStore" /* 1232 */;
+import ChannelStore from "ChannelStore" /* 4893 */;
+import UserStore from "UserStore" /* 1388 */;
 
 require = fn;
 function getAppliedHexagonCampaignPreset() {
@@ -175,10 +175,10 @@ function handleUserSettingsProtoStoreUpdate() {
     user = undefined;
   }
 }
-const isGuildTextChannelType = fn(4896).isGuildTextChannelType;
-const dependencyMap = fn(1240).BACKGROUND_GRADIENT_PRESETS_MAP;
-const HexagonCampaignPerk = fn(5068).HexagonCampaignPerk;
-const SystemThemeState = fn(1194).SystemThemeState;
+const isGuildTextChannelType = fn(4897).isGuildTextChannelType;
+const dependencyMap = fn(1241).BACKGROUND_GRADIENT_PRESETS_MAP;
+const HexagonCampaignPerk = fn(5069).HexagonCampaignPerk;
+const SystemThemeState = fn(1195).SystemThemeState;
 let closure_15 = true;
 let c16 = false;
 let c17 = false;

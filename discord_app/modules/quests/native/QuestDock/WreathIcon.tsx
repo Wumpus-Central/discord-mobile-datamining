@@ -2,7 +2,7 @@
 
 // Module 16705 (WreathIcon)
 import nativeDefault from "native" /* 575 */;
-import BaseIconImage from "BaseIconImage" /* 5729 */;
+import BaseIconImage from "BaseIconImage" /* 5730 */;
 import _mod16706 from "module_16706" /* 16706 */;
 import noop from "module_19" /* 19 */;
 

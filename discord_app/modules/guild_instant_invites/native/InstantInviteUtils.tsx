@@ -1,14 +1,14 @@
 // === Module 11439: guild_instant_invites/InstantInviteUtils ===
 
 // Module 11439 (guild_instant_invites/InstantInviteUtils)
-import ToastUtils from "ToastUtils" /* 5724 */;
-import ClipboardUtils from "ClipboardUtils" /* 7538 */;
+import ToastUtils from "ToastUtils" /* 5725 */;
+import ClipboardUtils from "ClipboardUtils" /* 7539 */;
 import instant_invite_InstantInviteUtils from "instant_invite/InstantInviteUtils" /* 10430 */;
 import getInviteURLDefault from "getInviteURL" /* 10441 */;
 import _modDef11440 from "module_11440" /* 11440 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
-import ChannelStore from "ChannelStore" /* 4892 */;
-import UserStore from "UserStore" /* 1387 */;
+import ChannelStore from "ChannelStore" /* 4893 */;
+import UserStore from "UserStore" /* 1388 */;
 
 require = fn;
 const InstantInviteSources = fn(1071).InstantInviteSources;

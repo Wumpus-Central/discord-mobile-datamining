@@ -3,14 +3,14 @@
 // Module 13955 (usePremiumGroupFeaturesTableCardText)
 import initialize from "initialize" /* 504 */;
 import util from "util" /* 1112 */;
-import user from "user" /* 1400 */;
-import _modDef3691 from "module_3691" /* 3691 */;
+import user from "user" /* 1401 */;
+import _modDef3692 from "module_3692" /* 3692 */;
 import PremiumGroupUtils from "PremiumGroupUtils" /* 9700 */;
 import usePremiumGroupPrimaryNameDefault from "usePremiumGroupPrimaryName" /* 13956 */;
-import SubscriptionStore from "SubscriptionStore" /* 2179 */;
+import SubscriptionStore from "SubscriptionStore" /* 2180 */;
 
 require = fn;
-const PremiumGroupConstants = fn(2187);
+const PremiumGroupConstants = fn(2188);
 ({ getPremiumGroupProductName: closure_4, HELP_CENTER_LINK: hasOwnProperty } = PremiumGroupConstants);
 const size = fn(2);
 const result = size.fileFinishedImporting("modules/premium/premium_group/hooks/usePremiumGroupFeaturesTableCardText.tsx");
@@ -31,7 +31,7 @@ export default function usePremiumGroupFeaturesTableCardText(arg0, arg1) {
       if (null != tmp4) {
         const intl = util.intl;
         const obj3 = { primaryName: tmp4, premiumGroupProductName: React4() };
-        priceString = intl.format(_modDef3691.Nu9LNm, obj3);
+        priceString = intl.format(_modDef3692.Nu9LNm, obj3);
       }
     }
     let str = "...";
@@ -41,10 +41,10 @@ export default function usePremiumGroupFeaturesTableCardText(arg0, arg1) {
     if (arg0 === user.PremiumSubscriptionGroupRole.PRIMARY) {
       const intl3 = util.intl;
       const obj4 = { helpCenterLink, premiumGroupProductName: React4() };
-      let formatResult = intl3.format(_modDef3691["+R/K74"], obj4);
+      let formatResult = intl3.format(_modDef3692["+R/K74"], obj4);
     } else {
       const intl2 = util.intl;
-      const tmp3Result = _modDef3691;
+      const tmp3Result = _modDef3692;
       const obj5 = { helpCenterLink };
       formatResult = intl2.format(arg1 ? tmp3Result["xF+upx"] : tmp3Result.qqfnOm, obj5);
     }

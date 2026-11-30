@@ -2,7 +2,7 @@
 
 // Module 12279 (RobotIcon)
 import nativeDefault from "native" /* 575 */;
-import BaseIconImage from "BaseIconImage" /* 5729 */;
+import BaseIconImage from "BaseIconImage" /* 5730 */;
 import _mod12280 from "module_12280" /* 12280 */;
 import noop from "module_19" /* 19 */;
 

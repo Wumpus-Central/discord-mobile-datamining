@@ -2,12 +2,12 @@
 
 // Module 19650 (CaptchaModal)
 import util from "util" /* 1112 */;
-import Link from "Link" /* 1502 */;
-import Sheet_BottomSheet from "Sheet/BottomSheet" /* 5271 */;
-import Text_Text from "Text/Text" /* 5634 */;
-import components_Button_Button from "components/Button/Button" /* 5641 */;
-import SharedCaptchaUtils from "SharedCaptchaUtils" /* 5809 */;
-import Stack_Stack from "Stack/Stack" /* 6115 */;
+import Link from "Link" /* 1503 */;
+import Sheet_BottomSheet from "Sheet/BottomSheet" /* 5272 */;
+import Text_Text from "Text/Text" /* 5635 */;
+import components_Button_Button from "components/Button/Button" /* 5642 */;
+import SharedCaptchaUtils from "SharedCaptchaUtils" /* 5810 */;
+import Stack_Stack from "Stack/Stack" /* 6116 */;
 import RegistrationUtils from "RegistrationUtils" /* 17680 */;
 import DisguiseSpotIllustration from "DisguiseSpotIllustration" /* 19652 */;
 import CaptchaUtilsDefault from "CaptchaUtils" /* 19656 */;
@@ -21,7 +21,7 @@ const RegistrationConstants = fn(17672);
 ({ RegisterTransitionSteps: metroImportDefault, RegistrationTransitionActionTypes: closure_8 } = RegistrationConstants);
 const jsxProd = fn(21);
 ({ jsx: closure_9, jsxs: closure_10 } = jsxProd);
-const createStyles = fn(5043);
+const createStyles = fn(5044);
 let closure_11 = createStyles.createStyles((arg0) => {
   let num = 8;
   if (arg0) {
@@ -35,7 +35,7 @@ let result = size.fileFinishedImporting("modules/captcha/native/CaptchaModal.tsx
 export default function CaptchaModal(arg0) {
   ({ onCaptchaVerify: require, onReject } = arg0);
   ({ close: dependencyMap, sitekey: noop, captchaService: closure_4, headerText, bodyText, rqdata: closure_5, rqtoken: closure_6, userflow: closure_7 } = arg0);
-  const tmp2 = closure_11(onReject(7308)());
+  const tmp2 = closure_11(onReject(7309)());
   const navigation = Link.useNavigation();
   items = [navigation];
   const memo = noop.useMemo(() => {

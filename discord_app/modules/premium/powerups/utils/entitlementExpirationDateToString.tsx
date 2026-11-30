@@ -1,7 +1,7 @@
 // === Module 13521: entitlementExpirationDateToString ===
 
 // Module 13521 (entitlementExpirationDateToString)
-import LocaleStore from "LocaleStore" /* 2189 */;
+import LocaleStore from "LocaleStore" /* 2190 */;
 
 const size = fn(2);
 const result = size.fileFinishedImporting("modules/premium/powerups/utils/entitlementExpirationDateToString.tsx");

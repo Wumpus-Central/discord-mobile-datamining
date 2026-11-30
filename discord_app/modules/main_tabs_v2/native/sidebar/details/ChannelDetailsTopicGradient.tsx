@@ -10,7 +10,7 @@ const size = fn(2);
 const result = size.fileFinishedImporting("modules/main_tabs_v2/native/sidebar/details/ChannelDetailsTopicGradient.tsx");
 
 export function useChannelTopicGradientBackground() {
-  token = token(5607).useToken(nativeDefault.colors.MOBILE_ACTIONSHEET_BACKGROUND);
+  token = token(5608).useToken(nativeDefault.colors.MOBILE_ACTIONSHEET_BACKGROUND);
   items = [token];
   return noop.useMemo(() => {
     const obj = _modDef671(token);

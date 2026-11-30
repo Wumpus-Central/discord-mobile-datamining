@@ -1,7 +1,7 @@
 // === Module 10242: getNativeShellOriginForEmbeddedApp ===
 
 // Module 10242 (getNativeShellOriginForEmbeddedApp)
-import getURLForApplication from "getURLForApplication" /* 5684 */;
+import getURLForApplication from "getURLForApplication" /* 5685 */;
 import nativeShellOrigin2 from "nativeShellOrigin" /* 10243 */;
 import size from "module_2" /* 2 */;
 

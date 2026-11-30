@@ -2,8 +2,8 @@
 
 // Module 18799 (conjurePlanExperienceSurfaces)
 import util from "util" /* 1112 */;
-import _modDef4245 from "module_4245" /* 4245 */;
-import ConjureProjectTypes from "ConjureProjectTypes" /* 6935 */;
+import _modDef4246 from "module_4246" /* 4246 */;
+import ConjureProjectTypes from "ConjureProjectTypes" /* 6936 */;
 import slugConjureChannelNameDefault from "slugConjureChannelName" /* 18471 */;
 import conjurePlanDesign from "conjurePlanDesign" /* 18800 */;
 import size from "module_2" /* 2 */;
@@ -15,7 +15,7 @@ export function conjurePlanExperiencePlacement(proposal, experience) {
     return null;
   } else {
     const intl = util.intl;
-    closure_0 = intl.string(_modDef4245["6/3tGY"]);
+    closure_0 = intl.string(_modDef4246["6/3tGY"]);
     const surfaces3 = experience.surfaces;
     items = [];
     if (!surfaces3.includes(ConjureProjectTypes.ConjureSupportedSurface.APP_CHANNEL)) {

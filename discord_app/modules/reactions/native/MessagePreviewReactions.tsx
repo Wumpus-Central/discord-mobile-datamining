@@ -2,8 +2,8 @@
 
 // Module 14067 (MessagePreviewReactions)
 import noop from "module_19" /* 19 */;
-import ChannelConversationsStore from "ChannelConversationsStore" /* 8303 */;
-import ConversationPreviewStore from "ConversationPreviewStore" /* 8306 */;
+import ChannelConversationsStore from "ChannelConversationsStore" /* 8304 */;
+import ConversationPreviewStore from "ConversationPreviewStore" /* 8307 */;
 import MessagePreviewStore from "MessagePreviewStore" /* 8937 */;
 
 const require = fn;
@@ -27,7 +27,7 @@ export default function MessagePreviewReactions(emoji) {
     return null != message ? message.reactions : closure_7;
   }, items1);
   const obj = channelId(504);
-  const obj2 = { value: messageId(6379)(messageId(6380).MESSAGE_PREVIEW_REACTIONS).analyticsLocations, children: null };
+  const obj2 = { value: messageId(6380)(messageId(6381).MESSAGE_PREVIEW_REACTIONS).analyticsLocations, children: null };
   if (stateFromStores.length > 0) {
     const obj3 = { channelId, messageId, emoji: emoji.emoji, reactions: stateFromStores };
     let tmp4Result = jsx(channelId(12251).MessageReactionsContent, { channelId, messageId, emoji: emoji.emoji, reactions: stateFromStores });
@@ -35,5 +35,5 @@ export default function MessagePreviewReactions(emoji) {
     tmp4Result = jsx(channelId(12251).MessageReactionsEmpty, {});
   }
   obj2.children = tmp4Result;
-  return jsx(channelId(6379).AnalyticsLocationProvider, { value: messageId(6379)(messageId(6380).MESSAGE_PREVIEW_REACTIONS).analyticsLocations, children: null });
+  return jsx(channelId(6380).AnalyticsLocationProvider, { value: messageId(6380)(messageId(6381).MESSAGE_PREVIEW_REACTIONS).analyticsLocations, children: null });
 };

@@ -2,7 +2,7 @@
 
 // Module 8780 (MinecraftNeutralIcon)
 import nativeDefault from "native" /* 575 */;
-import BaseIconImage from "BaseIconImage" /* 5729 */;
+import BaseIconImage from "BaseIconImage" /* 5730 */;
 import _mod8781 from "module_8781" /* 8781 */;
 import _mod8782 from "module_8782" /* 8782 */;
 import _mod8783 from "module_8783" /* 8783 */;

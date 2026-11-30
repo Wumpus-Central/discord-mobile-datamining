@@ -1,12 +1,12 @@
 // === Module 18646: useMediaKeyboardConfig ===
 
 // Module 18646 (useMediaKeyboardConfig)
-import Server from "Server" /* 2118 */;
+import Server from "Server" /* 2119 */;
 import useUploadDisabledDefault from "useUploadDisabled" /* 13198 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
-let MediaKeyboardTarget = fn(1625).MediaKeyboardTarget;
+let MediaKeyboardTarget = fn(1626).MediaKeyboardTarget;
 const Constants = fn(1071);
 ({ ChannelTypesSets: hasOwnProperty, MAX_UPLOAD_COUNT: closure_6 } = Constants);
 const size = fn(2);
@@ -21,7 +21,7 @@ export default function useMediaKeyboardConfig(arg0) {
   const tmp5 = useUploadDisabledDefault(channel);
   dependencyMap = tmp5;
   let obj = context(12240);
-  let canStartThread = context(7628).useCanStartThread(channel);
+  let canStartThread = context(7629).useCanStartThread(channel);
   if (canStartThread) {
     const GUILD_THREADS_ONLY = mediaKeyboardDraftType.GUILD_THREADS_ONLY;
     canStartThread = !GUILD_THREADS_ONLY.has(channel.type);
@@ -32,7 +32,7 @@ export default function useMediaKeyboardConfig(arg0) {
   if (canStartThread) {
     canStartThread = !tmp;
   }
-  const tmp2Result = context(7628);
+  const tmp2Result = context(7629);
   const tmp8 = context(10110).useIsAppLauncherEnabled(channel.id) && context.target !== MediaKeyboardTarget.COMMAND;
   MediaKeyboardTarget = tmp8;
   const tmp2Result3 = context(10110);

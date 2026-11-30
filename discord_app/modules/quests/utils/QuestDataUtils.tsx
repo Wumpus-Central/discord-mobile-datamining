@@ -1,15 +1,15 @@
-// === Module 8362: QuestDataUtils ===
+// === Module 8363: QuestDataUtils ===
 
-// Module 8362 (QuestDataUtils)
-import SentryUtilsDefault from "SentryUtils" /* 1242 */;
-import FlagUtils from "FlagUtils" /* 1405 */;
-import QuestTypes from "QuestTypes" /* 6874 */;
-import AdDecisionUtils from "AdDecisionUtils" /* 8364 */;
-import QuestExpirationUtils from "QuestExpirationUtils" /* 8381 */;
-import AdDeliveryStore from "AdDeliveryStore" /* 8363 */;
-import LocaleStore from "LocaleStore" /* 2189 */;
-import BountyStore from "BountyStore" /* 8374 */;
-import QuestStore from "QuestStore" /* 8375 */;
+// Module 8363 (QuestDataUtils)
+import SentryUtilsDefault from "SentryUtils" /* 1243 */;
+import FlagUtils from "FlagUtils" /* 1406 */;
+import QuestTypes from "QuestTypes" /* 6875 */;
+import AdDecisionUtils from "AdDecisionUtils" /* 8365 */;
+import QuestExpirationUtils from "QuestExpirationUtils" /* 8382 */;
+import AdDeliveryStore from "AdDeliveryStore" /* 8364 */;
+import LocaleStore from "LocaleStore" /* 2190 */;
+import BountyStore from "BountyStore" /* 8375 */;
+import QuestStore from "QuestStore" /* 8376 */;
 
 require = fn;
 function getQuestDeliveryDataForPlacement(questPlacementFromQuestContent, item) {
@@ -45,18 +45,18 @@ function getQuestDeliveryDataForPlacement(questPlacementFromQuestContent, item) 
     return tmp9;
   }
 }
-const QuestConstants = fn(6871);
+const QuestConstants = fn(6872);
 ({ DismissibleQuestContentFlags: metroImportDefault, BILLABLE_PLACEMENTS: closure_8, NON_BILLABLE_CREATIVE_TYPES: closure_9, EMPTY_AD_DECISION_DATA: closure_10 } = QuestConstants);
 let c11 = 2592000000;
 let obj = {};
-obj[fn(6874).QuestContent.QUEST_BAR] = fn(6874).AdPlacement.DESKTOP_ACCOUNT_PANEL_AREA;
-obj[fn(6874).QuestContent.QUEST_BAR_V2] = fn(6874).AdPlacement.DESKTOP_ACCOUNT_PANEL_AREA;
-obj[fn(6874).QuestContent.QUEST_BAR_MOBILE] = fn(6874).AdPlacement.MOBILE_HOME_DOCK_AREA;
-obj[fn(6874).QuestContent.QUEST_HOME_HERO] = fn(6874).AdPlacement.QUEST_HOME_BANNER_DESKTOP;
-obj[fn(6874).QuestContent.QUEST_HOME_HERO_SHELF] = fn(6874).AdPlacement.QUEST_HOME_BANNER_DESKTOP;
-obj[fn(6874).QuestContent.QUEST_HOME_HERO_BANNER] = fn(6874).AdPlacement.QUEST_HOME_BANNER_DESKTOP;
-obj[fn(6874).QuestContent.VIDEO_MODAL_MOBILE] = fn(6874).AdPlacement.VIDEO_MODAL_MOBILE;
-let items = [fn(6874).AdPlacement.VIDEO_MODAL_MOBILE];
+obj[fn(6875).QuestContent.QUEST_BAR] = fn(6875).AdPlacement.DESKTOP_ACCOUNT_PANEL_AREA;
+obj[fn(6875).QuestContent.QUEST_BAR_V2] = fn(6875).AdPlacement.DESKTOP_ACCOUNT_PANEL_AREA;
+obj[fn(6875).QuestContent.QUEST_BAR_MOBILE] = fn(6875).AdPlacement.MOBILE_HOME_DOCK_AREA;
+obj[fn(6875).QuestContent.QUEST_HOME_HERO] = fn(6875).AdPlacement.QUEST_HOME_BANNER_DESKTOP;
+obj[fn(6875).QuestContent.QUEST_HOME_HERO_SHELF] = fn(6875).AdPlacement.QUEST_HOME_BANNER_DESKTOP;
+obj[fn(6875).QuestContent.QUEST_HOME_HERO_BANNER] = fn(6875).AdPlacement.QUEST_HOME_BANNER_DESKTOP;
+obj[fn(6875).QuestContent.VIDEO_MODAL_MOBILE] = fn(6875).AdPlacement.VIDEO_MODAL_MOBILE;
+let items = [fn(6875).AdPlacement.VIDEO_MODAL_MOBILE];
 const set = new Set(items);
 const size = fn(2);
 const result = size.fileFinishedImporting("modules/quests/utils/QuestDataUtils.tsx");

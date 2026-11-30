@@ -4,14 +4,14 @@
 import SnowflakeUtilsDefault from "SnowflakeUtils" /* 11 */;
 import applyDefault from "apply" /* 12 */;
 import discord_common_shallowEqualDefault from "discord_common/shallowEqual" /* 558 */;
-import SentryUtilsDefault from "SentryUtils" /* 1242 */;
-import PlatformUtils from "PlatformUtils" /* 1379 */;
-import KeyboardTypes from "KeyboardTypes" /* 1627 */;
-import CodedLink from "CodedLink" /* 5765 */;
-import InviteTypeUtils from "InviteTypeUtils" /* 5774 */;
-import Client from "Client" /* 6784 */;
-import QuestTypes from "QuestTypes" /* 6874 */;
-import MessageActionCreatorsDefault from "MessageActionCreators" /* 8245 */;
+import SentryUtilsDefault from "SentryUtils" /* 1243 */;
+import PlatformUtils from "PlatformUtils" /* 1380 */;
+import KeyboardTypes from "KeyboardTypes" /* 1628 */;
+import CodedLink from "CodedLink" /* 5766 */;
+import InviteTypeUtils from "InviteTypeUtils" /* 5775 */;
+import Client from "Client" /* 6785 */;
+import QuestTypes from "QuestTypes" /* 6875 */;
+import MessageActionCreatorsDefault from "MessageActionCreators" /* 8246 */;
 import messages_MessagesUtils from "messages/MessagesUtils" /* 9090 */;
 import QuestActionCreators from "QuestActionCreators" /* 9896 */;
 import MessageImpressionAnalyticsHelpers from "MessageImpressionAnalyticsHelpers" /* 11990 */;
@@ -28,8 +28,8 @@ import MessagesUtilsDefault from "MessagesUtils" /* 12963 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
-import PermissionStore from "PermissionStore" /* 4975 */;
-import ReadStateStore from "ReadStateStore" /* 6932 */;
+import PermissionStore from "PermissionStore" /* 4976 */;
+import ReadStateStore from "ReadStateStore" /* 6933 */;
 
 require = fn;
 function handleTapShowAltText(description) {
@@ -55,8 +55,8 @@ function isLoadingAtTop(arg0, arg1) {
   }
 }
 let closure_6 = fn(9091).updateShouldShowJumpToPresentButton;
-let closure_7 = fn(4955).getUserCommunicationDisabledVersion;
-const Changeset = fn(8225).Changeset;
+let closure_7 = fn(4956).getUserCommunicationDisabledVersion;
+const Changeset = fn(8226).Changeset;
 const Constants = fn(1071);
 ({ ActivityActionTypes: closure_11, MAX_MESSAGES_PER_CHANNEL: closure_12, MessageFlags: map1, MessageTypes: closure_14, Permissions: closure_15 } = Constants);
 const jsxProd = fn(21);

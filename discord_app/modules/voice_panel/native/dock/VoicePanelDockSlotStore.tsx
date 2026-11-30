@@ -2,7 +2,7 @@
 
 // Module 13420 (VoicePanelDockSlotStore)
 import noop from "module_19" /* 19 */;
-import RTCConnectionStore from "RTCConnectionStore" /* 5851 */;
+import RTCConnectionStore from "RTCConnectionStore" /* 5852 */;
 
 const require = globalThis.__r;
 

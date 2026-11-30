@@ -2,10 +2,10 @@
 
 // Module 9880 (BadgeDetailsUtils)
 import util from "util" /* 1112 */;
-import PremiumConstants from "PremiumConstants" /* 1389 */;
-import BadgeId from "BadgeId" /* 6138 */;
-import BadgeDirectoryStore from "BadgeDirectoryStore" /* 6383 */;
-import BadgeIdResolution from "BadgeIdResolution" /* 6384 */;
+import PremiumConstants from "PremiumConstants" /* 1390 */;
+import BadgeId from "BadgeId" /* 6139 */;
+import BadgeDirectoryStore from "BadgeDirectoryStore" /* 6384 */;
+import BadgeIdResolution from "BadgeIdResolution" /* 6385 */;
 import BadgeUtils from "BadgeUtils" /* 9872 */;
 import size from "module_2" /* 2 */;
 
@@ -74,7 +74,7 @@ export function getBadgeTitle(badge, displayTier) {
     name2 = badge.name;
   }
   if (tmp3) {
-    const obj2 = { isNitro: tmp3, eyebrow: "t", displayName: -1 };
+    const obj2 = { isNitro: tmp3, eyebrow: "t", displayName: "<string:1090645249>" };
     let combined = name2;
     if (null != name) {
       const _HermesInternal = HermesInternal;

@@ -2,9 +2,9 @@
 
 // Module 12642 (CheckpointShareCard)
 import nativeDefault from "native" /* 575 */;
-import _modDef1654 from "module_1654" /* 1654 */;
-import CheckpointCardTypes from "CheckpointCardTypes" /* 6421 */;
-import CheckpointCardColors from "CheckpointCardColors" /* 6422 */;
+import _modDef1655 from "module_1655" /* 1655 */;
+import CheckpointCardTypes from "CheckpointCardTypes" /* 6422 */;
+import CheckpointCardColors from "CheckpointCardColors" /* 6423 */;
 import CheckpointCardFrame from "CheckpointCardFrame" /* 12643 */;
 import useCheckpointCharacterImagesDefault from "useCheckpointCharacterImages" /* 12648 */;
 import useCheckpointCompositeRevealStyleDefault from "useCheckpointCompositeRevealStyle" /* 12650 */;
@@ -29,7 +29,7 @@ let layout = { iconSize: 16, textVariant: "body-sm/medium" };
 let obj2 = {};
 const merged = Object.assign(layout);
 obj2.reactionsIcon = fn(12646).EmojiSlightlySmilingFaceIcon;
-const createStyles = fn(5043);
+const createStyles = fn(5044);
 const obj3 = { card: { overflow: "hidden" }, portraitCard: null, characterAndStatsCard: null, characterAndStatsCanvas: null, portraitStats: null, characterAndStatsStats: null, statRow: null };
 let size = { width: 200, height: fn(12643).CHECKPOINT_CARD_HEIGHT };
 obj3.portraitCard = size;
@@ -117,7 +117,7 @@ export default function CheckpointShareCard(arg0) {
   items3[2] = cardType === CheckpointCardTypes.CheckpointCardTypes.DEFAULT ? tmp.characterAndStatsCard : tmp.portraitCard;
   obj15.style = items3;
   obj15.children = tmp29Result;
-  obj14.children = React4(_modDef1654.View, obj15);
+  obj14.children = React4(_modDef1655.View, obj15);
   return React4(CheckpointShareCardContext.CheckpointShareCardColorsContext.Provider, obj14);
 };
 export function getCheckpointShareCardSize(item) {

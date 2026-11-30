@@ -1,7 +1,7 @@
 // === Module 19007: SearchMediaImage ===
 
 // Module 19007 (SearchMediaImage)
-import ImageWarningIcon from "ImageWarningIcon" /* 7147 */;
+import ImageWarningIcon from "ImageWarningIcon" /* 7148 */;
 import MediaSourceUtil from "MediaSourceUtil" /* 8811 */;
 import ObscureMediaModels from "ObscureMediaModels" /* 8816 */;
 import CirclePlayIcon from "CirclePlayIcon" /* 9948 */;
@@ -10,8 +10,8 @@ import generated_SpoilerIcon from "generated/SpoilerIcon" /* 11702 */;
 import MessageAttachmentUtils from "MessageAttachmentUtils" /* 12459 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
-import ChannelStore from "ChannelStore" /* 4892 */;
-import SearchMessageStore from "SearchMessageStore" /* 6953 */;
+import ChannelStore from "ChannelStore" /* 4893 */;
+import SearchMessageStore from "SearchMessageStore" /* 6954 */;
 
 require = fn;
 function SearchMediaObscurityIcon(obscureReason) {
@@ -68,7 +68,7 @@ get_ActivityIndicator = fn(17);
 const MessageAttachmentFlags = fn(1071).MessageAttachmentFlags;
 const jsxProd = fn(21);
 ({ jsx: closure_10, Fragment: closure_11, jsxs: closure_12 } = jsxProd);
-const createStyles = fn(5043);
+const createStyles = fn(5044);
 let closure_13 = createStyles.createStyles({ container: { justifyContent: "center", alignItems: "center" }, sound: { justifyContent: "center", alignItems: "center" } });
 let closure_15 = noop.memo(function SearchMediaImage(containerWidth) {
   ({ channelId: require, mediaUrl, mediaHeight, mediaWidth, containerStyle, renderFallback, obscureReason, containerHeight } = containerWidth);
@@ -166,15 +166,15 @@ export function SearchAttachmentMediaImage(attachment) {
   if (num == null) {
     num = 0;
   }
-  let hasFlagResult = attachment(1405).hasFlag(num, MessageAttachmentFlags.IS_SPOILER);
+  let hasFlagResult = attachment(1406).hasFlag(num, MessageAttachmentFlags.IS_SPOILER);
   if (!hasFlagResult) {
-    hasFlagResult = tmp2(6849).isChannelSpoilerGated(ChannelStore.getChannel(channelId));
-    const tmp2Result = tmp2(6849);
+    hasFlagResult = tmp2(6850).isChannelSpoilerGated(ChannelStore.getChannel(channelId));
+    const tmp2Result = tmp2(6850);
   }
   dependencyMap = hasFlagResult;
   items = [attachment, enabledHarmTypesBitmaskForChannelAndAuthorId, hasFlagResult];
   const memo = noop.useMemo(() => MessageAttachmentUtils.getObscureReasonForAttachment(attachment, enabledHarmTypesBitmaskForChannelAndAuthorId, c2), items);
-  const obj2 = attachment(1405);
+  const obj2 = attachment(1406);
   const obj3 = {};
   const attachmentUrl = attachment(8811).getAttachmentUrl(attachment);
   const merged1 = Object.assign(merged);
@@ -191,8 +191,8 @@ export function SearchEmbedMediaImage(embed) {
   closure_3 = embed(10682).useEnabledHarmTypesBitmaskForChannelAndAuthorId(channelId, embed.authorId);
   const obj = embed(10682);
   const tmp2 = embed;
-  closure_4 = embed(6849).useIsChannelSpoilerGated(ChannelStore.getChannel(channelId));
-  const obj2 = embed(6849);
+  closure_4 = embed(6850).useIsChannelSpoilerGated(ChannelStore.getChannel(channelId));
+  const obj2 = embed(6850);
   items = [SearchMessageStore];
   let video = embed.thumbnail;
   const stateFromStores = embed(504).useStateFromStores(items, () => {

@@ -3,11 +3,11 @@
 // Module 9624 (ScheduledMessageCardActionButtons)
 import jsxProd from "jsxProd" /* 21 */;
 import util from "util" /* 1112 */;
-import SendMessageIcon from "SendMessageIcon" /* 5741 */;
-import ClockIcon from "ClockIcon" /* 5752 */;
-import CircleXIcon from "CircleXIcon" /* 7284 */;
-import _modDef7746 from "module_7746" /* 7746 */;
-import IconButton from "IconButton" /* 7944 */;
+import SendMessageIcon from "SendMessageIcon" /* 5742 */;
+import ClockIcon from "ClockIcon" /* 5753 */;
+import CircleXIcon from "CircleXIcon" /* 7285 */;
+import _modDef7747 from "module_7747" /* 7747 */;
+import IconButton from "IconButton" /* 7945 */;
 import ContextMenu from "ContextMenu" /* 9068 */;
 import ScheduledMessagesUtils from "ScheduledMessagesUtils" /* 9609 */;
 import PencilIcon from "PencilIcon" /* 9625 */;
@@ -63,7 +63,7 @@ export default function ScheduledMessageCardActionButtons(arg0) {
       obj.accessibilityLabel = intl.string(util.t.sHmiIC);
       obj.size = "sm";
       obj.disabled = disabled;
-      obj.icon = _modDef7746;
+      obj.icon = _modDef7747;
       return jsx(IconButton.IconButton, { ref: ref.ref });
     }
   });

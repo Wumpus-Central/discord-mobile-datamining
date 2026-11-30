@@ -2,7 +2,7 @@
 
 // Module 8770 (SteamNeutralIcon)
 import nativeDefault from "native" /* 575 */;
-import BaseIconImage from "BaseIconImage" /* 5729 */;
+import BaseIconImage from "BaseIconImage" /* 5730 */;
 import _mod8771 from "module_8771" /* 8771 */;
 import noop from "module_19" /* 19 */;
 

@@ -2,7 +2,7 @@
 
 // Module 12271 (ClockXIcon)
 import nativeDefault from "native" /* 575 */;
-import BaseIconImage from "BaseIconImage" /* 5729 */;
+import BaseIconImage from "BaseIconImage" /* 5730 */;
 import _mod12272 from "module_12272" /* 12272 */;
 import noop from "module_19" /* 19 */;
 

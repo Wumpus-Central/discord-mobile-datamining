@@ -2,10 +2,10 @@
 
 // Module 12948 (nativeAppMessageEmbedUtil)
 import nativeDefault from "native" /* 575 */;
-import AvatarUtilsDefault from "AvatarUtils" /* 1413 */;
-import useAvatarColor from "useAvatarColor" /* 6369 */;
+import AvatarUtilsDefault from "AvatarUtils" /* 1414 */;
+import useAvatarColor from "useAvatarColor" /* 6370 */;
 import useHeroColors from "useHeroColors" /* 8843 */;
-import ColorUtils_mod from "ColorUtils" /* 5040 */;
+import ColorUtils_mod from "ColorUtils" /* 5041 */;
 import size from "module_2" /* 2 */;
 
 let c3 = "#000000";

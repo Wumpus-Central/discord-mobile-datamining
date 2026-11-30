@@ -2,7 +2,7 @@
 
 // Module 12581 (TTIMeasurementView)
 import TTIMeasurementNativeComponentDefault from "TTIMeasurementNativeComponent" /* 12582 */;
-import requireNativeComponentOrDefault from "requireNativeComponentOrDefault" /* 5614 */;
+import requireNativeComponentOrDefault from "requireNativeComponentOrDefault" /* 5615 */;
 
 const obj = { componentName: "DCDTTIMeasurementView", componentFoundInstance: null };
 obj.componentFoundInstance = TTIMeasurementNativeComponentDefault;

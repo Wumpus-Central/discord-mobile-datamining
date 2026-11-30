@@ -5,10 +5,10 @@ import SnowflakeUtilsDefault from "SnowflakeUtils" /* 11 */;
 import apply from "apply" /* 12 */;
 import initializeDefault from "initialize" /* 504 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
-import AutocompleteUtils from "AutocompleteUtils" /* 6869 */;
-import autocompleter_AutocompleterConstants from "autocompleter/AutocompleterConstants" /* 6986 */;
-import GuildChannelStore from "GuildChannelStore" /* 4973 */;
-import ReadStateStore from "ReadStateStore" /* 6932 */;
+import AutocompleteUtils from "AutocompleteUtils" /* 6870 */;
+import autocompleter_AutocompleterConstants from "autocompleter/AutocompleterConstants" /* 6987 */;
+import GuildChannelStore from "GuildChannelStore" /* 4974 */;
+import ReadStateStore from "ReadStateStore" /* 6933 */;
 import size from "module_2" /* 2 */;
 
 const AutocompleteUtilsDefault = AutocompleteUtils;

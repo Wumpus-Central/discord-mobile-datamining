@@ -2,8 +2,8 @@
 
 // Module 20065 (getGuildTagBadgeLabel)
 import util from "util" /* 1112 */;
-import GlobalUtils from "GlobalUtils" /* 1255 */;
-import GuildTagConstants from "GuildTagConstants" /* 8580 */;
+import GlobalUtils from "GlobalUtils" /* 1256 */;
+import GuildTagConstants from "GuildTagConstants" /* 8581 */;
 import size from "module_2" /* 2 */;
 
 const GuildTagBadgeKind = GuildTagConstants.GuildTagBadgeKind;

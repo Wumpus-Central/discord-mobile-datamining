@@ -1,18 +1,18 @@
 // === Module 15956: conjureBackgroundFrameRules ===
 
 // Module 15956 (conjureBackgroundFrameRules)
-import EmbeddedSurfaceType from "EmbeddedSurfaceType" /* 5687 */;
-import conjurePreviewSurface from "conjurePreviewSurface" /* 7677 */;
-import frameRunsInBackgroundDefault from "frameRunsInBackground" /* 7690 */;
+import EmbeddedSurfaceType from "EmbeddedSurfaceType" /* 5688 */;
+import conjurePreviewSurface from "conjurePreviewSurface" /* 7678 */;
+import frameRunsInBackgroundDefault from "frameRunsInBackground" /* 7691 */;
 import validateConjureAppFrame from "validateConjureAppFrame" /* 15873 */;
-import EmbeddedActivitiesStore from "EmbeddedActivitiesStore" /* 4891 */;
-import FramesStore from "FramesStore" /* 6936 */;
-import UnsyncedUserSettingsStore from "UnsyncedUserSettingsStore" /* 1193 */;
+import EmbeddedActivitiesStore from "EmbeddedActivitiesStore" /* 4892 */;
+import FramesStore from "FramesStore" /* 6937 */;
+import UnsyncedUserSettingsStore from "UnsyncedUserSettingsStore" /* 1194 */;
 import VoiceChannelAppStore from "VoiceChannelAppStore" /* 15957 */;
 import ConjureBuilderPreviewStore from "ConjureBuilderPreviewStore" /* 14748 */;
 
 require = fn;
-const FrameIntent = fn(6937).FrameIntent;
+const FrameIntent = fn(6938).FrameIntent;
 const size = fn(2);
 let result = size.fileFinishedImporting("modules/conjure/background_frames/conjureBackgroundFrameRules.tsx");
 

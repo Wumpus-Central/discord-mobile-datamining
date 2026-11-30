@@ -2,7 +2,7 @@
 
 // Module 16664 (OrbsArcadeClaimRewardButton)
 import util from "util" /* 1112 */;
-import ToastActionCreatorsDefault from "ToastActionCreators" /* 5725 */;
+import ToastActionCreatorsDefault from "ToastActionCreators" /* 5726 */;
 import OrbsArcadeRewardUtils from "OrbsArcadeRewardUtils" /* 16644 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import noop from "module_19" /* 19 */;
@@ -125,5 +125,5 @@ export default function OrbsArcadeClaimRewardButton(game) {
   obj3.text = intl.string(WK589K);
   obj3.loading = stateFromStores;
   obj3.onPress = callback;
-  return jsx(game(5641).Button, { grow: true, size: game.size, variant: "primary", text: null, loading: null, onPress: null });
+  return jsx(game(5642).Button, { grow: true, size: game.size, variant: "primary", text: null, loading: null, onPress: null });
 };

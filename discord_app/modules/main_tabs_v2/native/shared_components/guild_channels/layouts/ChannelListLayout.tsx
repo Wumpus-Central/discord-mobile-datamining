@@ -1,8 +1,8 @@
 // === Module 10645: ChannelListLayout ===
 
 // Module 10645 (ChannelListLayout)
-import UserSettings from "UserSettings" /* 4868 */;
-import ChannelListLayoutTypes2 from "ChannelListLayoutTypes" /* 5704 */;
+import UserSettings from "UserSettings" /* 4869 */;
+import ChannelListLayoutTypes2 from "ChannelListLayoutTypes" /* 5705 */;
 import CozyDrawer from "CozyDrawer" /* 10646 */;
 import Compact from "Compact" /* 10648 */;
 import Cozy from "Cozy" /* 10649 */;

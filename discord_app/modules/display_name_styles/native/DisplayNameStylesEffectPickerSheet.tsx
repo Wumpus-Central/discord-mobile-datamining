@@ -3,9 +3,9 @@
 // Module 16969 (DisplayNameStylesEffectPickerSheet)
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1112 */;
-import _modDef3303 from "module_3303" /* 3303 */;
-import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5257 */;
-import HapticUtils from "HapticUtils" /* 5259 */;
+import _modDef3304 from "module_3304" /* 3304 */;
+import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5258 */;
+import HapticUtils from "HapticUtils" /* 5260 */;
 import UsernameWithEffectsDefault from "UsernameWithEffects" /* 9810 */;
 import types from "types" /* 9811 */;
 import useDisplayNameStylesEffectConfigs from "useDisplayNameStylesEffectConfigs" /* 9813 */;
@@ -20,7 +20,7 @@ function EffectTile(arg0) {
   const intl = util.intl;
   let OpWJ3f = useDisplayNameStylesEffectConfigs.DISPLAY_NAME_STYLES_EFFECT_NAMES[effectId];
   if (OpWJ3f == null) {
-    OpWJ3f = _modDef3303.OpWJ3f;
+    OpWJ3f = _modDef3304.OpWJ3f;
   }
   const stringResult = intl.string(OpWJ3f);
   const obj = { onPress: onClick, accessibilityRole: "button", accessibilityLabel: stringResult, accessibilityState: { selected }, children: null };
@@ -48,10 +48,10 @@ function EffectTile(arg0) {
 }
 get_ActivityIndicator = fn(17);
 ({ View: hasOwnProperty, Pressable: closure_6 } = get_ActivityIndicator);
-let EFFECT_ORDER = fn(1396).EFFECT_ORDER;
+let EFFECT_ORDER = fn(1397).EFFECT_ORDER;
 const jsxProd = fn(21);
 ({ jsx: closure_8, jsxs: closure_9 } = jsxProd);
-const createStyles = fn(5043);
+const createStyles = fn(5044);
 let obj2 = { container: { flex: 1 }, contentContainer: { padding: nativeDefault.space.PX_8, paddingLeft: nativeDefault.space.PX_16, alignItems: "center" }, gridContainer: { flexWrap: "wrap", width: 350 }, effectCard: null, effectCardSelected: null, effectName: null, tileNewDot: null };
 let size = { width: 109, height: 80, backgroundColor: nativeDefault.colors.BACKGROUND_MOD_MUTED, borderRadius: nativeDefault.radii.sm, borderWidth: 1, borderColor: nativeDefault.colors.BACKGROUND_MOD_SUBTLE, justifyContent: "center", alignItems: "center" };
 obj2.effectCard = size;
@@ -87,12 +87,12 @@ export default function DisplayNameStylesEffectPickerSheet(userId) {
     const obj3 = { ref: obj.useBottomSheetRef().bottomSheetRef, header: null, children: null };
     const obj4 = { title: null, trailing: null };
     const intl = tmp2(1112).intl;
-    obj4.title = intl.string(onSelectEffect(3303).RVtMxT);
+    obj4.title = intl.string(onSelectEffect(3304).RVtMxT);
     const obj5 = { text: null, onPress: null, variant: "primary", size: "sm" };
     const intl2 = tmp2(1112).intl;
     obj5.text = intl2.string(tmp2(1112).t.XqMe3N);
     obj5.onPress = tmp8;
-    obj4.trailing = closure_8(tmp2(5641).Button, obj5);
+    obj4.trailing = closure_8(tmp2(5642).Button, obj5);
     obj3.header = closure_8(onSelectEffect(16967), obj4);
     const obj6 = { style: tmp.container, children: null };
     const obj7 = { style: tmp.contentContainer, children: null };
@@ -116,10 +116,10 @@ export default function DisplayNameStylesEffectPickerSheet(userId) {
           }, effectId);
         })
     };
-    obj7.children = closure_8(tmp2(6115).Stack, obj8);
+    obj7.children = closure_8(tmp2(6116).Stack, obj8);
     obj6.children = closure_8(closure_5, obj7);
     obj3.children = closure_8(closure_5, obj6);
-    tmp9 = closure_8(tmp2(5271).BottomSheet, obj3);
+    tmp9 = closure_8(tmp2(5272).BottomSheet, obj3);
     const tmp12 = onSelectEffect(16967);
   }
   return tmp9;

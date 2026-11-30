@@ -3,15 +3,15 @@
 // Module 11489 (conjurePublishEval)
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import util from "util" /* 1112 */;
-import _modDef4245 from "module_4245" /* 4245 */;
+import _modDef4246 from "module_4246" /* 4246 */;
 import ConjurePublishEvalTypes from "ConjurePublishEvalTypes" /* 11492 */;
 import _slicedToArray from "module_32" /* 32 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import noop from "module_19" /* 19 */;
-import GuildStore from "GuildStore" /* 4914 */;
-import UserStore from "UserStore" /* 1387 */;
-import ConjureChatStore from "ConjureChatStore" /* 7659 */;
-import ConjurePublishStatusStore from "ConjurePublishStatusStore" /* 7706 */;
+import GuildStore from "GuildStore" /* 4915 */;
+import UserStore from "UserStore" /* 1388 */;
+import ConjureChatStore from "ConjureChatStore" /* 7660 */;
+import ConjurePublishStatusStore from "ConjurePublishStatusStore" /* 7707 */;
 import ConjurePublishEvalCooldownStore from "ConjurePublishEvalCooldownStore" /* 11490 */;
 import ConjurePublishEvalStore from "ConjurePublishEvalStore" /* 11491 */;
 
@@ -103,7 +103,7 @@ let closure_14 = async function _submitConjurePublishEval(arg0, arg1, arg2) {
   })();
 };
 let closure_12 = { quality: null, metExpectations: null, speed: null };
-let obj = { quality: _modDef4245["N94/JU"], metExpectations: _modDef4245["7mnit0"], speed: _modDef4245["J/xftE"] };
+let obj = { quality: _modDef4246["N94/JU"], metExpectations: _modDef4246["7mnit0"], speed: _modDef4246["J/xftE"] };
 const size = fn(2);
 const result = size.fileFinishedImporting("modules/conjure/publish_eval/conjurePublishEval.tsx");
 
@@ -222,7 +222,7 @@ export function conjurePublishEvalScoreLabel(dimension, score) {
   obj = { score, dimension: null };
   const intl2 = util.intl;
   obj.dimension = intl2.string(obj[dimension]);
-  return intl.formatToPlainString(_modDef4245.fML8aJ, obj);
+  return intl.formatToPlainString(_modDef4246.fML8aJ, obj);
 }
 export function useConjurePublishEvalForm(pending) {
   _require = pending;
@@ -346,7 +346,7 @@ export function useConjurePublishEvalForm(pending) {
   let stringResult = null;
   if (tmp7[0]) {
     const intl = require("util").intl;
-    stringResult = intl.string(require("module_4245").Nu6mEB);
+    stringResult = intl.string(require("module_4246").Nu6mEB);
   }
   obj3.error = stringResult;
   obj3.submit = callback1;

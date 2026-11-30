@@ -2,20 +2,20 @@
 
 // Module 10089 (AppLauncherUtils)
 import util from "util" /* 1112 */;
-import PlatformUtils from "PlatformUtils" /* 1379 */;
-import AvatarUtilsDefault from "AvatarUtils" /* 1413 */;
-import Server from "Server" /* 2118 */;
-import EmbeddedSurfaceUtils from "EmbeddedSurfaceUtils" /* 2151 */;
-import EmbeddedSurfaceType from "EmbeddedSurfaceType" /* 5687 */;
-import getPlatformDefault from "getPlatform" /* 5694 */;
-import ApplicationFlagUtils from "ApplicationFlagUtils" /* 6973 */;
-import ApplicationCommandUtils from "ApplicationCommandUtils" /* 8184 */;
+import PlatformUtils from "PlatformUtils" /* 1380 */;
+import AvatarUtilsDefault from "AvatarUtils" /* 1414 */;
+import Server from "Server" /* 2119 */;
+import EmbeddedSurfaceUtils from "EmbeddedSurfaceUtils" /* 2152 */;
+import EmbeddedSurfaceType from "EmbeddedSurfaceType" /* 5688 */;
+import getPlatformDefault from "getPlatform" /* 5695 */;
+import ApplicationFlagUtils from "ApplicationFlagUtils" /* 6974 */;
+import ApplicationCommandUtils from "ApplicationCommandUtils" /* 8185 */;
 import AppLauncherTypes from "AppLauncherTypes" /* 10091 */;
 import ApplicationInstallUtils from "ApplicationInstallUtils" /* 10101 */;
 import _objectWithoutProperties from "_objectWithoutProperties" /* 109 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import ApplicationCommandIndexStore from "ApplicationCommandIndexStore" /* 10049 */;
-import ApplicationRecord from "ApplicationRecord" /* 2143 */;
+import ApplicationRecord from "ApplicationRecord" /* 2144 */;
 import AppLauncherStore from "AppLauncherStore" /* 10090 */;
 
 const require = globalThis.__r;
@@ -67,8 +67,8 @@ function getShelfBadgeTypeIfActive(application) {
 }
 let closure_3 = ["fakeAppIconURL"];
 const ApplicationFlags = fn(1071).ApplicationFlags;
-const BuiltInSectionId = fn(7073).BuiltInSectionId;
-const MessageSendLocation = fn(5048).MessageSendLocation;
+const BuiltInSectionId = fn(7074).BuiltInSectionId;
+const MessageSendLocation = fn(5049).MessageSendLocation;
 const size = fn(2);
 let result = size.fileFinishedImporting("modules/app_launcher/utils/AppLauncherUtils.tsx");
 

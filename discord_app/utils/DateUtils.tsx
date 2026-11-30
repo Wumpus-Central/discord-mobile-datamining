@@ -1,15 +1,15 @@
-// === Module 4865: DateUtils ===
+// === Module 4866: DateUtils ===
 
-// Module 4865 (DateUtils)
+// Module 4866 (DateUtils)
 import LoggerDefault from "Logger" /* 3 */;
 import util from "util" /* 1112 */;
-import preloaded_user_settings from "preloaded_user_settings" /* 1195 */;
-import _modDef2169 from "module_2169" /* 2169 */;
-import onTimezoneChangeDefault from "onTimezoneChange" /* 4866 */;
-import UserSettings from "UserSettings" /* 4868 */;
-import SystemDateFormatter from "SystemDateFormatter" /* 5714 */;
-import makeDateFormatterDefault from "makeDateFormatter" /* 5716 */;
-import LocaleStore from "LocaleStore" /* 2189 */;
+import preloaded_user_settings from "preloaded_user_settings" /* 1196 */;
+import _modDef2170 from "module_2170" /* 2170 */;
+import onTimezoneChangeDefault from "onTimezoneChange" /* 4867 */;
+import UserSettings from "UserSettings" /* 4869 */;
+import SystemDateFormatter from "SystemDateFormatter" /* 5715 */;
+import makeDateFormatterDefault from "makeDateFormatter" /* 5717 */;
+import LocaleStore from "LocaleStore" /* 2190 */;
 import Dispatcher_mod from "Dispatcher" /* 572 */;
 
 require = fn;
@@ -88,9 +88,9 @@ function differenceInCalendarDays(date, date2) {
 function dateFormat(date, LL, setting) {
   let obj2 = date;
   if (!obj.isMoment(date)) {
-    obj2 = _modDef2169(date);
+    obj2 = _modDef2170(date);
   }
-  obj = _modDef2169;
+  obj = _modDef2170;
   if (setting == null) {
     const TimestampHourCycle = UserSettings.TimestampHourCycle;
     setting = TimestampHourCycle.getSetting();
@@ -154,8 +154,8 @@ export function calendarFormat(timestamp, arg1) {
   if (arg1 === undefined) {
     flag = false;
   }
-  const obj3 = _modDef2169();
-  const localeDataResult = _modDef2169.localeData();
+  const obj3 = _modDef2170();
+  const localeDataResult = _modDef2170.localeData();
   let toDateResult = timestamp;
   if (obj4.isMoment(timestamp)) {
     toDateResult = timestamp.toDate();
@@ -181,15 +181,15 @@ export function calendarFormat(timestamp, arg1) {
     }
     let tmp8 = timestamp;
     if (!tmpResult.isMoment(timestamp)) {
-      tmp8 = _modDef2169(timestamp);
+      tmp8 = _modDef2170(timestamp);
     }
     return dateFormat(timestamp, localeDataResult.calendar(str2, tmp8, obj3), setting);
   }
-  obj4 = _modDef2169;
+  obj4 = _modDef2170;
 }
 export function calendarFormatCompact(timestamp, arg1) {
-  const obj3 = _modDef2169();
-  const localeDataResult = _modDef2169.localeData();
+  const obj3 = _modDef2170();
+  const localeDataResult = _modDef2170.localeData();
   let toDateResult = timestamp;
   if (obj4.isMoment(timestamp)) {
     toDateResult = timestamp.toDate();
@@ -200,17 +200,17 @@ export function calendarFormatCompact(timestamp, arg1) {
   } else if (-1 === tmp2Result) {
     let tmp6 = timestamp;
     if (!tmpResult.isMoment(timestamp)) {
-      tmp6 = _modDef2169(timestamp);
+      tmp6 = _modDef2170(timestamp);
     }
     let str2 = localeDataResult.calendar("lastDay", tmp6, obj3);
-    tmpResult = _modDef2169;
+    tmpResult = _modDef2170;
   } else {
     str2 = "L";
     if (tmp2Result > -7) {
       str2 = "dddd";
     }
   }
-  obj4 = _modDef2169;
+  obj4 = _modDef2170;
 }
 export function dateStringToMoment(arg0) {
   if (arg0.length >= 200) {
@@ -218,7 +218,7 @@ export function dateStringToMoment(arg0) {
     const error = new Error("Date string exceeds maximum length");
     throw error;
   } else {
-    return _modDef2169(arg0);
+    return _modDef2170(arg0);
   }
 }
 export function accessibilityLabelCalendarFormat(timestamp) {
@@ -242,8 +242,8 @@ export function accessibilityLabelCalendarFormat(timestamp) {
   }
   let str5 = "LLL";
   if ("sameElse" !== str) {
-    str5 = localeDataResult.calendar(str, _modDef2169(timestamp), _modDef2169(date));
-    const tmp6 = _modDef2169(timestamp);
+    str5 = localeDataResult.calendar(str, _modDef2170(timestamp), _modDef2170(date));
+    const tmp6 = _modDef2170(timestamp);
   }
   return dateFormat(timestamp, str5);
 }
@@ -327,8 +327,8 @@ export function formatDateForDatetimeLocal(arg0) {
       const error = new Error("Date string exceeds maximum length");
       throw error;
     } else {
-      str = _modDef2169(arg0).format("YYYY-MM-DDTHH:mm");
-      const obj = _modDef2169(arg0);
+      str = _modDef2170(arg0).format("YYYY-MM-DDTHH:mm");
+      const obj = _modDef2170(arg0);
     }
   }
   return str;

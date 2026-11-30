@@ -5,13 +5,13 @@ import initializeDefault from "initialize" /* 504 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import util from "util" /* 1112 */;
 import sortByMatchScore from "sortByMatchScore" /* 8948 */;
-import ChannelStore from "ChannelStore" /* 4892 */;
-import GuildStore from "GuildStore" /* 4914 */;
-import LocalActivityStore from "LocalActivityStore" /* 7655 */;
-import PresenceStore from "PresenceStore" /* 6014 */;
-import RelationshipStore from "RelationshipStore" /* 4985 */;
-import UserStore from "UserStore" /* 1387 */;
-import PrivateChannelSortStore from "PrivateChannelSortStore" /* 7578 */;
+import ChannelStore from "ChannelStore" /* 4893 */;
+import GuildStore from "GuildStore" /* 4915 */;
+import LocalActivityStore from "LocalActivityStore" /* 7656 */;
+import PresenceStore from "PresenceStore" /* 6015 */;
+import RelationshipStore from "RelationshipStore" /* 4986 */;
+import UserStore from "UserStore" /* 1388 */;
+import PrivateChannelSortStore from "PrivateChannelSortStore" /* 7579 */;
 
 const sortByMatchScoreDefault = sortByMatchScore;
 

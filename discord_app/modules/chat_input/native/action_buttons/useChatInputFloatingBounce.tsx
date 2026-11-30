@@ -1,10 +1,10 @@
 // === Module 13209: useChatInputFloatingBounce ===
 
 // Module 13209 (useChatInputFloatingBounce)
-import _mod1654 from "module_1654" /* 1654 */;
-import _mod1707 from "module_1707" /* 1707 */;
-import timing_timing from "timing/timing" /* 5253 */;
-import spring_spring from "spring/spring" /* 5644 */;
+import _mod1655 from "module_1655" /* 1655 */;
+import _mod1708 from "module_1708" /* 1708 */;
+import timing_timing from "timing/timing" /* 5254 */;
+import spring_spring from "spring/spring" /* 5645 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
 
@@ -44,13 +44,13 @@ export default function useChatInputFloatingBounce(visible) {
   if (initiallyVisible) {
     num2 = 1;
   }
-  sharedValue = require("module_1654").useSharedValue(num2);
-  let obj = require("module_1654");
+  sharedValue = require("module_1655").useSharedValue(num2);
+  let obj = require("module_1655");
   let num3 = 1;
   if (!initiallyVisible) {
     num3 = closure_5;
   }
-  sharedValue1 = require("module_1654").useSharedValue(num3);
+  sharedValue1 = require("module_1655").useSharedValue(num3);
   const tmp5 = onExitComplete(sharedValue.useState(initiallyVisible), 2);
   closure_5 = tmp6;
   const tmp7 = onExitComplete(sharedValue.useState(visible), 2);
@@ -77,7 +77,7 @@ export default function useChatInputFloatingBounce(visible) {
   const effect1 = obj3.useEffect(() => {
     if (c0) {
       const obj3 = timing_timing;
-      items = [closure_8, _mod1707.scheduleOnRN, closure_5];
+      items = [closure_8, _mod1708.scheduleOnRN, closure_5];
       c0 = undefined;
       c1 = undefined;
       [tmp29, tmp30, tmp31] = items;
@@ -93,20 +93,20 @@ export default function useChatInputFloatingBounce(visible) {
       const withTimingResult = obj3.withTiming(1, timestampProducer, "respect-motion-settings", useChatInputFloatingBounceTsx1);
       let withDelayResult = withTimingResult;
       if (c1 > 0) {
-        withDelayResult = _mod1654.withDelay(tmp37, withTimingResult);
+        withDelayResult = _mod1655.withDelay(tmp37, withTimingResult);
       }
       const result = sharedValue.set(withDelayResult);
       const withSpringResult = spring_spring.withSpring(1, React4, "respect-motion-settings");
       let withDelayResult1 = withSpringResult;
       if (c1 > 0) {
-        withDelayResult1 = _mod1654.withDelay(tmp37, withSpringResult);
+        withDelayResult1 = _mod1655.withDelay(tmp37, withSpringResult);
       }
       const result1 = sharedValue1.set(withDelayResult1);
     } else {
       const obj = timing_timing;
       const items2 = [
         closure_9,
-        _mod1707.scheduleOnRN,
+        _mod1708.scheduleOnRN,
         function handleExitFinished() {
             const current = ref.current;
             let currentResult;
@@ -132,7 +132,7 @@ export default function useChatInputFloatingBounce(visible) {
       const result3 = sharedValue1.set(timing_timing.withTiming(hasOwnProperty, metroImportDefault, "respect-motion-settings"));
     }
   }, items1);
-  const tmpResult = require("module_1654");
+  const tmpResult = require("module_1655");
   let items2 = [closure_10, sharedValue, sharedValue1];
   _require = undefined;
   dependencyMap = undefined;
@@ -147,6 +147,6 @@ export default function useChatInputFloatingBounce(visible) {
   useChatInputFloatingBounceTsx3.__closure = items3;
   useChatInputFloatingBounceTsx3.__workletHash = 19796400512;
   useChatInputFloatingBounceTsx3.__initData = tmp14;
-  const tmpResult2 = require("module_1654");
-  return { animatedStyle: require("module_1654").useAnimatedStyle(useChatInputFloatingBounceTsx3), isInteractive: tmp10 };
+  const tmpResult2 = require("module_1655");
+  return { animatedStyle: require("module_1655").useAnimatedStyle(useChatInputFloatingBounceTsx3), isInteractive: tmp10 };
 };

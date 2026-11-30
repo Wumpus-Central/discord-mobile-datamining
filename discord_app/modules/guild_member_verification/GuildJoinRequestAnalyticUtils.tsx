@@ -1,9 +1,9 @@
-// === Module 7007: GuildJoinRequestAnalyticUtils ===
+// === Module 7008: GuildJoinRequestAnalyticUtils ===
 
-// Module 7007 (GuildJoinRequestAnalyticUtils)
-import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1256 */;
+// Module 7008 (GuildJoinRequestAnalyticUtils)
+import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1257 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
-import GuildMemberStore from "GuildMemberStore" /* 4955 */;
+import GuildMemberStore from "GuildMemberStore" /* 4956 */;
 
 const AnalyticEvents = fn(1071).AnalyticEvents;
 const size = fn(2);

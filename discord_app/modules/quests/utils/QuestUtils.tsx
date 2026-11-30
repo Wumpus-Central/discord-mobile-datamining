@@ -1,17 +1,17 @@
-// === Module 8388: utils/QuestUtils ===
+// === Module 8389: utils/QuestUtils ===
 
-// Module 8388 (utils/QuestUtils)
-import StreamPermissionUtils from "StreamPermissionUtils" /* 6823 */;
-import QuestTaskUtils from "QuestTaskUtils" /* 8390 */;
-import QuestSharePolicy from "QuestSharePolicy" /* 8391 */;
-import QuestType2 from "QuestType" /* 8392 */;
-import AnalyticsTypes from "AnalyticsTypes" /* 8393 */;
+// Module 8389 (utils/QuestUtils)
+import StreamPermissionUtils from "StreamPermissionUtils" /* 6824 */;
+import QuestTaskUtils from "QuestTaskUtils" /* 8391 */;
+import QuestSharePolicy from "QuestSharePolicy" /* 8392 */;
+import QuestType2 from "QuestType" /* 8393 */;
+import AnalyticsTypes from "AnalyticsTypes" /* 8394 */;
 import _slicedToArray from "module_32" /* 32 */;
-import GameConsoleStore from "GameConsoleStore" /* 5852 */;
-import GuildStore from "GuildStore" /* 4914 */;
-import PermissionStore from "PermissionStore" /* 4975 */;
-import VoiceStateStore from "VoiceStateStore" /* 5691 */;
-import QuestUtmStore from "QuestUtmStore" /* 8389 */;
+import GameConsoleStore from "GameConsoleStore" /* 5853 */;
+import GuildStore from "GuildStore" /* 4915 */;
+import PermissionStore from "PermissionStore" /* 4976 */;
+import VoiceStateStore from "VoiceStateStore" /* 5692 */;
+import QuestUtmStore from "QuestUtmStore" /* 8390 */;
 
 require = fn;
 function isSponsoredPlayQuest(quest) {
@@ -29,7 +29,7 @@ function isSponsoredPlayQuest(quest) {
 function hasVariant(nextResult, MOBILE_ACTIVITY_QUEST) {
   return new Set(nextResult.config.features).has(MOBILE_ACTIVITY_QUEST);
 }
-const QuestConstants = fn(6871);
+const QuestConstants = fn(6872);
 ({ DISCORD_APPLICATION_ID: closure_8, QuestVariants: closure_9, RewardFilterTypes: closure_10, TaskFilterTypes: closure_11 } = QuestConstants);
 const size = fn(2);
 let result = size.fileFinishedImporting("modules/quests/utils/QuestUtils.tsx");

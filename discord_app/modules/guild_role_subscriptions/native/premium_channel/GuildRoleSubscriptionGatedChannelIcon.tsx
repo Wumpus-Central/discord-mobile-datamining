@@ -1,7 +1,7 @@
 // === Module 17861: GuildRoleSubscriptionGatedChannelIcon ===
 
 // Module 17861 (GuildRoleSubscriptionGatedChannelIcon)
-import native from "native" /* 1186 */;
+import native from "native" /* 1187 */;
 import _modDef9723 from "module_9723" /* 9723 */;
 import noop from "module_19" /* 19 */;
 

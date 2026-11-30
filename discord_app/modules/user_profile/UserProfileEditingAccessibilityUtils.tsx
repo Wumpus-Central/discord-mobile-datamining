@@ -2,8 +2,8 @@
 
 // Module 16166 (UserProfileEditingAccessibilityUtils)
 import util from "util" /* 1112 */;
-import _modDef3303 from "module_3303" /* 3303 */;
-import ProfilePendingImageTypes from "ProfilePendingImageTypes" /* 7346 */;
+import _modDef3304 from "module_3304" /* 3304 */;
+import ProfilePendingImageTypes from "ProfilePendingImageTypes" /* 7347 */;
 import useDisplayNameStylesEffectConfigs from "useDisplayNameStylesEffectConfigs" /* 9813 */;
 import getDisplayNameStylesFontNameDefault from "getDisplayNameStylesFontName" /* 16094 */;
 import size from "module_2" /* 2 */;
@@ -19,7 +19,7 @@ export function getDisplayNameStyleAccessibleValue(displayNameStyles) {
     const intl4 = util.intl;
     let OpWJ3f = useDisplayNameStylesEffectConfigs.DISPLAY_NAME_STYLES_EFFECT_NAMES[displayNameStyles.effectId];
     if (OpWJ3f == null) {
-      OpWJ3f = _modDef3303.OpWJ3f;
+      OpWJ3f = _modDef3304.OpWJ3f;
     }
     colors = displayNameStyles.colors;
     const stringResult = intl3.string(getDisplayNameStylesFontNameDefault(displayNameStyles.fontId));

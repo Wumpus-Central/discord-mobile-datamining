@@ -2,7 +2,7 @@
 
 // Module 9455 (BalanceWidgetPillButton)
 import util from "util" /* 1112 */;
-import components_Button_Button from "components/Button/Button" /* 5641 */;
+import components_Button_Button from "components/Button/Button" /* 5642 */;
 import _modDef9456 from "module_9456" /* 9456 */;
 import IndicatorDot from "IndicatorDot" /* 9457 */;
 import noop from "module_19" /* 19 */;
@@ -72,7 +72,7 @@ class BalanceWidgetPillButton {
 const View = fn(17).View;
 const jsxProd = fn(21);
 ({ jsx: closure_4, jsxs: hasOwnProperty } = jsxProd);
-const createStyles = fn(5043);
+const createStyles = fn(5044);
 const timestampProducer = createStyles.createStyles({ notificationBadge: { position: "absolute", top: 0, end: 0 } });
 BalanceWidgetPillButton.displayName = "BalanceWidgetPillButton";
 const size = fn(2);

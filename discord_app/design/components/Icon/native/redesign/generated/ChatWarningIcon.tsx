@@ -2,7 +2,7 @@
 
 // Module 13445 (ChatWarningIcon)
 import nativeDefault from "native" /* 575 */;
-import BaseIconImage from "BaseIconImage" /* 5729 */;
+import BaseIconImage from "BaseIconImage" /* 5730 */;
 import _mod13446 from "module_13446" /* 13446 */;
 import noop from "module_19" /* 19 */;
 

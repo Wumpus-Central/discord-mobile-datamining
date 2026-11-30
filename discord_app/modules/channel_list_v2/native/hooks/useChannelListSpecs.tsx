@@ -5,20 +5,20 @@ import roundToNearestPixelDefault from "roundToNearestPixel" /* 11546 */;
 import noop from "module_19" /* 19 */;
 
 const require = fn;
-const RedesignChannelListConstants = fn(6123);
+const RedesignChannelListConstants = fn(6124);
 ({ STICKY_BANNER_ASPECT_RATIO: closure_4, BANNER_MAX_HEIGHT_PERCENTAGE: hasOwnProperty } = RedesignChannelListConstants);
 const size = fn(2);
 const result = size.fileFinishedImporting("modules/channel_list_v2/native/hooks/useChannelListSpecs.tsx");
 
 export default function useChannelListSpecs(banner) {
   redesignGuildHeaderHeight = redesignGuildHeaderHeight(17874).useRedesignGuildHeaderHeight(banner);
-  height = height(1495)({ ignoreKeyboard: true }).height;
+  height = height(1496)({ ignoreKeyboard: true }).height;
   const tmp2 = height(17762)();
   dependencyMap = tmp2;
   const obj = redesignGuildHeaderHeight(17874);
-  const fontScale = redesignGuildHeaderHeight(5649).useFontScale();
+  const fontScale = redesignGuildHeaderHeight(5650).useFontScale();
   closure_4 = tmp4;
-  const top = height(1629)().top;
+  const top = height(1630)().top;
   items = [null != banner.banner, tmp2, height, redesignGuildHeaderHeight, top, fontScale];
   return fontScale.useMemo(() => {
     let num = 0;

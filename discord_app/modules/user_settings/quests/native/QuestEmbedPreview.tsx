@@ -1,11 +1,11 @@
 // === Module 16780: QuestEmbedPreview ===
 
 // Module 16780 (QuestEmbedPreview)
-import CodedLink from "CodedLink" /* 5765 */;
+import CodedLink from "CodedLink" /* 5766 */;
 import QuestCopyUtils from "QuestCopyUtils" /* 9915 */;
 import noop from "module_19" /* 19 */;
-import MessageRecord from "MessageRecord" /* 4986 */;
-import UserStore from "UserStore" /* 1387 */;
+import MessageRecord from "MessageRecord" /* 4987 */;
+import UserStore from "UserStore" /* 1388 */;
 
 require = fn;
 const MessageTypes = fn(1071).MessageTypes;

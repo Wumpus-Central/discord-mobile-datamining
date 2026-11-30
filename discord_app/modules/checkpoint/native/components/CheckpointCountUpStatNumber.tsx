@@ -3,7 +3,7 @@
 // Module 12890 (CheckpointCountUpStatNumber)
 import CheckpointStatNumber from "CheckpointStatNumber" /* 12860 */;
 import _slicedToArray from "module_32" /* 32 */;
-import AccessibilityStore from "AccessibilityStore" /* 5044 */;
+import AccessibilityStore from "AccessibilityStore" /* 5045 */;
 
 require = fn;
 const noop = fn(19);

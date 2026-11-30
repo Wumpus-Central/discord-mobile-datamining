@@ -2,14 +2,14 @@
 
 // Module 15988 (FramesNativeManager)
 import util from "util" /* 1112 */;
-import actions_AlertActionCreatorsDefault from "actions/AlertActionCreators" /* 6047 */;
-import leaveFrame from "leaveFrame" /* 7691 */;
+import actions_AlertActionCreatorsDefault from "actions/AlertActionCreators" /* 6048 */;
+import leaveFrame from "leaveFrame" /* 7692 */;
 import NativeAppLifecycleModuleDefault from "NativeAppLifecycleModule" /* 15986 */;
-import FramesStore from "FramesStore" /* 6936 */;
+import FramesStore from "FramesStore" /* 6937 */;
 import FramesManager from "FramesManager" /* 15989 */;
 
 require = fn;
-const PlatformUtils = fn(1359);
+const PlatformUtils = fn(1360);
 let nativeEventEmitter = null;
 if (PlatformUtils.isAndroid()) {
   nativeEventEmitter = new fn(17).NativeEventEmitter(NativeAppLifecycleModuleDefault);

@@ -1,7 +1,7 @@
 // === Module 16595: BountiesPosterSpotIllustration ===
 
 // Module 16595 (BountiesPosterSpotIllustration)
-import assetHelpers from "assetHelpers" /* 7261 */;
+import assetHelpers from "assetHelpers" /* 7262 */;
 import _modDef16596 from "module_16596" /* 16596 */;
 import _modDef16597 from "module_16597" /* 16597 */;
 import _modDef16598 from "module_16598" /* 16598 */;

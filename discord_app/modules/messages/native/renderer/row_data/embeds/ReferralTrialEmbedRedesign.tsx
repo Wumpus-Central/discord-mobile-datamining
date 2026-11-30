@@ -3,20 +3,20 @@
 // Module 14440 (ReferralTrialEmbedRedesign)
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1112 */;
-import MetaQuestUtils from "MetaQuestUtils" /* 1626 */;
-import PremiumUtils from "PremiumUtils" /* 2174 */;
-import HelpdeskUtilsDefault from "HelpdeskUtils" /* 2188 */;
-import createStyles from "createStyles" /* 5043 */;
-import UserUtilsDefault from "UserUtils" /* 5099 */;
+import MetaQuestUtils from "MetaQuestUtils" /* 1627 */;
+import PremiumUtils from "PremiumUtils" /* 2175 */;
+import HelpdeskUtilsDefault from "HelpdeskUtils" /* 2189 */;
+import createStyles from "createStyles" /* 5044 */;
+import UserUtilsDefault from "UserUtils" /* 5100 */;
 import renderer_EmbedUtils from "renderer/EmbedUtils" /* 8822 */;
 import premium_ProductIds from "premium/ProductIds" /* 9114 */;
 import useTrialOffer from "useTrialOffer" /* 9139 */;
 import _modDef9639 from "module_9639" /* 9639 */;
 import ReferralProgramUtils from "ReferralProgramUtils" /* 13924 */;
 import _modDef14441 from "module_14441" /* 14441 */;
-import ChannelStore from "ChannelStore" /* 4892 */;
-import UserStore from "UserStore" /* 1387 */;
-import SubscriptionStore from "SubscriptionStore" /* 2179 */;
+import ChannelStore from "ChannelStore" /* 4893 */;
+import UserStore from "UserStore" /* 1388 */;
+import SubscriptionStore from "SubscriptionStore" /* 2180 */;
 import UserOfferStore from "UserOfferStore" /* 9140 */;
 import IAPStore from "IAPStore" /* 9105 */;
 
@@ -24,7 +24,7 @@ const PremiumUtilsDefault = PremiumUtils;
 
 require = fn;
 const HelpdeskArticles = fn(1071).HelpdeskArticles;
-let closure_9 = fn(1389).PREMIUM_TIER_2_REFERRAL_TRIAL_ID;
+let closure_9 = fn(1390).PREMIUM_TIER_2_REFERRAL_TRIAL_ID;
 const size = fn(2);
 let result = size.fileFinishedImporting("modules/messages/native/renderer/row_data/embeds/ReferralTrialEmbedRedesign.tsx");
 

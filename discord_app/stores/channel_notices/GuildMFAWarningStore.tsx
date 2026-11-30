@@ -3,8 +3,8 @@
 // Module 15256 (GuildMFAWarningStore)
 import initializeDefault from "initialize" /* 504 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
-import GuildChannelStore from "GuildChannelStore" /* 4973 */;
-import UserStore from "UserStore" /* 1387 */;
+import GuildChannelStore from "GuildChannelStore" /* 4974 */;
+import UserStore from "UserStore" /* 1388 */;
 
 function handleUserStoreUpdates() {
   const currentUser = UserStore.getCurrentUser();

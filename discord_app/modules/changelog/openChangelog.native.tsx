@@ -1,10 +1,10 @@
 // === Module 19700: openChangelog ===
 
 // Module 19700 (openChangelog)
-import asyncRequireImpl from "asyncRequireImpl" /* 2120 */;
-import ChangelogConstants from "ChangelogConstants" /* 4945 */;
-import NavigationRouteUtils from "NavigationRouteUtils" /* 5219 */;
-import ModalActionCreatorsDefault from "ModalActionCreators" /* 6130 */;
+import asyncRequireImpl from "asyncRequireImpl" /* 2121 */;
+import ChangelogConstants from "ChangelogConstants" /* 4946 */;
+import NavigationRouteUtils from "NavigationRouteUtils" /* 5220 */;
+import ModalActionCreatorsDefault from "ModalActionCreators" /* 6131 */;
 import size from "module_2" /* 2 */;
 
 const CHANGELOG_MODAL_KEY = ChangelogConstants.CHANGELOG_MODAL_KEY;

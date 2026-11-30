@@ -1,14 +1,14 @@
 // === Module 19795: MessageCodedLinkManager ===
 
 // Module 19795 (MessageCodedLinkManager)
-import findCodedLinksDefault from "findCodedLinks" /* 5761 */;
+import findCodedLinksDefault from "findCodedLinks" /* 5762 */;
 import resolveUserProfileCodedLinkDefault from "resolveUserProfileCodedLink" /* 19803 */;
 import resolveStorefrontCodedLinkDefault from "resolveStorefrontCodedLink" /* 19806 */;
 import setupLoadFromMessageManagerHandlersDefault from "setupLoadFromMessageManagerHandlers" /* 19807 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
-import GuildTemplateStore from "GuildTemplateStore" /* 8247 */;
-import InviteStore from "InviteStore" /* 5762 */;
-import AutomaticLifecycleManager from "AutomaticLifecycleManager" /* 7475 */;
+import GuildTemplateStore from "GuildTemplateStore" /* 8248 */;
+import InviteStore from "InviteStore" /* 5763 */;
+import AutomaticLifecycleManager from "AutomaticLifecycleManager" /* 7476 */;
 
 const require = fn;
 function resolveMessageCodedLinks(content) {

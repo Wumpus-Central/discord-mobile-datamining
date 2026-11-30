@@ -2,7 +2,7 @@
 
 // Module 11418 (maybeShowDiscardChangesAlert)
 import util from "util" /* 1112 */;
-import actions_AlertActionCreatorsDefault from "actions/AlertActionCreators" /* 6047 */;
+import actions_AlertActionCreatorsDefault from "actions/AlertActionCreators" /* 6048 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;
@@ -32,8 +32,8 @@ export default function maybeShowDiscardChangesAlert(onHasEdits) {
     obj2.onCancel = function onCancel() {
       onConfirm(dependencyMap[0]).close();
     };
-    let showResult = onConfirm(6047).show(obj2);
-    const obj = onConfirm(6047);
+    let showResult = onConfirm(6048).show(obj2);
+    const obj = onConfirm(6048);
   } else {
     showResult = onConfirm();
   }

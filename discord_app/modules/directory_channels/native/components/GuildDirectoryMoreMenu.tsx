@@ -3,9 +3,9 @@
 // Module 13269 (GuildDirectoryMoreMenu)
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1112 */;
-import native from "native" /* 1186 */;
-import actions_AlertActionCreatorsDefault from "actions/AlertActionCreators" /* 6047 */;
-import ReportModals from "ReportModals" /* 8192 */;
+import native from "native" /* 1187 */;
+import actions_AlertActionCreatorsDefault from "actions/AlertActionCreators" /* 6048 */;
+import ReportModals from "ReportModals" /* 8193 */;
 import useCanManageGuildDirectoryEntryDefault from "useCanManageGuildDirectoryEntry" /* 13263 */;
 import GuildDirectoryEditDescriptionModalActionCreatorsDefault from "GuildDirectoryEditDescriptionModalActionCreators" /* 13270 */;
 import GuildDirectoryActionCreatorsAll from "GuildDirectoryActionCreators" /* 13272 */;
@@ -35,7 +35,7 @@ export default function GuildDirectoryMoreMenu(entry) {
     let obj2 = { label: null, IconComponent: null, variant: "destructive", action: null };
     let intl2 = entry(1112).intl;
     obj2.label = intl2.string(entry(1112).t.KUxYWH);
-    obj2.IconComponent = entry(5750).TrashIcon;
+    obj2.IconComponent = entry(5751).TrashIcon;
     obj2.action = function handleRemove() {
       const obj2 = { title: null, body: null, onConfirm: null, confirmColor: null, confirmText: null, cancelText: null, onCancel: null, isDismissable: false };
       const intl = util.intl;
@@ -79,8 +79,8 @@ export default function GuildDirectoryMoreMenu(entry) {
           obj.variant = "secondary";
           const intl = entry(1112).intl;
           obj.accessibilityLabel = intl.string(entry(1112).t.PdRCRg);
-          obj.icon = jsx(entry(7745).MoreHorizontalIcon, { size: "sm", color: nativeDefault.colors.WHITE });
-          return jsx(entry(7944).IconButton, { ref: ref.ref });
+          obj.icon = jsx(entry(7746).MoreHorizontalIcon, { size: "sm", color: nativeDefault.colors.WHITE });
+          return jsx(entry(7945).IconButton, { ref: ref.ref });
         }
     };
     tmp9 = jsx(entry(9068).ContextMenu, {
@@ -93,8 +93,8 @@ export default function GuildDirectoryMoreMenu(entry) {
           obj.variant = "secondary";
           const intl = entry(1112).intl;
           obj.accessibilityLabel = intl.string(entry(1112).t.PdRCRg);
-          obj.icon = jsx(entry(7745).MoreHorizontalIcon, { size: "sm", color: nativeDefault.colors.WHITE });
-          return jsx(entry(7944).IconButton, { ref: ref.ref });
+          obj.icon = jsx(entry(7746).MoreHorizontalIcon, { size: "sm", color: nativeDefault.colors.WHITE });
+          return jsx(entry(7945).IconButton, { ref: ref.ref });
         }
     });
   }

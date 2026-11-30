@@ -2,7 +2,7 @@
 
 // Module 16605 (usePurchasedProductsSort)
 import _mod19 from "module_19" /* 19 */;
-import CollectiblesPurchaseStore from "CollectiblesPurchaseStore" /* 6329 */;
+import CollectiblesPurchaseStore from "CollectiblesPurchaseStore" /* 6330 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;

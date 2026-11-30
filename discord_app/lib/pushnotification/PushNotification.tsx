@@ -1,7 +1,7 @@
 // === Module 10279: PushNotification ===
 
 // Module 10279 (PushNotification)
-import PlatformUtils from "PlatformUtils" /* 1379 */;
+import PlatformUtils from "PlatformUtils" /* 1380 */;
 import RNCPushNotificationIOSDefault from "RNCPushNotificationIOS" /* 10280 */;
 import NativePushNotificationMonitorModule from "NativePushNotificationMonitorModule" /* 10281 */;
 import NativeNotificationManagerModuleDefault from "NativeNotificationManagerModule" /* 10282 */;

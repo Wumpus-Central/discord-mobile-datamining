@@ -1,10 +1,10 @@
 // === Module 14463: avatar_decorations/AvatarDecorationUtils ===
 
 // Module 14463 (avatar_decorations/AvatarDecorationUtils)
-import native from "native" /* 1186 */;
-import AvatarDecorationConstants from "AvatarDecorationConstants" /* 1414 */;
-import asyncRequireImpl from "asyncRequireImpl" /* 2120 */;
-import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5257 */;
+import native from "native" /* 1187 */;
+import AvatarDecorationConstants from "AvatarDecorationConstants" /* 1415 */;
+import asyncRequireImpl from "asyncRequireImpl" /* 2121 */;
+import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5258 */;
 import size from "module_2" /* 2 */;
 
 let closure_3 = AvatarDecorationConstants.DECORATION_TO_AVATAR_RATIO;

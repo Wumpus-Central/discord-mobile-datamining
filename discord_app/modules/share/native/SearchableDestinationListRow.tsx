@@ -27,7 +27,7 @@ export default function SearchableDestinationListRow(result) {
       const merged1 = Object.assign(merged);
       obj.user = record;
       const tmp18 = onPressDestination(11358);
-      obj.type = tmp2(8325).getRelationshipType(record.id);
+      obj.type = tmp2(8326).getRelationshipType(record.id);
       obj.onPress = fn;
       return <tmp18 />;
     } else if (tmp2(8948).AutocompleterResultTypes.GROUP_DM === type) {
@@ -39,7 +39,7 @@ export default function SearchableDestinationListRow(result) {
     } else {
       if (tmp2(8948).AutocompleterResultTypes.TEXT_CHANNEL !== type) {
         if (tmp2(8948).AutocompleterResultTypes.VOICE_CHANNEL !== type) {
-          return tmp2(1255).assertNever(type);
+          return tmp2(1256).assertNever(type);
         }
       }
       const obj3 = {};

@@ -1,10 +1,10 @@
 // === Module 19742: StreamFeedbackActionSheet ===
 
 // Module 19742 (StreamFeedbackActionSheet)
-import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1256 */;
-import asyncRequireImpl from "asyncRequireImpl" /* 2120 */;
-import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5257 */;
-import ToastUtils from "ToastUtils" /* 5724 */;
+import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1257 */;
+import asyncRequireImpl from "asyncRequireImpl" /* 2121 */;
+import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5258 */;
+import ToastUtils from "ToastUtils" /* 5725 */;
 import FeedbackUtils from "FeedbackUtils" /* 12180 */;
 import trackStreamProblemDefault from "trackStreamProblem" /* 19625 */;
 import shouldShowLogUploadForCategory from "shouldShowLogUploadForCategory" /* 19744 */;
@@ -22,8 +22,8 @@ const result = size.fileFinishedImporting("components_native/calls/stream/Stream
 export default function StreamFeedbackActionSheet(stream) {
   stream = stream.stream;
   const analyticsData = stream.analyticsData;
-  dependencyMap = stream(8400).useGetStreamApplication(stream);
-  let obj = stream(8400);
+  dependencyMap = stream(8401).useGetStreamApplication(stream);
+  let obj = stream(8401);
   items = [AuthenticationStore];
   const stateFromStores = stream(504).useStateFromStores(items, () => AuthenticationStore.getId() === stream.ownerId);
   const intl = stream(1112).intl;
@@ -34,7 +34,7 @@ export default function StreamFeedbackActionSheet(stream) {
   let stringResult2 = intl3.string(stream(1112).t.CqjnLN);
   let obj3 = { value: stateFromStores ? constants.STREAMING : constants.STREAM_WATCHING, label: null, problemsHeader: null, problemOptions: null, freeformConfig: null };
   const intl4 = tmp(1112).intl;
-  const tmp9 = analyticsData(3143);
+  const tmp9 = analyticsData(3144);
   if (stateFromStores) {
     let TVTIT1 = tmp9["0ZBLiZ"];
     let tmp10 = tmp8;
@@ -58,7 +58,7 @@ export default function StreamFeedbackActionSheet(stream) {
   }
   obj5.ratingBody = stringResult2;
   const intl7 = tmp(1112).intl;
-  obj5.categoriesHeader = intl7.string(tmp10(3143).tq8598);
+  obj5.categoriesHeader = intl7.string(tmp10(3144).tq8598);
   const items1 = [obj3];
   obj5.optionsTree = items1;
   obj5.trackOpen = function trackOpen() {

@@ -3,10 +3,10 @@
 // Module 17737 (MainTabsNavigatorPanel)
 import LoggerDefault from "Logger" /* 3 */;
 import nativeDefault from "native" /* 575 */;
-import RootNavigationRef from "RootNavigationRef" /* 5220 */;
-import ChatInputUtils from "ChatInputUtils" /* 5228 */;
-import transitionToChannel from "transitionToChannel" /* 6126 */;
-import ChannelActionCreatorsDefault from "ChannelActionCreators" /* 7847 */;
+import RootNavigationRef from "RootNavigationRef" /* 5221 */;
+import ChatInputUtils from "ChatInputUtils" /* 5229 */;
+import transitionToChannel from "transitionToChannel" /* 6127 */;
+import ChannelActionCreatorsDefault from "ChannelActionCreators" /* 7848 */;
 import useChannelScreensFromNavigation from "useChannelScreensFromNavigation" /* 17738 */;
 import PanelsNavigationUtils from "PanelsNavigationUtils" /* 17739 */;
 import ChannelScreenAnimatedFrameDefault from "ChannelScreenAnimatedFrame" /* 17744 */;
@@ -20,11 +20,11 @@ get_ActivityIndicator = fn(17);
 ({ View: hasOwnProperty, StyleSheet: closure_6, Pressable: metroImportDefault } = get_ActivityIndicator);
 const Constants = fn(1071);
 ({ ComponentActions: closure_8, ME: closure_9 } = Constants);
-const isStaticChannelRoute = fn(4899).isStaticChannelRoute;
+const isStaticChannelRoute = fn(4900).isStaticChannelRoute;
 const jsxProd = fn(21);
 ({ jsx: closure_11, jsxs: closure_12 } = jsxProd);
 let closure_13 = new LoggerDefault("MainTabsNavigatorPanel");
-const createStyles = fn(5043);
+const createStyles = fn(5044);
 let obj = { container: { flex: 1 }, containerBackground: null, tabsContainer: null };
 const tmp5 = new LoggerDefault("MainTabsNavigatorPanel");
 obj.containerBackground = { backgroundColor: nativeDefault.colors.BACKGROUND_BASE_LOWEST };
@@ -89,8 +89,8 @@ export default noop.memo(function MainTabsNavigatorPanel(showHeaderGradient) {
         obj = obj(17739);
         result = obj.convertPortraitToLandscapeScreens();
       } else {
-        obj(5228).dismissKeyboard();
-        const objResult = obj(5228);
+        obj(5229).dismissKeyboard();
+        const objResult = obj(5229);
         const result1 = PanelsNavigationUtils.convertLandscapeToPortraitScreens();
       }
       closure_4.current = true;

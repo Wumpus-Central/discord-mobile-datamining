@@ -2,18 +2,18 @@
 
 // Module 8823 (transformMessageComponents)
 import DurationsDefault from "Durations" /* 1088 */;
-import URLUtilsDefault from "URLUtils" /* 1380 */;
-import InteractionComponentUtils from "InteractionComponentUtils" /* 6395 */;
-import MediaFormatTesters from "MediaFormatTesters" /* 6403 */;
+import URLUtilsDefault from "URLUtils" /* 1381 */;
+import InteractionComponentUtils from "InteractionComponentUtils" /* 6396 */;
+import MediaFormatTesters from "MediaFormatTesters" /* 6404 */;
 import RowGeneratorTypes from "RowGeneratorTypes" /* 8839 */;
 import RowGeneratorUtilsDefault from "RowGeneratorUtils" /* 8849 */;
 import _objectWithoutProperties from "_objectWithoutProperties" /* 109 */;
-import priv from "priv" /* 1455 */;
+import priv from "priv" /* 1456 */;
 
 const util = tmp4(1112);
-const FlagUtils = tmp4(1405);
-const MediaTypes = tmp4(6402);
-const AgeVerificationUtils = tmp4(6825);
+const FlagUtils = tmp4(1406);
+const MediaTypes = tmp4(6403);
+const AgeVerificationUtils = tmp4(6826);
 const ExplicitMediaUtils = tmp4(8838);
 const sanitizeMediaDimension = tmp4(8850);
 require = fn;
@@ -553,7 +553,7 @@ function transformUnfurledMediaItem(media, shouldShowMedia) {
 }
 let closure_3 = ["checkpointData"];
 const processColor = fn(17).processColor;
-const CheckpointVersions = fn(6396).CheckpointVersions;
+const CheckpointVersions = fn(6397).CheckpointVersions;
 let closure_7 = fn(8824).TEXT_DISPLAY_COMPONENT_MARKDOWN_RENDER_OPTIONS;
 let obj = { max: Infinity, maxAge: null, updateAgeOnGet: true };
 obj.maxAge = 15 * DurationsDefault.Millis.MINUTE;
@@ -567,7 +567,7 @@ export default function transformMessageComponents(message, arr) {
   const merged = Object.assign(message);
   obj3.markdownConfigs = { textDisplayComponent: obj };
   const mapped = arr.map((item) => transformToRowGeneratedComponent(obj3, item));
-  return mapped.filter(obj3(1255).isNotNullish);
+  return mapped.filter(obj3(1256).isNotNullish);
 };
 export function getUnfurledMediaItemType(media) {
   ({ width, height, contentType } = media);

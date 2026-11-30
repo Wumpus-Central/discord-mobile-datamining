@@ -2,21 +2,21 @@
 
 // Module 17437 (UserSettingsDesignSystemTableRow)
 import initialize from "initialize" /* 504 */;
-import native from "native" /* 1186 */;
-import AvatarUtilsDefault from "AvatarUtils" /* 1413 */;
-import useSafeAreaInsetsDefault from "useSafeAreaInsets" /* 1629 */;
-import LinearGradientDefault from "LinearGradient" /* 5598 */;
-import Text_Text from "Text/Text" /* 5634 */;
-import FastImageDefault from "FastImage" /* 5730 */;
-import Stack_Stack from "Stack/Stack" /* 6115 */;
-import TableRowGroup from "TableRowGroup" /* 6140 */;
-import TableRow from "TableRow" /* 6144 */;
-import TableRowIcon from "TableRowIcon" /* 6155 */;
-import TableCheckboxRow from "TableCheckboxRow" /* 7181 */;
-import TableRadioGroup from "TableRadioGroup" /* 7251 */;
-import TableRadioRow from "TableRadioRow" /* 7253 */;
-import TableSwitchRow from "TableSwitchRow" /* 7549 */;
-import RowButton from "RowButton" /* 8090 */;
+import native from "native" /* 1187 */;
+import AvatarUtilsDefault from "AvatarUtils" /* 1414 */;
+import useSafeAreaInsetsDefault from "useSafeAreaInsets" /* 1630 */;
+import LinearGradientDefault from "LinearGradient" /* 5599 */;
+import Text_Text from "Text/Text" /* 5635 */;
+import FastImageDefault from "FastImage" /* 5731 */;
+import Stack_Stack from "Stack/Stack" /* 6116 */;
+import TableRowGroup from "TableRowGroup" /* 6141 */;
+import TableRow from "TableRow" /* 6145 */;
+import TableRowIcon from "TableRowIcon" /* 6156 */;
+import TableCheckboxRow from "TableCheckboxRow" /* 7182 */;
+import TableRadioGroup from "TableRadioGroup" /* 7252 */;
+import TableRadioRow from "TableRadioRow" /* 7254 */;
+import TableSwitchRow from "TableSwitchRow" /* 7550 */;
+import RowButton from "RowButton" /* 8091 */;
 import SettingsIcon from "SettingsIcon" /* 10456 */;
 import _modDef15605 from "module_15605" /* 15605 */;
 import _modDef15606 from "module_15606" /* 15606 */;
@@ -24,8 +24,8 @@ import _modDef15607 from "module_15607" /* 15607 */;
 import _modDef15608 from "module_15608" /* 15608 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
-import SelectedGuildStore from "SelectedGuildStore" /* 5076 */;
-import UserStore from "UserStore" /* 1387 */;
+import SelectedGuildStore from "SelectedGuildStore" /* 5077 */;
+import UserStore from "UserStore" /* 1388 */;
 
 const require = globalThis.__r;
 

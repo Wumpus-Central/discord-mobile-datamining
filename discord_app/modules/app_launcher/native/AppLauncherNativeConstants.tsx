@@ -1,14 +1,14 @@
-// === Module 1500: AppLauncherNativeConstants ===
+// === Module 1501: AppLauncherNativeConstants ===
 
-// Module 1500 (AppLauncherNativeConstants)
+// Module 1501 (AppLauncherNativeConstants)
 import nativeDefault from "native" /* 575 */;
-import useNavigation from "useNavigation" /* 1501 */;
-import _modDef1624 from "module_1624" /* 1624 */;
+import useNavigation from "useNavigation" /* 1502 */;
+import _modDef1625 from "module_1625" /* 1625 */;
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/app_launcher/native/AppLauncherNativeConstants.tsx");
 
-export const APP_LAUNCHER_BUILT_IN_SECTION_ICON = _modDef1624;
+export const APP_LAUNCHER_BUILT_IN_SECTION_ICON = _modDef1625;
 export const AppLauncherRouteName = { HOME: "home", APPLICATION_VIEW: "application_view", COMMAND_VIEW: "command_view", APP_LIST_VIEW: "app_list_view" };
 export function useAppLauncherNavigation() {
   return useNavigation.useNativeStackNavigation();

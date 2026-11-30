@@ -1,12 +1,12 @@
 // === Module 15907: links ===
 
 // Module 15907 (links)
-import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1256 */;
-import PlatformUtils from "PlatformUtils" /* 1379 */;
-import embeddedActivityLocationUtils from "embeddedActivityLocationUtils" /* 4964 */;
-import CrossPlatformNativeUtilsDefault from "CrossPlatformNativeUtils" /* 5049 */;
-import RPCErrorDefault from "RPCError" /* 7644 */;
-import openUserSettings from "openUserSettings" /* 8109 */;
+import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1257 */;
+import PlatformUtils from "PlatformUtils" /* 1380 */;
+import embeddedActivityLocationUtils from "embeddedActivityLocationUtils" /* 4965 */;
+import CrossPlatformNativeUtilsDefault from "CrossPlatformNativeUtils" /* 5050 */;
+import RPCErrorDefault from "RPCError" /* 7645 */;
+import openUserSettings from "openUserSettings" /* 8110 */;
 import createRpcJoiSchemaObjectDefault from "createRpcJoiSchemaObject" /* 10220 */;
 import RPCHelpers from "RPCHelpers" /* 10223 */;
 import validateEmbeddedAppFrame from "validateEmbeddedAppFrame" /* 15874 */;
@@ -17,8 +17,8 @@ import fetchIsLinkTrusted from "fetchIsLinkTrusted" /* 15910 */;
 import openActivityShareLinkModal from "openActivityShareLinkModal" /* 15912 */;
 import getFrameChannelIdDefault from "getFrameChannelId" /* 15915 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
-import EmbeddedActivitiesStore from "EmbeddedActivitiesStore" /* 4891 */;
-import ApplicationStore from "ApplicationStore" /* 2165 */;
+import EmbeddedActivitiesStore from "EmbeddedActivitiesStore" /* 4892 */;
+import ApplicationStore from "ApplicationStore" /* 2166 */;
 
 require = fn;
 function trackExternalLink(application, arg1, arg2) {
@@ -163,7 +163,7 @@ let closure_12 = async function _openExternalLink(arg0, arg1) {
                   return false;
                 },
                 onConfirm() {
-                  closure_1(5718)(href);
+                  closure_1(5719)(href);
                   const str = new URL(href);
                   let tmp5 = "client.vibeyard.tools" === str.hostname;
                   if (tmp5) {
@@ -180,7 +180,7 @@ let closure_12 = async function _openExternalLink(arg0, arg1) {
                   if (application != null) {
                     id = application.id;
                   }
-                  const tmpResult = closure_1(1256);
+                  const tmpResult = closure_1(1257);
                   tmpResult.track(constants.RPC_OPEN_EXTERNAL_LINK_CALLED, { application_id: id, url: str.toString(), opened: true });
                   closure_0({ opened: true });
                   const obj = { application_id: id, url: str.toString(), opened: true };
@@ -202,7 +202,7 @@ let closure_12 = async function _openExternalLink(arg0, arg1) {
                   if (application != null) {
                     id = application.id;
                   }
-                  const obj = closure_1(1256);
+                  const obj = closure_1(1257);
                   obj.track(constants.RPC_OPEN_EXTERNAL_LINK_CALLED, { application_id: id, url: str.toString(), opened: false });
                   closure_0({ opened: false });
                   const obj2 = { application_id: id, url: str.toString(), opened: false };
@@ -226,11 +226,11 @@ let closure_12 = async function _openExternalLink(arg0, arg1) {
     }
   })();
 };
-let Constants = fn(5797);
+let Constants = fn(5798);
 ({ RPC_AUTHENTICATED_SCOPE, RPC_SCOPE_CONFIG, RPC_EMBEDDED_APP_SCOPE } = Constants);
 Constants = fn(1071);
 ({ RPCCommands, RPCErrors: closure_6, UserSettingsSections: metroImportDefault, AnalyticEvents: closure_8 } = Constants);
-Constants = fn(2145);
+Constants = fn(2146);
 const items = [, ];
 ({ AM_HARMONY_PRD_APPLICATION_ID: arr[0], AM_HARMONY_STG_APPLICATION_ID: arr[1] } = Constants);
 const set = new Set(items);
@@ -323,7 +323,7 @@ let obj6 = {
         const tmp10 = new RPCErrorDefault(obj4, "This application cannot access this API");
         throw tmp10;
       }
-      tmpResult = tmp(2151);
+      tmpResult = tmp(2152);
     }
     let obj2 = socket(10223);
   }

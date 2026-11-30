@@ -2,9 +2,9 @@
 
 // Module 12945 (ContentClassificationVisibility)
 import initialize from "initialize" /* 504 */;
-import ContentClassificationToAgeRestriction from "ContentClassificationToAgeRestriction" /* 5673 */;
-import AgeRestrictionStatus from "AgeRestrictionStatus" /* 5675 */;
-import UserStore from "UserStore" /* 1387 */;
+import ContentClassificationToAgeRestriction from "ContentClassificationToAgeRestriction" /* 5674 */;
+import AgeRestrictionStatus from "AgeRestrictionStatus" /* 5676 */;
+import UserStore from "UserStore" /* 1388 */;
 
 require = fn;
 const ContentClassificationVisibility = { DISPLAY: "display", BLOCK_UNDERAGE: "block_underage", BLOCK_CHANNEL_RESTRICTION: "block_channel_restriction" };

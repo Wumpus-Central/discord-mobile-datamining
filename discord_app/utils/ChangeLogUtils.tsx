@@ -1,11 +1,11 @@
 // === Module 14428: ChangeLogUtils ===
 
 // Module 14428 (ChangeLogUtils)
-import _modDef2069 from "module_2069" /* 2069 */;
-import MarkupUtilsDefault from "MarkupUtils" /* 7067 */;
-import MarkupTextRuleDefault from "MarkupTextRule" /* 7079 */;
-import MarkupListRuleDefault from "MarkupListRule" /* 7093 */;
-import MarkupSubtextRuleDefault from "MarkupSubtextRule" /* 7094 */;
+import _modDef2070 from "module_2070" /* 2070 */;
+import MarkupUtilsDefault from "MarkupUtils" /* 7068 */;
+import MarkupTextRuleDefault from "MarkupTextRule" /* 7080 */;
+import MarkupListRuleDefault from "MarkupListRule" /* 7094 */;
+import MarkupSubtextRuleDefault from "MarkupSubtextRule" /* 7095 */;
 
 const require = globalThis.__r;
 
@@ -97,7 +97,7 @@ function defaultRules(arg0) {
         num = 1;
       }
       obj.level = num;
-      obj.content = _modDef2069.parseInline(arg1, formatted, arg2);
+      obj.content = _modDef2070.parseInline(arg1, formatted, arg2);
       return obj;
     };
     if (typeof tmp(14429).customRules.lheading === "function") {
@@ -141,13 +141,13 @@ function defaultRules(arg0) {
     return obj;
   }
 }
-let lheading = _modDef2069.defaultRules.lheading;
-let heading = _modDef2069.defaultRules.heading;
-let link = _modDef2069.defaultRules.link;
-let image = _modDef2069.defaultRules.image;
-let list = _modDef2069.defaultRules.list;
-let blockQuote = _modDef2069.defaultRules.blockQuote;
-let paragraph = _modDef2069.defaultRules.paragraph;
+let lheading = _modDef2070.defaultRules.lheading;
+let heading = _modDef2070.defaultRules.heading;
+let link = _modDef2070.defaultRules.link;
+let image = _modDef2070.defaultRules.image;
+let list = _modDef2070.defaultRules.list;
+let blockQuote = _modDef2070.defaultRules.blockQuote;
+let paragraph = _modDef2070.defaultRules.paragraph;
 const re10 = /\{(.+?)}/;
 const re11 = /^\$(\w+?)\$/;
 const size = fn(2);
@@ -180,7 +180,7 @@ export default {
         num = 1;
       }
       obj.level = num;
-      obj.content = _modDef2069.parseInline(arg1, formatted, arg2);
+      obj.content = _modDef2070.parseInline(arg1, formatted, arg2);
       return obj;
     };
     if (typeof require("utils/ChangeLogUtils").customRules.lheading === "function") {
@@ -198,7 +198,7 @@ export default {
   getMessageRules(arg0) {
     const obj2 = {};
     const merged = Object.assign(defaultRules(arg0));
-    const merged1 = Object.assign(_modDef2069.defaultRules.newline);
+    const merged1 = Object.assign(_modDef2070.defaultRules.newline);
     obj2.newline = {};
     obj2.text = MarkupTextRuleDefault;
     obj2.list = MarkupListRuleDefault;

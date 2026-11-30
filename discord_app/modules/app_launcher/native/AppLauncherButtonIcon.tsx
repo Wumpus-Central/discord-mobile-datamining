@@ -1,8 +1,8 @@
 // === Module 13206: AppLauncherButtonIcon ===
 
 // Module 13206 (AppLauncherButtonIcon)
-import KeyboardTypes from "KeyboardTypes" /* 1627 */;
-import AppsIcon from "AppsIcon" /* 7172 */;
+import KeyboardTypes from "KeyboardTypes" /* 1628 */;
+import AppsIcon from "AppsIcon" /* 7173 */;
 import PlusLargeIcon from "PlusLargeIcon" /* 9632 */;
 import noop from "module_19" /* 19 */;
 

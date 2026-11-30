@@ -2,7 +2,7 @@
 
 // Module 18741 (StopIcon)
 import nativeDefault from "native" /* 575 */;
-import BaseIconImage from "BaseIconImage" /* 5729 */;
+import BaseIconImage from "BaseIconImage" /* 5730 */;
 import _mod18742 from "module_18742" /* 18742 */;
 import noop from "module_19" /* 19 */;
 

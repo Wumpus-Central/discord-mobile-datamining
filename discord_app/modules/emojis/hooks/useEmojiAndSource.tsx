@@ -1,15 +1,15 @@
 // === Module 9764: useEmojiAndSource ===
 
 // Module 9764 (useEmojiAndSource)
-import EmojiTypes from "EmojiTypes" /* 4992 */;
+import EmojiTypes from "EmojiTypes" /* 4993 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
-import GuildStore from "GuildStore" /* 4914 */;
-import EmojiStore from "EmojiStore" /* 6883 */;
+import GuildStore from "GuildStore" /* 4915 */;
+import EmojiStore from "EmojiStore" /* 6884 */;
 
 require = fn;
-const ExpressionSourceRecord = fn(7053);
+const ExpressionSourceRecord = fn(7054);
 ({ ExpressionSourceGuildRecord: metroImportDefault, EmojiSourceDataTypes: closure_8, getEmojiSourceData: closure_9 } = ExpressionSourceRecord);
 const GuildFeatures = fn(1071).GuildFeatures;
 const size = fn(2);

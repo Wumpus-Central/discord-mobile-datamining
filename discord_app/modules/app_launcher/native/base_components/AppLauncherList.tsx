@@ -2,16 +2,16 @@
 
 // Module 13142 (AppLauncherList)
 import util from "util" /* 1112 */;
-import native from "native" /* 1186 */;
-import mergeProps from "mergeProps" /* 5210 */;
-import Search_SearchBar from "Search/SearchBar" /* 7406 */;
+import native from "native" /* 1187 */;
+import mergeProps from "mergeProps" /* 5211 */;
+import Search_SearchBar from "Search/SearchBar" /* 7407 */;
 import _modDef13143 from "module_13143" /* 13143 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
 const View = fn(17).View;
 const jsx = fn(21).jsx;
-const createStyles = fn(5043);
+const createStyles = fn(5044);
 let closure_6 = createStyles.createStyles({ searchBarContainer: { marginBottom: 16 }, emptyState: { backgroundColor: "transparent", justifyContent: "flex-start" }, emptyStateImage: { flex: 0 } });
 const size = fn(2);
 const result = size.fileFinishedImporting("modules/app_launcher/native/base_components/AppLauncherList.tsx");
@@ -20,7 +20,7 @@ export function AppLauncherList(ref) {
   ref = ref.ref;
   const merged = Object.assign(ref, Object.assign({ ref: 0 }));
   let appLauncherFlashListProps;
-  const bottom = appLauncherFlashListProps(1629)().bottom;
+  const bottom = appLauncherFlashListProps(1630)().bottom;
   appLauncherFlashListProps = ref(13073).useAppLauncherFlashListProps();
   items = [appLauncherFlashListProps.scrollerRef, ref];
   const memo = noop.useMemo(() => mergeProps.mergeRefs(appLauncherFlashListProps.scrollerRef, ref), items);

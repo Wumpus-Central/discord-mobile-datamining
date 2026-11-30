@@ -2,7 +2,7 @@
 
 // Module 16832 (useUserRoleSubscriptionRelationship)
 import initialize from "initialize" /* 504 */;
-import SubscriptionRoleStore from "SubscriptionRoleStore" /* 4998 */;
+import SubscriptionRoleStore from "SubscriptionRoleStore" /* 4999 */;
 
 require = fn;
 const constants = fn(16831).UserGuildRoleSubscriptionRelationship;

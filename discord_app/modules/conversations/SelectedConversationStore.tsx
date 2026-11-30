@@ -3,8 +3,8 @@
 // Module 9042 (SelectedConversationStore)
 import initializeDefault from "initialize" /* 504 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
-import ChannelConversationsStore from "ChannelConversationsStore" /* 8303 */;
-import ConversationPreviewStore from "ConversationPreviewStore" /* 8306 */;
+import ChannelConversationsStore from "ChannelConversationsStore" /* 8304 */;
+import ConversationPreviewStore from "ConversationPreviewStore" /* 8307 */;
 
 let c2 = null;
 let closure_3 = 0;

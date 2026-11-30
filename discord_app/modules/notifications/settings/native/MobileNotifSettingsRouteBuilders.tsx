@@ -2,7 +2,7 @@
 
 // Module 17641 (MobileNotifSettingsRouteBuilders)
 import util from "util" /* 1112 */;
-import _modDef3207 from "module_3207" /* 3207 */;
+import _modDef3208 from "module_3208" /* 3208 */;
 import MobileNotifSettings from "MobileNotifSettings" /* 17117 */;
 import size from "module_2" /* 2 */;
 
@@ -11,7 +11,7 @@ const result = size.fileFinishedImporting("modules/notifications/settings/native
 export function buildOverviewCategoriesSection() {
   const obj = { label: null, settings: null };
   const intl = util.intl;
-  obj.label = intl.string(_modDef3207.ZbuMjU);
+  obj.label = intl.string(_modDef3208.ZbuMjU);
   items = [MobileNotifSettings.MobileNotifSettings.NOTIF_CATEGORY_CALLS_MESSAGES, MobileNotifSettings.MobileNotifSettings.NOTIF_CATEGORY_DISCOVERY_HIGHLIGHTS, MobileNotifSettings.MobileNotifSettings.NOTIF_CATEGORY_FRIENDS_ACTIVITY, MobileNotifSettings.MobileNotifSettings.NOTIF_CATEGORY_SERVERS];
   obj.settings = items;
   return obj;

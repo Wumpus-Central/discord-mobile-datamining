@@ -1,15 +1,15 @@
-// === Module 7395: SceneLoadingIndicator ===
+// === Module 7396: SceneLoadingIndicator ===
 
-// Module 7395 (SceneLoadingIndicator)
-import NavScrim from "NavScrim" /* 5617 */;
-import ActivityIndicator_ActivityIndicator from "ActivityIndicator/ActivityIndicator" /* 7047 */;
+// Module 7396 (SceneLoadingIndicator)
+import NavScrim from "NavScrim" /* 5618 */;
+import ActivityIndicator_ActivityIndicator from "ActivityIndicator/ActivityIndicator" /* 7048 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
 const View = fn(17).View;
 const jsxProd = fn(21);
 ({ jsx: c3, jsxs: closure_4 } = jsxProd);
-const createStyles = fn(5043);
+const createStyles = fn(5044);
 let closure_5 = createStyles.createStyles({ loadingContainer: { flex: 1, paddingTop: 40 } });
 const size = fn(2);
 const result = size.fileFinishedImporting("design/components/Navigator/native/SceneLoadingIndicator.native.tsx");

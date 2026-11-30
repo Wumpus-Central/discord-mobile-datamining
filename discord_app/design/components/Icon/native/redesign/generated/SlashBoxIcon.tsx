@@ -2,7 +2,7 @@
 
 // Module 12152 (SlashBoxIcon)
 import nativeDefault from "native" /* 575 */;
-import BaseIconImage from "BaseIconImage" /* 5729 */;
+import BaseIconImage from "BaseIconImage" /* 5730 */;
 import _mod12153 from "module_12153" /* 12153 */;
 import noop from "module_19" /* 19 */;
 

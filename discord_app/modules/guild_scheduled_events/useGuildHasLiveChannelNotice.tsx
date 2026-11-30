@@ -1,18 +1,18 @@
 // === Module 17921: useGuildHasLiveChannelNotice ===
 
 // Module 17921 (useGuildHasLiveChannelNotice)
-import StageChannelParticipants from "StageChannelParticipants" /* 6855 */;
+import StageChannelParticipants from "StageChannelParticipants" /* 6856 */;
 import noop from "module_19" /* 19 */;
-import StageChannelParticipantStore from "StageChannelParticipantStore" /* 6812 */;
-import StageInstanceStore from "StageInstanceStore" /* 4897 */;
-import ApplicationStreamingStore from "ApplicationStreamingStore" /* 6813 */;
-import ChannelStore from "ChannelStore" /* 4892 */;
-import PermissionStore from "PermissionStore" /* 4975 */;
-import SortedVoiceStateStore from "SortedVoiceStateStore" /* 5854 */;
+import StageChannelParticipantStore from "StageChannelParticipantStore" /* 6813 */;
+import StageInstanceStore from "StageInstanceStore" /* 4898 */;
+import ApplicationStreamingStore from "ApplicationStreamingStore" /* 6814 */;
+import ChannelStore from "ChannelStore" /* 4893 */;
+import PermissionStore from "PermissionStore" /* 4976 */;
+import SortedVoiceStateStore from "SortedVoiceStateStore" /* 5855 */;
 import LiveChannelNoticesStore from "LiveChannelNoticesStore" /* 17922 */;
 
 require = fn;
-let closure_11 = fn(4898).GuildScheduledEventEntityTypes;
+let closure_11 = fn(4899).GuildScheduledEventEntityTypes;
 const Permissions = fn(1082).Permissions;
 const size = fn(2);
 const result = size.fileFinishedImporting("modules/guild_scheduled_events/useGuildHasLiveChannelNotice.tsx");

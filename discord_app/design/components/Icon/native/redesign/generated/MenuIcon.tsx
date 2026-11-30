@@ -2,7 +2,7 @@
 
 // Module 17549 (MenuIcon)
 import nativeDefault from "native" /* 575 */;
-import BaseIconImage from "BaseIconImage" /* 5729 */;
+import BaseIconImage from "BaseIconImage" /* 5730 */;
 import _mod17550 from "module_17550" /* 17550 */;
 import noop from "module_19" /* 19 */;
 

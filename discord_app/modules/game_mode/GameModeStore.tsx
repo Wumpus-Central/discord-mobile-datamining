@@ -1,10 +1,10 @@
-// === Module 5045: GameModeStore ===
+// === Module 5046: GameModeStore ===
 
-// Module 5045 (GameModeStore)
+// Module 5046 (GameModeStore)
 import initializeDefault from "initialize" /* 504 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
-import ApexExperimentStore from "ApexExperimentStore" /* 1246 */;
-import RunningGameStore from "RunningGameStore" /* 2140 */;
+import ApexExperimentStore from "ApexExperimentStore" /* 1247 */;
+import RunningGameStore from "RunningGameStore" /* 2141 */;
 
 const require = fn;
 function syncRunningGame() {
@@ -32,7 +32,7 @@ function syncExperimentAssignment() {
   }
   return false;
 }
-const DefaultGameModeSettings = fn(5046).DefaultGameModeSettings;
+const DefaultGameModeSettings = fn(5047).DefaultGameModeSettings;
 let obj = {};
 let merged = Object.assign(DefaultGameModeSettings);
 let c6 = false;

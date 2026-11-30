@@ -1,14 +1,14 @@
 // === Module 14424: PollResultSystemMessage ===
 
 // Module 14424 (PollResultSystemMessage)
-import EmojiConstants from "EmojiConstants" /* 1390 */;
+import EmojiConstants from "EmojiConstants" /* 1391 */;
 import useAuthorWithProcessedColor from "useAuthorWithProcessedColor" /* 12010 */;
 import PollTextUtils from "PollTextUtils" /* 12239 */;
 import parsePollResultSystemMessageEmbedDefault from "parsePollResultSystemMessageEmbed" /* 14432 */;
 import size from "module_2" /* 2 */;
 
-const AvatarUtilsDefault = getEmojiURL(1413);
-const UnicodeEmojisDefault = getEmojiURL(4989);
+const AvatarUtilsDefault = getEmojiURL(1414);
+const UnicodeEmojisDefault = getEmojiURL(4990);
 const formatUsernameOnClickDefault = getEmojiURL(14380);
 const createCommonMessageDefault = getEmojiURL(14381);
 const EMOJI_URL_BASE_SIZE = EmojiConstants.EMOJI_URL_BASE_SIZE;

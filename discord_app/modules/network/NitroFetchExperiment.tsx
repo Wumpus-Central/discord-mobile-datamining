@@ -1,7 +1,7 @@
 // === Module 8969: NitroFetchExperiment ===
 
 // Module 8969 (NitroFetchExperiment)
-import ApexExperiment2 from "ApexExperiment" /* 1451 */;
+import ApexExperiment2 from "ApexExperiment" /* 1452 */;
 import _mod8970 from "module_8970" /* 8970 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
 
@@ -21,7 +21,7 @@ function synchronizeNetworkLayer() {
   }
 }
 const obj = { networkLayer: "react_native", messagePrefetchEnabled: false };
-const ApexExperiment = fn(1451);
+const ApexExperiment = fn(1452);
 let closure_4 = ApexExperiment.createApexExperiment({ name: "2026-10-android-nitro-fetch", kind: "user", defaultConfig: obj, variations: { 0: obj, 1: { networkLayer: "nitro_fetch", messagePrefetchEnabled: false }, 2: { networkLayer: "nitro_fetch", messagePrefetchEnabled: true } } });
 const XMLHttpRequest = global.XMLHttpRequest;
 let c6 = false;

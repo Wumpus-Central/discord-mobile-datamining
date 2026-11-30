@@ -1,7 +1,7 @@
 // === Module 20448: AccountLinkManagerNative ===
 
 // Module 20448 (AccountLinkManagerNative)
-import BrowserManager from "BrowserManager" /* 5754 */;
+import BrowserManager from "BrowserManager" /* 5755 */;
 import AccountLinkManager2 from "AccountLinkManager" /* 19333 */;
 import size from "module_2" /* 2 */;
 

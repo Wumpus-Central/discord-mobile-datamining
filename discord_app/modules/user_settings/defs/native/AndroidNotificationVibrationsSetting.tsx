@@ -2,8 +2,8 @@
 
 // Module 17132 (AndroidNotificationVibrationsSetting)
 import util from "util" /* 1112 */;
-import PlatformUtils from "PlatformUtils" /* 1379 */;
-import _modDef3207 from "module_3207" /* 3207 */;
+import PlatformUtils from "PlatformUtils" /* 1380 */;
+import _modDef3208 from "module_3208" /* 3208 */;
 import SettingsConstants from "SettingsConstants" /* 9556 */;
 import SettingsNotificationUtils from "SettingsNotificationUtils" /* 17113 */;
 import MobileNotifSettings from "MobileNotifSettings" /* 17117 */;
@@ -52,7 +52,7 @@ const obj3 = {};
 const merged1 = Object.assign(obj);
 obj3.useTitle = function useTitle() {
   const intl = util.intl;
-  return intl.string(_modDef3207.KHzigZ);
+  return intl.string(_modDef3208.KHzigZ);
 };
 obj3.parent = MobileNotifSettings.MobileNotifSettings.NOTIFICATIONS_REDESIGN;
 obj3.usePredicate = function usePredicate() {

@@ -2,8 +2,8 @@
 
 // Module 13207 (ChatInputActionButtonGiftOrThread)
 import nativeDefault from "native" /* 575 */;
-import native from "native" /* 5104 */;
-import useToken from "useToken" /* 5607 */;
+import native from "native" /* 5105 */;
+import useToken from "useToken" /* 5608 */;
 import ChatInputActionButtonDefault from "ChatInputActionButton" /* 13201 */;
 import ChatInputActionButtonTransitionItemDefault from "ChatInputActionButtonTransitionItem" /* 13208 */;
 import ChatInputActionButtonGiftDefault from "ChatInputActionButtonGift" /* 13210 */;
@@ -44,7 +44,7 @@ function getChatInputActionButtonGiftAndThreadKey(shouldShowThread) {
 const View = fn(17).View;
 const ChatInputActionType = fn(12969).ChatInputActionType;
 const jsx = fn(21).jsx;
-const createStyles = fn(5043);
+const createStyles = fn(5044);
 let closure_7 = createStyles.createStyles((height, arg1) => {
   const obj = { container: null };
   const size = { width: height + 2 * arg1, height };

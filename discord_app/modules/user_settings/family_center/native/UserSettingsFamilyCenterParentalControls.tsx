@@ -3,18 +3,18 @@
 // Module 16448 (UserSettingsFamilyCenterParentalControls)
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1112 */;
-import _modDef2847 from "module_2847" /* 2847 */;
-import FamilyCenterActionCreatorsDefault from "FamilyCenterActionCreators" /* 8215 */;
+import _modDef2848 from "module_2848" /* 2848 */;
+import FamilyCenterActionCreatorsDefault from "FamilyCenterActionCreators" /* 8216 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
 get_ActivityIndicator = fn(17);
 ({ View: closure_4, ScrollView: hasOwnProperty } = get_ActivityIndicator);
 const UserSettingsSections = fn(1071).UserSettingsSections;
-const FamilyCenterSubPages = fn(8214).FamilyCenterSubPages;
+const FamilyCenterSubPages = fn(8215).FamilyCenterSubPages;
 const jsxProd = fn(21);
 ({ jsx: closure_8, jsxs: closure_9 } = jsxProd);
-const createStyles = fn(5043);
+const createStyles = fn(5044);
 let obj2 = { container: { display: "flex", flex: 1 }, segmentedControlContainer: { paddingTop: nativeDefault.space.PX_16, paddingHorizontal: nativeDefault.space.PX_16 }, content: null };
 let obj3 = { paddingTop: nativeDefault.space.PX_16, paddingHorizontal: nativeDefault.space.PX_16 };
 obj2.content = { paddingBottom: nativeDefault.space.PX_16 };
@@ -24,18 +24,18 @@ const result = size.fileFinishedImporting("modules/user_settings/family_center/n
 
 export default function FamilyCenterParentalControlsSettings() {
   let tmp = closure_10();
-  stackNavigation = stackNavigation(1501).useStackNavigation();
-  let obj = stackNavigation(1501);
-  const analyticsLocations = selectedSubPage(6379)(selectedSubPage(6380).FAMILY_CENTER).analyticsLocations;
-  const tmp7 = selectedSubPage(8487)();
+  stackNavigation = stackNavigation(1502).useStackNavigation();
+  let obj = stackNavigation(1502);
+  const analyticsLocations = selectedSubPage(6380)(selectedSubPage(6381).FAMILY_CENTER).analyticsLocations;
+  const tmp7 = selectedSubPage(8488)();
   const width = tmp7.width;
   let num = 0;
   ({ ref, onLayout } = tmp7);
   if (undefined !== width) {
     num = width;
   }
-  const tmp6 = selectedSubPage(6379);
-  const settingNavigationRoute = stackNavigation(7350).useSettingNavigationRoute();
+  const tmp6 = selectedSubPage(6380);
+  const settingNavigationRoute = stackNavigation(7351).useSettingNavigationRoute();
   const params = settingNavigationRoute.params;
   selectedSubPage = undefined;
   if (params != null) {
@@ -50,7 +50,7 @@ export default function FamilyCenterParentalControlsSettings() {
     autoOpenCreate = params2.autoOpenCreate;
   }
   dependencyMap = tmp12;
-  const tmp2Result = stackNavigation(7350);
+  const tmp2Result = stackNavigation(7351);
   const selectedTeenUser = stackNavigation(16408).useSelectedTeenUser();
   let id;
   if (selectedTeenUser != null) {
@@ -81,7 +81,7 @@ export default function FamilyCenterParentalControlsSettings() {
       if (null != id) {
         let obj = { title: null, headerRight: null };
         let intl = util.intl;
-        obj.title = intl.string(_modDef2847["1Op+NP"]);
+        obj.title = intl.string(_modDef2848["1Op+NP"]);
         let fn;
         if (!closure_4) {
           fn = (arg0) => {
@@ -99,7 +99,7 @@ export default function FamilyCenterParentalControlsSettings() {
         stackNavigation.setOptions(obj);
       }
     }
-    stackNavigation.setOptions({ title: "t", headerRight: "formatToPlainString" });
+    stackNavigation.setOptions({ title: "find", headerRight: "AnalyticEvents" });
   }, items1);
   const obj2 = { label: null, id: null, page: null };
   let intl = tmp2(1112).intl;
@@ -114,7 +114,7 @@ export default function FamilyCenterParentalControlsSettings() {
   obj3.page = closure_8(selectedSubPage(16450), {});
   items2[1] = obj3;
   const tmp2Result3 = stackNavigation(16408);
-  const tmp2Result4 = stackNavigation(8617);
+  const tmp2Result4 = stackNavigation(8618);
   const segmentedControlState = tmp2Result4.useSegmentedControlState({
     items: items2,
     onPageChange(arg0) {
@@ -129,7 +129,7 @@ export default function FamilyCenterParentalControlsSettings() {
     const obj7 = { bottom: true, style: tmp.content, children: null };
     const obj8 = { readOnly: tmp15 };
     obj7.children = closure_8(tmp5(16451), obj8);
-    obj6.children = closure_8(tmp2(7480).SafeAreaPaddingView, obj7);
+    obj6.children = closure_8(tmp2(7481).SafeAreaPaddingView, obj7);
     obj5.children = closure_8(ref, obj6);
     let obj9 = obj5;
   } else {
@@ -137,18 +137,18 @@ export default function FamilyCenterParentalControlsSettings() {
     const obj10 = { style: tmp.container, ref, onLayout, children: null };
     const obj11 = { style: tmp.segmentedControlContainer, children: null };
     const obj12 = { state: segmentedControlState };
-    obj11.children = closure_8(tmp2(8618).SegmentedControl, obj12);
+    obj11.children = closure_8(tmp2(8619).SegmentedControl, obj12);
     const items3 = [closure_8(closure_4, obj11), ];
     const obj13 = { style: tmp.container, children: null };
     const obj14 = { children: null };
     const obj15 = { bottom: true, style: tmp.content, children: null };
     const obj16 = { state: segmentedControlState };
     obj15.children = closure_8(tmp2(13623).SegmentedControlPages, obj16);
-    obj14.children = closure_8(tmp2(7480).SafeAreaPaddingView, obj15);
+    obj14.children = closure_8(tmp2(7481).SafeAreaPaddingView, obj15);
     obj13.children = closure_8(ref, obj14);
     items3[1] = closure_8(closure_4, obj13);
     obj10.children = items3;
     obj9.children = closure_9(closure_4, obj10);
   }
-  return closure_8(stackNavigation(6379).AnalyticsLocationProvider, obj9);
+  return closure_8(stackNavigation(6380).AnalyticsLocationProvider, obj9);
 };

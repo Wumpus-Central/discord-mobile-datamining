@@ -1,11 +1,11 @@
 // === Module 18159: useGuildsBarCreatePendingFolderNode ===
 
 // Module 18159 (useGuildsBarCreatePendingFolderNode)
-import GuildJoinRequestActionCreatorsDefault from "GuildJoinRequestActionCreators" /* 7005 */;
+import GuildJoinRequestActionCreatorsDefault from "GuildJoinRequestActionCreators" /* 7006 */;
 import usePendingFolderGuildIdsDefault from "usePendingFolderGuildIds" /* 12379 */;
 import noop from "module_19" /* 19 */;
-import UserGuildJoinRequestStore from "UserGuildJoinRequestStore" /* 5077 */;
-import ExpandedGuildFolderStore from "ExpandedGuildFolderStore" /* 6165 */;
+import UserGuildJoinRequestStore from "UserGuildJoinRequestStore" /* 5078 */;
+import ExpandedGuildFolderStore from "ExpandedGuildFolderStore" /* 6166 */;
 
 const require = fn;
 const size = fn(2);
@@ -30,10 +30,10 @@ export default function useGuildsBarCreatePendingFolderNode() {
     obj3.folderName = intl.string(tmp2(1112).t["scsU+l"]);
     obj3.expanded = stateFromStores1;
     obj3.guildIds = arr2;
-    const folderNode = tmp2(6169).createFolderNode(obj3);
+    const folderNode = tmp2(6170).createFolderNode(obj3);
     for (const item10054 of arr2) {
       let children = folderNode.children;
-      let obj5 = stateFromStores(6169);
+      let obj5 = stateFromStores(6170);
       let arr = children.push(obj5.createGuildNode(item10054, folderNode.id));
       continue;
     }

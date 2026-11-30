@@ -1,7 +1,7 @@
 // === Module 17261: GameCommunityConfig ===
 
 // Module 17261 (GameCommunityConfig)
-import GlobalUtils from "GlobalUtils" /* 1255 */;
+import GlobalUtils from "GlobalUtils" /* 1256 */;
 import LocalAppDetectionTypes from "LocalAppDetectionTypes" /* 15213 */;
 import size from "module_2" /* 2 */;
 

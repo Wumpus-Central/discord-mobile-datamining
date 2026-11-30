@@ -1,8 +1,8 @@
 // === Module 11276: useTrackPdpClick ===
 
 // Module 11276 (useTrackPdpClick)
-import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1256 */;
-import CollectiblesUtils from "CollectiblesUtils" /* 6323 */;
+import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1257 */;
+import CollectiblesUtils from "CollectiblesUtils" /* 6324 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;

@@ -2,7 +2,7 @@
 
 // Module 10403 (VoiceXIcon)
 import nativeDefault from "native" /* 575 */;
-import BaseIconImage from "BaseIconImage" /* 5729 */;
+import BaseIconImage from "BaseIconImage" /* 5730 */;
 import _mod10404 from "module_10404" /* 10404 */;
 import noop from "module_19" /* 19 */;
 

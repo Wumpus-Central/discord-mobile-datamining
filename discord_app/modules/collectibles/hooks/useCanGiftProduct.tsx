@@ -1,11 +1,11 @@
 // === Module 11635: useCanGiftProduct ===
 
 // Module 11635 (useCanGiftProduct)
-import CollectiblesItemType from "CollectiblesItemType" /* 2113 */;
-import PremiumUtilsDefault from "PremiumUtils" /* 2174 */;
-import BillingPlatformUtils from "BillingPlatformUtils" /* 2186 */;
-import CollectiblesProductUtils from "CollectiblesProductUtils" /* 6322 */;
-import CollectiblesUtils from "CollectiblesUtils" /* 6323 */;
+import CollectiblesItemType from "CollectiblesItemType" /* 2114 */;
+import PremiumUtilsDefault from "PremiumUtils" /* 2175 */;
+import BillingPlatformUtils from "BillingPlatformUtils" /* 2187 */;
+import CollectiblesProductUtils from "CollectiblesProductUtils" /* 6323 */;
+import CollectiblesUtils from "CollectiblesUtils" /* 6324 */;
 import useCurrentUser from "useCurrentUser" /* 9416 */;
 import size from "module_2" /* 2 */;
 

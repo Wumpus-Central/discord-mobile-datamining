@@ -4,20 +4,20 @@
 import LoggerDefault from "Logger" /* 3 */;
 import _modDef38 from "module_38" /* 38 */;
 import util from "util" /* 1112 */;
-import GlobalUtils from "GlobalUtils" /* 1255 */;
-import Timers from "Timers" /* 4887 */;
-import AudioActionCreatorsDefault from "AudioActionCreators" /* 5996 */;
+import GlobalUtils from "GlobalUtils" /* 1256 */;
+import Timers from "Timers" /* 4888 */;
+import AudioActionCreatorsDefault from "AudioActionCreators" /* 5997 */;
 import GameConsoleActionCreators from "GameConsoleActionCreators" /* 10513 */;
 import GameConsoleAlertUtilsDefault from "GameConsoleAlertUtils" /* 10517 */;
 import _modDef19758 from "module_19758" /* 19758 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
-import MediaEngineStore from "MediaEngineStore" /* 2132 */;
-import RTCConnectionStore from "RTCConnectionStore" /* 5851 */;
-import SessionsStore from "SessionsStore" /* 5853 */;
-import VoiceStateStore from "VoiceStateStore" /* 5691 */;
-import GameConsoleStore from "GameConsoleStore" /* 5852 */;
-import AutomaticLifecycleManager from "AutomaticLifecycleManager" /* 7475 */;
+import MediaEngineStore from "MediaEngineStore" /* 2133 */;
+import RTCConnectionStore from "RTCConnectionStore" /* 5852 */;
+import SessionsStore from "SessionsStore" /* 5854 */;
+import VoiceStateStore from "VoiceStateStore" /* 5692 */;
+import GameConsoleStore from "GameConsoleStore" /* 5853 */;
+import AutomaticLifecycleManager from "AutomaticLifecycleManager" /* 7476 */;
 
 require = fn;
 function syncLocalState() {
@@ -92,9 +92,9 @@ let closure_15 = async function _syncLocalState(arg0) {
     }
   })();
 };
-const GameConsoleConstants = fn(7767);
+const GameConsoleConstants = fn(7768);
 ({ GAME_CONSOLE_SESSIONS: closure_10, USER_ACTION_REQUIRED_ERROR_CODES: closure_11 } = GameConsoleConstants);
-const MediaEngineContextTypes = fn(5855).MediaEngineContextTypes;
+const MediaEngineContextTypes = fn(5856).MediaEngineContextTypes;
 let closure_13 = new LoggerDefault("GameConsoleManager");
 const prototype = function GameConsoleManager() {
   const applyArgumentsResult = HermesBuiltin.applyArguments(new.target, new.target);
@@ -232,7 +232,7 @@ const prototype = function GameConsoleManager() {
       obj3.title = intl.string(closure_1_0(1112).t.wGMxr3);
       const intl2 = closure_1_0(1112).intl;
       obj3.body = intl2.string(closure_1_0(1112).t.i5k8b5);
-      closure_1_1(6046).show(obj3);
+      closure_1_1(6047).show(obj3);
     });
   };
   applyArgumentsResult.handleConsoleCommandUpdate = function handleConsoleCommandUpdate(arg0) {

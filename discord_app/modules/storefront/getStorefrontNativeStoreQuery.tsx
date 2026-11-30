@@ -2,7 +2,7 @@
 
 // Module 11612 (getStorefrontNativeStoreQuery)
 import initialize from "initialize" /* 504 */;
-import PlatformUtils from "PlatformUtils" /* 1379 */;
+import PlatformUtils from "PlatformUtils" /* 1380 */;
 import StorefrontProductStore from "StorefrontProductStore" /* 11611 */;
 
 require = fn;

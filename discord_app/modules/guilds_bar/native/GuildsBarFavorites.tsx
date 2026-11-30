@@ -11,7 +11,7 @@ import useGuildsBarBottomRightBadgeDefault from "useGuildsBarBottomRightBadge" /
 import useFavoritesGuildUnreadsDefault from "useFavoritesGuildUnreads" /* 18115 */;
 import HomeDrawerFavoritesRow from "HomeDrawerFavoritesRow" /* 18116 */;
 import noop from "module_19" /* 19 */;
-import FavoriteStore from "FavoriteStore" /* 4895 */;
+import FavoriteStore from "FavoriteStore" /* 4896 */;
 
 const GuildsBarAnimatedItemWrapperDefault = GuildsBarAnimatedItemWrapper;
 

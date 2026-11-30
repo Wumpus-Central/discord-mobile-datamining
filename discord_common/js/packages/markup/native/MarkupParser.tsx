@@ -1,8 +1,8 @@
-// === Module 7069: MarkupParser ===
+// === Module 7070: MarkupParser ===
 
-// Module 7069 (MarkupParser)
-import _modDef2069 from "module_2069" /* 2069 */;
-import MarkupASTUtils from "MarkupASTUtils" /* 7070 */;
+// Module 7070 (MarkupParser)
+import _modDef2070 from "module_2070" /* 2070 */;
+import MarkupASTUtils from "MarkupASTUtils" /* 7071 */;
 import size from "module_2" /* 2 */;
 
 function saferParse(fn, arg1, inline, arg3, arg4) {
@@ -37,7 +37,7 @@ let result = size.fileFinishedImporting("../discord_common/js/packages/markup/na
 
 export default {
   astParserFor(importDefaultResultResult) {
-    closure_0 = _modDef2069.parserFor(importDefaultResultResult);
+    closure_0 = _modDef2070.parserFor(importDefaultResultResult);
     return (arg0) => {
       let str = arg0;
       if (arg0 === undefined) {
@@ -65,9 +65,9 @@ export default {
     };
   },
   reactParserFor(rules) {
-    closure_0 = _modDef2069.parserFor(rules);
-    let obj2 = _modDef2069;
-    importDefault = obj2.reactFor(_modDef2069.ruleOutput(rules, "react"));
+    closure_0 = _modDef2070.parserFor(rules);
+    let obj2 = _modDef2070;
+    importDefault = obj2.reactFor(_modDef2070.ruleOutput(rules, "react"));
     return () => {
       let str = arg0;
       if (arg0 === undefined) {

@@ -3,19 +3,19 @@
 // Module 18324 (ItemDetailsActionSheet)
 import initialize from "initialize" /* 504 */;
 import nativeDefault from "native" /* 575 */;
-import native from "native" /* 1186 */;
-import useChannelNameDefault from "useChannelName" /* 5659 */;
-import TableRowGroup from "TableRowGroup" /* 6140 */;
-import TableRow from "TableRow" /* 6144 */;
-import GuildIcon from "GuildIcon" /* 7052 */;
-import useDesignToggleDefault from "useDesignToggle" /* 7193 */;
-import ActionSheet from "ActionSheet" /* 7546 */;
+import native from "native" /* 1187 */;
+import useChannelNameDefault from "useChannelName" /* 5660 */;
+import TableRowGroup from "TableRowGroup" /* 6141 */;
+import TableRow from "TableRow" /* 6145 */;
+import GuildIcon from "GuildIcon" /* 7053 */;
+import useDesignToggleDefault from "useDesignToggle" /* 7194 */;
+import ActionSheet from "ActionSheet" /* 7547 */;
 import ICYMIUtils from "ICYMIUtils" /* 8923 */;
 import ActionSheetIconHeader from "ActionSheetIconHeader" /* 11574 */;
 import ICYMIContentSettingControl from "ICYMIContentSettingControl" /* 18325 */;
 import noop from "module_19" /* 19 */;
-import ChannelStore from "ChannelStore" /* 4892 */;
-import GuildStore from "GuildStore" /* 4914 */;
+import ChannelStore from "ChannelStore" /* 4893 */;
+import GuildStore from "GuildStore" /* 4915 */;
 import ICYMIStore from "ICYMIStore" /* 8914 */;
 
 const GuildIconDefault = GuildIcon;
@@ -24,7 +24,7 @@ require = fn;
 const View = fn(17).View;
 const jsxProd = fn(21);
 ({ jsx: metroImportDefault, Fragment: closure_8, jsxs: closure_9 } = jsxProd);
-const createStyles = fn(5043);
+const createStyles = fn(5044);
 let obj2 = { divider: { height: 1, backgroundColor: nativeDefault.colors.BORDER_SUBTLE } };
 let closure_10 = createStyles.createStyles(obj2);
 const size = fn(2);

@@ -2,7 +2,7 @@
 
 // Module 12147 (sendGameOrganizationInvite)
 import util from "util" /* 1112 */;
-import shared from "shared" /* 5050 */;
+import shared from "shared" /* 5051 */;
 import GameOrganizationInviteSendActionCreatorsDefault from "GameOrganizationInviteSendActionCreators" /* 12148 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 
@@ -117,7 +117,7 @@ let closure_7 = async function _sendGameOrganizationInvite(arg0, arg1, arg2, arg
   })();
 };
 const setSendState = fn(10498).setSendState;
-const InviteSendStates = fn(5776).InviteSendStates;
+const InviteSendStates = fn(5777).InviteSendStates;
 const map = new Map();
 const size = fn(2);
 let result = size.fileFinishedImporting("modules/game_organization_invites/sendGameOrganizationInvite.tsx");

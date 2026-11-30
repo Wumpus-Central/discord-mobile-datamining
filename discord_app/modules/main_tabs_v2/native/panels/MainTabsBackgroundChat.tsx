@@ -1,9 +1,9 @@
 // === Module 17740: MainTabsBackgroundChat ===
 
 // Module 17740 (MainTabsBackgroundChat)
-import Link from "Link" /* 1502 */;
-import useChatLayoutDefault from "useChatLayout" /* 5222 */;
-import Portal from "Portal" /* 5235 */;
+import Link from "Link" /* 1503 */;
+import useChatLayoutDefault from "useChatLayout" /* 5223 */;
+import Portal from "Portal" /* 5236 */;
 import useChannelScreensFromNavigation from "useChannelScreensFromNavigation" /* 17738 */;
 import noop from "module_19" /* 19 */;
 

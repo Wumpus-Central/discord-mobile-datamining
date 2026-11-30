@@ -2,9 +2,9 @@
 
 // Module 13556 (useGuildPowerupExpiringNotificationsConfig)
 import util from "util" /* 1112 */;
-import _modDef2879 from "module_2879" /* 2879 */;
-import _modDef3367 from "module_3367" /* 3367 */;
-import Powerups from "Powerups" /* 8301 */;
+import _modDef2880 from "module_2880" /* 2880 */;
+import _modDef3368 from "module_3368" /* 3368 */;
+import Powerups from "Powerups" /* 8302 */;
 import useGetExpiringGuildPowerupsDefault from "useGetExpiringGuildPowerups" /* 13557 */;
 import useGameServerGetExpiringEntitlementsDefault from "useGameServerGetExpiringEntitlements" /* 13558 */;
 import size from "module_2" /* 2 */;
@@ -18,7 +18,7 @@ export default function useGuildPowerupExpiringNotificationsConfig(arg0) {
     let stringResult;
     if (arr2.length > 0) {
       const intl = util.intl;
-      stringResult = intl.string(_modDef3367["B3OfL/"]);
+      stringResult = intl.string(_modDef3368["B3OfL/"]);
     }
     items = [];
     const arraySpreadResult = HermesBuiltin.arraySpread(arr.map((title) => title.title), 0);
@@ -32,11 +32,11 @@ export default function useGuildPowerupExpiringNotificationsConfig(arg0) {
     const items3 = [];
     if (arr.some((skuId) => skuId.skuId === Powerups.VANITY_URL_POWERUP_SKU_ID)) {
       const intl2 = util.intl;
-      items3.push(intl2.string(_modDef2879.Sfr0Jw));
+      items3.push(intl2.string(_modDef2880.Sfr0Jw));
     }
     if (arr2.length > 0) {
       const intl3 = util.intl;
-      items3.push(intl3.string(_modDef3367.wiungr));
+      items3.push(intl3.string(_modDef3368.wiungr));
     }
     const obj2 = { shouldShow: tmp3, expiringPowerups: arr, expiringPowerupNames: items, warnings: items3 };
     return obj2;

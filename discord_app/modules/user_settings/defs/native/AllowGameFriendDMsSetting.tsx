@@ -2,7 +2,7 @@
 
 // Module 17604 (AllowGameFriendDMsSetting)
 import util from "util" /* 1112 */;
-import UserSettings from "UserSettings" /* 4868 */;
+import UserSettings from "UserSettings" /* 4869 */;
 import SettingsConstants from "SettingsConstants" /* 9556 */;
 import useIsAllowGameFriendDMsSettingVisible from "useIsAllowGameFriendDMsSettingVisible" /* 17605 */;
 import SettingBuilders from "SettingBuilders" /* 11972 */;

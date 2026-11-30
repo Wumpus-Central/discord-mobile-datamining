@@ -2,13 +2,13 @@
 
 // Module 18512 (useCanShareConjureProject)
 import ConjurePublishTypes from "ConjurePublishTypes" /* 11487 */;
-import ConjureProjectStore from "ConjureProjectStore" /* 6934 */;
-import ConjurePublishStatusStore from "ConjurePublishStatusStore" /* 7706 */;
+import ConjureProjectStore from "ConjureProjectStore" /* 6935 */;
+import ConjurePublishStatusStore from "ConjurePublishStatusStore" /* 7707 */;
 
 const require = globalThis.__r;
 
 require = fn;
-const isProjectOwner = fn(6934).isProjectOwner;
+const isProjectOwner = fn(6935).isProjectOwner;
 const size = fn(2);
 const result = size.fileFinishedImporting("modules/conjure/share/useCanShareConjureProject.tsx");
 

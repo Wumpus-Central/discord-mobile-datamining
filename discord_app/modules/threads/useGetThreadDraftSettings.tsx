@@ -2,7 +2,7 @@
 
 // Module 10769 (useGetThreadDraftSettings)
 import SnowflakeUtilsDefault from "SnowflakeUtils" /* 11 */;
-import DraftStore from "DraftStore" /* 8117 */;
+import DraftStore from "DraftStore" /* 8118 */;
 
 const require = globalThis.__r;
 

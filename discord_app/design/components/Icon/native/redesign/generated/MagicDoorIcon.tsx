@@ -2,7 +2,7 @@
 
 // Module 17245 (MagicDoorIcon)
 import nativeDefault from "native" /* 575 */;
-import BaseIconImage from "BaseIconImage" /* 5729 */;
+import BaseIconImage from "BaseIconImage" /* 5730 */;
 import _mod17246 from "module_17246" /* 17246 */;
 import noop from "module_19" /* 19 */;
 

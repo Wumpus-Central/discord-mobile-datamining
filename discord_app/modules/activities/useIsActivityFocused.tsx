@@ -1,9 +1,9 @@
 // === Module 10019: useIsActivityFocused ===
 
 // Module 10019 (useIsActivityFocused)
-import ChannelRTCParticipants from "ChannelRTCParticipants" /* 6942 */;
-import ChannelRTCStore from "ChannelRTCStore" /* 6933 */;
-import EmbeddedActivitiesStore from "EmbeddedActivitiesStore" /* 4891 */;
+import ChannelRTCParticipants from "ChannelRTCParticipants" /* 6943 */;
+import ChannelRTCStore from "ChannelRTCStore" /* 6934 */;
+import EmbeddedActivitiesStore from "EmbeddedActivitiesStore" /* 4892 */;
 
 const require = globalThis.__r;
 

@@ -3,11 +3,11 @@
 // Module 16887 (AppearanceSetting)
 import initialize from "initialize" /* 504 */;
 import util from "util" /* 1112 */;
-import ClientThemesUtils from "ClientThemesUtils" /* 1239 */;
-import _modDef3111 from "module_3111" /* 3111 */;
-import useThemeDefault from "useTheme" /* 5252 */;
+import ClientThemesUtils from "ClientThemesUtils" /* 1240 */;
+import _modDef3112 from "module_3112" /* 3112 */;
+import useThemeDefault from "useTheme" /* 5253 */;
 import useActiveTheme from "useActiveTheme" /* 9016 */;
-import ClientThemesBackgroundStore from "ClientThemesBackgroundStore" /* 5067 */;
+import ClientThemesBackgroundStore from "ClientThemesBackgroundStore" /* 5068 */;
 
 require = fn;
 function useAppearanceSettingTrailing() {
@@ -18,7 +18,7 @@ function useAppearanceSettingTrailing() {
   const activeThemeType = useActiveTheme.useActiveThemeType();
   if (ActiveThemeType.CUSTOM === activeThemeType) {
     const intl2 = util.intl;
-    return intl2.string(_modDef3111.KSBBpC);
+    return intl2.string(_modDef3112.KSBBpC);
   } else if (ActiveThemeType.CLIENT === activeThemeType) {
     let name;
     if (stateFromStores != null) {
@@ -38,7 +38,7 @@ function useAppearanceSettingTrailing() {
     return ActiveThemeType.DEFAULT === activeThemeType ? themeName : undefined;
   }
 }
-const ActiveThemeType = fn(1194).ActiveThemeType;
+const ActiveThemeType = fn(1195).ActiveThemeType;
 const SettingBuilders = fn(11972);
 const route = SettingBuilders.createRoute({
   useTitle() {

@@ -1,12 +1,12 @@
 // === Module 18720: ConjureMentionText ===
 
 // Module 18720 (ConjureMentionText)
-import UserUtils from "UserUtils" /* 5099 */;
+import UserUtils from "UserUtils" /* 5100 */;
 import ConjureFileMentionDefault from "ConjureFileMention" /* 18537 */;
 import conjureMentions from "conjureMentions" /* 18709 */;
 import ConjureSelectedMentionDefault from "ConjureSelectedMention" /* 18716 */;
 import noop from "module_19" /* 19 */;
-import UserStore from "UserStore" /* 1387 */;
+import UserStore from "UserStore" /* 1388 */;
 
 require = fn;
 function ConjureUserMention(userId) {

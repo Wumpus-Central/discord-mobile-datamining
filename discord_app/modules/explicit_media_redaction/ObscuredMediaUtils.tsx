@@ -1,18 +1,18 @@
 // === Module 8812: ObscuredMediaUtils ===
 
 // Module 8812 (ObscuredMediaUtils)
-import preloaded_user_settings from "preloaded_user_settings" /* 1195 */;
-import FlagUtils from "FlagUtils" /* 1405 */;
-import isForwardMessage from "isForwardMessage" /* 5657 */;
-import findComponentMediaDefault from "findComponentMedia" /* 6789 */;
+import preloaded_user_settings from "preloaded_user_settings" /* 1196 */;
+import FlagUtils from "FlagUtils" /* 1406 */;
+import isForwardMessage from "isForwardMessage" /* 5658 */;
+import findComponentMediaDefault from "findComponentMedia" /* 6790 */;
 import HarmTypeConfiguration from "HarmTypeConfiguration" /* 8815 */;
 import ExplicitMediaRedactionModels from "ExplicitMediaRedactionModels" /* 8817 */;
 import _slicedToArray from "module_32" /* 32 */;
-import DevSettingsStore from "DevSettingsStore" /* 5637 */;
-import ChannelStore from "ChannelStore" /* 4892 */;
-import MessageStore from "MessageStore" /* 6391 */;
-import RelationshipStore from "RelationshipStore" /* 4985 */;
-import UserStore from "UserStore" /* 1387 */;
+import DevSettingsStore from "DevSettingsStore" /* 5638 */;
+import ChannelStore from "ChannelStore" /* 4893 */;
+import MessageStore from "MessageStore" /* 6392 */;
+import RelationshipStore from "RelationshipStore" /* 4986 */;
+import UserStore from "UserStore" /* 1388 */;
 import ExplicitMediaStore from "ExplicitMediaStore" /* 8813 */;
 
 const require = globalThis.__r;
@@ -85,7 +85,7 @@ function getEnabledHarmTypesForChannelAndAuthorId(channelId, id) {
             }
             return harmType;
           });
-          NONE = contentHarmTypesToFlags(mapped.filter(tmp12(1255).isNotNullish));
+          NONE = contentHarmTypesToFlags(mapped.filter(tmp12(1256).isNotNullish));
         }
       }
       return NONE;
@@ -517,7 +517,7 @@ function getChannelIdAndAuthorIdFromMessage(message) {
     }
   }
 }
-const FAILOVER_SCAN_VERSION = fn(6788).FAILOVER_SCAN_VERSION;
+const FAILOVER_SCAN_VERSION = fn(6789).FAILOVER_SCAN_VERSION;
 const size = fn(2);
 const result = size.fileFinishedImporting("modules/explicit_media_redaction/ObscuredMediaUtils.tsx");
 function hasUnscannedMedia(message, enabledHarmTypesForMessage) {
@@ -610,7 +610,7 @@ export function getEnabledHarmTypesBitmaskForChannelType(GUILD) {
       }
       return harmType;
     });
-    NONE = contentHarmTypesToFlags(mapped.filter(tmp(1255).isNotNullish));
+    NONE = contentHarmTypesToFlags(mapped.filter(tmp(1256).isNotNullish));
   }
   return NONE;
 }

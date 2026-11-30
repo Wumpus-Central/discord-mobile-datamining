@@ -3,8 +3,8 @@
 // Module 14231 (useSimilarGames)
 import useGameArtwork from "useGameArtwork" /* 8798 */;
 import GameProfileVisibilityUtils from "GameProfileVisibilityUtils" /* 14232 */;
-import GameStore from "GameStore" /* 2141 */;
-import UserStore from "UserStore" /* 1387 */;
+import GameStore from "GameStore" /* 2142 */;
+import UserStore from "UserStore" /* 1388 */;
 
 require = fn;
 fn(14225).SIMILAR_GAMES_BLOCKED_GAME_IDS;

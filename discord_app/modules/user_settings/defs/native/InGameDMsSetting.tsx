@@ -2,8 +2,8 @@
 
 // Module 17606 (InGameDMsSetting)
 import util from "util" /* 1112 */;
-import preloaded_user_settings from "preloaded_user_settings" /* 1195 */;
-import UserSettings from "UserSettings" /* 4868 */;
+import preloaded_user_settings from "preloaded_user_settings" /* 1196 */;
+import UserSettings from "UserSettings" /* 4869 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;

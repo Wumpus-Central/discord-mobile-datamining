@@ -2,8 +2,8 @@
 
 // Module 15927 (StoreListingRecord)
 import GameStoreAsset from "GameStoreAsset" /* 15928 */;
-import Record from "Record" /* 1407 */;
-import UserRecord from "UserRecord" /* 1406 */;
+import Record from "Record" /* 1408 */;
+import UserRecord from "UserRecord" /* 1407 */;
 
 require = fn;
 let StoreListingRecord;

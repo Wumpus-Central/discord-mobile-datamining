@@ -1,15 +1,15 @@
 // === Module 16543: useBountyVideoEndAppStoreOverlay ===
 
 // Module 16543 (useBountyVideoEndAppStoreOverlay)
-import QuestContent from "QuestContent" /* 6876 */;
-import AnalyticsActions from "AnalyticsActions" /* 8383 */;
-import AnalyticsTypes from "AnalyticsTypes" /* 8393 */;
+import QuestContent from "QuestContent" /* 6877 */;
+import AnalyticsActions from "AnalyticsActions" /* 8384 */;
+import AnalyticsTypes from "AnalyticsTypes" /* 8394 */;
 import BountiesMobileQuestBarExperiment2 from "BountiesMobileQuestBarExperiment" /* 9900 */;
 import QuestCustomAppStoreOverlayUtils from "QuestCustomAppStoreOverlayUtils" /* 16544 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
-const QuestsExperimentLocations = fn(6871).QuestsExperimentLocations;
+const QuestsExperimentLocations = fn(6872).QuestsExperimentLocations;
 const jsx = fn(21).jsx;
 const redux = noop.createContext(null);
 const size = fn(2);
@@ -82,8 +82,8 @@ export function useBountyVideoEndAppStoreOverlay(bounty) {
                         },
                     onInstallPress(overlaySurface) {
                           trackingCtx = current(9986);
-                          const result = trackingCtx.trackAppStoreOverlaySurfaceClickedForAdContent({ adContentId: appId.id, adCreativeType: current(6878).AdCreativeType.BOUNTY, trackingCtx, overlaySurface });
-                          const obj2 = { adContentId: appId.id, adCreativeType: current(6878).AdCreativeType.BOUNTY, trackingCtx, overlaySurface };
+                          const result = trackingCtx.trackAppStoreOverlaySurfaceClickedForAdContent({ adContentId: appId.id, adCreativeType: current(6879).AdCreativeType.BOUNTY, trackingCtx, overlaySurface });
+                          const obj2 = { adContentId: appId.id, adCreativeType: current(6879).AdCreativeType.BOUNTY, trackingCtx, overlaySurface };
                           const result1 = current(9933).setAppStoreOverlayOpen({
                             trackOverlayEvent(event, timeSpentMs) {
                               trackingCtx = bounty(sourceQuestContent[9]);
@@ -122,8 +122,8 @@ export function useBountyVideoEndAppStoreOverlay(bounty) {
                         },
                     onInstallPress(overlaySurface) {
                           trackingCtx = current(9986);
-                          const result = trackingCtx.trackAppStoreOverlaySurfaceClickedForAdContent({ adContentId: appId.id, adCreativeType: current(6878).AdCreativeType.BOUNTY, trackingCtx, overlaySurface });
-                          const obj2 = { adContentId: appId.id, adCreativeType: current(6878).AdCreativeType.BOUNTY, trackingCtx, overlaySurface };
+                          const result = trackingCtx.trackAppStoreOverlaySurfaceClickedForAdContent({ adContentId: appId.id, adCreativeType: current(6879).AdCreativeType.BOUNTY, trackingCtx, overlaySurface });
+                          const obj2 = { adContentId: appId.id, adCreativeType: current(6879).AdCreativeType.BOUNTY, trackingCtx, overlaySurface };
                           const result1 = current(9933).setAppStoreOverlayOpen({
                             trackOverlayEvent(event, timeSpentMs) {
                               trackingCtx = bounty(sourceQuestContent[9]);

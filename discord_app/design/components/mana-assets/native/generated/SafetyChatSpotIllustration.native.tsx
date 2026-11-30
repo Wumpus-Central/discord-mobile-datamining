@@ -1,7 +1,7 @@
 // === Module 17375: SafetyChatSpotIllustration ===
 
 // Module 17375 (SafetyChatSpotIllustration)
-import assetHelpers from "assetHelpers" /* 7261 */;
+import assetHelpers from "assetHelpers" /* 7262 */;
 import _modDef17376 from "module_17376" /* 17376 */;
 import _modDef17377 from "module_17377" /* 17377 */;
 import _modDef17378 from "module_17378" /* 17378 */;

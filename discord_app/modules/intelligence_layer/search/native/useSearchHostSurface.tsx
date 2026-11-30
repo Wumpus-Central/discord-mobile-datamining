@@ -2,8 +2,8 @@
 
 // Module 19038 (useSearchHostSurface)
 import nativeDefault from "native" /* 575 */;
-import Link from "Link" /* 1502 */;
-import useToken from "useToken" /* 5607 */;
+import Link from "Link" /* 1503 */;
+import useToken from "useToken" /* 5608 */;
 import SearchNavigatorConstants from "SearchNavigatorConstants" /* 18981 */;
 import size from "module_2" /* 2 */;
 

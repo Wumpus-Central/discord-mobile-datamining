@@ -4,7 +4,7 @@
 import WidgetActionCreatorsDefault from "WidgetActionCreators" /* 14580 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
-import GameStore from "GameStore" /* 2141 */;
+import GameStore from "GameStore" /* 2142 */;
 import WidgetStore from "WidgetStore" /* 14573 */;
 
 const require = globalThis.__r;

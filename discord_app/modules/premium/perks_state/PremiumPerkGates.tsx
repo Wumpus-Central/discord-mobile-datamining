@@ -1,13 +1,13 @@
 // === Module 9823: PremiumPerkGates ===
 
 // Module 9823 (PremiumPerkGates)
-import PerksStateUtils from "PerksStateUtils" /* 1393 */;
-import user2 from "user" /* 1400 */;
-import PremiumTypeUtils from "PremiumTypeUtils" /* 2109 */;
-import FileSizeUtils from "FileSizeUtils" /* 5798 */;
-import NitroFileUploadExperiments from "NitroFileUploadExperiments" /* 8129 */;
+import PerksStateUtils from "PerksStateUtils" /* 1394 */;
+import user2 from "user" /* 1401 */;
+import PremiumTypeUtils from "PremiumTypeUtils" /* 2110 */;
+import FileSizeUtils from "FileSizeUtils" /* 5799 */;
+import NitroFileUploadExperiments from "NitroFileUploadExperiments" /* 8130 */;
 import ProductCatalog from "ProductCatalog" /* 9824 */;
-import PremiumConstants from "PremiumConstants" /* 1389 */;
+import PremiumConstants from "PremiumConstants" /* 1390 */;
 import size from "module_2" /* 2 */;
 
 ({ PremiumTypes: c2, PremiumUserLimits: c3 } = PremiumConstants);

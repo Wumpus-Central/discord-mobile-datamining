@@ -1,8 +1,8 @@
 // === Module 12156: navigateToLastChannel ===
 
 // Module 12156 (navigateToLastChannel)
-import NavigationRouteUtils from "NavigationRouteUtils" /* 5219 */;
-import transitionToChannel from "transitionToChannel" /* 6126 */;
+import NavigationRouteUtils from "NavigationRouteUtils" /* 5220 */;
+import transitionToChannel from "transitionToChannel" /* 6127 */;
 import getNavigatorCurrentRouteDefault from "getNavigatorCurrentRoute" /* 12157 */;
 import size from "module_2" /* 2 */;
 

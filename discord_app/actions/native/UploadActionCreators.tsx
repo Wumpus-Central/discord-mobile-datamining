@@ -2,10 +2,10 @@
 
 // Module 12282 (UploadActionCreators)
 import DispatcherDefault from "Dispatcher" /* 572 */;
-import DraftStore from "DraftStore" /* 8117 */;
+import DraftStore from "DraftStore" /* 8118 */;
 import UploadStore from "UploadStore" /* 11965 */;
 
-const DraftType = fn(8117).DraftType;
+const DraftType = fn(8118).DraftType;
 const size = fn(2);
 const result = size.fileFinishedImporting("actions/native/UploadActionCreators.tsx");
 

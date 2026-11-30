@@ -1,9 +1,9 @@
 // === Module 16865: EmojiIcon ===
 
 // Module 16865 (EmojiIcon)
-import AvatarUtilsDefault from "AvatarUtils" /* 1413 */;
-import FastImageDefault from "FastImage" /* 5730 */;
-import EmojiDefault from "Emoji" /* 7488 */;
+import AvatarUtilsDefault from "AvatarUtils" /* 1414 */;
+import FastImageDefault from "FastImage" /* 5731 */;
+import EmojiDefault from "Emoji" /* 7489 */;
 import _modDef9723 from "module_9723" /* 9723 */;
 import useEmojiByIdOrName from "useEmojiByIdOrName" /* 16866 */;
 import noop from "module_19" /* 19 */;

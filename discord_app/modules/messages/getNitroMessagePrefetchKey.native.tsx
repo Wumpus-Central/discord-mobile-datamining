@@ -1,7 +1,7 @@
 // === Module 8968: getNitroMessagePrefetchKey ===
 
 // Module 8968 (getNitroMessagePrefetchKey)
-import PlatformUtils from "PlatformUtils" /* 1379 */;
+import PlatformUtils from "PlatformUtils" /* 1380 */;
 import NitroFetchExperiment from "NitroFetchExperiment" /* 8969 */;
 import size from "module_2" /* 2 */;
 

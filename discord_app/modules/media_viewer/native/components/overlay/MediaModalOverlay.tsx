@@ -3,10 +3,10 @@
 // Module 14131 (MediaModalOverlay)
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1112 */;
-import PlatformUtils from "PlatformUtils" /* 1379 */;
-import _modDef1654 from "module_1654" /* 1654 */;
-import VisualEffectViewDefault from "VisualEffectView" /* 5611 */;
-import common_SafeAreaView from "common/SafeAreaView" /* 7480 */;
+import PlatformUtils from "PlatformUtils" /* 1380 */;
+import _modDef1655 from "module_1655" /* 1655 */;
+import VisualEffectViewDefault from "VisualEffectView" /* 5612 */;
+import common_SafeAreaView from "common/SafeAreaView" /* 7481 */;
 import useMediaViewerSources from "useMediaViewerSources" /* 8806 */;
 import useVideoControls from "useVideoControls" /* 8808 */;
 import MediaPlayerMuteManager from "MediaPlayerMuteManager" /* 8809 */;
@@ -80,7 +80,7 @@ const StyleSheet = get_ActivityIndicator.StyleSheet;
 const View = get_ActivityIndicator.View;
 const jsxProd = fn(21);
 ({ jsx: metroImportDefault, jsxs: closure_8, Fragment: closure_9 } = jsxProd);
-const createStyles = fn(5043);
+const createStyles = fn(5044);
 let obj = { portraitFooterButtons: null, invisibleFooter: null, overlayIcons: null, overlayButtonIcon: null, overlayButton: null };
 let obj3 = {};
 let merged = Object.assign(StyleSheet.absoluteFillObject);
@@ -171,7 +171,7 @@ let closure_13 = noop.memo(function MediaModalOverlayMemo(arg0) {
   const obj17 = { children: null };
   items3[2] = tmp22Result5;
   obj8.children = items3;
-  items1[1] = React5(_modDef1654.View, obj8);
+  items1[1] = React5(_modDef1655.View, obj8);
   obj17.children = items1;
   return React5(React6, obj17);
 });

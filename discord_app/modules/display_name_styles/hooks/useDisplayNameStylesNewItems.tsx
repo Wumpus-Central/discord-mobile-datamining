@@ -7,7 +7,7 @@ import DisplayNameStylesSeenStore from "DisplayNameStylesSeenStore" /* 16092 */;
 const require = globalThis.__r;
 
 const require = fn;
-const DisplayNameStylesConstants = fn(1396);
+const DisplayNameStylesConstants = fn(1397);
 ({ FLYWHEEL_EFFECTS: closure_4, FLYWHEEL_FONTS: hasOwnProperty } = DisplayNameStylesConstants);
 const size = fn(2);
 let result = size.fileFinishedImporting("modules/display_name_styles/hooks/useDisplayNameStylesNewItems.tsx");

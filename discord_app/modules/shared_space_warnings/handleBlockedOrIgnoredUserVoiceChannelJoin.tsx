@@ -2,8 +2,8 @@
 
 // Module 15231 (handleBlockedOrIgnoredUserVoiceChannelJoin)
 import showVoiceChannelBlockedUserWarning from "showVoiceChannelBlockedUserWarning" /* 15233 */;
-import ChannelStore from "ChannelStore" /* 4892 */;
-import RTCConnectionStore from "RTCConnectionStore" /* 5851 */;
+import ChannelStore from "ChannelStore" /* 4893 */;
+import RTCConnectionStore from "RTCConnectionStore" /* 5852 */;
 
 require = fn;
 let closure_4 = fn(15232).userBlockedWarningInCooldown;

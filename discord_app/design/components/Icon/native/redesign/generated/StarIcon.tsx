@@ -2,7 +2,7 @@
 
 // Module 9769 (StarIcon)
 import nativeDefault from "native" /* 575 */;
-import BaseIconImage from "BaseIconImage" /* 5729 */;
+import BaseIconImage from "BaseIconImage" /* 5730 */;
 import _mod9770 from "module_9770" /* 9770 */;
 import noop from "module_19" /* 19 */;
 

@@ -2,21 +2,21 @@
 
 // Module 10216 (PostMessageTransport)
 import DurationsDefault from "Durations" /* 1088 */;
-import RPCErrorDefault from "RPCError" /* 7644 */;
-import FrameLaunchTimingTypes from "FrameLaunchTimingTypes" /* 7685 */;
-import FrameLaunchTimingManager from "FrameLaunchTimingManager" /* 7687 */;
+import RPCErrorDefault from "RPCError" /* 7645 */;
+import FrameLaunchTimingTypes from "FrameLaunchTimingTypes" /* 7686 */;
+import FrameLaunchTimingManager from "FrameLaunchTimingManager" /* 7688 */;
 import RPCOpcodesDefault from "RPCOpcodes" /* 10217 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import _slicedToArray from "module_32" /* 32 */;
-import EmbeddedActivitiesStore from "EmbeddedActivitiesStore" /* 4891 */;
-import FramesStore from "FramesStore" /* 6936 */;
+import EmbeddedActivitiesStore from "EmbeddedActivitiesStore" /* 4892 */;
+import FramesStore from "FramesStore" /* 6937 */;
 
 require = fn;
-let Constants = fn(5797);
+let Constants = fn(5798);
 ({ MAX_POST_MESSAGE_STRING_LENGTH: metroImportDefault, RPC_EMBEDDED_APP_SCOPE: closure_8 } = Constants);
 Constants = fn(1071);
 ({ AnalyticEvents: closure_9, ComponentActions: closure_10, RPCCloseCodes: closure_11, RPCErrors: closure_12, RPCCommands: map1 } = Constants);
-const asLaunched = fn(6937).asLaunched;
+const asLaunched = fn(6938).asLaunched;
 let closure_15 = 10 * DurationsDefault.Millis.SECOND;
 const map = new Map();
 map1 = new Map();
@@ -60,10 +60,10 @@ class PostMessageTransport extends EventEmitter {
         const item = Array.from(selfEmbeddedActivities.entries()).forEach((item) => {
           [tmp, tmp2] = item;
           const obj2 = { application_id: tmp, channel_id: null, guild_id: null, timeout_ms: null };
-          const obj = closure_1_1(1256);
-          obj2.channel_id = closure_1_0(4964).getEmbeddedActivityLocationChannelId(tmp2.location);
-          const obj3 = closure_1_0(4964);
-          obj2.guild_id = closure_1_0(4964).getEmbeddedActivityLocationGuildId(tmp2.location);
+          const obj = closure_1_1(1257);
+          obj2.channel_id = closure_1_0(4965).getEmbeddedActivityLocationChannelId(tmp2.location);
+          const obj3 = closure_1_0(4965);
+          obj2.guild_id = closure_1_0(4965).getEmbeddedActivityLocationGuildId(tmp2.location);
           obj2.timeout_ms = timeout_ms;
           obj.track(constants.ACTIVITY_HANDSHAKE_TIMED_OUT, obj2);
         });

@@ -5,7 +5,7 @@ import CollectiblesShopManager2 from "CollectiblesShopManager" /* 11613 */;
 import StorefrontCollectionActionCreators from "StorefrontCollectionActionCreators" /* 11616 */;
 import noop from "module_19" /* 19 */;
 import StorefrontCollectionStore from "StorefrontCollectionStore" /* 11282 */;
-import CollectiblesCategoryRecord from "CollectiblesCategoryRecord" /* 6312 */;
+import CollectiblesCategoryRecord from "CollectiblesCategoryRecord" /* 6313 */;
 
 require = fn;
 const size = fn(2);

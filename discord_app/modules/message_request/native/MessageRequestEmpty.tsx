@@ -1,7 +1,7 @@
 // === Module 19254: MessageRequestEmpty ===
 
 // Module 19254 (MessageRequestEmpty)
-import native from "native" /* 1186 */;
+import native from "native" /* 1187 */;
 import Pending from "Pending" /* 19255 */;
 import noop from "module_19" /* 19 */;
 

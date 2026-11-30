@@ -2,7 +2,7 @@
 
 // Module 17243 (BurgerIcon)
 import nativeDefault from "native" /* 575 */;
-import BaseIconImage from "BaseIconImage" /* 5729 */;
+import BaseIconImage from "BaseIconImage" /* 5730 */;
 import _mod17244 from "module_17244" /* 17244 */;
 import noop from "module_19" /* 19 */;
 

@@ -2,12 +2,12 @@
 
 // Module 18908 (ConjurePerfTraceTab)
 import nativeDefault from "native" /* 575 */;
-import v1 from "v1" /* 1269 */;
-import asyncRequireImpl from "asyncRequireImpl" /* 2120 */;
-import Text_Text from "Text/Text" /* 5634 */;
-import ModalActionCreatorsDefault from "ModalActionCreators" /* 6130 */;
-import Card from "Card" /* 6145 */;
-import ConjurePerfTraceLayout from "ConjurePerfTraceLayout" /* 7717 */;
+import v1 from "v1" /* 1270 */;
+import asyncRequireImpl from "asyncRequireImpl" /* 2121 */;
+import Text_Text from "Text/Text" /* 5635 */;
+import ModalActionCreatorsDefault from "ModalActionCreators" /* 6131 */;
+import Card from "Card" /* 6146 */;
+import ConjurePerfTraceLayout from "ConjurePerfTraceLayout" /* 7718 */;
 import FileManagerUtils from "FileManagerUtils" /* 9495 */;
 import ConjurePerfTraceFormat from "ConjurePerfTraceFormat" /* 18911 */;
 import ConjurePerfTraceStats from "ConjurePerfTraceStats" /* 18913 */;
@@ -15,7 +15,7 @@ import ConjurePerfTraceList from "ConjurePerfTraceList" /* 18916 */;
 import _slicedToArray from "module_32" /* 32 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import noop from "module_19" /* 19 */;
-import ConjureDebugStore from "ConjureDebugStore" /* 7694 */;
+import ConjureDebugStore from "ConjureDebugStore" /* 7695 */;
 
 require = fn;
 function PerfTraceRow(arg0) {
@@ -65,7 +65,7 @@ function PerfTraceRow(arg0) {
 const View = fn(17).View;
 const jsxProd = fn(21);
 ({ jsx: closure_8, jsxs: closure_9 } = jsxProd);
-const createStyles = fn(5043);
+const createStyles = fn(5044);
 let obj2 = { list: { paddingHorizontal: nativeDefault.space.PX_16 }, placeholder: null, header: null, tools: null, search: null, rowSlot: null, rowBody: null, rowTop: null, rowName: null };
 let obj3 = { paddingHorizontal: nativeDefault.space.PX_16 };
 obj2.placeholder = { padding: nativeDefault.space.PX_16, gap: nativeDefault.space.PX_8 };

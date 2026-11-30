@@ -1,7 +1,7 @@
 // === Module 16009: DiscordGestureHandlerRootView ===
 
 // Module 16009 (DiscordGestureHandlerRootView)
-import LegacyBaseButton from "LegacyBaseButton" /* 5303 */;
+import LegacyBaseButton from "LegacyBaseButton" /* 5304 */;
 import DiscordGestureHandlerRootViewNativeComponentDefault from "DiscordGestureHandlerRootViewNativeComponent" /* 16010 */;
 import noop from "module_19" /* 19 */;
 

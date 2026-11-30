@@ -3,14 +3,14 @@
 // Module 16730 (QuestBottomSheetFooter)
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1112 */;
-import useWindowDimensionsDefault from "useWindowDimensions" /* 1495 */;
-import useSafeAreaInsetsDefault from "useSafeAreaInsets" /* 1629 */;
-import _modDef1654 from "module_1654" /* 1654 */;
-import timing_timing from "timing/timing" /* 5253 */;
-import components_Button_Button from "components/Button/Button" /* 5641 */;
-import QuestTypes from "QuestTypes" /* 6874 */;
-import AdCreativeType from "AdCreativeType" /* 6878 */;
-import AnalyticsTypes from "AnalyticsTypes" /* 8393 */;
+import useWindowDimensionsDefault from "useWindowDimensions" /* 1496 */;
+import useSafeAreaInsetsDefault from "useSafeAreaInsets" /* 1630 */;
+import _modDef1655 from "module_1655" /* 1655 */;
+import timing_timing from "timing/timing" /* 5254 */;
+import components_Button_Button from "components/Button/Button" /* 5642 */;
+import QuestTypes from "QuestTypes" /* 6875 */;
+import AdCreativeType from "AdCreativeType" /* 6879 */;
+import AnalyticsTypes from "AnalyticsTypes" /* 8394 */;
 import captureAdUserAction from "captureAdUserAction" /* 9859 */;
 import captureAdUserActionTypes from "captureAdUserActionTypes" /* 9863 */;
 import QuestUtils from "QuestUtils" /* 9891 */;
@@ -22,9 +22,9 @@ import RefreshIcon from "RefreshIcon" /* 14085 */;
 import QuestBottomSheetHooks from "QuestBottomSheetHooks" /* 16731 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
-import AccessibilityStore from "AccessibilityStore" /* 5044 */;
-import UserStore from "UserStore" /* 1387 */;
-import QuestStore from "QuestStore" /* 8375 */;
+import AccessibilityStore from "AccessibilityStore" /* 5045 */;
+import UserStore from "UserStore" /* 1388 */;
+import QuestStore from "QuestStore" /* 8376 */;
 
 require = fn;
 function useQuestRewardClaimHandler(quest) {
@@ -211,7 +211,7 @@ function AnimatedFooter(arg0) {
   if (tmp) {
     num = 1;
   }
-  const sharedValue = require("module_1654").useSharedValue(num);
+  const sharedValue = require("module_1655").useSharedValue(num);
   dependencyMap = sharedValue;
   const items1 = [tmp, stateFromStores, sharedValue];
   const effect = noop.useEffect(() => {
@@ -225,7 +225,7 @@ function AnimatedFooter(arg0) {
     }
     const result = _undefined2.set(timing_timing.withTiming(num, { duration: num2 }));
   }, items1);
-  const obj2 = require("module_1654");
+  const obj2 = require("module_1655");
   const items2 = [closure_19, sharedValue, PX_16];
   _require = undefined;
   importDefault = undefined;
@@ -244,9 +244,9 @@ function AnimatedFooter(arg0) {
   QuestBottomSheetFooterTsx1.__closure = items3;
   QuestBottomSheetFooterTsx1.__workletHash = 4236879270525;
   QuestBottomSheetFooterTsx1.__initData = tmp10;
-  const animatedStyle = require("module_1654").useAnimatedStyle(QuestBottomSheetFooterTsx1);
-  const tmp5Result = require("module_1654");
-  const items4 = [closure_20, require("module_1654").interpolate, sharedValue, useWindowDimensionsDefault().width, PX_16, require("ButtonConstants").LARGE_BUTTON_HEIGHT];
+  const animatedStyle = require("module_1655").useAnimatedStyle(QuestBottomSheetFooterTsx1);
+  const tmp5Result = require("module_1655");
+  const items4 = [closure_20, require("module_1655").interpolate, sharedValue, useWindowDimensionsDefault().width, PX_16, require("ButtonConstants").LARGE_BUTTON_HEIGHT];
   _require = undefined;
   importDefault = undefined;
   dependencyMap = undefined;
@@ -267,7 +267,7 @@ function AnimatedFooter(arg0) {
   QuestBottomSheetFooterTsx2.__closure = items5;
   QuestBottomSheetFooterTsx2.__workletHash = 2701300818660;
   QuestBottomSheetFooterTsx2.__initData = tmp14;
-  const animatedStyle1 = require("module_1654").useAnimatedStyle(QuestBottomSheetFooterTsx2);
+  const animatedStyle1 = require("module_1655").useAnimatedStyle(QuestBottomSheetFooterTsx2);
   const items6 = [tmp4.container, , ];
   if (withSafeArea) {
     const obj3 = { paddingBottom: tmp21 };
@@ -276,16 +276,16 @@ function AnimatedFooter(arg0) {
   const obj4 = { style: items6, onLayout, children: null };
   items6[1] = withSafeArea;
   items6[2] = style;
-  const items7 = [closure_10(_modDef1654.View, { style: animatedStyle, children: backButton }), closure_10(_modDef1654.View, { style: animatedStyle1, children: ctaButton })];
+  const items7 = [closure_10(_modDef1655.View, { style: animatedStyle, children: backButton }), closure_10(_modDef1655.View, { style: animatedStyle1, children: ctaButton })];
   obj4.children = items7;
   return closure_11(View, obj4);
 }
 const View = fn(17).View;
-let closure_9 = fn(5272).ACTION_SHEET_MINIMUM_BOTTOM_PADDING;
+let closure_9 = fn(5273).ACTION_SHEET_MINIMUM_BOTTOM_PADDING;
 const jsxProd = fn(21);
 ({ jsx: closure_10, jsxs: closure_11 } = jsxProd);
 const PX_16 = nativeDefault.space.PX_16;
-const createStyles = fn(5043);
+const createStyles = fn(5044);
 let obj2 = { container: { display: "flex", flexGrow: 1, flexShrink: 1, paddingHorizontal: nativeDefault.space.PX_16 } };
 let closure_13 = createStyles.createStyles(obj2);
 let closure_19 = { code: "(function QuestBottomSheetFooterTsx1(){let[animation,H_PADDING_PX]=this.__closure;return{opacity:animation.get(),position:'absolute',top:0,left:0,transform:[{translateX:H_PADDING_PX}]};})" };
@@ -378,10 +378,10 @@ export default function QuestBottomSheetFooter(quest) {
             tmp23 = obj10;
           }
           const merged2 = Object.assign(tmp23);
-          tmp40Result4 = closure_10(tmp2(5641).Button, obj15);
+          tmp40Result4 = closure_10(tmp2(5642).Button, obj15);
           const tmp2Result2 = tmp2(9891);
         } else {
-          if (_slicedToArray(obj3.useTaskPlatformScreen(quest, questTaskDetails), 1)[0] === tmp2(6874).TaskPlatformScreen.CONSOLE) {
+          if (_slicedToArray(obj3.useTaskPlatformScreen(quest, questTaskDetails), 1)[0] === tmp2(6875).TaskPlatformScreen.CONSOLE) {
             if (!isQuestProgressing) {
               const obj16 = { questId: quest.id, loading: isDefibrilating, disabled: isDefibrilating, onPress: onDefib, sourceQuestContent };
               let tmp17 = null;
@@ -404,9 +404,9 @@ export default function QuestBottomSheetFooter(quest) {
       const obj18 = { accessibilityLabel: null, variant: "secondary", icon: null, onPress: null, size: "lg" };
       const intl = tmp2(1112).intl;
       obj18.accessibilityLabel = intl.string(tmp2(1112).t["13/7kX"]);
-      obj18.icon = closure_10(tmp2(7195).ArrowLargeLeftIcon, {});
+      obj18.icon = closure_10(tmp2(7196).ArrowLargeLeftIcon, {});
       obj18.onPress = onBack;
-      tmp40Result5 = closure_10(tmp2(7944).IconButton, obj18);
+      tmp40Result5 = closure_10(tmp2(7945).IconButton, obj18);
     }
     obj11.backButton = tmp40Result5;
     obj11.style = style;

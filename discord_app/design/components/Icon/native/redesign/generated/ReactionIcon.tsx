@@ -2,7 +2,7 @@
 
 // Module 9705 (ReactionIcon)
 import nativeDefault from "native" /* 575 */;
-import BaseIconImage from "BaseIconImage" /* 5729 */;
+import BaseIconImage from "BaseIconImage" /* 5730 */;
 import _mod9706 from "module_9706" /* 9706 */;
 import noop from "module_19" /* 19 */;
 

@@ -1,9 +1,9 @@
 // === Module 9119: NativeCheckoutStore ===
 
 // Module 9119 (NativeCheckoutStore)
-import _mod1258 from "module_1258" /* 1258 */;
-import _mod4958 from "module_4958" /* 4958 */;
-import OrderActionCreators from "OrderActionCreators" /* 7600 */;
+import _mod1259 from "module_1259" /* 1259 */;
+import _mod4959 from "module_4959" /* 4959 */;
+import OrderActionCreators from "OrderActionCreators" /* 7601 */;
 import ContextUtilsDefault from "ContextUtils" /* 9123 */;
 import payments_OrderActionCreators from "payments/OrderActionCreators" /* 9124 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
@@ -12,7 +12,7 @@ import noop from "module_19" /* 19 */;
 import OrderRecord from "OrderRecord" /* 9120 */;
 
 require = fn;
-const OrderStatus = fn(5760).OrderStatus;
+const OrderStatus = fn(5761).OrderStatus;
 [exports.NativeCheckoutStoreContext, closure_7] = ContextUtilsDefault();
 let context = noop.createContext("unset_context");
 const size = fn(2);
@@ -21,25 +21,25 @@ let result = size.fileFinishedImporting("modules/checkout/native/NativeCheckoutS
 export const NativeCheckoutStoreContextOrNull = context;
 export function useNativeCheckoutStore(arg0) {
   if (shallow === undefined) {
-    shallow = _mod4958.shallow;
+    shallow = _mod4959.shallow;
   }
   const tmp3 = closure_7();
-  return _mod1258.useStoreWithEqualityFn(tmp3, arg0, shallow);
+  return _mod1259.useStoreWithEqualityFn(tmp3, arg0, shallow);
 }
 export function useNativeCheckoutStoreOrNull(arg0) {
   if (shallow === undefined) {
-    shallow = _mod4958.shallow;
+    shallow = _mod4959.shallow;
   }
   context = noop.useContext(context);
   let storeWithEqualityFn = null;
   if ("unset_context" !== context) {
-    storeWithEqualityFn = _mod1258.useStoreWithEqualityFn(context, arg0, shallow);
+    storeWithEqualityFn = _mod1259.useStoreWithEqualityFn(context, arg0, shallow);
   }
   return storeWithEqualityFn;
 }
 export function createNativeStore(arg0) {
   ({ order: require, checkoutInitParameters: importDefault, contextMetadata: dependencyMap, analyticsFields: asyncGeneratorStep, paymentGateway: noop, orderRequired: OrderRecord, onOrderRetryCancellation: OrderStatus, initialSubscriptionFacet: closure_7 } = arg0);
-  return _mod1258.createWithEqualityFn((arg0, arg1) => {
+  return _mod1259.createWithEqualityFn((arg0, arg1) => {
     closure_0 = arg0;
     checkoutInitParameters = arg1;
     function runPatchOrderLineItems() {
@@ -668,5 +668,5 @@ export function createNativeStore(arg0) {
     };
     obj.onOrderRetryCancellation = runRevertOrderToDraft;
     return obj;
-  }, _mod4958.shallow);
+  }, _mod4959.shallow);
 }

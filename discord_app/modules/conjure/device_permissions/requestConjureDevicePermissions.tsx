@@ -3,8 +3,8 @@
 // Module 11474 (requestConjureDevicePermissions)
 import DurationsDefault from "Durations" /* 1088 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
-import ApplicationStore from "ApplicationStore" /* 2165 */;
-import FramesStore from "FramesStore" /* 6936 */;
+import ApplicationStore from "ApplicationStore" /* 2166 */;
+import FramesStore from "FramesStore" /* 6937 */;
 import ConjureDevicePermissionStore from "ConjureDevicePermissionStore" /* 11475 */;
 
 const require = fn;
@@ -238,7 +238,7 @@ let closure_10 = async function _requestConjureDevicePermissions(arg0) {
     }
   }
 };
-const FrameLayoutModes = fn(6937).FrameLayoutModes;
+const FrameLayoutModes = fn(6938).FrameLayoutModes;
 const set = new Set();
 const SECOND = DurationsDefault.Millis.SECOND;
 const size = fn(2);

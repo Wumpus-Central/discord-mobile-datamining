@@ -1,8 +1,8 @@
 // === Module 9433: ProfileUpdateRequestUtils ===
 
 // Module 9433 (ProfileUpdateRequestUtils)
-import CollectiblesItemType from "CollectiblesItemType" /* 2113 */;
-import ProfilePendingImageTypes from "ProfilePendingImageTypes" /* 7346 */;
+import CollectiblesItemType from "CollectiblesItemType" /* 2114 */;
+import ProfilePendingImageTypes from "ProfilePendingImageTypes" /* 7347 */;
 import getCurrentUserProfileDefault from "getCurrentUserProfile" /* 9434 */;
 import size from "module_2" /* 2 */;
 

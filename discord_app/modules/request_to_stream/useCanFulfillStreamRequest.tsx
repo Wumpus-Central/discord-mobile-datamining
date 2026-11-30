@@ -1,15 +1,15 @@
 // === Module 12311: useCanFulfillStreamRequest ===
 
 // Module 12311 (useCanFulfillStreamRequest)
-import ActivityTypes from "ActivityTypes" /* 6015 */;
-import RunningGameStore from "RunningGameStore" /* 2140 */;
-import ApplicationStreamingStore from "ApplicationStreamingStore" /* 6813 */;
+import ActivityTypes from "ActivityTypes" /* 6016 */;
+import RunningGameStore from "RunningGameStore" /* 2141 */;
+import ApplicationStreamingStore from "ApplicationStreamingStore" /* 6814 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
-import ChannelStore from "ChannelStore" /* 4892 */;
-import GuildStore from "GuildStore" /* 4914 */;
-import PermissionStore from "PermissionStore" /* 4975 */;
-import PresenceStore from "PresenceStore" /* 6014 */;
-import RTCConnectionStore from "RTCConnectionStore" /* 5851 */;
+import ChannelStore from "ChannelStore" /* 4893 */;
+import GuildStore from "GuildStore" /* 4915 */;
+import PermissionStore from "PermissionStore" /* 4976 */;
+import PresenceStore from "PresenceStore" /* 6015 */;
+import RTCConnectionStore from "RTCConnectionStore" /* 5852 */;
 
 const require = globalThis.__r;
 
@@ -49,12 +49,12 @@ function canFulfillStreamRequest(channel_id) {
     if (application != null) {
       id = application.id;
     }
-    tmp19(7768).ActivityGamePlatforms.DESKTOP;
+    tmp19(7769).ActivityGamePlatforms.DESKTOP;
     const obj8 = flag(10352);
-    const tmp19Result = flag(1379);
-    const ActivityGamePlatforms = tmp19(7768).ActivityGamePlatforms;
-    dependencyMap = flag(1379).isAndroid() ? ActivityGamePlatforms.ANDROID : ActivityGamePlatforms.IOS;
-    const isAndroidResult = flag(1379).isAndroid();
+    const tmp19Result = flag(1380);
+    const ActivityGamePlatforms = tmp19(7769).ActivityGamePlatforms;
+    dependencyMap = flag(1380).isAndroid() ? ActivityGamePlatforms.ANDROID : ActivityGamePlatforms.IOS;
+    const isAndroidResult = flag(1380).isAndroid();
     const obj5 = { guildId: channel.guild_id, location: "canFulfillStreamRequest" };
     const tmp5 = id(12288).getConfig(obj5).enabled && null == id;
     if (null == id) {

@@ -3,7 +3,7 @@
 // Module 1112 (util)
 import NativeDeviceLocaleModule from "NativeDeviceLocaleModule" /* 1113 */;
 import intl_util from "intl/util" /* 1114 */;
-import native from "native" /* 1186 */;
+import native from "native" /* 1187 */;
 import IntlLink from "IntlLink" /* 10007 */;
 import _modDef15630 from "module_15630" /* 15630 */;
 import noop from "module_19" /* 19 */;
@@ -27,8 +27,8 @@ function getSystemLocale(arg0) {
 }
 const util = fn(1114);
 const normalizedLocale = util.getNormalizedLocale(str, "en-US");
-const module_1151 = fn(1151);
-const reactFormatter = module_1151.makeReactFormatter({
+const module_1152 = fn(1152);
+const reactFormatter = module_1152.makeReactFormatter({
   $i(children, key) {
     obj = { style: obj.italic, children };
     return jsx(native.LegacyText, { style: obj.italic, children }, key);
@@ -53,8 +53,8 @@ const reactFormatter = module_1151.makeReactFormatter({
     return jsx(IntlLink.IntlLink, { target: tmp, children }, key);
   }
 });
-const intlManager = new fn(1151).IntlManager({ initialLocale: normalizedLocale, defaultLocale: "en-US" });
-const withFormattersResult = intlManager.withFormatters({ format: reactFormatter, formatToPlainString: fn(1151).stringFormatter, formatToMarkdownString: fn(1151).markdownFormatter, formatToParts: fn(1151).astFormatter });
+const intlManager = new fn(1152).IntlManager({ initialLocale: normalizedLocale, defaultLocale: "en-US" });
+const withFormattersResult = intlManager.withFormatters({ format: reactFormatter, formatToPlainString: fn(1152).stringFormatter, formatToMarkdownString: fn(1152).markdownFormatter, formatToParts: fn(1152).astFormatter });
 const size = fn(2);
 const result = size.fileFinishedImporting("intl/index.native.tsx");
 

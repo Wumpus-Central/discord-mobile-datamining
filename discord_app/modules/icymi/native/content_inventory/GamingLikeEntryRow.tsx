@@ -2,21 +2,21 @@
 
 // Module 18367 (GamingLikeEntryRow)
 import nativeDefault from "native" /* 575 */;
-import asyncRequireImpl from "asyncRequireImpl" /* 2120 */;
-import utils from "utils" /* 8589 */;
-import ContentInventoryEntryType from "ContentInventoryEntryType" /* 8591 */;
+import asyncRequireImpl from "asyncRequireImpl" /* 2121 */;
+import utils from "utils" /* 8590 */;
+import ContentInventoryEntryType from "ContentInventoryEntryType" /* 8592 */;
 import ICYMIActionCreatorsDefault from "ICYMIActionCreators" /* 8924 */;
 import BadgesAll from "Badges" /* 14914 */;
 import TrendingType from "TrendingType" /* 14919 */;
 import noop from "module_19" /* 19 */;
-import UserStore from "UserStore" /* 1387 */;
+import UserStore from "UserStore" /* 1388 */;
 
 require = fn;
 const View = fn(17).View;
 const jsxProd = fn(21);
 ({ jsx: metroImportDefault, Fragment: closure_8, jsxs: closure_9 } = jsxProd);
-let items = [{ Badge: BadgesAll.NewGameBadge, predicate: fn(8589).isEntryNew }, , , , ];
-let obj = { Badge: BadgesAll.NewGameBadge, predicate: fn(8589).isEntryNew };
+let items = [{ Badge: BadgesAll.NewGameBadge, predicate: fn(8590).isEntryNew }, , , , ];
+let obj = { Badge: BadgesAll.NewGameBadge, predicate: fn(8590).isEntryNew };
 items[1] = {
   Badge: BadgesAll.StreakBadge,
   predicate(entry) {

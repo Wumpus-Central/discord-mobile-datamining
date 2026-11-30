@@ -4,13 +4,13 @@
 import nativeDefault from "native" /* 575 */;
 import router_utils from "router_utils" /* 1098 */;
 import util from "util" /* 1112 */;
-import ModalActionCreatorsDefault from "ModalActionCreators" /* 6130 */;
+import ModalActionCreatorsDefault from "ModalActionCreators" /* 6131 */;
 import ScheduledMessageUtils from "ScheduledMessageUtils" /* 9610 */;
 import ForLaterCardStatusHeader from "ForLaterCardStatusHeader" /* 9621 */;
 import CalendarPlusIcon from "CalendarPlusIcon" /* 9622 */;
 import ScheduledMessageCardActionButtonsDefault from "ScheduledMessageCardActionButtons" /* 9624 */;
 import noop from "module_19" /* 19 */;
-import ChannelStore from "ChannelStore" /* 4892 */;
+import ChannelStore from "ChannelStore" /* 4893 */;
 
 require = fn;
 function ScheduledMessageCardStatusHeader(isPendingRemoval) {
@@ -35,7 +35,7 @@ const View = fn(17).View;
 const Routes = fn(1071).Routes;
 const jsxProd = fn(21);
 ({ jsx: metroImportDefault, jsxs: closure_8 } = jsxProd);
-const createStyles = fn(5043);
+const createStyles = fn(5044);
 let obj = { card: { gap: 16, marginBottom: 16 }, cardDivider: { marginHorizontal: -16, height: 1, alignSelf: "stretch", backgroundColor: nativeDefault.colors.BACKGROUND_MOD_MUTED }, attachmentCount: { flexDirection: "row", alignItems: "center", gap: 4 }, pendingRemoval: { alignItems: "center", paddingVertical: 16 } };
 let closure_9 = createStyles.createStyles(obj);
 let obj3 = { marginHorizontal: -16, height: 1, alignSelf: "stretch", backgroundColor: nativeDefault.colors.BACKGROUND_MOD_MUTED };
@@ -60,7 +60,7 @@ export default noop.memo(function ScheduledMessageCard(scheduledMessage) {
     const obj5 = { style: tmp.cardDivider };
     items1[2] = closure_7(View, obj5);
     if (isPendingRemoval) {
-      const obj6 = { style: tmp.pendingRemoval, children: closure_7(tmp2(7047).ActivityIndicator, { size: "small" }) };
+      const obj6 = { style: tmp.pendingRemoval, children: closure_7(tmp2(7048).ActivityIndicator, { size: "small" }) };
       let tmp10Result = closure_7(View, obj6);
     } else {
       const obj7 = { message: scheduledMessage.record, lineClamp: 10, maxHeight: 400, footer: null };
@@ -73,7 +73,7 @@ export default noop.memo(function ScheduledMessageCard(scheduledMessage) {
         const intl = tmp2(1112).intl;
         const obj11 = { count: length };
         obj10.children = intl.format(tmp2(1112).t.ZJ1tPW, obj11);
-        items2[1] = closure_7(tmp2(5634).Text, obj10);
+        items2[1] = closure_7(tmp2(5635).Text, obj10);
         obj8.children = items2;
         tmp9Result = closure_8(View, obj8);
       }
@@ -82,7 +82,7 @@ export default noop.memo(function ScheduledMessageCard(scheduledMessage) {
     }
     items1[3] = tmp10Result;
     obj2.children = items1;
-    return closure_8(tmp2(6145).Card, obj2);
+    return closure_8(tmp2(6146).Card, obj2);
   }
   const obj = scheduledMessage(504);
 });

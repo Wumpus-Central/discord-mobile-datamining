@@ -2,7 +2,7 @@
 
 // Module 14460 (NativeChatCapabilities)
 import _mod17 from "module_17" /* 17 */;
-import PlatformUtils from "PlatformUtils" /* 1379 */;
+import PlatformUtils from "PlatformUtils" /* 1380 */;
 import NativeChatModuleDefault from "NativeChatModule" /* 12021 */;
 import size from "module_2" /* 2 */;
 

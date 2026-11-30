@@ -1,9 +1,9 @@
 // === Module 14746: conjurePreviewNativeSurfaces ===
 
 // Module 14746 (conjurePreviewNativeSurfaces)
-import RpcCommandInterception from "RpcCommandInterception" /* 7649 */;
+import RpcCommandInterception from "RpcCommandInterception" /* 7650 */;
 import requestConjureDevicePermissions from "requestConjureDevicePermissions" /* 11474 */;
-import FramesStore from "FramesStore" /* 6936 */;
+import FramesStore from "FramesStore" /* 6937 */;
 
 const require = globalThis.__r;
 
@@ -228,8 +228,8 @@ let obj = {
   [RPCCommands.HIDE_TOOLTIP]: () => ({ result: { hidden: true }, answered: "hidden" }),
   [RPCCommands.OPEN_MEDIA_VIEWER]: () => ({ result: { opened: true }, answered: "opened" }),
   [RPCCommands.SHOW_TOAST]: () => ({ result: { shown: true }, answered: "shown" }),
-  [RPCCommands.OPEN_INVITE_DIALOG]: () => ({ result: "code", answered: "test" }),
-  [RPCCommands.OPEN_SHARE_MOMENT_DIALOG]: () => ({ result: "code", answered: "test" })
+  [RPCCommands.OPEN_INVITE_DIALOG]: () => ({ result: "code", answered: 1182482911 }),
+  [RPCCommands.OPEN_SHARE_MOMENT_DIALOG]: () => ({ result: "code", answered: 1182482911 })
 };
 let closure_7 = {
   drain() {
@@ -268,7 +268,7 @@ export function beginNativeSurfaceSessionForFrame(iframeId, beneathBatches) {
     } else {
       tmp9 = null;
     }
-    let result = obj2(7649).setRpcCommandInterceptor(tmp9);
+    let result = obj2(7650).setRpcCommandInterceptor(tmp9);
     const obj3 = {
       iframeId,
       drain() {

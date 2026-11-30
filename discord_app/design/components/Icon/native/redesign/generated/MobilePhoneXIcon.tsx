@@ -2,7 +2,7 @@
 
 // Module 18219 (MobilePhoneXIcon)
 import nativeDefault from "native" /* 575 */;
-import BaseIconImage from "BaseIconImage" /* 5729 */;
+import BaseIconImage from "BaseIconImage" /* 5730 */;
 import _mod18220 from "module_18220" /* 18220 */;
 import noop from "module_19" /* 19 */;
 

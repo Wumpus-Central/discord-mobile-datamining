@@ -3,12 +3,12 @@
 // Module 20132 (RoleIconActionSheet)
 import initialize from "initialize" /* 504 */;
 import util from "util" /* 1112 */;
-import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5257 */;
-import Text_Text from "Text/Text" /* 5634 */;
-import TableRowGroup from "TableRowGroup" /* 6140 */;
-import TableRow from "TableRow" /* 6144 */;
-import BottomSheetTitleHeader from "BottomSheetTitleHeader" /* 7507 */;
-import ActionSheet from "ActionSheet" /* 7546 */;
+import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5258 */;
+import Text_Text from "Text/Text" /* 5635 */;
+import TableRowGroup from "TableRowGroup" /* 6141 */;
+import TableRow from "TableRow" /* 6145 */;
+import BottomSheetTitleHeader from "BottomSheetTitleHeader" /* 7508 */;
+import ActionSheet from "ActionSheet" /* 7547 */;
 import GuildSettingsRolesActionCreators from "GuildSettingsRolesActionCreators" /* 20129 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import noop from "module_19" /* 19 */;
@@ -16,7 +16,7 @@ import GuildSettingsRolesStore from "GuildSettingsRolesStore" /* 20115 */;
 
 require = fn;
 const UPLOAD_SMALL_SIZE = fn(1071).UPLOAD_SMALL_SIZE;
-const EmojiIntention = fn(1390).EmojiIntention;
+const EmojiIntention = fn(1391).EmojiIntention;
 const jsxProd = fn(21);
 ({ jsx: metroImportDefault, jsxs: closure_8 } = jsxProd);
 let closure_9 = ["image/png", "image/jpeg"];
@@ -197,8 +197,8 @@ export default function RoleIconActionSheet(arg0) {
             if (1 === tmp7) {
               c6 = 0;
               const intl = closure_0(1112).intl;
-              closure_0(5724).presentError(intl.string(closure_0(1112).t.R0RpRX));
-              const obj2 = closure_0(5724);
+              closure_0(5725).presentError(intl.string(closure_0(1112).t.R0RpRX));
+              const obj2 = closure_0(5725);
             } else if (arg0 === 1) {
               c8 = 3;
               throw value;

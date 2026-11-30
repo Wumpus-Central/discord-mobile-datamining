@@ -1,7 +1,7 @@
 // === Module 20385: ErrorDefinitions ===
 
 // Module 20385 (ErrorDefinitions)
-import AVError from "AVError" /* 6035 */;
+import AVError from "AVError" /* 6036 */;
 import AVErrorNoAudioInputDetected from "AVErrorNoAudioInputDetected" /* 20386 */;
 import AVErrorNoInputDevices from "AVErrorNoInputDevices" /* 20388 */;
 import AVErrorStreamViewLowFPS from "AVErrorStreamViewLowFPS" /* 20389 */;

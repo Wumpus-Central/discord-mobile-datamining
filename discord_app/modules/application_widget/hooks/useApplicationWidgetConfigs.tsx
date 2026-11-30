@@ -1,7 +1,7 @@
 // === Module 14675: useApplicationWidgetConfigs ===
 
 // Module 14675 (useApplicationWidgetConfigs)
-import GlobalUtils from "GlobalUtils" /* 1255 */;
+import GlobalUtils from "GlobalUtils" /* 1256 */;
 import ApplicationWidgetConfigActions from "ApplicationWidgetConfigActions" /* 11484 */;
 import noop from "module_19" /* 19 */;
 import ApplicationWidgetConfigStore from "ApplicationWidgetConfigStore" /* 11485 */;

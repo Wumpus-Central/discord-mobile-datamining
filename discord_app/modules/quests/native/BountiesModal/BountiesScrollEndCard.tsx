@@ -3,19 +3,19 @@
 // Module 16575 (BountiesScrollEndCard)
 import initialize from "initialize" /* 504 */;
 import nativeDefault from "native" /* 575 */;
-import _mod1654 from "module_1654" /* 1654 */;
-import timing_timing from "timing/timing" /* 5253 */;
-import timingPresets from "timingPresets" /* 5256 */;
-import LinearGradientDefault from "LinearGradient" /* 5598 */;
+import _mod1655 from "module_1655" /* 1655 */;
+import timing_timing from "timing/timing" /* 5254 */;
+import timingPresets from "timingPresets" /* 5257 */;
+import LinearGradientDefault from "LinearGradient" /* 5599 */;
 import AnimatedEnterExitItemDefault from "AnimatedEnterExitItem" /* 9575 */;
 import BountiesModalTransitionsRefactorExperiment from "BountiesModalTransitionsRefactorExperiment" /* 16535 */;
 import useVisibilityTransition from "useVisibilityTransition" /* 16536 */;
 import BountiesEndCardPressableCtaDefault from "BountiesEndCardPressableCta" /* 16576 */;
 import BountiesModalEndedCtaButtonsDefault from "BountiesModalEndedCtaButtons" /* 16578 */;
 import noop from "module_19" /* 19 */;
-import AccessibilityStore from "AccessibilityStore" /* 5044 */;
+import AccessibilityStore from "AccessibilityStore" /* 5045 */;
 
-const _modDef1654 = _mod1654;
+const _modDef1655 = _mod1655;
 
 require = fn;
 function BountiesScrollEndCardContent(arg0) {
@@ -51,7 +51,7 @@ function BountiesScrollEndCardContent(arg0) {
   BountiesScrollEndCardTsx3.__closure = items1;
   BountiesScrollEndCardTsx3.__workletHash = 11141440579356;
   BountiesScrollEndCardTsx3.__initData = tmp3;
-  const animatedStyle = _mod1654.useAnimatedStyle(BountiesScrollEndCardTsx3);
+  const animatedStyle = _mod1655.useAnimatedStyle(BountiesScrollEndCardTsx3);
   const obj2 = { style: null, pointerEvents: "box-none", children: null };
   const items2 = [tmp.container, opacityStyle];
   obj2.style = items2;
@@ -76,16 +76,16 @@ function BountiesScrollEndCardContent(arg0) {
   };
   items5[1] = React5(hasOwnProperty, obj7);
   obj5.children = items5;
-  items3[2] = React6(_modDef1654.View, obj5);
+  items3[2] = React6(_modDef1655.View, obj5);
   obj2.children = items3;
-  return React6(_modDef1654.View, obj2);
+  return React6(_modDef1655.View, obj2);
 }
 get_ActivityIndicator = fn(17);
 ({ StyleSheet: closure_4, View: hasOwnProperty } = get_ActivityIndicator);
-const QuestsExperimentLocations = fn(6871).QuestsExperimentLocations;
+const QuestsExperimentLocations = fn(6872).QuestsExperimentLocations;
 const jsxProd = fn(21);
 ({ jsx: closure_8, jsxs: closure_9 } = jsxProd);
-const createStyles = fn(5043);
+const createStyles = fn(5044);
 let closure_10 = createStyles.createStyles(() => {
   const obj = { container: null, backdropTint: null, backdropGradient: null, overlayContent: null, endedCtaButtonsContainer: null };
   const merged = Object.assign(React4.absoluteFillObject);
@@ -105,7 +105,7 @@ let closure_10 = createStyles.createStyles(() => {
   obj.endedCtaButtonsContainer = rect;
   return obj;
 });
-let items = [{ code: "(function BountiesScrollEndCardTsx1(visible){let[withTiming,timingStandard]=this.__closure;return{opacity:withTiming(visible,timingStandard,'respect-motion-settings')};})" }, fn(5253).withTiming, fn(5256).timingStandard];
+let items = [{ code: "(function BountiesScrollEndCardTsx1(visible){let[withTiming,timingStandard]=this.__closure;return{opacity:withTiming(visible,timingStandard,'respect-motion-settings')};})" }, fn(5254).withTiming, fn(5257).timingStandard];
 let closure_129_0;
 let closure_129_1;
 [tmp4, tmp5, tmp6] = items;
@@ -119,7 +119,7 @@ let items1 = [tmp5, tmp6];
 BountiesScrollEndCardTsx1.__closure = items1;
 BountiesScrollEndCardTsx1.__workletHash = 17037395898182;
 BountiesScrollEndCardTsx1.__initData = tmp4;
-let items2 = [{ code: "(function BountiesScrollEndCardTsx2(visible,cleanUp){let[withTiming,timingStandard]=this.__closure;return{opacity:withTiming(visible,timingStandard,'respect-motion-settings',cleanUp)};})" }, fn(5253).withTiming, fn(5256).timingStandard];
+let items2 = [{ code: "(function BountiesScrollEndCardTsx2(visible,cleanUp){let[withTiming,timingStandard]=this.__closure;return{opacity:withTiming(visible,timingStandard,'respect-motion-settings',cleanUp)};})" }, fn(5254).withTiming, fn(5257).timingStandard];
 let closure_130_0;
 let closure_130_1;
 [tmp7, tmp8, tmp9] = items2;

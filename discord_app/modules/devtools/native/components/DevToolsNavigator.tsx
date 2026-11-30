@@ -1,9 +1,9 @@
 // === Module 16031: DevToolsNavigator ===
 
 // Module 16031 (DevToolsNavigator)
-import Types from "Types" /* 5227 */;
-import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5257 */;
-import ModalActionCreatorsDefault from "ModalActionCreators" /* 6130 */;
+import Types from "Types" /* 5228 */;
+import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5258 */;
+import ModalActionCreatorsDefault from "ModalActionCreators" /* 6131 */;
 import HeaderShared from "HeaderShared" /* 9005 */;
 import SettingHookHarnessDefault from "SettingHookHarness" /* 16032 */;
 import DevToolsContentDefault from "DevToolsContent" /* 17411 */;
@@ -52,7 +52,7 @@ let closure_8 = noop.memo(function DevToolsNavigator(screenKey) {
             const obj = { style: { flexDirection: "row" }, children: null };
             items = [closure_1_4(closure_1_0(12524).HammerIcon, { size: "sm" }), ];
             const obj2 = { style: { marginLeft: closure_1_1(575).space.PX_8 }, variant: "heading-sm/semibold", color: "mobile-text-heading-primary", children: "DevTools" };
-            items[1] = closure_1_4(closure_1_0(5634).Text, obj2);
+            items[1] = closure_1_4(closure_1_0(5635).Text, obj2);
             obj.children = items;
             return closure_1_5(closure_1_3, obj);
           },
@@ -90,7 +90,7 @@ let closure_8 = noop.memo(function DevToolsNavigator(screenKey) {
           const obj = { style: { flexDirection: "row" }, children: null };
           items = [closure_1_4(closure_1_0(12524).HammerIcon, { size: "sm" }), ];
           const obj2 = { style: { marginLeft: closure_1_1(575).space.PX_8 }, variant: "heading-sm/semibold", color: "mobile-text-heading-primary", children: "DevTools" };
-          items[1] = closure_1_4(closure_1_0(5634).Text, obj2);
+          items[1] = closure_1_4(closure_1_0(5635).Text, obj2);
           obj.children = items;
           return closure_1_5(closure_1_3, obj);
         },

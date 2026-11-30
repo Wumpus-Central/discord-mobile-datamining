@@ -1,16 +1,16 @@
-// === Module 6116: useTrackImpression ===
+// === Module 6117: useTrackImpression ===
 
-// Module 6116 (useTrackImpression)
+// Module 6117 (useTrackImpression)
 import DispatcherDefault from "Dispatcher" /* 572 */;
-import AnalyticsUtils2 from "AnalyticsUtils" /* 1256 */;
-import discord_common_AnalyticsUtils from "discord_common/AnalyticsUtils" /* 1264 */;
-import _modDef1344 from "module_1344" /* 1344 */;
-import AppAnalyticsUtils from "AppAnalyticsUtils" /* 6013 */;
-import uniqueIdDefault from "uniqueId" /* 6117 */;
+import AnalyticsUtils2 from "AnalyticsUtils" /* 1257 */;
+import discord_common_AnalyticsUtils from "discord_common/AnalyticsUtils" /* 1265 */;
+import _modDef1345 from "module_1345" /* 1345 */;
+import AppAnalyticsUtils from "AppAnalyticsUtils" /* 6014 */;
+import uniqueIdDefault from "uniqueId" /* 6118 */;
 import noop from "module_19" /* 19 */;
-import ChannelStore from "ChannelStore" /* 4892 */;
-import SelectedChannelStore from "SelectedChannelStore" /* 4946 */;
-import SelectedGuildStore from "SelectedGuildStore" /* 5076 */;
+import ChannelStore from "ChannelStore" /* 4893 */;
+import SelectedChannelStore from "SelectedChannelStore" /* 4947 */;
+import SelectedGuildStore from "SelectedGuildStore" /* 5077 */;
 
 require = fn;
 function trackImpression(type) {
@@ -65,10 +65,10 @@ function trackImpression(type) {
   }
   const tmpResult5 = AppAnalyticsUtils;
 }
-const ImpressionStore = fn(1257);
+const ImpressionStore = fn(1258);
 ({ setCurrentImpression: metroImportDefault, cleanupImpression: closure_8, setDebugTrackedData: closure_9, getLocation: closure_10, getImpressionStack: closure_11 } = ImpressionStore);
-const AnalyticsUtils = fn(1264);
-let closure_12 = AnalyticsUtils.trackMaker({ analyticEventConfigs: fn(1256).AnalyticEventConfigs, dispatcher: DispatcherDefault, TRACK_ACTION_NAME: "TRACK" });
+const AnalyticsUtils = fn(1265);
+let closure_12 = AnalyticsUtils.trackMaker({ analyticEventConfigs: fn(1257).AnalyticEventConfigs, dispatcher: DispatcherDefault, TRACK_ACTION_NAME: "TRACK" });
 const size = fn(2);
 let result = size.fileFinishedImporting("modules/app_analytics/useTrackImpression.tsx");
 
@@ -81,13 +81,13 @@ export default function useTrackImpression(current, arg1) {
   noop = undefined;
   noop = noop.useRef(undefined);
   noop.useRef(undefined);
-  obj(5604)(() => {
+  obj(5605)(() => {
     if (obj.trackOnInitialLoad) {
-      const tmp6 = _modDef1344(ref.current, current);
+      const tmp6 = _modDef1345(ref.current, current);
       if (!tmp6) {
         ref.current = current;
       }
-      const tmp10 = _modDef1344(ref2.current, current2);
+      const tmp10 = _modDef1345(ref2.current, current2);
       if (!tmp10) {
         ref2.current = current2;
       }
@@ -107,11 +107,11 @@ export default function useTrackImpression(current, arg1) {
   });
   const effect = noop.useEffect(() => {
     if (!obj.trackOnInitialLoad) {
-      const tmp6 = _modDef1344(ref.current, current);
+      const tmp6 = _modDef1345(ref.current, current);
       if (!tmp6) {
         ref.current = current;
       }
-      const tmp10 = _modDef1344(ref2.current, current2);
+      const tmp10 = _modDef1345(ref2.current, current2);
       if (!tmp10) {
         ref2.current = current2;
       }

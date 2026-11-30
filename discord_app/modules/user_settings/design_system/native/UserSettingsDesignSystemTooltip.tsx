@@ -1,9 +1,9 @@
 // === Module 17455: UserSettingsDesignSystemTooltip ===
 
 // Module 17455 (UserSettingsDesignSystemTooltip)
-import LayerScope from "LayerScope" /* 5621 */;
-import Text_Text from "Text/Text" /* 5634 */;
-import common_SafeAreaView from "common/SafeAreaView" /* 7480 */;
+import LayerScope from "LayerScope" /* 5622 */;
+import Text_Text from "Text/Text" /* 5635 */;
+import common_SafeAreaView from "common/SafeAreaView" /* 7481 */;
 import DeviceOrientation from "DeviceOrientation" /* 8911 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
@@ -49,7 +49,7 @@ function Content() {
   const obj3 = { children: null };
   const obj4 = {
     style: tmp.container,
-    children: closure_5(visible(5641).Button, {
+    children: closure_5(visible(5642).Button, {
       ref,
       onPress() {
         dependencyMap(!first);
@@ -59,7 +59,7 @@ function Content() {
       size: "md"
     })
   };
-  const items2 = [closure_5(View, obj4), closure_5(visible(7549).TableSwitchRow, { label: "Unlock Orientation", value: tmp9, onValueChange: tmp10 }), , ];
+  const items2 = [closure_5(View, obj4), closure_5(visible(7550).TableSwitchRow, { label: "Unlock Orientation", value: tmp9, onValueChange: tmp10 }), , ];
   const obj2 = visible(9570);
   const obj5 = {
     ref,
@@ -70,7 +70,7 @@ function Content() {
     text: str,
     size: "md"
   };
-  items2[2] = closure_5(visible(7251).TableRadioGroup, { title: "Position", value: first2, onChange: tmp11[1], hasIcons: false, children: closure_9.map((label) => closure_1_5(first(7253).TableRadioRow, { label, value: label }, label)) });
+  items2[2] = closure_5(visible(7252).TableRadioGroup, { title: "Position", value: first2, onChange: tmp11[1], hasIcons: false, children: closure_9.map((label) => closure_1_5(first(7254).TableRadioRow, { label, value: label }, label)) });
   items2[3] = closure_5(TooltipNote, {});
   obj3.children = items2;
   return closure_7(closure_6, obj3);
@@ -88,7 +88,7 @@ class TooltipNote {
 const View = fn(17).View;
 const jsxProd = fn(21);
 ({ jsx: hasOwnProperty, Fragment: closure_6, jsxs: metroImportDefault } = jsxProd);
-const createStyles = fn(5043);
+const createStyles = fn(5044);
 let closure_8 = createStyles.createStyles({ container: { padding: 16, flex: 1, alignItems: "center", justifyContent: "center" }, flex: { flex: 1 } });
 let closure_9 = ["top", "bottom", "left", "right"];
 const size = fn(2);

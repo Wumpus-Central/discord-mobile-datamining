@@ -3,16 +3,16 @@
 // Module 18368 (ICYMIShareModal)
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1112 */;
-import useSafeAreaInsetsKeyboardAwareDefault from "useSafeAreaInsetsKeyboardAware" /* 5618 */;
-import components_Button_Button from "components/Button/Button" /* 5641 */;
-import ToastActionCreatorsDefault from "ToastActionCreators" /* 5725 */;
-import ShareEventUtils from "ShareEventUtils" /* 8596 */;
+import useSafeAreaInsetsKeyboardAwareDefault from "useSafeAreaInsetsKeyboardAware" /* 5619 */;
+import components_Button_Button from "components/Button/Button" /* 5642 */;
+import ToastActionCreatorsDefault from "ToastActionCreators" /* 5726 */;
+import ShareEventUtils from "ShareEventUtils" /* 8597 */;
 import useShareChatInputActions from "useShareChatInputActions" /* 14116 */;
 import ShareChatInputDefault from "ShareChatInput" /* 14128 */;
 import _slicedToArray from "module_32" /* 32 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import noop from "module_19" /* 19 */;
-import ChannelStore from "ChannelStore" /* 4892 */;
+import ChannelStore from "ChannelStore" /* 4893 */;
 
 const require = globalThis.__r;
 
@@ -243,10 +243,10 @@ class ICYMIShareModal {
 const View = fn(17).View;
 const AbortCodes = fn(1071).AbortCodes;
 const UserRowModes = fn(8945).UserRowModes;
-const MessageSendLocation = fn(5048).MessageSendLocation;
+const MessageSendLocation = fn(5049).MessageSendLocation;
 const jsxProd = fn(21);
 ({ jsx: closure_11, jsxs: closure_12 } = jsxProd);
-const createStyles = fn(5043);
+const createStyles = fn(5044);
 let obj2 = { footer: { display: "flex", flexDirection: "row", alignItems: "flex-end", paddingHorizontal: nativeDefault.space.PX_16, paddingVertical: nativeDefault.space.PX_12, gap: nativeDefault.space.PX_12, backgroundColor: nativeDefault.colors.BACKGROUND_BASE_LOW, borderTopWidth: 1, borderTopColor: nativeDefault.colors.BORDER_SUBTLE } };
 let closure_13 = createStyles.createStyles(obj2);
 const size = fn(2);

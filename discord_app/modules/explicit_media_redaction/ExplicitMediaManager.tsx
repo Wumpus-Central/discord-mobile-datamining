@@ -2,23 +2,23 @@
 
 // Module 19733 (ExplicitMediaManager)
 import SnowflakeUtilsDefault from "SnowflakeUtils" /* 11 */;
-import flattenDefault from "flatten" /* 5923 */;
-import MessageRecordUtils from "MessageRecordUtils" /* 6393 */;
+import flattenDefault from "flatten" /* 5924 */;
+import MessageRecordUtils from "MessageRecordUtils" /* 6394 */;
 import ObscuredMediaUtils from "ObscuredMediaUtils" /* 8812 */;
 import HarmTypeConfiguration from "HarmTypeConfiguration" /* 8815 */;
 import ExplicitMediaRedactionModels from "ExplicitMediaRedactionModels" /* 8817 */;
 import ExplicitMediaRedactionUtils from "ExplicitMediaRedactionUtils" /* 8938 */;
 import ExplicitMediaRedactionActionCreators from "ExplicitMediaRedactionActionCreators" /* 10082 */;
 import uniqWithDefault from "uniqWith" /* 19735 */;
-import ReferencedMessageStore from "ReferencedMessageStore" /* 8302 */;
+import ReferencedMessageStore from "ReferencedMessageStore" /* 8303 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
-import ChannelSectionStore from "ChannelSectionStore" /* 6952 */;
-import ChannelStore from "ChannelStore" /* 4892 */;
-import MessageStore from "MessageStore" /* 6391 */;
-import SelectedChannelStore from "SelectedChannelStore" /* 4946 */;
-import SelectedGuildStore from "SelectedGuildStore" /* 5076 */;
+import ChannelSectionStore from "ChannelSectionStore" /* 6953 */;
+import ChannelStore from "ChannelStore" /* 4893 */;
+import MessageStore from "MessageStore" /* 6392 */;
+import SelectedChannelStore from "SelectedChannelStore" /* 4947 */;
+import SelectedGuildStore from "SelectedGuildStore" /* 5077 */;
 import ExplicitMediaSearchStore from "ExplicitMediaSearchStore" /* 15195 */;
-import AutomaticLifecycleManager from "AutomaticLifecycleManager" /* 7475 */;
+import AutomaticLifecycleManager from "AutomaticLifecycleManager" /* 7476 */;
 
 require = fn;
 function resetManager() {
@@ -106,8 +106,8 @@ function handleUnscannedMessages(found2, isMessageUpdate) {
   const item = found1.forEach((channel_id) => {
     const combined = "" + channel_id.channel_id + ":" + channel_id.id;
     if (null == closure_15[combined]) {
-      let obj2 = { name: channel_id(5816).MetricEvents.EXPLICIT_MEDIA_SCAN_CLIENT_TIMEOUT_CREATE };
-      closure_1(5811).increment(obj2);
+      let obj2 = { name: channel_id(5817).MetricEvents.EXPLICIT_MEDIA_SCAN_CLIENT_TIMEOUT_CREATE };
+      closure_1(5812).increment(obj2);
       const obj3 = { setAt: null, timeout: null };
       const _Date = Date;
       obj3.setAt = Date.now();
@@ -133,7 +133,7 @@ function handleUnscannedMessages(found2, isMessageUpdate) {
         }
       }, closure_12);
       closure_15[combined] = obj3;
-      let obj = closure_1(5811);
+      let obj = closure_1(5812);
     }
   });
   if (!tmp) {
@@ -719,8 +719,8 @@ function maybeScanMessagesForChannelId(channelId) {
   }
   return tmp;
 }
-const ReferencedMessageState = fn(8302).ReferencedMessageState;
-const MESSAGE_SCAN_TIMEOUT = fn(6788).MESSAGE_SCAN_TIMEOUT;
+const ReferencedMessageState = fn(8303).ReferencedMessageState;
+const MESSAGE_SCAN_TIMEOUT = fn(6789).MESSAGE_SCAN_TIMEOUT;
 let closure_13 = fn(1071).MessageTypesWithLazyLoadedReferences;
 const UserSettingsTypes = fn(1081).UserSettingsTypes;
 const dependencyMap = {};

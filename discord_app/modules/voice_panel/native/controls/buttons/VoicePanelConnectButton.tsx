@@ -2,16 +2,16 @@
 
 // Module 19591 (VoicePanelConnectButton)
 import nativeDefault from "native" /* 575 */;
-import Text_Text from "Text/Text" /* 5634 */;
-import useAlertStore from "useAlertStore" /* 6048 */;
-import SelectedChannelActionCreatorsDefault from "SelectedChannelActionCreators" /* 6797 */;
-import StageChannelModalActionCreators from "StageChannelModalActionCreators" /* 7834 */;
+import Text_Text from "Text/Text" /* 5635 */;
+import useAlertStore from "useAlertStore" /* 6049 */;
+import SelectedChannelActionCreatorsDefault from "SelectedChannelActionCreators" /* 6798 */;
+import StageChannelModalActionCreators from "StageChannelModalActionCreators" /* 7835 */;
 import VoicePanelSpoilerAlert from "VoicePanelSpoilerAlert" /* 14713 */;
 import VoicePanelNoJoinPermissionsAlert from "VoicePanelNoJoinPermissionsAlert" /* 19592 */;
 import VoicePanelMaxCapacityAlert from "VoicePanelMaxCapacityAlert" /* 19595 */;
 import VoicePanelNsfwAlert from "VoicePanelNsfwAlert" /* 19596 */;
 import noop from "module_19" /* 19 */;
-import ChannelStore from "ChannelStore" /* 4892 */;
+import ChannelStore from "ChannelStore" /* 4893 */;
 
 const require = globalThis.__r;
 const VoicePanelSpoilerAlertDefault = VoicePanelSpoilerAlert;
@@ -21,7 +21,7 @@ const VoicePanelNsfwAlertDefault = VoicePanelNsfwAlert;
 
 require = fn;
 const jsx = fn(21).jsx;
-const createStyles = fn(5043);
+const createStyles = fn(5044);
 let obj2 = { connectButton: { backgroundColor: nativeDefault.unsafe_rawColors.GREEN_360, paddingLeft: nativeDefault.space.PX_8, paddingRight: nativeDefault.space.PX_8 }, connectText: { textAlign: "center" } };
 let closure_6 = createStyles.createStyles(obj2);
 const size = fn(2);

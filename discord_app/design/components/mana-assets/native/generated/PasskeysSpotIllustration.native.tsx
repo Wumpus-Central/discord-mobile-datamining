@@ -1,7 +1,7 @@
 // === Module 16289: PasskeysSpotIllustration ===
 
 // Module 16289 (PasskeysSpotIllustration)
-import assetHelpers from "assetHelpers" /* 7261 */;
+import assetHelpers from "assetHelpers" /* 7262 */;
 import _modDef16290 from "module_16290" /* 16290 */;
 import _modDef16291 from "module_16291" /* 16291 */;
 import _modDef16292 from "module_16292" /* 16292 */;

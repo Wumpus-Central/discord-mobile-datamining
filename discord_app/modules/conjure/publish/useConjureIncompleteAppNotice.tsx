@@ -3,7 +3,7 @@
 // Module 18652 (useConjureIncompleteAppNotice)
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
-import GuildStore from "GuildStore" /* 4914 */;
+import GuildStore from "GuildStore" /* 4915 */;
 
 const require = globalThis.__r;
 
@@ -52,9 +52,9 @@ export default function useConjureIncompleteAppNotice(arg0) {
     if (tmp7[0] !== arg0) {
       const intl = require("util").intl;
       if ("channel" === missingSurface) {
-        let Lm7IRC = tmp(4245)["1cm4fj"];
+        let Lm7IRC = tmp(4246)["1cm4fj"];
       } else {
-        Lm7IRC = tmp(4245).Lm7IRC;
+        Lm7IRC = tmp(4246).Lm7IRC;
       }
       let str2 = stateFromStores;
       if (stateFromStores == null) {

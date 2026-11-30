@@ -1,8 +1,8 @@
 // === Module 16122: EditProfileEffectSection ===
 
 // Module 16122 (EditProfileEffectSection)
-import FastImageDefault from "FastImage" /* 5730 */;
-import AnalyticsLocationDefault from "AnalyticsLocation" /* 6380 */;
+import FastImageDefault from "FastImage" /* 5731 */;
+import AnalyticsLocationDefault from "AnalyticsLocation" /* 6381 */;
 import ProfileEffectDefault from "ProfileEffect" /* 9471 */;
 import useProfileEffectDefault from "useProfileEffect" /* 9478 */;
 import _modDef11172 from "module_11172" /* 11172 */;
@@ -13,10 +13,10 @@ import noop from "module_19" /* 19 */;
 
 require = fn;
 const View = fn(17).View;
-const isProfileEffectRecord = fn(6317).isProfileEffectRecord;
+const isProfileEffectRecord = fn(6318).isProfileEffectRecord;
 const jsxProd = fn(21);
 ({ jsx: closure_6, Fragment: metroImportDefault, jsxs: closure_8 } = jsxProd);
-const createStyles = fn(5043);
+const createStyles = fn(5044);
 let obj = { row: { flexDirection: "row", alignItems: "center", justifyContent: "space-between", paddingHorizontal: fn(14474).GUTTER_SIZE }, rowSpacer: null, profileEffect: null, sampleProfile: null };
 let obj3 = { flexDirection: "row", alignItems: "center", justifyContent: "space-between", paddingHorizontal: fn(14474).GUTTER_SIZE };
 obj.rowSpacer = { height: fn(14474).GUTTER_SIZE };

@@ -1,7 +1,7 @@
 // === Module 13480: GameServerMocks ===
 
 // Module 13480 (GameServerMocks)
-import GameServerProviderType from "GameServerProviderType" /* 8300 */;
+import GameServerProviderType from "GameServerProviderType" /* 8301 */;
 import GameServerStatus from "GameServerStatus" /* 13481 */;
 import size from "module_2" /* 2 */;
 

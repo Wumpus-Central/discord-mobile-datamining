@@ -1,7 +1,7 @@
 // === Module 20076: GuildSettingsModalIntegrationCommandPermissions ===
 
 // Module 20076 (GuildSettingsModalIntegrationCommandPermissions)
-import NavigatorHeader from "NavigatorHeader" /* 7191 */;
+import NavigatorHeader from "NavigatorHeader" /* 7192 */;
 import IntegrationPermissionActionCreatorsAll from "IntegrationPermissionActionCreators" /* 20080 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import _slicedToArray from "module_32" /* 32 */;
@@ -95,7 +95,7 @@ export default function GuildSettingsModalIntegrationCommandPermissions(guildId)
           if (1 === getEditedApplication) {
             dependencyMap = 0;
             closure_128_0 = tmp34;
-            const tmp21 = new tmp3(5793)(closure_128_0);
+            const tmp21 = new tmp3(5794)(closure_128_0);
             closure_129_6(tmp21);
           } else if (arg0 === 1) {
             c5 = 3;

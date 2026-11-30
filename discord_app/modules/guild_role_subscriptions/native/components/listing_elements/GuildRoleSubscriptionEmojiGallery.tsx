@@ -1,7 +1,7 @@
 // === Module 16864: GuildRoleSubscriptionEmojiGallery ===
 
 // Module 16864 (GuildRoleSubscriptionEmojiGallery)
-import Stack_Stack from "Stack/Stack" /* 6115 */;
+import Stack_Stack from "Stack/Stack" /* 6116 */;
 import chunkDefault from "chunk" /* 9775 */;
 import EmojiIconDefault from "EmojiIcon" /* 16865 */;
 import noop from "module_19" /* 19 */;

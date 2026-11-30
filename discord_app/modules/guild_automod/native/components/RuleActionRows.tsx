@@ -3,13 +3,13 @@
 // Module 19977 (RuleActionRows)
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1112 */;
-import Text_Text from "Text/Text" /* 5634 */;
-import Stack_Stack from "Stack/Stack" /* 6115 */;
-import TableRow from "TableRow" /* 6144 */;
-import FormCheckbox from "FormCheckbox" /* 7182 */;
+import Text_Text from "Text/Text" /* 5635 */;
+import Stack_Stack from "Stack/Stack" /* 6116 */;
+import TableRow from "TableRow" /* 6145 */;
+import FormCheckbox from "FormCheckbox" /* 7183 */;
 import getActionInfo from "getActionInfo" /* 19957 */;
 import noop from "module_19" /* 19 */;
-import ChannelStore from "ChannelStore" /* 4892 */;
+import ChannelStore from "ChannelStore" /* 4893 */;
 
 require = fn;
 function RuleActionRow(onPress) {
@@ -54,11 +54,11 @@ function RuleActionRow(onPress) {
     return timestampProducer(TableRow.TableRow, obj2);
   }
 }
-let closure_4 = fn(4973).GUILD_SELECTABLE_CHANNELS_KEY;
+let closure_4 = fn(4974).GUILD_SELECTABLE_CHANNELS_KEY;
 const AutomodActionType = fn(12531).AutomodActionType;
 const jsxProd = fn(21);
 ({ jsx: closure_6, jsxs: metroImportDefault } = jsxProd);
-const createStyles = fn(5043);
+const createStyles = fn(5044);
 let obj2 = { subLabel: { marginTop: nativeDefault.space.PX_4 } };
 let closure_8 = createStyles.createStyles(obj2);
 const size = fn(2);
@@ -175,7 +175,7 @@ export default function RuleActionRows(rule) {
         }
       }, actionType);
     });
-    tmp3 = closure_6(tmp(6140).TableRowGroup, obj2);
+    tmp3 = closure_6(tmp(6141).TableRowGroup, obj2);
   }
   return tmp3;
 };

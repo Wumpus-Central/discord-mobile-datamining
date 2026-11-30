@@ -1,10 +1,10 @@
 // === Module 10204: DiscordEnvironment ===
 
 // Module 10204 (DiscordEnvironment)
-import UserSettings from "UserSettings" /* 4868 */;
-import AccessibilityStore from "AccessibilityStore" /* 5044 */;
-import ThemeStore from "ThemeStore" /* 1191 */;
-import StreamerModeStore from "StreamerModeStore" /* 5100 */;
+import UserSettings from "UserSettings" /* 4869 */;
+import AccessibilityStore from "AccessibilityStore" /* 5045 */;
+import ThemeStore from "ThemeStore" /* 1192 */;
+import StreamerModeStore from "StreamerModeStore" /* 5101 */;
 
 require = fn;
 function getDiscordCustomTheme() {

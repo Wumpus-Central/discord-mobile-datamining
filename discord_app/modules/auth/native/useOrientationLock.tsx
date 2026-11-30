@@ -1,9 +1,9 @@
 // === Module 17734: useOrientationLock ===
 
 // Module 17734 (useOrientationLock)
-import MetaQuestUtils from "MetaQuestUtils" /* 1626 */;
-import DeviceUtils from "DeviceUtils" /* 5000 */;
-import useWideAuthViewDefault from "useWideAuthView" /* 7308 */;
+import MetaQuestUtils from "MetaQuestUtils" /* 1627 */;
+import DeviceUtils from "DeviceUtils" /* 5001 */;
+import useWideAuthViewDefault from "useWideAuthView" /* 7309 */;
 import DeviceOrientation from "DeviceOrientation" /* 8911 */;
 import noop from "module_19" /* 19 */;
 

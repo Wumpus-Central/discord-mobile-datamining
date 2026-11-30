@@ -3,10 +3,10 @@
 // Module 10831 (StickerPicker)
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1112 */;
-import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1256 */;
-import ReactBatchUpdates from "ReactBatchUpdates" /* 1263 */;
-import ToastActionCreatorsDefault from "ToastActionCreators" /* 5725 */;
-import StickersUtils from "StickersUtils" /* 6779 */;
+import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1257 */;
+import ReactBatchUpdates from "ReactBatchUpdates" /* 1264 */;
+import ToastActionCreatorsDefault from "ToastActionCreators" /* 5726 */;
+import StickersUtils from "StickersUtils" /* 6780 */;
 import PremiumUpsellUtilsDefault from "PremiumUpsellUtils" /* 9587 */;
 import StickerSendability from "StickerSendability" /* 10834 */;
 import StickersSearchUtils from "StickersSearchUtils" /* 10840 */;
@@ -14,8 +14,8 @@ import openStickerPackDetailActionSheet from "openStickerPackDetailActionSheet" 
 import showStickerDetailActionSheet from "showStickerDetailActionSheet" /* 10850 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
-import UserStore from "UserStore" /* 1387 */;
-import StickersStore from "StickersStore" /* 6927 */;
+import UserStore from "UserStore" /* 1388 */;
+import StickersStore from "StickersStore" /* 6928 */;
 
 const openStickerPackDetailActionSheetDefault = openStickerPackDetailActionSheet;
 
@@ -26,8 +26,8 @@ const Constants = fn(1071);
 ({ AnalyticEvents: closure_9, AnalyticsObjects: closure_10, AnalyticsPages: closure_11, AnalyticsSections: closure_12, UpsellTypes: map1, ChatInputComponentViewedTypes: closure_14 } = Constants);
 const jsxProd = fn(21);
 ({ jsx: closure_15, jsxs: closure_16 } = jsxProd);
-const createStyles = fn(5043);
-let obj = { container: { flex: 1 }, header: { paddingVertical: nativeDefault.space.PX_8 }, loadingIndicator: { alignItems: "center", justifyContent: "center", flex: 1 }, emptyState: { marginTop: fn(4871).STICKER_SEARCH_HEADER_HEIGHT, alignItems: "center", justifyContent: "center", flex: 1 } };
+const createStyles = fn(5044);
+let obj = { container: { flex: 1 }, header: { paddingVertical: nativeDefault.space.PX_8 }, loadingIndicator: { alignItems: "center", justifyContent: "center", flex: 1 }, emptyState: { marginTop: fn(4872).STICKER_SEARCH_HEADER_HEIGHT, alignItems: "center", justifyContent: "center", flex: 1 } };
 let closure_17 = createStyles.createStyles(obj);
 let obj3 = { paddingVertical: nativeDefault.space.PX_8 };
 const size = fn(2);
@@ -49,8 +49,8 @@ export default noop.memo(function StickerPicker(channel) {
   const tmp6 = analyticsLocations(noop.useState(0), 2);
   dependencyMap = tmp7;
   let obj3 = channel(504);
-  analyticsLocations = onPressSticker(6379)(onPressSticker(6380).STICKER_PICKER).analyticsLocations;
-  const tmp9 = onPressSticker(6379);
+  analyticsLocations = onPressSticker(6380)(onPressSticker(6381).STICKER_PICKER).analyticsLocations;
+  const tmp9 = onPressSticker(6380);
   [tmp11, c4] = analyticsLocations(noop.useState(null), 2);
   const tmp10 = analyticsLocations(noop.useState(null), 2);
   let items1 = [channel];
@@ -155,7 +155,7 @@ export default noop.memo(function StickerPicker(channel) {
     obj7.placeholder = intl.string(tmp2(1112).t.dt5h1C);
     obj7.onChange = callback;
     obj7.onFocus = callback2;
-    obj6.children = closure_15(tmp2(7406).SearchBar, obj7);
+    obj6.children = closure_15(tmp2(7407).SearchBar, obj7);
     tmp18Result = closure_15(closure_5, obj6);
   }
   const items6 = [tmp18Result, , ];
@@ -176,7 +176,7 @@ export default noop.memo(function StickerPicker(channel) {
     items6[2] = closure_15(tmp8(10867), obj11);
     obj5.children = items6;
     obj4.children = closure_16(closure_5, obj5);
-    return closure_15(channel(6379).AnalyticsLocationProvider, obj4);
+    return closure_15(channel(6380).AnalyticsLocationProvider, obj4);
   }
   const tmp12 = onPressSticker(10806)({ hasCategories: true });
 });

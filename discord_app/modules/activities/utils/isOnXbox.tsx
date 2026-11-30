@@ -1,8 +1,8 @@
 // === Module 14908: isOnXbox ===
 
 // Module 14908 (isOnXbox)
-import Constants from "Constants" /* 2145 */;
-import ActivityGamePlatforms from "ActivityGamePlatforms" /* 7768 */;
+import Constants from "Constants" /* 2146 */;
+import ActivityGamePlatforms from "ActivityGamePlatforms" /* 7769 */;
 import size from "module_2" /* 2 */;
 
 let closure_2 = Constants.XBOX_ACTIVITY_APPLICATION_ID;

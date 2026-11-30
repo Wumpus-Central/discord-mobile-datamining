@@ -1,8 +1,8 @@
-// === Module 5628: LottieAnimationView ===
+// === Module 5629: LottieAnimationView ===
 
-// Module 5628 (LottieAnimationView)
+// Module 5629 (LottieAnimationView)
 import AssetJsonUtils from "AssetJsonUtils" /* 1116 */;
-import _modDef5629 from "module_5629" /* 5629 */;
+import _modDef5630 from "module_5630" /* 5630 */;
 import _objectWithoutProperties from "_objectWithoutProperties" /* 109 */;
 import noop from "module_19" /* 19 */;
 
@@ -23,6 +23,16 @@ class LottieAnimationView extends PureComponent {
   }
 }
 const prototype = LottieAnimationView.prototype;
+prototype["componentDidMount"] = function componentDidMount() {
+  const self = this;
+  this.stopWaiting = AssetJsonUtils.waitForLottieJson(this.props.source, () => self.forceUpdate());
+};
+prototype["componentWillUnmount"] = function componentWillUnmount() {
+  const stopWaiting = this.stopWaiting;
+  if (stopWaiting != null) {
+    stopWaiting();
+  }
+};
 prototype["play"] = function play() {
   if (null != this.animation) {
     const animation = this.animation;
@@ -71,7 +81,7 @@ prototype["render"] = function render() {
     const items1 = [tmp4, style];
     obj4.style = items1;
     const merged = Object.assign(tmp);
-    obj3.children = jsx(_modDef5629, { ref: this.setRef, source: lottieJson, style: null });
+    obj3.children = jsx(_modDef5630, { ref: this.setRef, source: lottieJson, style: null });
     return <View style={null} collapsable={null}>{null}</View>;
   }
 };

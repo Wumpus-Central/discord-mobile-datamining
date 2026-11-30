@@ -1,19 +1,19 @@
 // === Module 14952: UserProfileVoiceSettings ===
 
 // Module 14952 (UserProfileVoiceSettings)
-import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1256 */;
-import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5257 */;
-import AudioActionCreatorsDefault from "AudioActionCreators" /* 5996 */;
-import PerceptualVolumeUtils from "PerceptualVolumeUtils" /* 6004 */;
-import SecureFramesPlatformUtilsDefault from "SecureFramesPlatformUtils" /* 8685 */;
+import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1257 */;
+import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5258 */;
+import AudioActionCreatorsDefault from "AudioActionCreators" /* 5997 */;
+import PerceptualVolumeUtils from "PerceptualVolumeUtils" /* 6005 */;
+import SecureFramesPlatformUtilsDefault from "SecureFramesPlatformUtils" /* 8686 */;
 import UserProfileAlertUtils from "UserProfileAlertUtils" /* 13626 */;
 import completeStreamVolumeMovedTutorialDefault from "completeStreamVolumeMovedTutorial" /* 14956 */;
 import noop from "module_19" /* 19 */;
-import SoundboardStore from "SoundboardStore" /* 6923 */;
-import ApplicationStreamingStore from "ApplicationStreamingStore" /* 6813 */;
-import MediaEngineStore from "MediaEngineStore" /* 2132 */;
-import PermissionStore from "PermissionStore" /* 4975 */;
-import RTCConnectionStore from "RTCConnectionStore" /* 5851 */;
+import SoundboardStore from "SoundboardStore" /* 6924 */;
+import ApplicationStreamingStore from "ApplicationStreamingStore" /* 6814 */;
+import MediaEngineStore from "MediaEngineStore" /* 2133 */;
+import PermissionStore from "PermissionStore" /* 4976 */;
+import RTCConnectionStore from "RTCConnectionStore" /* 5852 */;
 
 require = fn;
 function UserVoiceSettings(user) {
@@ -246,8 +246,8 @@ function CurrentUserVoiceSettings(channel) {
   ({ user, style } = channel);
   const tmp = closure_15();
   let tmp9Result = dependencyMap;
-  const trackUserProfileAction = channel(6381).useUserProfileAnalyticsContext().trackUserProfileAction;
-  const obj = channel(6381);
+  const trackUserProfileAction = channel(6382).useUserProfileAnalyticsContext().trackUserProfileAction;
+  const obj = channel(6382);
   items = [MediaEngineStore];
   const stateFromStores = channel(504).useStateFromStores(items, () => selfMute.isSelfMute());
   const obj2 = channel(504);
@@ -280,7 +280,7 @@ function CurrentUserVoiceSettings(channel) {
     }
     const obj5 = { label: stringResult, icon: null, onPress: null };
     if (stateFromStores) {
-      let MicrophoneIcon = tmp2(8658).MicrophoneSlashIcon;
+      let MicrophoneIcon = tmp2(8659).MicrophoneSlashIcon;
     } else {
       MicrophoneIcon = tmp2(10506).MicrophoneIcon;
     }
@@ -290,11 +290,11 @@ function CurrentUserVoiceSettings(channel) {
       trackUserProfileAction({ action: "MUTE" });
       AudioActionCreatorsDefault.toggleSelfMute();
     };
-    obj6.children = closure_13(tmp2(7556).UserProfileFormRow, obj5, "mute");
-    tmp9Result = closure_13(tmp2(7556).UserProfileCardRows, obj6);
+    obj6.children = closure_13(tmp2(7557).UserProfileFormRow, obj5, "mute");
+    tmp9Result = closure_13(tmp2(7557).UserProfileCardRows, obj6);
     obj4.children = tmp9Result;
-    closure_13(trackUserProfileAction(7556), obj4);
-    const tmp6Result = trackUserProfileAction(7556);
+    closure_13(trackUserProfileAction(7557), obj4);
+    const tmp6Result = trackUserProfileAction(7557);
   }
   return tmp8;
 }
@@ -302,10 +302,10 @@ const View = fn(17).View;
 const Constants = fn(1071);
 ({ AnalyticEvents: closure_9, VideoToggleState: closure_10 } = Constants);
 const Permissions = fn(1082).Permissions;
-const maxValue = fn(5855).MAX_EMBEDDED_VOLUME_PERCEPTUAL;
+const maxValue = fn(5856).MAX_EMBEDDED_VOLUME_PERCEPTUAL;
 const jsxProd = fn(21);
 ({ jsx: map1, jsxs: closure_14 } = jsxProd);
-const createStyles = fn(5043);
+const createStyles = fn(5044);
 let closure_15 = createStyles.createStyles({ card: { paddingBottom: 0 }, cardTitle: { marginBottom: 0 }, volumeSlider: { paddingVertical: 20 }, disableVideoSublabel: { flexDirection: "row", alignItems: "center", gap: 4 } });
 const size = fn(2);
 let result = size.fileFinishedImporting("modules/user_profile/native/UserProfileVoiceSettings.tsx");

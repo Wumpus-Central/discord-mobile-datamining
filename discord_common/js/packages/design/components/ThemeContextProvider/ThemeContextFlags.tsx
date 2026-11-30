@@ -1,7 +1,7 @@
-// === Module 5063: ThemeContextFlags ===
+// === Module 5064: ThemeContextFlags ===
 
-// Module 5063 (ThemeContextFlags)
-import ThemeContext from "ThemeContext" /* 5060 */;
+// Module 5064 (ThemeContextFlags)
+import ThemeContext from "ThemeContext" /* 5061 */;
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("../discord_common/js/packages/design/components/ThemeContextProvider/ThemeContextFlags.tsx");

@@ -3,17 +3,17 @@
 // Module 9531 (EditCustomStatusWithPreview)
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1112 */;
-import native from "native" /* 1186 */;
-import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1256 */;
-import asyncRequireImpl from "asyncRequireImpl" /* 2120 */;
-import shared from "shared" /* 5050 */;
-import ChatInputUtils from "ChatInputUtils" /* 5228 */;
-import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5257 */;
-import setAccessibilityFocus from "setAccessibilityFocus" /* 6109 */;
-import ModalActionCreatorsDefault from "ModalActionCreators" /* 6130 */;
-import Pressables from "Pressables" /* 6152 */;
-import NavigatorHeader from "NavigatorHeader" /* 7191 */;
-import _modDef7303 from "module_7303" /* 7303 */;
+import native from "native" /* 1187 */;
+import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1257 */;
+import asyncRequireImpl from "asyncRequireImpl" /* 2121 */;
+import shared from "shared" /* 5051 */;
+import ChatInputUtils from "ChatInputUtils" /* 5229 */;
+import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5258 */;
+import setAccessibilityFocus from "setAccessibilityFocus" /* 6110 */;
+import ModalActionCreatorsDefault from "ModalActionCreators" /* 6131 */;
+import Pressables from "Pressables" /* 6153 */;
+import NavigatorHeader from "NavigatorHeader" /* 7192 */;
+import _modDef7304 from "module_7304" /* 7304 */;
 import setCustomStatusDefault from "setCustomStatus" /* 9535 */;
 import removeCustomStatusDefault from "removeCustomStatus" /* 9537 */;
 import openEmojiPickerActionSheet from "openEmojiPickerActionSheet" /* 9538 */;
@@ -21,7 +21,7 @@ import maybeShowUnsavedChangesAlertDefault from "maybeShowUnsavedChangesAlert" /
 import CustomStatusPreviewDefault from "CustomStatusPreview" /* 9805 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
-import UserStore from "UserStore" /* 1387 */;
+import UserStore from "UserStore" /* 1388 */;
 
 require = fn;
 function ClearInputButton(onPress) {
@@ -31,7 +31,7 @@ function ClearInputButton(onPress) {
   obj.onPress = onPress.onPress;
   obj.hitSlop = { top: 8, bottom: 8, right: 8 };
   const tmp = closure_15();
-  obj.children = state(native.Icon, { source: _modDef7303, style: closure_15().closeIcon, size: native.Icon.Sizes.SMALL });
+  obj.children = state(native.Icon, { source: _modDef7304, style: closure_15().closeIcon, size: native.Icon.Sizes.SMALL });
   return state(Pressables.PressableOpacity, obj);
 }
 function EditCustomStatusWithPreview(navigation) {
@@ -120,7 +120,7 @@ function EditCustomStatusWithPreview(navigation) {
   const callback2 = obj.useCallback(() => {
     removeCustomStatusDefault();
     const timerId = setTimeout(() => {
-      const AccessibilityAnnouncer = navigation(5050).AccessibilityAnnouncer;
+      const AccessibilityAnnouncer = navigation(5051).AccessibilityAnnouncer;
       const intl = navigation(1112).intl;
       AccessibilityAnnouncer.announce(intl.string(navigation(1112).t.YdUwBS));
     }, 300);
@@ -309,10 +309,10 @@ get_ActivityIndicator = fn(17);
 const STATUS_MAX_LENGTH = fn(9532).STATUS_MAX_LENGTH;
 const Constants = fn(1071);
 ({ AnalyticEvents: closure_9, AnalyticsSections: closure_10, NOOP: closure_11, Fonts } = Constants);
-const EmojiIntention = fn(1390).EmojiIntention;
+const EmojiIntention = fn(1391).EmojiIntention;
 const jsxProd = fn(21);
 ({ jsx: map1, jsxs: closure_14 } = jsxProd);
-const createStyles = fn(5043);
+const createStyles = fn(5044);
 let obj2 = { container: { flexGrow: 1, padding: 16, rowGap: 24 }, statusSection: { rowGap: 8 }, statusInput: { flexDirection: "column", rowGap: 4, backgroundColor: nativeDefault.colors.INPUT_BACKGROUND_DEFAULT, borderRadius: nativeDefault.radii.lg, padding: 12 }, statusInputRow: { flexDirection: "row", alignItems: "center" }, emoji: { marginRight: 8 }, status: null, statusText: null, inputPlaceholder: null, previewContainer: null, closeIcon: null, statusSectionHeader: null };
 let obj3 = { flexDirection: "column", rowGap: 4, backgroundColor: nativeDefault.colors.INPUT_BACKGROUND_DEFAULT, borderRadius: nativeDefault.radii.lg, padding: 12 };
 obj2.status = { color: nativeDefault.colors.TEXT_STRONG, lineHeight: 16, flexGrow: 1, alignSelf: "flex-start", paddingVertical: 0, paddingHorizontal: 0 };
@@ -353,12 +353,12 @@ export default function EditCustomStatusWithPreviewModal(analyticsLocations) {
     return obj;
   }, items);
   let obj = { initialRouteName: "root", screens: memo, headerStatusBarHeight: null, headerStyle: null };
-  analyticsLocations(1359);
+  analyticsLocations(1360);
   obj.headerStatusBarHeight = 12;
   let obj3;
   if (!tmp3Result.isAndroid()) {
     obj3 = { height: 56 };
   }
   obj.headerStyle = obj3;
-  return closure_13(analyticsLocations(7355).Navigator, obj);
+  return closure_13(analyticsLocations(7356).Navigator, obj);
 };

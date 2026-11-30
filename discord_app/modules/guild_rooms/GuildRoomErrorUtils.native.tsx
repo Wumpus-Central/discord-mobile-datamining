@@ -1,6 +1,6 @@
-// === Module 8447: GuildRoomErrorUtils ===
+// === Module 8448: GuildRoomErrorUtils ===
 
-// Module 8447 (GuildRoomErrorUtils)
+// Module 8448 (GuildRoomErrorUtils)
 import Constants from "Constants" /* 1071 */;
 import size from "module_2" /* 2 */;
 

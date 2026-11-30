@@ -2,7 +2,7 @@
 
 // Module 13836 (RouteManager)
 import addSentryBreadcrumbDefault from "addSentryBreadcrumb" /* 673 */;
-import GatewayConnectionStore from "GatewayConnectionStore" /* 5849 */;
+import GatewayConnectionStore from "GatewayConnectionStore" /* 5850 */;
 import KeybindRouterStore from "KeybindRouterStore" /* 13837 */;
 
 let obj2 = fn;

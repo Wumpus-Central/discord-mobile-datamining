@@ -1,8 +1,8 @@
-// === Module 6317: ProfileEffectRecord ===
+// === Module 6318: ProfileEffectRecord ===
 
-// Module 6317 (ProfileEffectRecord)
-import CollectiblesItemType from "CollectiblesItemType" /* 2113 */;
-import BaseCollectiblesItemRecord from "BaseCollectiblesItemRecord" /* 2112 */;
+// Module 6318 (ProfileEffectRecord)
+import CollectiblesItemType from "CollectiblesItemType" /* 2114 */;
+import BaseCollectiblesItemRecord from "BaseCollectiblesItemRecord" /* 2113 */;
 
 require = fn;
 const prototype = function ProfileEffectRecord(arg0) {

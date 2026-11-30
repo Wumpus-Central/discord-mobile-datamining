@@ -1,8 +1,8 @@
 // === Module 11119: WishlistRecord ===
 
 // Module 11119 (WishlistRecord)
-import Record from "Record" /* 1407 */;
-import ApplicationRecord from "ApplicationRecord" /* 2143 */;
+import Record from "Record" /* 1408 */;
+import ApplicationRecord from "ApplicationRecord" /* 2144 */;
 import BaseWishlistItemRecord from "BaseWishlistItemRecord" /* 11120 */;
 import CollectiblesWishlistItemRecord from "CollectiblesWishlistItemRecord" /* 11121 */;
 import PremiumWishlistItemRecord from "PremiumWishlistItemRecord" /* 11122 */;

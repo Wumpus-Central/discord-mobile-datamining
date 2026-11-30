@@ -2,11 +2,11 @@
 
 // Module 13232 (JumpToPresentButton)
 import nativeDefault from "native" /* 575 */;
-import useToken from "useToken" /* 5607 */;
+import useToken from "useToken" /* 5608 */;
 import noop from "module_19" /* 19 */;
 import useChatBottomManagerUIStore_mod from "useChatBottomManagerUIStore" /* 9091 */;
-import GatewayConnectionStore from "GatewayConnectionStore" /* 5849 */;
-import MessageStore from "MessageStore" /* 6391 */;
+import GatewayConnectionStore from "GatewayConnectionStore" /* 5850 */;
+import MessageStore from "MessageStore" /* 6392 */;
 
 require = fn;
 const View = fn(17).View;
@@ -14,10 +14,10 @@ let useChatBottomManagerUIStore = fn(9091);
 ({ useChatInputContainerHeight: closure_4, useSmallSuggestionBarHeight: hasOwnProperty } = useChatBottomManagerUIStore);
 let useChatBottomManagerUIStore = useChatBottomManagerUIStore_mod;
 const jsx = fn(21).jsx;
-const createStyles = fn(5043);
+const createStyles = fn(5044);
 let obj2 = { container: { borderRadius: nativeDefault.radii.round, position: "absolute", right: nativeDefault.modules.mobile.JUMP_TO_PRESENT_RIGHT_SPACING }, containerIOS: { bottom: "100%", pointerEvents: "box-none" } };
 let closure_10 = createStyles.createStyles(obj2);
-const PlatformUtils = fn(1379);
+const PlatformUtils = fn(1380);
 let closure_11 = PlatformUtils.isIOS() ? ((View) => {
   const obj = { marginBottom: null };
   const token = useToken.useToken(nativeDefault.modules.mobile.JUMP_TO_PRESENT_BOTTOM_SPACING);

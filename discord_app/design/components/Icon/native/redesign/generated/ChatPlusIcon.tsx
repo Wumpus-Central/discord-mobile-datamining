@@ -2,7 +2,7 @@
 
 // Module 12118 (ChatPlusIcon)
 import nativeDefault from "native" /* 575 */;
-import BaseIconImage from "BaseIconImage" /* 5729 */;
+import BaseIconImage from "BaseIconImage" /* 5730 */;
 import _mod12119 from "module_12119" /* 12119 */;
 import noop from "module_19" /* 19 */;
 

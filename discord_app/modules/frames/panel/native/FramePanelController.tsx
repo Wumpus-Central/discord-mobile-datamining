@@ -5,12 +5,12 @@ import FramesActionCreatorsDefault from "FramesActionCreators" /* 9998 */;
 import conjureBackgroundFrames from "conjureBackgroundFrames" /* 15955 */;
 import FramePanelStateContextDefault from "FramePanelStateContext" /* 19449 */;
 import noop from "module_19" /* 19 */;
-import ApplicationStore from "ApplicationStore" /* 2165 */;
-import FramesStore from "FramesStore" /* 6936 */;
+import ApplicationStore from "ApplicationStore" /* 2166 */;
+import FramesStore from "FramesStore" /* 6937 */;
 
 require = fn;
-const asLaunched = fn(6937).asLaunched;
-const ActivityPanelModes = fn(5669).ActivityPanelModes;
+const asLaunched = fn(6938).asLaunched;
+const ActivityPanelModes = fn(5670).ActivityPanelModes;
 const jsx = fn(21).jsx;
 const size = fn(2);
 let result = size.fileFinishedImporting("modules/frames/panel/native/FramePanelController.tsx");

@@ -1,6 +1,6 @@
-// === Module 8482: guildEventFetchGuard ===
+// === Module 8483: guildEventFetchGuard ===
 
-// Module 8482 (guildEventFetchGuard)
+// Module 8483 (guildEventFetchGuard)
 import DurationsDefault from "Durations" /* 1088 */;
 
 let map4 = fn;

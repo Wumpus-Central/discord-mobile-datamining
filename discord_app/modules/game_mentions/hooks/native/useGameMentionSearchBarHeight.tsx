@@ -2,7 +2,7 @@
 
 // Module 13369 (useGameMentionSearchBarHeight)
 import _mod17 from "module_17" /* 17 */;
-import useScaledTextLineHeight from "useScaledTextLineHeight" /* 6124 */;
+import useScaledTextLineHeight from "useScaledTextLineHeight" /* 6125 */;
 import size from "module_2" /* 2 */;
 
 const StyleSheet = _mod17.StyleSheet;

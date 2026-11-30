@@ -3,9 +3,9 @@
 // Module 19233 (SearchNavigatorScreen)
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1112 */;
-import useBaseAppContainerDimensionsDefault from "useBaseAppContainerDimensions" /* 5224 */;
-import Pressables from "Pressables" /* 6152 */;
-import ArrowLargeLeftIcon from "ArrowLargeLeftIcon" /* 7195 */;
+import useBaseAppContainerDimensionsDefault from "useBaseAppContainerDimensions" /* 5225 */;
+import Pressables from "Pressables" /* 6153 */;
+import ArrowLargeLeftIcon from "ArrowLargeLeftIcon" /* 7196 */;
 import ThemedGradientDefault from "ThemedGradient" /* 10593 */;
 import SearchScreenSearchBarDefault from "SearchScreenSearchBar" /* 18957 */;
 import SearchScreenLayoutDefault from "SearchScreenLayout" /* 18966 */;
@@ -16,7 +16,7 @@ require = fn;
 const View = fn(17).View;
 const jsxProd = fn(21);
 ({ jsx: hasOwnProperty, jsxs: closure_6, Fragment: metroImportDefault } = jsxProd);
-const createStyles = fn(5043);
+const createStyles = fn(5044);
 let obj2 = { wrapper: { backgroundColor: nativeDefault.colors.BACKGROUND_BASE_LOW, flex: 1 }, tabs: null, back: null };
 let obj3 = { backgroundColor: nativeDefault.colors.BACKGROUND_BASE_LOW, flex: 1 };
 obj2.tabs = { flex: 1, marginTop: nativeDefault.space.PX_16 };

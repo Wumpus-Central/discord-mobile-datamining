@@ -3,9 +3,9 @@
 // Module 17662 (VEVOOPropTintColor)
 import nativeDefault from "native" /* 575 */;
 import utils_ColorUtils from "utils/ColorUtils" /* 1089 */;
-import ColorUtils from "ColorUtils" /* 5040 */;
-import FormSwitch from "FormSwitch" /* 7550 */;
-import Form from "Form" /* 8088 */;
+import ColorUtils from "ColorUtils" /* 5041 */;
+import FormSwitch from "FormSwitch" /* 7551 */;
+import Form from "Form" /* 8089 */;
 import showCustomColorPickerActionSheetDefault from "showCustomColorPickerActionSheet" /* 16046 */;
 import VEVOO from "VEVOO" /* 17659 */;
 import _slicedToArray from "module_32" /* 32 */;
@@ -15,11 +15,11 @@ const require = globalThis.__r;
 
 require = fn;
 const View = fn(17).View;
-const VEVOOStore = fn(5612);
+const VEVOOStore = fn(5613);
 ({ getVisualEffectViewOverrides: closure_6, setVisualEffectViewOverides: metroImportDefault } = VEVOOStore);
 const jsxProd = fn(21);
 ({ jsx: closure_8, Fragment: closure_9, jsxs: closure_10 } = jsxProd);
-const createStyles = fn(5043);
+const createStyles = fn(5044);
 let obj = { tintColor: null };
 let size = { width: nativeDefault.space.PX_32, height: nativeDefault.space.PX_32, backgroundColor: nativeDefault.unsafe_rawColors.PRIMARY_700, borderRadius: nativeDefault.radii.sm };
 obj.tintColor = size;

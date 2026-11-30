@@ -2,7 +2,7 @@
 
 // Module 12275 (StampXIcon)
 import nativeDefault from "native" /* 575 */;
-import BaseIconImage from "BaseIconImage" /* 5729 */;
+import BaseIconImage from "BaseIconImage" /* 5730 */;
 import _mod12276 from "module_12276" /* 12276 */;
 import noop from "module_19" /* 19 */;
 

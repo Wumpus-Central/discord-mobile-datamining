@@ -2,7 +2,7 @@
 
 // Module 17235 (CarIcon)
 import nativeDefault from "native" /* 575 */;
-import BaseIconImage from "BaseIconImage" /* 5729 */;
+import BaseIconImage from "BaseIconImage" /* 5730 */;
 import _mod17236 from "module_17236" /* 17236 */;
 import noop from "module_19" /* 19 */;
 

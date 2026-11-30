@@ -2,9 +2,9 @@
 
 // Module 19402 (useExternalPipEnabler)
 import ExternalPipEnablerState from "ExternalPipEnablerState" /* 19403 */;
-import ChannelRTCStore from "ChannelRTCStore" /* 6933 */;
+import ChannelRTCStore from "ChannelRTCStore" /* 6934 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
-import RTCConnectionStore from "RTCConnectionStore" /* 5851 */;
+import RTCConnectionStore from "RTCConnectionStore" /* 5852 */;
 
 require = fn;
 const size = fn(2);

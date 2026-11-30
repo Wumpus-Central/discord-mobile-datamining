@@ -1,7 +1,7 @@
 // === Module 16504: PremiumPlanSelectSettingScreen ===
 
 // Module 16504 (PremiumPlanSelectSettingScreen)
-import useSettingNavigationRoute from "useSettingNavigationRoute" /* 7350 */;
+import useSettingNavigationRoute from "useSettingNavigationRoute" /* 7351 */;
 import PremiumPlanSelectDefault from "PremiumPlanSelect" /* 14011 */;
 import noop from "module_19" /* 19 */;
 

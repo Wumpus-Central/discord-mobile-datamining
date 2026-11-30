@@ -1,9 +1,9 @@
 // === Module 14254: GameProfileReportButton ===
 
 // Module 14254 (GameProfileReportButton)
-import asyncRequireImpl from "asyncRequireImpl" /* 2120 */;
-import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5257 */;
-import ModalActionCreatorsDefault from "ModalActionCreators" /* 6130 */;
+import asyncRequireImpl from "asyncRequireImpl" /* 2121 */;
+import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5258 */;
+import ModalActionCreatorsDefault from "ModalActionCreators" /* 6131 */;
 import GameProfileAnalyticUtils from "GameProfileAnalyticUtils" /* 8755 */;
 import GameDetectionReportModal from "GameDetectionReportModal" /* 14255 */;
 import noop from "module_19" /* 19 */;
@@ -28,5 +28,5 @@ export default function GameProfileReportButton(applicationId) {
   const intl = applicationId(1112).intl;
   obj.text = intl.string(applicationId(1112).t.qP2cXd);
   obj.onPress = callback;
-  return jsx(applicationId(5641).Button, { variant: "secondary", size: "md", text: null, onPress: null });
+  return jsx(applicationId(5642).Button, { variant: "secondary", size: "md", text: null, onPress: null });
 };

@@ -1,7 +1,7 @@
 // === Module 14269: MapleSyrupExperiments ===
 
 // Module 14269 (MapleSyrupExperiments)
-import ApexExperiment_mod from "ApexExperiment" /* 1451 */;
+import ApexExperiment_mod from "ApexExperiment" /* 1452 */;
 import size from "module_2" /* 2 */;
 
 let ApexExperiment = ApexExperiment_mod;

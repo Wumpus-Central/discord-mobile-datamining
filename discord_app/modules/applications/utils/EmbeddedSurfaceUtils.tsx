@@ -1,6 +1,6 @@
-// === Module 2151: EmbeddedSurfaceUtils ===
+// === Module 2152: EmbeddedSurfaceUtils ===
 
-// Module 2151 (EmbeddedSurfaceUtils)
+// Module 2152 (EmbeddedSurfaceUtils)
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/applications/utils/EmbeddedSurfaceUtils.tsx");

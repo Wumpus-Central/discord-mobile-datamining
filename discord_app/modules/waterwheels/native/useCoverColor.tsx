@@ -2,7 +2,7 @@
 
 // Module 18046 (useCoverColor)
 import _modDef671 from "module_671" /* 671 */;
-import privDefault from "priv" /* 1455 */;
+import privDefault from "priv" /* 1456 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
@@ -160,7 +160,7 @@ function fetchCoverColor(arg0, uri) {
     return obj2.pending;
   }
 }
-const sum = fn(5050).WCAGContrastRatios.Text + 0.3;
+const sum = fn(5051).WCAGContrastRatios.Text + 0.3;
 let closure_7 = new privDefault({ max: 256 });
 const size = fn(2);
 let result = size.fileFinishedImporting("modules/waterwheels/native/useCoverColor.tsx");

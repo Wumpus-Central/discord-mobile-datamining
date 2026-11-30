@@ -2,12 +2,12 @@
 
 // Module 13116 (useIsPrimaryEntryPointDisabled)
 import util from "util" /* 1112 */;
-import PlatformUtils from "PlatformUtils" /* 1379 */;
-import getPlatformDefault from "getPlatform" /* 5694 */;
+import PlatformUtils from "PlatformUtils" /* 1380 */;
+import getPlatformDefault from "getPlatform" /* 5695 */;
 import ActivitiesInTextUtils from "ActivitiesInTextUtils" /* 10110 */;
 import getEmbeddedActivityLaunchability from "getEmbeddedActivityLaunchability" /* 10127 */;
 import useActivityShelfItem from "useActivityShelfItem" /* 13029 */;
-import ApplicationRecord from "ApplicationRecord" /* 2143 */;
+import ApplicationRecord from "ApplicationRecord" /* 2144 */;
 
 require = fn;
 const size = fn(2);

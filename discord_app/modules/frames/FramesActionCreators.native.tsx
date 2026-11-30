@@ -3,7 +3,7 @@
 // Module 9998 (FramesActionCreators)
 import _launchFrameAll from "_launchFrame" /* 10000 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
-import VoiceStateStore from "VoiceStateStore" /* 5691 */;
+import VoiceStateStore from "VoiceStateStore" /* 5692 */;
 
 const require = fn;
 let closure_6 = async function _launchFrameOnNative() {

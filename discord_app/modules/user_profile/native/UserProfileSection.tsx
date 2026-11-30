@@ -2,18 +2,18 @@
 
 // Module 12073 (UserProfileSection)
 import nativeDefault from "native" /* 575 */;
-import ColorUtils from "ColorUtils" /* 5040 */;
-import native from "native" /* 5104 */;
-import Text_Text from "Text/Text" /* 5634 */;
-import useProfileThemeValues from "useProfileThemeValues" /* 7534 */;
-import FormDivider from "FormDivider" /* 8094 */;
+import ColorUtils from "ColorUtils" /* 5041 */;
+import native from "native" /* 5105 */;
+import Text_Text from "Text/Text" /* 5635 */;
+import useProfileThemeValues from "useProfileThemeValues" /* 7535 */;
+import FormDivider from "FormDivider" /* 8095 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
 const View = fn(17).View;
 const jsxProd = fn(21);
 ({ jsx: c3, jsxs: closure_4 } = jsxProd);
-const createStyles = fn(5043);
+const createStyles = fn(5044);
 let obj2 = { titleContainer: { flexDirection: "row", marginBottom: 12, justifyContent: "space-between" }, title: { flexDirection: "row" }, section: { marginHorizontal: 12, marginTop: 12, marginBottom: 8 }, contentContainer: { borderWidth: 1, borderRadius: nativeDefault.radii.sm, borderColor: nativeDefault.colors.BORDER_SUBTLE } };
 let closure_5 = createStyles.createStyles(obj2);
 const size = fn(2);

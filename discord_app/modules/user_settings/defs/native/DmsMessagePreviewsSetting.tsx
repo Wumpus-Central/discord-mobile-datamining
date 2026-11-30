@@ -2,8 +2,8 @@
 
 // Module 16943 (DmsMessagePreviewsSetting)
 import util from "util" /* 1112 */;
-import UserSettings from "UserSettings" /* 4868 */;
-import ChannelListLayoutTypes from "ChannelListLayoutTypes" /* 5704 */;
+import UserSettings from "UserSettings" /* 4869 */;
+import ChannelListLayoutTypes from "ChannelListLayoutTypes" /* 5705 */;
 import useMessagePreviews from "useMessagePreviews" /* 16944 */;
 import noop from "module_19" /* 19 */;
 

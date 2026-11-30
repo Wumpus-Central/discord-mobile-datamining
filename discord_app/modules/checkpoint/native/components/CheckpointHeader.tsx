@@ -5,21 +5,21 @@ import _mod17 from "module_17" /* 17 */;
 import initialize from "initialize" /* 504 */;
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1112 */;
-import useSafeAreaInsetsDefault from "useSafeAreaInsets" /* 1629 */;
-import HapticUtils from "HapticUtils" /* 5259 */;
-import ModalActionCreatorsDefault from "ModalActionCreators" /* 6130 */;
-import _modDef6427 from "module_6427" /* 6427 */;
+import useSafeAreaInsetsDefault from "useSafeAreaInsets" /* 1630 */;
+import HapticUtils from "HapticUtils" /* 5260 */;
+import ModalActionCreatorsDefault from "ModalActionCreators" /* 6131 */;
 import _modDef6428 from "module_6428" /* 6428 */;
-import VoiceNormalIcon2 from "VoiceNormalIcon" /* 7167 */;
-import XSmallIcon from "XSmallIcon" /* 7247 */;
+import _modDef6429 from "module_6429" /* 6429 */;
+import VoiceNormalIcon2 from "VoiceNormalIcon" /* 7168 */;
+import XSmallIcon from "XSmallIcon" /* 7248 */;
 import VoiceXIcon from "VoiceXIcon" /* 10403 */;
 import CheckpointActionCreators from "CheckpointActionCreators" /* 12637 */;
 import CheckpointHeaderButtonDefault from "CheckpointHeaderButton" /* 12655 */;
 import CheckpointApngPlayerDefault from "CheckpointApngPlayer" /* 12863 */;
 import CheckpointStore from "CheckpointStore" /* 12629 */;
-import CheckpointConstants from "CheckpointConstants" /* 6396 */;
+import CheckpointConstants from "CheckpointConstants" /* 6397 */;
 import jsxProd from "jsxProd" /* 21 */;
-import createStyles from "createStyles" /* 5043 */;
+import createStyles from "createStyles" /* 5044 */;
 import size_mod from "module_2" /* 2 */;
 
 function handleClose() {
@@ -42,11 +42,11 @@ let result = size.fileFinishedImporting("modules/checkpoint/native/components/Ch
 export default function CheckpointHeader(logoAnimatedUri) {
   logoAnimatedUri = logoAnimatedUri.logoAnimatedUri;
   if (logoAnimatedUri === undefined) {
-    logoAnimatedUri = _modDef6427;
+    logoAnimatedUri = _modDef6428;
   }
   let logoStaticUri = logoAnimatedUri.logoStaticUri;
   if (logoStaticUri === undefined) {
-    logoStaticUri = _modDef6428;
+    logoStaticUri = _modDef6429;
   }
   let color = logoAnimatedUri.color;
   if (color === undefined) {

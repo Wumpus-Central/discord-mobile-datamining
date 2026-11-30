@@ -1,7 +1,7 @@
-// === Module 7555: UserProfileRoleUtils ===
+// === Module 7556: UserProfileRoleUtils ===
 
-// Module 7555 (UserProfileRoleUtils)
-import GuildRoleUtils from "GuildRoleUtils" /* 4953 */;
+// Module 7556 (UserProfileRoleUtils)
+import GuildRoleUtils from "GuildRoleUtils" /* 4954 */;
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/user_profile/UserProfileRoleUtils.tsx");

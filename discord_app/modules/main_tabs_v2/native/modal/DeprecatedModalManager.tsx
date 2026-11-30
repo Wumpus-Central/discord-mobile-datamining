@@ -1,15 +1,15 @@
 // === Module 19915: DeprecatedModalManager ===
 
 // Module 19915 (DeprecatedModalManager)
-import NavigationRouteUtils from "NavigationRouteUtils" /* 5219 */;
-import RootNavigationRef from "RootNavigationRef" /* 5220 */;
-import getDeprecatedModalDataDefault from "getDeprecatedModalData" /* 6131 */;
+import NavigationRouteUtils from "NavigationRouteUtils" /* 5220 */;
+import RootNavigationRef from "RootNavigationRef" /* 5221 */;
+import getDeprecatedModalDataDefault from "getDeprecatedModalData" /* 6132 */;
 import isFullScreenVerificationModalRequiredDefault from "isFullScreenVerificationModalRequired" /* 19831 */;
-import GuildSettingsStore from "GuildSettingsStore" /* 8575 */;
+import GuildSettingsStore from "GuildSettingsStore" /* 8576 */;
 import CreateInviteModalStore from "CreateInviteModalStore" /* 10431 */;
 import NotificationSettingsModalStore from "NotificationSettingsModalStore" /* 19916 */;
-import UserRequiredActionStore from "UserRequiredActionStore" /* 4886 */;
-import AutomaticLifecycleManager from "AutomaticLifecycleManager" /* 7475 */;
+import UserRequiredActionStore from "UserRequiredActionStore" /* 4887 */;
+import AutomaticLifecycleManager from "AutomaticLifecycleManager" /* 7476 */;
 
 require = fn;
 function handlePushedModal(modal) {

@@ -1,37 +1,37 @@
 // === Module 19094: AutoAnalytics ===
 
 // Module 19094 (AutoAnalytics)
-import GlobalUtils from "GlobalUtils" /* 1255 */;
-import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1256 */;
-import FavoritesUtils from "FavoritesUtils" /* 4917 */;
-import AppAnalyticsUtils from "AppAnalyticsUtils" /* 6013 */;
-import getChannelOpenedMetadata from "getChannelOpenedMetadata" /* 8171 */;
-import trackChannelOpenedClickstreamDefault from "trackChannelOpenedClickstream" /* 8175 */;
+import GlobalUtils from "GlobalUtils" /* 1256 */;
+import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1257 */;
+import FavoritesUtils from "FavoritesUtils" /* 4918 */;
+import AppAnalyticsUtils from "AppAnalyticsUtils" /* 6014 */;
+import getChannelOpenedMetadata from "getChannelOpenedMetadata" /* 8172 */;
+import trackChannelOpenedClickstreamDefault from "trackChannelOpenedClickstream" /* 8176 */;
 import GuildThemeAnalyticsUtils from "GuildThemeAnalyticsUtils" /* 19095 */;
 import trackGuildViewedClickstreamDefault from "trackGuildViewedClickstream" /* 19096 */;
 import trackFavoritesGuildViewedDefault from "trackFavoritesGuildViewed" /* 19097 */;
 import getChannelOpenedRouteTrackingProps from "getChannelOpenedRouteTrackingProps" /* 19098 */;
 import noop from "module_19" /* 19 */;
-import ChannelRTCStore from "ChannelRTCStore" /* 6933 */;
-import GatewayConnectionStore from "GatewayConnectionStore" /* 5849 */;
-import GuildScheduledEventStore from "GuildScheduledEventStore" /* 5775 */;
-import StageInstanceStore from "StageInstanceStore" /* 4897 */;
-import ChannelStore from "ChannelStore" /* 4892 */;
-import GuildMemberStore from "GuildMemberStore" /* 4955 */;
-import GuildStore from "GuildStore" /* 4914 */;
-import MediaEngineStore from "MediaEngineStore" /* 2132 */;
-import NetworkStore from "NetworkStore" /* 5981 */;
-import RTCConnectionStore from "RTCConnectionStore" /* 5851 */;
-import SelectedChannelStore from "SelectedChannelStore" /* 4946 */;
-import SelectedGuildStore from "SelectedGuildStore" /* 5076 */;
-import SelfPresenceStore from "SelfPresenceStore" /* 7654 */;
-import UserGuildSettingsStore from "UserGuildSettingsStore" /* 6167 */;
-import UserStore from "UserStore" /* 1387 */;
+import ChannelRTCStore from "ChannelRTCStore" /* 6934 */;
+import GatewayConnectionStore from "GatewayConnectionStore" /* 5850 */;
+import GuildScheduledEventStore from "GuildScheduledEventStore" /* 5776 */;
+import StageInstanceStore from "StageInstanceStore" /* 4898 */;
+import ChannelStore from "ChannelStore" /* 4893 */;
+import GuildMemberStore from "GuildMemberStore" /* 4956 */;
+import GuildStore from "GuildStore" /* 4915 */;
+import MediaEngineStore from "MediaEngineStore" /* 2133 */;
+import NetworkStore from "NetworkStore" /* 5982 */;
+import RTCConnectionStore from "RTCConnectionStore" /* 5852 */;
+import SelectedChannelStore from "SelectedChannelStore" /* 4947 */;
+import SelectedGuildStore from "SelectedGuildStore" /* 5077 */;
+import SelfPresenceStore from "SelfPresenceStore" /* 7655 */;
+import UserGuildSettingsStore from "UserGuildSettingsStore" /* 6168 */;
+import UserStore from "UserStore" /* 1388 */;
 
 require = fn;
 const Constants = fn(1071);
 ({ AnalyticEvents: closure_18, GuildFeatures: closure_19 } = Constants);
-const isStaticChannelRoute = fn(4899).isStaticChannelRoute;
+const isStaticChannelRoute = fn(4900).isStaticChannelRoute;
 const jsx = fn(21).jsx;
 const PureComponent = noop.PureComponent;
 class AutoAnalytics extends PureComponent {

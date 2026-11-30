@@ -2,9 +2,9 @@
 
 // Module 18996 (GuildChannelRow)
 import nativeDefault from "native" /* 575 */;
-import useChannelNameDefault from "useChannelName" /* 5659 */;
-import FastImageDefault from "FastImage" /* 5730 */;
-import utils_ChannelUtils from "utils/ChannelUtils" /* 7096 */;
+import useChannelNameDefault from "useChannelName" /* 5660 */;
+import FastImageDefault from "FastImage" /* 5731 */;
+import utils_ChannelUtils from "utils/ChannelUtils" /* 7097 */;
 import SearchListRow from "SearchListRow" /* 18974 */;
 import ChannelContent from "ChannelContent" /* 18997 */;
 import renderChannelItem from "renderChannelItem" /* 18999 */;
@@ -22,7 +22,7 @@ function GuildChannelLabel(channel) {
 const View = fn(17).View;
 const layout = fn(9020).CHANNEL_LIST_SEARCH_LAYOUT;
 const jsx = fn(21).jsx;
-const createStyles = fn(5043);
+const createStyles = fn(5044);
 let obj = { container: { paddingVertical: 10 }, content: { flexDirection: "row", alignItems: "center" }, iconContainer: { marginRight: 0 }, simpleIcon: null };
 let size = { width: 20, height: 20, marginRight: 8, tintColor: nativeDefault.colors.TEXT_MUTED };
 obj.simpleIcon = size;

@@ -4,8 +4,8 @@
 import useStateFromStores from "useStateFromStores" /* 563 */;
 import ChangeLogActionCreatorsDefault from "ChangeLogActionCreators" /* 13431 */;
 import noop from "module_19" /* 19 */;
-import LocaleStore from "LocaleStore" /* 2189 */;
-import ChangelogStore from "ChangelogStore" /* 7848 */;
+import LocaleStore from "LocaleStore" /* 2190 */;
+import ChangelogStore from "ChangelogStore" /* 7849 */;
 
 require = fn;
 function useChangelog(changelogId, stateFromStores) {
@@ -66,7 +66,7 @@ function useChangelog(changelogId, stateFromStores) {
   }
   return obj4;
 }
-const ChangelogLoadState = fn(4945).ChangelogLoadState;
+const ChangelogLoadState = fn(4946).ChangelogLoadState;
 const size = fn(2);
 const result = size.fileFinishedImporting("modules/changelog/useCurrentChangelog.tsx");
 

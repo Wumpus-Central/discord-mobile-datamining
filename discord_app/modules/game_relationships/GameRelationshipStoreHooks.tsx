@@ -2,7 +2,7 @@
 
 // Module 14975 (GameRelationshipStoreHooks)
 import _slicedToArray from "module_32" /* 32 */;
-import GameRelationshipStore from "GameRelationshipStore" /* 8322 */;
+import GameRelationshipStore from "GameRelationshipStore" /* 8323 */;
 
 const require = globalThis.__r;
 

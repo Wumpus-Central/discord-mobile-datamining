@@ -1,8 +1,8 @@
 // === Module 9583: useNativeAndroidEmojiPickerEnabled ===
 
 // Module 9583 (useNativeAndroidEmojiPickerEnabled)
-import PlatformUtils from "PlatformUtils" /* 1379 */;
-import DatabaseManagerDefault from "DatabaseManager" /* 4938 */;
+import PlatformUtils from "PlatformUtils" /* 1380 */;
+import DatabaseManagerDefault from "DatabaseManager" /* 4939 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
 
 require = fn;

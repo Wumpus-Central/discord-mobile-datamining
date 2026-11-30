@@ -1,7 +1,7 @@
 // === Module 10251: allowPopups ===
 
 // Module 10251 (allowPopups)
-import Constants from "Constants" /* 2145 */;
+import Constants from "Constants" /* 2146 */;
 import size from "module_2" /* 2 */;
 
 Constants.APPLICATIONS_WITH_ALLOWED_POPUPS;

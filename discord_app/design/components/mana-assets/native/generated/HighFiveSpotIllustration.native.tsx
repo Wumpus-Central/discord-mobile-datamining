@@ -1,7 +1,7 @@
 // === Module 12351: HighFiveSpotIllustration ===
 
 // Module 12351 (HighFiveSpotIllustration)
-import assetHelpers from "assetHelpers" /* 7261 */;
+import assetHelpers from "assetHelpers" /* 7262 */;
 import _modDef12352 from "module_12352" /* 12352 */;
 import _modDef12353 from "module_12353" /* 12353 */;
 import _modDef12354 from "module_12354" /* 12354 */;

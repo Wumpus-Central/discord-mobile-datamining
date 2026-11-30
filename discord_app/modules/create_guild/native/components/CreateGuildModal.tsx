@@ -1,20 +1,20 @@
 // === Module 13712: CreateGuildModal ===
 
 // Module 13712 (CreateGuildModal)
-import discord_common_AnalyticsUtils from "discord_common/AnalyticsUtils" /* 1264 */;
-import NavigatorHeader from "NavigatorHeader" /* 7191 */;
+import discord_common_AnalyticsUtils from "discord_common/AnalyticsUtils" /* 1265 */;
+import NavigatorHeader from "NavigatorHeader" /* 7192 */;
 import CreateGuildModalActionCreatorsDefault from "CreateGuildModalActionCreators" /* 13711 */;
 import noop from "module_19" /* 19 */;
-import GuildChannelStore from "GuildChannelStore" /* 4973 */;
+import GuildChannelStore from "GuildChannelStore" /* 4974 */;
 
 require = fn;
 const Keyboard = fn(17).Keyboard;
-const CreateGuildConstants = fn(7335);
+const CreateGuildConstants = fn(7336);
 ({ CreateGuildModalStates: closure_6, GuildTemplateTriggers: metroImportDefault } = CreateGuildConstants);
 const Constants = fn(1071);
 ({ AnalyticEvents: closure_8, AnalyticsSections: closure_9 } = Constants);
 const jsx = fn(21).jsx;
-let impressionProperties = { impression_group: fn(1264).ImpressionGroups.GUILD_ADD_FLOW };
+let impressionProperties = { impression_group: fn(1265).ImpressionGroups.GUILD_ADD_FLOW };
 const size = fn(2);
 let result = size.fileFinishedImporting("modules/create_guild/native/components/CreateGuildModal.tsx");
 
@@ -107,8 +107,8 @@ export default function CreateGuildModal(channel) {
             const obj2 = closure_1(10437);
             const obj7 = { flow_type: constants4.GUILD_CREATE_MODAL, from_step: null, to_step: null };
             ({ CREATE_SERVER: obj5.from_step, GUILD_INVITE: obj5.to_step } = constants);
-            closure_1(1256).track(constants3.USER_FLOW_TRANSITION, obj7);
-            const obj4 = closure_1(1256);
+            closure_1(1257).track(constants3.USER_FLOW_TRANSITION, obj7);
+            const obj4 = closure_1(1257);
           }
           const obj = closure_0(13467);
         };
@@ -139,8 +139,8 @@ export default function CreateGuildModal(channel) {
             const obj2 = closure_1(10437);
             const obj7 = { flow_type: constants4.GUILD_CREATE_MODAL, from_step: null, to_step: null };
             ({ CREATE_SERVER: obj5.from_step, GUILD_INVITE: obj5.to_step } = constants);
-            closure_1(1256).track(constants3.USER_FLOW_TRANSITION, obj7);
-            const obj4 = closure_1(1256);
+            closure_1(1257).track(constants3.USER_FLOW_TRANSITION, obj7);
+            const obj4 = closure_1(1257);
           }
           const obj = closure_0(13467);
         };

@@ -4,12 +4,12 @@
 import _mod17 from "module_17" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1112 */;
-import asyncRequireImpl from "asyncRequireImpl" /* 2120 */;
-import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5257 */;
-import _modDef5740 from "module_5740" /* 5740 */;
-import actions_AlertActionCreatorsDefault from "actions/AlertActionCreators" /* 6047 */;
-import MessageActionCreatorsDefault from "MessageActionCreators" /* 8245 */;
-import _modDef8597 from "module_8597" /* 8597 */;
+import asyncRequireImpl from "asyncRequireImpl" /* 2121 */;
+import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5258 */;
+import _modDef5741 from "module_5741" /* 5741 */;
+import actions_AlertActionCreatorsDefault from "actions/AlertActionCreators" /* 6048 */;
+import MessageActionCreatorsDefault from "MessageActionCreators" /* 8246 */;
+import _modDef8598 from "module_8598" /* 8598 */;
 import getInviteURLDefault from "getInviteURL" /* 10441 */;
 import icons_ShareDefault from "icons/Share" /* 10460 */;
 import _modDef10463 from "module_10463" /* 10463 */;
@@ -27,9 +27,9 @@ import _modDef10492 from "module_10492" /* 10492 */;
 import _modDef10493 from "module_10493" /* 10493 */;
 import InstantInviteConstants from "InstantInviteConstants" /* 10436 */;
 import Constants from "Constants" /* 1071 */;
-import MetaQuestUtils from "MetaQuestUtils" /* 1626 */;
-import PlatformUtils_mod from "PlatformUtils" /* 1379 */;
-import DCDSendUtils_mod from "DCDSendUtils" /* 8414 */;
+import MetaQuestUtils from "MetaQuestUtils" /* 1627 */;
+import PlatformUtils_mod from "PlatformUtils" /* 1380 */;
+import DCDSendUtils_mod from "DCDSendUtils" /* 8415 */;
 import InstantInviteUtils_mod from "instant_invite/InstantInviteUtils" /* 10430 */;
 import size from "module_2" /* 2 */;
 
@@ -43,7 +43,7 @@ const items = [
     type: obj.SHARE,
     icon: icons_ShareDefault,
     isAvailable: Promise.resolve(true),
-    IconComponent: _modDef8597,
+    IconComponent: _modDef8598,
     backgroundColor: nativeDefault.unsafe_rawColors.BRAND_500,
     getLabel() {
       const intl = util.intl;
@@ -69,7 +69,7 @@ let obj2 = {
   type: obj.SHARE,
   icon: icons_ShareDefault,
   isAvailable: Promise.resolve(true),
-  IconComponent: _modDef8597,
+  IconComponent: _modDef8598,
   backgroundColor: nativeDefault.unsafe_rawColors.BRAND_500,
   getLabel() {
     const intl = util.intl;
@@ -84,7 +84,7 @@ items[1] = {
   type: obj.COPY,
   icon: _modDef10463,
   isAvailable: Promise.resolve(true),
-  IconComponent: _modDef5740,
+  IconComponent: _modDef5741,
   getLabel() {
     const intl = util.intl;
     return intl.string(util.t.WqhZss);
@@ -140,11 +140,11 @@ obj5.onPress = function onPress(channel) {
   let obj = channel(10430);
   const tmp = channel;
   if (obj2.isIOS()) {
-    code(5257).hideActionSheet();
-    let obj3 = code(5257);
+    code(5258).hideActionSheet();
+    let obj3 = code(5258);
   }
-  obj2 = channel(1379);
-  tmp(8414).sendSMS({ body: message }, (arg0, arg1, arg2) => {
+  obj2 = channel(1380);
+  tmp(8415).sendSMS({ body: message }, (arg0, arg1, arg2) => {
     if (arg0) {
       const obj2 = { inviteKey: code, channelId: null, messageId: null, location: "SMS Option", overrideProperties: null };
       let id;
@@ -166,7 +166,7 @@ obj5.onPress = function onPress(channel) {
       actions_AlertActionCreatorsDefault.show(obj5);
     }
   });
-  const tmpResult = tmp(8414);
+  const tmpResult = tmp(8415);
 };
 items[3] = obj5;
 const obj6 = { type: obj.MAIL, fullIcon: null, icon: null, isAvailable: null, getLabel: null, onPress: null };
@@ -196,11 +196,11 @@ obj6.onPress = function onPress(channel) {
   let obj = channel(10430);
   const tmp = channel;
   if (obj2.isIOS()) {
-    code(5257).hideActionSheet();
-    let obj3 = code(5257);
+    code(5258).hideActionSheet();
+    let obj3 = code(5258);
   }
-  obj2 = channel(1379);
-  tmp(8414).sendMail({ subject: "", body: message }, (arg0, arg1, arg2, arg3) => {
+  obj2 = channel(1380);
+  tmp(8415).sendMail({ subject: "", body: message }, (arg0, arg1, arg2, arg3) => {
     if (arg0) {
       const obj2 = { inviteKey: code, channelId: null, messageId: null, location: "Email Option", overrideProperties: null };
       let id;
@@ -222,7 +222,7 @@ obj6.onPress = function onPress(channel) {
       actions_AlertActionCreatorsDefault.show(obj5);
     }
   });
-  const tmpResult = tmp(8414);
+  const tmpResult = tmp(8415);
 };
 items[4] = obj6;
 const obj7 = { type: obj.FB_MESSENGER, fullIcon: _modDef10488, isAvailable: null, getLabel: null, onPress: null };

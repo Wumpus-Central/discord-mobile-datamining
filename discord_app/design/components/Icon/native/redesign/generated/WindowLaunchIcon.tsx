@@ -2,7 +2,7 @@
 
 // Module 14111 (WindowLaunchIcon)
 import nativeDefault from "native" /* 575 */;
-import BaseIconImage from "BaseIconImage" /* 5729 */;
+import BaseIconImage from "BaseIconImage" /* 5730 */;
 import _mod14112 from "module_14112" /* 14112 */;
 import noop from "module_19" /* 19 */;
 

@@ -1,8 +1,8 @@
 // === Module 15910: fetchIsLinkTrusted ===
 
 // Module 15910 (fetchIsLinkTrusted)
-import HTTPUtils from "HTTPUtils" /* 1285 */;
-import URLUtilsDefault from "URLUtils" /* 1380 */;
+import HTTPUtils from "HTTPUtils" /* 1286 */;
+import URLUtilsDefault from "URLUtils" /* 1381 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 
 require = fn;

@@ -2,10 +2,10 @@
 
 // Module 18007 (useDefaultAuthorizationNotifiers)
 import util from "util" /* 1112 */;
-import _modDef3725 from "module_3725" /* 3725 */;
-import ToastActionCreatorsDefault from "ToastActionCreators" /* 5725 */;
+import _modDef3726 from "module_3726" /* 3726 */;
+import ToastActionCreatorsDefault from "ToastActionCreators" /* 5726 */;
 import noop from "module_19" /* 19 */;
-import AppStateStore from "AppStateStore" /* 2119 */;
+import AppStateStore from "AppStateStore" /* 2120 */;
 
 const require = globalThis.__r;
 
@@ -56,7 +56,7 @@ export function useDefaultAuthorizationNotifiers(startAuthorization, hasAlreadyL
             if (flag) {
               const obj2 = { text: null };
               const intl = util.intl;
-              obj2.text = intl.string(_modDef3725.uG6teD);
+              obj2.text = intl.string(_modDef3726.uG6teD);
               ToastActionCreatorsDefault.open("account-linked-toast", obj2);
             }
           }

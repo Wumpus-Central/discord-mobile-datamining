@@ -3,7 +3,7 @@
 // Module 13335 (SearchActionCreators)
 import applyDefault from "apply" /* 12 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
-import UserSettingsProtoActionCreators from "UserSettingsProtoActionCreators" /* 4873 */;
+import UserSettingsProtoActionCreators from "UserSettingsProtoActionCreators" /* 4874 */;
 import SearchTabsFetchManagerDefault from "SearchTabsFetchManager" /* 13336 */;
 import size from "module_2" /* 2 */;
 

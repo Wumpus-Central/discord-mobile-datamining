@@ -2,7 +2,7 @@
 
 // Module 12646 (EmojiSlightlySmilingFaceIcon)
 import nativeDefault from "native" /* 575 */;
-import BaseIconImage from "BaseIconImage" /* 5729 */;
+import BaseIconImage from "BaseIconImage" /* 5730 */;
 import _mod12647 from "module_12647" /* 12647 */;
 import noop from "module_19" /* 19 */;
 

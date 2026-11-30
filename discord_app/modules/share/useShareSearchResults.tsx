@@ -5,9 +5,9 @@ import formatResultsDefault from "formatResults" /* 8946 */;
 import QuickSwitcherActionCreators from "QuickSwitcherActionCreators" /* 11536 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
-import GatewayConnectionStore from "GatewayConnectionStore" /* 5849 */;
+import GatewayConnectionStore from "GatewayConnectionStore" /* 5850 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
-import FrecencyStore from "FrecencyStore" /* 6985 */;
+import FrecencyStore from "FrecencyStore" /* 6986 */;
 
 require = fn;
 const ALLOWED_TYPES = fn(8962).ALLOWED_TYPES;

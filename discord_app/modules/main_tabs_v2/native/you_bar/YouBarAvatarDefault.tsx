@@ -2,8 +2,8 @@
 
 // Module 18193 (YouBarAvatarDefault)
 import nativeDefault from "native" /* 575 */;
-import native from "native" /* 1186 */;
-import useToken from "useToken" /* 5607 */;
+import native from "native" /* 1187 */;
+import useToken from "useToken" /* 5608 */;
 import ClipView from "ClipView" /* 9421 */;
 import ReactionIcon from "ReactionIcon" /* 9705 */;
 import noop from "module_19" /* 19 */;
@@ -90,7 +90,7 @@ const YouBarConstants = fn(16698);
 const StatusTypes = fn(1071).StatusTypes;
 const jsxProd = fn(21);
 ({ jsx: closure_12, jsxs: map1 } = jsxProd);
-const createStyles = fn(5043);
+const createStyles = fn(5044);
 let obj = { placeholderAvatar: { borderRadius: nativeDefault.radii.round, borderWidth: 1, borderColor: nativeDefault.colors.BORDER_SUBTLE, justifyContent: "center", alignItems: "center" }, placeholderAvatarBackground: null, avatarShadow: null };
 let rect = { position: "absolute", top: 0, left: 0, right: 0, bottom: 0, backgroundColor: nativeDefault.colors.BACKGROUND_MOD_SUBTLE, borderRadius: nativeDefault.radii.round };
 obj.placeholderAvatarBackground = rect;

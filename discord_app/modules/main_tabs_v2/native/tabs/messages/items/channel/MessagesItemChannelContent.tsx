@@ -3,13 +3,13 @@
 // Module 17778 (MessagesItemChannelContent)
 import SnowflakeUtilsDefault from "SnowflakeUtils" /* 11 */;
 import nativeDefault from "native" /* 575 */;
-import native from "native" /* 1186 */;
-import _modDef2169 from "module_2169" /* 2169 */;
-import useThemeDefault from "useTheme" /* 5252 */;
-import useChannelNameDefault from "useChannelName" /* 5659 */;
-import isChangelogChannelDefault from "isChangelogChannel" /* 6983 */;
-import _modDef7289 from "module_7289" /* 7289 */;
-import BotTagDefault from "BotTag" /* 8633 */;
+import native from "native" /* 1187 */;
+import _modDef2170 from "module_2170" /* 2170 */;
+import useThemeDefault from "useTheme" /* 5253 */;
+import useChannelNameDefault from "useChannelName" /* 5660 */;
+import isChangelogChannelDefault from "isChangelogChannel" /* 6984 */;
+import _modDef7290 from "module_7290" /* 7290 */;
+import BotTagDefault from "BotTag" /* 8634 */;
 import GuildTagDefault from "GuildTag" /* 8723 */;
 import _modDef9078 from "module_9078" /* 9078 */;
 import UsernameWithEffectsDefault from "UsernameWithEffects" /* 9810 */;
@@ -20,7 +20,7 @@ import useMessagePreviewsDefault from "useMessagePreviews" /* 16944 */;
 import usePrivateChannelWaveDefault from "usePrivateChannelWave" /* 17780 */;
 import MessagesItemChannelWaveDefault from "MessagesItemChannelWave" /* 17782 */;
 import noop from "module_19" /* 19 */;
-import ReadStateStore from "ReadStateStore" /* 6932 */;
+import ReadStateStore from "ReadStateStore" /* 6933 */;
 
 require = fn;
 function MessagesItemChannelContentIcon(selected) {
@@ -33,7 +33,7 @@ function MessagesItemChannelContentIcon(selected) {
     obj2.style = items;
     let tmp2 = timestampProducer(native.Icon, obj2);
   } else if (ignored) {
-    const obj3 = { source: _modDef7289, size: native.Icon.Sizes.EXTRA_SMALL, style: null };
+    const obj3 = { source: _modDef7290, size: native.Icon.Sizes.EXTRA_SMALL, style: null };
     const items1 = [, ];
     ({ channelIcon: arr3[0], channelIgnoredIcon: arr3[1] } = tmp);
     obj3.style = items1;
@@ -57,10 +57,10 @@ function MessagesItemChannelContentIcon(selected) {
   return tmp2;
 }
 const View = fn(17).View;
-const UnreadSetting = fn(6168).UnreadSetting;
+const UnreadSetting = fn(6169).UnreadSetting;
 const jsxProd = fn(21);
 ({ jsx: closure_6, jsxs: metroImportDefault, Fragment: closure_8 } = jsxProd);
-let createStyles = fn(5043);
+let createStyles = fn(5044);
 let obj = { content: { flex: 1 }, channelIcon: { alignSelf: "center" }, channelNameAndAccessories: { flexDirection: "row", alignItems: "center", width: "100%" }, channelIcons: { flexDirection: "row", alignItems: "center" }, channelAccessoriesContainer: { flexDirection: "row", justifyContent: "flex-end", marginLeft: nativeDefault.space.PX_4 }, channelAccessories: null, channelNameAndBadge: null, botTag: null, contentPadded: null };
 let obj3 = { flexDirection: "row", justifyContent: "flex-end", marginLeft: nativeDefault.space.PX_4 };
 obj.channelAccessories = { flexDirection: "row", justifyContent: "flex-end", alignItems: "center", borderRadius: nativeDefault.radii.xs, paddingHorizontal: nativeDefault.space.PX_4, paddingVertical: 1 };
@@ -71,7 +71,7 @@ obj.botTag = { marginRight: nativeDefault.space.PX_4 };
 let obj6 = { marginRight: nativeDefault.space.PX_4 };
 obj.contentPadded = { paddingRight: nativeDefault.space.PX_40 };
 let closure_9 = createStyles.createStyles(obj);
-createStyles = fn(5043);
+createStyles = fn(5044);
 let closure_10 = createStyles.createStyles((arg0, arg1, arg2) => {
   if (arg2) {
     let MOBILE_TEXT_HEADING_PRIMARY = nativeDefault.colors.TEXT_MUTED;
@@ -89,7 +89,7 @@ let closure_10 = createStyles.createStyles((arg0, arg1, arg2) => {
   const obj = { channelText: { color: MOBILE_TEXT_HEADING_PRIMARY }, channelName: { flexShrink: 1 }, timestamp: { color: tmp5(575).colors.TEXT_SUBTLE } };
   return obj;
 });
-createStyles = fn(5043);
+createStyles = fn(5044);
 let closure_11 = createStyles.createStyles((arg0) => {
   const obj = { channelIcon: { marginRight: nativeDefault.space.PX_4 }, channelMutedIcon: null, channelFavoriteIcon: null, channelIgnoredIcon: null };
   colors = nativeDefault.colors;
@@ -109,7 +109,7 @@ export default noop.memo(function MessagesItemChannelContent(channel) {
   ({ channelSelected, muted, ignored, blocked, hasUnreadMessages, hasNameplate } = channel);
   ({ favorite, hasActivity, resolvedUnreadSetting } = channel);
   let tmp5 = hasUnreadMessages;
-  const obj = channel(5065);
+  const obj = channel(5066);
   if (hasUnreadMessages) {
     tmp5 = resolvedUnreadSetting === UnreadSetting.ALL_MESSAGES;
   }
@@ -125,15 +125,15 @@ export default noop.memo(function MessagesItemChannelContent(channel) {
   }
   const tmp8 = closure_9();
   const tmp9 = closure_10(channelSelected, tmp5, tmp7);
-  const isThemeLightResult = channel(5065).isThemeLight(useThemeDefault());
+  const isThemeLightResult = channel(5066).isThemeLight(useThemeDefault());
   items = [ReadStateStore];
   const stateFromStores = channel(504).useStateFromStores(items, () => ReadStateStore.lastMessageId(channel.id));
   const tmp11 = useMessagePreviewsDefault(channel, { unread: hasUnreadMessages });
   let tmp12 = null != tmp11;
   if (tmp12) {
-    const obj3 = _modDef2169();
-    tmp12 = _modDef2169().diff(tmp11.timestamp, "hours") < 1 || !hasActivity || hasUnreadMessages;
-    const tmp13 = _modDef2169().diff(tmp11.timestamp, "hours") < 1 || !hasActivity || hasUnreadMessages;
+    const obj3 = _modDef2170();
+    tmp12 = _modDef2170().diff(tmp11.timestamp, "hours") < 1 || !hasActivity || hasUnreadMessages;
+    const tmp13 = _modDef2170().diff(tmp11.timestamp, "hours") < 1 || !hasActivity || hasUnreadMessages;
   }
   if (tmp12) {
     tmp12 = !isChangelogChannelDefault(channel.id);
@@ -155,7 +155,7 @@ export default noop.memo(function MessagesItemChannelContent(channel) {
   const waveShouldShow = tmp17.waveShouldShow;
   let obj4 = { variant: null, style: null, lineClamp: 1, ellipsizeMode: "tail" };
   const obj2 = { timestamp: SnowflakeUtilsDefault.extractTimestamp(id) };
-  obj4.variant = channel(5607).useToken(nativeDefault.modules.mobile.MESSAGES_ITEM_CHANNEL_NAME_TEXT_STYLE);
+  obj4.variant = channel(5608).useToken(nativeDefault.modules.mobile.MESSAGES_ITEM_CHANNEL_NAME_TEXT_STYLE);
   const items1 = [, ];
   ({ channelText: arr2[0], channelName: arr2[1] } = tmp9);
   obj4.style = items1;
@@ -177,7 +177,7 @@ export default noop.memo(function MessagesItemChannelContent(channel) {
   const obj9 = {};
   const merged = Object.assign(obj4);
   obj9.children = tmp16;
-  const items2 = [closure_6(channel(5634).Text, obj9), , ];
+  const items2 = [closure_6(channel(5635).Text, obj9), , ];
   let tmp20Result = null;
   if (tmp15) {
     const obj10 = { userId: channel.recipients[0], disabledTooltip: true };
@@ -224,7 +224,7 @@ export default noop.memo(function MessagesItemChannelContent(channel) {
       ({ channelText: arr8[0], timestamp: arr8[1] } = tmp9);
       obj17.style = items7;
       obj17.children = relativeTimestamp;
-      tmp20Result6 = closure_6(tmp(5634).Text, obj17);
+      tmp20Result6 = closure_6(tmp(5635).Text, obj17);
     }
     items6[1] = tmp20Result6;
     obj14.children = items6;
@@ -250,7 +250,7 @@ export default noop.memo(function MessagesItemChannelContent(channel) {
         str7 = str6;
       }
       obj19.color = str7;
-      obj19.layout = tmp(5704).ChannelListLayoutTypes.COZY_DRAWER_SMOL;
+      obj19.layout = tmp(5705).ChannelListLayoutTypes.COZY_DRAWER_SMOL;
       obj19.muted = muted;
       let tmp20Result7 = closure_6(tmp(10640).ChannelRowPreview, obj19);
     } else if (channel.isDM()) {
@@ -268,7 +268,7 @@ export default noop.memo(function MessagesItemChannelContent(channel) {
         const obj21 = { variant: "body-xs/medium", style: tmp9.channelText, lineClamp: 1, children: null };
         const intl = tmp(1112).intl;
         obj21.children = intl.string(tmp(1112).t.FL5T01);
-        tmp20Result7 = closure_6(tmp(5634).Text, obj21);
+        tmp20Result7 = closure_6(tmp(5635).Text, obj21);
       }
     }
     obj18.children = tmp20Result7;
@@ -302,5 +302,5 @@ export default noop.memo(function MessagesItemChannelContent(channel) {
     }
     const obj24 = { backgroundColor: combined };
   }
-  const tmpResult4 = channel(5607);
+  const tmpResult4 = channel(5608);
 });

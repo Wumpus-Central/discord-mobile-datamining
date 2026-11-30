@@ -3,7 +3,7 @@
 // Module 14920 (getActivityHeader)
 import Constants from "Constants" /* 1071 */;
 import util from "util" /* 1112 */;
-import ActivityTypes from "ActivityTypes" /* 6015 */;
+import ActivityTypes from "ActivityTypes" /* 6016 */;
 import StageChannelRichPresenceUtils from "StageChannelRichPresenceUtils" /* 11380 */;
 import parseProviderRouteHeadlessSessionIdDefault from "parseProviderRouteHeadlessSessionId" /* 14921 */;
 import getActivityPlatformDefault from "getActivityPlatform" /* 14922 */;

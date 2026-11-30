@@ -3,8 +3,8 @@
 // Module 14359 (OngoingCallStatusLabel)
 import noop from "module_19" /* 19 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
-import CallStore from "CallStore" /* 6940 */;
-import VoiceStateStore from "VoiceStateStore" /* 5691 */;
+import CallStore from "CallStore" /* 6941 */;
+import VoiceStateStore from "VoiceStateStore" /* 5692 */;
 
 const require = fn;
 const jsx = fn(21).jsx;

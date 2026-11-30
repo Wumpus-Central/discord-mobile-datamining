@@ -1,21 +1,21 @@
 // === Module 16331: useParentalControlSettings ===
 
 // Module 16331 (useParentalControlSettings)
-import preloaded_user_settings from "preloaded_user_settings" /* 1195 */;
-import UserSettingsUtils from "UserSettingsUtils" /* 7351 */;
-import SensitiveMediaGoreRedactionSettingsUtils from "SensitiveMediaGoreRedactionSettingsUtils" /* 8210 */;
-import useUserLinks from "useUserLinks" /* 8212 */;
-import useSelectedTeen from "useSelectedTeen" /* 8218 */;
+import preloaded_user_settings from "preloaded_user_settings" /* 1196 */;
+import UserSettingsUtils from "UserSettingsUtils" /* 7352 */;
+import SensitiveMediaGoreRedactionSettingsUtils from "SensitiveMediaGoreRedactionSettingsUtils" /* 8211 */;
+import useUserLinks from "useUserLinks" /* 8213 */;
+import useSelectedTeen from "useSelectedTeen" /* 8219 */;
 import ParentalControlledUserSettings from "ParentalControlledUserSettings" /* 16332 */;
 import FamilyCenterControlledSettingsUtils from "FamilyCenterControlledSettingsUtils" /* 16335 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import noop from "module_19" /* 19 */;
-import FamilyCenterControlledSettingsStore from "FamilyCenterControlledSettingsStore" /* 8216 */;
+import FamilyCenterControlledSettingsStore from "FamilyCenterControlledSettingsStore" /* 8217 */;
 
 const require = globalThis.__r;
 
 require = fn;
-const SafetyToastType = fn(7840).SafetyToastType;
+const SafetyToastType = fn(7841).SafetyToastType;
 const size = fn(2);
 const result = size.fileFinishedImporting("modules/parent_tools/hooks/useParentalControlSettings.tsx");
 
@@ -110,7 +110,7 @@ export function useDefaultGuildsRestricted() {
   return controlledSetting1;
 }
 export function useAllowFriendsFromMutualGuildsOnlyForTeen() {
-  const selectedTeen = controlledSetting(8218).useSelectedTeen();
+  const selectedTeen = controlledSetting(8219).useSelectedTeen();
   const ParentalControlledFriendSourceFlags = controlledSetting(16332).ParentalControlledFriendSourceFlags;
   let id;
   if (selectedTeen != null) {
@@ -171,16 +171,16 @@ export function useParentalControlledConsent(PERSONALIZATION) {
               items2 = [closure_0];
             }
             c4 = 1;
-            tmp3(8215).updateTeenConsents(tmp28, items1, items2);
+            tmp3(8216).updateTeenConsents(tmp28, items1, items2);
             c2 = 2;
             c5 = 1;
-            const obj3 = tmp3(8215);
+            const obj3 = tmp3(8216);
           }
         } else {
           if (1 === tmp7) {
             c4 = 0;
-            tmp3(7845).showFailedToast(constants.GENERIC_ERROR);
-            const obj2 = tmp3(7845);
+            tmp3(7846).showFailedToast(constants.GENERIC_ERROR);
+            const obj2 = tmp3(7846);
           } else if (arg0 === 1) {
             c5 = 3;
             throw value;

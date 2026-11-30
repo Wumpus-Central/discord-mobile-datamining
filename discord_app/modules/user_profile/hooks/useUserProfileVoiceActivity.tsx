@@ -1,9 +1,9 @@
 // === Module 14951: useUserProfileVoiceActivity ===
 
 // Module 14951 (useUserProfileVoiceActivity)
-import isEmbeddedActivityDefault from "isEmbeddedActivity" /* 8401 */;
-import PresenceStore from "PresenceStore" /* 6014 */;
-import VoiceStateStore from "VoiceStateStore" /* 5691 */;
+import isEmbeddedActivityDefault from "isEmbeddedActivity" /* 8402 */;
+import PresenceStore from "PresenceStore" /* 6015 */;
+import VoiceStateStore from "VoiceStateStore" /* 5692 */;
 
 const require = fn;
 const size = fn(2);

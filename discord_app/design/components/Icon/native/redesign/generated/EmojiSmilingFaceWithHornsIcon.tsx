@@ -2,7 +2,7 @@
 
 // Module 17019 (EmojiSmilingFaceWithHornsIcon)
 import nativeDefault from "native" /* 575 */;
-import BaseIconImage from "BaseIconImage" /* 5729 */;
+import BaseIconImage from "BaseIconImage" /* 5730 */;
 import _mod17020 from "module_17020" /* 17020 */;
 import noop from "module_19" /* 19 */;
 

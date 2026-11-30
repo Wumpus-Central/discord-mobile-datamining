@@ -2,8 +2,8 @@
 
 // Module 15249 (TwitchApplicationRecord)
 import util from "util" /* 1112 */;
-import PlatformsDefault from "Platforms" /* 6178 */;
-import ApplicationRecord from "ApplicationRecord" /* 2143 */;
+import PlatformsDefault from "Platforms" /* 6179 */;
+import ApplicationRecord from "ApplicationRecord" /* 2144 */;
 
 require = fn;
 let c3 = "twitch:";

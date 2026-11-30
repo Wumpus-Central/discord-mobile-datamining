@@ -3,17 +3,17 @@
 // Module 18359 (ICYMICardInCard)
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1112 */;
-import native from "native" /* 1186 */;
-import Text_Text from "Text/Text" /* 5634 */;
-import GuildIcon from "GuildIcon" /* 7052 */;
-import TextIcon2 from "TextIcon" /* 7146 */;
+import native from "native" /* 1187 */;
+import Text_Text from "Text/Text" /* 5635 */;
+import GuildIcon from "GuildIcon" /* 7053 */;
+import TextIcon2 from "TextIcon" /* 7147 */;
 import ClipView from "ClipView" /* 9421 */;
 import openDetailsActionSheet from "openDetailsActionSheet" /* 18358 */;
 import getIconForChannel from "getIconForChannel" /* 18360 */;
 import noop from "module_19" /* 19 */;
-import ChannelStore from "ChannelStore" /* 4892 */;
-import GuildMemberStore from "GuildMemberStore" /* 4955 */;
-import GuildStore from "GuildStore" /* 4914 */;
+import ChannelStore from "ChannelStore" /* 4893 */;
+import GuildMemberStore from "GuildMemberStore" /* 4956 */;
+import GuildStore from "GuildStore" /* 4915 */;
 
 const GuildIconDefault = GuildIcon;
 const ClipViewDefault = ClipView;

@@ -3,9 +3,9 @@
 // Module 17110 (SettingsNotificationScreen)
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1112 */;
-import Text_Text from "Text/Text" /* 5634 */;
-import Card from "Card" /* 6145 */;
-import CircleErrorIcon from "CircleErrorIcon" /* 7278 */;
+import Text_Text from "Text/Text" /* 5635 */;
+import Card from "Card" /* 6146 */;
+import CircleErrorIcon from "CircleErrorIcon" /* 7279 */;
 import SettingBuilders from "SettingBuilders" /* 11972 */;
 import NotificationPermissionUtil from "NotificationPermissionUtil" /* 13392 */;
 import SettingLayoutDefault from "SettingLayout" /* 16198 */;
@@ -55,7 +55,7 @@ let closure_5 = fn(17111).initializeAndroidNotificationSettingsStore;
 const MobileUserSettings = fn(9556).MobileUserSettings;
 const jsxProd = fn(21);
 ({ jsx: metroImportDefault, jsxs: closure_8, Fragment: closure_9 } = jsxProd);
-const createStyles = fn(5043);
+const createStyles = fn(5044);
 let obj = { card: { marginBottom: 8, borderColor: nativeDefault.unsafe_rawColors.YELLOW_300, borderWidth: 1, borderRadius: nativeDefault.radii.lg }, cardContent: { flexDirection: "row", alignItems: "center", gap: 8 }, text: { flex: 1 } };
 let closure_10 = createStyles.createStyles(obj);
 let obj3 = { marginBottom: 8, borderColor: nativeDefault.unsafe_rawColors.YELLOW_300, borderWidth: 1, borderRadius: nativeDefault.radii.lg };

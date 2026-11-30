@@ -1,9 +1,9 @@
-// === Module 7589: WishlistRecommendationRecord ===
+// === Module 7590: WishlistRecommendationRecord ===
 
-// Module 7589 (WishlistRecommendationRecord)
-import Record from "Record" /* 1407 */;
-import SKURecord from "SKURecord" /* 2167 */;
-import ApplicationRecord from "ApplicationRecord" /* 2143 */;
+// Module 7590 (WishlistRecommendationRecord)
+import Record from "Record" /* 1408 */;
+import SKURecord from "SKURecord" /* 2168 */;
+import ApplicationRecord from "ApplicationRecord" /* 2144 */;
 
 const prototype = function WishlistRecommendationRecord(skus) {
   const tmp5 = new prototype(tmp4, tmp3, tmp2, tmp);

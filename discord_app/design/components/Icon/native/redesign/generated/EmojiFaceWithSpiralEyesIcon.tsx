@@ -2,7 +2,7 @@
 
 // Module 17005 (EmojiFaceWithSpiralEyesIcon)
 import nativeDefault from "native" /* 575 */;
-import BaseIconImage from "BaseIconImage" /* 5729 */;
+import BaseIconImage from "BaseIconImage" /* 5730 */;
 import _mod17006 from "module_17006" /* 17006 */;
 import noop from "module_19" /* 19 */;
 

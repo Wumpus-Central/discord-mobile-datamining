@@ -1,7 +1,7 @@
 // === Module 18012: ChatControllersSpotIllustration ===
 
 // Module 18012 (ChatControllersSpotIllustration)
-import assetHelpers from "assetHelpers" /* 7261 */;
+import assetHelpers from "assetHelpers" /* 7262 */;
 import _modDef18013 from "module_18013" /* 18013 */;
 import _modDef18014 from "module_18014" /* 18014 */;
 import _modDef18015 from "module_18015" /* 18015 */;

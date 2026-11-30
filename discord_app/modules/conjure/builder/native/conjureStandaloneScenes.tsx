@@ -3,7 +3,7 @@
 // Module 18467 (conjureStandaloneScenes)
 import Constants from "Constants" /* 1071 */;
 import router_utils from "router_utils" /* 1098 */;
-import ChannelConstants from "ChannelConstants" /* 4899 */;
+import ChannelConstants from "ChannelConstants" /* 4900 */;
 import openConjureHomeScreenDefault from "openConjureHomeScreen" /* 11464 */;
 import size from "module_2" /* 2 */;
 

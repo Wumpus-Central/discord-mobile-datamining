@@ -2,7 +2,7 @@
 
 // Module 12130 (ExperimentalBannerPlusIcon)
 import nativeDefault from "native" /* 575 */;
-import BaseIconImage from "BaseIconImage" /* 5729 */;
+import BaseIconImage from "BaseIconImage" /* 5730 */;
 import _mod12131 from "module_12131" /* 12131 */;
 import noop from "module_19" /* 19 */;
 

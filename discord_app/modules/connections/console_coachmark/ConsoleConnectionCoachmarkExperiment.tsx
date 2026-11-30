@@ -2,8 +2,8 @@
 
 // Module 19139 (ConsoleConnectionCoachmarkExperiment)
 import initialize from "initialize" /* 504 */;
-import ConnectedAccountsStore from "ConnectedAccountsStore" /* 7462 */;
-import ConsentStore from "ConsentStore" /* 6841 */;
+import ConnectedAccountsStore from "ConnectedAccountsStore" /* 7463 */;
+import ConsentStore from "ConsentStore" /* 6842 */;
 
 require = fn;
 const Constants = fn(1071);
@@ -11,7 +11,7 @@ const Constants = fn(1071);
 let items = [, , ];
 ({ PLAYSTATION: arr[0], PLAYSTATION_STAGING: arr[1], XBOX: arr[2] } = PlatformTypes);
 const set = new Set(items);
-const ApexExperiment = fn(1451);
+const ApexExperiment = fn(1452);
 let obj2 = { name: "2026-11-console-connection-coachmark", kind: "user", defaultConfig: { enabled: false }, variations: null };
 const obj3 = { 1: null, 2: { enabled: true }, 3: { enabled: true } };
 obj3[3] = { enabled: true };

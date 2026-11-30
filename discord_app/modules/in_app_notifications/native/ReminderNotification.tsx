@@ -2,18 +2,18 @@
 
 // Module 11722 (ReminderNotification)
 import nativeDefault from "native" /* 575 */;
-import native from "native" /* 1186 */;
-import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1256 */;
-import ClockIcon from "ClockIcon" /* 5752 */;
-import ModalActionCreatorsDefault from "ModalActionCreators" /* 6130 */;
+import native from "native" /* 1187 */;
+import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1257 */;
+import ClockIcon from "ClockIcon" /* 5753 */;
+import ModalActionCreatorsDefault from "ModalActionCreators" /* 6131 */;
 import MessagePreviewTextDefault from "MessagePreviewText" /* 10638 */;
 import MessageNotificationHeaderDefault from "MessageNotificationHeader" /* 10679 */;
 import MediaPreviewRightAccessory from "MediaPreviewRightAccessory" /* 10681 */;
 import showForLaterModal from "showForLaterModal" /* 11723 */;
 import SavedMessagesTypes from "SavedMessagesTypes" /* 11724 */;
 import noop from "module_19" /* 19 */;
-import ChannelStore from "ChannelStore" /* 4892 */;
-import GuildStore from "GuildStore" /* 4914 */;
+import ChannelStore from "ChannelStore" /* 4893 */;
+import GuildStore from "GuildStore" /* 4915 */;
 
 require = fn;
 function NotificationAvatar(arg0) {
@@ -53,7 +53,7 @@ function NotificationBody(channel) {
   const items2 = [tmp10, ];
   if (!hasPreviewableMedia) {
     if (null == message.poll) {
-      const obj5 = { channel, message, color: "text-default", layout: tmp(5704).ChannelListLayoutTypes.COZY, variant: messagePreviewTextVariant, muted: false, lineClamp: num };
+      const obj5 = { channel, message, color: "text-default", layout: tmp(5705).ChannelListLayoutTypes.COZY, variant: messagePreviewTextVariant, muted: false, lineClamp: num };
       let tmp14 = closure_10(tmp(10640).ChannelRowPreview, obj5);
     }
     const obj6 = { children: null };
@@ -71,9 +71,9 @@ const InAppNotificationConstants = fn(10629);
 const AnalyticEvents = fn(1071).AnalyticEvents;
 const jsxProd = fn(21);
 ({ jsx: closure_10, jsxs: closure_11, Fragment: closure_12 } = jsxProd);
-const createStyles = fn(5043);
+const createStyles = fn(5044);
 let closure_13 = createStyles.createStyles({ cutoutIconContainer: { position: "absolute", right: 0, bottom: 0 }, avatarContainer: { position: "relative" }, rightAccessoryContainer: { marginLeft: RIGHT_ACCESSORY_LEFT_MARGIN } });
-let obj3 = { direction: fn(1186).CutoutDirection.BOTTOM_RIGHT, radius: 10, inset: -2 };
+let obj3 = { direction: fn(1187).CutoutDirection.BOTTOM_RIGHT, radius: 10, inset: -2 };
 let closure_16 = noop.memo(function RightAccessory(message) {
   message = message.message;
   const tmp = closure_13();

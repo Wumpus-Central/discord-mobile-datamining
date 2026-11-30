@@ -2,8 +2,8 @@
 
 // Module 20051 (useEmojiName)
 import _modDef38 from "module_38" /* 38 */;
-import UnicodeEmojisDefault from "UnicodeEmojis" /* 4989 */;
-import EmojiStore from "EmojiStore" /* 6883 */;
+import UnicodeEmojisDefault from "UnicodeEmojis" /* 4990 */;
+import EmojiStore from "EmojiStore" /* 6884 */;
 
 const require = fn;
 const size = fn(2);

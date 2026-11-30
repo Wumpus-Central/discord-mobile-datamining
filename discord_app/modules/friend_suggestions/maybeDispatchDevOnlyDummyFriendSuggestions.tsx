@@ -1,7 +1,7 @@
-// === Module 8328: maybeDispatchDevOnlyDummyFriendSuggestions ===
+// === Module 8329: maybeDispatchDevOnlyDummyFriendSuggestions ===
 
-// Module 8328 (maybeDispatchDevOnlyDummyFriendSuggestions)
-import UserStore from "UserStore" /* 1387 */;
+// Module 8329 (maybeDispatchDevOnlyDummyFriendSuggestions)
+import UserStore from "UserStore" /* 1388 */;
 
 const size = fn(2);
 const result = size.fileFinishedImporting("modules/friend_suggestions/maybeDispatchDevOnlyDummyFriendSuggestions.tsx");

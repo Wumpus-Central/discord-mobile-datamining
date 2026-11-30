@@ -4,11 +4,11 @@
 import nativeDefault from "native" /* 575 */;
 import ChannelTypes from "ChannelTypes" /* 1092 */;
 import util from "util" /* 1112 */;
-import FavoritesUtils from "FavoritesUtils" /* 4917 */;
-import ButtonConstants from "ButtonConstants" /* 5647 */;
-import StageChannelParticipants from "StageChannelParticipants" /* 6855 */;
-import FastList from "FastList" /* 7428 */;
-import ChannelListState from "ChannelListState" /* 8287 */;
+import FavoritesUtils from "FavoritesUtils" /* 4918 */;
+import ButtonConstants from "ButtonConstants" /* 5648 */;
+import StageChannelParticipants from "StageChannelParticipants" /* 6856 */;
+import FastList from "FastList" /* 7429 */;
+import ChannelListState from "ChannelListState" /* 8288 */;
 import Divider from "Divider" /* 13251 */;
 import CategoryChannel from "CategoryChannel" /* 17848 */;
 import ThreadChannelDefault from "ThreadChannel" /* 17856 */;
@@ -25,21 +25,21 @@ import GuildPowerupsProgressBar from "GuildPowerupsProgressBar" /* 17959 */;
 import VoiceChannel from "VoiceChannel" /* 17976 */;
 import SectionFooterHelpers from "SectionFooterHelpers" /* 17983 */;
 import noop from "module_19" /* 19 */;
-import StageChannelParticipantStore from "StageChannelParticipantStore" /* 6812 */;
-import ChannelStore from "ChannelStore" /* 4892 */;
-import GuildChannelStore from "GuildChannelStore" /* 4973 */;
-import SortedVoiceStateStore from "SortedVoiceStateStore" /* 5854 */;
+import StageChannelParticipantStore from "StageChannelParticipantStore" /* 6813 */;
+import ChannelStore from "ChannelStore" /* 4893 */;
+import GuildChannelStore from "GuildChannelStore" /* 4974 */;
+import SortedVoiceStateStore from "SortedVoiceStateStore" /* 5855 */;
 
 const DividerDefault = Divider;
 
 require = fn;
 const View = fn(17).View;
-const ChannelRecord = fn(4896);
+const ChannelRecord = fn(4897);
 ({ THREADED_CHANNEL_TYPES: hasOwnProperty, THREAD_CHANNEL_TYPES: closure_6 } = ChannelRecord);
-const RedesignChannelListConstants = fn(6123);
+const RedesignChannelListConstants = fn(6124);
 ({ CATEGORY_MARGIN_TOP: closure_10, getScaledCategoryRowHeight: closure_11, getScaledChannelRowHeight: closure_12, getScaledChannelSubtitleHeight: map1, STICKY_HEADER_MARGIN_BOTTOM: closure_14 } = RedesignChannelListConstants);
-const StaticChannelRoute = fn(4899).StaticChannelRoute;
-const GuildSidebarConstants = fn(8293);
+const StaticChannelRoute = fn(4900).StaticChannelRoute;
+const GuildSidebarConstants = fn(8294);
 ({ ChannelListChannelNoticeRow: closure_16, ChannelListGuildActionRow } = GuildSidebarConstants);
 const jsxProd = fn(21);
 ({ jsx: closure_18, jsxs: closure_19, Fragment: closure_20 } = jsxProd);
@@ -321,7 +321,7 @@ export function getChannelListSectionFooterSize(guildChannels, section, result) 
 }
 export function renderChannelListItem(arg0) {
   ({ guildChannels, section, row, selectedChannelId, guild, gameClaimMarkAsDismissed, applicationAccountLinkMarkAsDismissed, startApplicationAccountLinkAuthorization, accountLinkApplication } = arg0);
-  if (channel(8287).SECTION_INDEX_CHANNEL_NOTICES === section) {
+  if (channel(8288).SECTION_INDEX_CHANNEL_NOTICES === section) {
     const channelNoticeSection = guildChannels.getChannelNoticeSection();
     const row1 = channelNoticeSection.getRow(row);
     let tmp63 = null;
@@ -374,7 +374,7 @@ export function renderChannelListItem(arg0) {
       }
     }
     return tmp63;
-  } else if (tmp(8287).SECTION_INDEX_GUILD_ACTIONS === section) {
+  } else if (tmp(8288).SECTION_INDEX_GUILD_ACTIONS === section) {
     const guildActionSection = guildChannels.getGuildActionSection();
     const row2 = guildActionSection.getRow(row);
     let tmp44Result = null;
@@ -509,7 +509,7 @@ export function renderChannelListItem(arg0) {
             }
             const obj32 = { channel: record, selected: tmp5 };
             tmp9 = closure_18(selectedChannelId(17982), obj32);
-            tmpResult = tmp(4917);
+            tmpResult = tmp(4918);
           }
         }
         const obj33 = { channel: record, selected: tmp5 };

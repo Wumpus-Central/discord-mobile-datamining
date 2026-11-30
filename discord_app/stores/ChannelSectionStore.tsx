@@ -1,23 +1,23 @@
-// === Module 6952: ChannelSectionStore ===
+// === Module 6953: ChannelSectionStore ===
 
-// Module 6952 (ChannelSectionStore)
+// Module 6953 (ChannelSectionStore)
 import SnowflakeUtilsDefault from "SnowflakeUtils" /* 11 */;
 import initializeDefault from "initialize" /* 504 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import ComponentDispatchUtils from "ComponentDispatchUtils" /* 1107 */;
-import ApexExperiment from "ApexExperiment" /* 1451 */;
-import SidebarActionTypes from "SidebarActionTypes" /* 6954 */;
-import FriendsSidebarExperimentDefault from "FriendsSidebarExperiment" /* 6955 */;
-import FriendsSidebarTracking from "FriendsSidebarTracking" /* 6956 */;
-import ApplicationStore from "ApplicationStore" /* 2165 */;
-import ExperimentStore from "ExperimentStore" /* 5660 */;
-import SearchMessageStore from "SearchMessageStore" /* 6953 */;
-import ChannelStore from "ChannelStore" /* 4892 */;
-import GuildStore from "GuildStore" /* 4914 */;
-import PermissionStore from "PermissionStore" /* 4975 */;
-import SelectedChannelStore from "SelectedChannelStore" /* 4946 */;
-import SelectedGuildStore from "SelectedGuildStore" /* 5076 */;
-import UserStore from "UserStore" /* 1387 */;
+import ApexExperiment from "ApexExperiment" /* 1452 */;
+import SidebarActionTypes from "SidebarActionTypes" /* 6955 */;
+import FriendsSidebarExperimentDefault from "FriendsSidebarExperiment" /* 6956 */;
+import FriendsSidebarTracking from "FriendsSidebarTracking" /* 6957 */;
+import ApplicationStore from "ApplicationStore" /* 2166 */;
+import ExperimentStore from "ExperimentStore" /* 5661 */;
+import SearchMessageStore from "SearchMessageStore" /* 6954 */;
+import ChannelStore from "ChannelStore" /* 4893 */;
+import GuildStore from "GuildStore" /* 4915 */;
+import PermissionStore from "PermissionStore" /* 4976 */;
+import SelectedChannelStore from "SelectedChannelStore" /* 4947 */;
+import SelectedGuildStore from "SelectedGuildStore" /* 5077 */;
+import UserStore from "UserStore" /* 1388 */;
 
 require = fn;
 function setIsFriendsOpen(arg0, trackClose) {
@@ -136,7 +136,7 @@ function handlePermissionsChange() {
 }
 const Constants = fn(1071);
 ({ ChannelSections: closure_12, ComponentActions: map1 } = Constants);
-const ChannelConstants = fn(4899);
+const ChannelConstants = fn(4900);
 ({ isStaticChannelRoute: closure_14, buildGuildStaticChannelId: closure_15 } = ChannelConstants);
 const Permissions = fn(1082).Permissions;
 let c17 = false;

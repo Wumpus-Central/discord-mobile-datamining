@@ -1,24 +1,24 @@
-// === Module 6977: RecentMentionsStore ===
+// === Module 6978: RecentMentionsStore ===
 
-// Module 6977 (RecentMentionsStore)
+// Module 6978 (RecentMentionsStore)
 import applyDefault from "apply" /* 12 */;
 import initializeDefault from "initialize" /* 504 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
-import TimeUtils from "TimeUtils" /* 5827 */;
-import MessageRecordUtils from "MessageRecordUtils" /* 6393 */;
-import isMessageMentioned from "isMessageMentioned" /* 6775 */;
-import AgeGateUtils from "AgeGateUtils" /* 6833 */;
-import isSystemMessageDefault from "isSystemMessage" /* 6978 */;
-import shouldRemoveSelfMentionDefault from "shouldRemoveSelfMention" /* 6979 */;
-import MessageRecord from "MessageRecord" /* 4986 */;
+import TimeUtils from "TimeUtils" /* 5828 */;
+import MessageRecordUtils from "MessageRecordUtils" /* 6394 */;
+import isMessageMentioned from "isMessageMentioned" /* 6776 */;
+import AgeGateUtils from "AgeGateUtils" /* 6834 */;
+import isSystemMessageDefault from "isSystemMessage" /* 6979 */;
+import shouldRemoveSelfMentionDefault from "shouldRemoveSelfMention" /* 6980 */;
+import MessageRecord from "MessageRecord" /* 4987 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
-import ChannelStore from "ChannelStore" /* 4892 */;
-import MessageStore from "MessageStore" /* 6391 */;
-import ReadStateStore from "ReadStateStore" /* 6932 */;
-import RelationshipStore from "RelationshipStore" /* 4985 */;
-import SelectedGuildStore from "SelectedGuildStore" /* 5076 */;
-import UserGuildSettingsStore from "UserGuildSettingsStore" /* 6167 */;
-import UserStore from "UserStore" /* 1387 */;
+import ChannelStore from "ChannelStore" /* 4893 */;
+import MessageStore from "MessageStore" /* 6392 */;
+import ReadStateStore from "ReadStateStore" /* 6933 */;
+import RelationshipStore from "RelationshipStore" /* 4986 */;
+import SelectedGuildStore from "SelectedGuildStore" /* 5077 */;
+import UserGuildSettingsStore from "UserGuildSettingsStore" /* 6168 */;
+import UserStore from "UserStore" /* 1388 */;
 
 const isMessageMentionedDefault = isMessageMentioned;
 

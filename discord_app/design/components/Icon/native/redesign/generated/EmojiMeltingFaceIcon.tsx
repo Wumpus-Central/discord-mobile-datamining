@@ -2,7 +2,7 @@
 
 // Module 17007 (EmojiMeltingFaceIcon)
 import nativeDefault from "native" /* 575 */;
-import BaseIconImage from "BaseIconImage" /* 5729 */;
+import BaseIconImage from "BaseIconImage" /* 5730 */;
 import _mod17008 from "module_17008" /* 17008 */;
 import noop from "module_19" /* 19 */;
 

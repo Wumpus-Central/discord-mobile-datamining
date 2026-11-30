@@ -2,7 +2,7 @@
 
 // Module 9062 (ThumbsUpIcon)
 import nativeDefault from "native" /* 575 */;
-import BaseIconImage from "BaseIconImage" /* 5729 */;
+import BaseIconImage from "BaseIconImage" /* 5730 */;
 import _mod9063 from "module_9063" /* 9063 */;
 import noop from "module_19" /* 19 */;
 

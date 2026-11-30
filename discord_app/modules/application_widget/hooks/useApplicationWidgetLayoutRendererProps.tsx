@@ -1,14 +1,14 @@
 // === Module 14671: useApplicationWidgetLayoutRendererProps ===
 
 // Module 14671 (useApplicationWidgetLayoutRendererProps)
-import GlobalUtils from "GlobalUtils" /* 1255 */;
+import GlobalUtils from "GlobalUtils" /* 1256 */;
 import resolvedValuesFromUserApplicationIdentityProfile from "resolvedValuesFromUserApplicationIdentityProfile" /* 14619 */;
 import ApplicationAssetV2Utils from "ApplicationAssetV2Utils" /* 14676 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
 import ApplicationAssetsV2Store from "ApplicationAssetsV2Store" /* 14672 */;
 import UserApplicationIdentityStore from "UserApplicationIdentityStore" /* 14673 */;
-import LocaleStore from "LocaleStore" /* 2189 */;
+import LocaleStore from "LocaleStore" /* 2190 */;
 
 const require = globalThis.__r;
 

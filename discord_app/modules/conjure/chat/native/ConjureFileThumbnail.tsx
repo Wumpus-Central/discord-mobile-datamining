@@ -2,7 +2,7 @@
 
 // Module 18541 (ConjureFileThumbnail)
 import nativeDefault from "native" /* 575 */;
-import FastImageDefault from "FastImage" /* 5730 */;
+import FastImageDefault from "FastImage" /* 5731 */;
 import FileIcon from "FileIcon" /* 10663 */;
 import ConjureAttachmentTypes from "ConjureAttachmentTypes" /* 18506 */;
 import useConjureAttachmentImage from "useConjureAttachmentImage" /* 18542 */;

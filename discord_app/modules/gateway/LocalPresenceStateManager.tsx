@@ -2,7 +2,7 @@
 
 // Module 15148 (LocalPresenceStateManager)
 import rateLimitDefault from "rateLimit" /* 15150 */;
-import SelfPresenceStore from "SelfPresenceStore" /* 7654 */;
+import SelfPresenceStore from "SelfPresenceStore" /* 7655 */;
 import StateManager from "StateManager" /* 15149 */;
 
 class LocalPresenceStateManager extends tmp2 {

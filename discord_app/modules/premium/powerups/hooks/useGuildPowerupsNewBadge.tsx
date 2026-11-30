@@ -1,18 +1,18 @@
 // === Module 13506: useGuildPowerupsNewBadge ===
 
 // Module 13506 (useGuildPowerupsNewBadge)
-import DismissibleContentUtils from "DismissibleContentUtils" /* 4877 */;
+import DismissibleContentUtils from "DismissibleContentUtils" /* 4878 */;
 import useGuildPowerupNewPerkMarketingVersionDefault from "useGuildPowerupNewPerkMarketingVersion" /* 13501 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
-import GuildPowerupsStore from "GuildPowerupsStore" /* 8297 */;
+import GuildPowerupsStore from "GuildPowerupsStore" /* 8298 */;
 
 const require = globalThis.__r;
 
 require = fn;
-const constants = fn(8298).GuildPowerupNewPerkMarketingVersion;
-const ContentDismissActionType = fn(4889).ContentDismissActionType;
-let closure_8 = fn(4876).DismissibleContent.GUILD_POWERUP_NEW_PERK_AVAILABLE_BADGE;
+const constants = fn(8299).GuildPowerupNewPerkMarketingVersion;
+const ContentDismissActionType = fn(4890).ContentDismissActionType;
+let closure_8 = fn(4877).DismissibleContent.GUILD_POWERUP_NEW_PERK_AVAILABLE_BADGE;
 const size = fn(2);
 let result = size.fileFinishedImporting("modules/premium/powerups/hooks/useGuildPowerupsNewBadge.tsx");
 

@@ -3,17 +3,17 @@
 // Module 14291 (ConjureProjectsSheet)
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1112 */;
-import useSafeAreaInsetsDefault from "useSafeAreaInsets" /* 1629 */;
-import _modDef4245 from "module_4245" /* 4245 */;
-import BottomSheetModal from "BottomSheetModal" /* 5275 */;
-import useMountEffectDefault from "useMountEffect" /* 5604 */;
-import TableRowGroup from "TableRowGroup" /* 6140 */;
-import TableRow from "TableRow" /* 6144 */;
-import Search_SearchBar from "Search/SearchBar" /* 7406 */;
-import BottomSheetTitleHeader from "BottomSheetTitleHeader" /* 7507 */;
-import ActionSheet from "ActionSheet" /* 7546 */;
-import ConjureActionCreators from "ConjureActionCreators" /* 7667 */;
-import IconButton from "IconButton" /* 7944 */;
+import useSafeAreaInsetsDefault from "useSafeAreaInsets" /* 1630 */;
+import _modDef4246 from "module_4246" /* 4246 */;
+import BottomSheetModal from "BottomSheetModal" /* 5276 */;
+import useMountEffectDefault from "useMountEffect" /* 5605 */;
+import TableRowGroup from "TableRowGroup" /* 6141 */;
+import TableRow from "TableRow" /* 6145 */;
+import Search_SearchBar from "Search/SearchBar" /* 7407 */;
+import BottomSheetTitleHeader from "BottomSheetTitleHeader" /* 7508 */;
+import ActionSheet from "ActionSheet" /* 7547 */;
+import ConjureActionCreators from "ConjureActionCreators" /* 7668 */;
+import IconButton from "IconButton" /* 7945 */;
 import openConjureHomeScreenDefault from "openConjureHomeScreen" /* 11464 */;
 import _modDef11500 from "module_11500" /* 11500 */;
 import useConjureEntryPointPlacementDefault from "useConjureEntryPointPlacement" /* 14272 */;
@@ -29,7 +29,7 @@ function confirmPin() {
 }
 const jsxProd = fn(21);
 ({ jsx: hasOwnProperty, jsxs: closure_6 } = jsxProd);
-const createStyles = fn(5043);
+const createStyles = fn(5044);
 let closure_7 = createStyles.createStyles((arg0) => {
   const obj = { scrollContent: { gap: nativeDefault.space.PX_24, paddingBottom: nativeDefault.space.PX_16 + arg0 } };
   return obj;
@@ -51,12 +51,12 @@ export default function ConjureProjectsSheet() {
   });
   const obj = { title: null, trailing: null };
   const intl = util.intl;
-  obj.title = intl.string(_modDef4245.uk6jhJ);
+  obj.title = intl.string(_modDef4246.uk6jhJ);
   let tmp10Result;
   if ("you_screen" === placement) {
     const obj2 = { icon: _modDef11500, variant: "tertiary", size: "sm", accessibilityLabel: null, onPress: null };
     const intl2 = util.intl;
-    obj2.accessibilityLabel = intl2.string(_modDef4245.qCBh6V);
+    obj2.accessibilityLabel = intl2.string(_modDef4246.qCBh6V);
     obj2.onPress = confirmPin;
     tmp10Result = hasOwnProperty(IconButton.IconButton, obj2);
   }
@@ -65,16 +65,16 @@ export default function ConjureProjectsSheet() {
   const obj4 = { contentContainerStyle: tmp3.scrollContent, scrollIndicatorInsets: { bottom }, keyboardShouldPersistTaps: "handled", children: null };
   const obj5 = { size: "md", onChange: tmp6, placeholder: null, accessibilityLabel: null };
   const intl3 = util.intl;
-  obj5.placeholder = intl3.string(_modDef4245["2y8sUh"]);
+  obj5.placeholder = intl3.string(_modDef4246["2y8sUh"]);
   const intl4 = util.intl;
-  obj5.accessibilityLabel = intl4.string(_modDef4245.u0kEN9);
+  obj5.accessibilityLabel = intl4.string(_modDef4246.u0kEN9);
   items = [hasOwnProperty(Search_SearchBar.SearchBar, obj5), , ];
   const obj6 = { hasIcons: true, children: null };
   const obj7 = { label: null, subLabel: null, icon: null, arrow: true, onPress: null };
   const intl5 = util.intl;
-  obj7.label = intl5.string(_modDef4245.bnVYYC);
+  obj7.label = intl5.string(_modDef4246.bnVYYC);
   const intl6 = util.intl;
-  obj7.subLabel = intl6.string(_modDef4245.gnzLwZ);
+  obj7.subLabel = intl6.string(_modDef4246.gnzLwZ);
   obj7.icon = hasOwnProperty(ConjureProjectIcon.ConjureNewProjectIcon, { size: "list" });
   obj7.onPress = function onPress() {
     return openConjureHomeScreenDefault(undefined, { focusComposer: true });

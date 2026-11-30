@@ -2,13 +2,13 @@
 
 // Module 13838 (convertRouteToNavigation)
 import Constants from "Constants" /* 1071 */;
-import ChannelConstants from "ChannelConstants" /* 4899 */;
-import matchPathCompat from "matchPathCompat" /* 5081 */;
-import RouteUtils from "RouteUtils" /* 5094 */;
-import NavigationRouteUtils from "NavigationRouteUtils" /* 5219 */;
-import RootNavigationRef from "RootNavigationRef" /* 5220 */;
-import useChatLayout from "useChatLayout" /* 5222 */;
-import ConjureGuildExperiment from "ConjureGuildExperiment" /* 6969 */;
+import ChannelConstants from "ChannelConstants" /* 4900 */;
+import matchPathCompat from "matchPathCompat" /* 5082 */;
+import RouteUtils from "RouteUtils" /* 5095 */;
+import NavigationRouteUtils from "NavigationRouteUtils" /* 5220 */;
+import RootNavigationRef from "RootNavigationRef" /* 5221 */;
+import useChatLayout from "useChatLayout" /* 5223 */;
+import ConjureGuildExperiment from "ConjureGuildExperiment" /* 6970 */;
 import openChannelSecondaryViewChat from "openChannelSecondaryViewChat" /* 9022 */;
 import openConjureHomeScreenDefault from "openConjureHomeScreen" /* 11464 */;
 import size from "module_2" /* 2 */;

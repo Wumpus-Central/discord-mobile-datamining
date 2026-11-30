@@ -14,7 +14,7 @@ const jsxProd = fn(21);
 ({ jsx: closure_4, jsxs: hasOwnProperty } = jsxProd);
 const NativeStackNavigator = fn(9048);
 let closure_6 = NativeStackNavigator.createNativeStackNavigator();
-const createStyles = fn(5043);
+const createStyles = fn(5044);
 let obj3 = { header: { borderBottomWidth: 0, backgroundColor: nativeDefault.colors.BACKGROUND_BASE_LOW, shadowColor: "transparent" } };
 let closure_7 = createStyles.createStyles(obj3);
 const size = fn(2);
@@ -23,7 +23,7 @@ const result = size.fileFinishedImporting("modules/main_tabs_v2/native/message_r
 export default function MessageRequestsNavigator() {
   _require = closure_7();
   importDefault = require("Navigator").useAccessibilityNativeStackOptions();
-  const layoutEffect = noop.useLayoutEffect(() => closure_0(8250).trackAppUIViewed(), []);
+  const layoutEffect = noop.useLayoutEffect(() => closure_0(8251).trackAppUIViewed(), []);
   const obj2 = { children: null };
   const obj3 = {
     screenOptions(navigation) {

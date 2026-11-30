@@ -3,7 +3,7 @@
 // Module 18903 (useConjureTemplatePrepare)
 import noop from "module_19" /* 19 */;
 
-const prepareTemplate = fn(7693).prepareTemplate;
+const prepareTemplate = fn(7694).prepareTemplate;
 const size = fn(2);
 const result = size.fileFinishedImporting("modules/conjure/templates/useConjureTemplatePrepare.tsx");
 

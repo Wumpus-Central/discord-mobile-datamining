@@ -2,20 +2,20 @@
 
 // Module 14108 (ConjureAppChannelSheet)
 import nativeDefault from "native" /* 575 */;
-import ActionSheetActionCreators from "ActionSheetActionCreators" /* 5257 */;
-import Text_Text from "Text/Text" /* 5634 */;
-import useChannelNameDefault from "useChannelName" /* 5659 */;
-import Stack_Stack from "Stack/Stack" /* 6115 */;
-import useAppChannelApplication from "useAppChannelApplication" /* 7603 */;
-import ChannelSettingsActionCreatorsDefault from "ChannelSettingsActionCreators" /* 8112 */;
+import ActionSheetActionCreators from "ActionSheetActionCreators" /* 5258 */;
+import Text_Text from "Text/Text" /* 5635 */;
+import useChannelNameDefault from "useChannelName" /* 5660 */;
+import Stack_Stack from "Stack/Stack" /* 6116 */;
+import useAppChannelApplication from "useAppChannelApplication" /* 7604 */;
+import ChannelSettingsActionCreatorsDefault from "ChannelSettingsActionCreators" /* 8113 */;
 import instant_invite_InstantInviteUtils from "instant_invite/InstantInviteUtils" /* 10430 */;
 import ConjureRemixSheet from "ConjureRemixSheet" /* 11452 */;
 import openConjureHomeScreenDefault from "openConjureHomeScreen" /* 11464 */;
 import openConjureAppChannelSheet from "openConjureAppChannelSheet" /* 14106 */;
 import noop from "module_19" /* 19 */;
 import ChannelMemberCountStore from "ChannelMemberCountStore" /* 14105 */;
-import ChannelStore from "ChannelStore" /* 4892 */;
-import PermissionStore from "PermissionStore" /* 4975 */;
+import ChannelStore from "ChannelStore" /* 4893 */;
+import PermissionStore from "PermissionStore" /* 4976 */;
 
 const ConjureRemixSheetDefault = ConjureRemixSheet;
 
@@ -319,7 +319,7 @@ const Constants = fn(1071);
 ({ ChannelSettingsSections: metroImportDefault, InstantInviteSources: closure_8, Permissions: closure_9 } = Constants);
 const jsxProd = fn(21);
 ({ jsx: closure_10, jsxs: closure_11, Fragment: closure_12 } = jsxProd);
-const createStyles = fn(5043);
+const createStyles = fn(5044);
 let obj = { content: { paddingTop: nativeDefault.space.PX_8, paddingHorizontal: nativeDefault.space.PX_16 }, centered: { textAlign: "center" } };
 let closure_13 = createStyles.createStyles(obj);
 let obj3 = { paddingTop: nativeDefault.space.PX_8, paddingHorizontal: nativeDefault.space.PX_16 };
@@ -346,10 +346,10 @@ export default noop.memo(function ConjureAppChannelSheet(channelId) {
     const obj5 = { spacing: stateFromStores(575).space.PX_24, children: null };
     const obj6 = { channel: stateFromStores };
     obj5.children = closure_10(ConjureAppChannelSheetContent, obj6);
-    obj4.children = closure_10(tmp2(6115).Stack, obj5);
-    obj3.children = closure_10(tmp2(7480).SafeAreaPaddingView, obj4);
-    obj2.children = closure_10(tmp2(5275).BottomSheetScrollView, obj3);
-    tmp6 = closure_10(tmp2(5271).BottomSheet, obj2);
+    obj4.children = closure_10(tmp2(6116).Stack, obj5);
+    obj3.children = closure_10(tmp2(7481).SafeAreaPaddingView, obj4);
+    obj2.children = closure_10(tmp2(5276).BottomSheetScrollView, obj3);
+    tmp6 = closure_10(tmp2(5272).BottomSheet, obj2);
   }
   return tmp6;
 });

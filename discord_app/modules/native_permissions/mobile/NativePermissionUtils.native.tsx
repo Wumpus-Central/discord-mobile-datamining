@@ -1,13 +1,13 @@
-// === Module 7878: mobile/NativePermissionUtils ===
+// === Module 7879: mobile/NativePermissionUtils ===
 
-// Module 7878 (mobile/NativePermissionUtils)
+// Module 7879 (mobile/NativePermissionUtils)
 import LoggerDefault from "Logger" /* 3 */;
 import util from "util" /* 1112 */;
-import useAlertStore from "useAlertStore" /* 6048 */;
-import openPrivacySettingsDefault from "openPrivacySettings" /* 7880 */;
+import useAlertStore from "useAlertStore" /* 6049 */;
+import openPrivacySettingsDefault from "openPrivacySettings" /* 7881 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import noop from "module_19" /* 19 */;
-import NativePermissionManagerModule_mod from "NativePermissionManagerModule" /* 7879 */;
+import NativePermissionManagerModule_mod from "NativePermissionManagerModule" /* 7880 */;
 
 require = fn;
 function combineStatuses() {
@@ -99,15 +99,15 @@ let closure_8 = async function _combineStatuses(arg0) {
     }
   })();
 };
-const NativePermissionConstants = fn(7872);
+const NativePermissionConstants = fn(7873);
 ({ NativePermissionTypes, NativePermissionStatus: hasOwnProperty } = NativePermissionConstants);
 const jsx = fn(21).jsx;
-let PlatformUtils = fn(1379);
+let PlatformUtils = fn(1380);
 PlatformUtils = PlatformUtils.isAndroid();
 if (PlatformUtils) {
   PlatformUtils = fn(17).Platform.constants.Version <= 28;
 }
-let MetaQuestUtils = fn(1626);
+let MetaQuestUtils = fn(1627);
 MetaQuestUtils = MetaQuestUtils.isMetaQuest();
 if (PlatformUtils) {
   let items = [NativePermissionManagerModule.requestExternalStorageAuthorization];
@@ -140,7 +140,7 @@ if (MetaQuestUtils) {
 }
 HermesBuiltin.arraySpread(items9, tmp8);
 let NativePermissionIOSUtils;
-const NativePermissionBaseUtils = fn(7875).NativePermissionBaseUtils;
+const NativePermissionBaseUtils = fn(7876).NativePermissionBaseUtils;
 class NativePermissionIOSUtils extends NativePermissionBaseUtils {
 }
 const prototype = NativePermissionIOSUtils.prototype;
@@ -181,7 +181,7 @@ prototype["openAlertModal"] = function openAlertModal(arg0) {
 };
 let obj3 = { [NativePermissionTypes.CAMERA]: () => combineStatuses(items2), [HEADSET_CAMERA]: NativePermissionManagerModule.requestHeadsetCameraAuthorization };
 ({ HEADSET_CAMERA, AUDIO } = NativePermissionTypes);
-PlatformUtils = fn(1379);
+PlatformUtils = fn(1380);
 if (PlatformUtils.isAndroid()) {
   fn = () => {
     items = [NativePermissionManagerModule.requestMicrophoneAuthorization, NativePermissionManagerModule.requestModifyAudioAuthorization];
@@ -197,7 +197,7 @@ obj3[NativePermissionTypes.INPUT_MONITORING] = () => Promise.resolve(constants.A
 NativePermissionIOSUtils.requestPermissionLookup = obj3;
 let obj5 = { [NativePermissionTypes.CAMERA]: () => combineStatuses(items7), [HEADSET_CAMERA2]: NativePermissionManagerModule.hasHeadsetCameraAuthorization };
 ({ HEADSET_CAMERA: HEADSET_CAMERA2, AUDIO: AUDIO2 } = NativePermissionTypes);
-PlatformUtils = fn(1379);
+PlatformUtils = fn(1380);
 if (PlatformUtils.isAndroid()) {
   let fn2 = () => {
     items = [NativePermissionManagerModule.hasMicrophoneAuthorization, NativePermissionManagerModule.hasModifyAudioAuthorization];

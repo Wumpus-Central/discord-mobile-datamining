@@ -5,8 +5,8 @@ import applyDefault from "apply" /* 12 */;
 import initializeDefault from "initialize" /* 504 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
-import RelationshipStore from "RelationshipStore" /* 4985 */;
-import SelfPresenceStore from "SelfPresenceStore" /* 7654 */;
+import RelationshipStore from "RelationshipStore" /* 4986 */;
+import SelfPresenceStore from "SelfPresenceStore" /* 7655 */;
 
 function updateParty(id, id2, activities, status) {
   const found = activities.find((party) => {

@@ -2,13 +2,13 @@
 
 // Module 10363 (GoLiveAutoQualityExperiment)
 import Storage3 from "Storage" /* 510 */;
-import StreamActionCreators from "StreamActionCreators" /* 8420 */;
-import ApexExperimentStore from "ApexExperimentStore" /* 1246 */;
-import ApplicationStreamingSettingsStore from "ApplicationStreamingSettingsStore" /* 6029 */;
-import ApexExperiment from "apex/ApexExperiment" /* 1452 */;
+import StreamActionCreators from "StreamActionCreators" /* 8421 */;
+import ApexExperimentStore from "ApexExperimentStore" /* 1247 */;
+import ApplicationStreamingSettingsStore from "ApplicationStreamingSettingsStore" /* 6030 */;
+import ApexExperiment from "apex/ApexExperiment" /* 1453 */;
 
 require = fn;
-const ApplicationStreamPresets = fn(5943).ApplicationStreamPresets;
+const ApplicationStreamPresets = fn(5944).ApplicationStreamPresets;
 let obj = { allowAutoQuality: false, defaultAutoQuality: false, migrateAutoQuality: false };
 const GoLiveAutoQualityMigrationVersion = "GoLiveAutoQualityMigrationVersion";
 const obj2 = { name: "2025-10-go-live-auto-quality", kind: "user", defaultConfig: obj, variations: null };

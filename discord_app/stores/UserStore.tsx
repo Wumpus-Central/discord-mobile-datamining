@@ -1,21 +1,21 @@
-// === Module 1387: UserStore ===
+// === Module 1388: UserStore ===
 
-// Module 1387 (UserStore)
+// Module 1388 (UserStore)
 import apply from "apply" /* 12 */;
-import GlobalUtils from "GlobalUtils" /* 1255 */;
-import DisplayNameStylesUtils from "DisplayNameStylesUtils" /* 1395 */;
-import UserStoreUtils from "UserStoreUtils" /* 1403 */;
-import FlagUtilsAll from "FlagUtils" /* 1405 */;
-import PrimaryGuildUtils from "PrimaryGuildUtils" /* 1408 */;
-import CustomTypingIndicatorTypes from "CustomTypingIndicatorTypes" /* 1409 */;
-import PremiumStateUtils from "PremiumStateUtils" /* 1410 */;
-import FamilyCenterModels from "FamilyCenterModels" /* 1411 */;
-import AvatarDecorationUtils from "AvatarDecorationUtils" /* 2105 */;
-import mappers from "mappers" /* 2106 */;
-import isActivityParticipantValidGuildMemberDefault from "isActivityParticipantValidGuildMember" /* 2117 */;
-import Server from "Server" /* 2118 */;
-import OverridePremiumTypeStore from "OverridePremiumTypeStore" /* 1388 */;
-import UserRecord from "UserRecord" /* 1406 */;
+import GlobalUtils from "GlobalUtils" /* 1256 */;
+import DisplayNameStylesUtils from "DisplayNameStylesUtils" /* 1396 */;
+import UserStoreUtils from "UserStoreUtils" /* 1404 */;
+import FlagUtilsAll from "FlagUtils" /* 1406 */;
+import PrimaryGuildUtils from "PrimaryGuildUtils" /* 1409 */;
+import CustomTypingIndicatorTypes from "CustomTypingIndicatorTypes" /* 1410 */;
+import PremiumStateUtils from "PremiumStateUtils" /* 1411 */;
+import FamilyCenterModels from "FamilyCenterModels" /* 1412 */;
+import AvatarDecorationUtils from "AvatarDecorationUtils" /* 2106 */;
+import mappers from "mappers" /* 2107 */;
+import isActivityParticipantValidGuildMemberDefault from "isActivityParticipantValidGuildMember" /* 2118 */;
+import Server from "Server" /* 2119 */;
+import OverridePremiumTypeStore from "OverridePremiumTypeStore" /* 1389 */;
+import UserRecord from "UserRecord" /* 1407 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
 import MobileCacheSnapshotStore from "MobileCacheSnapshotStore" /* 1070 */;
 
@@ -1151,7 +1151,7 @@ function handleGuildStickersFetchSuccess(stickers) {
 }
 const Constants = fn(1071);
 ({ UserFlags: metroImportDefault, MessageFlags: closure_8, ChannelTypes: closure_9 } = Constants);
-let closure_10 = fn(1389).UNSELECTED_PREMIUM_TYPE_OVERRIDE;
+let closure_10 = fn(1390).UNSELECTED_PREMIUM_TYPE_OVERRIDE;
 let users = {};
 let closure_12 = 0;
 let c13 = "47835198259242069";

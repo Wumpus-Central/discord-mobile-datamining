@@ -2,14 +2,14 @@
 
 // Module 20085 (useCommandPermissionEntryDisplay)
 import util from "util" /* 1112 */;
-import native from "native" /* 1186 */;
-import UserUtilsDefault from "UserUtils" /* 5099 */;
-import TableRow from "TableRow" /* 6144 */;
-import utils_ChannelUtils from "utils/ChannelUtils" /* 7096 */;
-import TextIcon from "TextIcon" /* 7146 */;
-import useRoleIconProps from "useRoleIconProps" /* 7536 */;
-import RoleIconDefault from "RoleIcon" /* 7554 */;
-import ShieldUserIcon from "ShieldUserIcon" /* 8557 */;
+import native from "native" /* 1187 */;
+import UserUtilsDefault from "UserUtils" /* 5100 */;
+import TableRow from "TableRow" /* 6145 */;
+import utils_ChannelUtils from "utils/ChannelUtils" /* 7097 */;
+import TextIcon from "TextIcon" /* 7147 */;
+import useRoleIconProps from "useRoleIconProps" /* 7537 */;
+import RoleIconDefault from "RoleIcon" /* 7555 */;
+import ShieldUserIcon from "ShieldUserIcon" /* 8558 */;
 import useCommandPermissionIdentifier from "useCommandPermissionIdentifier" /* 20086 */;
 import noop from "module_19" /* 19 */;
 

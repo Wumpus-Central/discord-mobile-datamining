@@ -1,10 +1,10 @@
 // === Module 14715: GuildVerificationUtils ===
 
 // Module 14715 (GuildVerificationUtils)
-import MemberVerificationTypes from "MemberVerificationTypes" /* 5079 */;
-import transitionToMemberVerification from "transitionToMemberVerification" /* 6996 */;
-import MemberVerificationModalActionCreators from "MemberVerificationModalActionCreators" /* 7031 */;
-import UserGuildJoinRequestStore from "UserGuildJoinRequestStore" /* 5077 */;
+import MemberVerificationTypes from "MemberVerificationTypes" /* 5080 */;
+import transitionToMemberVerification from "transitionToMemberVerification" /* 6997 */;
+import MemberVerificationModalActionCreators from "MemberVerificationModalActionCreators" /* 7032 */;
+import UserGuildJoinRequestStore from "UserGuildJoinRequestStore" /* 5078 */;
 
 require = fn;
 const GuildFeatures = fn(1071).GuildFeatures;

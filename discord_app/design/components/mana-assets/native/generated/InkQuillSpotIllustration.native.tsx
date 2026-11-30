@@ -1,7 +1,7 @@
 // === Module 13777: InkQuillSpotIllustration ===
 
 // Module 13777 (InkQuillSpotIllustration)
-import assetHelpers from "assetHelpers" /* 7261 */;
+import assetHelpers from "assetHelpers" /* 7262 */;
 import _modDef13778 from "module_13778" /* 13778 */;
 import _modDef13779 from "module_13779" /* 13779 */;
 import _modDef13780 from "module_13780" /* 13780 */;

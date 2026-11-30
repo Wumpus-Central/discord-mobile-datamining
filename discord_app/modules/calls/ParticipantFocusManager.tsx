@@ -1,9 +1,9 @@
 // === Module 19870: ParticipantFocusManager ===
 
 // Module 19870 (ParticipantFocusManager)
-import RTCConnectionStore from "RTCConnectionStore" /* 5851 */;
-import ChannelRTCStore from "ChannelRTCStore" /* 6933 */;
-import AutomaticLifecycleManager from "AutomaticLifecycleManager" /* 7475 */;
+import RTCConnectionStore from "RTCConnectionStore" /* 5852 */;
+import ChannelRTCStore from "ChannelRTCStore" /* 6934 */;
+import AutomaticLifecycleManager from "AutomaticLifecycleManager" /* 7476 */;
 
 class ParticipantFocusManager extends tmp2 {
   constructor() {

@@ -2,18 +2,18 @@
 
 // Module 18255 (useSoundboardSoundLock)
 import util from "util" /* 1112 */;
-import PremiumUtilsDefault from "PremiumUtils" /* 2174 */;
-import ToastActionCreatorsDefault from "ToastActionCreators" /* 5725 */;
+import PremiumUtilsDefault from "PremiumUtils" /* 2175 */;
+import ToastActionCreatorsDefault from "ToastActionCreators" /* 5726 */;
 import BoostGemIcon from "BoostGemIcon" /* 9366 */;
 import openPremiumUpsellActionSheetDefault from "openPremiumUpsellActionSheet" /* 9595 */;
 import EntitlementFeatureNames from "EntitlementFeatureNames" /* 9598 */;
 import noop from "module_19" /* 19 */;
-import UserStore from "UserStore" /* 1387 */;
+import UserStore from "UserStore" /* 1388 */;
 
 const require = globalThis.__r;
 
 require = fn;
-const DEFAULT_SOUND_GUILD_ID = fn(6925).DEFAULT_SOUND_GUILD_ID;
+const DEFAULT_SOUND_GUILD_ID = fn(6926).DEFAULT_SOUND_GUILD_ID;
 const size = fn(2);
 let result = size.fileFinishedImporting("modules/soundboard/native/utils/useSoundboardSoundLock.tsx");
 

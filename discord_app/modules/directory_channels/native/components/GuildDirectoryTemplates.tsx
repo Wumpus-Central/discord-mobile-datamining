@@ -1,7 +1,7 @@
 // === Module 13279: GuildDirectoryTemplates ===
 
 // Module 13279 (GuildDirectoryTemplates)
-import native from "native" /* 1186 */;
+import native from "native" /* 1187 */;
 import GuildDirectoryTemplatesIcons from "GuildDirectoryTemplatesIcons" /* 13281 */;
 import noop from "module_19" /* 19 */;
 
@@ -31,7 +31,7 @@ const GuildDirectoryConstants = fn(13261);
 const GuildDirectoryCreate = fn(13266).GuildDirectoryCreate;
 const jsxProd = fn(21);
 ({ jsx: closure_9, jsxs: closure_10 } = jsxProd);
-const createStyles = fn(5043);
+const createStyles = fn(5044);
 let closure_11 = createStyles.createStyles({ label: { marginTop: 16, marginLeft: 16, marginBottom: 8 }, title: { marginBottom: 8, textAlign: "center" }, description: { textAlign: "center" }, header: { alignItems: "center", justifyContent: "center", padding: 16 }, templateGroup: { marginHorizontal: 16 } });
 const size = fn(2);
 const result = size.fileFinishedImporting("modules/directory_channels/native/components/GuildDirectoryTemplates.tsx");

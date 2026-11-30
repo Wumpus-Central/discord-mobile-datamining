@@ -2,10 +2,10 @@
 
 // Module 9872 (BadgeUtils)
 import util from "util" /* 1112 */;
-import StringUtils from "StringUtils" /* 2153 */;
-import Constants from "Constants" /* 6137 */;
-import BadgeId from "BadgeId" /* 6138 */;
-import BadgeIdResolution from "BadgeIdResolution" /* 6384 */;
+import StringUtils from "StringUtils" /* 2154 */;
+import Constants from "Constants" /* 6138 */;
+import BadgeId from "BadgeId" /* 6139 */;
+import BadgeIdResolution from "BadgeIdResolution" /* 6385 */;
 import size from "module_2" /* 2 */;
 
 function isPinnedBadge(badge_id) {

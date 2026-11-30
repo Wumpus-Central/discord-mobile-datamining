@@ -3,12 +3,12 @@
 // Module 18253 (useSoundboardSoundPlayer)
 import SoundboardUtils from "SoundboardUtils" /* 10406 */;
 import noop from "module_19" /* 19 */;
-import SoundboardStore from "SoundboardStore" /* 6923 */;
+import SoundboardStore from "SoundboardStore" /* 6924 */;
 
 const require = globalThis.__r;
 
 require = fn;
-const SoundOutputChannel = fn(6001).SoundOutputChannel;
+const SoundOutputChannel = fn(6002).SoundOutputChannel;
 const size = fn(2);
 const result = size.fileFinishedImporting("modules/soundboard/useSoundboardSoundPlayer.native.tsx");
 

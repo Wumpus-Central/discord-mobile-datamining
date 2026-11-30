@@ -1,8 +1,8 @@
 // === Module 15430: createWaveTransition ===
 
 // Module 15430 (createWaveTransition)
-import _mod1654 from "module_1654" /* 1654 */;
-import timing_timing from "timing/timing" /* 5253 */;
+import _mod1655 from "module_1655" /* 1655 */;
+import timing_timing from "timing/timing" /* 5254 */;
 import waveTransition from "waveTransition" /* 15428 */;
 import size from "module_2" /* 2 */;
 
@@ -84,7 +84,7 @@ export function createWaveTransition(duration) {
     closure_8 = closure_8 + 1;
     c6 = 0;
     c5 = false;
-    obj = _mod1654;
+    obj = _mod1655;
     obj.cancelAnimation(obj.animationProgress);
     if (c5) {
       const animationProgress = tmp4.animationProgress;
@@ -121,7 +121,7 @@ export function createWaveTransition(duration) {
       closure_8 = closure_8 + 1;
       c6 = 0;
       c5 = false;
-      obj = _mod1654;
+      obj = _mod1655;
       obj.cancelAnimation(obj.animationProgress);
       if (c5) {
         const animationProgress = obj2.animationProgress;
@@ -290,9 +290,9 @@ export function createWaveTransition(duration) {
       closure_8 = closure_8 + 1;
       c6 = 0;
       c5 = false;
-      obj = _mod1654;
+      obj = _mod1655;
       obj.cancelAnimation(obj.animationProgress);
-      _mod1654.cancelAnimation(obj.crossFadeOpacity);
+      _mod1655.cancelAnimation(obj.crossFadeOpacity);
     }
   };
   Object.defineProperty(obj3, "running", { get: () => c5, set: undefined });

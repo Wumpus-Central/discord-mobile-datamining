@@ -2,10 +2,10 @@
 
 // Module 18362 (ICYMIMessageRowPreview)
 import util from "util" /* 1112 */;
-import UserSettings from "UserSettings" /* 4868 */;
-import createStyles from "createStyles" /* 5043 */;
-import ChannelListLayoutTypes from "ChannelListLayoutTypes" /* 5704 */;
-import RowGeneratorDefault from "RowGenerator" /* 8224 */;
+import UserSettings from "UserSettings" /* 4869 */;
+import createStyles from "createStyles" /* 5044 */;
+import ChannelListLayoutTypes from "ChannelListLayoutTypes" /* 5705 */;
+import RowGeneratorDefault from "RowGenerator" /* 8225 */;
 import RowGeneratorTypes from "RowGeneratorTypes" /* 8839 */;
 import noop from "module_19" /* 19 */;
 
@@ -17,7 +17,7 @@ function ICYMIMessageRowPreview(pointerEvents) {
   if (str === undefined) {
     str = "none";
   }
-  const tmp = messageOptions(5252)();
+  const tmp = messageOptions(5253)();
   let obj = createStyles;
   dependencyMap = obj.createNativeStyleProperties({ seeMoreLabelColor: messageOptions(575).colors.TEXT_DEFAULT })(tmp);
   const RenderEmbeds = UserSettings.RenderEmbeds;
@@ -161,11 +161,11 @@ export const MessageRowPreview = noop.memo(function MessageRowPreview(message) {
     obj.pointerEvents = merged.pointerEvents;
     return obj;
   }, items);
-  const tmp3 = merged(5657)(message);
+  const tmp3 = merged(5658)(message);
   let obj = {};
   const merged1 = Object.assign(memo);
   const obj2 = {};
-  const merged2 = Object.assign(message(8226).DEFAULT_OPTIONS);
+  const merged2 = Object.assign(message(8227).DEFAULT_OPTIONS);
   obj2.ignoreMentioned = true;
   obj2.renderReplies = false;
   obj2.renderThreadEmbeds = false;

@@ -4,10 +4,10 @@
 import _modDef38 from "module_38" /* 38 */;
 import util from "util" /* 1112 */;
 import createCommonMessageDefault from "createCommonMessage" /* 14381 */;
-import ReferencedMessageStore from "ReferencedMessageStore" /* 8302 */;
+import ReferencedMessageStore from "ReferencedMessageStore" /* 8303 */;
 
 require = fn;
-const ReferencedMessageState = fn(8302).ReferencedMessageState;
+const ReferencedMessageState = fn(8303).ReferencedMessageState;
 const MessageTypes = fn(1071).MessageTypes;
 const size = fn(2);
 const result = size.fileFinishedImporting("modules/messages/native/renderer/system_messages/ThreadStarterSystemMessage.tsx");

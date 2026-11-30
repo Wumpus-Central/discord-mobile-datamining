@@ -2,9 +2,9 @@
 
 // Module 11719 (EmojiColorUtils)
 import _modDef671 from "module_671" /* 671 */;
-import EmojiUtilsPlatformedDefault from "EmojiUtilsPlatformed" /* 4999 */;
-import ColorUtils from "ColorUtils" /* 5040 */;
-import utils_ColorDefault from "utils/Color" /* 5041 */;
+import EmojiUtilsPlatformedDefault from "EmojiUtilsPlatformed" /* 5000 */;
+import ColorUtils from "ColorUtils" /* 5041 */;
+import utils_ColorDefault from "utils/Color" /* 5042 */;
 import size from "module_2" /* 2 */;
 
 function buildPlatformedThemedEmojiColorPalette(shouldProcessMobileColors) {

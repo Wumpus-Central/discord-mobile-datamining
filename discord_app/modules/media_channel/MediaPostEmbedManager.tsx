@@ -1,15 +1,15 @@
 // === Module 20354: MediaPostEmbedManager ===
 
 // Module 20354 (MediaPostEmbedManager)
-import FlagUtils from "FlagUtils" /* 1405 */;
-import MediaPostEmbedUtils from "MediaPostEmbedUtils" /* 6804 */;
+import FlagUtils from "FlagUtils" /* 1406 */;
+import MediaPostEmbedUtils from "MediaPostEmbedUtils" /* 6805 */;
 import MediaChannelActionCreators from "MediaChannelActionCreators" /* 12543 */;
 import setupLoadFromMessageManagerHandlersDefault from "setupLoadFromMessageManagerHandlers" /* 19807 */;
-import GatedChannelStore from "GatedChannelStore" /* 4947 */;
+import GatedChannelStore from "GatedChannelStore" /* 4948 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
-import GuildMemberStore from "GuildMemberStore" /* 4955 */;
+import GuildMemberStore from "GuildMemberStore" /* 4956 */;
 import MediaPostEmbedStore from "MediaPostEmbedStore" /* 11931 */;
-import AutomaticLifecycleManager from "AutomaticLifecycleManager" /* 7475 */;
+import AutomaticLifecycleManager from "AutomaticLifecycleManager" /* 7476 */;
 
 require = fn;
 function resolveMediaPostEmbeds(embeds) {

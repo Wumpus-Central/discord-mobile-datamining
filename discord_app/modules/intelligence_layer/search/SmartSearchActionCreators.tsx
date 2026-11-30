@@ -5,7 +5,7 @@ import DispatcherDefault from "Dispatcher" /* 572 */;
 import SmartSearchResultsStoreDefault from "SmartSearchResultsStore" /* 13299 */;
 import SmartSearchAnalyticsManagerDefault from "SmartSearchAnalyticsManager" /* 13325 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
-import RelationshipStore from "RelationshipStore" /* 4985 */;
+import RelationshipStore from "RelationshipStore" /* 4986 */;
 import SuggestedSearchStore from "SuggestedSearchStore" /* 13296 */;
 
 const require = fn;

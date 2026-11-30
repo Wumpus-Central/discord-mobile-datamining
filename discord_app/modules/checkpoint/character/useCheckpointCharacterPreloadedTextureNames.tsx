@@ -7,7 +7,7 @@ import noop from "module_19" /* 19 */;
 const set = new Set();
 const obj = {};
 const items = [fn(12850).WIREFRAME_TEXTURE];
-obj[fn(6767).CheckpointCharacterStage.FINALIZE] = new Set(items);
+obj[fn(6768).CheckpointCharacterStage.FINALIZE] = new Set(items);
 const size = fn(2);
 const result = size.fileFinishedImporting("modules/checkpoint/character/useCheckpointCharacterPreloadedTextureNames.tsx");
 

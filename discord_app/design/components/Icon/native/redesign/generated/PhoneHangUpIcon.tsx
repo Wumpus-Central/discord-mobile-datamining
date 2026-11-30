@@ -2,7 +2,7 @@
 
 // Module 9025 (PhoneHangUpIcon)
 import nativeDefault from "native" /* 575 */;
-import BaseIconImage from "BaseIconImage" /* 5729 */;
+import BaseIconImage from "BaseIconImage" /* 5730 */;
 import _mod9026 from "module_9026" /* 9026 */;
 import noop from "module_19" /* 19 */;
 

@@ -3,8 +3,8 @@
 // Module 16379 (FamilyCenterSetting)
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1112 */;
-import _modDef2847 from "module_2847" /* 2847 */;
-import WarningIcon from "WarningIcon" /* 7942 */;
+import _modDef2848 from "module_2848" /* 2848 */;
+import WarningIcon from "WarningIcon" /* 7943 */;
 import useIsParentalConsentBannerActive from "useIsParentalConsentBannerActive" /* 16380 */;
 import useParentalConsentWarning from "useParentalConsentWarning" /* 16381 */;
 import noop from "module_19" /* 19 */;
@@ -15,10 +15,10 @@ const SettingBuilders = fn(11972);
 const route = SettingBuilders.createRoute({
   useTitle() {
     const intl = util.intl;
-    return intl.string(_modDef2847.RZqaJn);
+    return intl.string(_modDef2848.RZqaJn);
   },
   parent: null,
-  IconComponent: fn(7155).GroupIcon,
+  IconComponent: fn(7156).GroupIcon,
   useTrailing: function useFamilyCenterTrailing() {
     const isParentalConsentBannerActive = useIsParentalConsentBannerActive.useIsParentalConsentBannerActive();
     const parentalConsentWarning = useParentalConsentWarning.useParentalConsentWarning();
@@ -37,7 +37,7 @@ const route = SettingBuilders.createRoute({
         if (daysRemaining >= 0) {
           const obj3 = { size: "sm", color: nativeDefault.colors.ICON_FEEDBACK_WARNING, accessible: true, accessibilityLabel: null };
           const intl = util.intl;
-          obj3.accessibilityLabel = intl.string(_modDef2847.wucWfE);
+          obj3.accessibilityLabel = intl.string(_modDef2848.wucWfE);
           tmp6 = jsx(WarningIcon.WarningIcon, { size: "sm", color: nativeDefault.colors.ICON_FEEDBACK_WARNING, accessible: true, accessibilityLabel: null });
         }
       }

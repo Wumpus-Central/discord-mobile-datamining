@@ -2,9 +2,9 @@
 
 // Module 14076 (useAppChannelOverflowMenuItems)
 import util from "util" /* 1112 */;
-import _modDef4245 from "module_4245" /* 4245 */;
-import EmbeddedSurfaceType from "EmbeddedSurfaceType" /* 5687 */;
-import CircleInformationIcon from "CircleInformationIcon" /* 5747 */;
+import _modDef4246 from "module_4246" /* 4246 */;
+import EmbeddedSurfaceType from "EmbeddedSurfaceType" /* 5688 */;
+import CircleInformationIcon from "CircleInformationIcon" /* 5748 */;
 import FlagIcon from "FlagIcon" /* 9792 */;
 import ShieldIcon from "ShieldIcon" /* 10080 */;
 import DoorExitIcon from "DoorExitIcon" /* 10315 */;
@@ -69,7 +69,7 @@ function useAppChannelAppActions(channel) {
     if (null != application_id) {
       fn4 = null;
       if (null != bot) {
-        fn4 = () => application_id(6133)({ userId: localUser.id, channelId: user.id, localUser });
+        fn4 = () => application_id(6134)({ userId: localUser.id, channelId: user.id, localUser });
       }
     }
     obj.appInfo = fn4;
@@ -81,7 +81,7 @@ function useAppChannelAppActions(channel) {
     return obj;
   }, items1);
 }
-const isLaunched = fn(6937).isLaunched;
+const isLaunched = fn(6938).isLaunched;
 const size = fn(2);
 const result = size.fileFinishedImporting("modules/app_channels/native/useAppChannelOverflowMenuItems.tsx");
 
@@ -118,7 +118,7 @@ export default function useAppChannelOverflowMenuItems(channel) {
       if (null != devicePermissions) {
         const obj3 = { label: null, IconComponent: null, action: null };
         const intl2 = util.intl;
-        obj3.label = intl2.string(_modDef4245.wum6n2);
+        obj3.label = intl2.string(_modDef4246.wum6n2);
         obj3.IconComponent = ShieldIcon.ShieldIcon;
         obj3.action = tmp10;
         items1.push(obj3);

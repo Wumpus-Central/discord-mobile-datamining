@@ -1,6 +1,6 @@
-// === Module 4978: MuteTimers ===
+// === Module 4979: MuteTimers ===
 
-// Module 4978 (MuteTimers)
+// Module 4979 (MuteTimers)
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("lib/MuteTimers.tsx");

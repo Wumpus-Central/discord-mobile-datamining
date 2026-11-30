@@ -1,7 +1,7 @@
 // === Module 17747: getJankScreenName ===
 
 // Module 17747 (getJankScreenName)
-import RootNavigationRef from "RootNavigationRef" /* 5220 */;
+import RootNavigationRef from "RootNavigationRef" /* 5221 */;
 import getScreenAnalyticsName from "getScreenAnalyticsName" /* 17749 */;
 import JankScreenConstants from "JankScreenConstants" /* 17748 */;
 import size from "module_2" /* 2 */;

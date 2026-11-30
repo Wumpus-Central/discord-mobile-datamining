@@ -2,9 +2,9 @@
 
 // Module 16418 (FamilyCenterActivityItemPreview)
 import nativeDefault from "native" /* 575 */;
-import utils from "utils" /* 2110 */;
-import CollectiblesItemType from "CollectiblesItemType" /* 2113 */;
-import FastImageDefault from "FastImage" /* 5730 */;
+import utils from "utils" /* 2111 */;
+import CollectiblesItemType from "CollectiblesItemType" /* 2114 */;
+import FastImageDefault from "FastImage" /* 5731 */;
 import BoostGemIcon from "BoostGemIcon" /* 9366 */;
 import NameplateUtils from "NameplateUtils" /* 9481 */;
 import useMaybeFetchProfileFrameDefault from "useMaybeFetchProfileFrame" /* 9491 */;
@@ -125,7 +125,7 @@ function CollectiblePreview(arg0) {
 const View = fn(17).View;
 let closure_4 = fn(9507).PROFILE_FRAME_ASPECT_RATIO;
 const jsx = fn(21).jsx;
-const createStyles = fn(5043);
+const createStyles = fn(5044);
 let obj2 = { purchasePlaceholder: null, avatarDecorationPreview: null, nameplateContainer: null, nameplatePreview: null, profileFrameContainer: null };
 let size = { width: fn(16417).PREVIEW_SIZE, height: fn(16417).PREVIEW_SIZE, borderRadius: nativeDefault.radii.xs, backgroundColor: nativeDefault.colors.BACKGROUND_SURFACE_HIGH, display: "flex", alignItems: "center", justifyContent: "center", marginRight: 12 };
 obj2.purchasePlaceholder = size;

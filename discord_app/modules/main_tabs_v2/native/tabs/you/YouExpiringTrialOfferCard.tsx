@@ -3,9 +3,9 @@
 // Module 19163 (YouExpiringTrialOfferCard)
 import nativeDefault from "native" /* 575 */;
 import DurationsDefault from "Durations" /* 1088 */;
-import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1256 */;
-import _modDef2169 from "module_2169" /* 2169 */;
-import LinearGradientDefault from "LinearGradient" /* 5598 */;
+import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1257 */;
+import _modDef2170 from "module_2170" /* 2170 */;
+import LinearGradientDefault from "LinearGradient" /* 5599 */;
 import useCountdownDefault from "useCountdown" /* 9134 */;
 import NoticeActionCreatorsDefault from "NoticeActionCreators" /* 19164 */;
 import noop from "module_19" /* 19 */;
@@ -16,11 +16,11 @@ const View = fn(17).View;
 const Constants = fn(1071);
 ({ AnalyticEvents: closure_6, HelpdeskArticles: metroImportDefault, HorizontalGradient: closure_8, NoticeTypes: closure_9 } = Constants);
 const Gradients = fn(9127).Gradients;
-let closure_11 = fn(1389).PREMIUM_TIER_2_TRIAL_FOR_EVERYONE_TRIAL_ID;
+let closure_11 = fn(1390).PREMIUM_TIER_2_TRIAL_FOR_EVERYONE_TRIAL_ID;
 const jsxProd = fn(21);
 ({ jsx: closure_12, Fragment: map1, jsxs: closure_14 } = jsxProd);
 let closure_15 = 10 * DurationsDefault.Millis.SECOND;
-const createStyles = fn(5043);
+const createStyles = fn(5044);
 let obj2 = { header: { flexDirection: "row", alignItems: "flex-start", marginBottom: 16, marginRight: 32 }, closeButton: { position: "absolute", top: 16, right: 16 }, closeIcon: { color: nativeDefault.colors.INTERACTIVE_TEXT_DEFAULT }, linearGradient: { width: "100%", height: "100%", position: "absolute", overflow: "hidden" }, primaryCTA: null };
 let obj3 = { color: nativeDefault.colors.INTERACTIVE_TEXT_DEFAULT };
 obj2.primaryCTA = { borderRadius: nativeDefault.modules.button.BORDER_RADIUS_LG, gap: 4 };
@@ -31,10 +31,10 @@ let result = size.fileFinishedImporting("modules/main_tabs_v2/native/tabs/you/Yo
 export default function YouExpiringTrialOfferCard(navigateToPremium) {
   navigateToPremium = navigateToPremium.navigateToPremium;
   let shouldShowExpiringTrialOfferCard;
-  importDefault = _modDef2169().add(5, "days");
+  importDefault = _modDef2170().add(5, "days");
   const tmp3 = closure_16();
   dependencyMap = tmp3;
-  let obj = _modDef2169();
+  let obj = _modDef2170();
   items = [shouldShowExpiringTrialOfferCard];
   const stateFromStores = navigateToPremium(563).useStateFromStores(items, () => shouldShowExpiringTrialOfferCard.getNoticeType());
   let obj2 = navigateToPremium(563);
@@ -72,10 +72,10 @@ export default function YouExpiringTrialOfferCard(navigateToPremium) {
         } else {
           PREMIUM_TRIAL = constants2.PREMIUM_TRIAL;
         }
-        const articleURL = tmp(2188).getArticleURL(PREMIUM_TRIAL);
+        const articleURL = tmp(2189).getArticleURL(PREMIUM_TRIAL);
         let obj4 = { style: tmp3.header, children: null };
         const tmp16 = premiumTrialOffer;
-        const tmpResult = tmp(2188);
+        const tmpResult = tmp(2189);
         const subscriptionTrial = premiumTrialOffer.subscriptionTrial;
         let interval;
         if (subscriptionTrial != null) {
@@ -88,7 +88,7 @@ export default function YouExpiringTrialOfferCard(navigateToPremium) {
           intervalCount = subscriptionTrial2.intervalCount;
         }
         obj5.intervalCount = intervalCount;
-        const result = tmp4(2174).formatIntervalDuration(obj5);
+        const result = tmp4(2175).formatIntervalDuration(obj5);
         if (time.days > 0) {
           const intl3 = tmp4(1112).intl;
           const obj6 = { days: time.days, trialPeriod: result, termsUrl: articleURL };
@@ -108,7 +108,7 @@ export default function YouExpiringTrialOfferCard(navigateToPremium) {
         }
         const obj9 = { children: null };
         const obj10 = { variant: "heading-xs/medium", color: "text-default", children: formatResult };
-        obj4.children = closure_12(tmp4(5634).Text, obj10);
+        obj4.children = closure_12(tmp4(5635).Text, obj10);
         const items2 = [closure_12(tmp16, obj4), , ];
         const obj11 = { style: tmp3.closeButton, accessibilityRole: "button", accessibilityLabel: null, hitSlop: null, onPress: null, children: null };
         const intl4 = tmp4(1112).intl;
@@ -123,8 +123,8 @@ export default function YouExpiringTrialOfferCard(navigateToPremium) {
           const obj4 = { untilAtLeast };
         };
         const size = { width: 16, height: 16, color: tmp3.closeIcon.color };
-        obj11.children = closure_12(tmp4(1186).CloseIcon, size);
-        items2[1] = closure_12(tmp4(6152).PressableOpacity, obj11);
+        obj11.children = closure_12(tmp4(1187).CloseIcon, size);
+        items2[1] = closure_12(tmp4(6153).PressableOpacity, obj11);
         const obj12 = { style: tmp3.primaryCTA, text: null, onPress: null, renderIcon: null, renderLinearGradient: null };
         const intl5 = tmp4(1112).intl;
         obj12.text = intl5.string(tmp4(1112).t.J61px0);
@@ -153,11 +153,11 @@ export default function YouExpiringTrialOfferCard(navigateToPremium) {
           obj.colors = PREMIUM_TIER_2_TRI_COLOR;
           return application_id(LinearGradientDefault, obj);
         };
-        items2[2] = closure_12(tmp4(1186).ShinyButton, obj12);
+        items2[2] = closure_12(tmp4(1187).ShinyButton, obj12);
         obj9.children = items2;
-        const tmp4Result2 = tmp4(2174);
+        const tmp4Result2 = tmp4(2175);
         const obj13 = { style: navigateToPremium.style, children: closure_14(closure_13, obj9) };
-        return closure_12(tmp(7556), obj13);
+        return closure_12(tmp(7557), obj13);
       }
     }
     return null;

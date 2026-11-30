@@ -2,15 +2,15 @@
 
 // Module 12452 (ForumPostUsername)
 import initialize from "initialize" /* 504 */;
-import native from "native" /* 1186 */;
-import ForumLayout from "ForumLayout" /* 4902 */;
-import Text_Text from "Text/Text" /* 5634 */;
+import native from "native" /* 1187 */;
+import ForumLayout from "ForumLayout" /* 4903 */;
+import Text_Text from "Text/Text" /* 5635 */;
 import ForumHooks from "ForumHooks" /* 9028 */;
 import enhanced_role_colors_EnhancedRoleColorUtils from "enhanced_role_colors/EnhancedRoleColorUtils" /* 9080 */;
 import useChatWidthDefault from "useChatWidth" /* 11992 */;
 import ForumPostGridBody from "ForumPostGridBody" /* 12453 */;
 import noop from "module_19" /* 19 */;
-import AccessibilityStore from "AccessibilityStore" /* 5044 */;
+import AccessibilityStore from "AccessibilityStore" /* 5045 */;
 
 require = fn;
 function ForumPostUsername(arg0) {
@@ -71,7 +71,7 @@ const View = fn(17).View;
 const useForumChannelStore = fn(12448).useForumChannelStore;
 const jsxProd = fn(21);
 ({ jsx: closure_6, jsxs: metroImportDefault } = jsxProd);
-const createStyles = fn(5043);
+const createStyles = fn(5044);
 let closure_8 = createStyles.createStyles({ authorContainer: { flexDirection: "row", alignItems: "center", justifyContent: "center", marginEnd: 8 }, roleDotContainer: { alignItems: "center", justifyContent: "center", marginEnd: 2, marginBottom: 4 }, authorName: { overflow: "hidden", flexWrap: "nowrap" } });
 const size = fn(2);
 const result = size.fileFinishedImporting("modules/forums/native/posts/ForumPostUsername.tsx");

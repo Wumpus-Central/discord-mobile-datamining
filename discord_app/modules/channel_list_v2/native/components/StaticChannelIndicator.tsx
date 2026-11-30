@@ -3,10 +3,10 @@
 // Module 13353 (StaticChannelIndicator)
 import jsxProd from "jsxProd" /* 21 */;
 import nativeDefault from "native" /* 575 */;
-import useToken from "useToken" /* 5607 */;
-import ReadStateConstants from "ReadStateConstants" /* 6168 */;
+import useToken from "useToken" /* 5608 */;
+import ReadStateConstants from "ReadStateConstants" /* 6169 */;
 import get_ActivityIndicator from "module_17" /* 17 */;
-import createStyles from "createStyles" /* 5043 */;
+import createStyles from "createStyles" /* 5044 */;
 import size_mod from "module_2" /* 2 */;
 
 ({ View: c3, StyleSheet } = get_ActivityIndicator);

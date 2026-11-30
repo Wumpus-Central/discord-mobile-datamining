@@ -1,8 +1,8 @@
 // === Module 19430: getActivityContainerPIPStylesSpec ===
 
 // Module 19430 (getActivityContainerPIPStylesSpec)
-import EmbeddedActivityOrientationLockState from "EmbeddedActivityOrientationLockState" /* 2146 */;
-import ActivityPanelConstants from "ActivityPanelConstants" /* 5669 */;
+import EmbeddedActivityOrientationLockState from "EmbeddedActivityOrientationLockState" /* 2147 */;
+import ActivityPanelConstants from "ActivityPanelConstants" /* 5670 */;
 import roundToNearestPixelDefault from "roundToNearestPixel" /* 11546 */;
 import size from "module_2" /* 2 */;
 

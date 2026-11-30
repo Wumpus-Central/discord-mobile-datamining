@@ -3,11 +3,11 @@
 // Module 11538 (ChannelTabRoutes)
 import _mod1099 from "module_1099" /* 1099 */;
 import util from "util" /* 1112 */;
-import _modDef4245 from "module_4245" /* 4245 */;
-import matchPathCompat from "matchPathCompat" /* 5081 */;
-import RouteUtils from "RouteUtils" /* 5094 */;
+import _modDef4246 from "module_4246" /* 4246 */;
+import matchPathCompat from "matchPathCompat" /* 5082 */;
+import RouteUtils from "RouteUtils" /* 5095 */;
 import Constants from "Constants" /* 1071 */;
-import ChannelConstants from "ChannelConstants" /* 4899 */;
+import ChannelConstants from "ChannelConstants" /* 4900 */;
 import size from "module_2" /* 2 */;
 
 function getRouteTabForLocation(location) {
@@ -47,7 +47,7 @@ function getRouteTabForLocation(location) {
       const _HermesInternal = HermesInternal;
       obj7.routePath = "" + pathname + search + str;
       const intl = util.intl;
-      obj7.routeLabel = intl.string(_modDef4245.uk6jhJ);
+      obj7.routeLabel = intl.string(_modDef4246.uk6jhJ);
       tmp5 = obj7;
     }
     obj = matchPathCompat;

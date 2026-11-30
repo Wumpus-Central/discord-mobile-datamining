@@ -2,7 +2,7 @@
 
 // Module 9786 (BicycleIcon)
 import nativeDefault from "native" /* 575 */;
-import BaseIconImage from "BaseIconImage" /* 5729 */;
+import BaseIconImage from "BaseIconImage" /* 5730 */;
 import _mod9787 from "module_9787" /* 9787 */;
 import noop from "module_19" /* 19 */;
 

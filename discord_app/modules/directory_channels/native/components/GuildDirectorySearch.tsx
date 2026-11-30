@@ -2,16 +2,16 @@
 
 // Module 13258 (GuildDirectorySearch)
 import nativeDefault from "native" /* 575 */;
-import native from "native" /* 1186 */;
-import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1256 */;
-import FastImageDefault from "FastImage" /* 5730 */;
+import native from "native" /* 1187 */;
+import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1257 */;
+import FastImageDefault from "FastImage" /* 5731 */;
 import GuildDirectorySearchModalActionCreatorsDefault from "GuildDirectorySearchModalActionCreators" /* 13256 */;
 import _modDef13262 from "module_13262" /* 13262 */;
 import GuildDirectoryAddModalActionCreatorsDefault from "GuildDirectoryAddModalActionCreators" /* 13264 */;
 import GuildDirectoryActionCreatorsAll from "GuildDirectoryActionCreators" /* 13272 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
-import GuildStore from "GuildStore" /* 4914 */;
+import GuildStore from "GuildStore" /* 4915 */;
 import GuildDirectorySearchStore from "GuildDirectorySearchStore" /* 13259 */;
 
 const require = globalThis.__r;
@@ -60,8 +60,8 @@ function EmptyState(channel) {
   const obj6 = { style: tmp.emptyStateTitle, variant: "body-sm/semibold", color: "mobile-text-heading-primary", children: null };
   const intl2 = tmp2(1112).intl;
   obj6.children = intl2.string(channel(1112).t["6HXiuE"]);
-  items1[1] = closure_10(channel(5634).Text, obj6);
-  items1[2] = closure_10(channel(5634).Text, { style: tmp.emptyStateText, variant: "body-sm/medium", color: "text-default", children: formatResult });
+  items1[1] = closure_10(channel(5635).Text, obj6);
+  items1[2] = closure_10(channel(5635).Text, { style: tmp.emptyStateText, variant: "body-sm/medium", color: "text-default", children: formatResult });
   obj4.children = items1;
   return closure_11(View, obj4);
 }
@@ -70,7 +70,7 @@ const Constants = fn(1071);
 ({ AnalyticEvents: closure_9, Fonts } = Constants);
 const jsxProd = fn(21);
 ({ jsx: closure_10, jsxs: closure_11 } = jsxProd);
-const createStyles = fn(5043);
+const createStyles = fn(5044);
 let obj2 = { flex: { flex: 1, height: "100%" }, fauxHeader: { paddingHorizontal: 0 }, scrollContainer: { flex: 1, width: "100%", backgroundColor: nativeDefault.colors.BACKGROUND_BASE_LOW }, emptyWrapper: { flex: 1, alignItems: "center", justifyContent: "center", paddingHorizontal: 16 }, emptyStateImage: { marginBottom: 24 }, emptyStateText: { textAlign: "center" }, emptyStateTitle: { marginBottom: 4, textAlign: "center" }, proTip: null };
 let obj3 = { flex: 1, width: "100%", backgroundColor: nativeDefault.colors.BACKGROUND_BASE_LOW };
 obj2.proTip = { fontFamily: Fonts.PRIMARY_BOLD, color: nativeDefault.unsafe_rawColors.GREEN_360 };

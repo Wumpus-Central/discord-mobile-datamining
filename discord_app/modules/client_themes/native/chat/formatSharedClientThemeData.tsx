@@ -3,7 +3,7 @@
 // Module 14486 (formatSharedClientThemeData)
 import _mod17 from "module_17" /* 17 */;
 import util from "util" /* 1112 */;
-import _modDef3111 from "module_3111" /* 3111 */;
+import _modDef3112 from "module_3112" /* 3112 */;
 import _modDef9639 from "module_9639" /* 9639 */;
 import size from "module_2" /* 2 */;
 
@@ -25,10 +25,10 @@ export function formatSharedClientThemeData(message, ensureAvatarSourceResult, n
     const intl = util.intl;
     obj.previewLabel = intl.string(util.t.SKNnqq);
     const intl2 = util.intl;
-    obj.previewHeading = intl2.string(_modDef3111.yl1iMm);
+    obj.previewHeading = intl2.string(_modDef3112.yl1iMm);
     const intl3 = util.intl;
     const _HermesInternal = HermesInternal;
-    obj.createdByLabel = "" + intl3.format(_modDef3111.fQPSEf, { username: "__USERNAME__" });
+    obj.createdByLabel = "" + intl3.format(_modDef3112.fQPSEf, { username: "__USERNAME__" });
     return obj;
   }
 }

@@ -1,20 +1,20 @@
 // === Module 14506: InviteEmbed ===
 
 // Module 14506 (InviteEmbed)
-import InviteTypeUtils from "InviteTypeUtils" /* 5774 */;
+import InviteTypeUtils from "InviteTypeUtils" /* 5775 */;
 import invite_GuildInvite from "invite/GuildInvite" /* 14507 */;
 import GroupDMInvite from "GroupDMInvite" /* 14511 */;
 import FriendInvite from "FriendInvite" /* 14513 */;
 import GuildScheduledEventEmbed from "GuildScheduledEventEmbed" /* 14514 */;
 import EmbeddedActivityInviteEmbed from "EmbeddedActivityInviteEmbed" /* 14517 */;
 import GuildProfileInvite from "GuildProfileInvite" /* 14519 */;
-import InviteStore from "InviteStore" /* 5762 */;
-import UserStore from "UserStore" /* 1387 */;
+import InviteStore from "InviteStore" /* 5763 */;
+import UserStore from "UserStore" /* 1388 */;
 
 require = fn;
 const Constants = fn(1071);
 ({ InviteStates: closure_4, AbortCodes: hasOwnProperty } = Constants);
-const InviteTypes = fn(5776).InviteTypes;
+const InviteTypes = fn(5777).InviteTypes;
 const size = fn(2);
 const result = size.fileFinishedImporting("modules/messages/native/renderer/row_data/embeds/coded_links/InviteEmbed.tsx");
 

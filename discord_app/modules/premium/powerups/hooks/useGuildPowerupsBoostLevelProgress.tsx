@@ -2,7 +2,7 @@
 
 // Module 10375 (useGuildPowerupsBoostLevelProgress)
 import useGuildPowerupsBoostCount from "useGuildPowerupsBoostCount" /* 10371 */;
-import GuildStore from "GuildStore" /* 4914 */;
+import GuildStore from "GuildStore" /* 4915 */;
 
 const require = globalThis.__r;
 const useGuildPowerupsBoostCountDefault = useGuildPowerupsBoostCount;

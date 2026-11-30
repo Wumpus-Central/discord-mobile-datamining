@@ -1,7 +1,7 @@
 // === Module 10013: useSelectedParticipant ===
 
 // Module 10013 (useSelectedParticipant)
-import ChannelRTCStore from "ChannelRTCStore" /* 6933 */;
+import ChannelRTCStore from "ChannelRTCStore" /* 6934 */;
 
 const require = globalThis.__r;
 

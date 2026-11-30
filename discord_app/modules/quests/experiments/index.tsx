@@ -4,7 +4,7 @@
 import QuestOrbMultiplierHooks from "QuestOrbMultiplierHooks" /* 9912 */;
 import QuestOrbMultiplierUtils from "QuestOrbMultiplierUtils" /* 9913 */;
 import QuestOrbsMultiplier from "QuestOrbsMultiplier" /* 9929 */;
-import ApexExperiment_mod from "ApexExperiment" /* 1451 */;
+import ApexExperiment_mod from "ApexExperiment" /* 1452 */;
 import size from "module_2" /* 2 */;
 
 let ApexExperiment = ApexExperiment_mod;

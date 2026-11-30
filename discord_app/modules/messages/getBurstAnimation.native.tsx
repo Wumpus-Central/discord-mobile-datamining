@@ -1,14 +1,9 @@
-// === Module 5002: getBurstAnimation ===
+// === Module 5003: getBurstAnimation ===
 
-// Module 5002 (getBurstAnimation)
+// Module 5003 (getBurstAnimation)
 import asyncGeneratorStepDefault from "asyncGeneratorStep" /* 5 */;
 
 const items = [
-  {
-    load() {
-      return closure_0(5003);
-    }
-  },
   {
     load() {
       return closure_0(5004);
@@ -93,14 +88,14 @@ const items = [
     load() {
       return closure_0(5020);
     }
-  }
-];
-const items1 = [
+  },
   {
     load() {
       return closure_0(5021);
     }
-  },
+  }
+];
+const items1 = [
   {
     load() {
       return closure_0(5022);
@@ -185,6 +180,11 @@ const items1 = [
     load() {
       return closure_0(5038);
     }
+  },
+  {
+    load() {
+      return closure_0(5039);
+    }
   }
 ];
 let closure_0 = asyncGeneratorStepDefault((arg0, arg1, arg2) => {
@@ -244,7 +244,7 @@ let closure_0 = asyncGeneratorStepDefault((arg0, arg1, arg2) => {
           return obj4;
         } else {
           const _HermesInternal = HermesInternal;
-          burstAnimationHash = closure_0(5039).getBurstAnimationHash("" + closure_132_0 + closure_132_1 + closure_132_2);
+          burstAnimationHash = closure_0(5040).getBurstAnimationHash("" + closure_132_0 + closure_132_1 + closure_132_2);
           let loadResult = closure_5;
           if (closure_132_3) {
             let tmp6 = closure_2;
@@ -252,7 +252,7 @@ let closure_0 = asyncGeneratorStepDefault((arg0, arg1, arg2) => {
             tmp6 = length;
           }
           closure_132_5 = tmp6[burstAnimationHash % length.length];
-          const obj5 = closure_0(5039);
+          const obj5 = closure_0(5040);
           loadResult = closure_132_5.load();
           const lottieJson = closure_0(1116).loadLottieJson(loadResult);
           c7 = 3;

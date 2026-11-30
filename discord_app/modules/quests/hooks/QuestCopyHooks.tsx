@@ -2,12 +2,12 @@
 
 // Module 13847 (QuestCopyHooks)
 import initialize from "initialize" /* 504 */;
-import NumberUtils from "NumberUtils" /* 2026 */;
-import PremiumTypeUtils from "PremiumTypeUtils" /* 2109 */;
-import HelpdeskUtilsDefault from "HelpdeskUtils" /* 2188 */;
-import QuestTypes from "QuestTypes" /* 6874 */;
-import QuestTaskUtils from "QuestTaskUtils" /* 8390 */;
-import QuestType from "QuestType" /* 8392 */;
+import NumberUtils from "NumberUtils" /* 2027 */;
+import PremiumTypeUtils from "PremiumTypeUtils" /* 2110 */;
+import HelpdeskUtilsDefault from "HelpdeskUtils" /* 2189 */;
+import QuestTypes from "QuestTypes" /* 6875 */;
+import QuestTaskUtils from "QuestTaskUtils" /* 8391 */;
+import QuestType from "QuestType" /* 8393 */;
 import useOpenGameProfileModalDefault from "useOpenGameProfileModal" /* 8746 */;
 import GameProfileAnalyticUtils from "GameProfileAnalyticUtils" /* 8755 */;
 import hooks_QuestHooks from "hooks/QuestHooks" /* 9894 */;
@@ -18,11 +18,11 @@ import useInGameQuestConnectState from "useInGameQuestConnectState" /* 13849 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
-import LocaleStore from "LocaleStore" /* 2189 */;
-import UserStore from "UserStore" /* 1387 */;
+import LocaleStore from "LocaleStore" /* 2190 */;
+import UserStore from "UserStore" /* 1388 */;
 
 const util = v1votF6(1112);
-const utils_QuestUtils = v1votF6(8388);
+const utils_QuestUtils = v1votF6(8389);
 const SponsoredQuestUtils = v1votF6(13848);
 require = fn;
 function _getQuestsInstructionsToWinReward(arg0) {
@@ -431,10 +431,10 @@ function useQuestsInstructionsToWinReward(arg0) {
   obj7.needsToConnect = false === inGameQuestConnectState;
   return _getQuestsInstructionsToWinReward(obj7);
 }
-const QuestConstants = fn(6871);
+const QuestConstants = fn(6872);
 ({ QuestsExperimentLocations: closure_8, ORBS_INTRO_QUEST_ID: closure_9, QuestVariants: closure_10 } = QuestConstants);
 const HelpdeskArticles = fn(1071).HelpdeskArticles;
-const PremiumTypes = fn(1389).PremiumTypes;
+const PremiumTypes = fn(1390).PremiumTypes;
 const constants3 = { PLAY: 0, [0]: "PLAY", STREAM: 1, [1]: "STREAM", WATCH_VIDEO: 2, [2]: "WATCH_VIDEO", IN_GAME: 3, [3]: "IN_GAME" };
 const size = fn(2);
 let result = size.fileFinishedImporting("modules/quests/hooks/QuestCopyHooks.tsx");
@@ -683,7 +683,7 @@ export function usePrimaryCtaCopy(arg0) {
           const t2 = quest(1112).t;
           return intl5.string(shortText ? t2.E4kW5O : t2["Ie9++s"]);
         }
-        tmp2Result = quest(8388);
+        tmp2Result = quest(8389);
       }
     }
     const intl4 = quest(1112).intl;
@@ -812,7 +812,7 @@ export function useModalCtaConfig(quest) {
           const obj = { value, done: true };
           return obj;
         } else {
-          const obj6 = { content: closure_128_1, ctaContent: tmp4(8393).QuestContentCTA.OPEN_GAME_LINK, impressionId: null, sourceQuestContent: null };
+          const obj6 = { content: closure_128_1, ctaContent: tmp4(8394).QuestContentCTA.OPEN_GAME_LINK, impressionId: null, sourceQuestContent: null };
           let tmp5;
           if (closure_128_3 != null) {
             tmp5 = closure_128_3();

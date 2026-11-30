@@ -4,18 +4,18 @@
 import _objectWithoutProperties from "_objectWithoutProperties" /* 109 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import noop from "module_19" /* 19 */;
-import UserProfileSettingsStore from "UserProfileSettingsStore" /* 6376 */;
-import UserProfileStore from "UserProfileStore" /* 6163 */;
-import GuildMemberStore from "GuildMemberStore" /* 4955 */;
-import GuildStore from "GuildStore" /* 4914 */;
-import SortedGuildStore from "SortedGuildStore" /* 6164 */;
-import UserStore from "UserStore" /* 1387 */;
+import UserProfileSettingsStore from "UserProfileSettingsStore" /* 6377 */;
+import UserProfileStore from "UserProfileStore" /* 6164 */;
+import GuildMemberStore from "GuildMemberStore" /* 4956 */;
+import GuildStore from "GuildStore" /* 4915 */;
+import SortedGuildStore from "SortedGuildStore" /* 6165 */;
+import UserStore from "UserStore" /* 1388 */;
 
 const require = fn;
 let closure_3 = ["bannerOriginalMd5"];
-const IGNORE_GUILD_IDS = fn(6376).IGNORE_GUILD_IDS;
+const IGNORE_GUILD_IDS = fn(6377).IGNORE_GUILD_IDS;
 let FormStates = fn(1071).FormStates;
-const HexagonCampaignPerk = fn(5068).HexagonCampaignPerk;
+const HexagonCampaignPerk = fn(5069).HexagonCampaignPerk;
 const size = fn(2);
 let result = size.fileFinishedImporting("modules/user_settings/profiles/native/useGuildProfileEditForm.tsx");
 
@@ -158,8 +158,8 @@ export default function useGuildProfileEditForm() {
                   }
                   let result = null != id1;
                   if (result) {
-                    result = stateFromStores(5071).hasHexagonCampaignDisplayNameFont(guildMemberChangesForUpdateRequest.displayNameStyles);
-                    const obj9 = stateFromStores(5071);
+                    result = stateFromStores(5072).hasHexagonCampaignDisplayNameFont(guildMemberChangesForUpdateRequest.displayNameStyles);
+                    const obj9 = stateFromStores(5072);
                   }
                   if (result) {
                     member = member.getMember(id1, tmp65.id);
@@ -167,8 +167,8 @@ export default function useGuildProfileEditForm() {
                     if (member != null) {
                       displayNameStyles = member.displayNameStyles;
                     }
-                    result = !stateFromStores(5071).hasHexagonCampaignDisplayNameFont(displayNameStyles);
-                    const obj10 = stateFromStores(5071);
+                    result = !stateFromStores(5072).hasHexagonCampaignDisplayNameFont(displayNameStyles);
+                    const obj10 = stateFromStores(5072);
                   }
                   closure_131_2 = result;
                   closure_131_3 = true;
@@ -223,14 +223,14 @@ export default function useGuildProfileEditForm() {
                     assetOrigin = closure_132_1.assetOrigin;
                   }
                   obj16.avatarAssetOrigin = assetOrigin;
-                  const result1 = stateFromStores(7345).trackUserAvatarUpdated(obj16);
-                  const obj4 = stateFromStores(7345);
+                  const result1 = stateFromStores(7346).trackUserAvatarUpdated(obj16);
+                  const obj4 = stateFromStores(7346);
                 }
                 if (closure_131_2) {
                   const obj17 = { perks: null, content: null, contentSurface: null };
                   items = [constants.DISPLAY_NAME_STYLE];
                   obj17.perks = items;
-                  obj17.content = stateFromStores(6874).QuestContent.DISPLAY_NAME_STYLES_SETTINGS;
+                  obj17.content = stateFromStores(6875).QuestContent.DISPLAY_NAME_STYLES_SETTINGS;
                   obj17.contentSurface = stateFromStores(16068).HexagonCampaignContentSurface.GUILD_PROFILE;
                   const result2 = stateFromStores(16068).trackHexagonCampaignPerkAction(obj17);
                   const obj6 = stateFromStores(16068);
@@ -244,7 +244,7 @@ export default function useGuildProfileEditForm() {
                   }
                 }
                 if (null != avatar) {
-                  const aPIError = new stateFromStores(5792).APIError(closure_131_5);
+                  const aPIError = new stateFromStores(5793).APIError(closure_131_5);
                   const firstFieldErrorMessage = aPIError.getFirstFieldErrorMessage("avatar");
                   stateFromStores = firstFieldErrorMessage;
                   if (firstFieldErrorMessage == null) {
@@ -284,7 +284,7 @@ export default function useGuildProfileEditForm() {
               ok1 = closure_131_9.ok;
             }
             if (!ok1) {
-              const aPIError1 = new stateFromStores(5792).APIError(closure_131_9);
+              const aPIError1 = new stateFromStores(5793).APIError(closure_131_9);
               firstFieldErrorMessage2 = aPIError1.getFirstFieldErrorMessage("banner");
               if (null != firstFieldErrorMessage2) {
                 const result4 = stateFromStores(16069).showGenericGuildProfileUpdateFailureToast(firstFieldErrorMessage2);

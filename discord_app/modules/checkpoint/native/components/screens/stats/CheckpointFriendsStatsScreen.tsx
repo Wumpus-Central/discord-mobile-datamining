@@ -4,7 +4,7 @@
 import nativeDefault from "native" /* 575 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
-import AccessibilityStore from "AccessibilityStore" /* 5044 */;
+import AccessibilityStore from "AccessibilityStore" /* 5045 */;
 import CheckpointStore from "CheckpointStore" /* 12629 */;
 
 const require = fn;
@@ -14,7 +14,7 @@ const CheckpointTransitionConstants = fn(12640);
 const jsxProd = fn(21);
 ({ jsx: closure_11, jsxs: closure_12, Fragment: map1 } = jsxProd);
 const PX_32 = nativeDefault.space.PX_32;
-const createStyles = fn(5043);
+const createStyles = fn(5044);
 let obj2 = { container: { width: "100%", flexGrow: 1, justifyContent: "flex-end", paddingBottom: nativeDefault.space.PX_64 }, animation: null, transition: null, sidekick: null, sidekickDetails: null, wideContainer: null, wideScenePane: null, wideCopy: null, wideTransition: null };
 const rect = { position: "absolute", left: -nativeDefault.space.PX_24, right: -nativeDefault.space.PX_24 };
 obj2.animation = rect;
@@ -26,7 +26,7 @@ obj2.sidekickDetails = { gap: nativeDefault.space.PX_24 };
 let obj5 = { gap: nativeDefault.space.PX_24 };
 obj2.wideContainer = { flexDirection: "row", alignItems: "center", alignSelf: "center", width: "100%", maxWidth: fn(12869).CHECKPOINT_WIDE_MAX_WIDTH };
 obj2.wideScenePane = { width: "50%", alignSelf: "stretch", alignItems: "center", justifyContent: "center", paddingRight: PX_32 };
-obj2.wideCopy = { width: "50%", paddingLeft: PX_32, paddingVertical: fn(6396).CHECKPOINT_NAV_HEIGHT };
+obj2.wideCopy = { width: "50%", paddingLeft: PX_32, paddingVertical: fn(6397).CHECKPOINT_NAV_HEIGHT };
 obj2.wideTransition = { position: "absolute", top: 0, left: PX_32, right: 0, bottom: 0, justifyContent: "center" };
 let closure_15 = createStyles.createStyles(obj2);
 let size = fn(2);

@@ -2,8 +2,8 @@
 
 // Module 17402 (BuildOverridesScreen)
 import nativeDefault from "native" /* 575 */;
-import ToastUtils from "ToastUtils" /* 5724 */;
-import ClipboardUtils from "ClipboardUtils" /* 7538 */;
+import ToastUtils from "ToastUtils" /* 5725 */;
+import ClipboardUtils from "ClipboardUtils" /* 7539 */;
 import build_overrides_BuildOverrideUtils from "build_overrides/BuildOverrideUtils" /* 12326 */;
 import RecentBuildOverrides from "RecentBuildOverrides" /* 12329 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
@@ -15,7 +15,7 @@ require = fn;
 const ScrollView = fn(17).ScrollView;
 const jsxProd = fn(21);
 ({ jsx: closure_8, Fragment: closure_9, jsxs: closure_10 } = jsxProd);
-const createStyles = fn(5043);
+const createStyles = fn(5044);
 let closure_11 = createStyles.createStyles((arg0) => {
   const obj = { content: { backgroundColor: nativeDefault.colors.BACKGROUND_BASE_LOW, flex: 1 }, container: null };
   const obj2 = { backgroundColor: nativeDefault.colors.BACKGROUND_BASE_LOW, flex: 1 };
@@ -205,7 +205,7 @@ export default noop.memo(function BuildOverridesScreen() {
       }
     }
   };
-  const tmp2 = closure_11(first(5618)({ includeKeyboardHeight: true }).insets.bottom);
+  const tmp2 = closure_11(first(5619)({ includeKeyboardHeight: true }).insets.bottom);
   items = [BuildOverrideStore];
   stateFromStores = stateFromStores(504).useStateFromStores(items, () => {
     const overrides = currentBuildOverride.getCurrentBuildOverride().overrides;
@@ -242,9 +242,9 @@ export default noop.memo(function BuildOverridesScreen() {
   }, items1);
   let obj3 = { style: tmp2.content, contentContainerStyle: tmp2.container, keyboardShouldPersistTaps: "handled", children: null };
   if (null != stateFromStores) {
-    let MobilePhoneIcon = tmp3(5743).CopyIcon;
+    let MobilePhoneIcon = tmp3(5744).CopyIcon;
   } else {
-    MobilePhoneIcon = tmp3(7324).MobilePhoneIcon;
+    MobilePhoneIcon = tmp3(7325).MobilePhoneIcon;
   }
   let obj4 = { icon: trimmed(MobilePhoneIcon, {}), label: null, subLabel: null, onPress: null };
   let str3;
@@ -269,14 +269,14 @@ export default noop.memo(function BuildOverridesScreen() {
     };
   }
   obj4.onPress = fn;
-  const items2 = [trimmed(stateFromStores(6144).TableRow, obj4), ];
+  const items2 = [trimmed(stateFromStores(6145).TableRow, obj4), ];
   let tmp18Result = null != stateFromStores;
   if (tmp18Result) {
     let obj5 = { children: null };
     let obj6 = { icon: tmp16(tmp3(14085).RefreshIcon, {}), label: "Refresh override", onPress: tmp3(12326).refreshBuildOverride, arrow: true };
-    const items3 = [tmp16(tmp3(6144).TableRow, obj6), ];
+    const items3 = [tmp16(tmp3(6145).TableRow, obj6), ];
     let obj7 = {
-      icon: tmp16(tmp3(5750).TrashIcon, { color: "text-feedback-critical" }),
+      icon: tmp16(tmp3(5751).TrashIcon, { color: "text-feedback-critical" }),
       label: "Clear override",
       subLabel: stateFromStores.id,
       variant: "danger",
@@ -286,16 +286,16 @@ export default noop.memo(function BuildOverridesScreen() {
         },
       arrow: true
     };
-    items3[1] = tmp16(tmp3(6144).TableRow, obj7);
+    items3[1] = tmp16(tmp3(6145).TableRow, obj7);
     obj5.children = items3;
     tmp18Result = tmp18(run, obj5);
   }
   items2[1] = tmp18Result;
-  const items4 = [closure_10(stateFromStores(6140).TableRowGroup, { title: "Current build", hasIcons: true, children: items2 }), , , ];
+  const items4 = [closure_10(stateFromStores(6141).TableRowGroup, { title: "Current build", hasIcons: true, children: items2 }), , , ];
   let obj8 = { title: "Manual override", description: "Choose a branch or commit to run on this device.", hasIcons: true, children: null };
   const tmp12 = first1(noop.useState(), 2);
-  obj8.children = trimmed(stateFromStores(6144).TableRow, { icon: trimmed(stateFromStores(7324).MobilePhoneIcon, {}), label: "Project", subLabel: str2 });
-  const items5 = [trimmed(stateFromStores(6140).TableRowGroup, obj8), , , ];
+  obj8.children = trimmed(stateFromStores(6145).TableRow, { icon: trimmed(stateFromStores(7325).MobilePhoneIcon, {}), label: "Project", subLabel: str2 });
+  const items5 = [trimmed(stateFromStores(6141).TableRowGroup, obj8), , , ];
   let obj10 = {
     title: "Target type",
     value: first.type,
@@ -305,12 +305,12 @@ export default noop.memo(function BuildOverridesScreen() {
     hasIcons: true,
     children: null
   };
-  let obj9 = { icon: trimmed(stateFromStores(7324).MobilePhoneIcon, {}), label: "Project", subLabel: str2 };
-  const items6 = [trimmed(stateFromStores(7253).TableRadioRow, { value: "branch", label: "Branch name", icon: trimmed(stateFromStores(11079).TagIcon, {}) }), ];
+  let obj9 = { icon: trimmed(stateFromStores(7325).MobilePhoneIcon, {}), label: "Project", subLabel: str2 };
+  const items6 = [trimmed(stateFromStores(7254).TableRadioRow, { value: "branch", label: "Branch name", icon: trimmed(stateFromStores(11079).TagIcon, {}) }), ];
   const obj11 = { value: "branch", label: "Branch name", icon: trimmed(stateFromStores(11079).TagIcon, {}) };
-  items6[1] = trimmed(stateFromStores(7253).TableRadioRow, { value: "id", label: "Commit SHA", icon: trimmed(stateFromStores(17403).HashmarkIcon, {}) });
+  items6[1] = trimmed(stateFromStores(7254).TableRadioRow, { value: "id", label: "Commit SHA", icon: trimmed(stateFromStores(17403).HashmarkIcon, {}) });
   obj10.children = items6;
-  items5[1] = closure_10(stateFromStores(7251).TableRadioGroup, obj10);
+  items5[1] = closure_10(stateFromStores(7252).TableRadioGroup, obj10);
   if ("branch" === first.type) {
     let HashmarkIcon = tmp3(11079).TagIcon;
   } else {
@@ -334,13 +334,13 @@ export default noop.memo(function BuildOverridesScreen() {
     str8 = "team/feature-name";
   }
   obj13.placeholder = str8;
-  items5[2] = trimmed(stateFromStores(7274).TextInput, obj13);
+  items5[2] = trimmed(stateFromStores(7275).TextInput, obj13);
   let tmp22 = first1;
   if (!first1) {
     tmp22 = "" === trimmed;
   }
   const obj14 = { spacing: 16, children: null };
-  items5[3] = trimmed(stateFromStores(5641).Button, {
+  items5[3] = trimmed(stateFromStores(5642).Button, {
     text: "Apply override",
     disabled: tmp22,
     loading: first1,
@@ -354,10 +354,10 @@ export default noop.memo(function BuildOverridesScreen() {
     }
   });
   obj14.children = items5;
-  items4[1] = closure_10(stateFromStores(6115).Stack, obj14);
+  items4[1] = closure_10(stateFromStores(6116).Stack, obj14);
   if (0 === arr2.length) {
     const obj16 = { icon: tmp16(tmp3(14085).RefreshIcon, {}), label: "No recent builds", subLabel: "Your recent builds will appear here after you apply an override." };
-    let mapped = tmp16(tmp3(6144).TableRow, obj16);
+    let mapped = tmp16(tmp3(6145).TableRow, obj16);
   } else {
     mapped = arr2.map((id) => {
       closure_0 = id;
@@ -388,11 +388,11 @@ export default noop.memo(function BuildOverridesScreen() {
       obj.onPress = function onPress() {
         return run(() => stateFromStores(closure_2[10]).setBuildOverride(id));
       };
-      return trimmed(stateFromStores(6144).TableRow, obj, "" + id.type + ":" + id.id);
+      return trimmed(stateFromStores(6145).TableRow, obj, "" + id.type + ":" + id.id);
     });
   }
-  items4[2] = trimmed(stateFromStores(6140).TableRowGroup, { title: "Recent builds", description: "Return to a build you used on this device.", hasIcons: true, children: mapped });
-  const obj17 = { icon: trimmed(stateFromStores(5739).LinkIcon, {}), label: null, subLabel: null };
+  items4[2] = trimmed(stateFromStores(6141).TableRowGroup, { title: "Recent builds", description: "Return to a build you used on this device.", hasIcons: true, children: mapped });
+  const obj17 = { icon: trimmed(stateFromStores(5740).LinkIcon, {}), label: null, subLabel: null };
   let str10 = "Apply an override to create a link.";
   if (null != stateFromStores) {
     str10 = stateFromStores.id;
@@ -417,11 +417,11 @@ export default noop.memo(function BuildOverridesScreen() {
     }
   };
   obj17.subLabel = tmp24;
-  const items7 = [trimmed(stateFromStores(6140).TableRowGroup, { title: "Share an override", description: "Copy a public link to the current build. It expires in one hour and requires sign-in.", hasIcons: true, children: trimmed(stateFromStores(6144).TableRow, obj17) }), , ];
+  const items7 = [trimmed(stateFromStores(6141).TableRowGroup, { title: "Share an override", description: "Copy a public link to the current build. It expires in one hour and requires sign-in.", hasIcons: true, children: trimmed(stateFromStores(6145).TableRow, obj17) }), , ];
   let tmp16Result2 = null != tmp13;
   if (tmp16Result2) {
     const obj19 = { variant: "body-sm/normal", color: "text-feedback-critical", children: tmp13 };
-    tmp16Result2 = tmp16(tmp3(5634).Text, obj19);
+    tmp16Result2 = tmp16(tmp3(5635).Text, obj19);
   }
   items7[1] = tmp16Result2;
   let tmp26 = null == stateFromStores;
@@ -430,7 +430,7 @@ export default noop.memo(function BuildOverridesScreen() {
   }
   const obj20 = { spacing: 32, children: null };
   const obj21 = { spacing: 12, children: null };
-  items7[2] = trimmed(stateFromStores(5641).Button, {
+  items7[2] = trimmed(stateFromStores(5642).Button, {
     text: "Copy public link",
     variant: "secondary",
     disabled: tmp26,
@@ -447,8 +447,8 @@ export default noop.memo(function BuildOverridesScreen() {
     }
   });
   obj21.children = items7;
-  items4[3] = closure_10(stateFromStores(6115).Stack, obj21);
+  items4[3] = closure_10(stateFromStores(6116).Stack, obj21);
   obj20.children = items4;
-  obj3.children = closure_10(stateFromStores(6115).Stack, obj20);
+  obj3.children = closure_10(stateFromStores(6116).Stack, obj20);
   return trimmed(ScrollView, obj3);
 });

@@ -3,13 +3,13 @@
 // Module 19475 (useVoicePanelParticipants)
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
-import ChannelRTCStore from "ChannelRTCStore" /* 6933 */;
-import StageChannelRoleStore from "StageChannelRoleStore" /* 6853 */;
+import ChannelRTCStore from "ChannelRTCStore" /* 6934 */;
+import StageChannelRoleStore from "StageChannelRoleStore" /* 6854 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
-import ChannelStore from "ChannelStore" /* 4892 */;
-import RTCConnectionStore from "RTCConnectionStore" /* 5851 */;
-import VoiceStateStore from "VoiceStateStore" /* 5691 */;
-import SortedVoiceStateStore from "SortedVoiceStateStore" /* 5854 */;
+import ChannelStore from "ChannelStore" /* 4893 */;
+import RTCConnectionStore from "RTCConnectionStore" /* 5852 */;
+import VoiceStateStore from "VoiceStateStore" /* 5692 */;
+import SortedVoiceStateStore from "SortedVoiceStateStore" /* 5855 */;
 
 const require = globalThis.__r;
 

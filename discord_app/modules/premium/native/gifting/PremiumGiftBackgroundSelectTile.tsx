@@ -3,8 +3,8 @@
 // Module 11590 (PremiumGiftBackgroundSelectTile)
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1112 */;
-import _modDef2911 from "module_2911" /* 2911 */;
-import FastImageDefault from "FastImage" /* 5730 */;
+import _modDef2912 from "module_2912" /* 2912 */;
+import FastImageDefault from "FastImage" /* 5731 */;
 import _modDef11592 from "module_11592" /* 11592 */;
 import _modDef11593 from "module_11593" /* 11593 */;
 import _modDef11594 from "module_11594" /* 11594 */;
@@ -19,7 +19,7 @@ import noop from "module_19" /* 19 */;
 require = fn;
 get_ActivityIndicator = fn(17);
 ({ View: c3, Pressable: closure_4 } = get_ActivityIndicator);
-const PremiumGiftStyles = fn(1389).PremiumGiftStyles;
+const PremiumGiftStyles = fn(1390).PremiumGiftStyles;
 const GIFT_STYLE_DESCRIPTIONS = fn(11591).GIFT_STYLE_DESCRIPTIONS;
 const jsxProd = fn(21);
 ({ jsx: closure_6, jsxs: metroImportDefault } = jsxProd);
@@ -37,7 +37,7 @@ let obj4 = { uri: _modDef11598 };
 GIFT_STYLE_IMG[PremiumGiftStyles.SEASONAL_COFFEE] = { uri: _modDef11599 };
 const obj5 = { uri: _modDef11599 };
 GIFT_STYLE_IMG[PremiumGiftStyles.SEASONAL_STANDARD_BOX] = { uri: _modDef11600 };
-const createStyles = fn(5043);
+const createStyles = fn(5044);
 let closure_9 = createStyles.createStyles((arg0) => {
   const size = { width: 78, height: 44, justifyContent: "center", marginEnd: nativeDefault.space.PX_8, marginStart: null };
   let num = 0;
@@ -64,7 +64,7 @@ export default function GiftBackgroundSelectTile(index) {
     const obj2 = { giftStyle: null };
     const intl2 = util.intl;
     obj2.giftStyle = intl2.string(GIFT_STYLE_DESCRIPTIONS[giftStyle]);
-    obj["aria-label"] = intl.formatToPlainString(_modDef2911["+utqaz"], obj2);
+    obj["aria-label"] = intl.formatToPlainString(_modDef2912["+utqaz"], obj2);
     obj["aria-selected"] = selected;
     obj.style = tmp.container;
     obj.onPress = index.onPress;

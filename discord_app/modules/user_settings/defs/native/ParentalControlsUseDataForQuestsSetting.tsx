@@ -2,17 +2,17 @@
 
 // Module 17622 (ParentalControlsUseDataForQuestsSetting)
 import util from "util" /* 1112 */;
-import _modDef2847 from "module_2847" /* 2847 */;
+import _modDef2848 from "module_2848" /* 2848 */;
 import ParentalControlledUserSettings from "ParentalControlledUserSettings" /* 16332 */;
 import FamilyCenterSaveErrorUtils from "FamilyCenterSaveErrorUtils" /* 16336 */;
-import FamilyCenterStore from "FamilyCenterStore" /* 8213 */;
+import FamilyCenterStore from "FamilyCenterStore" /* 8214 */;
 
 require = fn;
 const SettingBuilders = fn(11972);
 const toggle = SettingBuilders.createToggle({
   useTitle: function useDataForQuestsSettingTitle() {
     const intl = util.intl;
-    return intl.string(_modDef2847.ZhaNu8);
+    return intl.string(_modDef2848.ZhaNu8);
   },
   parent: fn(9556).MobileUserSettings.FAMILY_CENTER_PARENTAL_CONTROLS_SETTINGS,
   useValue: function useDataToSupportQuestsSettingValue() {

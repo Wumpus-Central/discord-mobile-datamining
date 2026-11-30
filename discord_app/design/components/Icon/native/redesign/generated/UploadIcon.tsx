@@ -2,7 +2,7 @@
 
 // Module 9703 (UploadIcon)
 import nativeDefault from "native" /* 575 */;
-import BaseIconImage from "BaseIconImage" /* 5729 */;
+import BaseIconImage from "BaseIconImage" /* 5730 */;
 import _mod9704 from "module_9704" /* 9704 */;
 import noop from "module_19" /* 19 */;
 

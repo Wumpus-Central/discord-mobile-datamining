@@ -2,7 +2,7 @@
 
 // Module 8737 (ExperimentalWebBadgeIcon)
 import nativeDefault from "native" /* 575 */;
-import BaseIconImage from "BaseIconImage" /* 5729 */;
+import BaseIconImage from "BaseIconImage" /* 5730 */;
 import _mod8738 from "module_8738" /* 8738 */;
 import _mod8739 from "module_8739" /* 8739 */;
 import noop from "module_19" /* 19 */;

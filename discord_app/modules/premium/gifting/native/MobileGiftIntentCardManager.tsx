@@ -2,17 +2,17 @@
 
 // Module 19871 (MobileGiftIntentCardManager)
 import ChannelTypes from "ChannelTypes" /* 1092 */;
-import Timers from "Timers" /* 4887 */;
+import Timers from "Timers" /* 4888 */;
 import UserAffinitiesActionCreators from "UserAffinitiesActionCreators" /* 10448 */;
-import UserAffinitiesV2Store from "UserAffinitiesV2Store" /* 8323 */;
-import ChannelStore from "ChannelStore" /* 4892 */;
-import MessageStore from "MessageStore" /* 6391 */;
-import SelectedChannelStore from "SelectedChannelStore" /* 4946 */;
+import UserAffinitiesV2Store from "UserAffinitiesV2Store" /* 8324 */;
+import ChannelStore from "ChannelStore" /* 4893 */;
+import MessageStore from "MessageStore" /* 6392 */;
+import SelectedChannelStore from "SelectedChannelStore" /* 4947 */;
 import PremiumGiftingIntentStore from "PremiumGiftingIntentStore" /* 12029 */;
 import GiftIntentReconcilingManager from "GiftIntentReconcilingManager" /* 19872 */;
 
 require = fn;
-const PremiumConstants = fn(1389);
+const PremiumConstants = fn(1390);
 ({ GiftIntentSecondaryAction: metroImportDefault, GiftIntentType: closure_8 } = PremiumConstants);
 class MobileGiftIntentCardManager extends tmp3 {
 }
@@ -33,7 +33,7 @@ prototype["maybeSendCard"] = function maybeSendCard(id, found) {
             const result = tmp(11154).logMessageGiftIntentShown(found);
             const userAffinity = self.getUserAffinity(found);
             const tmpResult = tmp(11154);
-            const obj = { name: tmp(1264).ImpressionNames.GIFT_INTENT_UNREAD_NOTIFICATION, type: tmp(1264).ImpressionTypes.VIEW, properties: null };
+            const obj = { name: tmp(1265).ImpressionNames.GIFT_INTENT_UNREAD_NOTIFICATION, type: tmp(1265).ImpressionTypes.VIEW, properties: null };
             const obj2 = { gift_intent_type: constants2.FRIEND_ANNIVERSARY, dm_affinity: null, channel_id: null };
             let dmProbability;
             if (userAffinity != null) {
@@ -42,8 +42,8 @@ prototype["maybeSendCard"] = function maybeSendCard(id, found) {
             obj2.dm_affinity = dmProbability;
             obj2.channel_id = id;
             obj.properties = obj2;
-            tmp(6116).trackImpression(obj);
-            const tmpResult2 = tmp(6116);
+            tmp(6117).trackImpression(obj);
+            const tmpResult2 = tmp(6117);
           }
         } else {
           MessageStore.whenReady(id, () => {

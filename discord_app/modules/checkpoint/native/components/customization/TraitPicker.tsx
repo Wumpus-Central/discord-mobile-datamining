@@ -3,10 +3,10 @@
 // Module 12929 (TraitPicker)
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1112 */;
-import _modDef3495 from "module_3495" /* 3495 */;
-import useWindowSizeClassifier from "useWindowSizeClassifier" /* 5223 */;
-import Text_Text from "Text/Text" /* 5634 */;
-import CheckpointCustomizationUtils from "CheckpointCustomizationUtils" /* 6765 */;
+import _modDef3496 from "module_3496" /* 3496 */;
+import useWindowSizeClassifier from "useWindowSizeClassifier" /* 5224 */;
+import Text_Text from "Text/Text" /* 5635 */;
+import CheckpointCustomizationUtils from "CheckpointCustomizationUtils" /* 6766 */;
 import CheckpointTextDefault from "CheckpointText" /* 12861 */;
 import TraitOptionListDefault from "TraitOptionList" /* 12927 */;
 import TraitOptionDetailsDefault from "TraitOptionDetails" /* 12930 */;
@@ -19,7 +19,7 @@ function EarnedCountHeader(customizationOption) {
   const tmp = closure_9();
   const customizationOptionName = CheckpointCustomizationUtils.getCustomizationOptionName(customizationOption.customizationOption);
   const intl = util.intl;
-  const combined = "" + customizationOptionName + ", " + intl.formatToPlainString(_modDef3495.Vfq58K, {
+  const combined = "" + customizationOptionName + ", " + intl.formatToPlainString(_modDef3496.Vfq58K, {
     earnedCount,
     totalCount,
     countHook(arg0) {
@@ -28,7 +28,7 @@ function EarnedCountHeader(customizationOption) {
   });
   const obj3 = { variant: "body-md/medium", color: "text-default", style: tmp.earnedRow, accessibilityRole: "header", accessibilityLabel: combined, children: null };
   const intl2 = util.intl;
-  obj3.children = intl2.format(_modDef3495.Vfq58K, {
+  obj3.children = intl2.format(_modDef3496.Vfq58K, {
     earnedCount,
     totalCount,
     countHook(children, arg1) {
@@ -144,7 +144,7 @@ get_ActivityIndicator = fn(17);
 const jsxProd = fn(21);
 ({ jsx: hasOwnProperty, jsxs: closure_6, Fragment: metroImportDefault } = jsxProd);
 const createElement = fn(19).createElement;
-const createStyles = fn(5043);
+const createStyles = fn(5044);
 let obj2 = { container: { gap: fn(12927).TRAIT_OPTION_SPACING }, earnedRow: null, landscapeGap: null, details: null, landscapeScrollContent: null };
 let obj3 = { gap: fn(12927).TRAIT_OPTION_SPACING };
 obj2.earnedRow = { paddingHorizontal: fn(12927).CONTENT_INSET };

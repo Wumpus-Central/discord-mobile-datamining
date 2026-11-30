@@ -4,8 +4,8 @@
 import setupLoadFromMessageManagerHandlersDefault from "setupLoadFromMessageManagerHandlers" /* 19807 */;
 import BasicGuildActionCreators from "BasicGuildActionCreators" /* 20378 */;
 import BasicGuildStore from "BasicGuildStore" /* 11930 */;
-import GuildStore from "GuildStore" /* 4914 */;
-import AutomaticLifecycleManager from "AutomaticLifecycleManager" /* 7475 */;
+import GuildStore from "GuildStore" /* 4915 */;
+import AutomaticLifecycleManager from "AutomaticLifecycleManager" /* 7476 */;
 
 require = fn;
 function fetchForwardReferencedGuilds(message_reference) {

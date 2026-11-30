@@ -2,9 +2,9 @@
 
 // Module 19584 (VoicePanelConsoleStatus)
 import nativeDefault from "native" /* 575 */;
-import _modDef1654 from "module_1654" /* 1654 */;
-import native from "native" /* 5104 */;
-import NativeViewDefault from "NativeView" /* 7055 */;
+import _modDef1655 from "module_1655" /* 1655 */;
+import native from "native" /* 5105 */;
+import NativeViewDefault from "NativeView" /* 7056 */;
 import VoicePanelStateContextDefault from "VoicePanelStateContext" /* 11791 */;
 import useConsoleConnectingInfoDefault from "useConsoleConnectingInfo" /* 19578 */;
 import useControlsHiddenPresentationDefault from "useControlsHiddenPresentation" /* 19583 */;
@@ -196,7 +196,7 @@ const EDGE_GUTTER = fn(11795).EDGE_GUTTER;
 const CONTROLS_HEIGHT = fn(11790).CONTROLS_HEIGHT;
 const jsxProd = fn(21);
 ({ jsx: closure_6, jsxs: metroImportDefault } = jsxProd);
-const createStyles = fn(5043);
+const createStyles = fn(5044);
 let obj2 = { consoleParentContainer: { zIndex: 1, position: "absolute", bottom: 0, overflow: "hidden", left: -0.5, right: 0, alignItems: "center" }, consoleContainer: { borderRadius: nativeDefault.modules.mobile.VOICE_PANEL_CONTROLS_BORDER_RADIUS, overflow: "hidden" }, consoleItemContainer: { flexDirection: "row", alignItems: "center", height: 36, marginHorizontal: 18 }, consoleText: { textAlign: "left", marginStart: 4, flex: 1 }, blockingControlCover: null };
 let obj3 = { borderRadius: nativeDefault.modules.mobile.VOICE_PANEL_CONTROLS_BORDER_RADIUS, overflow: "hidden" };
 obj2.blockingControlCover = { position: "absolute", bottom: 0, borderRadius: nativeDefault.modules.mobile.VOICE_PANEL_CONTROLS_BORDER_RADIUS, flex: 1, height: CONTROLS_HEIGHT, overflow: "hidden" };

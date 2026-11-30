@@ -3,9 +3,9 @@
 // Module 10861 (StickerPickerList)
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1112 */;
-import native from "native" /* 1186 */;
-import Text_Text from "Text/Text" /* 5634 */;
-import FastestListPropsPlaceholder from "FastestListPropsPlaceholder" /* 7418 */;
+import native from "native" /* 1187 */;
+import Text_Text from "Text/Text" /* 5635 */;
+import FastestListPropsPlaceholder from "FastestListPropsPlaceholder" /* 7419 */;
 import PremiumUpsellSectionDividerDefault from "PremiumUpsellSectionDivider" /* 9728 */;
 import PremiumUpsellGradientBackground from "PremiumUpsellGradientBackground" /* 9729 */;
 import StickerPickerListRowDefault from "StickerPickerListRow" /* 10848 */;
@@ -14,7 +14,7 @@ import useStickerPickerListData from "useStickerPickerListData" /* 10863 */;
 import StickerPickerPremiumSearchUpsellDefault from "StickerPickerPremiumSearchUpsell" /* 10864 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
-import StickersStore from "StickersStore" /* 6927 */;
+import StickersStore from "StickersStore" /* 6928 */;
 
 require = fn;
 const View = fn(17).View;
@@ -25,7 +25,7 @@ const Constants = fn(1071);
 ({ AnalyticsPages: closure_11, AnalyticsSections: closure_12 } = Constants);
 const jsxProd = fn(21);
 ({ jsx: map1, jsxs: closure_14, Fragment: closure_15 } = jsxProd);
-const createStyles = fn(5043);
+const createStyles = fn(5044);
 let obj = { listPlaceholder: { color: nativeDefault.colors.BACKGROUND_MOD_MUTED }, section: null, sectionSticker: null, nsfwContainer: null, nsfwText: null };
 let obj3 = { color: nativeDefault.colors.BACKGROUND_MOD_MUTED };
 obj.section = { justifyContent: "center", overflow: "hidden", backgroundColor: nativeDefault.colors.MOBILE_ACTIONSHEET_BACKGROUND };

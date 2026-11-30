@@ -2,11 +2,11 @@
 
 // Module 14276 (useConjureWandStatus)
 import util from "util" /* 1112 */;
-import _modDef4245 from "module_4245" /* 4245 */;
-import useMountEffectDefault from "useMountEffect" /* 5604 */;
-import ConjureActionCreators from "ConjureActionCreators" /* 7667 */;
+import _modDef4246 from "module_4246" /* 4246 */;
+import useMountEffectDefault from "useMountEffect" /* 5605 */;
+import ConjureActionCreators from "ConjureActionCreators" /* 7668 */;
 import useConjureTitleBarStatusDefault from "useConjureTitleBarStatus" /* 14277 */;
-import ConjureProjectStore from "ConjureProjectStore" /* 6934 */;
+import ConjureProjectStore from "ConjureProjectStore" /* 6935 */;
 
 require = fn;
 const size = fn(2);
@@ -31,11 +31,11 @@ export default function useConjureWandStatus() {
   }
   obj.hasBadge = hasUnread;
   const intl = util.intl;
-  items = [intl.string(_modDef4245.uk6jhJ), , , ];
+  items = [intl.string(_modDef4246.uk6jhJ), , , ];
   let stringResult = null;
   if ("working" === kind) {
     const intl2 = util.intl;
-    stringResult = intl2.string(_modDef4245["Y8pS+n"]);
+    stringResult = intl2.string(_modDef4246["Y8pS+n"]);
   }
   items[1] = stringResult;
   let kind1;
@@ -45,7 +45,7 @@ export default function useConjureWandStatus() {
   let stringResult1 = null;
   if ("needs_input" === kind1) {
     const intl3 = util.intl;
-    stringResult1 = intl3.string(_modDef4245.hfIuc7);
+    stringResult1 = intl3.string(_modDef4246.hfIuc7);
   }
   items[2] = stringResult1;
   let kind2;
@@ -55,7 +55,7 @@ export default function useConjureWandStatus() {
   let stringResult2 = null;
   if ("unread" === kind2) {
     const intl4 = util.intl;
-    stringResult2 = intl4.string(_modDef4245["6XGnHJ"]);
+    stringResult2 = intl4.string(_modDef4246["6XGnHJ"]);
   }
   items[3] = stringResult2;
   const found = items.filter((item) => null != item);

@@ -1,9 +1,9 @@
 // === Module 19431: useMorphablePanelGesture ===
 
 // Module 19431 (useMorphablePanelGesture)
-import _mod1707 from "module_1707" /* 1707 */;
-import HapticUtils from "HapticUtils" /* 5259 */;
-import LegacyBaseButton from "LegacyBaseButton" /* 5303 */;
+import _mod1708 from "module_1708" /* 1708 */;
+import HapticUtils from "HapticUtils" /* 5260 */;
+import LegacyBaseButton from "LegacyBaseButton" /* 5304 */;
 import updateSharedValueIfChangedDefault from "updateSharedValueIfChanged" /* 11796 */;
 import MorphablePanelUtils from "MorphablePanelUtils" /* 19429 */;
 import triggerIOSHapticDefault from "triggerIOSHaptic" /* 19432 */;
@@ -81,7 +81,7 @@ export default function useMorphablePanelGesture(mode) {
     useMorphablePanelGestureTsx2.__workletHash = 17191883845;
     useMorphablePanelGestureTsx2.__initData = tmp11;
     const maxPointersResult = Gesture3.Pan().enabled(flag).manualActivation(true).maxPointers(1);
-    const items4 = [closure_12, React4, sharedValue, LegacyBaseButton.State, MorphablePanelUtils.calculateXYDiff, mode, MorphablePanelModes, hasOwnProperty, _mod1707.scheduleOnRN, triggerIOSHapticDefault, updateSharedValueIfChangedDefault, wrapperOffset];
+    const items4 = [closure_12, React4, sharedValue, LegacyBaseButton.State, MorphablePanelUtils.calculateXYDiff, mode, MorphablePanelModes, hasOwnProperty, _mod1708.scheduleOnRN, triggerIOSHapticDefault, updateSharedValueIfChangedDefault, wrapperOffset];
     [tmp20, tmp21, tmp22, tmp23, tmp24, tmp25, tmp26, tmp27, tmp28, tmp29, tmp30, tmp31] = items4;
     function useMorphablePanelGestureTsx3(state, activate) {
       if (c0) {
@@ -129,7 +129,7 @@ export default function useMorphablePanelGesture(mode) {
     useMorphablePanelGestureTsx3.__workletHash = 362604412627;
     useMorphablePanelGestureTsx3.__initData = tmp20;
     const onBeginResult = result.onBegin(useMorphablePanelGestureTsx2);
-    const items6 = [closure_13, mode, MorphablePanelModes, _undefined8, sharedValue, React6, React5, _mod1707.scheduleOnRN, HapticUtils.triggerHapticFeedback, HapticUtils.HapticFeedbackTypes, updateSharedValueIfChangedDefault, wrapperOffset];
+    const items6 = [closure_13, mode, MorphablePanelModes, _undefined8, sharedValue, React6, React5, _mod1708.scheduleOnRN, HapticUtils.triggerHapticFeedback, HapticUtils.HapticFeedbackTypes, updateSharedValueIfChangedDefault, wrapperOffset];
     [tmp32, tmp33, tmp34, tmp35, tmp36, tmp37, tmp38, tmp39, tmp40, tmp41, tmp42, tmp43] = items6;
     function useMorphablePanelGestureTsx4(absoluteY) {
       if (c0 !== _undefined2.PIP) {

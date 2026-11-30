@@ -1,7 +1,7 @@
 // === Module 14838: HoldingGemSpotIllustration ===
 
 // Module 14838 (HoldingGemSpotIllustration)
-import assetHelpers from "assetHelpers" /* 7261 */;
+import assetHelpers from "assetHelpers" /* 7262 */;
 import _modDef14839 from "module_14839" /* 14839 */;
 import _modDef14840 from "module_14840" /* 14840 */;
 import _modDef14841 from "module_14841" /* 14841 */;

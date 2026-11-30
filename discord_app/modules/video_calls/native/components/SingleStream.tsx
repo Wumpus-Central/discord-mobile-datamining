@@ -1,7 +1,7 @@
 // === Module 10544: SingleStream ===
 
 // Module 10544 (SingleStream)
-import ChannelRTCActionCreatorsDefault from "ChannelRTCActionCreators" /* 6129 */;
+import ChannelRTCActionCreatorsDefault from "ChannelRTCActionCreators" /* 6130 */;
 import StreamTileDefault from "StreamTile" /* 10137 */;
 import noop from "module_19" /* 19 */;
 

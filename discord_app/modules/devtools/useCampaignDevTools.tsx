@@ -6,10 +6,10 @@ import OverridePremiumTypeActions from "OverridePremiumTypeActions" /* 17328 */;
 import _slicedToArray from "module_32" /* 32 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import noop from "module_19" /* 19 */;
-import OverridePremiumTypeStore from "OverridePremiumTypeStore" /* 1388 */;
+import OverridePremiumTypeStore from "OverridePremiumTypeStore" /* 1389 */;
 import PromotionsStore from "PromotionsStore" /* 9163 */;
-import LocaleStore from "LocaleStore" /* 2189 */;
-import UserStore from "UserStore" /* 1387 */;
+import LocaleStore from "LocaleStore" /* 2190 */;
+import UserStore from "UserStore" /* 1388 */;
 
 require = fn;
 function setCampaignNitro(value) {
@@ -21,7 +21,7 @@ function setCampaignNitro(value) {
   }
   const result = OverridePremiumTypeActions.updateClientPremiumTypeOverride(value, UserStore.getCurrentUser());
 }
-const prop = fn(1389).PREMIUM_TYPE_OVERRIDE_OPTIONS;
+const prop = fn(1390).PREMIUM_TYPE_OVERRIDE_OPTIONS;
 let items = [
   { id: "actual", value: "actual", label: "Use actual Nitro status" },
   ...prop.map((id) => {

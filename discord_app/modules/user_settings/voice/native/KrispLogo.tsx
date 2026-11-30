@@ -3,15 +3,15 @@
 // Module 10423 (KrispLogo)
 import initialize from "initialize" /* 504 */;
 import util from "util" /* 1112 */;
-import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1256 */;
-import HelpdeskUtilsDefault from "HelpdeskUtils" /* 2188 */;
-import shared from "shared" /* 5050 */;
-import Text_Text from "Text/Text" /* 5634 */;
-import LinkingDefault from "Linking" /* 5722 */;
+import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1257 */;
+import HelpdeskUtilsDefault from "HelpdeskUtils" /* 2189 */;
+import shared from "shared" /* 5051 */;
+import Text_Text from "Text/Text" /* 5635 */;
+import LinkingDefault from "Linking" /* 5723 */;
 import _modDef10424 from "module_10424" /* 10424 */;
 import _modDef10425 from "module_10425" /* 10425 */;
 import noop from "module_19" /* 19 */;
-import ThemeStore from "ThemeStore" /* 1191 */;
+import ThemeStore from "ThemeStore" /* 1192 */;
 
 require = fn;
 function handleKrispLinkPressed() {
@@ -50,7 +50,7 @@ export default function KrispLogo() {
   obj2 = shared;
   const intl = util.intl;
   obj4.accessibilityLabel = intl.string(util.t.vFiCSx);
-  const items1 = [refs(tmp6(5730), obj4), ];
+  const items1 = [refs(tmp6(5731), obj4), ];
   const obj5 = { accessibilityRole: "link", accessibilityLabel: null, onPress: null, children: null };
   const intl2 = util.intl;
   obj5.accessibilityLabel = intl2.string(util.t.hvVgAZ);

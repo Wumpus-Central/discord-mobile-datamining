@@ -1,7 +1,7 @@
 // === Module 19809: MetricKitManager ===
 
 // Module 19809 (MetricKitManager)
-import AutomaticLifecycleManager from "AutomaticLifecycleManager" /* 7475 */;
+import AutomaticLifecycleManager from "AutomaticLifecycleManager" /* 7476 */;
 
 class MetricKitManager extends tmp2 {
 }

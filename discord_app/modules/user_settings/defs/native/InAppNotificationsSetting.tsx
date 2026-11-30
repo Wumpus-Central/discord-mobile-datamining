@@ -3,9 +3,9 @@
 // Module 17116 (InAppNotificationsSetting)
 import Constants from "Constants" /* 1071 */;
 import util from "util" /* 1112 */;
-import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1256 */;
-import _modDef3207 from "module_3207" /* 3207 */;
-import UserSettings from "UserSettings" /* 4868 */;
+import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1257 */;
+import _modDef3208 from "module_3208" /* 3208 */;
+import UserSettings from "UserSettings" /* 4869 */;
 import SettingsConstants from "SettingsConstants" /* 9556 */;
 import FocusModeUtils from "FocusModeUtils" /* 10619 */;
 import notifications_NotificationSettingsUtils from "notifications/NotificationSettingsUtils" /* 15861 */;
@@ -57,13 +57,13 @@ const obj3 = {};
 const merged1 = Object.assign(obj);
 obj3.useTitle = function useTitle() {
   const intl = util.intl;
-  return intl.string(_modDef3207.sH5mu9);
+  return intl.string(_modDef3208.sH5mu9);
 };
 obj3.useDescription = function useRedesignInAppNotificationsDescription() {
   const focusModeEnabled = FocusModeUtils.useFocusModeEnabled();
   const intl = util.intl;
   const string = intl.string;
-  const tmp2 = _modDef3207;
+  const tmp2 = _modDef3208;
   if (focusModeEnabled) {
     let stringResult = string(tmp2.Zt0MV8);
   } else {

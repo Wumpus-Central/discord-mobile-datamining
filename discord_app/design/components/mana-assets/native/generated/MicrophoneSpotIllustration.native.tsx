@@ -1,7 +1,7 @@
 // === Module 10291: MicrophoneSpotIllustration ===
 
 // Module 10291 (MicrophoneSpotIllustration)
-import assetHelpers from "assetHelpers" /* 7261 */;
+import assetHelpers from "assetHelpers" /* 7262 */;
 import _modDef10292 from "module_10292" /* 10292 */;
 import _modDef10293 from "module_10293" /* 10293 */;
 import _modDef10294 from "module_10294" /* 10294 */;

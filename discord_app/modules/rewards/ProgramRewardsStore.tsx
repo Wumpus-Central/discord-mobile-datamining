@@ -7,7 +7,7 @@ import DurationsDefault from "Durations" /* 1088 */;
 import ProgramRewardsUtils from "ProgramRewardsUtils" /* 15225 */;
 import ProgramRewardsTypes from "ProgramRewardsTypes" /* 15227 */;
 import _slicedToArray from "module_32" /* 32 */;
-import UserStore from "UserStore" /* 1387 */;
+import UserStore from "UserStore" /* 1388 */;
 
 require = fn;
 function updateTtl() {

@@ -3,17 +3,17 @@
 // Module 13055 (HeroMedia)
 import initialize from "initialize" /* 504 */;
 import util from "util" /* 1112 */;
-import useGetOrFetchApplications from "useGetOrFetchApplications" /* 7515 */;
+import useGetOrFetchApplications from "useGetOrFetchApplications" /* 7516 */;
 import useEmbeddedActivityBackgroundDefault from "useEmbeddedActivityBackground" /* 10253 */;
 import useDefaultAppLauncherWidth from "useDefaultAppLauncherWidth" /* 12155 */;
 import getPreviewVideoAssetUrlDefault from "getPreviewVideoAssetUrl" /* 13030 */;
 import noop from "module_19" /* 19 */;
-import AccessibilityStore from "AccessibilityStore" /* 5044 */;
+import AccessibilityStore from "AccessibilityStore" /* 5045 */;
 
 require = fn;
-const DEFAULT_CONTENT_PADDING = fn(1500).DEFAULT_CONTENT_PADDING;
+const DEFAULT_CONTENT_PADDING = fn(1501).DEFAULT_CONTENT_PADDING;
 const jsx = fn(21).jsx;
-const createStyles = fn(5043);
+const createStyles = fn(5044);
 let closure_6 = createStyles.createStyles({ mediaBackground: { backgroundColor: "black" } });
 let size = fn(2);
 const result = size.fileFinishedImporting("modules/app_launcher/native/screens/application_view/activity/HeroMedia.tsx");

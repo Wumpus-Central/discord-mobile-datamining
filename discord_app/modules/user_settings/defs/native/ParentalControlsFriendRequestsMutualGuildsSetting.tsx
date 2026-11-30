@@ -2,12 +2,12 @@
 
 // Module 17615 (ParentalControlsFriendRequestsMutualGuildsSetting)
 import util from "util" /* 1112 */;
-import FlagUtilsAll from "FlagUtils" /* 1405 */;
-import UserSettingsUtils from "UserSettingsUtils" /* 7351 */;
+import FlagUtilsAll from "FlagUtils" /* 1406 */;
+import UserSettingsUtils from "UserSettingsUtils" /* 7352 */;
 import ParentalControlledUserSettings from "ParentalControlledUserSettings" /* 16332 */;
 import FamilyCenterSaveErrorUtils from "FamilyCenterSaveErrorUtils" /* 16336 */;
 import noop from "module_19" /* 19 */;
-import FamilyCenterStore from "FamilyCenterStore" /* 8213 */;
+import FamilyCenterStore from "FamilyCenterStore" /* 8214 */;
 
 require = fn;
 const FriendSourceFlags = fn(1071).FriendSourceFlags;
@@ -19,7 +19,7 @@ const toggle = SettingBuilders.createToggle({
   },
   parent: fn(9556).MobileUserSettings.FAMILY_CENTER_PARENTAL_CONTROLS_SETTINGS,
   useValue: function useFriendRequestsMutualGuildsSettingValue() {
-    const selectedTeenId = controlledSetting(8218).useSelectedTeenId();
+    const selectedTeenId = controlledSetting(8219).useSelectedTeenId();
     const ParentalControlledFriendSourceFlags = controlledSetting(16332).ParentalControlledFriendSourceFlags;
     controlledSetting = ParentalControlledFriendSourceFlags.useControlledSetting(selectedTeenId);
     items = [controlledSetting];

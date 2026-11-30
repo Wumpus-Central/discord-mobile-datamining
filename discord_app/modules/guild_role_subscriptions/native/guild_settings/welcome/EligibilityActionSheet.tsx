@@ -1,7 +1,7 @@
 // === Module 20218: EligibilityActionSheet ===
 
 // Module 20218 (EligibilityActionSheet)
-import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5257 */;
+import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5258 */;
 import useCreatorMonetizationEligibilityItemsDefault from "useCreatorMonetizationEligibilityItems" /* 20219 */;
 import EligibilityChecklistDefault from "EligibilityChecklist" /* 20223 */;
 import noop from "module_19" /* 19 */;
@@ -11,7 +11,7 @@ const UserSettingsSections = fn(1071).UserSettingsSections;
 const jsxProd = fn(21);
 ({ jsx: hasOwnProperty, jsxs: closure_6 } = jsxProd);
 const EligibilityActionSheet = "EligibilityActionSheet";
-const createStyles = fn(5043);
+const createStyles = fn(5044);
 let closure_8 = createStyles.createStyles({ container: { flex: 1, paddingHorizontal: 0 }, title: { marginHorizontal: 24, marginTop: 16 } });
 const size = fn(2);
 const result = size.fileFinishedImporting("modules/guild_role_subscriptions/native/guild_settings/welcome/EligibilityActionSheet.tsx");
@@ -23,11 +23,11 @@ export default function EligibilityActionSheet(onRequireModeratorMFAClick) {
   const memo = noop.useMemo(() => ({
     actions: {
       onEnableMFAClick() {
-        closure_1_1(5257).hideActionSheet(closure_1_7);
-        const obj = closure_1_1(5257);
-        closure_1_1(8574).close();
-        const obj2 = closure_1_1(8574);
-        onRequireModeratorMFAClick(8109).openUserSettings({ screen: constants.ACCOUNT });
+        closure_1_1(5258).hideActionSheet(closure_1_7);
+        const obj = closure_1_1(5258);
+        closure_1_1(8575).close();
+        const obj2 = closure_1_1(8575);
+        onRequireModeratorMFAClick(8110).openUserSettings({ screen: constants.ACCOUNT });
       },
       onRequireModeratorMFAClick() {
         ActionSheetActionCreatorsDefault.hideActionSheet(EligibilityActionSheet);
@@ -40,10 +40,10 @@ export default function EligibilityActionSheet(onRequireModeratorMFAClick) {
   let obj2 = { style: tmp.title, variant: "heading-lg/semibold", color: "mobile-text-heading-primary", children: null };
   const intl = onRequireModeratorMFAClick(1112).intl;
   obj2.children = intl.string(onRequireModeratorMFAClick(1112).t["3s47iN"]);
-  const items1 = [closure_5(onRequireModeratorMFAClick(5634).Heading, obj2), ];
+  const items1 = [closure_5(onRequireModeratorMFAClick(5635).Heading, obj2), ];
   const tmp3 = useCreatorMonetizationEligibilityItemsDefault(onRequireModeratorMFAClick.eligibility, memo);
   items1[1] = closure_5(EligibilityChecklistDefault, { style: tmp.container, items: useCreatorMonetizationEligibilityItemsDefault(onRequireModeratorMFAClick.eligibility, memo) });
   obj.children = items1;
-  return closure_6(onRequireModeratorMFAClick(5271).BottomSheet, obj);
+  return closure_6(onRequireModeratorMFAClick(5272).BottomSheet, obj);
 };
 export const ELIGIBILITY_ACTION_SHEET_KEY = "EligibilityActionSheet";

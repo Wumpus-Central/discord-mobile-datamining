@@ -2,7 +2,7 @@
 
 // Module 11507 (BellSlashIcon)
 import nativeDefault from "native" /* 575 */;
-import BaseIconImage from "BaseIconImage" /* 5729 */;
+import BaseIconImage from "BaseIconImage" /* 5730 */;
 import _mod11508 from "module_11508" /* 11508 */;
 import noop from "module_19" /* 19 */;
 

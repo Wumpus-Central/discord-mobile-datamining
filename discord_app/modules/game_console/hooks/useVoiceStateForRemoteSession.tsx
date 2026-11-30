@@ -3,8 +3,8 @@
 // Module 10271 (useVoiceStateForRemoteSession)
 import initialize from "initialize" /* 504 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
-import VoiceStateStore from "VoiceStateStore" /* 5691 */;
-import GameConsoleStore from "GameConsoleStore" /* 5852 */;
+import VoiceStateStore from "VoiceStateStore" /* 5692 */;
+import GameConsoleStore from "GameConsoleStore" /* 5853 */;
 
 require = fn;
 const size = fn(2);

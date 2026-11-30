@@ -7,7 +7,7 @@ import noop from "module_19" /* 19 */;
 
 const require = fn;
 const jsx = fn(21).jsx;
-const createStyles = fn(5043);
+const createStyles = fn(5044);
 const obj2 = { button: { aspectRatio: fn(14566).GAME_COVER_ASPECT_RATIO, borderRadius: fn(14566).GAME_COVER_BORDER_RADIUS, backgroundColor: nativeDefault.colors.BACKGROUND_MOD_SUBTLE, alignItems: "center", justifyContent: "center" } };
 let closure_4 = createStyles.createStyles(obj2);
 const size = fn(2);
@@ -32,7 +32,7 @@ export default function UserProfileAddGameCoverButton(ref) {
   obj.style = items;
   const tmp = closure_4();
   obj.children = jsx(ref(9632).PlusLargeIcon, { size: "md", color: widgetType(575).colors.ICON_MUTED });
-  return jsx(ref(6152).PressableOpacity, {
+  return jsx(ref(6153).PressableOpacity, {
     ref,
     onPress() {
       return openUserProfileAddGameActionSheetDefault({ widgetType, returnFocusRef: ref });

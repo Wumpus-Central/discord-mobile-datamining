@@ -3,11 +3,11 @@
 // Module 13440 (ChatInputGuard)
 import nativeDefault from "native" /* 575 */;
 import Radius from "Radius" /* 669 */;
-import Text_Text from "Text/Text" /* 5634 */;
-import components_Button_Button from "components/Button/Button" /* 5641 */;
-import ButtonGroup from "ButtonGroup" /* 6863 */;
-import IconButton from "IconButton" /* 7944 */;
-import native from "native" /* 8490 */;
+import Text_Text from "Text/Text" /* 5635 */;
+import components_Button_Button from "components/Button/Button" /* 5642 */;
+import ButtonGroup from "ButtonGroup" /* 6864 */;
+import IconButton from "IconButton" /* 7945 */;
+import native from "native" /* 8491 */;
 import useIsUsingClientThemeDefault from "useIsUsingClientTheme" /* 9015 */;
 import ThemedGradientDefault from "ThemedGradient" /* 10593 */;
 import CountDownDefault from "CountDown" /* 11425 */;
@@ -22,7 +22,7 @@ get_ActivityIndicator = fn(17);
 let closure_6 = fn(9091).updateChatInputContainerHeight;
 const jsxProd = fn(21);
 ({ jsx: metroImportDefault, jsxs: closure_8 } = jsxProd);
-const createStyles = fn(5043);
+const createStyles = fn(5044);
 let closure_9 = createStyles.createStyles((arg0) => {
   const obj = { container: { paddingHorizontal: nativeDefault.space.PX_12, paddingBottom: nativeDefault.space.PX_8 }, content: null, underlay: null, wrapper: null, floating: null, text: null, subtext: null, spacing: null };
   let lg;

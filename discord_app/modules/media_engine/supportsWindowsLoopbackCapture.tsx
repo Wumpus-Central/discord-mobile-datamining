@@ -1,8 +1,8 @@
 // === Module 15509: supportsWindowsLoopbackCapture ===
 
 // Module 15509 (supportsWindowsLoopbackCapture)
-import PlatformUtils from "PlatformUtils" /* 1379 */;
-import DiscordNativeDefault from "DiscordNative" /* 4854 */;
+import PlatformUtils from "PlatformUtils" /* 1380 */;
+import DiscordNativeDefault from "DiscordNative" /* 4855 */;
 import _modDef15510 from "module_15510" /* 15510 */;
 import size from "module_2" /* 2 */;
 

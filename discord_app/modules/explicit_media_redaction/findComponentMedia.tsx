@@ -1,6 +1,6 @@
-// === Module 6789: findComponentMedia ===
+// === Module 6790: findComponentMedia ===
 
-// Module 6789 (findComponentMedia)
+// Module 6790 (findComponentMedia)
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/explicit_media_redaction/findComponentMedia.tsx");
@@ -77,7 +77,7 @@ function findComponentMedia(arg0) {
                       type = type.type;
                       if (closure_1_0(closure_1_1[0]).ComponentType.MEDIA_GALLERY === type) {
                         let items = type.items;
-                        return items.map(/* F125019 */ function() { ... });
+                        return items.map(/* F125033 */ function() { ... });
                       } else if (closure_1_0(closure_1_1[0]).ComponentType.THUMBNAIL === type) {
                         return type.media;
                       } else if (closure_1_0(closure_1_1[0]).ComponentType.FILE === type) {
@@ -94,8 +94,8 @@ function findComponentMedia(arg0) {
                             let items2 = [accessory];
                             obj = items2;
                           }
-                          let mapped = obj.flatMap(/* F90370 */ function() { ... }).map(/* F90371 */ function() { ... });
-                          let flatMapResult = obj.flatMap(/* F90370 */ function() { ... });
+                          let mapped = obj.flatMap(/* F90381 */ function() { ... }).map(/* F90382 */ function() { ... });
+                          let flatMapResult = obj.flatMap(/* F90381 */ function() { ... });
                         } else {
                           mapped = [];
                         }
@@ -122,7 +122,7 @@ function findComponentMedia(arg0) {
                       type = type.type;
                       if (closure_1_0(closure_1_1[0]).ComponentType.MEDIA_GALLERY === type) {
                         let items = type.items;
-                        return items.map(/* F125019 */ function() { ... });
+                        return items.map(/* F125033 */ function() { ... });
                       } else if (closure_1_0(closure_1_1[0]).ComponentType.THUMBNAIL === type) {
                         return type.media;
                       } else if (closure_1_0(closure_1_1[0]).ComponentType.FILE === type) {
@@ -139,8 +139,8 @@ function findComponentMedia(arg0) {
                             let items2 = [accessory];
                             obj = items2;
                           }
-                          let mapped = obj.flatMap(/* F90370 */ function() { ... }).map(/* F90371 */ function() { ... });
-                          let flatMapResult = obj.flatMap(/* F90370 */ function() { ... });
+                          let mapped = obj.flatMap(/* F90381 */ function() { ... }).map(/* F90382 */ function() { ... });
+                          let flatMapResult = obj.flatMap(/* F90381 */ function() { ... });
                         } else {
                           mapped = [];
                         }
@@ -203,7 +203,7 @@ function findComponentMedia(arg0) {
                       type = type.type;
                       if (closure_1_0(closure_1_1[0]).ComponentType.MEDIA_GALLERY === type) {
                         let items = type.items;
-                        return items.map(/* F125019 */ function() { ... });
+                        return items.map(/* F125033 */ function() { ... });
                       } else if (closure_1_0(closure_1_1[0]).ComponentType.THUMBNAIL === type) {
                         return type.media;
                       } else if (closure_1_0(closure_1_1[0]).ComponentType.FILE === type) {
@@ -220,8 +220,8 @@ function findComponentMedia(arg0) {
                             let items2 = [accessory];
                             obj = items2;
                           }
-                          let mapped = obj.flatMap(/* F90370 */ function() { ... }).map(/* F90371 */ function() { ... });
-                          let flatMapResult = obj.flatMap(/* F90370 */ function() { ... });
+                          let mapped = obj.flatMap(/* F90381 */ function() { ... }).map(/* F90382 */ function() { ... });
+                          let flatMapResult = obj.flatMap(/* F90381 */ function() { ... });
                         } else {
                           mapped = [];
                         }
@@ -248,7 +248,7 @@ function findComponentMedia(arg0) {
                       type = type.type;
                       if (closure_1_0(closure_1_1[0]).ComponentType.MEDIA_GALLERY === type) {
                         let items = type.items;
-                        return items.map(/* F125019 */ function() { ... });
+                        return items.map(/* F125033 */ function() { ... });
                       } else if (closure_1_0(closure_1_1[0]).ComponentType.THUMBNAIL === type) {
                         return type.media;
                       } else if (closure_1_0(closure_1_1[0]).ComponentType.FILE === type) {
@@ -265,8 +265,8 @@ function findComponentMedia(arg0) {
                             let items2 = [accessory];
                             obj = items2;
                           }
-                          let mapped = obj.flatMap(/* F90370 */ function() { ... }).map(/* F90371 */ function() { ... });
-                          let flatMapResult = obj.flatMap(/* F90370 */ function() { ... });
+                          let mapped = obj.flatMap(/* F90381 */ function() { ... }).map(/* F90382 */ function() { ... });
+                          let flatMapResult = obj.flatMap(/* F90381 */ function() { ... });
                         } else {
                           mapped = [];
                         }
@@ -365,7 +365,7 @@ function findComponentMedia(arg0) {
                       type = type.type;
                       if (closure_1_0(closure_1_1[0]).ComponentType.MEDIA_GALLERY === type) {
                         let items = type.items;
-                        return items.map(/* F125019 */ function() { ... });
+                        return items.map(/* F125033 */ function() { ... });
                       } else if (closure_1_0(closure_1_1[0]).ComponentType.THUMBNAIL === type) {
                         return type.media;
                       } else if (closure_1_0(closure_1_1[0]).ComponentType.FILE === type) {
@@ -382,8 +382,8 @@ function findComponentMedia(arg0) {
                             let items2 = [accessory];
                             obj = items2;
                           }
-                          let mapped = obj.flatMap(/* F90370 */ function() { ... }).map(/* F90371 */ function() { ... });
-                          let flatMapResult = obj.flatMap(/* F90370 */ function() { ... });
+                          let mapped = obj.flatMap(/* F90381 */ function() { ... }).map(/* F90382 */ function() { ... });
+                          let flatMapResult = obj.flatMap(/* F90381 */ function() { ... });
                         } else {
                           mapped = [];
                         }
@@ -410,7 +410,7 @@ function findComponentMedia(arg0) {
                       type = type.type;
                       if (closure_1_0(closure_1_1[0]).ComponentType.MEDIA_GALLERY === type) {
                         let items = type.items;
-                        return items.map(/* F125019 */ function() { ... });
+                        return items.map(/* F125033 */ function() { ... });
                       } else if (closure_1_0(closure_1_1[0]).ComponentType.THUMBNAIL === type) {
                         return type.media;
                       } else if (closure_1_0(closure_1_1[0]).ComponentType.FILE === type) {
@@ -427,8 +427,8 @@ function findComponentMedia(arg0) {
                             let items2 = [accessory];
                             obj = items2;
                           }
-                          let mapped = obj.flatMap(/* F90370 */ function() { ... }).map(/* F90371 */ function() { ... });
-                          let flatMapResult = obj.flatMap(/* F90370 */ function() { ... });
+                          let mapped = obj.flatMap(/* F90381 */ function() { ... }).map(/* F90382 */ function() { ... });
+                          let flatMapResult = obj.flatMap(/* F90381 */ function() { ... });
                         } else {
                           mapped = [];
                         }
@@ -491,7 +491,7 @@ function findComponentMedia(arg0) {
                       type = type.type;
                       if (closure_1_0(closure_1_1[0]).ComponentType.MEDIA_GALLERY === type) {
                         let items = type.items;
-                        return items.map(/* F125019 */ function() { ... });
+                        return items.map(/* F125033 */ function() { ... });
                       } else if (closure_1_0(closure_1_1[0]).ComponentType.THUMBNAIL === type) {
                         return type.media;
                       } else if (closure_1_0(closure_1_1[0]).ComponentType.FILE === type) {
@@ -508,8 +508,8 @@ function findComponentMedia(arg0) {
                             let items2 = [accessory];
                             obj = items2;
                           }
-                          let mapped = obj.flatMap(/* F90370 */ function() { ... }).map(/* F90371 */ function() { ... });
-                          let flatMapResult = obj.flatMap(/* F90370 */ function() { ... });
+                          let mapped = obj.flatMap(/* F90381 */ function() { ... }).map(/* F90382 */ function() { ... });
+                          let flatMapResult = obj.flatMap(/* F90381 */ function() { ... });
                         } else {
                           mapped = [];
                         }
@@ -536,7 +536,7 @@ function findComponentMedia(arg0) {
                       type = type.type;
                       if (closure_1_0(closure_1_1[0]).ComponentType.MEDIA_GALLERY === type) {
                         let items = type.items;
-                        return items.map(/* F125019 */ function() { ... });
+                        return items.map(/* F125033 */ function() { ... });
                       } else if (closure_1_0(closure_1_1[0]).ComponentType.THUMBNAIL === type) {
                         return type.media;
                       } else if (closure_1_0(closure_1_1[0]).ComponentType.FILE === type) {
@@ -553,8 +553,8 @@ function findComponentMedia(arg0) {
                             let items2 = [accessory];
                             obj = items2;
                           }
-                          let mapped = obj.flatMap(/* F90370 */ function() { ... }).map(/* F90371 */ function() { ... });
-                          let flatMapResult = obj.flatMap(/* F90370 */ function() { ... });
+                          let mapped = obj.flatMap(/* F90381 */ function() { ... }).map(/* F90382 */ function() { ... });
+                          let flatMapResult = obj.flatMap(/* F90381 */ function() { ... });
                         } else {
                           mapped = [];
                         }

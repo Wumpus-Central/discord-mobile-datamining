@@ -1,7 +1,7 @@
 // === Module 13917: LaptopSpotIllustration ===
 
 // Module 13917 (LaptopSpotIllustration)
-import assetHelpers from "assetHelpers" /* 7261 */;
+import assetHelpers from "assetHelpers" /* 7262 */;
 import _modDef13918 from "module_13918" /* 13918 */;
 import _modDef13919 from "module_13919" /* 13919 */;
 import _modDef13920 from "module_13920" /* 13920 */;

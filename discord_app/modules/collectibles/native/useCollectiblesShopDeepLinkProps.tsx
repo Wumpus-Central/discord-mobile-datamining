@@ -2,8 +2,8 @@
 
 // Module 17508 (useCollectiblesShopDeepLinkProps)
 import _mod19 from "module_19" /* 19 */;
-import CollectiblesCategoryStore from "CollectiblesCategoryStore" /* 6311 */;
-import CollectiblesShopStore from "CollectiblesShopStore" /* 6354 */;
+import CollectiblesCategoryStore from "CollectiblesCategoryStore" /* 6312 */;
+import CollectiblesShopStore from "CollectiblesShopStore" /* 6355 */;
 import size from "module_2" /* 2 */;
 
 const useMemo = _mod19.useMemo;

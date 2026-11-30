@@ -2,8 +2,8 @@
 
 // Module 17170 (LaunchpadSetting)
 import util from "util" /* 1112 */;
-import preloaded_user_settings from "preloaded_user_settings" /* 1195 */;
-import UserSettings from "UserSettings" /* 4868 */;
+import preloaded_user_settings from "preloaded_user_settings" /* 1196 */;
+import UserSettings from "UserSettings" /* 4869 */;
 import SettingsConstants from "SettingsConstants" /* 9556 */;
 import LaunchPadConstants from "LaunchPadConstants" /* 11968 */;
 import useLaunchPadTypeDefault from "useLaunchPadType" /* 11969 */;

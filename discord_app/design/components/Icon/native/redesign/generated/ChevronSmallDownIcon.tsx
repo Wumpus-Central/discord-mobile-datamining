@@ -2,7 +2,7 @@
 
 // Module 9818 (ChevronSmallDownIcon)
 import nativeDefault from "native" /* 575 */;
-import BaseIconImage from "BaseIconImage" /* 5729 */;
+import BaseIconImage from "BaseIconImage" /* 5730 */;
 import _mod9819 from "module_9819" /* 9819 */;
 import noop from "module_19" /* 19 */;
 

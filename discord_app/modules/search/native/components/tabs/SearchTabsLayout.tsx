@@ -2,7 +2,7 @@
 
 // Module 18967 (SearchTabsLayout)
 import ComponentDispatchUtils from "ComponentDispatchUtils" /* 1107 */;
-import LegacyBaseButton from "LegacyBaseButton" /* 5303 */;
+import LegacyBaseButton from "LegacyBaseButton" /* 5304 */;
 import SearchPlatformUtilsDefault from "SearchPlatformUtils" /* 13295 */;
 import SmartSearchUtils from "SmartSearchUtils" /* 13298 */;
 import SearchUtils from "SearchUtils" /* 13302 */;
@@ -14,7 +14,7 @@ import SearchActionCreatorsDefault from "SearchActionCreators" /* 13335 */;
 import SearchTabsFetchManagerDefault from "SearchTabsFetchManager" /* 13336 */;
 import SearchTabsPageDefault from "SearchTabsPage" /* 18977 */;
 import noop from "module_19" /* 19 */;
-import SearchMessageStore from "SearchMessageStore" /* 6953 */;
+import SearchMessageStore from "SearchMessageStore" /* 6954 */;
 import SearchQueryStore from "SearchQueryStore" /* 13309 */;
 import SearchTabsLayoutStore from "SearchTabsLayoutStore" /* 13327 */;
 
@@ -52,7 +52,7 @@ const SearchConstants = fn(9020);
 const ComponentActions = fn(1071).ComponentActions;
 const jsxProd = fn(21);
 ({ jsx: closure_12, jsxs: map1, Fragment: closure_14 } = jsxProd);
-const createStyles = fn(5043);
+const createStyles = fn(5044);
 let closure_15 = createStyles.createStyles({ controls: { flex: 0, minHeight: 32 }, pages: { flex: 1 } });
 const apply = fn(12);
 let closure_16 = apply.debounce((searchContext) => TrackingDefault.trackSearchTabSelected({ searchContext }), 500);
@@ -144,7 +144,7 @@ let closure_21 = noop.memo(function SearchTabsLayout(searchContext) {
     }
   }, items4);
   let obj3 = require("useSearchSegmentedControlState");
-  const sharedValue = require("module_1654").useSharedValue(false);
+  const sharedValue = require("module_1655").useSharedValue(false);
   const items5 = [closure_18, sharedValue, disallowGesture];
   _require = undefined;
   importDefault = undefined;

@@ -3,7 +3,7 @@
 // Module 11349 (PremiumGiftCustomMessage)
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1112 */;
-import TextArea from "TextArea" /* 7440 */;
+import TextArea from "TextArea" /* 7441 */;
 import NativeGiftContext from "NativeGiftContext" /* 11144 */;
 import noop from "module_19" /* 19 */;
 
@@ -40,9 +40,9 @@ class GiftCustomMessage {
   }
 }
 const View = fn(17).View;
-const React4 = fn(1389).CUSTOM_GIFT_MESSAGE_MAX_LENGTH;
+const React4 = fn(1390).CUSTOM_GIFT_MESSAGE_MAX_LENGTH;
 const jsx = fn(21).jsx;
-const createStyles = fn(5043);
+const createStyles = fn(5044);
 let obj = { container: { marginTop: nativeDefault.space.PX_24, marginHorizontal: nativeDefault.space.PX_16 } };
 const timestampProducer = createStyles.createStyles(obj);
 const obj3 = { marginTop: nativeDefault.space.PX_24, marginHorizontal: nativeDefault.space.PX_16 };

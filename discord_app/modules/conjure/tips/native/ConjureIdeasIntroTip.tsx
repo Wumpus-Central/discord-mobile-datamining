@@ -2,8 +2,8 @@
 
 // Module 18702 (ConjureIdeasIntroTip)
 import util from "util" /* 1112 */;
-import _modDef4245 from "module_4245" /* 4245 */;
-import components_Button_Button from "components/Button/Button" /* 5641 */;
+import _modDef4246 from "module_4246" /* 4246 */;
+import components_Button_Button from "components/Button/Button" /* 5642 */;
 import LightbulbIcon from "LightbulbIcon" /* 9780 */;
 import ConjureTipCallout from "ConjureTipCallout" /* 18704 */;
 import noop from "module_19" /* 19 */;
@@ -21,16 +21,16 @@ obj.render = function render(arg0, context) {
   const obj = { icon: LightbulbIcon.LightbulbIcon, onDismiss: dismiss, children: null };
   const obj2 = { children: null };
   const intl = util.intl;
-  obj2.children = intl.string(_modDef4245.OJlbhX);
+  obj2.children = intl.string(_modDef4246.OJlbhX);
   items = [React3(ConjureTipCallout.ConjureTipTitle, obj2), , ];
   const obj3 = { children: null };
   const intl2 = util.intl;
-  obj3.children = intl2.string(_modDef4245["3vJBni"]);
+  obj3.children = intl2.string(_modDef4246["3vJBni"]);
   items[1] = React3(ConjureTipCallout.ConjureTipBody, obj3);
   const obj4 = { children: null };
   const obj5 = { variant: "primary", size: "sm", text: null, disabled: null, onPress: null };
   const intl3 = util.intl;
-  obj5.text = intl3.string(_modDef4245["U/bLzU"]);
+  obj5.text = intl3.string(_modDef4246["U/bLzU"]);
   obj5.disabled = null == onAskForIdeas;
   obj5.onPress = function onPress() {
     if (dismiss != null) {

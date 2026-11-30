@@ -5,12 +5,12 @@ import useDiscoverableApplicationStream from "useDiscoverableApplicationStream" 
 import useUserVoiceActivity from "useUserVoiceActivity" /* 11368 */;
 import isGameActivityDefault from "isGameActivity" /* 11374 */;
 import getActivityStatusTextDefault from "getActivityStatusText" /* 11376 */;
-import ApplicationStreamingStore from "ApplicationStreamingStore" /* 6813 */;
-import ChannelStore from "ChannelStore" /* 4892 */;
-import PermissionStore from "PermissionStore" /* 4975 */;
-import PresenceStore from "PresenceStore" /* 6014 */;
-import RelationshipStore from "RelationshipStore" /* 4985 */;
-import VoiceStateStore from "VoiceStateStore" /* 5691 */;
+import ApplicationStreamingStore from "ApplicationStreamingStore" /* 6814 */;
+import ChannelStore from "ChannelStore" /* 4893 */;
+import PermissionStore from "PermissionStore" /* 4976 */;
+import PresenceStore from "PresenceStore" /* 6015 */;
+import RelationshipStore from "RelationshipStore" /* 4986 */;
+import VoiceStateStore from "VoiceStateStore" /* 5692 */;
 
 const util = v0wJXSh(1112);
 const VoiceActivityStatus = v0wJXSh(11381);

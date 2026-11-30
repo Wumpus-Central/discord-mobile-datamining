@@ -1,9 +1,9 @@
 // === Module 18734: ConjurePublishNoticeLine ===
 
 // Module 18734 (ConjurePublishNoticeLine)
-import ActionSheetActionCreators from "ActionSheetActionCreators" /* 5257 */;
-import Text_Text from "Text/Text" /* 5634 */;
-import transitionToGuild from "transitionToGuild" /* 8601 */;
+import ActionSheetActionCreators from "ActionSheetActionCreators" /* 5258 */;
+import Text_Text from "Text/Text" /* 5635 */;
+import transitionToGuild from "transitionToGuild" /* 8602 */;
 import useConjurePublishedAppNameDefault from "useConjurePublishedAppName" /* 18726 */;
 import useConjurePublishedServerNameDefault from "useConjurePublishedServerName" /* 18735 */;
 import useConjureAutomodSettingsLinkDefault from "useConjureAutomodSettingsLink" /* 18736 */;
@@ -15,7 +15,7 @@ const require = globalThis.__r;
 const useConjurePatchNotesLinkDefault = useConjurePatchNotesLink;
 const ConjurePublishNotesSheetDefault = ConjurePublishNotesSheet;
 
-const _modDef4245 = items(4245);
+const _modDef4246 = items(4246);
 require = fn;
 function PatchNotesLink(projectId) {
   projectId = projectId.projectId;
@@ -42,7 +42,7 @@ function PatchNotesLink(projectId) {
               }, arg1);
             }
       };
-      let formatResult = intl2.format(_modDef4245["35VEu5"], obj2);
+      let formatResult = intl2.format(_modDef4246["35VEu5"], obj2);
     } else {
       const intl = projectId(1112).intl;
       let obj3 = {
@@ -59,7 +59,7 @@ function PatchNotesLink(projectId) {
               }
             }
       };
-      formatResult = intl.format(_modDef4245["6/zJpD"], obj3);
+      formatResult = intl.format(_modDef4246["6/zJpD"], obj3);
     }
     obj = { children: null };
     items = [" ", formatResult];

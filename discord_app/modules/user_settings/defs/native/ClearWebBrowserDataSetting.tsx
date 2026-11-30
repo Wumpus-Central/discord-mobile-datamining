@@ -3,8 +3,8 @@
 // Module 17108 (ClearWebBrowserDataSetting)
 import ConstantsIOS from "ConstantsIOS" /* 1091 */;
 import util from "util" /* 1112 */;
-import PlatformUtils from "PlatformUtils" /* 1379 */;
-import BrowserManager from "BrowserManager" /* 5754 */;
+import PlatformUtils from "PlatformUtils" /* 1380 */;
+import BrowserManager from "BrowserManager" /* 5755 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 
 require = fn;
@@ -51,7 +51,7 @@ const pressable = SettingBuilders.createPressable({
             } else {
               v1 = 1;
               dependencyMap = 1;
-              const obj5 = { value: tmp4(5754).browserManagerClearWebsiteData(), done: false };
+              const obj5 = { value: tmp4(5755).browserManagerClearWebsiteData(), done: false };
               return obj5;
             }
           } else if (arg0 === 1) {
@@ -65,7 +65,7 @@ const pressable = SettingBuilders.createPressable({
             const obj7 = { text: null };
             const intl = tmp4(1112).intl;
             obj7.text = intl.string(tmp4(1112).t["zaEQz+"]);
-            v1(5725).open("web-browser-data-cleared", obj7);
+            v1(5726).open("web-browser-data-cleared", obj7);
             dependencyMap = 3;
             return { value: "JSON", done: "JSON" };
           }

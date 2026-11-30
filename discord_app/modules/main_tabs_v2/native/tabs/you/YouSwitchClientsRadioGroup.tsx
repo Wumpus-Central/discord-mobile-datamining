@@ -1,7 +1,7 @@
 // === Module 18187: YouSwitchClientsRadioGroup ===
 
 // Module 18187 (YouSwitchClientsRadioGroup)
-import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5257 */;
+import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5258 */;
 import DiscordVariants from "DiscordVariants" /* 18188 */;
 import DiscordVariantTypes from "DiscordVariantTypes" /* 18189 */;
 import _slicedToArray from "module_32" /* 32 */;
@@ -51,17 +51,17 @@ export default function YouSwitchClientsRadioGroup() {
           hasIcons: true,
           children: arr.map((value) => {
                   const obj = { value, label: memo(18189).DISCORD_VARIANTS[value].label, icon: jsx(memo(11664).ClydeIcon, { color: memo(18189).DISCORD_VARIANTS[value].color }) };
-                  return jsx(memo(7253).TableRadioRow, { value, label: memo(18189).DISCORD_VARIANTS[value].label, icon: jsx(memo(11664).ClydeIcon, { color: memo(18189).DISCORD_VARIANTS[value].color }) }, value);
+                  return jsx(memo(7254).TableRadioRow, { value, label: memo(18189).DISCORD_VARIANTS[value].label, icon: jsx(memo(11664).ClydeIcon, { color: memo(18189).DISCORD_VARIANTS[value].color }) }, value);
                 })
         };
-        tmp5 = jsx(memo(7251).TableRadioGroup, {
+        tmp5 = jsx(memo(7252).TableRadioGroup, {
           title: "Switch Clients",
           value: memo,
           onChange: tmp4,
           hasIcons: true,
           children: arr.map((value) => {
                   const obj = { value, label: memo(18189).DISCORD_VARIANTS[value].label, icon: jsx(memo(11664).ClydeIcon, { color: memo(18189).DISCORD_VARIANTS[value].color }) };
-                  return jsx(memo(7253).TableRadioRow, { value, label: memo(18189).DISCORD_VARIANTS[value].label, icon: jsx(memo(11664).ClydeIcon, { color: memo(18189).DISCORD_VARIANTS[value].color }) }, value);
+                  return jsx(memo(7254).TableRadioRow, { value, label: memo(18189).DISCORD_VARIANTS[value].label, icon: jsx(memo(11664).ClydeIcon, { color: memo(18189).DISCORD_VARIANTS[value].color }) }, value);
                 })
         });
       }

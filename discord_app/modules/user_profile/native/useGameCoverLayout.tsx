@@ -1,7 +1,7 @@
 // === Module 14583: useGameCoverLayout ===
 
 // Module 14583 (useGameCoverLayout)
-import useMeasuredLayoutDefault from "useMeasuredLayout" /* 8487 */;
+import useMeasuredLayoutDefault from "useMeasuredLayout" /* 8488 */;
 import UserProfileGameWidgetConstants from "UserProfileGameWidgetConstants" /* 14566 */;
 import size from "module_2" /* 2 */;
 

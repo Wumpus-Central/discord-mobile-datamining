@@ -5,15 +5,15 @@ import _mod17 from "module_17" /* 17 */;
 import initialize from "initialize" /* 504 */;
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1112 */;
-import _modDef2879 from "module_2879" /* 2879 */;
-import GameServerHostingRive from "GameServerHostingRive" /* 5190 */;
-import Sheet_BottomSheet from "Sheet/BottomSheet" /* 5271 */;
-import Text_Text from "Text/Text" /* 5634 */;
-import components_Button_Button from "components/Button/Button" /* 5641 */;
-import CircleInformationIcon from "CircleInformationIcon" /* 5747 */;
-import GameServerConstants from "GameServerConstants" /* 8299 */;
-import Powerups from "Powerups" /* 8301 */;
-import GuildSettingsServerTagUtils from "GuildSettingsServerTagUtils" /* 8578 */;
+import _modDef2880 from "module_2880" /* 2880 */;
+import GameServerHostingRive from "GameServerHostingRive" /* 5191 */;
+import Sheet_BottomSheet from "Sheet/BottomSheet" /* 5272 */;
+import Text_Text from "Text/Text" /* 5635 */;
+import components_Button_Button from "components/Button/Button" /* 5642 */;
+import CircleInformationIcon from "CircleInformationIcon" /* 5748 */;
+import GameServerConstants from "GameServerConstants" /* 8300 */;
+import Powerups from "Powerups" /* 8302 */;
+import GuildSettingsServerTagUtils from "GuildSettingsServerTagUtils" /* 8579 */;
 import useGuildPowerupRollbackEnabledDefault from "useGuildPowerupRollbackEnabled" /* 13492 */;
 import usePowerupActiveStatusDefault from "usePowerupActiveStatus" /* 13498 */;
 import useHasAllocateBoostPermissionDefault from "useHasAllocateBoostPermission" /* 13509 */;
@@ -30,10 +30,10 @@ import useGuildPowerupOnActivateDefault from "useGuildPowerupOnActivate" /* 1353
 import useGuildPowerupOnShowDeactivateDefault from "useGuildPowerupOnShowDeactivate" /* 13538 */;
 import GuildPowerupAnalytics from "GuildPowerupAnalytics" /* 13542 */;
 import GuildPowerupsDisabledWarningDefault from "GuildPowerupsDisabledWarning" /* 13544 */;
-import AccessibilityStore from "AccessibilityStore" /* 5044 */;
-import GuildPowerupsConstants from "GuildPowerupsConstants" /* 8298 */;
+import AccessibilityStore from "AccessibilityStore" /* 5045 */;
+import GuildPowerupsConstants from "GuildPowerupsConstants" /* 8299 */;
 import jsxProd from "jsxProd" /* 21 */;
-import createStyles from "createStyles" /* 5043 */;
+import createStyles from "createStyles" /* 5044 */;
 import size from "module_2" /* 2 */;
 
 function GuildPowerupsBottomSheetHeader(arg0) {
@@ -111,7 +111,7 @@ function GuildPowerupsBottomSheetBody(powerup) {
       const obj5 = { variant: "body-sm/medium", color: "text-muted", children: null };
       const intl = util.intl;
       const obj6 = { cooldownDays: powerup.deactivationCooldownPeriodDays };
-      obj5.children = intl.formatToPlainString(_modDef2879.GMhQcE, obj6);
+      obj5.children = intl.formatToPlainString(_modDef2880.GMhQcE, obj6);
       items1[1] = React5(Text_Text.Text, obj5);
       obj3.children = items1;
       tmp5Result = React6(View, obj3);
@@ -165,7 +165,7 @@ function GuildPowerupsBottomSheetFooter(arg0) {
     if (tmp14) {
       const obj2 = { style: tmp.description, variant: "body-md/semibold", children: null };
       const intl = util.intl;
-      obj2.children = intl.string(_modDef2879["jo5++h"]);
+      obj2.children = intl.string(_modDef2880["jo5++h"]);
       tmp14 = React5(Text_Text.Text, obj2);
     }
     items = [tmp14, , , ];
@@ -181,7 +181,7 @@ function GuildPowerupsBottomSheetFooter(arg0) {
     if (showConfigureButton) {
       const obj4 = { variant: "primary", text: null, onPress: null };
       const intl2 = util.intl;
-      obj4.text = intl2.string(_modDef2879.g5Ds69);
+      obj4.text = intl2.string(_modDef2880.g5Ds69);
       obj4.onPress = tmp10;
       showConfigureButton = React5(components_Button_Button.Button, obj4);
     }
@@ -201,7 +201,7 @@ function GuildPowerupsBottomSheetFooter(arg0) {
       const obj5 = { variant: str, text: null, loading: null, disabled: null, onPress: null };
       const intl3 = util.intl;
       const string = intl3.string;
-      let TZsu1U = _modDef2879;
+      let TZsu1U = _modDef2880;
       if (isPowerupActive) {
         TZsu1U = TZsu1U.TZsu1U;
         let stringResult = string(TZsu1U);

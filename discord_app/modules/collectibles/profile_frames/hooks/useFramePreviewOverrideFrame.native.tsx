@@ -1,9 +1,9 @@
 // === Module 9492: useFramePreviewOverrideFrame ===
 
 // Module 9492 (useFramePreviewOverrideFrame)
-import CollectiblesItemType from "CollectiblesItemType" /* 2113 */;
+import CollectiblesItemType from "CollectiblesItemType" /* 2114 */;
 import noop from "module_19" /* 19 */;
-import ProfileFrameRecord from "ProfileFrameRecord" /* 6318 */;
+import ProfileFrameRecord from "ProfileFrameRecord" /* 6319 */;
 
 require = fn;
 let closure_4 = fn(9493).useFramePreviewOverrideStore;

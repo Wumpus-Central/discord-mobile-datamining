@@ -3,7 +3,7 @@
 // Module 19705 (CommonTriggerPointManager)
 import OpenUserSettingsTriggerPoint2 from "OpenUserSettingsTriggerPoint" /* 19273 */;
 import VoiceCallTriggerPoint2 from "VoiceCallTriggerPoint" /* 19706 */;
-import AutomaticLifecycleManager from "AutomaticLifecycleManager" /* 7475 */;
+import AutomaticLifecycleManager from "AutomaticLifecycleManager" /* 7476 */;
 
 require = fn;
 class CommonTriggerPointManager extends tmp2 {

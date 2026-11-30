@@ -3,7 +3,7 @@
 // Module 17504 (useFeedBlockSkuIds)
 import ShopHomeSortType from "ShopHomeSortType" /* 17505 */;
 import noop from "module_19" /* 19 */;
-import ConsentStore from "ConsentStore" /* 6841 */;
+import ConsentStore from "ConsentStore" /* 6842 */;
 
 const require = globalThis.__r;
 

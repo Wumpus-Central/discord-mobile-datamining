@@ -2,7 +2,7 @@
 
 // Module 17298 (ClipboardCheckIcon)
 import nativeDefault from "native" /* 575 */;
-import BaseIconImage from "BaseIconImage" /* 5729 */;
+import BaseIconImage from "BaseIconImage" /* 5730 */;
 import _mod17299 from "module_17299" /* 17299 */;
 import noop from "module_19" /* 19 */;
 

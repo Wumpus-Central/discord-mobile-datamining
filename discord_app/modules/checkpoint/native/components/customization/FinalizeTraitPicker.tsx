@@ -3,11 +3,11 @@
 // Module 12926 (FinalizeTraitPicker)
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1112 */;
-import _modDef3495 from "module_3495" /* 3495 */;
-import Text_Text from "Text/Text" /* 5634 */;
-import CheckpointCharacterTraits from "CheckpointCharacterTraits" /* 6442 */;
-import CheckpointTrait from "CheckpointTrait" /* 6443 */;
-import CheckpointCustomizationUtils from "CheckpointCustomizationUtils" /* 6765 */;
+import _modDef3496 from "module_3496" /* 3496 */;
+import Text_Text from "Text/Text" /* 5635 */;
+import CheckpointCharacterTraits from "CheckpointCharacterTraits" /* 6443 */;
+import CheckpointTrait from "CheckpointTrait" /* 6444 */;
+import CheckpointCustomizationUtils from "CheckpointCustomizationUtils" /* 6766 */;
 import TraitOptionItem from "TraitOptionItem" /* 12928 */;
 import TraitPicker from "TraitPicker" /* 12929 */;
 import useTraitPicker from "useTraitPicker" /* 12932 */;
@@ -60,11 +60,11 @@ function NoOutfitColorways(minHeight) {
   items[1] = tmp4;
   const obj3 = { variant: "body-lg/medium", color: "text-default", children: null };
   const intl = util.intl;
-  obj3.children = intl.string(_modDef3495.zsYYN1);
+  obj3.children = intl.string(_modDef3496.zsYYN1);
   const items1 = [React4(Text_Text.Text, obj3), ];
   const obj4 = { variant: "body-md/medium", color: "text-subtle", style: tmp.description, children: null };
   const intl2 = util.intl;
-  obj4.children = intl2.string(_modDef3495.BkuqWx);
+  obj4.children = intl2.string(_modDef3496.BkuqWx);
   items1[1] = React4(Text_Text.Text, obj4);
   obj2.children = items1;
   return timestampProducer(View, obj2);
@@ -83,7 +83,7 @@ function OptionListSpacer(arg0) {
 const View = fn(17).View;
 const jsxProd = fn(21);
 ({ jsx: closure_4, Fragment: hasOwnProperty, jsxs: closure_6 } = jsxProd);
-const createStyles = fn(5043);
+const createStyles = fn(5044);
 let obj2 = { message: { paddingHorizontal: fn(12927).CONTENT_INSET }, description: null };
 let obj3 = { paddingHorizontal: fn(12927).CONTENT_INSET };
 obj2.description = { marginTop: nativeDefault.space.PX_4 };

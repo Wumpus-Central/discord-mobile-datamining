@@ -3,14 +3,14 @@
 // Module 9231 (GPlayManager)
 import LoggerDefault from "Logger" /* 3 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
-import actions_BillingActionCreators from "actions/BillingActionCreators" /* 5806 */;
+import actions_BillingActionCreators from "actions/BillingActionCreators" /* 5807 */;
 import GPlayActionCreators from "GPlayActionCreators" /* 9232 */;
 import _objectWithoutProperties from "_objectWithoutProperties" /* 109 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import noop from "module_19" /* 19 */;
 import GiftPromotionStore from "GiftPromotionStore" /* 9115 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
-import SubscriptionStore from "SubscriptionStore" /* 2179 */;
+import SubscriptionStore from "SubscriptionStore" /* 2180 */;
 import IAPStore from "IAPStore" /* 9105 */;
 
 require = fn;
@@ -746,8 +746,8 @@ let Constants = fn(9106);
 ({ GPlayConnectionState: map1, GPlayDowngradeCommand: closure_14, GPlayPurchaseState: closure_15 } = Constants);
 Constants = fn(1071);
 ({ AnalyticEvents: closure_16, AppStates: closure_17, PaymentGateways: closure_18 } = Constants);
-const OrderStatus = fn(5760).OrderStatus;
-const SubscriptionPlanInfo = fn(1389).SubscriptionPlanInfo;
+const OrderStatus = fn(5761).OrderStatus;
+const SubscriptionPlanInfo = fn(1390).SubscriptionPlanInfo;
 const jsx = fn(21).jsx;
 let closure_22 = new LoggerDefault("GPlayManager.android");
 const BillingManager = NativeModules.BillingManager;

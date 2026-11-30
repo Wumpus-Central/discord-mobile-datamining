@@ -2,15 +2,15 @@
 
 // Module 11158 (GiftingBadgesUtils)
 import util from "util" /* 1112 */;
-import _modDef2943 from "module_2943" /* 2943 */;
-import BadgeId from "BadgeId" /* 6138 */;
-import BadgeDirectoryActionCreators from "BadgeDirectoryActionCreators" /* 6388 */;
+import _modDef2944 from "module_2944" /* 2944 */;
+import BadgeId from "BadgeId" /* 6139 */;
+import BadgeDirectoryActionCreators from "BadgeDirectoryActionCreators" /* 6389 */;
 import noop from "module_19" /* 19 */;
-import BadgeDirectoryStore from "BadgeDirectoryStore" /* 6383 */;
-import UserStore from "UserStore" /* 1387 */;
+import BadgeDirectoryStore from "BadgeDirectoryStore" /* 6384 */;
+import UserStore from "UserStore" /* 1388 */;
 
 require = fn;
-let closure_5 = fn(6383).getSingleRequirementThreshold;
+let closure_5 = fn(6384).getSingleRequirementThreshold;
 const size = fn(2);
 let result = size.fileFinishedImporting("modules/premium/gifting/GiftingBadgesUtils.tsx");
 
@@ -24,7 +24,7 @@ export function getGiftingBadgeAccessibilityLabel(name) {
     str = "";
   }
   const intl = util.intl;
-  return "" + str + ", " + intl.formatToPlainString(_modDef2943.qvx9E4, { count });
+  return "" + str + ", " + intl.formatToPlainString(_modDef2944.qvx9E4, { count });
 }
 export function getGiftingBadgeProgressPercent(badgeProgress, currentTier, nextTier) {
   const tmp = closure_5(currentTier);
@@ -80,8 +80,8 @@ export function useGiftingBadgeCoachmarkVariant(location) {
     return flag;
   });
   let obj = stateFromStores(504);
-  const result = stateFromStores(5075).useIsDismissibleContentDismissed_UNSAFE(stateFromStores(4876).DismissibleContent.NEW_GIFTING_BADGES_COACHMARK);
-  let obj2 = stateFromStores(5075);
+  const result = stateFromStores(5076).useIsDismissibleContentDismissed_UNSAFE(stateFromStores(4877).DismissibleContent.NEW_GIFTING_BADGES_COACHMARK);
+  let obj2 = stateFromStores(5076);
   const items1 = [BadgeDirectoryStore];
   const stateFromStores1 = stateFromStores(504).useStateFromStores(items1, () => badgeById.getBadgeById(stateFromStores(dependencyMap[9]).BadgeId.GIFTING));
   let tmp4 = !result;

@@ -2,7 +2,7 @@
 
 // Module 14181 (GameProfileReviewUtils)
 import util from "util" /* 1112 */;
-import GameDetectionTypes from "GameDetectionTypes" /* 2162 */;
+import GameDetectionTypes from "GameDetectionTypes" /* 2163 */;
 import GameProfileAnalyticUtils from "GameProfileAnalyticUtils" /* 8755 */;
 import SteamReleaseStatus from "SteamReleaseStatus" /* 8767 */;
 import GameProfileMobileStoreLinkUtils from "GameProfileMobileStoreLinkUtils" /* 14182 */;

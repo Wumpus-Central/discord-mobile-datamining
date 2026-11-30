@@ -1,11 +1,11 @@
-// === Module 7693: ConjureConnectionStore ===
+// === Module 7694: ConjureConnectionStore ===
 
-// Module 7693 (ConjureConnectionStore)
+// Module 7694 (ConjureConnectionStore)
 import initializeDefault from "initialize" /* 504 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
-import conjureProjectSockets from "conjureProjectSockets" /* 7673 */;
-import conjureChatConnection from "conjureChatConnection" /* 7713 */;
-import ConjurePlatformUtilsDefault from "ConjurePlatformUtils" /* 7727 */;
+import conjureProjectSockets from "conjureProjectSockets" /* 7674 */;
+import conjureChatConnection from "conjureChatConnection" /* 7714 */;
+import ConjurePlatformUtilsDefault from "ConjurePlatformUtils" /* 7728 */;
 import createNonce from "createNonce" /* 10072 */;
 import conjurePublishConnection from "conjurePublishConnection" /* 11473 */;
 import conjurePublishEvalConnection from "conjurePublishEvalConnection" /* 11493 */;
@@ -15,10 +15,10 @@ import conjurePublishScheduleRequests from "conjurePublishScheduleRequests" /* 1
 import conjureLinkEmbeds from "conjureLinkEmbeds" /* 14768 */;
 import _slicedToArray from "module_32" /* 32 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
-import UserStore from "UserStore" /* 1387 */;
-import ConjureChatStore from "ConjureChatStore" /* 7659 */;
-import ConjureDebugStore from "ConjureDebugStore" /* 7694 */;
-import ConjureProjectStore from "ConjureProjectStore" /* 6934 */;
+import UserStore from "UserStore" /* 1388 */;
+import ConjureChatStore from "ConjureChatStore" /* 7660 */;
+import ConjureDebugStore from "ConjureDebugStore" /* 7695 */;
+import ConjureProjectStore from "ConjureProjectStore" /* 6935 */;
 
 require = fn;
 function setConnState(projectId, open) {
@@ -625,33 +625,33 @@ function closeAllConnections() {
   tmp2 = Array.from(map.keys())[Symbol.iterator]();
   conjureMediaTickets.clearMediaTickets();
 }
-const getOlderHistoryCursor = fn(7659).getOlderHistoryCursor;
-const ConjureBrowserSessionsStore = fn(7697);
-const ConjureSmartContextStore = fn(7698);
-const ConjureDebugLogStore = fn(7699);
-const ConjureLiveReloadStore = fn(7701);
-const ConjureManagedCopyStore = fn(7702);
-const ConjureModelSettingsStore = fn(7703);
-const ConjureOverlayBackgroundStore = fn(7704);
-const ConjurePreviewAddBotPromptStore = fn(7705);
-const ConjurePublishStatusStore = fn(7706);
-const ConjureRemixStore = fn(7709);
-const ConjureSettingsStore = fn(7710);
-const ConjureSpendLimitStore = fn(7711);
-const ConjureVoiceChannelPinStore = fn(7712);
+const getOlderHistoryCursor = fn(7660).getOlderHistoryCursor;
+const ConjureBrowserSessionsStore = fn(7698);
+const ConjureSmartContextStore = fn(7699);
+const ConjureDebugLogStore = fn(7700);
+const ConjureLiveReloadStore = fn(7702);
+const ConjureManagedCopyStore = fn(7703);
+const ConjureModelSettingsStore = fn(7704);
+const ConjureOverlayBackgroundStore = fn(7705);
+const ConjurePreviewAddBotPromptStore = fn(7706);
+const ConjurePublishStatusStore = fn(7707);
+const ConjureRemixStore = fn(7710);
+const ConjureSettingsStore = fn(7711);
+const ConjureSpendLimitStore = fn(7712);
+const ConjureVoiceChannelPinStore = fn(7713);
 const map = new Map();
 const map1 = new Map();
 let set = new Set();
 const map2 = new Map();
 let obj = {};
-let merged = Object.assign(fn(7715).browserSessionsFrameHandlers);
-let merged1 = Object.assign(fn(7713).chatFrameHandlers);
-const merged2 = Object.assign(fn(7716).debugFrameHandlers);
-const merged3 = Object.assign(fn(7719).hostAccessFrameHandlers);
-const merged4 = Object.assign(fn(7721).liveReloadFrameHandlers);
-const merged5 = Object.assign(fn(7722).managedCopyFrameHandlers);
-const merged6 = Object.assign(fn(7723).modelSettingsFrameHandlers);
-const merged7 = Object.assign(fn(7724).previewFrameHandlers);
+let merged = Object.assign(fn(7716).browserSessionsFrameHandlers);
+let merged1 = Object.assign(fn(7714).chatFrameHandlers);
+const merged2 = Object.assign(fn(7717).debugFrameHandlers);
+const merged3 = Object.assign(fn(7720).hostAccessFrameHandlers);
+const merged4 = Object.assign(fn(7722).liveReloadFrameHandlers);
+const merged5 = Object.assign(fn(7723).managedCopyFrameHandlers);
+const merged6 = Object.assign(fn(7724).modelSettingsFrameHandlers);
+const merged7 = Object.assign(fn(7725).previewFrameHandlers);
 const merged8 = Object.assign(fn(14756).previewAddBotPromptFrameHandlers);
 const merged9 = Object.assign(fn(11473).publishFrameHandlers);
 const merged10 = Object.assign(fn(11493).publishEvalFrameHandlers);
@@ -661,9 +661,9 @@ const merged13 = Object.assign(fn(14759).settingsFrameHandlers);
 const merged14 = Object.assign(fn(14761).smartContextFrameHandlers);
 let obj2 = {};
 const merged15 = Object.assign(fn(14762).appBuildRequestStepHandlers);
-const merged16 = Object.assign(fn(7713).chatStepHandlers);
-const merged17 = Object.assign(fn(7716).debugStepHandlers);
-const merged18 = Object.assign(fn(7724).previewStepHandlers);
+const merged16 = Object.assign(fn(7714).chatStepHandlers);
+const merged17 = Object.assign(fn(7717).debugStepHandlers);
+const merged18 = Object.assign(fn(7725).previewStepHandlers);
 const merged19 = Object.assign(fn(14763).projectStepHandlers);
 const merged20 = Object.assign(fn(11473).publishStepHandlers);
 const merged21 = Object.assign(fn(14764).usageStepHandlers);

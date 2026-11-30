@@ -2,19 +2,19 @@
 
 // Module 16873 (SettingsVoiceScreen)
 import util from "util" /* 1112 */;
-import shared from "shared" /* 5050 */;
-import useThemeDefault from "useTheme" /* 5252 */;
-import LegacyBaseButton from "LegacyBaseButton" /* 5303 */;
-import Text_Text from "Text/Text" /* 5634 */;
-import FastImageDefault from "FastImage" /* 5730 */;
+import shared from "shared" /* 5051 */;
+import useThemeDefault from "useTheme" /* 5253 */;
+import LegacyBaseButton from "LegacyBaseButton" /* 5304 */;
+import Text_Text from "Text/Text" /* 5635 */;
+import FastImageDefault from "FastImage" /* 5731 */;
 import KrispLogo2 from "KrispLogo" /* 10423 */;
 import _modDef10424 from "module_10424" /* 10424 */;
 import _modDef10425 from "module_10425" /* 10425 */;
 import SettingBuilders from "SettingBuilders" /* 11972 */;
 import SettingLayoutDefault from "SettingLayout" /* 16198 */;
 import noop from "module_19" /* 19 */;
-import MediaEngineStore from "MediaEngineStore" /* 2132 */;
-import HelpdeskUtils from "HelpdeskUtils" /* 2188 */;
+import MediaEngineStore from "MediaEngineStore" /* 2133 */;
+import HelpdeskUtils from "HelpdeskUtils" /* 2189 */;
 
 require = fn;
 function KrispLogo() {
@@ -65,7 +65,7 @@ const HelpdeskArticles = fn(1071).HelpdeskArticles;
 const jsxProd = fn(21);
 ({ jsx: closure_8, jsxs: closure_9, Fragment: closure_10 } = jsxProd);
 let closure_11 = "" + HelpdeskUtils.getArticleURL(HelpdeskArticles.VOICE_VIDEO_TROUBLESHOOTING) + "?utm_source=discord&utm_medium=blog&utm_campaign=2020-06_help-voice-video&utm_content=--t%3Apm";
-const createStyles = fn(5043);
+const createStyles = fn(5044);
 let closure_12 = createStyles.createStyles({ krisp: { marginTop: 8, flexDirection: "row", alignItems: "center" }, logo: { marginRight: 8, height: 30, width: 67 } });
 const size = fn(2);
 let result = size.fileFinishedImporting("modules/user_settings/voice/native/SettingsVoiceScreen.tsx");

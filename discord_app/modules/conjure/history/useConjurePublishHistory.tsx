@@ -2,8 +2,8 @@
 
 // Module 18604 (useConjurePublishHistory)
 import util from "util" /* 1112 */;
-import _modDef2169 from "module_2169" /* 2169 */;
-import _modDef4245 from "module_4245" /* 4245 */;
+import _modDef2170 from "module_2170" /* 2170 */;
+import _modDef4246 from "module_4246" /* 4246 */;
 import conjurePublishHistoryRequests from "conjurePublishHistoryRequests" /* 18605 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
@@ -16,8 +16,8 @@ let result = size.fileFinishedImporting("modules/conjure/history/useConjurePubli
 
 export function publishHistoryTitle(publishedAt) {
   const intl = util.intl;
-  const obj = { date: _modDef2169(publishedAt).format("LLL") };
-  return intl.formatToPlainString(_modDef4245["/spQzC"], obj);
+  const obj = { date: _modDef2170(publishedAt).format("LLL") };
+  return intl.formatToPlainString(_modDef4246["/spQzC"], obj);
 }
 export function useConjurePublishHistory(projectId) {
   _require = projectId;

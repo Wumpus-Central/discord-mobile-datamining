@@ -4,11 +4,11 @@
 import initializeDefault from "initialize" /* 504 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import ConstantsIOS from "ConstantsIOS" /* 1091 */;
-import AdCreativeType from "AdCreativeType" /* 6878 */;
-import DiscordAppStateDefault from "DiscordAppState" /* 6962 */;
+import AdCreativeType from "AdCreativeType" /* 6879 */;
+import DiscordAppStateDefault from "DiscordAppState" /* 6963 */;
 import PlayableAnalytics from "PlayableAnalytics" /* 16691 */;
-import FramesStore from "FramesStore" /* 6936 */;
-import AppStateStore from "AppStateStore" /* 2119 */;
+import FramesStore from "FramesStore" /* 6937 */;
+import AppStateStore from "AppStateStore" /* 2120 */;
 
 require = fn;
 function pauseOrResumeTimer(startedAt) {
@@ -98,8 +98,8 @@ function handleVisibilityChange() {
   return tmp;
 }
 const AnalyticEvents = fn(1071).AnalyticEvents;
-const ActivityPanelModes = fn(5669).ActivityPanelModes;
-const FramesConstants = fn(6937);
+const ActivityPanelModes = fn(5670).ActivityPanelModes;
+const FramesConstants = fn(6938);
 ({ asLaunched: closure_10, makeFrameId: closure_11, MAIN_SURFACE: closure_12 } = FramesConstants);
 let c13 = 30000;
 let c3 = null;

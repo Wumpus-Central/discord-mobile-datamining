@@ -1,7 +1,7 @@
 // === Module 13625: GuildIconPile ===
 
 // Module 13625 (GuildIconPile)
-import GuildIcon from "GuildIcon" /* 7052 */;
+import GuildIcon from "GuildIcon" /* 7053 */;
 import ClipView from "ClipView" /* 9421 */;
 import Pile from "Pile" /* 11576 */;
 import PileOverflow from "PileOverflow" /* 11577 */;

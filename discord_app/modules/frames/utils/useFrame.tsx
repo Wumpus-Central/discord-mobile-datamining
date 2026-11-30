@@ -1,7 +1,7 @@
 // === Module 18943: useFrame ===
 
 // Module 18943 (useFrame)
-import FramesStore from "FramesStore" /* 6936 */;
+import FramesStore from "FramesStore" /* 6937 */;
 
 const require = globalThis.__r;
 

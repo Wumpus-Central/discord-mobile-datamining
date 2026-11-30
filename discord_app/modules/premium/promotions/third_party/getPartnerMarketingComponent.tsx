@@ -3,7 +3,7 @@
 // Module 9380 (getPartnerMarketingComponent)
 import MarketingSurfaceTypeUtils from "MarketingSurfaceTypeUtils" /* 9166 */;
 import _slicedToArray from "module_32" /* 32 */;
-import UserStore from "UserStore" /* 1387 */;
+import UserStore from "UserStore" /* 1388 */;
 import PromotionsStore from "PromotionsStore" /* 9163 */;
 
 const require = globalThis.__r;

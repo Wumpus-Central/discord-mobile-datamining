@@ -1,8 +1,8 @@
 // === Module 18235: VoicePanelDockStatusStore ===
 
 // Module 18235 (VoicePanelDockStatusStore)
-import _mod4958 from "module_4958" /* 4958 */;
-import UserStore from "UserStore" /* 1387 */;
+import _mod4959 from "module_4959" /* 4959 */;
+import UserStore from "UserStore" /* 1388 */;
 
 require = fn;
 function endMoment() {
@@ -30,7 +30,7 @@ let closure_3 = { joined: 3000, left: 1500, streaming: 3000 };
 let c4 = null;
 let closure_5 = [];
 let c6 = null;
-const identity = fn(1258);
+const identity = fn(1259);
 let closure_7 = identity.createWithEqualityFn(() => {
   const obj = { channelId: null, moment: null, speakerUserId: null, hasStreamers: false, playingSoundboardSounds: new Map() };
   return obj;
@@ -68,7 +68,7 @@ export function useDockSubject(arg0) {
         moment = obj;
       }
     }
-  }, _mod4958.shallow);
+  }, _mod4959.shallow);
 }
 export function useDockHasStreamers(arg0) {
   closure_0 = arg0;

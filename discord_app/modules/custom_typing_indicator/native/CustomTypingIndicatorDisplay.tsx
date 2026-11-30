@@ -7,13 +7,13 @@ import CustomTypingIndicatorUtils from "CustomTypingIndicatorUtils" /* 12974 */;
 import CustomTypingIndicatorGlyphDefault from "CustomTypingIndicatorGlyph" /* 12987 */;
 import noop from "module_19" /* 19 */;
 
-const Text_Text = tmp3(5634);
-const Stack_Stack = tmp3(6115);
-const Pressables = tmp3(6152);
+const Text_Text = tmp3(5635);
+const Stack_Stack = tmp3(6116);
+const Pressables = tmp3(6153);
 require = fn;
 const jsxProd = fn(21);
 ({ jsx: c3, jsxs: closure_4 } = jsxProd);
-const createStyles = fn(5043);
+const createStyles = fn(5044);
 let closure_5 = createStyles.createStyles(() => ({ text: { flexShrink: 1 }, pressable: { flex: 1 } }));
 const size = fn(2);
 const result = size.fileFinishedImporting("modules/custom_typing_indicator/native/CustomTypingIndicatorDisplay.tsx");

@@ -2,15 +2,15 @@
 
 // Module 16759 (VideoQuestModalHeader)
 import nativeDefault from "native" /* 575 */;
-import QuestTaskUtils from "QuestTaskUtils" /* 8390 */;
+import QuestTaskUtils from "QuestTaskUtils" /* 8391 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
 const View = fn(17).View;
-const useVideoQuestUIStore = fn(8377).useVideoQuestUIStore;
+const useVideoQuestUIStore = fn(8378).useVideoQuestUIStore;
 const jsxProd = fn(21);
 ({ jsx: hasOwnProperty, jsxs: closure_6 } = jsxProd);
-const createStyles = fn(5043);
+const createStyles = fn(5044);
 let obj2 = { videoContentHeaderWrapper: { flexDirection: "row", justifyContent: "space-between", alignItems: "flex-start" }, videoContentHeading: { flexDirection: "column", flexShrink: 1, gap: nativeDefault.space.PX_4 }, textShadow: null };
 let obj3 = { flexDirection: "column", flexShrink: 1, gap: nativeDefault.space.PX_4 };
 obj2.textShadow = { margin: -15, padding: 15, textShadowColor: nativeDefault.colors.BLACK, textShadowOffset: { width: 0, height: 0 }, textShadowRadius: 15 };
@@ -40,7 +40,7 @@ export default function VideoQuestModalHeader(showCurrentVideoTime) {
     }
     const time = QuestTaskUtils.parseMinutesAndSecondsFromSeconds(tmp.duration - tmp.timestampSec);
     return QuestTaskUtils.formatWatchTaskTime(time.minutes, time.seconds);
-  }, quest(4958).shallow);
+  }, quest(4959).shallow);
   const userStatus = quest.userStatus;
   let completedAt;
   if (userStatus != null) {
@@ -61,7 +61,7 @@ export default function VideoQuestModalHeader(showCurrentVideoTime) {
   const obj5 = { variant: "heading-sm/semibold", color: "text-overlay-light", style: textShadow2, children: null };
   const intl = tmp3(1112).intl;
   obj5.children = intl.formatToPlainString(quest(1112).t.EQa7os, { questName: quest.config.messages.questName });
-  const items1 = [closure_5(quest(5634).Text, obj5), ];
+  const items1 = [closure_5(quest(5635).Text, obj5), ];
   const obj7 = { variant: "heading-xs/semibold", color: "text-overlay-light", accessibilityLabel: videoQuestProgressRemainingAccessibilityLabel, style: null, children: null };
   if (textShadow) {
     textShadow = tmp2.textShadow;
@@ -75,7 +75,7 @@ export default function VideoQuestModalHeader(showCurrentVideoTime) {
     }
   }
   obj7.children = gamePublisher;
-  items1[1] = closure_5(quest(5634).Text, obj7);
+  items1[1] = closure_5(quest(5635).Text, obj7);
   obj4.children = items1;
   const items2 = [closure_6(View, obj4), closure_5(questTaskDetails(16755), { iconColor: closeButtonIconColor, onClose })];
   obj3.children = items2;

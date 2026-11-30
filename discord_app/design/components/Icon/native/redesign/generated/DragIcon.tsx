@@ -1,9 +1,9 @@
-// === Module 6149: DragIcon ===
+// === Module 6150: DragIcon ===
 
-// Module 6149 (DragIcon)
+// Module 6150 (DragIcon)
 import nativeDefault from "native" /* 575 */;
-import BaseIconImage from "BaseIconImage" /* 5729 */;
-import _mod6150 from "module_6150" /* 6150 */;
+import BaseIconImage from "BaseIconImage" /* 5730 */;
+import _mod6151 from "module_6151" /* 6151 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
@@ -18,5 +18,5 @@ export function DragIcon(color) {
   }
   const merged = Object.assign(color, Object.assign({ style: 0, color: 0 }));
   const merged1 = Object.assign(merged);
-  return jsx(BaseIconImage.BaseIconImage, { source: _mod6150, color: INTERACTIVE_ICON_DEFAULT, style: color.style });
+  return jsx(BaseIconImage.BaseIconImage, { source: _mod6151, color: INTERACTIVE_ICON_DEFAULT, style: color.style });
 }

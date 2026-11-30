@@ -2,7 +2,7 @@
 
 // Module 12485 (LinkExternalSmallIcon)
 import nativeDefault from "native" /* 575 */;
-import BaseIconImage from "BaseIconImage" /* 5729 */;
+import BaseIconImage from "BaseIconImage" /* 5730 */;
 import _mod12486 from "module_12486" /* 12486 */;
 import noop from "module_19" /* 19 */;
 

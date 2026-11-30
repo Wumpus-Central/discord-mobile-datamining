@@ -2,7 +2,7 @@
 
 // Module 11736 (BookmarkIcon)
 import nativeDefault from "native" /* 575 */;
-import BaseIconImage from "BaseIconImage" /* 5729 */;
+import BaseIconImage from "BaseIconImage" /* 5730 */;
 import _mod11737 from "module_11737" /* 11737 */;
 import noop from "module_19" /* 19 */;
 

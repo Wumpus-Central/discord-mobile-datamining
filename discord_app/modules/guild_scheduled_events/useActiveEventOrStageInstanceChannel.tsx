@@ -1,9 +1,9 @@
 // === Module 17924: useActiveEventOrStageInstanceChannel ===
 
 // Module 17924 (useActiveEventOrStageInstanceChannel)
-import useGuildScheduledEvents from "useGuildScheduledEvents" /* 8464 */;
+import useGuildScheduledEvents from "useGuildScheduledEvents" /* 8465 */;
 import useLiveStageChannelsDefault from "useLiveStageChannels" /* 17923 */;
-import ChannelStore from "ChannelStore" /* 4892 */;
+import ChannelStore from "ChannelStore" /* 4893 */;
 
 require = fn;
 const size = fn(2);

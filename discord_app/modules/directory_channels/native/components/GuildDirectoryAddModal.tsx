@@ -1,10 +1,10 @@
 // === Module 13265: GuildDirectoryAddModal ===
 
 // Module 13265 (GuildDirectoryAddModal)
-import discord_common_AnalyticsUtils from "discord_common/AnalyticsUtils" /* 1264 */;
-import useInitialValueDefault from "useInitialValue" /* 5622 */;
-import NavigatorHeader from "NavigatorHeader" /* 7191 */;
-import common_SafeAreaView from "common/SafeAreaView" /* 7480 */;
+import discord_common_AnalyticsUtils from "discord_common/AnalyticsUtils" /* 1265 */;
+import useInitialValueDefault from "useInitialValue" /* 5623 */;
+import NavigatorHeader from "NavigatorHeader" /* 7192 */;
+import common_SafeAreaView from "common/SafeAreaView" /* 7481 */;
 import GuildDirectoryAddModalActionCreatorsDefault from "GuildDirectoryAddModalActionCreators" /* 13264 */;
 import noop from "module_19" /* 19 */;
 
@@ -13,8 +13,8 @@ const require = globalThis.__r;
 require = fn;
 const GuildDirectoryCreate = fn(13266).GuildDirectoryCreate;
 const jsx = fn(21).jsx;
-const createStyles = fn(5043);
-let obj2 = { safeArea: { marginTop: fn(5597).NAV_BAR_HEIGHT, flex: 1 } };
+const createStyles = fn(5044);
+let obj2 = { safeArea: { marginTop: fn(5598).NAV_BAR_HEIGHT, flex: 1 } };
 let closure_5 = createStyles.createStyles(obj2);
 const size = fn(2);
 const result = size.fileFinishedImporting("modules/directory_channels/native/components/GuildDirectoryAddModal.tsx");

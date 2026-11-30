@@ -2,11 +2,11 @@
 
 // Module 17424 (UserSettingsDesignSystemButton)
 import nativeDefault from "native" /* 575 */;
-import LinearGradientDefault from "LinearGradient" /* 5598 */;
-import components_Button_Button from "components/Button/Button" /* 5641 */;
-import IconButton from "IconButton" /* 7944 */;
-import _modDef8599 from "module_8599" /* 8599 */;
-import _modDef8659 from "module_8659" /* 8659 */;
+import LinearGradientDefault from "LinearGradient" /* 5599 */;
+import components_Button_Button from "components/Button/Button" /* 5642 */;
+import IconButton from "IconButton" /* 7945 */;
+import _modDef8600 from "module_8600" /* 8600 */;
+import _modDef8660 from "module_8660" /* 8660 */;
 import _modDef10457 from "module_10457" /* 10457 */;
 import _modDef10484 from "module_10484" /* 10484 */;
 import _modDef10488 from "module_10488" /* 10488 */;
@@ -203,7 +203,7 @@ function ExampleToggleButton() {
   [pressed, closure_1] = noop.useState(false);
   return refs(ToggleButton.ToggleButton, {
     text: "Notifications",
-    icon: _modDef8599,
+    icon: _modDef8600,
     pressed,
     onPress() {
       return closure_1(!first);
@@ -218,7 +218,7 @@ function ExampleToggleIconButton(variant) {
   [pressed, closure_1] = noop.useState(false);
   return refs(ToggleIconButton.ToggleIconButton, {
     accessibilityLabel: "" + variant + " notifications",
-    icon: _modDef8599,
+    icon: _modDef8600,
     selectedIcon: _modDef11508,
     pressed,
     onPress() {
@@ -232,9 +232,9 @@ function ExampleCustomIconToggleButton() {
   [first, closure_1] = noop.useState(false);
   const obj2 = { on: null, off: null };
   const obj = useToggleButtonProps;
-  obj2.on = { variant: "destructive", accessibilityLabel: "Mute", icon: _modDef8659 };
-  const obj3 = { variant: "destructive", accessibilityLabel: "Mute", icon: _modDef8659 };
-  obj2.off = { variant: "secondary", accessibilityLabel: "Mute", icon: _modDef8659 };
+  obj2.on = { variant: "destructive", accessibilityLabel: "Mute", icon: _modDef8660 };
+  const obj3 = { variant: "destructive", accessibilityLabel: "Mute", icon: _modDef8660 };
+  obj2.off = { variant: "secondary", accessibilityLabel: "Mute", icon: _modDef8660 };
   const toggleIconButtonProps = obj.useToggleIconButtonProps(obj2, first);
   const obj5 = {};
   const merged = Object.assign(toggleIconButtonProps);
@@ -247,7 +247,7 @@ function ExampleCustomIconToggleButton() {
 get_ActivityIndicator = fn(17);
 ({ View: hasOwnProperty, ScrollView: closure_6 } = get_ActivityIndicator);
 const ThemeTypes = fn(1071).ThemeTypes;
-const ClientThemesConstants = fn(1240);
+const ClientThemesConstants = fn(1241);
 ({ LIGHT_BACKGROUND_GRADIENT_PRESETS: closure_8, DARK_BACKGROUND_GRADIENT_PRESETS: closure_9 } = ClientThemesConstants);
 const jsxProd = fn(21);
 ({ jsx: closure_10, jsxs: closure_11, Fragment: closure_12 } = jsxProd);
@@ -256,7 +256,7 @@ let closure_14 = ["primary-overlay", "secondary-overlay"];
 let closure_15 = ["destructive", "active"];
 let closure_16 = ["expressive"];
 let closure_17 = ["experimental_premium-primary", "experimental_premium-secondary"];
-const createStyles = fn(5043);
+const createStyles = fn(5044);
 let obj2 = { container: { paddingHorizontal: nativeDefault.space.PX_16 }, buttonContainer: null, toggleIconButtonRow: null, overlayButtonContainer: null };
 let obj3 = { paddingHorizontal: nativeDefault.space.PX_16 };
 obj2.buttonContainer = { paddingHorizontal: nativeDefault.space.PX_16, paddingVertical: nativeDefault.space.PX_8 };

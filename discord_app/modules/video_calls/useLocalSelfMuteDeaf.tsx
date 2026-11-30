@@ -1,9 +1,9 @@
-// === Module 8651: useLocalSelfMuteDeaf ===
+// === Module 8652: useLocalSelfMuteDeaf ===
 
-// Module 8651 (useLocalSelfMuteDeaf)
+// Module 8652 (useLocalSelfMuteDeaf)
 import initialize from "initialize" /* 504 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
-import MediaEngineStore from "MediaEngineStore" /* 2132 */;
+import MediaEngineStore from "MediaEngineStore" /* 2133 */;
 
 require = fn;
 function getLocalSelfMuteDeaf() {

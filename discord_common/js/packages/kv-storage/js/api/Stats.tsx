@@ -1,7 +1,7 @@
-// === Module 4937: api/Stats ===
+// === Module 4938: api/Stats ===
 
-// Module 4937 (api/Stats)
-import Host2 from "Host" /* 4930 */;
+// Module 4938 (api/Stats)
+import Host2 from "Host" /* 4931 */;
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("../discord_common/js/packages/kv-storage/js/api/Stats.tsx");

@@ -1,8 +1,8 @@
 // === Module 10364: canUseStreamSetting ===
 
 // Module 10364 (canUseStreamSetting)
-import PremiumConstants from "PremiumConstants" /* 1389 */;
-import PremiumUtilsDefault from "PremiumUtils" /* 2174 */;
+import PremiumConstants from "PremiumConstants" /* 1390 */;
+import PremiumUtilsDefault from "PremiumUtils" /* 2175 */;
 import GuildBoostingUtils from "GuildBoostingUtils" /* 10365 */;
 import size from "module_2" /* 2 */;
 

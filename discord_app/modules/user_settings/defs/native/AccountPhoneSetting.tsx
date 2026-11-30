@@ -3,13 +3,13 @@
 // Module 16224 (AccountPhoneSetting)
 import initialize from "initialize" /* 504 */;
 import util from "util" /* 1112 */;
-import asyncRequireImpl from "asyncRequireImpl" /* 2120 */;
-import ModalActionCreatorsDefault from "ModalActionCreators" /* 6130 */;
-import PhoneActionCreators from "PhoneActionCreators" /* 7401 */;
-import UserStore from "UserStore" /* 1387 */;
+import asyncRequireImpl from "asyncRequireImpl" /* 2121 */;
+import ModalActionCreatorsDefault from "ModalActionCreators" /* 6131 */;
+import PhoneActionCreators from "PhoneActionCreators" /* 7402 */;
+import UserStore from "UserStore" /* 1388 */;
 
 require = fn;
-let closure_4 = fn(7399).PHONE_VERIFICATION_MODAL_KEY;
+let closure_4 = fn(7400).PHONE_VERIFICATION_MODAL_KEY;
 const SettingBuilders = fn(11972);
 const pressable = SettingBuilders.createPressable({
   useTitle() {
@@ -32,7 +32,7 @@ const pressable = SettingBuilders.createPressable({
     const obj2 = { allowDeletePhone: true, reason: null };
     const obj = ModalActionCreatorsDefault;
     obj2.reason = PhoneActionCreators.ChangePhoneReason.USER_SETTINGS_UPDATE;
-    obj.pushLazy(asyncRequireImpl(7398, dependencyMap.paths), obj2, closure_4);
+    obj.pushLazy(asyncRequireImpl(7399, dependencyMap.paths), obj2, closure_4);
   },
   withArrow: true
 });

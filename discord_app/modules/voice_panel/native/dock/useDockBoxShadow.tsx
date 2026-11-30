@@ -1,7 +1,7 @@
 // === Module 18237: useDockBoxShadow ===
 
 // Module 18237 (useDockBoxShadow)
-import ColorUtils from "ColorUtils" /* 5040 */;
+import ColorUtils from "ColorUtils" /* 5041 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;

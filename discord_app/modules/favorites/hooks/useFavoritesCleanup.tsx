@@ -4,7 +4,7 @@
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
-import FavoriteStore from "FavoriteStore" /* 4895 */;
+import FavoriteStore from "FavoriteStore" /* 4896 */;
 
 const require = globalThis.__r;
 

@@ -1,7 +1,7 @@
 // === Module 12366: GuildChatAbstractUI ===
 
 // Module 12366 (GuildChatAbstractUI)
-import assetHelpers from "assetHelpers" /* 7261 */;
+import assetHelpers from "assetHelpers" /* 7262 */;
 import _modDef12367 from "module_12367" /* 12367 */;
 import _modDef12368 from "module_12368" /* 12368 */;
 import _modDef12369 from "module_12369" /* 12369 */;

@@ -2,7 +2,7 @@
 
 // Module 14800 (ChevronLargeUpIcon)
 import nativeDefault from "native" /* 575 */;
-import BaseIconImage from "BaseIconImage" /* 5729 */;
+import BaseIconImage from "BaseIconImage" /* 5730 */;
 import _mod14801 from "module_14801" /* 14801 */;
 import noop from "module_19" /* 19 */;
 

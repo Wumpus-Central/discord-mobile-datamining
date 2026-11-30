@@ -1,21 +1,21 @@
 // === Module 10028: usePipVideoOrStream ===
 
 // Module 10028 (usePipVideoOrStream)
-import NavigationRouteUtils from "NavigationRouteUtils" /* 5219 */;
+import NavigationRouteUtils from "NavigationRouteUtils" /* 5220 */;
 import ChannelCallModalDefault from "ChannelCallModal" /* 10016 */;
-import EmbeddedActivitiesStore from "EmbeddedActivitiesStore" /* 4891 */;
-import ChannelRTCStore from "ChannelRTCStore" /* 6933 */;
+import EmbeddedActivitiesStore from "EmbeddedActivitiesStore" /* 4892 */;
+import ChannelRTCStore from "ChannelRTCStore" /* 6934 */;
 import VideoSpeakerStore from "VideoSpeakerStore" /* 10029 */;
-import ApplicationStreamingStore from "ApplicationStreamingStore" /* 6813 */;
+import ApplicationStreamingStore from "ApplicationStreamingStore" /* 6814 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
-import ChannelStore from "ChannelStore" /* 4892 */;
-import MediaEngineStore from "MediaEngineStore" /* 2132 */;
-import RTCConnectionStore from "RTCConnectionStore" /* 5851 */;
+import ChannelStore from "ChannelStore" /* 4893 */;
+import MediaEngineStore from "MediaEngineStore" /* 2133 */;
+import RTCConnectionStore from "RTCConnectionStore" /* 5852 */;
 
 const require = globalThis.__r;
 
 require = fn;
-const CallConstants = fn(5693);
+const CallConstants = fn(5694);
 ({ isStreamParticipant: closure_11, isUserParticipant: closure_12, ParticipantTypes: map1 } = CallConstants);
 const size = fn(2);
 const result = size.fileFinishedImporting("modules/video_calls/native/usePipVideoOrStream.tsx");

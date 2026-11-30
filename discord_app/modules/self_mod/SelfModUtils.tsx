@@ -1,7 +1,7 @@
 // === Module 8939: SelfModUtils ===
 
 // Module 8939 (SelfModUtils)
-import UserStore from "UserStore" /* 1387 */;
+import UserStore from "UserStore" /* 1388 */;
 
 const size = fn(2);
 const result = size.fileFinishedImporting("modules/self_mod/SelfModUtils.tsx");

@@ -2,10 +2,10 @@
 
 // Module 14480 (AvatarGrid)
 import nativeDefault from "native" /* 575 */;
-import native from "native" /* 1186 */;
+import native from "native" /* 1187 */;
 import noop from "module_19" /* 19 */;
-import AccessibilityStore from "AccessibilityStore" /* 5044 */;
-import PresenceStore from "PresenceStore" /* 6014 */;
+import AccessibilityStore from "AccessibilityStore" /* 5045 */;
+import PresenceStore from "PresenceStore" /* 6015 */;
 
 require = fn;
 function GridAvatar(user) {
@@ -39,12 +39,12 @@ function GridAvatar(user) {
     obj5 = { user, guildId };
     const merged1 = Object.assign(obj3);
   }
-  return closure_5(user(1186).Avatar, obj5);
+  return closure_5(user(1187).Avatar, obj5);
 }
 const View = fn(17).View;
 const jsxProd = fn(21);
 ({ jsx: hasOwnProperty, jsxs: closure_6 } = jsxProd);
-const createStyles = fn(5043);
+const createStyles = fn(5044);
 let obj2 = { avatarRow: { flexDirection: "row", alignItems: "center", justifyContent: "space-around" }, avatarStatusStyle: { backgroundColor: nativeDefault.colors.BACKGROUND_SURFACE_HIGH }, gridContainer: { width: 108, height: 108, justifyContent: "space-around", marginLeft: 28 } };
 let closure_7 = createStyles.createStyles(obj2);
 const size = fn(2);

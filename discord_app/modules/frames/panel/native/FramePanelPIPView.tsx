@@ -6,10 +6,10 @@ import FrameRenderTargetDefault from "FrameRenderTarget" /* 18638 */;
 import ActivityPanelPIPView from "ActivityPanelPIPView" /* 19428 */;
 import FramePanelStateContextDefault from "FramePanelStateContext" /* 19449 */;
 import noop from "module_19" /* 19 */;
-import FramesStore from "FramesStore" /* 6936 */;
+import FramesStore from "FramesStore" /* 6937 */;
 
 require = fn;
-const FramesConstants = fn(6937);
+const FramesConstants = fn(6938);
 ({ asLaunched: hasOwnProperty, FrameLayoutModes: closure_6, getPipOrientationLockStateForFrame: metroImportDefault } = FramesConstants);
 let closure_8 = fn(19279).DEFAULT_PORTRAIT_LETTERBOX_CONFIG;
 const jsx = fn(21).jsx;

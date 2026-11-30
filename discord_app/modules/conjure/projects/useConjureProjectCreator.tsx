@@ -2,13 +2,13 @@
 
 // Module 12389 (useConjureProjectCreator)
 import util from "util" /* 1112 */;
-import _modDef4245 from "module_4245" /* 4245 */;
-import UserUtils from "UserUtils" /* 5099 */;
+import _modDef4246 from "module_4246" /* 4246 */;
+import UserUtils from "UserUtils" /* 5100 */;
 import conjureMessageAuthors from "conjureMessageAuthors" /* 11563 */;
 import ListUtils from "ListUtils" /* 12390 */;
 import noop from "module_19" /* 19 */;
-import UserStore from "UserStore" /* 1387 */;
-import ConjureChatStore from "ConjureChatStore" /* 7659 */;
+import UserStore from "UserStore" /* 1388 */;
+import ConjureChatStore from "ConjureChatStore" /* 7660 */;
 
 require = fn;
 function useConjureProjectPeople(project) {
@@ -94,11 +94,11 @@ export default function useConjureProjectCreator(project) {
       if (0 === mapped.length) {
         intl = intl(1112).intl;
         obj2 = { creator: name };
-        let formatToPlainStringResult = intl.formatToPlainString(_modDef4245.t5RWBS, obj2);
+        let formatToPlainStringResult = intl.formatToPlainString(_modDef4246.t5RWBS, obj2);
       } else {
         const intl2 = intl(1112).intl;
         const obj4 = { creator: name, collaborators: intl(12390).getListSummaryLabel(mapped) };
-        formatToPlainStringResult = intl2.formatToPlainString(_modDef4245["b5uCe/"], obj4);
+        formatToPlainStringResult = intl2.formatToPlainString(_modDef4246["b5uCe/"], obj4);
         const intlResult = intl(12390);
       }
       obj.label = formatToPlainStringResult;
@@ -109,11 +109,11 @@ export function getConjureProjectCreatorLabel(creator, names) {
   if (0 === names.length) {
     const intl2 = util.intl;
     const obj3 = { creator };
-    let formatToPlainStringResult = intl2.formatToPlainString(_modDef4245.t5RWBS, obj3);
+    let formatToPlainStringResult = intl2.formatToPlainString(_modDef4246.t5RWBS, obj3);
   } else {
     const intl = util.intl;
     const obj = { creator, collaborators: ListUtils.getListSummaryLabel(names) };
-    formatToPlainStringResult = intl.formatToPlainString(_modDef4245["b5uCe/"], obj);
+    formatToPlainStringResult = intl.formatToPlainString(_modDef4246["b5uCe/"], obj);
   }
   return formatToPlainStringResult;
 }

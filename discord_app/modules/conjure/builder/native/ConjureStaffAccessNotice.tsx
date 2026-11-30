@@ -2,8 +2,8 @@
 
 // Module 18905 (ConjureStaffAccessNotice)
 import router_utils from "router_utils" /* 1098 */;
-import _modDef4245 from "module_4245" /* 4245 */;
-import LinkingDefault from "Linking" /* 5722 */;
+import _modDef4246 from "module_4246" /* 4246 */;
+import LinkingDefault from "Linking" /* 5723 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
@@ -20,8 +20,8 @@ export default function ConjureStaffAccessNotice() {
     let obj2 = { type: "info", role: "none", message: null };
     const intl = tmp(1112).intl;
     const obj3 = { channel: tmp(18906).CONJURE_STAFF_ACCESS_CHANNEL_NAME, onNavigate: tmp4 };
-    obj2.message = intl.format(_modDef4245["6anmu1"], obj3);
-    tmp5 = jsx(tmp(7941).InlineNotice, { type: "info", role: "none", message: null });
+    obj2.message = intl.format(_modDef4246["6anmu1"], obj3);
+    tmp5 = jsx(tmp(7942).InlineNotice, { type: "info", role: "none", message: null });
   }
   return tmp5;
 };

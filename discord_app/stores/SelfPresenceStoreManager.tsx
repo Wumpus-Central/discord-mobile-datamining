@@ -2,8 +2,8 @@
 
 // Module 19889 (SelfPresenceStoreManager)
 import DispatcherDefault from "Dispatcher" /* 572 */;
-import SelfPresenceStore from "SelfPresenceStore" /* 7654 */;
-import AutomaticLifecycleManager from "AutomaticLifecycleManager" /* 7475 */;
+import SelfPresenceStore from "SelfPresenceStore" /* 7655 */;
+import AutomaticLifecycleManager from "AutomaticLifecycleManager" /* 7476 */;
 
 function handleChange() {
   const obj = DispatcherDefault;

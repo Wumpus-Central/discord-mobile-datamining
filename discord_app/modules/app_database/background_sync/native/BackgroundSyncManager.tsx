@@ -3,8 +3,8 @@
 // Module 19691 (BackgroundSyncManager)
 import background_sync_BackgroundSync from "background_sync/BackgroundSync" /* 19692 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
-import UserStore from "UserStore" /* 1387 */;
-import AutomaticLifecycleManager from "AutomaticLifecycleManager" /* 7475 */;
+import UserStore from "UserStore" /* 1388 */;
+import AutomaticLifecycleManager from "AutomaticLifecycleManager" /* 7476 */;
 
 require = fn;
 class BackgroundSyncManager extends tmp2 {

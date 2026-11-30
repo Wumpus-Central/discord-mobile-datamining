@@ -3,17 +3,17 @@
 // Module 19102 (FriendsScreen)
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1112 */;
-import KeyboardManagerUtils from "KeyboardManagerUtils" /* 2019 */;
-import components_Button_Button from "components/Button/Button" /* 5641 */;
-import SendMessageIcon from "SendMessageIcon" /* 5741 */;
-import showUserProfileActionSheetDefault from "showUserProfileActionSheet" /* 6133 */;
-import TableRow from "TableRow" /* 6144 */;
+import KeyboardManagerUtils from "KeyboardManagerUtils" /* 2020 */;
+import components_Button_Button from "components/Button/Button" /* 5642 */;
+import SendMessageIcon from "SendMessageIcon" /* 5742 */;
+import showUserProfileActionSheetDefault from "showUserProfileActionSheet" /* 6134 */;
+import TableRow from "TableRow" /* 6145 */;
 import NoResultsDefault from "NoResults" /* 11547 */;
 import WumpusCouchSpotIllustration from "WumpusCouchSpotIllustration" /* 16717 */;
 import _modDef18306 from "module_18306" /* 18306 */;
 import noop from "module_19" /* 19 */;
-import GameRelationshipStore from "GameRelationshipStore" /* 8322 */;
-import RelationshipStore from "RelationshipStore" /* 4985 */;
+import GameRelationshipStore from "GameRelationshipStore" /* 8323 */;
+import RelationshipStore from "RelationshipStore" /* 4986 */;
 
 const require = globalThis.__r;
 
@@ -21,7 +21,7 @@ require = fn;
 const View = fn(17).View;
 const jsxProd = fn(21);
 ({ jsx: metroImportDefault, jsxs: closure_8 } = jsxProd);
-const createStyles = fn(5043);
+const createStyles = fn(5044);
 let obj2 = { container: { paddingTop: nativeDefault.space.PX_8, flex: 1 }, requestsButtonContainer: null, emptyContainer: null, buttonContainer: null };
 let obj3 = { paddingTop: nativeDefault.space.PX_8, flex: 1 };
 obj2.requestsButtonContainer = { marginHorizontal: nativeDefault.space.PX_16, borderRadius: nativeDefault.radii.lg, overflow: "hidden" };

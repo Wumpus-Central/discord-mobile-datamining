@@ -45,7 +45,7 @@ import GuildBadgeBee from "GuildBadgeBee" /* 15375 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
-const GuildTagBadgeKind = fn(8580).GuildTagBadgeKind;
+const GuildTagBadgeKind = fn(8581).GuildTagBadgeKind;
 const jsx = fn(21).jsx;
 const size = fn(2);
 const result = size.fileFinishedImporting("modules/guild_tag/native/badges/GuildBadge.tsx");

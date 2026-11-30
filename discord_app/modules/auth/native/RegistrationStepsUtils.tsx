@@ -1,9 +1,9 @@
 // === Module 17670: RegistrationStepsUtils ===
 
 // Module 17670 (RegistrationStepsUtils)
-import discord_common_AnalyticsUtils from "discord_common/AnalyticsUtils" /* 1264 */;
-import Link from "Link" /* 1502 */;
-import LoginDefault from "Login" /* 7305 */;
+import discord_common_AnalyticsUtils from "discord_common/AnalyticsUtils" /* 1265 */;
+import Link from "Link" /* 1503 */;
+import LoginDefault from "Login" /* 7306 */;
 import WelcomeDefault from "Welcome" /* 17673 */;
 import RegistrationUtils from "RegistrationUtils" /* 17680 */;
 import RegisterIdentity from "RegisterIdentity" /* 17681 */;
@@ -148,7 +148,7 @@ let closure_21 = async function _handleRegistrationSubmit(arg0) {
   }
   return value;
 };
-const usePromoEmailConsentStore = fn(6840).usePromoEmailConsentStore;
+const usePromoEmailConsentStore = fn(6841).usePromoEmailConsentStore;
 const RegistrationUIStore = fn(17671);
 ({ setRegistrationErrors: closure_6, setSubmitting: metroImportDefault, useRegistrationUIStore: closure_8, clearRegistrationErrorMessage: closure_9 } = RegistrationUIStore);
 const RegistrationConstants = fn(17672);
@@ -305,7 +305,7 @@ export function getAllAuthScreens() {
     headerTitle,
     render(arg0, arg1) {
       closure_0 = arg1;
-      return closure_15(closure_1(7404), {
+      return closure_15(closure_1(7405), {
         onClose() {
           return closure_0.pop();
         },

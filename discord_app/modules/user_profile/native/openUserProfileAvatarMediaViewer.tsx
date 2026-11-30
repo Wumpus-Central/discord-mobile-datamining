@@ -2,7 +2,7 @@
 
 // Module 9525 (openUserProfileAvatarMediaViewer)
 import openMediaModal from "openMediaModal" /* 8805 */;
-import AccessibilityStore from "AccessibilityStore" /* 5044 */;
+import AccessibilityStore from "AccessibilityStore" /* 5045 */;
 
 require = fn;
 const AVATAR_MAX_SIZE = fn(1071).AVATAR_MAX_SIZE;

@@ -1,6 +1,6 @@
-// === Module 1235: UserSettingsMigrationsByType ===
+// === Module 1236: UserSettingsMigrationsByType ===
 
-// Module 1235 (UserSettingsMigrationsByType)
+// Module 1236 (UserSettingsMigrationsByType)
 import UserSettingsConstants from "UserSettingsConstants" /* 1081 */;
 import size from "module_2" /* 2 */;
 

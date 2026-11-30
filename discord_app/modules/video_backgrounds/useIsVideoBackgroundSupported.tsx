@@ -2,8 +2,8 @@
 
 // Module 10395 (useIsVideoBackgroundSupported)
 import initialize from "initialize" /* 504 */;
-import isVideoBackgroundSupportedDefault from "isVideoBackgroundSupported" /* 6026 */;
-import MediaEngineStore from "MediaEngineStore" /* 2132 */;
+import isVideoBackgroundSupportedDefault from "isVideoBackgroundSupported" /* 6027 */;
+import MediaEngineStore from "MediaEngineStore" /* 2133 */;
 
 require = fn;
 const size = fn(2);

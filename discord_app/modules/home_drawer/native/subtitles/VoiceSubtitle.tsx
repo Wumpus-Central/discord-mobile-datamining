@@ -2,8 +2,8 @@
 
 // Module 18124 (VoiceSubtitle)
 import util from "util" /* 1112 */;
-import Text_Text from "Text/Text" /* 5634 */;
-import NicknameUtilsDefault from "NicknameUtils" /* 6807 */;
+import Text_Text from "Text/Text" /* 5635 */;
+import NicknameUtilsDefault from "NicknameUtils" /* 6808 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;

@@ -3,7 +3,7 @@
 // Module 16239 (AccountAgeGroupAssignedAdultSetting)
 import Constants from "Constants" /* 1071 */;
 import util from "util" /* 1112 */;
-import _modDef3499 from "module_3499" /* 3499 */;
+import _modDef3500 from "module_3500" /* 3500 */;
 import SettingsConstants from "SettingsConstants" /* 9556 */;
 import AgeGroupScreenRowProps from "AgeGroupScreenRowProps" /* 16240 */;
 import SettingBuilders from "SettingBuilders" /* 11972 */;
@@ -20,7 +20,7 @@ const route = SettingBuilders.createRoute({
   useTrailing() {
     const intl = util.intl;
     const intl2 = util.intl;
-    return "" + intl.string(util.t.XxRj7f) + " \u2022 " + intl2.string(_modDef3499.FTawSP);
+    return "" + intl.string(util.t.XxRj7f) + " \u2022 " + intl2.string(_modDef3500.FTawSP);
   },
   usePredicate: AgeGroupScreenRowProps.useShowAssignedAdultAgeGroupRow,
   screen: {

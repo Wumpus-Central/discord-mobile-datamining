@@ -34,7 +34,7 @@ const slider = SettingBuilders.createSlider({
     items = [index, onChange, tmp.fontScale];
     return onChange.useMemo(() => ({ value: index, minValue: 0, maxValue: FontScales.length - 1, step: 1, onChange, startIcon: jsx(CircleMinusIcon.CircleMinusIcon, {}), endIcon: jsx(CirclePlusIcon.CirclePlusIcon, {}), formatValue: formatFontScale, valueLabel: `${tmp * 100}%`, defaultValue: FontScales.indexOf(1) }), items);
   },
-  usePredicate: fn(1379).isAndroid
+  usePredicate: fn(1380).isAndroid
 });
 const size = fn(2);
 const result = size.fileFinishedImporting("modules/user_settings/defs/native/AndroidFontScaleSetting.tsx");

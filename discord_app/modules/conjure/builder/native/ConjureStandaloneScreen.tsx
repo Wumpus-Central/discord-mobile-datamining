@@ -3,11 +3,11 @@
 // Module 18459 (ConjureStandaloneScreen)
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1112 */;
-import _modDef4245 from "module_4245" /* 4245 */;
-import GuildIcon from "GuildIcon" /* 7052 */;
-import NavigatorHeader from "NavigatorHeader" /* 7191 */;
-import ConjureActivity from "ConjureActivity" /* 7576 */;
-import ConjureActionCreators from "ConjureActionCreators" /* 7667 */;
+import _modDef4246 from "module_4246" /* 4246 */;
+import GuildIcon from "GuildIcon" /* 7053 */;
+import NavigatorHeader from "NavigatorHeader" /* 7192 */;
+import ConjureActivity from "ConjureActivity" /* 7577 */;
+import ConjureActionCreators from "ConjureActionCreators" /* 7668 */;
 import PressableNavigatorBackIcon from "PressableNavigatorBackIcon" /* 9007 */;
 import ConjureChatSceneDefault from "ConjureChatScene" /* 18460 */;
 import conjureStandaloneScenes from "conjureStandaloneScenes" /* 18467 */;
@@ -16,10 +16,10 @@ import ConjureProjectListDefault from "ConjureProjectList" /* 18891 */;
 import ConjureDebugSceneDefault from "ConjureDebugScene" /* 18907 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
-import GuildMemberStore from "GuildMemberStore" /* 4955 */;
-import GuildStore from "GuildStore" /* 4914 */;
-import PermissionStore from "PermissionStore" /* 4975 */;
-import ConjureProjectStore from "ConjureProjectStore" /* 6934 */;
+import GuildMemberStore from "GuildMemberStore" /* 4956 */;
+import GuildStore from "GuildStore" /* 4915 */;
+import PermissionStore from "PermissionStore" /* 4976 */;
+import ConjureProjectStore from "ConjureProjectStore" /* 6935 */;
 
 const GuildIconDefault = GuildIcon;
 
@@ -29,12 +29,12 @@ function ServerProjectsHeader(guild) {
   if (null == guild) {
     const obj = { title: null };
     const intl = util.intl;
-    obj.title = intl.string(_modDef4245.uk6jhJ);
+    obj.title = intl.string(_modDef4246.uk6jhJ);
     let obj2 = obj;
   } else {
     obj2 = { title: guild.name, subtitle: null, icon: null };
     const intl2 = util.intl;
-    obj2.subtitle = intl2.string(_modDef4245.IF7qLs);
+    obj2.subtitle = intl2.string(_modDef4246.IF7qLs);
     const obj3 = { style: tmp.headerGuildIcon, children: null };
     const obj4 = { guild, size: GuildIcon.GuildIconSizes.XSMALL_20, selected: false };
     obj3.children = closure_1_11(GuildIconDefault, obj4);
@@ -99,7 +99,7 @@ const View = fn(17).View;
 const Permissions = fn(1071).Permissions;
 const jsxProd = fn(21);
 ({ jsx: closure_11, Fragment: closure_12, jsxs: map1 } = jsxProd);
-const createStyles = fn(5043);
+const createStyles = fn(5044);
 let obj2 = { headerGuildIcon: { flexShrink: 0, marginRight: nativeDefault.space.PX_8 } };
 let closure_14 = createStyles.createStyles(obj2);
 const size = fn(2);
@@ -229,7 +229,7 @@ export default function ConjureStandaloneScreen(guildId) {
     if (closure_5) {
       const obj2 = { title: null };
       const intl = util.intl;
-      obj2.title = intl.string(_modDef4245.uk6jhJ);
+      obj2.title = intl.string(_modDef4246.uk6jhJ);
       let tmpResult = closure_2_11(NavigatorHeader.NavigatorHeader, obj2);
     } else {
       const obj = { guild: stateFromStores };

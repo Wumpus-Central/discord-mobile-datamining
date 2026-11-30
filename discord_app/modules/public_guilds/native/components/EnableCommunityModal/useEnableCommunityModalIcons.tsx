@@ -1,7 +1,7 @@
 // === Module 20176: useEnableCommunityModalIcons ===
 
 // Module 20176 (useEnableCommunityModalIcons)
-import useThemeDefault from "useTheme" /* 5252 */;
+import useThemeDefault from "useTheme" /* 5253 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
 
@@ -46,7 +46,7 @@ Object.defineProperty(prototype, "finishingTouches", {
 });
 Object.defineProperty(prototype, "close", {
   get: function close() {
-    return require("module_7752");
+    return require("module_7753");
   },
   set: undefined
 });

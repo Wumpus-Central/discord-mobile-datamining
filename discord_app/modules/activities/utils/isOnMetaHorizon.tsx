@@ -1,8 +1,8 @@
 // === Module 14924: isOnMetaHorizon ===
 
 // Module 14924 (isOnMetaHorizon)
-import Constants from "Constants" /* 2145 */;
-import ActivityGamePlatforms from "ActivityGamePlatforms" /* 7768 */;
+import Constants from "Constants" /* 2146 */;
+import ActivityGamePlatforms from "ActivityGamePlatforms" /* 7769 */;
 import size from "module_2" /* 2 */;
 
 let closure_2 = Constants.META_PRESENCE_APPLICATION_ID;

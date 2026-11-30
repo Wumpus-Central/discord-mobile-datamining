@@ -4,18 +4,18 @@
 import initialize from "initialize" /* 504 */;
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1112 */;
-import GuildRecordUtils from "GuildRecordUtils" /* 4906 */;
-import ColorUtils from "ColorUtils" /* 5040 */;
-import Text_Text from "Text/Text" /* 5634 */;
-import GuildIconDefault from "GuildIcon" /* 7052 */;
+import GuildRecordUtils from "GuildRecordUtils" /* 4907 */;
+import ColorUtils from "ColorUtils" /* 5041 */;
+import Text_Text from "Text/Text" /* 5635 */;
+import GuildIconDefault from "GuildIcon" /* 7053 */;
 import noop from "module_19" /* 19 */;
-import AccessibilityStore from "AccessibilityStore" /* 5044 */;
+import AccessibilityStore from "AccessibilityStore" /* 5045 */;
 
 require = fn;
 const View = fn(17).View;
 const jsxProd = fn(21);
 ({ jsx: hasOwnProperty, jsxs: closure_6 } = jsxProd);
-const createStyles = fn(5043);
+const createStyles = fn(5044);
 let obj2 = { container: { alignSelf: "stretch", marginHorizontal: 16, marginBottom: 16 }, borderColor: { color: nativeDefault.colors.MOBILE_TEXT_HEADING_PRIMARY }, title: { lineHeight: 16, marginBottom: 8 }, itemContainer: null, guildInfo: null, guildName: null, guildIcon: null };
 let obj3 = { color: nativeDefault.colors.MOBILE_TEXT_HEADING_PRIMARY };
 obj2.itemContainer = { minHeight: 40, borderRadius: nativeDefault.radii.sm, borderWidth: 1, padding: 8 };

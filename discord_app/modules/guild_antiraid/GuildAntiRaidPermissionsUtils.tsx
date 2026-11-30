@@ -1,7 +1,7 @@
 // === Module 10632: GuildAntiRaidPermissionsUtils ===
 
 // Module 10632 (GuildAntiRaidPermissionsUtils)
-import PermissionStore from "PermissionStore" /* 4975 */;
+import PermissionStore from "PermissionStore" /* 4976 */;
 import GuildIncidentsStore from "GuildIncidentsStore" /* 10597 */;
 
 const require = globalThis.__r;

@@ -1,15 +1,15 @@
 // === Module 16824: QuestDockPlayableBody ===
 
 // Module 16824 (QuestDockPlayableBody)
-import QuestTypes from "QuestTypes" /* 6874 */;
-import AdCreativeType from "AdCreativeType" /* 6878 */;
-import AnalyticsTypes from "AnalyticsTypes" /* 8393 */;
+import QuestTypes from "QuestTypes" /* 6875 */;
+import AdCreativeType from "AdCreativeType" /* 6879 */;
+import AnalyticsTypes from "AnalyticsTypes" /* 8394 */;
 import QuestPlatformUtils from "QuestPlatformUtils" /* 9932 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
-const QuestDockMode = fn(6871).QuestDockMode;
+const QuestDockMode = fn(6872).QuestDockMode;
 const jsx = fn(21).jsx;
 const size = fn(2);
 let result = size.fileFinishedImporting("modules/quests/native/QuestDock/QuestDockPlayableBody.tsx");
@@ -31,7 +31,7 @@ export default noop.memo(function QuestDockPlayableBody() {
     closure_3 = tmp3;
     closure_4 = tmp19;
     const tmp25 = getQuestImpressionId();
-    recordPlayableLaunchResult(9859).captureAdUserAction({ type: recordPlayableLaunchResult(9863).AdUserActionType.CLICK_INTERNAL, adCreativeType: recordPlayableLaunchResult(6878).AdCreativeType.PLAYABLE, adCreativeId: questDockPlayable.id, questContentCTA: recordPlayableLaunchResult(8393).QuestContentCTA.LAUNCH_MOBILE_ACTIVITY, surfaceId: recordPlayableLaunchResult(6874).QuestContent.QUEST_BAR_MOBILE, sourceQuestContent: recordPlayableLaunchResult(6874).QuestContent.QUEST_BAR_MOBILE, impressionId: tmp25 });
+    recordPlayableLaunchResult(9859).captureAdUserAction({ type: recordPlayableLaunchResult(9863).AdUserActionType.CLICK_INTERNAL, adCreativeType: recordPlayableLaunchResult(6879).AdCreativeType.PLAYABLE, adCreativeId: questDockPlayable.id, questContentCTA: recordPlayableLaunchResult(8394).QuestContentCTA.LAUNCH_MOBILE_ACTIVITY, surfaceId: recordPlayableLaunchResult(6875).QuestContent.QUEST_BAR_MOBILE, sourceQuestContent: recordPlayableLaunchResult(6875).QuestContent.QUEST_BAR_MOBILE, impressionId: tmp25 });
     recordPlayableLaunchResult = recordPlayableLaunchResult(16825).recordPlayableLaunch(questDockPlayable, tmp25);
     closure_132_0 = recordPlayableLaunchResult;
     constants = 1;

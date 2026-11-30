@@ -2,9 +2,9 @@
 
 // Module 14095 (ChannelHeader)
 import ComponentDispatchUtils from "ComponentDispatchUtils" /* 1107 */;
-import PlatformUtils from "PlatformUtils" /* 1379 */;
-import RootNavigationRef from "RootNavigationRef" /* 5220 */;
-import ChatInputUtils from "ChatInputUtils" /* 5228 */;
+import PlatformUtils from "PlatformUtils" /* 1380 */;
+import RootNavigationRef from "RootNavigationRef" /* 5221 */;
+import ChatInputUtils from "ChatInputUtils" /* 5229 */;
 import SwipeToMemberListUtils from "SwipeToMemberListUtils" /* 11970 */;
 import GuildRoleSubscriptionsChannelHeaderDefault from "GuildRoleSubscriptionsChannelHeader" /* 14096 */;
 import HomeChannelHeaderDefault from "HomeChannelHeader" /* 14097 */;
@@ -12,11 +12,11 @@ import PrivateChannelHeaderDefault from "PrivateChannelHeader" /* 14098 */;
 import ForumChannelHeaderDefault from "ForumChannelHeader" /* 14103 */;
 import GuildChannelHeaderDefault from "GuildChannelHeader" /* 14104 */;
 import noop from "module_19" /* 19 */;
-import ChannelStore from "ChannelStore" /* 4892 */;
+import ChannelStore from "ChannelStore" /* 4893 */;
 
 require = fn;
 const ComponentActions = fn(1071).ComponentActions;
-const StaticChannelRoute = fn(4899).StaticChannelRoute;
+const StaticChannelRoute = fn(4900).StaticChannelRoute;
 const jsx = fn(21).jsx;
 const size = fn(2);
 const result = size.fileFinishedImporting("modules/main_tabs_v2/native/channel/header/ChannelHeader.tsx");
@@ -38,7 +38,7 @@ export default function ChannelHeader(channelId) {
   items = [ChannelStore];
   const stateFromStores = channelId(563).useStateFromStores(items, () => ChannelStore.getChannel(channelId));
   const obj = channelId(563);
-  const isChannelContentGated = channelId(6833).useIsChannelContentGated(stateFromStores);
+  const isChannelContentGated = channelId(6834).useIsChannelContentGated(stateFromStores);
   let tmp4 = !isChannelContentGated;
   if (!isChannelContentGated) {
     tmp4 = pressable;

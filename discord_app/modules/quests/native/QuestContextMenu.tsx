@@ -2,16 +2,16 @@
 
 // Module 16758 (QuestContextMenu)
 import util from "util" /* 1112 */;
-import PlatformUtils from "PlatformUtils" /* 1379 */;
-import AccessibilityAnnouncer2 from "AccessibilityAnnouncer" /* 5052 */;
-import CopyIcon from "CopyIcon" /* 5743 */;
-import parseURLDefault from "parseURL" /* 5758 */;
-import QuestTypes from "QuestTypes" /* 6874 */;
-import AdCreativeType from "AdCreativeType" /* 6878 */;
-import CheckmarkLargeIcon2 from "CheckmarkLargeIcon" /* 7186 */;
-import _modDef7746 from "module_7746" /* 7746 */;
-import IconButton from "IconButton" /* 7944 */;
-import AnalyticsTypes from "AnalyticsTypes" /* 8393 */;
+import PlatformUtils from "PlatformUtils" /* 1380 */;
+import AccessibilityAnnouncer2 from "AccessibilityAnnouncer" /* 5053 */;
+import CopyIcon from "CopyIcon" /* 5744 */;
+import parseURLDefault from "parseURL" /* 5759 */;
+import QuestTypes from "QuestTypes" /* 6875 */;
+import AdCreativeType from "AdCreativeType" /* 6879 */;
+import CheckmarkLargeIcon2 from "CheckmarkLargeIcon" /* 7187 */;
+import _modDef7747 from "module_7747" /* 7747 */;
+import IconButton from "IconButton" /* 7945 */;
+import AnalyticsTypes from "AnalyticsTypes" /* 8394 */;
 import captureAdUserAction from "captureAdUserAction" /* 9859 */;
 import captureAdUserActionTypes from "captureAdUserActionTypes" /* 9863 */;
 import QuestUtils from "QuestUtils" /* 9891 */;
@@ -23,13 +23,13 @@ import _modDef16684 from "module_16684" /* 16684 */;
 import QuestDisclosureModalActionCreatorsDefault from "QuestDisclosureModalActionCreators" /* 16714 */;
 import _objectWithoutProperties from "_objectWithoutProperties" /* 109 */;
 import noop from "module_19" /* 19 */;
-import QuestStore from "QuestStore" /* 8375 */;
+import QuestStore from "QuestStore" /* 8376 */;
 
 require = fn;
 function renderDefaultButton(ref) {
   const obj = { ref: ref.ref };
   const merged = Object.assign(_objectWithoutProperties(ref, closure_3));
-  obj.icon = _modDef7746;
+  obj.icon = _modDef7747;
   obj.variant = "secondary";
   const intl = util.intl;
   obj.accessibilityLabel = intl.string(util.t.CAgr1w);

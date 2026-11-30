@@ -1,8 +1,8 @@
 // === Module 9779: EmojiPickerCategoryIcon ===
 
 // Module 9779 (EmojiPickerCategoryIcon)
-import ClockIcon from "ClockIcon" /* 5752 */;
-import GameControllerIcon from "GameControllerIcon" /* 7756 */;
+import ClockIcon from "ClockIcon" /* 5753 */;
+import GameControllerIcon from "GameControllerIcon" /* 7757 */;
 import TrophyIcon from "TrophyIcon" /* 8800 */;
 import NitroWheelIcon from "NitroWheelIcon" /* 9638 */;
 import ReactionIcon from "ReactionIcon" /* 9705 */;
@@ -17,7 +17,7 @@ import FlagIcon from "FlagIcon" /* 9792 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
-const EmojiCategories = fn(6886).EmojiCategories;
+const EmojiCategories = fn(6887).EmojiCategories;
 const jsx = fn(21).jsx;
 const size = fn(2);
 const result = size.fileFinishedImporting("modules/emoji_picker/native/components/categories/EmojiPickerCategoryIcon.tsx");

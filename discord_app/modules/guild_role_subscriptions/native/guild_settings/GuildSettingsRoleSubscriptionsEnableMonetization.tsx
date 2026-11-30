@@ -4,7 +4,7 @@
 import UnavailableNoticeDefault from "UnavailableNotice" /* 18408 */;
 import PlaceholderDefault from "Placeholder" /* 20212 */;
 import noop from "module_19" /* 19 */;
-import GuildStore from "GuildStore" /* 4914 */;
+import GuildStore from "GuildStore" /* 4915 */;
 
 const require = fn;
 const jsx = fn(21).jsx;

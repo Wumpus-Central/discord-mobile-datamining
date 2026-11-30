@@ -2,7 +2,7 @@
 
 // Module 15929 (subscriptions)
 import applyDefault from "apply" /* 12 */;
-import RPCErrorDefault from "RPCError" /* 7644 */;
+import RPCErrorDefault from "RPCError" /* 7645 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 
 const require = fn;

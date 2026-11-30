@@ -7,7 +7,7 @@ import NavigationTTIRegionHierarchy from "NavigationTTIRegionHierarchy" /* 18405
 import NavigationTTIRegionDebugOverlay from "NavigationTTIRegionDebugOverlay" /* 18406 */;
 import _objectWithoutProperties from "_objectWithoutProperties" /* 109 */;
 import noop from "module_19" /* 19 */;
-import DevSettingsStore from "DevSettingsStore" /* 5637 */;
+import DevSettingsStore from "DevSettingsStore" /* 5638 */;
 
 require = fn;
 function NavTTISurfaceView(onLayout) {

@@ -2,12 +2,12 @@
 
 // Module 13220 (VoiceMessageButton)
 import ComponentDispatchUtils from "ComponentDispatchUtils" /* 1107 */;
-import useWindowDimensionsDefault from "useWindowDimensions" /* 1495 */;
-import _mod1707 from "module_1707" /* 1707 */;
-import RootNavigationRef from "RootNavigationRef" /* 5220 */;
-import LegacyBaseButton from "LegacyBaseButton" /* 5303 */;
-import isChannelFocused from "isChannelFocused" /* 6963 */;
-import useAccessibilityPressDefault from "useAccessibilityPress" /* 8565 */;
+import useWindowDimensionsDefault from "useWindowDimensions" /* 1496 */;
+import _mod1708 from "module_1708" /* 1708 */;
+import RootNavigationRef from "RootNavigationRef" /* 5221 */;
+import LegacyBaseButton from "LegacyBaseButton" /* 5304 */;
+import isChannelFocused from "isChannelFocused" /* 6964 */;
+import useAccessibilityPressDefault from "useAccessibilityPress" /* 8566 */;
 import useChatWidthDefault from "useChatWidth" /* 11992 */;
 import ChatInputActionButtonDefault from "ChatInputActionButton" /* 13201 */;
 import VoiceMessageUtils from "VoiceMessageUtils" /* 13221 */;
@@ -15,10 +15,10 @@ import useVoiceMessageTooltipDefault from "useVoiceMessageTooltip" /* 13223 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
-import ActionSheetStore from "ActionSheetStore" /* 5258 */;
-import PendingReplyStore from "PendingReplyStore" /* 8343 */;
-import ChannelStore from "ChannelStore" /* 4892 */;
-import DraftStore from "DraftStore" /* 8117 */;
+import ActionSheetStore from "ActionSheetStore" /* 5259 */;
+import PendingReplyStore from "PendingReplyStore" /* 8344 */;
+import ChannelStore from "ChannelStore" /* 4893 */;
+import DraftStore from "DraftStore" /* 8118 */;
 
 const require = globalThis.__r;
 
@@ -35,8 +35,8 @@ const VoiceMessageConstants = fn(12968);
 ({ VoiceMessageAnimationState: closure_18, VOICE_RECORDING_MIN_DURATION_MILLIS: closure_19 } = VoiceMessageConstants);
 const Constants = fn(1071);
 ({ ComponentActions: closure_20, ComponentActionsKeyed: closure_21, MessageFlags: closure_22 } = Constants);
-const MessageSendLocation = fn(5048).MessageSendLocation;
-const NativePermissionTypes = fn(7872).NativePermissionTypes;
+const MessageSendLocation = fn(5049).MessageSendLocation;
+const NativePermissionTypes = fn(7873).NativePermissionTypes;
 const jsx = fn(21).jsx;
 let closure_27 = { code: "(function VoiceMessageButtonTsx1(newValue){let[voiceMessageAnimationState,scheduleOnRN,triggerHapticGuarded]=this.__closure;if(voiceMessageAnimationState.get()[1]===newValue)return;const prevValue=voiceMessageAnimationState.get()[1];voiceMessageAnimationState.set([prevValue,newValue]);scheduleOnRN(triggerHapticGuarded);})" };
 let closure_28 = { code: "(function VoiceMessageButtonTsx2(e){let[isGestureActiveValue,scheduleOnRN,setIsUsingHoldGesture,voiceMessageAnimationState,VoiceMessageAnimationState,startRecording]=this.__closure;if(e.numberOfTouches>1)return;if(isGestureActiveValue.get())return;scheduleOnRN(setIsUsingHoldGesture,true);voiceMessageAnimationState.set([VoiceMessageAnimationState.SENDING,VoiceMessageAnimationState.SENDING]);scheduleOnRN(startRecording);})" };
@@ -57,11 +57,11 @@ export default noop.memo(function VoiceMessageButton(disabled) {
   const isMobileRTCV2Enabled = require("MobileRTCV2Experiment").useIsMobileRTCV2Enabled("VoiceMessageButton");
   const tmp4 = closure_15((voiceMessageAnimationState) => voiceMessageAnimationState.voiceMessageAnimationState);
   let obj = require("MobileRTCV2Experiment");
-  const sharedValue = require("module_1654").useSharedValue(0);
+  const sharedValue = require("module_1655").useSharedValue(0);
   const ref = noop.useRef(false);
   _require = ref;
-  let obj2 = require("module_1654");
-  const sharedValue1 = require("module_1654").useSharedValue(false);
+  let obj2 = require("module_1655");
+  const sharedValue1 = require("module_1655").useSharedValue(false);
   items = [ref, sharedValue1];
   let items1 = [
     ref,
@@ -96,12 +96,12 @@ export default noop.memo(function VoiceMessageButton(disabled) {
     const result2 = c0(13221).emitVoiceMessageRecorded(c0(12541).VoiceMessageRecordingResult.SENT, data.durationSecs, startTimeMillis);
     const channel2 = channel.getChannel(closure_1);
     if (null != channel2) {
-      const cloudUpload = new c0(8125).CloudUpload({ uri: data.filename, originalUri: data.filename, mimeType: "audio/ogg", filename: "voice-message.ogg", platform: c0(8127).UploadPlatform.REACT_NATIVE, durationSecs: data.durationSecs, waveform: data.waveform }, channel2.id);
+      const cloudUpload = new c0(8126).CloudUpload({ uri: data.filename, originalUri: data.filename, mimeType: "audio/ogg", filename: "voice-message.ogg", platform: c0(8128).UploadPlatform.REACT_NATIVE, durationSecs: data.durationSecs, waveform: data.waveform }, channel2.id);
       items = [cloudUpload];
       closure_129_6 = items;
       const pendingReply2 = pendingReply.getPendingReply(closure_1);
-      const sendMessageOptionsForReply = tmp2(8245).getSendMessageOptionsForReply(pendingReply2);
-      { uri: data.filename, originalUri: data.filename, mimeType: "audio/ogg", filename: "voice-message.ogg", platform: c0(8127).UploadPlatform.REACT_NATIVE, durationSecs: data.durationSecs, waveform: data.waveform };
+      const sendMessageOptionsForReply = tmp2(8246).getSendMessageOptionsForReply(pendingReply2);
+      { uri: data.filename, originalUri: data.filename, mimeType: "audio/ogg", filename: "voice-message.ogg", platform: c0(8128).UploadPlatform.REACT_NATIVE, durationSecs: data.durationSecs, waveform: data.waveform };
       const id = channel2.id;
       const obj17 = { flags: constants3.IS_VOICE_MESSAGE, location: constants4.VOICE_MESSAGE, attachmentsToUpload: closure_129_6, scheduledTimestamp: null, onAttachmentUploadError: null };
       const scheduledMessage = callback.getScheduledMessage(closure_1);
@@ -115,11 +115,11 @@ export default noop.memo(function VoiceMessageButton(disabled) {
         const result = obj.handleUploadMessageAttachmentsErrors({ file, guildId: guildId.getGuildId(), analyticsLocations: [], code, reason });
       };
       const merged = Object.assign(sendMessageOptionsForReply);
-      tmp2(8245).sendMessage(id, { content: "", tts: false, invalidEmojis: [], validNonShortcutEmojis: [] }, undefined, obj17);
-      tmp2(8245);
+      tmp2(8246).sendMessage(id, { content: "", tts: false, invalidEmojis: [], validNonShortcutEmojis: [] }, undefined, obj17);
+      tmp2(8246);
       c0(12224).deletePendingReply(closure_1);
       c0(12224);
-      tmp2(8245);
+      tmp2(8246);
     }
     yield "JSON";
     closure_1 = tmp2;
@@ -204,7 +204,7 @@ export default noop.memo(function VoiceMessageButton(disabled) {
       }
     };
   }, items4);
-  let obj4 = require("module_1654");
+  let obj4 = require("module_1655");
   const tmp14 = sharedValue;
   let items5 = [first, tmp8[2], channelId];
   const isModalOpen = require("NavigationRouteUtils").useIsModalOpen();
@@ -435,7 +435,7 @@ export default noop.memo(function VoiceMessageButton(disabled) {
       }
     }
   }), items7);
-  const items8 = [closure_27, tmp4, require("module_1707").scheduleOnRN, triggerHapticGuarded];
+  const items8 = [closure_27, tmp4, require("module_1708").scheduleOnRN, triggerHapticGuarded];
   _require = undefined;
   importDefault = undefined;
   dependencyMap = undefined;
@@ -475,7 +475,7 @@ export default noop.memo(function VoiceMessageButton(disabled) {
         items = [, ];
         ({ LOCKING: arr[0], LOCKED: arr[1] } = constants);
         const result = _undefined3.set(items);
-        _mod1707.scheduleOnRN(triggerHapticGuarded);
+        _mod1708.scheduleOnRN(triggerHapticGuarded);
       } else {
         VoiceMessageUtils.endAudioRecording();
       }
@@ -599,7 +599,7 @@ export default noop.memo(function VoiceMessageButton(disabled) {
     const Gesture = LegacyBaseButton.Gesture;
     const PanResult = Gesture.Pan();
     const enabledResult = Gesture.Pan().enabled(!c0);
-    items = [closure_28, closure_5, _mod1707.scheduleOnRN, application_id, c2, constants, callback1];
+    items = [closure_28, closure_5, _mod1708.scheduleOnRN, application_id, c2, constants, callback1];
     c0 = undefined;
     c1 = undefined;
     c2 = undefined;
@@ -673,7 +673,7 @@ export default noop.memo(function VoiceMessageButton(disabled) {
     VoiceMessageButtonTsx3.__workletHash = 8623483491566;
     VoiceMessageButtonTsx3.__initData = tmp12;
     const onTouchesDownResult = Gesture.Pan().enabled(!c0).minDistance(0).onTouchesDown(VoiceMessageButtonTsx2);
-    const items4 = [closure_30, _mod1707.scheduleOnRN, callback3];
+    const items4 = [closure_30, _mod1708.scheduleOnRN, callback3];
     c0 = undefined;
     c1 = undefined;
     [tmp18, tmp19, tmp20] = items4;

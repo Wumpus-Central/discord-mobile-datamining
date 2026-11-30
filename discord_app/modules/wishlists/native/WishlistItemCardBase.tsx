@@ -3,12 +3,12 @@
 // Module 11168 (WishlistItemCardBase)
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1112 */;
-import GlobalUtils from "GlobalUtils" /* 1255 */;
-import native from "native" /* 5104 */;
-import useToken from "useToken" /* 5607 */;
-import ToastActionCreatorsDefault from "ToastActionCreators" /* 5725 */;
-import LockIcon from "LockIcon" /* 7161 */;
-import CheckmarkLargeBoldIcon from "CheckmarkLargeBoldIcon" /* 8709 */;
+import GlobalUtils from "GlobalUtils" /* 1256 */;
+import native from "native" /* 5105 */;
+import useToken from "useToken" /* 5608 */;
+import ToastActionCreatorsDefault from "ToastActionCreators" /* 5726 */;
+import LockIcon from "LockIcon" /* 7162 */;
+import CheckmarkLargeBoldIcon from "CheckmarkLargeBoldIcon" /* 8710 */;
 import IndicatorDot from "IndicatorDot" /* 9457 */;
 import useUserProfileColors from "useUserProfileColors" /* 9490 */;
 import useWishlistHooks from "useWishlistHooks" /* 11117 */;
@@ -36,7 +36,7 @@ get_ActivityIndicator = fn(17);
 const jsxProd = fn(21);
 ({ jsx: hasOwnProperty, Fragment: closure_6, jsxs: metroImportDefault } = jsxProd);
 const rect = { position: "absolute", top: nativeDefault.space.PX_8, right: nativeDefault.space.PX_8 };
-const createStyles = fn(5043);
+const createStyles = fn(5044);
 let obj = { card: { borderWidth: 1, borderRadius: nativeDefault.radii.lg, borderColor: nativeDefault.colors.BORDER_MUTED, justifyContent: "center", alignItems: "center", overflow: "hidden" }, overlayContainer: null, previewWrap: null, dimmedPreview: null, sourceIcon: null, newContentDot: null, lockBadge: null };
 let obj4 = {};
 const merged = Object.assign(StyleSheet.absoluteFillObject);

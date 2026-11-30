@@ -2,7 +2,7 @@
 
 // Module 18929 (ListNumberedIcon)
 import nativeDefault from "native" /* 575 */;
-import BaseIconImage from "BaseIconImage" /* 5729 */;
+import BaseIconImage from "BaseIconImage" /* 5730 */;
 import _mod18930 from "module_18930" /* 18930 */;
 import noop from "module_19" /* 19 */;
 

@@ -4,22 +4,22 @@
 import nativeDefault from "native" /* 575 */;
 import router_utils from "router_utils" /* 1098 */;
 import ComponentDispatchUtils from "ComponentDispatchUtils" /* 1107 */;
-import SentryUtilsDefault from "SentryUtils" /* 1242 */;
-import SentryInitUtils from "SentryInitUtils" /* 1243 */;
-import GlobalUtils from "GlobalUtils" /* 1255 */;
-import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1256 */;
-import AppEntryKeyContext from "AppEntryKeyContext" /* 1498 */;
-import Link from "Link" /* 1502 */;
-import ManaContext from "ManaContext" /* 5160 */;
-import NavigationRouteUtils from "NavigationRouteUtils" /* 5219 */;
-import RootNavigationRef from "RootNavigationRef" /* 5220 */;
-import getInitialNavigationStateDefault from "getInitialNavigationState" /* 5221 */;
-import Portal from "Portal" /* 5235 */;
-import useThemeDefault from "useTheme" /* 5252 */;
-import BackPressTracking from "BackPressTracking" /* 6113 */;
-import ModalDispatchQueueDefault from "ModalDispatchQueue" /* 6132 */;
-import getChannelDetailsFromRouteDefault from "getChannelDetailsFromRoute" /* 6966 */;
-import useNavigationTheme from "useNavigationTheme" /* 7397 */;
+import SentryUtilsDefault from "SentryUtils" /* 1243 */;
+import SentryInitUtils from "SentryInitUtils" /* 1244 */;
+import GlobalUtils from "GlobalUtils" /* 1256 */;
+import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1257 */;
+import AppEntryKeyContext from "AppEntryKeyContext" /* 1499 */;
+import Link from "Link" /* 1503 */;
+import ManaContext from "ManaContext" /* 5161 */;
+import NavigationRouteUtils from "NavigationRouteUtils" /* 5220 */;
+import RootNavigationRef from "RootNavigationRef" /* 5221 */;
+import getInitialNavigationStateDefault from "getInitialNavigationState" /* 5222 */;
+import Portal from "Portal" /* 5236 */;
+import useThemeDefault from "useTheme" /* 5253 */;
+import BackPressTracking from "BackPressTracking" /* 6114 */;
+import ModalDispatchQueueDefault from "ModalDispatchQueue" /* 6133 */;
+import getChannelDetailsFromRouteDefault from "getChannelDetailsFromRoute" /* 6967 */;
+import useNavigationTheme from "useNavigationTheme" /* 7398 */;
 import useIsScreenLandscape from "useIsScreenLandscape" /* 10044 */;
 import WebViewContext from "WebViewContext" /* 10233 */;
 import StartupProfiler from "StartupProfiler" /* 12013 */;
@@ -37,9 +37,9 @@ import SafeAreaProvider from "SafeAreaProvider" /* 16029 */;
 import DevToolsLazyDefault from "DevToolsLazy" /* 16030 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
-import ChannelStore from "ChannelStore" /* 4892 */;
-import SelectedChannelStore from "SelectedChannelStore" /* 4946 */;
-import SelectedGuildStore from "SelectedGuildStore" /* 5076 */;
+import ChannelStore from "ChannelStore" /* 4893 */;
+import SelectedChannelStore from "SelectedChannelStore" /* 4947 */;
+import SelectedGuildStore from "SelectedGuildStore" /* 5077 */;
 
 const StartupProfilerDefault = StartupProfiler;
 
@@ -183,26 +183,26 @@ function AppNavigationContainerOrEmpty(arg0) {
   }
 }
 const NativeModules = fn(17).NativeModules;
-let closure_7 = fn(6964).handleHistoryStoreNavigationChange;
+let closure_7 = fn(6965).handleHistoryStoreNavigationChange;
 const Constants = fn(1071);
 ({ AnalyticEvents: closure_11, ComponentActions: closure_12, Routes: map1 } = Constants);
-const isStaticChannelRoute = fn(4899).isStaticChannelRoute;
+const isStaticChannelRoute = fn(4900).isStaticChannelRoute;
 const jsxProd = fn(21);
 ({ jsx: closure_15, jsxs: closure_16 } = jsxProd);
-const createStyles = fn(5043);
+const createStyles = fn(5044);
 let obj2 = { flex: { flex: 1 }, rootBackgroundColor: { backgroundColor: nativeDefault.colors.ANDROID_NAVIGATION_BAR_BACKGROUND } };
 let closure_17 = createStyles.createStyles(obj2);
-const module_1654 = fn(1654);
+const module_1655 = fn(1655);
 let obj3 = { backgroundColor: nativeDefault.colors.ANDROID_NAVIGATION_BAR_BACKGROUND };
-let result = module_1654.configureReanimatedLogger({ level: fn(1654).ReanimatedLogLevel.error, strict: false });
+let result = module_1655.configureReanimatedLogger({ level: fn(1655).ReanimatedLogLevel.error, strict: false });
 try {
-  fn(6054).enableFreeze();
-  let obj6 = fn(6054);
+  fn(6055).enableFreeze();
+  let obj6 = fn(6055);
   let obj8 = { useTrackNavigatorScreenImpression: fn(16011).useTrackNavigatorScreenImpression };
-  fn(7392).setDesignConfig(obj8);
+  fn(7393).setDesignConfig(obj8);
   let c23 = false;
   let closure_24 = { code: "(function AppContainerTsx1(){let[RNScreensTurboModule]=this.__closure;global.RNScreensTurboModule=RNScreensTurboModule;})" };
-  let obj7 = fn(7392);
+  let obj7 = fn(7393);
   const result1 = SentryUtilsDefault.profiledRootComponent(function AppContainer(children) {
     children = children.children;
     const appEntryKey = children.appEntryKey;
@@ -222,13 +222,13 @@ try {
         AppContainerTsx1.__closure = items1;
         AppContainerTsx1.__workletHash = 16271393189451;
         AppContainerTsx1.__initData = tmp6;
-        appEntryKey(1707).scheduleOnUI(AppContainerTsx1);
+        appEntryKey(1708).scheduleOnUI(AppContainerTsx1);
         c23 = true;
-        const obj = appEntryKey(1707);
+        const obj = appEntryKey(1708);
       }
     }, []);
     const effect1 = noop.useEffect(() => {
-      let SplashScreenManager = appEntryKey(1379).isIOS();
+      let SplashScreenManager = appEntryKey(1380).isIOS();
       if (SplashScreenManager) {
         SplashScreenManager = NativeModules.SplashScreenManager;
       }
@@ -236,7 +236,7 @@ try {
         const SplashScreenManager2 = NativeModules.SplashScreenManager;
         SplashScreenManager2.hideSplashScreen();
       }
-      const obj = appEntryKey(1379);
+      const obj = appEntryKey(1380);
     }, []);
     let obj = appEntryKey(16013);
     const riveAppStatePlaybackExperiment = appEntryKey(17664).useRiveAppStatePlaybackExperiment("AppContainer");

@@ -1,16 +1,16 @@
 // === Module 9760: useTrackOpenPopout ===
 
 // Module 9760 (useTrackOpenPopout)
-import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1256 */;
-import useMountEffectDefault from "useMountEffect" /* 5604 */;
-import AppAnalyticsUtils from "AppAnalyticsUtils" /* 6013 */;
+import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1257 */;
+import useMountEffectDefault from "useMountEffect" /* 5605 */;
+import AppAnalyticsUtils from "AppAnalyticsUtils" /* 6014 */;
 import emojis_EmojiActionCreators from "emojis/EmojiActionCreators" /* 9539 */;
 import noop from "module_19" /* 19 */;
-import ChannelStore from "ChannelStore" /* 4892 */;
-import SelectedChannelStore from "SelectedChannelStore" /* 4946 */;
+import ChannelStore from "ChannelStore" /* 4893 */;
+import SelectedChannelStore from "SelectedChannelStore" /* 4947 */;
 
 require = fn;
-const EmojiInteractionPoint = fn(1390).EmojiInteractionPoint;
+const EmojiInteractionPoint = fn(1391).EmojiInteractionPoint;
 const AnalyticEvents = fn(1071).AnalyticEvents;
 const size = fn(2);
 let result = size.fileFinishedImporting("modules/emojis/useTrackOpenPopout.tsx");

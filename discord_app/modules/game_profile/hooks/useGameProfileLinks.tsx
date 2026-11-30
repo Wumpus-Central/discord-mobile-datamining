@@ -1,7 +1,7 @@
 // === Module 14238: useGameProfileLinks ===
 
 // Module 14238 (useGameProfileLinks)
-import GlobalUtils from "GlobalUtils" /* 1255 */;
+import GlobalUtils from "GlobalUtils" /* 1256 */;
 import GameProfileMobileStoreLinkUtils from "GameProfileMobileStoreLinkUtils" /* 14182 */;
 import noop from "module_19" /* 19 */;
 

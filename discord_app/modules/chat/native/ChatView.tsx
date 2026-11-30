@@ -3,8 +3,8 @@
 // Module 11783 (ChatView)
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1112 */;
-import PlatformUtils from "PlatformUtils" /* 1379 */;
-import ChatInputUtils from "ChatInputUtils" /* 5228 */;
+import PlatformUtils from "PlatformUtils" /* 1380 */;
+import ChatInputUtils from "ChatInputUtils" /* 5229 */;
 import LazyLoadedThreadManagerDefault from "LazyLoadedThreadManager" /* 10757 */;
 import SummaryActionCreators from "SummaryActionCreators" /* 11805 */;
 import ChatViewWrapperDefault from "ChatViewWrapper" /* 11810 */;
@@ -18,16 +18,16 @@ import ChatPlaceholderDefault from "ChatPlaceholder" /* 13646 */;
 import ChannelSafeAreaBottomDefault from "ChannelSafeAreaBottom" /* 13650 */;
 import VoiceMessageOverlayDefault from "VoiceMessageOverlay" /* 13653 */;
 import noop from "module_19" /* 19 */;
-import GatewayConnectionStore from "GatewayConnectionStore" /* 5849 */;
-import ChannelStore from "ChannelStore" /* 4892 */;
-import MessageStore from "MessageStore" /* 6391 */;
+import GatewayConnectionStore from "GatewayConnectionStore" /* 5850 */;
+import ChannelStore from "ChannelStore" /* 4893 */;
+import MessageStore from "MessageStore" /* 6392 */;
 
 require = fn;
-const createChannelRecord = fn(4896).createChannelRecord;
+const createChannelRecord = fn(4897).createChannelRecord;
 const ChannelTypes = fn(1071).ChannelTypes;
 const jsxProd = fn(21);
 ({ jsx: closure_9, jsxs: closure_10, Fragment: closure_11 } = jsxProd);
-const createStyles = fn(5043);
+const createStyles = fn(5044);
 let obj = { empty: { flex: 1, borderTopWidth: fn(17).StyleSheet.hairlineWidth, borderTopColor: nativeDefault.colors.BORDER_SUBTLE }, messages: { flex: 1, overflow: "hidden" }, chat: null };
 let obj3 = { flex: 1, borderTopWidth: fn(17).StyleSheet.hairlineWidth, borderTopColor: nativeDefault.colors.BORDER_SUBTLE };
 obj.chat = { backgroundColor: nativeDefault.colors.CHANNEL_BACKGROUND_DEFAULT, justifyContent: "flex-start", overflow: "hidden", flex: 1 };
@@ -88,7 +88,7 @@ export default noop.memo(function ChatView(alwaysRespectKeyboard) {
   closure_11 = chatInputRef.useRef(channelId);
   chatInputRef.useRef(null);
   ref = chatInputRef.useRef(null);
-  channelId(5622)(() => new channelId(isActive[15])());
+  channelId(5623)(() => new channelId(isActive[15])());
   const tmp10 = channelId(11803)(channelId);
   isResourceChannel = tmp10;
   let obj3 = flag(11784);
@@ -218,7 +218,7 @@ export default noop.memo(function ChatView(alwaysRespectKeyboard) {
       obj5.title = intl.string(tmp3(1112).t.ai6Lbr);
       const intl2 = tmp3(1112).intl;
       obj5.body = intl2.string(tmp3(1112).t["LTr+x9"]);
-      let setInterstitialResult2 = setInterstitial(tmp3(1186).EmptyState, obj5);
+      let setInterstitialResult2 = setInterstitial(tmp3(1187).EmptyState, obj5);
       tmp = tmp9(9);
       setInterstitial = tmp.setInterstitial;
       setInterstitial("EmptyState");

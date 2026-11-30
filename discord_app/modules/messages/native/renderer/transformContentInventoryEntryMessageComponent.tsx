@@ -4,25 +4,25 @@
 import _mod17 from "module_17" /* 17 */;
 import DurationsDefault from "Durations" /* 1088 */;
 import util from "util" /* 1112 */;
-import utils_AvatarUtils from "utils/AvatarUtils" /* 1416 */;
-import Constants from "Constants" /* 2145 */;
-import ColorUtils from "ColorUtils" /* 5040 */;
-import useAvatarColor from "useAvatarColor" /* 6369 */;
-import NicknameUtilsDefault from "NicknameUtils" /* 6807 */;
-import _modDef7101 from "module_7101" /* 7101 */;
-import ApplicationAssetUtils from "ApplicationAssetUtils" /* 7651 */;
-import _modDef7757 from "module_7757" /* 7757 */;
-import _modDef8059 from "module_8059" /* 8059 */;
-import utils from "utils" /* 8589 */;
-import ContentInventoryTraitType from "ContentInventoryTraitType" /* 8590 */;
-import ContentInventoryEntryType from "ContentInventoryEntryType" /* 8591 */;
+import utils_AvatarUtils from "utils/AvatarUtils" /* 1417 */;
+import Constants from "Constants" /* 2146 */;
+import ColorUtils from "ColorUtils" /* 5041 */;
+import useAvatarColor from "useAvatarColor" /* 6370 */;
+import NicknameUtilsDefault from "NicknameUtils" /* 6808 */;
+import _modDef7102 from "module_7102" /* 7102 */;
+import ApplicationAssetUtils from "ApplicationAssetUtils" /* 7652 */;
+import _modDef7758 from "module_7758" /* 7758 */;
+import _modDef8060 from "module_8060" /* 8060 */;
+import utils from "utils" /* 8590 */;
+import ContentInventoryTraitType from "ContentInventoryTraitType" /* 8591 */;
+import ContentInventoryEntryType from "ContentInventoryEntryType" /* 8592 */;
 import _modDef8801 from "module_8801" /* 8801 */;
 import useHeroColors from "useHeroColors" /* 8843 */;
 import _modDef8845 from "module_8845" /* 8845 */;
 import _modDef8846 from "module_8846" /* 8846 */;
-import ApplicationStore from "ApplicationStore" /* 2165 */;
-import LocaleStore from "LocaleStore" /* 2189 */;
-import UserStore from "UserStore" /* 1387 */;
+import ApplicationStore from "ApplicationStore" /* 2166 */;
+import LocaleStore from "LocaleStore" /* 2190 */;
+import UserStore from "UserStore" /* 1388 */;
 import size from "module_2" /* 2 */;
 
 const Image = _mod17.Image;
@@ -46,13 +46,13 @@ export function transformToRowGeneratedContentInventoryEntryComponent(component)
           iconURL = application.getIconURL(ImageSizes.LARGE);
         }
         if (iconURL == null) {
-          iconURL = Image.resolveAssetSource(_modDef8059).uri;
+          iconURL = Image.resolveAssetSource(_modDef8060).uri;
         }
         let tmp45 = assetImage;
         if (assetImage == null) {
           tmp45 = iconURL;
         }
-        if (tmp45 === Image.resolveAssetSource(_modDef8059).uri) {
+        if (tmp45 === Image.resolveAssetSource(_modDef8060).uri) {
           let tmp47 = items;
         } else {
           if (tmpResult29.hasFetchedColors(tmp45)) {
@@ -163,9 +163,9 @@ export function transformToRowGeneratedContentInventoryEntryComponent(component)
         if (null != application1) {
           let uri = application1.getIconURL(ImageSizes.LARGE);
           if (uri == null) {
-            uri = Image.resolveAssetSource(_modDef8059).uri;
+            uri = Image.resolveAssetSource(_modDef8060).uri;
           }
-          if (uri === Image.resolveAssetSource(_modDef8059).uri) {
+          if (uri === Image.resolveAssetSource(_modDef8060).uri) {
             let tmp7 = items;
           } else {
             if (tmpResult42.hasFetchedColors(uri)) {
@@ -182,7 +182,7 @@ export function transformToRowGeneratedContentInventoryEntryComponent(component)
           }
           if (null != tmp7) {
             const items8 = [];
-            const obj10 = { badgeUrl: Image.resolveAssetSource(_modDef7101).uri };
+            const obj10 = { badgeUrl: Image.resolveAssetSource(_modDef7102).uri };
             const timestamp = message.timestamp;
             const time = timestamp.getTime();
             const obj11 = {};
@@ -229,9 +229,9 @@ export function transformToRowGeneratedContentInventoryEntryComponent(component)
   if (null != application2) {
     let game_name = application2.getIconURL(ImageSizes.LARGE);
     if (game_name == tmp54) {
-      game_name = Image.resolveAssetSource(_modDef8059).uri;
+      game_name = Image.resolveAssetSource(_modDef8060).uri;
     }
-    if (game_name === Image.resolveAssetSource(_modDef8059).uri) {
+    if (game_name === Image.resolveAssetSource(_modDef8060).uri) {
       let tmp60 = items;
     } else {
       if (tmpResult49.hasFetchedColors(game_name)) {
@@ -267,7 +267,7 @@ export function transformToRowGeneratedContentInventoryEntryComponent(component)
         }
         const tmpResult54 = utils;
       } else {
-        const obj19 = { badgeUrl: Image.resolveAssetSource(_modDef7757).uri };
+        const obj19 = { badgeUrl: Image.resolveAssetSource(_modDef7758).uri };
         const timestamp2 = message.timestamp;
         const time1 = timestamp2.getTime();
         const obj20 = {};

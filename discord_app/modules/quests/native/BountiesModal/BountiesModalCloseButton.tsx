@@ -3,13 +3,13 @@
 // Module 16585 (BountiesModalCloseButton)
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1112 */;
-import Pressables from "Pressables" /* 6152 */;
-import XSmallIcon from "XSmallIcon" /* 7247 */;
+import Pressables from "Pressables" /* 6153 */;
+import XSmallIcon from "XSmallIcon" /* 7248 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
 const jsx = fn(21).jsx;
-const createStyles = fn(5043);
+const createStyles = fn(5044);
 let closure_4 = createStyles.createStyles(() => {
   const obj = { closeButton: null };
   const size = { alignItems: "center", justifyContent: "center", backgroundColor: nativeDefault.colors.CONTROL_OVERLAY_SECONDARY_BACKGROUND_DEFAULT, borderRadius: nativeDefault.radii.round, width: nativeDefault.space.PX_32, height: nativeDefault.space.PX_32 };

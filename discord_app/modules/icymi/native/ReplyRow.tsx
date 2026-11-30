@@ -2,8 +2,8 @@
 
 // Module 18373 (ReplyRow)
 import nativeDefault from "native" /* 575 */;
-import Text_Text from "Text/Text" /* 5634 */;
-import Pressables from "Pressables" /* 6152 */;
+import Text_Text from "Text/Text" /* 5635 */;
+import Pressables from "Pressables" /* 6153 */;
 import ReactionIcon from "ReactionIcon" /* 9705 */;
 import noop from "module_19" /* 19 */;
 

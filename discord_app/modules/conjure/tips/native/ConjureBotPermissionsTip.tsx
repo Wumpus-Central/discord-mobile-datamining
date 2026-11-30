@@ -1,7 +1,7 @@
 // === Module 18695: ConjureBotPermissionsTip ===
 
 // Module 18695 (ConjureBotPermissionsTip)
-import _modDef4245 from "module_4245" /* 4245 */;
+import _modDef4246 from "module_4246" /* 4246 */;
 import ConjureTipHintDefault from "ConjureTipHint" /* 18696 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import noop from "module_19" /* 19 */;
@@ -69,7 +69,7 @@ function BotPermissionsHint(projectId) {
     }
     return applyArgumentsResult;
   };
-  obj.children = intl.format(_modDef4245["0S9HY8"], obj2);
+  obj.children = intl.format(_modDef4246["0S9HY8"], obj2);
   return jsx(ConjureTipHintDefault, { icon: projectId(10080).ShieldIcon, children: null });
 }
 const jsx = fn(21).jsx;

@@ -2,12 +2,12 @@
 
 // Module 9581 (EmojiPickerList)
 import util from "util" /* 1112 */;
-import EmojiUtilsDefault from "EmojiUtils" /* 4993 */;
-import ChatInputUtils from "ChatInputUtils" /* 5228 */;
-import HapticUtils from "HapticUtils" /* 5259 */;
-import haptics_HapticFeedbackTypesDefault from "haptics/HapticFeedbackTypes" /* 5260 */;
-import ToastActionCreatorsDefault from "ToastActionCreators" /* 5725 */;
-import AnalyticsLocationDefault from "AnalyticsLocation" /* 6380 */;
+import EmojiUtilsDefault from "EmojiUtils" /* 4994 */;
+import ChatInputUtils from "ChatInputUtils" /* 5229 */;
+import HapticUtils from "HapticUtils" /* 5260 */;
+import haptics_HapticFeedbackTypesDefault from "haptics/HapticFeedbackTypes" /* 5261 */;
+import ToastActionCreatorsDefault from "ToastActionCreators" /* 5726 */;
+import AnalyticsLocationDefault from "AnalyticsLocation" /* 6381 */;
 import EmojiPickerUtils from "EmojiPickerUtils" /* 9542 */;
 import TopEmojisActionCreators from "TopEmojisActionCreators" /* 9545 */;
 import PremiumUpsellUtilsDefault from "PremiumUpsellUtils" /* 9587 */;
@@ -22,14 +22,14 @@ import EmojiPickerPremiumSearchUpsell from "EmojiPickerPremiumSearchUpsell" /* 9
 import noop from "module_19" /* 19 */;
 
 require = fn;
-const EmojiCategoryTypes = fn(6886).EmojiCategoryTypes;
+const EmojiCategoryTypes = fn(6887).EmojiCategoryTypes;
 const IMAGE_SIZE = fn(9541).IMAGE_SIZE;
 const Constants = fn(1071);
 ({ AnalyticsObjects: closure_6, AnalyticsPages: metroImportDefault, AnalyticsSections: closure_8, UpsellTypes: closure_9 } = Constants);
-const EmojiConstants = fn(1390);
+const EmojiConstants = fn(1391);
 ({ EmojiDisabledReasons: closure_10, EmojiIntention: closure_11 } = EmojiConstants);
-const MIN_MARGIN = fn(1227).MIN_MARGIN;
-const PremiumUpsellTypes = fn(1389).PremiumUpsellTypes;
+const MIN_MARGIN = fn(1228).MIN_MARGIN;
+const PremiumUpsellTypes = fn(1390).PremiumUpsellTypes;
 const jsxProd = fn(21);
 ({ jsx: closure_14, Fragment: closure_15, jsxs: closure_16 } = jsxProd);
 const size = fn(2);

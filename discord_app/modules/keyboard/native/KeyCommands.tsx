@@ -1,8 +1,8 @@
-// === Module 6111: KeyCommands ===
+// === Module 6112: KeyCommands ===
 
-// Module 6111 (KeyCommands)
+// Module 6112 (KeyCommands)
 import noop from "module_19" /* 19 */;
-import NativeKeyCommandsModule_mod from "NativeKeyCommandsModule" /* 6112 */;
+import NativeKeyCommandsModule_mod from "NativeKeyCommandsModule" /* 6113 */;
 
 function toNativeKeyCommand(eventName) {
   return { eventName: eventName.eventName, input: eventName.input, modifierFlags: eventName.modifierFlags, discoverabilityTitle: eventName.discoverabilityTitle };

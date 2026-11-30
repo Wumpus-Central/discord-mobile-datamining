@@ -3,14 +3,14 @@
 // Module 20444 (RestrictedHoursManager)
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import util from "util" /* 1112 */;
-import FamilyCenterModels from "FamilyCenterModels" /* 1411 */;
-import _modDef2847 from "module_2847" /* 2847 */;
+import FamilyCenterModels from "FamilyCenterModels" /* 1412 */;
+import _modDef2848 from "module_2848" /* 2848 */;
 import FamilyCenterRestrictedHoursUtils from "FamilyCenterRestrictedHoursUtils" /* 10603 */;
 import RestrictedHoursActionCreators from "RestrictedHoursActionCreators" /* 19661 */;
 import NotificationSettingsStore from "NotificationSettingsStore" /* 10601 */;
-import UserStore from "UserStore" /* 1387 */;
-import FamilyCenterStore from "FamilyCenterStore" /* 8213 */;
-import AutomaticLifecycleManager from "AutomaticLifecycleManager" /* 7475 */;
+import UserStore from "UserStore" /* 1388 */;
+import FamilyCenterStore from "FamilyCenterStore" /* 8214 */;
+import AutomaticLifecycleManager from "AutomaticLifecycleManager" /* 7476 */;
 
 require = fn;
 function scheduleUpcomingWarning() {
@@ -52,7 +52,7 @@ function scheduleUpcomingWarning() {
         const intl = util.intl;
         const _Date2 = Date;
         const date2 = new Date(startAtMs);
-        const stringResult = intl.string(_modDef2847["0JlDg0"]);
+        const stringResult = intl.string(_modDef2848["0JlDg0"]);
         items = [FamilyCenterModels.JS_DAY_TO_DAY_OF_WEEK[date2.getDay(date2)]];
         const formatDaysResult = FamilyCenterRestrictedHoursUtils.formatDays(items);
         const _HermesInternal2 = HermesInternal;

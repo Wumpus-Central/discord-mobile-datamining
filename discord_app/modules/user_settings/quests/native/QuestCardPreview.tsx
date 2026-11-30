@@ -4,7 +4,7 @@
 import jsxProd from "jsxProd" /* 21 */;
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1112 */;
-import QuestTypes from "QuestTypes" /* 6874 */;
+import QuestTypes from "QuestTypes" /* 6875 */;
 import QuestCard from "QuestCard" /* 16688 */;
 import MobileQuestPreviewContainerDefault from "MobileQuestPreviewContainer" /* 16779 */;
 import size from "module_2" /* 2 */;
@@ -16,8 +16,8 @@ export function QuestCardPreview(quest) {
   quest = quest.quest;
   return jsx(quest(13850).QuestContentImpressionTrackerNative, {
     questOrQuests: quest,
-    questContent: quest(6874).QuestContent.INTERNAL_PREVIEW_TOOL,
-    sourceQuestContent: quest(6874).QuestContent.INTERNAL_PREVIEW_TOOL,
+    questContent: quest(6875).QuestContent.INTERNAL_PREVIEW_TOOL,
+    sourceQuestContent: quest(6875).QuestContent.INTERNAL_PREVIEW_TOOL,
     trackGuildAndChannelMetadata: false,
     children() {
       const obj = { title: null, children: null };

@@ -3,11 +3,11 @@
 // Module 16202 (SettingRendererUtils)
 import _modDef38 from "module_38" /* 38 */;
 import Constants from "Constants" /* 1071 */;
-import PlatformUtils from "PlatformUtils" /* 1379 */;
-import KeyboardManagerUtils from "KeyboardManagerUtils" /* 2019 */;
-import useKeyboardIsOpen from "useKeyboardIsOpen" /* 7298 */;
-import UserSettingsModalActionCreatorsDefault from "UserSettingsModalActionCreators" /* 7347 */;
-import UserSettingsUtils from "UserSettingsUtils" /* 7351 */;
+import PlatformUtils from "PlatformUtils" /* 1380 */;
+import KeyboardManagerUtils from "KeyboardManagerUtils" /* 2020 */;
+import useKeyboardIsOpen from "useKeyboardIsOpen" /* 7299 */;
+import UserSettingsModalActionCreatorsDefault from "UserSettingsModalActionCreators" /* 7348 */;
+import UserSettingsUtils from "UserSettingsUtils" /* 7352 */;
 import SettingsConstants from "SettingsConstants" /* 9556 */;
 import SettingHookHarness from "SettingHookHarness" /* 16032 */;
 import SettingsRendererConfig from "SettingsRendererConfig" /* 16034 */;
@@ -30,7 +30,7 @@ export function onRouteSettingOnPress(arg0) {
         const timerId = setTimeout(() => {
           UserSettingsModalActionCreatorsDefault.setSection(closure_1_1.route);
           const obj3 = { destinationPane: closure_1_1.route, source: { page: constants.USER_SETTINGS } };
-          const result = navigation(7351).trackUserSettingsPaneViewed(obj3);
+          const result = navigation(7352).trackUserSettingsPaneViewed(obj3);
           navigation.navigate(closure_1_1.route);
         }, 100);
         const tmpResult3 = KeyboardManagerUtils;

@@ -1,8 +1,8 @@
 // === Module 15922: merged17 ===
 
 // Module 15922 (merged17)
-import EntitlementActionCreatorsAll from "EntitlementActionCreators" /* 6363 */;
-import RPCErrorDefault from "RPCError" /* 7644 */;
+import EntitlementActionCreatorsAll from "EntitlementActionCreators" /* 6364 */;
+import RPCErrorDefault from "RPCError" /* 7645 */;
 import validateTransportType from "validateTransportType" /* 15924 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 
@@ -265,7 +265,7 @@ function getEntitlementsHandler(socket) {
     return EntitlementActionCreatorsAll.fetchUserEntitlementsForApplication(id);
   }
 }
-let Constants = fn(5797);
+let Constants = fn(5798);
 ({ RPC_AUTHENTICATED_SCOPE, RPC_LOCAL_SCOPE, RPC_SCOPE_CONFIG } = Constants);
 Constants = fn(1071);
 ({ CurrencyCodes: hasOwnProperty, RPCCommands, RPCErrors: closure_6, SKUTypes: metroImportDefault } = Constants);

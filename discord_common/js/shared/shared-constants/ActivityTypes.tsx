@@ -1,6 +1,6 @@
-// === Module 6015: ActivityTypes ===
+// === Module 6016: ActivityTypes ===
 
-// Module 6015 (ActivityTypes)
+// Module 6016 (ActivityTypes)
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("../discord_common/js/shared/shared-constants/ActivityTypes.tsx");

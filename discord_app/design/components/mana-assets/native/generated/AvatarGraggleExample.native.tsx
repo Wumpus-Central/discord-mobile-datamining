@@ -1,7 +1,7 @@
 // === Module 20246: AvatarGraggleExample ===
 
 // Module 20246 (AvatarGraggleExample)
-import assetHelpers from "assetHelpers" /* 7261 */;
+import assetHelpers from "assetHelpers" /* 7262 */;
 import _modDef20247 from "module_20247" /* 20247 */;
 import _modDef20248 from "module_20248" /* 20248 */;
 import _modDef20249 from "module_20249" /* 20249 */;

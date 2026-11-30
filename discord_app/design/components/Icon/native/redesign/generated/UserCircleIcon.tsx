@@ -2,7 +2,7 @@
 
 // Module 11412 (UserCircleIcon)
 import nativeDefault from "native" /* 575 */;
-import BaseIconImage from "BaseIconImage" /* 5729 */;
+import BaseIconImage from "BaseIconImage" /* 5730 */;
 import _mod11413 from "module_11413" /* 11413 */;
 import noop from "module_19" /* 19 */;
 

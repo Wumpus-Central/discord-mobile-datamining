@@ -2,11 +2,11 @@
 
 // Module 19789 (FramePanelUtils)
 import initialize from "initialize" /* 504 */;
-import FramesStore from "FramesStore" /* 6936 */;
+import FramesStore from "FramesStore" /* 6937 */;
 
 require = fn;
-const asLaunched = fn(6937).asLaunched;
-const ActivityPanelModes = fn(5669).ActivityPanelModes;
+const asLaunched = fn(6938).asLaunched;
+const ActivityPanelModes = fn(5670).ActivityPanelModes;
 const size = fn(2);
 const result = size.fileFinishedImporting("modules/frames/panel/native/utils/FramePanelUtils.tsx");
 

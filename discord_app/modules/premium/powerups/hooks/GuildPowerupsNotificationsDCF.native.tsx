@@ -1,7 +1,7 @@
 // === Module 13499: GuildPowerupsNotificationsDCF ===
 
 // Module 13499 (GuildPowerupsNotificationsDCF)
-import dismissible_content from "dismissible_content" /* 4876 */;
+import dismissible_content from "dismissible_content" /* 4877 */;
 import useSelectedDismissibleContent from "useSelectedDismissibleContent" /* 9562 */;
 import GuildPowerupsNotification from "GuildPowerupsNotification" /* 13491 */;
 import BoostToUnlockMobileCoachmarkExperimentDefault from "BoostToUnlockMobileCoachmarkExperiment" /* 13500 */;

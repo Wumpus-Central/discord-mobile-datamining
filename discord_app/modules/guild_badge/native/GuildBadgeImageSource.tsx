@@ -1,9 +1,9 @@
 // === Module 8740: GuildBadgeImageSource ===
 
 // Module 8740 (GuildBadgeImageSource)
-import shared from "shared" /* 5050 */;
-import _modDef7057 from "module_7057" /* 7057 */;
+import shared from "shared" /* 5051 */;
 import _modDef7058 from "module_7058" /* 7058 */;
+import _modDef7059 from "module_7059" /* 7059 */;
 import GuildTraits from "GuildTraits" /* 8734 */;
 import BadgeCategory from "BadgeCategory" /* 8735 */;
 import _modDef8741 from "module_8741" /* 8741 */;
@@ -13,17 +13,17 @@ import _modDef8744 from "module_8744" /* 8744 */;
 
 require = fn;
 const badgeVariants = {};
-badgeVariants[fn(8735).BadgeCategory.STAFF] = { imageSource: _modDef7057 };
-let obj2 = { imageSource: _modDef7057 };
-badgeVariants[fn(8735).BadgeCategory.PARTNERED] = { imageSource: _modDef7058 };
-const obj3 = { imageSource: _modDef7058 };
-badgeVariants[fn(8735).BadgeCategory.VERIFIED] = { imageSource: _modDef7057 };
-const obj4 = { imageSource: _modDef7057 };
+badgeVariants[fn(8735).BadgeCategory.STAFF] = { imageSource: _modDef7058 };
+let obj2 = { imageSource: _modDef7058 };
+badgeVariants[fn(8735).BadgeCategory.PARTNERED] = { imageSource: _modDef7059 };
+const obj3 = { imageSource: _modDef7059 };
+badgeVariants[fn(8735).BadgeCategory.VERIFIED] = { imageSource: _modDef7058 };
+const obj4 = { imageSource: _modDef7058 };
 badgeVariants[fn(8735).BadgeCategory.COMMUNITY] = { imageSource: _modDef8741, imageSourceLight: _modDef8742, premiumImageSource: _modDef8743 };
 const obj5 = { imageSource: _modDef8741, imageSourceLight: _modDef8742, premiumImageSource: _modDef8743 };
 badgeVariants[fn(8735).BadgeCategory.DISCOVERABLE] = { imageSource: _modDef8744 };
 const obj6 = { imageSource: _modDef8744 };
-badgeVariants[fn(8735).BadgeCategory.VERIFIED_AND_PARTNERED] = { imageSource: _modDef7057 };
+badgeVariants[fn(8735).BadgeCategory.VERIFIED_AND_PARTNERED] = { imageSource: _modDef7058 };
 badgeVariants[fn(8735).BadgeCategory.NONE] = {};
 const size = fn(2);
 const result = size.fileFinishedImporting("modules/guild_badge/native/GuildBadgeImageSource.tsx");

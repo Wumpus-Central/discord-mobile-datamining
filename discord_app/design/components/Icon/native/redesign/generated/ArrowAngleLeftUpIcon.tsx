@@ -2,7 +2,7 @@
 
 // Module 12269 (ArrowAngleLeftUpIcon)
 import nativeDefault from "native" /* 575 */;
-import BaseIconImage from "BaseIconImage" /* 5729 */;
+import BaseIconImage from "BaseIconImage" /* 5730 */;
 import _mod12270 from "module_12270" /* 12270 */;
 import noop from "module_19" /* 19 */;
 

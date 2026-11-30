@@ -2,7 +2,7 @@
 
 // Module 17802 (MessagesItemHappeningNow)
 import nativeDefault from "native" /* 575 */;
-import useToken from "useToken" /* 5607 */;
+import useToken from "useToken" /* 5608 */;
 import CutoutBackgroundContext from "CutoutBackgroundContext" /* 9422 */;
 import MobileVisualRefreshExperiment from "MobileVisualRefreshExperiment" /* 13162 */;
 import HappeningNowDefault from "HappeningNow" /* 17803 */;
@@ -16,7 +16,7 @@ const jsx = fn(21).jsx;
 const items = [, , , , , , ];
 ({ LIVE_GUILD_STAGE: arr[0], VOICES: arr[1], EMBEDDED_ACTIVITY: arr[2], STREAMS: arr[3], ACTIVITIES: arr[4], USER_CUSTOM_STATUS: arr[5], USER: arr[6] } = HappeningNowItem);
 const set = new Set(items);
-const createStyles = fn(5043);
+const createStyles = fn(5044);
 let closure_7 = createStyles.createStyles((height) => {
   const obj = { container: { height, paddingStart: nativeDefault.space.PX_8, overflow: "hidden" } };
   return obj;

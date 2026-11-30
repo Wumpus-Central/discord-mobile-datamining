@@ -1,8 +1,8 @@
 // === Module 10782: shouldCheckUploadSizeOnlyAfterCompression ===
 
 // Module 10782 (shouldCheckUploadSizeOnlyAfterCompression)
-import PremiumTypeUtils from "PremiumTypeUtils" /* 2109 */;
-import UserStore from "UserStore" /* 1387 */;
+import PremiumTypeUtils from "PremiumTypeUtils" /* 2110 */;
+import UserStore from "UserStore" /* 1388 */;
 
 require = fn;
 const size = fn(2);

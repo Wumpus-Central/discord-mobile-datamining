@@ -1,21 +1,21 @@
-// === Module 5213: client_themes/ClientThemesUtils ===
+// === Module 5214: client_themes/ClientThemesUtils ===
 
-// Module 5213 (client_themes/ClientThemesUtils)
+// Module 5214 (client_themes/ClientThemesUtils)
 import nativeDefault from "native" /* 575 */;
 import _modDef671 from "module_671" /* 671 */;
-import ClientThemesTypes from "ClientThemesTypes" /* 1241 */;
-import ColorUtils from "ColorUtils" /* 5040 */;
-import utils_ColorDefault from "utils/Color" /* 5041 */;
-import shared from "shared" /* 5050 */;
-import OverlayOpacityMultiplier from "OverlayOpacityMultiplier" /* 5214 */;
-import useColorThemeBackgroundDefault from "useColorThemeBackground" /* 5215 */;
-import MobileThemesUtils from "MobileThemesUtils" /* 5249 */;
-import useThemeDefault from "useTheme" /* 5252 */;
+import ClientThemesTypes from "ClientThemesTypes" /* 1242 */;
+import ColorUtils from "ColorUtils" /* 5041 */;
+import utils_ColorDefault from "utils/Color" /* 5042 */;
+import shared from "shared" /* 5051 */;
+import OverlayOpacityMultiplier from "OverlayOpacityMultiplier" /* 5215 */;
+import useColorThemeBackgroundDefault from "useColorThemeBackground" /* 5216 */;
+import MobileThemesUtils from "MobileThemesUtils" /* 5250 */;
+import useThemeDefault from "useTheme" /* 5253 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
-import ThemeStore from "ThemeStore" /* 1191 */;
-import ClientThemesBackgroundStore from "ClientThemesBackgroundStore" /* 5067 */;
-import CustomThemeMobileStore from "CustomThemeMobileStore" /* 1238 */;
+import ThemeStore from "ThemeStore" /* 1192 */;
+import ClientThemesBackgroundStore from "ClientThemesBackgroundStore" /* 5068 */;
+import CustomThemeMobileStore from "CustomThemeMobileStore" /* 1239 */;
 
 require = fn;
 function getGradientColorByPercentage(type, MID) {

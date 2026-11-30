@@ -1,7 +1,7 @@
 // === Module 11153: GiftPromotionReminderExperiment ===
 
 // Module 11153 (GiftPromotionReminderExperiment)
-import ApexExperiment from "ApexExperiment" /* 1451 */;
+import ApexExperiment from "ApexExperiment" /* 1452 */;
 import size from "module_2" /* 2 */;
 
 const obj = { name: "2026-04-gift-promotion-reminder", kind: "user", defaultConfig: { enabled: false }, variations: null };

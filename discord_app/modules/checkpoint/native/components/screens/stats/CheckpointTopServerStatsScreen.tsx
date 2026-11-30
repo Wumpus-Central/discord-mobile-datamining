@@ -5,9 +5,9 @@ import _mod17 from "module_17" /* 17 */;
 import initialize from "initialize" /* 504 */;
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1112 */;
-import _modDef3495 from "module_3495" /* 3495 */;
-import CheckpointStatsUtils from "CheckpointStatsUtils" /* 6768 */;
-import GuildIcon from "GuildIcon" /* 7052 */;
+import _modDef3496 from "module_3496" /* 3496 */;
+import CheckpointStatsUtils from "CheckpointStatsUtils" /* 6769 */;
+import GuildIcon from "GuildIcon" /* 7053 */;
 import ServerIcon from "ServerIcon" /* 11447 */;
 import CheckpointScreenDefault from "CheckpointScreen" /* 12859 */;
 import CheckpointTextDefault from "CheckpointText" /* 12861 */;
@@ -19,9 +19,9 @@ import CheckpointGuildStatsDefault from "CheckpointGuildStats" /* 12898 */;
 import CheckpointRankTagDefault from "CheckpointRankTag" /* 12899 */;
 import CheckpointTruncatedTextDefault from "CheckpointTruncatedText" /* 12901 */;
 import CheckpointStore from "CheckpointStore" /* 12629 */;
-import CheckpointConstants from "CheckpointConstants" /* 6396 */;
+import CheckpointConstants from "CheckpointConstants" /* 6397 */;
 import jsxProd from "jsxProd" /* 21 */;
-import createStyles from "createStyles" /* 5043 */;
+import createStyles from "createStyles" /* 5044 */;
 import size_mod from "module_2" /* 2 */;
 
 const GuildIconDefault = GuildIcon;
@@ -89,13 +89,13 @@ export default function CheckpointTopServerStatsScreen() {
   if (null != checkpointTopPercent) {
     const intl2 = util.intl;
     const obj2 = { numDays: rounded, percent: checkpointTopPercent };
-    formatToPlainStringResult = intl2.formatToPlainString(_modDef3495.BRQODX, obj2);
+    formatToPlainStringResult = intl2.formatToPlainString(_modDef3496.BRQODX, obj2);
   }
   const obj3 = { centered: tmp4, children: null };
   const obj4 = { style: tmp4 ? tmp.wideContainer : tmp.container, children: null };
   const obj5 = { style: tmp4 ? tmp.wideSpotlightContainer : tmp.spotlightContainer, children: null };
   let tmp13Result = null != stateFromStores;
-  const stringResult = intl.string(_modDef3495["M+a+t1"]);
+  const stringResult = intl.string(_modDef3496["M+a+t1"]);
   if (tmp13Result) {
     const obj6 = { style: tmp.spotlight, children: null };
     const items1 = [timestampProducer(CheckpointRankTagDefault, { rank: 1 }), ];
@@ -154,11 +154,11 @@ export default function CheckpointTopServerStatsScreen() {
           return closure_1_6(CheckpointEmphasisDefault, { children }, arg1);
         }
     };
-    let formatResult = intl4.format(_modDef3495.sIDTV1, obj18);
+    let formatResult = intl4.format(_modDef3496.sIDTV1, obj18);
   } else {
     const intl3 = util.intl;
     const obj19 = { numDays: rounded };
-    formatResult = intl3.format(_modDef3495.nLCUQ4, obj19);
+    formatResult = intl3.format(_modDef3496.nLCUQ4, obj19);
   }
   obj17.children = formatResult;
   items6[2] = timestampProducer(CheckpointTextDefault, obj17);

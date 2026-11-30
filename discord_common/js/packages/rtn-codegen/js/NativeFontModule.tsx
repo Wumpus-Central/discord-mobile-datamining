@@ -1,6 +1,6 @@
-// === Module 6125: NativeFontModule ===
+// === Module 6126: NativeFontModule ===
 
-// Module 6125 (NativeFontModule)
+// Module 6126 (NativeFontModule)
 import _mod17 from "module_17" /* 17 */;
 import size from "module_2" /* 2 */;
 

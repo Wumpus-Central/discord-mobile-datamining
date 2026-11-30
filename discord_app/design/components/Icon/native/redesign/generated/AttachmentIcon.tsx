@@ -2,7 +2,7 @@
 
 // Module 9619 (AttachmentIcon)
 import nativeDefault from "native" /* 575 */;
-import BaseIconImage from "BaseIconImage" /* 5729 */;
+import BaseIconImage from "BaseIconImage" /* 5730 */;
 import _mod9620 from "module_9620" /* 9620 */;
 import noop from "module_19" /* 19 */;
 

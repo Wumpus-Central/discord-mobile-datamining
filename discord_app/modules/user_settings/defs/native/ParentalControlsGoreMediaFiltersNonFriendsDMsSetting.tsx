@@ -5,7 +5,7 @@ import util from "util" /* 1112 */;
 import ExplicitMediaRedactionUtils from "ExplicitMediaRedactionUtils" /* 8938 */;
 import useParentalControlSettings from "useParentalControlSettings" /* 16331 */;
 import FamilyCenterControlledSettingsUtils from "FamilyCenterControlledSettingsUtils" /* 16335 */;
-import FamilyCenterStore from "FamilyCenterStore" /* 8213 */;
+import FamilyCenterStore from "FamilyCenterStore" /* 8214 */;
 
 require = fn;
 function useGoreContentNonFriendsDmSettingValue() {
@@ -34,7 +34,7 @@ function onGoreContentNonFriendsDmOnPress() {
       return FamilyCenterControlledSettingsUtils.updateGoreContentSetting(selectedTeenId, { goreContentNonFriendDm });
     };
     obj3.currentValue = obj.getGoreContentSettingOrDefault(selectedTeenId).goreContentNonFriendDm;
-    items = [selectedTeenId(1195).ExplicitContentRedaction.SHOW];
+    items = [selectedTeenId(1196).ExplicitContentRedaction.SHOW];
     obj3.excluded = items;
     const result = selectedTeenId(16341).handleSensitiveMediaFilterPress(obj3);
     const obj2 = selectedTeenId(16341);

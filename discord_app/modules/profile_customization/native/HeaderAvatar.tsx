@@ -3,14 +3,14 @@
 // Module 9522 (HeaderAvatar)
 import nativeDefault from "native" /* 575 */;
 import noop from "module_19" /* 19 */;
-import AccessibilityStore from "AccessibilityStore" /* 5044 */;
-import GuildMemberStore from "GuildMemberStore" /* 4955 */;
-import PresenceStore from "PresenceStore" /* 6014 */;
+import AccessibilityStore from "AccessibilityStore" /* 5045 */;
+import GuildMemberStore from "GuildMemberStore" /* 4956 */;
+import PresenceStore from "PresenceStore" /* 6015 */;
 
 const require = fn;
 const View = fn(17).View;
 const jsx = fn(21).jsx;
-const createStyles = fn(5043);
+const createStyles = fn(5044);
 let obj2 = { avatarStatusStyle: { backgroundColor: nativeDefault.colors.BACKGROUND_SURFACE_HIGH } };
 let closure_8 = createStyles.createStyles(obj2);
 const size = fn(2);
@@ -21,7 +21,7 @@ export default function HeaderAvatar(animate) {
   ({ pendingAvatarSrc, style, onPress, size } = animate);
   ({ disableStatus, pendingAvatarDecoration, statusStyle } = animate);
   if (size === undefined) {
-    size = guildId(1186).AvatarSizes.XXLARGE;
+    size = guildId(1187).AvatarSizes.XXLARGE;
   }
   let flag = animate.animate;
   if (flag === undefined) {
@@ -65,7 +65,7 @@ export default function HeaderAvatar(animate) {
   obj6.guildId = guildId;
   let obj7 = { isMobileOnline, isVROnline, size, status: null, statusStyle: null, streaming: null, animate: null, avatarDecoration: null };
   let tmp14 = null;
-  const obj5 = guildId(6375);
+  const obj5 = guildId(6376);
   if (!disableStatus) {
     tmp14 = status;
   }
@@ -77,7 +77,7 @@ export default function HeaderAvatar(animate) {
     flag = !stateFromStores;
   }
   obj7.animate = flag;
-  obj7.avatarDecoration = tmp10(guildId(6375).getProfilePreviewValue(obj6));
+  obj7.avatarDecoration = tmp10(guildId(6376).getProfilePreviewValue(obj6));
   if (null != onPress) {
     const obj8 = { ref, onPress, onLongPress: onPress, style, activeOpacity: 0.8, accessibilityRole: "imagebutton" };
     const merged1 = Object.assign(merged);
@@ -92,8 +92,8 @@ export default function HeaderAvatar(animate) {
       obj10 = { user, guildId };
       const merged2 = Object.assign(obj7);
     }
-    obj8.children = jsx(obj(1186).Avatar, obj10);
-    jsx(obj(6152).PressableOpacity, { ref, onPress, onLongPress: onPress, style, activeOpacity: 0.8, accessibilityRole: "imagebutton" });
+    obj8.children = jsx(obj(1187).Avatar, obj10);
+    jsx(obj(6153).PressableOpacity, { ref, onPress, onLongPress: onPress, style, activeOpacity: 0.8, accessibilityRole: "imagebutton" });
   } else {
     const obj11 = { ref, style, accessibilityRole: "image", accessible: true };
     const merged3 = Object.assign(merged);
@@ -107,8 +107,8 @@ export default function HeaderAvatar(animate) {
       obj13 = { user, guildId };
       const merged5 = Object.assign(obj7);
     }
-    obj11.children = jsx(obj(1186).Avatar, obj13);
+    obj11.children = jsx(obj(1187).Avatar, obj13);
     return <View ref={ref} style={style} accessibilityRole="image" accessible />;
   }
-  const tmp10Result = tmp10(guildId(6375).getProfilePreviewValue(obj6));
+  const tmp10Result = tmp10(guildId(6376).getProfilePreviewValue(obj6));
 };

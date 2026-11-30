@@ -1,8 +1,8 @@
 // === Module 18138: getGuildBarNeighbors ===
 
 // Module 18138 (getGuildBarNeighbors)
-import GuildsTree from "GuildsTree" /* 6169 */;
-import SortedGuildStore from "SortedGuildStore" /* 6164 */;
+import GuildsTree from "GuildsTree" /* 6170 */;
+import SortedGuildStore from "SortedGuildStore" /* 6165 */;
 
 require = fn;
 const size = fn(2);

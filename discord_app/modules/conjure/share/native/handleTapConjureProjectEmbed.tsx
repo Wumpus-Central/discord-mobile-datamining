@@ -5,7 +5,7 @@ import openFrameDefault from "openFrame" /* 10105 */;
 import conjureSharedProjectCoverTargetDefault from "conjureSharedProjectCoverTarget" /* 12007 */;
 import launchConjureSharedProjectDefault from "launchConjureSharedProject" /* 12381 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
-import ConjureProjectStore from "ConjureProjectStore" /* 6934 */;
+import ConjureProjectStore from "ConjureProjectStore" /* 6935 */;
 import ConjureSharedProjectStore from "ConjureSharedProjectStore" /* 12004 */;
 
 const require = fn;
@@ -160,7 +160,7 @@ let closure_9 = async function _handleTapConjureProjectEmbed(arg0) {
     }
   }
 };
-const canRemixProject = fn(6934).canRemixProject;
+const canRemixProject = fn(6935).canRemixProject;
 const size = fn(2);
 let result = size.fileFinishedImporting("modules/conjure/share/native/handleTapConjureProjectEmbed.tsx");
 

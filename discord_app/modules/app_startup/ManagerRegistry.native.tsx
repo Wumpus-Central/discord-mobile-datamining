@@ -1,7 +1,7 @@
 // === Module 19667: ManagerRegistry ===
 
 // Module 19667 (ManagerRegistry)
-import PlatformUtils from "PlatformUtils" /* 1379 */;
+import PlatformUtils from "PlatformUtils" /* 1380 */;
 import ManagerRegistryShared from "ManagerRegistryShared" /* 20450 */;
 import size from "module_2" /* 2 */;
 

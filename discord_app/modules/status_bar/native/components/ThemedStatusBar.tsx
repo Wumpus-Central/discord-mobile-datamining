@@ -2,12 +2,12 @@
 
 // Module 16028 (ThemedStatusBar)
 import initialize from "initialize" /* 504 */;
-import shared from "shared" /* 5050 */;
-import NavigationRouteUtils from "NavigationRouteUtils" /* 5219 */;
+import shared from "shared" /* 5051 */;
+import NavigationRouteUtils from "NavigationRouteUtils" /* 5220 */;
 import StatusBarDefault from "StatusBar" /* 10020 */;
 import useGlobalStatusIndicatorState from "useGlobalStatusIndicatorState" /* 10269 */;
 import noop from "module_19" /* 19 */;
-import ThemeStore from "ThemeStore" /* 1191 */;
+import ThemeStore from "ThemeStore" /* 1192 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
 
 require = fn;

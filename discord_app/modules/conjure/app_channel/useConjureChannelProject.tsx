@@ -1,15 +1,15 @@
 // === Module 11557: useConjureChannelProject ===
 
 // Module 11557 (useConjureChannelProject)
-import ConjureActionCreators from "ConjureActionCreators" /* 7667 */;
+import ConjureActionCreators from "ConjureActionCreators" /* 7668 */;
 import noop from "module_19" /* 19 */;
-import GuildMemberStore from "GuildMemberStore" /* 4955 */;
-import GuildStore from "GuildStore" /* 4914 */;
-import PermissionStore from "PermissionStore" /* 4975 */;
-import ConjureProjectStore from "ConjureProjectStore" /* 6934 */;
+import GuildMemberStore from "GuildMemberStore" /* 4956 */;
+import GuildStore from "GuildStore" /* 4915 */;
+import PermissionStore from "PermissionStore" /* 4976 */;
+import ConjureProjectStore from "ConjureProjectStore" /* 6935 */;
 
 require = fn;
-const isProjectOwner = fn(6934).isProjectOwner;
+const isProjectOwner = fn(6935).isProjectOwner;
 const Permissions = fn(1071).Permissions;
 const size = fn(2);
 let result = size.fileFinishedImporting("modules/conjure/app_channel/useConjureChannelProject.tsx");

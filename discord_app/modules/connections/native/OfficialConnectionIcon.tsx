@@ -3,9 +3,9 @@
 // Module 12056 (OfficialConnectionIcon)
 import nativeDefault from "native" /* 575 */;
 import utils_ColorUtils from "utils/ColorUtils" /* 1089 */;
-import native from "native" /* 1186 */;
-import useRoleIconProps from "useRoleIconProps" /* 7536 */;
-import RoleIconDefault from "RoleIcon" /* 7554 */;
+import native from "native" /* 1187 */;
+import useRoleIconProps from "useRoleIconProps" /* 7537 */;
+import RoleIconDefault from "RoleIcon" /* 7555 */;
 import _modDef12057 from "module_12057" /* 12057 */;
 import _modDef12058 from "module_12058" /* 12058 */;
 import noop from "module_19" /* 19 */;
@@ -16,7 +16,7 @@ const Constants = fn(1071);
 ({ DEFAULT_ROLE_COLOR_HEX: closure_4, EMPTY_STRING_SNOWFLAKE_ID: hasOwnProperty } = Constants);
 const jsxProd = fn(21);
 ({ jsx: closure_6, jsxs: metroImportDefault } = jsxProd);
-const createStyles = fn(5043);
+const createStyles = fn(5044);
 let closure_8 = createStyles.createStyles({ verifiedCheck: { position: "absolute", left: 0, top: 0 } });
 const size = fn(2);
 const result = size.fileFinishedImporting("modules/connections/native/OfficialConnectionIcon.tsx");

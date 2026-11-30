@@ -2,7 +2,7 @@
 
 // Module 11707 (KeyboardIcon)
 import nativeDefault from "native" /* 575 */;
-import BaseIconImage from "BaseIconImage" /* 5729 */;
+import BaseIconImage from "BaseIconImage" /* 5730 */;
 import _mod11708 from "module_11708" /* 11708 */;
 import noop from "module_19" /* 19 */;
 

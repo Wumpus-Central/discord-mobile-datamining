@@ -2,7 +2,7 @@
 
 // Module 9882 (ExperimentalCommonIcon)
 import nativeDefault from "native" /* 575 */;
-import BaseIconImage from "BaseIconImage" /* 5729 */;
+import BaseIconImage from "BaseIconImage" /* 5730 */;
 import _mod9883 from "module_9883" /* 9883 */;
 import noop from "module_19" /* 19 */;
 

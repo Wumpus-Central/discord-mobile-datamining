@@ -3,11 +3,11 @@
 // Module 13305 (SelectedSearchContextStore)
 import initializeDefault from "initialize" /* 504 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
-import _modDef5933 from "module_5933" /* 5933 */;
+import _modDef5934 from "module_5934" /* 5934 */;
 
 function handleSearchContextUpdate(searchContext) {
   searchContext = searchContext.searchContext;
-  if (_modDef5933(c2, searchContext)) {
+  if (_modDef5934(c2, searchContext)) {
     return false;
   } else {
     c2 = searchContext;

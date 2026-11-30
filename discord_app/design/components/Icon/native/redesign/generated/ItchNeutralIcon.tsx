@@ -2,7 +2,7 @@
 
 // Module 14249 (ItchNeutralIcon)
 import nativeDefault from "native" /* 575 */;
-import BaseIconImage from "BaseIconImage" /* 5729 */;
+import BaseIconImage from "BaseIconImage" /* 5730 */;
 import _mod14250 from "module_14250" /* 14250 */;
 import noop from "module_19" /* 19 */;
 

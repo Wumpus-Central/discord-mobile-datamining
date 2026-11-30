@@ -4,14 +4,14 @@
 import TTITrackerDefault from "TTITracker" /* 9 */;
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1112 */;
-import asyncRequireImpl from "asyncRequireImpl" /* 2120 */;
-import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5257 */;
-import Text_Text from "Text/Text" /* 5634 */;
-import ToastActionCreatorsDefault from "ToastActionCreators" /* 5725 */;
-import CircleInformationIcon from "CircleInformationIcon" /* 5747 */;
-import MemberVerificationModalActionCreators from "MemberVerificationModalActionCreators" /* 7031 */;
-import Tracking from "Tracking" /* 8116 */;
-import DraftActionCreatorsDefault from "DraftActionCreators" /* 8180 */;
+import asyncRequireImpl from "asyncRequireImpl" /* 2121 */;
+import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5258 */;
+import Text_Text from "Text/Text" /* 5635 */;
+import ToastActionCreatorsDefault from "ToastActionCreators" /* 5726 */;
+import CircleInformationIcon from "CircleInformationIcon" /* 5748 */;
+import MemberVerificationModalActionCreators from "MemberVerificationModalActionCreators" /* 7032 */;
+import Tracking from "Tracking" /* 8117 */;
+import DraftActionCreatorsDefault from "DraftActionCreators" /* 8181 */;
 import GameProfileActionCreatorsDefault from "GameProfileActionCreators" /* 8750 */;
 import GameProfileAnalyticUtils from "GameProfileAnalyticUtils" /* 8755 */;
 import ClientThemesOverrides from "ClientThemesOverrides" /* 9014 */;
@@ -21,12 +21,12 @@ import ForumPostDefault from "ForumPost" /* 12447 */;
 import ForumPostPlaceholderDefault from "ForumPostPlaceholder" /* 12478 */;
 import CreateGameInvitePostModalActionCreators from "CreateGameInvitePostModalActionCreators" /* 13817 */;
 import noop from "module_19" /* 19 */;
-import LurkingStore from "LurkingStore" /* 4976 */;
-import ActiveThreadsStore from "ActiveThreadsStore" /* 6951 */;
-import ChannelStore from "ChannelStore" /* 4892 */;
-import DraftStore from "DraftStore" /* 8117 */;
-import GuildVerificationStore from "GuildVerificationStore" /* 6799 */;
-import TextStyles_mod from "TextStyles" /* 6822 */;
+import LurkingStore from "LurkingStore" /* 4977 */;
+import ActiveThreadsStore from "ActiveThreadsStore" /* 6952 */;
+import ChannelStore from "ChannelStore" /* 4893 */;
+import DraftStore from "DraftStore" /* 8118 */;
+import GuildVerificationStore from "GuildVerificationStore" /* 6800 */;
+import TextStyles_mod from "TextStyles" /* 6823 */;
 
 const require = globalThis.__r;
 
@@ -148,7 +148,7 @@ function SortAndViewOptions(channel) {
     stringResult = string(t.xyYt8A);
   }
   isMediaChannelResult = channel.isMediaChannel();
-  return closure_15(id(5641).Button, { variant: "secondary", text: stringResult, onPress: callback, size: "sm", icon: closure_15(id(13126).ArrowsUpDownIcon, { size: "xxs" }) });
+  return closure_15(id(5642).Button, { variant: "secondary", text: stringResult, onPress: callback, size: "sm", icon: closure_15(id(13126).ArrowsUpDownIcon, { size: "xxs" }) });
 }
 function TagFilter(channel) {
   channel = channel.channel;
@@ -159,7 +159,7 @@ function TagFilter(channel) {
     ActionSheetActionCreatorsDefault.openLazy(asyncRequireImpl(13812, dependencyMap.paths), "ForumTagFilterActionSheet", { channel });
   };
   obj.icon = closure_15(channel(11079).TagIcon, { size: "xxs" });
-  return closure_15(channel(5641).Button, obj);
+  return closure_15(channel(5642).Button, obj);
 }
 function getForumItemType(arg0) {
   let str = "thread";
@@ -428,7 +428,7 @@ const missing_permission_archived_threads = "missing_permission_archived_threads
 const loading_section = "loading_section";
 let items = ["archived_section", "search_section", "missing_permission_search", "missing_permission_archived_threads", "loading_section"];
 const set = new Set(items);
-const createStyles = fn(5043);
+const createStyles = fn(5044);
 let obj2 = { background: { flex: 1, backgroundColor: nativeDefault.colors.BACKGROUND_BASE_LOWER }, headerRow: { display: "flex", flexDirection: "row", justifyContent: "space-between", paddingHorizontal: 12, paddingVertical: 8 }, headerLeftContainer: { flexDirection: "row", alignItems: "center", gap: 8 }, headerDivider: null, container: null, noHeight: null, list: null, section: null, divider: null, missingPermissionContainer: null, missingPermissionText: null };
 let size = { backgroundColor: nativeDefault.colors.BORDER_SUBTLE, width: "100%", height: 1 };
 obj2.headerDivider = size;

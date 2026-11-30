@@ -1,7 +1,7 @@
 // === Module 20242: AvatarLokyExample ===
 
 // Module 20242 (AvatarLokyExample)
-import assetHelpers from "assetHelpers" /* 7261 */;
+import assetHelpers from "assetHelpers" /* 7262 */;
 import _modDef20243 from "module_20243" /* 20243 */;
 import _modDef20244 from "module_20244" /* 20244 */;
 import _modDef20245 from "module_20245" /* 20245 */;

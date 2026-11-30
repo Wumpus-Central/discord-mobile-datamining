@@ -1,8 +1,8 @@
 // === Module 19970: KeywordsRow ===
 
 // Module 19970 (KeywordsRow)
-import asyncRequireImpl from "asyncRequireImpl" /* 2120 */;
-import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5257 */;
+import asyncRequireImpl from "asyncRequireImpl" /* 2121 */;
+import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5258 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
@@ -23,7 +23,7 @@ export default function KeywordsRow(label) {
     const intl = tmp2(1112).intl;
     StringResult = intl.string(tmp2(1112).t.PoWNfe);
   }
-  obj.trailing = keywords(label(5634).Text, { variant: "body-sm/medium", color: "text-muted", lineClamp: 1, children: StringResult });
+  obj.trailing = keywords(label(5635).Text, { variant: "body-sm/medium", color: "text-muted", lineClamp: 1, children: StringResult });
   obj.onPress = function handlePress() {
     const obj = ActionSheetActionCreatorsDefault;
     const obj2 = { title: label, description, keywords, onSave };
@@ -37,5 +37,5 @@ export default function KeywordsRow(label) {
     obj.openLazy(asyncRequireImpl(19971, dependencyMap.paths), "AutomodKeywords", obj2);
     const tmp = asyncRequireImpl(19971, dependencyMap.paths);
   };
-  return keywords(label(6144).TableRow, obj);
+  return keywords(label(6145).TableRow, obj);
 };

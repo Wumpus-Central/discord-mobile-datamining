@@ -2,8 +2,8 @@
 
 // Module 16100 (HexagonCampaignPromoGradient)
 import nativeDefault from "native" /* 575 */;
-import LinearGradientDefault from "LinearGradient" /* 5598 */;
-import useToken from "useToken" /* 5607 */;
+import LinearGradientDefault from "LinearGradient" /* 5599 */;
+import useToken from "useToken" /* 5608 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
 
@@ -16,7 +16,7 @@ const angleCenter = { x: 0.5, y: 0.5 };
 [closure_9, closure_10, closure_11, closure_12] = fn(16101).HEXAGON_CAMPAIGN_PROMO_GRADIENT_STOPS;
 const prop = fn(16101).HEXAGON_CAMPAIGN_PROMO_GRADIENT_STOPS;
 const locations = prop.map((location) => location.location);
-const createStyles = fn(5043);
+const createStyles = fn(5044);
 let obj2 = { shade: null };
 const importDefaultResultResult = _slicedToArray(fn(16101).HEXAGON_CAMPAIGN_PROMO_GRADIENT_STOPS, 4);
 obj2.shade = { backgroundColor: nativeDefault.colors[fn(undefined, 16101).HEXAGON_CAMPAIGN_PROMO_GRADIENT_SHADE_TOKEN] };

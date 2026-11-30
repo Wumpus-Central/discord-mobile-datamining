@@ -2,7 +2,7 @@
 
 // Module 18091 (GuildsBarFolderMenuItems)
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
-import SortedGuildStore from "SortedGuildStore" /* 6164 */;
+import SortedGuildStore from "SortedGuildStore" /* 6165 */;
 
 const require = globalThis.__r;
 

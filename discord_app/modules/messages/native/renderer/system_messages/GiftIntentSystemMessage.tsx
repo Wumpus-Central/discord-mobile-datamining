@@ -2,12 +2,12 @@
 
 // Module 14447 (GiftIntentSystemMessage)
 import nativeDefault from "native" /* 575 */;
-import _modDef8599 from "module_8599" /* 8599 */;
+import _modDef8600 from "module_8600" /* 8600 */;
 import renderer_EmbedUtils from "renderer/EmbedUtils" /* 8822 */;
 import createCommonMessageDefault from "createCommonMessage" /* 14381 */;
 import GiftIntentEmbed from "GiftIntentEmbed" /* 14448 */;
 import EphemeralIndication from "EphemeralIndication" /* 14449 */;
-import createStyles from "createStyles" /* 5043 */;
+import createStyles from "createStyles" /* 5044 */;
 import size from "module_2" /* 2 */;
 
 let closure_3 = createStyles.createNativeStyleProperties({ iconTintColor: nativeDefault.colors.BACKGROUND_BRAND, iconDividerColor: nativeDefault.colors.ICON_STRONG });
@@ -25,7 +25,7 @@ export function createGiftIntentSystemMessage(message) {
     const tmp5 = closure_3(theme);
     obj3.ephemeralIndication = EphemeralIndication.createEphemeralIndication(message);
     const tmpResult = EphemeralIndication;
-    obj3.iconUrl = renderer_EmbedUtils.getAssetUriForEmbed(_modDef8599);
+    obj3.iconUrl = renderer_EmbedUtils.getAssetUriForEmbed(_modDef8600);
     ({ iconTintColor: obj2.iconTintColor, iconDividerColor: obj2.iconDividerColor } = tmp5);
     return obj3;
   }

@@ -1,10 +1,10 @@
-// === Module 7039: usePreviewDisabledGuild ===
+// === Module 7040: usePreviewDisabledGuild ===
 
-// Module 7039 (usePreviewDisabledGuild)
-import MemberVerificationActionCreatorsDefault from "MemberVerificationActionCreators" /* 7011 */;
+// Module 7040 (usePreviewDisabledGuild)
+import MemberVerificationActionCreatorsDefault from "MemberVerificationActionCreators" /* 7012 */;
 import noop from "module_19" /* 19 */;
-import GuildStore from "GuildStore" /* 4914 */;
-import MemberVerificationFormStore from "MemberVerificationFormStore" /* 7035 */;
+import GuildStore from "GuildStore" /* 4915 */;
+import MemberVerificationFormStore from "MemberVerificationFormStore" /* 7036 */;
 
 const require = globalThis.__r;
 
@@ -36,8 +36,8 @@ export default function usePreviewDisabledGuild(arg0) {
   if (stateFromStores == null) {
     let result = null;
     if (null != stateFromStores1) {
-      result = tmp(4906).fromVerificationGateGuild(stateFromStores1);
-      const tmpResult = tmp(4906);
+      result = tmp(4907).fromVerificationGateGuild(stateFromStores1);
+      const tmpResult = tmp(4907);
     }
     stateFromStores = result;
   }

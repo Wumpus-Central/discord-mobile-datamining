@@ -2,7 +2,7 @@
 
 // Module 13037 (useBannerBots)
 import noop from "module_19" /* 19 */;
-import GuildStore from "GuildStore" /* 4914 */;
+import GuildStore from "GuildStore" /* 4915 */;
 import AppLauncherOnboardingStore from "AppLauncherOnboardingStore" /* 13017 */;
 
 const require = fn;

@@ -3,12 +3,12 @@
 // Module 17699 (RegisterPasswordInput)
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1112 */;
-import Text_Text from "Text/Text" /* 5634 */;
+import Text_Text from "Text/Text" /* 5635 */;
 import usePasswordScore from "usePasswordScore" /* 17696 */;
 import _objectWithoutProperties from "_objectWithoutProperties" /* 109 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
-import PhoneStore from "PhoneStore" /* 7306 */;
+import PhoneStore from "PhoneStore" /* 7307 */;
 
 require = fn;
 function PasswordStrength(passwordScore) {
@@ -57,7 +57,7 @@ const RegistrationUIStore = fn(17671);
 ({ setRegistrationErrors: closure_8, useRegistrationUIStore: closure_9 } = RegistrationUIStore);
 const jsxProd = fn(21);
 ({ jsxs: closure_10, jsx: closure_11, Fragment: closure_12 } = jsxProd);
-const createStyles = fn(5043);
+const createStyles = fn(5044);
 let obj2 = { weak: { color: nativeDefault.colors.TEXT_FEEDBACK_CRITICAL }, medium: null, strong: null, passwordStrength: null, inputHint: null };
 let obj3 = { color: nativeDefault.colors.TEXT_FEEDBACK_CRITICAL };
 obj2.medium = { color: nativeDefault.colors.TEXT_FEEDBACK_WARNING };
@@ -67,15 +67,15 @@ obj2.passwordStrength = { marginTop: 4, marginBottom: 4 };
 obj2.inputHint = { width: "100%" };
 let closure_13 = createStyles.createStyles(obj2);
 let obj6 = { entering: null, exiting: null };
-const FadeIn = fn(1654).FadeIn;
+const FadeIn = fn(1655).FadeIn;
 obj6.entering = FadeIn.duration(300);
-const FadeOut = fn(1654).FadeOut;
+const FadeOut = fn(1655).FadeOut;
 obj6.exiting = FadeOut.duration(300);
 const obj7 = { layout: null };
-const LinearTransition = fn(1654).LinearTransition;
-const Easing = fn(1654).Easing;
+const LinearTransition = fn(1655).LinearTransition;
+const Easing = fn(1655).Easing;
 const obj5 = { color: nativeDefault.colors.TEXT_FEEDBACK_POSITIVE };
-obj7.layout = LinearTransition.easing(Easing.inOut(fn(1654).Easing.quad)).duration(300);
+obj7.layout = LinearTransition.easing(Easing.inOut(fn(1655).Easing.quad)).duration(300);
 const size = fn(2);
 const result = size.fileFinishedImporting("modules/auth/native/components/RegisterPasswordInput.tsx");
 
@@ -103,7 +103,7 @@ export function RegisterPasswordInput(ref) {
   dependencyMap = tmp10;
   const tmp11 = closure_9((errors) => errors.errors);
   user = tmp11;
-  const tmp12 = tmp4(7321)("password", tmp11);
+  const tmp12 = tmp4(7322)("password", tmp11);
   items = [onPasswordChange, tmp11];
   const callback = noop.useCallback((arg0) => {
     if (null != user.password) {
@@ -116,7 +116,7 @@ export function RegisterPasswordInput(ref) {
   const tmp6 = isPasswordFocused(15486);
   const items1 = [PhoneStore];
   stateFromStores = onPasswordChange(504).useStateFromStores(items1, () => {
-    const FRANCE_AND_FRENCH_REGION = onPasswordChange(5709).CountryCodesSets.FRANCE_AND_FRENCH_REGION;
+    const FRANCE_AND_FRENCH_REGION = onPasswordChange(5710).CountryCodesSets.FRANCE_AND_FRENCH_REGION;
     let num = 8;
     if (FRANCE_AND_FRENCH_REGION.has(countryCode.getCountryCode().alpha2)) {
       num = 12;
@@ -141,7 +141,7 @@ export function RegisterPasswordInput(ref) {
   }, items4);
   const obj4 = { ref: null, textContentType: "newPassword", autoComplete: "new-password", onChange: null, value: null, label: null, accessibilityHint: null, secureTextEntry: true, revealable: true, returnKeyType: null, autoCapitalize: "none", onSubmitEditing: null, onFocus: null, onBlur: null, errorMessage: null, status: null };
   const obj3 = onPasswordChange(504);
-  obj4.ref = onPasswordChange(5210).mergeRefs(ref.ref, ref);
+  obj4.ref = onPasswordChange(5211).mergeRefs(ref.ref, ref);
   obj4.onChange = callback;
   obj4.value = password;
   let intl = onPasswordChange(1112).intl;
@@ -161,7 +161,7 @@ export function RegisterPasswordInput(ref) {
     str = "error";
   }
   obj4.status = str;
-  const children = [closure_11(onPasswordChange(7274).TextInput, obj4), closure_11(PasswordStrength, { password, isPasswordFocused, passwordError: tmp12, passwordScore }), ];
+  const children = [closure_11(onPasswordChange(7275).TextInput, obj4), closure_11(PasswordStrength, { password, isPasswordFocused, passwordError: tmp12, passwordScore }), ];
   let tmp21Result = null;
   if (null != memo) {
     tmp21Result = null;
@@ -174,7 +174,7 @@ export function RegisterPasswordInput(ref) {
       obj6.color = "text-muted";
       obj6.animated = true;
       obj6.children = memo;
-      tmp21Result = closure_11(tmp14(5634).Text, obj6);
+      tmp21Result = closure_11(tmp14(5635).Text, obj6);
     }
   }
   children[2] = tmp21Result;

@@ -2,7 +2,7 @@
 
 // Module 18606 (ConjureNativeMarkdown)
 import nativeDefault from "native" /* 575 */;
-import Text_Text from "Text/Text" /* 5634 */;
+import Text_Text from "Text/Text" /* 5635 */;
 import conjureMarkup from "conjureMarkup" /* 18535 */;
 import ConjureMarkdownBlocks from "ConjureMarkdownBlocks" /* 18607 */;
 import useConjureRevealedText from "useConjureRevealedText" /* 18608 */;
@@ -56,7 +56,7 @@ let obj2 = {};
 const merged = Object.assign(CONJURE_MARKUP_OPTIONS);
 obj2.allowList = false;
 const PX_16 = nativeDefault.space.PX_16;
-const createStyles = fn(5043);
+const createStyles = fn(5044);
 const obj4 = { blocks: { gap: nativeDefault.space.PX_8 }, list: null, item: null, marker: null, itemText: null };
 let obj5 = { gap: nativeDefault.space.PX_8 };
 obj4.list = { gap: nativeDefault.space.PX_4 };

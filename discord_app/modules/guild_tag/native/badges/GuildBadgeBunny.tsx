@@ -1,8 +1,8 @@
 // === Module 15356: GuildBadgeBunny ===
 
 // Module 15356 (GuildBadgeBunny)
-import v1 from "v1" /* 1269 */;
-import inlineStyles from "inlineStyles" /* 7946 */;
+import v1 from "v1" /* 1270 */;
+import inlineStyles from "inlineStyles" /* 7947 */;
 import GuildBadgeUtils from "GuildBadgeUtils" /* 15334 */;
 import noop from "module_19" /* 19 */;
 

@@ -2,7 +2,7 @@
 
 // Module 16388 (FamilyCenterParentalConsentNotice)
 import nativeDefault from "native" /* 575 */;
-import Text_Text from "Text/Text" /* 5634 */;
+import Text_Text from "Text/Text" /* 5635 */;
 import FamilyCenterInlineWarningNoticeDefault from "FamilyCenterInlineWarningNotice" /* 16389 */;
 import noop from "module_19" /* 19 */;
 
@@ -10,7 +10,7 @@ const require = globalThis.__r;
 
 require = fn;
 const jsx = fn(21).jsx;
-const createStyles = fn(5043);
+const createStyles = fn(5044);
 const obj2 = { container: { marginTop: nativeDefault.space.PX_16 }, link: { textDecorationLine: "underline" } };
 let closure_5 = createStyles.createStyles(obj2);
 const size = fn(2);
@@ -42,11 +42,11 @@ export default function FamilyCenterParentalConsentNotice() {
         if (0 === daysRemaining) {
           const intl2 = tmp2(1112).intl;
           const obj4 = { learnMoreHook };
-          let formatResult = intl2.format(tmp9(2847).S5kmfO, obj4);
+          let formatResult = intl2.format(tmp9(2848).S5kmfO, obj4);
         } else {
           const intl = tmp2(1112).intl;
           const obj5 = { count: daysRemaining, learnMoreHook };
-          formatResult = intl.format(tmp9(2847)["5jm+T3"], obj5);
+          formatResult = intl.format(tmp9(2848)["5jm+T3"], obj5);
         }
         obj3.text = formatResult;
         return jsx(FamilyCenterInlineWarningNoticeDefault, { style: tmp.container, text: null });

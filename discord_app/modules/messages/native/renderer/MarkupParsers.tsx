@@ -3,14 +3,14 @@
 // Module 14425 (MarkupParsers)
 import Constants from "Constants" /* 1071 */;
 import DurationsDefault from "Durations" /* 1088 */;
-import SentryUtilsDefault from "SentryUtils" /* 1242 */;
-import MarkupUtilsDefault from "MarkupUtils" /* 7067 */;
-import markup_MarkupParser from "markup/MarkupParser" /* 7179 */;
+import SentryUtilsDefault from "SentryUtils" /* 1243 */;
+import MarkupUtilsDefault from "MarkupUtils" /* 7068 */;
+import markup_MarkupParser from "markup/MarkupParser" /* 7180 */;
 import renderMessageMarkup from "renderMessageMarkup" /* 8819 */;
 import NativeMarkdownExperiment from "NativeMarkdownExperiment" /* 14207 */;
 import parseNativeMarkupDefault from "parseNativeMarkup" /* 14211 */;
 import ChangeLogStandardTemplate from "ChangeLogStandardTemplate" /* 14426 */;
-import priv from "priv" /* 1455 */;
+import priv from "priv" /* 1456 */;
 import size from "module_2" /* 2 */;
 
 const MessageTypes = Constants.MessageTypes;

@@ -3,7 +3,7 @@
 // Module 19018 (FileGridItem)
 import SearchMediaImage from "SearchMediaImage" /* 19007 */;
 import noop from "module_19" /* 19 */;
-import ChannelStore from "ChannelStore" /* 4892 */;
+import ChannelStore from "ChannelStore" /* 4893 */;
 
 require = fn;
 get_ActivityIndicator = fn(17);
@@ -12,7 +12,7 @@ const SearchConstants = fn(9020);
 ({ FILE_OR_LINK_IMAGE_BUFFER: metroImportDefault, SearchFileTypes: closure_8 } = SearchConstants);
 const jsxProd = fn(21);
 ({ jsx: closure_9, jsxs: closure_10 } = jsxProd);
-const createStyles = fn(5043);
+const createStyles = fn(5044);
 let closure_11 = createStyles.createStyles({ icon: { alignItems: "center", justifyContent: "center" } });
 let size = fn(2);
 const result = size.fileFinishedImporting("modules/search/native/components/list/rows/FileGridItem.tsx");

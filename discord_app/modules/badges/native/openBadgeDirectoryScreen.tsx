@@ -1,10 +1,10 @@
 // === Module 9869: openBadgeDirectoryScreen ===
 
 // Module 9869 (openBadgeDirectoryScreen)
-import PlatformUtils from "PlatformUtils" /* 1379 */;
-import asyncRequireImpl from "asyncRequireImpl" /* 2120 */;
-import ModalActionCreatorsDefault from "ModalActionCreators" /* 6130 */;
-import useIsWindowLarge from "useIsWindowLarge" /* 7309 */;
+import PlatformUtils from "PlatformUtils" /* 1380 */;
+import asyncRequireImpl from "asyncRequireImpl" /* 2121 */;
+import ModalActionCreatorsDefault from "ModalActionCreators" /* 6131 */;
+import useIsWindowLarge from "useIsWindowLarge" /* 7310 */;
 import size from "module_2" /* 2 */;
 
 let c3 = "badge-directory";

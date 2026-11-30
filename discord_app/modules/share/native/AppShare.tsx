@@ -1,14 +1,14 @@
 // === Module 20485: AppShare ===
 
 // Module 20485 (AppShare)
-import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1256 */;
-import PlatformUtils from "PlatformUtils" /* 1379 */;
-import useMountEffectDefault from "useMountEffect" /* 5604 */;
-import actions_AlertActionCreatorsDefault from "actions/AlertActionCreators" /* 6047 */;
-import AuthenticationActionCreatorsDefault from "AuthenticationActionCreators" /* 6839 */;
-import NativePermissionManagerModuleDefault from "NativePermissionManagerModule" /* 7879 */;
-import TTIAnalyticsUtils from "TTIAnalyticsUtils" /* 8250 */;
-import NativeShareManagerModuleDefault from "NativeShareManagerModule" /* 8692 */;
+import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1257 */;
+import PlatformUtils from "PlatformUtils" /* 1380 */;
+import useMountEffectDefault from "useMountEffect" /* 5605 */;
+import actions_AlertActionCreatorsDefault from "actions/AlertActionCreators" /* 6048 */;
+import AuthenticationActionCreatorsDefault from "AuthenticationActionCreators" /* 6840 */;
+import NativePermissionManagerModuleDefault from "NativePermissionManagerModule" /* 7880 */;
+import TTIAnalyticsUtils from "TTIAnalyticsUtils" /* 8251 */;
+import NativeShareManagerModuleDefault from "NativeShareManagerModule" /* 8693 */;
 import ShareScreenDefault from "ShareScreen" /* 15314 */;
 import AccessibilityManagerDefault from "AccessibilityManager" /* 15845 */;
 import AppToastContainerDefault from "AppToastContainer" /* 19355 */;
@@ -20,7 +20,7 @@ const require = globalThis.__r;
 
 require = fn;
 fn(17).BackHandler;
-const AnalyticsTrackingStore = fn(6794);
+const AnalyticsTrackingStore = fn(6795);
 const ShareStore = fn(15839);
 const AnalyticEvents = fn(1071).AnalyticEvents;
 let closure_8 = fn(13395).MultiAccountSwitchLocation;
@@ -116,13 +116,13 @@ export default function AppShare(targetUserId) {
     }
     obj4.onClose = exitApp;
     closure_9(tmp14Result, obj4);
-    tmp9Result = tmp9(1626);
+    tmp9Result = tmp9(1627);
   } else {
-    const items5 = [closure_9(tmp9(7395).SceneLoadingIndicator, {}), , , ];
+    const items5 = [closure_9(tmp9(7396).SceneLoadingIndicator, {}), , , ];
     const obj5 = { appEntryKey: share };
     items5[1] = closure_9(tmp9(19282).ActionSheetContainer, obj5);
     items5[2] = closure_9(AppToastContainerDefault, { appChrome: false });
-    items5[3] = closure_9(tmp9(6052).AlertModalContainer, {});
+    items5[3] = closure_9(tmp9(6053).AlertModalContainer, {});
     obj3.children = items5;
     return closure_10(tmp17, obj3);
   }

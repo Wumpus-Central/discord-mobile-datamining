@@ -2,7 +2,7 @@
 
 // Module 8858 (PauseIcon)
 import nativeDefault from "native" /* 575 */;
-import BaseIconImage from "BaseIconImage" /* 5729 */;
+import BaseIconImage from "BaseIconImage" /* 5730 */;
 import _mod8859 from "module_8859" /* 8859 */;
 import noop from "module_19" /* 19 */;
 

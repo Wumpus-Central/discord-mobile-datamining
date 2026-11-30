@@ -1,7 +1,7 @@
 // === Module 19232: SearchNavigator ===
 
 // Module 19232 (SearchNavigator)
-import utils_PlatformUtils from "utils/PlatformUtils" /* 1359 */;
+import utils_PlatformUtils from "utils/PlatformUtils" /* 1360 */;
 import ConversationNavigatorHeader from "ConversationNavigatorHeader" /* 9060 */;
 import TrackingDefault from "Tracking" /* 13322 */;
 import AppFrameContainerDefault from "AppFrameContainer" /* 19133 */;
@@ -21,7 +21,7 @@ const result = size.fileFinishedImporting("modules/search/native/components/navi
 
 export default noop.memo(function SearchNavigator(route) {
   const searchContext = route.route.params.searchContext;
-  const accessibilityNativeStackOptions = searchContext(7355).useAccessibilityNativeStackOptions();
+  const accessibilityNativeStackOptions = searchContext(7356).useAccessibilityNativeStackOptions();
   items = [searchContext];
   const effect = noop.useEffect(() => {
     if (searchContext.type === SearchTypes.GUILD) {
@@ -36,7 +36,7 @@ export default noop.memo(function SearchNavigator(route) {
   }, items);
   const obj2 = { children: null };
   const obj3 = { id: "search-navigator", screenOptions: null, children: null };
-  let obj = searchContext(7355);
+  let obj = searchContext(7356);
   const obj4 = {};
   const merged = Object.assign(accessibilityNativeStackOptions);
   obj3.screenOptions = obj4;

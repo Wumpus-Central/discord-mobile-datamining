@@ -1,19 +1,19 @@
-// === Module 4993: EmojiUtils ===
+// === Module 4994: EmojiUtils ===
 
-// Module 4993 (EmojiUtils)
-import AvatarUtilsDefault from "AvatarUtils" /* 1413 */;
-import ImageUtils from "ImageUtils" /* 1492 */;
-import PremiumUtilsDefault from "PremiumUtils" /* 2174 */;
-import EmojiTypes from "EmojiTypes" /* 4992 */;
-import EmojiUtilsPlatformedDefault from "EmojiUtilsPlatformed" /* 4999 */;
+// Module 4994 (EmojiUtils)
+import AvatarUtilsDefault from "AvatarUtils" /* 1414 */;
+import ImageUtils from "ImageUtils" /* 1493 */;
+import PremiumUtilsDefault from "PremiumUtils" /* 2175 */;
+import EmojiTypes from "EmojiTypes" /* 4993 */;
+import EmojiUtilsPlatformedDefault from "EmojiUtilsPlatformed" /* 5000 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
-import EmojiPackStore from "EmojiPackStore" /* 4994 */;
-import PermissionStore from "PermissionStore" /* 4975 */;
-import UserStore from "UserStore" /* 1387 */;
+import EmojiPackStore from "EmojiPackStore" /* 4995 */;
+import PermissionStore from "PermissionStore" /* 4976 */;
+import UserStore from "UserStore" /* 1388 */;
 
-const PremiumTypeUtils = isPremiumResult(2109);
-const CreatorMonetizationRestrictionsUtils = isPremiumResult(4967);
-const RoleSubscriptionEmojiUtils = isPremiumResult(4997);
+const PremiumTypeUtils = isPremiumResult(2110);
+const CreatorMonetizationRestrictionsUtils = isPremiumResult(4968);
+const RoleSubscriptionEmojiUtils = isPremiumResult(4998);
 require = fn;
 function getEmojiUnavailableReason(forceIncludeExternalGuilds) {
   ({ emoji, channel, guildId } = forceIncludeExternalGuilds);
@@ -178,13 +178,13 @@ let closure_21 = async function _getEmojiColors() {
   await EmojiUtilsPlatformedDefault.getEmojiColors(closure_0);
   return value;
 };
-const ChannelRecord = fn(4896);
+const ChannelRecord = fn(4897);
 ({ isGuildTextChannelType: hasOwnProperty, isGuildVocalChannelType: closure_6 } = ChannelRecord);
 const Permissions = fn(1071).Permissions;
-const EmojiConstants = fn(1390);
+const EmojiConstants = fn(1391);
 ({ EMOJI_MAX_FILESIZE: closure_10, EMOJI_MAX_LENGTH: closure_11, EMOJI_RE: closure_12, EmojiDisabledReasons } = EmojiConstants);
 ({ EmojiIntention: closure_14, isExternalEmojiAllowedForIntention: closure_15 } = EmojiConstants);
-const PremiumTypes = fn(1389).PremiumTypes;
+const PremiumTypes = fn(1390).PremiumTypes;
 const items = [, ];
 ({ PREMIUM_LOCKED: arr[0], ROLE_SUBSCRIPTION_LOCKED: arr[1] } = EmojiDisabledReasons);
 const set = new Set(items);

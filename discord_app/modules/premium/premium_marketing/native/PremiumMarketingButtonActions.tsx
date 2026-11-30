@@ -1,9 +1,9 @@
 // === Module 9407: PremiumMarketingButtonActions ===
 
 // Module 9407 (PremiumMarketingButtonActions)
-import CollectiblesActionCreators from "CollectiblesActionCreators" /* 6310 */;
-import AnalyticsLocationDefault from "AnalyticsLocation" /* 6380 */;
-import openUserSettings from "openUserSettings" /* 8109 */;
+import CollectiblesActionCreators from "CollectiblesActionCreators" /* 6311 */;
+import AnalyticsLocationDefault from "AnalyticsLocation" /* 6381 */;
+import openUserSettings from "openUserSettings" /* 8110 */;
 import premium_ProductIds from "premium/ProductIds" /* 9114 */;
 import openPremiumPlanSelectionActionSheetDefault from "openPremiumPlanSelectionActionSheet" /* 9117 */;
 import cta_button from "cta_button" /* 9172 */;
@@ -15,7 +15,7 @@ import PromotionsStore from "PromotionsStore" /* 9163 */;
 const require = globalThis.__r;
 
 require = fn;
-const PremiumTypes = fn(1389).PremiumTypes;
+const PremiumTypes = fn(1390).PremiumTypes;
 const Constants = fn(1071);
 ({ AnalyticsSections: hasOwnProperty, AnalyticsObjects: closure_6, AnalyticsObjectTypes: metroImportDefault, UserSettingsSections: closure_8 } = Constants);
 const size = fn(2);

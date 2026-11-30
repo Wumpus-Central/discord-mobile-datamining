@@ -1,7 +1,7 @@
 // === Module 9649: ProfileEffectsAbstractUI ===
 
 // Module 9649 (ProfileEffectsAbstractUI)
-import assetHelpers from "assetHelpers" /* 7261 */;
+import assetHelpers from "assetHelpers" /* 7262 */;
 import _modDef9650 from "module_9650" /* 9650 */;
 import _modDef9651 from "module_9651" /* 9651 */;
 import _modDef9652 from "module_9652" /* 9652 */;

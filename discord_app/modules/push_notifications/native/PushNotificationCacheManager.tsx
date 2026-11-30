@@ -3,8 +3,8 @@
 // Module 19877 (PushNotificationCacheManager)
 import PushNotificationDefault from "PushNotification" /* 10279 */;
 import MultiAccountStore from "MultiAccountStore" /* 13394 */;
-import UserStore from "UserStore" /* 1387 */;
-import AutomaticLifecycleManager from "AutomaticLifecycleManager" /* 7475 */;
+import UserStore from "UserStore" /* 1388 */;
+import AutomaticLifecycleManager from "AutomaticLifecycleManager" /* 7476 */;
 
 const prototype = function PushNotificationCacheManager() {
   const applyArgumentsResult = HermesBuiltin.applyArguments(new.target, new.target);
@@ -42,7 +42,7 @@ const prototype = function PushNotificationCacheManager() {
       } else {
         obj4 = {};
         const item = validUsers.forEach((id) => {
-          obj4[id.id] = applyArgumentsResult(5099).getUserTag(id, { identifiable: "always" });
+          obj4[id.id] = applyArgumentsResult(5100).getUserTag(id, { identifiable: "always" });
         });
         obj3 = obj4;
       }

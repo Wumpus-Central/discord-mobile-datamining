@@ -1,7 +1,7 @@
 // === Module 9873: useBadgeDirectoryBadgeIndicators ===
 
 // Module 9873 (useBadgeDirectoryBadgeIndicators)
-import BadgeDirectoryActionCreators from "BadgeDirectoryActionCreators" /* 6388 */;
+import BadgeDirectoryActionCreators from "BadgeDirectoryActionCreators" /* 6389 */;
 import BadgeUtils from "BadgeUtils" /* 9872 */;
 import noop from "module_19" /* 19 */;
 import BadgeDirectorySeenStore from "BadgeDirectorySeenStore" /* 9874 */;

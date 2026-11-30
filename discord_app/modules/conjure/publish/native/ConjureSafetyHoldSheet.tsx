@@ -2,8 +2,8 @@
 
 // Module 18474 (ConjureSafetyHoldSheet)
 import nativeDefault from "native" /* 575 */;
-import _modDef4245 from "module_4245" /* 4245 */;
-import ActionSheetActionCreators from "ActionSheetActionCreators" /* 5257 */;
+import _modDef4246 from "module_4246" /* 4246 */;
+import ActionSheetActionCreators from "ActionSheetActionCreators" /* 5258 */;
 import conjurePublishConnection from "conjurePublishConnection" /* 11473 */;
 import useConjureSafetyRecheckDefault from "useConjureSafetyRecheck" /* 18475 */;
 import noop from "module_19" /* 19 */;
@@ -22,9 +22,9 @@ function ConjureSafetyHoldSheet(projectId) {
   if (tmp4 != null) {
     status = tmp4.status;
   }
-  const obj3 = { header: closure_4(projectId(7507).BottomSheetTitleHeader, { title: conjureSafetyHoldCopy.title }), children: null };
+  const obj3 = { header: closure_4(projectId(7508).BottomSheetTitleHeader, { title: conjureSafetyHoldCopy.title }), children: null };
   const obj5 = { style: tmp.content, children: null };
-  items = [closure_4(projectId(5634).Text, { variant: "body-md/normal", color: "text-muted", children: conjureSafetyHoldCopy.body }), , , ];
+  items = [closure_4(projectId(5635).Text, { variant: "body-md/normal", color: "text-muted", children: conjureSafetyHoldCopy.body }), , , ];
   let tmp9Result = null;
   if (null != conjureSafetyRecheckNotice) {
     const obj7 = { variant: "body-md/medium", color: closure_7[conjureSafetyRecheckNotice.type], accessibilityRole: null, accessibilityLiveRegion: "polite", children: null };
@@ -34,14 +34,14 @@ function ConjureSafetyHoldSheet(projectId) {
     }
     obj7.accessibilityRole = str2;
     obj7.children = conjureSafetyRecheckNotice.message;
-    tmp9Result = closure_4(tmp5(5634).Text, obj7);
+    tmp9Result = closure_4(tmp5(5635).Text, obj7);
   }
   items[1] = tmp9Result;
   let tmp9Result2 = null;
   if ("cleared" !== status) {
     const obj8 = { variant: "primary", text: null, loading: null, onPress: null };
     const intl = tmp5(1112).intl;
-    obj8.text = intl.string(_modDef4245["nmwy0/"]);
+    obj8.text = intl.string(_modDef4246["nmwy0/"]);
     let status1;
     if (tmp4 != null) {
       status1 = tmp4.status;
@@ -50,7 +50,7 @@ function ConjureSafetyHoldSheet(projectId) {
     obj8.onPress = function onPress() {
       return conjurePublishConnection.requestConjureSafetyRecheck(projectId);
     };
-    tmp9Result2 = closure_4(tmp5(5641).Button, obj8);
+    tmp9Result2 = closure_4(tmp5(5642).Button, obj8);
   }
   items[2] = tmp9Result2;
   let str4 = "secondary";
@@ -63,17 +63,17 @@ function ConjureSafetyHoldSheet(projectId) {
   obj9.onPress = function close() {
     ActionSheetActionCreatorsDefault.hideActionSheet(ConjureSafetyHoldSheet);
   };
-  items[3] = closure_4(projectId(5641).Button, obj9);
+  items[3] = closure_4(projectId(5642).Button, obj9);
   obj5.children = items;
   obj3.children = closure_5(View, obj5);
-  return closure_4(projectId(7546).ActionSheet, obj3);
+  return closure_4(projectId(7547).ActionSheet, obj3);
 }
 const View = fn(17).View;
 const jsxProd = fn(21);
 ({ jsx: closure_4, jsxs: hasOwnProperty } = jsxProd);
 ConjureSafetyHoldSheet = "ConjureSafetyHoldSheet";
 let closure_7 = { critical: "text-feedback-critical", warning: "text-feedback-warning", info: "text-muted" };
-const createStyles = fn(5043);
+const createStyles = fn(5044);
 const obj2 = { content: { gap: nativeDefault.space.PX_16 } };
 let closure_8 = createStyles.createStyles(obj2);
 const size = fn(2);

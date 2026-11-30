@@ -2,7 +2,7 @@
 
 // Module 10813 (gif_picker/GIFPickerUtils)
 import util from "util" /* 1112 */;
-import URLUtilsDefault from "URLUtils" /* 1380 */;
+import URLUtilsDefault from "URLUtils" /* 1381 */;
 import AttachmentUrlUtilsAll from "AttachmentUrlUtils" /* 8998 */;
 import noop from "module_19" /* 19 */;
 

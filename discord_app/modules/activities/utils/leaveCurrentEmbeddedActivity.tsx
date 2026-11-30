@@ -2,7 +2,7 @@
 
 // Module 10001 (leaveCurrentEmbeddedActivity)
 import leaveEmbeddedActivity from "leaveEmbeddedActivity" /* 10002 */;
-import EmbeddedActivitiesStore from "EmbeddedActivitiesStore" /* 4891 */;
+import EmbeddedActivitiesStore from "EmbeddedActivitiesStore" /* 4892 */;
 
 require = fn;
 const size = fn(2);

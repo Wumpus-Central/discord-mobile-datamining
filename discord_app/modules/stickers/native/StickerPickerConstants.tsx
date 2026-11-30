@@ -1,8 +1,8 @@
 // === Module 10802: StickerPickerConstants ===
 
 // Module 10802 (StickerPickerConstants)
-import StickersTypes from "StickersTypes" /* 6780 */;
-import ExpressionPickerConstants from "ExpressionPickerConstants" /* 1227 */;
+import StickersTypes from "StickersTypes" /* 6781 */;
+import ExpressionPickerConstants from "ExpressionPickerConstants" /* 1228 */;
 import size from "module_2" /* 2 */;
 
 const PADDING_VERTICAL = ExpressionPickerConstants.PADDING_VERTICAL;

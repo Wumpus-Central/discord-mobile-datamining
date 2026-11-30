@@ -1,7 +1,7 @@
 // === Module 20263: useHighlightedCreatorGuildDetails ===
 
 // Module 20263 (useHighlightedCreatorGuildDetails)
-import AvatarUtilsDefault from "AvatarUtils" /* 1413 */;
+import AvatarUtilsDefault from "AvatarUtils" /* 1414 */;
 import useFetchHighlightedCreatorGuildDetailsDefault from "useFetchHighlightedCreatorGuildDetails" /* 20264 */;
 import noop from "module_19" /* 19 */;
 

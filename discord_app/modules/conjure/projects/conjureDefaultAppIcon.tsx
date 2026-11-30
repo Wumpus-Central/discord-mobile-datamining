@@ -2,7 +2,7 @@
 
 // Module 11569 (conjureDefaultAppIcon)
 import _modDef671 from "module_671" /* 671 */;
-import ColorUtils from "ColorUtils" /* 5040 */;
+import ColorUtils from "ColorUtils" /* 5041 */;
 import GuildProfileConstants from "GuildProfileConstants" /* 8727 */;
 import rawDefault from "raw" /* 9816 */;
 import size from "module_2" /* 2 */;

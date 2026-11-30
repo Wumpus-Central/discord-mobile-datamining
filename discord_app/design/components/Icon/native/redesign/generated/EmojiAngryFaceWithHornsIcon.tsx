@@ -2,7 +2,7 @@
 
 // Module 16991 (EmojiAngryFaceWithHornsIcon)
 import nativeDefault from "native" /* 575 */;
-import BaseIconImage from "BaseIconImage" /* 5729 */;
+import BaseIconImage from "BaseIconImage" /* 5730 */;
 import _mod16992 from "module_16992" /* 16992 */;
 import noop from "module_19" /* 19 */;
 

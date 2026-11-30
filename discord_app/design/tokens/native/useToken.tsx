@@ -1,11 +1,11 @@
-// === Module 5607: useToken ===
+// === Module 5608: useToken ===
 
-// Module 5607 (useToken)
+// Module 5608 (useToken)
 import applyDefault from "apply" /* 12 */;
 import nativeDefault from "native" /* 575 */;
-import native from "native" /* 5104 */;
+import native from "native" /* 5105 */;
 
-const SemanticColorContext = obj(5207);
+const SemanticColorContext = obj(5208);
 require = fn;
 const map = new Map();
 const keys = Object.keys(nativeDefault.colors);

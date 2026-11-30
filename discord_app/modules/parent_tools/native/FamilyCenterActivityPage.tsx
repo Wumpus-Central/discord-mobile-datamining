@@ -2,8 +2,8 @@
 
 // Module 16387 (FamilyCenterActivityPage)
 import nativeDefault from "native" /* 575 */;
-import common_SafeAreaView from "common/SafeAreaView" /* 7480 */;
-import useUserLinks from "useUserLinks" /* 8212 */;
+import common_SafeAreaView from "common/SafeAreaView" /* 7481 */;
+import useUserLinks from "useUserLinks" /* 8213 */;
 import FamilyCenterDataConfirmationDefault from "FamilyCenterDataConfirmation" /* 12602 */;
 import FamilyCenterParentalConsentNoticeDefault from "FamilyCenterParentalConsentNotice" /* 16388 */;
 import FamilyCenterActivityBannerDefault from "FamilyCenterActivityBanner" /* 16390 */;
@@ -16,7 +16,7 @@ get_ActivityIndicator = fn(17);
 ({ View: c3, ScrollView: closure_4 } = get_ActivityIndicator);
 const jsxProd = fn(21);
 ({ jsx: hasOwnProperty, Fragment: closure_6, jsxs: metroImportDefault } = jsxProd);
-const createStyles = fn(5043);
+const createStyles = fn(5044);
 let obj2 = { scrollView: { flex: 1 }, dataConfirmation: { marginTop: nativeDefault.space.PX_8 }, container: null };
 let obj3 = { marginTop: nativeDefault.space.PX_8 };
 obj2.container = { paddingHorizontal: nativeDefault.space.PX_16, paddingBottom: nativeDefault.space.PX_16 };

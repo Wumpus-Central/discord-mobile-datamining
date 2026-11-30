@@ -2,7 +2,7 @@
 
 // Module 14234 (PlaystationNeutralIcon)
 import nativeDefault from "native" /* 575 */;
-import BaseIconImage from "BaseIconImage" /* 5729 */;
+import BaseIconImage from "BaseIconImage" /* 5730 */;
 import _mod14235 from "module_14235" /* 14235 */;
 import noop from "module_19" /* 19 */;
 

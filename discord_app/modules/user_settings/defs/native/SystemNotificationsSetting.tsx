@@ -2,7 +2,7 @@
 
 // Module 17118 (SystemNotificationsSetting)
 import util from "util" /* 1112 */;
-import NativePermissionManagerModuleDefault from "NativePermissionManagerModule" /* 7879 */;
+import NativePermissionManagerModuleDefault from "NativePermissionManagerModule" /* 7880 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 
 require = fn;
@@ -79,7 +79,7 @@ let closure_8 = async function _handleEnableSystemNotification() {
   }
 };
 const AnalyticEvents = fn(1071).AnalyticEvents;
-let closure_5 = fn(7872).NotificationAuthorizationStatus;
+let closure_5 = fn(7873).NotificationAuthorizationStatus;
 const NotificationPermissionConstants = fn(13391);
 ({ EventActionType: closure_6, EventActionLocation: metroImportDefault } = NotificationPermissionConstants);
 const SettingBuilders = fn(11972);

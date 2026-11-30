@@ -2,7 +2,7 @@
 
 // Module 17851 (useFavoritesGuildCategoryLongPress)
 import util from "util" /* 1112 */;
-import FavoritesUtils from "FavoritesUtils" /* 4917 */;
+import FavoritesUtils from "FavoritesUtils" /* 4918 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;

@@ -1,7 +1,7 @@
 // === Module 10750: FavoritesSpotIllustration ===
 
 // Module 10750 (FavoritesSpotIllustration)
-import assetHelpers from "assetHelpers" /* 7261 */;
+import assetHelpers from "assetHelpers" /* 7262 */;
 import _modDef10751 from "module_10751" /* 10751 */;
 import _modDef10752 from "module_10752" /* 10752 */;
 import _modDef10753 from "module_10753" /* 10753 */;

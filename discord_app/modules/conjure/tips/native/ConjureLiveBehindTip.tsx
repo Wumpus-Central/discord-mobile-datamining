@@ -2,7 +2,7 @@
 
 // Module 18701 (ConjureLiveBehindTip)
 import util from "util" /* 1112 */;
-import _modDef4245 from "module_4245" /* 4245 */;
+import _modDef4246 from "module_4246" /* 4246 */;
 import UploadIcon from "UploadIcon" /* 9703 */;
 import useConjureStartPublishDefault from "useConjureStartPublish" /* 18478 */;
 import ConjureTipHintDefault from "ConjureTipHint" /* 18696 */;
@@ -14,7 +14,7 @@ function LiveBehindHint(arg0) {
   closure_0 = useConjureStartPublishDefault(projectId, publish);
   const obj = { icon: UploadIcon.UploadIcon, onDismiss, children: null };
   const intl = util.intl;
-  obj.children = intl.format(_modDef4245.fWfeZ8, {
+  obj.children = intl.format(_modDef4246.fWfeZ8, {
     onPublish() {
       return closure_0("outdated_notice");
     }

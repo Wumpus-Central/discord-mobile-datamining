@@ -5,14 +5,14 @@ import DispatcherDefault from "Dispatcher" /* 572 */;
 import DurationsDefault from "Durations" /* 1088 */;
 import ComponentDispatchUtils from "ComponentDispatchUtils" /* 1107 */;
 import util from "util" /* 1112 */;
-import EmojiUtils from "EmojiUtils" /* 4993 */;
-import MessageReactionsTypes from "MessageReactionsTypes" /* 5625 */;
-import AlertActionCreatorsDefault from "AlertActionCreators" /* 6046 */;
-import ThreadActionCreatorsDefault from "ThreadActionCreators" /* 8114 */;
+import EmojiUtils from "EmojiUtils" /* 4994 */;
+import MessageReactionsTypes from "MessageReactionsTypes" /* 5626 */;
+import AlertActionCreatorsDefault from "AlertActionCreators" /* 6047 */;
+import ThreadActionCreatorsDefault from "ThreadActionCreators" /* 8115 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
-import ChannelStore from "ChannelStore" /* 4892 */;
-import MessageStore from "MessageStore" /* 6391 */;
+import ChannelStore from "ChannelStore" /* 4893 */;
+import MessageStore from "MessageStore" /* 6392 */;
 
 require = fn;
 function checkReactionResponse(arg0, fn, isRetry) {
@@ -786,7 +786,7 @@ let closure_23 = async function _removeReaction(arg0) {
                   if (burst != null) {
                     burst = burst.burst;
                   }
-                  const AccessibilityAnnouncer = channelId(5050).AccessibilityAnnouncer;
+                  const AccessibilityAnnouncer = channelId(5051).AccessibilityAnnouncer;
                   intl = channelId(1112).intl;
                   if (!burst) {
                     const obj6 = { name: tmp2.name };

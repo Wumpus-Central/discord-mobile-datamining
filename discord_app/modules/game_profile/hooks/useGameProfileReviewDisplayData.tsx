@@ -2,7 +2,7 @@
 
 // Module 14190 (useGameProfileReviewDisplayData)
 import util from "util" /* 1112 */;
-import GameDetectionTypes from "GameDetectionTypes" /* 2162 */;
+import GameDetectionTypes from "GameDetectionTypes" /* 2163 */;
 import SteamReleaseStatus from "SteamReleaseStatus" /* 8767 */;
 import calculateSteamReviewScoreDescription from "calculateSteamReviewScoreDescription" /* 14180 */;
 import GameProfileReviewUtils from "GameProfileReviewUtils" /* 14181 */;

@@ -2,8 +2,8 @@
 
 // Module 13572 (useMultiPerkStatusValues)
 import util from "util" /* 1112 */;
-import _modDef2879 from "module_2879" /* 2879 */;
-import GuildPowerupsConstants from "GuildPowerupsConstants" /* 8298 */;
+import _modDef2880 from "module_2880" /* 2880 */;
+import GuildPowerupsConstants from "GuildPowerupsConstants" /* 8299 */;
 import usePowerupActiveStatus from "usePowerupActiveStatus" /* 13498 */;
 import size from "module_2" /* 2 */;
 
@@ -40,7 +40,7 @@ export default function useMultiPerkStatusValues(powerups) {
     } else if (someResult) {
       const obj3 = { type: "active", statusText: null };
       const intl = util.intl;
-      obj3.statusText = intl.string(_modDef2879.FFLkmx);
+      obj3.statusText = intl.string(_modDef2880.FFLkmx);
       tmp4 = obj3;
     }
     const reduced1 = powerupsActiveStatuses.reduce((acc, type) => {

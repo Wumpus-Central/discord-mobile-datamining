@@ -2,7 +2,7 @@
 
 // Module 18345 (PaintbrushThinIcon)
 import nativeDefault from "native" /* 575 */;
-import BaseIconImage from "BaseIconImage" /* 5729 */;
+import BaseIconImage from "BaseIconImage" /* 5730 */;
 import _mod18346 from "module_18346" /* 18346 */;
 import noop from "module_19" /* 19 */;
 

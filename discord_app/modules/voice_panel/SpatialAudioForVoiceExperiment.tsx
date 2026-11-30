@@ -1,7 +1,7 @@
-// === Module 5999: SpatialAudioForVoiceExperiment ===
+// === Module 6000: SpatialAudioForVoiceExperiment ===
 
-// Module 5999 (SpatialAudioForVoiceExperiment)
-import ApexExperiment from "ApexExperiment" /* 1451 */;
+// Module 6000 (SpatialAudioForVoiceExperiment)
+import ApexExperiment from "ApexExperiment" /* 1452 */;
 import size from "module_2" /* 2 */;
 
 const obj = { name: "2026-05-spatial-audio-for-voice", kind: "user", defaultConfig: { enabled: false, defaultOn: false, positioningModel: "" }, variations: null };

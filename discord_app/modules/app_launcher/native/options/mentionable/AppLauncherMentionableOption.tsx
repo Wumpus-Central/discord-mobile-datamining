@@ -3,9 +3,9 @@
 // Module 13153 (AppLauncherMentionableOption)
 import initialize from "initialize" /* 504 */;
 import nativeDefault from "native" /* 575 */;
-import native from "native" /* 1186 */;
-import asyncRequireImpl from "asyncRequireImpl" /* 2120 */;
-import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5257 */;
+import native from "native" /* 1187 */;
+import asyncRequireImpl from "asyncRequireImpl" /* 2121 */;
+import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5258 */;
 import UserCircleIcon from "UserCircleIcon" /* 11412 */;
 import AppLauncherOptionIconDefault from "AppLauncherOptionIcon" /* 13154 */;
 import AppLauncherMentionableListActionSheet from "AppLauncherMentionableListActionSheet" /* 13155 */;
@@ -13,9 +13,9 @@ import AppLauncherRoleListActionSheet from "AppLauncherRoleListActionSheet" /* 1
 import UsernameTextDefault from "UsernameText" /* 13157 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
-import AccessibilityStore from "AccessibilityStore" /* 5044 */;
-import GuildRoleStore from "GuildRoleStore" /* 4949 */;
-import UserStore from "UserStore" /* 1387 */;
+import AccessibilityStore from "AccessibilityStore" /* 5045 */;
+import GuildRoleStore from "GuildRoleStore" /* 4950 */;
+import UserStore from "UserStore" /* 1388 */;
 
 require = fn;
 function MentionableIcon(mentionable) {
@@ -45,7 +45,7 @@ function MentionableIcon(mentionable) {
 }
 const StatusTypes = fn(1082).StatusTypes;
 const jsx = fn(21).jsx;
-const createStyles = fn(5043);
+const createStyles = fn(5044);
 let obj2 = { iconWrapper: { backgroundColor: nativeDefault.colors.BACKGROUND_MOD_SUBTLE } };
 let closure_10 = createStyles.createStyles(obj2);
 const size = fn(2);

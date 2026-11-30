@@ -1,8 +1,8 @@
 // === Module 16128: useFetchNameplate ===
 
 // Module 16128 (useFetchNameplate)
-import utils from "utils" /* 2110 */;
-import CollectiblesItemType from "CollectiblesItemType" /* 2113 */;
+import utils from "utils" /* 2111 */;
+import CollectiblesItemType from "CollectiblesItemType" /* 2114 */;
 import useFetchCollectiblesProduct from "useFetchCollectiblesProduct" /* 11621 */;
 import size from "module_2" /* 2 */;
 

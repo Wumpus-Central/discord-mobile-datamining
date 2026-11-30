@@ -1,8 +1,8 @@
 // === Module 10086: isApplicationAgeRestricted ===
 
 // Module 10086 (isApplicationAgeRestricted)
-import utils from "utils" /* 5672 */;
-import ApplicationStore from "ApplicationStore" /* 2165 */;
+import utils from "utils" /* 5673 */;
+import ApplicationStore from "ApplicationStore" /* 2166 */;
 
 require = fn;
 const size = fn(2);

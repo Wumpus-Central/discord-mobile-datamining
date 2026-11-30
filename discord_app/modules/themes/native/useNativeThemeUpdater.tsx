@@ -2,7 +2,7 @@
 
 // Module 19356 (useNativeThemeUpdater)
 import noop from "module_19" /* 19 */;
-import ThemeStore from "ThemeStore" /* 1191 */;
+import ThemeStore from "ThemeStore" /* 1192 */;
 
 const require = fn;
 const size = fn(2);

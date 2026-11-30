@@ -2,12 +2,12 @@
 
 // Module 20105 (GuildSettingsModalIntegrationCommand)
 import nativeDefault from "native" /* 575 */;
-import NavigatorHeader from "NavigatorHeader" /* 7191 */;
+import NavigatorHeader from "NavigatorHeader" /* 7192 */;
 import useGuildSettingsAppIntegrationDefault from "useGuildSettingsAppIntegration" /* 20074 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
-import GuildMemberStore from "GuildMemberStore" /* 4955 */;
+import GuildMemberStore from "GuildMemberStore" /* 4956 */;
 import IntegrationPermissionStore from "IntegrationPermissionStore" /* 20077 */;
 
 require = fn;
@@ -65,10 +65,10 @@ function CommandPermissions(guildId) {
     if (1 === tmp7) {
       dependencyMap = 0;
       closure_128_0 = tmp26;
-      closure_129_11(new tmp3(5793)(closure_128_0));
+      closure_129_11(new tmp3(5794)(closure_128_0));
       closure_129_10(false);
       c5 = 3;
-      new tmp3(5793)(closure_128_0);
+      new tmp3(5794)(closure_128_0);
     } else if (arg0 === 1) {
       c5 = 3;
       throw value;
@@ -158,7 +158,7 @@ function CommandPermissions(guildId) {
 }
 const jsxProd = fn(21);
 ({ jsx: closure_9, jsxs: closure_10, Fragment: closure_11 } = jsxProd);
-const createStyles = fn(5043);
+const createStyles = fn(5044);
 let obj2 = { form: { flex: 1, backgroundColor: nativeDefault.colors.BACKGROUND_BASE_LOWER }, formContent: null, icon: null, headerText: null };
 const obj3 = { flex: 1, backgroundColor: nativeDefault.colors.BACKGROUND_BASE_LOWER };
 obj2.formContent = { paddingTop: nativeDefault.space.PX_16, paddingHorizontal: nativeDefault.space.PX_12 };

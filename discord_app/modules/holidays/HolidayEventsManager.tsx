@@ -6,10 +6,10 @@ import HolidayEventsConfigDefault from "HolidayEventsConfig" /* 19768 */;
 import HolidayEventsUtilsDefault from "HolidayEventsUtils" /* 19770 */;
 import SoundpackActions from "SoundpackActions" /* 19771 */;
 import setIncomingRingtone from "setIncomingRingtone" /* 19772 */;
-import ApexExperimentStore from "ApexExperimentStore" /* 1246 */;
+import ApexExperimentStore from "ApexExperimentStore" /* 1247 */;
 import SoundpackStore from "SoundpackStore" /* 10301 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
-import AutomaticLifecycleManager from "AutomaticLifecycleManager" /* 7475 */;
+import AutomaticLifecycleManager from "AutomaticLifecycleManager" /* 7476 */;
 
 require = fn;
 const Soundpacks = fn(10302).Soundpacks;

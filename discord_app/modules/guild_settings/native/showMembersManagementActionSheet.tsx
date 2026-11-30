@@ -1,9 +1,9 @@
 // === Module 18446: showMembersManagementActionSheet ===
 
 // Module 18446 (showMembersManagementActionSheet)
-import asyncRequireImpl from "asyncRequireImpl" /* 2120 */;
-import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5257 */;
-import UserStore from "UserStore" /* 1387 */;
+import asyncRequireImpl from "asyncRequireImpl" /* 2121 */;
+import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5258 */;
+import UserStore from "UserStore" /* 1388 */;
 
 require = fn;
 const size = fn(2);
@@ -20,8 +20,8 @@ export default function showMembersManagementActionSheet(guild) {
   };
   items = [obj];
   if (canPrune == null) {
-    canPrune = tmp(7622).canPruneGuildMembers(guild, UserStore.getCurrentUser());
-    const tmpResult = tmp(7622);
+    canPrune = tmp(7623).canPruneGuildMembers(guild, UserStore.getCurrentUser());
+    const tmpResult = tmp(7623);
   }
   if (canPrune) {
     const obj2 = { label: null, onPress: null, isDestructive: true };
@@ -32,8 +32,8 @@ export default function showMembersManagementActionSheet(guild) {
     };
     items.push(obj2);
   }
-  const result = guild(7543).showSimpleActionSheet({ key: "GuildSettingsMembersMore", options: items, hasIcons: false });
-  const tmpResult2 = guild(7543);
+  const result = guild(7544).showSimpleActionSheet({ key: "GuildSettingsMembersMore", options: items, hasIcons: false });
+  const tmpResult2 = guild(7544);
 };
 export function getMembersManagementActions(guild) {
   guild = guild.guild;
@@ -46,8 +46,8 @@ export function getMembersManagementActions(guild) {
   };
   items = [obj];
   if (canPrune == null) {
-    canPrune = tmp(7622).canPruneGuildMembers(guild, UserStore.getCurrentUser());
-    const tmpResult = tmp(7622);
+    canPrune = tmp(7623).canPruneGuildMembers(guild, UserStore.getCurrentUser());
+    const tmpResult = tmp(7623);
   }
   if (canPrune) {
     const obj2 = { label: null, action: null, variant: "destructive" };

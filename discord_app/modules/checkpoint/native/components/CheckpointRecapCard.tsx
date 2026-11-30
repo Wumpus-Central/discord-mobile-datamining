@@ -2,8 +2,8 @@
 
 // Module 12922 (CheckpointRecapCard)
 import nativeDefault from "native" /* 575 */;
-import _modDef1654 from "module_1654" /* 1654 */;
-import CheckpointCharacterAccessibilityUtils from "CheckpointCharacterAccessibilityUtils" /* 6764 */;
+import _modDef1655 from "module_1655" /* 1655 */;
+import CheckpointCharacterAccessibilityUtils from "CheckpointCharacterAccessibilityUtils" /* 6765 */;
 import CheckpointCardFrameDefault from "CheckpointCardFrame" /* 12643 */;
 import useCheckpointCharacterImagesDefault from "useCheckpointCharacterImages" /* 12648 */;
 import useCheckpointCompositeRevealStyleDefault from "useCheckpointCompositeRevealStyle" /* 12650 */;
@@ -37,8 +37,8 @@ export default function CheckpointRecapCard(character) {
     bound = Math.min(Math.max(maxHeight / 268, 0.75), maxScale);
   }
   const tmp4 = useCheckpointCompositeRevealStyleDefault(tmp3);
-  const characterCardColorPalette = character(6422).getCharacterCardColorPalette(character);
-  const obj2 = character(6422);
+  const characterCardColorPalette = character(6423).getCharacterCardColorPalette(character);
+  const obj2 = character(6423);
   items = [character];
   const memo = noop.useMemo(() => {
     let checkpointCharacterAccessibilityLabel = null;
@@ -49,7 +49,7 @@ export default function CheckpointRecapCard(character) {
   }, items);
   const obj4 = { style: tmp4, children: null };
   const obj5 = { images: tmp3, cardColorPalette: characterCardColorPalette, canvasWidth: 200, canvasHeight: 268, scale: bound, clydeSize: 28, characterLayout: rect, children: null };
-  const obj3 = character(6422);
+  const obj3 = character(6423);
   const obj6 = { path: null, x: null, color: null };
   const tmpResult = CheckpointCardFrameDefault;
   obj6.path = character(12651).YEAR_PATH;
@@ -57,7 +57,7 @@ export default function CheckpointRecapCard(character) {
   obj6.color = obj3.getCardColors(characterCardColorPalette).primaryBackgroundColor;
   obj5.children = jsx(CheckpointShareCardYearDefault, { path: null, x: null, color: null });
   obj4.children = <tmpResult images={tmp3} cardColorPalette={characterCardColorPalette} canvasWidth={200} canvasHeight={268} scale={bound} clydeSize={28} characterLayout={rect}>{null}</tmpResult>;
-  const tmp13 = jsx(_modDef1654.View, { style: tmp4, children: null });
+  const tmp13 = jsx(_modDef1655.View, { style: tmp4, children: null });
   if (null == memo) {
     const obj7 = { accessibilityElementsHidden: true, importantForAccessibility: "no-hide-descendants", children: tmp13 };
     let obj8 = obj7;

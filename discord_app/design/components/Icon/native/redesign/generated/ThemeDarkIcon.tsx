@@ -2,7 +2,7 @@
 
 // Module 11760 (ThemeDarkIcon)
 import nativeDefault from "native" /* 575 */;
-import BaseIconImage from "BaseIconImage" /* 5729 */;
+import BaseIconImage from "BaseIconImage" /* 5730 */;
 import _mod11761 from "module_11761" /* 11761 */;
 import noop from "module_19" /* 19 */;
 

@@ -1,7 +1,7 @@
 // === Module 11238: NitroCoinSpotIllustration ===
 
 // Module 11238 (NitroCoinSpotIllustration)
-import assetHelpers from "assetHelpers" /* 7261 */;
+import assetHelpers from "assetHelpers" /* 7262 */;
 import _modDef11239 from "module_11239" /* 11239 */;
 import _modDef11240 from "module_11240" /* 11240 */;
 import _modDef11241 from "module_11241" /* 11241 */;

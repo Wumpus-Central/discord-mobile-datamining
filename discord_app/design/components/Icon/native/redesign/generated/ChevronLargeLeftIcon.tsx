@@ -2,7 +2,7 @@
 
 // Module 10819 (ChevronLargeLeftIcon)
 import nativeDefault from "native" /* 575 */;
-import BaseIconImage from "BaseIconImage" /* 5729 */;
+import BaseIconImage from "BaseIconImage" /* 5730 */;
 import _mod10820 from "module_10820" /* 10820 */;
 import noop from "module_19" /* 19 */;
 

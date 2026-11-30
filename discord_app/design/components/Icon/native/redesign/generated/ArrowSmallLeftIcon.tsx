@@ -2,7 +2,7 @@
 
 // Module 12876 (ArrowSmallLeftIcon)
 import nativeDefault from "native" /* 575 */;
-import BaseIconImage from "BaseIconImage" /* 5729 */;
+import BaseIconImage from "BaseIconImage" /* 5730 */;
 import _mod12877 from "module_12877" /* 12877 */;
 import noop from "module_19" /* 19 */;
 

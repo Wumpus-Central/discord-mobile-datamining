@@ -1,12 +1,12 @@
 // === Module 15422: AILoader ===
 
 // Module 15422 (AILoader)
-import _mod1654 from "module_1654" /* 1654 */;
-import timing_timing from "timing/timing" /* 5253 */;
+import _mod1655 from "module_1655" /* 1655 */;
+import timing_timing from "timing/timing" /* 5254 */;
 import AIGlyphText from "AIGlyphText" /* 15424 */;
 import noop from "module_19" /* 19 */;
 
-const _modDef1654 = _mod1654;
+const _modDef1655 = _mod1655;
 
 require = fn;
 function Slot(index) {
@@ -17,18 +17,18 @@ function Slot(index) {
   const stagger = index.stagger;
   const tmp = closure_13(size);
   const glyph = tmp;
-  const sharedValue = require("module_1654").useSharedValue(0);
+  const sharedValue = require("module_1655").useSharedValue(0);
   items = [cycle, index, sharedValue, stagger];
   const effect = cycle.useEffect(() => {
     const result = sharedValue.set(0);
     const result1 = c0 * stagger;
-    const obj = _mod1654;
-    const obj2 = _mod1654;
+    const obj = _mod1655;
+    const obj2 = _mod1655;
     const obj3 = timing_timing;
-    const result2 = sharedValue.set(obj.withDelay(result1, obj2.withRepeat(obj3.withTiming(1, { duration: cycle, easing: _mod1654.Easing.linear }, "animate-always"), -1)));
+    const result2 = sharedValue.set(obj.withDelay(result1, obj2.withRepeat(obj3.withTiming(1, { duration: cycle, easing: _mod1655.Easing.linear }, "animate-always"), -1)));
     return () => c0(c2[5]).cancelAnimation(sharedValue);
   }, items);
-  let obj = require("module_1654");
+  let obj = require("module_1655");
   const items1 = [closure_14, trackStepAt, sharedValue, size];
   _require = undefined;
   importDefault = undefined;
@@ -49,9 +49,9 @@ function Slot(index) {
   AILoaderNativeTsx2.__workletHash = 5441538311625;
   AILoaderNativeTsx2.__initData = tmp5;
   let obj3 = { style: tmp.slot, children: null };
-  const animatedStyle = require("module_1654").useAnimatedStyle(AILoaderNativeTsx2);
-  let obj2 = require("module_1654");
-  obj3.children = jsx(_modDef1654.View, { style: animatedStyle, children: closure_7.map((children) => jsx(AIGlyphText.AIGlyphText, { size, color, allowFontScaling: false, style: glyph.glyph, children }, children)) });
+  const animatedStyle = require("module_1655").useAnimatedStyle(AILoaderNativeTsx2);
+  let obj2 = require("module_1655");
+  obj3.children = jsx(_modDef1655.View, { style: animatedStyle, children: closure_7.map((children) => jsx(AIGlyphText.AIGlyphText, { size, color, allowFontScaling: false, style: glyph.glyph, children }, children)) });
   return <stagger style={tmp.slot}>{null}</stagger>;
 }
 const View = fn(17).View;
@@ -76,7 +76,7 @@ let items1 = [tmp4, tmp5, tmp6];
 trackStepAt.__closure = items1;
 trackStepAt.__workletHash = 8339432593103;
 trackStepAt.__initData = tmp3;
-const createStyles = fn(5043);
+const createStyles = fn(5044);
 let closure_13 = createStyles.createStyles((width) => {
   const obj = { loader: { flexDirection: "row", gap: width * timestampProducer }, slot: { width, height: width, overflow: "hidden" }, glyph: { height: width } };
   return obj;
@@ -96,7 +96,7 @@ export const AILoader = noop.memo(function AILoader(size) {
   }
   const accessibilityLabel = size.accessibilityLabel;
   let num2;
-  const reducedMotion = num2.useContext(num(5104).AccessibilityPreferencesContext).reducedMotion;
+  const reducedMotion = num2.useContext(num(5105).AccessibilityPreferencesContext).reducedMotion;
   dependencyMap = reducedMotion.enabled ? closure_8 : closure_5;
   num2 = 0;
   if (!reducedMotion.enabled) {

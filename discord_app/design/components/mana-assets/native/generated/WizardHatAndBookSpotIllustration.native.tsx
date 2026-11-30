@@ -1,7 +1,7 @@
 // === Module 16430: WizardHatAndBookSpotIllustration ===
 
 // Module 16430 (WizardHatAndBookSpotIllustration)
-import assetHelpers from "assetHelpers" /* 7261 */;
+import assetHelpers from "assetHelpers" /* 7262 */;
 import _modDef16431 from "module_16431" /* 16431 */;
 import _modDef16432 from "module_16432" /* 16432 */;
 import _modDef16433 from "module_16433" /* 16433 */;

@@ -5,7 +5,7 @@ import usePendingFolderGuildIdsDefault from "usePendingFolderGuildIds" /* 12379 
 import GuildsBarFolderMenuItems from "GuildsBarFolderMenuItems" /* 18091 */;
 import GuildsBarAnimatedItemWrapperDefault from "GuildsBarAnimatedItemWrapper" /* 18098 */;
 import noop from "module_19" /* 19 */;
-import SelectedGuildStore from "SelectedGuildStore" /* 5076 */;
+import SelectedGuildStore from "SelectedGuildStore" /* 5077 */;
 
 require = fn;
 const EMPTY_STRING_SNOWFLAKE_ID = fn(1071).EMPTY_STRING_SNOWFLAKE_ID;
@@ -47,16 +47,16 @@ export default noop.memo(function GuildsBarPendingGuildFolder(id) {
   ({ accessibilityActions, onAccessibilityAction } = memo);
   const obj2 = id(504);
   const items2 = [id];
-  const sharedValue = id(1654).useSharedValue("" + id);
+  const sharedValue = id(1655).useSharedValue("" + id);
   const memo1 = noop.useMemo(() => ({
     onPress() {
-      const result = id(5259).triggerHapticFeedback(id(5259).HapticFeedbackTypes.IMPACT_LIGHT);
-      const obj = id(5259);
-      const result1 = closure_1(6991).toggleGuildFolderExpand(closure_1_0);
+      const result = id(5260).triggerHapticFeedback(id(5260).HapticFeedbackTypes.IMPACT_LIGHT);
+      const obj = id(5260);
+      const result1 = closure_1(6992).toggleGuildFolderExpand(closure_1_0);
     }
   }), items2);
-  const obj4 = { id: null, accessibilityActions: null, onAccessibilityAction: null, selected: null, unread: false, circle: false, styles: null, label: null, sharedId: null, cutouts: "JSON", overState: "Array", preventClipping: true, config: "/assets/images/platforms", externalChildren: 267, children: 267 };
-  const obj3 = id(1654);
+  const obj4 = { id: null, accessibilityActions: null, onAccessibilityAction: null, selected: null, unread: false, circle: false, styles: null, label: null, sharedId: null, cutouts: "JSON", overState: "Array", preventClipping: true, config: "/assets/images/platforms", externalChildren: 255, children: 255 };
+  const obj3 = id(1655);
   obj4.id = "" + id;
   obj4.accessibilityActions = accessibilityActions;
   obj4.onAccessibilityAction = onAccessibilityAction;
@@ -73,5 +73,5 @@ export default noop.memo(function GuildsBarPendingGuildFolder(id) {
   }
   obj4.externalChildren = tmp8Result;
   obj4.children = jsx(id(14682).HourglassIcon, {});
-  return jsx(GuildsBarAnimatedItemWrapperDefault, { id: null, accessibilityActions: null, onAccessibilityAction: null, selected: null, unread: false, circle: false, styles: null, label: null, sharedId: null, cutouts: "JSON", overState: "Array", preventClipping: true, config: "/assets/images/platforms", externalChildren: 267, children: 267 });
+  return jsx(GuildsBarAnimatedItemWrapperDefault, { id: null, accessibilityActions: null, onAccessibilityAction: null, selected: null, unread: false, circle: false, styles: null, label: null, sharedId: null, cutouts: "JSON", overState: "Array", preventClipping: true, config: "/assets/images/platforms", externalChildren: 255, children: 255 });
 });

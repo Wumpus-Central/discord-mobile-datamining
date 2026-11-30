@@ -6,8 +6,8 @@ import EmbeddedAppShimActionCreators from "EmbeddedAppShimActionCreators" /* 102
 import protocol from "protocol" /* 19725 */;
 import embeddedAppShimKeybindsDefault from "embeddedAppShimKeybinds" /* 19728 */;
 import parseLaunchTimingsDefault from "parseLaunchTimings" /* 19729 */;
-import FramesStore from "FramesStore" /* 6936 */;
-import AutomaticLifecycleManager from "AutomaticLifecycleManager" /* 7475 */;
+import FramesStore from "FramesStore" /* 6937 */;
+import AutomaticLifecycleManager from "AutomaticLifecycleManager" /* 7476 */;
 
 require = fn;
 function sendParentState(iframeId) {

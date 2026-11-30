@@ -2,14 +2,14 @@
 
 // Module 18664 (conjureSettingsAsks)
 import util from "util" /* 1112 */;
-import conjureChatTurns from "conjureChatTurns" /* 7660 */;
+import conjureChatTurns from "conjureChatTurns" /* 7661 */;
 import conjureSettingsRequest from "conjureSettingsRequest" /* 18530 */;
 import conjureRemixSettingsRequest from "conjureRemixSettingsRequest" /* 18665 */;
 import conjureSettingsSummary from "conjureSettingsSummary" /* 18666 */;
 import noop from "module_19" /* 19 */;
-import ChannelStore from "ChannelStore" /* 4892 */;
-import ConjureChatStore from "ConjureChatStore" /* 7659 */;
-import ConjureSettingsStore from "ConjureSettingsStore" /* 7710 */;
+import ChannelStore from "ChannelStore" /* 4893 */;
+import ConjureChatStore from "ConjureChatStore" /* 7660 */;
+import ConjureSettingsStore from "ConjureSettingsStore" /* 7711 */;
 
 const require = globalThis.__r;
 

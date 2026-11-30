@@ -5,17 +5,17 @@ import nativeDefault from "native" /* 575 */;
 import ChannelItemEmbeddedActivitiesDefault from "ChannelItemEmbeddedActivities" /* 17974 */;
 import getLayoutStylesDefault from "getLayoutStyles" /* 19000 */;
 import noop from "module_19" /* 19 */;
-import ActiveJoinedThreadsStore from "ActiveJoinedThreadsStore" /* 6931 */;
-import LocaleStore from "LocaleStore" /* 2189 */;
-import ChannelStore from "ChannelStore" /* 4892 */;
+import ActiveJoinedThreadsStore from "ActiveJoinedThreadsStore" /* 6932 */;
+import LocaleStore from "LocaleStore" /* 2190 */;
+import ChannelStore from "ChannelStore" /* 4893 */;
 
 const require = fn;
 const View = fn(17).View;
-const getThemedRippleConfig = fn(1190).getThemedRippleConfig;
-const UnreadSetting = fn(6168).UnreadSetting;
+const getThemedRippleConfig = fn(1191).getThemedRippleConfig;
+const UnreadSetting = fn(6169).UnreadSetting;
 const jsxProd = fn(21);
 ({ jsx: closure_10, jsxs: closure_11 } = jsxProd);
-const createStyles = fn(5043);
+const createStyles = fn(5044);
 let closure_12 = createStyles.createStyles(() => {
   const obj = { pressable: { flex: 1, borderRadius: getLayoutStylesDefault().container.borderRadius, marginBottom: 1 }, selectedBorder: null, rowSelected: null };
   const rect = { position: "absolute", top: 0, bottom: 0, left: 0, right: 0, borderWidth: 1, borderColor: nativeDefault.colors.BORDER_MUTED, borderRadius: nativeDefault.radii.md };
@@ -49,14 +49,14 @@ export default noop.memo(function TextChannel(subtitle) {
   ({ optInEnabled, isMentionLowImportance } = channelUnreadBadgeState);
   const tmp5 = closure_12(flag, unread);
   let obj = channel(18143);
-  const obj2 = channel(7628);
+  const obj2 = channel(7629);
   items = [ActiveJoinedThreadsStore];
   const stateFromStores = channel(504).useStateFromStores(items, () => ActiveJoinedThreadsStore.getNewThreadCount(channel.guild_id, channel.id));
   const obj3 = channel(504);
   const items1 = [ChannelStore];
   const stateFromStores1 = channel(504).useStateFromStores(items1, () => ChannelStore.getChannel(channel.parent_id));
   const obj4 = channel(504);
-  const tmp9 = arr4(5659)(stateFromStores1);
+  const tmp9 = arr4(5660)(stateFromStores1);
   const unreadThreadsCountForParent = channel(9028).useUnreadThreadsCountForParent(channel.guild_id, channel.id);
   let tmp12 = unread;
   const tmp2Result = channel(9028);
@@ -65,19 +65,19 @@ export default noop.memo(function TextChannel(subtitle) {
   }
   const tmp8ResultResult = arr4(16944)(channel, { unread: tmp12 });
   const tmp8Result = arr4(16944);
-  const isChannelSpoilerGated = channel(6849).useIsChannelSpoilerGated(channel);
-  const tmp2Result8 = channel(6849);
-  const fontScale = channel(5649).useFontScale();
-  const tmp2Result9 = channel(5649);
+  const isChannelSpoilerGated = channel(6850).useIsChannelSpoilerGated(channel);
+  const tmp2Result8 = channel(6850);
+  const fontScale = channel(5650).useFontScale();
+  const tmp2Result9 = channel(5650);
   const items2 = [LocaleStore];
   const stateFromStores2 = channel(504).useStateFromStores(items2, () => locale.locale);
   const tmp17 = arr4(19379)();
   const tmp2Result10 = channel(504);
-  ({ isSubscriptionGated, needSubscriptionToAccess } = arr4(7081)(channel.id));
+  ({ isSubscriptionGated, needSubscriptionToAccess } = arr4(7082)(channel.id));
   arr4 = tmp8(13031)(channel);
   if (null != tmp8ResultResult) {
     if (!isChannelSpoilerGated) {
-      const obj5 = { channel, message: tmp8ResultResult, color: "text-muted", muted: flag, layout: tmp2(5704).ChannelListLayoutTypes.COMPACT };
+      const obj5 = { channel, message: tmp8ResultResult, color: "text-muted", muted: flag, layout: tmp2(5705).ChannelListLayoutTypes.COMPACT };
       let result = closure_10(tmp2(10640).ChannelRowPreview, obj5);
     }
     dependencyMap = tmp22;
@@ -148,7 +148,7 @@ export default noop.memo(function TextChannel(subtitle) {
     obj10.resolvedUnreadSetting = resolvedUnreadSetting;
     obj10.mentionCount = mentionCount;
     obj10.muted = flag;
-    obj10.channelName = tmp8(5659)(channel);
+    obj10.channelName = tmp8(5660)(channel);
     obj10.fontScale = fontScale;
     obj10.isSubscriptionGated = isSubscriptionGated;
     obj10.needSubscriptionToAccess = needSubscriptionToAccess;
@@ -160,9 +160,9 @@ export default noop.memo(function TextChannel(subtitle) {
     obj10.end = tmp41;
     items5[1] = tmp8Result5(obj10);
     obj6.children = items5;
-    return tmp8Result4(closure_11(tmp2(6152).PressableHighlight, obj6));
+    return tmp8Result4(closure_11(tmp2(6153).PressableHighlight, obj6));
   }
-  const tmp18 = arr4(7081)(channel.id);
+  const tmp18 = arr4(7082)(channel.id);
   result = channel(19381).renderChannelSubtitle({ subtitle: subtitle.subtitle, muted: flag, channelId: channel.id, guildId: channel.guild_id });
   const tmp2Result14 = channel(19381);
 });

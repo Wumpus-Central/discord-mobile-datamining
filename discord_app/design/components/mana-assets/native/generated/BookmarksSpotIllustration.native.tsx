@@ -1,7 +1,7 @@
 // === Module 11754: BookmarksSpotIllustration ===
 
 // Module 11754 (BookmarksSpotIllustration)
-import assetHelpers from "assetHelpers" /* 7261 */;
+import assetHelpers from "assetHelpers" /* 7262 */;
 import _modDef11755 from "module_11755" /* 11755 */;
 import _modDef11756 from "module_11756" /* 11756 */;
 import _modDef11757 from "module_11757" /* 11757 */;

@@ -3,12 +3,12 @@
 // Module 17092 (VideoUploadQualitySetting)
 import initialize from "initialize" /* 504 */;
 import util from "util" /* 1112 */;
-import UserSettings from "UserSettings" /* 4868 */;
+import UserSettings from "UserSettings" /* 4869 */;
 import UserSettingsText from "UserSettingsText" /* 17091 */;
-import UnsyncedUserSettingsStore from "UnsyncedUserSettingsStore" /* 1193 */;
+import UnsyncedUserSettingsStore from "UnsyncedUserSettingsStore" /* 1194 */;
 
 require = fn;
-const VideoQualitySettings = fn(1193).VideoQualitySettings;
+const VideoQualitySettings = fn(1194).VideoQualitySettings;
 const SettingBuilders = fn(11972);
 const radio = SettingBuilders.createRadio({
   useTitle() {

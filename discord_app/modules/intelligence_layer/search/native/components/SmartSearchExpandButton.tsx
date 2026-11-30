@@ -2,8 +2,8 @@
 
 // Module 19039 (SmartSearchExpandButton)
 import nativeDefault from "native" /* 575 */;
-import _modDef4469 from "module_4469" /* 4469 */;
-import HapticUtils from "HapticUtils" /* 5259 */;
+import _modDef4470 from "module_4470" /* 4470 */;
+import HapticUtils from "HapticUtils" /* 5260 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
@@ -12,7 +12,7 @@ get_ActivityIndicator = fn(17);
 const jsxProd = fn(21);
 ({ jsx: metroImportDefault, jsxs: closure_8 } = jsxProd);
 const rect = { top: nativeDefault.space.PX_8, bottom: nativeDefault.space.PX_8 };
-const createStyles = fn(5043);
+const createStyles = fn(5044);
 let closure_10 = createStyles.createStyles((backgroundColor) => {
   const obj = { block: { position: "absolute", left: 0, right: 0, bottom: 0, alignItems: "center" }, pill: { height: nativeDefault.space.PX_32, paddingHorizontal: nativeDefault.space.PX_16, borderRadius: nativeDefault.radii.round, borderWidth: 1, borderColor: nativeDefault.colors.CONTROL_SECONDARY_BORDER_DEFAULT, backgroundColor, alignItems: "center", justifyContent: "center" }, surface: null };
   const obj3 = {};
@@ -41,7 +41,7 @@ export default noop.memo(function SmartSearchExpandButton(arg0) {
     onPress();
   }, items);
   const intl = onPress(1112).intl;
-  const tmp10 = _modDef4469;
+  const tmp10 = _modDef4470;
   if (isCollapsed) {
     let FKLBbW = tmp10.NuTbB9;
     let tmp11 = importDefault;

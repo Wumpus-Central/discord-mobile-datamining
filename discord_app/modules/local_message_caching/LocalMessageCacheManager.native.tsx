@@ -5,18 +5,18 @@ import LoggerDefault from "Logger" /* 3 */;
 import Storage3 from "Storage" /* 510 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import DurationsDefault from "Durations" /* 1088 */;
-import _modDef2169 from "module_2169" /* 2169 */;
-import DateUtils from "DateUtils" /* 4865 */;
-import MessageActionCreatorsDefault from "MessageActionCreators" /* 8245 */;
+import _modDef2170 from "module_2170" /* 2170 */;
+import DateUtils from "DateUtils" /* 4866 */;
+import MessageActionCreatorsDefault from "MessageActionCreators" /* 8246 */;
 import createMessageDefault from "createMessage" /* 10098 */;
 import UploadActionCreatorsDefault from "UploadActionCreators" /* 12282 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import _slicedToArray from "module_32" /* 32 */;
-import MessageRecord from "MessageRecord" /* 4986 */;
+import MessageRecord from "MessageRecord" /* 4987 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
-import ChannelStore from "ChannelStore" /* 4892 */;
-import MessageStore from "MessageStore" /* 6391 */;
-import LifecycleManager from "LifecycleManager" /* 2122 */;
+import ChannelStore from "ChannelStore" /* 4893 */;
+import MessageStore from "MessageStore" /* 6392 */;
+import LifecycleManager from "LifecycleManager" /* 2123 */;
 
 require = fn;
 function _getKeyForFileId(id) {
@@ -44,8 +44,8 @@ function getAllCachedMessages() {
 }
 function messageTimestampIsInInterval(arg0, arg1) {
   if (null != arg0) {
-    const tmp4 = _modDef2169();
-    const tmp5 = _modDef2169(arg0);
+    const tmp4 = _modDef2170();
+    const tmp5 = _modDef2170(arg0);
     return DateUtils.isWithinInterval(tmp4, tmp5, arg1);
   } else {
     return false;
@@ -985,7 +985,7 @@ prototype["_initialize"] = function _initialize() {
                 c6 = 1;
                 closure_131_1 = tmp10;
                 channel_id = closure_131_1.channel_id;
-                let obj9 = values(6782);
+                let obj9 = values(6783);
                 value = obj9.get(channel_id);
                 dependencyMap = value;
                 if (value == null) {

@@ -2,7 +2,7 @@
 
 // Module 12905 (EmojiFrowningFaceIcon)
 import nativeDefault from "native" /* 575 */;
-import BaseIconImage from "BaseIconImage" /* 5729 */;
+import BaseIconImage from "BaseIconImage" /* 5730 */;
 import _mod12906 from "module_12906" /* 12906 */;
 import noop from "module_19" /* 19 */;
 

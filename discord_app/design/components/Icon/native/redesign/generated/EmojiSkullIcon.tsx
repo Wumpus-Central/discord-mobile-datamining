@@ -2,7 +2,7 @@
 
 // Module 17017 (EmojiSkullIcon)
 import nativeDefault from "native" /* 575 */;
-import BaseIconImage from "BaseIconImage" /* 5729 */;
+import BaseIconImage from "BaseIconImage" /* 5730 */;
 import _mod17018 from "module_17018" /* 17018 */;
 import noop from "module_19" /* 19 */;
 

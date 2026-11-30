@@ -1,7 +1,7 @@
 // === Module 16013: useRequestGatewaySocket ===
 
 // Module 16013 (useRequestGatewaySocket)
-import DiscordAppStateDefault from "DiscordAppState" /* 6962 */;
+import DiscordAppStateDefault from "DiscordAppState" /* 6963 */;
 import RequestGatewaySocketAll from "RequestGatewaySocket" /* 10358 */;
 import noop from "module_19" /* 19 */;
 

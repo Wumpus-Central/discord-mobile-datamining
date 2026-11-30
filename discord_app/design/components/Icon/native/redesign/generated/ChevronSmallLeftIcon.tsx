@@ -2,7 +2,7 @@
 
 // Module 18564 (ChevronSmallLeftIcon)
 import nativeDefault from "native" /* 575 */;
-import BaseIconImage from "BaseIconImage" /* 5729 */;
+import BaseIconImage from "BaseIconImage" /* 5730 */;
 import _mod18565 from "module_18565" /* 18565 */;
 import noop from "module_19" /* 19 */;
 

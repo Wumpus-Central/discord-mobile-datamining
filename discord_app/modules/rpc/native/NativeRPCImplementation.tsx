@@ -1,7 +1,7 @@
 // === Module 15886: NativeRPCImplementation ===
 
 // Module 15886 (NativeRPCImplementation)
-import NativeRPCServerDefault from "NativeRPCServer" /* 7639 */;
+import NativeRPCServerDefault from "NativeRPCServer" /* 7640 */;
 import WebViewPostMessageTransportDefault from "WebViewPostMessageTransport" /* 10214 */;
 import commands_activitiesDefault from "commands/activities" /* 15945 */;
 import audioSessionDefault from "audioSession" /* 15946 */;
@@ -16,12 +16,12 @@ import userPopoutDefault from "userPopout" /* 15967 */;
 import unsupportedDefault from "unsupported" /* 15968 */;
 import crossPlatformRPCEventHandlersDefault from "crossPlatformRPCEventHandlers" /* 15970 */;
 import getNativeDiscordCustomThemeDefault from "getNativeDiscordCustomTheme" /* 15973 */;
-import AccessibilityStore from "AccessibilityStore" /* 5044 */;
-import ClientThemesBackgroundStore from "ClientThemesBackgroundStore" /* 5067 */;
-import CustomThemeMobileStore from "CustomThemeMobileStore" /* 1238 */;
-import ThemeStore from "ThemeStore" /* 1191 */;
-import UserSettingsProtoStore from "UserSettingsProtoStore" /* 1231 */;
-import StreamerModeStore from "StreamerModeStore" /* 5100 */;
+import AccessibilityStore from "AccessibilityStore" /* 5045 */;
+import ClientThemesBackgroundStore from "ClientThemesBackgroundStore" /* 5068 */;
+import CustomThemeMobileStore from "CustomThemeMobileStore" /* 1239 */;
+import ThemeStore from "ThemeStore" /* 1192 */;
+import UserSettingsProtoStore from "UserSettingsProtoStore" /* 1232 */;
+import StreamerModeStore from "StreamerModeStore" /* 5101 */;
 
 const merged = Object.assign(fn(15887).crossPlatformCommands);
 const activities = Object.assign(commands_activitiesDefault);

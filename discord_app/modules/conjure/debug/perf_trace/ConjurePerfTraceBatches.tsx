@@ -1,6 +1,6 @@
-// === Module 7695: ConjurePerfTraceBatches ===
+// === Module 7696: ConjurePerfTraceBatches ===
 
-// Module 7695 (ConjurePerfTraceBatches)
+// Module 7696 (ConjurePerfTraceBatches)
 import size from "module_2" /* 2 */;
 
 function foldRecord(map, nextResult) {

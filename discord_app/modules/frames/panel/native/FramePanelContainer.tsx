@@ -5,10 +5,10 @@ import WakeLockDefault from "WakeLock" /* 10249 */;
 import FramePanelControllerDefault from "FramePanelController" /* 19448 */;
 import FramePanelUIDefault from "FramePanelUI" /* 19450 */;
 import noop from "module_19" /* 19 */;
-import FramesStore from "FramesStore" /* 6936 */;
+import FramesStore from "FramesStore" /* 6937 */;
 
 const require = fn;
-const isLaunched = fn(6937).isLaunched;
+const isLaunched = fn(6938).isLaunched;
 const jsxProd = fn(21);
 ({ jsx: hasOwnProperty, Fragment: closure_6, jsxs: metroImportDefault } = jsxProd);
 const size = fn(2);

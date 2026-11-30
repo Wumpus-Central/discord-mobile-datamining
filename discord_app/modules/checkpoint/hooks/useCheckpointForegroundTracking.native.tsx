@@ -3,7 +3,7 @@
 // Module 12660 (useCheckpointForegroundTracking)
 import CheckpointSessionAnalyticsManagerDefault from "CheckpointSessionAnalyticsManager" /* 12628 */;
 import noop from "module_19" /* 19 */;
-import AppStateStore from "AppStateStore" /* 2119 */;
+import AppStateStore from "AppStateStore" /* 2120 */;
 
 const require = fn;
 const AppStates = fn(1071).AppStates;

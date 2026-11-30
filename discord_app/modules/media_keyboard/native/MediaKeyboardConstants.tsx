@@ -1,8 +1,8 @@
-// === Module 1625: MediaKeyboardConstants ===
+// === Module 1626: MediaKeyboardConstants ===
 
-// Module 1625 (MediaKeyboardConstants)
+// Module 1626 (MediaKeyboardConstants)
 import nativeDefault from "native" /* 575 */;
-import MetaQuestUtils from "MetaQuestUtils" /* 1626 */;
+import MetaQuestUtils from "MetaQuestUtils" /* 1627 */;
 import size from "module_2" /* 2 */;
 
 if (MetaQuestUtils.isMetaQuest()) {

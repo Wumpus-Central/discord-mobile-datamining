@@ -1,12 +1,12 @@
 // === Module 19672: AgeAssuranceGateModal ===
 
 // Module 19672 (AgeAssuranceGateModal)
-import discord_common_AnalyticsUtils from "discord_common/AnalyticsUtils" /* 1264 */;
-import AgeGateModalActionCreators from "AgeGateModalActionCreators" /* 6838 */;
-import NavigatorHeader from "NavigatorHeader" /* 7191 */;
+import discord_common_AnalyticsUtils from "discord_common/AnalyticsUtils" /* 1265 */;
+import AgeGateModalActionCreators from "AgeGateModalActionCreators" /* 6839 */;
+import NavigatorHeader from "NavigatorHeader" /* 7192 */;
 import ageGateNavigationCallbacks from "ageGateNavigationCallbacks" /* 19674 */;
 import noop from "module_19" /* 19 */;
-import ChannelStore from "ChannelStore" /* 4892 */;
+import ChannelStore from "ChannelStore" /* 4893 */;
 
 require = fn;
 const AgeGateSource = fn(1096).AgeGateSource;

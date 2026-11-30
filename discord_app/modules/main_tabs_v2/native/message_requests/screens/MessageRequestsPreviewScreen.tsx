@@ -5,7 +5,7 @@ import MessageManagerDefault from "MessageManager" /* 8967 */;
 import ChatViewDefault from "ChatView" /* 11783 */;
 import RestrictedMessageRequestPreviewDefault from "RestrictedMessageRequestPreview" /* 19263 */;
 import noop from "module_19" /* 19 */;
-import ReadStateStore from "ReadStateStore" /* 6932 */;
+import ReadStateStore from "ReadStateStore" /* 6933 */;
 
 const require = fn;
 const ME = fn(1071).ME;

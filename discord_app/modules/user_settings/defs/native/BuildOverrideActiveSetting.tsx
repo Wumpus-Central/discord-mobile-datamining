@@ -3,10 +3,10 @@
 // Module 17417 (BuildOverrideActiveSetting)
 import initialize from "initialize" /* 504 */;
 import util from "util" /* 1112 */;
-import _modDef2356 from "module_2356" /* 2356 */;
-import components_Button_Button from "components/Button/Button" /* 5641 */;
-import Stack_Stack from "Stack/Stack" /* 6115 */;
-import IconButton from "IconButton" /* 7944 */;
+import _modDef2357 from "module_2357" /* 2357 */;
+import components_Button_Button from "components/Button/Button" /* 5642 */;
+import Stack_Stack from "Stack/Stack" /* 6116 */;
+import IconButton from "IconButton" /* 7945 */;
 import SettingsIcon from "SettingsIcon" /* 10456 */;
 import build_overrides_BuildOverrideUtils from "build_overrides/BuildOverrideUtils" /* 12326 */;
 import useIsStaffOrDeveloperSettingPredicate from "useIsStaffOrDeveloperSettingPredicate" /* 16357 */;
@@ -25,7 +25,7 @@ const SettingBuilders = fn(11972);
 const obj2 = {
   useTitle() {
     const intl = util.intl;
-    return intl.string(_modDef2356.jBvMiO);
+    return intl.string(_modDef2357.jBvMiO);
   },
   parent: null,
   IconComponent: fn(14085).RefreshIcon,
@@ -45,7 +45,7 @@ const obj2 = {
       const obj3 = { label: null, value: null };
       const intl = util.intl;
       const _HermesInternal = HermesInternal;
-      obj3.label = "" + intl.string(_modDef2356.d11XdP) + " ";
+      obj3.label = "" + intl.string(_modDef2357.d11XdP) + " ";
       obj3.value = stateFromStores.id;
       const items1 = [React4(DevToolsContent.DevToolsContentSubLabel, obj3), ];
       const obj4 = { text: null, variant: "secondary", onPress: null, grow: true, shrink: true };
@@ -86,7 +86,7 @@ let result = size.fileFinishedImporting("modules/user_settings/defs/native/Build
 export default SettingBuilders.createStatic({
   useTitle() {
     const intl = util.intl;
-    return intl.string(_modDef2356.jBvMiO);
+    return intl.string(_modDef2357.jBvMiO);
   },
   parent: null,
   IconComponent: fn(14085).RefreshIcon,
@@ -106,7 +106,7 @@ export default SettingBuilders.createStatic({
       const obj3 = { label: null, value: null };
       const intl = util.intl;
       const _HermesInternal = HermesInternal;
-      obj3.label = "" + intl.string(_modDef2356.d11XdP) + " ";
+      obj3.label = "" + intl.string(_modDef2357.d11XdP) + " ";
       obj3.value = stateFromStores.id;
       const items1 = [React4(DevToolsContent.DevToolsContentSubLabel, obj3), ];
       const obj4 = { text: null, variant: "secondary", onPress: null, grow: true, shrink: true };

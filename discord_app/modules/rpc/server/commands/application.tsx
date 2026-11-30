@@ -1,16 +1,16 @@
 // === Module 15888: application ===
 
 // Module 15888 (application)
-import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1256 */;
-import HTTPUtils from "HTTPUtils" /* 1285 */;
-import ApplicationFlagUtils from "ApplicationFlagUtils" /* 6973 */;
-import RPCErrorDefault from "RPCError" /* 7644 */;
+import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1257 */;
+import HTTPUtils from "HTTPUtils" /* 1286 */;
+import ApplicationFlagUtils from "ApplicationFlagUtils" /* 6974 */;
+import RPCErrorDefault from "RPCError" /* 7645 */;
 import TestModeUtils from "TestModeUtils" /* 9314 */;
 import createRpcJoiSchemaObjectDefault from "createRpcJoiSchemaObject" /* 10220 */;
 import RPCHelpers from "RPCHelpers" /* 10223 */;
 import getCurrentEmbeddedActivityChannelDefault from "getCurrentEmbeddedActivityChannel" /* 15889 */;
 import ActivitySessionAnalytics from "ActivitySessionAnalytics" /* 15890 */;
-import ApplicationStore from "ApplicationStore" /* 2165 */;
+import ApplicationStore from "ApplicationStore" /* 2166 */;
 
 require = fn;
 const Constants = fn(1071);
@@ -69,7 +69,7 @@ export default {
     }
   },
   [RPCCommands.GET_APPLICATION_TICKET]: {
-    scope: fn(5797).RPC_LOCAL_SCOPE,
+    scope: fn(5798).RPC_LOCAL_SCOPE,
     handler(socket) {
       const id = socket.socket.application.id;
       if (null == id) {

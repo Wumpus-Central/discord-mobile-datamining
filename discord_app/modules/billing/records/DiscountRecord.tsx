@@ -1,9 +1,9 @@
 // === Module 9141: DiscountRecord ===
 
 // Module 9141 (DiscountRecord)
-import Record from "Record" /* 1407 */;
+import Record from "Record" /* 1408 */;
 
-const PremiumConstants = fn(1389);
+const PremiumConstants = fn(1390);
 ({ SubscriptionIntervalTypes, DiscountUserUsageLimitIntervalTypes } = PremiumConstants);
 let closure_0 = { [DiscountUserUsageLimitIntervalTypes.DAY]: SubscriptionIntervalTypes.DAY, [DiscountUserUsageLimitIntervalTypes.WEEK]: SubscriptionIntervalTypes.DAY, [DiscountUserUsageLimitIntervalTypes.MONTH]: SubscriptionIntervalTypes.MONTH, [DiscountUserUsageLimitIntervalTypes.YEAR]: SubscriptionIntervalTypes.YEAR };
 let DiscountRecord;

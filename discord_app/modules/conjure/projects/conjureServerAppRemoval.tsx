@@ -1,19 +1,19 @@
 // === Module 12512: conjureServerAppRemoval ===
 
 // Module 12512 (conjureServerAppRemoval)
-import ApplicationActionCreators from "ApplicationActionCreators" /* 6971 */;
-import GuildActionCreatorsDefault from "GuildActionCreators" /* 6991 */;
-import ConjureUtils from "ConjureUtils" /* 7602 */;
-import conjureAppInServer from "conjureAppInServer" /* 7692 */;
+import ApplicationActionCreators from "ApplicationActionCreators" /* 6972 */;
+import GuildActionCreatorsDefault from "GuildActionCreators" /* 6992 */;
+import ConjureUtils from "ConjureUtils" /* 7603 */;
+import conjureAppInServer from "conjureAppInServer" /* 7693 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import noop from "module_19" /* 19 */;
-import ApplicationStore from "ApplicationStore" /* 2165 */;
-import GuildChannelStore from "GuildChannelStore" /* 4973 */;
-import GuildMemberStore from "GuildMemberStore" /* 4955 */;
-import GuildStore from "GuildStore" /* 4914 */;
-import PermissionStore from "PermissionStore" /* 4975 */;
-import RelationshipStore from "RelationshipStore" /* 4985 */;
-import UserStore from "UserStore" /* 1387 */;
+import ApplicationStore from "ApplicationStore" /* 2166 */;
+import GuildChannelStore from "GuildChannelStore" /* 4974 */;
+import GuildMemberStore from "GuildMemberStore" /* 4956 */;
+import GuildStore from "GuildStore" /* 4915 */;
+import PermissionStore from "PermissionStore" /* 4976 */;
+import RelationshipStore from "RelationshipStore" /* 4986 */;
+import UserStore from "UserStore" /* 1388 */;
 
 const require = globalThis.__r;
 
@@ -300,7 +300,7 @@ let closure_22 = async function _loadMissingApplication(arg0) {
     }
   }
 };
-let closure_7 = fn(4973).GUILD_SELECTABLE_CHANNELS_KEY;
+let closure_7 = fn(4974).GUILD_SELECTABLE_CHANNELS_KEY;
 const Permissions = fn(1071).Permissions;
 let c14 = " (Preview)";
 const size = fn(2);

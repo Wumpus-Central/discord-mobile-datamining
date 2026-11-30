@@ -2,8 +2,8 @@
 
 // Module 18470 (conjurePreviewTargets)
 import util from "util" /* 1112 */;
-import _modDef4245 from "module_4245" /* 4245 */;
-import EmbeddedSurfaceType from "EmbeddedSurfaceType" /* 5687 */;
+import _modDef4246 from "module_4246" /* 4246 */;
+import EmbeddedSurfaceType from "EmbeddedSurfaceType" /* 5688 */;
 import ConjurePreviewMode from "ConjurePreviewMode" /* 11470 */;
 import slugConjureChannelNameDefault from "slugConjureChannelName" /* 18471 */;
 import size from "module_2" /* 2 */;
@@ -18,18 +18,18 @@ function getPreviewTargetLabel(string) {
     } else {
       const intl4 = util.intl;
       const obj = { surface: ConjurePreviewMode.getPreviewFrameSurfaceLabel(string.surface), channel: string.appChannel };
-      name = intl4.formatToPlainString(_modDef4245["6xVl+N"], obj);
+      name = intl4.formatToPlainString(_modDef4246["6xVl+N"], obj);
     }
     return name;
   } else if ("widget" === mode) {
     const intl3 = util.intl;
-    return intl3.string(_modDef4245.y5GiL1);
+    return intl3.string(_modDef4246.y5GiL1);
   } else if ("overlay" === mode) {
     const intl2 = util.intl;
-    return intl2.string(_modDef4245["2940LX"]);
+    return intl2.string(_modDef4246["2940LX"]);
   } else if ("bot" === mode) {
     const intl = util.intl;
-    return intl.string(_modDef4245.tjpaGN);
+    return intl.string(_modDef4246.tjpaGN);
   }
 }
 const result = size.fileFinishedImporting("modules/conjure/preview/conjurePreviewTargets.tsx");
@@ -109,7 +109,7 @@ export { getPreviewTargetLabel };
 export function getPreviewTabLabel(mode, arg1) {
   if ("bot" === mode.mode) {
     const intl = util.intl;
-    return intl.string(_modDef4245.gThNz6);
+    return intl.string(_modDef4246.gThNz6);
   } else {
     if ("frame" === mode.mode) {
       if (null != mode.view) {

@@ -3,7 +3,7 @@
 // Module 17129 (EmailCategoryNotificationSettings)
 import initialize from "initialize" /* 504 */;
 import util from "util" /* 1112 */;
-import _modDef3207 from "module_3207" /* 3207 */;
+import _modDef3208 from "module_3208" /* 3208 */;
 import EmailSettingsActionCreators from "EmailSettingsActionCreators" /* 17126 */;
 import EmailSettingsStore from "EmailSettingsStore" /* 15237 */;
 
@@ -167,7 +167,7 @@ function createEmailSettings(EMAIL_NOTIFICATIONS) {
               useTitle() {
                           const intl = util.intl;
                           if (COMMUNICATION === MobileUserSettings.REDESIGN_EMAIL_NOTIFICATIONS) {
-                            let Ra9Pwk = _modDef3207.tNdxQ1;
+                            let Ra9Pwk = _modDef3208.tNdxQ1;
                           } else {
                             Ra9Pwk = util.t.Ra9Pwk;
                           }
@@ -198,51 +198,51 @@ const dependencyMap = {
   [EmailCategories.COMMUNICATION]: {
     label() {
       const intl = util.intl;
-      return intl.string(_modDef3207.KcqVQg);
+      return intl.string(_modDef3208.KcqVQg);
     },
     subLabel() {
       const intl = util.intl;
-      return intl.string(_modDef3207.rjpJyr);
+      return intl.string(_modDef3208.rjpJyr);
     }
   },
   [EmailCategories.SOCIAL]: {
     label() {
       const intl = util.intl;
-      return intl.string(_modDef3207.ZtaadX);
+      return intl.string(_modDef3208.ZtaadX);
     },
     subLabel() {
       const intl = util.intl;
-      return intl.string(_modDef3207.oBkSU3);
+      return intl.string(_modDef3208.oBkSU3);
     }
   },
   [EmailCategories.UPDATES_AND_ANNOUNCEMENTS]: {
     label() {
       const intl = util.intl;
-      return intl.string(_modDef3207.gsNOLn);
+      return intl.string(_modDef3208.gsNOLn);
     },
     subLabel() {
       const intl = util.intl;
-      return intl.string(_modDef3207.VKva4A);
+      return intl.string(_modDef3208.VKva4A);
     }
   },
   [EmailCategories.TIPS]: {
     label() {
       const intl = util.intl;
-      return intl.string(_modDef3207.KniwB2);
+      return intl.string(_modDef3208.KniwB2);
     },
     subLabel() {
       const intl = util.intl;
-      return intl.string(_modDef3207.KpbEAR);
+      return intl.string(_modDef3208.KpbEAR);
     }
   },
   [EmailCategories.RECOMMENDATIONS_AND_EVENTS]: {
     label() {
       const intl = util.intl;
-      return intl.string(_modDef3207.WEPL42);
+      return intl.string(_modDef3208.WEPL42);
     },
     subLabel() {
       const intl = util.intl;
-      return intl.string(_modDef3207.AmcFNU);
+      return intl.string(_modDef3208.AmcFNU);
     }
   }
 };

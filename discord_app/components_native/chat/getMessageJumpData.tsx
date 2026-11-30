@@ -2,13 +2,13 @@
 
 // Module 11989 (getMessageJumpData)
 import SnowflakeUtilsDefault from "SnowflakeUtils" /* 11 */;
-import PlatformUtils from "PlatformUtils" /* 1379 */;
-import useSystemKeyboardHeight from "useSystemKeyboardHeight" /* 2022 */;
-import Client from "Client" /* 6784 */;
+import PlatformUtils from "PlatformUtils" /* 1380 */;
+import useSystemKeyboardHeight from "useSystemKeyboardHeight" /* 2023 */;
+import Client from "Client" /* 6785 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
-import subscribeToKeyboardUIStore from "subscribeToKeyboardUIStore" /* 1497 */;
-import UserStore from "UserStore" /* 1387 */;
+import subscribeToKeyboardUIStore from "subscribeToKeyboardUIStore" /* 1498 */;
+import UserStore from "UserStore" /* 1388 */;
 
 require = fn;
 const size = fn(2);

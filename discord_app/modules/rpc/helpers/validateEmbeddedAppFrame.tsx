@@ -1,12 +1,12 @@
 // === Module 15874: validateEmbeddedAppFrame ===
 
 // Module 15874 (validateEmbeddedAppFrame)
-import EmbeddedSurfaceUtils from "EmbeddedSurfaceUtils" /* 2151 */;
-import EmbeddedSurfaceType from "EmbeddedSurfaceType" /* 5687 */;
-import getSocketFrameDefault from "getSocketFrame" /* 7637 */;
-import isPostMessageSocketDefault from "isPostMessageSocket" /* 7638 */;
-import RPCErrorDefault from "RPCError" /* 7644 */;
-import conjurePreviewSurface from "conjurePreviewSurface" /* 7677 */;
+import EmbeddedSurfaceUtils from "EmbeddedSurfaceUtils" /* 2152 */;
+import EmbeddedSurfaceType from "EmbeddedSurfaceType" /* 5688 */;
+import getSocketFrameDefault from "getSocketFrame" /* 7638 */;
+import isPostMessageSocketDefault from "isPostMessageSocket" /* 7639 */;
+import RPCErrorDefault from "RPCError" /* 7645 */;
+import conjurePreviewSurface from "conjurePreviewSurface" /* 7678 */;
 import RPCHelpers from "RPCHelpers" /* 10223 */;
 import ConjureBuilderPreviewStore from "ConjureBuilderPreviewStore" /* 14748 */;
 

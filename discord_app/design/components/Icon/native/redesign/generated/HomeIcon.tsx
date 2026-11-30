@@ -2,7 +2,7 @@
 
 // Module 19994 (HomeIcon)
 import nativeDefault from "native" /* 575 */;
-import BaseIconImage from "BaseIconImage" /* 5729 */;
+import BaseIconImage from "BaseIconImage" /* 5730 */;
 import _mod19995 from "module_19995" /* 19995 */;
 import noop from "module_19" /* 19 */;
 

@@ -1,9 +1,9 @@
-// === Module 6320: CollectiblesStoreListingRecord ===
+// === Module 6321: CollectiblesStoreListingRecord ===
 
-// Module 6320 (CollectiblesStoreListingRecord)
+// Module 6321 (CollectiblesStoreListingRecord)
 import utils_ColorUtils from "utils/ColorUtils" /* 1089 */;
-import tinycolorDefault from "tinycolor" /* 6321 */;
-import Record from "Record" /* 1407 */;
+import tinycolorDefault from "tinycolor" /* 6322 */;
+import Record from "Record" /* 1408 */;
 
 require = fn;
 const prototype = function CollectiblesStoreListingRecord(styles) {

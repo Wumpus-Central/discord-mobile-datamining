@@ -1,14 +1,14 @@
-// === Module 8130: clipPayloadUtils ===
+// === Module 8131: clipPayloadUtils ===
 
-// Module 8130 (clipPayloadUtils)
-import ClipsSpeakerVolume from "ClipsSpeakerVolume" /* 8132 */;
+// Module 8131 (clipPayloadUtils)
+import ClipsSpeakerVolume from "ClipsSpeakerVolume" /* 8133 */;
 import _slicedToArray from "module_32" /* 32 */;
 
 require = fn;
-const ClipsConstants = fn(8131);
+const ClipsConstants = fn(8132);
 ({ CLIPS_MAX_PARTICIPANTS: closure_4, CLIPS_MAX_TIMELINE_EVENTS: hasOwnProperty, ClipSignalTypes: closure_6, GameEventType: metroImportDefault, CLIP_RUNTIME: closure_8 } = ClipsConstants);
 const AnalyticEvents = fn(1071).AnalyticEvents;
-const SpeakingFlags = fn(5855).SpeakingFlags;
+const SpeakingFlags = fn(5856).SpeakingFlags;
 const ServerClipGameEventType = { UNKNOWN: 0, [0]: "UNKNOWN", KILL: 1, [1]: "KILL", MULTIKILL: 2, [2]: "MULTIKILL", DEATH: 3, [3]: "DEATH" };
 const obj2 = { UNKNOWN: 0, [0]: "UNKNOWN", LAUGHTER: 1, [1]: "LAUGHTER", SHOUTING: 2, [2]: "SHOUTING" };
 const size = fn(2);

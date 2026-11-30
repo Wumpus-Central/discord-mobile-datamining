@@ -2,8 +2,8 @@
 
 // Module 13103 (useCanInstallApplication)
 import ApplicationInstallUtils from "ApplicationInstallUtils" /* 10101 */;
-import ConjureProjectStore from "ConjureProjectStore" /* 6934 */;
-import ApplicationStore from "ApplicationStore" /* 2165 */;
+import ConjureProjectStore from "ConjureProjectStore" /* 6935 */;
+import ApplicationStore from "ApplicationStore" /* 2166 */;
 
 const require = globalThis.__r;
 

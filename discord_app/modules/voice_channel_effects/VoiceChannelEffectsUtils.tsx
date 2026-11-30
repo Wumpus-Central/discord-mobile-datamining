@@ -2,10 +2,10 @@
 
 // Module 10161 (VoiceChannelEffectsUtils)
 import util from "util" /* 1112 */;
-import AvatarUtilsDefault from "AvatarUtils" /* 1413 */;
-import ImageLoaderUtils from "ImageLoaderUtils" /* 1448 */;
-import UnicodeEmojisDefault from "UnicodeEmojis" /* 4989 */;
-import EmojiUtilsDefault from "EmojiUtils" /* 4993 */;
+import AvatarUtilsDefault from "AvatarUtils" /* 1414 */;
+import ImageLoaderUtils from "ImageLoaderUtils" /* 1449 */;
+import UnicodeEmojisDefault from "UnicodeEmojis" /* 4990 */;
+import EmojiUtilsDefault from "EmojiUtils" /* 4994 */;
 import _modDef10163 from "module_10163" /* 10163 */;
 import _modDef10164 from "module_10164" /* 10164 */;
 import _modDef10165 from "module_10165" /* 10165 */;
@@ -28,7 +28,7 @@ import _modDef10181 from "module_10181" /* 10181 */;
 import _modDef10182 from "module_10182" /* 10182 */;
 import _modDef10183 from "module_10183" /* 10183 */;
 import _modDef10184 from "module_10184" /* 10184 */;
-import UserStore from "UserStore" /* 1387 */;
+import UserStore from "UserStore" /* 1388 */;
 import apply from "apply" /* 12 */;
 
 require = fn;

@@ -8,7 +8,7 @@ import SearchQueryStore from "SearchQueryStore" /* 13309 */;
 const require = fn;
 let closure_5 = fn(9018).setIsChannelDetailsSearchActive;
 const jsx = fn(21).jsx;
-const createStyles = fn(5043);
+const createStyles = fn(5044);
 let obj = { back: { justifyContent: "center", height: fn(13343).SEARCH_BAR_HEIGHT, paddingStart: fn(11411).CHANNEL_DETAILS_MARGIN, paddingEnd: 8 } };
 let closure_7 = createStyles.createStyles(obj);
 let obj3 = { justifyContent: "center", height: fn(13343).SEARCH_BAR_HEIGHT, paddingStart: fn(11411).CHANNEL_DETAILS_MARGIN, paddingEnd: 8 };

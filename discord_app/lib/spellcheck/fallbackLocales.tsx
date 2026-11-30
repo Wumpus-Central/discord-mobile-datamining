@@ -1,6 +1,6 @@
-// === Module 7020: fallbackLocales ===
+// === Module 7021: fallbackLocales ===
 
-// Module 7020 (fallbackLocales)
+// Module 7021 (fallbackLocales)
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("lib/spellcheck/fallbackLocales.tsx");

@@ -2,11 +2,11 @@
 
 // Module 11292 (UserNameplateRow)
 import nativeDefault from "native" /* 575 */;
-import useToken from "useToken" /* 5607 */;
-import TableRowDivider from "TableRowDivider" /* 6141 */;
-import TableRowGroupContext from "TableRowGroupContext" /* 6143 */;
-import TableRow from "TableRow" /* 6144 */;
-import Card from "Card" /* 6145 */;
+import useToken from "useToken" /* 5608 */;
+import TableRowDivider from "TableRowDivider" /* 6142 */;
+import TableRowGroupContext from "TableRowGroupContext" /* 6144 */;
+import TableRow from "TableRow" /* 6145 */;
+import Card from "Card" /* 6146 */;
 import NameplateDefault from "Nameplate" /* 9480 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
@@ -14,7 +14,7 @@ import noop from "module_19" /* 19 */;
 require = fn;
 const jsxProd = fn(21);
 ({ jsx: hasOwnProperty, jsxs: closure_6, Fragment: metroImportDefault } = jsxProd);
-const createStyles = fn(5043);
+const createStyles = fn(5044);
 let obj2 = { card: { padding: 0, paddingRight: nativeDefault.space.PX_40, overflow: "hidden" } };
 let closure_8 = createStyles.createStyles(obj2);
 const size = fn(2);

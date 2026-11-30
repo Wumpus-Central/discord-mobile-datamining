@@ -1,7 +1,7 @@
 // === Module 11793: MorphablePanelConstants ===
 
 // Module 11793 (MorphablePanelConstants)
-import PlatformUtils_mod from "PlatformUtils" /* 1379 */;
+import PlatformUtils_mod from "PlatformUtils" /* 1380 */;
 import size from "module_2" /* 2 */;
 
 let PlatformUtils = PlatformUtils_mod;

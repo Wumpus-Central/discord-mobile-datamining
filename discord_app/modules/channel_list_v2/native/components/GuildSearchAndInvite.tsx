@@ -3,10 +3,10 @@
 // Module 13253 (GuildSearchAndInvite)
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1112 */;
-import useAlertStore from "useAlertStore" /* 6048 */;
-import useStableCallbackDefault from "useStableCallback" /* 7328 */;
-import IconButton from "IconButton" /* 7944 */;
-import _modDef8610 from "module_8610" /* 8610 */;
+import useAlertStore from "useAlertStore" /* 6049 */;
+import useStableCallbackDefault from "useStableCallback" /* 7329 */;
+import IconButton from "IconButton" /* 7945 */;
+import _modDef8611 from "module_8611" /* 8611 */;
 import instant_invite_InstantInviteUtils from "instant_invite/InstantInviteUtils" /* 10430 */;
 import utils_InstantInviteUtils from "utils/InstantInviteUtils" /* 10433 */;
 import _modDef10550 from "module_10550" /* 10550 */;
@@ -14,10 +14,10 @@ import GuildDirectorySearchModalActionCreatorsDefault from "GuildDirectorySearch
 import SearchPlatformUtilsDefault from "SearchPlatformUtils" /* 13295 */;
 import useEventsButtonPropsDefault from "useEventsButtonProps" /* 13347 */;
 import noop from "module_19" /* 19 */;
-import ChannelStore from "ChannelStore" /* 4892 */;
-import GuildChannelStore from "GuildChannelStore" /* 4973 */;
-import GuildStore from "GuildStore" /* 4914 */;
-import SelectedChannelStore from "SelectedChannelStore" /* 4946 */;
+import ChannelStore from "ChannelStore" /* 4893 */;
+import GuildChannelStore from "GuildChannelStore" /* 4974 */;
+import GuildStore from "GuildStore" /* 4915 */;
+import SelectedChannelStore from "SelectedChannelStore" /* 4947 */;
 
 require = fn;
 function handleInviteDisabledPress() {
@@ -107,12 +107,12 @@ function GuildSearchAndInvite(guildId) {
   return closure_13(onEventsPress, tmp14);
 }
 const View = fn(17).View;
-const SEARCH_BAR_MARGIN_BOTTOM = fn(6123).SEARCH_BAR_MARGIN_BOTTOM;
+const SEARCH_BAR_MARGIN_BOTTOM = fn(6124).SEARCH_BAR_MARGIN_BOTTOM;
 const Constants = fn(1071);
 ({ GuildFeatures: closure_10, InstantInviteSources: closure_11 } = Constants);
 const jsxProd = fn(21);
 ({ jsx: closure_12, jsxs: map1 } = jsxProd);
-const createStyles = fn(5043);
+const createStyles = fn(5044);
 let closure_14 = createStyles.createStyles((arg0) => {
   const obj = { paddingHorizontal: nativeDefault.space.PX_16, marginBottom: SEARCH_BAR_MARGIN_BOTTOM, flexDirection: "row", gap: null };
   let num = 10;

@@ -1,7 +1,7 @@
 // === Module 10241: getEmbeddedAppShellUrl ===
 
 // Module 10241 (getEmbeddedAppShellUrl)
-import URLUtilsDefault from "URLUtils" /* 1380 */;
+import URLUtilsDefault from "URLUtils" /* 1381 */;
 import getNativeShellOriginForEmbeddedApp from "getNativeShellOriginForEmbeddedApp" /* 10242 */;
 import size from "module_2" /* 2 */;
 

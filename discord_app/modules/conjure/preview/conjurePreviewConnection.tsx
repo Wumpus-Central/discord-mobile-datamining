@@ -1,13 +1,13 @@
-// === Module 7724: conjurePreviewConnection ===
+// === Module 7725: conjurePreviewConnection ===
 
-// Module 7724 (conjurePreviewConnection)
+// Module 7725 (conjurePreviewConnection)
 import DispatcherDefault from "Dispatcher" /* 572 */;
-import ConjureActionCreators from "ConjureActionCreators" /* 7667 */;
-import conjureProjectSockets from "conjureProjectSockets" /* 7673 */;
-import prefetchConjurePreviewFrame from "prefetchConjurePreviewFrame" /* 7676 */;
-import conjureChatConnection from "conjureChatConnection" /* 7713 */;
-import ConjurePreviewActionCreators from "ConjurePreviewActionCreators" /* 7725 */;
-import ConjurePlatformUtilsDefault from "ConjurePlatformUtils" /* 7727 */;
+import ConjureActionCreators from "ConjureActionCreators" /* 7668 */;
+import conjureProjectSockets from "conjureProjectSockets" /* 7674 */;
+import prefetchConjurePreviewFrame from "prefetchConjurePreviewFrame" /* 7677 */;
+import conjureChatConnection from "conjureChatConnection" /* 7714 */;
+import ConjurePreviewActionCreators from "ConjurePreviewActionCreators" /* 7726 */;
+import ConjurePlatformUtilsDefault from "ConjurePlatformUtils" /* 7728 */;
 import ConjurePublishActionCreators from "ConjurePublishActionCreators" /* 11483 */;
 import UserApplicationIdentityActionCreatorsDefault from "UserApplicationIdentityActionCreators" /* 14674 */;
 import conjurePreviewControlLease from "conjurePreviewControlLease" /* 14745 */;
@@ -16,8 +16,8 @@ import conjurePreviewClaims from "conjurePreviewClaims" /* 14753 */;
 import conjureWorkerFetch from "conjureWorkerFetch" /* 14754 */;
 import conjurePreviewModeRequests from "conjurePreviewModeRequests" /* 14755 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
-import UserStore from "UserStore" /* 1387 */;
-import ConjureProjectStore from "ConjureProjectStore" /* 6934 */;
+import UserStore from "UserStore" /* 1388 */;
+import ConjureProjectStore from "ConjureProjectStore" /* 6935 */;
 
 require = fn;
 let closure_6 = async function _refetchWidgetData() {

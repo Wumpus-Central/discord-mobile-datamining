@@ -3,7 +3,7 @@
 // Module 19884 (SavedMessagesManager)
 import SavedMessagesActions from "SavedMessagesActions" /* 11731 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
-import AutomaticLifecycleManager from "AutomaticLifecycleManager" /* 7475 */;
+import AutomaticLifecycleManager from "AutomaticLifecycleManager" /* 7476 */;
 
 require = fn;
 let closure_3 = async function _refreshSavedMessages() {

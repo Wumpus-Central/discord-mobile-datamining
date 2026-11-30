@@ -2,9 +2,9 @@
 
 // Module 12245 (buildPlatformPollResources)
 import nativeDefault from "native" /* 575 */;
-import utils_AvatarUtils from "utils/AvatarUtils" /* 1416 */;
-import _modDef7183 from "module_7183" /* 7183 */;
-import _modDef7502 from "module_7502" /* 7502 */;
+import utils_AvatarUtils from "utils/AvatarUtils" /* 1417 */;
+import _modDef7184 from "module_7184" /* 7184 */;
+import _modDef7503 from "module_7503" /* 7503 */;
 import renderer_EmbedUtils from "renderer/EmbedUtils" /* 8822 */;
 import apply from "apply" /* 12 */;
 
@@ -41,8 +41,8 @@ export function buildPlatformPollResources(theme, layoutType) {
   closure_0 = theme;
   closure_1 = layoutType;
   const obj = { styles: apply.mapValues(closure_3, (fn) => fn(closure_0, closure_1)), selectedIcon: null, checkmarkIcon: null };
-  obj.selectedIcon = renderer_EmbedUtils.getAssetUriForEmbed(_modDef7502);
-  obj.checkmarkIcon = renderer_EmbedUtils.getAssetUriForEmbed(_modDef7183);
+  obj.selectedIcon = renderer_EmbedUtils.getAssetUriForEmbed(_modDef7503);
+  obj.checkmarkIcon = renderer_EmbedUtils.getAssetUriForEmbed(_modDef7184);
   return obj;
 }
 export function getAvatarUrl(currentUser, guildId) {

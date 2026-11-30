@@ -2,7 +2,7 @@
 
 // Module 17033 (EmojiSmilingFaceWithHeartsIcon)
 import nativeDefault from "native" /* 575 */;
-import BaseIconImage from "BaseIconImage" /* 5729 */;
+import BaseIconImage from "BaseIconImage" /* 5730 */;
 import _mod17034 from "module_17034" /* 17034 */;
 import noop from "module_19" /* 19 */;
 

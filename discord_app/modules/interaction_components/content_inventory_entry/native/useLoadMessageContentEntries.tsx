@@ -2,13 +2,13 @@
 
 // Module 11996 (useLoadMessageContentEntries)
 import _modDef38 from "module_38" /* 38 */;
-import Server from "Server" /* 2118 */;
-import useAvatarColor from "useAvatarColor" /* 6369 */;
+import Server from "Server" /* 2119 */;
+import useAvatarColor from "useAvatarColor" /* 6370 */;
 import transformContentInventoryEntryMessageComponent from "transformContentInventoryEntryMessageComponent" /* 8842 */;
 import _slicedToArray from "module_32" /* 32 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import noop from "module_19" /* 19 */;
-import ApplicationStore from "ApplicationStore" /* 2165 */;
+import ApplicationStore from "ApplicationStore" /* 2166 */;
 
 const require = globalThis.__r;
 
@@ -687,10 +687,10 @@ function isMessageRenderable(message) {
   }
   return true;
 }
-const ImageSizes = fn(2145).ImageSizes;
-const promiseDeduper = new fn(5163).PromiseDeduper();
-const promiseDeduper3 = new fn(5163).PromiseDeduper();
-const promiseDeduper4 = new fn(5163).PromiseDeduper();
+const ImageSizes = fn(2146).ImageSizes;
+const promiseDeduper = new fn(5164).PromiseDeduper();
+const promiseDeduper3 = new fn(5164).PromiseDeduper();
+const promiseDeduper4 = new fn(5164).PromiseDeduper();
 const size = fn(2);
 let result = size.fileFinishedImporting("modules/interaction_components/content_inventory_entry/native/useLoadMessageContentEntries.tsx");
 

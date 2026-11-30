@@ -1,19 +1,19 @@
 // === Module 12236: PollsActionCreators ===
 
 // Module 12236 (PollsActionCreators)
-import AppAnalyticsUtilsDefault from "AppAnalyticsUtils" /* 6013 */;
-import AlertActionCreatorsDefault from "AlertActionCreators" /* 6046 */;
-import GuildActionCreatorsDefault from "GuildActionCreators" /* 6991 */;
-import JoinGuildRefusedError from "JoinGuildRefusedError" /* 6995 */;
+import AppAnalyticsUtilsDefault from "AppAnalyticsUtils" /* 6014 */;
+import AlertActionCreatorsDefault from "AlertActionCreators" /* 6047 */;
+import GuildActionCreatorsDefault from "GuildActionCreators" /* 6992 */;
+import JoinGuildRefusedError from "JoinGuildRefusedError" /* 6996 */;
 import PollInteractionUtilsAll from "PollInteractionUtils" /* 12237 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
-import LurkingStore from "LurkingStore" /* 4976 */;
-import ReferencedMessageStore from "ReferencedMessageStore" /* 8302 */;
+import LurkingStore from "LurkingStore" /* 4977 */;
+import ReferencedMessageStore from "ReferencedMessageStore" /* 8303 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
-import ChannelStore from "ChannelStore" /* 4892 */;
-import GuildVerificationStore from "GuildVerificationStore" /* 6799 */;
-import MessageStore from "MessageStore" /* 6391 */;
-import UploadAttachmentStore from "UploadAttachmentStore" /* 8124 */;
+import ChannelStore from "ChannelStore" /* 4893 */;
+import GuildVerificationStore from "GuildVerificationStore" /* 6800 */;
+import MessageStore from "MessageStore" /* 6392 */;
+import UploadAttachmentStore from "UploadAttachmentStore" /* 8125 */;
 
 require = fn;
 function getPollVoteEventProperties(answers, set) {
@@ -172,7 +172,7 @@ let closure_23 = async function _optimisticallySetAnswers(arg0) {
           let obj3 = { id, name: id };
           obj2.emoji = obj3;
           obj2.userId = userId;
-          obj2.reactionType = channelId(5625).ReactionTypes.VOTE;
+          obj2.reactionType = channelId(5626).ReactionTypes.VOTE;
           dispatchResult = obj.dispatch(obj2);
           continue;
         }
@@ -831,7 +831,7 @@ let closure_29 = async function _endPollEarly(arg0) {
   ({ channelId: closure_129_0, messageId: closure_129_1 } = closure_0);
   return "formatToPlainString";
 };
-const DraftType = fn(8117).DraftType;
+const DraftType = fn(8118).DraftType;
 const PollsInteractionStore = fn(11935);
 ({ getPollState: map1, updatePollState: closure_14 } = PollsInteractionStore);
 const Constants = fn(1071);

@@ -2,14 +2,14 @@
 
 // Module 9557 (DoubleTapEmojiUpdatedToast)
 import util from "util" /* 1112 */;
-import AvatarUtilsDefault from "AvatarUtils" /* 1413 */;
-import AccessibilityAnnouncer2 from "AccessibilityAnnouncer" /* 5052 */;
-import useIsScreenReaderEnabled from "useIsScreenReaderEnabled" /* 5273 */;
-import ToastActionCreatorsDefault from "ToastActionCreators" /* 5725 */;
-import AccessibilityStore from "AccessibilityStore" /* 5044 */;
+import AvatarUtilsDefault from "AvatarUtils" /* 1414 */;
+import AccessibilityAnnouncer2 from "AccessibilityAnnouncer" /* 5053 */;
+import useIsScreenReaderEnabled from "useIsScreenReaderEnabled" /* 5274 */;
+import ToastActionCreatorsDefault from "ToastActionCreators" /* 5726 */;
+import AccessibilityStore from "AccessibilityStore" /* 5045 */;
 
 require = fn;
-const EMOJI_URL_BASE_SIZE = fn(1390).EMOJI_URL_BASE_SIZE;
+const EMOJI_URL_BASE_SIZE = fn(1391).EMOJI_URL_BASE_SIZE;
 const size = fn(2);
 const result = size.fileFinishedImporting("modules/double_tap_to_react/native/DoubleTapEmojiUpdatedToast.tsx");
 

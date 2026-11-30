@@ -2,7 +2,7 @@
 
 // Module 14535 (EmbeddedActivityInstanceEmbed)
 import util from "util" /* 1112 */;
-import ApplicationActionCreators from "ApplicationActionCreators" /* 6971 */;
+import ApplicationActionCreators from "ApplicationActionCreators" /* 6972 */;
 import ContentClassificationVisibility from "ContentClassificationVisibility" /* 12945 */;
 import CodedLinksTypes from "CodedLinksTypes" /* 12946 */;
 import getPlayInContext from "getPlayInContext" /* 12947 */;
@@ -10,12 +10,12 @@ import nativeAppMessageEmbedUtil from "nativeAppMessageEmbedUtil" /* 12948 */;
 import getApplicationInstallURL from "getApplicationInstallURL" /* 13101 */;
 import useEmbeddedActivityParticipantAvatarUris from "useEmbeddedActivityParticipantAvatarUris" /* 14518 */;
 import EmbeddedApplicationInstanceUtils from "EmbeddedApplicationInstanceUtils" /* 14536 */;
-import EmbeddedActivitiesStore from "EmbeddedActivitiesStore" /* 4891 */;
-import ApplicationStore from "ApplicationStore" /* 2165 */;
+import EmbeddedActivitiesStore from "EmbeddedActivitiesStore" /* 4892 */;
+import ApplicationStore from "ApplicationStore" /* 2166 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
-import ChannelStore from "ChannelStore" /* 4892 */;
-import PresenceStore from "PresenceStore" /* 6014 */;
-import UserStore from "UserStore" /* 1387 */;
+import ChannelStore from "ChannelStore" /* 4893 */;
+import PresenceStore from "PresenceStore" /* 6015 */;
+import UserStore from "UserStore" /* 1388 */;
 
 require = fn;
 const CodedLinkExtendedType = fn(12944).CodedLinkExtendedType;

@@ -1,7 +1,7 @@
 // === Module 20272: MarketStallSpotIllustration ===
 
 // Module 20272 (MarketStallSpotIllustration)
-import assetHelpers from "assetHelpers" /* 7261 */;
+import assetHelpers from "assetHelpers" /* 7262 */;
 import _modDef20273 from "module_20273" /* 20273 */;
 import _modDef20274 from "module_20274" /* 20274 */;
 import _modDef20275 from "module_20275" /* 20275 */;

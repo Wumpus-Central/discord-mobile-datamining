@@ -1,10 +1,10 @@
 // === Module 19360: useLaunchPadGesture ===
 
 // Module 19360 (useLaunchPadGesture)
-import PlatformUtils from "PlatformUtils" /* 1379 */;
-import _mod1707 from "module_1707" /* 1707 */;
-import HapticUtils from "HapticUtils" /* 5259 */;
-import LegacyBaseButton from "LegacyBaseButton" /* 5303 */;
+import PlatformUtils from "PlatformUtils" /* 1380 */;
+import _mod1708 from "module_1708" /* 1708 */;
+import HapticUtils from "HapticUtils" /* 5260 */;
+import LegacyBaseButton from "LegacyBaseButton" /* 5304 */;
 import updateSharedValueIfChangedDefault from "updateSharedValueIfChanged" /* 11796 */;
 import useWindowDimensionsSharedValue from "useWindowDimensionsSharedValue" /* 13005 */;
 import noop from "module_19" /* 19 */;
@@ -142,7 +142,7 @@ export default function useLaunchPadGesture(launchPadType) {
       useLaunchPadGestureTsx2.__workletHash = 8151770639255;
       useLaunchPadGestureTsx2.__initData = tmp13;
       const onTouchesDownResult = maxPointersResult.manualActivation(PlatformUtils.isAndroid()).hitSlop(rect).onTouchesDown(useLaunchPadGestureTsx1);
-      const items4 = [closure_14, gestureState, useWindowDimensionsSharedValue.getWindowDimensionsWorklet, 0.5, launchPadType, constants, 70, updaters, updateSharedValueIfChangedDefault, _mod1707.scheduleOnRN, HapticUtils.triggerHapticFeedback, HapticUtils.HapticFeedbackTypes];
+      const items4 = [closure_14, gestureState, useWindowDimensionsSharedValue.getWindowDimensionsWorklet, 0.5, launchPadType, constants, 70, updaters, updateSharedValueIfChangedDefault, _mod1708.scheduleOnRN, HapticUtils.triggerHapticFeedback, HapticUtils.HapticFeedbackTypes];
       c7 = undefined;
       c8 = undefined;
       c9 = undefined;

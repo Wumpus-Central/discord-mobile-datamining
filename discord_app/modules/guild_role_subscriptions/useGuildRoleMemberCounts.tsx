@@ -1,9 +1,9 @@
-// === Module 7485: useGuildRoleMemberCounts ===
+// === Module 7486: useGuildRoleMemberCounts ===
 
-// Module 7485 (useGuildRoleMemberCounts)
-import GuildRoleMemberActionCreatorsAll from "GuildRoleMemberActionCreators" /* 7487 */;
+// Module 7486 (useGuildRoleMemberCounts)
+import GuildRoleMemberActionCreatorsAll from "GuildRoleMemberActionCreators" /* 7488 */;
 import noop from "module_19" /* 19 */;
-import GuildRoleMemberCountStore from "GuildRoleMemberCountStore" /* 7486 */;
+import GuildRoleMemberCountStore from "GuildRoleMemberCountStore" /* 7487 */;
 
 const require = globalThis.__r;
 

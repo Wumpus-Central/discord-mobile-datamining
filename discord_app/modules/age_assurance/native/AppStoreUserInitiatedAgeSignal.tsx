@@ -1,9 +1,9 @@
-// === Module 8079: AppStoreUserInitiatedAgeSignal ===
+// === Module 8080: AppStoreUserInitiatedAgeSignal ===
 
-// Module 8079 (AppStoreUserInitiatedAgeSignal)
-import AppStoreAgeSignalSupport from "AppStoreAgeSignalSupport" /* 7919 */;
-import AppStoreAgeAssuranceDefault from "AppStoreAgeAssurance" /* 8063 */;
-import AppStoreAgeSignalAttestation from "AppStoreAgeSignalAttestation" /* 8074 */;
+// Module 8080 (AppStoreUserInitiatedAgeSignal)
+import AppStoreAgeSignalSupport from "AppStoreAgeSignalSupport" /* 7920 */;
+import AppStoreAgeAssuranceDefault from "AppStoreAgeAssurance" /* 8064 */;
+import AppStoreAgeSignalAttestation from "AppStoreAgeSignalAttestation" /* 8075 */;
 import _slicedToArray from "module_32" /* 32 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 

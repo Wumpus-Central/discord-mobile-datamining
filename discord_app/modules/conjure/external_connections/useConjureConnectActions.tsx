@@ -69,16 +69,16 @@ export function useConjureConnectActions(projectId, presentError) {
               callback(closure_129_0.type);
               if ("url" === closure_128_0.type) {
                 const obj8 = { href: closure_128_0.url, trusted: false };
-                type(7812).handleClick(obj8);
+                type(7813).handleClick(obj8);
                 c3 = 3;
-                const obj = type(7812);
+                const obj = type(7813);
               }
               if ("setup" === obj3.externalAuthErrorCopy(closure_128_0.error)) {
                 const intl2 = type(1112).intl;
-                let stringResult = intl2.string(presentError(4245)["jCQ/1B"]);
+                let stringResult = intl2.string(presentError(4246)["jCQ/1B"]);
               } else {
                 const intl = type(1112).intl;
-                stringResult = intl.string(presentError(4245).POxkSh);
+                stringResult = intl.string(presentError(4246).POxkSh);
               }
               closure_1(stringResult);
               obj3 = type(18591);

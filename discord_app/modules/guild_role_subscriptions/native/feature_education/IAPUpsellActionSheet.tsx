@@ -7,8 +7,8 @@ import noop from "module_19" /* 19 */;
 
 require = fn;
 const Routes = fn(1071).Routes;
-const StaticChannelRoute = fn(4899).StaticChannelRoute;
-const ContentDismissActionType = fn(4889).ContentDismissActionType;
+const StaticChannelRoute = fn(4900).StaticChannelRoute;
+const ContentDismissActionType = fn(4890).ContentDismissActionType;
 const jsx = fn(21).jsx;
 const size = fn(2);
 const result = size.fileFinishedImporting("modules/guild_role_subscriptions/native/feature_education/IAPUpsellActionSheet.tsx");

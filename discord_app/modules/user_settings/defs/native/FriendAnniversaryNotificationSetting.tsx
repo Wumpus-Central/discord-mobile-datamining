@@ -2,8 +2,8 @@
 
 // Module 17139 (FriendAnniversaryNotificationSetting)
 import util from "util" /* 1112 */;
-import _modDef3207 from "module_3207" /* 3207 */;
-import UserSettings from "UserSettings" /* 4868 */;
+import _modDef3208 from "module_3208" /* 3208 */;
+import UserSettings from "UserSettings" /* 4869 */;
 import SettingsConstants from "SettingsConstants" /* 9556 */;
 import MobileNotifSettings from "MobileNotifSettings" /* 17117 */;
 import FriendAnniversaryNotificationUtils from "FriendAnniversaryNotificationUtils" /* 17140 */;
@@ -29,7 +29,7 @@ const obj2 = {};
 const merged = Object.assign(toggle);
 obj2.useTitle = function useTitle() {
   const intl = util.intl;
-  return intl.string(_modDef3207.KEDd8y);
+  return intl.string(_modDef3208.KEDd8y);
 };
 obj2.useDescription = undefined;
 obj2.parent = MobileNotifSettings.MobileNotifSettings.NOTIF_CATEGORY_FRIENDS_ACTIVITY;

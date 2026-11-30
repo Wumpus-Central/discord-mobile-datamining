@@ -2,10 +2,10 @@
 
 // Module 19582 (VoicePanelFloatingCTAContainer)
 import nativeDefault from "native" /* 575 */;
-import _modDef1654 from "module_1654" /* 1654 */;
-import native from "native" /* 5104 */;
-import Stack_Stack from "Stack/Stack" /* 6115 */;
-import RowButton from "RowButton" /* 8090 */;
+import _modDef1655 from "module_1655" /* 1655 */;
+import native from "native" /* 5105 */;
+import Stack_Stack from "Stack/Stack" /* 6116 */;
+import RowButton from "RowButton" /* 8091 */;
 import roundToNearestPixelDefault from "roundToNearestPixel" /* 11546 */;
 import VoicePanelStateContextDefault from "VoicePanelStateContext" /* 11791 */;
 import MobileVisualRefreshExperiment from "MobileVisualRefreshExperiment" /* 13162 */;
@@ -14,7 +14,7 @@ import useChannelFloatingCTAContentDefault from "useChannelFloatingCTAContent" /
 import useControlsHiddenPresentationDefault from "useControlsHiddenPresentation" /* 19583 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
-import ChannelStore from "ChannelStore" /* 4892 */;
+import ChannelStore from "ChannelStore" /* 4893 */;
 
 require = fn;
 function FloatingCTA(arg0) {
@@ -185,7 +185,7 @@ const UI_SHOW_HIDE_PHYSICS = fn(11792).UI_SHOW_HIDE_PHYSICS;
 const CALL_TILE_GUTTER = fn(11795).CALL_TILE_GUTTER;
 const ThemeTypes = fn(1082).ThemeTypes;
 let jsx = fn(21).jsx;
-const createStyles = fn(5043);
+const createStyles = fn(5044);
 let obj2 = { container: null };
 const rect = { zIndex: 1, position: "absolute", bottom: 0, left: "50%", overflow: "hidden", alignItems: "center", borderRadius: nativeDefault.radii.lg };
 obj2.container = rect;

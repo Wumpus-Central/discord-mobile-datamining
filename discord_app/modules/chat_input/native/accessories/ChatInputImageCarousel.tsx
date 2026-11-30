@@ -2,11 +2,11 @@
 
 // Module 13196 (ChatInputImageCarousel)
 import noop from "module_19" /* 19 */;
-import ApplicationCommandStore from "ApplicationCommandStore" /* 8183 */;
-import UploadAttachmentStore from "UploadAttachmentStore" /* 8124 */;
+import ApplicationCommandStore from "ApplicationCommandStore" /* 8184 */;
+import UploadAttachmentStore from "UploadAttachmentStore" /* 8125 */;
 
 const require = fn;
-const DraftType = fn(8117).DraftType;
+const DraftType = fn(8118).DraftType;
 let closure_6 = fn(9091).useChatShowingAutoComplete;
 const jsx = fn(21).jsx;
 const size = fn(2);

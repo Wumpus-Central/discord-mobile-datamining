@@ -1,7 +1,7 @@
 // === Module 13691: FindFriendsSpotIllustration ===
 
 // Module 13691 (FindFriendsSpotIllustration)
-import assetHelpers from "assetHelpers" /* 7261 */;
+import assetHelpers from "assetHelpers" /* 7262 */;
 import _modDef13692 from "module_13692" /* 13692 */;
 import _modDef13693 from "module_13693" /* 13693 */;
 import _modDef13694 from "module_13694" /* 13694 */;

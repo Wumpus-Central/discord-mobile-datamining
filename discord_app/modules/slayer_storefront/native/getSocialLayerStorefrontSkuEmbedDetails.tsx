@@ -3,7 +3,7 @@
 // Module 14526 (getSocialLayerStorefrontSkuEmbedDetails)
 import _mod17 from "module_17" /* 17 */;
 import util from "util" /* 1112 */;
-import SlayerStorefrontUtils from "SlayerStorefrontUtils" /* 7588 */;
+import SlayerStorefrontUtils from "SlayerStorefrontUtils" /* 7589 */;
 import _modDef11665 from "module_11665" /* 11665 */;
 import size from "module_2" /* 2 */;
 

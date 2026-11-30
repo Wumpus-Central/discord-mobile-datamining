@@ -5,7 +5,7 @@ import LoggerDefault from "Logger" /* 3 */;
 import NativePhoenixLaunchModuleDefault from "NativePhoenixLaunchModule" /* 17396 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
-import AutomaticLifecycleManager from "AutomaticLifecycleManager" /* 7475 */;
+import AutomaticLifecycleManager from "AutomaticLifecycleManager" /* 7476 */;
 
 const require = fn;
 let closure_6 = async function _applyPhoenixRollout() {

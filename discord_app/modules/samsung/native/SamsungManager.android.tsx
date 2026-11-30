@@ -1,6 +1,6 @@
-// === Module 7733: SamsungManager ===
+// === Module 7734: SamsungManager ===
 
-// Module 7733 (SamsungManager)
+// Module 7734 (SamsungManager)
 import _mod17 from "module_17" /* 17 */;
 import size from "module_2" /* 2 */;
 

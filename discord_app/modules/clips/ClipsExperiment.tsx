@@ -2,16 +2,16 @@
 
 // Module 14365 (ClipsExperiment)
 import initialize from "initialize" /* 504 */;
-import PlatformUtilsAll from "PlatformUtils" /* 1379 */;
-import PremiumUtilsDefault from "PremiumUtils" /* 2174 */;
-import DevSettingsStore from "DevSettingsStore" /* 5637 */;
-import DeveloperExperimentStore from "DeveloperExperimentStore" /* 8385 */;
-import MediaEngineStore from "MediaEngineStore" /* 2132 */;
-import UserStore from "UserStore" /* 1387 */;
+import PlatformUtilsAll from "PlatformUtils" /* 1380 */;
+import PremiumUtilsDefault from "PremiumUtils" /* 2175 */;
+import DevSettingsStore from "DevSettingsStore" /* 5638 */;
+import DeveloperExperimentStore from "DeveloperExperimentStore" /* 8386 */;
+import MediaEngineStore from "MediaEngineStore" /* 2133 */;
+import UserStore from "UserStore" /* 1388 */;
 
 require = fn;
-const PremiumTypes = fn(1389).PremiumTypes;
-const Features = fn(5855).Features;
+const PremiumTypes = fn(1390).PremiumTypes;
+const Features = fn(5856).Features;
 const size = fn(2);
 const result = size.fileFinishedImporting("modules/clips/ClipsExperiment.tsx");
 

@@ -2,7 +2,7 @@
 
 // Module 9884 (ExperimentalRareIcon)
 import nativeDefault from "native" /* 575 */;
-import BaseIconImage from "BaseIconImage" /* 5729 */;
+import BaseIconImage from "BaseIconImage" /* 5730 */;
 import _mod9885 from "module_9885" /* 9885 */;
 import noop from "module_19" /* 19 */;
 

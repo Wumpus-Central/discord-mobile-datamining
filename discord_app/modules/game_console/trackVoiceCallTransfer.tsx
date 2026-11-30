@@ -1,10 +1,10 @@
 // === Module 10520: trackVoiceCallTransfer ===
 
 // Module 10520 (trackVoiceCallTransfer)
-import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1256 */;
-import ChannelStore from "ChannelStore" /* 4892 */;
-import RTCConnectionStore from "RTCConnectionStore" /* 5851 */;
-import SessionsStore from "SessionsStore" /* 5853 */;
+import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1257 */;
+import ChannelStore from "ChannelStore" /* 4893 */;
+import RTCConnectionStore from "RTCConnectionStore" /* 5852 */;
+import SessionsStore from "SessionsStore" /* 5854 */;
 
 const AnalyticEvents = fn(1071).AnalyticEvents;
 const size = fn(2);

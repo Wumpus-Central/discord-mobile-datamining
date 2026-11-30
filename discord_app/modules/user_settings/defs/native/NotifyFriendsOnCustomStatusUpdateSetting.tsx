@@ -2,8 +2,8 @@
 
 // Module 17629 (NotifyFriendsOnCustomStatusUpdateSetting)
 import util from "util" /* 1112 */;
-import _modDef3047 from "module_3047" /* 3047 */;
-import UserSettings from "UserSettings" /* 4868 */;
+import _modDef3048 from "module_3048" /* 3048 */;
+import UserSettings from "UserSettings" /* 4869 */;
 import SettingsConstants from "SettingsConstants" /* 9556 */;
 import NotifyFriendsOnCustomStatusUpdateUtils from "NotifyFriendsOnCustomStatusUpdateUtils" /* 17630 */;
 import NotifyFriendsOnCustomStatusUpdateExperiment from "NotifyFriendsOnCustomStatusUpdateExperiment" /* 17631 */;
@@ -13,11 +13,11 @@ import size from "module_2" /* 2 */;
 const toggle = SettingBuilders.createToggle({
   useTitle() {
     const intl = util.intl;
-    return intl.string(_modDef3047.AOUyrx);
+    return intl.string(_modDef3048.AOUyrx);
   },
   useDescription() {
     const intl = util.intl;
-    return intl.string(_modDef3047.bZ094C);
+    return intl.string(_modDef3048.bZ094C);
   },
   parent: SettingsConstants.MobileUserSettings.CONTENT_AND_SOCIAL_DISCORD,
   useValue: UserSettings.NotifyFriendsOnCustomStatusUpdate.useSetting,

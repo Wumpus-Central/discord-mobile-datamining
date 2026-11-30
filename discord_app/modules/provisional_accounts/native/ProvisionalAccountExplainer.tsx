@@ -2,7 +2,7 @@
 
 // Module 13634 (ProvisionalAccountExplainer)
 import nativeDefault from "native" /* 575 */;
-import UserProfileCardDefault from "UserProfileCard" /* 7556 */;
+import UserProfileCardDefault from "UserProfileCard" /* 7557 */;
 import ApplicationIconAndNameDefault from "ApplicationIconAndName" /* 13635 */;
 import noop from "module_19" /* 19 */;
 
@@ -10,7 +10,7 @@ const require = fn;
 const View = fn(17).View;
 const jsxProd = fn(21);
 ({ jsx: hasOwnProperty, jsxs: closure_6 } = jsxProd);
-const createStyles = fn(5043);
+const createStyles = fn(5044);
 let closure_7 = createStyles.createStyles(() => {
   const obj = { chatContainer: { backgroundColor: nativeDefault.colors.BACKGROUND_MOD_MUTED, gap: nativeDefault.space.PX_8 }, header: null };
   const obj2 = { backgroundColor: nativeDefault.colors.BACKGROUND_MOD_MUTED, gap: nativeDefault.space.PX_8 };
@@ -35,11 +35,11 @@ export function ChatProvisionalAccountExplainerCard(iconSize) {
   const obj4 = { variant: "body-sm/semibold", color: "text-default", children: null };
   const intl = iconSize(1112).intl;
   obj4.children = intl.string(iconSize(1112).t.Iyka0U);
-  const items2 = [closure_5(iconSize(5634).Text, obj4), closure_5(iconSize(7278).CircleErrorIcon, { size: "xs", color: "text-default" })];
+  const items2 = [closure_5(iconSize(5635).Text, obj4), closure_5(iconSize(7279).CircleErrorIcon, { size: "xs", color: "text-default" })];
   obj3.children = items2;
-  const items3 = [closure_6(View, obj3), closure_5(iconSize(5634).Text, { variant: "body-sm/normal", color: "text-default", children: provisionalAccountExplanationText })];
+  const items3 = [closure_6(View, obj3), closure_5(iconSize(5635).Text, { variant: "body-sm/normal", color: "text-default", children: provisionalAccountExplanationText })];
   obj2.children = items3;
-  return closure_6(iconSize(6145).Card, obj2);
+  return closure_6(iconSize(6146).Card, obj2);
 }
 export function UserProfileProvisionalAccountExplainerCard(iconSize) {
   iconSize = iconSize.iconSize;
@@ -52,7 +52,7 @@ export function UserProfileProvisionalAccountExplainerCard(iconSize) {
   const obj = iconSize(13636);
   const intl = iconSize(1112).intl;
   obj2.title = intl.string(iconSize(1112).t.Iyka0U);
-  obj2.titleIcon = closure_5(iconSize(7278).CircleErrorIcon, { size: "xs", color: "text-default" });
-  obj2.children = closure_5(iconSize(5634).Text, { variant: "body-md/normal", color: "text-default", children: provisionalAccountExplanationText });
+  obj2.titleIcon = closure_5(iconSize(7279).CircleErrorIcon, { size: "xs", color: "text-default" });
+  obj2.children = closure_5(iconSize(5635).Text, { variant: "body-md/normal", color: "text-default", children: provisionalAccountExplanationText });
   return closure_5(UserProfileCardDefault, obj2);
 }

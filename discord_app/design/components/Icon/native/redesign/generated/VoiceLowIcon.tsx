@@ -2,7 +2,7 @@
 
 // Module 19561 (VoiceLowIcon)
 import nativeDefault from "native" /* 575 */;
-import BaseIconImage from "BaseIconImage" /* 5729 */;
+import BaseIconImage from "BaseIconImage" /* 5730 */;
 import _mod19562 from "module_19562" /* 19562 */;
 import noop from "module_19" /* 19 */;
 

@@ -2,7 +2,7 @@
 
 // Module 19051 (useSearchMessages)
 import SearchUtils from "SearchUtils" /* 13302 */;
-import SearchMessageStore from "SearchMessageStore" /* 6953 */;
+import SearchMessageStore from "SearchMessageStore" /* 6954 */;
 import SearchQueryStore from "SearchQueryStore" /* 13309 */;
 
 const require = globalThis.__r;

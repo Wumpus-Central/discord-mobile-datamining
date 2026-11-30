@@ -3,7 +3,7 @@
 // Module 16032 (SettingHookHarness)
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
-import LocaleStore from "LocaleStore" /* 2189 */;
+import LocaleStore from "LocaleStore" /* 2190 */;
 import SettingBlocklistStore from "SettingBlocklistStore" /* 16033 */;
 
 const require = fn;

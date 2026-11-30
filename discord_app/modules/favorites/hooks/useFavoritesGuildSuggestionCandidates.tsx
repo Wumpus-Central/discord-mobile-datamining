@@ -5,8 +5,8 @@ import sortByMatchScore from "sortByMatchScore" /* 8948 */;
 import createAutocompleterResultForChannelIdDefault from "createAutocompleterResultForChannelId" /* 8960 */;
 import noop from "module_19" /* 19 */;
 import ChannelAffinitiesV2Store from "ChannelAffinitiesV2Store" /* 18080 */;
-import UserAffinitiesV2Store from "UserAffinitiesV2Store" /* 8323 */;
-import ChannelStore from "ChannelStore" /* 4892 */;
+import UserAffinitiesV2Store from "UserAffinitiesV2Store" /* 8324 */;
+import ChannelStore from "ChannelStore" /* 4893 */;
 
 const require = globalThis.__r;
 

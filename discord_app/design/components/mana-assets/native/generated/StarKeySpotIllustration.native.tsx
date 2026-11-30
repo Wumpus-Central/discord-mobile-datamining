@@ -1,7 +1,7 @@
 // === Module 20254: StarKeySpotIllustration ===
 
 // Module 20254 (StarKeySpotIllustration)
-import assetHelpers from "assetHelpers" /* 7261 */;
+import assetHelpers from "assetHelpers" /* 7262 */;
 import _modDef20255 from "module_20255" /* 20255 */;
 import _modDef20256 from "module_20256" /* 20256 */;
 import _modDef20257 from "module_20257" /* 20257 */;

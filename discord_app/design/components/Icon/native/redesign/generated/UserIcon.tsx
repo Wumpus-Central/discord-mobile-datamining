@@ -2,7 +2,7 @@
 
 // Module 12418 (UserIcon)
 import nativeDefault from "native" /* 575 */;
-import BaseIconImage from "BaseIconImage" /* 5729 */;
+import BaseIconImage from "BaseIconImage" /* 5730 */;
 import _mod12419 from "module_12419" /* 12419 */;
 import noop from "module_19" /* 19 */;
 

@@ -3,17 +3,17 @@
 // Module 15034 (UserProfileRecentActivityCard)
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1112 */;
-import AvatarUtils from "AvatarUtils" /* 1413 */;
-import StringUtils from "StringUtils" /* 2153 */;
-import shared from "shared" /* 5050 */;
-import native from "native" /* 5104 */;
-import Text_Text from "Text/Text" /* 5634 */;
-import FastImageDefault from "FastImage" /* 5730 */;
-import Pressables from "Pressables" /* 6152 */;
-import useAnalyticsLocations from "useAnalyticsLocations" /* 6379 */;
-import AnalyticsLocationDefault from "AnalyticsLocation" /* 6380 */;
-import UnknownGameIcon from "UnknownGameIcon" /* 8058 */;
-import utils from "utils" /* 8589 */;
+import AvatarUtils from "AvatarUtils" /* 1414 */;
+import StringUtils from "StringUtils" /* 2154 */;
+import shared from "shared" /* 5051 */;
+import native from "native" /* 5105 */;
+import Text_Text from "Text/Text" /* 5635 */;
+import FastImageDefault from "FastImage" /* 5731 */;
+import Pressables from "Pressables" /* 6153 */;
+import useAnalyticsLocations from "useAnalyticsLocations" /* 6380 */;
+import AnalyticsLocationDefault from "AnalyticsLocation" /* 6381 */;
+import UnknownGameIcon from "UnknownGameIcon" /* 8059 */;
+import utils from "utils" /* 8590 */;
 import useOpenGameProfileModalDefault from "useOpenGameProfileModal" /* 8746 */;
 import GameProfileAnalyticUtils from "GameProfileAnalyticUtils" /* 8755 */;
 import ContentInventoryTypes from "ContentInventoryTypes" /* 8758 */;
@@ -69,8 +69,8 @@ let obj = {
     return true;
   }
 };
-items[1] = { Badge: BadgesAll.NewGameBadge, predicate: fn(8589).isEntryNew };
-let obj2 = { Badge: BadgesAll.NewGameBadge, predicate: fn(8589).isEntryNew };
+items[1] = { Badge: BadgesAll.NewGameBadge, predicate: fn(8590).isEntryNew };
+let obj2 = { Badge: BadgesAll.NewGameBadge, predicate: fn(8590).isEntryNew };
 items[2] = {
   Badge: BadgesAll.StreakBadge,
   predicate(entry) {
@@ -128,7 +128,7 @@ items[5] = {
     return tmp3;
   }
 };
-const createStyles = fn(5043);
+const createStyles = fn(5044);
 let obj7 = { body: null, content: null, imageContainer: null, imageAspectRatio: null, posterImageAspectRatio: null, largeImage: null, smallImageBackground: null, smallImage: null, badges: null, badgeCell: null };
 let obj6 = {
   Badge: BadgesAll.MarathonBadge,

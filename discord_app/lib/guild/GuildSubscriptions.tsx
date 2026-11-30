@@ -3,8 +3,8 @@
 // Module 14774 (GuildSubscriptions)
 import applyDefault from "apply" /* 12 */;
 import Constants from "Constants" /* 1071 */;
-import Timers from "Timers" /* 4887 */;
-import FavoritesUtils from "FavoritesUtils" /* 4917 */;
+import Timers from "Timers" /* 4888 */;
+import FavoritesUtils from "FavoritesUtils" /* 4918 */;
 import GuildChannelSubscriptions from "GuildChannelSubscriptions" /* 12096 */;
 import GuildMemberSubscriptionsDefault from "GuildMemberSubscriptions" /* 14775 */;
 import GuildThreadSubscriptionsDefault from "GuildThreadSubscriptions" /* 14776 */;

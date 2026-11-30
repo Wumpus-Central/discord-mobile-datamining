@@ -2,15 +2,15 @@
 
 // Module 19435 (BlurVisualEffectView)
 import nativeDefault from "native" /* 575 */;
-import useToken from "useToken" /* 5607 */;
-import VisualEffectViewDefault from "VisualEffectView" /* 5611 */;
+import useToken from "useToken" /* 5608 */;
+import VisualEffectViewDefault from "VisualEffectView" /* 5612 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
 const StyleSheet = fn(17).StyleSheet;
 const ThemeTypes = fn(1071).ThemeTypes;
 const jsx = fn(21).jsx;
-const ColorUtils = fn(5040);
+const ColorUtils = fn(5041);
 const tintColor = ColorUtils.hexWithOpacity(nativeDefault.unsafe_rawColors.BLACK, 0.24);
 const size = fn(2);
 const result = size.fileFinishedImporting("modules/activities/panel/native/BlurVisualEffectView.tsx");

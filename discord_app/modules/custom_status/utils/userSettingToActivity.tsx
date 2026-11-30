@@ -2,10 +2,10 @@
 
 // Module 9489 (userSettingToActivity)
 import _mod19 from "module_19" /* 19 */;
-import UnicodeEmojisDefault from "UnicodeEmojis" /* 4989 */;
-import ActivityTypes from "ActivityTypes" /* 6015 */;
-import EmojiStore from "EmojiStore" /* 6883 */;
-import EmojiPackStore from "EmojiPackStore" /* 4994 */;
+import UnicodeEmojisDefault from "UnicodeEmojis" /* 4990 */;
+import ActivityTypes from "ActivityTypes" /* 6016 */;
+import EmojiStore from "EmojiStore" /* 6884 */;
+import EmojiPackStore from "EmojiPackStore" /* 4995 */;
 import size from "module_2" /* 2 */;
 
 function _activityFromSetting(emojiName, stateFromStores) {

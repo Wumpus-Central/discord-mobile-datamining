@@ -2,7 +2,7 @@
 
 // Module 17825 (SpotifyNeutralIcon)
 import nativeDefault from "native" /* 575 */;
-import BaseIconImage from "BaseIconImage" /* 5729 */;
+import BaseIconImage from "BaseIconImage" /* 5730 */;
 import _mod17826 from "module_17826" /* 17826 */;
 import noop from "module_19" /* 19 */;
 

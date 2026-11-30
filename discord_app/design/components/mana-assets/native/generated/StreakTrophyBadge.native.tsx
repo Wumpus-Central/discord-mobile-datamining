@@ -1,7 +1,7 @@
 // === Module 11397: StreakTrophyBadge ===
 
 // Module 11397 (StreakTrophyBadge)
-import assetHelpers from "assetHelpers" /* 7261 */;
+import assetHelpers from "assetHelpers" /* 7262 */;
 import _modDef11398 from "module_11398" /* 11398 */;
 import _modDef11399 from "module_11399" /* 11399 */;
 import _modDef11400 from "module_11400" /* 11400 */;

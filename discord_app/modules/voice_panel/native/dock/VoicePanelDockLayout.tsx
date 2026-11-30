@@ -3,8 +3,8 @@
 // Module 11814 (VoicePanelDockLayout)
 import MainTabsNavigatorPanelContextDefault from "MainTabsNavigatorPanelContext" /* 11817 */;
 import noop from "module_19" /* 19 */;
-import RTCConnectionStore from "RTCConnectionStore" /* 5851 */;
-import VoicePanelStore from "VoicePanelStore" /* 6965 */;
+import RTCConnectionStore from "RTCConnectionStore" /* 5852 */;
+import VoicePanelStore from "VoicePanelStore" /* 6966 */;
 
 const require = globalThis.__r;
 

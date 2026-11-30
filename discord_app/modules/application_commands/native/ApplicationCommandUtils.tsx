@@ -1,16 +1,16 @@
 // === Module 13193: application_commands/ApplicationCommandUtils ===
 
 // Module 13193 (application_commands/ApplicationCommandUtils)
-import AvatarUtilsDefault from "AvatarUtils" /* 1413 */;
-import _modDef2108 from "module_2108" /* 2108 */;
-import ApplicationCommandTypes from "ApplicationCommandTypes" /* 5695 */;
-import ApplicationCommandConstants from "ApplicationCommandConstants" /* 7073 */;
-import DraftStore from "DraftStore" /* 8117 */;
+import AvatarUtilsDefault from "AvatarUtils" /* 1414 */;
+import _modDef2109 from "module_2109" /* 2109 */;
+import ApplicationCommandTypes from "ApplicationCommandTypes" /* 5696 */;
+import ApplicationCommandConstants from "ApplicationCommandConstants" /* 7074 */;
+import DraftStore from "DraftStore" /* 8118 */;
 import UploadAttachmentActionCreatorsDefault from "UploadAttachmentActionCreators" /* 10064 */;
 import showUploadPreviewActionSheetDefault from "showUploadPreviewActionSheet" /* 11087 */;
 import _modDef13194 from "module_13194" /* 13194 */;
 import _modDef13195 from "module_13195" /* 13195 */;
-import UploadAttachmentStore from "UploadAttachmentStore" /* 8124 */;
+import UploadAttachmentStore from "UploadAttachmentStore" /* 8125 */;
 import size from "module_2" /* 2 */;
 
 const DraftType = DraftStore.DraftType;
@@ -38,7 +38,7 @@ export function getApplicationCommandsIconSource(section, stateFromStores) {
         obj5.guildMember = stateFromStores;
         let applicationIconSource = AvatarUtilsDefault.getApplicationIconSource(obj5);
       } else {
-        applicationIconSource = _modDef2108;
+        applicationIconSource = _modDef2109;
       }
       return applicationIconSource;
     }

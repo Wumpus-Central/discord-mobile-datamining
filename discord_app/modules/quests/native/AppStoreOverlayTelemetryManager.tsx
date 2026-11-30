@@ -3,8 +3,8 @@
 // Module 9933 (AppStoreOverlayTelemetryManager)
 import Constants from "Constants" /* 1071 */;
 import ConstantsIOS from "ConstantsIOS" /* 1091 */;
-import PlatformUtils from "PlatformUtils" /* 1379 */;
-import AutomaticLifecycleManager from "AutomaticLifecycleManager" /* 7475 */;
+import PlatformUtils from "PlatformUtils" /* 1380 */;
+import AutomaticLifecycleManager from "AutomaticLifecycleManager" /* 7476 */;
 import size from "module_2" /* 2 */;
 
 const AnalyticEvents = Constants.AnalyticEvents;

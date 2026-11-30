@@ -2,7 +2,7 @@
 
 // Module 16712 (UnsendIcon)
 import nativeDefault from "native" /* 575 */;
-import BaseIconImage from "BaseIconImage" /* 5729 */;
+import BaseIconImage from "BaseIconImage" /* 5730 */;
 import _mod16713 from "module_16713" /* 16713 */;
 import noop from "module_19" /* 19 */;
 

@@ -2,7 +2,7 @@
 
 // Module 17197 (MobilePhoneSettingsIcon)
 import nativeDefault from "native" /* 575 */;
-import BaseIconImage from "BaseIconImage" /* 5729 */;
+import BaseIconImage from "BaseIconImage" /* 5730 */;
 import _mod17198 from "module_17198" /* 17198 */;
 import noop from "module_19" /* 19 */;
 

@@ -2,8 +2,8 @@
 
 // Module 20067 (getGuildTagPalettePresetColorPairLabel)
 import util from "util" /* 1112 */;
-import GlobalUtils from "GlobalUtils" /* 1255 */;
-import GuildTagConstants from "GuildTagConstants" /* 8580 */;
+import GlobalUtils from "GlobalUtils" /* 1256 */;
+import GuildTagConstants from "GuildTagConstants" /* 8581 */;
 import size from "module_2" /* 2 */;
 
 function getGuildTagPalettePresetColorLabel(primary) {

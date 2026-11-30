@@ -5,7 +5,7 @@ import util from "util" /* 1112 */;
 import ExplicitMediaRedactionUtils from "ExplicitMediaRedactionUtils" /* 8938 */;
 import useParentalControlSettings from "useParentalControlSettings" /* 16331 */;
 import FamilyCenterControlledSettingsUtils from "FamilyCenterControlledSettingsUtils" /* 16335 */;
-import FamilyCenterStore from "FamilyCenterStore" /* 8213 */;
+import FamilyCenterStore from "FamilyCenterStore" /* 8214 */;
 
 require = fn;
 function useObscuredContentNonFriendsDmSettingValue() {
@@ -30,7 +30,7 @@ function onObscuredContentNonFriendsDmOnPress() {
     const obj3 = { title: stringResult, subtitle: null, excluded: null, handlePress: null, currentValue: null };
     const intl2 = selectedTeenId(1112).intl;
     obj3.subtitle = intl2.string(selectedTeenId(1112).t["Yh+HX1"]);
-    items = [selectedTeenId(1195).ExplicitContentRedaction.SHOW];
+    items = [selectedTeenId(1196).ExplicitContentRedaction.SHOW];
     obj3.excluded = items;
     obj3.handlePress = function handlePress(explicitContentNonFriendDm) {
       const result = FamilyCenterControlledSettingsUtils.updateExplicitContentSetting(selectedTeenId, { explicitContentNonFriendDm });

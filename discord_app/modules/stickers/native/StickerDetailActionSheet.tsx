@@ -3,15 +3,15 @@
 // Module 10851 (StickerDetailActionSheet)
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1112 */;
-import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1256 */;
-import asyncRequireImpl from "asyncRequireImpl" /* 2120 */;
-import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5257 */;
-import Sheet_BottomSheet from "Sheet/BottomSheet" /* 5271 */;
-import ToastActionCreatorsDefault from "ToastActionCreators" /* 5725 */;
-import StickersUtils from "StickersUtils" /* 6779 */;
-import GuildActionCreatorsDefault from "GuildActionCreators" /* 6991 */;
-import JoinGuildRefusedError from "JoinGuildRefusedError" /* 6995 */;
-import openUserSettings from "openUserSettings" /* 8109 */;
+import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1257 */;
+import asyncRequireImpl from "asyncRequireImpl" /* 2121 */;
+import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5258 */;
+import Sheet_BottomSheet from "Sheet/BottomSheet" /* 5272 */;
+import ToastActionCreatorsDefault from "ToastActionCreators" /* 5726 */;
+import StickersUtils from "StickersUtils" /* 6780 */;
+import GuildActionCreatorsDefault from "GuildActionCreators" /* 6992 */;
+import JoinGuildRefusedError from "JoinGuildRefusedError" /* 6996 */;
+import openUserSettings from "openUserSettings" /* 8110 */;
 import StarOutlineIcon2 from "StarOutlineIcon" /* 9767 */;
 import StarIcon from "StarIcon" /* 9769 */;
 import StickersHooks from "StickersHooks" /* 10832 */;
@@ -20,9 +20,9 @@ import openStickersPremiumUpsellAlertDefault from "openStickersPremiumUpsellAler
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
-import GuildStore from "GuildStore" /* 4914 */;
-import UserStore from "UserStore" /* 1387 */;
-import StickersStore from "StickersStore" /* 6927 */;
+import GuildStore from "GuildStore" /* 4915 */;
+import UserStore from "UserStore" /* 1388 */;
+import StickersStore from "StickersStore" /* 6928 */;
 
 require = fn;
 function StandardStickerDetail(chatInputRef) {
@@ -194,11 +194,11 @@ const StickerPickerConstants = fn(10802);
 ({ PADDING_HORIZONTAL: closure_12, MIN_MARGIN: map1, STICKER_SIZE: closure_14 } = StickerPickerConstants);
 const Constants = fn(1071);
 ({ AnalyticsPages: closure_15, AnalyticsSections: closure_16, AnalyticEvents: closure_17, GuildFeatures: closure_18, UserSettingsSections: closure_19 } = Constants);
-const ACTION_SHEET_MAX_WIDTH = fn(5272).ACTION_SHEET_MAX_WIDTH;
+const ACTION_SHEET_MAX_WIDTH = fn(5273).ACTION_SHEET_MAX_WIDTH;
 const jsxProd = fn(21);
 ({ jsx: closure_21, Fragment: closure_22, jsxs: closure_23 } = jsxProd);
-const createStyles = fn(5043);
-const PlatformUtils = fn(1379);
+const createStyles = fn(5044);
+const PlatformUtils = fn(1380);
 let num = 0;
 if (PlatformUtils.isAndroid()) {
   num = 16;

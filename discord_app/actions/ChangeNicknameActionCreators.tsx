@@ -3,7 +3,7 @@
 // Module 10061 (ChangeNicknameActionCreators)
 import Constants from "Constants" /* 1071 */;
 import util from "util" /* 1112 */;
-import MessageActionCreatorsDefault from "MessageActionCreators" /* 8245 */;
+import MessageActionCreatorsDefault from "MessageActionCreators" /* 8246 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;

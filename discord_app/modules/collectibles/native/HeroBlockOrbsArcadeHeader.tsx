@@ -3,18 +3,18 @@
 // Module 17518 (HeroBlockOrbsArcadeHeader)
 import nativeDefault from "native" /* 575 */;
 import _modDef671 from "module_671" /* 671 */;
-import shared from "shared" /* 5050 */;
-import native from "native" /* 5104 */;
-import useThemeDefault from "useTheme" /* 5252 */;
-import useToken from "useToken" /* 5607 */;
-import Text_Text from "Text/Text" /* 5634 */;
-import QuestContent from "QuestContent" /* 6876 */;
-import inlineStyles from "inlineStyles" /* 7946 */;
+import shared from "shared" /* 5051 */;
+import native from "native" /* 5105 */;
+import useThemeDefault from "useTheme" /* 5253 */;
+import useToken from "useToken" /* 5608 */;
+import Text_Text from "Text/Text" /* 5635 */;
+import QuestContent from "QuestContent" /* 6877 */;
+import inlineStyles from "inlineStyles" /* 7947 */;
 import QuestUtils from "QuestUtils" /* 9891 */;
 import _modDef17519 from "module_17519" /* 17519 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
-import AccessibilityStore from "AccessibilityStore" /* 5044 */;
+import AccessibilityStore from "AccessibilityStore" /* 5045 */;
 
 const inlineStylesDefault = inlineStyles;
 
@@ -239,7 +239,7 @@ const metadata = AssetUtils.convertVideoToFirstFrameImageWithMediaProxy(_modDef1
 const PX_48 = nativeDefault.space.PX_48;
 const ellipse = { cx: 85.5, cy: 267.5, rx: 329, ry: 217, rotation: 63 };
 const ellipse2 = { cx: 67, cy: 231, rx: 185, ry: 155 };
-const createStyles = fn(5043);
+const createStyles = fn(5044);
 let obj4 = { header: { justifyContent: "flex-end" }, art: null, artFrame: null, image: null, video: null, gradient: null, glow: null, glowWithBleed: null, bleedFade: null, content: null, contentWithPadding: null, productsTitle: null };
 let obj5 = {};
 const merged = Object.assign(StyleSheet.absoluteFillObject);

@@ -1,7 +1,7 @@
 // === Module 13064: RecommendationAppRow ===
 
 // Module 13064 (RecommendationAppRow)
-import AvatarUtilsDefault from "AvatarUtils" /* 1413 */;
+import AvatarUtilsDefault from "AvatarUtils" /* 1414 */;
 import AppLauncherHomeScreen from "AppLauncherHomeScreen" /* 13054 */;
 import noop from "module_19" /* 19 */;
 

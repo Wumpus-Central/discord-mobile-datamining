@@ -1,7 +1,7 @@
 // === Module 9481: NameplateUtils ===
 
 // Module 9481 (NameplateUtils)
-import CollectiblesAssetUtils from "CollectiblesAssetUtils" /* 2107 */;
+import CollectiblesAssetUtils from "CollectiblesAssetUtils" /* 2108 */;
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/collectibles/nameplates/native/NameplateUtils.tsx");

@@ -5,7 +5,7 @@ import BountyActionCreators from "BountyActionCreators" /* 13842 */;
 import useBountiesModalTiming from "useBountiesModalTiming" /* 16545 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
-import BountyStore from "BountyStore" /* 8374 */;
+import BountyStore from "BountyStore" /* 8375 */;
 
 require = fn;
 let closure_5 = { timestampSec: 0, maxTimestampSec: 0, duration: 0 };

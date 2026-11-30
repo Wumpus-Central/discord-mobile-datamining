@@ -1,13 +1,13 @@
-// === Module 7600: OrderActionCreators ===
+// === Module 7601: OrderActionCreators ===
 
-// Module 7600 (OrderActionCreators)
+// Module 7601 (OrderActionCreators)
 import LoggerDefault from "Logger" /* 3 */;
 import util from "util" /* 1112 */;
-import HTTPUtils from "HTTPUtils" /* 1285 */;
-import _modDef2451 from "module_2451" /* 2451 */;
-import OrderSigningErrors from "OrderSigningErrors" /* 7601 */;
+import HTTPUtils from "HTTPUtils" /* 1286 */;
+import _modDef2452 from "module_2452" /* 2452 */;
+import OrderSigningErrors from "OrderSigningErrors" /* 7602 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
-import BillingError_mod from "BillingError" /* 5794 */;
+import BillingError_mod from "BillingError" /* 5795 */;
 
 require = fn;
 function isOrderShape(obj) {
@@ -591,10 +591,10 @@ let closure_18 = async function _fetchOrderEntitlementsWithRetry(arg0) {
     }
   }
 };
-const ConstraintReasonCode = fn(7599).ConstraintReasonCode;
+const ConstraintReasonCode = fn(7600).ConstraintReasonCode;
 const Endpoints = fn(1071).Endpoints;
 let closure_6 = new LoggerDefault("OrderActionCreators");
-let obj = { [SPENDING_LIMIT_REACHED]: fn(5794).ErrorCodes.BILLING_SPENDING_LIMIT_REACHED, [SPENDING_LIMIT_WILL_EXCEED]: fn(5794).ErrorCodes.BILLING_SPENDING_LIMIT_WILL_EXCEED };
+let obj = { [SPENDING_LIMIT_REACHED]: fn(5795).ErrorCodes.BILLING_SPENDING_LIMIT_REACHED, [SPENDING_LIMIT_WILL_EXCEED]: fn(5795).ErrorCodes.BILLING_SPENDING_LIMIT_WILL_EXCEED };
 ({ SPENDING_LIMIT_REACHED, SPENDING_LIMIT_WILL_EXCEED } = ConstraintReasonCode);
 let BillingError = BillingError_mod;
 class OrderSigningFailedWithConstraintsError extends tmp3 {

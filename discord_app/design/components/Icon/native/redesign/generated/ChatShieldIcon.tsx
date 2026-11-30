@@ -2,7 +2,7 @@
 
 // Module 18899 (ChatShieldIcon)
 import nativeDefault from "native" /* 575 */;
-import BaseIconImage from "BaseIconImage" /* 5729 */;
+import BaseIconImage from "BaseIconImage" /* 5730 */;
 import _mod18900 from "module_18900" /* 18900 */;
 import noop from "module_19" /* 19 */;
 

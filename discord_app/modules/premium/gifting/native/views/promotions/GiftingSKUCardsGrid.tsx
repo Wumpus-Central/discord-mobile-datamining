@@ -4,14 +4,14 @@
 import applyDefault from "apply" /* 12 */;
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1112 */;
-import useWindowDimensionsDefault from "useWindowDimensions" /* 1495 */;
-import ColorUtils from "ColorUtils" /* 5040 */;
-import useA11yRolesNative from "useA11yRolesNative" /* 5105 */;
-import LinearGradientDefault from "LinearGradient" /* 5598 */;
-import useToken from "useToken" /* 5607 */;
-import Text_Text from "Text/Text" /* 5634 */;
-import Pressables from "Pressables" /* 6152 */;
-import CheckmarkLargeBoldIcon from "CheckmarkLargeBoldIcon" /* 8709 */;
+import useWindowDimensionsDefault from "useWindowDimensions" /* 1496 */;
+import ColorUtils from "ColorUtils" /* 5041 */;
+import useA11yRolesNative from "useA11yRolesNative" /* 5106 */;
+import LinearGradientDefault from "LinearGradient" /* 5599 */;
+import useToken from "useToken" /* 5608 */;
+import Text_Text from "Text/Text" /* 5635 */;
+import Pressables from "Pressables" /* 6153 */;
+import CheckmarkLargeBoldIcon from "CheckmarkLargeBoldIcon" /* 8710 */;
 import useFetchCollectiblesProduct from "useFetchCollectiblesProduct" /* 11621 */;
 import noop from "module_19" /* 19 */;
 
@@ -40,12 +40,12 @@ function GiftingSKUCardItemPreview(arg0) {
     const obj6 = { uri: currentUser(11172) };
     obj5.source = obj6;
     obj5.style = tmp.sampleProfile;
-    const items1 = [closure_10(currentUser(5730), obj5), ];
+    const items1 = [closure_10(currentUser(5731), obj5), ];
     const obj7 = { skuId: item.skuId, useThumbnail: !isSelected };
     items1[1] = closure_10(currentUser(9471), obj7);
     obj4.children = items1;
     tmp8 = closure_11(closure_4, obj4);
-    const tmp19 = currentUser(5730);
+    const tmp19 = currentUser(5731);
   } else {
     tmp8 = null;
     if (isProfileFrameRecord(item)) {
@@ -109,10 +109,10 @@ function GiftingSKUCardPreview(isSelected) {
 }
 get_ActivityIndicator = fn(17);
 ({ View: closure_4, StyleSheet } = get_ActivityIndicator);
-const isAvatarDecorationRecord = fn(6316).isAvatarDecorationRecord;
-const isNameplateRecord = fn(2111).isNameplateRecord;
-const isProfileEffectRecord = fn(6317).isProfileEffectRecord;
-const isProfileFrameRecord = fn(6318).isProfileFrameRecord;
+const isAvatarDecorationRecord = fn(6317).isAvatarDecorationRecord;
+const isNameplateRecord = fn(2112).isNameplateRecord;
+const isProfileEffectRecord = fn(6318).isProfileEffectRecord;
+const isProfileFrameRecord = fn(6319).isProfileFrameRecord;
 const VerticalGradient = fn(1071).VerticalGradient;
 const jsxProd = fn(21);
 ({ jsx: closure_10, jsxs: closure_11, Fragment: closure_12 } = jsxProd);
@@ -122,7 +122,7 @@ const previewWidth = 150 - nativeDefault.space.PX_32;
 const sum = 100 + nativeDefault.space.PX_40;
 const PX_122 = nativeDefault.space.PX_12;
 let closure_17 = 2 * nativeDefault.space.PX_24;
-let createStyles = fn(5043);
+let createStyles = fn(5044);
 let obj = { card: { width: 150, display: "flex", flexDirection: "column", alignItems: "center", gap: nativeDefault.space.PX_16, paddingTop: PX_12, paddingBottom: nativeDefault.space.PX_16, borderWidth: 1, borderRadius: nativeDefault.radii.sm, overflow: "hidden", borderColor: nativeDefault.colors.BORDER_SUBTLE }, previewContainer: { display: "flex", justifyContent: "center", alignItems: "center", width: "100%", height: 100, overflow: "hidden" }, expandedPreviewContainer: { overflow: "visible" }, preview: null, selected: null, claimed: null, checkmark: null, profileEffect: null, sampleProfile: null, profileFrame: null, collectibleTextFade: null, textContainer: null };
 let obj4 = {};
 const merged = Object.assign(StyleSheet.absoluteFillObject);
@@ -193,7 +193,7 @@ let closure_22 = noop.memo(function GiftingSKUCard(rewardSkuId) {
     return closure_1_11(Pressables.PressableOpacity, obj3);
   }
 });
-createStyles = fn(5043);
+createStyles = fn(5044);
 let closure_23 = createStyles.createStyles({ grid: { flexDirection: "column", alignSelf: "center", gap: PX_122 }, row: { flexDirection: "row", gap: PX_122 } });
 const size = fn(2);
 let result = size.fileFinishedImporting("modules/premium/gifting/native/views/promotions/GiftingSKUCardsGrid.tsx");

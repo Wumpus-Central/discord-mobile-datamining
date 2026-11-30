@@ -2,7 +2,7 @@
 
 // Module 19964 (AddRuleRow)
 import util from "util" /* 1112 */;
-import TableRow from "TableRow" /* 6144 */;
+import TableRow from "TableRow" /* 6145 */;
 import CirclePlusIcon from "CirclePlusIcon" /* 13104 */;
 import AutomodTriggerConfigs from "AutomodTriggerConfigs" /* 19951 */;
 import noop from "module_19" /* 19 */;
