@@ -2,7 +2,7 @@
 import digitsToString2 from "15648_digitsToString.js";
 import ComputeExponentForMagnitude from "15664_ComputeExponentForMagnitude.js";
 import FormatNumericToString from "15665_FormatNumericToString.js";
-import e from "01158_e.js";
+import e from "01159_e.js";
 
 const digitsToString = e.__importDefault(digitsToString2);
 

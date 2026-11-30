@@ -1,5 +1,5 @@
 // _runtime/11195_useOnProgressChange.js
-import _mod1654 from "metro/01654__.js";
+import _mod1655 from "metro/01655__.js";
 import SINGLE_ITEM from "11181_SINGLE_ITEM.js";
 
 require = arg1;
@@ -29,7 +29,7 @@ export function useOnProgressChange(offsetX) {
     loop,
     onProgressChange,
     typeof onProgressChange === "function",
-    _mod1654.runOnJS,
+    _mod1655.runOnJS,
   ];
   c0 = undefined;
   c1 = undefined;
@@ -68,7 +68,7 @@ export function useOnProgressChange(offsetX) {
   pnpm_useOnProgressChangeTs2.__workletHash = 16405314453734;
   pnpm_useOnProgressChangeTs2.__initData = tmp6;
   const items4 = [loop, autoFillData, rawDataLength, onProgressChange, size];
-  const animatedReaction = _mod1654.useAnimatedReaction(
+  const animatedReaction = _mod1655.useAnimatedReaction(
     pnpm_useOnProgressChangeTs1,
     pnpm_useOnProgressChangeTs2,
     items4,

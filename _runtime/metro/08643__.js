@@ -6,8 +6,8 @@ export default registerAsset.registerAsset({
   httpServerLocation: "/assets/images/native/icons/voice_calls",
   width: 24,
   height: 24,
-  scales: [2],
-  hash: "3e4f5122df26abfa6096cce24a272773",
-  name: "voice_bar_speaker_new",
+  scales: [2, 3],
+  hash: "6ac82e47fbd4ea8331f749e0f8f68b4b",
+  name: "voice_bar_bluetooth",
   type: "png",
 });

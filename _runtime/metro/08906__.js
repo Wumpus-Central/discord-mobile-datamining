@@ -1,5 +1,5 @@
 // _runtime/metro/08906__.js
-import emptyFunction from "05084__.js";
+import emptyFunction from "05085__.js";
 
 const point = { x: emptyFunction.number, y: emptyFunction.number };
 

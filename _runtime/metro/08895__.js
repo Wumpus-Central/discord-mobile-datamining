@@ -1,5 +1,5 @@
 // _runtime/metro/08895__.js
-import emptyFunction from "05084__.js";
+import emptyFunction from "05085__.js";
 
 const rect = {
   top: emptyFunction.number,

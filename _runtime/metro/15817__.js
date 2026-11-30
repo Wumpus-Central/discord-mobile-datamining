@@ -1,5 +1,5 @@
 // _runtime/metro/15817__.js
-import Buffer from "../01267_Buffer.js";
+import Buffer from "../01268_Buffer.js";
 import _mod15818 from "15818__.js";
 import _mod15819 from "15819__.js";
 import _mod15820 from "15820__.js";

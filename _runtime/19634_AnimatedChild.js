@@ -1,10 +1,10 @@
 // _runtime/19634_AnimatedChild.js
-import _mod1654 from "metro/01654__.js";
+import _mod1655 from "metro/01655__.js";
 import _slicedToArray from "metro/00032__.js";
 import noop from "metro/00019__.js";
 
 const require = globalThis.__r;
-const _modDef1654 = _mod1654;
+const _modDef1655 = _mod1655;
 
 require = fn;
 const StyleSheet = fn(17).StyleSheet;
@@ -34,8 +34,8 @@ function AnimatedChild(arg0) {
   pnpm_indexTsx1.__workletHash = 15509259112427;
   pnpm_indexTsx1.__initData = tmp2;
   const items2 = [index, spacing, textWidth];
-  const style = _mod1654.useAnimatedStyle(pnpm_indexTsx1, items2);
-  return timestampProducer(_modDef1654.View, { style, children });
+  const style = _mod1655.useAnimatedStyle(pnpm_indexTsx1, items2);
+  return timestampProducer(_modDef1655.View, { style, children });
 }
 let closure_10 = { code: "(function pnpm_indexTsx2(){let[anim,speed]=this.__closure;anim.value+=speed;})" };
 let closure_11 = {
@@ -62,14 +62,14 @@ export const Marquee = noop.memo((speed) => {
   }
   let sharedValue;
   let sharedValue2;
-  sharedValue = require("metro/01654__.js").useSharedValue(0);
-  const obj = require("metro/01654__.js");
-  const sharedValue1 = require("metro/01654__.js").useSharedValue(0);
-  const obj2 = require("metro/01654__.js");
+  sharedValue = require("metro/01655__.js").useSharedValue(0);
+  const obj = require("metro/01655__.js");
+  const sharedValue1 = require("metro/01655__.js").useSharedValue(0);
+  const obj2 = require("metro/01655__.js");
   [tmp6, tmp7] = sharedValue1(sharedValue2.useState(0), 2);
   const tmp5 = sharedValue1(sharedValue2.useState(0), 2);
-  sharedValue2 = require("metro/01654__.js").useSharedValue(0);
-  const obj3 = require("metro/01654__.js");
+  sharedValue2 = require("metro/01655__.js").useSharedValue(0);
+  const obj3 = require("metro/01655__.js");
   items = [closure_10, sharedValue2, num];
   _require = undefined;
   [tmp9, tmp10, tmp11] = items;
@@ -80,8 +80,8 @@ export const Marquee = noop.memo((speed) => {
   pnpm_indexTsx2.__closure = items1;
   pnpm_indexTsx2.__workletHash = 2177332576652;
   pnpm_indexTsx2.__initData = tmp9;
-  require("metro/01654__.js").useFrameCallback(pnpm_indexTsx2, true);
-  const obj4 = require("metro/01654__.js");
+  require("metro/01655__.js").useFrameCallback(pnpm_indexTsx2, true);
+  const obj4 = require("metro/01655__.js");
   const items2 = [closure_11, sharedValue1, sharedValue];
   _require = undefined;
   [tmp13, tmp14, tmp15] = items2;
@@ -100,7 +100,7 @@ export const Marquee = noop.memo((speed) => {
   pnpm_indexTsx3.__closure = items3;
   pnpm_indexTsx3.__workletHash = 1231095151188;
   pnpm_indexTsx3.__initData = tmp13;
-  const items4 = [closure_12, require("metro/01654__.js").runOnJS, tmp7];
+  const items4 = [closure_12, require("metro/01655__.js").runOnJS, tmp7];
   _require = undefined;
   importDefault = undefined;
   [tmp16, tmp17, tmp18] = items4;
@@ -113,7 +113,7 @@ export const Marquee = noop.memo((speed) => {
   pnpm_indexTsx4.__closure = items5;
   pnpm_indexTsx4.__workletHash = 8115678716387;
   pnpm_indexTsx4.__initData = tmp16;
-  const animatedReaction = require("metro/01654__.js").useAnimatedReaction(pnpm_indexTsx3, pnpm_indexTsx4, []);
+  const animatedReaction = require("metro/01655__.js").useAnimatedReaction(pnpm_indexTsx3, pnpm_indexTsx4, []);
   const obj5 = {
     style: speed.style,
     onLayout(nativeEvent) {
@@ -134,7 +134,7 @@ export const Marquee = noop.memo((speed) => {
       children,
     }),
   };
-  const items6 = [closure_6(require("metro/01654__.js").ScrollView, obj7)];
+  const items6 = [closure_6(require("metro/01655__.js").ScrollView, obj7)];
   let mapped = tmp6 > 0;
   if (mapped) {
     const _Array = Array;
@@ -151,6 +151,6 @@ export const Marquee = noop.memo((speed) => {
   }
   items6[1] = mapped;
   obj6.children = items6;
-  obj5.children = closure_7(require("metro/01654__.js").View, obj6);
-  return closure_6(require("metro/01654__.js").View, obj5);
+  obj5.children = closure_7(require("metro/01655__.js").View, obj6);
+  return closure_6(require("metro/01655__.js").View, obj5);
 });

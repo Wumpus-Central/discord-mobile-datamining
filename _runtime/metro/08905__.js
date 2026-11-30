@@ -3,7 +3,7 @@ import colorPropType from "../08893_colorPropType.js";
 import _mod8901 from "08901__.js";
 import merged12 from "../08902_merged1.js";
 import merged22 from "../08903_merged2.js";
-import emptyFunction_mod from "05084__.js";
+import emptyFunction_mod from "05085__.js";
 
 const obj = {};
 const size = Object.assign(_mod8901);

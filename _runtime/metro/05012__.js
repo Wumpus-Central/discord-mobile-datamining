@@ -5,7 +5,7 @@ export default registerAsset.registerAsset({
   __packager_asset: true,
   httpServerLocation: "/assets/images/burst_reactions",
   scales: [1],
-  hash: "cd52dcf4c87f218e4441a053b020d8f7",
-  name: "BurstReaction_Bubbles_v03",
+  hash: "2b6876deb34db8a2c2b4fa3c3c9a9411",
+  name: "BurstReaction_StarBlast_v03",
   type: "lottiejson",
 });

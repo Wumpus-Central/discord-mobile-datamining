@@ -1,8 +1,8 @@
 // _runtime/metro/08909__.js
 import colorPropType from "../08893_colorPropType.js";
 import _mod8900 from "08900__.js";
-import emptyFunction_mod from "05084__.js";
-import "module_5084";
+import emptyFunction_mod from "05085__.js";
+import "module_5085";
 
 const obj = {};
 const module_8900 = Object.assign(_mod8900);

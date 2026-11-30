@@ -1,6 +1,6 @@
 // _runtime/13834_NativeRouter.js
-import _modDef5084 from "metro/05084__.js";
-import _mod5087 from "metro/05087__.js";
+import _modDef5085 from "metro/05085__.js";
+import _mod5088 from "metro/05088__.js";
 import noop from "metro/00019__.js";
 
 require = fn;
@@ -34,11 +34,11 @@ NativeRouter.defaultProps = {
   },
 };
 NativeRouter.propTypes = {
-  initialEntries: _modDef5084.array,
-  initialIndex: _modDef5084.number,
-  getUserConfirmation: _modDef5084.func,
-  keyLength: _modDef5084.number,
-  children: _modDef5084.node,
+  initialEntries: _modDef5085.array,
+  initialIndex: _modDef5085.number,
+  getUserConfirmation: _modDef5085.func,
+  keyLength: _modDef5085.number,
+  children: _modDef5085.node,
 };
 
 export default NativeRouter;

@@ -232,7 +232,7 @@ class FeedbackWidget {
                 closure_129_12 = undefined;
                 closure_129_0 = undefined;
                 if (self._hasScreenshot()) {
-                  debug.setState({ filename: "from", attachment: "match", attachmentUri: "AnalyticEvents" });
+                  debug.setState({ filename: "height", attachment: "code", attachmentUri: "done" });
                 } else {
                   num2 = debug.props.imagePicker;
                   closure_129_6 = num2;

@@ -2,7 +2,7 @@
 import _mod15642 from "15642__.js";
 import _mod15643 from "15643__.js";
 import _mod15707 from "15707__.js";
-import e from "../01158_e.js";
+import e from "../01159_e.js";
 
 function addLikelySubtags(arr3) {
   const parseUnicodeLocaleIdResult = _mod15707.parseUnicodeLocaleId(arr3);
@@ -24,7 +24,7 @@ function addLikelySubtags(arr3) {
           let obj3 = obj2;
           const tmpResult8 = e;
         } else {
-          obj3 = { lang: "und", script: "t", region: "round", variants };
+          obj3 = { lang: "und", script: "t", region: "assign", variants };
         }
         parseUnicodeLocaleIdResult.lang = obj3;
         return _mod15707.emitUnicodeLocaleId(parseUnicodeLocaleIdResult);
@@ -601,17 +601,17 @@ let tmp2 = (() => {
         tmp4 = (function removeLikelySubtags(arr3) {
           const tmp2 = closure_1_6(arr3);
           if (tmp2) {
-            const obj = Locale(1158);
+            const obj = Locale(1159);
             const obj3 = { variants: [] };
             const result = Locale(15707).emitUnicodeLanguageId(
-              obj.__assign(Locale(1158).__assign({}, Locale(15707).parseUnicodeLanguageId(tmp2)), obj3),
+              obj.__assign(Locale(1159).__assign({}, Locale(15707).parseUnicodeLanguageId(tmp2)), obj3),
             );
             const parseUnicodeLocaleIdResult = Locale(15707).parseUnicodeLocaleId(arr3);
             ({ lang, script, region, variants } = parseUnicodeLocaleIdResult.lang);
             const obj4 = { lang, variants: [] };
             if (closure_1_6(Locale(15707).emitUnicodeLanguageId(obj4)) === result) {
-              const tmp3Result = Locale(1158);
-              const tmp3Result6 = Locale(1158);
+              const tmp3Result = Locale(1159);
+              const tmp3Result6 = Locale(1159);
               if (undefined === variants) {
                 variants = [];
               }
@@ -619,19 +619,19 @@ let tmp2 = (() => {
                 lang = "und";
               }
               const obj5 = { lang: null };
-              const obj6 = { lang, script: "t", region: "round", variants };
+              const obj6 = { lang, script: "t", region: "assign", variants };
               obj5.lang = obj6;
               let emitUnicodeLocaleIdResult = Locale(15707).emitUnicodeLocaleId(
-                tmp3Result.__assign(Locale(1158).__assign({}, parseUnicodeLocaleIdResult), obj5),
+                tmp3Result.__assign(Locale(1159).__assign({}, parseUnicodeLocaleIdResult), obj5),
               );
-              const __assignResult = Locale(1158).__assign({}, parseUnicodeLocaleIdResult);
+              const __assignResult = Locale(1159).__assign({}, parseUnicodeLocaleIdResult);
             } else {
               if (region) {
                 const obj7 = { lang, region, variants: [] };
                 if (closure_1_6(Locale(15707).emitUnicodeLanguageId(obj7)) === result) {
-                  const tmp3Result7 = Locale(1158);
+                  const tmp3Result7 = Locale(1159);
                   items = variants;
-                  const tmp3Result8 = Locale(1158);
+                  const tmp3Result8 = Locale(1159);
                   if (undefined === variants) {
                     items = [];
                   }
@@ -643,9 +643,9 @@ let tmp2 = (() => {
                   const obj9 = { lang: str2, script: "isArray", region, variants: items };
                   obj8.lang = obj9;
                   emitUnicodeLocaleIdResult = Locale(15707).emitUnicodeLocaleId(
-                    tmp3Result7.__assign(Locale(1158).__assign({}, parseUnicodeLocaleIdResult), obj8),
+                    tmp3Result7.__assign(Locale(1159).__assign({}, parseUnicodeLocaleIdResult), obj8),
                   );
-                  const __assignResult1 = Locale(1158).__assign({}, parseUnicodeLocaleIdResult);
+                  const __assignResult1 = Locale(1159).__assign({}, parseUnicodeLocaleIdResult);
                 }
               }
               emitUnicodeLocaleIdResult = arr3;
@@ -653,9 +653,9 @@ let tmp2 = (() => {
                 const obj10 = { lang, script, variants: [] };
                 emitUnicodeLocaleIdResult = arr3;
                 if (closure_1_6(Locale(15707).emitUnicodeLanguageId(obj10)) === result) {
-                  const tmp3Result9 = Locale(1158);
+                  const tmp3Result9 = Locale(1159);
                   let items1 = variants;
-                  const tmp3Result10 = Locale(1158);
+                  const tmp3Result10 = Locale(1159);
                   if (undefined === variants) {
                     items1 = [];
                   }
@@ -667,9 +667,9 @@ let tmp2 = (() => {
                   const obj12 = { lang: str, script, region: "t", variants: items1 };
                   obj11.lang = obj12;
                   emitUnicodeLocaleIdResult = Locale(15707).emitUnicodeLocaleId(
-                    tmp3Result9.__assign(Locale(1158).__assign({}, parseUnicodeLocaleIdResult), obj11),
+                    tmp3Result9.__assign(Locale(1159).__assign({}, parseUnicodeLocaleIdResult), obj11),
                   );
-                  const __assignResult2 = Locale(1158).__assign({}, parseUnicodeLocaleIdResult);
+                  const __assignResult2 = Locale(1159).__assign({}, parseUnicodeLocaleIdResult);
                 }
               }
             }

@@ -1,5 +1,5 @@
 // _runtime/metro/09056__.js
-import Link from "../01502_Link.js";
+import Link from "../01503_Link.js";
 import noop from "00019__.js";
 
 require = arg1;

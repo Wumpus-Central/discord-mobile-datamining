@@ -1,23 +1,6 @@
 // _runtime/metro/01289__.js
-const re1 = /%20/g;
-const obj = {
-  default: "RFC3986",
-  formatters: {
-    RFC1738(arg0) {
-      const call = replace.call;
-      if (typeof call === "unknown") {
-        let callResult = replace(re1, "+");
-      } else {
-        callResult = call(arg0, re1, "+");
-      }
-      return callResult;
-    },
-    RFC3986(arg0) {
-      return String(arg0);
-    },
-  },
-  RFC1738: "RFC1738",
-  RFC3986: "RFC3986",
-};
+import _mod1290 from "01290__.js";
+import interpretNumericEntities from "../01291_interpretNumericEntities.js";
+import pushToArray from "../01293_pushToArray.js";
 
-export default obj;
+export default { formats: _mod1290, parse: interpretNumericEntities, stringify: pushToArray };

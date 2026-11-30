@@ -1,5 +1,5 @@
 // _runtime/metro/20192__.js
-import arrayReduce from "../05936_arrayReduce.js";
+import arrayReduce from "../05937_arrayReduce.js";
 import words from "../20193_words.js";
 import deburr from "../20197_deburr.js";
 

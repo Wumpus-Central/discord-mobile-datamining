@@ -1,6 +1,6 @@
 // _runtime/08902_merged1.js
 import colorPropType from "08893_colorPropType.js";
-import emptyFunction from "metro/05084__.js";
+import emptyFunction from "metro/05085__.js";
 
 const obj = { shadowColor: colorPropType, shadowOffset: null, shadowOpacity: null, shadowRadius: null };
 const size = { width: emptyFunction.number, height: emptyFunction.number };

@@ -6,6 +6,6 @@ export default registerAsset.registerAsset({
   httpServerLocation: "/assets/.cache/intl/bW9kdWxlcw==",
   scales: [1],
   hash: "7ed7f3bfd72be5834dc42efceaa971f6",
-  name: "es-ES.messages.7ed7f3bfd72be5834dc42efceaa971f6.compiled.messages",
+  name: "es-419.messages.7ed7f3bfd72be5834dc42efceaa971f6.compiled.messages",
   type: "jsona",
 });

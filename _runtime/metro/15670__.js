@@ -3,7 +3,7 @@ import digitsToString2 from "../15648_digitsToString.js";
 import GetUnsignedRoundingMode from "../15666_GetUnsignedRoundingMode.js";
 import ToRawFixed from "../15668_ToRawFixed.js";
 import S_UNICODE_REGEX from "../15671_S_UNICODE_REGEX.js";
-import e from "../01158_e.js";
+import e from "../01159_e.js";
 
 const digitsToString = e.__importDefault(digitsToString2);
 const regExp = new RegExp("^".concat(S_UNICODE_REGEX.S_UNICODE_REGEX.source));

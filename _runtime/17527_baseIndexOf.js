@@ -1,5 +1,5 @@
 // _runtime/17527_baseIndexOf.js
-import baseFindIndex from "05834_baseFindIndex.js";
+import baseFindIndex from "05835_baseFindIndex.js";
 import strictIndexOf from "17528_strictIndexOf.js";
 import baseIsNaN from "17529_baseIsNaN.js";
 

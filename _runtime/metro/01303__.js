@@ -1,4 +1,11 @@
 // _runtime/metro/01303__.js
-import _mod1304 from "01304__.js";
+let getPrototypeOf = typeof Reflect !== "undefined";
+if (typeof Reflect !== "undefined") {
+  const _Reflect = Reflect;
+  getPrototypeOf = Reflect.getPrototypeOf;
+}
+if (!getPrototypeOf) {
+  getPrototypeOf = null;
+}
 
-export default _mod1304.getPrototypeOf || null;
+export default getPrototypeOf;

@@ -1,16 +1,16 @@
 // _runtime/metro/05152__.js
-import c from "../05135_c.js";
-import _mod5148 from "05148__.js";
+import c from "../05136_c.js";
+import _mod5149 from "05149__.js";
 import _slicedToArray from "00032__.js";
 
 require = arg1;
-function getEnumProperty(enumProperty, arg1) {
-  return enumProperty.enumProperty(arg1);
+function getBooleanProperty(booleanProperty, arg1) {
+  return booleanProperty.booleanProperty(arg1);
 }
 
-export function useRiveEnum(device, instance) {
+export function useRiveBoolean(reducedMotion, instance) {
   const cResult = c.c(4);
-  [tmp3, tmp4, tmp5] = _mod5148.useRiveProperty(instance, device, getEnumProperty);
+  [tmp3, tmp4, tmp5] = _mod5149.useRiveProperty(instance, reducedMotion, getBooleanProperty);
   if (cResult[0] === tmp5) {
     if (cResult[1] === tmp4) {
       if (cResult[2] === tmp3) {

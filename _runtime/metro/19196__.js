@@ -1,7 +1,7 @@
 // _runtime/metro/19196__.js
-import _mod7914 from "07914__.js";
+import _mod7915 from "07915__.js";
 
-export default _mod7914(
+export default _mod7915(
   (arg0, arg1, arg2) => {
     let num = 1;
     if (arg2) {

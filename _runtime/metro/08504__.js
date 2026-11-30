@@ -3,11 +3,11 @@ import registerAsset from "01118__.js";
 
 export default registerAsset.registerAsset({
   __packager_asset: true,
-  httpServerLocation: "/assets/modules/guild_scheduled_events/native/images",
-  width: 24,
-  height: 24,
+  httpServerLocation: "/assets/images/native/icons",
+  width: 16,
+  height: 16,
   scales: [2, 3],
-  hash: "3eb1fefaa96739a5d635ae21a5cb2a48",
-  name: "ic-location",
+  hash: "446a4ab02defc70651eca2ecc999b6b2",
+  name: "ic_voice_channel_16px",
   type: "png",
 });

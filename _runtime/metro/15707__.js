@@ -3,7 +3,7 @@ import emitUnicodeLanguageId from "../15708_emitUnicodeLanguageId.js";
 import compareKV from "../15709_compareKV.js";
 import likelySubtags from "../15712_likelySubtags.js";
 import _mod15713 from "15713__.js";
-import e_mod from "../01158_e.js";
+import e_mod from "../01159_e.js";
 
 const require = globalThis.__r;
 

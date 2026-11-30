@@ -1,5 +1,5 @@
 // _runtime/08993__nitroFetchOnWorklet.js
-import _mod1707 from "metro/01707__.js";
+import _mod1708 from "metro/01708__.js";
 import asyncGeneratorStep from "00005_asyncGeneratorStep.js";
 
 require = arg1;
@@ -62,7 +62,7 @@ let closure_5 = async function _nitroFetchOnWorklet(arg0) {
               console.warn("react-native-worklets not available");
             }
           })(runtimeName);
-          runOnRuntimeAsync = _mod1707.runOnRuntimeAsync;
+          runOnRuntimeAsync = _mod1708.runOnRuntimeAsync;
           c6 = 0;
         }
       } else if (1 === tmp7) {

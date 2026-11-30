@@ -1,14 +1,41 @@
 // _runtime/metro/07199__.js
-import registerAsset from "01118__.js";
+import _modDef7200 from "07200__.js";
+import _modDef7201 from "07201__.js";
+import _modDef7202 from "07202__.js";
+import _modDef7203 from "07203__.js";
+import _modDef7204 from "07204__.js";
 
-export default registerAsset.registerAsset({
-  __packager_asset: true,
-  httpServerLocation:
-    "/assets/../node_modules/.pnpm/@react-navigation+elements@2.9.34_uvkordladmmn2jfdjahig4vaii/node_modules/@react-navigation/elements/lib/module/assets",
-  width: 24,
-  height: 24,
-  scales: [1, 2, 3, 4],
-  hash: "dbc3af23c3cbbe45d326afc1d31c2e92",
-  name: "back-icon",
-  type: "png",
-});
+const require = globalThis.__r;
+
+const items = [_modDef7200, _modDef7201, _modDef7202, _modDef7203, _modDef7204];
+for (const key10025 in require("07205__.js")) {
+  arg5[key10025] = require("07205__.js")[key10025];
+  continue;
+}
+
+export const Background = fn(7206).Background;
+export const Badge = fn(7207).Badge;
+export const Button = fn(7216).Button;
+export const getDefaultSidebarWidth = fn(7219).getDefaultSidebarWidth;
+export const getDefaultHeaderHeight = fn(7220).getDefaultHeaderHeight;
+export const getHeaderTitle = fn(7221).getHeaderTitle;
+export const Header = fn(7222).Header;
+export const HeaderBackButton = fn(7228).HeaderBackButton;
+export const HeaderBackContext = fn(7238).HeaderBackContext;
+export const HeaderBackground = fn(7236).HeaderBackground;
+export const HeaderButton = fn(7234).HeaderButton;
+export const HeaderHeightContext = fn(7239).HeaderHeightContext;
+export const HeaderShownContext = fn(7227).HeaderShownContext;
+export const HeaderTitle = fn(7235).HeaderTitle;
+export const useHeaderHeight = fn(7240).useHeaderHeight;
+export const getLabel = fn(7241).getLabel;
+export const Label = fn(7242).Label;
+export const Lazy = fn(7243).Lazy;
+export const MissingIcon = fn(7244).MissingIcon;
+export const PlatformPressable = fn(7217).PlatformPressable;
+export const ResourceSavingView = fn(7245).ResourceSavingView;
+export const SafeAreaProviderCompat = fn(7246).SafeAreaProviderCompat;
+export const Screen = fn(7247).Screen;
+export const Text = fn(7218).Text;
+export const useFrameSize = fn(7223).useFrameSize;
+export const Assets = items;

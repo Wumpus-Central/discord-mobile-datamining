@@ -4,7 +4,7 @@ import _mod15649 from "metro/15649__.js";
 import ComputeExponent from "15663_ComputeExponent.js";
 import FormatNumericToString from "15665_FormatNumericToString.js";
 import _mod15670 from "metro/15670__.js";
-import e_mod from "01158_e.js";
+import e_mod from "01159_e.js";
 
 let e = e_mod;
 const digitsToString = e.__importDefault(digitsToString2);

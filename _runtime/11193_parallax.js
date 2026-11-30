@@ -1,5 +1,5 @@
 // _runtime/11193_parallax.js
-import _mod1654 from "metro/01654__.js";
+import _mod1655 from "metro/01655__.js";
 
 require = arg1;
 const dependencyMap = arg6;
@@ -29,10 +29,10 @@ export function parallaxLayout(arg0) {
   }
   items = [
     closure_2,
-    _mod1654.interpolate,
+    _mod1655.interpolate,
     size,
     num,
-    _mod1654.Extrapolation,
+    _mod1655.Extrapolation,
     parallaxAdjacentItemScale,
     num2,
     vertical,

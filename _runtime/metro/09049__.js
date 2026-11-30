@@ -1,5 +1,5 @@
 // _runtime/metro/09049__.js
-import Link2 from "../01502_Link.js";
+import Link2 from "../01503_Link.js";
 import noop from "00019__.js";
 
 require = fn;
@@ -89,7 +89,7 @@ function NativeStackNavigator(arg0) {
   return <NavigationContent>{null}</NavigationContent>;
 }
 const jsx = fn(21).jsx;
-const Link = fn(1502);
+const Link = fn(1503);
 
 export function createNativeStackNavigator(arg0) {
   return Link2.createNavigatorFactory(NativeStackNavigator)(arg0);

@@ -3,7 +3,7 @@ import colorPropType from "../08893_colorPropType.js";
 import _mod8895 from "08895__.js";
 import _mod8909 from "08909__.js";
 import flattenStyle from "08898__.js";
-import emptyFunction_mod from "05084__.js";
+import emptyFunction_mod from "05085__.js";
 
 const obj = {
   ellipsizeMode: null,

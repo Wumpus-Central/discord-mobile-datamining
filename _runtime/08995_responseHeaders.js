@@ -97,7 +97,7 @@ export function sendXMLHttpRequest(request, arg1) {
     }
     obj = {};
   };
-  let f126936 = () => {
+  let f126950 = () => {
     items = [...arguments];
     if (!responseHeaders) {
       try {
@@ -131,7 +131,7 @@ export function sendXMLHttpRequest(request, arg1) {
     }
     c9 = arg0;
   };
-  f126936 = () => {
+  f126950 = () => {
     items = [...arguments];
     if (!responseHeaders) {
       try {
@@ -162,7 +162,7 @@ export function sendXMLHttpRequest(request, arg1) {
     const uint8Array = new Uint8Array(substr);
     closure_1.onChunk(uint8Array, closure_14);
   };
-  f126936 = () => {
+  f126950 = () => {
     items = [...arguments];
     if (!responseHeaders) {
       try {
@@ -176,7 +176,7 @@ export function sendXMLHttpRequest(request, arg1) {
     }
   };
   function onData(arg0) {
-    f126936(arg0);
+    f126950(arg0);
     return !c3;
   }
   closure_17 = request.method.toUpperCase();

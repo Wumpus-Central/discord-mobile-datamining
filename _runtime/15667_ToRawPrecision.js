@@ -3,7 +3,7 @@ import digitsToString2 from "15648_digitsToString.js";
 import _mod15649 from "metro/15649__.js";
 import TEN from "15651_TEN.js";
 import ApplyUnsignedRoundingMode from "15661_ApplyUnsignedRoundingMode.js";
-import e from "01158_e.js";
+import e from "01159_e.js";
 
 const digitsToString = e.__importDefault(digitsToString2);
 

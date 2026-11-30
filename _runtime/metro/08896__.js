@@ -2,8 +2,8 @@
 import _mod8897 from "08897__.js";
 import _mod8905 from "08905__.js";
 import flattenStyle from "08898__.js";
-import "module_5084";
-import emptyFunction_mod from "05084__.js";
+import "module_5085";
+import emptyFunction_mod from "05085__.js";
 
 const obj = {};
 const module_8897 = Object.assign(_mod8897);

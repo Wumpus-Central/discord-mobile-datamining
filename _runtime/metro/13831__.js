@@ -77,7 +77,7 @@ let items = [
     key: "render",
     value: function render() {
       const self = this;
-      return jsx(BackButton(5087).__HistoryContext.Consumer, {
+      return jsx(BackButton(5088).__HistoryContext.Consumer, {
         children(history) {
           self.history = history;
           return self.props.children || null;

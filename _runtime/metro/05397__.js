@@ -1,17 +1,23 @@
 // _runtime/metro/05397__.js
-import ComposedGestureName from "../05365_ComposedGestureName.js";
-import resolveInternalConfigProps from "../05374_resolveInternalConfigProps.js";
-import _mod5391 from "05391__.js";
+import reanimatedWrapper from "../05348_reanimatedWrapper.js";
 
 require = arg1;
 const dependencyMap = arg6;
-let closure_2 = {};
 
-export function useFlingGesture() {
-  let tmp = gestureHandlerProps;
-  if (gestureHandlerProps === undefined) {
-    tmp = closure_2;
+export function createLastUpdateEventMap() {
+  const Worklets = reanimatedWrapper.Worklets;
+  let createShareable;
+  if (Worklets != null) {
+    createShareable = Worklets.createShareable;
   }
-  const clonedAndRemappedConfig = resolveInternalConfigProps.useClonedAndRemappedConfig(tmp);
-  return _mod5391.useGesture(ComposedGestureName.SingleGestureName.Fling, clonedAndRemappedConfig);
+  if (undefined !== createShareable) {
+    if (undefined !== reanimatedWrapper.Worklets.UIRuntimeId) {
+      if (undefined !== reanimatedWrapper.Reanimated) {
+        const Worklets2 = reanimatedWrapper.Worklets;
+        const _Map = Map;
+        const map = new Map();
+        return Worklets2.createShareable(reanimatedWrapper.Worklets.UIRuntimeId, map);
+      }
+    }
+  }
 }
