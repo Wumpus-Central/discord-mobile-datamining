@@ -1,7 +1,7 @@
 // === Module 64: sizesDiffer ===
 
 // Module 64 (sizesDiffer)
-let closure_0 = { width: "t", height: "formatToPlainString" };
+let closure_0 = { width: "find", height: "AnalyticEvents" };
 
 export default function sizesDiffer(arg0, arg1) {
   let size = arg0;

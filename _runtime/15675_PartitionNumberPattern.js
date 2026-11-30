@@ -6,7 +6,7 @@ import _mod15649 from "module_15649" /* 15649 */;
 import ComputeExponent from "ComputeExponent" /* 15663 */;
 import FormatNumericToString from "FormatNumericToString" /* 15665 */;
 import _mod15670 from "module_15670" /* 15670 */;
-import e_mod from "e" /* 1158 */;
+import e_mod from "e" /* 1159 */;
 
 let e = e_mod;
 const digitsToString = e.__importDefault(digitsToString2);

@@ -11,8 +11,8 @@ import _createClass from "_createClass" /* 42 */;
 import _getPrototypeOf from "_getPrototypeOf" /* 95 */;
 import _inherits from "_inherits" /* 98 */;
 import noop from "module_19" /* 19 */;
-import emptyFunction_mod from "module_5084" /* 5084 */;
-import "module_5084";
+import emptyFunction_mod from "module_5085" /* 5085 */;
+import "module_5085";
 
 const Video = importDefault;
 function _isNativeReflectConstruct() {

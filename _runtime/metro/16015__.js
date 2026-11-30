@@ -93,5 +93,5 @@ let items = [
 const value = _createClass(ReanimatedScreenWrapper, items);
 
 export default function ReanimatedScreenProvider(children) {
-  return jsx(ReanimatedScreenWrapper(6071).ScreenContext.Provider, { value, children: children.children });
+  return jsx(ReanimatedScreenWrapper(6072).ScreenContext.Provider, { value, children: children.children });
 };

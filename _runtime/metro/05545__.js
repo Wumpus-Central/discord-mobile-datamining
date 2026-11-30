@@ -1,13 +1,20 @@
 // === Module 5545: ? ===
 
 // Module 5545
+import _mod5530 from "module_5530" /* 5530 */;
+import _mod5546 from "module_5546" /* 5546 */;
 
-export default function _assertThisInitialized(arg0) {
-  if (undefined === arg0) {
-    const _ReferenceError = ReferenceError;
-    const referenceError = new ReferenceError("this hasn't been initialised - super() hasn't been called");
-    throw referenceError;
+
+export default function _possibleConstructorReturn(arg0, fn) {
+  if (fn) {
+    _mod5530;
+    return fn;
+  }
+  if (undefined !== fn) {
+    const _TypeError = TypeError;
+    const typeError = new TypeError("Derived constructors may only return object or undefined");
+    throw typeError;
   } else {
-    return arg0;
+    return _mod5546(arg0);
   }
 };

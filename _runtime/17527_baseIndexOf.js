@@ -1,7 +1,7 @@
 // === Module 17527: baseIndexOf ===
 
 // Module 17527 (baseIndexOf)
-import baseFindIndex from "baseFindIndex" /* 5834 */;
+import baseFindIndex from "baseFindIndex" /* 5835 */;
 import strictIndexOf from "strictIndexOf" /* 17528 */;
 import baseIsNaN from "baseIsNaN" /* 17529 */;
 

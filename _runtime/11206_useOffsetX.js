@@ -1,7 +1,7 @@
 // === Module 11206: useOffsetX ===
 
 // Module 11206 (useOffsetX)
-import _mod1654 from "module_1654" /* 1654 */;
+import _mod1655 from "module_1655" /* 1655 */;
 
 require = arg1;
 const dependencyMap = arg6;
@@ -31,7 +31,7 @@ export (viewCount, visibleRanges) => {
   }
   const result3 = diff1 * size;
   const result4 = -diff - diff1 * size;
-  items = [closure_2, visibleRanges, index, loop, result, result4, result1, result2, result3, _mod1654.interpolate, handlerOffset, _mod1654.Extrapolation, size];
+  items = [closure_2, visibleRanges, index, loop, result, result4, result1, result2, result3, _mod1655.interpolate, handlerOffset, _mod1655.Extrapolation, size];
   c0 = undefined;
   c1 = undefined;
   c2 = undefined;
@@ -80,5 +80,5 @@ export (viewCount, visibleRanges) => {
   pnpm_useOffsetXTs1.__workletHash = 11642073628354;
   pnpm_useOffsetXTs1.__initData = tmp9;
   const items2 = [loop, dataLength, viewCount, str, size, visibleRanges, handlerOffset];
-  return _mod1654.useDerivedValue(pnpm_useOffsetXTs1, items2);
+  return _mod1655.useDerivedValue(pnpm_useOffsetXTs1, items2);
 }

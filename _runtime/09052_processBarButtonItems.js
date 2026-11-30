@@ -1,7 +1,7 @@
 // === Module 9052: processBarButtonItems ===
 
 // Module 9052 (processBarButtonItems)
-import ColorDefault from "Color" /* 7207 */;
+import ColorDefault from "Color" /* 7208 */;
 import _slicedToArray from "module_32" /* 32 */;
 import _objectWithoutProperties from "_objectWithoutProperties" /* 109 */;
 
@@ -88,8 +88,8 @@ export function useHeaderConfigProps(headerLargeTitle) {
   }
   ({ headerBackground, headerLeft, headerRight, headerTintColor, headerTitle, headerTitleAlign, headerTransparent, headerSearchBarOptions, headerTopInsetEnabled, headerBack, unstable_headerInsets, unstable_headerLeftItems, unstable_headerRightItems } = headerLargeTitle);
   ({ headerLargeTitleShadowVisible, headerLargeTitleStyle, headerShown, headerStyle, headerBlurEffect, headerTitleStyle, route, title } = headerLargeTitle);
-  let obj = colors(1502);
-  const theme = colors(1502).useTheme();
+  let obj = colors(1503);
+  const theme = colors(1503).useTheme();
   ({ colors, fonts } = theme);
   let text = headerTintColor;
   if (headerTintColor == null) {
@@ -101,7 +101,7 @@ export function useHeaderConfigProps(headerLargeTitle) {
   const tmp5 = closure_8.flatten(items1) || {};
   const items2 = [fonts.medium, headerTitleStyle];
   const tmp6 = closure_8.flatten(items2) || {};
-  let obj2 = colors(1502);
+  let obj2 = colors(1503);
   const tmp7 = closure_8.flatten(headerStyle) || {};
   let backgroundColor = tmp7.backgroundColor;
   if (backgroundColor == null) {
@@ -123,7 +123,7 @@ export function useHeaderConfigProps(headerLargeTitle) {
     fontSize = tmp4.fontSize;
   }
   const tmp9 = _slicedToArray(colors(9053).processFonts(items3), 3);
-  const headerTitle1 = colors(7198).getHeaderTitle({ title, headerTitle }, route.name);
+  const headerTitle1 = colors(7199).getHeaderTitle({ title, headerTitle }, route.name);
   if ("color" in tmp6) {
     headerTintColor = tmp6.color;
   } else if (headerTintColor == null) {
@@ -176,10 +176,10 @@ export function useHeaderConfigProps(headerLargeTitle) {
     let obj7 = { tintColor: text, children: headerTitle1 };
     headerTitleResult = headerTitle(obj7);
   }
-  const isSearchBarAvailableForCurrentPlatform = colors(6054).isSearchBarAvailableForCurrentPlatform;
+  const isSearchBarAvailableForCurrentPlatform = colors(6055).isSearchBarAvailableForCurrentPlatform;
   let isSearchBarAvailableForCurrentPlatform2 = typeof isSearchBarAvailableForCurrentPlatform === "boolean";
   if (typeof isSearchBarAvailableForCurrentPlatform === "boolean") {
-    isSearchBarAvailableForCurrentPlatform2 = colors(6054).isSearchBarAvailableForCurrentPlatform;
+    isSearchBarAvailableForCurrentPlatform2 = colors(6055).isSearchBarAvailableForCurrentPlatform;
   }
   if (isSearchBarAvailableForCurrentPlatform2) {
     isSearchBarAvailableForCurrentPlatform2 = null != headerSearchBarOptions;
@@ -225,7 +225,7 @@ export function useHeaderConfigProps(headerLargeTitle) {
     if ("center" === headerTitleAlign) {
       items5[1] = null;
       obj11.children = items5;
-      let tmp32Result = closure_12(colors(6054).ScreenStackHeaderLeftView, obj11);
+      let tmp32Result = closure_12(colors(6055).ScreenStackHeaderLeftView, obj11);
     } else {
       if (typeof headerTitle === "function") {
         const obj12 = { style: { flex: 1 }, children: headerTitleResult };
@@ -233,7 +233,7 @@ export function useHeaderConfigProps(headerLargeTitle) {
       } else {
         obj13 = { style: { flex: 1 }, children: null };
         const obj14 = { tintColor: text, style: obj4, children: headerTitle1 };
-        obj13.children = closure_10(colors(7198).HeaderTitle, obj14);
+        obj13.children = closure_10(colors(7199).HeaderTitle, obj14);
       }
       closure_10(closure_9, obj13);
     }
@@ -245,10 +245,10 @@ export function useHeaderConfigProps(headerLargeTitle) {
   if ("center" === headerTitleAlign) {
     if (typeof headerTitle !== "function") {
       const obj15 = { tintColor: text, style: obj4, children: headerTitle1 };
-      headerTitleResult = closure_10(colors(7198).HeaderTitle, obj15);
+      headerTitleResult = closure_10(colors(7199).HeaderTitle, obj15);
     }
     const obj16 = { children: headerTitleResult };
-    tmp38Result = closure_10(colors(6054).ScreenStackHeaderCenterView, obj16);
+    tmp38Result = closure_10(colors(6055).ScreenStackHeaderCenterView, obj16);
   }
   items6[1] = tmp38Result;
   const items7 = [closure_12(closure_11, { children: items6 }), , , ];
@@ -261,7 +261,7 @@ export function useHeaderConfigProps(headerLargeTitle) {
       source = headerBackImageSource;
     }
     const obj17 = { source };
-    let tmp40Result = closure_10(colors(6054).ScreenStackHeaderBackButtonImage, obj17);
+    let tmp40Result = closure_10(colors(6055).ScreenStackHeaderBackButtonImage, obj17);
   } else {
     tmp40Result = null;
   }
@@ -269,7 +269,7 @@ export function useHeaderConfigProps(headerLargeTitle) {
   let tmp42 = null;
   if (null != headerRightResult) {
     const obj18 = { hidesSharedBackground: true, children: headerRightResult };
-    tmp42 = closure_10(colors(6054).ScreenStackHeaderRightView, obj18);
+    tmp42 = closure_10(colors(6055).ScreenStackHeaderRightView, obj18);
   }
   items7[2] = tmp42;
   let tmp44 = null;
@@ -277,13 +277,13 @@ export function useHeaderConfigProps(headerLargeTitle) {
     const obj19 = { children: null };
     const obj20 = {};
     let merged = Object.assign(headerSearchBarOptions);
-    obj19.children = closure_10(colors(6054).SearchBar, obj20);
-    tmp44 = closure_10(colors(6054).ScreenStackHeaderSearchBarView, obj19);
+    obj19.children = closure_10(colors(6055).SearchBar, obj20);
+    tmp44 = closure_10(colors(6055).ScreenStackHeaderSearchBarView, obj19);
   }
   items7[3] = tmp44;
-  const obj21 = { backButtonInCustomView: tmp24, backgroundColor, backTitle: headerBackTitle, backTitleVisible: "minimal" !== headerBackButtonDisplayMode, backButtonDisplayMode: "getGuild", backTitleFontFamily: tmp10, backTitleFontSize: fontSize, blurEffect: headerBlurEffect, color: text, direction: obj.useLocale().direction, disableBackButtonMenu: false === headerBackButtonMenuEnabled, hidden: false === headerShown, hideBackButton: false === headerBackVisible, hideShadow: true, largeTitle: true, largeTitleBackgroundColor: true, largeTitleColor: true, largeTitleFontFamily: true, largeTitleFontSize: true, largeTitleFontWeight: true, largeTitleHideShadow: "AT", title: "AU", titleColor: "BE", titleFontFamily: "BG", titleFontSize: "CH", titleFontWeight: "CY", topInsetEnabled: "CZ", disableTopInsetApplication: "DE", disableLeftInsetApplication: "DK", disableRightInsetApplication: "EE", disableBottomInsetApplication: "EL", translucent: "ES", children: "FI", headerLeftBarButtonItems: "FR", headerRightBarButtonItems: "GR", experimental_userInterfaceStyle: "HR" };
+  const obj21 = { backButtonInCustomView: tmp24, backgroundColor, backTitle: headerBackTitle, backTitleVisible: "minimal" !== headerBackButtonDisplayMode, backButtonDisplayMode: "getGuild", backTitleFontFamily: tmp10, backTitleFontSize: fontSize, blurEffect: headerBlurEffect, color: text, direction: obj.useLocale().direction, disableBackButtonMenu: false === headerBackButtonMenuEnabled, hidden: false === headerShown, hideBackButton: false === headerBackVisible, hideShadow: true, largeTitle: true, largeTitleBackgroundColor: true, largeTitleColor: true, largeTitleFontFamily: true, largeTitleFontSize: true, largeTitleFontWeight: true, largeTitleHideShadow: "POST_CONNECTION_OPEN", title: "CONNECTION_RESUMED", titleColor: "CONNECTION_CLOSED", titleFontFamily: "APP_STATE_UPDATE", titleFontSize: "LOGOUT", titleFontWeight: false, topInsetEnabled: false, disableTopInsetApplication: false, disableLeftInsetApplication: false, disableRightInsetApplication: false, disableBottomInsetApplication: false, translucent: false, children: false, headerLeftBarButtonItems: false, headerRightBarButtonItems: false, experimental_userInterfaceStyle: false };
   let tmp50 = false === headerShadowVisible;
-  const tmpResult2 = colors(7198);
+  const tmpResult2 = colors(7199);
   if (!tmp50) {
     tmp50 = null != headerBackground;
   }

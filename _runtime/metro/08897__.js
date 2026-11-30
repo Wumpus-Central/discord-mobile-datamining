@@ -5,7 +5,7 @@ import _mod8895 from "module_8895" /* 8895 */;
 import _mod8900 from "module_8900" /* 8900 */;
 import _mod8904 from "module_8904" /* 8904 */;
 import flattenStyle from "module_8898" /* 8898 */;
-import emptyFunction_mod from "module_5084" /* 5084 */;
+import emptyFunction_mod from "module_5085" /* 5085 */;
 
 const obj = { accessible: null, accessibilityLabel: null, accessibilityHint: null, accessibilityActions: null, accessibilityIgnoresInvertColors: null, accessibilityRole: null, accessibilityState: null, accessibilityValue: null, accessibilityLiveRegion: null, importantForAccessibility: null, accessibilityViewIsModal: null, accessibilityElementsHidden: null, onAccessibilityAction: null, onAccessibilityTap: null, onMagicTap: null, testID: null, nativeID: null, onResponderGrant: null, onResponderMove: null, onResponderReject: null, onResponderRelease: null, onResponderTerminate: null, onResponderTerminationRequest: null, onStartShouldSetResponder: null, onStartShouldSetResponderCapture: null, onMoveShouldSetResponder: null, onMoveShouldSetResponderCapture: null, hitSlop: null, onLayout: null, pointerEvents: null, style: null, removeClippedSubviews: null, renderToHardwareTextureAndroid: null, shouldRasterizeIOS: null, collapsable: null, needsOffscreenAlphaCompositing: null };
 const module_8900 = flattenStyle(_mod8900);

@@ -3,7 +3,7 @@
 // Module 15664 (ComputeExponentForMagnitude)
 import digitsToString2 from "digitsToString" /* 15648 */;
 import _mod15649 from "module_15649" /* 15649 */;
-import e from "e" /* 1158 */;
+import e from "e" /* 1159 */;
 
 const digitsToString = e.__importDefault(digitsToString2);
 const result = digitsToString.default.set({ toExpPos: 100 });

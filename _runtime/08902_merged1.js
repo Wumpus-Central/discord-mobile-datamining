@@ -2,7 +2,7 @@
 
 // Module 8902 (merged1)
 import colorPropType from "colorPropType" /* 8893 */;
-import emptyFunction from "module_5084" /* 5084 */;
+import emptyFunction from "module_5085" /* 5085 */;
 
 const obj = { shadowColor: colorPropType, shadowOffset: null, shadowOpacity: null, shadowRadius: null };
 const size = { width: emptyFunction.number, height: emptyFunction.number };

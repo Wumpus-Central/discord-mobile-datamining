@@ -1,20 +1,80 @@
 // === Module 5292: ? ===
 
 // Module 5292
-import normalizeSnapPoint from "normalizeSnapPoint" /* 5293 */;
-import animate from "animate" /* 5294 */;
-import getKeyboardAnimationConfigs from "getKeyboardAnimationConfigs" /* 5295 */;
-import _mod5296 from "module_5296" /* 5296 */;
-import noop from "noop" /* 5297 */;
-import _mod5298 from "module_5298" /* 5298 */;
-import _mod5299 from "module_5299" /* 5299 */;
+import _mod5293 from "module_5293" /* 5293 */;
+import noop from "module_19" /* 19 */;
 
+const require = globalThis.__r;
 
-export const normalizeSnapPoint = normalizeSnapPoint.normalizeSnapPoint;
-export const animate = animate.animate;
-export const getKeyboardAnimationConfigs = getKeyboardAnimationConfigs.getKeyboardAnimationConfigs;
-export const print = _mod5296.print;
-export const noop = noop.noop;
-export const workletNoop = noop.workletNoop;
-export const isFabricInstalled = _mod5298.isFabricInstalled;
-export const findNodeHandle = _mod5299.findNodeHandle;
+({ useCallback: c2, useRef: c3 } = noop);
+
+export () => {
+  const tmp = closure_3(null);
+  _require = tmp;
+  dependencyMap = closure_3(null);
+  const sharedValue = require("module_1655").useSharedValue(require("value2").SCROLLABLE_TYPE.UNDETERMINED);
+  let obj = require("module_1655");
+  const sharedValue1 = require("module_1655").useSharedValue(0);
+  const obj2 = require("module_1655");
+  const sharedValue2 = require("module_1655").useSharedValue(require("value2").SCROLLABLE_STATE.UNDETERMINED);
+  const obj3 = require("module_1655");
+  const sharedValue3 = require("module_1655").useSharedValue(false);
+  const obj4 = require("module_1655");
+  const tmp6 = closure_2((id) => {
+    const current = ref.current;
+    id = undefined;
+    if (current != null) {
+      id = current.id;
+    }
+    if (id == null) {
+      id = null;
+    }
+    if (id !== id.id) {
+      if (ref.current) {
+        closure_1.current = ref.current;
+      }
+      ref.current = id;
+    }
+  }, []);
+  return {
+    scrollableRef: tmp,
+    animatedScrollableType: sharedValue,
+    animatedScrollableContentOffsetY: sharedValue1,
+    animatedScrollableOverrideState: sharedValue2,
+    isScrollableRefreshable: sharedValue3,
+    setScrollableRef: closure_2((id) => {
+      const current = ref.current;
+      id = undefined;
+      if (current != null) {
+        id = current.id;
+      }
+      if (id == null) {
+        id = null;
+      }
+      if (id !== id.id) {
+        if (ref.current) {
+          closure_1.current = ref.current;
+        }
+        ref.current = id;
+      }
+    }, []),
+    removeScrollableRef: closure_2((current) => {
+      try {
+        const findNodeHandleResult = _mod5293.findNodeHandle(current.current);
+        current = ref.current;
+        let id;
+        if (current != null) {
+          id = current.id;
+        }
+        if (id == null) {
+          id = null;
+        }
+        if (findNodeHandleResult === id) {
+          ref.current = ref2.current;
+        }
+      } catch (err) {
+        return tmp;
+      }
+    }, [])
+  };
+}

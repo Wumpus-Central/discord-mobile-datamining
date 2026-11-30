@@ -1,21 +1,21 @@
 // === Module 9775: chunk ===
 
 // Module 9775 (chunk)
-import _mod5832 from "module_5832" /* 5832 */;
-import _mod7827 from "module_7827" /* 7827 */;
+import _mod5833 from "module_5833" /* 5833 */;
+import _mod7828 from "module_7828" /* 7828 */;
 import baseSlice from "baseSlice" /* 9776 */;
 
 
 export default function chunk(arg0, arg1, arg2) {
   let sum1;
   if (arg2) {
-    let tmp = _mod7827(arg0, arg1, arg2);
+    let tmp = _mod7828(arg0, arg1, arg2);
   } else {
     tmp = undefined === arg1;
   }
   let num = 1;
   if (!tmp) {
-    num = max(_mod5832(arg1), 0);
+    num = max(_mod5833(arg1), 0);
   }
   let num3 = 0;
   if (null != arg0) {

@@ -1,12 +1,12 @@
 // === Module 11205: ItemLayout ===
 
 // Module 11205 (ItemLayout)
-import _mod1654 from "module_1654" /* 1654 */;
+import _mod1655 from "module_1655" /* 1655 */;
 import _mod11188 from "module_11188" /* 11188 */;
 import useOffsetX from "useOffsetX" /* 11206 */;
 import noop from "module_19" /* 19 */;
 
-const _modDef1654 = _mod1654;
+const _modDef1655 = _mod1655;
 
 require = fn;
 const jsx = fn(21).jsx;
@@ -47,8 +47,8 @@ export (arg0) => {
   pnpm_ItemLayoutTsx1.__workletHash = 1131903372333;
   pnpm_ItemLayoutTsx1.__initData = tmp7;
   const items2 = [offsetX, tmp3];
-  const derivedValue = _mod1654.useDerivedValue(pnpm_ItemLayoutTsx1, items2);
-  const tmpResult3 = _mod1654;
+  const derivedValue = _mod1655.useDerivedValue(pnpm_ItemLayoutTsx1, items2);
+  const tmpResult3 = _mod1655;
   const items3 = [closure_5, animationStyle, offsetX, tmp3, index];
   c0 = undefined;
   c1 = undefined;
@@ -63,7 +63,7 @@ export (arg0) => {
   pnpm_ItemLayoutTsx2.__workletHash = 4847228470595;
   pnpm_ItemLayoutTsx2.__initData = tmp11;
   const items5 = [animationStyle, index, offsetX, tmp3];
-  const animatedStyle = _mod1654.useAnimatedStyle(pnpm_ItemLayoutTsx2, items5);
+  const animatedStyle = _mod1655.useAnimatedStyle(pnpm_ItemLayoutTsx2, items5);
   if (!width) {
     width = "100%";
   }
@@ -75,5 +75,5 @@ export (arg0) => {
   size.height = height;
   const items6 = [size, animatedStyle];
   obj4.style = items6;
-  return jsx(_modDef1654.View, { style: null, testID: "__CAROUSEL_ITEM_" + index + "__", children: children({ animationValue: derivedValue }) });
+  return jsx(_modDef1655.View, { style: null, testID: "__CAROUSEL_ITEM_" + index + "__", children: children({ animationValue: derivedValue }) });
 }

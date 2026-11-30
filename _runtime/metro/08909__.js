@@ -3,8 +3,8 @@
 // Module 8909
 import colorPropType from "colorPropType" /* 8893 */;
 import _mod8900 from "module_8900" /* 8900 */;
-import emptyFunction_mod from "module_5084" /* 5084 */;
-import "module_5084";
+import emptyFunction_mod from "module_5085" /* 5085 */;
+import "module_5085";
 
 const obj = {};
 const module_8900 = Object.assign(_mod8900);

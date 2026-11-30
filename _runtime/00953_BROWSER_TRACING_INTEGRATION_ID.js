@@ -161,7 +161,7 @@ export (arg0) => {
       const startInactiveSpanResult = _undefined(_undefined2[0]).startInactiveSpan(obj4);
     }
   }
-  closure_3 = { name: "t", source: "formatToPlainString" };
+  closure_3 = { name: "find", source: "AnalyticEvents" };
   const document = require("ignoreNextOnError").WINDOW.document;
   let obj2 = {};
   let merged = Object.assign(closure_3);
@@ -557,12 +557,12 @@ export function startBrowserTracingNavigationSpan(client, name, arg2) {
   }
   return client[_sentry_idleSpan];
 }
-export function startBrowserTracingPageLoadSpan(f122394, tmp2Result, arg2) {
-  f122394.emit("startPageLoadSpan", tmp2Result, arg2);
+export function startBrowserTracingPageLoadSpan(f122406, tmp2Result, arg2) {
+  f122406.emit("startPageLoadSpan", tmp2Result, arg2);
   const currentScope = _mod681.getCurrentScope();
   currentScope.setTransactionName(tmp2Result.name);
-  if (f122394[_sentry_idleSpan]) {
-    f122394.emit("afterStartPageLoadSpan", tmp3);
+  if (f122406[_sentry_idleSpan]) {
+    f122406.emit("afterStartPageLoadSpan", tmp3);
   }
-  return f122394[_sentry_idleSpan];
+  return f122406[_sentry_idleSpan];
 }

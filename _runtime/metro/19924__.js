@@ -470,7 +470,7 @@ if (typeof globalThis.define === "function") {
                   } else if (typeof num === "function") {
                     closure_0 = num2;
                     closure_1 = tmp2;
-                    const promise = new Promise(/* F135687 */ function() { ... });
+                    const promise = new Promise(/* F135701 */ function() { ... });
                     promise.then(closure_1_2).catch(closure_1_1);
                     const nextPromise = promise.then(closure_1_2);
                   } else {
@@ -483,7 +483,7 @@ if (typeof globalThis.define === "function") {
                   } else if (typeof num === "function") {
                     closure_0 = num2;
                     closure_1 = tmp2;
-                    const promise = new Promise(/* F135687 */ function() { ... });
+                    const promise = new Promise(/* F135701 */ function() { ... });
                     promise.then(closure_1_2).catch(closure_1_1);
                     const nextPromise = promise.then(closure_1_2);
                   } else {
@@ -561,7 +561,7 @@ if (typeof globalThis.define === "function") {
                   } else if (typeof num === "function") {
                     closure_0 = num2;
                     closure_1 = tmp2;
-                    const promise = new Promise(/* F135687 */ function() { ... });
+                    const promise = new Promise(/* F135701 */ function() { ... });
                     promise.then(closure_1_2).catch(closure_1_1);
                     const nextPromise = promise.then(closure_1_2);
                   } else {
@@ -574,7 +574,7 @@ if (typeof globalThis.define === "function") {
                   } else if (typeof num === "function") {
                     closure_0 = num2;
                     closure_1 = tmp2;
-                    const promise = new Promise(/* F135687 */ function() { ... });
+                    const promise = new Promise(/* F135701 */ function() { ... });
                     promise.then(closure_1_2).catch(closure_1_1);
                     const nextPromise = promise.then(closure_1_2);
                   } else {

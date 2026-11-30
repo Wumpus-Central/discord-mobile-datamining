@@ -5,7 +5,7 @@ import colorPropType from "colorPropType" /* 8893 */;
 import _mod8901 from "module_8901" /* 8901 */;
 import merged12 from "merged1" /* 8902 */;
 import merged22 from "merged2" /* 8903 */;
-import emptyFunction_mod from "module_5084" /* 5084 */;
+import emptyFunction_mod from "module_5085" /* 5085 */;
 
 const obj = {};
 const size = Object.assign(_mod8901);

@@ -1,7 +1,8 @@
 // === Module 5589: ? ===
 
 // Module 5589
-import _modDef5590 from "module_5590" /* 5590 */;
+import _mod17 from "module_17" /* 17 */;
 
+const StyleSheet = _mod17.StyleSheet;
 
-export default _modDef5590;
+export const styles = StyleSheet.create({ container: {} });

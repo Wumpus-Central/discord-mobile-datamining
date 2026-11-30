@@ -147,19 +147,19 @@ let items = [
         obj4.strokeWidth = backgroundWidth;
         obj4.strokeLinecap = lineCap;
         obj4.strokeDasharray = mapped1;
-        tmp23Result = timestampProducer(CircularProgress(7946).Path, obj4);
+        tmp23Result = timestampProducer(CircularProgress(7947).Path, obj4);
       }
       items = [tmp23Result, , ];
       let tmp23Result3 = fill > 0;
       if (tmp23Result3) {
         const obj5 = { d: circlePathResult1, stroke: tintColor, strokeWidth: width, strokeLinecap: fillLineCap, strokeDasharray: mapped, fill: "transparent" };
-        tmp23Result3 = timestampProducer(CircularProgress(7946).Path, obj5);
+        tmp23Result3 = timestampProducer(CircularProgress(7947).Path, obj5);
       }
       items[1] = tmp23Result3;
       items[2] = renderCapResult;
       obj3.children = items;
-      size2.children = metroImportDefault(CircularProgress(7946).G, obj3);
-      const items1 = [timestampProducer(CircularProgress(7946).Svg, size2), ];
+      size2.children = metroImportDefault(CircularProgress(7947).G, obj3);
+      const items1 = [timestampProducer(CircularProgress(7947).Svg, size2), ];
       let tmp23Result4 = children;
       if (children) {
         const obj6 = { style: size1, children: children(fill) };

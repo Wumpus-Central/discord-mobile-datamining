@@ -1,8 +1,8 @@
 // === Module 8903: merged2 ===
 
 // Module 8903 (merged2)
-import "module_5084";
-import emptyFunction_mod from "module_5084" /* 5084 */;
+import "module_5085";
+import emptyFunction_mod from "module_5085" /* 5085 */;
 
 const obj = { transform: null, transformMatrix: null, decomposedMatrix: null, scaleX: null, scaleY: null, rotation: null, translateX: null, translateY: null };
 let emptyFunction = emptyFunction_mod;

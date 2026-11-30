@@ -1,23 +1,17 @@
 // === Module 7376: ? ===
 
 // Module 7376
+import _mod7377 from "module_7377" /* 7377 */;
 
-export function getInvertedMultiplier(gestureDirection, arg1) {
-  if ("vertical" === gestureDirection) {
-    return 1;
-  } else if ("vertical-inverted" === gestureDirection) {
-    return -1;
-  } else if ("horizontal" === gestureDirection) {
-    let num2 = 1;
-    if (arg1) {
-      num2 = -1;
+require = arg1;
+const dependencyMap = arg6;
+
+export function getDistanceForDirection(layout, gestureDirection, arg2) {
+  const invertedMultiplier = _mod7377.getInvertedMultiplier(gestureDirection, arg2);
+  if ("vertical" !== gestureDirection) {
+    if ("vertical-inverted" !== gestureDirection) {
+      return layout.width * invertedMultiplier;
     }
-    return num2;
-  } else if ("horizontal-inverted" === gestureDirection) {
-    let num = -1;
-    if (arg1) {
-      num = 1;
-    }
-    return num;
   }
+  return layout.height * invertedMultiplier;
 }

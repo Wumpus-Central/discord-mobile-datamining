@@ -4,8 +4,8 @@
 import colorPropType from "colorPropType" /* 8893 */;
 import _mod8897 from "module_8897" /* 8897 */;
 import _mod8908 from "module_8908" /* 8908 */;
-import emptyFunction_mod from "module_5084" /* 5084 */;
-import "module_5084";
+import emptyFunction_mod from "module_5085" /* 5085 */;
+import "module_5085";
 
 const items = ["phoneNumber", "link", "address", "calendarEvent", "none", "all"];
 const obj = {};

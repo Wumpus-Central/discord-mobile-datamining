@@ -1,10 +1,10 @@
 // === Module 11209: PaginationItem ===
 
 // Module 11209 (PaginationItem)
-import _mod1654 from "module_1654" /* 1654 */;
+import _mod1655 from "module_1655" /* 1655 */;
 import noop from "module_19" /* 19 */;
 
-const _modDef1654 = _mod1654;
+const _modDef1655 = _mod1655;
 
 require = fn;
 get_ActivityIndicator = fn(17);
@@ -36,7 +36,7 @@ export (arg0) => {
   if (!size) {
     size = 10;
   }
-  items = [_undefined, horizontal, size, num, index, animValue, count, _mod1654.interpolate, _mod1654.Extrapolation];
+  items = [_undefined, horizontal, size, num, index, animValue, count, _mod1655.interpolate, _mod1655.Extrapolation];
   c0 = undefined;
   c1 = undefined;
   c2 = undefined;
@@ -80,7 +80,7 @@ export (arg0) => {
   let items2 = [animValue, index, count, horizontal];
   const obj2 = { onPress, accessibilityLabel, accessibilityRole: "button", accessibilityHint: null, accessibilityState: null, children: null };
   let str = "";
-  const animatedStyle = _mod1654.useAnimatedStyle(pnpm_PaginationItemTsx1, items2);
+  const animatedStyle = _mod1655.useAnimatedStyle(pnpm_PaginationItemTsx1, items2);
   if (animValue.value !== index) {
     const _HermesInternal = HermesInternal;
     str = "Go to " + accessibilityLabel;
@@ -100,7 +100,7 @@ export (arg0) => {
   const obj4 = { style: null, children };
   const items5 = [{ backgroundColor: "black", flex: 1 }, animatedStyle, activeDotStyle];
   obj4.style = items5;
-  obj3.children = jsx(_modDef1654.View, { style: null, children });
+  obj3.children = jsx(_modDef1655.View, { style: null, children });
   obj2.children = <React4 style={null}>{null}</React4>;
   return <React3 onPress={onPress} accessibilityLabel={accessibilityLabel} accessibilityRole="button" accessibilityHint={null} accessibilityState={null}>{null}</React3>;
 }

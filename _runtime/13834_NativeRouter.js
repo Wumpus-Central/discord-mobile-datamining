@@ -1,8 +1,8 @@
 // === Module 13834: NativeRouter ===
 
 // Module 13834 (NativeRouter)
-import _modDef5084 from "module_5084" /* 5084 */;
-import _mod5087 from "module_5087" /* 5087 */;
+import _modDef5085 from "module_5085" /* 5085 */;
+import _mod5088 from "module_5088" /* 5088 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
@@ -35,6 +35,6 @@ NativeRouter.defaultProps = {
     Alert.alert("Confirm", captureScreenshotError, items);
   }
 };
-NativeRouter.propTypes = { initialEntries: _modDef5084.array, initialIndex: _modDef5084.number, getUserConfirmation: _modDef5084.func, keyLength: _modDef5084.number, children: _modDef5084.node };
+NativeRouter.propTypes = { initialEntries: _modDef5085.array, initialIndex: _modDef5085.number, getUserConfirmation: _modDef5085.func, keyLength: _modDef5085.number, children: _modDef5085.node };
 
 export default NativeRouter;

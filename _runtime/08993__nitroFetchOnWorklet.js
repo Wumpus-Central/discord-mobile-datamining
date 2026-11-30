@@ -1,7 +1,7 @@
 // === Module 8993: _nitroFetchOnWorklet ===
 
 // Module 8993 (_nitroFetchOnWorklet)
-import _mod1707 from "module_1707" /* 1707 */;
+import _mod1708 from "module_1708" /* 1708 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 
 require = arg1;
@@ -64,7 +64,7 @@ let closure_5 = async function _nitroFetchOnWorklet(arg0) {
               console.warn("react-native-worklets not available");
             }
           })(runtimeName);
-          runOnRuntimeAsync = _mod1707.runOnRuntimeAsync;
+          runOnRuntimeAsync = _mod1708.runOnRuntimeAsync;
           c6 = 0;
         }
       } else if (1 === tmp7) {

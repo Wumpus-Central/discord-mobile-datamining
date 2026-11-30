@@ -6,7 +6,7 @@ import _slicedToArray from "module_32" /* 32 */;
 import _objectWithoutProperties from "_objectWithoutProperties" /* 109 */;
 import noop from "module_19" /* 19 */;
 import get_ActivityIndicator from "module_17" /* 17 */;
-import module_1654_mod from "module_1654" /* 1654 */;
+import module_1655_mod from "module_1655" /* 1655 */;
 
 const require = globalThis.__r;
 
@@ -48,14 +48,14 @@ if (!noop) {
 } else {
   frozen = noop;
 }
-let module_1654 = module_1654_mod;
-if (!module_1654) {
-  let obj2 = { default: module_1654 };
+let module_1655 = module_1655_mod;
+if (!module_1655) {
+  let obj2 = { default: module_1655 };
   let tmp7 = obj2;
 } else {
-  tmp7 = module_1654;
+  tmp7 = module_1655;
 }
-module_1654 = tmp7;
+module_1655 = tmp7;
 const POSITION_OUT_OF_VIEW = _mod11581.internal.POSITION_OUT_OF_VIEW;
 const IsNewArchitecture = _mod11581.internal.IsNewArchitecture;
 const getStickyPushLimit = _mod11581.internal.getStickyPushLimit;
@@ -69,13 +69,13 @@ const peek$ = _mod11581.internal.peek$;
 const useStateContext = _mod11581.internal.useStateContext;
 function ReanimatedScrollOffsetTracker(arg0) {
   ({ animatedScrollRef, scrollOffset } = arg0);
-  const scrollViewOffset = module_1654.useScrollViewOffset(animatedScrollRef, scrollOffset);
+  const scrollViewOffset = module_1655.useScrollViewOffset(animatedScrollRef, scrollOffset);
   return null;
 }
 let closure_24 = typedMemo(function ReanimatedScrollBridgeComponent(forwardedRef) {
   ({ scrollOffset, renderScrollComponent } = forwardedRef);
   let merged = Object.assign(forwardedRef, Object.assign({ forwardedRef: 0, scrollOffset: 0, renderScrollComponent: 0 }));
-  const animatedRef = module_1654.useAnimatedRef();
+  const animatedRef = module_1655.useAnimatedRef();
   let ScrollView = useStableRenderComponent(renderScrollComponent, (arg0, ref) => {
     const obj = {};
     const merged = Object.assign(arg0);
@@ -84,7 +84,7 @@ let closure_24 = typedMemo(function ReanimatedScrollBridgeComponent(forwardedRef
     return obj;
   });
   if (!renderScrollComponent) {
-    ScrollView = module_1654.default.ScrollView;
+    ScrollView = module_1655.default.ScrollView;
   }
   let element = scrollOffset;
   if (scrollOffset) {
@@ -186,11 +186,11 @@ let closure_27 = typedMemo(function ReanimatedPositionViewStickyComponent(arg0) 
   pnpm_reanimatedJs1.__workletHash = 62219219620;
   pnpm_reanimatedJs1.__initData = tmp14;
   const items4 = [horizontal, first, memo, diff];
-  animatedStyle = require("module_1654").useAnimatedStyle(pnpm_reanimatedJs1, items4);
+  animatedStyle = require("module_1655").useAnimatedStyle(pnpm_reanimatedJs1, items4);
   const items5 = [tmp3[4], animatedStyle, style];
-  let obj2 = require("module_1654");
+  let obj2 = require("module_1655");
   const merged = Object.assign(tmp2);
-  return frozen.createElement(module_1654.default.View, {
+  return frozen.createElement(module_1655.default.View, {
     ref: refView,
     style: frozen.useMemo(() => {
       items = [c1, { zIndex: c3 + 1000 }, animatedStyle];
@@ -245,7 +245,7 @@ let closure_28 = typedMemo(function ReanimatedPositionViewComponent(style) {
     }
     let obj2 = { layout: tmp11, ref: refView, style: memo };
     const merged = Object.assign(tmp2);
-    return frozen.createElement(module_1654.default.View, { layout: tmp11, ref: refView, style: memo }, children);
+    return frozen.createElement(module_1655.default.View, { layout: tmp11, ref: refView, style: memo }, children);
   }
   ref.current = undefined;
   flag = false;
