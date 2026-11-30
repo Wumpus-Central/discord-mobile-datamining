@@ -1,7 +1,7 @@
 // discord_app/modules/user_settings/authorized_apps/native/UserSettingsAuthedApp.tsx
 import nativeDefault from "../../../../../discord_common/js/packages/tokens/native.tsx";
 import util from "../../../../intl/index.native.tsx";
-import Link from "../../../../../_runtime/01502_Link.js";
+import Link from "../../../../../_runtime/01503_Link.js";
 import RootNavigationRef from "../../../main_tabs_v2/RootNavigationRef.native.tsx";
 import Text_Text from "../../../../design/components/Text/native/Text.tsx";
 import CircleInformationIcon from "../../../../design/components/Icon/native/redesign/generated/CircleInformationIcon.tsx";
@@ -39,7 +39,7 @@ function WarningLabel(children) {
 }
 function AuthorizedAppTwoWay(application) {
   let navigation;
-  navigation = navigation(1501).useNavigation();
+  navigation = navigation(1502).useNavigation();
   items = [navigation];
   const obj2 = { text: null };
   const callback = noop.useCallback(() => {
@@ -67,7 +67,7 @@ let closure_15 = fn(11411).ChannelDetailsNavigatorScreens;
 let closure_16 = fn(11853).BLOCK_CONFIRMATION_ACTION_SHEET_KEY;
 const jsxProd = fn(21);
 ({ jsx: closure_17, jsxs: closure_18 } = jsxProd);
-const createStyles = fn(5043);
+const createStyles = fn(5044);
 let obj2 = {
   container: { paddingHorizontal: 16, paddingVertical: 24 },
   section: { marginBottom: 24 },

@@ -5,8 +5,8 @@ import PollTextUtils from "../../../../polls/PollTextUtils.tsx";
 import parsePollResultSystemMessageEmbedDefault from "../../../../polls/parsePollResultSystemMessageEmbed.tsx";
 import size from "../../../../../../_runtime/metro/00002__.js";
 
-const AvatarUtilsDefault = getEmojiURL(1413);
-const UnicodeEmojisDefault = getEmojiURL(4989);
+const AvatarUtilsDefault = getEmojiURL(1414);
+const UnicodeEmojisDefault = getEmojiURL(4990);
 const formatUsernameOnClickDefault = getEmojiURL(14380);
 const createCommonMessageDefault = getEmojiURL(14381);
 const EMOJI_URL_BASE_SIZE = EmojiConstants.EMOJI_URL_BASE_SIZE;

@@ -19,13 +19,13 @@ const require = globalThis.__r;
 require = fn;
 get_ActivityIndicator = fn(17);
 ({ View: hasOwnProperty, Pressable: closure_6, StyleSheet } = get_ActivityIndicator);
-let closure_7 = fn(1396).DISPLAY_NAME_STYLES_GUMMY_PRESETS;
+let closure_7 = fn(1397).DISPLAY_NAME_STYLES_GUMMY_PRESETS;
 const AnalyticEvents = fn(1071).AnalyticEvents;
 const jsxProd = fn(21);
 ({ jsx: closure_9, jsxs: closure_10 } = jsxProd);
-const DisplayNameStylesUtils = fn(1395);
+const DisplayNameStylesUtils = fn(1396);
 let closure_11 = DisplayNameStylesUtils.hueToGummyColor(0);
-const createStyles = fn(5043);
+const createStyles = fn(5044);
 let obj3 = {
   sheetBackground: { borderTopLeftRadius: nativeDefault.radii.lg, borderTopRightRadius: nativeDefault.radii.lg },
   body: null,

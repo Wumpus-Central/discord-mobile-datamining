@@ -1,6 +1,6 @@
 // discord_app/modules/forums/openForumExplicitMediaWarning.native.tsx
 import jsxProd from "../../../_runtime/react/00021_jsxProd.js";
-import asyncRequireImpl from "../../../_runtime/02120_asyncRequireImpl.js";
+import asyncRequireImpl from "../../../_runtime/02121_asyncRequireImpl.js";
 import actions_AlertActionCreatorsDefault from "../../actions/native/AlertActionCreators.tsx";
 import size from "../../../_runtime/metro/00002__.js";
 

@@ -1,6 +1,6 @@
 // discord_app/modules/threads/native/components/ThreadLongPressActionSheet.tsx
 import applyDefault from "../../../../../_runtime/00012_apply.js";
-import asyncRequireImpl from "../../../../../_runtime/02120_asyncRequireImpl.js";
+import asyncRequireImpl from "../../../../../_runtime/02121_asyncRequireImpl.js";
 import ActionSheetActionCreatorsDefault from "../../../action_sheet/native/ActionSheetActionCreators.tsx";
 import ToastUtils from "../../../toast/native/ToastUtils.tsx";
 import ReadStateActionCreators from "../../../../actions/ReadStateActionCreators.tsx";
@@ -44,14 +44,14 @@ function ThreadLongPressActionSheetConnected(channel) {
   const obj3 = channel(504);
   const canMarkChannelUnread = channel(10761).useCanMarkChannelUnread(channel);
   const obj4 = channel(10761);
-  const canManageThread = channel(7628).useCanManageThread(channel);
-  const obj5 = channel(7628);
-  const isThreadModerator = channel(7628).useIsThreadModerator(channel);
-  const obj6 = channel(7628);
-  const canUnarchiveThread = channel(7628).useCanUnarchiveThread(channel);
-  const obj7 = channel(7628);
-  const canJoinThreadVoice = channel(7628).useCanJoinThreadVoice(channel);
-  const obj8 = channel(7628);
+  const canManageThread = channel(7629).useCanManageThread(channel);
+  const obj5 = channel(7629);
+  const isThreadModerator = channel(7629).useIsThreadModerator(channel);
+  const obj6 = channel(7629);
+  const canUnarchiveThread = channel(7629).useCanUnarchiveThread(channel);
+  const obj7 = channel(7629);
+  const canJoinThreadVoice = channel(7629).useCanJoinThreadVoice(channel);
+  const obj8 = channel(7629);
   const items3 = [VoiceStateStore];
   const stateFromStores2 = channel(504).useStateFromStores(items3, () => VoiceStateStore.isInChannel(channel.id));
   const obj9 = channel(504);
@@ -62,18 +62,18 @@ function ThreadLongPressActionSheetConnected(channel) {
   );
   const obj10 = channel(504);
   const tmp14 = onClose(9037)(channel);
-  const DeveloperMode = channel(4868).DeveloperMode;
+  const DeveloperMode = channel(4869).DeveloperMode;
   let setting = DeveloperMode.useSetting();
-  const tmp15 = onClose(5659)(channel);
+  const tmp15 = onClose(5660)(channel);
   if (null != stateFromStores) {
-    const obj11 = { guild: stateFromStores, size: tmp(7052).GuildIconSizes.LARGE };
-    let tmp19 = closure_13(tmp13(7052), obj11);
+    const obj11 = { guild: stateFromStores, size: tmp(7053).GuildIconSizes.LARGE };
+    let tmp19 = closure_13(tmp13(7053), obj11);
     let tmp18 = closure_13;
-    const tmp13Result = tmp13(7052);
+    const tmp13Result = tmp13(7053);
   } else {
     tmp18 = closure_13;
-    const obj12 = { size: tmp(1186).AvatarSizes.LARGE, channel };
-    tmp19 = closure_13(tmp(1186).Avatar, obj12);
+    const obj12 = { size: tmp(1187).AvatarSizes.LARGE, channel };
+    tmp19 = closure_13(tmp(1187).Avatar, obj12);
   }
   const isForumPostResult = channel.isForumPost();
   let tmp23 = null;
@@ -123,7 +123,7 @@ function ThreadLongPressActionSheetConnected(channel) {
         }
         const obj17 = {
           label: string2Result,
-          IconComponent: tmp(5737).UserMinusIcon,
+          IconComponent: tmp(5738).UserMinusIcon,
           isDestructive: true,
           onPress() {
             ThreadActionCreatorsDefault.leaveThread(channel, "Context Menu");
@@ -166,7 +166,7 @@ function ThreadLongPressActionSheetConnected(channel) {
               }
               const obj19 = {
                 label: string5Result,
-                IconComponent: tmp(5752).ClockIcon,
+                IconComponent: tmp(5753).ClockIcon,
                 onPress() {
                   ThreadActionCreatorsDefault.unarchiveThread(channel, false);
                 },
@@ -219,7 +219,7 @@ function ThreadLongPressActionSheetConnected(channel) {
                 string6Result1 = string6(t1.HoCqm8);
               }
               obj21[0] = string6Result1;
-              obj21[1] = tmp(7161).LockIcon;
+              obj21[1] = tmp(7162).LockIcon;
               obj21[2] = function onPress() {
                 ThreadActionCreatorsDefault.lockThread(channel);
               };
@@ -232,7 +232,7 @@ function ThreadLongPressActionSheetConnected(channel) {
             const obj22 = { label: null, IconComponent: null, isDestructive: false, onPress: null };
             const intl10 = tmp(1112).intl;
             obj22.label = intl10.string(tmp(1112).t.WqhZss);
-            obj22.IconComponent = tmp(5739).LinkIcon;
+            obj22.IconComponent = tmp(5740).LinkIcon;
             obj22.onPress = function onPress() {
               const result = ChannelActionSheetUtils.copyGuildChannelOrThreadLink(channel.guild_id, channel.id);
             };
@@ -253,7 +253,7 @@ function ThreadLongPressActionSheetConnected(channel) {
                 string8Result = string8(t7["Cq/TzF"]);
               }
               obj24.label = string8Result;
-              obj24.IconComponent = tmp(8598).BellIcon;
+              obj24.IconComponent = tmp(8599).BellIcon;
               obj24.onPress = function onPress() {
                 const result = ThreadActionCreatorsDefault.setNotificationSettings(channel, { muted: !onClose });
               };
@@ -326,7 +326,7 @@ function ThreadLongPressActionSheetConnected(channel) {
                 const obj28 = { hasIcons: true, children: null };
                 const obj29 = { icon: null, label: null, onPress: null };
                 const obj30 = { IconComponent: tmp(11083).IdIcon };
-                obj29.icon = tmp18(tmp(7548).ActionSheetRow.Icon, obj30);
+                obj29.icon = tmp18(tmp(7549).ActionSheetRow.Icon, obj30);
                 const intl13 = tmp(1112).intl;
                 obj29.label = intl13.string(tmp(1112).t.DQ797g);
                 obj29.onPress = function onPress() {
@@ -334,12 +334,12 @@ function ThreadLongPressActionSheetConnected(channel) {
                   ClipboardUtils.copy(channel.id);
                   ToastUtils.presentIdCopied();
                 };
-                obj28.children = tmp18(tmp(7548).ActionSheetRow, obj29);
-                setting = tmp18(tmp(7548).ActionSheetRow.Group, obj28, "developer-actions");
+                obj28.children = tmp18(tmp(7549).ActionSheetRow, obj29);
+                setting = tmp18(tmp(7549).ActionSheetRow.Group, obj28, "developer-actions");
               }
               items8[1] = setting;
               obj26.children = items8;
-              return closure_14(tmp(7546).ActionSheet, obj26);
+              return closure_14(tmp(7547).ActionSheet, obj26);
             }
           } else {
             const buttons8 = obj16.buttons;
@@ -381,7 +381,7 @@ function ThreadLongPressActionSheetConnected(channel) {
   const obj33 = { label: null, IconComponent: null, onPress: null };
   const intl2 = tmp(1112).intl;
   obj33.label = intl2.string(tmp(1112).t.e6RscS);
-  obj33.IconComponent = tmp(7290).EyeIcon;
+  obj33.IconComponent = tmp(7291).EyeIcon;
   obj33.onPress = function onPress() {
     ReadStateActionCreators.ack(
       channel.id,

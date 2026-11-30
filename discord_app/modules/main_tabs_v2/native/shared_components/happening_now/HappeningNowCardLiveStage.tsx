@@ -2,7 +2,7 @@
 import nativeDefault from "../../../../../../discord_common/js/packages/tokens/native.tsx";
 import util from "../../../../../intl/index.native.tsx";
 import AnalyticsUtilsDefault from "../../../../../utils/AnalyticsUtils.tsx";
-import asyncRequireImpl from "../../../../../../_runtime/02120_asyncRequireImpl.js";
+import asyncRequireImpl from "../../../../../../_runtime/02121_asyncRequireImpl.js";
 import NicknameUtilsDefault from "../../../../../utils/NicknameUtils.tsx";
 import HappeningNowCard from "HappeningNowCard.tsx";
 import useLiveStageData from "useLiveStageData.tsx";
@@ -184,7 +184,7 @@ const HappeningNowConstants = fn(16922);
 const AnalyticEvents = fn(1071).AnalyticEvents;
 const jsxProd = fn(21);
 ({ jsx: metroImportDefault, jsxs: closure_8 } = jsxProd);
-const createStyles = fn(5043);
+const createStyles = fn(5044);
 let obj = {
   content: { flexShrink: 1, gap: 2 },
   stagePreviewContainer: {

@@ -26,13 +26,13 @@ function NotificationCenterBannerImpl(onDismiss) {
   const obj5 = { variant: "body-md/semibold", color: "text-default", children: null };
   const intl = onDismiss(1112).intl;
   obj5.children = intl.string(onDismiss(1112).t.G6YBna);
-  const items1 = [closure_14(onDismiss(5634).Text, obj5), ,];
+  const items1 = [closure_14(onDismiss(5635).Text, obj5), ,];
   const obj6 = { variant: "body-md/medium", color: "text-muted", style: null, children: null };
   const obj3 = { size: "md", color: nativeDefault.colors.ICON_STRONG };
   obj6.style = { marginTop: nativeDefault.space.PX_4 };
   const intl2 = onDismiss(1112).intl;
   obj6.children = intl2.string(onDismiss(1112).t["9CoPDE"]);
-  items1[1] = closure_14(onDismiss(5634).Text, obj6);
+  items1[1] = closure_14(onDismiss(5635).Text, obj6);
   const obj8 = { style: tmp.ctaButton, children: null };
   const obj9 = { variant: "primary", size: "md", text: null, onPress: null };
   const intl3 = onDismiss(1112).intl;
@@ -49,7 +49,7 @@ function NotificationCenterBannerImpl(onDismiss) {
       prompt_type: constants5.NOTIFICATION_CENTER_BANNER,
     });
   };
-  obj8.children = closure_14(onDismiss(5641).Button, obj9);
+  obj8.children = closure_14(onDismiss(5642).Button, obj9);
   items1[2] = closure_14(View, obj8);
   obj4.children = items1;
   items[1] = closure_15(View, obj4);
@@ -68,8 +68,8 @@ function NotificationCenterBannerImpl(onDismiss) {
   };
   const intl4 = onDismiss(1112).intl;
   obj10.accessibilityLabel = intl4.string(onDismiss(1112).t.WAI6xu);
-  obj10.children = closure_14(onDismiss(7247).XSmallIcon, { size: "sm", color: "icon-strong" });
-  items[2] = closure_14(onDismiss(6152).PressableHighlight, obj10);
+  obj10.children = closure_14(onDismiss(7248).XSmallIcon, { size: "sm", color: "icon-strong" });
+  items[2] = closure_14(onDismiss(6153).PressableHighlight, obj10);
   obj.children = items;
   return closure_15(View, obj);
 }
@@ -78,7 +78,7 @@ const noop = fn(19);
 const View = fn(17).View;
 const Constants = fn(1071);
 ({ AnalyticEvents: metroImportDefault, NOOP: closure_8 } = Constants);
-const ContentDismissActionType = fn(4889).ContentDismissActionType;
+const ContentDismissActionType = fn(4890).ContentDismissActionType;
 const NotificationPermissionConstants = fn(13391);
 ({
   EventActionType: closure_10,
@@ -88,7 +88,7 @@ const NotificationPermissionConstants = fn(13391);
 } = NotificationPermissionConstants);
 const jsxProd = fn(21);
 ({ jsx: closure_14, jsxs: closure_15 } = jsxProd);
-const createStyles = fn(5043);
+const createStyles = fn(5044);
 let obj2 = {
   container: {
     flexDirection: "row",
@@ -138,7 +138,7 @@ export default function NotificationCenterPermissionNudge() {
   if (!obj.useConfig({ location: "NotificationCenterPermissionNudge" }).inHoldout) {
     prop = null;
     if (canSeePushNotificationNudge) {
-      prop = tmp2(4876).DismissibleContent.NOTIFICATION_NUDGE_NOTIFICATION_CENTER_BANNER;
+      prop = tmp2(4877).DismissibleContent.NOTIFICATION_NUDGE_NOTIFICATION_CENTER_BANNER;
     }
   }
   const tmp5 = _slicedToArray(

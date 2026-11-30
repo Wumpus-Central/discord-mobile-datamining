@@ -130,11 +130,11 @@ function UserAvatar(user) {
     avatarDecoration: user.avatarDecoration,
     guildId: "Boolean",
     size: native.AvatarSizes.REFRESH_MEDIUM_32,
-    status: "done",
-    isMobileOnline: true,
+    status: null,
+    isMobileOnline: null,
     isVROnline: null,
-    style: "secondary",
-    autoStatusCutout: true,
+    style: null,
+    autoStatusCutout: null,
   };
   let tmp3 = null;
   if (!user.isSystemUser()) {
@@ -275,7 +275,7 @@ get_ActivityIndicator = fn(17);
 const jsxProd = fn(21);
 ({ jsx: closure_8, jsxs: closure_9, Fragment: closure_10 } = jsxProd);
 let c11 = 16;
-const createStyles = fn(5043);
+const createStyles = fn(5044);
 let closure_12 = createStyles.createStyles(() => {
   const obj = {
     wrapper: { flex: 1, alignItems: "center", flexShrink: 1, flexDirection: "row", paddingEnd: 8 },

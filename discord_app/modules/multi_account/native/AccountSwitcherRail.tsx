@@ -15,8 +15,8 @@ import UserStore from "../../../stores/UserStore.tsx";
 import MultiAccountStore from "../MultiAccountStore.tsx";
 import MultiAccountSwitchStore from "../MultiAccountSwitchStore.tsx";
 
-const CircleInformationIcon = CheckmarkSmallIcon(5747);
-const CheckmarkSmallIcon2 = CheckmarkSmallIcon(7491);
+const CircleInformationIcon = CheckmarkSmallIcon(5748);
+const CheckmarkSmallIcon2 = CheckmarkSmallIcon(7492);
 require = fn;
 function RailButton(arg0) {
   closure_0 = closure_22();
@@ -38,9 +38,9 @@ function AccountButton(user) {
   const selected = user.selected;
   ({ disabled, onSelect: importAll } = user);
   dependencyMap = closure_22();
-  const radioA11yNative = user(5105).useRadioA11yNative({ selected, disabled });
+  const radioA11yNative = user(5106).useRadioA11yNative({ selected, disabled });
   ({ accessibilityRole, accessibilityState } = radioA11yNative);
-  let obj = user(5105);
+  let obj = user(5106);
   closure_4 = tmp5;
   let obj2 = {
     accessibilityRole,
@@ -56,7 +56,7 @@ function AccountButton(user) {
   if (user.hidePersonalInformation) {
     str = "never";
   }
-  obj2.accessibilityLabel = selected(5099).getUserTag(tmp4, { mode: "username", identifiable: str });
+  obj2.accessibilityLabel = selected(5100).getUserTag(tmp4, { mode: "username", identifiable: str });
   if (user.tokenStatus === MultiAccountTokenStatus.INVALID) {
     const intl2 = tmp(1112).intl;
     let stringResult = intl2.string(tmp(1112).t.tYX2ps);
@@ -275,14 +275,14 @@ Constants = fn(1071);
 const jsxProd = fn(21);
 ({ jsx: closure_17, Fragment: closure_18, jsxs: closure_19 } = jsxProd);
 const diff = 41 - 2 * nativeDefault.space.PX_4;
-let createStyles = fn(5043);
+let createStyles = fn(5044);
 let closure_21 = createStyles.createStyles((width, bottom) => {
   const obj = { gutter: null };
   const rect = { position: "absolute", right: nativeDefault.space.PX_6, bottom, width, alignItems: "center" };
   obj.gutter = rect;
   return obj;
 });
-createStyles = fn(5043);
+createStyles = fn(5044);
 let obj = {
   accounts: { gap: nativeDefault.space.PX_8, marginBottom: nativeDefault.space.PX_8 },
   button: null,

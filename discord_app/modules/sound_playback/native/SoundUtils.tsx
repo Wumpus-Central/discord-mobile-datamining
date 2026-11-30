@@ -153,9 +153,9 @@ let obj5 = {
   activity_user_join: null,
   activity_user_left: null,
 };
-let MetaQuestUtils = fn(1626);
+let MetaQuestUtils = fn(1627);
 obj5.call_ringing = MetaQuestUtils.isMetaQuest() ? obj.MEDIA : obj.RING_TONE;
-MetaQuestUtils = fn(1626);
+MetaQuestUtils = fn(1627);
 obj5.call_ringing_halloween = MetaQuestUtils.isMetaQuest() ? obj.MEDIA : obj.RING_TONE;
 ({
   VOICE: obj2.camera_on,

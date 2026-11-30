@@ -44,15 +44,15 @@ export function useGlobalStatusIndicatorState() {
   );
   const obj3 = stateFromStores(504);
   let num = stateFromStores(10266).useGetStageRTCPanelHeight(stateFromStores);
-  stateFromStores(5219);
+  stateFromStores(5220);
   let tmp12 = null != tmp5;
   if (tmp12) {
     let channelId = tmp5.channelId;
     if (channelId == null) {
       channelId = EMPTY_STRING_SNOWFLAKE_ID;
     }
-    tmp12 = tmp(8450).getVoiceChannelKey(channelId) !== tmp11;
-    const tmpResult = tmp(8450);
+    tmp12 = tmp(8451).getVoiceChannelKey(channelId) !== tmp11;
+    const tmpResult = tmp(8451);
   }
   const obj4 = stateFromStores(10266);
   let isVoicePanelShowing = stateFromStores(10272).useIsVoicePanelShowing();

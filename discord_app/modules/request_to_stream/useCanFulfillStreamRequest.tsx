@@ -47,12 +47,12 @@ function canFulfillStreamRequest(channel_id) {
     if (application != null) {
       id = application.id;
     }
-    tmp19(7768).ActivityGamePlatforms.DESKTOP;
+    tmp19(7769).ActivityGamePlatforms.DESKTOP;
     const obj8 = flag(10352);
-    const tmp19Result = flag(1379);
-    const ActivityGamePlatforms = tmp19(7768).ActivityGamePlatforms;
-    dependencyMap = flag(1379).isAndroid() ? ActivityGamePlatforms.ANDROID : ActivityGamePlatforms.IOS;
-    const isAndroidResult = flag(1379).isAndroid();
+    const tmp19Result = flag(1380);
+    const ActivityGamePlatforms = tmp19(7769).ActivityGamePlatforms;
+    dependencyMap = flag(1380).isAndroid() ? ActivityGamePlatforms.ANDROID : ActivityGamePlatforms.IOS;
+    const isAndroidResult = flag(1380).isAndroid();
     const obj5 = { guildId: channel.guild_id, location: "canFulfillStreamRequest" };
     const tmp5 = id(12288).getConfig(obj5).enabled && null == id;
     if (null == id) {

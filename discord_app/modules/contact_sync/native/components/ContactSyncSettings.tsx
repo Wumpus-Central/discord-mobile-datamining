@@ -232,13 +232,13 @@ export default function ContactSyncSettings() {
   }
   let obj2 = contactSyncAccount(504);
   const tmpResult = contactSyncAccount(13682);
-  const FriendDiscoverySettings = tmp(4868).FriendDiscoverySettings;
+  const FriendDiscoverySettings = tmp(4869).FriendDiscoverySettings;
   const setting = FriendDiscoverySettings.useSetting();
   const isContactSyncEnabledResult = contactSyncAccount(13682).isContactSyncEnabled(contactSyncAccount);
-  const hasFlagResult = contactSyncAccount(1405).hasFlag(setting, constants2.FIND_BY_PHONE);
+  const hasFlagResult = contactSyncAccount(1406).hasFlag(setting, constants2.FIND_BY_PHONE);
   dependencyMap = hasFlagResult;
-  const tmpResult3 = contactSyncAccount(1405);
-  const tmpResult4 = contactSyncAccount(1405);
+  const tmpResult3 = contactSyncAccount(1406);
+  const tmpResult4 = contactSyncAccount(1406);
   let obj3 = { title: null, children: null };
   const intl = tmp(1112).intl;
   obj3.title = intl.string(contactSyncAccount(1112).t.bGSsnc);
@@ -250,7 +250,7 @@ export default function ContactSyncSettings() {
       value: true,
       onValueChange: tmp(13682).adminDeleteContactSync,
     };
-    const items1 = [closure_10(tmp(8088).FormSwitchRow, obj5), closure_10(tmp(8088).FormDivider, {})];
+    const items1 = [closure_10(tmp(8089).FormSwitchRow, obj5), closure_10(tmp(8089).FormDivider, {})];
     obj4.children = items1;
     tmp10Result = closure_12(closure_11, obj4);
   }
@@ -268,16 +268,16 @@ export default function ContactSyncSettings() {
       updateFriendSync(tmp, tmp2, arg0);
     }
   };
-  items2[1] = closure_10(contactSyncAccount(8088).FormSwitchRow, obj6);
+  items2[1] = closure_10(contactSyncAccount(8089).FormSwitchRow, obj6);
   let tmp10Result2 = null;
   if (null != contactSyncAccount) {
     const obj7 = { children: null };
-    const items3 = [closure_10(tmp(8088).FormDivider, {})];
+    const items3 = [closure_10(tmp(8089).FormDivider, {})];
     const obj8 = { label: null, trailing: null, onPress: null };
     const intl3 = tmp(1112).intl;
     obj8.label = intl3.string(tmp(1112).t.nAsWKy);
     const obj9 = { label: contactSyncAccount.name };
-    obj8.trailing = closure_10(tmp(8088).FormRow.Arrow, obj9);
+    obj8.trailing = closure_10(tmp(8089).FormRow.Arrow, obj9);
     obj8.onPress = function handleChangeName() {
       phone(hasFlagResult[10]).track(constants.OPEN_MODAL, {
         type: "Change Name",
@@ -289,25 +289,25 @@ export default function ContactSyncSettings() {
         "Contact Sync Name Update Modal",
       );
     };
-    items3[1] = closure_10(tmp(8088).FormRow, obj8);
+    items3[1] = closure_10(tmp(8089).FormRow, obj8);
     obj7.children = items3;
     tmp10Result2 = closure_12(closure_11, obj7);
   }
   const obj10 = { children: null };
   items2[2] = tmp10Result2;
   obj3.children = items2;
-  const items4 = [closure_12(contactSyncAccount(8088).FormSection, obj3), , ,];
+  const items4 = [closure_12(contactSyncAccount(8089).FormSection, obj3), , ,];
   const obj11 = { children: null };
   const intl4 = tmp(1112).intl;
-  const hasFlagResult1 = contactSyncAccount(1405).hasFlag(setting, constants2.FIND_BY_EMAIL);
+  const hasFlagResult1 = contactSyncAccount(1406).hasFlag(setting, constants2.FIND_BY_EMAIL);
   obj11.children = intl4.format(contactSyncAccount(1112).t.BoR0dO, {
     onClick: contactSyncAccount(13682).handleOpenLearnMoreLink,
   });
-  items4[1] = closure_10(contactSyncAccount(8088).FormHint, obj11);
+  items4[1] = closure_10(contactSyncAccount(8089).FormHint, obj11);
   const obj13 = { children: null };
   const intl5 = tmp(1112).intl;
   obj13.children = intl5.string(contactSyncAccount(1112).t.cW1nr9);
-  items4[2] = closure_10(contactSyncAccount(8088).FormHint, obj13);
+  items4[2] = closure_10(contactSyncAccount(8089).FormHint, obj13);
   const obj14 = { title: null, children: null };
   const intl6 = tmp(1112).intl;
   obj14.title = intl6.string(contactSyncAccount(1112).t["0t2wRW"]);
@@ -321,8 +321,8 @@ export default function ContactSyncSettings() {
     const result = ContactSyncActionCreatorsDefault.updateDiscoverability({ phone, email: hasFlagResult1 });
   };
   const items5 = [
-    closure_10(contactSyncAccount(8088).FormSwitchRow, obj15),
-    closure_10(contactSyncAccount(8088).FormDivider, {}),
+    closure_10(contactSyncAccount(8089).FormSwitchRow, obj15),
+    closure_10(contactSyncAccount(8089).FormDivider, {}),
   ];
   const obj16 = { label: null, subLabel: null, value: null, onValueChange: null };
   const intl9 = tmp(1112).intl;
@@ -333,9 +333,9 @@ export default function ContactSyncSettings() {
   obj16.onValueChange = function handleChangeAllowEmail(email) {
     const result = ContactSyncActionCreatorsDefault.updateDiscoverability({ phone: hasFlagResult, email });
   };
-  items5[2] = closure_10(contactSyncAccount(8088).FormSwitchRow, obj16);
+  items5[2] = closure_10(contactSyncAccount(8089).FormSwitchRow, obj16);
   obj14.children = items5;
-  items4[3] = closure_12(contactSyncAccount(8088).FormSection, obj14);
+  items4[3] = closure_12(contactSyncAccount(8089).FormSection, obj14);
   obj10.children = items4;
   return closure_12(closure_11, obj10);
 }

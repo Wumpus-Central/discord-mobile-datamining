@@ -7,7 +7,7 @@ import RelationshipStore from "../../../../../../../../stores/RelationshipStore.
 import UserStore from "../../../../../../../../stores/UserStore.tsx";
 
 require = fn;
-const InviteTypes = fn(5776).InviteTypes;
+const InviteTypes = fn(5777).InviteTypes;
 const size = fn(2);
 const result = size.fileFinishedImporting(
   "modules/messages/native/renderer/row_data/embeds/coded_links/invite/GroupDMInvite.tsx",
@@ -58,15 +58,15 @@ export function createGroupDMInvite(invite, arg1, theme) {
   }
   let uri = null;
   if (null != channelIconSource) {
-    uri = tmp8(1416).ensureAvatarSource(channelIconSource).uri;
-    const tmp8Result4 = tmp8(1416);
+    uri = tmp8(1417).ensureAvatarSource(channelIconSource).uri;
+    const tmp8Result4 = tmp8(1417);
   }
   let channelName = null;
   if (flag) {
     channelName = null;
     if (null != channel) {
-      channelName = tmp8(5659).computeChannelName(channel, UserStore, RelationshipStore);
-      const tmp8Result5 = tmp8(5659);
+      channelName = tmp8(5660).computeChannelName(channel, UserStore, RelationshipStore);
+      const tmp8Result5 = tmp8(5660);
     }
   }
   if (!channelName) {
@@ -128,8 +128,8 @@ export function createGroupDMInvite(invite, arg1, theme) {
   if (flag) {
     channelName1 = channelName;
     if (null != channel) {
-      channelName1 = tmp8(5659).computeChannelName(channel, UserStore, RelationshipStore);
-      const tmp8Result6 = tmp8(5659);
+      channelName1 = tmp8(5660).computeChannelName(channel, UserStore, RelationshipStore);
+      const tmp8Result6 = tmp8(5660);
     }
   }
   obj2.channelName = channelName1;

@@ -113,12 +113,12 @@ function DMChannelIcon(userId) {
   const obj3 = {
     user: stateFromStores,
     guildId: "Button",
-    size: userId(1186).AvatarSizes.XSMALL_20,
+    size: userId(1187).AvatarSizes.XSMALL_20,
     style: tmp.dmAvatar,
     status,
     isMobileOnline,
     isVROnline,
-    statusStyle: 12,
+    statusStyle: 10,
   };
   const items4 = [tmp.avatarStatus];
   if (avatarStatusSelected) {
@@ -126,21 +126,21 @@ function DMChannelIcon(userId) {
   }
   items4[1] = avatarStatusSelected;
   obj3.statusStyle = items4;
-  return closure_13(userId(1186).Avatar, obj3);
+  return closure_13(userId(1187).Avatar, obj3);
 }
 let closure_3 = ["channel", "subtitle", "hideIcon", "children", "textStyle", "channelInfo", "onPress"];
 const View = fn(17).View;
 const Constants = fn(1071);
 const ChannelTypes = Constants.ChannelTypes;
 const Routes = Constants.Routes;
-const StaticChannelRoute = fn(4899).StaticChannelRoute;
-const UnreadSetting = fn(6168).UnreadSetting;
+const StaticChannelRoute = fn(4900).StaticChannelRoute;
+const UnreadSetting = fn(6169).UnreadSetting;
 const jsxProd = fn(21);
 ({ jsx: map1, jsxs: closure_14 } = jsxProd);
 let items = [,];
 ({ GUILD_VOICE: arr[0], GUILD_STAGE_VOICE: arr[1] } = ChannelTypes);
 const set = new Set(items);
-const createStyles = fn(5043);
+const createStyles = fn(5044);
 let obj = {
   channelIconLive: { tintColor: nativeDefault.unsafe_rawColors.GREEN_360 },
   dmAvatar: { marginRight: 8 },
@@ -154,9 +154,9 @@ obj.avatarStatus = { backgroundColor: nativeDefault.colors.BACKGROUND_BASE_LOW }
 obj.groupDmAvatar = { width: 20, height: 20, borderRadius: 10, marginRight: 8 };
 obj.channelInfoContainer = { paddingStart: 4 };
 let obj4 = { backgroundColor: nativeDefault.colors.BACKGROUND_BASE_LOW };
-obj.avatarStatusSelected = { backgroundColor: fn(6868).DARK_393C42_LIGHT_DEE0E4 };
+obj.avatarStatusSelected = { backgroundColor: fn(6869).DARK_393C42_LIGHT_DEE0E4 };
 let closure_16 = createStyles.createStyles(obj);
-let obj5 = { backgroundColor: fn(6868).DARK_393C42_LIGHT_DEE0E4 };
+let obj5 = { backgroundColor: fn(6869).DARK_393C42_LIGHT_DEE0E4 };
 const size = fn(2);
 const result = size.fileFinishedImporting("modules/guild_sidebar/native/ChannelItem.tsx");
 

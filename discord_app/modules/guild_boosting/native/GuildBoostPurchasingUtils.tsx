@@ -165,14 +165,14 @@ let closure_12 = async function _launchGuildBoostFlowOrAlert(arg0) {
               let num3 = 0;
               const sum = interval.numPremiumGuild + num2;
               if (null != closure_1_6) {
-                const numPremiumGuildSubscriptions = closure_0(2174).getNumPremiumGuildSubscriptions(
+                const numPremiumGuildSubscriptions = closure_0(2175).getNumPremiumGuildSubscriptions(
                   closure_1_6.additionalPlans,
                 );
-                const obj = closure_0(2174);
+                const obj = closure_0(2175);
                 num3 =
                   numPremiumGuildSubscriptions +
-                  c1(2174).getNumIncludedPremiumGuildSubscriptionSlots(closure_1_6.planId);
-                const obj2 = c1(2174);
+                  c1(2175).getNumIncludedPremiumGuildSubscriptionSlots(closure_1_6.planId);
+                const obj2 = c1(2175);
               }
               tmp = sum > num3;
             }
@@ -204,7 +204,7 @@ const Constants = fn(1071);
   AnalyticsSections: closure_6,
   SubscriptionStatusTypes: metroImportDefault,
 } = Constants);
-const PremiumConstants = fn(1389);
+const PremiumConstants = fn(1390);
 ({
   NUM_FREE_GUILD_BOOSTS_WITH_PREMIUM: closure_8,
   PremiumTypes: closure_9,

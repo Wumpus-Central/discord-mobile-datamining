@@ -1,6 +1,6 @@
 // discord_app/modules/app_icons/native/AppIconConstants.tsx
 import util from "../../../intl/index.native.tsx";
-import _modDef4663 from "../../hexagon_campaign/HexagonCampaign.messages.js";
+import _modDef4664 from "../../hexagon_campaign/HexagonCampaign.messages.js";
 import AppIconTypes from "../AppIconTypes.tsx";
 import HexagonCampaignUtils from "../../hexagon_campaign/HexagonCampaignUtils.tsx";
 import _modDef9660 from "../../../../_runtime/metro/09660__.js";
@@ -47,7 +47,7 @@ function getLimitedAlternateIcons() {
       name: null,
     };
     const intl = util.intl;
-    obj2.name = intl.string(_modDef4663.JC4Pii);
+    obj2.name = intl.string(_modDef4664.JC4Pii);
     items1 = [obj2];
     const tmp2Result = HexagonCampaignUtils;
   }

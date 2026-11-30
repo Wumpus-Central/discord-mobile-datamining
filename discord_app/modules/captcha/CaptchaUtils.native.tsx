@@ -7,7 +7,7 @@ import ActionSheetStore from "../action_sheet/native/ActionSheetStore.tsx";
 const require = globalThis.__r;
 
 require = fn;
-const CAPTCHA_MODAL_KEY = fn(5817).CAPTCHA_MODAL_KEY;
+const CAPTCHA_MODAL_KEY = fn(5818).CAPTCHA_MODAL_KEY;
 const size = fn(2);
 const result = size.fileFinishedImporting("modules/captcha/CaptchaUtils.native.tsx");
 

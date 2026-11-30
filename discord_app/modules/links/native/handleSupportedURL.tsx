@@ -1,7 +1,7 @@
 // discord_app/modules/links/native/handleSupportedURL.tsx
 import DispatcherDefault from "../../../Dispatcher.tsx";
 import KeyboardManagerUtils from "../../../utils/native/KeyboardManagerUtils.tsx";
-import asyncRequireImpl from "../../../../_runtime/02120_asyncRequireImpl.js";
+import asyncRequireImpl from "../../../../_runtime/02121_asyncRequireImpl.js";
 import NavigationRouteUtils from "../../main_tabs_v2/helpers/NavigationRouteUtils.native.tsx";
 import ModalActionCreatorsDefault from "../../../actions/ModalActionCreators.tsx";
 import CollectiblesActionCreators from "../../collectibles/CollectiblesActionCreators.tsx";
@@ -37,7 +37,7 @@ import SelectedGuildStore from "../../../stores/SelectedGuildStore.tsx";
 
 require = fn;
 let closure_4 = ["code", "state"];
-fn(5847).addPostConnectionCallback;
+fn(5848).addPostConnectionCallback;
 let closure_9 = fn(9116).handleMobileWebCheckoutStatus;
 const Constants = fn(1071);
 ({
@@ -48,12 +48,12 @@ const Constants = fn(1071);
   PlatformTypes: closure_17,
   ME: closure_18,
 } = Constants);
-const StaticChannelRoute = fn(4899).StaticChannelRoute;
-const StreamTypes = fn(6814).StreamTypes;
-const NativePermissionTypes = fn(7872).NativePermissionTypes;
+const StaticChannelRoute = fn(4900).StaticChannelRoute;
+const StreamTypes = fn(6815).StreamTypes;
+const NativePermissionTypes = fn(7873).NativePermissionTypes;
 let closure_22 = fn(10114).OAUTH2_AUTHORIZE_MODAL_KEY;
-let closure_23 = fn(8214).FAMILY_CENTER_LINK_REQUEST_REGEX;
-let closure_24 = fn(5760).MobileWebRedirectCheckoutDeepLinkActions;
+let closure_23 = fn(8215).FAMILY_CENTER_LINK_REQUEST_REGEX;
+let closure_24 = fn(5761).MobileWebRedirectCheckoutDeepLinkActions;
 const SHARE_SCREEN_MODAL_KEY = fn(15263).SHARE_SCREEN_MODAL_KEY;
 const MobileUserSettings = fn(9556).MobileUserSettings;
 const size = fn(2);
@@ -256,14 +256,14 @@ export default function handleSupportedURL(payload) {
                 closure_128_0 = undefined;
                 closure_128_1 = undefined;
                 closure_128_2 = undefined;
-                tmp2(6130).popAll();
+                tmp2(6131).popAll();
                 const tmp42 = tmp3(11655);
                 const openSocialLayerStorefrontUnsupportedOnMobileAlert =
                   tmp42.openSocialLayerStorefrontUnsupportedOnMobileAlert;
                 closure_128_0 = openSocialLayerStorefrontUnsupportedOnMobileAlert;
                 closure_128_1 = tmp42.openSocialLayerStorefrontProductDetailsModal;
                 if (null != payload.skuId) {
-                  closure_128_2 = tmp3(6360).default;
+                  closure_128_2 = tmp3(6361).default;
                   ({ guildId, skuId } = payload);
                   c2 = 1;
                   dependencyMap = 1;
@@ -276,7 +276,7 @@ export default function handleSupportedURL(payload) {
                   const result = openSocialLayerStorefrontUnsupportedOnMobileAlert();
                   dependencyMap = 3;
                 }
-                const obj7 = tmp2(6130);
+                const obj7 = tmp2(6131);
               }
             } else if (arg0 === 1) {
               dependencyMap = 3;
@@ -288,7 +288,7 @@ export default function handleSupportedURL(payload) {
             } else if (null != closure_128_2.get(closure_129_0.skuId)) {
               if (!closure_128_2.didFetchingSkuFail(closure_129_0.skuId)) {
                 const obj = { skuId: closure_129_0.skuId, analyticsLocations: null };
-                items = [tmp2(6380).URI_SCHEME];
+                items = [tmp2(6381).URI_SCHEME];
                 obj.analyticsLocations = items;
                 closure_128_1(obj);
               }
@@ -759,15 +759,15 @@ export default function handleSupportedURL(payload) {
                         if (null != tmp19) {
                           obj7.openid_params = tmp19;
                         }
-                        closure_1(6130).popAll();
-                        const obj5 = closure_1(6130);
+                        closure_1(6131).popAll();
+                        const obj5 = closure_1(6131);
                         tmp10 = tmp50;
                         const obj10 = { screen: constants.CONNECTIONS };
-                        dependencyMap(8109).openUserSettings(obj10);
-                        const obj6 = dependencyMap(8109);
+                        dependencyMap(8110).openUserSettings(obj10);
+                        const obj6 = dependencyMap(8110);
                         c7 = 1;
                         c8 = 1;
-                        const obj11 = { value: closure_1(7532).callback(payload.provider, obj7), done: false };
+                        const obj11 = { value: closure_1(7533).callback(payload.provider, obj7), done: false };
                         return obj11;
                       } else {
                         c8 = 3;
@@ -783,12 +783,12 @@ export default function handleSupportedURL(payload) {
                     if (body != null) {
                       redirect = body.redirect;
                     }
-                    closure_133_1 = closure_1(1380).toURLSafe(redirect);
+                    closure_133_1 = closure_1(1381).toURLSafe(redirect);
                     if (null != closure_133_1) {
-                      closure_1(5722).openURL(closure_133_1.toString());
-                      const obj13 = closure_1(5722);
+                      closure_1(5723).openURL(closure_133_1.toString());
+                      const obj13 = closure_1(5723);
                     }
-                    const obj12 = closure_1(1380);
+                    const obj12 = closure_1(1381);
                   }
                   c8 = 3;
                   const obj = { value, done: true };

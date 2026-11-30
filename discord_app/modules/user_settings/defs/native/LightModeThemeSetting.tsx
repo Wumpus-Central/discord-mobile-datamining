@@ -5,7 +5,7 @@ import useSyncedModeThemeName from "useSyncedModeThemeName.tsx";
 import ThemeStore from "../../ThemeStore.tsx";
 
 require = fn;
-const SystemTheme = fn(1194).SystemTheme;
+const SystemTheme = fn(1195).SystemTheme;
 const SettingBuilders = fn(11972);
 const route = SettingBuilders.createRoute({
   useTitle() {

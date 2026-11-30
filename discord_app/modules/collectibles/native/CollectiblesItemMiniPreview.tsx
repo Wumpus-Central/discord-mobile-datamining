@@ -11,15 +11,15 @@ import noop from "../../../../_runtime/metro/00019__.js";
 
 require = fn;
 const View = fn(17).View;
-const isAvatarDecorationRecord = fn(6316).isAvatarDecorationRecord;
-const isNameplateRecord = fn(2111).isNameplateRecord;
-const isProfileEffectRecord = fn(6317).isProfileEffectRecord;
-const isProfileFrameRecord = fn(6318).isProfileFrameRecord;
+const isAvatarDecorationRecord = fn(6317).isAvatarDecorationRecord;
+const isNameplateRecord = fn(2112).isNameplateRecord;
+const isProfileEffectRecord = fn(6318).isProfileEffectRecord;
+const isProfileFrameRecord = fn(6319).isProfileFrameRecord;
 let closure_8 = fn(9507).PROFILE_FRAME_ASPECT_RATIO;
 const jsxProd = fn(21);
 ({ jsx: closure_9, jsxs: closure_10 } = jsxProd);
 const PX_8 = nativeDefault.space.PX_8;
-const createStyles = fn(5043);
+const createStyles = fn(5044);
 const obj = {
   tile: { overflow: "hidden", alignItems: "center", justifyContent: "center" },
   framePreview: {

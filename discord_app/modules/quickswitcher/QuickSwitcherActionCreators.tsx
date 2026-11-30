@@ -396,8 +396,8 @@ let closure_28 = async function _openInviteFromQuickSwitcher(arg0) {
     }
   }
 };
-const InAppNavigationType = fn(6870).InAppNavigationType;
-const ChannelRecordBase = fn(4896).ChannelRecordBase;
+const InAppNavigationType = fn(6871).InAppNavigationType;
+const ChannelRecordBase = fn(4897).ChannelRecordBase;
 const Constants = fn(1071);
 ({
   Layers,
@@ -408,7 +408,7 @@ const Constants = fn(1071);
   AnalyticsPages: closure_17,
   Routes: closure_18,
 } = Constants);
-const isStaticChannelRoute = fn(4899).isStaticChannelRoute;
+const isStaticChannelRoute = fn(4900).isStaticChannelRoute;
 const CollectibleShopTab = fn(1073).CollectibleShopTab;
 let obj = {};
 obj[fn(8948).AutocompleterQuerySymbols.USER] = fn(8948).AutocompleterResultTypes.USER;
@@ -546,7 +546,7 @@ export function switchToResultInNewTab(type) {
                         obj5.recipientIds = items;
                         dependencyMap = 1;
                         c3 = 1;
-                        const obj6 = { value: tmp2(7847).openPrivateChannel(obj5), done: false };
+                        const obj6 = { value: tmp2(7848).openPrivateChannel(obj5), done: false };
                         return obj6;
                       }
                     } else if (arg0 === 1) {
@@ -601,7 +601,7 @@ export function switchToResultInNewTab(type) {
                         obj5.recipientIds = items;
                         dependencyMap = 1;
                         c3 = 1;
-                        const obj6 = { value: tmp2(7847).openPrivateChannel(obj5), done: false };
+                        const obj6 = { value: tmp2(7848).openPrivateChannel(obj5), done: false };
                         return obj6;
                       }
                     } else if (arg0 === 1) {

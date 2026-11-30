@@ -1,13 +1,13 @@
 // discord_app/modules/checkpoint/native/components/CheckpointProfileEntrypoint.tsx
 import jsxProd from "../../../../../_runtime/react/00021_jsxProd.js";
-import asyncRequireImpl from "../../../../../_runtime/02120_asyncRequireImpl.js";
+import asyncRequireImpl from "../../../../../_runtime/02121_asyncRequireImpl.js";
 import ActionSheetActionCreatorsDefault from "../../../action_sheet/native/ActionSheetActionCreators.tsx";
 import openCheckpoint from "../../openCheckpoint.native.tsx";
 import size from "../../../../../_runtime/metro/00002__.js";
 
 function CheckpointProfileEntrypointRow(source) {
   source = source.source;
-  const checkpointQAMode = source(6769).useCheckpointQAMode("CheckpointProfileEntrypoint");
+  const checkpointQAMode = source(6770).useCheckpointQAMode("CheckpointProfileEntrypoint");
   const obj2 = {
     label: null,
     subLabel: null,
@@ -19,11 +19,11 @@ function CheckpointProfileEntrypointRow(source) {
     end: true,
   };
   const intl = source(1112).intl;
-  obj2.label = intl.string(checkpointQAMode(3495)["8hclXY"]);
+  obj2.label = intl.string(checkpointQAMode(3496)["8hclXY"]);
   const intl2 = source(1112).intl;
-  obj2.subLabel = intl2.string(checkpointQAMode(3495).BFc4lY);
-  const obj = source(6769);
-  obj2.icon = jsx(source(6144).TableRow.Icon, { IconComponent: source(14126).ExperimentalCheckpointIcon });
+  obj2.subLabel = intl2.string(checkpointQAMode(3496).BFc4lY);
+  const obj = source(6770);
+  obj2.icon = jsx(source(6145).TableRow.Icon, { IconComponent: source(14126).ExperimentalCheckpointIcon });
   obj2.onPress = function onPress() {
     return openCheckpoint.openCheckpoint(source);
   };
@@ -38,7 +38,7 @@ function CheckpointProfileEntrypointRow(source) {
     };
   }
   obj2.onLongPress = fn;
-  return jsx(source(6144).TableRow, {
+  return jsx(source(6145).TableRow, {
     label: null,
     subLabel: null,
     icon: null,

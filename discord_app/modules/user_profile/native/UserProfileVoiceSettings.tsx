@@ -281,8 +281,8 @@ function CurrentUserVoiceSettings(channel) {
   ({ user, style } = channel);
   const tmp = closure_15();
   let tmp9Result = dependencyMap;
-  const trackUserProfileAction = channel(6381).useUserProfileAnalyticsContext().trackUserProfileAction;
-  const obj = channel(6381);
+  const trackUserProfileAction = channel(6382).useUserProfileAnalyticsContext().trackUserProfileAction;
+  const obj = channel(6382);
   items = [MediaEngineStore];
   const stateFromStores = channel(504).useStateFromStores(items, () => selfMute.isSelfMute());
   const obj2 = channel(504);
@@ -315,7 +315,7 @@ function CurrentUserVoiceSettings(channel) {
     }
     const obj5 = { label: stringResult, icon: null, onPress: null };
     if (stateFromStores) {
-      let MicrophoneIcon = tmp2(8658).MicrophoneSlashIcon;
+      let MicrophoneIcon = tmp2(8659).MicrophoneSlashIcon;
     } else {
       MicrophoneIcon = tmp2(10506).MicrophoneIcon;
     }
@@ -325,11 +325,11 @@ function CurrentUserVoiceSettings(channel) {
       trackUserProfileAction({ action: "MUTE" });
       AudioActionCreatorsDefault.toggleSelfMute();
     };
-    obj6.children = closure_13(tmp2(7556).UserProfileFormRow, obj5, "mute");
-    tmp9Result = closure_13(tmp2(7556).UserProfileCardRows, obj6);
+    obj6.children = closure_13(tmp2(7557).UserProfileFormRow, obj5, "mute");
+    tmp9Result = closure_13(tmp2(7557).UserProfileCardRows, obj6);
     obj4.children = tmp9Result;
-    closure_13(trackUserProfileAction(7556), obj4);
-    const tmp6Result = trackUserProfileAction(7556);
+    closure_13(trackUserProfileAction(7557), obj4);
+    const tmp6Result = trackUserProfileAction(7557);
   }
   return tmp8;
 }
@@ -337,10 +337,10 @@ const View = fn(17).View;
 const Constants = fn(1071);
 ({ AnalyticEvents: closure_9, VideoToggleState: closure_10 } = Constants);
 const Permissions = fn(1082).Permissions;
-const maxValue = fn(5855).MAX_EMBEDDED_VOLUME_PERCEPTUAL;
+const maxValue = fn(5856).MAX_EMBEDDED_VOLUME_PERCEPTUAL;
 const jsxProd = fn(21);
 ({ jsx: map1, jsxs: closure_14 } = jsxProd);
-const createStyles = fn(5043);
+const createStyles = fn(5044);
 let closure_15 = createStyles.createStyles({
   card: { paddingBottom: 0 },
   cardTitle: { marginBottom: 0 },

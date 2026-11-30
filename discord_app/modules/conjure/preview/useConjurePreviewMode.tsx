@@ -8,10 +8,10 @@ import noop from "../../../../_runtime/metro/00019__.js";
 import AuthenticationStore from "../../../stores/AuthenticationStore.tsx";
 
 require = fn;
-const isLaunched = fn(6937).isLaunched;
+const isLaunched = fn(6938).isLaunched;
 let closure_7 = [];
 let closure_8 = [];
-let items = [fn(5687).EmbeddedSurfaceType.APP_CHANNEL];
+let items = [fn(5688).EmbeddedSurfaceType.APP_CHANNEL];
 const size = fn(2);
 let result = size.fileFinishedImporting("modules/conjure/preview/useConjurePreviewMode.tsx");
 

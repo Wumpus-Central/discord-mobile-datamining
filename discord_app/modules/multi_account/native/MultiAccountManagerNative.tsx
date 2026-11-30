@@ -20,7 +20,7 @@ let obj = Object.create(
     obj.cancelled = false;
     obj.push = function push() {
       obj = ModalActionCreatorsDefault;
-      obj.pushLazy(obj(2120)(19811, dependencyMap.paths), {}, c7);
+      obj.pushLazy(obj(2121)(19811, dependencyMap.paths), {}, c7);
       if (obj.cancelled) {
         ModalActionCreatorsDefault.popWithKey(c7);
         const tmpResult = ModalActionCreatorsDefault;
@@ -28,7 +28,7 @@ let obj = Object.create(
     };
     obj.enqueue = function enqueue() {
       obj.cancelled = false;
-      obj = obj(5220);
+      obj = obj(5221);
       const rootNavigationRef = obj.getRootNavigationRef();
       if (null != rootNavigationRef) {
         if (rootNavigationRef.isReady()) {
@@ -54,7 +54,7 @@ let obj = Object.create(
 obj.cancelled = false;
 obj.push = function push() {
   obj = ModalActionCreatorsDefault;
-  obj.pushLazy(obj(2120)(19811, dependencyMap.paths), {}, c7);
+  obj.pushLazy(obj(2121)(19811, dependencyMap.paths), {}, c7);
   if (obj.cancelled) {
     ModalActionCreatorsDefault.popWithKey(c7);
     const tmpResult = ModalActionCreatorsDefault;
@@ -62,7 +62,7 @@ obj.push = function push() {
 };
 obj.enqueue = function enqueue() {
   obj.cancelled = false;
-  obj = obj(5220);
+  obj = obj(5221);
   const rootNavigationRef = obj.getRootNavigationRef();
   if (null != rootNavigationRef) {
     if (rootNavigationRef.isReady()) {
@@ -104,13 +104,13 @@ prototype["onSwitchSuccess"] = function onSwitchSuccess(currentUser, navigateHom
   if (navigateHome) {
     const self = this;
     if (!this.transitionToLastChannel(currentUser.id)) {
-      user(8601).transitionToGuild(closure_5);
-      obj = user(8601);
+      user(8602).transitionToGuild(closure_5);
+      obj = user(8602);
     }
-    const MobileHomeDrawerExperiment = user(5225).MobileHomeDrawerExperiment;
+    const MobileHomeDrawerExperiment = user(5226).MobileHomeDrawerExperiment;
     if (MobileHomeDrawerExperiment.getConfig({ location: "multi-account" }).enableHome) {
-      tmp5(5219).setHomeDrawerState(false);
-      const tmp5Result = tmp5(5219);
+      tmp5(5220).setHomeDrawerState(false);
+      const tmp5Result = tmp5(5220);
     }
     tmp5 = user;
   }

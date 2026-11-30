@@ -1,6 +1,6 @@
 // discord_app/modules/user_settings/defs/native/ParentalControlsMessageRequests.tsx
 import util from "../../../../intl/index.native.tsx";
-import _modDef2847 from "../../../parent_tools/FamilyCenter.messages.js";
+import _modDef2848 from "../../../parent_tools/FamilyCenter.messages.js";
 import AgeVerificationAnalyticsUtils from "../../../age_assurance/AgeVerificationAnalyticsUtils.tsx";
 import AgeVerificationActionCreatorsDefault from "../../../age_assurance/AgeVerificationActionCreators.native.tsx";
 import useSelectedTeen from "../../../parent_tools/hooks/useSelectedTeen.tsx";
@@ -19,7 +19,7 @@ const toggle = SettingBuilders.createToggle({
   },
   useDescription() {
     const intl = util.intl;
-    return intl.string(_modDef2847["7aYkh1"]);
+    return intl.string(_modDef2848["7aYkh1"]);
   },
   parent: fn(9556).MobileUserSettings.FAMILY_CENTER_PARENTAL_CONTROLS_SETTINGS,
   useValue() {

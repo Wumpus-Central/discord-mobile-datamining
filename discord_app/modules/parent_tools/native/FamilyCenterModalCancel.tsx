@@ -10,13 +10,13 @@ function FamilyCenterModalCancelScreen(otherUser) {
   let cancelLinkRequest;
   const tmp = closure_7();
   const callback = noop.useCallback(() => {
-    cancelLinkRequest(6130).pop();
+    cancelLinkRequest(6131).pop();
   }, []);
   const callback1 = noop.useCallback(() => {
     const intl = otherUser(1112).intl;
-    otherUser(5724).presentFailedToast(intl.string(otherUser(1112).t.R0RpRX));
+    otherUser(5725).presentFailedToast(intl.string(otherUser(1112).t.R0RpRX));
   }, []);
-  const tmp2 = cancelLinkRequest(8217)();
+  const tmp2 = cancelLinkRequest(8218)();
   const familyCenterActions = otherUser(12600).useFamilyCenterActions({ onSuccess: callback, onError: callback1 });
   cancelLinkRequest = familyCenterActions.cancelLinkRequest;
   const isCancelLoading = familyCenterActions.isCancelLoading;
@@ -30,16 +30,16 @@ function FamilyCenterModalCancelScreen(otherUser) {
   const obj4 = { style: tmp.header, children: null };
   const obj5 = { otherUser, iconSrc: null };
   const obj = otherUser(12600);
-  obj5.iconSrc = cancelLinkRequest(7752);
+  obj5.iconSrc = cancelLinkRequest(7753);
   const items1 = [closure_5(cancelLinkRequest(16440), obj5), ,];
   const obj6 = { style: tmp.headerText, variant: "body-lg/semibold", children: null };
   let intl = otherUser(1112).intl;
-  obj6.children = intl.string(cancelLinkRequest(2847).HynllX);
-  items1[1] = closure_5(otherUser(5634).Text, obj6);
+  obj6.children = intl.string(cancelLinkRequest(2848).HynllX);
+  items1[1] = closure_5(otherUser(5635).Text, obj6);
   items1[2] = closure_5(cancelLinkRequest(16407), { user: otherUser });
   obj4.children = items1;
   obj3.children = closure_6(View, obj4);
-  const items2 = [closure_5(otherUser(7890).ModalContent, obj3)];
+  const items2 = [closure_5(otherUser(7891).ModalContent, obj3)];
   const obj7 = { children: null };
   const obj8 = { children: null };
   const obj9 = {
@@ -50,24 +50,24 @@ function FamilyCenterModalCancelScreen(otherUser) {
     onPress: null,
   };
   const intl2 = otherUser(1112).intl;
-  obj9.text = intl2.string(cancelLinkRequest(2847).mK40bk);
+  obj9.text = intl2.string(cancelLinkRequest(2848).mK40bk);
   obj9.onPress = callback2;
-  const items3 = [closure_5(otherUser(5641).Button, obj9)];
+  const items3 = [closure_5(otherUser(5642).Button, obj9)];
   const obj10 = { variant: "tertiary", text: null, onPress: null };
   const intl3 = otherUser(1112).intl;
-  obj10.text = intl3.string(cancelLinkRequest(2847).czincX);
-  obj10.onPress = cancelLinkRequest(6130).pop;
-  items3[1] = closure_5(otherUser(5641).Button, obj10);
+  obj10.text = intl3.string(cancelLinkRequest(2848).czincX);
+  obj10.onPress = cancelLinkRequest(6131).pop;
+  items3[1] = closure_5(otherUser(5642).Button, obj10);
   obj8.children = items3;
-  obj7.children = closure_6(otherUser(6863).ButtonGroup, obj8);
+  obj7.children = closure_6(otherUser(6864).ButtonGroup, obj8);
   items2[1] = closure_5(otherUser(11625).ModalFooter, obj7);
   obj2.children = items2;
-  return closure_6(otherUser(7888).ModalScreen, obj2);
+  return closure_6(otherUser(7889).ModalScreen, obj2);
 }
 const View = fn(17).View;
 const jsxProd = fn(21);
 ({ jsx: hasOwnProperty, jsxs: closure_6 } = jsxProd);
-const createStyles = fn(5043);
+const createStyles = fn(5044);
 let obj2 = {
   header: { display: "flex", alignItems: "center", justifyContent: "center", marginBottom: nativeDefault.space.PX_16 },
   headerText: null,

@@ -1,6 +1,6 @@
 // discord_app/components_native/common/SequencedLottieAnimationView.tsx
 import AssetJsonUtils from "../../modules/asset_json/native/AssetJsonUtils.tsx";
-import _modDef5629 from "../../../_runtime/metro/05629__.js";
+import _modDef5630 from "../../../_runtime/metro/05630__.js";
 import _objectWithoutProperties from "../../../_runtime/metro/00109__objectWithoutProperties.js";
 import noop from "../../../_runtime/metro/00019__.js";
 
@@ -30,7 +30,18 @@ class SequencedLottieAnimationView extends PureComponent {
 }
 const prototype = SequencedLottieAnimationView.prototype;
 prototype["componentDidMount"] = function componentDidMount() {
-  this.playScene(this.props.nextScene);
+  const self = this;
+  const props = this.props;
+  this.playScene(props.nextScene);
+  this.stopWaiting = AssetJsonUtils.waitForLottieJson(props.source, () =>
+    self.forceUpdate(() => self.playScene(self.currentScene)),
+  );
+};
+prototype["componentWillUnmount"] = function componentWillUnmount() {
+  const stopWaiting = this.stopWaiting;
+  if (stopWaiting != null) {
+    stopWaiting();
+  }
 };
 prototype["componentDidUpdate"] = function componentDidUpdate() {
   const self = this;
@@ -76,7 +87,7 @@ prototype["render"] = function render() {
     obj7.style = items1;
     const merged = Object.assign(tmp);
     ({ handleSetRef: obj4.ref, handleComplete: obj4.onAnimationFinish } = this);
-    obj3.children = jsx(_modDef5629, { source: lottieJson, style: null });
+    obj3.children = jsx(_modDef5630, { source: lottieJson, style: null });
     return <View style={null}>{null}</View>;
   }
 };

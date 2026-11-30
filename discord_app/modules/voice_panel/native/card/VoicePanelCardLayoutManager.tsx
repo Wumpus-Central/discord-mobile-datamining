@@ -29,7 +29,7 @@ const VoicePanelCardItemType = VoicePanelConstants.VoicePanelCardItemType;
 } = VoicePanelConstants);
 const VoicePanelCardConstants = fn(11795);
 ({ EDGE_GUTTER: closure_12, CALL_TILE_GUTTER: map1 } = VoicePanelCardConstants);
-const ParticipantTypes = fn(5693).ParticipantTypes;
+const ParticipantTypes = fn(5694).ParticipantTypes;
 let closure_15 = {
   id: "invalid",
   type: VoicePanelCardItemType.PARTICIPANT,
@@ -852,7 +852,7 @@ export function useCardLayoutCoordsSubscription(id, layoutManager) {
     cardCoords = closure_15;
   }
   const merged = Object.assign(cardCoords);
-  sharedValue = require("../../../../../_runtime/metro/01654__.js").useSharedValue({});
+  sharedValue = require("../../../../../_runtime/metro/01655__.js").useSharedValue({});
   items = [id, layoutManager, sharedValue];
   const layoutEffect = noop.useLayoutEffect(() => {
     let cardCoords = layoutManager.getCardCoords(closure_0);
@@ -871,7 +871,7 @@ export function useCardLayoutCoordsSubscription(id, layoutManager) {
 export function useTargetDimensionsSubscription(participantId, layoutManager) {
   _require = participantId;
   const merged = Object.assign(layoutManager.getTargetDimensions(participantId));
-  sharedValue = require("../../../../../_runtime/metro/01654__.js").useSharedValue({});
+  sharedValue = require("../../../../../_runtime/metro/01655__.js").useSharedValue({});
   items = [participantId, layoutManager, sharedValue];
   const layoutEffect = noop.useLayoutEffect(() => {
     let targetDimensions = layoutManager.getTargetDimensions(closure_0);

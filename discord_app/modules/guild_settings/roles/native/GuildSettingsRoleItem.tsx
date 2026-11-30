@@ -13,7 +13,7 @@ const DEFAULT_ROLE_COLOR_HEX = fn(1071).DEFAULT_ROLE_COLOR_HEX;
 const jsxProd = fn(21);
 ({ jsx: metroImportDefault, jsxs: closure_8 } = jsxProd);
 let c9 = "body-md/semibold";
-const createStyles = fn(5043);
+const createStyles = fn(5044);
 let obj = {
   row: { flexDirection: "row", gap: 4, alignItems: "center" },
   everyone: {
@@ -28,7 +28,7 @@ let obj = {
   gradient: null,
   image: null,
 };
-let prop = fn(5634).TextStyleSheet["body-md/semibold"];
+let prop = fn(5635).TextStyleSheet["body-md/semibold"];
 let num;
 if (prop != null) {
   num = prop.lineHeight;

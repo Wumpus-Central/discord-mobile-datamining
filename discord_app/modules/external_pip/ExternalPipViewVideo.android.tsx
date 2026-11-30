@@ -42,10 +42,10 @@ function ExternalPipViewVideoUser(userId) {
     return guild_id;
   });
   const obj3 = userId(504);
-  const avatarDecoration = userId(6944).useAvatarDecoration(stateFromStores, stateFromStores1);
+  const avatarDecoration = userId(6945).useAvatarDecoration(stateFromStores, stateFromStores1);
   const obj2 = { userId, guildId: stateFromStores1, avatarURI: null, location: "ExternalPipViewVideo-native" };
   let avatarURL;
-  const obj4 = userId(6944);
+  const obj4 = userId(6945);
   const tmp6 = channelId;
   if (stateFromStores != null) {
     avatarURL = stateFromStores.getAvatarURL(stateFromStores1, 80, false);
@@ -64,7 +64,7 @@ function ExternalPipViewVideoUser(userId) {
   let tmp12 = null;
   if (null != gradientStops) {
     const obj6 = { colors: gradientStops, start, end, style: StyleSheet.absoluteFill, pointerEvents: "none" };
-    tmp12 = closure_11(tmp6(5598), obj6);
+    tmp12 = closure_11(tmp6(5599), obj6);
   }
   const items3 = [tmp12];
   let tmp17 = null;
@@ -73,10 +73,10 @@ function ExternalPipViewVideoUser(userId) {
       user: stateFromStores,
       avatarDecoration,
       guildId: stateFromStores1,
-      size: tmp2(1186).AvatarSizes.XXLARGE,
+      size: tmp2(1187).AvatarSizes.XXLARGE,
       speaking: userId.speaking,
     };
-    tmp17 = closure_11(tmp2(1186).Avatar, obj7);
+    tmp17 = closure_11(tmp2(1187).Avatar, obj7);
   }
   items3[1] = tmp17;
   obj5.children = items3;
@@ -87,7 +87,7 @@ function ExternalPipViewVideoStream(streamId) {
   first = 300;
   _slicedToArray = undefined;
   noop = undefined;
-  const surfaceDirectRendererExperiment = streamId(5968).useSurfaceDirectRendererExperiment(streamId.userId, {
+  const surfaceDirectRendererExperiment = streamId(5969).useSurfaceDirectRendererExperiment(streamId.userId, {
     location: "ExternalPipViewVideoStream",
   });
   [first, _slicedToArray] = noop.useState(undefined);
@@ -127,8 +127,8 @@ function ExternalPipViewVideoStream(streamId) {
     items[1] = { opacity: num };
     return items;
   }, items3);
-  let obj = streamId(5968);
-  const token = streamId(5607).useToken(first(575).colors.TEXT_FEEDBACK_INFO);
+  let obj = streamId(5969);
+  const token = streamId(5608).useToken(first(575).colors.TEXT_FEEDBACK_INFO);
   value = closure_8.get();
   _slicedToArray = value;
   const items4 = [streamId, value];
@@ -166,7 +166,7 @@ get_ActivityIndicator = fn(17);
 ({ View: metroImportDefault, PixelRatio: closure_8 } = get_ActivityIndicator);
 const jsxProd = fn(21);
 ({ jsx: closure_11, jsxs: closure_12, Fragment: map1 } = jsxProd);
-const createStyles = fn(5043);
+const createStyles = fn(5044);
 let obj = {
   container: null,
   video: null,

@@ -1,6 +1,6 @@
 // discord_app/modules/guild_role_subscriptions/edit_state/GuildRoleSubscriptionListingEditStateUtils.tsx
 import utils_ColorUtils from "../../../../discord_common/js/shared/utils/ColorUtils.tsx";
-import v1 from "../../../../_runtime/01269_v1.js";
+import v1 from "../../../../_runtime/01270_v1.js";
 import RolePermissionUtils from "../RolePermissionUtils.tsx";
 import StoreUtils from "../../../utils/StoreUtils.tsx";
 import GuildRoleSubscriptionsHooks from "../GuildRoleSubscriptionsHooks.tsx";
@@ -419,7 +419,7 @@ const GuildRoleSubscriptionEditStore = fn(16852);
 let closure_11 = fn(16831).GuildRoleSubscriptionBenefitTypes;
 const Constants = fn(1071);
 ({ CurrencyCodes: closure_12, DEFAULT_ROLE_COLOR: map1 } = Constants);
-const SubscriptionIntervalTypes = fn(1389).SubscriptionIntervalTypes;
+const SubscriptionIntervalTypes = fn(1390).SubscriptionIntervalTypes;
 let closure_15 = [];
 let closure_16 = [];
 let set = new Set();
@@ -504,7 +504,7 @@ export function useName(listingId) {
   const stateFromStores = require("initialize").useStateFromStores(items, () =>
     GuildRoleSubscriptionsStore.getSubscriptionListing(closure_0),
   );
-  const tmp2 = name(5622)(() => first);
+  const tmp2 = name(5623)(() => first);
   const items1 = [stateFromStores, tmp2];
   let memo = noop.useMemo(() => closure_3(c2), items1);
   _require = listingId;
@@ -560,7 +560,7 @@ export function usePriceTier(editStateId) {
   const stateFromStores = require("initialize").useStateFromStores(items, () =>
     GuildRoleSubscriptionsStore.getSubscriptionListing(closure_0),
   );
-  const tmp2 = priceTier(5622)(() => first);
+  const tmp2 = priceTier(5623)(() => first);
   const items1 = [stateFromStores, tmp2];
   let memo = noop.useMemo(() => closure_3(c2), items1);
   _require = editStateId;
@@ -616,7 +616,7 @@ export function useDescription(editStateId) {
   const stateFromStores = require("initialize").useStateFromStores(items, () =>
     GuildRoleSubscriptionsStore.getSubscriptionListing(closure_0),
   );
-  const tmp2 = description(5622)(() => first);
+  const tmp2 = description(5623)(() => first);
   const items1 = [stateFromStores, tmp2];
   let memo = noop.useMemo(() => closure_3(c2), items1);
   _require = editStateId;
@@ -673,7 +673,7 @@ export function useImage(editStateId, arg1) {
     GuildRoleSubscriptionsStore.getSubscriptionListing(closure_0),
   );
   closure_129_2 = stateFromStores;
-  const tmp2 = image(5622)(() => first);
+  const tmp2 = image(5623)(() => first);
   closure_129_3 = tmp2;
   const items1 = [stateFromStores, tmp2];
   let memo = noop.useMemo(() => closure_3(c2), items1);
@@ -716,7 +716,7 @@ export function useImage(editStateId, arg1) {
 }
 export function useApplicationId(listingId) {
   _require = listingId;
-  const f111724 = (application_id) => {
+  const f111736 = (application_id) => {
     application_id = undefined;
     if (application_id != null) {
       application_id = application_id.application_id;
@@ -727,7 +727,7 @@ export function useApplicationId(listingId) {
   const stateFromStores = require("initialize").useStateFromStores(items, () =>
     GuildRoleSubscriptionsStore.getSubscriptionListing(closure_0),
   );
-  const tmp2 = f111724(5622)(() => first);
+  const tmp2 = f111736(5623)(() => first);
   dependencyMap = tmp2;
   const items1 = [stateFromStores, tmp2];
   return noop.useMemo(() => closure_3(c2), items1);
@@ -947,7 +947,7 @@ export function useChannelBenefits(listingId) {
   const stateFromStores = require("initialize").useStateFromStores(items, () =>
     GuildRoleSubscriptionsStore.getSubscriptionListing(closure_0),
   );
-  const tmp2 = channelBenefits(5622)(() => first);
+  const tmp2 = channelBenefits(5623)(() => first);
   const items1 = [stateFromStores, tmp2];
   let memo = noop.useMemo(() => closure_3(c2), items1);
   _require = listingId;
@@ -1002,7 +1002,7 @@ export function useIntangibleBenefits(listingId) {
   const stateFromStores = require("initialize").useStateFromStores(items, () =>
     GuildRoleSubscriptionsStore.getSubscriptionListing(closure_0),
   );
-  const tmp2 = intangibleBenefits(5622)(() => first);
+  const tmp2 = intangibleBenefits(5623)(() => first);
   const items1 = [stateFromStores, tmp2];
   let memo = noop.useMemo(() => closure_3(c2), items1);
   _require = listingId;
@@ -1231,7 +1231,7 @@ export function useSubscriptionPlan(listingId) {
     GuildRoleSubscriptionsStore.getSubscriptionListing(closure_0),
   );
   closure_129_2 = stateFromStores;
-  let tmp2 = first(5622)(() => first);
+  let tmp2 = first(5623)(() => first);
   closure_129_3 = tmp2;
   const items1 = [stateFromStores, tmp2];
   const memo = noop.useMemo(() => closure_3(c2), items1);
@@ -1444,8 +1444,8 @@ export function useCreateOrUpdateListingFromEditState() {
                   }
                   if (!obj2.isEmpty(obj)) {
                     const obj4 = { guildId, groupListingId, listingId: editStateId, data: obj };
-                    subscriptionListing = closure_1_2(7612).updateSubscriptionListing(obj4);
-                    const obj3 = closure_1_2(7612);
+                    subscriptionListing = closure_1_2(7613).updateSubscriptionListing(obj4);
+                    const obj3 = closure_1_2(7613);
                   }
                   return subscriptionListing;
                 })(obj5),
@@ -1530,7 +1530,7 @@ export function useCreateOrUpdateListingFromEditState() {
               (function moveEditState(arg0, id) {
                 closure_0 = arg0;
                 closure_1 = id;
-                closure_0(1263).batchUpdates(() => {
+                closure_0(1264).batchUpdates(() => {
                   closure_2_10.setState((listings) => {
                     const obj = { listings: null };
                     const obj2 = {};
@@ -1645,7 +1645,7 @@ export function useEditStateIds(groupListingId, guildId, arg2) {
   const items2 = [guildId, tmp3, tmp4];
   obj3.addNewEditStateFromTemplate = noop.useCallback((listings) => {
     guildId = listings;
-    const v4Result = guildId(1269).v4();
+    const v4Result = guildId(1270).v4();
     subscriptionListingsForGroup = v4Result;
     dependencyMap(guildId, (arg0) => {
       items = arg0;

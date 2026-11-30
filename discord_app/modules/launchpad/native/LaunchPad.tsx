@@ -77,17 +77,17 @@ function createAndAppendChannel(item10022, set, items) {
   }
 }
 const View = fn(17).View;
-let NavigationHistoryStore = fn(6964);
+let NavigationHistoryStore = fn(6965);
 ({ CHANNEL_PREFIX: closure_8, getIdFromHistoryItem: closure_9, GUILD_PREFIX: closure_10 } = NavigationHistoryStore);
 let NavigationHistoryStore = NavigationHistoryStore_mod;
-const ChannelRecord = fn(4896);
+const ChannelRecord = fn(4897);
 ({ isGuildSelectableChannelType: map1, isGuildVocalChannelType: closure_14 } = ChannelRecord);
 const Constants = fn(1071);
 ({ AnalyticEvents: closure_25, GuildFeatures: closure_26 } = Constants);
 const jsxProd = fn(21);
 ({ jsx: closure_27, jsxs: closure_28 } = jsxProd);
 const md = nativeDefault.radii.md;
-const createStyles = fn(5043);
+const createStyles = fn(5044);
 let obj = {
   wrapper: {
     flexGrow: 0,
@@ -183,7 +183,7 @@ let closure_35 = noop.memo(function LaunchPadHeader(tab) {
   const stateFromStores = require("initialize").useStateFromStores(items, () => isDeveloper.isDeveloper);
   noop = noop.useRef(false);
   let obj = require("initialize");
-  const sharedValue = require("../../../../_runtime/metro/01654__.js").useSharedValue(false);
+  const sharedValue = require("../../../../_runtime/metro/01655__.js").useSharedValue(false);
   const ref2 = noop.useRef(tab);
   const effect = noop.useEffect(() => {
     closure_6.current = current;
@@ -226,7 +226,7 @@ let closure_35 = noop.memo(function LaunchPadHeader(tab) {
       const result1 = sharedValue.set(false);
     }
   }, items1);
-  const obj2 = require("../../../../_runtime/metro/01654__.js");
+  const obj2 = require("../../../../_runtime/metro/01655__.js");
   const items2 = [ref2];
   const stateFromStores1 = require("initialize").useStateFromStores(items2, () => ref2.isOpen());
   const items3 = [stateFromStores1, callback];
@@ -256,7 +256,7 @@ let closure_35 = noop.memo(function LaunchPadHeader(tab) {
   LaunchPadTsx1.__closure = items6;
   LaunchPadTsx1.__workletHash = 5288317841417;
   LaunchPadTsx1.__initData = tmp11;
-  const items7 = [closure_34, sharedValue, require("../../../../_runtime/metro/01707__.js").scheduleOnRN, callback];
+  const items7 = [closure_34, sharedValue, require("../../../../_runtime/metro/01708__.js").scheduleOnRN, callback];
   _require = undefined;
   c1 = undefined;
   dependencyMap = undefined;
@@ -292,7 +292,7 @@ let closure_35 = noop.memo(function LaunchPadHeader(tab) {
   LaunchPadTsx2.__closure = items8;
   LaunchPadTsx2.__workletHash = 4752313458637;
   LaunchPadTsx2.__initData = tmp13;
-  const animatedReaction = require("../../../../_runtime/metro/01654__.js").useAnimatedReaction(
+  const animatedReaction = require("../../../../_runtime/metro/01655__.js").useAnimatedReaction(
     LaunchPadTsx1,
     LaunchPadTsx2,
   );
@@ -307,7 +307,7 @@ let closure_35 = noop.memo(function LaunchPadHeader(tab) {
       spellCheck: false,
       autoFocus: false,
     };
-    let tmp24 = closure_27(tmp2(7406).SearchBar, obj6);
+    let tmp24 = closure_27(tmp2(7407).SearchBar, obj6);
     let tmp23 = closure_27;
   } else if (tab === constants3.MEMBERS) {
     const obj7 = { text: null };
@@ -839,7 +839,7 @@ export default noop.memo(function LaunchPad(arg0) {
   LaunchPadTsx3.__closure = items17;
   LaunchPadTsx3.__workletHash = 375435467238;
   LaunchPadTsx3.__initData = tmp49;
-  const items18 = [closure_40, require("../../../../_runtime/metro/01707__.js").scheduleOnRN, callback2, callback3];
+  const items18 = [closure_40, require("../../../../_runtime/metro/01708__.js").scheduleOnRN, callback2, callback3];
   _require = undefined;
   importDefault = undefined;
   dependencyMap = undefined;
@@ -872,12 +872,12 @@ export default noop.memo(function LaunchPad(arg0) {
   LaunchPadTsx4.__closure = items19;
   LaunchPadTsx4.__workletHash = 5415003155916;
   LaunchPadTsx4.__initData = tmp51;
-  const animatedReaction = require("../../../../_runtime/metro/01654__.js").useAnimatedReaction(
+  const animatedReaction = require("../../../../_runtime/metro/01655__.js").useAnimatedReaction(
     LaunchPadTsx3,
     LaunchPadTsx4,
   );
   const obj8 = { style: memo2, children: null };
-  const obj7 = require("../../../../_runtime/metro/01654__.js");
+  const obj7 = require("../../../../_runtime/metro/01655__.js");
   const items20 = [
     closure_27(closure_35, { tab: first3, setTab: tmp40[1], updateQuery: callback1, searchRef: ref, sharedState }),
     ,

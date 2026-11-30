@@ -6,7 +6,7 @@ import UserSettingsText from "../../chat/native/UserSettingsText.tsx";
 import UnsyncedUserSettingsStore from "../../UnsyncedUserSettingsStore.tsx";
 
 require = fn;
-const VideoQualitySettings = fn(1193).VideoQualitySettings;
+const VideoQualitySettings = fn(1194).VideoQualitySettings;
 const SettingBuilders = fn(11972);
 const radio = SettingBuilders.createRadio({
   useTitle() {

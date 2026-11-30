@@ -4,7 +4,7 @@ import util from "../../../../intl/index.native.tsx";
 import native from "../../../../design/void/native.tsx";
 import shared from "../../../../design/shared.tsx";
 import useThemeDefault from "../../../../hooks/useTheme.tsx";
-import LinearGradientDefault from "../../../../../_runtime/05598_LinearGradient.js";
+import LinearGradientDefault from "../../../../../_runtime/05599_LinearGradient.js";
 import Text_Text from "../../../../design/components/Text/native/Text.tsx";
 import _modDef13946 from "../../../../../_runtime/metro/13946__.js";
 import _modDef13947 from "../../../../../_runtime/metro/13947__.js";
@@ -231,7 +231,7 @@ function Row(withTopBorderRadius) {
 }
 const View = fn(17).View;
 const HorizontalGradient = fn(1071).HorizontalGradient;
-const PremiumConstants = fn(1389);
+const PremiumConstants = fn(1390);
 ({
   NUM_FREE_GUILD_BOOSTS_WITH_PREMIUM: metroImportDefault,
   PRICE_PLACEHOLDER: closure_8,
@@ -241,7 +241,7 @@ const PremiumConstants = fn(1389);
 const jsxProd = fn(21);
 ({ jsx: closure_11, jsxs: closure_12 } = jsxProd);
 let c13 = "rgba(184, 69, 193, 0.5)";
-let createStyles = fn(5043);
+let createStyles = fn(5044);
 let obj2 = {
   container: { display: "flex", flex: 1, width: "100%" },
   headerText: { textAlign: "center" },
@@ -269,7 +269,7 @@ obj2.cell = { paddingVertical: 12 };
 obj2.labelCell = { flex: 1, justifyContent: "flex-start" };
 obj2.dataCell = { flexDirection: "row", justifyContent: "center", alignItems: "center", width: 82 };
 let obj4 = { borderBottomLeftRadius: nativeDefault.radii.sm, borderBottomRightRadius: nativeDefault.radii.sm };
-obj2.themedHighlightedCell = { backgroundColor: fn(6868).PREMIUM_FEATURES_TABLE_HIGHLIGHTED_CELL_BG };
+obj2.themedHighlightedCell = { backgroundColor: fn(6869).PREMIUM_FEATURES_TABLE_HIGHLIGHTED_CELL_BG };
 obj2.nitroHomeHightlightedBorderLeftRight = {
   borderLeftColor: "rgba(184, 69, 193, 0.5)",
   borderLeftWidth: 2,
@@ -280,9 +280,9 @@ obj2.premiumGroupCard = { marginTop: 16 };
 obj2.priceContainer = { alignItems: "center" };
 obj2.priceText = { textAlign: "center" };
 let closure_14 = createStyles.createStyles(obj2);
-createStyles = fn(5043);
+createStyles = fn(5044);
 let obj7 = { icon: null };
-let obj5 = { backgroundColor: fn(6868).PREMIUM_FEATURES_TABLE_HIGHLIGHTED_CELL_BG };
+let obj5 = { backgroundColor: fn(6869).PREMIUM_FEATURES_TABLE_HIGHLIGHTED_CELL_BG };
 obj7.icon = { tintColor: nativeDefault.colors.TEXT_MUTED };
 let closure_16 = createStyles.createStyles(obj7);
 let size = fn(2);

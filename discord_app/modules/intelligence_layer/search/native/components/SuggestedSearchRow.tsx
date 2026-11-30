@@ -12,7 +12,7 @@ const View = fn(17).View;
 const SmartSearchConstants = fn(13297);
 ({ SUGGESTED_SEARCHES_WINDOW_SIZE: hasOwnProperty, SUGGESTED_SEARCH_COMPACT_LABEL_HEIGHT } = SmartSearchConstants);
 const jsx = fn(21).jsx;
-const createStyles = fn(5043);
+const createStyles = fn(5044);
 let obj = { iconCircle: null, text: null, compactLabel: null };
 let size = {
   width: 48,

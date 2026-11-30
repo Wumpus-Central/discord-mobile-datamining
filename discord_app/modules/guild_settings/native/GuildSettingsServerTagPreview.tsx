@@ -7,10 +7,10 @@ import UserStore from "../../../stores/UserStore.tsx";
 
 const require = fn;
 const View = fn(17).View;
-const GuildTagBadgeSize = fn(8580).GuildTagBadgeSize;
+const GuildTagBadgeSize = fn(8581).GuildTagBadgeSize;
 const jsxProd = fn(21);
 ({ jsx: closure_9, jsxs: closure_10, Fragment: closure_11 } = jsxProd);
-const createStyles = fn(5043);
+const createStyles = fn(5044);
 let obj2 = {
   card: { padding: nativeDefault.space.PX_16 },
   notice: null,
@@ -46,14 +46,14 @@ export default function GuildSettingsServerTagPreview(guildId) {
   items = [UserStore];
   const stateFromStores = guildId(504).useStateFromStores(items, () => currentUser.getCurrentUser());
   let obj = guildId(504);
-  const name = onAdopted(6807).useName(guildId, null, stateFromStores);
-  let obj3 = onAdopted(6807);
+  const name = onAdopted(6808).useName(guildId, null, stateFromStores);
+  let obj3 = onAdopted(6808);
   let avatarURL;
   if (stateFromStores != null) {
     avatarURL = stateFromStores.getAvatarURL(guildId, 40);
   }
   let identityGuildId;
-  const source = onAdopted(1413).makeSource(avatarURL);
+  const source = onAdopted(1414).makeSource(avatarURL);
   if (stateFromStores != null) {
     const primaryGuild = stateFromStores.primaryGuild;
     if (primaryGuild != null) {
@@ -71,7 +71,7 @@ export default function GuildSettingsServerTagPreview(guildId) {
     }
     isDirty = true === identityEnabled;
   }
-  let obj4 = onAdopted(1413);
+  let obj4 = onAdopted(1414);
   [tmp11, c2] = noop.useState(false);
   const items1 = [guildId, onAdopted];
   const callback = noop.useCallback(
@@ -144,7 +144,7 @@ export default function GuildSettingsServerTagPreview(guildId) {
     stringResult = string(t.OVvzY0);
   }
   obj2.children = stringResult;
-  const items2 = [closure_9(guildId(5634).Text, obj2)];
+  const items2 = [closure_9(guildId(5635).Text, obj2)];
   let obj5 = { spacing: onAdopted(575).space.PX_12, children: null };
   const obj6 = { style: null, children: null };
   const items3 = [,];
@@ -154,25 +154,25 @@ export default function GuildSettingsServerTagPreview(guildId) {
   const tmp10 = _slicedToArray(noop.useState(false), 2);
   obj7.source = onAdopted(15331);
   obj7.style = tmp.avatar;
-  const items4 = [closure_9(onAdopted(5730), obj7)];
+  const items4 = [closure_9(onAdopted(5731), obj7)];
   const obj8 = { style: tmp.messageBody, children: null };
   const items5 = [
-    closure_9(guildId(5634).Text, { variant: "body-md/semibold", color: "text-default", children: "Locke" }),
+    closure_9(guildId(5635).Text, { variant: "body-md/semibold", color: "text-default", children: "Locke" }),
   ];
   const obj9 = { variant: "body-md/normal", color: "text-default", children: null };
   const intl2 = tmp2(1112).intl;
   obj9.children = intl2.string(guildId(1112).t.KZQ4mF);
-  items5[1] = closure_9(guildId(5634).Text, obj9);
+  items5[1] = closure_9(guildId(5635).Text, obj9);
   obj8.children = items5;
   items4[1] = closure_10(View, obj8);
   obj6.children = items4;
   const items6 = [closure_10(View, obj6), , ,];
   const obj10 = { style: tmp.message, children: null };
-  const items7 = [closure_9(onAdopted(5730), { source, style: tmp.avatar, importantForAccessibility: "no" })];
+  const items7 = [closure_9(onAdopted(5731), { source, style: tmp.avatar, importantForAccessibility: "no" })];
   const obj12 = { style: tmp.messageBody, children: null };
   const obj13 = { style: tmp.usernameRow, children: null };
   const items8 = [
-    closure_9(guildId(5634).Text, { variant: "body-md/semibold", color: "text-default", children: name }),
+    closure_9(guildId(5635).Text, { variant: "body-md/semibold", color: "text-default", children: name }),
   ];
   let tmp15Result3 = null != tag;
   if (tmp15Result3) {
@@ -201,7 +201,7 @@ export default function GuildSettingsServerTagPreview(guildId) {
   const obj15 = { variant: "body-md/normal", color: "text-default", children: null };
   const intl3 = tmp2(1112).intl;
   obj15.children = intl3.string(guildId(1112).t.LKsPRe);
-  items9[1] = closure_9(guildId(5634).Text, obj15);
+  items9[1] = closure_9(guildId(5635).Text, obj15);
   obj12.children = items9;
   items7[1] = closure_10(View, obj12);
   obj10.children = items7;
@@ -212,18 +212,18 @@ export default function GuildSettingsServerTagPreview(guildId) {
   obj17.style = items10;
   const obj18 = { source: null, style: null, importantForAccessibility: "no" };
   const obj11 = { source, style: tmp.avatar, importantForAccessibility: "no" };
-  const tmp4Result = onAdopted(5730);
+  const tmp4Result = onAdopted(5731);
   obj18.source = onAdopted(15376);
   obj18.style = tmp.avatar;
-  const items11 = [closure_9(onAdopted(5730), obj18)];
+  const items11 = [closure_9(onAdopted(5731), obj18)];
   const obj19 = { style: tmp.messageBody, children: null };
   const items12 = [
-    closure_9(guildId(5634).Text, { variant: "body-md/semibold", color: "text-default", children: "Phibi" }),
+    closure_9(guildId(5635).Text, { variant: "body-md/semibold", color: "text-default", children: "Phibi" }),
   ];
   const obj20 = { variant: "body-md/normal", color: "text-default", children: null };
   const intl4 = tmp2(1112).intl;
   obj20.children = intl4.string(guildId(1112).t.vtCg11);
-  items12[1] = closure_9(guildId(5634).Text, obj20);
+  items12[1] = closure_9(guildId(5635).Text, obj20);
   obj19.children = items12;
   items11[1] = closure_10(View, obj19);
   obj17.children = items11;
@@ -247,15 +247,15 @@ export default function GuildSettingsServerTagPreview(guildId) {
   const obj22 = { children: null };
   obj21.disabled = isDirty;
   obj21.onPress = callback;
-  items6[3] = closure_9(guildId(5641).Button, obj21);
+  items6[3] = closure_9(guildId(5642).Button, obj21);
   obj5.children = items6;
-  items2[1] = closure_10(guildId(6115).Stack, obj5);
+  items2[1] = closure_10(guildId(6116).Stack, obj5);
   obj22.children = items2;
   const tmp13Result = closure_10(closure_11, obj22);
   let tmp15Result4 = tmp13Result;
   if ("plain" !== variant) {
     const obj23 = { variant: "secondary", radius: 16, style: tmp.card, children: tmp13Result };
-    tmp15Result4 = closure_9(tmp2(6145).Card, obj23);
+    tmp15Result4 = closure_9(tmp2(6146).Card, obj23);
   }
   return tmp15Result4;
 }

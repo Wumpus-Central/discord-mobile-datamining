@@ -314,8 +314,8 @@ let closure_28 = async function _handleGuildEventNotification(arg0) {
                 const obj2 = { text: null, icon: null };
                 const intl = closure_1_0(1112).intl;
                 obj2.text = intl.string(closure_1_0(1112).t.S69lJR);
-                obj2.icon = closure_1_0(5747).CircleInformationIcon;
-                closure_1_1(5725).open("VOICE_CONNECTION_ERROR_GENERIC", obj2);
+                obj2.icon = closure_1_0(5748).CircleInformationIcon;
+                closure_1_1(5726).open("VOICE_CONNECTION_ERROR_GENERIC", obj2);
               })();
               c4 = 3;
               c4 = 3;
@@ -1047,7 +1047,7 @@ function receiveNotification_(data, isAppStartupNavigation) {
             };
             tmp19Result.dispatch(obj14);
           }
-          let tmp19Result5 = tmp19(6130);
+          let tmp19Result5 = tmp19(6131);
           tmp19Result5.popAll();
           let tmpResult2 = tmp(1098);
           ({ guild_id, channel_id, message_id } = data);
@@ -1122,7 +1122,7 @@ function receiveNotification_(data, isAppStartupNavigation) {
           let result5 = handleFriendSuggestionCreateNotification(data);
           break;
         case "GUILD_STREAM_START":
-          let tmp19Result6 = tmp19(8449);
+          let tmp19Result6 = tmp19(8450);
           let obj16 = {
             streamType: StreamTypes.GUILD,
             ownerId: data.user_id,
@@ -1160,9 +1160,9 @@ function receiveNotification_(data, isAppStartupNavigation) {
         case "GENERIC_PUSH_NOTIFICATION_SENT":
           if (null != data.deeplink) {
             if ("" !== data.deeplink) {
-              let tmp19Result7 = tmp19(5758);
+              let tmp19Result7 = tmp19(5759);
               let tmp19Result3Result = tmp19Result7(data.deeplink);
-              let tmp19Result8 = tmp19(5846);
+              let tmp19Result8 = tmp19(5847);
               let obj17 = {
                 payload: tmp19Result3Result.payload,
                 waitForConnection: false,
@@ -1312,7 +1312,7 @@ function receiveNotification_(data, isAppStartupNavigation) {
             };
             tmp19Result.dispatch(obj14);
           }
-          tmp19Result5 = tmp19(6130);
+          tmp19Result5 = tmp19(6131);
           tmp19Result5.popAll();
           tmpResult2 = tmp(1098);
           ({ guild_id, channel_id, message_id } = data);
@@ -1387,7 +1387,7 @@ function receiveNotification_(data, isAppStartupNavigation) {
           result5 = handleFriendSuggestionCreateNotification(data);
           break;
         case "GUILD_STREAM_START":
-          tmp19Result6 = tmp19(8449);
+          tmp19Result6 = tmp19(8450);
           obj16 = {
             streamType: StreamTypes.GUILD,
             ownerId: data.user_id,
@@ -1425,9 +1425,9 @@ function receiveNotification_(data, isAppStartupNavigation) {
         case "GENERIC_PUSH_NOTIFICATION_SENT":
           if (null != data.deeplink) {
             if ("" !== data.deeplink) {
-              tmp19Result7 = tmp19(5758);
+              tmp19Result7 = tmp19(5759);
               tmp19Result3Result = tmp19Result7(data.deeplink);
-              tmp19Result8 = tmp19(5846);
+              tmp19Result8 = tmp19(5847);
               obj17 = {
                 payload: tmp19Result3Result.payload,
                 waitForConnection: false,
@@ -1577,7 +1577,7 @@ function receiveNotification_(data, isAppStartupNavigation) {
             };
             tmp19Result.dispatch(obj14);
           }
-          tmp19Result5 = tmp19(6130);
+          tmp19Result5 = tmp19(6131);
           tmp19Result5.popAll();
           tmpResult2 = tmp(1098);
           ({ guild_id, channel_id, message_id } = data);
@@ -1652,7 +1652,7 @@ function receiveNotification_(data, isAppStartupNavigation) {
           result5 = handleFriendSuggestionCreateNotification(data);
           break;
         case "GUILD_STREAM_START":
-          tmp19Result6 = tmp19(8449);
+          tmp19Result6 = tmp19(8450);
           obj16 = {
             streamType: StreamTypes.GUILD,
             ownerId: data.user_id,
@@ -1690,9 +1690,9 @@ function receiveNotification_(data, isAppStartupNavigation) {
         case "GENERIC_PUSH_NOTIFICATION_SENT":
           if (null != data.deeplink) {
             if ("" !== data.deeplink) {
-              tmp19Result7 = tmp19(5758);
+              tmp19Result7 = tmp19(5759);
               tmp19Result3Result = tmp19Result7(data.deeplink);
-              tmp19Result8 = tmp19(5846);
+              tmp19Result8 = tmp19(5847);
               obj17 = {
                 payload: tmp19Result3Result.payload,
                 waitForConnection: false,
@@ -1842,7 +1842,7 @@ function receiveNotification_(data, isAppStartupNavigation) {
             };
             tmp19Result.dispatch(obj14);
           }
-          tmp19Result5 = tmp19(6130);
+          tmp19Result5 = tmp19(6131);
           tmp19Result5.popAll();
           tmpResult2 = tmp(1098);
           ({ guild_id, channel_id, message_id } = data);
@@ -1917,7 +1917,7 @@ function receiveNotification_(data, isAppStartupNavigation) {
           result5 = handleFriendSuggestionCreateNotification(data);
           break;
         case "GUILD_STREAM_START":
-          tmp19Result6 = tmp19(8449);
+          tmp19Result6 = tmp19(8450);
           obj16 = {
             streamType: StreamTypes.GUILD,
             ownerId: data.user_id,
@@ -1955,9 +1955,9 @@ function receiveNotification_(data, isAppStartupNavigation) {
         case "GENERIC_PUSH_NOTIFICATION_SENT":
           if (null != data.deeplink) {
             if ("" !== data.deeplink) {
-              tmp19Result7 = tmp19(5758);
+              tmp19Result7 = tmp19(5759);
               tmp19Result3Result = tmp19Result7(data.deeplink);
-              tmp19Result8 = tmp19(5846);
+              tmp19Result8 = tmp19(5847);
               obj17 = {
                 payload: tmp19Result3Result.payload,
                 waitForConnection: false,
@@ -2107,7 +2107,7 @@ function receiveNotification_(data, isAppStartupNavigation) {
             };
             tmp19Result.dispatch(obj14);
           }
-          tmp19Result5 = tmp19(6130);
+          tmp19Result5 = tmp19(6131);
           tmp19Result5.popAll();
           tmpResult2 = tmp(1098);
           ({ guild_id, channel_id, message_id } = data);
@@ -2182,7 +2182,7 @@ function receiveNotification_(data, isAppStartupNavigation) {
           result5 = handleFriendSuggestionCreateNotification(data);
           break;
         case "GUILD_STREAM_START":
-          tmp19Result6 = tmp19(8449);
+          tmp19Result6 = tmp19(8450);
           obj16 = {
             streamType: StreamTypes.GUILD,
             ownerId: data.user_id,
@@ -2220,9 +2220,9 @@ function receiveNotification_(data, isAppStartupNavigation) {
         case "GENERIC_PUSH_NOTIFICATION_SENT":
           if (null != data.deeplink) {
             if ("" !== data.deeplink) {
-              tmp19Result7 = tmp19(5758);
+              tmp19Result7 = tmp19(5759);
               tmp19Result3Result = tmp19Result7(data.deeplink);
-              tmp19Result8 = tmp19(5846);
+              tmp19Result8 = tmp19(5847);
               obj17 = {
                 payload: tmp19Result3Result.payload,
                 waitForConnection: false,
@@ -2372,7 +2372,7 @@ function receiveNotification_(data, isAppStartupNavigation) {
             };
             tmp19Result.dispatch(obj14);
           }
-          tmp19Result5 = tmp19(6130);
+          tmp19Result5 = tmp19(6131);
           tmp19Result5.popAll();
           tmpResult2 = tmp(1098);
           ({ guild_id, channel_id, message_id } = data);
@@ -2447,7 +2447,7 @@ function receiveNotification_(data, isAppStartupNavigation) {
           result5 = handleFriendSuggestionCreateNotification(data);
           break;
         case "GUILD_STREAM_START":
-          tmp19Result6 = tmp19(8449);
+          tmp19Result6 = tmp19(8450);
           obj16 = {
             streamType: StreamTypes.GUILD,
             ownerId: data.user_id,
@@ -2485,9 +2485,9 @@ function receiveNotification_(data, isAppStartupNavigation) {
         case "GENERIC_PUSH_NOTIFICATION_SENT":
           if (null != data.deeplink) {
             if ("" !== data.deeplink) {
-              tmp19Result7 = tmp19(5758);
+              tmp19Result7 = tmp19(5759);
               tmp19Result3Result = tmp19Result7(data.deeplink);
-              tmp19Result8 = tmp19(5846);
+              tmp19Result8 = tmp19(5847);
               obj17 = {
                 payload: tmp19Result3Result.payload,
                 waitForConnection: false,
@@ -2637,7 +2637,7 @@ function receiveNotification_(data, isAppStartupNavigation) {
             };
             tmp19Result.dispatch(obj14);
           }
-          tmp19Result5 = tmp19(6130);
+          tmp19Result5 = tmp19(6131);
           tmp19Result5.popAll();
           tmpResult2 = tmp(1098);
           ({ guild_id, channel_id, message_id } = data);
@@ -2712,7 +2712,7 @@ function receiveNotification_(data, isAppStartupNavigation) {
           result5 = handleFriendSuggestionCreateNotification(data);
           break;
         case "GUILD_STREAM_START":
-          tmp19Result6 = tmp19(8449);
+          tmp19Result6 = tmp19(8450);
           obj16 = {
             streamType: StreamTypes.GUILD,
             ownerId: data.user_id,
@@ -2750,9 +2750,9 @@ function receiveNotification_(data, isAppStartupNavigation) {
         case "GENERIC_PUSH_NOTIFICATION_SENT":
           if (null != data.deeplink) {
             if ("" !== data.deeplink) {
-              tmp19Result7 = tmp19(5758);
+              tmp19Result7 = tmp19(5759);
               tmp19Result3Result = tmp19Result7(data.deeplink);
-              tmp19Result8 = tmp19(5846);
+              tmp19Result8 = tmp19(5847);
               obj17 = {
                 payload: tmp19Result3Result.payload,
                 waitForConnection: false,
@@ -2902,7 +2902,7 @@ function receiveNotification_(data, isAppStartupNavigation) {
             };
             tmp19Result.dispatch(obj14);
           }
-          tmp19Result5 = tmp19(6130);
+          tmp19Result5 = tmp19(6131);
           tmp19Result5.popAll();
           tmpResult2 = tmp(1098);
           ({ guild_id, channel_id, message_id } = data);
@@ -2977,7 +2977,7 @@ function receiveNotification_(data, isAppStartupNavigation) {
           result5 = handleFriendSuggestionCreateNotification(data);
           break;
         case "GUILD_STREAM_START":
-          tmp19Result6 = tmp19(8449);
+          tmp19Result6 = tmp19(8450);
           obj16 = {
             streamType: StreamTypes.GUILD,
             ownerId: data.user_id,
@@ -3015,9 +3015,9 @@ function receiveNotification_(data, isAppStartupNavigation) {
         case "GENERIC_PUSH_NOTIFICATION_SENT":
           if (null != data.deeplink) {
             if ("" !== data.deeplink) {
-              tmp19Result7 = tmp19(5758);
+              tmp19Result7 = tmp19(5759);
               tmp19Result3Result = tmp19Result7(data.deeplink);
-              tmp19Result8 = tmp19(5846);
+              tmp19Result8 = tmp19(5847);
               obj17 = {
                 payload: tmp19Result3Result.payload,
                 waitForConnection: false,
@@ -3167,7 +3167,7 @@ function receiveNotification_(data, isAppStartupNavigation) {
             };
             tmp19Result.dispatch(obj14);
           }
-          tmp19Result5 = tmp19(6130);
+          tmp19Result5 = tmp19(6131);
           tmp19Result5.popAll();
           tmpResult2 = tmp(1098);
           ({ guild_id, channel_id, message_id } = data);
@@ -3242,7 +3242,7 @@ function receiveNotification_(data, isAppStartupNavigation) {
           result5 = handleFriendSuggestionCreateNotification(data);
           break;
         case "GUILD_STREAM_START":
-          tmp19Result6 = tmp19(8449);
+          tmp19Result6 = tmp19(8450);
           obj16 = {
             streamType: StreamTypes.GUILD,
             ownerId: data.user_id,
@@ -3280,9 +3280,9 @@ function receiveNotification_(data, isAppStartupNavigation) {
         case "GENERIC_PUSH_NOTIFICATION_SENT":
           if (null != data.deeplink) {
             if ("" !== data.deeplink) {
-              tmp19Result7 = tmp19(5758);
+              tmp19Result7 = tmp19(5759);
               tmp19Result3Result = tmp19Result7(data.deeplink);
-              tmp19Result8 = tmp19(5846);
+              tmp19Result8 = tmp19(5847);
               obj17 = {
                 payload: tmp19Result3Result.payload,
                 waitForConnection: false,
@@ -3432,7 +3432,7 @@ function receiveNotification_(data, isAppStartupNavigation) {
             };
             tmp19Result.dispatch(obj14);
           }
-          tmp19Result5 = tmp19(6130);
+          tmp19Result5 = tmp19(6131);
           tmp19Result5.popAll();
           tmpResult2 = tmp(1098);
           ({ guild_id, channel_id, message_id } = data);
@@ -3507,7 +3507,7 @@ function receiveNotification_(data, isAppStartupNavigation) {
           result5 = handleFriendSuggestionCreateNotification(data);
           break;
         case "GUILD_STREAM_START":
-          tmp19Result6 = tmp19(8449);
+          tmp19Result6 = tmp19(8450);
           obj16 = {
             streamType: StreamTypes.GUILD,
             ownerId: data.user_id,
@@ -3545,9 +3545,9 @@ function receiveNotification_(data, isAppStartupNavigation) {
         case "GENERIC_PUSH_NOTIFICATION_SENT":
           if (null != data.deeplink) {
             if ("" !== data.deeplink) {
-              tmp19Result7 = tmp19(5758);
+              tmp19Result7 = tmp19(5759);
               tmp19Result3Result = tmp19Result7(data.deeplink);
-              tmp19Result8 = tmp19(5846);
+              tmp19Result8 = tmp19(5847);
               obj17 = {
                 payload: tmp19Result3Result.payload,
                 waitForConnection: false,
@@ -3565,12 +3565,12 @@ function receiveNotification_(data, isAppStartupNavigation) {
   }
   const obj = require("RouteManagerUtils");
 }
-fn(5847).addPostConnectionCallback;
-const NotificationTypes = fn(6842).NotificationTypes;
+fn(5848).addPostConnectionCallback;
+const NotificationTypes = fn(6843).NotificationTypes;
 const Constants = fn(1071);
 ({ AnalyticEvents: closure_11, ComponentActions: closure_12, RelationshipTypes: map1, Routes: closure_14 } = Constants);
-const StreamTypes = fn(6814).StreamTypes;
-let closure_16 = fn(4898).GuildScheduledEventEntityTypes;
+const StreamTypes = fn(6815).StreamTypes;
+let closure_16 = fn(4899).GuildScheduledEventEntityTypes;
 const constants = fn(13395).MultiAccountSwitchLocation;
 const logger = new LoggerDefault("receiveNotification");
 const size = fn(2);
@@ -3590,8 +3590,8 @@ export default function receiveNotification(getData, arg1) {
     if (null != data.receiving_user_id) {
       if (null != AuthenticationStore.getId()) {
         if (data.receiving_user_id !== AuthenticationStore.getId()) {
-          tmp6(8251);
-          tmp6(5849);
+          tmp6(8252);
+          tmp6(5850);
           tmp6(15112);
           let receiving_user_id = data.receiving_user_id;
           receiving_user_id = tmp6(13397).switchAccount(

@@ -807,10 +807,10 @@ let closure_38 = async function _trackAppLaunchCompletedAsync(arg0) {
   }
 };
 const AnalyticEvents = fn(1071).AnalyticEvents;
-const ACCEPT_INVITE_MODAL_KEY = fn(8334).ACCEPT_INVITE_MODAL_KEY;
-const StaticChannelRoutes = fn(4899).StaticChannelRoutes;
+const ACCEPT_INVITE_MODAL_KEY = fn(8335).ACCEPT_INVITE_MODAL_KEY;
+const StaticChannelRoutes = fn(4900).StaticChannelRoutes;
 const jsx = fn(21).jsx;
-const v1 = fn(1269);
+const v1 = fn(1270);
 const load_id = v1.v4();
 const Manifest = ClientInfoUtils.getConstants().Manifest;
 let c19 = false;

@@ -1,6 +1,6 @@
 // discord_app/modules/voice_panel/native/hooks/useControlsHoverGesture.tsx
-import _mod1707 from "../../../../../_runtime/metro/01707__.js";
-import LegacyBaseButton from "../../../../../_runtime/05303_LegacyBaseButton.js";
+import _mod1708 from "../../../../../_runtime/metro/01708__.js";
+import LegacyBaseButton from "../../../../../_runtime/05304_LegacyBaseButton.js";
 import noop from "../../../../../_runtime/metro/00019__.js";
 
 require = fn;
@@ -30,7 +30,7 @@ export default function useControlsHoverGesture() {
       VoicePanelModes,
       controlsSpecs,
       VoicePanelControlsModes,
-      _mod1707.scheduleOnRN,
+      _mod1708.scheduleOnRN,
       showControls,
       sharedValue,
       500,

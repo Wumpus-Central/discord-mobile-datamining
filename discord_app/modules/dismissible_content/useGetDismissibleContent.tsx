@@ -179,8 +179,8 @@ function useScopedDismissibleContentSelection(items1, groupName, deduplicateImpr
   closure_130_7 = tmp13;
   let result = null != content;
   if (result) {
-    result = tmp(4877).isDismissibleContentBlockedByOverlay(content, first, tmp13);
-    const tmpResult9 = tmp(4877);
+    result = tmp(4878).isDismissibleContentBlockedByOverlay(content, first, tmp13);
+    const tmpResult9 = tmp(4878);
   }
   const tmpResult8 = require("OverlayTrackingUtils");
   const items5 = [DismissibleContentFrameworkStore];
@@ -269,7 +269,7 @@ function useScopedDismissibleContentSelection(items1, groupName, deduplicateImpr
     }, items7),
   };
 }
-const removeCandidateContent = fn(4884).removeCandidateContent;
+const removeCandidateContent = fn(4885).removeCandidateContent;
 const AnalyticEvents = fn(1071).AnalyticEvents;
 const UserSettingsTypes = fn(1081).UserSettingsTypes;
 let closure_12 = {};

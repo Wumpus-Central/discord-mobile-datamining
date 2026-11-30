@@ -8,7 +8,7 @@ import AccessibilityStore from "../../a11y/AccessibilityStore.tsx";
 
 require = fn;
 const jsx = fn(21).jsx;
-const createStyles = fn(5043);
+const createStyles = fn(5044);
 let closure_5 = createStyles.createStyles({ illustration: { width: 150, height: 150 } });
 const size = fn(2);
 const result = size.fileFinishedImporting(

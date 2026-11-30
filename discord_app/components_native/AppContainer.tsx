@@ -7,12 +7,12 @@ import SentryInitUtils from "../modules/errors/native/SentryInitUtils.tsx";
 import GlobalUtils from "../utils/GlobalUtils.tsx";
 import AnalyticsUtilsDefault from "../utils/AnalyticsUtils.tsx";
 import AppEntryKeyContext from "../modules/window/native/AppEntryKeyContext.tsx";
-import Link from "../../_runtime/01502_Link.js";
+import Link from "../../_runtime/01503_Link.js";
 import ManaContext from "../../discord_common/js/packages/design/components/ManaContext/ManaContext.native.tsx";
 import NavigationRouteUtils from "../modules/main_tabs_v2/helpers/NavigationRouteUtils.native.tsx";
 import RootNavigationRef from "../modules/main_tabs_v2/RootNavigationRef.native.tsx";
 import getInitialNavigationStateDefault from "../modules/main_tabs_v2/native/getInitialNavigationState.tsx";
-import Portal from "../../_runtime/05235_Portal.js";
+import Portal from "../../_runtime/05236_Portal.js";
 import useThemeDefault from "../hooks/useTheme.tsx";
 import BackPressTracking from "../modules/routing/native/BackPressTracking.android.tsx";
 import ModalDispatchQueueDefault from "../modules/main_tabs_v2/native/modal/ModalDispatchQueue.tsx";
@@ -198,31 +198,31 @@ function AppNavigationContainerOrEmpty(arg0) {
   }
 }
 const NativeModules = fn(17).NativeModules;
-let closure_7 = fn(6964).handleHistoryStoreNavigationChange;
+let closure_7 = fn(6965).handleHistoryStoreNavigationChange;
 const Constants = fn(1071);
 ({ AnalyticEvents: closure_11, ComponentActions: closure_12, Routes: map1 } = Constants);
-const isStaticChannelRoute = fn(4899).isStaticChannelRoute;
+const isStaticChannelRoute = fn(4900).isStaticChannelRoute;
 const jsxProd = fn(21);
 ({ jsx: closure_15, jsxs: closure_16 } = jsxProd);
-const createStyles = fn(5043);
+const createStyles = fn(5044);
 let obj2 = {
   flex: { flex: 1 },
   rootBackgroundColor: { backgroundColor: nativeDefault.colors.ANDROID_NAVIGATION_BAR_BACKGROUND },
 };
 let closure_17 = createStyles.createStyles(obj2);
-const module_1654 = fn(1654);
+const module_1655 = fn(1655);
 let obj3 = { backgroundColor: nativeDefault.colors.ANDROID_NAVIGATION_BAR_BACKGROUND };
-let result = module_1654.configureReanimatedLogger({ level: fn(1654).ReanimatedLogLevel.error, strict: false });
+let result = module_1655.configureReanimatedLogger({ level: fn(1655).ReanimatedLogLevel.error, strict: false });
 try {
-  fn(6054).enableFreeze();
-  let obj6 = fn(6054);
+  fn(6055).enableFreeze();
+  let obj6 = fn(6055);
   let obj8 = { useTrackNavigatorScreenImpression: fn(16011).useTrackNavigatorScreenImpression };
-  fn(7392).setDesignConfig(obj8);
+  fn(7393).setDesignConfig(obj8);
   let c23 = false;
   let closure_24 = {
     code: "(function AppContainerTsx1(){let[RNScreensTurboModule]=this.__closure;global.RNScreensTurboModule=RNScreensTurboModule;})",
   };
-  let obj7 = fn(7392);
+  let obj7 = fn(7393);
   const result1 = SentryUtilsDefault.profiledRootComponent(function AppContainer(children) {
     children = children.children;
     const appEntryKey = children.appEntryKey;
@@ -242,13 +242,13 @@ try {
         AppContainerTsx1.__closure = items1;
         AppContainerTsx1.__workletHash = 16271393189451;
         AppContainerTsx1.__initData = tmp6;
-        appEntryKey(1707).scheduleOnUI(AppContainerTsx1);
+        appEntryKey(1708).scheduleOnUI(AppContainerTsx1);
         c23 = true;
-        const obj = appEntryKey(1707);
+        const obj = appEntryKey(1708);
       }
     }, []);
     const effect1 = noop.useEffect(() => {
-      let SplashScreenManager = appEntryKey(1379).isIOS();
+      let SplashScreenManager = appEntryKey(1380).isIOS();
       if (SplashScreenManager) {
         SplashScreenManager = NativeModules.SplashScreenManager;
       }
@@ -256,7 +256,7 @@ try {
         const SplashScreenManager2 = NativeModules.SplashScreenManager;
         SplashScreenManager2.hideSplashScreen();
       }
-      const obj = appEntryKey(1379);
+      const obj = appEntryKey(1380);
     }, []);
     let obj = appEntryKey(16013);
     const riveAppStatePlaybackExperiment = appEntryKey(17664).useRiveAppStatePlaybackExperiment("AppContainer");

@@ -178,7 +178,7 @@ let closure_11 = async function _setShouldLaunchPhoenix(arg0) {
   }
 };
 let closure_5 = new LoggerDefault("PhoenixLaunchState");
-const identity = fn(1258);
+const identity = fn(1259);
 let closure_6 = identity.createWithEqualityFn(() => ({ hasPhoenix: false, shouldLaunchPhoenix: false }));
 let c7 = null;
 const size = fn(2);

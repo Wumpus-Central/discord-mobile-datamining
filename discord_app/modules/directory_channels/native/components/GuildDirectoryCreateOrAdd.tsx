@@ -76,7 +76,7 @@ get_ActivityIndicator = fn(17);
 const GuildDirectoryCreate = fn(13266).GuildDirectoryCreate;
 const jsxProd = fn(21);
 ({ jsx: closure_9, jsxs: closure_10 } = jsxProd);
-const createStyles = fn(5043);
+const createStyles = fn(5044);
 let obj = {
   loadingContainer: { flex: 1, alignItems: "center", justifyContent: "center" },
   container: { flex: 1 },
@@ -117,12 +117,12 @@ let closure_12 = noop.memo(function GuildDirectoryEntryEditRow(guild) {
   );
   const obj2 = {
     label: guild.name,
-    icon: closure_9(directoryChannelId(7052), { style: tmp.guildIcon, guild }),
+    icon: closure_9(directoryChannelId(7053), { style: tmp.guildIcon, guild }),
     trailing: closure_9(directoryChannelId(13269), { entry: stateFromStores }),
     start,
     end,
   };
-  return closure_9(guild(6144).TableRow, obj2);
+  return closure_9(guild(6145).TableRow, obj2);
 });
 let closure_13 = noop.memo(function GuildDirectoryEntryAddRow(guild) {
   guild = guild.guild;

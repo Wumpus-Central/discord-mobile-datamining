@@ -55,7 +55,7 @@ let closure_8 = noop.memo(function DevToolsNavigator(screenKey) {
               color: "mobile-text-heading-primary",
               children: "DevTools",
             };
-            items[1] = closure_1_4(closure_1_0(5634).Text, obj2);
+            items[1] = closure_1_4(closure_1_0(5635).Text, obj2);
             obj.children = items;
             return closure_1_5(closure_1_3, obj);
           },
@@ -97,7 +97,7 @@ let closure_8 = noop.memo(function DevToolsNavigator(screenKey) {
             color: "mobile-text-heading-primary",
             children: "DevTools",
           };
-          items[1] = closure_1_4(closure_1_0(5634).Text, obj2);
+          items[1] = closure_1_4(closure_1_0(5635).Text, obj2);
           obj.children = items;
           return closure_1_5(closure_1_3, obj);
         },

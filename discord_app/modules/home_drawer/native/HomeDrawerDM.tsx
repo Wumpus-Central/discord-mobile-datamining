@@ -113,11 +113,11 @@ function HomeDrawerDMExpandedChildren(channel) {
   return closure_10(channel(18110).HomeDrawerSharedItem, { title, subtitle });
 }
 const View = fn(17).View;
-const isMultiUserDM = fn(4896).isMultiUserDM;
+const isMultiUserDM = fn(4897).isMultiUserDM;
 const NOOP = fn(1082).NOOP;
 const jsxProd = fn(21);
 ({ jsx: closure_10, jsxs: closure_11 } = jsxProd);
-const createStyles = fn(5043);
+const createStyles = fn(5044);
 let closure_12 = createStyles.createStyles({
   title: { flexDirection: "row", alignItems: "center", gap: 4 },
   titleText: { flexShrink: 1 },

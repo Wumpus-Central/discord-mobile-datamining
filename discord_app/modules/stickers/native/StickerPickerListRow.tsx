@@ -22,13 +22,13 @@ function StickerItemLockedOverlay() {
 }
 get_ActivityIndicator = fn(17);
 ({ View: c3, StyleSheet } = get_ActivityIndicator);
-const StickerAnimationSettings = fn(4871).StickerAnimationSettings;
+const StickerAnimationSettings = fn(4872).StickerAnimationSettings;
 const StickerPickerConstants = fn(10802);
 const STICKER_SIZE = StickerPickerConstants.STICKER_SIZE;
-const PADDING_VERTICAL = fn(1227).PADDING_VERTICAL;
+const PADDING_VERTICAL = fn(1228).PADDING_VERTICAL;
 const jsxProd = fn(21);
 ({ jsx: closure_8, jsxs: closure_9 } = jsxProd);
-const createStyles = fn(5043);
+const createStyles = fn(5044);
 let obj2 = {
   row: {
     height: StickerPickerConstants.ROW_HEIGHT,
@@ -71,8 +71,8 @@ export default function StickerPickerListRow(stickers) {
     nativeRow,
   } = stickers);
   if (nativeRow === undefined) {
-    nativeRow = stickers(1379).isAndroid();
-    let obj = stickers(1379);
+    nativeRow = stickers(1380).isAndroid();
+    let obj = stickers(1380);
   }
   items = undefined;
   c11 = undefined;
@@ -113,7 +113,7 @@ export default function StickerPickerListRow(stickers) {
   }
   const tmp6 = items();
   rowContentPaddingVertical = tmp6;
-  let AnimateStickers = stickers(4868).AnimateStickers;
+  let AnimateStickers = stickers(4869).AnimateStickers;
   closure_8 = AnimateStickers.useSetting();
   items = [];
   if (nativeRow) {
@@ -154,7 +154,7 @@ export default function StickerPickerListRow(stickers) {
             stickerOpaque: false,
             stickerLocked: false,
           };
-          obj3.stickerType = stickers(6780).StickerFormat.PNG;
+          obj3.stickerType = stickers(6781).StickerFormat.PNG;
           let arr3 = items.push(obj3);
         }
         num4 = num4 + 1;
@@ -214,7 +214,7 @@ export default function StickerPickerListRow(stickers) {
               id = currentUser.id;
             }
             let isSendableStickerResult = isSectionNitroLocked;
-            const obj5 = stickers(6779);
+            const obj5 = stickers(6780);
             if (!isSectionNitroLocked) {
               isSendableStickerResult = null == closure_6;
             }
@@ -240,11 +240,11 @@ export default function StickerPickerListRow(stickers) {
             obj2.style = items;
             obj2.disabled = null == dependencyMap;
             obj2.onPress = function onPress() {
-              const result = closure_0(5259).triggerHapticFeedback(isSectionNitroLocked(5260).IMPACT_LIGHT);
+              const result = closure_0(5260).triggerHapticFeedback(isSectionNitroLocked(5261).IMPACT_LIGHT);
               if (dependencyMap != null) {
                 dependencyMap(closure_0);
               }
-              const obj = closure_0(5259);
+              const obj = closure_0(5260);
             };
             obj2.onLongPress = function onLongPress() {
               return handleOnLongPressSticker(closure_0);
@@ -252,7 +252,7 @@ export default function StickerPickerListRow(stickers) {
             const obj3 = {
               sticker: tmp2,
               size,
-              animated: stickers(6779).shouldAnimateSticker(closure_8, tmp2.id === id),
+              animated: stickers(6780).shouldAnimateSticker(closure_8, tmp2.id === id),
               opaque: isSendableStickerResult,
             };
             const items1 = [closure_8(isSectionNitroLocked(10683), obj3, c11)];
@@ -262,8 +262,8 @@ export default function StickerPickerListRow(stickers) {
             }
             items1[1] = tmp16;
             obj2.children = items1;
-            items.push(handleOnLongPressSticker(stickers(6152).PressableOpacity, obj2, tmp2.id));
-            const shouldAnimateStickerResult = stickers(6779).shouldAnimateSticker(closure_8, tmp2.id === id);
+            items.push(handleOnLongPressSticker(stickers(6153).PressableOpacity, obj2, tmp2.id));
+            const shouldAnimateStickerResult = stickers(6780).shouldAnimateSticker(closure_8, tmp2.id === id);
             const tmp10 = null == dependencyMap;
           }
         })();

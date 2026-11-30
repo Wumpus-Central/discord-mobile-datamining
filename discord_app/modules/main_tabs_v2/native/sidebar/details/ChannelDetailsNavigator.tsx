@@ -23,7 +23,7 @@ function ConnectedCreateThreadHeaderButton(channelId) {
 function CreateThreadHeaderButton(channel) {
   channel = channel.channel;
   [][0] = channel;
-  const canStartThread = channel(7628).useCanStartThread(channel);
+  const canStartThread = channel(7629).useCanStartThread(channel);
   let tmp5 = null;
   if (canStartThread) {
     const obj2 = { accessibilityLabel: null, onPress: null, source: null };
@@ -143,7 +143,7 @@ export default noop.memo(function ChannelDetailsNavigator(navigation) {
             const obj2 = {};
             const merged = Object.assign(arg0);
             const obj = route(9005);
-            obj2.shouldHandleSafeArea = route(1379).isAndroid();
+            obj2.shouldHandleSafeArea = route(1380).isAndroid();
             return obj.renderHeader(obj2);
           },
           headerTitle() {
@@ -180,7 +180,7 @@ export default noop.memo(function ChannelDetailsNavigator(navigation) {
           const obj2 = {};
           const merged = Object.assign(arg0);
           const obj = route(9005);
-          obj2.shouldHandleSafeArea = route(1379).isAndroid();
+          obj2.shouldHandleSafeArea = route(1380).isAndroid();
           return obj.renderHeader(obj2);
         },
         headerTitle() {

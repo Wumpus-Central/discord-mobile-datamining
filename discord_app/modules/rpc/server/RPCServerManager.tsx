@@ -27,7 +27,7 @@ import UserStore from "../../../stores/UserStore.tsx";
 import VoiceStateStore from "../../../stores/VoiceStateStore.tsx";
 
 require = fn;
-const TransportTypes = fn(5797).TransportTypes;
+const TransportTypes = fn(5798).TransportTypes;
 const Constants = fn(1071);
 ({
   ActivityActionTypes: closure_16,
@@ -38,9 +38,9 @@ const Constants = fn(1071);
   RPCCloseCodes: closure_21,
   ChannelTypes: closure_22,
 } = Constants);
-const FrameLayoutModes = fn(6937).FrameLayoutModes;
+const FrameLayoutModes = fn(6938).FrameLayoutModes;
 const ActivityLayoutMode = fn(10193).ActivityLayoutMode;
-const MediaEngineContextTypes = fn(5855).MediaEngineContextTypes;
+const MediaEngineContextTypes = fn(5856).MediaEngineContextTypes;
 const size = fn(2);
 let result = size.fileFinishedImporting("modules/rpc/server/RPCServerManager.tsx");
 class RPCServerManager {
@@ -281,7 +281,7 @@ class RPCServerManager {
         subscriptions.some((evt) => {
           let tmp = evt.evt === constants2.FRAME_DEEP_LINK;
           if (tmp) {
-            obj = obj(5845);
+            obj = obj(5846);
             tmp = obj.getFrameDeepLinkChannelId(getSocketFrameDefault(evt.socket)) === channelId;
           }
           return tmp;
@@ -295,7 +295,7 @@ class RPCServerManager {
           const result = rpcServer.dispatchToSubscriptions(
             constants3.FRAME_DEEP_LINK,
             function targetsChannelFrame(socket) {
-              obj = obj(5845);
+              obj = obj(5846);
               return obj.getFrameDeepLinkChannelId(getSocketFrameDefault(socket.socket)) === channelId;
             },
             obj2,

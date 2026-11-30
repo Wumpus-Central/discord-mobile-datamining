@@ -15,7 +15,7 @@ const result = size.fileFinishedImporting("modules/voice_messages/native/useVoic
 export default function useVoiceMessageTooltip() {
   const ref = noop.useRef(null);
   targetBottomInset = targetBottomInset(13224)().targetBottomInset;
-  let tmp3 = targetBottomInset(6831)(targetBottomInset);
+  let tmp3 = targetBottomInset(6832)(targetBottomInset);
   if (tmp3 == null) {
     tmp3 = targetBottomInset;
   }

@@ -39,18 +39,18 @@ function GuildChannelMessageRowHeader(channel) {
     return rulesChannelId;
   });
   const obj = channel(504);
-  const channelIcon = channel(7096).getChannelIcon(channel, { isRulesChannel: stateFromStores === channel.id });
+  const channelIcon = channel(7097).getChannelIcon(channel, { isRulesChannel: stateFromStores === channel.id });
   const obj4 = { style: tmp.header, children: null };
-  const obj2 = channel(7096);
+  const obj2 = channel(7097);
   const obj3 = { isRulesChannel: stateFromStores === channel.id };
   const tmp7 = useChannelNameDefault(channel);
   const items1 = [
-    closure_11(channel(1186).Icon, {
+    closure_11(channel(1187).Icon, {
       source: channelIcon,
-      size: channel(1186).Icon.Sizes.REFRESH_SMALL_16,
+      size: channel(1187).Icon.Sizes.REFRESH_SMALL_16,
       style: tmp.channelIcon,
     }),
-    closure_11(channel(5634).Text, {
+    closure_11(channel(5635).Text, {
       lineClamp: 1,
       variant: "body-sm/semibold",
       color: "interactive-text-default",
@@ -60,13 +60,13 @@ function GuildChannelMessageRowHeader(channel) {
     ,
   ];
   if (muted) {
-    const obj6 = { source: _modDef10674, size: tmp2(1186).Icon.Sizes.EXTRA_SMALL, style: tmp.channelStatus };
-    muted = closure_11(tmp2(1186).Icon, obj6);
+    const obj6 = { source: _modDef10674, size: tmp2(1187).Icon.Sizes.EXTRA_SMALL, style: tmp.channelStatus };
+    muted = closure_11(tmp2(1187).Icon, obj6);
   }
   items1[2] = muted;
   if (isFavorite) {
-    const obj7 = { source: _modDef10838, size: tmp2(1186).Icon.Sizes.EXTRA_SMALL, style: tmp.channelStatus };
-    isFavorite = closure_11(tmp2(1186).Icon, obj7);
+    const obj7 = { source: _modDef10838, size: tmp2(1187).Icon.Sizes.EXTRA_SMALL, style: tmp.channelStatus };
+    isFavorite = closure_11(tmp2(1187).Icon, obj7);
   }
   items1[3] = isFavorite;
   let isSystemDMResult = channel.isSystemDM();
@@ -108,7 +108,7 @@ function PrivateChannelMessageRowLabel(message) {
   const obj3 = { style: tmp.authorRow, children: null };
   ({ timestamp, timestampAccessibilityLabel } = searchMessageTimestamp);
   const items2 = [
-    closure_11(message(5634).Text, {
+    closure_11(message(5635).Text, {
       lineClamp: 1,
       variant: "body-md/semibold",
       color: "interactive-text-active",
@@ -117,21 +117,21 @@ function PrivateChannelMessageRowLabel(message) {
     ,
   ];
   if (muted) {
-    const obj4 = { source: channel(10674), size: tmp4(1186).Icon.Sizes.EXTRA_SMALL, style: tmp.channelStatus };
-    muted = closure_11(tmp4(1186).Icon, obj4);
+    const obj4 = { source: channel(10674), size: tmp4(1187).Icon.Sizes.EXTRA_SMALL, style: tmp.channelStatus };
+    muted = closure_11(tmp4(1187).Icon, obj4);
   }
   items2[1] = muted;
   let isSystemDMResult = channel.isSystemDM();
   if (isSystemDMResult) {
-    const obj5 = { type: channel(8633).Types.SYSTEM_DM, verified: true };
-    isSystemDMResult = closure_11(channel(8633), obj5);
-    const tmp13 = channel(8633);
+    const obj5 = { type: channel(8634).Types.SYSTEM_DM, verified: true };
+    isSystemDMResult = closure_11(channel(8634), obj5);
+    const tmp13 = channel(8634);
   }
   items2[2] = isSystemDMResult;
   obj3.children = items2;
   const items3 = [
     closure_12(closure_4, obj3),
-    closure_11(message(5634).Text, {
+    closure_11(message(5635).Text, {
       variant: "body-xs/medium",
       color: "interactive-text-active",
       lineClamp: 1,
@@ -282,7 +282,7 @@ get_ActivityIndicator = fn(17);
 const MessageFlags = fn(1071).MessageFlags;
 const jsxProd = fn(21);
 ({ jsx: closure_11, jsxs: closure_12 } = jsxProd);
-const createStyles = fn(5043);
+const createStyles = fn(5044);
 let obj = {
   channelIcon: { marginRight: 5, alignSelf: "center" },
   channelStatus: { marginLeft: 5, alignSelf: "center", tintColor: nativeDefault.colors.INTERACTIVE_TEXT_DEFAULT },
@@ -322,7 +322,7 @@ const memoResult = noop.memo(function HeaderlessMessageRow(message) {
   const stateFromStores2 = message(504).useStateFromStores(items2, () =>
     UserGuildSettingsStore.isChannelMuted(stateFromStores2, stateFromStores.channel_id),
   );
-  message(6849);
+  message(6850);
   let tmp10 = null;
   if (null != stateFromStores) {
     const obj2 = {};

@@ -126,12 +126,12 @@ function EmbeddedActivityWebView(applicationId) {
 let closure_3 = ["ui_density"];
 get_ActivityIndicator = fn(17);
 ({ ActivityIndicator: metroImportDefault, View: closure_8 } = get_ActivityIndicator);
-const ActivityScreenOrientation = fn(2145).ActivityScreenOrientation;
-fn(1364).OBEY_SILENT_HARDWARE_SWITCH_APP_IDS;
+const ActivityScreenOrientation = fn(2146).ActivityScreenOrientation;
+fn(1365).OBEY_SILENT_HARDWARE_SWITCH_APP_IDS;
 const ActivityLayoutMode = fn(10193).ActivityLayoutMode;
 const jsxProd = fn(21);
 ({ jsx: map1, jsxs: closure_14 } = jsxProd);
-const createStyles = fn(5043);
+const createStyles = fn(5044);
 const colors = createStyles.createStyles({ loadingContainer: { flex: 1, justifyContent: "center" } });
 const memoResult = noop.memo(function EmbeddedActivityViewInner(channel) {
   channel = channel.channel;

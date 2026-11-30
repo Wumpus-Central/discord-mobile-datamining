@@ -58,7 +58,7 @@ const View = fn(17).View;
 let closure_6 = fn(1073).CollectiblesMobileShopScreen;
 const jsxProd = fn(21);
 ({ jsx: metroImportDefault, jsxs: closure_8 } = jsxProd);
-const createStyles = fn(5043);
+const createStyles = fn(5044);
 let obj2 = {
   pressable: { marginTop: 10, borderRadius: nativeDefault.radii.sm },
   item: null,
@@ -124,7 +124,7 @@ export function EditCollectiblesListItemShop(analyticsSource) {
   const merged = Object.assign(analyticsSource, Object.assign({ analyticsSource: 0 }));
   let analyticsLocations;
   const tmp2 = closure_9();
-  analyticsLocations = analyticsLocations(6379)(analyticsSource).analyticsLocations;
+  analyticsLocations = analyticsLocations(6380)(analyticsSource).analyticsLocations;
   items = [analyticsLocations, analyticsSource];
   let obj = {
     style: tmp2.optionCell,
@@ -141,9 +141,9 @@ export function EditCollectiblesListItemShop(analyticsSource) {
   };
   const merged1 = Object.assign(merged);
   const items1 = [
-    closure_7(analyticsSource(1186).Icon, {
+    closure_7(analyticsSource(1187).Icon, {
       source: analyticsLocations(14477),
-      size: analyticsSource(1186).IconSizes.LARGE,
+      size: analyticsSource(1187).IconSizes.LARGE,
     }),
     ,
   ];
@@ -155,7 +155,7 @@ export function EditCollectiblesListItemShop(analyticsSource) {
   };
   const intl = analyticsSource(1112).intl;
   obj3.children = intl.string(analyticsSource(1112).t.pWG4ze);
-  items1[1] = closure_7(analyticsSource(5634).Text, obj3);
+  items1[1] = closure_7(analyticsSource(5635).Text, obj3);
   items1[2] = closure_7(analyticsSource(11226).NewBadge, { style: tmp2.newIcon });
   obj.children = items1;
   return closure_8(EditCollectibleListItem, obj);

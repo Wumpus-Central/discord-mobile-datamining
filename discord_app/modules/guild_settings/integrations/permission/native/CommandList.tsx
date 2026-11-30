@@ -6,7 +6,7 @@ import noop from "../../../../../../_runtime/metro/00019__.js";
 const require = fn;
 const jsxProd = fn(21);
 ({ jsx: c3, jsxs: closure_4 } = jsxProd);
-const createStyles = fn(5043);
+const createStyles = fn(5044);
 let closure_5 = createStyles.createStyles({ title: { marginBottom: 0 } });
 const size = fn(2);
 const result = size.fileFinishedImporting("modules/guild_settings/integrations/permission/native/CommandList.tsx");
@@ -25,26 +25,26 @@ export default function CommandList(onPressCommand) {
       const intl2 = TableRowGroup(1112).intl;
       obj4.title = intl2.string(TableRowGroup(1112).t["0hKkS+"]);
       obj4.style = tmp.title;
-      items = [closure_3(TableRowGroup(6140).TableRowGroupTitle, obj4), ,];
+      items = [closure_3(TableRowGroup(6141).TableRowGroupTitle, obj4), ,];
       const obj5 = { size: "md", accessibilityLabel: null, onChange: null };
       const intl3 = TableRowGroup(1112).intl;
       obj5.accessibilityLabel = intl3.string(TableRowGroup(1112).t["5h0QOP"]);
       obj5.onChange = tmp3;
-      items[1] = closure_3(TableRowGroup(7406).SearchBar, obj5);
+      items[1] = closure_3(TableRowGroup(7407).SearchBar, obj5);
       if (results.length > 0) {
-        TableRowGroup = TableRowGroup(6140).TableRowGroup;
+        TableRowGroup = TableRowGroup(6141).TableRowGroup;
         obj = {
           hasIcons: true,
           children: results.map((type) => {
             closure_0 = type;
-            if (type.type === onPressCommand(2118).ApplicationCommandType.CHAT) {
+            if (type.type === onPressCommand(2119).ApplicationCommandType.CHAT) {
               let PaperIcon = onPressCommand(12152).SlashBoxIcon;
             } else {
               PaperIcon = onPressCommand(9045).PaperIcon;
             }
             const obj = {
-              icon: closure_1_3(onPressCommand(6144).TableRow.Icon, { IconComponent: PaperIcon }),
-              label: onPressCommand(8185).commandName(type.type, type.displayName),
+              icon: closure_1_3(onPressCommand(6145).TableRow.Icon, { IconComponent: PaperIcon }),
+              label: onPressCommand(8186).commandName(type.type, type.displayName),
               trailing: null,
               arrow: true,
               onPress: null,
@@ -58,13 +58,13 @@ export default function CommandList(onPressCommand) {
               const obj2 = { text: null };
               const intl = onPressCommand(1112).intl;
               obj2.text = intl.string(onPressCommand(1112).t.jH4B9O);
-              tmpResult = closure_1_3(onPressCommand(6158).TableRowTrailingText, obj2);
+              tmpResult = closure_1_3(onPressCommand(6159).TableRowTrailingText, obj2);
             }
             obj.trailing = tmpResult;
             obj.onPress = function onPress() {
               return onPressCommand(closure_0);
             };
-            return closure_1_3(onPressCommand(6144).TableRow, obj, type.id);
+            return closure_1_3(onPressCommand(6145).TableRow, obj, type.id);
           }),
         };
         let tmp10Result = closure_3(TableRowGroup, obj);
@@ -77,7 +77,7 @@ export default function CommandList(onPressCommand) {
       }
       items[2] = tmp10Result;
       obj3.children = items;
-      closure_4(TableRowGroup(6115).Stack, obj3);
+      closure_4(TableRowGroup(6116).Stack, obj3);
     }
   }
   let obj2 = onPressCommand(20098);

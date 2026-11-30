@@ -12,13 +12,13 @@ export default function SafetyFlowsModal(initialRouteName) {
   setTask = undefined;
   [task, setTask] = noop.useState(initialRouteName.task);
   items = [task];
-  const navigatorScreens = task(7355).useNavigatorScreens(() => {
+  const navigatorScreens = task(7356).useNavigatorScreens(() => {
     const obj = {
       [closure_1_0(closure_1_2[4]).SafetyFlowScreens.OVERVIEW]: obj2,
       [closure_1_0(closure_1_2[4]).SafetyFlowScreens.ENTER_EMAIL]: obj3,
     };
     const obj4 = {
-      headerLeft: first(7191).getHeaderBackButton(),
+      headerLeft: first(7192).getHeaderBackButton(),
       headerTitle() {
         return null;
       },
@@ -99,7 +99,7 @@ export default function SafetyFlowsModal(initialRouteName) {
     }
   }, items);
   const memo1 = noop.useMemo(() => ({ task, setTask }), items1);
-  let obj = task(7355);
+  let obj = task(7356);
   return jsx(task(20422).SafetyFlowTaskContext.Provider, {
     value: memo1,
     children: jsx(task(12374).StepModal, {

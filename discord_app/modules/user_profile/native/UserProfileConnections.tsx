@@ -51,17 +51,17 @@ function VerifiedIcon(arg0) {
   tmp2Result = shared;
 }
 const View = fn(17).View;
-let Constants = fn(7557);
+let Constants = fn(7558);
 ({ CARD_ROWS_ICON_SIZE: metroImportDefault, CARD_ROWS_ICON_SIZE_VARIANT: closure_8 } = Constants);
 Constants = fn(1071);
 ({ AnalyticEvents: closure_9, PlatformTypes: closure_10 } = Constants);
-const MetadataFields = fn(6371).MetadataFields;
+const MetadataFields = fn(6372).MetadataFields;
 const jsxProd = fn(21);
 ({ jsx: closure_12, jsxs: map1, Fragment: closure_14 } = jsxProd);
-const REFRESH_SMALL_16 = fn(1186).Icon.Sizes.REFRESH_SMALL_16;
-let native = fn(1186);
+const REFRESH_SMALL_16 = fn(1187).Icon.Sizes.REFRESH_SMALL_16;
+let native = fn(1187);
 const iconSize = native.getIconSize(REFRESH_SMALL_16);
-const createStyles = fn(5043);
+const createStyles = fn(5044);
 let obj = {
   refreshCardTitle: { marginBottom: nativeDefault.space.PX_8 },
   connectedAccountName: { flexDirection: "row", alignItems: "center", columnGap: 4 },
@@ -78,8 +78,8 @@ let obj4 = { marginBottom: nativeDefault.space.PX_8 };
 obj.metadataItem = { color: nativeDefault.colors.INTERACTIVE_TEXT_ACTIVE };
 obj.poweredByContainer = { flexDirection: "row", alignItems: "center", marginTop: 6 };
 let obj6 = { borderRadius: null };
-native = fn(1186);
-obj6.borderRadius = native.getIconSize(fn(1186).Icon.Sizes.MEDIUM);
+native = fn(1187);
+obj6.borderRadius = native.getIconSize(fn(1187).Icon.Sizes.MEDIUM);
 obj.applicationIcon = obj6;
 let closure_16 = createStyles.createStyles(obj);
 let closure_18 = noop.memo(function UserAccountConnection(userId) {
@@ -445,8 +445,8 @@ export const ApplicationRoleConnection = memoResult;
 export function UserProfileAccountConnectionsCard(userId) {
   userId = userId.userId;
   const tmp = closure_16();
-  const theme = userId(5104).useThemeContext().theme;
-  const obj = userId(5104);
+  const theme = userId(5105).useThemeContext().theme;
+  const obj = userId(5105);
   items = [LocaleStore];
   dependencyMap = userId(504).useStateFromStores(items, () => locale2.locale);
   const obj2 = userId(504);
@@ -481,8 +481,8 @@ export function UserProfileAccountConnectionsCard(userId) {
     obj4.style = userId.style;
     obj4.titleStyle = tmp.refreshCardTitle;
     const obj5 = { hasIcons: true, children: items2 };
-    obj4.children = closure_12(tmp2(6140).TableRowGroup, obj5);
-    return closure_12(tmp5(7556), obj4);
+    obj4.children = closure_12(tmp2(6141).TableRowGroup, obj5);
+    return closure_12(tmp5(7557), obj4);
   }
   return null;
 }

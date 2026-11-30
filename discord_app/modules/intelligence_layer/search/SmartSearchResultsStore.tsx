@@ -1,7 +1,7 @@
 // discord_app/modules/intelligence_layer/search/SmartSearchResultsStore.tsx
 import initializeDefault from "../../../../discord_common/js/packages/flux/index.tsx";
 import DispatcherDefault from "../../../Dispatcher.tsx";
-import privDefault from "../../../../_runtime/01455_priv.js";
+import privDefault from "../../../../_runtime/01456_priv.js";
 import SmartSearchTypes from "SmartSearchTypes.tsx";
 import RelationshipStore from "../../../stores/RelationshipStore.tsx";
 import UserStore from "../../../stores/UserStore.tsx";

@@ -10,12 +10,12 @@ get_ActivityIndicator = fn(17);
 const jsxProd = fn(21);
 ({ jsx: closure_6, jsxs: metroImportDefault } = jsxProd);
 let wrapper = {
-  success: { color: nativeDefault.colors.ICON_FEEDBACK_POSITIVE, icon: fn(7525).CircleCheckIcon },
+  success: { color: nativeDefault.colors.ICON_FEEDBACK_POSITIVE, icon: fn(7526).CircleCheckIcon },
   critical: null,
 };
-let obj2 = { color: nativeDefault.colors.ICON_FEEDBACK_POSITIVE, icon: fn(7525).CircleCheckIcon };
-wrapper.critical = { color: nativeDefault.colors.ICON_FEEDBACK_CRITICAL, icon: fn(7278).CircleErrorIcon };
-const createStyles = fn(5043);
+let obj2 = { color: nativeDefault.colors.ICON_FEEDBACK_POSITIVE, icon: fn(7526).CircleCheckIcon };
+wrapper.critical = { color: nativeDefault.colors.ICON_FEEDBACK_CRITICAL, icon: fn(7279).CircleErrorIcon };
+const createStyles = fn(5044);
 let closure_9 = createStyles.createStyles((arg0) => {
   wrapper = {
     flexDirection: "row",

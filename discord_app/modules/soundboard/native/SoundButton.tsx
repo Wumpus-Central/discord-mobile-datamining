@@ -1,17 +1,17 @@
 // discord_app/modules/soundboard/native/SoundButton.tsx
 import nativeDefault from "../../../../discord_common/js/packages/tokens/native.tsx";
-import _mod1654 from "../../../../_runtime/metro/01654__.js";
+import _mod1655 from "../../../../_runtime/metro/01655__.js";
 import spring_spring from "../../../design/animation/reanimated/spring/spring.tsx";
 import EmojiDefault from "../../emojis/native/Emoji.tsx";
 import getSoundboardEmojiUrlDefault from "utils/getSoundboardEmojiUrl.tsx";
 import openSoundboardSoundPreviewActionSheetDefault from "utils/openSoundboardSoundPreviewActionSheet.tsx";
 import noop from "../../../../_runtime/metro/00019__.js";
 
-const module_1654_mod = _mod1654;
+const module_1655_mod = _mod1655;
 
 require = fn;
 function useAnimation(arg0) {
-  items = [closure_11, arg0, _mod1654.withDelay, spring_spring.withSpring, _mod1654.interpolate, closure_8];
+  items = [closure_11, arg0, _mod1655.withDelay, spring_spring.withSpring, _mod1655.interpolate, closure_8];
   c0 = undefined;
   c1 = undefined;
   c2 = undefined;
@@ -71,7 +71,7 @@ function useAnimation(arg0) {
   SoundButtonTsx1.__closure = items1;
   SoundButtonTsx1.__workletHash = 3937789014357;
   SoundButtonTsx1.__initData = tmp;
-  return _mod1654.useAnimatedStyle(SoundButtonTsx1);
+  return _mod1655.useAnimatedStyle(SoundButtonTsx1);
 }
 function SoundButtonEmoji(arg0) {
   ({ sound, sharedValues } = arg0);
@@ -103,10 +103,10 @@ function SoundButtonEmoji(arg0) {
 const View = fn(17).View;
 const jsxProd = fn(21);
 ({ jsx: hasOwnProperty, jsxs: closure_6 } = jsxProd);
-let module_1654 = module_1654_mod;
-let closure_7 = module_1654.createAnimatedComponent(View);
+let module_1655 = module_1655_mod;
+let closure_7 = module_1655.createAnimatedComponent(View);
 let closure_8 = { damping: 10, stiffness: 300, mass: 1 };
-const createStyles = fn(5043);
+const createStyles = fn(5044);
 let obj = {
   button: null,
   buttonPressed: null,
@@ -162,7 +162,7 @@ const rect = {
   borderRadius: nativeDefault.radii.lg - 2,
 };
 obj.playingBackground = rect;
-const PlatformUtils = fn(1379);
+const PlatformUtils = fn(1380);
 let num;
 if (PlatformUtils.isIOS()) {
   num = 24;
@@ -192,8 +192,8 @@ const size1 = {
 };
 obj.lock = size1;
 let closure_9 = createStyles.createStyles(obj);
-let module_1654 = module_1654_mod;
-let closure_10 = module_1654.createAnimatedComponent(fn(6152).PressableOpacity);
+let module_1655 = module_1655_mod;
+let closure_10 = module_1655.createAnimatedComponent(fn(6153).PressableOpacity);
 let closure_11 = {
   code: '(function SoundButtonTsx1(){let[animationConfig,withDelay,withSpring,interpolate,SPRING_CONFIG]=this.__closure;var _animationConfig$play,_animationConfig$pres,_animationConfig;const isNotPressed=animationConfig.sharedValues.pressed.get()===0;const isPlaying=animationConfig.sharedValues.playing.get()>0;const shouldDoPlayingAnimation=isNotPressed&&isPlaying;const playingAnimationScaleValue=withDelay((_animationConfig$play=animationConfig.playingAnimationDelay)!==null&&_animationConfig$play!==void 0?_animationConfig$play:0,withSpring(interpolate(animationConfig.sharedValues.playing.get(),[0,1],[1,animationConfig.scaleFactors.playing]),SPRING_CONFIG));const pressedAnimationScaleValue=withSpring(interpolate(animationConfig.sharedValues.pressed.get(),[0,1],[1,animationConfig.scaleFactors.pressed]),SPRING_CONFIG);const rotationScaleValue=interpolate(animationConfig.sharedValues.pressed.get(),[0,1],[0,(_animationConfig$pres=(_animationConfig=animationConfig)===null||_animationConfig===void 0?void 0:_animationConfig.pressedRotationDegrees)!==null&&_animationConfig$pres!==void 0?_animationConfig$pres:0]);return{transform:[{scale:shouldDoPlayingAnimation?playingAnimationScaleValue:pressedAnimationScaleValue},{rotate:rotationScaleValue+"deg"}]};})',
 };

@@ -1,5 +1,5 @@
 // discord_app/modules/conjure/tips/native/ConjureBotPermissionsTip.tsx
-import _modDef4245 from "../../intl/ConjureUntranslated.messages.js";
+import _modDef4246 from "../../intl/ConjureUntranslated.messages.js";
 import ConjureTipHintDefault from "ConjureTipHint.tsx";
 import asyncGeneratorStep from "../../../../../_runtime/00005_asyncGeneratorStep.js";
 import noop from "../../../../../_runtime/metro/00019__.js";
@@ -70,7 +70,7 @@ function BotPermissionsHint(projectId) {
     }
     return applyArgumentsResult;
   };
-  obj.children = intl.format(_modDef4245["0S9HY8"], obj2);
+  obj.children = intl.format(_modDef4246["0S9HY8"], obj2);
   return jsx(ConjureTipHintDefault, { icon: projectId(10080).ShieldIcon, children: null });
 }
 const jsx = fn(21).jsx;

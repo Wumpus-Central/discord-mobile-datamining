@@ -14,8 +14,8 @@ export function QuestCardPreview(quest) {
   quest = quest.quest;
   return jsx(quest(13850).QuestContentImpressionTrackerNative, {
     questOrQuests: quest,
-    questContent: quest(6874).QuestContent.INTERNAL_PREVIEW_TOOL,
-    sourceQuestContent: quest(6874).QuestContent.INTERNAL_PREVIEW_TOOL,
+    questContent: quest(6875).QuestContent.INTERNAL_PREVIEW_TOOL,
+    sourceQuestContent: quest(6875).QuestContent.INTERNAL_PREVIEW_TOOL,
     trackGuildAndChannelMetadata: false,
     children() {
       const obj = { title: null, children: null };

@@ -1,6 +1,6 @@
 // discord_app/modules/user_profile/native/UserProfileNameplateEditButton.tsx
 import nativeDefault from "../../../../discord_common/js/packages/tokens/native.tsx";
-import asyncRequireImpl from "../../../../_runtime/02120_asyncRequireImpl.js";
+import asyncRequireImpl from "../../../../_runtime/02121_asyncRequireImpl.js";
 import ActionSheetActionCreatorsDefault from "../../action_sheet/native/ActionSheetActionCreators.tsx";
 import noop from "../../../../_runtime/metro/00019__.js";
 import GuildMemberStore from "../../../stores/GuildMemberStore.tsx";
@@ -8,10 +8,10 @@ import GuildMemberStore from "../../../stores/GuildMemberStore.tsx";
 require = fn;
 get_ActivityIndicator = fn(17);
 ({ ActivityIndicator: closure_4, View: hasOwnProperty } = get_ActivityIndicator);
-const COLLECTIBLES_PREVIEW_SIZE = fn(7557).COLLECTIBLES_PREVIEW_SIZE;
+const COLLECTIBLES_PREVIEW_SIZE = fn(7558).COLLECTIBLES_PREVIEW_SIZE;
 const NOOP = fn(1082).NOOP;
 const jsx = fn(21).jsx;
-const createStyles = fn(5043);
+const createStyles = fn(5044);
 let obj2 = { previewContainer: null, noneIcon: null };
 let size = {
   height: COLLECTIBLES_PREVIEW_SIZE,
@@ -56,8 +56,8 @@ export default function UserProfileNameplateEditButton(user) {
   }
   obj3.guildValue = nameplate2;
   obj3.guildId = guildId;
-  const profilePreviewValue = user(6375).getProfilePreviewValue(obj3);
-  const obj2 = user(6375);
+  const profilePreviewValue = user(6376).getProfilePreviewValue(obj3);
+  const obj2 = user(6376);
   let skuId;
   if (profilePreviewValue != null) {
     skuId = profilePreviewValue.skuId;
@@ -146,7 +146,7 @@ export default function UserProfileNameplateEditButton(user) {
       }
     }
     const obj10 = { source: guildId(14476), style: tmp.noneIcon };
-    tmp15Result = jsx(tmp3(1186).Icon, { source: guildId(14476), style: tmp.noneIcon });
+    tmp15Result = jsx(tmp3(1187).Icon, { source: guildId(14476), style: tmp.noneIcon });
   }
   const tmp3Result = user(16128);
 }

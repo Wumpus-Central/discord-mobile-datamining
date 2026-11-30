@@ -92,7 +92,7 @@ export default {
           };
           lastAssetIndex(11099)(obj2);
         }
-        obj = assets(1379);
+        obj = assets(1380);
       }
     }
   },
@@ -149,7 +149,7 @@ export default {
           obj2.num_assets = length;
           AnalyticsUtilsDefault.track(constants.MEDIA_PICKER_ASSETS_DEBUG, obj2);
         }
-        batchSize(1263).batchUpdates(() => {
+        batchSize(1264).batchUpdates(() => {
           const obj = { assets, page: 0, lastAssetIndex: batchSize, endCursor: null, hasReachedEnd: null };
           let end_cursor;
           if (assets != null) {
@@ -172,7 +172,7 @@ export default {
           obj.hasReachedEnd = !num;
           state.setState(obj);
         });
-        const obj3 = batchSize(1263);
+        const obj3 = batchSize(1264);
       }
     });
   },

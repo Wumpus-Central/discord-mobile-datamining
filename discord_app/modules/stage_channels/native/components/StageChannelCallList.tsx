@@ -14,10 +14,10 @@ import noop from "../../../../../_runtime/metro/00019__.js";
 require = fn;
 const StageChannelListStore = fn(10562);
 ({ useActiveSpeakerPillScrollHandler: hasOwnProperty, useActiveSpeakerPillState: closure_6 } = StageChannelListStore);
-const MAX_AUDIENCE_ROW_LIMIT = fn(6800).MAX_AUDIENCE_ROW_LIMIT;
+const MAX_AUDIENCE_ROW_LIMIT = fn(6801).MAX_AUDIENCE_ROW_LIMIT;
 const jsxProd = fn(21);
 ({ jsx: closure_8, jsxs: closure_9 } = jsxProd);
-let cutout = { direction: fn(1186).CutoutDirection.RIGHT, radius: 13, inset: -6 };
+let cutout = { direction: fn(1187).CutoutDirection.RIGHT, radius: 13, inset: -6 };
 let closure_11 = { STREAM: 0, [0]: "STREAM", SPEAKER: 1, [1]: "SPEAKER", AUDIENCE: 2, [2]: "AUDIENCE" };
 let closure_12 = noop.memo(function StageChannelCallListRenderer(channel) {
   channel = channel.channel;
@@ -300,7 +300,7 @@ export default function StageChannelCallList(channel) {
   let width;
   let isScreenLandscape;
   const throttleDurationForChannel = width(10326).useThrottleDurationForChannel(channel.id);
-  width = isScreenLandscape(1495)().width;
+  width = isScreenLandscape(1496)().width;
   let obj = width(10326);
   isScreenLandscape = width(10044).useIsScreenLandscape();
   items = [width, isScreenLandscape];

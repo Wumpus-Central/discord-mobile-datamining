@@ -206,7 +206,7 @@ export default function SmsScreen(mfaChallenge) {
       }
     }
   };
-  const tmp2 = finish(7308)();
+  const tmp2 = finish(7309)();
   const screenStyles = finish(17314).useScreenStyles(tmp2);
   const tmp4 = first(noop.useState(null), 2);
   dependencyMap = tmp4[1];
@@ -274,7 +274,7 @@ export default function SmsScreen(mfaChallenge) {
   const intl4 = mfaChallenge(1112).intl;
   obj4.placeholder = intl4.string(mfaChallenge(1112).t.tARzgo);
   obj4.errorMessage = tmp4[0];
-  const items1 = [handleChange(mfaChallenge(7274).TextInput, obj4)];
+  const items1 = [handleChange(mfaChallenge(7275).TextInput, obj4)];
   let obj5 = { text: null, variant: "secondary", size: "sm", onPress: null };
   const intl5 = mfaChallenge(1112).intl;
   obj5.text = intl5.string(mfaChallenge(1112).t.WbaP3r);
@@ -288,7 +288,7 @@ export default function SmsScreen(mfaChallenge) {
     }
     return applyArgumentsResult;
   };
-  items1[1] = handleChange(mfaChallenge(5641).Button, obj5);
+  items1[1] = handleChange(mfaChallenge(5642).Button, obj5);
   obj3.children = items1;
   obj2.input = closure_9(c6, obj3);
   let obj6 = { variant: "primary", text: null, loading: null, onPress: null, disabled: null };

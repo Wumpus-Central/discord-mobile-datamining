@@ -14,7 +14,7 @@ const StickerPickerConstants = fn(10802);
   LABEL_HEIGHT,
 } = StickerPickerConstants);
 const StickerPickerSectionType = { STICKERS: 0, [0]: "STICKERS", NSFW: 1, [1]: "NSFW" };
-let closure_9 = LABEL_HEIGHT + 2 * fn(1227).PADDING_VERTICAL;
+let closure_9 = LABEL_HEIGHT + 2 * fn(1228).PADDING_VERTICAL;
 let closure_10 = fn(9728).PREMIUM_UPSELL_SECTION_DIVIDER_HEIGHT + fn(9728).PREMIUM_UPSELL_SECTION_DIVIDER_MARGIN;
 const size = fn(2);
 const result = size.fileFinishedImporting("modules/stickers/native/useStickerPickerListData.tsx");

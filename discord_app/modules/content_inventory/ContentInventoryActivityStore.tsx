@@ -43,7 +43,7 @@ function getMatchingActivity(author_type) {
       }
     }
     tmp3 = found;
-    tmpResult = tmp(8589);
+    tmpResult = tmp(8590);
   }
   return tmp3;
 }
@@ -109,7 +109,7 @@ function handlePresenceUpdates() {
   }
   set = new Set();
 }
-let items = [fn(8591).ContentInventoryEntryType.LISTENED_SESSION];
+let items = [fn(8592).ContentInventoryEntryType.LISTENED_SESSION];
 let set = new Set(items);
 const map = new Map();
 const Store = initializeDefault.Store;

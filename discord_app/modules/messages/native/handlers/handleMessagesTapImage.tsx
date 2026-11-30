@@ -102,14 +102,14 @@ export function handleMessagesTapImage(tapImageData) {
           };
           let channelName;
           if (showContextName) {
-            const tmp25Result3 = tmp25(5659);
+            const tmp25Result3 = tmp25(5660);
             channelName = tmp25Result3.computeChannelName(messageChannel, UserStore, RelationshipStore, false);
           }
           obj3.contextName = channelName;
           let channelIcon;
           if (showContextName) {
-            channelIcon = tmp25(7096).getChannelIcon(messageChannel);
-            const tmp25Result4 = tmp25(7096);
+            channelIcon = tmp25(7097).getChannelIcon(messageChannel);
+            const tmp25Result4 = tmp25(7097);
           }
           obj3.contextIcon = channelIcon;
           tmp25(8805).openMediaModal(obj3);
@@ -149,7 +149,7 @@ export function handleMessagesTapImage(tapImageData) {
                   tmp7,
                   components,
                   messageChannel.guild_id,
-                  embedId(6405).asComponentId(componentId),
+                  embedId(6406).asComponentId(componentId),
                   componentMediaIndex,
                 );
                 if (null != result2) {
@@ -159,7 +159,7 @@ export function handleMessagesTapImage(tapImageData) {
                   tmp25 = embedId;
                   const tmp10Result15 = embedId(8811);
                 }
-                const tmp10Result14 = embedId(6405);
+                const tmp10Result14 = embedId(6406);
               }
             }
           }

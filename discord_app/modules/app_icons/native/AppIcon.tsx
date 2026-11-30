@@ -8,7 +8,7 @@ const require = fn;
 const View = fn(17).View;
 const getIconById = fn(9659).getIconById;
 const jsx = fn(21).jsx;
-const createStyles = fn(5043);
+const createStyles = fn(5044);
 let obj2 = {
   container: { overflow: "hidden", borderColor: nativeDefault.colors.BACKGROUND_BASE_LOWEST },
   image: { resizeMode: "contain", height: "100%", width: "100%" },

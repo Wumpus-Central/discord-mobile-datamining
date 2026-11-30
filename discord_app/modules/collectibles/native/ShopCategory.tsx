@@ -1,6 +1,6 @@
 // discord_app/modules/collectibles/native/ShopCategory.tsx
 import nativeDefault from "../../../../discord_common/js/packages/tokens/native.tsx";
-import _mod1654 from "../../../../_runtime/metro/01654__.js";
+import _mod1655 from "../../../../_runtime/metro/01655__.js";
 import timing_timing from "../../../design/animation/reanimated/timing/timing.tsx";
 import ActionSheetActionCreatorsDefault from "../../action_sheet/native/ActionSheetActionCreators.tsx";
 import CollectiblesActionCreators from "../CollectiblesActionCreators.tsx";
@@ -25,7 +25,7 @@ const UserSettingsSections = fn(1071).UserSettingsSections;
 const jsxProd = fn(21);
 ({ jsx: metroImportDefault, jsxs: closure_8 } = jsxProd);
 const sum = 100 + fn(11213).COLLECTIBLES_SHOP_CARD_HEIGHT;
-const createStyles = fn(5043);
+const createStyles = fn(5044);
 let obj2 = {
   categoryContainer: { marginTop: nativeDefault.space.PX_16, marginBottom: 24, height: sum },
   categoryHeader: null,
@@ -106,13 +106,13 @@ export const CATEGORY_CONTAINER_BOTTOM_MARGIN = 24;
 export function ShopCategorySkeleton() {
   const tmp = closure_9();
   _require = tmp;
-  const sharedValue = require("../../../../_runtime/metro/01654__.js").useSharedValue(0.3);
+  const sharedValue = require("../../../../_runtime/metro/01655__.js").useSharedValue(0.3);
   items = [sharedValue];
   const effect = noop.useEffect(() => {
-    const obj = _mod1654;
+    const obj = _mod1655;
     const result = sharedValue.set(obj.withRepeat(timing_timing.withTiming(1, { duration: 650 }), -1, true));
   }, items);
-  let obj = require("../../../../_runtime/metro/01654__.js");
+  let obj = require("../../../../_runtime/metro/01655__.js");
   const items1 = [closure_12, sharedValue];
   _require = undefined;
   [tmp6, tmp7] = items1;
@@ -126,7 +126,7 @@ export function ShopCategorySkeleton() {
   ShopCategoryTsx1.__closure = items2;
   ShopCategoryTsx1.__workletHash = 9135255151088;
   ShopCategoryTsx1.__initData = tmp6;
-  const animatedStyle = require("../../../../_runtime/metro/01654__.js").useAnimatedStyle(ShopCategoryTsx1);
+  const animatedStyle = require("../../../../_runtime/metro/01655__.js").useAnimatedStyle(ShopCategoryTsx1);
   const obj3 = { style: null, accessibilityLabel: null, accessibilityState: null, accessible: true, children: null };
   const items3 = [tmp.categoryContainer, animatedStyle];
   obj3.style = items3;
@@ -135,14 +135,14 @@ export function ShopCategorySkeleton() {
   obj3.accessibilityState = { busy: true };
   const items4 = [closure_7(View, { style: tmp.categoryHeaderSkeleton })];
   const obj5 = { style: tmp.productsSkeleton, children: null };
-  const obj2 = require("../../../../_runtime/metro/01654__.js");
+  const obj2 = require("../../../../_runtime/metro/01655__.js");
   const obj4 = { style: tmp.categoryHeaderSkeleton };
   obj5.children = Array.from({ length: 3 }).map((item, index) =>
     metroImportDefault(View, { style: _undefined.productSkeleton }, index),
   );
   items4[1] = closure_7(View, obj5);
   obj3.children = items4;
-  return closure_8(sharedValue(1654).View, obj3);
+  return closure_8(sharedValue(1655).View, obj3);
 }
 export function ShopCategory(category) {
   category = category.category;
@@ -151,11 +151,11 @@ export function ShopCategory(category) {
   let collectiblesAnalyticsContext;
   let isInImprovedMobileShopLoading;
   ({ index, isDarkTheme } = category);
-  analyticsLocations = analyticsLocations(6379)().analyticsLocations;
+  analyticsLocations = analyticsLocations(6380)().analyticsLocations;
   const tmp3 = isInImprovedMobileShopLoading();
-  dependencyMap = category(1501).useNavigation();
+  dependencyMap = category(1502).useNavigation();
   const unpublishedAt = category.unpublishedAt;
-  let obj = category(1501);
+  let obj = category(1502);
   const filteredAndSortedProducts = category(16602).useFilteredAndSortedProducts({
     products: category.products,
     bypassAndroidUnsyncedFilter: category.isOrbsExclusive,
@@ -171,13 +171,13 @@ export function ShopCategory(category) {
   const ref = unpublishedAt.useRef(null);
   const obj4 = category(17508);
   items = [category.storeListingId];
-  const recyclingState = category(7482).useRecyclingState(null, items, () => {
+  const recyclingState = category(7483).useRecyclingState(null, items, () => {
     const current = ref.current;
     if (current != null) {
       current.scrollToOffset({ offset: 0, animated: false });
     }
   });
-  const obj6 = category(7482);
+  const obj6 = category(7483);
   let tmp9 = null != productIndex;
   if (tmp9) {
     tmp9 = productIndex > 0;
@@ -276,16 +276,16 @@ export function ShopCategory(category) {
     const obj15 = { uri: mobileBannerUrl };
     obj14.source = obj15;
     obj14.style = tmp3.imageBackground;
-    tmp15Result = tmp15(tmp(5730), obj14);
+    tmp15Result = tmp15(tmp(5731), obj14);
   }
   const items4 = [tmp15Result];
   const obj13 = { radius: analyticsLocations(575).radii.lg };
   items4[1] = ref(filteredAndSortedProducts, {
     style: tmp3.viewAllIcon,
-    children: ref(category(7558).ChevronSmallRightIcon, { size: "sm", color: "white" }),
+    children: ref(category(7559).ChevronSmallRightIcon, { size: "sm", color: "white" }),
   });
   obj11.children = items4;
-  const items5 = [collectiblesAnalyticsContext(category(6152).PressableOpacity, obj11, category.storeListingId)];
+  const items5 = [collectiblesAnalyticsContext(category(6153).PressableOpacity, obj11, category.storeListingId)];
   const obj17 = {
     ref,
     horizontal: true,
@@ -311,7 +311,7 @@ export function ShopCategory(category) {
   obj17.ListFooterComponent = HeaderAndFooterSpacing;
   obj17.ItemSeparatorComponent = Spacing;
   obj17.initialScrollIndex = productIndex;
-  items5[1] = ref(category(7482).FlashList, obj17);
+  items5[1] = ref(category(7483).FlashList, obj17);
   obj10.children = items5;
   obj9.children = collectiblesAnalyticsContext(filteredAndSortedProducts, obj10);
   return ref(category(11216).CollectiblesAnalyticsProvider, obj9);

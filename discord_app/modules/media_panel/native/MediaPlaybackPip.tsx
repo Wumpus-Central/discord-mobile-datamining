@@ -1,7 +1,7 @@
 // discord_app/modules/media_panel/native/MediaPlaybackPip.tsx
 import nativeDefault from "../../../../discord_common/js/packages/tokens/native.tsx";
 import AnalyticsUtilsDefault from "../../../utils/AnalyticsUtils.tsx";
-import _modDef1654 from "../../../../_runtime/metro/01654__.js";
+import _modDef1655 from "../../../../_runtime/metro/01655__.js";
 import useChannelName from "../../channel/useChannelName.tsx";
 import safeTransitionToDefault from "../../links/safeTransitionTo.native.tsx";
 import PlayIcon2 from "../../../design/components/Icon/native/redesign/generated/PlayIcon.tsx";
@@ -24,8 +24,8 @@ function MediaInfo(message) {
   noop = undefined;
   ({ isVoiceMessage, isControlVisible } = message);
   const tmp = closure_17();
-  const token = message(5607).useToken(first(575).colors.BACKGROUND_SURFACE_HIGH);
-  let obj = message(5607);
+  const token = message(5608).useToken(first(575).colors.BACKGROUND_SURFACE_HIGH);
+  let obj = message(5608);
   items = [ChannelStore, UserStore, RelationshipStore];
   const items1 = [message];
   const stateFromStores = message(504).useStateFromStores(
@@ -79,7 +79,7 @@ function MediaInfo(message) {
           },
           children: str2,
         };
-        const tmp14 = closure_15(tmp2(5634).Text, obj3);
+        const tmp14 = closure_15(tmp2(5635).Text, obj3);
         const obj4 = {
           accessibilityElementsHidden: isControlVisible,
           style: tmp.infoContent,
@@ -104,7 +104,7 @@ function MediaInfo(message) {
           const items4 = [token, `${tmp5}CC`, `${tmp5}00`, `${tmp5}00`, `${tmp5}CC`, token];
           obj8.colors = items4;
           obj8.style = tmp.infoContainerGradient;
-          items3[1] = closure_15(tmp4(5598), obj8);
+          items3[1] = closure_15(tmp4(5599), obj8);
           obj6.children = items3;
           tmp16Result = closure_16(closure_7, obj6);
         }
@@ -112,7 +112,7 @@ function MediaInfo(message) {
         let tmp13Result = null != stateFromStores;
         if (tmp13Result) {
           const obj9 = { variant: "body-xs/medium", color: "text-subtle", lineClamp: 1, children: stateFromStores };
-          tmp13Result = closure_15(tmp2(5634).Text, obj9);
+          tmp13Result = closure_15(tmp2(5635).Text, obj9);
         }
         items5[1] = tmp13Result;
         obj5.children = items5;
@@ -168,7 +168,7 @@ function PiPControls(message) {
   MediaPlaybackPipTsx1.__closure = items2;
   MediaPlaybackPipTsx1.__workletHash = 16892004000938;
   MediaPlaybackPipTsx1.__initData = tmp5;
-  const animatedStyle = require("../../../../_runtime/metro/01654__.js").useAnimatedStyle(MediaPlaybackPipTsx1);
+  const animatedStyle = require("../../../../_runtime/metro/01655__.js").useAnimatedStyle(MediaPlaybackPipTsx1);
   const intl = tmp3(1112).intl;
   const string = intl.string;
   const t = tmp3(1112).t;
@@ -216,7 +216,7 @@ function PiPControls(message) {
   obj4.style = items6;
   items4[2] = closure_15(closure_6, obj4);
   obj2.children = items4;
-  return closure_16(_modDef1654.View, obj2);
+  return closure_16(_modDef1655.View, obj2);
 }
 get_ActivityIndicator = fn(17);
 ({ Easing: hasOwnProperty, StyleSheet, TouchableOpacity: closure_6, View: metroImportDefault } = get_ActivityIndicator);
@@ -225,7 +225,7 @@ const Constants = fn(1071);
 const SquarePIPReferenceDimensions = fn(19410).SquarePIPReferenceDimensions;
 const jsxProd = fn(21);
 ({ jsx: closure_15, jsxs: closure_16 } = jsxProd);
-const createStyles = fn(5043);
+const createStyles = fn(5044);
 let obj2 = {
   container: {
     justifyContent: "center",

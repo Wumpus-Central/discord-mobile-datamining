@@ -1,8 +1,8 @@
 // discord_app/modules/polls/chat/buildPlatformPollResources.native.tsx
 import nativeDefault from "../../../../discord_common/js/packages/tokens/native.tsx";
 import utils_AvatarUtils from "../../../utils/native/AvatarUtils.tsx";
-import _modDef7183 from "../../../../_runtime/metro/07183__.js";
-import _modDef7502 from "../../../../_runtime/metro/07502__.js";
+import _modDef7184 from "../../../../_runtime/metro/07184__.js";
+import _modDef7503 from "../../../../_runtime/metro/07503__.js";
 import renderer_EmbedUtils from "../../messages/native/renderer/EmbedUtils.tsx";
 import apply from "../../../../_runtime/00012_apply.js";
 
@@ -45,8 +45,8 @@ export function buildPlatformPollResources(theme, layoutType) {
     selectedIcon: null,
     checkmarkIcon: null,
   };
-  obj.selectedIcon = renderer_EmbedUtils.getAssetUriForEmbed(_modDef7502);
-  obj.checkmarkIcon = renderer_EmbedUtils.getAssetUriForEmbed(_modDef7183);
+  obj.selectedIcon = renderer_EmbedUtils.getAssetUriForEmbed(_modDef7503);
+  obj.checkmarkIcon = renderer_EmbedUtils.getAssetUriForEmbed(_modDef7184);
   return obj;
 }
 export function getAvatarUrl(currentUser, guildId) {

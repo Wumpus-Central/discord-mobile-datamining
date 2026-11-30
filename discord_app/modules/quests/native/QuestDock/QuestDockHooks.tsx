@@ -2,9 +2,9 @@
 import initialize from "../../../../../discord_common/js/packages/flux/index.tsx";
 import nativeDefault from "../../../../../discord_common/js/packages/tokens/native.tsx";
 import useWindowDimensionsDefault from "../../../screen/useWindowDimensions.native.tsx";
-import _mod1654 from "../../../../../_runtime/metro/01654__.js";
-import _mod1707 from "../../../../../_runtime/metro/01707__.js";
-import asyncRequireImpl from "../../../../../_runtime/02120_asyncRequireImpl.js";
+import _mod1655 from "../../../../../_runtime/metro/01655__.js";
+import _mod1708 from "../../../../../_runtime/metro/01708__.js";
+import asyncRequireImpl from "../../../../../_runtime/02121_asyncRequireImpl.js";
 import ActionSheetActionCreatorsDefault from "../../../action_sheet/native/ActionSheetActionCreators.tsx";
 import useToken from "../../../../design/tokens/native/useToken.tsx";
 import QuestTypes from "../../QuestTypes.tsx";
@@ -28,7 +28,7 @@ import QuestDockStore from "QuestDockStore.tsx";
 const require = globalThis.__r;
 
 require = fn;
-const QuestConstants = fn(6871);
+const QuestConstants = fn(6872);
 ({ DEFAULT_PORTRAIT_ASPECT_RATIO: closure_6, QuestDockMode: metroImportDefault } = QuestConstants);
 const QuestDockConstants = fn(16695);
 ({
@@ -88,7 +88,7 @@ export function useQuestDockModeAnimatedReaction() {
     closure_15,
     cheapWorkletShallowEqual.cheapWorkletShallowEqual,
     height,
-    _mod1707.scheduleOnRN,
+    _mod1708.scheduleOnRN,
     setRestingQuestDockMode,
     questDockWrapperSpecs,
     QuestDockUtils.getQuestDockCollapsedWidth,
@@ -245,7 +245,7 @@ export function useQuestDockModeAnimatedReaction() {
   QuestDockHooksTsx2.__closure = items3;
   QuestDockHooksTsx2.__workletHash = 14570820956228;
   QuestDockHooksTsx2.__initData = tmp14;
-  const animatedReaction = _mod1654.useAnimatedReaction(QuestDockHooksTsx1, QuestDockHooksTsx2);
+  const animatedReaction = _mod1655.useAnimatedReaction(QuestDockHooksTsx1, QuestDockHooksTsx2);
 }
 export function useQuestDockExternalOffset() {
   items = [QuestDockStore];

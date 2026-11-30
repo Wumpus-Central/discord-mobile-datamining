@@ -24,30 +24,30 @@ function SharedUser(user) {
   }
   items[1] = erroredAvatar;
   const items1 = [
-    closure_5(user(1186).Avatar, { style: items, size: user(1186).AvatarSizes.REFRESH_MEDIUM_32, user, guildId: "t" }),
+    closure_5(user(1187).Avatar, { style: items, size: user(1187).AvatarSizes.REFRESH_MEDIUM_32, user, guildId: "t" }),
     ,
   ];
   if (tmp6) {
     const obj4 = { children: null };
     const obj5 = { variant: "body-md/medium", color: "text-muted", style: tmp.recipientDisplayName, children: name };
-    const items2 = [closure_5(tmp5(5634).Text, obj5)];
+    const items2 = [closure_5(tmp5(5635).Text, obj5)];
     const obj6 = { variant: "body-md/medium", color: "text-muted", children: null };
     const intl = tmp5(1112).intl;
     const obj7 = { userName: name };
     obj6.children = intl.format(tmp5(1112).t.RO3T4B, obj7);
-    items2[1] = closure_5(tmp5(5634).Text, obj6);
+    items2[1] = closure_5(tmp5(5635).Text, obj6);
     obj4.children = items2;
     let tmp9Result = closure_7(closure_6, obj4);
   } else {
     const obj8 = { variant: "body-md/medium", color: "text-strong", style: tmp.recipientDisplayName, children: name };
-    tmp9Result = closure_5(tmp5(5634).Text, obj8);
+    tmp9Result = closure_5(tmp5(5635).Text, obj8);
   }
   items1[1] = tmp9Result;
   const obj9 = { variant: "secondary", size: "sm", text: null, icon: null, onPress: null };
   const intl2 = tmp5(1112).intl;
   obj9.text = intl2.string(user(1112).t["g33r/P"]);
-  const obj3 = { style: items, size: user(1186).AvatarSizes.REFRESH_MEDIUM_32, user, guildId: "t" };
-  obj9.icon = closure_5(user(7137).ChatIcon, {
+  const obj3 = { style: items, size: user(1187).AvatarSizes.REFRESH_MEDIUM_32, user, guildId: "t" };
+  obj9.icon = closure_5(user(7138).ChatIcon, {
     size: "xs",
     color: nativeDefault.colors.CONTROL_SECONDARY_TEXT_DEFAULT,
   });
@@ -55,7 +55,7 @@ function SharedUser(user) {
     ActionSheetActionCreatorsDefault.hideActionSheet();
     ChannelActionCreatorsDefault.openPrivateChannel({ recipientIds: user.id });
   };
-  items1[2] = closure_5(user(5641).Button, obj9);
+  items1[2] = closure_5(user(5642).Button, obj9);
   obj2.children = items1;
   return closure_7(View, obj2);
 }
@@ -130,20 +130,20 @@ export default function ReferralProgramShareConfirmationActionSheet(trialCreatio
   const obj3 = {
     startExpanded: true,
     contentStyles: tmp.content,
-    header: closure_5(tmp5(7507).BottomSheetTitleHeader, { title: null }),
+    header: closure_5(tmp5(7508).BottomSheetTitleHeader, { title: null }),
     children: null,
   };
   const obj4 = { children: null };
   const formatResult = intl3.format(tmp5(1112).t.AwGSWl, obj);
   items = [
     closure_5(View, { style: tmp.headerAsset, children: closure_5(tmp5(13897).FistBumpSpotIllustration, {}) }),
-    closure_5(tmp5(5634).Text, {
+    closure_5(tmp5(5635).Text, {
       variant: "heading-lg/semibold",
       color: "mobile-text-heading-primary",
       style: tmp.header,
       children: stringResult,
     }),
-    closure_5(tmp5(5634).Text, {
+    closure_5(tmp5(5635).Text, {
       variant: "body-md/medium",
       color: "text-default",
       style: tmp.subheader,
@@ -164,6 +164,6 @@ export default function ReferralProgramShareConfirmationActionSheet(trialCreatio
   );
   items[3] = closure_5(View, obj8);
   obj4.children = items;
-  obj3.children = closure_7(tmp5(6115).Stack, obj4);
-  return closure_5(tmp5(5271).BottomSheet, obj3);
+  obj3.children = closure_7(tmp5(6116).Stack, obj4);
+  return closure_5(tmp5(5272).BottomSheet, obj3);
 }

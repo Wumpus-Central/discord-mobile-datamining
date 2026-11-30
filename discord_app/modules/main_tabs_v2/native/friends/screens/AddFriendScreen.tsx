@@ -12,7 +12,7 @@ const AnalyticEvents = fn(1071).AnalyticEvents;
 const ContactPermissions = fn(13680).ContactPermissions;
 const jsxProd = fn(21);
 ({ jsx: closure_10, jsxs: closure_11, Fragment: closure_12 } = jsxProd);
-const createStyles = fn(5043);
+const createStyles = fn(5044);
 let obj2 = {
   headerText: { marginTop: 32, marginHorizontal: 16, textAlign: "center" },
   subheaderText: { marginVertical: 8, marginHorizontal: 16, textAlign: "center" },
@@ -72,15 +72,15 @@ export default function AddFriendScreen(navigation) {
     });
     const result = ContactSyncUtils.checkContactPermissions();
     result.then((result) => {
-      const obj = navigation(1379);
+      const obj = navigation(1380);
       let tmp5 =
-        result === constants2.NOT_DETERMINED || (navigation(1379).isAndroid() && result === constants2.UNAUTHORIZED);
+        result === constants2.NOT_DETERMINED || (navigation(1380).isAndroid() && result === constants2.UNAUTHORIZED);
       if (!tmp5) {
         tmp5 = !navigation(13682).isContactSyncEnabled(contactSyncAccount);
         const tmp2Result = navigation(13682);
       }
       dependencyMap(tmp5);
-      const tmp4 = navigation(1379).isAndroid() && result === constants2.UNAUTHORIZED;
+      const tmp4 = navigation(1380).isAndroid() && result === constants2.UNAUTHORIZED;
     });
   }, items);
   const items1 = [closure_10(contactSyncAccount(10593), { absolute: true })];
@@ -94,11 +94,11 @@ export default function AddFriendScreen(navigation) {
   };
   let intl = navigation(1112).intl;
   obj4.children = intl.string(navigation(1112).t.GWMTSE);
-  const items2 = [closure_10(navigation(5634).Text, obj4), , ,];
+  const items2 = [closure_10(navigation(5635).Text, obj4), , ,];
   const obj5 = { style: tmp.subheaderText, variant: "body-sm/medium", color: "text-default", children: null };
   const intl2 = navigation(1112).intl;
   obj5.children = intl2.string(navigation(1112).t["Rn/sLl"]);
-  items2[1] = closure_10(navigation(5634).Text, obj5);
+  items2[1] = closure_10(navigation(5635).Text, obj5);
   items2[2] = closure_10(contactSyncAccount(15267), {
     style: tmp.input,
     autoFocusInput: false,
@@ -108,7 +108,7 @@ export default function AddFriendScreen(navigation) {
   const obj8 = { accessibilityRole: "header", variant: "body-sm/medium", color: "text-default", children: null };
   const intl3 = navigation(1112).intl;
   obj8.children = intl3.string(navigation(1112).t.dukg0Z);
-  const items3 = [closure_10(navigation(5634).Text, obj8)];
+  const items3 = [closure_10(navigation(5635).Text, obj8)];
   let tmp10Result = null;
   if (tmp5) {
     const obj9 = { style: tmp.rowContainer, location: "Add Friend Modal" };

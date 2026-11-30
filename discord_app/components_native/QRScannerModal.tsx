@@ -3,12 +3,12 @@ import nativeDefault from "../../discord_common/js/packages/tokens/native.tsx";
 import util from "../intl/index.native.tsx";
 import URLUtilsDefault from "../utils/URLUtils.tsx";
 import useSafeAreaInsetsDefault from "../modules/safe_area/useSafeAreaInsets.native.tsx";
-import asyncRequireImpl from "../../_runtime/02120_asyncRequireImpl.js";
+import asyncRequireImpl from "../../_runtime/02121_asyncRequireImpl.js";
 import LinkingDefault from "../lib/native/Linking.tsx";
 import QRLoginUtils from "../modules/remote_auth/QRLoginUtils.tsx";
 import actions_AlertActionCreatorsDefault from "../actions/native/AlertActionCreators.tsx";
 import ModalActionCreatorsDefault from "../actions/ModalActionCreators.tsx";
-import _modDef7444 from "../../_runtime/metro/07444__.js";
+import _modDef7445 from "../../_runtime/metro/07445__.js";
 import openUserSettings from "../modules/user_settings/core/native/openUserSettings.tsx";
 import TouchableHitBoxDefault from "../design/void/TouchableHitBox/native/TouchableHitBox.tsx";
 import FamilyCenterNativeUtils from "../modules/parent_tools/native/FamilyCenterNativeUtils.tsx";
@@ -24,10 +24,10 @@ function DCDQRScanner(arg0) {
 get_ActivityIndicator = fn(17);
 ({ View: hasOwnProperty, requireNativeComponent } = get_ActivityIndicator);
 const UserSettingsSections = fn(1071).UserSettingsSections;
-let closure_7 = fn(8214).FAMILY_CENTER_LINK_REQUEST_REGEX;
+let closure_7 = fn(8215).FAMILY_CENTER_LINK_REQUEST_REGEX;
 const jsxProd = fn(21);
 ({ jsx: closure_8, jsxs: closure_9 } = jsxProd);
-const PlatformUtils = fn(1379);
+const PlatformUtils = fn(1380);
 if (PlatformUtils.isAndroid()) {
   let importDefaultResult = QRScannerNativeComponentDefault;
 } else {
@@ -143,8 +143,8 @@ export default function QRScannerModal(showHelp) {
         actions_AlertActionCreatorsDefault.show(obj4);
         tmp9 = importDefault;
       }
-      tmp9(6130).pop();
-      const tmp9Result = tmp9(6130);
+      tmp9(6131).pop();
+      const tmp9Result = tmp9(6131);
     };
     tmp10Result = closure_8(DCDQRScanner, obj3);
     tmp14 = closure_8;
@@ -154,7 +154,7 @@ export default function QRScannerModal(showHelp) {
   const tmp7 = useSafeAreaInsetsDefault();
   let intl = onScanSuccess(1112).intl;
   obj4.accessibilityLabel = intl.string(onScanSuccess(1112).t.cpT0Cq);
-  obj4.source = _modDef7444;
+  obj4.source = _modDef7445;
   const items2 = [tmp12.closeButton, { marginTop: top }];
   obj4.style = items2;
   obj4.onPress = ModalActionCreatorsDefault.pop;
@@ -171,7 +171,7 @@ export default function QRScannerModal(showHelp) {
       const obj7 = { style: tmp12.text, children: null };
       let intl2 = tmp17(1112).intl;
       obj7.children = intl2.string(tmp17(1112).t.dklV0G);
-      obj5.children = tmp14(tmp17(1186).LegacyText, obj7);
+      obj5.children = tmp14(tmp17(1187).LegacyText, obj7);
       tmp14Result = tmp14(closure_5, obj5);
     }
   }

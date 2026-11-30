@@ -13,10 +13,10 @@ require = fn;
 const View = fn(17).View;
 let useNativeCheckoutStore = fn(9119).useNativeCheckoutStore;
 const AnalyticEvents = fn(1071).AnalyticEvents;
-const GiftingOrigin = fn(1389).GiftingOrigin;
+const GiftingOrigin = fn(1390).GiftingOrigin;
 const jsxProd = fn(21);
 ({ jsx: closure_11, jsxs: closure_12 } = jsxProd);
-const createStyles = fn(5043);
+const createStyles = fn(5044);
 let closure_13 = createStyles.createStyles((arg0) => {
   const obj = { container: null, legalCopy: null };
   const merged = Object.assign(nativeDefault.shadows.SHADOW_TOP_HIGH);

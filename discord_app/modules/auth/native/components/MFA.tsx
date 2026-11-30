@@ -19,11 +19,11 @@ export default function ConnectedMFA() {
     obj = {};
   }
   ({ inContainer, isMultiAccount } = obj);
-  const navigation = isMultiAccount(1501).useNavigation();
+  const navigation = isMultiAccount(1502).useNavigation();
   if (inContainer) {
-    inContainer = navigation(7308)();
+    inContainer = navigation(7309)();
   }
-  const obj2 = isMultiAccount(1501);
+  const obj2 = isMultiAccount(1502);
   items = [AuthenticationStore];
   const items1 = [isMultiAccount];
   const stateFromStores = isMultiAccount(504).useStateFromStores(
@@ -70,13 +70,13 @@ export default function ConnectedMFA() {
     obj3.headerRightContainerStyle = tmp13;
     return jsx(isMultiAccount(17309).MFAModal, obj3);
   } else {
-    const tmpResult2 = isMultiAccount(1359);
+    const tmpResult2 = isMultiAccount(1360);
     tmp4(575).space;
-    const isAndroidResult = isMultiAccount(1359).isAndroid();
+    const isAndroidResult = isMultiAccount(1360).isAndroid();
     const space = { paddingLeft: null, paddingTop: null };
-    space.paddingLeft = isMultiAccount(1359).isAndroid() ? space.PX_8 : space.PX_16;
+    space.paddingLeft = isMultiAccount(1360).isAndroid() ? space.PX_8 : space.PX_16;
     space.paddingTop = tmp4(575).space.PX_12;
-    const tmp11 = isMultiAccount(1359).isAndroid() ? space.PX_8 : space.PX_16;
+    const tmp11 = isMultiAccount(1360).isAndroid() ? space.PX_8 : space.PX_16;
   }
   const tmpResult = isMultiAccount(504);
 }

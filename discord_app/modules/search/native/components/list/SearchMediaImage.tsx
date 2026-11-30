@@ -66,7 +66,7 @@ get_ActivityIndicator = fn(17);
 const MessageAttachmentFlags = fn(1071).MessageAttachmentFlags;
 const jsxProd = fn(21);
 ({ jsx: closure_10, Fragment: closure_11, jsxs: closure_12 } = jsxProd);
-const createStyles = fn(5043);
+const createStyles = fn(5044);
 let closure_13 = createStyles.createStyles({
   container: { justifyContent: "center", alignItems: "center" },
   sound: { justifyContent: "center", alignItems: "center" },
@@ -186,10 +186,10 @@ export function SearchAttachmentMediaImage(attachment) {
   if (num == null) {
     num = 0;
   }
-  let hasFlagResult = attachment(1405).hasFlag(num, MessageAttachmentFlags.IS_SPOILER);
+  let hasFlagResult = attachment(1406).hasFlag(num, MessageAttachmentFlags.IS_SPOILER);
   if (!hasFlagResult) {
-    hasFlagResult = tmp2(6849).isChannelSpoilerGated(ChannelStore.getChannel(channelId));
-    const tmp2Result = tmp2(6849);
+    hasFlagResult = tmp2(6850).isChannelSpoilerGated(ChannelStore.getChannel(channelId));
+    const tmp2Result = tmp2(6850);
   }
   dependencyMap = hasFlagResult;
   items = [attachment, enabledHarmTypesBitmaskForChannelAndAuthorId, hasFlagResult];
@@ -202,7 +202,7 @@ export function SearchAttachmentMediaImage(attachment) {
       ),
     items,
   );
-  const obj2 = attachment(1405);
+  const obj2 = attachment(1406);
   const obj3 = {};
   const attachmentUrl = attachment(8811).getAttachmentUrl(attachment);
   const merged1 = Object.assign(merged);
@@ -219,8 +219,8 @@ export function SearchEmbedMediaImage(embed) {
   closure_3 = embed(10682).useEnabledHarmTypesBitmaskForChannelAndAuthorId(channelId, embed.authorId);
   const obj = embed(10682);
   const tmp2 = embed;
-  closure_4 = embed(6849).useIsChannelSpoilerGated(ChannelStore.getChannel(channelId));
-  const obj2 = embed(6849);
+  closure_4 = embed(6850).useIsChannelSpoilerGated(ChannelStore.getChannel(channelId));
+  const obj2 = embed(6850);
   items = [SearchMessageStore];
   let video = embed.thumbnail;
   const stateFromStores = embed(504).useStateFromStores(items, () => {

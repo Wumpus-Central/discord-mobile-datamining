@@ -59,12 +59,12 @@ let closure_6 = async function _sendShareMessage(arg0) {
               originalUri: uri.uri,
               mimeType: uri.mimeType,
               filename: uri.name,
-              platform: closure_0(8127).UploadPlatform.REACT_NATIVE,
+              platform: closure_0(8128).UploadPlatform.REACT_NATIVE,
               width: uri.width,
               height: uri.height,
               preTranscodeSourceSize: uri.originalSize,
             };
-            const cloudUpload = new closure_0(8125).CloudUpload(size, guildId.id);
+            const cloudUpload = new closure_0(8126).CloudUpload(size, guildId.id);
             return cloudUpload;
           });
           c1 = closure_130_2;
@@ -90,7 +90,7 @@ let closure_6 = async function _sendShareMessage(arg0) {
               guildId(10064).setUploads({ channelId, uploads, draftType: uploads.ChannelMessage, resetState: true });
               const obj3 = guildId(10064);
               const obj4 = { channelId, uploads, draftType: uploads.ChannelMessage, resetState: true };
-              guildId(8180).saveDraft(channelId, dependencyMap, uploads.ChannelMessage);
+              guildId(8181).saveDraft(channelId, dependencyMap, uploads.ChannelMessage);
             },
           };
           c4 = 2;
@@ -117,8 +117,8 @@ let closure_6 = async function _sendShareMessage(arg0) {
     }
   }
 };
-const DraftType = fn(8117).DraftType;
-const MessageSendLocation = fn(5048).MessageSendLocation;
+const DraftType = fn(8118).DraftType;
+const MessageSendLocation = fn(5049).MessageSendLocation;
 let size = fn(2);
 const result = size.fileFinishedImporting("modules/share/native/ShareUtils.tsx");
 

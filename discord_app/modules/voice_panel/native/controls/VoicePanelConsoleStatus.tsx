@@ -1,6 +1,6 @@
 // discord_app/modules/voice_panel/native/controls/VoicePanelConsoleStatus.tsx
 import nativeDefault from "../../../../../discord_common/js/packages/tokens/native.tsx";
-import _modDef1654 from "../../../../../_runtime/metro/01654__.js";
+import _modDef1655 from "../../../../../_runtime/metro/01655__.js";
 import native from "../../../../../discord_common/js/packages/design/native.tsx";
 import NativeViewDefault from "../../../core/native/NativeView.tsx";
 import VoicePanelStateContextDefault from "../VoicePanelStateContext.tsx";
@@ -200,7 +200,7 @@ const EDGE_GUTTER = fn(11795).EDGE_GUTTER;
 const CONTROLS_HEIGHT = fn(11790).CONTROLS_HEIGHT;
 const jsxProd = fn(21);
 ({ jsx: closure_6, jsxs: metroImportDefault } = jsxProd);
-const createStyles = fn(5043);
+const createStyles = fn(5044);
 let obj2 = {
   consoleParentContainer: {
     zIndex: 1,

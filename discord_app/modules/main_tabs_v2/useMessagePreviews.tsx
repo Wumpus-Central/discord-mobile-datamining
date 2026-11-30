@@ -54,10 +54,10 @@ export default function useMessagePreview(guild_id, arg1) {
     disabled = useIsNsfwGatedDefault(guild_id);
   }
   if (!disabled) {
-    disabled = stateFromStores === tmp(5704).MessagePreviewTypes.NONE;
+    disabled = stateFromStores === tmp(5705).MessagePreviewTypes.NONE;
   }
   if (!disabled) {
-    let tmp6 = stateFromStores === tmp(5704).MessagePreviewTypes.UNREADS;
+    let tmp6 = stateFromStores === tmp(5705).MessagePreviewTypes.UNREADS;
     if (tmp6) {
       if (unread == null) {
         unread = stateFromStores1;

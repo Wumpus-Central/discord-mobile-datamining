@@ -10,7 +10,7 @@ const View = fn(17).View;
 let closure_5 = fn(10629).NOTIFICATION_PREVIEW_LINE_CLAMP;
 const jsxProd = fn(21);
 ({ jsx: closure_6, jsxs: metroImportDefault } = jsxProd);
-const createStyles = fn(5043);
+const createStyles = fn(5044);
 let obj = { iconContainer: null, actions: null };
 let size = {
   width: 40,
@@ -38,7 +38,7 @@ export default noop.memo(function StageSpeakInviteNotification(notification) {
   const channel = notification.channel;
   guild = notification.guild;
   const tmp = closure_8();
-  let stringResult = guild(5659)(channel);
+  let stringResult = guild(5660)(channel);
   if (stringResult == null) {
     const intl = channel(1112).intl;
     stringResult = intl.string(channel(1112).t["/YzI63"]);
@@ -89,7 +89,7 @@ export default noop.memo(function StageSpeakInviteNotification(notification) {
   const obj7 = {
     size: "sm",
     variant: "secondary",
-    icon: ref(channel(7247).XSmallIcon, {}),
+    icon: ref(channel(7248).XSmallIcon, {}),
     accessibilityLabel: null,
     onPress: null,
   };
@@ -99,11 +99,11 @@ export default noop.memo(function StageSpeakInviteNotification(notification) {
     const result = StageChannelActionCreators.audienceAckRequestToSpeak(channel, true);
     callback("declined");
   };
-  const items4 = [ref(channel(7944).IconButton, obj7)];
+  const items4 = [ref(channel(7945).IconButton, obj7)];
   const obj8 = {
     size: "sm",
     variant: "primary",
-    icon: ref(channel(7491).CheckmarkSmallIcon, { color: "white" }),
+    icon: ref(channel(7492).CheckmarkSmallIcon, { color: "white" }),
     accessibilityLabel: null,
     onPress: null,
   };
@@ -113,9 +113,9 @@ export default noop.memo(function StageSpeakInviteNotification(notification) {
     speakOnStageDefault(channel);
     callback("accepted");
   };
-  items4[1] = ref(channel(7944).IconButton, obj8);
+  items4[1] = ref(channel(7945).IconButton, obj8);
   obj6.children = items4;
-  obj3.rightAccessory = callback(channel(6115).Stack, obj6);
+  obj3.rightAccessory = callback(channel(6116).Stack, obj6);
   const obj9 = {
     variant: "heading-sm/medium",
     color: "text-subtle",
@@ -124,7 +124,7 @@ export default noop.memo(function StageSpeakInviteNotification(notification) {
   };
   const intl4 = channel(1112).intl;
   obj9.children = intl4.string(channel(1112).t.Ul1RJQ);
-  obj3.children = ref(channel(5634).Text, obj9);
+  obj3.children = ref(channel(5635).Text, obj9);
   obj3.onPress = function onPress() {
     StageChannelActionCreatorExtras.openStageChannel(channel);
     callback("notification_clicked");

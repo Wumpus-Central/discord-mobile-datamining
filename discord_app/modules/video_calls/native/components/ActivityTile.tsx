@@ -276,9 +276,9 @@ const Constants = fn(1071);
 let ActivityLayoutMode = fn(10193).ActivityLayoutMode;
 const jsxProd = fn(21);
 ({ jsx: closure_10, jsxs: closure_11 } = jsxProd);
-const XSMALL = fn(1186).AvatarSizes.XSMALL;
-const androidRippleConfig = fn(1190).getThemedRippleConfig({ foreground: true });
-const createStyles = fn(5043);
+const XSMALL = fn(1187).AvatarSizes.XSMALL;
+const androidRippleConfig = fn(1191).getThemedRippleConfig({ foreground: true });
+const createStyles = fn(5044);
 let obj2 = {
   pressableOpacity: null,
   activityPreview: null,
@@ -320,7 +320,7 @@ let obj4 = {
   marginRight: 16,
 };
 obj2.overflow = {
-  height: fn(1186).AVATAR_SIZE_MAP[XSMALL],
+  height: fn(1187).AVATAR_SIZE_MAP[XSMALL],
   backgroundColor: nativeDefault.colors.BACKGROUND_MOD_NORMAL,
 };
 obj2.buttonWrapper = { marginTop: 8, alignSelf: "center" };

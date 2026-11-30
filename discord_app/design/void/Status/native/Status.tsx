@@ -1,6 +1,6 @@
 // discord_app/design/void/Status/native/Status.tsx
 import nativeDefault from "../../../../../discord_common/js/packages/tokens/native.tsx";
-import _mod1654 from "../../../../../_runtime/metro/01654__.js";
+import _mod1655 from "../../../../../_runtime/metro/01655__.js";
 import spring_spring from "../../../animation/reanimated/spring/spring.tsx";
 import FastImageDefault from "../../../../components_native/common/FastImage.tsx";
 import EllipsisDefault from "../../Ellipsis/native/Ellipsis.tsx";
@@ -17,11 +17,11 @@ import useFlashListAnimationDisabler from "../../../../modules/main_tabs_v2/nati
 import _slicedToArray from "../../../../../_runtime/metro/00032__.js";
 import noop from "../../../../../_runtime/metro/00019__.js";
 
-const _modDef1654 = _mod1654;
+const _modDef1655 = _mod1655;
 
 require = fn;
 const View = fn(17).View;
-const STATUS_PADDING = fn(1187).STATUS_PADDING;
+const STATUS_PADDING = fn(1188).STATUS_PADDING;
 const StatusTypes = fn(1071).StatusTypes;
 const ChannelAnimationConstants = fn(14940);
 ({
@@ -31,9 +31,9 @@ const ChannelAnimationConstants = fn(14940);
 } = ChannelAnimationConstants);
 const jsxProd = fn(21);
 ({ jsx: closure_10, jsxs: closure_11 } = jsxProd);
-let createStyles = fn(5043);
+let createStyles = fn(5044);
 let closure_12 = createStyles.createStyles({ statusIcon: { width: "100%", height: "100%" } });
-createStyles = fn(5043);
+createStyles = fn(5044);
 let closure_13 = createStyles.createStyles((items, arg1) => {
   const statusTypingDimensions = Status_StatusUtils.getStatusTypingDimensions(items);
   ({ height, dotSize } = statusTypingDimensions);
@@ -196,11 +196,11 @@ export function StatusWithTyping(status) {
   StatusTsx1.__workletHash = 2666349708804;
   StatusTsx1.__initData = tmp13;
   let num2 = 1;
-  const animatedStyle = _mod1654.useAnimatedStyle(StatusTsx1);
+  const animatedStyle = _mod1655.useAnimatedStyle(StatusTsx1);
   if (typing) {
     num2 = 0;
   }
-  const tmp5Result3 = _mod1654;
+  const tmp5Result3 = _mod1655;
   const items2 = [closure_15, spring_spring.withSpring, num2, React6];
   c0 = undefined;
   c1 = undefined;
@@ -216,7 +216,7 @@ export function StatusWithTyping(status) {
   StatusTsx2.__closure = items3;
   StatusTsx2.__workletHash = 15237621584231;
   StatusTsx2.__initData = tmp23;
-  const animatedStyle1 = _mod1654.useAnimatedStyle(StatusTsx2);
+  const animatedStyle1 = _mod1655.useAnimatedStyle(StatusTsx2);
   const obj2 = { style: null, collapsable: false, children: null };
   const items4 = [size2, animatedStyle, style];
   obj2.style = items4;
@@ -226,13 +226,13 @@ export function StatusWithTyping(status) {
     obj3.style = rect;
     ({ ellipsis: obj8.style, ellipsisDot: obj8.dotStyle } = tmp2);
     obj3.children = refs(EllipsisDefault, { style: null, dotStyle: null, disableScale: true });
-    typing = refs(_modDef1654.View, obj3);
+    typing = refs(_modDef1655.View, obj3);
     const obj4 = { style: null, dotStyle: null, disableScale: true };
   }
   const items5 = [typing];
   const obj5 = { style: animatedStyle1, children: null };
   const obj6 = { style: tmp.statusIcon, source: null, resizeMode: "stretch" };
-  const tmp5Result4 = _mod1654;
+  const tmp5Result4 = _mod1655;
   if (streaming) {
     let tmp3Result2 = _modDef15602;
   } else if (flag2) {
@@ -254,7 +254,7 @@ export function StatusWithTyping(status) {
   }
   obj6.source = tmp3Result2;
   obj5.children = refs(FastImageDefault, obj6);
-  items5[1] = refs(_modDef1654.View, obj5);
+  items5[1] = refs(_modDef1655.View, obj5);
   obj2.children = items5;
-  return closure_1_11(_modDef1654.View, obj2);
+  return closure_1_11(_modDef1655.View, obj2);
 }

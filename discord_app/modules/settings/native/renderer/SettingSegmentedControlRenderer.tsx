@@ -12,7 +12,7 @@ const View = fn(17).View;
 const NodeType = fn(11973).NodeType;
 const jsxProd = fn(21);
 ({ jsx: closure_8, Fragment: closure_9, jsxs: closure_10 } = jsxProd);
-const createStyles = fn(5043);
+const createStyles = fn(5044);
 let obj2 = {
   controlContainer: {
     paddingHorizontal: nativeDefault.space.PX_16,
@@ -30,7 +30,7 @@ export default function SettingSegmentedControl(node) {
   settings = undefined;
   ({ defaultIndex: c0, settings } = node.node);
   let tmp = closure_11();
-  const tmp3 = settings(8487)();
+  const tmp3 = settings(8488)();
   const width = tmp3.width;
   let num = 0;
   ({ ref, onLayout } = tmp3);

@@ -19,10 +19,10 @@ function EducationCoachmarkImg() {
   );
 }
 const View = fn(17).View;
-const ContentDismissActionType = fn(4889).ContentDismissActionType;
+const ContentDismissActionType = fn(4890).ContentDismissActionType;
 const jsx = fn(21).jsx;
-let closure_9 = fn(4876).DismissibleContent.SUPER_REACTION_TOGGLE_EDUCATION_MOBILE;
-const createStyles = fn(5043);
+let closure_9 = fn(4877).DismissibleContent.SUPER_REACTION_TOGGLE_EDUCATION_MOBILE;
+const createStyles = fn(5044);
 let obj2 = { upsellImageContainer: null };
 let size = {
   backgroundColor: nativeDefault.colors.BACKGROUND_BRAND,
@@ -48,7 +48,7 @@ export default function useBurstToggleCoachmark(targetRef) {
   } else {
     items2 = [];
   }
-  obj2 = first(2174);
+  obj2 = first(2175);
   const tmp5 = _slicedToArray(first(9562).useSelectedDismissibleContent(items2), 2);
   first = tmp5[0];
   closure_1 = tmp7;

@@ -1,7 +1,7 @@
 // discord_app/modules/content_inventory/memberlist/useHeroColors.tsx
 import _modDef671 from "../../../../_runtime/metro/00671__.js";
 import utils_ColorUtils from "../../../../discord_common/js/shared/utils/ColorUtils.tsx";
-import tinycolorDefault from "../../../../_runtime/06321_tinycolor.js";
+import tinycolorDefault from "../../../../_runtime/06322_tinycolor.js";
 import _slicedToArray from "../../../../_runtime/metro/00032__.js";
 import noop from "../../../../_runtime/metro/00019__.js";
 import AccessibilityStore from "../../a11y/AccessibilityStore.tsx";
@@ -21,7 +21,7 @@ export default function useHeroColors(pendingAvatarSrc) {
   let obj2 = first(504);
   const fallbackHeroColor = first(8844).getFallbackHeroColor(stateFromStores1, stateFromStores);
   let obj3 = first(8844);
-  let tmp4 = _slicedToArray(first(6369).useAvatarColors(pendingAvatarSrc, fallbackHeroColor), 2);
+  let tmp4 = _slicedToArray(first(6370).useAvatarColors(pendingAvatarSrc, fallbackHeroColor), 2);
   first = tmp4[0];
   closure_1 = tmp6;
   const items2 = [first, tmp4[1]];
@@ -80,7 +80,7 @@ export function getHeroColors(game_name) {
   if (AccessibilityStore.desaturateUserColors) {
     num = AccessibilityStore.saturation;
   }
-  const useColorStore = tmp2(6369).useColorStore;
+  const useColorStore = tmp2(6370).useColorStore;
   const arr = useColorStore.getState().palette[game_name];
   let mapped;
   if (arr != null) {

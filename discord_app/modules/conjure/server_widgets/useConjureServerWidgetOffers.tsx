@@ -369,7 +369,7 @@ export default function useConjureServerWidgetOffers() {
   );
   const items8 = [stateFromStores2, stateFromStores4, stateFromStores5, tmp10Result];
   return noop.useMemo(() => {
-    const found = closure_1.filter((item) => item instanceof stateFromStores2(6174).ApplicationWidget);
+    const found = closure_1.filter((item) => item instanceof stateFromStores2(6175).ApplicationWidget);
     const map = new Map();
     const iter = stateFromStores2[Symbol.iterator]();
     const nextResult = iter.next();

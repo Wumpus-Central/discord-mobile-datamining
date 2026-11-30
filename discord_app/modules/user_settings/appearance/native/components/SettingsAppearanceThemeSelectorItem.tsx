@@ -109,7 +109,7 @@ const View = fn(17).View;
 const ThemeTypes = fn(1082).ThemeTypes;
 const jsxProd = fn(21);
 ({ jsx: closure_6, jsxs: metroImportDefault } = jsxProd);
-let createStyles = fn(5043);
+let createStyles = fn(5044);
 let obj2 = {
   rippleColor: { color: nativeDefault.unsafe_rawColors.TRANSPARENT },
   themeSelectorItemContainer: {
@@ -135,7 +135,7 @@ let size = {
 };
 obj2.newRedCircle = size;
 let closure_8 = createStyles.createStyles(obj2);
-createStyles = fn(5043);
+createStyles = fn(5044);
 let closure_9 = createStyles.createStyles((arg0) => {
   const obj = {
     themeSelectorGradientBackground: { justifyContent: "center", width: "100%", height: "100%" },

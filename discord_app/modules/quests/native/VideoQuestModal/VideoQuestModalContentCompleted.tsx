@@ -18,7 +18,7 @@ get_ActivityIndicator = fn(17);
 const jsxProd = fn(21);
 ({ jsx: metroImportDefault, jsxs: closure_8 } = jsxProd);
 let closure_9 = { mass: 1.9, damping: 18, stiffness: 80, overshootClamping: false };
-const createStyles = fn(5043);
+const createStyles = fn(5044);
 let obj = {
   wrapper: { flexGrow: 1, flexShrink: 1 },
   headerContentCopy: { flexGrow: 1, flexShrink: 1 },
@@ -97,16 +97,16 @@ export default noop.memo(function VideoQuestModalContentCompleted(onRestartVideo
   const obj5 = { quest, onSuccess: ProductPurchaseSuccessActionCreatorsDefault.close, sourceQuestContent };
   const isQuestAccessSuspended = require("hooks/QuestHooks").useIsQuestAccessSuspended();
   const tmp2Result = require("hooks/QuestHooks");
-  const sharedValue = require("../../../../../_runtime/metro/01654__.js").useSharedValue(0);
-  const tmp2Result5 = require("../../../../../_runtime/metro/01654__.js");
+  const sharedValue = require("../../../../../_runtime/metro/01655__.js").useSharedValue(0);
+  const tmp2Result5 = require("../../../../../_runtime/metro/01655__.js");
   let items1 = [
     closure_11,
-    require("../../../../../_runtime/metro/01654__.js").withDelay,
+    require("../../../../../_runtime/metro/01655__.js").withDelay,
     125,
     require("spring/spring").withSpring,
     sharedValue,
     closure_9,
-    require("../../../../../_runtime/metro/01654__.js").interpolate,
+    require("../../../../../_runtime/metro/01655__.js").interpolate,
     75,
   ];
   _require = undefined;
@@ -136,13 +136,13 @@ export default noop.memo(function VideoQuestModalContentCompleted(onRestartVideo
   VideoQuestModalContentCompletedTsx1.__workletHash = 11129747434457;
   VideoQuestModalContentCompletedTsx1.__initData = tmp11;
   const items3 = [sharedValue];
-  const animatedStyle = require("../../../../../_runtime/metro/01654__.js").useAnimatedStyle(
+  const animatedStyle = require("../../../../../_runtime/metro/01655__.js").useAnimatedStyle(
     VideoQuestModalContentCompletedTsx1,
   );
   const effect = obj2.useEffect(() => {
     const result = _undefined3.set(1);
   }, items3);
-  const tmp2Result6 = require("../../../../../_runtime/metro/01654__.js");
+  const tmp2Result6 = require("../../../../../_runtime/metro/01655__.js");
   let isShareableQuestResult = require("utils/QuestUtils").isShareableQuest(quest.config);
   noop = isShareableQuestResult;
   const items4 = [isShareableQuestResult, quest.id];
@@ -157,7 +157,7 @@ export default noop.memo(function VideoQuestModalContentCompleted(onRestartVideo
   const layoutEffect = obj2.useLayoutEffect(() => {
     _undefined(_undefined3[17]).applyOrientationLock("PORTRAIT");
   }, []);
-  const height = tmp5(8620)(obj2.useContext(tmp2(16696).QuestDockGestureContext).windowDimensions).height;
+  const height = tmp5(8621)(obj2.useContext(tmp2(16696).QuestDockGestureContext).windowDimensions).height;
   let str = "md";
   if (height >= 760) {
     let str2 = "lg";
@@ -229,12 +229,12 @@ export default noop.memo(function VideoQuestModalContentCompleted(onRestartVideo
           tmp5Result = tmp5(16725);
         }
         obj14.onPressDisabled = tmp5Result;
-        tmp28Result = closure_7(tmp2(5641).Button, obj14);
+        tmp28Result = closure_7(tmp2(5642).Button, obj14);
       }
       items9[1] = tmp28Result;
       obj13.children = items9;
-      obj12.children = closure_8(tmp2(6115).Stack, obj13);
-      const items10 = [closure_7(tmp5(1654).View, obj12)];
+      obj12.children = closure_8(tmp2(6116).Stack, obj13);
+      const items10 = [closure_7(tmp5(1655).View, obj12)];
       const obj15 = { style: null, children: null };
       const items11 = [,];
       ({ content: arr13[0], contentEndCard: arr13[1] } = tmp);
@@ -251,20 +251,20 @@ export default noop.memo(function VideoQuestModalContentCompleted(onRestartVideo
         color: "mobile-text-heading-primary",
         children: quest.config.messages.gameTitle,
       };
-      const items12 = [closure_7(tmp2(5634).Heading, obj18)];
+      const items12 = [closure_7(tmp2(5635).Heading, obj18)];
       const obj19 = { variant: "body-sm/medium", color: "text-subtle", children: quest.config.messages.gamePublisher };
-      items12[1] = closure_7(tmp2(5634).Text, obj19);
+      items12[1] = closure_7(tmp2(5635).Text, obj19);
       obj17.children = items12;
-      const items13 = [closure_8(tmp2(6115).Stack, obj17)];
+      const items13 = [closure_8(tmp2(6116).Stack, obj17)];
       const obj20 = { accessibilityRole: "button", accessibilityLabel: null, onPress: null, children: null };
       const intl4 = tmp2(1112).intl;
       obj20.accessibilityLabel = intl4.string(tmp2(1112).t.YsCuyF);
       obj20.onPress = onRestartVideo.onRestartVideo;
       const obj21 = { color: tmp5(575).colors.INTERACTIVE_TEXT_DEFAULT };
       obj20.children = closure_7(tmp2(10687).RetryIcon, obj21);
-      items13[1] = closure_7(tmp2(6152).PressableOpacity, obj20);
+      items13[1] = closure_7(tmp2(6153).PressableOpacity, obj20);
       obj16.children = items13;
-      const items14 = [closure_8(tmp2(6115).Stack, obj16), ,];
+      const items14 = [closure_8(tmp2(6116).Stack, obj16), ,];
       let tmp28Result2 = null != memo;
       if (tmp28Result2) {
         const obj22 = { accessibilityRole: "button", accessibilityLabel: null, onPress: null, children: null };
@@ -277,8 +277,8 @@ export default noop.memo(function VideoQuestModalContentCompleted(onRestartVideo
         const obj24 = { style: tmp.image, source: null, resizeMode: "cover" };
         const obj25 = { uri: memo.url };
         obj24.source = obj25;
-        obj22.children = closure_7(tmp5(5730), obj24);
-        tmp28Result2 = closure_7(tmp2(6152).PressableOpacity, obj22);
+        obj22.children = closure_7(tmp5(5731), obj24);
+        tmp28Result2 = closure_7(tmp2(6153).PressableOpacity, obj22);
       }
       items14[1] = tmp28Result2;
       const obj26 = { direction: "horizontal", spacing: tmp5(575).space.PX_16, align: "center", children: null };
@@ -290,7 +290,7 @@ export default noop.memo(function VideoQuestModalContentCompleted(onRestartVideo
         },
         text: tmp2(9915).getExternalCtaLabel(quest),
       };
-      const items15 = [closure_7(tmp2(5641).Button, obj27)];
+      const items15 = [closure_7(tmp2(5642).Button, obj27)];
       if (isShareableQuestResult) {
         const obj28 = { accessibilityRole: "button", accessibilityLabel: null, onPress: null, children: null };
         const intl6 = tmp2(1112).intl;
@@ -298,11 +298,11 @@ export default noop.memo(function VideoQuestModalContentCompleted(onRestartVideo
         obj28.onPress = callback;
         const obj29 = { color: tmp5(575).colors.INTERACTIVE_TEXT_DEFAULT };
         obj28.children = closure_7(tmp2(12880).ShareIcon, obj29);
-        isShareableQuestResult = closure_7(tmp2(6152).PressableOpacity, obj28);
+        isShareableQuestResult = closure_7(tmp2(6153).PressableOpacity, obj28);
       }
       items15[1] = isShareableQuestResult;
       obj26.children = items15;
-      items14[2] = closure_8(tmp2(6115).Stack, obj26);
+      items14[2] = closure_8(tmp2(6116).Stack, obj26);
       obj15.children = items14;
       items10[1] = closure_8(c6, obj15);
       obj11.children = items10;
@@ -321,7 +321,7 @@ export default noop.memo(function VideoQuestModalContentCompleted(onRestartVideo
           return obj;
         }
       }
-      return closure_8(tmp2(7480).SafeAreaPaddingView, obj6);
+      return closure_8(tmp2(7481).SafeAreaPaddingView, obj6);
     }
   }
   const obj30 = { style: tmp.contentRewards, ref, onLayout, children: null };
@@ -344,7 +344,7 @@ export default noop.memo(function VideoQuestModalContentCompleted(onRestartVideo
     stringResult = string(t.qyKLdg);
   }
   obj31.children = stringResult;
-  obj31 = closure_7(tmp2(5634).Heading, obj31);
+  obj31 = closure_7(tmp2(5635).Heading, obj31);
   items16[1] = obj31;
   obj30.children = items16;
   closure_8(c6, obj30);

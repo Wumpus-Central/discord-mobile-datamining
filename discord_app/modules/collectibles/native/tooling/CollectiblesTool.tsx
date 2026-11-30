@@ -138,10 +138,10 @@ get_ActivityIndicator = fn(17);
 ({ ScrollView: hasOwnProperty, View: closure_6 } = get_ActivityIndicator);
 let closure_11 = fn(9493).useFramePreviewOverrideStore;
 const application_id = fn(1071).COLLECTIBLES_APPLICATION_ID;
-const PremiumGiftStyles = fn(1389).PremiumGiftStyles;
+const PremiumGiftStyles = fn(1390).PremiumGiftStyles;
 const jsxProd = fn(21);
 ({ jsx: closure_14, jsxs: closure_15 } = jsxProd);
-const createStyles = fn(5043);
+const createStyles = fn(5044);
 let obj2 = {
   container: { flex: 1, backgroundColor: nativeDefault.colors.BACKGROUND_BASE_LOW },
   scrollContainer: null,

@@ -1,5 +1,5 @@
 // discord_app/modules/voice_channel_apps/native/VoiceChannelAppHeaderButtons.tsx
-import _modDef4343 from "../VoiceChannelApps.messages.js";
+import _modDef4344 from "../VoiceChannelApps.messages.js";
 import _modDef10316 from "../../../../_runtime/metro/10316__.js";
 import VoiceChannelAppActionCreators from "../VoiceChannelAppActionCreators.tsx";
 import VoicePanelIconButtonDefault from "../../voice_panel/native/shared/VoicePanelIconButton.tsx";
@@ -23,7 +23,7 @@ export default function VoiceChannelAppHeaderButtons(arg0) {
   let tmp7Result = null;
   if (voiceChannelAppAvailable) {
     const obj4 = {
-      icon: importDefault(voiceChannelAppVisible ? 17448 : 7101),
+      icon: importDefault(voiceChannelAppVisible ? 17448 : 7102),
       accessibilityLabel: null,
       onPress: null,
     };
@@ -31,7 +31,7 @@ export default function VoiceChannelAppHeaderButtons(arg0) {
     if (voiceChannelAppVisible) {
       let ZtYyOx = tmp(1112).t["3jrUBj"];
     } else {
-      ZtYyOx = _modDef4343.ZtYyOx;
+      ZtYyOx = _modDef4344.ZtYyOx;
     }
     obj4.accessibilityLabel = intl.string(ZtYyOx);
     obj4.onPress = function onPress() {
@@ -42,7 +42,7 @@ export default function VoiceChannelAppHeaderButtons(arg0) {
     if (voiceChannelAppOpen) {
       const obj5 = { icon: _modDef10316, accessibilityLabel: null, onPress: null };
       const intl2 = tmp(1112).intl;
-      obj5.accessibilityLabel = intl2.string(_modDef4343["D+wwh8"]);
+      obj5.accessibilityLabel = intl2.string(_modDef4344["D+wwh8"]);
       obj5.onPress = function onPress() {
         return VoiceChannelAppActionCreators.closeVoiceChannelApp(id);
       };

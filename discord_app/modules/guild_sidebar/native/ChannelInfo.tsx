@@ -71,7 +71,7 @@ function DurationInfo(channel) {
 const Constants = fn(1071);
 ({ GuildFeatures: closure_8, Permissions: closure_9, Fonts } = Constants);
 const jsx = fn(21).jsx;
-const createStyles = fn(5043);
+const createStyles = fn(5044);
 let closure_11 = createStyles.createStyles({
   activeTimestamp: { fontFamily: Fonts.CODE_NORMAL, fontSize: 12, lineHeight: 16 },
 });
@@ -132,9 +132,9 @@ export default function ChannelInfo(channel) {
         }
         if (hasItem) {
           if (tmpResult.hasStream(voiceStates)) {
-            tmp11Result = jsx(tmp(1186).LiveTag, {});
+            tmp11Result = jsx(tmp(1187).LiveTag, {});
           }
-          tmpResult = tmp(6802);
+          tmpResult = tmp(6803);
         }
       }
     }

@@ -97,7 +97,7 @@ export default function GuildSettingsModalIntegrationWebhooks(guild) {
         return closure_1_10(guild(closure_2[14]).TableRowGroup, obj, channel.id);
       }),
     };
-    let tmp10Result = closure_10(tmp4(6115).Stack, obj4);
+    let tmp10Result = closure_10(tmp4(6116).Stack, obj4);
   } else {
     tmp10Result = null;
     if (!stateFromStores) {
@@ -122,5 +122,5 @@ export default function GuildSettingsModalIntegrationWebhooks(guild) {
   obj7.title = intl2.string(guild(1112).t["t9ZX/I"]);
   const items8 = [closure_10(id(20082), obj7), tmp10Result];
   obj6.children = items8;
-  return closure_11(guild(6115).Stack, obj6);
+  return closure_11(guild(6116).Stack, obj6);
 }

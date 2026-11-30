@@ -52,7 +52,7 @@ const Constants = fn(1071);
 } = Constants);
 const jsxProd = fn(21);
 ({ jsx: closure_14, jsxs: closure_15 } = jsxProd);
-const createStyles = fn(5043);
+const createStyles = fn(5044);
 let obj2 = {
   container: { padding: 16 },
   header: { alignItems: "center", paddingTop: 8, paddingBottom: 16 },
@@ -94,14 +94,14 @@ export default function GuildProgressActionSheet(guild) {
             return obj3;
           } else {
             let base64;
-            tmp5(8574).init(View);
-            const obj6 = tmp5(8574);
+            tmp5(8575).init(View);
+            const obj6 = tmp5(8575);
             tmp2(13467).hideActionSheet(id.id);
             const obj7 = tmp2(13467);
             const obj4 = { size };
             dependencyMap = 1;
             c3 = 1;
-            const obj5 = { value: tmp5(8137).openImagePicker(obj4), done: false };
+            const obj5 = { value: tmp5(8138).openImagePicker(obj4), done: false };
             return obj5;
           }
         } else if (arg0 === 1) {
@@ -114,8 +114,8 @@ export default function GuildProgressActionSheet(guild) {
         } else {
           base64 = value.base64;
           if (null != base64) {
-            tmp5(8574).updateIcon(closure_129_5, base64);
-            const obj = tmp5(8574);
+            tmp5(8575).updateIcon(closure_129_5, base64);
+            const obj = tmp5(8575);
           }
           c3 = 3;
           return { value: "JSON", done: "JSON" };

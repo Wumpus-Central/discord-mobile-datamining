@@ -1,6 +1,6 @@
 // discord_app/modules/checkpoint/native/components/share/CheckpointShareActionSheet.tsx
 import nativeDefault from "../../../../../../discord_common/js/packages/tokens/native.tsx";
-import _modDef3495 from "../../../Checkpoint2026.messages.js";
+import _modDef3496 from "../../../Checkpoint2026.messages.js";
 import ActionSheetActionCreatorsDefault from "../../../../action_sheet/native/ActionSheetActionCreators.tsx";
 import checkpoint_CheckpointMessageComponentUtils from "../../../CheckpointMessageComponentUtils.tsx";
 import CheckpointCardTypes from "../../../../../../discord_common/js/shared/shared-constants/CheckpointCardTypes.tsx";
@@ -11,14 +11,14 @@ import noop from "../../../../../../_runtime/metro/00019__.js";
 require = fn;
 get_ActivityIndicator = fn(17);
 ({ ScrollView: hasOwnProperty, View: closure_6 } = get_ActivityIndicator);
-const ACTION_SHEET_MAX_WIDTH = fn(5272).ACTION_SHEET_MAX_WIDTH;
+const ACTION_SHEET_MAX_WIDTH = fn(5273).ACTION_SHEET_MAX_WIDTH;
 const jsxProd = fn(21);
 ({ jsx: closure_8, jsxs: closure_9 } = jsxProd);
 let obj = {};
-obj[fn(6421).CheckpointCardTypes.DEFAULT] = _modDef3495.DZQzJn;
-obj[fn(6421).CheckpointCardTypes.CHARACTER_ONLY] = _modDef3495.tUU3fe;
-obj[fn(6421).CheckpointCardTypes.STATS_ONLY] = _modDef3495.e2UHGT;
-const createStyles = fn(5043);
+obj[fn(6422).CheckpointCardTypes.DEFAULT] = _modDef3496.DZQzJn;
+obj[fn(6422).CheckpointCardTypes.CHARACTER_ONLY] = _modDef3496.tUU3fe;
+obj[fn(6422).CheckpointCardTypes.STATS_ONLY] = _modDef3496.e2UHGT;
+const createStyles = fn(5044);
 let obj3 = {
   carousel: { marginHorizontal: -nativeDefault.space.PX_16, height: 284 },
   carouselContent: { alignItems: "center", gap: 48 },

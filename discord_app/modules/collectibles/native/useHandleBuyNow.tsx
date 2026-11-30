@@ -40,7 +40,7 @@ function useHandleBuyNow(product) {
           } else {
             v1 = 1;
             dependencyMap = 1;
-            const obj6 = { value: tmp4(6310).fetchCollectiblesPurchases(), done: false };
+            const obj6 = { value: tmp4(6311).fetchCollectiblesPurchases(), done: false };
             return obj6;
           }
         } else if (arg0 === 1) {
@@ -52,8 +52,8 @@ function useHandleBuyNow(product) {
           return obj7;
         } else {
           closure_128_4(false);
-          v1(5257).hideAllActionSheets();
-          const obj = v1(5257);
+          v1(5258).hideAllActionSheets();
+          const obj = v1(5258);
           const obj8 = {
             product: closure_128_0,
             useCategoryImage: true,

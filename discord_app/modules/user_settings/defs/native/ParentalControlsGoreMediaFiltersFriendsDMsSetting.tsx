@@ -39,7 +39,7 @@ const pressable = SettingBuilders.createPressable({
         return FamilyCenterControlledSettingsUtils.updateGoreContentSetting(selectedTeenId, { goreContentFriendDm });
       };
       obj3.currentValue = obj.getGoreContentSettingOrDefault(selectedTeenId).goreContentFriendDm;
-      items = [selectedTeenId(1195).ExplicitContentRedaction.SHOW];
+      items = [selectedTeenId(1196).ExplicitContentRedaction.SHOW];
       obj3.excluded = items;
       const result = selectedTeenId(16341).handleSensitiveMediaFilterPress(obj3);
       const obj2 = selectedTeenId(16341);

@@ -10,7 +10,7 @@ import PlayableStore from "PlayableStore.tsx";
 require = fn;
 const jsx = fn(21).jsx;
 const PX_32 = nativeDefault.space.PX_32;
-const createStyles = fn(5043);
+const createStyles = fn(5044);
 let closure_7 = createStyles.createStyles((arg0) => {
   const obj = {
     banner: {

@@ -29,7 +29,7 @@ export default function MessagePreviewReactions(emoji) {
     items1,
   );
   const obj = channelId(504);
-  const obj2 = { value: messageId(6379)(messageId(6380).MESSAGE_PREVIEW_REACTIONS).analyticsLocations, children: null };
+  const obj2 = { value: messageId(6380)(messageId(6381).MESSAGE_PREVIEW_REACTIONS).analyticsLocations, children: null };
   if (stateFromStores.length > 0) {
     const obj3 = { channelId, messageId, emoji: emoji.emoji, reactions: stateFromStores };
     let tmp4Result = jsx(channelId(12251).MessageReactionsContent, {
@@ -42,8 +42,8 @@ export default function MessagePreviewReactions(emoji) {
     tmp4Result = jsx(channelId(12251).MessageReactionsEmpty, {});
   }
   obj2.children = tmp4Result;
-  return jsx(channelId(6379).AnalyticsLocationProvider, {
-    value: messageId(6379)(messageId(6380).MESSAGE_PREVIEW_REACTIONS).analyticsLocations,
+  return jsx(channelId(6380).AnalyticsLocationProvider, {
+    value: messageId(6380)(messageId(6381).MESSAGE_PREVIEW_REACTIONS).analyticsLocations,
     children: null,
   });
 }

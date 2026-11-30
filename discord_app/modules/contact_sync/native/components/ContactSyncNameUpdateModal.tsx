@@ -29,10 +29,10 @@ function ContactSyncNameInputScreen() {
       const obj7 = { text: null, variant: "critical" };
       const intl = closure_0(1112).intl;
       obj7.text = intl.string(closure_0(1112).t.R0RpRX);
-      tmp3(5725).open("ERROR_GENERIC_TITLE", obj7);
+      tmp3(5726).open("ERROR_GENERIC_TITLE", obj7);
       closure_129_0(false);
       c4 = 3;
-      tmp3(5725);
+      tmp3(5726);
     } else if (arg0 === 1) {
       c4 = 3;
       throw value;
@@ -78,13 +78,13 @@ function ContactSyncNameInputScreen() {
 const View = fn(17).View;
 const ContactSyncScenes = fn(13680).ContactSyncScenes;
 const jsx = fn(21).jsx;
-const createStyles = fn(5043);
+const createStyles = fn(5044);
 let obj2 = {
   container: {
     flex: 1,
     backgroundColor: nativeDefault.colors.BACKGROUND_BASE_LOW,
     justifyContent: "center",
-    paddingTop: fn(5597).NAV_BAR_HEIGHT + 32,
+    paddingTop: fn(5598).NAV_BAR_HEIGHT + 32,
   },
 };
 let closure_10 = createStyles.createStyles(obj2);
@@ -98,7 +98,7 @@ const obj5 = {
   headerLeft: null,
   title: "",
 };
-const NavigatorHeader = fn(7191);
+const NavigatorHeader = fn(7192);
 obj5.headerLeft = NavigatorHeader.getHeaderCloseButton(onClose);
 obj4[ContactSyncScenes.NAME_INPUT] = obj5;
 const size = fn(2);

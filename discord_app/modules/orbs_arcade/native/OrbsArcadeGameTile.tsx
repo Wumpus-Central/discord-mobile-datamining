@@ -236,20 +236,20 @@ const OrbsArcadeNativeConstants = fn(16647);
 const ThemeTypes = fn(1071).ThemeTypes;
 const jsxProd = fn(21);
 ({ jsx: closure_12, jsxs: map1 } = jsxProd);
-let createStyles = fn(5043);
+let createStyles = fn(5044);
 let result = createStyles.experimental_createToken((theme) => {
   const internal = nativeDefault.internal;
   const semanticColor = internal.resolveSemanticColor(theme.theme, nativeDefault.colors.BACKGROUND_SURFACE_HIGH);
   return ColorUtils.hexOpacityToRgba(semanticColor, 0);
 });
-createStyles = fn(5043);
+createStyles = fn(5044);
 let result1 = createStyles.experimental_createToken((theme) => {
   const internal = nativeDefault.internal;
   return internal.resolveSemanticColor(theme.theme, nativeDefault.colors.BACKGROUND_SURFACE_HIGH);
 });
-createStyles = fn(5043);
+createStyles = fn(5044);
 let closure_14 = createStyles.createStyleProperties({ gradientStart: result, gradientEnd: result1 });
-createStyles = fn(5043);
+createStyles = fn(5044);
 let closure_15 = createStyles.createStyles((aspectRatio) => {
   const obj = {
     minHeight,

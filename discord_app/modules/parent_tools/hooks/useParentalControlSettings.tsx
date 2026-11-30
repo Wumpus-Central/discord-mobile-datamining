@@ -13,7 +13,7 @@ import FamilyCenterControlledSettingsStore from "../FamilyCenterControlledSettin
 const require = globalThis.__r;
 
 require = fn;
-const SafetyToastType = fn(7840).SafetyToastType;
+const SafetyToastType = fn(7841).SafetyToastType;
 const size = fn(2);
 const result = size.fileFinishedImporting("modules/parent_tools/hooks/useParentalControlSettings.tsx");
 
@@ -117,7 +117,7 @@ export function useDefaultGuildsRestricted() {
   return controlledSetting1;
 }
 export function useAllowFriendsFromMutualGuildsOnlyForTeen() {
-  const selectedTeen = controlledSetting(8218).useSelectedTeen();
+  const selectedTeen = controlledSetting(8219).useSelectedTeen();
   const ParentalControlledFriendSourceFlags = controlledSetting(16332).ParentalControlledFriendSourceFlags;
   let id;
   if (selectedTeen != null) {
@@ -180,16 +180,16 @@ export function useParentalControlledConsent(PERSONALIZATION) {
               items2 = [closure_0];
             }
             c4 = 1;
-            tmp3(8215).updateTeenConsents(tmp28, items1, items2);
+            tmp3(8216).updateTeenConsents(tmp28, items1, items2);
             c2 = 2;
             c5 = 1;
-            const obj3 = tmp3(8215);
+            const obj3 = tmp3(8216);
           }
         } else {
           if (1 === tmp7) {
             c4 = 0;
-            tmp3(7845).showFailedToast(constants.GENERIC_ERROR);
-            const obj2 = tmp3(7845);
+            tmp3(7846).showFailedToast(constants.GENERIC_ERROR);
+            const obj2 = tmp3(7846);
           } else if (arg0 === 1) {
             c5 = 3;
             throw value;

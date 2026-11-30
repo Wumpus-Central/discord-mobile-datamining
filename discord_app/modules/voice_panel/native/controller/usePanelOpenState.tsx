@@ -34,7 +34,7 @@ export default function usePanelOpenState(arg0, arg1, arg2, arg3) {
   usePanelOpenStateTsx1.__initData = tmp3;
   const items2 = [
     closure_10,
-    require("../../../../../_runtime/metro/01707__.js").scheduleOnRN,
+    require("../../../../../_runtime/metro/01708__.js").scheduleOnRN,
     function doCloseChannel() {
       state = VoicePanelStore.getState();
       return state.closeChannel(c0);
@@ -57,7 +57,7 @@ export default function usePanelOpenState(arg0, arg1, arg2, arg3) {
   usePanelOpenStateTsx2.__closure = items3;
   usePanelOpenStateTsx2.__workletHash = 9904230510523;
   usePanelOpenStateTsx2.__initData = tmp5;
-  const animatedReaction = require("../../../../../_runtime/metro/01654__.js").useAnimatedReaction(
+  const animatedReaction = require("../../../../../_runtime/metro/01655__.js").useAnimatedReaction(
     usePanelOpenStateTsx1,
     usePanelOpenStateTsx2,
   );
@@ -100,9 +100,9 @@ export default function usePanelOpenState(arg0, arg1, arg2, arg3) {
       if (first !== pathname.pathname) {
         closure_1_5(tmp);
         const obj2 = { path: null };
-        const RouteParam = c0(5094).RouteParam;
-        const obj = c0(5081);
-        const RouteParam2 = c0(5094).RouteParam;
+        const RouteParam = c0(5095).RouteParam;
+        const obj = c0(5082);
+        const RouteParam2 = c0(5095).RouteParam;
         obj2.path = closure_2_8.CHANNEL(RouteParam.guildId(), RouteParam2.channelId());
         const matchPathResult = obj.matchPath(pathname.pathname, obj2);
         const guildIdResult = RouteParam.guildId();

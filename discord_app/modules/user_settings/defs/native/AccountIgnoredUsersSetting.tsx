@@ -6,7 +6,7 @@ import RelationshipStore from "../../../../stores/RelationshipStore.tsx";
 require = fn;
 const SettingBuilders = fn(11972);
 const route = SettingBuilders.createRoute({
-  IconComponent: fn(7288).EyeSlashIcon,
+  IconComponent: fn(7289).EyeSlashIcon,
   useTitle() {
     const intl = util.intl;
     return intl.string(util.t["93ZDWE"]);

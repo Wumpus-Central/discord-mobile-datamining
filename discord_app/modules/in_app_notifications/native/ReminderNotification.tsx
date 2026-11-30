@@ -55,7 +55,7 @@ function NotificationBody(channel) {
         channel,
         message,
         color: "text-default",
-        layout: tmp(5704).ChannelListLayoutTypes.COZY,
+        layout: tmp(5705).ChannelListLayoutTypes.COZY,
         variant: messagePreviewTextVariant,
         muted: false,
         lineClamp: num,
@@ -81,13 +81,13 @@ const InAppNotificationConstants = fn(10629);
 const AnalyticEvents = fn(1071).AnalyticEvents;
 const jsxProd = fn(21);
 ({ jsx: closure_10, jsxs: closure_11, Fragment: closure_12 } = jsxProd);
-const createStyles = fn(5043);
+const createStyles = fn(5044);
 let closure_13 = createStyles.createStyles({
   cutoutIconContainer: { position: "absolute", right: 0, bottom: 0 },
   avatarContainer: { position: "relative" },
   rightAccessoryContainer: { marginLeft: RIGHT_ACCESSORY_LEFT_MARGIN },
 });
-let obj3 = { direction: fn(1186).CutoutDirection.BOTTOM_RIGHT, radius: 10, inset: -2 };
+let obj3 = { direction: fn(1187).CutoutDirection.BOTTOM_RIGHT, radius: 10, inset: -2 };
 let closure_16 = noop.memo(function RightAccessory(message) {
   message = message.message;
   const tmp = closure_13();

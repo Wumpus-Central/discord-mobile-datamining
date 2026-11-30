@@ -409,12 +409,12 @@ export function beginAppStoreConsentReinstatement() {
                                         c2 = 1;
                                         c3 = 1;
                                         const obj4 = {
-                                          value: closure_2_0(8074).getAppStoreConsentReinstatementProof(),
+                                          value: closure_2_0(8075).getAppStoreConsentReinstatementProof(),
                                           done: false,
                                         };
                                         return obj4;
                                       }
-                                      obj9 = closure_2_0(8062);
+                                      obj9 = closure_2_0(8063);
                                     }
                                   }
                                 } else if (1 === tmp5) {
@@ -432,7 +432,7 @@ export function beginAppStoreConsentReinstatement() {
                                         c2 = 2;
                                         c3 = 1;
                                         const obj7 = {
-                                          value: closure_2_0(8075).reinstateAppStoreConsent(closure_128_0),
+                                          value: closure_2_0(8076).reinstateAppStoreConsent(closure_128_0),
                                           done: false,
                                         };
                                         return obj7;

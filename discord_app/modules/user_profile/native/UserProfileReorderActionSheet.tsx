@@ -6,7 +6,7 @@ import noop from "../../../../_runtime/metro/00019__.js";
 const require = fn;
 const jsxProd = fn(21);
 ({ jsx: closure_4, jsxs: hasOwnProperty } = jsxProd);
-const createStyles = fn(5043);
+const createStyles = fn(5044);
 let obj2 = { content: { gap: nativeDefault.space.PX_16, paddingTop: nativeDefault.space.PX_8 } };
 let closure_6 = createStyles.createStyles(obj2);
 const size = fn(2);
@@ -27,8 +27,8 @@ export default function UserProfileReorderActionSheet(returnFocusRef) {
   const obj3 = { variant: "body-sm/medium", color: "text-subtle", children: null };
   const intl = returnFocusRef(1112).intl;
   obj3.children = intl.string(returnFocusRef(1112).t["S7X7/T"]);
-  const items2 = [closure_4(returnFocusRef(5634).Text, obj3), children];
+  const items2 = [closure_4(returnFocusRef(5635).Text, obj3), children];
   obj2.children = items2;
-  obj.children = closure_5(returnFocusRef(5275).BottomSheetScrollView, obj2);
-  return closure_4(returnFocusRef(7546).ActionSheet, obj);
+  obj.children = closure_5(returnFocusRef(5276).BottomSheetScrollView, obj2);
+  return closure_4(returnFocusRef(7547).ActionSheet, obj);
 }

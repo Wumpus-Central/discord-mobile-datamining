@@ -1,7 +1,7 @@
 // discord_app/modules/checkpoint/native/components/customization/TraitPicker.tsx
 import nativeDefault from "../../../../../../discord_common/js/packages/tokens/native.tsx";
 import util from "../../../../../intl/index.native.tsx";
-import _modDef3495 from "../../../Checkpoint2026.messages.js";
+import _modDef3496 from "../../../Checkpoint2026.messages.js";
 import useWindowSizeClassifier from "../../../../screen/native/useWindowSizeClassifier.tsx";
 import Text_Text from "../../../../../design/components/Text/native/Text.tsx";
 import CheckpointCustomizationUtils from "../../../CheckpointCustomizationUtils.tsx";
@@ -23,7 +23,7 @@ function EarnedCountHeader(customizationOption) {
     "" +
     customizationOptionName +
     ", " +
-    intl.formatToPlainString(_modDef3495.Vfq58K, {
+    intl.formatToPlainString(_modDef3496.Vfq58K, {
       earnedCount,
       totalCount,
       countHook(arg0) {
@@ -39,7 +39,7 @@ function EarnedCountHeader(customizationOption) {
     children: null,
   };
   const intl2 = util.intl;
-  obj3.children = intl2.format(_modDef3495.Vfq58K, {
+  obj3.children = intl2.format(_modDef3496.Vfq58K, {
     earnedCount,
     totalCount,
     countHook(children, arg1) {
@@ -155,7 +155,7 @@ get_ActivityIndicator = fn(17);
 const jsxProd = fn(21);
 ({ jsx: hasOwnProperty, jsxs: closure_6, Fragment: metroImportDefault } = jsxProd);
 const createElement = fn(19).createElement;
-const createStyles = fn(5043);
+const createStyles = fn(5044);
 let obj2 = {
   container: { gap: fn(12927).TRAIT_OPTION_SPACING },
   earnedRow: null,

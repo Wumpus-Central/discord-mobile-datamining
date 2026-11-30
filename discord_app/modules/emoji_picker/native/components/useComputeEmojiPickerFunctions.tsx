@@ -222,7 +222,7 @@ function pushNativeCategory(emojiSections) {
   emojiSections = emojiSections.emojiSections;
   emojiSections.push(emojiSections.renderingData);
 }
-const EmojiPickerConstants = fn(6886);
+const EmojiPickerConstants = fn(6887);
 ({ EmojiCategories: hasOwnProperty, EmojiCategoryTypes: closure_6 } = EmojiPickerConstants);
 const constants3 = fn(9541).EmojiPickerRenderingDataType;
 const size = fn(2);

@@ -78,9 +78,9 @@ function NavigationTTIMilestoneReadout(surface) {
   const obj4 = { variant: "body-xs/semibold", color: "none", children: null };
   const items1 = ["FP ", str5];
   obj4.children = items1;
-  const items2 = [closure_7(surface(5634).Text, obj4), " \u00B7 FCP ", str4];
+  const items2 = [closure_7(surface(5635).Text, obj4), " \u00B7 FCP ", str4];
   obj3.children = items2;
-  obj2.children = closure_7(surface(5634).Text, obj3);
+  obj2.children = closure_7(surface(5635).Text, obj3);
   return closure_8(closure_6, obj2);
 }
 function NavigationTTIDebugFreezeControl(arg0) {
@@ -185,7 +185,7 @@ get_ActivityIndicator = fn(17);
 const jsxProd = fn(21);
 ({ jsxs: metroImportDefault, jsx: closure_8, Fragment: closure_9 } = jsxProd);
 let closure_10 = ["time_start", "first_paint", "first_contentful_paint"];
-const createStyles = fn(5043);
+const createStyles = fn(5044);
 let obj2 = {
   outline: null,
   includedOutline: null,
@@ -590,7 +590,7 @@ export function NavigationTTIRegionDebugOverlay(name) {
     }
     obj6.lineClamp = num2;
     obj6.children = combined1;
-    obj4.children = closure_8(tmp2(5634).Text, obj6);
+    obj4.children = closure_8(tmp2(5635).Text, obj6);
     const items3 = [closure_8(closure_5, obj4)];
     let tmp41Result = null;
     if (0 === hierarchyDepth) {

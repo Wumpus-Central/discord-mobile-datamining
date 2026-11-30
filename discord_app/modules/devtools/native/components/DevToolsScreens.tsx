@@ -34,7 +34,7 @@ const jsx = fn(21).jsx;
 const obj = {
   analytics: {
     headerTitle: "Analytics",
-    Icon: fn(7002).ClipboardListIcon,
+    Icon: fn(7003).ClipboardListIcon,
     render() {
       return jsx(DevToolsAnalyticsScreen.default, {});
     },
@@ -68,7 +68,7 @@ const obj = {
 };
 const obj2 = {
   headerTitle: "Analytics",
-  Icon: fn(7002).ClipboardListIcon,
+  Icon: fn(7003).ClipboardListIcon,
   render() {
     return jsx(DevToolsAnalyticsScreen.default, {});
   },
@@ -221,14 +221,14 @@ const obj12 = {
 };
 obj.otatest = {
   headerTitle: "OTA Test",
-  Icon: fn(5745).DownloadIcon,
+  Icon: fn(5746).DownloadIcon,
   render() {
     return jsx(DevToolsOTATestScreen.default, {});
   },
 };
 const obj13 = {
   headerTitle: "OTA Test",
-  Icon: fn(5745).DownloadIcon,
+  Icon: fn(5746).DownloadIcon,
   render() {
     return jsx(DevToolsOTATestScreen.default, {});
   },
@@ -403,14 +403,14 @@ const obj25 = {
 };
 obj.accountLinking = {
   headerTitle: "Account Linking",
-  Icon: fn(5739).LinkIcon,
+  Icon: fn(5740).LinkIcon,
   render() {
     return jsx(DevToolsAccountLinkingScreen.default, {});
   },
 };
 const obj26 = {
   headerTitle: "Account Linking",
-  Icon: fn(5739).LinkIcon,
+  Icon: fn(5740).LinkIcon,
   render() {
     return jsx(DevToolsAccountLinkingScreen.default, {});
   },

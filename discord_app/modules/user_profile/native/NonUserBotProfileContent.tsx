@@ -12,9 +12,9 @@ import noop from "../../../../_runtime/metro/00019__.js";
 
 require = fn;
 const View = fn(17).View;
-const Constants = fn(7557);
+const Constants = fn(7558);
 ({ PROFILE_CONTENT_BOTTOM_PADDING: closure_4, PROFILE_CONTENT_WITHOUT_STATUS_TOP_PADDING: hasOwnProperty } = Constants);
-const ACTION_SHEET_MAX_WIDTH = fn(5272).ACTION_SHEET_MAX_WIDTH;
+const ACTION_SHEET_MAX_WIDTH = fn(5273).ACTION_SHEET_MAX_WIDTH;
 const jsxProd = fn(21);
 ({ jsx: metroImportDefault, jsxs: closure_8, Fragment: closure_9 } = jsxProd);
 const size = fn(2);
@@ -25,8 +25,8 @@ export default noop.memo(function NonUserBotProfileContent(scrollPosition) {
   let trackUserProfileAction;
   importDefault = undefined;
   const tmp3 = UserProfileSharedStylesDefault();
-  trackUserProfileAction = trackUserProfileAction(6381).useUserProfileAnalyticsContext().trackUserProfileAction;
-  let obj = trackUserProfileAction(6381);
+  trackUserProfileAction = trackUserProfileAction(6382).useUserProfileAnalyticsContext().trackUserProfileAction;
+  let obj = trackUserProfileAction(6382);
   let guild_id;
   if (channel != null) {
     guild_id = channel.guild_id;
@@ -75,7 +75,7 @@ export default noop.memo(function NonUserBotProfileContent(scrollPosition) {
     const obj6 = { style: null, children: null };
     const items2 = [, ,];
     ({ profileContentWrapper: arr2[0], profileContent: arr2[1] } = tmp3);
-    const obj7 = { paddingTop, paddingBottom: tmp(1629)().bottom + closure_4 };
+    const obj7 = { paddingTop, paddingBottom: tmp(1630)().bottom + closure_4 };
     items2[2] = obj7;
     obj6.style = items2;
     const obj8 = { style: tmp3.primaryInfo, children: null };
@@ -132,7 +132,7 @@ export default noop.memo(function NonUserBotProfileContent(scrollPosition) {
     obj6.children = items3;
     items1[1] = closure_8(View, obj6);
     obj4.children = items1;
-    items[1] = closure_8(tmp(1654).View, obj4);
+    items[1] = closure_8(tmp(1655).View, obj4);
     obj10.children = items;
     return closure_8(closure_9, obj10);
   }

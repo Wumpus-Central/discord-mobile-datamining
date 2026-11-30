@@ -6,12 +6,12 @@ import noop from "../../../../../../_runtime/metro/00019__.js";
 
 require = fn;
 const Routes = fn(1071).Routes;
-const StaticChannelRoute = fn(4899).StaticChannelRoute;
+const StaticChannelRoute = fn(4900).StaticChannelRoute;
 const jsx = fn(21).jsx;
-const createStyles = fn(5043);
+const createStyles = fn(5044);
 let obj2 = {
   container: {
-    marginVertical: fn(6123).CHANNEL_MARGIN_VERTICAL,
+    marginVertical: fn(6124).CHANNEL_MARGIN_VERTICAL,
     marginHorizontal: 8,
     borderRadius: nativeDefault.radii.md,
   },

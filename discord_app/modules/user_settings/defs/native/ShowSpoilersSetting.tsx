@@ -12,7 +12,7 @@ const radio = SettingBuilders.createRadio({
     return intl.string(util.t.QgwmVz);
   },
   parent: fn(9556).MobileUserSettings.CHAT,
-  useValue: fn(4868).RenderSpoilers.useSetting,
+  useValue: fn(4869).RenderSpoilers.useSetting,
   onValueChange: function onShowSpoilersChange(arg0) {
     const RenderSpoilers = UserSettings.RenderSpoilers;
     RenderSpoilers.updateSetting(arg0);

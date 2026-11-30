@@ -6,9 +6,9 @@ import _slicedToArray from "../../../../../_runtime/metro/00032__.js";
 import noop from "../../../../../_runtime/metro/00019__.js";
 
 require = fn;
-const ContentDismissActionType = fn(4889).ContentDismissActionType;
+const ContentDismissActionType = fn(4890).ContentDismissActionType;
 const jsx = fn(21).jsx;
-let items = [fn(4876).DismissibleContent.MOBILE_ACCESSIBILITY_COLOR_SETTINGS];
+let items = [fn(4877).DismissibleContent.MOBILE_ACCESSIBILITY_COLOR_SETTINGS];
 const SettingBuilders = fn(11972);
 const route = SettingBuilders.createRoute({
   useTitle() {

@@ -1,6 +1,6 @@
 // discord_app/modules/messages/native/renderer/system_messages/GuildSpaceSystemMessage.tsx
 import GlobalUtils from "../../../../../utils/GlobalUtils.tsx";
-import _modDef2719 from "../../../../guild_space/GuildSpace.messages.js";
+import _modDef2720 from "../../../../guild_space/GuildSpace.messages.js";
 import formatUsernameOnClickDefault from "formatUsernameOnClick.tsx";
 import GuildSpaceLeaderboardSystemMessage from "GuildSpaceLeaderboardSystemMessage.tsx";
 import GuildSpaceMusicSystemMessage from "GuildSpaceMusicSystemMessage.tsx";
@@ -57,7 +57,7 @@ export function createGuildSpaceSystemMessage(message) {
         }
         obj3.username2OnClick = tmp11;
         obj3.additionalCount = diff;
-        let formatToPartsResult = intl2.formatToParts(_modDef2719.zUiZPF, obj3);
+        let formatToPartsResult = intl2.formatToParts(_modDef2720.zUiZPF, obj3);
         const stringResult1 = string(12010);
       }
       const obj6 = { content: formatToPartsResult };
@@ -65,7 +65,7 @@ export function createGuildSpaceSystemMessage(message) {
     }
     const intl = string(1112).intl;
     string = intl.string;
-    formatToPartsResult = string(_modDef2719.Sxxqdx);
+    formatToPartsResult = string(_modDef2720.Sxxqdx);
     tmp14 = importDefault;
   } else {
     const guildSpaceData3 = message.message.guildSpaceData;

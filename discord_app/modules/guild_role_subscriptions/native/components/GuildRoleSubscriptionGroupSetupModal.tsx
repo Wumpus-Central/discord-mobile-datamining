@@ -166,8 +166,8 @@ class GuildRoleSubscriptionGroupSetupModal {
                       const intl = merged(1112).intl;
                       closure_1 = intl.string(merged(1112).t.ZUEGFn);
                     }
-                    merged(5724).presentError(closure_1);
-                    const obj8 = merged(5724);
+                    merged(5725).presentError(closure_1);
+                    const obj8 = merged(5725);
                   }
                   const obj5 = {
                     guildId: closure_131_1,

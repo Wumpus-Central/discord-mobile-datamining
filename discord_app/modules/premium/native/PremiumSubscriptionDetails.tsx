@@ -661,7 +661,7 @@ class PremiumSubscriptionHeader {
 }
 get_ActivityIndicator = fn(17);
 ({ Linking: closure_6, View: metroImportDefault, StyleSheet } = get_ActivityIndicator);
-const PremiumConstants = fn(1389);
+const PremiumConstants = fn(1390);
 ({ SubscriptionIntervalTypes: closure_10, SubscriptionPlanInfo: closure_11 } = PremiumConstants);
 const Constants = fn(1071);
 ({
@@ -677,7 +677,7 @@ let size = { height: 35, width: 49 };
 const size1 = { height: 36, width: 51 };
 const size2 = { width: 51, height: 36 };
 let obj = { fontSize: 14, marginTop: 10, color: nativeDefault.unsafe_rawColors.WHITE };
-const createStyles = fn(5043);
+const createStyles = fn(5044);
 let obj3 = {
   title: { paddingHorizontal: USER_SETTINGS_CONTAINER_HORIZONTAL_PADDING },
   header: { padding: 16 },
@@ -725,59 +725,59 @@ let obj10 = {};
 obj10[obj8.ACTIVE] = _modDef9238;
 obj10[obj8.ERROR] = _modDef9319;
 obj10[obj8.RESUB] = _modDef9320;
-obj9[fn(2174).Branding.BUNDLE] = obj10;
+obj9[fn(2175).Branding.BUNDLE] = obj10;
 let obj11 = {};
 obj11[obj8.ACTIVE] = _modDef9235;
 obj11[obj8.ERROR] = _modDef9319;
 obj11[obj8.RESUB] = _modDef9320;
-obj9[fn(2174).Branding.TIER_0] = obj11;
+obj9[fn(2175).Branding.TIER_0] = obj11;
 let obj12 = {};
 obj12[obj8.ACTIVE] = _modDef9236;
 obj12[obj8.ERROR] = _modDef9319;
 obj12[obj8.RESUB] = _modDef9320;
-obj9[fn(2174).Branding.TIER_1] = obj12;
+obj9[fn(2175).Branding.TIER_1] = obj12;
 let obj13 = {};
 obj13[obj8.ACTIVE] = _modDef9237;
 obj13[obj8.ERROR] = _modDef9319;
 obj13[obj8.RESUB] = _modDef9320;
-obj9[fn(2174).Branding.TIER_2] = obj13;
+obj9[fn(2175).Branding.TIER_2] = obj13;
 let obj14 = {};
 obj14[obj8.ACTIVE] = _modDef9239;
 obj14[obj8.ERROR] = _modDef9321;
 obj14[obj8.RESUB] = _modDef9322;
-obj9[fn(2174).Branding.PREMIUM_GUILD] = obj14;
+obj9[fn(2175).Branding.PREMIUM_GUILD] = obj14;
 let obj15 = {};
 let obj16 = {};
 obj16[obj8.ACTIVE] = _modDef9323;
 obj16[obj8.ERROR] = _modDef9323;
 obj16[obj8.RESUB] = _modDef9323;
-obj15[fn(2174).Branding.BUNDLE] = obj16;
+obj15[fn(2175).Branding.BUNDLE] = obj16;
 let obj17 = {};
 obj17[obj8.ACTIVE] = _modDef9148;
 obj17[obj8.ERROR] = _modDef9324;
 obj17[obj8.RESUB] = _modDef9325;
-obj15[fn(2174).Branding.TIER_0] = obj17;
+obj15[fn(2175).Branding.TIER_0] = obj17;
 let obj18 = {};
 obj18[obj8.ACTIVE] = _modDef9326;
 obj18[obj8.ERROR] = _modDef9327;
 obj18[obj8.RESUB] = _modDef9328;
-obj15[fn(2174).Branding.TIER_1] = obj18;
+obj15[fn(2175).Branding.TIER_1] = obj18;
 let obj19 = {};
 obj19[obj8.ACTIVE] = _modDef9240;
 obj19[obj8.ERROR] = _modDef9329;
 obj19[obj8.RESUB] = _modDef9330;
-obj15[fn(2174).Branding.TIER_2] = obj19;
+obj15[fn(2175).Branding.TIER_2] = obj19;
 let obj20 = {};
 obj20[obj8.ACTIVE] = _modDef9331;
 obj20[obj8.ERROR] = _modDef9332;
 obj20[obj8.RESUB] = _modDef9333;
-obj15[fn(2174).Branding.PREMIUM_GUILD] = obj20;
+obj15[fn(2175).Branding.PREMIUM_GUILD] = obj20;
 let closure_22 = {
-  [fn(2174).Branding.BUNDLE]: { [obj8.ACTIVE]: size, [obj8.ERROR]: size, [obj8.RESUB]: size },
-  [fn(2174).Branding.TIER_0]: { [obj8.ACTIVE]: { height: 35, width: 29 }, [obj8.ERROR]: size1, [obj8.RESUB]: size1 },
-  [fn(2174).Branding.TIER_1]: { [obj8.ACTIVE]: { height: 35, width: 49 }, [obj8.ERROR]: size1, [obj8.RESUB]: size1 },
-  [fn(2174).Branding.TIER_2]: { [obj8.ACTIVE]: { height: 37, width: 49 }, [obj8.ERROR]: size1, [obj8.RESUB]: size1 },
-  [fn(2174).Branding.PREMIUM_GUILD]: {
+  [fn(2175).Branding.BUNDLE]: { [obj8.ACTIVE]: size, [obj8.ERROR]: size, [obj8.RESUB]: size },
+  [fn(2175).Branding.TIER_0]: { [obj8.ACTIVE]: { height: 35, width: 29 }, [obj8.ERROR]: size1, [obj8.RESUB]: size1 },
+  [fn(2175).Branding.TIER_1]: { [obj8.ACTIVE]: { height: 35, width: 49 }, [obj8.ERROR]: size1, [obj8.RESUB]: size1 },
+  [fn(2175).Branding.TIER_2]: { [obj8.ACTIVE]: { height: 37, width: 49 }, [obj8.ERROR]: size1, [obj8.RESUB]: size1 },
+  [fn(2175).Branding.PREMIUM_GUILD]: {
     [obj8.ACTIVE]: { width: 51, height: 36 },
     [obj8.ERROR]: size2,
     [obj8.RESUB]: size2,
@@ -788,33 +788,33 @@ let obj22 = {};
 obj22[obj8.ACTIVE] = _modDef9334;
 obj22[obj8.ERROR] = _modDef9334;
 obj22[obj8.RESUB] = _modDef9335;
-obj21[fn(2174).Branding.BUNDLE] = obj22;
+obj21[fn(2175).Branding.BUNDLE] = obj22;
 let obj23 = {};
 obj23[obj8.ACTIVE] = _modDef9243;
 obj23[obj8.ERROR] = _modDef9243;
 obj23[obj8.RESUB] = _modDef9336;
-obj21[fn(2174).Branding.TIER_0] = obj23;
+obj21[fn(2175).Branding.TIER_0] = obj23;
 let obj24 = {};
 obj24[obj8.ACTIVE] = _modDef9337;
 obj24[obj8.ERROR] = _modDef9337;
 obj24[obj8.RESUB] = _modDef9338;
-obj21[fn(2174).Branding.TIER_1] = obj24;
+obj21[fn(2175).Branding.TIER_1] = obj24;
 let obj25 = {};
 obj25[obj8.ACTIVE] = _modDef9245;
 obj25[obj8.ERROR] = _modDef9245;
 obj25[obj8.RESUB] = _modDef9339;
-obj21[fn(2174).Branding.TIER_2] = obj25;
+obj21[fn(2175).Branding.TIER_2] = obj25;
 let obj26 = {};
 obj26[obj8.ACTIVE] = _modDef9340;
 obj26[obj8.ERROR] = _modDef9340;
 obj26[obj8.RESUB] = _modDef9341;
-obj21[fn(2174).Branding.PREMIUM_GUILD] = obj26;
+obj21[fn(2175).Branding.PREMIUM_GUILD] = obj26;
 let dependencyMap = {
-  [fn(2174).Branding.BUNDLE]: { height: 33, width: 205 },
-  [fn(2174).Branding.TIER_0]: { height: 32, width: 59 },
-  [fn(2174).Branding.TIER_1]: { height: 16, width: 156 },
-  [fn(2174).Branding.TIER_2]: { height: 32, width: 78 },
-  [fn(2174).Branding.PREMIUM_GUILD]: { height: 17, width: 184 },
+  [fn(2175).Branding.BUNDLE]: { height: 33, width: 205 },
+  [fn(2175).Branding.TIER_0]: { height: 32, width: 59 },
+  [fn(2175).Branding.TIER_1]: { height: 16, width: 156 },
+  [fn(2175).Branding.TIER_2]: { height: 32, width: 78 },
+  [fn(2175).Branding.PREMIUM_GUILD]: { height: 17, width: 184 },
 };
 let closure_25 = { [obj8.ACTIVE]: obj, [obj8.ERROR]: obj, [obj8.RESUB]: obj2 };
 size = fn(2);

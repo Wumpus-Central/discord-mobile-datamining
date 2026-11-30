@@ -27,7 +27,7 @@ function useApplicationsInContext(allowFetch) {
   if ("channel" === context.type) {
     channel = context.channel;
   }
-  items = [onlyWithCommands(2118).ApplicationCommandType.CHAT];
+  items = [onlyWithCommands(2119).ApplicationCommandType.CHAT];
   const hasBaseAccessPermissions = onlyWithCommands(10054).usePermissionContext(
     channel,
     items,
@@ -142,8 +142,8 @@ const ApplicationCommandIndexStore = fn(10049);
   useUserIndexState: closure_10,
 } = ApplicationCommandIndexStore);
 const FetchState = fn(13039).FetchState;
-const BuiltInSectionId = fn(7073).BuiltInSectionId;
-const COMMAND_SENTINEL = fn(7074).COMMAND_SENTINEL;
+const BuiltInSectionId = fn(7074).BuiltInSectionId;
+const COMMAND_SENTINEL = fn(7075).COMMAND_SENTINEL;
 const size = fn(2);
 let result = size.fileFinishedImporting("modules/app_launcher/utils/AppLauncherSearchUtils.tsx");
 

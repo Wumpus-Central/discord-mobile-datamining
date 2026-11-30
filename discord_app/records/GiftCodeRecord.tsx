@@ -1,12 +1,12 @@
 // discord_app/records/GiftCodeRecord.tsx
-import _modDef2169 from "../../_runtime/metro/02169__.js";
+import _modDef2170 from "../../_runtime/metro/02170__.js";
 import Record from "../lib/Record.tsx";
 import SubscriptionTrialRecord from "../modules/billing/records/SubscriptionTrialRecord.tsx";
 import PromotionRecord from "PromotionRecord.tsx";
 import SubscriptionPlanRecord from "SubscriptionPlanRecord.tsx";
 
 const require = fn;
-let closure_6 = fn(1389).PremiumSubscriptionSKUToPremiumType;
+let closure_6 = fn(1390).PremiumSubscriptionSKUToPremiumType;
 const frozen = Object.freeze({
   PAYMENT_SOURCE_REQUIRED: 1,
   EXISTING_PREMIUM_SUBSCRIPTION_DISALLOWED: 2,
@@ -52,7 +52,7 @@ GiftCodeRecord["createFromServer"] = function createFromServer(user) {
   }
   let tmp5 = null;
   if (null != user.expires_at) {
-    tmp5 = _modDef2169(user.expires_at);
+    tmp5 = _modDef2170(user.expires_at);
   }
   const redeemed = user.redeemed;
   if (null != user.subscription_plan) {
@@ -131,8 +131,8 @@ prototype["isExpired"] = function isExpired() {
   const expiresAt = this.expiresAt;
   let isAfterResult = null != expiresAt;
   if (isAfterResult) {
-    isAfterResult = _modDef2169().isAfter(expiresAt);
-    const obj = _modDef2169();
+    isAfterResult = _modDef2170().isAfter(expiresAt);
+    const obj = _modDef2170();
   }
   return isAfterResult;
 };

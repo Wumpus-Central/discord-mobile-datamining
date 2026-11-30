@@ -1,6 +1,6 @@
 // discord_app/modules/guild_automod/AutomodRemovedContentActionCreators.native.tsx
 import util from "../../intl/index.native.tsx";
-import asyncRequireImpl from "../../../_runtime/02120_asyncRequireImpl.js";
+import asyncRequireImpl from "../../../_runtime/02121_asyncRequireImpl.js";
 import ActionSheetActionCreatorsDefault from "../action_sheet/native/ActionSheetActionCreators.tsx";
 import ToastActionCreatorsDefault from "../toast/native/ToastActionCreators.tsx";
 import ChannelStore from "../../stores/ChannelStore.tsx";

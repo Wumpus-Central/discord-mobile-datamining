@@ -306,8 +306,8 @@ export function bulkOptInChannels(id, arr, arg2) {
     if (ImpersonateStore.isFullServerPreview(id)) {
       const result = require("ImpersonateActionCreators").updateImpersonatedChannels(id, arr, []);
       if (flag) {
-        const result1 = tmp22(7016).updateImpersonatedData(id, { optInEnabled: true });
-        const tmp22Result = tmp22(7016);
+        const result1 = tmp22(7017).updateImpersonatedData(id, { optInEnabled: true });
+        const tmp22Result = tmp22(7017);
       }
       const obj12 = require("ImpersonateActionCreators");
       tmp22 = _require;
@@ -327,28 +327,28 @@ export function bulkOptInChannels(id, arr, arg2) {
           true,
         );
         const obj4 = { flags: setFlagResult, channel_overrides };
-        const result2 = channel_overrides(7476).updateGuildAndChannelNotificationSettings(
+        const result2 = channel_overrides(7477).updateGuildAndChannelNotificationSettings(
           id,
           obj4,
           require("NotificationSettingsUtils").NotificationLabels.OptedIn,
         );
-        const obj7 = channel_overrides(7476);
+        const obj7 = channel_overrides(7477);
         const obj8 = {};
-        const obj9 = channel_overrides(1256);
+        const obj9 = channel_overrides(1257);
         const merged = Object.assign(require("AppAnalyticsUtils").collectGuildAnalyticsMetadata(id));
         obj8.action_type = "add_many_and_enable_guild";
         obj8.location = location;
         obj9.track(AnalyticEvents.CHANNEL_LIST_UPDATED, obj8);
         const obj11 = require("AppAnalyticsUtils");
       } else {
-        const result3 = channel_overrides(7476).updateChannelOverrideSettingsBulk(
+        const result3 = channel_overrides(7477).updateChannelOverrideSettingsBulk(
           id,
           channel_overrides,
           require("NotificationSettingsUtils").NotificationLabels.OptedIn,
         );
-        const obj2 = channel_overrides(7476);
+        const obj2 = channel_overrides(7477);
         const obj10 = {};
-        const obj3 = channel_overrides(1256);
+        const obj3 = channel_overrides(1257);
         const merged1 = Object.assign(require("AppAnalyticsUtils").collectGuildAnalyticsMetadata(id));
         obj10.action_type = "add_many";
         obj10.location = location;
@@ -372,14 +372,14 @@ export function bulkOptOutChannels(id, arr, location) {
         obj.flags = FlagUtils.setFlag(channelIdFlags, constants.OPT_IN_ENABLED, false);
         obj[item] = obj;
       });
-      const result1 = obj(7476).updateChannelOverrideSettingsBulk(
+      const result1 = obj(7477).updateChannelOverrideSettingsBulk(
         id,
         obj,
         require("NotificationSettingsUtils").NotificationLabels.OptedOut,
       );
-      const obj2 = obj(7476);
+      const obj2 = obj(7477);
       const obj4 = {};
-      const obj3 = obj(1256);
+      const obj3 = obj(1257);
       const merged = Object.assign(require("AppAnalyticsUtils").collectGuildAnalyticsMetadata(id));
       obj4.action_type = "remove_many";
       obj4.location = location;
@@ -547,14 +547,14 @@ export function clearGuildNotice(guildId) {
         obj.flags = FlagUtils.setFlag(channelIdFlags, constants.OPT_IN_ENABLED, false);
         obj[item] = obj;
       });
-      const result1 = obj(7476).updateChannelOverrideSettingsBulk(
+      const result1 = obj(7477).updateChannelOverrideSettingsBulk(
         guildId,
         obj,
         require("NotificationSettingsUtils").NotificationLabels.OptedOut,
       );
-      const obj2 = obj(7476);
+      const obj2 = obj(7477);
       const obj4 = {};
-      const obj3 = obj(1256);
+      const obj3 = obj(1257);
       const merged = Object.assign(require("AppAnalyticsUtils").collectGuildAnalyticsMetadata(guildId));
       obj4.action_type = "remove_many";
       obj4.location = undefined;
@@ -565,15 +565,15 @@ export function clearGuildNotice(guildId) {
   const result2 = require("UserSettingsProtoActionCreators").updateUserGuildSettings(
     guildId,
     (guildOnboardingProgress) => {
-      guildOnboardingProgress.guildOnboardingProgress = guildId(1405).setFlag(
+      guildOnboardingProgress.guildOnboardingProgress = guildId(1406).setFlag(
         guildOnboardingProgress.guildOnboardingProgress,
-        guildId(1195).GuildOnboardingProgress.GUILD_NOTICE_SHOWN,
+        guildId(1196).GuildOnboardingProgress.GUILD_NOTICE_SHOWN,
         false,
       );
-      obj = guildId(1405);
-      guildOnboardingProgress.guildOnboardingProgress = guildId(1405).setFlag(
+      obj = guildId(1406);
+      guildOnboardingProgress.guildOnboardingProgress = guildId(1406).setFlag(
         guildOnboardingProgress.guildOnboardingProgress,
-        guildId(1195).GuildOnboardingProgress.GUILD_NOTICE_CLEARED,
+        guildId(1196).GuildOnboardingProgress.GUILD_NOTICE_CLEARED,
         false,
       );
       return true;

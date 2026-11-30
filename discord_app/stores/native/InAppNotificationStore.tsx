@@ -3,7 +3,7 @@ import SnowflakeUtilsDefault from "../../utils/SnowflakeUtils.tsx";
 import applyDefault from "../../../_runtime/00012_apply.js";
 import initializeDefault from "../../../discord_common/js/packages/flux/index.tsx";
 import DispatcherDefault from "../../Dispatcher.tsx";
-import _modDef2169 from "../../../_runtime/metro/02169__.js";
+import _modDef2170 from "../../../_runtime/metro/02170__.js";
 import UserSettings from "../../modules/user_settings/UserSettings.tsx";
 import ExternalPipDefault from "../../modules/external_pip/ExternalPip.android.tsx";
 import AppAnalyticsUtilsDefault from "../../modules/app_analytics/AppAnalyticsUtils.tsx";
@@ -130,7 +130,7 @@ function trackDismissed(type, arg1) {
     in_app_notification_id: type.inAppNotificationId,
   });
 }
-let closure_6 = fn(7472).trackMessageNotificationTimestamps;
+let closure_6 = fn(7473).trackMessageNotificationTimestamps;
 const Constants = fn(1071);
 ({
   AnalyticEvents: closure_16,
@@ -161,7 +161,7 @@ prototype["dismissNotification"] = function dismissNotification(guild) {
   if (null != incidentAlertType) {
     const self = this;
     obj2 = { guild, channel: guild.channel };
-    const result = this.dissmissedAlertsMap[incidentAlertType].set(this.key(obj2), _modDef2169());
+    const result = this.dissmissedAlertsMap[incidentAlertType].set(this.key(obj2), _modDef2170());
     const keyResult = this.key(obj2);
   }
 };
@@ -176,8 +176,8 @@ prototype["wasRecentlyDismissed"] = function wasRecentlyDismissed(guild) {
     value = this.dissmissedAlertsMap[incidentAlertType].get(this.key(obj3));
     let tmp4 = undefined !== value;
     if (tmp4) {
-      tmp4 = _modDef2169().diff(_modDef2169(value), self.threshold.unitOfTime) < self.threshold.amount;
-      obj2 = _modDef2169();
+      tmp4 = _modDef2170().diff(_modDef2170(value), self.threshold.unitOfTime) < self.threshold.amount;
+      obj2 = _modDef2170();
     }
     return tmp4;
   }
@@ -423,8 +423,8 @@ const inAppNotificationStore = new InAppNotificationStore(DispatcherDefault, {
         dismiss_reason: "message_acked",
         in_app_notification_id: _null.inAppNotificationId,
       };
-      messageId(6013).trackWithMetadata(constants.IN_APP_NOTIFICATION_DISMISSED, obj4);
-      const obj3 = messageId(6013);
+      messageId(6014).trackWithMetadata(constants.IN_APP_NOTIFICATION_DISMISSED, obj4);
+      const obj3 = messageId(6014);
     }
     obj2.removeAll(function predicate(type) {
       let tmp = type.type === constants3.MESSAGE;
@@ -460,16 +460,16 @@ const inAppNotificationStore = new InAppNotificationStore(DispatcherDefault, {
       if (null != message.reactions) {
         if (null != emoji) {
           if (obj14.allowInAppNotifications()) {
-            let tryParseChannelPathResult = emoji(5666).tryParseChannelPath(tmp);
+            let tryParseChannelPathResult = emoji(5667).tryParseChannelPath(tmp);
             if (tryParseChannelPathResult == null) {
               tryParseChannelPathResult = { channelId: null, guildId: null };
             }
             ({ channelId, guildId } = tryParseChannelPathResult);
             if (null != channelId) {
               if (null != guildId) {
-                const ReactionNotifications = emoji(4868).ReactionNotifications;
+                const ReactionNotifications = emoji(4869).ReactionNotifications;
                 const setting = ReactionNotifications.getSetting();
-                if (setting === emoji(1195).ReactionNotificationType.NOTIFICATIONS_DISABLED) {
+                if (setting === emoji(1196).ReactionNotificationType.NOTIFICATIONS_DISABLED) {
                   return false;
                 } else {
                   const channel = ChannelStore.getChannel(channelId);
@@ -496,8 +496,8 @@ const inAppNotificationStore = new InAppNotificationStore(DispatcherDefault, {
                         const tmp19Result9 = emoji(10605);
                         const obj = { message, channel, reactor: user, includeSelectedChannel: result1 };
                         if (tmp19Result10.shouldNotifyForReaction(obj)) {
-                          const messageRecord = emoji(6393).createMessageRecord(message);
-                          const tmp19Result11 = emoji(6393);
+                          const messageRecord = emoji(6394).createMessageRecord(message);
+                          const tmp19Result11 = emoji(6394);
                           if (tmp19Result12.isMessageContentPreviewable(messageRecord)) {
                             const reactions = message.reactions;
                             const found = reactions.find((emoji) => {
@@ -774,7 +774,7 @@ const inAppNotificationStore = new InAppNotificationStore(DispatcherDefault, {
     if (tmp) {
       const result = channelId(10628).extractMetadataFromNotification(_null);
       ({ guildId, channelId: channelId2, messageId } = result);
-      obj2 = chatOpen(6013);
+      obj2 = chatOpen(6014);
       const obj3 = {
         type: _null.type,
         guild_id: guildId,

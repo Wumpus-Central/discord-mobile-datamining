@@ -1,5 +1,5 @@
 // discord_app/modules/stage_channels/native/openStageAudienceSheet.tsx
-import asyncRequireImpl from "../../../../_runtime/02120_asyncRequireImpl.js";
+import asyncRequireImpl from "../../../../_runtime/02121_asyncRequireImpl.js";
 import ActionSheetActionCreatorsDefault from "../../action_sheet/native/ActionSheetActionCreators.tsx";
 import StageChannelsConstants from "../StageChannelsConstants.tsx";
 import size from "../../../../_runtime/metro/00002__.js";

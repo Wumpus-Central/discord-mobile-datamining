@@ -2,7 +2,7 @@
 import nativeDefault from "../../../../../discord_common/js/packages/tokens/native.tsx";
 import native from "../../../../design/void/native.tsx";
 import AnalyticsUtilsDefault from "../../../../utils/AnalyticsUtils.tsx";
-import asyncRequireImpl from "../../../../../_runtime/02120_asyncRequireImpl.js";
+import asyncRequireImpl from "../../../../../_runtime/02121_asyncRequireImpl.js";
 import HelpdeskUtilsDefault from "../../../../utils/HelpdeskUtils.tsx";
 import ActionSheetActionCreatorsDefault from "../../../action_sheet/native/ActionSheetActionCreators.tsx";
 import Text_Text from "../../../../design/components/Text/native/Text.tsx";
@@ -65,7 +65,7 @@ Constants = fn(1071);
 const CollectibleShopTab = fn(1073).CollectibleShopTab;
 const jsxProd = fn(21);
 ({ jsx: closure_11, jsxs: closure_12 } = jsxProd);
-const createStyles = fn(5043);
+const createStyles = fn(5044);
 let obj2 = {
   container: null,
   betaBadge: null,
@@ -206,9 +206,9 @@ export function ReferralProgramPerkCard() {
     const obj7 = { text: null, color: null, style: null };
     const intl = tmp2(1112).intl;
     obj7.text = intl.string(tmp2(1112).t.oW0eUd);
-    obj7.color = tmp2(1186).BadgeColors.BRAND;
+    obj7.color = tmp2(1187).BadgeColors.BRAND;
     obj7.style = tmp.betaBadge;
-    tmp15 = closure_11(tmp2(1186).TextBadge, obj7);
+    tmp15 = closure_11(tmp2(1187).TextBadge, obj7);
   }
   const items4 = [tmp15, , , ,];
   const obj8 = { nReferralsSent: obj5.numSent, altImage: null };
@@ -231,7 +231,7 @@ export function ReferralProgramPerkCard() {
       stringResult = intl2.string(tmp2(1112).t.USo4s7);
     }
     obj11.children = stringResult;
-    const items5 = [closure_11(tmp2(5634).Text, obj11), ,];
+    const items5 = [closure_11(tmp2(5635).Text, obj11), ,];
     let str = "body-md/medium";
     if (isEligibleForIncentive) {
       str = "body-sm/medium";
@@ -295,7 +295,7 @@ export function ReferralProgramPerkCard() {
       const intl5 = tmp2(1112).intl;
       const obj24 = { helpdeskArticle: articleURL };
       obj13.children = intl5.format(tmp2(1112).t["zWhX/Q"], obj24);
-      items5[1] = closure_11(tmp2(5634).Text, obj13);
+      items5[1] = closure_11(tmp2(5635).Text, obj13);
       if (isEligibleForIncentive) {
         const obj25 = { nRewardsGranted: obj5.numRewardGranted, referralRewardType: tmp11 };
         isEligibleForIncentive = closure_11(RewardGrantNoticeDefault, obj25);
@@ -325,7 +325,7 @@ export function ReferralProgramPerkCard() {
         callback = callback1;
       }
       obj27.onPress = callback;
-      obj26.children = closure_11(tmp2(5641).Button, obj27);
+      obj26.children = closure_11(tmp2(5642).Button, obj27);
       items4[4] = closure_11(View, obj26);
       obj6.children = items4;
       return closure_12(View, obj6);

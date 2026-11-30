@@ -247,7 +247,7 @@ function TimelineRow(inGutter) {
       color: "text-subtle",
       children: node(11496).describeDuration(node.durationMs),
     };
-    tmp4Result = closure_6(node(5634).Text, obj3);
+    tmp4Result = closure_6(node(5635).Text, obj3);
     const tmp8Result = node(11496);
   }
   obj.trailing = tmp4Result;
@@ -302,7 +302,7 @@ function TimelineRow(inGutter) {
 const View = fn(17).View;
 const jsxProd = fn(21);
 ({ jsx: closure_6, jsxs: metroImportDefault } = jsxProd);
-const createStyles = fn(5043);
+const createStyles = fn(5044);
 let obj2 = {
   activityBox: { marginLeft: -fn(18707).RAIL_INDENT },
   activityDetail: null,

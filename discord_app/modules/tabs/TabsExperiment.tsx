@@ -6,15 +6,16 @@ import size from "../../../_runtime/metro/00002__.js";
 const obj = {
   name: "2026-07-desktop-channel-tabs",
   kind: "user",
-  defaultConfig: { enabled: false, newTabExperience: "popout" },
+  defaultConfig: { enabled: false, newTabExperience: "popout", newTabPopoutRowStyle: "two_line" },
   variations: null,
 };
 let obj2 = {
   1: null,
-  2: { enabled: true, newTabExperience: "popout" },
-  3: { enabled: true, newTabExperience: "friends" },
+  2: { enabled: true, newTabExperience: "popout", newTabPopoutRowStyle: "two_line" },
+  3: { enabled: true, newTabExperience: "friends", newTabPopoutRowStyle: "two_line" },
+  4: { enabled: true, newTabExperience: "quickswitcher", newTabPopoutRowStyle: "two_line" },
 };
-obj2[3] = { enabled: true, newTabExperience: "quickswitcher" };
+obj2[4] = { enabled: true, newTabExperience: "popout", newTabPopoutRowStyle: "quickswitcher" };
 obj.variations = obj2;
 const apexExperiment = ApexExperiment.createApexExperiment(obj);
 const result = size.fileFinishedImporting("modules/tabs/TabsExperiment.tsx");

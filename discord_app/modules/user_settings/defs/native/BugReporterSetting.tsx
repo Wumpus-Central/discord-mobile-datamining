@@ -1,6 +1,6 @@
 // discord_app/modules/user_settings/defs/native/BugReporterSetting.tsx
 import util from "../../../../intl/index.native.tsx";
-import asyncRequireImpl from "../../../../../_runtime/02120_asyncRequireImpl.js";
+import asyncRequireImpl from "../../../../../_runtime/02121_asyncRequireImpl.js";
 import ModalActionCreatorsDefault from "../../../../actions/ModalActionCreators.tsx";
 import BugReporterExperimentDefault from "../../../bug_reporter/BugReporterExperiment.tsx";
 import BugReportStore from "../../../bug_reporter/BugReportStore.tsx";

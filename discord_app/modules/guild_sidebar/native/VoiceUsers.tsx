@@ -46,7 +46,7 @@ const jsxProd = fn(21);
 let closure_8 = {};
 let closure_9 = [];
 let c10 = "body-sm/medium";
-const createStyles = fn(5043);
+const createStyles = fn(5044);
 let closure_11 = createStyles.createStyles((arg0) => {
   colors = nativeDefault.colors;
   if (arg0) {
@@ -111,9 +111,9 @@ let closure_12 = noop.memo(function VoiceStateUserItem(voiceState) {
   const collapsed = voiceState.collapsed;
   const tmp = channel;
   const tmp3 = closure_11(channel(9015)());
-  const obj = user(8651);
-  const result = obj.withLocalSelfMuteDeaf(voiceState.voiceState, user(8651).useLocalSelfMuteDeaf());
-  const obj2 = user(8651);
+  const obj = user(8652);
+  const result = obj.withLocalSelfMuteDeaf(voiceState.voiceState, user(8652).useLocalSelfMuteDeaf());
+  const obj2 = user(8652);
   items = [GuildMemberStore];
   const items1 = [channel.guild_id, user.id];
   const stateFromStoresObject = user(504).useStateFromStoresObject(

@@ -8,7 +8,7 @@ const require = fn;
 const View = fn(17).View;
 const SearchTabs = fn(9020).SearchTabs;
 const jsx = fn(21).jsx;
-const createStyles = fn(5043);
+const createStyles = fn(5044);
 let obj = { container: { flex: 1, backgroundColor: nativeDefault.colors.BACKGROUND_BASE_LOWER } };
 let closure_7 = createStyles.createStyles(obj);
 const obj3 = { flex: 1, backgroundColor: nativeDefault.colors.BACKGROUND_BASE_LOWER };
@@ -16,8 +16,8 @@ const size = fn(2);
 const result = size.fileFinishedImporting("modules/main_tabs_v2/native/sidebar/details/screens/PinsScreen.tsx");
 
 export default noop.memo(function PinsScreen() {
-  channelId = channelId(1504).useRoute().params.channelId;
-  const obj = channelId(1504);
+  channelId = channelId(1505).useRoute().params.channelId;
+  const obj = channelId(1505);
   items = [ChannelStore];
   const stateFromStores = channelId(504).useStateFromStores(items, () => {
     const channel = ChannelStore.getChannel(channelId);

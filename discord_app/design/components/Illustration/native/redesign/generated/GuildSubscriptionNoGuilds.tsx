@@ -1,7 +1,7 @@
 // discord_app/design/components/Illustration/native/redesign/generated/GuildSubscriptionNoGuilds.tsx
 import shared from "../../../../../shared.tsx";
 import FastImageDefault from "../../../../../../components_native/common/FastImage.tsx";
-import _mod8567 from "../../index.tsx";
+import _mod8568 from "../../index.tsx";
 import noop from "../../../../../../../_runtime/metro/00019__.js";
 
 const require = globalThis.__r;
@@ -14,7 +14,7 @@ const result = size.fileFinishedImporting(
 );
 
 export function getGuildSubscriptionNoGuildsSource(theme) {
-  return _mod8567.getIllustrationSource(theme, {
+  return _mod8568.getIllustrationSource(theme, {
     dark() {
       return require("../../../../../../../_runtime/metro/14003__.js");
     },
@@ -28,7 +28,7 @@ export function getGuildSubscriptionNoGuildsSource(theme) {
 }
 export function useGuildSubscriptionNoGuildsSource() {
   const obj = shared;
-  return _mod8567.getIllustrationSource(obj.useThemeContext().theme, {
+  return _mod8568.getIllustrationSource(obj.useThemeContext().theme, {
     dark() {
       return require("../../../../../../../_runtime/metro/14003__.js");
     },
@@ -42,7 +42,7 @@ export function useGuildSubscriptionNoGuildsSource() {
 }
 export function GuildSubscriptionNoGuilds(arg0) {
   const obj = shared;
-  const illustrationSource = _mod8567.getIllustrationSource(obj.useThemeContext().theme, {
+  const illustrationSource = _mod8568.getIllustrationSource(obj.useThemeContext().theme, {
     dark() {
       return require("../../../../../../../_runtime/metro/14003__.js");
     },

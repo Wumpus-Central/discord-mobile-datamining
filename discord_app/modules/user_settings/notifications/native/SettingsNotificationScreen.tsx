@@ -53,7 +53,7 @@ let closure_5 = fn(17111).initializeAndroidNotificationSettingsStore;
 const MobileUserSettings = fn(9556).MobileUserSettings;
 const jsxProd = fn(21);
 ({ jsx: metroImportDefault, jsxs: closure_8, Fragment: closure_9 } = jsxProd);
-const createStyles = fn(5043);
+const createStyles = fn(5044);
 let obj = {
   card: {
     marginBottom: 8,

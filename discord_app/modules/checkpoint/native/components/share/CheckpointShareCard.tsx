@@ -1,6 +1,6 @@
 // discord_app/modules/checkpoint/native/components/share/CheckpointShareCard.tsx
 import nativeDefault from "../../../../../../discord_common/js/packages/tokens/native.tsx";
-import _modDef1654 from "../../../../../../_runtime/metro/01654__.js";
+import _modDef1655 from "../../../../../../_runtime/metro/01655__.js";
 import CheckpointCardTypes from "../../../../../../discord_common/js/shared/shared-constants/CheckpointCardTypes.tsx";
 import CheckpointCardColors from "../../../CheckpointCardColors.tsx";
 import CheckpointCardFrame from "../card/CheckpointCardFrame.tsx";
@@ -27,7 +27,7 @@ let layout = { iconSize: 16, textVariant: "body-sm/medium" };
 let obj2 = {};
 const merged = Object.assign(layout);
 obj2.reactionsIcon = fn(12646).EmojiSlightlySmilingFaceIcon;
-const createStyles = fn(5043);
+const createStyles = fn(5044);
 const obj3 = {
   card: { overflow: "hidden" },
   portraitCard: null,
@@ -167,7 +167,7 @@ export default function CheckpointShareCard(arg0) {
     cardType === CheckpointCardTypes.CheckpointCardTypes.DEFAULT ? tmp.characterAndStatsCard : tmp.portraitCard;
   obj15.style = items3;
   obj15.children = tmp29Result;
-  obj14.children = React4(_modDef1654.View, obj15);
+  obj14.children = React4(_modDef1655.View, obj15);
   return React4(CheckpointShareCardContext.CheckpointShareCardColorsContext.Provider, obj14);
 }
 export function getCheckpointShareCardSize(item) {

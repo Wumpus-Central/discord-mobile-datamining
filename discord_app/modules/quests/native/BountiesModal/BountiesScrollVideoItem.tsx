@@ -392,7 +392,7 @@ function BountiesScrollVideoItemInner(bounty) {
   return handleVideoProgressAnalytics(closure_6, obj6);
 }
 const View = fn(17).View;
-const BOUNTY_ORB_AMOUNT = fn(6871).BOUNTY_ORB_AMOUNT;
+const BOUNTY_ORB_AMOUNT = fn(6872).BOUNTY_ORB_AMOUNT;
 const jsx = fn(21).jsx;
 let size = fn(2);
 let result = size.fileFinishedImporting("modules/quests/native/BountiesModal/BountiesScrollVideoItem.tsx");
@@ -426,8 +426,8 @@ export function BountiesScrollVideoItem(bounty) {
   }
   return flag3(bounty(13850).BillableAdPlacementImpressionTrackerNative, {
     adContentId: bounty.id,
-    adCreativeType: bounty(6878).AdCreativeType.BOUNTY,
-    questContent: bounty(6876).QuestContent.VIDEO_MODAL_MOBILE,
+    adCreativeType: bounty(6879).AdCreativeType.BOUNTY,
+    questContent: bounty(6877).QuestContent.VIDEO_MODAL_MOBILE,
     sourceQuestContent,
     overrideVisibility: isActive,
     children() {

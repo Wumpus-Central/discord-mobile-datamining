@@ -86,7 +86,7 @@ function getEnabledHarmTypesForChannelAndAuthorId(channelId, id) {
             }
             return harmType;
           });
-          NONE = contentHarmTypesToFlags(mapped.filter(tmp12(1255).isNotNullish));
+          NONE = contentHarmTypesToFlags(mapped.filter(tmp12(1256).isNotNullish));
         }
       }
       return NONE;
@@ -548,7 +548,7 @@ function getChannelIdAndAuthorIdFromMessage(message) {
     }
   }
 }
-const FAILOVER_SCAN_VERSION = fn(6788).FAILOVER_SCAN_VERSION;
+const FAILOVER_SCAN_VERSION = fn(6789).FAILOVER_SCAN_VERSION;
 const size = fn(2);
 const result = size.fileFinishedImporting("modules/explicit_media_redaction/ObscuredMediaUtils.tsx");
 function hasUnscannedMedia(message, enabledHarmTypesForMessage) {
@@ -655,7 +655,7 @@ export function getEnabledHarmTypesBitmaskForChannelType(GUILD) {
       }
       return harmType;
     });
-    NONE = contentHarmTypesToFlags(mapped.filter(tmp(1255).isNotNullish));
+    NONE = contentHarmTypesToFlags(mapped.filter(tmp(1256).isNotNullish));
   }
   return NONE;
 }

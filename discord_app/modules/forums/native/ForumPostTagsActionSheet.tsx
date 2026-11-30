@@ -7,10 +7,10 @@ import noop from "../../../../_runtime/metro/00019__.js";
 
 const require = fn;
 const View = fn(17).View;
-const MAX_FORUM_POST_TAGS = fn(8169).MAX_FORUM_POST_TAGS;
+const MAX_FORUM_POST_TAGS = fn(8170).MAX_FORUM_POST_TAGS;
 const jsxProd = fn(21);
 ({ jsx: metroImportDefault, jsxs: closure_8 } = jsxProd);
-const createStyles = fn(5043);
+const createStyles = fn(5044);
 let closure_9 = createStyles.createStyles({
   tagsContainer: { display: "flex", flexDirection: "row", flexWrap: "wrap" },
   saveButton: { marginTop: 8, marginHorizontal: 16, marginBottom: 16 },
@@ -71,7 +71,7 @@ export default function ForumPostTagsActionSheet(thread) {
   const intl2 = tmp4(1112).intl;
   obj3.subtitle = intl2.string(thread(1112).t["+HS9+m"]);
   obj3.subtitleStyle = tmp3.subtitle;
-  obj2.header = toggleTag(thread(7507).BottomSheetTitleHeader, obj3);
+  obj2.header = toggleTag(thread(7508).BottomSheetTitleHeader, obj3);
   const tmp4Result = thread(10772);
   items = [
     toggleTag(closure_5, {
@@ -109,8 +109,8 @@ export default function ForumPostTagsActionSheet(thread) {
     }
     ActionSheetActionCreatorsDefault.hideActionSheet();
   };
-  obj5.children = toggleTag(thread(5641).Button, obj6);
+  obj5.children = toggleTag(thread(5642).Button, obj6);
   items[1] = toggleTag(closure_5, obj5);
   obj2.children = items;
-  return closure_8(thread(7546).ActionSheet, obj2);
+  return closure_8(thread(7547).ActionSheet, obj2);
 }

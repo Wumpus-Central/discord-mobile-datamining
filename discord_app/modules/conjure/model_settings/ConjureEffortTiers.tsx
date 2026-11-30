@@ -1,13 +1,13 @@
 // discord_app/modules/conjure/model_settings/ConjureEffortTiers.tsx
 import util from "../../../intl/index.native.tsx";
-import _modDef4245 from "../intl/ConjureUntranslated.messages.js";
+import _modDef4246 from "../intl/ConjureUntranslated.messages.js";
 import ConjureModelLabels from "ConjureModelLabels.tsx";
 import _objectWithoutProperties from "../../../../_runtime/metro/00109__objectWithoutProperties.js";
 
 require = fn;
 let closure_3 = ["thinking"];
 let closure_4 = ["fast"];
-let obj = { simple: _modDef4245.Mqb8mc, balanced: _modDef4245.zCZfA6, complex: _modDef4245["8l2atm"] };
+let obj = { simple: _modDef4246.Mqb8mc, balanced: _modDef4246.zCZfA6, complex: _modDef4246["8l2atm"] };
 const CONJURE_MODEL_TIERS = fn(18571).CONJURE_MODEL_TIERS;
 const size = fn(2);
 const result = size.fileFinishedImporting("modules/conjure/model_settings/ConjureEffortTiers.tsx");
@@ -131,7 +131,7 @@ export function conjureTierStopLabel(value) {
   if ("complex" === value) {
     const intl2 = util.intl;
     const _HermesInternal = HermesInternal;
-    combined = "" + stringResult + ", " + intl2.string(_modDef4245["17yEQw"]);
+    combined = "" + stringResult + ", " + intl2.string(_modDef4246["17yEQw"]);
   }
   return combined;
 }

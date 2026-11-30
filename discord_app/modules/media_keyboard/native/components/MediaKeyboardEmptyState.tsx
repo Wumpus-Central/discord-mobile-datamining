@@ -31,10 +31,10 @@ class MediaKeyboardEmptyState {
   }
 }
 const View = fn(17).View;
-const NativePermissionStatus = fn(7872).NativePermissionStatus;
+const NativePermissionStatus = fn(7873).NativePermissionStatus;
 const jsxProd = fn(21);
 ({ jsx: hasOwnProperty, jsxs: closure_6 } = jsxProd);
-const createStyles = fn(5043);
+const createStyles = fn(5044);
 let obj2 = {
   container: {
     marginHorizontal: nativeDefault.space.PX_8,

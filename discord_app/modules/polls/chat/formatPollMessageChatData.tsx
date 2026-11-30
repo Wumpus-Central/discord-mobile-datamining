@@ -5,7 +5,7 @@ import CommunicationDisabledUtils from "../../guild_communication_disabled/Commu
 import AutomodPermissionUtils from "../../guild_automod/AutomodPermissionUtils.tsx";
 import UnicodeEmojisDefault from "../../emojis/UnicodeEmojis.tsx";
 import EmojiUtilsDefault from "../../../utils/EmojiUtils.tsx";
-import _mod5836 from "module_5836" /* 5836 */;
+import _mod5837 from "module_5837" /* 5837 */;
 import useFormattedExpirationLabel from "useFormattedExpirationLabel.tsx";
 import PollLayoutTypes from "../../../../discord_common/js/shared/shared-constants/PollLayoutTypes.tsx";
 import AccessibilityStore from "../../a11y/AccessibilityStore.tsx";
@@ -308,7 +308,7 @@ export default function formatPollMessageChatData(poll, arg1) {
             tmp6 = flag;
           }
           let tmp7 = isExpired;
-          const match = _mod5836.match({
+          const match = _mod5837.match({
             didSelfVote: tmp6,
             hasVoted,
             isExpired,
@@ -408,7 +408,7 @@ export default function formatPollMessageChatData(poll, arg1) {
             obj2.shouldAnimateTransition = tmp20;
             const _Math = Math;
             obj2.votesPercentage = Math.round(100 * num2);
-            const match1 = _mod5836.match(layout_type);
+            const match1 = _mod5837.match(layout_type);
             obj2.votes = match1
               .with(PollLayoutTypes.PollLayoutTypes.IMAGE_ONLY_ANSWERS, () => "(" + num.toLocaleString() + ")")
               .otherwise(() => {

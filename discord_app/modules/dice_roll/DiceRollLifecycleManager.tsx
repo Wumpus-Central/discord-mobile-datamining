@@ -18,7 +18,7 @@ const DiceRollConstants = fn(10058);
   MAX_DICE_COUNT: closure_11,
   ROLL_DURATION_MS: closure_12,
 } = DiceRollConstants);
-const MessageSendLocation = fn(5048).MessageSendLocation;
+const MessageSendLocation = fn(5049).MessageSendLocation;
 class DiceRollLifecycleManager extends tmp3 {
   constructor() {
     applyArgumentsResult = HermesBuiltin.applyArguments(new.target, new.target);

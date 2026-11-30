@@ -6,8 +6,8 @@ import ParentalConsentStore from "../../parent_tools/ParentalConsentStore.tsx";
 import UserStore from "../../../stores/UserStore.tsx";
 
 require = fn;
-let closure_5 = 30 * fn(5827).MS_PER_MINUTE;
-const ApexExperiment = fn(1451);
+let closure_5 = 30 * fn(5828).MS_PER_MINUTE;
+const ApexExperiment = fn(1452);
 let obj2 = {
   name: "2026-10-android-mobile-onboarding-friction-negative-test",
   kind: "user",

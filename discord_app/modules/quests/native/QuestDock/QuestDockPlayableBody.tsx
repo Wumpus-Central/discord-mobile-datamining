@@ -7,7 +7,7 @@ import asyncGeneratorStep from "../../../../../_runtime/00005_asyncGeneratorStep
 import noop from "../../../../../_runtime/metro/00019__.js";
 
 require = fn;
-const QuestDockMode = fn(6871).QuestDockMode;
+const QuestDockMode = fn(6872).QuestDockMode;
 const jsx = fn(21).jsx;
 const size = fn(2);
 let result = size.fileFinishedImporting("modules/quests/native/QuestDock/QuestDockPlayableBody.tsx");
@@ -34,11 +34,11 @@ export default noop.memo(function QuestDockPlayableBody() {
       const tmp25 = getQuestImpressionId();
       recordPlayableLaunchResult(9859).captureAdUserAction({
         type: recordPlayableLaunchResult(9863).AdUserActionType.CLICK_INTERNAL,
-        adCreativeType: recordPlayableLaunchResult(6878).AdCreativeType.PLAYABLE,
+        adCreativeType: recordPlayableLaunchResult(6879).AdCreativeType.PLAYABLE,
         adCreativeId: questDockPlayable.id,
-        questContentCTA: recordPlayableLaunchResult(8393).QuestContentCTA.LAUNCH_MOBILE_ACTIVITY,
-        surfaceId: recordPlayableLaunchResult(6874).QuestContent.QUEST_BAR_MOBILE,
-        sourceQuestContent: recordPlayableLaunchResult(6874).QuestContent.QUEST_BAR_MOBILE,
+        questContentCTA: recordPlayableLaunchResult(8394).QuestContentCTA.LAUNCH_MOBILE_ACTIVITY,
+        surfaceId: recordPlayableLaunchResult(6875).QuestContent.QUEST_BAR_MOBILE,
+        sourceQuestContent: recordPlayableLaunchResult(6875).QuestContent.QUEST_BAR_MOBILE,
         impressionId: tmp25,
       });
       recordPlayableLaunchResult = recordPlayableLaunchResult(16825).recordPlayableLaunch(questDockPlayable, tmp25);

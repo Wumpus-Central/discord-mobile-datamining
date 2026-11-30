@@ -13,7 +13,7 @@ const View = fn(17).View;
 const Fonts = fn(1071).Fonts;
 const jsxProd = fn(21);
 ({ jsx: closure_4, jsxs: hasOwnProperty } = jsxProd);
-const createStyles = fn(5043);
+const createStyles = fn(5044);
 const obj2 = {
   container: { justifyContent: "center" },
   button: { paddingHorizontal: 12, paddingTop: 16 },

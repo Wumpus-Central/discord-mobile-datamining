@@ -41,7 +41,7 @@ function Username(userId) {
 const View = fn(17).View;
 const jsxProd = fn(21);
 ({ jsx: closure_11, jsxs: closure_12, Fragment: map1 } = jsxProd);
-const createStyles = fn(5043);
+const createStyles = fn(5044);
 let obj = {
   userText: { flexDirection: "column", justifyContent: "center", height: "100%", gap: 1 },
   statusRow: { flexDirection: "row", gap: nativeDefault.space.PX_4 },
@@ -126,12 +126,12 @@ export default noop.memo(function YouName(username) {
     };
     let humanizeStatusResult = gameMentionsAsPlainText;
     if (gameMentionsAsPlainText == null) {
-      humanizeStatusResult = tmp2(5099).humanizeStatus(stateFromStores);
-      const tmp2Result2 = tmp2(5099);
+      humanizeStatusResult = tmp2(5100).humanizeStatus(stateFromStores);
+      const tmp2Result2 = tmp2(5100);
     }
     const obj9 = { children: null };
     obj8.children = humanizeStatusResult;
-    items3[1] = closure_11(tmp2(5634).Text, obj8);
+    items3[1] = closure_11(tmp2(5635).Text, obj8);
     obj9.children = items3;
     tmp9Result = closure_12(closure_13, obj9);
   }

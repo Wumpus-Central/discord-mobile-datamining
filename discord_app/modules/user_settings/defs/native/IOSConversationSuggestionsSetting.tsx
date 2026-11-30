@@ -2,11 +2,11 @@
 import LoggerDefault from "../../../debug/Logger.tsx";
 import util from "../../../../intl/index.native.tsx";
 import PlatformUtils from "../../../../utils/PlatformUtils.tsx";
-import _mod4958 from "../../../../../_runtime/metro/04958__.js";
+import _mod4959 from "../../../../../_runtime/metro/04959__.js";
 import noop from "../../../../../_runtime/metro/00019__.js";
 
 require = fn;
-const identity = fn(1258);
+const identity = fn(1259);
 let closure_4 = identity.createWithEqualityFn(() => ({ isEnabled: true }));
 fn(17).NativeModules.IntentsHandler;
 const SettingBuilders = fn(11972);
@@ -24,14 +24,14 @@ const toggle = SettingBuilders.createToggle({
         isEnabled(closure_2[4]).batchUpdates(() => state.setState({ isEnabled }));
       });
     }, []);
-    return closure_4((isEnabled) => isEnabled.isEnabled, _mod4958.shallow);
+    return closure_4((isEnabled) => isEnabled.isEnabled, _mod4959.shallow);
   },
   onValueChange: function onIOSConversationSuggestionsSettingValueChange(arg0) {
     const result = IntentsHandler.setConversationSuggestionsEnabled(arg0);
     result
       .then((result) => {
         closure_0 = result;
-        closure_0(1263).batchUpdates(() => state.setState({ isEnabled }));
+        closure_0(1264).batchUpdates(() => state.setState({ isEnabled }));
       })
       .catch((error) => {
         new LoggerDefault("ConversationSuggestions").error("Error suggesting conversations", error);

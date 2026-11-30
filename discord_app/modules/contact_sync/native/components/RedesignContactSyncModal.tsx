@@ -5,7 +5,7 @@ import util from "../../../../intl/index.native.tsx";
 import AnalyticsUtilsDefault from "../../../../utils/AnalyticsUtils.tsx";
 import discord_common_AnalyticsUtils from "../../../../../discord_common/js/packages/analytics-utils/AnalyticsUtils.tsx";
 import PlatformUtils from "../../../../utils/PlatformUtils.tsx";
-import asyncRequireImpl from "../../../../../_runtime/02120_asyncRequireImpl.js";
+import asyncRequireImpl from "../../../../../_runtime/02121_asyncRequireImpl.js";
 import ActionSheetActionCreatorsDefault from "../../../action_sheet/native/ActionSheetActionCreators.tsx";
 import Text_Text from "../../../../design/components/Text/native/Text.tsx";
 import NavigatorHeader from "../../../../design/components/Navigator/native/NavigatorHeader.native.tsx";
@@ -210,7 +210,7 @@ function ContactSyncLandingScreen(openSettingsSheet) {
             } else {
               v1 = 1;
               dependencyMap = 1;
-              const obj5 = { value: v1(7873).requestPermission(constants.CONTACTS), done: false };
+              const obj5 = { value: v1(7874).requestPermission(constants.CONTACTS), done: false };
               return obj5;
             }
           } else if (arg0 === 1) {
@@ -657,16 +657,16 @@ const ContactSyncModalStore = fn(13679);
 const ContactSyncConstants = fn(13680);
 ({ ContactPermissions: closure_12, ContactSyncScenes: map1 } = ContactSyncConstants);
 const AnalyticEvents = fn(1071).AnalyticEvents;
-const NativePermissionTypes = fn(7872).NativePermissionTypes;
+const NativePermissionTypes = fn(7873).NativePermissionTypes;
 const jsxProd = fn(21);
 ({ jsx: closure_16, Fragment: closure_17, jsxs: closure_18 } = jsxProd);
-const createStyles = fn(5043);
+const createStyles = fn(5044);
 let obj2 = {
   container: {
     flex: 1,
     backgroundColor: nativeDefault.colors.BACKGROUND_BASE_LOW,
     justifyContent: "center",
-    paddingTop: fn(5597).NAV_BAR_HEIGHT + 32,
+    paddingTop: fn(5598).NAV_BAR_HEIGHT + 32,
   },
   landingTrailing: { textAlign: "center" },
 };

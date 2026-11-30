@@ -2,9 +2,9 @@
 import noop from "../../../../../../../_runtime/metro/00019__.js";
 
 const require = fn;
-let closure_3 = fn(7796).CrunchyrollLinkModalScenes;
+let closure_3 = fn(7797).CrunchyrollLinkModalScenes;
 const PlatformTypes = fn(1071).PlatformTypes;
-const CrunchyrollConnectionConstants = fn(7802);
+const CrunchyrollConnectionConstants = fn(7803);
 ({ CRUNCHYROLL_CLIENT_ID: hasOwnProperty, CRUNCHYROLL_CLIENT_SCOPES: closure_6 } = CrunchyrollConnectionConstants);
 const jsx = fn(21).jsx;
 const size = fn(2);
@@ -15,7 +15,7 @@ const result = size.fileFinishedImporting(
 export default function CrunchyrollLinkDiscordConsent(arg0) {
   let navigation;
   ({ callbackCode, callbackState } = arg0);
-  navigation = navigation(1501).useNavigation();
+  navigation = navigation(1502).useNavigation();
   items = [navigation];
   const items1 = [navigation];
   const callback = noop.useCallback(() => {
@@ -24,7 +24,7 @@ export default function CrunchyrollLinkDiscordConsent(arg0) {
   const callback1 = noop.useCallback(() => {
     navigation.push(constants.ERROR);
   }, items1);
-  return jsx(navigation(7769).TwoWayLinkDiscordConsent, {
+  return jsx(navigation(7770).TwoWayLinkDiscordConsent, {
     platformType: PlatformTypes.CRUNCHYROLL,
     callbackCode,
     callbackState,

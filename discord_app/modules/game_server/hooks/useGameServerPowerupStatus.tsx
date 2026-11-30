@@ -1,6 +1,6 @@
 // discord_app/modules/game_server/hooks/useGameServerPowerupStatus.tsx
 import util from "../../../intl/index.native.tsx";
-import _modDef2879 from "../../premium/powerups/GuildPowerups.messages.js";
+import _modDef2880 from "../../premium/powerups/GuildPowerups.messages.js";
 import noop from "../../../../_runtime/metro/00019__.js";
 import GameServerStore from "../GameServerStore.tsx";
 
@@ -41,7 +41,7 @@ export default function useGameServerPowerupStatus(arg0) {
       } else {
         obj3 = { type: "active", statusText: null };
         const intl = util.intl;
-        obj3.statusText = intl.string(_modDef2879.FFLkmx);
+        obj3.statusText = intl.string(_modDef2880.FFLkmx);
       }
       return obj3;
     }

@@ -2,7 +2,7 @@
 import initialize from "../../../../../discord_common/js/packages/flux/index.tsx";
 import util from "../../../../intl/index.native.tsx";
 import ClientThemesUtils from "../../../client_themes/ClientThemesUtils.tsx";
-import _modDef3111 from "../../../client_themes/intl/ClientThemes.messages.js";
+import _modDef3112 from "../../../client_themes/intl/ClientThemes.messages.js";
 import useThemeDefault from "../../../../hooks/useTheme.tsx";
 import useActiveTheme from "../../../client_themes/native/useActiveTheme.tsx";
 import ClientThemesBackgroundStore from "../../../client_themes/ClientThemesBackgroundStore.tsx";
@@ -16,7 +16,7 @@ function useAppearanceSettingTrailing() {
   const activeThemeType = useActiveTheme.useActiveThemeType();
   if (ActiveThemeType.CUSTOM === activeThemeType) {
     const intl2 = util.intl;
-    return intl2.string(_modDef3111.KSBBpC);
+    return intl2.string(_modDef3112.KSBBpC);
   } else if (ActiveThemeType.CLIENT === activeThemeType) {
     let name;
     if (stateFromStores != null) {
@@ -36,7 +36,7 @@ function useAppearanceSettingTrailing() {
     return ActiveThemeType.DEFAULT === activeThemeType ? themeName : undefined;
   }
 }
-const ActiveThemeType = fn(1194).ActiveThemeType;
+const ActiveThemeType = fn(1195).ActiveThemeType;
 const SettingBuilders = fn(11972);
 const route = SettingBuilders.createRoute({
   useTitle() {

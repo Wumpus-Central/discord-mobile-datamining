@@ -3,7 +3,7 @@ import nativeDefault from "../../../../../discord_common/js/packages/tokens/nati
 import util from "../../../../intl/index.native.tsx";
 import useWindowDimensionsDefault from "../../../screen/useWindowDimensions.native.tsx";
 import useSafeAreaInsetsDefault from "../../../safe_area/useSafeAreaInsets.native.tsx";
-import _modDef1654 from "../../../../../_runtime/metro/01654__.js";
+import _modDef1655 from "../../../../../_runtime/metro/01655__.js";
 import timing_timing from "../../../../design/animation/reanimated/timing/timing.tsx";
 import components_Button_Button from "../../../../design/components/Button/native/Button.native.tsx";
 import QuestTypes from "../../QuestTypes.tsx";
@@ -257,7 +257,7 @@ function AnimatedFooter(arg0) {
   if (tmp) {
     num = 1;
   }
-  const sharedValue = require("../../../../../_runtime/metro/01654__.js").useSharedValue(num);
+  const sharedValue = require("../../../../../_runtime/metro/01655__.js").useSharedValue(num);
   dependencyMap = sharedValue;
   const items1 = [tmp, stateFromStores, sharedValue];
   const effect = noop.useEffect(() => {
@@ -271,7 +271,7 @@ function AnimatedFooter(arg0) {
     }
     const result = _undefined2.set(timing_timing.withTiming(num, { duration: num2 }));
   }, items1);
-  const obj2 = require("../../../../../_runtime/metro/01654__.js");
+  const obj2 = require("../../../../../_runtime/metro/01655__.js");
   const items2 = [closure_19, sharedValue, PX_16];
   _require = undefined;
   importDefault = undefined;
@@ -290,13 +290,13 @@ function AnimatedFooter(arg0) {
   QuestBottomSheetFooterTsx1.__closure = items3;
   QuestBottomSheetFooterTsx1.__workletHash = 4236879270525;
   QuestBottomSheetFooterTsx1.__initData = tmp10;
-  const animatedStyle = require("../../../../../_runtime/metro/01654__.js").useAnimatedStyle(
+  const animatedStyle = require("../../../../../_runtime/metro/01655__.js").useAnimatedStyle(
     QuestBottomSheetFooterTsx1,
   );
-  const tmp5Result = require("../../../../../_runtime/metro/01654__.js");
+  const tmp5Result = require("../../../../../_runtime/metro/01655__.js");
   const items4 = [
     closure_20,
-    require("../../../../../_runtime/metro/01654__.js").interpolate,
+    require("../../../../../_runtime/metro/01655__.js").interpolate,
     sharedValue,
     useWindowDimensionsDefault().width,
     PX_16,
@@ -322,7 +322,7 @@ function AnimatedFooter(arg0) {
   QuestBottomSheetFooterTsx2.__closure = items5;
   QuestBottomSheetFooterTsx2.__workletHash = 2701300818660;
   QuestBottomSheetFooterTsx2.__initData = tmp14;
-  const animatedStyle1 = require("../../../../../_runtime/metro/01654__.js").useAnimatedStyle(
+  const animatedStyle1 = require("../../../../../_runtime/metro/01655__.js").useAnimatedStyle(
     QuestBottomSheetFooterTsx2,
   );
   const items6 = [tmp4.container, ,];
@@ -334,18 +334,18 @@ function AnimatedFooter(arg0) {
   items6[1] = withSafeArea;
   items6[2] = style;
   const items7 = [
-    closure_10(_modDef1654.View, { style: animatedStyle, children: backButton }),
-    closure_10(_modDef1654.View, { style: animatedStyle1, children: ctaButton }),
+    closure_10(_modDef1655.View, { style: animatedStyle, children: backButton }),
+    closure_10(_modDef1655.View, { style: animatedStyle1, children: ctaButton }),
   ];
   obj4.children = items7;
   return closure_11(View, obj4);
 }
 const View = fn(17).View;
-let closure_9 = fn(5272).ACTION_SHEET_MINIMUM_BOTTOM_PADDING;
+let closure_9 = fn(5273).ACTION_SHEET_MINIMUM_BOTTOM_PADDING;
 const jsxProd = fn(21);
 ({ jsx: closure_10, jsxs: closure_11 } = jsxProd);
 const PX_16 = nativeDefault.space.PX_16;
-const createStyles = fn(5043);
+const createStyles = fn(5044);
 let obj2 = { container: { display: "flex", flexGrow: 1, flexShrink: 1, paddingHorizontal: nativeDefault.space.PX_16 } };
 let closure_13 = createStyles.createStyles(obj2);
 let closure_19 = {
@@ -462,12 +462,12 @@ export default function QuestBottomSheetFooter(quest) {
             tmp23 = obj10;
           }
           const merged2 = Object.assign(tmp23);
-          tmp40Result4 = closure_10(tmp2(5641).Button, obj15);
+          tmp40Result4 = closure_10(tmp2(5642).Button, obj15);
           const tmp2Result2 = tmp2(9891);
         } else {
           if (
             _slicedToArray(obj3.useTaskPlatformScreen(quest, questTaskDetails), 1)[0] ===
-            tmp2(6874).TaskPlatformScreen.CONSOLE
+            tmp2(6875).TaskPlatformScreen.CONSOLE
           ) {
             if (!isQuestProgressing) {
               const obj16 = {
@@ -497,9 +497,9 @@ export default function QuestBottomSheetFooter(quest) {
       const obj18 = { accessibilityLabel: null, variant: "secondary", icon: null, onPress: null, size: "lg" };
       const intl = tmp2(1112).intl;
       obj18.accessibilityLabel = intl.string(tmp2(1112).t["13/7kX"]);
-      obj18.icon = closure_10(tmp2(7195).ArrowLargeLeftIcon, {});
+      obj18.icon = closure_10(tmp2(7196).ArrowLargeLeftIcon, {});
       obj18.onPress = onBack;
-      tmp40Result5 = closure_10(tmp2(7944).IconButton, obj18);
+      tmp40Result5 = closure_10(tmp2(7945).IconButton, obj18);
     }
     obj11.backButton = tmp40Result5;
     obj11.style = style;

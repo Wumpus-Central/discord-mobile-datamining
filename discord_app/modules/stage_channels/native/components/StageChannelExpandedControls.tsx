@@ -6,14 +6,14 @@ import ApplicationStreamingStore from "../../../../stores/ApplicationStreamingSt
 import AuthenticationStore from "../../../../stores/AuthenticationStore.tsx";
 import GuildStore from "../../../../stores/GuildStore.tsx";
 
-const useChannelVideoLimitDefault = tmp2(8640);
+const useChannelVideoLimitDefault = tmp2(8641);
 const require = fn;
 const View = fn(17).View;
 const jsx = fn(21).jsx;
-const createStyles = fn(5043);
+const createStyles = fn(5044);
 let obj = { container: null };
 let obj3 = { backgroundColor: null, borderRadius: null, overflow: "hidden" };
-const ColorUtils = fn(5040);
+const ColorUtils = fn(5041);
 obj3.backgroundColor = ColorUtils.hexWithOpacity(nativeDefault.unsafe_rawColors.WHITE, 0.24);
 obj3.borderRadius = nativeDefault.radii.sm;
 obj.container = obj3;
@@ -50,7 +50,7 @@ export default noop.memo(function StageChannelExpandedControls(channel) {
     num = 0;
   }
   const obj4 = channel(504);
-  const stageHasMedia = channel(6811).useStageHasMedia(channel.id);
+  const stageHasMedia = channel(6812).useStageHasMedia(channel.id);
   const items5 = [];
   items5.push(jsx(channel(10533).StreamVolumeItem, {}));
   if (tmp11) {
@@ -73,7 +73,7 @@ export default noop.memo(function StageChannelExpandedControls(channel) {
   items5.push(jsx(channel(10533).DeafenButton, { channel }));
   const obj6 = { channelId: channel.id, isConnectedToVoiceChannel };
   tmp11 = num > 0 && tmp4;
-  const tmp5Result = channel(6811);
+  const tmp5Result = channel(6812);
   return (
     <View style={tmp.container}>
       {items5.map((children, index) => (

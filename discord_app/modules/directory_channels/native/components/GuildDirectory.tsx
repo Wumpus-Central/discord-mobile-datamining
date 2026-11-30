@@ -155,7 +155,7 @@ const Constants = fn(1071);
 const jsxProd = fn(21);
 ({ jsx: closure_18, jsxs: closure_19, Fragment: closure_20 } = jsxProd);
 let closure_21 = Array(20).fill(null);
-const createStyles = fn(5043);
+const createStyles = fn(5044);
 let obj = {
   border: null,
   container: null,
@@ -220,7 +220,7 @@ export default function GuildDirectory(channel) {
   let handleTapSearch = channel(504).useStateFromStores(items, () => GuildStore.getGuild(guildId));
   dependencyMap = noop.useRef(null);
   let obj = channel(504);
-  let bound = Math.max(guildId(1629)().bottom, channel(11814).useChatDockHeight());
+  let bound = Math.max(guildId(1630)().bottom, channel(11814).useChatDockHeight());
   let obj3 = channel(11814);
   const hubProgressBarCompletedSteps = channel(13671).useHubProgressBarCompletedSteps(handleTapSearch);
   const obj4 = channel(13671);
@@ -302,9 +302,9 @@ export default function GuildDirectory(channel) {
   ref = obj2.useRef(null);
   ref2 = obj2.useRef(0);
   const tmp2Result = channel(504);
-  _location = channel(5087).useLocation();
-  const tmp2Result3 = channel(5087);
-  history = channel(5087).useHistory();
+  _location = channel(5088).useLocation();
+  const tmp2Result3 = channel(5088);
+  history = channel(5088).useHistory();
   const items5 = [_location, history];
   const effect2 = obj2.useEffect(() => {
     state = _location.state;
@@ -427,5 +427,5 @@ export default function GuildDirectory(channel) {
     obj6 = obj11;
     const tmp3Result = tmp3(13805);
   }
-  const tmp2Result4 = channel(5087);
+  const tmp2Result4 = channel(5088);
 }

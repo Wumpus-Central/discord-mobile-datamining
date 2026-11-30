@@ -1,6 +1,6 @@
 // discord_app/modules/guild_sidebar/native/GuildActionRows.tsx
 import nativeDefault from "../../../../discord_common/js/packages/tokens/native.tsx";
-import asyncRequireImpl from "../../../../_runtime/02120_asyncRequireImpl.js";
+import asyncRequireImpl from "../../../../_runtime/02121_asyncRequireImpl.js";
 import ModalActionCreatorsDefault from "../../../actions/ModalActionCreators.tsx";
 import ChannelListState from "../ChannelListState.tsx";
 import noop from "../../../../_runtime/metro/00019__.js";
@@ -9,13 +9,13 @@ import ReadStateStore from "../../../stores/ReadStateStore.tsx";
 
 require = fn;
 const View = fn(17).View;
-let closure_7 = fn(7452).CHANNELS_AND_ROLES_MODAL_KEY;
-const ReadStateTypes = fn(6168).ReadStateTypes;
+let closure_7 = fn(7453).CHANNELS_AND_ROLES_MODAL_KEY;
+const ReadStateTypes = fn(6169).ReadStateTypes;
 const jsx = fn(21).jsx;
-const createStyles = fn(5043);
+const createStyles = fn(5044);
 let obj2 = {
   container: {
-    marginVertical: fn(6123).CHANNEL_MARGIN_VERTICAL,
+    marginVertical: fn(6124).CHANNEL_MARGIN_VERTICAL,
     marginHorizontal: 8,
     borderRadius: nativeDefault.radii.md,
   },
@@ -32,10 +32,10 @@ export function GuildRolesAndChannelsRow(guild) {
   const tmp = closure_10();
   const tmp4 = id(12039)(guild);
   id = guild.id;
-  const result = guild(5075).useIsDismissibleContentDismissed_UNSAFE(
-    guild(4876).DismissibleContent.CHANNEL_BROWSER_NEW_BADGE_NUX,
+  const result = guild(5076).useIsDismissibleContentDismissed_UNSAFE(
+    guild(4877).DismissibleContent.CHANNEL_BROWSER_NEW_BADGE_NUX,
   );
-  const obj = guild(5075);
+  const obj = guild(5076);
   const tmp2 = id;
   items = [ReadStateStore];
   const stateFromStores = guild(563).useStateFromStores(items, () =>

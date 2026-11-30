@@ -1,6 +1,6 @@
 // discord_app/modules/soundboard/native/creation/SoundboardSoundCreationPreview.tsx
 import nativeDefault from "../../../../../discord_common/js/packages/tokens/native.tsx";
-import _mod1654 from "../../../../../_runtime/metro/01654__.js";
+import _mod1655 from "../../../../../_runtime/metro/01655__.js";
 import timing_timing from "../../../../design/animation/reanimated/timing/timing.tsx";
 import useToken from "../../../../design/tokens/native/useToken.tsx";
 import _modDef8887 from "../../../../../_runtime/metro/08887__.js";
@@ -9,7 +9,7 @@ import asyncGeneratorStep from "../../../../../_runtime/00005_asyncGeneratorStep
 import noop from "../../../../../_runtime/metro/00019__.js";
 import AccessibilityStore from "../../../a11y/AccessibilityStore.tsx";
 
-const _modDef1654 = _mod1654;
+const _modDef1655 = _mod1655;
 
 require = fn;
 function PlayheadLine(arg0) {
@@ -38,18 +38,18 @@ function PlayheadLine(arg0) {
   SoundboardSoundCreationPreviewTsx1.__closure = items1;
   SoundboardSoundCreationPreviewTsx1.__workletHash = 710320565142;
   SoundboardSoundCreationPreviewTsx1.__initData = tmp5;
-  const animatedStyle = _mod1654.useAnimatedStyle(SoundboardSoundCreationPreviewTsx1);
+  const animatedStyle = _mod1655.useAnimatedStyle(SoundboardSoundCreationPreviewTsx1);
   const obj3 = { pointerEvents: "none", style: null };
   const items2 = [tmp.playheadLine, animatedStyle, { backgroundColor: token }];
   obj3.style = items2;
-  return refs(_modDef1654.View, obj3);
+  return refs(_modDef1655.View, obj3);
 }
 const View = fn(17).View;
-const MAX_SOUND_LENGTH_SECONDS = fn(6925).MAX_SOUND_LENGTH_SECONDS;
-const SoundOutputChannel = fn(6001).SoundOutputChannel;
+const MAX_SOUND_LENGTH_SECONDS = fn(6926).MAX_SOUND_LENGTH_SECONDS;
+const SoundOutputChannel = fn(6002).SoundOutputChannel;
 const jsxProd = fn(21);
 ({ jsx: closure_10, Fragment: closure_11, jsxs: closure_12 } = jsxProd);
-const createStyles = fn(5043);
+const createStyles = fn(5044);
 let obj2 = {
   waveformCard: {
     backgroundColor: nativeDefault.colors.INPUT_BACKGROUND_DEFAULT,
@@ -79,7 +79,7 @@ let closure_13 = createStyles.createStyles(obj2);
 let closure_14 = {
   code: "(function SoundboardSoundCreationPreviewTsx1(){let[width,PLAYHEAD_WIDTH,progress]=this.__closure;return{left:Math.max(0,Math.min(width-PLAYHEAD_WIDTH,progress.get()*width-PLAYHEAD_WIDTH/2)),opacity:progress.get()<0?0:1};})",
 };
-const PlatformUtils = fn(1379);
+const PlatformUtils = fn(1380);
 let closure_16 = PlatformUtils.isIOS()
   ? function VideoPreviewPlayer(onLoad) {
       onLoad = onLoad.onLoad;
@@ -103,11 +103,11 @@ let closure_16 = PlatformUtils.isIOS()
       uri = uri.uri;
       let volume = uri.volume;
       ({ onLoad, onEnd, onError } = uri);
-      const tmp = volume(7328)(onLoad);
+      const tmp = volume(7329)(onLoad);
       dependencyMap = tmp;
-      const tmp2 = volume(7328)(onEnd);
+      const tmp2 = volume(7329)(onEnd);
       closure_3 = tmp2;
-      const tmp3 = volume(7328)(onError);
+      const tmp3 = volume(7329)(onError);
       closure_4 = tmp3;
       items = [uri, volume, tmp, tmp2, tmp3];
       const effect = noop.useEffect(() => {
@@ -299,7 +299,7 @@ export default function SoundboardSoundCreationPreview(source) {
     }
     if (!tmp2) {
       const result = sharedValue.set(first.fromRatio);
-      const obj2 = { duration: first.durationMs, easing: _mod1654.Easing.linear };
+      const obj2 = { duration: first.durationMs, easing: _mod1655.Easing.linear };
       const result1 = sharedValue.set(timing_timing.withTiming(first.toRatio, obj2));
     }
   }, items5);

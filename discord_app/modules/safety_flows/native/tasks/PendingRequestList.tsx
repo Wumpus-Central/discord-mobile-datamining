@@ -1,8 +1,8 @@
 // discord_app/modules/safety_flows/native/tasks/PendingRequestList.tsx
 import nativeDefault from "../../../../../discord_common/js/packages/tokens/native.tsx";
 import AvatarUtilsDefault from "../../../../utils/AvatarUtils.tsx";
-import _modDef2847 from "../../../parent_tools/FamilyCenter.messages.js";
-import _modDef3175 from "../../SafetyFlows.messages.js";
+import _modDef2848 from "../../../parent_tools/FamilyCenter.messages.js";
+import _modDef3176 from "../../SafetyFlows.messages.js";
 import useRefreshLinkCodeOnExpiryDefault from "../../../parent_tools/hooks/useRefreshLinkCodeOnExpiry.tsx";
 import _modDef16441 from "../../../../../_runtime/metro/16441__.js";
 import noop from "../../../../../_runtime/metro/00019__.js";
@@ -176,7 +176,7 @@ get_ActivityIndicator = fn(17);
 ({ ActivityIndicator: closure_4, View: hasOwnProperty } = get_ActivityIndicator);
 const jsxProd = fn(21);
 ({ jsx: metroImportDefault, jsxs: closure_8 } = jsxProd);
-const createStyles = fn(5043);
+const createStyles = fn(5044);
 let obj2 = {
   card: {
     borderRadius: nativeDefault.radii.lg,
@@ -212,7 +212,7 @@ obj2.row = {
   paddingHorizontal: nativeDefault.space.PX_16,
 };
 let obj5 = { height: 1, backgroundColor: nativeDefault.colors.BORDER_SUBTLE, marginLeft: null };
-const sum = nativeDefault.space.PX_16 + fn(1186).AVATAR_SIZE_MAP[fn(undefined, 1186).AvatarSizes.NORMAL];
+const sum = nativeDefault.space.PX_16 + fn(1187).AVATAR_SIZE_MAP[fn(undefined, 1187).AvatarSizes.NORMAL];
 obj5.marginLeft = sum + nativeDefault.space.PX_12;
 obj2.divider = obj5;
 let obj4 = {
@@ -222,11 +222,11 @@ let obj4 = {
   paddingHorizontal: nativeDefault.space.PX_16,
 };
 obj2.avatar = {
-  borderRadius: fn(1186).AVATAR_SIZE_MAP[fn(undefined, 1186).AvatarSizes.NORMAL] / 2,
+  borderRadius: fn(1187).AVATAR_SIZE_MAP[fn(undefined, 1187).AvatarSizes.NORMAL] / 2,
   backgroundColor: nativeDefault.colors.BACKGROUND_SURFACE_HIGHEST,
 };
 let obj6 = {
-  borderRadius: fn(1186).AVATAR_SIZE_MAP[fn(undefined, 1186).AvatarSizes.NORMAL] / 2,
+  borderRadius: fn(1187).AVATAR_SIZE_MAP[fn(undefined, 1187).AvatarSizes.NORMAL] / 2,
   backgroundColor: nativeDefault.colors.BACKGROUND_SURFACE_HIGHEST,
 };
 obj2.details = {
@@ -266,8 +266,8 @@ obj2.acceptIcon = { color: nativeDefault.colors.WHITE };
 let obj10 = { color: nativeDefault.colors.WHITE };
 obj2.declineIcon = { color: nativeDefault.colors.INTERACTIVE_TEXT_DEFAULT };
 const size1 = {
-  width: fn(1186).AVATAR_SIZE_MAP[fn(undefined, 1186).AvatarSizes.NORMAL],
-  height: fn(1186).AVATAR_SIZE_MAP[fn(undefined, 1186).AvatarSizes.NORMAL],
+  width: fn(1187).AVATAR_SIZE_MAP[fn(undefined, 1187).AvatarSizes.NORMAL],
+  height: fn(1187).AVATAR_SIZE_MAP[fn(undefined, 1187).AvatarSizes.NORMAL],
   alignItems: "center",
   justifyContent: "center",
 };
@@ -382,7 +382,7 @@ export default function PendingRequestList(arg0) {
   const items1 = [c7(c5, { style: tmp.dividerLine }), ,];
   const obj7 = { style: tmp.dividerLabel, variant: "body-sm/medium", color: "text-muted", children: null };
   let intl = tmp5(1112).intl;
-  obj7.children = intl.string(_modDef3175["/SbB94"]);
+  obj7.children = intl.string(_modDef3176["/SbB94"]);
   items1[1] = c7(require("Text/Text").Text, obj7);
   items1[2] = c7(c5, { style: tmp.dividerLine });
   obj5.children = items1;
@@ -411,11 +411,11 @@ export default function PendingRequestList(arg0) {
   const obj11 = { style: tmp.details, children: null };
   const obj12 = { variant: "body-md/semibold", color: "mobile-text-heading-primary", children: null };
   const intl2 = tmp5(1112).intl;
-  obj12.children = intl2.string(_modDef3175.z9gkwZ);
+  obj12.children = intl2.string(_modDef3176.z9gkwZ);
   const items4 = [c7(require("Text/Text").Text, obj12)];
   const obj13 = { variant: "body-xs/medium", color: "text-default", children: null };
   const intl3 = tmp5(1112).intl;
-  obj13.children = intl3.string(_modDef3175["9t4+vC"]);
+  obj13.children = intl3.string(_modDef3176["9t4+vC"]);
   items4[1] = c7(require("Text/Text").Text, obj13);
   obj11.children = items4;
   items3[1] = closure_8(c5, obj11);
@@ -431,7 +431,7 @@ export default function PendingRequestList(arg0) {
   const items6 = [c7(require("Pressables").PressableOpacity, obj15)];
   const obj17 = { accessibilityRole: "button", accessibilityLabel: null, onPress: null, style: null, children: null };
   const intl5 = tmp5(1112).intl;
-  obj17.accessibilityLabel = intl5.string(_modDef3175.z9gkwZ);
+  obj17.accessibilityLabel = intl5.string(_modDef3176.z9gkwZ);
   obj17.onPress = onInviteAnotherGuardian;
   const items7 = [,];
   ({ actionButton: arr8[0], inviteQrButton: arr8[1] } = tmp);

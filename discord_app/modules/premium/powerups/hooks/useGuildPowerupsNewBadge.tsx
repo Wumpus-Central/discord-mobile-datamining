@@ -8,9 +8,9 @@ import GuildPowerupsStore from "../GuildPowerupsStore.tsx";
 const require = globalThis.__r;
 
 require = fn;
-const constants = fn(8298).GuildPowerupNewPerkMarketingVersion;
-const ContentDismissActionType = fn(4889).ContentDismissActionType;
-let closure_8 = fn(4876).DismissibleContent.GUILD_POWERUP_NEW_PERK_AVAILABLE_BADGE;
+const constants = fn(8299).GuildPowerupNewPerkMarketingVersion;
+const ContentDismissActionType = fn(4890).ContentDismissActionType;
+let closure_8 = fn(4877).DismissibleContent.GUILD_POWERUP_NEW_PERK_AVAILABLE_BADGE;
 const size = fn(2);
 let result = size.fileFinishedImporting("modules/premium/powerups/hooks/useGuildPowerupsNewBadge.tsx");
 

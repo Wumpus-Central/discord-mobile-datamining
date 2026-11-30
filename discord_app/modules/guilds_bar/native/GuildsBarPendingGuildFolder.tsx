@@ -48,13 +48,13 @@ export default noop.memo(function GuildsBarPendingGuildFolder(id) {
   ({ accessibilityActions, onAccessibilityAction } = memo);
   const obj2 = id(504);
   const items2 = [id];
-  const sharedValue = id(1654).useSharedValue("" + id);
+  const sharedValue = id(1655).useSharedValue("" + id);
   const memo1 = noop.useMemo(
     () => ({
       onPress() {
-        const result = id(5259).triggerHapticFeedback(id(5259).HapticFeedbackTypes.IMPACT_LIGHT);
-        const obj = id(5259);
-        const result1 = closure_1(6991).toggleGuildFolderExpand(closure_1_0);
+        const result = id(5260).triggerHapticFeedback(id(5260).HapticFeedbackTypes.IMPACT_LIGHT);
+        const obj = id(5260);
+        const result1 = closure_1(6992).toggleGuildFolderExpand(closure_1_0);
       },
     }),
     items2,
@@ -73,10 +73,10 @@ export default noop.memo(function GuildsBarPendingGuildFolder(id) {
     overState: "Array",
     preventClipping: true,
     config: "/assets/images/platforms",
-    externalChildren: 267,
-    children: 267,
+    externalChildren: 255,
+    children: 255,
   };
-  const obj3 = id(1654);
+  const obj3 = id(1655);
   obj4.id = "" + id;
   obj4.accessibilityActions = accessibilityActions;
   obj4.onAccessibilityAction = onAccessibilityAction;
@@ -107,7 +107,7 @@ export default noop.memo(function GuildsBarPendingGuildFolder(id) {
     overState: "Array",
     preventClipping: true,
     config: "/assets/images/platforms",
-    externalChildren: 267,
-    children: 267,
+    externalChildren: 255,
+    children: 255,
   });
 });

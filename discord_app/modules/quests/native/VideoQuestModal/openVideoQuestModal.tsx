@@ -1,5 +1,5 @@
 // discord_app/modules/quests/native/VideoQuestModal/openVideoQuestModal.tsx
-import v1All from "../../../../../_runtime/01269_v1.js";
+import v1All from "../../../../../_runtime/01270_v1.js";
 import VideoQuestUtils from "../../utils/VideoQuestUtils.tsx";
 import QuestStore from "../../QuestStore.tsx";
 
@@ -26,7 +26,7 @@ export default function openVideoQuestModal(questId) {
   }
   const v4Result = v1All.v4();
   importAll = v4Result;
-  const obj3 = sourceQuestContent(6130);
+  const obj3 = sourceQuestContent(6131);
   const obj4 = {
     questId,
     questContentPosition,
@@ -37,6 +37,6 @@ export default function openVideoQuestModal(questId) {
     },
     sourceQuestContent,
   };
-  const tmp8 = questId(2120)(16733, dependencyMap.paths);
+  const tmp8 = questId(2121)(16733, dependencyMap.paths);
   return obj3.pushLazy(tmp8, obj4, questId(9991).getVideoQuestModalKey(questId));
 }

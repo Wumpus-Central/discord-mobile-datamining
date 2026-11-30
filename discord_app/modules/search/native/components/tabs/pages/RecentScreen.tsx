@@ -35,8 +35,8 @@ function ClearAllHistory(searchContext) {
   const obj2 = { variant: "body-sm/semibold", color: "text-brand", children: null };
   const intl2 = searchContext(1112).intl;
   obj2.children = intl2.string(searchContext(1112).t.LFTAUp);
-  obj.children = jsx(searchContext(5634).Text, { variant: "body-sm/semibold", color: "text-brand", children: null });
-  return jsx(searchContext(6152).PressableHighlight, {
+  obj.children = jsx(searchContext(5635).Text, { variant: "body-sm/semibold", color: "text-brand", children: null });
+  return jsx(searchContext(6153).PressableHighlight, {
     onPress() {
       return SearchPlatformActionCreatorsDefault.clearSearchHistory(searchContext);
     },

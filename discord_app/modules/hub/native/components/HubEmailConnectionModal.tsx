@@ -12,8 +12,8 @@ const require = globalThis.__r;
 require = fn;
 const HubEmailConnectionSteps = fn(13762).HubEmailConnectionSteps;
 let jsx = fn(21).jsx;
-const createStyles = fn(5043);
-let obj2 = { safeArea: { marginTop: fn(5597).NAV_BAR_HEIGHT, flex: 1 } };
+const createStyles = fn(5044);
+let obj2 = { safeArea: { marginTop: fn(5598).NAV_BAR_HEIGHT, flex: 1 } };
 let closure_5 = createStyles.createStyles(obj2);
 const size = fn(2);
 const result = size.fileFinishedImporting("modules/hub/native/components/HubEmailConnectionModal.tsx");
@@ -67,7 +67,7 @@ export default function HubEmailConnectionModal(arg0) {
     const obj5 = { screens: null, initialRouteStack: null };
     const obj6 = { [closure_2_3.STUDENT_PROMPT]: obj7 };
     obj6[HubEmailConnectionSteps.VERIFY_EMAIL] = {
-      impressionName: tmp9(1264).ImpressionNames.HUB_EMAIL_SIGNUP,
+      impressionName: tmp9(1265).ImpressionNames.HUB_EMAIL_SIGNUP,
       impressionProperties(invite) {
         return { has_invite: null != invite.invite };
       },

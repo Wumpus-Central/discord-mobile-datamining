@@ -128,11 +128,11 @@ const NO_WELCOME_SCREEN = fn(13662).NO_WELCOME_SCREEN;
 const WELCOME_SCREEN_TYPE = fn(13666).WELCOME_SCREEN_TYPE;
 const Constants = fn(1071);
 ({ AnalyticEvents: map1, Fonts, Routes: closure_14 } = Constants);
-const EMOJI_URL_BASE_SIZE = fn(1390).EMOJI_URL_BASE_SIZE;
+const EMOJI_URL_BASE_SIZE = fn(1391).EMOJI_URL_BASE_SIZE;
 const Permissions = fn(1082).Permissions;
 const jsxProd = fn(21);
 ({ jsx: closure_17, jsxs: closure_18 } = jsxProd);
-const createStyles = fn(5043);
+const createStyles = fn(5044);
 let obj2 = {
   container: {
     alignItems: "center",
@@ -304,19 +304,19 @@ export default function GuildWelcomeActionSheet(guildId) {
         },
       };
       obj6.children = intl.format(tmp2(1112).t["0aydCN"], obj7);
-      items9[1] = closure_17(tmp2(5634).Text, obj6);
+      items9[1] = closure_17(tmp2(5635).Text, obj6);
       const obj8 = {
         style: tmp.guildDescription,
         variant: "body-sm/medium",
         color: "text-default",
         children: welcomeScreen.description,
       };
-      items9[2] = closure_17(tmp2(5634).Text, obj8);
+      items9[2] = closure_17(tmp2(5635).Text, obj8);
       const obj9 = { style: tmp.channelsTitle, variant: "body-sm/medium", color: "text-default", children: null };
       const intl2 = tmp2(1112).intl;
       const tmp17 = onHide(13667);
       obj9.children = intl2.string(tmp2(1112).t["haj5+i"]).toUpperCase();
-      items9[3] = closure_17(tmp2(5634).Text, obj9);
+      items9[3] = closure_17(tmp2(5635).Text, obj9);
       let welcome_channels = welcomeScreen.welcome_channels;
       items9[4] = welcome_channels.map((welcomeChannel, index) => {
         closure_0 = index;
@@ -333,7 +333,7 @@ export default function GuildWelcomeActionSheet(guildId) {
       });
       obj4.children = items9;
       obj3.children = closure_18(hasError, obj4);
-      tmp12 = closure_17(tmp2(7546).ActionSheet, obj3);
+      tmp12 = closure_17(tmp2(7547).ActionSheet, obj3);
       const str = intl2.string(tmp2(1112).t["haj5+i"]);
     }
   }

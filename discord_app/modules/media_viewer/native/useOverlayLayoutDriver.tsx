@@ -1,6 +1,6 @@
 // discord_app/modules/media_viewer/native/useOverlayLayoutDriver.tsx
 import native from "../../../design/void/native.tsx";
-import _mod1654 from "../../../../_runtime/metro/01654__.js";
+import _mod1655 from "../../../../_runtime/metro/01655__.js";
 import timing_timing from "../../../design/animation/reanimated/timing/timing.tsx";
 import noop from "../../../../_runtime/metro/00019__.js";
 
@@ -15,8 +15,8 @@ const size = fn(2);
 let result = size.fileFinishedImporting("modules/media_viewer/native/useOverlayLayoutDriver.tsx");
 
 export function useOverlayLayoutDriver() {
-  sharedValue = sharedValue(1654).useSharedValue(0);
-  let obj = sharedValue(1654);
+  sharedValue = sharedValue(1655).useSharedValue(0);
+  let obj = sharedValue(1655);
   const mediaViewerDimensions = sharedValue(8875).useMediaViewerDimensions();
   items = [sharedValue, ,];
   ({ height: arr[1], width: arr[2] } = mediaViewerDimensions);
@@ -27,7 +27,7 @@ export function useOverlayLayoutDriver() {
   return sharedValue;
 }
 export function useHeaderLayoutAnimation(animationDriver) {
-  items = [closure_3, _mod1654.interpolate, animationDriver];
+  items = [closure_3, _mod1655.interpolate, animationDriver];
   c0 = undefined;
   c1 = undefined;
   [tmp, tmp2, tmp3] = items;
@@ -42,10 +42,10 @@ export function useHeaderLayoutAnimation(animationDriver) {
   useOverlayLayoutDriverTsx1.__closure = items1;
   useOverlayLayoutDriverTsx1.__workletHash = 9211883579773;
   useOverlayLayoutDriverTsx1.__initData = tmp;
-  return _mod1654.useAnimatedStyle(useOverlayLayoutDriverTsx1);
+  return _mod1655.useAnimatedStyle(useOverlayLayoutDriverTsx1);
 }
 export function useFooterLayoutAnimation(overlayLayoutDriver) {
-  items = [closure_4, _mod1654.interpolate, overlayLayoutDriver];
+  items = [closure_4, _mod1655.interpolate, overlayLayoutDriver];
   c0 = undefined;
   c1 = undefined;
   [tmp, tmp2, tmp3] = items;
@@ -60,5 +60,5 @@ export function useFooterLayoutAnimation(overlayLayoutDriver) {
   useOverlayLayoutDriverTsx2.__closure = items1;
   useOverlayLayoutDriverTsx2.__workletHash = 11051399715838;
   useOverlayLayoutDriverTsx2.__initData = tmp;
-  return _mod1654.useAnimatedStyle(useOverlayLayoutDriverTsx2);
+  return _mod1655.useAnimatedStyle(useOverlayLayoutDriverTsx2);
 }

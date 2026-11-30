@@ -4,7 +4,7 @@ import ApplicationCommandStore from "../../../application_commands/ApplicationCo
 import UploadAttachmentStore from "../../../../stores/UploadAttachmentStore.tsx";
 
 const require = fn;
-const DraftType = fn(8117).DraftType;
+const DraftType = fn(8118).DraftType;
 let closure_6 = fn(9091).useChatShowingAutoComplete;
 const jsx = fn(21).jsx;
 const size = fn(2);

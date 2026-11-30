@@ -20,7 +20,7 @@ get_ActivityIndicator = fn(17);
 let closure_6 = fn(9091).updateChatInputContainerHeight;
 const jsxProd = fn(21);
 ({ jsx: metroImportDefault, jsxs: closure_8 } = jsxProd);
-const createStyles = fn(5043);
+const createStyles = fn(5044);
 let closure_9 = createStyles.createStyles((arg0) => {
   const obj = {
     container: { paddingHorizontal: nativeDefault.space.PX_12, paddingBottom: nativeDefault.space.PX_8 },

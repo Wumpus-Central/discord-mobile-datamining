@@ -23,7 +23,7 @@ const HubConstants = fn(13762);
 const MarketingURLs = fn(1071).MarketingURLs;
 const jsxProd = fn(21);
 ({ jsx: closure_12, jsxs: map1 } = jsxProd);
-const createStyles = fn(5043);
+const createStyles = fn(5044);
 let closure_14 = createStyles.createStyles((arg0) => {
   const obj = {
     container: { paddingHorizontal: 16 },
@@ -301,10 +301,10 @@ export default function HubEmailConnectionContent(arg0) {
     onClick: handleLearnMore,
   };
   const tmp7 = value(noop.useState(null), 2);
-  items1[1] = { paddingBottom: invite(5618)().insets.bottom + invite(575).space.PX_16 };
+  items1[1] = { paddingBottom: invite(5619)().insets.bottom + invite(575).space.PX_16 };
   obj6.contentContainerStyle = items1;
   let obj8 = { style: tmp3.container, children: null };
-  let obj7 = { paddingBottom: invite(5618)().insets.bottom + invite(575).space.PX_16 };
+  let obj7 = { paddingBottom: invite(5619)().insets.bottom + invite(575).space.PX_16 };
   const tmp17 = ref;
   const items2 = [
     closure_12(c6, {
@@ -408,7 +408,7 @@ export default function HubEmailConnectionContent(arg0) {
       }
     }, 100);
   };
-  items2[3] = closure_12(invite(7273), obj13);
+  items2[3] = closure_12(invite(7274), obj13);
   obj8.children = items2;
   const items3 = [closure_13(c6, obj8), closure_12(c6, { style: tmp3.growSpacing })];
   const obj17 = { style: tmp3.buttonContainer, children: null };

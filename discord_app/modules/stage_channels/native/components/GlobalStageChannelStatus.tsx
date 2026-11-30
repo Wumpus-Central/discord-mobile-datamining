@@ -48,18 +48,18 @@ class StageChannelRaiseHandAck {
             } else {
               if (null != id) {
                 if (obj9.shouldAgeVerifyToSpeakForCurrentUser(id.id)) {
-                  const obj5 = { entryPoint: tmp3(6828).AgeVerificationModalEntryPoint.STAGE_CHANNEL_RAISE_HAND };
-                  const result = v2(7870).showAgeVerificationGetStartedModal(obj5);
-                  const obj4 = v2(7870);
+                  const obj5 = { entryPoint: tmp3(6829).AgeVerificationModalEntryPoint.STAGE_CHANNEL_RAISE_HAND };
+                  const result = v2(7871).showAgeVerificationGetStartedModal(obj5);
+                  const obj4 = v2(7871);
                 } else {
                   dependencyMap(true);
                   dependencyMap = 1;
                   v2 = 2;
                   c4 = 1;
-                  const obj6 = { value: tmp3(7839).audienceAckRequestToSpeak(id, false), done: false };
+                  const obj6 = { value: tmp3(7840).audienceAckRequestToSpeak(id, false), done: false };
                   return obj6;
                 }
-                obj9 = tmp3(6854);
+                obj9 = tmp3(6855);
               }
               c4 = 3;
             }
@@ -74,8 +74,8 @@ class StageChannelRaiseHandAck {
             dependencyMap = 0;
             closure_128_3(false);
             if (null == key.getKey()) {
-              tmp29(7835).openStageChannel(closure_128_0);
-              const obj8 = tmp29(7835);
+              tmp29(7836).openStageChannel(closure_128_0);
+              const obj8 = tmp29(7836);
             }
           }
           dependencyMap = 0;
@@ -232,7 +232,7 @@ const View = fn(17).View;
 const Fonts = fn(1071).Fonts;
 const jsxProd = fn(21);
 ({ jsx: closure_10, jsxs: closure_11 } = jsxProd);
-const createStyles = fn(5043);
+const createStyles = fn(5044);
 let obj2 = {
   invitedContainer: { paddingHorizontal: nativeDefault.space.PX_8 },
   icon: null,
@@ -324,7 +324,7 @@ export default function GlobalStageChannelStatus(arg0) {
   }
   if (!invitedHeaderText) {
     if (!tmp7) {
-      tmp8(5065);
+      tmp8(5066);
       let str = "dark-content";
     }
     if (null != channel) {
@@ -348,10 +348,10 @@ export default function GlobalStageChannelStatus(arg0) {
           const items2 = [closure_10(StatusBarDefault, obj4), ,];
           const obj5 = {
             style: activeSpeakerIcon,
-            size: tmp8(1186).Icon.Sizes.REFRESH_SMALL_16,
-            source: tmp8(7096).getChannelIconWithGuild(channel, guild),
+            size: tmp8(1187).Icon.Sizes.REFRESH_SMALL_16,
+            source: tmp8(7097).getChannelIconWithGuild(channel, guild),
           };
-          items2[1] = closure_10(tmp8(1186).Icon, obj5);
+          items2[1] = closure_10(tmp8(1187).Icon, obj5);
           let tmp13Result = "" !== str2;
           if (tmp13Result) {
             const items3 = [tmp.topic];
@@ -368,7 +368,7 @@ export default function GlobalStageChannelStatus(arg0) {
             }
             items4[1] = tmp17;
             obj6.children = items4;
-            tmp13Result = closure_11(tmp8(1186).LegacyText, obj6);
+            tmp13Result = closure_11(tmp8(1187).LegacyText, obj6);
           }
           const items5 = [tmp13Result];
           let tmp15Result = !tmp12;
@@ -381,15 +381,15 @@ export default function GlobalStageChannelStatus(arg0) {
             items6[1] = invitedHeaderText;
             obj7.style = items6;
             obj7.children = combined;
-            tmp15Result = closure_10(tmp8(1186).LegacyText, obj7);
+            tmp15Result = closure_10(tmp8(1187).LegacyText, obj7);
           }
           const obj8 = { numberOfLines: 1, children: null };
           items5[1] = tmp15Result;
           obj8.children = items5;
-          items2[2] = closure_11(tmp8(1186).LegacyText, obj8);
+          items2[2] = closure_11(tmp8(1187).LegacyText, obj8);
           obj3.children = items2;
           tmp13Result2 = closure_11(View, obj3);
-          const tmp8Result2 = tmp8(7096);
+          const tmp8Result2 = tmp8(7097);
         }
         return tmp13Result2;
       }

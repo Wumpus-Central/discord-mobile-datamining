@@ -1,5 +1,5 @@
 // discord_app/modules/conjure/remix/ConjureRemix.tsx
-import _modDef4245 from "../intl/ConjureUntranslated.messages.js";
+import _modDef4246 from "../intl/ConjureUntranslated.messages.js";
 import ConjureProjectTypes from "../projects/ConjureProjectTypes.tsx";
 import ConjureActionCreators from "../projects/ConjureActionCreators.tsx";
 import ConjureWorkerTickets from "../connection/ConjureWorkerTickets.tsx";
@@ -135,13 +135,13 @@ function startRemix(id, guildId, arg2, arg3) {
     }
   };
   const intl = copy(1112).intl;
-  closure_3 = intl.string(_modDef4245.Cn8H0Y);
+  closure_3 = intl.string(_modDef4246.Cn8H0Y);
   let tmp3;
   if (null != shareTicket) {
     let obj2 = { share_ticket: shareTicket };
     tmp3 = obj2;
   }
-  const mintRemixTicketResult = copy(7674).mintRemixTicket(id.id, tmp3);
+  const mintRemixTicketResult = copy(7675).mintRemixTicket(id.id, tmp3);
   GuildStore = mintRemixTicketResult;
   mintRemixTicketResult.catch(() => {
 
@@ -159,12 +159,12 @@ function startRemix(id, guildId, arg2, arg3) {
       if (tmpResult.canStartConjureProject(guild, "ConjureRemix")) {
         tmp8 = guildId;
       }
-      tmpResult = copy(7602);
+      tmpResult = copy(7603);
     }
     tmp5 = tmp8;
   }
   closure_11 = tmp5;
-  let obj = copy(7674);
+  let obj = copy(7675);
   nonce = copy(10072).createNonce();
   let result = map.set(nonce, (id, ws_ticket) => {
     map.delete(nonce);
@@ -193,7 +193,7 @@ function startRemix(id, guildId, arg2, arg3) {
   obj3.remix_source_project_id = id.id;
   obj3.remix_share_ticket = shareTicket;
   obj3.nonce = nonce;
-  const remix = copy(7667).createRemix(obj3);
+  const remix = copy(7668).createRemix(obj3);
   remix.then((id) => {
     map.delete(nonce);
     set.delete(id.id);
@@ -255,7 +255,7 @@ function startRemix(id, guildId, arg2, arg3) {
     }
   };
 }
-const ConjureConnectionStore = fn(7693);
+const ConjureConnectionStore = fn(7694);
 ({ closeConnection: hasOwnProperty, ensureConnection: closure_6 } = ConjureConnectionStore);
 let map = new Map();
 const set = new Set();

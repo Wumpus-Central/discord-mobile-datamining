@@ -20,7 +20,7 @@ export function useCardLayout() {
     }
     closure_0.current = nativeScrollRef;
   }, []);
-  [tmp3, dependencyMap] = noop.useState(() => ref(1495).getWindowDimensions().width);
+  [tmp3, dependencyMap] = noop.useState(() => ref(1496).getWindowDimensions().width);
   const layoutEffect = noop.useLayoutEffect(() => {
     const current = ref.current;
     if (current != null) {
@@ -115,7 +115,7 @@ export function useCardLayout() {
     obj.onLayout = callback1;
   }
   const tmp2 = _slicedToArray(
-    noop.useState(() => ref(1495).getWindowDimensions().width),
+    noop.useState(() => ref(1496).getWindowDimensions().width),
     2,
   );
 }

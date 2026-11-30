@@ -46,7 +46,7 @@ const slider = SettingBuilders.createSlider({
       items,
     );
   },
-  usePredicate: fn(1379).isAndroid,
+  usePredicate: fn(1380).isAndroid,
 });
 const size = fn(2);
 const result = size.fileFinishedImporting("modules/user_settings/defs/native/AndroidFontScaleSetting.tsx");

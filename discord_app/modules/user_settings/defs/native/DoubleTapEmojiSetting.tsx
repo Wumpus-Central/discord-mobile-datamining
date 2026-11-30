@@ -40,9 +40,9 @@ function SettingsEmoji(emoji) {
   });
 }
 const AnalyticEvents = fn(1071).AnalyticEvents;
-const EmojiIntention = fn(1390).EmojiIntention;
+const EmojiIntention = fn(1391).EmojiIntention;
 const jsx = fn(21).jsx;
-const createStyles = fn(5043);
+const createStyles = fn(5044);
 let obj2 = { textEmoji: { color: nativeDefault.colors.INTERACTIVE_TEXT_DEFAULT } };
 let closure_7 = createStyles.createStyles(obj2);
 const SettingBuilders = fn(11972);

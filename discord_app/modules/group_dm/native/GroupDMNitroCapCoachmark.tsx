@@ -7,7 +7,7 @@ import noop from "../../../../_runtime/metro/00019__.js";
 require = fn;
 const View = fn(17).View;
 let closure_6 = fn(12111).MAX_GROUP_DM_NITRO_PARTICIPANTS;
-const ContentDismissActionType = fn(4889).ContentDismissActionType;
+const ContentDismissActionType = fn(4890).ContentDismissActionType;
 const jsx = fn(21).jsx;
 const size = fn(2);
 const result = size.fileFinishedImporting("modules/group_dm/native/GroupDMNitroCapCoachmark.tsx");
@@ -23,11 +23,11 @@ export default function GroupDMNitroCapCoachmark(channelId) {
   channelId(9562);
   if (obj3.useConfig({ location: _location }).enabled) {
     if ("entitled" === groupDMNitroAudience) {
-      items = [tmp2(4876).DismissibleContent.NITRO_GDM_CAP_COACHMARK];
+      items = [tmp2(4877).DismissibleContent.NITRO_GDM_CAP_COACHMARK];
     }
     const tmp9 = _slicedToArray(tmp6([]), 2);
     dependencyMap = tmp10;
-    const tmp11 = tmp9[0] === tmp2(4876).DismissibleContent.NITRO_GDM_CAP_COACHMARK;
+    const tmp11 = tmp9[0] === tmp2(4877).DismissibleContent.NITRO_GDM_CAP_COACHMARK;
     _slicedToArray = tmp11;
     const items1 = [tmp11, tmp9[1], channelId, _location];
     const memo = noop.useMemo(() => {

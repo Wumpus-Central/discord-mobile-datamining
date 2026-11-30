@@ -68,7 +68,7 @@ function handleSubscriptionStoreUpdate() {
 function handleReferralTrialStoreUpdate() {
   return false;
 }
-const PremiumConstants = fn(1389);
+const PremiumConstants = fn(1390);
 ({
   ANNUAL_DISCOUNT_IDS: closure_10,
   CHURN_DISCOUNT_IDS: closure_11,

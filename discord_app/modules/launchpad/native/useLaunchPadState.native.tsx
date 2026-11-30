@@ -1,5 +1,5 @@
 // discord_app/modules/launchpad/native/useLaunchPadState.native.tsx
-import _mod1707 from "../../../../_runtime/metro/01707__.js";
+import _mod1708 from "../../../../_runtime/metro/01708__.js";
 import updateSharedValueIfChangedDefault from "../../reanimated/utils/updateSharedValueIfChanged.native.tsx";
 import useSafeAreaInsetsSharedValue from "../../safe_area/useSafeAreaInsetsSharedValue.native.tsx";
 import useWindowDimensionsSharedValue from "../../screen/useWindowDimensionsSharedValue.native.tsx";
@@ -94,7 +94,7 @@ export default function useLaunchPadState() {
         useSafeAreaInsetsSharedValue.getSafeAreaInsetsWorklet,
         hasOwnProperty,
         updateSharedValueIfChangedDefault,
-        _mod1707.scheduleOnRN,
+        _mod1708.scheduleOnRN,
         LaunchPadPullTabCache2.persistLaunchPadPullTabPosition,
       ];
       c2 = undefined;

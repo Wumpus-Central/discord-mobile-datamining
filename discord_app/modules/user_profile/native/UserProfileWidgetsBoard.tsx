@@ -29,7 +29,7 @@ function AddGameButton(ref) {
   obj.onPress = function onPress() {
     return openUserProfileAddGameActionSheetDefault({ widgetType, returnFocusRef: ref });
   };
-  return closure_8(ref(7944).IconButton, obj);
+  return closure_8(ref(7945).IconButton, obj);
 }
 function WidgetRenderer(arg0) {
   ({ userId, widget, cardStyle, isEditing } = arg0);
@@ -43,12 +43,12 @@ function WidgetRenderer(arg0) {
   return tmp2Result;
 }
 const View = fn(17).View;
-const UserProfileSections = fn(6137).UserProfileSections;
-const UserProfileWidgetConstants = fn(6172);
+const UserProfileSections = fn(6138).UserProfileSections;
+const UserProfileWidgetConstants = fn(6173);
 ({ widgetSupportsComment: closure_6, widgetSupportsTags: metroImportDefault } = UserProfileWidgetConstants);
 const jsxProd = fn(21);
 ({ jsx: closure_8, jsxs: closure_9 } = jsxProd);
-const createStyles = fn(5043);
+const createStyles = fn(5044);
 let obj = {
   board: { gap: nativeDefault.space.PX_16 },
   emptyState: null,

@@ -154,8 +154,8 @@ const InAppNotificationConstants = fn(10629);
 const Fonts = fn(1082).Fonts;
 const jsxProd = fn(21);
 ({ jsx: closure_8, jsxs: closure_9 } = jsxProd);
-let createStyles = fn(5043);
-const PlatformUtils = fn(1359);
+let createStyles = fn(5044);
+const PlatformUtils = fn(1360);
 let obj3 = {
   italic: {
     fontStyle: "italic",
@@ -163,7 +163,7 @@ let obj3 = {
   },
 };
 const refs = createStyles.createStyles(obj3);
-createStyles = fn(5043);
+createStyles = fn(5044);
 let obj6 = {
   embedContainer: null,
   embedAccentBar: null,

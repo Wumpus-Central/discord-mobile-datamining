@@ -7,7 +7,7 @@ import native from "../../../../design/void/native.tsx";
 import useNavigation from "../../../../design/components/Navigator/native/useNavigation.native.tsx";
 import useSafeAreaInsetsDefault from "../../../safe_area/useSafeAreaInsets.native.tsx";
 import HelpdeskUtilsDefault from "../../../../utils/HelpdeskUtils.tsx";
-import LinearGradientDefault from "../../../../../_runtime/05598_LinearGradient.js";
+import LinearGradientDefault from "../../../../../_runtime/05599_LinearGradient.js";
 import useMountEffectDefault from "../../../../hooks/useMountEffect.tsx";
 import VisualEffectViewAnimatedDefault from "../../../visual_effect_view/native/VisualEffectViewAnimated.tsx";
 import Text_Text from "../../../../design/components/Text/native/Text.tsx";
@@ -633,8 +633,8 @@ get_ActivityIndicator = fn(17);
   ScrollView: closure_8,
   ActivityIndicator: closure_9,
 } = get_ActivityIndicator);
-const TABLE_DIVIDER_WIDTH = fn(6142).TABLE_DIVIDER_WIDTH;
-const isNoneSubscription = fn(2171).isNoneSubscription;
+const TABLE_DIVIDER_WIDTH = fn(6143).TABLE_DIVIDER_WIDTH;
+const isNoneSubscription = fn(2172).isNoneSubscription;
 const Constants = fn(1071);
 ({
   AnalyticEvents: closure_19,
@@ -642,8 +642,8 @@ const Constants = fn(1071);
   SubscriptionStatusTypes: closure_21,
   UserSettingsSections: closure_22,
 } = Constants);
-const CustomCheckoutFlow = fn(5760).CustomCheckoutFlow;
-const PremiumConstants = fn(1389);
+const CustomCheckoutFlow = fn(5761).CustomCheckoutFlow;
+const PremiumConstants = fn(1390);
 ({
   FractionalPremiumStates: closure_24,
   PREMIUM_SUBSCRIPTION_APPLICATION: closure_25,
@@ -653,7 +653,7 @@ const PremiumConstants = fn(1389);
 const jsxProd = fn(21);
 ({ jsx: closure_28, jsxs: closure_29 } = jsxProd);
 let closure_30 = new LoggerDefault("PremiumManagePlan");
-let createStyles = fn(5043);
+let createStyles = fn(5044);
 let obj2 = {
   background: null,
   container: null,
@@ -681,7 +681,7 @@ obj2.featuresTable = { paddingTop: 16 };
 obj2.subscriptionHeader = { marginTop: 20, width: "100%" };
 obj2.billingInfo = { marginTop: 20, width: "100%" };
 let closure_31 = createStyles.createStyles(obj2);
-createStyles = fn(5043);
+createStyles = fn(5044);
 let obj7 = {
   headerContainer: {
     display: "flex",
@@ -702,7 +702,7 @@ let size = {
 };
 obj7.backButtonWrapper = size;
 let closure_32 = createStyles.createStyles(obj7);
-createStyles = fn(5043);
+createStyles = fn(5044);
 let closure_34 = createStyles.createStyles(() => {
   const obj = {
     container: { display: "flex", flexDirection: "column", gap: 12 },
@@ -873,12 +873,12 @@ export default function PremiumManagePlan() {
   const top = rect.top;
   const youBarSettingsOutsideSafeAreaTop = navigation(13921).useYouBarSettingsOutsideSafeAreaTop();
   let obj = navigation(13921);
-  navigation = navigation(1501).useNavigation();
+  navigation = navigation(1502).useNavigation();
   items = [navigation];
   const layoutEffect = noop.useLayoutEffect(() => {
     navigation.setOptions({ headerShown: false });
   }, items);
-  let obj2 = navigation(1501);
+  let obj2 = navigation(1502);
   const items1 = [SubscriptionPlanStore];
   const stateFromStores = navigation(504).useStateFromStores(items1, () =>
     SubscriptionPlanStore.isLoadedForPremiumSKUs(),
@@ -906,12 +906,12 @@ export default function PremiumManagePlan() {
       isSubscriptionFetching = BillingInfoStore.isSubscriptionFetching;
     }
     if (!isSubscriptionFetching) {
-      const subscriptions = navigation(5806).fetchSubscriptions();
-      const obj = navigation(5806);
+      const subscriptions = navigation(5807).fetchSubscriptions();
+      const obj = navigation(5807);
     }
     if (!tmp5) {
-      const premiumSubscriptionPlans = navigation(7614).fetchPremiumSubscriptionPlans();
-      const obj3 = navigation(7614);
+      const premiumSubscriptionPlans = navigation(7615).fetchPremiumSubscriptionPlans();
+      const obj3 = navigation(7615);
     }
     tmp5 = SubscriptionPlanStore.isLoadedForPremiumSKUs() || SubscriptionPlanStore.isFetchingForPremiumSKUs();
   });
@@ -920,7 +920,7 @@ export default function PremiumManagePlan() {
   const obj8 = navigation(9375);
   const tmp15Result = useFPDurationLeftDefault(tmp12.endsAt, navigation(13923).CountDownMessageTypes.SHORT_TIME);
   const unactivatedFractionalPremiumDurationString =
-    navigation(2174).getUnactivatedFractionalPremiumDurationString(tmp12);
+    navigation(2175).getUnactivatedFractionalPremiumDurationString(tmp12);
   if (null !== tmp10) {
     if (!tmp10.isPurchasedExternally) {
       const currentPeriodEnd = tmp10.currentPeriodEnd;
@@ -937,7 +937,7 @@ export default function PremiumManagePlan() {
   if (!tmp29Result4) {
     tmp29Result4 = tmp17;
   }
-  const obj9 = navigation(2174);
+  const obj9 = navigation(2175);
   importDefault = noop.useRef(false);
   const callback = noop.useCallback(
     (nativeEvent) =>
@@ -948,7 +948,7 @@ export default function PremiumManagePlan() {
       }),
     [],
   );
-  const tmp4Result = navigation(5104);
+  const tmp4Result = navigation(5105);
   const items4 = [EntitlementStore];
   let tmp23 = null != tmp10;
   const stateFromStores2 = navigation(504).useStateFromStores(
@@ -962,7 +962,7 @@ export default function PremiumManagePlan() {
       return forApplication;
     },
     [],
-    tmp4(4909).areSetsEqual,
+    tmp4(4910).areSetsEqual,
   );
   if (tmp23) {
     tmp23 = !tmp10.isBoostOnly;

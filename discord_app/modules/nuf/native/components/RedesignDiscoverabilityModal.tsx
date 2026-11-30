@@ -159,7 +159,7 @@ class RedesignDiscoverabilityModal {
 const View = fn(17).View;
 const useContactSyncModalStore = fn(13679).useContactSyncModalStore;
 const jsx = fn(21).jsx;
-const createStyles = fn(5043);
+const createStyles = fn(5044);
 let obj2 = {
   header: {
     borderBottomWidth: 0,
@@ -178,7 +178,7 @@ obj2.container = {
   backgroundColor: nativeDefault.colors.BACKGROUND_BASE_LOW,
   justifyContent: "center",
   paddingBottom: 44,
-  paddingTop: fn(5597).NAV_BAR_HEIGHT + 32,
+  paddingTop: fn(5598).NAV_BAR_HEIGHT + 32,
 };
 const React5 = createStyles.createStyles(obj2);
 RedesignDiscoverabilityModal.modalConfig = { animation: fn(1071).ModalAnimation.SLIDE_IN_OUT };

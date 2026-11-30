@@ -1,7 +1,7 @@
 // discord_app/modules/guild_badge/native/GuildBadgeImageSource.tsx
 import shared from "../../../design/shared.tsx";
-import _modDef7057 from "../../../../_runtime/metro/07057__.js";
 import _modDef7058 from "../../../../_runtime/metro/07058__.js";
+import _modDef7059 from "../../../../_runtime/metro/07059__.js";
 import GuildTraits from "../GuildTraits.tsx";
 import BadgeCategory from "../BadgeCategory.tsx";
 import _modDef8741 from "../../../../_runtime/metro/08741__.js";
@@ -11,12 +11,12 @@ import _modDef8744 from "../../../../_runtime/metro/08744__.js";
 
 require = fn;
 const badgeVariants = {};
-badgeVariants[fn(8735).BadgeCategory.STAFF] = { imageSource: _modDef7057 };
-let obj2 = { imageSource: _modDef7057 };
-badgeVariants[fn(8735).BadgeCategory.PARTNERED] = { imageSource: _modDef7058 };
-const obj3 = { imageSource: _modDef7058 };
-badgeVariants[fn(8735).BadgeCategory.VERIFIED] = { imageSource: _modDef7057 };
-const obj4 = { imageSource: _modDef7057 };
+badgeVariants[fn(8735).BadgeCategory.STAFF] = { imageSource: _modDef7058 };
+let obj2 = { imageSource: _modDef7058 };
+badgeVariants[fn(8735).BadgeCategory.PARTNERED] = { imageSource: _modDef7059 };
+const obj3 = { imageSource: _modDef7059 };
+badgeVariants[fn(8735).BadgeCategory.VERIFIED] = { imageSource: _modDef7058 };
+const obj4 = { imageSource: _modDef7058 };
 badgeVariants[fn(8735).BadgeCategory.COMMUNITY] = {
   imageSource: _modDef8741,
   imageSourceLight: _modDef8742,
@@ -25,7 +25,7 @@ badgeVariants[fn(8735).BadgeCategory.COMMUNITY] = {
 const obj5 = { imageSource: _modDef8741, imageSourceLight: _modDef8742, premiumImageSource: _modDef8743 };
 badgeVariants[fn(8735).BadgeCategory.DISCOVERABLE] = { imageSource: _modDef8744 };
 const obj6 = { imageSource: _modDef8744 };
-badgeVariants[fn(8735).BadgeCategory.VERIFIED_AND_PARTNERED] = { imageSource: _modDef7057 };
+badgeVariants[fn(8735).BadgeCategory.VERIFIED_AND_PARTNERED] = { imageSource: _modDef7058 };
 badgeVariants[fn(8735).BadgeCategory.NONE] = {};
 const size = fn(2);
 const result = size.fileFinishedImporting("modules/guild_badge/native/GuildBadgeImageSource.tsx");

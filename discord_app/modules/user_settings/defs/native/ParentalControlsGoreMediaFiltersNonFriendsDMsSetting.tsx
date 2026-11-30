@@ -32,7 +32,7 @@ function onGoreContentNonFriendsDmOnPress() {
       return FamilyCenterControlledSettingsUtils.updateGoreContentSetting(selectedTeenId, { goreContentNonFriendDm });
     };
     obj3.currentValue = obj.getGoreContentSettingOrDefault(selectedTeenId).goreContentNonFriendDm;
-    items = [selectedTeenId(1195).ExplicitContentRedaction.SHOW];
+    items = [selectedTeenId(1196).ExplicitContentRedaction.SHOW];
     obj3.excluded = items;
     const result = selectedTeenId(16341).handleSensitiveMediaFilterPress(obj3);
     const obj2 = selectedTeenId(16341);

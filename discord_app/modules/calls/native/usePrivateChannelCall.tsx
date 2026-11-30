@@ -95,7 +95,7 @@ export default function usePrivateChannelCall(arg0, arg1, arg2) {
               if (null == channel) {
                 dependencyMap = 1;
                 c3 = 1;
-                const obj7 = { value: tmp3(7847).ensurePrivateChannel(tmp32), done: false };
+                const obj7 = { value: tmp3(7848).ensurePrivateChannel(tmp32), done: false };
                 return obj7;
               }
               tmp32 = closure_0;

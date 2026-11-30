@@ -17,7 +17,7 @@ export default noop.memo(function PortalKeyboardRendererComponent(item) {
   ({ state, cleanUp } = item);
   let channel;
   let memo;
-  const tmp3 = state === channelId(5104).TransitionStates.YEETED;
+  const tmp3 = state === channelId(5105).TransitionStates.YEETED;
   dependencyMap = tmp3;
   items = [chatInputRef, tmp3];
   const layoutEffect = channel.useLayoutEffect(() => {
@@ -50,7 +50,7 @@ export default noop.memo(function PortalKeyboardRendererComponent(item) {
   }, items2);
   if (null != memo) {
     if (undefined !== memo1) {
-      if (tmp(1627).KeyboardTypes.APP_LAUNCHER === type) {
+      if (tmp(1628).KeyboardTypes.APP_LAUNCHER === type) {
         const obj2 = {
           context: memo1,
           chatInputRef,
@@ -65,10 +65,10 @@ export default noop.memo(function PortalKeyboardRendererComponent(item) {
           transitionState: state,
           entrypoint: tmp(10091).AppLauncherEntrypoint.TEXT,
         });
-      } else if (tmp(1627).KeyboardTypes.MEDIA === type) {
+      } else if (tmp(1628).KeyboardTypes.MEDIA === type) {
         const obj3 = { channel: memo, chatInputRef, onClose: cleanUp, transitionState: state };
         return jsx(chatInputRef(18644), { channel: memo, chatInputRef, onClose: cleanUp, transitionState: state });
-      } else if (tmp(1627).KeyboardTypes.EXPRESSION === type) {
+      } else if (tmp(1628).KeyboardTypes.EXPRESSION === type) {
         let obj = { channel: memo, chatInputRef, onClose: cleanUp, transitionState: state };
         return jsx(chatInputRef(18650), { channel: memo, chatInputRef, onClose: cleanUp, transitionState: state });
       } else {

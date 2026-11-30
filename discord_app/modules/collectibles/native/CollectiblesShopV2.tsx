@@ -120,7 +120,7 @@ class CollectiblesShopV2 {
 }
 get_ActivityIndicator = fn(17);
 ({ ActivityIndicator: hasOwnProperty, View: closure_6 } = get_ActivityIndicator);
-const FeedBlockRecord = fn(6348).FeedBlockRecord;
+const FeedBlockRecord = fn(6349).FeedBlockRecord;
 const CollectiblesShopConstants = fn(1073);
 ({
   COLLECTIBLES_SHOP_CACHE_DURATION_MS: map1,
@@ -133,7 +133,7 @@ const Constants = fn(1071);
 ({ AnalyticEvents: closure_18, COLLECTIBLES_APPLICATION_ID: closure_19, PaymentGateways: closure_20 } = Constants);
 const jsxProd = fn(21);
 ({ jsx: closure_21, jsxs: closure_22 } = jsxProd);
-const createStyles = fn(5043);
+const createStyles = fn(5044);
 let closure_23 = createStyles.createStyles({
   rootContainer: { height: "100%", width: "100%" },
   spinner: { position: "absolute", top: "50%", left: "50%", marginTop: -8, marginLeft: -8 },

@@ -8,7 +8,7 @@ import noop from "../../../../_runtime/metro/00019__.js";
 require = fn;
 const View = fn(17).View;
 const jsx = fn(21).jsx;
-const createStyles = fn(5043);
+const createStyles = fn(5044);
 let closure_4 = createStyles.createStyles({
   fullSizePreview: { flex: 1, alignItems: "center", justifyContent: "center" },
 });
@@ -37,14 +37,14 @@ export default function AvatarDecorationProductPreview(product) {
       guildId: "isArray",
       size: native.AvatarSizes.GIFT_START,
       avatarDecoration: firstAvatarDecoration,
-      animate: null,
+      animate: false,
     };
     obj3.children = jsx(native.Avatar, {
       user: currentUser,
       guildId: "isArray",
       size: native.AvatarSizes.GIFT_START,
       avatarDecoration: firstAvatarDecoration,
-      animate: null,
+      animate: false,
     });
     tmp5 = (
       <View

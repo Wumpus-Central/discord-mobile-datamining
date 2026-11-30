@@ -194,7 +194,7 @@ function WaterwheelsDiscoverFeed(enabled) {
       const obj3 = { key: text, content: null };
       const obj5 = { guildId: null, guildName: null, footerAction: null };
       ({ guildId: obj4.guildId, name: obj4.guildName } = guildId);
-      const obj2 = closure_0(5257);
+      const obj2 = closure_0(5258);
       const obj8 = {
         server: guildId,
         variant: "primary",
@@ -260,12 +260,12 @@ function WaterwheelsDiscoverFeed(enabled) {
     ({ contentContainer: obj8.contentContainerStyle, scrollIndicator: obj8.scrollIndicatorInsets } = memo2);
     obj7.viewabilityConfigCallbackPairs = viewabilityConfigCallbackPairs;
     const intl = tmp2(1112).intl;
-    obj7.accessibilityLabel = intl.string(tmp9(2655)["EZRv/H"]);
+    obj7.accessibilityLabel = intl.string(tmp9(2656)["EZRv/H"]);
     let loadId = snapshot.loadId;
     if (loadId == null) {
       loadId = WaterwheelsDiscoverPanel;
     }
-    obj6.children = closure_10(tmp2(7482).FlashList, obj7, loadId);
+    obj6.children = closure_10(tmp2(7483).FlashList, obj7, loadId);
   }
   return closure_10(trackAction, obj6);
 }
@@ -274,7 +274,7 @@ const jsxProd = fn(21);
 ({ jsx: closure_10, jsxs: closure_11 } = jsxProd);
 const WaterwheelsDiscoverPanel = "WaterwheelsDiscoverPanel";
 let c13 = 0;
-const createStyles = fn(5043);
+const createStyles = fn(5044);
 let obj2 = {
   content: { flex: 1 },
   feed: { flex: 1 },

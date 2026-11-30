@@ -7,7 +7,7 @@ import noop from "../../../../_runtime/metro/00019__.js";
 require = fn;
 const View = fn(17).View;
 const jsx = fn(21).jsx;
-const createStyles = fn(5043);
+const createStyles = fn(5044);
 let obj = { cover: null, coverArt: null };
 const merged = Object.assign(nativeDefault.shadows.SHADOW_LOW);
 obj.cover = {

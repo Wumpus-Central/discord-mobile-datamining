@@ -31,13 +31,13 @@ const Constants = fn(1071);
 } = Constants);
 const jsxProd = fn(21);
 ({ jsx: closure_15, jsxs: closure_16 } = jsxProd);
-const createStyles = fn(5043);
+const createStyles = fn(5044);
 let obj = {
   container: { flex: 1 },
   header: { paddingVertical: nativeDefault.space.PX_8 },
   loadingIndicator: { alignItems: "center", justifyContent: "center", flex: 1 },
   emptyState: {
-    marginTop: fn(4871).STICKER_SEARCH_HEADER_HEIGHT,
+    marginTop: fn(4872).STICKER_SEARCH_HEADER_HEIGHT,
     alignItems: "center",
     justifyContent: "center",
     flex: 1,
@@ -64,8 +64,8 @@ export default noop.memo(function StickerPicker(channel) {
   const tmp6 = analyticsLocations(noop.useState(0), 2);
   dependencyMap = tmp7;
   let obj3 = channel(504);
-  analyticsLocations = onPressSticker(6379)(onPressSticker(6380).STICKER_PICKER).analyticsLocations;
-  const tmp9 = onPressSticker(6379);
+  analyticsLocations = onPressSticker(6380)(onPressSticker(6381).STICKER_PICKER).analyticsLocations;
+  const tmp9 = onPressSticker(6380);
   [tmp11, c4] = analyticsLocations(noop.useState(null), 2);
   const tmp10 = analyticsLocations(noop.useState(null), 2);
   let items1 = [channel];
@@ -185,7 +185,7 @@ export default noop.memo(function StickerPicker(channel) {
     obj7.placeholder = intl.string(tmp2(1112).t.dt5h1C);
     obj7.onChange = callback;
     obj7.onFocus = callback2;
-    obj6.children = closure_15(tmp2(7406).SearchBar, obj7);
+    obj6.children = closure_15(tmp2(7407).SearchBar, obj7);
     tmp18Result = closure_15(closure_5, obj6);
   }
   const items6 = [tmp18Result, ,];
@@ -218,7 +218,7 @@ export default noop.memo(function StickerPicker(channel) {
     items6[2] = closure_15(tmp8(10867), obj11);
     obj5.children = items6;
     obj4.children = closure_16(closure_5, obj5);
-    return closure_15(channel(6379).AnalyticsLocationProvider, obj4);
+    return closure_15(channel(6380).AnalyticsLocationProvider, obj4);
   }
   const tmp12 = onPressSticker(10806)({ hasCategories: true });
 });

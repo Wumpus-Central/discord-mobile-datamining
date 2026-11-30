@@ -7,7 +7,7 @@ require = fn;
 function SingleCharacterJoinModal(code) {
   code = code.code;
   items = [code];
-  const navigatorScreens = code(7355).useNavigatorScreens(() => {
+  const navigatorScreens = code(7356).useNavigatorScreens(() => {
     const obj = {};
     const obj2 = {
       headerLeft: NavigatorHeader.getHeaderCloseButton(closure_5),
@@ -30,7 +30,7 @@ function SingleCharacterJoinModal(code) {
 function MultiCharacterJoinModal(code) {
   code = code.code;
   items = [code];
-  const navigatorScreens = code(7355).useNavigatorScreens(() => {
+  const navigatorScreens = code(7356).useNavigatorScreens(() => {
     let obj = {};
     const obj2 = {
       headerLeft: NavigatorHeader.getHeaderCloseButton(closure_5),

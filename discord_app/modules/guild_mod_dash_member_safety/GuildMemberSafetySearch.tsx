@@ -2,7 +2,7 @@
 import SnowflakeUtilsDefault from "../../utils/SnowflakeUtils.tsx";
 import CommunicationDisabledUtils from "../guild_communication_disabled/CommunicationDisabledUtils.tsx";
 import AutomodPermissionUtils from "../guild_automod/AutomodPermissionUtils.tsx";
-import _modDef5933 from "../../../_runtime/metro/05933__.js";
+import _modDef5934 from "../../../_runtime/metro/05934__.js";
 import _slicedToArray from "../../../_runtime/metro/00032__.js";
 
 require = fn;
@@ -24,7 +24,7 @@ let obj = {
   selectedJoinDateOption: { optionId: 0, afterDate: null, beforeDate: null },
   selectedAccountAgeOption: { optionId: 0, afterDate: null, beforeDate: null },
   selectedJoinSourceType: "code",
-  selectedSourceInviteCode: "match",
+  selectedSourceInviteCode: "analyticsLocations",
   selectedSort: "hasIcons",
 };
 let closure_4 = Object.freeze(obj);
@@ -44,7 +44,7 @@ class GuildMemberSafetySearch {
       selectedJoinDateOption: null,
       selectedAccountAgeOption: null,
       selectedJoinSourceType: "code",
-      selectedSourceInviteCode: "match",
+      selectedSourceInviteCode: "analyticsLocations",
       selectedSort: "hasIcons",
     };
     set = new Set();
@@ -74,7 +74,7 @@ prototype["reset"] = function reset() {
     selectedJoinDateOption: { optionId: 0, afterDate: null, beforeDate: null },
     selectedAccountAgeOption: { optionId: 0, afterDate: null, beforeDate: null },
     selectedJoinSourceType: "code",
-    selectedSourceInviteCode: "match",
+    selectedSourceInviteCode: "analyticsLocations",
     selectedSort: "hasIcons",
   };
   this._searchState = obj;
@@ -84,7 +84,7 @@ prototype["updateSearchState"] = function updateSearchState(arg0) {
   const merged = Object.assign(this._searchState);
   const merged1 = Object.assign(arg0);
   this._searchState = {};
-  this.hasDefaultQuery = _modDef5933(this._searchState, closure_4);
+  this.hasDefaultQuery = _modDef5934(this._searchState, closure_4);
   return true;
 };
 prototype["resetSearchState"] = function resetSearchState() {
@@ -102,7 +102,7 @@ prototype["resetSearchState"] = function resetSearchState() {
       selectedJoinDateOption: null,
       selectedAccountAgeOption: null,
       selectedJoinSourceType: "code",
-      selectedSourceInviteCode: "match",
+      selectedSourceInviteCode: "analyticsLocations",
       selectedSort: "hasIcons",
     };
     const _Set = Set;
@@ -300,7 +300,7 @@ export function getDefaultSearchState() {
     selectedJoinDateOption: { optionId: 0, afterDate: null, beforeDate: null },
     selectedAccountAgeOption: { optionId: 0, afterDate: null, beforeDate: null },
     selectedJoinSourceType: "code",
-    selectedSourceInviteCode: "match",
+    selectedSourceInviteCode: "analyticsLocations",
     selectedSort: "hasIcons",
   };
   return obj;

@@ -35,10 +35,10 @@ const Constants = fn(1071);
   UserSettingsSections: closure_16,
   USER_SETTINGS_CONTAINER_HORIZONTAL_PADDING,
 } = Constants);
-const PremiumConstants = fn(1389);
+const PremiumConstants = fn(1390);
 ({ PremiumTypes: closure_17, PREMIUM_SUBSCRIPTION_APPLICATION: closure_18 } = PremiumConstants);
 const jsx = fn(21).jsx;
-const createStyles = fn(5043);
+const createStyles = fn(5044);
 let closure_20 = createStyles.createStyles({
   root: { flex: 1 },
   container: { paddingVertical: 24, paddingHorizontal: USER_SETTINGS_CONTAINER_HORIZONTAL_PADDING },
@@ -83,7 +83,7 @@ export default function UserSettingsPremium(applicationId) {
   }
   const items2 = [...items1, AnalyticsLocationDefault.PREMIUM_MARKETING];
   analyticsLocations = useAnalyticsLocationsDefault(items2).analyticsLocations;
-  navigation = applicationId(7350).useSettingNavigationRoute();
+  navigation = applicationId(7351).useSettingNavigationRoute();
   useMountEffectDefault(() => {
     const params = navigation.params;
     let analyticsLocation;
@@ -109,7 +109,7 @@ export default function UserSettingsPremium(applicationId) {
       guild_id,
     });
   });
-  let obj = applicationId(7350);
+  let obj = applicationId(7351);
   const items3 = [premiumTrialOffer];
   let obj2 = applicationId(504);
   [tmp9, tmp10] = applicationId(504).useStateFromStoresArray(items3, () => {
@@ -123,8 +123,8 @@ export default function UserSettingsPremium(applicationId) {
     }),
     2,
   );
-  state = applicationId(1501).useNavigation();
-  let obj3 = applicationId(1501);
+  state = applicationId(1502).useNavigation();
+  let obj3 = applicationId(1502);
   const items4 = [state2];
   stateFromStores = applicationId(504).useStateFromStores(items4, () => state2.getState());
   ref = analyticsLocations.useRef(stateFromStores);
@@ -148,7 +148,7 @@ export default function UserSettingsPremium(applicationId) {
       return forApplication;
     },
     [],
-    applicationId(4909).areSetsEqual,
+    applicationId(4910).areSetsEqual,
   );
   const obj7 = applicationId(504);
   const items7 = [callback];
@@ -215,7 +215,7 @@ export default function UserSettingsPremium(applicationId) {
   }, items12);
   let tmp30Result6 = null != tmp9 && stateFromStores3 && tmp10;
   const obj14 = applicationId(9136);
-  const hasTier2Premium = applicationId(2174).useHasTier2Premium();
+  const hasTier2Premium = applicationId(2175).useHasTier2Premium();
   let tmp27 = hasTier2Premium;
   if (hasTier2Premium) {
     tmp27 = null == premiumFeatureCardOrder;
@@ -254,7 +254,7 @@ export default function UserSettingsPremium(applicationId) {
         items = [closure_1_18];
         obj3.has_fetched_entitlements = String(premiumDiscountOffer.hasFetchedForApplicationIds(items));
         obj2.tags = obj3;
-        const result = closure_0(4856).captureBillingException(error, obj2);
+        const result = closure_0(4857).captureBillingException(error, obj2);
       }, 10000);
       return () => clearTimeout(closure_0);
     }
@@ -380,7 +380,7 @@ export default function UserSettingsPremium(applicationId) {
     } else if (premiumTrialOfferPremiumType === tmp33.TIER_2) {
       premiumFeatureCardOrder = tmp6(9696).PremiumFeatureCardOrder.TIER_2_LEADING;
     }
-    tmp6Result2 = tmp6(1379);
+    tmp6Result2 = tmp6(1380);
   }
   return tmp30Result;
 }

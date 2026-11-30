@@ -80,7 +80,7 @@ export default function GuildActionSheetTabItems(guild) {
     ActionSheetActionCreatorsDefault.hideActionSheet();
     BoostingActionCreatorsAll.openApplyBoostModal(guild.id);
   };
-  const items2 = [closure_12(guild(7944).IconButton, obj6), , , ,];
+  const items2 = [closure_12(guild(7945).IconButton, obj6), , , ,];
   if (shouldRenderInviteResult) {
     const obj8 = { variant: "secondary", label: null, icon: null, grow: true, onPress: null };
     const intl3 = tmp(1112).intl;
@@ -101,13 +101,13 @@ export default function GuildActionSheetTabItems(guild) {
       ActionSheetActionCreatorsDefault.hideActionSheet();
       closure_3();
     };
-    shouldRenderInviteResult = closure_12(tmp(7944).IconButton, obj8);
+    shouldRenderInviteResult = closure_12(tmp(7945).IconButton, obj8);
   }
   items2[1] = shouldRenderInviteResult;
   const obj9 = { variant: "secondary", label: null, icon: null, grow: true, onPress: null };
   const intl4 = tmp(1112).intl;
   obj9.label = intl4.string(guild(1112).t.HcoRu0);
-  obj9.icon = canAccessSettings(8599);
+  obj9.icon = canAccessSettings(8600);
   obj9.onPress = function onPress() {
     const obj = GuildActionSheetAnalyticsUtils;
     const result = obj.trackGuildActionSheetOptionPressed({
@@ -123,7 +123,7 @@ export default function GuildActionSheetTabItems(guild) {
     ActionSheetActionCreatorsDefault.hideActionSheet();
     NotificationSettingsModalActionCreatorsDefault.open(guild.id);
   };
-  items2[2] = closure_12(guild(7944).IconButton, obj9);
+  items2[2] = closure_12(guild(7945).IconButton, obj9);
   if (canAccessSettings) {
     const obj10 = { variant: "secondary", label: null, icon: null, grow: true, onPress: null };
     const intl5 = tmp(1112).intl;
@@ -144,10 +144,10 @@ export default function GuildActionSheetTabItems(guild) {
       ActionSheetActionCreatorsDefault.hideActionSheet();
       GuildSettingsActionCreatorsDefault.open(guild.id);
     };
-    canAccessSettings = closure_12(tmp(7944).IconButton, obj10);
+    canAccessSettings = closure_12(tmp(7945).IconButton, obj10);
   }
   items2[3] = canAccessSettings;
   items2[4] = closure_12(canAccessSettings(15401), { guild });
   obj4.children = items2;
-  return closure_13(guild(6863).ButtonGroup, obj4);
+  return closure_13(guild(6864).ButtonGroup, obj4);
 }

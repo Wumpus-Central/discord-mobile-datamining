@@ -204,7 +204,7 @@ function ActivityRow(section) {
     bot = application.bot;
   }
   obj2.bot = bot;
-  const applicationIconSource = onPress(1413).getApplicationIconSource(obj2);
+  const applicationIconSource = onPress(1414).getApplicationIconSource(obj2);
   let tmp5 = null != applicationIconSource;
   if (tmp5) {
     let obj3 = { iconSource: applicationIconSource };
@@ -247,7 +247,7 @@ function ActivityRow(section) {
   const callback = noop.useCallback(() => {
     onPress(section);
   }, items1);
-  return closure_19(section(6144).TableRow, {
+  return closure_19(section(6145).TableRow, {
     icon: tmp5,
     label: section.application.name,
     subLabel: memo,
@@ -274,7 +274,7 @@ function ActivityItemTuple(arg0) {
   items = [containerWidth];
   let size = noop.useMemo(() => {
     if (null == containerWidth) {
-      return { width: "t", height: "formatToPlainString" };
+      return { width: "find", height: "AnalyticEvents" };
     } else {
       const tmp5 = roundToNearestPixelDefault(tmp / 2 - DEFAULT_CONTENT_PADDING - 6);
       const size = { width: tmp5, height: roundToNearestPixelDefault(tmp5 / c22) };
@@ -462,7 +462,7 @@ function RecommendationItemTuple(isLastTuple) {
   const items1 = [containerWidth, num];
   styles = noop.useMemo(() => {
     if (null == containerWidth) {
-      return { width: "t", height: "formatToPlainString" };
+      return { width: "find", height: "AnalyticEvents" };
     } else {
       const tmp6 = roundToNearestPixelDefault((tmp - 2 * DEFAULT_CONTENT_PADDING - 12 * (2 - 1)) / 2);
       const size = { width: tmp6, height: roundToNearestPixelDefault(tmp6 / c22) };
@@ -676,18 +676,18 @@ get_ActivityIndicator = fn(17);
 ({ View: closure_6, StyleSheet } = get_ActivityIndicator);
 const ApplicationCommandIndexStore = fn(10049);
 ({ useContextIndexState: closure_8, useUserIndexState: closure_9 } = ApplicationCommandIndexStore);
-const AppLauncherNativeConstants = fn(1500);
+const AppLauncherNativeConstants = fn(1501);
 const DEFAULT_CONTENT_PADDING = AppLauncherNativeConstants.DEFAULT_CONTENT_PADDING;
 let closure_15 = AppLauncherNativeConstants.FLASH_LIST_ITEM_IMPRESSION_VIEWABILITY_CONFIG;
 const Constants = fn(1071);
 ({ AnalyticEvents: closure_16, Permissions: closure_17 } = Constants);
-const ContentDismissActionType = fn(4889).ContentDismissActionType;
+const ContentDismissActionType = fn(4890).ContentDismissActionType;
 const jsxProd = fn(21);
 ({ jsx: closure_19, jsxs: closure_20, Fragment: closure_21 } = jsxProd);
 let c22 = 1.7777777777777777;
 let closure_23 = [];
 const APP_LAUNCHER_IN_TEXT = fn(13048).ApplicationCollectionSurface.APP_LAUNCHER_IN_TEXT;
-const createStyles = fn(5043);
+const createStyles = fn(5044);
 let obj2 = {
   container: { backgroundColor: nativeDefault.colors.MOBILE_KEYBOARD_PANEL_BACKGROUND, flex: 1 },
   topBackgroundFill: null,
@@ -1246,7 +1246,7 @@ export default function AppLauncherHomeScreen(route) {
               }
               const obj3 = {
                 application: type.application,
-                showsPromoted: found1(1405).hasFlag(type.flags, found1(13094).ApplicationCollectionItemFlags.PROMOTED),
+                showsPromoted: found1(1406).hasFlag(type.flags, found1(13094).ApplicationCollectionItemFlags.PROMOTED),
                 overrideImageUrl: collectionItemAssetUrl,
                 sectionPosition,
               };
@@ -1278,7 +1278,7 @@ export default function AppLauncherHomeScreen(route) {
             if (type.type === found1(10100).ApplicationDirectoryCollectionItemType.APPLICATION) {
               const obj = {
                 application: type.application,
-                showsPromoted: found1(1405).hasFlag(type.flags, found1(13094).ApplicationCollectionItemFlags.PROMOTED),
+                showsPromoted: found1(1406).hasFlag(type.flags, found1(13094).ApplicationCollectionItemFlags.PROMOTED),
               };
               return obj;
             }
@@ -1801,7 +1801,7 @@ export default function AppLauncherHomeScreen(route) {
             applications: mapped,
             sectionItemType: FrecencySection.SectionItemType.APPS,
             commands: [],
-            sectionDescriptors: mapped.map((item) => context(8184).getApplicationCommandSection(item)),
+            sectionDescriptors: mapped.map((item) => context(8185).getApplicationCommandSection(item)),
             title: null,
           };
           const intl = util.intl;

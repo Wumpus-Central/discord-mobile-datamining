@@ -3,7 +3,7 @@ import ClipsSpeakerVolume from "ClipsSpeakerVolume.tsx";
 import _slicedToArray from "../../../_runtime/metro/00032__.js";
 
 require = fn;
-const ClipsConstants = fn(8131);
+const ClipsConstants = fn(8132);
 ({
   CLIPS_MAX_PARTICIPANTS: closure_4,
   CLIPS_MAX_TIMELINE_EVENTS: hasOwnProperty,
@@ -12,7 +12,7 @@ const ClipsConstants = fn(8131);
   CLIP_RUNTIME: closure_8,
 } = ClipsConstants);
 const AnalyticEvents = fn(1071).AnalyticEvents;
-const SpeakingFlags = fn(5855).SpeakingFlags;
+const SpeakingFlags = fn(5856).SpeakingFlags;
 const ServerClipGameEventType = {
   UNKNOWN: 0,
   [0]: "UNKNOWN",

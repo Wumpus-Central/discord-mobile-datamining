@@ -67,8 +67,8 @@ function EmptyState(channel) {
   };
   const intl2 = tmp2(1112).intl;
   obj6.children = intl2.string(channel(1112).t["6HXiuE"]);
-  items1[1] = closure_10(channel(5634).Text, obj6);
-  items1[2] = closure_10(channel(5634).Text, {
+  items1[1] = closure_10(channel(5635).Text, obj6);
+  items1[2] = closure_10(channel(5635).Text, {
     style: tmp.emptyStateText,
     variant: "body-sm/medium",
     color: "text-default",
@@ -82,7 +82,7 @@ const Constants = fn(1071);
 ({ AnalyticEvents: closure_9, Fonts } = Constants);
 const jsxProd = fn(21);
 ({ jsx: closure_10, jsxs: closure_11 } = jsxProd);
-const createStyles = fn(5043);
+const createStyles = fn(5044);
 let obj2 = {
   flex: { flex: 1, height: "100%" },
   fauxHeader: { paddingHorizontal: 0 },

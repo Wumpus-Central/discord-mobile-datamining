@@ -3,9 +3,9 @@ import AssetJsonUtils from "../asset_json/native/AssetJsonUtils.tsx";
 import AvatarUtilsDefault from "../../utils/AvatarUtils.tsx";
 import getDevicePixelRatioDefault from "../../utils/getDevicePixelRatio.native.tsx";
 import NativeImageManagerModuleDefault from "../../../discord_common/js/packages/rtn-codegen/js/NativeImageManagerModule.tsx";
-import asyncRequireImpl from "../../../_runtime/02120_asyncRequireImpl.js";
+import asyncRequireImpl from "../../../_runtime/02121_asyncRequireImpl.js";
 import ModalActionCreatorsDefault from "../../actions/ModalActionCreators.tsx";
-import _mod7453 from "../../../_runtime/metro/07453__.js";
+import _mod7454 from "../../../_runtime/metro/07454__.js";
 import GuildOnboardingActionCreatorsDefault from "GuildOnboardingActionCreators.tsx";
 import _slicedToArray from "../../../_runtime/metro/00032__.js";
 import asyncGeneratorStep from "../../../_runtime/00005_asyncGeneratorStep.js";
@@ -14,7 +14,7 @@ import GuildOnboardingStore from "GuildOnboardingStore.tsx";
 
 require = fn;
 function getBaseAnimationData() {
-  return JSON.parse(JSON.stringify(AssetJsonUtils.loadLottieJson(_mod7453)));
+  return JSON.parse(JSON.stringify(AssetJsonUtils.loadLottieJson(_mod7454)));
 }
 let closure_14 = async function _doGuildOnboarding(arg0) {
   let guildId = arg0;
@@ -223,7 +223,7 @@ function openAndWaitForOnboarding(guildId) {
       isFirstOpen: true,
     };
     ModalActionCreatorsDefault.pushLazy(
-      asyncRequireImpl(7478, dependencyMap.paths),
+      asyncRequireImpl(7479, dependencyMap.paths),
       {
         guildId,
         backShouldLeaveGuild: true,
@@ -239,7 +239,7 @@ function openAndWaitForOnboarding(guildId) {
       }
     });
     const pushLazyResult = ModalActionCreatorsDefault.pushLazy(
-      asyncRequireImpl(7478, dependencyMap.paths),
+      asyncRequireImpl(7479, dependencyMap.paths),
       {
         guildId,
         backShouldLeaveGuild: true,
@@ -252,7 +252,7 @@ function openAndWaitForOnboarding(guildId) {
   });
 }
 const Image = fn(17).Image;
-let closure_8 = fn(7452).GUILD_ONBOARDING_MODAL_KEY;
+let closure_8 = fn(7453).GUILD_ONBOARDING_MODAL_KEY;
 const Constants = fn(1071);
 ({ GuildFeatures: closure_9, Routes: closure_10 } = Constants);
 let closure_12 = {};

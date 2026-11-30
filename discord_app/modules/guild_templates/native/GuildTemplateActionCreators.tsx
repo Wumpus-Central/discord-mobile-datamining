@@ -1,6 +1,6 @@
 // discord_app/modules/guild_templates/native/GuildTemplateActionCreators.tsx
 import DispatcherDefault from "../../../Dispatcher.tsx";
-import asyncRequireImpl from "../../../../_runtime/02120_asyncRequireImpl.js";
+import asyncRequireImpl from "../../../../_runtime/02121_asyncRequireImpl.js";
 import ModalActionCreatorsDefault from "../../../actions/ModalActionCreators.tsx";
 import GuildTemplateActionCreatorsDefault from "../GuildTemplateActionCreators.tsx";
 

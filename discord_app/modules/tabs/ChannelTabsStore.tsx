@@ -425,7 +425,7 @@ function handleChannelDelete(channel) {
   }
 }
 const Routes = fn(1071).Routes;
-const isStaticChannelRoute = fn(4899).isStaticChannelRoute;
+const isStaticChannelRoute = fn(4900).isStaticChannelRoute;
 let tabs = [];
 let c11 = null;
 let c12 = null;

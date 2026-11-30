@@ -134,10 +134,10 @@ class QuestContentImpression {
             } else {
               closure_1 = tmp5;
               closure_128_0 = undefined;
-              obj2 = tmp2(8394);
+              obj2 = tmp2(8395);
               dependencyMap = 1;
               c3 = 1;
-              let obj6 = { value: obj2.getAdUser(tmp2(8393).getQuestContentName(obj2.questContent)), done: false };
+              let obj6 = { value: obj2.getAdUser(tmp2(8394).getQuestContentName(obj2.questContent)), done: false };
               return obj6;
             }
           } else if (arg0 === 1) {
@@ -152,22 +152,22 @@ class QuestContentImpression {
             const adContentIds = closure_129_0.entity.adContentIds;
             const item = adContentIds.forEach((item, index) => {
               adUser.trackViewedPlacement(item);
-              if (adUser.entity.adCreativeType === obj2(6878).AdCreativeType.QUEST) {
+              if (adUser.entity.adCreativeType === obj2(6879).AdCreativeType.QUEST) {
                 quest = quest.getQuest(tmp6);
                 let isQuestExpiredResult = null == quest;
                 if (!isQuestExpiredResult) {
-                  isQuestExpiredResult = tmp4(8381).isQuestExpired(quest);
-                  const tmp4Result = tmp4(8381);
+                  isQuestExpiredResult = tmp4(8382).isQuestExpired(quest);
+                  const tmp4Result = tmp4(8382);
                 }
                 if (!isQuestExpiredResult) {
                   items = [tmp6];
-                  tmp4(9896).markAdContentSeen(tmp4(6878).AdCreativeType.QUEST, items);
+                  tmp4(9896).markAdContentSeen(tmp4(6879).AdCreativeType.QUEST, items);
                   const tmp4Result8 = tmp4(9896);
                 }
               }
               const shouldExtendSessionResult = adUser.shouldExtendSession(item);
               const obj = { type: null };
-              const result = obj2(8362).isBillableQuestContent(adUser.questContent, adUser.entity.adCreativeType);
+              const result = obj2(8363).isBillableQuestContent(adUser.questContent, adUser.entity.adCreativeType);
               const AdUserActionType = tmp4(9863).AdUserActionType;
               if (result) {
                 obj.type = AdUserActionType.VIEW_EXTERNAL_PAID_AD_PLACEMENT_IMPRESSION;
@@ -194,7 +194,7 @@ class QuestContentImpression {
                 questContentRowIndex: obj5.questContentRowIndex,
                 trackGuildAndChannelMetadata: obj5.trackGuildAndChannelMetadata,
               } = adUser);
-              if (adUser.entity.adCreativeType === obj2(6878).AdCreativeType.QUEST) {
+              if (adUser.entity.adCreativeType === obj2(6879).AdCreativeType.QUEST) {
                 const obj3 = {};
                 const merged1 = Object.assign(obj2);
                 obj3.adCreativeType = adUser.entity.adCreativeType;
@@ -224,20 +224,20 @@ class QuestContentImpression {
                 tmp4(9859).captureAdUserAction(obj6);
                 const tmp4Result12 = tmp4(9859);
               }
-              const tmp4Result9 = obj2(8362);
-              const questLogger = obj2(8382).getQuestLogger();
-              const tmp4Result13 = obj2(8382);
+              const tmp4Result9 = obj2(8363);
+              const questLogger = obj2(8383).getQuestLogger();
+              const tmp4Result13 = obj2(8383);
               questLogger.info(
                 "" +
                   item +
                   " ad content viewed for at least " +
                   adUser.minViewTimeSeconds +
                   "s at " +
-                  obj2(8393).getQuestContentName(adUser.questContent),
+                  obj2(8394).getQuestContentName(adUser.questContent),
                 { impressionId: adUser.id },
               );
               const obj9 = { impressionId: adUser.id };
-              const tmp4Result14 = obj2(8393);
+              const tmp4Result14 = obj2(8394);
             });
             if (closure_129_0.onImpressionCallback != null) {
               onImpressionCallback();
@@ -372,9 +372,9 @@ class QuestContentImpression {
       const item = adContentIds.forEach((item, index) => {
         const result = closure_1_0.maybeRegisterIosAttributionImpression(
           item,
-          obj2(8362).getAdProvenanceMetadataSealed(closure_1_0.sourceQuestContent, item),
+          obj2(8363).getAdProvenanceMetadataSealed(closure_1_0.sourceQuestContent, item),
         );
-        if (closure_1_0.entity.adCreativeType === obj2(6878).AdCreativeType.QUEST) {
+        if (closure_1_0.entity.adCreativeType === obj2(6879).AdCreativeType.QUEST) {
           obj2 = {
             adCreativeType: closure_1_0.entity.adCreativeType,
             adCreativeId: closure_1_0.entity.adContentIds[index],
@@ -388,7 +388,7 @@ class QuestContentImpression {
             noFillDecision: closure_1_0.entity.noFillDecision,
           };
         }
-        const obj = obj2(8362);
+        const obj = obj2(8363);
         const tmpResult = obj2(9859);
         const merged = Object.assign(obj3);
         tmpResult.captureAdUserAction({

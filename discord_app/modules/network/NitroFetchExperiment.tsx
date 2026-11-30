@@ -19,7 +19,7 @@ function synchronizeNetworkLayer() {
   }
 }
 const obj = { networkLayer: "react_native", messagePrefetchEnabled: false };
-const ApexExperiment = fn(1451);
+const ApexExperiment = fn(1452);
 let closure_4 = ApexExperiment.createApexExperiment({
   name: "2026-10-android-nitro-fetch",
   kind: "user",

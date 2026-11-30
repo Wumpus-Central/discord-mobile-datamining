@@ -1,7 +1,7 @@
 // discord_app/modules/client_themes/native/chat/formatSharedClientThemeData.tsx
 import _mod17 from "../../../../../_runtime/metro/00017__.js";
 import util from "../../../../intl/index.native.tsx";
-import _modDef3111 from "../../intl/ClientThemes.messages.js";
+import _modDef3112 from "../../intl/ClientThemes.messages.js";
 import _modDef9639 from "../../../../../_runtime/metro/09639__.js";
 import size from "../../../../../_runtime/metro/00002__.js";
 
@@ -32,10 +32,10 @@ export function formatSharedClientThemeData(message, ensureAvatarSourceResult, n
     const intl = util.intl;
     obj.previewLabel = intl.string(util.t.SKNnqq);
     const intl2 = util.intl;
-    obj.previewHeading = intl2.string(_modDef3111.yl1iMm);
+    obj.previewHeading = intl2.string(_modDef3112.yl1iMm);
     const intl3 = util.intl;
     const _HermesInternal = HermesInternal;
-    obj.createdByLabel = "" + intl3.format(_modDef3111.fQPSEf, { username: "__USERNAME__" });
+    obj.createdByLabel = "" + intl3.format(_modDef3112.fQPSEf, { username: "__USERNAME__" });
     return obj;
   }
 }

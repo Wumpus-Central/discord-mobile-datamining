@@ -1,14 +1,14 @@
 // discord_app/modules/premium/native/gift_code_modal/GiftBoxAnimation.tsx
 import initialize from "../../../../../discord_common/js/packages/flux/index.tsx";
 import LottieAnimationViewDefault from "../../../../components_native/common/LottieAnimationView.tsx";
-import _mod5836 from "module_5836" /* 5836 */;
+import _mod5837 from "module_5837" /* 5837 */;
 import noop from "../../../../../_runtime/metro/00019__.js";
 import AccessibilityStore from "../../../a11y/AccessibilityStore.tsx";
 
 const require = globalThis.__r;
 
 require = fn;
-const PremiumGiftStyles = fn(1389).PremiumGiftStyles;
+const PremiumGiftStyles = fn(1390).PremiumGiftStyles;
 const jsx = fn(21).jsx;
 const size = fn(2);
 const result = size.fileFinishedImporting("modules/premium/native/gift_code_modal/GiftBoxAnimation.tsx");
@@ -20,7 +20,7 @@ export default function GiftBoxAnimation(giftStyle) {
   if (null == giftStyle) {
     return null;
   } else {
-    const match = _mod5836.match(giftStyle);
+    const match = _mod5837.match(giftStyle);
     const withResult = match.with(PremiumGiftStyles.SNOWGLOBE, () =>
       require("../../../../../_runtime/metro/11958__.js"),
     );

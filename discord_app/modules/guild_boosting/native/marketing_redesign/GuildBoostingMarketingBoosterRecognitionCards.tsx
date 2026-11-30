@@ -28,7 +28,7 @@ function Card(arg0) {
 const View = fn(17).View;
 const jsxProd = fn(21);
 ({ jsx: closure_4, jsxs: hasOwnProperty } = jsxProd);
-let createStyles = fn(5043);
+let createStyles = fn(5044);
 let obj2 = {
   card: {
     minHeight: 124,
@@ -46,7 +46,7 @@ let obj2 = {
   iconContainer: { height: 30, marginBottom: 10 },
 };
 let closure_6 = createStyles.createStyles(obj2);
-createStyles = fn(5043);
+createStyles = fn(5044);
 let closure_8 = createStyles.createStyles({
   container: { marginTop: 50, display: "flex", flexDirection: "column", alignItems: "center" },
   title: { textAlign: "center", marginHorizontal: 34 },

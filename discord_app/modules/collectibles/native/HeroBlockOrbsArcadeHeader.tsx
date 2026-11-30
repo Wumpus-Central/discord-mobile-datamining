@@ -7,7 +7,7 @@ import useThemeDefault from "../../../hooks/useTheme.tsx";
 import useToken from "../../../design/tokens/native/useToken.tsx";
 import Text_Text from "../../../design/components/Text/native/Text.tsx";
 import QuestContent from "../../../../discord_common/js/shared/shared-constants/QuestContent.tsx";
-import inlineStyles from "../../../../_runtime/07946_inlineStyles.js";
+import inlineStyles from "../../../../_runtime/07947_inlineStyles.js";
 import QuestUtils from "../../quests/native/QuestUtils.native.tsx";
 import _modDef17519 from "../../../../discord_assets/assets/orbs_arcade/shop_header.mp4.js";
 import _slicedToArray from "../../../../_runtime/metro/00032__.js";
@@ -265,7 +265,7 @@ const metadata = AssetUtils.convertVideoToFirstFrameImageWithMediaProxy(_modDef1
 const PX_48 = nativeDefault.space.PX_48;
 const ellipse = { cx: 85.5, cy: 267.5, rx: 329, ry: 217, rotation: 63 };
 const ellipse2 = { cx: 67, cy: 231, rx: 185, ry: 155 };
-const createStyles = fn(5043);
+const createStyles = fn(5044);
 let obj4 = {
   header: { justifyContent: "flex-end" },
   art: null,

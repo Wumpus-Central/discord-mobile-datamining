@@ -5,22 +5,22 @@ import noop from "../../../../_runtime/metro/00019__.js";
 import UserStore from "../../../stores/UserStore.tsx";
 
 const util = ShopIcon(1112);
-const native = ShopIcon(1186);
-const Text_Text = ShopIcon(5634);
-const components_Button_Button = ShopIcon(5641);
-const Pressables = ShopIcon(6152);
-const XSmallIcon = ShopIcon(7247);
+const native = ShopIcon(1187);
+const Text_Text = ShopIcon(5635);
+const components_Button_Button = ShopIcon(5642);
+const Pressables = ShopIcon(6153);
+const XSmallIcon = ShopIcon(7248);
 const NitroWheelIcon = ShopIcon(9638);
 const ShopIcon2 = ShopIcon(13111);
 require = fn;
 const View = fn(17).View;
-const TrackUserProfileActions = fn(6137).TrackUserProfileActions;
-const ContentDismissActionType = fn(4889).ContentDismissActionType;
+const TrackUserProfileActions = fn(6138).TrackUserProfileActions;
+const ContentDismissActionType = fn(4890).ContentDismissActionType;
 const jsxProd = fn(21);
 ({ jsx: closure_8, jsxs: closure_9 } = jsxProd);
 let items = [...fn(9127).Gradients.PREMIUM_GUILD];
 let closure_10 = items.reverse();
-const createStyles = fn(5043);
+const createStyles = fn(5044);
 let obj2 = {
   upsellContainer: {
     paddingVertical: 16,

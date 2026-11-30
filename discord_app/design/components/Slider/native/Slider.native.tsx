@@ -10,7 +10,7 @@ require = fn;
 const View = fn(17).View;
 const jsxProd = fn(21);
 ({ jsx: closure_6, jsxs: metroImportDefault } = jsxProd);
-const createStyles = fn(5043);
+const createStyles = fn(5044);
 const obj2 = {
   container: { flexGrow: 1, flexDirection: "row", alignItems: "center" },
   disabled: { opacity: 0.5 },
@@ -77,7 +77,7 @@ export function Slider(maxValue) {
   if (tmp7 == null) {
     tmp7 = minValue;
   }
-  let obj = step(5104);
+  let obj = step(5105);
   [tmp9, tmp10] = noop.useState(tmp7);
   const tmp4Result3 = _slicedToArray(noop.useState(first), 2);
   if (first !== tmp4Result3[0]) {
@@ -176,7 +176,7 @@ export function Slider(maxValue) {
   }
   obj5.accessibilityValue = tmp23;
   obj5.testID = testID;
-  tmp2Result = step(5208);
+  tmp2Result = step(5209);
   let fn;
   if (tmp2Result4.isAndroid()) {
     fn = () => true;

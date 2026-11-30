@@ -1,7 +1,7 @@
 // discord_app/modules/virtual_currency/native/orb_wallet/OrbChallengeListItem.tsx
 import nativeDefault from "../../../../../discord_common/js/packages/tokens/native.tsx";
 import util from "../../../../intl/index.native.tsx";
-import _modDef2387 from "../../messages/OrbWallet.messages.js";
+import _modDef2388 from "../../messages/OrbWallet.messages.js";
 import components_Button_Button from "../../../../design/components/Button/native/Button.native.tsx";
 import ChevronSmallRightIcon from "../../../../design/components/Icon/native/redesign/generated/ChevronSmallRightIcon.tsx";
 import OrbsIcon from "../../../../design/components/Icon/native/redesign/generated/OrbsIcon.tsx";
@@ -25,7 +25,7 @@ function OrbChallengeAsset(achievementStatus) {
   }
   const obj = { style: tmp.completedRing, accessible: true, accessibilityLabel: null, children: null };
   const intl = util.intl;
-  obj.accessibilityLabel = intl.string(_modDef2387.k6h2J3);
+  obj.accessibilityLabel = intl.string(_modDef2388.k6h2J3);
   const size1 = { assetUrl: _modDef9917, isAnimatedAsset, height: 32, width: 32, style: tmp.completedTile };
   obj.children = React5(QuestDockRewardTileDefault, size1);
   tmp8 = React5(metroImportDefault, obj);
@@ -35,7 +35,7 @@ get_ActivityIndicator = fn(17);
 const jsxProd = fn(21);
 ({ jsx: closure_8, jsxs: closure_9, Fragment: closure_10 } = jsxProd);
 let c11 = false;
-const createStyles = fn(5043);
+const createStyles = fn(5044);
 let obj2 = {
   item: { flexDirection: "row", alignItems: "center", gap: nativeDefault.space.PX_4 },
   pressableItem: null,
@@ -179,7 +179,7 @@ export function OrbChallengeListItem(achievementIdentifier) {
     }
     const obj2 = { variant: "primary", size: "sm", text: null, loading: null, onPress: null };
     const intl = util.intl;
-    obj2.text = intl.string(_modDef2387.WmfVjs);
+    obj2.text = intl.string(_modDef2388.WmfVjs);
     obj2.loading = loading;
     obj2.onPress = onPress;
     tmp6 = React5(components_Button_Button.Button, obj2);

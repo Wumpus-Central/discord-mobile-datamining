@@ -44,7 +44,7 @@ const route = SettingBuilders.createRoute({
             obj.onSuccess = onSuccess;
             const intl4 = onSuccess(1112).intl;
             obj.actionText = intl4.string(onSuccess(1112).t.geKm7t);
-            obj.confirmColor = onSuccess(1186).ButtonColors.BRAND;
+            obj.confirmColor = onSuccess(1187).ButtonColors.BRAND;
             closure_2_1(16283)(obj);
           });
         },
@@ -62,7 +62,7 @@ const route = SettingBuilders.createRoute({
       obj.inputLabel = intl2.string(closure_0(1112).t["CIGa+7"]);
       let intl3 = closure_0(1112).intl;
       obj.actionText = intl3.string(closure_0(1112).t.PDTjLN);
-      obj.confirmColor = closure_0(1186).ButtonColors.BRAND;
+      obj.confirmColor = closure_0(1187).ButtonColors.BRAND;
       closure_1(16283)(obj);
       return false;
     }, []);

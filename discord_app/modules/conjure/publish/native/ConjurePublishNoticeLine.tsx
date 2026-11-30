@@ -13,7 +13,7 @@ const require = globalThis.__r;
 const useConjurePatchNotesLinkDefault = useConjurePatchNotesLink;
 const ConjurePublishNotesSheetDefault = ConjurePublishNotesSheet;
 
-const _modDef4245 = items(4245);
+const _modDef4246 = items(4246);
 require = fn;
 function PatchNotesLink(projectId) {
   projectId = projectId.projectId;
@@ -44,7 +44,7 @@ function PatchNotesLink(projectId) {
           );
         },
       };
-      let formatResult = intl2.format(_modDef4245["35VEu5"], obj2);
+      let formatResult = intl2.format(_modDef4246["35VEu5"], obj2);
     } else {
       const intl = projectId(1112).intl;
       let obj3 = {
@@ -61,7 +61,7 @@ function PatchNotesLink(projectId) {
           }
         },
       };
-      formatResult = intl.format(_modDef4245["6/zJpD"], obj3);
+      formatResult = intl.format(_modDef4246["6/zJpD"], obj3);
     }
     obj = { children: null };
     items = [" ", formatResult];

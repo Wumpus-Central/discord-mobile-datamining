@@ -10,7 +10,7 @@ require = fn;
 const NativeModules = fn(17).NativeModules;
 const useStickerPickerStore = fn(10836).useStickerPickerStore;
 const GuildNSFWContentLevel = fn(1071).GuildNSFWContentLevel;
-const ExpressionPickerViewType = fn(1227).ExpressionPickerViewType;
+const ExpressionPickerViewType = fn(1228).ExpressionPickerViewType;
 const size = fn(2);
 let result = size.fileFinishedImporting("modules/stickers/native/StickersUtils.tsx");
 

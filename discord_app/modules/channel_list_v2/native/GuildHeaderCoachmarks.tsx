@@ -6,7 +6,7 @@ import PermissionStore from "../../../stores/PermissionStore.tsx";
 
 require = fn;
 const Permissions = fn(1071).Permissions;
-const constants = fn(4889).DismissibleContentGroupName;
+const constants = fn(4890).DismissibleContentGroupName;
 const jsx = fn(21).jsx;
 const size = fn(2);
 const result = size.fileFinishedImporting("modules/channel_list_v2/native/GuildHeaderCoachmarks.tsx");
@@ -62,10 +62,10 @@ export default function GuildHeaderCoachmarks(arg0) {
   if (first == null) {
     first = tmp12Result[0];
   }
-  if (guild(4876).DismissibleContent.BOOST_PROGRESS_BAR_MOBILE_COACHMARK === first) {
+  if (guild(4877).DismissibleContent.BOOST_PROGRESS_BAR_MOBILE_COACHMARK === first) {
     const obj5 = { targetRef, guild, markAsDismissed: tmp15 };
     return jsx(tmp4(17905), { targetRef, guild, markAsDismissed: tmp15 });
-  } else if (guild(4876).DismissibleContent.BOOST_TO_UNLOCK_COACHMARK === first) {
+  } else if (guild(4877).DismissibleContent.BOOST_TO_UNLOCK_COACHMARK === first) {
     let tmp19 = null;
     if (null != tmp8) {
       const obj6 = { guildId: guild.id, powerup: tmp8, targetRef, markAsDismissed: tmp12Result[1] };

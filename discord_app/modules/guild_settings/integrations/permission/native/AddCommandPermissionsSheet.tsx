@@ -68,7 +68,7 @@ function EntryRow(entry) {
 const View = fn(17).View;
 const jsxProd = fn(21);
 ({ jsx: hasOwnProperty, jsxs: closure_6 } = jsxProd);
-const createStyles = fn(5043);
+const createStyles = fn(5044);
 let obj2 = {
   container: { flex: 1 },
   search: {
@@ -132,18 +132,18 @@ export default function AddCommandPermissionsSheet(guildId) {
       _undefined2();
       ActionSheetActionCreatorsDefault.hideActionSheet();
     };
-    obj2.trailing = maximumPermissionsSelected(tmp2(5641).Button, obj3);
-    obj4.header = maximumPermissionsSelected(tmp2(7507).BottomSheetTitleHeader, obj2);
+    obj2.trailing = maximumPermissionsSelected(tmp2(5642).Button, obj3);
+    obj4.header = maximumPermissionsSelected(tmp2(7508).BottomSheetTitleHeader, obj2);
     const obj5 = { style: tmp.container, children: null };
     const obj6 = { style: tmp.search, children: null };
     const obj7 = { size: "md", placeholder: searchPlaceholder, accessibilityLabel: searchPlaceholder, onChange: tmp7 };
-    const items2 = [maximumPermissionsSelected(tmp2(7406).SearchBar, obj7)];
+    const items2 = [maximumPermissionsSelected(tmp2(7407).SearchBar, obj7)];
     let tmp12Result = null;
     if (maximumPermissionsSelected) {
       const obj8 = { variant: "body-sm/medium", color: "text-muted", children: null };
       const intl = tmp2(1112).intl;
       obj8.children = intl.string(tmp2(1112).t["XTwtW/"]);
-      tmp12Result = tmp12(tmp2(5634).Text, obj8);
+      tmp12Result = tmp12(tmp2(5635).Text, obj8);
     }
     items2[1] = tmp12Result;
     obj6.children = items2;
@@ -160,7 +160,7 @@ export default function AddCommandPermissionsSheet(guildId) {
     };
     const items4 = [tmp.list];
     const obj10 = {
-      paddingBottom: tmp5(575).space.PX_16 + stateFromStores(5618)({ isKeyboardAwareOnAndroid: false }).insets.bottom,
+      paddingBottom: tmp5(575).space.PX_16 + stateFromStores(5619)({ isKeyboardAwareOnAndroid: false }).insets.bottom,
     };
     items4[1] = obj10;
     obj9.contentContainerStyle = items4;
@@ -189,10 +189,10 @@ export default function AddCommandPermissionsSheet(guildId) {
       };
       return maximumPermissionsSelected(EntryRow, obj);
     };
-    items3[1] = maximumPermissionsSelected(tmp2(7482).BottomSheetFlashList, obj9);
+    items3[1] = maximumPermissionsSelected(tmp2(7483).BottomSheetFlashList, obj9);
     obj5.children = items3;
     obj4.children = closure_6(isSelected, obj5);
-    return maximumPermissionsSelected(tmp2(5271).BottomSheet, obj4);
+    return maximumPermissionsSelected(tmp2(5272).BottomSheet, obj4);
   }
   let obj = guildId(504);
   tmp5 = stateFromStores;

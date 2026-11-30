@@ -8,7 +8,7 @@ import UserStore from "../../stores/UserStore.tsx";
 require = fn;
 const Constants = fn(12531);
 ({ AutomodActionType: hasOwnProperty, AutomodTriggerType: closure_6 } = Constants);
-const getFriendlyDurationString = fn(4957).getFriendlyDurationString;
+const getFriendlyDurationString = fn(4958).getFriendlyDurationString;
 const size = fn(2);
 const result = size.fileFinishedImporting("modules/guild_automod/BaseActionInfo.tsx");
 

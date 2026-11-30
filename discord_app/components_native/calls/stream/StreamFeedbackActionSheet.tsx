@@ -1,6 +1,6 @@
 // discord_app/components_native/calls/stream/StreamFeedbackActionSheet.tsx
 import AnalyticsUtilsDefault from "../../../utils/AnalyticsUtils.tsx";
-import asyncRequireImpl from "../../../../_runtime/02120_asyncRequireImpl.js";
+import asyncRequireImpl from "../../../../_runtime/02121_asyncRequireImpl.js";
 import ActionSheetActionCreatorsDefault from "../../../modules/action_sheet/native/ActionSheetActionCreators.tsx";
 import ToastUtils from "../../../modules/toast/native/ToastUtils.tsx";
 import FeedbackUtils from "../../../modules/feedback/FeedbackUtils.tsx";
@@ -20,8 +20,8 @@ const result = size.fileFinishedImporting("components_native/calls/stream/Stream
 export default function StreamFeedbackActionSheet(stream) {
   stream = stream.stream;
   const analyticsData = stream.analyticsData;
-  dependencyMap = stream(8400).useGetStreamApplication(stream);
-  let obj = stream(8400);
+  dependencyMap = stream(8401).useGetStreamApplication(stream);
+  let obj = stream(8401);
   items = [AuthenticationStore];
   const stateFromStores = stream(504).useStateFromStores(items, () => AuthenticationStore.getId() === stream.ownerId);
   const intl = stream(1112).intl;
@@ -38,7 +38,7 @@ export default function StreamFeedbackActionSheet(stream) {
     freeformConfig: null,
   };
   const intl4 = tmp(1112).intl;
-  const tmp9 = analyticsData(3143);
+  const tmp9 = analyticsData(3144);
   if (stateFromStores) {
     let TVTIT1 = tmp9["0ZBLiZ"];
     let tmp10 = tmp8;
@@ -70,7 +70,7 @@ export default function StreamFeedbackActionSheet(stream) {
   }
   obj5.ratingBody = stringResult2;
   const intl7 = tmp(1112).intl;
-  obj5.categoriesHeader = intl7.string(tmp10(3143).tq8598);
+  obj5.categoriesHeader = intl7.string(tmp10(3144).tq8598);
   const items1 = [obj3];
   obj5.optionsTree = items1;
   obj5.trackOpen = function trackOpen() {

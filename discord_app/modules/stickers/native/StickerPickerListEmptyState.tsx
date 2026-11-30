@@ -6,7 +6,7 @@ const require = fn;
 const ScrollView = fn(17).ScrollView;
 const EXPRESSION_FOOTER_HEIGHT = fn(1071).EXPRESSION_FOOTER_HEIGHT;
 const jsx = fn(21).jsx;
-const createStyles = fn(5043);
+const createStyles = fn(5044);
 const obj = {
   emptyStateContainer: { padding: 0, flex: 1 },
   emptyStateBody: { color: nativeDefault.colors.TEXT_SUBTLE },
@@ -30,7 +30,7 @@ export default noop.memo(function StickerPickerListEmptyState(insetBottom) {
   const tmp = closure_7();
   const modalDismissGuardRefreshControl = insetTop(9745).useModalDismissGuardRefreshControl();
   if (inActionSheet) {
-    let BottomSheetScrollView = insetTop(5275).BottomSheetScrollView;
+    let BottomSheetScrollView = insetTop(5276).BottomSheetScrollView;
   } else {
     BottomSheetScrollView = ScrollView;
   }
@@ -55,7 +55,7 @@ export default noop.memo(function StickerPickerListEmptyState(insetBottom) {
   } = tmp);
   obj5.source = insetBottom(10866);
   obj5.titleStyle = { marginBottom: 0 };
-  obj2.children = jsx(insetTop(1186).RefreshEmptyState, {
+  obj2.children = jsx(insetTop(1187).RefreshEmptyState, {
     body: null,
     bodyStyle: null,
     containerStyle: null,

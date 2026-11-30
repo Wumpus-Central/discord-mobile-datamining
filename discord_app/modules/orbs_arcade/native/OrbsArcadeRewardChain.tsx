@@ -1,7 +1,7 @@
 // discord_app/modules/orbs_arcade/native/OrbsArcadeRewardChain.tsx
 import nativeDefault from "../../../../discord_common/js/packages/tokens/native.tsx";
 import _modDef671 from "../../../../_runtime/metro/00671__.js";
-import _modDef1654 from "../../../../_runtime/metro/01654__.js";
+import _modDef1655 from "../../../../_runtime/metro/01655__.js";
 import Text_Text from "../../../design/components/Text/native/Text.tsx";
 import OrbsArcadeRewardUtils from "../utils/OrbsArcadeRewardUtils.tsx";
 import OrbsArcadeTypes from "../OrbsArcadeTypes.tsx";
@@ -25,7 +25,7 @@ function OrbsArcadeRewardChainRow(arg0) {
   const obj2 = { style: null, children };
   items = [tmp.row, orbsArcadeRewardChainRowStyle];
   obj2.style = items;
-  return metroImportDefault(_modDef1654.View, obj2);
+  return metroImportDefault(_modDef1655.View, obj2);
 }
 get_ActivityIndicator = fn(17);
 ({ StyleSheet: closure_4, View: hasOwnProperty } = get_ActivityIndicator);
@@ -35,7 +35,7 @@ const PX_16 = nativeDefault.space.PX_16;
 let closure_9 = 2 * PX_16 + 1;
 let start = { x: 0, y: 0 };
 let end = { x: 0, y: 1 };
-const createStyles = fn(5043);
+const createStyles = fn(5044);
 let obj2 = {
   chainGlowContainer: { borderRadius: nativeDefault.radii.lg },
   chain: null,
@@ -88,7 +88,7 @@ export default function OrbsArcadeRewardChain(game) {
   start = undefined;
   end = undefined;
   const tmp = closure_12();
-  let obj = game(5050);
+  let obj = game(5051);
   items = [c6];
   const stateFromStores = game(504).useStateFromStores(items, () => _undefined.ownedRewardSkuIds);
   let items1 = [game.rewards];
@@ -151,7 +151,7 @@ export default function OrbsArcadeRewardChain(game) {
     return obj;
   }, items4);
   const tmp2Result = game(16657);
-  const isThemeLightResult = game(5050).isThemeLight(obj.useThemeContext().theme);
+  const isThemeLightResult = game(5051).isThemeLight(obj.useThemeContext().theme);
   const items5 = [tmp.chainGlowContainer];
   let tmp17;
   if (!isThemeLightResult) {
@@ -163,7 +163,7 @@ export default function OrbsArcadeRewardChain(game) {
   let tmp15Result = null;
   if (!isThemeLightResult) {
     let obj7 = { style: memo.absoluteFill, start, end, colors: memo1 };
-    tmp15Result = tmp15(tmp7(5598), obj7);
+    tmp15Result = tmp15(tmp7(5599), obj7);
   }
   const items6 = [
     tmp15Result,

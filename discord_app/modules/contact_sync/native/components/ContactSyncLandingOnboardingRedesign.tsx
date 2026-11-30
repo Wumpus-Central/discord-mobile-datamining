@@ -9,17 +9,17 @@ import noop from "../../../../../_runtime/metro/00019__.js";
 
 const require = fn;
 const View = fn(17).View;
-const NativePermissionTypes = fn(7872).NativePermissionTypes;
+const NativePermissionTypes = fn(7873).NativePermissionTypes;
 const jsxProd = fn(21);
 ({ jsx: metroImportDefault, jsxs: closure_8, Fragment: closure_9 } = jsxProd);
-const createStyles = fn(5043);
+const createStyles = fn(5044);
 let obj2 = { content: null, headerImage: null, title: null, subtitle: null, buttonContainer: null, trailing: null };
 let obj3 = {
   flex: 1,
   justifyContent: "center",
   alignItems: "center",
   textAlign: "center",
-  marginTop: -nativeDefault.space.PX_32 - fn(5597).NAV_BAR_HEIGHT,
+  marginTop: -nativeDefault.space.PX_32 - fn(5598).NAV_BAR_HEIGHT,
 };
 obj2.content = obj3;
 let size = { height: 135, width: 216, marginBottom: nativeDefault.space.PX_24 };
@@ -108,18 +108,18 @@ export default function ContactSyncLandingOnboardingRedesign(onNext) {
   let obj4 = { style: tmp.title, variant: "heading-xl/semibold", children: null };
   const intl = onNext(1112).intl;
   obj4.children = intl.string(onNext(1112).t["/G+nci"]);
-  items1[1] = closure_7(onNext(5634).Text, obj4);
+  items1[1] = closure_7(onNext(5635).Text, obj4);
   let obj5 = { style: tmp.subtitle, variant: "body-sm/medium", children: null };
   const intl2 = onNext(1112).intl;
   obj5.children = intl2.string(onNext(1112).t.G8zcHt);
-  items1[2] = closure_7(onNext(5634).Text, obj5);
+  items1[2] = closure_7(onNext(5635).Text, obj5);
   const obj6 = { style: tmp.buttonContainer, children: null };
   const obj7 = { variant: "primary", size: "lg", text: null, onPress: null, loading: null };
   const intl3 = onNext(1112).intl;
   obj7.text = intl3.string(onNext(1112).t.LhlgY9);
   obj7.onPress = callback;
   obj7.loading = loading;
-  obj6.children = closure_7(onNext(5641).Button, obj7);
+  obj6.children = closure_7(onNext(5642).Button, obj7);
   items1[3] = closure_7(View, obj6);
   items1[4] = closure_7(ContactSyncErrorDefault, { error });
   obj2.children = items1;

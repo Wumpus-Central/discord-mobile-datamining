@@ -8,10 +8,10 @@ import noop from "../../../../../_runtime/metro/00019__.js";
 
 require = fn;
 const View = fn(17).View;
-let closure_4 = fn(6800).EXPLICIT_END_STAGE_SHEET_KEY;
+let closure_4 = fn(6801).EXPLICIT_END_STAGE_SHEET_KEY;
 const jsxProd = fn(21);
 ({ jsx: hasOwnProperty, jsxs: closure_6 } = jsxProd);
-const createStyles = fn(5043);
+const createStyles = fn(5044);
 let obj2 = {
   container: { paddingVertical: 24, paddingHorizontal: 16, alignItems: "center" },
   title: {
@@ -36,11 +36,11 @@ export default function EndStageActionSheet(channel) {
   const obj3 = { style: tmp.title, accessibilityRole: "header", children: null };
   const intl = channel(1112).intl;
   obj3.children = intl.string(channel(1112).t.pADdJu);
-  items = [closure_5(channel(1186).LegacyText, obj3), , ,];
+  items = [closure_5(channel(1187).LegacyText, obj3), , ,];
   const obj4 = { style: tmp.subtitle, variant: "body-md/medium", color: "text-default", children: null };
   const intl2 = channel(1112).intl;
   obj4.children = intl2.string(channel(1112).t.mT7jwN);
-  items[1] = closure_5(channel(5634).Text, obj4);
+  items[1] = closure_5(channel(5635).Text, obj4);
   const obj5 = { style: tmp.cancelButton, children: null };
   const obj6 = { variant: "secondary", text: null, onPress: null };
   const intl3 = channel(1112).intl;
@@ -49,7 +49,7 @@ export default function EndStageActionSheet(channel) {
     ActionSheetActionCreatorsDefault.hideActionSheet(closure_4);
     CallsUtils.handleDisconnect(channel);
   };
-  obj5.children = closure_5(channel(5641).Button, obj6);
+  obj5.children = closure_5(channel(5642).Button, obj6);
   items[2] = closure_5(View, obj5);
   const obj7 = { style: tmp.confirmButton, children: null };
   const obj8 = { variant: "destructive", text: null, onPress: null };
@@ -60,7 +60,7 @@ export default function EndStageActionSheet(channel) {
     ActionSheetActionCreatorsDefault.hideActionSheet(closure_4);
     CallsUtils.handleDisconnect(channel);
   };
-  obj7.children = closure_5(channel(5641).Button, obj8);
+  obj7.children = closure_5(channel(5642).Button, obj8);
   items[3] = closure_5(View, obj7);
   obj2.children = items;
   obj.children = closure_6(View, obj2);

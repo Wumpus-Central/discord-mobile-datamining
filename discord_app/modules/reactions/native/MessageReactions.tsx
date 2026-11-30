@@ -92,7 +92,7 @@ export default function MessageReactions(emoji) {
     tmp9Result = jsx(tmp4(12251).MessageReactionsEmpty, {});
   }
   obj2.children = tmp9Result;
-  return jsx(items3(6379).AnalyticsLocationProvider, {
+  return jsx(items3(6380).AnalyticsLocationProvider, {
     value: tmp3(AnalyticsLocationDefault.MESSAGE_REACTIONS).analyticsLocations,
     children: null,
   });

@@ -3,7 +3,7 @@ import applyDefault from "../../_runtime/00012_apply.js";
 import initializeDefault from "../../discord_common/js/packages/flux/index.tsx";
 import Storage2 from "../../discord_common/js/packages/storage/Storage.tsx";
 import DispatcherDefault from "../Dispatcher.tsx";
-import v1 from "../../_runtime/01269_v1.js";
+import v1 from "../../_runtime/01270_v1.js";
 import LayoutStoreTypes from "LayoutStoreTypes.tsx";
 import LayoutUtils from "../utils/LayoutUtils.tsx";
 import LayoutRecord from "../records/LayoutRecord.tsx";
@@ -22,7 +22,7 @@ obj[OverlayWidgets.GUILDS] = {
   dragAnywhere: false,
   layoutPolicy: fn(15180).OverlayWidgetLayoutPolicy.OPTIONAL,
   defaultSettings: {
-    anchor: { left: 0.175, top: 0.05, bottom: "Symbol", right: "defineProperty" },
+    anchor: { left: 0.175, top: 0.05, bottom: "code", right: "forEach" },
     size: { width: "auto", height: 0.65 },
     pinned: false,
     minSize: { width: 312, height: 300 },
@@ -35,7 +35,7 @@ let obj2 = {
   dragAnywhere: false,
   layoutPolicy: fn(15180).OverlayWidgetLayoutPolicy.OPTIONAL,
   defaultSettings: {
-    anchor: { left: 0.175, top: 0.05, bottom: "Symbol", right: "defineProperty" },
+    anchor: { left: 0.175, top: 0.05, bottom: "code", right: "forEach" },
     size: { width: "auto", height: 0.65 },
     pinned: false,
     minSize: { width: 312, height: 300 },
@@ -48,7 +48,7 @@ obj[OverlayWidgets.TEXT] = {
   dragAnywhere: false,
   layoutPolicy: fn(15180).OverlayWidgetLayoutPolicy.OPTIONAL,
   defaultSettings: {
-    anchor: { left: 0.26, top: 0.05, bottom: "formatToPlainString", right: "delete" },
+    anchor: { left: 0.26, top: 0.05, bottom: "_distance", right: "Map" },
     size: { width: 0.565, height: 0.65 },
     pinned: true,
     minSize: { width: 430, height: 300 },
@@ -61,7 +61,7 @@ let obj3 = {
   dragAnywhere: false,
   layoutPolicy: fn(15180).OverlayWidgetLayoutPolicy.OPTIONAL,
   defaultSettings: {
-    anchor: { left: 0.26, top: 0.05, bottom: "formatToPlainString", right: "delete" },
+    anchor: { left: 0.26, top: 0.05, bottom: "_distance", right: "Map" },
     size: { width: 0.565, height: 0.65 },
     pinned: true,
     minSize: { width: 430, height: 300 },
@@ -74,7 +74,7 @@ obj[OverlayWidgets.VOICE] = {
   dragAnywhere: true,
   layoutPolicy: fn(15180).OverlayWidgetLayoutPolicy.REQUIRED,
   defaultSettings: {
-    anchor: { left: 0.011, top: 0.011, bottom: "JSON", right: "String" },
+    anchor: { left: 0.011, top: 0.011, bottom: "fill", right: "IconComponent" },
     size: { width: "auto", height: "auto" },
     pinned: true,
     minSize: { width: 272, height: 100 },
@@ -87,7 +87,7 @@ let obj4 = {
   dragAnywhere: true,
   layoutPolicy: fn(15180).OverlayWidgetLayoutPolicy.REQUIRED,
   defaultSettings: {
-    anchor: { left: 0.011, top: 0.011, bottom: "JSON", right: "String" },
+    anchor: { left: 0.011, top: 0.011, bottom: "fill", right: "IconComponent" },
     size: { width: "auto", height: "auto" },
     pinned: true,
     minSize: { width: 272, height: 100 },
@@ -126,7 +126,7 @@ obj[OverlayWidgets.VOICE_V3] = {
   dragAnywhere: true,
   layoutPolicy: fn(15180).OverlayWidgetLayoutPolicy.REQUIRED,
   defaultSettings: {
-    anchor: { left: 0.01, top: 0.35, bottom: "JSON", right: "t" },
+    anchor: { left: 0.01, top: 0.35, bottom: "fill", right: "IconComponent" },
     size: { width: "auto", height: "auto" },
     pinned: true,
     minSize: { width: 272, height: 24 },
@@ -139,7 +139,7 @@ const obj6 = {
   dragAnywhere: true,
   layoutPolicy: fn(15180).OverlayWidgetLayoutPolicy.REQUIRED,
   defaultSettings: {
-    anchor: { left: 0.01, top: 0.35, bottom: "JSON", right: "t" },
+    anchor: { left: 0.01, top: 0.35, bottom: "fill", right: "IconComponent" },
     size: { width: "auto", height: "auto" },
     pinned: true,
     minSize: { width: 272, height: 24 },

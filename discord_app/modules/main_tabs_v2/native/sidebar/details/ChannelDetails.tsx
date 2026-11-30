@@ -14,7 +14,7 @@ import ChannelStore from "../../../../../stores/ChannelStore.tsx";
 
 const require = globalThis.__r;
 
-const _modDef1654 = tmp7(1654);
+const _modDef1655 = tmp7(1655);
 const ChannelDetailsSearchBarDefault = tmp7(18956);
 const SearchScreenLayoutDefault = tmp7(18966);
 const ChannelDetailsNavigationBarDefault = tmp7(19083);
@@ -35,7 +35,7 @@ const ChannelDetailsConstants = fn(11411);
 const jsxProd = fn(21);
 ({ jsx: closure_11, jsxs: closure_12 } = jsxProd);
 const PX_8 = nativeDefault.space.PX_8;
-const createStyles = fn(5043);
+const createStyles = fn(5044);
 let obj = {
   detailsContainer: null,
   information: null,
@@ -122,10 +122,10 @@ export default noop.memo(function ChannelDetails(channelId) {
   closure_7 = tmp10;
   ref = noop.useRef(null);
   const tmp8 = useAnalyticsLocationsDefault;
-  nativeStackNavigation = obj(1501).useNativeStackNavigation();
+  nativeStackNavigation = obj(1502).useNativeStackNavigation();
   context = noop.useContext(obj(13415).SwipeForMemberListContext);
-  const objResult7 = obj(1501);
-  const isScreenReaderEnabled = obj(5273).useIsScreenReaderEnabled();
+  const objResult7 = obj(1502);
+  const isScreenReaderEnabled = obj(5274).useIsScreenReaderEnabled();
   let isAndroidResult = useIsWindowLargeDefault();
   top = useSafeAreaInsetsDefault().top;
   const items2 = [top, context];
@@ -162,8 +162,8 @@ export default noop.memo(function ChannelDetails(channelId) {
       }
     }
   }, items3);
-  const objResult8 = obj(5273);
-  sharedValue = obj(1654).useSharedValue(undefined);
+  const objResult8 = obj(5274);
+  sharedValue = obj(1655).useSharedValue(undefined);
   const items4 = [sharedValue];
   const callback = noop.useCallback((nativeEvent) => {
     const height = nativeEvent.nativeEvent.layout.height;
@@ -179,14 +179,14 @@ export default noop.memo(function ChannelDetails(channelId) {
       }
     }
   }, items4);
-  const objResult9 = obj(1654);
+  const objResult9 = obj(1655);
   const items5 = [
     closure_15,
     sharedValue,
     tmp9,
-    obj(5253).withTiming,
-    obj(5256).timingFast,
-    obj(5644).withSpring,
+    obj(5254).withTiming,
+    obj(5257).timingFast,
+    obj(5645).withSpring,
     context,
   ];
   _require = undefined;
@@ -239,7 +239,7 @@ export default noop.memo(function ChannelDetails(channelId) {
   ChannelDetailsTsx1.__workletHash = 13793252970861;
   ChannelDetailsTsx1.__initData = tmp21;
   const items7 = [channelDetailsSearchContext];
-  const animatedStyle = obj(1654).useAnimatedStyle(ChannelDetailsTsx1);
+  const animatedStyle = obj(1655).useAnimatedStyle(ChannelDetailsTsx1);
   const effect2 = obj4.useEffect(() => {
     const result = SearchActionCreatorsDefault.initializeAutocomplete(c5);
     const result1 = SearchPlatformActionCreatorsDefault.initializeSearchQuery(c5);
@@ -302,7 +302,7 @@ export default noop.memo(function ChannelDetails(channelId) {
         isAndroidResult = isScreenReaderEnabled;
       }
       if (!isAndroidResult) {
-        obj = obj(1379);
+        obj = obj(1380);
         isAndroidResult = obj.isAndroid();
       }
       if (isAndroidResult) {
@@ -339,7 +339,7 @@ export default noop.memo(function ChannelDetails(channelId) {
       items14[3] = tmp33Result5;
       obj13.children = items14;
       obj12.children = tmp34(tmp35, obj13);
-      items13[1] = tmp33(_modDef1654.View, obj12);
+      items13[1] = tmp33(_modDef1655.View, obj12);
       obj8[1] = items13;
       const items15 = [tmp34(tmp35, obj8)];
       const obj18 = { freeze: !isShowing, children: null };
@@ -347,15 +347,15 @@ export default noop.memo(function ChannelDetails(channelId) {
       const obj20 = { searchContext: channelDetailsSearchContext, width: componentWidth };
       obj19.children = tmp33(SearchScreenLayoutDefault, obj20);
       obj18.children = tmp33(tmp35, obj19);
-      items15[1] = tmp33(obj(6077).Freeze, obj18);
+      items15[1] = tmp33(obj(6078).Freeze, obj18);
       obj7.children = items15;
       tmp37 = obj7;
     }
     obj6.children = sharedValue(c4, tmp37);
-    obj6 = tmp33(obj(5303).GestureDetector, obj6);
+    obj6 = tmp33(obj(5304).GestureDetector, obj6);
     obj5.children = obj6;
     obj5 = tmp33(obj(18955).SearchSuggestionsProvider, obj5);
     obj3.children = obj5;
-    top(obj(6379).AnalyticsLocationProvider, obj3);
+    top(obj(6380).AnalyticsLocationProvider, obj3);
   }
 });

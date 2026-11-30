@@ -10,7 +10,7 @@ import EmbeddedActivitiesStore from "../../activities/EmbeddedActivitiesStore.ts
 import FramesStore from "../../frames/FramesStore.tsx";
 
 require = fn;
-let Constants = fn(5797);
+let Constants = fn(5798);
 ({ MAX_POST_MESSAGE_STRING_LENGTH: metroImportDefault, RPC_EMBEDDED_APP_SCOPE: closure_8 } = Constants);
 Constants = fn(1071);
 ({
@@ -20,7 +20,7 @@ Constants = fn(1071);
   RPCErrors: closure_12,
   RPCCommands: map1,
 } = Constants);
-const asLaunched = fn(6937).asLaunched;
+const asLaunched = fn(6938).asLaunched;
 let closure_15 = 10 * DurationsDefault.Millis.SECOND;
 const map = new Map();
 map1 = new Map();
@@ -64,10 +64,10 @@ class PostMessageTransport extends EventEmitter {
         const item = Array.from(selfEmbeddedActivities.entries()).forEach((item) => {
           [tmp, tmp2] = item;
           const obj2 = { application_id: tmp, channel_id: null, guild_id: null, timeout_ms: null };
-          const obj = closure_1_1(1256);
-          obj2.channel_id = closure_1_0(4964).getEmbeddedActivityLocationChannelId(tmp2.location);
-          const obj3 = closure_1_0(4964);
-          obj2.guild_id = closure_1_0(4964).getEmbeddedActivityLocationGuildId(tmp2.location);
+          const obj = closure_1_1(1257);
+          obj2.channel_id = closure_1_0(4965).getEmbeddedActivityLocationChannelId(tmp2.location);
+          const obj3 = closure_1_0(4965);
+          obj2.guild_id = closure_1_0(4965).getEmbeddedActivityLocationGuildId(tmp2.location);
           obj2.timeout_ms = timeout_ms;
           obj.track(constants.ACTIVITY_HANDSHAKE_TIMED_OUT, obj2);
         });

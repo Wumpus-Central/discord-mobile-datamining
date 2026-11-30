@@ -142,7 +142,7 @@ function LiveProfileFrame(frame) {
   if (settled) {
     num = 1;
   }
-  sharedValue = frame(1654).useSharedValue(num);
+  sharedValue = frame(1655).useSharedValue(num);
   const items1 = [settled, sharedValue];
   const effect = profileThemeType.useEffect(() => {
     let num = 0;
@@ -177,7 +177,7 @@ function LiveProfileFrame(frame) {
             containerHeight={containerHeight}
           />
         ));
-        return jsx(containerWidth(1654).View, { style: null, children: null });
+        return jsx(containerWidth(1655).View, { style: null, children: null });
       }
     }
   }
@@ -191,9 +191,9 @@ const ProfileFrameConstants = fn(9507);
   ProfileFrameConstants);
 let jsx = fn(21).jsx;
 let source = { duration: 150, easing: null };
-const Easing = fn(1654).Easing;
-source.easing = Easing.in(fn(1654).Easing.ease);
-const createStyles = fn(5043);
+const Easing = fn(1655).Easing;
+source.easing = Easing.in(fn(1655).Easing.ease);
+const createStyles = fn(5044);
 let obj3 = { container: null, layer: null };
 let obj4 = {};
 let merged = Object.assign(StyleSheet.absoluteFillObject);

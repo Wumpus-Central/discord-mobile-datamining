@@ -1,6 +1,6 @@
 // discord_app/modules/quests/lib/analytics/AnalyticsHooks.tsx
 import AnalyticsUtilsDefault from "../../../../utils/AnalyticsUtils.tsx";
-import v1 from "../../../../../_runtime/01269_v1.js";
+import v1 from "../../../../../_runtime/01270_v1.js";
 import PlatformUtils from "../../../../utils/PlatformUtils.tsx";
 import AdCreativeType from "../../../../../discord_common/js/shared/shared-constants/AdCreativeType.tsx";
 import getDeviceMetadataDefault from "../../../device/getDeviceMetadata.native.tsx";
@@ -52,12 +52,12 @@ export function useTrackQuestContentClickedWithImpression() {
       trackGuildAndChannelMetadata: closure_5,
       sourceQuestContent,
     } = questId);
-    const adMetadataSealed = callback(8362).getAdMetadataSealed(sourceQuestContent);
-    let obj = callback(8362);
-    const adTrafficMetadataSealed = callback(8362).getAdTrafficMetadataSealed(sourceQuestContent, questId);
-    let obj2 = callback(8362);
-    let obj3 = callback(8394);
-    const adUser = obj3.getAdUser(callback(8393).getQuestContentName(questContent));
+    const adMetadataSealed = callback(8363).getAdMetadataSealed(sourceQuestContent);
+    let obj = callback(8363);
+    const adTrafficMetadataSealed = callback(8363).getAdTrafficMetadataSealed(sourceQuestContent, questId);
+    let obj2 = callback(8363);
+    let obj3 = callback(8395);
+    const adUser = obj3.getAdUser(callback(8394).getQuestContentName(questContent));
     adUser.then((advertisingId) => {
       const obj = {
         questId,
@@ -155,8 +155,8 @@ export function useTrackAdContentClickedWithImpression() {
       trackGuildAndChannelMetadata: closure_7,
       sourceQuestContent: closure_8,
     } = arg0);
-    let obj = callback(8394);
-    const adUser = obj.getAdUser(callback(8393).getQuestContentName(questContent));
+    let obj = callback(8395);
+    const adUser = obj.getAdUser(callback(8394).getQuestContentName(questContent));
     adUser.then((advertisingId) => {
       const obj = {
         adContentId,
@@ -231,7 +231,7 @@ export function useQuestHomeEntrypointAnalyticsEvents(questHomeHero) {
   questHomeHero = questHomeHero.questHomeHero;
   const shouldShowQuestHomeHeroContent = questHomeHero.shouldShowQuestHomeHeroContent;
   let memo;
-  const QuestContent = questHomeHero(6874).QuestContent;
+  const QuestContent = questHomeHero(6875).QuestContent;
   const tmp = shouldShowQuestHomeHeroContent
     ? QuestContent.QUEST_HOME_ENTRYPOINT_THEMED
     : QuestContent.QUEST_HOME_ENTRYPOINT;

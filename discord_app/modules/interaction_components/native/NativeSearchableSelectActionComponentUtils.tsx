@@ -5,7 +5,7 @@ import utils_AvatarUtils from "../../../utils/native/AvatarUtils.tsx";
 import InteractionComponentTypes from "../InteractionComponentTypes.tsx";
 import utils_ChannelUtils from "../../../utils/native/ChannelUtils.tsx";
 import RoleIconUtils from "../../guild_boosting/RoleIconUtils.tsx";
-import _modDef8558 from "../../../../_runtime/metro/08558__.js";
+import _modDef8559 from "../../../../_runtime/metro/08559__.js";
 import _modDef8837 from "../../../../_runtime/metro/08837__.js";
 import ChannelStore from "../../../stores/ChannelStore.tsx";
 import GuildRoleStore from "../../../stores/GuildRoleStore.tsx";
@@ -55,7 +55,7 @@ export function transformSearchableSelectOptions(initialSnowflakeSelectOptions, 
           if (null == roleIconData) {
             const obj2 = {};
             const merged1 = Object.assign(type);
-            obj2.iconSrc = utils_AvatarUtils.ensureAvatarSource(_modDef8558).uri;
+            obj2.iconSrc = utils_AvatarUtils.ensureAvatarSource(_modDef8559).uri;
             if (null != role.colorString) {
               let hex2intResult = utils_ColorUtils.hex2int(role.colorString);
               const tmpResult10 = utils_ColorUtils;

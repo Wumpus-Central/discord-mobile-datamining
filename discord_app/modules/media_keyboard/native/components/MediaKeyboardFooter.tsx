@@ -12,7 +12,7 @@ get_ActivityIndicator = fn(17);
 ({ View: c3, ActivityIndicator: closure_4 } = get_ActivityIndicator);
 const jsxProd = fn(21);
 ({ jsx: hasOwnProperty, jsxs: closure_6 } = jsxProd);
-const createStyles = fn(5043);
+const createStyles = fn(5044);
 const obj = {
   container: { padding: nativeDefault.space.PX_16, height: 280, alignItems: "center" },
   label: { textAlign: "center", marginBottom: 16 },

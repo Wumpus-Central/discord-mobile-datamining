@@ -17,7 +17,7 @@ const StickerPickerConstants = fn(10802);
 const jsxProd = fn(21);
 ({ jsx: closure_4, jsxs: hasOwnProperty, Fragment: closure_6 } = jsxProd);
 let result = 2 * PADDING_VERTICAL;
-const createStyles = fn(5043);
+const createStyles = fn(5044);
 let obj = {
   section: {
     paddingTop: PADDING_VERTICAL,

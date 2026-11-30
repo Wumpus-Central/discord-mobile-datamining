@@ -111,8 +111,8 @@ export default noop.memo(function ChatInputGuardMessageRequest(channel) {
       }
     }
   };
-  importDefault = channel(1501).useNavigation();
-  let obj = channel(1501);
+  importDefault = channel(1502).useNavigation();
+  let obj = channel(1502);
   const isMessageRequestRestrictedViewer = channel(13433).useIsMessageRequestRestrictedViewer();
   let obj2 = channel(13433);
   items = [closure_4];

@@ -1,5 +1,5 @@
 // discord_app/modules/favorites/utils/openFavoritesGuildAddChannelModal.native.tsx
-import asyncRequireImpl from "../../../../_runtime/02120_asyncRequireImpl.js";
+import asyncRequireImpl from "../../../../_runtime/02121_asyncRequireImpl.js";
 import ModalActionCreatorsDefault from "../../../actions/ModalActionCreators.tsx";
 import showSearchableDestinationListModalDefault from "../../share/native/showSearchableDestinationListModal.tsx";
 import size from "../../../../_runtime/metro/00002__.js";

@@ -287,7 +287,7 @@ const CollectiblesPreviewConstants = fn(9468);
 ({ BUNDLE_PREVIEW_CONFIG: closure_6, SAMPLE_PROFILE_ASPECT_RATIO } = CollectiblesPreviewConstants);
 const jsxProd = fn(21);
 ({ jsx: metroImportDefault, jsxs: closure_8 } = jsxProd);
-let createStyles = fn(5043);
+let createStyles = fn(5044);
 let obj2 = {
   externalProductImage: { width: 45, height: 45 },
   bundlePreviewContainer: {
@@ -355,7 +355,7 @@ obj2.errorContainer = {
   borderBottomRightRadius: nativeDefault.radii.lg,
 };
 let closure_9 = createStyles.createStyles(obj2);
-createStyles = fn(5043);
+createStyles = fn(5044);
 let closure_10 = createStyles.createStyles((arg0) => {
   colors = nativeDefault.colors;
   if (arg0) {
@@ -375,7 +375,7 @@ let closure_10 = createStyles.createStyles((arg0) => {
   };
   return obj;
 });
-createStyles = fn(5043);
+createStyles = fn(5044);
 const obj11 = { profileEffectContainer: null, profileEffect: null };
 let size = {
   position: "relative",
@@ -387,7 +387,7 @@ let size = {
 obj11.profileEffectContainer = size;
 obj11.profileEffect = { position: "absolute", width: "100%", aspectRatio: SAMPLE_PROFILE_ASPECT_RATIO, top: 0 };
 let closure_11 = createStyles.createStyles(obj11);
-createStyles = fn(5043);
+createStyles = fn(5044);
 const obj12 = { nameplate: null };
 const obj8 = {
   height: 36,

@@ -397,7 +397,7 @@ function ConnectionsChecks(eligibilityStatesGroups) {
     }
   }, items3);
   let tmp3 = _slicedToArray(noop.useState(0), 2);
-  roleColor = eligibilityStatesGroups(5607).useToken(nativeDefault.unsafe_rawColors.GREEN_330);
+  roleColor = eligibilityStatesGroups(5608).useToken(nativeDefault.unsafe_rawColors.GREEN_330);
   let obj3 = { children: null };
   const keys = Object.keys(memo1);
   const sorted = keys.sort((arg0, arg1) => {
@@ -452,7 +452,7 @@ function ConnectionsChecks(eligibilityStatesGroups) {
     if (null != bot) {
       tmp11 = new closure_11(application.bot);
     }
-    const officialApplicationIds = eligibilityStatesGroups(6370).officialApplicationIds;
+    const officialApplicationIds = eligibilityStatesGroups(6371).officialApplicationIds;
     let str;
     if (application != null) {
       str = application.id;
@@ -477,23 +477,23 @@ function ConnectionsChecks(eligibilityStatesGroups) {
     }
     if (tmp3) {
       const obj3 = { source: _modDef12054, style: closure_5.connectionsChecksGroupCheckmark };
-      let tmp22Result = closure_1_29(tmp15(1186).Icon, obj3);
+      let tmp22Result = closure_1_29(tmp15(1187).Icon, obj3);
       let tmp24 = closure_1_29;
     } else if (tmp20) {
       const obj4 = { variant: "body-sm/semibold", color: "text-brand", children: null };
       const intl2 = tmp15(1112).intl;
       obj4.children = intl2.string(tmp15(1112).t["5911Lb"]);
-      tmp22Result = closure_1_29(tmp15(5634).Text, obj4);
+      tmp22Result = closure_1_29(tmp15(5635).Text, obj4);
       tmp24 = closure_1_29;
     } else if (tmp8) {
       const obj5 = { source: _modDef12055, style: closure_5.connectionsChecksGroupCaret };
-      tmp22Result = closure_1_29(tmp15(1186).Icon, obj5);
+      tmp22Result = closure_1_29(tmp15(1187).Icon, obj5);
       tmp24 = closure_1_29;
     } else {
       const obj6 = { variant: "body-md/medium", color: "text-muted", children: null };
       const intl = tmp15(1112).intl;
       obj6.children = intl.string(tmp15(1112).t.cEts68);
-      tmp22Result = closure_1_29(tmp15(5634).Text, obj6);
+      tmp22Result = closure_1_29(tmp15(5635).Text, obj6);
       tmp24 = closure_1_29;
     }
     let type1;
@@ -568,7 +568,7 @@ function ConnectionsChecks(eligibilityStatesGroups) {
         const obj11 = { variant: "body-xs/normal", color: "text-overlay-light", children: null };
         const intl4 = tmp15(1112).intl;
         obj11.children = intl4.string(tmp15(1112).t.UB3hKo);
-        obj10.children = tmp24(tmp15(5634).Text, obj11);
+        obj10.children = tmp24(tmp15(5635).Text, obj11);
         tmp24Result5 = tmp24(c8, obj10);
       }
     }
@@ -581,8 +581,8 @@ function ConnectionsChecks(eligibilityStatesGroups) {
     items1[1] = tmp24Result6;
     let tmp24Result7 = null;
     if (null != tmp11) {
-      const obj13 = { style: closure_5.appIcon, user: tmp11, size: tmp15(1186).AvatarSizes.XSMALL, guildId: "t" };
-      tmp24Result7 = tmp24(tmp15(1186).Avatar, obj13);
+      const obj13 = { style: closure_5.appIcon, user: tmp11, size: tmp15(1187).AvatarSizes.XSMALL, guildId: "t" };
+      tmp24Result7 = tmp24(tmp15(1187).Avatar, obj13);
     }
     items1[2] = tmp24Result7;
     const obj14 = { style: closure_5.connectionsChecksGroupTextContainer, children: null };
@@ -599,7 +599,7 @@ function ConnectionsChecks(eligibilityStatesGroups) {
       name = name1;
     }
     const items2 = [
-      tmp24(eligibilityStatesGroups(5634).Text, {
+      tmp24(eligibilityStatesGroups(5635).Text, {
         variant: "body-md/medium",
         color: "mobile-text-heading-primary",
         children: name,
@@ -621,10 +621,10 @@ function ConnectionsChecks(eligibilityStatesGroups) {
       };
       const obj17 = {
         source: _modDef12059,
-        size: tmp15(1186).Icon.Sizes.SMALL_20,
+        size: tmp15(1187).Icon.Sizes.SMALL_20,
         style: closure_5.connectionsChecksGroupTextNameInfoIcon,
       };
-      obj16.children = tmp24(tmp15(1186).Icon, obj17);
+      obj16.children = tmp24(tmp15(1187).Icon, obj17);
       tmp24Result8 = tmp24(c7, obj16);
     }
     items2[2] = tmp24Result8;
@@ -683,7 +683,7 @@ function ConnectedUserAccountOptions(account) {
       _undefined(enabled);
       ConnectedAccountsActionCreatorsDefault.setFriendSync(account.type, account.id, enabled);
     };
-    tmp12 = closure_29(account(8088).FormSwitchRow, obj2);
+    tmp12 = closure_29(account(8089).FormSwitchRow, obj2);
   }
   let tmp15;
   if (set2.has(account.type)) {
@@ -696,7 +696,7 @@ function ConnectedUserAccountOptions(account) {
       closure_4(show_activity);
       ConnectedAccountsActionCreatorsDefault.setShowActivity(account.type, account.id, show_activity);
     };
-    tmp15 = closure_29(account(8088).FormSwitchRow, obj3);
+    tmp15 = closure_29(account(8089).FormSwitchRow, obj3);
   }
   let tmp18;
   if (true === value.hasMetadata) {
@@ -715,7 +715,7 @@ function ConnectedUserAccountOptions(account) {
       }
       const result = ConnectedAccountsActionCreatorsDefault.setMetadataVisibility(type, id, num);
     };
-    tmp18 = closure_29(account(8088).FormSwitchRow, obj5);
+    tmp18 = closure_29(account(8089).FormSwitchRow, obj5);
   }
   const obj6 = { style: tmp.accountConnectedPrivacyOptionsContainer, children: null };
   const obj7 = { label: null, value: null, onValueChange: null };
@@ -732,13 +732,13 @@ function ConnectedUserAccountOptions(account) {
     }
     ConnectedAccountsActionCreatorsDefault.setVisibility(type, id, num);
   };
-  items = [closure_29(account(8088).FormSwitchRow, obj7), tmp18, tmp15, tmp12];
+  items = [closure_29(account(8089).FormSwitchRow, obj7), tmp18, tmp15, tmp12];
   obj6.children = items;
   return closure_30(closure_8, obj6);
 }
 get_ActivityIndicator = fn(17);
 ({ ActivityIndicator: closure_6, Pressable: metroImportDefault, View: closure_8 } = get_ActivityIndicator);
-let Constants = fn(6371);
+let Constants = fn(6372);
 ({
   MetadataFields: closure_17,
   OperatorTypes: closure_18,
@@ -758,7 +758,7 @@ Constants = fn(1071);
 } = Constants);
 const jsxProd = fn(21);
 ({ jsx: closure_29, jsxs: closure_30, Fragment: closure_31 } = jsxProd);
-const createStyles = fn(5043);
+const createStyles = fn(5044);
 let obj2 = {
   container: { padding: 12 },
   connectionsChecksGroups: { marginTop: 16, flexDirection: "column" },
@@ -1260,7 +1260,7 @@ class GuildRoleConnectionsConnectAccountsActionSheet {
                   prop = closure_1.role_connections_verification_url;
                 }
                 const resolved = Promise.resolve({ default: closure_1_40 });
-                const obj = closure_1(5257);
+                const obj = closure_1(5258);
                 const obj2 = { default: closure_1_40 };
                 const obj4 = {
                   role,

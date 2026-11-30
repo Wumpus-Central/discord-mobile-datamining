@@ -106,7 +106,7 @@ export default function GuildSettingsModalIntegrationCommandPermissions(guildId)
             if (1 === getEditedApplication) {
               dependencyMap = 0;
               closure_128_0 = tmp34;
-              const tmp21 = new tmp3(5793)(closure_128_0);
+              const tmp21 = new tmp3(5794)(closure_128_0);
               closure_129_6(tmp21);
             } else if (arg0 === 1) {
               c5 = 3;

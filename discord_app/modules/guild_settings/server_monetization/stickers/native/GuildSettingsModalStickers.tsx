@@ -17,7 +17,7 @@ get_ActivityIndicator = fn(17);
 const Constants = fn(1071);
 const BoostedGuildTiers = Constants.BoostedGuildTiers;
 const GuildFeatures = Constants.GuildFeatures;
-const MAX_STICKER_FILE_SIZE = fn(4871).MAX_STICKER_FILE_SIZE;
+const MAX_STICKER_FILE_SIZE = fn(4872).MAX_STICKER_FILE_SIZE;
 const jsxProd = fn(21);
 ({ jsx: closure_11, jsxs: closure_12 } = jsxProd);
 let obj = { tier: BoostedGuildTiers.NONE, title: null, numSlots: null };
@@ -47,7 +47,7 @@ obj6.IconComponent = fn(13994).BoostTier3Icon;
 GuildBoostingUtils = fn(10365);
 obj6.numSlots = GuildBoostingUtils.getIncrementalStickerCountForTier(BoostedGuildTiers.TIER_3);
 items[3] = obj6;
-const createStyles = fn(5043);
+const createStyles = fn(5044);
 let closure_14 = createStyles.createStyles((arg0) => {
   const obj = {
     container: { padding: nativeDefault.space.PX_16, paddingBottom: nativeDefault.space.PX_16 + arg0 },

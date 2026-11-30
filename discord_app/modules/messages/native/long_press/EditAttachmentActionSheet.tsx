@@ -16,7 +16,7 @@ import noop from "../../../../../_runtime/metro/00019__.js";
 import MessageStore from "../../../../stores/MessageStore.tsx";
 
 require = fn;
-let closure_7 = fn(5048).LEGACY_SPOILER_ATTACHMENT_PREFIX;
+let closure_7 = fn(5049).LEGACY_SPOILER_ATTACHMENT_PREFIX;
 const MessageAttachmentFlags = fn(1071).MessageAttachmentFlags;
 let maxLength = fn(11701).MAX_ATTACHMENT_DESCRIPTION_LENGTH;
 const jsxProd = fn(21);

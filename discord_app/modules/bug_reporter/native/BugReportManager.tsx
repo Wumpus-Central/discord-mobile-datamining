@@ -123,7 +123,7 @@ function showNotification(uri) {
                   };
                   return obj10;
                 }
-                obj2 = tmp2(1379);
+                obj2 = tmp2(1380);
               }
               closure_128_0 = tmp7;
               BUG_REPORTER = constants.BUG_REPORTER;
@@ -139,7 +139,7 @@ function showNotification(uri) {
                 inAppNotificationId: null,
               };
               const obj6 = tmp3(10630);
-              obj11.key = tmp2(1269).v4();
+              obj11.key = tmp2(1270).v4();
               obj11.image = closure_128_0;
               uri = undefined;
               if (closure_128_0 != null) {
@@ -149,8 +149,8 @@ function showNotification(uri) {
               obj11.onDismiss = function onDismiss() {
                 closure_1_1(dependencyMap[7]).clearNotification();
               };
-              const obj8 = tmp2(1269);
-              obj11.inAppNotificationId = tmp2(1269).v4();
+              const obj8 = tmp2(1270);
+              obj11.inAppNotificationId = tmp2(1270).v4();
               obj6.enqueueNotification(obj11);
               c3 = 3;
               return { value: "JSON", done: "JSON" };
@@ -178,7 +178,7 @@ function showNotification(uri) {
 get_ActivityIndicator = fn(17);
 const NativeModules = get_ActivityIndicator.NativeModules;
 const InAppNotificationTypes = fn(1071).InAppNotificationTypes;
-const NativePermissionStatus = fn(7872).NativePermissionStatus;
+const NativePermissionStatus = fn(7873).NativePermissionStatus;
 const nativeEventEmitter = new get_ActivityIndicator.NativeEventEmitter(NativeModules.ScreenshotHelper);
 class BugReportManager extends tmp4 {}
 const prototype = BugReportManager.prototype;

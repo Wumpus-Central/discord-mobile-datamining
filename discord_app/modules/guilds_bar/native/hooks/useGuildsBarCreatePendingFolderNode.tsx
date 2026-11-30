@@ -40,10 +40,10 @@ export default function useGuildsBarCreatePendingFolderNode() {
     obj3.folderName = intl.string(tmp2(1112).t["scsU+l"]);
     obj3.expanded = stateFromStores1;
     obj3.guildIds = arr2;
-    const folderNode = tmp2(6169).createFolderNode(obj3);
+    const folderNode = tmp2(6170).createFolderNode(obj3);
     for (const item10054 of arr2) {
       let children = folderNode.children;
-      let obj5 = stateFromStores(6169);
+      let obj5 = stateFromStores(6170);
       let arr = children.push(obj5.createGuildNode(item10054, folderNode.id));
       continue;
     }

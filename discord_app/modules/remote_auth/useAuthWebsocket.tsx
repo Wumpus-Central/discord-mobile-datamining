@@ -183,18 +183,18 @@ export function useAuthWebsocket(callback, arg1) {
                   } else {
                     let obj7 = { step: closure_2_0(17716).RemoteAuthStep.PENDING_LOGIN, ticket };
                     c7(obj7);
-                    const HTTP = closure_2_0(1285).HTTP;
+                    const HTTP = closure_2_0(1286).HTTP;
                     const request = { url: constants2.REMOTE_AUTH_LOGIN, body: null, oldFormErrors: true, rejectWithError: true };
                     let obj8 = { ticket };
                     request.body = obj8;
                     const postResult = HTTP.post(request);
                     HTTP.post(request).then((() => {
-                      closure_0 = closure_1_3(/* F143564 */ function() { ... });
-                      return /* F143565 */ function() { ... };
+                      closure_0 = closure_1_3(/* F143579 */ function() { ... });
+                      return /* F143580 */ function() { ... };
                     })()).catch(() => closure_1_11());
                     const nextPromise = HTTP.post(request).then((() => {
-                      closure_0 = closure_1_3(/* F143564 */ function() { ... });
-                      return /* F143565 */ function() { ... };
+                      closure_0 = closure_1_3(/* F143579 */ function() { ... });
+                      return /* F143580 */ function() { ... };
                     })());
                   }
                   c4 = 3;

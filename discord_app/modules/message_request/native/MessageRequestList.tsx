@@ -198,7 +198,7 @@ get_ActivityIndicator = fn(17);
 const AnalyticEvents = fn(1071).AnalyticEvents;
 const jsxProd = fn(21);
 ({ jsx: metroImportDefault, jsxs: closure_8 } = jsxProd);
-const createStyles = fn(5043);
+const createStyles = fn(5044);
 let obj2 = {
   sectionContainer: {
     backgroundColor: nativeDefault.colors.BACKGROUND_BASE_LOW,
@@ -258,7 +258,7 @@ export default function MessageRequestList(goToMessageRequestPreview) {
   goToMessageRequestPreview = goToMessageRequestPreview.goToMessageRequestPreview;
   let data;
   const tmp = closure_9();
-  const bottom = data(1629)().bottom;
+  const bottom = data(1630)().bottom;
   data = data(19249)();
   dependencyMap = goToMessageRequestPreview(19251).useListHasSingleMessageRequest();
   let obj = goToMessageRequestPreview(19251);
@@ -320,10 +320,10 @@ export default function MessageRequestList(goToMessageRequestPreview) {
     const intl = tmp4(1112).intl;
     const obj9 = { pendingRequestNumber: data.length };
     obj8.children = intl.format(tmp4(1112).t.evH4Yb, obj9);
-    obj7.children = closure_7(tmp4(5634).Text, obj8);
+    obj7.children = closure_7(tmp4(5635).Text, obj8);
     obj4.ListHeaderComponent = closure_7(closure_5, obj7);
-    tmp9Result = closure_7(tmp4(7482).FlashList, obj4);
-    tmp4Result = tmp4(1379);
+    tmp9Result = closure_7(tmp4(7483).FlashList, obj4);
+    tmp4Result = tmp4(1380);
   }
   return tmp9Result;
 }

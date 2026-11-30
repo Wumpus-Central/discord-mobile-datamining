@@ -1,6 +1,6 @@
 // discord_app/modules/conjure/tips/native/ConjureIdeasIntroTip.tsx
 import util from "../../../../intl/index.native.tsx";
-import _modDef4245 from "../../intl/ConjureUntranslated.messages.js";
+import _modDef4246 from "../../intl/ConjureUntranslated.messages.js";
 import components_Button_Button from "../../../../design/components/Button/native/Button.native.tsx";
 import LightbulbIcon from "../../../../design/components/Icon/native/redesign/generated/LightbulbIcon.tsx";
 import ConjureTipCallout from "ConjureTipCallout.tsx";
@@ -19,16 +19,16 @@ obj.render = function render(arg0, context) {
   const obj = { icon: LightbulbIcon.LightbulbIcon, onDismiss: dismiss, children: null };
   const obj2 = { children: null };
   const intl = util.intl;
-  obj2.children = intl.string(_modDef4245.OJlbhX);
+  obj2.children = intl.string(_modDef4246.OJlbhX);
   items = [React3(ConjureTipCallout.ConjureTipTitle, obj2), ,];
   const obj3 = { children: null };
   const intl2 = util.intl;
-  obj3.children = intl2.string(_modDef4245["3vJBni"]);
+  obj3.children = intl2.string(_modDef4246["3vJBni"]);
   items[1] = React3(ConjureTipCallout.ConjureTipBody, obj3);
   const obj4 = { children: null };
   const obj5 = { variant: "primary", size: "sm", text: null, disabled: null, onPress: null };
   const intl3 = util.intl;
-  obj5.text = intl3.string(_modDef4245["U/bLzU"]);
+  obj5.text = intl3.string(_modDef4246["U/bLzU"]);
   obj5.disabled = null == onAskForIdeas;
   obj5.onPress = function onPress() {
     if (dismiss != null) {

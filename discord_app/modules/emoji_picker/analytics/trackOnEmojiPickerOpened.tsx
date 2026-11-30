@@ -142,8 +142,8 @@ function trackOnEmojiPickerOpened(current) {
   };
 }
 const AnalyticEvents = fn(1071).AnalyticEvents;
-const EmojiIntention = fn(1390).EmojiIntention;
-const ExpressionPickerViewType = fn(1227).ExpressionPickerViewType;
+const EmojiIntention = fn(1391).EmojiIntention;
+const ExpressionPickerViewType = fn(1228).ExpressionPickerViewType;
 const size = fn(2);
 const result = size.fileFinishedImporting("modules/emoji_picker/analytics/trackOnEmojiPickerOpened.tsx");
 

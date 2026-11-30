@@ -26,7 +26,7 @@ let obj = {
     }
     return combined;
   },
-  usePredicate: fn(4868).DeveloperMode.useSetting,
+  usePredicate: fn(4869).DeveloperMode.useSetting,
 };
 const size = fn(2);
 const result = size.fileFinishedImporting("modules/user_settings/defs/native/AppVersionSetting.tsx");
@@ -51,5 +51,5 @@ export default SettingBuilders.createStatic({
     }
     return combined;
   },
-  usePredicate: fn(4868).DeveloperMode.useSetting,
+  usePredicate: fn(4869).DeveloperMode.useSetting,
 });

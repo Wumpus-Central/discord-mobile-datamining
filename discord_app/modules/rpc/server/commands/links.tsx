@@ -162,7 +162,7 @@ let closure_12 = async function _openExternalLink(arg0, arg1) {
                   return false;
                 },
                 onConfirm() {
-                  closure_1(5718)(href);
+                  closure_1(5719)(href);
                   const str = new URL(href);
                   let tmp5 = "client.vibeyard.tools" === str.hostname;
                   if (tmp5) {
@@ -179,7 +179,7 @@ let closure_12 = async function _openExternalLink(arg0, arg1) {
                   if (application != null) {
                     id = application.id;
                   }
-                  const tmpResult = closure_1(1256);
+                  const tmpResult = closure_1(1257);
                   tmpResult.track(constants.RPC_OPEN_EXTERNAL_LINK_CALLED, {
                     application_id: id,
                     url: str.toString(),
@@ -205,7 +205,7 @@ let closure_12 = async function _openExternalLink(arg0, arg1) {
                   if (application != null) {
                     id = application.id;
                   }
-                  const obj = closure_1(1256);
+                  const obj = closure_1(1257);
                   obj.track(constants.RPC_OPEN_EXTERNAL_LINK_CALLED, {
                     application_id: id,
                     url: str.toString(),
@@ -238,7 +238,7 @@ let closure_12 = async function _openExternalLink(arg0, arg1) {
     }
   })();
 };
-let Constants = fn(5797);
+let Constants = fn(5798);
 ({ RPC_AUTHENTICATED_SCOPE, RPC_SCOPE_CONFIG, RPC_EMBEDDED_APP_SCOPE } = Constants);
 Constants = fn(1071);
 ({
@@ -247,7 +247,7 @@ Constants = fn(1071);
   UserSettingsSections: metroImportDefault,
   AnalyticEvents: closure_8,
 } = Constants);
-Constants = fn(2145);
+Constants = fn(2146);
 const items = [,];
 ({ AM_HARMONY_PRD_APPLICATION_ID: arr[0], AM_HARMONY_STG_APPLICATION_ID: arr[1] } = Constants);
 const set = new Set(items);
@@ -345,7 +345,7 @@ let obj6 = {
         const tmp10 = new RPCErrorDefault(obj4, "This application cannot access this API");
         throw tmp10;
       }
-      tmpResult = tmp(2151);
+      tmpResult = tmp(2152);
     }
     let obj2 = socket(10223);
   },

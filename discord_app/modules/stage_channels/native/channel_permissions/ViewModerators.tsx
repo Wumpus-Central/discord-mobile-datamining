@@ -1,6 +1,6 @@
 // discord_app/modules/stage_channels/native/channel_permissions/ViewModerators.tsx
 import AnalyticsUtilsDefault from "../../../../utils/AnalyticsUtils.tsx";
-import asyncRequireImpl from "../../../../../_runtime/02120_asyncRequireImpl.js";
+import asyncRequireImpl from "../../../../../_runtime/02121_asyncRequireImpl.js";
 import ActionSheetActionCreatorsDefault from "../../../action_sheet/native/ActionSheetActionCreators.tsx";
 import ChannelOverwritesItemDefault from "../../../channel_permissions/native/components/ChannelOverwritesItem.tsx";
 import asyncGeneratorStep from "../../../../../_runtime/00005_asyncGeneratorStep.js";
@@ -11,7 +11,7 @@ import GuildStore from "../../../../stores/GuildStore.tsx";
 
 require = fn;
 const AnalyticEvents = fn(1071).AnalyticEvents;
-const RowType = fn(7842).RowType;
+const RowType = fn(7843).RowType;
 const jsxProd = fn(21);
 ({ jsx: closure_10, jsxs: closure_11 } = jsxProd);
 const size = fn(2);
@@ -73,16 +73,16 @@ export default function ViewModerators(channel) {
               if (obj11.isEmptyOverwrite(id)) {
                 c1 = 2;
                 c2 = 1;
-                const obj8 = { value: v1(7847).clearPermissionOverwrite(tmp2.id, id.id), done: false };
+                const obj8 = { value: v1(7848).clearPermissionOverwrite(tmp2.id, id.id), done: false };
                 return obj8;
               } else {
                 items = [id];
                 c1 = 1;
                 c2 = 1;
-                const obj9 = { value: tmp2(8528).savePermissionUpdates(tmp2.id, items), done: false };
+                const obj9 = { value: tmp2(8529).savePermissionUpdates(tmp2.id, items), done: false };
                 return obj9;
               }
-              obj11 = tmp2(6809);
+              obj11 = tmp2(6810);
             }
           } else {
             if (1 === tmp5) {
@@ -102,9 +102,9 @@ export default function ViewModerators(channel) {
               const obj = { value, done: true };
               return obj;
             }
-            const result = tmp2(5724).memberOrRoleRemovedToast(closure_128_0.name);
-            const obj2 = tmp2(5724);
-            v1(5257).hideActionSheet();
+            const result = tmp2(5725).memberOrRoleRemovedToast(closure_128_0.name);
+            const obj2 = tmp2(5725);
+            v1(5258).hideActionSheet();
             c2 = 3;
             return { value: "JSON", done: "JSON" };
           }

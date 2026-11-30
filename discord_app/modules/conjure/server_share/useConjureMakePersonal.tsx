@@ -76,14 +76,14 @@ export default function useConjureMakePersonal(id) {
               const obj8 = id(11462);
               c3 = 2;
               c4 = 1;
-              const obj6 = { value: id(7667).makeConjureProjectPersonal(id.id), done: false };
+              const obj6 = { value: id(7668).makeConjureProjectPersonal(id.id), done: false };
               return obj6;
             }
           } else if (1 === tmp7) {
             dependencyMap = 0;
             const result1 = id(11462).cancelConjureMoveSettling(closure_129_0.id);
             const intl2 = id(1112).intl;
-            closure_129_2(intl2.string(tmp3(4245)["d+wTRF"]));
+            closure_129_2(intl2.string(tmp3(4246)["d+wTRF"]));
             closure_129_4(null);
             closure_129_1(false);
             c4 = 3;
@@ -107,7 +107,7 @@ export default function useConjureMakePersonal(id) {
             }
             closure_128_0 = true === prop;
             const intl = id(1112).intl;
-            let obj = tmp3(4245);
+            let obj = tmp3(4246);
             if (closure_128_0) {
               let TWYUzf = obj.tOu7uv;
             } else {

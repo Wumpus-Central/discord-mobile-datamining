@@ -23,7 +23,7 @@ let closure_6 = fn(8792).MOBILE_GAME_PROFILE_MAX_WIDTH;
 const jsx = fn(21).jsx;
 const PX_16 = nativeDefault.space.PX_16;
 const PX_12 = nativeDefault.space.PX_12;
-const createStyles = fn(5043);
+const createStyles = fn(5044);
 let obj = {
   container: { gap: nativeDefault.space.PX_8, marginHorizontal: -1 * nativeDefault.space.PX_16 },
   header: null,
@@ -223,7 +223,7 @@ export default function GameProfileSimilarGames(trackAction) {
         decelerationRate: "fast",
         snapToInterval: result + tmp5,
       };
-      obj3.children = jsx(trackAction(7482).FlashList, {
+      obj3.children = jsx(trackAction(7483).FlashList, {
         horizontal: true,
         renderScrollComponent: tmp2(14175),
         data: similarGames,

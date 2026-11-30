@@ -13,11 +13,11 @@ const result = size.fileFinishedImporting("modules/guild_onboarding_home/native/
 
 export default function OnboardingHomeResourcesSheet(guildId) {
   guildId = guildId.guildId;
-  importDefault = guildId(5607).useToken(nativeDefault.modules.mobile.TABLE_ROW_ICON_SIZE);
-  let obj = guildId(5607);
+  importDefault = guildId(5608).useToken(nativeDefault.modules.mobile.TABLE_ROW_ICON_SIZE);
+  let obj = guildId(5608);
   let obj2 = { children: null };
   const arr = useResourceChannelsDefault(guildId);
-  obj2.children = jsx(guildId(7548).ActionSheetRow.Group, {
+  obj2.children = jsx(guildId(7549).ActionSheetRow.Group, {
     hasIcons: true,
     children: useResourceChannelsDefault(guildId).map((label) => {
       const resourceChannelIconURL = height(dependencyMap[10]).getResourceChannelIconURL(label);
@@ -46,5 +46,5 @@ export default function OnboardingHomeResourcesSheet(guildId) {
       );
     }),
   });
-  return jsx(guildId(7546).ActionSheet, { children: null });
+  return jsx(guildId(7547).ActionSheet, { children: null });
 }

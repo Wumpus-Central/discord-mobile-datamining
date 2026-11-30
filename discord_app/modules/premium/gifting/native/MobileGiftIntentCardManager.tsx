@@ -10,7 +10,7 @@ import PremiumGiftingIntentStore from "../PremiumGiftingIntentStore.tsx";
 import GiftIntentReconcilingManager from "../shared/GiftIntentReconcilingManager.tsx";
 
 require = fn;
-const PremiumConstants = fn(1389);
+const PremiumConstants = fn(1390);
 ({ GiftIntentSecondaryAction: metroImportDefault, GiftIntentType: closure_8 } = PremiumConstants);
 class MobileGiftIntentCardManager extends tmp3 {}
 const prototype = MobileGiftIntentCardManager.prototype;
@@ -33,8 +33,8 @@ prototype["maybeSendCard"] = function maybeSendCard(id, found) {
             const userAffinity = self.getUserAffinity(found);
             const tmpResult = tmp(11154);
             const obj = {
-              name: tmp(1264).ImpressionNames.GIFT_INTENT_UNREAD_NOTIFICATION,
-              type: tmp(1264).ImpressionTypes.VIEW,
+              name: tmp(1265).ImpressionNames.GIFT_INTENT_UNREAD_NOTIFICATION,
+              type: tmp(1265).ImpressionTypes.VIEW,
               properties: null,
             };
             const obj2 = { gift_intent_type: constants2.FRIEND_ANNIVERSARY, dm_affinity: null, channel_id: null };
@@ -45,8 +45,8 @@ prototype["maybeSendCard"] = function maybeSendCard(id, found) {
             obj2.dm_affinity = dmProbability;
             obj2.channel_id = id;
             obj.properties = obj2;
-            tmp(6116).trackImpression(obj);
-            const tmpResult2 = tmp(6116);
+            tmp(6117).trackImpression(obj);
+            const tmpResult2 = tmp(6117);
           }
         } else {
           MessageStore.whenReady(id, () => {

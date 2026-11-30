@@ -3,8 +3,8 @@ import initialize from "../../../../../discord_common/js/packages/flux/index.tsx
 import nativeDefault from "../../../../../discord_common/js/packages/tokens/native.tsx";
 import util from "../../../../intl/index.native.tsx";
 import native from "../../../../design/void/native.tsx";
-import _mod1654 from "../../../../../_runtime/metro/01654__.js";
-import asyncRequireImpl from "../../../../../_runtime/02120_asyncRequireImpl.js";
+import _mod1655 from "../../../../../_runtime/metro/01655__.js";
+import asyncRequireImpl from "../../../../../_runtime/02121_asyncRequireImpl.js";
 import ActionSheetActionCreatorsDefault from "../../../action_sheet/native/ActionSheetActionCreators.tsx";
 import spring_spring from "../../../../design/animation/reanimated/spring/spring.tsx";
 import Pressables from "../../../../design/void/Pressables/native/Pressables.tsx";
@@ -12,7 +12,7 @@ import StageChannelModalActionCreators from "../../StageChannelModalActionCreato
 import StageChannelActionCreatorExtras from "../../StageChannelActionCreatorExtras.native.tsx";
 import StageChannelActionCreators from "../../StageChannelActionCreators.tsx";
 import Form from "../../../../design/void/Form/native/index.tsx";
-import _modDef8629 from "../../../../../_runtime/metro/08629__.js";
+import _modDef8630 from "../../../../../_runtime/metro/08630__.js";
 import CallsUtils from "../../../voice_calls/native/CallsUtils.tsx";
 import CallBarActionAll from "../../../video_calls/native/components/CallBarAction.tsx";
 import useStageChannelConnectAction from "../../useStageChannelConnectAction.tsx";
@@ -112,11 +112,11 @@ class StartStagePrompt {
   }
 }
 const View = fn(17).View;
-let closure_10 = fn(6800).REQUEST_TO_SPEAK_SHEET_KEY;
+let closure_10 = fn(6801).REQUEST_TO_SPEAK_SHEET_KEY;
 const NOOP = fn(1071).NOOP;
 const jsxProd = fn(21);
 ({ jsx: closure_12, jsxs: map1 } = jsxProd);
-const createStyles = fn(5043);
+const createStyles = fn(5044);
 let obj2 = {
   actionBarCTAContainer: { position: "relative" },
   imageStyle: { tintColor: nativeDefault.colors.WHITE },
@@ -243,10 +243,10 @@ export function RequestToSpeakListButton(channel) {
       analyticsLocations,
     });
   }
-  analyticsLocations = analyticsLocations(6379)().analyticsLocations;
-  const stageParticipantsCount = channel(6861).useStageParticipantsCount(
+  analyticsLocations = analyticsLocations(6380)().analyticsLocations;
+  const stageParticipantsCount = channel(6862).useStageParticipantsCount(
     channel.id,
-    channel(6855).StageChannelParticipantNamedIndex.REQUESTED_TO_SPEAK_ONLY,
+    channel(6856).StageChannelParticipantNamedIndex.REQUESTED_TO_SPEAK_ONLY,
   );
   if (stageParticipantsCount > 0) {
     const obj2 = {
@@ -371,7 +371,7 @@ export function ChatButton(channel) {
       obj4.imageStyle = obj5;
       const intl2 = tmp(1112).intl;
       obj4.accessibilityLabel = intl2.string(tmp(1112).t.ZXxLQg);
-      obj4.IconComponent = tmp(7137).ChatIcon;
+      obj4.IconComponent = tmp(7138).ChatIcon;
       obj4.source = isVoiceChannelLocked(10347);
       obj4.onPress = onPress;
       obj4.appearsDisabled = isVoiceChannelLocked;
@@ -398,7 +398,7 @@ export function ChatButton(channel) {
   obj6.imageStyle = { tintColor: isVoiceChannelLocked(575).unsafe_rawColors.WHITE };
   const intl = tmp(1112).intl;
   obj6.accessibilityLabel = intl.string(channel(1112).t.ZXxLQg);
-  obj6.IconComponent = channel(7137).ChatIcon;
+  obj6.IconComponent = channel(7138).ChatIcon;
   obj6.source = isVoiceChannelLocked(10347);
   obj6.onPress = onPress;
   obj6.appearsDisabled = isVoiceChannelLocked;
@@ -476,7 +476,7 @@ export function JoinStagePrompt(channel) {
     onPress: function handleJoinStage() {
       StageChannelModalActionCreators.connectAndOpen(channel);
     },
-    iconSource: _modDef8629,
+    iconSource: _modDef8630,
     iconStyle: null,
     iconContainerStyle: null,
     style: channel.style,
@@ -488,7 +488,7 @@ export function JoinStagePrompt(channel) {
   obj.title = intl.string(channel(1112).t["7vb2cc"]);
   const intl2 = channel(1112).intl;
   obj.subtitle = intl2.string(channel(1112).t.lyCW4E);
-  return closure_12(channel(8088).FormCTA, obj);
+  return closure_12(channel(8089).FormCTA, obj);
 }
 export function ContinueToStagePrompt(onContinue) {
   const tmp = closure_14();

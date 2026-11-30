@@ -24,7 +24,7 @@ let obj2 = {
   [GIFTING_BADGE]: fn(9230).PaymentFlowStep.CONFIRM,
 };
 ({ PLAN_SELECT, REWARD_SELECT, CUSTOMIZATION, SUCCESS, GIFTING_BADGE } = PremiumGiftScreens);
-const createStyles = fn(5043);
+const createStyles = fn(5044);
 let obj4 = { header: { backgroundColor: nativeDefault.colors.BACKGROUND_BASE_LOW, shadowColor: "transparent" } };
 let closure_9 = createStyles.createStyles(obj4);
 const size = fn(2);
@@ -179,7 +179,7 @@ export default function PremiumGiftModal(analyticsLocations) {
         currentProgress: currentProgress.currentProgress,
         onSendGift() {
           obj2 = { analyticsLocations: null };
-          items = [analyticsLocations(6380).GIFTING_BADGE_POST_PURCHASE];
+          items = [analyticsLocations(6381).GIFTING_BADGE_POST_PURCHASE];
           obj2.analyticsLocations = items;
           analyticsLocation(11115).openGiftModal(obj2);
         },

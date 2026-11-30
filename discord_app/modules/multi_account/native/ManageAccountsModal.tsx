@@ -59,12 +59,12 @@ function RemoveMultiAccountUserButton(user) {
             obj4.body = intl2.formatToPlainString(tmp2(1112).t.phEQmS, obj5);
             const intl3 = tmp2(1112).intl;
             obj4.confirmText = intl3.string(tmp2(1112).t.N86XcP);
-            obj4.confirmColor = tmp2(1186).ButtonColors.RED;
+            obj4.confirmColor = tmp2(1187).ButtonColors.RED;
             const intl4 = tmp2(1112).intl;
             obj4.cancelText = intl4.string(tmp2(1112).t["ETE/oC"]);
             v1 = 1;
             v3 = 1;
-            const obj7 = { value: v1(6047).confirm(obj4), done: false };
+            const obj7 = { value: v1(6048).confirm(obj4), done: false };
             return obj7;
           }
         } else if (arg0 === 1) {
@@ -98,7 +98,7 @@ function RemoveMultiAccountUserButton(user) {
     id = stateFromStores1.id;
   }
   if (id === user.id) {
-    return closure_18(tmp(1186).Spacer, { size: 21 });
+    return closure_18(tmp(1187).Spacer, { size: 21 });
   } else {
     const username = user.username;
     importDefault = username;
@@ -124,7 +124,7 @@ function RemoveMultiAccountUserButton(user) {
     };
     let obj4 = { color: nativeDefault.colors.ICON_FEEDBACK_CRITICAL };
     obj3.children = closure_18(tmp(16939).CircleMinusIcon, obj4);
-    return closure_18(tmp(6152).PressableOpacity, obj3);
+    return closure_18(tmp(6153).PressableOpacity, obj3);
   }
   let obj2 = user(504);
 }
@@ -142,8 +142,8 @@ function ManageAccounts(isEditing) {
     currentUserId: id.getId(),
   })).currentUserId;
   let obj2 = require("initialize");
-  const sharedValue = require("../../../../_runtime/metro/01654__.js").useSharedValue(0);
-  let obj3 = require("../../../../_runtime/metro/01654__.js");
+  const sharedValue = require("../../../../_runtime/metro/01655__.js").useSharedValue(0);
+  let obj3 = require("../../../../_runtime/metro/01655__.js");
   const items1 = [closure_23, require("timing/timing").withTiming, sharedValue, duration2];
   _require = undefined;
   importDefault = undefined;
@@ -161,7 +161,7 @@ function ManageAccounts(isEditing) {
   ManageAccountsModalTsx1.__closure = items2;
   ManageAccountsModalTsx1.__workletHash = 6360953709676;
   ManageAccountsModalTsx1.__initData = tmp6;
-  noop = require("../../../../_runtime/metro/01654__.js").useAnimatedStyle(ManageAccountsModalTsx1);
+  noop = require("../../../../_runtime/metro/01655__.js").useAnimatedStyle(ManageAccountsModalTsx1);
   component = require("usePrevious")(isEditing);
   const effect = noop.useEffect(() => {
     let tmp2 = null != closure_7;
@@ -262,7 +262,7 @@ function ManageAccounts(isEditing) {
     scrollEnabled: true,
     footer: null,
   };
-  let obj4 = require("../../../../_runtime/metro/01654__.js");
+  let obj4 = require("../../../../_runtime/metro/01655__.js");
   let obj7 = { component, transitionEnter: true, transitionLeave: true, transitionAppear: true, children: null };
   let tmp12Result = !isEditing;
   if (!isEditing) {
@@ -312,7 +312,7 @@ const jsxProd = fn(21);
 ({ jsx: closure_18, jsxs: closure_19 } = jsxProd);
 const NativeStackNavigator = fn(9048);
 let closure_20 = NativeStackNavigator.createNativeStackNavigator();
-const createStyles = fn(5043);
+const createStyles = fn(5044);
 let obj = {
   container: { backgroundColor: nativeDefault.colors.BACKGROUND_BASE_LOW, flex: 1, paddingTop: 16 },
   sortableListView: null,
@@ -402,10 +402,10 @@ export default noop.memo(function ManageAccountsModal(initialRouteName) {
       children() {
         return closure_1_18(isEditing(17703), {
           handleLogin(login, password, undelete) {
-            isEditing(6839).login({ login, password, undelete });
+            isEditing(6840).login({ login, password, undelete });
           },
           onReset() {
-            isEditing(6839).loginReset(true);
+            isEditing(6840).loginReset(true);
           },
         });
       },
@@ -416,7 +416,7 @@ export default noop.memo(function ManageAccountsModal(initialRouteName) {
         return { headerShown: false };
       },
       children() {
-        return closure_1_18(isEditing(7305), { isMultiAccount: true });
+        return closure_1_18(isEditing(7306), { isMultiAccount: true });
       },
     }),
     closure_18(closure_20.Screen, {

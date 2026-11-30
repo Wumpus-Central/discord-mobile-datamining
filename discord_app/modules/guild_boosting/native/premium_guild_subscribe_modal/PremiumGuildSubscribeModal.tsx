@@ -10,7 +10,7 @@ import noop from "../../../../../_runtime/metro/00019__.js";
 import ThemeStore from "../../../user_settings/ThemeStore.tsx";
 
 require = fn;
-let closure_6 = fn(6866).PremiumGuildSubscribeModalScenes;
+let closure_6 = fn(6867).PremiumGuildSubscribeModalScenes;
 const UserSettingsSections = fn(1071).UserSettingsSections;
 const jsx = fn(21).jsx;
 const size = fn(2);
@@ -38,7 +38,7 @@ export default function PremiumGuildSubscribeModal(arg0) {
           headerShown: false,
           render(arg0) {
             const merged = Object.assign(arg0);
-            return closure_1_8(guildBoostSlots(6867), {});
+            return closure_1_8(guildBoostSlots(6868), {});
           },
         };
         obj5[constants.GUILD_SELECT] = obj6;
@@ -62,16 +62,16 @@ export default function PremiumGuildSubscribeModal(arg0) {
             const intl2 = guildId(1112).intl;
             obj2.accessibilityHint = intl2.string(guildId(1112).t["+CbP2v"]);
             obj2.onPress = function onPress() {
-              const result = closure_1_0(7351).trackUserSettingsPaneViewed({
+              const result = closure_1_0(7352).trackUserSettingsPaneViewed({
                 destinationPane: constants.GUILD_BOOSTING,
               });
-              const obj = closure_1_0(7351);
+              const obj = closure_1_0(7352);
               const obj2 = { destinationPane: constants.GUILD_BOOSTING };
-              closure_1_0(6864).closeApplyBoostModal();
-              const obj3 = closure_1_0(6864);
-              closure_1_0(8109).openUserSettings({ screen: constants.GUILD_BOOSTING });
+              closure_1_0(6865).closeApplyBoostModal();
+              const obj3 = closure_1_0(6865);
+              closure_1_0(8110).openUserSettings({ screen: constants.GUILD_BOOSTING });
             };
-            return closure_1_8(guildId(7751).HeaderActionButton, obj2);
+            return closure_1_8(guildId(7752).HeaderActionButton, obj2);
           },
           headerTitle(children) {
             children = children.children;
@@ -81,10 +81,10 @@ export default function PremiumGuildSubscribeModal(arg0) {
             let tmpResult = null;
             if (children.length > 0) {
               const obj2 = { children };
-              tmpResult = closure_1_8(guildId(1186).LegacyText, obj2);
+              tmpResult = closure_1_8(guildId(1187).LegacyText, obj2);
             }
             obj.subtitle = tmpResult;
-            return closure_1_8(guildId(7191).NavigatorHeader, obj);
+            return closure_1_8(guildId(7192).NavigatorHeader, obj);
           },
           render(arg0) {
             const merged = Object.assign(arg0);

@@ -1,7 +1,7 @@
 // discord_app/modules/user_settings/defs/native/AccountSmsBackupSetting.tsx
 import initialize from "../../../../../discord_common/js/packages/flux/index.tsx";
 import util from "../../../../intl/index.native.tsx";
-import asyncRequireImpl from "../../../../../_runtime/02120_asyncRequireImpl.js";
+import asyncRequireImpl from "../../../../../_runtime/02121_asyncRequireImpl.js";
 import actions_AlertActionCreatorsDefault from "../../../../actions/native/AlertActionCreators.tsx";
 import ModalActionCreatorsDefault from "../../../../actions/ModalActionCreators.tsx";
 import PhoneActionCreators from "../../../phone/PhoneActionCreators.tsx";
@@ -12,7 +12,7 @@ import UserStore from "../../../../stores/UserStore.tsx";
 
 require = fn;
 const UserFlags = fn(1071).UserFlags;
-let closure_5 = fn(7399).PHONE_VERIFICATION_MODAL_KEY;
+let closure_5 = fn(7400).PHONE_VERIFICATION_MODAL_KEY;
 const apply = fn(12);
 let closure_6 = apply.debounce(function toggleSMS(user) {
   user = user.user;
@@ -46,8 +46,8 @@ let closure_6 = apply.debounce(function toggleSMS(user) {
     const obj5 = { reason: null };
     let obj = ModalActionCreatorsDefault;
     obj5.reason = PhoneActionCreators.ChangePhoneReason.USER_SETTINGS_UPDATE;
-    obj.pushLazy(asyncRequireImpl(7398, dependencyMap.paths), obj5, closure_5);
-    const tmp5 = asyncRequireImpl(7398, dependencyMap.paths);
+    obj.pushLazy(asyncRequireImpl(7399, dependencyMap.paths), obj5, closure_5);
+    const tmp5 = asyncRequireImpl(7399, dependencyMap.paths);
   }
 }, 200);
 const SettingBuilders = fn(11972);

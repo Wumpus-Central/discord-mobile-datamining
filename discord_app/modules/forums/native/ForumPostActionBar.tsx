@@ -14,7 +14,7 @@ const View = fn(17).View;
 const AnalyticsSections = fn(1071).AnalyticsSections;
 const jsxProd = fn(21);
 ({ jsx: closure_8, jsxs: closure_9 } = jsxProd);
-const createStyles = fn(5043);
+const createStyles = fn(5044);
 let obj2 = {
   actionBarContainer: {
     overflow: "hidden",
@@ -127,8 +127,8 @@ export default function ForumPostActionBar(channel) {
         const result = messages_MessagesUtils.handleCopyLinkForumPost(guildId, channel.id, obj2);
       }
     };
-    obj10.children = closure_8(tmp2(5739).LinkIcon, { size: "xs" });
-    items6[1] = closure_8(tmp2(6152).PressableOpacity, obj10);
+    obj10.children = closure_8(tmp2(5740).LinkIcon, { size: "xs" });
+    items6[1] = closure_8(tmp2(6153).PressableOpacity, obj10);
     const obj11 = { accessible: true, accessibilityLabel: null, style: null, onPress: null, children: null };
     const intl5 = tmp2(1112).intl;
     obj11.accessibilityLabel = intl5.string(tmp2(1112).t.nFP4oa);
@@ -143,7 +143,7 @@ export default function ForumPostActionBar(channel) {
       obj.jumpToMessage(obj2);
     };
     obj11.children = closure_8(tmp2(11913).ArrowLargeUpIcon, { size: "xs" });
-    items6[2] = closure_8(tmp2(6152).PressableOpacity, obj11);
+    items6[2] = closure_8(tmp2(6153).PressableOpacity, obj11);
     obj9.children = items6;
     items4[1] = closure_9(View, obj9);
     obj6.children = items4;
@@ -161,8 +161,8 @@ export default function ForumPostActionBar(channel) {
       obj12.style = tmp.actionButton;
       obj12.onPress = items8;
       intl = closure_8;
-      items8 = [closure_8(tmp2(7186).CheckmarkLargeIcon, { size: "xs", color: "text-brand" })];
-      Text = tmp2(5634).Text;
+      items8 = [closure_8(tmp2(7187).CheckmarkLargeIcon, { size: "xs", color: "text-brand" })];
+      Text = tmp2(5635).Text;
       const obj13 = { style: tmp.buttonText, variant: "body-sm/semibold", color: "text-brand", children: null };
       const intl3 = tmp2(1112).intl;
       obj13.children = intl3.string(tmp2(1112).t["OtF+lC"]);
@@ -174,7 +174,7 @@ export default function ForumPostActionBar(channel) {
       obj12.accessibilityLabel = Text(t["DjZ+6E"]);
       obj12.style = tmp.actionButton;
       obj12.onPress = items8;
-      const items9 = [closure_8(tmp2(8598).BellIcon, { size: "xs" })];
+      const items9 = [closure_8(tmp2(8599).BellIcon, { size: "xs" })];
       const obj14 = {
         style: tmp.buttonText,
         variant: "body-sm/semibold",
@@ -183,11 +183,11 @@ export default function ForumPostActionBar(channel) {
       };
       const intl2 = tmp2(1112).intl;
       obj14.children = intl2.string(tmp2(1112).t["0rQinA"]);
-      items9[1] = closure_8(tmp2(5634).Text, obj14);
+      items9[1] = closure_8(tmp2(5635).Text, obj14);
       obj12.children = items9;
       tmp13 = obj12;
     }
-    closure_9(tmp2(6152).PressableOpacity, tmp13);
+    closure_9(tmp2(6153).PressableOpacity, tmp13);
   }
   const obj5 = channel(9014);
 }

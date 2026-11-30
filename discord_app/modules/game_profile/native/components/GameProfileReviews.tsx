@@ -16,7 +16,7 @@ function SteamReviewRow(url) {
   const ratingCount = url.ratingCount;
   ({ title, rating, isRecentRating } = url);
   const tmp = closure_8();
-  const tmp4Result = trackAction(8753)(trackAction(5722).openURL);
+  const tmp4Result = trackAction(8753)(trackAction(5723).openURL);
   dependencyMap = tmp4Result;
   const tmp4 = trackAction(8753);
   const result = url(14180).calculateSteamReviewScoreDescription(rating, ratingCount, isRecentRating);
@@ -40,7 +40,7 @@ function SteamReviewRow(url) {
   const obj2 = url(14181);
   const items1 = [
     closure_6(url(8770).SteamNeutralIcon, { size: "sm", color: trackAction(575).colors.ICON_STRONG }),
-    closure_6(url(5634).Text, { variant: "heading-xs/medium", color: "mobile-text-heading-primary", children: title }),
+    closure_6(url(5635).Text, { variant: "heading-xs/medium", color: "mobile-text-heading-primary", children: title }),
   ];
   obj4.children = items1;
   const items2 = [closure_7(closure_4, obj4)];
@@ -54,21 +54,21 @@ function SteamReviewRow(url) {
   };
   const items3 = [tmp.ratingDescription];
   let linkText;
-  if (noop.useContext(url(5057).AccessibilityPreferencesContext).alwaysShowLinkDecorations) {
+  if (noop.useContext(url(5058).AccessibilityPreferencesContext).alwaysShowLinkDecorations) {
     linkText = tmp.linkText;
   }
   items3[1] = linkText;
   obj7.style = items3;
   const obj5 = { size: "sm", color: trackAction(575).colors.ICON_STRONG };
   obj7.children = url(14181).getSteamReviewScoreDescriptionIntl(result);
-  const items4 = [closure_6(url(5634).Text, obj7)];
-  let tmp11Result = null != ratingCount && result !== tmp2(2162).SteamReviewScoreDescription.NO_USER_REVIEWS;
+  const items4 = [closure_6(url(5635).Text, obj7)];
+  let tmp11Result = null != ratingCount && result !== tmp2(2163).SteamReviewScoreDescription.NO_USER_REVIEWS;
   if (tmp11Result) {
     const obj8 = { variant: "body-sm/medium", color: "text-subtle", children: null };
     const intl2 = tmp2(1112).intl;
     const obj9 = { rating_count: ratingCount.toLocaleString() };
     obj8.children = intl2.format(tmp2(1112).t.sgIoin, obj9).toString();
-    tmp11Result = closure_6(tmp2(5634).Text, obj8);
+    tmp11Result = closure_6(tmp2(5635).Text, obj8);
     const str = intl2.format(tmp2(1112).t.sgIoin, obj9);
   }
   items4[1] = tmp11Result;
@@ -88,7 +88,7 @@ function OpenCriticReview(url) {
     opencritic = reviews.opencritic;
   }
   if (opencritic == null) {
-    opencritic = { topCriticRating: "from", topCriticRatingCount: "match", tier: "AnalyticEvents" };
+    opencritic = { topCriticRating: "height", topCriticRatingCount: "code", tier: "done" };
   }
   ({ tier, topCriticRating } = opencritic);
   if (topCriticRating == null) {
@@ -98,7 +98,7 @@ function OpenCriticReview(url) {
   if (num == null) {
     num = -1;
   }
-  const tmp4Result = trackAction(8753)(trackAction(5722).openURL);
+  const tmp4Result = trackAction(8753)(trackAction(5723).openURL);
   dependencyMap = tmp4Result;
   items = [tmp4Result, url, trackAction];
   let str = "";
@@ -124,7 +124,7 @@ function OpenCriticReview(url) {
   const obj3 = { variant: "heading-xs/medium", color: "mobile-text-heading-primary", children: null };
   const intl2 = url(1112).intl;
   obj3.children = intl2.string(url(1112).t["UxvER+"]);
-  const items1 = [closure_6(url(5634).Text, obj3)];
+  const items1 = [closure_6(url(5635).Text, obj3)];
   const obj5 = { style: tmp.opencriticRightContainer, children: null };
   let tmp12Result = null;
   if (null != tier) {
@@ -136,7 +136,7 @@ function OpenCriticReview(url) {
     };
     const obj7 = { source: null, style: null, accessible: true, accessibilityLabel: null };
     const obj8 = { uri: null };
-    const tmp2Result = tmp2(5730);
+    const tmp2Result = tmp2(5731);
     obj8.uri = tmp11(14183).getOpenCriticTierImage(tier);
     obj7.source = obj8;
     obj7.style = tmp.opencriticTopCriticImage;
@@ -165,7 +165,7 @@ function OpenCriticReview(url) {
         const obj13 = { variant: "body-xs/semibold", color: "text-overlay-light", children: null };
         const _Math = Math;
         obj13.children = Math.floor(topCriticRating);
-        obj12.children = closure_6(tmp11(5634).Text, obj13);
+        obj12.children = closure_6(tmp11(5635).Text, obj13);
         items4[1] = closure_6(closure_4, obj12);
         obj9.children = items4;
         tmp9Result = closure_7(closure_4, obj9);
@@ -179,13 +179,13 @@ function OpenCriticReview(url) {
       const obj14 = {
         variant: "body-xs/medium",
         color: tmp11(14181).getSteamReviewScoreDescriptionColor(
-          tmp11(2162).SteamReviewScoreDescription.NO_USER_REVIEWS,
+          tmp11(2163).SteamReviewScoreDescription.NO_USER_REVIEWS,
         ),
         children: null,
       };
       const intl4 = tmp11(1112).intl;
       obj14.children = intl4.string(tmp11(1112).t["0xYzpO"]);
-      tmp12Result2 = closure_6(tmp11(5634).Text, obj14);
+      tmp12Result2 = closure_6(tmp11(5635).Text, obj14);
       const tmp11Result2 = tmp11(14181);
     }
   } else {
@@ -257,7 +257,7 @@ get_ActivityIndicator = fn(17);
 ({ View: closure_4, Pressable: hasOwnProperty } = get_ActivityIndicator);
 const jsxProd = fn(21);
 ({ jsx: closure_6, jsxs: metroImportDefault } = jsxProd);
-const createStyles = fn(5043);
+const createStyles = fn(5044);
 let obj2 = {
   container: { gap: nativeDefault.space.PX_8 },
   headerText: null,
@@ -348,7 +348,7 @@ obj2.opencriticTopCriticRatingContainer = {
 };
 obj2.linkText = { textDecorationLine: "underline" };
 let closure_8 = createStyles.createStyles(obj2);
-let obj11 = { appStore: fn(7929).AppleNeutralIcon, googlePlay: fn(14178).GooglePlayNeutralIcon };
+let obj11 = { appStore: fn(7930).AppleNeutralIcon, googlePlay: fn(14178).GooglePlayNeutralIcon };
 size = fn(2);
 let result = size.fileFinishedImporting("modules/game_profile/native/components/GameProfileReviews.tsx");
 

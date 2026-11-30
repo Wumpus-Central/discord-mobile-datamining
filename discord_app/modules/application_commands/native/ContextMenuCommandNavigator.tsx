@@ -11,7 +11,7 @@ const jsxProd = fn(21);
 ({ jsx: closure_4, jsxs: hasOwnProperty } = jsxProd);
 const NativeStackNavigator = fn(9048);
 const Screen = NativeStackNavigator.createNativeStackNavigator();
-const createStyles = fn(5043);
+const createStyles = fn(5044);
 let obj3 = { content: { backgroundColor: nativeDefault.colors.MOBILE_ACTIONSHEET_BACKGROUND } };
 let closure_7 = createStyles.createStyles(obj3);
 const size = fn(2);
@@ -19,7 +19,7 @@ const result = size.fileFinishedImporting("modules/application_commands/native/C
 
 export default function ContextMenuCommandNavigator() {
   _require = closure_7();
-  const layoutEffect = noop.useLayoutEffect(() => closure_0(8250).trackAppUIViewed(), []);
+  const layoutEffect = noop.useLayoutEffect(() => closure_0(8251).trackAppUIViewed(), []);
   importDefault = require("Navigator").useAccessibilityNativeStackOptions();
   let obj2 = { children: null };
   let obj3 = {

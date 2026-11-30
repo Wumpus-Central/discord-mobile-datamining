@@ -41,7 +41,7 @@ function CommunityPill(guildVisibility) {
     let tmp10 = closure_9;
   } else {
     const obj3 = { style: tmp.communityPillIcon, source: ExperimentalWebIcon(8741), disableColor: true };
-    tmp7Result = closure_9(tmp2(1186).Icon, obj3);
+    tmp7Result = closure_9(tmp2(1187).Icon, obj3);
     tmp10 = closure_9;
   }
   items = [tmp7Result];
@@ -57,7 +57,7 @@ const View = fn(17).View;
 const GuildFeatures = fn(1071).GuildFeatures;
 const jsxProd = fn(21);
 ({ jsx: closure_9, jsxs: closure_10 } = jsxProd);
-const createStyles = fn(5043);
+const createStyles = fn(5044);
 let obj2 = {
   content: { padding: 16 },
   avatar: { borderRadius: 14.117647058823529, height: 60, width: 60 },
@@ -98,7 +98,7 @@ obj2.communityPill = {
   borderRadius: nativeDefault.radii.round,
 };
 obj2.communityPillIcon = { width: 16, height: 16, marginRight: 6 };
-const PlatformUtils = fn(1359);
+const PlatformUtils = fn(1360);
 let num;
 if (PlatformUtils.isAndroid()) {
   num = 14;

@@ -1,14 +1,14 @@
 // discord_app/modules/premium/powerups/native/BoostProgressBarCoachmark.tsx
 import util from "../../../../intl/index.native.tsx";
-import _modDef2879 from "../GuildPowerups.messages.js";
+import _modDef2880 from "../GuildPowerups.messages.js";
 import GuildSettingsActionCreatorsDefault from "../../../guild_settings/GuildSettingsActionCreators.tsx";
 import noop from "../../../../../_runtime/metro/00019__.js";
 
 require = fn;
 const View = fn(17).View;
-const ContentDismissActionType = fn(4889).ContentDismissActionType;
+const ContentDismissActionType = fn(4890).ContentDismissActionType;
 const jsx = fn(21).jsx;
-const createStyles = fn(5043);
+const createStyles = fn(5044);
 let closure_7 = createStyles.createStyles({ riveContainer: { width: 120, height: 80, alignSelf: "center" } });
 const size = fn(2);
 const result = size.fileFinishedImporting("modules/premium/powerups/native/BoostProgressBarCoachmark.tsx");
@@ -43,9 +43,9 @@ export default function BoostProgressBarCoachmark(guild) {
       onButtonPress: null,
     };
     const intl = util.intl;
-    obj.title = intl.string(_modDef2879.uwV2dH);
+    obj.title = intl.string(_modDef2880.uwV2dH);
     const intl2 = util.intl;
-    obj.description = intl2.string(_modDef2879.MIwlcR);
+    obj.description = intl2.string(_modDef2880.MIwlcR);
     obj.onDismiss = onDismiss;
     obj.renderImgComponent = function renderImgComponent() {
       return (

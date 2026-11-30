@@ -53,17 +53,17 @@ function FamilyCenterActivitySectionHeader(displayType) {
 }
 get_ActivityIndicator = fn(17);
 ({ ActivityIndicator: hasOwnProperty, View: closure_6 } = get_ActivityIndicator);
-const FamilyCenterConstants = fn(8214);
+const FamilyCenterConstants = fn(8215);
 ({ FAMILY_CENTER_ITEMS_SHOWN_INCREMENTS: metroImportDefault, TeenActionDisplayType: closure_8 } =
   FamilyCenterConstants);
 const jsxProd = fn(21);
 ({ jsx: closure_9, jsxs: closure_10 } = jsxProd);
-let createStyles = fn(5043);
+let createStyles = fn(5044);
 let obj2 = { header: { marginBottom: nativeDefault.space.PX_4 }, description: null };
 let obj3 = { marginBottom: nativeDefault.space.PX_4 };
 obj2.description = { marginBottom: nativeDefault.space.PX_8 };
 let closure_11 = createStyles.createStyles(obj2);
-createStyles = fn(5043);
+createStyles = fn(5044);
 let obj6 = {
   container: { display: "flex" },
   loadMoreContainer: {
@@ -101,7 +101,7 @@ export default function FamilyCenterActivitySection(displayType) {
   const actionTotalsForDisplayType = displayType(16409).useActionTotalsForDisplayType(displayType);
   const callback = noop.useCallback(() => {
     const intl = displayType(1112).intl;
-    displayType(5724).presentFailedToast(intl.string(loadMore(2847).Wu8BK2));
+    displayType(5725).presentFailedToast(intl.string(loadMore(2848).Wu8BK2));
   }, []);
   const obj2 = displayType(16409);
   const familyCenterActions = displayType(12600).useFamilyCenterActions({ onError: callback });
@@ -117,7 +117,7 @@ export default function FamilyCenterActivitySection(displayType) {
     const obj4 = { pageSize: null };
     const _Math = Math;
     obj4.pageSize = Math.min(actionTotalsForDisplayType - substr.length, closure_7);
-    const formatToPlainStringResult = intl.formatToPlainString(loadMore(2847)["7dMmJY"], obj4);
+    const formatToPlainStringResult = intl.formatToPlainString(loadMore(2848)["7dMmJY"], obj4);
     const obj5 = { style: loadMoreButton.container, children: null };
     const obj6 = { displayType };
     const items1 = [
@@ -151,8 +151,8 @@ export default function FamilyCenterActivitySection(displayType) {
           color: "text-overlay-light",
           children: formatToPlainStringResult,
         };
-        obj10.children = closure_9(tmp(5634).Text, obj11);
-        tmp18Result = closure_9(tmp(6152).PressableOpacity, obj10);
+        obj10.children = closure_9(tmp(5635).Text, obj11);
+        tmp18Result = closure_9(tmp(6153).PressableOpacity, obj10);
       }
       obj7.children = tmp18Result;
       closure_9(closure_6, obj7);

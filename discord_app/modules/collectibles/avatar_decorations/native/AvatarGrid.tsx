@@ -37,12 +37,12 @@ function GridAvatar(user) {
     obj5 = { user, guildId };
     const merged1 = Object.assign(obj3);
   }
-  return closure_5(user(1186).Avatar, obj5);
+  return closure_5(user(1187).Avatar, obj5);
 }
 const View = fn(17).View;
 const jsxProd = fn(21);
 ({ jsx: hasOwnProperty, jsxs: closure_6 } = jsxProd);
-const createStyles = fn(5043);
+const createStyles = fn(5044);
 let obj2 = {
   avatarRow: { flexDirection: "row", alignItems: "center", justifyContent: "space-around" },
   avatarStatusStyle: { backgroundColor: nativeDefault.colors.BACKGROUND_SURFACE_HIGH },

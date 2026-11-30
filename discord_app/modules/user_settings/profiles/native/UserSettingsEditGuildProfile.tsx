@@ -12,7 +12,7 @@ get_ActivityIndicator = fn(17);
 ({ View: closure_4, StyleSheet } = get_ActivityIndicator);
 const jsxProd = fn(21);
 ({ jsx: metroImportDefault, Fragment: closure_8, jsxs: closure_9 } = jsxProd);
-const createStyles = fn(5043);
+const createStyles = fn(5044);
 let obj2 = {
   guildSelector: {
     backgroundColor: nativeDefault.colors.BACKGROUND_SURFACE_HIGH,
@@ -41,7 +41,7 @@ export default function UserSettingsEditGuildProfile(arg0) {
     GuildIdentityActionCreators.setCurrentGuild(guild.id);
   }
   let tmp = closure_10();
-  const tmp4 = guild(6379);
+  const tmp4 = guild(6380);
   items = [UserStore];
   stateFromStores = stateFromStores(504).useStateFromStores(items, () => currentUser.getCurrentUser());
   const tmp7 = guild(16071)();
@@ -66,8 +66,8 @@ export default function UserSettingsEditGuildProfile(arg0) {
     if (null != guild) {
       let obj3 = { style: tmp.guildSelector, children: null };
       const obj4 = { icon: null, label: null, arrow: true, onPress: null };
-      const obj5 = { guild, size: tmp5(7052).GuildIconSizes.XSMALL };
-      obj4.icon = closure_7(tmp2(7052), obj5);
+      const obj5 = { guild, size: tmp5(7053).GuildIconSizes.XSMALL };
+      obj4.icon = closure_7(tmp2(7053), obj5);
       obj4.label = guild.name;
       obj4.onPress = function onPress() {
         maybeShowUnsavedChangesAlertDefault({
@@ -92,9 +92,9 @@ export default function UserSettingsEditGuildProfile(arg0) {
           onSave,
         });
       };
-      obj3.children = closure_7(tmp5(6144).TableRow, obj4);
-      const tmp2Result = tmp2(7052);
-      const obj6 = { value: tmp4(guild(6380).USER_SETTINGS_GUILD_PROFILE).analyticsLocations, children: null };
+      obj3.children = closure_7(tmp5(6145).TableRow, obj4);
+      const tmp2Result = tmp2(7053);
+      const obj6 = { value: tmp4(guild(6381).USER_SETTINGS_GUILD_PROFILE).analyticsLocations, children: null };
       if (showGuildSelector) {
         showGuildSelector = tmp14;
       }
@@ -104,7 +104,7 @@ export default function UserSettingsEditGuildProfile(arg0) {
       tmp14 = closure_7(hasUnsavedChanges, obj3);
       items3[1] = closure_7(tmp2(16186), obj7, "" + stateFromStores.id + "-" + guild.id);
       obj6.children = items3;
-      return closure_9(tmp5(6379).AnalyticsLocationProvider, obj6);
+      return closure_9(tmp5(6380).AnalyticsLocationProvider, obj6);
     }
   }
   const obj8 = { children: null };

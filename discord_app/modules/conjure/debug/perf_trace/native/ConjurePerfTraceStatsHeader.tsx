@@ -8,7 +8,7 @@ require = fn;
 const View = fn(17).View;
 const jsxProd = fn(21);
 ({ jsx: c3, jsxs: closure_4 } = jsxProd);
-let createStyles = fn(5043);
+let createStyles = fn(5044);
 let obj2 = {
   op: { backgroundColor: nativeDefault.colors.BACKGROUND_BRAND },
   model: null,
@@ -37,7 +37,7 @@ obj2.platform = { backgroundColor: nativeDefault.colors.ICON_MUTED };
 const obj10 = { backgroundColor: nativeDefault.colors.ICON_MUTED };
 obj2.other = { backgroundColor: nativeDefault.colors.ICON_SUBTLE };
 const styles = createStyles.createStyles(obj2);
-createStyles = fn(5043);
+createStyles = fn(5044);
 const obj13 = { header: null, bar: null, legend: null, legendItem: null, swatch: null };
 const obj11 = { backgroundColor: nativeDefault.colors.ICON_SUBTLE };
 obj13.header = { gap: nativeDefault.space.PX_4 };
@@ -103,7 +103,7 @@ export default function ConjurePerfTraceStatsHeader(stats) {
   });
   items = [closure_3(dependencyMap, obj3), ,];
   const obj4 = { style: tmp4.legend, children: null };
-  const PERF_CATEGORIES = stats(7717).PERF_CATEGORIES;
+  const PERF_CATEGORIES = stats(7718).PERF_CATEGORIES;
   obj4.children = PERF_CATEGORIES.map((item) => {
     const perfCategoryTotalResult = ConjurePerfTraceFormat.perfCategoryTotal(stats, item);
     const obj2 = { style: closure_1.legendItem, children: null };
@@ -129,7 +129,7 @@ export default function ConjurePerfTraceStatsHeader(stats) {
   let tmp7Result = null;
   if (null != perfModelSummaryResult) {
     let obj5 = { variant: "body-sm/normal", color: "text-default", children: perfModelSummaryResult };
-    tmp7Result = closure_3(stats(5634).Text, obj5);
+    tmp7Result = closure_3(stats(5635).Text, obj5);
   }
   items[2] = tmp7Result;
   obj2.children = items;

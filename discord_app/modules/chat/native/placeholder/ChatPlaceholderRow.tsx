@@ -6,8 +6,8 @@ import noop from "../../../../../_runtime/metro/00019__.js";
 const View = fn(17).View;
 const jsxProd = fn(21);
 ({ jsx: c3, jsxs: closure_4 } = jsxProd);
-const tmp3 = fn(1186).AVATAR_SIZE_MAP[fn(undefined, 1186).AvatarSizes.NORMAL];
-const createStyles = fn(5043);
+const tmp3 = fn(1187).AVATAR_SIZE_MAP[fn(undefined, 1187).AvatarSizes.NORMAL];
+const createStyles = fn(5044);
 let obj = {
   row: {
     paddingLeft: nativeDefault.space.PX_12,

@@ -8,7 +8,7 @@ import noop from "../../../../../_runtime/metro/00019__.js";
 const require = globalThis.__r;
 
 require = fn;
-const ContentDismissActionType = fn(4889).ContentDismissActionType;
+const ContentDismissActionType = fn(4890).ContentDismissActionType;
 const size = fn(2);
 const result = size.fileFinishedImporting(
   "modules/connections/console_coachmark/native/useConsoleConnectionCoachmark.tsx",
@@ -22,11 +22,11 @@ export function useConsoleConnectionCoachmark(disabled) {
   require("useSelectedDismissibleContent");
   if (isConsoleConnectionCoachmarkEligible) {
     if (!disabled.disabled) {
-      items = [tmp(4876).DismissibleContent.CONSOLE_CONNECTION_COACHMARK];
+      items = [tmp(4877).DismissibleContent.CONSOLE_CONNECTION_COACHMARK];
     }
     const tmp7 = _slicedToArray(tmp5(items), 2);
     _require = tmp8;
-    const tmp9 = tmp7[0] === tmp(4876).DismissibleContent.CONSOLE_CONNECTION_COACHMARK;
+    const tmp9 = tmp7[0] === tmp(4877).DismissibleContent.CONSOLE_CONNECTION_COACHMARK;
     visible = tmp9;
     const items1 = [tmp9, tmp7[1]];
     let tmp12 = null;

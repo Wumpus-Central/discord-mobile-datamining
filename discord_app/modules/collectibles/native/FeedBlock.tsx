@@ -18,7 +18,7 @@ const jsxProd = fn(21);
 ({ jsx: closure_9, jsxs: closure_10 } = jsxProd);
 let closure_11 = [];
 let closure_12 = [];
-const createStyles = fn(5043);
+const createStyles = fn(5044);
 let obj2 = {
   feedContainer: { display: "flex", flexDirection: "column", height: "100%", gap: nativeDefault.space.PX_16 },
   feedHeader: null,
@@ -160,10 +160,10 @@ export default function _default(screen) {
   const items5 = [collectiblesShopProducts];
   const stateFromStores1 = screen(504).useStateFromStores(items5, () => collectiblesShopProducts.useReducedMotion);
   const tmpResult5 = screen(504);
-  analyticsLocations = isInImprovedMobileShopLoading(6379)(
-    tmp4(6380).COLLECTIBLES_SHOP_POPULAR_PICKS,
+  analyticsLocations = isInImprovedMobileShopLoading(6380)(
+    tmp4(6381).COLLECTIBLES_SHOP_POPULAR_PICKS,
   ).analyticsLocations;
-  const tmp4Result3 = isInImprovedMobileShopLoading(6379);
+  const tmp4Result3 = isInImprovedMobileShopLoading(6380);
   closure_9 = screen(11216).useCollectiblesAnalyticsContext();
   const intl = tmp(1112).intl;
   const string = intl.string;
@@ -177,7 +177,7 @@ export default function _default(screen) {
   const obj6 = { style: feedFooterOrbImage.feedContainer, children: null };
   const obj7 = { style: feedFooterOrbImage.feedHeader, children: null };
   const obj8 = { style: feedFooterOrbImage.feedTitle, children: null };
-  const items6 = [closure_9(screen(5634).Heading, { variant: "heading-lg/semibold", children: stringResult })];
+  const items6 = [closure_9(screen(5635).Heading, { variant: "heading-lg/semibold", children: stringResult })];
   if (isPersonalized) {
     const obj9 = {
       onPress() {
@@ -193,8 +193,8 @@ export default function _default(screen) {
     };
     const intl2 = tmp(1112).intl;
     obj9["aria-label"] = intl2.string(tmp(1112).t.hvVgAZ);
-    obj9.children = tmp17(tmp(5747).CircleInformationIcon, { size: "xs" });
-    isPersonalized = tmp17(tmp(6152).PressableOpacity, obj9);
+    obj9.children = tmp17(tmp(5748).CircleInformationIcon, { size: "xs" });
+    isPersonalized = tmp17(tmp(6153).PressableOpacity, obj9);
   }
   items6[1] = isPersonalized;
   obj8.children = items6;
@@ -240,7 +240,7 @@ export default function _default(screen) {
     };
     const intl3 = tmp(1112).intl;
     obj10.text = intl3.string(tmp(1112).t.xFcotU);
-    tmp17Result = tmp17(tmp(5641).Button, obj10);
+    tmp17Result = tmp17(tmp(5642).Button, obj10);
   }
   items7[1] = tmp17Result;
   obj7.children = items7;
@@ -262,7 +262,7 @@ export default function _default(screen) {
   const obj13 = { variant: "heading-lg/semibold", accessibilityRole: "header", children: null };
   const intl4 = tmp(1112).intl;
   obj13.children = intl4.string(screen(1112).t.Yr70c4);
-  const items9 = [closure_9(screen(5634).Text, obj13), ,];
+  const items9 = [closure_9(screen(5635).Text, obj13), ,];
   const obj14 = {
     onPress: function handleFooterShopAllPress() {
       let sessionId;
@@ -302,7 +302,7 @@ export default function _default(screen) {
   };
   const intl5 = tmp(1112).intl;
   obj14.text = intl5.string(screen(1112).t.AfrvRD);
-  items9[1] = closure_9(screen(5641).Button, obj14);
+  items9[1] = closure_9(screen(5642).Button, obj14);
   if (screen === loadedGoogleSkuIds.ORBS) {
     obj = {
       source: null,
@@ -339,7 +339,7 @@ export default function _default(screen) {
     items8[2] = closure_10(tmp19, obj12);
     obj6.children = items8;
     obj5.children = closure_10(tmp19, obj6);
-    return tmp17(tmp(6379).AnalyticsLocationProvider, obj5);
+    return tmp17(tmp(6380).AnalyticsLocationProvider, obj5);
   }
   const tmp4Result4 = isInImprovedMobileShopLoading(17536);
 }

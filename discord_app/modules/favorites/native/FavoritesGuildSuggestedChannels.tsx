@@ -1,7 +1,7 @@
 // discord_app/modules/favorites/native/FavoritesGuildSuggestedChannels.tsx
 import nativeDefault from "../../../../discord_common/js/packages/tokens/native.tsx";
 import util from "../../../intl/index.native.tsx";
-import _modDef3857 from "../intl/FavoritesGuild.messages.js";
+import _modDef3858 from "../intl/FavoritesGuild.messages.js";
 import components_Button_Button from "../../../design/components/Button/native/Button.native.tsx";
 import XSmallIcon from "../../../design/components/Icon/native/redesign/generated/XSmallIcon.tsx";
 import useScaledRowHeightDefault from "../../main_tabs_v2/native/shared_components/user_list/useScaledRowHeight.tsx";
@@ -15,12 +15,12 @@ const FavoritesGuildSuggestionsStore = fn(17939);
 ({ useFavoritesGuildSuggestions: hasOwnProperty, useFavoritesGuildSuggestionsDismissal: closure_6 } =
   FavoritesGuildSuggestionsStore);
 const NOOP = fn(1071).NOOP;
-let closure_8 = fn(6123).getScaledCategoryRowHeight;
+let closure_8 = fn(6124).getScaledCategoryRowHeight;
 const jsxProd = fn(21);
 ({ jsx: closure_9, jsxs: closure_10 } = jsxProd);
 const PX_8 = nativeDefault.space.PX_8;
 const PX_4 = nativeDefault.space.PX_4;
-const createStyles = fn(5043);
+const createStyles = fn(5044);
 let closure_13 = createStyles.createStyles({
   container: { marginTop: PX_4 },
   rows: { paddingHorizontal: nativeDefault.space.PX_16, paddingBottom: PX_8 },
@@ -38,7 +38,7 @@ export default function FavoritesGuildSuggestedChannels() {
   const memo = noop.useMemo(() => {
     const obj = { label: null, perform: null, Icon: null };
     const intl = util.intl;
-    obj.label = intl.string(_modDef3857.F3dWTe);
+    obj.label = intl.string(_modDef3858.F3dWTe);
     obj.perform = perform;
     obj.Icon = XSmallIcon.XSmallIcon;
     return obj;
@@ -52,7 +52,7 @@ export default function FavoritesGuildSuggestedChannels() {
     let obj2 = { style: tmp.container, children: null };
     let obj3 = { name: null, withMarginTop: false, styles: null, trailingAction: null };
     let intl = tmp2(1112).intl;
-    obj3.name = intl.string(_modDef3857.oHWnLy);
+    obj3.name = intl.string(_modDef3858.oHWnLy);
     obj3.styles = categoryStyles;
     obj3.trailingAction = memo;
     const items2 = [tmp2(17849).renderCategoryItem(obj3)];

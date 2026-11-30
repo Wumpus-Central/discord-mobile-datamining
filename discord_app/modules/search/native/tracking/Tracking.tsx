@@ -1,5 +1,5 @@
 // discord_app/modules/search/native/tracking/Tracking.tsx
-import v1 from "../../../../../_runtime/01269_v1.js";
+import v1 from "../../../../../_runtime/01270_v1.js";
 import UserSettings from "../../../user_settings/UserSettings.tsx";
 import AppAnalyticsUtilsDefault from "../../../app_analytics/AppAnalyticsUtils.tsx";
 import SearchUtils from "../../SearchUtils.tsx";

@@ -1,6 +1,6 @@
 // discord_app/modules/checkout/native/useGiftCardMobileConsumptionHalfsheet.tsx
 import DispatcherDefault from "../../../Dispatcher.tsx";
-import asyncRequireImpl from "../../../../_runtime/02120_asyncRequireImpl.js";
+import asyncRequireImpl from "../../../../_runtime/02121_asyncRequireImpl.js";
 import dismissible_content from "../../../../discord_common/js/packages/protos/discord_protos/discord_users/v1/dismissible_content.tsx";
 import ActionSheetActionCreatorsDefault from "../../action_sheet/native/ActionSheetActionCreators.tsx";
 import actions_BillingActionCreators from "../../billing/actions/BillingActionCreators.tsx";
@@ -10,7 +10,7 @@ import WalletBalanceStore from "../../billing/stores/WalletBalanceStore.tsx";
 import PaymentSourceStore from "../../../stores/billing/PaymentSourceStore.tsx";
 
 require = fn;
-const ContentDismissActionType = fn(4889).ContentDismissActionType;
+const ContentDismissActionType = fn(4890).ContentDismissActionType;
 const PaymentSourceTypes = fn(1082).PaymentSourceTypes;
 const GiftCardMobileConsumptionActionSheet = "GiftCardMobileConsumptionActionSheet";
 let obj = { Idle: "idle", Opening: "opening", Opened: "opened" };

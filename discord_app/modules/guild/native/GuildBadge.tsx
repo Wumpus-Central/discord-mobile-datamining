@@ -1,10 +1,10 @@
 // discord_app/modules/guild/native/GuildBadge.tsx
 import native from "../../../design/void/native.tsx";
 import GuildRecordUtils from "../../../utils/GuildRecordUtils.tsx";
-import _modDef7057 from "../../../../_runtime/metro/07057__.js";
 import _modDef7058 from "../../../../_runtime/metro/07058__.js";
 import _modDef7059 from "../../../../_runtime/metro/07059__.js";
 import _modDef7060 from "../../../../_runtime/metro/07060__.js";
+import _modDef7061 from "../../../../_runtime/metro/07061__.js";
 import noop from "../../../../_runtime/metro/00019__.js";
 
 require = fn;
@@ -107,14 +107,14 @@ let obj = {
   [4]: "NONE",
 };
 let obj2 = {
-  [VERIFIED]: _modDef7057,
-  [PARTNERED]: _modDef7058,
-  [VERIFIED_BLACK]: _modDef7059,
-  [PARTNERED_BLACK]: _modDef7060,
+  [VERIFIED]: _modDef7058,
+  [PARTNERED]: _modDef7059,
+  [VERIFIED_BLACK]: _modDef7060,
+  [PARTNERED_BLACK]: _modDef7061,
   [obj.NONE]: null,
 };
 ({ VERIFIED, PARTNERED, VERIFIED_BLACK, PARTNERED_BLACK } = obj);
-GuildBadge.Sizes = fn(1186).Icon.Sizes;
+GuildBadge.Sizes = fn(1187).Icon.Sizes;
 const size = fn(2);
 const result = size.fileFinishedImporting("modules/guild/native/GuildBadge.tsx");
 

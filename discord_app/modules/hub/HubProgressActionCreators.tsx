@@ -20,7 +20,7 @@ export function setHubProgressActionComplete(guildId, JOIN_GUILD) {
     }
     if (hasItem) {
       items = [JOIN_GUILD];
-      const result = items(4873).updateUserGuildSettings(
+      const result = items(4874).updateUserGuildSettings(
         guildId,
         (hubProgress) => {
           let flag = false;
@@ -35,9 +35,9 @@ export function setHubProgressActionComplete(guildId, JOIN_GUILD) {
           }
           return flag;
         },
-        items(4873).UserSettingsDelay.INFREQUENT_USER_ACTION,
+        items(4874).UserSettingsDelay.INFREQUENT_USER_ACTION,
       );
-      const obj = items(4873);
+      const obj = items(4874);
     }
   }
 }

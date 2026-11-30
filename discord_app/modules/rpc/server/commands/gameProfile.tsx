@@ -9,7 +9,7 @@ let closure_5 = createSocketGateDefault({ cooldownMs: 1000 });
 let obj = {};
 const CONTEXT_MENU_ICON_NAMES = fn(15881);
 obj[RPCCommands.OPEN_GAME_PROFILE] = CONTEXT_MENU_ICON_NAMES.createRPCCommand(RPCCommands.OPEN_GAME_PROFILE, {
-  scope: fn(5797).RPC_EMBEDDED_APP_SCOPE,
+  scope: fn(5798).RPC_EMBEDDED_APP_SCOPE,
   handler(arg0) {
     ({ socket: require, args } = arg0);
     ({ game_id: importDefault, application_id: dependencyMap } = args);

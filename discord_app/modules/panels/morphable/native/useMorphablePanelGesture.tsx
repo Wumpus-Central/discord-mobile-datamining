@@ -1,7 +1,7 @@
 // discord_app/modules/panels/morphable/native/useMorphablePanelGesture.tsx
-import _mod1707 from "../../../../../_runtime/metro/01707__.js";
+import _mod1708 from "../../../../../_runtime/metro/01708__.js";
 import HapticUtils from "../../../haptics/HapticUtils.native.tsx";
-import LegacyBaseButton from "../../../../../_runtime/05303_LegacyBaseButton.js";
+import LegacyBaseButton from "../../../../../_runtime/05304_LegacyBaseButton.js";
 import updateSharedValueIfChangedDefault from "../../../reanimated/utils/updateSharedValueIfChanged.native.tsx";
 import MorphablePanelUtils from "MorphablePanelUtils.tsx";
 import triggerIOSHapticDefault from "triggerIOSHaptic.tsx";
@@ -145,7 +145,7 @@ export default function useMorphablePanelGesture(mode) {
       mode,
       MorphablePanelModes,
       hasOwnProperty,
-      _mod1707.scheduleOnRN,
+      _mod1708.scheduleOnRN,
       triggerIOSHapticDefault,
       updateSharedValueIfChangedDefault,
       wrapperOffset,
@@ -212,7 +212,7 @@ export default function useMorphablePanelGesture(mode) {
       sharedValue,
       React6,
       React5,
-      _mod1707.scheduleOnRN,
+      _mod1708.scheduleOnRN,
       HapticUtils.triggerHapticFeedback,
       HapticUtils.HapticFeedbackTypes,
       updateSharedValueIfChangedDefault,

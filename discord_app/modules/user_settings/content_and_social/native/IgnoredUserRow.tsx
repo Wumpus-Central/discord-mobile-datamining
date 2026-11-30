@@ -9,7 +9,7 @@ const require = fn;
 function IgnoredUserRow(userRecord) {
   userRecord = userRecord.userRecord;
   let analyticsLocations;
-  analyticsLocations = analyticsLocations(6379)().analyticsLocations;
+  analyticsLocations = analyticsLocations(6380)().analyticsLocations;
   const intl = userRecord(1112).intl;
   let username = userRecord.globalName;
   if (username == null) {
@@ -21,9 +21,9 @@ function IgnoredUserRow(userRecord) {
   const formatToPlainStringResult = intl.formatToPlainString(userRecord(1112).t.e3qAIz, { name: username });
   let obj = {
     accessible: false,
-    icon: jsx(userRecord(1186).Avatar, {
+    icon: jsx(userRecord(1187).Avatar, {
       source: userRecord.getAvatarSource(undefined),
-      size: userRecord(1186).AvatarSizes.REFRESH_MEDIUM_32,
+      size: userRecord(1187).AvatarSizes.REFRESH_MEDIUM_32,
     }),
     label: null,
     onPress: handleOpenProfile,
@@ -64,18 +64,18 @@ function IgnoredUserRow(userRecord) {
   obj4.onPress = function onPress() {
     RelationshipActionCreatorsDefault.unignoreUser(userRecord.id, "ignored-users-list-mobile");
   };
-  obj.trailing = jsx(userRecord(5641).Button, {
+  obj.trailing = jsx(userRecord(5642).Button, {
     size: "sm",
     variant: "secondary",
     text: null,
     accessibilityLabel: null,
     onPress: null,
   });
-  return jsx(userRecord(6144).TableRow, {
+  return jsx(userRecord(6145).TableRow, {
     accessible: false,
-    icon: jsx(userRecord(1186).Avatar, {
+    icon: jsx(userRecord(1187).Avatar, {
       source: userRecord.getAvatarSource(undefined),
-      size: userRecord(1186).AvatarSizes.REFRESH_MEDIUM_32,
+      size: userRecord(1187).AvatarSizes.REFRESH_MEDIUM_32,
     }),
     label: null,
     onPress: handleOpenProfile,

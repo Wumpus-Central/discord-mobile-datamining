@@ -9,7 +9,7 @@ require = fn;
 const View = fn(17).View;
 const jsxProd = fn(21);
 ({ jsx: hasOwnProperty, Fragment: closure_6, jsxs: metroImportDefault } = jsxProd);
-const createStyles = fn(5043);
+const createStyles = fn(5044);
 let obj2 = { container: { padding: nativeDefault.space.PX_16, gap: nativeDefault.space.PX_8 }, alertHeader: null };
 let obj3 = { padding: nativeDefault.space.PX_16, gap: nativeDefault.space.PX_8 };
 obj2.alertHeader = { paddingBottom: nativeDefault.space.PX_16 };
@@ -63,7 +63,7 @@ export default function FormGuildGatingModeSelector(isFullServerGating) {
   }, items1);
   let obj3 = { icon: null, title: null, description: null, selected: null, onPress: null, disabled: null };
   let obj = isFullServerGating(20282);
-  obj3.icon = isFullServerGating(7146).TextIcon;
+  obj3.icon = isFullServerGating(7147).TextIcon;
   let intl = isFullServerGating(1112).intl;
   obj3.title = intl.string(isFullServerGating(1112).t.rXqxhF);
   let intl2 = isFullServerGating(1112).intl;
@@ -74,7 +74,7 @@ export default function FormGuildGatingModeSelector(isFullServerGating) {
   const items2 = [closure_5(onChange(20284), obj3)];
   let obj4 = { icon: null, title: null, description: null, selected: null, onPress: null, disabled: null };
   const tmp5 = onChange(20284);
-  obj4.icon = isFullServerGating(7322).KeyIcon;
+  obj4.icon = isFullServerGating(7323).KeyIcon;
   let intl3 = isFullServerGating(1112).intl;
   obj4.title = intl3.string(isFullServerGating(1112).t.WzC9s6);
   const intl4 = isFullServerGating(1112).intl;

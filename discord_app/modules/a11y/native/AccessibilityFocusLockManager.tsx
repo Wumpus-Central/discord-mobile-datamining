@@ -41,9 +41,9 @@ prototype["_updateAccessibilityFocusLock"] = function _updateAccessibilityFocusL
     }
   }
   if (self._focusLockEnabled) {
-    item10014(6050).disableFocusLock();
+    item10014(6051).disableFocusLock();
     self._focusLockEnabled = false;
-    const obj = item10014(6050);
+    const obj = item10014(6051);
   }
 };
 prototype["_initialize"] = function _initialize() {

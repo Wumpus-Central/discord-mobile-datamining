@@ -65,8 +65,8 @@ export function createEmptyEditInfo() {
     errorCallbacks: [],
     loaded: false,
     loading: "code",
-    triggeredMigrations: "clearJSResponder",
-    offlineEditDataVersion: "configureNextLayoutAnimation",
+    triggeredMigrations: "<string:4144386305>",
+    offlineEditDataVersion: "<string:422417>",
   };
   return obj;
 }

@@ -2,7 +2,7 @@
 import nativeDefault from "../../../../../discord_common/js/packages/tokens/native.tsx";
 import util from "../../../../intl/index.native.tsx";
 import HelpdeskUtilsDefault from "../../../../utils/HelpdeskUtils.tsx";
-import _modDef3499 from "../../../age_assurance/AgeAssurance.messages.js";
+import _modDef3500 from "../../../age_assurance/AgeAssurance.messages.js";
 import Text_Text from "../../../../design/components/Text/native/Text.tsx";
 import AgeVerificationActionCreatorsDefault from "../../../age_assurance/AgeVerificationActionCreators.native.tsx";
 import SettingBuilders from "../../../settings/native/renderer/SettingBuilders.tsx";
@@ -19,11 +19,11 @@ function SettingsAgeGroupHeader() {
   }, []);
   const obj2 = { variant: "body-sm/semibold", color: "mobile-text-heading-primary", children: null };
   const intl = util.intl;
-  obj2.children = intl.string(_modDef3499.PY4MA0);
+  obj2.children = intl.string(_modDef3500.PY4MA0);
   items = [metroImportDefault(Text_Text.Text, obj2)];
   const obj3 = { variant: "body-sm/normal", color: "text-default", children: null };
   const intl2 = util.intl;
-  obj3.children = intl2.format(_modDef3499["1DN29p"], { handleOnHelpUrlHook: callback });
+  obj3.children = intl2.format(_modDef3500["1DN29p"], { handleOnHelpUrlHook: callback });
   items[1] = metroImportDefault(Text_Text.Text, obj3);
   obj.children = items;
   return React5(View, obj);
@@ -33,7 +33,7 @@ const MobileUserSettings = fn(9556).MobileUserSettings;
 const HelpdeskArticles = fn(1071).HelpdeskArticles;
 const jsxProd = fn(21);
 ({ jsx: metroImportDefault, jsxs: closure_8 } = jsxProd);
-const createStyles = fn(5043);
+const createStyles = fn(5044);
 let obj2 = {
   headerContainer: {
     gap: nativeDefault.space.PX_4,
@@ -52,7 +52,7 @@ export default function SettingsAgeGroupScreen() {
     const obj2 = { sections: null, ListHeaderComponent: null };
     const obj3 = { label: null, settings: null };
     const intl = util.intl;
-    obj3.label = intl.string(_modDef3499["5Mi5TE"]);
+    obj3.label = intl.string(_modDef3500["5Mi5TE"]);
     items = [, ,];
     ({
       AGE_GROUP_CONFIRM: arr[0],

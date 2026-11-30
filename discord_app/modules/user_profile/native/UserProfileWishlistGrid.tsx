@@ -2,7 +2,7 @@
 import LoggerDefault from "../../debug/Logger.tsx";
 import nativeDefault from "../../../../discord_common/js/packages/tokens/native.tsx";
 import util from "../../../intl/index.native.tsx";
-import asyncRequireImpl from "../../../../_runtime/02120_asyncRequireImpl.js";
+import asyncRequireImpl from "../../../../_runtime/02121_asyncRequireImpl.js";
 import native from "../../../../discord_common/js/packages/design/native.tsx";
 import ActionSheetActionCreatorsDefault from "../../action_sheet/native/ActionSheetActionCreators.tsx";
 import Text_Text from "../../../design/components/Text/native/Text.tsx";
@@ -55,12 +55,12 @@ class WishlistEmptyState {
 const View = fn(17).View;
 let closure_10 = fn(11121).isCollectiblesWishlistItemRecord;
 const getWishlistProductLines = fn(11119).getWishlistProductLines;
-let Constants = fn(6137);
+let Constants = fn(6138);
 ({ TrackUserProfileWishlistActions: closure_15, UserProfileSections: closure_16 } = Constants);
 Constants = fn(1071);
 ({ Routes: closure_17, SKUProductLines: closure_18 } = Constants);
 let closure_19 = fn(1073).CollectiblesMobileShopScreen;
-const PremiumConstants = fn(1389);
+const PremiumConstants = fn(1390);
 ({
   GiftingOrigin: closure_20,
   PremiumSubscriptionSKUToPremiumType: closure_21,
@@ -69,7 +69,7 @@ const PremiumConstants = fn(1389);
 const jsxProd = fn(21);
 ({ jsx: closure_23, jsxs: closure_24, Fragment: closure_25 } = jsxProd);
 let closure_26 = new LoggerDefault("UserProfileWishlistGrid");
-const createStyles = fn(5043);
+const createStyles = fn(5044);
 let obj2 = {
   headerRow: null,
   headerButtons: null,
@@ -421,7 +421,7 @@ export default function UserProfileWishlistGrid(wishlistId) {
                                 obj7.analyticsSource = c1(context[47]).USER_PROFILE_WISHLIST;
                                 obj7.screen = constants3.FEATURED_PAGE;
                                 obj7.onNavigateAway = function onNavigateAway() {
-                                  closure_1(6133)({ userId: user.id, initialSection: constants.WISHLIST });
+                                  closure_1(6134)({ userId: user.id, initialSection: constants.WISHLIST });
                                 };
                                 const result = wishlistId(context[54]).openCollectiblesShopMobile(obj7);
                                 const obj28 = wishlistId(context[54]);
@@ -547,7 +547,7 @@ export default function UserProfileWishlistGrid(wishlistId) {
                             obj29.lockedRecipientUser = lockedRecipientUser;
                             obj29.giftingOrigin = constants2.USER_PROFILE_WISHLIST;
                             obj29.onGiftModalDismiss = function onGiftModalDismiss() {
-                              closure_1(6133)({ userId: user.id, initialSection: constants.WISHLIST });
+                              closure_1(6134)({ userId: user.id, initialSection: constants.WISHLIST });
                             };
                             const result4 = wishlistId(context[51]).openSocialLayerStorefrontGiftModal(obj29);
                             const obj55 = wishlistId(context[51]);

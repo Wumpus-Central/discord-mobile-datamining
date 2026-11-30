@@ -48,8 +48,8 @@ function UserResult(user) {
     obj2.recipientIds = items;
     ChannelActionCreatorsDefault.openPrivateChannel(obj2);
   }, items);
-  const fontScale = user(5649).useFontScale();
-  const obj = user(5649);
+  const fontScale = user(5650).useFontScale();
+  const obj = user(5650);
   const items1 = [LocaleStore];
   const stateFromStores = user(504).useStateFromStores(items1, () => locale.locale);
   let obj2 = user(504);
@@ -72,8 +72,8 @@ function UserResult(user) {
   }
   let relativeTimestamp = null;
   if (null != extractTimestampResult) {
-    relativeTimestamp = tmp6(6950).getRelativeTimestamp(extractTimestampResult);
-    const tmp6Result = tmp6(6950);
+    relativeTimestamp = tmp6(6951).getRelativeTimestamp(extractTimestampResult);
+    const tmp6Result = tmp6(6951);
   }
   let str = "text-muted";
   if (unread) {
@@ -99,8 +99,8 @@ function UserResult(user) {
     isMobileOnline,
     isVROnline,
     status: null,
-    streaming: "9fa15bfa930ac7d15224a1ec649e8bef",
-    style: "ro.messages.9fa15bfa930ac7d15224a1ec649e8bef.compiled.messages",
+    streaming: "5a7a021b299fad5d75a7834ce0aeabe6",
+    style: "no.messages.5a7a021b299fad5d75a7834ce0aeabe6.compiled.messages",
     size: "jsona",
     animate: "ConjureAppPictureInPicture",
     typing: null,
@@ -127,7 +127,7 @@ function UserResult(user) {
   }
   obj7.animate = tmp21;
   obj7.typing = flag2;
-  items5[1] = closure_12(user(1186).Avatar, obj7);
+  items5[1] = closure_12(user(1187).Avatar, obj7);
   const obj6 = { unread, resolvedUnreadSetting: UnreadSetting.ALL_MESSAGES };
   const tmp2Result6 = renderChannelWrapperDefault;
   if (comparator == null) {
@@ -152,7 +152,7 @@ function UserResult(user) {
         message: lastMessage,
         color: str,
         muted: flag,
-        layout: tmp6(5704).ChannelListLayoutTypes.COMPACT,
+        layout: tmp6(5705).ChannelListLayoutTypes.COMPACT,
       };
       tmp14Result = closure_12(tmp6(10640).ChannelRowPreview, obj9);
     }
@@ -168,7 +168,7 @@ function UserResult(user) {
   items5[2] = renderChannelContentDefault(obj8);
   obj10.children = items5;
   obj5.children = tmp2Result6(closure_14(closure_13, obj10), { fontScale });
-  return tmp2Result5(closure_12(user(6152).PressableHighlight, obj5));
+  return tmp2Result5(closure_12(user(6153).PressableHighlight, obj5));
 }
 function UserResultWithChannel(arg0) {
   ({ user: require, channel } = arg0);
@@ -194,10 +194,10 @@ function UserResultWithChannel(arg0) {
   return closure_12(UserResult, obj4);
 }
 const StatusTypes = fn(1071).StatusTypes;
-const UnreadSetting = fn(6168).UnreadSetting;
+const UnreadSetting = fn(6169).UnreadSetting;
 const jsxProd = fn(21);
 ({ jsx: closure_12, Fragment: map1, jsxs: closure_14 } = jsxProd);
-const createStyles = fn(5043);
+const createStyles = fn(5044);
 let obj = {
   pressable: { flex: 1 },
   pressableUnderlayColor: { backgroundColor: nativeDefault.colors.INTERACTIVE_BACKGROUND_ACTIVE },

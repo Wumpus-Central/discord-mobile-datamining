@@ -53,7 +53,7 @@ const SKUProductLines = fn(1071).SKUProductLines;
 const isFractionalPremiumSku = fn(1073).isFractionalPremiumSku;
 const jsxProd = fn(21);
 ({ jsx: closure_10, jsxs: closure_11 } = jsxProd);
-const createStyles = fn(5043);
+const createStyles = fn(5044);
 let obj2 = {
   topRowWrapper: { width: "100%", marginBottom: 10 },
   rowWrapper: { width: "100%", marginVertical: 10 },
@@ -145,7 +145,7 @@ export function OrbCheckoutOrderSummary(skuId) {
   };
   const intl = tmp2(1112).intl;
   obj3.children = intl.string(skuId(1112).t.hws7bC);
-  const items4 = [closure_10(skuId(5634).Text, obj3)];
+  const items4 = [closure_10(skuId(5635).Text, obj3)];
   const scenario = mobileCheckoutFlow.scenario;
   if ("collectibles" === scenario) {
     const obj4 = { product: mobileCheckoutFlow.product, useOrbPrice: true, orbPriceAmount: tmp4 };
@@ -198,7 +198,7 @@ export function OrbCheckoutLegalFinePrint() {
   skuId = skuId(11619).useOrbCheckoutModalContext().skuId;
   items = [skuId];
   const memo = noop.useMemo(() => OrbCheckoutUtils.getOrbCheckoutDisclaimerMessage(skuId), items);
-  return closure_10(skuId(5634).Text, {
+  return closure_10(skuId(5635).Text, {
     style: tmp.disclaimer,
     variant: "footnote/normal",
     color: "interactive-text-active",

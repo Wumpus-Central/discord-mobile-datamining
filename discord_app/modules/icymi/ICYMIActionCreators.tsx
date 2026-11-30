@@ -395,7 +395,7 @@ function fetchDiscoverDehydrated(arg0) {
               c9 = 1;
               const obj21 = {
                 value: closure_0(8926).withDiscoverRequestDeadline(closure_133_10, () => {
-                            const HTTP = closure_0(1285).HTTP;
+                            const HTTP = closure_0(1286).HTTP;
                             const request = { url: constants.GRAVITY_ITEMS_DEHYDRATED, query: closure_1_1.toString(), rejectWithError: false, failImmediatelyWhenRateLimited: true, signal, timeout: { deadline: closure_0(8926).DISCOVER_REQUEST_DEADLINE_MS } };
                             return HTTP.get(request);
                           }),
@@ -945,7 +945,7 @@ export default {
                   currentUser = 1;
                   const _Date = Date;
                   closure_131_2 = Date.now();
-                  const HTTP = tmp38(1285).HTTP;
+                  const HTTP = tmp38(1286).HTTP;
                   const request = { url: constants.GRAVITY_ITEMS_DEHYDRATED, query: null, rejectWithError: false };
                   const obj12 = { refresh: obj.forceRefresh };
                   request.query = obj12;
@@ -962,8 +962,8 @@ export default {
             if (1 === tmp8) {
               currentUser = 0;
               closure_131_4 = tmp48;
-              _null2(1242).captureException(closure_131_4);
-              const obj4 = _null2(1242);
+              _null2(1243).captureException(closure_131_4);
+              const obj4 = _null2(1243);
             } else if (2 === tmp8) {
               if (arg0 === 1) {
                 c8 = 3;

@@ -63,7 +63,7 @@ function GameProfileShopCarouselContent(trackAction) {
         snapToInterval: closeModal(11213).COLLECTIBLES_SHOP_CARD_WIDTH + closeModal(11213).COLLECTIBLES_SHOP_CARD_GAP,
       };
       obj3.children = jsx(
-        closeModal(7482).FlashList,
+        closeModal(7483).FlashList,
         {
           horizontal: true,
           renderScrollComponent: trackAction(14175),
@@ -111,7 +111,7 @@ function GameProfileShopCarouselContent(trackAction) {
 }
 const View = fn(17).View;
 const jsx = fn(21).jsx;
-const createStyles = fn(5043);
+const createStyles = fn(5044);
 let obj = {
   container: { gap: nativeDefault.space.PX_8, marginHorizontal: -1 * nativeDefault.space.PX_16 },
   header: null,

@@ -45,10 +45,10 @@ export default function useArchiveOrDelete(guildId, groupListingId, editStateId,
             const obj3 = { value, done: true };
             return obj3;
           } else {
-            const obj4 = { title, body, confirmText, confirmColor: tmp2(1186).ButtonColors.RED };
+            const obj4 = { title, body, confirmText, confirmColor: tmp2(1187).ButtonColors.RED };
             v2 = 1;
             c2 = 1;
-            const obj5 = { value: v2(6047).confirm(obj4), done: false };
+            const obj5 = { value: v2(6048).confirm(obj4), done: false };
             return obj5;
           }
         } else {

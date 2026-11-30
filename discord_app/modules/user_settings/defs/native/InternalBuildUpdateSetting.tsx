@@ -1,6 +1,6 @@
 // discord_app/modules/user_settings/defs/native/InternalBuildUpdateSetting.tsx
 import initialize from "../../../../../discord_common/js/packages/flux/index.tsx";
-import _modDef2169 from "../../../../../_runtime/metro/02169__.js";
+import _modDef2170 from "../../../../../_runtime/metro/02170__.js";
 import DownloadIcon from "../../../../design/components/Icon/native/redesign/generated/DownloadIcon.tsx";
 import RefreshIcon2 from "../../../../design/components/Icon/native/redesign/generated/RefreshIcon.tsx";
 import MobileNativeUpdateUtilsAll from "../../../mobile_native_updater/MobileNativeUpdateUtils.tsx";
@@ -46,8 +46,8 @@ const pressable = SettingBuilders.createPressable({
       str = "Never refreshed";
       if (null != stateFromStores1) {
         const _HermesInternal = HermesInternal;
-        str = "Last refreshed " + _modDef2169(stateFromStores1).fromNow();
-        const obj3 = _modDef2169(stateFromStores1);
+        str = "Last refreshed " + _modDef2170(stateFromStores1).fromNow();
+        const obj3 = _modDef2170(stateFromStores1);
       }
     }
     return str;

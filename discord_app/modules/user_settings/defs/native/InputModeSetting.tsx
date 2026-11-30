@@ -3,7 +3,7 @@ import util from "../../../../intl/index.native.tsx";
 import MediaEngineStore from "../../../../stores/MediaEngineStore.tsx";
 
 require = fn;
-const InputModes = fn(5855).InputModes;
+const InputModes = fn(5856).InputModes;
 const SettingBuilders = fn(11972);
 const pressable = SettingBuilders.createPressable({
   useTitle() {

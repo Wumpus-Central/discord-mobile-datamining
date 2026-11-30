@@ -349,7 +349,7 @@ export function formatResultsWithHeaders(hasNonEmptyQuery) {
     return items2;
   } else {
     const mapped = frequentChannels.map((id) => createAutocompleterResultForChannelIdDefault(id.id));
-    const found = mapped.filter(queryMode(1255).isNotNullish);
+    const found = mapped.filter(queryMode(1256).isNotNullish);
     const found1 = found.filter(isAllowedType);
     if (null != queryMode) {
       const items3 = [headerResult];

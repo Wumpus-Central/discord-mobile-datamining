@@ -13,14 +13,14 @@ function GuildOnboardingHomePage(guildId) {
   guildId = guildId.guildId;
   dependencyMap = undefined;
   let tmp = dependencyMap;
-  const sharedValue = guildId(1654).useSharedValue(-999);
-  let obj = guildId(1654);
+  const sharedValue = guildId(1655).useSharedValue(-999);
+  let obj = guildId(1655);
   items = [GuildOnboardingHomeSettingsStore];
   const stateFromStores = guildId(504).useStateFromStores(items, () =>
     GuildOnboardingHomeSettingsStore.getSettings(guildId),
   );
   let tmp4 = stateFromStores;
-  const tmp5 = stateFromStores(7583)(guildId);
+  const tmp5 = stateFromStores(7584)(guildId);
   let tmp6 = !tmp5;
   if (!tmp5) {
     let num;
@@ -109,7 +109,7 @@ function GuildOnboardingHomePage(guildId) {
   }
   let obj2 = guildId(504);
 }
-const NO_SETTINGS = fn(7581).NO_SETTINGS;
+const NO_SETTINGS = fn(7582).NO_SETTINGS;
 const AnalyticEvents = fn(1071).AnalyticEvents;
 const jsxProd = fn(21);
 ({ jsx: closure_9, Fragment: closure_10, jsxs: closure_11 } = jsxProd);

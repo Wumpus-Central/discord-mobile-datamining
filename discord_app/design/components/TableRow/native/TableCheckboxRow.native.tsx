@@ -1,5 +1,5 @@
 // discord_app/design/components/TableRow/native/TableCheckboxRow.native.tsx
-import _mod1654 from "../../../../../_runtime/metro/01654__.js";
+import _mod1655 from "../../../../../_runtime/metro/01655__.js";
 import useA11yRolesNative from "../../../../../discord_common/js/packages/design/hooks/useA11yRolesNative.tsx";
 import TableRow from "TableRow.native.tsx";
 import TableRowBadge from "TableRowBadge.native.tsx";
@@ -32,7 +32,7 @@ export function TableCheckboxRow(checked) {
       accessibilityHint: 0,
     }),
   );
-  const sharedValue = _mod1654.useSharedValue(0);
+  const sharedValue = _mod1655.useSharedValue(0);
   items = [sharedValue];
   const items1 = [onPress, sharedValue, checked];
   const callback = noop.useCallback(() => {

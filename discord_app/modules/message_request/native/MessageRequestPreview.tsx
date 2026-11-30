@@ -10,7 +10,7 @@ const View = fn(17).View;
 const Constants = fn(1071);
 ({ Fonts, AnalyticEvents: closure_6, MessageFlags: metroImportDefault } = Constants);
 const jsx = fn(21).jsx;
-const createStyles = fn(5043);
+const createStyles = fn(5044);
 let obj = { systemContent: null, messageContent: null };
 let obj3 = { fontStyle: "italic" };
 let TextStyles = TextStyles_mod;
@@ -124,7 +124,7 @@ export default noop.memo(function MessageRequestPreview(channel) {
         }
         stringResult = stringResult1;
         flag = false;
-        tmp2Result = tmp2(6779);
+        tmp2Result = tmp2(6780);
       } else {
         const intl = tmp2(1112).intl;
         stringResult = intl.string(tmp2(1112).t["0KfDxM"]);
@@ -134,7 +134,7 @@ export default noop.memo(function MessageRequestPreview(channel) {
   }
   let obj3 = {
     style: channel.style,
-    children: jsx(channel(1186).LegacyText, {
+    children: jsx(channel(1187).LegacyText, {
       style: flag ? tmp.messageContent : tmp.systemContent,
       numberOfLines: 3,
       ellipsizeMode: "tail",
@@ -143,7 +143,7 @@ export default noop.memo(function MessageRequestPreview(channel) {
   };
   return (
     <View style={channel.style}>
-      {jsx(channel(1186).LegacyText, {
+      {jsx(channel(1187).LegacyText, {
         style: flag ? tmp.messageContent : tmp.systemContent,
         numberOfLines: 3,
         ellipsizeMode: "tail",

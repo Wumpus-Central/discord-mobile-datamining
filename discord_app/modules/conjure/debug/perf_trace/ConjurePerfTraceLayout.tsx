@@ -173,7 +173,7 @@ let closure_3 = {
 const size = fn(2);
 let result = size.fileFinishedImporting("modules/conjure/debug/perf_trace/ConjurePerfTraceLayout.tsx");
 
-export const PERF_TRACE_MARKER_NAMES = fn(7718).FRAME_LAUNCH_MOMENT_SPAN_NAMES;
+export const PERF_TRACE_MARKER_NAMES = fn(7719).FRAME_LAUNCH_MOMENT_SPAN_NAMES;
 export const PERF_CATEGORIES = ["op", "model", "tool", "setup", "worktree", "sandbox", "build", "platform", "other"];
 export function perfTraceRoot(spans) {
   spans = spans.spans;
@@ -467,7 +467,7 @@ export function visiblePerfTraceRows(key, arg1) {
 }
 export function overviewView(children) {
   const obj = { collapsed: null, revealed: null };
-  const f92129 = (depth) => {
+  const f92140 = (depth) => {
     let tmp = depth.depth > 0;
     if (tmp) {
       const children = depth.children;
@@ -479,7 +479,7 @@ export function overviewView(children) {
   function walk(children) {
     let tmp = children.children.length > 0;
     if (tmp) {
-      tmp = f92145(children);
+      tmp = f92156(children);
     }
     if (tmp) {
       set.add(children.key);
@@ -508,7 +508,7 @@ export function extendView(collapsed, memo, current) {
   function walk(children) {
     let tmp = children.children.length > 0;
     if (tmp) {
-      tmp = f92145(children);
+      tmp = f92156(children);
     }
     if (tmp) {
       set.add(children.key);
@@ -543,12 +543,12 @@ export function perfTraceKeys(memo) {
 }
 export function expandedView(children) {
   const obj = { collapsed: new Set(), revealed: null };
-  const f92144 = () => true;
+  const f92155 = () => true;
   const set1 = new Set();
   function walk(children) {
     let tmp = children.children.length > 0;
     if (tmp) {
-      tmp = f92145(children);
+      tmp = f92156(children);
     }
     if (tmp) {
       set.add(children.key);
@@ -564,12 +564,12 @@ export function expandedView(children) {
 }
 export function collapsedView(children) {
   const obj = { collapsed: null, revealed: null };
-  const f92145 = (depth) => depth.depth > 0;
+  const f92156 = (depth) => depth.depth > 0;
   set = new Set();
   function walk(children) {
     let tmp = children.children.length > 0;
     if (tmp) {
-      tmp = f92145(children);
+      tmp = f92156(children);
     }
     if (tmp) {
       set.add(children.key);

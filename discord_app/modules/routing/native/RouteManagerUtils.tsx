@@ -167,8 +167,8 @@ function updateSelectedChannelListener(location, arg1) {
       }
       if (isGuildVoiceResult) {
         const obj24 = ModalActionCreatorsDefault;
-        obj24.popWithKey(tmp(8450).getVoiceChannelKey(channel.id));
-        const tmpResult = tmp(8450);
+        obj24.popWithKey(tmp(8451).getVoiceChannelKey(channel.id));
+        const tmpResult = tmp(8451);
       }
       guild = GuildActionCreatorsDefault.selectGuild(guildId);
       const obj6 = {
@@ -285,16 +285,16 @@ function updateSelectedChannelListener(location, arg1) {
   const obj = channel2(13830);
   const obj2 = { path: items, strict: false, exact: false };
   const obj4 = { match: matchPathResult, location };
-  const tmpResult8 = channel2(5219);
+  const tmpResult8 = channel2(5220);
   if (!tmpResult8.isModalOpen(tmpResult9.getVoiceChannelKey(channel2.id))) {
     const obj16 = ModalActionCreatorsDefault;
-    obj16.popAboveKey(tmp(8450).getVoiceChannelKey(channel2.id));
-    const tmpResult10 = tmp(8450);
+    obj16.popAboveKey(tmp(8451).getVoiceChannelKey(channel2.id));
+    const tmpResult10 = tmp(8451);
     DispatcherDefault.wait(() => {
       PrivateChannelCallUtils.openGuildVoiceModal(channel2);
     });
   }
-  tmpResult9 = channel2(8450);
+  tmpResult9 = channel2(8451);
   if (tmp28) {
     if (isGuildStageVoiceResult1) {
       setVoiceChatDrawerState(channel2.id, VoiceChatDrawerState.OPEN);
@@ -346,20 +346,20 @@ function logRouteChange(pathname) {
 }
 let closure_3 = ["channelId", "guildId"];
 const setVoiceChatDrawerState = fn(10010).setVoiceChatDrawerState;
-let closure_6 = fn(4896).isGuildSelectableChannelType;
+let closure_6 = fn(4897).isGuildSelectableChannelType;
 const Constants = fn(1071);
 ({ ME: closure_11, Routes } = Constants);
 const ChannelTypes = Constants.ChannelTypes;
 const VoiceChatDrawerState = fn(10011).VoiceChatDrawerState;
 const logger = new LoggerDefault("RouteUtils");
 let c16 = false;
-const RouteParam = fn(5094).RouteParam;
+const RouteParam = fn(5095).RouteParam;
 const tmp3 = new LoggerDefault("RouteUtils");
-const RouteParam2 = fn(5094).RouteParam;
+const RouteParam2 = fn(5095).RouteParam;
 const CHANNELResult = Routes.CHANNEL(RouteParam.guildId(), RouteParam2.channelId({ optional: true }), ":messageId?");
-const RouteParam3 = fn(5094).RouteParam;
+const RouteParam3 = fn(5095).RouteParam;
 const guildIdResult = RouteParam.guildId();
-const RouteParam4 = fn(5094).RouteParam;
+const RouteParam4 = fn(5095).RouteParam;
 const items = [
   "" +
     CHANNELResult +

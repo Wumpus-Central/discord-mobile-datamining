@@ -39,8 +39,8 @@ export function useSteamWebsiteUrl(id) {
           const found1 = thirdPartySkus.filter((distributor) => {
             let tmp = distributor.distributor === constants.STEAM;
             if (tmp) {
-              tmp = !id(2153).isNullOrEmpty(distributor.id);
-              const obj = id(2153);
+              tmp = !id(2154).isNullOrEmpty(distributor.id);
+              const obj = id(2154);
             }
             return tmp;
           });

@@ -72,7 +72,7 @@ get_ActivityIndicator = fn(17);
 const ComponentActions = fn(1071).ComponentActions;
 const jsxProd = fn(21);
 ({ jsx: closure_11, jsxs: closure_12, Fragment: map1 } = jsxProd);
-const createStyles = fn(5043);
+const createStyles = fn(5044);
 let obj2 = {
   container: { padding: 16, justifyContent: "center", paddingBottom: 90 },
   loading: { minHeight: 56 },
@@ -159,7 +159,7 @@ export default function GameConsoleListActionSheet(arg0) {
           const obj5 = { value, done: true };
           return obj5;
         } else {
-          v1(5257).hideActionSheet();
+          v1(5258).hideActionSheet();
           const ComponentDispatch = tmp4(1107).ComponentDispatch;
           ComponentDispatch.dispatch(constants.TOGGLE_CALL_CONTROL_DRAWER);
           dependencyMap = 3;

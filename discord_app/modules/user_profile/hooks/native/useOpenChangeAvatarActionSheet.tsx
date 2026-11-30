@@ -1,5 +1,5 @@
 // discord_app/modules/user_profile/hooks/native/useOpenChangeAvatarActionSheet.tsx
-import asyncRequireImpl from "../../../../../_runtime/02120_asyncRequireImpl.js";
+import asyncRequireImpl from "../../../../../_runtime/02121_asyncRequireImpl.js";
 import ActionSheetActionCreatorsDefault from "../../../action_sheet/native/ActionSheetActionCreators.tsx";
 import ProfileCustomizationUtils from "../../../profile_customization/ProfileCustomizationUtils.tsx";
 import noop from "../../../../../_runtime/metro/00019__.js";

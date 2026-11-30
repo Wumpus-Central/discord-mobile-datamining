@@ -353,7 +353,7 @@ function WrappedChannelNavButtons(channelId) {
   ({ screenIndex, showCreateThread } = channelId);
   items = [ChannelStore];
   const stateFromStores = channelId(504).useStateFromStores(items, () => ChannelStore.getChannel(channelId));
-  channelId(6833);
+  channelId(6834);
   let tmp4 = null;
   if (null != stateFromStores) {
     tmp4 = null;
@@ -368,7 +368,7 @@ function WrappedChannelNavButtons(channelId) {
   return tmp4;
 }
 const View = fn(17).View;
-const ChannelRecord = fn(4896);
+const ChannelRecord = fn(4897);
 ({ THREADED_CHANNEL_TYPES: hasOwnProperty, isChannelChatInSidebar: closure_6 } = ChannelRecord);
 let closure_9 = fn(9018).setIsChannelDetailsSearchActive;
 const Constants = fn(1071);
@@ -377,7 +377,7 @@ let closure_13 = fn(9019).SearchEntrypointAnalyticsLocations;
 const jsxProd = fn(21);
 ({ jsx: closure_14, jsxs: closure_15 } = jsxProd);
 const createElement = fn(19).createElement;
-const createStyles = fn(5043);
+const createStyles = fn(5044);
 let closure_17 = createStyles.createStyles({
   actionWrapper: { flexShrink: 0, flexDirection: "row", alignItems: "center" },
 });

@@ -1,6 +1,6 @@
 // discord_app/modules/checkpoint/native/components/CheckpointRecapCard.tsx
 import nativeDefault from "../../../../../discord_common/js/packages/tokens/native.tsx";
-import _modDef1654 from "../../../../../_runtime/metro/01654__.js";
+import _modDef1655 from "../../../../../_runtime/metro/01655__.js";
 import CheckpointCharacterAccessibilityUtils from "../../CheckpointCharacterAccessibilityUtils.tsx";
 import CheckpointCardFrameDefault from "card/CheckpointCardFrame.tsx";
 import useCheckpointCharacterImagesDefault from "../../hooks/useCheckpointCharacterImages.tsx";
@@ -35,8 +35,8 @@ export default function CheckpointRecapCard(character) {
     bound = Math.min(Math.max(maxHeight / 268, 0.75), maxScale);
   }
   const tmp4 = useCheckpointCompositeRevealStyleDefault(tmp3);
-  const characterCardColorPalette = character(6422).getCharacterCardColorPalette(character);
-  const obj2 = character(6422);
+  const characterCardColorPalette = character(6423).getCharacterCardColorPalette(character);
+  const obj2 = character(6423);
   items = [character];
   const memo = noop.useMemo(() => {
     let checkpointCharacterAccessibilityLabel = null;
@@ -57,7 +57,7 @@ export default function CheckpointRecapCard(character) {
     characterLayout: rect,
     children: null,
   };
-  const obj3 = character(6422);
+  const obj3 = character(6423);
   const obj6 = { path: null, x: null, color: null };
   const tmpResult = CheckpointCardFrameDefault;
   obj6.path = character(12651).YEAR_PATH;
@@ -77,7 +77,7 @@ export default function CheckpointRecapCard(character) {
       {null}
     </tmpResult>
   );
-  const tmp13 = jsx(_modDef1654.View, { style: tmp4, children: null });
+  const tmp13 = jsx(_modDef1655.View, { style: tmp4, children: null });
   if (null == memo) {
     const obj7 = {
       accessibilityElementsHidden: true,

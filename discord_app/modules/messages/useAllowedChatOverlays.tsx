@@ -7,7 +7,7 @@ import ChannelStore from "../../stores/ChannelStore.tsx";
 
 require = fn;
 const ChatOverlays = fn(11919).ChatOverlays;
-const ActivityPanelModes = fn(5669).ActivityPanelModes;
+const ActivityPanelModes = fn(5670).ActivityPanelModes;
 const no_text_activity = "no_text_activity";
 let obj = { no_text_activity: null };
 let items = [, ,];

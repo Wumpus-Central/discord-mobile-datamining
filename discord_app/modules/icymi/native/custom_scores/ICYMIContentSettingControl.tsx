@@ -103,7 +103,7 @@ function ContentSettingsControl(initialValue) {
 const View = fn(17).View;
 const jsxProd = fn(21);
 ({ jsx: closure_8, jsxs: closure_9 } = jsxProd);
-const createStyles = fn(5043);
+const createStyles = fn(5044);
 let obj2 = {
   customScoreWrapper: { marginVertical: nativeDefault.space.PX_16 },
   warningText: null,
@@ -159,11 +159,11 @@ export function GuildScoreSettings(guild) {
   let obj3 = { variant: "body-sm/semibold", color: "text-default", children: null };
   const intl = id(1112).intl;
   obj3.children = intl.string(id(1112).t.Clq6km);
-  const items3 = [closure_8(id(5634).Text, obj3), , , ,];
+  const items3 = [closure_8(id(5635).Text, obj3), , , ,];
   const obj4 = { variant: "body-xs/normal", color: "text-default", children: null };
   const intl2 = id(1112).intl;
   obj4.children = intl2.format(id(1112).t["0DhU2P"], { guildName: guild.name });
-  items3[1] = closure_8(id(5634).Text, obj4);
+  items3[1] = closure_8(id(5635).Text, obj4);
   let tmp11Result = null;
   if (!tmp5) {
     const obj6 = { style: tmp8.customScoreWrapper, children: null };
@@ -181,12 +181,12 @@ export function GuildScoreSettings(guild) {
   const obj10 = { value: !tmp5, onValueChange: callback, label: null, start: true, end: true };
   const intl3 = tmp(1112).intl;
   obj10.label = intl3.string(id(1112).t.oujX73);
-  obj9.children = closure_8(id(7549).TableSwitchRow, obj10);
+  obj9.children = closure_8(id(7550).TableSwitchRow, obj10);
   items3[3] = closure_8(View, obj9);
   const obj11 = { variant: "body-xs/normal", color: "text-muted", style: tmp8.warningText, children: null };
   const intl4 = tmp(1112).intl;
   obj11.children = intl4.string(id(1112).t.vRVs07);
-  items3[4] = closure_8(id(5634).Text, obj11);
+  items3[4] = closure_8(id(5635).Text, obj11);
   obj8.children = items3;
   return closure_9(View, obj8);
 }

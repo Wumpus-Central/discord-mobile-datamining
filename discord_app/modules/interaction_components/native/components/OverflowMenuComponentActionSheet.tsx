@@ -8,7 +8,7 @@ import noop from "../../../../../_runtime/metro/00019__.js";
 require = fn;
 function OverflowMenuSheetContent(component) {
   component = component.component;
-  let obj = component(6395);
+  let obj = component(6396);
   const overflowMenuComponentActionSheetKey = obj.getOverflowMenuComponentActionSheetKey(
     component(8825).useComponentContainerId(),
     component.id,
@@ -41,7 +41,7 @@ function OverflowMenuSheetContent(component) {
     );
     return jsx(TableRowGroup.TableRowGroup, { title: label.label, hasIcons, children: null }, index);
   });
-  return jsx(component(7546).ActionSheet, { children: null });
+  return jsx(component(7547).ActionSheet, { children: null });
 }
 const jsx = fn(21).jsx;
 const size = fn(2);

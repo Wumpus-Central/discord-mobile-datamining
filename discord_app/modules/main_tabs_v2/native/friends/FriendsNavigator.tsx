@@ -22,7 +22,7 @@ function RequestsSettingsModalButton(onPress) {
 }
 function FriendsNavigator() {
   _require = closure_7();
-  const layoutEffect = noop.useLayoutEffect(() => closure_0(8250).trackAppUIViewed(), []);
+  const layoutEffect = noop.useLayoutEffect(() => closure_0(8251).trackAppUIViewed(), []);
   closure_1 = require("Navigator").useAccessibilityNativeStackOptions();
   let obj2 = {
     screenOptions(arg0) {
@@ -208,7 +208,7 @@ const jsxProd = fn(21);
 ({ jsx: closure_4, jsxs: hasOwnProperty } = jsxProd);
 const NativeStackNavigator = fn(9048);
 let closure_6 = NativeStackNavigator.createNativeStackNavigator();
-const createStyles = fn(5043);
+const createStyles = fn(5044);
 let obj3 = {
   header: {
     borderBottomWidth: 0,

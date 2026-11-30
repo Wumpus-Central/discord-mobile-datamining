@@ -1,8 +1,8 @@
 // discord_app/modules/parent_tools/native/FamilyCenterPendingLinks.tsx
 import nativeDefault from "../../../../discord_common/js/packages/tokens/native.tsx";
 import util from "../../../intl/index.native.tsx";
-import asyncRequireImpl from "../../../../_runtime/02120_asyncRequireImpl.js";
-import _modDef2847 from "../FamilyCenter.messages.js";
+import asyncRequireImpl from "../../../../_runtime/02121_asyncRequireImpl.js";
+import _modDef2848 from "../FamilyCenter.messages.js";
 import Text_Text from "../../../design/components/Text/native/Text.tsx";
 import ModalActionCreatorsDefault from "../../../actions/ModalActionCreators.tsx";
 import useUserLinks from "../hooks/useUserLinks.tsx";
@@ -16,7 +16,7 @@ import noop from "../../../../_runtime/metro/00019__.js";
 require = fn;
 function FamilyCenterPendingLinkRow(otherUser) {
   const tmp = closure_9();
-  otherUser.otherUser(8212);
+  otherUser.otherUser(8213);
   if (undefined === otherUser.otherUser) {
     return null;
   } else {
@@ -34,14 +34,14 @@ function FamilyCenterPendingLinkRow(otherUser) {
         children: null,
       };
       const obj3 = { name: str1 };
-      obj2.accessibilityLabel = intl3.formatToPlainString(_modDef2847.oUpA6X, obj3);
+      obj2.accessibilityLabel = intl3.formatToPlainString(_modDef2848.oUpA6X, obj3);
       obj2.onPress = function handleCancel() {
         ModalActionCreatorsDefault.pushLazy(asyncRequireImpl(16445, dependencyMap.paths), { otherUser: str });
       };
       obj2.style = tmp.actionButton;
-      const obj4 = { size: tmp5(1186).Icon.Sizes.SMALL, disableColor: true, source: _modDef16441 };
-      obj2.children = closure_5(tmp5(1186).Icon, obj4);
-      let tmp8Result = closure_5(tmp5(6152).PressableOpacity, obj2);
+      const obj4 = { size: tmp5(1187).Icon.Sizes.SMALL, disableColor: true, source: _modDef16441 };
+      obj2.children = closure_5(tmp5(1187).Icon, obj4);
+      let tmp8Result = closure_5(tmp5(6153).PressableOpacity, obj2);
       let tmp14 = closure_5;
     } else {
       let tmp12Result = null;
@@ -59,16 +59,16 @@ function FamilyCenterPendingLinkRow(otherUser) {
           children: null,
         };
         const obj5 = { name: str2 };
-        obj.accessibilityLabel = intl.formatToPlainString(_modDef2847.jc1Ip7, obj5);
+        obj.accessibilityLabel = intl.formatToPlainString(_modDef2848.jc1Ip7, obj5);
         obj.onPress = function handleAccept() {
           ModalActionCreatorsDefault.pushLazy(asyncRequireImpl(16443, dependencyMap.paths), { otherUser: str });
         };
         items = [,];
         ({ actionButton: arr[0], actionButtonFirst: arr[1] } = tmp);
         obj.style = items;
-        const obj6 = { size: tmp5(1186).Icon.Sizes.SMALL, disableColor: true, source: _modDef14515 };
-        obj.children = closure_5(tmp5(1186).Icon, obj6);
-        tmp12Result = closure_5(tmp5(6152).PressableOpacity, obj);
+        const obj6 = { size: tmp5(1187).Icon.Sizes.SMALL, disableColor: true, source: _modDef14515 };
+        obj.children = closure_5(tmp5(1187).Icon, obj6);
+        tmp12Result = closure_5(tmp5(6153).PressableOpacity, obj);
       }
       const items1 = [tmp12Result];
       tmp14 = closure_5;
@@ -86,14 +86,14 @@ function FamilyCenterPendingLinkRow(otherUser) {
         children: null,
       };
       const obj9 = { name: str3 };
-      obj8.accessibilityLabel = intl2.formatToPlainString(_modDef2847["4GtllP"], obj9);
+      obj8.accessibilityLabel = intl2.formatToPlainString(_modDef2848["4GtllP"], obj9);
       obj8.onPress = function handleDecline() {
         ModalActionCreatorsDefault.pushLazy(asyncRequireImpl(16444, dependencyMap.paths), { otherUser: str });
       };
       obj8.style = tmp.actionButton;
-      const obj10 = { size: tmp5(1186).Icon.Sizes.SMALL, disableColor: true, source: _modDef16441 };
-      obj8.children = tmp14(tmp5(1186).Icon, obj10);
-      items1[1] = tmp14(tmp5(6152).PressableOpacity, obj8);
+      const obj10 = { size: tmp5(1187).Icon.Sizes.SMALL, disableColor: true, source: _modDef16441 };
+      obj8.children = tmp14(tmp5(1187).Icon, obj10);
+      items1[1] = tmp14(tmp5(6153).PressableOpacity, obj8);
       obj7.children = items1;
       tmp8Result = closure_6(closure_7, obj7);
     }
@@ -103,10 +103,10 @@ function FamilyCenterPendingLinkRow(otherUser) {
   tmp4 = useIsInAdultAgeGroupDefault();
 }
 const View = fn(17).View;
-const UserLinkStatus = fn(8214).UserLinkStatus;
+const UserLinkStatus = fn(8215).UserLinkStatus;
 const jsxProd = fn(21);
 ({ jsx: hasOwnProperty, jsxs: closure_6, Fragment: metroImportDefault } = jsxProd);
-let createStyles = fn(5043);
+let createStyles = fn(5044);
 let obj2 = {
   container: { marginTop: 24 },
   content: {
@@ -118,7 +118,7 @@ let obj2 = {
   header: { marginBottom: 10 },
 };
 let closure_8 = createStyles.createStyles(obj2);
-createStyles = fn(5043);
+createStyles = fn(5044);
 let obj5 = { actionButton: null, actionButtonFirst: null };
 let size = {
   backgroundColor: nativeDefault.colors.BACKGROUND_SURFACE_HIGH,
@@ -146,7 +146,7 @@ export default function FamilyCenterPendingLinks() {
   const usersForLinkStatus = useUserLinks.useUsersForLinkStatus(UserLinkStatus.PENDING);
   useAgeSpecificText;
   const intl = util.intl;
-  intl.formatToPlainString(_modDef2847.IkAgkG, { count: usersForLinkStatus.length });
+  intl.formatToPlainString(_modDef2848.IkAgkG, { count: usersForLinkStatus.length });
   const intl2 = util.intl;
   let tmp7 = null;
   if (0 !== usersForLinkStatus.length) {

@@ -4,7 +4,7 @@ import nativeDefault from "../../../../discord_common/js/packages/tokens/native.
 import util from "../../../intl/index.native.tsx";
 import native from "../../../design/void/native.tsx";
 import AvatarUtilsDefault from "../../../utils/AvatarUtils.tsx";
-import asyncRequireImpl from "../../../../_runtime/02120_asyncRequireImpl.js";
+import asyncRequireImpl from "../../../../_runtime/02121_asyncRequireImpl.js";
 import Text_Text from "../../../design/components/Text/native/Text.tsx";
 import isForwardMessageDefault from "../../forwarding/isForwardMessage.tsx";
 import transitionToChannel from "../../routing/transitionToChannel.tsx";
@@ -80,7 +80,7 @@ function ReactionNotificationBodyWrapper(arg0) {
   dependencyMap = tmp3;
   const tmp4 = closure_13();
   noop = tmp4;
-  const AnimateEmoji = message(4868).AnimateEmoji;
+  const AnimateEmoji = message(4869).AnimateEmoji;
   const setting = AnimateEmoji.useSetting();
   const previewableMedia = message(10660).usePreviewableMedia(message);
   items = [setting, reaction, , ,];
@@ -287,7 +287,7 @@ const Constants = fn(1071);
 const Fonts = fn(1082).Fonts;
 const jsxProd = fn(21);
 ({ jsx: closure_10, Fragment: closure_11, jsxs: closure_12 } = jsxProd);
-const createStyles = fn(5043);
+const createStyles = fn(5044);
 let obj2 = {
   newContainerRoleDot: { paddingRight: 4, paddingTop: 0 },
   container: { flexDirection: "column" },
@@ -296,14 +296,14 @@ let obj2 = {
   italic: null,
   guildIcon: null,
 };
-let PlatformUtils = fn(1359);
+let PlatformUtils = fn(1360);
 let tmp5;
 if (!PlatformUtils.isIOS()) {
   let items = [{ translateY: 2 }];
   tmp5 = items;
 }
 obj2.imageEmoji = { height: 16, width: 16, transform: tmp5 };
-PlatformUtils = fn(1359);
+PlatformUtils = fn(1360);
 obj2.italic = {
   fontStyle: "italic",
   fontFamily: PlatformUtils.isIOS() ? Fonts.PRIMARY_NORMAL_ITALIC : Fonts.PRIMARY_MEDIUM_ITALIC,

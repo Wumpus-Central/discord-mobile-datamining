@@ -3,7 +3,7 @@ import asyncGeneratorStep from "../../../../_runtime/00005_asyncGeneratorStep.js
 import noop from "../../../../_runtime/metro/00019__.js";
 
 const require = fn;
-const ContentDismissActionType = fn(4889).ContentDismissActionType;
+const ContentDismissActionType = fn(4890).ContentDismissActionType;
 const size = fn(2);
 const result = size.fileFinishedImporting("modules/checkpoint/native/useCheckpointRelaunchCoachmark.tsx");
 
@@ -24,15 +24,15 @@ export function useCheckpointRelaunchCoachmarkProps(visibleContent) {
       onButtonPress: null,
     };
     const intl = visibleContent(1112).intl;
-    obj.title = intl.string(markAsDismissed(3495).gY1STb);
+    obj.title = intl.string(markAsDismissed(3496).gY1STb);
     const intl2 = visibleContent(1112).intl;
-    obj.description = intl2.string(markAsDismissed(3495)["Vlu+rH"]);
-    obj.visible = closure_0 === visibleContent(4876).DismissibleContent.BUILD_A_BEAR_RELAUNCH_COACHMARK;
+    obj.description = intl2.string(markAsDismissed(3496)["Vlu+rH"]);
+    obj.visible = closure_0 === visibleContent(4877).DismissibleContent.BUILD_A_BEAR_RELAUNCH_COACHMARK;
     obj.onDismiss = function onDismiss() {
       return markAsDismissed(constants.USER_DISMISS);
     };
     const intl3 = visibleContent(1112).intl;
-    obj.buttonLabel = intl3.string(markAsDismissed(3495).e3fPDg);
+    obj.buttonLabel = intl3.string(markAsDismissed(3496).e3fPDg);
     closure_0 = asyncGeneratorStep(async () => {
       if (c2 === 2) {
         c2 = 3;

@@ -13,7 +13,7 @@ get_ActivityIndicator = fn(17);
 ({ NativeModules: closure_4, Keyboard: hasOwnProperty } = get_ActivityIndicator);
 const PermissionStateType = fn(13390).PermissionStateType;
 const ME = fn(1071).ME;
-let closure_8 = fn(7872).NotificationAuthorizationStatus;
+let closure_8 = fn(7873).NotificationAuthorizationStatus;
 const NewUserTypes = fn(13708).NewUserTypes;
 let closure_10 = { REGISTER: "register", LOGIN: "login" };
 let c11 = null;
@@ -56,13 +56,13 @@ class AuthManager extends tmp3 {
               dependencyMap = 0;
               closure_129_0 = applyArgumentsResult;
               closure_1_5.dismiss();
-              if (tmp2(4888)()) {
+              if (tmp2(4889)()) {
                 applyArgumentsResult();
                 c4 = 3;
               } else {
                 c3 = 1;
                 c4 = 1;
-                const obj4 = { value: tmp2(7879).getNotificationAuthorizationStatus(), done: false };
+                const obj4 = { value: tmp2(7880).getNotificationAuthorizationStatus(), done: false };
                 return obj4;
               }
             }
@@ -115,8 +115,8 @@ class AuthManager extends tmp3 {
     };
     applyArgumentsResult.handleLoginWithConnection = function handleLoginWithConnection() {
       const result = applyArgumentsResult.handlePushNotificationOptIn(() => {
-        closure_1_0(8601).transitionToGuild(closure_1_7);
-        const obj = closure_1_0(8601);
+        closure_1_0(8602).transitionToGuild(closure_1_7);
+        const obj = closure_1_0(8602);
         closure_1_1(572).dispatch({ type: "DEFERRED_INVITE_SHOW" });
       });
     };

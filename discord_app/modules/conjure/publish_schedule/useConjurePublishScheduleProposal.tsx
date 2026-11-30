@@ -1,5 +1,5 @@
 // discord_app/modules/conjure/publish_schedule/useConjurePublishScheduleProposal.tsx
-import _modDef4245 from "../intl/ConjureUntranslated.messages.js";
+import _modDef4246 from "../intl/ConjureUntranslated.messages.js";
 import asyncGeneratorStep from "../../../../_runtime/00005_asyncGeneratorStep.js";
 import _slicedToArray from "../../../../_runtime/metro/00032__.js";
 import noop from "../../../../_runtime/metro/00019__.js";
@@ -8,7 +8,7 @@ import ConjureProjectStore from "../projects/ConjureProjectStore.tsx";
 const require = globalThis.__r;
 
 const require = fn;
-const canPublishProject = fn(6934).canPublishProject;
+const canPublishProject = fn(6935).canPublishProject;
 const size = fn(2);
 const result = size.fileFinishedImporting("modules/conjure/publish_schedule/useConjurePublishScheduleProposal.tsx");
 
@@ -115,7 +115,7 @@ export default function useConjurePublishScheduleProposal(arg0, trigger, arg2) {
   ) {
     let intl = tmp(1112).intl;
     const obj2 = { time: tmp(18558).formatPublishScheduleTime(trigger.next_run_at) };
-    formatToPlainStringResult = intl.formatToPlainString(_modDef4245.orZDqY, obj2);
+    formatToPlainStringResult = intl.formatToPlainString(_modDef4246.orZDqY, obj2);
     const tmpResult = tmp(18558);
   }
   let obj3 = { summary: null, firstPublish: null, status: null, error: null, onTurnOn: null };

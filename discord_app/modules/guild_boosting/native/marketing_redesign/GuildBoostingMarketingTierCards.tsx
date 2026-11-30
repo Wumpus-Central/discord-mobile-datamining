@@ -5,7 +5,7 @@ import native from "../../../../design/void/native.tsx";
 import ColorUtils from "../../../../utils/ColorUtils.tsx";
 import shared from "../../../../design/shared.tsx";
 import useThemeDefault from "../../../../hooks/useTheme.tsx";
-import LinearGradientDefault from "../../../../../_runtime/05598_LinearGradient.js";
+import LinearGradientDefault from "../../../../../_runtime/05599_LinearGradient.js";
 import Text_Text from "../../../../design/components/Text/native/Text.tsx";
 import Pressables from "../../../../design/void/Pressables/native/Pressables.tsx";
 import GuildBoostingUtils from "../../../../utils/GuildBoostingUtils.tsx";
@@ -16,7 +16,7 @@ import _modDef14804 from "../../../../../_runtime/metro/14804__.js";
 import _modDef14805 from "../../../../../_runtime/metro/14805__.js";
 import _slicedToArray from "../../../../../_runtime/metro/00032__.js";
 import noop from "../../../../../_runtime/metro/00019__.js";
-import 01654__ from "../../../../../_runtime/metro/01654__.js";
+import 01655__ from "../../../../../_runtime/metro/01655__.js";
 
 const require = globalThis.__r;
 
@@ -26,7 +26,7 @@ function TierFeatures(features) {
   _require = tmp;
   features = features.features;
   const isVisible = features.isVisible;
-  items = [closure_15, require("../../../../../_runtime/metro/01654__.js").withDelay, isVisible, 150, require("timing/timing").withTiming, require("../../../../../_runtime/metro/01654__.js").Easing];
+  items = [closure_15, require("../../../../../_runtime/metro/01655__.js").withDelay, isVisible, 150, require("timing/timing").withTiming, require("../../../../../_runtime/metro/01655__.js").Easing];
   _require = undefined;
   importDefault = undefined;
   dependencyMap = undefined;
@@ -56,7 +56,7 @@ function TierFeatures(features) {
   GuildBoostingMarketingTierCardsTsx1.__closure = items1;
   GuildBoostingMarketingTierCardsTsx1.__workletHash = 2524730626610;
   GuildBoostingMarketingTierCardsTsx1.__initData = tmp3;
-  const animatedStyle = require("../../../../../_runtime/metro/01654__.js").useAnimatedStyle(GuildBoostingMarketingTierCardsTsx1);
+  const animatedStyle = require("../../../../../_runtime/metro/01655__.js").useAnimatedStyle(GuildBoostingMarketingTierCardsTsx1);
   const obj2 = { accessibilityElementsHidden: !isVisible, importantForAccessibility: "no-hide-descendants", style: null, children: null };
   const items2 = [tmp.cardFeatures, , ];
   let cardFeaturesInvisible = !isVisible;
@@ -86,7 +86,7 @@ function TierFeatures(features) {
     obj.children = items1;
     return refs(View, obj, index);
   });
-  return closure_9(module_1654.View, obj2);
+  return closure_9(module_1655.View, obj2);
 }
 function GuildBoostingMarketingTierCard(ref) {
   const merged = Object.assign(ref, Object.assign({ ref: 0 }));
@@ -163,7 +163,7 @@ function GuildBoostingMarketingTierCard(ref) {
   const tmp8Result = GuildBoostingUtils;
   items5[1] = React6(ChevronLargeDownIcon, { color: nativeDefault.colors.WHITE, style: tmp2.cardFooterIcon });
   obj12.children = items5;
-  items3[2] = refs(module_1654.View, obj12);
+  items3[2] = refs(module_1655.View, obj12);
   obj5.children = items3;
   obj4.children = refs(Pressables.PressableHighlight, obj5);
   obj3.children = React6(View, obj4);
@@ -266,7 +266,7 @@ function GuildBoostingMarketingTierCard(ref) {
 const View = fn(17).View;
 const Constants = fn(1071);
 ({ AppliedGuildBoostsRequiredForBoostedGuildTier: closure_6, BoostedGuildTiers } = Constants);
-const BoostedGuildFeatures = fn(1389).BoostedGuildFeatures;
+const BoostedGuildFeatures = fn(1390).BoostedGuildFeatures;
 const jsxProd = fn(21);
 ({ jsx: closure_9, jsxs: closure_10, Fragment: closure_11 } = jsxProd);
 let obj = { tier: BoostedGuildTiers.TIER_1, features: null };
@@ -335,7 +335,7 @@ let obj4 = {
 items[3] = {
   orderCollapsed: 2,
   isIncluded: true,
-  IconComponent: fn(7167).VoiceNormalIcon,
+  IconComponent: fn(7168).VoiceNormalIcon,
   getCopy() {
     const intl = util.intl;
     const obj = { bitrate: null };
@@ -347,7 +347,7 @@ items[3] = {
 let obj5 = {
   orderCollapsed: 2,
   isIncluded: true,
-  IconComponent: fn(7167).VoiceNormalIcon,
+  IconComponent: fn(7168).VoiceNormalIcon,
   getCopy() {
     const intl = util.intl;
     const obj = { bitrate: null };
@@ -358,7 +358,7 @@ let obj5 = {
 };
 items[4] = {
   isIncluded: true,
-  IconComponent: fn(7163).StageIcon,
+  IconComponent: fn(7164).StageIcon,
   getCopy() {
     const intl = util.intl;
     return intl.formatToPlainString(util.t.Mrvzjg, { numStageSeats: BoostedGuildFeatures[BoostedGuildTiers.TIER_1].limits.stageVideoUsers });
@@ -366,7 +366,7 @@ items[4] = {
 };
 let obj6 = {
   isIncluded: true,
-  IconComponent: fn(7163).StageIcon,
+  IconComponent: fn(7164).StageIcon,
   getCopy() {
     const intl = util.intl;
     return intl.formatToPlainString(util.t.Mrvzjg, { numStageSeats: BoostedGuildFeatures[BoostedGuildTiers.TIER_1].limits.stageVideoUsers });
@@ -462,7 +462,7 @@ let obj11 = {
 };
 items[10] = {
   isIncluded: false,
-  IconComponent: fn(5739).LinkIcon,
+  IconComponent: fn(5740).LinkIcon,
   getCopy() {
     const intl = util.intl;
     return intl.string(util.t.adNGjW);
@@ -473,7 +473,7 @@ let items1 = [obj, , ];
 let obj13 = { tier: BoostedGuildTiers.TIER_2, features: null };
 let obj12 = {
   isIncluded: false,
-  IconComponent: fn(5739).LinkIcon,
+  IconComponent: fn(5740).LinkIcon,
   getCopy() {
     const intl = util.intl;
     return intl.string(util.t.adNGjW);
@@ -545,7 +545,7 @@ let obj16 = {
 };
 items2[3] = {
   isIncluded: true,
-  IconComponent: fn(7167).VoiceNormalIcon,
+  IconComponent: fn(7168).VoiceNormalIcon,
   getCopy() {
     const intl = util.intl;
     const obj = { bitrate: null };
@@ -556,7 +556,7 @@ items2[3] = {
 };
 let obj17 = {
   isIncluded: true,
-  IconComponent: fn(7167).VoiceNormalIcon,
+  IconComponent: fn(7168).VoiceNormalIcon,
   getCopy() {
     const intl = util.intl;
     const obj = { bitrate: null };
@@ -567,7 +567,7 @@ let obj17 = {
 };
 items2[4] = {
   isIncluded: true,
-  IconComponent: fn(7163).StageIcon,
+  IconComponent: fn(7164).StageIcon,
   getCopy() {
     const intl = util.intl;
     return intl.formatToPlainString(util.t.Mrvzjg, { numStageSeats: BoostedGuildFeatures[BoostedGuildTiers.TIER_2].limits.stageVideoUsers });
@@ -575,7 +575,7 @@ items2[4] = {
 };
 let obj18 = {
   isIncluded: true,
-  IconComponent: fn(7163).StageIcon,
+  IconComponent: fn(7164).StageIcon,
   getCopy() {
     const intl = util.intl;
     return intl.formatToPlainString(util.t.Mrvzjg, { numStageSeats: BoostedGuildFeatures[BoostedGuildTiers.TIER_2].limits.stageVideoUsers });
@@ -675,7 +675,7 @@ const obj23 = {
 };
 items2[10] = {
   isIncluded: false,
-  IconComponent: fn(5739).LinkIcon,
+  IconComponent: fn(5740).LinkIcon,
   getCopy() {
     const intl = util.intl;
     return intl.string(util.t.adNGjW);
@@ -686,7 +686,7 @@ items1[1] = obj13;
 const obj25 = { tier: BoostedGuildTiers.TIER_3, features: null };
 const obj24 = {
   isIncluded: false,
-  IconComponent: fn(5739).LinkIcon,
+  IconComponent: fn(5740).LinkIcon,
   getCopy() {
     const intl = util.intl;
     return intl.string(util.t.adNGjW);
@@ -757,7 +757,7 @@ const obj28 = {
 items3[3] = {
   orderCollapsed: 2,
   isIncluded: true,
-  IconComponent: fn(7167).VoiceNormalIcon,
+  IconComponent: fn(7168).VoiceNormalIcon,
   getCopy() {
     const intl = util.intl;
     const obj = { bitrate: null };
@@ -769,7 +769,7 @@ items3[3] = {
 const obj29 = {
   orderCollapsed: 2,
   isIncluded: true,
-  IconComponent: fn(7167).VoiceNormalIcon,
+  IconComponent: fn(7168).VoiceNormalIcon,
   getCopy() {
     const intl = util.intl;
     const obj = { bitrate: null };
@@ -781,7 +781,7 @@ const obj29 = {
 items3[4] = {
   orderCollapsed: 4,
   isIncluded: true,
-  IconComponent: fn(7163).StageIcon,
+  IconComponent: fn(7164).StageIcon,
   getCopy() {
     const intl = util.intl;
     return intl.formatToPlainString(util.t.Mrvzjg, { numStageSeats: BoostedGuildFeatures[BoostedGuildTiers.TIER_3].limits.stageVideoUsers });
@@ -790,7 +790,7 @@ items3[4] = {
 const obj30 = {
   orderCollapsed: 4,
   isIncluded: true,
-  IconComponent: fn(7163).StageIcon,
+  IconComponent: fn(7164).StageIcon,
   getCopy() {
     const intl = util.intl;
     return intl.formatToPlainString(util.t.Mrvzjg, { numStageSeats: BoostedGuildFeatures[BoostedGuildTiers.TIER_3].limits.stageVideoUsers });
@@ -889,7 +889,7 @@ const obj35 = {
 items3[10] = {
   orderCollapsed: 0,
   isIncluded: true,
-  IconComponent: fn(5739).LinkIcon,
+  IconComponent: fn(5740).LinkIcon,
   getCopy() {
     const intl = util.intl;
     return intl.string(util.t.adNGjW);
@@ -897,13 +897,13 @@ items3[10] = {
 };
 obj25.features = items3;
 items1[2] = obj25;
-const LinearGradient = module_1654.createAnimatedComponent(LinearGradientDefault);
-const createStyles = fn(5043);
+const LinearGradient = module_1655.createAnimatedComponent(LinearGradientDefault);
+const createStyles = fn(5044);
 const obj37 = { cardWrapper: { marginRight: 10, width: 290 }, card: null, cardContent: null, pressableWrapper: null, cardHeading: null, cardTierName: null, cardTierBoostcount: null, cardFeatures: null, cardFeaturesInvisible: null, cardFeaturesWrapper: null, cardFeature: null, cardFeatureExcluded: null, cardFeatureExcludedCopy: null, cardFeatureLast: null, cardsScroller: null, cardsScrollerContent: null, cardFeatureIcon: null, cardFooter: null, cardFooterIcon: null, cardTierBadge: null, cardTierBadgeCopy: null, sparkleStar: null, sparkleStarPointed: null, sparkleStarElongated: null, sparkleStarPointed1: null, sparkleStarPointed2: null, sparkleStarPointed3: null, sparkleStarElongated1: null, gradientHighlight: null, gradientHighlightTop: null, gradientHighlightBottom: null };
 const obj36 = {
   orderCollapsed: 0,
   isIncluded: true,
-  IconComponent: fn(5739).LinkIcon,
+  IconComponent: fn(5740).LinkIcon,
   getCopy() {
     const intl = util.intl;
     return intl.string(util.t.adNGjW);
@@ -933,7 +933,7 @@ const rect = { borderRadius: nativeDefault.radii.sm, paddingHorizontal: 8, paddi
 obj37.cardTierBadge = rect;
 obj37.cardTierBadgeCopy = { textTransform: "uppercase" };
 const obj41 = { flex: 1, marginTop: fn(14791).PROGRESS_BAR_SPACING };
-obj37.sparkleStar = { position: "absolute", tintColor: fn(6868).DARK_WHITE_500_LIGHT_GUILD_BOOSTING_PINK };
+obj37.sparkleStar = { position: "absolute", tintColor: fn(6869).DARK_WHITE_500_LIGHT_GUILD_BOOSTING_PINK };
 obj37.sparkleStarPointed = { height: 15, width: 18 };
 obj37.sparkleStarElongated = { height: 45, width: 23 };
 obj37.sparkleStarPointed1 = { top: -7, right: 35 };

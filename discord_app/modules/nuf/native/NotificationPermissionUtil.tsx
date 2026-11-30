@@ -167,7 +167,7 @@ let closure_14 = async function _requestPushNotificationPermission(arg0) {
               c6 = 1;
               const obj11 = {
                 value: closure_132_1(closure_132_2[14]).requestPermission((permission_granted) => {
-                  action_location(1256).track(constants.NOTIFICATION_PERMISSION_PREPROMPT_ACKED, {
+                  action_location(1257).track(constants.NOTIFICATION_PERMISSION_PREPROMPT_ACKED, {
                     action_type,
                     action_location,
                     permission_granted,
@@ -273,7 +273,7 @@ get_ActivityIndicator = fn(17);
 ({ NativeModules: closure_6, Platform: metroImportDefault } = get_ActivityIndicator);
 const EventActionType = fn(13391).EventActionType;
 const AnalyticEvents = fn(1071).AnalyticEvents;
-let closure_12 = fn(7872).NotificationAuthorizationStatus;
+let closure_12 = fn(7873).NotificationAuthorizationStatus;
 const size = fn(2);
 let result = size.fileFinishedImporting("modules/nuf/native/NotificationPermissionUtil.tsx");
 

@@ -5,7 +5,7 @@ import ApplicationFrecencyStore from "../../../../applications/ApplicationFrecen
 import ChannelStore from "../../../../../stores/ChannelStore.tsx";
 
 const require = fn;
-const constants = fn(4889).DismissibleContentGroupName;
+const constants = fn(4890).DismissibleContentGroupName;
 const size = fn(2);
 let result = size.fileFinishedImporting(
   "modules/app_launcher/native/onboarding/hooks/useAppLauncherOnboardingContent.tsx",
@@ -19,22 +19,22 @@ export default function useAppLauncherOnboardingContent(channelId) {
   obj.channel = channelId(504).useStateFromStores(items1, () => ChannelStore.getChannel(channelId));
   const tmp3 = useCanShowAppLauncherOnboardingDefault({ channelId });
   if (tmp3.canShowBotsBanner) {
-    items.push(tmp(4876).DismissibleContent.APP_LAUNCHER_ONBOARDING_BOTS_BANNER);
+    items.push(tmp(4877).DismissibleContent.APP_LAUNCHER_ONBOARDING_BOTS_BANNER);
   }
   if (tmp3.canShowAppsOrActivitiesBanner) {
     const push = items.push;
-    const DismissibleContent = tmp(4876).DismissibleContent;
+    const DismissibleContent = tmp(4877).DismissibleContent;
     if (
       (function useHasUsedActivities(channel) {
         channel = channel.channel;
-        let result = channelId(5075).useIsDismissibleContentDismissed_UNSAFE(
-          channelId(4876).DismissibleContent.APP_LAUNCHER_ONBOARDING_ACTIVITIES_BANNER,
+        let result = channelId(5076).useIsDismissibleContentDismissed_UNSAFE(
+          channelId(4877).DismissibleContent.APP_LAUNCHER_ONBOARDING_ACTIVITIES_BANNER,
         );
-        const obj = channelId(5075);
-        const result1 = channelId(5075).useIsDismissibleContentDismissed_UNSAFE(
-          channelId(4876).DismissibleContent.APP_LAUNCHER_ONBOARDING_APPS_BANNER,
+        const obj = channelId(5076);
+        const result1 = channelId(5076).useIsDismissibleContentDismissed_UNSAFE(
+          channelId(4877).DismissibleContent.APP_LAUNCHER_ONBOARDING_APPS_BANNER,
         );
-        const obj2 = channelId(5075);
+        const obj2 = channelId(5076);
         items = [ApplicationFrecencyStore];
         const stateFromStores = channelId(504).useStateFromStores(items, () =>
           applicationFrecencyWithoutLoadingLatest.getApplicationFrecencyWithoutLoadingLatest(),

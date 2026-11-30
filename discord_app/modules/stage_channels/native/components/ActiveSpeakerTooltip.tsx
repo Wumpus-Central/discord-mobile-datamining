@@ -12,7 +12,7 @@ const StageChannelListStore = fn(10562);
   StageChannelListStore);
 const jsxProd = fn(21);
 ({ jsx: closure_8, jsxs: closure_9 } = jsxProd);
-const createStyles = fn(5043);
+const createStyles = fn(5044);
 const obj = {
   container: { width: "100%", flexDirection: "column", alignItems: "center", justifyContent: "center" },
   participantItemContainer: {
@@ -74,7 +74,7 @@ export default noop.memo(function ActiveSpeakerTooltip(channel) {
         return items;
       },
       items1,
-      channel(6862).isVersionEqual,
+      channel(6863).isVersionEqual,
     ),
     1,
   )[0];
@@ -104,11 +104,11 @@ export default noop.memo(function ActiveSpeakerTooltip(channel) {
       const intl = tmp2(1112).intl;
       const obj8 = { count: first.length };
       obj7.children = intl.format(tmp2(1112).t["+dia6l"], obj8);
-      obj6.children = closure_8(tmp2(5634).Text, obj7);
+      obj6.children = closure_8(tmp2(5635).Text, obj7);
       items2[1] = closure_8(View, obj6);
       obj3.children = items2;
       obj2.children = closure_9(View, obj3);
-      tmp5 = closure_8(tmp2(6152).PressableOpacity, obj2);
+      tmp5 = closure_8(tmp2(6153).PressableOpacity, obj2);
     }
   }
   return tmp5;

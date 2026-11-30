@@ -1,7 +1,7 @@
 // discord_app/modules/quests/native/QuestDock/QuestDockUnenrolledHeader.tsx
 import nativeDefault from "../../../../../discord_common/js/packages/tokens/native.tsx";
 import util from "../../../../intl/index.native.tsx";
-import _mod1654 from "../../../../../_runtime/metro/01654__.js";
+import _mod1655 from "../../../../../_runtime/metro/01655__.js";
 import useThemeDefault from "../../../../hooks/useTheme.tsx";
 import Text_Text from "../../../../design/components/Text/native/Text.tsx";
 import spring_spring from "../../../../design/animation/reanimated/spring/spring.tsx";
@@ -18,7 +18,7 @@ import _modDef16800 from "../../../../../_runtime/metro/16800__.js";
 import QuestDockBackgroundBlurHeaderDefault from "QuestDockBackgroundBlurHeader.tsx";
 import noop from "../../../../../_runtime/metro/00019__.js";
 
-const _modDef1654 = _mod1654;
+const _modDef1655 = _mod1655;
 
 require = fn;
 function QuestDockAdvertiserAsset(uri) {
@@ -72,13 +72,13 @@ function QuestDockHeaderRewardTile() {
     importantForAccessibility: "no-hide-descendants",
     children: null,
   };
-  const animatedStyle = _mod1654.useAnimatedStyle(QuestDockUnenrolledHeaderTsx1);
+  const animatedStyle = _mod1655.useAnimatedStyle(QuestDockUnenrolledHeaderTsx1);
   const obj4 = { style: null, children: null };
   const items2 = [tmp.squareAssetOverlay, animatedStyle];
   obj4.style = items2;
   const size = { quest: questDockQuest, height: PX_40, width: PX_40, withAnimation: false };
   obj4.children = React5(QuestRewardTileDefault, size);
-  obj3.children = React5(_modDef1654.View, obj4);
+  obj3.children = React5(_modDef1655.View, obj4);
   return React5(View, obj3);
 }
 function QuestDockRewardLogotype(children) {
@@ -118,8 +118,8 @@ function QuestDockRewardLogotype(children) {
   QuestDockUnenrolledHeaderTsx2.__closure = items1;
   QuestDockUnenrolledHeaderTsx2.__workletHash = 8253036165059;
   QuestDockUnenrolledHeaderTsx2.__initData = tmp2;
-  const style = _mod1654.useAnimatedStyle(QuestDockUnenrolledHeaderTsx2);
-  return React5(_modDef1654.View, { style, children: children.children });
+  const style = _mod1655.useAnimatedStyle(QuestDockUnenrolledHeaderTsx2);
+  return React5(_modDef1655.View, { style, children: children.children });
 }
 function QuestDockOrbAmountCopy(orbCount) {
   const obj = {
@@ -134,7 +134,7 @@ function QuestDockOrbAmountCopy(orbCount) {
   return React5(Text_Text.Text, obj);
 }
 const View = fn(17).View;
-const QuestDockMode = fn(6871).QuestDockMode;
+const QuestDockMode = fn(6872).QuestDockMode;
 const QuestDockConstants = fn(16695);
 ({ QUEST_DOCK_MODE_CHANGE_PHYSICS_CLAMPED: closure_6, QUEST_DOCK_COLLAPSED_HEADER_PADDING_LEFT } = QuestDockConstants);
 const ThemeTypes = fn(1082).ThemeTypes;
@@ -144,7 +144,7 @@ const PX_40 = nativeDefault.space.PX_40;
 const PX_8 = nativeDefault.space.PX_8;
 const PX_10 = nativeDefault.space.PX_10;
 let closure_12 = QUEST_DOCK_COLLAPSED_HEADER_PADDING_LEFT + PX_40 + PX_8;
-const createStyles = fn(5043);
+const createStyles = fn(5044);
 let obj = {
   advertiserAsset: null,
   squareAsset: null,
@@ -222,7 +222,7 @@ export default noop.memo(function QuestDockUnenrolledHeader(squareAsset) {
     tmp10 = ThemeTypes;
   }
   const tmp11 = closure_13();
-  obj4 = questCreative(5050);
+  obj4 = questCreative(5051);
   const questGameLogotypeAssetUrl = questCreative(16689).useQuestGameLogotypeAssetUrl(questDockQuest);
   if ("bountyIllustration" === str2) {
     let tmp16 = closure_8(tmp(16796).QuestDockBountyOrbIllustration, {});
@@ -244,7 +244,7 @@ export default noop.memo(function QuestDockUnenrolledHeader(squareAsset) {
     };
     const intl = tmp(1112).intl;
     obj6.children = intl.string(tmp(1112).t["3mgEQf"]);
-    tmp16 = closure_8(tmp(5634).Text, obj6);
+    tmp16 = closure_8(tmp(5635).Text, obj6);
   }
   const tmp15Result = tmp15(QuestGameLogotypeDefault, {
     assetUrl: questGameLogotypeAssetUrl,
@@ -263,7 +263,7 @@ export default noop.memo(function QuestDockUnenrolledHeader(squareAsset) {
       style: tmp11.advertiserNameText,
       children: questDockQuest.config.messages.gamePublisher,
     };
-    obj9.children = tmp15(tmp(5634).Text, obj10);
+    obj9.children = tmp15(tmp(5635).Text, obj10);
     let tmp15Result4 = tmp15(View, obj9);
     const tmpResult2 = tmp(9905);
   } else if ("reward" === str) {

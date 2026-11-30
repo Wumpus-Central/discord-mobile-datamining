@@ -15,7 +15,7 @@ let closure_8 = {
   user: "Array",
   profile: "formatToPlainString",
   wishlistId: "defineProperty",
-  wishlist: "nl-SR",
+  wishlist: "nl-SX",
   updatedAt: "nl",
   storedUpdatedAt: false,
   fetching: null,

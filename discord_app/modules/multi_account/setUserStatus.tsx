@@ -19,7 +19,7 @@ let closure_7 = async function _setUserStatus() {
   await PreloadedUserSettingsActionCreators.updateAsync(
     "status",
     async (statusCreatedAtMs) => {
-      const StringValue = value(1226).StringValue;
+      const StringValue = value(1227).StringValue;
       statusCreatedAtMs.status = StringValue.create({ value });
       statusCreatedAtMs.statusExpiresAtMs = statusExpiresAtMs;
       if (closure_1_1 === value) {
@@ -28,7 +28,7 @@ let closure_7 = async function _setUserStatus() {
         }
         statusCreatedAtMs.statusCreatedAtMs = statusCreatedAtMs;
       }
-      const UInt64Value = value(1226).UInt64Value;
+      const UInt64Value = value(1227).UInt64Value;
       statusCreatedAtMs = UInt64Value.create({ value: "" + Date.now() });
       const obj = { value };
       const obj2 = { value: "" + Date.now() };
@@ -36,7 +36,7 @@ let closure_7 = async function _setUserStatus() {
     closure_130_0(closure_130_2[7]).UserSettingsDelay.INFREQUENT_USER_ACTION,
   );
   closure_129_6 = (function getStatusUpdateAnnouncement(DND, arg1) {
-    const humanizeStatusResult = value(5099).humanizeStatus(DND);
+    const humanizeStatusResult = value(5100).humanizeStatus(DND);
     if ("0" === arg1) {
       const intl3 = value(1112).intl;
       const obj2 = { statusLabel: humanizeStatusResult };
@@ -55,7 +55,7 @@ let closure_7 = async function _setUserStatus() {
       }
       return formatToPlainStringResult;
     }
-    const obj = value(5099);
+    const obj = value(5100);
   })(closure_129_0, closure_129_5);
   const AccessibilityAnnouncer = closure_130_0(closure_130_2[9]).AccessibilityAnnouncer;
   AccessibilityAnnouncer.announce(closure_129_6);

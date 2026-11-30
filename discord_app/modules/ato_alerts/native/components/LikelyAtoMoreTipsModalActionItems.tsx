@@ -23,6 +23,6 @@ export default function LikelyAtoMoreTipsModalActionItems(senderId) {
   obj3.subLabel = intl2.string(senderId(1112).t.w2ve0t);
   obj3.onPress = senderId.handleMutePressed;
   obj3.icon = jsx(senderId(11507).BellSlashIcon, {});
-  obj2.children = jsx(senderId(6144).TableRow, { label: null, subLabel: null, onPress: null, icon: null });
-  return jsx(senderId(6140).TableRowGroup, { hasIcons: true, children: null });
+  obj2.children = jsx(senderId(6145).TableRow, { label: null, subLabel: null, onPress: null, icon: null });
+  return jsx(senderId(6141).TableRowGroup, { hasIcons: true, children: null });
 }

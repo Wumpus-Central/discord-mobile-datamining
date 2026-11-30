@@ -5,8 +5,8 @@ import AnalyticsUtilsDefault from "../../../utils/AnalyticsUtils.tsx";
 import DisplayNameStylesUtils from "../DisplayNameStylesUtils.tsx";
 import DisplayNameEffect from "../../../../discord_common/js/shared/shared-constants/DisplayNameEffect.tsx";
 import useSafeAreaInsetsDefault from "../../safe_area/useSafeAreaInsets.native.tsx";
-import _modDef1654 from "../../../../_runtime/metro/01654__.js";
-import asyncRequireImpl from "../../../../_runtime/02120_asyncRequireImpl.js";
+import _modDef1655 from "../../../../_runtime/metro/01655__.js";
+import asyncRequireImpl from "../../../../_runtime/02121_asyncRequireImpl.js";
 import ActionSheetActionCreatorsDefault from "../../action_sheet/native/ActionSheetActionCreators.tsx";
 import HapticUtils from "../../haptics/HapticUtils.native.tsx";
 import UserProfileActionCreators from "../../user_profile/UserProfileActionCreators.tsx";
@@ -40,10 +40,10 @@ function ApplyButton(onPress) {
   DisplayNameStylesEditScreenTsx1.__closure = items2;
   DisplayNameStylesEditScreenTsx1.__workletHash = 11149120055604;
   DisplayNameStylesEditScreenTsx1.__initData = tmp5;
-  const animatedProps = require("../../../../_runtime/metro/01654__.js").useAnimatedProps(
+  const animatedProps = require("../../../../_runtime/metro/01655__.js").useAnimatedProps(
     DisplayNameStylesEditScreenTsx1,
   );
-  const obj2 = require("../../../../_runtime/metro/01654__.js");
+  const obj2 = require("../../../../_runtime/metro/01655__.js");
   const items3 = [closure_19, visible, nativeDefault, stateFromStores, require("spring/spring").withSpring, closure_12];
   _require = undefined;
   importDefault = undefined;
@@ -109,7 +109,7 @@ function ApplyButton(onPress) {
   DisplayNameStylesEditScreenTsx2.__workletHash = 4978276148126;
   DisplayNameStylesEditScreenTsx2.__initData = tmp8;
   const items5 = [onPress];
-  const animatedStyle = require("../../../../_runtime/metro/01654__.js").useAnimatedStyle(
+  const animatedStyle = require("../../../../_runtime/metro/01655__.js").useAnimatedStyle(
     DisplayNameStylesEditScreenTsx2,
   );
   const callback = noop.useCallback(() => {
@@ -123,19 +123,19 @@ function ApplyButton(onPress) {
   obj5.text = intl.string(require("util").t["1Qm822"]);
   obj5.loading = onPress.loading;
   obj4.children = closure_13(require("components/Button/Button").Button, obj5);
-  obj3.children = closure_13(_modDef1654.View, obj4);
-  return closure_13(_modDef1654.View, obj3);
+  obj3.children = closure_13(_modDef1655.View, obj4);
+  return closure_13(_modDef1655.View, obj3);
 }
 get_ActivityIndicator = fn(17);
 ({ View: hasOwnProperty, ScrollView: closure_6, Pressable: metroImportDefault } = get_ActivityIndicator);
-const EFFECT_ORDER = fn(1396).EFFECT_ORDER;
+const EFFECT_ORDER = fn(1397).EFFECT_ORDER;
 const AnalyticEvents = fn(1071).AnalyticEvents;
-let closure_12 = fn(1625).MEDIA_PICKER_SEND_BUTTON_SPRING;
+let closure_12 = fn(1626).MEDIA_PICKER_SEND_BUTTON_SPRING;
 const jsxProd = fn(21);
 ({ jsx: map1, jsxs: closure_14 } = jsxProd);
-let items = [fn(1398).DisplayNameEffect.GRADIENT, fn(1398).DisplayNameEffect.GUMMY, fn(1398).DisplayNameEffect.PRISM];
+let items = [fn(1399).DisplayNameEffect.GRADIENT, fn(1399).DisplayNameEffect.GUMMY, fn(1399).DisplayNameEffect.PRISM];
 let closure_16 = { overrideSettings: true };
-const createStyles = fn(5043);
+const createStyles = fn(5044);
 let obj2 = {
   container: { flex: 1, backgroundColor: nativeDefault.colors.BACKGROUND_BASE_LOW },
   contentContainer: null,

@@ -1,5 +1,5 @@
 // discord_app/modules/voice_panel/native/hooks/useControlsTranslation.tsx
-import _mod1654 from "../../../../../_runtime/metro/01654__.js";
+import _mod1655 from "../../../../../_runtime/metro/01655__.js";
 import spring_spring from "../../../../design/animation/reanimated/spring/spring.tsx";
 import VoicePanelStateContextDefault from "../VoicePanelStateContext.tsx";
 import noop from "../../../../../_runtime/metro/00019__.js";
@@ -50,5 +50,5 @@ export default function useControlsTranslation(arg0, arg1, arg2) {
   useControlsTranslationTsx1.__closure = items1;
   useControlsTranslationTsx1.__workletHash = 16744357992443;
   useControlsTranslationTsx1.__initData = tmp;
-  return _mod1654.useAnimatedStyle(useControlsTranslationTsx1);
+  return _mod1655.useAnimatedStyle(useControlsTranslationTsx1);
 }

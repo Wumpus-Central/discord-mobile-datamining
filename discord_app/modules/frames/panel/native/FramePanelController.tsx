@@ -7,8 +7,8 @@ import ApplicationStore from "../../../applications/ApplicationStore.tsx";
 import FramesStore from "../../FramesStore.tsx";
 
 require = fn;
-const asLaunched = fn(6937).asLaunched;
-const ActivityPanelModes = fn(5669).ActivityPanelModes;
+const asLaunched = fn(6938).asLaunched;
+const ActivityPanelModes = fn(5670).ActivityPanelModes;
 const jsx = fn(21).jsx;
 const size = fn(2);
 let result = size.fileFinishedImporting("modules/frames/panel/native/FramePanelController.tsx");

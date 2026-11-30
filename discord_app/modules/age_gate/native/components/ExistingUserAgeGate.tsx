@@ -16,7 +16,7 @@ const Constants = fn(1071);
 ({ AnalyticEvents: closure_11, HelpdeskArticles: closure_12 } = Constants);
 const jsxProd = fn(21);
 ({ jsx: map1, jsxs: closure_14 } = jsxProd);
-const createStyles = fn(5043);
+const createStyles = fn(5044);
 let closure_15 = createStyles.createStyles({ container: { flex: 1, padding: 16, alignItems: "center", justifyContent: "center" }, header: { marginBottom: 8, textAlign: "center" }, body: { textAlign: "center", lineHeight: 20, marginBottom: 16 }, inputGroup: { marginBottom: 16, width: "100%" }, buttonWrapper: { width: "100%" } });
 const size = fn(2);
 const result = size.fileFinishedImporting("modules/age_gate/native/components/ExistingUserAgeGate.tsx");
@@ -153,7 +153,7 @@ export default function ExistingUserAgeGate(source) {
             return obj3;
           } else {
             v1(38)(null != date, "Cannot submit null birthday.");
-            const diffResult = v1(2169)().diff(date, "years");
+            const diffResult = v1(2170)().diff(date, "years");
             if (diffResult < 18) {
               const obj4 = {
                 source,
@@ -169,7 +169,7 @@ export default function ExistingUserAgeGate(source) {
               const obj5 = { value: submitBirthday(date), done: false };
               return obj5;
             }
-            const obj6 = v1(2169)();
+            const obj6 = v1(2170)();
           }
         } else if (arg0 === 1) {
           c0 = 3;

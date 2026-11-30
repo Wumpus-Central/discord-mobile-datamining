@@ -26,11 +26,11 @@ function DCDChatList() {
   const obj = navigationTTIContentPainted(12573);
   obj3.children = closure_5(navigationTTIContentPainted(12580).TTIFirstContentfulPaint, { label: "chat_list_android" });
   obj2.children = closure_5(ChatListNativeComponentDefault, obj3);
-  return closure_5(navigationTTIContentPainted(5303).GestureDetector, obj2);
+  return closure_5(navigationTTIContentPainted(5304).GestureDetector, obj2);
 }
 const jsxProd = fn(21);
 ({ jsx: hasOwnProperty, jsxs: closure_6 } = jsxProd);
-const createStyles = fn(5043);
+const createStyles = fn(5044);
 let closure_7 = createStyles.createStyles({ chatList: { flex: 1 } });
 const size = fn(2);
 const result = size.fileFinishedImporting("modules/chat/native/Chat.android.tsx");

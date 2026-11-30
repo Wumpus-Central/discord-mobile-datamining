@@ -6,14 +6,14 @@ import SoundboardStore from "../../../soundboard/SoundboardStore.tsx";
 import UserStore from "../../../../stores/UserStore.tsx";
 
 require = fn;
-let Constants = fn(5797);
+let Constants = fn(5798);
 ({ RPC_SCOPE_CONFIG, RPC_LOCAL_SCOPE } = Constants);
 Constants = fn(1082);
 ({ RPCCommands, RPCErrors: closure_6 } = Constants);
 let obj = {};
 let obj2 = { scope: null, handler: null };
 let obj3 = {};
-let items = [fn(5781).OAuth2Scopes.RPC, RPC_LOCAL_SCOPE];
+let items = [fn(5782).OAuth2Scopes.RPC, RPC_LOCAL_SCOPE];
 obj3[RPC_SCOPE_CONFIG.ANY] = items;
 obj2.scope = obj3;
 obj2.handler = function handler() {
@@ -32,7 +32,7 @@ obj2.handler = function handler() {
 obj[RPCCommands.GET_SOUNDBOARD_SOUNDS] = obj2;
 let obj4 = { scope: null, validation: null, handler: null };
 let obj5 = {};
-const items1 = [fn(5781).OAuth2Scopes.RPC, fn(5781).OAuth2Scopes.RPC_VOICE_WRITE];
+const items1 = [fn(5782).OAuth2Scopes.RPC, fn(5782).OAuth2Scopes.RPC_VOICE_WRITE];
 obj5[RPC_SCOPE_CONFIG.ALL] = items1;
 obj4.scope = obj5;
 obj4.validation = function validation(string) {
@@ -98,12 +98,12 @@ obj4.handler = function handler(args) {
           closure_128_3 = result;
           if (null == closure_128_2) {
             const obj8 = { errorCode: constants.INVALID_CHANNEL };
-            const tmp52 = new tmp5(7644)(obj8, "Invalid Channel.");
+            const tmp52 = new tmp5(7645)(obj8, "Invalid Channel.");
             throw tmp52;
           } else if (closure_128_3) {
             if (tmp5(10415)(closure_128_2)) {
               if (null != sound2) {
-                items = [tmp5(6380).RPC];
+                items = [tmp5(6381).RPC];
                 tmp2(10406).playSound(sound2, closure_128_2.id, items);
                 const obj4 = tmp2(10406);
               }
@@ -111,12 +111,12 @@ obj4.handler = function handler(args) {
               return { value: "JSON", done: "JSON" };
             } else {
               const obj9 = { errorCode: constants.INVALID_PERMISSIONS };
-              const tmp32 = new tmp5(7644)(obj9, "Invalid Permissions.");
+              const tmp32 = new tmp5(7645)(obj9, "Invalid Permissions.");
               throw tmp32;
             }
           } else {
             const obj10 = { errorCode: constants.INVALID_SOUND };
-            const tmp22 = new tmp5(7644)(obj10, "Invalid Sound.");
+            const tmp22 = new tmp5(7645)(obj10, "Invalid Sound.");
             throw tmp22;
           }
         }

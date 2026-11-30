@@ -5,8 +5,8 @@ import noop from "../../../../../_runtime/metro/00019__.js";
 
 require = fn;
 const Routes = fn(1071).Routes;
-const StaticChannelRoute = fn(4899).StaticChannelRoute;
-const ContentDismissActionType = fn(4889).ContentDismissActionType;
+const StaticChannelRoute = fn(4900).StaticChannelRoute;
+const ContentDismissActionType = fn(4890).ContentDismissActionType;
 const jsx = fn(21).jsx;
 const size = fn(2);
 const result = size.fileFinishedImporting(

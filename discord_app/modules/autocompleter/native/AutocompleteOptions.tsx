@@ -15,7 +15,7 @@ import apply from "../../../../_runtime/00012_apply.js";
 require = fn;
 const Constants = fn(1071);
 ({ AutoCompleteResultTypes: closure_10, MAX_AUTOCOMPLETE_RESULTS: closure_11 } = Constants);
-const ChannelAutocompleteConstants = fn(7074);
+const ChannelAutocompleteConstants = fn(7075);
 ({
   MENTION_SENTINEL: closure_12,
   EMOJI_SENTINEL: map1,
@@ -23,10 +23,10 @@ const ChannelAutocompleteConstants = fn(7074);
   COMMAND_SENTINEL: closure_15,
 } = ChannelAutocompleteConstants);
 const AutocompleteTypes = fn(10872).AutocompleteTypes;
-const EmojiConstants = fn(1390);
+const EmojiConstants = fn(1391);
 ({ EmojiIntention: closure_17, EMOJI_MAX_LENGTH: closure_18, EMOJI_URL_BASE_SIZE: closure_19 } = EmojiConstants);
 let c20 = false;
-const executeCommand = apply.debounce(executeCommandDefault, fn(7073).AUTOCOMPLETE_OPTION_DEBOUNCE_TIME, {
+const executeCommand = apply.debounce(executeCommandDefault, fn(7074).AUTOCOMPLETE_OPTION_DEBOUNCE_TIME, {
   leading: true,
   trailing: true,
 });
@@ -321,8 +321,8 @@ export function getAutocompleteOptions(channel, arg1) {
                     const obj4 = { id: null, animated: null, size: null };
                     ({ id: obj3.id, animated: obj3.animated } = name);
                     obj4.size = size;
-                    let url = flag(1413).getEmojiURL(obj4);
-                    const obj2 = flag(1413);
+                    let url = flag(1414).getEmojiURL(obj4);
+                    const obj2 = flag(1414);
                   } else {
                     url = name.url;
                   }

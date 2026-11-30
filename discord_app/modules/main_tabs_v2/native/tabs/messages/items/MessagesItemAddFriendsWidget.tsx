@@ -229,7 +229,7 @@ const InstantInviteSources = fn(1071).InstantInviteSources;
 const jsxProd = fn(21);
 ({ jsx: metroImportDefault, jsxs: closure_8 } = jsxProd);
 const sum = fn(14075).ICON_ACTION_BUTTON_SIZE + nativeDefault.space.PX_16;
-const createStyles = fn(5043);
+const createStyles = fn(5044);
 let obj = {
   container: {
     height: sum,

@@ -102,7 +102,7 @@ const ContactSyncModalStore = fn(13679);
 } = ContactSyncModalStore);
 let closure_10 = fn(13708).NUF_DISCOVERABILITY_MODAL_KEY;
 const PlatformTypes = fn(1071).PlatformTypes;
-let closure_12 = fn(7335).IN_APP_GUILD_TEMPLATES_MODAL_KEY;
+let closure_12 = fn(7336).IN_APP_GUILD_TEMPLATES_MODAL_KEY;
 const size = fn(2);
 let result = size.fileFinishedImporting("modules/nuf/native/NUFActionCreators.tsx");
 

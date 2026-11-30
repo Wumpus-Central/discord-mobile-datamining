@@ -8,7 +8,7 @@ import _slicedToArray from "../../../../../_runtime/metro/00032__.js";
 import noop from "../../../../../_runtime/metro/00019__.js";
 
 require = fn;
-let closure_5 = fn(7073).APPLICATION_COMMAND_PERMISSIONS_LIMIT;
+let closure_5 = fn(7074).APPLICATION_COMMAND_PERMISSIONS_LIMIT;
 const size = fn(2);
 const result = size.fileFinishedImporting(
   "modules/guild_settings/integrations/permission/useAddCommandPermissions.tsx",

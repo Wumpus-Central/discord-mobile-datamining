@@ -37,7 +37,7 @@ function getViewerProductId(subscription) {
   }
 }
 const useNativeCheckoutStore = fn(9119).useNativeCheckoutStore;
-const PremiumTypes = fn(1389).PremiumTypes;
+const PremiumTypes = fn(1390).PremiumTypes;
 let closure_6 = { priceString: null, failure: null };
 const size = fn(2);
 let result = size.fileFinishedImporting("modules/premium/native/hooks/usePremiumTier2DeltaPriceString.tsx");
@@ -81,7 +81,7 @@ export function usePremiumTier2DeltaPriceString(plan, subscription, currencyCode
     if (!tmp7) {
       if (null != currencyCode) {
         if (null != stateFromStores) {
-          const platformName = tmp4(1379).getPlatformName();
+          const platformName = tmp4(1380).getPlatformName();
           if (currencyCode.currencyCode !== stateFromStores.currencyCode) {
             let obj3 = { priceString: null, failure: null };
             const obj4 = {
@@ -101,12 +101,12 @@ export function usePremiumTier2DeltaPriceString(plan, subscription, currencyCode
                   result = diff / 100;
                 }
                 const obj5 = { priceString: null, failure: null };
-                tmp4Result7 = tmp4(1379);
-                obj5.priceString = tmp4(6325).formatPrice(result, currencyCode.currencyCode, {
+                tmp4Result7 = tmp4(1380);
+                obj5.priceString = tmp4(6326).formatPrice(result, currencyCode.currencyCode, {
                   convertToMajorUnits: false,
                 });
                 obj6 = obj5;
-                const tmp4Result8 = tmp4(6325);
+                const tmp4Result8 = tmp4(6326);
               }
             }
             obj6 = { priceString: null, failure: null };
@@ -118,7 +118,7 @@ export function usePremiumTier2DeltaPriceString(plan, subscription, currencyCode
             };
             obj6.failure = obj7;
           }
-          const tmp4Result = tmp4(1379);
+          const tmp4Result = tmp4(1380);
         }
       }
       obj6 = closure_6;
@@ -151,10 +151,10 @@ export function usePremiumTier2DeltaPriceString(plan, subscription, currencyCode
                     const diff1 = addOnPrice.majorUnits - addOnPrice1.majorUnits;
                     if (diff1 > 0) {
                       const obj8 = {
-                        priceString: tmp4(6325).formatPrice(diff1, addOnPrice.currency, { convertToMajorUnits: false }),
+                        priceString: tmp4(6326).formatPrice(diff1, addOnPrice.currency, { convertToMajorUnits: false }),
                         failure: null,
                       };
-                      const tmp4Result11 = tmp4(6325);
+                      const tmp4Result11 = tmp4(6326);
                     }
                   }
                   const tmp4Result10 = tmp4(9152);
@@ -162,12 +162,12 @@ export function usePremiumTier2DeltaPriceString(plan, subscription, currencyCode
               }
             }
             const obj9 = {
-              priceString: tmp4(6325).formatPrice(addOnPrice.majorUnits, addOnPrice.currency, {
+              priceString: tmp4(6326).formatPrice(addOnPrice.majorUnits, addOnPrice.currency, {
                 convertToMajorUnits: false,
               }),
               failure: null,
             };
-            const tmp4Result12 = tmp4(6325);
+            const tmp4Result12 = tmp4(6326);
           }
         }
       }

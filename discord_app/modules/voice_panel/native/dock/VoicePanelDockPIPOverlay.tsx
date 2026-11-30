@@ -1,6 +1,6 @@
 // discord_app/modules/voice_panel/native/dock/VoicePanelDockPIPOverlay.tsx
 import nativeDefault from "../../../../../discord_common/js/packages/tokens/native.tsx";
-import _mod1707 from "../../../../../_runtime/metro/01707__.js";
+import _mod1708 from "../../../../../_runtime/metro/01708__.js";
 import timing_timing from "../../../../design/animation/reanimated/timing/timing.tsx";
 import PerceptualVolumeUtils from "../../../../utils/PerceptualVolumeUtils.tsx";
 import NativeViewDefault from "../../../core/native/NativeView.tsx";
@@ -29,7 +29,7 @@ function StreamVolumeSlider(stacked) {
   const tmp = closure_16();
   const tmp4Result = useMuteAwareLocalVolumeDefault(
     stacked.ownerId,
-    handleVolumeChange(5868).MediaEngineContextTypes.STREAM,
+    handleVolumeChange(5869).MediaEngineContextTypes.STREAM,
   );
   handleVolumeChange = tmp4Result.handleVolumeChange;
   items = [handleVolumeChange];
@@ -40,12 +40,12 @@ function StreamVolumeSlider(stacked) {
   );
   obj.Icon = handleVolumeChange(19561).VoiceLowIcon;
   const tmp9 = closure_9(VolumeIcon, obj);
-  const tmp10 = closure_9(VolumeIcon, { Icon: handleVolumeChange(7167).VoiceNormalIcon });
+  const tmp10 = closure_9(VolumeIcon, { Icon: handleVolumeChange(7168).VoiceNormalIcon });
   const obj3 = { style: stacked ? tmp.stackedSlider : tmp.slider, children: null };
-  obj2 = { Icon: handleVolumeChange(7167).VoiceNormalIcon };
+  obj2 = { Icon: handleVolumeChange(7168).VoiceNormalIcon };
   const obj4 = { value: null, maxValue: null, onChange: null, formatValue: null, accessibilityLabel: null };
   const tmp11 = NativeViewDefault;
-  obj4.value = handleVolumeChange(6004).amplitudeToPerceptual(tmp4Result.effectiveVolume);
+  obj4.value = handleVolumeChange(6005).amplitudeToPerceptual(tmp4Result.effectiveVolume);
   obj4.maxValue = maxValue;
   obj4.onChange = callback;
   obj4.formatValue = function formatValue(arg0) {
@@ -76,16 +76,16 @@ function StreamVolumeSlider(stacked) {
   return tmp13Result;
 }
 const StyleSheet = fn(17).StyleSheet;
-const maxValue = fn(5855).MAX_EMBEDDED_VOLUME_PERCEPTUAL;
+const maxValue = fn(5856).MAX_EMBEDDED_VOLUME_PERCEPTUAL;
 const jsxProd = fn(21);
 ({ jsx: closure_9, jsxs: closure_10, Fragment: closure_11 } = jsxProd);
 const VoicePanelDockPIPOverlayModes = { HIDDEN: "HIDDEN", CONTROLS: "CONTROLS", VOLUME: "VOLUME" };
 let obj2 = { duration: 100 };
-const FadeIn = fn(1654).FadeIn;
+const FadeIn = fn(1655).FadeIn;
 let closure_14 = FadeIn.duration(obj2.duration);
-const FadeOut = fn(1654).FadeOut;
+const FadeOut = fn(1655).FadeOut;
 let closure_15 = FadeOut.duration(obj2.duration);
-const createStyles = fn(5043);
+const createStyles = fn(5044);
 let obj3 = {
   modeContent: null,
   row: null,
@@ -114,13 +114,13 @@ let obj6 = {
   justifyContent: "space-between",
   gap: nativeDefault.space.PX_8,
 };
-obj3.bottomRow = { height: fn(5647).SMALL_BUTTON_HEIGHT };
+obj3.bottomRow = { height: fn(5648).SMALL_BUTTON_HEIGHT };
 obj3.rowEnd = { justifyContent: "flex-end" };
-let obj7 = { height: fn(5647).SMALL_BUTTON_HEIGHT };
+let obj7 = { height: fn(5648).SMALL_BUTTON_HEIGHT };
 obj3.volumeContent = { justifyContent: "flex-end", backgroundColor: nativeDefault.colors.BACKGROUND_SCRIM };
 let size = {
-  width: fn(5647).SMALL_BUTTON_HEIGHT,
-  height: fn(5647).SMALL_BUTTON_HEIGHT,
+  width: fn(5648).SMALL_BUTTON_HEIGHT,
+  height: fn(5648).SMALL_BUTTON_HEIGHT,
   alignItems: "center",
   justifyContent: "center",
 };
@@ -167,14 +167,14 @@ export default noop.memo(function VoicePanelDockPIPOverlay(ownerId) {
     tmp9(mode);
   }
   const tmp7 = _slicedToArray(sharedValue.useState(tmp6), 2);
-  sharedValue = require("../../../../../_runtime/metro/01654__.js").useSharedValue(0);
+  sharedValue = require("../../../../../_runtime/metro/01655__.js").useSharedValue(0);
   items = [sharedValue, mode !== sharedValue.HIDDEN];
   const effect = obj.useEffect(() => {
     let num = 0;
     if (closure_2) {
       num = 1;
     }
-    items = [closure_19, closure_2, _mod1707.scheduleOnRN, c3];
+    items = [closure_19, closure_2, _mod1708.scheduleOnRN, c3];
     c0 = undefined;
     c1 = undefined;
     c2 = undefined;
@@ -199,7 +199,7 @@ export default noop.memo(function VoicePanelDockPIPOverlay(ownerId) {
       timing_timing.withTiming(num, obj2, "respect-motion-settings", VoicePanelDockPIPOverlayTsx1),
     );
   }, items);
-  obj2 = require("../../../../../_runtime/metro/01654__.js");
+  obj2 = require("../../../../../_runtime/metro/01655__.js");
   let items1 = [closure_20, sharedValue];
   _require = undefined;
   [tmp15, tmp16] = items1;
@@ -213,10 +213,10 @@ export default noop.memo(function VoicePanelDockPIPOverlay(ownerId) {
   VoicePanelDockPIPOverlayTsx2.__closure = items2;
   VoicePanelDockPIPOverlayTsx2.__workletHash = 227068674039;
   VoicePanelDockPIPOverlayTsx2.__initData = tmp15;
-  const animatedStyle = require("../../../../../_runtime/metro/01654__.js").useAnimatedStyle(
+  const animatedStyle = require("../../../../../_runtime/metro/01655__.js").useAnimatedStyle(
     VoicePanelDockPIPOverlayTsx2,
   );
-  const obj3 = require("../../../../../_runtime/metro/01654__.js");
+  const obj3 = require("../../../../../_runtime/metro/01655__.js");
   const pIPState = require("VoicePanelPIPStateContext").usePIPState();
   const tmp12Result = require("VoicePanelPIPStateContext");
   const tmp2Result = useStateFromSharedValueDefault;
@@ -234,9 +234,9 @@ export default noop.memo(function VoicePanelDockPIPOverlay(ownerId) {
   VoicePanelDockPIPOverlayTsx3.__closure = items4;
   VoicePanelDockPIPOverlayTsx3.__workletHash = 12449539641705;
   VoicePanelDockPIPOverlayTsx3.__initData = tmp20;
-  const tmp12Result5 = require("../../../../../_runtime/metro/01654__.js");
+  const tmp12Result5 = require("../../../../../_runtime/metro/01655__.js");
   const tmp2ResultResult = tmp2Result(
-    require("../../../../../_runtime/metro/01654__.js").useDerivedValue(VoicePanelDockPIPOverlayTsx3),
+    require("../../../../../_runtime/metro/01655__.js").useDerivedValue(VoicePanelDockPIPOverlayTsx3),
   );
   const items5 = [AccessibilityStore];
   const stateFromStores = require("initialize").useStateFromStores(items5, () => useReducedMotion.useReducedMotion);
@@ -301,20 +301,20 @@ export default noop.memo(function VoicePanelDockPIPOverlay(ownerId) {
     } else {
       const obj7 = { style: tmp.row, pointerEvents: "box-none", children: null };
       let tmp29Result4 = null;
-      const tmp2Result7 = tmp2(7055);
+      const tmp2Result7 = tmp2(7056);
       if (null != stateFromStores1) {
         const obj8 = {
           source: tmp12(11175).getCachedSourceFromURI(stateFromStores1),
-          size: tmp12(1186).AvatarSizes.SMALL,
+          size: tmp12(1187).AvatarSizes.SMALL,
         };
-        tmp29Result4 = closure_9(tmp12(1186).Avatar, obj8);
+        tmp29Result4 = closure_9(tmp12(1187).Avatar, obj8);
         const tmp12Result8 = tmp12(11175);
       }
       const obj9 = { pointerEvents: "none", children: tmp29Result4 };
-      const items10 = [closure_9(tmp2(7055), obj9)];
+      const items10 = [closure_9(tmp2(7056), obj9)];
       const obj10 = { icon: null, onPress: null, accessibilityLabel: null };
-      const tmp2Result8 = tmp2(7055);
-      obj10.icon = tmp2(tmp24 ? 7248 : 10381);
+      const tmp2Result8 = tmp2(7056);
+      obj10.icon = tmp2(tmp24 ? 7249 : 10381);
       obj10.onPress = onStopWatching;
       const intl = tmp12(1112).intl;
       const string = intl.string;
@@ -340,7 +340,7 @@ export default noop.memo(function VoicePanelDockPIPOverlay(ownerId) {
       obj11.style = items12;
       let tmp29Result5 = null;
       if (!tmp24) {
-        const obj12 = { icon: tmp2(7106), onPress: onToggleVolume, accessibilityLabel: null };
+        const obj12 = { icon: tmp2(7107), onPress: onToggleVolume, accessibilityLabel: null };
         const intl2 = tmp12(1112).intl;
         obj12.accessibilityLabel = intl2.string(tmp12(1112).t.pEAl4b);
         tmp29Result5 = closure_9(tmp2(19445), obj12);
@@ -349,11 +349,11 @@ export default noop.memo(function VoicePanelDockPIPOverlay(ownerId) {
       const obj13 = { children: null };
       const items13 = [tmp29Result5];
       const obj14 = { icon: null, onPress: null, accessibilityLabel: null };
-      const tmp2Result10 = tmp2(7055);
+      const tmp2Result10 = tmp2(7056);
       obj14.icon = tmp2(16567);
       obj14.onPress = onOpenCall;
       const intl3 = tmp12(1112).intl;
-      obj14.accessibilityLabel = intl3.string(tmp2(3431).MPtef8);
+      obj14.accessibilityLabel = intl3.string(tmp2(3432).MPtef8);
       items13[1] = closure_9(tmp2(19445), obj14);
       obj11.children = items13;
       items11[1] = closure_10(tmp2Result10, obj11);
@@ -366,9 +366,9 @@ export default noop.memo(function VoicePanelDockPIPOverlay(ownerId) {
     if (null != tmp25) {
       str2 = "volume";
     }
-    const obj15 = { skipEntering: true, children: closure_9(tmp2(1654).View, obj5, str2) };
-    obj4.children = closure_9(tmp12(1654).LayoutAnimationConfig, obj15);
-    tmp29Result6 = closure_9(tmp2(1654).View, obj4);
+    const obj15 = { skipEntering: true, children: closure_9(tmp2(1655).View, obj5, str2) };
+    obj4.children = closure_9(tmp12(1655).LayoutAnimationConfig, obj15);
+    tmp29Result6 = closure_9(tmp2(1655).View, obj4);
   }
   return tmp29Result6;
 });

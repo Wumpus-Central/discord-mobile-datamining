@@ -1,7 +1,7 @@
 // discord_app/modules/conjure/secrets/native/ConjureSecretKeysPanel.tsx
 import nativeDefault from "../../../../../discord_common/js/packages/tokens/native.tsx";
 import util from "../../../../intl/index.native.tsx";
-import _modDef4245 from "../../intl/ConjureUntranslated.messages.js";
+import _modDef4246 from "../../intl/ConjureUntranslated.messages.js";
 import Text_Text from "../../../../design/components/Text/native/Text.tsx";
 import LockIcon from "../../../../design/components/Icon/native/redesign/generated/LockIcon.tsx";
 import noop from "../../../../../_runtime/metro/00019__.js";
@@ -10,7 +10,7 @@ require = fn;
 const View = fn(17).View;
 const jsxProd = fn(21);
 ({ jsx: closure_4, jsxs: hasOwnProperty } = jsxProd);
-const createStyles = fn(5043);
+const createStyles = fn(5044);
 let obj2 = {
   panel: {
     paddingHorizontal: nativeDefault.space.PX_16,
@@ -74,7 +74,7 @@ export default function ConjureSecretKeysPanel(arg0) {
   const items1 = [React4(Text_Text.Heading, { variant: "heading-sm/semibold", children: title })];
   const obj6 = { variant: "body-xs/normal", color: "text-muted", children: null };
   const intl = util.intl;
-  obj6.children = intl.string(_modDef4245.jgDBJZ);
+  obj6.children = intl.string(_modDef4246.jgDBJZ);
   items1[1] = React4(Text_Text.Text, obj6);
   obj5.children = items1;
   items[1] = hasOwnProperty(View, obj5);

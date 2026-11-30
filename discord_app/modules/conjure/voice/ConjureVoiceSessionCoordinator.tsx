@@ -15,8 +15,8 @@ import VoiceStateStore from "../../../stores/VoiceStateStore.tsx";
 
 let obj2 = fn;
 const RPCErrors = fn(1071).RPCErrors;
-const constants = fn(5998).SpatialAudioOverrideSource;
-const Constants = fn(5855);
+const constants = fn(5999).SpatialAudioOverrideSource;
+const Constants = fn(5856);
 ({ Features: closure_11, MediaEngineContextTypes: closure_12 } = Constants);
 let closure_13 = { x: 0, y: 0, z: -1 };
 let closure_14 = { isSpatial: true, distanceAttenuation: { enabled: true }, airAbsorption: { enabled: true } };
@@ -197,7 +197,7 @@ prototype["start"] = function start(id) {
         focusSequence = num;
       }
       const obj3 = {
-        id: handleFrameLifecycleChange(1269).v4(),
+        id: handleFrameLifecycleChange(1270).v4(),
         socketId: id.id,
         frameId,
         applicationId,
@@ -232,7 +232,7 @@ prototype["start"] = function start(id) {
         const tmp34 = new RPCErrorDefault(obj5, "The voice connection is unavailable");
         throw tmp34;
       }
-      const obj7 = handleFrameLifecycleChange(1269);
+      const obj7 = handleFrameLifecycleChange(1270);
     }
   }
   const obj6 = { errorCode: RPCErrors.INVALID_CHANNEL };

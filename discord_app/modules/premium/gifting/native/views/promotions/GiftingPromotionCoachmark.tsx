@@ -13,10 +13,10 @@ require = fn;
 const View = fn(17).View;
 const Constants = fn(1071);
 ({ AnalyticsSections: metroImportDefault, AnalyticsObjects: closure_8, AnalyticsPages: closure_9 } = Constants);
-const ContentDismissActionType = fn(4889).ContentDismissActionType;
+const ContentDismissActionType = fn(4890).ContentDismissActionType;
 const jsxProd = fn(21);
 ({ jsx: closure_11, jsxs: closure_12 } = jsxProd);
-const createStyles = fn(5043);
+const createStyles = fn(5044);
 let obj2 = {
   container: { alignItems: "center", padding: nativeDefault.space.PX_16 },
   textContainer: null,
@@ -122,7 +122,7 @@ export default function GiftingPromotionCoachmarkActionSheet(arg0) {
       obj5.source = obj6;
       obj5.style = tmp.imageShared;
       obj5.enableAnimation = !stateFromStores;
-      tmp19Result = closure_11(tmp11(5730), obj5);
+      tmp19Result = closure_11(tmp11(5731), obj5);
     }
     const items4 = [tmp19Result, , ,];
     if (enabled) {
@@ -140,14 +140,14 @@ export default function GiftingPromotionCoachmarkActionSheet(arg0) {
       color: "mobile-text-heading-primary",
       children: coachmarkComponent.header,
     };
-    const items5 = [closure_11(markAsDismissed(5634).Heading, obj9)];
+    const items5 = [closure_11(markAsDismissed(5635).Heading, obj9)];
     const obj10 = {
       style: tmp.text,
       variant: "body-md/normal",
       color: "text-default",
       children: coachmarkComponent.body,
     };
-    items5[1] = closure_11(markAsDismissed(5634).Text, obj10);
+    items5[1] = closure_11(markAsDismissed(5635).Text, obj10);
     obj8.children = items5;
     items4[2] = closure_12(closure_4, obj8);
     const obj11 = { grow: true, icon: null, text: null, onPress: null };
@@ -156,10 +156,10 @@ export default function GiftingPromotionCoachmarkActionSheet(arg0) {
     const intl = markAsDismissed(1112).intl;
     obj11.text = intl.string(markAsDismissed(1112).t.Ve9Ge6);
     obj11.onPress = tmp17;
-    items4[3] = closure_11(markAsDismissed(5641).Button, obj11);
+    items4[3] = closure_11(markAsDismissed(5642).Button, obj11);
     obj4.children = items4;
     obj3.children = closure_12(closure_4, obj4);
-    tmp19Result2 = closure_11(markAsDismissed(5271).BottomSheet, obj3);
+    tmp19Result2 = closure_11(markAsDismissed(5272).BottomSheet, obj3);
   }
   return tmp19Result2;
 }

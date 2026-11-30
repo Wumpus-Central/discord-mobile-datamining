@@ -1,6 +1,6 @@
 // discord_app/polyfillsNative.tsx
-import q from "../_runtime/01248_q.js";
-import Buffer from "../_runtime/01267_Buffer.js";
+import q from "../_runtime/01249_q.js";
+import Buffer from "../_runtime/01268_Buffer.js";
 import _mod15831 from "../_runtime/metro/15831__.js";
 import Logger from "modules/debug/Logger.tsx";
 import 15737__ from "../_runtime/metro/15737__.js";

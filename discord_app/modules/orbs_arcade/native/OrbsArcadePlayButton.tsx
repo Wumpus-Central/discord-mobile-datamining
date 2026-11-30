@@ -62,7 +62,7 @@ function OrbsArcadePaidPlayLabel(count) {
 const View = fn(17).View;
 const QuestHomeSection = fn(9892).QuestHomeSection;
 const jsx = fn(21).jsx;
-const createStyles = fn(5043);
+const createStyles = fn(5044);
 let closure_9 = createStyles.createStyles({
   paidPlayLabel: { flexDirection: "row", alignItems: "center" },
   paidPlayText: { flexShrink: 1 },

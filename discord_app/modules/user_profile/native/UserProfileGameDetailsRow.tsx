@@ -23,7 +23,7 @@ get_ActivityIndicator = fn(17);
 ({ Pressable: c3, View: closure_4 } = get_ActivityIndicator);
 const jsxProd = fn(21);
 ({ jsx: hasOwnProperty, jsxs: closure_6 } = jsxProd);
-const createStyles = fn(5043);
+const createStyles = fn(5044);
 let obj = {
   row: { flexDirection: "row", alignItems: "center", gap: fn(14566).GAME_COVER_DETAILS_GAP },
   editingCommentRow: { alignItems: "flex-start" },

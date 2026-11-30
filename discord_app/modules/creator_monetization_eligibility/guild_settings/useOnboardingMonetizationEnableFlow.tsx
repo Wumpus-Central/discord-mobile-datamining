@@ -5,7 +5,7 @@ import UserStore from "../../../stores/UserStore.tsx";
 const require = globalThis.__r;
 
 const require = fn;
-const isGuildOwner = fn(4910).isGuildOwner;
+const isGuildOwner = fn(4911).isGuildOwner;
 const Constants = fn(1071);
 ({ GuildFeatures: closure_6, HelpdeskArticles: metroImportDefault, MarketingURLs: closure_8 } = Constants);
 const size = fn(2);
@@ -85,8 +85,8 @@ export default function useOnboardingMonetizationEnableFlow(features) {
   const intl = tmp(1112).intl;
   const obj2 = { faqUrl: null };
   const tmpResult3 = require("CreatorMonetizationRestrictionsHooks");
-  obj2.faqUrl = refresh(2188).getArticleURL(constants2.CREATOR_FAQ);
-  const tmp9Result3 = refresh(2188);
+  obj2.faqUrl = refresh(2189).getArticleURL(constants2.CREATOR_FAQ);
+  const tmp9Result3 = refresh(2189);
   if (isApplicationRejected) {
     if (tmpResult3.useIsMonetizationReapplicationDisabled(id2).isMonetizationReapplicationDisabled) {
       if (true === hasItem) {
@@ -109,10 +109,10 @@ export default function useOnboardingMonetizationEnableFlow(features) {
     const intl2 = tmp(1112).intl;
     const obj5 = {
       requestCooldownDuration,
-      creatorRevenuePolicyUrl: tmp9(2188).getArticleURL(constants2.CREATOR_POLICY),
+      creatorRevenuePolicyUrl: tmp9(2189).getArticleURL(constants2.CREATOR_POLICY),
     };
     formatResult2 = intl2.format(tmp(1112).t.TvX207, obj5);
-    const tmp9Result4 = tmp9(2188);
+    const tmp9Result4 = tmp9(2189);
   }
   let tmp34 = isExpeditedOnboardingGuild;
   if (isExpeditedOnboardingGuild) {

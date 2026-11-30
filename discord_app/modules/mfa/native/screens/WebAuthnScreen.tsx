@@ -34,7 +34,7 @@ function AndroidAuthRadioGroup(setAuthenticator) {
   });
 }
 const jsx = fn(21).jsx;
-const createStyles = fn(5043);
+const createStyles = fn(5044);
 let obj2 = {
   radioItem: { backgroundColor: nativeDefault.colors.BACKGROUND_SURFACE_HIGH, borderRadius: nativeDefault.radii.md },
 };
@@ -58,11 +58,11 @@ export default function WebAuthnScreen(arg0) {
   dependencyMap = tmp4[1];
   const tmp2 = authenticatorSelection(noop.useState(false), 2);
   let tmpResult = authenticatorSelection(
-    noop.useState(finish(1379).isAndroid() ? obj4.ANDROID_PASSKEY : obj4.AUTHENTICATE),
+    noop.useState(finish(1380).isAndroid() ? obj4.ANDROID_PASSKEY : obj4.AUTHENTICATE),
     2,
   );
   authenticatorSelection = tmpResult[0];
-  const obj2 = finish(1379);
+  const obj2 = finish(1380);
   [tmp11, c4] = authenticatorSelection(noop.useState(false), 2);
   const methods = mfaChallenge.methods;
   const challenge = methods.find((type) => "webauthn" === type.type).challenge;
@@ -81,13 +81,13 @@ export default function WebAuthnScreen(arg0) {
       .then((data) => finish({ mfaType: "webauthn", data }))
       .then(() => closure_1_4(true))
       .catch((error) => {
-        if (error instanceof finish(1285).HTTPResponseError) {
+        if (error instanceof finish(1286).HTTPResponseError) {
           const intl = finish(1112).intl;
           dependencyMap(intl.string(finish(1112).t.xSCvBf));
         } else {
-          const result = finish(7315).captureWebAuthnException(error, {});
+          const result = finish(7316).captureWebAuthnException(error, {});
           dependencyMap(error.message);
-          const tmpResult = finish(7315);
+          const tmpResult = finish(7316);
         }
       })
       .finally(() => _undefined(false));

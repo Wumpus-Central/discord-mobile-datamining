@@ -18,7 +18,7 @@ import AnalyticsLocationDefault from "../../../../app_analytics/AnalyticsLocatio
 import useDesignToggleDefault from "../../../../devtools/design_toggles/useDesignToggle.tsx";
 import TableRadioGroup from "../../../../../design/components/TableRow/native/TableRadioGroup.native.tsx";
 import TableRadioRow from "../../../../../design/components/TableRow/native/TableRadioRow.native.tsx";
-import _modDef7444 from "../../../../../../_runtime/metro/07444__.js";
+import _modDef7445 from "../../../../../../_runtime/metro/07445__.js";
 import EmojiDefault from "../../../../emojis/native/Emoji.tsx";
 import BottomSheetTitleHeader from "../../../../../design/components/Sheet/native/BottomSheetTitleHeader.native.tsx";
 import ActionSheet from "../../../../../design/components/Sheet/native/ActionSheet.native.tsx";
@@ -48,8 +48,8 @@ import DeveloperExperimentStore from "../../../../../stores/DeveloperExperimentS
 import StreamerModeStore from "../../../../../stores/StreamerModeStore.tsx";
 import UserStore from "../../../../../stores/UserStore.tsx";
 
-const TableRowGroup = currentLocale(6140);
-const TableSwitchRow = currentLocale(7549);
+const TableRowGroup = currentLocale(6141);
+const TableSwitchRow = currentLocale(7550);
 const BellSlashIcon = currentLocale(11507);
 require = fn;
 function AccountSectionHeading(children) {
@@ -65,30 +65,30 @@ function AccountSectionHeading(children) {
 function YouStatusRadioGroup() {
   const memo = noop.useMemo(() => {
     const obj = {
-      icon: closure_1_19(setting(6155).TableRowIcon, { source: closure_1(15608), variant: "text-status-online" }),
+      icon: closure_1_19(setting(6156).TableRowIcon, { source: closure_1(15608), variant: "text-status-online" }),
       value: constants.ONLINE,
     };
     items = [obj, , ,];
     const obj3 = { icon: null, value: null };
     const obj2 = { source: closure_1(15608), variant: "text-status-online" };
-    obj3.icon = closure_1_19(setting(6155).TableRowIcon, { source: closure_1(15605), variant: "text-status-idle" });
+    obj3.icon = closure_1_19(setting(6156).TableRowIcon, { source: closure_1(15605), variant: "text-status-idle" });
     obj3.value = constants.IDLE;
     items[1] = obj3;
     const obj5 = { icon: null, value: null };
     const obj4 = { source: closure_1(15605), variant: "text-status-idle" };
-    obj5.icon = closure_1_19(setting(6155).TableRowIcon, { source: closure_1(15606), variant: "text-status-dnd" });
+    obj5.icon = closure_1_19(setting(6156).TableRowIcon, { source: closure_1(15606), variant: "text-status-dnd" });
     obj5.value = constants.DND;
     items[2] = obj5;
     const obj7 = { icon: null, value: null };
     const obj6 = { source: closure_1(15606), variant: "text-status-dnd" };
-    obj7.icon = closure_1_19(setting(6155).TableRowIcon, { source: closure_1(15607), variant: "text-status-offline" });
+    obj7.icon = closure_1_19(setting(6156).TableRowIcon, { source: closure_1(15607), variant: "text-status-offline" });
     obj7.value = constants.INVISIBLE;
     items[3] = obj7;
     return items;
   }, []);
-  const StatusSetting = setting(4868).StatusSetting;
+  const StatusSetting = setting(4869).StatusSetting;
   setting = StatusSetting.useSetting();
-  const StatusExpiresAtSetting = setting(4868).StatusExpiresAtSetting;
+  const StatusExpiresAtSetting = setting(4869).StatusExpiresAtSetting;
   closure_1 = StatusExpiresAtSetting.useSetting();
   items = [setting];
   const callback = noop.useCallback((nextStatus) => {
@@ -132,7 +132,7 @@ function YouStatusRadioGroup() {
   };
   const items1 = [
     closure_19(AccountSectionHeading, { children: stringResult }),
-    closure_19(setting(7251).TableRadioGroup, {
+    closure_19(setting(7252).TableRadioGroup, {
       accessibilityLabel: stringResult,
       onChange: callback,
       defaultValue: setting,
@@ -240,13 +240,13 @@ function YouAccountRadioGroup() {
           str2 = "never";
         }
         const obj3 = {
-          label: multiAccountUsers(5099).getUserTag(obj, { mode: "username", identifiable: str2 }),
+          label: multiAccountUsers(5100).getUserTag(obj, { mode: "username", identifiable: str2 }),
           value: id.id,
           subLabel: combined,
           icon: null,
         };
-        const obj4 = { user: obj, guildId: "t", size: stateFromStores(1186).AvatarSizes.REFRESH_MEDIUM_32 };
-        obj3.icon = closure_2_19(stateFromStores(1186).Avatar, obj4);
+        const obj4 = { user: obj, guildId: "t", size: stateFromStores(1187).AvatarSizes.REFRESH_MEDIUM_32 };
+        obj3.icon = closure_2_19(stateFromStores(1187).Avatar, obj4);
         return obj3;
       }),
     items2,
@@ -273,8 +273,8 @@ function YouAccountRadioGroup() {
     const obj7 = { variant: "body-sm/semibold", color: "text-brand", children: null };
     const intl2 = tmp2(1112).intl;
     obj7.children = intl2.string(tmp2(1112).t.HxrBOZ);
-    obj6.children = closure_19(tmp2(5634).Text, obj7);
-    obj5.children = closure_19(tmp2(6152).PressableOpacity, obj6);
+    obj6.children = closure_19(tmp2(5635).Text, obj7);
+    obj5.children = closure_19(tmp2(6153).PressableOpacity, obj6);
     const items4 = [closure_19(View, obj5), ,];
     const obj8 = { children: stringResult };
     items4[1] = closure_19(AccountSectionHeading, obj8);
@@ -285,10 +285,10 @@ function YouAccountRadioGroup() {
       hasIcons: true,
       children: memo.map((value) => {
         const merged = Object.assign(value);
-        return closure_1_19(stateFromStores(7253).TableRadioRow, {}, value.value);
+        return closure_1_19(stateFromStores(7254).TableRadioRow, {}, value.value);
       }),
     };
-    items4[2] = closure_19(tmp2(7251).TableRadioGroup, obj9);
+    items4[2] = closure_19(tmp2(7252).TableRadioGroup, obj9);
     obj4.children = items4;
     return closure_20(View, obj4);
   }
@@ -325,8 +325,8 @@ function FocusModeSetting() {
           onSelect(quiet_mode_enabled, arg1) {
             closure_1_0(10619).setFocusMode(quiet_mode_enabled, arg1);
             const obj = closure_1_0(10619);
-            closure_1_1(5257).hideActionSheet();
-            const obj2 = closure_1_1(5257);
+            closure_1_1(5258).hideActionSheet();
+            const obj2 = closure_1_1(5258);
             const result = closure_1_0(18176).showYouAccountActionSheet();
           },
         };
@@ -498,7 +498,7 @@ function CustomStatus() {
     const intl4 = util.intl;
     obj11.accessibilityLabel = intl4.string(util.t.wfYTHe);
     obj11.style = tmp.customStatusRemoveButton;
-    const obj12 = { style: tmp.trailingIcon, source: _modDef7444 };
+    const obj12 = { style: tmp.trailingIcon, source: _modDef7445 };
     obj11.children = closure_1_19(FastImageDefault, obj12);
     tmp21Result2 = closure_1_19(Pressables.PressableOpacity, obj11);
     const tmp18Result = FastImageDefault;
@@ -512,11 +512,11 @@ const View = fn(17).View;
 const MultiAccountTokenStatus = fn(13394).MultiAccountTokenStatus;
 const Constants = fn(1071);
 ({ AnalyticEvents: map1, AuthStates: closure_14, StatusTypes: closure_15, ThemeTypes: closure_16 } = Constants);
-const EMOJI_URL_BASE_SIZE = fn(1390).EMOJI_URL_BASE_SIZE;
+const EMOJI_URL_BASE_SIZE = fn(1391).EMOJI_URL_BASE_SIZE;
 let closure_18 = fn(13395).MultiAccountSwitchLocation;
 const jsxProd = fn(21);
 ({ jsx: closure_19, jsxs: closure_20 } = jsxProd);
-const createStyles = fn(5043);
+const createStyles = fn(5044);
 let obj = {
   account: { position: "relative" },
   manage: { position: "absolute", right: 0, zIndex: 100 },

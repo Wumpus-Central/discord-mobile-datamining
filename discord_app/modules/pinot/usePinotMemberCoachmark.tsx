@@ -21,7 +21,7 @@ export function usePinotMemberCoachmark(channel, mobile_member_coachmark) {
   );
   const obj2 = pinotPromotableChannelId(11887);
   if (isPinotMemberCoachmarkEligible) {
-    items = [tmp(4876).DismissibleContent.PINOT_MEMBER_COACHMARK];
+    items = [tmp(4877).DismissibleContent.PINOT_MEMBER_COACHMARK];
     let items1 = items;
   } else {
     items1 = [];
@@ -39,7 +39,7 @@ export function usePinotMemberCoachmark(channel, mobile_member_coachmark) {
       PinotMemberNoticeActionCreators.ackPinotMemberNotice(tmp2);
     }
   }, items2);
-  obj4.visible = tmp5[0] === pinotPromotableChannelId(4876).DismissibleContent.PINOT_MEMBER_COACHMARK;
+  obj4.visible = tmp5[0] === pinotPromotableChannelId(4877).DismissibleContent.PINOT_MEMBER_COACHMARK;
   obj4.markAsDismissed = callback;
   return obj4;
 }

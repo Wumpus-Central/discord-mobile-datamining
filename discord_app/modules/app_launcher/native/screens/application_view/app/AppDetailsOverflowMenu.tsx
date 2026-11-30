@@ -31,7 +31,7 @@ export default function AppDetailsOverflowMenu(application) {
     obj3.IconComponent = tmp(13104).CirclePlusIcon;
     items.push(obj3);
   }
-  const DeveloperMode = tmp(4868).DeveloperMode;
+  const DeveloperMode = tmp(4869).DeveloperMode;
   if (DeveloperMode.getSetting()) {
     const obj4 = { label: null, action: null, IconComponent: null };
     const intl2 = tmp(1112).intl;

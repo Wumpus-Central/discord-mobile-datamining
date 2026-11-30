@@ -7,7 +7,7 @@ const require = fn;
 const View = fn(17).View;
 const jsxProd = fn(21);
 ({ jsx: closure_4, jsxs: hasOwnProperty } = jsxProd);
-const createStyles = fn(5043);
+const createStyles = fn(5044);
 let obj2 = {
   image: { alignSelf: "center", justifySelf: "center" },
   tips: {
@@ -33,13 +33,13 @@ export default function SafetyTipsContainer(children) {
     const obj2 = { style: tmp.text, variant: "heading-xl/semibold", children: null };
     const intl = tmp3(1112).intl;
     obj2.children = intl.string(tmp3(1112).t.eAbVfS);
-    showHeader = closure_4(tmp3(5634).Text, obj2);
+    showHeader = closure_4(tmp3(5635).Text, obj2);
   }
   const obj3 = { spacing: 16, children: null };
   const obj4 = { spacing: 8, align: "center", justify: "center", children: null };
   const items1 = [
     showHeader,
-    closure_4(safetyTips(5634).Text, {
+    closure_4(safetyTips(5635).Text, {
       style: tmp.text,
       accessibilityRole: "header",
       variant: "body-md/medium",
@@ -48,7 +48,7 @@ export default function SafetyTipsContainer(children) {
     }),
   ];
   obj4.children = items1;
-  items[1] = closure_5(safetyTips(6115).Stack, obj4);
+  items[1] = closure_5(safetyTips(6116).Stack, obj4);
   const obj = { style: tmp.image, children: closure_4(safetyTips(11843).SafetyBookletSpotIllustration, {}) };
   const obj5 = {
     style: tmp.text,
@@ -64,5 +64,5 @@ export default function SafetyTipsContainer(children) {
     ),
   });
   obj3.children = items;
-  return closure_5(safetyTips(6115).Stack, obj3);
+  return closure_5(safetyTips(6116).Stack, obj3);
 }

@@ -12,7 +12,7 @@ const GameOrganizationInviteConstants = fn(11927);
 const onPress = fn(12342).closeGameOrganizationJoinModal;
 const jsxProd = fn(21);
 ({ jsx: closure_10, Fragment: closure_11, jsxs: closure_12 } = jsxProd);
-const createStyles = fn(5043);
+const createStyles = fn(5044);
 let obj2 = {
   text: { textAlign: "center" },
   buttonGroup: { paddingVertical: 0 },

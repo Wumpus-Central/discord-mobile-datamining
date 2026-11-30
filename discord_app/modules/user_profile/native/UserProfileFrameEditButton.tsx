@@ -1,18 +1,18 @@
 // discord_app/modules/user_profile/native/UserProfileFrameEditButton.tsx
 import nativeDefault from "../../../../discord_common/js/packages/tokens/native.tsx";
-import asyncRequireImpl from "../../../../_runtime/02120_asyncRequireImpl.js";
+import asyncRequireImpl from "../../../../_runtime/02121_asyncRequireImpl.js";
 import ActionSheetActionCreatorsDefault from "../../action_sheet/native/ActionSheetActionCreators.tsx";
 import _slicedToArray from "../../../../_runtime/metro/00032__.js";
 import noop from "../../../../_runtime/metro/00019__.js";
 
 require = fn;
 const View = fn(17).View;
-const COLLECTIBLES_PREVIEW_SIZE = fn(7557).COLLECTIBLES_PREVIEW_SIZE;
-const ContentDismissActionType = fn(4889).ContentDismissActionType;
+const COLLECTIBLES_PREVIEW_SIZE = fn(7558).COLLECTIBLES_PREVIEW_SIZE;
+const ContentDismissActionType = fn(4890).ContentDismissActionType;
 const NOOP = fn(1082).NOOP;
 const jsx = fn(21).jsx;
 const PX_4 = nativeDefault.space.PX_4;
-const createStyles = fn(5043);
+const createStyles = fn(5044);
 let obj2 = { previewContainer: null, noneIcon: null };
 let size = {
   height: COLLECTIBLES_PREVIEW_SIZE,
@@ -35,7 +35,7 @@ export default function UserProfileFrameEditButton(arg0) {
   ({ pendingProfileFrame, guildId } = arg0);
   let userProfileFrame;
   const tmp = closure_11();
-  items = [user(4876).DismissibleContent.PROFILE_FRAME_USER_PROFILE_NEW_BADGE];
+  items = [user(4877).DismissibleContent.PROFILE_FRAME_USER_PROFILE_NEW_BADGE];
   const tmp4 = userProfileFrame(user(9562).useSelectedDismissibleContent(items), 2);
   dependencyMap = tmp5;
   const obj = user(9562);
@@ -57,8 +57,8 @@ export default function UserProfileFrameEditButton(arg0) {
   }
   obj3.guildValue = profileFrame1;
   obj3.guildId = guildId;
-  const profilePreviewValue = user(6375).getProfilePreviewValue(obj3);
-  const obj2 = user(6375);
+  const profilePreviewValue = user(6376).getProfilePreviewValue(obj3);
+  const obj2 = user(6376);
   let skuId;
   if (profilePreviewValue != null) {
     skuId = profilePreviewValue.skuId;
@@ -72,11 +72,11 @@ export default function UserProfileFrameEditButton(arg0) {
       type = first.type;
     }
   }
-  if (type === user(2113).CollectiblesItemType.PROFILE_FRAME) {
+  if (type === user(2114).CollectiblesItemType.PROFILE_FRAME) {
     const first1 = product.items[0];
   }
   const tmp2Result = user(11621);
-  userProfileFrame = user(6375).useUserProfileFrame({ user, guildId });
+  userProfileFrame = user(6376).useUserProfileFrame({ user, guildId });
   if (undefined !== pendingProfileFrame) {
     userProfileFrame = pendingProfileFrame;
   }
@@ -121,7 +121,7 @@ export default function UserProfileFrameEditButton(arg0) {
     const intl5 = user(1112).intl;
     obj5.buttonText = intl5.string(user(1112).t.MKDeyL);
     obj5.onPress = NOOP;
-    obj5.leading = jsx(user(7047).ActivityIndicator, { animating: true, size: "large" });
+    obj5.leading = jsx(user(7048).ActivityIndicator, { animating: true, size: "large" });
     let obj6 = obj5;
   } else {
     obj6 = {
@@ -134,9 +134,9 @@ export default function UserProfileFrameEditButton(arg0) {
     };
     const intl3 = user(1112).intl;
     obj6.label = intl3.string(user(1112).t.GWrZOd);
-    const obj7 = { showNewBadge: tmp4[0] === user(4876).DismissibleContent.PROFILE_FRAME_USER_PROFILE_NEW_BADGE };
+    const obj7 = { showNewBadge: tmp4[0] === user(4877).DismissibleContent.PROFILE_FRAME_USER_PROFILE_NEW_BADGE };
     obj6.labelTrailing = jsx(user(16097).UserProfileEditFormLabelBadges, {
-      showNewBadge: tmp4[0] === user(4876).DismissibleContent.PROFILE_FRAME_USER_PROFILE_NEW_BADGE,
+      showNewBadge: tmp4[0] === user(4877).DismissibleContent.PROFILE_FRAME_USER_PROFILE_NEW_BADGE,
     });
     obj6.buttonText = formatToPlainStringResult;
     const obj8 = { text: formatToPlainStringResult };
@@ -160,7 +160,7 @@ export default function UserProfileFrameEditButton(arg0) {
       const tmp23 = guildId(11171);
     } else {
       const obj11 = { source: guildId(14476), style: tmp.noneIcon };
-      tmp18Result = jsx(user(1186).Icon, { source: guildId(14476), style: tmp.noneIcon });
+      tmp18Result = jsx(user(1187).Icon, { source: guildId(14476), style: tmp.noneIcon });
     }
     obj6.leading = tmp18Result;
   }

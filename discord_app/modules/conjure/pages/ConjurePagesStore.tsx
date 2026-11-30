@@ -4,23 +4,19 @@ import DispatcherDefault from "../../../Dispatcher.tsx";
 
 let closure_0 = { chatOpen: true, debugOpen: false, previewSelection: null, chatScroll: null };
 let c1 = null;
-let c2 = null;
-let c3 = false;
+let c2 = false;
 const map = new Map();
 const map1 = new Map();
 const set = new Set();
 const Store = initializeDefault.Store;
 class ConjurePagesStore extends Store {}
 const prototype = ConjurePagesStore.prototype;
-prototype["getProjectId"] = function getProjectId() {
-  return c2;
-};
 prototype["isOnPage"] = function isOnPage() {
-  return c3;
+  return c2;
 };
 prototype["getShownProjectId"] = function getShownProjectId() {
   let tmp = null;
-  if (c3) {
+  if (c2) {
     tmp = c1;
   }
   return tmp;
@@ -41,25 +37,22 @@ prototype["getProjectView"] = function getProjectView(arg0) {
 };
 ConjurePagesStore.displayName = "ConjurePagesStore";
 const conjurePagesStore = new ConjurePagesStore(DispatcherDefault, {
-  CONJURE_PAGES_VISIT: function handleVisit(inServer) {
-    if (true !== inServer.inServer) {
-      const projectId = inServer.projectId;
-    }
-    let flag = !c3;
-    if (c3) {
-      flag = inServer.projectId !== projectId2;
+  CONJURE_PAGES_VISIT: function handleVisit(projectId) {
+    let flag = !c2;
+    if (c2) {
+      flag = projectId.projectId !== projectId;
     }
     if (flag) {
-      projectId2 = inServer.projectId;
-      c3 = true;
+      projectId = projectId.projectId;
+      c2 = true;
       flag = true;
     }
     return flag;
   },
   CONJURE_PAGES_LEAVE: function handleLeave() {
-    let flag = c3;
+    let flag = c2;
     if (flag) {
-      c3 = false;
+      c2 = false;
       flag = true;
     }
     return flag;
@@ -86,9 +79,6 @@ const conjurePagesStore = new ConjurePagesStore(DispatcherDefault, {
     projectId = projectId.projectId;
     set.add(projectId);
     map1.delete(projectId);
-    if (projectId === c2) {
-      c2 = null;
-    }
     let flag = projectId === c1;
     if (flag) {
       c1 = null;
@@ -98,8 +88,7 @@ const conjurePagesStore = new ConjurePagesStore(DispatcherDefault, {
   },
   LOGOUT: function handleLogout() {
     c1 = null;
-    c2 = null;
-    c3 = false;
+    c2 = false;
     map.clear();
     map1.clear();
     set.clear();

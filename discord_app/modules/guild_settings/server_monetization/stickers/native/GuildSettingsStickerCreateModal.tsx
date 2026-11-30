@@ -1,6 +1,6 @@
 // discord_app/modules/guild_settings/server_monetization/stickers/native/GuildSettingsStickerCreateModal.tsx
 import util from "../../../../../intl/index.native.tsx";
-import Link from "../../../../../../_runtime/01502_Link.js";
+import Link from "../../../../../../_runtime/01503_Link.js";
 import GuildSettingsStickerCreateDefault from "GuildSettingsStickerCreate.tsx";
 import noop from "../../../../../../_runtime/metro/00019__.js";
 
@@ -18,7 +18,7 @@ export default function GuildSettingsStickerCreateModal(arg0) {
   ({ onGoBack: c2, ref: c3 } = stickerId(11416)());
   const tmp2 = stickerId(11416)();
   const isFocused = Link.useIsFocused();
-  stickerId(6110)(() => {
+  stickerId(6111)(() => {
     onFinish(true);
     return true;
   }, isFocused);

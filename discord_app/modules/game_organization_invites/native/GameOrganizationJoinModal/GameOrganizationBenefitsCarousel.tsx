@@ -107,7 +107,7 @@ function BenefitsCarousel(cardWidth) {
           numberOfItems: tmp13(12360).GAME_ORGANIZATION_BENEFITS.length,
           currentIndex: tmp4,
         };
-        tmp10Result = closure_6(tmp13(1186).CarouselPagination, obj3);
+        tmp10Result = closure_6(tmp13(1187).CarouselPagination, obj3);
       }
     }
   }
@@ -119,7 +119,7 @@ const jsxProd = fn(21);
 ({ jsx: closure_6, jsxs: metroImportDefault } = jsxProd);
 const PX_16 = nativeDefault.space.PX_16;
 const PX_12 = nativeDefault.space.PX_12;
-const createStyles = fn(5043);
+const createStyles = fn(5044);
 let closure_10 = createStyles.createStyles((width) => {
   const obj = {
     carouselContainer: { marginHorizontal: -PX_16 },

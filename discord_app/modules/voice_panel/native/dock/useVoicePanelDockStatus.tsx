@@ -21,8 +21,8 @@ const VoicePanelDockStatusStore = fn(18235);
   setDockHasStreamers: closure_15,
   showVoiceMoment: closure_16,
 } = VoicePanelDockStatusStore);
-const ParticipantTypes = fn(5693).ParticipantTypes;
-let result = fn(6925).MAX_SOUND_LENGTH_SECONDS * DurationsDefault.Millis.SECOND;
+const ParticipantTypes = fn(5694).ParticipantTypes;
+let result = fn(6926).MAX_SOUND_LENGTH_SECONDS * DurationsDefault.Millis.SECOND;
 let closure_18 = result + 3 * DurationsDefault.Millis.SECOND;
 const size = fn(2);
 let result1 = size.fileFinishedImporting("modules/voice_panel/native/dock/useVoicePanelDockStatus.tsx");

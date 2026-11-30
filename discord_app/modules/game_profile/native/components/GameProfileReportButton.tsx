@@ -1,5 +1,5 @@
 // discord_app/modules/game_profile/native/components/GameProfileReportButton.tsx
-import asyncRequireImpl from "../../../../../_runtime/02120_asyncRequireImpl.js";
+import asyncRequireImpl from "../../../../../_runtime/02121_asyncRequireImpl.js";
 import ActionSheetActionCreatorsDefault from "../../../action_sheet/native/ActionSheetActionCreators.tsx";
 import ModalActionCreatorsDefault from "../../../../actions/ModalActionCreators.tsx";
 import GameProfileAnalyticUtils from "../../GameProfileAnalyticUtils.tsx";
@@ -26,5 +26,5 @@ export default function GameProfileReportButton(applicationId) {
   const intl = applicationId(1112).intl;
   obj.text = intl.string(applicationId(1112).t.qP2cXd);
   obj.onPress = callback;
-  return jsx(applicationId(5641).Button, { variant: "secondary", size: "md", text: null, onPress: null });
+  return jsx(applicationId(5642).Button, { variant: "secondary", size: "md", text: null, onPress: null });
 }

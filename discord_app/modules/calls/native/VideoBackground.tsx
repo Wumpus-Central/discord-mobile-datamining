@@ -1,6 +1,6 @@
 // discord_app/modules/calls/native/VideoBackground.tsx
 import native from "../../../design/void/native.tsx";
-import LinearGradientDefault from "../../../../_runtime/05598_LinearGradient.js";
+import LinearGradientDefault from "../../../../_runtime/05599_LinearGradient.js";
 import VideoBackgroundManagerDefault from "VideoBackgroundManager.tsx";
 import useProfileTileGradientDefault from "useProfileTileGradient.tsx";
 import _slicedToArray from "../../../../_runtime/metro/00032__.js";
@@ -39,11 +39,11 @@ function useDominantRGBFromImage(arg0, arg1) {
       let nextPromise = dependencyMap;
       if (null == VideoBackgroundManagerDefault.cachedDominantColors[closure_0]) {
         if (typeof first === "number") {
-          const dominantColorsLocalAsset = getDominantColorsLocalAsset(2024);
+          const dominantColorsLocalAsset = getDominantColorsLocalAsset(2025);
           getDominantColorsLocalAsset = dominantColorsLocalAsset.getDominantColorsLocalAsset;
           let dominantColorsLocalAsset1 = getDominantColorsLocalAsset(timestampProducer.resolveAssetSource(first));
         } else {
-          const dominantColorsLocalAsset2 = getDominantColorsLocalAsset(2024);
+          const dominantColorsLocalAsset2 = getDominantColorsLocalAsset(2025);
           dominantColorsLocalAsset1 = dominantColorsLocalAsset2.getDominantColors(
             timestampProducer.resolveAssetSource(first),
           );
@@ -169,7 +169,7 @@ get_ActivityIndicator = fn(17);
 const NOOP = fn(1071).NOOP;
 const jsxProd = fn(21);
 ({ jsx: closure_8, jsxs: closure_9 } = jsxProd);
-const createStyles = fn(5043);
+const createStyles = fn(5044);
 const refs = createStyles.createStyles({
   videoBackground: { alignItems: "center" },
   videoDetailsSpacer: { paddingTop: 12 },
@@ -189,12 +189,12 @@ const memoizeResult = apply.memoize((uri) => {
   }
   return tmp;
 });
-VideoBackground.AvatarSizes = fn(1186).AvatarSizes;
+VideoBackground.AvatarSizes = fn(1187).AvatarSizes;
 const size = fn(2);
 const result = size.fileFinishedImporting("modules/calls/native/VideoBackground.tsx");
 
 export default noop.memo(VideoBackground);
-export const AvatarSizes = fn(1186).AvatarSizes;
+export const AvatarSizes = fn(1187).AvatarSizes;
 export const memoizedImageSource = memoizeResult;
 export { useDominantRGBFromImage };
 export function useDominantColorFromImage(guildIconURL, memoizedImageSourceResult) {

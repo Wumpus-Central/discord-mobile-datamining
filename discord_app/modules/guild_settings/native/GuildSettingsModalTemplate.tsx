@@ -20,8 +20,8 @@ import asyncGeneratorStep from "../../../../_runtime/00005_asyncGeneratorStep.js
 import _slicedToArray from "../../../../_runtime/metro/00032__.js";
 import noop from "../../../../_runtime/metro/00019__.js";
 
-const SceneLoadingIndicator = Text(7395);
-const Form = Text(8088);
+const SceneLoadingIndicator = Text(7396);
+const Form = Text(8089);
 require = fn;
 function TemplateForm(guildId) {
   guildId = guildId.guildId;
@@ -132,7 +132,7 @@ function TemplateForm(guildId) {
         obj2.onCloseCallback = function onCloseCallback() {
           return closure_0(false);
         };
-        guildId(6052).showConfirmModal(obj2);
+        guildId(6053).showConfirmModal(obj2);
       });
     } else {
       _Promise1 = _Promise.resolve(true);
@@ -208,7 +208,7 @@ function TemplateForm(guildId) {
             if (1 === tmp7) {
               c3 = 0;
               closure_128_0 = closure_2;
-              const aPIError = new handleSave(5792).APIError(closure_128_0);
+              const aPIError = new handleSave(5793).APIError(closure_128_0);
               closure_1_7(aPIError);
             } else if (arg0 === 1) {
               c5 = 3;
@@ -378,7 +378,7 @@ function CopyRow(children) {
       color: ICON_FEEDBACK_CRITICAL,
       secondaryColor: tmp10(575).colors.WHITE,
     }),
-    metroImportDefault(tmp4(5634).Text, { variant: "body-sm/normal", children: children.label }),
+    metroImportDefault(tmp4(5635).Text, { variant: "body-sm/normal", children: children.label }),
   ];
   obj.children = items;
   return React5(View, obj);
@@ -386,7 +386,7 @@ function CopyRow(children) {
 const View = fn(17).View;
 const jsxProd = fn(21);
 ({ jsx: metroImportDefault, jsxs: closure_8, Fragment: closure_9 } = jsxProd);
-const createStyles = fn(5043);
+const createStyles = fn(5044);
 let obj = {
   container: { flex: 1 },
   containerContent: { paddingTop: nativeDefault.space.PX_16, paddingHorizontal: nativeDefault.space.PX_16 },

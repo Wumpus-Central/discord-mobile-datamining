@@ -1,7 +1,7 @@
 // discord_app/modules/user_settings/defs/native/HighlightNotificationsSetting.tsx
 import initialize from "../../../../../discord_common/js/packages/flux/index.tsx";
 import util from "../../../../intl/index.native.tsx";
-import _modDef3207 from "../../../notifications/NotificationSettings.messages.js";
+import _modDef3208 from "../../../notifications/NotificationSettings.messages.js";
 import GuildStore from "../../../../stores/GuildStore.tsx";
 
 require = fn;
@@ -33,11 +33,11 @@ const obj4 = {};
 const merged = Object.assign(route);
 obj4.useTitle = function useTitle() {
   const intl = util.intl;
-  return intl.string(_modDef3207["Sq+zmG"]);
+  return intl.string(_modDef3208["Sq+zmG"]);
 };
 obj4.useDescription = function useDescription() {
   const intl = util.intl;
-  return intl.string(_modDef3207.yHrluZ);
+  return intl.string(_modDef3208.yHrluZ);
 };
 obj4.parent = fn(17117).MobileNotifSettings.NOTIF_CATEGORY_DISCOVERY_HIGHLIGHTS;
 const route1 = SettingBuilders.createRoute(obj4);

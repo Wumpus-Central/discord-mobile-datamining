@@ -6,7 +6,7 @@ import noop from "../../../../_runtime/metro/00019__.js";
 
 const View = fn(17).View;
 const jsx = fn(21).jsx;
-const createStyles = fn(5043);
+const createStyles = fn(5044);
 let obj = { badgeImageContainer: null, badgeImage: null };
 let size = {
   position: "absolute",
@@ -23,7 +23,7 @@ let size = {
   overflow: "hidden",
 };
 obj.badgeImageContainer = size;
-const size1 = { height: 16, width: 16, opacity: fn(6868).DARK_1_LIGHT_08, tintColor: nativeDefault.colors.BLACK };
+const size1 = { height: 16, width: 16, opacity: fn(6869).DARK_1_LIGHT_08, tintColor: nativeDefault.colors.BLACK };
 obj.badgeImage = size1;
 let closure_4 = createStyles.createStyles(obj);
 size = fn(2);

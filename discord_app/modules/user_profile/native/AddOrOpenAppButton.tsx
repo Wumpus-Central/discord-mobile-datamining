@@ -71,7 +71,7 @@ function AddAppButton(application) {
     obj3.onAccessibilityAction = callback1;
     const obj4 = { size: "sm", color: guildId(575).colors.WHITE };
     obj3.icon = <PlusSmallIcon size="sm" color={guildId(575).colors.WHITE} />;
-    return jsx(tmp6(5641).Button, {
+    return jsx(tmp6(5642).Button, {
       text: null,
       onPress: null,
       onLongPress: null,
@@ -139,18 +139,18 @@ function OpenAppButton(profileApplication) {
               if (application1 == null) {
                 c3 = 1;
                 c4 = 1;
-                const obj7 = { value: tmp2(6971).fetchApplication(profileApplication.id), done: false };
+                const obj7 = { value: tmp2(6972).fetchApplication(profileApplication.id), done: false };
                 return obj7;
               } else {
                 closure_129_1 = closure_0;
                 closure_130_3(false);
                 if (null != closure_129_0) {
-                  tmp2(5257).hideAllActionSheets();
-                  const obj5 = tmp2(5257);
+                  tmp2(5258).hideAllActionSheets();
+                  const obj5 = tmp2(5258);
                   const obj8 = { recipientIds: closure_130_1 };
                   c3 = 2;
                   c4 = 1;
-                  const obj10 = { value: tmp2(7847).openPrivateChannel(obj8), done: false };
+                  const obj10 = { value: tmp2(7848).openPrivateChannel(obj8), done: false };
                   return obj10;
                 } else {
                   c4 = 3;
@@ -195,8 +195,8 @@ function OpenAppButton(profileApplication) {
               const obj = closure_0(dependencyMap[21]);
             }, 0);
             const obj12 = { application_id: closure_129_1.id };
-            tmp2(1256).track(constants.APP_PROFILE_OPEN_APP_BUTTON_CLICKED, obj12);
-            let obj = tmp2(1256);
+            tmp2(1257).track(constants.APP_PROFILE_OPEN_APP_BUTTON_CLICKED, obj12);
+            let obj = tmp2(1257);
           }
           c4 = 3;
           const obj13 = { value, done: true };
@@ -217,7 +217,7 @@ function OpenAppButton(profileApplication) {
 }
 const getSection = fn(10049).getSection;
 const AnalyticEvents = fn(1071).AnalyticEvents;
-const AppLauncherRouteName = fn(1500).AppLauncherRouteName;
+const AppLauncherRouteName = fn(1501).AppLauncherRouteName;
 const jsx = fn(21).jsx;
 const size = fn(2);
 const result = size.fileFinishedImporting("modules/user_profile/native/AddOrOpenAppButton.tsx");

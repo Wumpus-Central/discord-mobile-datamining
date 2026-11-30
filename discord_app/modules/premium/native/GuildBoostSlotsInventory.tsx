@@ -117,8 +117,8 @@ function GuildBoostSlot(guildBoostSlot) {
       const obj6 = { variant: "body-md/medium", color: "control-brand-foreground", children: null };
       const intl2 = guildBoostSlot(1112).intl;
       obj6.children = intl2.string(guildBoostSlot(1112).t.jqqLb6);
-      obj5.children = closure_10(guildBoostSlot(5634).Text, obj6);
-      tmp6Result2 = closure_10(guildBoostSlot(6152).PressableOpacity, obj5);
+      obj5.children = closure_10(guildBoostSlot(5635).Text, obj6);
+      tmp6Result2 = closure_10(guildBoostSlot(6153).PressableOpacity, obj5);
     }
     obj3.action = tmp6Result2;
     obj3.isLast = tmp;
@@ -168,8 +168,8 @@ function UnusedGuildBoostSlots(unusedSlots) {
     const obj5 = { variant: "body-md/medium", color: "text-link", children: null };
     const intl2 = found(1112).intl;
     obj5.children = intl2.string(found(1112).t["7KyPor"]);
-    obj4.children = closure_10(found(5634).Text, obj5);
-    obj2.action = closure_10(found(6152).PressableOpacity, obj4);
+    obj4.children = closure_10(found(5635).Text, obj5);
+    obj2.action = closure_10(found(6153).PressableOpacity, obj4);
     obj2.isLast = 0 === found.length;
     tmp4 = closure_10(GuildBoostSlotsInventoryRow, obj2);
   }
@@ -245,8 +245,8 @@ function BoostedGuild(arg0) {
   if (null != stateFromStores) {
     guildBannerSource = null;
     if (null != stateFromStores.banner) {
-      guildBannerSource = guildBoostSlots(1413).getGuildBannerSource(stateFromStores);
-      const obj3 = guildBoostSlots(1413);
+      guildBannerSource = guildBoostSlots(1414).getGuildBannerSource(stateFromStores);
+      const obj3 = guildBoostSlots(1414);
     }
   }
   let subscriptionPlaceholderPatternSource = SubscriptionPlaceholderPattern.useSubscriptionPlaceholderPatternSource();
@@ -265,7 +265,7 @@ function BoostedGuild(arg0) {
   }
   items2[1] = prop;
   obj7.style = items2;
-  const items3 = [closure_10(guildBoostSlots(5730), obj7), ,];
+  const items3 = [closure_10(guildBoostSlots(5731), obj7), ,];
   let tmp11Result = null;
   if (null != guildBannerSource) {
     const obj8 = { style: tmp.subscriptionImageOverlay };
@@ -281,7 +281,7 @@ function BoostedGuild(arg0) {
   obj5.children = items4;
   const items5 = [closure_11(View, obj5)];
   const obj9 = { guild: stateFromStores, numGuildBoostSlots: guildBoostSlots.length };
-  const tmp13 = guildBoostSlots(5730);
+  const tmp13 = guildBoostSlots(5731);
   items5[1] = closure_10(View, {
     children: guildBoostSlots.map((guildBoostSlot, index) =>
       refs(
@@ -297,7 +297,7 @@ function BoostedGuild(arg0) {
 const View = fn(17).View;
 const jsxProd = fn(21);
 ({ jsx: closure_10, jsxs: closure_11, Fragment: closure_12 } = jsxProd);
-const createStyles = fn(5043);
+const createStyles = fn(5044);
 let obj2 = {
   inventory: { marginBottom: 32 },
   header: { marginHorizontal: 16, marginBottom: 16 },
@@ -413,7 +413,7 @@ export default function GuildBoostSlotsInventory() {
         const intl = tmp3(1112).intl;
         obj7.children = intl.string(tmp3(1112).t.gB9oQ7);
         const items3 = [
-          closure_10(tmp3(5634).Text, obj7),
+          closure_10(tmp3(5635).Text, obj7),
           found.map((guildId) => refs(BoostedGuild, { guildId, guildBoostSlots: valueResult[guildId] }, guildId)),
         ];
         obj6.children = items3;

@@ -1,7 +1,7 @@
 // discord_app/modules/checkpoint/native/components/screens/stats/CheckpointServersStatsScreen.tsx
 import nativeDefault from "../../../../../../../discord_common/js/packages/tokens/native.tsx";
-import _modDef3463 from "../../../../Checkpoint.messages.js";
-import _modDef3495 from "../../../../Checkpoint2026.messages.js";
+import _modDef3464 from "../../../../Checkpoint.messages.js";
+import _modDef3496 from "../../../../Checkpoint2026.messages.js";
 import GuildIconDefault from "../../../../../guild/native/GuildIcon.tsx";
 import CheckpointScreen from "../../CheckpointScreen.tsx";
 import CheckpointTextDefault from "../../CheckpointText.tsx";
@@ -123,13 +123,13 @@ function GuildCard(children) {
 }
 get_ActivityIndicator = fn(17);
 ({ ScrollView: hasOwnProperty, View: closure_6 } = get_ActivityIndicator);
-const CheckpointConstants = fn(6396);
+const CheckpointConstants = fn(6397);
 const CHECKPOINT_PRIMARY = CheckpointConstants.CHECKPOINT_PRIMARY;
 ({ CHECKPOINT_CONTROL_SIZE, CHECKPOINT_GUILD_CARD_BACKGROUND, CHECKPOINT_NAV_HEIGHT, CHECKPOINT_WHITE } =
   CheckpointConstants);
 const jsxProd = fn(21);
 ({ jsx: closure_9, jsxs: closure_10 } = jsxProd);
-const createStyles = fn(5043);
+const createStyles = fn(5044);
 let obj2 = {
   container: {
     width: "100%",
@@ -293,22 +293,22 @@ export default function CheckpointServersStatsScreen() {
       const obj7 = { isStepHeading: true, variant: "heading-sm/semibold", style: tmp.titleText, children: null };
       const intl3 = tmp2(1112).intl;
       const tmp18 = CheckpointTextDefault;
-      obj7.children = intl3.string(_modDef3495.Mb5E6r).toLocaleUpperCase();
+      obj7.children = intl3.string(_modDef3496.Mb5E6r).toLocaleUpperCase();
       items1[1] = closure_9(tmp18, obj7);
       obj5.children = items1;
       const items2 = [closure_10(closure_6, obj5)];
       const obj8 = { children: null };
-      const stringResult = intl3.string(_modDef3495.Mb5E6r);
+      const stringResult = intl3.string(_modDef3496.Mb5E6r);
       const intl4 = tmp2(1112).intl;
       const tmp19 = CheckpointDisplayTextDefault;
-      obj8.children = intl4.string(_modDef3463.F0fkrh).toLocaleUpperCase();
+      obj8.children = intl4.string(_modDef3464.F0fkrh).toLocaleUpperCase();
       items2[1] = closure_9(tmp19, obj8);
       obj4.children = items2;
       const items3 = [closure_10(closure_6, obj4)];
       const obj9 = { variant: "heading-lg/medium", children: null };
-      const stringResult1 = intl4.string(_modDef3463.F0fkrh);
+      const stringResult1 = intl4.string(_modDef3464.F0fkrh);
       const intl5 = tmp2(1112).intl;
-      obj9.children = intl5.string(_modDef3495.IN1DaS);
+      obj9.children = intl5.string(_modDef3496.IN1DaS);
       items3[1] = closure_9(CheckpointTextDefault, obj9);
       obj3.children = items3;
       obj2.header = closure_10(closure_6, obj3);
@@ -356,14 +356,14 @@ export default function CheckpointServersStatsScreen() {
   const obj14 = { isStepHeading: true, children: null };
   const intl = tmp2(1112).intl;
   const tmp8 = CheckpointDisplayTextDefault;
-  obj14.children = intl.string(_modDef3463.F0fkrh).toLocaleUpperCase();
+  obj14.children = intl.string(_modDef3464.F0fkrh).toLocaleUpperCase();
   items5[1] = closure_9(tmp8, obj14);
   obj12.children = items5;
   const items6 = [closure_10(closure_6, obj12)];
   const obj15 = { variant: "heading-lg/medium", children: null };
-  const stringResult2 = intl.string(_modDef3463.F0fkrh);
+  const stringResult2 = intl.string(_modDef3464.F0fkrh);
   const intl2 = tmp2(1112).intl;
-  obj15.children = intl2.string(_modDef3495.bhnqop);
+  obj15.children = intl2.string(_modDef3496.bhnqop);
   items6[1] = closure_9(CheckpointTextDefault, obj15);
   obj11.children = items6;
   obj10.header = closure_10(closure_6, obj11);

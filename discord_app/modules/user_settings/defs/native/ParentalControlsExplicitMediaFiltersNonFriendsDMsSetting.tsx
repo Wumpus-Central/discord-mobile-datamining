@@ -29,7 +29,7 @@ function onObscuredContentNonFriendsDmOnPress() {
     const obj3 = { title: stringResult, subtitle: null, excluded: null, handlePress: null, currentValue: null };
     const intl2 = selectedTeenId(1112).intl;
     obj3.subtitle = intl2.string(selectedTeenId(1112).t["Yh+HX1"]);
-    items = [selectedTeenId(1195).ExplicitContentRedaction.SHOW];
+    items = [selectedTeenId(1196).ExplicitContentRedaction.SHOW];
     obj3.excluded = items;
     obj3.handlePress = function handlePress(explicitContentNonFriendDm) {
       const result = FamilyCenterControlledSettingsUtils.updateExplicitContentSetting(selectedTeenId, {

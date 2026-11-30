@@ -17,8 +17,8 @@ import PermissionStore from "../../../stores/PermissionStore.tsx";
 require = fn;
 function AdvancedInstantInviteScreen() {
   let tmp = closure_12();
-  navigation = navigation(1501).useNavigation();
-  let obj = navigation(1501);
+  navigation = navigation(1502).useNavigation();
+  let obj = navigation(1502);
   items = [ChannelStore, CreateInviteModalStore, GuildStore];
   const stateFromStoresObject = navigation(504).useStateFromStoresObject(items, () => {
     const pendingSettings = CreateInviteModalStore.getPendingSettings();
@@ -69,7 +69,7 @@ function AdvancedInstantInviteScreen() {
     }
   }, items1);
   const tmp2Result = navigation(12);
-  const unmountEffect = navigation(5604).useUnmountEffect(() => {
+  const unmountEffect = navigation(5605).useUnmountEffect(() => {
     channel(10437).resetSettings();
   });
   const items2 = [channel];
@@ -97,7 +97,7 @@ function AdvancedInstantInviteScreen() {
           const obj = { onPress, text: null };
           const intl = navigation(1112).intl;
           obj.text = intl.string(navigation(1112).t["R3BPH+"]);
-          tmp = jsx(navigation(7751).HeaderActionButton, { onPress, text: null });
+          tmp = jsx(navigation(7752).HeaderActionButton, { onPress, text: null });
         }
         return tmp;
       },
@@ -135,7 +135,7 @@ function AdvancedInstantInviteScreen() {
     onChangeFlags: null,
     onChangeRoleIds: null,
   };
-  const tmp2Result2 = navigation(5604);
+  const tmp2Result2 = navigation(5605);
   obj5.maxUsesOptions = channel(10432).getMaxUsesOptions;
   ({ temporary: obj7.temporary, flags: obj7.flags, roleIds: obj7.roleIds } = settings);
   obj5.onChangeMaxAge = callback2;
@@ -159,12 +159,12 @@ function AdvancedInstantInviteScreen() {
     onChangeFlags: null,
     onChangeRoleIds: null,
   });
-  return jsx(navigation(8088).Form, { contentContainerStyle: tmp.formContainer, children: null });
+  return jsx(navigation(8089).Form, { contentContainerStyle: tmp.formContainer, children: null });
 }
 const Constants = fn(1071);
 ({ InviteModalScenes: closure_9, Permissions: closure_10 } = Constants);
 const jsx = fn(21).jsx;
-const createStyles = fn(5043);
+const createStyles = fn(5044);
 let obj2 = {
   formContainer: { paddingTop: nativeDefault.space.PX_16, paddingBottom: nativeDefault.space.PX_32 },
   formContent: null,

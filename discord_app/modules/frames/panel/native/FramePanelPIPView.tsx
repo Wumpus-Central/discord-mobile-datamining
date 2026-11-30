@@ -7,7 +7,7 @@ import noop from "../../../../../_runtime/metro/00019__.js";
 import FramesStore from "../../FramesStore.tsx";
 
 require = fn;
-const FramesConstants = fn(6937);
+const FramesConstants = fn(6938);
 ({
   asLaunched: hasOwnProperty,
   FrameLayoutModes: closure_6,

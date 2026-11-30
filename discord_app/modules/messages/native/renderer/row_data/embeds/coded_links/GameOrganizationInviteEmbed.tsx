@@ -1,10 +1,10 @@
 // discord_app/modules/messages/native/renderer/row_data/embeds/coded_links/GameOrganizationInviteEmbed.tsx
 import nativeDefault from "../../../../../../../../discord_common/js/packages/tokens/native.tsx";
 import util from "../../../../../../../intl/index.native.tsx";
-import _modDef2651 from "../../../../../../game_organization_invites/GameOrganizationInvitesUntranslated.messages.js";
+import _modDef2652 from "../../../../../../game_organization_invites/GameOrganizationInvitesUntranslated.messages.js";
 import ColorUtils from "../../../../../../../utils/ColorUtils.tsx";
-import _modDef7102 from "../../../../../../../../_runtime/metro/07102__.js";
-import _modDef7437 from "../../../../../../../../_runtime/metro/07437__.js";
+import _modDef7103 from "../../../../../../../../_runtime/metro/07103__.js";
+import _modDef7438 from "../../../../../../../../_runtime/metro/07438__.js";
 import RowGeneratorStyleSheet from "../../../RowGeneratorStyleSheet.tsx";
 import renderer_EmbedUtils from "../../../EmbedUtils.tsx";
 import isGameOrganizationFullDefault from "../../../../../../game_organizations/isGameOrganizationFull.tsx";
@@ -18,7 +18,7 @@ import GuildStore from "../../../../../../../stores/GuildStore.tsx";
 require = fn;
 const CodedLinkExtendedType = fn(12944).CodedLinkExtendedType;
 const constants = fn(11927).GameOrganizationInviteStates;
-const InviteTypes = fn(5776).InviteTypes;
+const InviteTypes = fn(5777).InviteTypes;
 const size = fn(2);
 const result = size.fileFinishedImporting(
   "modules/messages/native/renderer/row_data/embeds/coded_links/GameOrganizationInviteEmbed.tsx",
@@ -49,17 +49,17 @@ export function createGameOrganizationInviteEmbed(code, theme, id1) {
       const obj4 = {};
       const merged2 = Object.assign(obj2);
       const intl2 = util.intl;
-      obj4.headerText = intl2.formatToPlainString(_modDef2651["jKi+kc"], { displayNoun: "other" });
+      obj4.headerText = intl2.formatToPlainString(_modDef2652["jKi+kc"], { displayNoun: "other" });
       const intl3 = util.intl;
-      obj4.titleText = intl3.string(_modDef2651["2/aTr2"]);
+      obj4.titleText = intl3.string(_modDef2652["2/aTr2"]);
       const intl4 = util.intl;
-      obj4.subtitle = intl4.formatToPlainString(_modDef2651["L/fHgw"], { displayNoun: "other" });
+      obj4.subtitle = intl4.formatToPlainString(_modDef2652["L/fHgw"], { displayNoun: "other" });
       const internal3 = nativeDefault.internal;
       obj4.titleColor = RowGeneratorStyleSheet.processColorOrThrow(
         internal3.resolveSemanticColor(theme, nativeDefault.colors.TEXT_FEEDBACK_CRITICAL),
       );
       obj4.showInvalidIcon = true;
-      obj4.invalidIconUrl = renderer_EmbedUtils.getAssetUriForEmbed(_modDef7437);
+      obj4.invalidIconUrl = renderer_EmbedUtils.getAssetUriForEmbed(_modDef7438);
       obj4.embedCanBeTapped = false;
       obj4.canBeAccepted = false;
       return obj4;
@@ -86,7 +86,7 @@ export function createGameOrganizationInviteEmbed(code, theme, id1) {
         displayNoun = "other";
       }
       const obj7 = { displayNoun };
-      obj6.headerText = intl6.formatToPlainString(_modDef2651["jKi+kc"], obj7);
+      obj6.headerText = intl6.formatToPlainString(_modDef2652["jKi+kc"], obj7);
       ({ name: obj13.titleText, iconUrl } = organization);
       if (iconUrl == null) {
         iconUrl = _modDef12139;
@@ -100,12 +100,12 @@ export function createGameOrganizationInviteEmbed(code, theme, id1) {
         if (null != maxMembers) {
           const intl = util.intl;
           const obj12 = { count: memberCount, max: maxMembers };
-          formatToPlainStringResult = intl.formatToPlainString(_modDef2651.VuENGl, obj12);
+          formatToPlainStringResult = intl.formatToPlainString(_modDef2652.VuENGl, obj12);
         }
       }
       obj6.memberCountText = formatToPlainStringResult;
       const tmpResultResult = tmpResult(obj5);
-      obj6.memberCountIconUrl = renderer_EmbedUtils.getAssetUriForEmbed(_modDef7102);
+      obj6.memberCountIconUrl = renderer_EmbedUtils.getAssetUriForEmbed(_modDef7103);
       const description = organization.description;
       obj6.bodyText = description;
       const tmp28Result = renderer_EmbedUtils;

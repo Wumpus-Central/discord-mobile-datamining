@@ -3,8 +3,8 @@ import nativeDefault from "../../../../discord_common/js/packages/tokens/native.
 import _modDef671 from "../../../../_runtime/metro/00671__.js";
 import util from "../../../intl/index.native.tsx";
 import native from "../../../design/void/native.tsx";
-import _modDef1654 from "../../../../_runtime/metro/01654__.js";
-import asyncRequireImpl from "../../../../_runtime/02120_asyncRequireImpl.js";
+import _modDef1655 from "../../../../_runtime/metro/01655__.js";
+import asyncRequireImpl from "../../../../_runtime/02121_asyncRequireImpl.js";
 import ActionSheetActionCreatorsDefault from "../../action_sheet/native/ActionSheetActionCreators.tsx";
 import Text_Text from "../../../design/components/Text/native/Text.tsx";
 import GuildOfficialMessageUtils from "../../messages/GuildOfficialMessageUtils.tsx";
@@ -75,16 +75,16 @@ function MessagePreview(theme) {
   items2[1] = state(hasOwnProperty, obj6);
   obj4.children = items2;
   obj2.children = state(hasOwnProperty, obj4);
-  return application_id(_modDef1654.View, obj2);
+  return application_id(_modDef1655.View, obj2);
 }
 get_ActivityIndicator = fn(17);
 ({ View: hasOwnProperty, StyleSheet } = get_ActivityIndicator);
-const MessageConstants = fn(5048);
+const MessageConstants = fn(5049);
 ({ DEFAULT_GUILD_OFFICIAL_COLOR: closure_9, GUILD_OFFICIAL_HIGHLIGHT_ALPHA: closure_10 } = MessageConstants);
 const ThemeTypes = fn(1082).ThemeTypes;
 const jsxProd = fn(21);
 ({ jsx: closure_12, jsxs: map1 } = jsxProd);
-let createStyles = fn(5043);
+let createStyles = fn(5044);
 let obj2 = {
   container: { gap: nativeDefault.space.PX_8, height: "100%" },
   segmentedControlContainer: null,
@@ -112,8 +112,8 @@ let obj4 = {
   paddingHorizontal: nativeDefault.space.PX_16,
   marginBottom: nativeDefault.space.PX_16,
 };
-obj2.chatSection = { paddingHorizontal: fn(6142).TABLE_ROW_PADDING, gap: nativeDefault.space.PX_8 };
-let obj5 = { paddingHorizontal: fn(6142).TABLE_ROW_PADDING, gap: nativeDefault.space.PX_8 };
+obj2.chatSection = { paddingHorizontal: fn(6143).TABLE_ROW_PADDING, gap: nativeDefault.space.PX_8 };
+let obj5 = { paddingHorizontal: fn(6143).TABLE_ROW_PADDING, gap: nativeDefault.space.PX_8 };
 obj2.chatContainer = {
   paddingVertical: nativeDefault.space.PX_24,
   borderRadius: nativeDefault.radii.xl,
@@ -133,20 +133,20 @@ obj2.chatContent = { flex: 1 };
 obj2.chatHeader = { flexDirection: "row", alignItems: "baseline", gap: 6 };
 obj2.chatTimestamp = { marginTop: -8 };
 let closure_14 = createStyles.createStyles(obj2);
-createStyles = fn(5043);
+createStyles = fn(5044);
 let obj7 = {
   flexDirection: "row",
   backgroundColor: nativeDefault.colors.BACKGROUND_BASE_LOW,
   gap: nativeDefault.space.PX_8,
 };
 let closure_15 = createStyles.createAnimatedThemedStyles({ backgroundColor: nativeDefault.colors.BACKGROUND_BASE_LOW });
-createStyles = fn(5043);
+createStyles = fn(5044);
 let obj9 = { backgroundColor: nativeDefault.colors.BACKGROUND_BASE_LOW };
 let closure_16 = createStyles.createAnimatedThemedStyles({ borderColor: nativeDefault.colors.BORDER_STRONG });
-createStyles = fn(5043);
+createStyles = fn(5044);
 let obj11 = { borderColor: nativeDefault.colors.BORDER_STRONG };
 let closure_17 = createStyles.createAnimatedThemedStyles({ color: nativeDefault.colors.TEXT_DEFAULT });
-createStyles = fn(5043);
+createStyles = fn(5044);
 const obj13 = { color: nativeDefault.colors.TEXT_DEFAULT };
 let closure_18 = createStyles.createAnimatedThemedStyles({ color: nativeDefault.colors.TEXT_MUTED });
 let closure_19 = {
@@ -292,7 +292,7 @@ export default function GuildSettingsModalOfficialMessages(guildId) {
   GuildSettingsModalOfficialMessagesTsx1.__closure = items7;
   GuildSettingsModalOfficialMessagesTsx1.__workletHash = 403406940357;
   GuildSettingsModalOfficialMessagesTsx1.__initData = tmp17;
-  const items8 = [closure_20, require("../../../../_runtime/metro/01707__.js").scheduleOnRN, tmp8[1]];
+  const items8 = [closure_20, require("../../../../_runtime/metro/01708__.js").scheduleOnRN, tmp8[1]];
   _require = undefined;
   importDefault = undefined;
   [tmp19, tmp20, tmp21] = items8;
@@ -306,11 +306,11 @@ export default function GuildSettingsModalOfficialMessages(guildId) {
   GuildSettingsModalOfficialMessagesTsx2.__closure = items9;
   GuildSettingsModalOfficialMessagesTsx2.__workletHash = 12682943328745;
   GuildSettingsModalOfficialMessagesTsx2.__initData = tmp19;
-  const animatedReaction = require("../../../../_runtime/metro/01654__.js").useAnimatedReaction(
+  const animatedReaction = require("../../../../_runtime/metro/01655__.js").useAnimatedReaction(
     GuildSettingsModalOfficialMessagesTsx1,
     GuildSettingsModalOfficialMessagesTsx2,
   );
-  const tmp2Result5 = require("../../../../_runtime/metro/01654__.js");
+  const tmp2Result5 = require("../../../../_runtime/metro/01655__.js");
   const obj5 = { style: tmp.container, children: null };
   const obj6 = { label: null, onPress: null, arrow: true, trailing: null, subLabel: null };
   let intl = tmp2(tmp3[12]).intl;

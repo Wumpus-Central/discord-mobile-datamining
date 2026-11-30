@@ -17,7 +17,7 @@ import LifecycleManager from "../../../lib/LifecycleManager.tsx";
 let obj2 = fn;
 get_ActivityIndicator = fn(17);
 ({ Image: closure_4, processColor } = get_ActivityIndicator);
-const GuildRecord = fn(4910);
+const GuildRecord = fn(4911);
 ({ getGuildAcronym: metroImportDefault, getGuildIconURL: closure_8 } = GuildRecord);
 const InputModes = fn(1071).InputModes;
 let closure_17 = processColor(nativeDefault.unsafe_rawColors.BRAND_500);
@@ -31,10 +31,10 @@ class VoiceNotificationManager {
       channelId: "Symbol",
       connectionState: "defineProperty",
       selfMute: false,
-      deafened: "auto.ai.anthropic",
-      isPushToTalk: null,
-      embeddedActivity: "\u{1F468}\u{1F3FB}\u200D\u{1F9AF}\u200D\u27A1\uFE0F",
-      isStreaming: true,
+      deafened: "y",
+      isPushToTalk: "code",
+      embeddedActivity: "add",
+      isStreaming: 0.000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000040465950513137,
     };
     obj.handleVoiceStateChange = function handleVoiceStateChange() {
       const channelId = RTCConnectionStore.getChannelId();
@@ -172,7 +172,7 @@ class VoiceNotificationManager {
             callIcon: null,
           };
           const obj3 = RTCConnectionUtilsDefault;
-          obj.title = obj2(5659).computeChannelName(channel, UserStore, RelationshipStore);
+          obj.title = obj2(5660).computeChannelName(channel, UserStore, RelationshipStore);
           const _HermesInternal2 = HermesInternal;
           obj.content = "" + obj3.getStatus(connectionState).connectionStatusText + str2;
           obj.priority = obj2(10781).ServiceNotificationPriority.HIGH;
@@ -200,7 +200,7 @@ class VoiceNotificationManager {
           obj.type = isStreaming ? intl3.SCREEN_SHARE : intl3.VOICE_CALL;
           obj.icon = stringResult1;
           obj.color = callIcon;
-          const obj5 = obj2(5659);
+          const obj5 = obj2(5660);
           obj.acquireWifiLock = obj2(15866).shouldAcquireCallWifiLock();
           intl3 = tmp23(1112).intl;
           stringResult1 = intl3.string(obj2(1112).t["6vrfgt"]);
@@ -275,10 +275,10 @@ obj2.state = {
   channelId: "Symbol",
   connectionState: "defineProperty",
   selfMute: false,
-  deafened: "auto.ai.anthropic",
-  isPushToTalk: null,
-  embeddedActivity: "\u{1F468}\u{1F3FB}\u200D\u{1F9AF}\u200D\u27A1\uFE0F",
-  isStreaming: true,
+  deafened: "y",
+  isPushToTalk: "code",
+  embeddedActivity: "add",
+  isStreaming: 0.000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000040465950513137,
 };
 obj2.handleVoiceStateChange = function handleVoiceStateChange() {
   const channelId = RTCConnectionStore.getChannelId();
@@ -416,7 +416,7 @@ obj2.handleUpdate = function handleUpdate(connectionState) {
         callIcon: null,
       };
       const obj3 = RTCConnectionUtilsDefault;
-      obj.title = obj2(5659).computeChannelName(channel, UserStore, RelationshipStore);
+      obj.title = obj2(5660).computeChannelName(channel, UserStore, RelationshipStore);
       const _HermesInternal2 = HermesInternal;
       obj.content = "" + obj3.getStatus(connectionState).connectionStatusText + str2;
       obj.priority = obj2(10781).ServiceNotificationPriority.HIGH;
@@ -444,7 +444,7 @@ obj2.handleUpdate = function handleUpdate(connectionState) {
       obj.type = isStreaming ? intl3.SCREEN_SHARE : intl3.VOICE_CALL;
       obj.icon = stringResult1;
       obj.color = callIcon;
-      const obj5 = obj2(5659);
+      const obj5 = obj2(5660);
       obj.acquireWifiLock = obj2(15866).shouldAcquireCallWifiLock();
       intl3 = tmp23(1112).intl;
       stringResult1 = intl3.string(obj2(1112).t["6vrfgt"]);

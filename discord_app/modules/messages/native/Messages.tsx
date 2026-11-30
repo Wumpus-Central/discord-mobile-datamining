@@ -1149,7 +1149,7 @@ const Constants = fn(1071);
   Permissions: closure_63,
 } = Constants);
 let closure_64 = fn(11927).GameOrganizationInviteStates;
-const PremiumConstants = fn(1389);
+const PremiumConstants = fn(1390);
 ({ PREMIUM_TIER_2_REFERRAL_TRIAL_ID: closure_65, PremiumTypes: closure_66 } = PremiumConstants);
 const jsxProd = fn(21);
 ({ jsx: closure_67, jsxs: closure_68 } = jsxProd);

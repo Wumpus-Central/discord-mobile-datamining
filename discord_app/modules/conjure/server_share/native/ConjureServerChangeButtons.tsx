@@ -54,7 +54,7 @@ export default function ConjureServerChangeButtons(projectId) {
           }
         }
       };
-      tmp9Result = action(tmp7(5641).Button, obj);
+      tmp9Result = action(tmp7(5642).Button, obj);
     }
     items = [tmp9Result, ,];
     let tmp10 = null;
@@ -70,7 +70,7 @@ export default function ConjureServerChangeButtons(projectId) {
               return onReply(keep_label);
             },
           };
-          tmp10 = action(tmp7(5641).Button, obj2);
+          tmp10 = action(tmp7(5642).Button, obj2);
         }
       }
     }
@@ -78,12 +78,12 @@ export default function ConjureServerChangeButtons(projectId) {
     let tmp12 = null;
     if (null != done) {
       const obj3 = { variant: "body-sm/normal", color: "text-muted", children: done };
-      tmp12 = action(tmp7(5634).Text, obj3);
+      tmp12 = action(tmp7(5635).Text, obj3);
     }
     const obj4 = { direction: "vertical", spacing: 8, children: null };
     items[2] = tmp12;
     obj4.children = items;
-    let tmp6Result = keep_label(projectId(6115).Stack, obj4);
+    let tmp6Result = keep_label(projectId(6116).Stack, obj4);
   } else {
     tmp6Result = null;
   }

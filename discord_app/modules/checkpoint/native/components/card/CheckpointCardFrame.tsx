@@ -1,7 +1,7 @@
 // discord_app/modules/checkpoint/native/components/card/CheckpointCardFrame.tsx
 import nativeDefault from "../../../../../../discord_common/js/packages/tokens/native.tsx";
 import CheckpointCardColors from "../../../CheckpointCardColors.tsx";
-import inlineStyles from "../../../../../../_runtime/07946_inlineStyles.js";
+import inlineStyles from "../../../../../../_runtime/07947_inlineStyles.js";
 import ClydeIcon from "../../../../../design/components/Icon/native/redesign/generated/ClydeIcon.tsx";
 import _modDef12644 from "../../../../../../discord_assets/assets/checkpoint/checkpoint_2026_share_card_texture.png.js";
 import CheckpointCharacterCompositeDefault from "../CheckpointCharacterComposite.tsx";
@@ -19,7 +19,7 @@ let c10 = 0;
 let c11 = 432;
 let c12 = 326;
 const styles = { x: -1, y: 0, width: 433, height: 469 };
-const createStyles = fn(5043);
+const createStyles = fn(5044);
 let closure_14 = createStyles.createStyles({
   canvas: { overflow: "hidden", transformOrigin: "top left" },
   layer: { position: "absolute", top: 0, left: 0 },

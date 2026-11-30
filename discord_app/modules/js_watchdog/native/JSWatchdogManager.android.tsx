@@ -326,11 +326,11 @@ prototype["getCurrentSessionId"] = function getCurrentSessionId() {
                 const uuid = closure_129_0._cachedSession.uuid;
                 c3 = 3;
               }
-              obj2 = tmp2(8387);
+              obj2 = tmp2(8388);
             }
             dependencyMap = 1;
             c3 = 1;
-            const obj6 = { value: tmp2(6795).getSession(), done: false };
+            const obj6 = { value: tmp2(6796).getSession(), done: false };
             return obj6;
           }
         } else if (arg0 === 1) {

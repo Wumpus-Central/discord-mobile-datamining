@@ -14,7 +14,7 @@ import GuildSettingsRolesStore from "../../GuildSettingsRolesStore.tsx";
 
 require = fn;
 const UPLOAD_SMALL_SIZE = fn(1071).UPLOAD_SMALL_SIZE;
-const EmojiIntention = fn(1390).EmojiIntention;
+const EmojiIntention = fn(1391).EmojiIntention;
 const jsxProd = fn(21);
 ({ jsx: metroImportDefault, jsxs: closure_8 } = jsxProd);
 let closure_9 = ["image/png", "image/jpeg"];
@@ -199,8 +199,8 @@ export default function RoleIconActionSheet(arg0) {
             if (1 === tmp7) {
               c6 = 0;
               const intl = closure_0(1112).intl;
-              closure_0(5724).presentError(intl.string(closure_0(1112).t.R0RpRX));
-              const obj2 = closure_0(5724);
+              closure_0(5725).presentError(intl.string(closure_0(1112).t.R0RpRX));
+              const obj2 = closure_0(5725);
             } else if (arg0 === 1) {
               c8 = 3;
               throw value;

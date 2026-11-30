@@ -1,6 +1,6 @@
 // discord_app/modules/conjure/chat/native/ConjureRepliedMessage.tsx
 import nativeDefault from "../../../../../discord_common/js/packages/tokens/native.tsx";
-import _modDef4245 from "../../intl/ConjureUntranslated.messages.js";
+import _modDef4246 from "../../intl/ConjureUntranslated.messages.js";
 import ConjureDesignFeedback from "../../design_feedback/ConjureDesignFeedback.tsx";
 import ConjureSelectedMentionDefault from "ConjureSelectedMention.tsx";
 import noop from "../../../../../_runtime/metro/00019__.js";
@@ -12,7 +12,7 @@ const jsxProd = fn(21);
 ({ jsx: closure_6, jsxs: metroImportDefault } = jsxProd);
 const diff = fn(18698).MESSAGE_EDGE_INSET + fn(18698).MESSAGE_AVATAR_SIZE / 2 - 1;
 const diff1 = fn(18698).MESSAGE_CONTENT_INSET - 4 - diff;
-const createStyles = fn(5043);
+const createStyles = fn(5044);
 let obj2 = {
   root: {
     marginLeft: diff - fn(18698).MESSAGE_CONTENT_INSET,
@@ -51,13 +51,13 @@ export default function ConjureRepliedMessage(replied) {
   const tmp = closure_8();
   const messageAuthorUser = replied(11563).useMessageAuthorUser(replied.userId);
   const obj = replied(11563);
-  let str = replied(5099).useName(messageAuthorUser);
+  let str = replied(5100).useName(messageAuthorUser);
   if (str == null) {
     str = "";
   }
   items = [replied.content];
   const memo = noop.useMemo(() => ConjureDesignFeedback.parseConjureDesignRemark(replied.content), items);
-  const obj2 = replied(5099);
+  const obj2 = replied(5100);
   let body;
   if (memo != null) {
     body = memo.body;
@@ -76,17 +76,17 @@ export default function ConjureRepliedMessage(replied) {
     children: null,
   };
   const intl = tmp2(1112).intl;
-  obj3.accessibilityLabel = intl.formatToPlainString(_modDef4245.K0046m, { name: str, content: conjureMentionNames });
+  obj3.accessibilityLabel = intl.formatToPlainString(_modDef4246.K0046m, { name: str, content: conjureMentionNames });
   const items1 = [closure_6(closure_5, { style: tmp.spine }), , ,];
   let tmp11Result = null;
   if (null != messageAuthorUser) {
     const obj5 = { style: tmp.avatar, children: null };
-    const obj6 = { userId: replied.userId, size: tmp2(1186).AvatarSizes.SIZE_16 };
+    const obj6 = { userId: replied.userId, size: tmp2(1187).AvatarSizes.SIZE_16 };
     obj5.children = closure_6(tmp2(18710).ConjureUserAvatar, obj6);
     tmp11Result = closure_6(closure_5, obj5);
   }
   items1[1] = tmp11Result;
-  items1[2] = closure_6(replied(5634).Text, {
+  items1[2] = closure_6(replied(5635).Text, {
     variant: "body-xs/semibold",
     color: "text-default",
     style: tmp.name,
@@ -116,7 +116,7 @@ export default function ConjureRepliedMessage(replied) {
   items2[1] = str3;
   items2[2] = conjureMentionNames;
   obj8.children = items2;
-  items1[3] = closure_7(replied(5634).Text, obj8);
+  items1[3] = closure_7(replied(5635).Text, obj8);
   obj3.children = items1;
   return closure_7(closure_4, obj3);
 }

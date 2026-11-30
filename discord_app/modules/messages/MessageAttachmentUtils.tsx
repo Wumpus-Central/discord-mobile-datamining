@@ -147,7 +147,7 @@ export function useShouldObscure(channel) {
     }
     return canResult;
   });
-  const RenderSpoilers = channel(4868).RenderSpoilers;
+  const RenderSpoilers = channel(4869).RenderSpoilers;
   const setting = RenderSpoilers.useSetting();
   const obj = channel(563);
   const enabledHarmTypesBitmaskForChannelType = channel(8812).getEnabledHarmTypesBitmaskForChannelType(channel(8817).ContentHarmTypeChannel.GUILD);

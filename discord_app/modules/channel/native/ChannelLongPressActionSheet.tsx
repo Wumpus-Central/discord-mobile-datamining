@@ -1,7 +1,7 @@
 // discord_app/modules/channel/native/ChannelLongPressActionSheet.tsx
 import router_utils from "../../routing/router_utils.tsx";
 import util from "../../../intl/index.native.tsx";
-import asyncRequireImpl from "../../../../_runtime/02120_asyncRequireImpl.js";
+import asyncRequireImpl from "../../../../_runtime/02121_asyncRequireImpl.js";
 import StageChannelPermissions from "../../stage_channels/StageChannelPermissions.tsx";
 import RootNavigationRef from "../../main_tabs_v2/RootNavigationRef.native.tsx";
 import ActionSheetActionCreators from "../../action_sheet/native/ActionSheetActionCreators.tsx";
@@ -1085,11 +1085,11 @@ function ChannelLongPressActionSheetConnected(channel) {
               str = "danger";
             }
             return closure_1_33(
-              channel(7548).ActionSheetRow,
+              channel(7549).ActionSheetRow,
               {
                 variant: str,
                 label,
-                icon: closure_1_33(channel(7548).ActionSheetRow.Icon, {
+                icon: closure_1_33(channel(7549).ActionSheetRow.Icon, {
                   IconComponent,
                   style: iconStyle,
                   disableColor,
@@ -1228,7 +1228,7 @@ function ChannelLongPressActionSheetConnected(channel) {
   tmp72 = null != tmp52 && null != guildId1;
 }
 const SafetyWarningTypes = fn(11410).SafetyWarningTypes;
-const ChannelRecord = fn(4896);
+const ChannelRecord = fn(4897);
 ({
   isGuildTextChannelType: closure_9,
   isGuildVocalChannelType: closure_10,

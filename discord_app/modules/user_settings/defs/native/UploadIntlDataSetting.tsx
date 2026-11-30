@@ -1,6 +1,6 @@
 // discord_app/modules/user_settings/defs/native/UploadIntlDataSetting.tsx
 import AssetJsonUtils from "../../../asset_json/native/AssetJsonUtils.tsx";
-import _mod1150 from "../../../../../_runtime/metro/01150__.js";
+import _mod1151 from "../../../../../_runtime/metro/01151__.js";
 import PlatformUtils from "../../../../utils/PlatformUtils.tsx";
 import asyncGeneratorStep from "../../../../../_runtime/00005_asyncGeneratorStep.js";
 
@@ -41,7 +41,7 @@ let closure_10 = async function _serializeIntlData() {
           c3 = 1;
           c4 = 2;
           c5 = 1;
-          const obj4 = { value: AssetJsonUtils.loadJsonAsset(_mod1150), done: false };
+          const obj4 = { value: AssetJsonUtils.loadJsonAsset(_mod1151), done: false };
           return obj4;
         }
       } else if (1 === tmp7) {
@@ -173,7 +173,7 @@ let closure_11 = async function _handleUploadIntlDataSettingPress() {
           closure_128_1 = undefined;
           closure_128_2 = undefined;
           (function onUploadIntlDataRequestStart() {
-            closure_1_0(1263).batchUpdates(() => state.setState({ isDisabled: true, isUploading: true }));
+            closure_1_0(1264).batchUpdates(() => state.setState({ isDisabled: true, isUploading: true }));
           })();
           if (obj11.isIOS()) {
             let ANDROID_APP = constants.IOS_APP;
@@ -199,7 +199,7 @@ let closure_11 = async function _handleUploadIntlDataSettingPress() {
       } else if (1 === tmp9) {
         c3 = 0;
         (function onUploadIntlDataRequestFinish() {
-          closure_1_0(1263).batchUpdates(() => state.setState({ isDisabled: true, isUploading: false }));
+          closure_1_0(1264).batchUpdates(() => state.setState({ isDisabled: true, isUploading: false }));
           const timerId = setTimeout(
             () => closure_1_0(dependencyMap[5]).batchUpdates(() => state.setState({ isDisabled: false })),
             5000,
@@ -216,7 +216,7 @@ let closure_11 = async function _handleUploadIntlDataSettingPress() {
           closure_129_1(closure_129_3[12]).open("USER_SETTINGS_INTL_DATA_UPLOAD_FAILED", obj4);
           c3 = 0;
           (function onUploadIntlDataRequestFinish() {
-            closure_1_0(1263).batchUpdates(() => state.setState({ isDisabled: true, isUploading: false }));
+            closure_1_0(1264).batchUpdates(() => state.setState({ isDisabled: true, isUploading: false }));
             const timerId = setTimeout(
               () => closure_1_0(dependencyMap[5]).batchUpdates(() => state.setState({ isDisabled: false })),
               5000,
@@ -231,7 +231,7 @@ let closure_11 = async function _handleUploadIntlDataSettingPress() {
           } else if (arg0 === 2) {
             c3 = 0;
             (function onUploadIntlDataRequestFinish() {
-              closure_1_0(1263).batchUpdates(() => state.setState({ isDisabled: true, isUploading: false }));
+              closure_1_0(1264).batchUpdates(() => state.setState({ isDisabled: true, isUploading: false }));
               const timerId = setTimeout(
                 () => closure_1_0(dependencyMap[5]).batchUpdates(() => state.setState({ isDisabled: false })),
                 5000,
@@ -271,7 +271,7 @@ let closure_11 = async function _handleUploadIntlDataSettingPress() {
         }
         c3 = 0;
         (function onUploadIntlDataRequestFinish() {
-          closure_1_0(1263).batchUpdates(() => state.setState({ isDisabled: true, isUploading: false }));
+          closure_1_0(1264).batchUpdates(() => state.setState({ isDisabled: true, isUploading: false }));
           const timerId = setTimeout(
             () => closure_1_0(dependencyMap[5]).batchUpdates(() => state.setState({ isDisabled: false })),
             5000,

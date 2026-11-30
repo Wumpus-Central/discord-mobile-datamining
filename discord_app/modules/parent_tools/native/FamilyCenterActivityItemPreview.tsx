@@ -133,7 +133,7 @@ function CollectiblePreview(arg0) {
 const View = fn(17).View;
 let closure_4 = fn(9507).PROFILE_FRAME_ASPECT_RATIO;
 const jsx = fn(21).jsx;
-const createStyles = fn(5043);
+const createStyles = fn(5044);
 let obj2 = {
   purchasePlaceholder: null,
   avatarDecorationPreview: null,

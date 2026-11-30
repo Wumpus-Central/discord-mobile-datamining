@@ -13,7 +13,7 @@ const View = fn(17).View;
 const TwoFAModalSetupSections = fn(16268).TwoFAModalSetupSections;
 const jsxProd = fn(21);
 ({ jsx: closure_6, jsxs: metroImportDefault } = jsxProd);
-const createStyles = fn(5043);
+const createStyles = fn(5044);
 let obj2 = {
   container: { flex: 1, backgroundColor: nativeDefault.colors.BACKGROUND_BASE_LOW },
   floatingButton: { position: "absolute", bottom: 12, left: 12, right: 12 },
@@ -35,11 +35,11 @@ export default function TwoFASetupModal(initialRouteName) {
   let obj = {
     initialRouteName: LANDING,
     screens: useInitialValueDefault(() => {
-      totpSecret = totpSecret(7315).generateTotpSecret();
+      totpSecret = totpSecret(7316).generateTotpSecret();
       const obj2 = {};
       const obj3 = { headerLeft: null, headerTitle: null, render: null };
-      const obj = totpSecret(7315);
-      obj3.headerLeft = totpSecret(7191).getHeaderCloseButton(closure_1(16266).close);
+      const obj = totpSecret(7316);
+      obj3.headerLeft = totpSecret(7192).getHeaderCloseButton(closure_1(16266).close);
       obj3.headerTitle = function headerTitle() {
         return closure_1_6(totpSecret(16269).PageMarker, {
           currentPage: dependencyMap2[constants.LANDING],
@@ -73,8 +73,8 @@ export default function TwoFASetupModal(initialRouteName) {
         },
       };
       const obj5 = { headerLeft: null, headerTitle: null, render: null };
-      const obj4 = totpSecret(7191);
-      obj5.headerLeft = totpSecret(7191).getHeaderCloseButton(closure_1(16266).close);
+      const obj4 = totpSecret(7192);
+      obj5.headerLeft = totpSecret(7192).getHeaderCloseButton(closure_1(16266).close);
       obj5.headerTitle = function headerTitle() {
         return null;
       };
@@ -95,9 +95,9 @@ export function TwoFASetupModalScreen(children) {
   let navigation;
   const tmp = closure_8();
   let i4jeWR = dependencyMap;
-  navigation = navigation(1501).useNavigation();
-  let obj = navigation(1501);
-  const name = navigation(1502).useRoute().name;
+  navigation = navigation(1502).useNavigation();
+  let obj = navigation(1502);
+  const name = navigation(1503).useRoute().name;
   items = [navigation, name];
   const obj3 = { style: tmp.container, children: null };
   const items1 = [children.children];
@@ -117,9 +117,9 @@ export function TwoFASetupModalScreen(children) {
       stringResult = intl.string(tmp2(1112).t.XiOHRX);
     }
     obj5.text = stringResult;
-    obj5 = closure_6(tmp2(5641).Button, obj5);
+    obj5 = closure_6(tmp2(5642).Button, obj5);
     obj4.children = obj5;
-    closure_6(tmp2(7480).SafeAreaPaddingView, obj4);
+    closure_6(tmp2(7481).SafeAreaPaddingView, obj4);
   }
-  const obj2 = navigation(1502);
+  const obj2 = navigation(1503);
 }

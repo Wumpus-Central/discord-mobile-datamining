@@ -3,7 +3,7 @@ import nativeDefault from "../../../../../discord_common/js/packages/tokens/nati
 import DurationsDefault from "../../../../utils/Durations.tsx";
 import util from "../../../../intl/index.native.tsx";
 import AvatarUtils from "../../../../utils/AvatarUtils.tsx";
-import asyncRequireImpl from "../../../../../_runtime/02120_asyncRequireImpl.js";
+import asyncRequireImpl from "../../../../../_runtime/02121_asyncRequireImpl.js";
 import ActionSheetActionCreatorsDefault from "../../../action_sheet/native/ActionSheetActionCreators.tsx";
 import FastImageDefault from "../../../../components_native/common/FastImage.tsx";
 import ModalActionCreatorsDefault from "../../../../actions/ModalActionCreators.tsx";
@@ -464,14 +464,14 @@ class BugCreateScreen {
                                 const intl2 = closure_2_0(1112).intl;
                                 obj5.text = intl2.string(closure_2_0(1112).t.jB8yOL);
                                 obj5.duration = duration;
-                                closure_2_1(5725).open("BUG_REPORT_BUG_SUBMITTED", obj5);
-                                const obj6 = closure_2_1(5725);
+                                closure_2_1(5726).open("BUG_REPORT_BUG_SUBMITTED", obj5);
+                                const obj6 = closure_2_1(5726);
                               } else {
                                 const obj7 = { text: null, variant: "critical" };
                                 const intl = closure_2_0(1112).intl;
                                 obj7.text = intl.string(closure_2_0(1112).t["4t1o0u"]);
-                                closure_2_1(5725).open("BUG_REPORT_FAILED_TO_SUBMIT", obj7);
-                                const obj4 = closure_2_1(5725);
+                                closure_2_1(5726).open("BUG_REPORT_FAILED_TO_SUBMIT", obj7);
+                                const obj4 = closure_2_1(5726);
                               }
                               c6 = 3;
                             }
@@ -542,10 +542,10 @@ class BugCreateScreen {
                     let intl2 = handleSubmit(1112).intl;
                     obj5.text = intl2.string(handleSubmit(1112).t.Uuqbcm);
                     obj5.duration = duration;
-                    screenshot(5725).open("BUG_REPORT_SUBMITTING_BUG", obj5);
+                    screenshot(5726).open("BUG_REPORT_SUBMITTING_BUG", obj5);
                     closure_1_16(true);
                     first8();
-                    let obj9 = screenshot(5725);
+                    let obj9 = screenshot(5726);
                   }
                   priority = 3;
                 } else {
@@ -554,7 +554,7 @@ class BugCreateScreen {
                     let obj7 = { text: null, variant: "critical" };
                     let intl = handleSubmit(1112).intl;
                     obj7.text = intl.string(handleSubmit(1112).t["4t1o0u"]);
-                    screenshot(5725).open("BUG_REPORT_FAILED_TO_SUBMIT", obj7);
+                    screenshot(5726).open("BUG_REPORT_FAILED_TO_SUBMIT", obj7);
                     callback(false);
                     priority = 3;
                     const obj8 = { value: undefined, done: true };
@@ -940,7 +940,7 @@ get_ActivityIndicator = fn(17);
 const jsxProd = fn(21);
 ({ jsx: closure_10, jsxs: closure_11, Fragment: closure_12 } = jsxProd);
 let closure_13 = Object.freeze({ id: "749049128012742676", format_type: 3, name: "Wumpus zipping by on a monowheel" });
-const createStyles = fn(5043);
+const createStyles = fn(5044);
 let obj2 = {
   container: { padding: 16 },
   attachmentCarousel: { justifyContent: "center", minWidth: "100%" },
@@ -1004,6 +1004,6 @@ export default function BugReportModal(screenshotUri) {
     obj2.BUG_REPORT_CREATE = obj3;
     return obj2;
   }, items);
-  return closure_10(screenshotUri(7355).Navigator, { screens, initialRouteName: "BUG_REPORT_CREATE" });
+  return closure_10(screenshotUri(7356).Navigator, { screens, initialRouteName: "BUG_REPORT_CREATE" });
 }
 export { BugCreateScreen };

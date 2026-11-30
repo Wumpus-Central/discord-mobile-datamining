@@ -16,10 +16,10 @@ const require = globalThis.__r;
 
 const useConjureViewPlacementDefault = tmp(18496);
 require = fn;
-let isProjectOwner = fn(6934).isProjectOwner;
+let isProjectOwner = fn(6935).isProjectOwner;
 const Constants = fn(1071);
 ({ ChannelTypes: closure_11, Permissions: closure_12 } = Constants);
-let items = ["app_channel", fn(6935).ConjureSupportedSurface.ACTIVITY, fn(6935).ConjureSupportedSurface.VOICE_CHANNEL];
+let items = ["app_channel", fn(6936).ConjureSupportedSurface.ACTIVITY, fn(6936).ConjureSupportedSurface.VOICE_CHANNEL];
 const set = new Set(items);
 const size = fn(2);
 let result = size.fileFinishedImporting("modules/conjure/publish/useConjurePublishReview.tsx");

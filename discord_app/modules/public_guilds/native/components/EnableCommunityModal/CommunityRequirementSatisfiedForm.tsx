@@ -27,7 +27,7 @@ export default function CommunityRequirementSatisfiedForm(formSwitchDisabled) {
         }
       },
     };
-    tmp6 = closure_3(formSwitchDisabled(6152).PressableOpacity, obj3);
+    tmp6 = closure_3(formSwitchDisabled(6153).PressableOpacity, obj3);
   }
   items[1] = tmp6;
   obj2.children = items;

@@ -1,6 +1,6 @@
 // discord_app/modules/notifications/settings/native/routes/RedesignSettingsNotificationScreen.tsx
 import util from "../../../../../intl/index.native.tsx";
-import _modDef3207 from "../../../NotificationSettings.messages.js";
+import _modDef3208 from "../../../NotificationSettings.messages.js";
 import useMountEffectDefault from "../../../../../hooks/useMountEffect.tsx";
 import SettingBuilders from "../../../../settings/native/renderer/SettingBuilders.tsx";
 import MobileNotifSettingsRouteBuilders from "../MobileNotifSettingsRouteBuilders.tsx";
@@ -23,7 +23,7 @@ export default noop.memo(function RedesignSettingsNotificationsScreen() {
     items = [MobileNotifSettingsRouteBuilders.buildOverviewCategoriesSection(), ,];
     const obj4 = { label: null, settings: null };
     const intl = util.intl;
-    obj4.label = intl.string(_modDef3207.nvBHcD);
+    obj4.label = intl.string(_modDef3208.nvBHcD);
     const items1 = [, , , , , ,];
     ({
       REDESIGN_IN_APP_NOTIFICATIONS: arr2[0],

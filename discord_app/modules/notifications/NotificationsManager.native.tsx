@@ -1,7 +1,7 @@
 // discord_app/modules/notifications/NotificationsManager.native.tsx
 import discord_common_AnalyticsUtils from "../../../discord_common/js/packages/analytics-utils/AnalyticsUtils.tsx";
-import asyncRequireImpl from "../../../_runtime/02120_asyncRequireImpl.js";
-import _modDef2169 from "../../../_runtime/metro/02169__.js";
+import asyncRequireImpl from "../../../_runtime/02121_asyncRequireImpl.js";
+import _modDef2170 from "../../../_runtime/metro/02170__.js";
 import ActionSheetActionCreatorsDefault from "../action_sheet/native/ActionSheetActionCreators.tsx";
 import NativePermissionManagerModuleDefault from "../../../discord_common/js/packages/rtn-codegen/js/NativePermissionManagerModule.tsx";
 import PushNotificationActionCreators from "../../actions/native/PushNotificationActionCreators.tsx";
@@ -20,8 +20,8 @@ function haveNotSeenPromptSince(arg0, arg1) {
   if (!tmp2) {
     let tmp4;
     if (items.includes(arg0)) {
-      tmp4 = _modDef2169().diff(tmp, "days") >= 1;
-      const obj = _modDef2169();
+      tmp4 = _modDef2170().diff(tmp, "days") >= 1;
+      const obj = _modDef2170();
     }
     tmp2 = tmp4;
   }
@@ -173,7 +173,7 @@ let closure_25 = async function _logNotificationPermissionStatus2() {
 const PermissionPromptType = fn(13390).PermissionPromptType;
 const Constants = fn(1071);
 ({ RelationshipTypes: closure_10, GuildFeatures: closure_11, AnalyticEvents: closure_12 } = Constants);
-let closure_13 = fn(7872).NotificationAuthorizationStatus;
+let closure_13 = fn(7873).NotificationAuthorizationStatus;
 const NotificationPermissionConstants = fn(13391);
 ({ NOTIFICATION_REACTIVATION_ACTIONSHEET_KEY: closure_14, EventActionLocation: closure_15 } =
   NotificationPermissionConstants);
@@ -690,7 +690,7 @@ class NotificationsManager extends tmp4 {
               closure_128_0 = undefined;
               dependencyMap = 1;
               c3 = 1;
-              const obj5 = { value: tmp5(7879).getNotificationAuthorizationStatus(), done: false };
+              const obj5 = { value: tmp5(7880).getNotificationAuthorizationStatus(), done: false };
               return obj5;
             }
           } else if (arg0 === 1) {

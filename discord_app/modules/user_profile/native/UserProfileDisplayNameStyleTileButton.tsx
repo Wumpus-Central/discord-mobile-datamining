@@ -9,7 +9,7 @@ require = fn;
 const View = fn(17).View;
 const jsxProd = fn(21);
 ({ jsx: closure_6, jsxs: metroImportDefault } = jsxProd);
-const createStyles = fn(5043);
+const createStyles = fn(5044);
 let obj2 = {
   button: {
     flexDirection: "row",
@@ -44,7 +44,7 @@ export default function UserProfileDisplayNameStyleTileButton(user) {
   let obj = user(504);
   const items1 = [AccessibilityStore];
   const stateFromStores = user(504).useStateFromStores(items1, () => useReducedMotion.useReducedMotion);
-  const GifAutoPlay = user(4868).GifAutoPlay;
+  const GifAutoPlay = user(4869).GifAutoPlay;
   const setting = GifAutoPlay.useSetting();
   const obj3 = {
     accessibilityRole: "button",
@@ -87,9 +87,9 @@ export default function UserProfileDisplayNameStyleTileButton(user) {
     }
     obj7.effectDisplayType = STATIC;
     obj6.children = closure_6(tmp10, obj7);
-    const items2 = [closure_6(View, obj6), closure_6(tmp2(6156).TableRowArrow, {})];
+    const items2 = [closure_6(View, obj6), closure_6(tmp2(6157).TableRowArrow, {})];
     obj3.children = items2;
-    return closure_7(user(6152).PressableHighlight, obj3);
+    return closure_7(user(6153).PressableHighlight, obj3);
   }
   STATIC = tmp2(9811).EffectDisplayType.STATIC;
   const obj5 = user(16166);

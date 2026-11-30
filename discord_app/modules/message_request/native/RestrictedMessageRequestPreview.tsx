@@ -12,7 +12,7 @@ get_ActivityIndicator = fn(17);
 ({ ScrollView: hasOwnProperty, View: closure_6 } = get_ActivityIndicator);
 const jsxProd = fn(21);
 ({ jsx: closure_10, jsxs: closure_11 } = jsxProd);
-const createStyles = fn(5043);
+const createStyles = fn(5044);
 let obj2 = {
   container: { flex: 1, backgroundColor: nativeDefault.colors.BACKGROUND_BASE_LOW },
   scroll: { flex: 1 },
@@ -170,7 +170,7 @@ export default function RestrictedMessageRequestPreview(channelId) {
       const items10 = [closure_11(c5, obj5)];
       const obj9 = { style: null, children: null };
       const items11 = [tmp.footer];
-      const obj10 = { paddingBottom: tmp2(575).space.PX_8 + ref(1629)().bottom };
+      const obj10 = { paddingBottom: tmp2(575).space.PX_8 + ref(1630)().bottom };
       items11[1] = obj10;
       obj9.style = items11;
       const obj11 = { channel: stateFromStores };

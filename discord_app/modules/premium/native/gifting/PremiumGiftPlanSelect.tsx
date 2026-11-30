@@ -23,9 +23,9 @@ const VerticalGradient = fn(1071).VerticalGradient;
 const jsxProd = fn(21);
 ({ jsx: closure_12, jsxs: map1, Fragment: closure_14 } = jsxProd);
 let items = [,];
-({ TIER_2: arr[0], TIER_0: arr[1] } = fn(1389).PremiumTypes);
+({ TIER_2: arr[0], TIER_0: arr[1] } = fn(1390).PremiumTypes);
 let c16 = 16;
-const createStyles = fn(5043);
+const createStyles = fn(5044);
 let closure_17 = createStyles.createStyles((width, arg1, arg2) => {
   const obj = {
     container: { flex: 1, backgroundColor: nativeDefault.colors.BACKGROUND_BASE_LOW },
@@ -271,12 +271,12 @@ export default function PremiumGiftPlanSelect(shouldUseDMWishlistGiftingDesign) 
   const items7 = [callback2];
   let memo1 = obj8.useMemo(() => callback2("default"), items7);
   const tmpResult = require("useIsWindowSmall");
-  sharedValue = require("../../../../../_runtime/metro/01654__.js").useSharedValue(false);
+  sharedValue = require("../../../../../_runtime/metro/01655__.js").useSharedValue(false);
   const items8 = [sharedValue, num];
   const effect2 = obj8.useEffect(() => {
     const result = sharedValue.set(null != num);
   }, items8);
-  const tmpResult5 = require("../../../../../_runtime/metro/01654__.js");
+  const tmpResult5 = require("../../../../../_runtime/metro/01655__.js");
   const items9 = [closure_18, require("native").STANDARD_EASING, require("timing/timing").withTiming, sharedValue];
   _require = undefined;
   importDefault = undefined;
@@ -307,7 +307,7 @@ export default function PremiumGiftPlanSelect(shouldUseDMWishlistGiftingDesign) 
   PremiumGiftPlanSelectTsx1.__closure = items10;
   PremiumGiftPlanSelectTsx1.__workletHash = 4508908176572;
   PremiumGiftPlanSelectTsx1.__initData = tmp35;
-  const animatedStyle = require("../../../../../_runtime/metro/01654__.js").useAnimatedStyle(PremiumGiftPlanSelectTsx1);
+  const animatedStyle = require("../../../../../_runtime/metro/01655__.js").useAnimatedStyle(PremiumGiftPlanSelectTsx1);
   const items11 = [tmp13];
   const sum = result + v16;
   let diff = sharedValue.length - 1;
@@ -377,7 +377,7 @@ export default function PremiumGiftPlanSelect(shouldUseDMWishlistGiftingDesign) 
       const tmp4Result = tmp4(11177);
       const tmp79 = currentIndex;
       obj15.nextTierIcon = tmp(11158).getGiftingBadgeTierIconUrl(nextTier);
-      obj15.analyticsLocation = tmp4(6380).PREMIUM_GIFT_PLAN_SELECTION;
+      obj15.analyticsLocation = tmp4(6381).PREMIUM_GIFT_PLAN_SELECTION;
       obj14.children = tmp74(tmp4Result, obj15);
       obj13.children = tmp74(tmp79, obj14);
       tmp74Result = tmp74(tmp75, obj13);
@@ -453,7 +453,7 @@ export default function PremiumGiftPlanSelect(shouldUseDMWishlistGiftingDesign) 
     obj21.accessibilityLabel = intl.string(tmp(1112).t.cpT0Cq);
     const obj23 = { style: tmp13.closeButton, children: null };
     const obj24 = { size: "md", style: tmp13.closeButtonIcon };
-    obj23.children = c12(tmp(7247).XSmallIcon, obj24);
+    obj23.children = c12(tmp(7248).XSmallIcon, obj24);
     obj21.children = c12(c7, obj23);
     items17[1] = c12(currentIndex, obj21);
     const obj25 = { resizeMode: "cover", style: null, source: null };
@@ -461,7 +461,7 @@ export default function PremiumGiftPlanSelect(shouldUseDMWishlistGiftingDesign) 
     ({ headerImageContainer: arr20[0], headerImage: arr20[1] } = tmp13);
     obj25.style = items19;
     obj25.source = tmp4(11681);
-    items17[2] = c12(tmp4(5730), obj25);
+    items17[2] = c12(tmp4(5731), obj25);
     const obj26 = { style: null };
     const items20 = [,];
     ({ headerImageContainer: arr21[0], headerOverlay: arr21[1] } = tmp13);
@@ -470,12 +470,12 @@ export default function PremiumGiftPlanSelect(shouldUseDMWishlistGiftingDesign) 
     const obj27 = { style: tmp13.headerBackground, start: null, end: null, colors: null };
     ({ START: obj18.start, END: obj18.end } = callback);
     obj27.colors = memo2;
-    items17[4] = c12(tmp4(5598), obj27);
+    items17[4] = c12(tmp4(5599), obj27);
     const obj28 = { contentContainerStyle: null, children: null };
     const obj29 = { paddingBottom: bottom };
     obj28.contentContainerStyle = obj29;
     const obj30 = { style: null, children: null };
-    const obj31 = { paddingTop: top + tmp(5597).NAV_BAR_HEIGHT };
+    const obj31 = { paddingTop: top + tmp(5598).NAV_BAR_HEIGHT };
     obj30.style = obj31;
     if (null == recipientUser) {
       const items21 = [tmp62, , , ,];
@@ -498,7 +498,7 @@ export default function PremiumGiftPlanSelect(shouldUseDMWishlistGiftingDesign) 
         formatToPlainStringResult = intl2.string(tmp(1112).t.dqQgZv);
       }
       obj32.children = formatToPlainStringResult;
-      items21[1] = tmp56(tmp(5634).Text, obj32);
+      items21[1] = tmp56(tmp(5635).Text, obj32);
       const obj34 = {
         style: tmp13.description,
         variant: "heading-xs/medium",
@@ -507,7 +507,7 @@ export default function PremiumGiftPlanSelect(shouldUseDMWishlistGiftingDesign) 
       };
       const intl4 = tmp(1112).intl;
       obj34.children = intl4.string(tmp(1112).t["30qzrd"]);
-      items21[2] = tmp56(tmp(5634).Text, obj34);
+      items21[2] = tmp56(tmp(5635).Text, obj34);
       let tmp56Result = tmp12;
       if (tmp12) {
         const obj35 = { style: tmp13.badgeBanner, onPress: callback1, accessibilityRole: "button", children: null };
@@ -519,7 +519,7 @@ export default function PremiumGiftPlanSelect(shouldUseDMWishlistGiftingDesign) 
         obj36.nextTierName = str3;
         const tmp4Result7 = tmp4(11177);
         obj36.nextTierIcon = tmp(11158).getGiftingBadgeTierIconUrl(nextTier);
-        obj36.analyticsLocation = tmp4(6380).PREMIUM_GIFT_PLAN_SELECTION;
+        obj36.analyticsLocation = tmp4(6381).PREMIUM_GIFT_PLAN_SELECTION;
         obj35.children = tmp56(tmp4Result7, obj36);
         tmp56Result = tmp56(tmp57, obj35);
         const tmpResult8 = tmp(11158);
@@ -589,19 +589,19 @@ export default function PremiumGiftPlanSelect(shouldUseDMWishlistGiftingDesign) 
         size1.onSnapToItem = tmp16;
         const items23 = [tmp56(tmp4(11178), size1)];
         const obj41 = { numberOfItems: arr14.length, currentIndex };
-        items23[1] = tmp56(tmp(1186).CarouselPagination, obj41);
+        items23[1] = tmp56(tmp(1187).CarouselPagination, obj41);
         obj40.children = items23;
         tmp56Result3 = tmp53(tmp54, obj40);
         const tmp4Result8 = tmp4(11178);
       }
     } else {
       const obj42 = { style: tmp13.avatar, guildId: "isArray", size: "String", user: null };
-      const AvatarSizes = tmp(1186).AvatarSizes;
+      const AvatarSizes = tmp(1187).AvatarSizes;
       obj42.size = tmp12 ? AvatarSizes.LARGE_48 : AvatarSizes.XLARGE;
       obj42.user = recipientUser;
-      tmp56(tmp(1186).Avatar, obj42);
+      tmp56(tmp(1187).Avatar, obj42);
     }
-    const tmp4Result6 = tmp4(5730);
+    const tmp4Result6 = tmp4(5731);
     tmp57 = currentIndex;
     tmp58 = c7;
   }

@@ -62,11 +62,11 @@ function ResourceChannelRow(channelId) {
   if (null != stateFromStores) {
     if (stateFromStores1) {
       const obj4 = { channelId: stateFromStores.id, icon };
-      const resourceChannelIconURL = tmp10(1413).getResourceChannelIconURL(obj4);
+      const resourceChannelIconURL = tmp10(1414).getResourceChannelIconURL(obj4);
       const obj7 = { onPress: tmp14, style: tmp.channelContainer, children: null };
       const obj8 = { style: tmp.textContent, children: null };
       const obj9 = { variant: "heading-sm/semibold", color: "mobile-text-heading-primary", children: channelId.title };
-      const items4 = [closure_11(tmp2(5634).Text, obj9), ,];
+      const items4 = [closure_11(tmp2(5635).Text, obj9), ,];
       let tmp19Result = tmp16;
       if (null == description || 0 === description.length) {
         tmp19Result = null != tmp11;
@@ -81,10 +81,10 @@ function ResourceChannelRow(channelId) {
           children: null,
         };
         ({ guild_id: obj15.guildId, id: obj15.channelId } = stateFromStores);
-        obj10.children = tmp10(7067).parse(tmp11, true, { guildId: null, channelId: null });
-        tmp19Result = closure_11(tmp2(5634).Text, obj10);
+        obj10.children = tmp10(7068).parse(tmp11, true, { guildId: null, channelId: null });
+        tmp19Result = closure_11(tmp2(5635).Text, obj10);
         const obj11 = { guildId: null, channelId: null };
-        const tmp10Result3 = tmp10(7067);
+        const tmp10Result3 = tmp10(7068);
       }
       items4[1] = tmp19Result;
       let tmp19Result4 = !tmp16;
@@ -98,10 +98,10 @@ function ResourceChannelRow(channelId) {
           children: null,
         };
         ({ guild_id: obj18.guildId, id: obj18.channelId } = stateFromStores);
-        obj12.children = tmp10(7067).parse(description, true, { guildId: null, channelId: null });
-        tmp19Result4 = closure_11(tmp2(5634).Text, obj12);
+        obj12.children = tmp10(7068).parse(description, true, { guildId: null, channelId: null });
+        tmp19Result4 = closure_11(tmp2(5635).Text, obj12);
         const obj13 = { guildId: null, channelId: null };
-        const tmp10Result4 = tmp10(7067);
+        const tmp10Result4 = tmp10(7068);
       }
       items4[2] = tmp19Result4;
       obj8.children = items4;
@@ -114,7 +114,7 @@ function ResourceChannelRow(channelId) {
           const obj16 = { uri: resourceChannelIconURL };
           obj14.source = obj16;
           obj14.style = tmp.icon;
-          tmp19Result5 = closure_11(tmp10(5730), obj14);
+          tmp19Result5 = closure_11(tmp10(5731), obj14);
         }
       }
       items5[1] = tmp19Result5;
@@ -156,7 +156,7 @@ function ResourceChannelRow(channelId) {
       }
       items5[2] = tmp19Result6;
       obj7.children = items5;
-      return closure_12(tmp2(6152).PressableOpacity, obj7);
+      return closure_12(tmp2(6153).PressableOpacity, obj7);
     }
   }
   return null;
@@ -166,7 +166,7 @@ const Constants = fn(1071);
 ({ Permissions: closure_9, Routes: closure_10 } = Constants);
 const jsxProd = fn(21);
 ({ jsx: closure_11, jsxs: closure_12 } = jsxProd);
-const createStyles = fn(5043);
+const createStyles = fn(5044);
 let obj2 = {
   container: { paddingHorizontal: 12, display: "flex", flexDirection: "column", alignItems: "center" },
   emptyStateContainer: { padding: 20, display: "flex", flexDirection: "column", alignItems: "center" },
@@ -198,7 +198,7 @@ export default function GuildHomeResources(guildId) {
     const obj3 = { variant: "heading-xl/semibold", color: "mobile-text-heading-primary", children: null };
     const intl = guildId(1112).intl;
     obj3.children = intl.string(guildId(1112).t.owvC9U);
-    items = [closure_11(guildId(5634).Text, obj3), ,];
+    items = [closure_11(guildId(5635).Text, obj3), ,];
     const obj4 = { style: tmp.emptyStateImage, source: _modDef18440 };
     items[1] = closure_11(FastImageDefault, obj4);
     const obj5 = {
@@ -212,7 +212,7 @@ export default function GuildHomeResources(guildId) {
     };
     const intl2 = guildId(1112).intl;
     obj5.text = intl2.string(guildId(1112).t["3iCBUn"]);
-    items[2] = closure_11(guildId(5641).Button, obj5);
+    items[2] = closure_11(guildId(5642).Button, obj5);
     obj2.children = items;
     let tmp6 = closure_12(View, obj2);
     const tmp2Result = FastImageDefault;

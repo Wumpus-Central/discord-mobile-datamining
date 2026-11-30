@@ -21,11 +21,11 @@ require = fn;
 const View = fn(17).View;
 let closure_8 = fn(10160).clearVoiceChannelEffectForUser;
 const VideoToggleState = fn(1071).VideoToggleState;
-const ParticipantTypes = fn(5693).ParticipantTypes;
-const MediaEngineContextTypes = fn(5855).MediaEngineContextTypes;
+const ParticipantTypes = fn(5694).ParticipantTypes;
+const MediaEngineContextTypes = fn(5856).MediaEngineContextTypes;
 const jsxProd = fn(21);
 ({ jsx: closure_15, jsxs: closure_16, Fragment: closure_17 } = jsxProd);
-const createStyles = fn(5043);
+const createStyles = fn(5044);
 let obj = {
   container: {
     flex: 1,
@@ -43,7 +43,7 @@ let obj = {
   labelText: null,
 };
 let obj4 = { backgroundColor: null, alignItems: "center", height: 24 };
-let ColorUtils = fn(5040);
+let ColorUtils = fn(5041);
 obj4.backgroundColor = ColorUtils.hexWithOpacity(nativeDefault.unsafe_rawColors.PRIMARY_700, 0.5);
 obj.autoDisabledVideo = obj4;
 let obj3 = {
@@ -73,7 +73,7 @@ let size = {
   justifyContent: "center",
   alignItems: "center",
 };
-ColorUtils = fn(5040);
+ColorUtils = fn(5041);
 size.backgroundColor = ColorUtils.hexWithOpacity(nativeDefault.unsafe_rawColors.PRIMARY_700, 0.5);
 size.borderRadius = nativeDefault.radii.md;
 obj.statusWrapper = size;
@@ -224,8 +224,8 @@ let closure_20 = noop.memo(function VoiceStatus(userId) {
       const obj2 = { style: null, children: null };
       const items2 = [tmp.statusWrapper, style];
       obj2.style = items2;
-      const obj3 = { source: _modDef10189, size: tmp2(1186).Icon.Sizes.SMALL, disableColor: true };
-      obj2.children = closure_15(tmp2(1186).Icon, obj3);
+      const obj3 = { source: _modDef10189, size: tmp2(1187).Icon.Sizes.SMALL, disableColor: true };
+      obj2.children = closure_15(tmp2(1187).Icon, obj3);
       tmp14 = closure_15(View, obj2);
     }
     const items3 = [tmp14];
@@ -241,11 +241,11 @@ let closure_20 = noop.memo(function VoiceStatus(userId) {
       obj5.style = items4;
       const obj6 = {
         source: tmp6,
-        size: tmp2(1186).Icon.Sizes.SMALL,
+        size: tmp2(1187).Icon.Sizes.SMALL,
         color: nativeDefault.unsafe_rawColors.WHITE,
         disableColor: tmp6 === _modDef10186,
       };
-      obj5.children = closure_15(tmp2(1186).Icon, obj6);
+      obj5.children = closure_15(tmp2(1187).Icon, obj6);
       tmp19Result = closure_15(View, obj5);
     }
     const obj7 = { children: null };

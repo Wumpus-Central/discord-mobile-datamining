@@ -1,7 +1,7 @@
 // discord_app/modules/voice_panel/native/header/VoicePanelHeader.tsx
 import nativeDefault from "../../../../../discord_common/js/packages/tokens/native.tsx";
 import util from "../../../../intl/index.native.tsx";
-import _mod1654 from "../../../../../_runtime/metro/01654__.js";
+import _mod1655 from "../../../../../_runtime/metro/01655__.js";
 import VisualEffectViewAnimatedDefault from "../../../visual_effect_view/native/VisualEffectViewAnimated.tsx";
 import spring_spring from "../../../../design/animation/reanimated/spring/spring.tsx";
 import springPresets from "../../../../design/animation/reanimated/spring/springPresets.tsx";
@@ -32,7 +32,7 @@ import SpeakingStore from "../../../../stores/SpeakingStore.tsx";
 import UserStore from "../../../../stores/UserStore.tsx";
 
 const require = globalThis.__r;
-const _modDef1654 = _mod1654;
+const _modDef1655 = _mod1655;
 const useStableParticipantDefault = useStableParticipant;
 
 require = fn;
@@ -89,12 +89,12 @@ const MODE_CHANGE_PHYSICS = VoicePanelConstants.MODE_CHANGE_PHYSICS;
 const EDGE_GUTTER = fn(11795).EDGE_GUTTER;
 const VoicePanelControlsModes = fn(11790).VoicePanelControlsModes;
 const DOCK_PULL_SNAP_DISTANCE = fn(11815).DOCK_PULL_SNAP_DISTANCE;
-const ParticipantTypes = fn(5693).ParticipantTypes;
+const ParticipantTypes = fn(5694).ParticipantTypes;
 const ThemeTypes = fn(1082).ThemeTypes;
 const jsxProd = fn(21);
 ({ jsx: closure_24, jsxs: closure_25 } = jsxProd);
 let closure_26 = { duration: 300 };
-const createStyles = fn(5043);
+const createStyles = fn(5044);
 let obj = {
   headerWrapper: { zIndex: 1, position: "absolute", top: 0, left: 0, width: "100%" },
   headerSurface: null,
@@ -184,7 +184,7 @@ let closure_33 = noop.memo(function HeaderBlur(arg0) {
   VoicePanelHeaderTsx1.__closure = items1;
   VoicePanelHeaderTsx1.__workletHash = 11813925576343;
   VoicePanelHeaderTsx1.__initData = tmp4;
-  const derivedValue = _mod1654.useDerivedValue(VoicePanelHeaderTsx1);
+  const derivedValue = _mod1655.useDerivedValue(VoicePanelHeaderTsx1);
   const items2 = [closure_31, spring_spring.withSpring, derivedValue, springPresets.Reanimated3DefaultSpringConfig];
   c0 = undefined;
   c1 = undefined;
@@ -205,8 +205,8 @@ let closure_33 = noop.memo(function HeaderBlur(arg0) {
   VoicePanelHeaderTsx2.__closure = items3;
   VoicePanelHeaderTsx2.__workletHash = 16070581711409;
   VoicePanelHeaderTsx2.__initData = tmp9;
-  const animatedProps = _mod1654.useAnimatedProps(VoicePanelHeaderTsx2);
-  const tmp2Result = _mod1654;
+  const animatedProps = _mod1655.useAnimatedProps(VoicePanelHeaderTsx2);
+  const tmp2Result = _mod1655;
   const items4 = [closure_32, spring_spring.withSpring, derivedValue, obj5];
   c0 = undefined;
   c1 = undefined;
@@ -227,7 +227,7 @@ let closure_33 = noop.memo(function HeaderBlur(arg0) {
   VoicePanelHeaderTsx3.__closure = items5;
   VoicePanelHeaderTsx3.__workletHash = 16349033493456;
   VoicePanelHeaderTsx3.__initData = tmp14;
-  const animatedStyle = _mod1654.useAnimatedStyle(VoicePanelHeaderTsx3);
+  const animatedStyle = _mod1655.useAnimatedStyle(VoicePanelHeaderTsx3);
   const obj2 = { style: null, pointerEvents: "none", children: null };
   const items6 = [StyleSheet.absoluteFill, animatedStyle];
   obj2.style = items6;
@@ -241,13 +241,13 @@ let closure_33 = noop.memo(function HeaderBlur(arg0) {
   ];
   const obj4 = { style: tmp.strokeContainer, children: null };
   const obj3 = { style: tmp.blurStyles, blurStyle: "ultra-thin", blurTheme: "dark", animatedProps };
-  const tmp2Result2 = _mod1654;
+  const tmp2Result2 = _mod1655;
   obj5 = { style: tmp.stroke };
   const items8 = [dependencyMap(NativeViewDefault, obj5), dependencyMap(NativeViewDefault, { style: tmp.strokeAlt })];
   obj4.children = items8;
   items7[1] = closure_1_25(NativeViewDefault, obj4);
   obj2.children = items7;
-  return closure_1_25(_modDef1654.View, obj2);
+  return closure_1_25(_modDef1655.View, obj2);
 });
 let closure_34 = {
   code: "(function VoicePanelHeaderTsx4(){let[focused,controlsSpecs,VoicePanelControlsModes,speaking]=this.__closure;return focused.get()!=null&&controlsSpecs.get().mode!==VoicePanelControlsModes.HIDDEN&&speaking.get();})",
@@ -260,7 +260,7 @@ let closure_36 = noop.memo(function FocusedSpeakingDot() {
   _require = id;
   const context = noop.useContext(VoicePanelStateContextDefault);
   ({ focused, controlsSpecs } = context);
-  const sharedValue = require("../../../../../_runtime/metro/01654__.js").useSharedValue(SpeakingStore.isSpeaking(id));
+  const sharedValue = require("../../../../../_runtime/metro/01655__.js").useSharedValue(SpeakingStore.isSpeaking(id));
   items = [id, sharedValue];
   const layoutEffect = noop.useLayoutEffect(() => {
     function handleChange() {
@@ -273,7 +273,7 @@ let closure_36 = noop.memo(function FocusedSpeakingDot() {
     };
   }, items);
   const tmp8 = closure_27();
-  const obj = require("../../../../../_runtime/metro/01654__.js");
+  const obj = require("../../../../../_runtime/metro/01655__.js");
   const tmp5 = _require;
   const items1 = [closure_34, focused, controlsSpecs, VoicePanelControlsModes, sharedValue];
   _require = undefined;
@@ -300,8 +300,8 @@ let closure_36 = noop.memo(function FocusedSpeakingDot() {
   VoicePanelHeaderTsx4.__closure = items2;
   VoicePanelHeaderTsx4.__workletHash = 16194275628888;
   VoicePanelHeaderTsx4.__initData = tmp9;
-  const derivedValue = require("../../../../../_runtime/metro/01654__.js").useDerivedValue(VoicePanelHeaderTsx4);
-  const obj2 = require("../../../../../_runtime/metro/01654__.js");
+  const derivedValue = require("../../../../../_runtime/metro/01655__.js").useDerivedValue(VoicePanelHeaderTsx4);
+  const obj2 = require("../../../../../_runtime/metro/01655__.js");
   const items3 = [closure_35, derivedValue];
   _require = undefined;
   [tmp15, tmp16] = items3;
@@ -318,7 +318,7 @@ let closure_36 = noop.memo(function FocusedSpeakingDot() {
   VoicePanelHeaderTsx5.__closure = items4;
   VoicePanelHeaderTsx5.__workletHash = 8700465895227;
   VoicePanelHeaderTsx5.__initData = tmp15;
-  const animatedStyle = tmp5(1654).useAnimatedStyle(VoicePanelHeaderTsx5);
+  const animatedStyle = tmp5(1655).useAnimatedStyle(VoicePanelHeaderTsx5);
   const obj3 = {
     style: null,
     pointerEvents: "none",
@@ -326,7 +326,7 @@ let closure_36 = noop.memo(function FocusedSpeakingDot() {
   };
   const items5 = [tmp8.focusedSpeakingDotWrapper, animatedStyle];
   obj3.style = items5;
-  return closure_24(_modDef1654.View, obj3);
+  return closure_24(_modDef1655.View, obj3);
 });
 let closure_38 = {
   code: "(function VoicePanelHeaderTsx6(){let[focused]=this.__closure;var _focused$get;return(_focused$get=focused.get())===null||_focused$get===void 0?void 0:_focused$get.id;})",
@@ -433,7 +433,7 @@ export default noop.memo(function VoicePanelHeader(layout) {
   VoicePanelHeaderTsx6.__closure = items6;
   VoicePanelHeaderTsx6.__workletHash = 14454401854438;
   VoicePanelHeaderTsx6.__initData = tmp15;
-  const items7 = [closure_39, require("../../../../../_runtime/metro/01707__.js").scheduleOnRN, callback];
+  const items7 = [closure_39, require("../../../../../_runtime/metro/01708__.js").scheduleOnRN, callback];
   _require = undefined;
   importDefault = undefined;
   [tmp17, tmp18, tmp19] = items7;
@@ -451,11 +451,11 @@ export default noop.memo(function VoicePanelHeader(layout) {
   VoicePanelHeaderTsx7.__closure = items8;
   VoicePanelHeaderTsx7.__workletHash = 10422398338840;
   VoicePanelHeaderTsx7.__initData = tmp17;
-  const animatedReaction = require("../../../../../_runtime/metro/01654__.js").useAnimatedReaction(
+  const animatedReaction = require("../../../../../_runtime/metro/01655__.js").useAnimatedReaction(
     VoicePanelHeaderTsx6,
     VoicePanelHeaderTsx7,
   );
-  const obj6 = require("../../../../../_runtime/metro/01654__.js");
+  const obj6 = require("../../../../../_runtime/metro/01655__.js");
   const token = require("useToken").useToken(tmp2(575).modules.mobile.VOICE_PANEL_GUTTER);
   const tmp5Result = require("useToken");
   const items9 = [
@@ -515,8 +515,8 @@ export default noop.memo(function VoicePanelHeader(layout) {
   VoicePanelHeaderTsx8.__closure = items10;
   VoicePanelHeaderTsx8.__workletHash = 9510822083837;
   VoicePanelHeaderTsx8.__initData = tmp24;
-  const derivedValue = require("../../../../../_runtime/metro/01654__.js").useDerivedValue(VoicePanelHeaderTsx8);
-  const tmp5Result15 = require("../../../../../_runtime/metro/01654__.js");
+  const derivedValue = require("../../../../../_runtime/metro/01655__.js").useDerivedValue(VoicePanelHeaderTsx8);
+  const tmp5Result15 = require("../../../../../_runtime/metro/01655__.js");
   const items11 = [
     closure_41,
     calculateVoicePanelHeaderSpecsDefault,
@@ -528,9 +528,9 @@ export default noop.memo(function VoicePanelHeader(layout) {
     wrapperDimensions,
     dockHeight,
     DOCK_PULL_SNAP_DISTANCE,
-    require("../../../../../_runtime/metro/01654__.js").interpolate,
+    require("../../../../../_runtime/metro/01655__.js").interpolate,
     dockMinimizeProgress,
-    require("../../../../../_runtime/metro/01654__.js").Extrapolation,
+    require("../../../../../_runtime/metro/01655__.js").Extrapolation,
   ];
   _require = undefined;
   importDefault = undefined;
@@ -589,8 +589,8 @@ export default noop.memo(function VoicePanelHeader(layout) {
   VoicePanelHeaderTsx9.__closure = items12;
   VoicePanelHeaderTsx9.__workletHash = 12871873065494;
   VoicePanelHeaderTsx9.__initData = tmp35;
-  const derivedValue1 = require("../../../../../_runtime/metro/01654__.js").useDerivedValue(VoicePanelHeaderTsx9);
-  const tmp5Result16 = require("../../../../../_runtime/metro/01654__.js");
+  const derivedValue1 = require("../../../../../_runtime/metro/01655__.js").useDerivedValue(VoicePanelHeaderTsx9);
+  const tmp5Result16 = require("../../../../../_runtime/metro/01655__.js");
   const items13 = [closure_42, require("calculateVoicePanelHeaderSpecs").BASE_VOICE_PANEL_HEADER_HEIGHT, derivedValue1];
   _require = undefined;
   importDefault = undefined;
@@ -605,8 +605,8 @@ export default noop.memo(function VoicePanelHeader(layout) {
   VoicePanelHeaderTsx10.__closure = items14;
   VoicePanelHeaderTsx10.__workletHash = 6113996517866;
   VoicePanelHeaderTsx10.__initData = tmp49;
-  const animatedStyle = require("../../../../../_runtime/metro/01654__.js").useAnimatedStyle(VoicePanelHeaderTsx10);
-  const tmp5Result17 = require("../../../../../_runtime/metro/01654__.js");
+  const animatedStyle = require("../../../../../_runtime/metro/01655__.js").useAnimatedStyle(VoicePanelHeaderTsx10);
+  const tmp5Result17 = require("../../../../../_runtime/metro/01655__.js");
   const items15 = [
     closure_43,
     calculateVoicePanelHeaderSpecsDefault,
@@ -727,8 +727,8 @@ export default noop.memo(function VoicePanelHeader(layout) {
   VoicePanelHeaderTsx11.__closure = items16;
   VoicePanelHeaderTsx11.__workletHash = 4008001347556;
   VoicePanelHeaderTsx11.__initData = tmp54;
-  const animatedStyle1 = require("../../../../../_runtime/metro/01654__.js").useAnimatedStyle(VoicePanelHeaderTsx11);
-  const tmp5Result18 = require("../../../../../_runtime/metro/01654__.js");
+  const animatedStyle1 = require("../../../../../_runtime/metro/01655__.js").useAnimatedStyle(VoicePanelHeaderTsx11);
+  const tmp5Result18 = require("../../../../../_runtime/metro/01655__.js");
   const items17 = [closure_44, controlsSpecs, VoicePanelControlsModes, isScreenReaderEnabled];
   _require = undefined;
   importDefault = undefined;
@@ -748,8 +748,8 @@ export default noop.memo(function VoicePanelHeader(layout) {
   VoicePanelHeaderTsx12.__closure = items18;
   VoicePanelHeaderTsx12.__workletHash = 5987598000217;
   VoicePanelHeaderTsx12.__initData = tmp71;
-  const derivedValue2 = require("../../../../../_runtime/metro/01654__.js").useDerivedValue(VoicePanelHeaderTsx12);
-  const tmp5Result19 = require("../../../../../_runtime/metro/01654__.js");
+  const derivedValue2 = require("../../../../../_runtime/metro/01655__.js").useDerivedValue(VoicePanelHeaderTsx12);
+  const tmp5Result19 = require("../../../../../_runtime/metro/01655__.js");
   const items19 = [
     closure_45,
     calculateVoicePanelHeaderSpecsDefault,
@@ -795,8 +795,8 @@ export default noop.memo(function VoicePanelHeader(layout) {
   VoicePanelHeaderTsx13.__closure = items20;
   VoicePanelHeaderTsx13.__workletHash = 16242469850853;
   VoicePanelHeaderTsx13.__initData = tmp76;
-  const animatedStyle2 = require("../../../../../_runtime/metro/01654__.js").useAnimatedStyle(VoicePanelHeaderTsx13);
-  const tmp5Result20 = require("../../../../../_runtime/metro/01654__.js");
+  const animatedStyle2 = require("../../../../../_runtime/metro/01655__.js").useAnimatedStyle(VoicePanelHeaderTsx13);
+  const tmp5Result20 = require("../../../../../_runtime/metro/01655__.js");
   const items21 = [closure_46, derivedValue2];
   _require = undefined;
   [tmp86, tmp87] = items21;
@@ -821,7 +821,7 @@ export default noop.memo(function VoicePanelHeader(layout) {
   VoicePanelHeaderTsx14.__closure = items22;
   VoicePanelHeaderTsx14.__workletHash = 8929282510088;
   VoicePanelHeaderTsx14.__initData = tmp86;
-  const animatedProps = require("../../../../../_runtime/metro/01654__.js").useAnimatedProps(VoicePanelHeaderTsx14);
+  const animatedProps = require("../../../../../_runtime/metro/01655__.js").useAnimatedProps(VoicePanelHeaderTsx14);
   const tmp89 = useMyCurrentStageChannelRoleDefault(channelId);
   let flag;
   if (tmp89 != null) {
@@ -835,7 +835,7 @@ export default noop.memo(function VoicePanelHeader(layout) {
       obj4.useConfig({ location: "VoicePanelHeader" }).treatment ===
       tmp5(19493).MobileGoLiveEntrypointTreatment.SCREENSHARE_REPLACES_CHAT;
   }
-  const tmp5Result21 = require("../../../../../_runtime/metro/01654__.js");
+  const tmp5Result21 = require("../../../../../_runtime/metro/01655__.js");
   let canInviteMembers = require("useCanInviteMembers").useCanInviteMembers(channelId);
   const tmp5Result22 = require("useCanInviteMembers");
   const tmp5Result23 = require("useInviteMembersCallback");
@@ -1067,13 +1067,13 @@ export default noop.memo(function VoicePanelHeader(layout) {
   }
   items34[6] = tmp107Result12;
   obj18.children = items34;
-  items33[1] = closure_25(_modDef1654.View, obj18);
+  items33[1] = closure_25(_modDef1655.View, obj18);
   obj13.children = items33;
-  items29[1] = closure_25(_modDef1654.View, obj13);
+  items29[1] = closure_25(_modDef1655.View, obj13);
   obj11.children = items29;
-  items28[2] = closure_25(_modDef1654.View, obj11);
+  items28[2] = closure_25(_modDef1655.View, obj11);
   obj9.children = items28;
-  obj8.children = closure_25(_modDef1654.View, obj9);
-  obj7.children = closure_24(_modDef1654.View, obj8);
+  obj8.children = closure_25(_modDef1655.View, obj9);
+  obj7.children = closure_24(_modDef1655.View, obj8);
   return closure_24(require("native").ThemeContextProvider, obj7);
 });

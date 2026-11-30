@@ -56,7 +56,7 @@ function TwitchEmoticonsRow(integration) {
 const ActivityIndicator = fn(17).ActivityIndicator;
 const jsxProd = fn(21);
 ({ jsx: closure_6, jsxs: metroImportDefault, Fragment: closure_8 } = jsxProd);
-const createStyles = fn(5043);
+const createStyles = fn(5044);
 let obj2 = {
   integrationLabel: { fontSize: 24 },
   integrationIcon: { width: 48, height: 48, marginRight: 16 },
@@ -122,8 +122,8 @@ GuildSettingsModalIntegrationSettings.prototype["render"] = function render() {
     let intl = integration(1112).intl;
     obj.label = intl.string(integration(1112).t.eBtNBa);
     const obj2 = { style: iter.value, variant: "body-md/medium", color: "text-muted", children: tmp.name };
-    obj.trailing = closure_6(integration(5634).Text, obj2);
-    const tmp2 = closure_6(integration(6144).TableRow, obj);
+    obj.trailing = closure_6(integration(5635).Text, obj2);
+    const tmp2 = closure_6(integration(6145).TableRow, obj);
   }
   if ("youtube" === integration.type) {
     const account = integration.account;
@@ -148,7 +148,7 @@ GuildSettingsModalIntegrationSettings.prototype["render"] = function render() {
     tmp15 = integration;
     const tmp13 = closure_6(TwitchEmoticonsRow, obj4);
   }
-  value = self(6178).get(integration.type);
+  value = self(6179).get(integration.type);
   if (null == value) {
     const _Object = Object;
     const values = Object.values(tmp12(20069).IntegrationExpireGracePeriodTypes);
@@ -171,8 +171,8 @@ GuildSettingsModalIntegrationSettings.prototype["render"] = function render() {
     }
     const obj7 = { hasIcons: true, children: null };
     const obj8 = { label: str1, subLabel: combined, icon: null };
-    obj7.children = closure_6(tmp15(6144).TableRow, obj8);
-    const items1 = [closure_6(tmp15(6140).TableRowGroup, obj7), , , ,];
+    obj7.children = closure_6(tmp15(6145).TableRow, obj8);
+    const items1 = [closure_6(tmp15(6141).TableRowGroup, obj7), , , ,];
     const obj9 = { title: null, hasIcons: false, children: null };
     const intl3 = tmp15(1112).intl;
     obj9.title = intl3.string(tmp15(1112).t.i17qFc);
@@ -185,7 +185,7 @@ GuildSettingsModalIntegrationSettings.prototype["render"] = function render() {
     const obj11 = { subscribers: str2 };
     obj10.label = intl4.format(RdUTrl, obj11);
     const intl5 = tmp15(1112).intl;
-    const obj12 = { datetime: tmp16(2169)(integration.synced_at).calendar() };
+    const obj12 = { datetime: tmp16(2170)(integration.synced_at).calendar() };
     obj10.subLabel = intl5.formatToPlainString(tmp15(1112).t["+42M+u"], obj12);
     let flag = integration.syncing;
     if (flag == null) {
@@ -194,9 +194,9 @@ GuildSettingsModalIntegrationSettings.prototype["render"] = function render() {
     const obj13 = { children: null };
     const obj14 = { isSyncing: flag, onPress: self.handleSync };
     obj10.trailing = closure_6(ForceSyncIcon, obj14);
-    const items2 = [closure_6(tmp15(6144).TableRow, obj10), tmp2];
+    const items2 = [closure_6(tmp15(6145).TableRow, obj10), tmp2];
     obj9.children = items2;
-    items1[1] = closure_7(tmp15(6140).TableRowGroup, obj9);
+    items1[1] = closure_7(tmp15(6141).TableRowGroup, obj9);
     const obj16 = {
       title: stringResult,
       value: integration.expire_behavior,
@@ -207,39 +207,39 @@ GuildSettingsModalIntegrationSettings.prototype["render"] = function render() {
     const obj17 = { value: tmp15(20071).IntegrationExpireBehaviorTypes.REMOVE_ROLE, label: null };
     const intl6 = tmp15(1112).intl;
     obj17.label = intl6.string(tmp15(1112).t["6kpw4i"]);
-    const items3 = [closure_6(tmp15(7253).TableRadioRow, obj17)];
+    const items3 = [closure_6(tmp15(7254).TableRadioRow, obj17)];
     const obj18 = { value: tmp15(20071).IntegrationExpireBehaviorTypes.KICK, label: null };
     const intl7 = tmp15(1112).intl;
     obj18.label = intl7.string(tmp15(1112).t.fQUQIJ);
-    items3[1] = closure_6(tmp15(7253).TableRadioRow, obj18);
+    items3[1] = closure_6(tmp15(7254).TableRadioRow, obj18);
     obj16.children = items3;
-    items1[2] = closure_7(tmp15(7251).TableRadioGroup, obj16);
+    items1[2] = closure_7(tmp15(7252).TableRadioGroup, obj16);
     const obj19 = { title: null, hasIcons: false, children: null };
     const intl8 = tmp15(1112).intl;
     obj19.title = intl8.string(tmp15(1112).t.uiXMow);
     obj19.children = mapped.map((option, index) =>
       timestampProducer(GraceOption, { integration, option, onPress: self.handleExpireGracePeriodChange }, index),
     );
-    items1[3] = closure_6(tmp15(6140).TableRowGroup, obj19);
+    items1[3] = closure_6(tmp15(6141).TableRowGroup, obj19);
     items1[4] = tmp13;
     obj6.children = items1;
-    obj5.children = closure_7(tmp15(6115).Stack, obj6);
-    const items4 = [closure_6(tmp15(8088).Form, obj5), closure_6(tmp15(5617).NavScrim, {})];
+    obj5.children = closure_7(tmp15(6116).Stack, obj6);
+    const items4 = [closure_6(tmp15(8089).Form, obj5), closure_6(tmp15(5618).NavScrim, {})];
     obj13.children = items4;
     return closure_7(closure_8, obj13);
   } else {
-    const tmp16Result = tmp16(5730);
-    const tmp15Result = tmp15(1413);
-    const tmp15Result2 = tmp15(5050);
+    const tmp16Result = tmp16(5731);
+    const tmp15Result = tmp15(1414);
+    const tmp15Result2 = tmp15(5051);
     const icon = { source: null, style: null };
-    icon.source = tmp15Result.makeSource(tmp15(5050).isThemeDark(props.theme) ? icon.darkPNG : icon.lightPNG);
+    icon.source = tmp15Result.makeSource(tmp15(5051).isThemeDark(props.theme) ? icon.darkPNG : icon.lightPNG);
     icon.style = iter.integrationIcon;
     closure_6(tmp16Result, icon);
-    const tmp20 = tmp15(5050).isThemeDark(props.theme) ? icon.darkPNG : icon.lightPNG;
+    const tmp20 = tmp15(5051).isThemeDark(props.theme) ? icon.darkPNG : icon.lightPNG;
   }
-  const obj3 = self(6178);
+  const obj3 = self(6179);
 };
-GuildSettingsModalIntegrationSettings.contextType = fn(5104).ThemeContext;
+GuildSettingsModalIntegrationSettings.contextType = fn(5105).ThemeContext;
 const size = fn(2);
 const result = size.fileFinishedImporting(
   "modules/guild_settings/integrations/native/GuildSettingsModalIntegrationSettings.tsx",

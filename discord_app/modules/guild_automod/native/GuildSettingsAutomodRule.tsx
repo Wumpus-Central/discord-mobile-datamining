@@ -17,7 +17,7 @@ const MAX_RULE_NAME_LENGTH = fn(12531).MAX_RULE_NAME_LENGTH;
 const jsxProd = fn(21);
 ({ jsx: closure_10, jsxs: closure_11, Fragment: closure_12 } = jsxProd);
 let c13 = "automod-delete-rule";
-const createStyles = fn(5043);
+const createStyles = fn(5044);
 let obj2 = {
   stack: { marginTop: nativeDefault.space.PX_12, paddingHorizontal: nativeDefault.modules.mobile.TABLE_ROW_PADDING },
 };
@@ -344,14 +344,14 @@ export default function GuildSettingsAutomodRule(guildId) {
                     } else if (1 === tmp7) {
                       v0 = 0;
                       closure_129_0 = closure_3;
-                      const aPIError = new closure_0(5792).APIError(closure_129_0);
+                      const aPIError = new closure_0(5793).APIError(closure_129_0);
                       const anyErrorMessage = aPIError.getAnyErrorMessage();
                       closure_0 = anyErrorMessage;
                       if (anyErrorMessage == null) {
                         const intl = closure_0(1112).intl;
                         closure_0 = intl.string(closure_0(1112).t.fEptJP);
                       }
-                      closure_0(5724).presentError(closure_0);
+                      closure_0(5725).presentError(closure_0);
                       throw closure_129_0;
                     } else if (arg0 === 1) {
                       c6 = 3;

@@ -31,7 +31,7 @@ import noop from "../../../../_runtime/metro/00019__.js";
 require = fn;
 get_ActivityIndicator = fn(17);
 ({ View: closure_4, ScrollView: hasOwnProperty } = get_ActivityIndicator);
-const PremiumTypes = fn(1389).PremiumTypes;
+const PremiumTypes = fn(1390).PremiumTypes;
 const Constants = fn(1071);
 ({ HelpdeskArticles: metroImportDefault, UserSettingsSections: closure_8 } = Constants);
 const jsxProd = fn(21);
@@ -41,7 +41,7 @@ const frozen = Object.freeze({
   [PerkCardVariant.NARROW]: { width: 300, height: 364, scaledFontHeight: 440 },
   [PerkCardVariant.WIDE]: { width: 320, height: 364, scaledFontHeight: 440 },
 });
-const createStyles = fn(5043);
+const createStyles = fn(5044);
 let closure_13 = createStyles.createStyles((arg0) => {
   const obj = {
     container: null,
@@ -235,8 +235,8 @@ export function usePremiumPerkCard() {
   const tmp = subscriptionPlansLoaded;
   subscriptionPlansLoaded = subscriptionPlansLoaded(9377).useSubscriptionPlansLoaded();
   let obj = subscriptionPlansLoaded(9377);
-  const maxFileSizeForPremiumType = subscriptionPlansLoaded(2174).getMaxFileSizeForPremiumType(PremiumTypes.TIER_2);
-  let obj2 = subscriptionPlansLoaded(2174);
+  const maxFileSizeForPremiumType = subscriptionPlansLoaded(2175).getMaxFileSizeForPremiumType(PremiumTypes.TIER_2);
+  let obj2 = subscriptionPlansLoaded(2175);
   const isUserEligibleForThirdPartyPerks = subscriptionPlansLoaded(9378).useIsUserEligibleForThirdPartyPerks();
   state = undefined;
   if (isUserEligibleForThirdPartyPerks != null) {
@@ -244,16 +244,16 @@ export function usePremiumPerkCard() {
   }
   const callback = noop.useCallback(() => {
     const obj2 = { screen: constants.COLLECTIBLES_SHOP, params: null };
-    const obj = subscriptionPlansLoaded(8109);
+    const obj = subscriptionPlansLoaded(8110);
     obj2.params = { analyticsSource: AnalyticsLocationDefault.PREMIUM_MARKETING_PERK_CARD };
     obj.openUserSettings(obj2);
   }, []);
   const callback1 = noop.useCallback(() => {
-    subscriptionPlansLoaded(8109).openUserSettings({ screen: constants.PROFILE_CUSTOMIZATION });
+    subscriptionPlansLoaded(8110).openUserSettings({ screen: constants.PROFILE_CUSTOMIZATION });
   }, []);
   items = [subscriptionPlansLoaded];
   const callback2 = noop.useCallback(() => {
-    subscriptionPlansLoaded(8109).openUserSettings({ screen: constants.APPEARANCE_THEME_PICKER });
+    subscriptionPlansLoaded(8110).openUserSettings({ screen: constants.APPEARANCE_THEME_PICKER });
   }, []);
   const callback3 = noop.useCallback(() => {
     const obj2 = {
@@ -283,7 +283,7 @@ export function usePremiumPerkCard() {
   };
   const obj5 = { title: null, description: null, imageSrc: null, buttonOnPress: null };
   const callback4 = noop.useCallback(() => {
-    subscriptionPlansLoaded(8109).openUserSettings({ screen: constants.APP_ICONS });
+    subscriptionPlansLoaded(8110).openUserSettings({ screen: constants.APP_ICONS });
   }, []);
   const intl = tmp(1112).intl;
   obj5.title = intl.string(tmp(1112).t.KcyDwF);
@@ -423,7 +423,7 @@ export function usePremiumPerkCard() {
   const obj22 = { uri: _modDef9397 };
   obj24.termsLink = HelpdeskUtilsDefault.getArticleURL(NITRO_2_POINT_0.NITRO_2_POINT_0);
   obj23.children = intl37.format(tmp(1112).t["9Wv+8h"], obj24);
-  obj21.bodyComponent = closure_9(tmp(5634).Text, obj23);
+  obj21.bodyComponent = closure_9(tmp(5635).Text, obj23);
   obj4.xboxGamePass = obj21;
   return obj4;
 }

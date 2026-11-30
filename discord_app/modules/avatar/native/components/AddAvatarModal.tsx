@@ -53,7 +53,7 @@ function AddAvatarScreen() {
             const obj7 = { size };
             dependencyMap = 1;
             c3 = 1;
-            const obj9 = { value: tmp2(8137).openImagePicker(obj7), done: false };
+            const obj9 = { value: tmp2(8138).openImagePicker(obj7), done: false };
             return obj9;
           }
         } else if (noop === 1) {
@@ -82,10 +82,10 @@ function AddAvatarScreen() {
             if (null == closure_128_1) {
               str = "remove";
             }
-            const result = tmp2(6375).announcePendingAvatarChange(str);
+            const result = tmp2(6376).announcePendingAvatarChange(str);
             closure_129_2(undefined);
             c3 = 3;
-            const obj6 = tmp2(6375);
+            const obj6 = tmp2(6376);
           }
           closure_129_0(true);
         }
@@ -100,7 +100,7 @@ function AddAvatarScreen() {
   const tmp4 = _slicedToArray(noop.useState(), 2);
   const selectedAvatar = tmp4[0];
   dependencyMap = tmp6;
-  const bottom = selectedAvatar(1629)().bottom;
+  const bottom = selectedAvatar(1630)().bottom;
   const tmp2 = _slicedToArray(noop.useState(false), 2);
   items = [UserProfileSettingsStore];
   let pendingImage;
@@ -200,7 +200,7 @@ class AddAvatarModal {
           obj.onPress = function onPress() {
             return closure_1_0(dependencyMap[25]).showSkipAvatarModal();
           };
-          return closure_1_9(closure_1_0(7751).HeaderActionButton, obj);
+          return closure_1_9(closure_1_0(7752).HeaderActionButton, obj);
         },
         headerLeft() {
           return null;
@@ -223,13 +223,13 @@ const Constants = fn(1071);
 ({ UPLOAD_MEDIUM_SIZE: closure_8, Fonts, ModalAnimation } = Constants);
 const jsxProd = fn(21);
 ({ jsx: closure_9, jsxs: closure_10 } = jsxProd);
-const createStyles = fn(5043);
+const createStyles = fn(5044);
 let obj2 = {
   container: {
     flex: 1,
     backgroundColor: nativeDefault.colors.BACKGROUND_BASE_LOW,
     justifyContent: "center",
-    paddingTop: fn(5597).NAV_BAR_HEIGHT + 32,
+    paddingTop: fn(5598).NAV_BAR_HEIGHT + 32,
     alignItems: "center",
   },
   headerContainer: { display: "flex", alignItems: "center" },

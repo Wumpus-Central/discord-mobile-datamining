@@ -1,13 +1,13 @@
 // discord_app/modules/intelligence_layer/search/native/components/SmartSearchBottomFade.tsx
 import _modDef671 from "../../../../../../_runtime/metro/00671__.js";
-import LinearGradientDefault from "../../../../../../_runtime/05598_LinearGradient.js";
+import LinearGradientDefault from "../../../../../../_runtime/05599_LinearGradient.js";
 import noop from "../../../../../../_runtime/metro/00019__.js";
 
 const require = fn;
 const VerticalGradient = fn(1071).VerticalGradient;
 const jsx = fn(21).jsx;
 const locations = [0, 0.8];
-const createStyles = fn(5043);
+const createStyles = fn(5044);
 let closure_7 = createStyles.createStyles((height) => {
   const obj = { fade: null };
   const rect = { position: "absolute", left: 0, right: 0, bottom: 0, height };

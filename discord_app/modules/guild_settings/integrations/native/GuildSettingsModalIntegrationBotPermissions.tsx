@@ -33,7 +33,7 @@ function BotPermissions(guild) {
 }
 const jsxProd = fn(21);
 ({ jsx: closure_4, Fragment: hasOwnProperty, jsxs: closure_6 } = jsxProd);
-const createStyles = fn(5043);
+const createStyles = fn(5044);
 let obj2 = { form: { flex: 1, backgroundColor: nativeDefault.colors.BACKGROUND_BASE_LOWER }, formContent: null };
 let obj3 = { flex: 1, backgroundColor: nativeDefault.colors.BACKGROUND_BASE_LOWER };
 obj2.formContent = { paddingTop: nativeDefault.space.PX_16, paddingHorizontal: nativeDefault.space.PX_12 };
@@ -48,8 +48,8 @@ export default function GuildSettingsModalIntegrationBotPermissions(arg0) {
   let name;
   ({ contentContainerStyle, applicationId } = arg0);
   const tmp = closure_7();
-  navigation = navigation(1501).useNavigation();
-  let obj = navigation(1501);
+  navigation = navigation(1502).useNavigation();
+  let obj = navigation(1502);
   const tmp5 = name;
   ({ guild, integration } = name(20074)(applicationId));
   let application;
@@ -68,7 +68,7 @@ export default function GuildSettingsModalIntegrationBotPermissions(arg0) {
         const intl = navigation(1112).intl;
         obj.title = intl.string(navigation(1112).t.xrmhRX);
         obj.subtitle = subtitle;
-        return closure_2_4(navigation(7191).NavigatorHeader, obj);
+        return closure_2_4(navigation(7192).NavigatorHeader, obj);
       },
     });
   }, items);
@@ -83,8 +83,8 @@ export default function GuildSettingsModalIntegrationBotPermissions(arg0) {
       const obj4 = { spacing: tmp5(575).space.PX_24, children: null };
       const obj5 = { guild, application };
       obj4.children = closure_4(BotPermissions, obj5);
-      obj3.children = closure_4(tmp2(6115).Stack, obj4);
-      const items2 = [closure_4(tmp2(8088).Form, obj3), closure_4(tmp2(5617).NavScrim, {})];
+      obj3.children = closure_4(tmp2(6116).Stack, obj4);
+      const items2 = [closure_4(tmp2(8089).Form, obj3), closure_4(tmp2(5618).NavScrim, {})];
       obj2.children = items2;
       tmp10 = closure_6(closure_5, obj2);
     }

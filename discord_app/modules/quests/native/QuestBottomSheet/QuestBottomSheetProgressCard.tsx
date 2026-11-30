@@ -1,7 +1,7 @@
 // discord_app/modules/quests/native/QuestBottomSheet/QuestBottomSheetProgressCard.tsx
 import nativeDefault from "../../../../../discord_common/js/packages/tokens/native.tsx";
 import util from "../../../../intl/index.native.tsx";
-import LinearGradientDefault from "../../../../../_runtime/05598_LinearGradient.js";
+import LinearGradientDefault from "../../../../../_runtime/05599_LinearGradient.js";
 import FastImageDefault from "../../../../components_native/common/FastImage.tsx";
 import Card from "../../../../design/components/Card/native/Card.native.tsx";
 import FirstPartyQuestTaskTypes from "../../../../../discord_common/js/shared/shared-constants/FirstPartyQuestTaskTypes.tsx";
@@ -18,7 +18,7 @@ get_ActivityIndicator = fn(17);
 ({ View: closure_4, StyleSheet } = get_ActivityIndicator);
 const jsxProd = fn(21);
 ({ jsx: metroImportDefault, jsxs: closure_8 } = jsxProd);
-const createStyles = fn(5043);
+const createStyles = fn(5044);
 let obj2 = {
   card: { padding: 0 },
   cardWatchTask: { justifyContent: "flex-end", height: 210 },
@@ -121,7 +121,7 @@ export function QuestBottomSheetProgressCardPlayStreamTask(quest) {
   const tmp2Result6 = questTaskDetails(504);
   defaultRewardName = questTaskDetails(9910).getDefaultRewardName(quest.config, stateFromStores);
   const tmp2Result7 = questTaskDetails(9910);
-  const isSponsoredPlayQuestResult = questTaskDetails(8388).isSponsoredPlayQuest(quest);
+  const isSponsoredPlayQuestResult = questTaskDetails(8389).isSponsoredPlayQuest(quest);
   c8 = isSponsoredPlayQuestResult;
   const items1 = [
     questTaskDetails,
@@ -140,7 +140,7 @@ export function QuestBottomSheetProgressCardPlayStreamTask(quest) {
         const intl = util.intl;
         const obj = {
           rewardHook() {
-            return defaultRewardName(questTaskDetails(5634).Text, {
+            return defaultRewardName(questTaskDetails(5635).Text, {
               variant: "body-sm/semibold",
               color: "text-strong",
               children,
@@ -158,7 +158,7 @@ export function QuestBottomSheetProgressCardPlayStreamTask(quest) {
       const obj2 = {
         minutesLeft: rounded,
         minutesHook(children) {
-          return children(questTaskDetails(5634).Text, { variant: "body-sm/semibold", color: "text-strong", children });
+          return children(questTaskDetails(5635).Text, { variant: "body-sm/semibold", color: "text-strong", children });
         },
       };
       return intl7.format(util.t.aFaRso, obj2);
@@ -193,7 +193,7 @@ export function QuestBottomSheetProgressCardPlayStreamTask(quest) {
   let obj3 = { style: tmp.card, border: "subtle", children: null };
   let obj4 = { style: tmp.content, children: null };
   let obj5 = { quest, size: "lg", progress: questTaskDetails.percentComplete, loading: null, hasConfetti: true };
-  const tmp2Result8 = questTaskDetails(8388);
+  const tmp2Result8 = questTaskDetails(8389);
   if (!tmp7) {
     tmp7 = isQuestProgressing;
   }
@@ -202,7 +202,7 @@ export function QuestBottomSheetProgressCardPlayStreamTask(quest) {
   let tmp18Result = null != memo;
   if (tmp18Result) {
     let obj6 = { style: tmp.instructionsText, variant: "body-sm/semibold", color: "text-subtle", children: memo };
-    tmp18Result = tmp18(tmp2(5634).Text, obj6);
+    tmp18Result = tmp18(tmp2(5635).Text, obj6);
   }
   items2[1] = tmp18Result;
   obj4.children = items2;
@@ -213,12 +213,12 @@ export function QuestBottomSheetProgressCardPlayStreamTask(quest) {
     let intl = tmp2(1112).intl;
     const obj9 = { gameName: quest.config.messages.gameTitle };
     obj8.children = intl.format(tmp2(1112).t.lIFg6I, obj9);
-    obj7.children = tmp18(tmp2(5634).Text, obj8);
+    obj7.children = tmp18(tmp2(5635).Text, obj8);
     isQuestProgressing = tmp18(tmp17, obj7);
   }
   items3[1] = isQuestProgressing;
   obj3.children = items3;
-  return c8(questTaskDetails(6145).Card, obj3);
+  return c8(questTaskDetails(6146).Card, obj3);
 }
 export function QuestBottomSheetProgressCardWatchTask(quest) {
   quest = quest.quest;
@@ -328,7 +328,7 @@ export function QuestBottomSheetProgressCardWatchTask(quest) {
   const obj14 = { style: tmp.playVideoIconWrapper, children: null };
   const items7 = [closure_7(QuestDockBlurredContentBackgroundDefault, { blurTheme: "light" })];
   tmp2Result2 = quest(9894);
-  items7[1] = closure_7(quest(7798).PlayIcon, { color: nativeDefault.colors.WHITE });
+  items7[1] = closure_7(quest(7799).PlayIcon, { color: nativeDefault.colors.WHITE });
   obj14.children = items7;
   items5[2] = closure_8(closure_4, obj14);
   const obj16 = {
@@ -345,8 +345,8 @@ export function QuestBottomSheetProgressCardWatchTask(quest) {
   obj16.style = items8;
   items5[3] = closure_7(closure_4, obj16);
   obj5.children = items5;
-  obj4.children = closure_8(quest(6145).Card, obj5);
-  return closure_7(quest(6152).PressableOpacity, obj4);
+  obj4.children = closure_8(quest(6146).Card, obj5);
+  return closure_7(quest(6153).PressableOpacity, obj4);
 }
 export function QuestBottomSheetProgressCardInGameTask(quest) {
   quest = quest.quest;

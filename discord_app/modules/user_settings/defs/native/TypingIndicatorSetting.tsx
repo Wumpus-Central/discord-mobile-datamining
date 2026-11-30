@@ -1,6 +1,6 @@
 // discord_app/modules/user_settings/defs/native/TypingIndicatorSetting.tsx
 import util from "../../../../intl/index.native.tsx";
-import _modDef4247 from "../../../custom_typing_indicator/intl/CustomTypingIndicator.messages.js";
+import _modDef4248 from "../../../custom_typing_indicator/intl/CustomTypingIndicator.messages.js";
 import UserSettingsProtoActionCreators from "../../UserSettingsProtoActionCreators.tsx";
 import dismissible_content from "../../../../../discord_common/js/packages/protos/discord_protos/discord_users/v1/dismissible_content.tsx";
 import CustomTypingIndicatorExperiment from "../../../custom_typing_indicator/CustomTypingIndicatorExperiment.tsx";
@@ -13,7 +13,7 @@ const jsx = fn(21).jsx;
 const TypingIndicatorSetting = "TypingIndicatorSetting";
 let DismissibleBadgeUtils = fn(16234);
 let closure_6 = DismissibleBadgeUtils.createDismissibleBadgePreNavigationAction(
-  fn(4876).DismissibleContent.CUSTOM_TYPING_INDICATOR_MOBILE_NEW_BADGE_PROFILE_PAGE,
+  fn(4877).DismissibleContent.CUSTOM_TYPING_INDICATOR_MOBILE_NEW_BADGE_PROFILE_PAGE,
   function useCanShowLaunchBadge() {
     return !CustomTypingIndicatorNewPresetsExperiment.useCustomTypingIndicatorNewPresetsConfig(TypingIndicatorSetting)
       .enabled;
@@ -21,7 +21,7 @@ let closure_6 = DismissibleBadgeUtils.createDismissibleBadgePreNavigationAction(
 );
 DismissibleBadgeUtils = fn(16234);
 let closure_7 = DismissibleBadgeUtils.createDismissibleBadgePreNavigationAction(
-  fn(4876).DismissibleContent.CUSTOM_TYPING_INDICATOR_MOBILE_NEW_PRESETS_SETTINGS_BADGE,
+  fn(4877).DismissibleContent.CUSTOM_TYPING_INDICATOR_MOBILE_NEW_PRESETS_SETTINGS_BADGE,
   function useCanShowNewPresetsBadge() {
     return CustomTypingIndicatorNewPresetsExperiment.useCustomTypingIndicatorNewPresetsConfig(TypingIndicatorSetting)
       .enabled;
@@ -31,7 +31,7 @@ const SettingBuilders = fn(11972);
 const route = SettingBuilders.createRoute({
   useTitle() {
     const intl = util.intl;
-    return intl.string(_modDef4247["pT+BVM"]);
+    return intl.string(_modDef4248["pT+BVM"]);
   },
   parent: null,
   IconComponent: fn(16985).ChatDotsIcon,

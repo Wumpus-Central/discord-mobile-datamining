@@ -16,7 +16,7 @@ export default function useTrackActivityPip(arg0) {
   const stateFromStores = require("useStateFromStores").useStateFromStores(items, () =>
     pipEnabledWhileFocusedOnActivityOrStream.isPipEnabledWhileFocusedOnActivityOrStream(),
   );
-  const tmp2 = stateFromStores(6831)(stateFromStores);
+  const tmp2 = stateFromStores(6832)(stateFromStores);
   dependencyMap = tmp2;
   let tmp3 = stateFromStores(10195)();
   noop = tmp3;

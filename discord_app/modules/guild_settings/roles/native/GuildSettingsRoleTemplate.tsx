@@ -30,7 +30,7 @@ const Constants = fn(1071);
 const jsxProd = fn(21);
 ({ jsx: closure_14, jsxs: closure_15 } = jsxProd);
 let width = Dimensions.get("window").width;
-const createStyles = fn(5043);
+const createStyles = fn(5044);
 let obj2 = {
   container: { backgroundColor: nativeDefault.colors.BACKGROUND_BASE_LOWER, flex: 1 },
   carousel: { flex: 1 },
@@ -132,10 +132,10 @@ export default function GuildSettingsRoleTemplate(arg0) {
   }, items);
   let items1 = [
     closure_18,
-    require("../../../../../_runtime/metro/01654__.js").interpolate,
+    require("../../../../../_runtime/metro/01655__.js").interpolate,
     tmp10,
     bound,
-    require("../../../../../_runtime/metro/01654__.js").Extrapolation,
+    require("../../../../../_runtime/metro/01655__.js").Extrapolation,
     num,
   ];
   _require = undefined;

@@ -1,6 +1,6 @@
 // discord_app/modules/voice_messages/native/VoiceMessagesUIStore.tsx
 import ReactBatchUpdates from "../../../../discord_common/js/shared/utils/ReactBatchUpdates.native.tsx";
-import _mod1654 from "../../../../_runtime/metro/01654__.js";
+import _mod1655 from "../../../../_runtime/metro/01655__.js";
 import spring_spring from "../../../design/animation/reanimated/spring/spring.tsx";
 import springPresets from "../../../design/animation/reanimated/spring/springPresets.tsx";
 import VoiceMessageConstants from "../VoiceMessageConstants.tsx";
@@ -11,10 +11,10 @@ const require = globalThis.__r;
 
 ({ VoiceMessageAnimationState: c2, WAVEFORM_WAVE_MAX_VALUE: c3 } = VoiceMessageConstants);
 let obj = module_560.create(() => {
-  obj = { voiceMessageAnimationState: null, recordingStatus: null, recordingId: null, currWaveHeight: "formatToPlainString", showRecordingOverlay: "t", startTimeMillis: 0, waveform: false, waveformVersion: "String", showVoiceMessagesTooltip: "BACKROOM_SEAT_1", savedVoiceMessageUploadData: null, isVoiceMessageButtonMounted: null, isUsingHoldGesture: true };
+  obj = { voiceMessageAnimationState: null, recordingStatus: null, recordingId: null, currWaveHeight: "formatToPlainString", showRecordingOverlay: "t", startTimeMillis: 0, waveform: false, waveformVersion: "String", showVoiceMessagesTooltip: "READY", savedVoiceMessageUploadData: "INITIAL_GUILD", isVoiceMessageButtonMounted: "READY_SUPPLEMENTAL", isUsingHoldGesture: "RESUMED" };
   items = [, ];
   ({ SENDING: arr[0], SENDING: arr[1] } = React2);
-  obj.voiceMessageAnimationState = _mod1654.makeMutable(items);
+  obj.voiceMessageAnimationState = _mod1655.makeMutable(items);
   obj.waveform = [];
   return obj;
 });
@@ -63,17 +63,17 @@ export function addVoiceMessageWave(arg0) {
   const waveformVersion = obj.getState().waveformVersion;
   const currWaveHeight = obj.getState().currWaveHeight;
   if (null != currWaveHeight) {
-    obj = waveformVersion(5644);
+    obj = waveformVersion(5645);
     const result = arg0 / closure_3;
-    const result1 = currWaveHeight.set(obj.withSpring(result, waveformVersion(5645).Reanimated3DefaultSpringConfig));
+    const result1 = currWaveHeight.set(obj.withSpring(result, waveformVersion(5646).Reanimated3DefaultSpringConfig));
   }
   items = [arg0, waveformVersion];
   waveform.push(items);
-  waveformVersion(1263).batchUpdates(() => {
+  waveformVersion(1264).batchUpdates(() => {
     obj = { waveformVersion: waveformVersion + 1 };
     obj.setState(obj);
   });
-  const obj2 = waveformVersion(1263);
+  const obj2 = waveformVersion(1264);
 }
 export function showVoiceMessagesTooltip() {
   ReactBatchUpdates.batchUpdates(() => {

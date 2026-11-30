@@ -39,7 +39,7 @@ function HubItem(arg0) {
   let tmp6Result = null;
   if (null != unreadCount) {
     const obj2 = { value: unreadCount };
-    tmp6Result = metroImportDefault(tmp5(1186).Badge, obj2);
+    tmp6Result = metroImportDefault(tmp5(1187).Badge, obj2);
   }
   obj.channelInfo = tmp6Result;
   return metroImportDefault(BaseChannelItemDefault, obj);
@@ -48,10 +48,10 @@ const View = fn(17).View;
 const InstantInviteSources = fn(1071).InstantInviteSources;
 const jsxProd = fn(21);
 ({ jsx: metroImportDefault, jsxs: closure_8 } = jsxProd);
-const createStyles = fn(5043);
+const createStyles = fn(5044);
 let obj2 = {
   container: {
-    marginVertical: fn(6123).CHANNEL_MARGIN_VERTICAL,
+    marginVertical: fn(6124).CHANNEL_MARGIN_VERTICAL,
     marginHorizontal: 8,
     borderRadius: nativeDefault.radii.md,
   },
@@ -118,7 +118,7 @@ export default function HubSidebar(guild) {
       });
     };
     items4[2] = closure_7(HubItem, obj7);
-    const obj8 = { IconComponent: tmp(5733).UserPlusIcon, label: null, handleItemClick: null };
+    const obj8 = { IconComponent: tmp(5734).UserPlusIcon, label: null, handleItemClick: null };
     const intl3 = tmp(1112).intl;
     obj8.label = intl3.string(tmp(1112).t.MJQOuJ);
     obj8.handleItemClick = function handleItemClick() {

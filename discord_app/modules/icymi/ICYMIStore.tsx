@@ -690,7 +690,7 @@ function handleAck(channelId) {
   }
   arr8 = getNewUnreadItems(_slicedToArray(items6, 2)[0], channelId);
 }
-let GuildScheduledEventStore = fn(5775);
+let GuildScheduledEventStore = fn(5776);
 ({
   eventScheduledToStartWithin: metroImportDefault,
   isGuildEventEnded: closure_8,

@@ -1,7 +1,7 @@
 // discord_app/modules/parent_tools/native/FamilyCenterFeatureRow.tsx
 import nativeDefault from "../../../../discord_common/js/packages/tokens/native.tsx";
 import util from "../../../intl/index.native.tsx";
-import _modDef2847 from "../FamilyCenter.messages.js";
+import _modDef2848 from "../FamilyCenter.messages.js";
 import Text_Text from "../../../design/components/Text/native/Text.tsx";
 import Stack_Stack from "../../../design/components/Stack/native/Stack.native.tsx";
 import TableRowGroup from "../../../design/components/TableRow/native/TableRowGroup.native.tsx";
@@ -19,7 +19,7 @@ require = fn;
 const View = fn(17).View;
 const jsxProd = fn(21);
 ({ jsx: closure_4, jsxs: hasOwnProperty } = jsxProd);
-const createStyles = fn(5043);
+const createStyles = fn(5044);
 let obj2 = { tableGroup: { marginTop: 20, marginBottom: nativeDefault.space.PX_24 } };
 let closure_6 = createStyles.createStyles(obj2);
 const size = fn(2);
@@ -30,47 +30,47 @@ export default function FamilyCenterFeatureRows() {
   const intl = util.intl;
   const obj = useAgeSpecificText;
   const intl2 = util.intl;
-  const ageSpecificText = obj.useAgeSpecificText(intl.string(_modDef2847.qITXhY), intl2.string(_modDef2847.bmhCnL));
-  const stringResult = intl.string(_modDef2847.qITXhY);
+  const ageSpecificText = obj.useAgeSpecificText(intl.string(_modDef2848.qITXhY), intl2.string(_modDef2848.bmhCnL));
+  const stringResult = intl.string(_modDef2848.qITXhY);
   const intl3 = util.intl;
   const obj2 = useAgeSpecificText;
   const intl4 = util.intl;
   const ageSpecificText1 = obj2.useAgeSpecificText(
-    intl3.string(_modDef2847.t7SkFy),
-    intl4.string(_modDef2847["68zfxD"]),
+    intl3.string(_modDef2848.t7SkFy),
+    intl4.string(_modDef2848["68zfxD"]),
   );
-  const stringResult1 = intl3.string(_modDef2847.t7SkFy);
+  const stringResult1 = intl3.string(_modDef2848.t7SkFy);
   const intl5 = util.intl;
   const obj3 = useAgeSpecificText;
   const intl6 = util.intl;
   const obj4 = { icon: null, IconComponent: null, header: null, description: null };
   const ageSpecificText2 = obj3.useAgeSpecificText(
-    intl5.string(_modDef2847["+pi4Yt"]),
-    intl6.string(_modDef2847["1xPTwE"]),
+    intl5.string(_modDef2848["+pi4Yt"]),
+    intl6.string(_modDef2848["1xPTwE"]),
   );
   obj4.icon = _modDef16401;
   obj4.IconComponent = ChatCheckIcon.ChatCheckIcon;
   const intl7 = util.intl;
-  obj4.header = intl7.string(_modDef2847["001l3m"]);
+  obj4.header = intl7.string(_modDef2848["001l3m"]);
   obj4.description = ageSpecificText;
   items = [obj4, ,];
   const obj5 = { icon: _modDef13349, IconComponent: EyeIcon.EyeIcon, header: null, description: null };
   const intl8 = util.intl;
-  obj5.header = intl8.string(_modDef2847.yipAeP);
+  obj5.header = intl8.string(_modDef2848.yipAeP);
   obj5.description = ageSpecificText1;
   items[1] = obj5;
   const obj6 = { icon: _modDef10464, IconComponent: QrCodeIcon.QrCodeIcon, header: null, description: null };
   const intl9 = util.intl;
-  obj6.header = intl9.string(_modDef2847.hhOuMe);
+  obj6.header = intl9.string(_modDef2848.hhOuMe);
   obj6.description = ageSpecificText2;
   items[2] = obj6;
   const obj7 = { style: tmp.tableGroup, children: null };
   const obj8 = { spacing: 8, children: null };
   const obj9 = { accessibilityRole: "header", variant: "body-sm/semibold", color: "text-muted", children: null };
   const intl10 = util.intl;
-  obj9.children = intl10.string(_modDef2847["6JkHSg"]);
+  obj9.children = intl10.string(_modDef2848["6JkHSg"]);
   const items1 = [React4(Text_Text.Text, obj9)];
-  const stringResult2 = intl5.string(_modDef2847["+pi4Yt"]);
+  const stringResult2 = intl5.string(_modDef2848["+pi4Yt"]);
   items1[1] = React4(TableRowGroup.TableRowGroup, {
     hasIcons: true,
     children: items.map((header) => {

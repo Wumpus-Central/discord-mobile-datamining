@@ -75,14 +75,14 @@ export default {
     const tmp3 = closure_11(stateFromStores, arg2, obj);
     const tmp4 = set;
     let channelEventsSection = dependencyMap;
-    const VoiceInThreadsExperiment = set(7628).VoiceInThreadsExperiment;
+    const VoiceInThreadsExperiment = set(7629).VoiceInThreadsExperiment;
     let enabled = VoiceInThreadsExperiment.getCurrentConfig({ guildId: guild_id, location: "3ad37d_1" }).enabled;
     if (enabled) {
       enabled = set.has(stateFromStores.type);
     }
     let obj2 = { guildId: guild_id, location: "3ad37d_1" };
-    const tmp4Result = tmp4(6811);
-    const isStageVideoEnabledResult = tmp4(6811).isStageVideoEnabled(guild_id);
+    const tmp4Result = tmp4(6812);
+    const isStageVideoEnabledResult = tmp4(6812).isStageVideoEnabled(guild_id);
     let result = tmp4(18820).canCurrentUserManageMessageFilters(guild_id);
     const isMediaChannelResult = stateFromStores.isMediaChannel();
     importDefault = isMediaChannelResult;

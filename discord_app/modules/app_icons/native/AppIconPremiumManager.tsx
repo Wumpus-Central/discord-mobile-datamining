@@ -9,9 +9,9 @@ import AutomaticLifecycleManager from "../../../lib/AutomaticLifecycleManager.ts
 let require = fn;
 const getIconById = fn(9659).getIconById;
 const AnalyticEvents = fn(1071).AnalyticEvents;
-const HexagonCampaignPerk = fn(5068).HexagonCampaignPerk;
+const HexagonCampaignPerk = fn(5069).HexagonCampaignPerk;
 let closure_9 = new LoggerDefault("AppIconPremiumManager");
-const DEFAULT = fn(5069).FreemiumAppIconIds.DEFAULT;
+const DEFAULT = fn(5070).FreemiumAppIconIds.DEFAULT;
 let closure_11 = { ORPHANED: "orphaned", PREMIUM_LOST: "premium_lost", CAMPAIGN_EXPIRED: "campaign_expired" };
 class AppIconPremiumManager extends tmp3 {
   constructor() {

@@ -9,9 +9,9 @@ let obj = {
   id: "-15",
   untranslatedName: "leave",
   displayName: "leave",
-  type: fn(2118).ApplicationCommandType.CHAT,
-  inputType: fn(5695).ApplicationCommandInputType.BUILT_IN,
-  applicationId: fn(7073).BuiltInSectionId.BUILT_IN,
+  type: fn(2119).ApplicationCommandType.CHAT,
+  inputType: fn(5696).ApplicationCommandInputType.BUILT_IN,
+  applicationId: fn(7074).BuiltInSectionId.BUILT_IN,
 };
 Object.defineProperty(obj, "untranslatedDescription", {
   get: () => {
@@ -34,10 +34,10 @@ obj.predicate = function predicate(channel) {
 obj.execute = function execute(arg0, channel) {
   channel = channel.channel;
   if (null != channel) {
-    const channelName = channel(5659).computeChannelName(channel, UserStore, RelationshipStore);
+    const channelName = channel(5660).computeChannelName(channel, UserStore, RelationshipStore);
     const intl5 = channel(1112).intl;
     let obj2 = { name: channelName };
-    const obj5 = channel(5659);
+    const obj5 = channel(5660);
     const intl6 = channel(1112).intl;
     const obj3 = { name: channelName };
     const formatToPlainStringResult = intl5.formatToPlainString(channel(1112).t.hJ5Ap4, obj2);

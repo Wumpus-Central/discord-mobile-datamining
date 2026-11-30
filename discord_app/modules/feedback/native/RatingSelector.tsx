@@ -10,13 +10,13 @@ const View = fn(17).View;
 const Constants = fn(12177);
 ({ DEFAULT_RATINGS: closure_4, FeedbackRating: hasOwnProperty } = Constants);
 const jsx = fn(21).jsx;
-let createStyles = fn(5043);
+let createStyles = fn(5044);
 let closure_7 = createStyles.createStyles({
   ratings: { flexDirection: "row", alignItems: "center", justifyContent: "center" },
   rating: {},
   emoji: { width: 64, height: 64, marginVertical: 24, marginHorizontal: 12 },
 });
-createStyles = fn(5043);
+createStyles = fn(5044);
 let closure_8 = createStyles.createStyles({
   ratings: {
     flexDirection: "column",
@@ -109,7 +109,7 @@ export default function RatingSelector(ratingOptions) {
           obj4.source = normal;
           obj2.icon = jsx(FastImageDefault, { style: closure_3.emoji, source: null });
           obj2.label = tmp[rating];
-          obj.children = jsx(textLabels(8090).RowButton, {
+          obj.children = jsx(textLabels(8091).RowButton, {
             accessibilityRole: "button",
             accessibilityLabel: getLabel(),
             accessibilityState: null,
@@ -143,7 +143,7 @@ export default function RatingSelector(ratingOptions) {
           obj7.source = tmp2;
           obj5.children = jsx(FastImageDefault, { style: closure_3.emoji, source: null });
           tmp16Result = jsx(
-            textLabels(6152).PressableOpacity,
+            textLabels(6153).PressableOpacity,
             {
               accessibilityRole: "button",
               accessibilityLabel: getLabel(),

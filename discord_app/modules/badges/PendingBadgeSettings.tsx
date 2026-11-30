@@ -79,7 +79,7 @@ function applyPendingBadgeSettingsToProfileBadges(items, arg1) {
     const map = new Map();
     for (const item10027 of found) {
       let tmp12 = set;
-      let obj = set(6384);
+      let obj = set(6385);
       let profileBadgeId = obj.resolveProfileBadgeId(item10027.id);
       let tmp15 = profileBadgeId;
       if (null != profileBadgeId) {
@@ -222,7 +222,7 @@ export function resetPendingBadgeSettings() {
   DispatcherDefault.dispatch({
     type: "USER_PROFILE_SETTINGS_SET_PENDING_CHANGES",
     pendingBadgeDisplayOrder: "code",
-    pendingBadgeHiddenBadges: "set",
+    pendingBadgeHiddenBadges: "paddingBottom",
   });
 }
 export function hasPendingBadgeSettings(pendingBadgeDisplayOrder) {

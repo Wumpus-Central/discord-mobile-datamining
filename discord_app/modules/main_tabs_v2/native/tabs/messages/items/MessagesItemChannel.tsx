@@ -2,7 +2,7 @@
 import initialize from "../../../../../../../discord_common/js/packages/flux/index.tsx";
 import nativeDefault from "../../../../../../../discord_common/js/packages/tokens/native.tsx";
 import useScaledTextLineHeight from "../../../../../screen/native/useScaledTextLineHeight.android.tsx";
-import _mod7482 from "../../../../../../../discord_common/js/packages/flash-list/index.js";
+import _mod7483 from "../../../../../../../discord_common/js/packages/flash-list/index.js";
 import _mod11581 from "../../../../../../../_runtime/metro/11581__.js";
 import MessagesItemChannelBase from "channel/MessagesItemChannelBase.tsx";
 import MessagesItemPlaceholderDefault from "MessagesItemPlaceholder.tsx";
@@ -47,7 +47,7 @@ const memoResult = noop.memo(function MessagesItemChannelFast(arg0) {
 });
 const memoResult1 = noop.memo(function MessagesItemChannelFlash(channelId) {
   items = [channelId.channelId];
-  const tmp = _slicedToArray(_mod7482.useRecyclingState(false, items), 2);
+  const tmp = _slicedToArray(_mod7483.useRecyclingState(false, items), 2);
   closure_0 = tmp2;
   const items1 = [tmp[1]];
   const obj2 = {};

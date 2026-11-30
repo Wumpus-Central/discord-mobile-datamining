@@ -22,7 +22,7 @@ export default noop.memo(
   function GuildsOnly() {
     const trackTabPerformance = enabled(17756).useTrackTabPerformance(YouBarNavigatorScreens.GUILDS);
     let obj = enabled(17756);
-    const tmp5 = isChatBesideChannelList(5215)();
+    const tmp5 = isChatBesideChannelList(5216)();
     const isEligibleForQuests = enabled(9895).getIsEligibleForQuests();
     const GuildsRenderExperiment = enabled(17757).GuildsRenderExperiment;
     enabled = GuildsRenderExperiment.useConfig({ location: "GuildsOnly" }).enabled;
@@ -82,7 +82,7 @@ export default noop.memo(
         let ComponentDispatch = enabled(1107).ComponentDispatch;
         const subscription1 = ComponentDispatch.subscribe(constants.BOTTOM_CHANNEL_SCREEN_DRAG_START, allowRender);
         let obj = isChatBesideChannelList(572);
-        let rootNavigationRef = enabled(5220).getRootNavigationRef();
+        let rootNavigationRef = enabled(5221).getRootNavigationRef();
         if (rootNavigationRef != null) {
           rootNavigationRef.addListener("state", handleNavigationChange);
         }
@@ -100,7 +100,7 @@ export default noop.memo(
       }
     }, items);
     if (!isChatBesideChannelList) {
-      isChatBesideChannelList = isChatBesideChannelList(5222)().isChatBesideChannelList;
+      isChatBesideChannelList = isChatBesideChannelList(5223)().isChatBesideChannelList;
     }
     if (!enabled) {
       const obj3 = { gradient: tmp5, children: null };
@@ -119,7 +119,7 @@ export default noop.memo(
       items1[4] = closure_8(tmp(17740).BackgroundChatHost, {});
       obj4.children = items1;
       obj3.children = closure_9(tmp(16699).QuestDockExternalCoordinationContextProvider, obj4);
-      let tmp10Result2 = closure_8(tmp(5104).ThemeContextProvider, obj3);
+      let tmp10Result2 = closure_8(tmp(5105).ThemeContextProvider, obj3);
     } else {
       tmp10Result2 = null;
     }

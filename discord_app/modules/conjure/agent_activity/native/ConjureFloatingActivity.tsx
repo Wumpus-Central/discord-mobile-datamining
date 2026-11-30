@@ -1,7 +1,7 @@
 // discord_app/modules/conjure/agent_activity/native/ConjureFloatingActivity.tsx
 import nativeDefault from "../../../../../discord_common/js/packages/tokens/native.tsx";
-import _modDef1654 from "../../../../../_runtime/metro/01654__.js";
-import _modDef4245 from "../../intl/ConjureUntranslated.messages.js";
+import _modDef1655 from "../../../../../_runtime/metro/01655__.js";
+import _modDef4246 from "../../intl/ConjureUntranslated.messages.js";
 import timing_timing from "../../../../design/animation/reanimated/timing/timing.tsx";
 import _slicedToArray from "../../../../../_runtime/metro/00032__.js";
 import noop from "../../../../../_runtime/metro/00019__.js";
@@ -12,7 +12,7 @@ require = fn;
 const View = fn(17).View;
 const jsxProd = fn(21);
 ({ jsx: closure_6, jsxs: metroImportDefault } = jsxProd);
-const createStyles = fn(5043);
+const createStyles = fn(5044);
 const obj2 = { root: null, pill: null, pillMain: null, checklistButton: null, panel: null, label: null };
 const rect = {
   position: "absolute",
@@ -83,14 +83,14 @@ export default function ConjureFloatingActivity(agents) {
   _require = undefined;
   importDefault = undefined;
   const tmp = closure_8();
-  const sharedValue = require("../../../../../_runtime/metro/01654__.js").useSharedValue(0);
+  const sharedValue = require("../../../../../_runtime/metro/01655__.js").useSharedValue(0);
   _require = sharedValue;
   items = [sharedValue];
   const effect = noop.useEffect(() => {
     const result = _undefined.set(timing_timing.withTiming(1, { duration: 150 }));
     return () => c0(dependencyMap[6]).cancelAnimation(_undefined);
   }, items);
-  const obj = require("../../../../../_runtime/metro/01654__.js");
+  const obj = require("../../../../../_runtime/metro/01655__.js");
   const items1 = [closure_9, sharedValue];
   _require = undefined;
   [tmp6, tmp7] = items1;
@@ -104,10 +104,10 @@ export default function ConjureFloatingActivity(agents) {
   ConjureFloatingActivityTsx1.__closure = items2;
   ConjureFloatingActivityTsx1.__workletHash = 8355728640531;
   ConjureFloatingActivityTsx1.__initData = tmp6;
-  const animatedStyle = require("../../../../../_runtime/metro/01654__.js").useAnimatedStyle(
+  const animatedStyle = require("../../../../../_runtime/metro/01655__.js").useAnimatedStyle(
     ConjureFloatingActivityTsx1,
   );
-  const obj3 = require("../../../../../_runtime/metro/01654__.js");
+  const obj3 = require("../../../../../_runtime/metro/01655__.js");
   [tmp10, c1] = noop.useState(false);
   const callback = noop.useCallback(() => _undefined2((arg0) => !arg0), []);
   const obj4 = { style: null, pointerEvents: "box-none", children: null };
@@ -134,7 +134,7 @@ export default function ConjureFloatingActivity(agents) {
     children: null,
   };
   const intl = tmp2(1112).intl;
-  obj8.accessibilityLabel = intl.formatToPlainString(_modDef4245.xuQfOT, { activity: line });
+  obj8.accessibilityLabel = intl.formatToPlainString(_modDef4246.xuQfOT, { activity: line });
   obj8.onPress = onJumpToActivity;
   const tmp9 = _slicedToArray(noop.useState(false), 2);
   const items5 = [
@@ -158,13 +158,13 @@ export default function ConjureFloatingActivity(agents) {
     const obj12 = {
       variant: "default",
       size: "sm",
-      icon: tmp13(7003),
+      icon: tmp13(7004),
       pressed: tmp10,
       accessibilityLabel: null,
       onPress: null,
     };
     const intl2 = tmp2(1112).intl;
-    obj12.accessibilityLabel = intl2.string(tmp13(4245).Qp2isI);
+    obj12.accessibilityLabel = intl2.string(tmp13(4246).Qp2isI);
     obj12.onPress = callback;
     obj11.children = closure_6(tmp2(15464).ToggleIconButton, obj12);
     tmp18Result = closure_6(View, obj11);
@@ -173,5 +173,5 @@ export default function ConjureFloatingActivity(agents) {
   obj7.children = items6;
   items4[1] = closure_7(View, obj7);
   obj4.children = items4;
-  return closure_7(_modDef1654.View, obj4);
+  return closure_7(_modDef1655.View, obj4);
 }

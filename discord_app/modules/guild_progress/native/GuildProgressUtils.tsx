@@ -1,7 +1,7 @@
 // discord_app/modules/guild_progress/native/GuildProgressUtils.tsx
 import SnowflakeUtilsDefault from "../../../utils/SnowflakeUtils.tsx";
 import util from "../../../intl/index.native.tsx";
-import asyncRequireImpl from "../../../../_runtime/02120_asyncRequireImpl.js";
+import asyncRequireImpl from "../../../../_runtime/02121_asyncRequireImpl.js";
 import ActionSheetActionCreatorsDefault from "../../action_sheet/native/ActionSheetActionCreators.tsx";
 import GuildProgressActionCreatorsDefault from "../GuildProgressActionCreators.tsx";
 import GuildChannelStore from "../../../stores/GuildChannelStore.tsx";

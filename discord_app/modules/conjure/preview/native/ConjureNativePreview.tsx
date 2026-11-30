@@ -1,7 +1,7 @@
 // discord_app/modules/conjure/preview/native/ConjureNativePreview.tsx
 import nativeDefault from "../../../../../discord_common/js/packages/tokens/native.tsx";
 import util from "../../../../intl/index.native.tsx";
-import _modDef4245 from "../../intl/ConjureUntranslated.messages.js";
+import _modDef4246 from "../../intl/ConjureUntranslated.messages.js";
 import useThemeDefault from "../../../../hooks/useTheme.tsx";
 import Text_Text from "../../../../design/components/Text/native/Text.tsx";
 import components_Button_Button from "../../../../design/components/Button/native/Button.native.tsx";
@@ -353,9 +353,9 @@ function PreviewWidget(applicationId) {
   if (applicationId.revoked) {
     const obj3 = { title: null, body: null };
     const intl = tmp6(1112).intl;
-    obj3.title = intl.string(_modDef4245["08U+YO"]);
+    obj3.title = intl.string(_modDef4246["08U+YO"]);
     const intl2 = tmp6(1112).intl;
-    obj3.body = intl2.string(_modDef4245.pKBfrc);
+    obj3.body = intl2.string(_modDef4246.pKBfrc);
     let tmp10Result = closure_23(StatusCard, obj3);
   } else {
     const obj4 = { contentContainerStyle: tmp.widget, children: null };
@@ -488,14 +488,14 @@ function PreviewBot(projectId) {
   if (tmp2Result[0] === previewApplicationId) {
     const obj3 = { title: null, body: null, children: null };
     const intl = tmp7(1112).intl;
-    obj3.title = intl.string(previewApplicationId(4245)["VP/O8s"]);
+    obj3.title = intl.string(previewApplicationId(4246)["VP/O8s"]);
     const intl2 = tmp7(1112).intl;
-    obj3.body = intl2.string(previewApplicationId(4245).Sl9ITD);
+    obj3.body = intl2.string(previewApplicationId(4246).Sl9ITD);
     const obj4 = { variant: "secondary", size: "sm", text: null, onPress: null };
     const intl3 = tmp7(1112).intl;
     obj4.text = intl3.string(tmp7(1112).t["5911Lb"]);
     obj4.onPress = callback;
-    obj3.children = closure_23(tmp7(5641).Button, obj4);
+    obj3.children = closure_23(tmp7(5642).Button, obj4);
     let tmp28Result = closure_23(StatusCard, obj3);
   } else if (null == stateFromStores) {
     const obj5 = { style: tmp.centered, children: closure_23(closure_6, {}) };
@@ -518,7 +518,7 @@ function PreviewBot(projectId) {
     items8[1] = tmp30Result;
     obj6.children = items8;
     tmp28Result = closure_24(stateFromStores1, obj6);
-    tmp7Result4 = tmp7(1379);
+    tmp7Result4 = tmp7(1380);
   }
   return tmp28Result;
 }
@@ -534,10 +534,10 @@ const Constants = fn(1071);
   AppStates: closure_20,
   ME: closure_21,
 } = Constants);
-const isLaunched = fn(6937).isLaunched;
+const isLaunched = fn(6938).isLaunched;
 const jsxProd = fn(21);
 ({ jsx: closure_23, jsxs: closure_24 } = jsxProd);
-const createStyles = fn(5043);
+const createStyles = fn(5044);
 let obj = {
   frame: { flex: 1 },
   centered: { flex: 1, alignItems: "center", justifyContent: "center", padding: nativeDefault.space.PX_24 },
@@ -584,30 +584,30 @@ export default function ConjureNativePreview(arg0) {
   if (null != botInstall) {
     const obj2 = { variant: "primary", size: "sm", text: null, onPress: null, loading: null };
     const intl6 = util.intl;
-    obj2.text = intl6.string(_modDef4245.RGeB11);
+    obj2.text = intl6.string(_modDef4246.RGeB11);
     ({ onAddBot: obj8.onPress, loading: obj8.loading } = botInstall);
     const tmp31 = closure_1_23(components_Button_Button.Button, obj2);
     const agentPrompt = botInstall.agentPrompt;
     if (null == agentPrompt) {
       const obj3 = { title: null, body: null, children: null };
       const intl7 = util.intl;
-      obj3.title = intl7.string(_modDef4245.xlEjZ8);
+      obj3.title = intl7.string(_modDef4246.xlEjZ8);
       const intl8 = util.intl;
-      obj3.body = intl8.string(_modDef4245["4ByPbd"]);
+      obj3.body = intl8.string(_modDef4246["4ByPbd"]);
       obj3.children = tmp31;
       let obj4 = obj3;
     } else {
       obj4 = { title: null, body: null, children: null };
       const intl9 = util.intl;
-      obj4.title = intl9.string(_modDef4245.sRzJdk);
+      obj4.title = intl9.string(_modDef4246.sRzJdk);
       const intl10 = util.intl;
       const obj5 = { reason: agentPrompt.reason };
-      obj4.body = intl10.formatToPlainString(_modDef4245.cbU1iq, obj5);
+      obj4.body = intl10.formatToPlainString(_modDef4246.cbU1iq, obj5);
       const obj6 = { direction: "horizontal", spacing: nativeDefault.space.PX_8, children: null };
       items = [tmp31];
       const obj7 = { variant: "secondary", size: "sm", text: null, onPress: null, disabled: null };
       const intl11 = util.intl;
-      obj7.text = intl11.string(_modDef4245.Vmb0K4);
+      obj7.text = intl11.string(_modDef4246.Vmb0K4);
       obj7.onPress = agentPrompt.onSkip;
       obj7.disabled = botInstall.loading;
       items[1] = closure_1_23(components_Button_Button.Button, obj7);
@@ -621,7 +621,7 @@ export default function ConjureNativePreview(arg0) {
     const items1 = [closure_1_23(timestampProducer, {})];
     const obj10 = { variant: "body-md/normal", color: "text-muted", style: tmp.cardText, children: null };
     const intl5 = util.intl;
-    obj10.children = intl5.string(_modDef4245["+1Em5x"]);
+    obj10.children = intl5.string(_modDef4246["+1Em5x"]);
     items1[1] = closure_1_23(Text_Text.Text, obj10);
     obj9.children = items1;
     return dependencyMap(React5, obj9);
@@ -639,9 +639,9 @@ export default function ConjureNativePreview(arg0) {
     } else {
       const obj12 = { title: null, body: null };
       const intl3 = util.intl;
-      obj12.title = intl3.string(_modDef4245["7k4GyN"]);
+      obj12.title = intl3.string(_modDef4246["7k4GyN"]);
       const intl4 = util.intl;
-      obj12.body = intl4.string(_modDef4245.zdIy3R);
+      obj12.body = intl4.string(_modDef4246.zdIy3R);
       tmp13Result = closure_1_23(StatusCard, obj12);
     }
     return tmp13Result;
@@ -663,9 +663,9 @@ export default function ConjureNativePreview(arg0) {
   } else if (null === mode) {
     const obj = { title: null, body: null };
     const intl = util.intl;
-    obj.title = intl.string(_modDef4245["7k4GyN"]);
+    obj.title = intl.string(_modDef4246["7k4GyN"]);
     const intl2 = util.intl;
-    obj.body = intl2.string(_modDef4245.zdIy3R);
+    obj.body = intl2.string(_modDef4246.zdIy3R);
     return closure_1_23(StatusCard, obj);
   }
   tmp2 = "settling" === moveSettling;

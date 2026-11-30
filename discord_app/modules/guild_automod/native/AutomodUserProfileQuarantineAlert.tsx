@@ -112,10 +112,10 @@ const View = fn(17).View;
 const QUARANTINE_USER_ALERT_KEY = fn(12531).QUARANTINE_USER_ALERT_KEY;
 const Constants = fn(1071);
 ({ AnalyticEvents: map1, UserSettingsSections: closure_14 } = Constants);
-const GuildMemberFlags = fn(4961).GuildMemberFlags;
+const GuildMemberFlags = fn(4962).GuildMemberFlags;
 const jsxProd = fn(21);
 ({ jsx: closure_16, jsxs: closure_17 } = jsxProd);
-const createStyles = fn(5043);
+const createStyles = fn(5044);
 let obj2 = {
   wrapper: { padding: 16 },
   body: { flexDirection: "column", alignItems: "center" },
@@ -164,7 +164,7 @@ export default function AutomodUserProfileQuarantineAlert(guildId) {
     },
     items4,
   );
-  stateFromStores(5604)(() => {
+  stateFromStores(5605)(() => {
     AnalyticsUtilsDefault.track(constants.OPEN_MODAL, {
       type: QUARANTINE_USER_ALERT_KEY,
       guild_id: guildId,

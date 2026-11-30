@@ -179,7 +179,7 @@ let closure_8 = async function _removeAllPollUploadAttachments(arg0) {
   }
   return value;
 };
-const DraftType = fn(8117).DraftType;
+const DraftType = fn(8118).DraftType;
 const POLL_ATTACHMENT_FOLDER = fn(12242).POLL_ATTACHMENT_FOLDER;
 let size = fn(2);
 const result = size.fileFinishedImporting("modules/polls/PollUploadAttachmentActionCreators.native.tsx");

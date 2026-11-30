@@ -3,7 +3,7 @@ import noop from "../../../../../_runtime/metro/00019__.js";
 
 let _default = fn(17).Image;
 const jsx = fn(21).jsx;
-const PlatformUtils = fn(1379);
+const PlatformUtils = fn(1380);
 if (PlatformUtils.isAndroid()) {
   _default = fn(15596).default;
 }

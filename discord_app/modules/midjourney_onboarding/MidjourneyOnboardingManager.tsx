@@ -53,8 +53,8 @@ MidjourneyOnboardingManager.prototype["handleChannelCreate"] = function handleCh
           dependencyMap = 3;
           throw value;
         } else if (arg0 !== 2) {
-          v1(7604)(Routes.CHANNEL(null, closure_128_0.id));
-          const tmp9 = v1(7604);
+          v1(7605)(Routes.CHANNEL(null, closure_128_0.id));
+          const tmp9 = v1(7605);
         }
         dependencyMap = 3;
         const obj = { value, done: true };

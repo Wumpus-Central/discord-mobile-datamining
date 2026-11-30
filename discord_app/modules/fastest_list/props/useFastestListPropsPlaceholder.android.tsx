@@ -39,9 +39,9 @@ function createNativePlaceholderConfig(listFooter) {
     placeholderFeedShape: "AnalyticEvents",
     placeholderFeedShapeSize: "AnalyticEvents",
     placeholderType: NONE,
-    width: "wideBannerUrl",
+    width: "u8",
     height: "AnalyticEvents",
-    verticalAlignment: "ThreadChannelRecord",
+    verticalAlignment: "tlds",
     horizontalAlignment: "AnalyticEvents",
   };
   if (null == listFooter) {
@@ -161,7 +161,7 @@ function createNativePlaceholderConfig(listFooter) {
   }
 }
 const processColor = fn(17).processColor;
-const obj = { sectionItem: { type: fn(7418).FastestListPropsPlaceholderType.NONE } };
+const obj = { sectionItem: { type: fn(7419).FastestListPropsPlaceholderType.NONE } };
 let size = fn(2);
 const result = size.fileFinishedImporting("modules/fastest_list/props/useFastestListPropsPlaceholder.android.tsx");
 

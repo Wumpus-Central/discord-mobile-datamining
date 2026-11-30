@@ -14,11 +14,11 @@ const ConjureTemplateWizardSheetDefault = ConjureTemplateWizardSheet;
 
 require = fn;
 const View = fn(17).View;
-const sendUserMessage = fn(7693).sendUserMessage;
+const sendUserMessage = fn(7694).sendUserMessage;
 const jsxProd = fn(21);
 ({ jsx: closure_8, jsxs: closure_9 } = jsxProd);
 const ConjureCreateSheet = "ConjureCreateSheet";
-const createStyles = fn(5043);
+const createStyles = fn(5044);
 let obj2 = { content: { gap: nativeDefault.space.PX_16 }, form: null, section: null, sectionHeading: null };
 let obj3 = { gap: nativeDefault.space.PX_16 };
 obj2.form = { gap: nativeDefault.space.PX_8 };
@@ -415,9 +415,9 @@ export default function ConjureCreateSheet(guildId) {
               closure_128_0 = undefined;
               closure_128_1 = undefined;
               if (!first) {
-                tmp3(5257).hideActionSheet(callback1);
+                tmp3(5258).hideActionSheet(callback1);
                 dependencyMap = 1;
-                const obj7 = tmp3(5257);
+                const obj7 = tmp3(5258);
                 c3 = 2;
                 c4 = 1;
                 const obj6 = { value: guildId(18625).pickConjureArchive(), done: false };
@@ -427,7 +427,7 @@ export default function ConjureCreateSheet(guildId) {
           } else if (1 === tmp7) {
             dependencyMap = 0;
             const intl = guildId(1112).intl;
-            guildId(5724).presentError(intl.string(tmp3(4245)["Q+l4Hv"]));
+            guildId(5725).presentError(intl.string(tmp3(4246)["Q+l4Hv"]));
             c4 = 3;
             const obj9 = { value: undefined, done: true };
             return obj9;
@@ -446,8 +446,8 @@ export default function ConjureCreateSheet(guildId) {
               if (null != closure_128_0) {
                 closure_128_1 = guildId(18625).describeConjureArchiveRejection(closure_128_0);
                 if (null != closure_128_1) {
-                  guildId(5724).presentError(closure_128_1);
-                  const obj2 = guildId(5724);
+                  guildId(5725).presentError(closure_128_1);
+                  const obj2 = guildId(5725);
                 }
                 const obj12 = guildId(18625);
               }

@@ -1,7 +1,7 @@
 // discord_app/modules/oauth2/native/authorizeCallback.tsx
 import ConstantsIOS from "../../../ConstantsIOS.tsx";
 import URLUtilsDefault from "../../../utils/URLUtils.tsx";
-import asyncRequireImpl from "../../../../_runtime/02120_asyncRequireImpl.js";
+import asyncRequireImpl from "../../../../_runtime/02121_asyncRequireImpl.js";
 import LinkingDefault from "../../../lib/native/Linking.tsx";
 import BrowserManager from "../../links/native/BrowserManager.tsx";
 import ModalActionCreatorsDefault from "../../../actions/ModalActionCreators.tsx";
@@ -49,8 +49,8 @@ export default function authorizeCallback(arg0) {
                 str1 = str5;
               }
               const obj4 = { error: str1 };
-              tmp8Result5.pushLazy(asyncRequireImpl(7742, dependencyMap.paths), obj4, React4);
-              const tmp17 = asyncRequireImpl(7742, dependencyMap.paths);
+              tmp8Result5.pushLazy(asyncRequireImpl(7743, dependencyMap.paths), obj4, React4);
+              const tmp17 = asyncRequireImpl(7743, dependencyMap.paths);
             }
           }
         }
@@ -68,6 +68,6 @@ export default function authorizeCallback(arg0) {
     LinkingDefault.openURL(_location, SAFARI);
     const tmp8Result6 = LinkingDefault;
   } else if (!canceled) {
-    ModalActionCreatorsDefault.pushLazy(asyncRequireImpl(7742, dependencyMap.paths), undefined, React4);
+    ModalActionCreatorsDefault.pushLazy(asyncRequireImpl(7743, dependencyMap.paths), undefined, React4);
   }
 }

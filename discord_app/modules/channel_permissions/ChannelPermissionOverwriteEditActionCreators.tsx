@@ -401,7 +401,7 @@ let closure_14 = async function _drainPendingEdits(arg0) {
                         c6 = 6;
                         c7 = 1;
                         const obj6 = {
-                          value: readyEdits(7847).updatePermissionOverwrite(closure_2_0, channelPermissionOverwrite),
+                          value: readyEdits(7848).updatePermissionOverwrite(closure_2_0, channelPermissionOverwrite),
                           done: false,
                         };
                         return obj6;

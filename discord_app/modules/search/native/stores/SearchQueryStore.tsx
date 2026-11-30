@@ -171,8 +171,8 @@ const prototype = function SearchQueryStateManager(type) {
   } else {
     let channelName;
     if (null != channel) {
-      channelName = obj(5659).computeChannelName(channel, UserStore, RelationshipStore);
-      const obj2 = obj(5659);
+      channelName = obj(5660).computeChannelName(channel, UserStore, RelationshipStore);
+      const obj2 = obj(5660);
     }
     if (null == channelName) {
       let items1 = [];
@@ -197,7 +197,7 @@ const prototype = function SearchQueryStateManager(type) {
   }
 }.prototype;
 const map = new Map();
-const FunctionUtils = fn(2161);
+const FunctionUtils = fn(2162);
 let closure_13 = FunctionUtils.cachedFunction((arg0) => new prototype(arg0));
 const Store = initializeDefault.Store;
 class NativeSearchQueryStore extends Store {}

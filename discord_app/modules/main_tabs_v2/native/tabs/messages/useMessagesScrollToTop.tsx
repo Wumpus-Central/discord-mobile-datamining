@@ -43,5 +43,5 @@ export default function useMessagesScrollToTop(listRef) {
       items,
     ),
   );
-  const scrollToTop = listRef(1502).useScrollToTop(ref);
+  const scrollToTop = listRef(1503).useScrollToTop(ref);
 }

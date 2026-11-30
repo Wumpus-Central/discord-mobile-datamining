@@ -34,10 +34,10 @@ function VideoUploadQualityNitroUpsell() {
     const obj7 = {
       style: tmp3.cardIcon,
       source: _modDef10845,
-      size: tmp(1186).Icon.Sizes.SMALL,
+      size: tmp(1187).Icon.Sizes.SMALL,
       color: nativeDefault.unsafe_rawColors.PRIMARY_400,
     };
-    const items2 = [closure_9(tmp(1186).Icon, obj7)];
+    const items2 = [closure_9(tmp(1187).Icon, obj7)];
     const obj8 = { variant: "body-sm/medium", color: "text-muted", children: null };
     const intl2 = tmp(1112).intl;
     const obj9 = {
@@ -47,10 +47,10 @@ function VideoUploadQualityNitroUpsell() {
       },
     };
     obj8.children = intl2.format(tmp(1112).t.uW1zul, obj9);
-    items2[1] = closure_9(tmp(5634).Text, obj8);
+    items2[1] = closure_9(tmp(5635).Text, obj8);
     obj6.children = items2;
     obj5.children = closure_10(View, obj6);
-    obj4.children = closure_9(tmp(6145).Card, obj5);
+    obj4.children = closure_9(tmp(6146).Card, obj5);
     tmp7Result = closure_9(View, obj4);
   }
   children[1] = tmp7Result;
@@ -61,7 +61,7 @@ const MobileUserSettings = fn(9556).MobileUserSettings;
 const UserSettingsSections = fn(1071).UserSettingsSections;
 const jsxProd = fn(21);
 ({ jsx: closure_9, jsxs: closure_10 } = jsxProd);
-const createStyles = fn(5043);
+const createStyles = fn(5044);
 let obj2 = {
   card: {
     marginTop: 8,

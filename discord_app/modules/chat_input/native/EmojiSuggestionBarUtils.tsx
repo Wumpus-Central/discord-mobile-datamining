@@ -1,6 +1,6 @@
 // discord_app/modules/chat_input/native/EmojiSuggestionBarUtils.tsx
-import _mod1654 from "../../../../_runtime/metro/01654__.js";
-import _mod1707 from "../../../../_runtime/metro/01707__.js";
+import _mod1655 from "../../../../_runtime/metro/01655__.js";
+import _mod1708 from "../../../../_runtime/metro/01708__.js";
 import native from "../../../../discord_common/js/packages/design/native.tsx";
 import timing_timing from "../../../design/animation/reanimated/timing/timing.tsx";
 import spring_spring from "../../../design/animation/reanimated/spring/spring.tsx";
@@ -15,7 +15,7 @@ require = fn;
 const UpsellTypes = fn(1071).UpsellTypes;
 const jsx = fn(21).jsx;
 let closure_8 = { focused: false, text: "", selectionStart: 0, selectionEnd: 0 };
-const SUGGESTION_BAR_HEIGHT_TIMING = { duration: 250, easing: fn(1186).STANDARD_EASING };
+const SUGGESTION_BAR_HEIGHT_TIMING = { duration: 250, easing: fn(1187).STANDARD_EASING };
 let obj2 = { duration: 133, dampingRatio: 0.7 };
 let closure_11 = {
   code: "(function EmojiSuggestionBarUtilsTsx1(){let[progress]=this.__closure;return{opacity:progress.get(),transform:[{scale:progress.get()}]};})",
@@ -87,7 +87,7 @@ export function EmojiEntranceAnimation(children) {
   _require = index;
   const reducedMotion = children.reducedMotion;
   let sharedValue;
-  sharedValue = require("../../../../_runtime/metro/01654__.js").useSharedValue(0);
+  sharedValue = require("../../../../_runtime/metro/01655__.js").useSharedValue(0);
   items = [sharedValue, index, reducedMotion];
   const effect = noop.useEffect(() => {
     let num = 0;
@@ -95,9 +95,9 @@ export function EmojiEntranceAnimation(children) {
       num = 20 * c0;
     }
     obj2 = spring_spring;
-    const result = sharedValue.set(_mod1654.withDelay(num, obj2.withSpring(1, obj2)));
+    const result = sharedValue.set(_mod1655.withDelay(num, obj2.withSpring(1, obj2)));
   }, items);
-  let obj = require("../../../../_runtime/metro/01654__.js");
+  let obj = require("../../../../_runtime/metro/01655__.js");
   const tmp = sharedValue;
   const items1 = [closure_11, sharedValue];
   _require = undefined;
@@ -116,7 +116,7 @@ export function EmojiEntranceAnimation(children) {
   EmojiSuggestionBarUtilsTsx1.__closure = items2;
   EmojiSuggestionBarUtilsTsx1.__workletHash = 4604680595350;
   EmojiSuggestionBarUtilsTsx1.__initData = tmp4;
-  const style = require("../../../../_runtime/metro/01654__.js").useAnimatedStyle(EmojiSuggestionBarUtilsTsx1);
+  const style = require("../../../../_runtime/metro/01655__.js").useAnimatedStyle(EmojiSuggestionBarUtilsTsx1);
   return jsx(reducedMotion(tmp[6]).View, { style, children: children.children });
 }
 export function useSuggestionBarHeight(transitionState, cleanUp, arg2, onOccupiedHeightChange) {
@@ -124,7 +124,7 @@ export function useSuggestionBarHeight(transitionState, cleanUp, arg2, onOccupie
   closure_1 = cleanUp;
   dependencyMap = arg2;
   closure_3 = onOccupiedHeightChange;
-  const sharedValue = require("../../../../_runtime/metro/01654__.js").useSharedValue(0);
+  const sharedValue = require("../../../../_runtime/metro/01655__.js").useSharedValue(0);
   items = [transitionState, sharedValue, cleanUp, arg2, onOccupiedHeightChange];
   const effect = sharedValue.useEffect(() => {
     if (transitionState === native.TransitionStates.YEETED) {
@@ -132,7 +132,7 @@ export function useSuggestionBarHeight(transitionState, cleanUp, arg2, onOccupie
         tmp11(0);
       }
       const tmpResult = timing_timing;
-      items = [closure_12, _mod1707.scheduleOnRN, closure_1];
+      items = [closure_12, _mod1708.scheduleOnRN, closure_1];
       c0 = undefined;
       c1 = undefined;
       [tmp19, tmp20, tmp21] = items;
@@ -181,14 +181,14 @@ export function useEmojiSuggestionBarState(merged, MAX_SUGGESTIONS_LARGE, minUnl
   items = [setDataImmediate];
   const stateFromStores = chatInputRef(504).useStateFromStores(items, () => setDataImmediate.useReducedMotion);
   obj2 = chatInputRef(504);
-  analyticsLocations = chatInputStateRef(6379)(chatInputStateRef(6380).EMOJI_SUGGESTIONS).analyticsLocations;
+  analyticsLocations = chatInputStateRef(6380)(chatInputStateRef(6381).EMOJI_SUGGESTIONS).analyticsLocations;
   const tmp5 = chatInputStateRef(13372)(tmp[1], 16);
   setData = tmp5.setData;
   setDataImmediate = tmp5.setDataImmediate;
   const items1 = [setData];
   const imperativeHandle = setData.useImperativeHandle(ref, () => ({ setData }), items1);
   let obj3 = { channel, text, selectionStart, selectionEnd, enabled: null, maxCount: null, minUnlockedEmojis: null };
-  const tmp4 = chatInputStateRef(6379);
+  const tmp4 = chatInputStateRef(6380);
   if (focused) {
     focused = !suppressed;
   }

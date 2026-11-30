@@ -15,7 +15,7 @@ require = fn;
 const View = fn(17).View;
 const jsxProd = fn(21);
 ({ jsx: closure_9, jsxs: closure_10 } = jsxProd);
-const createStyles = fn(5043);
+const createStyles = fn(5044);
 let obj2 = {
   container: {
     flex: 1,
@@ -166,7 +166,7 @@ export default function AddFriendNicknameModal(arg0) {
   const obj4 = { children: null };
   const tmp5Result = initialize;
   let obj5 = { confirmText: null, onConfirm: null, cancelText: null, onCancel: null, children: null };
-  const tmp3Result = showUserProfile(7048);
+  const tmp3Result = showUserProfile(7049);
   const intl3 = util.intl;
   obj5.confirmText = intl3.string(util.t["R3BPH+"]);
   obj5.onConfirm = function handleSubmit() {
@@ -214,8 +214,8 @@ export default function AddFriendNicknameModal(arg0) {
     color: "mobile-text-heading-primary",
     children: stringResult,
   };
-  const tmp3Result3 = showUserProfile(6118);
-  obj8.placeholder = showUserProfile(5099).getName(stateFromStores1);
+  const tmp3Result3 = showUserProfile(6119);
+  obj8.placeholder = showUserProfile(5100).getName(stateFromStores1);
   obj8.defaultValue = stateFromStores;
   items3[2] = closure_9(TextField.TextField, obj8);
   obj5.children = items3;

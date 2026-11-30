@@ -57,7 +57,7 @@ function ConjureDeleteAppChannelAlert(arg0) {
             closure_129_1();
           } else {
             const intl = tmp3(1112).intl;
-            closure_128_0 = intl.string(tmp2(4245).PJ2Fkn);
+            closure_128_0 = intl.string(tmp2(4246).PJ2Fkn);
             closure_129_5(closure_128_0);
             const _Error = Error;
             const error = new Error(closure_128_0);

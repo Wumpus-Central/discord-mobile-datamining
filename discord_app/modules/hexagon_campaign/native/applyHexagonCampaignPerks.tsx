@@ -98,7 +98,7 @@ let closure_7 = async function _applyHexagonCampaignPerks(arg0) {
     return Promise.resolve(true);
   };
   obj17[closure_131_5.APP_ICON] = () =>
-    dependencyMap(13909).setAppIcon(dependencyMap(5069).LimitedTimeAppIconIds.HEXAGON, closure_1_2, {
+    dependencyMap(13909).setAppIcon(dependencyMap(5070).LimitedTimeAppIconIds.HEXAGON, closure_1_2, {
       showErrorToast: false,
     });
   obj17[closure_131_5.DISPLAY_NAME_STYLE] = () =>
@@ -160,8 +160,8 @@ let closure_7 = async function _applyHexagonCampaignPerks(arg0) {
   };
   return "formatToPlainString";
 };
-const HexagonCampaignPerk = fn(5068).HexagonCampaignPerk;
-const HEXAGON_GRADIENT_PRESET = fn(1240).HEXAGON_GRADIENT_PRESET;
+const HexagonCampaignPerk = fn(5069).HexagonCampaignPerk;
+const HEXAGON_GRADIENT_PRESET = fn(1241).HEXAGON_GRADIENT_PRESET;
 const size = fn(2);
 let result = size.fileFinishedImporting("modules/hexagon_campaign/native/applyHexagonCampaignPerks.tsx");
 

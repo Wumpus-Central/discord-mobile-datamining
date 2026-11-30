@@ -9,7 +9,7 @@ const require = globalThis.__r;
 
 const require = fn;
 const UserSettingsSections = fn(1071).UserSettingsSections;
-const ContentDismissActionType = fn(4889).ContentDismissActionType;
+const ContentDismissActionType = fn(4890).ContentDismissActionType;
 const jsxProd = fn(21);
 ({ jsx: closure_6, jsxs: metroImportDefault } = jsxProd);
 const size = fn(2);
@@ -61,7 +61,7 @@ export default function PasswordlessUpsellPromoSheet() {
             const intl = ref(1112).intl;
             obj3.name = intl.string(ref(1112).t["8H5RmH"]);
             obj2.params = obj3;
-            ref(8109).openUserSettings(obj2);
+            ref(8110).openUserSettings(obj2);
           },
         };
         NativeCeremoniesDefault.registerPasskey(obj4).catch(() => {});

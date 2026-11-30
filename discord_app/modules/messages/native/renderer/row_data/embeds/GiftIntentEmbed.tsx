@@ -2,7 +2,7 @@
 import nativeDefault from "../../../../../../../discord_common/js/packages/tokens/native.tsx";
 import util from "../../../../../../intl/index.native.tsx";
 import UserUtilsDefault from "../../../../../../utils/UserUtils.tsx";
-import _modDef5732 from "../../../../../../../_runtime/metro/05732__.js";
+import _modDef5733 from "../../../../../../../_runtime/metro/05733__.js";
 import renderer_EmbedUtils from "../../EmbedUtils.tsx";
 import _modDef10826 from "../../../../../../../_runtime/metro/10826__.js";
 import _modDef11310 from "../../../../../../../_runtime/metro/11310__.js";
@@ -11,8 +11,8 @@ import PremiumGiftingIntentStore from "../../../../../premium/gifting/PremiumGif
 import UserStore from "../../../../../../stores/UserStore.tsx";
 
 require = fn;
-const GiftIntentType = fn(1389).GiftIntentType;
-const createStyles = fn(5043);
+const GiftIntentType = fn(1390).GiftIntentType;
+const createStyles = fn(5044);
 let closure_6 = createStyles.createNativeStyleProperties({
   headerTextColor: nativeDefault.colors.TEXT_STRONG,
   subHeaderTextColor: nativeDefault.colors.TEXT_SUBTLE,
@@ -90,7 +90,7 @@ export function createGiftIntentEmbed(message, theme) {
           borderColor: obj4.borderColor,
         } = closure_6(theme));
         const tmp6 = closure_6(theme);
-        obj9.subHeaderIconUrl = renderer_EmbedUtils.getAssetUriForEmbed(_modDef5732);
+        obj9.subHeaderIconUrl = renderer_EmbedUtils.getAssetUriForEmbed(_modDef5733);
         const intl3 = util.intl;
         obj9.primaryCtaLabel = intl3.string(util.t.ilhtIa);
         obj9.primaryCtaIconUrl = renderer_EmbedUtils.getAssetUriForEmbed(_modDef11310);

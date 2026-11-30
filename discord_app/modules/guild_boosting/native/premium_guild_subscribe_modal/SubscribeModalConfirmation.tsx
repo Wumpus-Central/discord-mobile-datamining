@@ -109,7 +109,7 @@ function TransferConfirmation(previousGuildSubscriptionSlots) {
   } else {
     const obj4 = { children: null };
     const obj5 = { style: tmp.transferImage, source: guildSubscriptionRemovalSource };
-    const items1 = [closure_17(onPremiumGuildSubscribe(5730), obj5), , , , ,];
+    const items1 = [closure_17(onPremiumGuildSubscribe(5731), obj5), , , , ,];
     const obj6 = {
       style: tmp.header,
       variant: "heading-lg/semibold",
@@ -118,24 +118,24 @@ function TransferConfirmation(previousGuildSubscriptionSlots) {
     };
     const intl = tmp2(1112).intl;
     obj6.children = intl.string(tmp2(1112).t.h92jfS);
-    items1[1] = closure_17(tmp2(5634).Text, obj6);
+    items1[1] = closure_17(tmp2(5635).Text, obj6);
     const obj7 = { style: tmp.blurb, variant: "body-sm/medium", children: null };
     const intl2 = tmp2(1112).intl;
     const obj8 = { slotCount: prop.length, guildCount: 1 };
     obj7.children = intl2.format(tmp2(1112).t.SSA2lu, obj8);
-    items1[2] = closure_17(tmp2(5634).Text, obj7);
+    items1[2] = closure_17(tmp2(5635).Text, obj7);
     const obj9 = { style: tmp.transferPreviews, children: null };
     const obj10 = { style: tmp.previewHeader, variant: "body-sm/medium", color: "text-default", children: null };
     const intl3 = tmp2(1112).intl;
     obj10.children = intl3.format(tmp2(1112).t["5zQYEz"], { guildCount: 1 });
-    const items2 = [closure_17(tmp2(5634).Text, obj10), , ,];
+    const items2 = [closure_17(tmp2(5635).Text, obj10), , ,];
     const obj11 = { style: tmp.guildPreview, guild: stateFromStores };
     items2[1] = closure_17(onPremiumGuildSubscribe(14820), obj11);
     const obj12 = { style: tmp.previewHeader, variant: "body-sm/medium", color: "text-default", children: null };
     const intl4 = tmp2(1112).intl;
     const obj13 = { slotCount: prop.length };
     obj12.children = intl4.format(tmp2(1112).t.ct6oxD, obj13);
-    items2[2] = closure_17(tmp2(5634).Text, obj12);
+    items2[2] = closure_17(tmp2(5635).Text, obj12);
     const obj14 = { style: null, start: null, end: null, colors: null, children: null };
     const items3 = [,];
     ({ guildPreview: arr5[0], activeTransferGuildCardBorder: arr5[1] } = tmp);
@@ -145,7 +145,7 @@ function TransferConfirmation(previousGuildSubscriptionSlots) {
     obj14.colors = Gradients.PREMIUM_GUILD;
     const obj15 = { guild };
     obj14.children = closure_17(onPremiumGuildSubscribe(14820), obj15);
-    items2[3] = closure_17(onPremiumGuildSubscribe(5598), obj14);
+    items2[3] = closure_17(onPremiumGuildSubscribe(5599), obj14);
     obj9.children = items2;
     items1[3] = closure_18(closure_6, obj9);
     const obj16 = { slots: prop };
@@ -159,11 +159,11 @@ function TransferConfirmation(previousGuildSubscriptionSlots) {
       return onPremiumGuildSubscribe(true);
     };
     obj18.loading = isModifyingSubscription;
-    obj17.children = closure_17(tmp2(5641).Button, obj18);
+    obj17.children = closure_17(tmp2(5642).Button, obj18);
     items1[5] = closure_17(closure_6, obj17);
     obj4.children = items1;
     tmp8 = closure_18(closure_19, obj4);
-    const tmp14 = onPremiumGuildSubscribe(5598);
+    const tmp14 = onPremiumGuildSubscribe(5599);
   }
   return tmp8;
 }
@@ -184,7 +184,7 @@ const Constants = fn(1071);
 const Gradients = fn(9127).Gradients;
 const jsxProd = fn(21);
 ({ jsx: closure_17, jsxs: closure_18, Fragment: closure_19 } = jsxProd);
-const createStyles = fn(5043);
+const createStyles = fn(5044);
 let obj2 = {
   content: { paddingHorizontal: 24, marginBottom: 24 },
   scrollableContent: { alignItems: "center", width: "100%" },
@@ -214,7 +214,7 @@ let obj3 = {
   borderWidth: null,
   width: "100%",
 };
-const ColorUtils = fn(5040);
+const ColorUtils = fn(5041);
 obj3.backgroundColor = ColorUtils.hexWithOpacity(nativeDefault.unsafe_rawColors.YELLOW_300, 0.1);
 obj3.borderRadius = nativeDefault.radii.xs;
 obj3.borderColor = nativeDefault.unsafe_rawColors.YELLOW_300;

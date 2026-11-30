@@ -47,7 +47,7 @@ export default function TransferOwnershipModal(guild) {
         c2 = 0;
         c1 = 0;
         return (function* (arg0) {
-          yield toUser(8574).transferOwnership(id.id, id2.id, constants.EMAIL, id);
+          yield toUser(8575).transferOwnership(id.id, id2.id, constants.EMAIL, id);
           return value;
         })();
       });
@@ -64,9 +64,9 @@ export default function TransferOwnershipModal(guild) {
       obj.onSuccess = function onSuccess() {
         toUser(12506).close();
         const obj = toUser(12506);
-        toUser(8574).close();
-        const obj2 = toUser(8574);
-        const result = closure_0(5724).showTransferOwnershipSuccess();
+        toUser(8575).close();
+        const obj2 = toUser(8575);
+        const result = closure_0(5725).showTransferOwnershipSuccess();
       };
       obj.onResend = closure_1_3(function* () {
         if (c0 === 2) {
@@ -119,7 +119,7 @@ export default function TransferOwnershipModal(guild) {
       obj.headerText = intl.string(guild(1112).t.Z5s7PM);
       const intl2 = guild(1112).intl;
       obj.confirmButtonText = intl2.string(guild(1112).t.Z5s7PM);
-      return closure_1_7(toUser(7272), obj);
+      return closure_1_7(toUser(7273), obj);
     };
     obj2[constants.CONFIRM_EMAIL_CODE] = obj5;
     return obj2;
@@ -127,7 +127,7 @@ export default function TransferOwnershipModal(guild) {
   let obj = { screens: memo, initialRouteName: constants.TRANFSER_OWNERSHIP, headerBackTitle: null };
   let intl = guild(1112).intl;
   obj.headerBackTitle = intl.string(guild(1112).t["13/7kX"]);
-  return jsx(guild(7355).Navigator, {
+  return jsx(guild(7356).Navigator, {
     screens: memo,
     initialRouteName: constants.TRANFSER_OWNERSHIP,
     headerBackTitle: null,

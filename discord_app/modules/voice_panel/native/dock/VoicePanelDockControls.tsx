@@ -91,7 +91,7 @@ function DockHangUpButton(channelId) {
   obj.accessibilityLabel = intl.string(channelId(1112).t["6vrfgt"]);
   obj.icon = _modDef9026;
   obj.onPress = callback;
-  return closure_9(channelId(7944).IconButton, obj);
+  return closure_9(channelId(7945).IconButton, obj);
 }
 function DockSoundboardButton(arg0) {
   ({ onPress, disabled, disabledAccessibilityHint } = arg0);
@@ -116,7 +116,7 @@ const View = fn(17).View;
 const InputModes = fn(1071).InputModes;
 const jsxProd = fn(21);
 ({ jsx: closure_9, jsxs: closure_10 } = jsxProd);
-const createStyles = fn(5043);
+const createStyles = fn(5044);
 let obj = {
   actions: { flexDirection: "row", alignItems: "center", gap: fn(11815).DOCK_GAP },
   buttonShadow: { borderRadius: nativeDefault.modules.button.BORDER_RADIUS },

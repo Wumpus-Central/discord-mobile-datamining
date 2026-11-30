@@ -1,6 +1,6 @@
 // discord_app/modules/explicit_media_redaction/ExplicitMediaManager.tsx
 import SnowflakeUtilsDefault from "../../utils/SnowflakeUtils.tsx";
-import flattenDefault from "../../../_runtime/05923_flatten.js";
+import flattenDefault from "../../../_runtime/05924_flatten.js";
 import MessageRecordUtils from "../messages/MessageRecordUtils.tsx";
 import ObscuredMediaUtils from "ObscuredMediaUtils.tsx";
 import HarmTypeConfiguration from "HarmTypeConfiguration.tsx";
@@ -117,8 +117,8 @@ function handleUnscannedMessages(found2, isMessageUpdate) {
   const item = found1.forEach((channel_id) => {
     const combined = "" + channel_id.channel_id + ":" + channel_id.id;
     if (null == closure_15[combined]) {
-      let obj2 = { name: channel_id(5816).MetricEvents.EXPLICIT_MEDIA_SCAN_CLIENT_TIMEOUT_CREATE };
-      closure_1(5811).increment(obj2);
+      let obj2 = { name: channel_id(5817).MetricEvents.EXPLICIT_MEDIA_SCAN_CLIENT_TIMEOUT_CREATE };
+      closure_1(5812).increment(obj2);
       const obj3 = { setAt: null, timeout: null };
       const _Date = Date;
       obj3.setAt = Date.now();
@@ -144,7 +144,7 @@ function handleUnscannedMessages(found2, isMessageUpdate) {
         }
       }, closure_12);
       closure_15[combined] = obj3;
-      let obj = closure_1(5811);
+      let obj = closure_1(5812);
     }
   });
   if (!tmp) {
@@ -848,8 +848,8 @@ function maybeScanMessagesForChannelId(channelId) {
   }
   return tmp;
 }
-const ReferencedMessageState = fn(8302).ReferencedMessageState;
-const MESSAGE_SCAN_TIMEOUT = fn(6788).MESSAGE_SCAN_TIMEOUT;
+const ReferencedMessageState = fn(8303).ReferencedMessageState;
+const MESSAGE_SCAN_TIMEOUT = fn(6789).MESSAGE_SCAN_TIMEOUT;
 let closure_13 = fn(1071).MessageTypesWithLazyLoadedReferences;
 const UserSettingsTypes = fn(1081).UserSettingsTypes;
 const dependencyMap = {};

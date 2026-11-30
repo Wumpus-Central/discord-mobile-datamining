@@ -1,7 +1,7 @@
 // discord_app/modules/conjure/debug/perf_trace/native/ConjurePerfTraceTab.tsx
 import nativeDefault from "../../../../../../discord_common/js/packages/tokens/native.tsx";
-import v1 from "../../../../../../_runtime/01269_v1.js";
-import asyncRequireImpl from "../../../../../../_runtime/02120_asyncRequireImpl.js";
+import v1 from "../../../../../../_runtime/01270_v1.js";
+import asyncRequireImpl from "../../../../../../_runtime/02121_asyncRequireImpl.js";
 import Text_Text from "../../../../../design/components/Text/native/Text.tsx";
 import ModalActionCreatorsDefault from "../../../../../actions/ModalActionCreators.tsx";
 import Card from "../../../../../design/components/Card/native/Card.native.tsx";
@@ -82,7 +82,7 @@ function PerfTraceRow(arg0) {
 const View = fn(17).View;
 const jsxProd = fn(21);
 ({ jsx: closure_8, jsxs: closure_9 } = jsxProd);
-const createStyles = fn(5043);
+const createStyles = fn(5044);
 let obj2 = {
   list: { paddingHorizontal: nativeDefault.space.PX_16 },
   placeholder: null,

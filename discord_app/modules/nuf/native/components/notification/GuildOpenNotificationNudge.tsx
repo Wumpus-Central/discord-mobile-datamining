@@ -1,5 +1,5 @@
 // discord_app/modules/nuf/native/components/notification/GuildOpenNotificationNudge.tsx
-import asyncRequireImpl from "../../../../../../_runtime/02120_asyncRequireImpl.js";
+import asyncRequireImpl from "../../../../../../_runtime/02121_asyncRequireImpl.js";
 import ActionSheetActionCreatorsDefault from "../../../../action_sheet/native/ActionSheetActionCreators.tsx";
 import GuildOnboardingUtils from "../../../../guild_onboarding/GuildOnboardingUtils.tsx";
 import PushNotificationActionCreators from "../../../../../actions/native/PushNotificationActionCreators.tsx";
@@ -130,8 +130,8 @@ export function useGuildOpenNudge() {
     return tmp2;
   });
   if (tmp12) {
-    tmp12 = !tmp(5094).isPseudoGuildId(stateFromStores);
-    const tmpResult = tmp(5094);
+    tmp12 = !tmp(5095).isPseudoGuildId(stateFromStores);
+    const tmpResult = tmp(5095);
   }
   if (tmp12) {
     tmp12 = !obj2.useConfig({ location: "useGuildOpenNudge" }).inHoldout;
@@ -154,7 +154,7 @@ export function useGuildOpenNudge() {
   const obj8 = stateFromStores(504);
   let prop = null;
   if (tmp12) {
-    prop = tmp(4876).DismissibleContent.NOTIFICATION_NUDGE_GUILD_OPEN_PER_GUILD;
+    prop = tmp(4877).DismissibleContent.NOTIFICATION_NUDGE_GUILD_OPEN_PER_GUILD;
   }
   let tmp15 = stateFromStores;
   if (stateFromStores == null) {

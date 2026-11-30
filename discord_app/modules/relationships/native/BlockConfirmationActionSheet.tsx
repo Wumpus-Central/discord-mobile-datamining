@@ -4,11 +4,11 @@ import util from "../../../intl/index.native.tsx";
 import native from "../../../design/void/native.tsx";
 import AnalyticsUtilsDefault from "../../../utils/AnalyticsUtils.tsx";
 import discord_common_AnalyticsUtils from "../../../../discord_common/js/packages/analytics-utils/AnalyticsUtils.tsx";
-import asyncRequireImpl from "../../../../_runtime/02120_asyncRequireImpl.js";
+import asyncRequireImpl from "../../../../_runtime/02121_asyncRequireImpl.js";
 import ActionSheetActionCreatorsDefault from "../../action_sheet/native/ActionSheetActionCreators.tsx";
-import _modDef5749 from "../../../../_runtime/metro/05749__.js";
+import _modDef5750 from "../../../../_runtime/metro/05750__.js";
 import UserActionCreators from "../../../actions/UserActionCreators.tsx";
-import _modDef6139 from "../../../../_runtime/metro/06139__.js";
+import _modDef6140 from "../../../../_runtime/metro/06140__.js";
 import TableRowGroup from "../../../design/components/TableRow/native/TableRowGroup.native.tsx";
 import TableRow from "../../../design/components/TableRow/native/TableRow.native.tsx";
 import AnalyticsLocationDefault from "../../app_analytics/AnalyticsLocation.tsx";
@@ -39,7 +39,7 @@ function BlockedInformationTable() {
   });
 }
 const View = fn(17).View;
-const UserRemediationAction = fn(7851).UserRemediationAction;
+const UserRemediationAction = fn(7852).UserRemediationAction;
 const RestrictionConfirmationConstants = fn(11853);
 ({
   BLOCK_CONFIRMATION_ACTION_SHEET_KEY: closure_11,
@@ -48,10 +48,10 @@ const RestrictionConfirmationConstants = fn(11853);
 } = RestrictionConfirmationConstants);
 const Constants = fn(1071);
 ({ HelpdeskArticles: closure_14, AnalyticEvents: closure_15, RelationshipTypes: closure_16 } = Constants);
-const SafetyToastType = fn(7840).SafetyToastType;
+const SafetyToastType = fn(7841).SafetyToastType;
 const jsxProd = fn(21);
 ({ jsx: closure_18, jsxs: closure_19 } = jsxProd);
-const createStyles = fn(5043);
+const createStyles = fn(5044);
 let obj = {
   button: { alignContent: "center", textAlign: "center" },
   tableContainer: { marginBottom: nativeDefault.space.PX_16 },
@@ -89,7 +89,7 @@ let closure_20 = createStyles.createStyles(obj);
 let obj8 = { textAlign: "center", marginTop: nativeDefault.space.PX_12, paddingBottom: nativeDefault.space.PX_4 };
 let items = [
   {
-    icon: _modDef6139,
+    icon: _modDef6140,
     text() {
       const intl = util.intl;
       return intl.string(util.t.fjFJFV);
@@ -106,7 +106,7 @@ let items = [
   ,
 ];
 let obj9 = {
-  icon: _modDef6139,
+  icon: _modDef6140,
   text() {
     const intl = util.intl;
     return intl.string(util.t.fjFJFV);
@@ -121,7 +121,7 @@ let obj9 = {
   },
 };
 items[1] = {
-  icon: _modDef6139,
+  icon: _modDef6140,
   text() {
     const intl = util.intl;
     return intl.string(util.t.QCrmqS);
@@ -136,7 +136,7 @@ items[1] = {
   },
 };
 let obj10 = {
-  icon: _modDef6139,
+  icon: _modDef6140,
   text() {
     const intl = util.intl;
     return intl.string(util.t.QCrmqS);
@@ -151,7 +151,7 @@ let obj10 = {
   },
 };
 items[2] = {
-  icon: _modDef5749,
+  icon: _modDef5750,
   text() {
     const intl = util.intl;
     return intl.string(util.t["lkm/a8"]);
@@ -166,7 +166,7 @@ items[2] = {
   },
 };
 let obj11 = {
-  icon: _modDef5749,
+  icon: _modDef5750,
   text() {
     const intl = util.intl;
     return intl.string(util.t["lkm/a8"]);
@@ -189,9 +189,9 @@ export default noop.memo(function BlockConfirmationActionSheet(userId) {
   ({ onBlock: dependencyMap, onIgnore: asyncGeneratorStep, onSuccess: _slicedToArray } = userId);
   noop = undefined;
   const tmp = closure_20();
-  const bottom = channelId(1629)().bottom;
-  items = [channelId(6380).IGNORE_CONFIRMATION_ACTION_SHEET];
-  const tmp4 = channelId(6379);
+  const bottom = channelId(1630)().bottom;
+  items = [channelId(6381).IGNORE_CONFIRMATION_ACTION_SHEET];
+  const tmp4 = channelId(6380);
   [tmp6, c5] = noop.useState(false);
   closure_6 = channelId(11422)();
   const tmp5 = _slicedToArray(noop.useState(false), 2);
@@ -254,13 +254,13 @@ export default noop.memo(function BlockConfirmationActionSheet(userId) {
       guildId: "t",
       user: stateFromStores,
       animate: null,
-      size: tmp7(1186).AvatarSizes.XLARGE,
+      size: tmp7(1187).AvatarSizes.XLARGE,
       style: tmp.avatar,
     };
-    const items8 = [closure_18(tmp7(1186).Avatar, obj9)];
+    const items8 = [closure_18(tmp7(1187).Avatar, obj9)];
     const obj10 = { style: tmp.avatarIconContainer, children: null };
-    const obj11 = { size: tmp7(1186).Icon.Sizes.MEDIUM, source: tmp2(9078) };
-    obj10.children = closure_18(tmp7(1186).Icon, obj11);
+    const obj11 = { size: tmp7(1187).Icon.Sizes.MEDIUM, source: tmp2(9078) };
+    obj10.children = closure_18(tmp7(1187).Icon, obj11);
     items8[1] = closure_18(closure_6, obj10);
     obj8.children = items8;
     const items9 = [closure_19(closure_6, obj8), ,];
@@ -272,9 +272,9 @@ export default noop.memo(function BlockConfirmationActionSheet(userId) {
       children: null,
     };
     const intl = tmp7(1112).intl;
-    const obj13 = { username: tmp2(6807).getName(stateFromStores2, channelId, stateFromStores) };
+    const obj13 = { username: tmp2(6808).getName(stateFromStores2, channelId, stateFromStores) };
     obj12.children = intl.format(tmp7(1112).t.CIbzHR, obj13);
-    items9[1] = closure_18(tmp7(5634).Text, obj12);
+    items9[1] = closure_18(tmp7(5635).Text, obj12);
     const obj14 = {
       style: tmp.headerText,
       variant: "heading-sm/medium",
@@ -284,7 +284,7 @@ export default noop.memo(function BlockConfirmationActionSheet(userId) {
     };
     const intl2 = tmp7(1112).intl;
     obj14.children = intl2.string(tmp7(1112).t.S70jou);
-    items9[2] = closure_18(tmp7(5634).Text, obj14);
+    items9[2] = closure_18(tmp7(5635).Text, obj14);
     obj7.children = items9;
     const items10 = [closure_19(closure_6, obj7), , ,];
     const obj15 = { style: tmp.tableContainer, children: closure_18(BlockedInformationTable, {}) };
@@ -296,8 +296,8 @@ export default noop.memo(function BlockConfirmationActionSheet(userId) {
       const intl3 = tmp7(1112).intl;
       obj17.title = intl3.string(tmp7(1112).t["+BJTcB"]);
       const obj18 = { icon: null, label: null, subLabel: null, accessibilityLabel: null, onPress: null, arrow: true };
-      const obj19 = { size: tmp7(1186).Icon.Sizes.MEDIUM, source: tmp2(7289) };
-      obj18.icon = closure_18(tmp7(1186).Icon, obj19);
+      const obj19 = { size: tmp7(1187).Icon.Sizes.MEDIUM, source: tmp2(7290) };
+      obj18.icon = closure_18(tmp7(1187).Icon, obj19);
       const intl4 = tmp7(1112).intl;
       obj18.label = intl4.string(tmp7(1112).t.hC8tcc);
       const intl5 = tmp7(1112).intl;
@@ -326,8 +326,8 @@ export default noop.memo(function BlockConfirmationActionSheet(userId) {
           "replaceTopSheet",
         );
       };
-      obj17.children = closure_18(tmp7(6144).TableRow, obj18);
-      obj16.children = closure_18(tmp7(6140).TableRowGroup, obj17);
+      obj17.children = closure_18(tmp7(6145).TableRow, obj18);
+      obj16.children = closure_18(tmp7(6141).TableRowGroup, obj17);
       tmp13Result = closure_18(tmp19, obj16);
     }
     const obj20 = { children: null };
@@ -374,16 +374,16 @@ export default noop.memo(function BlockConfirmationActionSheet(userId) {
                     dependencyMap = 1;
                     const obj6 = {
                       value: closure_2_6(
-                        tmp4(7846).getSafetyToastTypeContent(constants.BLOCK_SUCCESS, userId, channelId),
+                        tmp4(7847).getSafetyToastTypeContent(constants.BLOCK_SUCCESS, userId, channelId),
                       ),
                       done: false,
                     };
                     return obj6;
                   } else {
-                    const result = v1(7845).showBlockSuccessToast(userId, channelId);
-                    const obj2 = v1(7845);
+                    const result = v1(7846).showBlockSuccessToast(userId, channelId);
+                    const obj2 = v1(7846);
                   }
-                  obj8 = tmp4(5273);
+                  obj8 = tmp4(5274);
                 }
               } else if (arg0 === 1) {
                 dependencyMap = 3;
@@ -396,7 +396,7 @@ export default noop.memo(function BlockConfirmationActionSheet(userId) {
               if (closure_128_4 != null) {
                 tmp11();
               }
-              v1(5257).hideActionSheet(closure_1_11);
+              v1(5258).hideActionSheet(closure_1_11);
               dependencyMap = 3;
               return { value: "JSON", done: "JSON" };
             } catch (tmp24) {
@@ -415,7 +415,7 @@ export default noop.memo(function BlockConfirmationActionSheet(userId) {
     };
     obj22.disabled = tmp6;
     obj22.loading = tmp6;
-    const items11 = [closure_18(tmp7(5641).Button, obj22)];
+    const items11 = [closure_18(tmp7(5642).Button, obj22)];
     const obj23 = { style: tmp.footerText, variant: "body-sm/normal", color: "text-default", children: null };
     const intl8 = tmp7(1112).intl;
     const obj24 = {
@@ -428,14 +428,14 @@ export default noop.memo(function BlockConfirmationActionSheet(userId) {
       },
     };
     obj23.children = intl8.format(tmp7(1112).t.CpTgBn, obj24);
-    items11[1] = closure_18(tmp7(5634).Text, obj23);
+    items11[1] = closure_18(tmp7(5635).Text, obj23);
     obj21.children = items11;
     items10[3] = closure_19(closure_6, obj21);
     obj20.children = items10;
-    obj5.children = closure_19(tmp7(5275).BottomSheetScrollView, obj20);
-    obj4.children = closure_18(tmp7(5271).BottomSheet, obj5);
-    tmp13Result2 = closure_18(tmp7(6379).AnalyticsLocationProvider, obj4);
-    let tmp2Result = tmp2(6807);
+    obj5.children = closure_19(tmp7(5276).BottomSheetScrollView, obj20);
+    obj4.children = closure_18(tmp7(5272).BottomSheet, obj5);
+    tmp13Result2 = closure_18(tmp7(6380).AnalyticsLocationProvider, obj4);
+    let tmp2Result = tmp2(6808);
   }
   return tmp13Result2;
 });

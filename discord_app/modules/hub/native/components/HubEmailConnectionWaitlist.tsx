@@ -6,7 +6,7 @@ const require = fn;
 const View = fn(17).View;
 const jsxProd = fn(21);
 ({ jsx: hasOwnProperty, jsxs: closure_6 } = jsxProd);
-const createStyles = fn(5043);
+const createStyles = fn(5044);
 let obj2 = {
   container: { flex: 1, alignItems: "center", justifyContent: "center" },
   header: { marginBottom: 16 },
@@ -27,7 +27,7 @@ const result = size.fileFinishedImporting("modules/hub/native/components/HubEmai
 export default function HubEmailConnectionWaitlist(school) {
   const onClose = school.onClose;
   const tmp = closure_7();
-  const navigation = onClose(1501).useNavigation();
+  const navigation = onClose(1502).useNavigation();
   items = [navigation, onClose];
   const layoutEffect = noop.useLayoutEffect(() => {
     navigation.setOptions({
@@ -36,30 +36,30 @@ export default function HubEmailConnectionWaitlist(school) {
         const intl = onClose(1112).intl;
         obj.text = intl.string(onClose(1112).t.cpT0Cq);
         obj.onPress = onPress;
-        return closure_2_5(onClose(7751).HeaderActionButton, obj);
+        return closure_2_5(onClose(7752).HeaderActionButton, obj);
       },
     });
   }, items);
   const obj2 = { style: tmp.container, children: null };
   const obj3 = { source: null, style: null };
-  let obj = onClose(1501);
+  let obj = onClose(1502);
   obj3.source = navigation(13782);
   obj3.style = tmp.header;
-  const items1 = [closure_5(navigation(5730), obj3), , ,];
+  const items1 = [closure_5(navigation(5731), obj3), , ,];
   const obj4 = { style: tmp.title, accessibilityRole: "header", children: null };
   let intl = onClose(1112).intl;
   obj4.children = intl.string(onClose(1112).t.OaloU5);
-  items1[1] = closure_5(onClose(1186).LegacyText, obj4);
+  items1[1] = closure_5(onClose(1187).LegacyText, obj4);
   const obj5 = { style: tmp.description, variant: "body-sm/medium", color: "text-default", children: null };
   const intl2 = onClose(1112).intl;
   obj5.children = intl2.format(onClose(1112).t.Rs7MXJ, { school: school.school });
-  items1[2] = closure_5(onClose(5634).Text, obj5);
+  items1[2] = closure_5(onClose(5635).Text, obj5);
   const obj6 = { style: tmp.redesignButton, children: null };
   const obj7 = { size: "lg", text: null, onPress: null };
   const intl3 = onClose(1112).intl;
   obj7.text = intl3.string(onClose(1112).t.i4jeWR);
   obj7.onPress = onClose;
-  obj6.children = closure_5(onClose(5641).Button, obj7);
+  obj6.children = closure_5(onClose(5642).Button, obj7);
   items1[3] = closure_5(View, obj6);
   obj2.children = items1;
   return closure_6(View, obj2);

@@ -1,5 +1,5 @@
 // discord_app/modules/in_app_notifications/native/ForumThreadCreatedNotification.tsx
-import asyncRequireImpl from "../../../../_runtime/02120_asyncRequireImpl.js";
+import asyncRequireImpl from "../../../../_runtime/02121_asyncRequireImpl.js";
 import transitionToChannel from "../../routing/transitionToChannel.tsx";
 import ModalActionCreatorsDefault from "../../../actions/ModalActionCreators.tsx";
 import noop from "../../../../_runtime/metro/00019__.js";

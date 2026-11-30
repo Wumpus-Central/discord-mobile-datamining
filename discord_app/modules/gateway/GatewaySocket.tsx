@@ -660,7 +660,7 @@ prototype["_tryDetectInvalidIOSToken"] = function _tryDetectInvalidIOSToken(c13,
   if (isIOSResult) {
     self.iosGoingAwayEventCount = self.iosGoingAwayEventCount + 1;
     if (3 === self.iosGoingAwayEventCount) {
-      const HTTP = tmp(1285).HTTP;
+      const HTTP = tmp(1286).HTTP;
       const obj2 = { url: constants2.ME, headers: null, rejectWithError: false };
       const obj3 = { authorization: self.token };
       obj2.headers = obj3;
@@ -859,25 +859,25 @@ prototype["_doIdentify"] = function _doIdentify() {
               closure_128_1 = timestamp;
               self.identifyStartTime = timestamp;
               if (obj8.isCacheEnabled()) {
-                let committedVersions = tmp2(8317).getCommittedVersions();
-                const obj10 = tmp2(8317);
+                let committedVersions = tmp2(8318).getCommittedVersions();
+                const obj10 = tmp2(8318);
               } else {
                 committedVersions = {};
               }
               items = [committedVersions, ,];
-              obj8 = tmp3(8313);
+              obj8 = tmp3(8314);
               if (obj11.isCacheEnabled()) {
-                let committedVersions1 = tmp2(8320).getCommittedVersions();
-                const obj13 = tmp2(8320);
+                let committedVersions1 = tmp2(8321).getCommittedVersions();
+                const obj13 = tmp2(8321);
               } else {
                 committedVersions1 = {};
               }
               items[1] = committedVersions1;
-              obj11 = tmp3(8313);
-              let canUseGuildVersionsResult = tmp3(8313).isCacheEnabled();
+              obj11 = tmp3(8314);
+              let canUseGuildVersionsResult = tmp3(8314).isCacheEnabled();
               if (canUseGuildVersionsResult) {
-                canUseGuildVersionsResult = tmp2(8318).canUseGuildVersions();
-                const obj15 = tmp2(8318);
+                canUseGuildVersionsResult = tmp2(8319).canUseGuildVersions();
+                const obj15 = tmp2(8319);
               }
               items[2] = canUseGuildVersionsResult;
               v1 = 1;
@@ -961,7 +961,7 @@ prototype["_doIdentify"] = function _doIdentify() {
             closure_129_0.identifyCount = closure_129_0.identifyCount + num3;
             num3 = closure_129_0;
             closure_129_0.send(tmp3(15117).Opcode.IDENTIFY, closure_128_13, false);
-            tmp63 = tmp2(1256);
+            tmp63 = tmp2(1257);
             tmp63.track(constants.SESSION_START_CLIENT, {});
             const obj6 = v1(15130);
           }

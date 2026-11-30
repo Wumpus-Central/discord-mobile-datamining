@@ -20,7 +20,7 @@ get_ActivityIndicator = fn(17);
 const constants = fn(1071).PriceSetAssignmentPurchaseTypes;
 const jsxProd = fn(21);
 ({ jsx: closure_10, jsxs: closure_11 } = jsxProd);
-const createStyles = fn(5043);
+const createStyles = fn(5044);
 let obj2 = {
   toggleTruncateButton: {
     alignSelf: "flex-start",
@@ -154,8 +154,8 @@ export function useFormattedSubscriptionPlan(listingId) {
   let str = "No Price Available";
   if (null != price) {
     const _HermesInternal = HermesInternal;
-    str = "" + tmp3(6325).formatPrice(price.amount, price.currency) + "/mo.";
-    const tmp3Result = tmp3(6325);
+    str = "" + tmp3(6326).formatPrice(price.amount, price.currency) + "/mo.";
+    const tmp3Result = tmp3(6326);
   }
   return str;
 }

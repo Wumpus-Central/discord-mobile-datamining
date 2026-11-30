@@ -5,7 +5,7 @@ import util from "../../../../../../intl/index.native.tsx";
 import useWindowDimensionsDefault from "../../../../../screen/useWindowDimensions.native.tsx";
 import ColorUtils from "../../../../../../utils/ColorUtils.tsx";
 import useA11yRolesNative from "../../../../../../../discord_common/js/packages/design/hooks/useA11yRolesNative.tsx";
-import LinearGradientDefault from "../../../../../../../_runtime/05598_LinearGradient.js";
+import LinearGradientDefault from "../../../../../../../_runtime/05599_LinearGradient.js";
 import useToken from "../../../../../../design/tokens/native/useToken.tsx";
 import Text_Text from "../../../../../../design/components/Text/native/Text.tsx";
 import Pressables from "../../../../../../design/void/Pressables/native/Pressables.tsx";
@@ -38,12 +38,12 @@ function GiftingSKUCardItemPreview(arg0) {
     const obj6 = { uri: currentUser(11172) };
     obj5.source = obj6;
     obj5.style = tmp.sampleProfile;
-    const items1 = [closure_10(currentUser(5730), obj5)];
+    const items1 = [closure_10(currentUser(5731), obj5)];
     const obj7 = { skuId: item.skuId, useThumbnail: !isSelected };
     items1[1] = closure_10(currentUser(9471), obj7);
     obj4.children = items1;
     tmp8 = closure_11(closure_4, obj4);
-    const tmp19 = currentUser(5730);
+    const tmp19 = currentUser(5731);
   } else {
     tmp8 = null;
     if (isProfileFrameRecord(item)) {
@@ -123,10 +123,10 @@ function GiftingSKUCardPreview(isSelected) {
 }
 get_ActivityIndicator = fn(17);
 ({ View: closure_4, StyleSheet } = get_ActivityIndicator);
-const isAvatarDecorationRecord = fn(6316).isAvatarDecorationRecord;
-const isNameplateRecord = fn(2111).isNameplateRecord;
-const isProfileEffectRecord = fn(6317).isProfileEffectRecord;
-const isProfileFrameRecord = fn(6318).isProfileFrameRecord;
+const isAvatarDecorationRecord = fn(6317).isAvatarDecorationRecord;
+const isNameplateRecord = fn(2112).isNameplateRecord;
+const isProfileEffectRecord = fn(6318).isProfileEffectRecord;
+const isProfileFrameRecord = fn(6319).isProfileFrameRecord;
 const VerticalGradient = fn(1071).VerticalGradient;
 const jsxProd = fn(21);
 ({ jsx: closure_10, jsxs: closure_11, Fragment: closure_12 } = jsxProd);
@@ -136,7 +136,7 @@ const previewWidth = 150 - nativeDefault.space.PX_32;
 const sum = 100 + nativeDefault.space.PX_40;
 const PX_122 = nativeDefault.space.PX_12;
 let closure_17 = 2 * nativeDefault.space.PX_24;
-let createStyles = fn(5043);
+let createStyles = fn(5044);
 let obj = {
   card: {
     width: 150,
@@ -286,7 +286,7 @@ let closure_22 = noop.memo(function GiftingSKUCard(rewardSkuId) {
     return closure_1_11(Pressables.PressableOpacity, obj3);
   }
 });
-createStyles = fn(5043);
+createStyles = fn(5044);
 let closure_23 = createStyles.createStyles({
   grid: { flexDirection: "column", alignSelf: "center", gap: PX_122 },
   row: { flexDirection: "row", gap: PX_122 },

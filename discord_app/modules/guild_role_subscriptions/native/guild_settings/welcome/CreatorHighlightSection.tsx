@@ -4,7 +4,7 @@ import util from "../../../../../intl/index.native.tsx";
 import native from "../../../../../design/void/native.tsx";
 import Text_Text from "../../../../../design/components/Text/native/Text.tsx";
 import LinkingDefault from "../../../../../lib/native/Linking.tsx";
-import _mod7482 from "../../../../../../discord_common/js/packages/flash-list/index.js";
+import _mod7483 from "../../../../../../discord_common/js/packages/flash-list/index.js";
 import _modDef9723 from "../../../../../../_runtime/metro/09723__.js";
 import EmojiIconDefault from "../../components/EmojiIcon.tsx";
 import noop from "../../../../../../_runtime/metro/00019__.js";
@@ -62,7 +62,7 @@ function CreatorGuildCard(highlightedCreatorGuild) {
     const obj4 = { style: tmp.guildIcon, source: null };
     const obj5 = { uri: guildAvatarUrl };
     obj4.source = obj5;
-    const items1 = [closure_5(tmp2(5730), obj4)];
+    const items1 = [closure_5(tmp2(5731), obj4)];
     const obj6 = { style: tmp.cardHeaderContainer, children: null };
     const obj7 = {
       variant: "heading-sm/semibold",
@@ -110,7 +110,7 @@ function CreatorGuildCard(highlightedCreatorGuild) {
       const obj13 = { style: tmp.premiumEmojisTitle, variant: "body-sm/medium", color: "text-default", children: null };
       const intl3 = tmp10(1112).intl;
       obj13.children = intl3.string(tmp10(1112).t.wg53L8);
-      const items4 = [closure_5(tmp10(5634).Text, obj13)];
+      const items4 = [closure_5(tmp10(5635).Text, obj13)];
       const obj14 = { style: null, children: null };
       const items5 = [,];
       ({ horizontalContainer: arr6[0], emojiContainer: arr6[1] } = tmp);
@@ -129,7 +129,7 @@ function CreatorGuildCard(highlightedCreatorGuild) {
         const obj15 = { style: tmp.emojiListItem, variant: "body-sm/semibold", color: "text-default", children: null };
         const _HermesInternal = HermesInternal;
         obj15.children = "+" + notShownEmojiCount;
-        tmp9Result2 = closure_5(tmp10(5634).Text, obj15);
+        tmp9Result2 = closure_5(tmp10(5635).Text, obj15);
       }
       items6[1] = tmp9Result2;
       obj14.children = items6;
@@ -156,7 +156,7 @@ function CreatorGuildCard(highlightedCreatorGuild) {
 const View = fn(17).View;
 const jsxProd = fn(21);
 ({ jsx: hasOwnProperty, jsxs: closure_6 } = jsxProd);
-const createStyles = fn(5043);
+const createStyles = fn(5044);
 let obj2 = {
   horizontalContainer: { flexDirection: "row" },
   serverSubscriberCount: { marginTop: 8 },
@@ -245,7 +245,7 @@ const result = size.fileFinishedImporting(
 );
 
 export default function CreatorHighlightSection(data) {
-  return hasOwnProperty(_mod7482.FlashList, {
+  return hasOwnProperty(_mod7483.FlashList, {
     data: data.highlightedCreators,
     horizontal: true,
     keyExtractor(guild_id) {

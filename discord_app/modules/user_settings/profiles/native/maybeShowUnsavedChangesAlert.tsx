@@ -131,16 +131,16 @@ export default function maybeShowUnsavedChangesAlert(onReset) {
   onReset = onReset.onReset;
   const onContinue = onReset.onContinue;
   if (onReset.hasUnsavedChanges) {
-    onReset(5228).dismissKeyboard();
-    const obj = onReset(5228);
+    onReset(5229).dismissKeyboard();
+    const obj = onReset(5229);
     if (obj2.getIsUserProfileMobileSavePromptEnabled(tmp)) {
-      tmp7(5257).hideActionSheet();
-      const tmp7Result = tmp7(5257);
-      tmp7(6047).close();
-      const tmp4Result = tmp4(6048);
+      tmp7(5258).hideActionSheet();
+      const tmp7Result = tmp7(5258);
+      tmp7(6048).close();
+      const tmp4Result = tmp4(6049);
       const obj3 = { onReset, onContinue, onSave: tmp2 };
       tmp4Result.openAlert(c9, closure_6(UnsavedChangesSavePromptAlert, obj3), undefined, { dismissable: true });
-      const tmp7Result3 = tmp7(6047);
+      const tmp7Result3 = tmp7(6048);
     } else {
       const obj4 = {
         title: null,
@@ -166,8 +166,8 @@ export default function maybeShowUnsavedChangesAlert(onReset) {
       obj4.onCancel = function onCancel() {
         onContinue(dependencyMap[10]).close();
       };
-      tmp7(6047).show(obj4);
-      const tmp7Result4 = tmp7(6047);
+      tmp7(6048).show(obj4);
+      const tmp7Result4 = tmp7(6048);
     }
     obj2 = onReset(9804);
   } else {

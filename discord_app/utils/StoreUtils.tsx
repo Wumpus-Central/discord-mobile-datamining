@@ -240,14 +240,14 @@ let closure_12 = async function _httpGetWithCountryCodeQuery(arg0) {
 };
 const Constants = fn(1071);
 ({ Endpoints: metroImportDefault, OperatingSystems: closure_8 } = Constants);
-const isMobile = fn(5802).isMobile;
+const isMobile = fn(5803).isMobile;
 let tmp3 = !isMobile;
 if (!isMobile) {
-  tmp3 = !fn(5802).isTablet;
+  tmp3 = !fn(5803).isTablet;
 }
 if (tmp3) {
-  tmp3 = -1 !== fn(5804).getChromeVersion();
-  let obj = fn(5804);
+  tmp3 = -1 !== fn(5805).getChromeVersion();
+  let obj = fn(5805);
 }
 let closure_9 = tmp3;
 const size = fn(2);

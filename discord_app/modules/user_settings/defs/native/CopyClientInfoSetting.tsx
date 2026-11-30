@@ -180,14 +180,14 @@ const pressable = SettingBuilders.createPressable({
     return intl.string(util.t.Na2lF9);
   },
   parent: null,
-  IconComponent: fn(7002).ClipboardListIcon,
+  IconComponent: fn(7003).ClipboardListIcon,
   onPress: function handleClientInfoPress() {
     ActionSheetActionCreatorsDefault.openLazy(
       Promise.resolve({ default: ClientClientInfoActionSheet }),
       "ClientClientInfoActionSheet",
     );
   },
-  usePredicate: fn(4868).DeveloperMode.useSetting,
+  usePredicate: fn(4869).DeveloperMode.useSetting,
   withArrow: true,
 });
 const size = fn(2);

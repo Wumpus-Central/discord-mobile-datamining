@@ -38,7 +38,7 @@ function AppInThisServer(onAppSelected) {
   }
   items = [
     tmp6,
-    closure_5(onAppSelected(5634).Text, {
+    closure_5(onAppSelected(5635).Text, {
       variant: "body-md/semibold",
       color: "mobile-text-heading-primary",
       lineClamp: 1,
@@ -46,13 +46,13 @@ function AppInThisServer(onAppSelected) {
     }),
   ];
   obj2.children = items;
-  return closure_6(onAppSelected(8490).PressableScale, obj2, application.id);
+  return closure_6(onAppSelected(8491).PressableScale, obj2, application.id);
 }
 get_ActivityIndicator = fn(17);
 ({ View: c3, ScrollView: closure_4 } = get_ActivityIndicator);
 const jsxProd = fn(21);
 ({ jsx: hasOwnProperty, jsxs: closure_6 } = jsxProd);
-const createStyles = fn(5043);
+const createStyles = fn(5044);
 let obj2 = {
   container: { marginBottom: 16 },
   headerContainer: { justifyContent: "center" },

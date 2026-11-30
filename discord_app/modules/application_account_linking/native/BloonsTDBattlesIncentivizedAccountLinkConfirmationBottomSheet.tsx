@@ -1,5 +1,5 @@
 // discord_app/modules/application_account_linking/native/BloonsTDBattlesIncentivizedAccountLinkConfirmationBottomSheet.tsx
-import _modDef3757 from "../IncentivizedAccountLinking.messages.js";
+import _modDef3758 from "../IncentivizedAccountLinking.messages.js";
 import ActionSheetActionCreatorsDefault from "../../action_sheet/native/ActionSheetActionCreators.tsx";
 import CollectiblesActionCreators from "../../collectibles/CollectiblesActionCreators.tsx";
 import useAnalyticsLocationsDefault from "../../app_analytics/useAnalyticsLocations.tsx";
@@ -20,16 +20,16 @@ export default function BloonsTDBattlesIncentivizedAccountLinkConfirmationBottom
   analyticsLocations = useAnalyticsLocationsDefault(AnalyticsLocationDefault.ACTION_SHEET).analyticsLocations;
   let obj = { title: null, description: null, actions: null };
   const intl = analyticsLocations(1112).intl;
-  obj.title = intl.formatToPlainString(_modDef3757["WdW7U/"], {
+  obj.title = intl.formatToPlainString(_modDef3758["WdW7U/"], {
     orbCount: bloonsTDBattlesUpsellExperiment.useConfig({
       location: "BloonsTDBattlesIncentivizedAccountLinkConfirmationBottomSheet",
     }).orbQuantity,
   });
   const intl2 = analyticsLocations(1112).intl;
-  obj.description = intl2.string(_modDef3757.DTk977);
+  obj.description = intl2.string(_modDef3758.DTk977);
   let obj2 = { text: null, variant: "primary", size: "lg", onPress: null };
   const intl3 = analyticsLocations(1112).intl;
-  obj2.text = intl3.string(_modDef3757.Iw0mSJ);
+  obj2.text = intl3.string(_modDef3758.Iw0mSJ);
   obj2.onPress = function handleStoreRedirect() {
     ActionSheetActionCreatorsDefault.hideActionSheet();
     const obj2 = CollectiblesActionCreators;
@@ -39,6 +39,6 @@ export default function BloonsTDBattlesIncentivizedAccountLinkConfirmationBottom
       screen: constants.FEATURED_PAGE,
     });
   };
-  obj.actions = jsx(analyticsLocations(5641).Button, { text: null, variant: "primary", size: "lg", onPress: null });
+  obj.actions = jsx(analyticsLocations(5642).Button, { text: null, variant: "primary", size: "lg", onPress: null });
   return jsx(IncentivizedAccountLinkConfirmationPromoSheetDefault, { title: null, description: null, actions: null });
 }

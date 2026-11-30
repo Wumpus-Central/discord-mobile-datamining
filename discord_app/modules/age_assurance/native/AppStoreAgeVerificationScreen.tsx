@@ -24,11 +24,11 @@ export default function AppStoreAgeVerificationScreen(modalSessionId) {
   dependencyMap = undefined;
   let callback1;
   noop = undefined;
-  let navigation = modalSessionId(1501).useNavigation();
-  let obj = modalSessionId(1501);
+  let navigation = modalSessionId(1502).useNavigation();
+  let obj = modalSessionId(1502);
   [tmp5, c2] = callback1(noop.useState({ type: "loading" }), 2);
   const tmp4 = callback1(noop.useState({ type: "loading" }), 2);
-  const watchAgeVerificationStatusChange = modalSessionId(6825).useWatchAgeVerificationStatusChange(
+  const watchAgeVerificationStatusChange = modalSessionId(6826).useWatchAgeVerificationStatusChange(
     modalSessionId.onClose,
   );
   items = [navigation];
@@ -162,20 +162,20 @@ export default function AppStoreAgeVerificationScreen(modalSessionId) {
     const items3 = [closure_7(ActivityIndicator, { size: "large" })];
     let obj4 = { variant: "body-md/medium", color: "text-strong", children: null };
     const intl = tmp(1112).intl;
-    obj4.children = intl.string(navigation(3499).MN6I4Y);
-    items3[1] = closure_7(tmp(5634).Text, obj4);
+    obj4.children = intl.string(navigation(3500).MN6I4Y);
+    items3[1] = closure_7(tmp(5635).Text, obj4);
     obj3.children = items3;
     let tmp15 = closure_9(closure_8, obj3);
   } else {
     let obj5 = { children: null };
     let obj6 = { variant: "body-md/medium", color: "text-strong", accessibilityRole: "alert", children: null };
     const intl2 = tmp(1112).intl;
-    obj6.children = intl2.string(navigation(3499).tBwanH);
-    const items4 = [closure_7(tmp(5634).Text, obj6)];
+    obj6.children = intl2.string(navigation(3500).tBwanH);
+    const items4 = [closure_7(tmp(5635).Text, obj6)];
     const obj7 = { children: null };
     const obj8 = { variant: "primary", size: "lg", text: null, onPress: null };
     const intl3 = tmp(1112).intl;
-    obj8.text = intl3.string(navigation(3499)["Jx33+I"]);
+    obj8.text = intl3.string(navigation(3500)["Jx33+I"]);
     obj8.onPress = function onPress() {
       const result = AgeVerificationAnalyticsUtils.trackAgeVerificationModalClicked(
         modalSessionId,
@@ -184,20 +184,20 @@ export default function AppStoreAgeVerificationScreen(modalSessionId) {
       );
       callback();
     };
-    obj7.children = closure_7(tmp(5641).Button, obj8);
-    items4[1] = closure_7(tmp(6863).ButtonGroup, obj7);
+    obj7.children = closure_7(tmp(5642).Button, obj8);
+    items4[1] = closure_7(tmp(6864).ButtonGroup, obj7);
     obj5.children = items4;
     tmp15 = closure_9(closure_8, obj5);
   }
   const obj9 = { children: null };
-  let obj2 = modalSessionId(6825);
-  obj9.children = closure_7(modalSessionId(7890).ModalContent, {
-    children: closure_7(modalSessionId(6115).Stack, {
+  let obj2 = modalSessionId(6826);
+  obj9.children = closure_7(modalSessionId(7891).ModalContent, {
+    children: closure_7(modalSessionId(6116).Stack, {
       align: "center",
       justify: "center",
       spacing: 16,
       children: tmp15,
     }),
   });
-  return closure_7(modalSessionId(7888).ModalScreen, obj9);
+  return closure_7(modalSessionId(7889).ModalScreen, obj9);
 }

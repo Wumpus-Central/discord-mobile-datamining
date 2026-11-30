@@ -17,7 +17,7 @@ const padding = (nativeDefault.space.PX_32 - md) / 2;
 const TEXT_DEFAULT = nativeDefault.colors.TEXT_DEFAULT;
 const point = { shape: fn(9421).CutoutShape.Circle, x: md - 8 - 4, y: -4, size: 16 };
 let items = [point];
-const createStyles = fn(5043);
+const createStyles = fn(5044);
 let closure_9 = createStyles.createStyles((width) => {
   const obj = {
     borderRadius: nativeDefault.modules.button.BORDER_RADIUS,

@@ -1,6 +1,6 @@
 // discord_app/modules/conjure/chat/native/conjureComposerPills.tsx
 import util from "../../../../intl/index.native.tsx";
-import _modDef4245 from "../../intl/ConjureUntranslated.messages.js";
+import _modDef4246 from "../../intl/ConjureUntranslated.messages.js";
 import UserUtils from "../../../../utils/UserUtils.tsx";
 import _modDef10664 from "../../../../../_runtime/metro/10664__.js";
 import ChatInputParser from "../../../chat_input/native/ChatInputParser.tsx";
@@ -75,7 +75,7 @@ export function decodeConjurePills(draft) {
         }
         if (combined == null) {
           const intl = util.intl;
-          combined = intl.string(_modDef4245.ff9Q4C);
+          combined = intl.string(_modDef4246.ff9Q4C);
         }
       }
       const combined1 = "\u2060" + combined;

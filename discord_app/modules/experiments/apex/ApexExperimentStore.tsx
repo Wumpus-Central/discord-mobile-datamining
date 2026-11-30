@@ -230,4 +230,4 @@ const size = fn(2);
 let result = size.fileFinishedImporting("modules/experiments/apex/ApexExperimentStore.tsx");
 
 export default apexExperimentStore;
-export const ExperimentAssignment = fn(1247).ExperimentAssignment;
+export const ExperimentAssignment = fn(1248).ExperimentAssignment;

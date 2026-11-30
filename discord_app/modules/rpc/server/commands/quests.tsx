@@ -15,7 +15,7 @@ let CONTEXT_MENU_ICON_NAMES = fn(15881);
 obj[RPCCommands.GET_QUEST_ENROLLMENT_STATUS] = CONTEXT_MENU_ICON_NAMES.createRPCCommand(
   RPCCommands.GET_QUEST_ENROLLMENT_STATUS,
   {
-    scope: fn(5781).OAuth2Scopes.IDENTIFY,
+    scope: fn(5782).OAuth2Scopes.IDENTIFY,
     handler(socket) {
       socket = socket.socket;
       const quest_id = socket.args.quest_id;
@@ -53,7 +53,7 @@ obj[RPCCommands.GET_QUEST_ENROLLMENT_STATUS] = CONTEXT_MENU_ICON_NAMES.createRPC
 );
 CONTEXT_MENU_ICON_NAMES = fn(15881);
 let obj3 = {
-  scope: fn(5781).OAuth2Scopes.IDENTIFY,
+  scope: fn(5782).OAuth2Scopes.IDENTIFY,
   handler(socket) {
     socket = socket.socket;
     const quest_id = socket.args.quest_id;
@@ -89,7 +89,7 @@ let obj3 = {
   },
 };
 obj[RPCCommands.QUEST_START_TIMER] = CONTEXT_MENU_ICON_NAMES.createRPCCommand(RPCCommands.QUEST_START_TIMER, {
-  scope: fn(5781).OAuth2Scopes.IDENTIFY,
+  scope: fn(5782).OAuth2Scopes.IDENTIFY,
   handler(socket) {
     socket = socket.socket;
     const quest_id = socket.args.quest_id;
@@ -129,7 +129,7 @@ obj[RPCCommands.QUEST_START_TIMER] = CONTEXT_MENU_ICON_NAMES.createRPCCommand(RP
 });
 CONTEXT_MENU_ICON_NAMES = fn(15881);
 let obj5 = {
-  scope: fn(5781).OAuth2Scopes.IDENTIFY,
+  scope: fn(5782).OAuth2Scopes.IDENTIFY,
   handler(socket) {
     socket = socket.socket;
     const quest_id = socket.args.quest_id;
@@ -168,7 +168,7 @@ let obj5 = {
   },
 };
 obj[RPCCommands.GET_QUEST] = CONTEXT_MENU_ICON_NAMES.createRPCCommand(RPCCommands.GET_QUEST, {
-  scope: fn(5781).OAuth2Scopes.IDENTIFY,
+  scope: fn(5782).OAuth2Scopes.IDENTIFY,
   handler(socket) {
     socket = socket.socket;
     const result = RPCHelpers.validatePostMessageTransport(socket.transport);

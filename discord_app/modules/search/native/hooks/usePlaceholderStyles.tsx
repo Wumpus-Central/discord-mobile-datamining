@@ -2,7 +2,7 @@
 import initialize from "../../../../../discord_common/js/packages/flux/index.tsx";
 import native from "../../../../design/void/native.tsx";
 import useWindowDimensionsDefault from "../../../screen/useWindowDimensions.native.tsx";
-import _mod1654 from "../../../../../_runtime/metro/01654__.js";
+import _mod1655 from "../../../../../_runtime/metro/01655__.js";
 import timing_timing from "../../../../design/animation/reanimated/timing/timing.tsx";
 import AccessibilityStore from "../../../a11y/AccessibilityStore.tsx";
 
@@ -25,8 +25,8 @@ export function usePlaceholderAnimatedStyle(visible) {
     easing,
     stateFromStores,
     visible,
-    _mod1654.withRepeat,
-    _mod1654.withSequence,
+    _mod1655.withRepeat,
+    _mod1655.withSequence,
     timing_timing.withTiming,
     native.STANDARD_EASING,
     _undefined3,
@@ -66,5 +66,5 @@ export function usePlaceholderAnimatedStyle(visible) {
   usePlaceholderStylesTsx1.__closure = items2;
   usePlaceholderStylesTsx1.__workletHash = 3033147489043;
   usePlaceholderStylesTsx1.__initData = tmp2;
-  return _mod1654.useAnimatedStyle(usePlaceholderStylesTsx1);
+  return _mod1655.useAnimatedStyle(usePlaceholderStylesTsx1);
 }

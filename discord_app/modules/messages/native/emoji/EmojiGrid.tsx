@@ -26,7 +26,7 @@ function Emoji(guildEmoji) {
   );
 }
 const jsx = fn(21).jsx;
-const createStyles = fn(5043);
+const createStyles = fn(5044);
 let obj2 = { gridEmojiFastImage: null, gridEmojiText: null, emojiGridRowContainer: null, emojiGridContainer: null };
 let size = { height: 40, width: 40, borderRadius: nativeDefault.radii.sm };
 obj2.gridEmojiFastImage = size;
@@ -66,7 +66,7 @@ export function EmojiGrid(numberToShow) {
   const obj2 = doNotDisplayEmojiIds(9759);
   const tmp = doNotDisplayEmojiIds;
   const arr4 = obj(9775)(substr1, num2);
-  return jsx(tmp(6115).Stack, {
+  return jsx(tmp(6116).Stack, {
     spacing: 8,
     align: "center",
     style: obj.emojiGridContainer,

@@ -32,9 +32,9 @@ const DividerDefault = Divider;
 
 require = fn;
 const View = fn(17).View;
-const ChannelRecord = fn(4896);
+const ChannelRecord = fn(4897);
 ({ THREADED_CHANNEL_TYPES: hasOwnProperty, THREAD_CHANNEL_TYPES: closure_6 } = ChannelRecord);
-const RedesignChannelListConstants = fn(6123);
+const RedesignChannelListConstants = fn(6124);
 ({
   CATEGORY_MARGIN_TOP: closure_10,
   getScaledCategoryRowHeight: closure_11,
@@ -42,8 +42,8 @@ const RedesignChannelListConstants = fn(6123);
   getScaledChannelSubtitleHeight: map1,
   STICKY_HEADER_MARGIN_BOTTOM: closure_14,
 } = RedesignChannelListConstants);
-const StaticChannelRoute = fn(4899).StaticChannelRoute;
-const GuildSidebarConstants = fn(8293);
+const StaticChannelRoute = fn(4900).StaticChannelRoute;
+const GuildSidebarConstants = fn(8294);
 ({ ChannelListChannelNoticeRow: closure_16, ChannelListGuildActionRow } = GuildSidebarConstants);
 const jsxProd = fn(21);
 ({ jsx: closure_18, jsxs: closure_19, Fragment: closure_20 } = jsxProd);
@@ -407,7 +407,7 @@ export function renderChannelListItem(arg0) {
     startApplicationAccountLinkAuthorization,
     accountLinkApplication,
   } = arg0);
-  if (channel(8287).SECTION_INDEX_CHANNEL_NOTICES === section) {
+  if (channel(8288).SECTION_INDEX_CHANNEL_NOTICES === section) {
     const channelNoticeSection = guildChannels.getChannelNoticeSection();
     const row1 = channelNoticeSection.getRow(row);
     let tmp63 = null;
@@ -464,7 +464,7 @@ export function renderChannelListItem(arg0) {
       }
     }
     return tmp63;
-  } else if (tmp(8287).SECTION_INDEX_GUILD_ACTIONS === section) {
+  } else if (tmp(8288).SECTION_INDEX_GUILD_ACTIONS === section) {
     const guildActionSection = guildChannels.getGuildActionSection();
     const row2 = guildActionSection.getRow(row);
     let tmp44Result = null;
@@ -614,7 +614,7 @@ export function renderChannelListItem(arg0) {
             }
             const obj32 = { channel: record, selected: tmp5 };
             tmp9 = closure_18(selectedChannelId(17982), obj32);
-            tmpResult = tmp(4917);
+            tmpResult = tmp(4918);
           }
         }
         const obj33 = { channel: record, selected: tmp5 };

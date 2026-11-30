@@ -14,7 +14,7 @@ export function useTrackAppLauncherItemImpressionOnFirstView() {
   let obj = entrypoint(12154);
   dependencyMap = noop.useRef(new Set());
   set = new Set();
-  const focusEffect = entrypoint(1502).useFocusEffect(
+  const focusEffect = entrypoint(1503).useFocusEffect(
     noop.useCallback(() => {
       const current = ref.current;
       current.clear();

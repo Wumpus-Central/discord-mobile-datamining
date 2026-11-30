@@ -12,7 +12,7 @@ let useChatBottomManagerUIStore = fn(9091);
 ({ useChatInputContainerHeight: closure_4, useSmallSuggestionBarHeight: hasOwnProperty } = useChatBottomManagerUIStore);
 let useChatBottomManagerUIStore = useChatBottomManagerUIStore_mod;
 const jsx = fn(21).jsx;
-const createStyles = fn(5043);
+const createStyles = fn(5044);
 let obj2 = {
   container: {
     borderRadius: nativeDefault.radii.round,
@@ -22,7 +22,7 @@ let obj2 = {
   containerIOS: { bottom: "100%", pointerEvents: "box-none" },
 };
 let closure_10 = createStyles.createStyles(obj2);
-const PlatformUtils = fn(1379);
+const PlatformUtils = fn(1380);
 let closure_11 = PlatformUtils.isIOS()
   ? (View) => {
       const obj = { marginBottom: null };

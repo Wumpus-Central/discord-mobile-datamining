@@ -1,6 +1,6 @@
 // discord_app/modules/intelligence_layer/search/native/components/SmartSearchExpandButton.tsx
 import nativeDefault from "../../../../../../discord_common/js/packages/tokens/native.tsx";
-import _modDef4469 from "../../SmartSearch.messages.js";
+import _modDef4470 from "../../SmartSearch.messages.js";
 import HapticUtils from "../../../../haptics/HapticUtils.native.tsx";
 import noop from "../../../../../../_runtime/metro/00019__.js";
 
@@ -10,7 +10,7 @@ get_ActivityIndicator = fn(17);
 const jsxProd = fn(21);
 ({ jsx: metroImportDefault, jsxs: closure_8 } = jsxProd);
 const rect = { top: nativeDefault.space.PX_8, bottom: nativeDefault.space.PX_8 };
-const createStyles = fn(5043);
+const createStyles = fn(5044);
 let closure_10 = createStyles.createStyles((backgroundColor) => {
   const obj = {
     block: { position: "absolute", left: 0, right: 0, bottom: 0, alignItems: "center" },
@@ -61,7 +61,7 @@ export default noop.memo(function SmartSearchExpandButton(arg0) {
     onPress();
   }, items);
   const intl = onPress(1112).intl;
-  const tmp10 = _modDef4469;
+  const tmp10 = _modDef4470;
   if (isCollapsed) {
     let FKLBbW = tmp10.NuTbB9;
     let tmp11 = importDefault;

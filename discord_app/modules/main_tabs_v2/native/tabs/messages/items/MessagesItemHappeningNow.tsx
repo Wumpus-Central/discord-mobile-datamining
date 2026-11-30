@@ -22,7 +22,7 @@ const items = [, , , , , ,];
   USER: arr[6],
 } = HappeningNowItem);
 const set = new Set(items);
-const createStyles = fn(5043);
+const createStyles = fn(5044);
 let closure_7 = createStyles.createStyles((height) => {
   const obj = { container: { height, paddingStart: nativeDefault.space.PX_8, overflow: "hidden" } };
   return obj;

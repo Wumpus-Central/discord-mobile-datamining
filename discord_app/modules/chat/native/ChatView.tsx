@@ -21,11 +21,11 @@ import ChannelStore from "../../../stores/ChannelStore.tsx";
 import MessageStore from "../../../stores/MessageStore.tsx";
 
 require = fn;
-const createChannelRecord = fn(4896).createChannelRecord;
+const createChannelRecord = fn(4897).createChannelRecord;
 const ChannelTypes = fn(1071).ChannelTypes;
 const jsxProd = fn(21);
 ({ jsx: closure_9, jsxs: closure_10, Fragment: closure_11 } = jsxProd);
-const createStyles = fn(5043);
+const createStyles = fn(5044);
 let obj = {
   empty: {
     flex: 1,
@@ -114,7 +114,7 @@ export default noop.memo(function ChatView(alwaysRespectKeyboard) {
   closure_11 = chatInputRef.useRef(channelId);
   chatInputRef.useRef(null);
   ref = chatInputRef.useRef(null);
-  channelId(5622)(() => new channelId(isActive[15])());
+  channelId(5623)(() => new channelId(isActive[15])());
   const tmp10 = channelId(11803)(channelId);
   isResourceChannel = tmp10;
   let obj3 = flag(11784);
@@ -292,7 +292,7 @@ export default noop.memo(function ChatView(alwaysRespectKeyboard) {
       obj5.title = intl.string(tmp3(1112).t.ai6Lbr);
       const intl2 = tmp3(1112).intl;
       obj5.body = intl2.string(tmp3(1112).t["LTr+x9"]);
-      let setInterstitialResult2 = setInterstitial(tmp3(1186).EmptyState, obj5);
+      let setInterstitialResult2 = setInterstitial(tmp3(1187).EmptyState, obj5);
       tmp = tmp9(9);
       setInterstitial = tmp.setInterstitial;
       setInterstitial("EmptyState");

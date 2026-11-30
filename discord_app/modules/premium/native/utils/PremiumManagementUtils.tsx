@@ -65,7 +65,7 @@ export function getExternalManagementMessage(subscription, arg1) {
             str = "Meta Quest";
           }
           str2 = str;
-          tmp13Result = tmp13(1626);
+          tmp13Result = tmp13(1627);
         }
         if (null === tmp12.IN_EXTERNAL_MOBILE_PAYMENT_GATEWAY) {
           if (null != subscription) {
@@ -80,7 +80,7 @@ export function getExternalManagementMessage(subscription, arg1) {
           if (null != tmp) {
             if (tmp.shouldAllowExternalManagement) {
               if ("iOS" !== str2) {
-                tmp13(1626);
+                tmp13(1627);
               }
               let status;
               if (subscription != null) {

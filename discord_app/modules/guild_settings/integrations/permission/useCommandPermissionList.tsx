@@ -33,8 +33,8 @@ export default function useCommandPermissionList(arg0, arg1, arg2) {
   const items1 = [arg0, arg1, stateFromStores];
   const items2 = [arg2];
   const sortedOverwrites = first.useMemo(() => {
-    closure_0 = closure_0(8184).allChannelsSentinel(closure_0);
-    let obj = closure_0(8184);
+    closure_0 = closure_0(8185).allChannelsSentinel(closure_0);
+    let obj = closure_0(8185);
     dependencyMap = stateFromStores.toReversed().reduce((acc, id, index) => {
       acc[id.id] = index;
       return acc;
@@ -128,12 +128,12 @@ export default function useCommandPermissionList(arg0, arg1, arg2) {
     });
     const mapped = found.map((id) => id.id);
     if (0 !== mapped.length) {
-      const membersById = dependencyMap(6991).requestMembersById(mapped, mapped, false);
+      const membersById = dependencyMap(6992).requestMembersById(mapped, mapped, false);
       closure_5((arg0) => {
         items = [...mapped];
         return new Set(items);
       });
-      const obj = dependencyMap(6991);
+      const obj = dependencyMap(6992);
     }
   }, items4);
   return { sortedOverwrites, onRemove, onChange };

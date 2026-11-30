@@ -6,7 +6,7 @@ import GuildStore from "../../stores/GuildStore.tsx";
 const require = globalThis.__r;
 
 const require = fn;
-const hasPermission = fn(4950).hasPermission;
+const hasPermission = fn(4951).hasPermission;
 const constants = fn(16831).GuildRoleSubscriptionFormat;
 const Permissions = fn(1071).Permissions;
 const size = fn(2);

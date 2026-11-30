@@ -1,6 +1,6 @@
 // discord_app/modules/search/native/components/tabs/pages/placeholders/FormRowPlaceholder.tsx
 import nativeDefault from "../../../../../../../../discord_common/js/packages/tokens/native.tsx";
-import _modDef1654 from "../../../../../../../../_runtime/metro/01654__.js";
+import _modDef1655 from "../../../../../../../../_runtime/metro/01655__.js";
 import usePlaceholderStyles from "../../../../hooks/usePlaceholderStyles.tsx";
 import noop from "../../../../../../../../_runtime/metro/00019__.js";
 
@@ -8,7 +8,7 @@ require = fn;
 const View = fn(17).View;
 const jsxProd = fn(21);
 ({ jsx: closure_4, jsxs: hasOwnProperty } = jsxProd);
-const createStyles = fn(5043);
+const createStyles = fn(5044);
 let obj2 = {
   itemContainer: {
     flexDirection: "row",
@@ -66,5 +66,5 @@ export default function FormRowPlaceholderItem(style) {
   obj4.children = items2;
   items1[1] = hasOwnProperty(View, obj4);
   obj2.children = items1;
-  return hasOwnProperty(_modDef1654.View, obj2);
+  return hasOwnProperty(_modDef1655.View, obj2);
 }

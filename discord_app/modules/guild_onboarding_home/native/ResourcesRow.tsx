@@ -1,6 +1,6 @@
 // discord_app/modules/guild_onboarding_home/native/ResourcesRow.tsx
 import nativeDefault from "../../../../discord_common/js/packages/tokens/native.tsx";
-import asyncRequireImpl from "../../../../_runtime/02120_asyncRequireImpl.js";
+import asyncRequireImpl from "../../../../_runtime/02121_asyncRequireImpl.js";
 import ActionSheetActionCreatorsDefault from "../../action_sheet/native/ActionSheetActionCreators.tsx";
 import GuildOnboardingHomeActionCreators from "../GuildOnboardingHomeActionCreators.tsx";
 import useResourceChannelsDefault from "../useResourceChannels.tsx";
@@ -11,7 +11,7 @@ const ScrollView = fn(17).ScrollView;
 let closure_4 = fn(18431).ONBOARDING_HOME_RESOURCES_SHEET_KEY;
 const jsxProd = fn(21);
 ({ jsx: hasOwnProperty, jsxs: closure_6 } = jsxProd);
-const createStyles = fn(5043);
+const createStyles = fn(5044);
 let obj2 = {
   container: { display: "flex", flexDirection: "row", paddingBottom: 8, marginBottom: 16 },
   channelItem: {
@@ -46,13 +46,13 @@ export default function ResourcesRow(guildId) {
             channelId.channelId,
           );
         },
-        children: closure_1_5(guildId(5634).Text, {
+        children: closure_1_5(guildId(5635).Text, {
           variant: "body-md/medium",
           color: "text-default",
           children: children.title,
         }),
       };
-      return closure_1_5(guildId(6152).PressableOpacity, obj, children.channelId);
+      return closure_1_5(guildId(6153).PressableOpacity, obj, children.channelId);
     }),
   ];
   let tmp6 = null;
@@ -68,8 +68,8 @@ export default function ResourcesRow(guildId) {
     const intl = guildId(1112).intl;
     const obj4 = { count: arr.length - 2 };
     obj3.children = intl.format(guildId(1112).t.F6iMs4, obj4);
-    obj2.children = closure_5(guildId(5634).Text, obj3);
-    tmp6 = closure_5(guildId(6152).PressableOpacity, obj2);
+    obj2.children = closure_5(guildId(5635).Text, obj3);
+    tmp6 = closure_5(guildId(6153).PressableOpacity, obj2);
   }
   items[1] = tmp6;
   obj.children = items;

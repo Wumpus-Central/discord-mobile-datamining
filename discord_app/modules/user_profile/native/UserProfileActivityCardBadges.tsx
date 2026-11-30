@@ -9,13 +9,13 @@ const result = size.fileFinishedImporting("modules/user_profile/native/UserProfi
 
 export default function UserProfileActivityCardBadges(activity) {
   activity = activity.activity;
-  if (activity.type === activity(6015).ActivityTypes.PLAYING) {
+  if (activity.type === activity(6016).ActivityTypes.PLAYING) {
     items = [tmp(14911).PartyBadge, tmp(14911).TimestampBadge];
     let items3 = items;
-  } else if (activity.type === tmp(6015).ActivityTypes.LISTENING) {
+  } else if (activity.type === tmp(6016).ActivityTypes.LISTENING) {
     const items1 = [tmp(14911).TimestampBadge];
     items3 = items1;
-  } else if (activity.type === tmp(6015).ActivityTypes.WATCHING) {
+  } else if (activity.type === tmp(6016).ActivityTypes.WATCHING) {
     const items2 = [tmp(14911).TimestampBadge, tmp(14911).EpisodeBadge];
     items3 = items2;
   } else {

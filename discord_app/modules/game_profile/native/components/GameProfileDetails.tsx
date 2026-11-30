@@ -33,12 +33,12 @@ const jsxProd = fn(21);
 ({ jsx: closure_8, jsxs: closure_9 } = jsxProd);
 let obj = {};
 obj[fn(8759).PlatformType.DESKTOP] = fn(13365).ScreenIcon;
-obj.mobile = fn(7324).MobilePhoneIcon;
+obj.mobile = fn(7325).MobilePhoneIcon;
 obj[fn(8759).PlatformType.XBOX] = fn(8784).XboxNeutralIcon;
 obj[fn(8759).PlatformType.PLAYSTATION] = fn(14234).PlaystationNeutralIcon;
 obj[fn(8759).PlatformType.NINTENDO] = fn(14236).NintendoSwitchNeutralIcon;
 obj[fn(8759).PlatformType.ROBLOX] = fn(8774).RobloxNeutralIcon;
-const createStyles = fn(5043);
+const createStyles = fn(5044);
 let obj3 = {
   container: { gap: nativeDefault.space.PX_8 },
   headerText: null,

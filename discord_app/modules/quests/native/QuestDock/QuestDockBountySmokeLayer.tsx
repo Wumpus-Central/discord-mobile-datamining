@@ -198,8 +198,8 @@ function QuestDockBountySmokeLayerAndroidAnimated(paused) {
     const obj6 = { uri: tmp4(16815) };
     obj5.source = obj6;
     obj5.style = StyleSheet.absoluteFillObject;
-    tmp30 = closure_7(tmp4(5730), obj5);
-    const tmp4Result2 = tmp4(5730);
+    tmp30 = closure_7(tmp4(5731), obj5);
+    const tmp4Result2 = tmp4(5731);
   }
   children[1] = tmp30;
   return closure_9(closure_8, { children });

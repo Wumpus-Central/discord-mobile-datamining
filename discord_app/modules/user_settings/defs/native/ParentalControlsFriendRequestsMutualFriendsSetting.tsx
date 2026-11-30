@@ -17,7 +17,7 @@ const toggle = SettingBuilders.createToggle({
   },
   parent: fn(9556).MobileUserSettings.FAMILY_CENTER_PARENTAL_CONTROLS_SETTINGS,
   useValue: function useFriendRequestsMutualFriendsSettingValue() {
-    const selectedTeenId = controlledSetting(8218).useSelectedTeenId();
+    const selectedTeenId = controlledSetting(8219).useSelectedTeenId();
     const ParentalControlledFriendSourceFlags = controlledSetting(16332).ParentalControlledFriendSourceFlags;
     controlledSetting = ParentalControlledFriendSourceFlags.useControlledSetting(selectedTeenId);
     items = [controlledSetting];

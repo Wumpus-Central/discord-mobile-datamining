@@ -1,7 +1,7 @@
 // discord_app/modules/in_app_notifications/native/InAppNotificationUtils.tsx
 import apply from "../../../../_runtime/00012_apply.js";
 import DurationsDefault from "../../../utils/Durations.tsx";
-import v1 from "../../../../_runtime/01269_v1.js";
+import v1 from "../../../../_runtime/01270_v1.js";
 import isForwardMessageDefault from "../../forwarding/isForwardMessage.tsx";
 import AppAnalyticsUtilsDefault from "../../app_analytics/AppAnalyticsUtils.tsx";
 import noop from "../../../../_runtime/metro/00019__.js";

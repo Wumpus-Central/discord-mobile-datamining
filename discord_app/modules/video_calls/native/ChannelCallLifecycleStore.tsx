@@ -1,7 +1,7 @@
 // discord_app/modules/video_calls/native/ChannelCallLifecycleStore.tsx
 import initializeDefault from "../../../../discord_common/js/packages/flux/index.tsx";
 import DispatcherDefault from "../../../Dispatcher.tsx";
-import _modDef1344 from "../../../../_runtime/metro/01344__.js";
+import _modDef1345 from "../../../../_runtime/metro/01345__.js";
 import SelectedChannelStore from "../../../stores/SelectedChannelStore.tsx";
 
 const VoiceCallOverlayType = fn(10011).VoiceCallOverlayType;
@@ -13,23 +13,23 @@ let obj = {};
 let size = {
   x: "t",
   y: "Symbol",
-  width: "fill",
-  height: "",
+  width: "code",
+  height: "accessible",
   screenOrientation: fn(8911).OrientationType.PORTRAIT,
-  hasUserInteractedSinceOrientationChange: -820489984,
-  isInitialized: 99569921,
-  isVisible: -2061584335,
+  hasUserInteractedSinceOrientationChange: "<string:3951369912>",
+  isInitialized: "<string:1069463633>",
+  isVisible: "house_buildings",
 };
 obj[VoiceCallOverlayType.VOICE_CONTROLS_TOGGLE_BUTTON] = size;
 const size1 = {
   x: "t",
   y: "Symbol",
-  width: "fill",
-  height: "",
+  width: "code",
+  height: "accessible",
   screenOrientation: fn(8911).OrientationType.PORTRAIT,
-  hasUserInteractedSinceOrientationChange: -820489984,
-  isInitialized: 99569921,
-  isVisible: -2061584335,
+  hasUserInteractedSinceOrientationChange: "<string:3951369912>",
+  isInitialized: "<string:1069463633>",
+  isVisible: "house_buildings",
 };
 obj[VoiceCallOverlayType.CAMERA_PREVIEW_PICTURE_IN_PICTURE] = size1;
 let c10 = true;

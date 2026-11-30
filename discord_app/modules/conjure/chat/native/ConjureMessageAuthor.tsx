@@ -1,7 +1,7 @@
 // discord_app/modules/conjure/chat/native/ConjureMessageAuthor.tsx
 import nativeDefault from "../../../../../discord_common/js/packages/tokens/native.tsx";
 import util from "../../../../intl/index.native.tsx";
-import _modDef4245 from "../../intl/ConjureUntranslated.messages.js";
+import _modDef4246 from "../../intl/ConjureUntranslated.messages.js";
 import Text_Text from "../../../../design/components/Text/native/Text.tsx";
 import FastImageDefault from "../../../../components_native/common/FastImage.tsx";
 import Pressables from "../../../../design/void/Pressables/native/Pressables.tsx";
@@ -63,7 +63,7 @@ class ConjureMessageHeader {
 const View = fn(17).View;
 const jsxProd = fn(21);
 ({ jsx: hasOwnProperty, jsxs: closure_6 } = jsxProd);
-const createStyles = fn(5043);
+const createStyles = fn(5044);
 let obj2 = {
   header: { flexDirection: "row", alignItems: "baseline", gap: nativeDefault.space.PX_8 },
   name: { flexShrink: 1 },
@@ -86,7 +86,7 @@ export function ConjureUserHeader(arg0) {
   ({ userId, at } = arg0);
   messageAuthorUser = messageAuthorUser(11563).useMessageAuthorUser(userId);
   let obj = messageAuthorUser(11563);
-  const name = messageAuthorUser(5099).useName(messageAuthorUser);
+  const name = messageAuthorUser(5100).useName(messageAuthorUser);
   [][0] = messageAuthorUser;
   let tmp4 = null;
   if (null != messageAuthorUser) {
@@ -101,14 +101,14 @@ export function ConjureUserHeader(arg0) {
 export function ConjureHeader(arg0) {
   const obj = { name: null, color: "text-brand", at: null };
   const intl = util.intl;
-  obj.name = intl.string(_modDef4245.uk6jhJ);
+  obj.name = intl.string(_modDef4246.uk6jhJ);
   obj.at = arg0.at;
   return hasOwnProperty(ConjureMessageHeader, obj);
 }
 export function ConjureUserAvatar(size) {
   let NORMAL = size.size;
   if (NORMAL === undefined) {
-    NORMAL = messageAuthorUser(1186).AvatarSizes.NORMAL;
+    NORMAL = messageAuthorUser(1187).AvatarSizes.NORMAL;
   }
   messageAuthorUser = undefined;
   messageAuthorUser = messageAuthorUser(11563).useMessageAuthorUser(size.userId);
@@ -130,8 +130,8 @@ export function ConjureUserAvatar(size) {
     const intl = tmp3(1112).intl;
     obj2.accessibilityLabel = intl.string(tmp3(1112).t.iXAna6);
     const obj3 = { size: NORMAL, user: messageAuthorUser, guildId: "t" };
-    obj2.children = closure_5(tmp3(1186).Avatar, obj3);
-    tmp7 = closure_5(tmp3(6152).PressableOpacity, obj2);
+    obj2.children = closure_5(tmp3(1187).Avatar, obj3);
+    tmp7 = closure_5(tmp3(6153).PressableOpacity, obj2);
   }
   return tmp7;
 }

@@ -9,7 +9,7 @@ let closure_4 = fn(11121).isCollectiblesWishlistItemRecord;
 let closure_5 = fn(11122).isPremiumWishlistItemRecord;
 const isSKUWishlistItemRecord = fn(11123).isSKUWishlistItemRecord;
 const SKUProductLines = fn(1071).SKUProductLines;
-const PremiumSubscriptionSKUs = fn(1389).PremiumSubscriptionSKUs;
+const PremiumSubscriptionSKUs = fn(1390).PremiumSubscriptionSKUs;
 const size = fn(2);
 const result = size.fileFinishedImporting("modules/wishlists/WishlistUtils.tsx");
 

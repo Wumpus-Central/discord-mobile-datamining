@@ -13,7 +13,7 @@ const View = fn(17).View;
 const HelpdeskArticles = fn(1071).HelpdeskArticles;
 const jsxProd = fn(21);
 ({ jsx: metroImportDefault, jsxs: closure_8 } = jsxProd);
-const createStyles = fn(5043);
+const createStyles = fn(5044);
 let obj2 = {
   wrapper: {
     alignSelf: "center",
@@ -210,7 +210,7 @@ export default function GuildBoostingMarketingFaq() {
         str = "interactive-text-active";
       }
       items1 = [
-        closure_1_7(closure_0(5634).Text, {
+        closure_1_7(closure_0(5635).Text, {
           color: str,
           style: closure_0.question,
           variant: "body-md/normal",
@@ -225,9 +225,9 @@ export default function GuildBoostingMarketingFaq() {
       }
       items2[1] = questionIconExpanded;
       obj4.style = items2;
-      items1[1] = closure_1_7(closure_0(1186).Icon, obj4);
+      items1[1] = closure_1_7(closure_0(1187).Icon, obj4);
       obj2.children = items1;
-      const items3 = [closure_1_8(closure_0(6152).PressableOpacity, obj2)];
+      const items3 = [closure_1_8(closure_0(6153).PressableOpacity, obj2)];
       if (tmp) {
         const obj5 = {
           style: tmp4.answer,
@@ -235,7 +235,7 @@ export default function GuildBoostingMarketingFaq() {
           variant: "body-sm/normal",
           children: getQuestion.getAnswer(),
         };
-        tmp = closure_1_7(tmp5(5634).Text, obj5);
+        tmp = closure_1_7(tmp5(5635).Text, obj5);
       }
       items3[1] = tmp;
       obj.children = items3;

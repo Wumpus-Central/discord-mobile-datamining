@@ -35,7 +35,7 @@ const Constants = fn(1071);
 ({ ChannelTypes: closure_8, Fonts } = Constants);
 const jsxProd = fn(21);
 ({ jsx: closure_9, jsxs: closure_10 } = jsxProd);
-const createStyles = fn(5043);
+const createStyles = fn(5044);
 let obj2 = {
   row: {
     height: fn(10792).AUTOCOMPLETE_ROW_HEIGHT,
@@ -134,15 +134,15 @@ export default {
       nick = stateFromStores;
     }
     if (nick == null) {
-      nick = guildId(5099).getName(user);
-      const obj3 = guildId(5099);
+      nick = guildId(5100).getName(user);
+      const obj3 = guildId(5100);
     }
     obj2.label = closure_9(AutocompleteLabel, { text: nick });
     const obj = user(504);
-    obj2.leading = closure_9(user(1186).Avatar, {
+    obj2.leading = closure_9(user(1187).Avatar, {
       status,
       user,
-      size: user(1186).AvatarSizes.SMALL,
+      size: user(1187).AvatarSizes.SMALL,
       guildId,
       autoStatusCutout: true,
     });
@@ -150,8 +150,8 @@ export default {
     const items1 = [,];
     ({ trailing: arr2[0], username: arr2[1] } = tmp);
     obj5.usernameStyle = items1;
-    obj2.trailing = closure_9(guildId(8632), obj5);
-    return closure_9(user(8088).FormRow, obj2);
+    obj2.trailing = closure_9(guildId(8633), obj5);
+    return closure_9(user(8089).FormRow, obj2);
   },
   Global(arg0) {
     ({ text, badge } = arg0);

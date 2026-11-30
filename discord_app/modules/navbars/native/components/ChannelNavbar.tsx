@@ -116,7 +116,7 @@ function DMChannelName(style) {
   const intl = userId(1112).intl;
   obj2.accessibilityLabel = intl.formatToPlainString(userId(1112).t.fYqXVY, { channelName: stateFromStores });
   obj2.children = stateFromStores;
-  return closure_16(userId(1186).LegacyText, obj2);
+  return closure_16(userId(1187).LegacyText, obj2);
 }
 function ConnectedStatus(style) {
   const userId = style.userId;
@@ -132,25 +132,25 @@ function ConnectedStatus(style) {
   });
   ({ status, isMobileOnline, isVROnline, streaming } = stateFromStoresObject);
   let obj = userId(504);
-  return closure_16(userId(1186).Status, {
+  return closure_16(userId(1187).Status, {
     isMobileOnline,
     isVROnline,
     status,
     streaming,
-    size: userId(1186).StatusSizes.SMALL,
+    size: userId(1187).StatusSizes.SMALL,
     style: style.style,
   });
 }
 const View = fn(17).View;
-const THREAD_CHANNEL_TYPES = fn(4896).THREAD_CHANNEL_TYPES;
+const THREAD_CHANNEL_TYPES = fn(4897).THREAD_CHANNEL_TYPES;
 const Constants = fn(1071);
 ({ ChannelTypes: closure_12, Fonts } = Constants);
-const StaticChannelRoute = fn(4899).StaticChannelRoute;
-const DismissibleContentConstants = fn(4889);
+const StaticChannelRoute = fn(4900).StaticChannelRoute;
+const DismissibleContentConstants = fn(4890);
 ({ ContentDismissActionType: closure_14, DismissibleContentGroupName: closure_15 } = DismissibleContentConstants);
 const jsxProd = fn(21);
 ({ jsx: closure_16, jsxs: closure_17 } = jsxProd);
-const createStyles = fn(5043);
+const createStyles = fn(5044);
 let obj = {
   navbarTitleContainer: { height: "100%", flex: 1, flexDirection: "row", alignItems: "center" },
   navbarTitlePrimaryText: null,
@@ -523,7 +523,7 @@ export function ChannelButtons(buttons) {
       let tmp3Result = null;
       if (hasActivitiesPrivateChannelTooltip) {
         const obj2 = { contentTypes: null, groupName: null, children: null };
-        const items1 = [onPress(4876).DismissibleContent.ACTIVITY_GDM_CALL_TOOLTIP];
+        const items1 = [onPress(4877).DismissibleContent.ACTIVITY_GDM_CALL_TOOLTIP];
         obj2.contentTypes = items1;
         obj2.groupName = constants2.CHANNEL_HEADER_CALL_BUTTON_TOOLTIPS;
         obj2.children = function children(markAsDismissed) {

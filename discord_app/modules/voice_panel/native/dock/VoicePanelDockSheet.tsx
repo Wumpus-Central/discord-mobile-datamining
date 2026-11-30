@@ -1,5 +1,5 @@
 // discord_app/modules/voice_panel/native/dock/VoicePanelDockSheet.tsx
-import _mod1654 from "../../../../../_runtime/metro/01654__.js";
+import _mod1655 from "../../../../../_runtime/metro/01655__.js";
 import ColorUtils from "../../../../utils/ColorUtils.tsx";
 import VoicePanelStateContextDefault from "../VoicePanelStateContext.tsx";
 import VoicePanelSheetMorph from "VoicePanelSheetMorph.tsx";
@@ -7,7 +7,7 @@ import VoicePanelDockDefault from "VoicePanelDock.tsx";
 import useVoicePanelDockStatusDefault from "useVoicePanelDockStatus.tsx";
 import noop from "../../../../../_runtime/metro/00019__.js";
 
-const _modDef1654 = _mod1654;
+const _modDef1655 = _mod1655;
 
 require = fn;
 const StyleSheet = fn(17).StyleSheet;
@@ -74,8 +74,8 @@ let items2 = [
     code: "(function getDockSheetShape_VoicePanelDockSheetTsx2({connected:connected,dockJoinMorphOrigin:dockJoinMorphOrigin,sheetMorphProgress:sheetMorphProgress,sheetLeft=0,sheetWidth:sheetWidth,wrapperDimensions:wrapperDimensions}){let[DEFAULT_BORDER_RADIUS,interpolate,Extrapolation]=this.__closure;const{drawerWidth:drawerWidth,drawerHeight:drawerHeight}=wrapperDimensions;const startRadius=dockJoinMorphOrigin!=null&&dockJoinMorphOrigin.width>0?DEFAULT_BORDER_RADIUS*(drawerWidth/dockJoinMorphOrigin.width):0;const topRadius=connected?interpolate(sheetMorphProgress,[0,1],[DEFAULT_BORDER_RADIUS,startRadius],Extrapolation.CLAMP):DEFAULT_BORDER_RADIUS;const bottomRadius=connected?0:DEFAULT_BORDER_RADIUS;return{marginLeft:sheetLeft,width:(sheetWidth!==null&&sheetWidth!==void 0?sheetWidth:drawerWidth)-sheetLeft,height:drawerHeight,borderTopLeftRadius:topRadius,borderTopRightRadius:topRadius,borderBottomLeftRadius:bottomRadius,borderBottomRightRadius:bottomRadius};})",
   },
   VoicePanelConstants.DEFAULT_BORDER_RADIUS,
-  fn(1654).interpolate,
-  fn(1654).Extrapolation,
+  fn(1655).interpolate,
+  fn(1655).Extrapolation,
 ];
 let closure_130_0;
 let closure_130_1;
@@ -135,7 +135,7 @@ const items4 = [
   {
     code: "(function getDockSheetSurfaceStyle_VoicePanelDockSheetTsx3(inputs,{pressedFill:pressedFill,restingFill:restingFill,fullscreenFill:fullscreenFill,prejoinFill:prejoinFill}){let[interpolateColor,JOIN_SETTLE_PROGRESS,DOCK_SETTLE_PROGRESS,getDockSheetShape,VoicePanelModes]=this.__closure;const{connected:connected,dockPressProgress:dockPressProgress,dockJoinMorphOrigin:dockJoinMorphOrigin,mode:mode,sheetMorphProgress:sheetMorphProgress}=inputs;const joining=dockJoinMorphOrigin!=null;const fill=connected?interpolateColor(sheetMorphProgress,[0,joining?JOIN_SETTLE_PROGRESS:DOCK_SETTLE_PROGRESS,1],[interpolateColor(dockPressProgress,[0,1],[restingFill,pressedFill]),pressedFill,joining?prejoinFill:fullscreenFill]):prejoinFill;return{...getDockSheetShape(inputs),backgroundColor:fill,pointerEvents:mode===VoicePanelModes.DISMISSED?'none':'auto'};})",
   },
-  fn(1654).interpolateColor,
+  fn(1655).interpolateColor,
   0.03,
   DOCK_SETTLE_PROGRESS,
   getDockSheetShape,
@@ -178,9 +178,9 @@ const items6 = [
   {
     code: "(function getDockSheetShadowOpacity_VoicePanelDockSheetTsx4(dockPressProgress,sheetMorphProgress){let[interpolate,DOCK_SETTLE_PROGRESS,Extrapolation]=this.__closure;return Math.max(dockPressProgress,interpolate(sheetMorphProgress,[0,DOCK_SETTLE_PROGRESS],[0,1],Extrapolation.CLAMP));})",
   },
-  fn(1654).interpolate,
+  fn(1655).interpolate,
   DOCK_SETTLE_PROGRESS,
-  fn(1654).Extrapolation,
+  fn(1655).Extrapolation,
 ];
 let closure_132_0;
 let closure_132_1;
@@ -279,11 +279,11 @@ let closure_10 = noop.memo(function SheetFullscreenContent(children) {
   VoicePanelDockSheetTsx5.__closure = items1;
   VoicePanelDockSheetTsx5.__workletHash = 14755707317578;
   VoicePanelDockSheetTsx5.__initData = tmp4;
-  const animatedStyle = _mod1654.useAnimatedStyle(VoicePanelDockSheetTsx5);
+  const animatedStyle = _mod1655.useAnimatedStyle(VoicePanelDockSheetTsx5);
   const obj2 = { style: null, children: children.children };
   const items2 = [StyleSheet.absoluteFill, animatedStyle];
   obj2.style = items2;
-  return timestampProducer(_modDef1654.View, obj2);
+  return timestampProducer(_modDef1655.View, obj2);
 });
 let size = fn(2);
 const result = size.fileFinishedImporting("modules/voice_panel/native/dock/VoicePanelDockSheet.tsx");

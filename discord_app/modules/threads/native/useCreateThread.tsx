@@ -10,8 +10,8 @@ import noop from "../../../../_runtime/metro/00019__.js";
 const require = globalThis.__r;
 
 require = fn;
-const DraftType = fn(8117).DraftType;
-const MessageSendLocation = fn(5048).MessageSendLocation;
+const DraftType = fn(8118).DraftType;
+const MessageSendLocation = fn(5049).MessageSendLocation;
 const size = fn(2);
 const result = size.fileFinishedImporting("modules/threads/native/useCreateThread.tsx");
 
@@ -58,7 +58,7 @@ export function useCreateForumPost(parentChannel) {
   const threadSettings = parentChannel.threadSettings;
   let analyticsLocations;
   ({ appliedTags, onThreadCreated } = parentChannel);
-  analyticsLocations = analyticsLocations(6379)().analyticsLocations;
+  analyticsLocations = analyticsLocations(6380)().analyticsLocations;
   _require = asyncGeneratorStep(async (arg0) => {
     const guildId = arg0;
     c2 = 0;
@@ -68,9 +68,9 @@ export function useCreateForumPost(parentChannel) {
       closure_129_0 = guildId;
       const obj7 = new analyticsLocations(10778)();
       closure_129_1 = obj7;
-      const maxFileSizeResult = guildId(8133).maxFileSize(guildId.getGuildId());
+      const maxFileSizeResult = guildId(8134).maxFileSize(guildId.getGuildId());
       closure_129_2 = maxFileSizeResult;
-      const effectiveUploadLimit = guildId(8148).getEffectiveUploadLimit(maxFileSizeResult);
+      const effectiveUploadLimit = guildId(8149).getEffectiveUploadLimit(maxFileSizeResult);
       obj7.on("progress", (currentSize) => {
         if (currentSize.currentSize > closure_1_3) {
           analyticsLocations.cancel();

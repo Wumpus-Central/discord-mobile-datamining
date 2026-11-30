@@ -344,20 +344,20 @@ function getExactKeyboardEventMatchFromAny(key) {
   }
   return tmp4;
 }
-const KeyboardConstants = fn(8278);
+const KeyboardConstants = fn(8279);
 ({ LinuxKeyToCode, MacosKeyToCode, WindowsKeyToCode } = KeyboardConstants);
 const logger = new LoggerDefault("KeyboardLayoutMapUtils");
-const PlatformUtils = fn(1379);
+const PlatformUtils = fn(1380);
 if (!PlatformUtils.isLinux()) {
   if (!obj2.isMac()) {
     if (!obj3.isWindows()) {
       WindowsKeyToCode = keyCodeDefault.codes;
     }
     MacosKeyToCode = WindowsKeyToCode;
-    obj3 = fn(1379);
+    obj3 = fn(1380);
   }
   LinuxKeyToCode = MacosKeyToCode;
-  obj2 = fn(1379);
+  obj2 = fn(1380);
 }
 function initializeKeyboardMapper() {
   if (null == closure_18) {

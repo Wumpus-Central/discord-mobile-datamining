@@ -11,7 +11,7 @@ const lineClamp = fn(10629).NOTIFICATION_PREVIEW_LINE_CLAMP;
 const Constants = fn(1071);
 ({ InAppNotificationTypes: closure_6, UserSettingsSections: metroImportDefault } = Constants);
 const jsx = fn(21).jsx;
-const createStyles = fn(5043);
+const createStyles = fn(5044);
 let obj = { iconContainer: null };
 let size = {
   width: 48,
@@ -52,7 +52,7 @@ export default noop.memo(function RestrictedHoursWarningNotification(notificatio
       </View>
     ),
     header: memo,
-    children: jsx(notification(5634).Text, {
+    children: jsx(notification(5635).Text, {
       variant: "heading-sm/medium",
       color: "text-subtle",
       lineClamp,
@@ -68,7 +68,7 @@ export default noop.memo(function RestrictedHoursWarningNotification(notificatio
       </View>
     ),
     header: memo,
-    children: jsx(notification(5634).Text, {
+    children: jsx(notification(5635).Text, {
       variant: "heading-sm/medium",
       color: "text-subtle",
       lineClamp,

@@ -18,13 +18,13 @@ function SearchHistoryRemoveIcon(searchContext) {
   const callback = noop.useCallback(() => {
     const result = SearchPlatformActionCreatorsDefault.removeSearchHistoryItem(searchContext, searchHistoryItem);
   }, items);
-  return closure_10(searchContext(6152).PressableHighlight, {
+  return closure_10(searchContext(6153).PressableHighlight, {
     onPress: callback,
     accessibilityRole: "button",
     unstable_pressDelay: 130,
     style: { marginLeft: 16 },
     hitSlop: { bottom: 16, left: 16, right: 16, top: 16 },
-    children: closure_10(searchContext(7247).XSmallIcon, { size: "sm", color: "interactive-text-default" }),
+    children: closure_10(searchContext(7248).XSmallIcon, { size: "sm", color: "interactive-text-default" }),
   });
 }
 function SearchHistoryTextRow(searchContext) {
@@ -63,7 +63,7 @@ function SearchHistoryTextRow(searchContext) {
   const obj3 = { label: null, onPress: null, trailing: null, iconContainerStyle: null, icon: null };
   const items1 = [
     mapped,
-    closure_10(searchContext(5634).Text, {
+    closure_10(searchContext(5635).Text, {
       lineClamp: 1,
       variant: "body-md/semibold",
       color: "mobile-text-heading-primary",
@@ -86,7 +86,7 @@ function SearchHistoryTextRow(searchContext) {
   };
   obj3.icon = closure_10(View, {
     style: tmp.iconContainer,
-    children: closure_10(searchContext(7407).MagnifyingGlassIcon, { size: "sm", color: "interactive-text-default" }),
+    children: closure_10(searchContext(7408).MagnifyingGlassIcon, { size: "sm", color: "interactive-text-default" }),
   });
   return closure_10(searchContext(18974).SearchListRow, obj3);
 }
@@ -369,7 +369,7 @@ const View = fn(17).View;
 const SearchHistoryItemTypes = fn(9020).SearchHistoryItemTypes;
 const jsxProd = fn(21);
 ({ jsx: closure_10, jsxs: closure_11 } = jsxProd);
-const createStyles = fn(5043);
+const createStyles = fn(5044);
 let obj = { iconContainer: null, text: null, textContainer: null, textIconContainer: null, tag: null };
 let size = {
   height: 48,

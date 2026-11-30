@@ -10,7 +10,7 @@ const dismissUpsellCTA = fn(13681).dismissUpsellCTA;
 const Constants = fn(1071);
 ({ AnalyticEvents: closure_4, AnalyticsSections: hasOwnProperty } = Constants);
 const jsx = fn(21).jsx;
-const createStyles = fn(5043);
+const createStyles = fn(5044);
 let obj = {
   container: {
     padding: 12,
@@ -54,7 +54,7 @@ export default noop.memo(function ContactSyncUpsellCTA(location) {
       };
       items = [obj3];
       obj2.options = items;
-      const result = location(7543).showSimpleActionSheet(obj2);
+      const result = location(7544).showSimpleActionSheet(obj2);
     },
     style: null,
     iconSource: _modDef15269,
@@ -67,7 +67,7 @@ export default noop.memo(function ContactSyncUpsellCTA(location) {
   obj.title = intl.string(location(1112).t.T6Rfd9);
   const intl2 = location(1112).intl;
   obj.subtitle = intl2.string(location(1112).t.c6KIpg);
-  return jsx(location(8088).FormCTA, {
+  return jsx(location(8089).FormCTA, {
     onPress: function handleOpen() {
       const obj2 = { type: constants2.CONTACT_SYNC_MODAL, location: null };
       let str = location;
@@ -92,7 +92,7 @@ export default noop.memo(function ContactSyncUpsellCTA(location) {
       };
       items = [obj3];
       obj2.options = items;
-      const result = location(7543).showSimpleActionSheet(obj2);
+      const result = location(7544).showSimpleActionSheet(obj2);
     },
     style: null,
     iconSource: _modDef15269,

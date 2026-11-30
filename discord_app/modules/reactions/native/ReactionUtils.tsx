@@ -1,5 +1,5 @@
 // discord_app/modules/reactions/native/ReactionUtils.tsx
-import asyncRequireImpl from "../../../../_runtime/02120_asyncRequireImpl.js";
+import asyncRequireImpl from "../../../../_runtime/02121_asyncRequireImpl.js";
 import ReactionUtils from "../ReactionUtils.tsx";
 import ActionSheetActionCreatorsDefault from "../../action_sheet/native/ActionSheetActionCreators.tsx";
 import HapticUtils from "../../haptics/HapticUtils.native.tsx";
@@ -19,14 +19,14 @@ const require = globalThis.__r;
 require = fn;
 const Constants = fn(1071);
 ({ AnalyticEvents: metroImportDefault, AnalyticsPages: closure_8, AnalyticsSections: closure_9 } = Constants);
-const EmojiIntention = fn(1390).EmojiIntention;
+const EmojiIntention = fn(1391).EmojiIntention;
 const jsx = fn(21).jsx;
 let obj = {};
-obj[fn(5625).ReactionTypes.NORMAL] = _modDef14068;
-obj[fn(5625).ReactionTypes.BURST] = _modDef14069;
+obj[fn(5626).ReactionTypes.NORMAL] = _modDef14068;
+obj[fn(5626).ReactionTypes.BURST] = _modDef14069;
 let obj2 = {};
-obj2[fn(5625).ReactionTypes.NORMAL] = fn(9705).ReactionIcon;
-obj2[fn(5625).ReactionTypes.BURST] = fn(9560).SuperReactionIcon;
+obj2[fn(5626).ReactionTypes.NORMAL] = fn(9705).ReactionIcon;
+obj2[fn(5626).ReactionTypes.BURST] = fn(9560).SuperReactionIcon;
 const size = fn(2);
 let result = size.fileFinishedImporting("modules/reactions/native/ReactionUtils.tsx");
 

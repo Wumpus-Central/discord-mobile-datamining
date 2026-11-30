@@ -1,8 +1,8 @@
 // discord_app/modules/voice_panel/native/hooks/useTapGestures.tsx
-import _mod1707 from "../../../../../_runtime/metro/01707__.js";
+import _mod1708 from "../../../../../_runtime/metro/01708__.js";
 import timing_timing from "../../../../design/animation/reanimated/timing/timing.tsx";
 import HapticUtils from "../../../haptics/HapticUtils.native.tsx";
-import LegacyBaseButton from "../../../../../_runtime/05303_LegacyBaseButton.js";
+import LegacyBaseButton from "../../../../../_runtime/05304_LegacyBaseButton.js";
 import spring_spring from "../../../../design/animation/reanimated/spring/spring.tsx";
 import noop from "../../../../../_runtime/metro/00019__.js";
 
@@ -92,7 +92,7 @@ export default function useTapGestures(onSingleTap) {
     useTapGesturesTsx1.__workletHash = 2872964709820;
     useTapGesturesTsx1.__initData = tmp5;
     const numberOfTapsResult = Gesture2.Tap().enabled(tmp4).maxDistance(30).numberOfTaps(2);
-    const items2 = [closure_5, _mod1707.scheduleOnRN, handleEvent];
+    const items2 = [closure_5, _mod1708.scheduleOnRN, handleEvent];
     c0 = undefined;
     c1 = undefined;
     [tmp7, tmp8, tmp9] = items2;
@@ -121,7 +121,7 @@ export default function useTapGestures(onSingleTap) {
     }
     const TapResult1 = Gesture3.Tap();
     const enabledResult1 = Gesture3.Tap().enabled(tmp11);
-    const items4 = [closure_6, _mod1707.scheduleOnRN, handleEvent];
+    const items4 = [closure_6, _mod1708.scheduleOnRN, handleEvent];
     c0 = undefined;
     c1 = undefined;
     [tmp12, tmp13, tmp14] = items4;
@@ -167,7 +167,7 @@ export default function useTapGestures(onSingleTap) {
     const onBeginResult = Gesture4.LongPress().enabled(tmp3).minDuration(500).onBegin(useTapGesturesTsx4);
     const items10 = [
       closure_9,
-      _mod1707.scheduleOnRN,
+      _mod1708.scheduleOnRN,
       HapticUtils.triggerHapticFeedback,
       HapticUtils.HapticFeedbackTypes,
       handleEvent,

@@ -192,7 +192,7 @@ let closure_23 = async function _optimisticallySetAnswers(arg0) {
           let obj3 = { id, name: id };
           obj2.emoji = obj3;
           obj2.userId = userId;
-          obj2.reactionType = channelId(5625).ReactionTypes.VOTE;
+          obj2.reactionType = channelId(5626).ReactionTypes.VOTE;
           dispatchResult = obj.dispatch(obj2);
           continue;
         }
@@ -890,7 +890,7 @@ let closure_29 = async function _endPollEarly(arg0) {
   ({ channelId: closure_129_0, messageId: closure_129_1 } = closure_0);
   return "formatToPlainString";
 };
-const DraftType = fn(8117).DraftType;
+const DraftType = fn(8118).DraftType;
 const PollsInteractionStore = fn(11935);
 ({ getPollState: map1, updatePollState: closure_14 } = PollsInteractionStore);
 const Constants = fn(1071);

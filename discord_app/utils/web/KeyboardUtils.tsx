@@ -191,12 +191,12 @@ function toPrettyKey(str) {
   }
   return str;
 }
-const KeyboardConstants = fn(8278);
+const KeyboardConstants = fn(8279);
 ({ KeyboardDeviceTypes: hasOwnProperty, LinuxKeyToCode } = KeyboardConstants);
 const MacosKeyToCode = KeyboardConstants.MacosKeyToCode;
 const WindowsKeyToCode = KeyboardConstants.WindowsKeyToCode;
 const KeyboardEnvs = KeyboardConstants.KeyboardEnvs;
-let PlatformUtils = fn(1379);
+let PlatformUtils = fn(1380);
 let obj5 = LinuxKeyToCode;
 if (!PlatformUtils.isLinux()) {
   let tmp3 = MacosKeyToCode;
@@ -206,10 +206,10 @@ if (!PlatformUtils.isLinux()) {
       obj2 = {};
     }
     tmp3 = obj2;
-    obj4 = fn(1379);
+    obj4 = fn(1380);
   }
   obj5 = tmp3;
-  obj3 = fn(1379);
+  obj3 = fn(1380);
 }
 let apply = apply_mod;
 const invertResult = apply.invert(LinuxKeyToCode);
@@ -226,7 +226,7 @@ if (obj5 == null) {
   obj5 = {};
 }
 const invertResult2 = apply.invert(obj5);
-PlatformUtils = fn(1379);
+PlatformUtils = fn(1380);
 if (!PlatformUtils.isMac()) {
   invertResult2[223] = "`";
 }
@@ -559,12 +559,12 @@ export function toCombo(shortcut) {
       if (tmpResult.isMac()) {
         MACOS = KeyboardEnvs.MACOS;
       } else {
-        MACOS = tmp(1379).isWindows() ? KeyboardEnvs.WINDOWS : KeyboardEnvs.BROWSER;
-        const tmpResult2 = tmp(1379);
+        MACOS = tmp(1380).isWindows() ? KeyboardEnvs.WINDOWS : KeyboardEnvs.BROWSER;
+        const tmpResult2 = tmp(1380);
       }
-      tmpResult = tmp(1379);
+      tmpResult = tmp(1380);
     }
-    obj = KEYBOARD_KEY(1379);
+    obj = KEYBOARD_KEY(1380);
   }
 }
 export { toKeyNames };

@@ -1,5 +1,5 @@
 // discord_app/modules/favorites/native/buildFavoritesSectionButtons.tsx
-import _modDef3857 from "../intl/FavoritesGuild.messages.js";
+import _modDef3858 from "../intl/FavoritesGuild.messages.js";
 import asyncGeneratorStep from "../../../../_runtime/00005_asyncGeneratorStep.js";
 
 const require = fn;
@@ -116,7 +116,7 @@ export default function buildFavoritesSectionButtons(channelId) {
   } else if (tmp) {
     const obj2 = { label: null, IconComponent: null, isDestructive: true, onPress: null };
     const intl2 = channelId(1112).intl;
-    obj2.label = intl2.string(_modDef3857.TN4nAX);
+    obj2.label = intl2.string(_modDef3858.TN4nAX);
     obj2.IconComponent = channelId(9769).StarIcon;
     obj2.onPress = function onPress() {
       return (function removeChannelFromFavorites() {
@@ -133,7 +133,7 @@ export default function buildFavoritesSectionButtons(channelId) {
   } else if (!tmp2) {
     const obj = { label: null, IconComponent: null, onPress: null };
     const intl = channelId(1112).intl;
-    obj.label = intl.string(_modDef3857.G9fGlP);
+    obj.label = intl.string(_modDef3858.G9fGlP);
     obj.IconComponent = channelId(9767).StarOutlineIcon;
     obj.onPress = function onPress() {
       return (function addChannelToFavorites() {

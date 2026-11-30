@@ -6,7 +6,7 @@ import SessionHeartbeatScheduler from "../modules/analytics_sessions/SessionHear
 import AuthenticationStore from "AuthenticationStore.tsx";
 
 require = fn;
-const AnalyticsUtils = fn(1264);
+const AnalyticsUtils = fn(1265);
 const obj2 = {
   dispatcher: DispatcherDefault,
   actionHandler: {

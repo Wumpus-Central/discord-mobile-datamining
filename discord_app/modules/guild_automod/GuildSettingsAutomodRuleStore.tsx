@@ -1,12 +1,12 @@
 // discord_app/modules/guild_automod/GuildSettingsAutomodRuleStore.tsx
 import ReactBatchUpdates from "../../../discord_common/js/shared/utils/ReactBatchUpdates.native.tsx";
-import _mod4958 from "../../../_runtime/metro/04958__.js";
+import _mod4959 from "../../../_runtime/metro/04959__.js";
 import asyncGeneratorStep from "../../../_runtime/00005_asyncGeneratorStep.js";
 
 require = fn;
 const AbortCodes = fn(1071).AbortCodes;
 let closure_5 = Object.freeze({ editingRule: null, hasChanges: false, isLoading: false, errorMessage: null });
-const identity = fn(1258);
+const identity = fn(1259);
 let closure_6 = identity.createWithEqualityFn((arg0, arg1) => {
   closure_0 = arg0;
   closure_1 = arg1;
@@ -22,11 +22,11 @@ let closure_6 = identity.createWithEqualityFn((arg0, arg1) => {
         obj2 = {};
         const merged = Object.assign(cloneDeepResult);
         const actions = cloneDeepResult.actions;
-        obj2.actions = actions.filter(hasChanges(1255).isNotNullish);
+        obj2.actions = actions.filter(hasChanges(1256).isNotNullish);
       }
       const obj = closure_1(12);
-      hasChanges(1263).batchUpdates(() => hasChanges({ editingRule: obj2, hasChanges, errorMessage: null }));
-      const obj3 = hasChanges(1263);
+      hasChanges(1264).batchUpdates(() => hasChanges({ editingRule: obj2, hasChanges, errorMessage: null }));
+      const obj3 = hasChanges(1264);
     },
     createNewEditingRule(guildId, triggerType, arg2) {
       let obj = arg2;
@@ -37,7 +37,7 @@ let closure_6 = identity.createWithEqualityFn((arg0, arg1) => {
       }
       const merged1 = Object.assign(obj);
       const obj3 = obj2(19950);
-      obj2(1263).batchUpdates(() => obj2({ editingRule: obj2, hasChanges: false }));
+      obj2(1264).batchUpdates(() => obj2({ editingRule: obj2, hasChanges: false }));
       return obj2;
     },
     isLoading: false,
@@ -81,7 +81,7 @@ let closure_6 = identity.createWithEqualityFn((arg0, arg1) => {
             closure_133_0 = undefined;
             closure_133_1 = undefined;
             if (null == closure_0) {
-              closure_0(1263).batchUpdates(() => {
+              closure_0(1264).batchUpdates(() => {
                 const merged = Object.assign(closure_5);
                 return closure_1_0({});
               });
@@ -126,11 +126,11 @@ let closure_6 = identity.createWithEqualityFn((arg0, arg1) => {
               const result1 = closure_0(19950).validateRuleBeforeSaveOrThrow(closure_0);
               c8 = 2;
               const obj16 = closure_0(19950);
-              closure_0(1263).batchUpdates(() => {
+              closure_0(1264).batchUpdates(() => {
                 closure_1_0({ isLoading: true });
               });
               closure_133_0 = null;
-              const obj17 = closure_0(1263);
+              const obj17 = closure_0(1264);
               if (obj18.isBackendPersistedRule(closure_0)) {
                 if (!obj19.isDefaultRuleId(closure_0.id)) {
                   c9 = 4;
@@ -150,23 +150,23 @@ let closure_6 = identity.createWithEqualityFn((arg0, arg1) => {
         } else if (1 === tmp9) {
           c8 = 0;
           closure_133_2 = closure_7;
-          if (closure_133_2 instanceof closure_0(8231).InvalidKeywordError) {
-            closure_0(1263).batchUpdates(() => {
+          if (closure_133_2 instanceof closure_0(8232).InvalidKeywordError) {
+            closure_0(1264).batchUpdates(() => {
               const obj = { errorMessage: null, isLoading: false };
               const intl = closure_0(message[2]).intl;
               obj.errorMessage = intl.string(closure_0(message[2]).t["4Dxaus"]);
               closure_1_0(obj);
             });
             c10 = 3;
-            const obj7 = closure_0(1263);
+            const obj7 = closure_0(1264);
           } else {
-            const tmp41 = closure_133_2 instanceof closure_0(8231).InvalidRegexPatternError;
+            const tmp41 = closure_133_2 instanceof closure_0(8232).InvalidRegexPatternError;
             if (!tmp41) {
               obj6.batchUpdates(() => {
                 closure_0({ errorMessage: message.message, isLoading: false });
               });
             }
-            obj6 = closure_0(1263);
+            obj6 = closure_0(1264);
           }
           tmp46(() => {
             const obj = { errorMessage: null, isLoading: false };
@@ -177,9 +177,9 @@ let closure_6 = identity.createWithEqualityFn((arg0, arg1) => {
         } else if (2 === tmp9) {
           c8 = 0;
           closure_133_3 = closure_7;
-          const aPIError = new closure_0(5792).APIError(closure_133_3);
+          const aPIError = new closure_0(5793).APIError(closure_133_3);
           closure_133_1 = aPIError;
-          closure_0(1263).batchUpdates(() => {
+          closure_0(1264).batchUpdates(() => {
             if (code.code === constants.INVALID_FORM_BODY) {
               const errors = code.errors;
               let regex_patterns;
@@ -221,7 +221,7 @@ let closure_6 = identity.createWithEqualityFn((arg0, arg1) => {
             return obj;
           }
           closure_133_0 = value;
-          closure_0(1263).batchUpdates(() => {
+          closure_0(1264).batchUpdates(() => {
             const merged = Object.assign(closure_5);
             return closure_1_0({});
           });
@@ -273,7 +273,7 @@ export function useAutomodEditingRuleActions() {
       saveEditingRule: hasChanges.saveEditingRule,
       cancelEditingRule: hasChanges.cancelEditingRule,
     }),
-    _mod4958.shallow,
+    _mod4959.shallow,
   );
 }
 export function useAutomodEditingRuleState() {
@@ -288,7 +288,7 @@ export function useAutomodEditingRuleState() {
       setEditingRule: hasChanges.setEditingRule,
       createNewEditingRule: hasChanges.createNewEditingRule,
     }),
-    _mod4958.shallow,
+    _mod4959.shallow,
   );
   if (null != tmp) {
     obj.setEditingRule(tmp);

@@ -16,9 +16,9 @@ function CoachmarkImage() {
   return <View style={tmp.imageContainer}>{null}</View>;
 }
 const View = fn(17).View;
-const ContentDismissActionType = fn(4889).ContentDismissActionType;
+const ContentDismissActionType = fn(4890).ContentDismissActionType;
 const jsx = fn(21).jsx;
-const createStyles = fn(5043);
+const createStyles = fn(5044);
 let closure_7 = createStyles.createStyles({
   imageContainer: { alignItems: "center", justifyContent: "center" },
   image: { width: 160, height: 106 },

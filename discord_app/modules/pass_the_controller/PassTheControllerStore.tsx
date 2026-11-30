@@ -99,8 +99,8 @@ function stopGuest(streamKey) {
 let closure_7 = fn(15098).isPassTheControllerBlocked;
 const Constants = fn(1071);
 ({ ApplicationStreamDeleteReasons: closure_8, RTCConnectionStates: closure_9, VoiceFlags: closure_10 } = Constants);
-const StreamTypes = fn(6814).StreamTypes;
-const constants4 = fn(5855).VideoEncoderLatencyProfile;
+const StreamTypes = fn(6815).StreamTypes;
+const constants4 = fn(5856).VideoEncoderLatencyProfile;
 let c13 = null;
 let c14 = null;
 let c15 = null;
@@ -251,14 +251,14 @@ const passTheControllerStore = new PassTheControllerStore(DispatcherDefault, {
                 }
                 obj = { streamKey, inputHost: null };
                 const tmp56 = InputHostDefault;
-                let guildId = inputConnection1(6816).decodeStreamKey(streamKey).guildId;
+                let guildId = inputConnection1(6817).decodeStreamKey(streamKey).guildId;
                 if (guildId == null) {
                   guildId = null;
                 }
                 const tmp562 = new tmp56(tmp50, streamPid, guildId, handleControllerGrab, handleControllerDrop);
                 obj.inputHost = tmp562;
                 flag6 = true;
-                const obj8 = inputConnection1(6816);
+                const obj8 = inputConnection1(6817);
               }
               flag5 = flag6;
             }

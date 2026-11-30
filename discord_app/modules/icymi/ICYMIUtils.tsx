@@ -131,7 +131,7 @@ let closure_12 = async function _hydrateItems(arg0) {
     }
   }
 };
-const ThreadChannelRecord = fn(4896).ThreadChannelRecord;
+const ThreadChannelRecord = fn(4897).ThreadChannelRecord;
 const Constants = fn(1071);
 ({ ChannelTypes: closure_9, GuildNSFWContentLevel: closure_10 } = Constants);
 const ICYMICustomScore = {

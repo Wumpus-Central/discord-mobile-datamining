@@ -1,8 +1,8 @@
 // discord_app/modules/slayer_storefront/native/SocialLayerStorefrontNativeActionCreators.tsx
 import util from "../../../intl/index.native.tsx";
-import asyncRequireImpl from "../../../../_runtime/02120_asyncRequireImpl.js";
+import asyncRequireImpl from "../../../../_runtime/02121_asyncRequireImpl.js";
 import BillingPlatformUtils from "../../device/BillingPlatformUtils.tsx";
-import _modDef4145 from "../intl/SlayerStorefront.messages.js";
+import _modDef4146 from "../intl/SlayerStorefront.messages.js";
 import actions_AlertActionCreatorsDefault from "../../../actions/native/AlertActionCreators.tsx";
 import ModalActionCreatorsDefault from "../../../actions/ModalActionCreators.tsx";
 import SocialLayerStorefrontActionCreators from "../SocialLayerStorefrontActionCreators.tsx";
@@ -105,9 +105,9 @@ export const SOCIAL_LAYER_STOREFRONT_GIFT_PURCHASE_SUCCESS_MODAL_KEY =
 export function openSocialLayerStorefrontUnsupportedOnMobileAlert() {
   const obj2 = { title: null, body: null };
   const intl = util.intl;
-  obj2.title = intl.string(_modDef4145.XjhkM5);
+  obj2.title = intl.string(_modDef4146.XjhkM5);
   const intl2 = util.intl;
-  obj2.body = intl2.string(_modDef4145.NBFa62);
+  obj2.body = intl2.string(_modDef4146.NBFa62);
   actions_AlertActionCreatorsDefault.show(obj2);
 }
 export function toggleSocialLayerStorefrontWishlist() {

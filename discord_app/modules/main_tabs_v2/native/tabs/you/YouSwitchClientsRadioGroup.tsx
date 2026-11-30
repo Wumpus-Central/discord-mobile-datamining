@@ -58,7 +58,7 @@ export default function YouSwitchClientsRadioGroup() {
               icon: jsx(memo(11664).ClydeIcon, { color: memo(18189).DISCORD_VARIANTS[value].color }),
             };
             return jsx(
-              memo(7253).TableRadioRow,
+              memo(7254).TableRadioRow,
               {
                 value,
                 label: memo(18189).DISCORD_VARIANTS[value].label,
@@ -68,7 +68,7 @@ export default function YouSwitchClientsRadioGroup() {
             );
           }),
         };
-        tmp5 = jsx(memo(7251).TableRadioGroup, {
+        tmp5 = jsx(memo(7252).TableRadioGroup, {
           title: "Switch Clients",
           value: memo,
           onChange: tmp4,
@@ -80,7 +80,7 @@ export default function YouSwitchClientsRadioGroup() {
               icon: jsx(memo(11664).ClydeIcon, { color: memo(18189).DISCORD_VARIANTS[value].color }),
             };
             return jsx(
-              memo(7253).TableRadioRow,
+              memo(7254).TableRadioRow,
               {
                 value,
                 label: memo(18189).DISCORD_VARIANTS[value].label,

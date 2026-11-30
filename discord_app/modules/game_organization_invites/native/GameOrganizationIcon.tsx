@@ -9,7 +9,7 @@ require = fn;
 const View = fn(17).View;
 const jsx = fn(21).jsx;
 let obj = { guild: fn(12137).GuildFallbackAbstractUI, character: fn(12141).CharacterFallbackAbstractUI };
-const createStyles = fn(5043);
+const createStyles = fn(5044);
 let closure_8 = createStyles.createStyles((width, borderRadius) => {
   obj = { icon: null };
   const size = { width, height: width, borderRadius, overflow: "hidden" };

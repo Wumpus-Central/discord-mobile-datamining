@@ -1,5 +1,5 @@
 // discord_app/modules/guild_settings/native/showMembersManagementActionSheet.tsx
-import asyncRequireImpl from "../../../../_runtime/02120_asyncRequireImpl.js";
+import asyncRequireImpl from "../../../../_runtime/02121_asyncRequireImpl.js";
 import ActionSheetActionCreatorsDefault from "../../action_sheet/native/ActionSheetActionCreators.tsx";
 import UserStore from "../../../stores/UserStore.tsx";
 
@@ -22,8 +22,8 @@ export default function showMembersManagementActionSheet(guild) {
   };
   items = [obj];
   if (canPrune == null) {
-    canPrune = tmp(7622).canPruneGuildMembers(guild, UserStore.getCurrentUser());
-    const tmpResult = tmp(7622);
+    canPrune = tmp(7623).canPruneGuildMembers(guild, UserStore.getCurrentUser());
+    const tmpResult = tmp(7623);
   }
   if (canPrune) {
     const obj2 = { label: null, onPress: null, isDestructive: true };
@@ -36,12 +36,12 @@ export default function showMembersManagementActionSheet(guild) {
     };
     items.push(obj2);
   }
-  const result = guild(7543).showSimpleActionSheet({
+  const result = guild(7544).showSimpleActionSheet({
     key: "GuildSettingsMembersMore",
     options: items,
     hasIcons: false,
   });
-  const tmpResult2 = guild(7543);
+  const tmpResult2 = guild(7544);
 }
 export function getMembersManagementActions(guild) {
   guild = guild.guild;
@@ -58,8 +58,8 @@ export function getMembersManagementActions(guild) {
   };
   items = [obj];
   if (canPrune == null) {
-    canPrune = tmp(7622).canPruneGuildMembers(guild, UserStore.getCurrentUser());
-    const tmpResult = tmp(7622);
+    canPrune = tmp(7623).canPruneGuildMembers(guild, UserStore.getCurrentUser());
+    const tmpResult = tmp(7623);
   }
   if (canPrune) {
     const obj2 = { label: null, action: null, variant: "destructive" };

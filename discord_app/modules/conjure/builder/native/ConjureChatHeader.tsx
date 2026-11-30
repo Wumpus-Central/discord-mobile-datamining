@@ -11,7 +11,7 @@ get_ActivityIndicator = fn(17);
 const MIN_HEADER_HEIGHT = fn(9006).MIN_HEADER_HEIGHT;
 const jsxProd = fn(21);
 ({ jsx: closure_6, jsxs: metroImportDefault } = jsxProd);
-const createStyles = fn(5043);
+const createStyles = fn(5044);
 let closure_8 = createStyles.createStyles((paddingTop) => {
   const obj = {
     header: {

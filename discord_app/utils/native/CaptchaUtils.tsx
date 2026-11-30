@@ -120,10 +120,10 @@ export default {
     return new Promise((arg0, arg1) => {
       closure_0 = arg0;
       closure_1 = arg1;
-      const v4Result = self(1269).v4();
+      const v4Result = self(1270).v4();
       closure_2 = v4Result;
-      const HCAPTCHA = self(1338).CaptchaTypes.HCAPTCHA;
-      let obj = self(1269);
+      const HCAPTCHA = self(1339).CaptchaTypes.HCAPTCHA;
+      let obj = self(1270);
       AnalyticsUtilsDefault.track(constants.CAPTCHA_EVENT, {
         captcha_event_name: "initial-load",
         captcha_service: HCAPTCHA,
@@ -131,7 +131,7 @@ export default {
         captcha_flow_key: v4Result,
       });
       let obj3 = { captcha_event_name: "initial-load", captcha_service: HCAPTCHA, sitekey, captcha_flow_key: v4Result };
-      const obj5 = { name: self(5816).MetricEvents.CAPTCHA_EVENT, tags: null };
+      const obj5 = { name: self(5817).MetricEvents.CAPTCHA_EVENT, tags: null };
       items = ["event_name:" + "initial-load", "captcha_service:" + HCAPTCHA];
       obj5.tags = items;
       MonitoringAgentDefault.increment(obj5);
@@ -184,7 +184,7 @@ export function InlineHcaptcha(siteKey) {
   items = [LocaleStore];
   const stateFromStores = siteKey(504).useStateFromStores(items, () => locale.locale);
   let obj = siteKey(504);
-  const v4Result = siteKey(1269).v4();
+  const v4Result = siteKey(1270).v4();
   noop = v4Result;
   let items1 = [v4Result, siteKey];
   const effect = noop.useEffect(() => {
@@ -201,7 +201,7 @@ export function InlineHcaptcha(siteKey) {
     obj4.tags = items;
     MonitoringAgentDefault.increment(obj4);
   }, items1);
-  let obj2 = siteKey(1269);
+  let obj2 = siteKey(1270);
   let obj3 = {
     siteKey,
     onMessage(nativeEvent) {

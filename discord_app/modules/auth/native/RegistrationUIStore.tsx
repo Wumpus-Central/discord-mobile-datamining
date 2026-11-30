@@ -20,7 +20,7 @@ export function clearRegistrationErrorMessage() {
   let errors = {};
   const merged = Object.assign(errors.getState().errors);
   delete tmp2[tmp];
-  errors(1263).batchUpdates(() => {
+  errors(1264).batchUpdates(() => {
     errors = { errors };
     errors.setState(errors);
   });

@@ -2,8 +2,8 @@
 import initialize from "../../../../discord_common/js/packages/flux/index.tsx";
 import nativeDefault from "../../../../discord_common/js/packages/tokens/native.tsx";
 import util from "../../../intl/index.native.tsx";
-import _mod1151 from "../../../../_runtime/metro/01151__.js";
-import _modDef2169 from "../../../../_runtime/metro/02169__.js";
+import _mod1152 from "../../../../_runtime/metro/01152__.js";
+import _modDef2170 from "../../../../_runtime/metro/02170__.js";
 import TableRowGroup from "../../../design/components/TableRow/native/TableRowGroup.native.tsx";
 import TableRow from "../../../design/components/TableRow/native/TableRow.native.tsx";
 import _modDef17263 from "../messages/Test.messages.js";
@@ -101,15 +101,15 @@ function LocaleInfo() {
     2,
   );
   const first = tmp[0];
-  [tmp4, require] = noop.useState(_modDef2169.locale);
+  [tmp4, require] = noop.useState(_modDef2170.locale);
   const items1 = [first];
   const effect = noop.useEffect(() => {
     const timerId = setTimeout(() => {
-      closure_1_0(_modDef2169.locale());
+      closure_1_0(_modDef2170.locale());
     }, 0);
   }, items1);
-  const tmp3 = _slicedToArray(noop.useState(_modDef2169.locale), 2);
-  const obj2 = _modDef2169;
+  const tmp3 = _slicedToArray(noop.useState(_modDef2170.locale), 2);
+  const obj2 = _modDef2170;
   const items2 = [
     closure_10(TableRow.TableRow, {
       label: "Active System",
@@ -153,10 +153,10 @@ function LocaleInfo() {
 }
 get_ActivityIndicator = fn(17);
 ({ View: closure_6, ScrollView: metroImportDefault } = get_ActivityIndicator);
-const setAppLocale = fn(2190).setAppLocale;
+const setAppLocale = fn(2191).setAppLocale;
 const jsxProd = fn(21);
 ({ jsx: closure_10, jsxs: closure_11 } = jsxProd);
-const createStyles = fn(5043);
+const createStyles = fn(5044);
 let obj2 = { wrap: { backgroundColor: nativeDefault.colors.BACKGROUND_BASE_LOW }, container: { padding: 16 } };
 let closure_12 = createStyles.createStyles(obj2);
 const size = fn(2);
@@ -170,7 +170,7 @@ export default function IntlTestingSettingsPage() {
   );
   _require = _slicedToArray(noop.useState({}), 2)[1];
   const effect = noop.useEffect(() => {
-    const result = _mod1151.waitForAllDefaultIntlMessagesLoaded();
+    const result = _mod1152.waitForAllDefaultIntlMessagesLoaded();
     result.then(() => {
       closure_1_0({});
     });
@@ -207,7 +207,7 @@ export default function IntlTestingSettingsPage() {
     usernameHook(children) {
       const obj = {
         style: { backgroundColor: "green", borderRadius: 4, paddingHorizontal: 6, paddingVertical: 0 },
-        children: closure_1_10(closure_0(5634).Text, {
+        children: closure_1_10(closure_0(5635).Text, {
           variant: "body-sm/normal",
           color: "text-overlay-light",
           children,

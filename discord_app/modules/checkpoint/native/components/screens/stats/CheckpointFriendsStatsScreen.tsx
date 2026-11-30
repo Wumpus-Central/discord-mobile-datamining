@@ -16,7 +16,7 @@ const CheckpointTransitionConstants = fn(12640);
 const jsxProd = fn(21);
 ({ jsx: closure_11, jsxs: closure_12, Fragment: map1 } = jsxProd);
 const PX_32 = nativeDefault.space.PX_32;
-const createStyles = fn(5043);
+const createStyles = fn(5044);
 let obj2 = {
   container: { width: "100%", flexGrow: 1, justifyContent: "flex-end", paddingBottom: nativeDefault.space.PX_64 },
   animation: null,
@@ -50,7 +50,7 @@ obj2.wideScenePane = {
   justifyContent: "center",
   paddingRight: PX_32,
 };
-obj2.wideCopy = { width: "50%", paddingLeft: PX_32, paddingVertical: fn(6396).CHECKPOINT_NAV_HEIGHT };
+obj2.wideCopy = { width: "50%", paddingLeft: PX_32, paddingVertical: fn(6397).CHECKPOINT_NAV_HEIGHT };
 obj2.wideTransition = { position: "absolute", top: 0, left: PX_32, right: 0, bottom: 0, justifyContent: "center" };
 let closure_15 = createStyles.createStyles(obj2);
 let size = fn(2);

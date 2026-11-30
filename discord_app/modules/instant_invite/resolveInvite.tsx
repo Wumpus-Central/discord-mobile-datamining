@@ -8,9 +8,9 @@ import GuildStore from "../../stores/GuildStore.tsx";
 
 const require = globalThis.__r;
 
-const TrackedHTTPUtilsDefault = tmp4(6135);
+const TrackedHTTPUtilsDefault = tmp4(6136);
 require = fn;
-const InviteTypes = fn(5776).InviteTypes;
+const InviteTypes = fn(5777).InviteTypes;
 const Constants = fn(1071);
 ({
   Endpoints: closure_6,
@@ -74,7 +74,7 @@ export default function resolveInvite(inviteKey, _location, inviteInstanceId) {
       rejectWithError: false,
     };
     const obj6 = {
-      event: tmp(1264).NetworkActionNames.INVITE_RESOLVE,
+      event: tmp(1265).NetworkActionNames.INVITE_RESOLVE,
       properties(ok) {
         let body1 = null;
         if (ok.ok) {

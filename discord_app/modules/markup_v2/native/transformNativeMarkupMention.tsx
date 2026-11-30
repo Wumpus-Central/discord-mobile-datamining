@@ -26,12 +26,12 @@ export function transformNativeMention(value, allowGameMentions) {
     return MarkupRules.hydrateUserMention(obj5, allowGameMentions);
   } else if ("everyone" === type) {
     return MarkupRules.hydrateUserMention(
-      { fullMatch: "@everyone", id: "assign", everyoneOrHere: false },
+      { fullMatch: "@everyone", id: "assign", everyoneOrHere: "<string:3227599104>" },
       allowGameMentions,
     );
   } else if ("here" === type) {
     return MarkupRules.hydrateUserMention(
-      { fullMatch: "@here", id: "assign", everyoneOrHere: false },
+      { fullMatch: "@here", id: "assign", everyoneOrHere: "type" },
       allowGameMentions,
     );
   } else if ("role" === type) {

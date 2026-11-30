@@ -3,12 +3,12 @@ import nativeDefault from "../../../../discord_common/js/packages/tokens/native.
 import native from "../../../design/void/native.tsx";
 import useToken from "../../../design/tokens/native/useToken.tsx";
 import NativeViewDefault from "../../core/native/NativeView.tsx";
-import _modDef7101 from "../../../../_runtime/metro/07101__.js";
+import _modDef7102 from "../../../../_runtime/metro/07102__.js";
 import StageIcon from "../../../design/components/Icon/native/redesign/generated/StageIcon.tsx";
 import VoiceNormalIcon from "../../../design/components/Icon/native/redesign/generated/VoiceNormalIcon.tsx";
 import AppsIcon from "../../../design/components/Icon/native/redesign/generated/AppsIcon.tsx";
-import _modDef8107 from "../../../../_runtime/metro/08107__.js";
-import _modDef8607 from "../../../../_runtime/metro/08607__.js";
+import _modDef8108 from "../../../../_runtime/metro/08108__.js";
+import _modDef8608 from "../../../../_runtime/metro/08608__.js";
 import CalendarIcon from "../../../design/components/Icon/native/redesign/generated/CalendarIcon.tsx";
 import VideoIcon from "../../../design/components/Icon/native/redesign/generated/VideoIcon.tsx";
 import ScreenIcon from "../../../design/components/Icon/native/redesign/generated/ScreenIcon.tsx";
@@ -21,10 +21,10 @@ import noop from "../../../../_runtime/metro/00019__.js";
 require = fn;
 function getMediaIcon(activeEvent) {
   if (activeEvent.activeEvent) {
-    const obj2 = { icon: CalendarIcon.CalendarIcon, source: _modDef8607 };
+    const obj2 = { icon: CalendarIcon.CalendarIcon, source: _modDef8608 };
     let tmp6 = obj2;
   } else if (tmp4) {
-    const obj3 = { icon: StageIcon.StageIcon, source: _modDef8107 };
+    const obj3 = { icon: StageIcon.StageIcon, source: _modDef8108 };
     tmp6 = obj3;
   } else if (tmp3) {
     const obj4 = { icon: ScreenIcon.ScreenIcon, source: _modDef18133 };
@@ -38,14 +38,14 @@ function getMediaIcon(activeEvent) {
   } else {
     tmp6 = null;
     if (tmp5) {
-      const obj = { icon: AppsIcon.AppsIcon, source: _modDef7101 };
+      const obj = { icon: AppsIcon.AppsIcon, source: _modDef7102 };
       tmp6 = obj;
     }
   }
   return tmp6;
 }
 const jsx = fn(21).jsx;
-const createStyles = fn(5043);
+const createStyles = fn(5044);
 let obj = { activityWrapper: null, activityIconWrapper: null, activityIconWrapperActive: null, activityIcon: null };
 let size = {
   position: "absolute",

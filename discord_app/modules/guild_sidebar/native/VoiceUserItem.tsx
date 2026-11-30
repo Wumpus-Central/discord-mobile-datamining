@@ -15,8 +15,8 @@ const jsxProd = fn(21);
 ({ jsx: closure_6, jsxs: metroImportDefault } = jsxProd);
 let c8 = "body-sm/medium";
 let c9 = "redesign-channel-name-muted-text";
-const XSMALL_20 = fn(1186).AvatarSizes.XSMALL_20;
-const createStyles = fn(5043);
+const XSMALL_20 = fn(1187).AvatarSizes.XSMALL_20;
+const createStyles = fn(5044);
 let obj = {
   voiceState: { flex: 1, flexDirection: "row", alignItems: "center", paddingVertical: 5 },
   disabled: { opacity: 0.5 },

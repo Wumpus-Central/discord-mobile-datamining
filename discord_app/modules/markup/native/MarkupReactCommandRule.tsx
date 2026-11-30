@@ -134,10 +134,10 @@ function handleLongPressCommandMention(arg0, arg1) {
   });
   const tmpResult = require("showSimpleActionSheet");
 }
-const AppLauncherNativeConstants = fn(1500);
+const AppLauncherNativeConstants = fn(1501);
 ({ AppLauncherRouteName: hasOwnProperty, useAppLauncherNavigation: closure_6 } = AppLauncherNativeConstants);
-const SUB_COMMAND_KEY_SEPARATOR = fn(7073).SUB_COMMAND_KEY_SEPARATOR;
-const COMMAND_SENTINEL = fn(7074).COMMAND_SENTINEL;
+const SUB_COMMAND_KEY_SEPARATOR = fn(7074).SUB_COMMAND_KEY_SEPARATOR;
+const COMMAND_SENTINEL = fn(7075).COMMAND_SENTINEL;
 const jsxs = fn(21).jsxs;
 const size = fn(2);
 let result = size.fileFinishedImporting("modules/markup/native/MarkupReactCommandRule.tsx");
@@ -206,9 +206,9 @@ export default function MarkupReactCommandRule(node) {
     },
     children: null,
   };
-  items = ["/", node(7178).smartOutput(node, output, state)];
+  items = ["/", node(7179).smartOutput(node, output, state)];
   obj.children = items;
-  return jsxs(node(5634).Text, {
+  return jsxs(node(5635).Text, {
     style,
     variant: "body-md/semibold",
     onPress() {

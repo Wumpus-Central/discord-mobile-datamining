@@ -61,11 +61,11 @@ function RuleActionRow(onPress) {
     return timestampProducer(TableRow.TableRow, obj2);
   }
 }
-let closure_4 = fn(4973).GUILD_SELECTABLE_CHANNELS_KEY;
+let closure_4 = fn(4974).GUILD_SELECTABLE_CHANNELS_KEY;
 const AutomodActionType = fn(12531).AutomodActionType;
 const jsxProd = fn(21);
 ({ jsx: closure_6, jsxs: metroImportDefault } = jsxProd);
-const createStyles = fn(5043);
+const createStyles = fn(5044);
 let obj2 = { subLabel: { marginTop: nativeDefault.space.PX_4 } };
 let closure_8 = createStyles.createStyles(obj2);
 const size = fn(2);
@@ -207,7 +207,7 @@ export default function RuleActionRows(rule) {
         actionType,
       );
     });
-    tmp3 = closure_6(tmp(6140).TableRowGroup, obj2);
+    tmp3 = closure_6(tmp(6141).TableRowGroup, obj2);
   }
   return tmp3;
 }

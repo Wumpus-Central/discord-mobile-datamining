@@ -12,7 +12,7 @@ function canFetchNitroProgramReward() {
 function canFetchXboxProgramReward() {
   return useHasXboxMonthlyOrbsPerk.hasCrepeMonthlyOrbsPerk(UserStore.getCurrentUser());
 }
-const PremiumTypes = fn(1389).PremiumTypes;
+const PremiumTypes = fn(1390).PremiumTypes;
 const dependencyMap = {
   [fn(15227).RewardProgram.NITRO]: canFetchNitroProgramReward,
   [fn(15227).RewardProgram.XBOX]: canFetchXboxProgramReward,

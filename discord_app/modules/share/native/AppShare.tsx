@@ -18,7 +18,7 @@ const require = globalThis.__r;
 
 require = fn;
 fn(17).BackHandler;
-const AnalyticsTrackingStore = fn(6794);
+const AnalyticsTrackingStore = fn(6795);
 const ShareStore = fn(15839);
 const AnalyticEvents = fn(1071).AnalyticEvents;
 let closure_8 = fn(13395).MultiAccountSwitchLocation;
@@ -122,13 +122,13 @@ export default function AppShare(targetUserId) {
     }
     obj4.onClose = exitApp;
     closure_9(tmp14Result, obj4);
-    tmp9Result = tmp9(1626);
+    tmp9Result = tmp9(1627);
   } else {
-    const items5 = [closure_9(tmp9(7395).SceneLoadingIndicator, {}), , ,];
+    const items5 = [closure_9(tmp9(7396).SceneLoadingIndicator, {}), , ,];
     const obj5 = { appEntryKey: share };
     items5[1] = closure_9(tmp9(19282).ActionSheetContainer, obj5);
     items5[2] = closure_9(AppToastContainerDefault, { appChrome: false });
-    items5[3] = closure_9(tmp9(6052).AlertModalContainer, {});
+    items5[3] = closure_9(tmp9(6053).AlertModalContainer, {});
     obj3.children = items5;
     return closure_10(tmp17, obj3);
   }

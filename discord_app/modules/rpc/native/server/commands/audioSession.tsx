@@ -2,7 +2,7 @@
 import asyncGeneratorStep from "../../../../../../_runtime/00005_asyncGeneratorStep.js";
 
 const require = fn;
-let Constants = fn(5797);
+let Constants = fn(5798);
 ({ RPC_AUTHENTICATED_SCOPE, RPC_EMBEDDED_APP_SCOPE, RPC_SCOPE_CONFIG } = Constants);
 Constants = fn(1071);
 ({ RPCCommands, RPCErrors: closure_4 } = Constants);

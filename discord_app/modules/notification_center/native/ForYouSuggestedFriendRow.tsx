@@ -1,7 +1,7 @@
 // discord_app/modules/notification_center/native/ForYouSuggestedFriendRow.tsx
 import nativeDefault from "../../../../discord_common/js/packages/tokens/native.tsx";
 import AnalyticsUtilsDefault from "../../../utils/AnalyticsUtils.tsx";
-import asyncRequireImpl from "../../../../_runtime/02120_asyncRequireImpl.js";
+import asyncRequireImpl from "../../../../_runtime/02121_asyncRequireImpl.js";
 import UserUtilsDefault from "../../../utils/UserUtils.tsx";
 import useAnalyticsLocationsDefault from "../../app_analytics/useAnalyticsLocations.tsx";
 import ChannelListLayout from "../../main_tabs_v2/native/shared_components/guild_channels/layouts/ChannelListLayout.tsx";
@@ -15,7 +15,7 @@ const Constants = fn(1071);
 ({ AnalyticEvents: metroImportDefault, RelationshipTypes: closure_8 } = Constants);
 const jsxProd = fn(21);
 ({ jsx: closure_9, jsxs: closure_10, Fragment: closure_11 } = jsxProd);
-const createStyles = fn(5043);
+const createStyles = fn(5044);
 let closure_12 = createStyles.createStyles((layout) => {
   const layoutStyles = ChannelListLayout.getLayoutStyles(layout);
   const sizeStyle = ChannelListLayout.makeSizeStyle(layoutStyles.icon.wrapper.size);
@@ -76,8 +76,8 @@ export default function ForYouSuggestedFriendRow(suggestedFriend) {
   const obj = suggestedFriend(10645);
   const layoutStyles = suggestedFriend(10645).getLayoutStyles(messagesTabLayout);
   const obj2 = suggestedFriend(10645);
-  const fontScale = suggestedFriend(5649).useFontScale();
-  const obj3 = suggestedFriend(5649);
+  const fontScale = suggestedFriend(5650).useFontScale();
+  const obj3 = suggestedFriend(5650);
   items = [stateFromStores];
   const stateFromStoresObject = suggestedFriend(563).useStateFromStoresObject(
     items,
@@ -103,8 +103,8 @@ export default function ForYouSuggestedFriendRow(suggestedFriend) {
         const obj6 = { count: suggestedFriend.mutualFriendsCount };
         let formatToPlainStringResult = intl.formatToPlainString(tmp(1112).t.z7y34b, obj6);
       }
-      sharedValue = tmp(1654).useSharedValue(false);
-      const tmpResult8 = tmp(1654);
+      sharedValue = tmp(1655).useSharedValue(false);
+      const tmpResult8 = tmp(1655);
       const items2 = [RelationshipStore];
       stateFromStores = tmp(563).useStateFromStores(
         items2,
@@ -136,7 +136,7 @@ export default function ForYouSuggestedFriendRow(suggestedFriend) {
         size: layoutStyles.icon.avatarSize,
         animate: !stateFromStoresObject,
       };
-      obj9.children = closure_9(tmp(1186).Avatar, obj10);
+      obj9.children = closure_9(tmp(1187).Avatar, obj10);
       const items5 = [closure_9(sharedValue, obj9), ,];
       const obj11 = { style: tmp4.textContainer, children: null };
       const obj12 = {
@@ -146,7 +146,7 @@ export default function ForYouSuggestedFriendRow(suggestedFriend) {
         style: tmp4.nameText,
         children: friendSuggestionName,
       };
-      const items6 = [closure_9(tmp(5634).Text, obj12)];
+      const items6 = [closure_9(tmp(5635).Text, obj12)];
       const tmpResult11 = tmp(18303);
       let num3 = 0;
       if (tmpResult12.isAndroid()) {
@@ -155,7 +155,7 @@ export default function ForYouSuggestedFriendRow(suggestedFriend) {
       const obj13 = { style: null, children: null };
       const obj14 = { marginTop: num3 };
       obj13.style = obj14;
-      tmpResult12 = tmp(1379);
+      tmpResult12 = tmp(1380);
       let num4 = 0;
       if (tmpResult13.isAndroid()) {
         num4 = 2;
@@ -186,7 +186,7 @@ export default function ForYouSuggestedFriendRow(suggestedFriend) {
         onFinishAnimation: null,
         animate: null,
       };
-      tmpResult13 = tmp(1379);
+      tmpResult13 = tmp(1380);
       let str4 = "sm";
       if (tmpResult14.isLayoutCozy(messagesTabLayout)) {
         str4 = "md";
@@ -210,7 +210,7 @@ export default function ForYouSuggestedFriendRow(suggestedFriend) {
       const obj18 = { layout: messagesTabLayout, fontScale, panelVariant };
       obj7.children = tmpResult11.renderChannelWrapper(closure_10(closure_11, obj17), obj18);
       const obj19 = { layout: messagesTabLayout, panelVariant };
-      return tmpResult10.renderChannelPressableWrapper(closure_9(tmp(6152).PressableHighlight, obj7), obj19);
+      return tmpResult10.renderChannelPressableWrapper(closure_9(tmp(6153).PressableHighlight, obj7), obj19);
     }
     const tmpResult = tmp(17785);
     formatToPlainStringResult = UserUtilsDefault.getName(suggestedFriend.user);
