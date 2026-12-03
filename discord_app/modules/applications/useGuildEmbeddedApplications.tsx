@@ -1,11 +1,11 @@
-// === Module 8538: useGuildEmbeddedApplications ===
+// === Module 9099: useGuildEmbeddedApplications ===
 
-// Module 8538 (useGuildEmbeddedApplications)
+// Module 9099 (useGuildEmbeddedApplications)
 import DurationsDefault from "Durations" /* 1088 */;
-import ApplicationActionCreatorsDefault from "ApplicationActionCreators" /* 6972 */;
+import ApplicationActionCreatorsDefault from "ApplicationActionCreators" /* 7567 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import noop from "module_19" /* 19 */;
-import ApplicationStore from "ApplicationStore" /* 2166 */;
+import ApplicationStore from "ApplicationStore" /* 2167 */;
 
 const require = fn;
 const initialize = fn(504);

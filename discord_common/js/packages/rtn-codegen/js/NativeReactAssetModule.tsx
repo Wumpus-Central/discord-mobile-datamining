@@ -1,6 +1,6 @@
-// === Module 20464: NativeReactAssetModule ===
+// === Module 20644: NativeReactAssetModule ===
 
-// Module 20464 (NativeReactAssetModule)
+// Module 20644 (NativeReactAssetModule)
 import _mod17 from "module_17" /* 17 */;
 import size from "module_2" /* 2 */;
 

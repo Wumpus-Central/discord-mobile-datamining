@@ -1,16 +1,16 @@
-// === Module 18695: ConjureBotPermissionsTip ===
+// === Module 18865: ConjureBotPermissionsTip ===
 
-// Module 18695 (ConjureBotPermissionsTip)
-import _modDef4246 from "module_4246" /* 4246 */;
-import ConjureTipHintDefault from "ConjureTipHint" /* 18696 */;
+// Module 18865 (ConjureBotPermissionsTip)
+import _modDef4353 from "module_4353" /* 4353 */;
+import ConjureTipHintDefault from "ConjureTipHint" /* 18866 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import noop from "module_19" /* 19 */;
 
 const require = fn;
 function BotPermissionsHint(projectId) {
   projectId = projectId.projectId;
-  dependencyMap = noop.useContext(projectId(11471).ConjurePublishActionContext);
-  let obj = { icon: projectId(10080).ShieldIcon, children: null };
+  dependencyMap = noop.useContext(projectId(10613).ConjurePublishActionContext);
+  let obj = { icon: projectId(11489).ShieldIcon, children: null };
   const intl = projectId(1112).intl;
   const obj2 = { onReview: null };
   importDefault = asyncGeneratorStep(async () => {
@@ -69,12 +69,12 @@ function BotPermissionsHint(projectId) {
     }
     return applyArgumentsResult;
   };
-  obj.children = intl.format(_modDef4246["0S9HY8"], obj2);
-  return jsx(ConjureTipHintDefault, { icon: projectId(10080).ShieldIcon, children: null });
+  obj.children = intl.format(_modDef4353["0S9HY8"], obj2);
+  return jsx(ConjureTipHintDefault, { icon: projectId(11489).ShieldIcon, children: null });
 }
 const jsx = fn(21).jsx;
 let obj = {};
-const merged = Object.assign(fn(18700).CONJURE_BOT_PERMISSIONS_TIP_BASE);
+const merged = Object.assign(fn(18856).CONJURE_BOT_PERMISSIONS_TIP_BASE);
 obj.render = function render(arg0, context) {
   return <BotPermissionsHint projectId={context.context.projectId} />;
 };

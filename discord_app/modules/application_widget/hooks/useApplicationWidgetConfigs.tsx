@@ -1,15 +1,15 @@
-// === Module 14675: useApplicationWidgetConfigs ===
+// === Module 14766: useApplicationWidgetConfigs ===
 
-// Module 14675 (useApplicationWidgetConfigs)
+// Module 14766 (useApplicationWidgetConfigs)
 import GlobalUtils from "GlobalUtils" /* 1256 */;
-import ApplicationWidgetConfigActions from "ApplicationWidgetConfigActions" /* 11484 */;
+import ApplicationWidgetConfigActions from "ApplicationWidgetConfigActions" /* 10626 */;
 import noop from "module_19" /* 19 */;
-import ApplicationWidgetConfigStore from "ApplicationWidgetConfigStore" /* 11485 */;
+import ApplicationWidgetConfigStore from "ApplicationWidgetConfigStore" /* 10627 */;
 
 const require = globalThis.__r;
 
 require = fn;
-const FetchState = fn(11485).FetchState;
+const FetchState = fn(10627).FetchState;
 const size = fn(2);
 const result = size.fileFinishedImporting("modules/application_widget/hooks/useApplicationWidgetConfigs.tsx");
 

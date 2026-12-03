@@ -1,16 +1,11 @@
-// === Module 9865: useCanOpenBadgeDirectoryFromProfile ===
+// === Module 14512: useCanOpenBadgeDirectoryFromProfile ===
 
-// Module 9865 (useCanOpenBadgeDirectoryFromProfile)
-import BadgeManagementExperiment from "BadgeManagementExperiment" /* 9864 */;
+// Module 14512 (useCanOpenBadgeDirectoryFromProfile)
+import BadgeManagementExperiment from "BadgeManagementExperiment" /* 13687 */;
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/badges/native/useCanOpenBadgeDirectoryFromProfile.tsx");
 
 export function useCanOpenBadgeDirectoryFromProfile(location) {
-  const _location = location.location;
-  let isBadgeManagementEnabled = BadgeManagementExperiment.useIsBadgeManagementEnabled({ location: _location });
-  if (isBadgeManagementEnabled) {
-    isBadgeManagementEnabled = obj2.useIsBadgeDirectoryUpdatesEnabled({ location: _location });
-  }
-  return isBadgeManagementEnabled;
+  return BadgeManagementExperiment.useIsBadgeManagementEnabled({ location: location.location });
 }

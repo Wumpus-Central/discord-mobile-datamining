@@ -1,12 +1,12 @@
-// === Module 12217: useShouldHideMediaOptions ===
+// === Module 11816: useShouldHideMediaOptions ===
 
-// Module 12217 (useShouldHideMediaOptions)
-import ChannelStore from "ChannelStore" /* 4893 */;
+// Module 11816 (useShouldHideMediaOptions)
+import ChannelStore from "ChannelStore" /* 5000 */;
 
 const require = globalThis.__r;
 
 const require = fn;
-const ChannelFlags = fn(4900).ChannelFlags;
+const ChannelFlags = fn(5007).ChannelFlags;
 const size = fn(2);
 const result = size.fileFinishedImporting("modules/media_channel/useShouldHideMediaOptions.tsx");
 

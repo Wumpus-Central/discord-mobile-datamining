@@ -1,8 +1,8 @@
-// === Module 7920: AppStoreAgeSignalSupport ===
+// === Module 7974: AppStoreAgeSignalSupport ===
 
-// Module 7920 (AppStoreAgeSignalSupport)
-import MetaQuestUtils from "MetaQuestUtils" /* 1627 */;
-import DeviceUtils from "DeviceUtils" /* 5001 */;
+// Module 7974 (AppStoreAgeSignalSupport)
+import MetaQuestUtils from "MetaQuestUtils" /* 1628 */;
+import DeviceUtils from "DeviceUtils" /* 5108 */;
 import size from "module_2" /* 2 */;
 
 let c2 = 26;

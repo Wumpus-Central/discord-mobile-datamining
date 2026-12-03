@@ -1,8 +1,8 @@
-// === Module 15264: AddFriendModalActionCreators ===
+// === Module 14967: AddFriendModalActionCreators ===
 
-// Module 15264 (AddFriendModalActionCreators)
-import asyncRequireImpl from "asyncRequireImpl" /* 2121 */;
-import ModalActionCreatorsDefault from "ModalActionCreators" /* 6131 */;
+// Module 14967 (AddFriendModalActionCreators)
+import asyncRequireImpl from "asyncRequireImpl" /* 2122 */;
+import ModalActionCreatorsDefault from "ModalActionCreators" /* 5717 */;
 import UserStore from "UserStore" /* 1388 */;
 
 require = fn;
@@ -11,12 +11,12 @@ const result = size.fileFinishedImporting("components_native/add_friend/AddFrien
 
 export default {
   openAddFriendModalDeeplink() {
-    ModalActionCreatorsDefault.pushLazy(asyncRequireImpl(15265, dependencyMap.paths));
+    ModalActionCreatorsDefault.pushLazy(asyncRequireImpl(14968, dependencyMap.paths));
   },
   openAddFriendModal(sourceMetadata) {
     if (null != UserStore.getCurrentUser()) {
       const obj2 = { sourceMetadata };
-      ModalActionCreatorsDefault.pushLazy(asyncRequireImpl(15265, dependencyMap.paths), obj2);
+      ModalActionCreatorsDefault.pushLazy(asyncRequireImpl(14968, dependencyMap.paths), obj2);
     }
   }
 };

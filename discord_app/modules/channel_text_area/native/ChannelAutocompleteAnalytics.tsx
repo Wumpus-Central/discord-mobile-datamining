@@ -1,9 +1,9 @@
-// === Module 13373: ChannelAutocompleteAnalytics ===
+// === Module 13121: ChannelAutocompleteAnalytics ===
 
-// Module 13373 (ChannelAutocompleteAnalytics)
+// Module 13121 (ChannelAutocompleteAnalytics)
 import Constants from "Constants" /* 1071 */;
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1257 */;
-import AppAnalyticsUtils from "AppAnalyticsUtils" /* 6014 */;
+import AppAnalyticsUtils from "AppAnalyticsUtils" /* 5533 */;
 import size from "module_2" /* 2 */;
 
 const AnalyticEvents = Constants.AnalyticEvents;

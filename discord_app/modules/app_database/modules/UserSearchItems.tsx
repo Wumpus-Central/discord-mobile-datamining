@@ -1,13 +1,13 @@
-// === Module 8322: UserSearchItems ===
+// === Module 9707: UserSearchItems ===
 
-// Module 8322 (UserSearchItems)
+// Module 9707 (UserSearchItems)
 import LoggerDefault from "Logger" /* 3 */;
-import DatabaseDaosDefault from "DatabaseDaos" /* 4922 */;
-import UserSearchUtils from "UserSearchUtils" /* 8326 */;
+import DatabaseDaosDefault from "DatabaseDaos" /* 5029 */;
+import UserSearchUtils from "UserSearchUtils" /* 9709 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
-import GameRelationshipStore from "GameRelationshipStore" /* 8323 */;
-import UserAffinitiesV2Store from "UserAffinitiesV2Store" /* 8324 */;
-import RelationshipStore from "RelationshipStore" /* 4986 */;
+import GameRelationshipStore from "GameRelationshipStore" /* 9708 */;
+import UserAffinitiesV2Store from "UserAffinitiesV2Store" /* 8521 */;
+import RelationshipStore from "RelationshipStore" /* 5093 */;
 import UserStore from "UserStore" /* 1388 */;
 
 require = fn;

@@ -1,6 +1,6 @@
-// === Module 5970: LinuxGpuDecodeExperiment ===
+// === Module 5487: LinuxGpuDecodeExperiment ===
 
-// Module 5970 (LinuxGpuDecodeExperiment)
+// Module 5487 (LinuxGpuDecodeExperiment)
 import ApexExperiment from "ApexExperiment" /* 1452 */;
 import size from "module_2" /* 2 */;
 

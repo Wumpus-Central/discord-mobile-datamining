@@ -1,25 +1,25 @@
-// === Module 19999: AuditLog ===
+// === Module 20180: AuditLog ===
 
-// Module 19999 (AuditLog)
+// Module 20180 (AuditLog)
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1112 */;
 import native from "native" /* 1187 */;
 import GlobalUtils from "GlobalUtils" /* 1256 */;
 import AvatarUtilsDefault from "AvatarUtils" /* 1414 */;
-import GuildRecordUtils from "GuildRecordUtils" /* 4907 */;
-import UserUtilsDefault from "UserUtils" /* 5100 */;
-import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5258 */;
-import Text_Text from "Text/Text" /* 5635 */;
-import showUserProfileActionSheetDefault from "showUserProfileActionSheet" /* 6134 */;
-import PlatformsDefault from "Platforms" /* 6179 */;
-import EmojiDefault from "Emoji" /* 7489 */;
-import useGetOrFetchApplications from "useGetOrFetchApplications" /* 7516 */;
-import AppliedForumTag from "AppliedForumTag" /* 11081 */;
-import AuditLogUtilsAll from "AuditLogUtils" /* 19987 */;
+import GuildRecordUtils from "GuildRecordUtils" /* 5014 */;
+import UserUtilsDefault from "UserUtils" /* 5207 */;
+import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5579 */;
+import Text_Text from "Text/Text" /* 5670 */;
+import showUserProfileActionSheetDefault from "showUserProfileActionSheet" /* 5721 */;
+import PlatformsDefault from "Platforms" /* 7377 */;
+import EmojiDefault from "Emoji" /* 7532 */;
+import useGetOrFetchApplications from "useGetOrFetchApplications" /* 7572 */;
+import AppliedForumTag from "AppliedForumTag" /* 11225 */;
+import AuditLogUtilsAll from "AuditLogUtils" /* 20168 */;
 import noop from "module_19" /* 19 */;
 import ThemeStore from "ThemeStore" /* 1192 */;
 import UserRecord from "UserRecord" /* 1407 */;
-import RelationshipStore from "RelationshipStore" /* 4986 */;
+import RelationshipStore from "RelationshipStore" /* 5093 */;
 import UserStore from "UserStore" /* 1388 */;
 import initialize from "initialize" /* 504 */;
 
@@ -50,7 +50,7 @@ const Constants = fn(1071);
 ({ AuditLogTargetTypes: closure_10, AuditLogActionTypes: closure_11, AuditLogActions: closure_12, Fonts, AuditLogChangeKeys: map1 } = Constants);
 const jsxProd = fn(21);
 ({ jsx: closure_14, jsxs: closure_15 } = jsxProd);
-const createStyles = fn(5044);
+const createStyles = fn(5151);
 let obj2 = { container: { marginHorizontal: 8, marginVertical: 4, borderRadius: 3 }, rowContainer: { flex: 1, flexDirection: "row", alignItems: "center" }, titleContainer: { marginRight: 24, flex: 1 }, title: { marginHorizontal: 8 }, discriminator: { fontSize: 12, lineHeight: 30, color: nativeDefault.unsafe_rawColors.PRIMARY_400 }, avatar: { marginLeft: 10, height: 32, width: 32 }, timestamp: null, arrow: null, rotate90: null, changesContainer: null, changeRow: null, changeNumberText: null, changeItemText: null, colorHook: null, colorsHook: null, changeItemContent: null, changeItemRow: null, changeItemTextLine: null, forumTag: null, imageEmoji: null, textEmoji: null };
 let obj3 = { fontSize: 12, lineHeight: 30, color: nativeDefault.unsafe_rawColors.PRIMARY_400 };
 obj2.timestamp = { fontSize: 12, marginHorizontal: 8, marginTop: 8, color: nativeDefault.unsafe_rawColors.PRIMARY_400 };
@@ -574,7 +574,7 @@ prototype["render"] = function render() {
   obj4.border = str3;
   obj4.onPress = onHeaderClick;
   const obj5 = { style: tmp.rowContainer, children: null };
-  const items2 = [closure_14(user(19991), { action: log.action }), , , ];
+  const items2 = [closure_14(user(20172), { action: log.action }), , , ];
   const obj7 = { accessibilityRole: "button", accessibilityLabel: null, accessibilityHint: null, onPress: null, children: null };
   const intl = tmp10(1112).intl;
   obj7.accessibilityLabel = intl.string(tmp10(1112).t.iXAna6);
@@ -596,15 +596,15 @@ prototype["render"] = function render() {
       if (log.action !== constants2.AUTO_MODERATION_USER_COMMUNICATION_DISABLED) {
         if (log.action !== constants2.AUTO_MODERATION_QUARANTINE_USER) {
           if (null != log.options.integration_type) {
-            value = tmp18(6179).get(log.options.integration_type);
+            value = tmp18(7377).get(log.options.integration_type);
             if (null != value) {
               const icon = value.icon;
-              const tmp9Result = tmp9(5051);
-              const tmp25 = tmp9(5051).isThemeDark(theme) ? icon.darkPNG : icon.lightPNG;
+              const tmp9Result = tmp9(5158);
+              const tmp25 = tmp9(5158).isThemeDark(theme) ? icon.darkPNG : icon.lightPNG;
               let source = tmp9(1414).makeSource(tmp25);
               const tmp9Result5 = tmp9(1414);
             }
-            const tmp18Result = tmp18(6179);
+            const tmp18Result = tmp18(7377);
           }
           if (null != guildId) {
             const user2 = log.user;
@@ -618,7 +618,7 @@ prototype["render"] = function render() {
         obj8.source = source;
         obj8.size = tmp10(1187).AvatarSizes.SMALL;
         obj7.children = closure_14(tmp20, obj8);
-        items2[1] = closure_14(tmp10(6153).PressableOpacity, obj7);
+        items2[1] = closure_14(tmp10(6765).PressableOpacity, obj7);
         obj9 = { accessibilityRole: "button", accessibilityState: null, onPress: null, style: null, disabled: null, children: null };
         const obj10 = { expanded, disabled: !checkChangesToRenderResult };
         obj9.accessibilityState = obj10;
@@ -627,14 +627,14 @@ prototype["render"] = function render() {
         obj9.disabled = !checkChangesToRenderResult;
         const items3 = [self.renderTitle(), tmp8];
         obj9.children = items3;
-        items2[2] = closure_15(tmp10(6153).PressableOpacity, obj9);
+        items2[2] = closure_15(tmp10(6765).PressableOpacity, obj9);
         let tmp17Result = null;
         if (checkChangesToRenderResult) {
           const obj11 = { style: null, size: null, source: null };
           const items4 = [tmp.arrow, rotate90];
           obj11.style = items4;
           obj11.size = tmp10(1187).Icon.Sizes.CUSTOM;
-          obj11.source = tmp18(16053);
+          obj11.source = tmp18(16200);
           tmp17Result = closure_14(tmp10(1187).Icon, obj11);
         }
         items2[3] = tmp17Result;
@@ -646,7 +646,7 @@ prototype["render"] = function render() {
         }
         items5[1] = renderChangeSummaryResult;
         obj4.children = items5;
-        return closure_15(tmp10(6146).Card, obj4);
+        return closure_15(tmp10(6758).Card, obj4);
       }
     }
   }
@@ -656,7 +656,7 @@ prototype["render"] = function render() {
   source = tmp9Result6.ensureAvatarSource(tmp9Result7.makeSource(tmp9(1417).getAutomodAvatarURL()));
   const tmp9Result8 = tmp9(1417);
 };
-AuditLog.contextType = fn(5105).ThemeContext;
+AuditLog.contextType = fn(5212).ThemeContext;
 let items3 = [ThemeStore];
 let obj7 = { color: nativeDefault.unsafe_rawColors.PRIMARY_400, alignItems: "baseline", fontSize: 14 };
 size = fn(2);

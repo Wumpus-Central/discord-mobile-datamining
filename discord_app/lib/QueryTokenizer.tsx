@@ -1,6 +1,6 @@
-// === Module 13301: QueryTokenizer ===
+// === Module 13055: QueryTokenizer ===
 
-// Module 13301 (QueryTokenizer)
+// Module 13055 (QueryTokenizer)
 import size from "module_2" /* 2 */;
 
 function getMatch(str, arg1, index) {

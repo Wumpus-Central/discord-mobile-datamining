@@ -1,15 +1,15 @@
-// === Module 18083: FavoritesGuildSidebarHeader ===
+// === Module 18251: FavoritesGuildSidebarHeader ===
 
-// Module 18083 (FavoritesGuildSidebarHeader)
+// Module 18251 (FavoritesGuildSidebarHeader)
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1112 */;
-import _modDef3858 from "module_3858" /* 3858 */;
-import Text_Text from "Text/Text" /* 5635 */;
-import Stack_Stack from "Stack/Stack" /* 6116 */;
-import ChatIcon from "ChatIcon" /* 7138 */;
-import TextIcon from "TextIcon" /* 7147 */;
-import VoiceNormalIcon from "VoiceNormalIcon" /* 7168 */;
-import openFavoritesGuildAddChannelModalDefault from "openFavoritesGuildAddChannelModal" /* 11530 */;
+import _modDef3935 from "module_3935" /* 3935 */;
+import Stack_Stack from "Stack/Stack" /* 5669 */;
+import Text_Text from "Text/Text" /* 5670 */;
+import ChatIcon from "ChatIcon" /* 6696 */;
+import TextIcon from "TextIcon" /* 6705 */;
+import VoiceNormalIcon from "VoiceNormalIcon" /* 6726 */;
+import openFavoritesGuildAddChannelModalDefault from "openFavoritesGuildAddChannelModal" /* 13599 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
@@ -19,7 +19,7 @@ function EmptyBody() {
   }, []);
   const obj = { variant: "body-sm/medium", color: "text-muted", children: null };
   const intl = util.intl;
-  obj.children = intl.format(_modDef3858.Z3Hdr5, { onClick: callback });
+  obj.children = intl.format(_modDef3935.Z3Hdr5, { onClick: callback });
   return timestampProducer(Text_Text.Text, obj);
 }
 function PlaceholderRows() {
@@ -58,10 +58,10 @@ function PlaceholderRows() {
   return metroImportDefault(View, obj);
 }
 const View = fn(17).View;
-let closure_5 = fn(17939).useHasFavoritesGuildSuggestions;
+let closure_5 = fn(18107).useHasFavoritesGuildSuggestions;
 const jsxProd = fn(21);
 ({ jsx: closure_6, jsxs: metroImportDefault, Fragment: closure_8 } = jsxProd);
-const createStyles = fn(5044);
+const createStyles = fn(5151);
 let obj2 = { copy: { paddingTop: nativeDefault.space.PX_16, paddingHorizontal: nativeDefault.space.PX_16 }, divider: null, placeholderRows: null, placeholderRow: null, placeholderBar: null, placeholderBarShort: null, placeholderBarLong: null };
 let obj3 = { paddingTop: nativeDefault.space.PX_16, paddingHorizontal: nativeDefault.space.PX_16 };
 obj2.divider = { height: 1, marginTop: nativeDefault.space.PX_12, marginHorizontal: nativeDefault.space.PX_16, backgroundColor: nativeDefault.colors.BORDER_SUBTLE };
@@ -92,7 +92,7 @@ export default function FavoritesGuildSidebarHeader() {
   const obj3 = { spacing: nativeDefault.space.PX_8, style: tmp.copy, children: null };
   const obj4 = { variant: "heading-sm/semibold", color: "mobile-text-heading-primary", children: null };
   const intl = util.intl;
-  obj4.children = intl.string(_modDef3858["1n0TGE"]);
+  obj4.children = intl.string(_modDef3935["1n0TGE"]);
   const items1 = [timestampProducer(Text_Text.Heading, obj4), timestampProducer(EmptyBody, {})];
   obj3.children = items1;
   items[1] = metroImportDefault(Stack_Stack.Stack, obj3);

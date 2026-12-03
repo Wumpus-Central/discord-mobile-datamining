@@ -1,6 +1,6 @@
-// === Module 6368: CollectiblesMarketingPlatform ===
+// === Module 8295: CollectiblesMarketingPlatform ===
 
-// Module 6368 (CollectiblesMarketingPlatform)
+// Module 8295 (CollectiblesMarketingPlatform)
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("../discord_common/js/shared/shared-constants/CollectiblesMarketingPlatform.tsx");

@@ -1,19 +1,19 @@
-// === Module 19756: FrecencyUserSettingsManager ===
+// === Module 19933: FrecencyUserSettingsManager ===
 
-// Module 19756 (FrecencyUserSettingsManager)
+// Module 19933 (FrecencyUserSettingsManager)
 import DurationsDefault from "Durations" /* 1088 */;
 import frecency_user_settings from "frecency_user_settings" /* 1233 */;
 import user_settings_UserSettingsUtils from "user_settings/UserSettingsUtils" /* 1234 */;
-import UserSettingsProtoActionCreators from "UserSettingsProtoActionCreators" /* 4874 */;
+import UserSettingsProtoActionCreators from "UserSettingsProtoActionCreators" /* 4981 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
-import ApplicationCommandFrecencyStore from "ApplicationCommandFrecencyStore" /* 10051 */;
-import ApplicationFrecencyStore from "ApplicationFrecencyStore" /* 10050 */;
-import EmojiStore from "EmojiStore" /* 6884 */;
-import SoundboardStore from "SoundboardStore" /* 6924 */;
-import StickersPersistedStore from "StickersPersistedStore" /* 6927 */;
-import FrecencyStore from "FrecencyStore" /* 6986 */;
+import ApplicationCommandFrecencyStore from "ApplicationCommandFrecencyStore" /* 9861 */;
+import ApplicationFrecencyStore from "ApplicationFrecencyStore" /* 9860 */;
+import EmojiStore from "EmojiStore" /* 6024 */;
+import SoundboardStore from "SoundboardStore" /* 5360 */;
+import StickersPersistedStore from "StickersPersistedStore" /* 6064 */;
+import FrecencyStore from "FrecencyStore" /* 6073 */;
 import UserSettingsProtoStore from "UserSettingsProtoStore" /* 1232 */;
-import AutomaticLifecycleManager from "AutomaticLifecycleManager" /* 7476 */;
+import AutomaticLifecycleManager from "AutomaticLifecycleManager" /* 7519 */;
 
 require = fn;
 function handleConnectionOpen() {
@@ -139,7 +139,7 @@ function resetTimer(arg0, arg1) {
   }
   timeout = setTimeout(() => saveProtos(c0), arg0);
 }
-const MAX_NUM_SELECTED_ITEMS = fn(6986).MAX_NUM_SELECTED_ITEMS;
+const MAX_NUM_SELECTED_ITEMS = fn(6073).MAX_NUM_SELECTED_ITEMS;
 const UserSettingsTypes = fn(1081).UserSettingsTypes;
 const FREQUENCY_ITEM_LIMIT = fn(1365).FREQUENCY_ITEM_LIMIT;
 const random = Math.random();

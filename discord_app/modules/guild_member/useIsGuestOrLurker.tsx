@@ -1,8 +1,8 @@
-// === Module 10566: useIsGuestOrLurker ===
+// === Module 14235: useIsGuestOrLurker ===
 
-// Module 10566 (useIsGuestOrLurker)
-import GuildMemberStore from "GuildMemberStore" /* 4956 */;
-import GuildStore from "GuildStore" /* 4915 */;
+// Module 14235 (useIsGuestOrLurker)
+import GuildMemberStore from "GuildMemberStore" /* 5063 */;
+import GuildStore from "GuildStore" /* 5022 */;
 
 const require = globalThis.__r;
 

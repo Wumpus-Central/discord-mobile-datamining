@@ -1,6 +1,6 @@
-// === Module 12169: GuildAutomodMessageActionCreators ===
+// === Module 11779: GuildAutomodMessageActionCreators ===
 
-// Module 12169 (GuildAutomodMessageActionCreators)
+// Module 11779 (GuildAutomodMessageActionCreators)
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import size from "module_2" /* 2 */;
 

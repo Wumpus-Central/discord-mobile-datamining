@@ -1,21 +1,21 @@
-// === Module 6856: StageChannelParticipants ===
+// === Module 5990: StageChannelParticipants ===
 
-// Module 6856 (StageChannelParticipants)
-import SecondaryIndexMap from "SecondaryIndexMap" /* 4971 */;
-import useAudienceRequestToSpeakState from "useAudienceRequestToSpeakState" /* 6804 */;
-import NicknameUtilsDefault from "NicknameUtils" /* 6808 */;
-import StreamKeyUtils from "StreamKeyUtils" /* 6817 */;
-import getParticipantUserKeyDefault from "getParticipantUserKey" /* 6859 */;
-import useGuildMemberDisplayRole from "useGuildMemberDisplayRole" /* 6860 */;
-import ApplicationStreamingStore from "ApplicationStreamingStore" /* 6814 */;
-import ChannelStore from "ChannelStore" /* 4893 */;
-import GuildMemberRequesterStore from "GuildMemberRequesterStore" /* 6857 */;
-import GuildMemberStore from "GuildMemberStore" /* 4956 */;
-import RelationshipStore from "RelationshipStore" /* 4986 */;
+// Module 5990 (StageChannelParticipants)
+import SecondaryIndexMap from "SecondaryIndexMap" /* 5078 */;
+import StreamKeyUtils from "StreamKeyUtils" /* 5731 */;
+import useAudienceRequestToSpeakState from "useAudienceRequestToSpeakState" /* 5759 */;
+import NicknameUtilsDefault from "NicknameUtils" /* 5765 */;
+import getParticipantUserKeyDefault from "getParticipantUserKey" /* 5993 */;
+import useGuildMemberDisplayRole from "useGuildMemberDisplayRole" /* 5994 */;
+import ApplicationStreamingStore from "ApplicationStreamingStore" /* 5730 */;
+import ChannelStore from "ChannelStore" /* 5000 */;
+import GuildMemberRequesterStore from "GuildMemberRequesterStore" /* 5991 */;
+import GuildMemberStore from "GuildMemberStore" /* 5063 */;
+import RelationshipStore from "RelationshipStore" /* 5093 */;
 import UserStore from "UserStore" /* 1388 */;
-import VoiceStateStore from "VoiceStateStore" /* 5692 */;
-import StageChannelRoleStore from "StageChannelRoleStore" /* 6854 */;
-import StageInstanceStore from "StageInstanceStore" /* 4898 */;
+import VoiceStateStore from "VoiceStateStore" /* 5357 */;
+import StageChannelRoleStore from "StageChannelRoleStore" /* 5988 */;
+import StageInstanceStore from "StageInstanceStore" /* 5005 */;
 
 require = fn;
 function sortKey(speaker) {
@@ -91,7 +91,7 @@ function getParticipantIndex(arg0) {
   }
   return items;
 }
-const getComparator = fn(5855).getComparator;
+const getComparator = fn(5362).getComparator;
 const StageChannelParticipantNamedIndex = { SPEAKER: "SPEAKER", AUDIENCE: "AUDIENCE", NO_ROLE: "NO_ROLE", ALL_REQUESTED_TO_SPEAK: "ALL_REQUESTED_TO_SPEAK", REQUESTED_TO_SPEAK_ONLY: "REQUESTED_TO_SPEAK_ONLY", BLOCKED: "BLOCKED", IGNORED: "IGNORED", FRIEND: "FRIEND", SELECTED: "SELECTED", MEDIA: "MEDIA" };
 let obj2 = { VOICE: "VOICE", STREAM: "STREAM" };
 const size = fn(2);

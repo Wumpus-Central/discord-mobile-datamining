@@ -1,8 +1,8 @@
-// === Module 2187: BillingPlatformUtils ===
+// === Module 2188: BillingPlatformUtils ===
 
-// Module 2187 (BillingPlatformUtils)
+// Module 2188 (BillingPlatformUtils)
 import PlatformUtils from "PlatformUtils" /* 1380 */;
-import MetaQuestUtils from "MetaQuestUtils" /* 1627 */;
+import MetaQuestUtils from "MetaQuestUtils" /* 1628 */;
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/device/BillingPlatformUtils.tsx");

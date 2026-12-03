@@ -1,22 +1,22 @@
-// === Module 20291: GuildSettingsRoleSubscriptionTiers ===
+// === Module 20472: GuildSettingsRoleSubscriptionTiers ===
 
-// Module 20291 (GuildSettingsRoleSubscriptionTiers)
+// Module 20472 (GuildSettingsRoleSubscriptionTiers)
 import apply from "apply" /* 12 */;
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1112 */;
-import asyncRequireImpl from "asyncRequireImpl" /* 2121 */;
-import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5258 */;
-import Text_Text from "Text/Text" /* 5635 */;
-import FastImageDefault from "FastImage" /* 5731 */;
-import GuildRoleSubscriptionListingEditStateUtilsAll from "GuildRoleSubscriptionListingEditStateUtils" /* 16851 */;
-import GuildSettingsRoleSubscriptionContainerDefault from "GuildSettingsRoleSubscriptionContainer" /* 20290 */;
-import GuildRoleSettingsActionCreatorsAll from "GuildRoleSettingsActionCreators" /* 20294 */;
-import GuildRoleSubscriptionsActionCreatorExtrasAll from "GuildRoleSubscriptionsActionCreatorExtras" /* 20295 */;
+import asyncRequireImpl from "asyncRequireImpl" /* 2122 */;
+import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5579 */;
+import Text_Text from "Text/Text" /* 5670 */;
+import FastImageDefault from "FastImage" /* 5864 */;
+import GuildRoleSubscriptionListingEditStateUtilsAll from "GuildRoleSubscriptionListingEditStateUtils" /* 17019 */;
+import GuildSettingsRoleSubscriptionContainerDefault from "GuildSettingsRoleSubscriptionContainer" /* 20471 */;
+import GuildRoleSettingsActionCreatorsAll from "GuildRoleSettingsActionCreators" /* 20475 */;
+import GuildRoleSubscriptionsActionCreatorExtrasAll from "GuildRoleSubscriptionsActionCreatorExtras" /* 20476 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
-import GuildSettingsStore from "GuildSettingsStore" /* 8576 */;
-import GuildStore from "GuildStore" /* 4915 */;
-import GuildRoleSubscriptionsStore from "GuildRoleSubscriptionsStore" /* 4969 */;
+import GuildSettingsStore from "GuildSettingsStore" /* 9136 */;
+import GuildStore from "GuildStore" /* 5022 */;
+import GuildRoleSubscriptionsStore from "GuildRoleSubscriptionsStore" /* 5076 */;
 
 require = fn;
 function DraftBadge() {
@@ -113,7 +113,7 @@ function EditListingButton(editStateId) {
     items2[1] = tierPriceWithoutBadge;
     obj7.style = items2;
     obj7.children = "";
-    items1[3] = closure_15(tmp2(5635).Text, obj7);
+    items1[3] = closure_15(tmp2(5670).Text, obj7);
     obj6.children = items1;
     obj5.subLabel = closure_16(closure_7, obj6);
     if (null != first1) {
@@ -122,25 +122,25 @@ function EditListingButton(editStateId) {
       obj8.source = obj9;
       let tmp11Result6 = closure_15(FastImageDefault, obj8);
     } else {
-      const obj10 = { IconComponent: tmp2(11711).TagsIcon };
-      tmp11Result6 = closure_15(tmp2(6145).TableRow.Icon, obj10);
+      const obj10 = { IconComponent: tmp2(11278).TagsIcon };
+      tmp11Result6 = closure_15(tmp2(6756).TableRow.Icon, obj10);
     }
     obj5.icon = tmp11Result6;
     obj5.onPress = editStateId.onPress;
     obj5.onLongPress = function onLongPress() {
-      ActionSheetActionCreatorsDefault.openLazy(asyncRequireImpl(20292, dependencyMap.paths), "TierArchiveOrDelete", { editStateId, guildId, groupListingId });
+      ActionSheetActionCreatorsDefault.openLazy(asyncRequireImpl(20473, dependencyMap.paths), "TierArchiveOrDelete", { editStateId, guildId, groupListingId });
     };
-    return closure_15(tmp2(6145).TableRow, obj5);
+    return closure_15(tmp2(6756).TableRow, obj5);
   } else if (null != first2) {
     const intl = tmp2(1112).intl;
-    const obj11 = { price: tmp2(6326).formatPrice(first, first2.currency), interval: null };
-    const tmp2Result = tmp2(6326);
-    obj11.interval = tmp2(16855).formatPlanInterval(first2);
+    const obj11 = { price: tmp2(5936).formatPrice(first, first2.currency), interval: null };
+    const tmp2Result = tmp2(5936);
+    obj11.interval = tmp2(17023).formatPlanInterval(first2);
     let formatToPlainStringResult = intl.formatToPlainString(tmp2(1112).t.CgmBaG, obj11);
-    const tmp2Result3 = tmp2(16855);
+    const tmp2Result3 = tmp2(17023);
   } else {
-    formatToPlainStringResult = tmp2(16855).formatMonthlyPriceLabel(first);
-    const tmp2Result4 = tmp2(16855);
+    formatToPlainStringResult = tmp2(17023).formatMonthlyPriceLabel(first);
+    const tmp2Result4 = tmp2(17023);
   }
 }
 function GuildSettingsRoleSubscriptionsTiersInner(guildId) {
@@ -185,7 +185,7 @@ function GuildSettingsRoleSubscriptionsTiersInner(guildId) {
         obj.title = intl.string(guildId(1112).t.pXbGYc);
         const intl2 = guildId(1112).intl;
         obj.subtitle = intl2.string(guildId(1112).t["KzCF/6"]);
-        return closure_1_15(guildId(7192).NavigatorHeader, obj);
+        return closure_1_15(guildId(6784).NavigatorHeader, obj);
       }
     });
   });
@@ -245,7 +245,7 @@ function GuildSettingsRoleSubscriptionsTiersInner(guildId) {
             if (first != null) {
               id = first.id;
             }
-            guildEligibleForTierTemplates(20294).pushTierEditScene(navigation, {
+            guildEligibleForTierTemplates(20475).pushTierEditScene(navigation, {
               groupListingId: id,
               initialEditStateId,
               onBeforeDispatchNewListing(id) {
@@ -259,7 +259,7 @@ function GuildSettingsRoleSubscriptionsTiersInner(guildId) {
                 });
               }
             });
-            let obj = guildEligibleForTierTemplates(20294);
+            let obj = guildEligibleForTierTemplates(20475);
             const obj2 = {
               groupListingId: id,
               initialEditStateId,
@@ -311,12 +311,12 @@ function GuildSettingsRoleSubscriptionsTiersInner(guildId) {
 }
 get_ActivityIndicator = fn(17);
 ({ ActivityIndicator: closure_6, View: metroImportDefault, ScrollView: closure_8 } = get_ActivityIndicator);
-const MAX_SUBSCRIPTION_TIERS = fn(16831).MAX_SUBSCRIPTION_TIERS;
+const MAX_SUBSCRIPTION_TIERS = fn(16999).MAX_SUBSCRIPTION_TIERS;
 const Constants = fn(1071);
 ({ GuildSettingsSections: map1, GuildSettingsSubsections: closure_14 } = Constants);
 const jsxProd = fn(21);
 ({ jsx: closure_15, jsxs: closure_16 } = jsxProd);
-const createStyles = fn(5044);
+const createStyles = fn(5151);
 let obj2 = { container: { height: "100%" }, content: { paddingHorizontal: nativeDefault.modules.mobile.TABLE_ROW_PADDING, paddingTop: nativeDefault.space.PX_16 }, tierIcon: null, tierPrice: null, tierPriceWithoutBadge: null, draftBadge: null, draftBadgeLabel: null, archiveBadge: null, archiveBadgeLabel: null, unsavedBadge: null, unsavedBadgeLabel: null, detailsRow: null, spinner: null };
 let size = { backgroundColor: nativeDefault.colors.BACKGROUND_SURFACE_HIGH, borderRadius: 20, height: 40, width: 40 };
 obj2.tierIcon = size;

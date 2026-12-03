@@ -1,19 +1,19 @@
-// === Module 19820: PresetAvatarSelect ===
+// === Module 19997: PresetAvatarSelect ===
 
-// Module 19820 (PresetAvatarSelect)
+// Module 19997 (PresetAvatarSelect)
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1112 */;
-import Text_Text from "Text/Text" /* 5635 */;
-import FastImageDefault from "FastImage" /* 5731 */;
-import Pressables from "Pressables" /* 6153 */;
-import defaultAvatar1Default from "defaultAvatar1" /* 19821 */;
-import defaultAvatar2Default from "defaultAvatar2" /* 19822 */;
-import defaultAvatar3Default from "defaultAvatar3" /* 19823 */;
-import defaultAvatar4Default from "defaultAvatar4" /* 19824 */;
-import defaultAvatar5Default from "defaultAvatar5" /* 19825 */;
-import defaultAvatar6Default from "defaultAvatar6" /* 19826 */;
-import defaultAvatar7Default from "defaultAvatar7" /* 19827 */;
-import defaultAvatar8Default from "defaultAvatar8" /* 19828 */;
+import Text_Text from "Text/Text" /* 5670 */;
+import FastImageDefault from "FastImage" /* 5864 */;
+import Pressables from "Pressables" /* 6765 */;
+import defaultAvatar1Default from "defaultAvatar1" /* 19998 */;
+import defaultAvatar2Default from "defaultAvatar2" /* 19999 */;
+import defaultAvatar3Default from "defaultAvatar3" /* 20000 */;
+import defaultAvatar4Default from "defaultAvatar4" /* 20001 */;
+import defaultAvatar5Default from "defaultAvatar5" /* 20002 */;
+import defaultAvatar6Default from "defaultAvatar6" /* 20003 */;
+import defaultAvatar7Default from "defaultAvatar7" /* 20004 */;
+import defaultAvatar8Default from "defaultAvatar8" /* 20005 */;
 import noop from "module_19" /* 19 */;
 
 const require = globalThis.__r;
@@ -154,7 +154,7 @@ items1[7] = {
     return intl.string(util.t.zpfUeg);
   }
 };
-const createStyles = fn(5044);
+const createStyles = fn(5151);
 const obj10 = { container: { display: "flex", alignItems: "center", flex: 1 }, buttonsContainer: { display: "flex", flexDirection: "row", marginTop: 20, justifyContent: "space-between" }, defaultAvatarButton: null, defaultAvatarContainer: null, defaultAvatarSelected: null };
 let size = { height: 48, width: 48, borderRadius: nativeDefault.radii.xl };
 obj10.defaultAvatarButton = size;

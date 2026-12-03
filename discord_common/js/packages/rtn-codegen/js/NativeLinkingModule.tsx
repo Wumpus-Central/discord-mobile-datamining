@@ -1,6 +1,6 @@
-// === Module 5721: NativeLinkingModule ===
+// === Module 5854: NativeLinkingModule ===
 
-// Module 5721 (NativeLinkingModule)
+// Module 5854 (NativeLinkingModule)
 import _mod17 from "module_17" /* 17 */;
 import size from "module_2" /* 2 */;
 

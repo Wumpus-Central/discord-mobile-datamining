@@ -1,6 +1,6 @@
-// === Module 4993: EmojiTypes ===
+// === Module 5100: EmojiTypes ===
 
-// Module 4993 (EmojiTypes)
+// Module 5100 (EmojiTypes)
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/emojis/EmojiTypes.tsx");

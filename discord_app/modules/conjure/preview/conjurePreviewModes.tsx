@@ -1,8 +1,8 @@
-// === Module 11469: conjurePreviewModes ===
+// === Module 10611: conjurePreviewModes ===
 
-// Module 11469 (conjurePreviewModes)
-import ConjureProjectTypes from "ConjureProjectTypes" /* 6936 */;
-import conjurePreviewFrameSurfaces from "conjurePreviewFrameSurfaces" /* 7679 */;
+// Module 10611 (conjurePreviewModes)
+import ConjureProjectTypes from "ConjureProjectTypes" /* 5336 */;
+import conjurePreviewFrameSurfaces from "conjurePreviewFrameSurfaces" /* 7729 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;
@@ -58,23 +58,35 @@ export function previewModeAvailability(installScope) {
   }
   obj.defaultMode = first;
   obj.showModeSwitch = found.length > 1;
-  let str = "available";
-  if ("user" === installScope.installScope) {
-    str = "available";
-    if (true === tmp2) {
-      str = "unavailable-authorization-revoked";
+  installScope = installScope.installScope;
+  if ("user" !== installScope) {
+    let str4 = "available";
+    if ("guild" === installScope) {
+      str4 = "available";
+      if (true === tmp3) {
+        str4 = "unavailable-not-authorized";
+      }
     }
+    let str = str4;
+  } else {
+    str = "unavailable-authorization-revoked";
   }
   obj.profileState = str;
   return obj;
 }
 export function profileWidgetState(installScope) {
-  let str = "available";
-  if ("user" === installScope.installScope) {
-    str = "available";
-    if (true === tmp) {
-      str = "unavailable-authorization-revoked";
+  installScope = installScope.installScope;
+  if ("user" !== installScope) {
+    let str4 = "available";
+    if ("guild" === installScope) {
+      str4 = "available";
+      if (true === tmp2) {
+        str4 = "unavailable-not-authorized";
+      }
     }
+    let str = str4;
+  } else {
+    str = "unavailable-authorization-revoked";
   }
   return str;
 }

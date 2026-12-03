@@ -1,8 +1,8 @@
-// === Module 18665: conjureRemixSettingsRequest ===
+// === Module 18834: conjureRemixSettingsRequest ===
 
-// Module 18665 (conjureRemixSettingsRequest)
+// Module 18834 (conjureRemixSettingsRequest)
 import util from "util" /* 1112 */;
-import _modDef4246 from "module_4246" /* 4246 */;
+import _modDef4353 from "module_4353" /* 4353 */;
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/conjure/remix/conjureRemixSettingsRequest.tsx");
@@ -22,7 +22,7 @@ export function conjureRemixSettingsRequest(projectEvent) {
     if (0 !== settings_keys.length) {
       const obj = { keys: settings_keys, note: null };
       const intl = util.intl;
-      obj.note = intl.string(_modDef4246.F2yVHg);
+      obj.note = intl.string(_modDef4353.F2yVHg);
       tmp3 = obj;
     }
   }

@@ -1,6 +1,6 @@
-// === Module 6592: ? ===
+// === Module 6272: ? ===
 
-// Module 6592
+// Module 6272
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("../discord_assets/assets/checkpoint/2026/character/thumbnail/outfit/astronaut_stardust.png.js");

@@ -1,16 +1,16 @@
-// === Module 9407: PremiumMarketingButtonActions ===
+// === Module 10197: PremiumMarketingButtonActions ===
 
-// Module 9407 (PremiumMarketingButtonActions)
-import CollectiblesActionCreators from "CollectiblesActionCreators" /* 6311 */;
-import AnalyticsLocationDefault from "AnalyticsLocation" /* 6381 */;
-import openUserSettings from "openUserSettings" /* 8110 */;
-import premium_ProductIds from "premium/ProductIds" /* 9114 */;
-import openPremiumPlanSelectionActionSheetDefault from "openPremiumPlanSelectionActionSheet" /* 9117 */;
-import cta_button from "cta_button" /* 9172 */;
-import navigateToSocialLayerStorefrontDefault from "navigateToSocialLayerStorefront" /* 9408 */;
-import showMarketingMomentRewardScreen from "showMarketingMomentRewardScreen" /* 9410 */;
-import utils_openGiftModal from "utils/openGiftModal" /* 11115 */;
-import PromotionsStore from "PromotionsStore" /* 9163 */;
+// Module 10197 (PremiumMarketingButtonActions)
+import openPremiumPlanSelectionActionSheetDefault from "openPremiumPlanSelectionActionSheet" /* 5930 */;
+import AnalyticsLocationDefault from "AnalyticsLocation" /* 7593 */;
+import openUserSettings from "openUserSettings" /* 8164 */;
+import CollectiblesActionCreators from "CollectiblesActionCreators" /* 8239 */;
+import ProductIds from "ProductIds" /* 8503 */;
+import cta_button from "cta_button" /* 9529 */;
+import navigateToSocialLayerStorefrontDefault from "navigateToSocialLayerStorefront" /* 10198 */;
+import showMarketingMomentRewardScreen from "showMarketingMomentRewardScreen" /* 10200 */;
+import utils_openGiftModal from "utils/openGiftModal" /* 10248 */;
+import PromotionsStore from "PromotionsStore" /* 9520 */;
 
 const require = globalThis.__r;
 
@@ -98,7 +98,7 @@ export function getButtonActionHandler(giftModalDestination) {
             const result = showMarketingMomentRewardScreen.showMarketingMomentRewardScreen(length[0]);
             const tmp3Result = showMarketingMomentRewardScreen;
           }
-          tmp5 = productId === premium_ProductIds.ProductIds.PREMIUM_TIER_2_MONTHLY || productId === premium_ProductIds.ProductIds.PREMIUM_TIER_2_YEARLY;
+          tmp5 = productId === ProductIds.ProductIds.PREMIUM_TIER_2_MONTHLY || productId === ProductIds.ProductIds.PREMIUM_TIER_2_YEARLY;
         }
       };
       require("openPremiumPlanSelectionActionSheet")(obj);

@@ -1,6 +1,6 @@
-// === Module 7414: useFastestListComputedStyles ===
+// === Module 7327: useFastestListComputedStyles ===
 
-// Module 7414 (useFastestListComputedStyles)
+// Module 7327 (useFastestListComputedStyles)
 import noop from "module_19" /* 19 */;
 
 const StyleSheet = fn(17).StyleSheet;

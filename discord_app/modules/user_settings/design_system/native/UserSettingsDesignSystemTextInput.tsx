@@ -1,25 +1,24 @@
-// === Module 17453: UserSettingsDesignSystemTextInput ===
+// === Module 17620: UserSettingsDesignSystemTextInput ===
 
-// Module 17453 (UserSettingsDesignSystemTextInput)
+// Module 17620 (UserSettingsDesignSystemTextInput)
 import nativeDefault from "native" /* 575 */;
-import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5258 */;
-import Sheet_BottomSheet from "Sheet/BottomSheet" /* 5272 */;
-import Text_Text from "Text/Text" /* 5635 */;
-import components_Button_Button from "components/Button/Button" /* 5642 */;
-import Stack_Stack from "Stack/Stack" /* 6116 */;
-import Card from "Card" /* 6146 */;
-import TextIcon from "TextIcon" /* 7147 */;
-import AtIcon from "AtIcon" /* 7157 */;
-import TextInput from "TextInput" /* 7275 */;
-import Input from "Input" /* 7276 */;
-import TextField from "TextField" /* 7282 */;
-import Search_SearchBar from "Search/SearchBar" /* 7407 */;
-import TextArea from "TextArea" /* 7441 */;
-import BottomSheetTitleHeader from "BottomSheetTitleHeader" /* 7508 */;
-import IconButton from "IconButton" /* 7945 */;
-import SettingsIcon from "SettingsIcon" /* 10456 */;
-import GhostInput from "GhostInput" /* 15480 */;
-import SplitTextInput from "SplitTextInput" /* 15481 */;
+import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5579 */;
+import Stack_Stack from "Stack/Stack" /* 5669 */;
+import Text_Text from "Text/Text" /* 5670 */;
+import components_Button_Button from "components/Button/Button" /* 5684 */;
+import TextIcon from "TextIcon" /* 6705 */;
+import AtIcon from "AtIcon" /* 6715 */;
+import Card from "Card" /* 6758 */;
+import TextInput from "TextInput" /* 6869 */;
+import Input from "Input" /* 6870 */;
+import TextField from "TextField" /* 6876 */;
+import Search_SearchBar from "Search/SearchBar" /* 7320 */;
+import TextArea from "TextArea" /* 7354 */;
+import BottomSheetTitleHeader from "BottomSheetTitleHeader" /* 7551 */;
+import Sheet_BottomSheet from "Sheet/BottomSheet" /* 7552 */;
+import IconButton from "IconButton" /* 7999 */;
+import SettingsIcon from "SettingsIcon" /* 10521 */;
+import GhostInput from "GhostInput" /* 15186 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
 
@@ -184,7 +183,7 @@ const ScrollView = fn(17).ScrollView;
 const jsxProd = fn(21);
 ({ jsx: closure_6, jsxs: metroImportDefault } = jsxProd);
 let closure_8 = ["US +1", "CA +1", "GB +44", "JP +81"];
-const createStyles = fn(5044);
+const createStyles = fn(5151);
 let obj2 = { container: { padding: 16 }, sample: { backgroundColor: nativeDefault.colors.BACKGROUND_BASE_LOW, borderRadius: nativeDefault.radii.xl } };
 let closure_9 = createStyles.createStyles(obj2);
 const size = fn(2);
@@ -196,7 +195,7 @@ export default function UserSettingsDesignSystemTextInput() {
   const obj3 = { children: null };
   items = [timestampProducer(TextInput.TextInput, { label: "Input Label", placeholder: "Placeholder text", description: "Descriptions give context for the input.", errorMessage: "Error messages communicate invalid states." }), timestampProducer(TextArea.TextArea, { label: "Text Area", maxLength: 100, placeholder: "Multiline inputs use TextArea" }), timestampProducer(TextInput.TextInput, { label: "Password", secureTextEntry: true, placeholder: "Password", clearable: true }), timestampProducer(TextInput.TextInput, { label: "Required Field", placeholder: "Placeholder", description: "Required inputs are indicated with an asterisk.", required: true })];
   obj3.children = items;
-  const items1 = [metroImportDefault(Sample, obj3), timestampProducer(Text_Text.Text, { variant: "heading-lg/semibold", children: "Sizing" }), timestampProducer(Text_Text.Text, { variant: "body-md/normal", children: "All inputs except TextArea accept a size prop, either sm, md, or lg. By default, inputs will use the large variant." }), , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , ];
+  const items1 = [metroImportDefault(Sample, obj3), timestampProducer(Text_Text.Text, { variant: "heading-lg/semibold", children: "Sizing" }), timestampProducer(Text_Text.Text, { variant: "body-md/normal", children: "All inputs except TextArea accept a size prop, either sm, md, or lg. By default, inputs will use the large variant." }), , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , ];
   const obj4 = { children: null };
   const items2 = [timestampProducer(TextInput.TextInput, { label: "Small", size: "sm" }), timestampProducer(TextInput.TextInput, { label: "Medium", size: "md" }), timestampProducer(TextInput.TextInput, { label: "Large (default)" })];
   obj4.children = items2;
@@ -290,7 +289,7 @@ export default function UserSettingsDesignSystemTextInput() {
   };
   items1[37] = timestampProducer(Sample, obj20);
   items1[38] = timestampProducer(Text_Text.Text, { variant: "heading-lg/semibold", children: "Static and Pressable Leading Attachments" });
-  items1[39] = timestampProducer(Text_Text.Text, { variant: "body-md/normal", children: "Static leading attachments are muted. Passing leadingPressableProps gives them the value color, and pressable leading text is also separated from the value by a divider. Compare the pressable text with the deprecated SplitTextInput below." });
+  items1[39] = timestampProducer(Text_Text.Text, { variant: "body-md/normal", children: "Static leading attachments are muted. Passing leadingPressableProps gives them the value color, and pressable leading text is also separated from the value by a divider." });
   const obj22 = { children: null };
   const items6 = [timestampProducer(TextInput.TextInput, { label: "TextInput: static leading text", leadingText: "https://", placeholder: "discord.com" }), timestampProducer(CountryCodeExample, { label: "TextInput: pressable leading text" }), , , ];
   const obj17 = { children: timestampProducer(TextArea.TextArea, { label: "Limited length", maxLength: 124 }) };
@@ -322,14 +321,8 @@ export default function UserSettingsDesignSystemTextInput() {
   items6[4] = timestampProducer(PhoneOrEmailExample, {});
   obj22.children = items6;
   items1[40] = metroImportDefault(Sample, obj22);
-  items1[41] = timestampProducer(Text_Text.Text, { variant: "heading-lg/semibold", children: "Split Text Input (Deprecated)" });
-  items1[42] = timestampProducer(Text_Text.Text, { variant: "body-md/normal", children: "SplitTextInput is deprecated and should not be used in new work; use TextInput with pressable leading text instead. It's kept here for comparison." });
-  const obj25 = { children: null };
-  const items7 = [timestampProducer(SplitTextInput.SplitTextInput, { label: "SplitTextInput (deprecated)", placeholder: "Phone number", leadingText: "US +1", leadingPressableProps: { accessibilityLabel: "Country code US +1" } }), timestampProducer(SplitTextInput.SplitTextInput, { label: "Small", size: "sm", placeholder: "Placeholder", leadingText: "Click", leadingPressableProps: { accessibilityLabel: "Click" } }), timestampProducer(SplitTextInput.SplitTextInput, { label: "Medium", size: "md", placeholder: "Placeholder", leadingText: "Me", leadingPressableProps: { accessibilityLabel: "Me" } }), timestampProducer(SplitTextInput.SplitTextInput, { label: "Large", size: "lg", placeholder: "Placeholder", leadingText: "Here", leadingPressableProps: { accessibilityLabel: "Here" } })];
-  obj25.children = items7;
-  items1[43] = metroImportDefault(Sample, obj25);
-  items1[44] = timestampProducer(Text_Text.Text, { variant: "heading-lg/semibold", children: "Data Types" });
-  items1[45] = timestampProducer(Text_Text.Text, { variant: "body-md/normal", children: "Many special input types will have their own components. All inputs use a similar interface and support roughly the same set of props for styling and functionality. Examples will be added as these different types get implemented." });
+  items1[41] = timestampProducer(Text_Text.Text, { variant: "heading-lg/semibold", children: "Data Types" });
+  items1[42] = timestampProducer(Text_Text.Text, { variant: "body-md/normal", children: "Many special input types will have their own components. All inputs use a similar interface and support roughly the same set of props for styling and functionality. Examples will be added as these different types get implemented." });
   obj2.children = items1;
   obj.children = metroImportDefault(Stack_Stack.Stack, obj2);
   return timestampProducer(ScrollView, obj);

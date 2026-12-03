@@ -1,8 +1,8 @@
-// === Module 7298: NativeTextInput ===
+// === Module 6892: NativeTextInput ===
 
-// Module 7298 (NativeTextInput)
+// Module 6892 (NativeTextInput)
 import noop from "module_19" /* 19 */;
-import subscribeToKeyboardUIStore from "subscribeToKeyboardUIStore" /* 1498 */;
+import subscribeToKeyboardUIStore from "subscribeToKeyboardUIStore" /* 1499 */;
 
 const require = globalThis.__r;
 

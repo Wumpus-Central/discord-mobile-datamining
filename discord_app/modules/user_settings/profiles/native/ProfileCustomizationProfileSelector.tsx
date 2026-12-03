@@ -1,18 +1,18 @@
-// === Module 16079: ProfileCustomizationProfileSelector ===
+// === Module 16228: ProfileCustomizationProfileSelector ===
 
-// Module 16079 (ProfileCustomizationProfileSelector)
+// Module 16228 (ProfileCustomizationProfileSelector)
 import nativeDefault from "native" /* 575 */;
-import markAccessibilityFocusDefault from "markAccessibilityFocus" /* 6052 */;
-import GuildIconDefault from "GuildIcon" /* 7053 */;
+import markAccessibilityFocusDefault from "markAccessibilityFocus" /* 5595 */;
+import GuildIconDefault from "GuildIcon" /* 6609 */;
 import noop from "module_19" /* 19 */;
 
 const require = globalThis.__r;
 
 const require = fn;
 const View = fn(17).View;
-let closure_4 = fn(16080).PROFILE_SELECTOR_ACTION_SHEET_KEY;
+let closure_4 = fn(16229).PROFILE_SELECTOR_ACTION_SHEET_KEY;
 const jsx = fn(21).jsx;
-const createStyles = fn(5044);
+const createStyles = fn(5151);
 let obj2 = { container: { paddingTop: nativeDefault.space.PX_4, paddingHorizontal: nativeDefault.space.PX_16, paddingBottom: nativeDefault.space.PX_16 } };
 let closure_6 = createStyles.createStyles(obj2);
 const size = fn(2);
@@ -32,16 +32,16 @@ export default function ProfileCustomizationProfileSelector(guild) {
   }
   const obj2 = { label: name, labelLineClamp: 1, icon: null, trailing: null, accessibilityLabel: null, accessibilityHint: null, onPress: null };
   if (null != guild) {
-    const obj3 = { guild, size: tmp3(7053).GuildIconSizes.XSMALL };
-    let tmpResult = jsx(GuildIconDefault, { guild, size: tmp3(7053).GuildIconSizes.XSMALL });
+    const obj3 = { guild, size: tmp3(6609).GuildIconSizes.XSMALL };
+    let tmpResult = jsx(GuildIconDefault, { guild, size: tmp3(6609).GuildIconSizes.XSMALL });
     let tmp8 = importDefault;
   } else {
     const obj4 = { size: "md", color: nativeDefault.colors.ICON_DEFAULT };
-    tmpResult = jsx(tmp3(11664).ClydeIcon, { size: "md", color: nativeDefault.colors.ICON_DEFAULT });
+    tmpResult = jsx(tmp3(10340).ClydeIcon, { size: "md", color: nativeDefault.colors.ICON_DEFAULT });
     tmp8 = importDefault;
   }
   obj2.icon = tmpResult;
-  obj2.trailing = jsx(guild(9818).ChevronSmallDownIcon, { size: "sm", color: tmp8(575).colors.ICON_SUBTLE });
+  obj2.trailing = jsx(guild(12685).ChevronSmallDownIcon, { size: "sm", color: tmp8(575).colors.ICON_SUBTLE });
   const intl2 = tmp3(1112).intl;
   let name1;
   if (guild != null) {
@@ -68,7 +68,7 @@ export default function ProfileCustomizationProfileSelector(guild) {
       require("ActionSheetActionCreators").openLazy(guild(paths[15])(paths[14], paths.paths), closure_2_4, { selectedGuildId: id, onSelectMainProfile, onSelectGuild });
     });
   };
-  obj6.children = jsx(guild(6145).TableRow, { label: name, labelLineClamp: 1, icon: null, trailing: null, accessibilityLabel: null, accessibilityHint: null, onPress: null });
-  obj.children = jsx(guild(6141).TableRowGroup, { hasIcons: true, children: null });
+  obj6.children = jsx(guild(6756).TableRow, { label: name, labelLineClamp: 1, icon: null, trailing: null, accessibilityLabel: null, accessibilityHint: null, onPress: null });
+  obj.children = jsx(guild(6847).TableRowGroup, { hasIcons: true, children: null });
   return <View style={closure_6().container}>{null}</View>;
 };

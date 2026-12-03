@@ -1,6 +1,6 @@
-// === Module 8535: sanitizeThreadName ===
+// === Module 9096: sanitizeThreadName ===
 
-// Module 8535 (sanitizeThreadName)
+// Module 9096 (sanitizeThreadName)
 import size from "module_2" /* 2 */;
 
 const re0 = /\r\n|[\r\n]/g;

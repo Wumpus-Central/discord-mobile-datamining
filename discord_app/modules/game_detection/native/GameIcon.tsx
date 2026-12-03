@@ -1,12 +1,12 @@
-// === Module 7520: GameIcon ===
+// === Module 7576: GameIcon ===
 
-// Module 7520 (GameIcon)
+// Module 7576 (GameIcon)
 import nativeDefault from "native" /* 575 */;
-import FastImageDefault from "FastImage" /* 5731 */;
-import _modDef7521 from "module_7521" /* 7521 */;
-import _modDef7522 from "module_7522" /* 7522 */;
-import _modDef7523 from "module_7523" /* 7523 */;
-import _modDef7524 from "module_7524" /* 7524 */;
+import FastImageDefault from "FastImage" /* 5864 */;
+import _modDef7577 from "module_7577" /* 7577 */;
+import _modDef7578 from "module_7578" /* 7578 */;
+import _modDef7579 from "module_7579" /* 7579 */;
+import _modDef7580 from "module_7580" /* 7580 */;
 import noop from "module_19" /* 19 */;
 
 class GameIcon {
@@ -83,7 +83,7 @@ const PremiumSubscriptionSKUs = fn(1390).PremiumSubscriptionSKUs;
 const jsx = fn(21).jsx;
 const GameIconSizes = { SIZE_24: "size_24", SMALL: "small", NORMAL: "normal", LARGE: "large" };
 let obj2 = { [GameIconSizes.SIZE_24]: 24, [GameIconSizes.SMALL]: 32, [GameIconSizes.NORMAL]: 48, [GameIconSizes.LARGE]: 80 };
-const createStyles = fn(5044);
+const createStyles = fn(5151);
 let obj4 = { gameIcon: { justifyContent: "center", alignItems: "center" }, size24: null, small: null, normal: null, large: null, placeholder: null, entityWrapper: null };
 let size = { width: obj2.size_24, height: obj2.size_24, borderRadius: nativeDefault.radii.sm };
 obj4.size24 = size;

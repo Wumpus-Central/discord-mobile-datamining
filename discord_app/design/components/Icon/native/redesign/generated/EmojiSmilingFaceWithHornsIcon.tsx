@@ -1,9 +1,9 @@
-// === Module 17019: EmojiSmilingFaceWithHornsIcon ===
+// === Module 17187: EmojiSmilingFaceWithHornsIcon ===
 
-// Module 17019 (EmojiSmilingFaceWithHornsIcon)
+// Module 17187 (EmojiSmilingFaceWithHornsIcon)
 import nativeDefault from "native" /* 575 */;
-import BaseIconImage from "BaseIconImage" /* 5730 */;
-import _mod17020 from "module_17020" /* 17020 */;
+import BaseIconImage from "BaseIconImage" /* 5863 */;
+import _mod17188 from "module_17188" /* 17188 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
@@ -18,5 +18,5 @@ export function EmojiSmilingFaceWithHornsIcon(color) {
   }
   const merged = Object.assign(color, Object.assign({ style: 0, color: 0 }));
   const merged1 = Object.assign(merged);
-  return jsx(BaseIconImage.BaseIconImage, { source: _mod17020, color: INTERACTIVE_ICON_DEFAULT, style: color.style });
+  return jsx(BaseIconImage.BaseIconImage, { source: _mod17188, color: INTERACTIVE_ICON_DEFAULT, style: color.style });
 }

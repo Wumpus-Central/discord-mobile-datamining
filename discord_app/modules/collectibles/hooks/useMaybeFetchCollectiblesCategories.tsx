@@ -1,9 +1,9 @@
-// === Module 9426: useMaybeFetchCollectiblesCategories ===
+// === Module 10207: useMaybeFetchCollectiblesCategories ===
 
-// Module 9426 (useMaybeFetchCollectiblesCategories)
-import _modDef9427 from "module_9427" /* 9427 */;
+// Module 10207 (useMaybeFetchCollectiblesCategories)
+import _modDef10208 from "module_10208" /* 10208 */;
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/collectibles/hooks/useMaybeFetchCollectiblesCategories.tsx");
 
-export default _modDef9427;
+export default _modDef10208;

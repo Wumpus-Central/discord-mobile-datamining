@@ -1,12 +1,12 @@
-// === Module 6952: ActiveThreadsStore ===
+// === Module 6071: ActiveThreadsStore ===
 
-// Module 6952 (ActiveThreadsStore)
+// Module 6071 (ActiveThreadsStore)
 import SnowflakeUtilsDefault from "SnowflakeUtils" /* 11 */;
 import applyDefault from "apply" /* 12 */;
 import initializeDefault from "initialize" /* 504 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
-import ChannelRecord from "ChannelRecord" /* 4897 */;
-import ChannelStore from "ChannelStore" /* 4893 */;
+import ChannelRecord from "ChannelRecord" /* 5004 */;
+import ChannelStore from "ChannelStore" /* 5000 */;
 import size from "module_2" /* 2 */;
 
 function handleThreadCreateOrUpdate(channel) {
@@ -89,8 +89,8 @@ prototype["isActive"] = function isActive(guild_id, id, arg2) {
   }
   return tmp;
 };
-prototype["getThreadsForGuild"] = function getThreadsForGuild(guild_id) {
-  let tmp = dependencyMap[guild_id];
+prototype["getThreadsForGuild"] = function getThreadsForGuild(guildId) {
+  let tmp = dependencyMap[guildId];
   if (tmp == null) {
     tmp = closure_8;
   }

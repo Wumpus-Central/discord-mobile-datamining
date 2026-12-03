@@ -1,16 +1,16 @@
-// === Module 12586: AppealIngestionFreeTextAppealReasonActionSheet ===
+// === Module 12323: AppealIngestionFreeTextAppealReasonActionSheet ===
 
-// Module 12586 (AppealIngestionFreeTextAppealReasonActionSheet)
+// Module 12323 (AppealIngestionFreeTextAppealReasonActionSheet)
 import nativeDefault from "native" /* 575 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
-import SafetyHubStore from "SafetyHubStore" /* 7913 */;
+import SafetyHubStore from "SafetyHubStore" /* 7967 */;
 
 const require = fn;
 const View = fn(17).View;
 const jsxProd = fn(21);
 ({ jsx: closure_6, jsxs: metroImportDefault } = jsxProd);
-const createStyles = fn(5044);
+const createStyles = fn(5151);
 let obj2 = { footerText: { textAlign: "center" }, textArea: { marginTop: -16, marginBottom: 36 }, separator: { height: 1, backgroundColor: nativeDefault.colors.BORDER_SUBTLE, marginHorizontal: -16 }, closeIcon: { alignSelf: "flex-end", flexDirection: "row", marginBottom: -26 } };
 let closure_8 = createStyles.createStyles(obj2);
 const size = fn(2);
@@ -34,18 +34,21 @@ export default function AppealIngestionFreeTextAppealReasonActionSheet(onPress) 
   const obj = onSave(value[7]);
   const obj2 = { startExpanded: true, children: null };
   const obj3 = { spacing: 16, children: null };
-  const stringResult1 = intl3.string(onSave(value[8]).t["Rk+uJx"]);
-  const items1 = [closure_6(onSave(value[11]).PressableOpacity, { onPress: onPress.onClose, style: tmp.closeIcon, children: closure_6(onSave(value[12]).XSmallIcon, { size: "md" }) }), closure_6(onSave(value[13]).AppealIngestionModalHeader, { headerText: stringResult, subHeaderText: stringResult1 }), , , , ];
-  const obj5 = { maxLength: 1024, placeholder: null, containerStyle: null, value: null, onChange: null };
+  const obj4 = { onPress: onPress.onClose, style: tmp.closeIcon, accessibilityRole: "button", accessibilityLabel: null, children: null };
   const intl4 = tmp2(tmp3[8]).intl;
-  obj5.placeholder = intl4.string(onSave(value[8]).t.bQrZIN);
+  obj4.accessibilityLabel = intl4.string(onSave(value[8]).t.cpT0Cq);
+  obj4.children = closure_6(onSave(value[12]).XSmallIcon, { size: "md" });
+  const items1 = [closure_6(onSave(value[11]).PressableOpacity, obj4), closure_6(onSave(value[13]).AppealIngestionModalHeader, { headerText: stringResult, subHeaderText: intl3.string(onSave(value[8]).t["Rk+uJx"]) }), , , , ];
+  const obj5 = { maxLength: 1024, placeholder: null, containerStyle: null, value: null, onChange: null };
+  const intl5 = tmp2(tmp3[8]).intl;
+  obj5.placeholder = intl5.string(onSave(value[8]).t.bQrZIN);
   obj5.containerStyle = tmp.textArea;
   obj5.value = value;
   items1[2] = closure_6(onSave(value[14]).TextArea, obj5);
   items1[3] = closure_6(View, { style: tmp.separator });
   const obj7 = { variant: "body-xs/medium", color: "text-default", style: tmp.footerText, children: null };
-  const intl5 = tmp2(tmp3[8]).intl;
-  obj7.children = intl5.string(onSave(value[8]).t.xfNY3L);
+  const intl6 = tmp2(tmp3[8]).intl;
+  obj7.children = intl6.string(onSave(value[8]).t.xfNY3L);
   items1[4] = closure_6(onSave(value[15]).Text, obj7);
   const obj8 = {
     onPress() {
@@ -53,8 +56,8 @@ export default function AppealIngestionFreeTextAppealReasonActionSheet(onPress) 
     },
     text: null
   };
-  const intl6 = tmp2(tmp3[8]).intl;
-  obj8.text = intl6.string(onSave(value[8]).t["R3BPH+"]);
+  const intl7 = tmp2(tmp3[8]).intl;
+  obj8.text = intl7.string(onSave(value[8]).t["R3BPH+"]);
   items1[5] = closure_6(onSave(value[16]).Button, obj8);
   obj3.children = items1;
   obj2.children = closure_7(onSave(value[10]).Stack, obj3);

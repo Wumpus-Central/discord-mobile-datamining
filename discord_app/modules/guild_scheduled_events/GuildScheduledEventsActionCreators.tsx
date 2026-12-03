@@ -1,20 +1,20 @@
-// === Module 8480: GuildScheduledEventsActionCreators ===
+// === Module 9042: GuildScheduledEventsActionCreators ===
 
-// Module 8480 (GuildScheduledEventsActionCreators)
+// Module 9042 (GuildScheduledEventsActionCreators)
 import SnowflakeUtilsDefault from "SnowflakeUtils" /* 11 */;
 import router_utils from "router_utils" /* 1098 */;
 import HTTPUtils from "HTTPUtils" /* 1286 */;
-import SelectedChannelActionCreatorsDefault from "SelectedChannelActionCreators" /* 6798 */;
-import EditGuildEventUtils from "EditGuildEventUtils" /* 8481 */;
-import guildEventEmbedFetchQueue from "guildEventEmbedFetchQueue" /* 8484 */;
+import SelectedChannelActionCreatorsDefault from "SelectedChannelActionCreators" /* 5980 */;
+import EditGuildEventUtils from "EditGuildEventUtils" /* 9043 */;
+import guildEventEmbedFetchQueue from "guildEventEmbedFetchQueue" /* 9046 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
-import GuildScheduledEventStore from "GuildScheduledEventStore" /* 5776 */;
+import GuildScheduledEventStore from "GuildScheduledEventStore" /* 5780 */;
 
 const require = globalThis.__r;
 
 require = fn;
-const GuildScheduledEventsConstants = fn(4899);
+const GuildScheduledEventsConstants = fn(5006);
 ({ ENTITY_TYPES_REQUIRED_CHANNEL_ID: closure_6, ENTITY_TYPES_REQUIRED_ENTITY_METADATA: metroImportDefault, GuildScheduledEventStatus: closure_8, MAX_RSVP_USER_DISPLAY_COUNT: closure_9 } = GuildScheduledEventsConstants);
 const Constants = fn(1071);
 ({ Endpoints: closure_10, Routes: closure_11 } = Constants);
@@ -81,7 +81,7 @@ export default {
       return applyArgumentsResult;
     }
     closure_4 = async function _fetch() {
-      await tmp5(5804).httpGetWithCountryCodeQuery({ url: closure_1_10.GUILD_EVENT(closure_2_0, closure_2_1), rejectWithError: tmp5(1286).rejectWithMigratedError() });
+      await tmp5(5898).httpGetWithCountryCodeQuery({ url: closure_1_10.GUILD_EVENT(closure_2_0, closure_2_1), rejectWithError: tmp5(1286).rejectWithMigratedError() });
       const body = value.body;
       tmp2(572).dispatch({ type: "FETCH_GUILD_EVENT", guildScheduledEvent: body });
       return body;
@@ -107,7 +107,7 @@ export default {
   fetchGuildEventsForGuild(guild_id) {
     closure_0 = guild_id;
     return (async () => {
-      await tmp5(5804).httpGetWithCountryCodeQuery({ url: closure_1_10.GUILD_EVENTS_FOR_GUILD(tmp5), rejectWithError: tmp5(1286).rejectWithMigratedError() });
+      await tmp5(5898).httpGetWithCountryCodeQuery({ url: closure_1_10.GUILD_EVENTS_FOR_GUILD(tmp5), rejectWithError: tmp5(1286).rejectWithMigratedError() });
       const body = value.body;
       tmp2(572).dispatch({ type: "FETCH_GUILD_EVENTS_FOR_GUILD", guildId: closure_129_0, guildScheduledEvents: body });
       return body;

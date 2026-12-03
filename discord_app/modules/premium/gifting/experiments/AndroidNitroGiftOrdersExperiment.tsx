@@ -1,6 +1,6 @@
-// === Module 9233: AndroidNitroGiftOrdersExperiment ===
+// === Module 10265: AndroidNitroGiftOrdersExperiment ===
 
-// Module 9233 (AndroidNitroGiftOrdersExperiment)
+// Module 10265 (AndroidNitroGiftOrdersExperiment)
 import ApexExperiment from "ApexExperiment" /* 1452 */;
 import size from "module_2" /* 2 */;
 

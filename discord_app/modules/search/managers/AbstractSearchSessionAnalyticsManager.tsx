@@ -1,8 +1,10 @@
-// === Module 13324: AbstractSearchSessionAnalyticsManager ===
+// === Module 13073: AbstractSearchSessionAnalyticsManager ===
 
-// Module 13324 (AbstractSearchSessionAnalyticsManager)
+// Module 13073 (AbstractSearchSessionAnalyticsManager)
 import v1 from "v1" /* 1270 */;
-import SearchUtils from "SearchUtils" /* 13302 */;
+import isSupportedSearchContext from "isSupportedSearchContext" /* 13056 */;
+import SearchUtils from "SearchUtils" /* 13057 */;
+import SmartSearchExperiments from "SmartSearchExperiments" /* 13074 */;
 import size from "module_2" /* 2 */;
 
 let result = size.fileFinishedImporting("modules/search/managers/AbstractSearchSessionAnalyticsManager.tsx");
@@ -68,11 +70,28 @@ prototype["refreshQueryId"] = function refreshQueryId(searchContext) {
   const obj = { searchQueryId: v1.v4() };
   this.setSession(searchContext, obj);
 };
-prototype["initialize"] = function initialize(arg0) {
-  items = [arg0, ...HermesBuiltin.copyRestArgs()];
+prototype["initialize"] = function initialize(guildId) {
+  const substr = [...arguments].slice();
+  let enabled = isSupportedSearchContext.isSupportedSearchContext(guildId);
+  if (enabled) {
+    enabled = SmartSearchExperiments.guildIsDiscoverable(guildId.guildId);
+    const tmp2Result = SmartSearchExperiments;
+  }
+  if (enabled) {
+    const NlpSearchGuildExperiment = SmartSearchExperiments.NlpSearchGuildExperiment;
+    const obj2 = { guildId: guildId.guildId, location: "guild_search_opened" };
+    enabled = NlpSearchGuildExperiment.getConfig(obj2, { autoTrackExposure: false }).enabled;
+  }
+  if (enabled) {
+    const NlpSearchUserExperiment = SmartSearchExperiments.NlpSearchUserExperiment;
+    const config = NlpSearchUserExperiment.getConfig({ location: "guild_search_opened" });
+  }
+  items = [guildId, ...substr];
   this._initialize.apply(items);
-  const obj = { sessionId: v1.v4(), searchQueryId: null };
-  this.setSession(arg0, obj);
+  const obj3 = { sessionId: null, searchQueryId: null };
+  obj3.sessionId = v1.v4();
+  this.setSession(guildId, obj3);
+  const tmp2Result2 = v1;
 };
 prototype["terminate"] = function terminate(searchContext) {
   this._terminate(searchContext);

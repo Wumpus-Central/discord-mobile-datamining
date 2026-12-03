@@ -1,19 +1,19 @@
-// === Module 9406: MarketingPageBannerTile ===
+// === Module 10196: MarketingPageBannerTile ===
 
-// Module 9406 (MarketingPageBannerTile)
+// Module 10196 (MarketingPageBannerTile)
 import nativeDefault from "native" /* 575 */;
-import LinkingDefault from "Linking" /* 5723 */;
-import FastImageDefault from "FastImage" /* 5731 */;
-import useTrackImpressionDefault from "useTrackImpression" /* 6117 */;
-import useAnalyticsLocationsDefault from "useAnalyticsLocations" /* 6380 */;
-import NitroUpsellButtonDefault from "NitroUpsellButton" /* 9637 */;
+import useTrackImpressionDefault from "useTrackImpression" /* 5677 */;
+import LinkingDefault from "Linking" /* 5856 */;
+import FastImageDefault from "FastImage" /* 5864 */;
+import useAnalyticsLocationsDefault from "useAnalyticsLocations" /* 7566 */;
+import NitroUpsellButtonDefault from "NitroUpsellButton" /* 9941 */;
 import noop from "module_19" /* 19 */;
 
 const require = fn;
 const View = fn(17).View;
 const jsxProd = fn(21);
 ({ jsx: closure_4, jsxs: hasOwnProperty } = jsxProd);
-const createStyles = fn(5044);
+const createStyles = fn(5151);
 let obj2 = { container: { width: "100%" }, card: { display: "flex", width: "100%", flexDirection: "column", justifyContent: "flex-start", padding: nativeDefault.space.PX_16, borderRadius: nativeDefault.radii.lg, backgroundColor: nativeDefault.colors.BACKGROUND_SECONDARY_ALT, overflow: "hidden" }, image: null, bodyText: null, ctaButton: null };
 let size = { width: "100%", maxWidth: 317, height: 144, borderRadius: nativeDefault.radii.md, marginBottom: nativeDefault.space.PX_16, padding: nativeDefault.space.PX_8, alignSelf: "center" };
 obj2.image = size;
@@ -62,17 +62,17 @@ export default function MarketingPageBannerTile(bannerFields) {
   obj2.analyticsPage = analyticsPage;
   obj2.onPaymentSuccess = onPaymentSuccess;
   obj2.onPaymentDismiss = onPaymentDismiss;
-  const obj = helpArticleLinkProps(9407);
+  const obj = helpArticleLinkProps(10197);
   const obj3 = { type: null, name: null, properties: null };
-  const buttonActionHandler = helpArticleLinkProps(9407).getButtonActionHandler(obj2);
+  const buttonActionHandler = helpArticleLinkProps(10197).getButtonActionHandler(obj2);
   obj3.type = helpArticleLinkProps(1265).ImpressionTypes.VIEW;
   obj3.name = helpArticleLinkProps(1265).ImpressionNames.PREMIUM_MARKETING_COMPONENT;
   obj3.properties = { component_type: componentType, component_id: componentId, promotion_id: promotionId };
   useTrackImpressionDefault(obj3);
   const tmp2Result = useTrackImpressionDefault;
-  const formatStringWithCommonPremiumParams = helpArticleLinkProps(13879).useFormatStringWithCommonPremiumParams(bannerFields.body);
-  const tmp4Result = helpArticleLinkProps(13879);
-  helpArticleLinkProps = helpArticleLinkProps(13879).getHelpArticleLinkProps(bannerFields.helpArticle, bannerFields.helpArticleId);
+  const formatStringWithCommonPremiumParams = helpArticleLinkProps(13684).useFormatStringWithCommonPremiumParams(bannerFields.body);
+  const tmp4Result = helpArticleLinkProps(13684);
+  helpArticleLinkProps = helpArticleLinkProps(13684).getHelpArticleLinkProps(bannerFields.helpArticle, bannerFields.helpArticleId);
   const obj4 = { style: null, children: null };
   items = [tmp.container, style];
   obj4.style = items;
@@ -87,7 +87,7 @@ export default function MarketingPageBannerTile(bannerFields) {
     obj6.style = tmp.image;
     tmp14Result = closure_4(FastImageDefault, obj6);
   }
-  const items2 = [tmp14Result, closure_4(helpArticleLinkProps(5635).Text, { color: "mobile-text-heading-primary", variant: "body-lg/semibold", children: bannerFields.header }), , ];
+  const items2 = [tmp14Result, closure_4(helpArticleLinkProps(5670).Text, { color: "mobile-text-heading-primary", variant: "body-lg/semibold", children: bannerFields.header }), , ];
   const obj9 = { color: "mobile-text-heading-primary", variant: "body-sm/medium", style: tmp.bodyText, children: null };
   const items3 = [formatStringWithCommonPremiumParams, " ", ];
   let tmp14Result3 = null != helpArticleLinkProps;
@@ -101,11 +101,11 @@ export default function MarketingPageBannerTile(bannerFields) {
         },
       children: helpArticleLinkProps.linkText
     };
-    tmp14Result3 = closure_4(tmp4(5635).Text, obj10);
+    tmp14Result3 = closure_4(tmp4(5670).Text, obj10);
   }
   items3[2] = tmp14Result3;
   obj9.children = items3;
-  items2[2] = closure_5(helpArticleLinkProps(5635).Text, obj9);
+  items2[2] = closure_5(helpArticleLinkProps(5670).Text, obj9);
   let tmp14Result4 = null != bannerFields.button;
   if (tmp14Result4) {
     const obj11 = { style: tmp.ctaButton, children: null };

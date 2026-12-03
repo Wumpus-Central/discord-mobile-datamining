@@ -1,6 +1,6 @@
-// === Module 5233: ZustandStore ===
+// === Module 5739: ZustandStore ===
 
-// Module 5233 (ZustandStore)
+// Module 5739 (ZustandStore)
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;
@@ -13,7 +13,7 @@ const result = size.fileFinishedImporting("lib/ZustandStore.tsx");
 export function createZustandStore(arg0) {
   _require = arg0;
   let obj = require("module_1259");
-  dependencyMap = obj.createWithEqualityFn(require("module_5234").subscribeWithSelector((arg0, arg1, arg2) => {
+  dependencyMap = obj.createWithEqualityFn(require("module_5740").subscribeWithSelector((arg0, arg1, arg2) => {
     closure_0 = arg0;
     return closure_0((arg0) => {
       closure_0 = arg0;
@@ -40,8 +40,8 @@ export function createZustandStore(arg0) {
       }
       return tmp2;
     },
-    useField(blocklist) {
-      closure_0 = blocklist;
+    useField(subsection) {
+      closure_0 = subsection;
       let tmp = arg1;
       if (arg1 === undefined) {
         tmp = defaultStatesAreEqual;

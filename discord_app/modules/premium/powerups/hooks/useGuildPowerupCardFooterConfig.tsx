@@ -1,14 +1,14 @@
-// === Module 13531: useGuildPowerupCardFooterConfig ===
+// === Module 13284: useGuildPowerupCardFooterConfig ===
 
-// Module 13531 (useGuildPowerupCardFooterConfig)
-import useGuildPowerupRollbackEnabledDefault from "useGuildPowerupRollbackEnabled" /* 13492 */;
-import usePowerupActiveStatusDefault from "usePowerupActiveStatus" /* 13498 */;
-import GuildStore from "GuildStore" /* 4915 */;
+// Module 13284 (useGuildPowerupCardFooterConfig)
+import useGuildPowerupRollbackEnabledDefault from "useGuildPowerupRollbackEnabled" /* 13246 */;
+import usePowerupActiveStatusDefault from "usePowerupActiveStatus" /* 13251 */;
+import GuildStore from "GuildStore" /* 5022 */;
 
 const require = globalThis.__r;
 
 const require = fn;
-const GuildPowerupsConstants = fn(8299);
+const GuildPowerupsConstants = fn(8415);
 ({ GUILD_POWERUP_CONFIGURABLE_SKUS_DESKTOP, GUILD_POWERUP_CONFIGURABLE_SKUS_MOBILE: closure_4, PowerupActiveStatusType: hasOwnProperty } = GuildPowerupsConstants);
 const GuildFeatures = fn(1071).GuildFeatures;
 const size = fn(2);

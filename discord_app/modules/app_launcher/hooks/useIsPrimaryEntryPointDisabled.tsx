@@ -1,13 +1,13 @@
-// === Module 13116: useIsPrimaryEntryPointDisabled ===
+// === Module 12869: useIsPrimaryEntryPointDisabled ===
 
-// Module 13116 (useIsPrimaryEntryPointDisabled)
+// Module 12869 (useIsPrimaryEntryPointDisabled)
 import util from "util" /* 1112 */;
 import PlatformUtils from "PlatformUtils" /* 1380 */;
-import getPlatformDefault from "getPlatform" /* 5695 */;
-import ActivitiesInTextUtils from "ActivitiesInTextUtils" /* 10110 */;
-import getEmbeddedActivityLaunchability from "getEmbeddedActivityLaunchability" /* 10127 */;
-import useActivityShelfItem from "useActivityShelfItem" /* 13029 */;
-import ApplicationRecord from "ApplicationRecord" /* 2144 */;
+import getPlatformDefault from "getPlatform" /* 11991 */;
+import ActivitiesInTextUtils from "ActivitiesInTextUtils" /* 12017 */;
+import getEmbeddedActivityLaunchability from "getEmbeddedActivityLaunchability" /* 12695 */;
+import useActivityShelfItem from "useActivityShelfItem" /* 12776 */;
+import ApplicationRecord from "ApplicationRecord" /* 2145 */;
 
 require = fn;
 const size = fn(2);

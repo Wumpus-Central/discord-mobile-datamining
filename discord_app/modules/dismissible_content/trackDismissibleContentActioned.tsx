@@ -1,15 +1,15 @@
-// === Module 5704: trackDismissibleContentActioned ===
+// === Module 15633: trackDismissibleContentActioned ===
 
-// Module 5704 (trackDismissibleContentActioned)
+// Module 15633 (trackDismissibleContentActioned)
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1257 */;
-import dismissible_content from "dismissible_content" /* 4877 */;
-import DismissibleContentFatigueConfig from "DismissibleContentFatigueConfig" /* 4881 */;
-import DismissibleContentFrameworkActionCreators from "DismissibleContentFrameworkActionCreators" /* 5703 */;
+import dismissible_content from "dismissible_content" /* 4984 */;
+import DismissibleContentFatigueConfig from "DismissibleContentFatigueConfig" /* 4988 */;
+import DismissibleContentFrameworkActionCreators from "DismissibleContentFrameworkActionCreators" /* 10589 */;
 import _slicedToArray from "module_32" /* 32 */;
-import DismissibleContentFrameworkStore from "DismissibleContentFrameworkStore" /* 4880 */;
+import DismissibleContentFrameworkStore from "DismissibleContentFrameworkStore" /* 4987 */;
 
 require = fn;
-const getCurrentlyShownCounts = fn(4885).getCurrentlyShownCounts;
+const getCurrentlyShownCounts = fn(4992).getCurrentlyShownCounts;
 const AnalyticEvents = fn(1071).AnalyticEvents;
 const size = fn(2);
 const result = size.fileFinishedImporting("modules/dismissible_content/trackDismissibleContentActioned.tsx");

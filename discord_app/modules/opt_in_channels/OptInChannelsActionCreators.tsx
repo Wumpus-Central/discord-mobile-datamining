@@ -1,20 +1,20 @@
-// === Module 7471: OptInChannelsActionCreators ===
+// === Module 7514: OptInChannelsActionCreators ===
 
-// Module 7471 (OptInChannelsActionCreators)
+// Module 7514 (OptInChannelsActionCreators)
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import util from "util" /* 1112 */;
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1257 */;
 import FlagUtils from "FlagUtils" /* 1406 */;
-import UserSettingsProtoActionCreators from "UserSettingsProtoActionCreators" /* 4874 */;
-import AppAnalyticsUtils from "AppAnalyticsUtils" /* 6014 */;
-import ImpersonateActionCreators from "ImpersonateActionCreators" /* 7017 */;
-import NotificationSettingsUtils from "NotificationSettingsUtils" /* 7472 */;
-import UserGuildSettingsManagerDefault from "UserGuildSettingsManager" /* 7474 */;
-import NotificationSettingsModalActionCreatorsDefault from "NotificationSettingsModalActionCreators" /* 7477 */;
+import UserSettingsProtoActionCreators from "UserSettingsProtoActionCreators" /* 4981 */;
+import AppAnalyticsUtils from "AppAnalyticsUtils" /* 5533 */;
+import ImpersonateActionCreators from "ImpersonateActionCreators" /* 6569 */;
+import NotificationSettingsUtils from "NotificationSettingsUtils" /* 7515 */;
+import UserGuildSettingsManagerDefault from "UserGuildSettingsManager" /* 7517 */;
+import NotificationSettingsModalActionCreatorsDefault from "NotificationSettingsModalActionCreators" /* 7520 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
-import ImpersonateStore from "ImpersonateStore" /* 4949 */;
-import ChannelStore from "ChannelStore" /* 4893 */;
-import UserGuildSettingsStore from "UserGuildSettingsStore" /* 6168 */;
+import ImpersonateStore from "ImpersonateStore" /* 5056 */;
+import ChannelStore from "ChannelStore" /* 5000 */;
+import UserGuildSettingsStore from "UserGuildSettingsStore" /* 6006 */;
 
 const require = globalThis.__r;
 
@@ -253,8 +253,8 @@ export function bulkOptInChannels(id, arr, arg2) {
     if (ImpersonateStore.isFullServerPreview(id)) {
       const result = require("ImpersonateActionCreators").updateImpersonatedChannels(id, arr, []);
       if (flag) {
-        const result1 = tmp22(7017).updateImpersonatedData(id, { optInEnabled: true });
-        const tmp22Result = tmp22(7017);
+        const result1 = tmp22(6569).updateImpersonatedData(id, { optInEnabled: true });
+        const tmp22Result = tmp22(6569);
       }
       const obj12 = require("ImpersonateActionCreators");
       tmp22 = _require;
@@ -270,8 +270,8 @@ export function bulkOptInChannels(id, arr, arg2) {
         const obj6 = require("FlagUtils");
         const setFlagResult = require("FlagUtils").setFlag(UserGuildSettingsStore.getGuildFlags(id), constants2.OPT_IN_CHANNELS_ON, true);
         const obj4 = { flags: setFlagResult, channel_overrides };
-        const result2 = channel_overrides(7477).updateGuildAndChannelNotificationSettings(id, obj4, require("NotificationSettingsUtils").NotificationLabels.OptedIn);
-        const obj7 = channel_overrides(7477);
+        const result2 = channel_overrides(7520).updateGuildAndChannelNotificationSettings(id, obj4, require("NotificationSettingsUtils").NotificationLabels.OptedIn);
+        const obj7 = channel_overrides(7520);
         const obj8 = {};
         const obj9 = channel_overrides(1257);
         const merged = Object.assign(require("AppAnalyticsUtils").collectGuildAnalyticsMetadata(id));
@@ -280,8 +280,8 @@ export function bulkOptInChannels(id, arr, arg2) {
         obj9.track(AnalyticEvents.CHANNEL_LIST_UPDATED, obj8);
         const obj11 = require("AppAnalyticsUtils");
       } else {
-        const result3 = channel_overrides(7477).updateChannelOverrideSettingsBulk(id, channel_overrides, require("NotificationSettingsUtils").NotificationLabels.OptedIn);
-        const obj2 = channel_overrides(7477);
+        const result3 = channel_overrides(7520).updateChannelOverrideSettingsBulk(id, channel_overrides, require("NotificationSettingsUtils").NotificationLabels.OptedIn);
+        const obj2 = channel_overrides(7520);
         const obj10 = {};
         const obj3 = channel_overrides(1257);
         const merged1 = Object.assign(require("AppAnalyticsUtils").collectGuildAnalyticsMetadata(id));
@@ -307,8 +307,8 @@ export function bulkOptOutChannels(id, arr, location) {
         obj.flags = FlagUtils.setFlag(channelIdFlags, constants.OPT_IN_ENABLED, false);
         obj[item] = obj;
       });
-      const result1 = obj(7477).updateChannelOverrideSettingsBulk(id, obj, require("NotificationSettingsUtils").NotificationLabels.OptedOut);
-      const obj2 = obj(7477);
+      const result1 = obj(7520).updateChannelOverrideSettingsBulk(id, obj, require("NotificationSettingsUtils").NotificationLabels.OptedOut);
+      const obj2 = obj(7520);
       const obj4 = {};
       const obj3 = obj(1257);
       const merged = Object.assign(require("AppAnalyticsUtils").collectGuildAnalyticsMetadata(id));
@@ -451,8 +451,8 @@ export function clearGuildNotice(guildId) {
         obj.flags = FlagUtils.setFlag(channelIdFlags, constants.OPT_IN_ENABLED, false);
         obj[item] = obj;
       });
-      const result1 = obj(7477).updateChannelOverrideSettingsBulk(guildId, obj, require("NotificationSettingsUtils").NotificationLabels.OptedOut);
-      const obj2 = obj(7477);
+      const result1 = obj(7520).updateChannelOverrideSettingsBulk(guildId, obj, require("NotificationSettingsUtils").NotificationLabels.OptedOut);
+      const obj2 = obj(7520);
       const obj4 = {};
       const obj3 = obj(1257);
       const merged = Object.assign(require("AppAnalyticsUtils").collectGuildAnalyticsMetadata(guildId));

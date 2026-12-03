@@ -1,6 +1,6 @@
-// === Module 5816: MonitoringAgentUtils ===
+// === Module 5908: MonitoringAgentUtils ===
 
-// Module 5816 (MonitoringAgentUtils)
+// Module 5908 (MonitoringAgentUtils)
 import DesignIds from "DesignIds" /* 1359 */;
 import size from "module_2" /* 2 */;
 

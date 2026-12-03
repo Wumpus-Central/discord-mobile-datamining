@@ -1,15 +1,15 @@
-// === Module 10628: InAppNotificationUtils ===
+// === Module 10688: InAppNotificationUtils ===
 
-// Module 10628 (InAppNotificationUtils)
+// Module 10688 (InAppNotificationUtils)
 import apply from "apply" /* 12 */;
 import DurationsDefault from "Durations" /* 1088 */;
 import v1 from "v1" /* 1270 */;
-import isForwardMessageDefault from "isForwardMessage" /* 5658 */;
-import AppAnalyticsUtilsDefault from "AppAnalyticsUtils" /* 6014 */;
+import AppAnalyticsUtilsDefault from "AppAnalyticsUtils" /* 5533 */;
+import isForwardMessageDefault from "isForwardMessage" /* 6532 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
-const REACTION_MILESTONE_COUNTS = fn(10629).REACTION_MILESTONE_COUNTS;
+const REACTION_MILESTONE_COUNTS = fn(10689).REACTION_MILESTONE_COUNTS;
 const Constants = fn(1071);
 ({ AnalyticEvents: hasOwnProperty, ChannelTypes: closure_6, InAppNotificationTypes: metroImportDefault, MessageEmbedTypes: closure_8, MessageFlags: closure_9 } = Constants);
 const size = fn(2);

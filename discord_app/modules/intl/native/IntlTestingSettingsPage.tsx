@@ -1,19 +1,19 @@
-// === Module 17262: IntlTestingSettingsPage ===
+// === Module 17430: IntlTestingSettingsPage ===
 
-// Module 17262 (IntlTestingSettingsPage)
+// Module 17430 (IntlTestingSettingsPage)
 import initialize from "initialize" /* 504 */;
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1112 */;
 import _mod1152 from "module_1152" /* 1152 */;
-import _modDef2170 from "module_2170" /* 2170 */;
-import TableRowGroup from "TableRowGroup" /* 6141 */;
-import TableRow from "TableRow" /* 6145 */;
-import _modDef17263 from "module_17263" /* 17263 */;
-import _modDef17295 from "module_17295" /* 17295 */;
+import _modDef2171 from "module_2171" /* 2171 */;
+import TableRow from "TableRow" /* 6756 */;
+import TableRowGroup from "TableRowGroup" /* 6847 */;
+import _modDef17431 from "module_17431" /* 17431 */;
+import _modDef17463 from "module_17463" /* 17463 */;
 import _slicedToArray from "module_32" /* 32 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import noop from "module_19" /* 19 */;
-import LocaleStore from "LocaleStore" /* 2190 */;
+import LocaleStore from "LocaleStore" /* 2191 */;
 
 const require = globalThis.__r;
 
@@ -91,15 +91,15 @@ function LocaleInfo() {
     return items;
   }), 2);
   const first = tmp[0];
-  [tmp4, require] = noop.useState(_modDef2170.locale);
+  [tmp4, require] = noop.useState(_modDef2171.locale);
   const items1 = [first];
   const effect = noop.useEffect(() => {
     const timerId = setTimeout(() => {
-      closure_1_0(_modDef2170.locale());
+      closure_1_0(_modDef2171.locale());
     }, 0);
   }, items1);
-  const tmp3 = _slicedToArray(noop.useState(_modDef2170.locale), 2);
-  const obj2 = _modDef2170;
+  const tmp3 = _slicedToArray(noop.useState(_modDef2171.locale), 2);
+  const obj2 = _modDef2171;
   const items2 = [closure_10(TableRow.TableRow, { label: "Active System", trailing: closure_10(TableRow.TableRow.TrailingText, { text: "@discord/intl" }) }), , , , ];
   const obj3 = { label: "Active System", trailing: closure_10(TableRow.TableRow.TrailingText, { text: "@discord/intl" }) };
   items2[1] = closure_10(TableRow.TableRow, { label: "App locale", trailing: closure_10(TableRow.TableRow.TrailingText, { text: first }) });
@@ -122,10 +122,10 @@ function LocaleInfo() {
 }
 get_ActivityIndicator = fn(17);
 ({ View: closure_6, ScrollView: metroImportDefault } = get_ActivityIndicator);
-const setAppLocale = fn(2191).setAppLocale;
+const setAppLocale = fn(2192).setAppLocale;
 const jsxProd = fn(21);
 ({ jsx: closure_10, jsxs: closure_11 } = jsxProd);
-const createStyles = fn(5044);
+const createStyles = fn(5151);
 let obj2 = { wrap: { backgroundColor: nativeDefault.colors.BACKGROUND_BASE_LOW }, container: { padding: 16 } };
 let closure_12 = createStyles.createStyles(obj2);
 const size = fn(2);
@@ -146,19 +146,19 @@ export default function IntlTestingSettingsPage() {
   items = [closure_10(LocaleInfo, {}), closure_10(TestLocaleSelector, {}), , , , , , ];
   const obj3 = { variant: "body-md/normal", children: null };
   const intl = require("util").intl;
-  obj3.children = intl.format(_modDef17263.HMvEC5, {});
+  obj3.children = intl.format(_modDef17431.HMvEC5, {});
   items[2] = closure_10(require("Text/Text").Text, obj3);
   const obj4 = { variant: "body-md/normal", children: null };
   const intl2 = require("util").intl;
-  obj4.children = intl2.format(_modDef17295.swfLzV, {});
+  obj4.children = intl2.format(_modDef17463.swfLzV, {});
   items[3] = closure_10(require("Text/Text").Text, obj4);
   const obj5 = { variant: "body-md/normal", children: null };
   const intl3 = require("util").intl;
-  obj5.children = intl3.format(_modDef17263.rmps8y, {});
+  obj5.children = intl3.format(_modDef17431.rmps8y, {});
   items[4] = closure_10(require("Text/Text").Text, obj5);
   const obj6 = { variant: "body-md/normal", children: null };
   const intl4 = require("util").intl;
-  obj6.children = intl4.format(_modDef17263.uczI4g, {
+  obj6.children = intl4.format(_modDef17431.uczI4g, {
     linkTarget() {
 
     }
@@ -166,14 +166,14 @@ export default function IntlTestingSettingsPage() {
   items[5] = closure_10(require("Text/Text").Text, obj6);
   const obj8 = { variant: "body-md/normal", children: null };
   const intl5 = require("util").intl;
-  obj8.children = intl5.format(_modDef17263.rdfRyh, {});
+  obj8.children = intl5.format(_modDef17431.rdfRyh, {});
   items[6] = closure_10(require("Text/Text").Text, obj8);
   const obj9 = { variant: "body-md/normal", children: null };
   const intl6 = require("util").intl;
-  obj9.children = intl6.format(_modDef17263.XOdbAy, {
+  obj9.children = intl6.format(_modDef17431.XOdbAy, {
     username: "some user",
     usernameHook(children) {
-      const obj = { style: { backgroundColor: "green", borderRadius: 4, paddingHorizontal: 6, paddingVertical: 0 }, children: closure_1_10(closure_0(5635).Text, { variant: "body-sm/normal", color: "text-overlay-light", children }) };
+      const obj = { style: { backgroundColor: "green", borderRadius: 4, paddingHorizontal: 6, paddingVertical: 0 }, children: closure_1_10(closure_0(5670).Text, { variant: "body-sm/normal", color: "text-overlay-light", children }) };
       return closure_1_10(closure_1_6, obj);
     }
   });

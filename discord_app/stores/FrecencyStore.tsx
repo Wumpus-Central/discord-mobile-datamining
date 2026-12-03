@@ -1,15 +1,15 @@
-// === Module 6986: FrecencyStore ===
+// === Module 6073: FrecencyStore ===
 
-// Module 6986 (FrecencyStore)
+// Module 6073 (FrecencyStore)
 import applyDefault from "apply" /* 12 */;
 import initializeDefault from "initialize" /* 504 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
-import FrecencyDefault from "Frecency" /* 5860 */;
+import FrecencyDefault from "Frecency" /* 5375 */;
 import UserSettingsProtoStore from "UserSettingsProtoStore" /* 1232 */;
-import ChannelStore from "ChannelStore" /* 4893 */;
-import GuildStore from "GuildStore" /* 4915 */;
-import SelectedChannelStore from "SelectedChannelStore" /* 4947 */;
-import SelectedGuildStore from "SelectedGuildStore" /* 5077 */;
+import ChannelStore from "ChannelStore" /* 5000 */;
+import GuildStore from "GuildStore" /* 5022 */;
+import SelectedChannelStore from "SelectedChannelStore" /* 5054 */;
+import SelectedGuildStore from "SelectedGuildStore" /* 5184 */;
 
 function handleChannelSelect(arg0) {
   ({ guildId, channelId } = arg0);

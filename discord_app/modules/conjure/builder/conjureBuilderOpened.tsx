@@ -1,9 +1,9 @@
-// === Module 18463: conjureBuilderOpened ===
+// === Module 18630: conjureBuilderOpened ===
 
-// Module 18463 (conjureBuilderOpened)
-import ConjureAnalytics from "ConjureAnalytics" /* 7715 */;
+// Module 18630 (conjureBuilderOpened)
+import ConjureAnalytics from "ConjureAnalytics" /* 7776 */;
 import noop from "module_19" /* 19 */;
-import ConjureProjectStore from "ConjureProjectStore" /* 6935 */;
+import ConjureProjectStore from "ConjureProjectStore" /* 5335 */;
 
 const require = globalThis.__r;
 

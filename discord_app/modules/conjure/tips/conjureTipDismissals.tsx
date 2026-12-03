@@ -1,90 +1,51 @@
-// === Module 18692: conjureTipDismissals ===
+// === Module 18857: conjureTipDismissals ===
 
-// Module 18692 (conjureTipDismissals)
-import Storage5 from "Storage" /* 510 */;
+// Module 18857 (conjureTipDismissals)
+import Storage4 from "Storage" /* 510 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
 function isConjureTipDismissed(forEach, tip2) {
-  let tmp = id1;
-  if (id1 === undefined) {
-    tmp = null;
-  }
   const dismissal = forEach.dismissal;
   if (undefined === dismissal) {
     return false;
   } else if ("session" === dismissal) {
     const _HermesInternal = HermesInternal;
     return set.has("" + tip2 + ":" + forEach.id);
-  } else if ("anchor" === dismissal) {
-    let tmp22 = null != tmp;
-    if (tmp22) {
-      const Storage3 = Storage5.Storage;
-      value = Storage3.get(conjureTipDismissals);
-      let forever;
-      if (value != null) {
-        forever = value.forever;
-      }
-      let app;
-      if (value != null) {
-        app = value.app;
-      }
-      let anchor;
-      if (value != null) {
-        anchor = value.anchor;
-      }
-      if (anchor == null) {
-        anchor = {};
-      }
-      let tmp32;
-      if (anchor[tip2] != null) {
-        tmp32 = tmp31[forEach.id];
-      }
-      tmp22 = tmp32 === tmp;
-    }
-    return tmp22;
   } else if ("app" === dismissal) {
-    const Storage2 = Storage5.Storage;
-    const value3 = Storage2.get(conjureTipDismissals);
-    let forever1;
-    if (value3 != null) {
-      forever1 = value3.forever;
+    const Storage2 = Storage4.Storage;
+    value = Storage2.get(conjureTipDismissals);
+    let forever;
+    if (value != null) {
+      forever = value.forever;
     }
-    let app1;
-    if (value3 != null) {
-      app1 = value3.app;
+    let app;
+    if (value != null) {
+      app = value.app;
     }
-    if (app1 == null) {
-      app1 = {};
-    }
-    let anchor1;
-    if (value3 != null) {
-      anchor1 = value3.anchor;
+    if (app == null) {
+      app = {};
     }
     let hasItem;
-    if (app1[tip2] != null) {
+    if (app[tip2] != null) {
       hasItem = obj2.includes(forEach.id);
     }
     return true === hasItem;
   } else if ("forever" === dismissal) {
-    const Storage = Storage5.Storage;
-    const value4 = Storage.get(conjureTipDismissals);
-    let forever2;
-    if (value4 != null) {
-      forever2 = value4.forever;
+    const Storage = Storage4.Storage;
+    const value2 = Storage.get(conjureTipDismissals);
+    let forever1;
+    if (value2 != null) {
+      forever1 = value2.forever;
     }
-    if (forever2 == null) {
-      forever2 = [];
+    if (forever1 == null) {
+      forever1 = [];
     }
-    let app2;
-    if (value4 != null) {
-      app2 = value4.app;
+    let app1;
+    if (value2 != null) {
+      app1 = value2.app;
     }
-    let anchor2;
-    if (value4 != null) {
-      anchor2 = value4.anchor;
-    }
-    return forever2.includes(forEach.id);
+    return forever1.includes(forEach.id);
   }
 }
 function subscribe(arg0) {
@@ -101,90 +62,63 @@ let result = size.fileFinishedImporting("modules/conjure/tips/conjureTipDismissa
 
 export { isConjureTipDismissed };
 export function dismissConjureTip(tip, tip2) {
-  let tmp = ideasIntroAnchorId;
-  if (ideasIntroAnchorId === undefined) {
-    tmp = null;
-  }
   let forEach = tip;
-  let tmp2 = null;
+  let tmp = null;
   if (null != tip.dismissal) {
-    if (!isConjureTipDismissed(forEach, tip2, tmp)) {
+    if (!isConjureTipDismissed(forEach, tip2)) {
       set = require;
-      const Storage = Storage5.Storage;
+      const Storage = Storage4.Storage;
       value = Storage.get(conjureTipDismissals);
       let forever;
-      if (value != tmp2) {
+      if (value != tmp) {
         forever = value.forever;
       }
-      if (forever == tmp2) {
+      if (forever == tmp) {
         forever = [];
       }
-      let id = { forever, app: null, anchor: null };
+      let obj = { forever, app: null };
       let app;
-      if (value != tmp2) {
+      if (value != tmp) {
         app = value.app;
       }
-      if (app == tmp2) {
+      if (app == tmp) {
         app = {};
       }
-      id.app = app;
-      let anchor;
-      if (value != tmp2) {
-        anchor = value.anchor;
-      }
-      if (anchor == tmp2) {
-        anchor = {};
-      }
-      id.anchor = anchor;
+      obj.app = app;
       const dismissal = forEach.dismissal;
       if ("session" === dismissal) {
         const _HermesInternal = HermesInternal;
         set.add("" + tip2 + ":" + forEach.id);
-        tmp2 = closure_6;
+        tmp = closure_6;
         closure_6 = closure_6 + 1;
         forEach = set1.forEach;
         const item = forEach((fn) => fn());
-      } else if ("anchor" === dismissal) {
-        if (tmp2 != tmp) {
-          const Storage3 = set(510).Storage;
-          set = Storage3.set;
-          const obj = {};
-          const merged = Object.assign(id);
-          const obj2 = {};
-          const merged1 = Object.assign(id.anchor);
-          const obj3 = {};
-          const merged2 = Object.assign(id.anchor[tip2]);
-          id = forEach.id;
-          obj3[id] = tmp;
-          obj2[tip2] = obj3;
-          obj.anchor = obj2;
-          const result = set(conjureTipDismissals, obj);
-        }
       } else if ("app" !== dismissal) {
         if ("forever" === dismissal) {
-          const Storage4 = set(510).Storage;
-          const obj4 = {};
-          const merged3 = Object.assign(id);
+          const Storage3 = set(510).Storage;
+          const obj2 = {};
+          const merged = Object.assign(obj);
           items = [];
-          items[HermesBuiltin.arraySpread(id.forever, 0)] = forEach.id;
-          obj4.forever = items;
-          const result1 = Storage4.set(conjureTipDismissals, obj4);
+          items[HermesBuiltin.arraySpread(obj.forever, 0)] = forEach.id;
+          obj2.forever = items;
+          const result = Storage3.set(conjureTipDismissals, obj2);
         }
       }
       const Storage2 = set(510).Storage;
-      const obj5 = {};
-      const merged4 = Object.assign(id);
-      const obj6 = {};
-      const merged5 = Object.assign(id.app);
-      let items1 = id.app[tip2];
-      if (items1 == tmp2) {
+      set = Storage2.set;
+      const obj3 = {};
+      const merged1 = Object.assign(obj);
+      const obj4 = {};
+      const merged2 = Object.assign(obj.app);
+      let items1 = obj.app[tip2];
+      if (items1 == tmp) {
         items1 = [];
       }
-      const items2 = [];
-      items2[HermesBuiltin.arraySpread(items1, 0)] = forEach.id;
-      obj6[tip2] = items2;
-      obj5.app = obj6;
-      const result2 = Storage2.set(conjureTipDismissals, obj5);
+      obj = [];
+      obj[HermesBuiltin.arraySpread(items1, 0)] = forEach.id;
+      obj4[tip2] = obj;
+      obj3.app = obj4;
+      const result1 = set(conjureTipDismissals, obj3);
     }
   }
 }

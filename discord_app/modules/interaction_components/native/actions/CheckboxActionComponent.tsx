@@ -1,10 +1,10 @@
-// === Module 12482: CheckboxActionComponent ===
+// === Module 12230: CheckboxActionComponent ===
 
-// Module 12482 (CheckboxActionComponent)
+// Module 12230 (CheckboxActionComponent)
 import _modDef38 from "module_38" /* 38 */;
-import Server from "Server" /* 2119 */;
-import ComponentStateContext from "ComponentStateContext" /* 8825 */;
-import Checkbox from "Checkbox" /* 12483 */;
+import Server from "Server" /* 2120 */;
+import ComponentStateContext from "ComponentStateContext" /* 8567 */;
+import Checkbox from "Checkbox" /* 12231 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;

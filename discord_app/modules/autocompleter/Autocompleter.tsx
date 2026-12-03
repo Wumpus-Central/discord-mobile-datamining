@@ -1,19 +1,19 @@
-// === Module 8949: Autocompleter ===
+// === Module 8916: Autocompleter ===
 
-// Module 8949 (Autocompleter)
+// Module 8916 (Autocompleter)
 import applyDefault from "apply" /* 12 */;
 import URLUtilsDefault from "URLUtils" /* 1381 */;
-import _modDef2070 from "module_2070" /* 2070 */;
-import StringUtils from "StringUtils" /* 2154 */;
-import findCodedLinks from "findCodedLinks" /* 5762 */;
-import CodedLink from "CodedLink" /* 5766 */;
-import AutocompleteUtils from "AutocompleteUtils" /* 6870 */;
-import autocompleter_sortByMatchScoreDefault from "autocompleter/sortByMatchScore" /* 6990 */;
-import GuildUtilsDefault from "GuildUtils" /* 6991 */;
-import UserSearchManagerDefault from "UserSearchManager" /* 8951 */;
-import ThreadMemberListStore from "ThreadMemberListStore" /* 7630 */;
-import LinkRecord from "LinkRecord" /* 8950 */;
-import RelationshipStore from "RelationshipStore" /* 4986 */;
+import _modDef2071 from "module_2071" /* 2071 */;
+import StringUtils from "StringUtils" /* 2155 */;
+import findCodedLinks from "findCodedLinks" /* 5767 */;
+import CodedLink from "CodedLink" /* 5771 */;
+import AutocompleteUtils from "AutocompleteUtils" /* 6010 */;
+import autocompleter_sortByMatchScoreDefault from "autocompleter/sortByMatchScore" /* 6537 */;
+import GuildUtilsDefault from "GuildUtils" /* 6538 */;
+import UserSearchManagerDefault from "UserSearchManager" /* 8918 */;
+import ThreadMemberListStore from "ThreadMemberListStore" /* 7676 */;
+import LinkRecord from "LinkRecord" /* 8917 */;
+import RelationshipStore from "RelationshipStore" /* 5093 */;
 import UserStore from "UserStore" /* 1388 */;
 
 const AutocompleteUtilsDefault = AutocompleteUtils;
@@ -27,8 +27,8 @@ function getAutocompleterBoosterMap(USER, options) {
   }
   return boosterMap;
 }
-const GUILD_VOCAL_CHANNELS_KEY = fn(4974).GUILD_VOCAL_CHANNELS_KEY;
-fn(6987).AutocompleterResultTypes;
+const GUILD_VOCAL_CHANNELS_KEY = fn(5081).GUILD_VOCAL_CHANNELS_KEY;
+fn(6534).AutocompleterResultTypes;
 const React6 = Object.freeze({});
 const size = fn(2);
 let result = size.fileFinishedImporting("modules/autocompleter/Autocompleter.tsx");
@@ -545,7 +545,7 @@ prototype["queryLink"] = function queryLink(query) {
       items = [obj2];
       return items;
     } else {
-      const sanitizeUrlResult = _modDef2070.sanitizeUrl(query);
+      const sanitizeUrlResult = _modDef2071.sanitizeUrl(query);
       try {
         const _URL = URL;
         const uRL = new URL(sanitizeUrlResult);

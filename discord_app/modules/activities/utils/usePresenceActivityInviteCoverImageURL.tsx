@@ -1,11 +1,11 @@
-// === Module 14548: usePresenceActivityInviteCoverImageURL ===
+// === Module 14639: usePresenceActivityInviteCoverImageURL ===
 
-// Module 14548 (usePresenceActivityInviteCoverImageURL)
-import getDevicePixelRatioDefault from "getDevicePixelRatio" /* 2024 */;
-import ApplicationAssetUtils from "ApplicationAssetUtils" /* 7652 */;
-import MessageActivityInviteCoverImageActionCreatorsAll from "MessageActivityInviteCoverImageActionCreators" /* 14550 */;
+// Module 14639 (usePresenceActivityInviteCoverImageURL)
+import getDevicePixelRatioDefault from "getDevicePixelRatio" /* 2025 */;
+import ApplicationAssetUtils from "ApplicationAssetUtils" /* 7699 */;
+import MessageActivityInviteCoverImageActionCreatorsAll from "MessageActivityInviteCoverImageActionCreators" /* 14641 */;
 import noop from "module_19" /* 19 */;
-import MessageActivityInviteCoverImageStore from "MessageActivityInviteCoverImageStore" /* 14549 */;
+import MessageActivityInviteCoverImageStore from "MessageActivityInviteCoverImageStore" /* 14640 */;
 
 require = fn;
 function _getPresenceActivityInviteCoverImageURL(messageId) {

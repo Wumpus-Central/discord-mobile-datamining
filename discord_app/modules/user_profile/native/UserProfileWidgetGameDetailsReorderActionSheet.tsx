@@ -1,18 +1,18 @@
-// === Module 14589: UserProfileWidgetGameDetailsReorderActionSheet ===
+// === Module 14680: UserProfileWidgetGameDetailsReorderActionSheet ===
 
-// Module 14589 (UserProfileWidgetGameDetailsReorderActionSheet)
+// Module 14680 (UserProfileWidgetGameDetailsReorderActionSheet)
 import nativeDefault from "native" /* 575 */;
-import WidgetUtils from "WidgetUtils" /* 14578 */;
-import useGameCoverLayoutDefault from "useGameCoverLayout" /* 14583 */;
-import UserProfileWidgetDraggableCardDefault from "UserProfileWidgetDraggableCard" /* 14590 */;
-import UserProfileGameDetailsRowDefault from "UserProfileGameDetailsRow" /* 14591 */;
+import WidgetUtils from "WidgetUtils" /* 14669 */;
+import useGameCoverLayoutDefault from "useGameCoverLayout" /* 14674 */;
+import UserProfileWidgetDraggableCardDefault from "UserProfileWidgetDraggableCard" /* 14681 */;
+import UserProfileGameDetailsRowDefault from "UserProfileGameDetailsRow" /* 14682 */;
 import noop from "module_19" /* 19 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
 
 require = fn;
 const View = fn(17).View;
 const jsx = fn(21).jsx;
-const createStyles = fn(5044);
+const createStyles = fn(5151);
 let obj = { list: { gap: nativeDefault.space.PX_16 } };
 let closure_7 = createStyles.createStyles(obj);
 let closure_8 = noop.memo(function CompactGameWithDetailsCard(arg0) {
@@ -36,7 +36,7 @@ export default function UserProfileWidgetGameDetailsReorderActionSheet(widgetTyp
   const tmp = closure_7();
   items = [AuthenticationStore];
   const stateFromStores = widgetType(504).useStateFromStores(items, () => id.getId());
-  const tmp3 = stateFromStores(14574)(stateFromStores);
+  const tmp3 = stateFromStores(14665)(stateFromStores);
   dependencyMap = tmp3;
   const items1 = [tmp3, widgetType];
   const memo = noop.useMemo(() => {
@@ -59,7 +59,7 @@ export default function UserProfileWidgetGameDetailsReorderActionSheet(widgetTyp
   const intl = widgetType(1112).intl;
   obj2.dismissAccessibilityLabel = intl.string(widgetType(1112).t.rnh54p);
   obj2.returnFocusRef = widgetType.returnFocusRef;
-  const tmp4 = stateFromStores(14604);
+  const tmp4 = stateFromStores(14695);
   obj2.children = <View accessibilityRole="list" style={tmp.list}>{memo.map((game) => <closure_8 key={game.gameId} userId={stateFromStores} game={game} />)}</View>;
   return <tmp4 dismissAccessibilityLabel={null} returnFocusRef={null}>{null}</tmp4>;
 };

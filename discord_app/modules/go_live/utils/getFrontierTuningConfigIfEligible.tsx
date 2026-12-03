@@ -1,9 +1,9 @@
-// === Module 5991: getFrontierTuningConfigIfEligible ===
+// === Module 5508: getFrontierTuningConfigIfEligible ===
 
-// Module 5991 (getFrontierTuningConfigIfEligible)
-import PremiumUtilsDefault from "PremiumUtils" /* 2175 */;
-import FrontierTuningExperimentDefault from "FrontierTuningExperiment" /* 5992 */;
-import GuildStore from "GuildStore" /* 4915 */;
+// Module 5508 (getFrontierTuningConfigIfEligible)
+import PremiumUtilsDefault from "PremiumUtils" /* 2176 */;
+import FrontierTuningExperimentDefault from "FrontierTuningExperiment" /* 5509 */;
+import GuildStore from "GuildStore" /* 5022 */;
 
 const require = fn;
 const BoostedGuildTiers = fn(1071).BoostedGuildTiers;

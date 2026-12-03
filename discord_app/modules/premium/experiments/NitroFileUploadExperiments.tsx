@@ -1,6 +1,6 @@
-// === Module 8130: NitroFileUploadExperiments ===
+// === Module 6477: NitroFileUploadExperiments ===
 
-// Module 8130 (NitroFileUploadExperiments)
+// Module 6477 (NitroFileUploadExperiments)
 import PremiumConstants from "PremiumConstants" /* 1390 */;
 import ApexExperiment_mod from "ApexExperiment" /* 1452 */;
 import size from "module_2" /* 2 */;

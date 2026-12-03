@@ -1,6 +1,6 @@
-// === Module 7699: ConjureSmartContextStore ===
+// === Module 7763: ConjureSmartContextStore ===
 
-// Module 7699 (ConjureSmartContextStore)
+// Module 7763 (ConjureSmartContextStore)
 import initializeDefault from "initialize" /* 504 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
 

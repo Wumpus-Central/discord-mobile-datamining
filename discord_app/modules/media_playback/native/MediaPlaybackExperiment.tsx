@@ -1,7 +1,7 @@
-// === Module 8883: MediaPlaybackExperiment ===
+// === Module 8840: MediaPlaybackExperiment ===
 
-// Module 8883 (MediaPlaybackExperiment)
-import NativeMediaPlaybackModuleDefault from "NativeMediaPlaybackModule" /* 8884 */;
+// Module 8840 (MediaPlaybackExperiment)
+import NativeMediaPlaybackModuleDefault from "NativeMediaPlaybackModule" /* 8841 */;
 import ApexExperiment from "ApexExperiment" /* 1452 */;
 import size from "module_2" /* 2 */;
 

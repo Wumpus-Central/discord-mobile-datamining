@@ -1,6 +1,6 @@
-// === Module 6878: AdPlacement ===
+// === Module 6018: AdPlacement ===
 
-// Module 6878 (AdPlacement)
+// Module 6018 (AdPlacement)
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("../discord_common/js/shared/shared-constants/AdPlacement.tsx");

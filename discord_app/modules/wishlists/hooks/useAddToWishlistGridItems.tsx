@@ -1,7 +1,7 @@
-// === Module 15070: useAddToWishlistGridItems ===
+// === Module 15589: useAddToWishlistGridItems ===
 
-// Module 15070 (useAddToWishlistGridItems)
-import WishlistUtils from "WishlistUtils" /* 14972 */;
+// Module 15589 (useAddToWishlistGridItems)
+import WishlistUtils from "WishlistUtils" /* 15491 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;

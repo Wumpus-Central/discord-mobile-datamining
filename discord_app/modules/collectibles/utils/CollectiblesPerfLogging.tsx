@@ -1,6 +1,6 @@
-// === Module 6365: CollectiblesPerfLogging ===
+// === Module 8292: CollectiblesPerfLogging ===
 
-// Module 6365 (CollectiblesPerfLogging)
+// Module 8292 (CollectiblesPerfLogging)
 import Constants from "Constants" /* 1071 */;
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1257 */;
 import size from "module_2" /* 2 */;

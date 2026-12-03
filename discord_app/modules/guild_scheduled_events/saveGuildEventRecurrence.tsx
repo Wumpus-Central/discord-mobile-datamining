@@ -1,9 +1,9 @@
-// === Module 8479: saveGuildEventRecurrence ===
+// === Module 9041: saveGuildEventRecurrence ===
 
-// Module 8479 (saveGuildEventRecurrence)
+// Module 9041 (saveGuildEventRecurrence)
 import SnowflakeUtilsDefault from "SnowflakeUtils" /* 11 */;
-import ScheduleUtils from "ScheduleUtils" /* 8468 */;
-import GuildScheduledEventsActionCreatorsDefault from "GuildScheduledEventsActionCreators" /* 8480 */;
+import ScheduleUtils from "ScheduleUtils" /* 9030 */;
+import GuildScheduledEventsActionCreatorsDefault from "GuildScheduledEventsActionCreators" /* 9042 */;
 import size from "module_2" /* 2 */;
 
 let result = size.fileFinishedImporting("modules/guild_scheduled_events/saveGuildEventRecurrence.tsx");

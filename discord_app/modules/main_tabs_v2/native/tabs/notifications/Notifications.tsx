@@ -1,26 +1,26 @@
-// === Module 18267: notifications/Notifications ===
+// === Module 18434: notifications/Notifications ===
 
-// Module 18267 (notifications/Notifications)
+// Module 18434 (notifications/Notifications)
 import nativeDefault from "native" /* 575 */;
-import useSafeAreaInsetsDefault from "useSafeAreaInsets" /* 1630 */;
-import native from "native" /* 5105 */;
-import useColorThemeBackgroundDefault from "useColorThemeBackground" /* 5216 */;
-import RootNavigationRef from "RootNavigationRef" /* 5221 */;
-import LayerScope from "LayerScope" /* 5622 */;
-import useAnalyticsLocations from "useAnalyticsLocations" /* 6380 */;
-import AnalyticsLocationDefault from "AnalyticsLocation" /* 6381 */;
-import useNavigatorBackPressHandler from "useNavigatorBackPressHandler" /* 7198 */;
-import useIsWindowLargeDefault from "useIsWindowLarge" /* 7310 */;
-import ThemedGradientDefault from "ThemedGradient" /* 10593 */;
-import TTIFirstContentfulPaint from "TTIFirstContentfulPaint" /* 12580 */;
-import VoicePanelDockScrimDefault from "VoicePanelDockScrim" /* 13805 */;
-import useAppFrameDefault from "useAppFrame" /* 17736 */;
-import TabsPerformanceTracker from "TabsPerformanceTracker" /* 17756 */;
-import useForLaterCoachmarkDefault from "useForLaterCoachmark" /* 18268 */;
-import ForLaterOpenActionButtonDefault from "ForLaterOpenActionButton" /* 18269 */;
-import NotificationCenterActionButtonDefault from "NotificationCenterActionButton" /* 18270 */;
-import NotificationCenterPermissionNudgeDefault from "NotificationCenterPermissionNudge" /* 18274 */;
-import NotificationCenterForYou from "NotificationCenterForYou" /* 18275 */;
+import useSafeAreaInsetsDefault from "useSafeAreaInsets" /* 1631 */;
+import native from "native" /* 5212 */;
+import useColorThemeBackgroundDefault from "useColorThemeBackground" /* 5323 */;
+import RootNavigationRef from "RootNavigationRef" /* 5328 */;
+import useNavigatorBackPressHandler from "useNavigatorBackPressHandler" /* 6790 */;
+import useIsWindowLargeDefault from "useIsWindowLarge" /* 7225 */;
+import LayerScope from "LayerScope" /* 7560 */;
+import useAnalyticsLocations from "useAnalyticsLocations" /* 7566 */;
+import AnalyticsLocationDefault from "AnalyticsLocation" /* 7593 */;
+import ThemedGradientDefault from "ThemedGradient" /* 10392 */;
+import TTIFirstContentfulPaint from "TTIFirstContentfulPaint" /* 11953 */;
+import VoicePanelDockScrimDefault from "VoicePanelDockScrim" /* 13565 */;
+import useAppFrameDefault from "useAppFrame" /* 17904 */;
+import TabsPerformanceTracker from "TabsPerformanceTracker" /* 17924 */;
+import useForLaterCoachmarkDefault from "useForLaterCoachmark" /* 18435 */;
+import ForLaterOpenActionButtonDefault from "ForLaterOpenActionButton" /* 18436 */;
+import NotificationCenterActionButtonDefault from "NotificationCenterActionButton" /* 18437 */;
+import NotificationCenterPermissionNudgeDefault from "NotificationCenterPermissionNudge" /* 18441 */;
+import NotificationCenterForYou from "NotificationCenterForYou" /* 18442 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
@@ -145,11 +145,11 @@ class ThemedNotifications {
   }
 }
 const View = fn(17).View;
-const YouBarNavigatorScreens = fn(9430).YouBarNavigatorScreens;
-const ContentDismissActionType = fn(4890).ContentDismissActionType;
+const YouBarNavigatorScreens = fn(10211).YouBarNavigatorScreens;
+const ContentDismissActionType = fn(4997).ContentDismissActionType;
 const jsxProd = fn(21);
 ({ jsx: metroImportDefault, jsxs: closure_8 } = jsxProd);
-const createStyles = fn(5044);
+const createStyles = fn(5151);
 let obj = { containerOuter: { flex: 1 }, containerOuterTablet: { backgroundColor: nativeDefault.colors.BACKGROUND_BASE_LOWEST, flex: 1 }, container: null, containerInLaunchPad: null, headerTitle: null, actionButtons: null, headerClose: null, headerText: null, headerBorder: null };
 let obj3 = { backgroundColor: nativeDefault.colors.BACKGROUND_BASE_LOWEST, flex: 1 };
 obj.container = { backgroundColor: nativeDefault.colors.BACKGROUND_BASE_LOW, flexGrow: 1 };
@@ -183,18 +183,18 @@ let closure_11 = noop.memo(function HeaderInner(nestedInLaunchPad) {
     const intl = tmp11(1112).intl;
     obj3.accessibilityLabel = intl.string(tmp11(1112).t["13/7kX"]);
     obj3.onPress = goBack;
-    obj3.children = closure_7(tmp11(16077).LeftBackIconWithBadge, {});
-    const items1 = [closure_7(tmp11(6153).PressableOpacity, obj3), , ];
+    obj3.children = closure_7(tmp11(16226).LeftBackIconWithBadge, {});
+    const items1 = [closure_7(tmp11(6765).PressableOpacity, obj3), , ];
     const obj4 = { color: "mobile-text-heading-primary", variant: "heading-lg/semibold", style: tmp.headerText, maxFontSizeMultiplier: 1.75, accessibilityRole: "header", children: null };
     const intl2 = tmp11(1112).intl;
     obj4.children = intl2.string(tmp11(1112).t.HcoRu0);
-    items1[1] = closure_7(tmp11(5635).Text, obj4);
+    items1[1] = closure_7(tmp11(5670).Text, obj4);
     const obj5 = { style: tmp.actionButtons, children: null };
-    const obj6 = { ref, type: tmp11(11724).SavedMessageSortTypes.BOOKMARK, onOpen: callback };
+    const obj6 = { ref, type: tmp11(11349).SavedMessageSortTypes.BOOKMARK, onOpen: callback };
     const items2 = [closure_7(ForLaterOpenActionButtonDefault, obj6), , ];
     const obj7 = { type: null, onOpen: null };
     const tmp2Result = ForLaterOpenActionButtonDefault;
-    obj7.type = tmp11(11724).SavedMessageSortTypes.REMINDER;
+    obj7.type = tmp11(11349).SavedMessageSortTypes.REMINDER;
     obj7.onOpen = callback;
     items2[1] = closure_7(ForLaterOpenActionButtonDefault, obj7);
     items2[2] = closure_7(NotificationCenterActionButtonDefault, {});

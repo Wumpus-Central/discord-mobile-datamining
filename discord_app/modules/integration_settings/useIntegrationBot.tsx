@@ -1,12 +1,12 @@
-// === Module 20100: useIntegrationBot ===
+// === Module 20281: useIntegrationBot ===
 
-// Module 20100 (useIntegrationBot)
+// Module 20281 (useIntegrationBot)
 import BigFlagUtilsAll from "BigFlagUtils" /* 1083 */;
-import GuildActionCreatorsDefault from "GuildActionCreators" /* 6992 */;
+import GuildActionCreatorsDefault from "GuildActionCreators" /* 6539 */;
 import noop from "module_19" /* 19 */;
 import UserRecord from "UserRecord" /* 1407 */;
-import GuildMemberStore from "GuildMemberStore" /* 4956 */;
-import GuildRoleStore from "GuildRoleStore" /* 4950 */;
+import GuildMemberStore from "GuildMemberStore" /* 5063 */;
+import GuildRoleStore from "GuildRoleStore" /* 5057 */;
 
 const require = globalThis.__r;
 

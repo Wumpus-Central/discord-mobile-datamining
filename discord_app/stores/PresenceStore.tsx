@@ -1,13 +1,13 @@
-// === Module 6015: PresenceStore ===
+// === Module 5535: PresenceStore ===
 
-// Module 6015 (PresenceStore)
+// Module 5535 (PresenceStore)
 import SnowflakeUtilsDefault from "SnowflakeUtils" /* 11 */;
 import applyDefault from "apply" /* 12 */;
 import initializeDefault from "initialize" /* 504 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import _modDef1345 from "module_1345" /* 1345 */;
-import ActivityTypes from "ActivityTypes" /* 6016 */;
-import hasRichActivityDefault from "hasRichActivity" /* 6017 */;
+import ActivityTypes from "ActivityTypes" /* 5536 */;
+import hasRichActivityDefault from "hasRichActivity" /* 5537 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
 import UserStore from "UserStore" /* 1388 */;
 

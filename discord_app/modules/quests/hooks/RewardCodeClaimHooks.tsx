@@ -1,13 +1,13 @@
-// === Module 13846: RewardCodeClaimHooks ===
+// === Module 14278: RewardCodeClaimHooks ===
 
-// Module 13846 (RewardCodeClaimHooks)
-import openURLDefault from "openURL" /* 5719 */;
-import QuestTypes from "QuestTypes" /* 6875 */;
-import AdCreativeType from "AdCreativeType" /* 6879 */;
-import AnalyticsTypes from "AnalyticsTypes" /* 8394 */;
-import captureAdUserAction from "captureAdUserAction" /* 9859 */;
-import captureAdUserActionTypes from "captureAdUserActionTypes" /* 9863 */;
-import QuestActionCreators from "QuestActionCreators" /* 9896 */;
+// Module 14278 (RewardCodeClaimHooks)
+import openURLDefault from "openURL" /* 5852 */;
+import QuestTypes from "QuestTypes" /* 6015 */;
+import AdCreativeType from "AdCreativeType" /* 6019 */;
+import QuestActionCreators from "QuestActionCreators" /* 9624 */;
+import captureAdUserAction from "captureAdUserAction" /* 9627 */;
+import AnalyticsTypes from "AnalyticsTypes" /* 9639 */;
+import captureAdUserActionTypes from "captureAdUserActionTypes" /* 9728 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
@@ -23,31 +23,35 @@ export function useClaimOrFetchRewardCode(isClaimingReward) {
   const quest = isClaimingReward.quest;
   const rewardCode = isClaimingReward.rewardCode;
   const preview = isClaimingReward.preview;
+  const questSeriesHero = isClaimingReward.questSeriesHero;
   let tmp = rewardCode(preview.useState(false), 2);
   const hasError = tmp[0];
   const setHasError = tmp[1];
   const tmp4 = rewardCode(preview.useState(false), 2);
   const first1 = tmp4[0];
-  closure_9 = tmp4[1];
+  closure_10 = tmp4[1];
   closure_0 = quest(function*(arg0, arg1, arg2) {
     closure_3 = tmp3;
-    closure_1_9(true);
-    yield closure_0(questContent[3]).claimQuestReward(closure_0, closure_1, closure_2);
+    c6 = 1;
+    closure_1_10(true);
+    yield closure_0(questContent[3]).claimRewardModalReward(closure_0, closure_1, closure_2, c6);
     if (1 === tmp7) {
       c6 = 0;
-      v3(true);
-      closure_1_9(false);
-      v3 = 3;
+      setHasError(true);
+      closure_1_10(false);
+      c7 = 3;
     } else if (arg0 === 1) {
-      v3 = 3;
+      c7 = 3;
       throw value;
     } else if (arg0 !== 2) {
-      v3(false);
-      closure_1_9(false);
+      setHasError(false);
+      closure_1_10(false);
       c6 = 0;
     }
+    c6 = 0;
     return value;
   });
+  items = [questSeriesHero];
   const claimCode = preview.useCallback(function() {
     const self = this;
     const apply = closure_0.apply;
@@ -57,7 +61,7 @@ export function useClaimOrFetchRewardCode(isClaimingReward) {
       applyArgumentsResult = apply(self, arguments);
     }
     return applyArgumentsResult;
-  }, []);
+  }, items);
   const fetchCode = preview.useCallback((arg0) => {
     try {
       const questRewardCode = QuestActionCreators.fetchQuestRewardCode(arg0);
@@ -65,7 +69,7 @@ export function useClaimOrFetchRewardCode(isClaimingReward) {
       setHasError(true);
     }
   }, []);
-  items = [claimCode, fetchCode, hasError, isClaimingReward, first1, isFetchingRewardCode, questContent, quest, rewardCode, preview];
+  const items1 = [claimCode, fetchCode, hasError, isClaimingReward, first1, isFetchingRewardCode, questContent, quest, rewardCode, preview];
   const effect = preview.useEffect(() => {
     let tmp = true === preview;
     if (!tmp) {
@@ -103,7 +107,7 @@ export function useClaimOrFetchRewardCode(isClaimingReward) {
         }
       }
     }
-  }, items);
+  }, items1);
   return { claimCode, fetchCode, hasError, setHasError };
 }
 export function useHandleRedemptionLinkClick(quest) {

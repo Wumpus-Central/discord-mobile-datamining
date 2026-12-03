@@ -1,12 +1,12 @@
-// === Module 10388: useIsVideoMode ===
+// === Module 14139: useIsVideoMode ===
 
-// Module 10388 (useIsVideoMode)
+// Module 14139 (useIsVideoMode)
 import initialize from "initialize" /* 504 */;
-import ApplicationStreamingStore from "ApplicationStreamingStore" /* 6814 */;
-import ChannelStore from "ChannelStore" /* 4893 */;
-import MediaEngineStore from "MediaEngineStore" /* 2133 */;
-import SelectedChannelStore from "SelectedChannelStore" /* 4947 */;
-import VoiceStateStore from "VoiceStateStore" /* 5692 */;
+import ApplicationStreamingStore from "ApplicationStreamingStore" /* 5730 */;
+import ChannelStore from "ChannelStore" /* 5000 */;
+import MediaEngineStore from "MediaEngineStore" /* 2134 */;
+import SelectedChannelStore from "SelectedChannelStore" /* 5054 */;
+import VoiceStateStore from "VoiceStateStore" /* 5357 */;
 
 require = fn;
 const size = fn(2);

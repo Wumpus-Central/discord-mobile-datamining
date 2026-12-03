@@ -1,9 +1,9 @@
-// === Module 18905: ConjureStaffAccessNotice ===
+// === Module 19072: ConjureStaffAccessNotice ===
 
-// Module 18905 (ConjureStaffAccessNotice)
+// Module 19072 (ConjureStaffAccessNotice)
 import router_utils from "router_utils" /* 1098 */;
-import _modDef4246 from "module_4246" /* 4246 */;
-import LinkingDefault from "Linking" /* 5723 */;
+import _modDef4353 from "module_4353" /* 4353 */;
+import LinkingDefault from "Linking" /* 5856 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
@@ -13,15 +13,15 @@ const size = fn(2);
 const result = size.fileFinishedImporting("modules/conjure/builder/native/ConjureStaffAccessNotice.tsx");
 
 export default function ConjureStaffAccessNotice() {
-  conjureStaffAccessTarget = conjureStaffAccessTarget(18906).useConjureStaffAccessTarget();
+  conjureStaffAccessTarget = conjureStaffAccessTarget(19073).useConjureStaffAccessTarget();
   [][0] = conjureStaffAccessTarget;
   let tmp5 = null;
   if (null != conjureStaffAccessTarget) {
     let obj2 = { type: "info", role: "none", message: null };
     const intl = tmp(1112).intl;
-    const obj3 = { channel: tmp(18906).CONJURE_STAFF_ACCESS_CHANNEL_NAME, onNavigate: tmp4 };
-    obj2.message = intl.format(_modDef4246["6anmu1"], obj3);
-    tmp5 = jsx(tmp(7942).InlineNotice, { type: "info", role: "none", message: null });
+    const obj3 = { channel: tmp(19073).CONJURE_STAFF_ACCESS_CHANNEL_NAME, onNavigate: tmp4 };
+    obj2.message = intl.format(_modDef4353["6anmu1"], obj3);
+    tmp5 = jsx(tmp(7996).InlineNotice, { type: "info", role: "none", message: null });
   }
   return tmp5;
 };

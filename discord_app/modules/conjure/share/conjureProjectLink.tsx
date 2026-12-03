@@ -1,6 +1,6 @@
-// === Module 5788: conjureProjectLink ===
+// === Module 5792: conjureProjectLink ===
 
-// Module 5788 (conjureProjectLink)
+// Module 5792 (conjureProjectLink)
 import size from "module_2" /* 2 */;
 
 function parseConjureProjectLink(uRL) {

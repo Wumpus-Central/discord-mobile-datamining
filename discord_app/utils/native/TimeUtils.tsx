@@ -1,6 +1,6 @@
-// === Module 8156: utils/TimeUtils ===
+// === Module 6517: utils/TimeUtils ===
 
-// Module 8156 (utils/TimeUtils)
+// Module 6517 (utils/TimeUtils)
 import size from "module_2" /* 2 */;
 
 let result = size.fileFinishedImporting("utils/native/TimeUtils.tsx");

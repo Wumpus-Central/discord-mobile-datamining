@@ -1,12 +1,12 @@
-// === Module 8267: UserGuildSettings ===
+// === Module 9662: UserGuildSettings ===
 
-// Module 8267 (UserGuildSettings)
+// Module 9662 (UserGuildSettings)
 import LoggerDefault from "Logger" /* 3 */;
 import applyDefault from "apply" /* 12 */;
-import DatabaseDaosDefault from "DatabaseDaos" /* 4922 */;
+import DatabaseDaosDefault from "DatabaseDaos" /* 5029 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 
-const UserGuildSettingsStore = fn(6168);
+const UserGuildSettingsStore = fn(6006);
 ({ convertChannelOverridesToMap: c3, getGuildDefaults: closure_4 } = UserGuildSettingsStore);
 let closure_5 = new LoggerDefault("ReadStates");
 class UserGuildSettings {

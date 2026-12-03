@@ -1,10 +1,10 @@
-// === Module 7054: ExpressionSourceRecord ===
+// === Module 6610: ExpressionSourceRecord ===
 
-// Module 7054 (ExpressionSourceRecord)
+// Module 6610 (ExpressionSourceRecord)
 import HTTPUtils from "HTTPUtils" /* 1286 */;
 import AvatarUtilsDefault from "AvatarUtils" /* 1414 */;
-import GuildRecordUtils from "GuildRecordUtils" /* 4907 */;
-import SetUtils from "SetUtils" /* 4910 */;
+import GuildRecordUtils from "GuildRecordUtils" /* 5014 */;
+import SetUtils from "SetUtils" /* 5017 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import Record from "Record" /* 1408 */;
 

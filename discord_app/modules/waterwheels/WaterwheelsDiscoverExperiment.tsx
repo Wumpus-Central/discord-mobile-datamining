@@ -1,6 +1,6 @@
-// === Module 8922: WaterwheelsDiscoverExperiment ===
+// === Module 8881: WaterwheelsDiscoverExperiment ===
 
-// Module 8922 (WaterwheelsDiscoverExperiment)
+// Module 8881 (WaterwheelsDiscoverExperiment)
 import ApexExperimentStore from "ApexExperimentStore" /* 1247 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
 import UserStore from "UserStore" /* 1388 */;

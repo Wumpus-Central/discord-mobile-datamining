@@ -1,9 +1,9 @@
-// === Module 18139: moveGuildNode ===
+// === Module 18306: moveGuildNode ===
 
-// Module 18139 (moveGuildNode)
-import UserSettingsActionCreators from "UserSettingsActionCreators" /* 6019 */;
-import GuildActionCreatorsDefault from "GuildActionCreators" /* 6992 */;
-import SortedGuildStore from "SortedGuildStore" /* 6165 */;
+// Module 18306 (moveGuildNode)
+import UserSettingsActionCreators from "UserSettingsActionCreators" /* 5539 */;
+import GuildActionCreatorsDefault from "GuildActionCreators" /* 6539 */;
+import SortedGuildStore from "SortedGuildStore" /* 6003 */;
 
 require = fn;
 const size = fn(2);

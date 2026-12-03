@@ -1,9 +1,9 @@
-// === Module 18457: useSortedMemberApplications ===
+// === Module 18624: useSortedMemberApplications ===
 
-// Module 18457 (useSortedMemberApplications)
-import MemberVerificationTypes from "MemberVerificationTypes" /* 5080 */;
+// Module 18624 (useSortedMemberApplications)
+import MemberVerificationTypes from "MemberVerificationTypes" /* 5187 */;
 import noop from "module_19" /* 19 */;
-import GuildJoinRequestStore from "GuildJoinRequestStore" /* 7007 */;
+import GuildJoinRequestStore from "GuildJoinRequestStore" /* 5971 */;
 
 require = fn;
 const size = fn(2);

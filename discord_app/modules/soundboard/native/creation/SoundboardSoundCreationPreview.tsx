@@ -1,24 +1,25 @@
-// === Module 20053: SoundboardSoundCreationPreview ===
+// === Module 20233: SoundboardSoundCreationPreview ===
 
-// Module 20053 (SoundboardSoundCreationPreview)
+// Module 20233 (SoundboardSoundCreationPreview)
 import nativeDefault from "native" /* 575 */;
-import _mod1655 from "module_1655" /* 1655 */;
-import timing_timing from "timing/timing" /* 5254 */;
-import useToken from "useToken" /* 5608 */;
-import _modDef8887 from "module_8887" /* 8887 */;
+import _mod1656 from "module_1656" /* 1656 */;
+import useToken from "useToken" /* 5661 */;
+import timing_timing from "timing/timing" /* 5696 */;
+import _modDef8844 from "module_8844" /* 8844 */;
+import SoundboardWaveformTrimFrame from "SoundboardWaveformTrimFrame" /* 20234 */;
 import _slicedToArray from "module_32" /* 32 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import noop from "module_19" /* 19 */;
-import AccessibilityStore from "AccessibilityStore" /* 5045 */;
+import AccessibilityStore from "AccessibilityStore" /* 5152 */;
 
-const _modDef1655 = _mod1655;
+const _modDef1656 = _mod1656;
 
 require = fn;
 function PlayheadLine(arg0) {
   ({ width, progress } = arg0);
-  const tmp = closure_13();
+  const tmp = closure_14();
   const token = useToken.useToken(nativeDefault.colors.ICON_FEEDBACK_CRITICAL);
-  items = [closure_14, width, 3, progress];
+  items = [closure_15, width, 3, progress];
   c0 = undefined;
   c1 = undefined;
   c2 = undefined;
@@ -40,34 +41,41 @@ function PlayheadLine(arg0) {
   SoundboardSoundCreationPreviewTsx1.__closure = items1;
   SoundboardSoundCreationPreviewTsx1.__workletHash = 710320565142;
   SoundboardSoundCreationPreviewTsx1.__initData = tmp5;
-  const animatedStyle = _mod1655.useAnimatedStyle(SoundboardSoundCreationPreviewTsx1);
+  const animatedStyle = _mod1656.useAnimatedStyle(SoundboardSoundCreationPreviewTsx1);
   const obj3 = { pointerEvents: "none", style: null };
   const items2 = [tmp.playheadLine, animatedStyle, { backgroundColor: token }];
   obj3.style = items2;
-  return refs(_modDef1655.View, obj3);
+  return refs(_modDef1656.View, obj3);
 }
 const View = fn(17).View;
-const MAX_SOUND_LENGTH_SECONDS = fn(6926).MAX_SOUND_LENGTH_SECONDS;
-const SoundOutputChannel = fn(6002).SoundOutputChannel;
+const MAX_SOUND_LENGTH_SECONDS = fn(6646).MAX_SOUND_LENGTH_SECONDS;
+const SoundOutputChannel = fn(5520).SoundOutputChannel;
 const jsxProd = fn(21);
 ({ jsx: closure_10, Fragment: closure_11, jsxs: closure_12 } = jsxProd);
-const createStyles = fn(5044);
-let obj2 = { waveformCard: { backgroundColor: nativeDefault.colors.INPUT_BACKGROUND_DEFAULT, borderRadius: nativeDefault.radii.lg, padding: nativeDefault.space.PX_16, marginBottom: nativeDefault.space.PX_16 }, waveformContainer: { height: 96, justifyContent: "center" }, playheadLine: null, trimError: null, previewButton: null, hiddenPlayer: null };
-let size = { position: "absolute", top: 0, width: 3, height: 96, borderRadius: nativeDefault.radii.sm };
-obj2.playheadLine = size;
-let obj3 = { backgroundColor: nativeDefault.colors.INPUT_BACKGROUND_DEFAULT, borderRadius: nativeDefault.radii.lg, padding: nativeDefault.space.PX_16, marginBottom: nativeDefault.space.PX_16 };
-obj2.trimError = { marginTop: nativeDefault.space.PX_8 };
-let obj4 = { marginTop: nativeDefault.space.PX_8 };
-obj2.previewButton = { marginBottom: nativeDefault.space.PX_16 };
+const PX_48 = nativeDefault.space.PX_48;
+const createStyles = fn(5151);
+let obj2 = { waveformRow: { flexDirection: "row", alignItems: "center", gap: nativeDefault.space.PX_12, marginBottom: nativeDefault.space.PX_16 }, playButton: null, playButtonDisabled: null, waveformCard: null, waveformCardBackground: null, waveformContainer: null, playheadLine: null, trimError: null, hiddenPlayer: null };
+let size = { width: fn(5689).SMALL_BUTTON_HEIGHT, height: fn(5689).SMALL_BUTTON_HEIGHT, borderRadius: fn(5689).SMALL_BUTTON_HEIGHT / 2, flexShrink: 0, alignItems: "center", justifyContent: "center", backgroundColor: nativeDefault.colors.CONTROL_SECONDARY_BACKGROUND_DEFAULT };
+obj2.playButton = size;
+obj2.playButtonDisabled = { opacity: 0.5 };
+let obj3 = { flexDirection: "row", alignItems: "center", gap: nativeDefault.space.PX_12, marginBottom: nativeDefault.space.PX_16 };
+obj2.waveformCard = { flex: 1, borderRadius: fn(20234).OUTER_RADIUS, paddingVertical: fn(20234).TOP_BORDER_WIDTH, paddingHorizontal: fn(20234).SIDE_BORDER_WIDTH };
+let obj4 = { flex: 1, borderRadius: fn(20234).OUTER_RADIUS, paddingVertical: fn(20234).TOP_BORDER_WIDTH, paddingHorizontal: fn(20234).SIDE_BORDER_WIDTH };
+obj2.waveformCardBackground = { backgroundColor: nativeDefault.colors.INPUT_BACKGROUND_DEFAULT };
+obj2.waveformContainer = { height: PX_48, justifyContent: "center" };
+const size1 = { position: "absolute", top: 0, width: 3, height: PX_48, borderRadius: nativeDefault.radii.sm };
+obj2.playheadLine = size1;
+let obj5 = { backgroundColor: nativeDefault.colors.INPUT_BACKGROUND_DEFAULT };
+obj2.trimError = { marginBottom: nativeDefault.space.PX_16 };
 obj2.hiddenPlayer = { width: 0, height: 0 };
-let closure_13 = createStyles.createStyles(obj2);
-let closure_14 = { code: "(function SoundboardSoundCreationPreviewTsx1(){let[width,PLAYHEAD_WIDTH,progress]=this.__closure;return{left:Math.max(0,Math.min(width-PLAYHEAD_WIDTH,progress.get()*width-PLAYHEAD_WIDTH/2)),opacity:progress.get()<0?0:1};})" };
+let closure_14 = createStyles.createStyles(obj2);
+let closure_15 = { code: "(function SoundboardSoundCreationPreviewTsx1(){let[width,PLAYHEAD_WIDTH,progress]=this.__closure;return{left:Math.max(0,Math.min(width-PLAYHEAD_WIDTH,progress.get()*width-PLAYHEAD_WIDTH/2)),opacity:progress.get()<0?0:1};})" };
 const PlatformUtils = fn(1380);
-let closure_16 = PlatformUtils.isIOS() ? (function VideoPreviewPlayer(onLoad) {
+let closure_17 = PlatformUtils.isIOS() ? (function VideoPreviewPlayer(onLoad) {
   onLoad = onLoad.onLoad;
   ({ uri, volume, onEnd, onError } = onLoad);
-  const tmp = closure_13();
-  return refs(_modDef8887, {
+  const tmp = closure_14();
+  return refs(_modDef8844, {
     source: { uri },
     audioOnly: true,
     paused: false,
@@ -78,17 +86,17 @@ let closure_16 = PlatformUtils.isIOS() ? (function VideoPreviewPlayer(onLoad) {
     onEnd,
     onError,
     ignoreSilentSwitch: "ignore",
-    style: closure_13().hiddenPlayer
+    style: closure_14().hiddenPlayer
   });
 }) : (function MobileAudioSoundPreviewPlayer(uri) {
   uri = uri.uri;
   let volume = uri.volume;
   ({ onLoad, onEnd, onError } = uri);
-  const tmp = volume(7329)(onLoad);
+  const tmp = volume(7244)(onLoad);
   dependencyMap = tmp;
-  const tmp2 = volume(7329)(onEnd);
+  const tmp2 = volume(7244)(onEnd);
   closure_3 = tmp2;
-  const tmp3 = volume(7329)(onError);
+  const tmp3 = volume(7244)(onError);
   closure_4 = tmp3;
   items = [uri, volume, tmp, tmp2, tmp3];
   const effect = noop.useEffect(() => {
@@ -119,7 +127,7 @@ let closure_16 = PlatformUtils.isIOS() ? (function VideoPreviewPlayer(onLoad) {
       v0 = 0;
       return value;
     };
-    mobileAudioSound = new uri(closure_2[14]).MobileAudioSound(mobileAudioSound, "soundboard_sound", volume, constants.VOICE);
+    mobileAudioSound = new uri(closure_2[16]).MobileAudioSound(mobileAudioSound, "soundboard_sound", volume, constants.VOICE);
     mobileAudioSound.volume = volume;
     volume = false;
     (function play() {
@@ -153,14 +161,18 @@ export default function SoundboardSoundCreationPreview(source) {
   closure_10 = undefined;
   let first1;
   closure_12 = undefined;
-  c13 = undefined;
+  height = undefined;
   let sharedValue;
   let stateFromStores;
-  let first2;
-  closure_17 = undefined;
+  let sharedValue1;
+  let sharedValue2;
   let memo;
-  closure_19 = undefined;
-  const tmp = c13();
+  let first2;
+  closure_20 = undefined;
+  let memo1;
+  let memo2;
+  closure_23 = undefined;
+  let tmp = sharedValue();
   const uri = source.uri;
   const tmp3 = onTrimChange(noop.useState(null), 2);
   noop = tmp3[1];
@@ -174,7 +186,7 @@ export default function SoundboardSoundCreationPreview(source) {
   const effect = obj.useEffect(() => {
     closure_1 = async function _load() {
       closure_1 = tmp3;
-      await closure_2_0(20045).loadSoundboardAudioPreview(c4, closure_2_0(20045).WAVEFORM_BAR_COUNT);
+      await closure_2_0(20226).loadSoundboardAudioPreview(c4, closure_2_0(20226).WAVEFORM_BAR_COUNT);
       if (1 === tmp7) {
         c2 = 0;
         if (!closure_129_0) {
@@ -232,61 +244,67 @@ export default function SoundboardSoundCreationPreview(source) {
   closure_12 = tmp2Result4[1];
   [tmp12, c13] = onTrimChange(noop.useState(0), 2);
   const tmp2Result5 = onTrimChange(noop.useState(0), 2);
-  sharedValue = source(onDurationChange[11]).useSharedValue(-1);
-  let obj2 = source(onDurationChange[11]);
+  sharedValue = source(onDurationChange[13]).useSharedValue(-1);
+  let obj2 = source(onDurationChange[13]);
   const items2 = [preview];
-  stateFromStores = source(onDurationChange[17]).useStateFromStores(items2, () => preview.useReducedMotion);
-  const obj3 = source(onDurationChange[17]);
-  const sharedValue1 = source(onDurationChange[11]).useSharedValue(0);
-  let obj4 = source(onDurationChange[11]);
-  const sharedValue2 = source(onDurationChange[11]).useSharedValue(1);
-  const tmp2Result6 = onTrimChange(noop.useState({ start: 0, end: 1 }), 2);
+  stateFromStores = source(onDurationChange[19]).useStateFromStores(items2, () => preview.useReducedMotion);
+  const obj3 = source(onDurationChange[19]);
+  sharedValue1 = source(onDurationChange[13]).useSharedValue(0);
+  let obj4 = source(onDurationChange[13]);
+  sharedValue2 = source(onDurationChange[13]).useSharedValue(1);
+  const items3 = [num];
+  memo = obj.useMemo(() => SoundboardWaveformTrimFrame.getTrimWindowLimits(num, 1000 * MAX_SOUND_LENGTH_SECONDS), items3);
+  const tmp2Result6 = onTrimChange(noop.useState(null), 2);
   first2 = tmp2Result6[0];
-  closure_17 = tmp2Result6[1];
-  const items3 = [first2, num];
-  memo = obj.useMemo(() => {
-    if (first2.start > 0) {
-      let tmp2 = null;
-      if (num > 0) {
-        const obj = { startMs: first2.start * tmp3, endMs: first2.end * tmp3 };
-        tmp2 = obj;
-      }
-    } else {
-      tmp2 = null;
+  closure_20 = tmp22;
+  const items4 = [first2, memo];
+  memo1 = obj.useMemo(() => {
+    let tmp = first2;
+    if (first2 == null) {
+      const obj = { start: 0, end: memo.maxLength };
+      tmp = obj;
     }
-    return tmp2;
-  }, items3);
-  if (null != memo) {
-    num = memo.endMs - memo.startMs;
-  }
-  const items4 = [memo, onTrimChange];
-  const effect2 = obj.useEffect(() => {
-    onTrimChange(memo);
+    return tmp;
   }, items4);
-  const items5 = [first, stateFromStores, sharedValue];
-  const callback = obj.useCallback((start, end) => {
-    closure_17({ start, end });
-  }, []);
-  const items6 = [sharedValue];
-  const callback1 = obj.useCallback(() => {
+  const items5 = [num, memo, sharedValue1, sharedValue2];
+  const effect2 = obj.useEffect(() => {
+    if (num > 0) {
+      const result = sharedValue1.set(0);
+      const result1 = sharedValue2.set(memo.maxLength);
+      const obj = { start: 0, end: memo.maxLength };
+      closure_20(obj);
+    }
+  }, items5);
+  const items6 = [memo1, num];
+  memo2 = obj.useMemo(() => SoundboardWaveformTrimFrame.getTrimInMs(memo1, num, 1000 * MAX_SOUND_LENGTH_SECONDS), items6);
+  if (null != memo2) {
+    num = memo2.endMs - memo2.startMs;
+  }
+  const items7 = [memo2, onTrimChange];
+  const effect3 = obj.useEffect(() => {
+    onTrimChange(memo2);
+  }, items7);
+  const items8 = [first, stateFromStores, sharedValue];
+  const items9 = [sharedValue];
+  const callback = obj.useCallback(() => {
     let tmp2 = null == first || stateFromStores;
     if (!tmp2) {
       tmp2 = first.durationMs <= 0;
     }
     if (!tmp2) {
       const result = sharedValue.set(first.fromRatio);
-      const obj2 = { duration: first.durationMs, easing: _mod1655.Easing.linear };
+      const obj2 = { duration: first.durationMs, easing: _mod1656.Easing.linear };
       const result1 = sharedValue.set(timing_timing.withTiming(first.toRatio, obj2));
     }
-  }, items5);
-  const callback2 = obj.useCallback(() => {
+  }, items8);
+  const callback1 = obj.useCallback(() => {
     closure_10(null);
     const result = sharedValue.set(-1);
-  }, items6);
-  const tmp29 = volume(onDurationChange[19])();
-  closure_19 = tmp29;
-  const items7 = [uri, preview, first, first1, memo, first2, volume, tmp29];
-  let callback3 = obj.useCallback(uri(function*() {
+  }, items9);
+  const tmp32 = volume(onDurationChange[21])();
+  closure_23 = tmp32;
+  const items10 = [uri, preview, first, first1, memo2, memo1, volume, tmp32];
+  let callback2 = obj.useCallback(uri(function*() {
     if (c5 === 2) {
       c5 = 3;
       throw new TypeError("Generator functions may not be called on executing generators");
@@ -317,17 +335,17 @@ export default function SoundboardSoundCreationPreview(source) {
             if (null != preview) {
               if (null == first) {
                 if (!first1) {
-                  if (null != memo) {
+                  if (null != memo2) {
                     closure_12(true);
                     c3 = 2;
                     c4 = 3;
                     c5 = 1;
-                    const obj5 = { value: source(tmp72[16]).trimSoundboardAudio(uri, tmp61), done: false };
+                    const obj5 = { value: source(tmp72[18]).trimSoundboardAudio(uri, tmp61), done: false };
                     return obj5;
                   } else {
                     const obj9 = { uri: null, fromRatio: 0, toRatio: 1, durationMs: null, volume: null };
                     ({ audioUri: obj7.uri, durationMs: obj7.durationMs } = preview);
-                    obj9.volume = tmp4(tmp72[20])(volume);
+                    obj9.volume = tmp4(tmp72[22])(volume);
                     closure_10(obj9);
                   }
                 }
@@ -338,10 +356,10 @@ export default function SoundboardSoundCreationPreview(source) {
         } else if (1 !== tmp8) {
           if (2 === tmp8) {
             c3 = 1;
-            if (closure_129_19()) {
-              const intl = source(tmp72[22]).intl;
-              source(tmp72[21]).presentError(intl.string(source(tmp72[22]).t.M17qLj));
-              const obj6 = source(tmp72[21]);
+            if (closure_129_23()) {
+              const intl = source(tmp72[24]).intl;
+              source(tmp72[23]).presentError(intl.string(source(tmp72[24]).t.M17qLj));
+              const obj6 = source(tmp72[23]);
             }
           } else if (3 === tmp8) {
             if (arg0 === 1) {
@@ -349,7 +367,7 @@ export default function SoundboardSoundCreationPreview(source) {
               throw value;
             } else if (arg0 === 2) {
               c3 = 0;
-              if (closure_129_19()) {
+              if (closure_129_23()) {
                 closure_129_12(false);
               }
               c5 = 3;
@@ -359,7 +377,7 @@ export default function SoundboardSoundCreationPreview(source) {
               closure_128_0 = value;
               c4 = 4;
               c5 = 1;
-              const obj11 = { value: source(tmp72[16]).loadSoundboardAudioPreview(closure_128_0, 1), done: false };
+              const obj11 = { value: source(tmp72[18]).loadSoundboardAudioPreview(closure_128_0, 1), done: false };
               return obj11;
             }
           } else if (arg0 === 1) {
@@ -367,7 +385,7 @@ export default function SoundboardSoundCreationPreview(source) {
             throw value;
           } else if (arg0 === 2) {
             c3 = 0;
-            if (closure_129_19()) {
+            if (closure_129_23()) {
               closure_129_12(false);
             }
             c5 = 3;
@@ -375,16 +393,16 @@ export default function SoundboardSoundCreationPreview(source) {
             return obj18;
           } else {
             closure_128_1 = value;
-            if (closure_129_19()) {
+            if (closure_129_23()) {
               const obj = { uri: closure_128_1.audioUri, fromRatio: null, toRatio: null, durationMs: null, volume: null };
-              ({ start: obj.fromRatio, end: obj.toRatio } = closure_129_16);
+              ({ start: obj.fromRatio, end: obj.toRatio } = closure_129_21);
               obj.durationMs = closure_128_1.durationMs;
-              obj.volume = tmp4(tmp72[20])(closure_129_1);
+              obj.volume = tmp4(tmp72[22])(closure_129_1);
               closure_129_10(obj);
               c3 = 1;
             } else {
               c3 = 0;
-              if (closure_129_19()) {
+              if (closure_129_23()) {
                 closure_129_12(false);
               }
               c5 = 3;
@@ -392,12 +410,12 @@ export default function SoundboardSoundCreationPreview(source) {
             }
           }
           c3 = 0;
-          if (closure_129_19()) {
+          if (closure_129_23()) {
             closure_129_12(false);
           }
         }
         c3 = 0;
-        if (closure_129_19()) {
+        if (closure_129_23()) {
           closure_129_12(false);
         }
         throw tmp72;
@@ -412,7 +430,7 @@ export default function SoundboardSoundCreationPreview(source) {
         }
       }
     }
-  }), items7);
+  }), items10);
   let waveform;
   if (preview != null) {
     waveform = preview.waveform;
@@ -420,94 +438,118 @@ export default function SoundboardSoundCreationPreview(source) {
   if (waveform == null) {
     waveform = source.fallbackWaveform;
   }
-  let tmp37 = null;
+  let tmp37 = null != first;
+  let tmp40 = null;
   if (null != first) {
     const obj7 = { uri: null, volume: null, onLoad: null, onEnd: null, onError: null };
     ({ uri: obj6.uri, volume: obj6.volume } = first);
-    obj7.onLoad = callback1;
-    obj7.onEnd = callback2;
-    obj7.onError = callback2;
-    tmp37 = closure_10(first2, obj7);
+    obj7.onLoad = callback;
+    obj7.onEnd = callback1;
+    obj7.onError = callback1;
+    tmp40 = closure_10(sharedValue2, obj7);
   }
-  const items8 = [tmp37, , ];
-  const obj8 = { style: tmp.waveformCard, children: null };
-  let obj9 = {
+  const children = [tmp40, , ];
+  const obj8 = { style: tmp.waveformRow, children: null };
+  const items12 = [tmp.playButton, ];
+  let playButtonDisabled = null;
+  if (null == preview) {
+    playButtonDisabled = tmp.playButtonDisabled;
+  }
+  let obj9 = { style: items12, accessibilityRole: "button", accessibilityLabel: null, accessibilityState: null, onPress: null, disabled: null, children: null };
+  items12[1] = playButtonDisabled;
+  let intl = tmp13(tmp14[24]).intl;
+  const t = tmp13(tmp14[24]).t;
+  obj9.accessibilityLabel = intl.string(tmp37 ? t.hHBkuG : t.CCRKNz);
+  obj9.accessibilityState = { disabled: null == preview || first1, busy: first1 };
+  if (tmp37) {
+    callback2 = callback1;
+  }
+  obj9.onPress = callback2;
+  obj9.disabled = null == preview || first1;
+  if (first1) {
+    let tmp44Result = tmp44(tmp13(tmp14[26]).ActivityIndicator, { size: "small" });
+  } else {
+    if (tmp37) {
+      let PlayIcon = tmp13(tmp14[27]).StopIcon;
+    } else {
+      PlayIcon = tmp13(tmp14[28]).PlayIcon;
+    }
+    let obj10 = { size: "sm", color: tmp31(tmp14[8]).colors.CONTROL_SECONDARY_TEXT_DEFAULT };
+    tmp44Result = tmp44(PlayIcon, obj10);
+  }
+  obj9.children = tmp44Result;
+  const items13 = [closure_10(source(onDurationChange[25]).PressableOpacity, obj9), ];
+  const items14 = [tmp.waveformCard, ];
+  let prop = null;
+  if (memo.maxLength < 1) {
+    prop = tmp.waveformCardBackground;
+  }
+  let obj11 = { style: items14, children: null };
+  items14[1] = prop;
+  const obj12 = {
     style: tmp.waveformContainer,
     onLayout(nativeEvent) {
       return _undefined(nativeEvent.nativeEvent.layout.width);
     },
     children: null
   };
-  if (tmp31) {
-    let tmp35Result = tmp41(tmp13(tmp14[23]).ActivityIndicator, {});
+  if (tmp34) {
+    let tmp44Result5 = tmp44(tmp13(tmp14[26]).ActivityIndicator, {});
   } else {
-    let obj10 = { waveform, barCount: tmp13(tmp14[16]).WAVEFORM_BAR_COUNT, height: 96, trimStartRatio: null, trimEndRatio: null };
+    const obj13 = { waveform, height, trimStartRatio: null, trimEndRatio: null };
     let num2 = 0;
-    if (tmp33) {
-      num2 = first2.start;
+    if (tmp36) {
+      num2 = memo1.start;
     }
-    obj10.trimStartRatio = num2;
+    obj13.trimStartRatio = num2;
     let num3 = 1;
-    if (tmp33) {
-      num3 = first2.end;
+    if (tmp36) {
+      num3 = memo1.end;
     }
-    obj10.trimEndRatio = num3;
-    const items9 = [tmp41(tmp28(tmp14[24]), obj10), , ];
-    let tmp41Result4 = null;
+    obj13.trimEndRatio = num3;
+    const items15 = [tmp44(tmp31(tmp14[29]), obj13), , ];
+    let tmp44Result6 = null;
     if (!stateFromStores) {
-      tmp41Result4 = null;
+      tmp44Result6 = null;
       if (tmp12 > 0) {
-        let obj11 = { width: tmp12, progress: sharedValue };
-        tmp41Result4 = tmp41(stateFromStores, obj11);
+        const obj14 = { width: tmp12, progress: sharedValue };
+        tmp44Result6 = tmp44(sharedValue1, obj14);
       }
     }
-    items9[1] = tmp41Result4;
-    let tmp41Result5 = null;
-    if (tmp33) {
-      tmp41Result5 = null;
+    items15[1] = tmp44Result6;
+    let tmp44Result7 = null;
+    if (tmp36) {
+      tmp44Result7 = null;
       if (tmp12 > 0) {
-        const size = { width: tmp12, height: 96, startRatio: sharedValue1, endRatio: sharedValue2, onChange: callback, disabled: null };
-        let tmp47 = tmp34;
-        if (!tmp34) {
-          tmp47 = first1;
+        const size = { width: tmp12, height: tmp50, startRatio: sharedValue1, endRatio: sharedValue2, window: memo1, limits: memo, onChange: tmp22, disabled: null };
+        if (!tmp37) {
+          tmp37 = first1;
         }
-        size.disabled = tmp47;
-        tmp41Result5 = tmp41(tmp28(tmp14[25]), size);
-        const tmp28Result2 = tmp28(tmp14[25]);
+        size.disabled = tmp37;
+        tmp44Result7 = tmp44(tmp31(tmp14[11]), size);
+        const tmp31Result2 = tmp31(tmp14[11]);
       }
     }
-    const obj12 = { children: null };
-    items9[2] = tmp41Result5;
-    obj12.children = items9;
-    tmp35Result = tmp35(tmp36, obj12);
-    const tmp28Result = tmp28(tmp14[24]);
+    const obj15 = { children: null };
+    items15[2] = tmp44Result7;
+    obj15.children = items15;
+    tmp44Result5 = tmp38(tmp39, obj15);
+    const tmp31Result = tmp31(tmp14[29]);
+    tmp50 = height;
   }
-  obj9.children = tmp35Result;
-  const items10 = [closure_10(closure_6, obj9), ];
-  let tmp41Result6 = null;
-  if (tmp23) {
-    const obj13 = { variant: "body-xs/medium", color: "text-feedback-warning", style: tmp.trimError, children: null };
-    let intl = tmp13(tmp14[22]).intl;
-    const obj14 = { limit: num };
-    obj13.children = intl.format(tmp13(tmp14[22]).t["e12/z4"], obj14);
-    tmp41Result6 = tmp41(tmp13(tmp14[26]).Text, obj13);
+  obj12.children = tmp44Result5;
+  obj11.children = closure_10(closure_6, obj12);
+  items13[1] = closure_10(closure_6, obj11);
+  obj8.children = items13;
+  children[1] = closure_12(closure_6, obj8);
+  let tmp44Result8 = null;
+  if (tmp27) {
+    const obj16 = { variant: "body-xs/medium", color: "text-feedback-warning", style: tmp.trimError, children: null };
+    const intl2 = tmp13(tmp14[24]).intl;
+    const obj17 = { limit: num };
+    obj16.children = intl2.format(tmp13(tmp14[24]).t["e12/z4"], obj17);
+    tmp44Result8 = tmp44(tmp13(tmp14[30]).Text, obj16);
   }
-  items10[1] = tmp41Result6;
-  obj8.children = items10;
-  items8[1] = closure_12(closure_6, obj8);
-  const obj15 = { style: tmp.previewButton, children: null };
-  const intl2 = tmp13(tmp14[22]).intl;
-  const t = tmp13(tmp14[22]).t;
-  const obj16 = { variant: "secondary", text: intl2.string(null != first ? t.hHBkuG : t.CCRKNz), onPress: null, disabled: null, loading: null };
-  if (null != first) {
-    callback3 = callback2;
-  }
-  obj16.onPress = callback3;
-  const obj17 = { children: null };
-  obj16.disabled = null == preview || first1;
-  obj16.loading = first1;
-  obj15.children = closure_10(source(onDurationChange[27]).Button, obj16);
-  items8[2] = closure_10(closure_6, obj15);
-  obj17.children = items8;
-  return closure_12(first1, obj17);
+  children[2] = tmp44Result8;
+  return closure_12(first1, { children });
 };

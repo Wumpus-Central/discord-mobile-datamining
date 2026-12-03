@@ -1,9 +1,9 @@
-// === Module 13255: useSearchContext ===
+// === Module 13009: useSearchContext ===
 
-// Module 13255 (useSearchContext)
+// Module 13009 (useSearchContext)
 import _modDef38 from "module_38" /* 38 */;
 import noop from "module_19" /* 19 */;
-import ChannelStore from "ChannelStore" /* 4893 */;
+import ChannelStore from "ChannelStore" /* 5000 */;
 
 const require = globalThis.__r;
 

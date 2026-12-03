@@ -1,9 +1,9 @@
-// === Module 15901: resolveGameForProfile ===
+// === Module 16049: resolveGameForProfile ===
 
-// Module 15901 (resolveGameForProfile)
+// Module 16049 (resolveGameForProfile)
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
-import ApplicationStore from "ApplicationStore" /* 2166 */;
-import GameStore from "GameStore" /* 2142 */;
+import ApplicationStore from "ApplicationStore" /* 2167 */;
+import GameStore from "GameStore" /* 2143 */;
 
 const require = fn;
 let closure_6 = async function _resolveGameForProfile(arg0) {

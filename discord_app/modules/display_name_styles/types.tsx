@@ -1,6 +1,6 @@
-// === Module 9811: types ===
+// === Module 10241: types ===
 
-// Module 9811 (types)
+// Module 10241 (types)
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/display_name_styles/types.tsx");

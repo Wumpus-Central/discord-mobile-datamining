@@ -11,12 +11,12 @@ import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1257 */;
 import DesignIds from "DesignIds" /* 1359 */;
 import ClientInfoUtilsAll from "ClientInfoUtils" /* 1379 */;
 import PlatformUtils from "PlatformUtils" /* 1380 */;
-import MetaQuestUtils from "MetaQuestUtils" /* 1627 */;
-import DeviceUtils from "DeviceUtils" /* 5001 */;
-import ReleaseChannelUtils from "ReleaseChannelUtils" /* 5813 */;
-import MetricEvents from "MetricEvents" /* 5817 */;
-import AppCrashedReasons2 from "AppCrashedReasons" /* 15577 */;
-import ReactCompilerGating from "ReactCompilerGating" /* 15578 */;
+import MetaQuestUtils from "MetaQuestUtils" /* 1628 */;
+import DeviceUtils from "DeviceUtils" /* 5108 */;
+import ReleaseChannelUtils from "ReleaseChannelUtils" /* 5905 */;
+import MetricEvents from "MetricEvents" /* 5909 */;
+import AppCrashedReasons2 from "AppCrashedReasons" /* 15724 */;
+import ReactCompilerGating from "ReactCompilerGating" /* 15725 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 
 require = fn;
@@ -554,8 +554,8 @@ function trackCrash(event, hint, arg2) {
   }
   items[1] = "level:" + level;
   obj6.tags = items;
-  tmp26(5812).increment(obj6, true);
-  const tmp26Result = tmp26(5812);
+  tmp26(5904).increment(obj6, true);
+  const tmp26Result = tmp26(5904);
 }
 const NativeModules = fn(17).NativeModules;
 const Constants = fn(1071);
@@ -636,7 +636,7 @@ export function initSentry() {
             if (tmp15Result14.isAndroid()) {
               str2 = "android";
             }
-            const obj3 = { tunnel: `/error-reporting-proxy/${str2}`, autoInitializeNativeSdk: false, beforeSend, dist: "35820000000000", dsn: SentryStaffDsn, environment: ReleaseChannel, tracesSampleRate: 0, sampleRate: 1, ignoreErrors, release: "discord_android@358.0.0-2+358200", tracePropagationTargets: null, integrations: null, beforeBreadcrumb: null };
+            const obj3 = { tunnel: `/error-reporting-proxy/${str2}`, autoInitializeNativeSdk: false, beforeSend, dist: "35820200000000", dsn: SentryStaffDsn, environment: ReleaseChannel, tracesSampleRate: 0, sampleRate: 1, ignoreErrors, release: "discord_android@358.2.0-2+358202", tracePropagationTargets: null, integrations: null, beforeBreadcrumb: null };
             items = [PRIMARY_DOMAIN];
             obj3.tracePropagationTargets = items;
             const items1 = [registerSpanErrorInstrumentation, , ];
@@ -667,7 +667,7 @@ export function initSentry() {
             };
             tmp15Result13.init(obj3);
             const tmp15Result16 = _mod674;
-            _mod674.setTag("buildNumber", "35820000000000");
+            _mod674.setTag("buildNumber", "35820200000000");
             const tmp15Result17 = _mod674;
             _mod674.setTag("appVersion", constants.Version);
             const tmp15Result18 = _mod674;

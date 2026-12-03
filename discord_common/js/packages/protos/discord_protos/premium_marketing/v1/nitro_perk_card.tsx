@@ -1,10 +1,10 @@
-// === Module 9204: nitro_perk_card ===
+// === Module 9561: nitro_perk_card ===
 
-// Module 9204 (nitro_perk_card)
+// Module 9561 (nitro_perk_card)
 import _mod1197 from "module_1197" /* 1197 */;
-import localized_string from "localized_string" /* 9170 */;
-import cta_button from "cta_button" /* 9172 */;
-import theme_aware_asset from "theme_aware_asset" /* 9174 */;
+import localized_string from "localized_string" /* 9527 */;
+import cta_button from "cta_button" /* 9529 */;
+import theme_aware_asset from "theme_aware_asset" /* 9531 */;
 import _slicedToArray from "module_32" /* 32 */;
 
 require = fn;

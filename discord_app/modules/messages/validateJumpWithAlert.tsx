@@ -1,12 +1,12 @@
-// === Module 11739: validateJumpWithAlert ===
+// === Module 11364: validateJumpWithAlert ===
 
-// Module 11739 (validateJumpWithAlert)
+// Module 11364 (validateJumpWithAlert)
 import util from "util" /* 1112 */;
-import AlertActionCreatorsDefault from "AlertActionCreators" /* 6047 */;
-import isSpam from "isSpam" /* 8282 */;
-import ChannelStore from "ChannelStore" /* 4893 */;
-import PermissionStore from "PermissionStore" /* 4976 */;
-import RelationshipStore from "RelationshipStore" /* 4986 */;
+import AlertActionCreatorsDefault from "AlertActionCreators" /* 5577 */;
+import isSpam from "isSpam" /* 9677 */;
+import ChannelStore from "ChannelStore" /* 5000 */;
+import PermissionStore from "PermissionStore" /* 5083 */;
+import RelationshipStore from "RelationshipStore" /* 5093 */;
 
 require = fn;
 const Permissions = fn(1071).Permissions;

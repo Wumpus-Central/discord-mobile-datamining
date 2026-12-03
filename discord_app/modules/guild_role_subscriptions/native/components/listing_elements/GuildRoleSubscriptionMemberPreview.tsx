@@ -1,17 +1,17 @@
-// === Module 16863: GuildRoleSubscriptionMemberPreview ===
+// === Module 17031: GuildRoleSubscriptionMemberPreview ===
 
-// Module 16863 (GuildRoleSubscriptionMemberPreview)
+// Module 17031 (GuildRoleSubscriptionMemberPreview)
 import initialize from "initialize" /* 504 */;
 import nativeDefault from "native" /* 575 */;
 import utils_ColorUtilsAll from "utils/ColorUtils" /* 1089 */;
 import util from "util" /* 1112 */;
 import native from "native" /* 1187 */;
 import AvatarUtilsDefault from "AvatarUtils" /* 1414 */;
-import Text_Text from "Text/Text" /* 5635 */;
-import FastImageDefault from "FastImage" /* 5731 */;
-import NicknameUtilsDefault from "NicknameUtils" /* 6808 */;
-import RoleIconUtils from "RoleIconUtils" /* 7538 */;
-import RoleIconDefault from "RoleIcon" /* 7555 */;
+import Text_Text from "Text/Text" /* 5670 */;
+import NicknameUtilsDefault from "NicknameUtils" /* 5765 */;
+import FastImageDefault from "FastImage" /* 5864 */;
+import RoleIconUtils from "RoleIconUtils" /* 7598 */;
+import RoleIconDefault from "RoleIcon" /* 7615 */;
 import noop from "module_19" /* 19 */;
 import UserStore from "UserStore" /* 1388 */;
 
@@ -19,7 +19,7 @@ require = fn;
 const View = fn(17).View;
 const jsxProd = fn(21);
 ({ jsx: closure_6, Fragment: metroImportDefault, jsxs: closure_8 } = jsxProd);
-const createStyles = fn(5044);
+const createStyles = fn(5151);
 let obj2 = { container: { flexDirection: "row", padding: nativeDefault.space.PX_16, borderRadius: nativeDefault.radii.xs, borderWidth: 1, borderColor: nativeDefault.colors.BORDER_SUBTLE, backgroundColor: nativeDefault.colors.BACKGROUND_BASE_LOW }, avatar: { width: 40, height: 40, borderRadius: 20 }, content: null, contextRow: null };
 let obj3 = { flexDirection: "row", padding: nativeDefault.space.PX_16, borderRadius: nativeDefault.radii.xs, borderWidth: 1, borderColor: nativeDefault.colors.BORDER_SUBTLE, backgroundColor: nativeDefault.colors.BACKGROUND_BASE_LOW };
 obj2.content = { marginStart: nativeDefault.space.PX_16 };

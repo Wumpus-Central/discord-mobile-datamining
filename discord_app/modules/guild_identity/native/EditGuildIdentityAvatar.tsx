@@ -1,11 +1,11 @@
-// === Module 16188: EditGuildIdentityAvatar ===
+// === Module 16352: EditGuildIdentityAvatar ===
 
-// Module 16188 (EditGuildIdentityAvatar)
-import asyncRequireImpl from "asyncRequireImpl" /* 2121 */;
-import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5258 */;
-import PremiumUpsellUtilsDefault from "PremiumUpsellUtils" /* 9587 */;
+// Module 16352 (EditGuildIdentityAvatar)
+import asyncRequireImpl from "asyncRequireImpl" /* 2122 */;
+import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5579 */;
+import PremiumUpsellUtilsDefault from "PremiumUpsellUtils" /* 9883 */;
 import noop from "module_19" /* 19 */;
-import GuildMemberStore from "GuildMemberStore" /* 4956 */;
+import GuildMemberStore from "GuildMemberStore" /* 5063 */;
 import UserStore from "UserStore" /* 1388 */;
 
 require = fn;
@@ -14,7 +14,7 @@ const Constants = fn(1071);
 const PremiumUpsellTypes = fn(1390).PremiumUpsellTypes;
 const jsxProd = fn(21);
 ({ jsx: closure_10, jsxs: closure_11 } = jsxProd);
-const createStyles = fn(5044);
+const createStyles = fn(5151);
 let closure_12 = createStyles.createStyles({ editAvatarIcon: { position: "absolute", right: 0 } });
 const size = fn(2);
 let result = size.fileFinishedImporting("modules/guild_identity/native/EditGuildIdentityAvatar.tsx");

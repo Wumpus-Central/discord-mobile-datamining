@@ -1,6 +1,6 @@
-// === Module 5659: ApplicationIntegrationType ===
+// === Module 7791: ApplicationIntegrationType ===
 
-// Module 5659 (ApplicationIntegrationType)
+// Module 7791 (ApplicationIntegrationType)
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("../discord_common/js/shared/shared-constants/ApplicationIntegrationType.tsx");

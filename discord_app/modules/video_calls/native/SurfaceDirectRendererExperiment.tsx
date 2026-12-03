@@ -1,6 +1,6 @@
-// === Module 5969: SurfaceDirectRendererExperiment ===
+// === Module 5486: SurfaceDirectRendererExperiment ===
 
-// Module 5969 (SurfaceDirectRendererExperiment)
+// Module 5486 (SurfaceDirectRendererExperiment)
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
 
 const require = globalThis.__r;

@@ -1,8 +1,8 @@
-// === Module 12079: openPlaintextFilePreview ===
+// === Module 11871: openPlaintextFilePreview ===
 
-// Module 12079 (openPlaintextFilePreview)
-import asyncRequireImpl from "asyncRequireImpl" /* 2121 */;
-import ModalActionCreatorsDefault from "ModalActionCreators" /* 6131 */;
+// Module 11871 (openPlaintextFilePreview)
+import asyncRequireImpl from "asyncRequireImpl" /* 2122 */;
+import ModalActionCreatorsDefault from "ModalActionCreators" /* 5717 */;
 import size from "module_2" /* 2 */;
 
 const PlaintextFilePreview = "PlaintextFilePreview";
@@ -10,5 +10,5 @@ const result = size.fileFinishedImporting("modules/media/native/openPlaintextFil
 
 export const PLAINTEXT_FILE_PREVIEW_MODAL_KEY = "PlaintextFilePreview";
 export function openPlaintextFilePreview(merged) {
-  return ModalActionCreatorsDefault.pushLazy(asyncRequireImpl(12080, dependencyMap.paths), merged, PlaintextFilePreview);
+  return ModalActionCreatorsDefault.pushLazy(asyncRequireImpl(11872, dependencyMap.paths), merged, PlaintextFilePreview);
 }

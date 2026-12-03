@@ -1,12 +1,12 @@
-// === Module 9136: MobileTrialUtils ===
+// === Module 5959: MobileTrialUtils ===
 
-// Module 9136 (MobileTrialUtils)
+// Module 5959 (MobileTrialUtils)
 import util from "util" /* 1112 */;
 import PremiumConstants from "PremiumConstants" /* 1390 */;
-import PremiumUtils from "PremiumUtils" /* 2175 */;
-import dismissible_content from "dismissible_content" /* 4877 */;
-import DismissibleContentUnsafeUtils from "DismissibleContentUnsafeUtils" /* 5076 */;
-import usePremiumTrialOffer from "usePremiumTrialOffer" /* 9137 */;
+import PremiumUtils from "PremiumUtils" /* 2176 */;
+import dismissible_content from "dismissible_content" /* 4984 */;
+import DismissibleContentUnsafeUtils from "DismissibleContentUnsafeUtils" /* 5183 */;
+import usePremiumTrialOffer from "usePremiumTrialOffer" /* 5960 */;
 import size from "module_2" /* 2 */;
 
 let closure_2 = PremiumConstants.PremiumSubscriptionSKUToPremiumType;

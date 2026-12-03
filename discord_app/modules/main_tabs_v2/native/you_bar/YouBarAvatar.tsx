@@ -1,18 +1,18 @@
-// === Module 18194: YouBarAvatar ===
+// === Module 18361: YouBarAvatar ===
 
-// Module 18194 (YouBarAvatar)
+// Module 18361 (YouBarAvatar)
 import nativeDefault from "native" /* 575 */;
 import native from "native" /* 1187 */;
-import _modDef1655 from "module_1655" /* 1655 */;
-import _mod1708 from "module_1708" /* 1708 */;
-import native2 from "native" /* 5105 */;
-import LegacyBaseButton from "LegacyBaseButton" /* 5304 */;
-import ClipView from "ClipView" /* 9421 */;
+import _modDef1656 from "module_1656" /* 1656 */;
+import _mod1709 from "module_1709" /* 1709 */;
+import native2 from "native" /* 5212 */;
+import LegacyBaseButton from "LegacyBaseButton" /* 6923 */;
+import ClipView from "ClipView" /* 8726 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
-import AccessibilityStore from "AccessibilityStore" /* 5045 */;
-import SelfPresenceStore from "SelfPresenceStore" /* 7655 */;
+import AccessibilityStore from "AccessibilityStore" /* 5152 */;
+import SelfPresenceStore from "SelfPresenceStore" /* 7702 */;
 import UserStore from "UserStore" /* 1388 */;
 
 const require = globalThis.__r;
@@ -42,30 +42,30 @@ function YouBarAvatarLarge(transitionState) {
   if (tmp8) {
     num = 1;
   }
-  const sharedValue = require("module_1655").useSharedValue(num);
+  const sharedValue = require("module_1656").useSharedValue(num);
   c4 = sharedValue;
-  const obj3 = require("module_1655");
+  const obj3 = require("module_1656");
   let num2 = 1;
   if (!tmp8) {
     num2 = result;
   }
-  const sharedValue1 = require("module_1655").useSharedValue(num2);
+  const sharedValue1 = require("module_1656").useSharedValue(num2);
   noop = sharedValue1;
-  const tmp2Result = require("module_1655");
+  const tmp2Result = require("module_1656");
   if (tmp8) {
     let tmp11 = -YOU_BAR_PADDING;
   } else {
     tmp11 = -result1;
   }
-  const sharedValue2 = require("module_1655").useSharedValue(tmp11);
+  const sharedValue2 = require("module_1656").useSharedValue(tmp11);
   c6 = sharedValue2;
-  const tmp2Result13 = require("module_1655");
+  const tmp2Result13 = require("module_1656");
   if (tmp8) {
     let diff = -YOU_BAR_PADDING - (YOU_BAR_AVATAR_LARGE_PX - YOU_BAR_HEIGHT) / 2;
   } else {
     diff = -result1;
   }
-  const sharedValue3 = require("module_1655").useSharedValue(diff);
+  const sharedValue3 = require("module_1656").useSharedValue(diff);
   let items2 = [transitionState, sharedValue, sharedValue1, sharedValue2, sharedValue3, result, result1];
   const effect = noop.useEffect(() => {
     const tmp = c0 === native2.TransitionStates.YEETED;
@@ -92,7 +92,7 @@ function YouBarAvatarLarge(transitionState) {
     }
     const result3 = _undefined8.set(diff);
   }, items2);
-  const tmp2Result14 = require("module_1655");
+  const tmp2Result14 = require("module_1656");
   const avatarDecoration = require("useAvatarDecoration").useAvatarDecoration(stateFromStores);
   const tmp2Result15 = require("useAvatarDecoration");
   const items3 = [c8];
@@ -115,7 +115,7 @@ function YouBarAvatarLarge(transitionState) {
     }
   }, items4);
   const tmp2Result16 = require("initialize");
-  const items5 = [closure_26, require("spring/spring").withSpring, sharedValue1, closure_18, sharedValue2, sharedValue3, sharedValue, closure_25, transitionState, require("native").TransitionStates, require("module_1708").scheduleOnRN, transitionState.cleanup];
+  const items5 = [closure_26, require("spring/spring").withSpring, sharedValue1, closure_18, sharedValue2, sharedValue3, sharedValue, closure_25, transitionState, require("native").TransitionStates, require("module_1709").scheduleOnRN, transitionState.cleanup];
   _require = undefined;
   importDefault = undefined;
   dependencyMap = undefined;
@@ -183,8 +183,8 @@ function YouBarAvatarLarge(transitionState) {
   YouBarAvatarTsx2.__closure = items6;
   YouBarAvatarTsx2.__workletHash = 7492548934333;
   YouBarAvatarTsx2.__initData = tmp22;
-  const animatedStyle = require("module_1655").useAnimatedStyle(YouBarAvatarTsx2);
-  const tmp2Result17 = require("module_1655");
+  const animatedStyle = require("module_1656").useAnimatedStyle(YouBarAvatarTsx2);
+  const tmp2Result17 = require("module_1656");
   const token = require("useToken").useToken(nativeDefault.colors.MOBILE_FLOATINGBAR_BACKGROUND);
   require("useToken");
   let tmp40Result = null;
@@ -206,8 +206,8 @@ function YouBarAvatarLarge(transitionState) {
     size2 = { width: YOU_BAR_AVATAR_LARGE_PX, height: YOU_BAR_AVATAR_LARGE_PX, borderRadius: YOU_BAR_AVATAR_LARGE_PX / 2, backgroundColor: token };
     obj6.style = size2;
     obj5.children = closure_22(c6, obj6);
-    const items8 = [closure_22(tmp35(9421), obj5), , , ];
-    const obj7 = { user: stateFromStores, guildId: "t", size, animate: true, needsOffscreenAlphaCompositing: null, status: null, statusSizeOverride: null, cutout: null, statusStyle: 16 };
+    const items8 = [closure_22(tmp35(8726), obj5), , , ];
+    const obj7 = { user: stateFromStores, guildId: "t", size, animate: true, needsOffscreenAlphaCompositing: null, status: null, statusSizeOverride: null, cutout: null, statusStyle: "addListener" };
     if (OFFLINE === StatusTypes.UNKNOWN) {
       OFFLINE = StatusTypes.OFFLINE;
     }
@@ -218,7 +218,7 @@ function YouBarAvatarLarge(transitionState) {
     obj7.statusStyle = rect;
     items8[1] = closure_22(tmp2(1187).Avatar, obj7);
     let mapped;
-    const tmp35Result = tmp35(9421);
+    const tmp35Result = tmp35(8726);
     const tmp44 = c6;
     if (memo != null) {
       const nativeCutouts1 = memo.nativeCutouts;
@@ -239,30 +239,30 @@ function YouBarAvatarLarge(transitionState) {
     const size4 = { width: YOU_BAR_AVATAR_LARGE_PX + 2, height: YOU_BAR_AVATAR_LARGE_PX + 2, borderRadius: (YOU_BAR_AVATAR_LARGE_PX + 2) / 2, borderWidth: 1, borderColor: tmp38 };
     obj9.style = size4;
     obj8.children = closure_22(tmp44, obj9);
-    items8[2] = closure_22(tmp35(9421), obj8);
+    items8[2] = closure_22(tmp35(8726), obj8);
     let tmp41Result = null != avatarDecoration;
     if (tmp41Result) {
       const obj10 = { size: null, avatarDecoration: null, decorationStyle: null, animate: null, cutout: null };
-      const tmp35Result4 = tmp35(9420);
-      obj10.size = tmp2(14463).getDecorationSizeForAvatarSize(tmp45);
+      const tmp35Result4 = tmp35(8725);
+      obj10.size = tmp2(8596).getDecorationSizeForAvatarSize(tmp45);
       obj10.avatarDecoration = avatarDecoration;
       const rect1 = { position: "absolute", top: null, left: null };
-      const tmp2Result20 = tmp2(14463);
-      rect1.top = -tmp2(14463).getDecorationSizeForAvatarSize(tmp45) - YOU_BAR_AVATAR_LARGE_PX / 2;
-      const tmp2Result21 = tmp2(14463);
-      rect1.left = -tmp2(14463).getDecorationSizeForAvatarSize(tmp45) - YOU_BAR_AVATAR_LARGE_PX / 2;
+      const tmp2Result20 = tmp2(8596);
+      rect1.top = -tmp2(8596).getDecorationSizeForAvatarSize(tmp45) - YOU_BAR_AVATAR_LARGE_PX / 2;
+      const tmp2Result21 = tmp2(8596);
+      rect1.left = -tmp2(8596).getDecorationSizeForAvatarSize(tmp45) - YOU_BAR_AVATAR_LARGE_PX / 2;
       obj10.decorationStyle = rect1;
       obj10.animate = stateFromStores1 && "always";
-      const tmp2Result22 = tmp2(14463);
-      const tmp2Result23 = tmp2(14463);
-      obj10.cutout = tmp2Result23.getDecorationCutoutForAvatarCutout(memo, (tmp2(14463).getDecorationSizeForAvatarSize(tmp45) - YOU_BAR_AVATAR_LARGE_PX) / 2);
+      const tmp2Result22 = tmp2(8596);
+      const tmp2Result23 = tmp2(8596);
+      obj10.cutout = tmp2Result23.getDecorationCutoutForAvatarCutout(memo, (tmp2(8596).getDecorationSizeForAvatarSize(tmp45) - YOU_BAR_AVATAR_LARGE_PX) / 2);
       tmp41Result = closure_22(tmp35Result4, obj10, avatarDecoration.asset);
-      const tmp2Result24 = tmp2(14463);
+      const tmp2Result24 = tmp2(8596);
     }
     items8[3] = tmp41Result;
     obj4.children = items8;
-    tmp40Result = closure_23(tmp35(1655).View, obj4);
-    const tmp35Result3 = tmp35(9421);
+    tmp40Result = closure_23(tmp35(1656).View, obj4);
+    const tmp35Result3 = tmp35(8726);
   }
   return tmp40Result;
 }
@@ -282,9 +282,9 @@ function YouBarAvatar(transitionState) {
   if (transitionState === require("native").TransitionStates.MOUNTED) {
     num = 1;
   }
-  const sharedValue = require("module_1655").useSharedValue(num);
-  const obj4 = require("module_1655");
-  const items2 = [closure_29, require("spring/spring").withSpring, sharedValue, closure_18, closure_28, transitionState, require("native").TransitionStates, require("module_1708").scheduleOnRN, transitionState.cleanup];
+  const sharedValue = require("module_1656").useSharedValue(num);
+  const obj4 = require("module_1656");
+  const items2 = [closure_29, require("spring/spring").withSpring, sharedValue, closure_18, closure_28, transitionState, require("native").TransitionStates, require("module_1709").scheduleOnRN, transitionState.cleanup];
   _require = undefined;
   importDefault = undefined;
   dependencyMap = undefined;
@@ -344,7 +344,7 @@ function YouBarAvatar(transitionState) {
   YouBarAvatarTsx4.__workletHash = 11641235222673;
   YouBarAvatarTsx4.__initData = tmp6;
   const items4 = [sharedValue, transitionState];
-  const animatedStyle = require("module_1655").useAnimatedStyle(YouBarAvatarTsx4);
+  const animatedStyle = require("module_1656").useAnimatedStyle(YouBarAvatarTsx4);
   const effect = noop.useEffect(() => {
     let num = 1;
     if (c0 === native2.TransitionStates.YEETED) {
@@ -360,26 +360,26 @@ function YouBarAvatar(transitionState) {
     const rect = { position: "absolute", top: -result, left: -result };
     const items5 = [rect, animatedStyle];
     obj5.style = items5;
-    const obj6 = { user: stateFromStores, guildId: "t", size: size2, animate: true, needsOffscreenAlphaCompositing: null, avatarDecoration, status: true, autoStatusCutout: "/assets/.cache/intl/bW9kdWxlcy91c2VyX3NldHRpbmdzL2Rldl90b29scw==" };
+    const obj6 = { user: stateFromStores, guildId: "t", size: size2, animate: true, needsOffscreenAlphaCompositing: null, avatarDecoration, status: true, autoStatusCutout: "/assets/.cache/intl/bW9kdWxlcy9xdWFsdHJpY3M=" };
     if (OFFLINE === StatusTypes.UNKNOWN) {
       OFFLINE = StatusTypes.OFFLINE;
     }
     obj6.status = OFFLINE;
     obj5.children = closure_22(tmp(1187).Avatar, obj6);
-    return closure_22(_modDef1655.View, obj5);
+    return closure_22(_modDef1656.View, obj5);
   }
-  const tmpResult = require("module_1655");
+  const tmpResult = require("module_1656");
 }
 get_ActivityIndicator = fn(17);
 ({ View: closure_6, Pressable: metroImportDefault } = get_ActivityIndicator);
-const YouBarConstants = fn(16698);
+const YouBarConstants = fn(16864);
 ({ YOU_BAR_AVATAR_LARGE_SIZE: closure_11, YOU_BAR_AVATAR_PLACEHOLDER_SIZE: closure_12, YOU_BAR_AVATAR_SIZE: map1, YOU_BAR_STATUS_INSET: closure_14, YOU_BAR_HEIGHT } = YouBarConstants);
 ({ YOU_BAR_LARGE_STATUS_SIZE: closure_16, YOU_BAR_PADDING } = YouBarConstants);
 ({ YOU_BAR_SPRING_CONFIG: closure_18, YOU_BAR_STATUS_OFFSET: closure_19, YOU_BAR_AVATAR_LARGE_PX } = YouBarConstants);
 const StatusTypes = fn(1071).StatusTypes;
 const jsxProd = fn(21);
 ({ jsx: closure_22, jsxs: closure_23 } = jsxProd);
-const createStyles = fn(5044);
+const createStyles = fn(5151);
 let obj = { avatarShadow: null, coachmarkAnchor: null };
 let merged = Object.assign(nativeDefault.shadows.SHADOW_MEDIUM);
 obj.avatarShadow = {};
@@ -434,7 +434,7 @@ export default noop.memo(function YouBarAvatarAnimated(isLargeAvatar) {
   YouBarAvatarTsx5.__workletHash = 4651565273867;
   YouBarAvatarTsx5.__initData = tmp7;
   let items3 = [onPress];
-  const animatedStyle = require("module_1655").useAnimatedStyle(YouBarAvatarTsx5);
+  const animatedStyle = require("module_1656").useAnimatedStyle(YouBarAvatarTsx5);
   const callback = noop.useCallback(() => {
     if (c1 != null) {
       tmp();
@@ -495,7 +495,7 @@ export default noop.memo(function YouBarAvatarAnimated(isLargeAvatar) {
   const memo = noop.useMemo(() => {
     const Gesture = LegacyBaseButton.Gesture;
     const result = Gesture.LongPress().shouldCancelWhenOutside(false);
-    items = [closure_32, _mod1708.scheduleOnRN, c2];
+    items = [closure_32, _mod1709.scheduleOnRN, c2];
     c0 = undefined;
     c1 = undefined;
     [tmp4, tmp5, tmp6] = items;
@@ -510,7 +510,7 @@ export default noop.memo(function YouBarAvatarAnimated(isLargeAvatar) {
     YouBarAvatarTsx6.__workletHash = 9336474323041;
     YouBarAvatarTsx6.__initData = tmp4;
     const LongPressResult = Gesture.LongPress();
-    const items2 = [closure_33, _mod1708.scheduleOnRN, callback1];
+    const items2 = [closure_33, _mod1709.scheduleOnRN, callback1];
     c0 = undefined;
     c1 = undefined;
     [tmp7, tmp8, tmp9] = items2;
@@ -525,7 +525,7 @@ export default noop.memo(function YouBarAvatarAnimated(isLargeAvatar) {
     YouBarAvatarTsx7.__workletHash = 11759750447418;
     YouBarAvatarTsx7.__initData = tmp7;
     const onBeginResult = result.onBegin(YouBarAvatarTsx6);
-    const items4 = [closure_34, _mod1708.scheduleOnRN, c2];
+    const items4 = [closure_34, _mod1709.scheduleOnRN, c2];
     c0 = undefined;
     c1 = undefined;
     [tmp10, tmp11, tmp12] = items4;
@@ -568,7 +568,7 @@ export default noop.memo(function YouBarAvatarAnimated(isLargeAvatar) {
         },
       renderItem: callback2
     };
-    const items6 = [closure_22(tmp2(5105).TransitionGroup, obj7), ];
+    const items6 = [closure_22(tmp2(5212).TransitionGroup, obj7), ];
     let tmp18Result = null;
     if (null != coachmarkAnchorRef) {
       const obj8 = { ref: coachmarkAnchorRef, style: tmp.coachmarkAnchor, pointerEvents: "none", collapsable: false };
@@ -576,9 +576,9 @@ export default noop.memo(function YouBarAvatarAnimated(isLargeAvatar) {
     }
     items6[1] = tmp18Result;
     obj6.children = items6;
-    obj5.children = closure_23(_modDef1655.View, obj6);
+    obj5.children = closure_23(_modDef1656.View, obj6);
     obj4.children = closure_22(closure_7, obj5);
-    tmp18Result2 = closure_22(tmp2(5304).GestureDetector, obj4);
+    tmp18Result2 = closure_22(tmp2(6923).GestureDetector, obj4);
   }
   return tmp18Result2;
 });

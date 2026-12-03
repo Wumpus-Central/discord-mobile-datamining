@@ -1,23 +1,23 @@
-// === Module 19190: EasyChannelPermissionSettings ===
+// === Module 19361: EasyChannelPermissionSettings ===
 
-// Module 19190 (EasyChannelPermissionSettings)
+// Module 19361 (EasyChannelPermissionSettings)
 import nativeDefault from "native" /* 575 */;
-import AppAnalyticsUtilsDefault from "AppAnalyticsUtils" /* 6014 */;
-import AlertActionCreatorsDefault from "AlertActionCreators" /* 6047 */;
-import ChannelPermissionsUtilsAll from "ChannelPermissionsUtils" /* 8528 */;
-import ChannelSettingsPermissionsActionCreators from "ChannelSettingsPermissionsActionCreators" /* 8529 */;
-import ChannelOverwritesItemDefault from "ChannelOverwritesItem" /* 8557 */;
-import channel_permissions_ChannelPermissionsUtils from "channel_permissions/ChannelPermissionsUtils" /* 12126 */;
+import AppAnalyticsUtilsDefault from "AppAnalyticsUtils" /* 5533 */;
+import AlertActionCreatorsDefault from "AlertActionCreators" /* 5577 */;
+import ChannelPermissionsUtilsAll from "ChannelPermissionsUtils" /* 9089 */;
+import ChannelSettingsPermissionsActionCreators from "ChannelSettingsPermissionsActionCreators" /* 9090 */;
+import ChannelOverwritesItemDefault from "ChannelOverwritesItem" /* 9118 */;
+import channel_permissions_ChannelPermissionsUtils from "channel_permissions/ChannelPermissionsUtils" /* 11920 */;
 import _slicedToArray from "module_32" /* 32 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import noop from "module_19" /* 19 */;
-import ChannelSettingsPermissionsStore from "ChannelSettingsPermissionsStore" /* 19191 */;
-import ChannelStore from "ChannelStore" /* 4893 */;
-import GuildMemberStore from "GuildMemberStore" /* 4956 */;
-import GuildRoleStore from "GuildRoleStore" /* 4950 */;
-import GuildStore from "GuildStore" /* 4915 */;
-import PermissionStore from "PermissionStore" /* 4976 */;
-import RelationshipStore from "RelationshipStore" /* 4986 */;
+import ChannelSettingsPermissionsStore from "ChannelSettingsPermissionsStore" /* 19362 */;
+import ChannelStore from "ChannelStore" /* 5000 */;
+import GuildMemberStore from "GuildMemberStore" /* 5063 */;
+import GuildRoleStore from "GuildRoleStore" /* 5057 */;
+import GuildStore from "GuildStore" /* 5022 */;
+import PermissionStore from "PermissionStore" /* 5083 */;
+import RelationshipStore from "RelationshipStore" /* 5093 */;
 import UserStore from "UserStore" /* 1388 */;
 
 const require = globalThis.__r;
@@ -67,13 +67,13 @@ function ChannelPermissionSettingsBasicView(channel) {
             closure_1 = tmp5;
             closure_128_0 = undefined;
             accessPermissions = accessPermissions.accessPermissions;
-            const result = v2(8528).isPrivateGuildChannel(accessPermissions);
-            const obj9 = v2(8528);
+            const result = v2(9089).isPrivateGuildChannel(accessPermissions);
+            const obj9 = v2(9089);
             const tmp21 = v2;
-            closure_128_0 = v2(8528).flipEveryonePermission(accessPermissions, accessPermissions, result);
+            closure_128_0 = v2(9089).flipEveryonePermission(accessPermissions, accessPermissions, result);
             currentUser = currentUser.getCurrentUser();
             let tmp7 = ChannelSettingsPermissionsStore;
-            const obj10 = v2(8528);
+            const obj10 = v2(9089);
             if (!ChannelSettingsPermissionsStore) {
               tmp7 = null == currentUser;
             }
@@ -83,7 +83,7 @@ function ChannelPermissionSettingsBasicView(channel) {
             if (!tmp7) {
               v2 = 1;
               dependencyMap = 1;
-              const obj4 = { value: tmp21(8528).grantUserChannelAccess(accessPermissions, accessPermissions), done: false };
+              const obj4 = { value: tmp21(9089).grantUserChannelAccess(accessPermissions, accessPermissions), done: false };
               return obj4;
             }
             canResult = PermissionStore.can(constants.ADMINISTRATOR, guild);
@@ -111,7 +111,7 @@ function ChannelPermissionSettingsBasicView(channel) {
         items = [closure_128_0];
         v2 = 2;
         dependencyMap = 1;
-        const obj7 = { value: tmp2(8529).savePermissionUpdates(closure_129_0.id, items), done: false };
+        const obj7 = { value: tmp2(9090).savePermissionUpdates(closure_129_0.id, items), done: false };
         return obj7;
       } catch (tmp16) {
         dependencyMap = tmp;
@@ -151,7 +151,7 @@ function ChannelPermissionSettingsBasicView(channel) {
               if (!privateToggleState) {
                 c2 = 1;
                 dependencyMap = 1;
-                const obj6 = { value: tmp5(8530).checkChattableChannelThresholdMetAfterChannelPermissionDeny(guild_id, constants.VIEW_CHANNEL), done: false };
+                const obj6 = { value: tmp5(9091).checkChattableChannelThresholdMetAfterChannelPermissionDeny(guild_id, constants.VIEW_CHANNEL), done: false };
                 return obj6;
               }
             }
@@ -176,7 +176,7 @@ function ChannelPermissionSettingsBasicView(channel) {
           stringResult = string(t["47gQYL"]);
         }
         closure_128_0 = stringResult;
-        closure_128_1 = tmp5(5660).computeChannelName(closure_129_0, UserStore, RelationshipStore);
+        closure_128_1 = tmp5(5766).computeChannelName(closure_129_0, UserStore, RelationshipStore);
         let intl2 = tmp5(1112).intl;
         let onCancel = intl2.format;
         let show = tmp5(1112).t;
@@ -189,8 +189,8 @@ function ChannelPermissionSettingsBasicView(channel) {
         }
         closure_128_2 = onCancelResult;
         closure_129_2(!closure_129_1);
-        const obj4 = tmp5(5660);
-        show = tmp2(6047).show;
+        const obj4 = tmp5(5766);
+        show = tmp2(5577).show;
         const obj9 = { title: closure_128_0, body: closure_128_2, cancelText: null, confirmText: null, onConfirm: null, hideActionSheet: false, onCancel: null, isDismissable: false };
         const intl3 = tmp5(1112).intl;
         obj9.cancelText = intl3.string(tmp5(1112).t["ETE/oC"]);
@@ -204,7 +204,7 @@ function ChannelPermissionSettingsBasicView(channel) {
         obj9.onCancel = onCancel;
         show(obj9);
         dependencyMap = 3;
-        const tmp42 = tmp2(6047);
+        const tmp42 = tmp2(5577);
       } catch (tmp54) {
         dependencyMap = tmp;
         throw tmp54;
@@ -341,9 +341,9 @@ function ChannelPermissionSettingsBasicView(channel) {
       const obj19 = { title: null, hasIcons: true, children: null };
       const intl7 = tmp2(tmp3[23]).intl;
       obj19.title = intl7.string(tmp2(tmp3[23]).t.ES4CC6);
-      obj19.children = memo.map((item) => closure_2_23(ChannelOverwritesItemDefault, { item, channelId: channel.id, showType: true, showRemove: true, guildId: channel.guild_id }, item.id));
+      obj19.children = memo.map((item) => set(ChannelOverwritesItemDefault, { item, channelId: channel.id, showType: true, showRemove: true, guildId: channel.guild_id }, item.id));
       items3[4] = closure_23(tmp2(tmp3[29]).TableRowGroup, obj19);
-      const obj20 = { hasIcons: true, children: existingMembersRows.map((item) => closure_2_23(ChannelOverwritesItemDefault, { item, channelId: channel.id, showType: true, showRemove: true, guildId: channel.guild_id }, item.id)) };
+      const obj20 = { hasIcons: true, children: existingMembersRows.map((item) => set(ChannelOverwritesItemDefault, { item, channelId: channel.id, showType: true, showRemove: true, guildId: channel.guild_id }, item.id)) };
       items3[5] = closure_23(tmp2(tmp3[29]).TableRowGroup, obj20);
       obj9.children = items3;
       return closure_24(tmp2(tmp3[28]).Stack, obj9);
@@ -357,13 +357,13 @@ function onBack() {
 }
 get_ActivityIndicator = fn(17);
 ({ View: metroImportDefault, ScrollView: closure_8 } = get_ActivityIndicator);
-const SettingMode = fn(7843).SettingMode;
+const SettingMode = fn(7908).SettingMode;
 const Constants = fn(1071);
 ({ ChannelTypes: closure_18, Permissions: closure_19, AnalyticEvents: closure_20, ChannelSettingsSections: closure_21, SettingsPaneTypes: closure_22 } = Constants);
 const jsxProd = fn(21);
 ({ jsx: closure_23, jsxs: closure_24 } = jsxProd);
 let closure_25 = { BASIC: 0, [0]: "BASIC", ADVANCED: 1, [1]: "ADVANCED", MODERATORS: 2, [2]: "MODERATORS" };
-const createStyles = fn(5044);
+const createStyles = fn(5151);
 let obj2 = { container: { flex: 1, paddingTop: 16, backgroundColor: nativeDefault.colors.BACKGROUND_BASE_LOWER }, content: { marginTop: 16, flex: 1 }, adminWarning: null };
 let obj3 = { flex: 1, paddingTop: 16, backgroundColor: nativeDefault.colors.BACKGROUND_BASE_LOWER };
 obj2.adminWarning = { marginTop: nativeDefault.space.PX_12 };

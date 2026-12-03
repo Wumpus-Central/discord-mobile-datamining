@@ -1,25 +1,25 @@
-// === Module 17670: RegistrationStepsUtils ===
+// === Module 17837: RegistrationStepsUtils ===
 
-// Module 17670 (RegistrationStepsUtils)
+// Module 17837 (RegistrationStepsUtils)
 import discord_common_AnalyticsUtils from "discord_common/AnalyticsUtils" /* 1265 */;
-import Link from "Link" /* 1503 */;
-import LoginDefault from "Login" /* 7306 */;
-import WelcomeDefault from "Welcome" /* 17673 */;
-import RegistrationUtils from "RegistrationUtils" /* 17680 */;
-import RegisterIdentity from "RegisterIdentity" /* 17681 */;
-import auth_register from "auth/register" /* 17683 */;
-import RegisterDisplayNameDefault from "RegisterDisplayName" /* 17693 */;
-import RegisterAccountInformationDefault from "RegisterAccountInformation" /* 17694 */;
-import components_VerifyPhoneDefault from "components/VerifyPhone" /* 17700 */;
-import components_MFADefault from "components/MFA" /* 17702 */;
-import AccountDisabledOrDeletionScheduledDefault from "AccountDisabledOrDeletionScheduled" /* 17703 */;
-import ExternalLinkDefault from "ExternalLink" /* 17707 */;
-import RegisterAgeGateDefault from "RegisterAgeGate" /* 17708 */;
-import AgeGateUnderageDefault from "AgeGateUnderage" /* 17714 */;
-import CompanionRemoteAuth from "CompanionRemoteAuth" /* 17715 */;
+import Link from "Link" /* 1504 */;
+import LoginDefault from "Login" /* 7222 */;
+import WelcomeDefault from "Welcome" /* 17840 */;
+import RegistrationUtils from "RegistrationUtils" /* 17847 */;
+import RegisterIdentity from "RegisterIdentity" /* 17848 */;
+import auth_register from "auth/register" /* 17850 */;
+import RegisterDisplayNameDefault from "RegisterDisplayName" /* 17860 */;
+import RegisterAccountInformationDefault from "RegisterAccountInformation" /* 17861 */;
+import components_VerifyPhoneDefault from "components/VerifyPhone" /* 17867 */;
+import components_MFADefault from "components/MFA" /* 17869 */;
+import AccountDisabledOrDeletionScheduledDefault from "AccountDisabledOrDeletionScheduled" /* 17870 */;
+import ExternalLinkDefault from "ExternalLink" /* 17874 */;
+import RegisterAgeGateDefault from "RegisterAgeGate" /* 17875 */;
+import AgeGateUnderageDefault from "AgeGateUnderage" /* 17881 */;
+import CompanionRemoteAuth from "CompanionRemoteAuth" /* 17882 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import noop from "module_19" /* 19 */;
-import UniqueUsernamesStore from "UniqueUsernamesStore" /* 16219 */;
+import UniqueUsernamesStore from "UniqueUsernamesStore" /* 16383 */;
 
 require = fn;
 function headerTitle() {
@@ -148,10 +148,10 @@ let closure_21 = async function _handleRegistrationSubmit(arg0) {
   }
   return value;
 };
-const usePromoEmailConsentStore = fn(6841).usePromoEmailConsentStore;
-const RegistrationUIStore = fn(17671);
+const usePromoEmailConsentStore = fn(5819).usePromoEmailConsentStore;
+const RegistrationUIStore = fn(17838);
 ({ setRegistrationErrors: closure_6, setSubmitting: metroImportDefault, useRegistrationUIStore: closure_8, clearRegistrationErrorMessage: closure_9 } = RegistrationUIStore);
-const RegistrationConstants = fn(17672);
+const RegistrationConstants = fn(17839);
 ({ authStateToRegisterTransitionStep: closure_10, RegisterTransitionSteps: closure_11, RegistrationSteps: closure_12, RegistrationTransitionActionTypes: map1 } = RegistrationConstants);
 const AuthStates = fn(1071).AuthStates;
 const jsx = fn(21).jsx;
@@ -305,7 +305,7 @@ export function getAllAuthScreens() {
     headerTitle,
     render(arg0, arg1) {
       closure_0 = arg1;
-      return closure_15(closure_1(7405), {
+      return closure_15(closure_1(7318), {
         onClose() {
           return closure_0.pop();
         },

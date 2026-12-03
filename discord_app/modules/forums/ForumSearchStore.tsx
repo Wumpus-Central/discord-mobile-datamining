@@ -1,9 +1,9 @@
-// === Module 8121: ForumSearchStore ===
+// === Module 8175: ForumSearchStore ===
 
-// Module 8121 (ForumSearchStore)
+// Module 8175 (ForumSearchStore)
 import initializeDefault from "initialize" /* 504 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
-import ChannelStore from "ChannelStore" /* 4893 */;
+import ChannelStore from "ChannelStore" /* 5000 */;
 
 const dependencyMap = {};
 const Store = initializeDefault.Store;

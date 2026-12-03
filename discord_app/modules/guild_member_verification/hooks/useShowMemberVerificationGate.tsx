@@ -1,9 +1,9 @@
-// === Module 7126: useShowMemberVerificationGate ===
+// === Module 6684: useShowMemberVerificationGate ===
 
-// Module 7126 (useShowMemberVerificationGate)
-import MemberVerificationUtils from "MemberVerificationUtils" /* 7064 */;
-import GuildMemberStore from "GuildMemberStore" /* 4956 */;
-import GuildStore from "GuildStore" /* 4915 */;
+// Module 6684 (useShowMemberVerificationGate)
+import MemberVerificationUtils from "MemberVerificationUtils" /* 6621 */;
+import GuildMemberStore from "GuildMemberStore" /* 5063 */;
+import GuildStore from "GuildStore" /* 5022 */;
 import UserStore from "UserStore" /* 1388 */;
 
 const require = globalThis.__r;

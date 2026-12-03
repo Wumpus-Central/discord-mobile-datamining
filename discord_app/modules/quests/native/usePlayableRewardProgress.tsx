@@ -1,9 +1,9 @@
-// === Module 19455: usePlayableRewardProgress ===
+// === Module 19454: usePlayableRewardProgress ===
 
-// Module 19455 (usePlayableRewardProgress)
+// Module 19454 (usePlayableRewardProgress)
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
-import PlayableStore from "PlayableStore" /* 16690 */;
+import PlayableStore from "PlayableStore" /* 16856 */;
 
 const require = globalThis.__r;
 
@@ -11,7 +11,7 @@ const require = fn;
 const size = fn(2);
 const result = size.fileFinishedImporting("modules/quests/native/usePlayableRewardProgress.tsx");
 
-export default function usePlayableRewardProgress(playingPlayableId) {
+export default function usePlayableRewardProgress(playingPlayableId, arg1) {
   _require = playingPlayableId;
   items = [PlayableStore];
   const items1 = [playingPlayableId];
@@ -51,11 +51,11 @@ export default function usePlayableRewardProgress(playingPlayableId) {
   }, items2);
   let num = 0;
   if (!isClaimed) {
-    let num2 = PlayableStore.getRewardRemainingMs(playingPlayableId);
-    if (num2 == null) {
-      num2 = 0;
+    let rewardRemainingMs = PlayableStore.getRewardRemainingMs(playingPlayableId);
+    if (rewardRemainingMs == null) {
+      rewardRemainingMs = 1000 * arg1;
     }
-    num = num2;
+    num = rewardRemainingMs;
   }
   return { remainingSeconds: num / 1000, isClaimed };
 };

@@ -1,36 +1,36 @@
-// === Module 17979: StageVoiceChannel ===
+// === Module 18147: StageVoiceChannel ===
 
-// Module 17979 (StageVoiceChannel)
+// Module 18147 (StageVoiceChannel)
 import nativeDefault from "native" /* 575 */;
-import KeyboardManagerUtilsAll from "KeyboardManagerUtils" /* 2020 */;
-import useChannelNameDefault from "useChannelName" /* 5660 */;
-import StageMediaHooks from "StageMediaHooks" /* 6812 */;
-import MemberVerificationModalActionCreators from "MemberVerificationModalActionCreators" /* 7032 */;
-import useShowMemberVerificationGate from "useShowMemberVerificationGate" /* 7126 */;
-import PrivateChannelCallUtils from "PrivateChannelCallUtils" /* 8451 */;
-import openChannelLongPressActionSheet from "openChannelLongPressActionSheet" /* 11408 */;
-import ChannelItemDefault from "ChannelItem" /* 17859 */;
-import VoiceUsersDefault from "VoiceUsers" /* 17864 */;
-import ChannelInfoDefault from "ChannelInfo" /* 17969 */;
-import useStageChannelSpeakerVoiceStatesDefault from "useStageChannelSpeakerVoiceStates" /* 17980 */;
+import KeyboardManagerUtilsAll from "KeyboardManagerUtils" /* 2021 */;
+import useChannelNameDefault from "useChannelName" /* 5766 */;
+import StageMediaHooks from "StageMediaHooks" /* 5985 */;
+import MemberVerificationModalActionCreators from "MemberVerificationModalActionCreators" /* 6586 */;
+import useShowMemberVerificationGate from "useShowMemberVerificationGate" /* 6684 */;
+import PrivateChannelCallUtils from "PrivateChannelCallUtils" /* 9013 */;
+import openChannelLongPressActionSheet from "openChannelLongPressActionSheet" /* 10453 */;
+import ChannelItemDefault from "ChannelItem" /* 18027 */;
+import VoiceUsersDefault from "VoiceUsers" /* 18032 */;
+import ChannelInfoDefault from "ChannelInfo" /* 18137 */;
+import useStageChannelSpeakerVoiceStatesDefault from "useStageChannelSpeakerVoiceStates" /* 18148 */;
 import noop from "module_19" /* 19 */;
-import CollapsedVoiceChannelStore from "CollapsedVoiceChannelStore" /* 8287 */;
-import PermissionStore from "PermissionStore" /* 4976 */;
-import ReadStateStore from "ReadStateStore" /* 6933 */;
-import UserGuildSettingsStore from "UserGuildSettingsStore" /* 6168 */;
-import SortedVoiceStateStore from "SortedVoiceStateStore" /* 5855 */;
-import StageInstanceStore from "StageInstanceStore" /* 4898 */;
+import CollapsedVoiceChannelStore from "CollapsedVoiceChannelStore" /* 9682 */;
+import PermissionStore from "PermissionStore" /* 5083 */;
+import ReadStateStore from "ReadStateStore" /* 5344 */;
+import UserGuildSettingsStore from "UserGuildSettingsStore" /* 6006 */;
+import SortedVoiceStateStore from "SortedVoiceStateStore" /* 5362 */;
+import StageInstanceStore from "StageInstanceStore" /* 5005 */;
 
 require = fn;
 const View = fn(17).View;
-const NO_VOICE_STATES = fn(5855).NO_VOICE_STATES;
+const NO_VOICE_STATES = fn(5362).NO_VOICE_STATES;
 const Constants = fn(1071);
 ({ MAX_STAGE_VOICE_USER_LIMIT: map1, Permissions: closure_14 } = Constants);
 const jsx = fn(21).jsx;
-const createStyles = fn(5044);
-let obj = { voiceStates: { marginLeft: 36, marginBottom: 8 }, container: { marginVertical: fn(6124).CHANNEL_MARGIN_VERTICAL, marginHorizontal: 8, borderRadius: nativeDefault.radii.md } };
+const createStyles = fn(5151);
+let obj = { voiceStates: { marginLeft: 36, marginBottom: 8 }, container: { marginVertical: fn(5707).CHANNEL_MARGIN_VERTICAL, marginHorizontal: 8, borderRadius: nativeDefault.radii.md } };
 let closure_16 = createStyles.createStyles(obj);
-let obj3 = { marginVertical: fn(6124).CHANNEL_MARGIN_VERTICAL, marginHorizontal: 8, borderRadius: nativeDefault.radii.md };
+let obj3 = { marginVertical: fn(5707).CHANNEL_MARGIN_VERTICAL, marginHorizontal: 8, borderRadius: nativeDefault.radii.md };
 const size = fn(2);
 let result = size.fileFinishedImporting("modules/stage_channels/native/guild_sidebar/StageVoiceChannel.tsx");
 
@@ -51,7 +51,7 @@ export default noop.memo(function StageVoiceChannel(channel) {
     arr3 = NO_VOICE_STATES;
   }
   let obj = channel(504);
-  const stageParticipantsCount = channel(6862).useStageParticipantsCount(channel.id, tmp2(6856).StageChannelParticipantNamedIndex.AUDIENCE);
+  const stageParticipantsCount = channel(5996).useStageParticipantsCount(channel.id, tmp2(5990).StageChannelParticipantNamedIndex.AUDIENCE);
   const sum = stageParticipantsCount + arr3.length;
   const items2 = [channel];
   const items3 = [channel.id];
@@ -70,12 +70,12 @@ export default noop.memo(function StageVoiceChannel(channel) {
     const result = openChannelLongPressActionSheet.openChannelLongPressActionSheet(channel.id);
   }, items3);
   const tmp10 = useChannelNameDefault(channel, false);
-  const tmp2Result = channel(6862);
-  const isConnectedToVoiceChannel = channel(10014).useIsConnectedToVoiceChannel(channel);
+  const tmp2Result = channel(5996);
+  const isConnectedToVoiceChannel = channel(9817).useIsConnectedToVoiceChannel(channel);
   if (stageInstance != null) {
     const topic = stageInstance.topic;
   }
-  const tmp2Result2 = channel(10014);
+  const tmp2Result2 = channel(9817);
   const intl = tmp2(1112).intl;
   const tmp5Result = ChannelItemDefault;
   if (null != channel.userLimit) {

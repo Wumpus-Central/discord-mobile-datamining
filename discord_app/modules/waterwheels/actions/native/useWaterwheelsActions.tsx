@@ -1,20 +1,20 @@
-// === Module 18024: useWaterwheelsActions ===
+// === Module 18192: useWaterwheelsActions ===
 
-// Module 18024 (useWaterwheelsActions)
+// Module 18192 (useWaterwheelsActions)
 import DispatcherDefault from "Dispatcher" /* 572 */;
-import ToastActionCreatorsDefault from "ToastActionCreators" /* 5726 */;
-import GuildActionCreatorsDefault from "GuildActionCreators" /* 6992 */;
-import openPrivacySettingsDefault from "openPrivacySettings" /* 7881 */;
-import GameActionCreators from "GameActionCreators" /* 8721 */;
-import WaterwheelsCardTypes from "WaterwheelsCardTypes" /* 8933 */;
-import NotificationUtilsDefault from "NotificationUtils" /* 13398 */;
-import WaterwheelsDiscoverJoinAttribution from "WaterwheelsDiscoverJoinAttribution" /* 18025 */;
+import ToastActionCreatorsDefault from "ToastActionCreators" /* 5859 */;
+import openPrivacySettingsDefault from "openPrivacySettings" /* 6501 */;
+import GuildActionCreatorsDefault from "GuildActionCreators" /* 6539 */;
+import WaterwheelsCardTypes from "WaterwheelsCardTypes" /* 8892 */;
+import GameActionCreators from "GameActionCreators" /* 9264 */;
+import NotificationUtilsDefault from "NotificationUtils" /* 13151 */;
+import WaterwheelsDiscoverJoinAttribution from "WaterwheelsDiscoverJoinAttribution" /* 18193 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import noop from "module_19" /* 19 */;
-import GameStore from "GameStore" /* 2142 */;
+import GameStore from "GameStore" /* 2143 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
-import GuildStore from "GuildStore" /* 4915 */;
-import PushNotificationPermissionStore from "PushNotificationPermissionStore" /* 13390 */;
+import GuildStore from "GuildStore" /* 5022 */;
+import PushNotificationPermissionStore from "PushNotificationPermissionStore" /* 13138 */;
 
 require = fn;
 function openErrorToast(text) {
@@ -903,7 +903,7 @@ let closure_21 = async function _joinWaterwheelsGuild() {
             let isValidResult1 = closure_138_10.isValid();
             if (isValidResult1) {
               isValidResult1 = !(function isJoinFailureAlreadyShown(body) {
-                if (body instanceof closure_1_0(6996).JoinGuildRefusedError) {
+                if (body instanceof closure_1_0(6543).JoinGuildRefusedError) {
                   return true;
                 } else {
                   let code;
@@ -1365,7 +1365,7 @@ let closure_21 = async function _joinWaterwheelsGuild() {
                                                 const HTTP = closure_0(1286).HTTP;
                                                 const obj = { url: closure_9.GUILD_MEMBER_REQUEST_TO_JOIN(closure_1_1), rejectWithError: closure_0(1286).rejectWithMigratedError(), signal: signal.signal, timeout: null };
                                                 const obj2 = closure_0(1286);
-                                                obj.timeout = { deadline: closure_0(8926).DISCOVER_REQUEST_DEADLINE_MS };
+                                                obj.timeout = { deadline: closure_0(8885).DISCOVER_REQUEST_DEADLINE_MS };
                                                 return HTTP.get(obj);
                                               }),
                           done: false
@@ -2199,13 +2199,13 @@ let closure_23 = async function _runGuarded(arg0) {
 };
 const Constants = fn(1071);
 ({ AbortCodes, Endpoints: closure_9, PlatformTypes } = Constants);
-let closure_10 = fn(7873).NotificationAuthorizationStatus;
+let closure_10 = fn(6486).NotificationAuthorizationStatus;
 let items = [, , ];
 ({ USER_GUILD_JOIN_LARGE_GUILD_UNDERAGE_DISALLOWED: arr[0], TOO_MANY_USER_GUILDS: arr[1], GUILD_AT_CAPACITY: arr[2] } = AbortCodes);
 const set = new Set(items);
 const set1 = new Set(Object.values(PlatformTypes));
 const waterwheels = "waterwheels";
-const set2 = new Set(Object.values(fn(5080).GuildJoinRequestApplicationStatuses));
+const set2 = new Set(Object.values(fn(5187).GuildJoinRequestApplicationStatuses));
 const size = fn(2);
 let result = size.fileFinishedImporting("modules/waterwheels/actions/native/useWaterwheelsActions.tsx");
 
@@ -2218,30 +2218,30 @@ export function useWaterwheelsActions(callback) {
     if (WaterwheelsCardTypes.WaterwheelsActionType.JOIN_GUILD === type) {
       return joinWaterwheelsGuild(ref.current, type.value.guild_id, arg1, type);
     } else if (WaterwheelsCardTypes.WaterwheelsActionType.OPEN_GUILD === type) {
-      return runGuarded(() => type(8936).startLurking(type.value.guild_id, {}), () => {
+      return runGuarded(() => type(8895).startLurking(type.value.guild_id, {}), () => {
         const intl = type(1112).intl;
-        return intl.string(ref(2656).d6U01J);
+        return intl.string(ref(2710).d6U01J);
       });
     } else if (WaterwheelsCardTypes.WaterwheelsActionType.OPEN_CONNECTION === type) {
       return runGuarded(() => {
         const provider = type.value.provider;
         if (set.has(provider)) {
           const obj = { platformType: provider, location: _location };
-          closure_1(7748)(obj);
+          closure_1(7811)(obj);
         }
       }, () => {
         const intl = type(1112).intl;
-        return intl.string(ref(2656)["rdTp+3"]);
+        return intl.string(ref(2710)["rdTp+3"]);
       });
     } else if (WaterwheelsCardTypes.WaterwheelsActionType.OPEN_URI === type) {
-      return runGuarded(() => type(7813).handleClick({ href: type.value.url }), () => {
+      return runGuarded(() => type(7876).handleClick({ href: type.value.url }), () => {
         const intl = type(1112).intl;
-        return intl.string(ref(2656)["4a9Wgk"]);
+        return intl.string(ref(2710)["4a9Wgk"]);
       });
     } else if (WaterwheelsCardTypes.WaterwheelsActionType.OPEN_NUDGE === type) {
       return runGuarded(requestNotifications, () => {
         const intl = type(1112).intl;
-        return intl.string(ref(2656)["4BoMhv"]);
+        return intl.string(ref(2710)["4BoMhv"]);
       });
     } else if (WaterwheelsCardTypes.WaterwheelsActionType.OPEN_GAME === type) {
       return openWaterwheelsGame(type.value.game_id, arg1);

@@ -1,26 +1,26 @@
-// === Module 13829: RouteManagerUtils ===
+// === Module 14261: RouteManagerUtils ===
 
-// Module 13829 (RouteManagerUtils)
+// Module 14261 (RouteManagerUtils)
 import LoggerDefault from "Logger" /* 3 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import router_utils from "router_utils" /* 1098 */;
-import RouteUtils from "RouteUtils" /* 5095 */;
-import ChannelRTCActionCreatorsDefault from "ChannelRTCActionCreators" /* 6130 */;
-import ModalActionCreatorsDefault from "ModalActionCreators" /* 6131 */;
-import Client from "Client" /* 6785 */;
-import SelectedChannelActionCreatorsDefault from "SelectedChannelActionCreators" /* 6798 */;
-import hasSecondaryViewChatDefault from "hasSecondaryViewChat" /* 6968 */;
-import GuildActionCreatorsDefault from "GuildActionCreators" /* 6992 */;
-import PrivateChannelCallUtils from "PrivateChannelCallUtils" /* 8451 */;
-import MemoryRouter from "MemoryRouter" /* 13830 */;
-import DefaultRouteActionCreators from "DefaultRouteActionCreators" /* 13835 */;
-import RouteManagerDefault from "RouteManager" /* 13836 */;
-import conjureRouteRewriterDefault from "conjureRouteRewriter" /* 13839 */;
+import RouteUtils from "RouteUtils" /* 5202 */;
+import ChannelRTCActionCreatorsDefault from "ChannelRTCActionCreators" /* 5713 */;
+import ModalActionCreatorsDefault from "ModalActionCreators" /* 5717 */;
+import SelectedChannelActionCreatorsDefault from "SelectedChannelActionCreators" /* 5980 */;
+import Client from "Client" /* 6464 */;
+import GuildActionCreatorsDefault from "GuildActionCreators" /* 6539 */;
+import PrivateChannelCallUtils from "PrivateChannelCallUtils" /* 9013 */;
+import hasSecondaryViewChatDefault from "hasSecondaryViewChat" /* 10682 */;
+import MemoryRouter from "MemoryRouter" /* 14262 */;
+import DefaultRouteActionCreators from "DefaultRouteActionCreators" /* 14267 */;
+import RouteManagerDefault from "RouteManager" /* 14268 */;
+import conjureRouteRewriterDefault from "conjureRouteRewriter" /* 14271 */;
 import _objectWithoutProperties from "_objectWithoutProperties" /* 109 */;
-import ChannelStore from "ChannelStore" /* 4893 */;
-import DefaultRouteStore from "DefaultRouteStore" /* 5081 */;
-import GuildChannelStore from "GuildChannelStore" /* 4974 */;
-import SelectedChannelStore from "SelectedChannelStore" /* 4947 */;
+import ChannelStore from "ChannelStore" /* 5000 */;
+import DefaultRouteStore from "DefaultRouteStore" /* 5188 */;
+import GuildChannelStore from "GuildChannelStore" /* 5081 */;
+import SelectedChannelStore from "SelectedChannelStore" /* 5054 */;
 
 require = fn;
 function voiceRouteRewriter(location) {
@@ -109,7 +109,7 @@ function saveLastNonVoiceRouteListener(pathname) {
   const obj2 = { path: items, strict: false, exact: false };
 }
 function updateSelectedChannelListener(location, arg1) {
-  const matchPathResult = channel2(13830).matchPath(location.pathname, { path: items, strict: false, exact: false });
+  const matchPathResult = channel2(14262).matchPath(location.pathname, { path: items, strict: false, exact: false });
   let params;
   if (matchPathResult != null) {
     params = matchPathResult.params;
@@ -148,8 +148,8 @@ function updateSelectedChannelListener(location, arg1) {
       }
       if (isGuildVoiceResult) {
         const obj24 = ModalActionCreatorsDefault;
-        obj24.popWithKey(tmp(8451).getVoiceChannelKey(channel.id));
-        const tmpResult = tmp(8451);
+        obj24.popWithKey(tmp(9013).getVoiceChannelKey(channel.id));
+        const tmpResult = tmp(9013);
       }
       guild = GuildActionCreatorsDefault.selectGuild(guildId);
       const obj6 = { guildId, channelId, messageId, jumpType, skipMessageFetch: tmp5, opensChannel: null, isAppStartupNavigation: null };
@@ -166,8 +166,8 @@ function updateSelectedChannelListener(location, arg1) {
       obj6.isAppStartupNavigation = tmp56;
       const channel1 = SelectedChannelActionCreatorsDefault.selectChannel(obj6);
       if (tmp58) {
-        const result = tmp(9022).presentChannelSecondaryViewChat(guildId, channelId);
-        const tmpResult6 = tmp(9022);
+        const result = tmp(8998).presentChannelSecondaryViewChat(guildId, channelId);
+        const tmpResult6 = tmp(8998);
       }
       tmp58 = null != messageId && null != guildId && null != channelId && hasSecondaryViewChatDefault(channelId);
     }
@@ -210,8 +210,8 @@ function updateSelectedChannelListener(location, arg1) {
     isGuildStageVoiceResult1 = SelectedChannelStore.getVoiceChannelId() === channel2.id;
   }
   if (isGuildStageVoiceResult1) {
-    isGuildStageVoiceResult1 = !tmp(10273).isStageUnifiedCall(channel2, "RouteManagerUtils");
-    const tmpResult7 = tmp(10273);
+    isGuildStageVoiceResult1 = !tmp(11391).isStageUnifiedCall(channel2, "RouteManagerUtils");
+    const tmpResult7 = tmp(11391);
   }
   if (isGuildStageVoiceResult1) {
     const guild1 = GuildActionCreatorsDefault.selectGuild(voiceGuildId2);
@@ -223,19 +223,19 @@ function updateSelectedChannelListener(location, arg1) {
     obj10.isAppStartupNavigation = tmp23;
     const channel3 = SelectedChannelActionCreatorsDefault.selectChannel(obj10);
   }
-  const obj = channel2(13830);
+  const obj = channel2(14262);
   const obj2 = { path: items, strict: false, exact: false };
   const obj4 = { match: matchPathResult, location };
-  const tmpResult8 = channel2(5220);
+  const tmpResult8 = channel2(5327);
   if (!tmpResult8.isModalOpen(tmpResult9.getVoiceChannelKey(channel2.id))) {
     const obj16 = ModalActionCreatorsDefault;
-    obj16.popAboveKey(tmp(8451).getVoiceChannelKey(channel2.id));
-    const tmpResult10 = tmp(8451);
+    obj16.popAboveKey(tmp(9013).getVoiceChannelKey(channel2.id));
+    const tmpResult10 = tmp(9013);
     DispatcherDefault.wait(() => {
       PrivateChannelCallUtils.openGuildVoiceModal(channel2);
     });
   }
-  tmpResult9 = channel2(8451);
+  tmpResult9 = channel2(9013);
   if (tmp28) {
     if (isGuildStageVoiceResult1) {
       setVoiceChatDrawerState(channel2.id, VoiceChatDrawerState.OPEN);
@@ -280,21 +280,21 @@ function logRouteChange(pathname) {
   logger.log("Navigated to: " + pathname.pathname);
 }
 let closure_3 = ["channelId", "guildId"];
-const setVoiceChatDrawerState = fn(10010).setVoiceChatDrawerState;
-let closure_6 = fn(4897).isGuildSelectableChannelType;
+const setVoiceChatDrawerState = fn(9813).setVoiceChatDrawerState;
+let closure_6 = fn(5004).isGuildSelectableChannelType;
 const Constants = fn(1071);
 ({ ME: closure_11, Routes } = Constants);
 const ChannelTypes = Constants.ChannelTypes;
-const VoiceChatDrawerState = fn(10011).VoiceChatDrawerState;
+const VoiceChatDrawerState = fn(9814).VoiceChatDrawerState;
 const logger = new LoggerDefault("RouteUtils");
 let c16 = false;
-const RouteParam = fn(5095).RouteParam;
+const RouteParam = fn(5202).RouteParam;
 const tmp3 = new LoggerDefault("RouteUtils");
-const RouteParam2 = fn(5095).RouteParam;
+const RouteParam2 = fn(5202).RouteParam;
 const CHANNELResult = Routes.CHANNEL(RouteParam.guildId(), RouteParam2.channelId({ optional: true }), ":messageId?");
-const RouteParam3 = fn(5095).RouteParam;
+const RouteParam3 = fn(5202).RouteParam;
 const guildIdResult = RouteParam.guildId();
-const RouteParam4 = fn(5095).RouteParam;
+const RouteParam4 = fn(5202).RouteParam;
 const items = ["" + CHANNELResult + Routes.VOICE_CHAT_CHANNEL_PARTIAL(RouteParam3.guildId({ name: "voiceGuildId" }), RouteParam4.channelId({ name: "voiceChannelId" }), ":voiceMessageId?"), CHANNELResult];
 const size = fn(2);
 let result = size.fileFinishedImporting("modules/routing/native/RouteManagerUtils.tsx");

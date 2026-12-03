@@ -1,6 +1,6 @@
-// === Module 5862: SecureFramesPersistedStore ===
+// === Module 5377: SecureFramesPersistedStore ===
 
-// Module 5862 (SecureFramesPersistedStore)
+// Module 5377 (SecureFramesPersistedStore)
 import initializeDefault from "initialize" /* 504 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
 

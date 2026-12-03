@@ -1,10 +1,10 @@
-// === Module 8998: AttachmentUrlUtils ===
+// === Module 8966: AttachmentUrlUtils ===
 
-// Module 8998 (AttachmentUrlUtils)
+// Module 8966 (AttachmentUrlUtils)
 import DurationsDefault from "Durations" /* 1088 */;
 import HTTPUtils from "HTTPUtils" /* 1286 */;
 import URLUtilsDefault from "URLUtils" /* 1381 */;
-import ImageProxyUtils from "ImageProxyUtils" /* 2158 */;
+import ImageProxyUtils from "ImageProxyUtils" /* 2159 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 
 require = fn;
@@ -302,7 +302,7 @@ let closure_14 = async function _maybeRefreshAttachmentUrl() {
     }
   })();
 };
-const ATTACHMENT_PATH_PREFIXES = fn(7085).ATTACHMENT_PATH_PREFIXES;
+const ATTACHMENT_PATH_PREFIXES = fn(6642).ATTACHMENT_PATH_PREFIXES;
 const Endpoints = fn(1071).Endpoints;
 const HOUR = DurationsDefault.Millis.HOUR;
 let items = [window.GLOBAL_ENV.CDN_HOST, ];
@@ -363,7 +363,7 @@ function getSignedAttachmentExpiration(searchParams) {
   }
   return result;
 }
-const mapped = items.map(fn(2159).getHostWithoutPort);
+const mapped = items.map(fn(2160).getHostWithoutPort);
 let closure_7 = mapped.filter((item) => {
   let tmp = null != item;
   if (tmp) {

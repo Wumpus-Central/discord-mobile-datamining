@@ -1,12 +1,12 @@
-// === Module 19554: VoicePanelAccessibilityView ===
+// === Module 19730: VoicePanelAccessibilityView ===
 
-// Module 19554 (VoicePanelAccessibilityView)
+// Module 19730 (VoicePanelAccessibilityView)
 import noop from "module_19" /* 19 */;
 
 const require = fn;
-const VoicePanelPIPModes = fn(19410).VoicePanelPIPModes;
+const VoicePanelPIPModes = fn(19591).VoicePanelPIPModes;
 const jsx = fn(21).jsx;
-let closure_4 = noop.memo(fn(6107).AccessibilityViewAnimated);
+let closure_4 = noop.memo(fn(5650).AccessibilityViewAnimated);
 const size = fn(2);
 const result = size.fileFinishedImporting("modules/voice_panel/native/VoicePanelAccessibilityView.tsx");
 

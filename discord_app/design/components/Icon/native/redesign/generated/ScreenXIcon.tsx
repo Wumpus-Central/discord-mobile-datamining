@@ -1,9 +1,9 @@
-// === Module 19600: ScreenXIcon ===
+// === Module 19776: ScreenXIcon ===
 
-// Module 19600 (ScreenXIcon)
+// Module 19776 (ScreenXIcon)
 import nativeDefault from "native" /* 575 */;
-import BaseIconImage from "BaseIconImage" /* 5730 */;
-import _mod10381 from "module_10381" /* 10381 */;
+import BaseIconImage from "BaseIconImage" /* 5863 */;
+import _mod12045 from "module_12045" /* 12045 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
@@ -18,5 +18,5 @@ export function ScreenXIcon(color) {
   }
   const merged = Object.assign(color, Object.assign({ style: 0, color: 0 }));
   const merged1 = Object.assign(merged);
-  return jsx(BaseIconImage.BaseIconImage, { source: _mod10381, color: INTERACTIVE_ICON_DEFAULT, style: color.style });
+  return jsx(BaseIconImage.BaseIconImage, { source: _mod12045, color: INTERACTIVE_ICON_DEFAULT, style: color.style });
 }

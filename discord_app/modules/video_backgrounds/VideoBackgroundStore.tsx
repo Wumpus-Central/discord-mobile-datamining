@@ -1,13 +1,13 @@
-// === Module 6008: VideoBackgroundStore ===
+// === Module 5527: VideoBackgroundStore ===
 
-// Module 6008 (VideoBackgroundStore)
+// Module 5527 (VideoBackgroundStore)
 import initializeDefault from "initialize" /* 504 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
-import BaseConnectionEvent from "BaseConnectionEvent" /* 5869 */;
+import BaseConnectionEvent from "BaseConnectionEvent" /* 5384 */;
 import UnsyncedUserSettingsStore from "UnsyncedUserSettingsStore" /* 1194 */;
 import UserSettingsProtoStore from "UserSettingsProtoStore" /* 1232 */;
-import MediaEngineStore from "MediaEngineStore" /* 2133 */;
-import SelectedChannelStore from "SelectedChannelStore" /* 4947 */;
+import MediaEngineStore from "MediaEngineStore" /* 2134 */;
+import SelectedChannelStore from "SelectedChannelStore" /* 5054 */;
 import UserStore from "UserStore" /* 1388 */;
 
 require = fn;

@@ -1,11 +1,11 @@
-// === Module 5772: experiment ===
+// === Module 5776: experiment ===
 
-// Module 5772 (experiment)
+// Module 5776 (experiment)
 import _mod1197 from "module_1197" /* 1197 */;
 import timestamp from "timestamp" /* 1226 */;
 import wrappers from "wrappers" /* 1227 */;
-import rules from "rules" /* 5773 */;
-import duration from "duration" /* 5774 */;
+import rules from "rules" /* 5777 */;
+import duration from "duration" /* 5778 */;
 import _slicedToArray from "module_32" /* 32 */;
 
 require = fn;

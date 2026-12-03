@@ -1,8 +1,8 @@
-// === Module 13230: trackWaveCtaClicked ===
+// === Module 12984: trackWaveCtaClicked ===
 
-// Module 13230 (trackWaveCtaClicked)
+// Module 12984 (trackWaveCtaClicked)
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1257 */;
-import ChannelStore from "ChannelStore" /* 4893 */;
+import ChannelStore from "ChannelStore" /* 5000 */;
 
 const AnalyticEvents = fn(1071).AnalyticEvents;
 const size = fn(2);

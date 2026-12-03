@@ -1,16 +1,16 @@
-// === Module 11350: UnifiedGiftModalRecipientSelectScreen ===
+// === Module 10381: UnifiedGiftModalRecipientSelectScreen ===
 
-// Module 11350 (UnifiedGiftModalRecipientSelectScreen)
+// Module 10381 (UnifiedGiftModalRecipientSelectScreen)
 import nativeDefault from "native" /* 575 */;
-import UnifiedGiftModalTypes from "UnifiedGiftModalTypes" /* 11317 */;
-import SearchableUserListDefault from "SearchableUserList" /* 11351 */;
+import UnifiedGiftModalTypes from "UnifiedGiftModalTypes" /* 10349 */;
+import SearchableUserListDefault from "SearchableUserList" /* 10382 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
 const View = fn(17).View;
-const UserRowModes = fn(8945).UserRowModes;
+const UserRowModes = fn(8912).UserRowModes;
 const jsx = fn(21).jsx;
-const createStyles = fn(5044);
+const createStyles = fn(5151);
 let obj2 = { container: { flex: 1, paddingTop: 16, backgroundColor: nativeDefault.colors.MOBILE_ACTIONSHEET_BACKGROUND } };
 let closure_6 = createStyles.createStyles(obj2);
 const size = fn(2);
@@ -18,7 +18,7 @@ const result = size.fileFinishedImporting("modules/checkout/native/gifting/Unifi
 
 export default function UnifiedGiftModalRecipientSelectScreen(setRecipientUser) {
   setRecipientUser = setRecipientUser.setRecipientUser;
-  importDefault = setRecipientUser(1502).useNavigation();
+  importDefault = setRecipientUser(1503).useNavigation();
   const obj2 = {
     style: closure_6().container,
     children: jsx(SearchableUserListDefault, {

@@ -1,20 +1,20 @@
-// === Module 18268: useForLaterCoachmark ===
+// === Module 18435: useForLaterCoachmark ===
 
-// Module 18268 (useForLaterCoachmark)
+// Module 18435 (useForLaterCoachmark)
 import util from "util" /* 1112 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
-const ContentDismissActionType = fn(4890).ContentDismissActionType;
+const ContentDismissActionType = fn(4997).ContentDismissActionType;
 const jsx = fn(21).jsx;
-let closure_6 = fn(4877).DismissibleContent.FOR_LATER_NOTIFICATIONS_COACHMARK;
+let closure_6 = fn(4984).DismissibleContent.FOR_LATER_NOTIFICATIONS_COACHMARK;
 const size = fn(2);
 const result = size.fileFinishedImporting("modules/saved_messages/native/useForLaterCoachmark.tsx");
 
 export default function useForLaterCoachmark(targetRef) {
   items = [closure_6];
-  const tmp = _slicedToArray(first(9562).useSelectedDismissibleContent(items, { bypassAutoDismiss: true }), 2);
+  const tmp = _slicedToArray(first(9606).useSelectedDismissibleContent(items, { bypassAutoDismiss: true }), 2);
   first = tmp[0];
   dependencyMap = tmp3;
   const items1 = [tmp[1], first];
@@ -29,11 +29,11 @@ export default function useForLaterCoachmark(targetRef) {
       dependencyMap(constants.USER_DISMISS);
     };
     obj.renderImgComponent = function renderImgComponent() {
-      return closure_1_5(first(11754).BookmarksSpotIllustration, { width: 120, height: 80, accessible: false });
+      return closure_1_5(first(11379).BookmarksSpotIllustration, { width: 120, height: 80, accessible: false });
     };
     return obj;
   }, items1);
-  let obj = first(9562);
-  const coachmark = first(9569).useCoachmark(targetRef, memo);
+  let obj = first(9606);
+  const coachmark = first(11299).useCoachmark(targetRef, memo);
   return tmp[1];
 };

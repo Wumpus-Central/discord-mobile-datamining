@@ -1,19 +1,19 @@
-// === Module 17311: SelectScreen ===
+// === Module 17479: SelectScreen ===
 
-// Module 17311 (SelectScreen)
-import NavigatorConstants from "NavigatorConstants" /* 5598 */;
-import useWideAuthViewDefault from "useWideAuthView" /* 7309 */;
-import RowButton from "RowButton" /* 8091 */;
+// Module 17479 (SelectScreen)
+import NavigatorConstants from "NavigatorConstants" /* 6842 */;
+import useWideAuthViewDefault from "useWideAuthView" /* 7224 */;
+import RowButton from "RowButton" /* 8145 */;
 import noop from "module_19" /* 19 */;
 
 const require = globalThis.__r;
 
 require = fn;
 const View = fn(17).View;
-const SELECT_NAMES = fn(17308).SELECT_NAMES;
+const SELECT_NAMES = fn(17476).SELECT_NAMES;
 const jsxProd = fn(21);
 ({ jsx: hasOwnProperty, jsxs: closure_6 } = jsxProd);
-const createStyles = fn(5044);
+const createStyles = fn(5151);
 let closure_7 = createStyles.createStyles((arg0) => {
   const obj = { container: { marginLeft: 16, marginRight: 16 }, selectContainer: null };
   const NAV_BAR_HEIGHT = NavigatorConstants.NAV_BAR_HEIGHT;

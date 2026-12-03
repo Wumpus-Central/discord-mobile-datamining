@@ -1,14 +1,15 @@
-// === Module 1495: utils/ImageUtils ===
+// === Module 1496: utils/ImageUtils ===
 
-// Module 1495 (utils/ImageUtils)
+// Module 1496 (utils/ImageUtils)
 import AvatarUtils from "AvatarUtils" /* 1414 */;
 import utils_AvatarUtils from "utils/AvatarUtils" /* 1417 */;
 import AttachmentImageLadderExperiment from "AttachmentImageLadderExperiment" /* 1450 */;
 import AttachmentImageLadder from "AttachmentImageLadder" /* 1451 */;
 import _modDef1490 from "module_1490" /* 1490 */;
-import useWindowDimensions from "useWindowDimensions" /* 1496 */;
-import getDevicePixelRatioDefault from "getDevicePixelRatio" /* 2024 */;
-import NativeImageManagerModuleDefault from "NativeImageManagerModule" /* 2025 */;
+import MediaAnimationUtils from "MediaAnimationUtils" /* 1493 */;
+import useWindowDimensions from "useWindowDimensions" /* 1497 */;
+import getDevicePixelRatioDefault from "getDevicePixelRatio" /* 2025 */;
+import NativeImageManagerModuleDefault from "NativeImageManagerModule" /* 2026 */;
 import _slicedToArray from "module_32" /* 32 */;
 
 require = fn;
@@ -77,13 +78,25 @@ function getSrcWithWidthAndHeight(animated) {
   }
   return text;
 }
-function getMobileOptimizedSrc(proxy_url, width, height) {
+function getMobileOptimizedSrc(animatedMediaUrl, width, height) {
   let tmp = png;
   if (png === undefined) {
     tmp = null;
   }
+  let obj = arg4;
+  if (arg4 === undefined) {
+    obj = {};
+  }
+  let flag = obj.animated;
+  if (flag === undefined) {
+    flag = false;
+  }
+  let flag2 = obj.srcIsAnimated;
+  if (flag2 === undefined) {
+    flag2 = false;
+  }
   let num = 1;
-  if (re6.test(proxy_url)) {
+  if (re6.test(animatedMediaUrl)) {
     num = 0.3;
   }
   const size = useWindowDimensions.getWindowDimensions();
@@ -97,7 +110,20 @@ function getMobileOptimizedSrc(proxy_url, width, height) {
     const _Math2 = Math;
     rounded1 = Math.ceil(height * bound);
   }
-  return getSrcWithWidthAndHeight({ src: proxy_url, sourceWidth: width, sourceHeight: height, targetWidth: rounded, targetHeight: rounded1, format: tmp });
+  if (flag) {
+    flag = MediaAnimationUtils.needsAnimatedMediaProxyParam(animatedMediaUrl, flag2);
+    const tmp2Result = MediaAnimationUtils;
+  }
+  const obj3 = { src: animatedMediaUrl, sourceWidth: width, sourceHeight: height, targetWidth: rounded, targetHeight: rounded1, format: null, animated: null };
+  if (!flag) {
+    let str = tmp;
+  } else {
+    MediaAnimationUtils;
+    str = "webp";
+  }
+  obj3.format = str;
+  obj3.animated = flag;
+  return getSrcWithWidthAndHeight(obj3);
 }
 function getPaletteForAvatarMobile(automodAvatarURL) {
   const obj = utils_AvatarUtils;

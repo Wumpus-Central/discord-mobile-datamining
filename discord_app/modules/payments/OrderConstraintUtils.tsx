@@ -1,15 +1,21 @@
-// === Module 7599: OrderConstraintUtils ===
+// === Module 5940: OrderConstraintUtils ===
 
-// Module 7599 (OrderConstraintUtils)
+// Module 5940 (OrderConstraintUtils)
 import util from "util" /* 1112 */;
-import PaymentConstants from "PaymentConstants" /* 5761 */;
-import OrderConstants from "OrderConstants" /* 7600 */;
+import PremiumGroupConstants from "PremiumGroupConstants" /* 2189 */;
+import _modDef3769 from "module_3769" /* 3769 */;
+import PaymentConstants from "PaymentConstants" /* 5894 */;
+import OrderConstants from "OrderConstants" /* 5939 */;
 import size from "module_2" /* 2 */;
 
 function isSpendingLimitReasonCode(reason_code) {
   return set.has(reason_code);
 }
+function isOrderDriftReasonCode(reason_code) {
+  return reason_code === ConstraintReasonCode.ORDER_HYDRATION_DRIFT;
+}
 const ConstraintReasonCode = OrderConstants.ConstraintReasonCode;
+let closure_4 = PremiumGroupConstants.getPremiumGroupProductName;
 const items = [, ];
 ({ SPENDING_LIMIT_REACHED: arr[0], SPENDING_LIMIT_WILL_EXCEED: arr[1] } = ConstraintReasonCode);
 const set = new Set(items);
@@ -21,24 +27,27 @@ const set2 = new Set(items2);
 const result = size.fileFinishedImporting("modules/payments/OrderConstraintUtils.tsx");
 
 export { isSpendingLimitReasonCode };
-export function getBlockingConstraintReasonCode(arg0, arg1) {
-  if (set2.has(arg0)) {
+export { isOrderDriftReasonCode };
+export function getBlockingConstraintReasonCode(status, unsatisfiedConstraints) {
+  if (set2.has(status)) {
     let tmp2 = null;
-    const iter = arg1[Symbol.iterator]();
+    const iter = unsatisfiedConstraints[Symbol.iterator]();
     const nextResult = iter.next();
     while (iter !== undefined) {
       let reason_code = nextResult.reason_code;
       if (!nextResult.actionable) {
-        if (isSpendingLimitReasonCode(reason_code)) {
-          iter.return();
-          return reason_code;
-        } else {
-          let hasItem = null != tmp2;
-          if (!hasItem) {
-            hasItem = set1.has(reason_code);
-          }
-          if (!hasItem) {
-            tmp2 = reason_code;
+        if (!isOrderDriftReasonCode(reason_code)) {
+          if (isSpendingLimitReasonCode(reason_code)) {
+            iter.return();
+            return reason_code;
+          } else {
+            let hasItem = null != tmp2;
+            if (!hasItem) {
+              hasItem = set1.has(reason_code);
+            }
+            if (!hasItem) {
+              tmp2 = reason_code;
+            }
           }
         }
       }
@@ -49,23 +58,33 @@ export function getBlockingConstraintReasonCode(arg0, arg1) {
     return null;
   }
 }
-export function getOrderConstraintMessage(result, intl) {
-  if (ConstraintReasonCode.SPENDING_LIMIT_REACHED !== result) {
-    if (ConstraintReasonCode.SPENDING_LIMIT_WILL_EXCEED !== result) {
-      if (ConstraintReasonCode.INSUFFICIENT_ORB_BALANCE === result) {
+export function getOrderConstraintMessage(reason_code, intl) {
+  if (ConstraintReasonCode.SPENDING_LIMIT_REACHED !== reason_code) {
+    if (ConstraintReasonCode.SPENDING_LIMIT_WILL_EXCEED !== reason_code) {
+      if (ConstraintReasonCode.INSUFFICIENT_ORB_BALANCE === reason_code) {
+        const intl6 = util.intl;
+        return intl6.string(util.t.keFvXM);
+      } else if (ConstraintReasonCode.SKU_ALREADY_OWNED === reason_code) {
+        const intl5 = util.intl;
+        return intl5.string(util.t.m371Mx);
+      } else if (ConstraintReasonCode.BUNDLE_PARTIALLY_OWNED === reason_code) {
+        const intl4 = util.intl;
+        return intl4.string(util.t.v9oC0p);
+      } else if (ConstraintReasonCode.FRACTIONAL_PREMIUM_ACTIVE_MOBILE_SUBSCRIPTION === reason_code) {
         const intl3 = util.intl;
-        return intl3.string(util.t.keFvXM);
-      } else if (ConstraintReasonCode.SKU_ALREADY_OWNED === result) {
+        return intl3.string(util.t.NbveHD);
+      } else if (ConstraintReasonCode.FRACTIONAL_PREMIUM_SUBSCRIPTION_GROUP_MEMBER === reason_code) {
         const intl2 = util.intl;
-        return intl2.string(util.t.m371Mx);
-      } else if (ConstraintReasonCode.BUNDLE_PARTIALLY_OWNED === result) {
+        const obj = { premiumGroupProductName: closure_4() };
+        return intl2.formatToPlainString(_modDef3769.Mssjzg, obj);
+      } else if (ConstraintReasonCode.EMAIL_VERIFICATION_REQUIRED === reason_code) {
         intl = util.intl;
-        return intl.string(util.t.v9oC0p);
+        return intl.string(util.t["0LgOKH"]);
       } else {
         return intl;
       }
     }
   }
-  const intl4 = util.intl;
-  return intl4.string(util.t["73Islf"]);
+  const intl7 = util.intl;
+  return intl7.string(util.t["73Islf"]);
 }

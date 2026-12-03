@@ -1,9 +1,9 @@
-// === Module 9023: PhoneCallIcon ===
+// === Module 8999: PhoneCallIcon ===
 
-// Module 9023 (PhoneCallIcon)
+// Module 8999 (PhoneCallIcon)
 import nativeDefault from "native" /* 575 */;
-import BaseIconImage from "BaseIconImage" /* 5730 */;
-import _mod9024 from "module_9024" /* 9024 */;
+import BaseIconImage from "BaseIconImage" /* 5863 */;
+import _mod9000 from "module_9000" /* 9000 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
@@ -18,5 +18,5 @@ export function PhoneCallIcon(color) {
   }
   const merged = Object.assign(color, Object.assign({ style: 0, color: 0 }));
   const merged1 = Object.assign(merged);
-  return jsx(BaseIconImage.BaseIconImage, { source: _mod9024, color: INTERACTIVE_ICON_DEFAULT, style: color.style });
+  return jsx(BaseIconImage.BaseIconImage, { source: _mod9000, color: INTERACTIVE_ICON_DEFAULT, style: color.style });
 }

@@ -1,9 +1,9 @@
-// === Module 12252: SlideoutButton ===
+// === Module 11304: SlideoutButton ===
 
-// Module 12252 (SlideoutButton)
+// Module 11304 (SlideoutButton)
 import nativeDefault from "native" /* 575 */;
 import native from "native" /* 1187 */;
-import Pressables from "Pressables" /* 6153 */;
+import Pressables from "Pressables" /* 6765 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
@@ -34,10 +34,10 @@ class SlideoutButton {
 const View = fn(17).View;
 const jsxProd = fn(21);
 ({ jsx: closure_4, jsxs: hasOwnProperty } = jsxProd);
-const createStyles = fn(5044);
+const createStyles = fn(5151);
 let obj2 = { button: { alignSelf: "flex-end", justifyContent: "center", alignItems: "center" }, buttonText: null };
 let obj3 = { color: null, fontSize: 12, fontFamily: null, marginTop: 2, marginHorizontal: 2, textAlign: "center" };
-const ColorUtils = fn(5041);
+const ColorUtils = fn(5148);
 obj3.color = ColorUtils.hexWithOpacity(nativeDefault.unsafe_rawColors.WHITE, 0.6);
 obj3.fontFamily = fn(1071).Fonts.PRIMARY_SEMIBOLD;
 obj2.buttonText = obj3;

@@ -1,11 +1,11 @@
-// === Module 12337: useGameOrganizationCharacterEligibilityFetch ===
+// === Module 12074: useGameOrganizationCharacterEligibilityFetch ===
 
-// Module 12337 (useGameOrganizationCharacterEligibilityFetch)
+// Module 12074 (useGameOrganizationCharacterEligibilityFetch)
 import DurationsDefault from "Durations" /* 1088 */;
-import isRetryableFetchErrorDefault from "isRetryableFetchError" /* 12104 */;
-import GameOrganizationInviteActionCreatorsDefault from "GameOrganizationInviteActionCreators" /* 12105 */;
+import isRetryableFetchErrorDefault from "isRetryableFetchError" /* 11896 */;
+import GameOrganizationInviteActionCreatorsDefault from "GameOrganizationInviteActionCreators" /* 11897 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
-import GameOrganizationCharacterEligibilityStore from "GameOrganizationCharacterEligibilityStore" /* 12335 */;
+import GameOrganizationCharacterEligibilityStore from "GameOrganizationCharacterEligibilityStore" /* 11898 */;
 
 const initialize = fn(504);
 const obj2 = {
@@ -13,10 +13,10 @@ const obj2 = {
   staleAfter: DurationsDefault.Seconds.MINUTE,
   failureStaleAfter: DurationsDefault.Seconds.MINUTE,
   retryConfig: { retryableErrors: isRetryableFetchErrorDefault },
-  get(arg0) {
+  get(invite_code) {
     let characters = null;
-    if (null != arg0) {
-      characters = GameOrganizationCharacterEligibilityStore.getCharacters(arg0);
+    if (null != invite_code) {
+      characters = GameOrganizationCharacterEligibilityStore.getCharacters(invite_code);
     }
     return characters;
   },

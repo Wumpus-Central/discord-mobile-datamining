@@ -1,7 +1,7 @@
-// === Module 9021: useChannelChatUnread ===
+// === Module 8997: useChannelChatUnread ===
 
-// Module 9021 (useChannelChatUnread)
-import ReadStateStore from "ReadStateStore" /* 6933 */;
+// Module 8997 (useChannelChatUnread)
+import ReadStateStore from "ReadStateStore" /* 5344 */;
 
 const require = globalThis.__r;
 

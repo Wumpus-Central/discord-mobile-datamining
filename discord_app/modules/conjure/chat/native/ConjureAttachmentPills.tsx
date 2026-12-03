@@ -1,14 +1,14 @@
-// === Module 18721: ConjureAttachmentPills ===
+// === Module 18889: ConjureAttachmentPills ===
 
-// Module 18721 (ConjureAttachmentPills)
+// Module 18889 (ConjureAttachmentPills)
 import nativeDefault from "native" /* 575 */;
-import conjureAttachmentRequests from "conjureAttachmentRequests" /* 18540 */;
+import conjureAttachmentRequests from "conjureAttachmentRequests" /* 18707 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
 const View = fn(17).View;
 const jsx = fn(21).jsx;
-const createStyles = fn(5044);
+const createStyles = fn(5151);
 let obj2 = { attachmentPills: { flexDirection: "row", flexWrap: "wrap", gap: nativeDefault.space.PX_4 }, attachmentPill: null };
 let obj3 = { flexDirection: "row", flexWrap: "wrap", gap: nativeDefault.space.PX_4 };
 obj2.attachmentPill = { backgroundColor: nativeDefault.colors.BACKGROUND_MOD_SUBTLE, borderRadius: nativeDefault.radii.round, paddingHorizontal: nativeDefault.space.PX_8, paddingVertical: nativeDefault.space.PX_4 };
@@ -40,10 +40,10 @@ export default function ConjureAttachmentPills(projectId) {
       };
       const intl = projectId(1112).intl;
       const obj2 = { name: id.name };
-      obj.accessibilityLabel = intl.formatToPlainString(closure_1(4246).GtNukg, obj2);
+      obj.accessibilityLabel = intl.formatToPlainString(closure_1(4353).GtNukg, obj2);
       const obj3 = { variant: "body-xs/medium", color: "text-default", children: id.name };
-      obj.children = jsx(projectId(5635).Text, { variant: "body-xs/medium", color: "text-default", children: id.name });
-      let tmp12 = jsx(projectId(6146).Card, {
+      obj.children = jsx(projectId(5670).Text, { variant: "body-xs/medium", color: "text-default", children: id.name });
+      let tmp12 = jsx(projectId(6758).Card, {
         style: closure_1.attachmentPill,
         onPress() {
             return closure_2(id.id);
@@ -56,8 +56,8 @@ export default function ConjureAttachmentPills(projectId) {
       const obj5 = { variant: "body-xs/medium", color: "text-muted", children: null };
       const intl2 = projectId(1112).intl;
       const obj6 = { name: id.name };
-      obj5.children = intl2.formatToPlainString(closure_1(4246).nd81jR, obj6);
-      obj4.children = jsx(projectId(5635).Text, { variant: "body-xs/medium", color: "text-muted", children: null });
+      obj5.children = intl2.formatToPlainString(closure_1(4353).nd81jR, obj6);
+      obj4.children = jsx(projectId(5670).Text, { variant: "body-xs/medium", color: "text-muted", children: null });
       const _HermesInternal = HermesInternal;
       tmp12 = <View key={"" + id.name + "-" + index} style={closure_1.attachmentPill}>{null}</View>;
     }

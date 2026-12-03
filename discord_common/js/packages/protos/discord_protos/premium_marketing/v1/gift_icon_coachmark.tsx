@@ -1,9 +1,9 @@
-// === Module 9181: gift_icon_coachmark ===
+// === Module 9538: gift_icon_coachmark ===
 
-// Module 9181 (gift_icon_coachmark)
+// Module 9538 (gift_icon_coachmark)
 import _mod1197 from "module_1197" /* 1197 */;
-import localized_string from "localized_string" /* 9170 */;
-import theme_aware_asset from "theme_aware_asset" /* 9174 */;
+import localized_string from "localized_string" /* 9527 */;
+import theme_aware_asset from "theme_aware_asset" /* 9531 */;
 import _slicedToArray from "module_32" /* 32 */;
 
 require = fn;

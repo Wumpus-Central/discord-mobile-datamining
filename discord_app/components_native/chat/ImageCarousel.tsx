@@ -1,26 +1,26 @@
-// === Module 11085: ImageCarousel ===
+// === Module 11229: ImageCarousel ===
 
-// Module 11085 (ImageCarousel)
+// Module 11229 (ImageCarousel)
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1112 */;
 import native from "native" /* 1187 */;
-import useWindowDimensions from "useWindowDimensions" /* 1496 */;
-import _mod1655 from "module_1655" /* 1655 */;
-import timing_timing from "timing/timing" /* 5254 */;
-import spring_spring from "spring/spring" /* 5645 */;
-import Pressables from "Pressables" /* 6153 */;
-import _modDef7304 from "module_7304" /* 7304 */;
-import Upload from "Upload" /* 8127 */;
-import UploadAttachmentActionCreatorsDefault from "UploadAttachmentActionCreators" /* 10064 */;
-import AttachmentPreviewDefault from "AttachmentPreview" /* 10715 */;
-import showUploadPreviewActionSheetDefault from "showUploadPreviewActionSheet" /* 11087 */;
-import MediaKeyboardUtils from "MediaKeyboardUtils" /* 11089 */;
+import useWindowDimensions from "useWindowDimensions" /* 1497 */;
+import _mod1656 from "module_1656" /* 1656 */;
+import spring_spring from "spring/spring" /* 5681 */;
+import timing_timing from "timing/timing" /* 5696 */;
+import Upload from "Upload" /* 6474 */;
+import Pressables from "Pressables" /* 6765 */;
+import _modDef7220 from "module_7220" /* 7220 */;
+import UploadAttachmentActionCreatorsDefault from "UploadAttachmentActionCreators" /* 9876 */;
+import AttachmentPreviewDefault from "AttachmentPreview" /* 10782 */;
+import showUploadPreviewActionSheetDefault from "showUploadPreviewActionSheet" /* 11231 */;
+import MediaKeyboardUtils from "MediaKeyboardUtils" /* 11233 */;
 import noop from "module_19" /* 19 */;
-import UploadAttachmentStore from "UploadAttachmentStore" /* 8125 */;
+import UploadAttachmentStore from "UploadAttachmentStore" /* 8179 */;
 
 require = fn;
 function useTileEntranceAnimatedStyle(itemKey) {
-  const sharedValue = _mod1655.useSharedValue(0);
+  const sharedValue = _mod1656.useSharedValue(0);
   items = [sharedValue, itemKey];
   const effect = noop.useEffect(() => {
     const result = _undefined.set(1);
@@ -47,7 +47,7 @@ function useTileEntranceAnimatedStyle(itemKey) {
   ImageCarouselTsx1.__closure = items2;
   ImageCarouselTsx1.__workletHash = 15302288183822;
   ImageCarouselTsx1.__initData = tmp3;
-  return _mod1655.useAnimatedStyle(ImageCarouselTsx1);
+  return _mod1656.useAnimatedStyle(ImageCarouselTsx1);
 }
 function Tile(onEdit) {
   onEdit = onEdit.onEdit;
@@ -329,14 +329,14 @@ class ImageCarouselRow {
 }
 get_ActivityIndicator = fn(17);
 ({ View: closure_4, StyleSheet, ScrollView: hasOwnProperty } = get_ActivityIndicator);
-const DraftType = fn(8118).DraftType;
-const ImageCarouselConstants = fn(11086);
+const DraftType = fn(8172).DraftType;
+const ImageCarouselConstants = fn(11230);
 const IMAGE_CAROUSEL_EXPERIMENT_TILE_MARGIN = ImageCarouselConstants.IMAGE_CAROUSEL_EXPERIMENT_TILE_MARGIN;
 const IMAGE_CAROUSEL_TILE_CLOSE_BUTTON_PADDING = ImageCarouselConstants.IMAGE_CAROUSEL_TILE_CLOSE_BUTTON_PADDING;
 let closure_10 = ImageCarouselConstants.IMAGE_CAROUSEL_TILE_HEIGHT;
 const jsxProd = fn(21);
 ({ jsx: closure_11, jsxs: closure_12 } = jsxProd);
-const createStyles = fn(5044);
+const createStyles = fn(5151);
 let obj = { container: { width: "100%" }, pressableContainer: { marginHorizontal: 4 }, tileContainer: { position: "relative", minWidth: 60, backgroundColor: nativeDefault.colors.BACKGROUND_SURFACE_HIGH, overflow: "hidden", borderRadius: nativeDefault.radii.md - 1 }, decorationsContainer: null, highlightedTileContainer: null, closeButton: null, scrollview: null, closeContainer: null, closeButtonIcon: null, altTagText: null, iconContainer: null, spoilerOverlay: null, footerRightContainer: null };
 let obj4 = {};
 let merged = Object.assign(StyleSheet.absoluteFillObject);

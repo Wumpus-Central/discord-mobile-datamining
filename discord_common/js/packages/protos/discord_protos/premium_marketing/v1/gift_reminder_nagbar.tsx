@@ -1,8 +1,8 @@
-// === Module 9185: gift_reminder_nagbar ===
+// === Module 9542: gift_reminder_nagbar ===
 
-// Module 9185 (gift_reminder_nagbar)
+// Module 9542 (gift_reminder_nagbar)
 import _mod1197 from "module_1197" /* 1197 */;
-import localized_string from "localized_string" /* 9170 */;
+import localized_string from "localized_string" /* 9527 */;
 import _slicedToArray from "module_32" /* 32 */;
 
 require = fn;

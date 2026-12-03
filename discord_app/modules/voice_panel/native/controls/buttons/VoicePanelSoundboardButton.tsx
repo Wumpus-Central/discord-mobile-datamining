@@ -1,14 +1,14 @@
-// === Module 19602: VoicePanelSoundboardButton ===
+// === Module 19778: VoicePanelSoundboardButton ===
 
-// Module 19602 (VoicePanelSoundboardButton)
+// Module 19778 (VoicePanelSoundboardButton)
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1112 */;
-import NativeViewDefault from "NativeView" /* 7056 */;
-import VoicePanelStateContextDefault from "VoicePanelStateContext" /* 11791 */;
-import SoundboardIcon from "SoundboardIcon" /* 13524 */;
-import useSoundboardConfig from "useSoundboardConfig" /* 18241 */;
-import VoicePanelStyles from "VoicePanelStyles" /* 19589 */;
-import VoicePanelAnimatedButtonWrapperDefault from "VoicePanelAnimatedButtonWrapper" /* 19590 */;
+import NativeViewDefault from "NativeView" /* 6612 */;
+import VoicePanelStateContextDefault from "VoicePanelStateContext" /* 11423 */;
+import SoundboardIcon from "SoundboardIcon" /* 13277 */;
+import useSoundboardConfig from "useSoundboardConfig" /* 18408 */;
+import VoicePanelStyles from "VoicePanelStyles" /* 19765 */;
+import VoicePanelAnimatedButtonWrapperDefault from "VoicePanelAnimatedButtonWrapper" /* 19766 */;
 import noop from "module_19" /* 19 */;
 
 const useSoundboardConfigDefault = useSoundboardConfig;
@@ -16,7 +16,7 @@ const useSoundboardConfigDefault = useSoundboardConfig;
 require = fn;
 const jsxProd = fn(21);
 ({ jsx: closure_4, jsxs: hasOwnProperty } = jsxProd);
-const createStyles = fn(5044);
+const createStyles = fn(5151);
 let obj2 = { circle: null, iconContainer: null };
 let size = { width: "100%", height: "100%", borderRadius: nativeDefault.radii.round };
 obj2.circle = size;

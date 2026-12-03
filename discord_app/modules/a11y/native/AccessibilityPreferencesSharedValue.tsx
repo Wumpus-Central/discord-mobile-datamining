@@ -1,8 +1,8 @@
-// === Module 15847: AccessibilityPreferencesSharedValue ===
+// === Module 15994: AccessibilityPreferencesSharedValue ===
 
-// Module 15847 (AccessibilityPreferencesSharedValue)
+// Module 15994 (AccessibilityPreferencesSharedValue)
 import AccessibilityConstants from "AccessibilityConstants" /* 1364 */;
-import native from "native" /* 15412 */;
+import native from "native" /* 15117 */;
 import size from "module_2" /* 2 */;
 
 const AccessibilityFeatureFlags = AccessibilityConstants.AccessibilityFeatureFlags;

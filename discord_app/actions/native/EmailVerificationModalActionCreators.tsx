@@ -1,10 +1,10 @@
-// === Module 7189: EmailVerificationModalActionCreators ===
+// === Module 6781: EmailVerificationModalActionCreators ===
 
-// Module 7189 (EmailVerificationModalActionCreators)
+// Module 6781 (EmailVerificationModalActionCreators)
 import Constants from "Constants" /* 1071 */;
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1257 */;
-import asyncRequireImpl from "asyncRequireImpl" /* 2121 */;
-import ModalActionCreatorsDefault from "ModalActionCreators" /* 6131 */;
+import asyncRequireImpl from "asyncRequireImpl" /* 2122 */;
+import ModalActionCreatorsDefault from "ModalActionCreators" /* 5717 */;
 import size from "module_2" /* 2 */;
 
 const AnalyticEvents = Constants.AnalyticEvents;
@@ -20,7 +20,7 @@ export default {
     if (flag) {
       AnalyticsUtilsDefault.track(AnalyticEvents.USER_ACCOUNT_EMAIL_CHANGE_ATTEMPTED);
     }
-    ModalActionCreatorsDefault.pushLazy(asyncRequireImpl(7190, dependencyMap.paths), { isChangeEmail: flag }, EMAIL_VERIFICATION_MODAL_KEY);
+    ModalActionCreatorsDefault.pushLazy(asyncRequireImpl(6782, dependencyMap.paths), { isChangeEmail: flag }, EMAIL_VERIFICATION_MODAL_KEY);
   },
   close() {
     ModalActionCreatorsDefault.popWithKey(EMAIL_VERIFICATION_MODAL_KEY);

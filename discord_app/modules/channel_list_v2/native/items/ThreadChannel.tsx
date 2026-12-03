@@ -1,20 +1,20 @@
-// === Module 17856: ThreadChannel ===
+// === Module 18024: ThreadChannel ===
 
-// Module 17856 (ThreadChannel)
+// Module 18024 (ThreadChannel)
 import nativeDefault from "native" /* 575 */;
-import transitionToChannel from "transitionToChannel" /* 6127 */;
-import inlineStyles from "inlineStyles" /* 7947 */;
-import showLongPressForumPostActionSheetDefault from "showLongPressForumPostActionSheet" /* 10740 */;
-import showThreadLongPressActionSheetDefault from "showThreadLongPressActionSheet" /* 17857 */;
+import transitionToChannel from "transitionToChannel" /* 5710 */;
+import inlineStyles from "inlineStyles" /* 8001 */;
+import showLongPressForumPostActionSheetDefault from "showLongPressForumPostActionSheet" /* 10805 */;
+import showThreadLongPressActionSheetDefault from "showThreadLongPressActionSheet" /* 18025 */;
 import noop from "module_19" /* 19 */;
-import JoinedThreadsStore from "JoinedThreadsStore" /* 4978 */;
-import ChannelStore from "ChannelStore" /* 4893 */;
-import PermissionStore from "PermissionStore" /* 4976 */;
-import ReadStateStore from "ReadStateStore" /* 6933 */;
-import SelectedChannelStore from "SelectedChannelStore" /* 4947 */;
+import JoinedThreadsStore from "JoinedThreadsStore" /* 5085 */;
+import ChannelStore from "ChannelStore" /* 5000 */;
+import PermissionStore from "PermissionStore" /* 5083 */;
+import ReadStateStore from "ReadStateStore" /* 5344 */;
+import SelectedChannelStore from "SelectedChannelStore" /* 5054 */;
 import UserStore from "UserStore" /* 1388 */;
-import VoiceStateStore from "VoiceStateStore" /* 5692 */;
-import SortedVoiceStateStore from "SortedVoiceStateStore" /* 5855 */;
+import VoiceStateStore from "VoiceStateStore" /* 5357 */;
+import SortedVoiceStateStore from "SortedVoiceStateStore" /* 5362 */;
 
 const inlineStylesDefault = inlineStyles;
 
@@ -187,14 +187,14 @@ function ThreadChannel(channel) {
   tmp8Result = tmp8(obj[24]);
 }
 const View = fn(17).View;
-const RedesignChannelListConstants = fn(6124);
+const RedesignChannelListConstants = fn(5707);
 ({ getScaledChannelRowHeight: map1, CHANNEL_MARGIN_VERTICAL } = RedesignChannelListConstants);
 const Permissions = fn(1071).Permissions;
-const UnreadSetting = fn(6169).UnreadSetting;
+const UnreadSetting = fn(6007).UnreadSetting;
 let closure_16 = fn(1111).OpenThreadAnalyticsLocations;
 const jsxProd = fn(21);
 ({ jsx: closure_17, jsxs: closure_18, Fragment: closure_19 } = jsxProd);
-const createStyles = fn(5044);
+const createStyles = fn(5151);
 let obj = { container: { marginVertical: CHANNEL_MARGIN_VERTICAL, marginStart: 2, marginEnd: 8, borderRadius: nativeDefault.radii.md, flex: 1 }, threadRow: { flex: 0, flexDirection: "row", alignSelf: "stretch" }, unreadContainer: { width: 8, alignItems: "flex-start", justifyContent: "flex-start" }, spineSpacer: { width: 28 }, unreadIcon: null, threadLineSegment: null };
 let size = { width: 8, height: 8, borderRadius: nativeDefault.radii.xs, backgroundColor: nativeDefault.colors.INTERACTIVE_TEXT_ACTIVE, marginLeft: -4, marginTop: 12 };
 obj.unreadIcon = size;

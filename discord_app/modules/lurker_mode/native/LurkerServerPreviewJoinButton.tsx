@@ -1,11 +1,11 @@
-// === Module 17895: LurkerServerPreviewJoinButton ===
+// === Module 18063: LurkerServerPreviewJoinButton ===
 
-// Module 17895 (LurkerServerPreviewJoinButton)
+// Module 18063 (LurkerServerPreviewJoinButton)
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
-import ChannelStore from "ChannelStore" /* 4893 */;
-import LurkingStore from "LurkingStore" /* 4977 */;
+import ChannelStore from "ChannelStore" /* 5000 */;
+import LurkingStore from "LurkingStore" /* 5084 */;
 
 const require = fn;
 const JoinGuildSources = fn(1071).JoinGuildSources;

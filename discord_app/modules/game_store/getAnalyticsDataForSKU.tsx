@@ -1,7 +1,7 @@
-// === Module 5836: getAnalyticsDataForSKU ===
+// === Module 5920: getAnalyticsDataForSKU ===
 
-// Module 5836 (getAnalyticsDataForSKU)
-import ApplicationStore from "ApplicationStore" /* 2166 */;
+// Module 5920 (getAnalyticsDataForSKU)
+import ApplicationStore from "ApplicationStore" /* 2167 */;
 
 const SKUFeatureTypes = fn(1071).SKUFeatureTypes;
 const size = fn(2);

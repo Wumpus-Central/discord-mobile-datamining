@@ -1,6 +1,6 @@
-// === Module 15507: GlobalFramePoolLockExperiment ===
+// === Module 15655: GlobalFramePoolLockExperiment ===
 
-// Module 15507 (GlobalFramePoolLockExperiment)
+// Module 15655 (GlobalFramePoolLockExperiment)
 import apex_ApexExperimentDefault from "apex/ApexExperiment" /* 1453 */;
 
 const obj = { kind: "user", name: "2025-11-global-frame-pool-lock", defaultConfig: { enabled: false }, variations: null };

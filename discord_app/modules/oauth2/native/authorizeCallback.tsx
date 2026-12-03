@@ -1,13 +1,13 @@
-// === Module 10115: authorizeCallback ===
+// === Module 12144: authorizeCallback ===
 
-// Module 10115 (authorizeCallback)
+// Module 12144 (authorizeCallback)
 import ConstantsIOS from "ConstantsIOS" /* 1091 */;
 import URLUtilsDefault from "URLUtils" /* 1381 */;
-import asyncRequireImpl from "asyncRequireImpl" /* 2121 */;
-import LinkingDefault from "Linking" /* 5723 */;
-import BrowserManager from "BrowserManager" /* 5755 */;
-import ModalActionCreatorsDefault from "ModalActionCreators" /* 6131 */;
-import Constants from "Constants" /* 10114 */;
+import asyncRequireImpl from "asyncRequireImpl" /* 2122 */;
+import ModalActionCreatorsDefault from "ModalActionCreators" /* 5717 */;
+import LinkingDefault from "Linking" /* 5856 */;
+import BrowserManager from "BrowserManager" /* 5888 */;
+import Constants from "Constants" /* 12143 */;
 import size from "module_2" /* 2 */;
 
 ({ OAUTH2_SUCCESS_RESULT_MODAL_KEY: c3, OAUTH2_ERROR_RESULT_MODAL_KEY: closure_4 } = Constants);
@@ -28,7 +28,7 @@ export default function authorizeCallback(arg0) {
         if (null != pathname) {
           if (null != pathname.match(re5)) {
             const obj3 = { application: tmp, guild: tmp2 };
-            ModalActionCreatorsDefault.pushLazy(asyncRequireImpl(10116, dependencyMap.paths), obj3, React3);
+            ModalActionCreatorsDefault.pushLazy(asyncRequireImpl(12145, dependencyMap.paths), obj3, React3);
             const tmp8Result4 = ModalActionCreatorsDefault;
           } else if (null != pathname.match(re6)) {
             if (!canceled) {
@@ -51,8 +51,8 @@ export default function authorizeCallback(arg0) {
                 str1 = str5;
               }
               const obj4 = { error: str1 };
-              tmp8Result5.pushLazy(asyncRequireImpl(7743, dependencyMap.paths), obj4, React4);
-              const tmp17 = asyncRequireImpl(7743, dependencyMap.paths);
+              tmp8Result5.pushLazy(asyncRequireImpl(7806, dependencyMap.paths), obj4, React4);
+              const tmp17 = asyncRequireImpl(7806, dependencyMap.paths);
             }
           }
         }
@@ -63,13 +63,13 @@ export default function authorizeCallback(arg0) {
       const browserManagerSelectedBrowser = BrowserManager.getBrowserManagerSelectedBrowser();
       wasDeepLink = browserManagerSelectedBrowser === ConstantsIOS.WebBrowserType.IN_APP;
     }
-    let SAFARI;
+    let EXTERNAL;
     if (wasDeepLink) {
-      SAFARI = ConstantsIOS.WebBrowserType.SAFARI;
+      EXTERNAL = ConstantsIOS.WebBrowserType.EXTERNAL;
     }
-    LinkingDefault.openURL(_location, SAFARI);
+    LinkingDefault.openURL(_location, EXTERNAL);
     const tmp8Result6 = LinkingDefault;
   } else if (!canceled) {
-    ModalActionCreatorsDefault.pushLazy(asyncRequireImpl(7743, dependencyMap.paths), undefined, React4);
+    ModalActionCreatorsDefault.pushLazy(asyncRequireImpl(7806, dependencyMap.paths), undefined, React4);
   }
 };

@@ -1,25 +1,25 @@
-// === Module 14347: VoiceMemberList ===
+// === Module 14368: VoiceMemberList ===
 
-// Module 14347 (VoiceMemberList)
-import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5258 */;
-import Text_Text from "Text/Text" /* 5635 */;
-import showUserProfileActionSheetDefault from "showUserProfileActionSheet" /* 6134 */;
-import useAnalyticsLocationsDefault from "useAnalyticsLocations" /* 6380 */;
-import Form from "Form" /* 8089 */;
-import GuildEventVoiceBannerDefault from "GuildEventVoiceBanner" /* 8464 */;
-import instant_invite_InstantInviteUtils from "instant_invite/InstantInviteUtils" /* 10430 */;
-import _modDef10550 from "module_10550" /* 10550 */;
-import openGroupDMAddMembersDefault from "openGroupDMAddMembers" /* 12108 */;
-import VoiceMemberUser from "VoiceMemberUser" /* 14349 */;
+// Module 14368 (VoiceMemberList)
+import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5579 */;
+import Text_Text from "Text/Text" /* 5670 */;
+import showUserProfileActionSheetDefault from "showUserProfileActionSheet" /* 5721 */;
+import useAnalyticsLocationsDefault from "useAnalyticsLocations" /* 7566 */;
+import Form from "Form" /* 8143 */;
+import GuildEventVoiceBannerDefault from "GuildEventVoiceBanner" /* 9026 */;
+import instant_invite_InstantInviteUtils from "instant_invite/InstantInviteUtils" /* 10499 */;
+import _modDef10644 from "module_10644" /* 10644 */;
+import openGroupDMAddMembersDefault from "openGroupDMAddMembers" /* 11900 */;
+import VoiceMemberUser from "VoiceMemberUser" /* 14370 */;
 import _slicedToArray from "module_32" /* 32 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import noop from "module_19" /* 19 */;
-import EmbeddedActivitiesStore from "EmbeddedActivitiesStore" /* 4892 */;
+import EmbeddedActivitiesStore from "EmbeddedActivitiesStore" /* 4999 */;
 import UserRecord from "UserRecord" /* 1407 */;
-import ApplicationStreamingStore from "ApplicationStreamingStore" /* 6814 */;
-import PermissionStore from "PermissionStore" /* 4976 */;
+import ApplicationStreamingStore from "ApplicationStreamingStore" /* 5730 */;
+import PermissionStore from "PermissionStore" /* 5083 */;
 import UserStore from "UserStore" /* 1388 */;
-import SortedVoiceStateStore from "SortedVoiceStateStore" /* 5855 */;
+import SortedVoiceStateStore from "SortedVoiceStateStore" /* 5362 */;
 
 const VoiceMemberUserDefault = VoiceMemberUser;
 
@@ -58,7 +58,7 @@ function extractKey(id) {
 function VoiceSectionRow(arg0) {
   ({ item, isActionSheet } = arg0);
   ({ channelId, onPressUser } = arg0);
-  importDefault = isActionSheet(9754).useAnalyticsContext();
+  importDefault = isActionSheet(10903).useAnalyticsContext();
   const analyticsLocations = useAnalyticsLocationsDefault().analyticsLocations;
   if (tmp3) {
     dependencyMap = async function _onItemPress(arg0) {
@@ -141,15 +141,15 @@ function VoiceSectionRow(arg0) {
         },
       isActionSheet
     };
-    return closure_21(tmp2(14348), obj2);
+    return closure_21(tmp2(14369), obj2);
   } else {
     let obj3 = {};
     const merged = Object.assign(item);
     obj3.onPress = onPressUser;
     obj3.isActionSheet = isActionSheet;
-    return closure_21(tmp2(14349), obj3);
+    return closure_21(tmp2(14370), obj3);
   }
-  let obj = isActionSheet(9754);
+  let obj = isActionSheet(10903);
   tmp3 = undefined !== item.url && undefined !== item.applicationId;
 }
 get_ActivityIndicator = fn(17);
@@ -157,11 +157,11 @@ get_ActivityIndicator = fn(17);
 const Constants = fn(1071);
 ({ AnalyticsPages: closure_15, InstantInviteSources: closure_16, Permissions: closure_17 } = Constants);
 const FORM_ROW_VERTICAL_PADDING = fn(1191).FORM_ROW_VERTICAL_PADDING;
-const ACTION_SHEET_MAX_WIDTH = fn(5273).ACTION_SHEET_MAX_WIDTH;
+const ACTION_SHEET_MAX_WIDTH = fn(7553).ACTION_SHEET_MAX_WIDTH;
 const ThemeTypes = fn(1082).ThemeTypes;
 const jsxProd = fn(21);
 ({ jsx: closure_21, jsxs: closure_22, Fragment: closure_23 } = jsxProd);
-const createStyles = fn(5044);
+const createStyles = fn(5151);
 let closure_24 = createStyles.createStyles({ container: { flex: 1, flexShrink: 1 }, sectionContainer: { paddingTop: 16, paddingHorizontal: 16 }, sectionTitle: { lineHeight: 16 }, voiceChannelContainer: { overflow: "hidden", flexGrow: 1, flexShrink: 1, minHeight: 1 }, headerFormDivider: { marginLeft: 0 }, rowFormDivider: { marginHorizontal: 16 } });
 let closure_25 = noop.memo(function Header(channel) {
   return guild(GuildEventVoiceBannerDefault, { channel: channel.channel });
@@ -180,9 +180,9 @@ let closure_26 = noop.memo(function Footer(channel) {
       const obj3 = { accessibilityLabel: null, accessibilityHidden: true, source: null, size: null };
       const intl = tmp4(1112).intl;
       obj3.accessibilityLabel = intl.string(tmp4(1112).t["6Qgrev"]);
-      obj3.source = _modDef10550;
-      obj3.size = tmp4(13930).CircularIconButton.Sizes.MEDIUM_32;
-      obj2.leading = closure_21(tmp4(13930).CircularIconButton, obj3);
+      obj3.source = _modDef10644;
+      obj3.size = tmp4(13802).CircularIconButton.Sizes.MEDIUM_32;
+      obj2.leading = closure_21(tmp4(13802).CircularIconButton, obj3);
       const intl2 = tmp4(1112).intl;
       obj2.label = intl2.string(tmp4(1112).t["6Qgrev"]);
       obj2.onPress = function onPress() {
@@ -193,7 +193,7 @@ let closure_26 = noop.memo(function Footer(channel) {
           const result = instant_invite_InstantInviteUtils.showInstantInviteActionSheet(channel, obj2);
         }
       };
-      items[1] = closure_21(tmp4(8089).FormRow, obj2);
+      items[1] = closure_21(tmp4(8143).FormRow, obj2);
       obj.children = items;
       tmp7 = closure_22(noop.Fragment, obj);
     }
@@ -347,7 +347,7 @@ export default function VoiceMemberList(channel) {
             const obj3 = { style: rowFormDivider.rowFormDivider };
             items[1] = guild(Form.FormDivider, obj3);
             obj2.children = items;
-            return closure_2_22(closure_2_23, obj2);
+            return closure_2_22(set, obj2);
           }
         };
         obj14.itemSize = function getRowHeight(arg0, arg1) {
@@ -364,7 +364,7 @@ export default function VoiceMemberList(channel) {
               return sum;
             } else {
               if (tmp) {
-                tmp4 = tmp4(14348);
+                tmp4 = tmp4(14369);
                 calculateActivityRowHeight = tmp4.calculateActivityRowHeight;
                 let result = calculateActivityRowHeight(closure_4);
               } else {

@@ -1,7 +1,7 @@
-// === Module 15963: AbstractFramePoolManager ===
+// === Module 16111: AbstractFramePoolManager ===
 
-// Module 15963 (AbstractFramePoolManager)
-import FrameStackLevel from "FrameStackLevel" /* 15964 */;
+// Module 16111 (AbstractFramePoolManager)
+import FrameStackLevel from "FrameStackLevel" /* 16112 */;
 import _slicedToArray from "module_32" /* 32 */;
 
 require = fn;
@@ -52,9 +52,9 @@ prototype["removeFrameEntry"] = function removeFrameEntry(id) {
   this.clearTargets(id);
   this.emitChange();
 };
-prototype["getFrameEntry"] = function getFrameEntry(arg0) {
+prototype["getFrameEntry"] = function getFrameEntry(frameId) {
   const entries = this.entries;
-  value = entries.get(arg0);
+  value = entries.get(frameId);
   if (value == null) {
     value = null;
   }

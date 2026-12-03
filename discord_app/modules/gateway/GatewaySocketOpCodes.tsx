@@ -1,9 +1,9 @@
-// === Module 15117: GatewaySocketOpCodes ===
+// === Module 15228: GatewaySocketOpCodes ===
 
-// Module 15117 (GatewaySocketOpCodes)
+// Module 15228 (GatewaySocketOpCodes)
 import SnowflakeUtilsDefault from "SnowflakeUtils" /* 11 */;
-import GatewaySocketOpcode from "GatewaySocketOpcode" /* 2131 */;
-import RTCRegionStore from "RTCRegionStore" /* 5943 */;
+import GatewaySocketOpcode from "GatewaySocketOpcode" /* 2132 */;
+import RTCRegionStore from "RTCRegionStore" /* 5458 */;
 
 require = fn;
 const EventEmitter = fn(568).EventEmitter;
@@ -161,4 +161,4 @@ const size = fn(2);
 let result = size.fileFinishedImporting("modules/gateway/GatewaySocketOpCodes.tsx");
 
 export default GatewaySocketOpCodes;
-export const Opcode = fn(2131).Opcode;
+export const Opcode = fn(2132).Opcode;

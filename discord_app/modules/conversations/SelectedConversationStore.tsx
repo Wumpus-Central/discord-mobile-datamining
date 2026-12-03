@@ -1,10 +1,10 @@
-// === Module 9042: SelectedConversationStore ===
+// === Module 11636: SelectedConversationStore ===
 
-// Module 9042 (SelectedConversationStore)
+// Module 11636 (SelectedConversationStore)
 import initializeDefault from "initialize" /* 504 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
-import ChannelConversationsStore from "ChannelConversationsStore" /* 8304 */;
-import ConversationPreviewStore from "ConversationPreviewStore" /* 8307 */;
+import ChannelConversationsStore from "ChannelConversationsStore" /* 8328 */;
+import ConversationPreviewStore from "ConversationPreviewStore" /* 8331 */;
 
 let c2 = null;
 let closure_3 = 0;

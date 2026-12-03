@@ -1,6 +1,6 @@
-// === Module 11765: YYTextReplacementExperiment ===
+// === Module 11395: YYTextReplacementExperiment ===
 
-// Module 11765 (YYTextReplacementExperiment)
+// Module 11395 (YYTextReplacementExperiment)
 import ApexExperiment from "ApexExperiment" /* 1452 */;
 import size from "module_2" /* 2 */;
 

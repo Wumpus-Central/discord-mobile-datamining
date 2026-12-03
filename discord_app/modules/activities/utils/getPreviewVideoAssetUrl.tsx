@@ -1,6 +1,6 @@
-// === Module 13030: getPreviewVideoAssetUrl ===
+// === Module 12778: getPreviewVideoAssetUrl ===
 
-// Module 13030 (getPreviewVideoAssetUrl)
+// Module 12778 (getPreviewVideoAssetUrl)
 import Constants from "Constants" /* 1071 */;
 import size from "module_2" /* 2 */;
 

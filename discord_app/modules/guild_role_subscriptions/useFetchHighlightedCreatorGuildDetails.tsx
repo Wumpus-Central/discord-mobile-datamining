@@ -1,6 +1,6 @@
-// === Module 20264: useFetchHighlightedCreatorGuildDetails ===
+// === Module 20445: useFetchHighlightedCreatorGuildDetails ===
 
-// Module 20264 (useFetchHighlightedCreatorGuildDetails)
+// Module 20445 (useFetchHighlightedCreatorGuildDetails)
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;

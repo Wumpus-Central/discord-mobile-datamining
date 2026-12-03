@@ -1,15 +1,15 @@
-// === Module 13221: VoiceMessageUtils ===
+// === Module 12975: VoiceMessageUtils ===
 
-// Module 13221 (VoiceMessageUtils)
+// Module 12975 (VoiceMessageUtils)
 import LoggerDefault from "Logger" /* 3 */;
 import byteLengthDefault from "byteLength" /* 206 */;
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1257 */;
 import PlatformUtils from "PlatformUtils" /* 1380 */;
-import HapticUtils from "HapticUtils" /* 5260 */;
-import BaseConnectionEvent from "BaseConnectionEvent" /* 5869 */;
-import downsampleWaveformDefault from "downsampleWaveform" /* 13222 */;
+import BaseConnectionEvent from "BaseConnectionEvent" /* 5384 */;
+import HapticUtils from "HapticUtils" /* 5581 */;
+import downsampleWaveformDefault from "downsampleWaveform" /* 12976 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
-import MediaEngineStore from "MediaEngineStore" /* 2133 */;
+import MediaEngineStore from "MediaEngineStore" /* 2134 */;
 import apply from "apply" /* 12 */;
 
 require = fn;
@@ -263,9 +263,9 @@ let closure_28 = async function _stopAndCacheAudioRecording() {
     }
   }
 };
-const VoiceMessagesUIStore = fn(12967);
+const VoiceMessagesUIStore = fn(12714);
 ({ addVoiceMessageWave: hasOwnProperty, resetVoiceMessageState: closure_6, setSavedVoiceMessageUploadData: metroImportDefault, setVoiceMessageRecordingId: closure_8, setVoiceMessageRecordingState: closure_9, setVoiceMessageStartTimeMillis: closure_10, useVoiceMessagesUIStore: closure_11, VoiceMessageRecordingStatus: closure_12 } = VoiceMessagesUIStore);
-const VoiceMessageConstants = fn(12968);
+const VoiceMessageConstants = fn(12715);
 ({ WAVEFORM_WAVE_MAX_VALUE: map1, VOICE_RECORDING_MIN_DB: closure_14, VOICE_RECORDING_MAX_DB: closure_15, WAVEFORM_MAX_SAMPLES: closure_16, VOICE_RECORDING_MAX_DURATION_MILLIS: closure_17 } = VoiceMessageConstants);
 const AnalyticEvents = fn(1071).AnalyticEvents;
 let c19 = null;
@@ -287,10 +287,10 @@ let closure_21 = apply.throttle((arg0) => {
 const size = fn(2);
 let result = size.fileFinishedImporting("modules/voice_messages/native/VoiceMessageUtils.tsx");
 
-export function generateBase64EncodedWaveform(items) {
-  let arr = items;
-  if (items.length > closure_1_16) {
-    arr = downsampleWaveformDefault(items, tmp);
+export function generateBase64EncodedWaveform(arg0) {
+  let arr = arg0;
+  if (arg0.length > closure_1_16) {
+    arr = downsampleWaveformDefault(arg0, tmp);
   }
   const mapped = arr.map((item) => Math.min(item, closure_1_13));
   const uint8Array = new Uint8Array(mapped);

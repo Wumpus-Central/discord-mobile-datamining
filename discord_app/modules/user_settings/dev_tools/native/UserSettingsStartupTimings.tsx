@@ -1,19 +1,19 @@
-// === Module 17205: UserSettingsStartupTimings ===
+// === Module 17373: UserSettingsStartupTimings ===
 
-// Module 17205 (UserSettingsStartupTimings)
+// Module 17373 (UserSettingsStartupTimings)
 import nativeDefault from "native" /* 575 */;
-import Text_Text from "Text/Text" /* 5635 */;
-import Stack_Stack from "Stack/Stack" /* 6116 */;
-import TableRowGroup from "TableRowGroup" /* 6141 */;
-import TableRow from "TableRow" /* 6145 */;
-import TableCheckboxRow from "TableCheckboxRow" /* 7182 */;
-import serializeAppStartLogsDefault from "serializeAppStartLogs" /* 10699 */;
-import ShareIcon from "ShareIcon" /* 12880 */;
+import Stack_Stack from "Stack/Stack" /* 5669 */;
+import Text_Text from "Text/Text" /* 5670 */;
+import TableCheckboxRow from "TableCheckboxRow" /* 6755 */;
+import TableRow from "TableRow" /* 6756 */;
+import TableRowGroup from "TableRowGroup" /* 6847 */;
+import serializeAppStartLogsDefault from "serializeAppStartLogs" /* 10766 */;
+import ShareIcon from "ShareIcon" /* 12623 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
 import DeveloperOptionsStore from "DeveloperOptionsStore" /* 1362 */;
-import NativeTTIManagerModule from "NativeTTIManagerModule" /* 5227 */;
+import NativeTTIManagerModule from "NativeTTIManagerModule" /* 9719 */;
 
 const require = globalThis.__r;
 
@@ -26,7 +26,7 @@ function Code(arg0) {
 const View = fn(17).View;
 const jsxProd = fn(21);
 ({ jsx: closure_8, jsxs: closure_9, Fragment: closure_10 } = jsxProd);
-const createStyles = fn(5044);
+const createStyles = fn(5151);
 let obj2 = { wrap: { backgroundColor: nativeDefault.colors.BACKGROUND_BASE_LOW, flex: 1 }, code: { fontFamily: fn(1071).Fonts.CODE_BOLD }, border: null };
 let obj3 = { backgroundColor: nativeDefault.colors.BACKGROUND_BASE_LOW, flex: 1 };
 obj2.border = { height: 1, backgroundColor: nativeDefault.colors.BACKGROUND_BASE_LOWEST, marginBottom: 8 };
@@ -93,7 +93,7 @@ export default function UserSettingsStartupTimings() {
             closure_128_1 = undefined;
             dependencyMap = 1;
             c3 = 1;
-            const obj5 = { value: tmp5(5227).getAppFirstVisibleTimestamp(), done: false };
+            const obj5 = { value: tmp5(9719).getAppFirstVisibleTimestamp(), done: false };
             return obj5;
           }
         } else if (arg0 === 1) {
@@ -105,9 +105,9 @@ export default function UserSettingsStartupTimings() {
           return obj6;
         } else {
           closure_128_0 = value;
-          closure_128_1 = tmp5(10699)(closure_128_0);
+          closure_128_1 = tmp5(10766)(closure_128_0);
           const obj7 = { message: closure_128_1 };
-          tmp2(8692).showShareActionSheet(obj7, "Startup Timing");
+          tmp2(8898).showShareActionSheet(obj7, "Startup Timing");
           c3 = 3;
           return { value: "JSON", done: "JSON" };
         }
@@ -120,7 +120,7 @@ export default function UserSettingsStartupTimings() {
   let obj4 = { style: tmp.wrap, children: null };
   let obj5 = { contentContainerStyle: null, ListHeaderComponent: null, data: null, renderItem: null };
   let obj3 = require("TTIAnalyticsUtils");
-  obj5.contentContainerStyle = { paddingBottom: checked(1630)().bottom + tmp2(575).space.PX_16 };
+  obj5.contentContainerStyle = { paddingBottom: checked(1631)().bottom + tmp2(575).space.PX_16 };
   obj5.ListHeaderComponent = function ListHeaderComponent() {
     const obj = { spacing: 16, style: { padding: 16 }, children: null };
     const obj2 = {
@@ -273,6 +273,6 @@ export default function UserSettingsStartupTimings() {
   obj5.renderItem = function renderItem(children) {
     return closure_8(lastTrackedAppUiViewed2Properties, { children: children.item });
   };
-  obj4.children = closure_8(tmp10(7483).FlashList, obj5);
+  obj4.children = closure_8(tmp10(7526).FlashList, obj5);
   return closure_8(checked, obj4);
 };

@@ -1,6 +1,6 @@
-// === Module 9375: ReverseTrialUtils ===
+// === Module 8515: ReverseTrialUtils ===
 
-// Module 9375 (ReverseTrialUtils)
+// Module 8515 (ReverseTrialUtils)
 import initialize from "initialize" /* 504 */;
 import UserStore from "UserStore" /* 1388 */;
 

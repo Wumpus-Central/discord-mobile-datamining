@@ -1,49 +1,39 @@
-// === Module 8849: RowGeneratorUtils ===
+// === Module 8560: RowGeneratorUtils ===
 
-// Module 8849 (RowGeneratorUtils)
+// Module 8560 (RowGeneratorUtils)
 import nativeDefault from "native" /* 575 */;
-import utils_ImageUtilsDefault from "utils/ImageUtils" /* 1495 */;
-import ColorUtils from "ColorUtils" /* 5041 */;
-import MessageRecordUtils from "MessageRecordUtils" /* 6394 */;
-import GuildOfficialMessageUtils from "GuildOfficialMessageUtils" /* 7627 */;
-import AccessibilityStore from "AccessibilityStore" /* 5045 */;
-import ChannelStore from "ChannelStore" /* 4893 */;
-import GuildStore from "GuildStore" /* 4915 */;
-import NativeMediaManagerModule from "NativeMediaManagerModule" /* 1444 */;
+import utils_ImageUtilsDefault from "utils/ImageUtils" /* 1496 */;
+import ColorUtils from "ColorUtils" /* 5148 */;
+import MessageRecordUtils from "MessageRecordUtils" /* 6076 */;
+import GuildOfficialMessageUtils from "GuildOfficialMessageUtils" /* 7673 */;
+import AccessibilityStore from "AccessibilityStore" /* 5152 */;
+import ChannelStore from "ChannelStore" /* 5000 */;
+import GuildStore from "GuildStore" /* 5022 */;
 
 require = fn;
-const MessageConstants = fn(5049);
+const MessageConstants = fn(5156);
 ({ DEFAULT_GUILD_OFFICIAL_COLOR: closure_6, GUILD_OFFICIAL_HIGHLIGHT_ALPHA_COLOR: metroImportDefault } = MessageConstants);
-const SwipeActionsType = fn(8226).SwipeActionsType;
+const SwipeActionsType = fn(8305).SwipeActionsType;
 const Constants = fn(1071);
 ({ MessageFlags: closure_9, MessageTypes: closure_10 } = Constants);
-let createStyles = fn(5044);
+let createStyles = fn(5151);
 const result = createStyles.experimental_createToken(() => ColorUtils.hexWithOpacity(nativeDefault.unsafe_rawColors.BRAND_500, 0.1));
-createStyles = fn(5044);
+createStyles = fn(5151);
 const nativeStyleProperties = createStyles.createNativeStyleProperties({ ephemeralBackgroundColor: nativeDefault.colors.INTERACTIVE_BACKGROUND_ACTIVE, ephemeralGutterColor: nativeDefault.colors.BACKGROUND_BRAND, giftIntentEphemeralBackgroundColor: result, mentionedBackgroundColor: nativeDefault.colors.MESSAGE_MENTIONED_BACKGROUND_DEFAULT, mentionedGutterColor: nativeDefault.unsafe_rawColors.YELLOW_300, automodBlockedBackgroundColor: nativeDefault.colors.MESSAGE_AUTOMOD_BACKGROUND_DEFAULT, automodBlockedGutterColor: nativeDefault.unsafe_rawColors.RED_345, editingColor: nativeDefault.colors.MESSAGE_HIGHLIGHT_BACKGROUND_DEFAULT });
-const set = new Set(NativeMediaManagerModule.getConstants().supportedExtensions);
 const size = fn(2);
 const result1 = size.fileFinishedImporting("modules/messages/native/renderer/RowGeneratorUtils.tsx");
 
 export default {
-  getImageSrc(proxy_url, width, height, arg3) {
-    const endsWithResult = proxy_url.endsWith(".webp");
-    let hasItem = !endsWithResult;
-    if (!endsWithResult) {
-      hasItem = !proxy_url.endsWith(".avif");
+  getImageSrc(animatedMediaUrl, width, height, animated) {
+    let flag = arg4;
+    if (arg4 === undefined) {
+      flag = false;
     }
-    if (!hasItem) {
-      hasItem = set.has("webp");
+    let str = null;
+    if (animated) {
+      str = "png";
     }
-    let flag = arg3;
-    if (!hasItem) {
-      flag = true;
-    }
-    let str3 = null;
-    if (flag) {
-      str3 = "png";
-    }
-    return utils_ImageUtilsDefault.getMobileOptimizedSrc(proxy_url, width, height, str3);
+    return utils_ImageUtilsDefault.getMobileOptimizedSrc(animatedMediaUrl, width, height, str, { animated: !animated, srcIsAnimated: flag });
   },
   createBackgroundHighlight(message) {
     message = message.message;

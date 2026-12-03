@@ -1,16 +1,16 @@
-// === Module 12346: GameOrganizationCharacterList ===
+// === Module 12084: GameOrganizationCharacterList ===
 
-// Module 12346 (GameOrganizationCharacterList)
+// Module 12084 (GameOrganizationCharacterList)
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1112 */;
-import _modDef2652 from "module_2652" /* 2652 */;
-import useA11yRolesNative from "useA11yRolesNative" /* 5106 */;
-import useToken from "useToken" /* 5608 */;
-import Text_Text from "Text/Text" /* 5635 */;
-import Stack_Stack from "Stack/Stack" /* 6116 */;
-import Card from "Card" /* 6146 */;
-import CircleErrorIcon from "CircleErrorIcon" /* 7279 */;
-import GameOrganizationIconDefault from "GameOrganizationIcon" /* 12136 */;
+import _modDef2706 from "module_2706" /* 2706 */;
+import useA11yRolesNative from "useA11yRolesNative" /* 5213 */;
+import useToken from "useToken" /* 5661 */;
+import Stack_Stack from "Stack/Stack" /* 5669 */;
+import Text_Text from "Text/Text" /* 5670 */;
+import Card from "Card" /* 6758 */;
+import CircleErrorIcon from "CircleErrorIcon" /* 6873 */;
+import GameOrganizationIconDefault from "GameOrganizationIcon" /* 11930 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
@@ -34,7 +34,7 @@ get_ActivityIndicator = fn(17);
 ({ StyleSheet, View: closure_4 } = get_ActivityIndicator);
 const jsxProd = fn(21);
 ({ jsx: hasOwnProperty, jsxs: closure_6 } = jsxProd);
-const createStyles = fn(5044);
+const createStyles = fn(5151);
 let obj = { card: { padding: 0, borderTopStartRadius: nativeDefault.radii.lg, borderTopEndRadius: nativeDefault.radii.lg, borderBottomStartRadius: nativeDefault.radii.lg, borderBottomEndRadius: nativeDefault.radii.lg, overflow: "hidden" }, cardContent: null, selectedCardContent: null, selectedCardTint: null, cardBorder: null, selectedCard: null, labels: null, cards: null, title: null };
 let obj3 = { padding: 0, borderTopStartRadius: nativeDefault.radii.lg, borderTopEndRadius: nativeDefault.radii.lg, borderBottomStartRadius: nativeDefault.radii.lg, borderBottomEndRadius: nativeDefault.radii.lg, overflow: "hidden" };
 obj.cardContent = { paddingVertical: nativeDefault.space.PX_12, paddingHorizontal: nativeDefault.space.PX_12, borderRadius: nativeDefault.radii.lg };
@@ -77,7 +77,7 @@ let closure_9 = noop.memo(function CharacterCard(character) {
         displayNoun = "other";
       }
       const obj3 = { displayNoun };
-      formatToPlainStringResult = intl.formatToPlainString(_modDef2652.VNY3C1, obj3);
+      formatToPlainStringResult = intl.formatToPlainString(_modDef2706.VNY3C1, obj3);
     }
   }
   const obj4 = {
@@ -163,8 +163,8 @@ export default function GameOrganizationCharacterList(characters) {
   if (displayNoun == null) {
     str = "other";
   }
-  obj2.title = intl.formatToPlainString(_modDef2652["Xm+emB"], { displayNoun: str });
-  const items1 = [closure_5(characters(6141).TableRowGroupTitle, obj2), closure_5(closure_4, { accessibilityRole: "radiogroup", style: tmp.cards, children: memo.map((character) => hasOwnProperty(closure_9, { character, selected: character.id === importDefault, onSelect, displayNoun }, character.id)) }), ];
+  obj2.title = intl.formatToPlainString(_modDef2706["Xm+emB"], { displayNoun: str });
+  const items1 = [closure_5(characters(6847).TableRowGroupTitle, obj2), closure_5(closure_4, { accessibilityRole: "radiogroup", style: tmp.cards, children: memo.map((character) => hasOwnProperty(closure_9, { character, selected: character.id === importDefault, onSelect, displayNoun }, character.id)) }), ];
   if (someResult) {
     const intl2 = tmp4(1112).intl;
     if (displayNoun == null) {
@@ -172,10 +172,10 @@ export default function GameOrganizationCharacterList(characters) {
     }
     const obj4 = { variant: "body-md/normal", color: "text-muted", children: null };
     const obj5 = { displayNoun };
-    obj4.children = intl2.formatToPlainString(_modDef2652.ybJIQJ, obj5);
-    someResult = closure_5(tmp4(5635).Text, obj4);
+    obj4.children = intl2.formatToPlainString(_modDef2706.ybJIQJ, obj5);
+    someResult = closure_5(tmp4(5670).Text, obj4);
   }
   items1[2] = someResult;
   obj.children = items1;
-  return closure_6(characters(6116).Stack, obj);
+  return closure_6(characters(5669).Stack, obj);
 };

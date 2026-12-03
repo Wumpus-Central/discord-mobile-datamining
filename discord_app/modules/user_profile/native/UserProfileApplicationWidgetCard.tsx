@@ -1,17 +1,20 @@
-// === Module 14616: UserProfileApplicationWidgetCard ===
+// === Module 14707: UserProfileApplicationWidgetCard ===
 
-// Module 14616 (UserProfileApplicationWidgetCard)
+// Module 14707 (UserProfileApplicationWidgetCard)
 import nativeDefault from "native" /* 575 */;
-import resolvedValuesFromUserApplicationIdentityProfile from "resolvedValuesFromUserApplicationIdentityProfile" /* 14619 */;
+import ApplicationWidgetLayoutName from "ApplicationWidgetLayoutName" /* 14708 */;
+import UserProfileApplicationWidgetTopHeroLayoutDefault from "UserProfileApplicationWidgetTopHeroLayout" /* 14709 */;
+import resolvedValuesFromUserApplicationIdentityProfile from "resolvedValuesFromUserApplicationIdentityProfile" /* 14710 */;
+import UserProfileApplicationWidgetTopContainedLayoutDefault from "UserProfileApplicationWidgetTopContainedLayout" /* 14758 */;
 import noop from "module_19" /* 19 */;
-import LocaleStore from "LocaleStore" /* 2190 */;
+import LocaleStore from "LocaleStore" /* 2191 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
 
 require = fn;
 const View = fn(17).View;
 const jsxProd = fn(21);
 ({ jsx: metroImportDefault, jsxs: closure_8 } = jsxProd);
-const createStyles = fn(5044);
+const createStyles = fn(5151);
 let closure_9 = createStyles.createStyles((arg0) => {
   const obj = { editingHeader: { flexDirection: "row", alignItems: "center", justifyContent: "space-between", gap: nativeDefault.space.PX_8, zIndex: 1 }, refresh: null, divider: null, ownerState: null, authorization: null, authorizationCopy: null, authorizationButton: null, stillSyncing: null, syncingCopy: null };
   const obj2 = { flexDirection: "row", alignItems: "center", justifyContent: "space-between", gap: nativeDefault.space.PX_8, zIndex: 1 };
@@ -154,53 +157,55 @@ export default function UserProfileApplicationWidgetCard(userId) {
     obj6.children = items3;
     tmp27 = closure_8(c4, obj6);
   }
+  let layout1;
   if (tmp17 != null) {
-    const layout = tmp17.layout;
+    layout1 = tmp17.layout;
   }
+  ({ layoutName, header, topConfig, resolveFieldValue, numberFormat, compact, disableInteraction } = { layoutName: layout1, header: tmp27, topConfig: tmp17, resolveFieldValue: result, numberFormat: memo });
   let tmp19Result3 = null;
-  if (null != tmp17) {
-    if (tmp(tmp2[7]).ApplicationWidgetLayoutName.WIDGET_TOP_HERO === layout) {
-      const obj8 = { header: tmp27, topConfig: tmp17, resolveFieldValue: result, numberFormat: memo };
+  if (null != topConfig) {
+    if (tmp(tmp2[7]).ApplicationWidgetLayoutName.WIDGET_TOP_HERO === layoutName) {
+      const obj8 = { header, topConfig, resolveFieldValue, numberFormat, compact, disableInteraction };
       tmp19Result3 = tmp19(tmp8(tmp2[8]), obj8);
     } else {
       tmp19Result3 = null;
-      if (tmp(tmp2[7]).ApplicationWidgetLayoutName.WIDGET_TOP_CONTAINED === layout) {
-        const obj9 = { header: tmp27, topConfig: tmp17, resolveFieldValue: result, numberFormat: memo };
+      if (tmp(tmp2[7]).ApplicationWidgetLayoutName.WIDGET_TOP_CONTAINED === layoutName) {
+        const obj9 = { header, topConfig, resolveFieldValue, numberFormat, compact, disableInteraction };
         tmp19Result3 = tmp19(tmp8(tmp2[9]), obj9);
       }
     }
   }
   if (tmp18 != null) {
-    const layout2 = tmp18.layout;
+    const layout = tmp18.layout;
   }
   let tmp19Result4 = null;
   if (null != tmp18) {
-    if (tmp(tmp2[7]).ApplicationWidgetLayoutName.WIDGET_BOTTOM_STATS === layout2) {
+    if (tmp(tmp2[7]).ApplicationWidgetLayoutName.WIDGET_BOTTOM_STATS === layout) {
       const obj10 = { bottomConfig: tmp18, resolveFieldValue: result, numberFormat: memo };
       tmp19Result4 = tmp19(tmp8(tmp2[10]), obj10);
-    } else if (tmp(tmp2[7]).ApplicationWidgetLayoutName.WIDGET_BOTTOM_PROGRESS === layout2) {
+    } else if (tmp(tmp2[7]).ApplicationWidgetLayoutName.WIDGET_BOTTOM_PROGRESS === layout) {
       const obj11 = { bottomConfig: tmp18, resolveFieldValue: result };
       tmp19Result4 = tmp19(tmp8(tmp2[11]), obj11);
     } else {
       tmp19Result4 = null;
-      if (tmp(tmp2[7]).ApplicationWidgetLayoutName.WIDGET_BOTTOM_COLLECTION === layout2) {
+      if (tmp(tmp2[7]).ApplicationWidgetLayoutName.WIDGET_BOTTOM_COLLECTION === layout) {
         const obj12 = { bottomConfig: tmp18, resolveFieldValue: result };
         tmp19Result4 = tmp19(tmp8(tmp2[12]), obj12);
       }
     }
   }
-  let tmp33Result6 = null;
+  let tmp34Result6 = null;
   if (null != tmp19Result3) {
-    tmp33Result6 = null;
+    tmp34Result6 = null;
     if (null != tmp19Result4) {
       const obj13 = { style: userId.cardStyle, children: null };
       const items4 = [tmp19Result3, , , , , ];
       const obj14 = { style: tmp3.divider };
       items4[1] = tmp19(c4, obj14);
       items4[2] = tmp19Result4;
-      let tmp36 = null;
+      let tmp37 = null;
       if (stateFromStores1) {
-        tmp36 = null;
+        tmp37 = null;
         if (null == rendererProps) {
           if (isEditing) {
             const obj15 = { style: tmp3.authorization, children: null };
@@ -214,7 +219,7 @@ export default function UserProfileApplicationWidgetCard(userId) {
             const obj18 = { variant: "body-xs/normal", color: "text-subtle", children: intl3.string(tmp24 ? t2.qgxnKe : t2["OW/2al"]) };
             items5[1] = tmp19(tmp(tmp2[33]).Text, obj18);
             obj16.children = items5;
-            const items6 = [closure_8(tmp35, obj16), ];
+            const items6 = [closure_8(tmp36, obj16), ];
             let obj19 = { style: tmp3.authorizationButton, children: null };
             const intl4 = tmp(tmp2[34]).intl;
             let t3 = tmp(tmp2[34]).t;
@@ -234,14 +239,14 @@ export default function UserProfileApplicationWidgetCard(userId) {
             };
             t3 = tmp19(tmp(tmp2[35]).Button, obj20);
             obj19.children = t3;
-            obj19 = tmp19(tmp35, obj19);
+            obj19 = tmp19(tmp36, obj19);
             items6[1] = obj19;
             obj15.children = items6;
-            closure_8(tmp35, obj15);
+            closure_8(tmp36, obj15);
           }
-          let tmp33Result4 = null;
+          let tmp34Result4 = null;
           if (!isLoading) {
-            tmp33Result4 = null;
+            tmp34Result4 = null;
             if (!hasIdentity) {
               const obj21 = { style: null, children: null };
               const items7 = [, ];
@@ -254,15 +259,15 @@ export default function UserProfileApplicationWidgetCard(userId) {
               obj23.children = intl.string(tmp(tmp2[34]).t.z5K4Uv);
               items8[1] = tmp19(tmp(tmp2[33]).Text, obj23);
               obj21.children = items8;
-              tmp33Result4 = closure_8(tmp35, obj21);
+              tmp34Result4 = closure_8(tmp36, obj21);
             }
           }
         }
       }
-      items4[3] = tmp36;
-      let tmp33Result5 = null;
+      items4[3] = tmp37;
+      let tmp34Result5 = null;
       if (true === tmp15) {
-        tmp33Result5 = null;
+        tmp34Result5 = null;
         if (null == rendererProps) {
           const obj24 = { accessibilityRole: "button", accessibilityLabel: null, hitSlop: 8, disabled: null, onPress: null, style: null, children: null };
           const intl5 = tmp(tmp2[34]).intl;
@@ -277,15 +282,29 @@ export default function UserProfileApplicationWidgetCard(userId) {
           obj26.children = intl6.string(tmp(tmp2[34]).t.wzzjk9);
           items9[1] = tmp19(tmp(tmp2[33]).Text, obj26);
           obj24.children = items9;
-          tmp33Result5 = closure_8(tmp(tmp2[37]).PressableOpacity, obj24);
+          tmp34Result5 = closure_8(tmp(tmp2[37]).PressableOpacity, obj24);
         }
       }
-      items4[4] = tmp33Result5;
+      items4[4] = tmp34Result5;
       items4[5] = userId.footer;
       obj13.children = items4;
-      tmp33Result6 = closure_8(tmp8(tmp2[32]), obj13);
+      tmp34Result6 = closure_8(tmp8(tmp2[32]), obj13);
       const tmp8Result2 = tmp8(tmp2[32]);
     }
   }
-  return tmp33Result6;
+  return tmp34Result6;
 };
+export function renderTopLayout(arg0) {
+  ({ layoutName, header, topConfig, resolveFieldValue, numberFormat, compact, disableInteraction } = arg0);
+  if (null == topConfig) {
+    return null;
+  } else if (ApplicationWidgetLayoutName.ApplicationWidgetLayoutName.WIDGET_TOP_HERO === layoutName) {
+    const obj2 = { header, topConfig, resolveFieldValue, numberFormat, compact, disableInteraction };
+    return metroImportDefault(UserProfileApplicationWidgetTopHeroLayoutDefault, obj2);
+  } else if (ApplicationWidgetLayoutName.ApplicationWidgetLayoutName.WIDGET_TOP_CONTAINED === layoutName) {
+    const obj = { header, topConfig, resolveFieldValue, numberFormat, compact, disableInteraction };
+    return metroImportDefault(UserProfileApplicationWidgetTopContainedLayoutDefault, obj);
+  } else {
+    return null;
+  }
+}

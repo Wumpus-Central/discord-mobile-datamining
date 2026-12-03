@@ -1,9 +1,9 @@
-// === Module 10483: VisualEffectViewThemed ===
+// === Module 10547: VisualEffectViewThemed ===
 
-// Module 10483 (VisualEffectViewThemed)
-import shared from "shared" /* 5051 */;
-import useThemeDefault from "useTheme" /* 5253 */;
-import VisualEffectViewDefault from "VisualEffectView" /* 5612 */;
+// Module 10547 (VisualEffectViewThemed)
+import shared from "shared" /* 5158 */;
+import VisualEffectViewDefault from "VisualEffectView" /* 5656 */;
+import useThemeDefault from "useTheme" /* 5956 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;

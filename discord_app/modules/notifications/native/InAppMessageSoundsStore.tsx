@@ -1,8 +1,8 @@
-// === Module 10635: InAppMessageSoundsStore ===
+// === Module 10695: InAppMessageSoundsStore ===
 
-// Module 10635 (InAppMessageSoundsStore)
+// Module 10695 (InAppMessageSoundsStore)
 import Storage2 from "Storage" /* 510 */;
-import _mod4959 from "module_4959" /* 4959 */;
+import _mod5066 from "module_5066" /* 5066 */;
 import identity from "module_1259" /* 1259 */;
 import size from "module_2" /* 2 */;
 
@@ -26,5 +26,5 @@ export function setInAppMessageSoundsEnabled(isEnabled) {
   closure_3.setState({ isEnabled });
 }
 export function useInAppMessageSoundsEnabled() {
-  return closure_3((isEnabled) => isEnabled.isEnabled, _mod4959.shallow);
+  return closure_3((isEnabled) => isEnabled.isEnabled, _mod5066.shallow);
 }

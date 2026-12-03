@@ -1,10 +1,10 @@
-// === Module 18127: TypingSubtitle ===
+// === Module 18294: TypingSubtitle ===
 
-// Module 18127 (TypingSubtitle)
-import Text_Text from "Text/Text" /* 5635 */;
-import utils_ChannelUtils from "utils/ChannelUtils" /* 7097 */;
-import TextIcon from "TextIcon" /* 7147 */;
-import useSubtitleStyles from "useSubtitleStyles" /* 18126 */;
+// Module 18294 (TypingSubtitle)
+import Text_Text from "Text/Text" /* 5670 */;
+import utils_ChannelUtils from "utils/ChannelUtils" /* 6655 */;
+import TextIcon from "TextIcon" /* 6705 */;
+import useSubtitleStyles from "useSubtitleStyles" /* 18293 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;

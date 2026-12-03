@@ -1,12 +1,12 @@
-// === Module 14420: getTagProperties ===
+// === Module 8447: getTagProperties ===
 
-// Module 14420 (getTagProperties)
+// Module 8447 (getTagProperties)
 import _mod17 from "module_17" /* 17 */;
 import util from "util" /* 1112 */;
-import MessageConstants from "MessageConstants" /* 5049 */;
-import isCrosspostDefault from "isCrosspost" /* 12200 */;
-import PublicGuildsUtils from "PublicGuildsUtils" /* 12201 */;
-import _modDef14421 from "module_14421" /* 14421 */;
+import MessageConstants from "MessageConstants" /* 5156 */;
+import PublicGuildsUtils from "PublicGuildsUtils" /* 8448 */;
+import isCrosspostDefault from "isCrosspost" /* 8450 */;
+import _modDef8452 from "module_8452" /* 8452 */;
 import size from "module_2" /* 2 */;
 
 const Image = _mod17.Image;
@@ -35,7 +35,7 @@ export default function getTagProperties(arg0) {
           const intl = util.intl;
           let uri;
           if (isVerifiedBotResult) {
-            uri = Image.resolveAssetSource(_modDef14421).uri;
+            uri = Image.resolveAssetSource(_modDef8452).uri;
           }
           flag = isVerifiedBotResult;
           stringResult = intl.string(util.t["9RNkeF"]);
@@ -62,7 +62,7 @@ export default function getTagProperties(arg0) {
         const intl6 = util.intl;
         stringResult2 = intl6.string(util.t.fyE8sH);
       }
-      const obj2 = { tagText: stringResult, tagAccessibilityLabel: null, tagVerified: flag, tagTextColor: "Boolean", tagBackgroundColor: "code", tagType: SYSTEM_DM_TAG_SYSTEM_TYPE, tagIconUrl: tmp5, opTagText: stringResult2, opTagTextColor: false, opTagBackgroundColor: false };
+      const obj2 = { tagText: stringResult, tagAccessibilityLabel: null, tagVerified: flag, tagTextColor: "Boolean", tagBackgroundColor: "backgroundColor", tagType: SYSTEM_DM_TAG_SYSTEM_TYPE, tagIconUrl: tmp5, opTagText: stringResult2, opTagTextColor: "t", opTagBackgroundColor: "jestAnimatedStyle" };
       ({ opTagTextColor: obj3.opTagTextColor, opTagBackgroundColor: obj3.opTagBackgroundColor } = colors);
       return obj2;
     } else {

@@ -1,6 +1,6 @@
-// === Module 7315: WebAuthnTypes ===
+// === Module 7230: WebAuthnTypes ===
 
-// Module 7315 (WebAuthnTypes)
+// Module 7230 (WebAuthnTypes)
 import size from "module_2" /* 2 */;
 
 const prototype = function IgnorableWebAuthnError() {

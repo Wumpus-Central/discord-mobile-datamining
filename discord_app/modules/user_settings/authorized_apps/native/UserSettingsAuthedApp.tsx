@@ -1,28 +1,28 @@
-// === Module 16466: UserSettingsAuthedApp ===
+// === Module 16632: UserSettingsAuthedApp ===
 
-// Module 16466 (UserSettingsAuthedApp)
+// Module 16632 (UserSettingsAuthedApp)
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1112 */;
-import Link from "Link" /* 1503 */;
-import RootNavigationRef from "RootNavigationRef" /* 5221 */;
-import Text_Text from "Text/Text" /* 5635 */;
-import CircleInformationIcon from "CircleInformationIcon" /* 5748 */;
-import useAlertStore from "useAlertStore" /* 6049 */;
-import UserSettingsModalActionCreatorsDefault from "UserSettingsModalActionCreators" /* 7348 */;
-import UserSettingsUtils from "UserSettingsUtils" /* 7352 */;
-import NotificationSettingsUtils from "NotificationSettingsUtils" /* 7472 */;
-import NotificationSettingsModalActionCreatorsDefault from "NotificationSettingsModalActionCreators" /* 7477 */;
-import AuthorizedAppsActionCreatorsDefault from "AuthorizedAppsActionCreators" /* 7518 */;
-import MaskedLinkUtils from "MaskedLinkUtils" /* 7813 */;
-import leaveEmbeddedActivity from "leaveEmbeddedActivity" /* 10002 */;
-import UserSettingsAuthedAppDeleteWarningModalDefault from "UserSettingsAuthedAppDeleteWarningModal" /* 13601 */;
+import Link from "Link" /* 1504 */;
+import RootNavigationRef from "RootNavigationRef" /* 5328 */;
+import useAlertStore from "useAlertStore" /* 5592 */;
+import Text_Text from "Text/Text" /* 5670 */;
+import CircleInformationIcon from "CircleInformationIcon" /* 5881 */;
+import UserSettingsModalActionCreatorsDefault from "UserSettingsModalActionCreators" /* 7260 */;
+import UserSettingsUtils from "UserSettingsUtils" /* 7264 */;
+import NotificationSettingsUtils from "NotificationSettingsUtils" /* 7515 */;
+import NotificationSettingsModalActionCreatorsDefault from "NotificationSettingsModalActionCreators" /* 7520 */;
+import AuthorizedAppsActionCreatorsDefault from "AuthorizedAppsActionCreators" /* 7574 */;
+import MaskedLinkUtils from "MaskedLinkUtils" /* 7876 */;
+import leaveEmbeddedActivity from "leaveEmbeddedActivity" /* 9805 */;
+import UserSettingsAuthedAppDeleteWarningModalDefault from "UserSettingsAuthedAppDeleteWarningModal" /* 13354 */;
 import noop from "module_19" /* 19 */;
-import EmbeddedActivitiesStore from "EmbeddedActivitiesStore" /* 4892 */;
-import AuthorizedAppsStore from "AuthorizedAppsStore" /* 6390 */;
-import ChannelStore from "ChannelStore" /* 4893 */;
-import RelationshipStore from "RelationshipStore" /* 4986 */;
-import UserGuildSettingsStore from "UserGuildSettingsStore" /* 6168 */;
-import LocaleStore from "LocaleStore" /* 2190 */;
+import EmbeddedActivitiesStore from "EmbeddedActivitiesStore" /* 4999 */;
+import AuthorizedAppsStore from "AuthorizedAppsStore" /* 7508 */;
+import ChannelStore from "ChannelStore" /* 5000 */;
+import RelationshipStore from "RelationshipStore" /* 5093 */;
+import UserGuildSettingsStore from "UserGuildSettingsStore" /* 6006 */;
+import LocaleStore from "LocaleStore" /* 2191 */;
 
 require = fn;
 function WarningLabel(children) {
@@ -34,7 +34,7 @@ function WarningLabel(children) {
 }
 function AuthorizedAppTwoWay(application) {
   let navigation;
-  navigation = navigation(1502).useNavigation();
+  navigation = navigation(1503).useNavigation();
   items = [navigation];
   const obj2 = { text: null };
   const callback = noop.useCallback(() => {
@@ -55,11 +55,11 @@ get_ActivityIndicator = fn(17);
 ({ ScrollView: closure_4, View: hasOwnProperty } = get_ActivityIndicator);
 const Constants = fn(1071);
 ({ UserSettingsSections: closure_12, AnalyticsSections: map1, AnalyticsPages: closure_14 } = Constants);
-let closure_15 = fn(11411).ChannelDetailsNavigatorScreens;
-let closure_16 = fn(11853).BLOCK_CONFIRMATION_ACTION_SHEET_KEY;
+let closure_15 = fn(10456).ChannelDetailsNavigatorScreens;
+let closure_16 = fn(11495).BLOCK_CONFIRMATION_ACTION_SHEET_KEY;
 const jsxProd = fn(21);
 ({ jsx: closure_17, jsxs: closure_18 } = jsxProd);
-const createStyles = fn(5044);
+const createStyles = fn(5151);
 let obj2 = { container: { paddingHorizontal: 16, paddingVertical: 24 }, section: { marginBottom: 24 }, header: { flexDirection: "column", alignItems: "center", justifyContent: "center", gap: 12 }, appAboutDescription: { width: "100%" }, warningContainer: { marginTop: nativeDefault.space.PX_12, display: "flex", flexDirection: "row" }, warningIcon: null };
 let size = { width: 16, height: 16, marginRight: 8, color: nativeDefault.colors.TEXT_MUTED };
 obj2.warningIcon = size;

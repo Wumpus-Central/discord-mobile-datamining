@@ -1,13 +1,13 @@
-// === Module 6771: useMessageAuthor ===
+// === Module 6451: useMessageAuthor ===
 
-// Module 6771 (useMessageAuthor)
+// Module 6451 (useMessageAuthor)
 import _modDef38 from "module_38" /* 38 */;
-import UserUtilsDefault from "UserUtils" /* 5100 */;
-import ChannelStore from "ChannelStore" /* 4893 */;
-import GuildMemberStore from "GuildMemberStore" /* 4956 */;
-import GuildRoleStore from "GuildRoleStore" /* 4950 */;
-import GuildStore from "GuildStore" /* 4915 */;
-import RelationshipStore from "RelationshipStore" /* 4986 */;
+import UserUtilsDefault from "UserUtils" /* 5207 */;
+import ChannelStore from "ChannelStore" /* 5000 */;
+import GuildMemberStore from "GuildMemberStore" /* 5063 */;
+import GuildRoleStore from "GuildRoleStore" /* 5057 */;
+import GuildStore from "GuildStore" /* 5022 */;
+import RelationshipStore from "RelationshipStore" /* 5093 */;
 import UserStore from "UserStore" /* 1388 */;
 
 const require = fn;

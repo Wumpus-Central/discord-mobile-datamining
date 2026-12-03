@@ -1,11 +1,11 @@
-// === Module 13231: useShowConvoStarterInDM ===
+// === Module 12985: useShowConvoStarterInDM ===
 
-// Module 13231 (useShowConvoStarterInDM)
+// Module 12985 (useShowConvoStarterInDM)
 import _mod19 from "module_19" /* 19 */;
-import ChannelConstants from "ChannelConstants" /* 4900 */;
-import MessageRequestStore from "MessageRequestStore" /* 6947 */;
-import MessageStore from "MessageStore" /* 6392 */;
-import RelationshipStore from "RelationshipStore" /* 4986 */;
+import ChannelConstants from "ChannelConstants" /* 5007 */;
+import MessageRequestStore from "MessageRequestStore" /* 5342 */;
+import MessageStore from "MessageStore" /* 6074 */;
+import RelationshipStore from "RelationshipStore" /* 5093 */;
 import UserStore from "UserStore" /* 1388 */;
 import Constants from "Constants" /* 1071 */;
 import size from "module_2" /* 2 */;

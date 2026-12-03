@@ -1,12 +1,12 @@
-// === Module 10587: AudienceTile ===
+// === Module 14255: AudienceTile ===
 
-// Module 10587 (AudienceTile)
+// Module 14255 (AudienceTile)
 import nativeDefault from "native" /* 575 */;
 import native from "native" /* 1187 */;
-import useAudienceRequestToSpeakState from "useAudienceRequestToSpeakState" /* 6804 */;
-import StageChannelModalActionCreators from "StageChannelModalActionCreators" /* 7835 */;
+import useAudienceRequestToSpeakState from "useAudienceRequestToSpeakState" /* 5759 */;
+import StageChannelModalActionCreators from "StageChannelModalActionCreators" /* 7899 */;
 import noop from "module_19" /* 19 */;
-import GuildMemberStore from "GuildMemberStore" /* 4956 */;
+import GuildMemberStore from "GuildMemberStore" /* 5063 */;
 
 require = fn;
 function RaisedHandIcon(rtsState) {
@@ -24,14 +24,14 @@ function RaisedHandIcon(rtsState) {
   if (activeBackground) {
     activeBackground = tmp.activeBackground;
   }
-  const obj = { style: items, children: hasOwnProperty(native.Icon, { style: tmp.raisedHand, source: tmp5(10341), color: PRIMARY_800 }) };
+  const obj = { style: items, children: hasOwnProperty(native.Icon, { style: tmp.raisedHand, source: tmp5(14125), color: PRIMARY_800 }) };
   items[1] = activeBackground;
   return hasOwnProperty(View, obj);
 }
 const View = fn(17).View;
 const jsxProd = fn(21);
 ({ jsx: hasOwnProperty, jsxs: closure_6 } = jsxProd);
-const createStyles = fn(5044);
+const createStyles = fn(5151);
 let obj = { touchableContainer: { overflow: "visible" }, container: { alignItems: "center" }, avatarContainer: { position: "relative", padding: 8, paddingTop: 0, paddingBottom: 4 }, raisedHandContainer: null, activeBackground: null, raisedHand: null, nameplateContainer: null, usernameText: null, faded: null };
 let size = { position: "absolute", top: -8, right: 0, height: 24, width: 24, alignItems: "center", justifyContent: "center", borderRadius: 12, borderWidth: 2, borderColor: nativeDefault.unsafe_rawColors.PRIMARY_800, backgroundColor: nativeDefault.colors.WHITE };
 obj.raisedHandContainer = size;

@@ -1,10 +1,10 @@
-// === Module 19479: useSelfHasVideo ===
+// === Module 19655: useSelfHasVideo ===
 
-// Module 19479 (useSelfHasVideo)
-import participantHasVideo from "participantHasVideo" /* 10158 */;
-import ChannelRTCStore from "ChannelRTCStore" /* 6934 */;
+// Module 19655 (useSelfHasVideo)
+import participantHasVideo from "participantHasVideo" /* 11429 */;
+import ChannelRTCStore from "ChannelRTCStore" /* 5345 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
-import MediaEngineStore from "MediaEngineStore" /* 2133 */;
+import MediaEngineStore from "MediaEngineStore" /* 2134 */;
 
 const require = globalThis.__r;
 

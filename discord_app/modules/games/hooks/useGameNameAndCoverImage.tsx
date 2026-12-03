@@ -1,8 +1,8 @@
-// === Module 14592: useGameNameAndCoverImage ===
+// === Module 14683: useGameNameAndCoverImage ===
 
-// Module 14592 (useGameNameAndCoverImage)
+// Module 14683 (useGameNameAndCoverImage)
 import util from "util" /* 1112 */;
-import useGame from "useGame" /* 8720 */;
+import useGame from "useGame" /* 9263 */;
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/games/hooks/useGameNameAndCoverImage.tsx");

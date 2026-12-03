@@ -1,19 +1,19 @@
-// === Module 15616: RoleDot ===
+// === Module 15763: RoleDot ===
 
-// Module 15616 (RoleDot)
+// Module 15763 (RoleDot)
 import nativeDefault from "native" /* 575 */;
 import GlobalUtils from "GlobalUtils" /* 1256 */;
 import PlatformUtils from "PlatformUtils" /* 1380 */;
-import LinearGradientDefault from "LinearGradient" /* 5599 */;
-import useFontScale from "useFontScale" /* 5650 */;
-import useHasEnhancedRoleColorsDefault from "useHasEnhancedRoleColors" /* 7078 */;
+import useFontScale from "useFontScale" /* 5691 */;
+import LinearGradientDefault from "LinearGradient" /* 5697 */;
+import useHasEnhancedRoleColorsDefault from "useHasEnhancedRoleColors" /* 6635 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
 const View = fn(17).View;
 const jsxProd = fn(21);
 ({ jsx: closure_4, jsxs: hasOwnProperty } = jsxProd);
-const createStyles = fn(5044);
+const createStyles = fn(5151);
 let obj2 = { container: { flexShrink: 0 }, background: { position: "relative" }, backgroundColor: { backgroundColor: nativeDefault.colors.BACKGROUND_MOD_NORMAL, borderRadius: nativeDefault.radii.xs }, borderBase: null, borderColor: null, dot: null };
 let obj3 = { backgroundColor: nativeDefault.colors.BACKGROUND_MOD_NORMAL, borderRadius: nativeDefault.radii.xs };
 obj2.borderBase = { backgroundColor: nativeDefault.colors.TEXT_DEFAULT, borderRadius: nativeDefault.radii.md };

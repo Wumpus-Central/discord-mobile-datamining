@@ -1,14 +1,14 @@
-// === Module 16387: FamilyCenterActivityPage ===
+// === Module 16553: FamilyCenterActivityPage ===
 
-// Module 16387 (FamilyCenterActivityPage)
+// Module 16553 (FamilyCenterActivityPage)
 import nativeDefault from "native" /* 575 */;
-import common_SafeAreaView from "common/SafeAreaView" /* 7481 */;
-import useUserLinks from "useUserLinks" /* 8213 */;
-import FamilyCenterDataConfirmationDefault from "FamilyCenterDataConfirmation" /* 12602 */;
-import FamilyCenterParentalConsentNoticeDefault from "FamilyCenterParentalConsentNotice" /* 16388 */;
-import FamilyCenterActivityBannerDefault from "FamilyCenterActivityBanner" /* 16390 */;
-import FamilyCenterFeatureRowDefault from "FamilyCenterFeatureRow" /* 16400 */;
-import FamilyCenterActivityCardDefault from "FamilyCenterActivityCard" /* 16404 */;
+import common_SafeAreaView from "common/SafeAreaView" /* 7524 */;
+import useUserLinks from "useUserLinks" /* 8234 */;
+import FamilyCenterDataConfirmationDefault from "FamilyCenterDataConfirmation" /* 12342 */;
+import FamilyCenterParentalConsentNoticeDefault from "FamilyCenterParentalConsentNotice" /* 16554 */;
+import FamilyCenterActivityBannerDefault from "FamilyCenterActivityBanner" /* 16556 */;
+import FamilyCenterFeatureRowDefault from "FamilyCenterFeatureRow" /* 16566 */;
+import FamilyCenterActivityCardDefault from "FamilyCenterActivityCard" /* 16570 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
@@ -16,7 +16,7 @@ get_ActivityIndicator = fn(17);
 ({ View: c3, ScrollView: closure_4 } = get_ActivityIndicator);
 const jsxProd = fn(21);
 ({ jsx: hasOwnProperty, Fragment: closure_6, jsxs: metroImportDefault } = jsxProd);
-const createStyles = fn(5044);
+const createStyles = fn(5151);
 let obj2 = { scrollView: { flex: 1 }, dataConfirmation: { marginTop: nativeDefault.space.PX_8 }, container: null };
 let obj3 = { marginTop: nativeDefault.space.PX_8 };
 obj2.container = { paddingHorizontal: nativeDefault.space.PX_16, paddingBottom: nativeDefault.space.PX_16 };

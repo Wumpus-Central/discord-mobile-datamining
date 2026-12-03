@@ -1,8 +1,8 @@
-// === Module 15353: GuildBadgeSound ===
+// === Module 15058: GuildBadgeSound ===
 
-// Module 15353 (GuildBadgeSound)
-import inlineStyles from "inlineStyles" /* 7947 */;
-import GuildBadgeUtils from "GuildBadgeUtils" /* 15334 */;
+// Module 15058 (GuildBadgeSound)
+import inlineStyles from "inlineStyles" /* 8001 */;
+import GuildBadgeUtils from "GuildBadgeUtils" /* 15039 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;

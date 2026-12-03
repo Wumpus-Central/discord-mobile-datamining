@@ -1,6 +1,6 @@
-// === Module 7696: ConjurePerfTraceBatches ===
+// === Module 7760: ConjurePerfTraceBatches ===
 
-// Module 7696 (ConjurePerfTraceBatches)
+// Module 7760 (ConjurePerfTraceBatches)
 import size from "module_2" /* 2 */;
 
 function foldRecord(map, nextResult) {
@@ -98,7 +98,7 @@ export function applyTimingTraceBatch(found, batch, live) {
   }
   const tmp5 = null == found || batch.at >= found.as_of ? batch.name : found.name;
   closure_0 = tmp5;
-  let obj = { id: batch.trace_id, name: tmp5, started_at: batch.started_at, as_of: null == found || batch.at >= found.as_of ? batch.at : found.as_of, started_by: batch.started_by, spans: null, dropped: null, live: null };
+  let obj = { id: batch.trace_id, name: tmp5, started_at: batch.started_at, as_of: null == found || batch.at >= found.as_of ? batch.at : found.as_of, started_by: batch.started_by, spans: null, dropped: null, live: null, category_set: "agent" };
   items = [...map.values()];
   const sorted = items.sort((id, id2) => id.id - id2.id);
   obj.spans = sorted.map((parent) => {

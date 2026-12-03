@@ -1,33 +1,33 @@
-// === Module 12127: ChannelMembersActionSheet ===
+// === Module 11921: ChannelMembersActionSheet ===
 
-// Module 12127 (ChannelMembersActionSheet)
+// Module 11921 (ChannelMembersActionSheet)
 import initialize from "initialize" /* 504 */;
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1112 */;
-import useNavigation from "useNavigation" /* 1502 */;
-import useSafeAreaInsetsDefault from "useSafeAreaInsets" /* 1630 */;
-import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5258 */;
-import Sheet_BottomSheet from "Sheet/BottomSheet" /* 5272 */;
-import BottomSheetModal from "BottomSheetModal" /* 5276 */;
-import Text_Text from "Text/Text" /* 5635 */;
-import Pressables from "Pressables" /* 6153 */;
-import BottomSheetTitleHeader from "BottomSheetTitleHeader" /* 7508 */;
-import InlineNotice from "InlineNotice" /* 7942 */;
-import RowButton from "RowButton" /* 8091 */;
-import ChannelSettingsActionCreatorsDefault from "ChannelSettingsActionCreators" /* 8113 */;
-import ChannelPermissionsUtils from "ChannelPermissionsUtils" /* 8528 */;
-import ChannelOverwritesItemDefault from "ChannelOverwritesItem" /* 8557 */;
-import SettingsIcon from "SettingsIcon" /* 10456 */;
-import GroupPlusIcon from "GroupPlusIcon" /* 10551 */;
-import channel_permissions_ChannelPermissionsUtils from "channel_permissions/ChannelPermissionsUtils" /* 12126 */;
-import AppChannelPermissionUtils from "AppChannelPermissionUtils" /* 12128 */;
-import ChannelDetailsUtils from "ChannelDetailsUtils" /* 12129 */;
+import useNavigation from "useNavigation" /* 1503 */;
+import useSafeAreaInsetsDefault from "useSafeAreaInsets" /* 1631 */;
+import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5579 */;
+import Text_Text from "Text/Text" /* 5670 */;
+import Pressables from "Pressables" /* 6765 */;
+import BottomSheetModal from "BottomSheetModal" /* 6895 */;
+import BottomSheetTitleHeader from "BottomSheetTitleHeader" /* 7551 */;
+import Sheet_BottomSheet from "Sheet/BottomSheet" /* 7552 */;
+import InlineNotice from "InlineNotice" /* 7996 */;
+import RowButton from "RowButton" /* 8145 */;
+import ChannelSettingsActionCreatorsDefault from "ChannelSettingsActionCreators" /* 8167 */;
+import ChannelPermissionsUtils from "ChannelPermissionsUtils" /* 9089 */;
+import ChannelOverwritesItemDefault from "ChannelOverwritesItem" /* 9118 */;
+import SettingsIcon from "SettingsIcon" /* 10521 */;
+import GroupPlusIcon from "GroupPlusIcon" /* 10643 */;
+import channel_permissions_ChannelPermissionsUtils from "channel_permissions/ChannelPermissionsUtils" /* 11920 */;
+import AppChannelPermissionUtils from "AppChannelPermissionUtils" /* 11922 */;
+import ChannelDetailsUtils from "ChannelDetailsUtils" /* 11923 */;
 import noop from "module_19" /* 19 */;
-import ChannelStore from "ChannelStore" /* 4893 */;
-import GuildMemberStore from "GuildMemberStore" /* 4956 */;
-import GuildRoleStore from "GuildRoleStore" /* 4950 */;
-import GuildStore from "GuildStore" /* 4915 */;
-import PermissionStore from "PermissionStore" /* 4976 */;
+import ChannelStore from "ChannelStore" /* 5000 */;
+import GuildMemberStore from "GuildMemberStore" /* 5063 */;
+import GuildRoleStore from "GuildRoleStore" /* 5057 */;
+import GuildStore from "GuildStore" /* 5022 */;
+import PermissionStore from "PermissionStore" /* 5083 */;
 
 require = fn;
 const View = fn(17).View;
@@ -35,7 +35,7 @@ const Constants = fn(1071);
 ({ ChannelSettingsSections: closure_9, Permissions: closure_10 } = Constants);
 const jsxProd = fn(21);
 ({ jsx: closure_11, jsxs: closure_12 } = jsxProd);
-const createStyles = fn(5044);
+const createStyles = fn(5151);
 let obj2 = { container: { paddingHorizontal: 16, flex: 1 }, sectionRowWrapper: { paddingVertical: nativeDefault.space.PX_12 }, warning: { margin: 16, marginBottom: 0 } };
 let closure_13 = createStyles.createStyles(obj2);
 const size = fn(2);

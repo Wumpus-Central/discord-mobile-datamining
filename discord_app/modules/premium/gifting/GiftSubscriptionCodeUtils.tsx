@@ -1,6 +1,6 @@
-// === Module 11943: GiftSubscriptionCodeUtils ===
+// === Module 5922: GiftSubscriptionCodeUtils ===
 
-// Module 11943 (GiftSubscriptionCodeUtils)
+// Module 5922 (GiftSubscriptionCodeUtils)
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/premium/gifting/GiftSubscriptionCodeUtils.tsx");
@@ -14,4 +14,15 @@ export function needsGiftSubscriptionAgreement(isSubscription) {
     tmp = undefined === isSubscription.giftSubscriptionAgreement;
   }
   return tmp;
+}
+export function getIsRecurringGiftForAnalytics(giftCode) {
+  let isSubscription = giftCode.isSubscription;
+  if (isSubscription) {
+    let tmp3 = null;
+    if (undefined !== giftCode.giftSubscriptionAgreement) {
+      tmp3 = null != giftCode.giftSubscriptionAgreement;
+    }
+    isSubscription = tmp3;
+  }
+  return isSubscription;
 }

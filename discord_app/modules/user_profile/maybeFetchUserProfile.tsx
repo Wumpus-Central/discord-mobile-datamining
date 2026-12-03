@@ -1,14 +1,15 @@
-// === Module 6310: maybeFetchUserProfile ===
+// === Module 8690: maybeFetchUserProfile ===
 
-// Module 6310 (maybeFetchUserProfile)
-import UserActionCreators from "UserActionCreators" /* 6135 */;
-import CollectiblesActionCreators from "CollectiblesActionCreators" /* 6311 */;
-import useAvatarColor from "useAvatarColor" /* 6370 */;
-import ConnectionsUtils from "ConnectionsUtils" /* 6371 */;
-import preloadUserBannerImageDefault from "preloadUserBannerImage" /* 6374 */;
-import ChannelStore from "ChannelStore" /* 4893 */;
-import GuildMemberStore from "GuildMemberStore" /* 4956 */;
-import UserProfileStore from "UserProfileStore" /* 6164 */;
+// Module 8690 (maybeFetchUserProfile)
+import utils_FunctionUtils from "utils/FunctionUtils" /* 5271 */;
+import ConnectionsUtils from "ConnectionsUtils" /* 7590 */;
+import UserActionCreators from "UserActionCreators" /* 7746 */;
+import CollectiblesActionCreators from "CollectiblesActionCreators" /* 8239 */;
+import useAvatarColor from "useAvatarColor" /* 8586 */;
+import preloadUserBannerImageDefault from "preloadUserBannerImage" /* 8691 */;
+import ChannelStore from "ChannelStore" /* 5000 */;
+import GuildMemberStore from "GuildMemberStore" /* 5063 */;
+import UserProfileStore from "UserProfileStore" /* 7748 */;
 
 require = fn;
 const size = fn(2);
@@ -146,7 +147,9 @@ export default function maybeFetchUserProfile(id, guildIconURL, arg2) {
     if (tmp18) {
       resolved = profile;
       if (!flag3) {
+        utils_FunctionUtils.ignoreErrors(profile);
         resolved = Promise.resolve();
+        const tmp41Result = utils_FunctionUtils;
       }
     }
     return resolved;

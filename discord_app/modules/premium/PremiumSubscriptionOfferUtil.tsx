@@ -1,18 +1,18 @@
-// === Module 9373: PremiumSubscriptionOfferUtil ===
+// === Module 8508: PremiumSubscriptionOfferUtil ===
 
-// Module 9373 (PremiumSubscriptionOfferUtil)
+// Module 8508 (PremiumSubscriptionOfferUtil)
 import initialize from "initialize" /* 504 */;
-import Server from "Server" /* 2119 */;
-import _modDef2170 from "module_2170" /* 2170 */;
-import usePremiumTrialOffer from "usePremiumTrialOffer" /* 9137 */;
-import hooks_usePremiumDiscountOffer from "hooks/usePremiumDiscountOffer" /* 9160 */;
-import useDiscountOfferDefault from "useDiscountOffer" /* 9161 */;
-import UserOfferActionCreators from "UserOfferActionCreators" /* 9316 */;
-import PremiumSubscriptionTrialUtil from "PremiumSubscriptionTrialUtil" /* 9374 */;
-import ReverseTrialUtils from "ReverseTrialUtils" /* 9375 */;
+import Server from "Server" /* 2120 */;
+import _modDef2171 from "module_2171" /* 2171 */;
+import usePremiumTrialOffer from "usePremiumTrialOffer" /* 5960 */;
+import PremiumSubscriptionTrialUtil from "PremiumSubscriptionTrialUtil" /* 8509 */;
+import usePremiumDiscountOffer from "usePremiumDiscountOffer" /* 8510 */;
+import useDiscountOfferDefault from "useDiscountOffer" /* 8511 */;
+import UserOfferActionCreators from "UserOfferActionCreators" /* 8512 */;
+import ReverseTrialUtils from "ReverseTrialUtils" /* 8515 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
-import SubscriptionStore from "SubscriptionStore" /* 2180 */;
+import SubscriptionStore from "SubscriptionStore" /* 2181 */;
 
 const require = globalThis.__r;
 
@@ -31,7 +31,7 @@ function getDiscountInfo(active_discount_id) {
           if (gesture !== active_discount_id) {
             if (colors !== active_discount_id) {
               if (state !== active_discount_id) {
-                if (set !== active_discount_id) {
+                if (dependencyMap !== active_discount_id) {
                   if (timestampProducer === active_discount_id) {
                     const obj4 = { duration: 1, percentage: 20, discountId: active_discount_id };
                     return obj4;
@@ -80,8 +80,8 @@ function useHasDiscountApplied() {
   let tmp4 = null != prop;
   if (tmp4) {
     const _Date = Date;
-    tmp4 = _modDef2170(Date.now()) <= _modDef2170(prop);
-    const tmp6Result = _modDef2170(Date.now());
+    tmp4 = _modDef2171(Date.now()) <= _modDef2171(prop);
+    const tmp6Result = _modDef2171(Date.now());
   }
   return tmp4;
 }
@@ -91,7 +91,7 @@ const result = size.fileFinishedImporting("modules/premium/PremiumSubscriptionOf
 export function useIsInPremiumOfferExperience() {
   const premiumTrialOffer = usePremiumTrialOffer.usePremiumTrialOffer();
   const hasActiveTrial = PremiumSubscriptionTrialUtil.useHasActiveTrial();
-  hooks_usePremiumDiscountOffer;
+  usePremiumDiscountOffer;
   if (typeof useHasDiscountApplied === "function") {
     items = [SubscriptionStore];
     const stateFromStores = initialize.useStateFromStores(items, () => SubscriptionStore.getPremiumTypeSubscription());
@@ -105,8 +105,8 @@ export function useIsInPremiumOfferExperience() {
     let tmp11 = null != prop;
     if (tmp11) {
       const _Date = Date;
-      tmp11 = _modDef2170(Date.now()) <= _modDef2170(prop);
-      const tmp13Result = _modDef2170(Date.now());
+      tmp11 = _modDef2171(Date.now()) <= _modDef2171(prop);
+      const tmp13Result = _modDef2171(Date.now());
     }
     return null != premiumTrialOffer || hasActiveTrial || null != tmp6 || tmp11;
   } else {
@@ -132,7 +132,7 @@ export function useFetchChurnUserDiscountOffer(arg0) {
   const tmp3 = useDiscountOfferDefault(collapsedCategories);
   const tmp4 = useDiscountOfferDefault(closure_1_19);
   const tmp5 = useDiscountOfferDefault(closure_1_11);
-  const tmp6 = useDiscountOfferDefault(set);
+  const tmp6 = useDiscountOfferDefault(dependencyMap);
   [tmp8, require] = noop.useState(false);
   const tmp7 = _slicedToArray(noop.useState(false), 2);
   [tmp10, tmp11] = noop.useState(false);
@@ -203,8 +203,8 @@ export function useShouldFetchChurnOffer() {
     let tmp8 = null != prop;
     if (tmp8) {
       const _Date = Date;
-      tmp8 = _modDef2170(Date.now()) <= _modDef2170(prop);
-      const tmp10Result = _modDef2170(Date.now());
+      tmp8 = _modDef2171(Date.now()) <= _modDef2171(prop);
+      const tmp10Result = _modDef2171(Date.now());
     }
     let tmp13 = null !== stateFromStores && stateFromStores.hasPremiumNitroMonthly && !tmp8;
     if (tmp13) {

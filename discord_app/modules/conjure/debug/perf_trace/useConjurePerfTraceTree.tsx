@@ -1,7 +1,8 @@
-// === Module 18914: useConjurePerfTraceTree ===
+// === Module 19085: useConjurePerfTraceTree ===
 
-// Module 18914 (useConjurePerfTraceTree)
-import ConjurePerfTraceLayout from "ConjurePerfTraceLayout" /* 7718 */;
+// Module 19085 (useConjurePerfTraceTree)
+import ConjurePerfTraceLayout from "ConjurePerfTraceLayout" /* 7779 */;
+import ConjurePerfTraceCategories from "ConjurePerfTraceCategories" /* 19082 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
 
@@ -20,7 +21,8 @@ export default function useConjurePerfTraceTree(arg0) {
   const memo = noop.useMemo(() => {
     let perfTraceTreeResult = null;
     if (null != closure_0) {
-      perfTraceTreeResult = ConjurePerfTraceLayout.perfTraceTree(tmp);
+      obj = ConjurePerfTraceLayout;
+      perfTraceTreeResult = obj.perfTraceTree(closure_0, ConjurePerfTraceCategories.perfTraceCategorySet(closure_0));
     }
     return perfTraceTreeResult;
   }, items);
@@ -42,7 +44,7 @@ export default function useConjurePerfTraceTree(arg0) {
     set = new Set();
   } else {
     set = require("ConjurePerfTraceLayout").perfTraceKeys(memo);
-    const obj2 = require("ConjurePerfTraceLayout");
+    let obj2 = require("ConjurePerfTraceLayout");
   }
   noop.useRef(set);
   const items1 = [memo];

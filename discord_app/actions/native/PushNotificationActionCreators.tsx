@@ -1,6 +1,6 @@
-// === Module 13393: PushNotificationActionCreators ===
+// === Module 13145: PushNotificationActionCreators ===
 
-// Module 13393 (PushNotificationActionCreators)
+// Module 13145 (PushNotificationActionCreators)
 import LoggerDefault from "Logger" /* 3 */;
 import Storage2 from "Storage" /* 510 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
@@ -8,9 +8,9 @@ import TokenManagerAll from "TokenManager" /* 1097 */;
 import discord_common_AnalyticsUtils from "discord_common/AnalyticsUtils" /* 1265 */;
 import HTTPUtils from "HTTPUtils" /* 1286 */;
 import PlatformUtils from "PlatformUtils" /* 1380 */;
-import TrackedHTTPUtilsDefault from "TrackedHTTPUtils" /* 6136 */;
+import TrackedHTTPUtilsDefault from "TrackedHTTPUtils" /* 5822 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
-import MultiAccountStore from "MultiAccountStore" /* 13394 */;
+import MultiAccountStore from "MultiAccountStore" /* 13146 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
 
 require = fn;
@@ -116,8 +116,8 @@ let closure_17 = async function _getOrRefreshPushSyncToken(arg0) {
 };
 const Constants = fn(1071);
 ({ DEVICE_TOKEN: metroImportDefault, DEVICE_VOIP_TOKEN: closure_8, Endpoints: closure_9 } = Constants);
-const MAX_PUSH_SYNC_ACCOUNTS = fn(13395).MAX_PUSH_SYNC_ACCOUNTS;
-const PushNotificationConstants = fn(6843);
+const MAX_PUSH_SYNC_ACCOUNTS = fn(13147).MAX_PUSH_SYNC_ACCOUNTS;
+const PushNotificationConstants = fn(5821);
 ({ BUNDLE_ID: closure_11, DEVICE_PUSH_VOIP_PROVIDER: closure_12, getDevicePushProvider: map1, IS_QUEST_RELEASE: closure_14 } = PushNotificationConstants);
 const logger = new LoggerDefault("PushNotificationActionCreators");
 const size = fn(2);
@@ -218,8 +218,8 @@ export default {
       } else if (arg0 !== 2) {
         closure_128_2 = value;
         if (closure_128_2.body.invalid_push_sync_tokens.length > 0) {
-          const result = v2(13397).invalidatePushSyncTokens(closure_128_2.body.invalid_push_sync_tokens);
-          v2(13397);
+          const result = v2(13150).invalidatePushSyncTokens(closure_128_2.body.invalid_push_sync_tokens);
+          v2(13150);
         }
       }
       return value;

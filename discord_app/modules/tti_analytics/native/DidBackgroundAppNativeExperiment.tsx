@@ -1,6 +1,6 @@
-// === Module 8339: DidBackgroundAppNativeExperiment ===
+// === Module 9723: DidBackgroundAppNativeExperiment ===
 
-// Module 8339 (DidBackgroundAppNativeExperiment)
+// Module 9723 (DidBackgroundAppNativeExperiment)
 import ApexExperiment from "ApexExperiment" /* 1452 */;
 import size from "module_2" /* 2 */;
 

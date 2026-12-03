@@ -1,13 +1,13 @@
-// === Module 16721: useQuestForPlacement ===
+// === Module 16887: useQuestForPlacement ===
 
-// Module 16721 (useQuestForPlacement)
+// Module 16887 (useQuestForPlacement)
 import _mod19 from "module_19" /* 19 */;
-import AdCreativeType from "AdCreativeType" /* 6879 */;
-import QuestActionCreators from "QuestActionCreators" /* 9896 */;
-import ReturnFullQuestStatusInDecisionExperiment from "ReturnFullQuestStatusInDecisionExperiment" /* 16722 */;
-import useAdRefreshLoop from "useAdRefreshLoop" /* 16723 */;
-import AdDeliveryStore from "AdDeliveryStore" /* 8364 */;
-import QuestStore from "QuestStore" /* 8376 */;
+import AdCreativeType from "AdCreativeType" /* 6019 */;
+import QuestActionCreators from "QuestActionCreators" /* 9624 */;
+import ReturnFullQuestStatusInDecisionExperiment from "ReturnFullQuestStatusInDecisionExperiment" /* 16888 */;
+import useAdRefreshLoop from "useAdRefreshLoop" /* 16889 */;
+import AdDeliveryStore from "AdDeliveryStore" /* 9622 */;
+import QuestStore from "QuestStore" /* 9588 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;
@@ -64,7 +64,7 @@ export default function useFetchQuestForAdPlacement(MOBILE_HOME_DOCK_AREA) {
     if (!tmpResult2.isQuestExpired(stateFromStores1)) {
       tmp7 = stateFromStores1;
     }
-    tmpResult2 = tmp(8382);
+    tmpResult2 = tmp(9595);
   }
   return tmp7;
 };

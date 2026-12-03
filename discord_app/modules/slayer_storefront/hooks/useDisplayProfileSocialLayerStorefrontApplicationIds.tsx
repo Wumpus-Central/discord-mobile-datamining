@@ -1,11 +1,11 @@
-// === Module 11137: useDisplayProfileSocialLayerStorefrontApplicationIds ===
+// === Module 8692: useDisplayProfileSocialLayerStorefrontApplicationIds ===
 
-// Module 11137 (useDisplayProfileSocialLayerStorefrontApplicationIds)
+// Module 8692 (useDisplayProfileSocialLayerStorefrontApplicationIds)
 import apply from "apply" /* 12 */;
-import UserProfileGameWidgetTypes from "UserProfileGameWidgetTypes" /* 6172 */;
-import UserProfileApplicationWidgetTypes from "UserProfileApplicationWidgetTypes" /* 6175 */;
+import UserProfileGameWidgetTypes from "UserProfileGameWidgetTypes" /* 7750 */;
+import UserProfileApplicationWidgetTypes from "UserProfileApplicationWidgetTypes" /* 7752 */;
 import noop from "module_19" /* 19 */;
-import SocialLayerStorefrontStore from "SocialLayerStorefrontStore" /* 7591 */;
+import SocialLayerStorefrontStore from "SocialLayerStorefrontStore" /* 7653 */;
 
 const require = globalThis.__r;
 

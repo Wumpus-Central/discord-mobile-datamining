@@ -1,6 +1,6 @@
-// === Module 5756: NativeBrowserManagerModule ===
+// === Module 5889: NativeBrowserManagerModule ===
 
-// Module 5756 (NativeBrowserManagerModule)
+// Module 5889 (NativeBrowserManagerModule)
 import _mod17 from "module_17" /* 17 */;
 import size from "module_2" /* 2 */;
 
@@ -9,4 +9,4 @@ const enforcing = TurboModuleRegistry.getEnforcing("NativeBrowserManagerModule")
 const result = size.fileFinishedImporting("../discord_common/js/packages/rtn-codegen/js/NativeBrowserManagerModule.tsx");
 
 export default enforcing;
-export const BrowserType = { SAFARI: 0, [0]: "SAFARI", IN_APP: 1, [1]: "IN_APP", CHROME: 2, [2]: "CHROME" };
+export const BrowserType = { EXTERNAL: 0, [0]: "EXTERNAL", IN_APP: 1, [1]: "IN_APP" };

@@ -1,12 +1,12 @@
-// === Module 19436: InviteActivityButton ===
+// === Module 19617: InviteActivityButton ===
 
-// Module 19436 (InviteActivityButton)
-import asyncRequireImpl from "asyncRequireImpl" /* 2121 */;
-import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5258 */;
-import getCurrentUserPresenceActivityDefault from "getCurrentUserPresenceActivity" /* 12296 */;
+// Module 19617 (InviteActivityButton)
+import asyncRequireImpl from "asyncRequireImpl" /* 2122 */;
+import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5579 */;
+import getCurrentUserPresenceActivityDefault from "getCurrentUserPresenceActivity" /* 11987 */;
 import noop from "module_19" /* 19 */;
-import LocalActivityStore from "LocalActivityStore" /* 7656 */;
-import SelfPresenceStore from "SelfPresenceStore" /* 7655 */;
+import LocalActivityStore from "LocalActivityStore" /* 7703 */;
+import SelfPresenceStore from "SelfPresenceStore" /* 7702 */;
 
 require = fn;
 const jsx = fn(21).jsx;
@@ -23,9 +23,9 @@ export default noop.memo(function InviteActivityButton(applicationId) {
     const obj2 = {
       onPress() {
           const obj = ActionSheetActionCreatorsDefault;
-          obj.openLazy(asyncRequireImpl(19437, dependencyMap.paths), "ActivityInviteSheet-" + stateFromStores.session_id, { activity: stateFromStores });
+          obj.openLazy(asyncRequireImpl(19618, dependencyMap.paths), "ActivityInviteSheet-" + stateFromStores.session_id, { activity: stateFromStores });
         },
-      icon: stateFromStores(10550),
+      icon: stateFromStores(10644),
       text: null,
       accessibilityLabel: null,
       variant: "secondary-overlay",
@@ -37,12 +37,12 @@ export default noop.memo(function InviteActivityButton(applicationId) {
     obj2.text = intl.string(tmp(1112).t["OzOM/q"]);
     const intl2 = tmp(1112).intl;
     obj2.accessibilityLabel = intl2.string(tmp(1112).t["OzOM/q"]);
-    tmp4 = jsx(tmp(5642).Button, {
+    tmp4 = jsx(tmp(5684).Button, {
       onPress() {
           const obj = ActionSheetActionCreatorsDefault;
-          obj.openLazy(asyncRequireImpl(19437, dependencyMap.paths), "ActivityInviteSheet-" + stateFromStores.session_id, { activity: stateFromStores });
+          obj.openLazy(asyncRequireImpl(19618, dependencyMap.paths), "ActivityInviteSheet-" + stateFromStores.session_id, { activity: stateFromStores });
         },
-      icon: stateFromStores(10550),
+      icon: stateFromStores(10644),
       text: null,
       accessibilityLabel: null,
       variant: "secondary-overlay",

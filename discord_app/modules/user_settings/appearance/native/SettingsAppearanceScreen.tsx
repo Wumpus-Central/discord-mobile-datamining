@@ -1,30 +1,30 @@
-// === Module 16890: SettingsAppearanceScreen ===
+// === Module 17058: SettingsAppearanceScreen ===
 
-// Module 16890 (SettingsAppearanceScreen)
+// Module 17058 (SettingsAppearanceScreen)
 import util from "util" /* 1112 */;
 import PlatformUtils from "PlatformUtils" /* 1380 */;
-import HeaderShared from "HeaderShared" /* 9005 */;
+import HeaderShared from "HeaderShared" /* 8973 */;
 import noop from "module_19" /* 19 */;
-import ClientThemesBackgroundStore from "ClientThemesBackgroundStore" /* 5068 */;
+import ClientThemesBackgroundStore from "ClientThemesBackgroundStore" /* 5175 */;
 import SelectivelySyncedUserSettingsStore from "SelectivelySyncedUserSettingsStore" /* 1193 */;
 import ThemeStore from "ThemeStore" /* 1192 */;
 
 const require = globalThis.__r;
 
 require = fn;
-const FontScaleStore = fn(16891);
+const FontScaleStore = fn(17059);
 ({ DEFAULT_FONT_SCALE_STORE_STATE: metroImportDefault, useFontScaleStore: closure_8 } = FontScaleStore);
-const MobileUserSettings = fn(9556).MobileUserSettings;
+const MobileUserSettings = fn(8375).MobileUserSettings;
 const HelpdeskArticles = fn(1071).HelpdeskArticles;
 const jsx = fn(21).jsx;
 const size = fn(2);
 const result = size.fileFinishedImporting("modules/user_settings/appearance/native/SettingsAppearanceScreen.tsx");
 
 export default noop.memo(function SettingsAppearanceScreen() {
-  nativeStackNavigation(5605)(() => {
+  nativeStackNavigation(5679)(() => {
     if (SelectivelySyncedUserSettingsStore.shouldSync("appearance")) {
-      const userCustomThemes = closure_0(16892).fetchUserCustomThemes();
-      const obj = closure_0(16892);
+      const userCustomThemes = closure_0(17060).fetchUserCustomThemes();
+      const obj = closure_0(17060);
     }
   });
   items = [ThemeStore, ClientThemesBackgroundStore];
@@ -57,7 +57,7 @@ export default noop.memo(function SettingsAppearanceScreen() {
       }
       const obj2 = { headerRight: null };
       const intl = util.intl;
-      obj2.headerRight = HeaderShared.getRenderHeaderTextButton(intl.string(util.t["R3BPH+"]), () => nativeStackNavigation(6126).setCustomFontScale(closure_1_0.fontScale, closure_1_0.isClassicChatFontScaleEnabled));
+      obj2.headerRight = HeaderShared.getRenderHeaderTextButton(intl.string(util.t["R3BPH+"]), () => nativeStackNavigation(5709).setCustomFontScale(closure_1_0.fontScale, closure_1_0.isClassicChatFontScaleEnabled));
       nativeStackNavigation.setOptions(obj2);
       const tmpResult = HeaderShared;
     }
@@ -95,9 +95,9 @@ export default noop.memo(function SettingsAppearanceScreen() {
     obj7.settings = items5;
     const intl3 = closure_0(1112).intl;
     const obj8 = { helpCenterLink: null };
-    const obj = closure_0(11972);
-    obj8.helpCenterLink = nativeStackNavigation(2189).getArticleURL(constants2.FAVORITES_GUILD);
-    obj7.subLabel = intl3.format(nativeStackNavigation(3858).GR2KOG, obj8);
+    const obj = closure_0(11617);
+    obj8.helpCenterLink = nativeStackNavigation(2190).getArticleURL(constants2.FAVORITES_GUILD);
+    obj7.subLabel = intl3.format(nativeStackNavigation(3935).GR2KOG, obj8);
     items1[4] = obj7;
     const obj10 = { label: null, settings: null };
     const intl4 = closure_0(1112).intl;
@@ -119,5 +119,5 @@ export default noop.memo(function SettingsAppearanceScreen() {
     return obj.createList(obj2);
   }, []);
   let obj2 = require("useNavigation");
-  return jsx(nativeStackNavigation(16198), { node }, "" + theme + "-" + gradientPresetId);
+  return jsx(nativeStackNavigation(16362), { node }, "" + theme + "-" + gradientPresetId);
 });

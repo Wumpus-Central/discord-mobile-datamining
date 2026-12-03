@@ -1,31 +1,31 @@
-// === Module 12006: conjureSharedProjectSurfaces ===
+// === Module 11652: conjureSharedProjectSurfaces ===
 
-// Module 12006 (conjureSharedProjectSurfaces)
+// Module 11652 (conjureSharedProjectSurfaces)
 import util from "util" /* 1112 */;
-import _modDef4246 from "module_4246" /* 4246 */;
-import ConjureProjectTypes from "ConjureProjectTypes" /* 6936 */;
+import _modDef4353 from "module_4353" /* 4353 */;
+import ConjureProjectTypes from "ConjureProjectTypes" /* 5336 */;
 import size from "module_2" /* 2 */;
 
-const items = [ConjureProjectTypes.ConjureSupportedSurface.APP_CHANNEL, _modDef4246.bHLrO8];
+const items = [ConjureProjectTypes.ConjureSupportedSurface.APP_CHANNEL, _modDef4353.bHLrO8];
 const items1 = [items, , , , , , , ];
-const items2 = [ConjureProjectTypes.ConjureSupportedSurface.ACTIVITY, _modDef4246["hp+8nc"]];
+const items2 = [ConjureProjectTypes.ConjureSupportedSurface.ACTIVITY, _modDef4353["hp+8nc"]];
 items1[1] = items2;
-const items3 = [ConjureProjectTypes.ConjureSupportedSurface.VOICE_CHANNEL, _modDef4246["4V2QWl"]];
+const items3 = [ConjureProjectTypes.ConjureSupportedSurface.VOICE_CHANNEL, _modDef4353["4V2QWl"]];
 items1[2] = items3;
-const items4 = [ConjureProjectTypes.ConjureSupportedSurface.PROFILE_WIDGET, _modDef4246.oJ06Po];
+const items4 = [ConjureProjectTypes.ConjureSupportedSurface.PROFILE_WIDGET, _modDef4353.oJ06Po];
 items1[3] = items4;
-const items5 = [ConjureProjectTypes.ConjureSupportedSurface.OVERLAY, _modDef4246.Qbnej2];
+const items5 = [ConjureProjectTypes.ConjureSupportedSurface.OVERLAY, _modDef4353.Qbnej2];
 items1[4] = items5;
-const items6 = [ConjureProjectTypes.ConjureSupportedSurface.APPLICATION_COMMANDS, _modDef4246.pEwndv];
+const items6 = [ConjureProjectTypes.ConjureSupportedSurface.APPLICATION_COMMANDS, _modDef4353.pEwndv];
 items1[5] = items6;
-const items7 = [ConjureProjectTypes.ConjureSupportedSurface.BOT, _modDef4246.HWOzBW];
+const items7 = [ConjureProjectTypes.ConjureSupportedSurface.BOT, _modDef4353.HWOzBW];
 items1[6] = items7;
-const items8 = [ConjureProjectTypes.ConjureSupportedSurface.AUTOMOD, _modDef4246.gsIXM9];
+const items8 = [ConjureProjectTypes.ConjureSupportedSurface.AUTOMOD, _modDef4353.gsIXM9];
 items1[7] = items8;
 let closure_3 = { [ConjureProjectTypes.ConjureSupportedSurface.APP_CHANNEL]: "app", [ConjureProjectTypes.ConjureSupportedSurface.VOICE_CHANNEL]: "app", [ConjureProjectTypes.ConjureSupportedSurface.ACTIVITY]: "app", [ConjureProjectTypes.ConjureSupportedSurface.OVERLAY]: "overlay", [ConjureProjectTypes.ConjureSupportedSurface.PROFILE_WIDGET]: "profile_widget", [ConjureProjectTypes.ConjureSupportedSurface.BOT]: "bot", [ConjureProjectTypes.ConjureSupportedSurface.APPLICATION_COMMANDS]: "bot", [ConjureProjectTypes.ConjureSupportedSurface.AUTOMOD]: "automod" };
 let closure_4 = ["app", "overlay", "profile_widget", "bot", "automod"];
 let closure_5 = ["app", "bot", "profile_widget", "overlay", "automod"];
-const obj = { app: _modDef4246.BM4Ymz, overlay: _modDef4246["0mGHfU"], profile_widget: _modDef4246.Jipr29, bot: _modDef4246.EbvC13, automod: _modDef4246.tiMvei };
+const obj = { app: _modDef4353.BM4Ymz, overlay: _modDef4353["0mGHfU"], profile_widget: _modDef4353.Jipr29, bot: _modDef4353.EbvC13, automod: _modDef4353.tiMvei };
 const result = size.fileFinishedImporting("modules/conjure/share/conjureSharedProjectSurfaces.tsx");
 
 export function conjureSharedProjectSurfaceLabels(supported_surfaces) {

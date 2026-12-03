@@ -1,19 +1,19 @@
-// === Module 19855: NotificationsManager ===
+// === Module 20032: NotificationsManager ===
 
-// Module 19855 (NotificationsManager)
+// Module 20032 (NotificationsManager)
 import discord_common_AnalyticsUtils from "discord_common/AnalyticsUtils" /* 1265 */;
-import asyncRequireImpl from "asyncRequireImpl" /* 2121 */;
-import _modDef2170 from "module_2170" /* 2170 */;
-import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5258 */;
-import NativePermissionManagerModuleDefault from "NativePermissionManagerModule" /* 7880 */;
-import PushNotificationActionCreators from "PushNotificationActionCreators" /* 13393 */;
+import asyncRequireImpl from "asyncRequireImpl" /* 2122 */;
+import _modDef2171 from "module_2171" /* 2171 */;
+import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5579 */;
+import NativePermissionManagerModuleDefault from "NativePermissionManagerModule" /* 6500 */;
+import PushNotificationActionCreators from "PushNotificationActionCreators" /* 13145 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
-import JoinedThreadsStore from "JoinedThreadsStore" /* 4978 */;
+import JoinedThreadsStore from "JoinedThreadsStore" /* 5085 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
-import ChannelStore from "ChannelStore" /* 4893 */;
-import UserGuildSettingsStore from "UserGuildSettingsStore" /* 6168 */;
-import PushNotificationPermissionStore from "PushNotificationPermissionStore" /* 13390 */;
-import AutomaticLifecycleManager from "AutomaticLifecycleManager" /* 7476 */;
+import ChannelStore from "ChannelStore" /* 5000 */;
+import UserGuildSettingsStore from "UserGuildSettingsStore" /* 6006 */;
+import PushNotificationPermissionStore from "PushNotificationPermissionStore" /* 13138 */;
+import AutomaticLifecycleManager from "AutomaticLifecycleManager" /* 7519 */;
 
 require = fn;
 function haveNotSeenPromptSince(arg0, arg1) {
@@ -22,8 +22,8 @@ function haveNotSeenPromptSince(arg0, arg1) {
   if (!tmp2) {
     let tmp4;
     if (items.includes(arg0)) {
-      tmp4 = _modDef2170().diff(tmp, "days") >= 1;
-      const obj = _modDef2170();
+      tmp4 = _modDef2171().diff(tmp, "days") >= 1;
+      const obj = _modDef2171();
     }
     tmp2 = tmp4;
   }
@@ -89,7 +89,7 @@ function showPrompt(arg0, arg1, arg2) {
     obj3.impressionName = discord_common_AnalyticsUtils.ImpressionNames.PUSH_NOTIFICATION_REACTIVATION_PROMPT;
     obj3.impressionProperties = { action_location: location };
     obj3.location = location;
-    obj2.openLazy(asyncRequireImpl(19856, dependencyMap.paths), gesture, obj3);
+    obj2.openLazy(asyncRequireImpl(20033, dependencyMap.paths), gesture, obj3);
   }, arg2);
 }
 function _logNotificationPermissionStatus() {
@@ -164,11 +164,11 @@ let closure_25 = async function _logNotificationPermissionStatus2() {
     }
   }
 };
-const PermissionPromptType = fn(13390).PermissionPromptType;
+const PermissionPromptType = fn(13138).PermissionPromptType;
 const Constants = fn(1071);
 ({ RelationshipTypes: closure_10, GuildFeatures: closure_11, AnalyticEvents: closure_12 } = Constants);
-let closure_13 = fn(7873).NotificationAuthorizationStatus;
-const NotificationPermissionConstants = fn(13391);
+let closure_13 = fn(6486).NotificationAuthorizationStatus;
+const NotificationPermissionConstants = fn(13143);
 ({ NOTIFICATION_REACTIVATION_ACTIONSHEET_KEY: closure_14, EventActionLocation: closure_15 } = NotificationPermissionConstants);
 const items = [, ];
 ({ FRIEND_REQUEST_SENT: arr[0], INVITE_ACCEPTED: arr[1] } = PermissionPromptType);
@@ -678,7 +678,7 @@ class NotificationsManager extends tmp4 {
               closure_128_0 = undefined;
               dependencyMap = 1;
               c3 = 1;
-              const obj5 = { value: tmp5(7880).getNotificationAuthorizationStatus(), done: false };
+              const obj5 = { value: tmp5(6500).getNotificationAuthorizationStatus(), done: false };
               return obj5;
             }
           } else if (arg0 === 1) {
@@ -690,7 +690,7 @@ class NotificationsManager extends tmp4 {
             return obj6;
           } else {
             closure_128_0 = value;
-            const result = tmp2(13393).updateNotificationAuthorizationStatus(closure_128_0);
+            const result = tmp2(13145).updateNotificationAuthorizationStatus(closure_128_0);
             c3 = 3;
             return { value: "JSON", done: "JSON" };
           }

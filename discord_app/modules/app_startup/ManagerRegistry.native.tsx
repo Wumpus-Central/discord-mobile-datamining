@@ -1,8 +1,8 @@
-// === Module 19667: ManagerRegistry ===
+// === Module 19843: ManagerRegistry ===
 
-// Module 19667 (ManagerRegistry)
+// Module 19843 (ManagerRegistry)
 import PlatformUtils from "PlatformUtils" /* 1380 */;
-import ManagerRegistryShared from "ManagerRegistryShared" /* 20450 */;
+import ManagerRegistryShared from "ManagerRegistryShared" /* 20630 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;
@@ -69,6 +69,7 @@ const obj = {
   CommunicationDisabledManager: null,
   ConjureBackgroundFramesManager: null,
   ConjureProjectReconnectManager: null,
+  ConjureProjectRemovalManager: null,
   ConjureTurnNotificationManager: null,
   ContactSyncLifecycleManager: null,
   CustomStatusManager: null,
@@ -291,6 +292,12 @@ obj.ConjureProjectReconnectManager = {
   actions: ["POST_CONNECTION_OPEN"],
   inlineRequire() {
     return require("ConjureProjectReconnectManager").default;
+  }
+};
+obj.ConjureProjectRemovalManager = {
+  actions: ["CONJURE_PROJECT_UPDATE"],
+  inlineRequire() {
+    return require("ConjureProjectRemovalManager").default;
   }
 };
 obj.ConjureTurnNotificationManager = {
@@ -800,7 +807,7 @@ obj.UrgentSystemDMManagerBase = {
   neverLoadBeforeConnectionOpen: true
 };
 obj.FavoriteManager = {
-  actions: ["THREAD_CREATE", "CHANNEL_DELETE", "CATEGORY_COLLAPSE", "CATEGORY_EXPAND", "CATEGORY_COLLAPSE_ALL", "CATEGORY_EXPAND_ALL", "LOGOUT", "THREAD_MEMBERS_UPDATE", "THREAD_MEMBER_UPDATE"],
+  actions: ["THREAD_CREATE", "CHANNEL_DELETE", "CATEGORY_COLLAPSE", "CATEGORY_EXPAND", "CATEGORY_COLLAPSE_ALL", "CATEGORY_EXPAND_ALL", "LOGOUT", "THREAD_MEMBERS_UPDATE", "THREAD_MEMBER_UPDATE", "THREAD_UPDATE"],
   inlineRequire() {
     return require("FavoriteManager").default;
   }

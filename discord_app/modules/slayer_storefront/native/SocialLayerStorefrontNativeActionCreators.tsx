@@ -1,23 +1,24 @@
-// === Module 11655: SocialLayerStorefrontNativeActionCreators ===
+// === Module 10325: SocialLayerStorefrontNativeActionCreators ===
 
-// Module 11655 (SocialLayerStorefrontNativeActionCreators)
+// Module 10325 (SocialLayerStorefrontNativeActionCreators)
 import util from "util" /* 1112 */;
-import asyncRequireImpl from "asyncRequireImpl" /* 2121 */;
-import BillingPlatformUtils from "BillingPlatformUtils" /* 2187 */;
-import _modDef4146 from "module_4146" /* 4146 */;
-import actions_AlertActionCreatorsDefault from "actions/AlertActionCreators" /* 6048 */;
-import ModalActionCreatorsDefault from "ModalActionCreators" /* 6131 */;
-import SocialLayerStorefrontActionCreators from "SocialLayerStorefrontActionCreators" /* 9409 */;
-import WishlistActionCreatorsDefault from "WishlistActionCreators" /* 11125 */;
-import redirectToSlayerStorefrontWebDefault from "redirectToSlayerStorefrontWeb" /* 11660 */;
+import asyncRequireImpl from "asyncRequireImpl" /* 2122 */;
+import BillingPlatformUtils from "BillingPlatformUtils" /* 2188 */;
+import _modDef4223 from "module_4223" /* 4223 */;
+import actions_AlertActionCreatorsDefault from "actions/AlertActionCreators" /* 5578 */;
+import ModalActionCreatorsDefault from "ModalActionCreators" /* 5717 */;
+import WishlistActionCreatorsDefault from "WishlistActionCreators" /* 8688 */;
+import SocialLayerStorefrontActionCreators from "SocialLayerStorefrontActionCreators" /* 10199 */;
+import getStorefrontSkuFetchOptionsDefault from "getStorefrontSkuFetchOptions" /* 10326 */;
+import redirectToSlayerStorefrontWebDefault from "redirectToSlayerStorefrontWeb" /* 10331 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
-import UserProfileStore from "UserProfileStore" /* 6164 */;
-import WishlistStore from "WishlistStore" /* 11118 */;
+import UserProfileStore from "UserProfileStore" /* 7748 */;
+import WishlistStore from "WishlistStore" /* 8681 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
-import SKUStore from "SKUStore" /* 6361 */;
+import SKUStore from "SKUStore" /* 6533 */;
 
 require = fn;
-let closure_11 = async function _toggleSocialLayerStorefrontWishlist(arg0) {
+let closure_12 = async function _toggleSocialLayerStorefrontWishlist(arg0) {
   if (c1 === 2) {
     c1 = 3;
     throw new TypeError("Generator functions may not be called on executing generators");
@@ -87,11 +88,12 @@ let closure_11 = async function _toggleSocialLayerStorefrontWishlist(arg0) {
     }
   }
 };
+const constants = fn(1071).PriceSetAssignmentPurchaseTypes;
 const jsx = fn(21).jsx;
-let c9 = "social-layer-storefront-product-details-native-modal";
-let c10 = "social-layer-storefront-native-gift-modal";
+let c10 = "social-layer-storefront-product-details-native-modal";
+let c11 = "social-layer-storefront-native-gift-modal";
 const size = fn(2);
-const result = size.fileFinishedImporting("modules/slayer_storefront/native/SocialLayerStorefrontNativeActionCreators.tsx");
+let result = size.fileFinishedImporting("modules/slayer_storefront/native/SocialLayerStorefrontNativeActionCreators.tsx");
 
 export const SOCIAL_LAYER_STOREFRONT_PRODUCT_DETAILS_MODAL_KEY = "social-layer-storefront-product-details-native-modal";
 export const SOCIAL_LAYER_STOREFRONT_GIFT_MODAL_KEY = "social-layer-storefront-native-gift-modal";
@@ -100,14 +102,14 @@ export const SOCIAL_LAYER_STOREFRONT_GIFT_PURCHASE_SUCCESS_MODAL_KEY = "social-l
 export function openSocialLayerStorefrontUnsupportedOnMobileAlert() {
   const obj2 = { title: null, body: null };
   const intl = util.intl;
-  obj2.title = intl.string(_modDef4146.XjhkM5);
+  obj2.title = intl.string(_modDef4223.XjhkM5);
   const intl2 = util.intl;
-  obj2.body = intl2.string(_modDef4146.NBFa62);
+  obj2.body = intl2.string(_modDef4223.NBFa62);
   actions_AlertActionCreatorsDefault.show(obj2);
 }
 export function toggleSocialLayerStorefrontWishlist() {
   const self = this;
-  const apply = closure_11.apply;
+  const apply = closure_12.apply;
   if (typeof apply === "unknown") {
     let applyArgumentsResult = HermesBuiltin.applyArguments(self);
   } else {
@@ -115,37 +117,78 @@ export function toggleSocialLayerStorefrontWishlist() {
   }
   return applyArgumentsResult;
 }
-export function openSocialLayerStorefrontProductDetailsModal(merged) {
+export function openSocialLayerStorefrontProductDetailsModal(skuId) {
   const socialLayerStorefrontConfig = SocialLayerStorefrontActionCreators.fetchSocialLayerStorefrontConfig();
-  ModalActionCreatorsDefault.pushLazy(asyncRequireImpl(11656, dependencyMap.paths), merged, c9, { presentation: "modal" });
+  skuId = skuId.skuId;
+  value = SKUStore.get(skuId);
+  let result = BillingPlatformUtils.isGooglePlayBillingSupported();
+  if (result) {
+    result = null != value;
+  }
+  if (result) {
+    const googleSkuIds = value.googleSkuIds;
+    let tmp8;
+    if (googleSkuIds != null) {
+      tmp8 = googleSkuIds[constants.DEFAULT];
+    }
+    result = null == tmp8;
+  }
+  if (result) {
+    result = !SKUStore.isFetchingGoogleSkuIds(skuId);
+  }
+  if (result) {
+    const socialLayerStorefrontSkuForApplication = SocialLayerStorefrontActionCreators.fetchSocialLayerStorefrontSkuForApplication(value.applicationId, skuId, getStorefrontSkuFetchOptionsDefault());
+    const tmpResult = SocialLayerStorefrontActionCreators;
+  }
+  ModalActionCreatorsDefault.pushLazy(asyncRequireImpl(10327, dependencyMap.paths), skuId, c10, { presentation: "modal" });
 }
 export function closeSocialLayerStorefrontProductDetailsModal() {
-  ModalActionCreatorsDefault.popWithKey(c9);
+  ModalActionCreatorsDefault.popWithKey(c10);
 }
 export function openSocialLayerStorefrontGiftModal(skuId) {
   if (obj.isSocialLayerStorefrontGiftingSupported()) {
-    ModalActionCreatorsDefault.pushLazy(asyncRequireImpl(11668, dependencyMap.paths), skuId, c10);
-    const tmp3Result = ModalActionCreatorsDefault;
+    skuId = skuId.skuId;
+    value = SKUStore.get(skuId);
+    let result = BillingPlatformUtils.isGooglePlayBillingSupported();
+    if (result) {
+      result = null != value;
+    }
+    if (result) {
+      const googleSkuIds = value.googleSkuIds;
+      let tmp15;
+      if (googleSkuIds != null) {
+        tmp15 = googleSkuIds[constants.GIFT];
+      }
+      result = null == tmp15;
+    }
+    if (result) {
+      result = !SKUStore.isFetchingGoogleSkuIds(skuId);
+    }
+    if (result) {
+      const socialLayerStorefrontSkuForApplication = SocialLayerStorefrontActionCreators.fetchSocialLayerStorefrontSkuForApplication(value.applicationId, skuId, getStorefrontSkuFetchOptionsDefault());
+      const tmpResult2 = SocialLayerStorefrontActionCreators;
+    }
+    const tmpResult = BillingPlatformUtils;
+    ModalActionCreatorsDefault.pushLazy(asyncRequireImpl(10346, dependencyMap.paths), skuId, c11);
   } else {
-    value = SKUStore.get(skuId.skuId);
+    const value2 = SKUStore.get(skuId.skuId);
     let applicationId;
-    if (value != null) {
-      applicationId = value.applicationId;
+    if (value2 != null) {
+      applicationId = value2.applicationId;
     }
     const obj2 = { applicationId, skuId: skuId.skuId, source: "openSocialLayerStorefrontGiftModal" };
     redirectToSlayerStorefrontWebDefault(obj2);
-    const tmp3Result2 = redirectToSlayerStorefrontWebDefault;
   }
   obj = BillingPlatformUtils;
 }
 export function closeSocialLayerStorefrontGiftModal() {
-  ModalActionCreatorsDefault.popWithKey(c10);
+  ModalActionCreatorsDefault.popWithKey(c11);
 }
 export function openSocialLayerStorefrontProductSelfPurchaseSuccessModal(arg0) {
   closure_0 = arg0;
   return actions_AlertActionCreatorsDefault.openLazy({
     importer() {
-      return asyncRequireImpl(11671, dependencyMap.paths).then((SocialLayerStorefrontProductSelfPurchaseSuccessModal) => {
+      return asyncRequireImpl(13638, dependencyMap.paths).then((SocialLayerStorefrontProductSelfPurchaseSuccessModal) => {
         closure_0 = SocialLayerStorefrontProductSelfPurchaseSuccessModal.SocialLayerStorefrontProductSelfPurchaseSuccessModal;
         return (arg0) => {
           const merged = Object.assign(closure_2_0);
@@ -161,7 +204,7 @@ export function openSocialLayerStorefrontProductGiftPurchaseSuccessModal(arg0) {
   closure_0 = arg0;
   return actions_AlertActionCreatorsDefault.openLazy({
     importer() {
-      return asyncRequireImpl(11671, dependencyMap.paths).then((SocialLayerStorefrontProductGiftPurchaseSuccessModal) => {
+      return asyncRequireImpl(13638, dependencyMap.paths).then((SocialLayerStorefrontProductGiftPurchaseSuccessModal) => {
         closure_0 = SocialLayerStorefrontProductGiftPurchaseSuccessModal.SocialLayerStorefrontProductGiftPurchaseSuccessModal;
         return (arg0) => {
           const merged = Object.assign(closure_2_0);

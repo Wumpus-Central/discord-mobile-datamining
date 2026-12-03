@@ -1,6 +1,6 @@
-// === Module 15183: ConjureServerProjectActivityStore ===
+// === Module 15295: ConjureServerProjectActivityStore ===
 
-// Module 15183 (ConjureServerProjectActivityStore)
+// Module 15295 (ConjureServerProjectActivityStore)
 import initializeDefault from "initialize" /* 504 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
 
@@ -38,7 +38,7 @@ const conjureServerProjectActivityStore = new ConjureServerProjectActivityStore(
     }
     return flag;
   },
-  CONJURE_PROJECT_RUNNING_UPDATE: function handleRunningUpdate(projectId) {
+  CONJURE_PROJECT_UPDATE: function handleRunningUpdate(projectId) {
     projectId = projectId.projectId;
     if (projectId.running) {
       const _Date = Date;

@@ -1,22 +1,22 @@
-// === Module 17725: AuthManager ===
+// === Module 17892: AuthManager ===
 
-// Module 17725 (AuthManager)
+// Module 17892 (AuthManager)
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import PlatformUtils from "PlatformUtils" /* 1380 */;
-import transitionToGuild from "transitionToGuild" /* 8602 */;
-import PushNotificationActionCreators from "PushNotificationActionCreators" /* 13393 */;
-import SentMessageIntentsHandlerDefault from "SentMessageIntentsHandler" /* 14367 */;
-import MobileOnboardingFrictionExperimentDefault from "MobileOnboardingFrictionExperiment" /* 17732 */;
+import transitionToGuild from "transitionToGuild" /* 8896 */;
+import PushNotificationActionCreators from "PushNotificationActionCreators" /* 13145 */;
+import SentMessageIntentsHandlerDefault from "SentMessageIntentsHandler" /* 14952 */;
+import MobileOnboardingFrictionExperimentDefault from "MobileOnboardingFrictionExperiment" /* 17899 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
-import LifecycleManager from "LifecycleManager" /* 2123 */;
+import LifecycleManager from "LifecycleManager" /* 2124 */;
 
 require = fn;
 get_ActivityIndicator = fn(17);
 ({ NativeModules: closure_4, Keyboard: hasOwnProperty } = get_ActivityIndicator);
-const PermissionStateType = fn(13390).PermissionStateType;
+const PermissionStateType = fn(13138).PermissionStateType;
 const ME = fn(1071).ME;
-let closure_8 = fn(7873).NotificationAuthorizationStatus;
-const NewUserTypes = fn(13708).NewUserTypes;
+let closure_8 = fn(6486).NotificationAuthorizationStatus;
+const NewUserTypes = fn(13466).NewUserTypes;
 let closure_10 = { REGISTER: "register", LOGIN: "login" };
 let c11 = null;
 class AuthManager extends tmp3 {
@@ -58,13 +58,13 @@ class AuthManager extends tmp3 {
               dependencyMap = 0;
               closure_129_0 = applyArgumentsResult;
               closure_1_5.dismiss();
-              if (tmp2(4889)()) {
+              if (tmp2(4996)()) {
                 applyArgumentsResult();
                 c4 = 3;
               } else {
                 c3 = 1;
                 c4 = 1;
-                const obj4 = { value: tmp2(7880).getNotificationAuthorizationStatus(), done: false };
+                const obj4 = { value: tmp2(6500).getNotificationAuthorizationStatus(), done: false };
                 return obj4;
               }
             }
@@ -79,8 +79,8 @@ class AuthManager extends tmp3 {
             closure_129_0();
           }
           const obj6 = { onComplete: closure_129_0 };
-          const result = applyArgumentsResult(17726).showPushNotificationPromptModal(obj6);
-          const obj = applyArgumentsResult(17726);
+          const result = applyArgumentsResult(17893).showPushNotificationPromptModal(obj6);
+          const obj = applyArgumentsResult(17893);
         } catch (tmp19) {
           c4 = tmp;
           throw tmp19;
@@ -107,18 +107,18 @@ class AuthManager extends tmp3 {
     };
     applyArgumentsResult.handleRegisterComplete = function handleRegisterComplete() {
       if (!obj.hasDeferredInvite()) {
-        applyArgumentsResult(13793).setNewUser(constants.ORGANIC_REGISTERED);
-        const tmpResult = applyArgumentsResult(13793);
+        applyArgumentsResult(13553).setNewUser(constants.ORGANIC_REGISTERED);
+        const tmpResult = applyArgumentsResult(13553);
       }
-      obj = applyArgumentsResult(10430);
+      obj = applyArgumentsResult(10499);
       const result = MobileOnboardingFrictionExperimentDefault.trackMobileOnboardingFrictionExposure("AuthManager");
-      applyArgumentsResult(13707).startOnboarding();
-      const tmpResult2 = applyArgumentsResult(13707);
+      applyArgumentsResult(13465).startOnboarding();
+      const tmpResult2 = applyArgumentsResult(13465);
     };
     applyArgumentsResult.handleLoginWithConnection = function handleLoginWithConnection() {
       const result = applyArgumentsResult.handlePushNotificationOptIn(() => {
-        closure_1_0(8602).transitionToGuild(closure_1_7);
-        const obj = closure_1_0(8602);
+        closure_1_0(8896).transitionToGuild(closure_1_7);
+        const obj = closure_1_0(8896);
         closure_1_1(572).dispatch({ type: "DEFERRED_INVITE_SHOW" });
       });
     };

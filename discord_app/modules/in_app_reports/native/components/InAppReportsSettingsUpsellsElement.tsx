@@ -1,16 +1,16 @@
-// === Module 14700: InAppReportsSettingsUpsellsElement ===
+// === Module 14791: InAppReportsSettingsUpsellsElement ===
 
-// Module 14700 (InAppReportsSettingsUpsellsElement)
+// Module 14791 (InAppReportsSettingsUpsellsElement)
 import nativeDefault from "native" /* 575 */;
-import useMountEffectDefault from "useMountEffect" /* 5605 */;
-import AppAnalyticsUtilsDefault from "AppAnalyticsUtils" /* 6014 */;
-import openUserSettings from "openUserSettings" /* 8110 */;
-import in_app_reports_ReportUtils from "in_app_reports/ReportUtils" /* 8197 */;
-import SettingsIcon from "SettingsIcon" /* 10456 */;
-import InAppReportsUpsellsTableRowDefault from "InAppReportsUpsellsTableRow" /* 14694 */;
+import AppAnalyticsUtilsDefault from "AppAnalyticsUtils" /* 5533 */;
+import useMountEffectDefault from "useMountEffect" /* 5679 */;
+import openUserSettings from "openUserSettings" /* 8164 */;
+import in_app_reports_ReportUtils from "in_app_reports/ReportUtils" /* 8217 */;
+import SettingsIcon from "SettingsIcon" /* 10521 */;
+import InAppReportsUpsellsTableRowDefault from "InAppReportsUpsellsTableRow" /* 14785 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
-import ChannelStore from "ChannelStore" /* 4893 */;
+import ChannelStore from "ChannelStore" /* 5000 */;
 
 require = fn;
 function SettingsUpsellsTableRow(arg0) {
@@ -40,7 +40,7 @@ const Constants = fn(1071);
 ({ AnalyticEvents: metroImportDefault, UserSettingsSections: closure_8 } = Constants);
 const jsxProd = fn(21);
 ({ jsx: closure_9, jsxs: closure_10 } = jsxProd);
-const createStyles = fn(5044);
+const createStyles = fn(5151);
 let obj2 = { container: { paddingHorizontal: nativeDefault.space.PX_16 }, settingsContainer: null, goToSettingsText: null };
 let obj3 = { paddingHorizontal: nativeDefault.space.PX_16 };
 obj2.settingsContainer = { width: "100%", marginBottom: nativeDefault.space.PX_8 };

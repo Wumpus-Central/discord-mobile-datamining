@@ -1,29 +1,29 @@
-// === Module 9658: PremiumUpsellAlert ===
+// === Module 9962: PremiumUpsellAlert ===
 
-// Module 9658 (PremiumUpsellAlert)
+// Module 9962 (PremiumUpsellAlert)
 import initialize from "initialize" /* 504 */;
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1112 */;
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1257 */;
-import PremiumUtils from "PremiumUtils" /* 2175 */;
-import createStyles2 from "createStyles" /* 5044 */;
-import useThemeDefault from "useTheme" /* 5253 */;
-import Text_Text from "Text/Text" /* 5635 */;
-import FastImageDefault from "FastImage" /* 5731 */;
-import UserSettingsActionCreatorsDefault from "UserSettingsActionCreators" /* 6019 */;
-import TableSwitchRow from "TableSwitchRow" /* 7550 */;
-import usePremiumTrialOffer from "usePremiumTrialOffer" /* 9137 */;
-import _modDef9588 from "module_9588" /* 9588 */;
-import _modDef9589 from "module_9589" /* 9589 */;
-import useMessageMaxLengthDefault from "useMessageMaxLength" /* 9641 */;
-import _modDef9686 from "module_9686" /* 9686 */;
-import _modDef9687 from "module_9687" /* 9687 */;
-import _modDef9688 from "module_9688" /* 9688 */;
-import _modDef9689 from "module_9689" /* 9689 */;
-import _modDef9690 from "module_9690" /* 9690 */;
-import _modDef9691 from "module_9691" /* 9691 */;
-import _modDef9692 from "module_9692" /* 9692 */;
-import _modDef9694 from "module_9694" /* 9694 */;
+import PremiumUtils from "PremiumUtils" /* 2176 */;
+import createStyles2 from "createStyles" /* 5151 */;
+import UserSettingsActionCreatorsDefault from "UserSettingsActionCreators" /* 5539 */;
+import Text_Text from "Text/Text" /* 5670 */;
+import FastImageDefault from "FastImage" /* 5864 */;
+import useThemeDefault from "useTheme" /* 5956 */;
+import usePremiumTrialOffer from "usePremiumTrialOffer" /* 5960 */;
+import TableSwitchRow from "TableSwitchRow" /* 7610 */;
+import useMessageMaxLengthDefault from "useMessageMaxLength" /* 9872 */;
+import _modDef9884 from "module_9884" /* 9884 */;
+import _modDef9885 from "module_9885" /* 9885 */;
+import _modDef9990 from "module_9990" /* 9990 */;
+import _modDef9991 from "module_9991" /* 9991 */;
+import _modDef9992 from "module_9992" /* 9992 */;
+import _modDef9993 from "module_9993" /* 9993 */;
+import _modDef9994 from "module_9994" /* 9994 */;
+import _modDef9995 from "module_9995" /* 9995 */;
+import _modDef9996 from "module_9996" /* 9996 */;
+import _modDef9998 from "module_9998" /* 9998 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
 import UnsyncedUserSettingsStore from "UnsyncedUserSettingsStore" /* 1194 */;
@@ -94,7 +94,7 @@ function GlobalEmojiUpsell(arg0) {
     }
   }
   const obj5 = { alertWidth, upsellItem: null };
-  const obj6 = { image: _modDef9588, title: null, description: null };
+  const obj6 = { image: _modDef9884, title: null, description: null };
   const intl4 = util.intl;
   obj6.title = intl4.string(util.t.UNtcBV);
   obj6.description = formatResult1;
@@ -103,7 +103,7 @@ function GlobalEmojiUpsell(arg0) {
 }
 function AnimatedEmojiUpsell(alertWidth) {
   const obj = { alertWidth: alertWidth.alertWidth, upsellItem: null };
-  const obj2 = { image: _modDef9589, title: null, description: null };
+  const obj2 = { image: _modDef9885, title: null, description: null };
   const intl = util.intl;
   obj2.title = intl.string(util.t.F6rmyq);
   const intl2 = util.intl;
@@ -125,9 +125,9 @@ function PremiumGuildIdentityUpsell(alertWidth) {
   const obj2 = { alertWidth: alertWidth.alertWidth, imageStyle: legacyClassComponentStyles.largerUpsellImage, upsellItem: null };
   const tmp5 = useThemeDefault();
   if (obj3.isThemeDark(tmp5)) {
-    let tmp4Result = _modDef9686;
+    let tmp4Result = _modDef9990;
   } else {
-    tmp4Result = _modDef9687;
+    tmp4Result = _modDef9991;
   }
   const obj4 = { image: tmp4Result, title: null, description: null };
   const intl = util.intl;
@@ -139,7 +139,7 @@ function PremiumGuildIdentityUpsell(alertWidth) {
 }
 function CustomProfilesUpsell(alertWidth) {
   const obj2 = { alertWidth: alertWidth.alertWidth, imageStyle: createStyles2.useLegacyClassComponentStyles(closure_16).customProfileUpsellImage, upsellItem: null };
-  const obj3 = { image: _modDef9688, title: null, description: null };
+  const obj3 = { image: _modDef9992, title: null, description: null };
   const intl = util.intl;
   obj3.title = intl.string(util.t.rTY76D);
   const intl2 = util.intl;
@@ -177,9 +177,9 @@ function LongerMessageUpsell(alertWidth) {
   const tmp5 = useThemeDefault();
   const tmp6 = useMessageMaxLengthDefault();
   if (obj3.isThemeDark(tmp5)) {
-    let tmp4Result = _modDef9689;
+    let tmp4Result = _modDef9993;
   } else {
-    tmp4Result = _modDef9690;
+    tmp4Result = _modDef9994;
   }
   const obj4 = { image: tmp4Result, title: null, description: null };
   const intl = util.intl;
@@ -194,9 +194,9 @@ function GuildCapUpsell(alertWidth) {
   const obj2 = { alertWidth: alertWidth.alertWidth, imageStyle: legacyClassComponentStyles.largerUpsellImage, upsellItem: null };
   const tmp5 = useThemeDefault();
   if (obj3.isThemeDark(tmp5)) {
-    let tmp4Result = _modDef9691;
+    let tmp4Result = _modDef9995;
   } else {
-    tmp4Result = _modDef9692;
+    tmp4Result = _modDef9996;
   }
   const obj4 = { image: tmp4Result, title: null, description: null };
   const intl = util.intl;
@@ -292,7 +292,7 @@ class PremiumUpsellAlert {
     obj25.confirmColor = initialUpsellKey(closure_2[41]).ButtonColors.GREEN;
     obj25.confirmText = getNitroText;
     obj25.renderConfirmIcon = function renderConfirmIcon() {
-      const obj = { source: _modDef9694, style: legacyClassComponentStyles.nitroWheel, resizeMode: "contain" };
+      const obj = { source: _modDef9998, style: legacyClassComponentStyles.nitroWheel, resizeMode: "contain" };
       if (constants2.GLOBAL_EMOJI !== initialUpsellKey) {
         if (constants2.ANIMATED_EMOJI !== initialUpsellKey) {
           if (constants2.CUSTOM_PROFILES !== initialUpsellKey) {
@@ -399,10 +399,10 @@ const PremiumConstants = fn(1390);
 ({ PremiumSubscriptionSKUs: closure_8, PremiumTypes: closure_9 } = PremiumConstants);
 const Constants = fn(1071);
 ({ AnalyticEvents: closure_10, UpsellTypes: closure_11 } = Constants);
-const getIcons = fn(9659).getIcons;
+const getIcons = fn(9963).getIcons;
 const jsxProd = fn(21);
 ({ jsx: map1, jsxs: closure_14, Fragment: closure_15 } = jsxProd);
-const createStyles = fn(5044);
+const createStyles = fn(5151);
 let obj2 = { carousel: { alignItems: "center" }, upsellContainer: { alignItems: "center" }, premiumUpsellContainer: { alignItems: "center", paddingHorizontal: 8 }, nitroWheel: { width: 32, height: 32, marginVertical: -8 }, upsellImage: { height: 80, width: 120 }, upsellTitle: { marginBottom: 8, textAlign: "center" }, premiumUpsellTitle: { marginVertical: nativeDefault.space.PX_8, textAlign: "center" }, upsellDescription: { textAlign: "center" }, premiumUpsellDescription: { textAlign: "center" }, pageIndicatorStyle: { marginTop: 16 }, largerUpsellImage: { height: 154, width: 226 }, customProfileUpsellImage: { width: 240, height: 194 }, loadingIndicator: { height: 170 }, customAppIconUpsellLightImage: null, customAppIconsUpsellImage: null };
 let obj3 = { marginVertical: nativeDefault.space.PX_8, textAlign: "center" };
 obj2.customAppIconUpsellLightImage = { borderColor: nativeDefault.colors.BACKGROUND_BASE_LOWEST, borderWidth: 2 };
@@ -432,7 +432,7 @@ UpsellItem.prototype["render"] = function render() {
   obj.children = items1;
   return gesture(View, obj);
 };
-UpsellItem.contextType = fn(5105).ThemeContext;
+UpsellItem.contextType = fn(5212).ThemeContext;
 UpsellItem.defaultProps = { isInitial: false };
 let c27 = 500;
 let c28 = 32;

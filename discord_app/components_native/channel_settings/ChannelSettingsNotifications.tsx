@@ -1,39 +1,39 @@
-// === Module 10669: ChannelSettingsNotifications ===
+// === Module 10737: ChannelSettingsNotifications ===
 
-// Module 10669 (ChannelSettingsNotifications)
+// Module 10737 (ChannelSettingsNotifications)
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1112 */;
-import Text_Text from "Text/Text" /* 5635 */;
-import useChannelName from "useChannelName" /* 5660 */;
-import AppAnalyticsUtilsDefault from "AppAnalyticsUtils" /* 6014 */;
-import Stack_Stack from "Stack/Stack" /* 6116 */;
-import TableRowGroup from "TableRowGroup" /* 6141 */;
-import TableRow from "TableRow" /* 6145 */;
-import NotificationSettingsUtils from "NotificationSettingsUtils" /* 7472 */;
-import NotificationSettingsModalActionCreatorsDefault from "NotificationSettingsModalActionCreators" /* 7477 */;
-import TableSwitchRow from "TableSwitchRow" /* 7550 */;
-import Form from "Form" /* 8089 */;
-import MutedUntilText from "MutedUntilText" /* 10675 */;
+import AppAnalyticsUtilsDefault from "AppAnalyticsUtils" /* 5533 */;
+import Stack_Stack from "Stack/Stack" /* 5669 */;
+import Text_Text from "Text/Text" /* 5670 */;
+import useChannelName from "useChannelName" /* 5766 */;
+import TableRow from "TableRow" /* 6756 */;
+import TableRowGroup from "TableRowGroup" /* 6847 */;
+import NotificationSettingsUtils from "NotificationSettingsUtils" /* 7515 */;
+import NotificationSettingsModalActionCreatorsDefault from "NotificationSettingsModalActionCreators" /* 7520 */;
+import TableSwitchRow from "TableSwitchRow" /* 7610 */;
+import Form from "Form" /* 8143 */;
+import MutedUntilText from "MutedUntilText" /* 10743 */;
 import noop from "module_19" /* 19 */;
-import ChannelStore from "ChannelStore" /* 4893 */;
-import GuildMemberCountStore from "GuildMemberCountStore" /* 5665 */;
-import RelationshipStore from "RelationshipStore" /* 4986 */;
-import UserGuildSettingsStore from "UserGuildSettingsStore" /* 6168 */;
+import ChannelStore from "ChannelStore" /* 5000 */;
+import GuildMemberCountStore from "GuildMemberCountStore" /* 5534 */;
+import RelationshipStore from "RelationshipStore" /* 5093 */;
+import UserGuildSettingsStore from "UserGuildSettingsStore" /* 6006 */;
 import UserStore from "UserStore" /* 1388 */;
 
 const MutedUntilTextDefault = MutedUntilText;
 
 require = fn;
-const ChannelRecord = fn(4897);
+const ChannelRecord = fn(5004);
 ({ isGuildTextChannelType: closure_4, CHANNEL_ELIGIBLE_FOR_UNREAD_SETTING: hasOwnProperty } = ChannelRecord);
 const Constants = fn(1071);
 ({ AnalyticEvents: closure_11, UserNotificationSettings: closure_12, ChannelTypes: map1, SettingsPaneTypes: closure_14, MAX_MEMBERS_NOTIFY_ALL_MESSAGES: closure_15 } = Constants);
-const UnreadSetting = fn(6169).UnreadSetting;
+const UnreadSetting = fn(6007).UnreadSetting;
 let closure_17 = fn(1081).ChannelNotificationSettingsFlags;
 const jsxProd = fn(21);
 ({ jsx: closure_18, Fragment: closure_19, jsxs: closure_20 } = jsxProd);
 const hybrid = "hybrid";
-const createStyles = fn(5044);
+const createStyles = fn(5151);
 let obj2 = { screenContainer: { flex: 1, backgroundColor: nativeDefault.colors.BACKGROUND_BASE_LOWER, paddingTop: nativeDefault.space.PX_16 }, stackPadding: null };
 let obj3 = { flex: 1, backgroundColor: nativeDefault.colors.BACKGROUND_BASE_LOWER, paddingTop: nativeDefault.space.PX_16 };
 obj2.stackPadding = { paddingHorizontal: nativeDefault.modules.mobile.TABLE_ROW_PADDING };
@@ -170,7 +170,7 @@ prototype["renderMuteSection"] = function renderMuteSection() {
     const obj6 = { children: null };
     items[1] = null;
     obj6.children = items;
-    return set(closure_1_19, obj6);
+    return closure_1_20(closure_1_19, obj6);
   } else {
     const obj7 = { muteConfig: props.muteConfig, type: null };
     if (channel.type === constants3.GUILD_CATEGORY) {
@@ -248,7 +248,7 @@ prototype["renderNotificationSettings"] = function renderNotificationSettings() 
       tmp31 = guildMuted;
     }
     const obj3 = { disabled: tmp31, label: stringResult, subLabel: stringResult1, value: constants2.NULL };
-    items = [collapsedCategories(tmp7(7254).TableRadioRow, obj3), , ];
+    items = [collapsedCategories(tmp7(6848).TableRadioRow, obj3), , ];
     let tmp33 = muted;
     if (!muted) {
       tmp33 = guildMuted;
@@ -256,16 +256,16 @@ prototype["renderNotificationSettings"] = function renderNotificationSettings() 
     const obj4 = { disabled: tmp33, value: constants2.ONLY_MENTIONS, label: null };
     const intl13 = tmp7(1112).intl;
     obj4.label = intl13.string(tmp7(1112).t["BENn/6"]);
-    items[1] = collapsedCategories(tmp7(7254).TableRadioRow, obj4);
+    items[1] = collapsedCategories(tmp7(6848).TableRadioRow, obj4);
     if (!muted) {
       muted = guildMuted;
     }
     const obj5 = { disabled: muted, value: constants2.NO_MESSAGES, label: null };
     const intl14 = tmp7(1112).intl;
     obj5.label = intl14.string(tmp7(1112).t.CtVGyQ);
-    items[2] = collapsedCategories(tmp7(7254).TableRadioRow, obj5);
+    items[2] = collapsedCategories(tmp7(6848).TableRadioRow, obj5);
     obj2.children = items;
-    return set(tmp7(7252).TableRadioGroup, obj2);
+    return dependencyMap(tmp7(6845).TableRadioGroup, obj2);
   } else {
     let tmp15 = messageNotifications;
     if (useNewNotifications) {
@@ -288,7 +288,7 @@ prototype["renderNotificationSettings"] = function renderNotificationSettings() 
     }
     obj6.disabled = tmp20;
     obj6.value = constants2.NULL;
-    const items1 = [collapsedCategories(tmp7(7254).TableRadioRow, obj6), , , , ];
+    const items1 = [collapsedCategories(tmp7(6848).TableRadioRow, obj6), , , , ];
     const obj8 = { label: null, disabled: null, subLabel: null, value: null };
     const intl7 = tmp7(1112).intl;
     obj8.label = intl7.string(tmp7(1112).t["n/bTaY"]);
@@ -307,7 +307,7 @@ prototype["renderNotificationSettings"] = function renderNotificationSettings() 
     }
     obj8.subLabel = stringResult2;
     obj8.value = constants2.ALL_MESSAGES;
-    items1[1] = collapsedCategories(tmp7(7254).TableRadioRow, obj8);
+    items1[1] = collapsedCategories(tmp7(6848).TableRadioRow, obj8);
     if (useNewNotifications) {
       const obj9 = { label: null, disabled: null, value: null };
       const intl9 = tmp7(1112).intl;
@@ -318,7 +318,7 @@ prototype["renderNotificationSettings"] = function renderNotificationSettings() 
       }
       obj9.disabled = tmp25;
       obj9.value = hybrid;
-      const items2 = [collapsedCategories(tmp7(7254).TableRadioRow, obj9, hybrid)];
+      const items2 = [collapsedCategories(tmp7(6848).TableRadioRow, obj9, hybrid)];
       let items3 = items2;
     } else {
       items3 = [];
@@ -333,7 +333,7 @@ prototype["renderNotificationSettings"] = function renderNotificationSettings() 
     }
     obj10.disabled = tmp27;
     obj10.value = constants2.ONLY_MENTIONS;
-    items1[3] = collapsedCategories(tmp7(7254).TableRadioRow, obj10);
+    items1[3] = collapsedCategories(tmp7(6848).TableRadioRow, obj10);
     const obj19 = { label: null, disabled: null, value: null };
     const intl11 = tmp7(1112).intl;
     obj19.label = intl11.string(tmp7(1112).t.CtVGyQ);
@@ -343,9 +343,9 @@ prototype["renderNotificationSettings"] = function renderNotificationSettings() 
     }
     obj19.disabled = tmp28;
     obj19.value = constants2.NO_MESSAGES;
-    items1[4] = collapsedCategories(tmp7(7254).TableRadioRow, obj19);
+    items1[4] = collapsedCategories(tmp7(6848).TableRadioRow, obj19);
     obj.children = items1;
-    return set(tmp7(7252).TableRadioGroup, obj);
+    return dependencyMap(tmp7(6845).TableRadioGroup, obj);
   }
 };
 prototype["render"] = function render() {
@@ -395,12 +395,12 @@ prototype["render"] = function render() {
     items[2] = tmp9Result;
     items[3] = tmp5;
     obj6.children = items;
-    obj5.children = set(Stack_Stack.Stack, obj6);
+    obj5.children = dependencyMap(Stack_Stack.Stack, obj6);
     tmp9Result2 = collapsedCategories(Form.Form, obj5);
   }
   return tmp9Result2;
 };
-ChannelSettingsNotifications.contextType = fn(5105).ThemeContext;
+ChannelSettingsNotifications.contextType = fn(5212).ThemeContext;
 const size = fn(2);
 let result = size.fileFinishedImporting("components_native/channel_settings/ChannelSettingsNotifications.tsx");
 

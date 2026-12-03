@@ -1,10 +1,10 @@
-// === Module 20098: useIntegrationPermissionCommandSearch ===
+// === Module 20279: useIntegrationPermissionCommandSearch ===
 
-// Module 20098 (useIntegrationPermissionCommandSearch)
-import IntegrationPermissionSearchUtils from "IntegrationPermissionSearchUtils" /* 20093 */;
+// Module 20279 (useIntegrationPermissionCommandSearch)
+import IntegrationPermissionSearchUtils from "IntegrationPermissionSearchUtils" /* 20274 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
-import IntegrationPermissionStore from "IntegrationPermissionStore" /* 20077 */;
+import IntegrationPermissionStore from "IntegrationPermissionStore" /* 20258 */;
 
 require = fn;
 function commandTerms(id) {
@@ -35,7 +35,7 @@ export function useIntegrationPermissionCommandSearch() {
     let hasItem = null == integration_types.integration_types;
     if (!hasItem) {
       integration_types = integration_types.integration_types;
-      hasItem = integration_types.includes(stateFromStoresObject(5659).ApplicationIntegrationType.GUILD_INSTALL);
+      hasItem = integration_types.includes(stateFromStoresObject(7791).ApplicationIntegrationType.GUILD_INSTALL);
     }
     if (hasItem) {
       let tmp4 = null == integration_types.contexts;
@@ -43,7 +43,7 @@ export function useIntegrationPermissionCommandSearch() {
         const contexts = integration_types.contexts;
         let hasItem1;
         if (contexts != null) {
-          hasItem1 = contexts.includes(stateFromStoresObject(2119).InteractionContextType.GUILD);
+          hasItem1 = contexts.includes(stateFromStoresObject(2120).InteractionContextType.GUILD);
         }
         tmp4 = hasItem1;
       }

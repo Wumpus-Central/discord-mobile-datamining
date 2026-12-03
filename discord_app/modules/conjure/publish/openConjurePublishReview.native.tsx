@@ -1,7 +1,7 @@
-// === Module 18482: openConjurePublishReview ===
+// === Module 18649: openConjurePublishReview ===
 
-// Module 18482 (openConjurePublishReview)
-import showConjurePublishSheetDefault from "showConjurePublishSheet" /* 18483 */;
+// Module 18649 (openConjurePublishReview)
+import showConjurePublishSheetDefault from "showConjurePublishSheet" /* 18650 */;
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/conjure/publish/openConjurePublishReview.native.tsx");

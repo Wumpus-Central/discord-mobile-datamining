@@ -1,6 +1,6 @@
-// === Module 14308: GameProfileCommunitiesMobileExperiment ===
+// === Module 14329: GameProfileCommunitiesMobileExperiment ===
 
-// Module 14308 (GameProfileCommunitiesMobileExperiment)
+// Module 14329 (GameProfileCommunitiesMobileExperiment)
 import ApexExperiment from "ApexExperiment" /* 1452 */;
 import size from "module_2" /* 2 */;
 

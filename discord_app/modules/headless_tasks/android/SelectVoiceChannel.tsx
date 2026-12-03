@@ -1,12 +1,12 @@
-// === Module 20497: SelectVoiceChannel ===
+// === Module 20677: SelectVoiceChannel ===
 
-// Module 20497 (SelectVoiceChannel)
-import transitionToChannel from "transitionToChannel" /* 6127 */;
-import SelectedChannelActionCreatorsDefault from "SelectedChannelActionCreators" /* 6798 */;
-import PrivateChannelCallUtils from "PrivateChannelCallUtils" /* 8451 */;
-import HeadlessTaskUtilsDefault from "HeadlessTaskUtils" /* 20490 */;
-import ChannelStore from "ChannelStore" /* 4893 */;
-import RTCConnectionStore from "RTCConnectionStore" /* 5852 */;
+// Module 20677 (SelectVoiceChannel)
+import transitionToChannel from "transitionToChannel" /* 5710 */;
+import SelectedChannelActionCreatorsDefault from "SelectedChannelActionCreators" /* 5980 */;
+import PrivateChannelCallUtils from "PrivateChannelCallUtils" /* 9013 */;
+import HeadlessTaskUtilsDefault from "HeadlessTaskUtils" /* 20670 */;
+import ChannelStore from "ChannelStore" /* 5000 */;
+import RTCConnectionStore from "RTCConnectionStore" /* 5361 */;
 
 require = fn;
 const size = fn(2);

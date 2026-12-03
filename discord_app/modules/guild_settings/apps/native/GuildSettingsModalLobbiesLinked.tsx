@@ -1,8 +1,8 @@
-// === Module 20106: GuildSettingsModalLobbiesLinked ===
+// === Module 20287: GuildSettingsModalLobbiesLinked ===
 
-// Module 20106 (GuildSettingsModalLobbiesLinked)
+// Module 20287 (GuildSettingsModalLobbiesLinked)
 import noop from "module_19" /* 19 */;
-import RelationshipStore from "RelationshipStore" /* 4986 */;
+import RelationshipStore from "RelationshipStore" /* 5093 */;
 import UserStore from "UserStore" /* 1388 */;
 
 const require = globalThis.__r;
@@ -11,10 +11,10 @@ const require = fn;
 function SyncingToGamesItem(channels) {
   channels = channels.channels;
   const isOnlySection = channels.isOnlySection;
-  dependencyMap = channels(1502).useNavigation();
-  let obj = channels(1502);
+  dependencyMap = channels(1503).useNavigation();
+  let obj = channels(1503);
   const tmp = channels;
-  const getOrFetchApplication = channels(7516).useGetOrFetchApplication(channels.applicationId);
+  const getOrFetchApplication = channels(7572).useGetOrFetchApplication(channels.applicationId);
   let tmp5Result = null;
   if (0 !== channels.length) {
     let name;
@@ -26,11 +26,11 @@ function SyncingToGamesItem(channels) {
       hasIcons: true,
       children: channels.map((id) => {
           const channel = id;
-          let obj = { label: channels(5660).computeChannelName(id, UserStore, RelationshipStore), icon: null, arrow: true, onPress: null };
+          let obj = { label: channels(5766).computeChannelName(id, UserStore, RelationshipStore), icon: null, arrow: true, onPress: null };
           const obj3 = { IconComponent: null };
-          const obj2 = channels(5660);
-          obj3.IconComponent = channels(7097).getChannelIconComponent(id);
-          obj.icon = closure_1_6(channels(6145).TableRow.Icon, obj3);
+          const obj2 = channels(5766);
+          obj3.IconComponent = channels(6655).getChannelIconComponent(id);
+          obj.icon = closure_1_6(channels(6756).TableRow.Icon, obj3);
           obj.onPress = function onPress() {
             const obj = { channel, numScreensToPop: null };
             let num = 1;
@@ -43,10 +43,10 @@ function SyncingToGamesItem(channels) {
             obj.numScreensToPop = num;
             closure_2.push(GuildSettingsSections.EDIT_LINKED_LOBBY, obj);
           };
-          return closure_1_6(channels(6145).TableRow, obj, id.id);
+          return closure_1_6(channels(6756).TableRow, obj, id.id);
         })
     };
-    tmp5Result = closure_6(tmp(6141).TableRowGroup, obj3);
+    tmp5Result = closure_6(tmp(6847).TableRowGroup, obj3);
   }
   return tmp5Result;
 }

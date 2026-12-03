@@ -1,7 +1,7 @@
-// === Module 8284: GuildMemberSafetySearchUtils ===
+// === Module 9679: GuildMemberSafetySearchUtils ===
 
-// Module 8284 (GuildMemberSafetySearchUtils)
-import ApplicationCommandUtils from "ApplicationCommandUtils" /* 8185 */;
+// Module 9679 (GuildMemberSafetySearchUtils)
+import ApplicationCommandUtils from "ApplicationCommandUtils" /* 8204 */;
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/guild_mod_dash_member_safety/GuildMemberSafetySearchUtils.tsx");

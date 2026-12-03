@@ -1,6 +1,6 @@
-// === Module 4860: BraintreeStore ===
+// === Module 4967: BraintreeStore ===
 
-// Module 4860 (BraintreeStore)
+// Module 4967 (BraintreeStore)
 import initializeDefault from "initialize" /* 504 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import HTTPUtils from "HTTPUtils" /* 1286 */;

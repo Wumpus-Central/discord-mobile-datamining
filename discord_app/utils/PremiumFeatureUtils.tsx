@@ -1,7 +1,7 @@
-// === Module 9693: PremiumFeatureUtils ===
+// === Module 9997: PremiumFeatureUtils ===
 
-// Module 9693 (PremiumFeatureUtils)
-import PremiumTypeUtils from "PremiumTypeUtils" /* 2110 */;
+// Module 9997 (PremiumFeatureUtils)
+import PremiumTypeUtils from "PremiumTypeUtils" /* 2111 */;
 import OverridePremiumTypeStore from "OverridePremiumTypeStore" /* 1389 */;
 
 require = fn;
@@ -20,7 +20,7 @@ function getUserMaxFileSize(currentUser) {
       PremiumTypeUtils;
     }
     if (currentUser.premiumType === TIER_2.TIER_2) {
-      const nitroFileUploadLimitBytes = getNitroFileUploadLimitBytes(8130);
+      const nitroFileUploadLimitBytes = getNitroFileUploadLimitBytes(6477);
       getNitroFileUploadLimitBytes = nitroFileUploadLimitBytes.getNitroFileUploadLimitBytes;
       obj = { location: "getUserMaxFileSize" };
       let fileSize = getNitroFileUploadLimitBytes(obj);

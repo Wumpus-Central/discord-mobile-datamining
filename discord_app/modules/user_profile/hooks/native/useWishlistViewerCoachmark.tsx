@@ -1,7 +1,7 @@
-// === Module 15043: useWishlistViewerCoachmark ===
+// === Module 15562: useWishlistViewerCoachmark ===
 
-// Module 15043 (useWishlistViewerCoachmark)
-import dismissible_content from "dismissible_content" /* 4877 */;
+// Module 15562 (useWishlistViewerCoachmark)
+import dismissible_content from "dismissible_content" /* 4984 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
 

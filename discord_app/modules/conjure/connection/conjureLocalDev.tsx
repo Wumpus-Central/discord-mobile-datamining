@@ -1,6 +1,6 @@
-// === Module 7676: conjureLocalDev ===
+// === Module 7723: conjureLocalDev ===
 
-// Module 7676 (conjureLocalDev)
+// Module 7723 (conjureLocalDev)
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/conjure/connection/conjureLocalDev.tsx");

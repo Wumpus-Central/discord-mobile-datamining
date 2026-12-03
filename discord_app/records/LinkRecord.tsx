@@ -1,6 +1,6 @@
-// === Module 8950: LinkRecord ===
+// === Module 8917: LinkRecord ===
 
-// Module 8950 (LinkRecord)
+// Module 8917 (LinkRecord)
 import Record from "Record" /* 1408 */;
 
 const Routes = fn(1071).Routes;

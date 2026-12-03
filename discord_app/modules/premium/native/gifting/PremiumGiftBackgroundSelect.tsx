@@ -1,17 +1,17 @@
-// === Module 11319: PremiumGiftBackgroundSelect ===
+// === Module 10351: PremiumGiftBackgroundSelect ===
 
-// Module 11319 (PremiumGiftBackgroundSelect)
+// Module 10351 (PremiumGiftBackgroundSelect)
 import nativeDefault from "native" /* 575 */;
 import native from "native" /* 1187 */;
-import useWindowDimensionsDefault from "useWindowDimensions" /* 1496 */;
-import _mod1655 from "module_1655" /* 1655 */;
-import timing_timing from "timing/timing" /* 5254 */;
-import NativeGiftContext from "NativeGiftContext" /* 11144 */;
-import PremiumGiftBackgroundAnimationDefault from "PremiumGiftBackgroundAnimation" /* 11320 */;
+import useWindowDimensionsDefault from "useWindowDimensions" /* 1497 */;
+import _mod1656 from "module_1656" /* 1656 */;
+import timing_timing from "timing/timing" /* 5696 */;
+import NativeGiftContext from "NativeGiftContext" /* 10251 */;
+import PremiumGiftBackgroundAnimationDefault from "PremiumGiftBackgroundAnimation" /* 10352 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
 
-const module_1655 = _mod1655;
+const module_1656 = _mod1656;
 
 require = fn;
 class GiftBackgroundSelect {
@@ -110,8 +110,8 @@ class GiftBackgroundSelect {
 }
 const jsxProd = fn(21);
 ({ jsx: hasOwnProperty, Fragment: closure_6, jsxs: metroImportDefault } = jsxProd);
-let closure_8 = module_1655.createAnimatedComponent(fn(17).ScrollView);
-const createStyles = fn(5044);
+let closure_8 = module_1656.createAnimatedComponent(fn(17).ScrollView);
+const createStyles = fn(5151);
 let obj = { scrollView: { flex: 1, marginTop: nativeDefault.space.PX_24 }, contentContainer: { justifyContent: "center" } };
 const React6 = createStyles.createStyles(obj);
 let closure_10 = { code: "(function PremiumGiftBackgroundSelectTsx1(){let[STANDARD_EASING,withTiming,visibility]=this.__closure;const animationSettings={easing:STANDARD_EASING,duration:100};return{opacity:withTiming(visibility.get()?1:0,animationSettings)};})" };

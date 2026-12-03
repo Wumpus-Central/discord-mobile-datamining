@@ -1,6 +1,6 @@
-// === Module 11825: useChatViewPointerEvents ===
+// === Module 11459: useChatViewPointerEvents ===
 
-// Module 11825 (useChatViewPointerEvents)
+// Module 11459 (useChatViewPointerEvents)
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/chat/native/useChatViewPointerEvents.android.tsx");

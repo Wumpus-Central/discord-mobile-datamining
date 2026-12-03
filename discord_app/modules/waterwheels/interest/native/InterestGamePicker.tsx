@@ -1,44 +1,44 @@
-// === Module 18059: InterestGamePicker ===
+// === Module 18227: InterestGamePicker ===
 
-// Module 18059 (InterestGamePicker)
+// Module 18227 (InterestGamePicker)
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1112 */;
-import useSafeAreaInsetsDefault from "useSafeAreaInsets" /* 1630 */;
-import _modDef1655 from "module_1655" /* 1655 */;
-import _modDef2656 from "module_2656" /* 2656 */;
-import AccessibilityAnnouncer2 from "AccessibilityAnnouncer" /* 5053 */;
-import timing_timing from "timing/timing" /* 5254 */;
-import timingPresets from "timingPresets" /* 5257 */;
-import HapticUtils from "HapticUtils" /* 5260 */;
-import ToastActionCreatorsDefault from "ToastActionCreators" /* 5726 */;
-import GameAutocompleteUtils from "GameAutocompleteUtils" /* 7176 */;
-import useKeyboardIsOpenDefault from "useKeyboardIsOpen" /* 7299 */;
-import useMeasuredLayoutDefault from "useMeasuredLayout" /* 8488 */;
-import useGame2 from "useGame" /* 8720 */;
-import useGameRecordsDefault from "useGameRecords" /* 14576 */;
-import GameCoverDefault from "GameCover" /* 18044 */;
-import InterestPickerPerformance from "InterestPickerPerformance" /* 18048 */;
-import InterestTileEdgeDefault from "InterestTileEdge" /* 18062 */;
-import useInterestGameSearchDefault from "useInterestGameSearch" /* 18064 */;
-import useInterestRowVisibilityDefault from "useInterestRowVisibility" /* 18065 */;
-import InterestSearchShadowDefault from "InterestSearchShadow" /* 18067 */;
-import InterestGameTrayDefault from "InterestGameTray" /* 18068 */;
+import useSafeAreaInsetsDefault from "useSafeAreaInsets" /* 1631 */;
+import _modDef1656 from "module_1656" /* 1656 */;
+import _modDef2710 from "module_2710" /* 2710 */;
+import AccessibilityAnnouncer2 from "AccessibilityAnnouncer" /* 5160 */;
+import HapticUtils from "HapticUtils" /* 5581 */;
+import timing_timing from "timing/timing" /* 5696 */;
+import ToastActionCreatorsDefault from "ToastActionCreators" /* 5859 */;
+import timingPresets from "timingPresets" /* 6597 */;
+import GameAutocompleteUtils from "GameAutocompleteUtils" /* 6734 */;
+import useKeyboardIsOpenDefault from "useKeyboardIsOpen" /* 6893 */;
+import useMeasuredLayoutDefault from "useMeasuredLayout" /* 8762 */;
+import useGame2 from "useGame" /* 9263 */;
+import useGameRecordsDefault from "useGameRecords" /* 14667 */;
+import GameCoverDefault from "GameCover" /* 18212 */;
+import InterestPickerPerformance from "InterestPickerPerformance" /* 18216 */;
+import InterestTileEdgeDefault from "InterestTileEdge" /* 18230 */;
+import useInterestGameSearchDefault from "useInterestGameSearch" /* 18232 */;
+import useInterestRowVisibilityDefault from "useInterestRowVisibility" /* 18233 */;
+import InterestSearchShadowDefault from "InterestSearchShadow" /* 18235 */;
+import InterestGameTrayDefault from "InterestGameTray" /* 18236 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
-import AccessibilityStore from "AccessibilityStore" /* 5045 */;
-import GameStore from "GameStore" /* 2142 */;
+import AccessibilityStore from "AccessibilityStore" /* 5152 */;
+import GameStore from "GameStore" /* 2143 */;
 
 const require = globalThis.__r;
 
 require = fn;
 get_ActivityIndicator = fn(17);
 ({ Keyboard: hasOwnProperty, PixelRatio: closure_6, Pressable: metroImportDefault, View: closure_8 } = get_ActivityIndicator);
-const InterestGamePickerConstants = fn(18045);
+const InterestGamePickerConstants = fn(18213);
 ({ FIRST_RUN_TRAY_ENTER: closure_11, FIRST_RUN_TRAY_EXIT: closure_12, FOOTER_BORDER_WIDTH: map1, GRID_COLUMNS: closure_14, GRID_GAP: closure_15, MAX_SELECTIONS: closure_16, MIN_SELECTIONS: closure_17, SCREEN_HORIZONTAL_PADDING: closure_18, GRID_SELECTED_BORDER_WIDTH: closure_19, GRID_SELECTED_GAP_WIDTH: closure_20, TILE_ASPECT_RATIO: closure_21, TRAY_ENTER_MS: closure_22, TRAY_EXIT_MS: closure_23 } = InterestGamePickerConstants);
 const AnalyticEvents = fn(1071).AnalyticEvents;
 const jsxProd = fn(21);
 ({ jsx: closure_25, jsxs: closure_26, Fragment: closure_27 } = jsxProd);
-const createStyles = fn(5044);
+const createStyles = fn(5151);
 let closure_28 = createStyles.createStyles((borderRadius, minWidth) => {
   const obj = { screen: { flex: 1 }, body: { flex: 1, backgroundColor: nativeDefault.colors.BACKGROUND_BASE_LOWEST }, header: null, skip: null, content: null, empty: null, intro: null, subtitle: null, search: null, searchField: null, navLeading: null, navTitle: null, navActions: null, grid: null, gridRow: null, tileWrapper: null, selectedGlow: null, tile: null, selected: null, selectedInner: null, status: null, footerPosition: null, footer: null, footerContent: null, footerActions: null, nextButton: null };
   const obj2 = { flex: 1, backgroundColor: nativeDefault.colors.BACKGROUND_BASE_LOWEST };
@@ -95,9 +95,9 @@ let closure_31 = noop.memo(function StaticInterestGameTile(game) {
   dependencyMap = context;
   items = [game.id, context];
   const callback = noop.useCallback(() => _undefined3(_undefined.id), items);
-  const sharedValue = require("module_1655").useSharedValue(0);
+  const sharedValue = require("module_1656").useSharedValue(0);
   c3 = sharedValue;
-  const obj = require("module_1655");
+  const obj = require("module_1656");
   const items1 = [closure_29, selected, sharedValue];
   _require = undefined;
   importDefault = undefined;
@@ -121,8 +121,8 @@ let closure_31 = noop.memo(function StaticInterestGameTile(game) {
   InterestGamePickerTsx1.__closure = items2;
   InterestGamePickerTsx1.__workletHash = 14342270959027;
   InterestGamePickerTsx1.__initData = tmp6;
-  const animatedStyle = require("module_1655").useAnimatedStyle(InterestGamePickerTsx1);
-  const obj2 = require("module_1655");
+  const animatedStyle = require("module_1656").useAnimatedStyle(InterestGamePickerTsx1);
+  const obj2 = require("module_1656");
   const items3 = [closure_30, unavailable, reduceMotion, require("timing/timing").withTiming, require("timingPresets").timingFast];
   _require = undefined;
   importDefault = undefined;
@@ -150,11 +150,11 @@ let closure_31 = noop.memo(function StaticInterestGameTile(game) {
   InterestGamePickerTsx2.__initData = tmp10;
   const obj3 = { accessibilityLabel: game.name, accessibilityRole: "button", accessibilityState: { disabled: unavailable, selected }, accessibilityHint: null, onPress: null, onPressIn: null, onPressOut: null, style: null, children: null };
   let formatToPlainStringResult;
-  const animatedStyle1 = require("module_1655").useAnimatedStyle(InterestGamePickerTsx2);
+  const animatedStyle1 = require("module_1656").useAnimatedStyle(InterestGamePickerTsx2);
   if (unavailable) {
     const intl = tmp(1112).intl;
     const obj4 = { count: max, max };
-    formatToPlainStringResult = intl.formatToPlainString(_modDef2656.v9v0uY, obj4);
+    formatToPlainStringResult = intl.formatToPlainString(_modDef2710.v9v0uY, obj4);
   }
   obj3.accessibilityHint = formatToPlainStringResult;
   obj3.onPress = function onPress() {
@@ -180,7 +180,7 @@ let closure_31 = noop.memo(function StaticInterestGameTile(game) {
   const obj7 = { style: null, children: closure_25(GameCoverDefault, { game, width, performanceTracker, gridPosition, onReady: callback }) };
   const items6 = [styles.screen, animatedStyle1];
   obj7.style = items6;
-  const items7 = [closure_25(_modDef1655.View, obj7), closure_25(InterestTileEdgeDefault, { radius, style: animatedStyle })];
+  const items7 = [closure_25(_modDef1656.View, obj7), closure_25(InterestTileEdgeDefault, { radius, style: animatedStyle })];
   obj6.children = items7;
   const items8 = [closure_26(closure_8, obj6), ];
   if (selected) {
@@ -267,7 +267,7 @@ export default function InterestGamePicker(catalog) {
       const obj2 = {};
       const merged = Object.assign(_undefined2);
       const merged1 = Object.assign(arg0);
-      obj2.sample_rate = c0(18048).COVER_LOAD_SAMPLE_RATE;
+      obj2.sample_rate = c0(18216).COVER_LOAD_SAMPLE_RATE;
       return c1(1257).track(callback1.WATERWHEELS_INTEREST_COVER_LOADED, obj2);
     }, (arg0) => {
       const merged = Object.assign(_undefined2);
@@ -587,8 +587,8 @@ export default function InterestGamePicker(catalog) {
   const interestScrollHeader = require("InterestScrollHeader").useInterestScrollHeader(tmp6ResultResult.onScroll);
   ({ scrollY, onScroll } = interestScrollHeader);
   const tmp4Result9 = require("InterestScrollHeader");
-  sharedValue = require("module_1655").useSharedValue(0);
-  const tmp4Result10 = require("module_1655");
+  sharedValue = require("module_1656").useSharedValue(0);
+  const tmp4Result10 = require("module_1656");
   const items19 = [onSelect, stateFromStores, sharedValue, first1, nativeDefault];
   _require = undefined;
   importDefault = undefined;
@@ -626,12 +626,12 @@ export default function InterestGamePicker(catalog) {
   InterestGamePickerTsx3.__workletHash = 5612593946705;
   InterestGamePickerTsx3.__initData = tmp65;
   const items21 = [sharedValue, (length > 0 || flag) && !tmp19 && !first3, stateFromStores, flag];
-  const animatedStyle = require("module_1655").useAnimatedStyle(InterestGamePickerTsx3);
+  const animatedStyle = require("module_1656").useAnimatedStyle(InterestGamePickerTsx3);
   const effect4 = obj.useEffect(() => {
     if (stateFromStores) {
       let obj = { duration: 100 };
     } else if (flag) {
-      const obj2 = { duration: closure_52 ? closure_2_22 : closure_2_23 };
+      const obj2 = { duration: closure_52 ? closure_2_22 : set };
     } else {
       obj = closure_52 ? closure_2_11 : application_id;
     }
@@ -653,10 +653,10 @@ export default function InterestGamePicker(catalog) {
       const AccessibilityAnnouncer = AccessibilityAnnouncer2.AccessibilityAnnouncer;
       const intl = util.intl;
       const obj = { count: length, max };
-      AccessibilityAnnouncer.announce(intl.formatToPlainString(_modDef2656.v9v0uY, obj));
+      AccessibilityAnnouncer.announce(intl.formatToPlainString(_modDef2710.v9v0uY, obj));
     }
   }, items22);
-  const tmp4Result11 = require("module_1655");
+  const tmp4Result11 = require("module_1656");
   result1 = require("GameAutocompleteUtils").normalizeGameAutocompleteQuery(str);
   initialSelection.useRef(null);
   const items23 = [result1, isLoading, error, results, memo4.length, onSearch];
@@ -709,7 +709,7 @@ export default function InterestGamePicker(catalog) {
       }
     }
   }, items24);
-  closure_60 = tmp6(7329)((arg0) => {
+  closure_60 = tmp6(7244)((arg0) => {
     if (!closure_29.current) {
       callback();
       hasOwnProperty.dismiss();
@@ -721,7 +721,7 @@ export default function InterestGamePicker(catalog) {
           ref3.current = timestamp;
           const intl = util.intl;
           const obj = { count: max, max };
-          const formatToPlainStringResult = intl.formatToPlainString(_modDef2656.v9v0uY, obj);
+          const formatToPlainStringResult = intl.formatToPlainString(_modDef2710.v9v0uY, obj);
           const result = HapticUtils.triggerHapticFeedback(HapticUtils.HapticFeedbackTypes.NOTIFICATION_WARNING);
           const obj4 = { text: formatToPlainStringResult };
           ToastActionCreatorsDefault.open("INTEREST_GAME_PICKER_LIMIT", obj4);
@@ -855,7 +855,7 @@ export default function InterestGamePicker(catalog) {
   const obj19 = { style: tmp9.searchField, children: null };
   const obj20 = { ref: ref1, grow: false, spellCheck: false, autoComplete: "off", textContentType: "none", importantForAutofill: "no", accessibilityLabel: null, onChange: null, onFocus: null, onBlur: null, onSubmitEditing: null, placeholder: null };
   const intl2 = tmp4(1112).intl;
-  obj20.accessibilityLabel = intl2.string(_modDef2656["8Xenq+"]);
+  obj20.accessibilityLabel = intl2.string(_modDef2710["8Xenq+"]);
   obj20.onChange = tmp13[1];
   obj20.onFocus = function onFocus() {
     closure_17(true);
@@ -865,7 +865,7 @@ export default function InterestGamePicker(catalog) {
   obj20.onBlur = callback1;
   obj20.onSubmitEditing = callback5;
   const intl3 = tmp4(1112).intl;
-  obj20.placeholder = intl3.string(_modDef2656["8Xenq+"]);
+  obj20.placeholder = intl3.string(_modDef2710["8Xenq+"]);
   obj19.children = ref3(require("Search/SearchBar").SearchBar, obj20);
   items34[1] = ref3(performanceTracker, obj19);
   obj18.children = items34;
@@ -900,7 +900,7 @@ export default function InterestGamePicker(catalog) {
             items = [, ];
             ({ screen: arr[0], tileWrapper: arr[1] } = gridRow);
             obj2.style = items;
-            const items1 = [closure_25(c1(18061), obj2), closure_25(c1(18062), { radius })];
+            const items1 = [closure_25(c1(18229), obj2), closure_25(c1(18230), { radius })];
             obj.children = items1;
             return stateFromStores(first, obj, arg1);
           })
@@ -912,7 +912,7 @@ export default function InterestGamePicker(catalog) {
     }
     const items35 = [arr, ];
     const obj24 = { count: num3 * tmp27, tileWidth: roundToNearestPixelResult1, columnGap: sum, radius: roundToNearestPixelResult };
-    items35[1] = tmp81(tmp6(18063), obj24);
+    items35[1] = tmp81(tmp6(18231), obj24);
     obj22.children = items35;
     tmp79Result = tmp79(tmp80, obj22);
   }
@@ -921,12 +921,12 @@ export default function InterestGamePicker(catalog) {
     const obj25 = { style: tmp9.empty, children: null };
     const obj26 = { variant: "body-sm/semibold", color: "text-muted", style: tmp9.subtitle, children: null };
     const intl5 = tmp4(1112).intl;
-    obj26.children = intl5.string(tmp6(2656).w5cRz0);
-    const items37 = [tmp81(tmp4(5635).Heading, obj26), ];
+    obj26.children = intl5.string(tmp6(2710).w5cRz0);
+    const items37 = [tmp81(tmp4(5670).Heading, obj26), ];
     const obj27 = { variant: "body-sm/semibold", color: "text-muted", style: tmp9.subtitle, children: null };
     const intl6 = tmp4(1112).intl;
-    obj27.children = intl6.string(tmp6(2656).Khsqzs);
-    items37[1] = tmp81(tmp4(5635).Text, obj27);
+    obj27.children = intl6.string(tmp6(2710).Khsqzs);
+    items37[1] = tmp81(tmp4(5670).Text, obj27);
     obj25.children = items37;
     tmp79Result3 = tmp79(tmp80, obj25);
   }
@@ -935,15 +935,15 @@ export default function InterestGamePicker(catalog) {
     const obj28 = { style: tmp9.status, children: null };
     const obj29 = { variant: "body-lg/normal", color: "text-muted", style: tmp9.subtitle, children: null };
     const intl7 = tmp4(1112).intl;
-    const tmp6Result3 = tmp6(2656);
+    const tmp6Result3 = tmp6(2710);
     obj29.children = intl7.string(stateFromStores2 ? tmp6Result3["+np3yH"] : tmp6Result3.V7UsE0);
-    const items38 = [tmp81(tmp4(5635).Text, obj29), ];
+    const items38 = [tmp81(tmp4(5670).Text, obj29), ];
     let tmp81Result = catalog.length > 0;
     if (tmp81Result) {
       const obj30 = { onPress: callback6, size: "sm", text: null, variant: "secondary" };
       const intl8 = tmp4(1112).intl;
       obj30.text = intl8.string(tmp4(1112).t["5911Lb"]);
-      tmp81Result = tmp81(tmp4(5642).Button, obj30);
+      tmp81Result = tmp81(tmp4(5684).Button, obj30);
     }
     items38[1] = tmp81Result;
     obj28.children = items38;
@@ -964,7 +964,7 @@ export default function InterestGamePicker(catalog) {
       setGridRevealed = tmp6ResultResult.setGridRevealed;
     }
     obj31.onRevealedChange = setGridRevealed;
-    const tmp6Result4 = tmp6(18060);
+    const tmp6Result4 = tmp6(18228);
     obj31.children = roundToNearestPixelResult1 > 0 && memo5.map((arr, index) => {
       closure_0 = index;
       const obj = {
@@ -1021,7 +1021,7 @@ export default function InterestGamePicker(catalog) {
   obj21.children = items36;
   items33[2] = stateFromStores(performanceTracker, obj21);
   obj13.children = items33;
-  items30[1] = stateFromStores(_modDef1655.ScrollView, obj13);
+  items30[1] = stateFromStores(_modDef1656.ScrollView, obj13);
   obj6.children = items30;
   const items39 = [stateFromStores(performanceTracker, obj6), ];
   const obj32 = { accessibilityElementsHidden: !((length > 0 || flag) && !tmp19 && !first3), importantForAccessibility: null, pointerEvents: null, style: null, children: null };
@@ -1065,7 +1065,7 @@ export default function InterestGamePicker(catalog) {
   obj35.children = items42;
   obj33.children = stateFromStores(performanceTracker, obj35);
   obj32.children = ref3(performanceTracker, obj33);
-  items39[1] = ref3(_modDef1655.View, obj32);
+  items39[1] = ref3(_modDef1656.View, obj32);
   obj5.children = items39;
   return stateFromStores(performanceTracker, obj5);
 };

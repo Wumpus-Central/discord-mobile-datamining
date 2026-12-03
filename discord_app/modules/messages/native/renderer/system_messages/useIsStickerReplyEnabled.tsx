@@ -1,9 +1,9 @@
-// === Module 14391: useIsStickerReplyEnabled ===
+// === Module 8395: useIsStickerReplyEnabled ===
 
-// Module 14391 (useIsStickerReplyEnabled)
-import ThreadHooks from "ThreadHooks" /* 7629 */;
-import GuildMemberStore from "GuildMemberStore" /* 4956 */;
-import PermissionStore from "PermissionStore" /* 4976 */;
+// Module 8395 (useIsStickerReplyEnabled)
+import ThreadHooks from "ThreadHooks" /* 7675 */;
+import GuildMemberStore from "GuildMemberStore" /* 5063 */;
+import PermissionStore from "PermissionStore" /* 5083 */;
 import UserStore from "UserStore" /* 1388 */;
 
 require = fn;

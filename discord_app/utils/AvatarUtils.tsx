@@ -8,11 +8,11 @@ import AvatarDecorationConstants from "AvatarDecorationConstants" /* 1415 */;
 import utils_AvatarUtils from "utils/AvatarUtils" /* 1417 */;
 import ImageLoaderUtils from "ImageLoaderUtils" /* 1449 */;
 import _modDef1490 from "module_1490" /* 1490 */;
-import ForceSdrEmojisStickersExperiment from "ForceSdrEmojisStickersExperiment" /* 2026 */;
-import NumberUtils from "NumberUtils" /* 2027 */;
-import AvatarDecorationUtils from "AvatarDecorationUtils" /* 2106 */;
-import CollectiblesAssetUtils from "CollectiblesAssetUtils" /* 2108 */;
-import _modDef2109 from "module_2109" /* 2109 */;
+import ForceSdrEmojisStickersExperiment from "ForceSdrEmojisStickersExperiment" /* 2027 */;
+import NumberUtils from "NumberUtils" /* 2028 */;
+import AvatarDecorationUtils from "AvatarDecorationUtils" /* 2107 */;
+import CollectiblesAssetUtils from "CollectiblesAssetUtils" /* 2109 */;
+import _modDef2110 from "module_2110" /* 2110 */;
 import Constants from "Constants" /* 1071 */;
 import PlatformUtils from "PlatformUtils" /* 1380 */;
 import size from "module_2" /* 2 */;
@@ -357,7 +357,7 @@ function getApplicationIconURL(guildMember) {
     }
     let tmp6;
     if (fallbackAvatar) {
-      tmp6 = _modDef2109;
+      tmp6 = _modDef2110;
     }
     return tmp6;
   }

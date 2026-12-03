@@ -1,16 +1,16 @@
-// === Module 18992: GuildVoiceOrStageChannelRow ===
+// === Module 19163: GuildVoiceOrStageChannelRow ===
 
-// Module 18992 (GuildVoiceOrStageChannelRow)
+// Module 19163 (GuildVoiceOrStageChannelRow)
 import util from "util" /* 1112 */;
-import UserUtilsDefault from "UserUtils" /* 5100 */;
-import StageChannelParticipantStoreHooks from "StageChannelParticipantStoreHooks" /* 6862 */;
-import ChannelListLayout from "ChannelListLayout" /* 10645 */;
-import renderChannelBadge from "renderChannelBadge" /* 13247 */;
-import guild_channels_ChannelSubtitle from "guild_channels/ChannelSubtitle" /* 18993 */;
-import guild_channels_VoiceOrStageSummaryRowDefault from "guild_channels/VoiceOrStageSummaryRow" /* 18994 */;
-import GuildChannelRowDefault from "GuildChannelRow" /* 18996 */;
+import UserUtilsDefault from "UserUtils" /* 5207 */;
+import StageChannelParticipantStoreHooks from "StageChannelParticipantStoreHooks" /* 5996 */;
+import ChannelListLayout from "ChannelListLayout" /* 10713 */;
+import renderChannelBadge from "renderChannelBadge" /* 13001 */;
+import guild_channels_ChannelSubtitle from "guild_channels/ChannelSubtitle" /* 19164 */;
+import guild_channels_VoiceOrStageSummaryRowDefault from "guild_channels/VoiceOrStageSummaryRow" /* 19165 */;
+import GuildChannelRowDefault from "GuildChannelRow" /* 19167 */;
 import noop from "module_19" /* 19 */;
-import StageInstanceStore from "StageInstanceStore" /* 4898 */;
+import StageInstanceStore from "StageInstanceStore" /* 5005 */;
 
 require = fn;
 function GuildVoiceChannelSubtitle(channel) {
@@ -156,9 +156,9 @@ function GuildVoiceChannelExtras(arg0) {
   return <View style={tmp.subtitle}>{null}</View>;
 }
 const View = fn(17).View;
-const layout = fn(9020).CHANNEL_LIST_SEARCH_LAYOUT;
+const layout = fn(8995).CHANNEL_LIST_SEARCH_LAYOUT;
 const jsx = fn(21).jsx;
-const createStyles = fn(5044);
+const createStyles = fn(5151);
 let closure_8 = createStyles.createStyles({ users: { marginTop: 4 }, subtitle: { marginEnd: 16 }, trailing: { paddingVertical: 4, alignItems: "center", alignSelf: "center" } });
 const size = fn(2);
 const result = size.fileFinishedImporting("modules/search/native/components/list/rows/GuildVoiceOrStageChannelRow.tsx");

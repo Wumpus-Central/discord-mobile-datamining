@@ -1,12 +1,12 @@
-// === Module 17576: SponsoredContentPreferencesSetting ===
+// === Module 17743: SponsoredContentPreferencesSetting ===
 
-// Module 17576 (SponsoredContentPreferencesSetting)
+// Module 17743 (SponsoredContentPreferencesSetting)
 import Constants from "Constants" /* 1071 */;
 import util from "util" /* 1112 */;
-import _modDef2289 from "module_2289" /* 2289 */;
-import QuestsIcon from "QuestsIcon" /* 14304 */;
-import AdTopicOptOutClientExperiment from "AdTopicOptOutClientExperiment" /* 17572 */;
-import SettingBuilders from "SettingBuilders" /* 11972 */;
+import _modDef2313 from "module_2313" /* 2313 */;
+import QuestsIcon from "QuestsIcon" /* 14324 */;
+import AdTopicOptOutClientExperiment from "AdTopicOptOutClientExperiment" /* 17739 */;
+import SettingBuilders from "SettingBuilders" /* 11617 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;
@@ -14,7 +14,7 @@ const require = globalThis.__r;
 const route = SettingBuilders.createRoute({
   useTitle() {
     const intl = util.intl;
-    return intl.string(_modDef2289.XUj46U);
+    return intl.string(_modDef2313.XUj46U);
   },
   parent: null,
   IconComponent: QuestsIcon.QuestsIcon,

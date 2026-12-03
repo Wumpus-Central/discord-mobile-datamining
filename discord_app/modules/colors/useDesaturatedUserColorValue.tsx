@@ -1,10 +1,10 @@
-// === Module 16173: useDesaturatedUserColorValue ===
+// === Module 16284: useDesaturatedUserColorValue ===
 
-// Module 16173 (useDesaturatedUserColorValue)
+// Module 16284 (useDesaturatedUserColorValue)
 import _mod19 from "module_19" /* 19 */;
 import utils_ColorUtils from "utils/ColorUtils" /* 1089 */;
-import tinycolorDefault from "tinycolor" /* 6322 */;
-import AccessibilityStore from "AccessibilityStore" /* 5045 */;
+import tinycolorDefault from "tinycolor" /* 8250 */;
+import AccessibilityStore from "AccessibilityStore" /* 5152 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;

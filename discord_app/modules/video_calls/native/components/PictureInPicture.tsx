@@ -1,28 +1,28 @@
-// === Module 10026: PictureInPicture ===
+// === Module 9835: PictureInPicture ===
 
-// Module 10026 (PictureInPicture)
+// Module 9835 (PictureInPicture)
 import PlatformUtils from "PlatformUtils" /* 1380 */;
-import useWindowDimensionsDefault from "useWindowDimensions" /* 1496 */;
-import _mod1655 from "module_1655" /* 1655 */;
-import LegacyBaseButton from "LegacyBaseButton" /* 5304 */;
-import useSafeAreaInsetsKeyboardAwareDefault from "useSafeAreaInsetsKeyboardAware" /* 5619 */;
-import spring_spring from "spring/spring" /* 5645 */;
-import useShouldForcePipOrientation from "useShouldForcePipOrientation" /* 10027 */;
-import usePipDimensionsDefault from "usePipDimensions" /* 10030 */;
-import useIsViewingActivity from "useIsViewingActivity" /* 10031 */;
-import useDraggablePip from "useDraggablePip" /* 10032 */;
+import useWindowDimensionsDefault from "useWindowDimensions" /* 1497 */;
+import _mod1656 from "module_1656" /* 1656 */;
+import spring_spring from "spring/spring" /* 5681 */;
+import LegacyBaseButton from "LegacyBaseButton" /* 6923 */;
+import useSafeAreaInsetsKeyboardAwareDefault from "useSafeAreaInsetsKeyboardAware" /* 7252 */;
+import useShouldForcePipOrientation from "useShouldForcePipOrientation" /* 9836 */;
+import usePipDimensionsDefault from "usePipDimensions" /* 9839 */;
+import useIsViewingActivity from "useIsViewingActivity" /* 9840 */;
+import useDraggablePip from "useDraggablePip" /* 9841 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
 
-const _modDef1655 = _mod1655;
+const _modDef1656 = _mod1656;
 
 require = fn;
 get_ActivityIndicator = fn(17);
 ({ StyleSheet, View: hasOwnProperty } = get_ActivityIndicator);
-const toggleFocus = fn(10010).toggleFocus;
+const toggleFocus = fn(9813).toggleFocus;
 const PictureInPicturePositions = fn(1071).PictureInPicturePositions;
 const jsx = fn(21).jsx;
-const createStyles = fn(5044);
+const createStyles = fn(5151);
 let obj = { pipOuterContainer: null, pipInnerContainer: null, elevationShadow: null };
 const obj3 = {};
 const merged = Object.assign(StyleSheet.absoluteFillObject);
@@ -75,7 +75,7 @@ export default noop.memo(function PictureInPicture(preferredPosition) {
   PictureInPictureTsx2.__closure = items1;
   PictureInPictureTsx2.__workletHash = 16667877031596;
   PictureInPictureTsx2.__initData = tmp9;
-  const animatedStyle = _mod1655.useAnimatedStyle(PictureInPictureTsx2);
+  const animatedStyle = _mod1656.useAnimatedStyle(PictureInPictureTsx2);
   const isViewingActivity = useIsViewingActivity.useIsViewingActivity({ channelId: channel.id });
   const obj5 = { channelId: channel.id };
   const tmp3Result = useIsViewingActivity;
@@ -115,7 +115,7 @@ export default noop.memo(function PictureInPicture(preferredPosition) {
   }
   tmp3Result4 = PlatformUtils;
   items3[1] = elevationShadow;
-  obj8.children = jsx(_modDef1655.View, { style: items3, children: <hasOwnProperty>{children}</hasOwnProperty> });
+  obj8.children = jsx(_modDef1656.View, { style: items3, children: <hasOwnProperty>{children}</hasOwnProperty> });
   obj7.children = jsx(LegacyBaseButton.GestureDetector, { gesture, children: null });
   obj6.children = <hasOwnProperty ref={ref} style={tmp2.pipInnerContainer} pointerEvents="box-none" onLayout={function onLayout() {
     if (null != ref.current) {
@@ -126,6 +126,6 @@ export default noop.memo(function PictureInPicture(preferredPosition) {
       });
     }
   }}>{null}</hasOwnProperty>;
-  return jsx(_modDef1655.View, { style: null, pointerEvents: "box-none", children: null });
+  return jsx(_modDef1656.View, { style: null, pointerEvents: "box-none", children: null });
 });
 export const DEFAULT_PIP_POSITION = PictureInPicturePositions.TOP_LEFT;

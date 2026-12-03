@@ -1,10 +1,10 @@
-// === Module 18691: useConjureRemixSettingsRequest ===
+// === Module 18862: useConjureRemixSettingsRequest ===
 
-// Module 18691 (useConjureRemixSettingsRequest)
-import conjureSetupAsk from "conjureSetupAsk" /* 18663 */;
-import conjureRemixSettingsRequest from "conjureRemixSettingsRequest" /* 18665 */;
+// Module 18862 (useConjureRemixSettingsRequest)
+import conjureSetupAsk from "conjureSetupAsk" /* 18832 */;
+import conjureRemixSettingsRequest from "conjureRemixSettingsRequest" /* 18834 */;
 import noop from "module_19" /* 19 */;
-import ConjureSettingsStore from "ConjureSettingsStore" /* 7711 */;
+import ConjureSettingsStore from "ConjureSettingsStore" /* 7772 */;
 
 const require = globalThis.__r;
 
@@ -12,11 +12,11 @@ require = fn;
 const size = fn(2);
 const result = size.fileFinishedImporting("modules/conjure/remix/useConjureRemixSettingsRequest.tsx");
 
-export default function useConjureRemixSettingsRequest(projectId, arg1, askId) {
+export default function useConjureRemixSettingsRequest(projectId, projectEvent1, askId) {
   _require = projectId;
-  dependencyMap = arg1;
+  dependencyMap = projectEvent1;
   noop = askId;
-  items = [arg1];
+  items = [projectEvent1];
   const memo = noop.useMemo(() => conjureRemixSettingsRequest.conjureRemixSettingsRequest(closure_1), items);
   const conjureSettingsAskSource = require("conjureSettingsAsks").useConjureSettingsAskSource(projectId, memo, askId);
   const saved = conjureSettingsAskSource.saved;

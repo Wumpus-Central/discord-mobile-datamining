@@ -1,6 +1,6 @@
-// === Module 19824: defaultAvatar4 ===
+// === Module 20001: defaultAvatar4 ===
 
-// Module 19824 (defaultAvatar4)
+// Module 20001 (defaultAvatar4)
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/avatar/images/defaultAvatar4.tsx");

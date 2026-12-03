@@ -1,10 +1,10 @@
-// === Module 14449: EphemeralIndication ===
+// === Module 8540: EphemeralIndication ===
 
-// Module 14449 (EphemeralIndication)
+// Module 8540 (EphemeralIndication)
 import util from "util" /* 1112 */;
-import HelpdeskUtilsDefault from "HelpdeskUtils" /* 2189 */;
-import ApplicationCommandUserAppUtils from "ApplicationCommandUserAppUtils" /* 14450 */;
-import GuildAutomodMessageStore from "GuildAutomodMessageStore" /* 8231 */;
+import HelpdeskUtilsDefault from "HelpdeskUtils" /* 2190 */;
+import ApplicationCommandUserAppUtils from "ApplicationCommandUserAppUtils" /* 8541 */;
+import GuildAutomodMessageStore from "GuildAutomodMessageStore" /* 8310 */;
 
 require = fn;
 const Constants = fn(1071);

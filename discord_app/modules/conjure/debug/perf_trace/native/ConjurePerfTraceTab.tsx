@@ -1,21 +1,22 @@
-// === Module 18908: ConjurePerfTraceTab ===
+// === Module 19075: ConjurePerfTraceTab ===
 
-// Module 18908 (ConjurePerfTraceTab)
+// Module 19075 (ConjurePerfTraceTab)
 import nativeDefault from "native" /* 575 */;
 import v1 from "v1" /* 1270 */;
-import asyncRequireImpl from "asyncRequireImpl" /* 2121 */;
-import Text_Text from "Text/Text" /* 5635 */;
-import ModalActionCreatorsDefault from "ModalActionCreators" /* 6131 */;
-import Card from "Card" /* 6146 */;
-import ConjurePerfTraceLayout from "ConjurePerfTraceLayout" /* 7718 */;
-import FileManagerUtils from "FileManagerUtils" /* 9495 */;
-import ConjurePerfTraceFormat from "ConjurePerfTraceFormat" /* 18911 */;
-import ConjurePerfTraceStats from "ConjurePerfTraceStats" /* 18913 */;
-import ConjurePerfTraceList from "ConjurePerfTraceList" /* 18916 */;
+import asyncRequireImpl from "asyncRequireImpl" /* 2122 */;
+import Text_Text from "Text/Text" /* 5670 */;
+import ModalActionCreatorsDefault from "ModalActionCreators" /* 5717 */;
+import Card from "Card" /* 6758 */;
+import ConjurePerfTraceLayout from "ConjurePerfTraceLayout" /* 7779 */;
+import FileManagerUtils from "FileManagerUtils" /* 8740 */;
+import ConjurePerfTraceFormat from "ConjurePerfTraceFormat" /* 19078 */;
+import ConjurePerfTraceStats from "ConjurePerfTraceStats" /* 19081 */;
+import ConjurePerfTraceAgentCategories from "ConjurePerfTraceAgentCategories" /* 19083 */;
+import ConjurePerfTraceList from "ConjurePerfTraceList" /* 19087 */;
 import _slicedToArray from "module_32" /* 32 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import noop from "module_19" /* 19 */;
-import ConjureDebugStore from "ConjureDebugStore" /* 7695 */;
+import ConjureDebugStore from "ConjureDebugStore" /* 7759 */;
 
 require = fn;
 function PerfTraceRow(arg0) {
@@ -31,7 +32,7 @@ function PerfTraceRow(arg0) {
   const obj2 = {
     variant: "primary",
     onPress() {
-      ModalActionCreatorsDefault.pushLazy(asyncRequireImpl(18909, dependencyMap.paths), { projectId, traceId: trace.id }, "CONJURE_PERF_TRACE_MODAL");
+      ModalActionCreatorsDefault.pushLazy(asyncRequireImpl(19076, dependencyMap.paths), { projectId, traceId: trace.id }, "CONJURE_PERF_TRACE_MODAL");
     },
     accessibilityLabel: trace.name,
     children: null
@@ -39,7 +40,7 @@ function PerfTraceRow(arg0) {
   const obj3 = { style: tmp.rowBody, children: null };
   const obj4 = { style: tmp.rowTop, children: null };
   const obj5 = { status: null };
-  const tmp9 = trace(18915);
+  const tmp9 = trace(19086);
   obj5.status = ConjurePerfTraceLayout.perfTraceStatus(trace);
   items = [closure_8(tmp9, obj5), closure_8(Text_Text.Text, { variant: "body-sm/semibold", color: "text-default", style: tmp.rowName, lineClamp: 1, children: trace.name }), ];
   const obj8 = { variant: "body-xs/normal", color: "text-subtle", children: null };
@@ -65,7 +66,7 @@ function PerfTraceRow(arg0) {
 const View = fn(17).View;
 const jsxProd = fn(21);
 ({ jsx: closure_8, jsxs: closure_9 } = jsxProd);
-const createStyles = fn(5044);
+const createStyles = fn(5151);
 let obj2 = { list: { paddingHorizontal: nativeDefault.space.PX_16 }, placeholder: null, header: null, tools: null, search: null, rowSlot: null, rowBody: null, rowTop: null, rowName: null };
 let obj3 = { paddingHorizontal: nativeDefault.space.PX_16 };
 obj2.placeholder = { padding: nativeDefault.space.PX_16, gap: nativeDefault.space.PX_8 };
@@ -104,7 +105,7 @@ export default function ConjurePerfTraceTab(projectId) {
   }, items3);
   const items4 = [memo];
   const items5 = [projectId, memo];
-  const memo2 = noop.useMemo(() => ConjurePerfTraceStats.sumPerfTraceStats(memo), items4);
+  const memo2 = noop.useMemo(() => ConjurePerfTraceStats.sumPerfTraceStats(ConjurePerfTraceAgentCategories.AGENT_CATEGORY_SET, memo), items4);
   [][0] = projectId;
   const callback = noop.useCallback(() => {
     let combined = "conjure-traces-" + projectId + ".json";
@@ -173,7 +174,7 @@ export default function ConjurePerfTraceTab(projectId) {
               combined = tmp4;
               c1 = 1;
               dependencyMap = 1;
-              const obj6 = { value: combined(9495).clearFolder("cache", combined1), done: false };
+              const obj6 = { value: combined(8740).clearFolder("cache", combined1), done: false };
               return obj6;
             }
           } else if (1 === tmp4) {
@@ -187,7 +188,7 @@ export default function ConjurePerfTraceTab(projectId) {
             } else {
               c1 = 2;
               dependencyMap = 1;
-              const obj8 = { value: combined(9495).removeFile("cache", closure_128_1), done: false };
+              const obj8 = { value: combined(8740).removeFile("cache", closure_128_1), done: false };
               return obj8;
             }
           } else if (arg0 === 1) {
@@ -234,14 +235,14 @@ export default function ConjurePerfTraceTab(projectId) {
     const obj5 = { style: tmp.tools, children: null };
     let obj6 = { style: tmp.search, children: null };
     let obj7 = { accessibilityLabel: "Search traces", placeholder: "Search traces", size: "sm", onChange: tmp5[1] };
-    obj6.children = closure_8(tmp4(tmp3[24]).SearchBar, obj7);
+    obj6.children = closure_8(tmp4(tmp3[25]).SearchBar, obj7);
     const items7 = [closure_8(View, obj6), ];
-    let obj8 = { IconComponent: tmp4(tmp3[26]).DownloadIcon, onPress: callback, accessibilityLabel: "Export as JSON" };
-    items7[1] = closure_8(tmp2(tmp3[25]), obj8);
+    let obj8 = { IconComponent: tmp4(tmp3[27]).DownloadIcon, onPress: callback, accessibilityLabel: "Export as JSON" };
+    items7[1] = closure_8(tmp2(tmp3[26]), obj8);
     obj5.children = items7;
     const items8 = [closure_9(View, obj5), , ];
     const obj9 = { stats: memo2 };
-    items8[1] = closure_8(tmp2(tmp3[27]), obj9);
+    items8[1] = closure_8(tmp2(tmp3[28]), obj9);
     let tmp16Result = null;
     if (0 === memo1.length) {
       tmp16Result = closure_8(tmp4(tmp3[14]).Text, { variant: "body-sm/normal", color: "text-muted", children: "No traces match this search." });
@@ -253,11 +254,11 @@ export default function ConjurePerfTraceTab(projectId) {
     const obj10 = { paddingBottom: tmp2(tmp3[7]).space.PX_16 + stateFromStoresArray(first[20])().bottom };
     items9[1] = obj10;
     obj3.contentContainerStyle = items9;
-    tmp16Result2 = closure_8(tmp4(tmp3[23]).FlashList, obj3);
-    const tmp2Result = tmp2(tmp3[25]);
+    tmp16Result2 = closure_8(tmp4(tmp3[24]).FlashList, obj3);
+    const tmp2Result = tmp2(tmp3[26]);
   }
   return tmp16Result2;
 };
 export function openPerfTrace(projectId, traceId) {
-  ModalActionCreatorsDefault.pushLazy(asyncRequireImpl(18909, dependencyMap.paths), { projectId, traceId }, "CONJURE_PERF_TRACE_MODAL");
+  ModalActionCreatorsDefault.pushLazy(asyncRequireImpl(19076, dependencyMap.paths), { projectId, traceId }, "CONJURE_PERF_TRACE_MODAL");
 }

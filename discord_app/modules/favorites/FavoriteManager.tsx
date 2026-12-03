@@ -1,10 +1,12 @@
-// === Module 19910: FavoriteManager ===
+// === Module 20088: FavoriteManager ===
 
-// Module 19910 (FavoriteManager)
-import FavoritesUtils from "FavoritesUtils" /* 4918 */;
-import FavoritesActionCreators from "FavoritesActionCreators" /* 10743 */;
+// Module 20088 (FavoriteManager)
+import FavoritesUtils from "FavoritesUtils" /* 5025 */;
+import FavoritesActionCreators from "FavoritesActionCreators" /* 10573 */;
+import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
-import AutomaticLifecycleManager from "AutomaticLifecycleManager" /* 7476 */;
+import FavoriteStore from "FavoriteStore" /* 5003 */;
+import AutomaticLifecycleManager from "AutomaticLifecycleManager" /* 7519 */;
 
 require = fn;
 function handleChannelDelete(channel) {
@@ -31,7 +33,7 @@ function handleCategoryExpandAll(guildId) {
   obj = FavoritesUtils;
 }
 function handleLogout() {
-  React4(React3);
+  timestampProducer(hasOwnProperty);
 }
 function handleThreadMembersUpdate(arg0) {
   ({ id, addedMembers, removedMemberIds } = arg0);
@@ -99,12 +101,108 @@ function handleThreadMemberUpdate(joinTimestamp) {
     result.catch(NOOP);
   }
 }
-const FavoritesGuildSuggestionsStore = fn(17939);
-({ NO_SUGGESTIONS: c3, setFavoritesGuildSuggestions: closure_4 } = FavoritesGuildSuggestionsStore);
+function handleThreadUpdate() {
+  const self = this;
+  const apply = closure_18.apply;
+  if (typeof apply === "unknown") {
+    let applyArgumentsResult = HermesBuiltin.applyArguments(self);
+  } else {
+    applyArgumentsResult = apply(self, arguments);
+  }
+  return applyArgumentsResult;
+}
+let closure_18 = async function _handleThreadUpdate(arg0) {
+  let channel = arg0;
+  c4 = 0;
+  c5 = 0;
+  c3 = 0;
+  let iter = (async (arg0) => {
+    if (c5 === 2) {
+      c5 = 3;
+      throw new TypeError("Generator functions may not be called on executing generators");
+    } else if (tmp6 === 3) {
+      if (arg0 === 1) {
+        throw value;
+      } else if (arg0 === 2) {
+        const obj3 = { value, done: true };
+        return obj3;
+      } else {
+        return { value: "JSON", done: "JSON" };
+      }
+    } else {
+      try {
+        c5 = 2;
+        if (0 === c4) {
+          if (arg0 === 1) {
+            c5 = 3;
+            throw value;
+          } else if (arg0 === 2) {
+            c5 = 3;
+            const obj4 = { value, done: true };
+            return obj4;
+          } else {
+            closure_2 = tmp3;
+            closure_1 = tmp17;
+            let channel2;
+            channel2 = channel.channel;
+            c4 = 1;
+            c5 = 1;
+            return { value: "formatToPlainString", done: true };
+          }
+        } else {
+          if (1 === tmp7) {
+            if (arg0 === 1) {
+              c5 = 3;
+              throw value;
+            } else if (arg0 === 2) {
+              c5 = 3;
+              const obj5 = { value, done: true };
+              return obj5;
+            } else if (channel2.isArchivedThread()) {
+              if (closure_130_4.isFavorite(channel2.id)) {
+                c3 = 1;
+                c4 = 3;
+                c5 = 1;
+                const obj6 = { value: closure_130_0(closure_130_1[5]).pruneInactiveFavoriteThreads(), done: false };
+                return obj6;
+              }
+            }
+          } else {
+            if (2 === tmp7) {
+              c3 = 0;
+            } else if (arg0 === 1) {
+              c5 = 3;
+              throw value;
+            } else if (arg0 !== 2) {
+              c3 = 0;
+            }
+            c3 = 0;
+            c5 = 3;
+            const obj = { value, done: true };
+            return obj;
+          }
+          c5 = 3;
+        }
+      } catch (tmp16) {
+        if (tmp4 === c3) {
+          c5 = tmp2;
+          throw tmp16;
+        } else {
+          c4 = tmp;
+        }
+        tmp17 = c3;
+      }
+    }
+  })();
+  iter.next();
+  return iter;
+};
+const FavoritesGuildSuggestionsStore = fn(18107);
+({ NO_SUGGESTIONS: hasOwnProperty, setFavoritesGuildSuggestions: closure_6 } = FavoritesGuildSuggestionsStore);
 const NOOP = fn(1071).NOOP;
 const prototype = function FavoriteManager() {
   const applyArgumentsResult = HermesBuiltin.applyArguments(new.target, new.target);
-  applyArgumentsResult.actions = { CHANNEL_DELETE: handleChannelDelete, CATEGORY_COLLAPSE: handleCategoryCollapse, CATEGORY_EXPAND: handleCategoryExpand, CATEGORY_COLLAPSE_ALL: handleCategoryCollapseAll, CATEGORY_EXPAND_ALL: handleCategoryExpandAll, LOGOUT: handleLogout, THREAD_CREATE: handleThreadCreate, THREAD_MEMBERS_UPDATE: handleThreadMembersUpdate, THREAD_MEMBER_UPDATE: handleThreadMemberUpdate };
+  applyArgumentsResult.actions = { CHANNEL_DELETE: handleChannelDelete, CATEGORY_COLLAPSE: handleCategoryCollapse, CATEGORY_EXPAND: handleCategoryExpand, CATEGORY_COLLAPSE_ALL: handleCategoryCollapseAll, CATEGORY_EXPAND_ALL: handleCategoryExpandAll, LOGOUT: handleLogout, THREAD_CREATE: handleThreadCreate, THREAD_MEMBERS_UPDATE: handleThreadMembersUpdate, THREAD_MEMBER_UPDATE: handleThreadMemberUpdate, THREAD_UPDATE: handleThreadUpdate };
   return applyArgumentsResult;
 }.prototype;
 class prototype extends tmp3 {

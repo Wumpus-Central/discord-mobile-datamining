@@ -1,15 +1,15 @@
-// === Module 11495: useConjurePublishProgressLabel ===
+// === Module 10639: useConjurePublishProgressLabel ===
 
-// Module 11495 (useConjurePublishProgressLabel)
-import _modDef4246 from "module_4246" /* 4246 */;
+// Module 10639 (useConjurePublishProgressLabel)
+import _modDef4353 from "module_4353" /* 4353 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
-import ConjurePublishStatusStore from "ConjurePublishStatusStore" /* 7707 */;
+import ConjurePublishStatusStore from "ConjurePublishStatusStore" /* 7725 */;
 
 const require = globalThis.__r;
 
 const require = fn;
-let obj = { preparing: _modDef4246.GQeas1, approval: _modDef4246["TkHHD+"], approved_by_grant: _modDef4246["9+kNt8"], setup: _modDef4246["F+AxgM"], build: _modDef4246.oQeMIy, deploy: _modDef4246.LqZvZ2, discord: _modDef4246.LFcGAT, activating: _modDef4246.ff1Fq1 };
+let obj = { preparing: _modDef4353.GQeas1, approval: _modDef4353["TkHHD+"], approved_by_grant: _modDef4353["9+kNt8"], setup: _modDef4353["F+AxgM"], build: _modDef4353.oQeMIy, deploy: _modDef4353.LqZvZ2, discord: _modDef4353.LFcGAT, activating: _modDef4353.ff1Fq1 };
 const size = fn(2);
 const result = size.fileFinishedImporting("modules/conjure/publish/useConjurePublishProgressLabel.tsx");
 
@@ -42,9 +42,9 @@ export default function useConjurePublishProgressLabel(arg0) {
     const obj2 = { action: null, detail: null };
     const intl2 = tmp(1112).intl;
     obj2.action = intl2.string(obj[stateFromStores.stage]);
-    obj2.detail = tmp(11496).formatElapsed(tmp4[0] - stateFromStores.stageStartedAt);
-    formatToPlainStringResult = intl.formatToPlainString(stateFromStores(4246)["ndkR+x"], obj2);
-    const tmpResult = tmp(11496);
+    obj2.detail = tmp(10640).formatElapsed(tmp4[0] - stateFromStores.stageStartedAt);
+    formatToPlainStringResult = intl.formatToPlainString(stateFromStores(4353)["ndkR+x"], obj2);
+    const tmpResult = tmp(10640);
   }
   return formatToPlainStringResult;
 };

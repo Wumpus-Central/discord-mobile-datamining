@@ -1,18 +1,18 @@
-// === Module 13327: SearchTabsLayoutStore ===
+// === Module 13077: SearchTabsLayoutStore ===
 
-// Module 13327 (SearchTabsLayoutStore)
+// Module 13077 (SearchTabsLayoutStore)
 import initializeDefault from "initialize" /* 504 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
-import SmartSearchUtils from "SmartSearchUtils" /* 13298 */;
-import SmartSearchResultsStoreDefault from "SmartSearchResultsStore" /* 13299 */;
-import SmartSearchTypes from "SmartSearchTypes" /* 13300 */;
-import SearchUtils from "SearchUtils" /* 13302 */;
-import ChannelStore from "ChannelStore" /* 4893 */;
-import SearchMessageStore from "SearchMessageStore" /* 6954 */;
-import SearchGuildChannelTabStore from "SearchGuildChannelTabStore" /* 13328 */;
-import SearchMemberTabStore from "SearchMemberTabStore" /* 13329 */;
-import SearchPeopleTabStore from "SearchPeopleTabStore" /* 13330 */;
-import SearchQueryStore from "SearchQueryStore" /* 13309 */;
+import SmartSearchUtils from "SmartSearchUtils" /* 13052 */;
+import SmartSearchResultsStoreDefault from "SmartSearchResultsStore" /* 13053 */;
+import SmartSearchTypes from "SmartSearchTypes" /* 13054 */;
+import SearchUtils from "SearchUtils" /* 13057 */;
+import ChannelStore from "ChannelStore" /* 5000 */;
+import SearchMessageStore from "SearchMessageStore" /* 8200 */;
+import SearchGuildChannelTabStore from "SearchGuildChannelTabStore" /* 13078 */;
+import SearchMemberTabStore from "SearchMemberTabStore" /* 13079 */;
+import SearchPeopleTabStore from "SearchPeopleTabStore" /* 13080 */;
+import SearchQueryStore from "SearchQueryStore" /* 13064 */;
 
 require = fn;
 function handleSearchQuery(searchContext) {
@@ -194,7 +194,7 @@ function computeLayoutForAll() {
   return flag;
 }
 SmartSearchResultsStoreDefault;
-const SearchConstants = fn(9020);
+const SearchConstants = fn(8995);
 ({ SearchTabs: closure_10, SEARCH_TYPE_TO_SEARCH_INITIAL_TABS: closure_11, SEARCH_TYPE_TO_SEARCH_RESULT_TABS: closure_12 } = SearchConstants);
 let closure_13 = [];
 const map = new Map();

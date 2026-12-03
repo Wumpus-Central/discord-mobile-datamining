@@ -1,6 +1,6 @@
-// === Module 7432: PhoneVerificationActionCreators ===
+// === Module 7345: PhoneVerificationActionCreators ===
 
-// Module 7432 (PhoneVerificationActionCreators)
+// Module 7345 (PhoneVerificationActionCreators)
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import size from "module_2" /* 2 */;
 

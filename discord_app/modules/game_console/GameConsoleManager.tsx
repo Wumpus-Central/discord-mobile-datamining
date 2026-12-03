@@ -1,23 +1,23 @@
-// === Module 19757: GameConsoleManager ===
+// === Module 19934: GameConsoleManager ===
 
-// Module 19757 (GameConsoleManager)
+// Module 19934 (GameConsoleManager)
 import LoggerDefault from "Logger" /* 3 */;
 import _modDef38 from "module_38" /* 38 */;
 import util from "util" /* 1112 */;
 import GlobalUtils from "GlobalUtils" /* 1256 */;
-import Timers from "Timers" /* 4888 */;
-import AudioActionCreatorsDefault from "AudioActionCreators" /* 5997 */;
-import GameConsoleActionCreators from "GameConsoleActionCreators" /* 10513 */;
-import GameConsoleAlertUtilsDefault from "GameConsoleAlertUtils" /* 10517 */;
-import _modDef19758 from "module_19758" /* 19758 */;
+import Timers from "Timers" /* 4995 */;
+import AudioActionCreatorsDefault from "AudioActionCreators" /* 5514 */;
+import GameConsoleActionCreators from "GameConsoleActionCreators" /* 14185 */;
+import GameConsoleAlertUtilsDefault from "GameConsoleAlertUtils" /* 14189 */;
+import _modDef19935 from "module_19935" /* 19935 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
-import MediaEngineStore from "MediaEngineStore" /* 2133 */;
-import RTCConnectionStore from "RTCConnectionStore" /* 5852 */;
-import SessionsStore from "SessionsStore" /* 5854 */;
-import VoiceStateStore from "VoiceStateStore" /* 5692 */;
-import GameConsoleStore from "GameConsoleStore" /* 5853 */;
-import AutomaticLifecycleManager from "AutomaticLifecycleManager" /* 7476 */;
+import MediaEngineStore from "MediaEngineStore" /* 2134 */;
+import RTCConnectionStore from "RTCConnectionStore" /* 5361 */;
+import SessionsStore from "SessionsStore" /* 5356 */;
+import VoiceStateStore from "VoiceStateStore" /* 5357 */;
+import GameConsoleStore from "GameConsoleStore" /* 5355 */;
+import AutomaticLifecycleManager from "AutomaticLifecycleManager" /* 7519 */;
 
 require = fn;
 function syncLocalState() {
@@ -92,9 +92,9 @@ let closure_15 = async function _syncLocalState(arg0) {
     }
   })();
 };
-const GameConsoleConstants = fn(7768);
+const GameConsoleConstants = fn(7831);
 ({ GAME_CONSOLE_SESSIONS: closure_10, USER_ACTION_REQUIRED_ERROR_CODES: closure_11 } = GameConsoleConstants);
-const MediaEngineContextTypes = fn(5856).MediaEngineContextTypes;
+const MediaEngineContextTypes = fn(5363).MediaEngineContextTypes;
 let closure_13 = new LoggerDefault("GameConsoleManager");
 const prototype = function GameConsoleManager() {
   const applyArgumentsResult = HermesBuiltin.applyArguments(new.target, new.target);
@@ -225,14 +225,14 @@ const prototype = function GameConsoleManager() {
   applyArgumentsResult.handleWaitForRemoteSession = function handleWaitForRemoteSession() {
     const awaitRemoteTimeout = applyArgumentsResult.awaitRemoteTimeout;
     awaitRemoteTimeout.start(60000, () => {
-      closure_1_0(10513).disconnectRemote();
-      const obj = closure_1_0(10513);
+      closure_1_0(14185).disconnectRemote();
+      const obj = closure_1_0(14185);
       const obj3 = { title: null, body: null };
       const intl = closure_1_0(1112).intl;
       obj3.title = intl.string(closure_1_0(1112).t.wGMxr3);
       const intl2 = closure_1_0(1112).intl;
       obj3.body = intl2.string(closure_1_0(1112).t.i5k8b5);
-      closure_1_1(6047).show(obj3);
+      closure_1_1(5577).show(obj3);
     });
   };
   applyArgumentsResult.handleConsoleCommandUpdate = function handleConsoleCommandUpdate(arg0) {
@@ -259,7 +259,7 @@ const prototype = function GameConsoleManager() {
             obj.name = intl2.string(util.t["UQMV/E"]);
             device = obj;
           }
-          const tmp8Result = _modDef19758(device, result, error);
+          const tmp8Result = _modDef19935(device, result, error);
           if (null != tmp8Result) {
             const obj2 = { title: null, body: null, errorCodeMessage: null, reconnectPlatformType: null };
             ({ title: obj3.title, body: obj3.body, errorCodeMessage: obj3.errorCodeMessage } = tmp8Result);

@@ -1,14 +1,14 @@
-// === Module 18685: useConjureTips ===
+// === Module 18854: useConjureTips ===
 
-// Module 18685 (useConjureTips)
-import conjureTipImpressions from "conjureTipImpressions" /* 18687 */;
-import conjureTipDismissals from "conjureTipDismissals" /* 18692 */;
+// Module 18854 (useConjureTips)
+import conjureTipDismissals from "conjureTipDismissals" /* 18857 */;
+import conjureTipImpressions from "conjureTipImpressions" /* 18859 */;
 import noop from "module_19" /* 19 */;
 
 const require = globalThis.__r;
 
 require = fn;
-let items = [fn(18686).CONJURE_TIP_LIVE_BEHIND_IDLE_MS];
+let items = [fn(18855).CONJURE_TIP_IDEAS_INTRO_IDLE_MS, fn(18855).CONJURE_TIP_IDEAS_INTRO_UNPUBLISHED_IDLE_MS, fn(18858).CONJURE_TIP_LIVE_BEHIND_IDLE_MS];
 const size = fn(2);
 let result = size.fileFinishedImporting("modules/conjure/tips/useConjureTips.tsx");
 
@@ -18,6 +18,8 @@ export default function useConjureTips(arg0, arg1, arg2, arg3, arg4) {
   importDefault = tmp;
   const conjureTipDismissalsVersion = require("conjureTipDismissals").useConjureTipDismissalsVersion();
   let obj = require("conjureTipDismissals");
+  const retireIdeasIntroTip = require("conjureIdeasIntroTip").useRetireIdeasIntroTip(arg1, arg2);
+  let obj2 = require("conjureIdeasIntroTip");
   const conjureTips = require("conjureTipSelection").selectConjureTips(arg0, tmp, tmp.isDismissed);
   items = [, ];
   ({ callout: arr[0], hint: arr[1] } = conjureTips);
@@ -41,7 +43,7 @@ export default function useConjureTips(arg0, arg1, arg2, arg3, arg4) {
     const obj2 = { context, dismiss: null };
     let fn;
     if (null != tip.tip.dismissal) {
-      fn = () => conjureTipDismissals.dismissConjureTip(tip.tip, tip, ideasIntroAnchorId.ideasIntroAnchorId);
+      fn = () => conjureTipDismissals.dismissConjureTip(tip.tip, tip);
     }
     obj2.dismiss = fn;
     obj.options = obj2;

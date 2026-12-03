@@ -1,20 +1,19 @@
-// === Module 19762: GuildPowerupsManager ===
+// === Module 19939: GuildPowerupsManager ===
 
-// Module 19762 (GuildPowerupsManager)
-import FavoritesUtils from "FavoritesUtils" /* 4918 */;
-import shared_PlatformUtils from "shared/PlatformUtils" /* 5803 */;
-import GameServerExperiment2 from "GameServerExperiment" /* 7626 */;
-import actions_BoostingActionCreators from "actions/BoostingActionCreators" /* 10368 */;
-import GuildPowerupsActionCreators from "GuildPowerupsActionCreators" /* 13484 */;
-import ServerThemeExperiment2 from "ServerThemeExperiment" /* 13493 */;
-import ServerThemeApexShadowExperiment2 from "ServerThemeApexShadowExperiment" /* 13494 */;
-import useHasAllocateBoostPermission from "useHasAllocateBoostPermission" /* 13509 */;
-import useIsCurrentUserEligibleForPowerupUpsells from "useIsCurrentUserEligibleForPowerupUpsells" /* 17904 */;
-import GuildStore from "GuildStore" /* 4915 */;
-import PermissionStore from "PermissionStore" /* 4976 */;
-import SelectedGuildStore from "SelectedGuildStore" /* 5077 */;
-import GuildPowerupsStore from "GuildPowerupsStore" /* 8298 */;
-import AutomaticLifecycleManager from "AutomaticLifecycleManager" /* 7476 */;
+// Module 19939 (GuildPowerupsManager)
+import FavoritesUtils from "FavoritesUtils" /* 5025 */;
+import shared_PlatformUtils from "shared/PlatformUtils" /* 5561 */;
+import GameServerExperiment2 from "GameServerExperiment" /* 7672 */;
+import actions_BoostingActionCreators from "actions/BoostingActionCreators" /* 8407 */;
+import GuildPowerupsActionCreators from "GuildPowerupsActionCreators" /* 13238 */;
+import ServerThemeExperiment2 from "ServerThemeExperiment" /* 13247 */;
+import useHasAllocateBoostPermission from "useHasAllocateBoostPermission" /* 13262 */;
+import useIsCurrentUserEligibleForPowerupUpsells from "useIsCurrentUserEligibleForPowerupUpsells" /* 18072 */;
+import GuildStore from "GuildStore" /* 5022 */;
+import PermissionStore from "PermissionStore" /* 5083 */;
+import SelectedGuildStore from "SelectedGuildStore" /* 5184 */;
+import GuildPowerupsStore from "GuildPowerupsStore" /* 8414 */;
+import AutomaticLifecycleManager from "AutomaticLifecycleManager" /* 7519 */;
 
 require = fn;
 class GuildPowerupsManager extends tmp2 {
@@ -46,9 +45,6 @@ prototype["handleSelectedGuildChange"] = function handleSelectedGuildChange() {
         const ServerThemeExperiment = ServerThemeExperiment2.ServerThemeExperiment;
         const obj2 = { guildId: guild.id, location: "GuildPowerupsManager" };
         ServerThemeExperiment.trackExposure(obj2);
-        const ServerThemeApexShadowExperiment = ServerThemeApexShadowExperiment2.ServerThemeApexShadowExperiment;
-        const obj4 = { guildId: guild.id, location: "GuildPowerupsManager" };
-        const config = ServerThemeApexShadowExperiment.getConfig(obj4);
         if (!tmp7Result.getHasAllocateBoostPermission(PermissionStore, guild)) {
           let isCurrentUserEligibleForPowerupUpsells = useIsCurrentUserEligibleForPowerupUpsells.getIsCurrentUserEligibleForPowerupUpsells();
           let isMobile = shared_PlatformUtils.isMobile;

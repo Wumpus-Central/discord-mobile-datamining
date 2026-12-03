@@ -1,6 +1,6 @@
-// === Module 5759: parseURL ===
+// === Module 5892: parseURL ===
 
-// Module 5759 (parseURL)
+// Module 5892 (parseURL)
 import SnowflakeUtilsDefault from "SnowflakeUtils" /* 11 */;
 import FingerprintUtils from "FingerprintUtils" /* 1255 */;
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1257 */;
@@ -8,19 +8,19 @@ import PlatformUtils from "PlatformUtils" /* 1380 */;
 import URLUtilsDefault from "URLUtils" /* 1381 */;
 import UrlDefault from "Url" /* 1383 */;
 import _modDef1490 from "module_1490" /* 1490 */;
-import MetaQuestUtils from "MetaQuestUtils" /* 1627 */;
-import _modDef2070 from "module_2070" /* 2070 */;
-import LinkUtils from "LinkUtils" /* 5667 */;
-import findCodedLinks from "findCodedLinks" /* 5762 */;
-import CodedLink from "CodedLink" /* 5766 */;
-import Authorize from "Authorize" /* 5780 */;
-import conjureProjectLink from "conjureProjectLink" /* 5788 */;
-import useVirtualCurrencyMobileEnabled from "useVirtualCurrencyMobileEnabled" /* 5790 */;
-import GiftCodeUtils from "GiftCodeUtils" /* 5791 */;
-import QRLoginUtils from "QRLoginUtils" /* 5838 */;
-import MobileWebRedirectCheckoutUtils from "MobileWebRedirectCheckoutUtils" /* 5839 */;
-import SecureFramesDeeplinkExperiment from "SecureFramesDeeplinkExperiment" /* 5840 */;
-import urlPartToSettingsEnumDefault from "urlPartToSettingsEnum" /* 5845 */;
+import MetaQuestUtils from "MetaQuestUtils" /* 1628 */;
+import _modDef2071 from "module_2071" /* 2071 */;
+import LinkUtils from "LinkUtils" /* 5714 */;
+import findCodedLinks from "findCodedLinks" /* 5767 */;
+import CodedLink from "CodedLink" /* 5771 */;
+import Authorize from "Authorize" /* 5784 */;
+import conjureProjectLink from "conjureProjectLink" /* 5792 */;
+import useVirtualCurrencyMobileEnabled from "useVirtualCurrencyMobileEnabled" /* 5895 */;
+import GiftCodeUtils from "GiftCodeUtils" /* 5896 */;
+import QRLoginUtils from "QRLoginUtils" /* 5923 */;
+import MobileWebRedirectCheckoutUtils from "MobileWebRedirectCheckoutUtils" /* 5924 */;
+import SecureFramesDeeplinkExperiment from "SecureFramesDeeplinkExperiment" /* 5925 */;
+import urlPartToSettingsEnumDefault from "urlPartToSettingsEnum" /* 5926 */;
 import _slicedToArray from "module_32" /* 32 */;
 
 require = fn;
@@ -47,9 +47,9 @@ const Constants = fn(1071);
 ({ AnalyticEvents: closure_4, GuildSettingsSections: hasOwnProperty, GuildSettingsSubsections: closure_6, LinkingTypes: metroImportDefault } = Constants);
 const CollectiblesShopConstants = fn(1073);
 ({ CollectibleShopTab: closure_8, CollectiblesMobileShopScreen: closure_9 } = CollectiblesShopConstants);
-const CONVERSATION_QUERY_PARAM = fn(5668).CONVERSATION_QUERY_PARAM;
-const UPDATE_CONFIG = fn(5760).UPDATE_CONFIG;
-const PaymentConstants = fn(5761);
+const CONVERSATION_QUERY_PARAM = fn(5715).CONVERSATION_QUERY_PARAM;
+const UPDATE_CONFIG = fn(5893).UPDATE_CONFIG;
+const PaymentConstants = fn(5894);
 ({ MobileWebRedirectCheckoutDeepLinkActions: closure_12, MobileWebRedirectCheckoutDeepLinkQueryKeys: map1 } = PaymentConstants);
 const re14 = /feature\/([\w-]+)/;
 const re15 = /feature\/boost\/([0-9]+)/;
@@ -75,7 +75,7 @@ export default function parseURL(ctaLink) {
   if (arg1 === undefined) {
     flag = false;
   }
-  const sanitizeUrlResult = _modDef2070.sanitizeUrl(ctaLink);
+  const sanitizeUrlResult = _modDef2071.sanitizeUrl(ctaLink);
   if (null == sanitizeUrlResult) {
     const obj3 = { payload: null };
     const obj4 = { type: metroImportDefault.NONE };

@@ -1,13 +1,13 @@
-// === Module 9760: useTrackOpenPopout ===
+// === Module 10909: useTrackOpenPopout ===
 
-// Module 9760 (useTrackOpenPopout)
+// Module 10909 (useTrackOpenPopout)
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1257 */;
-import useMountEffectDefault from "useMountEffect" /* 5605 */;
-import AppAnalyticsUtils from "AppAnalyticsUtils" /* 6014 */;
-import emojis_EmojiActionCreators from "emojis/EmojiActionCreators" /* 9539 */;
+import AppAnalyticsUtils from "AppAnalyticsUtils" /* 5533 */;
+import useMountEffectDefault from "useMountEffect" /* 5679 */;
+import emojis_EmojiActionCreators from "emojis/EmojiActionCreators" /* 10910 */;
 import noop from "module_19" /* 19 */;
-import ChannelStore from "ChannelStore" /* 4893 */;
-import SelectedChannelStore from "SelectedChannelStore" /* 4947 */;
+import ChannelStore from "ChannelStore" /* 5000 */;
+import SelectedChannelStore from "SelectedChannelStore" /* 5054 */;
 
 require = fn;
 const EmojiInteractionPoint = fn(1391).EmojiInteractionPoint;

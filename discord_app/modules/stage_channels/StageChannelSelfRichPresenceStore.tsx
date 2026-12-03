@@ -1,23 +1,23 @@
-// === Module 14769: StageChannelSelfRichPresenceStore ===
+// === Module 14860: StageChannelSelfRichPresenceStore ===
 
-// Module 14769 (StageChannelSelfRichPresenceStore)
+// Module 14860 (StageChannelSelfRichPresenceStore)
 import initializeDefault from "initialize" /* 504 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import _modDef1345 from "module_1345" /* 1345 */;
-import PermissionUtilsAll from "PermissionUtils" /* 4981 */;
-import useChannelName from "useChannelName" /* 5660 */;
-import ActivityTypes2 from "ActivityTypes" /* 6016 */;
-import StageMediaHooks from "StageMediaHooks" /* 6812 */;
-import StageChannelParticipants from "StageChannelParticipants" /* 6856 */;
-import StageChannelRichPresenceUtils from "StageChannelRichPresenceUtils" /* 11380 */;
-import ChannelStore from "ChannelStore" /* 4893 */;
-import GuildStore from "GuildStore" /* 4915 */;
-import RTCConnectionStore from "RTCConnectionStore" /* 5852 */;
-import RelationshipStore from "RelationshipStore" /* 4986 */;
-import SelectedChannelStore from "SelectedChannelStore" /* 4947 */;
+import PermissionUtilsAll from "PermissionUtils" /* 5088 */;
+import ActivityTypes2 from "ActivityTypes" /* 5536 */;
+import useChannelName from "useChannelName" /* 5766 */;
+import StageMediaHooks from "StageMediaHooks" /* 5985 */;
+import StageChannelParticipants from "StageChannelParticipants" /* 5990 */;
+import StageChannelRichPresenceUtils from "StageChannelRichPresenceUtils" /* 10419 */;
+import ChannelStore from "ChannelStore" /* 5000 */;
+import GuildStore from "GuildStore" /* 5022 */;
+import RTCConnectionStore from "RTCConnectionStore" /* 5361 */;
+import RelationshipStore from "RelationshipStore" /* 5093 */;
+import SelectedChannelStore from "SelectedChannelStore" /* 5054 */;
 import UserStore from "UserStore" /* 1388 */;
-import StageChannelParticipantStore from "StageChannelParticipantStore" /* 6813 */;
-import StageInstanceStore from "StageInstanceStore" /* 4898 */;
+import StageChannelParticipantStore from "StageChannelParticipantStore" /* 5986 */;
+import StageInstanceStore from "StageInstanceStore" /* 5005 */;
 
 require = fn;
 function handleUpdateActivity() {
@@ -118,7 +118,7 @@ function handleUpdateActivity() {
   }
   return flag;
 }
-const STAGE_APPLICATION_ID = fn(6801).STAGE_APPLICATION_ID;
+const STAGE_APPLICATION_ID = fn(5983).STAGE_APPLICATION_ID;
 const Constants = fn(1071);
 ({ GuildFeatures: map1, Permissions: closure_14, RTCConnectionStates: closure_15 } = Constants);
 let obj = null;

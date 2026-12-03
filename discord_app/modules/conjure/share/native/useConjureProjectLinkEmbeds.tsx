@@ -1,25 +1,25 @@
-// === Module 12003: useConjureProjectLinkEmbeds ===
+// === Module 11649: useConjureProjectLinkEmbeds ===
 
-// Module 12003 (useConjureProjectLinkEmbeds)
-import conjureMessageAuthors from "conjureMessageAuthors" /* 11563 */;
-import conjureProjectLinkCard2 from "conjureProjectLinkCard" /* 12005 */;
-import conjureSharedProjectHome from "conjureSharedProjectHome" /* 12008 */;
-import loadConjureSharedProjectDefault from "loadConjureSharedProject" /* 12012 */;
+// Module 11649 (useConjureProjectLinkEmbeds)
+import conjureProjectLinkCard2 from "conjureProjectLinkCard" /* 11651 */;
+import conjureSharedProjectHome from "conjureSharedProjectHome" /* 11654 */;
+import loadConjureSharedProjectDefault from "loadConjureSharedProject" /* 11656 */;
+import conjureMessageAuthors from "conjureMessageAuthors" /* 11657 */;
 import noop from "module_19" /* 19 */;
-import AccessibilityStore from "AccessibilityStore" /* 5045 */;
-import ApplicationStore from "ApplicationStore" /* 2166 */;
-import ChannelStore from "ChannelStore" /* 4893 */;
-import GuildMemberStore from "GuildMemberStore" /* 4956 */;
-import GuildStore from "GuildStore" /* 4915 */;
-import PermissionStore from "PermissionStore" /* 4976 */;
+import AccessibilityStore from "AccessibilityStore" /* 5152 */;
+import ApplicationStore from "ApplicationStore" /* 2167 */;
+import ChannelStore from "ChannelStore" /* 5000 */;
+import GuildMemberStore from "GuildMemberStore" /* 5063 */;
+import GuildStore from "GuildStore" /* 5022 */;
+import PermissionStore from "PermissionStore" /* 5083 */;
 import UserStore from "UserStore" /* 1388 */;
-import ConjureProjectStore from "ConjureProjectStore" /* 6935 */;
-import ConjureSharedProjectStore from "ConjureSharedProjectStore" /* 12004 */;
+import ConjureProjectStore from "ConjureProjectStore" /* 5335 */;
+import ConjureSharedProjectStore from "ConjureSharedProjectStore" /* 11650 */;
 
 const require = globalThis.__r;
 
 require = fn;
-const ChannelLoader = fn(4893).ChannelLoader;
+const ChannelLoader = fn(5000).ChannelLoader;
 const size = fn(2);
 let result = size.fileFinishedImporting("modules/conjure/share/native/useConjureProjectLinkEmbeds.tsx");
 

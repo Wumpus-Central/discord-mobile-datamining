@@ -1,8 +1,8 @@
-// === Module 8256: ExtendedMemoryLru ===
+// === Module 9651: ExtendedMemoryLru ===
 
-// Module 8256 (ExtendedMemoryLru)
-import Lru from "Lru" /* 8257 */;
-import IterableAll from "Iterable" /* 8258 */;
+// Module 9651 (ExtendedMemoryLru)
+import Lru from "Lru" /* 9652 */;
+import IterableAll from "Iterable" /* 9653 */;
 import _slicedToArray from "module_32" /* 32 */;
 
 require = fn;

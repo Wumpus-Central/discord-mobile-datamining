@@ -1,16 +1,17 @@
-// === Module 13215: chat_input/ChatInputNativeComponent ===
+// === Module 12968: chat_input/ChatInputNativeComponent ===
 
-// Module 13215 (chat_input/ChatInputNativeComponent)
+// Module 12968 (chat_input/ChatInputNativeComponent)
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1112 */;
 import PlatformUtils from "PlatformUtils" /* 1380 */;
-import ColorUtils from "ColorUtils" /* 5041 */;
-import shared from "shared" /* 5051 */;
-import useTheme from "useTheme" /* 5253 */;
-import ChatInputNativeComponent2 from "ChatInputNativeComponent" /* 12997 */;
-import MobileMarkdownFormatMenuExperiment from "MobileMarkdownFormatMenuExperiment" /* 13216 */;
+import ColorUtils from "ColorUtils" /* 5148 */;
+import shared from "shared" /* 5158 */;
+import useTheme from "useTheme" /* 5956 */;
+import ChatInputNativeComponent2 from "ChatInputNativeComponent" /* 12744 */;
+import MobileMarkdownFormatMenuExperiment from "MobileMarkdownFormatMenuExperiment" /* 12969 */;
+import MobileMarkdownPreviewExperiment from "MobileMarkdownPreviewExperiment" /* 12970 */;
 import noop from "module_19" /* 19 */;
-import ClientThemesBackgroundStore from "ClientThemesBackgroundStore" /* 5068 */;
+import ClientThemesBackgroundStore from "ClientThemesBackgroundStore" /* 5175 */;
 
 require = fn;
 class ChatInputNativeComponent {
@@ -66,8 +67,10 @@ class ChatInputNativeComponent {
     tmp13 = tmp9(tmp5[10])(onMaxHeightChanged);
     tmp4Result3 = tmp4(tmp5[11]);
     isMobileMarkdownFormatMenuEnabled = tmp4Result3.useIsMobileMarkdownFormatMenuEnabled("ChatInputNativeComponent");
-    tmp15 = jsx;
-    obj1 = { accessible, accessibilityLabel: tmp11, children: tmp12, editable, showFormatMenu: isMobileMarkdownFormatMenuEnabled, keyboardAppearance: num2, keyboardType: str, markAsSpoilerTitle, maxHeight: null, onBeginFocus: null, onEndBlur: null, onChangeContentSize: null, onSelectionOrTextChange: null, onTextFlushed: null, onPasteImage: null, onPasteCommand: null, onTapAction: null, onRequestSend: null, placeholder: null, placeholderColor: null, ref: null, selectionColor: null, setNoExtractUI: null, shouldShowCursor: null, style: null, textColor: null, verticalInset: null };
+    tmp4Result4 = tmp4(tmp5[12]);
+    isMobileMarkdownPreviewEnabled = tmp4Result4.useIsMobileMarkdownPreviewEnabled("ChatInputNativeComponent");
+    tmp16 = jsx;
+    obj1 = { accessible, accessibilityLabel: tmp11, children: tmp12, editable, showFormatMenu: isMobileMarkdownFormatMenuEnabled, markdownPreviewEnabled: isMobileMarkdownPreviewEnabled, keyboardAppearance: num2, keyboardType: str, markAsSpoilerTitle, maxHeight: null, onBeginFocus: null, onEndBlur: null, onChangeContentSize: null, onSelectionOrTextChange: null, onTextFlushed: null, onPasteImage: null, onPasteCommand: null, onTapAction: null, onRequestSend: null, placeholder: null, placeholderColor: null, ref: null, selectionColor: null, setNoExtractUI: null, shouldShowCursor: null, style: null, textColor: null, verticalInset: null };
     if (maxHeight == null) {
       maxHeight = tmp13;
     }
@@ -90,11 +93,11 @@ class ChatInputNativeComponent {
     obj1.style = tmp3.style;
     obj1.textColor = tmp3.textColor.color;
     obj1.verticalInset = verticalInset;
-    return tmp15(tmp4(tmp5[12]).default, obj1);
+    return tmp16(tmp4(tmp5[13]).default, obj1);
   }
 }
 const jsx = fn(21).jsx;
-const createStyles = fn(5044);
+const createStyles = fn(5151);
 let obj2 = { style: { flex: 1 }, textColor: { color: nativeDefault.colors.TEXT_DEFAULT }, placeholderColor: null };
 let obj3 = { color: nativeDefault.colors.TEXT_DEFAULT };
 obj2.placeholderColor = { color: nativeDefault.colors.TEXT_MUTED };

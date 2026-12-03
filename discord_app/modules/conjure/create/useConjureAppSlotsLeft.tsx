@@ -1,10 +1,10 @@
-// === Module 18896: useConjureAppSlotsLeft ===
+// === Module 10607: useConjureAppSlotsLeft ===
 
-// Module 18896 (useConjureAppSlotsLeft)
+// Module 10607 (useConjureAppSlotsLeft)
 import initialize from "initialize" /* 504 */;
-import ConjureActionCreators from "ConjureActionCreators" /* 7668 */;
+import ConjureActionCreators from "ConjureActionCreators" /* 7715 */;
 import noop from "module_19" /* 19 */;
-import ConjureProjectStore from "ConjureProjectStore" /* 6935 */;
+import ConjureProjectStore from "ConjureProjectStore" /* 5335 */;
 
 require = fn;
 const size = fn(2);

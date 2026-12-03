@@ -1,6 +1,6 @@
-// === Module 12266: useEmojisForReactionRow ===
+// === Module 11854: useEmojisForReactionRow ===
 
-// Module 12266 (useEmojisForReactionRow)
+// Module 11854 (useEmojisForReactionRow)
 import noop from "module_19" /* 19 */;
 
 const require = globalThis.__r;

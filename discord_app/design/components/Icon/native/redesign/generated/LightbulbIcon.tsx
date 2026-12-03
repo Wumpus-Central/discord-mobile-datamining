@@ -1,9 +1,9 @@
-// === Module 9780: LightbulbIcon ===
+// === Module 10926: LightbulbIcon ===
 
-// Module 9780 (LightbulbIcon)
+// Module 10926 (LightbulbIcon)
 import nativeDefault from "native" /* 575 */;
-import BaseIconImage from "BaseIconImage" /* 5730 */;
-import _mod9781 from "module_9781" /* 9781 */;
+import BaseIconImage from "BaseIconImage" /* 5863 */;
+import _mod10927 from "module_10927" /* 10927 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
@@ -18,5 +18,5 @@ export function LightbulbIcon(color) {
   }
   const merged = Object.assign(color, Object.assign({ style: 0, color: 0 }));
   const merged1 = Object.assign(merged);
-  return jsx(BaseIconImage.BaseIconImage, { source: _mod9781, color: INTERACTIVE_ICON_DEFAULT, style: color.style });
+  return jsx(BaseIconImage.BaseIconImage, { source: _mod10927, color: INTERACTIVE_ICON_DEFAULT, style: color.style });
 }

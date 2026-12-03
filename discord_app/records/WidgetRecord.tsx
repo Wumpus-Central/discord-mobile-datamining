@@ -1,6 +1,6 @@
-// === Module 15178: WidgetRecord ===
+// === Module 15290: WidgetRecord ===
 
-// Module 15178 (WidgetRecord)
+// Module 15290 (WidgetRecord)
 import Record from "Record" /* 1408 */;
 
 let size = fn(2);

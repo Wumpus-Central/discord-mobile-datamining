@@ -1,14 +1,14 @@
-// === Module 17051: UserSettingsLocale ===
+// === Module 17219: UserSettingsLocale ===
 
-// Module 17051 (UserSettingsLocale)
+// Module 17219 (UserSettingsLocale)
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1112 */;
-import FastImageDefault from "FastImage" /* 5731 */;
-import TableRadioRow from "TableRadioRow" /* 7254 */;
-import flags from "flags" /* 17052 */;
+import FastImageDefault from "FastImage" /* 5864 */;
+import TableRadioRow from "TableRadioRow" /* 6848 */;
+import flags from "flags" /* 17220 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import noop from "module_19" /* 19 */;
-import LocaleStore from "LocaleStore" /* 2190 */;
+import LocaleStore from "LocaleStore" /* 2191 */;
 
 const require = globalThis.__r;
 
@@ -75,9 +75,9 @@ let closure_10 = async function _handleLanguageChange(arg0) {
   }
 };
 const ScrollView = fn(17).ScrollView;
-const setAppLocale = fn(2191).setAppLocale;
+const setAppLocale = fn(2192).setAppLocale;
 const jsx = fn(21).jsx;
-const createStyles = fn(5044);
+const createStyles = fn(5151);
 let obj = { content: { padding: nativeDefault.space.PX_16 }, flagImage: { width: 27, height: 18 } };
 let closure_8 = createStyles.createStyles(obj);
 let obj3 = { padding: nativeDefault.space.PX_16 };

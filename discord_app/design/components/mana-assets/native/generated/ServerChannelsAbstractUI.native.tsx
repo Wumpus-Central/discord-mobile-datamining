@@ -1,19 +1,19 @@
-// === Module 8457: ServerChannelsAbstractUI ===
+// === Module 9019: ServerChannelsAbstractUI ===
 
-// Module 8457 (ServerChannelsAbstractUI)
-import assetHelpers from "assetHelpers" /* 7262 */;
-import _modDef8458 from "module_8458" /* 8458 */;
-import _modDef8459 from "module_8459" /* 8459 */;
-import _modDef8460 from "module_8460" /* 8460 */;
+// Module 9019 (ServerChannelsAbstractUI)
+import assetHelpers from "assetHelpers" /* 6856 */;
+import _modDef9020 from "module_9020" /* 9020 */;
+import _modDef9021 from "module_9021" /* 9021 */;
+import _modDef9022 from "module_9022" /* 9022 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
 const jsx = fn(21).jsx;
-let obj = { 1: null, 2: { uri: _modDef8458 }, 3: null };
-let obj2 = { uri: _modDef8458 };
-obj[2] = { uri: _modDef8459 };
-const obj3 = { uri: _modDef8459 };
-obj[3] = { uri: _modDef8460 };
+let obj = { 1: null, 2: { uri: _modDef9020 }, 3: null };
+let obj2 = { uri: _modDef9020 };
+obj[2] = { uri: _modDef9021 };
+const obj3 = { uri: _modDef9021 };
+obj[3] = { uri: _modDef9022 };
 let size = fn(2);
 const result = size.fileFinishedImporting("design/components/mana-assets/native/generated/ServerChannelsAbstractUI.native.tsx");
 

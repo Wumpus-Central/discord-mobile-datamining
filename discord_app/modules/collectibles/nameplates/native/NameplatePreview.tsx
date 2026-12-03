@@ -1,18 +1,18 @@
-// === Module 11953: NameplatePreview ===
+// === Module 10239: NameplatePreview ===
 
-// Module 11953 (NameplatePreview)
+// Module 10239 (NameplatePreview)
 import nativeDefault from "native" /* 575 */;
 import native from "native" /* 1187 */;
-import profile_customization_ProfileCustomizationUtils from "profile_customization/ProfileCustomizationUtils" /* 9512 */;
+import profile_customization_ProfileCustomizationUtils from "profile_customization/ProfileCustomizationUtils" /* 8777 */;
 import noop from "module_19" /* 19 */;
-import AccessibilityStore from "AccessibilityStore" /* 5045 */;
-import GuildMemberStore from "GuildMemberStore" /* 4956 */;
+import AccessibilityStore from "AccessibilityStore" /* 5152 */;
+import GuildMemberStore from "GuildMemberStore" /* 5063 */;
 
 require = fn;
 const View = fn(17).View;
 const jsxProd = fn(21);
 ({ jsx: metroImportDefault, jsxs: closure_8 } = jsxProd);
-const createStyles = fn(5044);
+const createStyles = fn(5151);
 let closure_9 = createStyles.createStyles((arg0) => {
   let num = 0;
   if (arg0) {

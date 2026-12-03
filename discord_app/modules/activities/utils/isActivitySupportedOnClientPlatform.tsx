@@ -1,8 +1,8 @@
-// === Module 10197: isActivitySupportedOnClientPlatform ===
+// === Module 14011: isActivitySupportedOnClientPlatform ===
 
-// Module 10197 (isActivitySupportedOnClientPlatform)
+// Module 14011 (isActivitySupportedOnClientPlatform)
 import PlatformUtils from "PlatformUtils" /* 1380 */;
-import EmbeddedActivitySupportedPlatforms2 from "EmbeddedActivitySupportedPlatforms" /* 2148 */;
+import EmbeddedActivitySupportedPlatforms2 from "EmbeddedActivitySupportedPlatforms" /* 2149 */;
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/activities/utils/isActivitySupportedOnClientPlatform.tsx");

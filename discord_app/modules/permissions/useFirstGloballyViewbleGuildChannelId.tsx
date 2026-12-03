@@ -1,8 +1,8 @@
-// === Module 17807: useFirstGloballyViewbleGuildChannelId ===
+// === Module 17975: useFirstGloballyViewbleGuildChannelId ===
 
-// Module 17807 (useFirstGloballyViewbleGuildChannelId)
-import PermissionUtilsAll from "PermissionUtils" /* 4981 */;
-import GuildChannelStore from "GuildChannelStore" /* 4974 */;
+// Module 17975 (useFirstGloballyViewbleGuildChannelId)
+import PermissionUtilsAll from "PermissionUtils" /* 5088 */;
+import GuildChannelStore from "GuildChannelStore" /* 5081 */;
 
 const require = globalThis.__r;
 

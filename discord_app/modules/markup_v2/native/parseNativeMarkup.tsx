@@ -1,8 +1,8 @@
-// === Module 14211: parseNativeMarkup ===
+// === Module 8479: parseNativeMarkup ===
 
-// Module 14211 (parseNativeMarkup)
-import Syntax from "Syntax" /* 14212 */;
-import transformNativeMarkupNode from "transformNativeMarkupNode" /* 14216 */;
+// Module 8479 (parseNativeMarkup)
+import Syntax from "Syntax" /* 8480 */;
+import transformNativeMarkupNode from "transformNativeMarkupNode" /* 8484 */;
 import apply from "apply" /* 12 */;
 
 require = fn;

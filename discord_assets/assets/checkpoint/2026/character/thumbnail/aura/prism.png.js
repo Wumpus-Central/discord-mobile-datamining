@@ -1,6 +1,6 @@
-// === Module 6742: ? ===
+// === Module 6422: ? ===
 
-// Module 6742
+// Module 6422
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("../discord_assets/assets/checkpoint/2026/character/thumbnail/aura/prism.png.js");

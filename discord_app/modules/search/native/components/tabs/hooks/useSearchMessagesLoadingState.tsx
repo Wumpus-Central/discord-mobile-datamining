@@ -1,14 +1,14 @@
-// === Module 19052: useSearchMessagesLoadingState ===
+// === Module 19223: useSearchMessagesLoadingState ===
 
-// Module 19052 (useSearchMessagesLoadingState)
+// Module 19223 (useSearchMessagesLoadingState)
 import initialize from "initialize" /* 504 */;
-import SearchUtils from "SearchUtils" /* 13302 */;
-import usePlaceholderStyles from "usePlaceholderStyles" /* 18984 */;
-import SearchMessageStore from "SearchMessageStore" /* 6954 */;
-import SearchQueryStore from "SearchQueryStore" /* 13309 */;
+import SearchUtils from "SearchUtils" /* 13057 */;
+import usePlaceholderStyles from "usePlaceholderStyles" /* 19155 */;
+import SearchMessageStore from "SearchMessageStore" /* 8200 */;
+import SearchQueryStore from "SearchQueryStore" /* 13064 */;
 
 require = fn;
-let closure_4 = fn(9020).SEARCH_TABS_TO_SEARCH_QUERY_LIMITS;
+let closure_4 = fn(8995).SEARCH_TABS_TO_SEARCH_QUERY_LIMITS;
 const size = fn(2);
 const result = size.fileFinishedImporting("modules/search/native/components/tabs/hooks/useSearchMessagesLoadingState.tsx");
 

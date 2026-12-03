@@ -1,20 +1,20 @@
-// === Module 18775: DogIllocon ===
+// === Module 18943: DogIllocon ===
 
-// Module 18775 (DogIllocon)
-import FastImageDefault from "FastImage" /* 5731 */;
-import assetHelpers from "assetHelpers" /* 7262 */;
-import _modDef18776 from "module_18776" /* 18776 */;
-import _modDef18777 from "module_18777" /* 18777 */;
-import _modDef18778 from "module_18778" /* 18778 */;
+// Module 18943 (DogIllocon)
+import FastImageDefault from "FastImage" /* 5864 */;
+import assetHelpers from "assetHelpers" /* 6856 */;
+import _modDef18944 from "module_18944" /* 18944 */;
+import _modDef18945 from "module_18945" /* 18945 */;
+import _modDef18946 from "module_18946" /* 18946 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
 const jsx = fn(21).jsx;
-let obj = { 1: null, 2: { uri: _modDef18776 }, 3: null };
-const obj2 = { uri: _modDef18776 };
-obj[2] = { uri: _modDef18777 };
-const obj3 = { uri: _modDef18777 };
-obj[3] = { uri: _modDef18778 };
+let obj = { 1: null, 2: { uri: _modDef18944 }, 3: null };
+const obj2 = { uri: _modDef18944 };
+obj[2] = { uri: _modDef18945 };
+const obj3 = { uri: _modDef18945 };
+obj[3] = { uri: _modDef18946 };
 let size = fn(2);
 const result = size.fileFinishedImporting("design/components/mana-assets/native/generated/DogIllocon.native.tsx");
 
@@ -30,7 +30,7 @@ export function DogIllocon(size) {
     return assetHelpers.getAssetSizeStyle(size);
   }, items);
   obj = { fadeDuration: 0, source: null, style: null, accessible: null, accessibilityLabel: null, resizeMode: null };
-  obj.source = num(7262).getAssetSource(obj);
+  obj.source = num(6856).getAssetSource(obj);
   obj.style = memo;
   obj.accessible = accessible;
   obj.accessibilityLabel = accessibilityLabel;

@@ -1,8 +1,8 @@
-// === Module 4934: GuildDao ===
+// === Module 5041: GuildDao ===
 
-// Module 4934 (GuildDao)
-import Table from "Table" /* 4927 */;
-import TableId from "TableId" /* 4929 */;
+// Module 5041 (GuildDao)
+import Table from "Table" /* 5034 */;
+import TableId from "TableId" /* 5036 */;
 import size from "module_2" /* 2 */;
 
 let GuildDao;

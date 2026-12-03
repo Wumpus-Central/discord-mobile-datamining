@@ -1,8 +1,8 @@
-// === Module 8931: selectDiscoverSnapshot ===
+// === Module 8890: selectDiscoverSnapshot ===
 
-// Module 8931 (selectDiscoverSnapshot)
-import ICYMITypes from "ICYMITypes" /* 8918 */;
-import parseWaterwheelsCard from "parseWaterwheelsCard" /* 8932 */;
+// Module 8890 (selectDiscoverSnapshot)
+import ICYMITypes from "ICYMITypes" /* 8876 */;
+import parseWaterwheelsCard from "parseWaterwheelsCard" /* 8891 */;
 import _slicedToArray from "module_32" /* 32 */;
 
 require = fn;

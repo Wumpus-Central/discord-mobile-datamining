@@ -1,14 +1,14 @@
-// === Module 11882: useUnreadSettingNotice ===
+// === Module 11527: useUnreadSettingNotice ===
 
-// Module 11882 (useUnreadSettingNotice)
-import UnreadSettingNoticeStore2Default from "UnreadSettingNoticeStore2" /* 11883 */;
+// Module 11527 (useUnreadSettingNotice)
+import UnreadSettingNoticeStore2Default from "UnreadSettingNoticeStore2" /* 11528 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
 
 const require = globalThis.__r;
 
 const require = fn;
-let closure_5 = fn(4897).CHANNEL_ELIGIBLE_FOR_UNREAD_SETTING;
+let closure_5 = fn(5004).CHANNEL_ELIGIBLE_FOR_UNREAD_SETTING;
 const size = fn(2);
 const result = size.fileFinishedImporting("modules/notifications/settings_unread_notice/utils/useUnreadSettingNotice.tsx");
 

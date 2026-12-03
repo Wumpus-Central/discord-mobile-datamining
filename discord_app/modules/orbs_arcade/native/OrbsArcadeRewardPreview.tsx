@@ -1,13 +1,13 @@
-// === Module 16659: OrbsArcadeRewardPreview ===
+// === Module 16825: OrbsArcadeRewardPreview ===
 
-// Module 16659 (OrbsArcadeRewardPreview)
+// Module 16825 (OrbsArcadeRewardPreview)
 import nativeDefault from "native" /* 575 */;
-import CollectiblesAssetUtils from "CollectiblesAssetUtils" /* 2108 */;
-import FastImageDefault from "FastImage" /* 5731 */;
-import AvatarDecorationSampleV2 from "AvatarDecorationSampleV2" /* 9418 */;
-import _modDef9419 from "module_9419" /* 9419 */;
-import NitroCoinSpotIllustration from "NitroCoinSpotIllustration" /* 11238 */;
-import OrbsArcadeTypes from "OrbsArcadeTypes" /* 16645 */;
+import CollectiblesAssetUtils from "CollectiblesAssetUtils" /* 2109 */;
+import FastImageDefault from "FastImage" /* 5864 */;
+import AvatarDecorationSampleV2 from "AvatarDecorationSampleV2" /* 8723 */;
+import _modDef8724 from "module_8724" /* 8724 */;
+import NitroCoinSpotIllustration from "NitroCoinSpotIllustration" /* 9427 */;
+import OrbsArcadeTypes from "OrbsArcadeTypes" /* 16811 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
@@ -18,7 +18,7 @@ function CollectibleRewardPreview(size) {
   const obj3 = { style: tmp.container, children: null };
   const obj4 = { style: tmp.avatar, resizeMode: "contain", source: null, accessible: false };
   const obj2 = { skuId: size.reward.skuId, assetFormat: CollectiblesAssetUtils.CollectiblesItemAssetFormat.STATIC };
-  obj4.source = _modDef9419;
+  obj4.source = _modDef8724;
   items = [React4(FastImageDefault, obj4), ];
   let tmp6Result = null;
   if (null != collectiblesItemAssetUrl) {
@@ -34,7 +34,7 @@ function CollectibleRewardPreview(size) {
 const View = fn(17).View;
 const jsxProd = fn(21);
 ({ jsx: closure_4, jsxs: hasOwnProperty } = jsxProd);
-const createStyles = fn(5044);
+const createStyles = fn(5151);
 let closure_6 = createStyles.createStyles((width) => {
   const obj = { container: { width, height: width, alignItems: "center", justifyContent: "center" }, avatar: null, decoration: null };
   const size = { width: width * AvatarDecorationSampleV2.avatarPlaceholderSizeRatio, height: width * AvatarDecorationSampleV2.avatarPlaceholderSizeRatio, borderRadius: width * AvatarDecorationSampleV2.avatarPlaceholderSizeRatio / 2, opacity: 0.8, backgroundColor: nativeDefault.colors.BACKGROUND_BASE_LOWER };

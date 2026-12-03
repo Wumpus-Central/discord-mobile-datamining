@@ -1,12 +1,12 @@
-// === Module 17791: useMessagesReconnectToCallsEffect ===
+// === Module 17959: useMessagesReconnectToCallsEffect ===
 
-// Module 17791 (useMessagesReconnectToCallsEffect)
+// Module 17959 (useMessagesReconnectToCallsEffect)
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
-import GatewayConnectionStore from "GatewayConnectionStore" /* 5850 */;
-import ChannelStore from "ChannelStore" /* 4893 */;
-import PrivateChannelSortStore from "PrivateChannelSortStore" /* 7579 */;
+import GatewayConnectionStore from "GatewayConnectionStore" /* 5724 */;
+import ChannelStore from "ChannelStore" /* 5000 */;
+import PrivateChannelSortStore from "PrivateChannelSortStore" /* 5341 */;
 
 const size = fn(2);
 const result = size.fileFinishedImporting("modules/main_tabs_v2/native/tabs/messages/useMessagesReconnectToCallsEffect.tsx");

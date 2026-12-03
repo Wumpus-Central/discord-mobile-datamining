@@ -1,8 +1,8 @@
-// === Module 5715: SystemDateFormatter ===
+// === Module 15634: SystemDateFormatter ===
 
-// Module 5715 (SystemDateFormatter)
+// Module 15634 (SystemDateFormatter)
 import PlatformUtils from "PlatformUtils" /* 1380 */;
-import NativeDateFormatUtilsModule from "NativeDateFormatUtilsModule" /* 5716 */;
+import NativeDateFormatUtilsModule from "NativeDateFormatUtilsModule" /* 15635 */;
 
 require = fn;
 let activateResult;

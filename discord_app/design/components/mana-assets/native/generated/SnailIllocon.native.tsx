@@ -1,20 +1,20 @@
-// === Module 18747: SnailIllocon ===
+// === Module 18915: SnailIllocon ===
 
-// Module 18747 (SnailIllocon)
-import FastImageDefault from "FastImage" /* 5731 */;
-import assetHelpers from "assetHelpers" /* 7262 */;
-import _modDef18748 from "module_18748" /* 18748 */;
-import _modDef18749 from "module_18749" /* 18749 */;
-import _modDef18750 from "module_18750" /* 18750 */;
+// Module 18915 (SnailIllocon)
+import FastImageDefault from "FastImage" /* 5864 */;
+import assetHelpers from "assetHelpers" /* 6856 */;
+import _modDef18916 from "module_18916" /* 18916 */;
+import _modDef18917 from "module_18917" /* 18917 */;
+import _modDef18918 from "module_18918" /* 18918 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
 const jsx = fn(21).jsx;
-let obj = { 1: null, 2: { uri: _modDef18748 }, 3: null };
-const obj2 = { uri: _modDef18748 };
-obj[2] = { uri: _modDef18749 };
-const obj3 = { uri: _modDef18749 };
-obj[3] = { uri: _modDef18750 };
+let obj = { 1: null, 2: { uri: _modDef18916 }, 3: null };
+const obj2 = { uri: _modDef18916 };
+obj[2] = { uri: _modDef18917 };
+const obj3 = { uri: _modDef18917 };
+obj[3] = { uri: _modDef18918 };
 let size = fn(2);
 const result = size.fileFinishedImporting("design/components/mana-assets/native/generated/SnailIllocon.native.tsx");
 
@@ -30,7 +30,7 @@ export function SnailIllocon(size) {
     return assetHelpers.getAssetSizeStyle(size);
   }, items);
   obj = { fadeDuration: 0, source: null, style: null, accessible: null, accessibilityLabel: null, resizeMode: null };
-  obj.source = num(7262).getAssetSource(obj);
+  obj.source = num(6856).getAssetSource(obj);
   obj.style = memo;
   obj.accessible = accessible;
   obj.accessibilityLabel = accessibilityLabel;

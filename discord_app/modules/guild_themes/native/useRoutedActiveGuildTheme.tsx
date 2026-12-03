@@ -1,10 +1,10 @@
-// === Module 5219: useRoutedActiveGuildTheme ===
+// === Module 5326: useRoutedActiveGuildTheme ===
 
-// Module 5219 (useRoutedActiveGuildTheme)
-import NavigationRouteUtils from "NavigationRouteUtils" /* 5220 */;
-import RootNavigationRef from "RootNavigationRef" /* 5221 */;
-import GuildThemeGuildIdOverrideContextDefault from "GuildThemeGuildIdOverrideContext" /* 5246 */;
-import GuildThemeResolver from "GuildThemeResolver" /* 5247 */;
+// Module 5326 (useRoutedActiveGuildTheme)
+import NavigationRouteUtils from "NavigationRouteUtils" /* 5327 */;
+import RootNavigationRef from "RootNavigationRef" /* 5328 */;
+import GuildThemeGuildIdOverrideContextDefault from "GuildThemeGuildIdOverrideContext" /* 13588 */;
+import GuildThemeResolver from "GuildThemeResolver" /* 15030 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
 

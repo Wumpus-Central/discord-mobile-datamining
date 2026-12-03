@@ -1,13 +1,13 @@
-// === Module 17781: usePrivateChannelWaveEligible ===
+// === Module 17949: usePrivateChannelWaveEligible ===
 
-// Module 17781 (usePrivateChannelWaveEligible)
-import MessageStore from "MessageStore" /* 6392 */;
-import RelationshipStore from "RelationshipStore" /* 4986 */;
+// Module 17949 (usePrivateChannelWaveEligible)
+import MessageStore from "MessageStore" /* 6074 */;
+import RelationshipStore from "RelationshipStore" /* 5093 */;
 
 const require = globalThis.__r;
 
 const require = fn;
-const ChannelFlags = fn(4900).ChannelFlags;
+const ChannelFlags = fn(5007).ChannelFlags;
 const MessageTypes = fn(1071).MessageTypes;
 const size = fn(2);
 const result = size.fileFinishedImporting("modules/channel/usePrivateChannelWaveEligible.tsx");
@@ -63,8 +63,8 @@ export function usePrivateChannelWaveEligible(isDM, arg1) {
   const obj5 = recipientId(11);
   const extractTimestampResult = recipientId(11).extractTimestamp(isDM.id);
   const obj6 = require("DateUtils");
-  const tmp9 = recipientId(2170)();
-  const isWithinIntervalResult = obj6.isWithinInterval(recipientId(2170)(), recipientId(2170)(extractTimestampResult), 1814400000);
+  const tmp9 = recipientId(2171)();
+  const isWithinIntervalResult = obj6.isWithinInterval(recipientId(2171)(), recipientId(2171)(extractTimestampResult), 1814400000);
   const strangerDangerWarning = require("useStrangerDangerWarning").useStrangerDangerWarning(isDM.id);
   if (tmp) {
     tmp = stateFromStores;

@@ -1,6 +1,6 @@
-// === Module 4929: TableId ===
+// === Module 5036: TableId ===
 
-// Module 4929 (TableId)
+// Module 5036 (TableId)
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("../discord_common/js/packages/kv-storage/js/types/index.tsx");

@@ -1,10 +1,10 @@
-// === Module 15217: PreviewData ===
+// === Module 15330: PreviewData ===
 
-// Module 15217 (PreviewData)
+// Module 15330 (PreviewData)
 import SnowflakeUtilsDefault from "SnowflakeUtils" /* 11 */;
-import MessageRecordUtils from "MessageRecordUtils" /* 6394 */;
-import MessageRecord from "MessageRecord" /* 4987 */;
-import ReadStateStore from "ReadStateStore" /* 6933 */;
+import MessageRecordUtils from "MessageRecordUtils" /* 6076 */;
+import MessageRecord from "MessageRecord" /* 5094 */;
+import ReadStateStore from "ReadStateStore" /* 5344 */;
 
 require = fn;
 const size = fn(2);

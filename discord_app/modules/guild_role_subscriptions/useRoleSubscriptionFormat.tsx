@@ -1,15 +1,15 @@
-// === Module 20278: useRoleSubscriptionFormat ===
+// === Module 20459: useRoleSubscriptionFormat ===
 
-// Module 20278 (useRoleSubscriptionFormat)
+// Module 20459 (useRoleSubscriptionFormat)
 import noop from "module_19" /* 19 */;
-import GuildRoleStore from "GuildRoleStore" /* 4950 */;
-import GuildStore from "GuildStore" /* 4915 */;
+import GuildRoleStore from "GuildRoleStore" /* 5057 */;
+import GuildStore from "GuildStore" /* 5022 */;
 
 const require = globalThis.__r;
 
 const require = fn;
-const hasPermission = fn(4951).hasPermission;
-const constants = fn(16831).GuildRoleSubscriptionFormat;
+const hasPermission = fn(5058).hasPermission;
+const constants = fn(16999).GuildRoleSubscriptionFormat;
 const Permissions = fn(1071).Permissions;
 const size = fn(2);
 const result = size.fileFinishedImporting("modules/guild_role_subscriptions/useRoleSubscriptionFormat.tsx");

@@ -1,8 +1,8 @@
-// === Module 19406: useUserTileBackground ===
+// === Module 19587: useUserTileBackground ===
 
-// Module 19406 (useUserTileBackground)
-import useProfileTileGradientDefault from "useProfileTileGradient" /* 9516 */;
-import DominantColorUtils from "DominantColorUtils" /* 11175 */;
+// Module 19587 (useUserTileBackground)
+import DominantColorUtils from "DominantColorUtils" /* 8754 */;
+import useProfileTileGradientDefault from "useProfileTileGradient" /* 8781 */;
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/voice_panel/native/card/useUserTileBackground.tsx");

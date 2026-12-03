@@ -1,9 +1,9 @@
-// === Module 17009: EmojiMoneyMouthFaceIcon ===
+// === Module 17177: EmojiMoneyMouthFaceIcon ===
 
-// Module 17009 (EmojiMoneyMouthFaceIcon)
+// Module 17177 (EmojiMoneyMouthFaceIcon)
 import nativeDefault from "native" /* 575 */;
-import BaseIconImage from "BaseIconImage" /* 5730 */;
-import _mod17010 from "module_17010" /* 17010 */;
+import BaseIconImage from "BaseIconImage" /* 5863 */;
+import _mod17178 from "module_17178" /* 17178 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
@@ -18,5 +18,5 @@ export function EmojiMoneyMouthFaceIcon(color) {
   }
   const merged = Object.assign(color, Object.assign({ style: 0, color: 0 }));
   const merged1 = Object.assign(merged);
-  return jsx(BaseIconImage.BaseIconImage, { source: _mod17010, color: INTERACTIVE_ICON_DEFAULT, style: color.style });
+  return jsx(BaseIconImage.BaseIconImage, { source: _mod17178, color: INTERACTIVE_ICON_DEFAULT, style: color.style });
 }

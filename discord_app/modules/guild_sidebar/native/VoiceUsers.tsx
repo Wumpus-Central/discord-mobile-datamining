@@ -1,15 +1,15 @@
-// === Module 17864: VoiceUsers ===
+// === Module 18032: VoiceUsers ===
 
-// Module 17864 (VoiceUsers)
+// Module 18032 (VoiceUsers)
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1112 */;
-import Text_Text from "Text/Text" /* 5635 */;
-import useScaledTextLineHeight from "useScaledTextLineHeight" /* 6125 */;
-import useIsUsingClientThemeDefault from "useIsUsingClientTheme" /* 9015 */;
-import ChannelListLayout from "ChannelListLayout" /* 10645 */;
-import HeadphonesIcon from "HeadphonesIcon" /* 13526 */;
+import Text_Text from "Text/Text" /* 5670 */;
+import useScaledTextLineHeight from "useScaledTextLineHeight" /* 5708 */;
+import useIsUsingClientThemeDefault from "useIsUsingClientTheme" /* 8990 */;
+import ChannelListLayout from "ChannelListLayout" /* 10713 */;
+import HeadphonesIcon from "HeadphonesIcon" /* 13279 */;
 import noop from "module_19" /* 19 */;
-import GuildMemberStore from "GuildMemberStore" /* 4956 */;
+import GuildMemberStore from "GuildMemberStore" /* 5063 */;
 
 require = fn;
 function AudienceItem(arg0) {
@@ -33,7 +33,7 @@ const jsxProd = fn(21);
 let closure_8 = {};
 let closure_9 = [];
 let c10 = "body-sm/medium";
-const createStyles = fn(5044);
+const createStyles = fn(5151);
 let closure_11 = createStyles.createStyles((arg0) => {
   colors = nativeDefault.colors;
   if (arg0) {
@@ -60,10 +60,10 @@ let closure_12 = noop.memo(function VoiceStateUserItem(voiceState) {
   const channel = voiceState.channel;
   const collapsed = voiceState.collapsed;
   const tmp = channel;
-  const tmp3 = closure_11(channel(9015)());
-  const obj = user(8652);
-  const result = obj.withLocalSelfMuteDeaf(voiceState.voiceState, user(8652).useLocalSelfMuteDeaf());
-  const obj2 = user(8652);
+  const tmp3 = closure_11(channel(8990)());
+  const obj = user(9203);
+  const result = obj.withLocalSelfMuteDeaf(voiceState.voiceState, user(9203).useLocalSelfMuteDeaf());
+  const obj2 = user(9203);
   items = [GuildMemberStore];
   const items1 = [channel.guild_id, user.id];
   const stateFromStoresObject = user(504).useStateFromStoresObject(items, () => ({ storeMember: GuildMemberStore.getMember(channel.guild_id, user.id), isGuest: GuildMemberStore.isGuestOrLurker(channel.guild_id, user.id) }), items1);
@@ -87,7 +87,7 @@ let closure_12 = noop.memo(function VoiceStateUserItem(voiceState) {
   obj7.sessionId = result.sessionId;
   obj7.channel = channel;
   obj7.isGuest = isGuest;
-  obj4.children = closure_6(tmp(17865), obj7, user.id);
+  obj4.children = closure_6(tmp(18033), obj7, user.id);
   return closure_6(View, obj4);
 });
 const size = fn(2);

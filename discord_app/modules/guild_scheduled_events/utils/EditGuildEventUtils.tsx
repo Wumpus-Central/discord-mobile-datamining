@@ -1,12 +1,12 @@
-// === Module 8481: EditGuildEventUtils ===
+// === Module 9043: EditGuildEventUtils ===
 
-// Module 8481 (EditGuildEventUtils)
-import ScheduleUtils from "ScheduleUtils" /* 8468 */;
-import EntityUtils from "EntityUtils" /* 8482 */;
+// Module 9043 (EditGuildEventUtils)
+import ScheduleUtils from "ScheduleUtils" /* 9030 */;
+import EntityUtils from "EntityUtils" /* 9044 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
 
 require = fn;
-const GuildScheduledEventsConstants = fn(4899);
+const GuildScheduledEventsConstants = fn(5006);
 ({ GuildScheduledEventEntityTypes: c3, GuildScheduledEventStatus: closure_4, GuildScheduledEventPrivacyLevel: hasOwnProperty, FAKE_EVENT_ID: closure_6 } = GuildScheduledEventsConstants);
 const size = fn(2);
 const result = size.fileFinishedImporting("modules/guild_scheduled_events/utils/EditGuildEventUtils.tsx");

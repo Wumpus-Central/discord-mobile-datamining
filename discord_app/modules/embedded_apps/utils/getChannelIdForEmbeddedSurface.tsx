@@ -1,7 +1,7 @@
-// === Module 6940: getChannelIdForEmbeddedSurface ===
+// === Module 5354: getChannelIdForEmbeddedSurface ===
 
-// Module 6940 (getChannelIdForEmbeddedSurface)
-import EmbeddedSurfaceType from "EmbeddedSurfaceType" /* 5688 */;
+// Module 5354 (getChannelIdForEmbeddedSurface)
+import EmbeddedSurfaceType from "EmbeddedSurfaceType" /* 5348 */;
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/embedded_apps/utils/getChannelIdForEmbeddedSurface.tsx");

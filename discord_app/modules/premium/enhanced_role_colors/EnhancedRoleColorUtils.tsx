@@ -1,6 +1,6 @@
-// === Module 4953: EnhancedRoleColorUtils ===
+// === Module 5060: EnhancedRoleColorUtils ===
 
-// Module 4953 (EnhancedRoleColorUtils)
+// Module 5060 (EnhancedRoleColorUtils)
 import Constants from "Constants" /* 1071 */;
 import utils_ColorUtils from "utils/ColorUtils" /* 1089 */;
 import size from "module_2" /* 2 */;

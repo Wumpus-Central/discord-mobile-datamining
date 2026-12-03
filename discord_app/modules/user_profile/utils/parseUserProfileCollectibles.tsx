@@ -1,7 +1,7 @@
-// === Module 6178: parseUserProfileCollectibles ===
+// === Module 7755: parseUserProfileCollectibles ===
 
-// Module 6178 (parseUserProfileCollectibles)
-import CollectiblesItemType from "CollectiblesItemType" /* 2114 */;
+// Module 7755 (parseUserProfileCollectibles)
+import CollectiblesItemType from "CollectiblesItemType" /* 2115 */;
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/user_profile/utils/parseUserProfileCollectibles.tsx");
@@ -14,7 +14,7 @@ export default function parseUserProfileCollectibles(collectibles) {
     collectibles1 = collectibles.collectibles;
   }
   if (null == collectibles1) {
-    return { collectibles: "height", profileEffect: "code", profileFrame: "done" };
+    return { collectibles: "fileFinishedImporting", profileEffect: "AnalyticEvents", profileFrame: "AnalyticEvents" };
   } else {
     items = [];
     collectibles = collectibles.collectibles;

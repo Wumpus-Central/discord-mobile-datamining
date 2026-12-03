@@ -1,10 +1,10 @@
-// === Module 5078: UserGuildJoinRequestStore ===
+// === Module 5185: UserGuildJoinRequestStore ===
 
-// Module 5078 (UserGuildJoinRequestStore)
+// Module 5185 (UserGuildJoinRequestStore)
 import initializeDefault from "initialize" /* 504 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
-import GuildRecordUtils from "GuildRecordUtils" /* 4907 */;
-import GuildJoinRequestUtils from "GuildJoinRequestUtils" /* 5079 */;
+import GuildRecordUtils from "GuildRecordUtils" /* 5014 */;
+import GuildJoinRequestUtils from "GuildJoinRequestUtils" /* 5186 */;
 import UserStore from "UserStore" /* 1388 */;
 
 require = fn;

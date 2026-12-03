@@ -5,7 +5,7 @@ import LoggerDefault from "Logger" /* 3 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import HTTPUtils from "HTTPUtils" /* 1286 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
-import SKUStore from "SKUStore" /* 6361 */;
+import SKUStore from "SKUStore" /* 6533 */;
 
 require = fn;
 function fetchVirtualCurrencyBalance() {

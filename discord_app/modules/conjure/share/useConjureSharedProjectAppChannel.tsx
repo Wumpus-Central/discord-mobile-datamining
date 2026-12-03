@@ -1,17 +1,17 @@
-// === Module 12387: useConjureSharedProjectAppChannel ===
+// === Module 12126: useConjureSharedProjectAppChannel ===
 
-// Module 12387 (useConjureSharedProjectAppChannel)
-import conjureSharedProjectHome from "conjureSharedProjectHome" /* 12008 */;
-import findLoadedAppChannelDefault from "findLoadedAppChannel" /* 12009 */;
+// Module 12126 (useConjureSharedProjectAppChannel)
+import conjureSharedProjectHome from "conjureSharedProjectHome" /* 11654 */;
+import findLoadedAppChannelDefault from "findLoadedAppChannel" /* 11655 */;
 import noop from "module_19" /* 19 */;
-import ChannelStore from "ChannelStore" /* 4893 */;
-import GuildStore from "GuildStore" /* 4915 */;
-import PermissionStore from "PermissionStore" /* 4976 */;
+import ChannelStore from "ChannelStore" /* 5000 */;
+import GuildStore from "GuildStore" /* 5022 */;
+import PermissionStore from "PermissionStore" /* 5083 */;
 
 const require = globalThis.__r;
 
 require = fn;
-const ChannelLoader = fn(4893).ChannelLoader;
+const ChannelLoader = fn(5000).ChannelLoader;
 const size = fn(2);
 const result = size.fileFinishedImporting("modules/conjure/share/useConjureSharedProjectAppChannel.tsx");
 

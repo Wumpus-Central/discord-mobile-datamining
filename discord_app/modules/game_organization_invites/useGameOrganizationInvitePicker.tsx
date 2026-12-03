@@ -1,10 +1,10 @@
-// === Module 12145: useGameOrganizationInvitePicker ===
+// === Module 11939: useGameOrganizationInvitePicker ===
 
-// Module 12145 (useGameOrganizationInvitePicker)
-import getGameOrganizationInviteSendStateKey from "getGameOrganizationInviteSendStateKey" /* 12135 */;
-import groupInvitableGameOrganizationsByApplicationDefault from "groupInvitableGameOrganizationsByApplication" /* 12146 */;
-import sendGameOrganizationInviteDefault from "sendGameOrganizationInvite" /* 12147 */;
-import showGameOrganizationInviteErrorToastDefault from "showGameOrganizationInviteErrorToast" /* 12150 */;
+// Module 11939 (useGameOrganizationInvitePicker)
+import getGameOrganizationInviteSendStateKey from "getGameOrganizationInviteSendStateKey" /* 11929 */;
+import groupInvitableGameOrganizationsByApplicationDefault from "groupInvitableGameOrganizationsByApplication" /* 11940 */;
+import sendGameOrganizationInviteDefault from "sendGameOrganizationInvite" /* 11941 */;
+import showGameOrganizationInviteErrorToastDefault from "showGameOrganizationInviteErrorToast" /* 11944 */;
 import noop from "module_19" /* 19 */;
 import UserStore from "UserStore" /* 1388 */;
 
@@ -15,15 +15,16 @@ require = fn;
 const size = fn(2);
 let result = size.fileFinishedImporting("modules/game_organization_invites/useGameOrganizationInvitePicker.tsx");
 
-export default function useGameOrganizationInvitePicker(arg0) {
+export default function useGameOrganizationInvitePicker(arg0, source) {
   _require = arg0;
+  importDefault = source;
   items = [UserStore];
-  const stateFromStores = require("initialize").useStateFromStores(items, () => UserStore.getUser(closure_0));
-  let tmp2 = stateFromStores(data[3])("game_organization_invite_picker");
-  data = tmp2.data;
+  stateFromStores = require("initialize").useStateFromStores(items, () => UserStore.getUser(closure_0));
+  let tmp2 = require("useInvitableGameOrganizations")("game_organization_invite_picker");
+  const data = tmp2.data;
   const items1 = [data];
-  const items2 = [stateFromStores];
-  const memo = noop.useMemo(() => {
+  const items2 = [stateFromStores, source];
+  const memo = data.useMemo(() => {
     let tmp2 = null;
     if (null != data) {
       tmp2 = groupInvitableGameOrganizationsByApplicationDefault(tmp);
@@ -35,11 +36,12 @@ export default function useGameOrganizationInvitePicker(arg0) {
     user: stateFromStores,
     groups: memo,
     error: tmp2.error,
-    handleInvite: noop.useCallback((organization) => {
+    handleInvite: data.useCallback((guildId) => {
       if (null != stateFromStores) {
-        const result = getGameOrganizationInviteSendStateKey.toLinkedGameOrganization(organization);
+        const result = getGameOrganizationInviteSendStateKey.toLinkedGameOrganization(guildId);
         const tmp8 = getGameOrganizationInviteSendStateKeyDefault(result);
-        sendGameOrganizationInviteDefault(tmp8, result, stateFromStores, showGameOrganizationInviteErrorToastDefault);
+        const obj2 = { source, linkedGuildId: guildId.guildId };
+        sendGameOrganizationInviteDefault(tmp8, result, stateFromStores, showGameOrganizationInviteErrorToastDefault, obj2);
       }
     }, items2)
   };

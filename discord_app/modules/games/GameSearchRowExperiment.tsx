@@ -1,6 +1,6 @@
-// === Module 13362: GameSearchRowExperiment ===
+// === Module 13112: GameSearchRowExperiment ===
 
-// Module 13362 (GameSearchRowExperiment)
+// Module 13112 (GameSearchRowExperiment)
 import ApexExperiment from "ApexExperiment" /* 1452 */;
 import size from "module_2" /* 2 */;
 

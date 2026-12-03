@@ -1,28 +1,28 @@
-// === Module 8523: CreateChannelModal ===
+// === Module 9084: CreateChannelModal ===
 
-// Module 8523 (CreateChannelModal)
+// Module 9084 (CreateChannelModal)
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1112 */;
 import native from "native" /* 1187 */;
 import discord_common_AnalyticsUtils from "discord_common/AnalyticsUtils" /* 1265 */;
-import HelpdeskUtilsDefault from "HelpdeskUtils" /* 2189 */;
-import useA11yRolesNative from "useA11yRolesNative" /* 5106 */;
-import useInitialValueDefault from "useInitialValue" /* 5623 */;
-import Text_Text from "Text/Text" /* 5635 */;
-import TableRow from "TableRow" /* 6145 */;
-import ChannelUtils from "ChannelUtils" /* 6802 */;
-import NavigatorHeader from "NavigatorHeader" /* 7192 */;
-import FormRadio from "FormRadio" /* 7255 */;
-import HeaderActionButton from "HeaderActionButton" /* 7752 */;
-import Form from "Form" /* 8089 */;
-import CreateChannelModalActionCreatorsDefault from "CreateChannelModalActionCreators" /* 8531 */;
-import sanitizeChannelNameDefault from "sanitizeChannelName" /* 8534 */;
+import HelpdeskUtilsDefault from "HelpdeskUtils" /* 2190 */;
+import useA11yRolesNative from "useA11yRolesNative" /* 5213 */;
+import Text_Text from "Text/Text" /* 5670 */;
+import ChannelUtils from "ChannelUtils" /* 5757 */;
+import useInitialValueDefault from "useInitialValue" /* 6620 */;
+import TableRow from "TableRow" /* 6756 */;
+import NavigatorHeader from "NavigatorHeader" /* 6784 */;
+import FormRadio from "FormRadio" /* 6849 */;
+import HeaderActionButton from "HeaderActionButton" /* 7815 */;
+import Form from "Form" /* 8143 */;
+import CreateChannelModalActionCreatorsDefault from "CreateChannelModalActionCreators" /* 9092 */;
+import sanitizeChannelNameDefault from "sanitizeChannelName" /* 9095 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
-import ChannelStore from "ChannelStore" /* 4893 */;
-import GuildStore from "GuildStore" /* 4915 */;
-import PermissionStore from "PermissionStore" /* 4976 */;
-import RelationshipStore from "RelationshipStore" /* 4986 */;
+import ChannelStore from "ChannelStore" /* 5000 */;
+import GuildStore from "GuildStore" /* 5022 */;
+import PermissionStore from "PermissionStore" /* 5083 */;
+import RelationshipStore from "RelationshipStore" /* 5093 */;
 import UserStore from "UserStore" /* 1388 */;
 
 const require = globalThis.__r;
@@ -86,12 +86,12 @@ function ChannelTypeRow(selected) {
     const obj10 = { variant: "body-xs/normal", color: "text-muted", children: null };
     const intl14 = util.intl;
     obj10.children = intl14.string(util.t.JyCrwS);
-    items = [set(Text_Text.Text, obj10), ];
+    items = [dependencyMap(Text_Text.Text, obj10), ];
     const obj11 = { variant: "body-xs/normal", children: null };
     const intl15 = util.intl;
     obj12 = { hcArticleUrl: HelpdeskUtilsDefault.getCreatorSupportArticleURL(constants3.MEDIA_CHANNEL) };
     obj11.children = intl15.format(util.t["2Sapx1"], obj12);
-    items[1] = set(Text_Text.Text, obj11);
+    items[1] = dependencyMap(Text_Text.Text, obj11);
     obj9.children = items;
     obj8.description = closure_1_22(guild, obj9);
     tmp6 = obj8;
@@ -110,21 +110,21 @@ function ChannelTypeRow(selected) {
     label: null,
     subLabel: null
   };
-  obj13.icon = set(timestampProducer, { style: tmp.flexRow, children: set(isPrivate ? obj12 : obj4[channelType].IconComponent, {}) });
-  obj13.trailing = set(FormRadio.FormRadio, { selected });
+  obj13.icon = dependencyMap(timestampProducer, { style: tmp.flexRow, children: dependencyMap(isPrivate ? obj12 : obj4[channelType].IconComponent, {}) });
+  obj13.trailing = dependencyMap(FormRadio.FormRadio, { selected });
   let tmp9 = label;
   if (true === isBeta) {
     const obj16 = { style: tmp.horizontalContainer, children: null };
     const obj17 = { text: label };
-    const items1 = [set(Form.FormLabel, obj17), ];
+    const items1 = [dependencyMap(Form.FormLabel, obj17), ];
     const obj18 = { size: native.BetaSizes.SMALL };
-    items1[1] = set(native.BetaTag, obj18);
+    items1[1] = dependencyMap(native.BetaTag, obj18);
     obj16.children = items1;
     tmp9 = closure_1_22(timestampProducer, obj16);
   }
   obj13.label = tmp9;
   obj13.subLabel = tmp6.description;
-  return set(TableRow.TableRow, obj13);
+  return dependencyMap(TableRow.TableRow, obj13);
 }
 class CreateChannel {
   constructor(arg0) {
@@ -683,7 +683,7 @@ function AddMembers(guildId) {
     const intl = current(navigation[29]).intl;
     current = intl.string(current(navigation[29]).t["5Wxrcd"]);
     if (Object.keys(first).length <= 0) {
-      const obj = { headerRight: first1 ? (() => closure_1_20(stringResult(navigation[48]).HeaderSubmittingIndicator, {})) : (() => set(HeaderActionButton.HeaderActionButton, { text: stringResult, onPress })) };
+      const obj = { headerRight: first1 ? (() => closure_1_20(stringResult(navigation[48]).HeaderSubmittingIndicator, {})) : (() => dependencyMap(HeaderActionButton.HeaderActionButton, { text: stringResult, onPress })) };
       navigation.setOptions(obj);
     } else {
       if (ref.current.channelType === constants.GUILD_STAGE_VOICE) {
@@ -714,47 +714,47 @@ function AddMembers(guildId) {
 }
 get_ActivityIndicator = fn(17);
 ({ ScrollView: hasOwnProperty, View: closure_6 } = get_ActivityIndicator);
-const isGuildVocalChannelType = fn(4897).isGuildVocalChannelType;
-let isGuildOwner = fn(4911).isGuildOwner;
+const isGuildVocalChannelType = fn(5004).isGuildVocalChannelType;
+let isGuildOwner = fn(5018).isGuildOwner;
 const Constants = fn(1071);
 const ChannelTypes = Constants.ChannelTypes;
 ({ GuildFeatures: closure_15, Permissions: closure_16, AnalyticEvents: closure_17, HelpdeskArticles: closure_18 } = Constants);
-const RowType = fn(7843).RowType;
+const RowType = fn(7908).RowType;
 const jsxProd = fn(21);
 ({ jsx: closure_20, Fragment: closure_21, jsxs: closure_22 } = jsxProd);
-const createStyles = fn(5044);
+const createStyles = fn(5151);
 let obj2 = { addMembersContainer: { backgroundColor: nativeDefault.colors.BACKGROUND_BASE_LOW, flex: 1 }, errorMessage: { marginBottom: 0 }, flexRow: { flexDirection: "row", alignItems: "center" }, horizontalContainer: { flex: 1, flexDirection: "row" } };
-let closure_23 = createStyles.createStyles(obj2);
+createStyles.createStyles(obj2);
 let obj4 = {};
 let obj3 = { backgroundColor: nativeDefault.colors.BACKGROUND_BASE_LOW, flex: 1 };
-obj4[ChannelTypes.GUILD_TEXT] = { IconComponent: fn(7147).TextIcon };
-let obj5 = { IconComponent: fn(7147).TextIcon };
-obj4[ChannelTypes.GUILD_FORUM] = { IconComponent: fn(7155).ForumIcon };
-let obj6 = { IconComponent: fn(7155).ForumIcon };
-obj4[ChannelTypes.GUILD_VOICE] = { IconComponent: fn(7168).VoiceNormalIcon };
-let obj7 = { IconComponent: fn(7168).VoiceNormalIcon };
-obj4[ChannelTypes.GUILD_STAGE_VOICE] = { IconComponent: fn(7164).StageIcon };
-let obj8 = { IconComponent: fn(7164).StageIcon };
-obj4[ChannelTypes.GUILD_ANNOUNCEMENT] = { IconComponent: fn(7161).AnnouncementsIcon };
-let obj9 = { IconComponent: fn(7161).AnnouncementsIcon };
-obj4[ChannelTypes.GUILD_MEDIA] = { IconComponent: fn(7154).ImageIcon };
-let obj10 = { IconComponent: fn(7154).ImageIcon };
-obj4[ChannelTypes.GUILD_APP] = { IconComponent: fn(7173).AppsIcon };
+obj4[ChannelTypes.GUILD_TEXT] = { IconComponent: fn(6705).TextIcon };
+let obj5 = { IconComponent: fn(6705).TextIcon };
+obj4[ChannelTypes.GUILD_FORUM] = { IconComponent: fn(6713).ForumIcon };
+let obj6 = { IconComponent: fn(6713).ForumIcon };
+obj4[ChannelTypes.GUILD_VOICE] = { IconComponent: fn(6726).VoiceNormalIcon };
+let obj7 = { IconComponent: fn(6726).VoiceNormalIcon };
+obj4[ChannelTypes.GUILD_STAGE_VOICE] = { IconComponent: fn(6722).StageIcon };
+let obj8 = { IconComponent: fn(6722).StageIcon };
+obj4[ChannelTypes.GUILD_ANNOUNCEMENT] = { IconComponent: fn(6719).AnnouncementsIcon };
+let obj9 = { IconComponent: fn(6719).AnnouncementsIcon };
+obj4[ChannelTypes.GUILD_MEDIA] = { IconComponent: fn(6712).ImageIcon };
+let obj10 = { IconComponent: fn(6712).ImageIcon };
+obj4[ChannelTypes.GUILD_APP] = { IconComponent: fn(6731).AppsIcon };
 let obj12 = {};
-let obj11 = { IconComponent: fn(7173).AppsIcon };
-obj12[ChannelTypes.GUILD_TEXT] = { IconComponent: fn(7145).TextLockIcon };
-let obj13 = { IconComponent: fn(7145).TextLockIcon };
-obj12[ChannelTypes.GUILD_FORUM] = { IconComponent: fn(7153).ForumLockIcon };
-let obj14 = { IconComponent: fn(7153).ForumLockIcon };
-obj12[ChannelTypes.GUILD_VOICE] = { IconComponent: fn(7165).VoiceLockIcon };
-let obj15 = { IconComponent: fn(7165).VoiceLockIcon };
-obj12[ChannelTypes.GUILD_STAGE_VOICE] = { IconComponent: fn(7163).StageLockIcon };
-let obj16 = { IconComponent: fn(7163).StageLockIcon };
-obj12[ChannelTypes.GUILD_ANNOUNCEMENT] = { IconComponent: fn(7160).AnnouncementsLockIcon };
-let obj17 = { IconComponent: fn(7160).AnnouncementsLockIcon };
-obj12[ChannelTypes.GUILD_MEDIA] = { IconComponent: fn(7152).ImageLockIcon };
-let obj18 = { IconComponent: fn(7152).ImageLockIcon };
-obj12[ChannelTypes.GUILD_APP] = { IconComponent: fn(7172).AppsLockIcon };
+let obj11 = { IconComponent: fn(6731).AppsIcon };
+obj12[ChannelTypes.GUILD_TEXT] = { IconComponent: fn(6703).TextLockIcon };
+let obj13 = { IconComponent: fn(6703).TextLockIcon };
+obj12[ChannelTypes.GUILD_FORUM] = { IconComponent: fn(6711).ForumLockIcon };
+let obj14 = { IconComponent: fn(6711).ForumLockIcon };
+obj12[ChannelTypes.GUILD_VOICE] = { IconComponent: fn(6723).VoiceLockIcon };
+let obj15 = { IconComponent: fn(6723).VoiceLockIcon };
+obj12[ChannelTypes.GUILD_STAGE_VOICE] = { IconComponent: fn(6721).StageLockIcon };
+let obj16 = { IconComponent: fn(6721).StageLockIcon };
+obj12[ChannelTypes.GUILD_ANNOUNCEMENT] = { IconComponent: fn(6718).AnnouncementsLockIcon };
+let obj17 = { IconComponent: fn(6718).AnnouncementsLockIcon };
+obj12[ChannelTypes.GUILD_MEDIA] = { IconComponent: fn(6710).ImageLockIcon };
+let obj18 = { IconComponent: fn(6710).ImageLockIcon };
+obj12[ChannelTypes.GUILD_APP] = { IconComponent: fn(6730).AppsLockIcon };
 let closure_29 = { CREATE_CHANNEL: "CREATE_CHANNEL", ADD_MEMBERS: "ADD_MEMBERS", ADD_MODERATORS: "ADD_MODERATORS" };
 const size = fn(2);
 let result = size.fileFinishedImporting("components_native/CreateChannelModal.tsx");

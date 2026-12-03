@@ -1,9 +1,9 @@
-// === Module 15090: SignPostIcon ===
+// === Module 15609: SignPostIcon ===
 
-// Module 15090 (SignPostIcon)
+// Module 15609 (SignPostIcon)
 import nativeDefault from "native" /* 575 */;
-import BaseIconImage from "BaseIconImage" /* 5730 */;
-import _mod15091 from "module_15091" /* 15091 */;
+import BaseIconImage from "BaseIconImage" /* 5863 */;
+import _mod15610 from "module_15610" /* 15610 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
@@ -18,5 +18,5 @@ export function SignPostIcon(color) {
   }
   const merged = Object.assign(color, Object.assign({ style: 0, color: 0 }));
   const merged1 = Object.assign(merged);
-  return jsx(BaseIconImage.BaseIconImage, { source: _mod15091, color: INTERACTIVE_ICON_DEFAULT, style: color.style });
+  return jsx(BaseIconImage.BaseIconImage, { source: _mod15610, color: INTERACTIVE_ICON_DEFAULT, style: color.style });
 }

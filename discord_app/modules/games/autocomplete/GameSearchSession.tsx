@@ -1,9 +1,9 @@
-// === Module 8956: GameSearchSession ===
+// === Module 8923: GameSearchSession ===
 
-// Module 8956 (GameSearchSession)
+// Module 8923 (GameSearchSession)
 import Constants from "Constants" /* 1071 */;
 import AnalyticsUtils from "AnalyticsUtils" /* 1257 */;
-import GameAutocompleteUtils from "GameAutocompleteUtils" /* 7176 */;
+import GameAutocompleteUtils from "GameAutocompleteUtils" /* 6734 */;
 import size from "module_2" /* 2 */;
 
 const AnalyticsUtilsDefault = AnalyticsUtils;

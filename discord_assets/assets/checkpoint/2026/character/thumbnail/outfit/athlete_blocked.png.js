@@ -1,6 +1,6 @@
-// === Module 6568: ? ===
+// === Module 6248: ? ===
 
-// Module 6568
+// Module 6248
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("../discord_assets/assets/checkpoint/2026/character/thumbnail/outfit/athlete_blocked.png.js");

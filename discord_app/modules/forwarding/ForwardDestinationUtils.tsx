@@ -1,22 +1,22 @@
-// === Module 8963: ForwardDestinationUtils ===
+// === Module 8930: ForwardDestinationUtils ===
 
-// Module 8963 (ForwardDestinationUtils)
+// Module 8930 (ForwardDestinationUtils)
 import ChannelTypes from "ChannelTypes" /* 1092 */;
 import GlobalUtils from "GlobalUtils" /* 1256 */;
-import StickersUtils from "StickersUtils" /* 6780 */;
-import SlowmodeUtils from "SlowmodeUtils" /* 8353 */;
-import ForwardAgeRestrictedDestinationsExperimentDefault from "ForwardAgeRestrictedDestinationsExperiment" /* 8964 */;
+import StickersUtils from "StickersUtils" /* 6460 */;
+import ForwardAgeRestrictedDestinationsExperimentDefault from "ForwardAgeRestrictedDestinationsExperiment" /* 8931 */;
+import SlowmodeUtils from "SlowmodeUtils" /* 8932 */;
 import noop from "module_19" /* 19 */;
-import StickersStore from "StickersStore" /* 6928 */;
-import ChannelStore from "ChannelStore" /* 4893 */;
-import PermissionStore from "PermissionStore" /* 4976 */;
-import RelationshipStore from "RelationshipStore" /* 4986 */;
+import StickersStore from "StickersStore" /* 6065 */;
+import ChannelStore from "ChannelStore" /* 5000 */;
+import PermissionStore from "PermissionStore" /* 5083 */;
+import RelationshipStore from "RelationshipStore" /* 5093 */;
 import UserStore from "UserStore" /* 1388 */;
 
 const require = globalThis.__r;
 
 require = fn;
-const ChannelRecord = fn(4897);
+const ChannelRecord = fn(5004);
 ({ ChannelRecordBase: hasOwnProperty, isGuildChannelType: closure_6, createChannelRecord: metroImportDefault } = ChannelRecord);
 const Constants = fn(1071);
 ({ MessageFlags: closure_12, Permissions: map1 } = Constants);
@@ -24,7 +24,7 @@ const size = fn(2);
 const result = size.fileFinishedImporting("modules/forwarding/ForwardDestinationUtils.tsx");
 
 export function useSelectedDestinationChannel(selectedDestinations) {
-  const mapped = selectedDestinations.map(found(8946).getChannelIdFromDestinationId);
+  const mapped = selectedDestinations.map(found(8913).getChannelIdFromDestinationId);
   found = mapped.find(found(1256).isNotNullish);
   items = [ChannelStore];
   const items1 = [found];
@@ -64,7 +64,7 @@ export function getDestinationIsUnavailable(components, channel, type, fn) {
     if (null != channel) {
       if (obj.isChannelOrGuildNSFW(channel)) {
         if (tmp2) {
-          tmp12(6834);
+          tmp12(5812);
         }
         const obj2 = { label: null, lineClamp: 2 };
         const intl = tmp12(1112).intl;
@@ -80,10 +80,10 @@ export function getDestinationIsUnavailable(components, channel, type, fn) {
           if (currentUser != null) {
             nsfwAllowed = currentUser.nsfwAllowed;
           }
-          let needsAgeVerificationResult = tmp12(6826).needsAgeVerification();
+          let needsAgeVerificationResult = tmp12(5796).needsAgeVerification();
           if (needsAgeVerificationResult) {
-            needsAgeVerificationResult = tmp12(5706).isFeatureAgeGated(tmp12(6831).AgeGatedFeature.AGE_GATED_SPACES);
-            const tmp12Result10 = tmp12(5706);
+            needsAgeVerificationResult = tmp12(5809).isFeatureAgeGated(tmp12(5808).AgeGatedFeature.AGE_GATED_SPACES);
+            const tmp12Result10 = tmp12(5809);
           }
           let tmp19 = !tmp18;
           if (false !== nsfwAllowed) {
@@ -94,9 +94,9 @@ export function getDestinationIsUnavailable(components, channel, type, fn) {
             disableAgeRestrictedDestinations = ForwardAgeRestrictedDestinationsExperimentDefault.getConfig({ location: "getDestinationIsUnavailable" }).disableAgeRestrictedDestinations;
           }
           flag2 = disableAgeRestrictedDestinations;
-          const tmp12Result9 = tmp12(6826);
+          const tmp12Result9 = tmp12(5796);
         }
-        tmp12Result8 = tmp12(6834);
+        tmp12Result8 = tmp12(5812);
       }
       if (flag2) {
         const obj3 = { label: null, lineClamp: 2 };
@@ -123,9 +123,9 @@ export function getDestinationIsUnavailable(components, channel, type, fn) {
                 obj5.label = intl3.string(tmp12(1112).t.Wr4RIX);
                 return obj5;
               }
-              tmp12Result12 = tmp12(6778);
+              tmp12Result12 = tmp12(6458);
             }
-            tmp12Result11 = tmp12(6778);
+            tmp12Result11 = tmp12(6458);
           } else {
             const messageSnapshots2 = components.messageSnapshots;
           }
@@ -136,12 +136,12 @@ export function getDestinationIsUnavailable(components, channel, type, fn) {
               obj6.label = intl4.string(tmp12(1112).t.Wr4RIX);
               return obj6;
             }
-            tmp12Result13 = tmp12(6778);
+            tmp12Result13 = tmp12(6458);
           }
           items = [];
           const messageSnapshots3 = components.messageSnapshots;
-          const tmp12Result14 = tmp12(6780);
-          HermesBuiltin.arraySpread(messageSnapshots3.flatMap((message) => type(dependencyMap[12]).getMessageStickers(message.message)), HermesBuiltin.arraySpread(tmp12(6780).getMessageStickers(components), 0));
+          const tmp12Result14 = tmp12(6460);
+          HermesBuiltin.arraySpread(messageSnapshots3.flatMap((message) => type(dependencyMap[12]).getMessageStickers(message.message)), HermesBuiltin.arraySpread(tmp12(6460).getMessageStickers(components), 0));
           if (items.length > 0) {
             if (!PermissionStore.can(constants2.USE_EXTERNAL_STICKERS, type)) {
               if (items.some((id) => {
@@ -173,7 +173,7 @@ export function getDestinationIsUnavailable(components, channel, type, fn) {
           } else {
             const messageSnapshots4 = components.messageSnapshots;
           }
-          const arraySpreadResult = HermesBuiltin.arraySpread(tmp12(6780).getMessageStickers(components), 0);
+          const arraySpreadResult = HermesBuiltin.arraySpread(tmp12(6460).getMessageStickers(components), 0);
         }
       }
       obj = require("AgeGateUtils");
@@ -203,8 +203,8 @@ export function useSelectedDestinationNames(arg0) {
         if (null != user) {
           nickname = nickname.getNickname(user.id);
           if (nickname == null) {
-            nickname = closure_1_1(5100).getName(user);
-            const obj2 = closure_1_1(5100);
+            nickname = closure_1_1(5207).getName(user);
+            const obj2 = closure_1_1(5207);
           }
           tmp13 = nickname;
         }
@@ -213,7 +213,7 @@ export function useSelectedDestinationNames(arg0) {
         channel = channel.getChannel(id);
         let channelName = null;
         if (null != channel) {
-          const obj = closure_1_0(5660);
+          const obj = closure_1_0(5766);
           channelName = obj.computeChannelName(channel, user, nickname, true);
         }
         return channelName;

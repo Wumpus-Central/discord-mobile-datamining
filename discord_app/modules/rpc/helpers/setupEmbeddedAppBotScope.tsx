@@ -1,9 +1,9 @@
-// === Module 10221: setupEmbeddedAppBotScope ===
+// === Module 14033: setupEmbeddedAppBotScope ===
 
-// Module 10221 (setupEmbeddedAppBotScope)
-import OAuth2Scopes from "OAuth2Scopes" /* 5782 */;
-import GuildActionCreatorsDefault from "GuildActionCreators" /* 6992 */;
-import GuildMemberStore from "GuildMemberStore" /* 4956 */;
+// Module 14033 (setupEmbeddedAppBotScope)
+import OAuth2Scopes from "OAuth2Scopes" /* 5786 */;
+import GuildActionCreatorsDefault from "GuildActionCreators" /* 6539 */;
+import GuildMemberStore from "GuildMemberStore" /* 5063 */;
 
 const require = globalThis.__r;
 

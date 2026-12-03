@@ -1,7 +1,7 @@
-// === Module 18540: conjureAttachmentRequests ===
+// === Module 18707: conjureAttachmentRequests ===
 
-// Module 18540 (conjureAttachmentRequests)
-import conjureWorkerFetch from "conjureWorkerFetch" /* 14754 */;
+// Module 18707 (conjureAttachmentRequests)
+import conjureWorkerFetch from "conjureWorkerFetch" /* 14845 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 
 require = fn;
@@ -306,8 +306,8 @@ let closure_9 = async function _getAttachmentUrl(arg0) {
   }
 };
 let closure_10 = async function _isAttachmentAvailable(arg0) {
-  if (c5 === 2) {
-    c5 = 3;
+  if (c6 === 2) {
+    c6 = 3;
     throw new TypeError("Generator functions may not be called on executing generators");
   } else if (tmp4 === 3) {
     if (arg0 === 1) {
@@ -320,24 +320,25 @@ let closure_10 = async function _isAttachmentAvailable(arg0) {
     }
   } else {
     try {
-      c5 = 2;
-      if (0 === c4) {
+      c6 = 2;
+      if (0 === c5) {
         if (arg0 === 1) {
-          c5 = 3;
+          c6 = 3;
           throw value;
         } else if (arg0 === 2) {
-          c5 = 3;
+          c6 = 3;
           const obj4 = { value, done: true };
           return obj4;
         } else {
-          closure_3 = tmp5;
-          closure_2 = tmp2;
-          closure_130_0 = closure_0;
-          closure_130_1 = closure_1;
-          closure_130_4 = undefined;
+          closure_4 = tmp5;
+          closure_3 = tmp2;
+          closure_131_0 = closure_0;
+          closure_131_1 = closure_1;
+          closure_131_2 = closure_2;
+          closure_131_5 = undefined;
           function probe() {
             const self = this;
-            const apply = closure_3.apply;
+            const apply = closure_4.apply;
             if (typeof apply === "unknown") {
               let applyArgumentsResult = HermesBuiltin.applyArguments(self);
             } else {
@@ -345,15 +346,16 @@ let closure_10 = async function _isAttachmentAvailable(arg0) {
             }
             return applyArgumentsResult;
           }
-          closure_130_2 = probe;
-          closure_130_3 = function _probe() {
+          closure_131_3 = probe;
+          closure_131_4 = function _probe() {
             const self = this;
             const tmp = closure_2(function*() {
+              closure_1 = tmp4;
               const _fetch = fetch;
               yield closure_1_8(closure_2_0, closure_2_1);
-              return fetch(value, { method: "HEAD" });
+              return fetch(value, { method: "HEAD", cache: closure_129_2 });
             });
-            closure_3 = tmp;
+            closure_4 = tmp;
             const apply = tmp.apply;
             if (typeof apply === "unknown") {
               let applyArgumentsResult = HermesBuiltin.applyArguments(self);
@@ -362,56 +364,56 @@ let closure_10 = async function _isAttachmentAvailable(arg0) {
             }
             return applyArgumentsResult;
           };
-          c4 = 1;
           c5 = 1;
+          c6 = 1;
           const obj5 = { value: probe(), done: false };
           return obj5;
         }
       } else {
         if (1 === tmp5) {
           if (arg0 === 1) {
-            c5 = 3;
+            c6 = 3;
             throw value;
           } else if (arg0 === 2) {
-            c5 = 3;
+            c6 = 3;
             const obj6 = { value, done: true };
             return obj6;
           } else {
-            closure_130_4 = value;
-            if (401 === closure_130_4.status) {
-              closure_131_0(closure_131_1[2]).retireMediaTicket(closure_130_0);
-              c4 = 2;
-              c5 = 1;
-              const obj7 = { value: closure_130_2(), done: false };
+            closure_131_5 = value;
+            if (401 === closure_131_5.status) {
+              closure_132_0(closure_132_1[2]).retireMediaTicket(closure_131_0);
+              c5 = 2;
+              c6 = 1;
+              const obj7 = { value: closure_131_3(), done: false };
               return obj7;
             }
           }
         } else if (arg0 === 1) {
-          c5 = 3;
+          c6 = 3;
           throw value;
         } else if (arg0 === 2) {
-          c5 = 3;
+          c6 = 3;
           const obj = { value, done: true };
           return obj;
         } else {
-          closure_130_4 = value;
+          closure_131_5 = value;
         }
-        if (404 === closure_130_4.status) {
-          c5 = 3;
+        if (404 === closure_131_5.status) {
+          c6 = 3;
           return { value: false, done: true };
-        } else if (closure_130_4.ok) {
-          c5 = 3;
+        } else if (closure_131_5.ok) {
+          c6 = 3;
           return { value: true, done: true };
         } else {
           const _Error = Error;
           const _HermesInternal = HermesInternal;
-          const error = new Error("attachment availability check failed (" + closure_130_4.status + ")");
+          const error = new Error("attachment availability check failed (" + closure_131_5.status + ")");
           throw error;
         }
       }
-    } catch (tmp27) {
-      c5 = tmp;
-      throw tmp27;
+    } catch (tmp28) {
+      c6 = tmp;
+      throw tmp28;
     }
   }
 };

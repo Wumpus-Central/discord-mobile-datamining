@@ -1,19 +1,19 @@
-// === Module 19026: SmartSearchSkeleton ===
+// === Module 19197: SmartSearchSkeleton ===
 
-// Module 19026 (SmartSearchSkeleton)
+// Module 19197 (SmartSearchSkeleton)
 import nativeDefault from "native" /* 575 */;
-import _modDef4470 from "module_4470" /* 4470 */;
-import FormRowPlaceholderDefault from "FormRowPlaceholder" /* 19014 */;
+import _modDef4577 from "module_4577" /* 4577 */;
+import FormRowPlaceholderDefault from "FormRowPlaceholder" /* 19185 */;
 import noop from "module_19" /* 19 */;
 
 const require = fn;
 const View = fn(17).View;
-const AILoaderConstants = fn(15423);
+const AILoaderConstants = fn(15128);
 ({ AI_LOADER_CYCLE_MS: hasOwnProperty, AI_LOADER_REDUCED_MOTION_CYCLE_MS: closure_6 } = AILoaderConstants);
 const jsxProd = fn(21);
 ({ jsx: metroImportDefault, jsxs: closure_8 } = jsxProd);
-let items = [_modDef4470.Sb2fo2, _modDef4470.rXNe0Z, _modDef4470["22g6Ju"], _modDef4470.IogGZY, _modDef4470.UEnMJF, _modDef4470.kk7BVL, _modDef4470.UVa49v];
-const createStyles = fn(5044);
+let items = [_modDef4577.Sb2fo2, _modDef4577.rXNe0Z, _modDef4577["22g6Ju"], _modDef4577.IogGZY, _modDef4577.UEnMJF, _modDef4577.kk7BVL, _modDef4577.UVa49v];
+const createStyles = fn(5151);
 let closure_10 = createStyles.createStyles((arg0) => {
   let num;
   if (arg0) {
@@ -40,10 +40,10 @@ export default noop.memo(function SmartSearchSkeleton(isCollapsed) {
   isCollapsed = isCollapsed.isCollapsed;
   let reducedMotion;
   const tmp = closure_10(isCollapsed);
-  reducedMotion = noop.useContext(reducedMotion(5058).AccessibilityPreferencesContext).reducedMotion;
+  reducedMotion = noop.useContext(reducedMotion(5165).AccessibilityPreferencesContext).reducedMotion;
   items = [reducedMotion.enabled];
   const memo = noop.useMemo(() => {
-    items = [_modDef4470.ffCCEe, ...closure_1_9.sort(() => Math.random() - 0.5)];
+    items = [_modDef4577.ffCCEe, ...closure_1_9.sort(() => Math.random() - 0.5)];
     return items.map((item) => {
       const intl = reducedMotion(dependencyMap[8]).intl;
       return intl.string(item);
@@ -60,7 +60,7 @@ export default noop.memo(function SmartSearchSkeleton(isCollapsed) {
   }, items);
   let obj = { style: tmp.block, children: null };
   let obj2 = { style: tmp.header, children: null };
-  const items1 = [closure_7(reducedMotion(15422).AILoader, { size: 12, color: "interactive-text-default" }), closure_7(reducedMotion(15426).AIShimmer, { text: memo, variant: "body-sm/semibold", color: "interactive-text-default", delay: memo1.shimmerDelayMs, initialDelay: memo1.shimmerInitialDelayMs, duration: memo1.shimmerDurationMs, style: tmp.label })];
+  const items1 = [closure_7(reducedMotion(15127).AILoader, { size: 12, color: "interactive-text-default" }), closure_7(reducedMotion(15131).AIShimmer, { text: memo, variant: "body-sm/semibold", color: "interactive-text-default", delay: memo1.shimmerDelayMs, initialDelay: memo1.shimmerInitialDelayMs, duration: memo1.shimmerDurationMs, style: tmp.label })];
   obj2.children = items1;
   const items2 = [closure_8(View, obj2), ];
   const obj4 = { style: tmp.skeletons, children: null };

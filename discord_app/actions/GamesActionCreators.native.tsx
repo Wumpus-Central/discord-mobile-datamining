@@ -1,10 +1,10 @@
-// === Module 12300: GamesActionCreators ===
+// === Module 11998: GamesActionCreators ===
 
-// Module 12300 (GamesActionCreators)
+// Module 11998 (GamesActionCreators)
 import DispatcherDefault from "Dispatcher" /* 572 */;
-import LinkingDefault from "Linking" /* 5723 */;
-import getOrFetchApplicationDefault from "getOrFetchApplication" /* 12301 */;
-import fetchDetectableGamesDefault from "fetchDetectableGames" /* 12302 */;
+import LinkingDefault from "Linking" /* 5856 */;
+import getOrFetchApplicationDefault from "getOrFetchApplication" /* 12000 */;
+import fetchDetectableGamesDefault from "fetchDetectableGames" /* 12001 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 
 const require = fn;
@@ -43,8 +43,8 @@ let closure_9 = async function _joinViaDeeplink(arg0) {
         const join_url = body.body.join_url;
         const secret = body.body.secret;
         if (null != join_url) {
-          applicationId(5723).openURL(join_url, constants.SAFARI);
-          const obj3 = applicationId(5723);
+          applicationId(5856).openURL(join_url, constants.EXTERNAL);
+          const obj3 = applicationId(5856);
           const obj2 = { type: "ACTIVITY_JOIN", applicationId, parentApplicationId, secret, intent: constants2.PLAY, embedded: null };
           let flag3 = closure_1_0.embedded;
           if (flag3 == null) {
@@ -62,8 +62,8 @@ let closure_9 = async function _joinViaDeeplink(arg0) {
         } else {
           const _HermesInternal = HermesInternal;
           const combined = "" + closure_1_4.replace(/\/+$/, "") + constants.GAME_INVITE_FRAGMENT + secret;
-          applicationId(5723).openURL(combined, constants.SAFARI);
-          const obj6 = applicationId(5723);
+          applicationId(5856).openURL(combined, constants.EXTERNAL);
+          const obj6 = applicationId(5856);
           const obj8 = { type: "ACTIVITY_JOIN", applicationId, parentApplicationId, secret, intent: constants2.PLAY, embedded: null };
           let flag = closure_1_0.embedded;
           if (flag == null) {
@@ -105,7 +105,7 @@ function fetchJoinSecret(applicationId, arg1) {
 }
 const Constants = fn(1071);
 ({ Endpoints: closure_4, DiscordConnectDeeplinks: hasOwnProperty, WebBrowserType: closure_6, ActivityFlags: metroImportDefault } = Constants);
-const ActivityIntent = fn(10193).ActivityIntent;
+const ActivityIntent = fn(11999).ActivityIntent;
 const size = fn(2);
 const result = size.fileFinishedImporting("actions/GamesActionCreators.native.tsx");
 
@@ -263,6 +263,6 @@ export default {
   },
   joinWithSecret(str, arg1) {
     const combined = "" + str.replace(/\/+$/, "") + constants.GAME_INVITE_FRAGMENT + arg1;
-    LinkingDefault.openURL(combined, constants2.SAFARI);
+    LinkingDefault.openURL(combined, constants2.EXTERNAL);
   }
 };

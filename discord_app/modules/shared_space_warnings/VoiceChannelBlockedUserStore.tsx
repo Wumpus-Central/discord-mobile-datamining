@@ -1,11 +1,11 @@
-// === Module 15230: VoiceChannelBlockedUserStore ===
+// === Module 15343: VoiceChannelBlockedUserStore ===
 
-// Module 15230 (VoiceChannelBlockedUserStore)
+// Module 15343 (VoiceChannelBlockedUserStore)
 import initializeDefault from "initialize" /* 504 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
-import handleBlockedOrIgnoredUserVoiceChannelJoinDefault from "handleBlockedOrIgnoredUserVoiceChannelJoin" /* 15231 */;
-import RelationshipStore from "RelationshipStore" /* 4986 */;
-import VoiceStateStore from "VoiceStateStore" /* 5692 */;
+import handleBlockedOrIgnoredUserVoiceChannelJoinDefault from "handleBlockedOrIgnoredUserVoiceChannelJoin" /* 15344 */;
+import RelationshipStore from "RelationshipStore" /* 5093 */;
+import VoiceStateStore from "VoiceStateStore" /* 5357 */;
 
 function init() {
   closure_4 = {};
@@ -43,23 +43,26 @@ function processUserInChannel(channelId, userId) {
           let flag4 = true;
         }
         if (0 === set1.size) {
-          if (flag4) {
+          if (flag3) {
             delete tmp2[tmp];
           }
-          if (flag3) {
+          if (flag4) {
             handleBlockedOrIgnoredUserVoiceChannelJoinDefault(channelId, userId);
           }
-          return flag4;
+          if (!flag2) {
+            flag2 = flag3;
+          }
+          return flag2;
         }
-        if (flag4) {
+        if (flag3) {
           dependencyMap2[channelId] = set1;
         }
       }
-      flag3 = flag;
-      flag4 = flag2;
+      flag3 = false;
+      flag4 = flag;
       if (!isIgnoredResult) {
-        flag4 = set1.delete(userId);
-        flag3 = flag;
+        flag3 = set1.delete(userId);
+        flag4 = flag;
       }
     }
     if (flag2) {

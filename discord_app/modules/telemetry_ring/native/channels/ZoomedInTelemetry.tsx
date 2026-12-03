@@ -1,10 +1,10 @@
-// === Module 2124: ZoomedInTelemetry ===
+// === Module 2125: ZoomedInTelemetry ===
 
-// Module 2124 (ZoomedInTelemetry)
-import ZoomedInAnalyticsExperiment from "ZoomedInAnalyticsExperiment" /* 2125 */;
-import TelemetryRingNative2 from "TelemetryRingNative" /* 2128 */;
+// Module 2125 (ZoomedInTelemetry)
+import ZoomedInAnalyticsExperiment from "ZoomedInAnalyticsExperiment" /* 2126 */;
+import TelemetryRingNative2 from "TelemetryRingNative" /* 2129 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
-import BaseTelemetryExportChannel from "BaseTelemetryExportChannel" /* 2126 */;
+import BaseTelemetryExportChannel from "BaseTelemetryExportChannel" /* 2127 */;
 
 const TelemetryRingNative = TelemetryRingNative2;
 
@@ -125,7 +125,7 @@ prototype["exportEntries"] = function exportEntries(arg0, arg1) {
     }
   })();
 };
-let items = [fn(2128).TelemetryChannel.ZOOMED];
+let items = [fn(2129).TelemetryChannel.ZOOMED];
 const size = fn(2);
 const result = size.fileFinishedImporting("modules/telemetry_ring/native/channels/ZoomedInTelemetry.tsx");
 

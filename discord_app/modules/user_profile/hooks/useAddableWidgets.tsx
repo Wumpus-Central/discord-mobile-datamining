@@ -1,10 +1,10 @@
-// === Module 15004: useAddableWidgets ===
+// === Module 15523: useAddableWidgets ===
 
-// Module 15004 (useAddableWidgets)
-import ApplicationWidgetConfigActions from "ApplicationWidgetConfigActions" /* 11484 */;
-import ApplicationWidgetConfigSurface from "ApplicationWidgetConfigSurface" /* 14658 */;
+// Module 15523 (useAddableWidgets)
+import ApplicationWidgetConfigActions from "ApplicationWidgetConfigActions" /* 10626 */;
+import ApplicationWidgetConfigSurface from "ApplicationWidgetConfigSurface" /* 14749 */;
 import noop from "module_19" /* 19 */;
-import ApplicationWidgetConfigStore from "ApplicationWidgetConfigStore" /* 11485 */;
+import ApplicationWidgetConfigStore from "ApplicationWidgetConfigStore" /* 10627 */;
 import UserStore from "UserStore" /* 1388 */;
 
 const require = globalThis.__r;
@@ -20,7 +20,7 @@ function hasAddableApplicationWidgetSurfaces(arg0) {
   }
   return tmp3;
 }
-const WIDGET_SORT_ORDER = fn(6173).WIDGET_SORT_ORDER;
+const WIDGET_SORT_ORDER = fn(7751).WIDGET_SORT_ORDER;
 const size = fn(2);
 const result = size.fileFinishedImporting("modules/user_profile/hooks/useAddableWidgets.tsx");
 
@@ -67,11 +67,11 @@ export default function useAddableWidgets() {
   }, items4);
   const items5 = [setting, stateFromStores1, stateFromStores2, stateFromStores3, tmp6Result, tmp13];
   return stateFromStores2.useMemo(() => {
-    let found = set1.filter((item) => item instanceof set(6175).ApplicationWidget);
+    let found = set1.filter((item) => item instanceof set(7752).ApplicationWidget);
     set = new Set(found.map((applicationId) => applicationId.applicationId));
     set1 = new Set(set1.map((type) => type.type));
     let found1 = WIDGET_SORT_ORDER.filter((item) => {
-      const ADDABLE_WIDGET_TYPES = set(15006).ADDABLE_WIDGET_TYPES;
+      const ADDABLE_WIDGET_TYPES = set(15525).ADDABLE_WIDGET_TYPES;
       return ADDABLE_WIDGET_TYPES.has(item);
     });
     return found1.flatMap((type) => {

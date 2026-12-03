@@ -1,11 +1,11 @@
-// === Module 17493: UserSettingsDesignSystemAIShimmer ===
+// === Module 17660: UserSettingsDesignSystemAIShimmer ===
 
-// Module 17493 (UserSettingsDesignSystemAIShimmer)
-import Text_Text from "Text/Text" /* 5635 */;
-import components_Button_Button from "components/Button/Button" /* 5642 */;
-import Stack_Stack from "Stack/Stack" /* 6116 */;
-import Card from "Card" /* 6146 */;
-import AIShimmer from "AIShimmer" /* 15426 */;
+// Module 17660 (UserSettingsDesignSystemAIShimmer)
+import Stack_Stack from "Stack/Stack" /* 5669 */;
+import Text_Text from "Text/Text" /* 5670 */;
+import components_Button_Button from "components/Button/Button" /* 5684 */;
+import Card from "Card" /* 6758 */;
+import AIShimmer from "AIShimmer" /* 15131 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
 
@@ -38,7 +38,7 @@ get_ActivityIndicator = fn(17);
 ({ ScrollView: closure_4, View: hasOwnProperty } = get_ActivityIndicator);
 const jsxProd = fn(21);
 ({ jsx: closure_6, jsxs: metroImportDefault } = jsxProd);
-const createStyles = fn(5044);
+const createStyles = fn(5151);
 let closure_8 = createStyles.createStyles({ container: { padding: 16 }, buttonRow: { flexDirection: "row", flexWrap: "wrap", gap: 8 }, stage: { minHeight: 28, justifyContent: "center" } });
 const text = ["Reading the channel", "Finding the highlights", "Writing it up"];
 const options = ["body-xs/normal", "body-sm/normal", "body-md/normal", "body-lg/semibold"];

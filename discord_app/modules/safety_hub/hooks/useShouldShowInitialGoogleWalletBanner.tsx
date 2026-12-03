@@ -1,15 +1,15 @@
-// === Module 16253: useShouldShowInitialGoogleWalletBanner ===
+// === Module 16417: useShouldShowInitialGoogleWalletBanner ===
 
-// Module 16253 (useShouldShowInitialGoogleWalletBanner)
+// Module 16417 (useShouldShowInitialGoogleWalletBanner)
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
-import SafetyHubStore from "SafetyHubStore" /* 7913 */;
+import SafetyHubStore from "SafetyHubStore" /* 7967 */;
 
 const require = globalThis.__r;
 
 const require = fn;
-const AgeCheckStatus = fn(7887).AgeCheckStatus;
+const AgeCheckStatus = fn(7941).AgeCheckStatus;
 const size = fn(2);
 const result = size.fileFinishedImporting("modules/safety_hub/hooks/useShouldShowInitialGoogleWalletBanner.tsx");
 
@@ -68,7 +68,7 @@ export function useShouldShowInitialGoogleWalletBanner() {
                 c2 = 1;
                 c3 = 2;
                 c4 = 1;
-                const obj6 = { value: _true(7918).fetchAgeVerificationMethodsV2SuspendedUser(), done: false };
+                const obj6 = { value: _true(7972).fetchAgeVerificationMethodsV2SuspendedUser(), done: false };
                 return obj6;
               }
             } else {
@@ -116,7 +116,7 @@ export function useShouldShowInitialGoogleWalletBanner() {
               }
               c3 = 3;
               c4 = 1;
-              const obj8 = { value: _true(7921).checkGoogleWalletAvailable(), done: false };
+              const obj8 = { value: _true(7975).checkGoogleWalletAvailable(), done: false };
               return obj8;
             }
           } catch (tmp27) {

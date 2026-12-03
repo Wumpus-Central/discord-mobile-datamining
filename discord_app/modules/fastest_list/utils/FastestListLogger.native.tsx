@@ -1,6 +1,6 @@
-// === Module 7416: FastestListLogger ===
+// === Module 7329: FastestListLogger ===
 
-// Module 7416 (FastestListLogger)
+// Module 7329 (FastestListLogger)
 import LoggerDefault from "Logger" /* 3 */;
 import SentryUtilsDefault from "SentryUtils" /* 1243 */;
 

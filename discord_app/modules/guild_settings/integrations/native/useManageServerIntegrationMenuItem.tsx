@@ -1,11 +1,11 @@
-// === Module 14883: useManageServerIntegrationMenuItem ===
+// === Module 15410: useManageServerIntegrationMenuItem ===
 
-// Module 14883 (useManageServerIntegrationMenuItem)
-import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5258 */;
-import GuildSettingsActionCreatorsDefault from "GuildSettingsActionCreators" /* 8575 */;
-import ApplicationCommandIndexStore from "ApplicationCommandIndexStore" /* 10049 */;
-import GuildStore from "GuildStore" /* 4915 */;
-import PermissionStore from "PermissionStore" /* 4976 */;
+// Module 15410 (useManageServerIntegrationMenuItem)
+import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5579 */;
+import GuildSettingsActionCreatorsDefault from "GuildSettingsActionCreators" /* 9135 */;
+import ApplicationCommandIndexStore from "ApplicationCommandIndexStore" /* 9859 */;
+import GuildStore from "GuildStore" /* 5022 */;
+import PermissionStore from "PermissionStore" /* 5083 */;
 import Constants from "Constants" /* 1071 */;
 import size from "module_2" /* 2 */;
 

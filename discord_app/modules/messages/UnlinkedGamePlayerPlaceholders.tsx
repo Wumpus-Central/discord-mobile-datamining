@@ -1,6 +1,6 @@
-// === Module 12955: UnlinkedGamePlayerPlaceholders ===
+// === Module 8360: UnlinkedGamePlayerPlaceholders ===
 
-// Module 12955 (UnlinkedGamePlayerPlaceholders)
+// Module 8360 (UnlinkedGamePlayerPlaceholders)
 import Constants from "Constants" /* 1071 */;
 import size from "module_2" /* 2 */;
 

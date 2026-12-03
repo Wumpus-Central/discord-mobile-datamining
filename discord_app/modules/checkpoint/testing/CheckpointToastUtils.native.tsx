@@ -1,14 +1,14 @@
-// === Module 15058: CheckpointToastUtils ===
+// === Module 15577: CheckpointToastUtils ===
 
-// Module 15058 (CheckpointToastUtils)
-import ToastUtils from "ToastUtils" /* 5725 */;
-import ToastActionCreatorsDefault from "ToastActionCreators" /* 5726 */;
+// Module 15577 (CheckpointToastUtils)
+import ToastUtils from "ToastUtils" /* 5858 */;
+import ToastActionCreatorsDefault from "ToastActionCreators" /* 5859 */;
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/checkpoint/testing/CheckpointToastUtils.native.tsx");
 
-export function showCheckpointTestingToast(string, success) {
-  if ("success" === success) {
+export function showCheckpointTestingToast(string, failure) {
+  if ("success" === failure) {
     const obj3 = { text: string };
     ToastActionCreatorsDefault.open("CHECKPOINT_QA", obj3);
   } else {

@@ -1,12 +1,12 @@
-// === Module 19457: panel/LeaveActivityButton ===
+// === Module 19635: panel/LeaveActivityButton ===
 
-// Module 19457 (panel/LeaveActivityButton)
-import leaveFrame from "leaveFrame" /* 7692 */;
-import LeaveActivityButton from "LeaveActivityButton" /* 19281 */;
+// Module 19635 (panel/LeaveActivityButton)
+import leaveFrame from "leaveFrame" /* 7745 */;
+import LeaveActivityButton from "LeaveActivityButton" /* 19462 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
-const ActivityPanelModes = fn(5670).ActivityPanelModes;
+const ActivityPanelModes = fn(5349).ActivityPanelModes;
 const jsx = fn(21).jsx;
 const size = fn(2);
 const result = size.fileFinishedImporting("modules/frames/panel/native/LeaveActivityButton.tsx");

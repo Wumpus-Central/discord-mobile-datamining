@@ -1,21 +1,21 @@
-// === Module 16612: QuestHomeOrbShopCarousel ===
+// === Module 16778: QuestHomeOrbShopCarousel ===
 
-// Module 16612 (QuestHomeOrbShopCarousel)
+// Module 16778 (QuestHomeOrbShopCarousel)
 import initialize from "initialize" /* 504 */;
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1112 */;
-import Text_Text from "Text/Text" /* 5635 */;
-import AnalyticsActions from "AnalyticsActions" /* 8384 */;
-import AnalyticsTypes from "AnalyticsTypes" /* 8394 */;
-import CollectiblesAnalyticsContext from "CollectiblesAnalyticsContext" /* 11216 */;
-import SkeletonCardDefault from "SkeletonCard" /* 14228 */;
-import usePopularOrbShopProducts from "usePopularOrbShopProducts" /* 16599 */;
-import QuestHomeOrbShopRewardCardDefault from "QuestHomeOrbShopRewardCard" /* 16613 */;
+import Text_Text from "Text/Text" /* 5670 */;
+import CollectiblesAnalyticsContext from "CollectiblesAnalyticsContext" /* 8633 */;
+import SkeletonCardDefault from "SkeletonCard" /* 9462 */;
+import AnalyticsActions from "AnalyticsActions" /* 9628 */;
+import AnalyticsTypes from "AnalyticsTypes" /* 9639 */;
+import usePopularOrbShopProducts from "usePopularOrbShopProducts" /* 16765 */;
+import QuestHomeOrbShopRewardCardDefault from "QuestHomeOrbShopRewardCard" /* 16779 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
 import ThemeStore from "ThemeStore" /* 1192 */;
-import BountyStore from "BountyStore" /* 8375 */;
-import QuestStore from "QuestStore" /* 8376 */;
+import BountyStore from "BountyStore" /* 9623 */;
+import QuestStore from "QuestStore" /* 9588 */;
 
 require = fn;
 function ListEdgeSpacer(width) {
@@ -95,14 +95,14 @@ function QuestHomeOrbShopCarouselPlaceholder(cardWidth) {
   return closure_10(cardWidth(listEdgeSpacing[15]).FlashList, obj);
 }
 const View = fn(17).View;
-const BOUNTY_ORB_AMOUNT = fn(6872).BOUNTY_ORB_AMOUNT;
+const BOUNTY_ORB_AMOUNT = fn(6012).BOUNTY_ORB_AMOUNT;
 const jsxProd = fn(21);
 ({ jsx: closure_10, jsxs: closure_11 } = jsxProd);
 const PX_20 = nativeDefault.space.PX_20;
 const PX_12 = nativeDefault.space.PX_12;
 const contentContainerStyle = { backgroundColor: "transparent" };
-const data = Array.from({ length: fn(16599).MIN_PRODUCTS_FOR_ORB_SHOP_CAROUSEL }, (arg0, arg1) => arg1);
-const createStyles = fn(5044);
+const data = Array.from({ length: fn(16765).MIN_PRODUCTS_FOR_ORB_SHOP_CAROUSEL }, (arg0, arg1) => arg1);
+const createStyles = fn(5151);
 let closure_18 = createStyles.createStyles(() => {
   const obj = { standaloneRoot: { marginTop: nativeDefault.space.PX_32 }, headerMediaRoot: null };
   const obj2 = { marginTop: nativeDefault.space.PX_32 };

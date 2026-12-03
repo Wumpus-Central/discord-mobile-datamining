@@ -1,9 +1,9 @@
-// === Module 14335: StartEventUtils ===
+// === Module 14356: StartEventUtils ===
 
-// Module 14335 (StartEventUtils)
+// Module 14356 (StartEventUtils)
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
-import ChannelStore from "ChannelStore" /* 4893 */;
-import GuildStore from "GuildStore" /* 4915 */;
+import ChannelStore from "ChannelStore" /* 5000 */;
+import GuildStore from "GuildStore" /* 5022 */;
 
 const require = fn;
 function createStageChannelForEvent() {
@@ -240,8 +240,8 @@ let closure_14 = async function _setEventAsActive(arg0) {
   closure_130_1 = flag;
   return "formatToPlainString";
 };
-let closure_4 = fn(4897).createChannelRecordFromServer;
-const GuildScheduledEventsConstants = fn(4899);
+let closure_4 = fn(5004).createChannelRecordFromServer;
+const GuildScheduledEventsConstants = fn(5006);
 ({ GuildScheduledEventEntityTypes: metroImportDefault, GuildScheduledEventPrivacyLevel: closure_8 } = GuildScheduledEventsConstants);
 const ChannelTypes = fn(1071).ChannelTypes;
 const size = fn(2);

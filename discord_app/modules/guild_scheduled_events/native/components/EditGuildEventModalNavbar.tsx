@@ -1,13 +1,13 @@
-// === Module 8486: EditGuildEventModalNavbar ===
+// === Module 9048: EditGuildEventModalNavbar ===
 
-// Module 8486 (EditGuildEventModalNavbar)
+// Module 9048 (EditGuildEventModalNavbar)
 import util from "util" /* 1112 */;
 import GlobalUtils from "GlobalUtils" /* 1256 */;
-import Text_Text from "Text/Text" /* 5635 */;
-import common_SafeAreaView from "common/SafeAreaView" /* 7481 */;
-import HeaderActionButton from "HeaderActionButton" /* 7752 */;
-import _modDef7753 from "module_7753" /* 7753 */;
-import EditGuildEventUtils from "EditGuildEventUtils" /* 8481 */;
+import Text_Text from "Text/Text" /* 5670 */;
+import common_SafeAreaView from "common/SafeAreaView" /* 7524 */;
+import HeaderActionButton from "HeaderActionButton" /* 7815 */;
+import _modDef7816 from "module_7816" /* 7816 */;
+import EditGuildEventUtils from "EditGuildEventUtils" /* 9043 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
 
@@ -15,7 +15,7 @@ require = fn;
 const View = fn(17).View;
 const jsxProd = fn(21);
 ({ jsx: hasOwnProperty, jsxs: closure_6 } = jsxProd);
-const createStyles = fn(5044);
+const createStyles = fn(5151);
 let closure_7 = createStyles.createStyles({ header: { flexDirection: "row", alignItems: "center", justifyContent: "space-between", paddingHorizontal: 4, paddingVertical: 8 }, headerTitle: { lineHeight: 28 }, buttonContainer: { width: 60 }, rightButton: { marginLeft: 12 } });
 const size = fn(2);
 const result = size.fileFinishedImporting("modules/guild_scheduled_events/native/components/EditGuildEventModalNavbar.tsx");
@@ -45,7 +45,7 @@ export default function EditGuildEventModalNavbar(screen) {
   const intl2 = util.intl;
   obj5.accessibilityLabel = intl2.string(util.t.cpT0Cq);
   obj5.onPress = screen.onClose;
-  obj5.source = _modDef7753;
+  obj5.source = _modDef7816;
   obj5.style = tmp.rightButton;
   obj4.children = hasOwnProperty(HeaderActionButton.HeaderActionButton, obj5);
   items1[2] = hasOwnProperty(View, obj4);

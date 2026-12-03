@@ -1,17 +1,17 @@
-// === Module 14318: useGuildTagCreationUpsell ===
+// === Module 14339: useGuildTagCreationUpsell ===
 
-// Module 14318 (useGuildTagCreationUpsell)
+// Module 14339 (useGuildTagCreationUpsell)
 import applyDefault from "apply" /* 12 */;
 import initialize from "initialize" /* 504 */;
-import PremiumTypeUtils from "PremiumTypeUtils" /* 2110 */;
-import actions_BillingActionCreators from "actions/BillingActionCreators" /* 5807 */;
-import ServerTagUpsellOnProfileExperimentDefault from "ServerTagUpsellOnProfileExperiment" /* 14319 */;
+import PremiumTypeUtils from "PremiumTypeUtils" /* 2111 */;
+import actions_BillingActionCreators from "actions/BillingActionCreators" /* 5899 */;
+import ServerTagUpsellOnProfileExperimentDefault from "ServerTagUpsellOnProfileExperiment" /* 14340 */;
 import noop from "module_19" /* 19 */;
-import GuildStore from "GuildStore" /* 4915 */;
-import PermissionStore from "PermissionStore" /* 4976 */;
+import GuildStore from "GuildStore" /* 5022 */;
+import PermissionStore from "PermissionStore" /* 5083 */;
 import UserStore from "UserStore" /* 1388 */;
-import BillingInfoStore from "BillingInfoStore" /* 2176 */;
-import SubscriptionStore from "SubscriptionStore" /* 2180 */;
+import BillingInfoStore from "BillingInfoStore" /* 2177 */;
+import SubscriptionStore from "SubscriptionStore" /* 2181 */;
 
 require = fn;
 const size = fn(2);

@@ -1,11 +1,11 @@
-// === Module 13588: useFetchGuildBoostSlots ===
+// === Module 13341: useFetchGuildBoostSlots ===
 
-// Module 13588 (useFetchGuildBoostSlots)
+// Module 13341 (useFetchGuildBoostSlots)
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
-import GuildBoostSlotStore from "GuildBoostSlotStore" /* 10366 */;
-import AppStateStore from "AppStateStore" /* 2120 */;
+import GuildBoostSlotStore from "GuildBoostSlotStore" /* 8405 */;
+import AppStateStore from "AppStateStore" /* 2121 */;
 
 const require = fn;
 const size = fn(2);

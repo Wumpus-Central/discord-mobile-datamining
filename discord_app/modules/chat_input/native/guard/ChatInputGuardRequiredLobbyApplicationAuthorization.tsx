@@ -1,15 +1,15 @@
-// === Module 13453: ChatInputGuardRequiredLobbyApplicationAuthorization ===
+// === Module 13206: ChatInputGuardRequiredLobbyApplicationAuthorization ===
 
-// Module 13453 (ChatInputGuardRequiredLobbyApplicationAuthorization)
+// Module 13206 (ChatInputGuardRequiredLobbyApplicationAuthorization)
 import nativeDefault from "native" /* 575 */;
-import LinkingDefault from "Linking" /* 5723 */;
-import FastImageDefault from "FastImage" /* 5731 */;
-import ChatInputGuardDefault from "ChatInputGuard" /* 13440 */;
+import LinkingDefault from "Linking" /* 5856 */;
+import FastImageDefault from "FastImage" /* 5864 */;
+import ChatInputGuardDefault from "ChatInputGuard" /* 13194 */;
 import noop from "module_19" /* 19 */;
 
 const require = fn;
 const jsx = fn(21).jsx;
-const createStyles = fn(5044);
+const createStyles = fn(5151);
 let obj = { icon: null };
 let size = { height: 40, width: 40, resizeMode: "contain", borderRadius: nativeDefault.radii.md };
 obj.icon = size;

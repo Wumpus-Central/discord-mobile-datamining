@@ -1,7 +1,7 @@
-// === Module 10283: openNotificationSettings ===
+// === Module 13142: openNotificationSettings ===
 
-// Module 10283 (openNotificationSettings)
-import NativeDeviceSettingsModuleDefault from "NativeDeviceSettingsModule" /* 7308 */;
+// Module 13142 (openNotificationSettings)
+import NativeDeviceSettingsModuleDefault from "NativeDeviceSettingsModule" /* 6502 */;
 import size from "module_2" /* 2 */;
 
 let result = size.fileFinishedImporting("modules/native_permissions/mobile/openNotificationSettings.native.tsx");

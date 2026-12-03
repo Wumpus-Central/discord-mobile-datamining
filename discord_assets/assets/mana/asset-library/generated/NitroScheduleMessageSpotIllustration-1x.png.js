@@ -1,6 +1,6 @@
-// === Module 9646: ? ===
+// === Module 9947: ? ===
 
-// Module 9646
+// Module 9947
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("../discord_assets/assets/mana/asset-library/generated/NitroScheduleMessageSpotIllustration-1x.png.js");

@@ -1,13 +1,13 @@
-// === Module 18367: GamingLikeEntryRow ===
+// === Module 18534: GamingLikeEntryRow ===
 
-// Module 18367 (GamingLikeEntryRow)
+// Module 18534 (GamingLikeEntryRow)
 import nativeDefault from "native" /* 575 */;
-import asyncRequireImpl from "asyncRequireImpl" /* 2121 */;
-import utils from "utils" /* 8590 */;
-import ContentInventoryEntryType from "ContentInventoryEntryType" /* 8592 */;
-import ICYMIActionCreatorsDefault from "ICYMIActionCreators" /* 8924 */;
-import BadgesAll from "Badges" /* 14914 */;
-import TrendingType from "TrendingType" /* 14919 */;
+import asyncRequireImpl from "asyncRequireImpl" /* 2122 */;
+import ContentInventoryEntryType from "ContentInventoryEntryType" /* 8585 */;
+import utils from "utils" /* 8589 */;
+import ICYMIActionCreatorsDefault from "ICYMIActionCreators" /* 8883 */;
+import BadgesAll from "Badges" /* 15439 */;
+import TrendingType from "TrendingType" /* 15444 */;
 import noop from "module_19" /* 19 */;
 import UserStore from "UserStore" /* 1388 */;
 
@@ -15,8 +15,8 @@ require = fn;
 const View = fn(17).View;
 const jsxProd = fn(21);
 ({ jsx: metroImportDefault, Fragment: closure_8, jsxs: closure_9 } = jsxProd);
-let items = [{ Badge: BadgesAll.NewGameBadge, predicate: fn(8590).isEntryNew }, , , , ];
-let obj = { Badge: BadgesAll.NewGameBadge, predicate: fn(8590).isEntryNew };
+let items = [{ Badge: BadgesAll.NewGameBadge, predicate: fn(8589).isEntryNew }, , , , ];
+let obj = { Badge: BadgesAll.NewGameBadge, predicate: fn(8589).isEntryNew };
 items[1] = {
   Badge: BadgesAll.StreakBadge,
   predicate(entry) {
@@ -69,7 +69,7 @@ items[4] = {
     return true === utils.isEntryMarathon(entry);
   }
 };
-const createICYMIStyles = fn(18318);
+const createICYMIStyles = fn(18485);
 let closure_11 = createICYMIStyles.createICYMIStyles((gap) => {
   const obj = { card: null, cardInnerContainer: null, image: null, gameName: null, badges: null };
   const merged = Object.assign(nativeDefault.shadows.SHADOW_HIGH);
@@ -144,7 +144,7 @@ export default function GamingLikeEntryRow(content) {
   }, items2);
   const items3 = [content];
   const callback1 = noop.useCallback(() => {
-    asyncRequireImpl(18368, dependencyMap.paths).then((GameShareModal) => {
+    asyncRequireImpl(18535, dependencyMap.paths).then((GameShareModal) => {
       GameShareModal = GameShareModal.GameShareModal;
       if (null != GameShareModal) {
         author_id(openReplyActionSheet[19]).itemInteracted(content.id, "hotwheels_gaming_activity", "press_forward");

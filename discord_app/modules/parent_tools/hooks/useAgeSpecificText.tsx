@@ -1,7 +1,7 @@
-// === Module 12603: useAgeSpecificText ===
+// === Module 12343: useAgeSpecificText ===
 
-// Module 12603 (useAgeSpecificText)
-import useIsInAdultAgeGroupDefault from "useIsInAdultAgeGroup" /* 8218 */;
+// Module 12343 (useAgeSpecificText)
+import useIsInAdultAgeGroupDefault from "useIsInAdultAgeGroup" /* 8297 */;
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/parent_tools/hooks/useAgeSpecificText.tsx");

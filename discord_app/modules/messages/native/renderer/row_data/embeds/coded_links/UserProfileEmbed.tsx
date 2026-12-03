@@ -1,11 +1,11 @@
-// === Module 14531: UserProfileEmbed ===
+// === Module 14623: UserProfileEmbed ===
 
-// Module 14531 (UserProfileEmbed)
+// Module 14623 (UserProfileEmbed)
 import util from "util" /* 1112 */;
-import Constants from "Constants" /* 5777 */;
-import UserProfileEmbedCard from "UserProfileEmbedCard" /* 11983 */;
-import UserProfileEmbedRenderingMobileExperiment from "UserProfileEmbedRenderingMobileExperiment" /* 11984 */;
-import getEmbedThemeColorsDefault from "getEmbedThemeColors" /* 12394 */;
+import Constants from "Constants" /* 5781 */;
+import getEmbedThemeColorsDefault from "getEmbedThemeColors" /* 8335 */;
+import UserProfileEmbedCard from "UserProfileEmbedCard" /* 11628 */;
+import UserProfileEmbedRenderingMobileExperiment from "UserProfileEmbedRenderingMobileExperiment" /* 11629 */;
 import size from "module_2" /* 2 */;
 
 const InviteTypes = Constants.InviteTypes;

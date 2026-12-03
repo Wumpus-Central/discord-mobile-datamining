@@ -1,15 +1,16 @@
-// === Module 12343: ViewStep ===
+// === Module 12081: ViewStep ===
 
-// Module 12343 (ViewStep)
+// Module 12081 (ViewStep)
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
 
 const require = globalThis.__r;
 
 const require = fn;
-let closure_5 = fn(12342).GameOrganizationJoinScenes;
+const constants = fn(11329).GameOrganizationInviteJoinImpressionSteps;
+let closure_6 = fn(12080).GameOrganizationJoinScenes;
 const jsxProd = fn(21);
-({ jsx: closure_6, jsxs: metroImportDefault } = jsxProd);
+({ jsx: metroImportDefault, jsxs: closure_8 } = jsxProd);
 const size = fn(2);
 const result = size.fileFinishedImporting("modules/game_organization_invites/native/GameOrganizationJoinModal/steps/ViewStep.tsx");
 
@@ -19,39 +20,43 @@ export function ViewStep(code) {
   let selectedCharacterId;
   let found;
   _require = require("useNavigation").useNavigation();
-  const tmp4 = selectedCharacterId(found[5])(code);
+  const tmp4 = selectedCharacterId(found[6])(code);
+  const obj2 = { invite: tmp4, step: constants.VIEW, type: null };
   const obj = require("useNavigation");
+  obj2.type = require("discord_common/AnalyticsUtils").ImpressionTypes.MODAL;
+  selectedCharacterId(found[7])(obj2);
+  const tmp5 = selectedCharacterId(found[7]);
   const data = require("useGameOrganizationCharacterEligibilityFetch").useGameOrganizationCharacterEligibilityFetch(code).data;
-  const tmp5 = _slicedToArray(noop.useState(null), 2);
-  selectedCharacterId = tmp5[0];
+  const tmp7 = _slicedToArray(noop.useState(null), 2);
+  selectedCharacterId = tmp7[0];
   found = undefined;
   if (data != null) {
     found = data.find((id) => id.id === first);
   }
-  let tmp8 = null;
+  let tmp10 = null;
   if (null != tmp4) {
-    const obj3 = { children: null };
     const obj4 = { children: null };
-    const obj5 = { spacing: tmp3(tmp2[10]).space.PX_48, children: null };
-    const obj6 = { invite: tmp4 };
-    items = [closure_6(tmp3(tmp2[11]), obj6), ];
-    const obj7 = { characters: data, selectedCharacterId, onSelect: tmp5[1], displayNoun: tmp4.displayNoun };
-    items[1] = closure_6(tmp3(tmp2[12]), obj7);
-    obj5.children = items;
-    obj4.children = closure_7(tmp(tmp2[9]).Stack, obj5);
-    const items1 = [closure_6(tmp(tmp2[8]).ModalContent, obj4), ];
-    const obj8 = { children: null };
-    const obj9 = { text: null, size: "lg", disabled: null, onPress: null };
-    const intl = tmp(tmp2[15]).intl;
-    obj9.text = intl.string(tmp(tmp2[15]).t["3PatSz"]);
-    obj9.disabled = null == found;
-    obj9.onPress = function onPress() {
+    const obj5 = { children: null };
+    const obj6 = { spacing: tmp3(tmp2[13]).space.PX_48, children: null };
+    const obj7 = { invite: tmp4 };
+    items = [closure_7(tmp3(tmp2[14]), obj7), ];
+    const obj8 = { characters: data, selectedCharacterId, onSelect: tmp7[1], displayNoun: tmp4.displayNoun };
+    items[1] = closure_7(tmp3(tmp2[15]), obj8);
+    obj6.children = items;
+    obj5.children = closure_8(tmp(tmp2[12]).Stack, obj6);
+    const items1 = [closure_7(tmp(tmp2[11]).ModalContent, obj5), ];
+    const obj9 = { children: null };
+    const obj10 = { text: null, size: "lg", disabled: null, onPress: null };
+    const intl = tmp(tmp2[18]).intl;
+    obj10.text = intl.string(tmp(tmp2[18]).t["3PatSz"]);
+    obj10.disabled = null == found;
+    obj10.onPress = function onPress() {
       return navigation.navigate(constants.ACCEPT, { character: found });
     };
-    obj8.children = closure_6(tmp(tmp2[14]).Button, obj9);
-    items1[1] = closure_6(tmp(tmp2[13]).ModalFooter, obj8);
-    obj3.children = items1;
-    tmp8 = closure_7(tmp(tmp2[7]).ModalScreen, obj3);
+    obj9.children = closure_7(tmp(tmp2[17]).Button, obj10);
+    items1[1] = closure_7(tmp(tmp2[16]).ModalFooter, obj9);
+    obj4.children = items1;
+    tmp10 = closure_8(tmp(tmp2[10]).ModalScreen, obj4);
   }
-  return tmp8;
+  return tmp10;
 }

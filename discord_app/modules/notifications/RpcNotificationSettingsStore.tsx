@@ -1,6 +1,6 @@
-// === Module 10606: RpcNotificationSettingsStore ===
+// === Module 10676: RpcNotificationSettingsStore ===
 
-// Module 10606 (RpcNotificationSettingsStore)
+// Module 10676 (RpcNotificationSettingsStore)
 import initializeDefault from "initialize" /* 504 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;

@@ -1,12 +1,12 @@
-// === Module 13556: useGuildPowerupExpiringNotificationsConfig ===
+// === Module 13309: useGuildPowerupExpiringNotificationsConfig ===
 
-// Module 13556 (useGuildPowerupExpiringNotificationsConfig)
+// Module 13309 (useGuildPowerupExpiringNotificationsConfig)
 import util from "util" /* 1112 */;
-import _modDef2880 from "module_2880" /* 2880 */;
-import _modDef3368 from "module_3368" /* 3368 */;
-import Powerups from "Powerups" /* 8302 */;
-import useGetExpiringGuildPowerupsDefault from "useGetExpiringGuildPowerups" /* 13557 */;
-import useGameServerGetExpiringEntitlementsDefault from "useGameServerGetExpiringEntitlements" /* 13558 */;
+import _modDef2934 from "module_2934" /* 2934 */;
+import _modDef3445 from "module_3445" /* 3445 */;
+import Powerups from "Powerups" /* 8334 */;
+import useGetExpiringGuildPowerupsDefault from "useGetExpiringGuildPowerups" /* 13310 */;
+import useGameServerGetExpiringEntitlementsDefault from "useGameServerGetExpiringEntitlements" /* 13311 */;
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/premium/powerups/hooks/useGuildPowerupExpiringNotificationsConfig.tsx");
@@ -18,7 +18,7 @@ export default function useGuildPowerupExpiringNotificationsConfig(arg0) {
     let stringResult;
     if (arr2.length > 0) {
       const intl = util.intl;
-      stringResult = intl.string(_modDef3368["B3OfL/"]);
+      stringResult = intl.string(_modDef3445["B3OfL/"]);
     }
     items = [];
     const arraySpreadResult = HermesBuiltin.arraySpread(arr.map((title) => title.title), 0);
@@ -32,11 +32,11 @@ export default function useGuildPowerupExpiringNotificationsConfig(arg0) {
     const items3 = [];
     if (arr.some((skuId) => skuId.skuId === Powerups.VANITY_URL_POWERUP_SKU_ID)) {
       const intl2 = util.intl;
-      items3.push(intl2.string(_modDef2880.Sfr0Jw));
+      items3.push(intl2.string(_modDef2934.Sfr0Jw));
     }
     if (arr2.length > 0) {
       const intl3 = util.intl;
-      items3.push(intl3.string(_modDef3368.wiungr));
+      items3.push(intl3.string(_modDef3445.wiungr));
     }
     const obj2 = { shouldShow: tmp3, expiringPowerups: arr, expiringPowerupNames: items, warnings: items3 };
     return obj2;

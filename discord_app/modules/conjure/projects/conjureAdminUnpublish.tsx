@@ -1,16 +1,16 @@
-// === Module 18617: conjureAdminUnpublish ===
+// === Module 18784: conjureAdminUnpublish ===
 
-// Module 18617 (conjureAdminUnpublish)
-import conjureAppInServer from "conjureAppInServer" /* 7693 */;
+// Module 18784 (conjureAdminUnpublish)
+import conjureAppInServer from "conjureAppInServer" /* 7747 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import noop from "module_19" /* 19 */;
-import ApplicationStore from "ApplicationStore" /* 2166 */;
-import UserProfileStore from "UserProfileStore" /* 6164 */;
-import GuildChannelStore from "GuildChannelStore" /* 4974 */;
-import GuildStore from "GuildStore" /* 4915 */;
-import PermissionStore from "PermissionStore" /* 4976 */;
+import ApplicationStore from "ApplicationStore" /* 2167 */;
+import UserProfileStore from "UserProfileStore" /* 7748 */;
+import GuildChannelStore from "GuildChannelStore" /* 5081 */;
+import GuildStore from "GuildStore" /* 5022 */;
+import PermissionStore from "PermissionStore" /* 5083 */;
 import UserStore from "UserStore" /* 1388 */;
-import ConjureProjectStore from "ConjureProjectStore" /* 6935 */;
+import ConjureProjectStore from "ConjureProjectStore" /* 5335 */;
 
 const require = globalThis.__r;
 
@@ -132,7 +132,7 @@ let closure_15 = async function _loadBotServers(arg0) {
   }
   return value;
 };
-const isProjectOwner = fn(6935).isProjectOwner;
+const isProjectOwner = fn(5335).isProjectOwner;
 const size = fn(2);
 let result = size.fileFinishedImporting("modules/conjure/projects/conjureAdminUnpublish.tsx");
 

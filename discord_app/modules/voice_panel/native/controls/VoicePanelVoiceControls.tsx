@@ -1,26 +1,26 @@
-// === Module 19616: VoicePanelVoiceControls ===
+// === Module 19792: VoicePanelVoiceControls ===
 
-// Module 19616 (VoicePanelVoiceControls)
+// Module 19792 (VoicePanelVoiceControls)
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1112 */;
-import MetaQuestUtils from "MetaQuestUtils" /* 1627 */;
-import UserSettings from "UserSettings" /* 4869 */;
-import LegacyBaseButton from "LegacyBaseButton" /* 5304 */;
-import Stack_Stack from "Stack/Stack" /* 6116 */;
-import TableRowGroup from "TableRowGroup" /* 6141 */;
-import getEmbeddedActivityLaunchability from "getEmbeddedActivityLaunchability" /* 10127 */;
-import StageChannelUnifiedCallExperiment from "StageChannelUnifiedCallExperiment" /* 10273 */;
-import MobileAudioOutputExperimentDefault from "MobileAudioOutputExperiment" /* 10393 */;
-import UserSettingsVoiceProcessing from "UserSettingsVoiceProcessing" /* 10418 */;
-import VoicePanelStateContextDefault from "VoicePanelStateContext" /* 11791 */;
-import useSelectedActiveStreamDefault from "useSelectedActiveStream" /* 14356 */;
-import MobileGoLiveEntrypointExperiment from "MobileGoLiveEntrypointExperiment" /* 19493 */;
-import useShowConnectedControlsDefault from "useShowConnectedControls" /* 19611 */;
-import VoicePanelVoiceControlsButtons from "VoicePanelVoiceControlsButtons" /* 19617 */;
-import StreamVolumeMovedNoticeDefault from "StreamVolumeMovedNotice" /* 19627 */;
+import MetaQuestUtils from "MetaQuestUtils" /* 1628 */;
+import UserSettings from "UserSettings" /* 4976 */;
+import Stack_Stack from "Stack/Stack" /* 5669 */;
+import TableRowGroup from "TableRowGroup" /* 6847 */;
+import LegacyBaseButton from "LegacyBaseButton" /* 6923 */;
+import StageChannelUnifiedCallExperiment from "StageChannelUnifiedCallExperiment" /* 11391 */;
+import VoicePanelStateContextDefault from "VoicePanelStateContext" /* 11423 */;
+import getEmbeddedActivityLaunchability from "getEmbeddedActivityLaunchability" /* 12695 */;
+import MobileAudioOutputExperimentDefault from "MobileAudioOutputExperiment" /* 14144 */;
+import UserSettingsVoiceProcessing from "UserSettingsVoiceProcessing" /* 14164 */;
+import useSelectedActiveStreamDefault from "useSelectedActiveStream" /* 14377 */;
+import MobileGoLiveEntrypointExperiment from "MobileGoLiveEntrypointExperiment" /* 19669 */;
+import useShowConnectedControlsDefault from "useShowConnectedControls" /* 19787 */;
+import VoicePanelVoiceControlsButtons from "VoicePanelVoiceControlsButtons" /* 19793 */;
+import StreamVolumeMovedNoticeDefault from "StreamVolumeMovedNotice" /* 19803 */;
 import noop from "module_19" /* 19 */;
-import ChannelStore from "ChannelStore" /* 4893 */;
-import module_1655 from "module_1655" /* 1655 */;
+import ChannelStore from "ChannelStore" /* 5000 */;
+import module_1656 from "module_1656" /* 1656 */;
 
 const require = globalThis.__r;
 const MobileGoLiveEntrypointExperimentDefault = MobileGoLiveEntrypointExperiment;
@@ -29,16 +29,16 @@ require = fn;
 function NOOP() {
 
 }
-const CONTROLS_DRAWER_HEADER_EXPANDED_SIZE = fn(11790).CONTROLS_DRAWER_HEADER_EXPANDED_SIZE;
+const CONTROLS_DRAWER_HEADER_EXPANDED_SIZE = fn(11422).CONTROLS_DRAWER_HEADER_EXPANDED_SIZE;
 const jsxProd = fn(21);
 ({ jsx: hasOwnProperty, jsxs: closure_6, Fragment: metroImportDefault } = jsxProd);
-const createStyles = fn(5044);
+const createStyles = fn(5151);
 let obj = { scrollView: { flex: 1, paddingHorizontal: nativeDefault.space.PX_16 }, scrollViewScreenReader: null, blurRegion: null };
 let obj3 = { flex: 1, paddingHorizontal: nativeDefault.space.PX_16 };
 obj.scrollViewScreenReader = { flex: 1, paddingHorizontal: nativeDefault.space.PX_16, marginTop: CONTROLS_DRAWER_HEADER_EXPANDED_SIZE };
 obj.blurRegion = { height: CONTROLS_DRAWER_HEADER_EXPANDED_SIZE };
 let closure_8 = createStyles.createStyles(obj);
-let closure_9 = module_1655.createAnimatedComponent(fn(17).ScrollView);
+let closure_9 = module_1656.createAnimatedComponent(fn(17).ScrollView);
 let closure_10 = noop.memo(function ListItems(arg0) {
   ({ channel, openTab } = arg0);
   const channelId = noop.useContext(VoicePanelStateContextDefault).channelId;
@@ -164,7 +164,7 @@ export default noop.memo(function VoicePanelVoiceControls(isVisible) {
   items = [ChannelStore];
   const stateFromStores = require("initialize").useStateFromStores(items, () => ChannelStore.getChannel(channelId));
   let obj2 = require("initialize");
-  const sharedValue = require("module_1655").useSharedValue(false);
+  const sharedValue = require("module_1656").useSharedValue(false);
   const items1 = [closure_13, sharedValue];
   _require = undefined;
   [tmp7, tmp8] = items1;
@@ -180,7 +180,7 @@ export default noop.memo(function VoicePanelVoiceControls(isVisible) {
   VoicePanelVoiceControlsTsx1.__initData = tmp7;
   const items3 = [sharedValue];
   const callback = scrollerRef.useCallback(VoicePanelVoiceControlsTsx1, items3);
-  const obj3 = require("module_1655");
+  const obj3 = require("module_1656");
   const animatedScrollLock = require("useAnimatedScrollLock").useAnimatedScrollLock({ onScrollHandlerWorkletized: callback });
   gestureRef = animatedScrollLock.gestureRef;
   scrollerRef = animatedScrollLock.scrollerRef;

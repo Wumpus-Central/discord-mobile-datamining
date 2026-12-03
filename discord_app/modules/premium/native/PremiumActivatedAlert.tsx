@@ -1,38 +1,38 @@
-// === Module 9234: PremiumActivatedAlert ===
+// === Module 10071: PremiumActivatedAlert ===
 
-// Module 9234 (PremiumActivatedAlert)
+// Module 10071 (PremiumActivatedAlert)
 import util from "util" /* 1112 */;
 import native from "native" /* 1187 */;
-import PremiumUtils from "PremiumUtils" /* 2175 */;
-import shared from "shared" /* 5051 */;
-import useThemeDefault from "useTheme" /* 5253 */;
-import FastImageDefault from "FastImage" /* 5731 */;
-import common_AlertDefault from "common/Alert" /* 6119 */;
-import _modDef9148 from "module_9148" /* 9148 */;
-import _modDef9149 from "module_9149" /* 9149 */;
-import _modDef9235 from "module_9235" /* 9235 */;
-import _modDef9236 from "module_9236" /* 9236 */;
-import _modDef9237 from "module_9237" /* 9237 */;
-import _modDef9238 from "module_9238" /* 9238 */;
-import _modDef9239 from "module_9239" /* 9239 */;
-import _modDef9240 from "module_9240" /* 9240 */;
-import _modDef9241 from "module_9241" /* 9241 */;
-import _modDef9242 from "module_9242" /* 9242 */;
-import _modDef9243 from "module_9243" /* 9243 */;
-import _modDef9244 from "module_9244" /* 9244 */;
-import _modDef9245 from "module_9245" /* 9245 */;
-import _modDef9246 from "module_9246" /* 9246 */;
-import _modDef9247 from "module_9247" /* 9247 */;
-import _modDef9248 from "module_9248" /* 9248 */;
-import _modDef9249 from "module_9249" /* 9249 */;
-import _modDef9250 from "module_9250" /* 9250 */;
-import _modDef9251 from "module_9251" /* 9251 */;
-import _modDef9252 from "module_9252" /* 9252 */;
-import _modDef9253 from "module_9253" /* 9253 */;
-import _modDef9254 from "module_9254" /* 9254 */;
-import _modDef9255 from "module_9255" /* 9255 */;
-import _modDef9256 from "module_9256" /* 9256 */;
-import ShineAnimationDefault from "ShineAnimation" /* 9257 */;
+import PremiumUtils from "PremiumUtils" /* 2176 */;
+import shared from "shared" /* 5158 */;
+import common_AlertDefault from "common/Alert" /* 5702 */;
+import FastImageDefault from "FastImage" /* 5864 */;
+import useThemeDefault from "useTheme" /* 5956 */;
+import _modDef8517 from "module_8517" /* 8517 */;
+import _modDef10023 from "module_10023" /* 10023 */;
+import _modDef10072 from "module_10072" /* 10072 */;
+import _modDef10073 from "module_10073" /* 10073 */;
+import _modDef10074 from "module_10074" /* 10074 */;
+import _modDef10075 from "module_10075" /* 10075 */;
+import _modDef10076 from "module_10076" /* 10076 */;
+import _modDef10077 from "module_10077" /* 10077 */;
+import _modDef10078 from "module_10078" /* 10078 */;
+import _modDef10079 from "module_10079" /* 10079 */;
+import _modDef10080 from "module_10080" /* 10080 */;
+import _modDef10081 from "module_10081" /* 10081 */;
+import _modDef10082 from "module_10082" /* 10082 */;
+import _modDef10083 from "module_10083" /* 10083 */;
+import _modDef10084 from "module_10084" /* 10084 */;
+import _modDef10085 from "module_10085" /* 10085 */;
+import _modDef10086 from "module_10086" /* 10086 */;
+import _modDef10087 from "module_10087" /* 10087 */;
+import _modDef10088 from "module_10088" /* 10088 */;
+import _modDef10089 from "module_10089" /* 10089 */;
+import _modDef10090 from "module_10090" /* 10090 */;
+import _modDef10091 from "module_10091" /* 10091 */;
+import _modDef10092 from "module_10092" /* 10092 */;
+import _modDef10093 from "module_10093" /* 10093 */;
+import ShineAnimationDefault from "ShineAnimation" /* 10094 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
@@ -41,7 +41,7 @@ get_ActivityIndicator = fn(17);
 const SubscriptionStatusTypes = fn(1071).SubscriptionStatusTypes;
 const jsxProd = fn(21);
 ({ jsx: hasOwnProperty, jsxs: closure_6 } = jsxProd);
-let createStyles = fn(5044);
+let createStyles = fn(5151);
 let obj2 = { alert: { overflow: "hidden", paddingBottom: 24 }, header: { alignSelf: "stretch", margin: -16, padding: 16, height: 100, position: "relative" }, headerBackground: null, headerImage: null, body: null, logoPlusPremiumGuild: null, description: null };
 let obj3 = {};
 const merged = Object.assign(StyleSheet.absoluteFillObject);
@@ -51,9 +51,9 @@ obj2.headerBackground = obj3;
 obj2.headerImage = { position: "absolute", left: "50%" };
 obj2.body = { paddingHorizontal: 16, marginTop: 40, maxWidth: 300, alignSelf: "center", alignItems: "center" };
 obj2.logoPlusPremiumGuild = { marginTop: 3, width: 101, height: 19 };
-obj2.description = { fontSize: 14, lineHeight: 16, textAlign: "center", marginTop: 20, color: fn(6869).DARK_PRIMARY_300_LIGHT_PRIMARY_400 };
+obj2.description = { fontSize: 14, lineHeight: 16, textAlign: "center", marginTop: 20, color: fn(6009).DARK_PRIMARY_300_LIGHT_PRIMARY_400 };
 let closure_7 = createStyles.createStyles(obj2);
-createStyles = fn(5044);
+createStyles = fn(5151);
 let closure_8 = createStyles.createStyles((arg0) => {
   if (PremiumUtils.Branding.TIER_0 === arg0) {
     const obj2 = { headerImage: { marginLeft: -27, width: 88, top: 18 } };
@@ -72,7 +72,7 @@ let closure_8 = createStyles.createStyles((arg0) => {
     return obj;
   }
 });
-createStyles = fn(5044);
+createStyles = fn(5151);
 let closure_9 = createStyles.createStyles((arg0) => {
   if (PremiumUtils.Branding.BUNDLE === arg0) {
     const obj2 = { animation: { borderRadius: 6 } };
@@ -141,37 +141,37 @@ export default function PremiumActivatedAlert(onClose) {
   const obj7 = { style: tmp.header, children: null };
   const tmp4Result = common_AlertDefault;
   if (PremiumUtils.Branding.TIER_0 === premiumBranding) {
-    let tmp4Result15 = _modDef9235;
+    let tmp4Result15 = _modDef10072;
   } else if (PremiumUtils.Branding.TIER_1 === premiumBranding) {
-    tmp4Result15 = _modDef9236;
+    tmp4Result15 = _modDef10073;
   } else if (PremiumUtils.Branding.TIER_2 === premiumBranding) {
-    tmp4Result15 = _modDef9237;
+    tmp4Result15 = _modDef10074;
   } else if (PremiumUtils.Branding.BUNDLE === premiumBranding) {
-    tmp4Result15 = _modDef9238;
+    tmp4Result15 = _modDef10075;
   } else if (PremiumUtils.Branding.PREMIUM_GUILD === premiumBranding) {
-    tmp4Result15 = _modDef9239;
+    tmp4Result15 = _modDef10076;
   }
   items = [hasOwnProperty(FastImageDefault, { source: tmp4Result15, style: tmp.headerBackground }), , , ];
   const obj8 = { source: tmp4Result15, style: tmp.headerBackground };
   const tmp4Result14 = FastImageDefault;
   if (PremiumUtils.Branding.TIER_0 === premiumBranding) {
-    let tmp4Result17 = _modDef9243;
+    let tmp4Result17 = _modDef10081;
   } else if (PremiumUtils.Branding.TIER_1 === premiumBranding) {
-    tmp4Result17 = _modDef9244;
+    tmp4Result17 = _modDef10082;
   } else {
     if (PremiumUtils.Branding.BUNDLE !== premiumBranding) {
       if (PremiumUtils.Branding.TIER_2 !== premiumBranding) {
         if (PremiumUtils.Branding.PREMIUM_GUILD === premiumBranding) {
-          tmp4Result17 = _modDef9246;
+          tmp4Result17 = _modDef10083;
         }
       }
     }
-    tmp4Result17 = _modDef9245;
+    tmp4Result17 = _modDef8517;
   }
   items[1] = hasOwnProperty(FastImageDefault, { source: tmp4Result17, style: tmp9.logo });
   let tmp15Result = null;
   if (premiumBranding === PremiumUtils.Branding.BUNDLE) {
-    const obj10 = { source: _modDef9256, style: tmp.logoPlusPremiumGuild };
+    const obj10 = { source: _modDef10093, style: tmp.logoPlusPremiumGuild };
     tmp15Result = hasOwnProperty(FastImageDefault, obj10);
     const tmp4Result18 = FastImageDefault;
   }
@@ -179,15 +179,15 @@ export default function PremiumActivatedAlert(onClose) {
   const obj9 = { source: tmp4Result17, style: tmp9.logo };
   const tmp4Result16 = FastImageDefault;
   if (PremiumUtils.Branding.TIER_0 === premiumBranding) {
-    let tmp4Result20 = _modDef9148;
+    let tmp4Result20 = _modDef10023;
   } else if (PremiumUtils.Branding.TIER_1 === premiumBranding) {
-    tmp4Result20 = _modDef9149;
+    tmp4Result20 = _modDef10077;
   } else if (PremiumUtils.Branding.TIER_2 === premiumBranding) {
-    tmp4Result20 = _modDef9240;
+    tmp4Result20 = _modDef10078;
   } else if (PremiumUtils.Branding.BUNDLE === premiumBranding) {
-    tmp4Result20 = _modDef9241;
+    tmp4Result20 = _modDef10079;
   } else if (PremiumUtils.Branding.PREMIUM_GUILD === premiumBranding) {
-    tmp4Result20 = _modDef9242;
+    tmp4Result20 = _modDef10080;
   }
   const obj11 = { source: tmp4Result20, style: null };
   const items1 = [tmp10.headerImage, tmp.headerImage];
@@ -199,38 +199,38 @@ export default function PremiumActivatedAlert(onClose) {
   const tmp4Result19 = FastImageDefault;
   if (PremiumUtils.Branding.TIER_0 === premiumBranding) {
     if (tmp7Result.isThemeDark(tmp6)) {
-      let tmp4Result22 = _modDef9247;
+      let tmp4Result22 = _modDef10084;
     } else {
-      tmp4Result22 = _modDef9248;
+      tmp4Result22 = _modDef10085;
     }
     tmp7Result = shared;
   } else {
     if (PremiumUtils.Branding.TIER_1 === premiumBranding) {
       if (tmp7Result5.isThemeDark(tmp6)) {
-        let tmp4Result23 = _modDef9249;
+        let tmp4Result23 = _modDef10086;
       } else {
-        tmp4Result23 = _modDef9250;
+        tmp4Result23 = _modDef10087;
       }
       let tmp4Result26 = tmp4Result23;
       tmp7Result5 = shared;
     } else if (PremiumUtils.Branding.TIER_2 === premiumBranding) {
       if (tmp7Result6.isThemeDark(tmp6)) {
-        let tmp4Result24 = _modDef9251;
+        let tmp4Result24 = _modDef10088;
       } else {
-        tmp4Result24 = _modDef9252;
+        tmp4Result24 = _modDef10089;
       }
       tmp4Result26 = tmp4Result24;
       tmp7Result6 = shared;
     } else if (PremiumUtils.Branding.BUNDLE === premiumBranding) {
       if (tmp7Result7.isThemeDark(tmp6)) {
-        let tmp4Result25 = _modDef9253;
+        let tmp4Result25 = _modDef10090;
       } else {
-        tmp4Result25 = _modDef9254;
+        tmp4Result25 = _modDef10091;
       }
       tmp4Result26 = tmp4Result25;
       tmp7Result7 = shared;
     } else if (PremiumUtils.Branding.PREMIUM_GUILD === premiumBranding) {
-      tmp4Result26 = _modDef9255;
+      tmp4Result26 = _modDef10092;
     }
     const obj13 = { source: tmp4Result26, style: tmp11.animation };
     const items3 = [hasOwnProperty(tmp4Result21, obj13), ];

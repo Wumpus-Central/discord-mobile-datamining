@@ -1,12 +1,17 @@
-// === Module 9120: OrderRecord ===
+// === Module 5933: OrderRecord ===
 
-// Module 9120 (OrderRecord)
+// Module 5933 (OrderRecord)
+import OrderConstraintUtils from "OrderConstraintUtils" /* 5940 */;
 import Record from "Record" /* 1408 */;
-import CheckoutContextRecord from "CheckoutContextRecord" /* 9121 */;
-import SubscriptionFacetRecord from "SubscriptionFacetRecord" /* 9122 */;
+import CheckoutContextRecord from "CheckoutContextRecord" /* 5934 */;
+import SubscriptionFacetRecord from "SubscriptionFacetRecord" /* 5938 */;
 
-const BaseInvoiceRecord = fn(2183).BaseInvoiceRecord;
+require = fn;
+const BaseInvoiceRecord = fn(2184).BaseInvoiceRecord;
 const PaymentGateways = fn(1082).PaymentGateways;
+const items = [, ];
+({ PAYMENT_SOURCE_INVALID_BILLING_ADDRESS: arr[0], PAYMENT_SOURCE_REQUIRED: arr[1] } = fn(5939).ConstraintReasonCode);
+const set = new Set(items);
 let BillingFacetRecord;
 class BillingFacetRecord extends tmp2 {
   constructor(arg0) {
@@ -174,12 +179,18 @@ prototype["getGoogleOfferId"] = function getGoogleOfferId() {
   }
   return google_offer_id;
 };
-prototype["firstUnsatisfiedConstraintReasonCode"] = function firstUnsatisfiedConstraintReasonCode() {
-  let reason_code = null;
-  if (this.unsatisfiedConstraints.length > 0) {
-    reason_code = this.unsatisfiedConstraints[0].reason_code;
+prototype["getBlockingConstraintReasonCode"] = function getBlockingConstraintReasonCode() {
+  return OrderConstraintUtils.getBlockingConstraintReasonCode(this.status, this.unsatisfiedConstraints);
+};
+prototype["getMissingPreviewReasonCode"] = function getMissingPreviewReasonCode() {
+  for (const item10007 of tmp) {
+    let reason_code = item10007.reason_code;
+    if (set.has(reason_code)) {
+      obj.return();
+      return reason_code;
+    }
   }
-  return reason_code;
+  return null;
 };
 const size = fn(2);
 const result = size.fileFinishedImporting("modules/payments/records/OrderRecord.tsx");

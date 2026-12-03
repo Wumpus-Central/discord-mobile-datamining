@@ -1,19 +1,19 @@
-// === Module 18359: ICYMICardInCard ===
+// === Module 18526: ICYMICardInCard ===
 
-// Module 18359 (ICYMICardInCard)
+// Module 18526 (ICYMICardInCard)
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1112 */;
 import native from "native" /* 1187 */;
-import Text_Text from "Text/Text" /* 5635 */;
-import GuildIcon from "GuildIcon" /* 7053 */;
-import TextIcon2 from "TextIcon" /* 7147 */;
-import ClipView from "ClipView" /* 9421 */;
-import openDetailsActionSheet from "openDetailsActionSheet" /* 18358 */;
-import getIconForChannel from "getIconForChannel" /* 18360 */;
+import Text_Text from "Text/Text" /* 5670 */;
+import GuildIcon from "GuildIcon" /* 6609 */;
+import TextIcon2 from "TextIcon" /* 6705 */;
+import ClipView from "ClipView" /* 8726 */;
+import openDetailsActionSheet from "openDetailsActionSheet" /* 18525 */;
+import getIconForChannel from "getIconForChannel" /* 18527 */;
 import noop from "module_19" /* 19 */;
-import ChannelStore from "ChannelStore" /* 4893 */;
-import GuildMemberStore from "GuildMemberStore" /* 4956 */;
-import GuildStore from "GuildStore" /* 4915 */;
+import ChannelStore from "ChannelStore" /* 5000 */;
+import GuildMemberStore from "GuildMemberStore" /* 5063 */;
+import GuildStore from "GuildStore" /* 5022 */;
 
 const GuildIconDefault = GuildIcon;
 const ClipViewDefault = ClipView;
@@ -41,7 +41,7 @@ const View = fn(17).View;
 const DEFAULT_ROLE_COLOR_HEX = fn(1071).DEFAULT_ROLE_COLOR_HEX;
 const jsxProd = fn(21);
 ({ jsx: closure_9, jsxs: closure_10, Fragment: closure_11 } = jsxProd);
-const createICYMIStyles = fn(18318);
+const createICYMIStyles = fn(18485);
 let closure_12 = createICYMIStyles.createICYMIStyles((marginHorizontal) => {
   const obj = { container: { marginTop: marginHorizontal.margin }, content: { flex: 1, overflow: "hidden" }, channelNameAndAccessory: { flexDirection: "row", justifyContent: "space-between", alignItems: "center", paddingBottom: nativeDefault.space.PX_4, marginHorizontal: marginHorizontal.margin }, channelNameAndAccessoryLarge: null, header: null, headerInfo: null, title: null, titleLeft: null, subTitleContainer: null, subtitle: null, genContentSubtitle: null, genContentSubtitleChannel: null, subtitleTrailing: null, separator: null, normalContent: null, authorAvatar: null };
   const obj2 = { flexDirection: "row", justifyContent: "space-between", alignItems: "center", paddingBottom: nativeDefault.space.PX_4, marginHorizontal: marginHorizontal.margin };

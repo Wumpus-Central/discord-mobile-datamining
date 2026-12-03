@@ -1,6 +1,6 @@
-// === Module 10072: createNonce ===
+// === Module 10597: createNonce ===
 
-// Module 10072 (createNonce)
+// Module 10597 (createNonce)
 import SnowflakeUtils from "SnowflakeUtils" /* 11 */;
 import size from "module_2" /* 2 */;
 

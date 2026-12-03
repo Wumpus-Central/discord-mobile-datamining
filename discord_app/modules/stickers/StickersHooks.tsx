@@ -1,23 +1,23 @@
-// === Module 10832: StickersHooks ===
+// === Module 10968: StickersHooks ===
 
-// Module 10832 (StickersHooks)
+// Module 10968 (StickersHooks)
 import util from "util" /* 1112 */;
-import UserSettings from "UserSettings" /* 4869 */;
-import PermissionUtilsAll from "PermissionUtils" /* 4981 */;
-import StickersUtils from "StickersUtils" /* 6780 */;
-import StickersTypes from "StickersTypes" /* 6781 */;
-import useManageResourcePermissions from "useManageResourcePermissions" /* 8473 */;
-import FrecencyUserSettingsHooks from "FrecencyUserSettingsHooks" /* 10815 */;
-import StickersActionCreators from "StickersActionCreators" /* 10833 */;
+import UserSettings from "UserSettings" /* 4976 */;
+import PermissionUtilsAll from "PermissionUtils" /* 5088 */;
+import StickersTypes from "StickersTypes" /* 6067 */;
+import StickersUtils from "StickersUtils" /* 6460 */;
+import useManageResourcePermissions from "useManageResourcePermissions" /* 9035 */;
+import FrecencyUserSettingsHooks from "FrecencyUserSettingsHooks" /* 10951 */;
+import StickersActionCreators from "StickersActionCreators" /* 10969 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
-import GuildStore from "GuildStore" /* 4915 */;
-import SelectedGuildStore from "SelectedGuildStore" /* 5077 */;
-import SortedGuildStore from "SortedGuildStore" /* 6165 */;
+import GuildStore from "GuildStore" /* 5022 */;
+import SelectedGuildStore from "SelectedGuildStore" /* 5184 */;
+import SortedGuildStore from "SortedGuildStore" /* 6003 */;
 import UserStore from "UserStore" /* 1388 */;
-import StickersPersistedStore from "StickersPersistedStore" /* 6927 */;
-import StickersStore from "StickersStore" /* 6928 */;
+import StickersPersistedStore from "StickersPersistedStore" /* 6064 */;
+import StickersStore from "StickersStore" /* 6065 */;
 
 const require = globalThis.__r;
 
@@ -249,7 +249,7 @@ export function useStickersGrid(collapsedStickersCategories) {
         const guildId = flag.getGuildId();
         const tmpResult = collapsedStickersCategories(num[14]);
         let canCreateExpressions = null != guild;
-        const findIndexResult = visibleRowIndex.findIndex((type) => type.type === category(6781).StickerCategoryTypes.FAVORITE);
+        const findIndexResult = visibleRowIndex.findIndex((type) => type.type === category(6067).StickerCategoryTypes.FAVORITE);
         if (canCreateExpressions) {
           canCreateExpressions = guildId === guild.id;
         }
@@ -317,7 +317,7 @@ export function useStickersGrid(collapsedStickersCategories) {
           rowIndex = rowIndex + 1;
         }
         gridSectionIndex = gridSectionIndex + 1;
-        findIndexResult1 = visibleRowIndex.findIndex((type) => type.type === category(6781).StickerCategoryTypes.RECENT);
+        findIndexResult1 = visibleRowIndex.findIndex((type) => type.type === category(6067).StickerCategoryTypes.RECENT);
       }
       if (null == items) {
         const iter = stickersCategories[Symbol.iterator]();
@@ -371,7 +371,7 @@ export function useFavoriteStickerIds() {
   return stickerIds;
 }
 export function useFavoriteStickers() {
-  const favoriteStickers = stickerIds(10815).useFrecencySettings().favoriteStickers;
+  const favoriteStickers = stickerIds(10951).useFrecencySettings().favoriteStickers;
   stickerIds = undefined;
   if (favoriteStickers != null) {
     stickerIds = favoriteStickers.stickerIds;
@@ -379,7 +379,7 @@ export function useFavoriteStickers() {
   if (stickerIds == null) {
     stickerIds = closure_13;
   }
-  const obj = stickerIds(10815);
+  const obj = stickerIds(10951);
   items = [StickersStore];
   const items1 = [stickerIds];
   return stickerIds(504).useStateFromStoresArray(items, () => {
@@ -423,7 +423,7 @@ export function useLatestFrecentStickerIds() {
   return keys;
 }
 export function useLatestFrecentStickers() {
-  const frecencySettings = keys(10815).useFrecencySettings();
+  const frecencySettings = keys(10951).useFrecencySettings();
   keys = closure_13;
   let stickers;
   if (frecencySettings != null) {
@@ -442,7 +442,7 @@ export function useLatestFrecentStickers() {
     }
     keys = Object.keys(stickers1);
   }
-  const obj = keys(10815);
+  const obj = keys(10951);
   items = [StickersStore];
   const items1 = [keys];
   return keys(504).useStateFromStoresArray(items, () => {
@@ -470,8 +470,8 @@ export function useStickerForRenderableSticker(renderableSticker, arg1) {
   const tmp5 = obj4(noop.useState(false), 2);
   let isGuildStickerResult = require("StickersUtils").isGuildSticker(renderableSticker);
   if (!isGuildStickerResult) {
-    isGuildStickerResult = tmp(6780).isStandardSticker(renderableSticker);
-    const tmpResult = tmp(6780);
+    isGuildStickerResult = tmp(6460).isStandardSticker(renderableSticker);
+    const tmpResult = tmp(6460);
   }
   obj4 = { hasFetched: tmp6, isReturnable: isGuildStickerResult, renderableSticker, shouldFetch: tmp4[0], stickersStoreDefinition: stateFromStores };
   noop = obj2.useRef(obj4);

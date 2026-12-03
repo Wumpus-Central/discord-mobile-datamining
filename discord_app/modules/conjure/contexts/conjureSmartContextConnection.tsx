@@ -1,9 +1,9 @@
-// === Module 14761: conjureSmartContextConnection ===
+// === Module 14852: conjureSmartContextConnection ===
 
-// Module 14761 (conjureSmartContextConnection)
+// Module 14852 (conjureSmartContextConnection)
 import DispatcherDefault from "Dispatcher" /* 572 */;
-import conjureProjectSockets from "conjureProjectSockets" /* 7674 */;
-import ConjurePublishActionCreators from "ConjurePublishActionCreators" /* 11483 */;
+import conjureProjectSockets from "conjureProjectSockets" /* 7721 */;
+import ConjurePublishActionCreators from "ConjurePublishActionCreators" /* 10625 */;
 import size from "module_2" /* 2 */;
 
 let result = size.fileFinishedImporting("modules/conjure/contexts/conjureSmartContextConnection.tsx");

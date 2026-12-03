@@ -1,6 +1,6 @@
-// === Module 17664: RiveAppStatePlaybackExperiment ===
+// === Module 17831: RiveAppStatePlaybackExperiment ===
 
-// Module 17664 (RiveAppStatePlaybackExperiment)
+// Module 17831 (RiveAppStatePlaybackExperiment)
 import ApexExperiment from "ApexExperiment" /* 1452 */;
 import size from "module_2" /* 2 */;
 

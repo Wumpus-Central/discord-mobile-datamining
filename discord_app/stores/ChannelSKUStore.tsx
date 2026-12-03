@@ -1,6 +1,6 @@
-// === Module 15244: ChannelSKUStore ===
+// === Module 15358: ChannelSKUStore ===
 
-// Module 15244 (ChannelSKUStore)
+// Module 15358 (ChannelSKUStore)
 import initializeDefault from "initialize" /* 504 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
 

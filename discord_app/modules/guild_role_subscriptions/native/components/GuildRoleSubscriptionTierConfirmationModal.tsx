@@ -1,25 +1,25 @@
-// === Module 20318: GuildRoleSubscriptionTierConfirmationModal ===
+// === Module 20499: GuildRoleSubscriptionTierConfirmationModal ===
 
-// Module 20318 (GuildRoleSubscriptionTierConfirmationModal)
+// Module 20499 (GuildRoleSubscriptionTierConfirmationModal)
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1112 */;
-import Text_Text from "Text/Text" /* 5635 */;
-import FastImageDefault from "FastImage" /* 5731 */;
-import TableRowGroup from "TableRowGroup" /* 6141 */;
-import FormStylesDefault from "FormStyles" /* 20287 */;
-import GuildRoleSubscriptionTierEditStepDefault from "GuildRoleSubscriptionTierEditStep" /* 20289 */;
-import EditStateContextProvider from "EditStateContextProvider" /* 20297 */;
-import GuildRoleSubscriptionListingPreview from "GuildRoleSubscriptionListingPreview" /* 20319 */;
+import Text_Text from "Text/Text" /* 5670 */;
+import FastImageDefault from "FastImage" /* 5864 */;
+import TableRowGroup from "TableRowGroup" /* 6847 */;
+import FormStylesDefault from "FormStyles" /* 20468 */;
+import GuildRoleSubscriptionTierEditStepDefault from "GuildRoleSubscriptionTierEditStep" /* 20470 */;
+import EditStateContextProvider from "EditStateContextProvider" /* 20478 */;
+import GuildRoleSubscriptionListingPreview from "GuildRoleSubscriptionListingPreview" /* 20500 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
-import RoleTierEditStore from "RoleTierEditStore" /* 20286 */;
+import RoleTierEditStore from "RoleTierEditStore" /* 20467 */;
 
 require = fn;
 const View = fn(17).View;
 const jsxProd = fn(21);
 ({ jsx: closure_8, jsxs: closure_9 } = jsxProd);
-const createStyles = fn(5044);
+const createStyles = fn(5151);
 let obj2 = { coverPhoto: null };
 let size = { height: 114, width: "100%", borderRadius: nativeDefault.radii.sm, overflow: "hidden" };
 obj2.coverPhoto = size;

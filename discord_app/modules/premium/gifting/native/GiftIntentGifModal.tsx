@@ -1,14 +1,14 @@
-// === Module 12404: GiftIntentGifModal ===
+// === Module 12150: GiftIntentGifModal ===
 
-// Module 12404 (GiftIntentGifModal)
+// Module 12150 (GiftIntentGifModal)
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1112 */;
-import ModalActionCreatorsDefault from "ModalActionCreators" /* 6131 */;
-import NavigatorHeader from "NavigatorHeader" /* 7192 */;
+import ModalActionCreatorsDefault from "ModalActionCreators" /* 5717 */;
+import NavigatorHeader from "NavigatorHeader" /* 6784 */;
 import _slicedToArray from "module_32" /* 32 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import noop from "module_19" /* 19 */;
-import ChannelStore from "ChannelStore" /* 4893 */;
+import ChannelStore from "ChannelStore" /* 5000 */;
 
 const require = globalThis.__r;
 
@@ -170,10 +170,10 @@ function GiftIntentGifModalBody(channelId) {
 }
 const View = fn(17).View;
 const AnalyticEvents = fn(1071).AnalyticEvents;
-const MessageSendLocation = fn(5049).MessageSendLocation;
+const MessageSendLocation = fn(5156).MessageSendLocation;
 const jsxProd = fn(21);
 ({ jsx: closure_10, jsxs: closure_11 } = jsxProd);
-const createStyles = fn(5044);
+const createStyles = fn(5151);
 let obj2 = { container: { flex: 1, backgroundColor: nativeDefault.colors.BACKGROUND_BASE_LOW }, messageContainer: null, pickerContainer: null, footer: null };
 let obj3 = { flex: 1, backgroundColor: nativeDefault.colors.BACKGROUND_BASE_LOW };
 obj2.messageContainer = { paddingHorizontal: nativeDefault.space.PX_16, paddingBottom: nativeDefault.space.PX_8 };

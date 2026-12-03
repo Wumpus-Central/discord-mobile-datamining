@@ -1,8 +1,8 @@
-// === Module 15198: requestReviewModal ===
+// === Module 15311: requestReviewModal ===
 
-// Module 15198 (requestReviewModal)
+// Module 15311 (requestReviewModal)
 import LoggerDefault from "Logger" /* 3 */;
-import NativeAppRatingRequestModuleDefault from "NativeAppRatingRequestModule" /* 15199 */;
+import NativeAppRatingRequestModuleDefault from "NativeAppRatingRequestModule" /* 15312 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 
 let closure_4 = async function _requestReviewModal() {

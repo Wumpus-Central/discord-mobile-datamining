@@ -1,8 +1,8 @@
-// === Module 13102: AppDetailsOverflowMenu ===
+// === Module 12854: AppDetailsOverflowMenu ===
 
-// Module 13102 (AppDetailsOverflowMenu)
-import ToastUtils from "ToastUtils" /* 5725 */;
-import ClipboardUtils from "ClipboardUtils" /* 7539 */;
+// Module 12854 (AppDetailsOverflowMenu)
+import ToastUtils from "ToastUtils" /* 5858 */;
+import ClipboardUtils from "ClipboardUtils" /* 7599 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
@@ -13,10 +13,10 @@ const result = size.fileFinishedImporting("modules/app_launcher/native/screens/a
 export default function AppDetailsOverflowMenu(application) {
   application = application.application;
   const onAddAppMenuClick = application.onAddAppMenuClick;
-  dependencyMap = application(10089).getInstallAppProps(application);
-  let obj = application(10089);
-  const tmp3 = onAddAppMenuClick(13103);
-  let tmp3Result = tmp3(application(10089).getInstallableApplication(application));
+  dependencyMap = application(11989).getInstallAppProps(application);
+  let obj = application(11989);
+  const tmp3 = onAddAppMenuClick(12855);
+  let tmp3Result = tmp3(application(11989).getInstallableApplication(application));
   if (tmp3Result) {
     tmp3Result = null != onAddAppMenuClick;
   }
@@ -28,10 +28,10 @@ export default function AppDetailsOverflowMenu(application) {
     obj3.action = function action() {
       return onAddAppMenuClick({ installAppProps });
     };
-    obj3.IconComponent = tmp(13104).CirclePlusIcon;
+    obj3.IconComponent = tmp(12856).CirclePlusIcon;
     items.push(obj3);
   }
-  const DeveloperMode = tmp(4869).DeveloperMode;
+  const DeveloperMode = tmp(4976).DeveloperMode;
   if (DeveloperMode.getSetting()) {
     const obj4 = { label: null, action: null, IconComponent: null };
     const intl2 = tmp(1112).intl;
@@ -40,7 +40,7 @@ export default function AppDetailsOverflowMenu(application) {
       ClipboardUtils.copy(application.id);
       ToastUtils.presentIdCopied();
     };
-    obj4.IconComponent = tmp(11083).IdIcon;
+    obj4.IconComponent = tmp(11227).IdIcon;
     items.push(obj4);
   }
   let tmp8 = null;
@@ -57,7 +57,7 @@ export default function AppDetailsOverflowMenu(application) {
           return jsx(application(installAppProps[11]).IconButton, { ref: ref.ref, size: "sm", variant: "secondary-overlay", icon: onAddAppMenuClick(installAppProps[12]) });
         }
     };
-    tmp8 = jsx(tmp(9068).ContextMenu, {
+    tmp8 = jsx(tmp(9926).ContextMenu, {
       items,
       children(ref) {
           const merged = Object.assign(ref, Object.assign({ ref: 0 }));

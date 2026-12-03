@@ -1,16 +1,16 @@
-// === Module 9624: ScheduledMessageCardActionButtons ===
+// === Module 9924: ScheduledMessageCardActionButtons ===
 
-// Module 9624 (ScheduledMessageCardActionButtons)
+// Module 9924 (ScheduledMessageCardActionButtons)
 import jsxProd from "jsxProd" /* 21 */;
 import util from "util" /* 1112 */;
-import SendMessageIcon from "SendMessageIcon" /* 5742 */;
-import ClockIcon from "ClockIcon" /* 5753 */;
-import CircleXIcon from "CircleXIcon" /* 7285 */;
-import _modDef7747 from "module_7747" /* 7747 */;
-import IconButton from "IconButton" /* 7945 */;
-import ContextMenu from "ContextMenu" /* 9068 */;
-import ScheduledMessagesUtils from "ScheduledMessagesUtils" /* 9609 */;
-import PencilIcon from "PencilIcon" /* 9625 */;
+import SendMessageIcon from "SendMessageIcon" /* 5875 */;
+import ClockIcon from "ClockIcon" /* 5886 */;
+import CircleXIcon from "CircleXIcon" /* 6879 */;
+import _modDef7810 from "module_7810" /* 7810 */;
+import IconButton from "IconButton" /* 7999 */;
+import ScheduledMessagesUtils from "ScheduledMessagesUtils" /* 9905 */;
+import PencilIcon from "PencilIcon" /* 9925 */;
+import ContextMenu from "ContextMenu" /* 9926 */;
 import size from "module_2" /* 2 */;
 
 const jsx = jsxProd.jsx;
@@ -63,7 +63,7 @@ export default function ScheduledMessageCardActionButtons(arg0) {
       obj.accessibilityLabel = intl.string(util.t.sHmiIC);
       obj.size = "sm";
       obj.disabled = disabled;
-      obj.icon = _modDef7747;
+      obj.icon = _modDef7810;
       return jsx(IconButton.IconButton, { ref: ref.ref });
     }
   });

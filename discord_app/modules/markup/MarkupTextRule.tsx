@@ -1,12 +1,12 @@
-// === Module 7080: MarkupTextRule ===
+// === Module 6637: MarkupTextRule ===
 
-// Module 7080 (MarkupTextRule)
-import _modDef2070 from "module_2070" /* 2070 */;
+// Module 6637 (MarkupTextRule)
+import _modDef2071 from "module_2071" /* 2071 */;
 
 const tmp2 = /^[\s\S]+?(?=[^0-9A-Za-z\s\u00c0-\uffff]|\n\n| {2,}\n|\w+:\S|[0-9]+\.|$)/;
 const obj = {};
-const merged = Object.assign(_modDef2070.defaultRules.text);
-const t = fn(2070);
+const merged = Object.assign(_modDef2071.defaultRules.text);
+const t = fn(2071);
 obj.match = t.anyScopeRegex(tmp2);
 const size = fn(2);
 const result = size.fileFinishedImporting("modules/markup/MarkupTextRule.tsx");

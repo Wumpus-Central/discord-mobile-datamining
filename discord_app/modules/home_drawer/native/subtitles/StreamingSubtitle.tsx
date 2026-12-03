@@ -1,9 +1,9 @@
-// === Module 18123: StreamingSubtitle ===
+// === Module 18290: StreamingSubtitle ===
 
-// Module 18123 (StreamingSubtitle)
+// Module 18290 (StreamingSubtitle)
 import util from "util" /* 1112 */;
-import Text_Text from "Text/Text" /* 5635 */;
-import NicknameUtilsDefault from "NicknameUtils" /* 6808 */;
+import Text_Text from "Text/Text" /* 5670 */;
+import NicknameUtilsDefault from "NicknameUtils" /* 5765 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;

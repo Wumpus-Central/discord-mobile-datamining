@@ -1,16 +1,16 @@
-// === Module 8425: _guildRoomConnect ===
+// === Module 11752: _guildRoomConnect ===
 
-// Module 8425 (_guildRoomConnect)
+// Module 11752 (_guildRoomConnect)
 import SnowflakeUtilsDefault from "SnowflakeUtils" /* 11 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import HTTPUtils from "HTTPUtils" /* 1286 */;
-import GuildRoomTypes from "GuildRoomTypes" /* 8427 */;
-import GuildRoomSeats from "GuildRoomSeats" /* 8428 */;
-import GuildRoomAnalytics from "GuildRoomAnalytics" /* 8447 */;
-import GuildRoomsExperiment from "GuildRoomsExperiment" /* 8449 */;
+import GuildRoomTypes from "GuildRoomTypes" /* 11754 */;
+import GuildRoomSeats from "GuildRoomSeats" /* 11755 */;
+import GuildRoomAnalytics from "GuildRoomAnalytics" /* 11774 */;
+import GuildRoomsExperiment from "GuildRoomsExperiment" /* 11776 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
-import GuildRoomStore from "GuildRoomStore" /* 8426 */;
+import GuildRoomStore from "GuildRoomStore" /* 11753 */;
 
 require = fn;
 let closure_8 = async function _guildRoomConnect(arg0) {

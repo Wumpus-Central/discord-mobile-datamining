@@ -1,11 +1,11 @@
-// === Module 11165: SlayerStorefrontTimeUtils ===
+// === Module 10281: SlayerStorefrontTimeUtils ===
 
-// Module 11165 (SlayerStorefrontTimeUtils)
+// Module 10281 (SlayerStorefrontTimeUtils)
 import DurationsDefault from "Durations" /* 1088 */;
 import util from "util" /* 1112 */;
-import _modDef2170 from "module_2170" /* 2170 */;
-import _modDef4146 from "module_4146" /* 4146 */;
-import useIntervalDefault from "useInterval" /* 9135 */;
+import _modDef2171 from "module_2171" /* 2171 */;
+import _modDef4223 from "module_4223" /* 4223 */;
+import useIntervalDefault from "useInterval" /* 5958 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
 
@@ -14,7 +14,7 @@ function getLimitedOfferTimeLeft(arg0) {
   if (null == arg0) {
     return null;
   } else {
-    const diffResult = _modDef2170(arg0).diff(_modDef2170(), "seconds");
+    const diffResult = _modDef2171(arg0).diff(_modDef2171(), "seconds");
     let tmp4 = null;
     if (diffResult > 0) {
       const time = { days: null, hours: null, minutes: null, seconds: null };
@@ -45,13 +45,13 @@ function formatLimitedOfferTimeLeft(arg0) {
     } else if (hours > 0) {
       const intl2 = util.intl;
       const obj3 = { hours };
-      formatToPlainStringResult = intl2.formatToPlainString(_modDef4146.PPaJSw, obj3);
+      formatToPlainStringResult = intl2.formatToPlainString(_modDef4223.PPaJSw, obj3);
     } else {
       const intl = util.intl;
       const obj = { minutes: null };
       const _Math = Math;
       obj.minutes = Math.max(tmp12, 1);
-      formatToPlainStringResult = intl.formatToPlainString(_modDef4146["7Z+aIf"], obj);
+      formatToPlainStringResult = intl.formatToPlainString(_modDef4223["7Z+aIf"], obj);
     }
     return formatToPlainStringResult;
   }

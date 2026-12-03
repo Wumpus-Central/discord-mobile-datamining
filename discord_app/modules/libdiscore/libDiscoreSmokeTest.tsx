@@ -1,10 +1,10 @@
-// === Module 20482: libDiscoreSmokeTest ===
+// === Module 20662: libDiscoreSmokeTest ===
 
-// Module 20482 (libDiscoreSmokeTest)
+// Module 20662 (libDiscoreSmokeTest)
 import LoggerDefault from "Logger" /* 3 */;
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1257 */;
 import initLibdiscore from "initLibdiscore" /* 1370 */;
-import libdiscoreExperiments from "libdiscoreExperiments" /* 4919 */;
+import libdiscoreExperiments from "libdiscoreExperiments" /* 5026 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 
 require = fn;

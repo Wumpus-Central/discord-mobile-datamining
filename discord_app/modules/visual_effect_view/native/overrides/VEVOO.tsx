@@ -1,21 +1,21 @@
-// === Module 17659: VEVOO ===
+// === Module 17826: VEVOO ===
 
-// Module 17659 (VEVOO)
+// Module 17826 (VEVOO)
 import nativeDefault from "native" /* 575 */;
-import _mod1655 from "module_1655" /* 1655 */;
-import spring_spring from "spring/spring" /* 5645 */;
-import springPresets from "springPresets" /* 5646 */;
-import XSmallIcon from "XSmallIcon" /* 7248 */;
-import Form from "Form" /* 8089 */;
-import ActionButtonDefault from "ActionButton" /* 11384 */;
-import VEVOOPropBlurAmountDefault from "VEVOOPropBlurAmount" /* 17660 */;
-import VEVOOPropTintColorDefault from "VEVOOPropTintColor" /* 17662 */;
-import VEVOOPropBlurEffectNameDefault from "VEVOOPropBlurEffectName" /* 17663 */;
+import _mod1656 from "module_1656" /* 1656 */;
+import spring_spring from "spring/spring" /* 5681 */;
+import springPresets from "springPresets" /* 5687 */;
+import XSmallIcon from "XSmallIcon" /* 6840 */;
+import Form from "Form" /* 8143 */;
+import ActionButtonDefault from "ActionButton" /* 10423 */;
+import VEVOOPropBlurAmountDefault from "VEVOOPropBlurAmount" /* 17827 */;
+import VEVOOPropTintColorDefault from "VEVOOPropTintColor" /* 17829 */;
+import VEVOOPropBlurEffectNameDefault from "VEVOOPropBlurEffectName" /* 17830 */;
 import noop from "module_19" /* 19 */;
-import DevSettingsStore from "DevSettingsStore" /* 5638 */;
+import DevSettingsStore from "DevSettingsStore" /* 5673 */;
 
 const require = globalThis.__r;
-const _modDef1655 = _mod1655;
+const _modDef1656 = _mod1656;
 
 require = fn;
 function VisualEffectViewOverrideOverlay_(arg0) {
@@ -39,7 +39,7 @@ function VisualEffectViewOverrideOverlay_(arg0) {
   VEVOOTsx1.__closure = items1;
   VEVOOTsx1.__workletHash = 4442371406619;
   VEVOOTsx1.__initData = tmp5;
-  const animatedStyle = _mod1655.useAnimatedStyle(VEVOOTsx1);
+  const animatedStyle = _mod1656.useAnimatedStyle(VEVOOTsx1);
   const obj2 = { style: null, children: null };
   const items2 = [tmp.wrapper, animatedStyle];
   obj2.style = items2;
@@ -54,15 +54,15 @@ function VisualEffectViewOverrideOverlay_(arg0) {
   obj5.onPress = onClose;
   items4[1] = timestampProducer(ActionButtonDefault, obj5);
   obj2.children = items4;
-  return metroImportDefault(_modDef1655.View, obj2);
+  return metroImportDefault(_modDef1656.View, obj2);
 }
 const ScrollView = fn(17).ScrollView;
 const DEV_WIDGET_SIZE = fn(573).DEV_WIDGET_SIZE;
 const jsxProd = fn(21);
 ({ jsx: closure_6, jsxs: metroImportDefault } = jsxProd);
-let createStyles = fn(5044);
+let createStyles = fn(5151);
 const styles = createStyles.createStyles({ zeroPadding: { paddingVertical: 0, paddingHorizontal: 0 }, zeroPaddingVertical: { paddingVertical: 0 }, zeroPaddingHorizontal: { paddingHorizontal: 0 }, zeroHeight: { height: 0 }, enabledSwitchStyle: { alignSelf: "flex-start" } });
-createStyles = fn(5044);
+createStyles = fn(5151);
 let obj = { wrapper: null, scrollView: null, scrollViewContent: null, close: null };
 let size = { borderColor: nativeDefault.colors.BORDER_SUBTLE, borderWidth: 1, backgroundColor: nativeDefault.unsafe_rawColors.PRIMARY_660, borderRadius: nativeDefault.radii.lg, position: "absolute", top: 0, left: 0, width: 300, height: 400 };
 let merged = Object.assign(nativeDefault.shadows.SHADOW_MOBILE_NAVIGATOR_X);

@@ -1,7 +1,7 @@
-// === Module 13908: PremiumPerkCarousel ===
+// === Module 13781: PremiumPerkCarousel ===
 
-// Module 13908 (PremiumPerkCarousel)
-import PremiumPerkCard from "PremiumPerkCard" /* 9376 */;
+// Module 13781 (PremiumPerkCarousel)
+import PremiumPerkCard from "PremiumPerkCard" /* 10168 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
 
@@ -12,7 +12,7 @@ require = fn;
 const View = fn(17).View;
 const jsxProd = fn(21);
 ({ jsx: closure_6, jsxs: metroImportDefault } = jsxProd);
-const createStyles = fn(5044);
+const createStyles = fn(5151);
 let closure_8 = createStyles.createStyles({ title: { marginLeft: 24 }, indicators: { marginBottom: -36 }, carousel: { marginTop: 16 }, carouselCard: { marginLeft: 8 }, lastCarouselCard: { marginRight: 8 } });
 const size = fn(2);
 const result = size.fileFinishedImporting("modules/premium/native/PremiumPerkCarousel.tsx");

@@ -1,6 +1,6 @@
-// === Module 12218: usePollMessageContextItemTypes ===
+// === Module 11817: usePollMessageContextItemTypes ===
 
-// Module 12218 (usePollMessageContextItemTypes)
+// Module 11817 (usePollMessageContextItemTypes)
 import initialize from "initialize" /* 504 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
 

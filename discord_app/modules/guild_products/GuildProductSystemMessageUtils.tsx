@@ -1,6 +1,6 @@
-// === Module 10612: GuildProductSystemMessageUtils ===
+// === Module 8392: GuildProductSystemMessageUtils ===
 
-// Module 10612 (GuildProductSystemMessageUtils)
+// Module 8392 (GuildProductSystemMessageUtils)
 import Constants from "Constants" /* 1071 */;
 import util from "util" /* 1112 */;
 import size from "module_2" /* 2 */;

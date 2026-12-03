@@ -1,14 +1,14 @@
-// === Module 18039: InterestGuildProfileBanner ===
+// === Module 18207: InterestGuildProfileBanner ===
 
-// Module 18039 (InterestGuildProfileBanner)
+// Module 18207 (InterestGuildProfileBanner)
 import AvatarUtilsDefault from "AvatarUtils" /* 1414 */;
-import useWindowDimensionsDefault from "useWindowDimensions" /* 1496 */;
-import GuildRecordUtils from "GuildRecordUtils" /* 4907 */;
-import FastImageDefault from "FastImage" /* 5731 */;
-import utils_getDevicePixelRatioDefault from "utils/getDevicePixelRatio" /* 8730 */;
-import VideoBackground from "VideoBackground" /* 9513 */;
+import useWindowDimensionsDefault from "useWindowDimensions" /* 1497 */;
+import GuildRecordUtils from "GuildRecordUtils" /* 5014 */;
+import FastImageDefault from "FastImage" /* 5864 */;
+import VideoBackground from "VideoBackground" /* 8778 */;
+import utils_getDevicePixelRatioDefault from "utils/getDevicePixelRatio" /* 9272 */;
 import noop from "module_19" /* 19 */;
-import GuildStore from "GuildStore" /* 4915 */;
+import GuildStore from "GuildStore" /* 5022 */;
 
 require = fn;
 function InterestGuildProfileSolidBanner(profile) {
@@ -26,7 +26,7 @@ function InterestGuildProfileSolidBanner(profile) {
 const View = fn(17).View;
 const GuildFeatures = fn(1071).GuildFeatures;
 const jsx = fn(21).jsx;
-const createStyles = fn(5044);
+const createStyles = fn(5151);
 let closure_7 = createStyles.createStyles({ banner: { height: 140, width: "100%" }, image: { resizeMode: "cover" } });
 const size = fn(2);
 const result = size.fileFinishedImporting("modules/waterwheels/interest/native/InterestGuildProfileBanner.tsx");

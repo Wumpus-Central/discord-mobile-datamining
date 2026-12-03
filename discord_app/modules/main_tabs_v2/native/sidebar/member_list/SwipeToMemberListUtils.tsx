@@ -1,9 +1,9 @@
-// === Module 11970: SwipeToMemberListUtils ===
+// === Module 11615: SwipeToMemberListUtils ===
 
-// Module 11970 (SwipeToMemberListUtils)
+// Module 11615 (SwipeToMemberListUtils)
 import preloaded_user_settings from "preloaded_user_settings" /* 1196 */;
-import hasSecondaryViewChatDefault from "hasSecondaryViewChat" /* 6968 */;
-import ChatGestureSettings from "ChatGestureSettings" /* 11971 */;
+import hasSecondaryViewChatDefault from "hasSecondaryViewChat" /* 10682 */;
+import ChatGestureSettings from "ChatGestureSettings" /* 11616 */;
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/main_tabs_v2/native/sidebar/member_list/SwipeToMemberListUtils.tsx");

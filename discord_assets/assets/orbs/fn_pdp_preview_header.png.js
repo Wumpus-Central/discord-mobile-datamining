@@ -1,6 +1,6 @@
-// === Module 11294: ? ===
+// === Module 14525: ? ===
 
-// Module 11294
+// Module 14525
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("../discord_assets/assets/orbs/fn_pdp_preview_header.png.js");

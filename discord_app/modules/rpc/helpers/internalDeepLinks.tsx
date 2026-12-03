@@ -1,8 +1,8 @@
-// === Module 15909: internalDeepLinks ===
+// === Module 16057: internalDeepLinks ===
 
-// Module 15909 (internalDeepLinks)
+// Module 16057 (internalDeepLinks)
 import URLUtilsDefault from "URLUtils" /* 1381 */;
-import openURL from "openURL" /* 5719 */;
+import openURL from "openURL" /* 5852 */;
 import _slicedToArray from "module_32" /* 32 */;
 
 require = fn;

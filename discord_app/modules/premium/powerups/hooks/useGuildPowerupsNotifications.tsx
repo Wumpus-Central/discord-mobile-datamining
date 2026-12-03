@@ -1,24 +1,24 @@
-// === Module 13487: useGuildPowerupsNotifications ===
+// === Module 13241: useGuildPowerupsNotifications ===
 
-// Module 13487 (useGuildPowerupsNotifications)
-import dismissible_content from "dismissible_content" /* 4877 */;
-import GuildBoostingUtils from "GuildBoostingUtils" /* 10365 */;
-import useGuildPowerupsBoostCountDefault from "useGuildPowerupsBoostCount" /* 10371 */;
-import GuildPowerupsActionCreators from "GuildPowerupsActionCreators" /* 13484 */;
-import getExpiringGuildEntitlements from "getExpiringGuildEntitlements" /* 13489 */;
-import GuildDismissibleContentUtils from "GuildDismissibleContentUtils" /* 13490 */;
-import GuildPowerupsNotification from "GuildPowerupsNotification" /* 13491 */;
-import useGuildPowerupRollbackNotificationConfigDefault from "useGuildPowerupRollbackNotificationConfig" /* 13495 */;
-import useGuildPowerupNewPerkMarketingVersionDefault from "useGuildPowerupNewPerkMarketingVersion" /* 13501 */;
-import useBoostToUnlockFeaturedPowerupDefault from "useBoostToUnlockFeaturedPowerup" /* 13502 */;
-import useCanPurchaseBoostsDefault from "useCanPurchaseBoosts" /* 13503 */;
-import useFeaturedExpiringPowerupDefault from "useFeaturedExpiringPowerup" /* 13504 */;
+// Module 13241 (useGuildPowerupsNotifications)
+import dismissible_content from "dismissible_content" /* 4984 */;
+import GuildBoostingUtils from "GuildBoostingUtils" /* 8404 */;
+import useGuildPowerupsBoostCountDefault from "useGuildPowerupsBoostCount" /* 8410 */;
+import GuildPowerupsActionCreators from "GuildPowerupsActionCreators" /* 13238 */;
+import getExpiringGuildEntitlements from "getExpiringGuildEntitlements" /* 13243 */;
+import GuildDismissibleContentUtils from "GuildDismissibleContentUtils" /* 13244 */;
+import GuildPowerupsNotification from "GuildPowerupsNotification" /* 13245 */;
+import useGuildPowerupRollbackNotificationConfigDefault from "useGuildPowerupRollbackNotificationConfig" /* 13248 */;
+import useGuildPowerupNewPerkMarketingVersionDefault from "useGuildPowerupNewPerkMarketingVersion" /* 13254 */;
+import useBoostToUnlockFeaturedPowerupDefault from "useBoostToUnlockFeaturedPowerup" /* 13255 */;
+import useCanPurchaseBoostsDefault from "useCanPurchaseBoosts" /* 13256 */;
+import useFeaturedExpiringPowerupDefault from "useFeaturedExpiringPowerup" /* 13257 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
-import GameServerStore from "GameServerStore" /* 10372 */;
-import GuildStore from "GuildStore" /* 4915 */;
-import GuildPowerupsNotificationStore from "GuildPowerupsNotificationStore" /* 13488 */;
-import GuildPowerupsStore from "GuildPowerupsStore" /* 8298 */;
+import GameServerStore from "GameServerStore" /* 8411 */;
+import GuildStore from "GuildStore" /* 5022 */;
+import GuildPowerupsNotificationStore from "GuildPowerupsNotificationStore" /* 13242 */;
+import GuildPowerupsStore from "GuildPowerupsStore" /* 8414 */;
 
 const require = globalThis.__r;
 
@@ -79,9 +79,9 @@ function maybeGetPerkPurchaseablePopoutDCF(guildId, unlockedPowerups, available)
   }).filter(require("GlobalUtils").isNotNullish);
   if (0 !== found.length) {
     if (1 === found.length) {
-      if (!tmp4Result.isContentDismissed(tmp4(4877).DismissibleGuildContent.GUILD_POWERUP_SINGLE_SKU_PURCHASE_COACHMARK, guildId)) {
+      if (!tmp4Result.isContentDismissed(tmp4(4984).DismissibleGuildContent.GUILD_POWERUP_SINGLE_SKU_PURCHASE_COACHMARK, guildId)) {
         let obj = {
-          type: tmp4(13491).GuildPowerupNotificationPopoutType.PERKS_PURCHASABLE,
+          type: tmp4(13245).GuildPowerupNotificationPopoutType.PERKS_PURCHASABLE,
           powerups: found,
           markAsDismissed(AUTO_DISMISS) {
                   const result = GuildDismissibleContentUtils.markContentAsDismissed(dismissible_content.DismissibleGuildContent.GUILD_POWERUP_SINGLE_SKU_PURCHASE_COACHMARK, closure_0, true, AUTO_DISMISS);
@@ -92,9 +92,9 @@ function maybeGetPerkPurchaseablePopoutDCF(guildId, unlockedPowerups, available)
     }
     let tmp6;
     if (found.length > 1) {
-      if (!tmp4Result2.isContentDismissed(tmp4(4877).DismissibleGuildContent.GUILD_POWERUP_CHOICE_SKU_PURCHASE_COACHMARK, guildId)) {
+      if (!tmp4Result2.isContentDismissed(tmp4(4984).DismissibleGuildContent.GUILD_POWERUP_CHOICE_SKU_PURCHASE_COACHMARK, guildId)) {
         const obj2 = {
-          type: tmp4(13491).GuildPowerupNotificationPopoutType.PERKS_PURCHASABLE,
+          type: tmp4(13245).GuildPowerupNotificationPopoutType.PERKS_PURCHASABLE,
           powerups: found,
           markAsDismissed(AUTO_DISMISS) {
                   const result = GuildDismissibleContentUtils.markContentAsDismissed(dismissible_content.DismissibleGuildContent.GUILD_POWERUP_CHOICE_SKU_PURCHASE_COACHMARK, closure_0, true, AUTO_DISMISS);
@@ -102,7 +102,7 @@ function maybeGetPerkPurchaseablePopoutDCF(guildId, unlockedPowerups, available)
         };
         tmp6 = obj2;
       }
-      tmp4Result2 = tmp4(13490);
+      tmp4Result2 = tmp4(13244);
     }
     obj = tmp6;
   }
@@ -364,7 +364,7 @@ function useGuildPowerupsChannelListPopout(guildId, stateFromStores1) {
                           type: GuildPowerupsNotification.GuildPowerupNotificationPopoutType.LEVEL_REACHED,
                           powerup: tmp15,
                           markAsDismissed(AUTO_DISMISS) {
-                                                const result = closure_0(13490).markContentAsDismissed(dependencyMap, closure_0, true, AUTO_DISMISS);
+                                                const result = closure_0(13244).markContentAsDismissed(dependencyMap, closure_0, true, AUTO_DISMISS);
                                               }
                         };
                         tmp10 = obj;
@@ -390,7 +390,7 @@ function useGuildPowerupsChannelListPopout(guildId, stateFromStores1) {
                               const obj2 = {
                                 type: GuildPowerupsNotification.GuildPowerupNotificationPopoutType.GAME_SERVER_HOSTING_GUILD_ELIGIBLE,
                                 markAsDismissed(AUTO_DISMISS) {
-                                                            const result = closure_0(13490).markContentAsDismissed(closure_0(4877).DismissibleGuildContent.GAME_SERVER_HOSTING_GUILD_ELIGIBLE_COACHMARK, closure_0, true, AUTO_DISMISS);
+                                                            const result = closure_0(13244).markContentAsDismissed(closure_0(4984).DismissibleGuildContent.GAME_SERVER_HOSTING_GUILD_ELIGIBLE_COACHMARK, closure_0, true, AUTO_DISMISS);
                                                           }
                               };
                               tmp16 = obj2;
@@ -470,11 +470,11 @@ function useGuildPowerupsChannelListPopout(guildId, stateFromStores1) {
     }
   }, items3);
 }
-const GuildPowerupsConstants = fn(8299);
+const GuildPowerupsConstants = fn(8415);
 ({ BOOSTING_TIER_TO_LEVEL_SKU_ID: closure_9, BOOSTING_TIER_TO_LEVEL_UNLOCKED_DC: closure_10, GUILD_POWERUP_MIGRATION_USER_ID: closure_11, GUILD_POWERUP_NEW_PERK_GROUPS: closure_12, GuildPowerupNewPerkMarketingVersion: map1, NEW_PERK_MARKETING_VERSION_TO_POWERUP_SKU_ID_SET: closure_14, POWERUPS_INCLUDED_IN_LEVEL: closure_15 } = GuildPowerupsConstants);
 const Constants = fn(1071);
 ({ BoostedGuildTiers: closure_16, GuildFeatures: closure_17 } = Constants);
-const ContentDismissActionType = fn(4890).ContentDismissActionType;
+const ContentDismissActionType = fn(4997).ContentDismissActionType;
 const size = fn(2);
 let result = size.fileFinishedImporting("modules/premium/powerups/hooks/useGuildPowerupsNotifications.tsx");
 
@@ -520,16 +520,16 @@ export function maybeGetLevelUnlockedPopoutDCF(guildId, arg1) {
         }
         if (null != tmp6) {
           const obj = {
-            type: tmp(13491).GuildPowerupNotificationPopoutType.LEVEL_REACHED,
+            type: tmp(13245).GuildPowerupNotificationPopoutType.LEVEL_REACHED,
             powerup: tmp6,
             markAsDismissed(AUTO_DISMISS) {
-                      const result = closure_0(13490).markContentAsDismissed(dependencyMap, closure_0, true, AUTO_DISMISS);
+                      const result = closure_0(13244).markContentAsDismissed(dependencyMap, closure_0, true, AUTO_DISMISS);
                     }
           };
           return obj;
         }
       }
-      tmpResult = tmp(13490);
+      tmpResult = tmp(13244);
     }
   }
 }
@@ -540,16 +540,16 @@ export function maybeGetGameServerHostingGuildEligiblePopoutDCF(guildId, arg1, a
     if (!arg1) {
       if (null != arg3) {
         if (arg2 >= arg3) {
-          if (!tmpResult.isContentDismissed(tmp(4877).DismissibleGuildContent.GAME_SERVER_HOSTING_GUILD_ELIGIBLE_COACHMARK, guildId)) {
+          if (!tmpResult.isContentDismissed(tmp(4984).DismissibleGuildContent.GAME_SERVER_HOSTING_GUILD_ELIGIBLE_COACHMARK, guildId)) {
             const obj2 = {
-              type: tmp(13491).GuildPowerupNotificationPopoutType.GAME_SERVER_HOSTING_GUILD_ELIGIBLE,
+              type: tmp(13245).GuildPowerupNotificationPopoutType.GAME_SERVER_HOSTING_GUILD_ELIGIBLE,
               markAsDismissed(AUTO_DISMISS) {
-                          const result = closure_0(13490).markContentAsDismissed(closure_0(4877).DismissibleGuildContent.GAME_SERVER_HOSTING_GUILD_ELIGIBLE_COACHMARK, closure_0, true, AUTO_DISMISS);
+                          const result = closure_0(13244).markContentAsDismissed(closure_0(4984).DismissibleGuildContent.GAME_SERVER_HOSTING_GUILD_ELIGIBLE_COACHMARK, closure_0, true, AUTO_DISMISS);
                         }
             };
             return obj2;
           }
-          tmpResult = tmp(13490);
+          tmpResult = tmp(13244);
         }
       }
     }

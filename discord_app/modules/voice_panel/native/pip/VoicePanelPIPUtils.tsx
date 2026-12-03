@@ -1,24 +1,24 @@
-// === Module 19409: VoicePanelPIPUtils ===
+// === Module 19590: VoicePanelPIPUtils ===
 
-// Module 19409 (VoicePanelPIPUtils)
+// Module 19590 (VoicePanelPIPUtils)
 import nativeDefault from "native" /* 575 */;
-import isActivityParticipantCurrentUserCurrentSession from "isActivityParticipantCurrentUserCurrentSession" /* 5689 */;
-import StreamKeyUtils from "StreamKeyUtils" /* 6817 */;
-import participantHasVideo from "participantHasVideo" /* 10158 */;
-import ChannelRTCStore from "ChannelRTCStore" /* 6934 */;
-import ApplicationStreamingStore from "ApplicationStreamingStore" /* 6814 */;
+import StreamKeyUtils from "StreamKeyUtils" /* 5731 */;
+import participantHasVideo from "participantHasVideo" /* 11429 */;
+import isActivityParticipantCurrentUserCurrentSession from "isActivityParticipantCurrentUserCurrentSession" /* 15630 */;
+import ChannelRTCStore from "ChannelRTCStore" /* 5345 */;
+import ApplicationStreamingStore from "ApplicationStreamingStore" /* 5730 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
 
 require = fn;
-const VoicePanelConstants = fn(11792);
+const VoicePanelConstants = fn(11424);
 const SECONDARY_PIP_TOP_MARGIN = VoicePanelConstants.SECONDARY_PIP_TOP_MARGIN;
 const VoicePanelModes = VoicePanelConstants.VoicePanelModes;
-const VoicePanelPIPConstants = fn(19410);
+const VoicePanelPIPConstants = fn(19591);
 ({ VoicePanelPIPModes: metroImportDefault, PIPReferenceDimensions } = VoicePanelPIPConstants);
 const SquarePIPReferenceDimensions = VoicePanelPIPConstants.SquarePIPReferenceDimensions;
 const SquareActivityPIPReferenceDimensions = VoicePanelPIPConstants.SquareActivityPIPReferenceDimensions;
-const ParticipantTypes = fn(5694).ParticipantTypes;
-const MorphablePanelConstants = fn(11793);
+const ParticipantTypes = fn(5359).ParticipantTypes;
+const MorphablePanelConstants = fn(11425);
 ({ MIN_PIP_TOSS_VELOCITY, PIP_WINDOW_OFFSET } = MorphablePanelConstants);
 let set = new Set();
 let items = [{ code: "(function clamp_VoicePanelPIPUtilsTsx1(value,min,max){return Math.min(Math.max(value,min),max);})" }];

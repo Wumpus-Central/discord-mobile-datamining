@@ -1,15 +1,15 @@
-// === Module 13061: PlaceholderAppRow ===
+// === Module 12812: PlaceholderAppRow ===
 
-// Module 13061 (PlaceholderAppRow)
+// Module 12812 (PlaceholderAppRow)
 import nativeDefault from "native" /* 575 */;
-import TableRow from "TableRow" /* 6145 */;
-import usePlaceholderSize from "usePlaceholderSize" /* 13026 */;
+import TableRow from "TableRow" /* 6756 */;
+import usePlaceholderSize from "usePlaceholderSize" /* 12773 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
 const View = fn(17).View;
 const jsx = fn(21).jsx;
-const createStyles = fn(5044);
+const createStyles = fn(5151);
 let obj2 = { loadingAppIcon: null, loadingTextPlaceholder: null, loadingTextPlaceholderSmall: null };
 let size = { width: 32, height: 32, borderRadius: nativeDefault.radii.sm, backgroundColor: nativeDefault.colors.BACKGROUND_MOD_SUBTLE };
 obj2.loadingAppIcon = size;

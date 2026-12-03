@@ -1,8 +1,8 @@
-// === Module 19648: trackZoomedInHttpRequest ===
+// === Module 19824: trackZoomedInHttpRequest ===
 
-// Module 19648 (trackZoomedInHttpRequest)
+// Module 19824 (trackZoomedInHttpRequest)
 import Constants from "Constants" /* 1071 */;
-import ZoomedInTelemetryDefault from "ZoomedInTelemetry" /* 2124 */;
+import ZoomedInTelemetryDefault from "ZoomedInTelemetry" /* 2125 */;
 import size from "module_2" /* 2 */;
 
 const AnalyticEvents = Constants.AnalyticEvents;

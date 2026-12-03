@@ -1,9 +1,9 @@
-// === Module 12397: useExperimentAssignments ===
+// === Module 12138: useExperimentAssignments ===
 
-// Module 12397 (useExperimentAssignments)
-import ExperimentManager from "ExperimentManager" /* 5769 */;
+// Module 12138 (useExperimentAssignments)
+import ExperimentManager from "ExperimentManager" /* 5572 */;
 import _slicedToArray from "module_32" /* 32 */;
-import ExperimentStore from "ExperimentStore" /* 5661 */;
+import ExperimentStore from "ExperimentStore" /* 5568 */;
 import ApexExperimentStore from "ApexExperimentStore" /* 1247 */;
 
 const require = globalThis.__r;

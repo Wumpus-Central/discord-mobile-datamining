@@ -1,23 +1,23 @@
-// === Module 8791: GameProfileView ===
+// === Module 9326: GameProfileView ===
 
-// Module 8791 (GameProfileView)
+// Module 9326 (GameProfileView)
 import nativeDefault from "native" /* 575 */;
-import useAnalyticsLocations from "useAnalyticsLocations" /* 6380 */;
-import AnalyticsLocationDefault from "AnalyticsLocation" /* 6381 */;
-import useGameProfileInvite from "useGameProfileInvite" /* 8793 */;
-import GameProfileHeaderDefault from "GameProfileHeader" /* 8794 */;
-import GameProfileMediaDefault from "GameProfileMedia" /* 8803 */;
-import GameProfileStoreLinksDefault from "GameProfileStoreLinks" /* 14176 */;
-import GameProfileReviewsDefault from "GameProfileReviews" /* 14177 */;
-import GameProfileSummaryDefault from "GameProfileSummary" /* 14191 */;
-import GameProfileLinkAccountDefault from "GameProfileLinkAccount" /* 14194 */;
-import GameProfileCommunityDefault from "GameProfileCommunity" /* 14198 */;
-import GameProfileAnnouncementsDefault from "GameProfileAnnouncements" /* 14201 */;
-import GameProfileShopCarouselDefault from "GameProfileShopCarousel" /* 14227 */;
-import GameProfileSimilarGamesDefault from "GameProfileSimilarGames" /* 14230 */;
-import GameProfileDetailsDefault from "GameProfileDetails" /* 14233 */;
-import GameProfileGameClaimCtaDefault from "GameProfileGameClaimCta" /* 14253 */;
-import GameProfileReportButtonDefault from "GameProfileReportButton" /* 14254 */;
+import useAnalyticsLocations from "useAnalyticsLocations" /* 7566 */;
+import AnalyticsLocationDefault from "AnalyticsLocation" /* 7593 */;
+import useGameProfileInvite from "useGameProfileInvite" /* 9328 */;
+import GameProfileHeaderDefault from "GameProfileHeader" /* 9329 */;
+import GameProfileMediaDefault from "GameProfileMedia" /* 9337 */;
+import GameProfileStoreLinksDefault from "GameProfileStoreLinks" /* 9344 */;
+import GameProfileReviewsDefault from "GameProfileReviews" /* 9345 */;
+import GameProfileSummaryDefault from "GameProfileSummary" /* 9359 */;
+import GameProfileLinkAccountDefault from "GameProfileLinkAccount" /* 9394 */;
+import GameProfileCommunityDefault from "GameProfileCommunity" /* 9400 */;
+import GameProfileAnnouncementsDefault from "GameProfileAnnouncements" /* 9404 */;
+import GameProfileShopCarouselDefault from "GameProfileShopCarousel" /* 9418 */;
+import GameProfileSimilarGamesDefault from "GameProfileSimilarGames" /* 9472 */;
+import GameProfileDetailsDefault from "GameProfileDetails" /* 9475 */;
+import GameProfileGameClaimCtaDefault from "GameProfileGameClaimCta" /* 9497 */;
+import GameProfileReportButtonDefault from "GameProfileReportButton" /* 9503 */;
 import noop from "module_19" /* 19 */;
 
 const useAnalyticsLocationsDefault = useAnalyticsLocations;
@@ -26,11 +26,11 @@ require = fn;
 const View = fn(17).View;
 const jsxProd = fn(21);
 ({ jsx: hasOwnProperty, jsxs: closure_6 } = jsxProd);
-const createStyles = fn(5044);
+const createStyles = fn(5151);
 let obj2 = { container: { flex: 1, backgroundColor: nativeDefault.colors.BACKGROUND_BASE_LOWEST, paddingBottom: nativeDefault.space.PX_16 }, body: null, buttonsContainer: null };
 let obj3 = { flex: 1, backgroundColor: nativeDefault.colors.BACKGROUND_BASE_LOWEST, paddingBottom: nativeDefault.space.PX_16 };
-obj2.body = { flexDirection: "column", paddingVertical: nativeDefault.space.PX_16, paddingHorizontal: nativeDefault.space.PX_16, gap: nativeDefault.space.PX_32, maxWidth: fn(8792).MOBILE_GAME_PROFILE_MAX_WIDTH, alignSelf: "center", width: "100%" };
-let obj4 = { flexDirection: "column", paddingVertical: nativeDefault.space.PX_16, paddingHorizontal: nativeDefault.space.PX_16, gap: nativeDefault.space.PX_32, maxWidth: fn(8792).MOBILE_GAME_PROFILE_MAX_WIDTH, alignSelf: "center", width: "100%" };
+obj2.body = { flexDirection: "column", paddingVertical: nativeDefault.space.PX_16, paddingHorizontal: nativeDefault.space.PX_16, gap: nativeDefault.space.PX_32, maxWidth: fn(9327).MOBILE_GAME_PROFILE_MAX_WIDTH, alignSelf: "center", width: "100%" };
+let obj4 = { flexDirection: "column", paddingVertical: nativeDefault.space.PX_16, paddingHorizontal: nativeDefault.space.PX_16, gap: nativeDefault.space.PX_32, maxWidth: fn(9327).MOBILE_GAME_PROFILE_MAX_WIDTH, alignSelf: "center", width: "100%" };
 obj2.buttonsContainer = { flexDirection: "column", gap: nativeDefault.space.PX_8 };
 let closure_7 = createStyles.createStyles(obj2);
 const size = fn(2);

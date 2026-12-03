@@ -1,11 +1,11 @@
-// === Module 5607: ActionSheetHeaderBar ===
+// === Module 7557: ActionSheetHeaderBar ===
 
-// Module 5607 (ActionSheetHeaderBar)
+// Module 7557 (ActionSheetHeaderBar)
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1112 */;
-import useWindowDimensionsDefault from "useWindowDimensions" /* 1496 */;
-import useIsScreenReaderEnabled from "useIsScreenReaderEnabled" /* 5274 */;
-import useToken from "useToken" /* 5608 */;
+import useWindowDimensionsDefault from "useWindowDimensions" /* 1497 */;
+import useIsScreenReaderEnabled from "useIsScreenReaderEnabled" /* 5653 */;
+import useToken from "useToken" /* 5661 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
@@ -13,7 +13,7 @@ get_ActivityIndicator = fn(17);
 ({ Pressable: c3, StyleSheet: closure_4, TouchableWithoutFeedback: hasOwnProperty, View: closure_6 } = get_ActivityIndicator);
 const jsxProd = fn(21);
 ({ jsx: metroImportDefault, Fragment: closure_8, jsxs: closure_9 } = jsxProd);
-const createStyles = fn(5044);
+const createStyles = fn(5151);
 let closure_10 = createStyles.createStyles((arg0, height, marginBottom) => {
   if ("floating" === arg0) {
     const rect = { left: 0, right: 0, position: "absolute" };

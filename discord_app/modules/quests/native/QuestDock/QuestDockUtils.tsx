@@ -1,10 +1,10 @@
-// === Module 16694: QuestDockUtils ===
+// === Module 16860: QuestDockUtils ===
 
-// Module 16694 (QuestDockUtils)
+// Module 16860 (QuestDockUtils)
 import _mod17 from "module_17" /* 17 */;
 import DurationsDefault from "Durations" /* 1088 */;
-import spring_spring from "spring/spring" /* 5645 */;
-import QuestDockConstants from "QuestDockConstants" /* 16695 */;
+import spring_spring from "spring/spring" /* 5681 */;
+import QuestDockConstants from "QuestDockConstants" /* 16861 */;
 import size from "module_2" /* 2 */;
 
 const PixelRatio = _mod17.PixelRatio;

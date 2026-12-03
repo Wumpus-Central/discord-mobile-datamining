@@ -1,7 +1,7 @@
-// === Module 10210: getPostMessageJavaScript ===
+// === Module 14022: getPostMessageJavaScript ===
 
-// Module 10210 (getPostMessageJavaScript)
-import EmbeddedAppConstants from "EmbeddedAppConstants" /* 10209 */;
+// Module 14022 (getPostMessageJavaScript)
+import EmbeddedAppConstants from "EmbeddedAppConstants" /* 14021 */;
 import size from "module_2" /* 2 */;
 
 let closure_0 = EmbeddedAppConstants.EMBEDDED_APP_FRAME_ELEMENT_ID;

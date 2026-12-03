@@ -1,16 +1,18 @@
-// === Module 5222: getInitialNavigationState ===
+// === Module 5329: getInitialNavigationState ===
 
-// Module 5222 (getInitialNavigationState)
+// Module 5329 (getInitialNavigationState)
 import LoggerDefault from "Logger" /* 3 */;
 import router_utils from "router_utils" /* 1098 */;
-import matchPathCompat from "matchPathCompat" /* 5082 */;
-import RouteUtils from "RouteUtils" /* 5095 */;
-import useChatLayout from "useChatLayout" /* 5223 */;
-import HomeDrawerExperiment from "HomeDrawerExperiment" /* 5226 */;
+import matchPathCompat from "matchPathCompat" /* 5189 */;
+import RouteUtils from "RouteUtils" /* 5202 */;
+import useChatLayout from "useChatLayout" /* 5330 */;
+import getGuildTransitionRoute from "getGuildTransitionRoute" /* 5333 */;
+import SelectedChannelActionCreatorsDefault from "SelectedChannelActionCreators" /* 5980 */;
+import HomeDrawerExperiment from "HomeDrawerExperiment" /* 15624 */;
 import _slicedToArray from "module_32" /* 32 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
-import DefaultRouteStore from "DefaultRouteStore" /* 5081 */;
-import SelectedChannelStore from "SelectedChannelStore" /* 4947 */;
+import DefaultRouteStore from "DefaultRouteStore" /* 5188 */;
+import SelectedChannelStore from "SelectedChannelStore" /* 5054 */;
 
 require = fn;
 function getInitialGuildState(guildId, channelId, flag) {
@@ -18,10 +20,22 @@ function getInitialGuildState(guildId, channelId, flag) {
   if (flag2 === undefined) {
     flag = false;
   }
+  const chatLayout = useChatLayout.getChatLayout();
+  const isChatLockedOpen = chatLayout.isChatLockedOpen;
   if (channelId == null) {
     channelId = SelectedChannelStore.getChannelId(guildId);
   }
-  const isChatLockedOpen = useChatLayout.getChatLayout().isChatLockedOpen;
+  if (channelId == null) {
+    let tmp7;
+    if (guildId === metroImportDefault) {
+      if (chatLayout.isChatBesideChannelList) {
+        const first = _slicedToArray(getGuildTransitionRoute.getGuildTransitionRoute(tmp6), 1)[0];
+        tmp7 = first;
+        const tmp2Result = getGuildTransitionRoute;
+      }
+    }
+    channelId = tmp7;
+  }
   if (flag) {
     if (null != channelId) {
       if (!isChatLockedOpen) {
@@ -67,7 +81,7 @@ function getInitialGuildState(guildId, channelId, flag) {
   items = items4;
   const obj14 = { name: "guilds", params: { guildId, channelId, drawerOpen: flag } };
   const obj16 = { routes: items6, index: items6.length - 1 };
-  const tmp3 = isChatLockedOpen && null != channelId;
+  const tmp10 = isChatLockedOpen && null != channelId;
 }
 function computeInitialNavigationStateWithoutLogging() {
   if (null != AuthenticationStore.getToken()) {
@@ -76,7 +90,7 @@ function computeInitialNavigationStateWithoutLogging() {
     const RouteParam = RouteUtils.RouteParam;
     const obj3 = matchPathCompat;
     const RouteParam2 = RouteUtils.RouteParam;
-    obj4.path = metroImportDefault.CHANNEL(RouteParam.guildId(), RouteParam2.channelId({ optional: true }), ":messageId?");
+    obj4.path = React5.CHANNEL(RouteParam.guildId(), RouteParam2.channelId({ optional: true }), ":messageId?");
     const matchPathResult = obj3.matchPath(_location.pathname, obj4);
     const MobileHomeDrawerExperiment = HomeDrawerExperiment.MobileHomeDrawerExperiment;
     const tmp5 = MobileHomeDrawerExperiment.getConfig({ location: "app-start" }).landOnHome && null == matchPathResult;
@@ -85,7 +99,7 @@ function computeInitialNavigationStateWithoutLogging() {
       const RouteParam3 = RouteUtils.RouteParam;
       const tmpResult = matchPathCompat;
       const RouteParam4 = RouteUtils.RouteParam;
-      obj6.path = metroImportDefault.CHANNEL(RouteParam3.guildId(), RouteParam4.channelId({ optional: true }), ":messageId?");
+      obj6.path = React5.CHANNEL(RouteParam3.guildId(), RouteParam4.channelId({ optional: true }), ":messageId?");
       let matchPathResult1 = tmpResult.matchPath(DefaultRouteStore.lastNonVoiceRoute, obj6);
       let flag = false;
       const guildIdResult1 = RouteParam3.guildId();
@@ -110,17 +124,17 @@ function computeInitialNavigationStateWithoutLogging() {
       if (tmp5 === undefined) {
         flag2 = false;
       }
-      items[1] = getInitialGuildState(timestampProducer, undefined, false, flag2)[1];
+      items[1] = getInitialGuildState(metroImportDefault, undefined, false, flag2)[1];
       return items;
     } else {
       if (!flag) {
-        flag = guildId !== timestampProducer;
+        flag = guildId !== metroImportDefault;
       }
       const tmp16 = _slicedToArray(getInitialGuildState(guildId, channelId, flag, tmp5), 2);
       let str2 = "other";
       if (!tmp16[0]) {
         let str3 = "guild-channels";
-        if (guildId === timestampProducer) {
+        if (guildId === metroImportDefault) {
           str3 = "private-channels";
         }
         str2 = str3;
@@ -146,7 +160,7 @@ function computeInitialNavigationStateWithoutLogging() {
   }
 }
 const Constants = fn(1071);
-({ ME: closure_6, Routes: metroImportDefault } = Constants);
+({ ME: metroImportDefault, Routes: closure_8 } = Constants);
 const logger = new LoggerDefault("getInitialNavigationState");
 const size = fn(2);
 const result = size.fileFinishedImporting("modules/main_tabs_v2/native/getInitialNavigationState.tsx");
@@ -174,6 +188,22 @@ export function getInitialAuthState() {
   return obj;
 }
 export { getInitialGuildState };
+export function selectInitialPrivateChannel(arg0, channelId) {
+  let isChatBesideChannelList = arg0 === metroImportDefault;
+  if (isChatBesideChannelList) {
+    isChatBesideChannelList = null != channelId;
+  }
+  if (isChatBesideChannelList) {
+    isChatBesideChannelList = useChatLayout.getChatLayout().isChatBesideChannelList;
+  }
+  if (isChatBesideChannelList) {
+    isChatBesideChannelList = SelectedChannelStore.getChannelId(metroImportDefault) !== channelId;
+  }
+  if (isChatBesideChannelList) {
+    const obj3 = { guildId: metroImportDefault, channelId, opensChannel: false };
+    const channel = SelectedChannelActionCreatorsDefault.selectChannel(obj3);
+  }
+}
 export function computeInitialNavigationState() {
   const tmp = computeInitialNavigationStateWithoutLogging();
   logger.log("Initial State:", tmp);

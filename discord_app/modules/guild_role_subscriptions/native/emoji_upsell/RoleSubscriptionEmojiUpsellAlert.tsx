@@ -1,17 +1,17 @@
-// === Module 9720: RoleSubscriptionEmojiUpsellAlert ===
+// === Module 10870: RoleSubscriptionEmojiUpsellAlert ===
 
-// Module 9720 (RoleSubscriptionEmojiUpsellAlert)
+// Module 10870 (RoleSubscriptionEmojiUpsellAlert)
 import util from "util" /* 1112 */;
-import GuildActionCreatorsDefault from "GuildActionCreators" /* 6992 */;
-import _modDef9588 from "module_9588" /* 9588 */;
-import CreatorRevenueButton from "CreatorRevenueButton" /* 9721 */;
+import GuildActionCreatorsDefault from "GuildActionCreators" /* 6539 */;
+import _modDef9884 from "module_9884" /* 9884 */;
+import CreatorRevenueButton from "CreatorRevenueButton" /* 10871 */;
 import noop from "module_19" /* 19 */;
-import GuildStore from "GuildStore" /* 4915 */;
+import GuildStore from "GuildStore" /* 5022 */;
 
 const require = globalThis.__r;
 
 require = fn;
-const StaticChannelRoute = fn(4900).StaticChannelRoute;
+const StaticChannelRoute = fn(5007).StaticChannelRoute;
 const jsx = fn(21).jsx;
 let size = fn(2);
 let result = size.fileFinishedImporting("modules/guild_role_subscriptions/native/emoji_upsell/RoleSubscriptionEmojiUpsellAlert.tsx");
@@ -45,7 +45,7 @@ export default function RoleSubscriptionEmojiUpsellAlert(arg0) {
     if (stateFromStores != null) {
       name = stateFromStores.name;
     }
-    const obj = { image: _modDef9588, title: null, description: null };
+    const obj = { image: _modDef9884, title: null, description: null };
     const intl = util.intl;
     obj.title = intl.string(util.t.cBjkcx);
     const intl2 = util.intl;

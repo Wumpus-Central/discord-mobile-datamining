@@ -1,6 +1,6 @@
-// === Module 5165: ? ===
+// === Module 5272: ? ===
 
-// Module 5165
+// Module 5272
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("../discord_assets/assets/mana/rive/native/BadgesCoachmark.riv.js");

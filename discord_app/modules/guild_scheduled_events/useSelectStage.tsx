@@ -1,11 +1,11 @@
-// === Module 8603: useSelectStage ===
+// === Module 9155: useSelectStage ===
 
-// Module 8603 (useSelectStage)
+// Module 9155 (useSelectStage)
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
-import ChannelStore from "ChannelStore" /* 4893 */;
-import SelectedChannelStore from "SelectedChannelStore" /* 4947 */;
+import ChannelStore from "ChannelStore" /* 5000 */;
+import SelectedChannelStore from "SelectedChannelStore" /* 5054 */;
 
 const require = globalThis.__r;
 

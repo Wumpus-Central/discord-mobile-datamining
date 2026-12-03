@@ -1,6 +1,6 @@
-// === Module 6004: AudioSettingsDefaultVolumes ===
+// === Module 5523: AudioSettingsDefaultVolumes ===
 
-// Module 6004 (AudioSettingsDefaultVolumes)
+// Module 5523 (AudioSettingsDefaultVolumes)
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("../discord_common/js/shared/shared-constants/AudioSettingsDefaultVolumes.tsx");

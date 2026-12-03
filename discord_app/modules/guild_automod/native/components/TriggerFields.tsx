@@ -1,13 +1,13 @@
-// === Module 19966: TriggerFields ===
+// === Module 20147: TriggerFields ===
 
-// Module 19966 (TriggerFields)
+// Module 20147 (TriggerFields)
 import util from "util" /* 1112 */;
-import Text_Text from "Text/Text" /* 5635 */;
-import AutomodRuleUtils from "AutomodRuleUtils" /* 19950 */;
-import MentionSpamTriggerFieldsDefault from "MentionSpamTriggerFields" /* 19967 */;
-import DefaultKeywordListTriggerFieldsDefault from "DefaultKeywordListTriggerFields" /* 19968 */;
-import ApplicationTriggerFieldsDefault from "ApplicationTriggerFields" /* 19972 */;
-import KeywordFilterTriggerFieldsDefault from "KeywordFilterTriggerFields" /* 19976 */;
+import Text_Text from "Text/Text" /* 5670 */;
+import AutomodRuleUtils from "AutomodRuleUtils" /* 20131 */;
+import MentionSpamTriggerFieldsDefault from "MentionSpamTriggerFields" /* 20148 */;
+import DefaultKeywordListTriggerFieldsDefault from "DefaultKeywordListTriggerFields" /* 20149 */;
+import ApplicationTriggerFieldsDefault from "ApplicationTriggerFields" /* 20153 */;
+import KeywordFilterTriggerFieldsDefault from "KeywordFilterTriggerFields" /* 20157 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;

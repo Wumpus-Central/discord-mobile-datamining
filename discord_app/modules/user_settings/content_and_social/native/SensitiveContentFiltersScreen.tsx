@@ -1,10 +1,10 @@
-// === Module 16326: SensitiveContentFiltersScreen ===
+// === Module 16490: SensitiveContentFiltersScreen ===
 
-// Module 16326 (SensitiveContentFiltersScreen)
+// Module 16490 (SensitiveContentFiltersScreen)
 import util from "util" /* 1112 */;
-import SettingBuilders from "SettingBuilders" /* 11972 */;
-import SettingLayoutDefault from "SettingLayout" /* 16198 */;
-import SettingsScreenNotices from "SettingsScreenNotices" /* 16327 */;
+import SettingBuilders from "SettingBuilders" /* 11617 */;
+import SettingLayoutDefault from "SettingLayout" /* 16362 */;
+import SettingsScreenNotices from "SettingsScreenNotices" /* 16491 */;
 import noop from "module_19" /* 19 */;
 
 const SettingsScreenNoticesDefault = SettingsScreenNotices;
@@ -14,7 +14,7 @@ function SensitiveContentFiltersNotices() {
   const obj = { isListHeader: true, screen: SettingsScreenNotices.SettingsScreen.SENSITIVE_CONTENT_FILTERS };
   return jsx(SettingsScreenNoticesDefault, { isListHeader: true, screen: SettingsScreenNotices.SettingsScreen.SENSITIVE_CONTENT_FILTERS });
 }
-const MobileUserSettings = fn(9556).MobileUserSettings;
+const MobileUserSettings = fn(8375).MobileUserSettings;
 const jsx = fn(21).jsx;
 const size = fn(2);
 const result = size.fileFinishedImporting("modules/user_settings/content_and_social/native/SensitiveContentFiltersScreen.tsx");

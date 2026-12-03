@@ -1,13 +1,13 @@
-// === Module 9860: BrandSafetyContext ===
+// === Module 9727: BrandSafetyContext ===
 
-// Module 9860 (BrandSafetyContext)
+// Module 9727 (BrandSafetyContext)
 import AvatarUtilsDefault from "AvatarUtils" /* 1414 */;
-import ContentImpressionTrackerConstants from "ContentImpressionTrackerConstants" /* 9862 */;
-import SidebarVisibilityMethodStore from "SidebarVisibilityMethodStore" /* 9861 */;
-import ChannelStore from "ChannelStore" /* 4893 */;
-import GuildStore from "GuildStore" /* 4915 */;
-import RelationshipStore from "RelationshipStore" /* 4986 */;
-import SelectedGuildStore from "SelectedGuildStore" /* 5077 */;
+import ContentImpressionTrackerConstants from "ContentImpressionTrackerConstants" /* 9626 */;
+import SidebarVisibilityMethodStore from "SidebarVisibilityMethodStore" /* 9625 */;
+import ChannelStore from "ChannelStore" /* 5000 */;
+import GuildStore from "GuildStore" /* 5022 */;
+import RelationshipStore from "RelationshipStore" /* 5093 */;
+import SelectedGuildStore from "SelectedGuildStore" /* 5184 */;
 import UserStore from "UserStore" /* 1388 */;
 import size from "module_2" /* 2 */;
 

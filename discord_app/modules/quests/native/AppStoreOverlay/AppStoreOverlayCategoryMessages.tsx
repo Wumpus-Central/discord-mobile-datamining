@@ -1,6 +1,6 @@
-// === Module 9935: AppStoreOverlayCategoryMessages ===
+// === Module 9769: AppStoreOverlayCategoryMessages ===
 
-// Module 9935 (AppStoreOverlayCategoryMessages)
+// Module 9769 (AppStoreOverlayCategoryMessages)
 import util from "util" /* 1112 */;
 import size from "module_2" /* 2 */;
 

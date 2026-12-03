@@ -1,10 +1,10 @@
-// === Module 15205: GlobalDiscoveryServersSearchLayoutStore ===
+// === Module 15318: GlobalDiscoveryServersSearchLayoutStore ===
 
-// Module 15205 (GlobalDiscoveryServersSearchLayoutStore)
+// Module 15318 (GlobalDiscoveryServersSearchLayoutStore)
 import initializeDefault from "initialize" /* 504 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
-import GlobalDiscoveryServersSearchResultsStoreDefault from "GlobalDiscoveryServersSearchResultsStore" /* 15206 */;
-import GlobalDiscoveryServersSearchCountsStore from "GlobalDiscoveryServersSearchCountsStore" /* 15204 */;
+import GlobalDiscoveryServersSearchResultsStoreDefault from "GlobalDiscoveryServersSearchResultsStore" /* 15319 */;
+import GlobalDiscoveryServersSearchCountsStore from "GlobalDiscoveryServersSearchCountsStore" /* 15317 */;
 
 function reset() {
   counts = [];

@@ -1,13 +1,13 @@
-// === Module 17483: UserSettingsDesignSystemAnimatedAsset ===
+// === Module 17650: UserSettingsDesignSystemAnimatedAsset ===
 
-// Module 17483 (UserSettingsDesignSystemAnimatedAsset)
+// Module 17650 (UserSettingsDesignSystemAnimatedAsset)
 import nativeDefault from "native" /* 575 */;
-import asyncRequireImpl from "asyncRequireImpl" /* 2121 */;
-import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5258 */;
-import Text_Text from "Text/Text" /* 5635 */;
-import TableRadioGroup from "TableRadioGroup" /* 7252 */;
-import TableRadioRow from "TableRadioRow" /* 7254 */;
-import valuesAll from "values" /* 17484 */;
+import asyncRequireImpl from "asyncRequireImpl" /* 2122 */;
+import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5579 */;
+import Text_Text from "Text/Text" /* 5670 */;
+import TableRadioGroup from "TableRadioGroup" /* 6845 */;
+import TableRadioRow from "TableRadioRow" /* 6848 */;
+import valuesAll from "values" /* 17651 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
 
@@ -196,7 +196,7 @@ function AnimationPlayground(arg0) {
         _undefined2(false);
         closure_1_0(arg0);
       };
-      obj.openLazy(asyncRequireImpl(17485, dependencyMap.paths), sheetKey, obj2);
+      obj.openLazy(asyncRequireImpl(17652, dependencyMap.paths), sheetKey, obj2);
     };
     obj12.children = closure_7(require("TableRow").TableRow, obj13);
     items4[3] = closure_7(require("TableRowGroup").TableRowGroup, obj12);
@@ -295,10 +295,10 @@ let c10 = "Asset default";
 let c11 = "UserSettingsDesignSystemAnimatedAssetPicker";
 let closure_12 = { "100%": "100%", "75%": "75%", "50%": "50%" };
 let closure_13 = { "Fill the width": {}, "Width 50%": { width: "50%" }, "Width 200": { width: 200 }, "Height 120": { height: 120 }, "300 × 300": { width: 300, height: 300 }, "340 × 120": { width: 340, height: 120 } };
-let closure_14 = { "Asset's own": "color", "1/1": -22198164591761140000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000, "16/9": 0.00000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000192894200178636, "4/3": 0.00000000000000000000000000000000000000000000000000000000000004133487280263098, "9/16": 16093846170754830000000000000000000000000000000000000000000000000000000000000000000000000 };
+let closure_14 = { "Asset's own": "colors", "1/1": "application", "16/9": "Error", "4/3": "round", "9/16": "header" };
 let items = ["Asset default", "center", "top", "bottom", "left", "right", "top-left", "top-right", "bottom-left", "bottom-right"];
-let obj = { "Asset default": "color", Transparent: false, "Opaque #5865f2": false, "Translucent #5865f280": false, "Translucent red #ff000080": false, "Token: background base low": nativeDefault.colors.BACKGROUND_BASE_LOW };
-const createStyles = fn(5044);
+let obj = { "Asset default": "colors", Transparent: 1463944743, "Opaque #5865f2": 1476395432, "Translucent #5865f280": 16777560, "Translucent red #ff000080": 301613137, "Token: background base low": nativeDefault.colors.BACKGROUND_BASE_LOW };
+const createStyles = fn(5151);
 let obj3 = { container: { padding: nativeDefault.space.PX_16 }, stage: null, greyStage: null, measure: null, boxEdge: null };
 let obj4 = { padding: nativeDefault.space.PX_16 };
 obj3.stage = { padding: nativeDefault.space.PX_8, borderRadius: nativeDefault.radii.sm };

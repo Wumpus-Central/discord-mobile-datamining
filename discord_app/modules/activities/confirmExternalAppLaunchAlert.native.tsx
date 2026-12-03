@@ -1,20 +1,20 @@
-// === Module 10125: confirmExternalAppLaunchAlert ===
+// === Module 12014: confirmExternalAppLaunchAlert ===
 
-// Module 10125 (confirmExternalAppLaunchAlert)
+// Module 12014 (confirmExternalAppLaunchAlert)
 import util from "util" /* 1112 */;
-import Text_Text from "Text/Text" /* 5635 */;
-import components_Button_Button from "components/Button/Button" /* 5642 */;
-import LinkingDefault from "Linking" /* 5723 */;
-import FastImageDefault from "FastImage" /* 5731 */;
-import AlertActionCreatorsDefault from "AlertActionCreators" /* 6047 */;
-import _modDef10126 from "module_10126" /* 10126 */;
+import AlertActionCreatorsDefault from "AlertActionCreators" /* 5577 */;
+import Text_Text from "Text/Text" /* 5670 */;
+import components_Button_Button from "components/Button/Button" /* 5684 */;
+import LinkingDefault from "Linking" /* 5856 */;
+import FastImageDefault from "FastImage" /* 5864 */;
+import _modDef12015 from "module_12015" /* 12015 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
 function ConfirmActivityGateContent(activityName) {
   const tmp = closure_7();
   const obj = { style: tmp.alertContainer, children: null };
-  const obj2 = { source: _modDef10126, style: tmp.announcementBirb };
+  const obj2 = { source: _modDef12015, style: tmp.announcementBirb };
   items = [hasOwnProperty(FastImageDefault, obj2), , , ];
   const obj3 = { style: tmp.alertEyebrowText, variant: "body-sm/medium", children: null };
   const intl = util.intl;
@@ -47,10 +47,10 @@ function LinkButton() {
   return hasOwnProperty(View, obj);
 }
 const View = fn(17).View;
-const PRIVATE_APPS_HELP_ARTICLE = fn(2146).PRIVATE_APPS_HELP_ARTICLE;
+const PRIVATE_APPS_HELP_ARTICLE = fn(2147).PRIVATE_APPS_HELP_ARTICLE;
 const jsxProd = fn(21);
 ({ jsx: hasOwnProperty, jsxs: closure_6 } = jsxProd);
-const createStyles = fn(5044);
+const createStyles = fn(5151);
 let closure_7 = createStyles.createStyles({ alertContainer: { display: "flex", alignItems: "center", padding: 8 }, alertEyebrowText: { marginTop: 40, textAlign: "center" }, alertTitleText: { marginTop: 16, textAlign: "center" }, alertSubtitleText: { marginTop: 16, textAlign: "center" }, announcementBirb: { width: 90, height: 100, position: "absolute", top: -66 }, linkWrapper: { marginTop: 8 } });
 const size = fn(2);
 const result = size.fileFinishedImporting("modules/activities/confirmExternalAppLaunchAlert.native.tsx");

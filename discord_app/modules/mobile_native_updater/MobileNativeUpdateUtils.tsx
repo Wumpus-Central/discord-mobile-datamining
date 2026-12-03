@@ -1,11 +1,11 @@
-// === Module 15321: MobileNativeUpdateUtils ===
+// === Module 15023: MobileNativeUpdateUtils ===
 
-// Module 15321 (MobileNativeUpdateUtils)
+// Module 15023 (MobileNativeUpdateUtils)
 import LoggerDefault from "Logger" /* 3 */;
 import ConstantsIOS from "ConstantsIOS" /* 1091 */;
 import HTTPUtils from "HTTPUtils" /* 1286 */;
 import PlatformUtils from "PlatformUtils" /* 1380 */;
-import Linking from "Linking" /* 5723 */;
+import Linking from "Linking" /* 5856 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 
 require = fn;
@@ -95,7 +95,7 @@ function openBuildInstallerUrl(install) {
     } else {
       const openURLExternally = Linking.default.openURLExternally;
       if (obj.isIOS()) {
-        openURLExternally(str.toString(), ConstantsIOS.WebBrowserType.SAFARI);
+        openURLExternally(str.toString(), ConstantsIOS.WebBrowserType.EXTERNAL);
       } else {
         openURLExternally(str.toString());
       }
@@ -104,7 +104,7 @@ function openBuildInstallerUrl(install) {
   } catch (err) {
   }
 }
-const UPDATE_CONFIG = fn(5760).UPDATE_CONFIG;
+const UPDATE_CONFIG = fn(5893).UPDATE_CONFIG;
 const logger = new LoggerDefault("MobileNativeUpdateUtils");
 const size = fn(2);
 const result = size.fileFinishedImporting("modules/mobile_native_updater/MobileNativeUpdateUtils.tsx");

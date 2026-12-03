@@ -1,14 +1,14 @@
-// === Module 19584: VoicePanelConsoleStatus ===
+// === Module 19760: VoicePanelConsoleStatus ===
 
-// Module 19584 (VoicePanelConsoleStatus)
+// Module 19760 (VoicePanelConsoleStatus)
 import nativeDefault from "native" /* 575 */;
-import _modDef1655 from "module_1655" /* 1655 */;
-import native from "native" /* 5105 */;
-import NativeViewDefault from "NativeView" /* 7056 */;
-import VoicePanelStateContextDefault from "VoicePanelStateContext" /* 11791 */;
-import useConsoleConnectingInfoDefault from "useConsoleConnectingInfo" /* 19578 */;
-import useControlsHiddenPresentationDefault from "useControlsHiddenPresentation" /* 19583 */;
-import useControlsTranslationDefault from "useControlsTranslation" /* 19585 */;
+import _modDef1656 from "module_1656" /* 1656 */;
+import native from "native" /* 5212 */;
+import NativeViewDefault from "NativeView" /* 6612 */;
+import VoicePanelStateContextDefault from "VoicePanelStateContext" /* 11423 */;
+import useConsoleConnectingInfoDefault from "useConsoleConnectingInfo" /* 19754 */;
+import useControlsHiddenPresentationDefault from "useControlsHiddenPresentation" /* 19759 */;
+import useControlsTranslationDefault from "useControlsTranslation" /* 19761 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
@@ -192,17 +192,17 @@ class VoicePanelConsoleStatus {
     return tmp29(tmp2(tmp3[9]).View, obj1);
   }
 }
-const EDGE_GUTTER = fn(11795).EDGE_GUTTER;
-const CONTROLS_HEIGHT = fn(11790).CONTROLS_HEIGHT;
+const EDGE_GUTTER = fn(11427).EDGE_GUTTER;
+const CONTROLS_HEIGHT = fn(11422).CONTROLS_HEIGHT;
 const jsxProd = fn(21);
 ({ jsx: closure_6, jsxs: metroImportDefault } = jsxProd);
-const createStyles = fn(5044);
+const createStyles = fn(5151);
 let obj2 = { consoleParentContainer: { zIndex: 1, position: "absolute", bottom: 0, overflow: "hidden", left: -0.5, right: 0, alignItems: "center" }, consoleContainer: { borderRadius: nativeDefault.modules.mobile.VOICE_PANEL_CONTROLS_BORDER_RADIUS, overflow: "hidden" }, consoleItemContainer: { flexDirection: "row", alignItems: "center", height: 36, marginHorizontal: 18 }, consoleText: { textAlign: "left", marginStart: 4, flex: 1 }, blockingControlCover: null };
 let obj3 = { borderRadius: nativeDefault.modules.mobile.VOICE_PANEL_CONTROLS_BORDER_RADIUS, overflow: "hidden" };
 obj2.blockingControlCover = { position: "absolute", bottom: 0, borderRadius: nativeDefault.modules.mobile.VOICE_PANEL_CONTROLS_BORDER_RADIUS, flex: 1, height: CONTROLS_HEIGHT, overflow: "hidden" };
 const React5 = createStyles.createStyles(obj2);
 let obj5 = {};
-let merged = Object.assign(fn(11792).MODE_CHANGE_PHYSICS);
+let merged = Object.assign(fn(11424).MODE_CHANGE_PHYSICS);
 obj5.overshootClamping = true;
 let closure_10 = { code: "(function VoicePanelConsoleStatusTsx1(finished){let[shouldShow,scheduleOnRN,cleanUp]=this.__closure;if(finished&&!shouldShow.get()){scheduleOnRN(cleanUp);}})" };
 let closure_11 = { code: "(function VoicePanelConsoleStatusTsx2(){let[color,windowDimensions,EDGE_GUTTER,CONTROLS_HEIGHT,CONSOLE_STATUS_HEIGHT,withSpring,shouldShow,FADE_IN_MODE_PHYSICS,_worklet_9535056131648_init_data,scheduleOnRN,cleanUp]=this.__closure;return{backgroundColor:color,width:windowDimensions.get().width-EDGE_GUTTER*2,height:CONTROLS_HEIGHT+CONSOLE_STATUS_HEIGHT,borderRadius:32,transform:[{translateY:withSpring(shouldShow.get()?0:100,FADE_IN_MODE_PHYSICS,'respect-motion-settings',function VoicePanelConsoleStatusTsx1Factory([_worklet_9535056131648_init_data,shouldShow,scheduleOnRN,cleanUp]){const VoicePanelConsoleStatusTsx1=function(finished){if(finished&&!shouldShow.get()){scheduleOnRN(cleanUp);}};VoicePanelConsoleStatusTsx1.__closure=[shouldShow,scheduleOnRN,cleanUp];VoicePanelConsoleStatusTsx1.__workletHash=9535056131648;VoicePanelConsoleStatusTsx1.__initData=_worklet_9535056131648_init_data;return VoicePanelConsoleStatusTsx1;}([_worklet_9535056131648_init_data,shouldShow,scheduleOnRN,cleanUp]))}]};})" };

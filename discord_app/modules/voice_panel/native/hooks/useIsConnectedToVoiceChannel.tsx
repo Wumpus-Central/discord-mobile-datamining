@@ -1,9 +1,9 @@
-// === Module 18263: useIsConnectedToVoiceChannel ===
+// === Module 18430: useIsConnectedToVoiceChannel ===
 
-// Module 18263 (useIsConnectedToVoiceChannel)
+// Module 18430 (useIsConnectedToVoiceChannel)
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
-import RTCConnectionStore from "RTCConnectionStore" /* 5852 */;
-import VoiceStateStore from "VoiceStateStore" /* 5692 */;
+import RTCConnectionStore from "RTCConnectionStore" /* 5361 */;
+import VoiceStateStore from "VoiceStateStore" /* 5357 */;
 
 const require = globalThis.__r;
 

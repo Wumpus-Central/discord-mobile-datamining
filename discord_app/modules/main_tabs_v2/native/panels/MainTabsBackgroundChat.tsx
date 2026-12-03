@@ -1,10 +1,10 @@
-// === Module 17740: MainTabsBackgroundChat ===
+// === Module 17908: MainTabsBackgroundChat ===
 
-// Module 17740 (MainTabsBackgroundChat)
-import Link from "Link" /* 1503 */;
-import useChatLayoutDefault from "useChatLayout" /* 5223 */;
-import Portal from "Portal" /* 5236 */;
-import useChannelScreensFromNavigation from "useChannelScreensFromNavigation" /* 17738 */;
+// Module 17908 (MainTabsBackgroundChat)
+import Link from "Link" /* 1504 */;
+import useChatLayoutDefault from "useChatLayout" /* 5330 */;
+import Portal from "Portal" /* 5742 */;
+import useChannelScreensFromNavigation from "useChannelScreensFromNavigation" /* 17906 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;

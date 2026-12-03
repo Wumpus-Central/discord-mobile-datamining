@@ -1,6 +1,6 @@
-// === Module 11388: getBotTagFromUser ===
+// === Module 10429: getBotTagFromUser ===
 
-// Module 11388 (getBotTagFromUser)
+// Module 10429 (getBotTagFromUser)
 import ApplicationConstants from "ApplicationConstants" /* 1365 */;
 import size from "module_2" /* 2 */;
 

@@ -1,15 +1,15 @@
-// === Module 13145: AppLauncherAutocompleteOption ===
+// === Module 12898: AppLauncherAutocompleteOption ===
 
-// Module 13145 (AppLauncherAutocompleteOption)
+// Module 12898 (AppLauncherAutocompleteOption)
 import nativeDefault from "native" /* 575 */;
-import KeyboardManagerUtils from "KeyboardManagerUtils" /* 2020 */;
-import asyncRequireImpl from "asyncRequireImpl" /* 2121 */;
-import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5258 */;
-import useToken from "useToken" /* 5608 */;
-import Text_Text from "Text/Text" /* 5635 */;
-import Pressables from "Pressables" /* 6153 */;
-import InputFieldContainer from "InputFieldContainer" /* 7295 */;
-import useAnimationDelayedAutoFocus from "useAnimationDelayedAutoFocus" /* 13144 */;
+import KeyboardManagerUtils from "KeyboardManagerUtils" /* 2021 */;
+import asyncRequireImpl from "asyncRequireImpl" /* 2122 */;
+import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5579 */;
+import useToken from "useToken" /* 5661 */;
+import Text_Text from "Text/Text" /* 5670 */;
+import Pressables from "Pressables" /* 6765 */;
+import InputFieldContainer from "InputFieldContainer" /* 6889 */;
+import useAnimationDelayedAutoFocus from "useAnimationDelayedAutoFocus" /* 12897 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
 
@@ -17,7 +17,7 @@ require = fn;
 const View = fn(17).View;
 const ANDROID_FOREGROUND_RIPPLE = fn(1191).ANDROID_FOREGROUND_RIPPLE;
 const jsx = fn(21).jsx;
-const createStyles = fn(5044);
+const createStyles = fn(5151);
 let closure_8 = createStyles.createStyles({ content: { flex: 1 } });
 const size = fn(2);
 let result = size.fileFinishedImporting("modules/app_launcher/native/options/autocomplete/AppLauncherAutocompleteOption.tsx");
@@ -31,7 +31,7 @@ export default function AppLauncherAutocompleteOption(arg0) {
       tmp();
     }
     const result = KeyboardManagerUtils.dismissGlobalKeyboard();
-    ActionSheetActionCreatorsDefault.openLazy(asyncRequireImpl(13146, dependencyMap.paths), "AppLauncherAutocompleteActionSheet", {
+    ActionSheetActionCreatorsDefault.openLazy(asyncRequireImpl(12899, dependencyMap.paths), "AppLauncherAutocompleteActionSheet", {
       option,
       initChoice,
       onChoiceSelect(arg0) {

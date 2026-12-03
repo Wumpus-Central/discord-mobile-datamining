@@ -1,15 +1,15 @@
-// === Module 13457: ChatInputGuardAutomodUserProfileQuarantine ===
+// === Module 13210: ChatInputGuardAutomodUserProfileQuarantine ===
 
-// Module 13457 (ChatInputGuardAutomodUserProfileQuarantine)
-import AutomodPermissionUtils from "AutomodPermissionUtils" /* 4982 */;
-import GuildAutomodActionActionCreators from "GuildAutomodActionActionCreators" /* 12530 */;
-import ChatInputGuardDefault from "ChatInputGuard" /* 13440 */;
+// Module 13210 (ChatInputGuardAutomodUserProfileQuarantine)
+import AutomodPermissionUtils from "AutomodPermissionUtils" /* 5089 */;
+import GuildAutomodActionActionCreators from "GuildAutomodActionActionCreators" /* 12278 */;
+import ChatInputGuardDefault from "ChatInputGuard" /* 13194 */;
 import noop from "module_19" /* 19 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
-import GuildMemberStore from "GuildMemberStore" /* 4956 */;
+import GuildMemberStore from "GuildMemberStore" /* 5063 */;
 
 require = fn;
-const GuildMemberFlags = fn(4962).GuildMemberFlags;
+const GuildMemberFlags = fn(5069).GuildMemberFlags;
 const jsx = fn(21).jsx;
 const size = fn(2);
 let result = size.fileFinishedImporting("modules/chat_input/native/guard/ChatInputGuardAutomodUserProfileQuarantine.tsx");
@@ -33,7 +33,7 @@ export default noop.memo(function ChatInputGuardAutomodUserProfileQuarantine(gui
     const result = GuildAutomodActionActionCreators.openAutomodProfileQuarantineAlert(guildId);
   }, items2);
   const obj = guildId(504);
-  const automodReason = guildId(4982).getAutomodReason(stateFromStores);
+  const automodReason = guildId(5089).getAutomodReason(stateFromStores);
   if (automodReason === GuildMemberFlags.AUTOMOD_QUARANTINED_SERVER_TAG) {
     const intl2 = tmp(1112).intl;
     let stringResult = intl2.string(tmp(1112).t.Viksoo);
@@ -49,8 +49,8 @@ export default noop.memo(function ChatInputGuardAutomodUserProfileQuarantine(gui
     stringResult1 = intl3.string(tmp(1112).t["8HW7r9"]);
   }
   const obj3 = { type: "simple-action", actionOnPress: callback, actionLabel: stringResult, icon: null, message: null };
-  const obj2 = guildId(4982);
-  obj3.icon = jsx(guildId(13458).ChatXIcon, {});
+  const obj2 = guildId(5089);
+  obj3.icon = jsx(guildId(13211).ChatXIcon, {});
   obj3.message = stringResult1;
   return jsx(ChatInputGuardDefault, { type: "simple-action", actionOnPress: callback, actionLabel: stringResult, icon: null, message: null });
 });

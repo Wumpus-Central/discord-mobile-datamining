@@ -1,20 +1,20 @@
-// === Module 19264: RestrictedMessagePreviewHeader ===
+// === Module 19435: RestrictedMessagePreviewHeader ===
 
-// Module 19264 (RestrictedMessagePreviewHeader)
+// Module 19435 (RestrictedMessagePreviewHeader)
 import nativeDefault from "native" /* 575 */;
-import asyncRequireImpl from "asyncRequireImpl" /* 2121 */;
-import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5258 */;
-import ToastUtils from "ToastUtils" /* 5725 */;
-import showUserProfileActionSheetDefault from "showUserProfileActionSheet" /* 6134 */;
-import ClipboardUtils from "ClipboardUtils" /* 7539 */;
+import asyncRequireImpl from "asyncRequireImpl" /* 2122 */;
+import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5579 */;
+import showUserProfileActionSheetDefault from "showUserProfileActionSheet" /* 5721 */;
+import ToastUtils from "ToastUtils" /* 5858 */;
+import ClipboardUtils from "ClipboardUtils" /* 7599 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
 const View = fn(17).View;
-let closure_5 = fn(13435).MOBILE_MESSAGE_REQUESTS_MODAL_KEY;
+let closure_5 = fn(13189).MOBILE_MESSAGE_REQUESTS_MODAL_KEY;
 const jsxProd = fn(21);
 ({ jsx: closure_6, jsxs: metroImportDefault } = jsxProd);
-const createStyles = fn(5044);
+const createStyles = fn(5151);
 let obj2 = { container: { alignItems: "flex-start", gap: nativeDefault.space.PX_8, paddingVertical: nativeDefault.space.PX_12 }, avatar: null };
 let obj3 = { alignItems: "flex-start", gap: nativeDefault.space.PX_8, paddingVertical: nativeDefault.space.PX_12 };
 obj2.avatar = { marginBottom: nativeDefault.space.PX_4 };
@@ -43,16 +43,16 @@ export default function RestrictedMessagePreviewHeader(channel) {
   }, items1);
   let obj3 = { style: tmp.container, children: null };
   const callback2 = userTag.useCallback(() => {
-    ActionSheetActionCreatorsDefault.openLazy(asyncRequireImpl(13607, dependencyMap.paths), "MutualGuildsActionSheet", {
+    ActionSheetActionCreatorsDefault.openLazy(asyncRequireImpl(13360, dependencyMap.paths), "MutualGuildsActionSheet", {
       user,
       onPressMutualGuild(arg0) {
-        const result = channel(6383).trackUserProfileAction({ action: "PRESS_MUTUAL_GUILD" });
-        const obj = channel(6383);
-        channel(8602).transitionToGuild(arg0);
-        const obj2 = channel(8602);
-        user(5258).hideActionSheet();
-        const obj3 = user(5258);
-        user(6131).popWithKey(closure_1_5);
+        const result = channel(8790).trackUserProfileAction({ action: "PRESS_MUTUAL_GUILD" });
+        const obj = channel(8790);
+        channel(8896).transitionToGuild(arg0);
+        const obj2 = channel(8896);
+        user(5579).hideActionSheet();
+        const obj3 = user(5579);
+        user(5717).popWithKey(closure_1_5);
       }
     });
   }, items2);

@@ -1,11 +1,11 @@
-// === Module 8277: MemberSafetySupplementalUtils ===
+// === Module 9672: MemberSafetySupplementalUtils ===
 
-// Module 8277 (MemberSafetySupplementalUtils)
+// Module 9672 (MemberSafetySupplementalUtils)
 import util from "util" /* 1112 */;
 import HTTPUtils from "HTTPUtils" /* 1286 */;
-import shared from "shared" /* 5051 */;
-import PlatformsDefault from "Platforms" /* 6179 */;
-import ConnectionsHooks from "ConnectionsHooks" /* 8278 */;
+import shared from "shared" /* 5158 */;
+import PlatformsDefault from "Platforms" /* 7377 */;
+import ConnectionsHooks from "ConnectionsHooks" /* 9673 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 
 require = fn;

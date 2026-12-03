@@ -1,7 +1,7 @@
-// === Module 18069: InterestGameCover ===
+// === Module 18237: InterestGameCover ===
 
-// Module 18069 (InterestGameCover)
-import GameCoverDefault from "GameCover" /* 18044 */;
+// Module 18237 (InterestGameCover)
+import GameCoverDefault from "GameCover" /* 18212 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;

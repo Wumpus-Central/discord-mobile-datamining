@@ -1,12 +1,12 @@
-// === Module 19902: SubscriptionManager ===
+// === Module 20080: SubscriptionManager ===
 
-// Module 19902 (SubscriptionManager)
+// Module 20080 (SubscriptionManager)
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import UserStore from "UserStore" /* 1388 */;
-import BillingInfoStore from "BillingInfoStore" /* 2176 */;
-import SubscriptionStore from "SubscriptionStore" /* 2180 */;
-import EntitlementStore from "EntitlementStore" /* 6360 */;
-import AutomaticLifecycleManager from "AutomaticLifecycleManager" /* 7476 */;
+import BillingInfoStore from "BillingInfoStore" /* 2177 */;
+import SubscriptionStore from "SubscriptionStore" /* 2181 */;
+import EntitlementStore from "EntitlementStore" /* 8288 */;
+import AutomaticLifecycleManager from "AutomaticLifecycleManager" /* 7519 */;
 
 let require = fn;
 const PremiumConstants = fn(1390);
@@ -57,7 +57,7 @@ const prototype = function SubscriptionManager() {
               if (!isSubscriptionFetching) {
                 c2 = 1;
                 currentUser = 1;
-                const obj6 = { value: tmp2(5807).fetchSubscriptions(), done: false };
+                const obj6 = { value: tmp2(5899).fetchSubscriptions(), done: false };
                 return obj6;
               }
             }
@@ -94,7 +94,7 @@ const prototype = function SubscriptionManager() {
         if (!hasItem) {
           c2 = 2;
           currentUser = 1;
-          const obj8 = { value: tmp2(6364).fetchUserEntitlementsForApplication(closure_1_7), done: false };
+          const obj8 = { value: tmp2(8291).fetchUserEntitlementsForApplication(closure_1_7), done: false };
           return obj8;
         }
       } catch (tmp22) {
@@ -213,7 +213,7 @@ const prototype = function SubscriptionManager() {
             applyArgumentsResult = tmp4;
             dependencyMap = 1;
             c2 = 1;
-            const obj6 = { value: applyArgumentsResult(5807).fetchIpCountryCode(), done: false };
+            const obj6 = { value: applyArgumentsResult(5899).fetchIpCountryCode(), done: false };
             return obj6;
           }
         } else {
@@ -228,7 +228,7 @@ const prototype = function SubscriptionManager() {
             } else if (null != ipCountryCode.ipCountryCode) {
               dependencyMap = 2;
               c2 = 1;
-              const obj8 = { value: applyArgumentsResult(5807).fetchPaymentSources(), done: false };
+              const obj8 = { value: applyArgumentsResult(5899).fetchPaymentSources(), done: false };
               return obj8;
             }
           } else if (arg0 === 1) {

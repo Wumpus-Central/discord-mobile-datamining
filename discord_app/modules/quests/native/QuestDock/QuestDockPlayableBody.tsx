@@ -1,15 +1,15 @@
-// === Module 16824: QuestDockPlayableBody ===
+// === Module 16991: QuestDockPlayableBody ===
 
-// Module 16824 (QuestDockPlayableBody)
-import QuestTypes from "QuestTypes" /* 6875 */;
-import AdCreativeType from "AdCreativeType" /* 6879 */;
-import AnalyticsTypes from "AnalyticsTypes" /* 8394 */;
-import QuestPlatformUtils from "QuestPlatformUtils" /* 9932 */;
+// Module 16991 (QuestDockPlayableBody)
+import QuestTypes from "QuestTypes" /* 6015 */;
+import AdCreativeType from "AdCreativeType" /* 6019 */;
+import AnalyticsTypes from "AnalyticsTypes" /* 9639 */;
+import QuestPlatformUtils from "QuestPlatformUtils" /* 9766 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
-const QuestDockMode = fn(6872).QuestDockMode;
+const QuestDockMode = fn(6012).QuestDockMode;
 const jsx = fn(21).jsx;
 const size = fn(2);
 let result = size.fileFinishedImporting("modules/quests/native/QuestDock/QuestDockPlayableBody.tsx");
@@ -28,39 +28,63 @@ export default noop.memo(function QuestDockPlayableBody() {
   ({ id: arr2[0], cta: arr2[1] } = questDockPlayable);
   items1[2] = getQuestImpressionId;
   const callback = noop.useCallback(analyticsLocations(function*() {
-    closure_3 = tmp3;
-    closure_4 = tmp19;
-    const tmp25 = getQuestImpressionId();
-    recordPlayableLaunchResult(9859).captureAdUserAction({ type: recordPlayableLaunchResult(9863).AdUserActionType.CLICK_INTERNAL, adCreativeType: recordPlayableLaunchResult(6879).AdCreativeType.PLAYABLE, adCreativeId: questDockPlayable.id, questContentCTA: recordPlayableLaunchResult(8394).QuestContentCTA.LAUNCH_MOBILE_ACTIVITY, surfaceId: recordPlayableLaunchResult(6875).QuestContent.QUEST_BAR_MOBILE, sourceQuestContent: recordPlayableLaunchResult(6875).QuestContent.QUEST_BAR_MOBILE, impressionId: tmp25 });
-    recordPlayableLaunchResult = recordPlayableLaunchResult(16825).recordPlayableLaunch(questDockPlayable, tmp25);
-    closure_132_0 = recordPlayableLaunchResult;
-    constants = 1;
-    setRestingQuestDockMode(constants.COLLAPSED);
-    const tmp52 = recordPlayableLaunchResult(16825);
-    const completePlayableLaunch = tmp52.completePlayableLaunch;
-    yield completePlayableLaunch(12300).launch({ applicationId: questDockPlayable.applicationId, analyticsLocations });
-    if (1 === tmp7) {
-      constants = 0;
-      const result = recordPlayableLaunchResult(16825).completePlayableLaunch(closure_132_0, false);
-      c7 = 3;
-      recordPlayableLaunchResult(16825);
-    } else if (arg0 === 1) {
-      c7 = 3;
-      throw value;
-    } else if (arg0 !== 2) {
-      completePlayableLaunch(recordPlayableLaunchResult, value);
-      constants = 0;
+    if (v3 === 2) {
+      v3 = 3;
+      throw new TypeError("Generator functions may not be called on executing generators");
+    } else if (tmp3 === 3) {
+      if (arg0 === 1) {
+        throw value;
+      } else if (arg0 === 2) {
+        const obj2 = { value, done: true };
+        return obj2;
+      } else {
+        return { value: "JSON", done: "JSON" };
+      }
+    } else {
+      try {
+        v3 = 2;
+        if (0 === v1) {
+          if (arg0 === 1) {
+            v3 = 3;
+            throw value;
+          } else if (arg0 === 2) {
+            v3 = 3;
+            const obj3 = { value, done: true };
+            return obj3;
+          } else {
+            const tmp11 = getQuestImpressionId();
+            const obj4 = { type: v3(9728).AdUserActionType.CLICK_INTERNAL, adCreativeType: v3(6019).AdCreativeType.PLAYABLE, adCreativeId: questDockPlayable.id, questContentCTA: v3(9639).QuestContentCTA.LAUNCH_MOBILE_ACTIVITY, surfaceId: v3(6015).QuestContent.QUEST_BAR_MOBILE, sourceQuestContent: v3(6015).QuestContent.QUEST_BAR_MOBILE, impressionId: tmp11 };
+            v3(9627).captureAdUserAction(obj4);
+            setRestingQuestDockMode(constants.COLLAPSED);
+            v1 = 1;
+            v3 = 1;
+            const obj6 = { value: v1(16992)(questDockPlayable, analyticsLocations, tmp11), done: false };
+            return obj6;
+          }
+        } else if (arg0 === 1) {
+          v3 = 3;
+          throw value;
+        } else if (arg0 === 2) {
+          v3 = 3;
+          const obj = { value, done: true };
+          return obj;
+        } else {
+          v3 = 3;
+          return { value: "JSON", done: "JSON" };
+        }
+      } catch (tmp5) {
+        v3 = tmp;
+        throw tmp5;
+      }
     }
-    constants = 0;
-    return value;
   }), items);
   const callback1 = noop.useCallback(() => {
     const obj = QuestPlatformUtils;
     const obj2 = { adContentId: questDockPlayable.id, adCreativeType: AdCreativeType.AdCreativeType.PLAYABLE, cta: questDockPlayable.cta };
     const result = obj.openAdGameLinkDirectly(obj2, { content: QuestTypes.QuestContent.QUEST_BAR_MOBILE, ctaContent: AnalyticsTypes.QuestContentCTA.OPEN_GAME_LINK, impressionId: getQuestImpressionId(), sourceQuestContent: QuestTypes.QuestContent.QUEST_BAR_MOBILE });
   }, items1);
-  const obj3 = questDockPlayable(getQuestImpressionId[8]);
-  const obj4 = { assetUrl: setRestingQuestDockMode(getQuestImpressionId[19]), isAnimatedAsset: true, paused: null, withAnimation: null };
+  let obj3 = questDockPlayable(getQuestImpressionId[8]);
+  let obj4 = { assetUrl: setRestingQuestDockMode(getQuestImpressionId[18]), isAnimatedAsset: true, paused: null, withAnimation: null };
   let tmp11 = !isQuestDockExpanded;
   if (isQuestDockExpanded) {
     tmp11 = !isRendered;
@@ -69,15 +93,15 @@ export default noop.memo(function QuestDockPlayableBody() {
   if (isQuestDockExpanded) {
     isQuestDockExpanded = isRendered;
   }
-  const obj5 = { rewardTile: jsx(questDockPlayable(getQuestImpressionId[18]).QuestDockBodyRewardTile, { assetUrl: setRestingQuestDockMode(getQuestImpressionId[19]), isAnimatedAsset: true, paused: null, withAnimation: null }), contentBadge: jsx(setRestingQuestDockMode(getQuestImpressionId[20]), {}), title: questDockPlayable.productName, description: null, ctaText: null, onCtaPress: null, ctaButtonVariant: "primary", secondaryCta: null };
+  const obj5 = { rewardTile: jsx(questDockPlayable(getQuestImpressionId[17]).QuestDockBodyRewardTile, { assetUrl: setRestingQuestDockMode(getQuestImpressionId[18]), isAnimatedAsset: true, paused: null, withAnimation: null }), contentBadge: jsx(setRestingQuestDockMode(getQuestImpressionId[19]), {}), title: questDockPlayable.productName, description: null, ctaText: null, onCtaPress: null, ctaButtonVariant: "primary", secondaryCta: null };
   obj4.withAnimation = isQuestDockExpanded;
-  const intl = tmp3(tmp2[21]).intl;
-  obj5.description = intl.string(questDockPlayable(getQuestImpressionId[21]).t.vGP84Q);
-  const intl2 = tmp3(tmp2[21]).intl;
-  obj5.ctaText = intl2.formatToPlainString(questDockPlayable(getQuestImpressionId[21]).t.dPT1o7, { seconds: questDockPlayable.rewardTimerSeconds });
+  const intl = tmp3(tmp2[20]).intl;
+  obj5.description = intl.string(questDockPlayable(getQuestImpressionId[20]).t.vGP84Q);
+  const intl2 = tmp3(tmp2[20]).intl;
+  obj5.ctaText = intl2.formatToPlainString(questDockPlayable(getQuestImpressionId[20]).t.dPT1o7, { seconds: questDockPlayable.rewardTimerSeconds });
   obj5.onCtaPress = callback;
-  const obj6 = { seconds: questDockPlayable.rewardTimerSeconds };
-  const tmp10 = setRestingQuestDockMode(getQuestImpressionId[18]);
-  obj5.secondaryCta = jsx(questDockPlayable(getQuestImpressionId[22]).IconButton, { variant: "secondary-overlay", size: "md", icon: setRestingQuestDockMode(getQuestImpressionId[23]), accessibilityLabel: questDockPlayable.cta.buttonLabel, onPress: callback1 });
-  return <tmp10 rewardTile={jsx(questDockPlayable(getQuestImpressionId[18]).QuestDockBodyRewardTile, { assetUrl: setRestingQuestDockMode(getQuestImpressionId[19]), isAnimatedAsset: true, paused: null, withAnimation: null })} contentBadge={jsx(setRestingQuestDockMode(getQuestImpressionId[20]), {})} title={questDockPlayable.productName} description={null} ctaText={null} onCtaPress={null} ctaButtonVariant="primary" secondaryCta={null} />;
+  let obj6 = { seconds: questDockPlayable.rewardTimerSeconds };
+  const tmp10 = setRestingQuestDockMode(getQuestImpressionId[17]);
+  obj5.secondaryCta = jsx(questDockPlayable(getQuestImpressionId[21]).IconButton, { variant: "secondary-overlay", size: "md", icon: setRestingQuestDockMode(getQuestImpressionId[22]), accessibilityLabel: questDockPlayable.cta.buttonLabel, onPress: callback1 });
+  return <tmp10 rewardTile={jsx(questDockPlayable(getQuestImpressionId[17]).QuestDockBodyRewardTile, { assetUrl: setRestingQuestDockMode(getQuestImpressionId[18]), isAnimatedAsset: true, paused: null, withAnimation: null })} contentBadge={jsx(setRestingQuestDockMode(getQuestImpressionId[19]), {})} title={questDockPlayable.productName} description={null} ctaText={null} onCtaPress={null} ctaButtonVariant="primary" secondaryCta={null} />;
 });

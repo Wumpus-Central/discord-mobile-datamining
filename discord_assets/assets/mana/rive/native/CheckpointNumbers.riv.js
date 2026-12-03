@@ -1,6 +1,6 @@
-// === Module 5188: ? ===
+// === Module 5295: ? ===
 
-// Module 5188
+// Module 5295
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("../discord_assets/assets/mana/rive/native/CheckpointNumbers.riv.js");

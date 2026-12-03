@@ -1,9 +1,9 @@
-// === Module 10274: useMyCurrentStageChannel ===
+// === Module 14078: useMyCurrentStageChannel ===
 
-// Module 10274 (useMyCurrentStageChannel)
+// Module 14078 (useMyCurrentStageChannel)
 import initialize from "initialize" /* 504 */;
-import ChannelStore from "ChannelStore" /* 4893 */;
-import SelectedChannelStore from "SelectedChannelStore" /* 4947 */;
+import ChannelStore from "ChannelStore" /* 5000 */;
+import SelectedChannelStore from "SelectedChannelStore" /* 5054 */;
 
 require = fn;
 const size = fn(2);

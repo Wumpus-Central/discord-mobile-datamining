@@ -1,6 +1,6 @@
-// === Module 7666: ConjurePagesStore ===
+// === Module 7713: ConjurePagesStore ===
 
-// Module 7666 (ConjurePagesStore)
+// Module 7713 (ConjurePagesStore)
 import initializeDefault from "initialize" /* 504 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
 
@@ -31,8 +31,8 @@ prototype["getScrollTop"] = function getScrollTop(arg0) {
   }
   return num;
 };
-prototype["getProjectView"] = function getProjectView(arg0) {
-  value = map1.get(arg0);
+prototype["getProjectView"] = function getProjectView(projectId) {
+  value = map1.get(projectId);
   if (value == null) {
     value = closure_0;
   }

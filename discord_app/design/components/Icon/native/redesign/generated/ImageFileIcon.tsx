@@ -1,9 +1,9 @@
-// === Module 11697: ImageFileIcon ===
+// === Module 11262: ImageFileIcon ===
 
-// Module 11697 (ImageFileIcon)
+// Module 11262 (ImageFileIcon)
 import nativeDefault from "native" /* 575 */;
-import BaseIconImage from "BaseIconImage" /* 5730 */;
-import _mod11698 from "module_11698" /* 11698 */;
+import BaseIconImage from "BaseIconImage" /* 5863 */;
+import _mod11263 from "module_11263" /* 11263 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
@@ -18,5 +18,5 @@ export function ImageFileIcon(color) {
   }
   const merged = Object.assign(color, Object.assign({ style: 0, color: 0 }));
   const merged1 = Object.assign(merged);
-  return jsx(BaseIconImage.BaseIconImage, { source: _mod11698, color: INTERACTIVE_ICON_DEFAULT, style: color.style });
+  return jsx(BaseIconImage.BaseIconImage, { source: _mod11263, color: INTERACTIVE_ICON_DEFAULT, style: color.style });
 }

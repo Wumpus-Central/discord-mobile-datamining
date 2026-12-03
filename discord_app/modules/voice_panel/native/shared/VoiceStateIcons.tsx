@@ -1,17 +1,17 @@
-// === Module 8650: VoiceStateIcons ===
+// === Module 9201: VoiceStateIcons ===
 
-// Module 8650 (VoiceStateIcons)
+// Module 9201 (VoiceStateIcons)
 import nativeDefault from "native" /* 575 */;
 import native from "native" /* 1187 */;
 import GlobalUtils from "GlobalUtils" /* 1256 */;
-import inlineStyles from "inlineStyles" /* 7947 */;
-import VoiceStateIconUtils from "VoiceStateIconUtils" /* 8651 */;
-import HeadphonesDenyIcon from "HeadphonesDenyIcon" /* 8653 */;
-import HeadphonesSlashIcon from "HeadphonesSlashIcon" /* 8655 */;
-import MicrophoneDenyIcon from "MicrophoneDenyIcon" /* 8657 */;
-import MicrophoneSlashIcon from "MicrophoneSlashIcon" /* 8659 */;
-import _modDef8661 from "module_8661" /* 8661 */;
-import _modDef8662 from "module_8662" /* 8662 */;
+import inlineStyles from "inlineStyles" /* 8001 */;
+import VoiceStateIconUtils from "VoiceStateIconUtils" /* 9202 */;
+import HeadphonesDenyIcon from "HeadphonesDenyIcon" /* 9204 */;
+import HeadphonesSlashIcon from "HeadphonesSlashIcon" /* 9206 */;
+import MicrophoneDenyIcon from "MicrophoneDenyIcon" /* 9208 */;
+import MicrophoneSlashIcon from "MicrophoneSlashIcon" /* 9210 */;
+import _modDef9212 from "module_9212" /* 9212 */;
+import _modDef9213 from "module_9213" /* 9213 */;
 import noop from "module_19" /* 19 */;
 
 const inlineStylesDefault = inlineStyles;
@@ -45,7 +45,7 @@ function VideoDisabledSvgIcon(size) {
 const StyleSheet = fn(17).StyleSheet;
 const jsxProd = fn(21);
 ({ jsx: closure_4, jsxs: hasOwnProperty } = jsxProd);
-const createStyles = fn(5044);
+const createStyles = fn(5151);
 let obj = { redTint: { tintColor: nativeDefault.colors.ICON_FEEDBACK_CRITICAL }, defaultTint: null, noTint: null };
 let obj3 = { tintColor: nativeDefault.colors.ICON_FEEDBACK_CRITICAL };
 obj.defaultTint = { tintColor: nativeDefault.colors.INTERACTIVE_TEXT_DEFAULT };
@@ -102,7 +102,7 @@ export const VideoIcon = noop.memo(function VideoIcon(state) {
   if (VoiceStateIconUtils.VideoIconState.VIDEO_DISABLED_LOCAL_AUTO === state) {
     const obj = {};
     const merged1 = Object.assign(merged);
-    obj.source = _modDef8661;
+    obj.source = _modDef9212;
     items = [merged.style, tmp2.noTint];
     obj.style = items;
     return React4(native.Icon, obj);
@@ -113,7 +113,7 @@ export const VideoIcon = noop.memo(function VideoIcon(state) {
   } else if (VoiceStateIconUtils.VideoIconState.VIDEO_ACTIVE === state) {
     const obj3 = {};
     const merged3 = Object.assign(merged);
-    obj3.source = _modDef8662;
+    obj3.source = _modDef9213;
     return React4(native.Icon, obj3);
   } else {
     GlobalUtils.assertNever(state);

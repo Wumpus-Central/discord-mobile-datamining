@@ -1,16 +1,16 @@
-// === Module 16355: AndroidViewNsfwDmCommandsSetting ===
+// === Module 16520: AndroidViewNsfwDmCommandsSetting ===
 
-// Module 16355 (AndroidViewNsfwDmCommandsSetting)
+// Module 16520 (AndroidViewNsfwDmCommandsSetting)
 import util from "util" /* 1112 */;
 import PlatformUtils from "PlatformUtils" /* 1380 */;
-import UserSettings from "UserSettings" /* 4869 */;
-import AgeVerificationAnalyticsUtils from "AgeVerificationAnalyticsUtils" /* 6829 */;
-import AgeGateUtils from "AgeGateUtils" /* 6834 */;
-import AgeRestrictedContentSettingsUtils from "AgeRestrictedContentSettingsUtils" /* 7571 */;
-import useNSFWAllowed from "useNSFWAllowed" /* 7572 */;
-import AgeVerificationActionCreatorsDefault from "AgeVerificationActionCreators" /* 7871 */;
-import SettingsConstants from "SettingsConstants" /* 9556 */;
-import SettingBuilders from "SettingBuilders" /* 11972 */;
+import UserSettings from "UserSettings" /* 4976 */;
+import AgeVerificationAnalyticsUtils from "AgeVerificationAnalyticsUtils" /* 5806 */;
+import AgeGateUtils from "AgeGateUtils" /* 5812 */;
+import AgeRestrictedContentSettingsUtils from "AgeRestrictedContentSettingsUtils" /* 7629 */;
+import useNSFWAllowed from "useNSFWAllowed" /* 7630 */;
+import AgeVerificationActionCreatorsDefault from "AgeVerificationActionCreators" /* 7935 */;
+import SettingsConstants from "SettingsConstants" /* 8375 */;
+import SettingBuilders from "SettingBuilders" /* 11617 */;
 import size from "module_2" /* 2 */;
 
 const toggle = SettingBuilders.createToggle({

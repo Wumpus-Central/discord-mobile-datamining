@@ -1,15 +1,13 @@
-// === Module 11557: useConjureChannelProject ===
+// === Module 13621: useConjureChannelProject ===
 
-// Module 11557 (useConjureChannelProject)
-import ConjureActionCreators from "ConjureActionCreators" /* 7668 */;
-import noop from "module_19" /* 19 */;
-import GuildMemberStore from "GuildMemberStore" /* 4956 */;
-import GuildStore from "GuildStore" /* 4915 */;
-import PermissionStore from "PermissionStore" /* 4976 */;
-import ConjureProjectStore from "ConjureProjectStore" /* 6935 */;
+// Module 13621 (useConjureChannelProject)
+import GuildMemberStore from "GuildMemberStore" /* 5063 */;
+import GuildStore from "GuildStore" /* 5022 */;
+import PermissionStore from "PermissionStore" /* 5083 */;
+import ConjureProjectStore from "ConjureProjectStore" /* 5335 */;
 
-require = fn;
-const isProjectOwner = fn(6935).isProjectOwner;
+let require = fn;
+const isProjectOwner = fn(5335).isProjectOwner;
 const Permissions = fn(1071).Permissions;
 const size = fn(2);
 let result = size.fileFinishedImporting("modules/conjure/app_channel/useConjureChannelProject.tsx");
@@ -17,7 +15,6 @@ let result = size.fileFinishedImporting("modules/conjure/app_channel/useConjureC
 export default function useConjureChannelProject(guild_id) {
   const conjureChannelAppIdResult = require("ConjureUtils").conjureChannelAppId(guild_id);
   require = conjureChannelAppIdResult;
-  closure_1 = tmp4;
   guild_id = undefined;
   if (guild_id != null) {
     guild_id = guild_id.guild_id;
@@ -28,7 +25,7 @@ export default function useConjureChannelProject(guild_id) {
   let obj = require("ConjureUtils");
   items = [GuildStore, PermissionStore];
   const items1 = [guild_id];
-  const stateFromStores = require("initialize").useStateFromStores(items, () => {
+  stateFromStores = require("initialize").useStateFromStores(items, () => {
     guild = null;
     if (null != guild_id) {
       guild = GuildStore.getGuild(tmp);
@@ -58,20 +55,10 @@ export default function useConjureChannelProject(guild_id) {
     }
     return items;
   }, items3);
-  const items4 = [null != conjureChannelAppIdResult, conjureChannelAppIdResult, guild_id, stateFromStores, stateFromStoresArray];
-  const effect = stateFromStores.useEffect(() => {
-    let tmp = closure_1;
-    if (closure_1) {
-      tmp = null != conjureChannelAppIdResult;
-    }
-    if (tmp) {
-      ConjureActionCreators.listProjects(guild_id);
-    }
-  }, items4);
   const tmpResult3 = require("initialize");
-  const items5 = [ConjureProjectStore];
-  const items6 = [conjureChannelAppIdResult, stateFromStores, stateFromStoresArray, guild_id];
-  return require("initialize").useStateFromStores(items5, () => {
+  const items4 = [ConjureProjectStore];
+  const items5 = [conjureChannelAppIdResult, stateFromStores, stateFromStoresArray, guild_id];
+  return require("initialize").useStateFromStores(items4, () => {
     if (null == result1) {
       return null;
     } else {
@@ -80,8 +67,8 @@ export default function useConjureChannelProject(guild_id) {
         if (!isProjectOwner(result)) {
           result1 = null;
           if (null != guild_id) {
-            result1 = closure_1(guild_id[9]).castGuildIdAsEveryoneGuildRoleId(guild_id);
-            const obj = closure_1(guild_id[9]);
+            result1 = guild_id(stateFromStores[7]).castGuildIdAsEveryoneGuildRoleId(guild_id);
+            const obj = guild_id(stateFromStores[7]);
           }
           let prop = result.collaborator_role_ids;
           if (prop == null) {
@@ -97,12 +84,12 @@ export default function useConjureChannelProject(guild_id) {
                 tmp7 = null;
               }
             }
-            obj2 = conjureChannelAppIdResult(guild_id[10]);
+            obj2 = conjureChannelAppIdResult(stateFromStores[8]);
           }
           return tmp7;
         }
       }
       return result;
     }
-  }, items6);
+  }, items5);
 };

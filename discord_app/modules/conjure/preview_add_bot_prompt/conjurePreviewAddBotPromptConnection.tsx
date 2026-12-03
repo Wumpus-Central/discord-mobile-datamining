@@ -1,9 +1,9 @@
-// === Module 14756: conjurePreviewAddBotPromptConnection ===
+// === Module 14847: conjurePreviewAddBotPromptConnection ===
 
-// Module 14756 (conjurePreviewAddBotPromptConnection)
+// Module 14847 (conjurePreviewAddBotPromptConnection)
 import DispatcherDefault from "Dispatcher" /* 572 */;
-import conjureProjectSockets from "conjureProjectSockets" /* 7674 */;
-import ConjureProjectStore from "ConjureProjectStore" /* 6935 */;
+import conjureProjectSockets from "conjureProjectSockets" /* 7721 */;
+import ConjureProjectStore from "ConjureProjectStore" /* 5335 */;
 
 require = fn;
 const size = fn(2);

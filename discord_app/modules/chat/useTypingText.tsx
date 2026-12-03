@@ -1,7 +1,7 @@
-// === Module 12468: useTypingText ===
+// === Module 12215: useTypingText ===
 
-// Module 12468 (useTypingText)
-import NicknameUtilsDefault from "NicknameUtils" /* 6808 */;
+// Module 12215 (useTypingText)
+import NicknameUtilsDefault from "NicknameUtils" /* 5765 */;
 import _slicedToArray from "module_32" /* 32 */;
 import UserStore from "UserStore" /* 1388 */;
 

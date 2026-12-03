@@ -1,17 +1,17 @@
-// === Module 12335: GameOrganizationCharacterEligibilityStore ===
+// === Module 11898: GameOrganizationCharacterEligibilityStore ===
 
-// Module 12335 (GameOrganizationCharacterEligibilityStore)
+// Module 11898 (GameOrganizationCharacterEligibilityStore)
 import initializeDefault from "initialize" /* 504 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
-import fromServerGameOrganization from "fromServerGameOrganization" /* 11929 */;
+import fromServerGameOrganization from "fromServerGameOrganization" /* 11331 */;
 
 require = fn;
 let map = new Map();
 const Store = initializeDefault.Store;
 class GameOrganizationCharacterEligibilityStore extends Store {
 }
-GameOrganizationCharacterEligibilityStore.prototype["getCharacters"] = function getCharacters(arg0) {
-  value = map.get(arg0);
+GameOrganizationCharacterEligibilityStore.prototype["getCharacters"] = function getCharacters(invite_code) {
+  value = map.get(invite_code);
   if (value == null) {
     value = null;
   }

@@ -1,22 +1,22 @@
-// === Module 10561: StageChannelCallList ===
+// === Module 14230: StageChannelCallList ===
 
-// Module 10561 (StageChannelCallList)
+// Module 14230 (StageChannelCallList)
 import _modDef38 from "module_38" /* 38 */;
 import util from "util" /* 1112 */;
 import native from "native" /* 1187 */;
-import StageChannelParticipants from "StageChannelParticipants" /* 6856 */;
-import SpeakerTile from "SpeakerTile" /* 10563 */;
-import StageSectionHeaderDefault from "StageSectionHeader" /* 10570 */;
-import UserSummaryItemDefault from "UserSummaryItem" /* 10571 */;
-import StageGridRowDefault from "StageGridRow" /* 10572 */;
-import AudienceGridRowDefault from "AudienceGridRow" /* 10585 */;
+import StageChannelParticipants from "StageChannelParticipants" /* 5990 */;
+import UserSummaryItemDefault from "UserSummaryItem" /* 11703 */;
+import SpeakerTile from "SpeakerTile" /* 14232 */;
+import StageSectionHeaderDefault from "StageSectionHeader" /* 14239 */;
+import StageGridRowDefault from "StageGridRow" /* 14240 */;
+import AudienceGridRowDefault from "AudienceGridRow" /* 14253 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
-const StageChannelListStore = fn(10562);
+const StageChannelListStore = fn(14231);
 ({ useActiveSpeakerPillScrollHandler: hasOwnProperty, useActiveSpeakerPillState: closure_6 } = StageChannelListStore);
-const MAX_AUDIENCE_ROW_LIMIT = fn(6801).MAX_AUDIENCE_ROW_LIMIT;
+const MAX_AUDIENCE_ROW_LIMIT = fn(5983).MAX_AUDIENCE_ROW_LIMIT;
 const jsxProd = fn(21);
 ({ jsx: closure_8, jsxs: closure_9 } = jsxProd);
 let cutout = { direction: fn(1187).CutoutDirection.RIGHT, radius: 13, inset: -6 };
@@ -285,10 +285,10 @@ export default function StageChannelCallList(channel) {
   channel = channel.channel;
   let width;
   let isScreenLandscape;
-  const throttleDurationForChannel = width(10326).useThrottleDurationForChannel(channel.id);
-  width = isScreenLandscape(1496)().width;
-  let obj = width(10326);
-  isScreenLandscape = width(10044).useIsScreenLandscape();
+  const throttleDurationForChannel = width(14110).useThrottleDurationForChannel(channel.id);
+  width = isScreenLandscape(1497)().width;
+  let obj = width(14110);
+  isScreenLandscape = width(9854).useIsScreenLandscape();
   items = [width, isScreenLandscape];
   const memo = noop.useMemo(() => {
     let num = 3;
@@ -302,7 +302,7 @@ export default function StageChannelCallList(channel) {
     obj[StageChannelParticipants.StageChannelParticipantNamedIndex.AUDIENCE] = MAX_AUDIENCE_ROW_LIMIT;
     return obj;
   }, items);
-  const obj2 = width(10044);
-  const tmp4 = _slicedToArray(width(10326).useStageChannelParticipantsListThrottled(channel.id, memo, throttleDurationForChannel, true), 2);
+  const obj2 = width(9854);
+  const tmp4 = _slicedToArray(width(14110).useStageChannelParticipantsListThrottled(channel.id, memo, throttleDurationForChannel, true), 2);
   return closure_8(closure_12, { channel, listSections: tmp4[0], rowsBySection: tmp4[1] });
 };

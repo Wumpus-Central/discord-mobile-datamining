@@ -1,20 +1,20 @@
-// === Module 18969: SmartSearchEmptyScreen ===
+// === Module 19140: SmartSearchEmptyScreen ===
 
-// Module 18969 (SmartSearchEmptyScreen)
+// Module 19140 (SmartSearchEmptyScreen)
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1112 */;
-import _modDef4470 from "module_4470" /* 4470 */;
-import AccessibilityAnnouncer2 from "AccessibilityAnnouncer" /* 5053 */;
-import useSafeAreaInsetsKeyboardAwareDefault from "useSafeAreaInsetsKeyboardAware" /* 5619 */;
-import Text_Text from "Text/Text" /* 5635 */;
-import SuggestedSearchListDefault from "SuggestedSearchList" /* 18970 */;
+import _modDef4577 from "module_4577" /* 4577 */;
+import AccessibilityAnnouncer2 from "AccessibilityAnnouncer" /* 5160 */;
+import Text_Text from "Text/Text" /* 5670 */;
+import useSafeAreaInsetsKeyboardAwareDefault from "useSafeAreaInsetsKeyboardAware" /* 7252 */;
+import SuggestedSearchListDefault from "SuggestedSearchList" /* 19141 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
 const View = fn(17).View;
 const jsxProd = fn(21);
 ({ jsx: hasOwnProperty, jsxs: closure_6 } = jsxProd);
-const createStyles = fn(5044);
+const createStyles = fn(5151);
 let obj = { container: { flex: 1, gap: nativeDefault.space.PX_8 }, copy: null };
 let obj3 = { flex: 1, gap: nativeDefault.space.PX_8 };
 obj.copy = { flex: 1, alignItems: "center", justifyContent: "center", paddingHorizontal: nativeDefault.space.PX_16, gap: nativeDefault.space.PX_4 };
@@ -37,11 +37,11 @@ export default noop.memo(function SmartSearchEmptyScreen(smartSearchQuery) {
   const obj2 = { style: tmp.copy, children: null };
   const obj3 = { variant: "body-sm/semibold", color: "text-muted", accessibilityRole: "header", children: null };
   let intl = util.intl;
-  obj3.children = intl.string(_modDef4470["HX/WYf"]);
+  obj3.children = intl.string(_modDef4577["HX/WYf"]);
   const items2 = [hasOwnProperty(Text_Text.Text, obj3), ];
   const obj4 = { variant: "body-sm/semibold", color: "text-muted", accessibilityRole: "header", children: null };
   const intl2 = util.intl;
-  obj4.children = intl2.string(_modDef4470["0ySxbu"]);
+  obj4.children = intl2.string(_modDef4577["0ySxbu"]);
   items2[1] = hasOwnProperty(Text_Text.Text, obj4);
   obj2.children = items2;
   items1[1] = timestampProducer(View, obj2);

@@ -1,11 +1,11 @@
-// === Module 17645: DeclarativeSystemNotifPermissionAnalytics ===
+// === Module 17812: DeclarativeSystemNotifPermissionAnalytics ===
 
-// Module 17645 (DeclarativeSystemNotifPermissionAnalytics)
+// Module 17812 (DeclarativeSystemNotifPermissionAnalytics)
 import Constants from "Constants" /* 1071 */;
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1257 */;
-import NotificationSettingsConstants from "NotificationSettingsConstants" /* 15857 */;
-import NotifTypes from "NotifTypes" /* 15859 */;
-import notifications_NotificationSettingsUtils from "notifications/NotificationSettingsUtils" /* 15861 */;
+import NotificationSettingsConstants from "NotificationSettingsConstants" /* 16004 */;
+import NotifTypes from "NotifTypes" /* 16006 */;
+import notifications_NotificationSettingsUtils from "notifications/NotificationSettingsUtils" /* 16008 */;
 import size from "module_2" /* 2 */;
 
 function getNotifTypesUsingSettings(items) {

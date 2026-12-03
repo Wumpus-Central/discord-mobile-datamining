@@ -1,23 +1,23 @@
-// === Module 19346: HexagonCampaignExpiringPromoSheet ===
+// === Module 19527: HexagonCampaignExpiringPromoSheet ===
 
-// Module 19346 (HexagonCampaignExpiringPromoSheet)
-import Text_Text from "Text/Text" /* 5635 */;
-import QuestTypes from "QuestTypes" /* 6875 */;
-import AnalyticsTypes from "AnalyticsTypes" /* 8394 */;
-import openPremiumModalDefault from "openPremiumModal" /* 9102 */;
-import PremiumFeaturesCards from "PremiumFeaturesCards" /* 9696 */;
-import HexagonCampaignAnalytics from "HexagonCampaignAnalytics" /* 16068 */;
+// Module 19527 (HexagonCampaignExpiringPromoSheet)
+import Text_Text from "Text/Text" /* 5670 */;
+import QuestTypes from "QuestTypes" /* 6015 */;
+import AnalyticsTypes from "AnalyticsTypes" /* 9639 */;
+import PremiumFeaturesCards from "PremiumFeaturesCards" /* 10000 */;
+import openPremiumModalDefault from "openPremiumModal" /* 10030 */;
+import HexagonCampaignAnalytics from "HexagonCampaignAnalytics" /* 16217 */;
 import noop from "module_19" /* 19 */;
 
 const require = globalThis.__r;
 
 require = fn;
-const premiumEndDate = fn(5069).HEXAGON_CAMPAIGN_PREMIUM_CUTOFF_AT_MS;
+const premiumEndDate = fn(5176).HEXAGON_CAMPAIGN_PREMIUM_CUTOFF_AT_MS;
 const Constants = fn(1071);
 ({ AnalyticsObjects: hasOwnProperty, AnalyticsPages: closure_6 } = Constants);
-const ContentDismissActionType = fn(4890).ContentDismissActionType;
+const ContentDismissActionType = fn(4997).ContentDismissActionType;
 const jsx = fn(21).jsx;
-const EXPIRING_SOON_SHEET = fn(16068).HexagonCampaignContentSurface.EXPIRING_SOON_SHEET;
+const EXPIRING_SOON_SHEET = fn(16217).HexagonCampaignContentSurface.EXPIRING_SOON_SHEET;
 const size = fn(2);
 let result = size.fileFinishedImporting("modules/hexagon_campaign/native/HexagonCampaignExpiringPromoSheet.tsx");
 
@@ -61,9 +61,9 @@ export default function HexagonCampaignExpiringPromoSheet(markAsDismissed) {
   }, items2);
   let obj3 = { illustration: jsx(markAsDismissed(callback[13]).BundleAbstractUI, { accessible: false }), title: null, description: null, onDismiss: null, actions: null };
   const intl = markAsDismissed(callback[14]).intl;
-  obj3.title = intl.string(require("module_4664").sL4EQm);
+  obj3.title = intl.string(require("module_4737").sL4EQm);
   const intl2 = markAsDismissed(callback[14]).intl;
-  obj3.description = intl2.format(require("module_4664")["8WoUjt"], {
+  obj3.description = intl2.format(require("module_4737")["8WoUjt"], {
     premiumEndDate,
     learnMoreHook(children, key) {
       return jsx(Text_Text.Text, { variant: "heading-md/medium", color: "text-link", accessibilityRole: "link", onPress, children }, key);

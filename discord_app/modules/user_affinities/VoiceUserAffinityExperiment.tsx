@@ -1,6 +1,6 @@
-// === Module 10626: VoiceUserAffinityExperiment ===
+// === Module 8524: VoiceUserAffinityExperiment ===
 
-// Module 10626 (VoiceUserAffinityExperiment)
+// Module 8524 (VoiceUserAffinityExperiment)
 import ApexExperiment from "ApexExperiment" /* 1452 */;
 import size from "module_2" /* 2 */;
 

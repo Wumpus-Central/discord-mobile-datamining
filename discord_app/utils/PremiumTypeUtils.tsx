@@ -1,6 +1,6 @@
-// === Module 2110: PremiumTypeUtils ===
+// === Module 2111: PremiumTypeUtils ===
 
-// Module 2110 (PremiumTypeUtils)
+// Module 2111 (PremiumTypeUtils)
 import PremiumConstants from "PremiumConstants" /* 1390 */;
 import size from "module_2" /* 2 */;
 

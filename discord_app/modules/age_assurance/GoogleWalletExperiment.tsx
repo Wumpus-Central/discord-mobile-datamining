@@ -1,6 +1,6 @@
-// === Module 12561: GoogleWalletExperiment ===
+// === Module 12309: GoogleWalletExperiment ===
 
-// Module 12561 (GoogleWalletExperiment)
+// Module 12309 (GoogleWalletExperiment)
 import ApexExperiment from "ApexExperiment" /* 1452 */;
 import size from "module_2" /* 2 */;
 

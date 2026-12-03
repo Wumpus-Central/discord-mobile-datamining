@@ -1,6 +1,6 @@
-// === Module 11934: FamilyCenterPendingConnectionStore ===
+// === Module 11578: FamilyCenterPendingConnectionStore ===
 
-// Module 11934 (FamilyCenterPendingConnectionStore)
+// Module 11578 (FamilyCenterPendingConnectionStore)
 import initializeDefault from "initialize" /* 504 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
 

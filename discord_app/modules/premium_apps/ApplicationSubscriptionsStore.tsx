@@ -1,11 +1,11 @@
-// === Module 20005: ApplicationSubscriptionsStore ===
+// === Module 20186: ApplicationSubscriptionsStore ===
 
-// Module 20005 (ApplicationSubscriptionsStore)
+// Module 20186 (ApplicationSubscriptionsStore)
 import _modDef38 from "module_38" /* 38 */;
 import initializeAll from "initialize" /* 504 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
-import EntitlementRecord from "EntitlementRecord" /* 2167 */;
-import SKUStore from "SKUStore" /* 6361 */;
+import EntitlementRecord from "EntitlementRecord" /* 2168 */;
+import SKUStore from "SKUStore" /* 6533 */;
 
 function makeGroupListingIndexSubscriptionListingTag(arg0) {
   return "subscription_listing:" + arg0;
@@ -26,16 +26,16 @@ function saveListing(id) {
   const result = secondaryIndexMap1.set(id.id, id);
 }
 const FetchState = { NOT_FETCHED: 0, [0]: "NOT_FETCHED", FETCHING: 1, [1]: "FETCHING", FETCHED: 2, [2]: "FETCHED" };
-const secondaryIndexMap = new fn(4971).SecondaryIndexMap((application_id) => {
+const secondaryIndexMap = new fn(5078).SecondaryIndexMap((application_id) => {
   items = ["application:" + application_id.application_id, ...prop.map(makeGroupListingIndexSubscriptionListingTag)];
   prop = application_id.subscription_listings_ids;
   return items;
 }, (id) => id.id);
-const secondaryIndexMap1 = new fn(4971).SecondaryIndexMap((application_id) => {
+const secondaryIndexMap1 = new fn(5078).SecondaryIndexMap((application_id) => {
   items = ["application:" + application_id.application_id, "plan:" + application_id.subscription_plans[0].id];
   return items;
 }, (id) => id.id);
-const secondaryIndexMap2 = new fn(4971).SecondaryIndexMap((applicationId) => {
+const secondaryIndexMap2 = new fn(5078).SecondaryIndexMap((applicationId) => {
   items = ["entitlement:" + applicationId.applicationId + ":" + applicationId.guildId + ":" + applicationId.isValid(null, SKUStore), "entitlement:" + applicationId.guildId + ":" + applicationId.isValid(null, SKUStore)];
   return items;
 }, (id) => id.id);

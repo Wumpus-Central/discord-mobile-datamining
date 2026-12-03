@@ -1,6 +1,6 @@
-// === Module 9317: TwoWeekTrialOfferGate ===
+// === Module 8514: TwoWeekTrialOfferGate ===
 
-// Module 9317 (TwoWeekTrialOfferGate)
+// Module 8514 (TwoWeekTrialOfferGate)
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/premium/experiments/TwoWeekTrialOfferGate.tsx");

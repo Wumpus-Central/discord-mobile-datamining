@@ -1,18 +1,18 @@
-// === Module 8930: ForumPostMediaUtils ===
+// === Module 8889: ForumPostMediaUtils ===
 
-// Module 8930 (ForumPostMediaUtils)
+// Module 8889 (ForumPostMediaUtils)
 import SnowflakeUtilsDefault from "SnowflakeUtils" /* 11 */;
 import utils_ColorUtils from "utils/ColorUtils" /* 1089 */;
 import GlobalUtils from "GlobalUtils" /* 1256 */;
 import URLUtilsDefault from "URLUtils" /* 1381 */;
 import FlagUtils from "FlagUtils" /* 1406 */;
-import UserSettings from "UserSettings" /* 4869 */;
-import InteractionComponentUtils from "InteractionComponentUtils" /* 6396 */;
-import MediaFormatTesters from "MediaFormatTesters" /* 6404 */;
+import UserSettings from "UserSettings" /* 4976 */;
+import MediaFormatTesters from "MediaFormatTesters" /* 5762 */;
+import InteractionComponentUtils from "InteractionComponentUtils" /* 6078 */;
 import noop from "module_19" /* 19 */;
-import ThreadMessageStore from "ThreadMessageStore" /* 8124 */;
-import ChannelStore from "ChannelStore" /* 4893 */;
-import MessageStore from "MessageStore" /* 6392 */;
+import ThreadMessageStore from "ThreadMessageStore" /* 8178 */;
+import ChannelStore from "ChannelStore" /* 5000 */;
+import MessageStore from "MessageStore" /* 6074 */;
 import UserStore from "UserStore" /* 1388 */;
 
 const require = globalThis.__r;
@@ -1058,8 +1058,8 @@ export function messageContainsGifOrVideo(media) {
     const obj = { containsVideo: containsVideo.containsVideo || isVideo.isVideo, containsGif: null };
     let containsGif = containsVideo.containsGif;
     if (!containsGif) {
-      containsGif = require("MediaFormatTesters").isAnimatedImageUrl(isVideo.src);
-      const obj2 = require("MediaFormatTesters");
+      containsGif = require("MediaAnimationUtils").isMediaAnimated(isVideo.src, isVideo.srcIsAnimated);
+      const obj2 = require("MediaAnimationUtils");
     }
     obj.containsGif = containsGif;
     return obj;

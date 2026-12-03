@@ -1,15 +1,15 @@
-// === Module 8249: MessageRoundtripTrackerStore ===
+// === Module 5975: MessageRoundtripTrackerStore ===
 
-// Module 8249 (MessageRoundtripTrackerStore)
+// Module 5975 (MessageRoundtripTrackerStore)
 import LoggerDefault from "Logger" /* 3 */;
 import initializeDefault from "initialize" /* 504 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1257 */;
-import NetStats from "NetStats" /* 6794 */;
-import getDeviceMetadataDefault from "getDeviceMetadata" /* 8250 */;
-import ChannelStore from "ChannelStore" /* 4893 */;
-import GuildMemberCountStore from "GuildMemberCountStore" /* 5665 */;
-import NetworkStore from "NetworkStore" /* 5982 */;
+import NetStats from "NetStats" /* 5976 */;
+import getDeviceMetadataDefault from "getDeviceMetadata" /* 9645 */;
+import ChannelStore from "ChannelStore" /* 5000 */;
+import GuildMemberCountStore from "GuildMemberCountStore" /* 5534 */;
+import NetworkStore from "NetworkStore" /* 5499 */;
 
 require = fn;
 function trackRoundtrip(channelId) {

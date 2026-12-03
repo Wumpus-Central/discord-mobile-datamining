@@ -1,7 +1,7 @@
-// === Module 11486: conjureLiveRelaunch ===
+// === Module 10628: conjureLiveRelaunch ===
 
-// Module 11486 (conjureLiveRelaunch)
-import ConjurePlatformUtilsDefault from "ConjurePlatformUtils" /* 7728 */;
+// Module 10628 (conjureLiveRelaunch)
+import ConjurePlatformUtilsDefault from "ConjurePlatformUtils" /* 7789 */;
 import size from "module_2" /* 2 */;
 
 const map = new Map();

@@ -1,6 +1,6 @@
-// === Module 7262: assetHelpers ===
+// === Module 6856: assetHelpers ===
 
-// Module 7262 (assetHelpers)
+// Module 6856 (assetHelpers)
 import _mod17 from "module_17" /* 17 */;
 import size from "module_2" /* 2 */;
 

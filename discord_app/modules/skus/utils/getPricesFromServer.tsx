@@ -1,7 +1,7 @@
-// === Module 2171: getPricesFromServer ===
+// === Module 2172: getPricesFromServer ===
 
-// Module 2171 (getPricesFromServer)
-import SubscriptionPlanRecord from "SubscriptionPlanRecord" /* 2172 */;
+// Module 2172 (getPricesFromServer)
+import SubscriptionPlanRecord from "SubscriptionPlanRecord" /* 2173 */;
 import size from "module_2" /* 2 */;
 
 const getPriceFromServer = SubscriptionPlanRecord.getPriceFromServer;

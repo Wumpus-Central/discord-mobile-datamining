@@ -1,16 +1,16 @@
-// === Module 20101: GuildSettingsModalIntegrationWebhooks ===
+// === Module 20282: GuildSettingsModalIntegrationWebhooks ===
 
-// Module 20101 (GuildSettingsModalIntegrationWebhooks)
-import useChannelName from "useChannelName" /* 5660 */;
-import IntegrationsSettingsWebhooksOverview from "IntegrationsSettingsWebhooksOverview" /* 19208 */;
-import WebhooksActionCreatorsDefault from "WebhooksActionCreators" /* 19210 */;
-import groupWebhooksByChannelDefault from "groupWebhooksByChannel" /* 20102 */;
+// Module 20282 (GuildSettingsModalIntegrationWebhooks)
+import useChannelName from "useChannelName" /* 5766 */;
+import IntegrationsSettingsWebhooksOverview from "IntegrationsSettingsWebhooksOverview" /* 19379 */;
+import WebhooksActionCreatorsDefault from "WebhooksActionCreators" /* 19381 */;
+import groupWebhooksByChannelDefault from "groupWebhooksByChannel" /* 20283 */;
 import noop from "module_19" /* 19 */;
-import ChannelStore from "ChannelStore" /* 4893 */;
-import PermissionStore from "PermissionStore" /* 4976 */;
-import RelationshipStore from "RelationshipStore" /* 4986 */;
+import ChannelStore from "ChannelStore" /* 5000 */;
+import PermissionStore from "PermissionStore" /* 5083 */;
+import RelationshipStore from "RelationshipStore" /* 5093 */;
 import UserStore from "UserStore" /* 1388 */;
-import WebhooksStore from "WebhooksStore" /* 19209 */;
+import WebhooksStore from "WebhooksStore" /* 19380 */;
 
 require = fn;
 const Permissions = fn(1071).Permissions;
@@ -23,7 +23,7 @@ export default function GuildSettingsModalIntegrationWebhooks(guild) {
   guild = guild.guild;
   let stateFromStoresObject;
   const id = guild.id;
-  const tmp3 = id(20009)(id, guild.applicationId);
+  const tmp3 = id(20190)(id, guild.applicationId);
   dependencyMap = tmp3;
   items = [WebhooksStore];
   const items1 = [id];
@@ -74,7 +74,7 @@ export default function GuildSettingsModalIntegrationWebhooks(guild) {
           return closure_1_10(guild(closure_2[14]).TableRowGroup, obj, channel.id);
         })
     };
-    let tmp10Result = closure_10(tmp4(6116).Stack, obj4);
+    let tmp10Result = closure_10(tmp4(5669).Stack, obj4);
   } else {
     tmp10Result = null;
     if (!stateFromStores) {
@@ -87,17 +87,17 @@ export default function GuildSettingsModalIntegrationWebhooks(guild) {
         stringResult = string(t.axqYMl);
       }
       const obj5 = { text: stringResult };
-      tmp10Result = closure_10(tmp(20014), obj5);
-      const tmpResult = tmp(20014);
+      tmp10Result = closure_10(tmp(20195), obj5);
+      const tmpResult = tmp(20195);
     }
   }
   const obj6 = { spacing: id(575).space.PX_8, children: null };
   const obj7 = { icon: null, title: null };
   const obj3 = guild(504);
-  obj7.icon = guild(19081).WebhookIcon;
+  obj7.icon = guild(19252).WebhookIcon;
   const intl2 = tmp4(1112).intl;
   obj7.title = intl2.string(guild(1112).t["t9ZX/I"]);
-  const items8 = [closure_10(id(20082), obj7), tmp10Result];
+  const items8 = [closure_10(id(20263), obj7), tmp10Result];
   obj6.children = items8;
-  return closure_11(guild(6116).Stack, obj6);
+  return closure_11(guild(5669).Stack, obj6);
 };

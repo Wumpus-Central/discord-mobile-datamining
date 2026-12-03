@@ -1,11 +1,11 @@
-// === Module 13017: AppLauncherOnboardingStore ===
+// === Module 12764: AppLauncherOnboardingStore ===
 
-// Module 13017 (AppLauncherOnboardingStore)
+// Module 12764 (AppLauncherOnboardingStore)
 import SnowflakeUtilsDefault from "SnowflakeUtils" /* 11 */;
 import initializeDefault from "initialize" /* 504 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
-import ApplicationCommandTypes from "ApplicationCommandTypes" /* 5696 */;
-import useCanShowAppLauncherOnboarding from "useCanShowAppLauncherOnboarding" /* 13015 */;
+import ApplicationCommandTypes from "ApplicationCommandTypes" /* 8206 */;
+import useCanShowAppLauncherOnboarding from "useCanShowAppLauncherOnboarding" /* 12762 */;
 import UserStore from "UserStore" /* 1388 */;
 
 require = fn;

@@ -1,10 +1,10 @@
-// === Module 9169: announcement_modal_variant_1_properties ===
+// === Module 9526: announcement_modal_variant_1_properties ===
 
-// Module 9169 (announcement_modal_variant_1_properties)
+// Module 9526 (announcement_modal_variant_1_properties)
 import _mod1197 from "module_1197" /* 1197 */;
-import localized_string from "localized_string" /* 9170 */;
-import help_article from "help_article" /* 9171 */;
-import cta_button from "cta_button" /* 9172 */;
+import localized_string from "localized_string" /* 9527 */;
+import help_article from "help_article" /* 9528 */;
+import cta_button from "cta_button" /* 9529 */;
 import _slicedToArray from "module_32" /* 32 */;
 
 require = fn;
@@ -667,15 +667,6 @@ class AnnouncementModalVariant1Properties$Type extends MessageType5 {
     items[2] = { no: 3, name: "video_link", kind: "scalar", T: 9 };
     items[3] = { no: 4, name: "help_article_id", kind: "scalar", T: 9 };
     items[4] = {
-      no: 5,
-      name: "feature_cards",
-      kind: "message",
-      repeat: 1,
-      T() {
-            return object;
-          }
-    };
-    items[5] = {
       no: 6,
       name: "button",
       kind: "message",
@@ -683,11 +674,11 @@ class AnnouncementModalVariant1Properties$Type extends MessageType5 {
             return require("cta_button").CTAButton;
           }
     };
-    items[6] = { no: 8, name: "hero_art_video_link_light_theme", kind: "scalar", T: 9 };
-    items[7] = { no: 9, name: "hero_art_image_link_dark_theme", kind: "scalar", T: 9 };
-    items[8] = { no: 10, name: "hero_art_image_link_light_theme", kind: "scalar", T: 9 };
-    items[9] = { no: 11, name: "modal_top_pill", kind: "scalar", T: 9 };
-    items[10] = {
+    items[5] = { no: 8, name: "hero_art_video_link_light_theme", kind: "scalar", T: 9 };
+    items[6] = { no: 9, name: "hero_art_image_link_dark_theme", kind: "scalar", T: 9 };
+    items[7] = { no: 10, name: "hero_art_image_link_light_theme", kind: "scalar", T: 9 };
+    items[8] = { no: 11, name: "modal_top_pill", kind: "scalar", T: 9 };
+    items[9] = {
       no: 13,
       name: "hero_art_video_subtitles",
       kind: "message",
@@ -696,7 +687,7 @@ class AnnouncementModalVariant1Properties$Type extends MessageType5 {
             return variant1StorageType;
           }
     };
-    items[11] = {
+    items[10] = {
       no: 14,
       name: "storage",
       kind: "message",
@@ -704,7 +695,7 @@ class AnnouncementModalVariant1Properties$Type extends MessageType5 {
             return closure_1_4;
           }
     };
-    items[12] = {
+    items[11] = {
       no: 15,
       name: "disclaimer",
       kind: "message",
@@ -712,7 +703,7 @@ class AnnouncementModalVariant1Properties$Type extends MessageType5 {
             return subtitleType;
           }
     };
-    items[13] = {
+    items[12] = {
       no: 18,
       name: "help_article",
       kind: "message",
@@ -720,7 +711,7 @@ class AnnouncementModalVariant1Properties$Type extends MessageType5 {
             return require("help_article").HelpArticle;
           }
     };
-    items[14] = {
+    items[13] = {
       no: 19,
       name: "header_localized",
       kind: "message",
@@ -728,7 +719,15 @@ class AnnouncementModalVariant1Properties$Type extends MessageType5 {
             return require("localized_string").LocalizedString;
           }
     };
-    obj = { no: 20, name: "subheader_localized", kind: "message", T: null };
+    items[14] = {
+      no: 20,
+      name: "subheader_localized",
+      kind: "message",
+      T() {
+            return require("localized_string").LocalizedString;
+          }
+    };
+    obj = { no: 21, name: "modal_top_pill_localized", kind: "message", T: null };
     class T {
       constructor() {
         return closure_1_0(closure_1_1[2]).LocalizedString;
@@ -736,23 +735,24 @@ class AnnouncementModalVariant1Properties$Type extends MessageType5 {
     }
     obj.T = T;
     items[15] = obj;
-    items[16] = {
-      no: 21,
-      name: "modal_top_pill_localized",
+    items[16] = { no: 7, name: "dismiss_key", kind: "scalar", T: 9 };
+    items[17] = { no: 12, name: "body", kind: "scalar", T: 9 };
+    items[18] = {
+      no: 5,
+      name: "feature_cards",
       kind: "message",
+      repeat: 1,
       T() {
-            return require("localized_string").LocalizedString;
+            return object;
           }
     };
-    items[17] = { no: 7, name: "dismiss_key", kind: "scalar", T: 9 };
-    items[18] = { no: 12, name: "body", kind: "scalar", T: 9 };
     tmp1 = new tmp("discord_protos.premium_marketing.v1.AnnouncementModalVariant1Properties", items, T);
     return tmp1;
   }
 }
 const prototype5 = AnnouncementModalVariant1Properties$Type.prototype;
 prototype5["create"] = function create(partialSettings) {
-  const obj = { header: "", subheader: "", videoLink: "", helpArticleId: "", featureCards: [], heroArtVideoLinkLightTheme: "", heroArtImageLinkDarkTheme: "", heroArtImageLinkLightTheme: "", modalTopPill: "", heroArtVideoSubtitles: [], dismissKey: "", body: "" };
+  const obj = { header: "", subheader: "", videoLink: "", helpArticleId: "", heroArtVideoLinkLightTheme: "", heroArtImageLinkDarkTheme: "", heroArtImageLinkLightTheme: "", modalTopPill: "", heroArtVideoSubtitles: [], dismissKey: "", body: "", featureCards: [] };
   const _Object = Object;
   _Object.defineProperty(obj, _mod1197.MESSAGE_TYPE, { enumerable: false, value: this });
   if (undefined !== partialSettings) {
@@ -791,89 +791,89 @@ prototype5["internalBinaryWrite"] = function internalBinaryWrite(header, tag, wr
     tag.tag(4, _mod1197.WireType.LengthDelimited).string(header.helpArticleId);
     const tagResult3 = tag.tag(4, _mod1197.WireType.LengthDelimited);
   }
-  let num5 = 0;
-  if (0 < header.featureCards.length) {
-    do {
-      let tagResult4 = tag.tag(5, _mod1197.WireType.LengthDelimited);
-      let internalBinaryWriteResult = object.internalBinaryWrite(header.featureCards[num5], tagResult4.fork(), writeUnknownFields);
-      let joined = internalBinaryWriteResult.join();
-      num5 = num5 + 1;
-      length = header.featureCards.length;
-    } while (num5 < length);
-  }
   if (header.button) {
     const CTAButton = cta_button.CTAButton;
-    const tagResult5 = tag.tag(6, _mod1197.WireType.LengthDelimited);
-    const joined1 = CTAButton.internalBinaryWrite(header.button, tag.tag(6, _mod1197.WireType.LengthDelimited).fork(), writeUnknownFields).join();
-    const internalBinaryWriteResult1 = CTAButton.internalBinaryWrite(header.button, tag.tag(6, _mod1197.WireType.LengthDelimited).fork(), writeUnknownFields);
+    const tagResult4 = tag.tag(6, _mod1197.WireType.LengthDelimited);
+    const joined = CTAButton.internalBinaryWrite(header.button, tag.tag(6, _mod1197.WireType.LengthDelimited).fork(), writeUnknownFields).join();
+    const internalBinaryWriteResult = CTAButton.internalBinaryWrite(header.button, tag.tag(6, _mod1197.WireType.LengthDelimited).fork(), writeUnknownFields);
   }
   if ("" !== header.heroArtVideoLinkLightTheme) {
     tag.tag(8, _mod1197.WireType.LengthDelimited).string(header.heroArtVideoLinkLightTheme);
-    const tagResult6 = tag.tag(8, _mod1197.WireType.LengthDelimited);
+    const tagResult5 = tag.tag(8, _mod1197.WireType.LengthDelimited);
   }
   if ("" !== header.heroArtImageLinkDarkTheme) {
     tag.tag(9, _mod1197.WireType.LengthDelimited).string(header.heroArtImageLinkDarkTheme);
-    const tagResult7 = tag.tag(9, _mod1197.WireType.LengthDelimited);
+    const tagResult6 = tag.tag(9, _mod1197.WireType.LengthDelimited);
   }
   if ("" !== header.heroArtImageLinkLightTheme) {
     tag.tag(10, _mod1197.WireType.LengthDelimited).string(header.heroArtImageLinkLightTheme);
-    const tagResult8 = tag.tag(10, _mod1197.WireType.LengthDelimited);
+    const tagResult7 = tag.tag(10, _mod1197.WireType.LengthDelimited);
   }
   if ("" !== header.modalTopPill) {
     tag.tag(11, _mod1197.WireType.LengthDelimited).string(header.modalTopPill);
-    const tagResult9 = tag.tag(11, _mod1197.WireType.LengthDelimited);
+    const tagResult8 = tag.tag(11, _mod1197.WireType.LengthDelimited);
   }
-  let num11 = 0;
+  let num10 = 0;
   if (0 < header.heroArtVideoSubtitles.length) {
     do {
-      let tagResult10 = tag.tag(13, _mod1197.WireType.LengthDelimited);
-      let internalBinaryWriteResult2 = variant1StorageType.internalBinaryWrite(header.heroArtVideoSubtitles[num11], tagResult10.fork(), writeUnknownFields);
-      let joined2 = internalBinaryWriteResult2.join();
-      num11 = num11 + 1;
-      length2 = header.heroArtVideoSubtitles.length;
-    } while (num11 < length2);
+      let tagResult9 = tag.tag(13, _mod1197.WireType.LengthDelimited);
+      let internalBinaryWriteResult1 = variant1StorageType.internalBinaryWrite(header.heroArtVideoSubtitles[num10], tagResult9.fork(), writeUnknownFields);
+      let joined1 = internalBinaryWriteResult1.join();
+      num10 = num10 + 1;
+      length = header.heroArtVideoSubtitles.length;
+    } while (num10 < length);
   }
   if (header.storage) {
-    const tagResult11 = tag.tag(14, _mod1197.WireType.LengthDelimited);
-    const joined3 = closure_4.internalBinaryWrite(header.storage, tag.tag(14, _mod1197.WireType.LengthDelimited).fork(), writeUnknownFields).join();
-    const internalBinaryWriteResult3 = closure_4.internalBinaryWrite(header.storage, tag.tag(14, _mod1197.WireType.LengthDelimited).fork(), writeUnknownFields);
+    const tagResult10 = tag.tag(14, _mod1197.WireType.LengthDelimited);
+    const joined2 = closure_4.internalBinaryWrite(header.storage, tag.tag(14, _mod1197.WireType.LengthDelimited).fork(), writeUnknownFields).join();
+    const internalBinaryWriteResult2 = closure_4.internalBinaryWrite(header.storage, tag.tag(14, _mod1197.WireType.LengthDelimited).fork(), writeUnknownFields);
   }
   if (header.disclaimer) {
-    const tagResult12 = tag.tag(15, _mod1197.WireType.LengthDelimited);
-    const joined4 = subtitleType.internalBinaryWrite(header.disclaimer, tag.tag(15, _mod1197.WireType.LengthDelimited).fork(), writeUnknownFields).join();
-    const internalBinaryWriteResult4 = subtitleType.internalBinaryWrite(header.disclaimer, tag.tag(15, _mod1197.WireType.LengthDelimited).fork(), writeUnknownFields);
+    const tagResult11 = tag.tag(15, _mod1197.WireType.LengthDelimited);
+    const joined3 = subtitleType.internalBinaryWrite(header.disclaimer, tag.tag(15, _mod1197.WireType.LengthDelimited).fork(), writeUnknownFields).join();
+    const internalBinaryWriteResult3 = subtitleType.internalBinaryWrite(header.disclaimer, tag.tag(15, _mod1197.WireType.LengthDelimited).fork(), writeUnknownFields);
   }
   if (header.helpArticle) {
     const HelpArticle = help_article.HelpArticle;
-    const tagResult13 = tag.tag(18, _mod1197.WireType.LengthDelimited);
-    const joined5 = HelpArticle.internalBinaryWrite(header.helpArticle, tag.tag(18, _mod1197.WireType.LengthDelimited).fork(), writeUnknownFields).join();
-    const internalBinaryWriteResult5 = HelpArticle.internalBinaryWrite(header.helpArticle, tag.tag(18, _mod1197.WireType.LengthDelimited).fork(), writeUnknownFields);
+    const tagResult12 = tag.tag(18, _mod1197.WireType.LengthDelimited);
+    const joined4 = HelpArticle.internalBinaryWrite(header.helpArticle, tag.tag(18, _mod1197.WireType.LengthDelimited).fork(), writeUnknownFields).join();
+    const internalBinaryWriteResult4 = HelpArticle.internalBinaryWrite(header.helpArticle, tag.tag(18, _mod1197.WireType.LengthDelimited).fork(), writeUnknownFields);
   }
   if (header.headerLocalized) {
     const LocalizedString = localized_string.LocalizedString;
-    const tagResult14 = tag.tag(19, _mod1197.WireType.LengthDelimited);
-    const joined6 = LocalizedString.internalBinaryWrite(header.headerLocalized, tag.tag(19, _mod1197.WireType.LengthDelimited).fork(), writeUnknownFields).join();
-    const internalBinaryWriteResult6 = LocalizedString.internalBinaryWrite(header.headerLocalized, tag.tag(19, _mod1197.WireType.LengthDelimited).fork(), writeUnknownFields);
+    const tagResult13 = tag.tag(19, _mod1197.WireType.LengthDelimited);
+    const joined5 = LocalizedString.internalBinaryWrite(header.headerLocalized, tag.tag(19, _mod1197.WireType.LengthDelimited).fork(), writeUnknownFields).join();
+    const internalBinaryWriteResult5 = LocalizedString.internalBinaryWrite(header.headerLocalized, tag.tag(19, _mod1197.WireType.LengthDelimited).fork(), writeUnknownFields);
   }
   if (header.subheaderLocalized) {
     const LocalizedString2 = localized_string.LocalizedString;
-    const tagResult15 = tag.tag(20, _mod1197.WireType.LengthDelimited);
-    const joined7 = LocalizedString2.internalBinaryWrite(header.subheaderLocalized, tag.tag(20, _mod1197.WireType.LengthDelimited).fork(), writeUnknownFields).join();
-    const internalBinaryWriteResult7 = LocalizedString2.internalBinaryWrite(header.subheaderLocalized, tag.tag(20, _mod1197.WireType.LengthDelimited).fork(), writeUnknownFields);
+    const tagResult14 = tag.tag(20, _mod1197.WireType.LengthDelimited);
+    const joined6 = LocalizedString2.internalBinaryWrite(header.subheaderLocalized, tag.tag(20, _mod1197.WireType.LengthDelimited).fork(), writeUnknownFields).join();
+    const internalBinaryWriteResult6 = LocalizedString2.internalBinaryWrite(header.subheaderLocalized, tag.tag(20, _mod1197.WireType.LengthDelimited).fork(), writeUnknownFields);
   }
   if (header.modalTopPillLocalized) {
     const LocalizedString3 = localized_string.LocalizedString;
-    const tagResult16 = tag.tag(21, _mod1197.WireType.LengthDelimited);
-    const joined8 = LocalizedString3.internalBinaryWrite(header.modalTopPillLocalized, tag.tag(21, _mod1197.WireType.LengthDelimited).fork(), writeUnknownFields).join();
-    const internalBinaryWriteResult8 = LocalizedString3.internalBinaryWrite(header.modalTopPillLocalized, tag.tag(21, _mod1197.WireType.LengthDelimited).fork(), writeUnknownFields);
+    const tagResult15 = tag.tag(21, _mod1197.WireType.LengthDelimited);
+    const joined7 = LocalizedString3.internalBinaryWrite(header.modalTopPillLocalized, tag.tag(21, _mod1197.WireType.LengthDelimited).fork(), writeUnknownFields).join();
+    const internalBinaryWriteResult7 = LocalizedString3.internalBinaryWrite(header.modalTopPillLocalized, tag.tag(21, _mod1197.WireType.LengthDelimited).fork(), writeUnknownFields);
   }
   if ("" !== header.dismissKey) {
     tag.tag(7, _mod1197.WireType.LengthDelimited).string(header.dismissKey);
-    const tagResult17 = tag.tag(7, _mod1197.WireType.LengthDelimited);
+    const tagResult16 = tag.tag(7, _mod1197.WireType.LengthDelimited);
   }
   if ("" !== header.body) {
     tag.tag(12, _mod1197.WireType.LengthDelimited).string(header.body);
-    const tagResult18 = tag.tag(12, _mod1197.WireType.LengthDelimited);
+    const tagResult17 = tag.tag(12, _mod1197.WireType.LengthDelimited);
+  }
+  let num19 = 0;
+  if (0 < header.featureCards.length) {
+    do {
+      let tagResult18 = tag.tag(5, _mod1197.WireType.LengthDelimited);
+      let internalBinaryWriteResult8 = object.internalBinaryWrite(header.featureCards[num19], tagResult18.fork(), writeUnknownFields);
+      let joined8 = internalBinaryWriteResult8.join();
+      num19 = num19 + 1;
+      length2 = header.featureCards.length;
+    } while (num19 < length2);
   }
   let onWrite = writeUnknownFields.writeUnknownFields;
   if (false !== onWrite) {

@@ -1,14 +1,14 @@
-// === Module 19585: useControlsTranslation ===
+// === Module 19761: useControlsTranslation ===
 
-// Module 19585 (useControlsTranslation)
-import _mod1655 from "module_1655" /* 1655 */;
-import spring_spring from "spring/spring" /* 5645 */;
-import VoicePanelStateContextDefault from "VoicePanelStateContext" /* 11791 */;
+// Module 19761 (useControlsTranslation)
+import _mod1656 from "module_1656" /* 1656 */;
+import spring_spring from "spring/spring" /* 5681 */;
+import VoicePanelStateContextDefault from "VoicePanelStateContext" /* 11423 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
-const MODE_CHANGE_PHYSICS = fn(11792).MODE_CHANGE_PHYSICS;
-const CALL_TILE_GUTTER = fn(11795).CALL_TILE_GUTTER;
+const MODE_CHANGE_PHYSICS = fn(11424).MODE_CHANGE_PHYSICS;
+const CALL_TILE_GUTTER = fn(11427).CALL_TILE_GUTTER;
 let closure_6 = { code: "(function useControlsTranslationTsx1(){let[withSpring,wrapperSpecs,MODE_CHANGE_PHYSICS,useReducedMotion,CALL_TILE_GUTTER,viewHeight]=this.__closure;return{transform:[{translateX:withSpring(wrapperSpecs.get().x,MODE_CHANGE_PHYSICS)},{translateY:withSpring(!useReducedMotion.get()&&wrapperSpecs.get().hidden?wrapperSpecs.get().height+CALL_TILE_GUTTER+viewHeight.get():wrapperSpecs.get().y,MODE_CHANGE_PHYSICS)}]};})" };
 const size = fn(2);
 const result = size.fileFinishedImporting("modules/voice_panel/native/hooks/useControlsTranslation.tsx");
@@ -42,5 +42,5 @@ export default function useControlsTranslation(arg0, arg1, arg2) {
   useControlsTranslationTsx1.__closure = items1;
   useControlsTranslationTsx1.__workletHash = 16744357992443;
   useControlsTranslationTsx1.__initData = tmp;
-  return _mod1655.useAnimatedStyle(useControlsTranslationTsx1);
+  return _mod1656.useAnimatedStyle(useControlsTranslationTsx1);
 };

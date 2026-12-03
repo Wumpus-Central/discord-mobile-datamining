@@ -1,9 +1,9 @@
-// === Module 14915: NewUserIcon ===
+// === Module 15440: NewUserIcon ===
 
-// Module 14915 (NewUserIcon)
+// Module 15440 (NewUserIcon)
 import nativeDefault from "native" /* 575 */;
-import BaseIconImage from "BaseIconImage" /* 5730 */;
-import _mod14916 from "module_14916" /* 14916 */;
+import BaseIconImage from "BaseIconImage" /* 5863 */;
+import _mod15441 from "module_15441" /* 15441 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
@@ -18,5 +18,5 @@ export function NewUserIcon(color) {
   }
   const merged = Object.assign(color, Object.assign({ style: 0, color: 0 }));
   const merged1 = Object.assign(merged);
-  return jsx(BaseIconImage.BaseIconImage, { source: _mod14916, color: INTERACTIVE_ICON_DEFAULT, style: color.style });
+  return jsx(BaseIconImage.BaseIconImage, { source: _mod15441, color: INTERACTIVE_ICON_DEFAULT, style: color.style });
 }

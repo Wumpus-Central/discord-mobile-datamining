@@ -1,15 +1,15 @@
-// === Module 17349: OrbCheckoutMenu ===
+// === Module 17517: OrbCheckoutMenu ===
 
-// Module 17349 (OrbCheckoutMenu)
-import asyncRequireImpl from "asyncRequireImpl" /* 2121 */;
-import ModalActionCreatorsDefault from "ModalActionCreators" /* 6131 */;
+// Module 17517 (OrbCheckoutMenu)
+import asyncRequireImpl from "asyncRequireImpl" /* 2122 */;
+import ModalActionCreatorsDefault from "ModalActionCreators" /* 5717 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
 const jsxProd = fn(21);
 ({ jsx: hasOwnProperty, jsxs: closure_6 } = jsxProd);
-const createStyles = fn(5044);
+const createStyles = fn(5151);
 let closure_7 = createStyles.createStyles({ textInput: { marginBottom: 16 }, title: { marginBottom: 8 } });
 const size = fn(2);
 const result = size.fileFinishedImporting("modules/virtual_currency/native/OrbCheckoutMenu.tsx");
@@ -27,13 +27,13 @@ export default function OrbCheckoutMenu() {
             closure_1_1(closure_1_2[7]).open("ORB_CHECKOUT_SUCCESS", { text: "Successfully redeemed item with Orbs" });
           }
       };
-      ModalActionCreatorsDefault.pushLazy(asyncRequireImpl(11618, dependencyMap.paths), obj2);
+      ModalActionCreatorsDefault.pushLazy(asyncRequireImpl(14539, dependencyMap.paths), obj2);
     }
   }, items);
   let obj = { children: null };
   const items1 = [
-    closure_5(value(5635).Text, { style: tmp.title, variant: "body-md/semibold", children: "Redeem SKU for Orbs" }),
-    closure_5(value(7275).TextInput, {
+    closure_5(value(5670).Text, { style: tmp.title, variant: "body-md/semibold", children: "Redeem SKU for Orbs" }),
+    closure_5(value(6869).TextInput, {
       containerStyle: tmp.textInput,
       label: "SKU ID",
       value,
@@ -42,9 +42,9 @@ export default function OrbCheckoutMenu() {
       },
       clearable: true
     }),
-    closure_5(value(5635).Text, { style: tmp.title, variant: "body-md/semibold", children: "Checkout will open with the orb price of the product, if it exists" }),
-    closure_5(value(5642).Button, { text: "Open Orbs Checkout", variant: "primary", onPress: callback, disabled: null == value })
+    closure_5(value(5670).Text, { style: tmp.title, variant: "body-md/semibold", children: "Checkout will open with the orb price of the product, if it exists" }),
+    closure_5(value(5684).Button, { text: "Open Orbs Checkout", variant: "primary", onPress: callback, disabled: null == value })
   ];
   obj.children = items1;
-  return closure_6(value(6146).Card, obj);
+  return closure_6(value(6758).Card, obj);
 };

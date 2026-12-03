@@ -1,8 +1,8 @@
-// === Module 18196: shouldShowActivityStatus ===
+// === Module 18363: shouldShowActivityStatus ===
 
-// Module 18196 (shouldShowActivityStatus)
+// Module 18363 (shouldShowActivityStatus)
 import Constants from "Constants" /* 1082 */;
-import ActivityTypes from "ActivityTypes" /* 6016 */;
+import ActivityTypes from "ActivityTypes" /* 5536 */;
 import size from "module_2" /* 2 */;
 
 const StatusTypes = Constants.StatusTypes;

@@ -1,17 +1,17 @@
-// === Module 13322: Tracking ===
+// === Module 13071: Tracking ===
 
-// Module 13322 (Tracking)
+// Module 13071 (Tracking)
 import v1 from "v1" /* 1270 */;
-import UserSettings from "UserSettings" /* 4869 */;
-import AppAnalyticsUtilsDefault from "AppAnalyticsUtils" /* 6014 */;
-import SearchUtils from "SearchUtils" /* 13302 */;
-import SearchSessionAnalyticsManagerDefault from "SearchSessionAnalyticsManager" /* 13323 */;
-import SmartSearchAnalyticsManagerDefault from "SmartSearchAnalyticsManager" /* 13325 */;
-import ChannelStore from "ChannelStore" /* 4893 */;
-import SearchQueryStore from "SearchQueryStore" /* 13309 */;
+import UserSettings from "UserSettings" /* 4976 */;
+import AppAnalyticsUtilsDefault from "AppAnalyticsUtils" /* 5533 */;
+import SearchUtils from "SearchUtils" /* 13057 */;
+import SearchSessionAnalyticsManagerDefault from "SearchSessionAnalyticsManager" /* 13072 */;
+import SmartSearchAnalyticsManagerDefault from "SmartSearchAnalyticsManager" /* 13075 */;
+import ChannelStore from "ChannelStore" /* 5000 */;
+import SearchQueryStore from "SearchQueryStore" /* 13064 */;
 
 require = fn;
-let closure_5 = fn(9019).SEARCH_HISTORY_TO_ANALYTICS_SEARCH_HISTORY;
+let closure_5 = fn(8994).SEARCH_HISTORY_TO_ANALYTICS_SEARCH_HISTORY;
 const Constants = fn(1071);
 ({ SearchTokenTypes: closure_6, AnalyticEvents: metroImportDefault } = Constants);
 const size = fn(2);

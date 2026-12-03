@@ -1,9 +1,9 @@
-// === Module 14746: conjurePreviewNativeSurfaces ===
+// === Module 14837: conjurePreviewNativeSurfaces ===
 
-// Module 14746 (conjurePreviewNativeSurfaces)
-import RpcCommandInterception from "RpcCommandInterception" /* 7650 */;
-import requestConjureDevicePermissions from "requestConjureDevicePermissions" /* 11474 */;
-import FramesStore from "FramesStore" /* 6937 */;
+// Module 14837 (conjurePreviewNativeSurfaces)
+import RpcCommandInterception from "RpcCommandInterception" /* 7696 */;
+import requestConjureDevicePermissions from "requestConjureDevicePermissions" /* 10616 */;
+import FramesStore from "FramesStore" /* 5346 */;
 
 const require = globalThis.__r;
 
@@ -67,14 +67,14 @@ function answerFor(cmd) {
       if (obj2.hasConjurePreviewGameCapture(applicationId)) {
         if (cmd.cmd === RPCCommands.CAPTURE_SCREEN) {
           const obj3 = { result: null, answered: "returned the selected game capture" };
-          obj = obj(14747);
+          obj = obj(14838);
           conjurePreviewGameCapture = obj.readConjurePreviewGameCapture(applicationId);
           obj3.result = conjurePreviewGameCapture;
           let obj4 = obj3;
         } else {
           obj4 = { result: null, answered: "screen capture allowed for the selected game capture" };
           const obj5 = { permissions: null };
-          const prop = obj(11476).CONJURE_DEVICE_PERMISSION_NAMES;
+          const prop = obj(10618).CONJURE_DEVICE_PERMISSION_NAMES;
           obj5.permissions = prop.map((permission) => {
             if ("screen_capture" === permission) {
               const obj2 = { permission, state: "granted" };
@@ -211,6 +211,9 @@ let obj = {
     return obj;
   },
   [RPCCommands.CAPTURE_SCREEN]: () => ({ result: { status: "permission_denied" }, answered: "denied; an agent may not capture the screen" }),
+  [RPCCommands.GET_LOCAL_CLIPS]: () => ({ result: { status: "permission_denied", clips: [] }, answered: "denied; an agent may not read local clips" }),
+  [RPCCommands.REQUEST_LOCAL_CLIPS_ACCESS]: () => ({ result: { status: "permission_denied" }, answered: "denied; an agent may not grant local clips access" }),
+  [RPCCommands.READ_LOCAL_CLIP_VIDEO]: () => ({ result: { status: "permission_denied" }, answered: "denied; an agent may not read local clips" }),
   [RPCCommands.SELECT_VOICE_CHANNEL]: (args) => {
     const channel_id = args.args.channel_id;
     let subject;
@@ -228,8 +231,8 @@ let obj = {
   [RPCCommands.HIDE_TOOLTIP]: () => ({ result: { hidden: true }, answered: "hidden" }),
   [RPCCommands.OPEN_MEDIA_VIEWER]: () => ({ result: { opened: true }, answered: "opened" }),
   [RPCCommands.SHOW_TOAST]: () => ({ result: { shown: true }, answered: "shown" }),
-  [RPCCommands.OPEN_INVITE_DIALOG]: () => ({ result: "code", answered: 1182482911 }),
-  [RPCCommands.OPEN_SHARE_MOMENT_DIALOG]: () => ({ result: "code", answered: 1182482911 })
+  [RPCCommands.OPEN_INVITE_DIALOG]: () => ({ result: "color", answered: null }),
+  [RPCCommands.OPEN_SHARE_MOMENT_DIALOG]: () => ({ result: "color", answered: null })
 };
 let closure_7 = {
   drain() {
@@ -268,7 +271,7 @@ export function beginNativeSurfaceSessionForFrame(iframeId, beneathBatches) {
     } else {
       tmp9 = null;
     }
-    let result = obj2(7650).setRpcCommandInterceptor(tmp9);
+    let result = obj2(7696).setRpcCommandInterceptor(tmp9);
     const obj3 = {
       iframeId,
       drain() {

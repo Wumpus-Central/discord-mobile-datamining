@@ -1,9 +1,9 @@
-// === Module 9707: UserSquareIcon ===
+// === Module 10014: UserSquareIcon ===
 
-// Module 9707 (UserSquareIcon)
+// Module 10014 (UserSquareIcon)
 import nativeDefault from "native" /* 575 */;
-import BaseIconImage from "BaseIconImage" /* 5730 */;
-import _mod9708 from "module_9708" /* 9708 */;
+import BaseIconImage from "BaseIconImage" /* 5863 */;
+import _mod10015 from "module_10015" /* 10015 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
@@ -18,5 +18,5 @@ export function UserSquareIcon(color) {
   }
   const merged = Object.assign(color, Object.assign({ style: 0, color: 0 }));
   const merged1 = Object.assign(merged);
-  return jsx(BaseIconImage.BaseIconImage, { source: _mod9708, color: INTERACTIVE_ICON_DEFAULT, style: color.style });
+  return jsx(BaseIconImage.BaseIconImage, { source: _mod10015, color: INTERACTIVE_ICON_DEFAULT, style: color.style });
 }

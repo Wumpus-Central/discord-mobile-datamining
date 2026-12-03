@@ -1,11 +1,11 @@
-// === Module 8387: SessionAdGenerator ===
+// === Module 9631: SessionAdGenerator ===
 
-// Module 8387 (SessionAdGenerator)
+// Module 9631 (SessionAdGenerator)
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import DurationsDefault from "Durations" /* 1088 */;
 import SentryUtilsDefault from "SentryUtils" /* 1243 */;
 import v1 from "v1" /* 1270 */;
-import SessionUtils from "SessionUtils" /* 8388 */;
+import SessionUtils from "SessionUtils" /* 9632 */;
 
 require = fn;
 let closure_3 = 12 * DurationsDefault.Millis.HOUR;

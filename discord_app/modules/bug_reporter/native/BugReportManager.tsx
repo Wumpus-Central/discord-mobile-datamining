@@ -1,10 +1,10 @@
-// === Module 10733: BugReportManager ===
+// === Module 10798: BugReportManager ===
 
-// Module 10733 (BugReportManager)
-import NativePermissionManagerModuleDefault from "NativePermissionManagerModule" /* 7880 */;
+// Module 10798 (BugReportManager)
+import NativePermissionManagerModuleDefault from "NativePermissionManagerModule" /* 6500 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import DeveloperOptionsStore from "DeveloperOptionsStore" /* 1362 */;
-import AutomaticLifecycleManager from "AutomaticLifecycleManager" /* 7476 */;
+import AutomaticLifecycleManager from "AutomaticLifecycleManager" /* 7519 */;
 
 const require = fn;
 function showNotification(uri) {
@@ -128,10 +128,10 @@ function showNotification(uri) {
             }
             closure_128_0 = tmp7;
             BUG_REPORTER = constants.BUG_REPORTER;
-            notificationDuration = tmp2(10628).getNotificationDuration(BUG_REPORTER);
-            const obj5 = tmp2(10628);
+            notificationDuration = tmp2(10688).getNotificationDuration(BUG_REPORTER);
+            const obj5 = tmp2(10688);
             const obj11 = { type: BUG_REPORTER, duration: notificationDuration, key: null, image: null, imageUri: null, onDismiss: null, inAppNotificationId: null };
-            const obj6 = tmp3(10630);
+            const obj6 = tmp3(10690);
             obj11.key = tmp2(1270).v4();
             obj11.image = closure_128_0;
             uri = undefined;
@@ -169,7 +169,7 @@ function showNotification(uri) {
 get_ActivityIndicator = fn(17);
 const NativeModules = get_ActivityIndicator.NativeModules;
 const InAppNotificationTypes = fn(1071).InAppNotificationTypes;
-const NativePermissionStatus = fn(7873).NativePermissionStatus;
+const NativePermissionStatus = fn(6486).NativePermissionStatus;
 const nativeEventEmitter = new get_ActivityIndicator.NativeEventEmitter(NativeModules.ScreenshotHelper);
 class BugReportManager extends tmp4 {
 }

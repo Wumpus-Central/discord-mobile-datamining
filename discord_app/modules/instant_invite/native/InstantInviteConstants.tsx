@@ -1,6 +1,6 @@
-// === Module 10436: InstantInviteConstants ===
+// === Module 10504: InstantInviteConstants ===
 
-// Module 10436 (InstantInviteConstants)
+// Module 10504 (InstantInviteConstants)
 import size from "module_2" /* 2 */;
 
 const obj = { TWITTER: "twitter", WHATSAPP: "whatsapp", GMAIL: "googlegmail", LINE: "line", MESSENGER: "fb-messenger", TELEGRAM: "tg" };

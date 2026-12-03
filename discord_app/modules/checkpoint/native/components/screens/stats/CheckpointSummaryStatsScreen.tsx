@@ -1,33 +1,33 @@
-// === Module 12921: CheckpointSummaryStatsScreen ===
+// === Module 12664: CheckpointSummaryStatsScreen ===
 
-// Module 12921 (CheckpointSummaryStatsScreen)
+// Module 12664 (CheckpointSummaryStatsScreen)
 import initialize from "initialize" /* 504 */;
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1112 */;
 import AvatarUtilsDefault from "AvatarUtils" /* 1414 */;
-import useWindowDimensionsDefault from "useWindowDimensions" /* 1496 */;
-import _modDef3464 from "module_3464" /* 3464 */;
-import _modDef3496 from "module_3496" /* 3496 */;
-import UnicodeEmojisDefault from "UnicodeEmojis" /* 4990 */;
-import Text_Text from "Text/Text" /* 5635 */;
-import FastImageDefault from "FastImage" /* 5731 */;
-import CheckpointCardColors from "CheckpointCardColors" /* 6423 */;
-import CheckpointStatsUtils from "CheckpointStatsUtils" /* 6769 */;
-import GuildIcon from "GuildIcon" /* 7053 */;
-import EmojiDefault from "Emoji" /* 7489 */;
-import UnknownGameIcon from "UnknownGameIcon" /* 8059 */;
-import useMeasuredLayoutDefault from "useMeasuredLayout" /* 8488 */;
-import FlagIcon from "FlagIcon" /* 9792 */;
-import CheckpointScreen from "CheckpointScreen" /* 12859 */;
-import CheckpointStatNumberDefault from "CheckpointStatNumber" /* 12860 */;
-import CheckpointTextDefault from "CheckpointText" /* 12861 */;
-import useIsCheckpointWideDefault from "useIsCheckpointWide" /* 12869 */;
-import CheckpointNumberUtils from "CheckpointNumberUtils" /* 12891 */;
-import CheckpointDisplayTextDefault from "CheckpointDisplayText" /* 12897 */;
-import CheckpointRecapCard from "CheckpointRecapCard" /* 12922 */;
+import useWindowDimensionsDefault from "useWindowDimensions" /* 1497 */;
+import _modDef3541 from "module_3541" /* 3541 */;
+import _modDef3573 from "module_3573" /* 3573 */;
+import UnicodeEmojisDefault from "UnicodeEmojis" /* 5097 */;
+import Text_Text from "Text/Text" /* 5670 */;
+import FastImageDefault from "FastImage" /* 5864 */;
+import CheckpointCardColors from "CheckpointCardColors" /* 6103 */;
+import CheckpointStatsUtils from "CheckpointStatsUtils" /* 6449 */;
+import GuildIcon from "GuildIcon" /* 6609 */;
+import EmojiDefault from "Emoji" /* 7532 */;
+import UnknownGameIcon from "UnknownGameIcon" /* 8113 */;
+import useMeasuredLayoutDefault from "useMeasuredLayout" /* 8762 */;
+import FlagIcon from "FlagIcon" /* 10936 */;
+import CheckpointScreen from "CheckpointScreen" /* 12602 */;
+import CheckpointStatNumberDefault from "CheckpointStatNumber" /* 12603 */;
+import CheckpointTextDefault from "CheckpointText" /* 12604 */;
+import useIsCheckpointWideDefault from "useIsCheckpointWide" /* 12612 */;
+import CheckpointNumberUtils from "CheckpointNumberUtils" /* 12634 */;
+import CheckpointDisplayTextDefault from "CheckpointDisplayText" /* 12640 */;
+import CheckpointRecapCard from "CheckpointRecapCard" /* 12665 */;
 import noop from "module_19" /* 19 */;
-import AccessibilityStore from "AccessibilityStore" /* 5045 */;
-import CheckpointStore from "CheckpointStore" /* 12629 */;
+import AccessibilityStore from "AccessibilityStore" /* 5152 */;
+import CheckpointStore from "CheckpointStore" /* 12369 */;
 
 const GuildIconDefault = GuildIcon;
 const CheckpointScreenDefault = CheckpointScreen;
@@ -72,7 +72,7 @@ function GlobalSummaryStats() {
   const items3 = [noDataDescriptionText, { color: obj2.getCardColors(obj3.getCharacterCardColorPalette(stateFromStores)).primaryBackgroundColor }];
   obj7.style = items3;
   const intl = util.intl;
-  obj7.children = intl.string(_modDef3496["GL+yOs"]);
+  obj7.children = intl.string(_modDef3573["GL+yOs"]);
   obj6.children = React5(CheckpointTextDefault, obj7);
   items2[1] = React5(View, obj6);
   obj5.children = items2;
@@ -166,11 +166,11 @@ function UserSummaryStats(stats) {
   let tmp27Result6 = React5(UnknownGameIcon.UnknownGameIcon, { size: "md", color: primaryBackgroundColor });
   const intl = util.intl;
   const tmp11 = useMeasuredLayoutDefault();
-  const stringResult = intl.string(_modDef3496.s4qVni);
+  const stringResult = intl.string(_modDef3573.s4qVni);
   const intl2 = util.intl;
-  const toLocaleUpperCaseResult = intl.string(_modDef3496.s4qVni).toLocaleUpperCase();
+  const toLocaleUpperCaseResult = intl.string(_modDef3573.s4qVni).toLocaleUpperCase();
   let icon;
-  const stringResult1 = intl2.string(_modDef3464.y4M1na);
+  const stringResult1 = intl2.string(_modDef3541.y4M1na);
   if (first != null) {
     icon = first.guild.icon;
   }
@@ -277,7 +277,7 @@ function UserSummaryStats(stats) {
   const obj19 = { style: items3, children: null };
   const obj20 = { style: wideLeftStat, label: null, statType: "voice", value: null, color: null };
   const intl3 = util.intl;
-  obj20.label = intl3.string(_modDef3496.MSrV9z);
+  obj20.label = intl3.string(_modDef3573.MSrV9z);
   let num6;
   if (voice != null) {
     num6 = voice.totalVoiceMinutes;
@@ -290,7 +290,7 @@ function UserSummaryStats(stats) {
   const items9 = [React5(NumberStat, obj20), ];
   const obj21 = { style: wideRightStat, label: null, statType: "messages", value: null, color: null };
   const intl4 = util.intl;
-  obj21.label = intl4.string(_modDef3496.hhh11L);
+  obj21.label = intl4.string(_modDef3573.hhh11L);
   let num7;
   if (messages != null) {
     num7 = messages.numMessagesSent;
@@ -306,7 +306,7 @@ function UserSummaryStats(stats) {
   const obj22 = { style: items3, children: null };
   const obj23 = { style: wideLeftStat, label: null, statType: "topServerDays", value: null, color: null };
   const intl5 = util.intl;
-  obj23.label = intl5.string(_modDef3496["f5S+pt"]);
+  obj23.label = intl5.string(_modDef3573["f5S+pt"]);
   let num8;
   if (first != null) {
     num8 = first.numDaysInteracted;
@@ -319,12 +319,12 @@ function UserSummaryStats(stats) {
   const items11 = [React5(NumberStat, obj23), ];
   const obj24 = { style: wideRightStat, singleLine: tmp4, label: null, name: null, color: null, icon: null };
   const intl6 = util.intl;
-  obj24.label = intl6.string(_modDef3464["8XPMJj"]);
+  obj24.label = intl6.string(_modDef3541["8XPMJj"]);
   if (null != first) {
     let name = first.guild.name;
   } else {
     const intl7 = util.intl;
-    name = intl7.string(_modDef3496.GultYJ);
+    name = intl7.string(_modDef3573.GultYJ);
   }
   obj24.name = name;
   obj24.color = primaryBackgroundColor;
@@ -335,7 +335,7 @@ function UserSummaryStats(stats) {
   const obj25 = { style: items3, children: null };
   const obj26 = { style: wideLeftStat, label: null, statType: "emoji", value: null, color: null };
   const intl8 = util.intl;
-  obj26.label = intl8.string(_modDef3496.xVSlv3);
+  obj26.label = intl8.string(_modDef3573.xVSlv3);
   let num9;
   if (emojis != null) {
     num9 = emojis.numEmojisSent;
@@ -348,7 +348,7 @@ function UserSummaryStats(stats) {
   const items12 = [React5(NumberStat, obj26), ];
   const obj27 = { style: wideRightStat, singleLine: tmp4, label: null, name: null, color: null, icon: null };
   const intl9 = util.intl;
-  obj27.label = intl9.string(_modDef3464["3sARW7"]);
+  obj27.label = intl9.string(_modDef3541["3sARW7"]);
   if (null == first1) {
     const intl10 = util.intl;
     let stringResult2 = intl10.string(util.t.PoWNfe);
@@ -379,7 +379,7 @@ function UserSummaryStats(stats) {
   const obj29 = { style: items3, children: null };
   const obj30 = { style: wideLeftStat, label: null, statType: "gameDays", value: null, color: null };
   const intl11 = util.intl;
-  obj30.label = intl11.string(_modDef3496.y2Y1DD);
+  obj30.label = intl11.string(_modDef3573.y2Y1DD);
   let num10;
   if (games != null) {
     num10 = games.totalDaysPlayed;
@@ -392,7 +392,7 @@ function UserSummaryStats(stats) {
   const items13 = [React5(NumberStat, obj30), ];
   const obj31 = { style: wideRightStat, singleLine: tmp4, label: null, name: null, color: null, icon: null };
   const intl12 = util.intl;
-  obj31.label = intl12.string(_modDef3464.RbT4Zq);
+  obj31.label = intl12.string(_modDef3541.RbT4Zq);
   if (null != game) {
     let name2 = game.name;
   } else {
@@ -461,7 +461,7 @@ function ItemStat(arg0) {
   return React6(View, obj);
 }
 const View = fn(17).View;
-const CheckpointConstants = fn(6397);
+const CheckpointConstants = fn(6079);
 ({ CHECKPOINT_PRIMARY: metroImportDefault, CHECKPOINT_CONTROL_SIZE, CHECKPOINT_NAV_HEIGHT } = CheckpointConstants);
 const jsxProd = fn(21);
 ({ jsx: closure_8, jsxs: closure_9 } = jsxProd);
@@ -471,7 +471,7 @@ const PX_32 = nativeDefault.space.PX_32;
 let sum = CHECKPOINT_CONTROL_SIZE + nativeDefault.space.PX_16;
 const PX_242 = nativeDefault.space.PX_24;
 let closure_14 = CHECKPOINT_NAV_HEIGHT + nativeDefault.space.PX_24;
-const createStyles = fn(5044);
+const createStyles = fn(5151);
 let obj2 = { container: { width: "100%", maxWidth: 400, alignSelf: "center", flexGrow: 1, alignItems: "center", justifyContent: "center", gap: PX_24, paddingBottom: sum }, noDataContainer: { justifyContent: "center", gap: PX_32 }, noDataWideContainer: { flexDirection: "row", maxWidth: "100%" }, heading: { alignSelf: "stretch", gap: nativeDefault.space.PX_8 }, headingLabel: null, wideContainer: null, wideCardClearControls: null, wideHeading: null, wideStats: null, wideStatsExpanded: null, wideRow: null, wideLeftStat: null, wideRightStat: null, stats: null, noDataDescription: null, noDataDescriptionText: null, row: null, stat: null, statNumber: null, item: null, itemName: null, itemIcon: null, guildAcronym: null, emoji: null, textEmoji: null };
 let obj3 = { alignSelf: "stretch", gap: nativeDefault.space.PX_8 };
 obj2.headingLabel = { flexDirection: "row", alignItems: "center", gap: nativeDefault.space.PX_4 };

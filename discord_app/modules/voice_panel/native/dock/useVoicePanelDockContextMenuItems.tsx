@@ -1,18 +1,18 @@
-// === Module 18212: useVoicePanelDockContextMenuItems ===
+// === Module 18379: useVoicePanelDockContextMenuItems ===
 
-// Module 18212 (useVoicePanelDockContextMenuItems)
+// Module 18379 (useVoicePanelDockContextMenuItems)
 import ComponentDispatchUtils from "ComponentDispatchUtils" /* 1107 */;
 import util from "util" /* 1112 */;
-import _modDef3432 from "module_3432" /* 3432 */;
-import UserPlusIcon from "UserPlusIcon" /* 5734 */;
-import ChatIcon from "ChatIcon" /* 7138 */;
-import SettingsIcon from "SettingsIcon" /* 10456 */;
-import VideoIcon2 from "VideoIcon" /* 10641 */;
-import VideoSlashIcon from "VideoSlashIcon" /* 14959 */;
-import trackVoicePanelTabOpened from "trackVoicePanelTabOpened" /* 18218 */;
-import MobilePhoneXIcon from "MobilePhoneXIcon" /* 18219 */;
-import MobilePhoneShareIcon2 from "MobilePhoneShareIcon" /* 18221 */;
-import ActivitiesIcon from "ActivitiesIcon" /* 18223 */;
+import _modDef3509 from "module_3509" /* 3509 */;
+import UserPlusIcon from "UserPlusIcon" /* 5867 */;
+import ChatIcon from "ChatIcon" /* 6696 */;
+import SettingsIcon from "SettingsIcon" /* 10521 */;
+import VideoIcon2 from "VideoIcon" /* 10709 */;
+import VideoSlashIcon from "VideoSlashIcon" /* 15479 */;
+import trackVoicePanelTabOpened from "trackVoicePanelTabOpened" /* 18385 */;
+import MobilePhoneXIcon from "MobilePhoneXIcon" /* 18386 */;
+import MobilePhoneShareIcon2 from "MobilePhoneShareIcon" /* 18388 */;
+import ActivitiesIcon from "ActivitiesIcon" /* 18390 */;
 import noop from "module_19" /* 19 */;
 
 const require = globalThis.__r;
@@ -127,7 +127,7 @@ export default function useVoicePanelDockContextMenuItems(id, arg1) {
         let onPress2 = closure_7;
         const intl2 = util.intl;
         const string = intl2.string;
-        const tmp23 = _modDef3432;
+        const tmp23 = _modDef3509;
         if (closure_7.isVideoEnabled) {
           let stringResult = string(tmp23.q0eP6a);
         } else {

@@ -1,10 +1,10 @@
-// === Module 20367: OrbsArcadeFetchManager ===
+// === Module 20548: OrbsArcadeFetchManager ===
 
-// Module 20367 (OrbsArcadeFetchManager)
+// Module 20548 (OrbsArcadeFetchManager)
 import DurationsDefault from "Durations" /* 1088 */;
-import OrbsArcadeActionCreators from "OrbsArcadeActionCreators" /* 16650 */;
-import OrbsArcadeStore from "OrbsArcadeStore" /* 16643 */;
-import AutomaticLifecycleManager from "AutomaticLifecycleManager" /* 7476 */;
+import OrbsArcadeActionCreators from "OrbsArcadeActionCreators" /* 16816 */;
+import OrbsArcadeStore from "OrbsArcadeStore" /* 16809 */;
+import AutomaticLifecycleManager from "AutomaticLifecycleManager" /* 7519 */;
 
 require = fn;
 const MINUTE = DurationsDefault.Millis.MINUTE;
@@ -62,13 +62,13 @@ class OrbsArcadeFetchManager extends tmp2 {
         }
         let result = !tmp4;
         if (!tmp4) {
-          const obj = applyArgumentsResult(16644);
-          result = obj.isOrbsArcadeEnrollmentOver(applyArgumentsResult(16645).orbsArcadeGameStateFromServer(game_state));
-          const obj2 = applyArgumentsResult(16645);
+          const obj = applyArgumentsResult(16810);
+          result = obj.isOrbsArcadeEnrollmentOver(applyArgumentsResult(16811).orbsArcadeGameStateFromServer(game_state));
+          const obj2 = applyArgumentsResult(16811);
         }
         if (tmp8) {
-          const orbsArcadeGames = applyArgumentsResult(16650).fetchOrbsArcadeGames();
-          const obj3 = applyArgumentsResult(16650);
+          const orbsArcadeGames = applyArgumentsResult(16816).fetchOrbsArcadeGames();
+          const obj3 = applyArgumentsResult(16816);
         }
         tmp8 = game.versionId !== game_state.game_version_id || result;
       }
@@ -123,7 +123,7 @@ class OrbsArcadeFetchManager extends tmp2 {
           applyArgumentsResult.boundaryRefetchTimerId = window.setTimeout(() => {
             closure_0.boundaryRefetchTimerId = null;
             closure_0.scheduledBoundaryAt = null;
-            const orbsArcadeGames = applyArgumentsResult(16650).fetchOrbsArcadeGames();
+            const orbsArcadeGames = applyArgumentsResult(16816).fetchOrbsArcadeGames();
           }, Math.min(diff + Math.floor(Math.random() * closure_5), DAY));
         }
       }

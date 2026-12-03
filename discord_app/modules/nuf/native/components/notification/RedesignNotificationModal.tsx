@@ -1,11 +1,11 @@
-// === Module 17727: RedesignNotificationModal ===
+// === Module 17894: RedesignNotificationModal ===
 
-// Module 17727 (RedesignNotificationModal)
+// Module 17894 (RedesignNotificationModal)
 import nativeDefault from "native" /* 575 */;
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1257 */;
-import NotificationPermissionUtil from "NotificationPermissionUtil" /* 13392 */;
-import PushNotificationActionCreators from "PushNotificationActionCreators" /* 13393 */;
-import NewUserPermissionsOnboardingDefault from "NewUserPermissionsOnboarding" /* 13690 */;
+import NotificationPermissionUtil from "NotificationPermissionUtil" /* 13144 */;
+import PushNotificationActionCreators from "PushNotificationActionCreators" /* 13145 */;
+import NewUserPermissionsOnboardingDefault from "NewUserPermissionsOnboarding" /* 13448 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
@@ -46,12 +46,12 @@ class RedesignNotificationModal {
   }
 }
 const View = fn(17).View;
-const PermissionStateType = fn(13390).PermissionStateType;
-const NotificationPermissionConstants = fn(13391);
+const PermissionStateType = fn(13138).PermissionStateType;
+const NotificationPermissionConstants = fn(13143);
 ({ EventActionLocation: closure_6, EventActionType: metroImportDefault } = NotificationPermissionConstants);
 const AnalyticEvents = fn(1071).AnalyticEvents;
 const jsx = fn(21).jsx;
-const createStyles = fn(5044);
+const createStyles = fn(5151);
 let obj2 = { container: { flex: 1, backgroundColor: nativeDefault.colors.BACKGROUND_BASE_LOW, paddingTop: nativeDefault.space.PX_48 } };
 const refs = createStyles.createStyles(obj2);
 const size = fn(2);

@@ -1,6 +1,6 @@
-// === Module 6959: WindowIdUtils ===
+// === Module 6584: WindowIdUtils ===
 
-// Module 6959 (WindowIdUtils)
+// Module 6584 (WindowIdUtils)
 import apply from "apply" /* 12 */;
 import size from "module_2" /* 2 */;
 

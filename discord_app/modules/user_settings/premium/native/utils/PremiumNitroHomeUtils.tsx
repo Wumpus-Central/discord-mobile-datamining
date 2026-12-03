@@ -1,6 +1,6 @@
-// === Module 9405: PremiumNitroHomeUtils ===
+// === Module 10195: PremiumNitroHomeUtils ===
 
-// Module 9405 (PremiumNitroHomeUtils)
+// Module 10195 (PremiumNitroHomeUtils)
 import Constants from "Constants" /* 1071 */;
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1257 */;
 import size from "module_2" /* 2 */;

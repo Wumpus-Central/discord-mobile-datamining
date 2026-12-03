@@ -1,11 +1,11 @@
-// === Module 19878: RelationshipManager ===
+// === Module 20056: RelationshipManager ===
 
-// Module 19878 (RelationshipManager)
+// Module 20056 (RelationshipManager)
 import Constants from "Constants" /* 1071 */;
 import util from "util" /* 1112 */;
-import shared from "shared" /* 5051 */;
-import RelationshipUtilsAll from "RelationshipUtils" /* 19879 */;
-import AutomaticLifecycleManager from "AutomaticLifecycleManager" /* 7476 */;
+import shared from "shared" /* 5158 */;
+import RelationshipUtilsAll from "RelationshipUtils" /* 20057 */;
+import AutomaticLifecycleManager from "AutomaticLifecycleManager" /* 7519 */;
 import size from "module_2" /* 2 */;
 
 function handleRelationshipAdd(relationship) {

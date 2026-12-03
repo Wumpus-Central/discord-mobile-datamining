@@ -1,14 +1,14 @@
-// === Module 16095: DisplayNameStylesColorSwatch ===
+// === Module 16303: DisplayNameStylesColorSwatch ===
 
-// Module 16095 (DisplayNameStylesColorSwatch)
+// Module 16303 (DisplayNameStylesColorSwatch)
 import _mod17 from "module_17" /* 17 */;
 import jsxProd from "jsxProd" /* 21 */;
 import nativeDefault from "native" /* 575 */;
 import utils_ColorUtils from "utils/ColorUtils" /* 1089 */;
 import DisplayNameEffect from "DisplayNameEffect" /* 1399 */;
-import LinearGradientDefault from "LinearGradient" /* 5599 */;
-import GummyStripesDefault from "GummyStripes" /* 16096 */;
-import createStyles from "createStyles" /* 5044 */;
+import LinearGradientDefault from "LinearGradient" /* 5697 */;
+import GummyStripesDefault from "GummyStripes" /* 16304 */;
+import createStyles from "createStyles" /* 5151 */;
 import size_mod from "module_2" /* 2 */;
 
 const View = _mod17.View;

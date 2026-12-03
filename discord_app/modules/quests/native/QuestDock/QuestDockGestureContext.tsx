@@ -1,22 +1,22 @@
-// === Module 16696: QuestDockGestureContext ===
+// === Module 16862: QuestDockGestureContext ===
 
-// Module 16696 (QuestDockGestureContext)
-import subscribeToWindowDimensionsDefault from "subscribeToWindowDimensions" /* 13006 */;
+// Module 16862 (QuestDockGestureContext)
+import subscribeToWindowDimensionsDefault from "subscribeToWindowDimensions" /* 12753 */;
 import noop from "module_19" /* 19 */;
-import QuestDockStore from "QuestDockStore" /* 16693 */;
+import QuestDockStore from "QuestDockStore" /* 16859 */;
 
 const require = fn;
-const QuestDockMode = fn(6872).QuestDockMode;
-const height = fn(16695).QUEST_DOCK_COLLAPSED_HEIGHT;
+const QuestDockMode = fn(6012).QuestDockMode;
+const height = fn(16861).QUEST_DOCK_COLLAPSED_HEIGHT;
 const jsx = fn(21).jsx;
 const obj = { questDockWrapperSpecs: null, windowDimensions: null, activeQuestDockMode: null, minExpandedContentHeight: null };
-let ReanimatedHelperTypes = fn(7430);
+let ReanimatedHelperTypes = fn(7343);
 obj.questDockWrapperSpecs = ReanimatedHelperTypes.createFakeSharedValue({ width: 0, height: 0, x: 0, y: 0, prevDeltaY: 0 });
-ReanimatedHelperTypes = fn(7430);
+ReanimatedHelperTypes = fn(7343);
 obj.windowDimensions = ReanimatedHelperTypes.createFakeSharedValue({ width: 0, height: 0, maxContentHeight: 0, landscape: false });
-ReanimatedHelperTypes = fn(7430);
+ReanimatedHelperTypes = fn(7343);
 obj.activeQuestDockMode = ReanimatedHelperTypes.createFakeSharedValue(QuestDockMode.COLLAPSED);
-ReanimatedHelperTypes = fn(7430);
+ReanimatedHelperTypes = fn(7343);
 obj.minExpandedContentHeight = ReanimatedHelperTypes.createFakeSharedValue(0);
 const context = noop.createContext(obj);
 let size = fn(2);

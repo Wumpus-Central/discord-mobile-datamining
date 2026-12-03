@@ -1,10 +1,10 @@
-// === Module 13224: useVoiceMessageBottomInset ===
+// === Module 12978: useVoiceMessageBottomInset ===
 
-// Module 13224 (useVoiceMessageBottomInset)
-import useSafeAreaInsetsKeyboardAwareDefault from "useSafeAreaInsetsKeyboardAware" /* 5619 */;
-import spring_spring from "spring/spring" /* 5645 */;
-import useKeyboardAnimatedValueDefault from "useKeyboardAnimatedValue" /* 7050 */;
-import VoicePanelSheetMorph from "VoicePanelSheetMorph" /* 11822 */;
+// Module 12978 (useVoiceMessageBottomInset)
+import spring_spring from "spring/spring" /* 5681 */;
+import useKeyboardAnimatedValueDefault from "useKeyboardAnimatedValue" /* 6606 */;
+import useSafeAreaInsetsKeyboardAwareDefault from "useSafeAreaInsetsKeyboardAware" /* 7252 */;
+import VoicePanelSheetMorph from "VoicePanelSheetMorph" /* 11456 */;
 import noop from "module_19" /* 19 */;
 
 const require = globalThis.__r;
@@ -20,12 +20,12 @@ export default function useVoiceMessageBottomInset() {
   const channelDockHeight = require("VoicePanelDockLayout").useChannelDockHeight();
   _require = channelDockHeight;
   const obj = require("VoicePanelDockLayout");
-  const sharedValue = require("module_1655").useSharedValue(channelDockHeight);
+  const sharedValue = require("module_1656").useSharedValue(channelDockHeight);
   items = [sharedValue, channelDockHeight];
   const effect = noop.useEffect(() => {
     const result = _undefined2.set(spring_spring.withSpring(c0, VoicePanelSheetMorph.DOCK_SPACE_SPRING_CONFIG));
   }, items);
-  const obj2 = require("module_1655");
+  const obj2 = require("module_1656");
   const items1 = [closure_4, tmp, sharedValue];
   _require = undefined;
   importDefault = undefined;
@@ -38,6 +38,6 @@ export default function useVoiceMessageBottomInset() {
   useVoiceMessageBottomInsetTsx1.__closure = items2;
   useVoiceMessageBottomInsetTsx1.__workletHash = 9835465598919;
   useVoiceMessageBottomInsetTsx1.__initData = tmp5;
-  const obj3 = require("module_1655");
-  return { bottomInset: require("module_1655").useDerivedValue(useVoiceMessageBottomInsetTsx1), targetBottomInset: Math.max(insets.bottom, channelDockHeight) };
+  const obj3 = require("module_1656");
+  return { bottomInset: require("module_1656").useDerivedValue(useVoiceMessageBottomInsetTsx1), targetBottomInset: Math.max(insets.bottom, channelDockHeight) };
 };

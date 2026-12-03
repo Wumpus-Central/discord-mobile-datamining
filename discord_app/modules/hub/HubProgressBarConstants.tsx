@@ -1,6 +1,6 @@
-// === Module 10443: HubProgressBarConstants ===
+// === Module 10510: HubProgressBarConstants ===
 
-// Module 10443 (HubProgressBarConstants)
+// Module 10510 (HubProgressBarConstants)
 import preloaded_user_settings from "preloaded_user_settings" /* 1196 */;
 import size from "module_2" /* 2 */;
 

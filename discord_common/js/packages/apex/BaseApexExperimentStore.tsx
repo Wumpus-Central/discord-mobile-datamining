@@ -413,8 +413,8 @@ prototype["getEvaluation"] = function getEvaluation(installation, installation_i
   }
   return evaluationId;
 };
-prototype["getEvaluationAndAssignmentInner"] = function getEvaluationAndAssignmentInner(user, LOGGED_OUT_USER_ID_SENTINEL, logger) {
-  const override = this.getOverride(logger);
+prototype["getEvaluationAndAssignmentInner"] = function getEvaluationAndAssignmentInner(user, LOGGED_OUT_USER_ID_SENTINEL, name) {
+  const override = this.getOverride(name);
   if (null != override) {
     items = [undefined, override];
     return items;
@@ -424,11 +424,11 @@ prototype["getEvaluationAndAssignmentInner"] = function getEvaluationAndAssignme
       let items2 = items1;
     } else {
       items2 = [tmp10.evaluationId, ];
-      let tmp3 = dependencyMap4[logger];
+      let tmp3 = dependencyMap4[name];
       if (null == tmp3) {
         obj = MurmurHashV3Default;
-        const v3Result = obj.v3(logger);
-        tmp2[logger] = v3Result;
+        const v3Result = obj.v3(name);
+        tmp2[name] = v3Result;
         tmp3 = v3Result;
       }
       items2[1] = tmp10.assignments[tmp3];
@@ -436,9 +436,9 @@ prototype["getEvaluationAndAssignmentInner"] = function getEvaluationAndAssignme
     return items2;
   }
 };
-prototype["getEvaluationAndAssignment"] = function getEvaluationAndAssignment(user, id, logger, tmpResult) {
+prototype["getEvaluationAndAssignment"] = function getEvaluationAndAssignment(user, id, name, tmpResult) {
   const self = this;
-  [tmp3, tmp4] = this.getEvaluationAndAssignmentInner(user, id, logger);
+  [tmp3, tmp4] = this.getEvaluationAndAssignmentInner(user, id, name);
   if ("guild" !== user) {
     items = [tmp3, tmp4];
     return items;
@@ -447,7 +447,7 @@ prototype["getEvaluationAndAssignment"] = function getEvaluationAndAssignment(us
     if (tmpResult == null) {
       LOGGED_OUT_USER_ID_SENTINEL = ApexTypes.LOGGED_OUT_USER_ID_SENTINEL;
     }
-    tmpResult = _slicedToArray(self.getEvaluationAndAssignmentInner("user", LOGGED_OUT_USER_ID_SENTINEL, logger), 2);
+    tmpResult = _slicedToArray(self.getEvaluationAndAssignmentInner("user", LOGGED_OUT_USER_ID_SENTINEL, name), 2);
     [r10021, tmp8] = tmpResult;
     if (null == tmp8) {
       const items1 = [undefined, undefined];
@@ -470,17 +470,17 @@ prototype["getEvaluationAndAssignment"] = function getEvaluationAndAssignment(us
     }
     return items6;
   }
-  const tmp2 = _slicedToArray(this.getEvaluationAndAssignmentInner(user, id, logger), 2);
+  const tmp2 = _slicedToArray(this.getEvaluationAndAssignmentInner(user, id, name), 2);
 };
-prototype["getConfigEvaluationAndAssignment"] = function getConfigEvaluationAndAssignment(user, id, logger, tmpResult) {
+prototype["getConfigEvaluationAndAssignment"] = function getConfigEvaluationAndAssignment(user, id, name, tmpResult) {
   const self = this;
-  const configAssignment = this.resolveConfigAssignment(user, id, logger);
+  const configAssignment = this.resolveConfigAssignment(user, id, name);
   if (null != configAssignment) {
     items = [, ];
     ({ evaluationId: arr[0], assignment: arr[1] } = configAssignment);
     let evaluationAndAssignment = items;
   } else {
-    evaluationAndAssignment = self.getEvaluationAndAssignment(user, id, logger, tmpResult);
+    evaluationAndAssignment = self.getEvaluationAndAssignment(user, id, name, tmpResult);
   }
   return evaluationAndAssignment;
 };

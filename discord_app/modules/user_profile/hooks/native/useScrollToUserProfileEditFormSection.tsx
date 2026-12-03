@@ -1,9 +1,9 @@
-// === Module 16088: useScrollToUserProfileEditFormSection ===
+// === Module 16235: useScrollToUserProfileEditFormSection ===
 
-// Module 16088 (useScrollToUserProfileEditFormSection)
+// Module 16235 (useScrollToUserProfileEditFormSection)
 import noop from "module_19" /* 19 */;
-import AccessibilityStore from "AccessibilityStore" /* 5045 */;
-import ProfileCustomizationNavigationStore from "ProfileCustomizationNavigationStore" /* 9438 */;
+import AccessibilityStore from "AccessibilityStore" /* 5152 */;
+import ProfileCustomizationNavigationStore from "ProfileCustomizationNavigationStore" /* 10216 */;
 
 const require = globalThis.__r;
 

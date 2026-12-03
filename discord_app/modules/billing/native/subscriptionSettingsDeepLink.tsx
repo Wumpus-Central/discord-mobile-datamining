@@ -1,10 +1,10 @@
-// === Module 15411: subscriptionSettingsDeepLink ===
+// === Module 15116: subscriptionSettingsDeepLink ===
 
-// Module 15411 (subscriptionSettingsDeepLink)
+// Module 15116 (subscriptionSettingsDeepLink)
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1257 */;
-import openUserSettings from "openUserSettings" /* 8110 */;
+import openUserSettings from "openUserSettings" /* 8164 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
-import SubscriptionStore from "SubscriptionStore" /* 2180 */;
+import SubscriptionStore from "SubscriptionStore" /* 2181 */;
 
 require = fn;
 function openNitroHome() {
@@ -91,7 +91,7 @@ let closure_12 = async function _openSubscriptionSettingsFromDeepLink() {
       if (closure_129_0) {
         if (closure_129_1) {
           (function showSubscriptionPicker() {
-            closure_0 = closure_0(5258).default;
+            closure_0 = closure_0(5579).default;
             const obj = { key, hasIcons: false, header: null, options: null };
             const obj2 = { title: null, onClose: null };
             const intl = closure_0(1112).intl;
@@ -111,7 +111,7 @@ let closure_12 = async function _openSubscriptionSettingsFromDeepLink() {
             obj4.onPress = onPress2;
             items[1] = obj4;
             obj.options = items;
-            const result = closure_0(15412).showSimpleActionSheet(obj);
+            const result = closure_0(15117).showSimpleActionSheet(obj);
           })();
         }
         c5 = 3;

@@ -1,9 +1,9 @@
-// === Module 19156: useProfileCoachmarkPosition ===
+// === Module 19327: useProfileCoachmarkPosition ===
 
-// Module 19156 (useProfileCoachmarkPosition)
+// Module 19327 (useProfileCoachmarkPosition)
 import nativeDefault from "native" /* 575 */;
-import useWindowDimensionsDefault from "useWindowDimensions" /* 1496 */;
-import useSafeAreaInsetsDefault from "useSafeAreaInsets" /* 1630 */;
+import useWindowDimensionsDefault from "useWindowDimensions" /* 1497 */;
+import useSafeAreaInsetsDefault from "useSafeAreaInsets" /* 1631 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
 

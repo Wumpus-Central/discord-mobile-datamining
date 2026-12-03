@@ -1,9 +1,9 @@
-// === Module 10366: GuildBoostSlotStore ===
+// === Module 8405: GuildBoostSlotStore ===
 
-// Module 10366 (GuildBoostSlotStore)
+// Module 8405 (GuildBoostSlotStore)
 import initializeDefault from "initialize" /* 504 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
-import SubscriptionStore from "SubscriptionStore" /* 2180 */;
+import SubscriptionStore from "SubscriptionStore" /* 2181 */;
 
 function handleGuildBoostsUpdate(guildBoostSlot) {
   guildBoostSlot = guildBoostSlot.guildBoostSlot;

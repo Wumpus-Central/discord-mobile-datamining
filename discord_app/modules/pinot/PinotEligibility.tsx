@@ -1,11 +1,11 @@
-// === Module 8552: PinotEligibility ===
+// === Module 9113: PinotEligibility ===
 
-// Module 8552 (PinotEligibility)
+// Module 9113 (PinotEligibility)
 import Constants from "Constants" /* 1071 */;
 import ChannelTypes from "ChannelTypes" /* 1092 */;
-import PermissionUtilsAll from "PermissionUtils" /* 4981 */;
-import PinotTypes from "PinotTypes" /* 8553 */;
-import PinotConstants from "PinotConstants" /* 8533 */;
+import PermissionUtilsAll from "PermissionUtils" /* 5088 */;
+import PinotTypes from "PinotTypes" /* 9114 */;
+import PinotConstants from "PinotConstants" /* 9094 */;
 import size from "module_2" /* 2 */;
 
 function isChannelPinotPromotableForFeature(id, guild_id, guildFeature) {

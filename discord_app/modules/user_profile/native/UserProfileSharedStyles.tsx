@@ -1,9 +1,9 @@
-// === Module 9488: UserProfileSharedStyles ===
+// === Module 8770: UserProfileSharedStyles ===
 
-// Module 9488 (UserProfileSharedStyles)
+// Module 8770 (UserProfileSharedStyles)
 import nativeDefault from "native" /* 575 */;
-import Constants from "Constants" /* 7558 */;
-import createStyles from "createStyles" /* 5044 */;
+import Constants from "Constants" /* 7617 */;
+import createStyles from "createStyles" /* 5151 */;
 import size from "module_2" /* 2 */;
 
 ({ AVATAR_CONTAINER_SIZE: c2, AVATAR_CUSTOM_STATUS_GAP: c3, AVATAR_PADDING: closure_4, CARD_PADDING: hasOwnProperty, PROFILE_CONTENT_BOTTOM_PADDING: closure_6, PROFILE_SIDE_PADDING: metroImportDefault, PROFILE_TOP_LAYER_Z_INDEX: closure_8 } = Constants);

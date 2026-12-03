@@ -1,13 +1,13 @@
-// === Module 17138: UserSettingsHighlightNotifications ===
+// === Module 17306: UserSettingsHighlightNotifications ===
 
-// Module 17138 (UserSettingsHighlightNotifications)
-import GuildIconDefault from "GuildIcon" /* 7053 */;
-import NotificationSettingsUtils from "NotificationSettingsUtils" /* 7472 */;
-import NotificationSettingsModalActionCreatorsDefault from "NotificationSettingsModalActionCreators" /* 7477 */;
+// Module 17306 (UserSettingsHighlightNotifications)
+import GuildIconDefault from "GuildIcon" /* 6609 */;
+import NotificationSettingsUtils from "NotificationSettingsUtils" /* 7515 */;
+import NotificationSettingsModalActionCreatorsDefault from "NotificationSettingsModalActionCreators" /* 7520 */;
 import noop from "module_19" /* 19 */;
-import GuildStore from "GuildStore" /* 4915 */;
-import SortedGuildStore from "SortedGuildStore" /* 6165 */;
-import UserGuildSettingsStore from "UserGuildSettingsStore" /* 6168 */;
+import GuildStore from "GuildStore" /* 5022 */;
+import SortedGuildStore from "SortedGuildStore" /* 6003 */;
+import UserGuildSettingsStore from "UserGuildSettingsStore" /* 6006 */;
 
 require = fn;
 function Row(guildId) {
@@ -35,7 +35,7 @@ function Row(guildId) {
     }
     let obj2 = { guild };
     const obj3 = { label: guild.name, icon: jsx(GuildIconDefault, { guild }), value: !muted, onValueChange: callback, start: isStart, end: isEnd };
-    return jsx(tmp2(7550).TableSwitchRow, { label: guild.name, icon: jsx(GuildIconDefault, { guild }), value: !muted, onValueChange: callback, start: isStart, end: isEnd });
+    return jsx(tmp2(7610).TableSwitchRow, { label: guild.name, icon: jsx(GuildIconDefault, { guild }), value: !muted, onValueChange: callback, start: isStart, end: isEnd });
   }
   let obj = guildId(504);
   tmp2 = guildId;
@@ -52,7 +52,7 @@ export default function UserSettingsHighlightNotifications() {
   let tmp4 = null;
   if (0 !== stateFromStoresArray.length) {
     const obj2 = { children: tmp3 };
-    tmp4 = jsx(stateFromStoresArray(8089).Form, { children: tmp3 });
+    tmp4 = jsx(stateFromStoresArray(8143).Form, { children: tmp3 });
   }
   return tmp4;
 };

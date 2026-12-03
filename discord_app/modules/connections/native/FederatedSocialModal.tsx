@@ -1,7 +1,7 @@
-// === Module 7811: FederatedSocialModal ===
+// === Module 7874: FederatedSocialModal ===
 
-// Module 7811 (FederatedSocialModal)
-import PlatformsDefault from "Platforms" /* 6179 */;
+// Module 7874 (FederatedSocialModal)
+import PlatformsDefault from "Platforms" /* 7377 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
@@ -14,14 +14,14 @@ function FederatedSocialModalScreen(onClose) {
   onClose = onClose.onClose;
   let first;
   noop = undefined;
-  closure_7 = async function _tryHandle(Button) {
+  closure_7 = async function _tryHandle(SafeAreaPaddingView) {
     if (c5 === 2) {
       c5 = 3;
       throw new TypeError("Generator functions may not be called on executing generators");
     } else if (tmp6 === 3) {
-      if (Button === 1) {
+      if (SafeAreaPaddingView === 1) {
         throw value;
-      } else if (Button === 2) {
+      } else if (SafeAreaPaddingView === 2) {
         const obj2 = { value, done: true };
         return obj2;
       } else {
@@ -31,36 +31,36 @@ function FederatedSocialModalScreen(onClose) {
       try {
         c5 = 2;
         if (0 === c4) {
-          if (Button === 1) {
+          if (SafeAreaPaddingView === 1) {
             c5 = 3;
             throw value;
-          } else if (Button === 2) {
+          } else if (SafeAreaPaddingView === 2) {
             c5 = 3;
             const obj3 = { value, done: true };
             return obj3;
           } else {
             closure_0 = tmp7;
             let body;
-            WebBrowserType(true);
+            timestampProducer(true);
             noop(null);
             c3 = 1;
             const obj4 = { location: _location, successRedirect, handle };
             c4 = 2;
             c5 = 1;
-            const obj5 = { value: tmp3(tmp31[8]).authorize(platformType, obj4), done: false };
+            const obj5 = { value: tmp3(tmp30[7]).authorize(platformType, obj4), done: false };
             return obj5;
           }
         } else {
           if (1 === tmp7) {
             c3 = 0;
-            const intl = closure_0(tmp31[7]).intl;
-            closure_129_5(intl.string(closure_0(tmp31[7]).t["7wbPNl"]));
+            const intl = closure_0(tmp30[6]).intl;
+            closure_129_5(intl.string(closure_0(tmp30[6]).t["7wbPNl"]));
             closure_129_6(false);
             c5 = 3;
-          } else if (Button === 1) {
+          } else if (SafeAreaPaddingView === 1) {
             c5 = 3;
             throw value;
-          } else if (Button === 2) {
+          } else if (SafeAreaPaddingView === 2) {
             c3 = 0;
             c5 = 3;
             const obj7 = { value, done: true };
@@ -72,27 +72,27 @@ function FederatedSocialModalScreen(onClose) {
               url = body.url;
             }
             if (null != url) {
-              tmp3(tmp31[9]).openURLExternally(body.url, constants.SAFARI);
+              tmp3(tmp30[8]).openURLExternally(body.url);
               closure_129_3();
               c3 = 0;
-              const obj = tmp3(tmp31[9]);
+              const obj = tmp3(tmp30[8]);
             }
           }
           const _Error = Error;
           const error = new Error();
           throw error;
         }
-      } catch (tmp31) {
+      } catch (tmp30) {
         if (tmp4 === c3) {
           c5 = tmp2;
-          throw tmp31;
+          throw tmp30;
         } else {
           c4 = tmp;
         }
       }
     }
   };
-  const tmp = closure_9();
+  const tmp = closure_8();
   const tmp2 = first(noop.useState(""), 2);
   first = tmp2[0];
   const tmp4 = first(noop.useState(null), 2);
@@ -126,7 +126,7 @@ function FederatedSocialModalScreen(onClose) {
   let obj5 = { variant: "body-md/normal", color: "text-default", style: tmp.description, children: null };
   const intl2 = require("util").intl;
   obj5.children = intl2.formatToPlainString(require("util").t["7TByKh"], { serviceName: name });
-  items = [closure_7(require("Text/Text").Text, obj5), , ];
+  items = [closure_6(require("Text/Text").Text, obj5), , ];
   const obj6 = { autoFocus: true, style: tmp.input, label: null, placeholder: null, error: null, returnKeyType: "done", onChangeText: null, onSubmitEditing: null, clearButtonVisibility: null, autoCapitalize: "none", autoComplete: "off", autoCorrect: false };
   const validateHandleResult = require("FederatedSocialUtils").validateHandle(first, platformType);
   const intl3 = require("util").intl;
@@ -136,20 +136,19 @@ function FederatedSocialModalScreen(onClose) {
   obj6.onChangeText = tmp2[1];
   obj6.onSubmitEditing = tryHandle;
   obj6.clearButtonVisibility = require("native").ClearButtonVisibility.WITH_CONTENT;
-  items[1] = closure_7(require("FreeFormInputGroup"), obj6);
+  items[1] = closure_6(require("FreeFormInputGroup"), obj6);
   let obj7 = { loading: tmp5[0], disabled: !validateHandleResult, text: null, onPress: null };
   const intl4 = require("util").intl;
   obj7.text = intl4.string(require("util").t.PDTjLN);
   obj7.onPress = tryHandle;
-  items[2] = closure_7(require("components/Button/Button").Button, obj7);
+  items[2] = closure_6(require("components/Button/Button").Button, obj7);
   obj4.children = items;
-  return closure_8(require("common/SafeAreaView").SafeAreaPaddingView, obj4);
+  return closure_7(require("common/SafeAreaView").SafeAreaPaddingView, obj4);
 }
-const WebBrowserType = fn(1071).WebBrowserType;
 const jsxProd = fn(21);
-({ jsx: metroImportDefault, jsxs: closure_8 } = jsxProd);
-const createStyles = fn(5044);
-let closure_9 = createStyles.createStyles({ container: { padding: 16 }, description: { textAlign: "center" }, input: { paddingHorizontal: 0, paddingVertical: 0, marginVertical: 16 } });
+({ jsx: closure_6, jsxs: metroImportDefault } = jsxProd);
+const createStyles = fn(5151);
+let closure_8 = createStyles.createStyles({ container: { padding: 16 }, description: { textAlign: "center" }, input: { paddingHorizontal: 0, paddingVertical: 0, marginVertical: 16 } });
 const size = fn(2);
 const result = size.fileFinishedImporting("modules/connections/native/FederatedSocialModal.tsx");
 
@@ -171,8 +170,8 @@ export default function FederatedSocialModal(platformType) {
   obj3.headerLeft = require("NavigatorHeader").getHeaderBackButton(platformType.onClose);
   obj3.render = function render() {
     const merged = Object.assign(closure_0);
-    return metroImportDefault(FederatedSocialModalScreen, {});
+    return timestampProducer(FederatedSocialModalScreen, {});
   };
   obj2.root = obj3;
-  return closure_7(require("Navigator").Navigator, { initialRouteName: "root", screens: obj2 });
+  return closure_6(require("Navigator").Navigator, { initialRouteName: "root", screens: obj2 });
 };

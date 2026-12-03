@@ -1,19 +1,17 @@
-// === Module 18464: useConjurePreviewMode ===
+// === Module 18631: useConjurePreviewMode ===
 
-// Module 18464 (useConjurePreviewMode)
-import EmbeddedSurfaceType from "EmbeddedSurfaceType" /* 5688 */;
-import conjurePreviewSurface from "conjurePreviewSurface" /* 7678 */;
-import conjurePreviewFrameSurfaces from "conjurePreviewFrameSurfaces" /* 7679 */;
-import leaveFrame from "leaveFrame" /* 7692 */;
+// Module 18631 (useConjurePreviewMode)
+import EmbeddedSurfaceType from "EmbeddedSurfaceType" /* 5348 */;
+import conjurePreviewSurface from "conjurePreviewSurface" /* 7728 */;
+import conjurePreviewFrameSurfaces from "conjurePreviewFrameSurfaces" /* 7729 */;
+import leaveFrame from "leaveFrame" /* 7745 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
 
 require = fn;
-const isLaunched = fn(6938).isLaunched;
+let closure_6 = [];
 let closure_7 = [];
-let closure_8 = [];
-let items = [fn(5688).EmbeddedSurfaceType.APP_CHANNEL];
 const size = fn(2);
 let result = size.fileFinishedImporting("modules/conjure/preview/useConjurePreviewMode.tsx");
 
@@ -21,7 +19,7 @@ export function useConjurePreviewMode(applicationId) {
   applicationId = applicationId.applicationId;
   ({ previewApplicationId, declaredActivity, previewSupportedSurfaces } = applicationId);
   let flag = applicationId.mainCardOnly;
-  ({ installScope, ownerAuthorizationRevoked } = applicationId);
+  ({ installScope, ownerAuthorizationRevoked, testAppAuthorizationMissing } = applicationId);
   if (flag === undefined) {
     flag = false;
   }
@@ -31,19 +29,19 @@ export function useConjurePreviewMode(applicationId) {
   }
   let previewAppChannels = applicationId.previewAppChannels;
   if (previewAppChannels === undefined) {
-    previewAppChannels = ref;
+    previewAppChannels = first1;
   }
   let previewViews = applicationId.previewViews;
   if (previewViews === undefined) {
-    previewViews = closure_8;
+    previewViews = first2;
   }
   ({ initialSelection, onSelectionChange } = applicationId);
-  let first1;
-  let first2;
+  first1 = undefined;
+  first2 = undefined;
   let first3;
-  ref = undefined;
-  closure_8 = undefined;
-  let previewFrameSurface;
+  closure_10 = undefined;
+  let memo;
+  let frameSurface;
   let id1;
   let mode;
   if (initialSelection != null) {
@@ -52,36 +50,36 @@ export function useConjurePreviewMode(applicationId) {
   if (mode == null) {
     mode = null;
   }
-  const tmp3 = mode(first1.useState(mode), 2);
+  const tmp3 = previewViews(onSelectionChange.useState(mode), 2);
   mode = tmp3[0];
-  let frameSurface;
+  let frameSurface1;
   if (initialSelection != null) {
-    frameSurface = initialSelection.frameSurface;
+    frameSurface1 = initialSelection.frameSurface;
   }
-  if (frameSurface == null) {
-    frameSurface = null;
+  if (frameSurface1 == null) {
+    frameSurface1 = null;
   }
-  const tmp2Result = mode(first1.useState(frameSurface), 2);
+  const tmp2Result = previewViews(onSelectionChange.useState(frameSurface1), 2);
   first1 = tmp2Result[0];
-  let appChannel;
+  let appChannel1;
   if (initialSelection != null) {
-    appChannel = initialSelection.appChannel;
+    appChannel1 = initialSelection.appChannel;
   }
-  if (appChannel == null) {
-    appChannel = null;
+  if (appChannel1 == null) {
+    appChannel1 = null;
   }
-  const tmp2Result4 = mode(first1.useState(appChannel), 2);
+  const tmp2Result4 = previewViews(onSelectionChange.useState(appChannel1), 2);
   first2 = tmp2Result4[0];
-  let view;
+  let view1;
   if (initialSelection != null) {
-    view = initialSelection.view;
+    view1 = initialSelection.view;
   }
-  if (view == null) {
-    view = null;
+  if (view1 == null) {
+    view1 = null;
   }
-  const tmp2Result5 = mode(first1.useState(view), 2);
+  const tmp2Result5 = previewViews(onSelectionChange.useState(view1), 2);
   first3 = tmp2Result5[0];
-  const tmp2Result6 = mode(first1.useState(applicationId), 2);
+  const tmp2Result6 = previewViews(onSelectionChange.useState(applicationId), 2);
   const first4 = tmp2Result6[0];
   if (first4 !== applicationId) {
     tmp2Result6[1](applicationId);
@@ -92,12 +90,12 @@ export function useConjurePreviewMode(applicationId) {
       tmp17(null);
     }
   }
-  ref = obj.useRef(onSelectionChange);
-  const layoutEffect = obj.useLayoutEffect(() => {
-    closure_7.current = onSelectionChange;
+  onSelectionChange.useRef(onSelectionChange);
+  const layoutEffect = onSelectionChange.useLayoutEffect(() => {
+    closure_9.current = onSelectionChange;
   });
   items = [mode, first1, first2, first3];
-  const effect = obj.useEffect(() => {
+  const effect = onSelectionChange.useEffect(() => {
     const current = ref.current;
     if (current != null) {
       const obj = { mode, frameSurface: first1, appChannel: first2, view: first3 };
@@ -111,34 +109,34 @@ export function useConjurePreviewMode(applicationId) {
       tmp27 = previewApplicationId;
     }
   }
-  const items1 = [first2];
-  const stateFromStores = applicationId(onSelectionChange[4]).useStateFromStores(items1, () => first2.getId());
-  const obj2 = applicationId(onSelectionChange[4]);
+  const items1 = [mode];
+  const stateFromStores = applicationId(previewAppChannels[3]).useStateFromStores(items1, () => first.getId());
+  const obj2 = applicationId(previewAppChannels[3]);
   const tmp32 = tmp27;
-  const applicationWidgetConfig = previewSupportedSurfaces(onSelectionChange[5])(stateFromStores, tmp32).applicationWidgetConfig;
+  const applicationWidgetConfig = previewSupportedSurfaces(previewAppChannels[4])(stateFromStores, tmp32).applicationWidgetConfig;
   let surfaces;
   if (applicationWidgetConfig != null) {
     surfaces = applicationWidgetConfig.surfaces;
   }
-  const tmp31 = previewSupportedSurfaces(onSelectionChange[5]);
+  const tmp31 = previewSupportedSurfaces(previewAppChannels[4]);
   let tmp34;
   if (surfaces != null) {
-    tmp34 = surfaces[tmp28(undefined, onSelectionChange[7]).ApplicationWidgetConfigSurface.WIDGET_TOP];
+    tmp34 = surfaces[tmp28(undefined, tmp29[6]).ApplicationWidgetConfigSurface.WIDGET_TOP];
   }
-  let obj3 = { widgetTop: null != tmp34, widgetBottom: null, miniProfile: null };
+  const obj3 = { widgetTop: null != tmp34, widgetBottom: null, miniProfile: null };
   let tmp35;
   if (surfaces != null) {
-    tmp35 = surfaces[tmp28(undefined, onSelectionChange[7]).ApplicationWidgetConfigSurface.WIDGET_BOTTOM];
+    tmp35 = surfaces[tmp28(undefined, tmp29[6]).ApplicationWidgetConfigSurface.WIDGET_BOTTOM];
   }
   obj3.widgetBottom = null != tmp35;
   let tmp36;
   if (surfaces != null) {
-    tmp36 = surfaces[tmp28(undefined, onSelectionChange[7]).ApplicationWidgetConfigSurface.MINI_PROFILE];
+    tmp36 = surfaces[tmp28(undefined, tmp29[6]).ApplicationWidgetConfigSurface.MINI_PROFILE];
   }
   obj3.miniProfile = null != tmp36;
-  let result = applicationId(onSelectionChange[6]).profileSurfaceAvailability(obj3);
+  let result = applicationId(previewAppChannels[5]).profileSurfaceAvailability(obj3);
   if (null == tmp27) {
-    const data = tmp28(onSelectionChange[8]).useApplication(previewApplicationId).data;
+    const data = tmp28(tmp29[7]).useApplication(previewApplicationId).data;
     let tmp41 = null != previewApplicationId;
     if (tmp41) {
       let id;
@@ -150,70 +148,46 @@ export function useConjurePreviewMode(applicationId) {
       }
       tmp41 = null != id;
     }
-    const tmp28Result8 = tmp28(onSelectionChange[8]);
-    const application = tmp28(onSelectionChange[8]).useApplication(applicationId);
+    const tmp28Result8 = tmp28(tmp29[7]);
+    const application = tmp28(tmp29[7]).useApplication(applicationId);
     ({ data: data2, isLoading } = application);
     if (!declaredActivity) {
-      declaredActivity = tmp28(onSelectionChange[9]).canLaunchContextlessFrame(data2);
-      const tmp28Result10 = tmp28(onSelectionChange[9]);
+      declaredActivity = tmp28(tmp29[8]).canLaunchContextlessFrame(data2);
+      const tmp28Result10 = tmp28(tmp29[8]);
     }
-    const tmp28Result9 = tmp28(onSelectionChange[8]);
+    const tmp28Result9 = tmp28(tmp29[7]);
     const obj4 = { legacy: null, widgetResolvable: null, botDmResolvable: null };
     const obj5 = { hasFrame: declaredActivity, hasProfileWidget: tmp38, hasBotDm: tmp41 };
     obj4.legacy = obj5;
     obj4.widgetResolvable = null != tmp27;
     obj4.botDmResolvable = tmp41;
-    const result1 = tmp28(onSelectionChange[6]).previewCapabilitiesFromSurfaces(previewSupportedSurfaces, obj4);
-    const tmp28Result11 = tmp28(onSelectionChange[6]);
+    const result1 = tmp28(tmp29[5]).previewCapabilitiesFromSurfaces(previewSupportedSurfaces, obj4);
+    closure_10 = tmp47;
+    const tmp28Result11 = tmp28(tmp29[5]);
     const obj6 = { installScope };
     const merged = Object.assign(result1);
+    obj6.hasFrame = result1.hasFrame || previewViews.length > 0;
     obj6.hasOverlay = flag2;
     obj6.ownerAuthorizationRevoked = ownerAuthorizationRevoked;
-    const result2 = tmp28(onSelectionChange[6]).previewModeAvailability(obj6);
-    closure_8 = tmp50;
-    const items2 = [previewViews.length > 0, previewSupportedSurfaces];
-    const memo = obj.useMemo(() => {
-      if (closure_8) {
-        let result = items;
-      } else {
-        result = conjurePreviewFrameSurfaces.previewFrameSurfaceOptions(previewSupportedSurfaces);
-      }
-      return result;
-    }, items2);
-    const tmp28Result12 = tmp28(onSelectionChange[6]);
-    previewFrameSurface = tmp28(onSelectionChange[10]).resolvePreviewFrameSurface(first1, memo);
-    let tmp53 = null;
-    if (previewViews.length > 0) {
-      let found = previewViews.find((id) => id.id === first3);
-      if (found == null) {
-        found = previewViews[0];
-      }
-      tmp53 = found;
-    }
-    let tmp55 = null;
-    if (previewViews.length <= 0) {
-      let tmp56 = null;
-      if (previewFrameSurface === tmp28(onSelectionChange[13]).EmbeddedSurfaceType.APP_CHANNEL) {
-        tmp56 = null;
-        if (previewAppChannels.length >= 2) {
-          if (null == first2) {
-            first2 = previewAppChannels[0];
-          }
-          tmp56 = first2;
-        }
-      }
-      tmp55 = tmp56;
-    }
+    obj6.testAppAuthorizationMissing = testAppAuthorizationMissing;
+    const result2 = tmp28(tmp29[5]).previewModeAvailability(obj6);
+    const items2 = [previewSupportedSurfaces, previewViews];
+    memo = onSelectionChange.useMemo(() => conjurePreviewFrameSurfaces.builderPreviewFrameSurfaceOptions(previewSupportedSurfaces, previewViews), items2);
+    const tmp28Result13 = tmp28(tmp29[9]);
+    const obj7 = { frameSurface: first1, appChannel: first2, view: first3 };
+    const previewFrameTarget = tmp28Result13.resolvePreviewFrameTarget(obj7, memo, previewAppChannels, previewViews);
+    frameSurface = previewFrameTarget.frameSurface;
+    ({ view, appChannel } = previewFrameTarget);
     id1 = undefined;
-    if (tmp53 != null) {
-      id1 = tmp53.id;
+    if (view != null) {
+      id1 = view.id;
     }
     if (id1 == null) {
-      id1 = tmp55;
+      id1 = appChannel;
     }
     const items3 = [id1];
-    const items4 = [applicationId, previewFrameSurface, id1];
-    const memo1 = obj.useMemo(() => {
+    const items4 = [applicationId, frameSurface, id1];
+    const memo1 = onSelectionChange.useMemo(() => {
       let tmp2;
       if (null != id1) {
         const obj = { customId: tmp };
@@ -221,68 +195,74 @@ export function useConjurePreviewMode(applicationId) {
       }
       return tmp2;
     }, items3);
-    const effect1 = obj.useEffect(() => {
+    const effect1 = onSelectionChange.useEffect(() => {
       if (null != applicationId) {
-        const conjureBuilderPreviewFrames = conjurePreviewSurface.getConjureBuilderPreviewFrames(tmp);
-        for (const item10007 of conjureBuilderPreviewFrames) {
-          let obj = conjurePreviewFrameSurfaces;
-          let tmp9 = item10007.surface.type !== obj.previewFrameLaunchType(previewFrameSurface);
-          if (isLaunched(item10007)) {
-            let customId = item10007.data.launch.customId;
-          } else {
-            let launch = item10007.launch;
-            if (launch != null) {
-              customId = launch.customId;
-            }
-          }
-          let tmp13 = tmp9;
-          if (!tmp9) {
-            let tmp14 = customId;
-            if (customId == null) {
-              tmp14 = null;
-            }
-            tmp13 = tmp14 !== id1;
-          }
-          if (tmp13) {
-            let tmp5Result = leaveFrame;
-            let leaveFrameResult = tmp5Result.leaveFrame(item10007.id);
-          }
-          continue;
-        }
+        const result = conjurePreviewSurface.setConjureBuilderPreviewShownFrame(tmp, frameSurface, id1);
       }
     }, items4);
-    const obj7 = { availability: result2, isResolving: null != applicationId && isLoading && null == data2, activeMode: null, setMode: null, frameSurface: null, frameSurfaceOptions: null, setFrameSurface: null, appChannel: null, setAppChannel: null, view: null, setView: null, frameLaunchParams: null, widgetApplicationId: null };
+    const items5 = [applicationId, previewViews.length > 0, previewViews, previewAppChannels, memo];
+    const effect2 = onSelectionChange.useEffect(() => {
+      if (null != mapped) {
+        if (closure_10) {
+          mapped = previewViews.map((id) => id.id);
+        } else {
+          mapped = hasItem;
+          if (hasItem.length <= 1) {
+            mapped = [];
+          }
+        }
+        closure_1 = memo.map(applicationId(previewAppChannels[9]).previewFrameLaunchType);
+        let tmp5 = !closure_10;
+        if (!closure_10) {
+          hasItem = 0 === mapped.length;
+          if (!hasItem) {
+            hasItem = memo.includes(applicationId(previewAppChannels[11]).EmbeddedSurfaceType.MAIN);
+          }
+          tmp5 = hasItem;
+        }
+        hasItem = tmp5;
+        function _loop(iter) {
+          const conjurePreviewFrameCustomId = conjurePreviewSurface.getConjurePreviewFrameCustomId(iter);
+          if (null != conjurePreviewFrameCustomId) {
+            hasItem = mapped.includes(conjurePreviewFrameCustomId);
+          } else if (iter.surface.type !== EmbeddedSurfaceType.EmbeddedSurfaceType.APP_CHANNEL) {
+            hasItem = !closure_10;
+          }
+          if (hasItem) {
+            hasItem = closure_1.some((item) => item === iter.surface.type);
+          }
+          if (!hasItem) {
+            leaveFrame.leaveFrame(iter.id);
+            const tmpResult = leaveFrame;
+          }
+        }
+        const conjureBuilderPreviewFrames = applicationId(previewAppChannels[10]).getConjureBuilderPreviewFrames(tmp);
+        const iter = conjureBuilderPreviewFrames[Symbol.iterator]();
+        while (iter !== undefined) {
+          let _loopResult = _loop(iter.next());
+          continue;
+        }
+        const tmp3Result = applicationId(previewAppChannels[10]);
+      }
+    }, items5);
+    const obj8 = { availability: result2, isResolving: null != applicationId && isLoading && null == data2, activeMode: null, setMode: null, frameSurface: null, frameSurfaceOptions: null, setFrameSurface: null, appChannel: null, setAppChannel: null, view: null, setView: null, frameLaunchParams: null, widgetApplicationId: null };
     let previewMode = null;
     if (!(null != applicationId && isLoading && null == data2)) {
-      previewMode = tmp28(onSelectionChange[6]).resolvePreviewMode(mode, result2);
-      const tmp28Result14 = tmp28(onSelectionChange[6]);
+      previewMode = tmp28(tmp29[5]).resolvePreviewMode(mode, result2);
+      const tmp28Result14 = tmp28(tmp29[5]);
     }
-    obj7.activeMode = previewMode;
-    obj7.setMode = tmp5;
-    obj7.frameSurface = previewFrameSurface;
-    obj7.frameSurfaceOptions = memo;
-    obj7.setFrameSurface = tmp9;
-    obj7.appChannel = tmp55;
-    obj7.setAppChannel = tmp13;
-    obj7.view = tmp53;
-    obj7.setView = tmp17;
-    obj7.frameLaunchParams = memo1;
-    obj7.widgetApplicationId = tmp27;
-    return obj7;
+    obj8.activeMode = previewMode;
+    obj8.setMode = tmp5;
+    obj8.frameSurface = frameSurface;
+    obj8.frameSurfaceOptions = memo;
+    obj8.setFrameSurface = tmp9;
+    obj8.appChannel = appChannel;
+    obj8.setAppChannel = tmp13;
+    obj8.view = view;
+    obj8.setView = tmp17;
+    obj8.frameLaunchParams = memo1;
+    obj8.widgetApplicationId = tmp27;
+    return obj8;
   }
-  const tmp28Result = applicationId(onSelectionChange[6]);
-}
-export function resolvePreviewAppChannel(arg0, arg1, arr) {
-  let tmp = null;
-  if (arg1 === EmbeddedSurfaceType.EmbeddedSurfaceType.APP_CHANNEL) {
-    tmp = null;
-    if (arr.length >= 2) {
-      let first = arg0;
-      if (null == arg0) {
-        first = arr[0];
-      }
-      tmp = first;
-    }
-  }
-  return tmp;
+  const tmp28Result = applicationId(previewAppChannels[5]);
 }

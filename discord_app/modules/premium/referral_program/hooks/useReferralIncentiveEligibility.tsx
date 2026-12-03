@@ -1,10 +1,10 @@
-// === Module 13891: useReferralIncentiveEligibility ===
+// === Module 13764: useReferralIncentiveEligibility ===
 
-// Module 13891 (useReferralIncentiveEligibility)
+// Module 13764 (useReferralIncentiveEligibility)
 import initialize from "initialize" /* 504 */;
-import useIsEligibleSenderForReferralProgram from "useIsEligibleSenderForReferralProgram" /* 9371 */;
-import PremiumReferralIncentivesExperiment from "PremiumReferralIncentivesExperiment" /* 13888 */;
-import SubscriptionStore from "SubscriptionStore" /* 2180 */;
+import useIsEligibleSenderForReferralProgram from "useIsEligibleSenderForReferralProgram" /* 8506 */;
+import PremiumReferralIncentivesExperiment from "PremiumReferralIncentivesExperiment" /* 13761 */;
+import SubscriptionStore from "SubscriptionStore" /* 2181 */;
 
 require = fn;
 const size = fn(2);

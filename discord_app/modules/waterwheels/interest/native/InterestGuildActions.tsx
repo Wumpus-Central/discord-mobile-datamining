@@ -1,18 +1,18 @@
-// === Module 18041: InterestGuildActions ===
+// === Module 18209: InterestGuildActions ===
 
-// Module 18041 (InterestGuildActions)
-import MemberVerificationTypes from "MemberVerificationTypes" /* 5080 */;
-import GuildActionCreatorsDefault from "GuildActionCreators" /* 6992 */;
+// Module 18209 (InterestGuildActions)
+import MemberVerificationTypes from "MemberVerificationTypes" /* 5187 */;
+import GuildActionCreatorsDefault from "GuildActionCreators" /* 6539 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
-import UserGuildJoinRequestStore from "UserGuildJoinRequestStore" /* 5078 */;
-import GuildMembershipStore from "GuildMembershipStore" /* 4895 */;
+import UserGuildJoinRequestStore from "UserGuildJoinRequestStore" /* 5185 */;
+import GuildMembershipStore from "GuildMembershipStore" /* 5002 */;
 
 require = fn;
 let closure_8 = async function _joinInterestGuild(arg0) {
   if (c8 === 2) {
     c8 = 3;
     throw new TypeError("Generator functions may not be called on executing generators");
-  } else if (tmp8 === 3) {
+  } else if (tmp7 === 3) {
     if (arg0 === 1) {
       throw value;
     } else if (arg0 === 2) {
@@ -34,10 +34,12 @@ let closure_8 = async function _joinInterestGuild(arg0) {
           return obj5;
         } else {
           closure_4 = tmp4;
-          closure_3 = tmp6;
+          closure_3 = tmp8;
           closure_131_0 = closure_0;
           closure_131_1 = closure_2;
           closure_131_2 = undefined;
+          closure_131_3 = undefined;
+          closure_131_4 = undefined;
           if (!set.has(closure_0)) {
             if (!member.isMember(closure_0)) {
               request = request.getRequest(closure_0);
@@ -50,6 +52,7 @@ let closure_8 = async function _joinInterestGuild(arg0) {
                 if (importDefault != null) {
                   importDefault();
                 }
+                closure_131_2 = false;
                 c6 = 2;
                 const obj6 = { autoNavigate: false, source: constants.WATERWHEELS_INTEREST_SERVERS };
                 c7 = 3;
@@ -61,8 +64,8 @@ let closure_8 = async function _joinInterestGuild(arg0) {
           }
           c8 = 3;
         }
-      } else if (1 !== tmp9) {
-        if (2 === tmp9) {
+      } else if (1 !== tmp8) {
+        if (2 === tmp8) {
           c6 = 1;
           if (!(closure_5 instanceof closure_132_0(closure_132_2[6]).JoinGuildRefusedError)) {
             const intl = closure_132_0(closure_132_2[8]).intl;
@@ -76,74 +79,99 @@ let closure_8 = async function _joinInterestGuild(arg0) {
           c6 = 0;
           closure_132_7.delete(closure_131_0);
           let str = "joined";
-          if (!closure_132_5.isMember(closure_131_0)) {
-            const request1 = closure_132_4.getRequest(closure_131_0);
-            let applicationStatus1;
-            if (request1 != null) {
-              applicationStatus1 = request1.applicationStatus;
+          if (!closure_131_2) {
+            str = "joined";
+            if (!closure_132_5.isMember(closure_131_0)) {
+              const request1 = closure_132_4.getRequest(closure_131_0);
+              let applicationStatus1;
+              if (request1 != null) {
+                applicationStatus1 = request1.applicationStatus;
+              }
+              let str2 = "failed";
+              if (applicationStatus1 === closure_132_0(closure_132_2[4]).GuildJoinRequestApplicationStatuses.SUBMITTED) {
+                str2 = "pending";
+              }
+              str = str2;
             }
-            let str2 = "failed";
-            if (applicationStatus1 === closure_132_0(closure_132_2[4]).GuildJoinRequestApplicationStatuses.SUBMITTED) {
-              str2 = "pending";
-            }
-            str = str2;
           }
-          closure_131_2 = str;
+          closure_131_4 = str;
           if (closure_131_1 != null) {
-            tmp27(closure_131_2);
+            tmp37(closure_131_4);
           }
           c8 = 3;
           const obj = { value, done: true };
           return obj;
         } else {
+          closure_131_3 = value;
+          const body = closure_131_3.body;
+          let join_request;
+          if (body != null) {
+            join_request = body.join_request;
+          }
+          let tmp12 = null == join_request;
+          if (tmp12) {
+            const body2 = closure_131_3.body;
+            let prop;
+            if (body2 != null) {
+              prop = body2.show_verification_form;
+            }
+            tmp12 = !prop;
+          }
+          closure_131_2 = tmp12;
           c6 = 1;
         }
         c6 = 0;
         closure_132_7.delete(closure_131_0);
         let str3 = "joined";
-        if (!closure_132_5.isMember(closure_131_0)) {
-          const request2 = closure_132_4.getRequest(closure_131_0);
-          let applicationStatus2;
-          if (request2 != null) {
-            applicationStatus2 = request2.applicationStatus;
+        if (!closure_131_2) {
+          str3 = "joined";
+          if (!closure_132_5.isMember(closure_131_0)) {
+            const request2 = closure_132_4.getRequest(closure_131_0);
+            let applicationStatus2;
+            if (request2 != null) {
+              applicationStatus2 = request2.applicationStatus;
+            }
+            let str4 = "failed";
+            if (applicationStatus2 === closure_132_0(closure_132_2[4]).GuildJoinRequestApplicationStatuses.SUBMITTED) {
+              str4 = "pending";
+            }
+            str3 = str4;
           }
-          let str4 = "failed";
-          if (applicationStatus2 === closure_132_0(closure_132_2[4]).GuildJoinRequestApplicationStatuses.SUBMITTED) {
-            str4 = "pending";
-          }
-          str3 = str4;
         }
-        closure_131_2 = str3;
+        closure_131_4 = str3;
         if (closure_131_1 != null) {
-          tmp61(closure_131_2);
+          tmp74(closure_131_4);
         }
       }
       c6 = 0;
       closure_132_7.delete(closure_131_0);
       let str5 = "joined";
-      if (!closure_132_5.isMember(closure_131_0)) {
-        const request3 = closure_132_4.getRequest(closure_131_0);
-        let applicationStatus3;
-        if (request3 != null) {
-          applicationStatus3 = request3.applicationStatus;
+      if (!closure_131_2) {
+        str5 = "joined";
+        if (!closure_132_5.isMember(closure_131_0)) {
+          const request3 = closure_132_4.getRequest(closure_131_0);
+          let applicationStatus3;
+          if (request3 != null) {
+            applicationStatus3 = request3.applicationStatus;
+          }
+          let str6 = "failed";
+          if (applicationStatus3 === closure_132_0(closure_132_2[4]).GuildJoinRequestApplicationStatuses.SUBMITTED) {
+            str6 = "pending";
+          }
+          str5 = str6;
         }
-        let str6 = "failed";
-        if (applicationStatus3 === closure_132_0(closure_132_2[4]).GuildJoinRequestApplicationStatuses.SUBMITTED) {
-          str6 = "pending";
-        }
-        str5 = str6;
       }
-      closure_131_2 = str5;
+      closure_131_4 = str5;
       if (closure_131_1 != null) {
-        tmp81(closure_131_2);
+        tmp97(closure_131_4);
       }
       throw closure_5;
-    } catch (tmp97) {
-      closure_5 = tmp97;
+    } catch (tmp113) {
+      closure_5 = tmp113;
       if (tmp5 === c6) {
         c8 = tmp3;
-        throw tmp97;
-      } else if (tmp2 === tmp99) {
+        throw tmp113;
+      } else if (tmp2 === tmp115) {
         c7 = tmp2;
       } else {
         c7 = tmp;

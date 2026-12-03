@@ -1,6 +1,6 @@
-// === Module 6881: DismissibleQuestContentFlags ===
+// === Module 6021: DismissibleQuestContentFlags ===
 
-// Module 6881 (DismissibleQuestContentFlags)
+// Module 6021 (DismissibleQuestContentFlags)
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("../discord_common/js/shared/shared-constants/DismissibleQuestContentFlags.tsx");

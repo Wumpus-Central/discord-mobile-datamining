@@ -1,17 +1,17 @@
-// === Module 7095: MarkupSubtextRule ===
+// === Module 6653: MarkupSubtextRule ===
 
-// Module 7095 (MarkupSubtextRule)
-import _mod2070 from "module_2070" /* 2070 */;
+// Module 6653 (MarkupSubtextRule)
+import _mod2071 from "module_2071" /* 2071 */;
 import size from "module_2" /* 2 */;
 
-const _modDef2070 = _mod2070;
+const _modDef2071 = _mod2071;
 
 const re2 = /\n$/;
 const re3 = /^ *-# +((?!-#)[^\n]+)(?:\n|$)/;
 const result = size.fileFinishedImporting("modules/markup/MarkupSubtextRule.tsx");
 
 export default {
-  order: _modDef2070.defaultRules.heading.order,
+  order: _modDef2071.defaultRules.heading.order,
   requiredFirstCharacters: ["-"],
   match(arg0, allowSubtext, str) {
     let tmp = null;
@@ -22,7 +22,7 @@ export default {
         }
         tmp = tmp4;
       }
-      tmp4 = _mod2070.anyScopeRegex(re3)(arg0, allowSubtext, str);
+      tmp4 = _mod2071.anyScopeRegex(re3)(arg0, allowSubtext, str);
     }
     return tmp;
   },
@@ -32,7 +32,7 @@ export default {
     const trimmed = arg0[1].trim();
     const merged = Object.assign(arg2);
     obj3.allowSubtext = false;
-    obj.content = _mod2070.parseInline(arg1, trimmed, obj3);
+    obj.content = _mod2071.parseInline(arg1, trimmed, obj3);
     return obj;
   }
 };

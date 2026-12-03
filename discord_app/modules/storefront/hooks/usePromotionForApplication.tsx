@@ -1,7 +1,7 @@
-// === Module 11250: usePromotionForApplication ===
+// === Module 8655: usePromotionForApplication ===
 
-// Module 11250 (usePromotionForApplication)
-import StorefrontPromotionStore from "StorefrontPromotionStore" /* 11128 */;
+// Module 8655 (usePromotionForApplication)
+import StorefrontPromotionStore from "StorefrontPromotionStore" /* 8623 */;
 
 const require = globalThis.__r;
 

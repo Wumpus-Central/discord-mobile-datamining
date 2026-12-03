@@ -1,6 +1,6 @@
-// === Module 12534: AutomodActionType ===
+// === Module 12282: AutomodActionType ===
 
-// Module 12534 (AutomodActionType)
+// Module 12282 (AutomodActionType)
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("../discord_common/js/shared/shared-constants/AutomodActionType.tsx");

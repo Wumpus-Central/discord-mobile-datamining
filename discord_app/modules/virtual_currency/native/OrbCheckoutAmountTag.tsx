@@ -1,13 +1,13 @@
-// === Module 11584: OrbCheckoutAmountTag ===
+// === Module 13644: OrbCheckoutAmountTag ===
 
-// Module 11584 (OrbCheckoutAmountTag)
+// Module 13644 (OrbCheckoutAmountTag)
 import _mod17 from "module_17" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1112 */;
-import Text_Text from "Text/Text" /* 5635 */;
-import OrbsIcon from "OrbsIcon" /* 9466 */;
+import Text_Text from "Text/Text" /* 5670 */;
+import OrbsIcon from "OrbsIcon" /* 8652 */;
 import jsxProd from "jsxProd" /* 21 */;
-import createStyles from "createStyles" /* 5044 */;
+import createStyles from "createStyles" /* 5151 */;
 import size from "module_2" /* 2 */;
 
 const View = _mod17.View;

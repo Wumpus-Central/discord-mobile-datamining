@@ -1,15 +1,15 @@
-// === Module 18729: ConjureSetupAskCard ===
+// === Module 18897: ConjureSetupAskCard ===
 
-// Module 18729 (ConjureSetupAskCard)
+// Module 18897 (ConjureSetupAskCard)
 import nativeDefault from "native" /* 575 */;
-import _modDef4246 from "module_4246" /* 4246 */;
-import spring_spring from "spring/spring" /* 5645 */;
-import springPresets from "springPresets" /* 5646 */;
-import useConjureAppSettingsFormDefault from "useConjureAppSettingsForm" /* 18527 */;
-import openConjureSetupAskFormDefault from "openConjureSetupAskForm" /* 18731 */;
+import _modDef4353 from "module_4353" /* 4353 */;
+import spring_spring from "spring/spring" /* 5681 */;
+import springPresets from "springPresets" /* 5687 */;
+import useConjureAppSettingsFormDefault from "useConjureAppSettingsForm" /* 18694 */;
+import openConjureSetupAskFormDefault from "openConjureSetupAskForm" /* 18899 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import noop from "module_19" /* 19 */;
-import AccessibilityStore from "AccessibilityStore" /* 5045 */;
+import AccessibilityStore from "AccessibilityStore" /* 5152 */;
 
 const require = globalThis.__r;
 
@@ -74,7 +74,7 @@ function InlineSettingsForm(projectId) {
   items = [tmp.fields, ];
   let obj3 = { variant: "primary", size: "sm", text: null, loading: null, disabled: null, onPress: null };
   const intl = require("util").intl;
-  obj3.text = intl.string(_modDef4246.A7dQd9);
+  obj3.text = intl.string(_modDef4353.A7dQd9);
   obj3.loading = tmp.saving;
   obj3.disabled = !tmp.canSave;
   obj3.onPress = function handleSave() {
@@ -94,7 +94,7 @@ function InlineSettingsForm(projectId) {
 const View = fn(17).View;
 const jsxProd = fn(21);
 ({ jsx: metroImportDefault, jsxs: closure_8, Fragment: closure_9 } = jsxProd);
-const createStyles = fn(5044);
+const createStyles = fn(5151);
 let obj2 = { card: { marginTop: nativeDefault.space.PX_8, gap: nativeDefault.space.PX_8 }, cardAwaiting: null, status: null };
 let obj3 = { marginTop: nativeDefault.space.PX_8, gap: nativeDefault.space.PX_8 };
 obj2.cardAwaiting = { borderColor: nativeDefault.colors.BACKGROUND_BRAND };
@@ -122,7 +122,7 @@ export default function ConjureSetupAskCard(projectId) {
   items = [AccessibilityStore];
   const stateFromStores = require("initialize").useStateFromStores(items, () => useReducedMotion.useReducedMotion);
   const obj2 = require("initialize");
-  const sharedValue = require("module_1655").useSharedValue(1);
+  const sharedValue = require("module_1656").useSharedValue(1);
   const items1 = [sharedValue, entering, status, stateFromStores, conjureSetupAskCard.transitionId];
   const layoutEffect = stateFromStores.useLayoutEffect(() => {
     if (entering) {
@@ -133,7 +133,7 @@ export default function ConjureSetupAskCard(projectId) {
     }
     const result2 = sharedValue.set(1);
   }, items1);
-  const obj3 = require("module_1655");
+  const obj3 = require("module_1656");
   const items2 = [closure_11, sharedValue, require("native")];
   _require = undefined;
   importDefault = undefined;
@@ -152,8 +152,8 @@ export default function ConjureSetupAskCard(projectId) {
   ConjureSetupAskCardTsx1.__closure = items3;
   ConjureSetupAskCardTsx1.__workletHash = 11158670898070;
   ConjureSetupAskCardTsx1.__initData = tmp10;
-  const animatedStyle = require("module_1655").useAnimatedStyle(ConjureSetupAskCardTsx1);
-  const obj4 = require("module_1655");
+  const animatedStyle = require("module_1656").useAnimatedStyle(ConjureSetupAskCardTsx1);
+  const obj4 = require("module_1656");
   const items4 = [closure_12, sharedValue];
   _require = undefined;
   [tmp14, tmp15] = items4;
@@ -172,7 +172,7 @@ export default function ConjureSetupAskCard(projectId) {
   ConjureSetupAskCardTsx2.__workletHash = 4768574487471;
   ConjureSetupAskCardTsx2.__initData = tmp14;
   let tmp17 = null;
-  const animatedStyle1 = require("module_1655").useAnimatedStyle(ConjureSetupAskCardTsx2);
+  const animatedStyle1 = require("module_1656").useAnimatedStyle(ConjureSetupAskCardTsx2);
   if (conjureSetupAskCard.tags.length > 0) {
     const obj5 = { label: copy.title, size: "xs", items: null };
     const tags = conjureSetupAskCard.tags;

@@ -1,7 +1,7 @@
-// === Module 9369: PremiumNitroNavigationStore ===
+// === Module 10166: PremiumNitroNavigationStore ===
 
-// Module 9369 (PremiumNitroNavigationStore)
-import ZustandStore from "ZustandStore" /* 5233 */;
+// Module 10166 (PremiumNitroNavigationStore)
+import ZustandStore from "ZustandStore" /* 5739 */;
 import size from "module_2" /* 2 */;
 
 const zustandStore = ZustandStore.createZustandStore(() => ({ scrollToSectionId: "isArray" }));

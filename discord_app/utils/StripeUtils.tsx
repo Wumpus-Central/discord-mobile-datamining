@@ -1,11 +1,11 @@
-// === Module 5822: StripeUtils ===
+// === Module 5914: StripeUtils ===
 
-// Module 5822 (StripeUtils)
+// Module 5914 (StripeUtils)
 import LoggerDefault from "Logger" /* 3 */;
 import initialize from "initialize" /* 504 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import _slicedToArray from "module_32" /* 32 */;
-import LocaleStore from "LocaleStore" /* 2190 */;
+import LocaleStore from "LocaleStore" /* 2191 */;
 
 require = fn;
 function getStripe(payment_gateway_merchant_account_id) {
@@ -13,7 +13,7 @@ function getStripe(payment_gateway_merchant_account_id) {
     let tmp = null;
     if (null != payment_gateway_merchant_account_id) {
       let tmp4;
-      const KEYS_BY_MERCHANT_ACCOUNT_ID = closure_0(5823).StripePaymentSettings.KEYS_BY_MERCHANT_ACCOUNT_ID;
+      const KEYS_BY_MERCHANT_ACCOUNT_ID = closure_0(5915).StripePaymentSettings.KEYS_BY_MERCHANT_ACCOUNT_ID;
       if (KEYS_BY_MERCHANT_ACCOUNT_ID != null) {
         tmp4 = KEYS_BY_MERCHANT_ACCOUNT_ID[payment_gateway_merchant_account_id];
       }
@@ -52,7 +52,7 @@ function getStripe(payment_gateway_merchant_account_id) {
   if (null != value) {
     return value;
   } else {
-    closure_1 = require("module_5824").loadStripe(tmp);
+    closure_1 = require("module_5916").loadStripe(tmp);
     const tmp6 = (async () => {
       if (c5 === 2) {
         c5 = 3;

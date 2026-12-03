@@ -1,9 +1,9 @@
-// === Module 11298: useProductDescription ===
+// === Module 14529: useProductDescription ===
 
-// Module 11298 (useProductDescription)
+// Module 14529 (useProductDescription)
 import _mod19 from "module_19" /* 19 */;
 import util from "util" /* 1112 */;
-import CollectiblesItemType from "CollectiblesItemType" /* 2114 */;
+import CollectiblesItemType from "CollectiblesItemType" /* 2115 */;
 import size from "module_2" /* 2 */;
 
 function getBundleDescription(bundledProducts) {

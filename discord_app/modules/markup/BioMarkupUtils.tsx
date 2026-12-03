@@ -1,18 +1,18 @@
-// === Module 13120: BioMarkupUtils ===
+// === Module 12873: BioMarkupUtils ===
 
-// Module 13120 (BioMarkupUtils)
+// Module 12873 (BioMarkupUtils)
 import privDefault from "priv" /* 1456 */;
-import _modDef2070 from "module_2070" /* 2070 */;
-import MarkupReactRulesDefault from "MarkupReactRules" /* 6122 */;
-import MarkupRulesDefault from "MarkupRules" /* 7073 */;
-import combineMarkupRules_mod from "combineMarkupRules" /* 7072 */;
-import MarkupParser from "markup/MarkupParser" /* 7180 */;
-import MarkupUtils_mod from "MarkupUtils" /* 7068 */;
+import _modDef2071 from "module_2071" /* 2071 */;
+import MarkupReactRulesDefault from "MarkupReactRules" /* 5705 */;
+import MarkupRulesDefault from "MarkupRules" /* 6630 */;
+import combineMarkupRules_mod from "combineMarkupRules" /* 6629 */;
+import MarkupParser from "markup/MarkupParser" /* 6751 */;
+import MarkupUtils_mod from "MarkupUtils" /* 6625 */;
 import apply from "apply" /* 12 */;
 
 let combineMarkupRules = combineMarkupRules_mod;
 const items = [MarkupRulesDefault.PROFILE_BIO_RULES, MarkupReactRulesDefault({ enableBuildOverrides: false, mustConfirmExternalLink: true }), ];
-const MarkupReactRules = fn(6122);
+const MarkupReactRules = fn(5705);
 items[2] = MarkupReactRules.createFetchingGameMentionRule();
 const importDefaultResultResult = combineMarkupRules(items);
 let c2 = importDefaultResultResult;
@@ -81,8 +81,8 @@ export function parseBioReactWithCachedAST(description, guildId) {
       const result = closure_3.set(combined, tmp5);
       value = tmp5;
     }
-    const obj3 = _modDef2070;
-    return obj3.reactFor(_modDef2070.ruleOutput(importDefaultResultResult, "react"))(value);
+    const obj3 = _modDef2071;
+    return obj3.reactFor(_modDef2071.ruleOutput(importDefaultResultResult, "react"))(value);
   }
 }
 export const parseBioReactWithoutScrolling = MarkupUtils.reactParserFor(combineMarkupRules(items1));

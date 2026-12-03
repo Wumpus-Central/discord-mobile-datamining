@@ -1,13 +1,13 @@
-// === Module 19110: GroupDMRecipientLimitTitle ===
+// === Module 19281: GroupDMRecipientLimitTitle ===
 
-// Module 19110 (GroupDMRecipientLimitTitle)
+// Module 19281 (GroupDMRecipientLimitTitle)
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1112 */;
-import useToken from "useToken" /* 5608 */;
-import Text_Text from "Text/Text" /* 5635 */;
-import NitroWheelIcon from "NitroWheelIcon" /* 9638 */;
-import GroupDMNitroUpsellModel from "GroupDMNitroUpsellModel" /* 12109 */;
-import openGroupDMNitroCapInfoActionSheetDefault from "openGroupDMNitroCapInfoActionSheet" /* 13163 */;
+import useToken from "useToken" /* 5661 */;
+import Text_Text from "Text/Text" /* 5670 */;
+import NitroWheelIcon from "NitroWheelIcon" /* 8648 */;
+import GroupDMNitroUpsellModel from "GroupDMNitroUpsellModel" /* 11901 */;
+import openGroupDMNitroCapInfoActionSheetDefault from "openGroupDMNitroCapInfoActionSheet" /* 12916 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
@@ -16,7 +16,7 @@ get_ActivityIndicator = fn(17);
 const MAX_GROUP_DM_PARTICIPANTS = fn(1071).MAX_GROUP_DM_PARTICIPANTS;
 const jsxProd = fn(21);
 ({ jsx: closure_6, jsxs: metroImportDefault, Fragment: closure_8 } = jsxProd);
-const createStyles = fn(5044);
+const createStyles = fn(5151);
 let obj2 = { title: { textAlign: "center", fontSize: 18 }, subtitleRow: { alignSelf: "center", flexDirection: "row", alignItems: "center", gap: nativeDefault.space.PX_4 }, subtitle: { textAlign: "center" }, nitroWheelIcon: null };
 const PlatformUtils = fn(1380);
 let tmp5;

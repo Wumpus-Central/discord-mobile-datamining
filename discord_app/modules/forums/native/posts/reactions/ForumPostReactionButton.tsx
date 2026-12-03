@@ -1,21 +1,21 @@
-// === Module 10737: ForumPostReactionButton ===
+// === Module 10802: ForumPostReactionButton ===
 
-// Module 10737 (ForumPostReactionButton)
+// Module 10802 (ForumPostReactionButton)
 import nativeDefault from "native" /* 575 */;
 import utils_ColorUtils from "utils/ColorUtils" /* 1089 */;
 import util from "util" /* 1112 */;
 import AvatarUtilsDefault from "AvatarUtils" /* 1414 */;
-import UserSettings from "UserSettings" /* 4869 */;
-import ReactionUtils from "ReactionUtils" /* 4988 */;
-import MessageReactionsTypes from "MessageReactionsTypes" /* 5626 */;
-import Text_Text from "Text/Text" /* 5635 */;
-import Pressables from "Pressables" /* 6153 */;
-import EmojiDefault from "Emoji" /* 7489 */;
-import reactions_ReactionUtils from "reactions/ReactionUtils" /* 9093 */;
-import useNativeForumPostHandlersDefault from "useNativeForumPostHandlers" /* 10738 */;
-import useReactionPermissionsDefault from "useReactionPermissions" /* 11716 */;
-import useEmojiColorPalette from "useEmojiColorPalette" /* 11718 */;
-import AnimatedCounterDefault from "AnimatedCounter" /* 11720 */;
+import UserSettings from "UserSettings" /* 4976 */;
+import ReactionUtils from "ReactionUtils" /* 5095 */;
+import Text_Text from "Text/Text" /* 5670 */;
+import Pressables from "Pressables" /* 6765 */;
+import EmojiDefault from "Emoji" /* 7532 */;
+import MessageReactionsTypes from "MessageReactionsTypes" /* 8347 */;
+import useNativeForumPostHandlersDefault from "useNativeForumPostHandlers" /* 10803 */;
+import reactions_ReactionUtils from "reactions/ReactionUtils" /* 11281 */;
+import useEmojiColorPalette from "useEmojiColorPalette" /* 11305 */;
+import useReactionPermissionsDefault from "useReactionPermissions" /* 11343 */;
+import AnimatedCounterDefault from "AnimatedCounter" /* 11345 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
@@ -147,7 +147,7 @@ class ReactionButton {
 const View = fn(17).View;
 const jsxProd = fn(21);
 ({ jsxs: hasOwnProperty, jsx: closure_6 } = jsxProd);
-const createStyles = fn(5044);
+const createStyles = fn(5151);
 let obj2 = { container: { display: "flex", flexDirection: "row", alignItems: "center", justifyContent: "center", paddingHorizontal: 8, borderRadius: nativeDefault.radii.sm, borderWidth: 1, borderColor: nativeDefault.colors.REACTION_BORDER_DEFAULT, backgroundColor: nativeDefault.colors.REACTION_BACKGROUND_DEFAULT, minWidth: 32, minHeight: 26, maxHeight: 26 }, selected: null, textEmoji: null, imageEmoji: null, countContainer: null };
 let obj3 = { display: "flex", flexDirection: "row", alignItems: "center", justifyContent: "center", paddingHorizontal: 8, borderRadius: nativeDefault.radii.sm, borderWidth: 1, borderColor: nativeDefault.colors.REACTION_BORDER_DEFAULT, backgroundColor: nativeDefault.colors.REACTION_BACKGROUND_DEFAULT, minWidth: 32, minHeight: 26, maxHeight: 26 };
 obj2.selected = { borderColor: nativeDefault.colors.REACTION_BORDER_REACTED_DEFAULT, backgroundColor: nativeDefault.colors.REACTION_BACKGROUND_REACTED_DEFAULT };

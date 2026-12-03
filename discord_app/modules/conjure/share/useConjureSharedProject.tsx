@@ -1,17 +1,17 @@
-// === Module 12384: useConjureSharedProject ===
+// === Module 12123: useConjureSharedProject ===
 
-// Module 12384 (useConjureSharedProject)
-import loadConjureSharedProjectDefault from "loadConjureSharedProject" /* 12012 */;
+// Module 12123 (useConjureSharedProject)
+import loadConjureSharedProjectDefault from "loadConjureSharedProject" /* 11656 */;
 import noop from "module_19" /* 19 */;
-import ApplicationStore from "ApplicationStore" /* 2166 */;
+import ApplicationStore from "ApplicationStore" /* 2167 */;
 import UserStore from "UserStore" /* 1388 */;
-import ConjureProjectStore from "ConjureProjectStore" /* 6935 */;
-import ConjureSharedProjectStore from "ConjureSharedProjectStore" /* 12004 */;
+import ConjureProjectStore from "ConjureProjectStore" /* 5335 */;
+import ConjureSharedProjectStore from "ConjureSharedProjectStore" /* 11650 */;
 
 const require = globalThis.__r;
 
 const require = fn;
-const canRemixProject = fn(6935).canRemixProject;
+const canRemixProject = fn(5335).canRemixProject;
 const size = fn(2);
 const result = size.fileFinishedImporting("modules/conjure/share/useConjureSharedProject.tsx");
 

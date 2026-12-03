@@ -1,10 +1,10 @@
-// === Module 10155: StreamQualityLiveIndicator ===
+// === Module 13974: StreamQualityLiveIndicator ===
 
-// Module 10155 (StreamQualityLiveIndicator)
+// Module 13974 (StreamQualityLiveIndicator)
 import nativeDefault from "native" /* 575 */;
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1257 */;
-import openPremiumModalDefault from "openPremiumModal" /* 9102 */;
-import PremiumFeaturesCards from "PremiumFeaturesCards" /* 9696 */;
+import PremiumFeaturesCards from "PremiumFeaturesCards" /* 10000 */;
+import openPremiumModalDefault from "openPremiumModal" /* 10030 */;
 import noop from "module_19" /* 19 */;
 
 const require = globalThis.__r;
@@ -14,10 +14,10 @@ const View = fn(17).View;
 const AnalyticEvents = fn(1071).AnalyticEvents;
 const PremiumConstants = fn(1390);
 ({ PremiumTypes: closure_6, PremiumUpsellTypes: metroImportDefault } = PremiumConstants);
-const ResolutionTypes = fn(5856).ResolutionTypes;
+const ResolutionTypes = fn(5363).ResolutionTypes;
 const jsxProd = fn(21);
 ({ jsx: closure_9, jsxs: closure_10 } = jsxProd);
-const createStyles = fn(5044);
+const createStyles = fn(5151);
 let obj2 = { liveIndicator: { flexDirection: "row", alignItems: "center", height: 18 }, liveTag: { borderBottomLeftRadius: nativeDefault.radii.none, borderTopLeftRadius: nativeDefault.radii.none, height: 18, textAlign: "center" }, qualityTag: null, qualityTagText: null, reducedQualityTagText: null, nitroWheel: null };
 let obj3 = { borderBottomLeftRadius: nativeDefault.radii.none, borderTopLeftRadius: nativeDefault.radii.none, height: 18, textAlign: "center" };
 obj2.qualityTag = { borderBottomLeftRadius: nativeDefault.radii.sm, borderTopLeftRadius: nativeDefault.radii.sm, backgroundColor: nativeDefault.unsafe_rawColors.PRIMARY_800, opacity: 0.8, paddingLeft: 8, paddingRight: 4, flexDirection: "row", alignItems: "center", height: 18 };
@@ -42,7 +42,7 @@ export default function StreamQualityLiveIndicator(arg0) {
   const ref = analyticsLocations.useRef(false);
   let obj2 = require("analytics");
   items = [closure_12, require("timing/timing").withTiming, analyticsLocations.useContext(require("RevealProvider").RevealContext).reveal, require("native").STANDARD_EASING];
-  const animatedStyle = require("module_1655").useAnimatedStyle((function StreamQualityLiveIndicatorTsx1Factory(items) {
+  const animatedStyle = require("module_1656").useAnimatedStyle((function StreamQualityLiveIndicatorTsx1Factory(items) {
     [tmp, tmp2, tmp3, tmp4] = items;
     class StreamQualityLiveIndicatorTsx1 {
       constructor() {
@@ -63,7 +63,7 @@ export default function StreamQualityLiveIndicator(arg0) {
     StreamQualityLiveIndicatorTsx1.__initData = tmp;
     return StreamQualityLiveIndicatorTsx1;
   })(items));
-  const obj3 = require("module_1655");
+  const obj3 = require("module_1656");
   const maxQuality = require("StreamQualityUtils").useMaxQuality(participant);
   try {
     const isPremiumFPSResult = tmp3(tmp4[14]).isPremiumFPS(maxQuality);

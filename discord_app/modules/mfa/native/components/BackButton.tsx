@@ -1,9 +1,9 @@
-// === Module 17315: BackButton ===
+// === Module 17483: BackButton ===
 
-// Module 17315 (BackButton)
+// Module 17483 (BackButton)
 import jsxProd from "jsxProd" /* 21 */;
-import MfaStepsTypes from "MfaStepsTypes" /* 17310 */;
-import buttonDefault from "button" /* 17316 */;
+import MfaStepsTypes from "MfaStepsTypes" /* 17478 */;
+import buttonDefault from "button" /* 17484 */;
 import size from "module_2" /* 2 */;
 
 const jsx = jsxProd.jsx;
@@ -11,9 +11,9 @@ const result = size.fileFinishedImporting("modules/mfa/native/components/BackBut
 
 export default function BackButton(props) {
   props = props.props;
-  importDefault = props(1502).useNavigation();
+  importDefault = props(1503).useNavigation();
   const obj2 = { variant: "secondary", text: null, onPress: null };
-  const obj = props(1502);
+  const obj = props(1503);
   const intl = props(1112).intl;
   obj2.text = intl.string(props(1112).t.Tot4EC);
   obj2.onPress = function onPress() {

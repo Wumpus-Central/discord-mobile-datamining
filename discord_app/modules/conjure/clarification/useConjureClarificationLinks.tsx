@@ -1,10 +1,10 @@
-// === Module 18829: useConjureClarificationLinks ===
+// === Module 18997: useConjureClarificationLinks ===
 
-// Module 18829 (useConjureClarificationLinks)
+// Module 18997 (useConjureClarificationLinks)
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
-import ConjureProjectStore from "ConjureProjectStore" /* 6935 */;
+import ConjureProjectStore from "ConjureProjectStore" /* 5335 */;
 
 const require = globalThis.__r;
 

@@ -1,13 +1,13 @@
-// === Module 15908: getEmbeddedActivityPopoutWindowKey ===
+// === Module 16056: getEmbeddedActivityPopoutWindowKey ===
 
-// Module 15908 (getEmbeddedActivityPopoutWindowKey)
-import embeddedActivityLocationUtils from "embeddedActivityLocationUtils" /* 4965 */;
-import ApplicationStore from "ApplicationStore" /* 2166 */;
-import PopoutWindowStore from "PopoutWindowStore" /* 8422 */;
-import EmbeddedActivitiesStore from "EmbeddedActivitiesStore" /* 4892 */;
+// Module 16056 (getEmbeddedActivityPopoutWindowKey)
+import embeddedActivityLocationUtils from "embeddedActivityLocationUtils" /* 5072 */;
+import ApplicationStore from "ApplicationStore" /* 2167 */;
+import PopoutWindowStore from "PopoutWindowStore" /* 11749 */;
+import EmbeddedActivitiesStore from "EmbeddedActivitiesStore" /* 4999 */;
 
 require = fn;
-const ActivityPanelModes = fn(5670).ActivityPanelModes;
+const ActivityPanelModes = fn(5349).ActivityPanelModes;
 const PopoutWindowKeys = fn(1071).PopoutWindowKeys;
 const size = fn(2);
 const result = size.fileFinishedImporting("modules/activities/getEmbeddedActivityPopoutWindowKey.tsx");

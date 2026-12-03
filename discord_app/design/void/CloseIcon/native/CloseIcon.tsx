@@ -1,7 +1,7 @@
-// === Module 15586: CloseIcon ===
+// === Module 15733: CloseIcon ===
 
-// Module 15586 (CloseIcon)
-import inlineStyles from "inlineStyles" /* 7947 */;
+// Module 15733 (CloseIcon)
+import inlineStyles from "inlineStyles" /* 8001 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;

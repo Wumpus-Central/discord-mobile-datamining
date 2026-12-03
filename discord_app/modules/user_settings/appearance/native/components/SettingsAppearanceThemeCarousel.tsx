@@ -1,20 +1,20 @@
-// === Module 16899: SettingsAppearanceThemeCarousel ===
+// === Module 17067: SettingsAppearanceThemeCarousel ===
 
-// Module 16899 (SettingsAppearanceThemeCarousel)
+// Module 17067 (SettingsAppearanceThemeCarousel)
 import applyDefault from "apply" /* 12 */;
 import nativeDefault from "native" /* 575 */;
-import MobileThemesUtils from "MobileThemesUtils" /* 5250 */;
-import timing_timing from "timing/timing" /* 5254 */;
-import timingPresets from "timingPresets" /* 5257 */;
-import HapticUtils from "HapticUtils" /* 5260 */;
-import _modDef9694 from "module_9694" /* 9694 */;
-import PaginationDefault from "Pagination" /* 11178 */;
-import HexagonCampaignThemeLegalDefault from "HexagonCampaignThemeLegal" /* 16628 */;
-import _modDef16904 from "module_16904" /* 16904 */;
+import HapticUtils from "HapticUtils" /* 5581 */;
+import timing_timing from "timing/timing" /* 5696 */;
+import timingPresets from "timingPresets" /* 6597 */;
+import _modDef9998 from "module_9998" /* 9998 */;
+import PaginationDefault from "Pagination" /* 10285 */;
+import MobileThemesUtils from "MobileThemesUtils" /* 15625 */;
+import HexagonCampaignThemeLegalDefault from "HexagonCampaignThemeLegal" /* 16794 */;
+import _modDef17072 from "module_17072" /* 17072 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
-import SettingsAppearanceConstants from "SettingsAppearanceConstants" /* 16900 */;
-import module_1655 from "module_1655" /* 1655 */;
+import SettingsAppearanceConstants from "SettingsAppearanceConstants" /* 17068 */;
+import module_1656 from "module_1656" /* 1656 */;
 
 const require = globalThis.__r;
 
@@ -22,12 +22,12 @@ require = fn;
 get_ActivityIndicator = fn(17);
 ({ View: hasOwnProperty, ScrollView: closure_6 } = get_ActivityIndicator);
 let ThemeTypes = fn(1071).ThemeTypes;
-const HexagonCampaignConstants = fn(5069);
+const HexagonCampaignConstants = fn(5176);
 ({ HexagonCampaignPerk: closure_9, HexagonCampaignPerkAvailability: closure_10 } = HexagonCampaignConstants);
 const jsxProd = fn(21);
 ({ jsx: closure_11, jsxs: closure_12, Fragment: map1 } = jsxProd);
-let closure_14 = module_1655.createAnimatedComponent(fn(1187).Icon);
-const createStyles = fn(5044);
+let closure_14 = module_1656.createAnimatedComponent(fn(1187).Icon);
+const createStyles = fn(5151);
 let obj = { container: { gap: nativeDefault.space.PX_24, alignItems: "center" }, textCentered: { textAlign: "center" }, hintContainer: { alignSelf: "stretch" }, hintOverlay: { position: "absolute", top: 0, left: 0, right: 0 }, hidden: { opacity: 0 }, labelGroup: null, swatchesGroup: null, badgeSlot: null, titleContainer: null, floatingNuxContainer: null, floatingNux: null, arrowLeft: null, uppercase: null, selectionBorder: null, a11yThemeList: null, a11yThemeListScroll: null };
 let obj3 = { gap: nativeDefault.space.PX_24, alignItems: "center" };
 obj.labelGroup = { gap: nativeDefault.space.PX_4, alignItems: "center" };
@@ -85,10 +85,10 @@ export default function SettingsAppearanceThemeCarousel(themes) {
     return num;
   }, items);
   let obj = require("useIsScreenReaderEnabled");
-  const sharedValue = require("module_1655").useSharedValue(false);
-  let obj3 = require("module_1655");
-  const sharedValue1 = require("module_1655").useSharedValue(false);
-  const obj4 = require("module_1655");
+  const sharedValue = require("module_1656").useSharedValue(false);
+  let obj3 = require("module_1656");
+  const sharedValue1 = require("module_1656").useSharedValue(false);
+  const obj4 = require("module_1656");
   let result = require("MobileThemesUtils").isHexagonCampaignMobileTheme(themes[currentThemeIndex]);
   c12 = result;
   const items1 = [themes];
@@ -125,11 +125,11 @@ export default function SettingsAppearanceThemeCarousel(themes) {
       isThumbstickScrollDevice = isScreenReaderEnabled;
     }
     if (!isThumbstickScrollDevice) {
-      isThumbstickScrollDevice = tmp2(1627).isThumbstickScrollDevice;
+      isThumbstickScrollDevice = tmp2(1628).isThumbstickScrollDevice;
     }
     tmp18 = isThumbstickScrollDevice;
   }
-  const trackHexagonCampaignContentViewed = require("HexagonCampaignAnalytics").useTrackHexagonCampaignContentViewed(tmp2(6875).QuestContent.CLIENT_THEME_SETTINGS, tmp2(16068).HexagonCampaignContentSurface.THEME_PICKER, tmp18);
+  const trackHexagonCampaignContentViewed = require("HexagonCampaignAnalytics").useTrackHexagonCampaignContentViewed(tmp2(6015).QuestContent.CLIENT_THEME_SETTINGS, tmp2(16217).HexagonCampaignContentSurface.THEME_PICKER, tmp18);
   const tmp2Result = require("HexagonCampaignAnalytics");
   const hexagonCampaignPerkAvailability = require("HexagonCampaignPerkAvailability").useHexagonCampaignPerkAvailability(constants.CLIENT_THEME, "SettingsAppearanceThemeCarousel");
   const tmp20 = constants;
@@ -138,7 +138,7 @@ export default function SettingsAppearanceThemeCarousel(themes) {
   if (result) {
     num2 = 1;
   }
-  sharedValue2 = require("module_1655").useSharedValue(num2);
+  sharedValue2 = require("module_1656").useSharedValue(num2);
   const items3 = [result, sharedValue2];
   const effect = obj2.useEffect(() => {
     let num = 0;
@@ -147,7 +147,7 @@ export default function SettingsAppearanceThemeCarousel(themes) {
     }
     const result = sharedValue2.set(timing_timing.withTiming(num, timingPresets.timingStandard));
   }, items3);
-  const tmp2Result8 = require("module_1655");
+  const tmp2Result8 = require("module_1656");
   const items4 = [closure_16, sharedValue2];
   _require = undefined;
   [tmp24, tmp25] = items4;
@@ -162,7 +162,7 @@ export default function SettingsAppearanceThemeCarousel(themes) {
   SettingsAppearanceThemeCarouselTsx1.__workletHash = 10804085890430;
   SettingsAppearanceThemeCarouselTsx1.__initData = tmp24;
   const items6 = [sharedValue, sharedValue1];
-  const animatedStyle = require("module_1655").useAnimatedStyle(SettingsAppearanceThemeCarouselTsx1);
+  const animatedStyle = require("module_1656").useAnimatedStyle(SettingsAppearanceThemeCarouselTsx1);
   const effect1 = obj2.useEffect(() => {
     const timeout = setTimeout(() => {
       const result = sharedValue.set(false);
@@ -207,7 +207,7 @@ export default function SettingsAppearanceThemeCarousel(themes) {
       isNew: false
     });
   }, items8);
-  const tmp2Result9 = require("module_1655");
+  const tmp2Result9 = require("module_1656");
   const items9 = [sharedValue2, require("timing/timing").withTiming, sharedValue, require("timingPresets").timingStandard];
   _require = undefined;
   importDefault = undefined;
@@ -234,12 +234,12 @@ export default function SettingsAppearanceThemeCarousel(themes) {
   SettingsAppearanceThemeCarouselTsx2.__closure = items10;
   SettingsAppearanceThemeCarouselTsx2.__workletHash = 8724897694824;
   SettingsAppearanceThemeCarouselTsx2.__initData = tmp29;
-  const animatedStyle1 = require("module_1655").useAnimatedStyle(SettingsAppearanceThemeCarouselTsx2);
+  const animatedStyle1 = require("module_1656").useAnimatedStyle(SettingsAppearanceThemeCarouselTsx2);
   const obj6 = { style: tmp.titleContainer, children: null };
-  const tmp2Result10 = require("module_1655");
+  const tmp2Result10 = require("module_1656");
   let tmp36 = null;
   if (tmp2Result11.isNitroGatedMobileTheme(themes[currentThemeIndex])) {
-    const obj7 = { source: _modDef9694, style: animatedStyles.iconHeaderSecondary, size: tmp2(1187).IconSizes.SMALL_20 };
+    const obj7 = { source: _modDef9998, style: animatedStyles.iconHeaderSecondary, size: tmp2(1187).IconSizes.SMALL_20 };
     tmp36 = sharedValue1(rounded, obj7);
   }
   const items11 = [tmp36, ];
@@ -247,7 +247,7 @@ export default function SettingsAppearanceThemeCarousel(themes) {
   items11[1] = sharedValue1(require("Text/Text").Text, obj8);
   obj6.children = items11;
   if (!isScreenReaderEnabled) {
-    if (!tmp2(1627).isThumbstickScrollDevice) {
+    if (!tmp2(1628).isThumbstickScrollDevice) {
       const obj9 = { children: null };
       const obj10 = { pointerEvents: "none", style: tmp.selectionBorder };
       const items12 = [tmp40(closure_5, obj10), ];
@@ -361,12 +361,12 @@ export default function SettingsAppearanceThemeCarousel(themes) {
       if (tmp40Result6) {
         const obj21 = { theme: ThemeTypes.DARK, children: null };
         const obj22 = { perk: tmp20.CLIENT_THEME, variant: "expressive" };
-        obj21.children = tmp40(tmp53(16106), obj22);
-        tmp40Result6 = tmp40(tmp2(5105).ThemeContextProvider, obj21);
+        obj21.children = tmp40(tmp53(16313), obj22);
+        tmp40Result6 = tmp40(tmp2(5212).ThemeContextProvider, obj21);
       }
       const obj23 = { children: null };
       obj20.children = tmp40Result6;
-      const items16 = [tmp40(module_1655.View, obj20), tmp40Result];
+      const items16 = [tmp40(module_1656.View, obj20), tmp40Result];
       obj19.children = items16;
       const items17 = [tmp34(closure_5, obj19), ];
       const obj24 = { style: tmp.labelGroup, children: null };
@@ -376,7 +376,7 @@ export default function SettingsAppearanceThemeCarousel(themes) {
       obj23.children = items17;
       const obj25 = { style: tmp.container, children: null };
       const obj26 = { style: tmp.floatingNuxContainer, children: null };
-      tmp2Result12 = tmp2(5250);
+      tmp2Result12 = tmp2(15625);
       const obj27 = { style: null, children: null };
       const items19 = [tmp.floatingNux, animatedStyle1, , ];
       ({ bgSurfaceOverlay: arr21[2], borderFaint: arr21[3] } = animatedStyles);
@@ -384,7 +384,7 @@ export default function SettingsAppearanceThemeCarousel(themes) {
       const obj28 = { style: null, source: null, size: null };
       const items20 = [tmp.arrowLeft, animatedStyles.iconInteractive];
       obj28.style = items20;
-      obj28.source = _modDef16904;
+      obj28.source = _modDef17072;
       obj28.size = tmp2(1187).IconSizes.REFRESH_SMALL_16;
       const items21 = [tmp40(rounded, obj28), ];
       const obj29 = { animated: true, style: null, variant: "body-sm/medium", maxFontSizeMultiplier: 1.5, children: null };
@@ -392,9 +392,9 @@ export default function SettingsAppearanceThemeCarousel(themes) {
       obj29.style = items22;
       const intl3 = tmp2(1112).intl;
       obj29.children = intl3.string(tmp2(1112).t.y2b7CA);
-      items21[1] = tmp40(tmp2(5635).Text, obj29);
+      items21[1] = tmp40(tmp2(5670).Text, obj29);
       obj27.children = items21;
-      obj26.children = tmp34(module_1655.View, obj27);
+      obj26.children = tmp34(module_1656.View, obj27);
       const items23 = [tmp40(closure_5, obj26), tmp34(memo1, obj23)];
       obj25.children = items23;
       return tmp34(closure_5, obj25);

@@ -1,9 +1,9 @@
-// === Module 11457: conjureCopyPlan ===
+// === Module 10599: conjureCopyPlan ===
 
-// Module 11457 (conjureCopyPlan)
-import ConjureConnectionStore from "ConjureConnectionStore" /* 7694 */;
-import ConjureRemix from "ConjureRemix" /* 11454 */;
-import startConjureScopeMigration from "startConjureScopeMigration" /* 11458 */;
+// Module 10599 (conjureCopyPlan)
+import ConjureConnectionStore from "ConjureConnectionStore" /* 7758 */;
+import ConjureRemix from "ConjureRemix" /* 10595 */;
+import startConjureScopeMigration from "startConjureScopeMigration" /* 10600 */;
 import size from "module_2" /* 2 */;
 
 const sendUserMessage = ConjureConnectionStore.sendUserMessage;

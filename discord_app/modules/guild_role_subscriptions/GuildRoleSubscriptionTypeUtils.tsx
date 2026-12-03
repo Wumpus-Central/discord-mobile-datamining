@@ -1,11 +1,11 @@
-// === Module 16855: GuildRoleSubscriptionTypeUtils ===
+// === Module 17023: GuildRoleSubscriptionTypeUtils ===
 
-// Module 16855 (GuildRoleSubscriptionTypeUtils)
+// Module 17023 (GuildRoleSubscriptionTypeUtils)
 import Constants from "Constants" /* 1082 */;
 import util from "util" /* 1112 */;
 import PremiumConstants from "PremiumConstants" /* 1390 */;
-import PriceUtils from "PriceUtils" /* 6326 */;
-import GuildRoleSubscriptionsConstants from "GuildRoleSubscriptionsConstants" /* 16831 */;
+import PriceUtils from "PriceUtils" /* 5936 */;
+import GuildRoleSubscriptionsConstants from "GuildRoleSubscriptionsConstants" /* 16999 */;
 import size from "module_2" /* 2 */;
 
 const constants = GuildRoleSubscriptionsConstants.GuildRoleSubscriptionBenefitTypes;

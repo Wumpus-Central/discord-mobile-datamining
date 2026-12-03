@@ -1,10 +1,10 @@
-// === Module 11215: useTrackShopCardImpression ===
+// === Module 9421: useTrackShopCardImpression ===
 
-// Module 11215 (useTrackShopCardImpression)
+// Module 9421 (useTrackShopCardImpression)
 import discord_common_AnalyticsUtils from "discord_common/AnalyticsUtils" /* 1265 */;
-import useTrackImpression from "useTrackImpression" /* 6117 */;
-import CollectiblesProductUtils from "CollectiblesProductUtils" /* 6323 */;
-import CollectiblesUtils from "CollectiblesUtils" /* 6324 */;
+import useTrackImpression from "useTrackImpression" /* 5677 */;
+import CollectiblesProductUtils from "CollectiblesProductUtils" /* 8251 */;
+import CollectiblesUtils from "CollectiblesUtils" /* 8252 */;
 import noop from "module_19" /* 19 */;
 
 const require = globalThis.__r;

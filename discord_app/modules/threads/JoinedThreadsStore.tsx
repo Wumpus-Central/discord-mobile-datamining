@@ -1,11 +1,11 @@
-// === Module 4978: JoinedThreadsStore ===
+// === Module 5085: JoinedThreadsStore ===
 
-// Module 4978 (JoinedThreadsStore)
+// Module 5085 (JoinedThreadsStore)
 import applyDefault from "apply" /* 12 */;
 import initializeDefault from "initialize" /* 504 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
-import ChannelRecord from "ChannelRecord" /* 4897 */;
-import MuteTimersDefault from "MuteTimers" /* 4979 */;
+import ChannelRecord from "ChannelRecord" /* 5004 */;
+import MuteTimersDefault from "MuteTimers" /* 5086 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
 import size from "module_2" /* 2 */;
 
@@ -137,9 +137,9 @@ prototype["initialize"] = function initialize() {
 prototype["hasJoined"] = function hasJoined(id) {
   return id in obj;
 };
-prototype["joinTimestamp"] = function joinTimestamp(id2) {
+prototype["joinTimestamp"] = function joinTimestamp(id) {
   let joinTimestamp;
-  if (obj[id2] != null) {
+  if (obj[id] != null) {
     joinTimestamp = tmp.joinTimestamp;
   }
   return joinTimestamp;

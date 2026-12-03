@@ -1,9 +1,9 @@
-// === Module 19750: trackVoiceFeedback ===
+// === Module 19927: trackVoiceFeedback ===
 
-// Module 19750 (trackVoiceFeedback)
+// Module 19927 (trackVoiceFeedback)
 import _objectWithoutProperties from "_objectWithoutProperties" /* 109 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
-import MediaEngineStore from "MediaEngineStore" /* 2133 */;
+import MediaEngineStore from "MediaEngineStore" /* 2134 */;
 
 let closure_6 = async function _trackVoiceFeedback() {
   const settings = closure_133_5.getSettings();
@@ -31,15 +31,24 @@ let closure_6 = async function _trackVoiceFeedback() {
   if (closure_132_1 == null) {
     rating = "no response";
   }
-  const obj7 = { rating, category: closure_132_2, reason_code: closure_132_3, reason_description: closure_132_4, reason_variant: closure_132_5, feedback: closure_132_6, audio_input_mode: settings.mode, automatic_audio_input_sensitivity_enabled: settings.modeOptions.autoThreshold, audio_input_sensitivity: settings.modeOptions.threshold, vad_use_advanced_voice_activity: settings.modeOptions.vadUseKrisp, echo_cancellation_enabled: settings.echoCancellation, noise_suppression_enabled: settings.noiseSuppression, automatic_gain_control_enabled: settings.automaticGainControl, voice_output_volume: settings.outputVolume, noise_cancellation_enabled: noiseCancellation, input_device_name: null, output_device_name: null, video_device_name: null, audio_subsystem: null, audio_layer: null, automatic_audio_subsystem: null, krisp_nc_model: null, audio_output_mode: null };
+  const obj7 = { rating, category: closure_132_2, reason_code: closure_132_3, reason_description: closure_132_4, reason_variant: closure_132_5, feedback: closure_132_6, audio_input_mode: settings.mode, automatic_audio_input_sensitivity_enabled: settings.modeOptions.autoThreshold, audio_input_sensitivity: settings.modeOptions.threshold, vad_use_advanced_voice_activity: settings.modeOptions.vadUseKrisp, echo_cancellation_enabled: settings.echoCancellation, noise_suppression_enabled: settings.noiseSuppression, automatic_gain_control_enabled: settings.automaticGainControl, voice_output_volume: settings.outputVolume, noise_cancellation_enabled: noiseCancellation, input_device_name: null, input_device_hardware_id: null, output_device_name: null, output_device_hardware_id: null, video_device_name: null, audio_subsystem: null, audio_layer: null, automatic_audio_subsystem: null, krisp_nc_model: null, audio_output_mode: null };
   if (closure_132_10 != null) {
     const name = closure_132_10.name;
   }
   obj7.input_device_name = name;
+  if (closure_132_10 != null) {
+    const hardwareId = closure_132_10.hardwareId;
+  }
+  obj7.input_device_hardware_id = closure_133_0(closure_133_1[5])(hardwareId);
   if (closure_132_12 != null) {
     const name1 = closure_132_12.name;
   }
   obj7.output_device_name = name1;
+  closure_133_0(closure_133_1[5]);
+  if (closure_132_12 != null) {
+    const hardwareId1 = closure_132_12.hardwareId;
+  }
+  obj7.output_device_hardware_id = closure_133_0(closure_133_1[5])(hardwareId1);
   if (closure_132_14 != null) {
     const name2 = closure_132_14.name;
   }

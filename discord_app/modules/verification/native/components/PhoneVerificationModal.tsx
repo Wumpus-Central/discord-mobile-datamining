@@ -1,10 +1,10 @@
-// === Module 7399: PhoneVerificationModal ===
+// === Module 7312: PhoneVerificationModal ===
 
-// Module 7399 (PhoneVerificationModal)
-import UserSettingsConfirmPasswordDefault from "UserSettingsConfirmPassword" /* 7350 */;
-import AddPhoneDefault from "AddPhone" /* 7401 */;
-import PhoneActionCreatorsDefault from "PhoneActionCreators" /* 7402 */;
-import VerifyPhoneDefault from "VerifyPhone" /* 7434 */;
+// Module 7312 (PhoneVerificationModal)
+import UserSettingsConfirmPasswordDefault from "UserSettingsConfirmPassword" /* 7262 */;
+import AddPhoneDefault from "AddPhone" /* 7314 */;
+import PhoneActionCreatorsDefault from "PhoneActionCreators" /* 7315 */;
+import VerifyPhoneDefault from "VerifyPhone" /* 7347 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import noop from "module_19" /* 19 */;
 
@@ -12,7 +12,7 @@ const require = globalThis.__r;
 
 const require = fn;
 const VerificationModalScenes = fn(1071).VerificationModalScenes;
-let closure_5 = fn(7400).PHONE_VERIFICATION_MODAL_KEY;
+let closure_5 = fn(7313).PHONE_VERIFICATION_MODAL_KEY;
 const jsx = fn(21).jsx;
 const size = fn(2);
 const result = size.fileFinishedImporting("modules/verification/native/components/PhoneVerificationModal.tsx");
@@ -131,7 +131,7 @@ export default function PhoneVerificationModal(onClose) {
                   c4 = 1;
                   c2 = 2;
                   c1 = 1;
-                  const obj5 = { value: v3(7402).addPhone(reason, reason, reason.reason), done: false };
+                  const obj5 = { value: v3(7315).addPhone(reason, reason, reason.reason), done: false };
                   return obj5;
                 }
               } else if (1 === tmp6) {
@@ -176,7 +176,7 @@ export default function PhoneVerificationModal(onClose) {
         return applyArgumentsResult;
       };
       obj.onSuccess = function onSuccess() {
-        closure_1(6131).popWithKey(closure_1_5);
+        closure_1(5717).popWithKey(closure_1_5);
       };
       closure_0.push(VerificationModalScenes.VERIFY_PASSWORD, obj);
     };

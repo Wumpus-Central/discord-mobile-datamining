@@ -1,8 +1,8 @@
-// === Module 6888: GuildEmojis ===
+// === Module 6028: GuildEmojis ===
 
-// Module 6888 (GuildEmojis)
+// Module 6028 (GuildEmojis)
 import LoggerDefault from "Logger" /* 3 */;
-import DatabaseDaosDefault from "DatabaseDaos" /* 4922 */;
+import DatabaseDaosDefault from "DatabaseDaos" /* 5029 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 
 let closure_3 = new LoggerDefault("GuildEmojis");

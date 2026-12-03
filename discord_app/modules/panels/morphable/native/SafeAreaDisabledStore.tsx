@@ -1,6 +1,6 @@
-// === Module 10259: SafeAreaDisabledStore ===
+// === Module 14066: SafeAreaDisabledStore ===
 
-// Module 10259 (SafeAreaDisabledStore)
+// Module 14066 (SafeAreaDisabledStore)
 import module_560 from "module_560" /* 560 */;
 import size from "module_2" /* 2 */;
 

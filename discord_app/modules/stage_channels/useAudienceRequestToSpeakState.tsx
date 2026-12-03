@@ -1,7 +1,7 @@
-// === Module 6804: useAudienceRequestToSpeakState ===
+// === Module 5759: useAudienceRequestToSpeakState ===
 
-// Module 6804 (useAudienceRequestToSpeakState)
-import VoiceStateStore from "VoiceStateStore" /* 5692 */;
+// Module 5759 (useAudienceRequestToSpeakState)
+import VoiceStateStore from "VoiceStateStore" /* 5357 */;
 
 const require = globalThis.__r;
 

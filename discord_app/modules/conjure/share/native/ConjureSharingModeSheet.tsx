@@ -1,10 +1,10 @@
-// === Module 18520: ConjureSharingModeSheet ===
+// === Module 18687: ConjureSharingModeSheet ===
 
-// Module 18520 (ConjureSharingModeSheet)
-import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5258 */;
-import TableRadioGroup from "TableRadioGroup" /* 7252 */;
-import BottomSheetTitleHeader from "BottomSheetTitleHeader" /* 7508 */;
-import ActionSheet from "ActionSheet" /* 7547 */;
+// Module 18687 (ConjureSharingModeSheet)
+import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5579 */;
+import TableRadioGroup from "TableRadioGroup" /* 6845 */;
+import BottomSheetTitleHeader from "BottomSheetTitleHeader" /* 7551 */;
+import ActionSheet from "ActionSheet" /* 7607 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
@@ -27,7 +27,7 @@ export default function ConjureSharingModeSheet(onChange) {
   }, items);
   if (title == null) {
     const intl = tmp3(1112).intl;
-    title = intl.string(onChange(4246).jDBYrs);
+    title = intl.string(onChange(4353).jDBYrs);
   }
   let obj = { header: jsx(BottomSheetTitleHeader.BottomSheetTitleHeader, { title }), children: jsx(TableRadioGroup.TableRadioGroup, { value, onChange: callback, hasIcons: false, children: options.map((value) => jsx(value(dependencyMap[8]).TableRadioRow, { value: value.value, label: value.label }, value.value)) }) };
   return jsx(ActionSheet.ActionSheet, { header: jsx(BottomSheetTitleHeader.BottomSheetTitleHeader, { title }), children: jsx(TableRadioGroup.TableRadioGroup, { value, onChange: callback, hasIcons: false, children: options.map((value) => jsx(value(dependencyMap[8]).TableRadioRow, { value: value.value, label: value.label }, value.value)) }) });

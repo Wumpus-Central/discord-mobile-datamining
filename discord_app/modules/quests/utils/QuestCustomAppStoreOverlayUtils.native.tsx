@@ -1,9 +1,9 @@
-// === Module 16544: QuestCustomAppStoreOverlayUtils ===
+// === Module 16710: QuestCustomAppStoreOverlayUtils ===
 
-// Module 16544 (QuestCustomAppStoreOverlayUtils)
-import apexExperiment from "apexExperiment" /* 9928 */;
-import QuestPlatformUtils from "QuestPlatformUtils" /* 9932 */;
-import AppStoreOverlayContent from "AppStoreOverlayContent" /* 9934 */;
+// Module 16710 (QuestCustomAppStoreOverlayUtils)
+import apexExperiment from "apexExperiment" /* 9762 */;
+import QuestPlatformUtils from "QuestPlatformUtils" /* 9766 */;
+import AppStoreOverlayContent from "AppStoreOverlayContent" /* 9768 */;
 import size from "module_2" /* 2 */;
 
 function fetchCustomAppStoreOverlayContent(cta) {

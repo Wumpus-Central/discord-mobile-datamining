@@ -1,6 +1,6 @@
-// === Module 11654: WishlistBannerUtils ===
+// === Module 10324: WishlistBannerUtils ===
 
-// Module 11654 (WishlistBannerUtils)
+// Module 10324 (WishlistBannerUtils)
 import _mod19 from "module_19" /* 19 */;
 import util from "util" /* 1112 */;
 import size from "module_2" /* 2 */;

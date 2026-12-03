@@ -1,9 +1,9 @@
-// === Module 14926: useTrackUserProfileActivityAction ===
+// === Module 15451: useTrackUserProfileActivityAction ===
 
-// Module 14926 (useTrackUserProfileActivityAction)
+// Module 15451 (useTrackUserProfileActivityAction)
 import _mod19 from "module_19" /* 19 */;
-import UserProfileAnalyticsUtils from "UserProfileAnalyticsUtils" /* 6383 */;
-import ContentInventoryOutboxStore from "ContentInventoryOutboxStore" /* 11139 */;
+import UserProfileAnalyticsUtils from "UserProfileAnalyticsUtils" /* 8790 */;
+import ContentInventoryOutboxStore from "ContentInventoryOutboxStore" /* 8696 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;

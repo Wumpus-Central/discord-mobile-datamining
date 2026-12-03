@@ -1,6 +1,6 @@
-// === Module 7614: GuildRoleSubscriptionsHttpApi ===
+// === Module 7645: GuildRoleSubscriptionsHttpApi ===
 
-// Module 7614 (GuildRoleSubscriptionsHttpApi)
+// Module 7645 (GuildRoleSubscriptionsHttpApi)
 import HTTPUtils from "HTTPUtils" /* 1286 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 

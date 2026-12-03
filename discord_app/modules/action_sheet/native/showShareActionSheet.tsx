@@ -1,10 +1,10 @@
-// === Module 8692: showShareActionSheet ===
+// === Module 8898: showShareActionSheet ===
 
-// Module 8692 (showShareActionSheet)
+// Module 8898 (showShareActionSheet)
 import _mod17 from "module_17" /* 17 */;
 import SentryUtilsDefault from "SentryUtils" /* 1243 */;
-import NativeShareManagerModuleDefault from "NativeShareManagerModule" /* 8693 */;
-import ShowShareActionSheetUtils from "ShowShareActionSheetUtils" /* 8694 */;
+import NativeShareManagerModuleDefault from "NativeShareManagerModule" /* 8899 */;
+import ShowShareActionSheetUtils from "ShowShareActionSheetUtils" /* 8900 */;
 import PlatformUtils from "utils/PlatformUtils" /* 1360 */;
 import size from "module_2" /* 2 */;
 

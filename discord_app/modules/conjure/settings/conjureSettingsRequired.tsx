@@ -1,6 +1,6 @@
-// === Module 18531: conjureSettingsRequired ===
+// === Module 18698: conjureSettingsRequired ===
 
-// Module 18531 (conjureSettingsRequired)
+// Module 18698 (conjureSettingsRequired)
 import size from "module_2" /* 2 */;
 
 const set = new Set(["select", "checkbox", "channel", "role", "user", "game"]);

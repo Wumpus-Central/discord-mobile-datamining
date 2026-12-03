@@ -1,7 +1,7 @@
-// === Module 10515: game_console/GameConsoleActionCreators ===
+// === Module 14187: game_console/GameConsoleActionCreators ===
 
-// Module 10515 (game_console/GameConsoleActionCreators)
-import transferToPlayStation from "transferToPlayStation" /* 10516 */;
+// Module 14187 (game_console/GameConsoleActionCreators)
+import transferToPlayStation from "transferToPlayStation" /* 14188 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 
 require = fn;

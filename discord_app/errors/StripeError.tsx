@@ -1,7 +1,7 @@
-// === Module 5796: StripeError ===
+// === Module 5826: StripeError ===
 
-// Module 5796 (StripeError)
-import BillingError from "BillingError" /* 5795 */;
+// Module 5826 (StripeError)
+import BillingError from "BillingError" /* 5825 */;
 
 const prototype = function StripeError(error) {
   error = error.error;

@@ -1,35 +1,35 @@
-// === Module 12014: MessagesRenderer ===
+// === Module 11659: MessagesRenderer ===
 
-// Module 12014 (MessagesRenderer)
+// Module 11659 (MessagesRenderer)
 import SnowflakeUtilsDefault from "SnowflakeUtils" /* 11 */;
 import applyDefault from "apply" /* 12 */;
 import discord_common_shallowEqualDefault from "discord_common/shallowEqual" /* 558 */;
 import SentryUtilsDefault from "SentryUtils" /* 1243 */;
 import PlatformUtils from "PlatformUtils" /* 1380 */;
-import KeyboardTypes from "KeyboardTypes" /* 1628 */;
-import CodedLink from "CodedLink" /* 5766 */;
-import InviteTypeUtils from "InviteTypeUtils" /* 5775 */;
-import Client from "Client" /* 6785 */;
-import QuestTypes from "QuestTypes" /* 6875 */;
-import MessageActionCreatorsDefault from "MessageActionCreators" /* 8246 */;
-import messages_MessagesUtils from "messages/MessagesUtils" /* 9090 */;
-import QuestActionCreators from "QuestActionCreators" /* 9896 */;
-import MessageImpressionAnalyticsHelpers from "MessageImpressionAnalyticsHelpers" /* 11990 */;
-import useSocialLayerStorefrontEmbedData from "useSocialLayerStorefrontEmbedData" /* 11997 */;
-import openMediaModalOverlayAltTextSheetDefault from "openMediaModalOverlayAltTextSheet" /* 12015 */;
-import NativeChatUtilsDefault from "NativeChatUtils" /* 12018 */;
-import ChatChangesetUpdateTracker from "ChatChangesetUpdateTracker" /* 12020 */;
-import computeScrollData from "computeScrollData" /* 12024 */;
-import MessagesHandlers from "MessagesHandlers" /* 12028 */;
-import MessageDataSnowflakeUtils from "MessageDataSnowflakeUtils" /* 12035 */;
-import NavigationSpanTrackerDefault from "NavigationSpanTracker" /* 12575 */;
-import NavigationTTIDefinition from "NavigationTTIDefinition" /* 12962 */;
-import MessagesUtilsDefault from "MessagesUtils" /* 12963 */;
+import KeyboardTypes from "KeyboardTypes" /* 1629 */;
+import CodedLink from "CodedLink" /* 5771 */;
+import InviteTypeUtils from "InviteTypeUtils" /* 5779 */;
+import MessageActionCreatorsDefault from "MessageActionCreators" /* 5969 */;
+import QuestTypes from "QuestTypes" /* 6015 */;
+import Client from "Client" /* 6464 */;
+import QuestActionCreators from "QuestActionCreators" /* 9624 */;
+import messages_MessagesUtils from "messages/MessagesUtils" /* 11280 */;
+import computeScrollData from "computeScrollData" /* 11322 */;
+import NativeChatUtilsDefault from "NativeChatUtils" /* 11323 */;
+import ChatChangesetUpdateTracker from "ChatChangesetUpdateTracker" /* 11325 */;
+import MessageImpressionAnalyticsHelpers from "MessageImpressionAnalyticsHelpers" /* 11327 */;
+import useSocialLayerStorefrontEmbedData from "useSocialLayerStorefrontEmbedData" /* 11643 */;
+import openMediaModalOverlayAltTextSheetDefault from "openMediaModalOverlayAltTextSheet" /* 11660 */;
+import MessagesHandlers from "MessagesHandlers" /* 11670 */;
+import MessageDataSnowflakeUtils from "MessageDataSnowflakeUtils" /* 11674 */;
+import NavigationSpanTrackerDefault from "NavigationSpanTracker" /* 11948 */;
+import NavigationTTIDefinition from "NavigationTTIDefinition" /* 12709 */;
+import MessagesUtilsDefault from "MessagesUtils" /* 12710 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
-import PermissionStore from "PermissionStore" /* 4976 */;
-import ReadStateStore from "ReadStateStore" /* 6933 */;
+import PermissionStore from "PermissionStore" /* 5083 */;
+import ReadStateStore from "ReadStateStore" /* 5344 */;
 
 require = fn;
 function handleTapShowAltText(description) {
@@ -54,9 +54,9 @@ function isLoadingAtTop(arg0, arg1) {
     return false;
   }
 }
-let closure_6 = fn(9091).updateShouldShowJumpToPresentButton;
-let closure_7 = fn(4956).getUserCommunicationDisabledVersion;
-const Changeset = fn(8226).Changeset;
+let closure_6 = fn(9832).updateShouldShowJumpToPresentButton;
+let closure_7 = fn(5063).getUserCommunicationDisabledVersion;
+const Changeset = fn(8305).Changeset;
 const Constants = fn(1071);
 ({ ActivityActionTypes: closure_11, MAX_MESSAGES_PER_CHANNEL: closure_12, MessageFlags: map1, MessageTypes: closure_14, Permissions: closure_15 } = Constants);
 const jsxProd = fn(21);
@@ -103,15 +103,17 @@ class MessagesRenderer {
       if (visibleMessages.length > 0) {
         const obj3 = { visibleMessages, source };
         const result = QuestActionCreators.questsVisibleMobileMessagesChanged(obj3);
-        const tmp2Result5 = MessageImpressionAnalyticsHelpers;
-        const result1 = tmp2Result5.handleAnnouncementMessageViewTracking(visibleMessages, merged.shouldTrackAnnouncementMessageViews, merged.guildId, merged.channel);
         const tmp2Result6 = MessageImpressionAnalyticsHelpers;
-        const result2 = tmp2Result6.handleOfficialMessageViewTracking(visibleMessages, merged.shouldTrackOfficialMessageViews, merged.guildId, merged.channel);
+        const result1 = tmp2Result6.handleAnnouncementMessageViewTracking(visibleMessages, merged.shouldTrackAnnouncementMessageViews, merged.guildId, merged.channel);
         const tmp2Result7 = MessageImpressionAnalyticsHelpers;
-        const result3 = tmp2Result7.handleRichPresenceInviteEmbedViewTracking(visibleMessages, merged.shouldTrackRichPresenceInviteEmbedViews, merged.guildId, merged.channel);
+        const result2 = tmp2Result7.handleOfficialMessageViewTracking(visibleMessages, merged.shouldTrackOfficialMessageViews, merged.guildId, merged.channel);
         const tmp2Result8 = MessageImpressionAnalyticsHelpers;
-        const result4 = tmp2Result8.handleVoiceInviteEmbedViewTracking(visibleMessages, merged.shouldTrackVoiceInviteEmbedViews, merged.guildId, merged.channel);
+        const result3 = tmp2Result8.handleRichPresenceInviteEmbedViewTracking(visibleMessages, merged.shouldTrackRichPresenceInviteEmbedViews, merged.guildId, merged.channel);
+        const tmp2Result9 = MessageImpressionAnalyticsHelpers;
+        const result4 = tmp2Result9.handleVoiceInviteEmbedViewTracking(visibleMessages, merged.shouldTrackVoiceInviteEmbedViews, merged.guildId, merged.channel);
         const tmp2Result = QuestActionCreators;
+        const result5 = MessageImpressionAnalyticsHelpers.handleGameOrganizationInviteEmbedViewTracking(visibleMessages, merged.guildId, merged.channel);
+        const tmp2Result10 = MessageImpressionAnalyticsHelpers;
       }
       const obj2 = { firstVisibleMessageRowIndex, lastVisibleMessageRowIndex, firstVisibleMessagePercentVisible, lastVisibleMessagePercentVisible, chatManager: first, channelId: merged.channelId };
     };

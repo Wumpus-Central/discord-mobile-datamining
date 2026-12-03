@@ -1,7 +1,7 @@
-// === Module 6045: ? ===
+// === Module 5566: ? ===
 
-// Module 6045
-import createExperiment from "createExperiment" /* 5841 */;
+// Module 5566
+import createExperiment from "createExperiment" /* 5567 */;
 
 const size = fn(2);
 const result = size.fileFinishedImporting("modules/experiments/index.tsx");

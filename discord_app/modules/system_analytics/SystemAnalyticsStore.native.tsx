@@ -1,6 +1,6 @@
-// === Module 5863: SystemAnalyticsStore ===
+// === Module 5378: SystemAnalyticsStore ===
 
-// Module 5863 (SystemAnalyticsStore)
+// Module 5378 (SystemAnalyticsStore)
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/system_analytics/SystemAnalyticsStore.native.tsx");

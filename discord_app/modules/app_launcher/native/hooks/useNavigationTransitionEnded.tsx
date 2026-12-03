@@ -1,12 +1,12 @@
-// === Module 13097: useNavigationTransitionEnded ===
+// === Module 12849: useNavigationTransitionEnded ===
 
-// Module 13097 (useNavigationTransitionEnded)
-import Link from "Link" /* 1503 */;
+// Module 12849 (useNavigationTransitionEnded)
+import Link from "Link" /* 1504 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
-const useAppLauncherNavigation = fn(1501).useAppLauncherNavigation;
+const useAppLauncherNavigation = fn(1502).useAppLauncherNavigation;
 const size = fn(2);
 const result = size.fileFinishedImporting("modules/app_launcher/native/hooks/useNavigationTransitionEnded.tsx");
 

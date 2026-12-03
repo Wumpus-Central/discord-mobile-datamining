@@ -1,12 +1,12 @@
-// === Module 11230: WishlistButton ===
+// === Module 8667: WishlistButton ===
 
-// Module 11230 (WishlistButton)
+// Module 8667 (WishlistButton)
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1112 */;
-import _modDef1655 from "module_1655" /* 1655 */;
-import native from "native" /* 5105 */;
-import ToastActionCreatorsDefault from "ToastActionCreators" /* 5726 */;
-import CollectiblesWishlistUtils from "CollectiblesWishlistUtils" /* 11220 */;
+import _modDef1656 from "module_1656" /* 1656 */;
+import native from "native" /* 5212 */;
+import ToastActionCreatorsDefault from "ToastActionCreators" /* 5859 */;
+import CollectiblesWishlistUtils from "CollectiblesWishlistUtils" /* 8758 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
@@ -129,7 +129,7 @@ class WishlistButtonBase {
         let result = sharedValue.set(0);
         const _requestAnimationFrame = requestAnimationFrame;
         closure_0 = requestAnimationFrame(() => {
-          items = [closure_2_18, c0(1708).scheduleOnRN, closure_1_12];
+          items = [closure_2_18, c0(1709).scheduleOnRN, closure_1_12];
           c0 = undefined;
           c1 = undefined;
           [tmp3, tmp4, tmp5] = items;
@@ -148,8 +148,8 @@ class WishlistButtonBase {
           WishlistButtonTsx1.__closure = items1;
           WishlistButtonTsx1.__workletHash = 12515096529687;
           WishlistButtonTsx1.__initData = tmp3;
-          const result = sharedValue.set(c0(5254).withTiming(1, obj, "animate-always", WishlistButtonTsx1));
-          obj = c0(5254);
+          const result = sharedValue.set(c0(5696).withTiming(1, obj, "animate-always", WishlistButtonTsx1));
+          obj = c0(5696);
         });
         return () => cancelAnimationFrame(closure_0);
       }
@@ -450,11 +450,11 @@ const ThemeTypes = fn(1082).ThemeTypes;
 const jsxProd = fn(21);
 ({ jsx: closure_12, jsxs: map1 } = jsxProd);
 let obj = { duration: 400, easing: null };
-const Easing = fn(1655).Easing;
+const Easing = fn(1656).Easing;
 obj.easing = Easing.bezier(0.67, 0, 0.26, 1);
-let obj2 = { sm: fn(5648).SMALL_BUTTON_HEIGHT, md: fn(5648).MEDIUM_BUTTON_HEIGHT };
+let obj2 = { sm: fn(5689).SMALL_BUTTON_HEIGHT, md: fn(5689).MEDIUM_BUTTON_HEIGHT };
 let value = { sm: "sm", md: "md" };
-const createStyles = fn(5044);
+const createStyles = fn(5151);
 let closure_17 = createStyles.createStyles((arg0) => {
   obj = { button: null, light: null, lightPressed: null, dark: null, darkPressed: null, midnight: null, disabled: null, iconContainer: null, animationFill: null };
   const size = { width: obj2[arg0], height: obj2[arg0], display: "flex", alignItems: "center", justifyContent: "center", borderRadius: nativeDefault.radii.round, borderWidth: 1, borderColor: nativeDefault.colors.CONTROL_SECONDARY_BORDER_DEFAULT };

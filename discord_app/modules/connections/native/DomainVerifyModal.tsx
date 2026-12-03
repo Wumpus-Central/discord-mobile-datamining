@@ -1,15 +1,15 @@
-// === Module 7809: DomainVerifyModal ===
+// === Module 7872: DomainVerifyModal ===
 
-// Module 7809 (DomainVerifyModal)
+// Module 7872 (DomainVerifyModal)
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1112 */;
 import HTTPUtils from "HTTPUtils" /* 1286 */;
-import useNavigation from "useNavigation" /* 1502 */;
-import Text_Text from "Text/Text" /* 5635 */;
-import components_Button_Button from "components/Button/Button" /* 5642 */;
-import ModalActionCreatorsDefault from "ModalActionCreators" /* 6131 */;
-import common_SafeAreaView from "common/SafeAreaView" /* 7481 */;
-import DomainVerifyUtils from "DomainVerifyUtils" /* 7810 */;
+import useNavigation from "useNavigation" /* 1503 */;
+import Text_Text from "Text/Text" /* 5670 */;
+import components_Button_Button from "components/Button/Button" /* 5684 */;
+import ModalActionCreatorsDefault from "ModalActionCreators" /* 5717 */;
+import common_SafeAreaView from "common/SafeAreaView" /* 7524 */;
+import DomainVerifyUtils from "DomainVerifyUtils" /* 7873 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
 
@@ -312,7 +312,7 @@ const Constants = fn(1071);
 ({ Endpoints: closure_6, PlatformTypes: metroImportDefault } = Constants);
 const jsxProd = fn(21);
 ({ jsx: closure_8, jsxs: closure_9 } = jsxProd);
-const createStyles = fn(5044);
+const createStyles = fn(5151);
 let obj2 = { container: { padding: 16 }, description: { textAlign: "center" }, input: { paddingHorizontal: 0, paddingVertical: 0, marginVertical: 16 }, dns: { backgroundColor: nativeDefault.colors.BACKGROUND_BASE_LOWEST, borderRadius: nativeDefault.radii.xs, padding: 8, marginTop: 16 }, error: { marginTop: 16 }, code: { fontFamily: "monospace", marginBottom: 4 }, button: { marginTop: 16 } };
 let closure_10 = createStyles.createStyles(obj2);
 const constants2 = { DOMAIN: "DOMAIN", PROOF_DNS: "PROOF_DNS", PROOF_HTTP: "PROOF_HTTP" };
@@ -330,7 +330,7 @@ export default function DomainVerifyModal(arg0) {
     const obj2 = { headerTitle: null, headerLeft: null, render: null };
     const intl = onClose(1112).intl;
     obj2.headerTitle = intl.string(onClose(1112).t["7lo8+e"]);
-    obj2.headerLeft = onClose(7192).getHeaderBackButton(onClose);
+    obj2.headerLeft = onClose(6784).getHeaderBackButton(onClose);
     obj2.render = function render() {
       return React5(DomainScreen, { onClose });
     };
@@ -338,8 +338,8 @@ export default function DomainVerifyModal(arg0) {
     const obj4 = { headerTitle: null, headerLeft: null, render: null };
     const intl2 = onClose(1112).intl;
     obj4.headerTitle = intl2.string(onClose(1112).t["7lo8+e"]);
-    const obj3 = onClose(7192);
-    obj4.headerLeft = onClose(7192).getHeaderBackButton(onClose);
+    const obj3 = onClose(6784);
+    obj4.headerLeft = onClose(6784).getHeaderBackButton(onClose);
     obj4.render = function render(domain) {
       return React5(DNSProofScreen, { domain: domain.domain, proof: domain.proof, onClose });
     };
@@ -347,8 +347,8 @@ export default function DomainVerifyModal(arg0) {
     const obj6 = { headerTitle: null, headerLeft: null, render: null };
     const intl3 = onClose(1112).intl;
     obj6.headerTitle = intl3.string(onClose(1112).t["7lo8+e"]);
-    const obj5 = onClose(7192);
-    obj6.headerLeft = onClose(7192).getHeaderBackButton(onClose);
+    const obj5 = onClose(6784);
+    obj6.headerLeft = onClose(6784).getHeaderBackButton(onClose);
     obj6.render = function render(domain) {
       return React5(HTTPProofScreen, { domain: domain.domain, proof: domain.proof, onClose });
     };
@@ -356,6 +356,6 @@ export default function DomainVerifyModal(arg0) {
     const obj8 = { screens: obj, initialRouteName: constants2.DOMAIN, headerBackTitle: null };
     const intl4 = onClose(1112).intl;
     obj8.headerBackTitle = intl4.string(onClose(1112).t["13/7kX"]);
-    return closure_8(onClose(7356).Navigator, obj8);
+    return closure_8(onClose(7268).Navigator, obj8);
   }
 };

@@ -1,17 +1,17 @@
-// === Module 19451: FramePanelPIPView ===
+// === Module 19632: FramePanelPIPView ===
 
-// Module 19451 (FramePanelPIPView)
-import FrameStackLevel from "FrameStackLevel" /* 15964 */;
-import FrameRenderTargetDefault from "FrameRenderTarget" /* 18638 */;
-import ActivityPanelPIPView from "ActivityPanelPIPView" /* 19428 */;
-import FramePanelStateContextDefault from "FramePanelStateContext" /* 19449 */;
+// Module 19632 (FramePanelPIPView)
+import FrameStackLevel from "FrameStackLevel" /* 16112 */;
+import FrameRenderTargetDefault from "FrameRenderTarget" /* 18806 */;
+import ActivityPanelPIPView from "ActivityPanelPIPView" /* 19609 */;
+import FramePanelStateContextDefault from "FramePanelStateContext" /* 19630 */;
 import noop from "module_19" /* 19 */;
-import FramesStore from "FramesStore" /* 6937 */;
+import FramesStore from "FramesStore" /* 5346 */;
 
 require = fn;
-const FramesConstants = fn(6938);
+const FramesConstants = fn(5347);
 ({ asLaunched: hasOwnProperty, FrameLayoutModes: closure_6, getPipOrientationLockStateForFrame: metroImportDefault } = FramesConstants);
-let closure_8 = fn(19279).DEFAULT_PORTRAIT_LETTERBOX_CONFIG;
+let closure_8 = fn(19450).DEFAULT_PORTRAIT_LETTERBOX_CONFIG;
 const jsx = fn(21).jsx;
 const size = fn(2);
 const result = size.fileFinishedImporting("modules/frames/panel/native/FramePanelPIPView.tsx");

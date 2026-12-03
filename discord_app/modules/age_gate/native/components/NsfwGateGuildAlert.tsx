@@ -1,11 +1,11 @@
-// === Module 12162: NsfwGateGuildAlert ===
+// === Module 11743: NsfwGateGuildAlert ===
 
-// Module 12162 (NsfwGateGuildAlert)
+// Module 11743 (NsfwGateGuildAlert)
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1257 */;
-import useAlertStore from "useAlertStore" /* 6049 */;
-import AgeRestrictedContentSettingsUtils from "AgeRestrictedContentSettingsUtils" /* 7571 */;
+import useAlertStore from "useAlertStore" /* 5592 */;
+import AgeRestrictedContentSettingsUtils from "AgeRestrictedContentSettingsUtils" /* 7629 */;
 import noop from "module_19" /* 19 */;
-import GuildMemberStore from "GuildMemberStore" /* 4956 */;
+import GuildMemberStore from "GuildMemberStore" /* 5063 */;
 import UserStore from "UserStore" /* 1388 */;
 
 require = fn;
@@ -50,8 +50,8 @@ class NsfwGateGuildAlert {
     intl3 = guildId(closure_2[9]).intl;
     obj1.text = intl3.string(guildId(closure_2[9]).t.wi6hPV);
     obj1.onPress = function onPress() {
-      const obj = currentUser(5723);
-      return obj.openURL(currentUser(2189).getArticleURL(constants.NSFW_GUILD_GUIDELINES));
+      const obj = currentUser(5856);
+      return obj.openURL(currentUser(2190).getArticleURL(constants.NSFW_GUILD_GUIDELINES));
     };
     items1 = [, ];
     items1[0] = jsx(guildId(closure_2[8]).AlertActionButton, obj1, "help-center");
@@ -63,7 +63,7 @@ class NsfwGateGuildAlert {
     return jsx(guildId(closure_2[8]).AlertModal, obj);
   }
 }
-const NsfwGateSource = fn(7570).NsfwGateSource;
+const NsfwGateSource = fn(7628).NsfwGateSource;
 const Constants = fn(1071);
 ({ AnalyticEvents: metroImportDefault, HelpdeskArticles: closure_8 } = Constants);
 const jsx = fn(21).jsx;

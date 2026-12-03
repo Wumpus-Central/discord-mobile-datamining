@@ -1,12 +1,12 @@
-// === Module 11482: conjureVoiceChannelPin ===
+// === Module 10624: conjureVoiceChannelPin ===
 
-// Module 11482 (conjureVoiceChannelPin)
+// Module 10624 (conjureVoiceChannelPin)
 import DispatcherDefault from "Dispatcher" /* 572 */;
-import conjureProjectSockets from "conjureProjectSockets" /* 7674 */;
-import ChannelSettingsActionCreators from "ChannelSettingsActionCreators" /* 8113 */;
+import conjureProjectSockets from "conjureProjectSockets" /* 7721 */;
+import ChannelSettingsActionCreators from "ChannelSettingsActionCreators" /* 8167 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
-import ChannelStore from "ChannelStore" /* 4893 */;
-import PermissionStore from "PermissionStore" /* 4976 */;
+import ChannelStore from "ChannelStore" /* 5000 */;
+import PermissionStore from "PermissionStore" /* 5083 */;
 
 require = fn;
 function canPinVoiceChannel(arg0) {

@@ -1,7 +1,7 @@
-// === Module 5210: shared/getNodeText ===
+// === Module 5317: shared/getNodeText ===
 
-// Module 5210 (shared/getNodeText)
-import getNodeText from "getNodeText" /* 5108 */;
+// Module 5317 (shared/getNodeText)
+import getNodeText from "getNodeText" /* 5215 */;
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("design/utils/shared/getNodeText.tsx");

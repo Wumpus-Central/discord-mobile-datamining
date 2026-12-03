@@ -1,10 +1,10 @@
-// === Module 19249: useSortedMessageRequests ===
+// === Module 19420: useSortedMessageRequests ===
 
-// Module 19249 (useSortedMessageRequests)
+// Module 19420 (useSortedMessageRequests)
 import noop from "module_19" /* 19 */;
-import ChannelStore from "ChannelStore" /* 4893 */;
+import ChannelStore from "ChannelStore" /* 5000 */;
 import UserStore from "UserStore" /* 1388 */;
-import MessageRequestStore from "MessageRequestStore" /* 6947 */;
+import MessageRequestStore from "MessageRequestStore" /* 5342 */;
 
 const require = fn;
 const size = fn(2);

@@ -1,7 +1,7 @@
-// === Module 10625: maybeSortByProbability ===
+// === Module 8523: maybeSortByProbability ===
 
-// Module 10625 (maybeSortByProbability)
-import VoiceUserAffinityExperiment from "VoiceUserAffinityExperiment" /* 10626 */;
+// Module 8523 (maybeSortByProbability)
+import VoiceUserAffinityExperiment from "VoiceUserAffinityExperiment" /* 8524 */;
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/user_affinities/maybeSortByProbability.tsx");

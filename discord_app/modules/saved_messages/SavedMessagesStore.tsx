@@ -1,10 +1,10 @@
-// === Module 11728: SavedMessagesStore ===
+// === Module 11353: SavedMessagesStore ===
 
-// Module 11728 (SavedMessagesStore)
+// Module 11353 (SavedMessagesStore)
 import initializeDefault from "initialize" /* 504 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
-import MessageRecordUtils from "MessageRecordUtils" /* 6394 */;
-import SavedMessagesTypes from "SavedMessagesTypes" /* 11724 */;
+import MessageRecordUtils from "MessageRecordUtils" /* 6076 */;
+import SavedMessagesTypes from "SavedMessagesTypes" /* 11349 */;
 import UserStore from "UserStore" /* 1388 */;
 
 require = fn;
@@ -116,7 +116,7 @@ function handleGuild() {
   return tmp;
 }
 let c3 = 10000000000000;
-const secondaryIndexMap = new fn(4971).SecondaryIndexMap((saveData) => {
+const secondaryIndexMap = new fn(5078).SecondaryIndexMap((saveData) => {
   items = [SavedMessagesTypes.SavedMessageSortTypes.ALL, ];
   if (null != saveData.saveData.dueAt) {
     let BOOKMARK = SavedMessagesTypes.SavedMessageSortTypes.REMINDER;
@@ -139,7 +139,7 @@ let closure_7 = 0;
 let set = new Set();
 const set1 = new Set();
 let nextBefore = null;
-let FAILED = fn(11724).BookmarksFetchState.LOADED_FINISHED;
+let FAILED = fn(11349).BookmarksFetchState.LOADED_FINISHED;
 let c12 = false;
 let c13 = null;
 const set2 = new Set();

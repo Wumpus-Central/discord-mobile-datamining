@@ -1,7 +1,7 @@
-// === Module 6404: MediaFormatTesters ===
+// === Module 5762: MediaFormatTesters ===
 
-// Module 6404 (MediaFormatTesters)
-import WebViewWebmSupportTest from "WebViewWebmSupportTest" /* 6405 */;
+// Module 5762 (MediaFormatTesters)
+import WebViewWebmSupportTest from "WebViewWebmSupportTest" /* 5763 */;
 import _slicedToArray from "module_32" /* 32 */;
 
 require = fn;
@@ -95,15 +95,8 @@ export function isAnimatedImageUrl(coverImage) {
 export function isGifLikeFile(arg0, arg1) {
   let tmp = null != arg0;
   if (tmp) {
-    let isMatch = re5.test(arg0);
-    if (!isMatch) {
-      let isMatch1 = arg1;
-      if (arg1) {
-        isMatch1 = re4.test(arg0);
-      }
-      isMatch = isMatch1;
-    }
-    tmp = isMatch;
+    tmp = re5.test(arg0) || arg1;
+    const tmp3 = re5.test(arg0) || arg1;
   }
   return tmp;
 }

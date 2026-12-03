@@ -1,19 +1,19 @@
-// === Module 13897: FistBumpSpotIllustration ===
+// === Module 13770: FistBumpSpotIllustration ===
 
-// Module 13897 (FistBumpSpotIllustration)
-import assetHelpers from "assetHelpers" /* 7262 */;
-import _modDef13898 from "module_13898" /* 13898 */;
-import _modDef13899 from "module_13899" /* 13899 */;
-import _modDef13900 from "module_13900" /* 13900 */;
+// Module 13770 (FistBumpSpotIllustration)
+import assetHelpers from "assetHelpers" /* 6856 */;
+import _modDef13771 from "module_13771" /* 13771 */;
+import _modDef13772 from "module_13772" /* 13772 */;
+import _modDef13773 from "module_13773" /* 13773 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
 const jsx = fn(21).jsx;
-let obj = { 1: null, 2: { uri: _modDef13898 }, 3: null };
-let obj2 = { uri: _modDef13898 };
-obj[2] = { uri: _modDef13899 };
-const obj3 = { uri: _modDef13899 };
-obj[3] = { uri: _modDef13900 };
+let obj = { 1: null, 2: { uri: _modDef13771 }, 3: null };
+let obj2 = { uri: _modDef13771 };
+obj[2] = { uri: _modDef13772 };
+const obj3 = { uri: _modDef13772 };
+obj[3] = { uri: _modDef13773 };
 let size = fn(2);
 const result = size.fileFinishedImporting("design/components/mana-assets/native/generated/FistBumpSpotIllustration.native.tsx");
 

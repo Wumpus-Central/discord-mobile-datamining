@@ -1,12 +1,12 @@
-// === Module 15610: Avatar ===
+// === Module 15757: Avatar ===
 
-// Module 15610 (Avatar)
+// Module 15757 (Avatar)
 import nativeDefault from "native" /* 575 */;
-import ClipView from "ClipView" /* 9421 */;
-import avatar_decorations_AvatarDecorationUtils from "avatar_decorations/AvatarDecorationUtils" /* 14463 */;
-import CutoutableAvatarImage from "CutoutableAvatarImage" /* 14939 */;
-import Status_StatusUtils from "Status/StatusUtils" /* 15599 */;
-import getStatusContainerStyleDefault from "getStatusContainerStyle" /* 15600 */;
+import avatar_decorations_AvatarDecorationUtils from "avatar_decorations/AvatarDecorationUtils" /* 8596 */;
+import ClipView from "ClipView" /* 8726 */;
+import CutoutableAvatarImage from "CutoutableAvatarImage" /* 15193 */;
+import Status_StatusUtils from "Status/StatusUtils" /* 15746 */;
+import getStatusContainerStyleDefault from "getStatusContainerStyle" /* 15747 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
@@ -52,7 +52,7 @@ const StatusConstants = fn(1188);
 ({ STATUS_PADDING: closure_6, StatusSizes: metroImportDefault } = StatusConstants);
 const jsxProd = fn(21);
 ({ jsx: closure_8, jsxs: closure_9 } = jsxProd);
-const createStyles = fn(5044);
+const createStyles = fn(5151);
 let closure_10 = createStyles.createStyles((NORMAL) => {
   const obj = { status: { position: "absolute", right: -3, bottom: -3 }, speaking: null, soundboard: null, stageSpeaking: null, voiceStatus: null, decoration: null, container: null };
   const rect = { position: "absolute", right: -2, bottom: -2, backgroundColor: "transparent", borderWidth: 4, borderColor: nativeDefault.colors.STATUS_SPEAKING };
@@ -311,5 +311,5 @@ export default noop.memo(function Avatar(isMobileOnline) {
     tmp10(cutout, obj14);
   }
 });
-export const AvatarSizes = fn(14939).AvatarSizes;
+export const AvatarSizes = fn(15193).AvatarSizes;
 export { getStatusSize };

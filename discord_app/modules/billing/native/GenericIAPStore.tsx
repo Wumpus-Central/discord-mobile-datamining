@@ -1,10 +1,10 @@
-// === Module 9113: GenericIAPStore ===
+// === Module 9466: GenericIAPStore ===
 
-// Module 9113 (GenericIAPStore)
+// Module 9466 (GenericIAPStore)
 import applyDefault from "apply" /* 12 */;
 import initializeDefault from "initialize" /* 504 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
-import premium_ProductIds from "premium/ProductIds" /* 9114 */;
+import ProductIds from "ProductIds" /* 8503 */;
 
 require = fn;
 let c3 = null;
@@ -21,9 +21,9 @@ prototype["genericProductsLoaded"] = function genericProductsLoaded() {
   let tmp = null != c3;
   if (tmp) {
     tmp = applyDefault.filter(c3, (identifier) => {
-      const GenericProductIds = premium_ProductIds.GenericProductIds;
+      const GenericProductIds = ProductIds.GenericProductIds;
       return GenericProductIds.includes(identifier.identifier);
-    }).length === premium_ProductIds.GenericProductIds.length;
+    }).length === ProductIds.GenericProductIds.length;
   }
   return tmp;
 };

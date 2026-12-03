@@ -1,10 +1,10 @@
-// === Module 20397: AVErrorStreamReconnecting ===
+// === Module 20578: AVErrorStreamReconnecting ===
 
-// Module 20397 (AVErrorStreamReconnecting)
+// Module 20578 (AVErrorStreamReconnecting)
 import Constants from "Constants" /* 1071 */;
-import AVError from "AVError" /* 6036 */;
-import StreamKeyUtils from "StreamKeyUtils" /* 6817 */;
-import AVErrorContext from "AVErrorContext" /* 20387 */;
+import AVError from "AVError" /* 5556 */;
+import StreamKeyUtils from "StreamKeyUtils" /* 5731 */;
+import AVErrorContext from "AVErrorContext" /* 20568 */;
 import size from "module_2" /* 2 */;
 
 const ApplicationStreamStates = Constants.ApplicationStreamStates;

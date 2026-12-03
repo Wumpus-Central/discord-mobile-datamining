@@ -1,6 +1,6 @@
-// === Module 8583: getDefaultGuildSettingsSection ===
+// === Module 9140: getDefaultGuildSettingsSection ===
 
-// Module 8583 (getDefaultGuildSettingsSection)
+// Module 9140 (getDefaultGuildSettingsSection)
 import Constants from "Constants" /* 1071 */;
 import size from "module_2" /* 2 */;
 

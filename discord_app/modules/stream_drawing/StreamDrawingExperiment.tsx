@@ -1,9 +1,10 @@
-// === Module 15153: StreamDrawingExperiment ===
+// === Module 15265: StreamDrawingExperiment ===
 
-// Module 15153 (StreamDrawingExperiment)
-import StreamDrawingChannel from "StreamDrawingChannel" /* 15152 */;
-import ChannelStore from "ChannelStore" /* 4893 */;
-import GuildStore from "GuildStore" /* 4915 */;
+// Module 15265 (StreamDrawingExperiment)
+import StreamDrawingChannel from "StreamDrawingChannel" /* 15263 */;
+import ChannelStore from "ChannelStore" /* 5000 */;
+import GuildStore from "GuildStore" /* 5022 */;
+import RTCConnectionStore from "RTCConnectionStore" /* 5361 */;
 
 const require = globalThis.__r;
 
@@ -20,7 +21,7 @@ export const StreamDrawingExperiment = apexExperiment;
 export const StreamDrawingGuildExperiment = apexExperiment1;
 export function useIsStreamDrawingEnabled(arg0, location) {
   _require = arg0;
-  items = [ChannelStore, GuildStore];
+  items = [ChannelStore, GuildStore, RTCConnectionStore];
   const items1 = [arg0];
   const stateFromStoresObject = require("initialize").useStateFromStoresObject(items, () => {
     const channel = ChannelStore.getChannel(closure_0);
@@ -33,7 +34,8 @@ export function useIsStreamDrawingEnabled(arg0, location) {
     if (channel != null) {
       guild_id1 = channel.guild_id;
     }
-    obj.supported = StreamDrawingChannel.supportsStreamDrawing(channel, GuildStore.getGuild(guild_id1));
+    guild = GuildStore.getGuild(guild_id1);
+    obj.supported = StreamDrawingChannel.supportsStreamDrawing(channel, guild, RTCConnectionStore.getRTCConnection());
     return obj;
   }, items1);
   ({ guildId, supported } = stateFromStoresObject);

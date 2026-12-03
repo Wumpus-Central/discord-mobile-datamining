@@ -1,8 +1,8 @@
-// === Module 13605: useOwnedConjureProject ===
+// === Module 13358: useOwnedConjureProject ===
 
-// Module 13605 (useOwnedConjureProject)
-import useIsOwnedConjureApplicationDefault from "useIsOwnedConjureApplication" /* 13597 */;
-import ConjureProjectStore from "ConjureProjectStore" /* 6935 */;
+// Module 13358 (useOwnedConjureProject)
+import useIsOwnedConjureApplicationDefault from "useIsOwnedConjureApplication" /* 13350 */;
+import ConjureProjectStore from "ConjureProjectStore" /* 5335 */;
 
 const require = globalThis.__r;
 

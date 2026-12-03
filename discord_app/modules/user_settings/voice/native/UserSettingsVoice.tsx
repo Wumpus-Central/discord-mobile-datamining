@@ -1,28 +1,28 @@
-// === Module 10390: UserSettingsVoice ===
+// === Module 14141: UserSettingsVoice ===
 
-// Module 10390 (UserSettingsVoice)
+// Module 14141 (UserSettingsVoice)
 import util from "util" /* 1112 */;
-import Text_Text from "Text/Text" /* 5635 */;
-import Stack_Stack from "Stack/Stack" /* 6116 */;
-import TableRowGroup from "TableRowGroup" /* 6141 */;
-import common_SafeAreaView from "common/SafeAreaView" /* 7481 */;
-import MobileAudioOutputExperimentDefault from "MobileAudioOutputExperiment" /* 10393 */;
-import useIsVideoBackgroundEnabledDefault from "useIsVideoBackgroundEnabled" /* 10394 */;
-import UserSettingsVoiceInputOptionsDefault from "UserSettingsVoiceInputOptions" /* 10396 */;
-import UserSettingsVoiceOutputOptionsDefault from "UserSettingsVoiceOutputOptions" /* 10398 */;
-import UserSettingsSoundboardVolumeDefault from "UserSettingsSoundboardVolume" /* 10405 */;
-import UserSettingsVoiceOverlayDefault from "UserSettingsVoiceOverlay" /* 10416 */;
-import UserSettingsVoiceProcessingDefault from "UserSettingsVoiceProcessing" /* 10418 */;
-import VideoBackgroundOptionsRadioGroupDefault from "VideoBackgroundOptionsRadioGroup" /* 10426 */;
+import Stack_Stack from "Stack/Stack" /* 5669 */;
+import Text_Text from "Text/Text" /* 5670 */;
+import TableRowGroup from "TableRowGroup" /* 6847 */;
+import common_SafeAreaView from "common/SafeAreaView" /* 7524 */;
+import MobileAudioOutputExperimentDefault from "MobileAudioOutputExperiment" /* 14144 */;
+import useIsVideoBackgroundEnabledDefault from "useIsVideoBackgroundEnabled" /* 14145 */;
+import UserSettingsVoiceInputOptionsDefault from "UserSettingsVoiceInputOptions" /* 14147 */;
+import UserSettingsVoiceOutputOptionsDefault from "UserSettingsVoiceOutputOptions" /* 14149 */;
+import UserSettingsSoundboardVolumeDefault from "UserSettingsSoundboardVolume" /* 14154 */;
+import UserSettingsVoiceOverlayDefault from "UserSettingsVoiceOverlay" /* 14162 */;
+import UserSettingsVoiceProcessingDefault from "UserSettingsVoiceProcessing" /* 14164 */;
+import VideoBackgroundOptionsRadioGroupDefault from "VideoBackgroundOptionsRadioGroup" /* 14172 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
 const View = fn(17).View;
-const isMobileOverlaySupported = fn(10391).isMobileOverlaySupported;
-const guideURL = fn(10392).USER_SETTINGS_VOICE_GUILD_URL;
+const isMobileOverlaySupported = fn(14142).isMobileOverlaySupported;
+const guideURL = fn(14143).USER_SETTINGS_VOICE_GUILD_URL;
 const jsxProd = fn(21);
 ({ jsx: closure_6, jsxs: metroImportDefault } = jsxProd);
-const createStyles = fn(5044);
+const createStyles = fn(5151);
 let closure_8 = createStyles.createStyles({ container: { paddingHorizontal: 16 }, tableRow: { marginTop: 12 } });
 const size = fn(2);
 const result = size.fileFinishedImporting("modules/user_settings/voice/native/UserSettingsVoice.tsx");

@@ -1,6 +1,6 @@
-// === Module 9124: payments/OrderActionCreators ===
+// === Module 5942: OrderActionCreators ===
 
-// Module 9124 (payments/OrderActionCreators)
+// Module 5942 (OrderActionCreators)
 import LoggerDefault from "Logger" /* 3 */;
 import HTTPUtils from "HTTPUtils" /* 1286 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
@@ -1364,7 +1364,7 @@ let closure_19 = async function _cancelOrderSigning() {
     }
   })();
 };
-const OrderStatus = fn(5761).OrderStatus;
+const OrderStatus = fn(5894).OrderStatus;
 const Endpoints = fn(1071).Endpoints;
 const tmp2 = new LoggerDefault("OrderActionCreators");
 let closure_6 = tmp2;

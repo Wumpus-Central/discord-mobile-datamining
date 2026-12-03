@@ -1,12 +1,12 @@
-// === Module 15241: PIPSpeakerStore ===
+// === Module 15355: PIPSpeakerStore ===
 
-// Module 15241 (PIPSpeakerStore)
+// Module 15355 (PIPSpeakerStore)
 import initializeDefault from "initialize" /* 504 */;
 import throttleDefault from "throttle" /* 550 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
-import ChannelRTCStore from "ChannelRTCStore" /* 6934 */;
-import RTCConnectionStore from "RTCConnectionStore" /* 5852 */;
-import SpeakingStore from "SpeakingStore" /* 6853 */;
+import ChannelRTCStore from "ChannelRTCStore" /* 5345 */;
+import RTCConnectionStore from "RTCConnectionStore" /* 5361 */;
+import SpeakingStore from "SpeakingStore" /* 5987 */;
 
 function resetSpeaker() {
   closure_5.cancel();

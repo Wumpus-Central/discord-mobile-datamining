@@ -1,18 +1,18 @@
-// === Module 9740: EmojiPickerListComponentEmpty ===
+// === Module 10889: EmojiPickerListComponentEmpty ===
 
-// Module 9740 (EmojiPickerListComponentEmpty)
+// Module 10889 (EmojiPickerListComponentEmpty)
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1112 */;
 import native from "native" /* 1187 */;
-import BottomSheetModal from "BottomSheetModal" /* 5276 */;
-import SearchEmpty from "SearchEmpty" /* 9741 */;
-import useModalDismissGuardRefreshControl from "useModalDismissGuardRefreshControl" /* 9745 */;
+import BottomSheetModal from "BottomSheetModal" /* 6895 */;
+import SearchEmpty from "SearchEmpty" /* 10890 */;
+import useModalDismissGuardRefreshControl from "useModalDismissGuardRefreshControl" /* 10894 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
 const ScrollView = fn(17).ScrollView;
 const jsx = fn(21).jsx;
-const createStyles = fn(5044);
+const createStyles = fn(5151);
 let obj = { emptyStateContainer: { padding: 0, flex: 1 }, emptyStateBody: { color: nativeDefault.colors.TEXT_SUBTLE }, emptyStateImage: null };
 let obj3 = { color: nativeDefault.colors.TEXT_SUBTLE };
 obj.emptyStateImage = { marginBottom: nativeDefault.space.PX_8, marginTop: 0 };

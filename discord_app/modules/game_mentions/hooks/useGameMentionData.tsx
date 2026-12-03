@@ -1,10 +1,10 @@
-// === Module 7174: useGameMentionData ===
+// === Module 6732: useGameMentionData ===
 
-// Module 7174 (useGameMentionData)
+// Module 6732 (useGameMentionData)
 import discord_common_shallowEqualDefault from "discord_common/shallowEqual" /* 558 */;
-import useGameProfileObscured from "useGameProfileObscured" /* 7177 */;
-import GameStore from "GameStore" /* 2142 */;
-import GameAutocompleteStore from "GameAutocompleteStore" /* 7175 */;
+import useGameProfileObscured from "useGameProfileObscured" /* 6736 */;
+import GameStore from "GameStore" /* 2143 */;
+import GameAutocompleteStore from "GameAutocompleteStore" /* 6733 */;
 import UserStore from "UserStore" /* 1388 */;
 
 const require = globalThis.__r;

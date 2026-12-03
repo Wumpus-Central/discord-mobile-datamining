@@ -1,22 +1,22 @@
-// === Module 17628: NotifyFriendsOnComeOnlineSetting ===
+// === Module 17795: NotifyFriendsOnComeOnlineSetting ===
 
-// Module 17628 (NotifyFriendsOnComeOnlineSetting)
+// Module 17795 (NotifyFriendsOnComeOnlineSetting)
 import util from "util" /* 1112 */;
-import _modDef3048 from "module_3048" /* 3048 */;
-import UserSettings from "UserSettings" /* 4869 */;
-import SettingsConstants from "SettingsConstants" /* 9556 */;
-import FriendOnlineNotificationUtils from "FriendOnlineNotificationUtils" /* 17148 */;
-import SettingBuilders from "SettingBuilders" /* 11972 */;
+import _modDef3125 from "module_3125" /* 3125 */;
+import UserSettings from "UserSettings" /* 4976 */;
+import SettingsConstants from "SettingsConstants" /* 8375 */;
+import FriendOnlineNotificationUtils from "FriendOnlineNotificationUtils" /* 17316 */;
+import SettingBuilders from "SettingBuilders" /* 11617 */;
 import size from "module_2" /* 2 */;
 
 const toggle = SettingBuilders.createToggle({
   useTitle() {
     const intl = util.intl;
-    return intl.string(_modDef3048.A0FVCV);
+    return intl.string(_modDef3125.A0FVCV);
   },
   useDescription() {
     const intl = util.intl;
-    return intl.string(_modDef3048.vHX6RG);
+    return intl.string(_modDef3125.vHX6RG);
   },
   parent: SettingsConstants.MobileUserSettings.CONTENT_AND_SOCIAL_DISCORD,
   useValue: UserSettings.NotifyFriendsOnComeOnline.useSetting,

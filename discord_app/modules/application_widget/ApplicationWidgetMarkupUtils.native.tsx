@@ -1,12 +1,12 @@
-// === Module 14664: ApplicationWidgetMarkupUtils ===
+// === Module 14755: ApplicationWidgetMarkupUtils ===
 
-// Module 14664 (ApplicationWidgetMarkupUtils)
-import MarkupReactRulesDefault from "MarkupReactRules" /* 6122 */;
-import MarkupRulesDefault from "MarkupRules" /* 7073 */;
-import MarkupLiteralImageRuleDefault from "MarkupLiteralImageRule" /* 14665 */;
-import combineMarkupRules from "combineMarkupRules" /* 7072 */;
+// Module 14755 (ApplicationWidgetMarkupUtils)
+import MarkupReactRulesDefault from "MarkupReactRules" /* 5705 */;
+import MarkupRulesDefault from "MarkupRules" /* 6630 */;
+import MarkupLiteralImageRuleDefault from "MarkupLiteralImageRule" /* 14756 */;
+import combineMarkupRules from "combineMarkupRules" /* 6629 */;
 import apply from "apply" /* 12 */;
-import MarkupParser_mod from "markup/MarkupParser" /* 7180 */;
+import MarkupParser_mod from "markup/MarkupParser" /* 6751 */;
 
 const items = ["text", "link", "emoji"];
 const items1 = [apply.pick(MarkupRulesDefault.RULES, items), { image: MarkupLiteralImageRuleDefault }, MarkupReactRulesDefault()];
@@ -23,7 +23,7 @@ export function parseApplicationWidgetText(text, arg1) {
   const merged = Object.assign(arg1);
   return closure_0(text, true, { allowLinks: true });
 }
-export function parseApplicationWidgetTextToAST(arg0, arg1) {
+export function parseApplicationWidgetTextToAST(text, arg1) {
   const merged = Object.assign(arg1);
-  return closure_1(arg0, true, { allowLinks: true });
+  return closure_1(text, true, { allowLinks: true });
 }

@@ -1,6 +1,6 @@
-// === Module 19403: ExternalPipEnablerState ===
+// === Module 19584: ExternalPipEnablerState ===
 
-// Module 19403 (ExternalPipEnablerState)
+// Module 19584 (ExternalPipEnablerState)
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/external_pip/ExternalPipEnablerState.tsx");

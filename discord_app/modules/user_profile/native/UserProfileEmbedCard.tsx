@@ -1,13 +1,13 @@
-// === Module 11983: UserProfileEmbedCard ===
+// === Module 11628: UserProfileEmbedCard ===
 
-// Module 11983 (UserProfileEmbedCard)
-import UserSettings from "UserSettings" /* 4869 */;
-import useDisplayProfile from "useDisplayProfile" /* 6163 */;
-import NicknameUtilsDefault from "NicknameUtils" /* 6808 */;
-import renderer_EmbedUtils from "renderer/EmbedUtils" /* 8822 */;
-import RelationshipStore from "RelationshipStore" /* 4986 */;
+// Module 11628 (UserProfileEmbedCard)
+import UserSettings from "UserSettings" /* 4976 */;
+import NicknameUtilsDefault from "NicknameUtils" /* 5765 */;
+import renderer_EmbedUtils from "renderer/EmbedUtils" /* 8337 */;
+import useDisplayProfile from "useDisplayProfile" /* 8693 */;
+import RelationshipStore from "RelationshipStore" /* 5093 */;
 import UserStore from "UserStore" /* 1388 */;
-import UserProfileStore from "UserProfileStore" /* 6164 */;
+import UserProfileStore from "UserProfileStore" /* 7748 */;
 
 require = fn;
 function readUserProfileEmbedCard(code, guild_id, id) {

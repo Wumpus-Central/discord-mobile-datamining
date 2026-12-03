@@ -1,19 +1,19 @@
-// === Module 14578: WidgetUtils ===
+// === Module 14669: WidgetUtils ===
 
-// Module 14578 (WidgetUtils)
+// Module 14669 (WidgetUtils)
 import applyDefault from "apply" /* 12 */;
 import util from "util" /* 1112 */;
-import utils from "utils" /* 5673 */;
-import UserProfileGameWidgetTypes from "UserProfileGameWidgetTypes" /* 6172 */;
-import GameWidgetLimits from "GameWidgetLimits" /* 6174 */;
-import UserProfileClipsGalleryWidgetTypes from "UserProfileClipsGalleryWidgetTypes" /* 6176 */;
-import useGame2 from "useGame" /* 8720 */;
-import WidgetGameTag from "WidgetGameTag" /* 14568 */;
-import WidgetActionCreatorsDefault from "WidgetActionCreators" /* 14580 */;
+import GameWidgetLimits from "GameWidgetLimits" /* 6735 */;
+import utils from "utils" /* 6737 */;
+import UserProfileGameWidgetTypes from "UserProfileGameWidgetTypes" /* 7750 */;
+import UserProfileClipsGalleryWidgetTypes from "UserProfileClipsGalleryWidgetTypes" /* 7753 */;
+import useGame2 from "useGame" /* 9263 */;
+import WidgetGameTag from "WidgetGameTag" /* 14659 */;
+import WidgetActionCreatorsDefault from "WidgetActionCreators" /* 14671 */;
 import _slicedToArray from "module_32" /* 32 */;
 import UserStore from "UserStore" /* 1388 */;
-import UserProfileStore from "UserProfileStore" /* 6164 */;
-import WidgetStore from "WidgetStore" /* 14573 */;
+import UserProfileStore from "UserProfileStore" /* 7748 */;
+import WidgetStore from "WidgetStore" /* 14664 */;
 
 require = fn;
 function getCurrentWidgets() {
@@ -139,8 +139,8 @@ function reorderMovableWidgets(isBoardWidget, arg1, arg2) {
     }
   }
 }
-const WIDGET_TITLES_BY_TYPE = fn(6173).WIDGET_TITLES_BY_TYPE;
-let closure_8 = fn(14579).USER_WIDGET_CLIPS_GALLERY_MAX_LENGTH;
+const WIDGET_TITLES_BY_TYPE = fn(7751).WIDGET_TITLES_BY_TYPE;
+let closure_8 = fn(14670).USER_WIDGET_CLIPS_GALLERY_MAX_LENGTH;
 const size = fn(2);
 let result = size.fileFinishedImporting("modules/user_profile/WidgetUtils.tsx");
 

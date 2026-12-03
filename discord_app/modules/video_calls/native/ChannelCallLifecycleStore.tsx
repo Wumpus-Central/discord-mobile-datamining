@@ -1,20 +1,20 @@
-// === Module 10024: ChannelCallLifecycleStore ===
+// === Module 9833: ChannelCallLifecycleStore ===
 
-// Module 10024 (ChannelCallLifecycleStore)
+// Module 9833 (ChannelCallLifecycleStore)
 import initializeDefault from "initialize" /* 504 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import _modDef1345 from "module_1345" /* 1345 */;
-import SelectedChannelStore from "SelectedChannelStore" /* 4947 */;
+import SelectedChannelStore from "SelectedChannelStore" /* 5054 */;
 
-const VoiceCallOverlayType = fn(10011).VoiceCallOverlayType;
+const VoiceCallOverlayType = fn(9814).VoiceCallOverlayType;
 let c4 = false;
 let c5 = false;
 let c6 = false;
 let visible = false;
 let obj = {};
-let size = { x: "t", y: "Symbol", width: "code", height: "accessible", screenOrientation: fn(8911).OrientationType.PORTRAIT, hasUserInteractedSinceOrientationChange: "<string:3951369912>", isInitialized: "<string:1069463633>", isVisible: "house_buildings" };
+let size = { x: "t", y: "Symbol", width: "color", height: "channel_id", screenOrientation: fn(8868).OrientationType.PORTRAIT, hasUserInteractedSinceOrientationChange: 684561, isInitialized: 10551296, isVisible: 1359020032 };
 obj[VoiceCallOverlayType.VOICE_CONTROLS_TOGGLE_BUTTON] = size;
-const size1 = { x: "t", y: "Symbol", width: "code", height: "accessible", screenOrientation: fn(8911).OrientationType.PORTRAIT, hasUserInteractedSinceOrientationChange: "<string:3951369912>", isInitialized: "<string:1069463633>", isVisible: "house_buildings" };
+const size1 = { x: "t", y: "Symbol", width: "color", height: "channel_id", screenOrientation: fn(8868).OrientationType.PORTRAIT, hasUserInteractedSinceOrientationChange: 684561, isInitialized: 10551296, isVisible: 1359020032 };
 obj[VoiceCallOverlayType.CAMERA_PREVIEW_PICTURE_IN_PICTURE] = size1;
 let c10 = true;
 const Store = initializeDefault.Store;

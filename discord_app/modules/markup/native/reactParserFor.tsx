@@ -1,8 +1,8 @@
-// === Module 7069: reactParserFor ===
+// === Module 6626: reactParserFor ===
 
-// Module 7069 (reactParserFor)
-import Spoiler from "Spoiler" /* 6123 */;
-import MarkupParserDefault from "MarkupParser" /* 7070 */;
+// Module 6626 (reactParserFor)
+import Spoiler from "Spoiler" /* 5706 */;
+import MarkupParserDefault from "MarkupParser" /* 6627 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;

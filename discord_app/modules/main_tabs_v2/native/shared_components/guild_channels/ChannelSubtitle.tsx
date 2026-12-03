@@ -1,9 +1,9 @@
-// === Module 18993: guild_channels/ChannelSubtitle ===
+// === Module 19164: guild_channels/ChannelSubtitle ===
 
-// Module 18993 (guild_channels/ChannelSubtitle)
-import Text_Text from "Text/Text" /* 5635 */;
-import ChannelListLayout from "ChannelListLayout" /* 10645 */;
-import MessagePreviewMarkup from "MessagePreviewMarkup" /* 10650 */;
+// Module 19164 (guild_channels/ChannelSubtitle)
+import Text_Text from "Text/Text" /* 5670 */;
+import ChannelListLayout from "ChannelListLayout" /* 10713 */;
+import MessagePreviewMarkup from "MessagePreviewMarkup" /* 10718 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;

@@ -1,10 +1,10 @@
-// === Module 12616: MessageAccessibilityActions ===
+// === Module 8368: MessageAccessibilityActions ===
 
-// Module 12616 (MessageAccessibilityActions)
+// Module 8368 (MessageAccessibilityActions)
 import util from "util" /* 1112 */;
-import UserSettings from "UserSettings" /* 4869 */;
-import DoubleTapToReactUtils from "DoubleTapToReactUtils" /* 9550 */;
-import canAddNewReactionsDefault from "canAddNewReactions" /* 9553 */;
+import UserSettings from "UserSettings" /* 4976 */;
+import DoubleTapToReactUtils from "DoubleTapToReactUtils" /* 8369 */;
+import canAddNewReactionsDefault from "canAddNewReactions" /* 8372 */;
 import size from "module_2" /* 2 */;
 
 const MessageAccessibilityAction = { VIEW_PROFILE: "view_profile", ADD_REACTION: "add_reaction", ADD_QUICK_REACTION: "add_quick_reaction", REPLY: "reply", MESSAGE_ACTIONS_MENU: "message_actions_menu", EDIT_GDM: "edit_gdm", OPEN_PINS: "open_pins", JUMP_TO_MESSAGE: "jump_to_message" };

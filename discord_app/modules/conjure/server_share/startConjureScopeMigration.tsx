@@ -1,14 +1,14 @@
-// === Module 11458: startConjureScopeMigration ===
+// === Module 10600: startConjureScopeMigration ===
 
-// Module 11458 (startConjureScopeMigration)
+// Module 10600 (startConjureScopeMigration)
 import util from "util" /* 1112 */;
-import _modDef4246 from "module_4246" /* 4246 */;
-import createNonce from "createNonce" /* 10072 */;
-import conjureUserMessageLimit from "conjureUserMessageLimit" /* 11459 */;
-import conjureSendToProject from "conjureSendToProject" /* 11460 */;
-import openConjureProjectInBuilderDefault from "openConjureProjectInBuilder" /* 11463 */;
+import _modDef4353 from "module_4353" /* 4353 */;
+import createNonce from "createNonce" /* 10597 */;
+import conjureUserMessageLimit from "conjureUserMessageLimit" /* 10601 */;
+import conjureSendToProject from "conjureSendToProject" /* 10602 */;
+import openConjureProjectInBuilderDefault from "openConjureProjectInBuilder" /* 10605 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
-import ConjurePublishStatusStore from "ConjurePublishStatusStore" /* 7707 */;
+import ConjurePublishStatusStore from "ConjurePublishStatusStore" /* 7725 */;
 
 require = fn;
 function sendConjureScopeMigrationMessage() {
@@ -176,12 +176,12 @@ function sendConjureScopeMigration(id, removed) {
     stringResult1 = string(obj2[removed]);
     tmp9 = require;
   }
-  tmp9(11462).watchConjureMoveTurn(id.id, sendConjureScopeMigrationMessage(id.id, stringResult1));
-  const tmp9Result = tmp9(11462);
+  tmp9(10604).watchConjureMoveTurn(id.id, sendConjureScopeMigrationMessage(id.id, stringResult1));
+  const tmp9Result = tmp9(10604);
 }
 const logger = new fn(4).Logger("startConjureScopeMigration");
-let obj = { added: _modDef4246.YXmrDJ, removed: _modDef4246.OYaecm, moved: _modDef4246.EmQX8f };
-let obj2 = { added: _modDef4246.QxOTur, removed: _modDef4246.vmlwZE, moved: _modDef4246.Ot15Gc };
+let obj = { added: _modDef4353.YXmrDJ, removed: _modDef4353.OYaecm, moved: _modDef4353.EmQX8f };
+let obj2 = { added: _modDef4353.QxOTur, removed: _modDef4353.vmlwZE, moved: _modDef4353.Ot15Gc };
 const size = fn(2);
 const result = size.fileFinishedImporting("modules/conjure/server_share/startConjureScopeMigration.tsx");
 

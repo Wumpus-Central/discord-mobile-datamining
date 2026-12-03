@@ -1,15 +1,15 @@
-// === Module 12412: SelectComponentActionSheet ===
+// === Module 12158: SelectComponentActionSheet ===
 
-// Module 12412 (SelectComponentActionSheet)
+// Module 12158 (SelectComponentActionSheet)
 import nativeDefault from "native" /* 575 */;
-import useA11yRolesNative from "useA11yRolesNative" /* 5106 */;
-import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5258 */;
-import TableRow from "TableRow" /* 6145 */;
-import FormCheckbox from "FormCheckbox" /* 7183 */;
-import CheckmarkSmallBoldIcon from "CheckmarkSmallBoldIcon" /* 8635 */;
+import useA11yRolesNative from "useA11yRolesNative" /* 5213 */;
+import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5579 */;
+import TableRow from "TableRow" /* 6756 */;
+import FormCheckbox from "FormCheckbox" /* 6775 */;
+import CheckmarkSmallBoldIcon from "CheckmarkSmallBoldIcon" /* 9186 */;
 import noop from "module_19" /* 19 */;
-import ChannelStore from "ChannelStore" /* 4893 */;
-import SelectedChannelStore from "SelectedChannelStore" /* 4947 */;
+import ChannelStore from "ChannelStore" /* 5000 */;
+import SelectedChannelStore from "SelectedChannelStore" /* 5054 */;
 
 require = fn;
 function SelectionHeader(renderIcon) {
@@ -65,10 +65,10 @@ function SelectionHeader(renderIcon) {
     const obj3 = { size: "sm", variant: str, disabled: selectButtonDisabled, onPress: renderIcon.submitSelection, text: null };
     const intl3 = tmp6(1112).intl;
     obj3.text = intl3.string(tmp6(1112).t.XqMe3N);
-    tmp5Result = closure_8(tmp6(5642).Button, obj3);
+    tmp5Result = closure_8(tmp6(5684).Button, obj3);
   }
   obj.trailing = tmp5Result;
-  const children = [closure_8(renderIcon(7508).BottomSheetTitleHeader, obj), ];
+  const children = [closure_8(renderIcon(7551).BottomSheetTitleHeader, obj), ];
   let tmp5Result4 = null;
   if (null != onQueryChange) {
     tmp5Result4 = null;
@@ -102,8 +102,8 @@ function SelectionHeader(renderIcon) {
         }
         onQueryChange(arg0);
       };
-      tmp5Result4 = closure_8(selectedOptions(8562), obj4);
-      const tmp13 = selectedOptions(8562);
+      tmp5Result4 = closure_8(selectedOptions(9122), obj4);
+      const tmp13 = selectedOptions(9122);
     }
   }
   children[1] = tmp5Result4;
@@ -179,10 +179,10 @@ function SelectionOptionItem(item) {
   return React5(TableRow.TableRow, obj2);
 }
 const View = fn(17).View;
-let closure_7 = fn(5273).ACTION_SHEET_START_HEIGHT_RATIO;
+let closure_7 = fn(7553).ACTION_SHEET_START_HEIGHT_RATIO;
 const jsxProd = fn(21);
 ({ jsx: closure_8, Fragment: closure_9, jsxs: closure_10 } = jsxProd);
-const createStyles = fn(5044);
+const createStyles = fn(5151);
 let obj2 = { selectionOptionItemIconWrapper: { width: nativeDefault.space.PX_32, alignItems: "center" }, tagListIconWrapper: null, tagListIcon: null, textInputWrapper: null };
 let size = { width: nativeDefault.space.PX_16, height: nativeDefault.space.PX_16 };
 obj2.tagListIconWrapper = size;

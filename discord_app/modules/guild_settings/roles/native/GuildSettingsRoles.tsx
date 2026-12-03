@@ -1,51 +1,51 @@
-// === Module 20108: GuildSettingsRoles ===
+// === Module 20289: GuildSettingsRoles ===
 
-// Module 20108 (GuildSettingsRoles)
+// Module 20289 (GuildSettingsRoles)
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1112 */;
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1257 */;
 import PlatformUtils from "PlatformUtils" /* 1380 */;
-import PermissionUtilsAll from "PermissionUtils" /* 4981 */;
-import Text_Text from "Text/Text" /* 5635 */;
-import components_Button_Button from "components/Button/Button" /* 5642 */;
-import AppAnalyticsUtils from "AppAnalyticsUtils" /* 6014 */;
-import TableRowGroup from "TableRowGroup" /* 6141 */;
-import Pressables from "Pressables" /* 6153 */;
-import GuildActionCreatorsDefault from "GuildActionCreators" /* 6992 */;
-import GuildRoleMemberActionCreatorsAll from "GuildRoleMemberActionCreators" /* 7488 */;
-import GuildSettingsActionCreatorsDefault from "GuildSettingsActionCreators" /* 8575 */;
-import ArrowsUpDownIcon from "ArrowsUpDownIcon" /* 13126 */;
-import GuildSettingsModalChannelsActionCreatorsDefault from "GuildSettingsModalChannelsActionCreators" /* 17886 */;
-import GuildSettingsRolesManager from "GuildSettingsRolesManager" /* 20111 */;
-import GuildSettingsRoleCreateModalActionCreatorsDefault from "GuildSettingsRoleCreateModalActionCreators" /* 20112 */;
-import GuildSettingsRolesUtils from "GuildSettingsRolesUtils" /* 20119 */;
-import actions_GuildActionCreators from "actions/GuildActionCreators" /* 20121 */;
-import GuildSettingsModalRolesActionCreatorsDefault from "GuildSettingsModalRolesActionCreators" /* 20122 */;
-import MemberRolesAbstractUI from "MemberRolesAbstractUI" /* 20123 */;
-import GuildSettingsRoleItemDefault from "GuildSettingsRoleItem" /* 20127 */;
+import PermissionUtilsAll from "PermissionUtils" /* 5088 */;
+import AppAnalyticsUtils from "AppAnalyticsUtils" /* 5533 */;
+import Text_Text from "Text/Text" /* 5670 */;
+import components_Button_Button from "components/Button/Button" /* 5684 */;
+import GuildActionCreatorsDefault from "GuildActionCreators" /* 6539 */;
+import Pressables from "Pressables" /* 6765 */;
+import TableRowGroup from "TableRowGroup" /* 6847 */;
+import GuildRoleMemberActionCreatorsAll from "GuildRoleMemberActionCreators" /* 7531 */;
+import GuildSettingsActionCreatorsDefault from "GuildSettingsActionCreators" /* 9135 */;
+import ArrowsUpDownIcon from "ArrowsUpDownIcon" /* 12879 */;
+import GuildSettingsModalChannelsActionCreatorsDefault from "GuildSettingsModalChannelsActionCreators" /* 18054 */;
+import GuildSettingsRolesManager from "GuildSettingsRolesManager" /* 20292 */;
+import GuildSettingsRoleCreateModalActionCreatorsDefault from "GuildSettingsRoleCreateModalActionCreators" /* 20293 */;
+import GuildSettingsRolesUtils from "GuildSettingsRolesUtils" /* 20300 */;
+import actions_GuildActionCreators from "actions/GuildActionCreators" /* 20302 */;
+import GuildSettingsModalRolesActionCreatorsDefault from "GuildSettingsModalRolesActionCreators" /* 20303 */;
+import MemberRolesAbstractUI from "MemberRolesAbstractUI" /* 20304 */;
+import GuildSettingsRoleItemDefault from "GuildSettingsRoleItem" /* 20308 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
-import GuildMemberCountStore from "GuildMemberCountStore" /* 5665 */;
-import GuildRoleStore from "GuildRoleStore" /* 4950 */;
-import GuildStore from "GuildStore" /* 4915 */;
-import PermissionStore from "PermissionStore" /* 4976 */;
-import GuildRoleMemberCountStore from "GuildRoleMemberCountStore" /* 7487 */;
-import GuildSettingsModalRolesStore from "GuildSettingsModalRolesStore" /* 20109 */;
-import TextStyles from "TextStyles" /* 6823 */;
+import GuildMemberCountStore from "GuildMemberCountStore" /* 5534 */;
+import GuildRoleStore from "GuildRoleStore" /* 5057 */;
+import GuildStore from "GuildStore" /* 5022 */;
+import PermissionStore from "PermissionStore" /* 5083 */;
+import GuildRoleMemberCountStore from "GuildRoleMemberCountStore" /* 7530 */;
+import GuildSettingsModalRolesStore from "GuildSettingsModalRolesStore" /* 20290 */;
+import TextStyles from "TextStyles" /* 5754 */;
 
 const require = globalThis.__r;
 
 require = fn;
 get_ActivityIndicator = fn(17);
 ({ View: closure_6, StyleSheet } = get_ActivityIndicator);
-const isEveryoneRole = fn(4951).isEveryoneRole;
-let closure_15 = fn(20110).GuildSettingsRoleEditSections;
+const isEveryoneRole = fn(5058).isEveryoneRole;
+let closure_15 = fn(20291).GuildSettingsRoleEditSections;
 const Constants = fn(1071);
 ({ GuildSettingsSections: closure_16, AnalyticEvents: closure_17, AnalyticsSections: closure_18, Permissions: closure_19, Fonts } = Constants);
 const jsxProd = fn(21);
 ({ jsx: closure_20, jsxs: closure_21, Fragment: closure_22 } = jsxProd);
-const createStyles = fn(5044);
+const createStyles = fn(5151);
 let obj2 = { container: { flex: 1 }, scrollContainer: { paddingHorizontal: 12 }, searchWrapper: { paddingVertical: nativeDefault.space.PX_16, paddingHorizontal: nativeDefault.space.PX_12 }, subheaderContainer: null, emptySubheaderContainer: null, emptyIlloContainer: null, emptySubheaderBody: null, subheader: null, subheaderBody: null, subheaderButton: null, subheaderDescription: null, divider: null, everyoneWrapper: null, edittingRolesHeader: null, rolesHeader: null, reorderButton: null, reorderButtonText: null, rolesBody: null, emptyRolesIcon: null };
 let obj3 = { paddingVertical: nativeDefault.space.PX_16, paddingHorizontal: nativeDefault.space.PX_12 };
 obj2.subheaderContainer = { paddingBottom: nativeDefault.space.PX_16, gap: nativeDefault.space.PX_16 };
@@ -348,7 +348,7 @@ export default function ConnectedGuildSettingsModalRoles(guildId) {
     const obj2 = { title: null };
     const intl = util.intl;
     obj2.title = intl.formatToPlainString(util.t["38N3Vz"], { numRoles: "" + roleData.length });
-    const items1 = [set(TableRowGroup.TableRowGroupTitle, obj2), ];
+    const items1 = [dependencyMap(TableRowGroup.TableRowGroupTitle, obj2), ];
     let tmpResult = null;
     if (!first) {
       tmpResult = null;
@@ -359,11 +359,11 @@ export default function ConnectedGuildSettingsModalRoles(guildId) {
         obj4.onPress = callback5;
         obj4.style = closure_1.reorderButton;
         const obj5 = { color: nativeDefault.colors.TEXT_LINK, size: "sm" };
-        const items2 = [set(ArrowsUpDownIcon.ArrowsUpDownIcon, obj5), ];
+        const items2 = [dependencyMap(ArrowsUpDownIcon.ArrowsUpDownIcon, obj5), ];
         const obj6 = { style: closure_1.reorderButtonText, variant: "body-sm/medium", color: "text-link", children: null };
         const intl3 = util.intl;
         obj6.children = intl3.string(util.t["0dOFq+"]);
-        items2[1] = set(Text_Text.Text, obj6);
+        items2[1] = dependencyMap(Text_Text.Text, obj6);
         obj4.children = items2;
         tmpResult = guild(Pressables.PressableOpacity, obj4);
       }
@@ -376,7 +376,7 @@ export default function ConnectedGuildSettingsModalRoles(guildId) {
       const obj7 = { style: closure_1.rolesBody, variant: "body-sm/medium", color: "interactive-text-default", children: null };
       const intl4 = util.intl;
       obj7.children = intl4.string(util.t.nHcwVl);
-      tmp6Result = set(Text_Text.Text, obj7);
+      tmp6Result = dependencyMap(Text_Text.Text, obj7);
     }
     children[1] = tmp6Result;
     return guild(timestampProducer, { children });
@@ -398,36 +398,36 @@ export default function ConnectedGuildSettingsModalRoles(guildId) {
       const obj5 = { style: closure_1.subheaderDescription, variant: "body-sm/medium", color: "interactive-text-default", children: null };
       const intl4 = util.intl;
       obj5.children = intl4.string(util.t["1ydhVp"]);
-      obj3.children = set(Text_Text.Text, obj5);
-      const items1 = [set(timestampProducer, obj3), ];
+      obj3.children = dependencyMap(Text_Text.Text, obj5);
+      const items1 = [dependencyMap(timestampProducer, obj3), ];
       const obj6 = { style: closure_1.divider };
-      items1[1] = set(timestampProducer, obj6);
+      items1[1] = dependencyMap(timestampProducer, obj6);
       obj2.children = items1;
       let tmpResult = guild(closure_2_22, obj2);
     } else {
       const obj = { style: closure_1.emptySubheaderContainer, children: null };
-      const obj7 = { style: closure_1.emptyIlloContainer, children: set(MemberRolesAbstractUI.MemberRolesAbstractUI, {}) };
-      const items2 = [set(timestampProducer, obj7), , ];
+      const obj7 = { style: closure_1.emptyIlloContainer, children: dependencyMap(MemberRolesAbstractUI.MemberRolesAbstractUI, {}) };
+      const items2 = [dependencyMap(timestampProducer, obj7), , ];
       const obj8 = { style: closure_1.emptySubheaderBody, children: null };
       const obj9 = { style: closure_1.subheader, variant: "heading-xl/semibold", color: "mobile-text-heading-primary", children: null };
       const intl = util.intl;
       obj9.children = intl.string(util.t.ALlnbi);
-      const items3 = [set(Text_Text.Heading, obj9), , ];
+      const items3 = [dependencyMap(Text_Text.Heading, obj9), , ];
       const obj10 = { style: closure_1.subheaderBody, variant: "body-sm/medium", color: "text-default", children: null };
       const intl2 = util.intl;
       obj10.children = intl2.string(util.t["1ydhVp"]);
-      items3[1] = set(Text_Text.Text, obj10);
+      items3[1] = dependencyMap(Text_Text.Text, obj10);
       const obj11 = { style: closure_1.subheaderButton, children: null };
       const obj12 = { text: null, onPress: null };
       const intl3 = util.intl;
       obj12.text = intl3.string(util.t.JZZjQK);
       obj12.onPress = callback2;
-      obj11.children = set(components_Button_Button.Button, obj12);
-      items3[2] = set(timestampProducer, obj11);
+      obj11.children = dependencyMap(components_Button_Button.Button, obj12);
+      items3[2] = dependencyMap(timestampProducer, obj11);
       obj8.children = items3;
       items2[1] = guild(timestampProducer, obj8);
       const obj13 = { style: closure_1.divider };
-      items2[2] = set(timestampProducer, obj13);
+      items2[2] = dependencyMap(timestampProducer, obj13);
       obj.children = items2;
       tmpResult = guild(timestampProducer, obj);
     }
@@ -452,8 +452,8 @@ export default function ConnectedGuildSettingsModalRoles(guildId) {
           isLastRole: true,
           isFirstRole: true
         };
-        obj2.children = set(GuildSettingsRoleItemDefault, obj3);
-        return set(timestampProducer, obj2);
+        obj2.children = dependencyMap(GuildSettingsRoleItemDefault, obj3);
+        return dependencyMap(timestampProducer, obj2);
       }
     }
     return null;
@@ -579,7 +579,7 @@ export default function ConnectedGuildSettingsModalRoles(guildId) {
     let tmp44Result = null;
     if (!hasRoles) {
       let obj9 = { leading: null, label: null };
-      let obj10 = { style: tmp.emptyRolesIcon, size: tmp3(tmp4[44]).Icon.Sizes.LARGE, source: require("module_8561") };
+      let obj10 = { style: tmp.emptyRolesIcon, size: tmp3(tmp4[44]).Icon.Sizes.LARGE, source: require("module_9121") };
       obj9.leading = tmp44(tmp3(tmp4[44]).Icon, obj10);
       let obj11 = { variant: "body-md/semibold", color: "interactive-text-default", children: null };
       let intl = tmp3(tmp4[29]).intl;

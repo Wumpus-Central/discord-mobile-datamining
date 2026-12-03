@@ -1,13 +1,13 @@
-// === Module 15382: useGameOrganizationInviteSuggestions ===
+// === Module 15087: useGameOrganizationInviteSuggestions ===
 
-// Module 15382 (useGameOrganizationInviteSuggestions)
-import InstantInviteUtils from "InstantInviteUtils" /* 10432 */;
-import InviteSuggestionsActionCreators from "InviteSuggestionsActionCreators" /* 10447 */;
+// Module 15087 (useGameOrganizationInviteSuggestions)
+import InstantInviteUtils from "InstantInviteUtils" /* 10501 */;
+import InviteSuggestionsActionCreators from "InviteSuggestionsActionCreators" /* 10514 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
-import InviteSuggestionsStore from "InviteSuggestionsStore" /* 10445 */;
-import RelationshipStore from "RelationshipStore" /* 4986 */;
+import InviteSuggestionsStore from "InviteSuggestionsStore" /* 10512 */;
+import RelationshipStore from "RelationshipStore" /* 5093 */;
 import UserStore from "UserStore" /* 1388 */;
 
 const require = globalThis.__r;
@@ -80,7 +80,7 @@ export default function useGameOrganizationInviteSuggestions() {
               obj5.omitUserIds = set;
               c4 = 3;
               c5 = 1;
-              const obj6 = { value: closure_2_0(10447).loadInviteSuggestions(obj5), done: false };
+              const obj6 = { value: closure_2_0(10514).loadInviteSuggestions(obj5), done: false };
               return obj6;
             }
           } else if (1 === tmp8) {
@@ -117,8 +117,8 @@ export default function useGameOrganizationInviteSuggestions() {
             c3 = 0;
             tmp4(false);
             if ("" !== tmp31.current) {
-              const result = closure_2_0(10447).searchInviteSuggestions(tmp31.current);
-              const obj = closure_2_0(10447);
+              const result = closure_2_0(10514).searchInviteSuggestions(tmp31.current);
+              const obj = closure_2_0(10514);
             }
             c5 = 3;
             return { value: "JSON", done: "JSON" };

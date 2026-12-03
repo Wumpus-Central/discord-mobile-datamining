@@ -1,23 +1,23 @@
-// === Module 17774: MessagesItemChannelBase ===
+// === Module 17942: MessagesItemChannelBase ===
 
-// Module 17774 (MessagesItemChannelBase)
+// Module 17942 (MessagesItemChannelBase)
 import nativeDefault from "native" /* 575 */;
-import transitionToChannel from "transitionToChannel" /* 6127 */;
-import ChannelActionCreatorsDefault from "ChannelActionCreators" /* 7848 */;
-import openChannelLongPressActionSheet from "openChannelLongPressActionSheet" /* 11408 */;
+import transitionToChannel from "transitionToChannel" /* 5710 */;
+import ChannelActionCreatorsDefault from "ChannelActionCreators" /* 7913 */;
+import openChannelLongPressActionSheet from "openChannelLongPressActionSheet" /* 10453 */;
 import noop from "module_19" /* 19 */;
-import PresenceStore from "PresenceStore" /* 6015 */;
-import ReadStateStore from "ReadStateStore" /* 6933 */;
-import RelationshipStore from "RelationshipStore" /* 4986 */;
-import SelectedChannelStore from "SelectedChannelStore" /* 4947 */;
-import UserGuildSettingsStore from "UserGuildSettingsStore" /* 6168 */;
+import PresenceStore from "PresenceStore" /* 5535 */;
+import ReadStateStore from "ReadStateStore" /* 5344 */;
+import RelationshipStore from "RelationshipStore" /* 5093 */;
+import SelectedChannelStore from "SelectedChannelStore" /* 5054 */;
+import UserGuildSettingsStore from "UserGuildSettingsStore" /* 6006 */;
 import UserStore from "UserStore" /* 1388 */;
 
 require = fn;
 const View = fn(17).View;
 const jsxProd = fn(21);
 ({ jsx: closure_11, jsxs: closure_12 } = jsxProd);
-const createStyles = fn(5044);
+const createStyles = fn(5151);
 let closure_13 = createStyles.createStyles(() => {
   const obj = { pressable: { marginBottom: 1, borderRadius: nativeDefault.radii.md, marginHorizontal: nativeDefault.space.PX_8, paddingHorizontal: nativeDefault.space.PX_8, marginVertical: nativeDefault.space.PX_4, flexDirection: "row", alignItems: "center", flex: 1 }, nameplate: null, rowActive: null, selectedBorder: null, rowSelected: null };
   const obj2 = { marginBottom: 1, borderRadius: nativeDefault.radii.md, marginHorizontal: nativeDefault.space.PX_8, paddingHorizontal: nativeDefault.space.PX_8, marginVertical: nativeDefault.space.PX_4, flexDirection: "row", alignItems: "center", flex: 1 };

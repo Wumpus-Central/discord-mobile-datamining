@@ -1,13 +1,13 @@
-// === Module 8747: useShouldOpenGameProfileModal ===
+// === Module 9289: useShouldOpenGameProfileModal ===
 
-// Module 8747 (useShouldOpenGameProfileModal)
+// Module 9289 (useShouldOpenGameProfileModal)
 import _modDef38 from "module_38" /* 38 */;
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1257 */;
 import FlagUtilsAll from "FlagUtils" /* 1406 */;
-import utils from "utils" /* 5673 */;
-import GameFlags from "GameFlags" /* 8748 */;
+import utils from "utils" /* 6737 */;
+import GameFlags from "GameFlags" /* 9290 */;
 import noop from "module_19" /* 19 */;
-import GameStore from "GameStore" /* 2142 */;
+import GameStore from "GameStore" /* 2143 */;
 
 const require = globalThis.__r;
 

@@ -1,8 +1,8 @@
-// === Module 5860: Frecency ===
+// === Module 5375: Frecency ===
 
-// Module 5860 (Frecency)
+// Module 5375 (Frecency)
 import applyDefault from "apply" /* 12 */;
-import _modDef2170 from "module_2170" /* 2170 */;
+import _modDef2171 from "module_2171" /* 2171 */;
 import size from "module_2" /* 2 */;
 
 function DEFAULT_FRECENCY(arg0, arg1, numOfRecentUses) {
@@ -187,7 +187,7 @@ prototype["getFrecency"] = function getFrecency(id) {
 };
 prototype["compute"] = function compute() {
   const self = this;
-  dependencyMap = _modDef2170();
+  dependencyMap = _modDef2171();
   let maxByResult = null;
   if (this.calculateMaxTotalUse) {
     const _Object = Object;
@@ -204,7 +204,7 @@ prototype["compute"] = function compute() {
         if (arg1 >= self.maxSamples) {
           return false;
         } else {
-          score.score = score.score + closure_1 * self.computeWeight(closure_1.diff(_modDef2170(arg0), "days"));
+          score.score = score.score + closure_1 * self.computeWeight(closure_1.diff(_modDef2171(arg0), "days"));
         }
       });
       if (recentUses.score > 0) {

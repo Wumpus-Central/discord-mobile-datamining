@@ -1,8 +1,8 @@
-// === Module 5002: burst_reactions/BurstReactionEffectUtils ===
+// === Module 5109: burst_reactions/BurstReactionEffectUtils ===
 
-// Module 5002 (burst_reactions/BurstReactionEffectUtils)
-import EmojiUtils from "EmojiUtils" /* 4994 */;
-import getBurstAnimation from "getBurstAnimation" /* 5003 */;
+// Module 5109 (burst_reactions/BurstReactionEffectUtils)
+import EmojiUtils from "EmojiUtils" /* 5101 */;
+import getBurstAnimation from "getBurstAnimation" /* 5110 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;

@@ -1,6 +1,6 @@
-// === Module 5995: SingleCpuCopyExperiment ===
+// === Module 5512: SingleCpuCopyExperiment ===
 
-// Module 5995 (SingleCpuCopyExperiment)
+// Module 5512 (SingleCpuCopyExperiment)
 import ApexExperiment from "ApexExperiment" /* 1452 */;
 import size from "module_2" /* 2 */;
 

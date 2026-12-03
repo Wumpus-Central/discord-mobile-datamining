@@ -1,12 +1,12 @@
-// === Module 12380: handleTapConjureProjectEmbed ===
+// === Module 12119: handleTapConjureProjectEmbed ===
 
-// Module 12380 (handleTapConjureProjectEmbed)
-import openFrameDefault from "openFrame" /* 10105 */;
-import conjureSharedProjectCoverTargetDefault from "conjureSharedProjectCoverTarget" /* 12007 */;
-import launchConjureSharedProjectDefault from "launchConjureSharedProject" /* 12381 */;
+// Module 12119 (handleTapConjureProjectEmbed)
+import conjureSharedProjectCoverTargetDefault from "conjureSharedProjectCoverTarget" /* 11653 */;
+import openFrameDefault from "openFrame" /* 12024 */;
+import launchConjureSharedProjectDefault from "launchConjureSharedProject" /* 12120 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
-import ConjureProjectStore from "ConjureProjectStore" /* 6935 */;
-import ConjureSharedProjectStore from "ConjureSharedProjectStore" /* 12004 */;
+import ConjureProjectStore from "ConjureProjectStore" /* 5335 */;
+import ConjureSharedProjectStore from "ConjureSharedProjectStore" /* 11650 */;
 
 const require = fn;
 function runConjureSharedProjectCoverAction(applicationId, arg1, channelId) {
@@ -160,7 +160,7 @@ let closure_9 = async function _handleTapConjureProjectEmbed(arg0) {
     }
   }
 };
-const canRemixProject = fn(6935).canRemixProject;
+const canRemixProject = fn(5335).canRemixProject;
 const size = fn(2);
 let result = size.fileFinishedImporting("modules/conjure/share/native/handleTapConjureProjectEmbed.tsx");
 

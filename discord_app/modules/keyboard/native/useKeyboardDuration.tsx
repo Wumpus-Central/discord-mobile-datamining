@@ -1,8 +1,8 @@
-// === Module 7051: useKeyboardDuration ===
+// === Module 6607: useKeyboardDuration ===
 
-// Module 7051 (useKeyboardDuration)
-import AppEntryKeyContext from "AppEntryKeyContext" /* 1499 */;
-import KeyboardUIStoreDefault from "KeyboardUIStore" /* 1500 */;
+// Module 6607 (useKeyboardDuration)
+import AppEntryKeyContext from "AppEntryKeyContext" /* 1500 */;
+import KeyboardUIStoreDefault from "KeyboardUIStore" /* 1501 */;
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/keyboard/native/useKeyboardDuration.tsx");

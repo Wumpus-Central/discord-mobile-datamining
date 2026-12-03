@@ -9,14 +9,14 @@ import router_utils from "router_utils" /* 1098 */;
 import SentryUtilsDefault from "SentryUtils" /* 1243 */;
 import FingerprintUtils from "FingerprintUtils" /* 1255 */;
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1257 */;
-import Server from "Server" /* 2119 */;
-import APIErrorDefault from "APIError" /* 5794 */;
-import getAuthenticationErrorsFromAPIError from "getAuthenticationErrorsFromAPIError" /* 7313 */;
-import AuthenticationUtils from "AuthenticationUtils" /* 8333 */;
-import isStaffFromRawUserDefault from "isStaffFromRawUser" /* 13396 */;
-import fetchExperiments from "fetchExperiments" /* 15632 */;
-import awaitExperiments from "awaitExperiments" /* 15633 */;
-import TrackingConsentUtilsDefault from "TrackingConsentUtils" /* 15634 */;
+import Server from "Server" /* 2120 */;
+import APIErrorDefault from "APIError" /* 5824 */;
+import getAuthenticationErrorsFromAPIError from "getAuthenticationErrorsFromAPIError" /* 7228 */;
+import AuthenticationUtils from "AuthenticationUtils" /* 9716 */;
+import isStaffFromRawUserDefault from "isStaffFromRawUser" /* 13148 */;
+import fetchExperiments from "fetchExperiments" /* 15779 */;
+import awaitExperiments from "awaitExperiments" /* 15780 */;
+import TrackingConsentUtilsDefault from "TrackingConsentUtils" /* 15781 */;
 import BrowserHandoffStore from "BrowserHandoffStore" /* 503 */;
 import MobileCacheSnapshotStore from "MobileCacheSnapshotStore" /* 1070 */;
 import Dispatcher from "Dispatcher" /* 572 */;
@@ -134,7 +134,7 @@ function handleLogout(isSwitchingAccount) {
     fetchFingerprint();
   }
   const PersistedStore = initializeDefault.PersistedStore;
-  const obj7 = { omit: ["InstallationManagerStore", "AgeGateStore", "NativePermissionsStore", "MultiAccountStore", "DraftStore", "OverlayStoreV2", "StreamerModeStore", "LoginRequiredActionStore", "LayoutStore", "OverlaySettingsStore", "ApexExperimentStore", "AccessibilityStore", "DerivedQosDataStore"], type: null };
+  const obj7 = { omit: ["InstallationManagerStore", "AgeGateStore", "NativePermissionsStore", "MultiAccountStore", "DraftStore", "ChannelTabsStore", "OverlayStoreV2", "StreamerModeStore", "LoginRequiredActionStore", "LayoutStore", "OverlaySettingsStore", "ApexExperimentStore", "AccessibilityStore", "DerivedQosDataStore"], type: null };
   isSwitchingAccount = undefined;
   if (isSwitchingAccount != null) {
     isSwitchingAccount = isSwitchingAccount.isSwitchingAccount;

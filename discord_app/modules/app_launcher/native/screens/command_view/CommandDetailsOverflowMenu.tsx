@@ -1,9 +1,9 @@
-// === Module 13130: CommandDetailsOverflowMenu ===
+// === Module 12883: CommandDetailsOverflowMenu ===
 
-// Module 13130 (CommandDetailsOverflowMenu)
-import ToastUtils from "ToastUtils" /* 5725 */;
-import ClipboardUtils from "ClipboardUtils" /* 7539 */;
-import _modDef7747 from "module_7747" /* 7747 */;
+// Module 12883 (CommandDetailsOverflowMenu)
+import ToastUtils from "ToastUtils" /* 5858 */;
+import ClipboardUtils from "ClipboardUtils" /* 7599 */;
+import _modDef7810 from "module_7810" /* 7810 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
@@ -13,7 +13,7 @@ const result = size.fileFinishedImporting("modules/app_launcher/native/screens/c
 
 export default function CommandDetailsOverflowMenu(commandId) {
   commandId = commandId.commandId;
-  const DeveloperMode = commandId(4869).DeveloperMode;
+  const DeveloperMode = commandId(4976).DeveloperMode;
   if (null != commandId) {
     if (DeveloperMode.useSetting()) {
       let obj = { label: null, action: null, IconComponent: null };
@@ -23,30 +23,30 @@ export default function CommandDetailsOverflowMenu(commandId) {
         ClipboardUtils.copy(commandId);
         ToastUtils.presentIdCopied();
       };
-      obj.IconComponent = tmp(11083).IdIcon;
+      obj.IconComponent = tmp(11227).IdIcon;
       items = [obj];
       const obj2 = {
         items,
         children(ref) {
               const merged = Object.assign(ref, Object.assign({ ref: 0 }));
-              const obj = { ref: ref.ref, size: "sm", variant: "secondary-overlay", icon: _modDef7747 };
+              const obj = { ref: ref.ref, size: "sm", variant: "secondary-overlay", icon: _modDef7810 };
               const merged1 = Object.assign(merged);
               const intl = commandId(1112).intl;
               obj.accessibilityLabel = intl.string(commandId(1112).t.PdRCRg);
               obj.maxFontSizeMultiplier = 1.5;
-              return jsx(commandId(7945).IconButton, { ref: ref.ref, size: "sm", variant: "secondary-overlay", icon: _modDef7747 });
+              return jsx(commandId(7999).IconButton, { ref: ref.ref, size: "sm", variant: "secondary-overlay", icon: _modDef7810 });
             }
       };
-      return jsx(tmp(9068).ContextMenu, {
+      return jsx(tmp(9926).ContextMenu, {
         items,
         children(ref) {
               const merged = Object.assign(ref, Object.assign({ ref: 0 }));
-              const obj = { ref: ref.ref, size: "sm", variant: "secondary-overlay", icon: _modDef7747 };
+              const obj = { ref: ref.ref, size: "sm", variant: "secondary-overlay", icon: _modDef7810 };
               const merged1 = Object.assign(merged);
               const intl = commandId(1112).intl;
               obj.accessibilityLabel = intl.string(commandId(1112).t.PdRCRg);
               obj.maxFontSizeMultiplier = 1.5;
-              return jsx(commandId(7945).IconButton, { ref: ref.ref, size: "sm", variant: "secondary-overlay", icon: _modDef7747 });
+              return jsx(commandId(7999).IconButton, { ref: ref.ref, size: "sm", variant: "secondary-overlay", icon: _modDef7810 });
             }
       });
     }

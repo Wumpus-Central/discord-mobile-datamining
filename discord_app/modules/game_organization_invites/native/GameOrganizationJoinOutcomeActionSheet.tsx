@@ -1,27 +1,34 @@
-// === Module 12357: GameOrganizationJoinOutcomeActionSheet ===
+// === Module 12096: GameOrganizationJoinOutcomeActionSheet ===
 
-// Module 12357 (GameOrganizationJoinOutcomeActionSheet)
-import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5258 */;
-import components_Button_Button from "components/Button/Button" /* 5642 */;
-import BottomSheetTitleHeader from "BottomSheetTitleHeader" /* 7508 */;
-import PromoSheet from "PromoSheet" /* 10749 */;
-import useGameOrganizationJoinOutcomeDefault from "useGameOrganizationJoinOutcome" /* 12350 */;
+// Module 12096 (GameOrganizationJoinOutcomeActionSheet)
+import discord_common_AnalyticsUtils from "discord_common/AnalyticsUtils" /* 1265 */;
+import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5579 */;
+import components_Button_Button from "components/Button/Button" /* 5684 */;
+import BottomSheetTitleHeader from "BottomSheetTitleHeader" /* 7551 */;
+import PromoSheet from "PromoSheet" /* 10579 */;
+import useResolvedGameOrganizationInviteDefault from "useResolvedGameOrganizationInvite" /* 12077 */;
+import useTrackGameOrganizationInviteJoinImpressionDefault from "useTrackGameOrganizationInviteJoinImpression" /* 12078 */;
+import useGameOrganizationJoinOutcomeDefault from "useGameOrganizationJoinOutcome" /* 12089 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
 function hideSheet() {
-  ActionSheetActionCreatorsDefault.hideActionSheet(closure_3);
+  ActionSheetActionCreatorsDefault.hideActionSheet(React4);
 }
-let closure_3 = fn(11927).GAME_ORGANIZATION_JOIN_OUTCOME_ACTION_SHEET_KEY;
+const GameOrganizationInviteConstants = fn(11329);
+({ GameOrganizationInviteJoinImpressionSteps: c3, GAME_ORGANIZATION_JOIN_OUTCOME_ACTION_SHEET_KEY: closure_4 } = GameOrganizationInviteConstants);
 const jsx = fn(21).jsx;
 const size = fn(2);
 const result = size.fileFinishedImporting("modules/game_organization_invites/native/GameOrganizationJoinOutcomeActionSheet.tsx");
 
-export default function GameOrganizationJoinOutcomeActionSheet(arg0) {
-  ({ code, result } = arg0);
-  const tmp = useGameOrganizationJoinOutcomeDefault(code, result, hideSheet);
-  const cta = tmp.cta;
-  ({ title, subtitle } = tmp);
-  const obj = { header: jsx(BottomSheetTitleHeader.BottomSheetTitleHeader, { title: null }), title, description: subtitle, actions: jsx(components_Button_Button.Button, { text: cta.text, size: "lg", onPress: cta.action }) };
+export default function GameOrganizationJoinOutcomeActionSheet(code) {
+  code = code.code;
+  ({ cta, title, subtitle } = useGameOrganizationJoinOutcomeDefault(code, code.result, hideSheet));
+  const tmp = useGameOrganizationJoinOutcomeDefault(code, code.result, hideSheet);
+  const obj = { invite: useResolvedGameOrganizationInviteDefault(code), step: constants.OUTCOME, type: null };
+  const tmp2 = useResolvedGameOrganizationInviteDefault(code);
+  obj.type = discord_common_AnalyticsUtils.ImpressionTypes.HALFSHEET;
+  useTrackGameOrganizationInviteJoinImpressionDefault(obj);
+  const obj2 = { header: jsx(BottomSheetTitleHeader.BottomSheetTitleHeader, { title: null }), title, description: subtitle, actions: jsx(components_Button_Button.Button, { text: cta.text, size: "lg", onPress: cta.action }) };
   return jsx(PromoSheet.PromoSheet, { header: jsx(BottomSheetTitleHeader.BottomSheetTitleHeader, { title: null }), title, description: subtitle, actions: jsx(components_Button_Button.Button, { text: cta.text, size: "lg", onPress: cta.action }) });
 };

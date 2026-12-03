@@ -1,13 +1,13 @@
-// === Module 9316: UserOfferActionCreators ===
+// === Module 8512: UserOfferActionCreators ===
 
-// Module 9316 (UserOfferActionCreators)
+// Module 8512 (UserOfferActionCreators)
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import HTTPUtils from "HTTPUtils" /* 1286 */;
 import PlatformUtils from "PlatformUtils" /* 1380 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
-import UserDiscountOfferRecord from "UserDiscountOfferRecord" /* 9146 */;
-import UserTrialOfferRecord from "UserTrialOfferRecord" /* 9144 */;
-import UserOfferStore from "UserOfferStore" /* 9140 */;
+import UserDiscountOfferRecord from "UserDiscountOfferRecord" /* 8513 */;
+import UserTrialOfferRecord from "UserTrialOfferRecord" /* 5967 */;
+import UserOfferStore from "UserOfferStore" /* 5963 */;
 
 const require = globalThis.__r;
 

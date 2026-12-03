@@ -1,9 +1,9 @@
-// === Module 6027: isVideoBackgroundSupported ===
+// === Module 5547: isVideoBackgroundSupported ===
 
-// Module 6027 (isVideoBackgroundSupported)
-import MediaEngineStore from "MediaEngineStore" /* 2133 */;
+// Module 5547 (isVideoBackgroundSupported)
+import MediaEngineStore from "MediaEngineStore" /* 2134 */;
 
-const Features = fn(5856).Features;
+const Features = fn(5363).Features;
 const size = fn(2);
 const result = size.fileFinishedImporting("modules/video_backgrounds/isVideoBackgroundSupported.tsx");
 

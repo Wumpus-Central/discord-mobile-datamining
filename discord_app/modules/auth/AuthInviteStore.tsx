@@ -1,9 +1,9 @@
-// === Module 5664: AuthInviteStore ===
+// === Module 5571: AuthInviteStore ===
 
-// Module 5664 (AuthInviteStore)
+// Module 5571 (AuthInviteStore)
 import initializeDefault from "initialize" /* 504 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
-import GuildRecordUtils from "GuildRecordUtils" /* 4907 */;
+import GuildRecordUtils from "GuildRecordUtils" /* 5014 */;
 
 require = fn;
 let closure_2 = {};

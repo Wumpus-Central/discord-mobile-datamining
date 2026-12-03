@@ -1,7 +1,7 @@
-// === Module 15900: gameProfile ===
+// === Module 16048: gameProfile ===
 
-// Module 15900 (gameProfile)
-import createSocketGateDefault from "createSocketGate" /* 15897 */;
+// Module 16048 (gameProfile)
+import createSocketGateDefault from "createSocketGate" /* 16045 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 
 const require = fn;
@@ -9,9 +9,9 @@ const Constants = fn(1071);
 ({ RPCCommands, RPCErrors: closure_4 } = Constants);
 let closure_5 = createSocketGateDefault({ cooldownMs: 1000 });
 let obj = {};
-const CONTEXT_MENU_ICON_NAMES = fn(15881);
+const CONTEXT_MENU_ICON_NAMES = fn(16028);
 obj[RPCCommands.OPEN_GAME_PROFILE] = CONTEXT_MENU_ICON_NAMES.createRPCCommand(RPCCommands.OPEN_GAME_PROFILE, {
-  scope: fn(5798).RPC_EMBEDDED_APP_SCOPE,
+  scope: fn(5828).RPC_EMBEDDED_APP_SCOPE,
   handler(arg0) {
     ({ socket: require, args } = arg0);
     ({ game_id: importDefault, application_id: dependencyMap } = args);
@@ -52,28 +52,28 @@ obj[RPCCommands.OPEN_GAME_PROFILE] = CONTEXT_MENU_ICON_NAMES.createRPCCommand(RP
                   value: closure_1_5.runExclusive(require, asyncGeneratorStep(async () => {
                               const gameId = tmp2;
                               closure_0 = tmp5;
-                              await v1(15901)({ gameId, applicationId });
+                              await v1(16049)({ gameId, applicationId });
                               closure_128_0 = value;
                               if (null != closure_128_0) {
                                 if (!obj10.isGameDisabled(closure_128_0)) {
                                   let appContextForIframeId = null;
                                   if (null != obj.tryValidateEmbeddedAppFrame(closure_0)) {
-                                    appContextForIframeId = iframeId(15902).getAppContextForIframeId(closure_129_0);
-                                    iframeId(15902);
+                                    appContextForIframeId = iframeId(16050).getAppContextForIframeId(closure_129_0);
+                                    iframeId(16050);
                                   }
                                   closure_128_1 = appContextForIframeId;
                                   if (null != closure_128_1) {
                                     const obj9 = { gameId: closure_128_0.id, gameProfileModalChecks: null, source: null, appContext: null };
                                     obj9.gameProfileModalChecks = { shouldOpenGameProfile: true, gameId: closure_128_0.id };
-                                    obj9.source = iframeId(8755).GameProfileSources.Frame;
+                                    obj9.source = iframeId(9297).GameProfileSources.Frame;
                                     obj9.appContext = closure_128_1;
-                                    v1(8750).openGameProfileModal(obj9);
-                                    v1(8750);
+                                    v1(9292).openGameProfileModal(obj9);
+                                    v1(9292);
                                   }
                                   c3 = 3;
-                                  obj = iframeId(15874);
+                                  obj = iframeId(16021);
                                 }
-                                obj10 = iframeId(8747);
+                                obj10 = iframeId(9289);
                               }
                               return { opened: false };
                             }), { opened: false }),

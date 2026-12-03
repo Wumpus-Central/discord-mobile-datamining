@@ -1,15 +1,15 @@
-// === Module 13281: GuildDirectoryTemplatesIcons ===
+// === Module 13035: GuildDirectoryTemplatesIcons ===
 
-// Module 13281 (GuildDirectoryTemplatesIcons)
-import _modDef13282 from "module_13282" /* 13282 */;
-import _modDef13283 from "module_13283" /* 13283 */;
-import _modDef13284 from "module_13284" /* 13284 */;
-import _modDef13285 from "module_13285" /* 13285 */;
-import _modDef13286 from "module_13286" /* 13286 */;
-import _modDef13287 from "module_13287" /* 13287 */;
-import _modDef13288 from "module_13288" /* 13288 */;
+// Module 13035 (GuildDirectoryTemplatesIcons)
+import _modDef13036 from "module_13036" /* 13036 */;
+import _modDef13037 from "module_13037" /* 13037 */;
+import _modDef13038 from "module_13038" /* 13038 */;
+import _modDef13039 from "module_13039" /* 13039 */;
+import _modDef13040 from "module_13040" /* 13040 */;
+import _modDef13041 from "module_13041" /* 13041 */;
+import _modDef13042 from "module_13042" /* 13042 */;
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/directory_channels/native/GuildDirectoryTemplatesIcons.tsx");
 
-export const GUILD_TEMPLATE_ICONS = { CREATE: _modDef13282, HUB_SCHOOL_CLUB: _modDef13283, HUB_STUDY: _modDef13284, HUB_CLASS: _modDef13285, HUB_SOCIAL: _modDef13286, HUB_MAJOR: _modDef13287, HUB_DORM: _modDef13288 };
+export const GUILD_TEMPLATE_ICONS = { CREATE: _modDef13036, HUB_SCHOOL_CLUB: _modDef13037, HUB_STUDY: _modDef13038, HUB_CLASS: _modDef13039, HUB_SOCIAL: _modDef13040, HUB_MAJOR: _modDef13041, HUB_DORM: _modDef13042 };

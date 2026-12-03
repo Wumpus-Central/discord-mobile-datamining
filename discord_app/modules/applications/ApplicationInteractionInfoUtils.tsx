@@ -1,8 +1,8 @@
-// === Module 12170: ApplicationInteractionInfoUtils ===
+// === Module 11780: ApplicationInteractionInfoUtils ===
 
-// Module 12170 (ApplicationInteractionInfoUtils)
-import Server from "Server" /* 2119 */;
-import InteractionTypes from "InteractionTypes" /* 6401 */;
+// Module 11780 (ApplicationInteractionInfoUtils)
+import Server from "Server" /* 2120 */;
+import InteractionTypes from "InteractionTypes" /* 6083 */;
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/applications/ApplicationInteractionInfoUtils.tsx");

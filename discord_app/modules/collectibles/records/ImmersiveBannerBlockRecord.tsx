@@ -1,7 +1,7 @@
-// === Module 6351: ImmersiveBannerBlockRecord ===
+// === Module 8278: ImmersiveBannerBlockRecord ===
 
-// Module 6351 (ImmersiveBannerBlockRecord)
-import ShopBlockType from "ShopBlockType" /* 5702 */;
+// Module 8278 (ImmersiveBannerBlockRecord)
+import ShopBlockType from "ShopBlockType" /* 8270 */;
 import size from "module_2" /* 2 */;
 
 const prototype = function ImmersiveBannerBlockRecord(end_time) {

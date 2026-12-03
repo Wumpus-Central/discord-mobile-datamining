@@ -1,6 +1,6 @@
-// === Module 18427: GuildFeedConstants ===
+// === Module 18594: GuildFeedConstants ===
 
-// Module 18427 (GuildFeedConstants)
+// Module 18594 (GuildFeedConstants)
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/guild_home/native/GuildFeedConstants.tsx");

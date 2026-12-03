@@ -1,10 +1,10 @@
-// === Module 13020: AppLauncherOnboardingBanner ===
+// === Module 12767: AppLauncherOnboardingBanner ===
 
-// Module 13020 (AppLauncherOnboardingBanner)
-import dismissible_content from "dismissible_content" /* 4877 */;
-import ActivitiesBannerDefault from "ActivitiesBanner" /* 13021 */;
-import AppsBannerDefault from "AppsBanner" /* 13035 */;
-import BotsBannerDefault from "BotsBanner" /* 13036 */;
+// Module 12767 (AppLauncherOnboardingBanner)
+import dismissible_content from "dismissible_content" /* 4984 */;
+import ActivitiesBannerDefault from "ActivitiesBanner" /* 12768 */;
+import AppsBannerDefault from "AppsBanner" /* 12785 */;
+import BotsBannerDefault from "BotsBanner" /* 12786 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;

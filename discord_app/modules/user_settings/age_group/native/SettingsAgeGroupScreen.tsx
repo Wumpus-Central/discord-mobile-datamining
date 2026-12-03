@@ -1,15 +1,15 @@
-// === Module 16235: SettingsAgeGroupScreen ===
+// === Module 16399: SettingsAgeGroupScreen ===
 
-// Module 16235 (SettingsAgeGroupScreen)
+// Module 16399 (SettingsAgeGroupScreen)
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1112 */;
-import HelpdeskUtilsDefault from "HelpdeskUtils" /* 2189 */;
-import _modDef3500 from "module_3500" /* 3500 */;
-import Text_Text from "Text/Text" /* 5635 */;
-import AgeVerificationActionCreatorsDefault from "AgeVerificationActionCreators" /* 7871 */;
-import SettingBuilders from "SettingBuilders" /* 11972 */;
-import SettingLayoutDefault from "SettingLayout" /* 16198 */;
-import AgeNoticeAgeGroupHeader2 from "AgeNoticeAgeGroupHeader" /* 16236 */;
+import HelpdeskUtilsDefault from "HelpdeskUtils" /* 2190 */;
+import _modDef3577 from "module_3577" /* 3577 */;
+import Text_Text from "Text/Text" /* 5670 */;
+import AgeVerificationActionCreatorsDefault from "AgeVerificationActionCreators" /* 7935 */;
+import SettingBuilders from "SettingBuilders" /* 11617 */;
+import SettingLayoutDefault from "SettingLayout" /* 16362 */;
+import AgeNoticeAgeGroupHeader2 from "AgeNoticeAgeGroupHeader" /* 16400 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
@@ -21,34 +21,34 @@ function SettingsAgeGroupHeader() {
   }, []);
   const obj2 = { variant: "body-sm/semibold", color: "mobile-text-heading-primary", children: null };
   const intl = util.intl;
-  obj2.children = intl.string(_modDef3500.PY4MA0);
+  obj2.children = intl.string(_modDef3577.PY4MA0);
   items = [metroImportDefault(Text_Text.Text, obj2), ];
   const obj3 = { variant: "body-sm/normal", color: "text-default", children: null };
   const intl2 = util.intl;
-  obj3.children = intl2.format(_modDef3500["1DN29p"], { handleOnHelpUrlHook: callback });
+  obj3.children = intl2.format(_modDef3577["1DN29p"], { handleOnHelpUrlHook: callback });
   items[1] = metroImportDefault(Text_Text.Text, obj3);
   obj.children = items;
   return React5(View, obj);
 }
 const View = fn(17).View;
-const MobileUserSettings = fn(9556).MobileUserSettings;
+const MobileUserSettings = fn(8375).MobileUserSettings;
 const HelpdeskArticles = fn(1071).HelpdeskArticles;
 const jsxProd = fn(21);
 ({ jsx: metroImportDefault, jsxs: closure_8 } = jsxProd);
-const createStyles = fn(5044);
+const createStyles = fn(5151);
 let obj2 = { headerContainer: { gap: nativeDefault.space.PX_4, paddingHorizontal: nativeDefault.space.PX_16, paddingTop: nativeDefault.space.PX_16 } };
 let closure_9 = createStyles.createStyles(obj2);
 const size = fn(2);
 const result = size.fileFinishedImporting("modules/user_settings/age_group/native/SettingsAgeGroupScreen.tsx");
 
 export default function SettingsAgeGroupScreen() {
-  isAgeNoticeSettingsEnabled = isAgeNoticeSettingsEnabled(16194).useIsAgeNoticeSettingsEnabled();
+  isAgeNoticeSettingsEnabled = isAgeNoticeSettingsEnabled(16358).useIsAgeNoticeSettingsEnabled();
   items = [isAgeNoticeSettingsEnabled];
   const node = noop.useMemo(() => {
     const obj2 = { sections: null, ListHeaderComponent: null };
     const obj3 = { label: null, settings: null };
     const intl = util.intl;
-    obj3.label = intl.string(_modDef3500["5Mi5TE"]);
+    obj3.label = intl.string(_modDef3577["5Mi5TE"]);
     items = [, , ];
     ({ AGE_GROUP_CONFIRM: arr[0], AGE_GROUP_RESET: arr[1], AGE_GROUP_CONFIRM_ACCOUNT_STATUS: arr[2] } = MobileUserSettings);
     obj3.settings = items;

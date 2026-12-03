@@ -1,25 +1,25 @@
-// === Module 10023: CameraPreview ===
+// === Module 9831: CameraPreview ===
 
-// Module 10023 (CameraPreview)
-import useSafeAreaInsetsDefault from "useSafeAreaInsets" /* 1630 */;
-import _modDef1655 from "module_1655" /* 1655 */;
-import _mod1708 from "module_1708" /* 1708 */;
-import LegacyBaseButton from "LegacyBaseButton" /* 5304 */;
-import NavigatorConstants from "NavigatorConstants" /* 5598 */;
-import usePreviousDefault from "usePrevious" /* 6832 */;
-import useIsActivityFocusedDefault from "useIsActivityFocused" /* 10019 */;
-import usePipPositionDefault from "usePipPosition" /* 10025 */;
-import PictureInPicture from "PictureInPicture" /* 10026 */;
-import useActionBarHeightDefault from "useActionBarHeight" /* 10033 */;
-import PopoutMenuDefault from "PopoutMenu" /* 10130 */;
-import PictureInPictureVideoDefault from "PictureInPictureVideo" /* 10131 */;
+// Module 9831 (CameraPreview)
+import useSafeAreaInsetsDefault from "useSafeAreaInsets" /* 1631 */;
+import _modDef1656 from "module_1656" /* 1656 */;
+import _mod1709 from "module_1709" /* 1709 */;
+import usePreviousDefault from "usePrevious" /* 5810 */;
+import NavigatorConstants from "NavigatorConstants" /* 6842 */;
+import LegacyBaseButton from "LegacyBaseButton" /* 6923 */;
+import useIsActivityFocusedDefault from "useIsActivityFocused" /* 9822 */;
+import usePipPositionDefault from "usePipPosition" /* 9834 */;
+import PictureInPicture from "PictureInPicture" /* 9835 */;
+import useActionBarHeightDefault from "useActionBarHeight" /* 9843 */;
+import PopoutMenuDefault from "PopoutMenu" /* 13950 */;
+import PictureInPictureVideoDefault from "PictureInPictureVideo" /* 13951 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
-import EmbeddedActivitiesStore from "EmbeddedActivitiesStore" /* 4892 */;
-import ChannelRTCStore from "ChannelRTCStore" /* 6934 */;
-import ApplicationStreamingStore from "ApplicationStreamingStore" /* 6814 */;
+import EmbeddedActivitiesStore from "EmbeddedActivitiesStore" /* 4999 */;
+import ChannelRTCStore from "ChannelRTCStore" /* 5345 */;
+import ApplicationStreamingStore from "ApplicationStreamingStore" /* 5730 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
-import ChannelCallLifecycleStore from "ChannelCallLifecycleStore" /* 10024 */;
+import ChannelCallLifecycleStore from "ChannelCallLifecycleStore" /* 9833 */;
 
 const PictureInPictureDefault = PictureInPicture;
 
@@ -127,9 +127,9 @@ function CameraPreview(arg0) {
   CameraPreviewTsx2.__closure = items5;
   CameraPreviewTsx2.__workletHash = 12303259660253;
   CameraPreviewTsx2.__initData = tmp24;
-  const animatedStyle = require("module_1655").useAnimatedStyle(CameraPreviewTsx2);
+  const animatedStyle = require("module_1656").useAnimatedStyle(CameraPreviewTsx2);
   const ref = noop.useRef(null);
-  const tmpResult = require("module_1655");
+  const tmpResult = require("module_1656");
   [tmp32, c13] = noop.useState(null);
   if (constants3.HIDE_PIP === tmp32) {
     const obj7 = { text: null, onClick: null };
@@ -145,7 +145,7 @@ function CameraPreview(arg0) {
     const obj8 = { text: null, onClick: null };
     const intl = tmp(1112).intl;
     obj8.text = intl.string(tmp(1112).t["1fRDnT"]);
-    obj8.onClick = tmp(10046).openIgnoreThermalStateAlert;
+    obj8.onClick = tmp(9856).openIgnoreThermalStateAlert;
     const items7 = [obj8];
     items8 = items7;
   } else {
@@ -158,7 +158,7 @@ function CameraPreview(arg0) {
     const obj9 = { gesture: tmp34, children: null };
     const obj10 = { style: closure_5.absoluteFill };
     obj9.children = closure_21(closure_6, obj10);
-    tmp37 = closure_21(tmp(5304).GestureDetector, obj9);
+    tmp37 = closure_21(tmp(6923).GestureDetector, obj9);
   }
   const items9 = [tmp37, ];
   const obj11 = { style: closure_5.absoluteFill, pointerEvents: "box-none", children: null };
@@ -190,19 +190,19 @@ function CameraPreview(arg0) {
     str = "landscape";
   }
   const obj16 = { children: null };
-  obj11.children = closure_21(_modDef1655.View, obj12, str);
+  obj11.children = closure_21(_modDef1656.View, obj12, str);
   items9[1] = closure_21(tmp42, obj11);
   obj16.children = items9;
   return closure_23(closure_22, obj16);
 }
 get_ActivityIndicator = fn(17);
 ({ StyleSheet: hasOwnProperty, View: closure_6 } = get_ActivityIndicator);
-let closure_9 = fn(9091).useBestActiveChatInputContainerHeight;
-const useChannelCallStore = fn(10010).useChannelCallStore;
-const ChannelCallConstants = fn(10011);
+let closure_9 = fn(9832).useBestActiveChatInputContainerHeight;
+const useChannelCallStore = fn(9813).useChannelCallStore;
+const ChannelCallConstants = fn(9814);
 ({ VoiceChatDrawerState: closure_14, VOICE_CALL_OVERLAY_HORIZONTAL_MARGIN: closure_15, VOICE_CALL_OVERLAY_VERTICAL_MARGIN: closure_16, VoiceCallOverlayType: closure_17 } = ChannelCallConstants);
 const ApplicationStreamStates = fn(1071).ApplicationStreamStates;
-const CallConstants = fn(5694);
+const CallConstants = fn(5359);
 ({ ParticipantTypes: closure_19, isStreamParticipant: closure_20 } = CallConstants);
 const jsxProd = fn(21);
 ({ jsx: closure_21, Fragment: closure_22, jsxs: closure_23 } = jsxProd);
@@ -225,7 +225,7 @@ export default function CameraPreviewContainer(channel) {
   }
   closure_3 = undefined;
   let id;
-  const tmp3 = flag(10013)(channel);
+  const tmp3 = flag(9816)(channel);
   dependencyMap = tmp3;
   items = [ChannelRTCStore, AuthenticationStore, ApplicationStreamingStore];
   const stateFromStores = channel(504).useStateFromStores(items, () => {
@@ -284,11 +284,11 @@ export default function CameraPreviewContainer(channel) {
     tmp12 = stateFromStores1;
   }
   const obj3 = channel(504);
-  const isStreamFocused = channel(10255).useIsStreamFocused(channel.id);
-  const tmp4Result = channel(10255);
-  const isViewingActivity = channel(10031).useIsViewingActivity({ channelId: channel.id });
+  const isStreamFocused = channel(14062).useIsStreamFocused(channel.id);
+  const tmp4Result = channel(14062);
+  const isViewingActivity = channel(9840).useIsViewingActivity({ channelId: channel.id });
   const obj4 = { channelId: channel.id };
-  const tmp4Result7 = channel(10031);
+  const tmp4Result7 = channel(9840);
   const items2 = [ChannelRTCStore, AuthenticationStore];
   const stateFromStores2 = channel(504).useStateFromStores(items2, () => {
     id = AuthenticationStore.getId();
@@ -341,7 +341,7 @@ export default function CameraPreviewContainer(channel) {
   const items3 = [AuthenticationStore, ChannelRTCStore];
   id = channel.id;
   const stateFromStores3 = channel(504).useStateFromStores(items3, () => {
-    const tmp2 = set(user);
+    const tmp2 = dependencyMap(user);
     let type;
     if (user != null) {
       type = user.type;
@@ -400,7 +400,7 @@ export default function CameraPreviewContainer(channel) {
   const tmp4Result10 = channel(504);
   const items5 = [ChannelRTCStore];
   const stateFromStores5 = channel(504).useStateFromStores(items5, () => ChannelRTCStore.getSelectedParticipant(channel.id));
-  const tmp19 = flag(10028)(channel.id);
+  const tmp19 = flag(9837)(channel.id);
   let tmp20 = null;
   if (null != tmp19) {
     tmp20 = null;
@@ -441,7 +441,7 @@ export default function CameraPreviewContainer(channel) {
   if (flag2) {
     flag2 = flag;
   }
-  flag(10256)(channel);
+  flag(14063)(channel);
   if (tmp9) {
     if (!stateFromStores6) {
       let tmp25 = null;

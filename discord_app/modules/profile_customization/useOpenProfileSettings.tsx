@@ -1,14 +1,14 @@
-// === Module 9437: useOpenProfileSettings ===
+// === Module 10215: useOpenProfileSettings ===
 
-// Module 9437 (useOpenProfileSettings)
+// Module 10215 (useOpenProfileSettings)
 import _mod19 from "module_19" /* 19 */;
 import Constants from "Constants" /* 1071 */;
 import UserSettingsConstants from "UserSettingsConstants" /* 1081 */;
-import openUserSettings from "openUserSettings" /* 8110 */;
-import GuildIdentityActionCreators from "GuildIdentityActionCreators" /* 9440 */;
+import openUserSettings from "openUserSettings" /* 8164 */;
+import GuildIdentityActionCreators from "GuildIdentityActionCreators" /* 10218 */;
 import UserStore from "UserStore" /* 1388 */;
-import ProfileCustomizationNavigationStore from "ProfileCustomizationNavigationStore" /* 9438 */;
-import UserProfileSettingsStore from "UserProfileSettingsStore" /* 6377 */;
+import ProfileCustomizationNavigationStore from "ProfileCustomizationNavigationStore" /* 10216 */;
+import UserProfileSettingsStore from "UserProfileSettingsStore" /* 8599 */;
 import size from "module_2" /* 2 */;
 
 _mod19.useCallback;

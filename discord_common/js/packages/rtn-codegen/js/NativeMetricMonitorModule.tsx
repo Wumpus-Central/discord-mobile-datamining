@@ -1,6 +1,6 @@
-// === Module 5815: NativeMetricMonitorModule ===
+// === Module 5907: NativeMetricMonitorModule ===
 
-// Module 5815 (NativeMetricMonitorModule)
+// Module 5907 (NativeMetricMonitorModule)
 import _mod17 from "module_17" /* 17 */;
 import size from "module_2" /* 2 */;
 

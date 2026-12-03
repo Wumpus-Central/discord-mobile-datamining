@@ -1,17 +1,17 @@
-// === Module 13597: useIsOwnedConjureApplication ===
+// === Module 13350: useIsOwnedConjureApplication ===
 
-// Module 13597 (useIsOwnedConjureApplication)
+// Module 13350 (useIsOwnedConjureApplication)
 import BackoffDefault from "Backoff" /* 559 */;
-import ConjureUtils from "ConjureUtils" /* 7603 */;
-import ConjureActionCreators from "ConjureActionCreators" /* 7668 */;
+import ConjureUtils from "ConjureUtils" /* 7635 */;
+import ConjureActionCreators from "ConjureActionCreators" /* 7715 */;
 import noop from "module_19" /* 19 */;
-import GuildStore from "GuildStore" /* 4915 */;
-import ConjureProjectStore from "ConjureProjectStore" /* 6935 */;
+import GuildStore from "GuildStore" /* 5022 */;
+import ConjureProjectStore from "ConjureProjectStore" /* 5335 */;
 
 const require = globalThis.__r;
 
 require = fn;
-const isProjectOwner = fn(6935).isProjectOwner;
+const isProjectOwner = fn(5335).isProjectOwner;
 let closure_6 = new BackoffDefault(30000, 300000);
 const size = fn(2);
 let result = size.fileFinishedImporting("modules/conjure/projects/useIsOwnedConjureApplication.tsx");
@@ -56,10 +56,10 @@ export default function useIsOwnedConjureApplication(arg0, arg1) {
           pending = closure_6.pending;
         }
         if (!pending) {
-          closure_6.fail(() => closure_1_0(closure_1_1[6]).listProjects());
+          closure_6.fail(() => closure_1_0(closure_1_1[6]).listMyProjects());
         }
       } else {
-        ConjureActionCreators.listProjects();
+        ConjureActionCreators.listMyProjects();
       }
     }
   }, items3);

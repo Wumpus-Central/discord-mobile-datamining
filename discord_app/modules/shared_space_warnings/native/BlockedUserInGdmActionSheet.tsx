@@ -1,17 +1,17 @@
-// === Module 19893: BlockedUserInGdmActionSheet ===
+// === Module 20071: BlockedUserInGdmActionSheet ===
 
-// Module 19893 (BlockedUserInGdmActionSheet)
+// Module 20071 (BlockedUserInGdmActionSheet)
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1112 */;
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1257 */;
-import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5258 */;
-import Text_Text from "Text/Text" /* 5635 */;
-import TableRow from "TableRow" /* 6145 */;
-import NicknameUtilsDefault from "NicknameUtils" /* 6808 */;
-import ChannelActionCreatorsDefault from "ChannelActionCreators" /* 7848 */;
-import SharedSpacesWarningActionCreators from "SharedSpacesWarningActionCreators" /* 19894 */;
+import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5579 */;
+import Text_Text from "Text/Text" /* 5670 */;
+import NicknameUtilsDefault from "NicknameUtils" /* 5765 */;
+import TableRow from "TableRow" /* 6756 */;
+import ChannelActionCreatorsDefault from "ChannelActionCreators" /* 7913 */;
+import SharedSpacesWarningActionCreators from "SharedSpacesWarningActionCreators" /* 20072 */;
 import noop from "module_19" /* 19 */;
-import ChannelStore from "ChannelStore" /* 4893 */;
+import ChannelStore from "ChannelStore" /* 5000 */;
 import UserStore from "UserStore" /* 1388 */;
 
 require = fn;
@@ -88,11 +88,11 @@ function UserCalloutAvatars(userIds) {
       obj3.size = REFRESH_MEDIUM_32;
       let tmp6 = closure_10(tmp(1187).Avatar, obj3);
     } else {
-      tmp6 = closure_10(tmp(12418).UserIcon, {});
+      tmp6 = closure_10(tmp(12164).UserIcon, {});
     }
   } else {
     const obj4 = { users: found, size: tmp(1187).AvatarSizes.REFRESH_MEDIUM_32 };
-    return closure_10(tmp(9617).FacepileGroupDMAvatar, obj4);
+    return closure_10(tmp(9913).FacepileGroupDMAvatar, obj4);
   }
   const obj = userIds(504);
 }
@@ -134,12 +134,12 @@ function BlockedUserInGDMDescription(arg0) {
   }
 }
 const View = fn(17).View;
-const SharedSpaceWarningConstants = fn(15234);
+const SharedSpaceWarningConstants = fn(15347);
 ({ BlockWarningEngagements: metroImportDefault, GdmWarningMedium: closure_8 } = SharedSpaceWarningConstants);
 const AnalyticEvents = fn(1071).AnalyticEvents;
 const jsxProd = fn(21);
 ({ jsx: closure_10, Fragment: closure_11, jsxs: closure_12 } = jsxProd);
-const createStyles = fn(5044);
+const createStyles = fn(5151);
 let obj2 = { container: { paddingTop: nativeDefault.space.PX_12, gap: nativeDefault.space.PX_8, textAlign: "center" }, headerImage: { alignSelf: "center", width: 73, height: 86 }, title: { textAlign: "center", alignSelf: "center" }, description: { textAlign: "center", alignSelf: "center" }, tableGroup: null, buttons: null, icon: null };
 let obj3 = { paddingTop: nativeDefault.space.PX_12, gap: nativeDefault.space.PX_8, textAlign: "center" };
 obj2.tableGroup = { paddingVertical: nativeDefault.space.PX_24 };

@@ -1,6 +1,6 @@
-// === Module 13108: AppLauncherConstants ===
+// === Module 12860: AppLauncherConstants ===
 
-// Module 13108 (AppLauncherConstants)
+// Module 12860 (AppLauncherConstants)
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/app_launcher/AppLauncherConstants.tsx");

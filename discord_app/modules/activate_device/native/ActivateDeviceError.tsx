@@ -1,19 +1,19 @@
-// === Module 15302: ActivateDeviceError ===
+// === Module 15004: ActivateDeviceError ===
 
-// Module 15302 (ActivateDeviceError)
+// Module 15004 (ActivateDeviceError)
 import util from "util" /* 1112 */;
-import Text_Text from "Text/Text" /* 5635 */;
-import components_Button_Button from "components/Button/Button" /* 5642 */;
-import FastImageDefault from "FastImage" /* 5731 */;
-import _modDef7782 from "module_7782" /* 7782 */;
-import ActivateDeviceSharedStylesDefault from "ActivateDeviceSharedStyles" /* 15300 */;
+import Text_Text from "Text/Text" /* 5670 */;
+import components_Button_Button from "components/Button/Button" /* 5684 */;
+import FastImageDefault from "FastImage" /* 5864 */;
+import _modDef7845 from "module_7845" /* 7845 */;
+import ActivateDeviceSharedStylesDefault from "ActivateDeviceSharedStyles" /* 15002 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
 const View = fn(17).View;
 const jsxProd = fn(21);
 ({ jsx: closure_4, jsxs: hasOwnProperty, Fragment: closure_6 } = jsxProd);
-const createStyles = fn(5044);
+const createStyles = fn(5151);
 let closure_7 = createStyles.createStyles({ image: { width: 254, height: 127, alignSelf: "center" } });
 const size = fn(2);
 const result = size.fileFinishedImporting("modules/activate_device/native/ActivateDeviceError.tsx");
@@ -22,7 +22,7 @@ export function ActivateDeviceError(onRetry) {
   const obj = { children: null };
   const obj2 = { source: null, style: null };
   const tmp = closure_7();
-  obj2.source = _modDef7782;
+  obj2.source = _modDef7845;
   obj2.style = tmp.image;
   items = [React4(FastImageDefault, obj2), , ];
   const obj3 = { style: ActivateDeviceSharedStylesDefault.innerContent, children: null };

@@ -1,10 +1,10 @@
-// === Module 14059: GiftPurchaseButton ===
+// === Module 13939: GiftPurchaseButton ===
 
-// Module 14059 (GiftPurchaseButton)
+// Module 13939 (GiftPurchaseButton)
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import noop from "module_19" /* 19 */;
-import SubscriptionStore from "SubscriptionStore" /* 2180 */;
-import IAPStore from "IAPStore" /* 9105 */;
+import SubscriptionStore from "SubscriptionStore" /* 2181 */;
+import IAPStore from "IAPStore" /* 5946 */;
 
 const require = fn;
 const View = fn(17).View;
@@ -51,17 +51,17 @@ export default function GiftPurchaseButton(style) {
   const callback = analyticsLocations.useCallback(productIdForGift(function*() {
     yield createOrReuseGiftOrder({ planId, recipientUserId, productId: productIdForGift });
     closure_128_0 = value;
-    const premiumTypeFromPlanId = planId(2175).getPremiumTypeFromPlanId(closure_129_0);
+    const premiumTypeFromPlanId = planId(2176).getPremiumTypeFromPlanId(closure_129_0);
     const premiumType = premiumTypeFromPlanId.premiumType;
     const planInterval = premiumTypeFromPlanId.planInterval;
-    planId(11115).openGiftModal({ recipientUserId: closure_129_2, premiumType, planInterval, analyticsLocation: closure_129_1, analyticsLocations: closure_129_4, order: closure_128_0 });
+    planId(10248).openGiftModal({ recipientUserId: closure_129_2, premiumType, planInterval, analyticsLocation: closure_129_1, analyticsLocations: closure_129_4, order: closure_128_0 });
     yield "JSON";
     const obj7 = { title: null, body: null };
     const intl = planId(1112).intl;
     obj7.title = intl.string(planId(1112).t.R0RpRX);
     const intl2 = planId(1112).intl;
     obj7.body = intl2.string(planId(1112).t.CKsXk3);
-    tmp3(6048).show(obj7);
+    tmp3(5578).show(obj7);
   }), items3);
   const obj9 = { style: obj, basePlanId: planId, isCurrentPlan: tmp13, isGift: true, product: stateFromStores2, priceString: null };
   let priceString;

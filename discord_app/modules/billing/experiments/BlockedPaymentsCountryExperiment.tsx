@@ -1,6 +1,6 @@
-// === Module 9110: BlockedPaymentsCountryExperiment ===
+// === Module 10036: BlockedPaymentsCountryExperiment ===
 
-// Module 9110 (BlockedPaymentsCountryExperiment)
+// Module 10036 (BlockedPaymentsCountryExperiment)
 import ApexExperiment from "ApexExperiment" /* 1452 */;
 import size from "module_2" /* 2 */;
 

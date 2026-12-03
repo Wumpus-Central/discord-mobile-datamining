@@ -1,7 +1,7 @@
-// === Module 7691: frameRunsInBackground ===
+// === Module 7744: frameRunsInBackground ===
 
-// Module 7691 (frameRunsInBackground)
-import FramesConstants from "FramesConstants" /* 6938 */;
+// Module 7744 (frameRunsInBackground)
+import FramesConstants from "FramesConstants" /* 5347 */;
 import size from "module_2" /* 2 */;
 
 const isLaunched = FramesConstants.isLaunched;

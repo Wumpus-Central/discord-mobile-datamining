@@ -1,13 +1,13 @@
-// === Module 11558: useAppChannelRunningApp ===
+// === Module 13622: useAppChannelRunningApp ===
 
-// Module 11558 (useAppChannelRunningApp)
-import FramesStore from "FramesStore" /* 6937 */;
+// Module 13622 (useAppChannelRunningApp)
+import FramesStore from "FramesStore" /* 5346 */;
 
 const require = globalThis.__r;
 
 const require = fn;
 const ChannelTypes = fn(1071).ChannelTypes;
-const FramesConstants = fn(6938);
+const FramesConstants = fn(5347);
 ({ asLaunched: hasOwnProperty, getFrameSurfaceForChannel: closure_6 } = FramesConstants);
 const size = fn(2);
 const result = size.fileFinishedImporting("modules/app_channels/useAppChannelRunningApp.tsx");
@@ -36,7 +36,7 @@ export default function useAppChannelRunningApp(arg0) {
     return tmp4;
   }, items1);
   let obj = require("initialize");
-  let tmp4 = stateFromStores(11559)(stateFromStores);
+  let tmp4 = stateFromStores(13623)(stateFromStores);
   const items2 = [FramesStore];
   const items3 = [stateFromStores];
   const stateFromStoresObject = require("initialize").useStateFromStoresObject(items2, () => {

@@ -1,6 +1,6 @@
-// === Module 1627: MetaQuestUtils ===
+// === Module 1628: MetaQuestUtils ===
 
-// Module 1627 (MetaQuestUtils)
+// Module 1628 (MetaQuestUtils)
 import ClientInfoUtilsAll from "ClientInfoUtils" /* 1379 */;
 import NativeMetaQuestModule_mod from "NativeMetaQuestModule" /* 1357 */;
 

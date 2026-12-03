@@ -1,11 +1,11 @@
-// === Module 17204: ShareLogsButton ===
+// === Module 17372: ShareLogsButton ===
 
-// Module 17204 (ShareLogsButton)
+// Module 17372 (ShareLogsButton)
 import LogAggregator from "LogAggregator" /* 7 */;
 import util from "util" /* 1112 */;
-import Pressables from "Pressables" /* 6153 */;
-import showShareActionSheet from "showShareActionSheet" /* 8692 */;
-import ShareIcon from "ShareIcon" /* 12880 */;
+import Pressables from "Pressables" /* 6765 */;
+import showShareActionSheet from "showShareActionSheet" /* 8898 */;
+import ShareIcon from "ShareIcon" /* 12623 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;

@@ -1,26 +1,26 @@
-// === Module 19386: LaunchPadSearchResultUser ===
+// === Module 19567: LaunchPadSearchResultUser ===
 
-// Module 19386 (LaunchPadSearchResultUser)
+// Module 19567 (LaunchPadSearchResultUser)
 import SnowflakeUtilsDefault from "SnowflakeUtils" /* 11 */;
 import initialize from "initialize" /* 504 */;
 import nativeDefault from "native" /* 575 */;
-import UserUtilsDefault from "UserUtils" /* 5100 */;
-import ChannelActionCreatorsDefault from "ChannelActionCreators" /* 7848 */;
-import isStreamingDefault from "isStreaming" /* 9524 */;
-import useChannelUnreadBadgeState from "useChannelUnreadBadgeState" /* 18143 */;
-import getLayoutStylesDefault from "getLayoutStyles" /* 19000 */;
-import renderChannelWrapperDefault from "renderChannelWrapper" /* 19001 */;
-import renderChannelContentDefault from "renderChannelContent" /* 19003 */;
-import renderChannelPressableWrapperDefault from "renderChannelPressableWrapper" /* 19375 */;
-import UnreadBadgeDefault from "UnreadBadge" /* 19376 */;
-import shared_renderChannelBadgeDefault from "shared/renderChannelBadge" /* 19377 */;
+import UserUtilsDefault from "UserUtils" /* 5207 */;
+import ChannelActionCreatorsDefault from "ChannelActionCreators" /* 7913 */;
+import isStreamingDefault from "isStreaming" /* 8788 */;
+import useChannelUnreadBadgeState from "useChannelUnreadBadgeState" /* 18310 */;
+import getLayoutStylesDefault from "getLayoutStyles" /* 19171 */;
+import renderChannelWrapperDefault from "renderChannelWrapper" /* 19172 */;
+import renderChannelContentDefault from "renderChannelContent" /* 19174 */;
+import renderChannelPressableWrapperDefault from "renderChannelPressableWrapper" /* 19556 */;
+import UnreadBadgeDefault from "UnreadBadge" /* 19557 */;
+import shared_renderChannelBadgeDefault from "shared/renderChannelBadge" /* 19558 */;
 import noop from "module_19" /* 19 */;
-import AccessibilityStore from "AccessibilityStore" /* 5045 */;
-import LocaleStore from "LocaleStore" /* 2190 */;
-import ChannelStore from "ChannelStore" /* 4893 */;
-import PresenceStore from "PresenceStore" /* 6015 */;
-import TypingStore from "TypingStore" /* 11541 */;
-import UserGuildSettingsStore from "UserGuildSettingsStore" /* 6168 */;
+import AccessibilityStore from "AccessibilityStore" /* 5152 */;
+import LocaleStore from "LocaleStore" /* 2191 */;
+import ChannelStore from "ChannelStore" /* 5000 */;
+import PresenceStore from "PresenceStore" /* 5535 */;
+import TypingStore from "TypingStore" /* 12212 */;
+import UserGuildSettingsStore from "UserGuildSettingsStore" /* 6006 */;
 
 require = fn;
 function UserResult(user) {
@@ -50,8 +50,8 @@ function UserResult(user) {
     obj2.recipientIds = items;
     ChannelActionCreatorsDefault.openPrivateChannel(obj2);
   }, items);
-  const fontScale = user(5650).useFontScale();
-  const obj = user(5650);
+  const fontScale = user(5691).useFontScale();
+  const obj = user(5691);
   const items1 = [LocaleStore];
   const stateFromStores = user(504).useStateFromStores(items1, () => locale.locale);
   let obj2 = user(504);
@@ -69,8 +69,8 @@ function UserResult(user) {
   }
   let relativeTimestamp = null;
   if (null != extractTimestampResult) {
-    relativeTimestamp = tmp6(6951).getRelativeTimestamp(extractTimestampResult);
-    const tmp6Result = tmp6(6951);
+    relativeTimestamp = tmp6(8981).getRelativeTimestamp(extractTimestampResult);
+    const tmp6Result = tmp6(8981);
   }
   let str = "text-muted";
   if (unread) {
@@ -85,7 +85,7 @@ function UserResult(user) {
   obj5.style = items4;
   const tmp2Result5 = renderChannelPressableWrapperDefault;
   const items5 = [closure_12(UnreadBadgeDefault, { unread, resolvedUnreadSetting: UnreadSetting.ALL_MESSAGES }), , ];
-  const obj7 = { user, guildId: "Date", isMobileOnline, isVROnline, status: null, streaming: "5a7a021b299fad5d75a7834ce0aeabe6", style: "no.messages.5a7a021b299fad5d75a7834ce0aeabe6.compiled.messages", size: "jsona", animate: "ConjureAppPictureInPicture", typing: null, autoStatusCutout: null };
+  const obj7 = { user, guildId: "Date", isMobileOnline, isVROnline, status: null, streaming: "1b501466d24d6feef7eb7974579d0f94", style: "bg.messages.1b501466d24d6feef7eb7974579d0f94.compiled.messages", size: "jsona", animate: "ConjureAppPictureInPicture", typing: null, autoStatusCutout: null };
   let tmp19 = null;
   if (!user.isSystemUser()) {
     tmp19 = null;
@@ -118,8 +118,8 @@ function UserResult(user) {
   let tmp14Result;
   if (null != lastMessage) {
     if (null != channel) {
-      const obj9 = { channel, message: lastMessage, color: str, muted: flag, layout: tmp6(5705).ChannelListLayoutTypes.COMPACT };
-      tmp14Result = closure_12(tmp6(10640).ChannelRowPreview, obj9);
+      const obj9 = { channel, message: lastMessage, color: str, muted: flag, layout: tmp6(8996).ChannelListLayoutTypes.COMPACT };
+      tmp14Result = closure_12(tmp6(10708).ChannelRowPreview, obj9);
     }
   }
   const obj10 = { children: null };
@@ -133,7 +133,7 @@ function UserResult(user) {
   items5[2] = renderChannelContentDefault(obj8);
   obj10.children = items5;
   obj5.children = tmp2Result6(closure_14(closure_13, obj10), { fontScale });
-  return tmp2Result5(closure_12(user(6153).PressableHighlight, obj5));
+  return tmp2Result5(closure_12(user(6765).PressableHighlight, obj5));
 }
 function UserResultWithChannel(arg0) {
   ({ user: require, channel } = arg0);
@@ -146,7 +146,7 @@ function UserResultWithChannel(arg0) {
   const obj4 = {};
   const merged = Object.assign(arg0);
   obj4.channel = channel;
-  obj4.lastMessage = channel(16944)(channel, { unread });
+  obj4.lastMessage = channel(17112)(channel, { unread });
   obj4.unread = unread;
   obj4.mentionCount = mentionCount;
   obj4.muted = stateFromStores;
@@ -154,10 +154,10 @@ function UserResultWithChannel(arg0) {
   return closure_12(UserResult, obj4);
 }
 const StatusTypes = fn(1071).StatusTypes;
-const UnreadSetting = fn(6169).UnreadSetting;
+const UnreadSetting = fn(6007).UnreadSetting;
 const jsxProd = fn(21);
 ({ jsx: closure_12, Fragment: map1, jsxs: closure_14 } = jsxProd);
-const createStyles = fn(5044);
+const createStyles = fn(5151);
 let obj = { pressable: { flex: 1 }, pressableUnderlayColor: { backgroundColor: nativeDefault.colors.INTERACTIVE_BACKGROUND_ACTIVE } };
 let closure_15 = createStyles.createStyles(obj);
 let obj3 = { backgroundColor: nativeDefault.colors.INTERACTIVE_BACKGROUND_ACTIVE };

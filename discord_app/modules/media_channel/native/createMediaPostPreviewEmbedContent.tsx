@@ -1,23 +1,23 @@
-// === Module 14554: createMediaPostPreviewEmbedContent ===
+// === Module 14645: createMediaPostPreviewEmbedContent ===
 
-// Module 14554 (createMediaPostPreviewEmbedContent)
+// Module 14645 (createMediaPostPreviewEmbedContent)
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1112 */;
-import LinkUtils from "LinkUtils" /* 5667 */;
-import MediaFormatTesters from "MediaFormatTesters" /* 6404 */;
-import MediaPostEmbedUtils from "MediaPostEmbedUtils" /* 6805 */;
-import MediaPostThumbnailUtils from "MediaPostThumbnailUtils" /* 6806 */;
-import MediaFormatParamUtils from "MediaFormatParamUtils" /* 6807 */;
-import AgeVerificationUtils from "AgeVerificationUtils" /* 6826 */;
-import ExplicitMediaRedactionUtils from "ExplicitMediaRedactionUtils" /* 8938 */;
-import MediaPostEmbedStore2 from "MediaPostEmbedStore" /* 11931 */;
-import useAuthorWithProcessedColor from "useAuthorWithProcessedColor" /* 12010 */;
-import formatUsernameOnClickDefault from "formatUsernameOnClick" /* 14380 */;
+import LinkUtils from "LinkUtils" /* 5714 */;
+import MediaPostEmbedUtils from "MediaPostEmbedUtils" /* 5760 */;
+import MediaPostThumbnailUtils from "MediaPostThumbnailUtils" /* 5761 */;
+import MediaFormatTesters from "MediaFormatTesters" /* 5762 */;
+import MediaFormatParamUtils from "MediaFormatParamUtils" /* 5764 */;
+import AgeVerificationUtils from "AgeVerificationUtils" /* 5796 */;
+import useAuthorWithProcessedColor from "useAuthorWithProcessedColor" /* 8361 */;
+import formatUsernameOnClickDefault from "formatUsernameOnClick" /* 8363 */;
+import ExplicitMediaRedactionUtils from "ExplicitMediaRedactionUtils" /* 8556 */;
+import MediaPostEmbedStore2 from "MediaPostEmbedStore" /* 11577 */;
 import get_ActivityIndicator from "module_17" /* 17 */;
-import DevSettingsStore from "DevSettingsStore" /* 5638 */;
-import ChannelStore from "ChannelStore" /* 4893 */;
-import GuildStore from "GuildStore" /* 4915 */;
-import SelectedGuildStore from "SelectedGuildStore" /* 5077 */;
+import DevSettingsStore from "DevSettingsStore" /* 5673 */;
+import ChannelStore from "ChannelStore" /* 5000 */;
+import GuildStore from "GuildStore" /* 5022 */;
+import SelectedGuildStore from "SelectedGuildStore" /* 5184 */;
 import UserStore from "UserStore" /* 1388 */;
 import size from "module_2" /* 2 */;
 
@@ -92,7 +92,7 @@ export default function createMediaPostPreviewEmbedContent(message, roleStyle, u
             if (mediaPostEmbedCommonData.shouldShowBlurredThumbnailImage) {
               const obj5 = {};
               const merged = Object.assign(mediaPostEmbedCommonData);
-              obj5.blurredCoverImage = React3.resolveAssetSource(tmp10(14555)).uri;
+              obj5.blurredCoverImage = React3.resolveAssetSource(tmp10(14646)).uri;
               obj5.footer = formatToPartsResult;
               obj5.ctaButtonColor = tmp11;
               return obj5;
@@ -104,7 +104,11 @@ export default function createMediaPostPreviewEmbedContent(message, roleStyle, u
               if (!value) {
                 value = DevSettingsStore.get("obscure_blur_effect_self_harm_content_enabled");
               }
-              const isPendingScanVersionResult = ExplicitMediaRedactionUtils.isPendingScanVersion(mediaPostEmbedCommonData.contentScanVersion);
+              let isPendingScanVersionResult = value;
+              if (value) {
+                isPendingScanVersionResult = ExplicitMediaRedactionUtils.isPendingScanVersion(mediaPostEmbedCommonData.contentScanVersion);
+                const tmpResult13 = ExplicitMediaRedactionUtils;
+              }
               let result = value;
               if (value) {
                 result = ExplicitMediaRedactionUtils.shouldAgeVerifyForExplicitMedia();
@@ -165,7 +169,6 @@ export default function createMediaPostPreviewEmbedContent(message, roleStyle, u
               obj7.obscureHideControls = isVerifiedTeenResult;
               obj7.obscureIsOpaque = value;
               obj7.ctaButtonColor = tmp11;
-              const tmpResult13 = ExplicitMediaRedactionUtils;
             }
             tmp15 = null != mediaPostEmbedCommonData.coverImage && !mediaPostEmbedCommonData.shouldShowBlurredThumbnailImage && isAnimatedImageUrlResult && flag;
           }

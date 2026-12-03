@@ -1,6 +1,6 @@
-// === Module 8410: combineFragmentVideoStats ===
+// === Module 5845: combineFragmentVideoStats ===
 
-// Module 8410 (combineFragmentVideoStats)
+// Module 5845 (combineFragmentVideoStats)
 import _slicedToArray from "module_32" /* 32 */;
 
 const size = fn(2);

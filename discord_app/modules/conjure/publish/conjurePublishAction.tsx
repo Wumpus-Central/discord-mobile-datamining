@@ -1,10 +1,10 @@
-// === Module 11494: conjurePublishAction ===
+// === Module 10638: conjurePublishAction ===
 
-// Module 11494 (conjurePublishAction)
+// Module 10638 (conjurePublishAction)
 import util from "util" /* 1112 */;
-import _modDef4246 from "module_4246" /* 4246 */;
-import conjurePreviewModes from "conjurePreviewModes" /* 11469 */;
-import ConjurePublishTypes from "ConjurePublishTypes" /* 11487 */;
+import _modDef4353 from "module_4353" /* 4353 */;
+import conjurePreviewModes from "conjurePreviewModes" /* 10611 */;
+import ConjurePublishTypes from "ConjurePublishTypes" /* 10629 */;
 import size from "module_2" /* 2 */;
 
 function resolveConjurePublishAction(input) {
@@ -57,7 +57,7 @@ function resolveConjurePublishAction(input) {
         str3 = "";
       }
       const obj5 = { server: str3 };
-      formatResult = intl.format(_modDef4246.N4NkyR, obj5);
+      formatResult = intl.format(_modDef4353.N4NkyR, obj5);
     }
   }
   const obj7 = { installScope: input.installScope, previewReady: null, integrationInstalled: null, botPermissionsChanged: null };
@@ -82,7 +82,7 @@ function resolveConjurePublishAction(input) {
   let result = conjurePreviewModes.requiresPermissionReview(obj7);
   const obj8 = { label: null, intent: null, permissionsChanged: null, isUpdate: null, upToDate: null, disabledReason: null, confirmReason: null, missingSurface: null };
   const intl2 = util.intl;
-  obj8.label = intl2.string(_modDef4246["120EFN"]);
+  obj8.label = intl2.string(_modDef4353["120EFN"]);
   let str4 = "publish";
   if (result) {
     str4 = "consent_then_publish";
@@ -120,7 +120,7 @@ function resolveConjurePublishAction(input) {
             str6 = "";
           }
           const obj9 = { server: str6 };
-          formatResult1 = intl3.format(_modDef4246.eHYXFg, obj9);
+          formatResult1 = intl3.format(_modDef4353.eHYXFg, obj9);
         }
       }
     }

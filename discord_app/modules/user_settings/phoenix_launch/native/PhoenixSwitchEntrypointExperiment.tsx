@@ -1,6 +1,6 @@
-// === Module 17393: PhoenixSwitchEntrypointExperiment ===
+// === Module 17561: PhoenixSwitchEntrypointExperiment ===
 
-// Module 17393 (PhoenixSwitchEntrypointExperiment)
+// Module 17561 (PhoenixSwitchEntrypointExperiment)
 import ApexExperiment from "ApexExperiment" /* 1452 */;
 import size from "module_2" /* 2 */;
 

@@ -1,23 +1,24 @@
-// === Module 8363: QuestDataUtils ===
+// === Module 9633: QuestDataUtils ===
 
-// Module 8363 (QuestDataUtils)
+// Module 9633 (QuestDataUtils)
 import SentryUtilsDefault from "SentryUtils" /* 1243 */;
 import FlagUtils from "FlagUtils" /* 1406 */;
-import QuestTypes from "QuestTypes" /* 6875 */;
-import AdDecisionUtils from "AdDecisionUtils" /* 8365 */;
-import QuestExpirationUtils from "QuestExpirationUtils" /* 8382 */;
-import AdDeliveryStore from "AdDeliveryStore" /* 8364 */;
-import LocaleStore from "LocaleStore" /* 2190 */;
-import BountyStore from "BountyStore" /* 8375 */;
-import QuestStore from "QuestStore" /* 8376 */;
+import QuestTypes from "QuestTypes" /* 6015 */;
+import AdCreativeType from "AdCreativeType" /* 6019 */;
+import QuestExpirationUtils from "QuestExpirationUtils" /* 9595 */;
+import AdDecisionUtils from "AdDecisionUtils" /* 9605 */;
+import AdDeliveryStore from "AdDeliveryStore" /* 9622 */;
+import LocaleStore from "LocaleStore" /* 2191 */;
+import BountyStore from "BountyStore" /* 9623 */;
+import QuestStore from "QuestStore" /* 9588 */;
 
 require = fn;
-function getQuestDeliveryDataForPlacement(questPlacementFromQuestContent, item) {
+function getQuestDeliveryDataForPlacement(QUEST_HOME_BANNER_DESKTOP, item) {
   let tmp = null;
-  if (set.has(questPlacementFromQuestContent)) {
+  if (set1.has(QUEST_HOME_BANNER_DESKTOP)) {
     tmp = null;
     if (null != item) {
-      const adDecisionByPlacementAndAdCreativeId = BountyStore.getAdDecisionByPlacementAndAdCreativeId(questPlacementFromQuestContent, item);
+      const adDecisionByPlacementAndAdCreativeId = BountyStore.getAdDecisionByPlacementAndAdCreativeId(QUEST_HOME_BANNER_DESKTOP, item);
       let tmp5 = null;
       if (null != adDecisionByPlacementAndAdCreativeId) {
         obj = { questId: AdDecisionUtils.getDeliveredQuestId(adDecisionByPlacementAndAdCreativeId.creative), adCreativeId: null, adDecisionData: null, adContext: null, metadataSealed: null, trafficMetadataSealed: null, provenanceMetadataSealed: null };
@@ -31,7 +32,7 @@ function getQuestDeliveryDataForPlacement(questPlacementFromQuestContent, item) 
   if (null != tmp) {
     return tmp;
   } else {
-    let first = AdDeliveryStore.getAdDecisionsForPlacement(questPlacementFromQuestContent)[0];
+    let first = AdDeliveryStore.getAdDecisionsForPlacement(QUEST_HOME_BANNER_DESKTOP)[0];
     if (first == null) {
       first = null;
     }
@@ -45,19 +46,21 @@ function getQuestDeliveryDataForPlacement(questPlacementFromQuestContent, item) 
     return tmp9;
   }
 }
-const QuestConstants = fn(6872);
+const QuestConstants = fn(6012);
 ({ DismissibleQuestContentFlags: metroImportDefault, BILLABLE_PLACEMENTS: closure_8, NON_BILLABLE_CREATIVE_TYPES: closure_9, EMPTY_AD_DECISION_DATA: closure_10 } = QuestConstants);
 let c11 = 2592000000;
 let obj = {};
-obj[fn(6875).QuestContent.QUEST_BAR] = fn(6875).AdPlacement.DESKTOP_ACCOUNT_PANEL_AREA;
-obj[fn(6875).QuestContent.QUEST_BAR_V2] = fn(6875).AdPlacement.DESKTOP_ACCOUNT_PANEL_AREA;
-obj[fn(6875).QuestContent.QUEST_BAR_MOBILE] = fn(6875).AdPlacement.MOBILE_HOME_DOCK_AREA;
-obj[fn(6875).QuestContent.QUEST_HOME_HERO] = fn(6875).AdPlacement.QUEST_HOME_BANNER_DESKTOP;
-obj[fn(6875).QuestContent.QUEST_HOME_HERO_SHELF] = fn(6875).AdPlacement.QUEST_HOME_BANNER_DESKTOP;
-obj[fn(6875).QuestContent.QUEST_HOME_HERO_BANNER] = fn(6875).AdPlacement.QUEST_HOME_BANNER_DESKTOP;
-obj[fn(6875).QuestContent.VIDEO_MODAL_MOBILE] = fn(6875).AdPlacement.VIDEO_MODAL_MOBILE;
-let items = [fn(6875).AdPlacement.VIDEO_MODAL_MOBILE];
+obj[fn(6015).QuestContent.QUEST_BAR] = fn(6015).AdPlacement.DESKTOP_ACCOUNT_PANEL_AREA;
+obj[fn(6015).QuestContent.QUEST_BAR_V2] = fn(6015).AdPlacement.DESKTOP_ACCOUNT_PANEL_AREA;
+obj[fn(6015).QuestContent.QUEST_BAR_MOBILE] = fn(6015).AdPlacement.MOBILE_HOME_DOCK_AREA;
+obj[fn(6015).QuestContent.QUEST_HOME_HERO] = fn(6015).AdPlacement.QUEST_HOME_BANNER_DESKTOP;
+obj[fn(6015).QuestContent.QUEST_HOME_HERO_SHELF] = fn(6015).AdPlacement.QUEST_HOME_BANNER_DESKTOP;
+obj[fn(6015).QuestContent.QUEST_HOME_HERO_BANNER] = fn(6015).AdPlacement.QUEST_HOME_BANNER_DESKTOP;
+obj[fn(6015).QuestContent.VIDEO_MODAL_MOBILE] = fn(6015).AdPlacement.VIDEO_MODAL_MOBILE;
+let items = [fn(6015).QuestContent.QUEST_HOME_HERO_SHELF];
 const set = new Set(items);
+const items1 = [fn(6015).AdPlacement.VIDEO_MODAL_MOBILE];
+const set1 = new Set(items1);
 const size = fn(2);
 const result = size.fileFinishedImporting("modules/quests/utils/QuestDataUtils.tsx");
 
@@ -153,17 +156,22 @@ export function isBillableQuestContent(questContent, adCreativeType) {
       return false;
     }
   }
-  let hasItem = null != tmp2;
+  if (adCreativeType === AdCreativeType.AdCreativeType.QUEST) {
+    if (set.has(questContent)) {
+      return false;
+    }
+  }
+  let hasItem = null != tmp3;
   if (hasItem) {
-    hasItem = set.has(tmp2);
+    hasItem = set.has(tmp3);
   }
   return hasItem;
 }
 export function isBountyQuestHomePlacement(arg0) {
-  return set.has(arg0);
+  return set1.has(arg0);
 }
 export function getBountyByPlacementAndId(questPlacementFromQuestContent, bountyId) {
-  if (set.has(questPlacementFromQuestContent)) {
+  if (set1.has(questPlacementFromQuestContent)) {
     const adDecisionByPlacementAndAdCreativeId = BountyStore.getAdDecisionByPlacementAndAdCreativeId(questPlacementFromQuestContent, bountyId);
     let creative;
     if (adDecisionByPlacementAndAdCreativeId != null) {
@@ -195,11 +203,11 @@ export function getBountyByPlacementAndId(questPlacementFromQuestContent, bounty
   }
   return tmp11;
 }
-export function getAdDecisionData(adContentId, questContent) {
+export function getAdDecisionData(adCreativeId, questContent) {
   if (null == obj[questContent]) {
     return refs;
   } else {
-    obj = getQuestDeliveryDataForPlacement(tmp, adContentId);
+    obj = getQuestDeliveryDataForPlacement(tmp, adCreativeId);
     if (obj == null) {
       obj = {};
     }
@@ -208,9 +216,9 @@ export function getAdDecisionData(adContentId, questContent) {
       let tmp6 = refs;
     } else {
       tmp6 = adDecisionData;
-      if (tmp4 !== adContentId) {
+      if (tmp4 !== adCreativeId) {
         tmp6 = adDecisionData;
-        if (tmp5 !== adContentId) {
+        if (tmp5 !== adCreativeId) {
           tmp6 = adDecisionData;
         }
       }

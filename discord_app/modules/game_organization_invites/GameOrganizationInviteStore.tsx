@@ -1,11 +1,11 @@
-// === Module 11926: GameOrganizationInviteStore ===
+// === Module 11328: GameOrganizationInviteStore ===
 
-// Module 11926 (GameOrganizationInviteStore)
+// Module 11328 (GameOrganizationInviteStore)
 import initializeDefault from "initialize" /* 504 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
-import GameOrganizationModels from "GameOrganizationModels" /* 11928 */;
-import fromServerGameOrganization from "fromServerGameOrganization" /* 11929 */;
-import GameOrganizationInviteConstants from "GameOrganizationInviteConstants" /* 11927 */;
+import GameOrganizationModels from "GameOrganizationModels" /* 11330 */;
+import fromServerGameOrganization from "fromServerGameOrganization" /* 11331 */;
+import GameOrganizationInviteConstants from "GameOrganizationInviteConstants" /* 11329 */;
 import size from "module_2" /* 2 */;
 
 ({ GameOrganizationCharacterMode: c2, GameOrganizationInviteStates: c3 } = GameOrganizationInviteConstants);

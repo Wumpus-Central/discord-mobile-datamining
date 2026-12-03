@@ -1,6 +1,6 @@
-// === Module 4980: MemberSafetyConstants ===
+// === Module 5087: MemberSafetyConstants ===
 
-// Module 4980 (MemberSafetyConstants)
+// Module 5087 (MemberSafetyConstants)
 import Constants from "Constants" /* 1071 */;
 import BigFlagUtils from "BigFlagUtils" /* 1083 */;
 import size from "module_2" /* 2 */;

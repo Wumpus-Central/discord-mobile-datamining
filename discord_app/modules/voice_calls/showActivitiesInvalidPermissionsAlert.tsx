@@ -1,8 +1,8 @@
-// === Module 10128: showActivitiesInvalidPermissionsAlert ===
+// === Module 13949: showActivitiesInvalidPermissionsAlert ===
 
-// Module 10128 (showActivitiesInvalidPermissionsAlert)
+// Module 13949 (showActivitiesInvalidPermissionsAlert)
 import util from "util" /* 1112 */;
-import AlertActionCreatorsDefault from "AlertActionCreators" /* 6047 */;
+import AlertActionCreatorsDefault from "AlertActionCreators" /* 5577 */;
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/voice_calls/showActivitiesInvalidPermissionsAlert.tsx");

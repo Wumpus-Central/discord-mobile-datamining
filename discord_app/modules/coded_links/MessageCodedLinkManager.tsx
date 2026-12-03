@@ -1,14 +1,14 @@
-// === Module 19795: MessageCodedLinkManager ===
+// === Module 19972: MessageCodedLinkManager ===
 
-// Module 19795 (MessageCodedLinkManager)
-import findCodedLinksDefault from "findCodedLinks" /* 5762 */;
-import resolveUserProfileCodedLinkDefault from "resolveUserProfileCodedLink" /* 19803 */;
-import resolveStorefrontCodedLinkDefault from "resolveStorefrontCodedLink" /* 19806 */;
-import setupLoadFromMessageManagerHandlersDefault from "setupLoadFromMessageManagerHandlers" /* 19807 */;
+// Module 19972 (MessageCodedLinkManager)
+import findCodedLinksDefault from "findCodedLinks" /* 5767 */;
+import resolveUserProfileCodedLinkDefault from "resolveUserProfileCodedLink" /* 19980 */;
+import resolveStorefrontCodedLinkDefault from "resolveStorefrontCodedLink" /* 19983 */;
+import setupLoadFromMessageManagerHandlersDefault from "setupLoadFromMessageManagerHandlers" /* 19984 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
-import GuildTemplateStore from "GuildTemplateStore" /* 8248 */;
-import InviteStore from "InviteStore" /* 5763 */;
-import AutomaticLifecycleManager from "AutomaticLifecycleManager" /* 7476 */;
+import GuildTemplateStore from "GuildTemplateStore" /* 5972 */;
+import InviteStore from "InviteStore" /* 5768 */;
+import AutomaticLifecycleManager from "AutomaticLifecycleManager" /* 7519 */;
 
 const require = fn;
 function resolveMessageCodedLinks(content) {
@@ -169,7 +169,7 @@ function resolveMessageCodedLinks(content) {
                                                         const obj3 = { value, done: true };
                                                         return obj3;
                                                       } else {
-                                                        const useGameOrganizationInviteFetch = tmp4(19805).useGameOrganizationInviteFetch;
+                                                        const useGameOrganizationInviteFetch = tmp4(19982).useGameOrganizationInviteFetch;
                                                         items = [code];
                                                         v1 = 1;
                                                         dependencyMap = 1;
@@ -184,7 +184,7 @@ function resolveMessageCodedLinks(content) {
                                                       const obj = { value, done: true };
                                                       return obj;
                                                     } else {
-                                                      v1(12377)(closure_128_0).catch(closure_1_6);
+                                                      v1(12116)(closure_128_0).catch(closure_1_6);
                                                       dependencyMap = 3;
                                                       return { value: "JSON", done: "JSON" };
                                                     }
@@ -387,7 +387,7 @@ function resolveMessageCodedLinks(content) {
                                                             const obj3 = { value, done: true };
                                                             return obj3;
                                                           } else {
-                                                            const useGameOrganizationInviteFetch = tmp4(19805).useGameOrganizationInviteFetch;
+                                                            const useGameOrganizationInviteFetch = tmp4(19982).useGameOrganizationInviteFetch;
                                                             items = [code];
                                                             v1 = 1;
                                                             dependencyMap = 1;
@@ -402,7 +402,7 @@ function resolveMessageCodedLinks(content) {
                                                           const obj = { value, done: true };
                                                           return obj;
                                                         } else {
-                                                          v1(12377)(closure_128_0).catch(closure_1_6);
+                                                          v1(12116)(closure_128_0).catch(closure_1_6);
                                                           dependencyMap = 3;
                                                           return { value: "JSON", done: "JSON" };
                                                         }

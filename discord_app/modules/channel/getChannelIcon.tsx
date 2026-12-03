@@ -1,6 +1,6 @@
-// === Module 14512: getChannelIcon ===
+// === Module 14604: getChannelIcon ===
 
-// Module 14512 (getChannelIcon)
+// Module 14604 (getChannelIcon)
 import GlobalUtils from "GlobalUtils" /* 1256 */;
 import AvatarUtilsDefault from "AvatarUtils" /* 1414 */;
 import _slicedToArray from "module_32" /* 32 */;

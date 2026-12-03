@@ -1,15 +1,15 @@
-// === Module 8231: GuildAutomodMessageStore ===
+// === Module 8310: GuildAutomodMessageStore ===
 
-// Module 8231 (GuildAutomodMessageStore)
+// Module 8310 (GuildAutomodMessageStore)
 import SnowflakeUtilsDefault from "SnowflakeUtils" /* 11 */;
 import initializeDefault from "initialize" /* 504 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
-import MessageRecordUtils from "MessageRecordUtils" /* 6394 */;
-import MessageQueue from "MessageQueue" /* 6791 */;
-import AutomodErrorUtils from "AutomodErrorUtils" /* 8232 */;
-import AutomodMessageUtils from "AutomodMessageUtils" /* 8233 */;
-import ChannelStore from "ChannelStore" /* 4893 */;
-import MessageStore from "MessageStore" /* 6392 */;
+import MessageRecordUtils from "MessageRecordUtils" /* 6076 */;
+import MessageQueue from "MessageQueue" /* 6470 */;
+import AutomodErrorUtils from "AutomodErrorUtils" /* 8311 */;
+import AutomodMessageUtils from "AutomodMessageUtils" /* 8312 */;
+import ChannelStore from "ChannelStore" /* 5000 */;
+import MessageStore from "MessageStore" /* 6074 */;
 
 require = fn;
 function handleMessageSendFailedAutomod(messageData) {
@@ -40,16 +40,16 @@ function handleLoadMessages(messages) {
         if (embeds != null) {
           someResult = embeds.some((type) => type.type === constants.AUTO_MODERATION_NOTIFICATION);
         }
-        let tmp3 = acc;
+        let id = acc;
         if (someResult) {
           if (null == acc) {
-            const id = type.id;
+            id = type.id;
           } else {
             SnowflakeUtilsDefault;
+            id = acc;
           }
-          tmp3 = id;
         }
-        return tmp3;
+        return id;
       } else {
         return acc;
       }

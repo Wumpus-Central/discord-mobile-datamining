@@ -1,8 +1,8 @@
-// === Module 12008: conjureSharedProjectHome ===
+// === Module 11654: conjureSharedProjectHome ===
 
-// Module 12008 (conjureSharedProjectHome)
-import ConjureProjectTypes from "ConjureProjectTypes" /* 6936 */;
-import GuildStore from "GuildStore" /* 4915 */;
+// Module 11654 (conjureSharedProjectHome)
+import ConjureProjectTypes from "ConjureProjectTypes" /* 5336 */;
+import GuildStore from "GuildStore" /* 5022 */;
 
 require = fn;
 const size = fn(2);

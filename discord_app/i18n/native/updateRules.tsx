@@ -1,9 +1,9 @@
-// === Module 19641: updateRules ===
+// === Module 19817: updateRules ===
 
-// Module 19641 (updateRules)
+// Module 19817 (updateRules)
 import native from "native" /* 1187 */;
-import _modDef2070 from "module_2070" /* 2070 */;
-import LinkingDefault from "Linking" /* 5723 */;
+import _modDef2071 from "module_2071" /* 2071 */;
+import LinkingDefault from "Linking" /* 5856 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
@@ -44,7 +44,7 @@ class I18nLink {
     if (null == obj.onClick) {
       obj.onClick = () => {
         const obj = LinkingDefault;
-        return obj.openURL(_modDef2070.sanitizeUrl(node.target));
+        return obj.openURL(_modDef2071.sanitizeUrl(node.target));
       };
     }
     obj1 = { accessible: true, accessibilityRole: "link", onPress: obj.onClick, style: memo, children: output(node.content, state) };

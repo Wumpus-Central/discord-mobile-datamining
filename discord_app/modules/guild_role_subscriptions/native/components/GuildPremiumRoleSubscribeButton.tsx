@@ -1,13 +1,13 @@
-// === Module 20320: GuildPremiumRoleSubscribeButton ===
+// === Module 20501: GuildPremiumRoleSubscribeButton ===
 
-// Module 20320 (GuildPremiumRoleSubscribeButton)
+// Module 20501 (GuildPremiumRoleSubscribeButton)
 import util from "util" /* 1112 */;
-import CreatorRevenueButton from "CreatorRevenueButton" /* 9721 */;
+import CreatorRevenueButton from "CreatorRevenueButton" /* 10871 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
 const jsx = fn(21).jsx;
-const createStyles = fn(5044);
+const createStyles = fn(5151);
 let closure_3 = createStyles.createStyles({ crButton: { marginVertical: 16 } });
 const size = fn(2);
 const result = size.fileFinishedImporting("modules/guild_role_subscriptions/native/components/GuildPremiumRoleSubscribeButton.tsx");

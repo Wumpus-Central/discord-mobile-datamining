@@ -1,11 +1,11 @@
-// === Module 2146: Constants ===
+// === Module 2147: Constants ===
 
-// Module 2146 (Constants)
+// Module 2147 (Constants)
 import Constants from "Constants" /* 1071 */;
-import Server from "Server" /* 2119 */;
-import EmbeddedActivityOrientationLockState from "EmbeddedActivityOrientationLockState" /* 2147 */;
-import EmbeddedActivitySupportedPlatforms from "EmbeddedActivitySupportedPlatforms" /* 2148 */;
-import ActivityApplications from "ActivityApplications" /* 2149 */;
+import Server from "Server" /* 2120 */;
+import EmbeddedActivityOrientationLockState from "EmbeddedActivityOrientationLockState" /* 2148 */;
+import EmbeddedActivitySupportedPlatforms from "EmbeddedActivitySupportedPlatforms" /* 2149 */;
+import ActivityApplications from "ActivityApplications" /* 2150 */;
 import size from "module_2" /* 2 */;
 
 const ChannelTypes = Constants.ChannelTypes;
@@ -84,17 +84,6 @@ export const ActivityScreenOrientation = { UNHANDLED: -1, [-1]: "UNHANDLED", POR
 export const DEFAULT_EMBEDDED_ACTIVITY_CONFIG = obj2;
 export const SUPPORTED_ACTIVITY_IN_TEXT_CHANNEL_TYPES = items4;
 export const SUPPORTED_ACTIVITIES_CHANNEL_TYPES = items5;
-export function getAppIntentScheme(arg0) {
-  if ("tiktok" === arg0) {
-    return "tiktok://";
-  } else if ("photos" === arg0) {
-    return "photos-redirect://";
-  } else if ("snapchat" === arg0) {
-    return "snapchat://";
-  } else if ("instagram" === arg0) {
-    return "instagram://";
-  }
-}
 export const PRIVATE_APPS_HELP_ARTICLE = "https://support-dev.discord.com/hc/en-us/articles/21692628851351-Private-Activity-Safety";
 export const ACTIVITY_LOCKED_ASPECT_RATIO = 0.5625;
 export const ActivityPopoutWindowLayouts = { NORMAL: "normal", FULL_SCREEN: "full-screen" };

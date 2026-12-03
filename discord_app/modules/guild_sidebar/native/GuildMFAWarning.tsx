@@ -1,14 +1,14 @@
-// === Module 17936: GuildMFAWarning ===
+// === Module 18104: GuildMFAWarning ===
 
-// Module 17936 (GuildMFAWarning)
+// Module 18104 (GuildMFAWarning)
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1112 */;
 import native from "native" /* 1187 */;
-import Text_Text from "Text/Text" /* 5635 */;
-import FastImageDefault from "FastImage" /* 5731 */;
-import useScaledTextLineHeight from "useScaledTextLineHeight" /* 6125 */;
-import Pressables from "Pressables" /* 6153 */;
-import _modDef17937 from "module_17937" /* 17937 */;
+import Text_Text from "Text/Text" /* 5670 */;
+import useScaledTextLineHeight from "useScaledTextLineHeight" /* 5708 */;
+import FastImageDefault from "FastImage" /* 5864 */;
+import Pressables from "Pressables" /* 6765 */;
+import _modDef18105 from "module_18105" /* 18105 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import noop from "module_19" /* 19 */;
 
@@ -79,7 +79,7 @@ const Constants = fn(1071);
 ({ HelpdeskArticles: closure_4, Fonts } = Constants);
 const jsxProd = fn(21);
 ({ jsx: hasOwnProperty, jsxs: closure_6 } = jsxProd);
-const createStyles = fn(5044);
+const createStyles = fn(5151);
 let obj2 = { MFAWarning: { backgroundColor: nativeDefault.colors.BACKGROUND_BASE_LOW, padding: 10, alignItems: "center" }, MFAWarningIcon: { marginVertical: 10, width: 98, height: 53 }, MFAWarningLink: null };
 let obj3 = { backgroundColor: nativeDefault.colors.BACKGROUND_BASE_LOW, padding: 10, alignItems: "center" };
 obj2.MFAWarningLink = { color: nativeDefault.unsafe_rawColors.BLUE_345, fontFamily: Fonts.PRIMARY_SEMIBOLD };
@@ -90,7 +90,7 @@ const result = size.fileFinishedImporting("modules/guild_sidebar/native/GuildMFA
 export default function GuildMFAWarning() {
   const tmp = closure_7();
   const obj = { accessibilityRole: "button", style: tmp.MFAWarning, onPress: handlePress, children: null };
-  const obj2 = { style: tmp.MFAWarningIcon, source: _modDef17937 };
+  const obj2 = { style: tmp.MFAWarningIcon, source: _modDef18105 };
   items = [hasOwnProperty(FastImageDefault, obj2), ];
   const obj3 = { variant: "body-xs/medium", color: "text-default", children: null };
   const intl = util.intl;

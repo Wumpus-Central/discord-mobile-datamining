@@ -1,12 +1,12 @@
-// === Module 8318: GuildVersions ===
+// === Module 9703: GuildVersions ===
 
-// Module 8318 (GuildVersions)
+// Module 9703 (GuildVersions)
 import LoggerDefault from "Logger" /* 3 */;
 import GlobalUtils from "GlobalUtils" /* 1256 */;
-import DatabaseDaosDefault from "DatabaseDaos" /* 4922 */;
+import DatabaseDaosDefault from "DatabaseDaos" /* 5029 */;
 import _slicedToArray from "module_32" /* 32 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
-import GuildStore from "GuildStore" /* 4915 */;
+import GuildStore from "GuildStore" /* 5022 */;
 
 require = fn;
 let closure_6 = new LoggerDefault("GuildVersions");

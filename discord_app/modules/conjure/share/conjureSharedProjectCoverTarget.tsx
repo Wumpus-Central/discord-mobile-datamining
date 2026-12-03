@@ -1,8 +1,8 @@
-// === Module 12007: conjureSharedProjectCoverTarget ===
+// === Module 11653: conjureSharedProjectCoverTarget ===
 
-// Module 12007 (conjureSharedProjectCoverTarget)
-import conjureSharedProjectHome from "conjureSharedProjectHome" /* 12008 */;
-import findLoadedAppChannelDefault from "findLoadedAppChannel" /* 12009 */;
+// Module 11653 (conjureSharedProjectCoverTarget)
+import conjureSharedProjectHome from "conjureSharedProjectHome" /* 11654 */;
+import findLoadedAppChannelDefault from "findLoadedAppChannel" /* 11655 */;
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/conjure/share/conjureSharedProjectCoverTarget.tsx");

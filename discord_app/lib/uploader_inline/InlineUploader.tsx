@@ -1,8 +1,8 @@
-// === Module 7340: InlineUploader ===
+// === Module 6518: InlineUploader ===
 
-// Module 7340 (InlineUploader)
-import DiscordMd5Default from "DiscordMd5" /* 7341 */;
-import originalMd5Header from "originalMd5Header" /* 7343 */;
+// Module 6518 (InlineUploader)
+import DiscordMd5Default from "DiscordMd5" /* 6505 */;
+import originalMd5Header from "originalMd5Header" /* 6519 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 
 require = fn;

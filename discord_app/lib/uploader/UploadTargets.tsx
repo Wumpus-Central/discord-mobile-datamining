@@ -1,12 +1,12 @@
-// === Module 8159: UploadTargets ===
+// === Module 6522: UploadTargets ===
 
-// Module 8159 (UploadTargets)
-import UploadUtils from "UploadUtils" /* 8129 */;
-import FileUtilsAll from "FileUtils" /* 8134 */;
-import UploadLimits from "UploadLimits" /* 8149 */;
-import GuildProductAttachmentUploadTargetDefault from "GuildProductAttachmentUploadTarget" /* 8160 */;
-import ICYMIAttachmentUploadTargetDefault from "ICYMIAttachmentUploadTarget" /* 8162 */;
-import ChannelStore from "ChannelStore" /* 4893 */;
+// Module 6522 (UploadTargets)
+import UploadUtils from "UploadUtils" /* 6476 */;
+import FileUtilsAll from "FileUtils" /* 6481 */;
+import UploadLimits from "UploadLimits" /* 6510 */;
+import GuildProductAttachmentUploadTargetDefault from "GuildProductAttachmentUploadTarget" /* 6523 */;
+import ICYMIAttachmentUploadTargetDefault from "ICYMIAttachmentUploadTarget" /* 6525 */;
+import ChannelStore from "ChannelStore" /* 5000 */;
 
 require = fn;
 const Constants = fn(1071);

@@ -1,9 +1,9 @@
-// === Module 8605: useGuildScheduledEventUserCount ===
+// === Module 9157: useGuildScheduledEventUserCount ===
 
-// Module 8605 (useGuildScheduledEventUserCount)
+// Module 9157 (useGuildScheduledEventUserCount)
 import _mod19 from "module_19" /* 19 */;
-import GuildScheduledEventManagerDefault from "GuildScheduledEventManager" /* 8606 */;
-import GuildScheduledEventStore from "GuildScheduledEventStore" /* 5776 */;
+import GuildScheduledEventManagerDefault from "GuildScheduledEventManager" /* 9158 */;
+import GuildScheduledEventStore from "GuildScheduledEventStore" /* 5780 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;

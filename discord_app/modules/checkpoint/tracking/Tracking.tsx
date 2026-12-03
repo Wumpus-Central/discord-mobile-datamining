@@ -1,10 +1,10 @@
-// === Module 12627: Tracking ===
+// === Module 12367: Tracking ===
 
-// Module 12627 (Tracking)
+// Module 12367 (Tracking)
 import Constants from "Constants" /* 1071 */;
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1257 */;
-import AppAnalyticsUtils from "AppAnalyticsUtils" /* 6014 */;
-import CheckpointSessionAnalyticsManagerDefault from "CheckpointSessionAnalyticsManager" /* 12628 */;
+import AppAnalyticsUtils from "AppAnalyticsUtils" /* 5533 */;
+import CheckpointSessionAnalyticsManagerDefault from "CheckpointSessionAnalyticsManager" /* 12368 */;
 import size from "module_2" /* 2 */;
 
 const AnalyticEvents = Constants.AnalyticEvents;
@@ -80,6 +80,13 @@ export function trackCheckpoint2026MuteToggled(isMuted) {
   obj2.is_muted = isMuted;
   const merged = Object.assign(CheckpointSessionAnalyticsManagerDefault.getAnalyticsProperties());
   obj.track(AnalyticEvents.CHECKPOINT_2026_MUTE_TOGGLED, obj2);
+}
+export function trackCheckpoint2026ScreenshotTaken() {
+  const obj2 = { step_name: null };
+  const obj = AnalyticsUtilsDefault;
+  obj2.step_name = CheckpointSessionAnalyticsManagerDefault.getStepName();
+  const merged = Object.assign(CheckpointSessionAnalyticsManagerDefault.getAnalyticsProperties());
+  obj.track(AnalyticEvents.CHECKPOINT_2026_SCREENSHOT_TAKEN, obj2);
 }
 export function trackCheckpoint2026CharacterSaveClicked() {
   AnalyticsUtilsDefault.track(AnalyticEvents.CHECKPOINT_2026_CHARACTER_SAVE_CLICKED);

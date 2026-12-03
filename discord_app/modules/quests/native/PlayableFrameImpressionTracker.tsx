@@ -1,8 +1,8 @@
-// === Module 19458: PlayableFrameImpressionTracker ===
+// === Module 19456: PlayableFrameImpressionTracker ===
 
-// Module 19458 (PlayableFrameImpressionTracker)
+// Module 19456 (PlayableFrameImpressionTracker)
 import noop from "module_19" /* 19 */;
-import PlayableStore from "PlayableStore" /* 16690 */;
+import PlayableStore from "PlayableStore" /* 16856 */;
 
 const require = fn;
 const jsx = fn(21).jsx;
@@ -11,30 +11,33 @@ const result = size.fileFinishedImporting("modules/quests/native/PlayableFrameIm
 
 export default function PlayableFrameImpressionTracker(frameId) {
   frameId = frameId.frameId;
-  const children = frameId.children;
+  ({ children: dependencyMap, visible } = frameId);
+  if (visible === undefined) {
+    visible = true;
+  }
   items = [PlayableStore];
   const items1 = [frameId];
-  const stateFromStores = frameId(children[3]).useStateFromStores(items, () => PlayableStore.getPlayableForFrame(frameId), items1);
+  const stateFromStores = frameId(504).useStateFromStores(items, () => PlayableStore.getPlayableForFrame(frameId), items1);
   let tmp4 = null;
   if (null != stateFromStores) {
     const obj2 = {
       adContentId: stateFromStores.id,
-      adCreativeType: tmp(tmp2[5]).AdCreativeType.PLAYABLE,
-      questContent: tmp(tmp2[6]).QuestContent.PLAYABLE_SHEET_MOBILE,
-      sourceQuestContent: tmp(tmp2[6]).QuestContent.QUEST_BAR_MOBILE,
-      overrideVisibility: true,
+      adCreativeType: tmp(6019).AdCreativeType.PLAYABLE,
+      questContent: tmp(6015).QuestContent.PLAYABLE_SHEET_MOBILE,
+      sourceQuestContent: tmp(6015).QuestContent.QUEST_BAR_MOBILE,
+      overrideVisibility: visible,
       children() {
-          return children;
+          return dependencyMap;
         }
     };
-    tmp4 = jsx(tmp(tmp2[4]).QuestContentImpressionTrackerNative, {
+    tmp4 = jsx(tmp(14282).QuestContentImpressionTrackerNative, {
       adContentId: stateFromStores.id,
-      adCreativeType: tmp(tmp2[5]).AdCreativeType.PLAYABLE,
-      questContent: tmp(tmp2[6]).QuestContent.PLAYABLE_SHEET_MOBILE,
-      sourceQuestContent: tmp(tmp2[6]).QuestContent.QUEST_BAR_MOBILE,
-      overrideVisibility: true,
+      adCreativeType: tmp(6019).AdCreativeType.PLAYABLE,
+      questContent: tmp(6015).QuestContent.PLAYABLE_SHEET_MOBILE,
+      sourceQuestContent: tmp(6015).QuestContent.QUEST_BAR_MOBILE,
+      overrideVisibility: visible,
       children() {
-          return children;
+          return dependencyMap;
         }
     });
   }

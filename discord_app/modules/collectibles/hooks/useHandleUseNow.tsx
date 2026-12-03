@@ -1,6 +1,6 @@
-// === Module 9431: hooks/useHandleUseNow ===
+// === Module 10212: hooks/useHandleUseNow ===
 
-// Module 9431 (hooks/useHandleUseNow)
+// Module 10212 (hooks/useHandleUseNow)
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;

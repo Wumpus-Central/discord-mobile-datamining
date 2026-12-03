@@ -1,14 +1,14 @@
-// === Module 9074: ConversationListItem ===
+// === Module 11730: ConversationListItem ===
 
-// Module 9074 (ConversationListItem)
+// Module 11730 (ConversationListItem)
 import nativeDefault from "native" /* 575 */;
-import ConversationsActionCreators from "ConversationsActionCreators" /* 9041 */;
-import ConversationsAnalytics2 from "ConversationsAnalytics" /* 9044 */;
-import ConversationNavigatorUtils from "ConversationNavigatorUtils" /* 9059 */;
-import ConversationPreviewBlockedMessageDefault from "ConversationPreviewBlockedMessage" /* 9076 */;
-import ConversationPreviewMessageDefault from "ConversationPreviewMessage" /* 9079 */;
+import ConversationsActionCreators from "ConversationsActionCreators" /* 11716 */;
+import ConversationsAnalytics2 from "ConversationsAnalytics" /* 11719 */;
+import ConversationNavigatorUtils from "ConversationNavigatorUtils" /* 11722 */;
+import ConversationPreviewBlockedMessageDefault from "ConversationPreviewBlockedMessage" /* 11732 */;
+import ConversationPreviewMessageDefault from "ConversationPreviewMessage" /* 11733 */;
 import noop from "module_19" /* 19 */;
-import ChannelConversationsStore from "ChannelConversationsStore" /* 8304 */;
+import ChannelConversationsStore from "ChannelConversationsStore" /* 8328 */;
 
 require = fn;
 function ConversationListItemBase(conversation) {
@@ -87,13 +87,13 @@ function ConversationListItemBase(conversation) {
 }
 get_ActivityIndicator = fn(17);
 ({ View: closure_4, StyleSheet } = get_ActivityIndicator);
-let closure_6 = fn(5668).MOBILE_PREVIEW_MESSAGE_COUNT;
+let closure_6 = fn(5715).MOBILE_PREVIEW_MESSAGE_COUNT;
 const VerticalGradient = fn(1071).VerticalGradient;
 const jsxProd = fn(21);
 ({ jsx: closure_8, jsxs: closure_9 } = jsxProd);
 const colors = ["black", "black"];
 const colors2 = ["black", "transparent"];
-const createStyles = fn(5044);
+const createStyles = fn(5151);
 let obj = { card: { marginBottom: nativeDefault.space.PX_12, borderWidth: 1, borderColor: nativeDefault.colors.BORDER_MUTED, height: 232, overflow: "hidden", paddingBottom: 0 }, title: { flexShrink: 1, minWidth: 0 }, timestamp: { flexShrink: 0 }, headerContainer: null, previewsMask: null, previews: null, maskColumn: null, maskOpaque: null, maskFade: null };
 let obj3 = { marginBottom: nativeDefault.space.PX_12, borderWidth: 1, borderColor: nativeDefault.colors.BORDER_MUTED, height: 232, overflow: "hidden", paddingBottom: 0 };
 obj.headerContainer = { flexDirection: "row", alignItems: "center", justifyContent: "space-between", gap: nativeDefault.space.PX_8, paddingBottom: nativeDefault.space.PX_8 };

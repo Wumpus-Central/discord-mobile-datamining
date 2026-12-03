@@ -1,10 +1,10 @@
-// === Module 18515: useConjureProjectSettingsDraft ===
+// === Module 18682: useConjureProjectSettingsDraft ===
 
-// Module 18515 (useConjureProjectSettingsDraft)
+// Module 18682 (useConjureProjectSettingsDraft)
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
-import ConjureProjectStore from "ConjureProjectStore" /* 6935 */;
+import ConjureProjectStore from "ConjureProjectStore" /* 5335 */;
 
 const require = globalThis.__r;
 
@@ -613,7 +613,7 @@ export default function useConjureProjectSettingsDraft(arg0, arg1) {
                       obj6.guild_id = guild_id;
                     }
                     closure_21(true);
-                    dependencyMap(null);
+                    dependencyMap2(null);
                     closure_2_25(null);
                     c3 = 2;
                     if (changed) {

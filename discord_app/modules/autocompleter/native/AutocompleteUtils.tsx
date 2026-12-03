@@ -1,14 +1,14 @@
-// === Module 10791: autocompleter/AutocompleteUtils ===
+// === Module 10837: autocompleter/AutocompleteUtils ===
 
-// Module 10791 (autocompleter/AutocompleteUtils)
+// Module 10837 (autocompleter/AutocompleteUtils)
 import nativeDefault from "native" /* 575 */;
-import UserUtilsDefault from "UserUtils" /* 5100 */;
-import useChannelName from "useChannelName" /* 5660 */;
-import TimestampUtils from "TimestampUtils" /* 7092 */;
-import FormDividerDefault from "FormDivider" /* 8095 */;
+import UserUtilsDefault from "UserUtils" /* 5207 */;
+import useChannelName from "useChannelName" /* 5766 */;
+import TimestampUtils from "TimestampUtils" /* 6650 */;
+import FormDividerDefault from "FormDivider" /* 8149 */;
 import noop from "module_19" /* 19 */;
-import GuildChannelStore from "GuildChannelStore" /* 4974 */;
-import RelationshipStore from "RelationshipStore" /* 4986 */;
+import GuildChannelStore from "GuildChannelStore" /* 5081 */;
+import RelationshipStore from "RelationshipStore" /* 5093 */;
 import UserStore from "UserStore" /* 1388 */;
 
 require = fn;
@@ -16,16 +16,16 @@ function AutocompleteFormDivider() {
   const tmp = closure_17();
   return jsx(FormDividerDefault, { style: closure_17().itemDivider });
 }
-let closure_3 = fn(4897).isGuildSelectableChannelType;
+let closure_3 = fn(5004).isGuildSelectableChannelType;
 const Constants = fn(1071);
 ({ AutoCompleteResultTypes: metroImportDefault, WHITESPACE_RE: closure_8 } = Constants);
-const ApplicationCommandsConstants = fn(10792);
+const ApplicationCommandsConstants = fn(10838);
 ({ AUTOCOMPLETE_EMOJI_ROW_HEIGHT: closure_9, AUTOCOMPLETE_ROW_HEIGHT: closure_10 } = ApplicationCommandsConstants);
-const ChannelAutocompleteConstants = fn(7075);
+const ChannelAutocompleteConstants = fn(6632);
 ({ CHANNEL_SENTINEL: closure_11, EMOJI_SENTINEL: closure_12, GAME_MENTION_SENTINEL: map1, MENTION_SENTINEL: closure_14 } = ChannelAutocompleteConstants);
 const jsx = fn(21).jsx;
 const hairlineWidth = fn(17).StyleSheet.hairlineWidth;
-const createStyles = fn(5044);
+const createStyles = fn(5151);
 const obj2 = { itemDivider: { marginLeft: 16, backgroundColor: nativeDefault.colors.BORDER_SUBTLE } };
 let closure_17 = createStyles.createStyles(obj2);
 const re19 = /[\r\n]/;

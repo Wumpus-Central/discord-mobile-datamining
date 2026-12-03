@@ -1,21 +1,21 @@
-// === Module 16420: FamilyCenterActivityGiftRow ===
+// === Module 16586: FamilyCenterActivityGiftRow ===
 
-// Module 16420 (FamilyCenterActivityGiftRow)
+// Module 16586 (FamilyCenterActivityGiftRow)
 import nativeDefault from "native" /* 575 */;
-import UserUtilsDefault from "UserUtils" /* 5100 */;
-import Text_Text from "Text/Text" /* 5635 */;
-import useCollectiblesDataDefault from "useCollectiblesData" /* 14466 */;
-import useSelectedTeenUser from "useSelectedTeenUser" /* 16408 */;
-import FamilyCenterActivityPurchaseRowUtils from "FamilyCenterActivityPurchaseRowUtils" /* 16417 */;
-import FamilyCenterActivityItemPreviewDefault from "FamilyCenterActivityItemPreview" /* 16418 */;
-import FamilyCenterActivityGiftRowUtils from "FamilyCenterActivityGiftRowUtils" /* 16419 */;
+import UserUtilsDefault from "UserUtils" /* 5207 */;
+import Text_Text from "Text/Text" /* 5670 */;
+import useCollectiblesDataDefault from "useCollectiblesData" /* 8612 */;
+import useSelectedTeenUser from "useSelectedTeenUser" /* 16574 */;
+import FamilyCenterActivityPurchaseRowUtils from "FamilyCenterActivityPurchaseRowUtils" /* 16583 */;
+import FamilyCenterActivityItemPreviewDefault from "FamilyCenterActivityItemPreview" /* 16584 */;
+import FamilyCenterActivityGiftRowUtils from "FamilyCenterActivityGiftRowUtils" /* 16585 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
 const View = fn(17).View;
 const jsxProd = fn(21);
 ({ jsx: closure_4, jsxs: hasOwnProperty } = jsxProd);
-const createStyles = fn(5044);
+const createStyles = fn(5151);
 let obj2 = { container: { display: "flex", flexDirection: "row", alignItems: "center", borderBottomColor: nativeDefault.colors.BORDER_SUBTLE, borderBottomWidth: 1, paddingVertical: 12 }, textContainer: { display: "flex", flexDirection: "column", flexShrink: 1 } };
 let closure_6 = createStyles.createStyles(obj2);
 const size = fn(2);

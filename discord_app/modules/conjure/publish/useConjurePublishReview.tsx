@@ -1,27 +1,27 @@
-// === Module 18485: useConjurePublishReview ===
+// === Module 18652: useConjurePublishReview ===
 
-// Module 18485 (useConjurePublishReview)
-import ChannelPermissionsUtils from "ChannelPermissionsUtils" /* 8528 */;
-import conjurePublishReview from "conjurePublishReview" /* 18479 */;
-import useConjureAppIdentityDraftDefault from "useConjureAppIdentityDraft" /* 18486 */;
-import useConjurePreviewDevicePermissionsDefault from "useConjurePreviewDevicePermissions" /* 18489 */;
-import useConjurePublishRemixDefault from "useConjurePublishRemix" /* 18490 */;
+// Module 18652 (useConjurePublishReview)
+import ChannelPermissionsUtils from "ChannelPermissionsUtils" /* 9089 */;
+import conjurePublishReview from "conjurePublishReview" /* 18646 */;
+import useConjureAppIdentityDraftDefault from "useConjureAppIdentityDraft" /* 18653 */;
+import useConjurePreviewDevicePermissionsDefault from "useConjurePreviewDevicePermissions" /* 18656 */;
+import useConjurePublishRemixDefault from "useConjurePublishRemix" /* 18657 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
-import GuildStore from "GuildStore" /* 4915 */;
-import PermissionStore from "PermissionStore" /* 4976 */;
+import GuildStore from "GuildStore" /* 5022 */;
+import PermissionStore from "PermissionStore" /* 5083 */;
 import UserStore from "UserStore" /* 1388 */;
-import ConjurePublishStatusStore from "ConjurePublishStatusStore" /* 7707 */;
+import ConjurePublishStatusStore from "ConjurePublishStatusStore" /* 7725 */;
 
 const require = globalThis.__r;
 
-const useConjureViewPlacementDefault = tmp(18496);
+const useConjureViewPlacementDefault = tmp(18663);
 require = fn;
-let isProjectOwner = fn(6935).isProjectOwner;
+let isProjectOwner = fn(5335).isProjectOwner;
 const Constants = fn(1071);
 ({ ChannelTypes: closure_11, Permissions: closure_12 } = Constants);
-let items = ["app_channel", fn(6936).ConjureSupportedSurface.ACTIVITY, fn(6936).ConjureSupportedSurface.VOICE_CHANNEL];
+let items = ["app_channel", fn(5336).ConjureSupportedSurface.ACTIVITY, fn(5336).ConjureSupportedSurface.VOICE_CHANNEL];
 const set = new Set(items);
 const size = fn(2);
 let result = size.fileFinishedImporting("modules/conjure/publish/useConjurePublishReview.tsx");
@@ -150,8 +150,8 @@ export default function useConjurePublishReview(id, arg1) {
   const trimmed = str.trim();
   let result = null;
   if (tmp15) {
-    result = tmp4(18495).conjureProjectNameError(trimmed);
-    const tmp4Result = tmp4(18495);
+    result = tmp4(18662).conjureProjectNameError(trimmed);
+    const tmp4Result = tmp4(18662);
   }
   isProjectOwner = result;
   const tmp12 = stateFromStores(saving.useState(false), 2);
@@ -179,8 +179,8 @@ export default function useConjurePublishReview(id, arg1) {
     if (appChannels == null) {
       appChannels = [];
     }
-    length = tmp4(18480).conjureViewPlacementCreatedChannels(tmp19.draft, appChannels);
-    const tmp4Result7 = tmp4(18480);
+    length = tmp4(18647).conjureViewPlacementCreatedChannels(tmp19.draft, appChannels);
+    const tmp4Result7 = tmp4(18647);
   }
   let tmp21 = null;
   if (tmp15) {

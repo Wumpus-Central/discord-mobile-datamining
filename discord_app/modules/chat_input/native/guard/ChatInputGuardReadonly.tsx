@@ -1,16 +1,16 @@
-// === Module 13460: ChatInputGuardReadonly ===
+// === Module 13213: ChatInputGuardReadonly ===
 
-// Module 13460 (ChatInputGuardReadonly)
+// Module 13213 (ChatInputGuardReadonly)
 import SnowflakeUtilsDefault from "SnowflakeUtils" /* 11 */;
 import router_utils from "router_utils" /* 1098 */;
 import GlobalUtils from "GlobalUtils" /* 1256 */;
-import AppAnalyticsUtilsDefault from "AppAnalyticsUtils" /* 6014 */;
+import AppAnalyticsUtilsDefault from "AppAnalyticsUtils" /* 5533 */;
 import noop from "module_19" /* 19 */;
-import ChannelStore from "ChannelStore" /* 4893 */;
-import GuildChannelStore from "GuildChannelStore" /* 4974 */;
-import PermissionStore from "PermissionStore" /* 4976 */;
-import ReadStateStore from "ReadStateStore" /* 6933 */;
-import RelationshipStore from "RelationshipStore" /* 4986 */;
+import ChannelStore from "ChannelStore" /* 5000 */;
+import GuildChannelStore from "GuildChannelStore" /* 5081 */;
+import PermissionStore from "PermissionStore" /* 5083 */;
+import ReadStateStore from "ReadStateStore" /* 5344 */;
+import RelationshipStore from "RelationshipStore" /* 5093 */;
 import UserStore from "UserStore" /* 1388 */;
 
 const require = globalThis.__r;
@@ -20,9 +20,9 @@ function sortChannelsByLastMessageId(id, id2) {
   const obj = SnowflakeUtilsDefault;
   return obj.compare(ReadStateStore.lastMessageId(id2.id), ReadStateStore.lastMessageId(id.id));
 }
-const isTextChannel = fn(4897).isTextChannel;
-let closure_6 = fn(4974).GUILD_SELECTABLE_CHANNELS_KEY;
-const TextAreaCta = fn(12969).TextAreaCta;
+const isTextChannel = fn(5004).isTextChannel;
+let closure_6 = fn(5081).GUILD_SELECTABLE_CHANNELS_KEY;
+const TextAreaCta = fn(12716).TextAreaCta;
 const Constants = fn(1071);
 ({ AnalyticEvents: closure_12, Permissions: map1 } = Constants);
 const jsx = fn(21).jsx;

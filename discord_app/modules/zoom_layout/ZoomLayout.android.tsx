@@ -1,7 +1,7 @@
-// === Module 10151: ZoomLayout ===
+// === Module 13970: ZoomLayout ===
 
-// Module 10151 (ZoomLayout)
-import ZoomLayoutNativeComponentDefault from "ZoomLayoutNativeComponent" /* 10152 */;
+// Module 13970 (ZoomLayout)
+import ZoomLayoutNativeComponentDefault from "ZoomLayoutNativeComponent" /* 13971 */;
 import noop from "module_19" /* 19 */;
 
 const require = fn;
@@ -28,7 +28,7 @@ export default function ZoomLayout(ref) {
         value = PixelRatio.get();
         const result = x * value;
         const result1 = y * value;
-        const Commands = ref(10152).Commands;
+        const Commands = ref(13971).Commands;
         Commands.zoomTo(tmp.current, result / num - result, result1 / num - result1, num, flag);
       }
     },
@@ -42,7 +42,7 @@ export default function ZoomLayout(ref) {
         flag = true;
       }
       if (null != ref.current) {
-        const Commands = ref(10152).Commands;
+        const Commands = ref(13971).Commands;
         Commands.unzoom(tmp.current, flag);
       }
     }

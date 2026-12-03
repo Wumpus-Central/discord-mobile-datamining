@@ -1,9 +1,9 @@
-// === Module 14469: useRecommendedCollectiblesSections ===
+// === Module 14560: useRecommendedCollectiblesSections ===
 
-// Module 14469 (useRecommendedCollectiblesSections)
+// Module 14560 (useRecommendedCollectiblesSections)
 import _mod19 from "module_19" /* 19 */;
-import useInitialValueDefault from "useInitialValue" /* 5623 */;
-import CollectiblesRecommendationStore from "CollectiblesRecommendationStore" /* 14470 */;
+import useInitialValueDefault from "useInitialValue" /* 6620 */;
+import CollectiblesRecommendationStore from "CollectiblesRecommendationStore" /* 14561 */;
 import size from "module_2" /* 2 */;
 
 const useMemo = _mod19.useMemo;

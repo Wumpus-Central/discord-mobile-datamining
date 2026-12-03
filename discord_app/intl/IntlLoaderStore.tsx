@@ -1,11 +1,11 @@
-// === Module 2191: IntlLoaderStore ===
+// === Module 2192: IntlLoaderStore ===
 
-// Module 2191 (IntlLoaderStore)
+// Module 2192 (IntlLoaderStore)
 import util from "util" /* 1112 */;
-import formatjs from "formatjs" /* 4794 */;
-import moment from "moment" /* 4825 */;
+import formatjs from "formatjs" /* 4901 */;
+import moment from "moment" /* 4932 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
-import module_2028 from "module_2028" /* 2028 */;
+import module_2029 from "module_2029" /* 2029 */;
 
 require = fn;
 let closure_5 = async function _setAppLocale(arg0) {
@@ -71,7 +71,7 @@ let closure_5 = async function _setAppLocale(arg0) {
                     closure_0 = tmp4;
                     dependencyMap = 1;
                     c2 = 1;
-                    const obj6 = { value: closure_0(2192).preloadAllIntlMessageFiles(), done: false };
+                    const obj6 = { value: closure_0(2193).preloadAllIntlMessageFiles(), done: false };
                     return obj6;
                   }
                 } else if (1 === tmp4) {
@@ -322,14 +322,14 @@ const withEqualityFn = identity.createWithEqualityFn((arg0, arg1) => {
   let obj = {
     isLoading: false,
     inProgressLocale: "y",
-    error: "code",
-    localeData: "add",
+    error: "fileFinishedImporting",
+    localeData: "HermesInternal",
     setLoadingStarted(inProgressLocale) {
       return closure_0({ isLoading: true, inProgressLocale });
     },
     setLoadingSucceeded(arg0) {
       if (closure_1().inProgressLocale === arg0) {
-        closure_0({ isLoading: false, inProgressLocale: "fileFinishedImporting", error: "t" });
+        closure_0({ isLoading: false, inProgressLocale: "fileFinishedImporting", error: "AnalyticEvents" });
       }
     },
     setLoadingFailed(error, arg1) {

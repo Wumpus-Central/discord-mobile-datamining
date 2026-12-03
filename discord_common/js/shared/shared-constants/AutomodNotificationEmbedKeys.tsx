@@ -1,6 +1,6 @@
-// === Module 8241: AutomodNotificationEmbedKeys ===
+// === Module 8320: AutomodNotificationEmbedKeys ===
 
-// Module 8241 (AutomodNotificationEmbedKeys)
+// Module 8320 (AutomodNotificationEmbedKeys)
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("../discord_common/js/shared/shared-constants/AutomodNotificationEmbedKeys.tsx");

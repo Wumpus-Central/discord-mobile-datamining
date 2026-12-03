@@ -1,6 +1,6 @@
-// === Module 12013: StartupProfiler ===
+// === Module 11658: StartupProfiler ===
 
-// Module 12013 (StartupProfiler)
+// Module 11658 (StartupProfiler)
 import AppStartPerformanceDefault from "AppStartPerformance" /* 10 */;
 import noop from "module_19" /* 19 */;
 

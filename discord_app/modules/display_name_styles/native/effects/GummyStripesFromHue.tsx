@@ -1,7 +1,7 @@
-// === Module 16975: GummyStripesFromHue ===
+// === Module 17143: GummyStripesFromHue ===
 
-// Module 16975 (GummyStripesFromHue)
-import _modDef1655 from "module_1655" /* 1655 */;
+// Module 17143 (GummyStripesFromHue)
+import _modDef1656 from "module_1656" /* 1656 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
 
@@ -29,18 +29,18 @@ function AnimatedStripe(overlap) {
   GummyStripesFromHueTsx1.__closure = items1;
   GummyStripesFromHueTsx1.__workletHash = 15518574329470;
   GummyStripesFromHueTsx1.__initData = tmp3;
-  const animatedStyle = require("module_1655").useAnimatedStyle(GummyStripesFromHueTsx1);
+  const animatedStyle = require("module_1656").useAnimatedStyle(GummyStripesFromHueTsx1);
   const style = [tmp.stripe, , ];
   if (stripeOverlap) {
     stripeOverlap = tmp.stripeOverlap;
   }
   style[1] = stripeOverlap;
   style[2] = animatedStyle;
-  return l(_modDef1655.View, { style });
+  return l(_modDef1656.View, { style });
 }
 const jsxProd = fn(21);
 ({ jsx: closure_4, Fragment: hasOwnProperty } = jsxProd);
-const createStyles = fn(5044);
+const createStyles = fn(5151);
 let closure_6 = createStyles.createStyles({ stripe: { flex: 1 }, stripeOverlap: { marginLeft: -1 } });
 let closure_7 = { code: "(function GummyStripesFromHueTsx1(){let[hue,shift,hslToRgbWorklet,saturation,lightness]=this.__closure;const h=((hue.get()+shift)%360+360)%360;const[r,g,b]=hslToRgbWorklet({h:h,s:saturation,l:lightness});return{backgroundColor:\"rgb(\"+r+\", \"+g+\", \"+b+\")\"};})" };
 const size = fn(2);

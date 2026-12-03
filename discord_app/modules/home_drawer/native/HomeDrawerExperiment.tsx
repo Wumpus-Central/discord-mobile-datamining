@@ -1,6 +1,6 @@
-// === Module 5226: HomeDrawerExperiment ===
+// === Module 15624: HomeDrawerExperiment ===
 
-// Module 5226 (HomeDrawerExperiment)
+// Module 15624 (HomeDrawerExperiment)
 import apex_ApexExperimentDefault from "apex/ApexExperiment" /* 1453 */;
 
 const obj = { name: "2025-10-mobile-home-drawer", kind: "user", defaultConfig: { enableHome: false, landOnHome: false, enablePeekHint: false }, variations: null };

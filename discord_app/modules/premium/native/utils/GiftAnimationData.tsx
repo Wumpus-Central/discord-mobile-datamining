@@ -1,32 +1,32 @@
-// === Module 11322: GiftAnimationData ===
+// === Module 10353: GiftAnimationData ===
 
-// Module 11322 (GiftAnimationData)
+// Module 10353 (GiftAnimationData)
 import PremiumConstants from "PremiumConstants" /* 1390 */;
-import PremiumGiftingUtils from "PremiumGiftingUtils" /* 11321 */;
-import _mod11323 from "module_11323" /* 11323 */;
-import _mod11324 from "module_11324" /* 11324 */;
-import _mod11325 from "module_11325" /* 11325 */;
-import _mod11326 from "module_11326" /* 11326 */;
-import _mod11327 from "module_11327" /* 11327 */;
-import _mod11328 from "module_11328" /* 11328 */;
-import _mod11329 from "module_11329" /* 11329 */;
-import _mod11330 from "module_11330" /* 11330 */;
-import _mod11331 from "module_11331" /* 11331 */;
-import _mod11332 from "module_11332" /* 11332 */;
-import _mod11333 from "module_11333" /* 11333 */;
-import _mod11334 from "module_11334" /* 11334 */;
-import _mod11335 from "module_11335" /* 11335 */;
-import _mod11336 from "module_11336" /* 11336 */;
-import _mod11337 from "module_11337" /* 11337 */;
-import _mod11338 from "module_11338" /* 11338 */;
-import _mod11339 from "module_11339" /* 11339 */;
-import _mod11340 from "module_11340" /* 11340 */;
-import _mod11341 from "module_11341" /* 11341 */;
-import _mod11342 from "module_11342" /* 11342 */;
-import _mod11343 from "module_11343" /* 11343 */;
-import _mod11344 from "module_11344" /* 11344 */;
-import _mod11345 from "module_11345" /* 11345 */;
-import _mod11346 from "module_11346" /* 11346 */;
+import PremiumGiftingUtils from "PremiumGiftingUtils" /* 8532 */;
+import _mod10354 from "module_10354" /* 10354 */;
+import _mod10355 from "module_10355" /* 10355 */;
+import _mod10356 from "module_10356" /* 10356 */;
+import _mod10357 from "module_10357" /* 10357 */;
+import _mod10358 from "module_10358" /* 10358 */;
+import _mod10359 from "module_10359" /* 10359 */;
+import _mod10360 from "module_10360" /* 10360 */;
+import _mod10361 from "module_10361" /* 10361 */;
+import _mod10362 from "module_10362" /* 10362 */;
+import _mod10363 from "module_10363" /* 10363 */;
+import _mod10364 from "module_10364" /* 10364 */;
+import _mod10365 from "module_10365" /* 10365 */;
+import _mod10366 from "module_10366" /* 10366 */;
+import _mod10367 from "module_10367" /* 10367 */;
+import _mod10368 from "module_10368" /* 10368 */;
+import _mod10369 from "module_10369" /* 10369 */;
+import _mod10370 from "module_10370" /* 10370 */;
+import _mod10371 from "module_10371" /* 10371 */;
+import _mod10372 from "module_10372" /* 10372 */;
+import _mod10373 from "module_10373" /* 10373 */;
+import _mod10374 from "module_10374" /* 10374 */;
+import _mod10375 from "module_10375" /* 10375 */;
+import _mod10376 from "module_10376" /* 10376 */;
+import _mod10377 from "module_10377" /* 10377 */;
 import size from "module_2" /* 2 */;
 
 const PremiumGiftStyles = PremiumConstants.PremiumGiftStyles;
@@ -45,67 +45,67 @@ export function getLottieType(giftStyle) {
 export function getGiftAnimationData(giftStyle, ACTION) {
   if (PremiumGiftStyles.STANDARD_BOX === giftStyle) {
     if (PremiumGiftingUtils.AnimationState.IDLE === ACTION) {
-      return _mod11323;
+      return _mod10354;
     } else if (PremiumGiftingUtils.AnimationState.LOOP === ACTION) {
-      return _mod11324;
+      return _mod10355;
     } else {
-      return _mod11325;
+      return _mod10356;
     }
   } else if (PremiumGiftStyles.CAKE === giftStyle) {
     if (PremiumGiftingUtils.AnimationState.IDLE === ACTION) {
-      return _mod11326;
+      return _mod10357;
     } else if (PremiumGiftingUtils.AnimationState.LOOP === ACTION) {
-      return _mod11327;
+      return _mod10358;
     } else {
-      return _mod11328;
+      return _mod10359;
     }
   } else if (PremiumGiftStyles.CHEST === giftStyle) {
     if (PremiumGiftingUtils.AnimationState.IDLE === ACTION) {
-      return _mod11329;
+      return _mod10360;
     } else if (PremiumGiftingUtils.AnimationState.LOOP === ACTION) {
-      return _mod11330;
+      return _mod10361;
     } else {
-      return _mod11331;
+      return _mod10362;
     }
   } else if (PremiumGiftStyles.COFFEE === giftStyle) {
     if (PremiumGiftingUtils.AnimationState.IDLE === ACTION) {
-      return _mod11332;
+      return _mod10363;
     } else if (PremiumGiftingUtils.AnimationState.LOOP === ACTION) {
-      return _mod11333;
+      return _mod10364;
     } else {
-      return _mod11334;
+      return _mod10365;
     }
   } else if (PremiumGiftStyles.SEASONAL_STANDARD_BOX === giftStyle) {
     if (PremiumGiftingUtils.AnimationState.IDLE === ACTION) {
-      return _mod11335;
+      return _mod10366;
     } else if (PremiumGiftingUtils.AnimationState.LOOP === ACTION) {
-      return _mod11336;
+      return _mod10367;
     } else {
-      return _mod11337;
+      return _mod10368;
     }
   } else if (PremiumGiftStyles.SEASONAL_CAKE === giftStyle) {
     if (PremiumGiftingUtils.AnimationState.IDLE === ACTION) {
-      return _mod11338;
+      return _mod10369;
     } else if (PremiumGiftingUtils.AnimationState.LOOP === ACTION) {
-      return _mod11339;
+      return _mod10370;
     } else {
-      return _mod11340;
+      return _mod10371;
     }
   } else if (PremiumGiftStyles.SEASONAL_CHEST === giftStyle) {
     if (PremiumGiftingUtils.AnimationState.IDLE === ACTION) {
-      return _mod11341;
+      return _mod10372;
     } else if (PremiumGiftingUtils.AnimationState.LOOP === ACTION) {
-      return _mod11342;
+      return _mod10373;
     } else {
-      return _mod11343;
+      return _mod10374;
     }
   } else if (PremiumGiftStyles.SEASONAL_COFFEE === giftStyle) {
     if (PremiumGiftingUtils.AnimationState.IDLE === ACTION) {
-      return _mod11344;
+      return _mod10375;
     } else if (PremiumGiftingUtils.AnimationState.LOOP === ACTION) {
-      return _mod11345;
+      return _mod10376;
     } else {
-      return _mod11346;
+      return _mod10377;
     }
   } else {
     if (PremiumGiftStyles.SNOWGLOBE !== giftStyle) {

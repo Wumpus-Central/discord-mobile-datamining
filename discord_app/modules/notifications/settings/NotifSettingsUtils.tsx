@@ -1,11 +1,11 @@
-// === Module 15156: settings/NotifSettingsUtils ===
+// === Module 15268: settings/NotifSettingsUtils ===
 
-// Module 15156 (settings/NotifSettingsUtils)
+// Module 15268 (settings/NotifSettingsUtils)
 import user_settings_UserSettingsUtils from "user_settings/UserSettingsUtils" /* 1234 */;
-import notification_settings from "notification_settings" /* 15158 */;
+import notification_settings from "notification_settings" /* 15270 */;
 import UserSettingsProtoStore from "UserSettingsProtoStore" /* 1232 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
-import NotifSettingsProtoStore from "NotifSettingsProtoStore" /* 15157 */;
+import NotifSettingsProtoStore from "NotifSettingsProtoStore" /* 15269 */;
 
 const require = globalThis.__r;
 

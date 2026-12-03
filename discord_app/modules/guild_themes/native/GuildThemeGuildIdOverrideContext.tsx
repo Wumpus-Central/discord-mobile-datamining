@@ -1,6 +1,6 @@
-// === Module 5246: GuildThemeGuildIdOverrideContext ===
+// === Module 13588: GuildThemeGuildIdOverrideContext ===
 
-// Module 5246 (GuildThemeGuildIdOverrideContext)
+// Module 13588 (GuildThemeGuildIdOverrideContext)
 import noop from "module_19" /* 19 */;
 
 const context = noop.createContext(undefined);

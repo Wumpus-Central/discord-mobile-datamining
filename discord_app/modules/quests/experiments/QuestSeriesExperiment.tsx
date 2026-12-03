@@ -1,6 +1,6 @@
-// === Module 9924: QuestSeriesExperiment ===
+// === Module 9758: QuestSeriesExperiment ===
 
-// Module 9924 (QuestSeriesExperiment)
+// Module 9758 (QuestSeriesExperiment)
 import ApexExperiment from "ApexExperiment" /* 1452 */;
 import size from "module_2" /* 2 */;
 

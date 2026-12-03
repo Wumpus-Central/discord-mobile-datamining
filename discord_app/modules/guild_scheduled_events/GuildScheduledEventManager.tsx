@@ -1,11 +1,11 @@
-// === Module 8606: GuildScheduledEventManager ===
+// === Module 9158: GuildScheduledEventManager ===
 
-// Module 8606 (GuildScheduledEventManager)
-import GuildScheduledEventsActionCreatorsDefault from "GuildScheduledEventsActionCreators" /* 8480 */;
+// Module 9158 (GuildScheduledEventManager)
+import GuildScheduledEventsActionCreatorsDefault from "GuildScheduledEventsActionCreators" /* 9042 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
-import SelectedGuildStore from "SelectedGuildStore" /* 5077 */;
-import GuildScheduledEventStore from "GuildScheduledEventStore" /* 5776 */;
-import AutomaticLifecycleManager from "AutomaticLifecycleManager" /* 7476 */;
+import SelectedGuildStore from "SelectedGuildStore" /* 5184 */;
+import GuildScheduledEventStore from "GuildScheduledEventStore" /* 5780 */;
+import AutomaticLifecycleManager from "AutomaticLifecycleManager" /* 7519 */;
 
 let require = fn;
 function getGuildEventsForCurrentUser() {

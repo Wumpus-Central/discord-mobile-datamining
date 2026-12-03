@@ -1,7 +1,7 @@
-// === Module 18443: MemberSafetyPageTypes ===
+// === Module 18610: MemberSafetyPageTypes ===
 
-// Module 18443 (MemberSafetyPageTypes)
-import MemberVerificationTypes from "MemberVerificationTypes" /* 5080 */;
+// Module 18610 (MemberSafetyPageTypes)
+import MemberVerificationTypes from "MemberVerificationTypes" /* 5187 */;
 import size from "module_2" /* 2 */;
 
 const obj = { ALL_MEMBERS: "ALL_MEMBERS" };

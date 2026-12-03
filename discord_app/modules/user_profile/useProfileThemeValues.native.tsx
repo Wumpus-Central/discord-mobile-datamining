@@ -1,10 +1,10 @@
-// === Module 7535: useProfileThemeValues ===
+// === Module 7595: useProfileThemeValues ===
 
-// Module 7535 (useProfileThemeValues)
+// Module 7595 (useProfileThemeValues)
 import _mod19 from "module_19" /* 19 */;
 import shims from "shims" /* 574 */;
 import nativeDefault from "native" /* 575 */;
-import AccessibilityStore from "AccessibilityStore" /* 5045 */;
+import AccessibilityStore from "AccessibilityStore" /* 5152 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;

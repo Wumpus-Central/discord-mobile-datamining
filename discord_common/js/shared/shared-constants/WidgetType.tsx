@@ -1,6 +1,6 @@
-// === Module 6171: WidgetType ===
+// === Module 7749: WidgetType ===
 
-// Module 6171 (WidgetType)
+// Module 7749 (WidgetType)
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("../discord_common/js/shared/shared-constants/WidgetType.tsx");

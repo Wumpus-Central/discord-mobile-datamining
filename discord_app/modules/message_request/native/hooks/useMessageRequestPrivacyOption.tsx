@@ -1,19 +1,19 @@
-// === Module 15324: useMessageRequestPrivacyOption ===
+// === Module 15026: useMessageRequestPrivacyOption ===
 
-// Module 15324 (useMessageRequestPrivacyOption)
-import UserSettings from "UserSettings" /* 4869 */;
-import UserSettingsUtils from "UserSettingsUtils" /* 7352 */;
-import useIsStricterMessageRequestsDefault from "useIsStricterMessageRequests" /* 13437 */;
+// Module 15026 (useMessageRequestPrivacyOption)
+import UserSettings from "UserSettings" /* 4976 */;
+import UserSettingsUtils from "UserSettingsUtils" /* 7264 */;
+import useIsStricterMessageRequestsDefault from "useIsStricterMessageRequests" /* 13191 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
 function MessageRequestRestrictedGuildPrivacyOption(guild) {
   guild = guild.guild;
   const id = guild.id;
-  let MessageRequestRestrictedGuildIds = id(4869).MessageRequestRestrictedGuildIds;
+  let MessageRequestRestrictedGuildIds = id(4976).MessageRequestRestrictedGuildIds;
   const setting = MessageRequestRestrictedGuildIds.useSetting();
   const hasItem = setting.includes(id);
-  const RestrictedGuildIds = id(4869).RestrictedGuildIds;
+  const RestrictedGuildIds = id(4976).RestrictedGuildIds;
   const setting1 = RestrictedGuildIds.useSetting();
   const hasItem1 = setting1.includes(guild.id);
   items = [id];
@@ -39,7 +39,7 @@ function MessageRequestRestrictedGuildPrivacyOption(guild) {
   obj.value = tmp5;
   obj.onValueChange = callback;
   obj.disabled = hasItem1;
-  return jsx(id(7549).ActionSheetSwitchRow, { label: null, subLabel: null, value: null, onValueChange: null, disabled: null });
+  return jsx(id(7609).ActionSheetSwitchRow, { label: null, subLabel: null, value: null, onValueChange: null, disabled: null });
 }
 const jsx = fn(21).jsx;
 const size = fn(2);

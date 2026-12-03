@@ -1,18 +1,18 @@
-// === Module 16731: QuestBottomSheetHooks ===
+// === Module 16897: QuestBottomSheetHooks ===
 
-// Module 16731 (QuestBottomSheetHooks)
-import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5258 */;
-import QuestTypes from "QuestTypes" /* 6875 */;
-import AdCreativeType from "AdCreativeType" /* 6879 */;
-import AnalyticsTypes from "AnalyticsTypes" /* 8394 */;
-import captureAdUserAction from "captureAdUserAction" /* 9859 */;
-import captureAdUserActionTypes from "captureAdUserActionTypes" /* 9863 */;
-import openVideoQuestModalDefault from "openVideoQuestModal" /* 16732 */;
+// Module 16897 (QuestBottomSheetHooks)
+import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5579 */;
+import QuestTypes from "QuestTypes" /* 6015 */;
+import AdCreativeType from "AdCreativeType" /* 6019 */;
+import captureAdUserAction from "captureAdUserAction" /* 9627 */;
+import AnalyticsTypes from "AnalyticsTypes" /* 9639 */;
+import captureAdUserActionTypes from "captureAdUserActionTypes" /* 9728 */;
+import openVideoQuestModalDefault from "openVideoQuestModal" /* 16898 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
-const QuestDockMode = fn(6872).QuestDockMode;
+const QuestDockMode = fn(6012).QuestDockMode;
 const size = fn(2);
 const result = size.fileFinishedImporting("modules/quests/native/QuestBottomSheet/QuestBottomSheetHooks.tsx");
 
@@ -114,7 +114,7 @@ export function useMobileActivityPressHandler(questId) {
           const obj5 = { value, done: true };
           return obj5;
         } else {
-          const obj7 = { type: tmp4(9863).AdUserActionType.CLICK_INTERNAL, adCreativeType: tmp4(6879).AdCreativeType.QUEST, adCreativeId: closure_128_0, questContentCTA: tmp4(8394).QuestContentCTA.LAUNCH_MOBILE_ACTIVITY, surfaceId: tmp4(6875).QuestContent.QUEST_BOTTOM_SHEET, sourceQuestContent: closure_128_1, impressionId: null, questContentPosition: null };
+          const obj7 = { type: tmp4(9728).AdUserActionType.CLICK_INTERNAL, adCreativeType: tmp4(6019).AdCreativeType.QUEST, adCreativeId: closure_128_0, questContentCTA: tmp4(9639).QuestContentCTA.LAUNCH_MOBILE_ACTIVITY, surfaceId: tmp4(6015).QuestContent.QUEST_BOTTOM_SHEET, sourceQuestContent: closure_128_1, impressionId: null, questContentPosition: null };
           let id;
           if (closure_128_4 != null) {
             id = closure_128_4.getId();
@@ -125,7 +125,7 @@ export function useMobileActivityPressHandler(questId) {
             questContentPosition = closure_128_4.getQuestContentPosition();
           }
           obj7.questContentPosition = questContentPosition;
-          tmp4(9859).captureAdUserAction(obj7);
+          tmp4(9627).captureAdUserAction(obj7);
           dependencyMap = 3;
           return { value: "JSON", done: "JSON" };
         }

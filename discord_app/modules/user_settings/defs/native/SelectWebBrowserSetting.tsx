@@ -1,52 +1,28 @@
-// === Module 17106: SelectWebBrowserSetting ===
+// === Module 17274: SelectWebBrowserSetting ===
 
-// Module 17106 (SelectWebBrowserSetting)
+// Module 17274 (SelectWebBrowserSetting)
 import ConstantsIOS from "ConstantsIOS" /* 1091 */;
 import util from "util" /* 1112 */;
-import PlatformUtils from "PlatformUtils" /* 1380 */;
-import BrowserManager from "BrowserManager" /* 5755 */;
-import SettingsConstants from "SettingsConstants" /* 9556 */;
-import SettingBuilders from "SettingBuilders" /* 11972 */;
+import BrowserManager from "BrowserManager" /* 5888 */;
+import SettingsConstants from "SettingsConstants" /* 8375 */;
+import SettingBuilders from "SettingBuilders" /* 11617 */;
 import size from "module_2" /* 2 */;
 
 function useWebBrowserSettingOptions() {
-  let CHROME = dependencyMap;
   items = [];
-  const browserManagerIsChromeInstalled = BrowserManager.useBrowserManagerIsChromeInstalled();
-  if (obj2.useBrowserManagerSupportsInAppBrowser()) {
-    const obj3 = { label: null, value: null };
+  if (obj.useBrowserManagerSupportsInAppBrowser()) {
+    const obj2 = { label: null, value: null };
     const intl = util.intl;
-    obj3.label = intl.string(util.t.YayR6P);
-    obj3.value = ConstantsIOS.WebBrowserType.IN_APP;
-    items.push(obj3);
+    obj2.label = intl.string(util.t.YayR6P);
+    obj2.value = ConstantsIOS.WebBrowserType.IN_APP;
+    items.push(obj2);
   }
-  obj2 = BrowserManager;
-  if (!tmpResult.isAndroid()) {
-    const obj4 = { label: null, value: null };
-    const intl2 = util.intl;
-    obj4.label = intl2.string(util.t.kEfv89);
-    obj4.value = ConstantsIOS.WebBrowserType.SAFARI;
-    items.push(obj4);
-  }
-  if (!browserManagerIsChromeInstalled) {
-    return items;
-  } else {
-    const tmpResult2 = PlatformUtils;
-    const intl3 = util.intl;
-    const string = intl3.string;
-    let t = util.t;
-    if (isAndroidResult) {
-      let stringResult = string(t.kEfv89);
-    } else {
-      stringResult = string(t.FfjVVt);
-    }
-    const obj5 = { label: stringResult, value: null };
-    CHROME = ConstantsIOS.WebBrowserType.CHROME;
-    obj5.value = CHROME;
-    t = items.push(obj5);
-    isAndroidResult = PlatformUtils.isAndroid();
-  }
-  tmpResult = PlatformUtils;
+  const obj3 = { label: null, value: null };
+  const intl2 = util.intl;
+  obj3.label = intl2.string(util.t.kEfv89);
+  obj3.value = ConstantsIOS.WebBrowserType.EXTERNAL;
+  items.push(obj3);
+  return items;
 }
 const radio = SettingBuilders.createRadio({
   hideTitle: true,

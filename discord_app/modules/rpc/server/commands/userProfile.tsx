@@ -1,10 +1,10 @@
-// === Module 15931: commands/userProfile ===
+// === Module 16079: commands/userProfile ===
 
-// Module 15931 (commands/userProfile)
-import validateEmbeddedAppFrameDefault from "validateEmbeddedAppFrame" /* 15874 */;
-import createSocketGateDefault from "createSocketGate" /* 15897 */;
-import getFrameProfileContextDefault from "getFrameProfileContext" /* 15932 */;
-import userProfile from "userProfile" /* 15933 */;
+// Module 16079 (commands/userProfile)
+import validateEmbeddedAppFrameDefault from "validateEmbeddedAppFrame" /* 16021 */;
+import createSocketGateDefault from "createSocketGate" /* 16045 */;
+import getFrameProfileContextDefault from "getFrameProfileContext" /* 16080 */;
+import userProfile from "userProfile" /* 16081 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 
 require = fn;
@@ -109,9 +109,9 @@ let closure_6 = async function _openUserProfileForSocket(arg0) {
 const RPCCommands = fn(1071).RPCCommands;
 let closure_4 = createSocketGateDefault({ cooldownMs: 1000 });
 let obj = {};
-const CONTEXT_MENU_ICON_NAMES = fn(15881);
+const CONTEXT_MENU_ICON_NAMES = fn(16028);
 obj[RPCCommands.OPEN_USER_PROFILE] = CONTEXT_MENU_ICON_NAMES.createRPCCommand(RPCCommands.OPEN_USER_PROFILE, {
-  scope: fn(5798).RPC_EMBEDDED_APP_SCOPE,
+  scope: fn(5828).RPC_EMBEDDED_APP_SCOPE,
   handler(socket) {
     return openUserProfileForSocket(socket.socket, socket.args.user_id);
   }

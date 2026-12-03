@@ -1,6 +1,6 @@
-// === Module 8853: NativePortalFromNativeModule ===
+// === Module 8810: NativePortalFromNativeModule ===
 
-// Module 8853 (NativePortalFromNativeModule)
+// Module 8810 (NativePortalFromNativeModule)
 import _mod17 from "module_17" /* 17 */;
 import size from "module_2" /* 2 */;
 

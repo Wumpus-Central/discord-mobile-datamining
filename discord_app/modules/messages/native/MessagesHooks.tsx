@@ -1,26 +1,26 @@
-// === Module 11978: MessagesHooks ===
+// === Module 11623: MessagesHooks ===
 
-// Module 11978 (MessagesHooks)
+// Module 11623 (MessagesHooks)
 import applyDefault from "apply" /* 12 */;
 import discord_common_shallowEqual from "discord_common/shallowEqual" /* 558 */;
 import GlobalUtils from "GlobalUtils" /* 1256 */;
-import InviteTypeUtils from "InviteTypeUtils" /* 5775 */;
-import ApplicationActionCreatorsDefault from "ApplicationActionCreators" /* 6972 */;
-import messages_MessagesUtils from "messages/MessagesUtils" /* 9090 */;
-import ChannelInfoActionCreators from "ChannelInfoActionCreators" /* 11979 */;
-import ChatUpdatesQueueDefault from "ChatUpdatesQueue" /* 11980 */;
+import InviteTypeUtils from "InviteTypeUtils" /* 5779 */;
+import ApplicationActionCreatorsDefault from "ApplicationActionCreators" /* 7567 */;
+import messages_MessagesUtils from "messages/MessagesUtils" /* 11280 */;
+import ChannelInfoActionCreators from "ChannelInfoActionCreators" /* 11624 */;
+import ChatUpdatesQueueDefault from "ChatUpdatesQueue" /* 11625 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
-import VoiceChannelStartTimeStore from "VoiceChannelStartTimeStore" /* 11925 */;
-import GuildAvailabilityStore from "GuildAvailabilityStore" /* 6167 */;
-import GuildStore from "GuildStore" /* 4915 */;
-import PresenceStore from "PresenceStore" /* 6015 */;
+import VoiceChannelStartTimeStore from "VoiceChannelStartTimeStore" /* 11576 */;
+import GuildAvailabilityStore from "GuildAvailabilityStore" /* 6005 */;
+import GuildStore from "GuildStore" /* 5022 */;
+import PresenceStore from "PresenceStore" /* 5535 */;
 
 const require = globalThis.__r;
 
 require = fn;
 const findNodeHandle = fn(17).findNodeHandle;
-let closure_7 = fn(9091).updateShouldShowJumpToPresentButton;
+let closure_7 = fn(9832).updateShouldShowJumpToPresentButton;
 const size = fn(2);
 let result = size.fileFinishedImporting("modules/messages/native/MessagesHooks.tsx");
 

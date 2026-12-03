@@ -1,8 +1,8 @@
-// === Module 2155: utils/StringUtils ===
+// === Module 2156: utils/StringUtils ===
 
-// Module 2155 (utils/StringUtils)
-import _mod2156 from "module_2156" /* 2156 */;
-import DOMUtils from "DOMUtils" /* 2157 */;
+// Module 2156 (utils/StringUtils)
+import _mod2157 from "module_2157" /* 2157 */;
+import DOMUtils from "DOMUtils" /* 2158 */;
 import size from "module_2" /* 2 */;
 
 const re2 = /[\u0300-\u036f]/g;
@@ -20,7 +20,7 @@ if (null == String.prototype.normalize) {
   let fullNormalize = (arg0) => arg0;
 } else {
   fullNormalize = function fullNormalize(str) {
-    closure_0 = _mod2156;
+    closure_0 = _mod2157;
     dependencyMap = "";
     items = [...str.normalize("NFD")];
     const item = items.forEach((item) => {

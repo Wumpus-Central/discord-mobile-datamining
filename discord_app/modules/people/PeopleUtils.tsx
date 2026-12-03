@@ -1,12 +1,12 @@
-// === Module 11360: PeopleUtils ===
+// === Module 10397: PeopleUtils ===
 
-// Module 11360 (PeopleUtils)
+// Module 10397 (PeopleUtils)
 import DispatcherDefault from "Dispatcher" /* 572 */;
-import UserUtilsDefault from "UserUtils" /* 5100 */;
-import RelationshipActionCreatorsDefault from "RelationshipActionCreators" /* 7851 */;
-import GameRelationshipActionCreatorsDefault from "GameRelationshipActionCreators" /* 11361 */;
-import AcceptFriendRequestModalActionCreators from "AcceptFriendRequestModalActionCreators" /* 11362 */;
-import RelationshipStore from "RelationshipStore" /* 4986 */;
+import UserUtilsDefault from "UserUtils" /* 5207 */;
+import RelationshipActionCreatorsDefault from "RelationshipActionCreators" /* 7916 */;
+import GameRelationshipActionCreatorsDefault from "GameRelationshipActionCreators" /* 10398 */;
+import AcceptFriendRequestModalActionCreators from "AcceptFriendRequestModalActionCreators" /* 10399 */;
+import RelationshipStore from "RelationshipStore" /* 5093 */;
 
 require = fn;
 const AbortCodes = fn(1071).AbortCodes;

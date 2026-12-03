@@ -1,11 +1,11 @@
-// === Module 13706: AddPhoneScreens ===
+// === Module 13464: AddPhoneScreens ===
 
-// Module 13706 (AddPhoneScreens)
+// Module 13464 (AddPhoneScreens)
 import nativeDefault from "native" /* 575 */;
-import RunAfterInteractionsUtils from "RunAfterInteractionsUtils" /* 7395 */;
-import AddPhoneDefault from "AddPhone" /* 7401 */;
-import PhoneActionCreators from "PhoneActionCreators" /* 7402 */;
-import ContactSyncModalActionCreators from "ContactSyncModalActionCreators" /* 13678 */;
+import RunAfterInteractionsUtils from "RunAfterInteractionsUtils" /* 7307 */;
+import AddPhoneDefault from "AddPhone" /* 7314 */;
+import PhoneActionCreators from "PhoneActionCreators" /* 7315 */;
+import ContactSyncModalActionCreators from "ContactSyncModalActionCreators" /* 13436 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
@@ -16,13 +16,13 @@ const PhoneActionCreatorsDefault = PhoneActionCreators;
 
 require = fn;
 const View = fn(17).View;
-const useContactSyncModalStore = fn(13679).useContactSyncModalStore;
+const useContactSyncModalStore = fn(13437).useContactSyncModalStore;
 const jsxProd = fn(21);
 ({ jsx: closure_9, jsxs: closure_10 } = jsxProd);
-const createStyles = fn(5044);
-let obj2 = { container: { paddingTop: fn(5598).NAV_BAR_HEIGHT + 32 }, redesignContainer: null, header: null, title: null, subtitle: null };
-let obj3 = { paddingTop: fn(5598).NAV_BAR_HEIGHT + 32 };
-obj2.redesignContainer = { flex: 1, backgroundColor: nativeDefault.colors.BACKGROUND_BASE_LOW, paddingTop: fn(5598).NAV_BAR_HEIGHT + 32 };
+const createStyles = fn(5151);
+let obj2 = { container: { paddingTop: fn(6842).NAV_BAR_HEIGHT + 32 }, redesignContainer: null, header: null, title: null, subtitle: null };
+let obj3 = { paddingTop: fn(6842).NAV_BAR_HEIGHT + 32 };
+obj2.redesignContainer = { flex: 1, backgroundColor: nativeDefault.colors.BACKGROUND_BASE_LOW, paddingTop: fn(6842).NAV_BAR_HEIGHT + 32 };
 obj2.header = { alignItems: "center" };
 obj2.title = { textAlign: "center" };
 obj2.subtitle = { marginTop: 8, lineHeight: 18, textAlign: "center" };

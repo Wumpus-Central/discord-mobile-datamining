@@ -1,7 +1,7 @@
-// === Module 14289: conjureProjectGroups ===
+// === Module 14309: conjureProjectGroups ===
 
-// Module 14289 (conjureProjectGroups)
-import conjureServerProject from "conjureServerProject" /* 7576 */;
+// Module 14309 (conjureProjectGroups)
+import conjureServerProject from "conjureServerProject" /* 5337 */;
 import size from "module_2" /* 2 */;
 
 let result = size.fileFinishedImporting("modules/conjure/project_groups/conjureProjectGroups.tsx");

@@ -1,6 +1,6 @@
-// === Module 13472: ? ===
+// === Module 13226: ? ===
 
-// Module 13472
+// Module 13226
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("../discord_assets/assets/mana/asset-library/generated/MailboxIllocon-2x.png.js");

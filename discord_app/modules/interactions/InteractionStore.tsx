@@ -1,15 +1,15 @@
-// === Module 8245: InteractionStore ===
+// === Module 8324: InteractionStore ===
 
-// Module 8245 (InteractionStore)
+// Module 8324 (InteractionStore)
 import initializeDefault from "initialize" /* 504 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import DurationsDefault from "Durations" /* 1088 */;
-import InteractionTypes from "InteractionTypes" /* 6401 */;
-import interactions_InteractionTypes from "interactions/InteractionTypes" /* 6402 */;
-import MessageActionCreatorsDefault from "MessageActionCreators" /* 8246 */;
+import MessageActionCreatorsDefault from "MessageActionCreators" /* 5969 */;
+import InteractionTypes from "InteractionTypes" /* 6083 */;
+import interactions_InteractionTypes from "interactions/InteractionTypes" /* 6084 */;
 import _slicedToArray from "module_32" /* 32 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
-import ChannelStore from "ChannelStore" /* 4893 */;
+import ChannelStore from "ChannelStore" /* 5000 */;
 
 require = fn;
 function deleteNonce(nonce) {
@@ -263,7 +263,7 @@ obj = {
   },
   INTERACTION_IFRAME_MODAL_CREATE: function handleIFrameModalCreate(applicationId) {
     const nonce = applicationId.nonce;
-    obj = { applicationId: applicationId.application.id, interactionId: applicationId.id, customId: applicationId.customId, channelId: applicationId.channelId, modalKey: "getGuild" };
+    obj = { applicationId: applicationId.application.id, interactionId: applicationId.id, customId: applicationId.customId, channelId: applicationId.channelId, modalKey: "getId" };
     if (null != nonce) {
       if (null != dependencyMap[nonce]) {
         const onSuccess = tmp16.onSuccess;

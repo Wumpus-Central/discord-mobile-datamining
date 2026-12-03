@@ -1,7 +1,7 @@
-// === Module 6845: WebAuthnErrorUtils ===
+// === Module 5834: WebAuthnErrorUtils ===
 
-// Module 6845 (WebAuthnErrorUtils)
-import V6OrEarlierAPIError from "V6OrEarlierAPIError" /* 5793 */;
+// Module 5834 (WebAuthnErrorUtils)
+import V6OrEarlierAPIError from "V6OrEarlierAPIError" /* 5823 */;
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/webauthn/WebAuthnErrorUtils.tsx");

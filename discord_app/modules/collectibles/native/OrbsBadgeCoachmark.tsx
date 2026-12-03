@@ -1,10 +1,10 @@
-// === Module 9854: OrbsBadgeCoachmark ===
+// === Module 14509: OrbsBadgeCoachmark ===
 
-// Module 9854 (OrbsBadgeCoachmark)
+// Module 14509 (OrbsBadgeCoachmark)
 import util from "util" /* 1112 */;
-import FastImageDefault from "FastImage" /* 5731 */;
-import useCoachmark from "useCoachmark" /* 9569 */;
-import _modDef9855 from "module_9855" /* 9855 */;
+import FastImageDefault from "FastImage" /* 5864 */;
+import useCoachmark from "useCoachmark" /* 11299 */;
+import _modDef14510 from "module_14510" /* 14510 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
@@ -12,7 +12,7 @@ function OrbsBadgeCoachmarkImg() {
   const tmp = closure_6();
   const obj = { style: tmp.coachmarkImageContainer, children: null };
   const obj2 = { source: null, style: null };
-  const obj3 = { uri: _modDef9855 };
+  const obj3 = { uri: _modDef14510 };
   obj2.source = obj3;
   obj2.style = tmp.coachmarkImage;
   obj.children = jsx(FastImageDefault, { source: null, style: null });
@@ -20,7 +20,7 @@ function OrbsBadgeCoachmarkImg() {
 }
 const View = fn(17).View;
 const jsx = fn(21).jsx;
-const createStyles = fn(5044);
+const createStyles = fn(5151);
 let closure_6 = createStyles.createStyles({ coachmarkImageContainer: { alignItems: "center", justifyContent: "center" }, coachmarkImage: { width: 80, height: 80 }, coachmarkDescription: { marginBottom: -10 } });
 const size = fn(2);
 const result = size.fileFinishedImporting("modules/collectibles/native/OrbsBadgeCoachmark.tsx");

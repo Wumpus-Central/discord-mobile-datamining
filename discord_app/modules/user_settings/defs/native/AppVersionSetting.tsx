@@ -1,20 +1,20 @@
-// === Module 17194: AppVersionSetting ===
+// === Module 17362: AppVersionSetting ===
 
-// Module 17194 (AppVersionSetting)
+// Module 17362 (AppVersionSetting)
 import util from "util" /* 1112 */;
-import CopyClientInfoSetting from "CopyClientInfoSetting" /* 17195 */;
+import CopyClientInfoSetting from "CopyClientInfoSetting" /* 17363 */;
 import ClientInfoUtils from "ClientInfoUtils" /* 1379 */;
 
 require = fn;
 const constants = ClientInfoUtils.getConstants();
-const SettingBuilders = fn(11972);
+const SettingBuilders = fn(11617);
 let obj = {
   useTitle: function useAppVersionSettingTitle() {
     const intl = util.intl;
     return intl.string(util.t.H66MEk);
   },
   parent: null,
-  IconComponent: fn(11664).ClydeIcon,
+  IconComponent: fn(10340).ClydeIcon,
   useTrailing: function useAppVersionSettingTrailing() {
     const clientInfoString = CopyClientInfoSetting.getClientInfoString(closure_3.ReleaseChannel);
     const obj2 = CopyClientInfoSetting;
@@ -28,7 +28,7 @@ let obj = {
     }
     return combined;
   },
-  usePredicate: fn(4869).DeveloperMode.useSetting
+  usePredicate: fn(4976).DeveloperMode.useSetting
 };
 const size = fn(2);
 const result = size.fileFinishedImporting("modules/user_settings/defs/native/AppVersionSetting.tsx");
@@ -39,7 +39,7 @@ export default SettingBuilders.createStatic({
     return intl.string(util.t.H66MEk);
   },
   parent: null,
-  IconComponent: fn(11664).ClydeIcon,
+  IconComponent: fn(10340).ClydeIcon,
   useTrailing: function useAppVersionSettingTrailing() {
     const clientInfoString = CopyClientInfoSetting.getClientInfoString(closure_3.ReleaseChannel);
     const obj2 = CopyClientInfoSetting;
@@ -53,5 +53,5 @@ export default SettingBuilders.createStatic({
     }
     return combined;
   },
-  usePredicate: fn(4869).DeveloperMode.useSetting
+  usePredicate: fn(4976).DeveloperMode.useSetting
 });

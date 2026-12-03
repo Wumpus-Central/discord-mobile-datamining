@@ -1,17 +1,17 @@
-// === Module 20372: NativeExperimentBridgeManager ===
+// === Module 20553: NativeExperimentBridgeManager ===
 
-// Module 20372 (NativeExperimentBridgeManager)
+// Module 20553 (NativeExperimentBridgeManager)
 import _mod17 from "module_17" /* 17 */;
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1257 */;
 import HTTPUtils from "HTTPUtils" /* 1286 */;
 import PlatformUtils from "PlatformUtils" /* 1380 */;
-import IOSAnchoredChatScrollerExperiment from "IOSAnchoredChatScrollerExperiment" /* 8340 */;
-import YYTextReplacementExperiment from "YYTextReplacementExperiment" /* 11765 */;
-import NotificationLoadMessagesExperimentDefault from "NotificationLoadMessagesExperiment" /* 20373 */;
-import LocaleStore from "LocaleStore" /* 2190 */;
+import IOSAnchoredChatScrollerExperiment from "IOSAnchoredChatScrollerExperiment" /* 9724 */;
+import YYTextReplacementExperiment from "YYTextReplacementExperiment" /* 11395 */;
+import NotificationLoadMessagesExperimentDefault from "NotificationLoadMessagesExperiment" /* 20554 */;
+import LocaleStore from "LocaleStore" /* 2191 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
-import MediaPlaybackExperiment_mod from "MediaPlaybackExperiment" /* 8883 */;
-import AutomaticLifecycleManager from "AutomaticLifecycleManager" /* 7476 */;
+import MediaPlaybackExperiment_mod from "MediaPlaybackExperiment" /* 8840 */;
+import AutomaticLifecycleManager from "AutomaticLifecycleManager" /* 7519 */;
 import size from "module_2" /* 2 */;
 
 function syncYYTextReplacementExperiment() {

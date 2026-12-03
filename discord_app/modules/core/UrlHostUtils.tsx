@@ -1,6 +1,6 @@
-// === Module 2159: UrlHostUtils ===
+// === Module 2160: UrlHostUtils ===
 
-// Module 2159 (UrlHostUtils)
+// Module 2160 (UrlHostUtils)
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/core/UrlHostUtils.tsx");

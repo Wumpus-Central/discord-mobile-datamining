@@ -1,9 +1,9 @@
-// === Module 11139: ContentInventoryOutboxStore ===
+// === Module 8696: ContentInventoryOutboxStore ===
 
-// Module 11139 (ContentInventoryOutboxStore)
+// Module 8696 (ContentInventoryOutboxStore)
 import initializeDefault from "initialize" /* 504 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
-import matchUtils from "matchUtils" /* 8757 */;
+import matchUtils from "matchUtils" /* 8697 */;
 
 require = fn;
 let map = new Map();

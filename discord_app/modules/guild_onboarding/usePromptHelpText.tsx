@@ -1,10 +1,10 @@
-// === Module 7484: usePromptHelpText ===
+// === Module 7527: usePromptHelpText ===
 
-// Module 7484 (usePromptHelpText)
-import ChannelStore from "ChannelStore" /* 4893 */;
-import GuildRoleStore from "GuildRoleStore" /* 4950 */;
-import PermissionStore from "PermissionStore" /* 4976 */;
-import RelationshipStore from "RelationshipStore" /* 4986 */;
+// Module 7527 (usePromptHelpText)
+import ChannelStore from "ChannelStore" /* 5000 */;
+import GuildRoleStore from "GuildRoleStore" /* 5057 */;
+import PermissionStore from "PermissionStore" /* 5083 */;
+import RelationshipStore from "RelationshipStore" /* 5093 */;
 import UserStore from "UserStore" /* 1388 */;
 
 const require = fn;

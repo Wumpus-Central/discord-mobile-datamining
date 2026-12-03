@@ -1,8 +1,8 @@
-// === Module 5205: ThemeAwareNitroWishlistingWumpusRive ===
+// === Module 5312: ThemeAwareNitroWishlistingWumpusRive ===
 
-// Module 5205 (ThemeAwareNitroWishlistingWumpusRive)
-import BaseRive from "BaseRive" /* 5113 */;
-import RiveErrorBoundary from "RiveErrorBoundary" /* 5166 */;
+// Module 5312 (ThemeAwareNitroWishlistingWumpusRive)
+import BaseRive from "BaseRive" /* 5220 */;
+import RiveErrorBoundary from "RiveErrorBoundary" /* 5273 */;
 import _objectWithoutProperties from "_objectWithoutProperties" /* 109 */;
 import noop from "module_19" /* 19 */;
 

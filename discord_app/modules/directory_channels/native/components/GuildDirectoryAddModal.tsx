@@ -1,20 +1,20 @@
-// === Module 13265: GuildDirectoryAddModal ===
+// === Module 13019: GuildDirectoryAddModal ===
 
-// Module 13265 (GuildDirectoryAddModal)
+// Module 13019 (GuildDirectoryAddModal)
 import discord_common_AnalyticsUtils from "discord_common/AnalyticsUtils" /* 1265 */;
-import useInitialValueDefault from "useInitialValue" /* 5623 */;
-import NavigatorHeader from "NavigatorHeader" /* 7192 */;
-import common_SafeAreaView from "common/SafeAreaView" /* 7481 */;
-import GuildDirectoryAddModalActionCreatorsDefault from "GuildDirectoryAddModalActionCreators" /* 13264 */;
+import useInitialValueDefault from "useInitialValue" /* 6620 */;
+import NavigatorHeader from "NavigatorHeader" /* 6784 */;
+import common_SafeAreaView from "common/SafeAreaView" /* 7524 */;
+import GuildDirectoryAddModalActionCreatorsDefault from "GuildDirectoryAddModalActionCreators" /* 13018 */;
 import noop from "module_19" /* 19 */;
 
 const require = globalThis.__r;
 
 require = fn;
-const GuildDirectoryCreate = fn(13266).GuildDirectoryCreate;
+const GuildDirectoryCreate = fn(13020).GuildDirectoryCreate;
 const jsx = fn(21).jsx;
-const createStyles = fn(5044);
-let obj2 = { safeArea: { marginTop: fn(5598).NAV_BAR_HEIGHT, flex: 1 } };
+const createStyles = fn(5151);
+let obj2 = { safeArea: { marginTop: fn(6842).NAV_BAR_HEIGHT, flex: 1 } };
 let closure_5 = createStyles.createStyles(obj2);
 const size = fn(2);
 const result = size.fileFinishedImporting("modules/directory_channels/native/components/GuildDirectoryAddModal.tsx");
@@ -37,7 +37,7 @@ export default function GuildDirectoryAddModal(arg0) {
       },
       render(arg0) {
         const merged = Object.assign(arg0);
-        return closure_1_4(closure_1_1(13267), {});
+        return closure_1_4(closure_1_1(13021), {});
       }
     };
     obj4[GuildDirectoryCreate.CREATE_OR_ADD] = obj5;
@@ -50,7 +50,7 @@ export default function GuildDirectoryAddModal(arg0) {
       },
       render(arg0) {
         const merged = Object.assign(arg0);
-        return closure_1_4(closure_1_1(13275), {});
+        return closure_1_4(closure_1_1(13029), {});
       }
     };
     const obj7 = {
@@ -61,7 +61,7 @@ export default function GuildDirectoryAddModal(arg0) {
       },
       render(arg0) {
         const merged = Object.assign(arg0);
-        return closure_1_4(closure_1_1(13275), {});
+        return closure_1_4(closure_1_1(13029), {});
       }
     };
     obj4[GuildDirectoryCreate.TEMPLATES] = {
@@ -72,7 +72,7 @@ export default function GuildDirectoryAddModal(arg0) {
       },
       render(arg0) {
         const merged = Object.assign(arg0);
-        return closure_1_4(closure_1_1(13279), {});
+        return closure_1_4(closure_1_1(13033), {});
       }
     };
     const obj8 = {
@@ -83,7 +83,7 @@ export default function GuildDirectoryAddModal(arg0) {
       },
       render(arg0) {
         const merged = Object.assign(arg0);
-        return closure_1_4(closure_1_1(13279), {});
+        return closure_1_4(closure_1_1(13033), {});
       }
     };
     obj4[GuildDirectoryCreate.CREATE] = {
@@ -94,7 +94,7 @@ export default function GuildDirectoryAddModal(arg0) {
       impressionName: discord_common_AnalyticsUtils.ImpressionNames.HUB_CREATE_GUILD_CUSTOMIZE,
       render(arg0) {
         const merged = Object.assign(arg0);
-        return closure_1_4(closure_1_1(13289), {});
+        return closure_1_4(closure_1_1(13043), {});
       }
     };
     obj3.screens = obj4;

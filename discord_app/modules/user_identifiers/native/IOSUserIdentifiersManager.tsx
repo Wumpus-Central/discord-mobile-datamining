@@ -1,11 +1,11 @@
-// === Module 19780: IOSUserIdentifiersManager ===
+// === Module 19957: IOSUserIdentifiersManager ===
 
-// Module 19780 (IOSUserIdentifiersManager)
+// Module 19957 (IOSUserIdentifiersManager)
 import SentryUtilsDefault from "SentryUtils" /* 1243 */;
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1257 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import UserStore from "UserStore" /* 1388 */;
-import AutomaticLifecycleManager from "AutomaticLifecycleManager" /* 7476 */;
+import AutomaticLifecycleManager from "AutomaticLifecycleManager" /* 7519 */;
 
 let require = fn;
 const NativeModules = fn(17).NativeModules;

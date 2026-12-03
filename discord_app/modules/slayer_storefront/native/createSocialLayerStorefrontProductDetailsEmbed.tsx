@@ -1,29 +1,29 @@
-// === Module 14528: createSocialLayerStorefrontProductDetailsEmbed ===
+// === Module 14620: createSocialLayerStorefrontProductDetailsEmbed ===
 
-// Module 14528 (createSocialLayerStorefrontProductDetailsEmbed)
+// Module 14620 (createSocialLayerStorefrontProductDetailsEmbed)
 import _mod17 from "module_17" /* 17 */;
 import util from "util" /* 1112 */;
 import PremiumConstants from "PremiumConstants" /* 1390 */;
-import PremiumUtilsDefault from "PremiumUtils" /* 2175 */;
-import _modDef4146 from "module_4146" /* 4146 */;
-import Constants from "Constants" /* 5777 */;
-import SlayerStorefrontUtils from "SlayerStorefrontUtils" /* 7589 */;
-import StorefrontUtils from "StorefrontUtils" /* 7594 */;
-import OrbCheckoutUtils from "OrbCheckoutUtils" /* 7598 */;
-import _modDef9456 from "module_9456" /* 9456 */;
-import socialLayerStorefrontEmbedPrice2 from "socialLayerStorefrontEmbedPrice" /* 11999 */;
-import SocialLayerStorefrontMobileEmbedExperiment from "SocialLayerStorefrontMobileEmbedExperiment" /* 12000 */;
-import getEmbedThemeColorsDefault from "getEmbedThemeColors" /* 12394 */;
-import CodedLinksConstants from "CodedLinksConstants" /* 12944 */;
-import isSocialLayerApplicationDefault from "isSocialLayerApplication" /* 13602 */;
-import getSocialLayerStorefrontSkuEmbedDetails from "getSocialLayerStorefrontSkuEmbedDetails" /* 14526 */;
-import socialLayerStorefrontEmbedColors from "socialLayerStorefrontEmbedColors" /* 14527 */;
-import ApplicationStore from "ApplicationStore" /* 2166 */;
-import UserProfileStore from "UserProfileStore" /* 6164 */;
-import WishlistStore from "WishlistStore" /* 11118 */;
+import PremiumUtilsDefault from "PremiumUtils" /* 2176 */;
+import _modDef4223 from "module_4223" /* 4223 */;
+import Constants from "Constants" /* 5781 */;
+import SlayerStorefrontUtils from "SlayerStorefrontUtils" /* 7651 */;
+import StorefrontUtils from "StorefrontUtils" /* 7656 */;
+import OrbCheckoutUtils from "OrbCheckoutUtils" /* 7660 */;
+import getEmbedThemeColorsDefault from "getEmbedThemeColors" /* 8335 */;
+import _modDef8653 from "module_8653" /* 8653 */;
+import socialLayerStorefrontEmbedPrice2 from "socialLayerStorefrontEmbedPrice" /* 11645 */;
+import SocialLayerStorefrontMobileEmbedExperiment from "SocialLayerStorefrontMobileEmbedExperiment" /* 11646 */;
+import CodedLinksConstants from "CodedLinksConstants" /* 12691 */;
+import isSocialLayerApplicationDefault from "isSocialLayerApplication" /* 13355 */;
+import getSocialLayerStorefrontSkuEmbedDetails from "getSocialLayerStorefrontSkuEmbedDetails" /* 14618 */;
+import socialLayerStorefrontEmbedColors from "socialLayerStorefrontEmbedColors" /* 14619 */;
+import ApplicationStore from "ApplicationStore" /* 2167 */;
+import UserProfileStore from "UserProfileStore" /* 7748 */;
+import WishlistStore from "WishlistStore" /* 8681 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
 import UserStore from "UserStore" /* 1388 */;
-import SKUStore from "SKUStore" /* 6361 */;
+import SKUStore from "SKUStore" /* 6533 */;
 import size from "module_2" /* 2 */;
 
 const Image = _mod17.Image;
@@ -118,7 +118,7 @@ export function createSocialLayerStorefrontProductDetailsEmbed(arg0) {
                 obj5.orbPriceText = StringResult;
                 let uri;
                 if (null != orbPriceFromPrices) {
-                  uri = Image.resolveAssetSource(_modDef9456).uri;
+                  uri = Image.resolveAssetSource(_modDef8653).uri;
                 }
                 obj5.orbIconUrl = uri;
                 ({ badgeText: obj14.overlayBadgeText, badgeIconUrl: obj14.overlayBadgeIconUrl } = socialLayerStorefrontSkuEmbedDetails);
@@ -128,7 +128,7 @@ export function createSocialLayerStorefrontProductDetailsEmbed(arg0) {
                 const tmpResult9 = socialLayerStorefrontEmbedColors;
                 obj5.backgroundColor = socialLayerStorefrontEmbedColors.getSocialLayerStorefrontEmbedColors(theme).backgroundColor;
                 obj5.showWishlistButton = true;
-                obj5.wishlistButtonIconUrl = Image.resolveAssetSource(importDefault(hasSkuIdResult ? 9791 : 11232)).uri;
+                obj5.wishlistButtonIconUrl = Image.resolveAssetSource(importDefault(hasSkuIdResult ? 8671 : 8669)).uri;
                 const intl5 = util.intl;
                 const t = util.t;
                 obj5.wishlistButtonAccessibilityLabel = intl5.string(hasSkuIdResult ? t["19b82d"] : t.Hcgz2S);
@@ -210,7 +210,7 @@ export function createSocialLayerStorefrontProductDetailsEmbed(arg0) {
                 if (result2) {
                   let stringResult = string(util.t.boqtTA);
                 } else {
-                  stringResult = string(_modDef4146.BKf0MM);
+                  stringResult = string(_modDef4223.BKf0MM);
                 }
                 obj6.acceptLabelText = stringResult;
                 let prop;

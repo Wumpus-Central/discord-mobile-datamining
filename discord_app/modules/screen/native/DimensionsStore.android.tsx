@@ -1,15 +1,15 @@
-// === Module 1497: DimensionsStore ===
+// === Module 1498: DimensionsStore ===
 
-// Module 1497 (DimensionsStore)
+// Module 1498 (DimensionsStore)
 import _mod17 from "module_17" /* 17 */;
 import ReactBatchUpdates from "ReactBatchUpdates" /* 1264 */;
-import useSafeAreaInsets from "useSafeAreaInsets" /* 1630 */;
-import AppEntryKey from "AppEntryKey" /* 1643 */;
-import readAppEntryWindowMetrics from "readAppEntryWindowMetrics" /* 2022 */;
-import useSystemKeyboardHeight from "useSystemKeyboardHeight" /* 2023 */;
-import subscribeToKeyboardUIStore from "subscribeToKeyboardUIStore" /* 1498 */;
+import useSafeAreaInsets from "useSafeAreaInsets" /* 1631 */;
+import AppEntryKey from "AppEntryKey" /* 1644 */;
+import readAppEntryWindowMetrics from "readAppEntryWindowMetrics" /* 2023 */;
+import useSystemKeyboardHeight from "useSystemKeyboardHeight" /* 2024 */;
+import subscribeToKeyboardUIStore from "subscribeToKeyboardUIStore" /* 1499 */;
 import module_560 from "module_560" /* 560 */;
-import SafeAreaStore from "SafeAreaStore" /* 1631 */;
+import SafeAreaStore from "SafeAreaStore" /* 1632 */;
 import size from "module_2" /* 2 */;
 
 function getDimensionsStoreStateForEntry(appEntryKey, arg1) {

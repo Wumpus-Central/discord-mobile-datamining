@@ -1,12 +1,12 @@
-// === Module 17736: useAppFrame ===
+// === Module 17904: useAppFrame ===
 
-// Module 17736 (useAppFrame)
+// Module 17904 (useAppFrame)
 import _mod17 from "module_17" /* 17 */;
 import nativeDefault from "native" /* 575 */;
-import useSafeAreaInsetsDefault from "useSafeAreaInsets" /* 1630 */;
-import DeviceUtils from "DeviceUtils" /* 5001 */;
-import useChatLayoutDefault from "useChatLayout" /* 5223 */;
-import createStyles from "createStyles" /* 5044 */;
+import useSafeAreaInsetsDefault from "useSafeAreaInsets" /* 1631 */;
+import DeviceUtils from "DeviceUtils" /* 5108 */;
+import useChatLayoutDefault from "useChatLayout" /* 5330 */;
+import createStyles from "createStyles" /* 5151 */;
 import size from "module_2" /* 2 */;
 
 const StyleSheet = _mod17.StyleSheet;
@@ -52,7 +52,15 @@ export default function useAppFrame() {
   if (flag) {
     flag = rect.right > 0;
   }
-  const obj3 = { insets: rect, hasFrame: flag, styles: null };
+  const obj3 = { insets: rect, hasFrame: flag, topGap: null, styles: null };
+  let num2 = 0;
+  if (flag) {
+    num2 = 0;
+    if (0 === rect.top) {
+      num2 = nativeDefault.space.PX_16;
+    }
+  }
+  obj3.topGap = num2;
   if (flag) {
     const obj4 = { container, content, body, border, topBorder };
     let obj5 = obj4;

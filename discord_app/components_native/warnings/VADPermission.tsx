@@ -1,9 +1,9 @@
-// === Module 19295: VADPermission ===
+// === Module 19476: VADPermission ===
 
-// Module 19295 (VADPermission)
+// Module 19476 (VADPermission)
 import util from "util" /* 1112 */;
-import common_AlertDefault from "common/Alert" /* 6119 */;
-import PermissionActionCreatorsDefault from "PermissionActionCreators" /* 19292 */;
+import common_AlertDefault from "common/Alert" /* 5702 */;
+import PermissionActionCreatorsDefault from "PermissionActionCreators" /* 19473 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;

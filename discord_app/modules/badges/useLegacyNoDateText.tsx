@@ -1,6 +1,6 @@
-// === Module 9877: useLegacyNoDateText ===
+// === Module 13723: useLegacyNoDateText ===
 
-// Module 9877 (useLegacyNoDateText)
+// Module 13723 (useLegacyNoDateText)
 import util from "util" /* 1112 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;

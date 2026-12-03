@@ -1,9 +1,9 @@
-// === Module 5720: handleURL ===
+// === Module 5853: handleURL ===
 
-// Module 5720 (handleURL)
+// Module 5853 (handleURL)
 import LoggerDefault from "Logger" /* 3 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
-import ActionSheetStore from "ActionSheetStore" /* 5259 */;
+import ActionSheetStore from "ActionSheetStore" /* 5580 */;
 
 const require = fn;
 function sanitizeURLPart(str) {
@@ -67,62 +67,57 @@ let closure_10 = async function _handleURL(arg0) {
           closure_131_10 = undefined;
           closure_131_5 = function openInBrowser() {
             if (null != obj.sanitizeUrl(closure_1_0)) {
-              let SAFARI = constants.SAFARI;
+              let EXTERNAL = constants.EXTERNAL;
               if (closure_1_0.startsWith("https:")) {
-                const browserManagerSelectedBrowser = closure_0(5755).getBrowserManagerSelectedBrowser();
-                let tmp10 = closure_1_1;
+                let EXTERNAL2 = closure_0(5888).getBrowserManagerSelectedBrowser();
+                let tmp9 = closure_1_1;
                 if (closure_1_1 == null) {
-                  tmp10 = browserManagerSelectedBrowser;
+                  tmp9 = EXTERNAL2;
                 }
-                let tmp11 = closure_1_3;
+                let tmp10 = closure_1_3;
                 if (closure_1_3) {
-                  tmp11 = tmp10 === constants.IN_APP;
+                  tmp10 = tmp9 === constants.IN_APP;
                 }
-                SAFARI = tmp10;
-                if (tmp11) {
-                  if (browserManagerSelectedBrowser !== constants.IN_APP) {
-                    SAFARI = browserManagerSelectedBrowser;
-                  } else {
-                    closure_0(1380).isIOS() ? constants.SAFARI : constants.CHROME;
-                    const tmp8Result = closure_0(1380);
+                EXTERNAL = tmp9;
+                if (tmp10) {
+                  if (EXTERNAL2 === constants.IN_APP) {
+                    EXTERNAL2 = constants.EXTERNAL;
                   }
+                  EXTERNAL = EXTERNAL2;
                 }
-                const obj3 = closure_0(5755);
+                const obj3 = closure_0(5888);
               }
-              if (constants.IN_APP === SAFARI) {
-                const result = closure_0(5755).browserManagerOpenUrl(closure_1_0, constants.IN_APP);
+              if (constants.IN_APP === EXTERNAL) {
+                const result = closure_0(5888).browserManagerOpenUrl(closure_1_0, constants.IN_APP);
                 result.catch(() => {
                   const intl = closure_2_0(1112).intl;
-                  closure_2_0(5725).presentFailedToast("" + intl.string(closure_2_0(1112).t.HryVrx) + " " + closure_1_0);
+                  closure_2_0(5858).presentFailedToast("" + intl.string(closure_2_0(1112).t.HryVrx) + " " + closure_1_0);
                 });
-                const obj7 = closure_0(5755);
+                const obj5 = closure_0(5888);
                 let isIOSResult = closure_0(1380).isIOS();
                 if (isIOSResult) {
                   isIOSResult = open.isOpen();
                 }
                 if (isIOSResult) {
-                  closure_1(5258).hideAllActionSheets();
-                  const tmpResult = closure_1(5258);
+                  closure_1(5579).hideAllActionSheets();
+                  const tmpResult = closure_1(5579);
                 }
-                const obj8 = closure_0(1380);
-              } else if (constants.CHROME === SAFARI) {
-                const result1 = closure_0(5755).browserManagerOpenUrl(closure_1_0, constants.CHROME);
+                const obj6 = closure_0(1380);
+              } else {
+                const EXTERNAL3 = constants.EXTERNAL;
+                const result1 = closure_0(5888).browserManagerOpenUrl(closure_1_0, constants.EXTERNAL);
                 result1.catch(() => {
                   const intl = closure_2_0(1112).intl;
-                  closure_2_0(5725).presentFailedToast("" + intl.string(closure_2_0(1112).t.HryVrx) + " " + closure_1_0);
+                  closure_2_0(5858).presentFailedToast("" + intl.string(closure_2_0(1112).t.HryVrx) + " " + closure_1_0);
                 });
-                const obj6 = closure_0(5755);
-              } else {
-                const SAFARI2 = constants.SAFARI;
-                const result2 = closure_0(5755).browserManagerOpenUrl(closure_1_0, constants.SAFARI);
-                const obj5 = closure_0(5755);
+                const obj4 = closure_0(5888);
               }
             } else {
               let intl = closure_0(1112).intl;
-              closure_0(5725).presentFailedToast(intl.string(closure_0(1112).t.XiqzAp));
-              const obj2 = closure_0(5725);
+              closure_0(5858).presentFailedToast(intl.string(closure_0(1112).t.XiqzAp));
+              const obj2 = closure_0(5858);
             }
-            obj = closure_1(2070);
+            obj = closure_1(2071);
           };
           c7 = 1;
           c8 = 1;
@@ -152,10 +147,10 @@ let closure_10 = async function _handleURL(arg0) {
               closure_131_6.pathname = closure_132_9(closure_131_6.pathname);
               closure_131_6.search = closure_132_9(closure_131_6.search);
               closure_131_6.hash = closure_132_9(closure_131_6.hash);
-              let obj7 = closure_132_1(closure_132_2[16]);
+              const obj7 = closure_132_1(closure_132_2[16]);
               closure_131_0 = closure_132_1(closure_132_2[16]).format(closure_131_6);
               c6 = 0;
-              let obj8 = closure_132_1(closure_132_2[16]);
+              const obj8 = closure_132_1(closure_132_2[16]);
             }
             payload = closure_132_1(closure_132_2[17])(closure_131_0).payload;
             let tmp47 = payload.type === closure_132_6.CHANNEL;
@@ -176,8 +171,8 @@ let closure_10 = async function _handleURL(arg0) {
                                   closure_0 = arg0;
                                   return new Promise((arg0) => {
                                     closure_0 = arg0;
-                                    const result = closure_2_1(5721).tryOpenUrlAsUniversalLink(closure_0);
-                                    const obj = closure_2_1(5721);
+                                    const result = closure_2_1(5854).tryOpenUrlAsUniversalLink(closure_0);
+                                    const obj = closure_2_1(5854);
                                     result.then(() => {
                                       logger.info("Universal link opened successfully.");
                                       closure_0(true);
@@ -216,7 +211,7 @@ let closure_10 = async function _handleURL(arg0) {
                   value: (function tryHandleCustomScheme(arg0) {
                                   let arr = arg0;
                                   closure_0 = arg0;
-                                  const iter = closure_0(5722).LINKING_SCHEMAS_VALUES[Symbol.iterator]();
+                                  const iter = closure_0(5855).LINKING_SCHEMAS_VALUES[Symbol.iterator]();
                                   while (iter !== undefined) {
                                     ({ regex, protocol } = nextResult);
                                     let match = regex.exec(arr);
@@ -240,9 +235,9 @@ let closure_10 = async function _handleURL(arg0) {
                                       logger.info("tryHandleCustomScheme", arr);
                                       let promise = new Promise((arg0) => {
                                         closure_0 = arg0;
-                                        const obj = closure_2_1(5721);
-                                        const tryOpenSchemeResult = closure_2_1(5721).tryOpenScheme(closure_0);
-                                        closure_2_1(5721).tryOpenScheme(closure_0).then(() => {
+                                        const obj = closure_2_1(5854);
+                                        const tryOpenSchemeResult = closure_2_1(5854).tryOpenScheme(closure_0);
+                                        closure_2_1(5854).tryOpenScheme(closure_0).then(() => {
                                           logger.info("Custom scheme opened successfully.");
                                           closure_0(true);
                                         }).catch(() => {
@@ -306,7 +301,7 @@ let closure_10 = async function _handleURL(arg0) {
                                     }
                                     return num;
                                   }
-                                  const iter = closure_0(5724).LINKING_WHITELIST_VALUES[Symbol.iterator]();
+                                  const iter = closure_0(5857).LINKING_WHITELIST_VALUES[Symbol.iterator]();
                                   const nextResult = iter.next();
                                   while (iter !== undefined) {
                                     regex = nextResult.regex;

@@ -1,15 +1,15 @@
-// === Module 19482: usePanelOpenState ===
+// === Module 19658: usePanelOpenState ===
 
-// Module 19482 (usePanelOpenState)
+// Module 19658 (usePanelOpenState)
 import ComponentDispatchUtils from "ComponentDispatchUtils" /* 1107 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
-import VoicePanelStore from "VoicePanelStore" /* 6966 */;
+import VoicePanelStore from "VoicePanelStore" /* 7901 */;
 
 const require = globalThis.__r;
 
 require = fn;
-const VoicePanelModes = fn(11792).VoicePanelModes;
+const VoicePanelModes = fn(11424).VoicePanelModes;
 const Constants = fn(1071);
 ({ ComponentActions: metroImportDefault, Routes: closure_8 } = Constants);
 let closure_9 = { code: "(function usePanelOpenStateTsx1(){let[connected]=this.__closure;return{connected:connected.get()};})" };
@@ -32,7 +32,7 @@ export default function usePanelOpenState(arg0, arg1, arg2, arg3) {
   usePanelOpenStateTsx1.__initData = tmp3;
   const items2 = [
     closure_10,
-    require("module_1708").scheduleOnRN,
+    require("module_1709").scheduleOnRN,
     function doCloseChannel() {
       state = VoicePanelStore.getState();
       return state.closeChannel(c0);
@@ -55,7 +55,7 @@ export default function usePanelOpenState(arg0, arg1, arg2, arg3) {
   usePanelOpenStateTsx2.__closure = items3;
   usePanelOpenStateTsx2.__workletHash = 9904230510523;
   usePanelOpenStateTsx2.__initData = tmp5;
-  const animatedReaction = require("module_1655").useAnimatedReaction(usePanelOpenStateTsx1, usePanelOpenStateTsx2);
+  const animatedReaction = require("module_1656").useAnimatedReaction(usePanelOpenStateTsx1, usePanelOpenStateTsx2);
   const items4 = [arg0, arg1, arg2, arg3];
   const effect = first.useEffect(() => {
     function componentActionOpen(channelId) {
@@ -88,16 +88,16 @@ export default function usePanelOpenState(arg0, arg1, arg2, arg3) {
       ComponentDispatch2.unsubscribe(constants.VOICE_PANEL_CLOSE, componentActionClose);
     };
   }, items4);
-  [first, closure_5] = first.useState(() => _undefined2(13836).getHistory().location.pathname);
+  [first, closure_5] = first.useState(() => _undefined2(14268).getHistory().location.pathname);
   const items5 = [arg0, first];
   const effect1 = first.useEffect(() => {
-    closure_0 = _undefined2(13836).addRouteChangeListener((pathname) => {
+    closure_0 = _undefined2(14268).addRouteChangeListener((pathname) => {
       if (first !== pathname.pathname) {
         closure_1_5(tmp);
         const obj2 = { path: null };
-        const RouteParam = c0(5095).RouteParam;
-        const obj = c0(5082);
-        const RouteParam2 = c0(5095).RouteParam;
+        const RouteParam = c0(5202).RouteParam;
+        const obj = c0(5189);
+        const RouteParam2 = c0(5202).RouteParam;
         obj2.path = closure_2_8.CHANNEL(RouteParam.guildId(), RouteParam2.channelId());
         const matchPathResult = obj.matchPath(pathname.pathname, obj2);
         const guildIdResult = RouteParam.guildId();
@@ -107,10 +107,10 @@ export default function usePanelOpenState(arg0, arg1, arg2, arg3) {
             tmp2 = matchPathResult.params.channelId === closure_0;
           }
           if (!tmp2) {
-            c1(9999)();
+            c1(9802)();
           }
         }
-        obj3 = c0(13829);
+        obj3 = c0(14261);
       }
     });
     return () => {

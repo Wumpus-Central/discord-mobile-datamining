@@ -1,47 +1,47 @@
-// === Module 14519: GuildProfileInvite ===
+// === Module 14611: GuildProfileInvite ===
 
-// Module 14519 (GuildProfileInvite)
+// Module 14611 (GuildProfileInvite)
 import SnowflakeUtilsDefault from "SnowflakeUtils" /* 11 */;
 import nativeDefault from "native" /* 575 */;
 import utils_ColorUtils from "utils/ColorUtils" /* 1089 */;
 import util from "util" /* 1112 */;
 import AvatarUtilsDefault from "AvatarUtils" /* 1414 */;
-import getDevicePixelRatioDefault from "getDevicePixelRatio" /* 2024 */;
-import GuildRoleUtils from "GuildRoleUtils" /* 4954 */;
-import RoleIconUtils from "RoleIconUtils" /* 7538 */;
-import RowGeneratorStyleSheet from "RowGeneratorStyleSheet" /* 8229 */;
-import getEmbedThemeColorsDefault from "getEmbedThemeColors" /* 12394 */;
+import getDevicePixelRatioDefault from "getDevicePixelRatio" /* 2025 */;
+import GuildRoleUtils from "GuildRoleUtils" /* 5061 */;
+import RoleIconUtils from "RoleIconUtils" /* 7598 */;
+import RowGeneratorStyleSheet from "RowGeneratorStyleSheet" /* 8308 */;
+import getEmbedThemeColorsDefault from "getEmbedThemeColors" /* 8335 */;
 import _slicedToArray from "module_32" /* 32 */;
-import LocaleStore from "LocaleStore" /* 2190 */;
+import LocaleStore from "LocaleStore" /* 2191 */;
 
 require = fn;
-const CodedLinkExtendedType = fn(12944).CodedLinkExtendedType;
+const CodedLinkExtendedType = fn(12691).CodedLinkExtendedType;
 const GuildFeatures = fn(1071).GuildFeatures;
-const InviteTypes = fn(5777).InviteTypes;
+const InviteTypes = fn(5781).InviteTypes;
 const size = fn(2);
 let result = size.fileFinishedImporting("modules/messages/native/renderer/row_data/embeds/coded_links/invite/GuildProfileInvite.tsx");
 
 export function createGuildProfileInvite(invite, theme) {
   const tmp3 = getEmbedThemeColorsDefault(theme);
-  const guildProfileFromInvite = id(7013).buildGuildProfileFromInvite(invite);
-  let obj = id(7013);
-  let obj2 = id(5051);
+  const guildProfileFromInvite = id(6565).buildGuildProfileFromInvite(invite);
+  let obj = id(6565);
+  let obj2 = id(5158);
   const unsafe_rawColors = nativeDefault.unsafe_rawColors;
   let fromGuildProfileResult = null;
-  const isThemeDarkResult = id(5051).isThemeDark(theme);
+  const isThemeDarkResult = id(5158).isThemeDark(theme);
   if (null != guildProfileFromInvite) {
-    fromGuildProfileResult = tmp4(4907).fromGuildProfile(guildProfileFromInvite);
-    const tmp4Result = tmp4(4907);
+    fromGuildProfileResult = tmp4(5014).fromGuildProfile(guildProfileFromInvite);
+    const tmp4Result = tmp4(5014);
   }
-  const tmp7 = id(5051).isThemeDark(theme) ? unsafe_rawColors.PRIMARY_660 : unsafe_rawColors.PRIMARY_160;
-  let profilePrimaryColor = id(8731).getProfilePrimaryColor(guildProfileFromInvite);
-  const tmp4Result10 = id(8731);
+  const tmp7 = id(5158).isThemeDark(theme) ? unsafe_rawColors.PRIMARY_660 : unsafe_rawColors.PRIMARY_160;
+  let profilePrimaryColor = id(9273).getProfilePrimaryColor(guildProfileFromInvite);
+  const tmp4Result10 = id(9273);
   if (profilePrimaryColor == null) {
     profilePrimaryColor = tmp7;
   }
-  const tmp4Result11 = id(8729);
+  const tmp4Result11 = id(9271);
   let memberCount;
-  [tmp11, tmp12] = id(8729).getBackgroundForProfile(theme, profilePrimaryColor);
+  [tmp11, tmp12] = id(9271).getBackgroundForProfile(theme, profilePrimaryColor);
   if (guildProfileFromInvite != null) {
     memberCount = guildProfileFromInvite.memberCount;
   }
@@ -72,8 +72,8 @@ export function createGuildProfileInvite(invite, theme) {
     if (str == null) {
       str = "";
     }
-    const acronym = tmp4(2155).getAcronym(str);
-    const tmp4Result12 = tmp4(2155);
+    const acronym = tmp4(2156).getAcronym(str);
+    const tmp4Result12 = tmp4(2156);
   }
   let hasItem;
   if (fromGuildProfileResult != null) {
@@ -126,32 +126,32 @@ export function createGuildProfileInvite(invite, theme) {
   }
   let guildProfileCTAType = null;
   if (null != guildProfileFromInvite) {
-    guildProfileCTAType = tmp4(12378).getGuildProfileCTAType(guildProfileFromInvite, invite.code);
-    const tmp4Result13 = tmp4(12378);
+    guildProfileCTAType = tmp4(12117).getGuildProfileCTAType(guildProfileFromInvite, invite.code);
+    const tmp4Result13 = tmp4(12117);
   }
-  if (id(12378).CTATypes.IS_MEMBER === guildProfileCTAType) {
+  if (id(12117).CTATypes.IS_MEMBER === guildProfileCTAType) {
     const intl7 = tmp4(1112).intl;
     let stringResult = intl7.string(tmp4(1112).t.IRoQXr);
-  } else if (tmp4(12378).CTATypes.HAS_APPLICATION === guildProfileCTAType) {
+  } else if (tmp4(12117).CTATypes.HAS_APPLICATION === guildProfileCTAType) {
     const intl6 = tmp4(1112).intl;
     stringResult = intl6.string(tmp4(1112).t["4yfIDk"]);
-  } else if (tmp4(12378).CTATypes.APPLY_TO_JOIN === guildProfileCTAType) {
+  } else if (tmp4(12117).CTATypes.APPLY_TO_JOIN === guildProfileCTAType) {
     const intl5 = tmp4(1112).intl;
     stringResult = intl5.string(tmp4(1112).t["7XdMW2"]);
-  } else if (tmp4(12378).CTATypes.ACCEPT_ROLES === guildProfileCTAType) {
+  } else if (tmp4(12117).CTATypes.ACCEPT_ROLES === guildProfileCTAType) {
     const intl4 = tmp4(1112).intl;
     stringResult = intl4.string(tmp4(1112).t.MMlhsr);
   } else {
-    if (tmp4(12378).CTATypes.LURK_DISCOVERABLE !== guildProfileCTAType) {
-      const JOIN_VIA_INVITE = tmp4(12378).CTATypes.JOIN_VIA_INVITE;
+    if (tmp4(12117).CTATypes.LURK_DISCOVERABLE !== guildProfileCTAType) {
+      const JOIN_VIA_INVITE = tmp4(12117).CTATypes.JOIN_VIA_INVITE;
     }
     const intl3 = tmp4(1112).intl;
     stringResult = intl3.string(tmp4(1112).t.XpeFYr);
   }
   let guildBadgeImageSource;
   if (null != fromGuildProfileResult) {
-    guildBadgeImageSource = tmp4(8740).getGuildBadgeImageSource(fromGuildProfileResult, theme);
-    const tmp4Result14 = tmp4(8740);
+    guildBadgeImageSource = tmp4(9282).getGuildBadgeImageSource(fromGuildProfileResult, theme);
+    const tmp4Result14 = tmp4(9282);
   }
   let found;
   if (guildProfileFromInvite != null) {
@@ -168,7 +168,7 @@ export function createGuildProfileInvite(invite, theme) {
   }
   let formatToPlainStringResult2;
   if (null != guildProfileFromInvite) {
-    const tmp4Result15 = tmp4(5779);
+    const tmp4Result15 = tmp4(5783);
     const establishedDate = tmp4Result15.getEstablishedDate(SnowflakeUtilsDefault.extractTimestamp(guildProfileFromInvite.id), LocaleStore.locale);
     const intl8 = tmp4(1112).intl;
     let obj7 = { createdAtDate: establishedDate };
@@ -182,7 +182,7 @@ export function createGuildProfileInvite(invite, theme) {
         id = invite.guild.id;
         items = [];
         HermesBuiltin.arraySpread(invite.roles, 0);
-        const sorted = items.sort(tmp4(4954).sortInviteRoles);
+        const sorted = items.sort(tmp4(5061).sortInviteRoles);
         mapped = sorted.map((color) => {
           const result = GuildRoleUtils.inviteRoleToDisplayData(id, color);
           const roleIconData = RoleIconUtils.getRoleIconData(result, 16);
@@ -247,10 +247,10 @@ export function createGuildProfileInvite(invite, theme) {
   }
   obj9.type = GUILD;
   obj9.inviteSplash = tmp20;
-  const tmp10 = _slicedToArray(id(8729).getBackgroundForProfile(theme, profilePrimaryColor), 2);
-  obj9.bannerColor = id(8229).processColorOrThrow(tmp11);
-  const tmp4Result16 = id(8229);
-  obj9.bannerColorSecondary = id(8229).processColorOrThrow(tmp12);
+  const tmp10 = _slicedToArray(id(9271).getBackgroundForProfile(theme, profilePrimaryColor), 2);
+  obj9.bannerColor = id(8308).processColorOrThrow(tmp11);
+  const tmp4Result16 = id(8308);
+  obj9.bannerColorSecondary = id(8308).processColorOrThrow(tmp12);
   if (found == null) {
     found = [];
   }
@@ -268,8 +268,8 @@ export function createGuildProfileInvite(invite, theme) {
   obj9.hasProfileOverflow = tmp42;
   let assetUriForEmbed;
   if (null != guildBadgeImageSource) {
-    assetUriForEmbed = tmp4(8822).getAssetUriForEmbed(guildBadgeImageSource);
-    const tmp4Result18 = tmp4(8822);
+    assetUriForEmbed = tmp4(8337).getAssetUriForEmbed(guildBadgeImageSource);
+    const tmp4Result18 = tmp4(8337);
   }
   obj9.badgeIconUrl = assetUriForEmbed;
   obj9.acceptLabelBackgroundColor = tmp3.colors.acceptLabelGreenBackgroundColor;

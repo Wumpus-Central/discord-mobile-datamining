@@ -1,6 +1,6 @@
-// === Module 15146: PauseGatewaySocket ===
+// === Module 15257: PauseGatewaySocket ===
 
-// Module 15146 (PauseGatewaySocket)
+// Module 15257 (PauseGatewaySocket)
 import size from "module_2" /* 2 */;
 
 let global = false;

@@ -1,13 +1,13 @@
-// === Module 19495: useStableParticipant ===
+// === Module 19671: useStableParticipant ===
 
-// Module 19495 (useStableParticipant)
+// Module 19671 (useStableParticipant)
 import discord_common_shallowEqualDefault from "discord_common/shallowEqual" /* 558 */;
-import NicknameUtils from "NicknameUtils" /* 6808 */;
-import useAvatarDecoration from "useAvatarDecoration" /* 6945 */;
-import participantHasVideoDefault from "participantHasVideo" /* 10158 */;
-import ChannelRTCStore from "ChannelRTCStore" /* 6934 */;
+import NicknameUtils from "NicknameUtils" /* 5765 */;
+import useAvatarDecoration from "useAvatarDecoration" /* 9827 */;
+import participantHasVideoDefault from "participantHasVideo" /* 11429 */;
+import ChannelRTCStore from "ChannelRTCStore" /* 5345 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
-import MediaEngineStore from "MediaEngineStore" /* 2133 */;
+import MediaEngineStore from "MediaEngineStore" /* 2134 */;
 import UserStore from "UserStore" /* 1388 */;
 
 const require = globalThis.__r;
@@ -24,7 +24,7 @@ function areStableParticipantsEqual(arg0, arg1) {
   }
   return tmp;
 }
-const ParticipantTypes = fn(5694).ParticipantTypes;
+const ParticipantTypes = fn(5359).ParticipantTypes;
 const size = fn(2);
 const result = size.fileFinishedImporting("modules/voice_panel/native/utils/useStableParticipant.tsx");
 
@@ -40,7 +40,7 @@ export default function useStableParticipant(id, channelId, guildId) {
       if (null == participant) {
         const user = UserStore.getUser(id);
         if (null != user) {
-          const obj3 = { type: ParticipantTypes.USER, id, user, selfVideo: false, canRenderVideo: false, userNick: null, userAvatarDecoration: null, streamId: "String", ringing: null, hasVideo: "LOAD_MESSAGES_SUCCESS_CACHED", isSelf: null };
+          const obj3 = { type: ParticipantTypes.USER, id, user, selfVideo: false, canRenderVideo: false, userNick: null, userAvatarDecoration: null, streamId: "String", ringing: null, hasVideo: "SocialLayerStorefrontGiftModal", isSelf: "body-sm/semibold" };
           id = AuthenticationStore.getId();
           obj3.userNick = NicknameUtils.getName(closure_2, closure_1, user);
           obj3.userAvatarDecoration = useAvatarDecoration.getAvatarDecoration(user, closure_2);

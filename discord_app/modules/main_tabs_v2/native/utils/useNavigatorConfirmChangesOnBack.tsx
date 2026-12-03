@@ -1,6 +1,6 @@
-// === Module 11416: useNavigatorConfirmChangesOnBack ===
+// === Module 10461: useNavigatorConfirmChangesOnBack ===
 
-// Module 11416 (useNavigatorConfirmChangesOnBack)
+// Module 10461 (useNavigatorConfirmChangesOnBack)
 import noop from "module_19" /* 19 */;
 
 const Keyboard = fn(17).Keyboard;
@@ -12,7 +12,7 @@ export default function useNavigatorConfirmChangesOnBack() {
   const ref = noop.useRef(null);
   dependencyMap = noop.useRef(false);
   let obj = {
-    onGoBack: ref(11417)({
+    onGoBack: ref(10462)({
       onBeforeGoBack(navigation) {
         if (navigation.preventable) {
           let current = ref2.current;

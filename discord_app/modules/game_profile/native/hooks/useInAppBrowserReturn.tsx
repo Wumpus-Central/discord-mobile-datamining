@@ -1,10 +1,10 @@
-// === Module 8763: useInAppBrowserReturn ===
+// === Module 9298: useInAppBrowserReturn ===
 
-// Module 8763 (useInAppBrowserReturn)
-import GameProfileActionCreatorsDefault from "GameProfileActionCreators" /* 8750 */;
-import GameProfileAnalyticUtils from "GameProfileAnalyticUtils" /* 8755 */;
+// Module 9298 (useInAppBrowserReturn)
+import GameProfileActionCreatorsDefault from "GameProfileActionCreators" /* 9292 */;
+import GameProfileAnalyticUtils from "GameProfileAnalyticUtils" /* 9297 */;
 import noop from "module_19" /* 19 */;
-import GameProfileStore from "GameProfileStore" /* 8752 */;
+import GameProfileStore from "GameProfileStore" /* 9294 */;
 
 require = fn;
 const size = fn(2);

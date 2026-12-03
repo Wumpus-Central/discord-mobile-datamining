@@ -1,12 +1,12 @@
-// === Module 7605: safeTransitionTo ===
+// === Module 7632: safeTransitionTo ===
 
-// Module 7605 (safeTransitionTo)
+// Module 7632 (safeTransitionTo)
 import router_utils from "router_utils" /* 1098 */;
-import LinkUtils from "LinkUtils" /* 5667 */;
-import DiceRollActionCreators from "DiceRollActionCreators" /* 7606 */;
-import isAccessibleChannelOrThreadPathDefault from "isAccessibleChannelOrThreadPath" /* 7607 */;
+import LinkUtils from "LinkUtils" /* 5714 */;
+import DiceRollActionCreators from "DiceRollActionCreators" /* 7633 */;
+import isAccessibleChannelOrThreadPathDefault from "isAccessibleChannelOrThreadPath" /* 7634 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
-import GuildStore from "GuildStore" /* 4915 */;
+import GuildStore from "GuildStore" /* 5022 */;
 
 require = fn;
 let closure_6 = async function _safeTransitionTo(arg0) {

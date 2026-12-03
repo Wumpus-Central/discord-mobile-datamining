@@ -1,6 +1,6 @@
-// === Module 8178: ClickstreamExperiment ===
+// === Module 8192: ClickstreamExperiment ===
 
-// Module 8178 (ClickstreamExperiment)
+// Module 8192 (ClickstreamExperiment)
 import ApexExperiment from "ApexExperiment" /* 1452 */;
 import size from "module_2" /* 2 */;
 

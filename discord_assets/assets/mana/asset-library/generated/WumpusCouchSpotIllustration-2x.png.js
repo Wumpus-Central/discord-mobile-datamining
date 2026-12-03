@@ -1,6 +1,6 @@
-// === Module 16719: ? ===
+// === Module 16885: ? ===
 
-// Module 16719
+// Module 16885
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("../discord_assets/assets/mana/asset-library/generated/WumpusCouchSpotIllustration-2x.png.js");

@@ -1,10 +1,10 @@
-// === Module 16462: OneWayToTwoWayLinkUpsell ===
+// === Module 16628: OneWayToTwoWayLinkUpsell ===
 
-// Module 16462 (OneWayToTwoWayLinkUpsell)
+// Module 16628 (OneWayToTwoWayLinkUpsell)
 import nativeDefault from "native" /* 575 */;
-import SelectedDismissibleContentDefault from "SelectedDismissibleContent" /* 11077 */;
+import SelectedDismissibleContentDefault from "SelectedDismissibleContent" /* 11223 */;
 import noop from "module_19" /* 19 */;
-import TextStyles_mod from "TextStyles" /* 6823 */;
+import TextStyles_mod from "TextStyles" /* 5754 */;
 
 const require = fn;
 function OneWayToTwoWayNewTag(markAsDismissed) {
@@ -16,10 +16,10 @@ function OneWayToTwoWayNewTag(markAsDismissed) {
 }
 const View = fn(17).View;
 const Fonts = fn(1071).Fonts;
-const ContentDismissActionType = fn(4890).ContentDismissActionType;
+const ContentDismissActionType = fn(4997).ContentDismissActionType;
 const jsxProd = fn(21);
 ({ jsx: closure_6, jsxs: metroImportDefault } = jsxProd);
-const createStyles = fn(5044);
+const createStyles = fn(5151);
 let obj2 = { container: { backgroundColor: nativeDefault.colors.BACKGROUND_MOD_NORMAL, margin: 16, padding: 12, borderRadius: nativeDefault.radii.sm }, header: { flexDirection: "row", marginBottom: 4, alignItems: "center" }, titleContainer: { flexGrow: 1, flexShrink: 1 }, title: null, body: null, newContainer: null, reconnectButton: null };
 let TextStyles = TextStyles_mod;
 const merged = Object.assign(TextStyles(Fonts.PRIMARY_SEMIBOLD, nativeDefault.colors.TEXT_DEFAULT, 16));
@@ -53,17 +53,17 @@ export function OneWayToTwoWayLinkUpsell(newIndicatorDismissibleContent) {
   };
   items = [newIndicatorDismissibleContent];
   obj4.contentTypes = items;
-  const items1 = [closure_6(SelectedDismissibleContentDefault, obj4), closure_6(newIndicatorDismissibleContent(5635).Text, { style: tmp.title, variant: "body-md/semibold", children: title })];
+  const items1 = [closure_6(SelectedDismissibleContentDefault, obj4), closure_6(newIndicatorDismissibleContent(5670).Text, { style: tmp.title, variant: "body-md/semibold", children: title })];
   obj3.children = items1;
   const items2 = [closure_7(View, obj3), img];
   obj2.children = items2;
-  const items3 = [closure_7(View, obj2), closure_6(newIndicatorDismissibleContent(5635).Text, { style: tmp.body, variant: "body-sm/medium", children: body }), ];
+  const items3 = [closure_7(View, obj2), closure_6(newIndicatorDismissibleContent(5670).Text, { style: tmp.body, variant: "body-sm/medium", children: body }), ];
   const obj7 = { style: tmp.reconnectButton, children: null };
   const obj8 = { text: null, onPress: null };
   const intl = newIndicatorDismissibleContent(1112).intl;
   obj8.text = intl.string(newIndicatorDismissibleContent(1112).t.vD60Pv);
   obj8.onPress = onPress;
-  obj7.children = closure_6(newIndicatorDismissibleContent(5642).Button, obj8);
+  obj7.children = closure_6(newIndicatorDismissibleContent(5684).Button, obj8);
   items3[2] = closure_6(View, obj7);
   obj.children = items3;
   return closure_7(View, obj);

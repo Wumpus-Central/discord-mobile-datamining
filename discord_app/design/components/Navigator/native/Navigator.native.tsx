@@ -1,19 +1,19 @@
-// === Module 7356: Navigator ===
+// === Module 7268: Navigator ===
 
-// Module 7356 (Navigator)
+// Module 7268 (Navigator)
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1112 */;
 import SentryInitUtils from "SentryInitUtils" /* 1244 */;
-import Link from "Link" /* 1503 */;
-import Text_Text from "Text/Text" /* 5635 */;
-import BackPressTracking from "BackPressTracking" /* 6114 */;
-import NavigatorHeader from "NavigatorHeader" /* 7192 */;
-import _mod7199 from "module_7199" /* 7199 */;
-import useNavigatorShouldCrossfade from "useNavigatorShouldCrossfade" /* 7357 */;
-import NavigatorBackgroundContext from "NavigatorBackgroundContext" /* 7358 */;
-import StackNavigator from "StackNavigator" /* 7359 */;
-import NavigatorScreen from "NavigatorScreen" /* 7392 */;
-import useNavigationTheme from "useNavigationTheme" /* 7398 */;
+import Link from "Link" /* 1504 */;
+import BackPressTracking from "BackPressTracking" /* 5667 */;
+import Text_Text from "Text/Text" /* 5670 */;
+import NavigatorHeader from "NavigatorHeader" /* 6784 */;
+import _mod6791 from "module_6791" /* 6791 */;
+import useNavigatorShouldCrossfade from "useNavigatorShouldCrossfade" /* 7269 */;
+import NavigatorBackgroundContext from "NavigatorBackgroundContext" /* 7270 */;
+import StackNavigator from "StackNavigator" /* 7271 */;
+import NavigatorScreen from "NavigatorScreen" /* 7304 */;
+import useNavigationTheme from "useNavigationTheme" /* 7311 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
 
@@ -262,7 +262,7 @@ function WrappedNavigationStack(arg0) {
     }
     return tmp2;
   }), 1)[0];
-  const tmp5 = navigationContainerRef(5253)();
+  const tmp5 = navigationContainerRef(5956)();
   let navigationTheme1 = useNavigationTheme.useNavigationTheme(tmp5);
   const obj4 = { ref: navigationContainerRef, theme: null, initialState: null, onReady: null, onStateChange: null, children: null };
   if (null != navigationTheme) {
@@ -287,13 +287,13 @@ function WrappedNavigationStack(arg0) {
   const merged1 = Object.assign(merged);
   obj4.children = <NavigationStack initialRouteName={initialRouteName} />;
   obj6.children = jsx(Link.NavigationContainer, { ref: navigationContainerRef, theme: null, initialState: null, onReady: null, onStateChange: null, children: null });
-  obj5.children = jsx(_mod7199.HeaderBackContext.Provider, { value: "t", children: 0 });
+  obj5.children = jsx(_mod6791.HeaderBackContext.Provider, { value: "t", children: 0 });
   return jsx(Link.NavigationIndependentTree, { children: null });
 }
 get_ActivityIndicator = fn(17);
 ({ StyleSheet, View: hasOwnProperty } = get_ActivityIndicator);
 const jsx = fn(21).jsx;
-const createStyles = fn(5044);
+const createStyles = fn(5151);
 let obj2 = { container: null, navbar: null, modalBackground: null, headerLeftContainerStyle: null, headerRightContainerStyle: null, gradientNavbar: null };
 let obj3 = {};
 let merged = Object.assign(StyleSheet.absoluteFillObject);

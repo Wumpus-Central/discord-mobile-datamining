@@ -1,10 +1,10 @@
-// === Module 15962: FramePoolManager ===
+// === Module 16110: FramePoolManager ===
 
-// Module 15962 (FramePoolManager)
-import leaveFrame from "leaveFrame" /* 7692 */;
-import FrameStackLevel from "FrameStackLevel" /* 15964 */;
-import FramePoolActionCreators from "FramePoolActionCreators" /* 15965 */;
-import AbstractFramePoolManager from "AbstractFramePoolManager" /* 15963 */;
+// Module 16110 (FramePoolManager)
+import leaveFrame from "leaveFrame" /* 7745 */;
+import FrameStackLevel from "FrameStackLevel" /* 16112 */;
+import FramePoolActionCreators from "FramePoolActionCreators" /* 16113 */;
+import AbstractFramePoolManager from "AbstractFramePoolManager" /* 16111 */;
 
 require = fn;
 class FramePoolManager extends tmp4 {
@@ -44,9 +44,9 @@ prototype["setWebViewLoaded"] = function setWebViewLoaded(id, iframeId) {
     self.emitChange();
   }
 };
-prototype["isWebViewLoaded"] = function isWebViewLoaded(layoutMode, arg1) {
+prototype["isWebViewLoaded"] = function isWebViewLoaded(frameId, frameEntry) {
   const loadedWebViewKeys = this.loadedWebViewKeys;
-  return loadedWebViewKeys.get(layoutMode) === arg1;
+  return loadedWebViewKeys.get(frameId) === frameEntry;
 };
 prototype["place"] = function place(id, target, level) {
   let str = "hidden";

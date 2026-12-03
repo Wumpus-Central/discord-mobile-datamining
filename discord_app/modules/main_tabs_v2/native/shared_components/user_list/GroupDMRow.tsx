@@ -1,17 +1,17 @@
-// === Module 11405: GroupDMRow ===
+// === Module 10450: GroupDMRow ===
 
-// Module 11405 (GroupDMRow)
+// Module 10450 (GroupDMRow)
 import native from "native" /* 1187 */;
-import Text_Text from "Text/Text" /* 5635 */;
-import useChannelNameDefault from "useChannelName" /* 5660 */;
-import TableRow from "TableRow" /* 6145 */;
-import TableCheckboxRow from "TableCheckboxRow" /* 7182 */;
-import GroupDMAvatarDefault from "GroupDMAvatar" /* 9617 */;
-import useRecipientsLabel from "useRecipientsLabel" /* 11406 */;
+import Text_Text from "Text/Text" /* 5670 */;
+import useChannelNameDefault from "useChannelName" /* 5766 */;
+import TableCheckboxRow from "TableCheckboxRow" /* 6755 */;
+import TableRow from "TableRow" /* 6756 */;
+import GroupDMAvatarDefault from "GroupDMAvatar" /* 9913 */;
+import useRecipientsLabel from "useRecipientsLabel" /* 10451 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
-const UserRowModes = fn(8945).UserRowModes;
+const UserRowModes = fn(8912).UserRowModes;
 const jsx = fn(21).jsx;
 const size = fn(2);
 const result = size.fileFinishedImporting("modules/main_tabs_v2/native/shared_components/user_list/GroupDMRow.tsx");

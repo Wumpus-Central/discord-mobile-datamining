@@ -1,13 +1,13 @@
-// === Module 17123: EmailNotificationsSetting ===
+// === Module 17291: EmailNotificationsSetting ===
 
-// Module 17123 (EmailNotificationsSetting)
+// Module 17291 (EmailNotificationsSetting)
 import Constants from "Constants" /* 1071 */;
 import util from "util" /* 1112 */;
-import _modDef3208 from "module_3208" /* 3208 */;
-import SettingsConstants from "SettingsConstants" /* 9556 */;
-import notifications_NotificationSettingsUtils from "notifications/NotificationSettingsUtils" /* 15861 */;
-import MobileNotifSettings from "MobileNotifSettings" /* 17117 */;
-import SettingBuilders_mod from "SettingBuilders" /* 11972 */;
+import _modDef3285 from "module_3285" /* 3285 */;
+import SettingsConstants from "SettingsConstants" /* 8375 */;
+import notifications_NotificationSettingsUtils from "notifications/NotificationSettingsUtils" /* 16008 */;
+import MobileNotifSettings from "MobileNotifSettings" /* 17285 */;
+import SettingBuilders_mod from "SettingBuilders" /* 11617 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;
@@ -41,7 +41,7 @@ const obj4 = {};
 const merged1 = Object.assign(obj);
 obj4.useDescription = function useDescription() {
   const intl = util.intl;
-  return intl.string(_modDef3208.k3h440);
+  return intl.string(_modDef3285.k3h440);
 };
 obj4.parent = MobileNotifSettings.MobileNotifSettings.NOTIFICATIONS_REDESIGN;
 obj4.usePredicate = function usePredicate() {

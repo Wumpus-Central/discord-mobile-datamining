@@ -1,12 +1,12 @@
-// === Module 13353: StaticChannelIndicator ===
+// === Module 13103: StaticChannelIndicator ===
 
-// Module 13353 (StaticChannelIndicator)
+// Module 13103 (StaticChannelIndicator)
 import jsxProd from "jsxProd" /* 21 */;
 import nativeDefault from "native" /* 575 */;
-import useToken from "useToken" /* 5608 */;
-import ReadStateConstants from "ReadStateConstants" /* 6169 */;
+import useToken from "useToken" /* 5661 */;
+import ReadStateConstants from "ReadStateConstants" /* 6007 */;
 import get_ActivityIndicator from "module_17" /* 17 */;
-import createStyles from "createStyles" /* 5044 */;
+import createStyles from "createStyles" /* 5151 */;
 import size_mod from "module_2" /* 2 */;
 
 ({ View: c3, StyleSheet } = get_ActivityIndicator);

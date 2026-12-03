@@ -1,6 +1,6 @@
-// === Module 14684: useDisplayableBoardWidgets ===
+// === Module 14775: useDisplayableBoardWidgets ===
 
-// Module 14684 (useDisplayableBoardWidgets)
+// Module 14775 (useDisplayableBoardWidgets)
 import noop from "module_19" /* 19 */;
 
 const require = fn;

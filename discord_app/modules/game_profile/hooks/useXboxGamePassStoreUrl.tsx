@@ -1,9 +1,9 @@
-// === Module 8768: useXboxGamePassStoreUrl ===
+// === Module 9303: useXboxGamePassStoreUrl ===
 
-// Module 8768 (useXboxGamePassStoreUrl)
+// Module 9303 (useXboxGamePassStoreUrl)
 import Constants from "Constants" /* 1071 */;
-import StringUtils from "StringUtils" /* 2154 */;
-import distributorStoreUrls from "distributorStoreUrls" /* 8754 */;
+import StringUtils from "StringUtils" /* 2155 */;
+import distributorStoreUrls from "distributorStoreUrls" /* 9296 */;
 import size from "module_2" /* 2 */;
 
 const Distributors = Constants.Distributors;

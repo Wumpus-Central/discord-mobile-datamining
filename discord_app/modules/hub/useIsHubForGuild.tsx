@@ -1,7 +1,7 @@
-// === Module 13346: useIsHubForGuild ===
+// === Module 13096: useIsHubForGuild ===
 
-// Module 13346 (useIsHubForGuild)
-import GuildStore from "GuildStore" /* 4915 */;
+// Module 13096 (useIsHubForGuild)
+import GuildStore from "GuildStore" /* 5022 */;
 
 const require = globalThis.__r;
 

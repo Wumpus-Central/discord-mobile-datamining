@@ -1,8 +1,8 @@
-// === Module 8612: EditGuildScheduledEventResetWarningAlert ===
+// === Module 9164: EditGuildScheduledEventResetWarningAlert ===
 
-// Module 8612 (EditGuildScheduledEventResetWarningAlert)
+// Module 9164 (EditGuildScheduledEventResetWarningAlert)
 import util from "util" /* 1112 */;
-import common_AlertDefault from "common/Alert" /* 6119 */;
+import common_AlertDefault from "common/Alert" /* 5702 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;

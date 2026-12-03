@@ -1,9 +1,9 @@
-// === Module 17444: DesignSystemsTabsSetting ===
+// === Module 17611: DesignSystemsTabsSetting ===
 
-// Module 17444 (DesignSystemsTabsSetting)
+// Module 17611 (DesignSystemsTabsSetting)
 import Constants from "Constants" /* 1071 */;
-import SettingsConstants from "SettingsConstants" /* 9556 */;
-import SettingBuilders from "SettingBuilders" /* 11972 */;
+import SettingsConstants from "SettingsConstants" /* 8375 */;
+import SettingBuilders from "SettingBuilders" /* 11617 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;

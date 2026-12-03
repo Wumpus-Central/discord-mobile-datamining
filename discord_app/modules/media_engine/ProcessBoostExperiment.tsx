@@ -1,7 +1,7 @@
-// === Module 5989: ProcessBoostExperiment ===
+// === Module 5506: ProcessBoostExperiment ===
 
-// Module 5989 (ProcessBoostExperiment)
-import Constants from "Constants" /* 5856 */;
+// Module 5506 (ProcessBoostExperiment)
+import Constants from "Constants" /* 5363 */;
 import ApexExperiment from "ApexExperiment" /* 1452 */;
 import size from "module_2" /* 2 */;
 

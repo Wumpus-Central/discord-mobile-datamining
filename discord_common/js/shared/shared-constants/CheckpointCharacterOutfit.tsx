@@ -1,6 +1,6 @@
-// === Module 6506: CheckpointCharacterOutfit ===
+// === Module 6186: CheckpointCharacterOutfit ===
 
-// Module 6506 (CheckpointCharacterOutfit)
+// Module 6186 (CheckpointCharacterOutfit)
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("../discord_common/js/shared/shared-constants/CheckpointCharacterOutfit.tsx");

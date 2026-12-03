@@ -1,11 +1,11 @@
-// === Module 12957: tryInjectMessage ===
+// === Module 12704: tryInjectMessage ===
 
-// Module 12957 (tryInjectMessage)
+// Module 12704 (tryInjectMessage)
 import FlagUtils from "FlagUtils" /* 1406 */;
-import MessageRecordUtils from "MessageRecordUtils" /* 6394 */;
-import createMessageDefault from "createMessage" /* 10098 */;
-import ChannelRecipientPrivateUserDataFlags from "ChannelRecipientPrivateUserDataFlags" /* 12958 */;
-import PrivateChannelRecipientActionCreatorsDefault from "PrivateChannelRecipientActionCreators" /* 12959 */;
+import MessageRecordUtils from "MessageRecordUtils" /* 6076 */;
+import createMessageDefault from "createMessage" /* 11018 */;
+import ChannelRecipientPrivateUserDataFlags from "ChannelRecipientPrivateUserDataFlags" /* 12705 */;
+import PrivateChannelRecipientActionCreatorsDefault from "PrivateChannelRecipientActionCreators" /* 12706 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
 
 require = fn;

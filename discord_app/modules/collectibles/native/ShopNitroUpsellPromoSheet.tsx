@@ -1,17 +1,17 @@
-// === Module 11302: ShopNitroUpsellPromoSheet ===
+// === Module 14532: ShopNitroUpsellPromoSheet ===
 
-// Module 11302 (ShopNitroUpsellPromoSheet)
+// Module 14532 (ShopNitroUpsellPromoSheet)
 import util from "util" /* 1112 */;
-import components_Button_Button from "components/Button/Button" /* 5642 */;
-import useAnalyticsLocationsDefault from "useAnalyticsLocations" /* 6380 */;
-import ButtonGroup from "ButtonGroup" /* 6864 */;
-import PremiumUpsellUtils from "PremiumUpsellUtils" /* 9587 */;
-import EntitlementFeatureNames from "EntitlementFeatureNames" /* 9598 */;
-import usePremiumFeatureUpsellGetNitroDefault from "usePremiumFeatureUpsellGetNitro" /* 9634 */;
-import NitroUpsellButtonDefault from "NitroUpsellButton" /* 9637 */;
-import PremiumFeatureUpsellUtils from "PremiumFeatureUpsellUtils" /* 9653 */;
-import PromoSheet from "PromoSheet" /* 10749 */;
-import DiscountsMegaphoneSpotIllustration from "DiscountsMegaphoneSpotIllustration" /* 11303 */;
+import components_Button_Button from "components/Button/Button" /* 5684 */;
+import ButtonGroup from "ButtonGroup" /* 5998 */;
+import useAnalyticsLocationsDefault from "useAnalyticsLocations" /* 7566 */;
+import PremiumUpsellUtils from "PremiumUpsellUtils" /* 9883 */;
+import EntitlementFeatureNames from "EntitlementFeatureNames" /* 9894 */;
+import usePremiumFeatureUpsellGetNitroDefault from "usePremiumFeatureUpsellGetNitro" /* 9938 */;
+import NitroUpsellButtonDefault from "NitroUpsellButton" /* 9941 */;
+import PremiumFeatureUpsellUtils from "PremiumFeatureUpsellUtils" /* 9957 */;
+import PromoSheet from "PromoSheet" /* 10579 */;
+import DiscountsMegaphoneSpotIllustration from "DiscountsMegaphoneSpotIllustration" /* 14533 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;

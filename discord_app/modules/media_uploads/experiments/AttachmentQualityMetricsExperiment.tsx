@@ -1,6 +1,6 @@
-// === Module 8153: AttachmentQualityMetricsExperiment ===
+// === Module 6514: AttachmentQualityMetricsExperiment ===
 
-// Module 8153 (AttachmentQualityMetricsExperiment)
+// Module 6514 (AttachmentQualityMetricsExperiment)
 import ApexExperiment from "ApexExperiment" /* 1452 */;
 import size from "module_2" /* 2 */;
 

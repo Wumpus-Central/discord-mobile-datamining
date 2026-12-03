@@ -1,10 +1,10 @@
-// === Module 11116: PremiumGiftModal ===
+// === Module 10249: PremiumGiftModal ===
 
-// Module 11116 (PremiumGiftModal)
+// Module 10249 (PremiumGiftModal)
 import nativeDefault from "native" /* 575 */;
-import ModalActionCreatorsDefault from "ModalActionCreators" /* 6131 */;
-import PremiumAnalyticsUtils from "PremiumAnalyticsUtils" /* 9230 */;
-import PremiumGiftPlanSelectDefault from "PremiumGiftPlanSelect" /* 11143 */;
+import ModalActionCreatorsDefault from "ModalActionCreators" /* 5717 */;
+import PremiumAnalyticsUtils from "PremiumAnalyticsUtils" /* 10070 */;
+import PremiumGiftPlanSelectDefault from "PremiumGiftPlanSelect" /* 10250 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
 import UserStore from "UserStore" /* 1388 */;
@@ -12,9 +12,9 @@ import UserStore from "UserStore" /* 1388 */;
 require = fn;
 const jsx = fn(21).jsx;
 const PremiumGiftScreens = { PLAN_SELECT: "PremiumGiftPlanSelect", REWARD_SELECT: "GiftingSKUSelect", CUSTOMIZATION: "PremiumGiftCustomization", SUCCESS: "PremiumGiftSuccess", GIFTING_BADGE: "GiftingBadgePostPurchase" };
-let obj2 = { [PLAN_SELECT]: fn(9230).PaymentFlowStep.SKU_SELECT, [REWARD_SELECT]: fn(9230).PaymentFlowStep.REWARD_SKU_SELECT, [CUSTOMIZATION]: fn(9230).PaymentFlowStep.PLAN_SELECT, [SUCCESS]: fn(9230).PaymentFlowStep.CONFIRM, [GIFTING_BADGE]: fn(9230).PaymentFlowStep.CONFIRM };
+let obj2 = { [PLAN_SELECT]: fn(10070).PaymentFlowStep.SKU_SELECT, [REWARD_SELECT]: fn(10070).PaymentFlowStep.REWARD_SKU_SELECT, [CUSTOMIZATION]: fn(10070).PaymentFlowStep.PLAN_SELECT, [SUCCESS]: fn(10070).PaymentFlowStep.CONFIRM, [GIFTING_BADGE]: fn(10070).PaymentFlowStep.CONFIRM };
 ({ PLAN_SELECT, REWARD_SELECT, CUSTOMIZATION, SUCCESS, GIFTING_BADGE } = PremiumGiftScreens);
-const createStyles = fn(5044);
+const createStyles = fn(5151);
 let obj4 = { header: { backgroundColor: nativeDefault.colors.BACKGROUND_BASE_LOW, shadowColor: "transparent" } };
 let closure_9 = createStyles.createStyles(obj4);
 const size = fn(2);
@@ -156,9 +156,9 @@ export default function PremiumGiftModal(analyticsLocations) {
         currentProgress: currentProgress.currentProgress,
         onSendGift() {
           obj2 = { analyticsLocations: null };
-          items = [analyticsLocations(6381).GIFTING_BADGE_POST_PURCHASE];
+          items = [analyticsLocations(7593).GIFTING_BADGE_POST_PURCHASE];
           obj2.analyticsLocations = items;
-          analyticsLocation(11115).openGiftModal(obj2);
+          analyticsLocation(10248).openGiftModal(obj2);
         }
       });
     };

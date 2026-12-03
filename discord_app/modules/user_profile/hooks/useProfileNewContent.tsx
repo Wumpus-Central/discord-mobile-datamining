@@ -1,11 +1,11 @@
-// === Module 15035: useProfileNewContent ===
+// === Module 15554: useProfileNewContent ===
 
-// Module 15035 (useProfileNewContent)
-import ProfileReadStateUtils from "ProfileReadStateUtils" /* 6308 */;
-import ProfileReadStateSection from "ProfileReadStateSection" /* 6309 */;
-import WishlistStore from "WishlistStore" /* 11118 */;
+// Module 15554 (useProfileNewContent)
+import ProfileReadStateUtils from "ProfileReadStateUtils" /* 7756 */;
+import ProfileReadStateSection from "ProfileReadStateSection" /* 7757 */;
+import WishlistStore from "WishlistStore" /* 8681 */;
 import UserStore from "UserStore" /* 1388 */;
-import UserProfileStore from "UserProfileStore" /* 6164 */;
+import UserProfileStore from "UserProfileStore" /* 7748 */;
 
 const require = globalThis.__r;
 
@@ -36,17 +36,17 @@ export default function useProfileNewContent(id) {
         id = currentUser.id;
       }
       if (id.id !== id) {
-        const firstWishlistId = UserProfileStore.getFirstWishlistId(tmp8.id);
+        const firstWishlistId = UserProfileStore.getFirstWishlistId(tmp7.id);
         if (null == firstWishlistId) {
           return null;
         } else {
-          const wishlistSettings = UserProfileStore.getWishlistSettings(tmp8.id, firstWishlistId);
-          profileReadStateSectionAckedAt = UserProfileStore.getProfileReadStateSectionAckedAt(tmp8.id, ProfileReadStateSection.ProfileReadStateSection.WISHLIST);
-          let tmp7 = null;
-          if (obj2.hasWishlistBeenUpdatedSinceAcked(wishlistSettings, profileReadStateSectionAckedAt)) {
-            tmp7 = firstWishlistId;
+          const wishlistSettings = UserProfileStore.getWishlistSettings(tmp7.id, firstWishlistId);
+          profileReadStateSectionAckedAt = UserProfileStore.getProfileReadStateSectionAckedAt(tmp7.id, ProfileReadStateSection.ProfileReadStateSection.WISHLIST);
+          let tmp6 = null;
+          if (obj.hasWishlistBeenUpdatedSinceAcked(wishlistSettings, profileReadStateSectionAckedAt)) {
+            tmp6 = firstWishlistId;
           }
-          return tmp7;
+          return tmp6;
         }
       }
     }

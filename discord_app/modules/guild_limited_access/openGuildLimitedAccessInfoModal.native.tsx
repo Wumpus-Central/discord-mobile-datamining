@@ -1,8 +1,8 @@
-// === Module 6820: openGuildLimitedAccessInfoModal ===
+// === Module 5734: openGuildLimitedAccessInfoModal ===
 
-// Module 6820 (openGuildLimitedAccessInfoModal)
-import asyncRequireImpl from "asyncRequireImpl" /* 2121 */;
-import actions_AlertActionCreatorsDefault from "actions/AlertActionCreators" /* 6048 */;
+// Module 5734 (openGuildLimitedAccessInfoModal)
+import asyncRequireImpl from "asyncRequireImpl" /* 2122 */;
+import actions_AlertActionCreatorsDefault from "actions/AlertActionCreators" /* 5578 */;
 import noop from "module_19" /* 19 */;
 
 const require = globalThis.__r;
@@ -23,7 +23,7 @@ export default function openGuildLimitedAccessInfoModal(arg0) {
   let obj = require("ChatInputUtils");
   actions_AlertActionCreatorsDefault.openLazy({
     importer() {
-      return asyncRequireImpl(6821, dependencyMap.paths).then((result) => {
+      return asyncRequireImpl(5752, dependencyMap.paths).then((result) => {
         closure_0 = result.default;
         return (arg0) => {
           const obj = {};
@@ -37,7 +37,7 @@ export default function openGuildLimitedAccessInfoModal(arg0) {
   });
   const obj2 = {
     importer() {
-      return asyncRequireImpl(6821, dependencyMap.paths).then((result) => {
+      return asyncRequireImpl(5752, dependencyMap.paths).then((result) => {
         closure_0 = result.default;
         return (arg0) => {
           const obj = {};

@@ -1,25 +1,25 @@
-// === Module 18355: AnnouncementMessageRow ===
+// === Module 18522: AnnouncementMessageRow ===
 
-// Module 18355 (AnnouncementMessageRow)
+// Module 18522 (AnnouncementMessageRow)
 import nativeDefault from "native" /* 575 */;
-import GuildActionCreatorsDefault from "GuildActionCreators" /* 6992 */;
-import ICYMIActionCreatorsDefault from "ICYMIActionCreators" /* 8924 */;
-import openChannelLongPressActionSheet from "openChannelLongPressActionSheet" /* 11408 */;
-import showLongPressMessageActionSheet from "showLongPressMessageActionSheet" /* 12212 */;
-import ICYMIShared from "ICYMIShared" /* 18357 */;
+import GuildActionCreatorsDefault from "GuildActionCreators" /* 6539 */;
+import ICYMIActionCreatorsDefault from "ICYMIActionCreators" /* 8883 */;
+import openChannelLongPressActionSheet from "openChannelLongPressActionSheet" /* 10453 */;
+import showLongPressMessageActionSheet from "showLongPressMessageActionSheet" /* 11812 */;
+import ICYMIShared from "ICYMIShared" /* 18524 */;
 import noop from "module_19" /* 19 */;
-import ChannelStore from "ChannelStore" /* 4893 */;
-import GuildStore from "GuildStore" /* 4915 */;
-import RelationshipStore from "RelationshipStore" /* 4986 */;
-import UserGuildSettingsStore from "UserGuildSettingsStore" /* 6168 */;
+import ChannelStore from "ChannelStore" /* 5000 */;
+import GuildStore from "GuildStore" /* 5022 */;
+import RelationshipStore from "RelationshipStore" /* 5093 */;
+import UserGuildSettingsStore from "UserGuildSettingsStore" /* 6006 */;
 import UserStore from "UserStore" /* 1388 */;
 
 require = fn;
 const View = fn(17).View;
-const ITEM_PADDING = fn(18356).ITEM_PADDING;
+const ITEM_PADDING = fn(18523).ITEM_PADDING;
 const jsxProd = fn(21);
 ({ jsx: closure_11, jsxs: closure_12 } = jsxProd);
-const createICYMIStyles = fn(18318);
+const createICYMIStyles = fn(18485);
 let closure_13 = createICYMIStyles.createICYMIStyles((paddingLeft) => {
   const obj = { pressable: { flex: 1, paddingLeft: paddingLeft.inset }, footer: { marginVertical: paddingLeft.margin, gap: nativeDefault.space.PX_8, paddingHorizontal: ITEM_PADDING, marginLeft: paddingLeft.inset } };
   return obj;

@@ -1,8 +1,8 @@
-// === Module 16825: PlayableActionCreators ===
+// === Module 16993: PlayableActionCreators ===
 
-// Module 16825 (PlayableActionCreators)
+// Module 16993 (PlayableActionCreators)
 import DispatcherDefault from "Dispatcher" /* 572 */;
-import SessionHeartbeatScheduler from "SessionHeartbeatScheduler" /* 6796 */;
+import SessionHeartbeatScheduler from "SessionHeartbeatScheduler" /* 5978 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 
 require = fn;
@@ -131,12 +131,13 @@ export function claimPlayableReward() {
   }
   return applyArgumentsResult;
 }
-export function recordPlayableLaunch(questDockPlayable, impressionId) {
+export function recordPlayableLaunch(playable, impressionId) {
   const sum = c6 + 1;
   c6 = sum;
-  DispatcherDefault.dispatch({ type: "PLAYABLE_LAUNCH", playable: questDockPlayable, launchId: sum, impressionId });
+  DispatcherDefault.dispatch({ type: "PLAYABLE_LAUNCH", playable, launchId: sum, impressionId });
   return sum;
 }
-export function completePlayableLaunch(recordPlayableLaunchResult, success) {
-  DispatcherDefault.dispatch({ type: "PLAYABLE_LAUNCH_COMPLETE", launchId: recordPlayableLaunchResult, success });
+export function completePlayableLaunch(id, arg1) {
+  const merged = Object.assign(arg1);
+  DispatcherDefault.dispatch({ type: "PLAYABLE_LAUNCH_COMPLETE", launchId: id });
 }

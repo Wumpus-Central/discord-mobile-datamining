@@ -1,16 +1,16 @@
-// === Module 11636: UnlockWithNitroButton ===
+// === Module 14553: UnlockWithNitroButton ===
 
-// Module 11636 (UnlockWithNitroButton)
+// Module 14553 (UnlockWithNitroButton)
 import initialize from "initialize" /* 504 */;
 import util from "util" /* 1112 */;
-import Text_Text from "Text/Text" /* 5635 */;
-import BaseTextButton from "BaseTextButton" /* 5643 */;
-import premium_ProductIds from "premium/ProductIds" /* 9114 */;
-import NitroWheelIcon from "NitroWheelIcon" /* 9638 */;
-import useOpenNitroSubscribeActionSheetDefault from "useOpenNitroSubscribeActionSheet" /* 11637 */;
+import Text_Text from "Text/Text" /* 5670 */;
+import BaseTextButton from "BaseTextButton" /* 5685 */;
+import ProductIds from "ProductIds" /* 8503 */;
+import NitroWheelIcon from "NitroWheelIcon" /* 8648 */;
+import useOpenNitroSubscribeActionSheetDefault from "useOpenNitroSubscribeActionSheet" /* 14554 */;
 import noop from "module_19" /* 19 */;
-import IAPStore from "IAPStore" /* 9105 */;
-import CollectiblesPurchaseStore from "CollectiblesPurchaseStore" /* 6330 */;
+import IAPStore from "IAPStore" /* 5946 */;
+import CollectiblesPurchaseStore from "CollectiblesPurchaseStore" /* 8256 */;
 
 require = fn;
 const ShopCtaEnum = fn(1073).ShopCtaEnum;
@@ -28,7 +28,7 @@ export function UnlockWithNitroButton(shouldShrink) {
   const stateFromStores = initialize.useStateFromStores(items, () => {
     let isPurchasingProductResult = null != isClaiming.isClaiming;
     if (!isPurchasingProductResult) {
-      isPurchasingProductResult = purchasingProduct.isPurchasingProduct(premium_ProductIds.ProductIds.GENERIC_CONSUMABLE);
+      isPurchasingProductResult = purchasingProduct.isPurchasingProduct(ProductIds.ProductIds.GENERIC_CONSUMABLE);
     }
     return isPurchasingProductResult;
   });

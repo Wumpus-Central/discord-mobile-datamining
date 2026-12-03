@@ -1,9 +1,9 @@
-// === Module 16691: PlayableAnalytics ===
+// === Module 16857: PlayableAnalytics ===
 
-// Module 16691 (PlayableAnalytics)
-import QuestContent from "QuestContent" /* 6877 */;
-import AdCreativeType from "AdCreativeType" /* 6879 */;
-import AnalyticsActions from "AnalyticsActions" /* 8384 */;
+// Module 16857 (PlayableAnalytics)
+import QuestContent from "QuestContent" /* 6017 */;
+import AdCreativeType from "AdCreativeType" /* 6019 */;
+import AnalyticsActions from "AnalyticsActions" /* 9628 */;
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/quests/native/PlayableAnalytics.tsx");

@@ -1,14 +1,14 @@
-// === Module 8755: GameProfileAnalyticUtils ===
+// === Module 9297: GameProfileAnalyticUtils ===
 
-// Module 8755 (GameProfileAnalyticUtils)
+// Module 9297 (GameProfileAnalyticUtils)
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1257 */;
 import v1 from "v1" /* 1270 */;
-import ContentInventoryStore from "ContentInventoryStore" /* 8756 */;
+import ContentInventoryStore from "ContentInventoryStore" /* 8872 */;
 
 require = fn;
 const Constants = fn(1071);
 ({ AnalyticEvents: closure_4, GuildFeatures: hasOwnProperty } = Constants);
-const ContentInventoryFeedKey = fn(8762).ContentInventoryFeedKey;
+const ContentInventoryFeedKey = fn(8879).ContentInventoryFeedKey;
 const size = fn(2);
 const result = size.fileFinishedImporting("modules/game_profile/GameProfileAnalyticUtils.tsx");
 

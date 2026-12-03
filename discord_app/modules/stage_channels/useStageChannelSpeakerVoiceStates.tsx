@@ -1,12 +1,12 @@
-// === Module 17980: useStageChannelSpeakerVoiceStates ===
+// === Module 18148: useStageChannelSpeakerVoiceStates ===
 
-// Module 17980 (useStageChannelSpeakerVoiceStates)
+// Module 18148 (useStageChannelSpeakerVoiceStates)
 import SnowflakeUtilsDefault from "SnowflakeUtils" /* 11 */;
 import GlobalUtils from "GlobalUtils" /* 1256 */;
 import _slicedToArray from "module_32" /* 32 */;
-import FavoriteStore from "FavoriteStore" /* 4896 */;
-import ChannelStore from "ChannelStore" /* 4893 */;
-import StageChannelParticipantStore from "StageChannelParticipantStore" /* 6813 */;
+import FavoriteStore from "FavoriteStore" /* 5003 */;
+import ChannelStore from "ChannelStore" /* 5000 */;
+import StageChannelParticipantStore from "StageChannelParticipantStore" /* 5986 */;
 
 const require = globalThis.__r;
 
@@ -15,7 +15,7 @@ function transformParticipantToSortedVoiceState(user) {
   ({ voiceState, userNick } = user);
   return { user: user.user, voiceState, nick: userNick, comparator: getComparator(voiceState, userNick) };
 }
-const getComparator = fn(5855).getComparator;
+const getComparator = fn(5362).getComparator;
 const size = fn(2);
 const result = size.fileFinishedImporting("modules/stage_channels/useStageChannelSpeakerVoiceStates.tsx");
 

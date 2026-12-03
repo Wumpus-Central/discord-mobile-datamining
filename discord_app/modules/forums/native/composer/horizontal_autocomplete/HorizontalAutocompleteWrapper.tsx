@@ -1,6 +1,6 @@
-// === Module 10869: HorizontalAutocompleteWrapper ===
+// === Module 11005: HorizontalAutocompleteWrapper ===
 
-// Module 10869 (HorizontalAutocompleteWrapper)
+// Module 11005 (HorizontalAutocompleteWrapper)
 import noop from "module_19" /* 19 */;
 
 const require = globalThis.__r;
@@ -137,10 +137,10 @@ export default function HorizontalAutocompleteWrapper(channel) {
   HorizontalAutocompleteWrapperTsx1.__closure = items5;
   HorizontalAutocompleteWrapperTsx1.__workletHash = 15765485703035;
   HorizontalAutocompleteWrapperTsx1.__initData = tmp13;
-  const animatedStyle = require("module_1655").useAnimatedStyle(HorizontalAutocompleteWrapperTsx1);
+  const animatedStyle = require("module_1656").useAnimatedStyle(HorizontalAutocompleteWrapperTsx1);
   let obj3 = {
     style: null,
-    children: ref(require("module_7483").FlashList, {
+    children: ref(require("module_7526").FlashList, {
       ref,
       keyboardShouldPersistTaps: "always",
       horizontal: true,

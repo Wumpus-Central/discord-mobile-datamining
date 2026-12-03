@@ -1,25 +1,25 @@
-// === Module 14442: ReferralTrialEmbed ===
+// === Module 8516: ReferralTrialEmbed ===
 
-// Module 14442 (ReferralTrialEmbed)
+// Module 8516 (ReferralTrialEmbed)
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1112 */;
-import MetaQuestUtils from "MetaQuestUtils" /* 1627 */;
-import PremiumUtils from "PremiumUtils" /* 2175 */;
-import HelpdeskUtilsDefault from "HelpdeskUtils" /* 2189 */;
-import createStyles from "createStyles" /* 5044 */;
-import UserUtilsDefault from "UserUtils" /* 5100 */;
-import renderer_EmbedUtils from "renderer/EmbedUtils" /* 8822 */;
-import premium_ProductIds from "premium/ProductIds" /* 9114 */;
-import useTrialOffer from "useTrialOffer" /* 9139 */;
-import _modDef9245 from "module_9245" /* 9245 */;
-import _modDef9639 from "module_9639" /* 9639 */;
-import ReferralProgramUtils from "ReferralProgramUtils" /* 13924 */;
-import _modDef14443 from "module_14443" /* 14443 */;
-import ChannelStore from "ChannelStore" /* 4893 */;
+import MetaQuestUtils from "MetaQuestUtils" /* 1628 */;
+import PremiumUtils from "PremiumUtils" /* 2176 */;
+import HelpdeskUtilsDefault from "HelpdeskUtils" /* 2190 */;
+import createStyles from "createStyles" /* 5151 */;
+import UserUtilsDefault from "UserUtils" /* 5207 */;
+import useTrialOffer from "useTrialOffer" /* 5962 */;
+import renderer_EmbedUtils from "renderer/EmbedUtils" /* 8337 */;
+import _modDef8500 from "module_8500" /* 8500 */;
+import ProductIds from "ProductIds" /* 8503 */;
+import ReferralProgramUtils from "ReferralProgramUtils" /* 8505 */;
+import _modDef8517 from "module_8517" /* 8517 */;
+import _modDef8518 from "module_8518" /* 8518 */;
+import ChannelStore from "ChannelStore" /* 5000 */;
 import UserStore from "UserStore" /* 1388 */;
-import SubscriptionStore from "SubscriptionStore" /* 2180 */;
-import UserOfferStore from "UserOfferStore" /* 9140 */;
-import IAPStore from "IAPStore" /* 9105 */;
+import SubscriptionStore from "SubscriptionStore" /* 2181 */;
+import UserOfferStore from "UserOfferStore" /* 5963 */;
+import IAPStore from "IAPStore" /* 5946 */;
 
 const PremiumUtilsDefault = PremiumUtils;
 
@@ -38,13 +38,13 @@ export function createReferralTrialEmbedRedeemable(message, theme, id, relevantU
     const channel = ChannelStore.getChannel(message.getChannelId());
     if (null != channel) {
       if (channel.isDM()) {
-        const obj = { backgroundColor, borderColor: backgroundColor, thumbnailCornerRadius: 3, headerLogoUrl: renderer_EmbedUtils.getAssetUriForEmbed(_modDef9245), headerText: null, headerColor: null, thumbnailUrl: null };
+        const obj = { backgroundColor, borderColor: backgroundColor, thumbnailCornerRadius: 3, headerLogoUrl: renderer_EmbedUtils.getAssetUriForEmbed(_modDef8517), headerText: null, headerColor: null, thumbnailUrl: null };
         const intl = util.intl;
         const tmp44Result = renderer_EmbedUtils;
         obj.headerText = intl.string(util.t.gtNqJQ).toLocaleLowerCase();
         obj.headerColor = headerTextColor;
         const stringResult = intl.string(util.t.gtNqJQ);
-        obj.thumbnailUrl = renderer_EmbedUtils.getAssetUriForEmbed(_modDef14443);
+        obj.thumbnailUrl = renderer_EmbedUtils.getAssetUriForEmbed(_modDef8518);
         let userId;
         if (relevantUserTrialOffer != null) {
           userId = relevantUserTrialOffer.userId;
@@ -77,7 +77,7 @@ export function createReferralTrialEmbedRedeemable(message, theme, id, relevantU
               const userTrialOffer = UserOfferStore.getUserTrialOffer(closure_9);
               IAPStore.getOfferIds();
               const _Object = Object;
-              const values = Object.values(premium_ProductIds.TrialIdToProductOfferId[closure_9]);
+              const values = Object.values(ProductIds.TrialIdToProductOfferId[closure_9]);
               id = undefined;
               if (userTrialOffer != null) {
                 id = userTrialOffer.id;
@@ -158,7 +158,7 @@ export function createReferralTrialEmbedRedeemable(message, theme, id, relevantU
                     const intl8 = util.intl;
                     obj11.acceptLabelText = intl8.string(util.t.bXTClc);
                     obj11.acceptLabelColor = acceptLabelColor;
-                    obj11.acceptLabelIconUrl = renderer_EmbedUtils.getAssetUriForEmbed(_modDef9639);
+                    obj11.acceptLabelIconUrl = renderer_EmbedUtils.getAssetUriForEmbed(_modDef8500);
                     tmp33 = obj11;
                     const tmp44Result11 = renderer_EmbedUtils;
                   }

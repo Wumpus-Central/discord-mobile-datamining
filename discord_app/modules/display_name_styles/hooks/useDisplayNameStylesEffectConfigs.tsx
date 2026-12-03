@@ -1,21 +1,21 @@
-// === Module 9813: useDisplayNameStylesEffectConfigs ===
+// === Module 10243: useDisplayNameStylesEffectConfigs ===
 
-// Module 9813 (useDisplayNameStylesEffectConfigs)
+// Module 10243 (useDisplayNameStylesEffectConfigs)
 import util from "util" /* 1112 */;
 import DisplayNameFont from "DisplayNameFont" /* 1398 */;
-import _modDef3304 from "module_3304" /* 3304 */;
-import useDisplayNameStylesEffectDefaultColorsDefault from "useDisplayNameStylesEffectDefaultColors" /* 9814 */;
+import _modDef3381 from "module_3381" /* 3381 */;
+import useDisplayNameStylesEffectDefaultColorsDefault from "useDisplayNameStylesEffectDefaultColors" /* 10244 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
 const DISPLAY_NAME_STYLES_EFFECT_NAMES = {};
-DISPLAY_NAME_STYLES_EFFECT_NAMES[fn(1399).DisplayNameEffect.SOLID] = _modDef3304.OpWJ3f;
-DISPLAY_NAME_STYLES_EFFECT_NAMES[fn(1399).DisplayNameEffect.GRADIENT] = _modDef3304["i9e/u1"];
-DISPLAY_NAME_STYLES_EFFECT_NAMES[fn(1399).DisplayNameEffect.NEON] = _modDef3304.x68b1F;
-DISPLAY_NAME_STYLES_EFFECT_NAMES[fn(1399).DisplayNameEffect.TOON] = _modDef3304.otpeeM;
-DISPLAY_NAME_STYLES_EFFECT_NAMES[fn(1399).DisplayNameEffect.POP] = _modDef3304.cjQOKb;
-DISPLAY_NAME_STYLES_EFFECT_NAMES[fn(1399).DisplayNameEffect.GUMMY] = _modDef3304.x9Gtie;
-DISPLAY_NAME_STYLES_EFFECT_NAMES[fn(1399).DisplayNameEffect.PRISM] = _modDef3304["/M7psm"];
+DISPLAY_NAME_STYLES_EFFECT_NAMES[fn(1399).DisplayNameEffect.SOLID] = _modDef3381.OpWJ3f;
+DISPLAY_NAME_STYLES_EFFECT_NAMES[fn(1399).DisplayNameEffect.GRADIENT] = _modDef3381["i9e/u1"];
+DISPLAY_NAME_STYLES_EFFECT_NAMES[fn(1399).DisplayNameEffect.NEON] = _modDef3381.x68b1F;
+DISPLAY_NAME_STYLES_EFFECT_NAMES[fn(1399).DisplayNameEffect.TOON] = _modDef3381.otpeeM;
+DISPLAY_NAME_STYLES_EFFECT_NAMES[fn(1399).DisplayNameEffect.POP] = _modDef3381.cjQOKb;
+DISPLAY_NAME_STYLES_EFFECT_NAMES[fn(1399).DisplayNameEffect.GUMMY] = _modDef3381.x9Gtie;
+DISPLAY_NAME_STYLES_EFFECT_NAMES[fn(1399).DisplayNameEffect.PRISM] = _modDef3381["/M7psm"];
 let closure_5 = { [fn(1399).DisplayNameEffect.SOLID]: 3, [fn(1399).DisplayNameEffect.GRADIENT]: 2.5, [fn(1399).DisplayNameEffect.GLOW]: 2.5, [fn(1399).DisplayNameEffect.PRISM]: 2.5, [fn(1399).DisplayNameEffect.NEON]: 3, [fn(1399).DisplayNameEffect.TOON]: 3, [fn(1399).DisplayNameEffect.POP]: 3, [fn(1399).DisplayNameEffect.GUMMY]: 3 };
 const size = fn(2);
 const result = size.fileFinishedImporting("modules/display_name_styles/hooks/useDisplayNameStylesEffectConfigs.tsx");
@@ -29,7 +29,7 @@ export function useDisplayNameStylesEffectConfig(effectId) {
     const intl = util.intl;
     let OpWJ3f = obj[effectId];
     if (OpWJ3f == null) {
-      OpWJ3f = _modDef3304.OpWJ3f;
+      OpWJ3f = _modDef3381.OpWJ3f;
     }
     obj = { name: intl.string(OpWJ3f), defaultColors: colors, previewStyles: { fontId: DisplayNameFont.DisplayNameFont.DEFAULT, effectId, colors }, minContrastRatio: null };
     let num = closure_5[effectId];

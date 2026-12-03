@@ -1,25 +1,25 @@
-// === Module 14529: QuestEmbed ===
+// === Module 14621: QuestEmbed ===
 
-// Module 14529 (QuestEmbed)
+// Module 14621 (QuestEmbed)
 import _mod17 from "module_17" /* 17 */;
 import Constants from "Constants" /* 1071 */;
 import util from "util" /* 1112 */;
 import PlatformUtils from "PlatformUtils" /* 1380 */;
-import MetaQuestUtils from "MetaQuestUtils" /* 1627 */;
-import shared from "shared" /* 5051 */;
-import Constants2 from "Constants" /* 5777 */;
-import QuestTypes from "QuestTypes" /* 6875 */;
-import QuestDataUtils from "QuestDataUtils" /* 8363 */;
-import AnalyticsActions from "AnalyticsActions" /* 8384 */;
-import utils_QuestUtils from "utils/QuestUtils" /* 8389 */;
-import QuestTaskUtils from "QuestTaskUtils" /* 8391 */;
-import AssetUtils from "AssetUtils" /* 9905 */;
-import getEmbedThemeColorsDefault from "getEmbedThemeColors" /* 12394 */;
-import QuestCopyHooks from "QuestCopyHooks" /* 13847 */;
-import _modDef14530 from "module_14530" /* 14530 */;
+import MetaQuestUtils from "MetaQuestUtils" /* 1628 */;
+import shared from "shared" /* 5158 */;
+import Constants2 from "Constants" /* 5781 */;
+import QuestTypes from "QuestTypes" /* 6015 */;
+import getEmbedThemeColorsDefault from "getEmbedThemeColors" /* 8335 */;
+import AnalyticsActions from "AnalyticsActions" /* 9628 */;
+import QuestDataUtils from "QuestDataUtils" /* 9633 */;
+import utils_QuestUtils from "utils/QuestUtils" /* 9634 */;
+import QuestTaskUtils from "QuestTaskUtils" /* 9636 */;
+import AssetUtils from "AssetUtils" /* 9738 */;
+import QuestCopyHooks from "QuestCopyHooks" /* 14279 */;
+import _modDef14622 from "module_14622" /* 14622 */;
 import ThemeStore from "ThemeStore" /* 1192 */;
-import QuestStore from "QuestStore" /* 8376 */;
-import QuestConstants from "QuestConstants" /* 6872 */;
+import QuestStore from "QuestStore" /* 9588 */;
+import QuestConstants from "QuestConstants" /* 6012 */;
 import size from "module_2" /* 2 */;
 
 const Image = _mod17.Image;
@@ -43,7 +43,7 @@ export function createQuestsEmbed(questId) {
     obj2.headerColor = colors5.headerColor;
     obj2.titleText = intl9.string(util.t["6LxbQM"]);
     ({ titleColor: obj25.titleColor, bodyTextColor: obj25.subtitleColor, bodyTextColor: obj25.bodyTextColor } = colors5);
-    obj2.thumbnailUrl = Image.resolveAssetSource(_modDef14530).uri;
+    obj2.thumbnailUrl = Image.resolveAssetSource(_modDef14622).uri;
     obj2.embedCanBeTapped = true;
     obj2.canBeAccepted = true;
     obj2.type = InviteTypes.GUILD;
@@ -114,7 +114,7 @@ export function createQuestsEmbed(questId) {
         obj8.headerColor = colors6.headerColor;
         obj8.titleText = intl12.string(util.t["rxf+nx"]);
         ({ titleColor: obj34.titleColor, bodyTextColor: obj34.subtitleColor, bodyTextColor: obj34.bodyTextColor } = colors6);
-        obj8.thumbnailUrl = Image.resolveAssetSource(_modDef14530).uri;
+        obj8.thumbnailUrl = Image.resolveAssetSource(_modDef14622).uri;
         obj8.embedCanBeTapped = true;
         obj8.canBeAccepted = true;
         obj8.type = InviteTypes.GUILD;
@@ -142,7 +142,7 @@ export function createQuestsEmbed(questId) {
       obj10.headerColor = colors3.headerColor;
       obj10.titleText = intl7.string(util.t.Dd6Daw);
       ({ titleColor: obj18.titleColor, bodyTextColor: obj18.subtitleColor, bodyTextColor: obj18.bodyTextColor } = colors3);
-      obj10.thumbnailUrl = Image.resolveAssetSource(_modDef14530).uri;
+      obj10.thumbnailUrl = Image.resolveAssetSource(_modDef14622).uri;
       obj10.embedCanBeTapped = true;
       obj10.canBeAccepted = true;
       obj10.type = InviteTypes.GUILD;
@@ -254,7 +254,7 @@ export function createQuestsEmbed(questId) {
         obj20.headerColor = colors.headerColor;
         obj20.titleText = intl.string(util.t.Dd6Daw);
         ({ titleColor: obj4.titleColor, bodyTextColor: obj4.subtitleColor, bodyTextColor: obj4.bodyTextColor } = colors);
-        obj20.thumbnailUrl = Image.resolveAssetSource(_modDef14530).uri;
+        obj20.thumbnailUrl = Image.resolveAssetSource(_modDef14622).uri;
         obj20.embedCanBeTapped = true;
         obj20.canBeAccepted = true;
         obj20.type = InviteTypes.GUILD;

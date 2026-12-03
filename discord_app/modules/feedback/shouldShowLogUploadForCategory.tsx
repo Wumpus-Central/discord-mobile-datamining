@@ -1,7 +1,7 @@
-// === Module 19744: shouldShowLogUploadForCategory ===
+// === Module 19921: shouldShowLogUploadForCategory ===
 
-// Module 19744 (shouldShowLogUploadForCategory)
-import Constants from "Constants" /* 12177 */;
+// Module 19921 (shouldShowLogUploadForCategory)
+import Constants from "Constants" /* 11787 */;
 import size from "module_2" /* 2 */;
 
 const FeedbackRating = Constants.FeedbackRating;

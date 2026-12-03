@@ -1,9 +1,9 @@
-// === Module 7664: conjureAgentReaction ===
+// === Module 7711: conjureAgentReaction ===
 
-// Module 7664 (conjureAgentReaction)
+// Module 7711 (conjureAgentReaction)
 import util from "util" /* 1112 */;
-import _modDef4246 from "module_4246" /* 4246 */;
-import UnicodeEmojisDefault from "UnicodeEmojis" /* 4990 */;
+import _modDef4353 from "module_4353" /* 4353 */;
+import UnicodeEmojisDefault from "UnicodeEmojis" /* 5097 */;
 import size from "module_2" /* 2 */;
 
 const re3 = /^\d{17,20}$/;
@@ -46,5 +46,5 @@ export function getConjureAgentReactionLabel(reaction) {
     emojiName = UnicodeEmojisDefault.convertSurrogateToName(reaction.emoji, false);
   }
   const intl = util.intl;
-  return intl.formatToPlainString(_modDef4246.lxXLho, { emojiName });
+  return intl.formatToPlainString(_modDef4353.lxXLho, { emojiName });
 }

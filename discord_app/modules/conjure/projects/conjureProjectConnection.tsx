@@ -1,9 +1,9 @@
-// === Module 14763: conjureProjectConnection ===
+// === Module 14854: conjureProjectConnection ===
 
-// Module 14763 (conjureProjectConnection)
+// Module 14854 (conjureProjectConnection)
 import DispatcherDefault from "Dispatcher" /* 572 */;
-import ConjureActionCreators from "ConjureActionCreators" /* 7668 */;
-import ConjureProjectStore from "ConjureProjectStore" /* 6935 */;
+import ConjureActionCreators from "ConjureActionCreators" /* 7715 */;
+import ConjureProjectStore from "ConjureProjectStore" /* 5335 */;
 
 require = fn;
 const size = fn(2);

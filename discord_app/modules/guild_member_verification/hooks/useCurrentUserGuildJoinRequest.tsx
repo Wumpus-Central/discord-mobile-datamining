@@ -1,7 +1,7 @@
-// === Module 7010: useCurrentUserGuildJoinRequest ===
+// === Module 6562: useCurrentUserGuildJoinRequest ===
 
-// Module 7010 (useCurrentUserGuildJoinRequest)
-import UserGuildJoinRequestStore from "UserGuildJoinRequestStore" /* 5078 */;
+// Module 6562 (useCurrentUserGuildJoinRequest)
+import UserGuildJoinRequestStore from "UserGuildJoinRequestStore" /* 5185 */;
 
 const require = globalThis.__r;
 

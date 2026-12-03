@@ -1,6 +1,6 @@
-// === Module 13651: ChannelSafeAreaBottomNoop ===
+// === Module 13407: ChannelSafeAreaBottomNoop ===
 
-// Module 13651 (ChannelSafeAreaBottomNoop)
+// Module 13407 (ChannelSafeAreaBottomNoop)
 import noop from "module_19" /* 19 */;
 
 const View = fn(17).View;

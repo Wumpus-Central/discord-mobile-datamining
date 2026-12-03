@@ -1,13 +1,13 @@
-// === Module 18568: ConjureEffortPicker ===
+// === Module 18735: ConjureEffortPicker ===
 
-// Module 18568 (ConjureEffortPicker)
+// Module 18735 (ConjureEffortPicker)
 import util from "util" /* 1112 */;
-import _modDef4246 from "module_4246" /* 4246 */;
-import TableRadioRow from "TableRadioRow" /* 7254 */;
-import BottomSheetTitleHeader from "BottomSheetTitleHeader" /* 7508 */;
-import ActionSheet from "ActionSheet" /* 7547 */;
-import ConjureEffortTiers from "ConjureEffortTiers" /* 18569 */;
-import ConjureModelLabels from "ConjureModelLabels" /* 18570 */;
+import _modDef4353 from "module_4353" /* 4353 */;
+import TableRadioRow from "TableRadioRow" /* 6848 */;
+import BottomSheetTitleHeader from "BottomSheetTitleHeader" /* 7551 */;
+import ActionSheet from "ActionSheet" /* 7607 */;
+import ConjureEffortTiers from "ConjureEffortTiers" /* 18736 */;
+import ConjureModelLabels from "ConjureModelLabels" /* 18737 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
 
@@ -71,7 +71,7 @@ class ConjureEffortPicker {
         const tmp2Result = ConjureEffortTiers;
       } else {
         const intl = util.intl;
-        result = intl.string(_modDef4246["17yEQw"]);
+        result = intl.string(_modDef4353["17yEQw"]);
       }
       obj.subLabel = result;
       obj.value = value;
@@ -207,7 +207,7 @@ export function ConjureEffortPickerSheet(onChange) {
   const obj = { header: null, children: null };
   const obj2 = { title: null };
   const intl = util.intl;
-  obj2.title = intl.string(_modDef4246.aBPQxX);
+  obj2.title = intl.string(_modDef4353.aBPQxX);
   obj.header = timestampProducer(BottomSheetTitleHeader.BottomSheetTitleHeader, obj2);
   obj.children = timestampProducer(View, { children: timestampProducer(ConjureEffortPicker, { settings: tmp[0], tiers, choices, disabled: false, onChange: callback, hideTitle: true }) });
   return timestampProducer(ActionSheet.ActionSheet, obj);

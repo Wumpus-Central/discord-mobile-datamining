@@ -1,7 +1,7 @@
-// === Module 6947: MessageRequestStore ===
+// === Module 5342: MessageRequestStore ===
 
-// Module 6947 (MessageRequestStore)
-import ChannelStore from "ChannelStore" /* 4893 */;
+// Module 5342 (MessageRequestStore)
+import ChannelStore from "ChannelStore" /* 5000 */;
 import MobileCacheSnapshotStore from "MobileCacheSnapshotStore" /* 1070 */;
 
 function processChannel(isMessageRequest) {

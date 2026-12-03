@@ -1,22 +1,22 @@
-// === Module 13356: SelectDoubleTapEmojiRow ===
+// === Module 13106: SelectDoubleTapEmojiRow ===
 
-// Module 13356 (SelectDoubleTapEmojiRow)
+// Module 13106 (SelectDoubleTapEmojiRow)
 import nativeDefault from "native" /* 575 */;
 import AvatarUtilsDefault from "AvatarUtils" /* 1414 */;
-import MessageReactionsTypes from "MessageReactionsTypes" /* 5626 */;
-import EmojiDefault from "Emoji" /* 7489 */;
-import openEmojiPickerActionSheet from "openEmojiPickerActionSheet" /* 9538 */;
+import EmojiDefault from "Emoji" /* 7532 */;
+import MessageReactionsTypes from "MessageReactionsTypes" /* 8347 */;
+import openEmojiPickerActionSheet from "openEmojiPickerActionSheet" /* 11293 */;
 import noop from "module_19" /* 19 */;
-import AccessibilityStore from "AccessibilityStore" /* 5045 */;
+import AccessibilityStore from "AccessibilityStore" /* 5152 */;
 
 require = fn;
 const View = fn(17).View;
-const ACTION_SHEET_MAX_WIDTH = fn(5273).ACTION_SHEET_MAX_WIDTH;
+const ACTION_SHEET_MAX_WIDTH = fn(7553).ACTION_SHEET_MAX_WIDTH;
 const EmojiConstants = fn(1391);
 ({ EMOJI_URL_BASE_SIZE: metroImportDefault, EmojiIntention: closure_8 } = EmojiConstants);
 const jsxProd = fn(21);
 ({ jsx: closure_9, Fragment: closure_10, jsxs: closure_11 } = jsxProd);
-const createStyles = fn(5044);
+const createStyles = fn(5151);
 let obj = { emoji: { width: 24, height: 24 }, customEmoji: { width: 24, height: 24 }, textEmoji: null, emojiRow: null, emojiPressable: null, selectedEmojiPressable: null, emojiWrapper: null, selectedEmojiWrapper: null, chooseEmojiButton: null, customReactionOverlay: null, selectedCustomReactionIcon: null };
 let PlatformUtils = fn(1380);
 let num = 20;
@@ -100,7 +100,7 @@ let closure_13 = noop.memo(function EmojiButton(emoji) {
   obj4.src = url;
   obj3.children = closure_9(EmojiDefault, obj4);
   obj2.children = closure_9(View, obj3);
-  return closure_9(emoji(6153).PressableOpacity, obj2);
+  return closure_9(emoji(6765).PressableOpacity, obj2);
 });
 const obj11 = { color: nativeDefault.colors.REDESIGN_BUTTON_TERTIARY_TEXT };
 size = fn(2);
@@ -152,7 +152,7 @@ export default noop.memo(function SelectDoubleTapEmojiRow(selectedEmoji) {
   const obj4 = {
     accessibilityRole: "button",
     onPress() {
-      const obj2 = { onPressEmoji, channel: "isArray", pickerIntention: constants.DEFAULT_REACT_EMOJI, reactionType: MessageReactionsTypes.ReactionTypes.NORMAL, startExpanded: false };
+      const obj2 = { onPressEmoji, channel: "isArray", pickerIntention: constants.DEFAULT_REACT_EMOJI, reactionType: MessageReactionsTypes.ReactionTypes.NORMAL, startExpanded: null };
       const result = openEmojiPickerActionSheet.openEmojiPickerActionSheet(obj2, "stack");
     },
     style: null,

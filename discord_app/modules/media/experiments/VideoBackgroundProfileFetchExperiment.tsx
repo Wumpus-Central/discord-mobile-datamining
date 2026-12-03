@@ -1,6 +1,6 @@
-// === Module 9517: VideoBackgroundProfileFetchExperiment ===
+// === Module 8782: VideoBackgroundProfileFetchExperiment ===
 
-// Module 9517 (VideoBackgroundProfileFetchExperiment)
+// Module 8782 (VideoBackgroundProfileFetchExperiment)
 import ApexExperiment from "ApexExperiment" /* 1452 */;
 import size from "module_2" /* 2 */;
 

@@ -1,8 +1,8 @@
-// === Module 18369: reactionUtils ===
+// === Module 18536: reactionUtils ===
 
-// Module 18369 (reactionUtils)
-import MessageActionCreatorsDefault from "MessageActionCreators" /* 8246 */;
-import MessageParserDefault from "MessageParser" /* 8346 */;
+// Module 18536 (reactionUtils)
+import MessageActionCreatorsDefault from "MessageActionCreators" /* 5969 */;
+import MessageParserDefault from "MessageParser" /* 8533 */;
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/content_inventory/reactionUtils.tsx");

@@ -1,10 +1,10 @@
-// === Module 6032: getReportedPresetResolution ===
+// === Module 5552: getReportedPresetResolution ===
 
-// Module 6032 (getReportedPresetResolution)
-import getFrontierTuningConfigIfEligibleDefault from "getFrontierTuningConfigIfEligible" /* 5991 */;
+// Module 5552 (getReportedPresetResolution)
+import getFrontierTuningConfigIfEligibleDefault from "getFrontierTuningConfigIfEligible" /* 5508 */;
 import UserStore from "UserStore" /* 1388 */;
 
-const StreamSettingsConstants = fn(5944);
+const StreamSettingsConstants = fn(5459);
 ({ ApplicationStreamFPS: c3, ApplicationStreamResolutions: closure_4 } = StreamSettingsConstants);
 const size = fn(2);
 const result = size.fileFinishedImporting("modules/go_live/utils/getReportedPresetResolution.tsx");

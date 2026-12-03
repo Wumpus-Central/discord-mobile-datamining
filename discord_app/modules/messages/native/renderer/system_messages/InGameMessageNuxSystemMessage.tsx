@@ -1,13 +1,13 @@
-// === Module 14434: InGameMessageNuxSystemMessage ===
+// === Module 8493: InGameMessageNuxSystemMessage ===
 
-// Module 14434 (InGameMessageNuxSystemMessage)
+// Module 8493 (InGameMessageNuxSystemMessage)
 import util from "util" /* 1112 */;
-import HelpdeskUtilsDefault from "HelpdeskUtils" /* 2189 */;
-import useAuthorWithProcessedColor from "useAuthorWithProcessedColor" /* 12010 */;
-import resolveMessageContentColorsDefault from "resolveMessageContentColors" /* 14376 */;
-import formatUsernameOnClickDefault from "formatUsernameOnClick" /* 14380 */;
-import createCommonMessageDefault from "createCommonMessage" /* 14381 */;
-import ApplicationStore from "ApplicationStore" /* 2166 */;
+import HelpdeskUtilsDefault from "HelpdeskUtils" /* 2190 */;
+import resolveMessageContentColorsDefault from "resolveMessageContentColors" /* 8354 */;
+import useAuthorWithProcessedColor from "useAuthorWithProcessedColor" /* 8361 */;
+import formatUsernameOnClickDefault from "formatUsernameOnClick" /* 8363 */;
+import createCommonMessageDefault from "createCommonMessage" /* 8365 */;
+import ApplicationStore from "ApplicationStore" /* 2167 */;
 
 require = fn;
 const HelpdeskArticles = fn(1071).HelpdeskArticles;

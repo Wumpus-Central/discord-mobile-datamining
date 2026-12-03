@@ -1,10 +1,10 @@
-// === Module 12484: MenuActionItemComponent ===
+// === Module 12232: MenuActionItemComponent ===
 
-// Module 12484 (MenuActionItemComponent)
-import Server from "Server" /* 2119 */;
-import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5258 */;
-import InteractionComponentTypes from "InteractionComponentTypes" /* 6406 */;
-import MaskedLinkUtils from "MaskedLinkUtils" /* 7813 */;
+// Module 12232 (MenuActionItemComponent)
+import Server from "Server" /* 2120 */;
+import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5579 */;
+import InteractionComponentTypes from "InteractionComponentTypes" /* 6086 */;
+import MaskedLinkUtils from "MaskedLinkUtils" /* 7876 */;
 import noop from "module_19" /* 19 */;
 
 const require = globalThis.__r;

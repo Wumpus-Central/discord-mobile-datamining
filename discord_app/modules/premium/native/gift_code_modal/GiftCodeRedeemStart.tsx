@@ -1,26 +1,26 @@
-// === Module 11942: GiftCodeRedeemStart ===
+// === Module 11588: GiftCodeRedeemStart ===
 
-// Module 11942 (GiftCodeRedeemStart)
+// Module 11588 (GiftCodeRedeemStart)
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1112 */;
 import native from "native" /* 1187 */;
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1257 */;
-import UserUtilsDefault from "UserUtils" /* 5100 */;
-import GiftCodeUtils from "GiftCodeUtils" /* 5791 */;
-import SlayerStorefrontUtils from "SlayerStorefrontUtils" /* 7589 */;
-import SocialLayerStorefrontActionCreators from "SocialLayerStorefrontActionCreators" /* 9409 */;
-import ProfileEffectUserPreviewDefault from "ProfileEffectUserPreview" /* 9484 */;
-import SoundboardActionCreators from "SoundboardActionCreators" /* 10408 */;
-import ProfileFrameUserPreviewDefault from "ProfileFrameUserPreview" /* 11289 */;
-import actions_GiftCodeActionCreatorsDefault from "actions/GiftCodeActionCreators" /* 11940 */;
-import GiftCodeRedeemModal from "GiftCodeRedeemModal" /* 11941 */;
-import NameplatePreview from "NameplatePreview" /* 11953 */;
-import GiftBoxAnimationDefault from "GiftBoxAnimation" /* 11957 */;
+import UserUtilsDefault from "UserUtils" /* 5207 */;
+import GiftCodeUtils from "GiftCodeUtils" /* 5896 */;
+import SlayerStorefrontUtils from "SlayerStorefrontUtils" /* 7651 */;
+import ProfileEffectUserPreviewDefault from "ProfileEffectUserPreview" /* 8766 */;
+import SocialLayerStorefrontActionCreators from "SocialLayerStorefrontActionCreators" /* 10199 */;
+import ProfileFrameUserPreviewDefault from "ProfileFrameUserPreview" /* 10238 */;
+import NameplatePreview from "NameplatePreview" /* 10239 */;
+import actions_GiftCodeActionCreatorsDefault from "actions/GiftCodeActionCreators" /* 11586 */;
+import GiftCodeRedeemModal from "GiftCodeRedeemModal" /* 11587 */;
+import SoundboardActionCreators from "SoundboardActionCreators" /* 11597 */;
+import GiftBoxAnimationDefault from "GiftBoxAnimation" /* 11603 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
-import GiftCodeStore from "GiftCodeStore" /* 11937 */;
+import GiftCodeStore from "GiftCodeStore" /* 11583 */;
 import UserStore from "UserStore" /* 1388 */;
-import SKUStore from "SKUStore" /* 6361 */;
+import SKUStore from "SKUStore" /* 6533 */;
 
 require = fn;
 get_ActivityIndicator = fn(17);
@@ -30,7 +30,7 @@ const Constants = fn(1071);
 ({ AnalyticEvents: closure_11, GiftCodeModalStates: closure_12, NOOP: map1 } = Constants);
 const jsxProd = fn(21);
 ({ jsx: closure_14, Fragment: closure_15, jsxs: closure_16 } = jsxProd);
-const createStyles = fn(5044);
+const createStyles = fn(5151);
 let obj2 = { container: { flex: 1, justifyContent: "space-between", backgroundColor: nativeDefault.colors.BACKGROUND_BASE_LOW }, body: { flex: 1, alignItems: "center", justifyContent: "center", paddingTop: 28 }, bodyWithMessage: { flex: 0 }, nameplateContainer: { width: "100%" }, nameplateContainerOffCenter: { paddingBottom: 56 }, message: { gap: 8 }, text: { textAlign: "center", paddingHorizontal: 32 }, footer: { paddingHorizontal: 24, paddingBottom: 12 }, renewsText: null, confettiBackground: null, confettiImage: null, emojiContainer: null, imageWrapper: null, collectiblesAsset: null, collectiblesAssetBundle: null, giftCardAsset: null, linkAccountIcon: null };
 let obj3 = { flex: 1, justifyContent: "space-between", backgroundColor: nativeDefault.colors.BACKGROUND_BASE_LOW };
 obj2.renewsText = { textAlign: "center", paddingHorizontal: 32, marginTop: nativeDefault.space.PX_8 };
@@ -529,7 +529,7 @@ export default function GiftCodeRedeemStart(giftCode) {
           const intl8 = tmp2(tmp3[9]).intl;
           obj35.text = intl8.string(tmp2(tmp3[9]).t["3nWhcJ"]);
           obj35.onPress = function onPress() {
-            GiftCodeUtils.trackStep({ step: constants2.ERROR, giftCode, customMessage, emojiName, soundId });
+            GiftCodeUtils.trackStep({ step: constants2.ERROR, giftCode: stateFromStores1, customMessage, emojiName, soundId });
             closure_6.push(GiftCodeRedeemModal.GiftCodeModalScreens.ERROR, { message });
           };
           tmp33Result5 = tmp33(tmp2(tmp3[48]).Button, obj35);
@@ -575,7 +575,7 @@ export default function GiftCodeRedeemStart(giftCode) {
               code: giftCode.code,
               onRedeemed() {
                 giftCode(soundId[11]).trackStep({ step: hasAlreadyLinked.SUCCESS, giftCode, customMessage, emojiName, soundId });
-                closure_1_6.push(giftCode(soundId[49]).GiftCodeModalScreens.SUCCESS, { giftCode: giftCode2 });
+                closure_1_6.push(giftCode(soundId[49]).GiftCodeModalScreens.SUCCESS, { giftCode });
               },
               onError(error) {
                 giftCode(soundId[11]).trackStep({ step: hasAlreadyLinked.ERROR, giftCode, customMessage, emojiName, soundId });

@@ -1,13 +1,13 @@
-// === Module 14233: GameProfileDetails ===
+// === Module 9475: GameProfileDetails ===
 
-// Module 14233 (GameProfileDetails)
+// Module 9475 (GameProfileDetails)
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1112 */;
-import Server from "Server" /* 2119 */;
-import DateUtilsAll from "DateUtils" /* 4866 */;
-import Text_Text from "Text/Text" /* 5635 */;
-import LinkingDefault from "Linking" /* 5723 */;
-import SKUUtils from "SKUUtils" /* 8795 */;
+import Server from "Server" /* 2120 */;
+import DateUtilsAll from "DateUtils" /* 4973 */;
+import Text_Text from "Text/Text" /* 5670 */;
+import LinkingDefault from "Linking" /* 5856 */;
+import SKUUtils from "SKUUtils" /* 9330 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
@@ -30,17 +30,17 @@ function GameProfileWebsiteLink(action) {
 }
 get_ActivityIndicator = fn(17);
 ({ View: hasOwnProperty, Pressable: closure_6 } = get_ActivityIndicator);
-const IGDB_ATTRIBUTION_LINK = fn(8762).IGDB_ATTRIBUTION_LINK;
+const IGDB_ATTRIBUTION_LINK = fn(8879).IGDB_ATTRIBUTION_LINK;
 const jsxProd = fn(21);
 ({ jsx: closure_8, jsxs: closure_9 } = jsxProd);
 let obj = {};
-obj[fn(8759).PlatformType.DESKTOP] = fn(13365).ScreenIcon;
-obj.mobile = fn(7325).MobilePhoneIcon;
-obj[fn(8759).PlatformType.XBOX] = fn(8784).XboxNeutralIcon;
-obj[fn(8759).PlatformType.PLAYSTATION] = fn(14234).PlaystationNeutralIcon;
-obj[fn(8759).PlatformType.NINTENDO] = fn(14236).NintendoSwitchNeutralIcon;
-obj[fn(8759).PlatformType.ROBLOX] = fn(8774).RobloxNeutralIcon;
-const createStyles = fn(5044);
+obj[fn(8699).PlatformType.DESKTOP] = fn(9476).ScreenIcon;
+obj.mobile = fn(7240).MobilePhoneIcon;
+obj[fn(8699).PlatformType.XBOX] = fn(9319).XboxNeutralIcon;
+obj[fn(8699).PlatformType.PLAYSTATION] = fn(9478).PlaystationNeutralIcon;
+obj[fn(8699).PlatformType.NINTENDO] = fn(9480).NintendoSwitchNeutralIcon;
+obj[fn(8699).PlatformType.ROBLOX] = fn(9309).RobloxNeutralIcon;
+const createStyles = fn(5151);
 let obj3 = { container: { gap: nativeDefault.space.PX_8 }, headerText: null, detailsContainer: null, detailsRow: null, detailsRowValue: null, detailsRowBottomBorder: null, platformsContainer: null, linksContainer: null };
 let obj4 = { gap: nativeDefault.space.PX_8 };
 obj3.headerText = { paddingHorizontal: nativeDefault.space.PX_8 };
@@ -131,7 +131,7 @@ export default function GameProfileDetails(game) {
               items.push(obj2);
             }
             if (length.length <= 0) {
-              const mapped3 = gameProfileLinks.map((item) => trackAction(14240)(item, trackAction(575).colors.ICON_SUBTLE));
+              const mapped3 = gameProfileLinks.map((item) => trackAction(9484)(item, trackAction(575).colors.ICON_SUBTLE));
               const found = mapped3.filter((item) => null != item);
               if (found.length > 0) {
                 const obj3 = { label: null, value: null };
@@ -169,7 +169,7 @@ export default function GameProfileDetails(game) {
               const obj8 = {
                 style: closure_2.platformsContainer,
                 children: length.map((item) => {
-                            obj = { size: "md", color: trackAction(575).colors.ICON_SUBTLE, accessibilityLabel: game(14239).getGameProfilePlatformText(item) };
+                            obj = { size: "md", color: trackAction(575).colors.ICON_SUBTLE, accessibilityLabel: game(9483).getGameProfilePlatformText(item) };
                             return closure_1_8(closure_1_10[item], obj, item);
                           })
               };

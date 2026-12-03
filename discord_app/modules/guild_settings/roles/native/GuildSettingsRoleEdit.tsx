@@ -1,53 +1,53 @@
-// === Module 20128: GuildSettingsRoleEdit ===
+// === Module 20309: GuildSettingsRoleEdit ===
 
-// Module 20128 (GuildSettingsRoleEdit)
+// Module 20309 (GuildSettingsRoleEdit)
 import applyDefault from "apply" /* 12 */;
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1112 */;
 import native from "native" /* 1187 */;
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1257 */;
-import PermissionUtilsAll from "PermissionUtils" /* 4981 */;
-import ToastActionCreatorsDefault from "ToastActionCreators" /* 5726 */;
-import AppAnalyticsUtils from "AppAnalyticsUtils" /* 6014 */;
-import AlertActionCreatorsDefault from "AlertActionCreators" /* 6047 */;
-import Stack_Stack from "Stack/Stack" /* 6116 */;
-import TableRowGroup from "TableRowGroup" /* 6141 */;
-import TableRow from "TableRow" /* 6145 */;
-import GuildActionCreatorsDefault from "GuildActionCreators" /* 6992 */;
-import NavigatorHeader from "NavigatorHeader" /* 7192 */;
-import HeaderActionButton from "HeaderActionButton" /* 7752 */;
-import InlineNotice from "InlineNotice" /* 7942 */;
-import Form from "Form" /* 8089 */;
-import ChannelPermissionsUtils from "ChannelPermissionsUtils" /* 8528 */;
-import ConnectionsRoleActionCreators from "ConnectionsRoleActionCreators" /* 12064 */;
-import GuildSettingsRolesUtils from "GuildSettingsRolesUtils" /* 20119 */;
-import GuildSettingsRolesActionCreators from "GuildSettingsRolesActionCreators" /* 20129 */;
-import GuildSettingsRoleEditDisplayDefault from "GuildSettingsRoleEditDisplay" /* 20130 */;
-import GuildSettingsRoleEditPermissionsDefault from "GuildSettingsRoleEditPermissions" /* 20139 */;
-import GuildSettingsRoleMembersDefault from "GuildSettingsRoleMembers" /* 20141 */;
-import GuildSettingsRoleEditConnectionsControlsDefault from "GuildSettingsRoleEditConnectionsControls" /* 20142 */;
+import PermissionUtilsAll from "PermissionUtils" /* 5088 */;
+import AppAnalyticsUtils from "AppAnalyticsUtils" /* 5533 */;
+import AlertActionCreatorsDefault from "AlertActionCreators" /* 5577 */;
+import Stack_Stack from "Stack/Stack" /* 5669 */;
+import ToastActionCreatorsDefault from "ToastActionCreators" /* 5859 */;
+import GuildActionCreatorsDefault from "GuildActionCreators" /* 6539 */;
+import TableRow from "TableRow" /* 6756 */;
+import NavigatorHeader from "NavigatorHeader" /* 6784 */;
+import TableRowGroup from "TableRowGroup" /* 6847 */;
+import HeaderActionButton from "HeaderActionButton" /* 7815 */;
+import InlineNotice from "InlineNotice" /* 7996 */;
+import Form from "Form" /* 8143 */;
+import ChannelPermissionsUtils from "ChannelPermissionsUtils" /* 9089 */;
+import ConnectionsRoleActionCreators from "ConnectionsRoleActionCreators" /* 11704 */;
+import GuildSettingsRolesUtils from "GuildSettingsRolesUtils" /* 20300 */;
+import GuildSettingsRolesActionCreators from "GuildSettingsRolesActionCreators" /* 20310 */;
+import GuildSettingsRoleEditDisplayDefault from "GuildSettingsRoleEditDisplay" /* 20311 */;
+import GuildSettingsRoleEditPermissionsDefault from "GuildSettingsRoleEditPermissions" /* 20320 */;
+import GuildSettingsRoleMembersDefault from "GuildSettingsRoleMembers" /* 20322 */;
+import GuildSettingsRoleEditConnectionsControlsDefault from "GuildSettingsRoleEditConnectionsControls" /* 20323 */;
 import _objectWithoutProperties from "_objectWithoutProperties" /* 109 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import noop from "module_19" /* 19 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
-import GuildMemberStore from "GuildMemberStore" /* 4956 */;
-import GuildRoleStore from "GuildRoleStore" /* 4950 */;
-import GuildStore from "GuildStore" /* 4915 */;
-import GuildSettingsStore from "GuildSettingsStore" /* 8576 */;
-import GuildSettingsRolesStore from "GuildSettingsRolesStore" /* 20115 */;
+import GuildMemberStore from "GuildMemberStore" /* 5063 */;
+import GuildRoleStore from "GuildRoleStore" /* 5057 */;
+import GuildStore from "GuildStore" /* 5022 */;
+import GuildSettingsStore from "GuildSettingsStore" /* 9136 */;
+import GuildSettingsRolesStore from "GuildSettingsRolesStore" /* 20296 */;
 
 require = fn;
 let closure_4 = ["guild"];
 const View = fn(17).View;
-const isEveryoneRole = fn(4951).isEveryoneRole;
-const RoleColorsStyle = fn(20115).RoleColorsStyle;
-const constants = fn(20110).GuildSettingsRoleEditSections;
+const isEveryoneRole = fn(5058).isEveryoneRole;
+const RoleColorsStyle = fn(20296).RoleColorsStyle;
+const constants = fn(20291).GuildSettingsRoleEditSections;
 const Constants = fn(1071);
 ({ AnalyticEvents: closure_18, DEFAULT_ROLE_COLOR: closure_19, GuildSettingsSections: closure_20 } = Constants);
-const HOLOGRAPHIC_ROLE_COLORS = fn(20117).HOLOGRAPHIC_ROLE_COLORS;
+const HOLOGRAPHIC_ROLE_COLORS = fn(20298).HOLOGRAPHIC_ROLE_COLORS;
 const jsxProd = fn(21);
 ({ jsx: closure_22, jsxs: closure_23, Fragment: closure_24 } = jsxProd);
-const createStyles = fn(5044);
+const createStyles = fn(5151);
 let obj2 = { container: { flex: 1, paddingTop: 16 }, innerContainer: { flex: 1, backgroundColor: nativeDefault.colors.BACKGROUND_SURFACE_HIGH }, managedRolesWarningContainer: { marginVertical: 8, marginHorizontal: 16 }, form: null };
 let obj3 = { flex: 1, backgroundColor: nativeDefault.colors.BACKGROUND_SURFACE_HIGH };
 obj2.form = { paddingHorizontal: nativeDefault.modules.mobile.TABLE_ROW_PADDING };
@@ -172,10 +172,10 @@ class GuildSettingsRoleEdit extends PureComponent {
           closure_2 = editedRoleConnectionConfigurationsMap.get(id);
         }
         function success() {
-          applyArgumentsResult(20129).commitSectionChanges(id, effectiveSection);
+          applyArgumentsResult(20310).commitSectionChanges(id, effectiveSection);
           navigation.pop();
           closure_2_0.setState({ submitting: false, formErrors: {} });
-          const obj = applyArgumentsResult(20129);
+          const obj = applyArgumentsResult(20310);
           const obj3 = { text: null, variant: "success" };
           const intl = applyArgumentsResult(1112).intl;
           obj3.text = intl.string(applyArgumentsResult(1112).t.ulZn1j);
@@ -205,21 +205,21 @@ class GuildSettingsRoleEdit extends PureComponent {
           }
           updateRoleResult.then(() => {
             if (null != closure_1_2) {
-              const result = closure_3_0(12064).putRoleConnectionsConfigurations(closure_1_4, closure_1_5, tmp);
+              const result = closure_3_0(11704).putRoleConnectionsConfigurations(closure_1_4, closure_1_5, tmp);
               result.then(success, failure);
-              const obj5 = closure_3_0(12064);
+              const obj5 = closure_3_0(11704);
             } else if (typeof success === "function") {
-              closure_3_0(20129).commitSectionChanges(closure_1_5, effectiveSection);
+              closure_3_0(20310).commitSectionChanges(closure_1_5, effectiveSection);
               navigation.pop();
               const obj2 = { submitting: false, formErrors: {} };
               closure_0.setState(obj2);
-              const obj = closure_3_0(20129);
+              const obj = closure_3_0(20310);
               obj4 = { text: null, variant: "success" };
               const intl = closure_3_0(1112).intl;
               obj4.text = intl.string(closure_3_0(1112).t.ulZn1j);
-              closure_3_1(5726).open("ROLE_EDIT_SAVED", obj4);
+              closure_3_1(5859).open("ROLE_EDIT_SAVED", obj4);
               closure_1_0(true);
-              const obj3 = closure_3_1(5726);
+              const obj3 = closure_3_1(5859);
             } else {
               throw new TypeError("Trying to call a non-function");
             }
@@ -237,9 +237,9 @@ class GuildSettingsRoleEdit extends PureComponent {
               const obj2 = { text: null, variant: "critical" };
               const intl = closure_3_0(1112).intl;
               obj2.text = intl.string(closure_3_0(1112).t.fEptJP);
-              closure_3_1(5726).open("ERROR_OCCURRED_TRY_AGAIN", obj2);
+              closure_3_1(5859).open("ERROR_OCCURRED_TRY_AGAIN", obj2);
               closure_1_0(false);
-              const obj3 = closure_3_1(5726);
+              const obj3 = closure_3_1(5859);
             } else {
               throw new TypeError("Trying to call a non-function");
             }
@@ -293,7 +293,7 @@ class GuildSettingsRoleEdit extends PureComponent {
                 if (null === guild_connections) {
                   v1 = 1;
                   c2 = 1;
-                  const obj6 = { value: tmp4(12064).putRoleConnectionsConfigurations(id.id, role.id, []), done: false };
+                  const obj6 = { value: tmp4(11704).putRoleConnectionsConfigurations(id.id, role.id, []), done: false };
                   return obj6;
                 }
               }
@@ -305,7 +305,7 @@ class GuildSettingsRoleEdit extends PureComponent {
               const obj = { value, done: true };
               return obj;
             }
-            v1(6992).deleteRole(closure_128_1.id, closure_128_2.id);
+            v1(6539).deleteRole(closure_128_1.id, closure_128_2.id);
             closure_128_3.pop();
             c2 = 3;
             return { value: "JSON", done: "JSON" };
@@ -353,16 +353,16 @@ class GuildSettingsRoleEdit extends PureComponent {
             const id = closure_2_0.props.role.id;
             const effectiveSection = closure_2_0.getEffectiveSection();
             if (effectiveSection === constants.VERIFICATIONS) {
-              const result = applyArgumentsResult(20129).discardConnectionsChanges(id);
-              const obj2 = applyArgumentsResult(20129);
+              const result = applyArgumentsResult(20310).discardConnectionsChanges(id);
+              const obj2 = applyArgumentsResult(20310);
             } else {
-              const result1 = applyArgumentsResult(20129).discardSectionChanges(id, effectiveSection);
-              const obj = applyArgumentsResult(20129);
+              const result1 = applyArgumentsResult(20310).discardSectionChanges(id, effectiveSection);
+              const obj = applyArgumentsResult(20310);
             }
             closure_0(true);
           };
           obj2.confirmColor = closure_1_0(1187).ButtonColors.BRAND;
-          closure_1_1(6047).show(obj2);
+          closure_1_1(5577).show(obj2);
         });
       } else {
         navigation.pop();
@@ -400,7 +400,7 @@ prototype["updateNavigation"] = function updateNavigation(role, submitting) {
   submitting = this.state.submitting;
   let setOptionsResult = { headerLeft: null, headerRight: null, headerTitle: null };
   const sectionChanges = self.getSectionChanges();
-  setOptionsResult.headerLeft = role(7192).getHeaderConditionalBackButton(self.handleBack);
+  setOptionsResult.headerLeft = role(6784).getHeaderConditionalBackButton(self.handleBack);
   if (submitting) {
     let fn = () => closure_1_22(role(dependencyMap[18]).HeaderSubmittingIndicator, {});
   } else if (sectionChanges) {
@@ -429,23 +429,23 @@ prototype["renderSubScreenButtons"] = function renderSubScreenButtons() {
   obj2.onPress = function onPress() {
     return self.onSubScreenValueChange(constants.PERMISSIONS);
   };
-  items = [closure_22(self(6145).TableRow, obj2), , ];
+  items = [closure_22(self(6756).TableRow, obj2), , ];
   const obj3 = { label: null, onPress: null, arrow: true };
   const intl2 = self(1112).intl;
   obj3.label = intl2.string(self(1112).t["5//Muu"]);
   obj3.onPress = function onPress() {
     return self.onSubScreenValueChange(constants.VERIFICATIONS);
   };
-  items[1] = closure_22(self(6145).TableRow, obj3);
+  items[1] = closure_22(self(6756).TableRow, obj3);
   const obj4 = { label: null, onPress: null, arrow: true };
   const intl3 = self(1112).intl;
   obj4.label = intl3.string(self(1112).t.J4ZtH1);
   obj4.onPress = function onPress() {
     return self.onSubScreenValueChange(constants.MEMBERS);
   };
-  items[2] = closure_22(self(6145).TableRow, obj4);
+  items[2] = closure_22(self(6756).TableRow, obj4);
   obj.children = items;
-  return closure_23(self(6141).TableRowGroup, obj);
+  return closure_23(self(6847).TableRowGroup, obj);
 };
 prototype["renderDeleteButton"] = function renderDeleteButton() {
   const obj = { hasIcons: false, children: null };
@@ -545,13 +545,13 @@ prototype["render"] = function render() {
     }
     items[3] = renderDeleteButtonResult;
     obj17.children = items;
-    obj9.children = closure_1_23(Stack_Stack.Stack, obj17);
+    obj9.children = set(Stack_Stack.Stack, obj17);
     tmp22Result = closure_1_22(Form.Form, obj9);
   }
   obj6.children = tmp22Result;
   return closure_1_22(View, obj6);
 };
-GuildSettingsRoleEdit.contextType = fn(5105).ThemeContext;
+GuildSettingsRoleEdit.contextType = fn(5212).ThemeContext;
 const size = fn(2);
 let result = size.fileFinishedImporting("modules/guild_settings/roles/native/GuildSettingsRoleEdit.tsx");
 

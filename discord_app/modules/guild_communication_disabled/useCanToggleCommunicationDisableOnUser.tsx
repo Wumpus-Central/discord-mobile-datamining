@@ -1,11 +1,11 @@
-// === Module 10083: useCanToggleCommunicationDisableOnUser ===
+// === Module 12244: useCanToggleCommunicationDisableOnUser ===
 
-// Module 10083 (useCanToggleCommunicationDisableOnUser)
+// Module 12244 (useCanToggleCommunicationDisableOnUser)
 import Constants from "Constants" /* 1071 */;
-import GuildRecord from "GuildRecord" /* 4911 */;
-import PermissionUtilsAll from "PermissionUtils" /* 4981 */;
-import GuildStore from "GuildStore" /* 4915 */;
-import PermissionStore from "PermissionStore" /* 4976 */;
+import GuildRecord from "GuildRecord" /* 5018 */;
+import PermissionUtilsAll from "PermissionUtils" /* 5088 */;
+import GuildStore from "GuildStore" /* 5022 */;
+import PermissionStore from "PermissionStore" /* 5083 */;
 import UserStore from "UserStore" /* 1388 */;
 import size from "module_2" /* 2 */;
 

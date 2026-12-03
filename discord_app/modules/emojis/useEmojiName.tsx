@@ -1,9 +1,9 @@
-// === Module 20051: useEmojiName ===
+// === Module 20231: useEmojiName ===
 
-// Module 20051 (useEmojiName)
+// Module 20231 (useEmojiName)
 import _modDef38 from "module_38" /* 38 */;
-import UnicodeEmojisDefault from "UnicodeEmojis" /* 4990 */;
-import EmojiStore from "EmojiStore" /* 6884 */;
+import UnicodeEmojisDefault from "UnicodeEmojis" /* 5097 */;
+import EmojiStore from "EmojiStore" /* 6024 */;
 
 const require = fn;
 const size = fn(2);

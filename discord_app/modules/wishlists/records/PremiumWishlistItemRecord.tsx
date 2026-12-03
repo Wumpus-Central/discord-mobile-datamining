@@ -1,8 +1,8 @@
-// === Module 11122: PremiumWishlistItemRecord ===
+// === Module 8685: PremiumWishlistItemRecord ===
 
-// Module 11122 (PremiumWishlistItemRecord)
-import SKURecord from "SKURecord" /* 2168 */;
-import BaseWishlistItemRecord from "BaseWishlistItemRecord" /* 11120 */;
+// Module 8685 (PremiumWishlistItemRecord)
+import SKURecord from "SKURecord" /* 2169 */;
+import BaseWishlistItemRecord from "BaseWishlistItemRecord" /* 8683 */;
 
 const SKUProductLines = fn(1071).SKUProductLines;
 const prototype = function PremiumWishlistItemRecord(sku) {

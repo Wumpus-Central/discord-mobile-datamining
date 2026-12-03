@@ -1,33 +1,33 @@
-// === Module 14008: PremiumSubscriptionUpsell ===
+// === Module 13888: PremiumSubscriptionUpsell ===
 
-// Module 14008 (PremiumSubscriptionUpsell)
+// Module 13888 (PremiumSubscriptionUpsell)
 import initialize from "initialize" /* 504 */;
 import nativeDefault from "native" /* 575 */;
 import ConstantsIOS from "ConstantsIOS" /* 1091 */;
 import util from "util" /* 1112 */;
-import NumberUtils from "NumberUtils" /* 2027 */;
-import PremiumUtilsDefault from "PremiumUtils" /* 2175 */;
-import LinearGradientDefault from "LinearGradient" /* 5599 */;
-import Text_Text from "Text/Text" /* 5635 */;
-import components_Button_Button from "components/Button/Button" /* 5642 */;
-import FastImageDefault from "FastImage" /* 5731 */;
-import CheckmarkLargeIcon from "CheckmarkLargeIcon" /* 7187 */;
-import PremiumFeatureListDefault from "PremiumFeatureList" /* 9718 */;
-import _modDef14009 from "module_14009" /* 14009 */;
-import _modDef14010 from "module_14010" /* 14010 */;
+import NumberUtils from "NumberUtils" /* 2028 */;
+import PremiumUtilsDefault from "PremiumUtils" /* 2176 */;
+import Text_Text from "Text/Text" /* 5670 */;
+import components_Button_Button from "components/Button/Button" /* 5684 */;
+import LinearGradientDefault from "LinearGradient" /* 5697 */;
+import FastImageDefault from "FastImage" /* 5864 */;
+import CheckmarkLargeIcon from "CheckmarkLargeIcon" /* 6779 */;
+import PremiumFeatureListDefault from "PremiumFeatureList" /* 10029 */;
+import _modDef13889 from "module_13889" /* 13889 */;
+import _modDef13890 from "module_13890" /* 13890 */;
 import noop from "module_19" /* 19 */;
-import LocaleStore from "LocaleStore" /* 2190 */;
+import LocaleStore from "LocaleStore" /* 2191 */;
 import UserStore from "UserStore" /* 1388 */;
 
 require = fn;
 get_ActivityIndicator = fn(17);
 ({ View: c3, StyleSheet } = get_ActivityIndicator);
-const Gradients = fn(9127).Gradients;
+const Gradients = fn(5949).Gradients;
 const PremiumConstants = fn(1390);
 ({ NUM_FREE_GUILD_BOOSTS_WITH_PREMIUM: metroImportDefault, GUILD_BOOST_COST_FOR_PREMIUM_USER_DISCOUNT_PERCENT: closure_8 } = PremiumConstants);
 const jsxProd = fn(21);
 ({ jsx: closure_9, Fragment: closure_10, jsxs: closure_11 } = jsxProd);
-const createStyles = fn(5044);
+const createStyles = fn(5151);
 let obj2 = { title: { textAlign: "center" }, subtitle: { lineHeight: 20, marginTop: 8, textAlign: "center" }, upsell: { paddingTop: 32, borderTopWidth: 2 * StyleSheet.hairlineWidth, borderTopColor: nativeDefault.colors.BORDER_SUBTLE }, upsellCard: null, upsellFeatures: null, upsellFeatureSubLogo: null, upsellFeatureList: null, upsellButton: null, upsellFeatureLogoTier2: null, upsellLabel: null, upsellRow: null };
 let obj3 = { paddingTop: 32, borderTopWidth: 2 * StyleSheet.hairlineWidth, borderTopColor: nativeDefault.colors.BORDER_SUBTLE };
 obj2.upsellCard = { borderRadius: nativeDefault.radii.xs, padding: 16, alignItems: "center" };
@@ -82,11 +82,11 @@ export default function PremiumSubscriptionUpsell(arg0) {
     const obj10 = { style: tmp.upsellFeatures, children: null };
     const obj11 = { style: tmp.upsellFeatureSubLogo, source: null };
     tmp5Result5 = PremiumUtilsDefault;
-    obj11.source = _modDef14009;
+    obj11.source = _modDef13889;
     const items4 = [React6(FastImageDefault, obj11), , ];
     const obj12 = { style: tmp.upsellFeatureLogoTier2, source: null };
     const tmp5Result6 = FastImageDefault;
-    obj12.source = _modDef14010;
+    obj12.source = _modDef13890;
     items4[1] = React6(FastImageDefault, obj12);
     const obj13 = { style: tmp.upsellFeatureList, features: null, labelStyle: null, rowStyle: null };
     const obj15 = { IconComponent: null, label: null, color: null };

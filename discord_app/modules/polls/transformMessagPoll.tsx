@@ -1,7 +1,7 @@
-// === Module 6777: transformMessagPoll ===
+// === Module 6457: transformMessagPoll ===
 
-// Module 6777 (transformMessagPoll)
-import _modDef2170 from "module_2170" /* 2170 */;
+// Module 6457 (transformMessagPoll)
+import _modDef2171 from "module_2171" /* 2171 */;
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/polls/transformMessagPoll.tsx");
@@ -9,6 +9,6 @@ const result = size.fileFinishedImporting("modules/polls/transformMessagPoll.tsx
 export default function transformMessagePoll(expiry) {
   const obj = {};
   const merged = Object.assign(expiry);
-  obj.expiry = _modDef2170(expiry.expiry);
+  obj.expiry = _modDef2171(expiry.expiry);
   return obj;
 };

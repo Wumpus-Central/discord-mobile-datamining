@@ -1,6 +1,6 @@
-// === Module 12178: PushFeedbackActions ===
+// === Module 11788: PushFeedbackActions ===
 
-// Module 12178 (PushFeedbackActions)
+// Module 11788 (PushFeedbackActions)
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import size from "module_2" /* 2 */;
 

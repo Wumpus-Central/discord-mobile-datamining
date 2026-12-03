@@ -1,6 +1,6 @@
-// === Module 13059: AppLauncherHomeTypes ===
+// === Module 12810: AppLauncherHomeTypes ===
 
-// Module 13059 (AppLauncherHomeTypes)
+// Module 12810 (AppLauncherHomeTypes)
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/app_launcher/native/screens/home/AppLauncherHomeTypes.tsx");

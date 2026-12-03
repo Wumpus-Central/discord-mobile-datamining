@@ -1,10 +1,10 @@
-// === Module 9067: lurkGuildFromRoute ===
+// === Module 11720: lurkGuildFromRoute ===
 
-// Module 9067 (lurkGuildFromRoute)
-import GuildActionCreatorsDefault from "GuildActionCreators" /* 6992 */;
+// Module 11720 (lurkGuildFromRoute)
+import GuildActionCreatorsDefault from "GuildActionCreators" /* 6539 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
-import GuildStore from "GuildStore" /* 4915 */;
+import GuildStore from "GuildStore" /* 5022 */;
 
 const require = fn;
 let closure_7 = async function _lurk(arg0) {

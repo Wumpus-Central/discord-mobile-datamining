@@ -1,6 +1,6 @@
-// === Module 6011: VideoFilterImageError ===
+// === Module 5530: VideoFilterImageError ===
 
-// Module 6011 (VideoFilterImageError)
+// Module 5530 (VideoFilterImageError)
 import util from "util" /* 1112 */;
 import HTTPUtils from "HTTPUtils" /* 1286 */;
 import size from "module_2" /* 2 */;

@@ -1,6 +1,6 @@
-// === Module 10212: EmbeddedAppShimActionCreators ===
+// === Module 14024: EmbeddedAppShimActionCreators ===
 
-// Module 10212 (EmbeddedAppShimActionCreators)
+// Module 14024 (EmbeddedAppShimActionCreators)
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import size from "module_2" /* 2 */;
 

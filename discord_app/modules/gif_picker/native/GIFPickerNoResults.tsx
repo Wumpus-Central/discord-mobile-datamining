@@ -1,20 +1,20 @@
-// === Module 10821: GIFPickerNoResults ===
+// === Module 10958: GIFPickerNoResults ===
 
-// Module 10821 (GIFPickerNoResults)
+// Module 10958 (GIFPickerNoResults)
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1112 */;
 import native from "native" /* 1187 */;
-import BottomSheetModal from "BottomSheetModal" /* 5276 */;
-import SearchEmpty from "SearchEmpty" /* 9741 */;
-import useModalDismissGuardRefreshControl from "useModalDismissGuardRefreshControl" /* 9745 */;
-import useExpressionPickerInsetsDefault from "useExpressionPickerInsets" /* 10806 */;
+import BottomSheetModal from "BottomSheetModal" /* 6895 */;
+import useExpressionPickerInsetsDefault from "useExpressionPickerInsets" /* 10858 */;
+import SearchEmpty from "SearchEmpty" /* 10890 */;
+import useModalDismissGuardRefreshControl from "useModalDismissGuardRefreshControl" /* 10894 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
 const ScrollView = fn(17).ScrollView;
 fn(1071).GIFPickerResultTypes;
 const jsx = fn(21).jsx;
-const createStyles = fn(5044);
+const createStyles = fn(5151);
 let obj = { emptyStateContainer: { padding: 0, flex: 1 }, emptyStateBody: { color: nativeDefault.colors.TEXT_SUBTLE }, emptyStateImage: null };
 const obj3 = { color: nativeDefault.colors.TEXT_SUBTLE };
 obj.emptyStateImage = { marginBottom: nativeDefault.space.PX_8, marginTop: 0 };

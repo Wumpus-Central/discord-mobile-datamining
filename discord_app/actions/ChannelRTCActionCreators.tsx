@@ -1,10 +1,10 @@
-// === Module 6130: ChannelRTCActionCreators ===
+// === Module 5713: ChannelRTCActionCreators ===
 
-// Module 6130 (ChannelRTCActionCreators)
+// Module 5713 (ChannelRTCActionCreators)
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import ComponentDispatchUtils from "ComponentDispatchUtils" /* 1107 */;
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1257 */;
-import AppAnalyticsUtils from "AppAnalyticsUtils" /* 6014 */;
+import AppAnalyticsUtils from "AppAnalyticsUtils" /* 5533 */;
 import Constants from "Constants" /* 1071 */;
 import size from "module_2" /* 2 */;
 

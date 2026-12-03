@@ -1,12 +1,12 @@
-// === Module 4982: AutomodPermissionUtils ===
+// === Module 5089: AutomodPermissionUtils ===
 
-// Module 4982 (AutomodPermissionUtils)
-import GuildMemberStore from "GuildMemberStore" /* 4956 */;
+// Module 5089 (AutomodPermissionUtils)
+import GuildMemberStore from "GuildMemberStore" /* 5063 */;
 
 const require = globalThis.__r;
 
 const require = fn;
-const GuildMemberFlags = fn(4962).GuildMemberFlags;
+const GuildMemberFlags = fn(5069).GuildMemberFlags;
 let items = [, , ];
 ({ AUTOMOD_QUARANTINED_BIO: arr[0], AUTOMOD_QUARANTINED_USERNAME_OR_GUILD_NICKNAME: arr[1], AUTOMOD_QUARANTINED_SERVER_TAG: arr[2] } = GuildMemberFlags);
 const size = fn(2);

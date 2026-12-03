@@ -1,8 +1,8 @@
-// === Module 7293: useInputAttachments ===
+// === Module 6887: useInputAttachments ===
 
-// Module 7293 (useInputAttachments)
-import Text_Text from "Text/Text" /* 5635 */;
-import IconSize from "IconSize" /* 7294 */;
+// Module 6887 (useInputAttachments)
+import Text_Text from "Text/Text" /* 5670 */;
+import IconSize from "IconSize" /* 6888 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
 
@@ -66,7 +66,7 @@ export function estimateAttachmentWidth(arg0, arg1) {
   }
   return num;
 }
-export function renderInputAttachment(BaseIconImage, leadingText, text) {
+export function renderInputAttachment(BaseIconImage, children, style) {
   let tmp = arg3;
   if (arg3 === undefined) {
     tmp = c7;
@@ -76,9 +76,9 @@ export function renderInputAttachment(BaseIconImage, leadingText, text) {
     let tmp3 = <BaseIconImage size="xs" color={tmp} />;
   } else {
     tmp3 = null;
-    if (null != leadingText) {
-      const obj = { variant: "body-md/normal", style: text, children: leadingText };
-      tmp3 = jsx(Text_Text.Text, { variant: "body-md/normal", style: text, children: leadingText });
+    if (null != children) {
+      const obj = { variant: "body-md/normal", style, children };
+      tmp3 = jsx(Text_Text.Text, { variant: "body-md/normal", style, children });
     }
   }
   return tmp3;

@@ -1,13 +1,13 @@
-// === Module 9363: PremiumManagementUtils ===
+// === Module 10160: PremiumManagementUtils ===
 
-// Module 9363 (PremiumManagementUtils)
+// Module 10160 (PremiumManagementUtils)
 import LoggerDefault from "Logger" /* 3 */;
 import jsxProd from "jsxProd" /* 21 */;
 import Constants from "Constants" /* 1071 */;
 import Constants2 from "Constants" /* 1082 */;
 import util from "util" /* 1112 */;
-import actions_AlertActionCreatorsDefault from "actions/AlertActionCreators" /* 6048 */;
-import BillingStandaloneNativeUtils from "BillingStandaloneNativeUtils" /* 9262 */;
+import actions_AlertActionCreatorsDefault from "actions/AlertActionCreators" /* 5578 */;
+import BillingStandaloneNativeUtils from "BillingStandaloneNativeUtils" /* 10161 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;
@@ -63,7 +63,7 @@ export function getExternalManagementMessage(subscription, arg1) {
             str = "Meta Quest";
           }
           str2 = str;
-          tmp13Result = tmp13(1627);
+          tmp13Result = tmp13(1628);
         }
         if (null === tmp12.IN_EXTERNAL_MOBILE_PAYMENT_GATEWAY) {
           if (null != subscription) {
@@ -78,7 +78,7 @@ export function getExternalManagementMessage(subscription, arg1) {
           if (null != tmp) {
             if (tmp.shouldAllowExternalManagement) {
               if ("iOS" !== str2) {
-                tmp13(1627);
+                tmp13(1628);
               }
               let status;
               if (subscription != null) {
@@ -102,7 +102,7 @@ export function getExternalManagementMessage(subscription, arg1) {
                 const intl3 = tmp13(1112).intl;
                 const t = tmp13(1112).t;
                 obj2.text = intl3.string(tmp8 ? t.tqSSSA : t["olSp/D"]);
-                jsx(tmp13(9364).LinkButton, {
+                jsx(tmp13(10163).LinkButton, {
                   containerStyle: { justifyContent: "flex-start" },
                   onPress() {
                                   if (null != _null) {

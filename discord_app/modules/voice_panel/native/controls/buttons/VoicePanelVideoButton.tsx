@@ -1,9 +1,9 @@
-// === Module 19601: VoicePanelVideoButton ===
+// === Module 19777: VoicePanelVideoButton ===
 
-// Module 19601 (VoicePanelVideoButton)
-import CameraRive from "CameraRive" /* 5175 */;
-import VideoIcon from "VideoIcon" /* 10641 */;
-import VideoSlashIcon2 from "VideoSlashIcon" /* 14959 */;
+// Module 19777 (VoicePanelVideoButton)
+import CameraRive from "CameraRive" /* 5282 */;
+import VideoIcon from "VideoIcon" /* 10709 */;
+import VideoSlashIcon2 from "VideoSlashIcon" /* 15479 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
@@ -34,8 +34,8 @@ export default function VideoButton(arg0) {
   let isVideoEnabled;
   let color;
   ({ props, wrapperSpecs } = arg0);
-  const voicePanelButtonStyles = isVideoEnabled(19589).useVoicePanelButtonStyles(wrapperSpecs);
-  const tmp5 = color(18216)(noop.useContext(color(11791)).channelId, "VoicePanelVideoButton");
+  const voicePanelButtonStyles = isVideoEnabled(19765).useVoicePanelButtonStyles(wrapperSpecs);
+  const tmp5 = color(18383)(noop.useContext(color(11423)).channelId, "VoicePanelVideoButton");
   isVideoEnabled = tmp5.isVideoEnabled;
   ({ videoSupported, videoBlocked } = tmp5);
   if (videoSupported) {
@@ -67,11 +67,11 @@ export default function VideoButton(arg0) {
     element.style = isVideoEnabled ? voicePanelButtonStyles.iconBgSelected : voicePanelButtonStyles.iconBg;
     if (videoBlocked) {
       const obj3 = { color: voicePanelButtonStyles.iconFill.color };
-      memo = jsx(tmp3(14113).VideoDenyIcon, { color: voicePanelButtonStyles.iconFill.color });
+      memo = jsx(tmp3(14430).VideoDenyIcon, { color: voicePanelButtonStyles.iconFill.color });
     }
     element.children = memo;
-    return jsx(tmp(19590), { onPress: tmp6, disabled: null, props: null, accessibilityLabel: null, style: null, children: null });
+    return jsx(tmp(19766), { onPress: tmp6, disabled: null, props: null, accessibilityLabel: null, style: null, children: null });
   }
-  const obj2 = isVideoEnabled(19589);
+  const obj2 = isVideoEnabled(19765);
   tmp = color;
 };

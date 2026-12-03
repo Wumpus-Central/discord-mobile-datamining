@@ -1,10 +1,10 @@
-// === Module 16419: FamilyCenterActivityGiftRowUtils ===
+// === Module 16585: FamilyCenterActivityGiftRowUtils ===
 
-// Module 16419 (FamilyCenterActivityGiftRowUtils)
+// Module 16585 (FamilyCenterActivityGiftRowUtils)
 import util from "util" /* 1112 */;
-import _modDef2170 from "module_2170" /* 2170 */;
-import _modDef2848 from "module_2848" /* 2848 */;
-import PriceUtils from "PriceUtils" /* 6326 */;
+import _modDef2171 from "module_2171" /* 2171 */;
+import _modDef2902 from "module_2902" /* 2902 */;
+import PriceUtils from "PriceUtils" /* 5936 */;
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/parent_tools/FamilyCenterActivityGiftRowUtils.tsx");
@@ -14,7 +14,7 @@ export function getGiftRowDisplayInfo(giftInfo) {
 }
 export function formatGiftDate(arg0) {
   const dateTimeFormat = new Intl.DateTimeFormat(util.intl.currentLocale, { month: "short", day: "numeric" });
-  return dateTimeFormat.format(_modDef2170(arg0).toDate());
+  return dateTimeFormat.format(_modDef2171(arg0).toDate());
 }
 export function getGiftSubtext(claimed) {
   ({ price, gifterName, offeredAt, claimedAt } = claimed);
@@ -26,12 +26,12 @@ export function getGiftSubtext(claimed) {
     if (null != gifterName) {
       const intl = util.intl;
       const obj2 = { price: formatPriceResult, username: gifterName };
-      let formatToPlainStringResult = intl.formatToPlainString(_modDef2848["o44n/1"], obj2);
+      let formatToPlainStringResult = intl.formatToPlainString(_modDef2902["o44n/1"], obj2);
     }
     items = [formatToPlainStringResult, ];
     const intl2 = util.intl;
     const formatToPlainString = intl2.formatToPlainString;
-    const tmp11 = _modDef2848;
+    const tmp11 = _modDef2902;
     if (claimed.claimed) {
       if (claimedAt == null) {
         claimedAt = offeredAt;
@@ -39,16 +39,16 @@ export function getGiftSubtext(claimed) {
       const obj3 = { date: null };
       const _Intl2 = Intl;
       const dateTimeFormat = new Intl.DateTimeFormat(util.intl.currentLocale, { month: "short", day: "numeric" });
-      obj3.date = dateTimeFormat.format(_modDef2170(claimedAt).toDate());
+      obj3.date = dateTimeFormat.format(_modDef2171(claimedAt).toDate());
       let formatToPlainStringResult1 = formatToPlainString(tmp11.kDyllq, obj3);
-      const obj8 = _modDef2170(claimedAt);
+      const obj8 = _modDef2171(claimedAt);
     } else {
       const obj4 = { date: null };
       const _Intl = Intl;
       const dateTimeFormat1 = new Intl.DateTimeFormat(util.intl.currentLocale, { month: "short", day: "numeric" });
-      obj4.date = dateTimeFormat1.format(_modDef2170(offeredAt).toDate());
+      obj4.date = dateTimeFormat1.format(_modDef2171(offeredAt).toDate());
       formatToPlainStringResult1 = formatToPlainString(tmp11.gAG45y, obj4);
-      const obj5 = _modDef2170(offeredAt);
+      const obj5 = _modDef2171(offeredAt);
     }
     items[1] = formatToPlainStringResult1;
     const _Boolean = Boolean;

@@ -1,23 +1,23 @@
-// === Module 13177: useCreatePollFormData ===
+// === Module 12930: useCreatePollFormData ===
 
-// Module 13177 (useCreatePollFormData)
+// Module 12930 (useCreatePollFormData)
 import util from "util" /* 1112 */;
-import PollsActionCreatorsDefault from "PollsActionCreators" /* 12236 */;
-import PollsUtils from "PollsUtils" /* 12240 */;
-import useRequestDefault from "useRequest" /* 13178 */;
-import PollUploadAttachmentActionCreatorsAll from "PollUploadAttachmentActionCreators" /* 13179 */;
-import PollAttachmentUtils from "PollAttachmentUtils" /* 13180 */;
-import PollTypes from "PollTypes" /* 13181 */;
+import PollsUtils from "PollsUtils" /* 8344 */;
+import PollsActionCreatorsDefault from "PollsActionCreators" /* 11838 */;
+import useRequestDefault from "useRequest" /* 12931 */;
+import PollUploadAttachmentActionCreatorsAll from "PollUploadAttachmentActionCreators" /* 12932 */;
+import PollAttachmentUtils from "PollAttachmentUtils" /* 12933 */;
+import PollTypes from "PollTypes" /* 12934 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
 function createPollCreationImageForMedia(mediaURL, status) {
-  const obj = { mediaAttachmentState: { status, mediaURL }, emoji: "t", stickerId: "assign" };
+  const obj = { mediaAttachmentState: { status, mediaURL }, emoji: "t", stickerId: "backgroundColor" };
   return obj;
 }
-const PollsConstants = fn(12242);
+const PollsConstants = fn(8348);
 ({ MAX_NUMBER_OF_ANSWERS_PER_POLL: metroImportDefault, MIN_NUMBER_OF_ANSWERS_PER_POLL: closure_8, PollDurations: closure_9 } = PollsConstants);
 const size = fn(2);
 let result = size.fileFinishedImporting("modules/polls/useCreatePollFormData.tsx");
@@ -214,17 +214,17 @@ export default function useCreatePollCommonData(id, arg1, arg2, initialQuestion)
   const callback5 = obj.useCallback((arg0, arg1, arg2) => {
     const objectURL = URL.createObjectURL(arg2);
     callback3(arg0, arg1);
-    const obj = { mediaAttachmentState: { status: PollTypes.PollMediaUploadAttachmentStatus.PREPARING, mediaURL: objectURL }, emoji: "t", stickerId: "assign" };
+    const obj = { mediaAttachmentState: { status: PollTypes.PollMediaUploadAttachmentStatus.PREPARING, mediaURL: objectURL }, emoji: "t", stickerId: "backgroundColor" };
     callback2(obj, arg1);
     const obj2 = { status: PollTypes.PollMediaUploadAttachmentStatus.PREPARING, mediaURL: objectURL };
     const result = PollUploadAttachmentActionCreatorsAll.handlePollMediaAttachmentAdd(arg0, first[arg1].localCreationAnswerId, arg2);
-    const obj4 = { mediaAttachmentState: null, emoji: "t", stickerId: "assign" };
+    const obj4 = { mediaAttachmentState: null, emoji: "t", stickerId: "backgroundColor" };
     obj4.mediaAttachmentState = { status: PollTypes.PollMediaUploadAttachmentStatus.READY_TO_UPLOAD, mediaURL: objectURL };
     callback2(obj4, arg1);
   }, items2);
   const callback6 = obj.useCallback((emoji, arg1) => {
     callback3(id, arg1);
-    callback2({ emoji, stickerId: "t", mediaAttachmentState: "assign" }, arg1);
+    callback2({ emoji, stickerId: "t", mediaAttachmentState: "backgroundColor" }, arg1);
   }, items3);
   const items4 = [answers.length < first1];
   const callback7 = obj.useCallback((arg0) => {
@@ -276,7 +276,7 @@ export default function useCreatePollCommonData(id, arg1, arg2, initialQuestion)
       let intl = util.intl;
       obj.question = intl.string(util.t.gPX3oI);
     }
-    if (first.filter((item) => c0(12240).isAnswerFilled(item)).length < React5) {
+    if (first.filter((item) => c0(8344).isAnswerFilled(item)).length < React5) {
       c0 = false;
       let _HermesInternal = HermesInternal;
       let combined = "answer-" + first[0].localCreationAnswerId;
@@ -284,7 +284,7 @@ export default function useCreatePollCommonData(id, arg1, arg2, initialQuestion)
       obj[combined] = intl2.string(util.t.fYvzEX);
     }
     const item = first.forEach((localCreationAnswerId) => {
-      obj = closure_0(12240);
+      obj = closure_0(8344);
       if (obj.isIncompleteAnswer(localCreationAnswerId)) {
         c0 = false;
         const _HermesInternal = HermesInternal;

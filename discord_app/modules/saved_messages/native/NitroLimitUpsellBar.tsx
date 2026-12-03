@@ -1,17 +1,17 @@
-// === Module 9635: NitroLimitUpsellBar ===
+// === Module 9939: NitroLimitUpsellBar ===
 
-// Module 9635 (NitroLimitUpsellBar)
+// Module 9939 (NitroLimitUpsellBar)
 import _mod17 from "module_17" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1112 */;
-import Text_Text from "Text/Text" /* 5635 */;
-import components_Button_Button from "components/Button/Button" /* 5642 */;
-import FastImageDefault from "FastImage" /* 5731 */;
-import WarningIcon from "WarningIcon" /* 7943 */;
-import _modDef9636 from "module_9636" /* 9636 */;
-import NitroUpsellButtonDefault from "NitroUpsellButton" /* 9637 */;
+import Text_Text from "Text/Text" /* 5670 */;
+import components_Button_Button from "components/Button/Button" /* 5684 */;
+import FastImageDefault from "FastImage" /* 5864 */;
+import WarningIcon from "WarningIcon" /* 7997 */;
+import _modDef9940 from "module_9940" /* 9940 */;
+import NitroUpsellButtonDefault from "NitroUpsellButton" /* 9941 */;
 import jsxProd from "jsxProd" /* 21 */;
-import createStyles from "createStyles" /* 5044 */;
+import createStyles from "createStyles" /* 5151 */;
 import size from "module_2" /* 2 */;
 
 const View = _mod17.View;
@@ -30,7 +30,7 @@ export default function NitroLimitUpsellBar(isAtLimit) {
     let tmp4Result = React4(WarningIcon.WarningIcon, obj2);
     let tmp9 = React4;
   } else {
-    const obj3 = { source: _modDef9636, style: tmp.icon };
+    const obj3 = { source: _modDef9940, style: tmp.icon };
     tmp4Result = React4(FastImageDefault, obj3);
     tmp9 = React4;
   }

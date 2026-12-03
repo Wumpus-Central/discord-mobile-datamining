@@ -1,31 +1,31 @@
-// === Module 13655: VoiceMessageChat ===
+// === Module 13413: VoiceMessageChat ===
 
-// Module 13655 (VoiceMessageChat)
+// Module 13413 (VoiceMessageChat)
 import nativeDefault from "native" /* 575 */;
-import _mod1655 from "module_1655" /* 1655 */;
-import timing_timing from "timing/timing" /* 5254 */;
-import spring_spring from "spring/spring" /* 5645 */;
-import springPresets from "springPresets" /* 5646 */;
-import utils_TimeUtils from "utils/TimeUtils" /* 8156 */;
+import _mod1656 from "module_1656" /* 1656 */;
+import spring_spring from "spring/spring" /* 5681 */;
+import springPresets from "springPresets" /* 5687 */;
+import timing_timing from "timing/timing" /* 5696 */;
+import utils_TimeUtils from "utils/TimeUtils" /* 6517 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
-import AccessibilityStore from "AccessibilityStore" /* 5045 */;
+import AccessibilityStore from "AccessibilityStore" /* 5152 */;
 
 const require = globalThis.__r;
-const module_1655 = _mod1655;
+const module_1656 = _mod1656;
 
 require = fn;
 function WaveformBar(value) {
   value = value.value;
   _require = value;
-  const tmp = closure_16();
-  const sharedValue = require("module_1655").useSharedValue(0);
-  let obj = require("module_1655");
-  const sharedValue1 = require("module_1655").useSharedValue(0);
-  let obj2 = require("module_1655");
-  const sharedValue2 = require("module_1655").useSharedValue(0);
-  let obj3 = require("module_1655");
-  items = [closure_17, sharedValue, sharedValue1, sharedValue2];
+  const tmp = closure_17();
+  const sharedValue = require("module_1656").useSharedValue(0);
+  let obj = require("module_1656");
+  const sharedValue1 = require("module_1656").useSharedValue(0);
+  let obj2 = require("module_1656");
+  const sharedValue2 = require("module_1656").useSharedValue(0);
+  let obj3 = require("module_1656");
+  items = [closure_18, sharedValue, sharedValue1, sharedValue2];
   _require = undefined;
   importDefault = undefined;
   dependencyMap = undefined;
@@ -41,7 +41,7 @@ function WaveformBar(value) {
   VoiceMessageChatTsx1.__workletHash = 4154638191769;
   VoiceMessageChatTsx1.__initData = tmp6;
   const items2 = [sharedValue, value];
-  const animatedStyle = require("module_1655").useAnimatedStyle(VoiceMessageChatTsx1);
+  const animatedStyle = require("module_1656").useAnimatedStyle(VoiceMessageChatTsx1);
   const effect = noop.useEffect(() => {
     const result = 20 * Math.min(1, c0 / application_id * 1.25);
     const bound = Math.max(2, result);
@@ -50,72 +50,74 @@ function WaveformBar(value) {
   const items3 = [sharedValue1, sharedValue2];
   const effect1 = noop.useEffect(() => {
     const obj = timing_timing;
-    const result = _undefined3.set(obj.withTiming(2, { duration: 300, easing: _mod1655.Easing.linear }));
-    const obj2 = { duration: 300, easing: _mod1655.Easing.linear };
+    const result = _undefined3.set(obj.withTiming(2, { duration: 300, easing: _mod1656.Easing.linear }));
+    const obj2 = { duration: 300, easing: _mod1656.Easing.linear };
     const obj3 = timing_timing;
-    const result1 = sharedValue2.set(obj3.withTiming(4, { duration: 300, easing: _mod1655.Easing.linear }));
+    const result1 = sharedValue2.set(obj3.withTiming(4, { duration: 300, easing: _mod1656.Easing.linear }));
   }, items3);
   const obj5 = { style: null };
   const items4 = [tmp.waveformBar, animatedStyle];
   obj5.style = items4;
-  return closure_13(module_1655.View, obj5);
+  return closure_13(module_1656.View, obj5);
 }
-function Waveform() {
-  useVoiceMessagesUIStore((waveformVersion) => waveformVersion.waveformVersion);
-  const tmp = closure_16();
-  const tmp3 = _slicedToArray(noop.useState(0), 2);
-  closure_0 = tmp3[1];
-  const substr = useVoiceMessagesUIStore((waveform) => waveform.waveform).slice(-tmp3[0]);
-  const arr = useVoiceMessagesUIStore((waveform) => waveform.waveform);
-  return closure_13(closure_5, {
+function ScrollingWaveform(waveform) {
+  waveform = waveform.waveform;
+  c0 = undefined;
+  const tmp = closure_17();
+  [tmp3, c0] = noop.useState(0);
+  const obj = {
     style: tmp.waveformContainer,
     onLayout: noop.useCallback((nativeEvent) => {
-      closure_0(Math.round(nativeEvent.nativeEvent.layout.width / 6) + 2);
+      _undefined(Math.round(nativeEvent.nativeEvent.layout.width / 6) + 2);
     }, []),
-    children: substr.map((item) => {
-      [tmp, tmp2] = item;
-      return closure_1_13(WaveformBar, { value }, tmp2);
-    })
+    children: null
+  };
+  const substr = waveform.slice(-tmp3);
+  obj.children = substr.map((item) => {
+    [tmp, tmp2] = item;
+    return closure_1_13(WaveformBar, { value }, tmp2);
   });
+  return closure_13(closure_5, obj);
 }
-function Duration(animationValue) {
-  let first1;
+function VoiceMessageStoreWaveform() {
+  useVoiceMessagesUIStore((waveformVersion) => waveformVersion.waveformVersion);
+  return state(ScrollingWaveform, { waveform: useVoiceMessagesUIStore((waveform) => waveform.waveform) });
+}
+function VoiceMessageStoreDuration(animationValue) {
+  c1 = undefined;
+  first = undefined;
+  _slicedToArray = undefined;
   noop = undefined;
-  const tmp = closure_16();
-  const tmp2 = useVoiceMessagesUIStore((startTimeMillis) => startTimeMillis.startTimeMillis);
-  _require = tmp2;
-  const tmp3 = first1(noop.useState(() => {
+  closure_5 = undefined;
+  const tmp = useVoiceMessagesUIStore((startTimeMillis) => startTimeMillis.startTimeMillis);
+  closure_0 = tmp;
+  [tmp3, c1] = noop.useState(() => {
     let num = 0;
-    if (null != c0) {
+    if (null != closure_0) {
       const _Date = Date;
       num = Date.now() - tmp;
     }
     return num;
-  }), 2);
-  const first = tmp3[0];
-  dependencyMap = tmp3[1];
-  const tmp5 = first1(noop.useState(undefined), 2);
-  first1 = tmp5[0];
-  noop = tmp5[1];
-  const tmp7 = useVoiceMessagesUIStore((savedVoiceMessageUploadData) => null != savedVoiceMessageUploadData.savedVoiceMessageUploadData);
-  closure_5 = tmp7;
-  items = [tmp2, tmp7];
-  const token = require("useToken").useToken(first(575).modules.mobile.VOICE_MESSAGE_DURATION_TEXT_STYLE);
+  });
+  [first, _slicedToArray] = noop.useState(undefined);
+  const tmp6 = useVoiceMessagesUIStore((savedVoiceMessageUploadData) => null != savedVoiceMessageUploadData.savedVoiceMessageUploadData);
+  noop = tmp6;
+  items = [tmp, tmp6];
   const effect = noop.useEffect(() => {
-    if (closure_5) {
-      closure_2(closure_1_8 + closure_1_9);
-      closure_4(constants.ENDED);
+    if (closure_4) {
+      _undefined(closure_1_8 + closure_1_9);
+      closure_3(constants.ENDED);
     } else {
       const _setInterval = setInterval;
       const interval = setInterval(() => {
         if (null != closure_0) {
           const _Date = Date;
           const diff = Date.now() - tmp;
-          closure_1_2(diff);
+          _undefined(diff);
           if (diff > closure_2_10) {
-            closure_1_4(constants.REALLY_WARN);
+            closure_1_3(constants.REALLY_WARN);
           } else if (diff > closure_2_11) {
-            closure_1_4(constants.WARN);
+            closure_1_3(constants.WARN);
           }
         }
       }, 100);
@@ -124,90 +126,110 @@ function Duration(animationValue) {
       };
     }
   }, items);
+  [obj.isCritical, closure_5] = noop.useState(false);
   const items1 = [first];
-  const memo = noop.useMemo(() => utils_TimeUtils.getTimeFormat(first / 1000, { padMinutes: false }), items1);
-  const tmp14 = first1(noop.useState(false), 2);
-  closure_6 = tmp14[1];
-  const items2 = [first1];
   const effect1 = noop.useEffect(() => {
-    if (null != first1) {
-      if (first1 !== constants.ENDED) {
+    if (null != flash) {
+      if (tmp !== constants.ENDED) {
         let num = 1000;
-        if (!closure_6.useReducedMotion) {
+        if (!useReducedMotion.useReducedMotion) {
           let num2 = 250;
-          if (first1 === tmp4.WARN) {
+          if (tmp === tmp4.WARN) {
             num2 = 500;
           }
           num = num2;
         }
-        function flash() {
-          closure_6((arg0) => !arg0);
+        flash = function flash() {
+          closure_5((arg0) => !arg0);
           const timeout = setTimeout(flash, num);
-        }
-        closure_6((arg0) => !arg0);
+        };
+        closure_5((arg0) => !arg0);
         const _setTimeout = setTimeout;
         let timeout = setTimeout(flash, num);
         return () => {
           clearTimeout(closure_0);
         };
       } else {
-        closure_6(true);
+        closure_5(true);
       }
     } else {
-      closure_6(false);
+      closure_5(false);
     }
-  }, items2);
+  }, items1);
+  const obj = { animationValue: animationValue.animationValue, durationMillis: tmp3, isRecordingActive: null, isCritical: null };
+  let tmp12 = null != tmp;
+  if (tmp12) {
+    tmp12 = !tmp6;
+  }
+  obj.isRecordingActive = tmp12;
+  return closure_13(DurationLabel, obj);
+}
+function DurationLabel(durationMillis) {
+  durationMillis = durationMillis.durationMillis;
+  _require = durationMillis;
+  const maxDurationMillis = durationMillis.maxDurationMillis;
+  const isRecordingActive = durationMillis.isRecordingActive;
+  ({ animationValue, isCritical } = durationMillis);
+  const tmp = closure_17();
+  items = [durationMillis, maxDurationMillis];
+  const token = require("useToken").useToken(maxDurationMillis(575).modules.mobile.VOICE_MESSAGE_DURATION_TEXT_STYLE);
+  const memo = noop.useMemo(() => {
+    const timeFormat = utils_TimeUtils.getTimeFormat(c0 / 1000, { padMinutes: false });
+    let combined = timeFormat;
+    if (null != maxDurationMillis) {
+      const _HermesInternal = HermesInternal;
+      combined = "" + timeFormat + " / " + utils_TimeUtils.getTimeFormat(tmp4 / 1000, { padMinutes: false });
+      const tmpResult = utils_TimeUtils;
+    }
+    return combined;
+  }, items);
   const obj = require("useToken");
-  const tmp10 = first;
-  const tmp8 = _require;
-  const items3 = [closure_21, animationValue.animationValue];
+  const tmp2 = _require;
+  const tmp4 = maxDurationMillis;
+  const items1 = [closure_24, animationValue];
   _require = undefined;
-  [tmp16, tmp17] = items3;
+  [tmp7, tmp8] = items1;
   class VoiceMessageChatTsx2 {
     constructor() {
       obj = { opacity: closure_0.get() };
       return obj;
     }
   }
-  const items4 = [tmp17];
-  VoiceMessageChatTsx2.__closure = items4;
+  const items2 = [tmp8];
+  VoiceMessageChatTsx2.__closure = items2;
   VoiceMessageChatTsx2.__workletHash = 7684903526084;
-  VoiceMessageChatTsx2.__initData = tmp16;
-  const animatedStyle = require("module_1655").useAnimatedStyle(VoiceMessageChatTsx2);
+  VoiceMessageChatTsx2.__initData = tmp7;
+  const animatedStyle = require("module_1656").useAnimatedStyle(VoiceMessageChatTsx2);
   const obj3 = { style: null, children: null };
-  const items5 = [tmp.durationContainer, animatedStyle];
-  obj3.style = items5;
-  const items6 = [tmp.dot, ];
-  let tmp22 = null != tmp2;
-  if (tmp22) {
-    tmp22 = !tmp7;
-  }
-  let dotDismissed = !tmp22;
-  if (!tmp22) {
+  const items3 = [tmp.durationContainer, animatedStyle];
+  obj3.style = items3;
+  const items4 = [tmp.dot, ];
+  let dotDismissed = !isRecordingActive;
+  if (!isRecordingActive) {
     dotDismissed = tmp.dotDismissed;
   }
-  items6[1] = dotDismissed;
-  const items7 = [closure_13(closure_5, { style: items6 }), ];
+  items4[1] = dotDismissed;
+  const items5 = [closure_13(closure_5, { style: items4 }), ];
   const obj4 = { style: tmp.duration, variant: token, color: null, tabularNumbers: true, children: null };
   let str = "text-default";
-  if (tmp14[0]) {
+  if (isCritical) {
     str = "text-feedback-critical";
   }
   obj4.color = str;
   obj4.children = memo;
-  items7[1] = closure_13(tmp8(5635).Text, obj4);
-  obj3.children = items7;
-  return closure_14(tmp10(1655).View, obj3);
+  items5[1] = closure_13(tmp2(5670).Text, obj4);
+  obj3.children = items5;
+  return closure_14(tmp4(1656).View, obj3);
 }
 get_ActivityIndicator = fn(17);
 ({ View: hasOwnProperty, ActivityIndicator } = get_ActivityIndicator);
-const useVoiceMessagesUIStore = fn(12967).useVoiceMessagesUIStore;
-const VoiceMessageConstants = fn(12968);
+const useVoiceMessagesUIStore = fn(12714).useVoiceMessagesUIStore;
+const VoiceMessageConstants = fn(12715);
 ({ VOICE_RECORDING_MAX_DURATION_MILLIS: closure_8, VOICE_RECORDING_MAX_DURATION_OFFSET: closure_9, VOICE_RECORDING_REALLY_WARN_DURATION_MILLIS: closure_10, VOICE_RECORDING_WARN_DURATION_MILLIS: closure_11, WAVEFORM_WAVE_MAX_VALUE: closure_12 } = VoiceMessageConstants);
 const jsxProd = fn(21);
-({ jsx: map1, jsxs: closure_14 } = jsxProd);
-let closure_15 = module_1655.createAnimatedComponent(ActivityIndicator);
-const createStyles = fn(5044);
+({ jsx: map1, jsxs: closure_14, Fragment: closure_15 } = jsxProd);
+let closure_16 = module_1656.createAnimatedComponent(ActivityIndicator);
+const createStyles = fn(5151);
 let obj = { container: { height: "100%", flexDirection: "row", alignItems: "center", paddingVertical: nativeDefault.modules.mobile.VOICE_MESSAGE_RECORDING_CONTAINER_PADDING_VERTICAL, paddingHorizontal: nativeDefault.modules.mobile.VOICE_MESSAGE_RECORDING_PILL_PADDING_HORIZONTAL, gap: nativeDefault.modules.mobile.VOICE_MESSAGE_CHAT_GAP, borderRadius: nativeDefault.modules.mobile.VOICE_MESSAGE_RECORDING_PILL_BORDER_RADIUS, backgroundColor: nativeDefault.colors.MOBILE_CHATINPUT_BACKGROUND_DEFAULT, borderWidth: nativeDefault.modules.mobile.CHAT_INPUT_FLOATING_ACCESSORY_BORDER_WIDTH, borderColor: nativeDefault.colors.MOBILE_CHATINPUT_BORDER_ACTIVE }, loading: { position: "absolute", left: 12 }, dot: null, dotDismissed: null, waveformContainer: null, waveformBar: null, durationContainer: null, duration: null };
 let size = { height: 6, width: 6, backgroundColor: nativeDefault.unsafe_rawColors.RED_400, borderRadius: nativeDefault.radii.round };
 obj.dot = size;
@@ -228,14 +250,14 @@ if (PlatformUtils.isAndroid()) {
 }
 obj6.textAlignVertical = str;
 obj.duration = obj6;
-let closure_16 = createStyles.createStyles(obj);
-let closure_17 = { code: "(function VoiceMessageChatTsx1(){let[animatedHeight,animatedWidth,animatedMargin]=this.__closure;return{height:animatedHeight.get(),width:animatedWidth.get(),marginRight:animatedMargin.get()};})" };
-let closure_20 = { WARN: 0, [0]: "WARN", REALLY_WARN: 1, [1]: "REALLY_WARN", ENDED: 2, [2]: "ENDED" };
-let closure_21 = { code: "(function VoiceMessageChatTsx2(){let[animationValue]=this.__closure;return{opacity:animationValue.get()};})" };
-let closure_23 = { code: "(function VoiceMessageChatTsx3(){let[initialAnimation,isRecording]=this.__closure;return initialAnimation.get()===1&&isRecording;})" };
-let closure_24 = { code: "(function VoiceMessageChatTsx4(result,previous){let[animationValue,withTiming,Easing,loadingOpacity]=this.__closure;if(result&&result!==previous){animationValue.set(withTiming(1,{easing:Easing.quad,duration:200}));loadingOpacity.set(0);}})" };
-let closure_25 = { code: "(function VoiceMessageChatTsx5(){let[backgroundColor]=this.__closure;return{width:'100%',...(backgroundColor!=null?{backgroundColor:backgroundColor.get()}:{})};})" };
-let closure_26 = { code: "(function VoiceMessageChatTsx6(){let[loadingOpacity]=this.__closure;return{opacity:loadingOpacity.get()};})" };
+let closure_17 = createStyles.createStyles(obj);
+let closure_18 = { code: "(function VoiceMessageChatTsx1(){let[animatedHeight,animatedWidth,animatedMargin]=this.__closure;return{height:animatedHeight.get(),width:animatedWidth.get(),marginRight:animatedMargin.get()};})" };
+let closure_22 = { WARN: 0, [0]: "WARN", REALLY_WARN: 1, [1]: "REALLY_WARN", ENDED: 2, [2]: "ENDED" };
+let closure_24 = { code: "(function VoiceMessageChatTsx2(){let[animationValue]=this.__closure;return{opacity:animationValue.get()};})" };
+let closure_26 = { code: "(function VoiceMessageChatTsx3(){let[initialAnimation,isRecording]=this.__closure;return initialAnimation.get()===1&&isRecording;})" };
+let closure_27 = { code: "(function VoiceMessageChatTsx4(result,previous){let[animationValue,withTiming,Easing,loadingOpacity]=this.__closure;if(result&&result!==previous){animationValue.set(withTiming(1,{easing:Easing.quad,duration:200}));loadingOpacity.set(0);}})" };
+let closure_28 = { code: "(function VoiceMessageChatTsx5(){let[backgroundColor]=this.__closure;return{width:'100%',...(backgroundColor!=null?{backgroundColor:backgroundColor.get()}:{})};})" };
+let closure_29 = { code: "(function VoiceMessageChatTsx6(){let[loadingOpacity]=this.__closure;return{opacity:loadingOpacity.get()};})" };
 let obj5 = { flexDirection: "row", alignItems: "center", gap: 4, marginLeft: nativeDefault.modules.mobile.VOICE_MESSAGE_DURATION_MARGIN_LEFT };
 size = fn(2);
 let result = size.fileFinishedImporting("modules/voice_messages/native/components/VoiceMessageChat.tsx");
@@ -243,29 +265,30 @@ let result = size.fileFinishedImporting("modules/voice_messages/native/component
 export default noop.memo(function VoiceMessageChat(isRecording) {
   isRecording = isRecording.isRecording;
   _require = isRecording;
+  const recording = isRecording.recording;
   importDefault = undefined;
   ({ initialAnimation, backgroundColor, leftAccessory, rightAccessory } = isRecording);
-  let tmp = closure_16();
+  let tmp = closure_17();
   const token = require("useToken").useToken(nativeDefault.colors.MOBILE_VOICE_MESSAGE_RECORDING_SPINNER_COLOR);
   let obj = require("useToken");
-  const sharedValue = require("module_1655").useSharedValue(0);
+  const sharedValue = require("module_1656").useSharedValue(0);
   items = [sharedValue, isRecording];
   const effect = noop.useEffect(() => {
     if (!timeout) {
       const _setTimeout = setTimeout;
       timeout = setTimeout(() => {
-        const obj = c0(5254);
-        const result = _undefined2.set(obj.withTiming(1, { easing: c0(1655).Easing.quad, duration: 200 }));
+        const obj = c0(5696);
+        const result = _undefined2.set(obj.withTiming(1, { easing: c0(1656).Easing.quad, duration: 200 }));
       }, 1000);
       return () => {
         clearTimeout(closure_0);
       };
     }
   }, items);
-  let obj2 = require("module_1655");
-  const sharedValue1 = require("module_1655").useSharedValue(0);
-  let obj3 = require("module_1655");
-  const items1 = [closure_23, initialAnimation, isRecording];
+  let obj2 = require("module_1656");
+  const sharedValue1 = require("module_1656").useSharedValue(0);
+  let obj3 = require("module_1656");
+  const items1 = [closure_26, initialAnimation, isRecording];
   _require = undefined;
   importDefault = undefined;
   [tmp9, tmp10, tmp11] = items1;
@@ -279,7 +302,7 @@ export default noop.memo(function VoiceMessageChat(isRecording) {
   VoiceMessageChatTsx3.__closure = items2;
   VoiceMessageChatTsx3.__workletHash = 4127950941280;
   VoiceMessageChatTsx3.__initData = tmp9;
-  const items3 = [closure_24, sharedValue1, require("timing/timing").withTiming, require("module_1655").Easing, sharedValue];
+  const items3 = [closure_27, sharedValue1, require("timing/timing").withTiming, require("module_1656").Easing, sharedValue];
   _require = undefined;
   importDefault = undefined;
   dependencyMap = undefined;
@@ -311,9 +334,9 @@ export default noop.memo(function VoiceMessageChat(isRecording) {
   VoiceMessageChatTsx4.__closure = items4;
   VoiceMessageChatTsx4.__workletHash = 6644508258045;
   VoiceMessageChatTsx4.__initData = tmp12;
-  const animatedReaction = require("module_1655").useAnimatedReaction(VoiceMessageChatTsx3, VoiceMessageChatTsx4);
-  const obj4 = require("module_1655");
-  const items5 = [closure_25, backgroundColor];
+  const animatedReaction = require("module_1656").useAnimatedReaction(VoiceMessageChatTsx3, VoiceMessageChatTsx4);
+  const obj4 = require("module_1656");
+  const items5 = [closure_28, backgroundColor];
   _require = undefined;
   [tmp18, tmp19] = items5;
   class VoiceMessageChatTsx5 {
@@ -335,9 +358,9 @@ export default noop.memo(function VoiceMessageChat(isRecording) {
   VoiceMessageChatTsx5.__closure = items6;
   VoiceMessageChatTsx5.__workletHash = 14070656036467;
   VoiceMessageChatTsx5.__initData = tmp18;
-  const animatedStyle = require("module_1655").useAnimatedStyle(VoiceMessageChatTsx5);
-  const tmp2Result = require("module_1655");
-  const items7 = [closure_26, sharedValue];
+  const animatedStyle = require("module_1656").useAnimatedStyle(VoiceMessageChatTsx5);
+  const tmp2Result = require("module_1656");
+  const items7 = [closure_29, sharedValue];
   _require = undefined;
   [tmp21, tmp22] = items7;
   class VoiceMessageChatTsx6 {
@@ -350,7 +373,7 @@ export default noop.memo(function VoiceMessageChat(isRecording) {
   VoiceMessageChatTsx6.__closure = items8;
   VoiceMessageChatTsx6.__workletHash = 5849307603008;
   VoiceMessageChatTsx6.__initData = tmp21;
-  const animatedStyle1 = require("module_1655").useAnimatedStyle(VoiceMessageChatTsx6);
+  const animatedStyle1 = require("module_1656").useAnimatedStyle(VoiceMessageChatTsx6);
   const obj5 = { style: null, children: null };
   const items9 = [tmp.container, animatedStyle];
   obj5.style = items9;
@@ -360,9 +383,31 @@ export default noop.memo(function VoiceMessageChat(isRecording) {
     const items10 = [tmp.loading, animatedStyle1];
     obj6.style = items10;
     obj6.color = token;
-    tmp25 = closure_13(closure_15, obj6);
+    tmp25 = closure_13(closure_16, obj6);
   }
-  const items11 = [tmp25, leftAccessory, closure_13(Duration, { animationValue: sharedValue1 }), closure_13(Waveform, {}), rightAccessory];
+  const items11 = [tmp25, leftAccessory, , ];
+  if (null != recording) {
+    const obj7 = { children: null };
+    const obj8 = { animationValue: sharedValue1, durationMillis: null, maxDurationMillis: null, isRecordingActive: null, isCritical: false };
+    ({ durationMillis: obj12.durationMillis, maxDurationMillis: obj12.maxDurationMillis } = recording);
+    obj8.isRecordingActive = isRecording;
+    const items12 = [closure_13(DurationLabel, obj8), ];
+    const obj9 = { waveform: recording.waveform };
+    items12[1] = closure_13(ScrollingWaveform, obj9);
+    obj7.children = items12;
+    let obj10 = obj7;
+  } else {
+    obj10 = { children: null };
+    const obj11 = { animationValue: sharedValue1 };
+    const items13 = [closure_13(VoiceMessageStoreDuration, obj11), closure_13(VoiceMessageStoreWaveform, {})];
+    obj10.children = items13;
+  }
+  items11[2] = closure_14(closure_15, obj10);
+  items11[3] = rightAccessory;
   obj5.children = items11;
-  return closure_14(module_1655.View, obj5);
+  return closure_14(module_1656.View, obj5);
 });
+export const WAVE_WIDTH = 2;
+export const WAVE_PADDING = 4;
+export const WAVE_MIN_HEIGHT = 2;
+export const WAVEFORM_SCALE_FACTOR = 1.25;

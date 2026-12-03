@@ -1,20 +1,20 @@
-// === Module 19359: LaunchPadContainer ===
+// === Module 19540: LaunchPadContainer ===
 
-// Module 19359 (LaunchPadContainer)
-import _mod1655 from "module_1655" /* 1655 */;
-import LegacyBaseButton from "LegacyBaseButton" /* 5304 */;
-import spring_spring from "spring/spring" /* 5645 */;
-import OverlayViewDefault from "OverlayView" /* 6054 */;
-import useStateFromSharedValueDefault from "useStateFromSharedValue" /* 8621 */;
-import useLaunchPadTypeDefault from "useLaunchPadType" /* 11969 */;
-import useWindowDimensionsSharedValueDefault from "useWindowDimensionsSharedValue" /* 13005 */;
-import LaunchPadGestureRefContextDefault from "LaunchPadGestureRefContext" /* 17743 */;
-import useLaunchPadGestureDefault from "useLaunchPadGesture" /* 19360 */;
-import LaunchPadWrapperDefault from "LaunchPadWrapper" /* 19361 */;
-import useLaunchPadStateDefault from "useLaunchPadState" /* 19389 */;
+// Module 19540 (LaunchPadContainer)
+import _mod1656 from "module_1656" /* 1656 */;
+import OverlayViewDefault from "OverlayView" /* 5597 */;
+import spring_spring from "spring/spring" /* 5681 */;
+import LegacyBaseButton from "LegacyBaseButton" /* 6923 */;
+import useStateFromSharedValueDefault from "useStateFromSharedValue" /* 8807 */;
+import useLaunchPadTypeDefault from "useLaunchPadType" /* 11614 */;
+import useWindowDimensionsSharedValueDefault from "useWindowDimensionsSharedValue" /* 12752 */;
+import LaunchPadGestureRefContextDefault from "LaunchPadGestureRefContext" /* 17911 */;
+import useLaunchPadGestureDefault from "useLaunchPadGesture" /* 19541 */;
+import LaunchPadWrapperDefault from "LaunchPadWrapper" /* 19542 */;
+import useLaunchPadStateDefault from "useLaunchPadState" /* 19570 */;
 import noop from "module_19" /* 19 */;
 
-const _modDef1655 = _mod1655;
+const _modDef1656 = _mod1656;
 
 require = fn;
 function LaunchPadOverlay(shown) {
@@ -32,11 +32,11 @@ function LaunchPadOverlay(shown) {
 }
 get_ActivityIndicator = fn(17);
 ({ View: c3, StyleSheet } = get_ActivityIndicator);
-const LaunchPadConstants = fn(11968);
+const LaunchPadConstants = fn(11613);
 ({ LAUNCH_PAD_SPRING_CONFIG: hasOwnProperty, LaunchPadTypes: closure_6 } = LaunchPadConstants);
 const jsxProd = fn(21);
 ({ jsx: metroImportDefault, jsxs: closure_8 } = jsxProd);
-const createStyles = fn(5044);
+const createStyles = fn(5151);
 let obj2 = { wrapper: null, container: null };
 let obj3 = {};
 let merged = Object.assign(StyleSheet.absoluteFillObject);
@@ -93,8 +93,8 @@ export default function LaunchPadContainer(children) {
   LaunchPadContainerTsx2.__closure = items3;
   LaunchPadContainerTsx2.__workletHash = 8587684116006;
   LaunchPadContainerTsx2.__initData = tmp12;
-  const animatedReaction = _mod1655.useAnimatedReaction(LaunchPadContainerTsx1, LaunchPadContainerTsx2);
-  const items4 = [closure_13, _mod1655.interpolate, launchPadSharedState, spring_spring.withSpring, tmp8, hasOwnProperty];
+  const animatedReaction = _mod1656.useAnimatedReaction(LaunchPadContainerTsx1, LaunchPadContainerTsx2);
+  const items4 = [closure_13, _mod1656.interpolate, launchPadSharedState, spring_spring.withSpring, tmp8, hasOwnProperty];
   c0 = undefined;
   c1 = undefined;
   c2 = undefined;
@@ -122,7 +122,7 @@ export default function LaunchPadContainer(children) {
   LaunchPadContainerTsx3.__closure = items5;
   LaunchPadContainerTsx3.__workletHash = 13015105508497;
   LaunchPadContainerTsx3.__initData = tmp15;
-  const animatedStyle = _mod1655.useAnimatedStyle(LaunchPadContainerTsx3);
+  const animatedStyle = _mod1656.useAnimatedStyle(LaunchPadContainerTsx3);
   let obj2 = { value: gestureRef, children: null };
   const obj3 = { gesture, children: null };
   const obj4 = { style: tmp.wrapper, children: null };
@@ -141,7 +141,7 @@ export default function LaunchPadContainer(children) {
   }
   obj5.importantForAccessibility = str;
   obj5.children = children.children;
-  obj4.children = metroImportDefault(_modDef1655.View, obj5);
+  obj4.children = metroImportDefault(_modDef1656.View, obj5);
   obj3.children = metroImportDefault(React3, obj4);
   const items7 = [metroImportDefault(LegacyBaseButton.GestureDetector, obj3), ];
   let tmp23Result;

@@ -1,13 +1,13 @@
-// === Module 7086: getSoundmojiASTFromString ===
+// === Module 6643: getSoundmojiASTFromString ===
 
-// Module 7086 (getSoundmojiASTFromString)
+// Module 6643 (getSoundmojiASTFromString)
 import AvatarUtils from "AvatarUtils" /* 1414 */;
-import SoundmojiRenderingExperiment from "SoundmojiRenderingExperiment" /* 7087 */;
-import isSoundValidDefault from "isSoundValid" /* 7088 */;
-import getSoundFromMessageDefault from "getSoundFromMessage" /* 7089 */;
-import getSoundStringDefault from "getSoundString" /* 7091 */;
-import SoundboardStore from "SoundboardStore" /* 6924 */;
-import MessageStore from "MessageStore" /* 6392 */;
+import SoundmojiRenderingExperiment from "SoundmojiRenderingExperiment" /* 6644 */;
+import isSoundValidDefault from "isSoundValid" /* 6645 */;
+import getSoundFromMessageDefault from "getSoundFromMessage" /* 6647 */;
+import getSoundStringDefault from "getSoundString" /* 6649 */;
+import SoundboardStore from "SoundboardStore" /* 5360 */;
+import MessageStore from "MessageStore" /* 6074 */;
 
 require = fn;
 const MessageStates = fn(1071).MessageStates;

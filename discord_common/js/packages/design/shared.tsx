@@ -1,8 +1,8 @@
-// === Module 5052: design/shared ===
+// === Module 5159: design/shared ===
 
-// Module 5052 (design/shared)
+// Module 5159 (design/shared)
 import size from "module_2" /* 2 */;
-import AccessibilityConstants from "AccessibilityPreferencesContext/AccessibilityConstants" /* 5059 */;
+import AccessibilityConstants from "AccessibilityPreferencesContext/AccessibilityConstants" /* 5166 */;
 
 const require = globalThis.__r;
 

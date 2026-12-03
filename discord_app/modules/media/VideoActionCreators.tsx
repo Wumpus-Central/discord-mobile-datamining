@@ -1,6 +1,6 @@
-// === Module 19407: VideoActionCreators ===
+// === Module 19588: VideoActionCreators ===
 
-// Module 19407 (VideoActionCreators)
+// Module 19588 (VideoActionCreators)
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import size from "module_2" /* 2 */;
 

@@ -1,8 +1,8 @@
-// === Module 15438: NotificationsTabLottie ===
+// === Module 15143: NotificationsTabLottie ===
 
-// Module 15438 (NotificationsTabLottie)
-import LottieIcon from "LottieIcon" /* 9449 */;
-import _mod15439 from "module_15439" /* 15439 */;
+// Module 15143 (NotificationsTabLottie)
+import LottieIcon from "LottieIcon" /* 10224 */;
+import _mod15144 from "module_15144" /* 15144 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
@@ -15,5 +15,5 @@ const result = size.fileFinishedImporting("design/components/LottieIcon/native/g
 export function NotificationsTabLottie(ref) {
   const merged = Object.assign(ref, Object.assign({ ref: 0 }));
   const merged1 = Object.assign(merged);
-  return jsx(LottieIcon.LottieIcon, { dotLottie: _mod15439, animation: "all", ref: ref.ref, layers, markers: items });
+  return jsx(LottieIcon.LottieIcon, { dotLottie: _mod15144, animation: "all", ref: ref.ref, layers, markers: items });
 }

@@ -1,11 +1,11 @@
-// === Module 11268: CollectiblesShopCardVariants ===
+// === Module 9454: CollectiblesShopCardVariants ===
 
-// Module 11268 (CollectiblesShopCardVariants)
+// Module 9454 (CollectiblesShopCardVariants)
 import nativeDefault from "native" /* 575 */;
-import CheckmarkSmallIcon from "CheckmarkSmallIcon" /* 7492 */;
-import useProductPurchaseState from "useProductPurchaseState" /* 11233 */;
-import useIsVariantColorLightDefault from "useIsVariantColorLight" /* 11269 */;
-import PlusSmallIcon from "PlusSmallIcon" /* 11270 */;
+import CheckmarkSmallIcon from "CheckmarkSmallIcon" /* 7535 */;
+import useProductPurchaseState from "useProductPurchaseState" /* 8756 */;
+import useIsVariantColorLightDefault from "useIsVariantColorLight" /* 9455 */;
+import PlusSmallIcon from "PlusSmallIcon" /* 9456 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
@@ -47,10 +47,10 @@ function VariantOverflowOption(isSelected) {
 const View = fn(17).View;
 const jsxProd = fn(21);
 ({ jsx: closure_4, jsxs: hasOwnProperty } = jsxProd);
-let createStyles = fn(5044);
+let createStyles = fn(5151);
 let obj = { variantsContainer: { display: "flex", flexDirection: "row", alignItems: "center", paddingStart: nativeDefault.space.PX_4 } };
 let closure_6 = createStyles.createStyles(obj);
-createStyles = fn(5044);
+createStyles = fn(5151);
 let closure_7 = createStyles.createStyles((arg0) => {
   const obj = { variantOption: null, variantOptionInner: null, variantOverflowInner: null };
   const size = { marginStart: -nativeDefault.space.PX_4, width: 14, height: 14, borderWidth: 1, borderColor: nativeDefault.colors.BACKGROUND_BASE_LOW, borderRadius: nativeDefault.radii.round, justifyContent: "center", alignItems: "center" };
@@ -74,8 +74,8 @@ export default noop.memo(function CardProductVariants(product) {
   product = product.product;
   let defaultVariantIndex;
   const tmp = closure_6();
-  defaultVariantIndex = defaultVariantIndex(11214).useDefaultVariantIndex(product);
-  const obj = defaultVariantIndex(11214);
+  defaultVariantIndex = defaultVariantIndex(9420).useDefaultVariantIndex(product);
+  const obj = defaultVariantIndex(9420);
   if (obj2.getIsVariantProduct(product)) {
     let num3 = 3;
     if (product.variants.length <= 4) {
@@ -101,5 +101,5 @@ export default noop.memo(function CardProductVariants(product) {
   } else {
     return null;
   }
-  obj2 = defaultVariantIndex(6323);
+  obj2 = defaultVariantIndex(8251);
 });

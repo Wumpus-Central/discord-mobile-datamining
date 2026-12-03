@@ -1,6 +1,6 @@
-// === Module 5968: VideoStabilizationExperiment ===
+// === Module 5485: VideoStabilizationExperiment ===
 
-// Module 5968 (VideoStabilizationExperiment)
+// Module 5485 (VideoStabilizationExperiment)
 import apex_ApexExperimentDefault from "apex/ApexExperiment" /* 1453 */;
 
 const obj = { kind: "user", name: "2026-05-ios-video-stabilization", defaultConfig: { mode: "off" }, variations: null };

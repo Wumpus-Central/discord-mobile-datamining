@@ -1,9 +1,9 @@
-// === Module 15080: HideFriendRequestNotesUtils ===
+// === Module 15599: HideFriendRequestNotesUtils ===
 
-// Module 15080 (HideFriendRequestNotesUtils)
-import UserSettings from "UserSettings" /* 4869 */;
-import useUserIsTeen from "useUserIsTeen" /* 8212 */;
-import RelationshipStore from "RelationshipStore" /* 4986 */;
+// Module 15599 (HideFriendRequestNotesUtils)
+import UserSettings from "UserSettings" /* 4976 */;
+import useUserIsTeen from "useUserIsTeen" /* 8233 */;
+import RelationshipStore from "RelationshipStore" /* 5093 */;
 
 const require = globalThis.__r;
 

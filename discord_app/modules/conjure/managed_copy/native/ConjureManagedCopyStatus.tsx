@@ -1,13 +1,13 @@
-// === Module 18503: ConjureManagedCopyStatus ===
+// === Module 18670: ConjureManagedCopyStatus ===
 
-// Module 18503 (ConjureManagedCopyStatus)
+// Module 18670 (ConjureManagedCopyStatus)
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1112 */;
-import _modDef4246 from "module_4246" /* 4246 */;
-import Text_Text from "Text/Text" /* 5635 */;
-import Stack_Stack from "Stack/Stack" /* 6116 */;
-import useConjureManagedCopy from "useConjureManagedCopy" /* 18488 */;
-import conjureManagedCopyStatusText from "conjureManagedCopyStatusText" /* 18504 */;
+import _modDef4353 from "module_4353" /* 4353 */;
+import Stack_Stack from "Stack/Stack" /* 5669 */;
+import Text_Text from "Text/Text" /* 5670 */;
+import useConjureManagedCopy from "useConjureManagedCopy" /* 18655 */;
+import conjureManagedCopyStatusText from "conjureManagedCopyStatusText" /* 18671 */;
 import noop from "module_19" /* 19 */;
 
 const useConjureManagedCopyDefault = useConjureManagedCopy;
@@ -29,7 +29,7 @@ export default function ConjureManagedCopyStatus(projectId) {
     const obj2 = { spacing: nativeDefault.space.PX_4, children: null };
     const obj3 = { variant: "body-md/medium", color: "text-default", children: null };
     const intl = util.intl;
-    obj3.children = intl.string(_modDef4246["+QBNDE"]);
+    obj3.children = intl.string(_modDef4353["+QBNDE"]);
     items = [React3(Text_Text.Text, obj3), , ];
     const obj4 = { variant: "body-sm/normal", color: "text-subtle", children: conjureManagedCopyStatusText.conjureCopySourceLine(tmp3, updatesPaused) };
     items[1] = React3(Text_Text.Text, obj4);

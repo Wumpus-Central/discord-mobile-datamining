@@ -1,23 +1,23 @@
-// === Module 18240: VoicePanelDockControls ===
+// === Module 18407: VoicePanelDockControls ===
 
-// Module 18240 (VoicePanelDockControls)
+// Module 18407 (VoicePanelDockControls)
 import native from "native" /* 575 */;
 import util from "util" /* 1112 */;
-import HapticUtils from "HapticUtils" /* 5260 */;
-import SelectedChannelActionCreatorsDefault from "SelectedChannelActionCreators" /* 6798 */;
-import IconButton from "IconButton" /* 7945 */;
-import _modDef9026 from "module_9026" /* 9026 */;
-import VoiceActionUtils from "VoiceActionUtils" /* 10504 */;
-import VoicePanelStateContextDefault from "VoicePanelStateContext" /* 11791 */;
-import _modDef13525 from "module_13525" /* 13525 */;
-import useDockBoxShadowDefault from "useDockBoxShadow" /* 18237 */;
-import useSoundboardConfig from "useSoundboardConfig" /* 18241 */;
-import VoicePanelDockPTTButtonDefault from "VoicePanelDockPTTButton" /* 18261 */;
-import VoicePanelDockButtonRimDefault from "VoicePanelDockButtonRim" /* 18264 */;
+import HapticUtils from "HapticUtils" /* 5581 */;
+import SelectedChannelActionCreatorsDefault from "SelectedChannelActionCreators" /* 5980 */;
+import IconButton from "IconButton" /* 7999 */;
+import _modDef9002 from "module_9002" /* 9002 */;
+import VoicePanelStateContextDefault from "VoicePanelStateContext" /* 11423 */;
+import VoiceActionUtils from "VoiceActionUtils" /* 13174 */;
+import _modDef13278 from "module_13278" /* 13278 */;
+import useDockBoxShadowDefault from "useDockBoxShadow" /* 18404 */;
+import useSoundboardConfig from "useSoundboardConfig" /* 18408 */;
+import VoicePanelDockPTTButtonDefault from "VoicePanelDockPTTButton" /* 18428 */;
+import VoicePanelDockButtonRimDefault from "VoicePanelDockButtonRim" /* 18431 */;
 import noop from "module_19" /* 19 */;
-import ChannelStore from "ChannelStore" /* 4893 */;
-import MediaEngineStore from "MediaEngineStore" /* 2133 */;
-import VoicePanelStore from "VoicePanelStore" /* 6966 */;
+import ChannelStore from "ChannelStore" /* 5000 */;
+import MediaEngineStore from "MediaEngineStore" /* 2134 */;
+import VoicePanelStore from "VoicePanelStore" /* 7901 */;
 
 const nativeDefault = native;
 const useSoundboardConfigDefault = useSoundboardConfig;
@@ -79,16 +79,16 @@ function DockHangUpButton(channelId) {
   const obj = { accessibilityLabel: null, variant: "critical-primary", size: "sm", icon: null, onPress: null };
   const intl = channelId(1112).intl;
   obj.accessibilityLabel = intl.string(channelId(1112).t["6vrfgt"]);
-  obj.icon = _modDef9026;
+  obj.icon = _modDef9002;
   obj.onPress = callback;
-  return closure_9(channelId(7945).IconButton, obj);
+  return closure_9(channelId(7999).IconButton, obj);
 }
 function DockSoundboardButton(arg0) {
   ({ onPress, disabled, disabledAccessibilityHint } = arg0);
   const obj = { accessibilityLabel: null, variant: "secondary", size: "sm", icon: null, onPress: null, disabled: null, accessibilityHint: null };
   const intl = util.intl;
   obj.accessibilityLabel = intl.string(util.t.ABjMWI);
-  obj.icon = _modDef13525;
+  obj.icon = _modDef13278;
   obj.onPress = onPress;
   obj.disabled = disabled;
   obj.accessibilityHint = disabledAccessibilityHint;
@@ -98,8 +98,8 @@ const View = fn(17).View;
 const InputModes = fn(1071).InputModes;
 const jsxProd = fn(21);
 ({ jsx: closure_9, jsxs: closure_10 } = jsxProd);
-const createStyles = fn(5044);
-let obj = { actions: { flexDirection: "row", alignItems: "center", gap: fn(11815).DOCK_GAP }, buttonShadow: { borderRadius: nativeDefault.modules.button.BORDER_RADIUS } };
+const createStyles = fn(5151);
+let obj = { actions: { flexDirection: "row", alignItems: "center", gap: fn(11448).DOCK_GAP }, buttonShadow: { borderRadius: nativeDefault.modules.button.BORDER_RADIUS } };
 let closure_11 = createStyles.createStyles(obj);
 let obj3 = { borderRadius: nativeDefault.modules.button.BORDER_RADIUS };
 const size = fn(2);

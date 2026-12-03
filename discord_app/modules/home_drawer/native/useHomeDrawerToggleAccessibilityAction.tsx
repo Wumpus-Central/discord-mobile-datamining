@@ -1,6 +1,6 @@
-// === Module 18100: useHomeDrawerToggleAccessibilityAction ===
+// === Module 18267: useHomeDrawerToggleAccessibilityAction ===
 
-// Module 18100 (useHomeDrawerToggleAccessibilityAction)
+// Module 18267 (useHomeDrawerToggleAccessibilityAction)
 import util from "util" /* 1112 */;
 import noop from "module_19" /* 19 */;
 
@@ -27,7 +27,7 @@ export default function useHomeDrawerToggleAccessibilityAction(arg0, arg1) {
         name,
         label: stringResult,
         action() {
-            closure_0(5220).setHomeDrawerState(!dependencyMap);
+            closure_0(5327).setHomeDrawerState(!dependencyMap);
             const intl = closure_0(1112).intl;
             const string = intl.string;
             const t = closure_0(1112).t;
@@ -36,9 +36,9 @@ export default function useHomeDrawerToggleAccessibilityAction(arg0, arg1) {
             } else {
               stringResult = string(t.hfxfVb);
             }
-            const AccessibilityAnnouncer = closure_0(5053).AccessibilityAnnouncer;
+            const AccessibilityAnnouncer = closure_0(5160).AccessibilityAnnouncer;
             AccessibilityAnnouncer.announce(stringResult);
-            const obj = closure_0(5220);
+            const obj = closure_0(5327);
           }
       };
       return obj;

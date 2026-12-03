@@ -1,7 +1,7 @@
-// === Module 14856: useMaybeFetchEquippedCollectibleProducts ===
+// === Module 15383: useMaybeFetchEquippedCollectibleProducts ===
 
-// Module 14856 (useMaybeFetchEquippedCollectibleProducts)
-import StorefrontProductActionCreators from "StorefrontProductActionCreators" /* 11614 */;
+// Module 15383 (useMaybeFetchEquippedCollectibleProducts)
+import StorefrontProductActionCreators from "StorefrontProductActionCreators" /* 9469 */;
 import noop from "module_19" /* 19 */;
 import UserStore from "UserStore" /* 1388 */;
 

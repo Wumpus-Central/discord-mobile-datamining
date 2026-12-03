@@ -1,12 +1,12 @@
-// === Module 14206: AnnouncementMarkup ===
+// === Module 9411: AnnouncementMarkup ===
 
-// Module 14206 (AnnouncementMarkup)
+// Module 9411 (AnnouncementMarkup)
 import SentryUtilsDefault from "SentryUtils" /* 1243 */;
-import _modDef2070 from "module_2070" /* 2070 */;
-import CustomMarkup from "CustomMarkup" /* 6120 */;
-import Spoiler from "Spoiler" /* 6123 */;
-import MarkupUtilsDefault from "MarkupUtils" /* 7068 */;
-import parseNativeMarkupDefault from "parseNativeMarkup" /* 14211 */;
+import _modDef2071 from "module_2071" /* 2071 */;
+import CustomMarkup from "CustomMarkup" /* 5703 */;
+import Spoiler from "Spoiler" /* 5706 */;
+import MarkupUtilsDefault from "MarkupUtils" /* 6625 */;
+import parseNativeMarkupDefault from "parseNativeMarkup" /* 8479 */;
 import noop from "module_19" /* 19 */;
 import apply_mod from "apply" /* 12 */;
 
@@ -18,7 +18,7 @@ let closure_6 = apply.once(() => CustomMarkup.createRules({}));
 let apply = apply_mod;
 let closure_7 = apply.once(() => MarkupUtilsDefault.reactParserFor(closure_6()));
 let apply = apply_mod;
-let closure_8 = apply.once(() => _modDef2070.outputFor(closure_6(), "react"));
+let closure_8 = apply.once(() => _modDef2071.outputFor(closure_6(), "react"));
 const size = fn(2);
 const result = size.fileFinishedImporting("modules/game_profile/native/components/AnnouncementMarkup.tsx");
 

@@ -1,8 +1,8 @@
-// === Module 11224: CollectiblesShopVariantsUIStore ===
+// === Module 9423: CollectiblesShopVariantsUIStore ===
 
-// Module 11224 (CollectiblesShopVariantsUIStore)
-import _mod4959 from "module_4959" /* 4959 */;
-import CollectiblesProductUtils from "CollectiblesProductUtils" /* 6323 */;
+// Module 9423 (CollectiblesShopVariantsUIStore)
+import _mod5066 from "module_5066" /* 5066 */;
+import CollectiblesProductUtils from "CollectiblesProductUtils" /* 8251 */;
 import identity from "module_1259" /* 1259 */;
 import size from "module_2" /* 2 */;
 
@@ -11,7 +11,7 @@ const require = globalThis.__r;
 const state = identity.createWithEqualityFn(() => {
   const obj = { selectionStates: new Map() };
   return obj;
-}, _mod4959.shallow);
+}, _mod5066.shallow);
 const result = size.fileFinishedImporting("modules/collectibles/CollectiblesShopVariantsUIStore.tsx");
 
 export function useSelectedVariantIndex(product) {

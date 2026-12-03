@@ -1,6 +1,6 @@
-// === Module 15149: StateManager ===
+// === Module 15260: StateManager ===
 
-// Module 15149 (StateManager)
+// Module 15260 (StateManager)
 import _modDef1345 from "module_1345" /* 1345 */;
 import size from "module_2" /* 2 */;
 

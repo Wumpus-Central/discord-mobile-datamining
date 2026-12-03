@@ -1,6 +1,6 @@
-// === Module 6356: LayerActionCreators ===
+// === Module 8284: LayerActionCreators ===
 
-// Module 6356 (LayerActionCreators)
+// Module 8284 (LayerActionCreators)
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import size from "module_2" /* 2 */;
 

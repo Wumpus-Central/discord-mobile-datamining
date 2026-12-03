@@ -1,8 +1,8 @@
-// === Module 18819: HangoutWindowExperiment ===
+// === Module 18987: HangoutWindowExperiment ===
 
-// Module 18819 (HangoutWindowExperiment)
-import ExperimentConstants from "ExperimentConstants" /* 5662 */;
-import createExperiment from "module_6045" /* 6045 */;
+// Module 18987 (HangoutWindowExperiment)
+import ExperimentConstants from "ExperimentConstants" /* 5569 */;
+import createExperiment from "module_5566" /* 5566 */;
 import size from "module_2" /* 2 */;
 
 const obj = { kind: "guild", id: "2026-02_hangout_window", label: "Hangout Window", defaultConfig: { enableHangoutWindow: false }, commonTriggerPoint: ExperimentConstants.CommonTriggerPoints.VOICE_CALL, treatments: null };

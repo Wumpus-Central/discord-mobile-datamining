@@ -1,7 +1,7 @@
-// === Module 17391: MountMeasure ===
+// === Module 17559: MountMeasure ===
 
-// Module 17391 (MountMeasure)
-import useMountEffect from "useMountEffect" /* 5605 */;
+// Module 17559 (MountMeasure)
+import useMountEffect from "useMountEffect" /* 5679 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;

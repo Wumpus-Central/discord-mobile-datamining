@@ -1,9 +1,9 @@
-// === Module 6938: FramesConstants ===
+// === Module 5347: FramesConstants ===
 
-// Module 6938 (FramesConstants)
+// Module 5347 (FramesConstants)
 import _modDef38 from "module_38" /* 38 */;
 import Constants from "Constants" /* 1071 */;
-import EmbeddedSurfaceType from "EmbeddedSurfaceType" /* 5688 */;
+import EmbeddedSurfaceType from "EmbeddedSurfaceType" /* 5348 */;
 import size from "module_2" /* 2 */;
 
 const ChannelTypes = Constants.ChannelTypes;
@@ -35,14 +35,28 @@ export function getFrameIntentForSurface(type) {
 export function makeFrameId(applicationId, type) {
   type = type.type;
   if (EmbeddedSurfaceType.EmbeddedSurfaceType.MAIN === type) {
-    const _HermesInternal4 = HermesInternal;
+    const _HermesInternal6 = HermesInternal;
     return "main:" + applicationId;
   } else if (EmbeddedSurfaceType.EmbeddedSurfaceType.APP_CHANNEL === type) {
-    const _HermesInternal3 = HermesInternal;
-    return "app-channel:" + applicationId + ":" + type.channelId;
+    const _HermesInternal4 = HermesInternal;
+    const combined = "app-channel:" + applicationId + ":" + type.channelId;
+    const instanceKey2 = type.instanceKey;
+    let combined1 = combined;
+    if (null != instanceKey2) {
+      const _HermesInternal5 = HermesInternal;
+      combined1 = "" + combined + ":" + instanceKey2;
+    }
+    return combined1;
   } else if (EmbeddedSurfaceType.EmbeddedSurfaceType.VOICE_CHANNEL === type) {
     const _HermesInternal2 = HermesInternal;
-    return "voice-channel:" + applicationId + ":" + type.channelId;
+    const combined2 = "voice-channel:" + applicationId + ":" + type.channelId;
+    const instanceKey = type.instanceKey;
+    let combined3 = combined2;
+    if (null != instanceKey) {
+      const _HermesInternal3 = HermesInternal;
+      combined3 = "" + combined2 + ":" + instanceKey;
+    }
+    return combined3;
   } else if (EmbeddedSurfaceType.EmbeddedSurfaceType.OVERLAY === type) {
     const _HermesInternal = HermesInternal;
     return "overlay:" + applicationId;

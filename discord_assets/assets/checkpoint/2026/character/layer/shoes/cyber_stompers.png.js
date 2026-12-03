@@ -1,6 +1,6 @@
-// === Module 6504: ? ===
+// === Module 6184: ? ===
 
-// Module 6504
+// Module 6184
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("../discord_assets/assets/checkpoint/2026/character/layer/shoes/cyber_stompers.png.js");

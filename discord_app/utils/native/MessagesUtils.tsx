@@ -1,11 +1,11 @@
-// === Module 12963: MessagesUtils ===
+// === Module 12710: MessagesUtils ===
 
-// Module 12963 (MessagesUtils)
-import CodedLink from "CodedLink" /* 5766 */;
-import ExperimentEmbedUtils from "ExperimentEmbedUtils" /* 5768 */;
-import MediaPostEmbedUtils from "MediaPostEmbedUtils" /* 6805 */;
-import GuildTemplatesConstants from "GuildTemplatesConstants" /* 7868 */;
-import GameOrganizationInviteConstants from "GameOrganizationInviteConstants" /* 11927 */;
+// Module 12710 (MessagesUtils)
+import MediaPostEmbedUtils from "MediaPostEmbedUtils" /* 5760 */;
+import CodedLink from "CodedLink" /* 5771 */;
+import ExperimentEmbedUtils from "ExperimentEmbedUtils" /* 5773 */;
+import GuildTemplatesConstants from "GuildTemplatesConstants" /* 5973 */;
+import GameOrganizationInviteConstants from "GameOrganizationInviteConstants" /* 11329 */;
 import Constants from "Constants" /* 1071 */;
 import size from "module_2" /* 2 */;
 

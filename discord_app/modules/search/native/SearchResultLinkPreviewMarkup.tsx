@@ -1,12 +1,12 @@
-// === Module 19016: SearchResultLinkPreviewMarkup ===
+// === Module 19187: SearchResultLinkPreviewMarkup ===
 
-// Module 19016 (SearchResultLinkPreviewMarkup)
-import MarkupRulesDefault from "MarkupRules" /* 7073 */;
-import combineMarkupRules from "combineMarkupRules" /* 7072 */;
-import MarkupParser from "markup/MarkupParser" /* 7180 */;
+// Module 19187 (SearchResultLinkPreviewMarkup)
+import MarkupRulesDefault from "MarkupRules" /* 6630 */;
+import combineMarkupRules from "combineMarkupRules" /* 6629 */;
+import MarkupParser from "markup/MarkupParser" /* 6751 */;
 
-const items = [MarkupRulesDefault.NATIVE_SEARCH_RESULT_LINK_RULES, fn(19017).createSearchResultLinkPreviewReactRules()];
-const MarkupSearchResultLinkPreviewReactRules = fn(19017);
+const items = [MarkupRulesDefault.NATIVE_SEARCH_RESULT_LINK_RULES, fn(19188).createSearchResultLinkPreviewReactRules()];
+const MarkupSearchResultLinkPreviewReactRules = fn(19188);
 const importDefaultResultResult = combineMarkupRules(items);
 const size = fn(2);
 const result = size.fileFinishedImporting("modules/search/native/SearchResultLinkPreviewMarkup.tsx");

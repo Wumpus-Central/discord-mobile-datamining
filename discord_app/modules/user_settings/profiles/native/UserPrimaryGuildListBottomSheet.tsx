@@ -1,24 +1,24 @@
-// === Module 16135: UserPrimaryGuildListBottomSheet ===
+// === Module 16239: UserPrimaryGuildListBottomSheet ===
 
-// Module 16135 (UserPrimaryGuildListBottomSheet)
+// Module 16239 (UserPrimaryGuildListBottomSheet)
 import applyDefault from "apply" /* 12 */;
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1112 */;
-import AccessibilityAnnouncer2 from "AccessibilityAnnouncer" /* 5053 */;
-import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5258 */;
-import AnalyticsLocationDefault from "AnalyticsLocation" /* 6381 */;
-import GuildIconDefault from "GuildIcon" /* 7053 */;
-import Form from "Form" /* 8089 */;
-import openGuildTagCreateFlowDefault from "openGuildTagCreateFlow" /* 14321 */;
+import AccessibilityAnnouncer2 from "AccessibilityAnnouncer" /* 5160 */;
+import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5579 */;
+import GuildIconDefault from "GuildIcon" /* 6609 */;
+import AnalyticsLocationDefault from "AnalyticsLocation" /* 7593 */;
+import Form from "Form" /* 8143 */;
+import openGuildTagCreateFlowDefault from "openGuildTagCreateFlow" /* 14342 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
 const View = fn(17).View;
-const GuildTagBadgeSize = fn(8581).GuildTagBadgeSize;
+const GuildTagBadgeSize = fn(8333).GuildTagBadgeSize;
 const jsxProd = fn(21);
 ({ jsx: metroImportDefault, jsxs: closure_8, Fragment: closure_9 } = jsxProd);
-const createStyles = fn(5044);
+const createStyles = fn(5151);
 let obj = { titleContainer: { paddingHorizontal: 16, flexDirection: "row", alignItems: "center", justifyContent: "center" }, guildIcon: { marginLeft: 4 }, tag: { padding: 2 }, tagStyles: null, divider: null, itemTrailingStyle: null, searchContainer: null, searchRow: null, searchField: null, emptyState: null, noResults: null };
 const PlatformUtils = fn(1380);
 let num = 18;
@@ -37,7 +37,7 @@ let closure_10 = createStyles.createStyles(obj);
 let closure_11 = noop.memo(function Item(item) {
   item = item.item;
   ({ selected, onSelectGuild: importDefault } = item);
-  ({ start, end } = item);
+  ({ start, end, showNoneIcon } = item);
   const tmp = closure_10();
   if (item != null) {
     const profile = item.profile;
@@ -48,10 +48,10 @@ let closure_11 = noop.memo(function Item(item) {
     if (profile != null) {
       badge = profile.badge;
     }
-    guildTagBadgeUrl = item(8580).getGuildTagBadgeUrl(item.id, badge, GuildTagBadgeSize.SIZE_24);
-    let obj = item(8580);
+    guildTagBadgeUrl = item(8604).getGuildTagBadgeUrl(item.id, badge, GuildTagBadgeSize.SIZE_24);
+    let obj = item(8604);
   }
-  const radioA11yNative = item(5106).useRadioA11yNative({ selected });
+  const radioA11yNative = item(5213).useRadioA11yNative({ selected });
   ({ accessibilityRole, accessibilityState } = radioA11yNative);
   const obj3 = {
     start,
@@ -80,32 +80,37 @@ let closure_11 = noop.memo(function Item(item) {
     name = intl.string(tmp7(1112).t.PoWNfe);
   }
   obj3.label = name;
-  let tmp10Result = null;
   if (null != item) {
-    const obj4 = { style: tmp.guildIcon, guild: item, size: tmp7(7053).GuildIconSizes.SMALL_32 };
-    tmp10Result = closure_7(GuildIconDefault, obj4);
+    const obj4 = { style: tmp.guildIcon, guild: item, size: tmp7(6609).GuildIconSizes.SMALL_32 };
+    let tmp10Result = closure_7(GuildIconDefault, obj4);
+  } else {
+    tmp10Result = null;
+    if (showNoneIcon) {
+      const obj5 = { IconComponent: tmp7(11501).DenyIcon };
+      tmp10Result = closure_7(tmp7(6756).TableRow.Icon, obj5);
+    }
   }
   obj3.icon = tmp10Result;
   obj3.accessibilityRole = accessibilityRole;
   obj3.accessibilityState = accessibilityState;
-  const obj5 = { style: tmp.itemTrailingStyle, children: null };
+  const obj6 = { style: tmp.itemTrailingStyle, children: null };
   let tmp10Result2 = null != item;
   if (tmp10Result2) {
     tmp10Result2 = null != profile;
   }
   if (tmp10Result2) {
-    const obj10 = { containerStyles: null, textStyle: null, guildTag: null, guildBadge: null, badgeSize: null, textVariant: "heading-sm/semibold", textColor: "text-strong" };
-    ({ tag: obj6.containerStyles, tagStyles: obj6.textStyle } = tmp);
+    const obj12 = { containerStyles: null, textStyle: null, guildTag: null, guildBadge: null, badgeSize: null, textVariant: "heading-sm/semibold", textColor: "text-strong" };
+    ({ tag: obj7.containerStyles, tagStyles: obj7.textStyle } = tmp);
     const tag = profile.tag;
-    obj10.guildTag = tag;
-    obj10.guildBadge = guildTagBadgeUrl;
-    obj10.badgeSize = GuildTagBadgeSize.SIZE_16;
-    tmp10Result2 = closure_7(tmp7(8723).BaseGuildTagChiplet, obj10);
+    obj12.guildTag = tag;
+    obj12.guildBadge = guildTagBadgeUrl;
+    obj12.badgeSize = GuildTagBadgeSize.SIZE_16;
+    tmp10Result2 = closure_7(tmp7(9266).BaseGuildTagChiplet, obj12);
   }
-  items = [tmp10Result2, closure_7(item(7255).FormRadio, { selected })];
-  obj5.children = items;
-  obj3.trailing = closure_8(View, obj5);
-  return closure_7(item(6145).TableRow, obj3);
+  items = [tmp10Result2, closure_7(item(6849).FormRadio, { selected })];
+  obj6.children = items;
+  obj3.trailing = closure_8(View, obj6);
+  return closure_7(item(6756).TableRow, obj3);
 });
 const size = fn(2);
 const result = size.fileFinishedImporting("modules/user_settings/profiles/native/UserPrimaryGuildListBottomSheet.tsx");
@@ -113,23 +118,40 @@ const result = size.fileFinishedImporting("modules/user_settings/profiles/native
 export default function UserPrimaryGuildListBottomSheet(availableGuilds) {
   availableGuilds = availableGuilds.availableGuilds;
   const selectedGuildId = availableGuilds.selectedGuildId;
-  const onSelectGuild = availableGuilds.onSelectGuild;
-  first = undefined;
-  c6 = undefined;
+  ({ onSelectGuild: dependencyMap, isUserProfileEditingRefresh } = availableGuilds);
+  if (isUserProfileEditingRefresh === undefined) {
+    isUserProfileEditingRefresh = false;
+  }
+  let first;
+  let ref;
+  c7 = undefined;
+  let memo;
+  let memo1;
+  const tmp = closure_10();
+  noop = tmp;
+  let intl = availableGuilds(1112).intl;
+  const string = intl.string;
+  const t = availableGuilds(1112).t;
+  if (isUserProfileEditingRefresh) {
+    let stringResult = string(t["DUD+5n"]);
+    let tmp6 = tmp2;
+  } else {
+    stringResult = string(t.Fo0g9x);
+    tmp6 = tmp2;
+  }
   function handleCreateGuildTag() {
     ActionSheetActionCreatorsDefault.hideActionSheet();
-    openGuildTagCreateFlowDefault(c6, AnalyticsLocationDefault.USER_SETTINGS_USER_PROFILE);
+    openGuildTagCreateFlowDefault(c7, AnalyticsLocationDefault.USER_SETTINGS_USER_PROFILE);
   }
-  const tmp = closure_10();
-  _slicedToArray = tmp;
-  [first, obj6.onChange] = first.useState("");
-  const ref = first.useRef(null);
-  const guildTagCreationUpsell = availableGuilds(onSelectGuild[16]).useGuildTagCreationUpsell("UserPrimaryGuildListBottomSheet");
-  ({ creatableGuilds: c6, isUpsellVisible } = guildTagCreationUpsell);
+  const tmp7 = isUserProfileEditingRefresh(noop.useState(""), 2);
+  first = tmp7[0];
+  ref = noop.useRef(null);
+  const guildTagCreationUpsell = tmp6(14339).useGuildTagCreationUpsell("UserPrimaryGuildListBottomSheet");
+  ({ creatableGuilds: c7, isUpsellVisible } = guildTagCreationUpsell);
   items = [availableGuilds];
-  const memo = first.useMemo(() => applyDefault.sortBy(availableGuilds, (name) => name.name.toLowerCase()), items);
+  memo = noop.useMemo(() => applyDefault.sortBy(availableGuilds, (name) => name.name.toLowerCase()), items);
   const items1 = [memo, first];
-  const memo1 = first.useMemo(() => {
+  memo1 = noop.useMemo(() => {
     let formatted = first.trim().toLowerCase();
     if ("" === formatted) {
       items = [null];
@@ -159,14 +181,14 @@ export default function UserPrimaryGuildListBottomSheet(availableGuilds) {
     return found;
   }, items1);
   const items2 = [first];
-  const effect = first.useEffect(() => {
+  const effect = noop.useEffect(() => {
     const current = ref.current;
     if (current != null) {
       current.scrollToOffset({ offset: 0, animated: false });
     }
   }, items2);
   const items3 = [memo1, first];
-  const effect1 = first.useEffect(() => {
+  const effect1 = noop.useEffect(() => {
     if ("" !== first.trim()) {
       const AccessibilityAnnouncer = AccessibilityAnnouncer2.AccessibilityAnnouncer;
       const intl = util.intl;
@@ -177,81 +199,74 @@ export default function UserPrimaryGuildListBottomSheet(availableGuilds) {
   if (0 === availableGuilds.length) {
     if (null == selectedGuildId) {
       if (isUpsellVisible) {
-        const obj2 = { children: null };
-        const obj3 = { title: null, subtitle: null };
-        const intl8 = tmp5(tmp6[12]).intl;
-        obj3.title = intl8.string(tmp5(tmp6[12]).t.Fo0g9x);
-        const intl9 = tmp5(tmp6[12]).intl;
-        obj3.subtitle = intl9.string(tmp5(tmp6[12]).t["NV+MBV"]);
-        const items4 = [memo(tmp5(tmp6[22]).BottomSheetTitleHeader, obj3), ];
-        const obj4 = { style: tmp.emptyState, children: null };
-        const obj5 = { text: null, onPress: null };
-        const intl10 = tmp5(tmp6[12]).intl;
-        obj5.text = intl10.string(tmp5(tmp6[12]).t["65zBhE"]);
-        obj5.onPress = handleCreateGuildTag;
-        obj4.children = memo(tmp5(tmp6[23]).Button, obj5);
-        items4[1] = memo(ref, obj4);
-        obj2.children = items4;
-        return memo1(tmp5(tmp6[21]).ActionSheet, obj2);
+        let obj = { children: null };
+        const obj2 = { title: stringResult, subtitle: null };
+        const intl7 = tmp6(1112).intl;
+        obj2.subtitle = intl7.string(tmp6(1112).t["NV+MBV"]);
+        const items4 = [c7(tmp6(7551).BottomSheetTitleHeader, obj2), ];
+        const obj3 = { style: tmp.emptyState, children: null };
+        const obj4 = { text: null, onPress: null };
+        const intl8 = tmp6(1112).intl;
+        obj4.text = intl8.string(tmp6(1112).t["65zBhE"]);
+        obj4.onPress = handleCreateGuildTag;
+        obj3.children = c7(tmp6(5684).Button, obj4);
+        items4[1] = c7(first, obj3);
+        obj.children = items4;
+        return memo(tmp6(7607).ActionSheet, obj);
       }
     }
   }
-  const obj6 = { placeholder: null, accessibilityLabel: null, onChange: null };
-  let intl = tmp5(tmp6[12]).intl;
-  obj6.placeholder = intl.string(availableGuilds(onSelectGuild[12]).t.uohsSv);
-  const intl2 = tmp5(tmp6[12]).intl;
-  obj6.accessibilityLabel = intl2.string(availableGuilds(onSelectGuild[12]).t.uohsSv);
-  const tmp13 = memo(availableGuilds(onSelectGuild[24]).SearchBar, obj6);
-  const obj7 = { style: tmp.titleContainer, children: null };
-  const obj8 = { variant: "heading-lg/semibold", color: "mobile-text-heading-primary", accessibilityRole: "header", children: null };
-  const intl3 = tmp5(tmp6[12]).intl;
-  obj8.children = intl3.string(availableGuilds(onSelectGuild[12]).t.Fo0g9x);
-  obj7.children = memo(availableGuilds(onSelectGuild[26]).Text, obj8);
-  const items5 = [memo(ref, obj7), ];
-  const obj9 = { style: tmp.searchContainer, children: null };
-  let tmp14Result = tmp13;
+  const obj5 = { placeholder: null, accessibilityLabel: null, onChange: null };
+  const intl2 = tmp6(1112).intl;
+  obj5.placeholder = intl2.string(tmp6(1112).t.uohsSv);
+  const intl3 = tmp6(1112).intl;
+  obj5.accessibilityLabel = intl3.string(tmp6(1112).t.uohsSv);
+  obj5.onChange = tmp7[1];
+  const tmp16 = c7(tmp6(7320).SearchBar, obj5);
+  const obj6 = { scrollable: true, startExpanded: !isUserProfileEditingRefresh, header: null, children: null };
+  const tmp6Result = tmp6(14339);
+  const items5 = [c7(first, { style: tmp.titleContainer, children: c7(tmp6(5670).Text, { variant: "heading-lg/semibold", color: "mobile-text-heading-primary", accessibilityRole: "header", children: stringResult }) }), ];
+  const obj8 = { style: tmp.searchContainer, children: null };
+  let tmp17Result = tmp16;
   if (isUpsellVisible) {
-    const obj10 = { style: tmp.searchRow, children: null };
-    const obj11 = { style: tmp.searchField, children: tmp13 };
-    const items6 = [tmp12(tmp16, obj11), ];
-    const obj12 = { text: null, accessibilityLabel: null, variant: "secondary", size: "lg", onPress: null };
-    const intl4 = tmp5(tmp6[12]).intl;
-    obj12.text = intl4.string(tmp5(tmp6[12]).t.CumH4u);
-    const intl5 = tmp5(tmp6[12]).intl;
-    obj12.accessibilityLabel = intl5.string(tmp5(tmp6[12]).t.xO5QzM);
-    obj12.onPress = handleCreateGuildTag;
-    items6[1] = tmp12(tmp5(tmp6[23]).Button, obj12);
-    obj10.children = items6;
-    tmp14Result = tmp14(tmp16, obj10);
+    const obj9 = { style: tmp.searchRow, children: null };
+    const obj10 = { style: tmp.searchField, children: tmp16 };
+    const items6 = [tmp15(tmp19, obj10), ];
+    const obj11 = { text: null, accessibilityLabel: null, variant: "secondary", size: "lg", onPress: null };
+    const intl4 = tmp6(1112).intl;
+    obj11.text = intl4.string(tmp6(1112).t.CumH4u);
+    const intl5 = tmp6(1112).intl;
+    obj11.accessibilityLabel = intl5.string(tmp6(1112).t.xO5QzM);
+    obj11.onPress = handleCreateGuildTag;
+    items6[1] = tmp15(tmp6(5684).Button, obj11);
+    obj9.children = items6;
+    tmp17Result = tmp17(tmp19, obj9);
   }
-  const obj13 = { scrollable: true, startExpanded: true, header: null, children: null };
-  const obj14 = { children: null };
-  obj9.children = tmp14Result;
-  items5[1] = memo(ref, obj9);
-  obj14.children = items5;
-  obj13.header = memo1(closure_9, obj14);
-  const obj15 = { ref, maintainVisibleContentPosition: { disabled: true }, accessibilityRole: "radiogroup", accessibilityLabel: null, keyboardShouldPersistTaps: "handled", ListEmptyComponent: null, ItemSeparatorComponent: null, data: null, contentContainerStyle: null, keyExtractor: null, renderItem: null };
-  const intl6 = tmp5(tmp6[12]).intl;
-  obj15.accessibilityLabel = intl6.string(availableGuilds(onSelectGuild[12]).t.Fo0g9x);
-  const obj16 = { variant: "body-md/normal", color: "text-muted", style: tmp.noResults, children: null };
-  const intl7 = tmp5(tmp6[12]).intl;
-  obj16.children = intl7.formatToPlainString(availableGuilds(onSelectGuild[12]).t.ZGVL3g, { count: 0 });
-  obj15.ListEmptyComponent = memo(availableGuilds(onSelectGuild[26]).Text, obj16);
-  obj15.ItemSeparatorComponent = function ItemSeparatorComponent() {
+  const obj12 = { children: null };
+  obj8.children = tmp17Result;
+  items5[1] = c7(first, obj8);
+  obj12.children = items5;
+  obj6.header = memo(memo1, obj12);
+  const obj13 = { ref, maintainVisibleContentPosition: { disabled: true }, accessibilityRole: "radiogroup", accessibilityLabel: stringResult, keyboardShouldPersistTaps: "handled", ListEmptyComponent: null, ItemSeparatorComponent: null, data: null, contentContainerStyle: null, keyExtractor: null, renderItem: null };
+  const obj14 = { variant: "body-md/normal", color: "text-muted", style: tmp.noResults, children: null };
+  const intl6 = tmp6(1112).intl;
+  obj14.children = intl6.formatToPlainString(tmp6(1112).t.ZGVL3g, { count: 0 });
+  obj13.ListEmptyComponent = c7(tmp6(5670).Text, obj14);
+  obj13.ItemSeparatorComponent = function ItemSeparatorComponent() {
     return metroImportDefault(Form.FormDivider, { iconPush: true, style: divider.divider });
   };
-  obj15.data = memo1;
-  obj15.contentContainerStyle = { padding: 16 };
-  obj15.keyExtractor = function keyExtractor(id) {
+  obj13.data = memo1;
+  obj13.contentContainerStyle = { padding: 16 };
+  obj13.keyExtractor = function keyExtractor(id) {
     let str = "none-guild-type";
     if (null != id) {
       str = id.id;
     }
     return str;
   };
-  obj15.renderItem = function renderItem(arg0) {
+  obj13.renderItem = function renderItem(arg0) {
     ({ item, index } = arg0);
-    const obj = { start: 0 === index, end: index === memo1.length - 1, item, selected: null, onSelectGuild: null };
+    const obj = { start: 0 === index, end: index === memo1.length - 1, item, selected: null, onSelectGuild: null, showNoneIcon: null };
     let tmp3 = selectedGuildId;
     if (selectedGuildId == null) {
       tmp3 = null;
@@ -265,8 +280,9 @@ export default function UserPrimaryGuildListBottomSheet(availableGuilds) {
     }
     obj.selected = tmp3 === id;
     obj.onSelectGuild = onSelectGuild;
+    obj.showNoneIcon = isUserProfileEditingRefresh;
     return metroImportDefault(closure_11, obj);
   };
-  obj13.children = memo(availableGuilds(onSelectGuild[27]).BottomSheetFlashList, obj15);
-  return memo(availableGuilds(onSelectGuild[25]).BottomSheet, obj13);
+  obj6.children = c7(tmp6(7526).BottomSheetFlashList, obj13);
+  return c7(tmp6(7552).BottomSheet, obj6);
 };

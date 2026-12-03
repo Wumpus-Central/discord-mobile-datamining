@@ -1,16 +1,16 @@
-// === Module 8633: DiscordTag ===
+// === Module 9184: DiscordTag ===
 
-// Module 8633 (DiscordTag)
+// Module 9184 (DiscordTag)
 import nativeDefault from "native" /* 575 */;
-import Text_Text from "Text/Text" /* 5635 */;
-import BotTagDefault from "BotTag" /* 8634 */;
+import Text_Text from "Text/Text" /* 5670 */;
+import BotTagDefault from "BotTag" /* 9185 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
 const View = fn(17).View;
 const jsxProd = fn(21);
 ({ jsx: closure_4, jsxs: hasOwnProperty } = jsxProd);
-const createStyles = fn(5044);
+const createStyles = fn(5151);
 let obj2 = { container: { flexGrow: 1, alignItems: "center", flexDirection: "row" }, botTag: { marginLeft: nativeDefault.space.PX_4 } };
 let closure_6 = createStyles.createStyles(obj2);
 const size = fn(2);

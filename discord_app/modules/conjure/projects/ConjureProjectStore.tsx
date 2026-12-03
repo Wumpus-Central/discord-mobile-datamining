@@ -1,9 +1,9 @@
-// === Module 6935: ConjureProjectStore ===
+// === Module 5335: ConjureProjectStore ===
 
-// Module 6935 (ConjureProjectStore)
+// Module 5335 (ConjureProjectStore)
 import initializeDefault from "initialize" /* 504 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
-import ConjureProjectTypes from "ConjureProjectTypes" /* 6936 */;
+import ConjureProjectTypes from "ConjureProjectTypes" /* 5336 */;
 import _slicedToArray from "module_32" /* 32 */;
 import UserStore from "UserStore" /* 1388 */;
 
@@ -15,6 +15,16 @@ function isProjectOwner(project) {
     id = currentUser.id;
   }
   return project.owner_user_id === id;
+}
+function hasCollaboratorProjectAccess(guild_id) {
+  let result = ConjureProjectTypes.isProjectGuildCollaborationEnabled(guild_id);
+  if (result) {
+    result = null != guild_id.guild_id;
+  }
+  if (result) {
+    result = null != guild_id.guild_ids;
+  }
+  return result;
 }
 function isRailProject(owner_user_id) {
   const currentUser = UserStore.getCurrentUser();
@@ -31,18 +41,18 @@ function isRailProject(owner_user_id) {
 const map = new Map();
 const map1 = new Map();
 const map2 = new Map();
-let c8 = null;
+let c9 = null;
 const map3 = new Map();
 let set = new Set();
 const set1 = new Set();
 const set2 = new Set();
 const set3 = new Set();
-let c14 = false;
+let c15 = false;
 let userId = null;
-let closure_16 = 0;
-let c17 = false;
+let closure_17 = 0;
+let c18 = false;
 let maxProjects = null;
-let c19 = false;
+let c20 = false;
 let failureCode = null;
 let obj = null;
 const set4 = new Set();
@@ -81,13 +91,13 @@ prototype["isProjectRunning"] = function isProjectRunning(id) {
   return set3.has(id);
 };
 prototype["hasFetchedOwnedProjects"] = function hasFetchedOwnedProjects() {
-  return c17;
+  return c18;
 };
 prototype["isReconnectListPending"] = function isReconnectListPending() {
-  return c14;
+  return c15;
 };
 prototype["getSessionGeneration"] = function getSessionGeneration() {
-  return closure_16;
+  return closure_17;
 };
 prototype["getMissingProjectsCheckedUserId"] = function getMissingProjectsCheckedUserId() {
   return userId;
@@ -96,7 +106,7 @@ prototype["getMaxProjects"] = function getMaxProjects() {
   return maxProjects;
 };
 prototype["hasFetchedProjectLimit"] = function hasFetchedProjectLimit() {
-  return c19;
+  return c20;
 };
 prototype["getProjectLimitFailureCode"] = function getProjectLimitFailureCode() {
   return failureCode;
@@ -119,13 +129,20 @@ prototype["findProjectByApplicationId"] = function findProjectByApplicationId(ap
 prototype["getSharedProjects"] = function getSharedProjects(id) {
   items = [];
   const values = map.values();
-  for (const item10010 of values) {
-    let tmp4 = isProjectOwner(item10010);
-    if (!tmp4) {
-      tmp4 = item10010.guild_id !== arg0;
+  const iter = values[Symbol.iterator]();
+  const nextResult = iter.next();
+  while (iter !== undefined) {
+    let tmp3 = nextResult;
+    let tmp5 = isProjectOwner(nextResult);
+    let tmp6 = !tmp5;
+    if (!tmp5) {
+      tmp6 = tmp3.guild_id === id;
     }
-    if (!tmp4) {
-      let arr = items.push(item10010);
+    if (tmp6) {
+      tmp6 = hasCollaboratorProjectAccess(tmp3);
+    }
+    if (tmp6) {
+      let arr = items.push(tmp3);
     }
     continue;
   }
@@ -140,8 +157,8 @@ prototype["getSharedWithMeProjects"] = function getSharedWithMeProjects() {
     }
     let tmp4 = !tmp3;
     if (owner_user_id.owner_user_id !== id) {
-      tmp4 = ConjureProjectTypes.isProjectGuildCollaborationEnabled(owner_user_id) && null != owner_user_id.guild_id;
-      const tmp7 = ConjureProjectTypes.isProjectGuildCollaborationEnabled(owner_user_id) && null != owner_user_id.guild_id;
+      tmp4 = ConjureProjectTypes.isProjectGuildCollaborationEnabled(owner_user_id) && null != owner_user_id.guild_id && null != owner_user_id.guild_ids;
+      const tmp7 = ConjureProjectTypes.isProjectGuildCollaborationEnabled(owner_user_id) && null != owner_user_id.guild_id && null != owner_user_id.guild_ids;
     }
     return tmp4;
   });
@@ -164,7 +181,7 @@ prototype["getSelectedProjectId"] = function getSelectedProjectId(guildId) {
   return value;
 };
 prototype["getGlobalSelectedProjectId"] = function getGlobalSelectedProjectId() {
-  return c8;
+  return c9;
 };
 prototype["getProjectLoadStatus"] = function getProjectLoadStatus(c1) {
   value = map3.get(c1);
@@ -179,8 +196,8 @@ prototype["getProjectsFetchState"] = function getProjectsFetchState() {
 prototype["hasFetchedGuildProjects"] = function hasFetchedGuildProjects(id) {
   return set4.has(id);
 };
-prototype["getGuildProjectsFetchState"] = function getGuildProjectsFetchState(arg0) {
-  let str = map4.get(arg0);
+prototype["getGuildProjectsFetchState"] = function getGuildProjectsFetchState(stateFromStores) {
+  let str = map4.get(stateFromStores);
   if (str == null) {
     str = "unattempted";
   }
@@ -202,22 +219,22 @@ prototype["isConjureProjectApplication"] = function isConjureProjectApplication(
 };
 obj = {
   LOGOUT: function handleLogout() {
-    closure_16 = closure_16 + 1;
+    closure_17 = closure_17 + 1;
     obj = map;
     if (0 === map.size) {
       if (0 === map1.size) {
         if (0 === map2.size) {
-          if (null == c8) {
+          if (null == c9) {
             if (0 === map3.size) {
               if (0 === set.size) {
                 if (0 === set2.size) {
                   if (0 === set3.size) {
-                    if (!c14) {
+                    if (!c15) {
                       if (null == userId) {
                         if (0 === set4.size) {
                           if (null == obj) {
                             if (null == maxProjects) {
-                              if (!c19) {
+                              if (!c20) {
                                 return false;
                               }
                             }
@@ -236,32 +253,32 @@ obj = {
     obj.clear();
     map1.clear();
     map2.clear();
-    c8 = null;
+    c9 = null;
     map3.clear();
     set.clear();
     set1.clear();
     set2.clear();
     set3.clear();
-    c14 = false;
+    c15 = false;
     userId = null;
     set4.clear();
     map4.clear();
     obj = null;
-    c17 = false;
+    c18 = false;
     error = "unattempted";
     error = "unattempted";
     maxProjects = null;
-    c19 = false;
+    c20 = false;
     failureCode = null;
   },
   CONJURE_PROJECTS_FETCH_START: function handleProjectsFetchStart(guildId) {
     guildId = guildId.guildId;
-    if (null != guildId) {
-      const result = map4.set(guildId, "loading");
+    if (null == guildId) {
+      error = "loading";
+      error = "loading";
+      c15 = false;
     } else {
-      error = "loading";
-      error = "loading";
-      c14 = false;
+      const result = map4.set(guildId, "loading");
     }
   },
   CONJURE_PROJECTS_FETCH_SUCCESS: function handleProjectsFetchSuccess(arg0) {
@@ -309,12 +326,6 @@ obj = {
         continue;
       }
     })(found);
-    if (null != guildId) {
-      set4.add(guildId);
-      const result1 = map4.set(guildId, "success");
-    } else {
-      error = "success";
-    }
     (function pruneProjectScopedState() {
       const keys = set2.keys();
       for (const item10009 of keys) {
@@ -333,20 +344,30 @@ obj = {
       }
       tmp8 = set3[Symbol.iterator]();
     })();
-    c17 = true;
-    error = "success";
-    { type: "success", fetchedAt: Date.now() };
+    if (null != guildId) {
+      set4.add(guildId);
+      const result1 = map4.set(guildId, "success");
+    } else {
+      error = "success";
+      c18 = true;
+      error = "success";
+      const _Date = Date;
+      { type: "success", fetchedAt: null }.fetchedAt = Date.now();
+      obj = { type: "success", fetchedAt: null };
+    }
     tmp2 = map[Symbol.iterator]();
   },
   CONJURE_PROJECTS_FETCH_FAIL: function handleProjectsFetchFail(guildId) {
     guildId = guildId.guildId;
-    if (null != guildId) {
-      const result = map4.set(guildId, "error");
+    if (null == guildId) {
+      error = "error";
+      error = "error";
+      const _Date = Date;
+      { type: "error", fetchedAt: null }.fetchedAt = Date.now();
+      obj = { type: "error", fetchedAt: null };
     } else {
-      error = "error";
-      error = "error";
+      const result = map4.set(guildId, "error");
     }
-    { type: "error", fetchedAt: Date.now() };
   },
   CONJURE_PARTICIPATING_PROJECTS_MARK: function handleParticipatingProjectsMark(arg0) {
     let flag = false;
@@ -376,18 +397,24 @@ obj = {
       return false;
     }
   },
-  CONJURE_PROJECT_RUNNING_UPDATE: function handleProjectRunningUpdate(arg0) {
-    ({ projectId, running } = arg0);
-    if (set2.has(projectId)) {
-      if (set3.has(projectId) === running) {
-        return false;
-      }
-    }
-    set2.add(projectId);
-    if (running) {
-      set3.add(projectId);
+  CONJURE_PROJECT_UPDATE: function handleProjectUpdate(removed) {
+    ({ projectId, running, project } = removed);
+    if (removed.removed) {
+      return false;
     } else {
-      set3.delete(projectId);
+      if (null != project) {
+        const result = map.set(project.id, project);
+      } else if (set2.has(projectId)) {
+        if (set3.has(projectId) === running) {
+          return false;
+        }
+      }
+      set2.add(projectId);
+      if (running) {
+        set3.add(projectId);
+      } else {
+        set3.delete(projectId);
+      }
     }
   },
   CONJURE_TURN_SETTLED: function handleTurnSettled(projectId) {
@@ -403,14 +430,14 @@ obj = {
       return false;
     } else {
       set3.clear();
-      if (c17) {
-        c14 = true;
+      if (c18) {
+        c15 = true;
       }
     }
   },
   CONJURE_PROJECT_LIMIT_FETCH_SETTLE: function handleProjectLimitFetchSettle(maxProjects) {
     maxProjects = maxProjects.maxProjects;
-    c19 = true;
+    c20 = true;
     failureCode = maxProjects.failureCode;
   },
   CONJURE_PROJECT_CREATE_SUCCESS: function handleProjectCreateSuccess(project) {
@@ -442,8 +469,8 @@ obj = {
       }
       continue;
     }
-    if (c8 === projectId) {
-      c8 = null;
+    if (c9 === projectId) {
+      c9 = null;
     }
     map3.delete(projectId);
     set2.delete(projectId);
@@ -452,6 +479,23 @@ obj = {
   },
   CONJURE_PROJECT_DELETE_FAIL: function handleProjectDeleteFail(projectId) {
     return set.delete(projectId.projectId);
+  },
+  CONJURE_PROJECT_ACCESS_REFUSED: function handleProjectAccessRefused(projectId) {
+    projectId = projectId.projectId;
+    value = map.get(projectId);
+    if (null != value) {
+      const currentUser = UserStore.getCurrentUser();
+      let id;
+      if (currentUser != null) {
+        id = currentUser.id;
+      }
+      if (value.owner_user_id !== id) {
+        map.delete(projectId);
+        set3.delete(projectId);
+        map1.delete(projectId);
+      }
+    }
+    return false;
   },
   CONJURE_PROJECT_SELECT: function handleProjectSelect(arg0) {
     ({ guildId, projectId } = arg0);
@@ -469,17 +513,17 @@ obj = {
   },
   CONJURE_PROJECT_GLOBAL_SELECT: function handleProjectGlobalSelect(projectId) {
     projectId = projectId.projectId;
-    if (c8 === projectId) {
+    if (c9 === projectId) {
       return false;
     } else {
-      c8 = projectId;
+      c9 = projectId;
     }
   },
   CONJURE_PROJECT_GLOBAL_CLEAR: function handleProjectGlobalClear(projectId) {
-    if (c8 !== projectId.projectId) {
+    if (c9 !== projectId.projectId) {
       return false;
     } else {
-      c8 = null;
+      c9 = null;
     }
   },
   CONJURE_PROJECT_LOAD_STATUS: function handleProjectLoadStatus(arg0) {
@@ -511,8 +555,8 @@ export function canPublishProject(project) {
   }
   let tmp3 = project.owner_user_id === id;
   if (!tmp3) {
-    tmp3 = ConjureProjectTypes.isProjectGuildCollaborationEnabled(project) && null != project.guild_id;
-    const tmp6 = ConjureProjectTypes.isProjectGuildCollaborationEnabled(project) && null != project.guild_id;
+    tmp3 = ConjureProjectTypes.isProjectGuildCollaborationEnabled(project) && null != project.guild_id && null != project.guild_ids;
+    const tmp6 = ConjureProjectTypes.isProjectGuildCollaborationEnabled(project) && null != project.guild_id && null != project.guild_ids;
   }
   return tmp3;
 }
@@ -524,8 +568,8 @@ export function canRemixProject(project) {
   }
   let isProjectPublicResult = project.owner_user_id === id;
   if (!isProjectPublicResult) {
-    isProjectPublicResult = ConjureProjectTypes.isProjectGuildCollaborationEnabled(project) && null != project.guild_id;
-    const tmp6 = ConjureProjectTypes.isProjectGuildCollaborationEnabled(project) && null != project.guild_id;
+    isProjectPublicResult = ConjureProjectTypes.isProjectGuildCollaborationEnabled(project) && null != project.guild_id && null != project.guild_ids;
+    const tmp6 = ConjureProjectTypes.isProjectGuildCollaborationEnabled(project) && null != project.guild_id && null != project.guild_ids;
   }
   if (!isProjectPublicResult) {
     isProjectPublicResult = ConjureProjectTypes.isProjectPublic(project);

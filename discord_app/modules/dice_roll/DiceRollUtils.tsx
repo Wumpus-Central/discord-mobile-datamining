@@ -1,6 +1,6 @@
-// === Module 13358: DiceRollUtils ===
+// === Module 13108: DiceRollUtils ===
 
-// Module 13358 (DiceRollUtils)
+// Module 13108 (DiceRollUtils)
 import util from "util" /* 1112 */;
 import size from "module_2" /* 2 */;
 

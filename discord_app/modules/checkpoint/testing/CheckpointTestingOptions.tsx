@@ -1,30 +1,28 @@
-// === Module 15057: CheckpointTestingOptions ===
+// === Module 15576: CheckpointTestingOptions ===
 
-// Module 15057 (CheckpointTestingOptions)
-import _modDef3498 from "module_3498" /* 3498 */;
+// Module 15576 (CheckpointTestingOptions)
+import _modDef3575 from "module_3575" /* 3575 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 
-let closure_2 = fn(15055).getCheckpointMitigationMock;
+let closure_2 = fn(15574).getCheckpointMitigationMock;
 const items = [
   {
     id: "open",
-    label: _modDef3498.yLZjcu,
+    label: _modDef3575.yLZjcu,
     action() {
       const tmp = c2();
       const merged = Object.assign(tmp);
       const merged1 = Object.assign(UNAVAILABLE);
-      return UNAVAILABLE(12634).openCheckpoint("qa_menu", {});
+      return UNAVAILABLE(12374).openCheckpoint("qa_menu", {});
     }
   },
 ,
 ,
 ,
-,
-,
 
 ];
-const obj2 = { id: "reset-all", label: _modDef3498.WM19oT, action: null };
-let closure_4 = asyncGeneratorStep(async () => {
+const obj2 = { id: "reset", label: _modDef3575["2DL3aX"], description: _modDef3575.X1JWCe, action: null };
+let closure_3 = asyncGeneratorStep(async () => {
   if (c2 === 2) {
     c2 = 3;
     throw new TypeError("Generator functions may not be called on executing generators");
@@ -52,7 +50,7 @@ let closure_4 = asyncGeneratorStep(async () => {
           closure_0 = tmp4;
           c1 = 1;
           c2 = 1;
-          const obj5 = { value: UNAVAILABLE(12637).resetCheckpoint(), done: false };
+          const obj5 = { value: UNAVAILABLE(12377).resetCheckpoint(), done: false };
           return obj5;
         }
       } else if (arg0 === 1) {
@@ -84,96 +82,6 @@ let closure_4 = asyncGeneratorStep(async () => {
 });
 obj2.action = function action() {
   const self = this;
-  const apply = closure_4.apply;
-  if (typeof apply === "unknown") {
-    let applyArgumentsResult = HermesBuiltin.applyArguments(self);
-  } else {
-    applyArgumentsResult = apply(self, arguments);
-  }
-  return applyArgumentsResult;
-};
-items[1] = obj2;
-let obj = {
-  id: "open",
-  label: _modDef3498.yLZjcu,
-  action() {
-    const tmp = c2();
-    const merged = Object.assign(tmp);
-    const merged1 = Object.assign(UNAVAILABLE);
-    return UNAVAILABLE(12634).openCheckpoint("qa_menu", {});
-  }
-};
-items[2] = {
-  id: "reset-progress",
-  label: _modDef3498.HYMZmZ,
-  action() {
-    const result = UNAVAILABLE(12637).resetCheckpointProgress();
-    const obj = UNAVAILABLE(12637);
-    const intl = UNAVAILABLE(1112).intl;
-    const result1 = UNAVAILABLE(15058).showCheckpointTestingToast(intl.string(UNAVAILABLE(1112).t.i4jeWR), "success");
-  }
-};
-let obj4 = { id: "reset-character", label: _modDef3498.Q9JHSs, action: null };
-let closure_3 = asyncGeneratorStep(async () => {
-  if (c2 === 2) {
-    c2 = 3;
-    throw new TypeError("Generator functions may not be called on executing generators");
-  } else if (tmp3 === 3) {
-    if (arg0 === 1) {
-      throw value;
-    } else if (arg0 === 2) {
-      const obj3 = { value, done: true };
-      return obj3;
-    } else {
-      return { value: "JSON", done: "JSON" };
-    }
-  } else {
-    try {
-      c2 = 2;
-      if (0 === c1) {
-        if (arg0 === 1) {
-          c2 = 3;
-          throw value;
-        } else if (arg0 === 2) {
-          c2 = 3;
-          const obj4 = { value, done: true };
-          return obj4;
-        } else {
-          closure_0 = tmp4;
-          c1 = 1;
-          c2 = 1;
-          const obj5 = { value: UNAVAILABLE(12637).resetCheckpointCharacter(), done: false };
-          return obj5;
-        }
-      } else if (arg0 === 1) {
-        c2 = 3;
-        throw value;
-      } else if (arg0 === 2) {
-        c2 = 3;
-        const obj = { value, done: true };
-        return obj;
-      } else {
-        const showCheckpointTestingToast = closure_128_0(closure_128_1[5]).showCheckpointTestingToast;
-        const intl = closure_128_0(closure_128_1[6]).intl;
-        let string = intl.string;
-        let t = closure_128_0(closure_128_1[6]).t;
-        if (value) {
-          string = string(t.i4jeWR);
-          t = showCheckpointTestingToast(string, "success");
-        } else {
-          const result = showCheckpointTestingToast(string(t.fEptJP), "failure");
-        }
-        c2 = 3;
-        const tmp16 = closure_128_0(closure_128_1[5]);
-      }
-    } catch (tmp8) {
-      c2 = tmp;
-      throw tmp8;
-    }
-  }
-});
-obj4.action = function action() {
-  const self = this;
   const apply = closure_3.apply;
   if (typeof apply === "unknown") {
     let applyArgumentsResult = HermesBuiltin.applyArguments(self);
@@ -182,66 +90,66 @@ obj4.action = function action() {
   }
   return applyArgumentsResult;
 };
-items[3] = obj4;
-fn(15056).CheckpointMocks.FAKE_DATA;
-items[4] = {
+items[1] = obj2;
+fn(15575).CheckpointMocks.FAKE_DATA;
+items[2] = {
   id: "open-fake-data",
-  label: _modDef3498.kPBZ5M,
+  label: _modDef3575.kPBZ5M,
   action() {
     const tmp = c2();
     const merged = Object.assign(tmp);
     const merged1 = Object.assign(UNAVAILABLE);
-    return UNAVAILABLE(12634).openCheckpoint("qa_menu", {});
+    return UNAVAILABLE(12374).openCheckpoint("qa_menu", {});
   }
 };
-fn(15056).CheckpointMocks.GLOBAL_STATS;
-items[5] = {
+fn(15575).CheckpointMocks.GLOBAL_STATS;
+items[3] = {
   id: "open-global-stats",
-  label: _modDef3498.UwiUbM,
+  label: _modDef3575.UwiUbM,
   action() {
     const tmp = c2();
     const merged = Object.assign(tmp);
     const merged1 = Object.assign(UNAVAILABLE);
-    return UNAVAILABLE(12634).openCheckpoint("qa_menu", {});
+    return UNAVAILABLE(12374).openCheckpoint("qa_menu", {});
   }
 };
-fn(15056).CheckpointMocks.ZERO_STATS;
-items[6] = {
+fn(15575).CheckpointMocks.ZERO_STATS;
+items[4] = {
   id: "open-zero-stats",
-  label: _modDef3498.BYW9oX,
+  label: _modDef3575.BYW9oX,
   action() {
     const tmp = c2();
     const merged = Object.assign(tmp);
     const merged1 = Object.assign(UNAVAILABLE);
-    return UNAVAILABLE(12634).openCheckpoint("qa_menu", {});
+    return UNAVAILABLE(12374).openCheckpoint("qa_menu", {});
   }
 };
 const items1 = [...items];
-const UNAVAILABLE = fn(15056).CheckpointMocks.UNAVAILABLE;
-let obj3 = {
-  id: "reset-progress",
-  label: _modDef3498.HYMZmZ,
+const UNAVAILABLE = fn(15575).CheckpointMocks.UNAVAILABLE;
+let obj = {
+  id: "open",
+  label: _modDef3575.yLZjcu,
   action() {
-    const result = UNAVAILABLE(12637).resetCheckpointProgress();
-    const obj = UNAVAILABLE(12637);
-    const intl = UNAVAILABLE(1112).intl;
-    const result1 = UNAVAILABLE(15058).showCheckpointTestingToast(intl.string(UNAVAILABLE(1112).t.i4jeWR), "success");
+    const tmp = c2();
+    const merged = Object.assign(tmp);
+    const merged1 = Object.assign(UNAVAILABLE);
+    return UNAVAILABLE(12374).openCheckpoint("qa_menu", {});
   }
 };
 const items2 = [
   {
     id: "open-unavailable",
-    label: _modDef3498["58TARv"],
+    label: _modDef3575["58TARv"],
     action() {
       const tmp = c2();
       const merged = Object.assign(tmp);
       const merged1 = Object.assign(UNAVAILABLE);
-      return UNAVAILABLE(12634).openCheckpoint("qa_menu", {});
+      return UNAVAILABLE(12374).openCheckpoint("qa_menu", {});
     }
   }
 ];
 HermesBuiltin.arraySpread(items2, tmp3);
-let closure_6 = ["reset-all", "reset-progress", "reset-character"];
+let closure_5 = ["reset"];
 const size = fn(2);
 let result = size.fileFinishedImporting("modules/checkpoint/testing/CheckpointTestingOptions.tsx");
 
@@ -250,7 +158,7 @@ export function getCheckpointTestingOptions(mode) {
   if ("off" === mode) {
     return [];
   } else if ("reset_only" === mode) {
-    return items1.filter((id) => closure_1_6.includes(id.id));
+    return items1.filter((id) => closure_1_5.includes(id.id));
   } else if ("all" === mode) {
     return items1;
   }

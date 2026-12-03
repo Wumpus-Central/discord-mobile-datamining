@@ -1,16 +1,16 @@
-// === Module 20406: ApplicationStreamingManager ===
+// === Module 20587: ApplicationStreamingManager ===
 
-// Module 20406 (ApplicationStreamingManager)
+// Module 20587 (ApplicationStreamingManager)
 import LoggerDefault from "Logger" /* 3 */;
-import actions_AlertActionCreatorsDefault from "actions/AlertActionCreators" /* 6048 */;
-import MobileGoLiveUpsellExperimentDefault from "MobileGoLiveUpsellExperiment" /* 10376 */;
+import actions_AlertActionCreatorsDefault from "actions/AlertActionCreators" /* 5578 */;
+import MobileGoLiveUpsellExperimentDefault from "MobileGoLiveUpsellExperiment" /* 12040 */;
 import noop from "module_19" /* 19 */;
-import ApplicationStreamingSettingsStore from "ApplicationStreamingSettingsStore" /* 6030 */;
-import ApplicationStreamingManager from "go_live/ApplicationStreamingManager" /* 20407 */;
+import ApplicationStreamingSettingsStore from "ApplicationStreamingSettingsStore" /* 5550 */;
+import ApplicationStreamingManager from "go_live/ApplicationStreamingManager" /* 20588 */;
 
 const require = fn;
-const ApplicationStreamPresets = fn(5944).ApplicationStreamPresets;
-const MediaEngineContextTypes = fn(5856).MediaEngineContextTypes;
+const ApplicationStreamPresets = fn(5459).ApplicationStreamPresets;
+const MediaEngineContextTypes = fn(5363).MediaEngineContextTypes;
 const jsx = fn(21).jsx;
 let obj = new LoggerDefault("ApplicationStreamingManager");
 obj.enableNativeLogger(true);
@@ -42,7 +42,7 @@ prototype["platformHandleStreamStart"] = function platformHandleStreamStart(sour
       state = { preset: ApplicationStreamPresets.PRESET_CUSTOM, resolution: 720, fps: 30, soundshareEnabled: true };
     }
     ({ preset, resolution, fps, soundshareEnabled } = state);
-    setGoLiveSource = setGoLiveSource(5997).setGoLiveSource;
+    setGoLiveSource = setGoLiveSource(5514).setGoLiveSource;
     const obj2 = { desktopSettings: null, qualityOptions: null, context: null };
     const obj3 = { sourceId, sound: soundshareEnabled };
     obj2.desktopSettings = obj3;
@@ -50,7 +50,7 @@ prototype["platformHandleStreamStart"] = function platformHandleStreamStart(sour
     obj2.qualityOptions = obj4;
     obj2.context = MediaEngineContextTypes.STREAM;
     setGoLiveSource(obj2);
-    const setGoLiveSourceResult = setGoLiveSource(5997);
+    const setGoLiveSourceResult = setGoLiveSource(5514);
   } else {
     const _HermesInternal = HermesInternal;
     obj.warn("invalid start_stream: both application + display modes were specified (source-id: " + sourceId + ")");

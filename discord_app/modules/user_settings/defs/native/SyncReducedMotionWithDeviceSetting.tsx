@@ -1,19 +1,19 @@
-// === Module 17046: SyncReducedMotionWithDeviceSetting ===
+// === Module 17214: SyncReducedMotionWithDeviceSetting ===
 
-// Module 17046 (SyncReducedMotionWithDeviceSetting)
+// Module 17214 (SyncReducedMotionWithDeviceSetting)
 import initialize from "initialize" /* 504 */;
 import util from "util" /* 1112 */;
-import AccessibilityActionCreators from "AccessibilityActionCreators" /* 15848 */;
-import AccessibilityStore from "AccessibilityStore" /* 5045 */;
+import AccessibilityActionCreators from "AccessibilityActionCreators" /* 15995 */;
+import AccessibilityStore from "AccessibilityStore" /* 5152 */;
 
 require = fn;
-const SettingBuilders = fn(11972);
+const SettingBuilders = fn(11617);
 const toggle = SettingBuilders.createToggle({
   useTitle() {
     const intl = util.intl;
     return intl.string(util.t["St+DJK"]);
   },
-  parent: fn(9556).MobileUserSettings.ACCESSIBILITY,
+  parent: fn(8375).MobileUserSettings.ACCESSIBILITY,
   useValue: function useReducedMotionSyncSettingValue() {
     items = [AccessibilityStore];
     return initialize.useStateFromStores(items, () => "auto" === AccessibilityStore.rawPrefersReducedMotion);

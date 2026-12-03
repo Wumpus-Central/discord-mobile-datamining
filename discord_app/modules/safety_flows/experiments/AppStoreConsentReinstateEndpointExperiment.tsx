@@ -1,6 +1,6 @@
-// === Module 8068: AppStoreConsentReinstateEndpointExperiment ===
+// === Module 8122: AppStoreConsentReinstateEndpointExperiment ===
 
-// Module 8068 (AppStoreConsentReinstateEndpointExperiment)
+// Module 8122 (AppStoreConsentReinstateEndpointExperiment)
 import ApexExperiment from "ApexExperiment" /* 1452 */;
 import size from "module_2" /* 2 */;
 

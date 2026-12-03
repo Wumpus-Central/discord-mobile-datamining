@@ -1,6 +1,6 @@
-// === Module 13091: useAppsInThisServer ===
+// === Module 12843: useAppsInThisServer ===
 
-// Module 13091 (useAppsInThisServer)
+// Module 12843 (useAppsInThisServer)
 import applyDefault from "apply" /* 12 */;
 import noop from "module_19" /* 19 */;
 import UserStore from "UserStore" /* 1388 */;
@@ -8,8 +8,8 @@ import UserStore from "UserStore" /* 1388 */;
 const require = globalThis.__r;
 
 const require = fn;
-const useGuildIndexState = fn(10049).useGuildIndexState;
-const limit = fn(7074).DISCOVERY_COMMANDS_QUERY_LIMIT;
+const useGuildIndexState = fn(9859).useGuildIndexState;
+const limit = fn(6631).DISCOVERY_COMMANDS_QUERY_LIMIT;
 const size = fn(2);
 let result = size.fileFinishedImporting("modules/app_launcher/hooks/useAppsInThisServer.tsx");
 

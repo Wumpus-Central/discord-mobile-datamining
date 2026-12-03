@@ -1,10 +1,10 @@
-// === Module 8495: InputButton ===
+// === Module 9056: InputButton ===
 
-// Module 8495 (InputButton)
+// Module 9056 (InputButton)
 import nativeDefault from "native" /* 575 */;
-import BaseTextButton from "BaseTextButton" /* 5643 */;
-import ButtonConstants from "ButtonConstants" /* 5648 */;
-import InputFieldContainer from "InputFieldContainer" /* 7295 */;
+import BaseTextButton from "BaseTextButton" /* 5685 */;
+import ButtonConstants from "ButtonConstants" /* 5689 */;
+import InputFieldContainer from "InputFieldContainer" /* 6889 */;
 import _objectWithoutProperties from "_objectWithoutProperties" /* 109 */;
 import noop from "module_19" /* 19 */;
 
@@ -12,7 +12,7 @@ require = fn;
 let closure_2 = ["size", "round", "text", "value", "icon", "iconPosition", "accessibilityLabel", "accessibilityValue", "maxFontSizeMultiplier"];
 const Text = fn(17).Text;
 const jsx = fn(21).jsx;
-const createStyles = fn(5044);
+const createStyles = fn(5151);
 let obj2 = { buttonText: { flexGrow: 1, flexShrink: 1, width: "100%" }, buttonTextPlaceholder: { color: nativeDefault.colors.INPUT_PLACEHOLDER_TEXT_DEFAULT }, buttonTextValue: null };
 let obj3 = { color: nativeDefault.colors.INPUT_PLACEHOLDER_TEXT_DEFAULT };
 obj2.buttonTextValue = { color: nativeDefault.colors.REDESIGN_BUTTON_TERTIARY_TEXT };

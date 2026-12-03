@@ -1,20 +1,20 @@
-// === Module 18980: useOnPressSearchItem ===
+// === Module 19151: useOnPressSearchItem ===
 
-// Module 18980 (useOnPressSearchItem)
+// Module 19151 (useOnPressSearchItem)
 import util from "util" /* 1112 */;
 import URLUtilsDefault from "URLUtils" /* 1381 */;
-import LinkingDefault from "Linking" /* 5723 */;
-import ToastUtils from "ToastUtils" /* 5725 */;
-import MaskedLinkUtils from "MaskedLinkUtils" /* 7813 */;
-import ChannelActionCreatorsDefault from "ChannelActionCreators" /* 7848 */;
-import SearchPlatformUtils from "SearchPlatformUtils" /* 13295 */;
-import TrackingDefault from "Tracking" /* 13322 */;
-import SearchPlatformActionCreatorsDefault from "SearchPlatformActionCreators" /* 13326 */;
+import LinkingDefault from "Linking" /* 5856 */;
+import ToastUtils from "ToastUtils" /* 5858 */;
+import MaskedLinkUtils from "MaskedLinkUtils" /* 7876 */;
+import ChannelActionCreatorsDefault from "ChannelActionCreators" /* 7913 */;
+import SearchPlatformUtils from "SearchPlatformUtils" /* 13049 */;
+import TrackingDefault from "Tracking" /* 13071 */;
+import SearchPlatformActionCreatorsDefault from "SearchPlatformActionCreators" /* 13076 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import noop from "module_19" /* 19 */;
-import ConversationPreviewStore from "ConversationPreviewStore" /* 8307 */;
-import ChannelStore from "ChannelStore" /* 4893 */;
-import SearchQueryStore from "SearchQueryStore" /* 13309 */;
+import ConversationPreviewStore from "ConversationPreviewStore" /* 8331 */;
+import ChannelStore from "ChannelStore" /* 5000 */;
+import SearchQueryStore from "SearchQueryStore" /* 13064 */;
 
 const require = globalThis.__r;
 const SearchPlatformUtilsDefault = SearchPlatformUtils;
@@ -93,13 +93,13 @@ let closure_20 = async function _handleVoiceOrStageChannelConnectPress(arg0) {
     }
   }
 };
-const SearchConstants = fn(9020);
+const SearchConstants = fn(8995);
 ({ SearchMediaTypes: closure_8, SearchHistoryItemTypes: closure_9, SearchQueryTagTypes: closure_10 } = SearchConstants);
-const SearchNavigatorScreens = fn(18981).SearchNavigatorScreens;
-const SearchFilterAddLocations = fn(9019).SearchFilterAddLocations;
+const SearchNavigatorScreens = fn(19152).SearchNavigatorScreens;
+const SearchFilterAddLocations = fn(8994).SearchFilterAddLocations;
 const Constants = fn(1071);
 ({ Routes: map1, ComponentActions: closure_14, ME: closure_15, SearchTypes: closure_16 } = Constants);
-const StaticChannelRoute = fn(4900).StaticChannelRoute;
+const StaticChannelRoute = fn(5007).StaticChannelRoute;
 const size = fn(2);
 let result = size.fileFinishedImporting("modules/search/native/hooks/useOnPressSearchItem.tsx");
 
@@ -397,7 +397,7 @@ export function useOnPressMediaItem(searchContext) {
 }
 export function useOnPressGroupDMItem(searchContext) {
   searchContext = searchContext.searchContext;
-  const navigation = searchContext(1502).useNavigation();
+  const navigation = searchContext(1503).useNavigation();
   items = [navigation, searchContext];
   return noop.useCallback((channelId) => {
     closure_0 = searchContext;
@@ -420,7 +420,7 @@ export function useOnPressGroupDMItem(searchContext) {
 }
 export function useOnPressDMItem(searchContext) {
   searchContext = searchContext.searchContext;
-  const navigation = searchContext(1502).useNavigation();
+  const navigation = searchContext(1503).useNavigation();
   items = [navigation, searchContext];
   return noop.useCallback((userId, arg1) => {
     closure_0 = searchContext;
@@ -546,11 +546,11 @@ export function useOnPressSearchHistoryText(searchContext) {
     searchContext = text;
     const type = searchContext.type;
     if (constants4.DMS === type) {
-      const result = searchContext(13295).delayUntilNavigationComplete(() => {
+      const result = searchContext(13049).delayUntilNavigationComplete(() => {
         obj = SearchPlatformActionCreatorsDefault;
         return obj.addSearchHistoryItem(closure_0, obj);
       });
-      let obj2 = searchContext(13295);
+      let obj2 = searchContext(13049);
     }
     SearchPlatformActionCreatorsDefault.updateSearchQuery(searchContext, (setTags) => {
       if (null != obj) {

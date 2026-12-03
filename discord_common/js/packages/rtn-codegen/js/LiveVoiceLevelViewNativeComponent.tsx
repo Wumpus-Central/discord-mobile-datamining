@@ -1,6 +1,6 @@
-// === Module 13422: LiveVoiceLevelViewNativeComponent ===
+// === Module 13177: LiveVoiceLevelViewNativeComponent ===
 
-// Module 13422 (LiveVoiceLevelViewNativeComponent)
+// Module 13177 (LiveVoiceLevelViewNativeComponent)
 import module_65 from "module_65" /* 65 */;
 import size from "module_2" /* 2 */;
 

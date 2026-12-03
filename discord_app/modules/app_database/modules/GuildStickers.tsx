@@ -1,8 +1,8 @@
-// === Module 6931: GuildStickers ===
+// === Module 6069: GuildStickers ===
 
-// Module 6931 (GuildStickers)
+// Module 6069 (GuildStickers)
 import LoggerDefault from "Logger" /* 3 */;
-import DatabaseDaosDefault from "DatabaseDaos" /* 4922 */;
+import DatabaseDaosDefault from "DatabaseDaos" /* 5029 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 
 let closure_3 = new LoggerDefault("GuildStickers");

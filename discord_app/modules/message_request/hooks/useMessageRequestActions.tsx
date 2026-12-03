@@ -1,16 +1,16 @@
-// === Module 13434: useMessageRequestActions ===
+// === Module 13188: useMessageRequestActions ===
 
-// Module 13434 (useMessageRequestActions)
+// Module 13188 (useMessageRequestActions)
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1257 */;
-import UserSettings from "UserSettings" /* 4869 */;
-import ReportModals from "ReportModals" /* 8193 */;
+import UserSettings from "UserSettings" /* 4976 */;
+import ReportModals from "ReportModals" /* 8213 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
-import UserProfileStore from "UserProfileStore" /* 6164 */;
+import UserProfileStore from "UserProfileStore" /* 7748 */;
 
 require = fn;
-const MessageRequestConstants = fn(13435);
+const MessageRequestConstants = fn(13189);
 ({ MessageRequestAnalyticsAction: metroImportDefault, BATCH_REJECT_LIMIT: closure_8 } = MessageRequestConstants);
 const AnalyticEvents = fn(1071).AnalyticEvents;
 const size = fn(2);

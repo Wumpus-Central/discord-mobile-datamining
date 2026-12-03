@@ -1,8 +1,8 @@
-// === Module 16357: useIsStaffOrDeveloperSettingPredicate ===
+// === Module 16522: useIsStaffOrDeveloperSettingPredicate ===
 
-// Module 16357 (useIsStaffOrDeveloperSettingPredicate)
+// Module 16522 (useIsStaffOrDeveloperSettingPredicate)
 import initialize from "initialize" /* 504 */;
-import DeveloperExperimentStore from "DeveloperExperimentStore" /* 8386 */;
+import DeveloperExperimentStore from "DeveloperExperimentStore" /* 9630 */;
 
 require = fn;
 const size = fn(2);

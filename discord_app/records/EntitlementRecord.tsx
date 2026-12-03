@@ -1,10 +1,10 @@
-// === Module 2167: EntitlementRecord ===
+// === Module 2168: EntitlementRecord ===
 
-// Module 2167 (EntitlementRecord)
-import PremiumUtilsDefault from "PremiumUtils" /* 2175 */;
-import EntitlementTenantFulfillmentStatus from "EntitlementTenantFulfillmentStatus" /* 15490 */;
+// Module 2168 (EntitlementRecord)
+import PremiumUtilsDefault from "PremiumUtils" /* 2176 */;
+import EntitlementTenantFulfillmentStatus from "EntitlementTenantFulfillmentStatus" /* 15638 */;
 import Record from "Record" /* 1408 */;
-import SKURecord from "SKURecord" /* 2168 */;
+import SKURecord from "SKURecord" /* 2169 */;
 import UserRecord from "UserRecord" /* 1407 */;
 
 require = fn;
@@ -112,7 +112,7 @@ Object.defineProperty(prototype, "isGiftable", {
   },
   set: undefined
 });
-prototype["isValid"] = function isValid(currentUser, get) {
+prototype["isValid"] = function isValid(stateFromStores, get) {
   let tmp = arg2;
   if (arg2 === undefined) {
     tmp = null;
@@ -127,7 +127,7 @@ prototype["isValid"] = function isValid(currentUser, get) {
             return false;
           }
         }
-        if (!obj.canInstallPremiumApplications(currentUser)) {
+        if (!obj.canInstallPremiumApplications(stateFromStores)) {
           return false;
         }
         obj = PremiumUtilsDefault;

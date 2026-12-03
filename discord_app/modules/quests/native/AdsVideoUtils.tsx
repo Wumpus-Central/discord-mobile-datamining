@@ -1,6 +1,6 @@
-// === Module 16552: AdsVideoUtils ===
+// === Module 16718: AdsVideoUtils ===
 
-// Module 16552 (AdsVideoUtils)
+// Module 16718 (AdsVideoUtils)
 import PlatformUtils from "PlatformUtils" /* 1380 */;
 import size from "module_2" /* 2 */;
 

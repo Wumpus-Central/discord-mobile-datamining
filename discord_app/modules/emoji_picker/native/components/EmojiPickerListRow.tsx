@@ -1,17 +1,17 @@
-// === Module 9733: EmojiPickerListRow ===
+// === Module 10882: EmojiPickerListRow ===
 
-// Module 9733 (EmojiPickerListRow)
+// Module 10882 (EmojiPickerListRow)
 import nativeDefault from "native" /* 575 */;
 import _modDef671 from "module_671" /* 671 */;
 import native from "native" /* 1187 */;
 import PlatformUtils2 from "PlatformUtils" /* 1380 */;
-import shared from "shared" /* 5051 */;
-import FastImageDefault from "FastImage" /* 5731 */;
-import Pressables from "Pressables" /* 6153 */;
-import LockIcon from "LockIcon" /* 7162 */;
-import _modDef7491 from "module_7491" /* 7491 */;
-import getEmojiItemUrlDefault from "getEmojiItemUrl" /* 9734 */;
-import EmojiPickerListRowViewDefault from "EmojiPickerListRowView" /* 9735 */;
+import shared from "shared" /* 5158 */;
+import FastImageDefault from "FastImage" /* 5864 */;
+import LockIcon from "LockIcon" /* 6720 */;
+import Pressables from "Pressables" /* 6765 */;
+import _modDef7534 from "module_7534" /* 7534 */;
+import getEmojiItemUrlDefault from "getEmojiItemUrl" /* 10883 */;
+import EmojiPickerListRowViewDefault from "EmojiPickerListRowView" /* 10884 */;
 import noop from "module_19" /* 19 */;
 import ThemeStore from "ThemeStore" /* 1192 */;
 
@@ -92,12 +92,12 @@ class EmojiItem {
 }
 get_ActivityIndicator = fn(17);
 ({ View: c3, StyleSheet } = get_ActivityIndicator);
-const EmojiPickerListConstants = fn(9541);
+const EmojiPickerListConstants = fn(10864);
 const IMAGE_SIZE = EmojiPickerListConstants.IMAGE_SIZE;
 const PADDING_VERTICAL = fn(1228).PADDING_VERTICAL;
 const jsxProd = fn(21);
 ({ jsx: metroImportDefault, jsxs: closure_8 } = jsxProd);
-const createStyles = fn(5044);
+const createStyles = fn(5151);
 let obj = { image: { height: IMAGE_SIZE, width: IMAGE_SIZE }, surrogatesFrame: { height: IMAGE_SIZE, width: IMAGE_SIZE, alignItems: "center", justifyContent: "center" }, disabledOverlay: { borderRadius: nativeDefault.radii.sm, overflow: "hidden" }, surrogates: null, row: null, lockContainer: null, lock: null };
 const PlatformUtils = fn(1380);
 let num = 28;

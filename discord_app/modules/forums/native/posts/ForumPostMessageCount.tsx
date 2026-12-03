@@ -1,19 +1,19 @@
-// === Module 12466: ForumPostMessageCount ===
+// === Module 12213: ForumPostMessageCount ===
 
-// Module 12466 (ForumPostMessageCount)
+// Module 12213 (ForumPostMessageCount)
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1112 */;
-import Text_Text from "Text/Text" /* 5635 */;
-import ChatIcon from "ChatIcon" /* 7138 */;
-import ForumHooks from "ForumHooks" /* 9028 */;
-import AnimatedCounterDefault from "AnimatedCounter" /* 11720 */;
+import Text_Text from "Text/Text" /* 5670 */;
+import ChatIcon from "ChatIcon" /* 6696 */;
+import ForumHooks from "ForumHooks" /* 9004 */;
+import AnimatedCounterDefault from "AnimatedCounter" /* 11345 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
 const View = fn(17).View;
 const jsxProd = fn(21);
 ({ jsx: closure_4, jsxs: hasOwnProperty } = jsxProd);
-const createStyles = fn(5044);
+const createStyles = fn(5151);
 let obj2 = { tintColor: nativeDefault.colors.ICON_MUTED, marginEnd: 4, marginTop: null };
 let PlatformUtils = fn(1380);
 let num = 0;

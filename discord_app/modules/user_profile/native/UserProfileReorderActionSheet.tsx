@@ -1,14 +1,14 @@
-// === Module 14604: UserProfileReorderActionSheet ===
+// === Module 14695: UserProfileReorderActionSheet ===
 
-// Module 14604 (UserProfileReorderActionSheet)
+// Module 14695 (UserProfileReorderActionSheet)
 import nativeDefault from "native" /* 575 */;
-import useSafeAreaInsetsDefault from "useSafeAreaInsets" /* 1630 */;
+import useSafeAreaInsetsDefault from "useSafeAreaInsets" /* 1631 */;
 import noop from "module_19" /* 19 */;
 
 const require = fn;
 const jsxProd = fn(21);
 ({ jsx: closure_4, jsxs: hasOwnProperty } = jsxProd);
-const createStyles = fn(5044);
+const createStyles = fn(5151);
 let obj2 = { content: { gap: nativeDefault.space.PX_16, paddingTop: nativeDefault.space.PX_8 } };
 let closure_6 = createStyles.createStyles(obj2);
 const size = fn(2);
@@ -26,8 +26,8 @@ export default function UserProfileReorderActionSheet(returnFocusRef) {
   const obj3 = { variant: "body-sm/medium", color: "text-subtle", children: null };
   const intl = returnFocusRef(1112).intl;
   obj3.children = intl.string(returnFocusRef(1112).t["S7X7/T"]);
-  const items2 = [closure_4(returnFocusRef(5635).Text, obj3), children];
+  const items2 = [closure_4(returnFocusRef(5670).Text, obj3), children];
   obj2.children = items2;
-  obj.children = closure_5(returnFocusRef(5276).BottomSheetScrollView, obj2);
-  return closure_4(returnFocusRef(7547).ActionSheet, obj);
+  obj.children = closure_5(returnFocusRef(6895).BottomSheetScrollView, obj2);
+  return closure_4(returnFocusRef(7607).ActionSheet, obj);
 };

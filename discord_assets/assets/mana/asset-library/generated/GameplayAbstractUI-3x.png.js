@@ -1,0 +1,9 @@
+// === Module 19459: ? ===
+
+// Module 19459
+import size from "module_2" /* 2 */;
+
+const result = size.fileFinishedImporting("../discord_assets/assets/mana/asset-library/generated/GameplayAbstractUI-3x.png.js");
+
+export default "https://cdn.discordapp.com/assets/content/fae72c67c6a589303b5dd28df34ef445fb4bd2396c5706a28b1c7fddd627c472.png";
+export const metadata = { fileBytes: 517469 };

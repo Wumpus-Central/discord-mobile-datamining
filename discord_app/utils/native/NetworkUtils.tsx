@@ -56,8 +56,8 @@ export default {
       c7 = configure.addEventListener(notifyListeners);
     }
   },
-  removeOnlineCallback(_handleNetworkOnline) {
-    const index = closure_4.indexOf(_handleNetworkOnline);
+  removeOnlineCallback(resumeInAppSkuRetry) {
+    const index = closure_4.indexOf(resumeInAppSkuRetry);
     if (-1 !== index) {
       closure_4.splice(index, 1);
       let tmp5 = null != _null;

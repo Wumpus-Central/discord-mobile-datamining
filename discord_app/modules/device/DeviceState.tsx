@@ -1,8 +1,8 @@
-// === Module 5984: DeviceState ===
+// === Module 5501: DeviceState ===
 
-// Module 5984 (DeviceState)
-import device_DeviceState from "device/DeviceState" /* 5985 */;
-import constants_DeviceState from "constants/DeviceState" /* 5986 */;
+// Module 5501 (DeviceState)
+import device_DeviceState from "device/DeviceState" /* 5502 */;
+import constants_DeviceState from "constants/DeviceState" /* 5503 */;
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/device/DeviceState.tsx");

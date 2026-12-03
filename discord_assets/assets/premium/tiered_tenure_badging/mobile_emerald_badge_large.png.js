@@ -1,6 +1,6 @@
-// === Module 9844: ? ===
+// === Module 13712: ? ===
 
-// Module 9844
+// Module 13712
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("../discord_assets/assets/premium/tiered_tenure_badging/mobile_emerald_badge_large.png.js");

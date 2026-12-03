@@ -1,22 +1,22 @@
-// === Module 14240: getGameProfileWebsiteData ===
+// === Module 9484: getGameProfileWebsiteData ===
 
-// Module 14240 (getGameProfileWebsiteData)
+// Module 9484 (getGameProfileWebsiteData)
 import util from "util" /* 1112 */;
-import AppleNeutralIcon from "AppleNeutralIcon" /* 7930 */;
-import GlobeEarthIcon from "GlobeEarthIcon" /* 8548 */;
-import GameProfileAnalyticUtils from "GameProfileAnalyticUtils" /* 8755 */;
-import ThirdPartyGameApplicationWebsiteCategory from "ThirdPartyGameApplicationWebsiteCategory" /* 8765 */;
-import RobloxNeutralIcon from "RobloxNeutralIcon" /* 8774 */;
-import InstagramNeutralIcon from "InstagramNeutralIcon" /* 13316 */;
-import FacebookNeutralIcon from "FacebookNeutralIcon" /* 13318 */;
-import YoutubeNeutralIcon from "YoutubeNeutralIcon" /* 13320 */;
-import GooglePlayNeutralIcon from "GooglePlayNeutralIcon" /* 14178 */;
-import XNeutralIcon from "XNeutralIcon" /* 14241 */;
-import BlueskyNeutralIcon from "BlueskyNeutralIcon" /* 14243 */;
-import RedditNeutralIcon from "RedditNeutralIcon" /* 14245 */;
-import TwitchNeutralIcon from "TwitchNeutralIcon" /* 14247 */;
-import ItchNeutralIcon from "ItchNeutralIcon" /* 14249 */;
-import FandomNeutralIcon from "FandomNeutralIcon" /* 14251 */;
+import AppleNeutralIcon from "AppleNeutralIcon" /* 7984 */;
+import XNeutralIcon from "XNeutralIcon" /* 8470 */;
+import FacebookNeutralIcon from "FacebookNeutralIcon" /* 8472 */;
+import InstagramNeutralIcon from "InstagramNeutralIcon" /* 8474 */;
+import GlobeEarthIcon from "GlobeEarthIcon" /* 9109 */;
+import GameProfileAnalyticUtils from "GameProfileAnalyticUtils" /* 9297 */;
+import ThirdPartyGameApplicationWebsiteCategory from "ThirdPartyGameApplicationWebsiteCategory" /* 9300 */;
+import RobloxNeutralIcon from "RobloxNeutralIcon" /* 9309 */;
+import GooglePlayNeutralIcon from "GooglePlayNeutralIcon" /* 9346 */;
+import YoutubeNeutralIcon from "YoutubeNeutralIcon" /* 9485 */;
+import BlueskyNeutralIcon from "BlueskyNeutralIcon" /* 9487 */;
+import RedditNeutralIcon from "RedditNeutralIcon" /* 9489 */;
+import TwitchNeutralIcon from "TwitchNeutralIcon" /* 9491 */;
+import ItchNeutralIcon from "ItchNeutralIcon" /* 9493 */;
+import FandomNeutralIcon from "FandomNeutralIcon" /* 9495 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;

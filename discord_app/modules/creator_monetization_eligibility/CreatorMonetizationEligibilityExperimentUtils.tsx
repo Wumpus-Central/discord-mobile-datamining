@@ -1,9 +1,9 @@
-// === Module 7619: CreatorMonetizationEligibilityExperimentUtils ===
+// === Module 7650: CreatorMonetizationEligibilityExperimentUtils ===
 
-// Module 7619 (CreatorMonetizationEligibilityExperimentUtils)
+// Module 7650 (CreatorMonetizationEligibilityExperimentUtils)
 import initialize from "initialize" /* 504 */;
 import UserStore from "UserStore" /* 1388 */;
-import BillingInfoStore from "BillingInfoStore" /* 2176 */;
+import BillingInfoStore from "BillingInfoStore" /* 2177 */;
 
 require = fn;
 const GuildFeatures = fn(1071).GuildFeatures;

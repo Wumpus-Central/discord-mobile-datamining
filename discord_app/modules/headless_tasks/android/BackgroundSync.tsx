@@ -1,12 +1,12 @@
-// === Module 20487: BackgroundSync ===
+// === Module 20667: BackgroundSync ===
 
-// Module 20487 (BackgroundSync)
+// Module 20667 (BackgroundSync)
 import LoggerDefault from "Logger" /* 3 */;
-import DatabaseManagerDefault from "DatabaseManager" /* 4939 */;
-import background_sync_BackgroundSync from "background_sync/BackgroundSync" /* 19692 */;
-import GatewayConnectionStore from "GatewayConnectionStore" /* 5850 */;
+import DatabaseManagerDefault from "DatabaseManager" /* 5046 */;
+import background_sync_BackgroundSync from "background_sync/BackgroundSync" /* 19868 */;
+import GatewayConnectionStore from "GatewayConnectionStore" /* 5724 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
-import AppStateStore from "AppStateStore" /* 2120 */;
+import AppStateStore from "AppStateStore" /* 2121 */;
 
 require = fn;
 let closure_6 = new LoggerDefault("BackgroundSync");

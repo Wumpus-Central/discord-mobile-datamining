@@ -1,11 +1,11 @@
-// === Module 14709: shouldShowVoiceChannelChangeConfirmation ===
+// === Module 14800: shouldShowVoiceChannelChangeConfirmation ===
 
-// Module 14709 (shouldShowVoiceChannelChangeConfirmation)
-import GameConsoleStore from "GameConsoleStore" /* 5853 */;
+// Module 14800 (shouldShowVoiceChannelChangeConfirmation)
+import GameConsoleStore from "GameConsoleStore" /* 5355 */;
 import UnsyncedUserSettingsStore from "UnsyncedUserSettingsStore" /* 1194 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
-import GuildStore from "GuildStore" /* 4915 */;
-import VoiceStateStore from "VoiceStateStore" /* 5692 */;
+import GuildStore from "GuildStore" /* 5022 */;
+import VoiceStateStore from "VoiceStateStore" /* 5357 */;
 
 const size = fn(2);
 const result = size.fileFinishedImporting("modules/channel/shouldShowVoiceChannelChangeConfirmation.tsx");

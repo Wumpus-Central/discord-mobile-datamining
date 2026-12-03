@@ -1,12 +1,12 @@
-// === Module 10624: VoiceSessionUtils ===
+// === Module 8520: VoiceSessionUtils ===
 
-// Module 10624 (VoiceSessionUtils)
-import useMessageAuthor from "useMessageAuthor" /* 6771 */;
-import maybeSortByProbability from "maybeSortByProbability" /* 10625 */;
-import getHumanizedCallDurationDefault from "getHumanizedCallDuration" /* 10627 */;
+// Module 8520 (VoiceSessionUtils)
+import useMessageAuthor from "useMessageAuthor" /* 6451 */;
+import getHumanizedCallDurationDefault from "getHumanizedCallDuration" /* 8382 */;
+import maybeSortByProbability from "maybeSortByProbability" /* 8523 */;
 import noop from "module_19" /* 19 */;
-import UserAffinitiesV2Store from "UserAffinitiesV2Store" /* 8324 */;
-import ChannelStore from "ChannelStore" /* 4893 */;
+import UserAffinitiesV2Store from "UserAffinitiesV2Store" /* 8521 */;
+import ChannelStore from "ChannelStore" /* 5000 */;
 import UserStore from "UserStore" /* 1388 */;
 
 const require = globalThis.__r;

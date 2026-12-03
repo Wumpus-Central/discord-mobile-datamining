@@ -1,13 +1,13 @@
-// === Module 19934: useChannelsAllowedToUnlink ===
+// === Module 20113: useChannelsAllowedToUnlink ===
 
-// Module 19934 (useChannelsAllowedToUnlink)
-import GuildChannelStore from "GuildChannelStore" /* 4974 */;
-import PermissionStore from "PermissionStore" /* 4976 */;
+// Module 20113 (useChannelsAllowedToUnlink)
+import GuildChannelStore from "GuildChannelStore" /* 5081 */;
+import PermissionStore from "PermissionStore" /* 5083 */;
 
 const require = globalThis.__r;
 
 const require = fn;
-let closure_3 = fn(4974).GUILD_SELECTABLE_CHANNELS_KEY;
+let closure_3 = fn(5081).GUILD_SELECTABLE_CHANNELS_KEY;
 const size = fn(2);
 const result = size.fileFinishedImporting("modules/lobbies/hooks/useChannelsAllowedToUnlink.tsx");
 

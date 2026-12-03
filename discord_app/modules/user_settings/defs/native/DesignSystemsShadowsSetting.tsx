@@ -1,9 +1,9 @@
-// === Module 17441: DesignSystemsShadowsSetting ===
+// === Module 17608: DesignSystemsShadowsSetting ===
 
-// Module 17441 (DesignSystemsShadowsSetting)
+// Module 17608 (DesignSystemsShadowsSetting)
 import Constants from "Constants" /* 1071 */;
-import SettingsConstants from "SettingsConstants" /* 9556 */;
-import SettingBuilders from "SettingBuilders" /* 11972 */;
+import SettingsConstants from "SettingsConstants" /* 8375 */;
+import SettingBuilders from "SettingBuilders" /* 11617 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;

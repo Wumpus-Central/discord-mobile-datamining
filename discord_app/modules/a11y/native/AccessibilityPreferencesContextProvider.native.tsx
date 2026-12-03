@@ -1,8 +1,8 @@
-// === Module 16024: AccessibilityPreferencesContextProvider ===
+// === Module 16171: AccessibilityPreferencesContextProvider ===
 
-// Module 16024 (AccessibilityPreferencesContextProvider)
+// Module 16171 (AccessibilityPreferencesContextProvider)
 import noop from "module_19" /* 19 */;
-import AccessibilityStore from "AccessibilityStore" /* 5045 */;
+import AccessibilityStore from "AccessibilityStore" /* 5152 */;
 
 const require = fn;
 const jsx = fn(21).jsx;

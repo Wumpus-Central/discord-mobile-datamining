@@ -1,8 +1,8 @@
-// === Module 11479: conjurePublishApprovalPrompt ===
+// === Module 10621: conjurePublishApprovalPrompt ===
 
-// Module 11479 (conjurePublishApprovalPrompt)
-import LinkingDefault from "Linking" /* 5723 */;
-import ConjurePublishBlockedSheetDefault from "ConjurePublishBlockedSheet" /* 11480 */;
+// Module 10621 (conjurePublishApprovalPrompt)
+import LinkingDefault from "Linking" /* 5856 */;
+import ConjurePublishBlockedSheetDefault from "ConjurePublishBlockedSheet" /* 10622 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;
@@ -16,7 +16,7 @@ export function promptPublishApproval(approval_url) {
     str = "enroll";
   }
   if (obj.validPublishApproval(approval_url, str)) {
-    ConjurePublishBlockedSheetDefault(tmp(11481).ConjurePublishBlockedReason.PUBLISH_APPROVAL_REQUIRED, undefined, () => {
+    ConjurePublishBlockedSheetDefault(tmp(10623).ConjurePublishBlockedReason.PUBLISH_APPROVAL_REQUIRED, undefined, () => {
       LinkingDefault.openURL(closure_0);
     });
   }

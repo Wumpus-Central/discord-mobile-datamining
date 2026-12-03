@@ -1,14 +1,14 @@
-// === Module 11616: StorefrontCollectionActionCreators ===
+// === Module 9471: StorefrontCollectionActionCreators ===
 
-// Module 11616 (StorefrontCollectionActionCreators)
+// Module 9471 (StorefrontCollectionActionCreators)
 import DispatcherDefault from "Dispatcher" /* 572 */;
-import StoreUtils from "StoreUtils" /* 5804 */;
-import getStorefrontNativeStoreQuery from "getStorefrontNativeStoreQuery" /* 11612 */;
-import StorefrontCacheUtils from "StorefrontCacheUtils" /* 11615 */;
+import StoreUtils from "StoreUtils" /* 5898 */;
+import getStorefrontNativeStoreQuery from "getStorefrontNativeStoreQuery" /* 9467 */;
+import StorefrontCacheUtils from "StorefrontCacheUtils" /* 9470 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
-import LocaleStore from "LocaleStore" /* 2190 */;
-import StorefrontCollectionStore from "StorefrontCollectionStore" /* 11282 */;
-import StorefrontCollectionRecord from "StorefrontCollectionRecord" /* 6332 */;
+import LocaleStore from "LocaleStore" /* 2191 */;
+import StorefrontCollectionStore from "StorefrontCollectionStore" /* 8663 */;
+import StorefrontCollectionRecord from "StorefrontCollectionRecord" /* 8258 */;
 
 require = fn;
 let closure_8 = async function _maybeFetchCollectionsWithProducts(arg0) {

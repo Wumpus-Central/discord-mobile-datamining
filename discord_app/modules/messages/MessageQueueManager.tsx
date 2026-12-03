@@ -1,8 +1,8 @@
-// === Module 19808: MessageQueueManager ===
+// === Module 19985: MessageQueueManager ===
 
-// Module 19808 (MessageQueueManager)
-import MessageQueueDefault from "MessageQueue" /* 6791 */;
-import AutomaticLifecycleManager from "AutomaticLifecycleManager" /* 7476 */;
+// Module 19985 (MessageQueueManager)
+import MessageQueueDefault from "MessageQueue" /* 6470 */;
+import AutomaticLifecycleManager from "AutomaticLifecycleManager" /* 7519 */;
 
 class MessageQueueManager extends tmp2 {
   constructor() {

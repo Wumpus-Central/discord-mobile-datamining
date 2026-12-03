@@ -1,9 +1,9 @@
-// === Module 11368: useUserVoiceActivity ===
+// === Module 10405: useUserVoiceActivity ===
 
-// Module 11368 (useUserVoiceActivity)
-import ChannelStore from "ChannelStore" /* 4893 */;
-import PermissionStore from "PermissionStore" /* 4976 */;
-import VoiceStateStore from "VoiceStateStore" /* 5692 */;
+// Module 10405 (useUserVoiceActivity)
+import ChannelStore from "ChannelStore" /* 5000 */;
+import PermissionStore from "PermissionStore" /* 5083 */;
+import VoiceStateStore from "VoiceStateStore" /* 5357 */;
 
 const require = fn;
 function getVisibleUserVoiceActivity(arg0, arg1) {

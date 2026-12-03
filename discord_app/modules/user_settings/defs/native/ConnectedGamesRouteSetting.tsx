@@ -1,12 +1,12 @@
-// === Module 17603: ConnectedGamesRouteSetting ===
+// === Module 17770: ConnectedGamesRouteSetting ===
 
-// Module 17603 (ConnectedGamesRouteSetting)
+// Module 17770 (ConnectedGamesRouteSetting)
 import Constants from "Constants" /* 1071 */;
 import util from "util" /* 1112 */;
-import FriendsIcon from "FriendsIcon" /* 5729 */;
-import SettingsConstants from "SettingsConstants" /* 9556 */;
-import ContentAndSocialScreen from "ContentAndSocialScreen" /* 17584 */;
-import SettingBuilders from "SettingBuilders" /* 11972 */;
+import FriendsIcon from "FriendsIcon" /* 5862 */;
+import SettingsConstants from "SettingsConstants" /* 8375 */;
+import ContentAndSocialScreen from "ContentAndSocialScreen" /* 17751 */;
+import SettingBuilders from "SettingBuilders" /* 11617 */;
 import size from "module_2" /* 2 */;
 
 const route = SettingBuilders.createRoute({

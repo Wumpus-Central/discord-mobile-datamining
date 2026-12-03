@@ -1,7 +1,7 @@
-// === Module 17902: GuildThemePreviewOverlay ===
+// === Module 18070: GuildThemePreviewOverlay ===
 
-// Module 17902 (GuildThemePreviewOverlay)
-import inlineStyles from "inlineStyles" /* 7947 */;
+// Module 18070 (GuildThemePreviewOverlay)
+import inlineStyles from "inlineStyles" /* 8001 */;
 import noop from "module_19" /* 19 */;
 
 const inlineStylesDefault = inlineStyles;

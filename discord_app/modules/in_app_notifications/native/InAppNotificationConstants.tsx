@@ -1,12 +1,12 @@
-// === Module 10629: InAppNotificationConstants ===
+// === Module 10689: InAppNotificationConstants ===
 
-// Module 10629 (InAppNotificationConstants)
+// Module 10689 (InAppNotificationConstants)
 import nativeDefault from "native" /* 575 */;
-import _mod1655 from "module_1655" /* 1655 */;
+import _mod1656 from "module_1656" /* 1656 */;
 import size from "module_2" /* 2 */;
 
 const obj = { duration: 220, easing: null };
-const Easing = _mod1655.Easing;
+const Easing = _mod1656.Easing;
 obj.easing = Easing.bezier(0.16, 1, 0.3, 1);
 const result = size.fileFinishedImporting("modules/in_app_notifications/native/InAppNotificationConstants.tsx");
 

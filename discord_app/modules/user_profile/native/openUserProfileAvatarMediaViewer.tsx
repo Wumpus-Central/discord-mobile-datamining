@@ -1,8 +1,8 @@
-// === Module 9525: openUserProfileAvatarMediaViewer ===
+// === Module 8798: openUserProfileAvatarMediaViewer ===
 
-// Module 9525 (openUserProfileAvatarMediaViewer)
-import openMediaModal from "openMediaModal" /* 8805 */;
-import AccessibilityStore from "AccessibilityStore" /* 5045 */;
+// Module 8798 (openUserProfileAvatarMediaViewer)
+import openMediaModal from "openMediaModal" /* 8799 */;
+import AccessibilityStore from "AccessibilityStore" /* 5152 */;
 
 require = fn;
 const AVATAR_MAX_SIZE = fn(1071).AVATAR_MAX_SIZE;

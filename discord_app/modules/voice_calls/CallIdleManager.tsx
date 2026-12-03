@@ -1,16 +1,16 @@
-// === Module 19694: CallIdleManager ===
+// === Module 19870: CallIdleManager ===
 
-// Module 19694 (CallIdleManager)
+// Module 19870 (CallIdleManager)
 import util from "util" /* 1112 */;
-import Timers from "Timers" /* 4888 */;
-import SelectedChannelActionCreatorsDefault from "SelectedChannelActionCreators" /* 6798 */;
-import MessageActionCreatorsDefault from "MessageActionCreators" /* 8246 */;
-import CampInDmExperiment from "CampInDmExperiment" /* 19695 */;
-import EmbeddedActivitiesStore from "EmbeddedActivitiesStore" /* 4892 */;
-import ChannelStore from "ChannelStore" /* 4893 */;
-import VoiceStateStore from "VoiceStateStore" /* 5692 */;
-import SortedVoiceStateStore from "SortedVoiceStateStore" /* 5855 */;
-import AutomaticLifecycleManager from "AutomaticLifecycleManager" /* 7476 */;
+import Timers from "Timers" /* 4995 */;
+import MessageActionCreatorsDefault from "MessageActionCreators" /* 5969 */;
+import SelectedChannelActionCreatorsDefault from "SelectedChannelActionCreators" /* 5980 */;
+import CampInDmExperiment from "CampInDmExperiment" /* 19871 */;
+import EmbeddedActivitiesStore from "EmbeddedActivitiesStore" /* 4999 */;
+import ChannelStore from "ChannelStore" /* 5000 */;
+import VoiceStateStore from "VoiceStateStore" /* 5357 */;
+import SortedVoiceStateStore from "SortedVoiceStateStore" /* 5362 */;
+import AutomaticLifecycleManager from "AutomaticLifecycleManager" /* 7519 */;
 
 require = fn;
 function disconnect() {

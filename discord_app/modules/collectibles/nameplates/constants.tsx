@@ -1,7 +1,7 @@
-// === Module 2115: constants ===
+// === Module 2116: constants ===
 
-// Module 2115 (constants)
-import types from "types" /* 2116 */;
+// Module 2116 (constants)
+import types from "types" /* 2117 */;
 import size from "module_2" /* 2 */;
 
 const obj = {};

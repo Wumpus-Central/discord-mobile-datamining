@@ -1,6 +1,6 @@
-// === Module 6707: CheckpointCharacterWearable ===
+// === Module 6387: CheckpointCharacterWearable ===
 
-// Module 6707 (CheckpointCharacterWearable)
+// Module 6387 (CheckpointCharacterWearable)
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("../discord_common/js/shared/shared-constants/CheckpointCharacterWearable.tsx");

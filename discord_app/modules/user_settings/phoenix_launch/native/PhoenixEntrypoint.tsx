@@ -1,9 +1,8 @@
-// === Module 17394: PhoenixEntrypoint ===
+// === Module 17562: PhoenixEntrypoint ===
 
-// Module 17394 (PhoenixEntrypoint)
-import useIsStaffOrDeveloperSettingPredicate from "useIsStaffOrDeveloperSettingPredicate" /* 16357 */;
-import PhoenixLaunchState from "PhoenixLaunchState" /* 17395 */;
-import PhoenixRolloutExperimentDefault from "PhoenixRolloutExperiment" /* 17398 */;
+// Module 17562 (PhoenixEntrypoint)
+import useIsStaffOrDeveloperSettingPredicate from "useIsStaffOrDeveloperSettingPredicate" /* 16522 */;
+import PhoenixLaunchState from "PhoenixLaunchState" /* 17563 */;
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/user_settings/phoenix_launch/native/PhoenixEntrypoint.tsx");
@@ -15,8 +14,7 @@ export function useIsPhoenixEntrypointVisible(PhoenixSetting, arg1) {
   }
   let enabled = useIsStaffOrDeveloperSettingPredicate.useStaffOrDeveloperSettingPredicate();
   const isPhoenixInstalled = PhoenixLaunchState.useIsPhoenixInstalled();
-  const tmp2 = null != PhoenixRolloutExperimentDefault.useConfig({ location: PhoenixSetting }, { autoTrackExposure: false }).forcedClient;
-  const obj4 = { location: PhoenixSetting };
+  const isPhoenixRolloutForced = PhoenixLaunchState.useIsPhoenixRolloutForced();
   if (flag) {
     flag = !enabled;
   }
@@ -24,15 +22,15 @@ export function useIsPhoenixEntrypointVisible(PhoenixSetting, arg1) {
     flag = isPhoenixInstalled;
   }
   if (flag) {
-    flag = !tmp2;
+    flag = !isPhoenixRolloutForced;
   }
-  let tmp3 = !tmp2;
-  if (!tmp2) {
+  let tmp3 = !isPhoenixRolloutForced;
+  if (!isPhoenixRolloutForced) {
     tmp3 = isPhoenixInstalled;
   }
   if (tmp3) {
     if (!enabled) {
-      enabled = obj5.useConfig(obj6, { autoTrackExposure: flag }).enabled;
+      enabled = obj4.useConfig(obj5, { autoTrackExposure: flag }).enabled;
     }
     tmp3 = enabled;
   }

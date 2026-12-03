@@ -1,9 +1,9 @@
-// === Module 16833: TicketIcon ===
+// === Module 17001: TicketIcon ===
 
-// Module 16833 (TicketIcon)
+// Module 17001 (TicketIcon)
 import nativeDefault from "native" /* 575 */;
-import BaseIconImage from "BaseIconImage" /* 5730 */;
-import _mod16834 from "module_16834" /* 16834 */;
+import BaseIconImage from "BaseIconImage" /* 5863 */;
+import _mod17002 from "module_17002" /* 17002 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
@@ -18,5 +18,5 @@ export function TicketIcon(color) {
   }
   const merged = Object.assign(color, Object.assign({ style: 0, color: 0 }));
   const merged1 = Object.assign(merged);
-  return jsx(BaseIconImage.BaseIconImage, { source: _mod16834, color: INTERACTIVE_ICON_DEFAULT, style: color.style });
+  return jsx(BaseIconImage.BaseIconImage, { source: _mod17002, color: INTERACTIVE_ICON_DEFAULT, style: color.style });
 }

@@ -1,9 +1,9 @@
-// === Module 7576: conjureServerProject ===
+// === Module 5337: conjureServerProject ===
 
-// Module 7576 (conjureServerProject)
-import ConjureActivity from "ConjureActivity" /* 7577 */;
-import conjurePageRoutes from "conjurePageRoutes" /* 7578 */;
-import ConjureProjectStore from "ConjureProjectStore" /* 6935 */;
+// Module 5337 (conjureServerProject)
+import ConjureActivity from "ConjureActivity" /* 5338 */;
+import conjurePageRoutes from "conjurePageRoutes" /* 5339 */;
+import ConjureProjectStore from "ConjureProjectStore" /* 5335 */;
 
 require = fn;
 const size = fn(2);

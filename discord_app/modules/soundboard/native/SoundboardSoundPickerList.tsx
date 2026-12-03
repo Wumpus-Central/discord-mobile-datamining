@@ -1,23 +1,23 @@
-// === Module 18250: SoundboardSoundPickerList ===
+// === Module 18417: SoundboardSoundPickerList ===
 
-// Module 18250 (SoundboardSoundPickerList)
+// Module 18417 (SoundboardSoundPickerList)
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1112 */;
 import native from "native" /* 1187 */;
-import PremiumUtilsDefault from "PremiumUtils" /* 2175 */;
-import Text_Text from "Text/Text" /* 5635 */;
-import ClockIcon from "ClockIcon" /* 5753 */;
-import GuildIcon from "GuildIcon" /* 7053 */;
-import SoundboardTypes from "SoundboardTypes" /* 7090 */;
-import FastListDefault from "FastList" /* 7429 */;
-import TrophyIcon from "TrophyIcon" /* 8800 */;
-import PremiumFeatureUpsellUtils from "PremiumFeatureUpsellUtils" /* 9653 */;
-import PremiumUpsellSectionDivider from "PremiumUpsellSectionDivider" /* 9728 */;
-import PremiumUpsellGradientBackground from "PremiumUpsellGradientBackground" /* 9729 */;
-import chunkDefault from "chunk" /* 9775 */;
-import _modDef10838 from "module_10838" /* 10838 */;
-import SoundButton from "SoundButton" /* 18251 */;
-import _modDef18258 from "module_18258" /* 18258 */;
+import PremiumUtilsDefault from "PremiumUtils" /* 2176 */;
+import Text_Text from "Text/Text" /* 5670 */;
+import ClockIcon from "ClockIcon" /* 5886 */;
+import GuildIcon from "GuildIcon" /* 6609 */;
+import SoundboardTypes from "SoundboardTypes" /* 6648 */;
+import FastListDefault from "FastList" /* 7342 */;
+import TrophyIcon from "TrophyIcon" /* 9335 */;
+import PremiumFeatureUpsellUtils from "PremiumFeatureUpsellUtils" /* 9957 */;
+import PremiumUpsellSectionDivider from "PremiumUpsellSectionDivider" /* 10878 */;
+import PremiumUpsellGradientBackground from "PremiumUpsellGradientBackground" /* 10879 */;
+import chunkDefault from "chunk" /* 10921 */;
+import _modDef10974 from "module_10974" /* 10974 */;
+import SoundButton from "SoundButton" /* 18418 */;
+import _modDef18425 from "module_18425" /* 18425 */;
 import noop from "module_19" /* 19 */;
 import UserStore from "UserStore" /* 1388 */;
 
@@ -59,13 +59,13 @@ function SoundPickerButtonRow(section) {
   } else {
     let result = !stateFromStores;
     if (!stateFromStores) {
-      result = tmp2(9653).isSoundboardSectionNitroLocked(channel.guild_id, section.category.categoryInfo);
-      const tmp2Result = tmp2(9653);
+      result = tmp2(9957).isSoundboardSectionNitroLocked(channel.guild_id, section.category.categoryInfo);
+      const tmp2Result = tmp2(9957);
     }
     c3 = result;
     const obj2 = { style: tmp.row, children: null };
     if (result) {
-      result = closure_7(tmp2(9729).PremiumUpsellGradientBackground, {});
+      result = closure_7(tmp2(10879).PremiumUpsellGradientBackground, {});
     }
     const items1 = [
       result,
@@ -95,12 +95,12 @@ function SoundPickerButtonRow(section) {
   let obj = section(504);
 }
 const View = fn(17).View;
-const SoundboardStyleConstants = fn(18245);
+const SoundboardStyleConstants = fn(18412);
 ({ SOUND_ROW_HORIZONTAL_PADDING, SOUNDS_PER_ROW: closure_6, SOUND_BUTTON_HEIGHT, SOUND_ROW_SPACING } = SoundboardStyleConstants);
 const jsxProd = fn(21);
 ({ jsx: metroImportDefault, jsxs: closure_8 } = jsxProd);
 let sum = SOUND_BUTTON_HEIGHT + 8;
-const createStyles = fn(5044);
+const createStyles = fn(5151);
 let obj = { row: { height: sum, display: "flex", flexDirection: "row", paddingHorizontal: SOUND_ROW_HORIZONTAL_PADDING }, sectionHeader: { flex: 1, display: "flex", flexDirection: "row", alignItems: "center", paddingTop: 16, paddingBottom: 8, backgroundColor: nativeDefault.colors.MOBILE_ACTIONSHEET_BACKGROUND, paddingHorizontal: SOUND_ROW_HORIZONTAL_PADDING }, sectionIcon: { height: 16, width: 16, borderRadius: 8, marginRight: 4 }, soundButtonNotFirst: { marginLeft: SOUND_ROW_SPACING } };
 let closure_10 = createStyles.createStyles(obj);
 let obj3 = { flex: 1, display: "flex", flexDirection: "row", alignItems: "center", paddingTop: 16, paddingBottom: 8, backgroundColor: nativeDefault.colors.MOBILE_ACTIONSHEET_BACKGROUND, paddingHorizontal: SOUND_ROW_HORIZONTAL_PADDING };
@@ -158,8 +158,8 @@ export const SoundboardSoundPickerList = noop.memo(function SoundboardSoundPicke
     START = END;
   }
   const currentUser = closure_10();
-  const fontScale = channel(5650).useFontScale();
-  let obj = channel(5650);
+  const fontScale = channel(5691).useFontScale();
+  let obj = channel(5691);
   const tmp3 = (function getFastListSectionsFromCategories(categories, arg1, fontScale) {
     items = [];
     const iter = categories[Symbol.iterator]();
@@ -301,10 +301,10 @@ export const SoundboardSoundPickerList = noop.memo(function SoundboardSoundPicke
         const obj3 = { size: GuildIcon.GuildIconSizes.XXSMALL_12, guild: tmp2.category.categoryInfo.guild, style: currentUser.sectionIcon };
         let tmp8Result = metroImportDefault(GuildIconDefault, obj3);
       } else if (SoundboardTypes.SoundboardSoundGridSectionType.DEFAULTS === type) {
-        const obj4 = { source: _modDef18258, style: currentUser.sectionIcon };
+        const obj4 = { source: _modDef18425, style: currentUser.sectionIcon };
         tmp8Result = metroImportDefault(native.Icon, obj4);
       } else if (SoundboardTypes.SoundboardSoundGridSectionType.FAVORITES === type) {
-        const obj5 = { source: _modDef10838, style: currentUser.sectionIcon };
+        const obj5 = { source: _modDef10974, style: currentUser.sectionIcon };
         tmp8Result = metroImportDefault(native.Icon, obj5);
       } else if (SoundboardTypes.SoundboardSoundGridSectionType.FREQUENTLY_USED === type) {
         const obj6 = { style: currentUser.sectionIcon };

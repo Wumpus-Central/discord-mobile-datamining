@@ -1,16 +1,16 @@
-// === Module 16050: HSVColorPicker ===
+// === Module 16197: HSVColorPicker ===
 
-// Module 16050 (HSVColorPicker)
-import _mod1655 from "module_1655" /* 1655 */;
-import SaturationValueColorPickerDefault from "SaturationValueColorPicker" /* 16051 */;
-import HuePickerDefault from "HuePicker" /* 16052 */;
+// Module 16197 (HSVColorPicker)
+import _mod1656 from "module_1656" /* 1656 */;
+import SaturationValueColorPickerDefault from "SaturationValueColorPicker" /* 16198 */;
+import HuePickerDefault from "HuePicker" /* 16199 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
 const View = fn(17).View;
 const jsxProd = fn(21);
 ({ jsx: closure_4, jsxs: hasOwnProperty } = jsxProd);
-const createStyles = fn(5044);
+const createStyles = fn(5151);
 let closure_6 = createStyles.createStyles({ hsvColorPicker: { alignItems: "center" } });
 const size = fn(2);
 const result = size.fileFinishedImporting("modules/color_picker/native/HSVColorPicker.tsx");
@@ -19,10 +19,10 @@ export default function HSVColorPicker(arg0) {
   ({ hue, saturation, value, onPanUpdate, onPanFinalize } = arg0);
   ({ saturationValuePickerStyle, saturationValueColorBoxStyle, saturationValueColorBoxInnerStyle, saturationValueSelectorStyle, huePickerStyle, hueColorBarInnerStyle, hueSliderStyle } = arg0);
   const tmp = closure_6();
-  const sharedValue = _mod1655.useSharedValue(0);
-  const sharedValue1 = _mod1655.useSharedValue(1);
+  const sharedValue = _mod1656.useSharedValue(0);
+  const sharedValue1 = _mod1656.useSharedValue(1);
   const obj4 = { style: tmp.hsvColorPicker, children: null };
-  const sharedValue2 = _mod1655.useSharedValue(1);
+  const sharedValue2 = _mod1656.useSharedValue(1);
   let tmp11 = hue;
   if (hue == null) {
     tmp11 = sharedValue;

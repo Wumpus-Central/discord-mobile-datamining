@@ -1,6 +1,6 @@
-// === Module 2148: EmbeddedActivitySupportedPlatforms ===
+// === Module 2149: EmbeddedActivitySupportedPlatforms ===
 
-// Module 2148 (EmbeddedActivitySupportedPlatforms)
+// Module 2149 (EmbeddedActivitySupportedPlatforms)
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("../discord_common/js/shared/shared-constants/EmbeddedActivitySupportedPlatforms.tsx");

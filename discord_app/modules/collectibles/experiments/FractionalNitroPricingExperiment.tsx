@@ -1,6 +1,6 @@
-// === Module 11649: FractionalNitroPricingExperiment ===
+// === Module 9461: FractionalNitroPricingExperiment ===
 
-// Module 11649 (FractionalNitroPricingExperiment)
+// Module 9461 (FractionalNitroPricingExperiment)
 import FractionalPremiumSKUs from "FractionalPremiumSKUs" /* 1074 */;
 import ApexExperiment from "ApexExperiment" /* 1452 */;
 import size from "module_2" /* 2 */;

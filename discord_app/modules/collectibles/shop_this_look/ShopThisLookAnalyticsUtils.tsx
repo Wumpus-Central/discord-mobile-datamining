@@ -1,9 +1,9 @@
-// === Module 14881: ShopThisLookAnalyticsUtils ===
+// === Module 15408: ShopThisLookAnalyticsUtils ===
 
-// Module 14881 (ShopThisLookAnalyticsUtils)
+// Module 15408 (ShopThisLookAnalyticsUtils)
 import Constants from "Constants" /* 1071 */;
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1257 */;
-import CollectiblesItemType from "CollectiblesItemType" /* 2114 */;
+import CollectiblesItemType from "CollectiblesItemType" /* 2115 */;
 import size from "module_2" /* 2 */;
 
 const AnalyticEvents = Constants.AnalyticEvents;

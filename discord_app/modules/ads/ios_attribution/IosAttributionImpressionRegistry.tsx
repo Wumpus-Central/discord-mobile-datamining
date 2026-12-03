@@ -1,9 +1,9 @@
-// === Module 9987: IosAttributionImpressionRegistry ===
+// === Module 9790: IosAttributionImpressionRegistry ===
 
-// Module 9987 (IosAttributionImpressionRegistry)
+// Module 9790 (IosAttributionImpressionRegistry)
 import LoggerDefault from "Logger" /* 3 */;
-import IosAttributionNativeModule from "IosAttributionNativeModule" /* 9985 */;
-import IosAttributionMetrics from "IosAttributionMetrics" /* 9989 */;
+import IosAttributionNativeModule from "IosAttributionNativeModule" /* 9788 */;
+import IosAttributionMetrics from "IosAttributionMetrics" /* 9792 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 
 require = fn;
@@ -337,9 +337,9 @@ let closure_11 = async function _getStoreKitCredential(arg0) {
   return iter;
 };
 let obj = {};
-let obj2 = { viewThroughSpec: { kind: fn(9988).IosAttributionFramework.AD_ATTRIBUTION_KIT } };
-obj[fn(9988).IosAttributionFramework.AD_ATTRIBUTION_KIT] = obj2;
-let obj3 = { kind: fn(9988).IosAttributionFramework.AD_ATTRIBUTION_KIT };
+let obj2 = { viewThroughSpec: { kind: fn(9791).IosAttributionFramework.AD_ATTRIBUTION_KIT } };
+obj[fn(9791).IosAttributionFramework.AD_ATTRIBUTION_KIT] = obj2;
+let obj3 = { kind: fn(9791).IosAttributionFramework.AD_ATTRIBUTION_KIT };
 let closure_4 = new LoggerDefault("IosAttribution");
 const map = new Map();
 const size = fn(2);

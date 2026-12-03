@@ -1,18 +1,18 @@
-// === Module 16312: BlockedUsersListV2 ===
+// === Module 16476: BlockedUsersListV2 ===
 
-// Module 16312 (BlockedUsersListV2)
+// Module 16476 (BlockedUsersListV2)
 import initialize from "initialize" /* 504 */;
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1112 */;
 import native from "native" /* 1187 */;
-import Text_Text from "Text/Text" /* 5635 */;
-import TableRowGroup from "TableRowGroup" /* 6141 */;
-import useAnalyticsLocations from "useAnalyticsLocations" /* 6380 */;
-import common_SafeAreaView from "common/SafeAreaView" /* 7481 */;
-import Blocked from "Blocked" /* 16313 */;
-import BlockedUserRowV2Default from "BlockedUserRowV2" /* 16317 */;
+import Text_Text from "Text/Text" /* 5670 */;
+import TableRowGroup from "TableRowGroup" /* 6847 */;
+import common_SafeAreaView from "common/SafeAreaView" /* 7524 */;
+import useAnalyticsLocations from "useAnalyticsLocations" /* 7566 */;
+import Blocked from "Blocked" /* 16477 */;
+import BlockedUserRowV2Default from "BlockedUserRowV2" /* 16481 */;
 import noop from "module_19" /* 19 */;
-import RelationshipStore from "RelationshipStore" /* 4986 */;
+import RelationshipStore from "RelationshipStore" /* 5093 */;
 
 const useAnalyticsLocationsDefault = useAnalyticsLocations;
 
@@ -48,7 +48,7 @@ function BlockedUsersList(userIds) {
 const ScrollView = fn(17).ScrollView;
 const jsxProd = fn(21);
 ({ jsx: hasOwnProperty, jsxs: closure_6 } = jsxProd);
-const createStyles = fn(5044);
+const createStyles = fn(5151);
 let obj2 = { list: { flex: 1, paddingTop: nativeDefault.space.PX_8, paddingHorizontal: nativeDefault.space.PX_16 }, sectionLabelStyle: null };
 let obj3 = { flex: 1, paddingTop: nativeDefault.space.PX_8, paddingHorizontal: nativeDefault.space.PX_16 };
 obj2.sectionLabelStyle = { marginTop: nativeDefault.space.PX_12, marginBottom: nativeDefault.space.PX_8 };

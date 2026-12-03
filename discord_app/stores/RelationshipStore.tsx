@@ -1,11 +1,11 @@
-// === Module 4986: RelationshipStore ===
+// === Module 5093: RelationshipStore ===
 
-// Module 4986 (RelationshipStore)
+// Module 5093 (RelationshipStore)
 import initializeDefault from "initialize" /* 504 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
-import GuildLeaderboardTypes from "GuildLeaderboardTypes" /* 4964 */;
+import GuildLeaderboardTypes from "GuildLeaderboardTypes" /* 5071 */;
 import _slicedToArray from "module_32" /* 32 */;
-import MessageRecord from "MessageRecord" /* 4987 */;
+import MessageRecord from "MessageRecord" /* 5094 */;
 import UserStore from "UserStore" /* 1388 */;
 
 require = fn;
@@ -96,7 +96,7 @@ let closure_15 = 0;
 const dependencyMap = {};
 let closure_17 = 0;
 let size = 0;
-let closure_20 = { friends: "t", blocked: "Symbol", ignored: "code", blockedOrIgnored: "accessible" };
+let closure_20 = { friends: "color", blocked: "data", ignored: "color", blockedOrIgnored: "Boolean" };
 const set3 = new Set();
 const map1 = new Map();
 const Store = initializeDefault.Store;

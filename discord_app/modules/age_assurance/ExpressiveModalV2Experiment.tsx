@@ -1,9 +1,9 @@
-// === Module 12552: ExpressiveModalV2Experiment ===
+// === Module 12300: ExpressiveModalV2Experiment ===
 
-// Module 12552 (ExpressiveModalV2Experiment)
+// Module 12300 (ExpressiveModalV2Experiment)
 import initialize from "initialize" /* 504 */;
-import SafetyHubUtils from "SafetyHubUtils" /* 7886 */;
-import SafetyHubStore from "SafetyHubStore" /* 7913 */;
+import SafetyHubUtils from "SafetyHubUtils" /* 7940 */;
+import SafetyHubStore from "SafetyHubStore" /* 7967 */;
 
 require = fn;
 const ApexExperiment = fn(1452);

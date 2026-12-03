@@ -1,6 +1,6 @@
-// === Module 14170: MediaViewerImprovementsExperiment ===
+// === Module 14487: MediaViewerImprovementsExperiment ===
 
-// Module 14170 (MediaViewerImprovementsExperiment)
+// Module 14487 (MediaViewerImprovementsExperiment)
 import ApexExperiment from "ApexExperiment" /* 1452 */;
 import size from "module_2" /* 2 */;
 

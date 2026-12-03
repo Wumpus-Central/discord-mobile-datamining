@@ -1,11 +1,11 @@
-// === Module 15127: GatewayCompressionHandler ===
+// === Module 15238: GatewayCompressionHandler ===
 
-// Module 15127 (GatewayCompressionHandler)
+// Module 15238 (GatewayCompressionHandler)
 import LoggerDefault from "Logger" /* 3 */;
-import ProcessArgs2 from "ProcessArgs" /* 7565 */;
-import GatewayZstdUtils from "GatewayZstdUtils" /* 15128 */;
-import NativeCompressionModule from "NativeCompressionModule" /* 15129 */;
-import _mod15130 from "module_15130" /* 15130 */;
+import ProcessArgs2 from "ProcessArgs" /* 6494 */;
+import GatewayZstdUtils from "GatewayZstdUtils" /* 15239 */;
+import NativeCompressionModule from "NativeCompressionModule" /* 15240 */;
+import _mod15241 from "module_15241" /* 15241 */;
 import size from "module_2" /* 2 */;
 
 const items = [];
@@ -88,7 +88,7 @@ prototype2["close"] = function close() {
 items.push(fn);
 const fn2 = (arg0) => {
   const tmp2 = new tmp(arg0, new.target, tmp, new.target);
-  tmp2._pako = _mod15130;
+  tmp2._pako = _mod15241;
   tmp2._usesZstd = false;
   tmp2._zstdDecoder = null;
   tmp2._zstdStream = null;
@@ -216,7 +216,7 @@ prototype3["handleFlushEnd"] = function handleFlushEnd(arg0) {
 items.push(fn2);
 const fn3 = () => {
   const applyArgumentsResult = HermesBuiltin.applyArguments(new.target, new.target);
-  applyArgumentsResult._pako = _mod15130;
+  applyArgumentsResult._pako = _mod15241;
   return applyArgumentsResult;
 };
 const prototype4 = fn3.prototype;

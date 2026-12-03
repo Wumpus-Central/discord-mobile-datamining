@@ -1,9 +1,9 @@
-// === Module 15961: isLeftBuilderPreviewFrame ===
+// === Module 16109: isLeftBuilderPreviewFrame ===
 
-// Module 15961 (isLeftBuilderPreviewFrame)
-import isConjureApplicationDefault from "isConjureApplication" /* 6946 */;
-import conjurePreviewSurface from "conjurePreviewSurface" /* 7678 */;
-import ConjureBuilderPreviewStore from "ConjureBuilderPreviewStore" /* 14748 */;
+// Module 16109 (isLeftBuilderPreviewFrame)
+import conjurePreviewSurface from "conjurePreviewSurface" /* 7728 */;
+import isConjureApplicationDefault from "isConjureApplication" /* 11994 */;
+import ConjureBuilderPreviewStore from "ConjureBuilderPreviewStore" /* 14839 */;
 
 require = fn;
 const size = fn(2);
@@ -16,6 +16,10 @@ export default function isLeftBuilderPreviewFrame(surface) {
   }
   if (result) {
     result = ConjureBuilderPreviewStore.getBuilderPreviewApplicationId() !== surface.applicationId;
+  }
+  if (result) {
+    result = conjurePreviewSurface.getConjureBuilderPreviewShownFrameId(surface.applicationId) === surface.id;
+    const tmpResult = conjurePreviewSurface;
   }
   return result;
 };

@@ -1,7 +1,7 @@
-// === Module 18235: VoicePanelDockStatusStore ===
+// === Module 18402: VoicePanelDockStatusStore ===
 
-// Module 18235 (VoicePanelDockStatusStore)
-import _mod4959 from "module_4959" /* 4959 */;
+// Module 18402 (VoicePanelDockStatusStore)
+import _mod5066 from "module_5066" /* 5066 */;
 import UserStore from "UserStore" /* 1388 */;
 
 require = fn;
@@ -68,7 +68,7 @@ export function useDockSubject(arg0) {
         moment = obj;
       }
     }
-  }, _mod4959.shallow);
+  }, _mod5066.shallow);
 }
 export function useDockHasStreamers(arg0) {
   closure_0 = arg0;

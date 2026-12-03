@@ -1,6 +1,6 @@
-// === Module 11490: ConjurePublishEvalCooldownStore ===
+// === Module 10632: ConjurePublishEvalCooldownStore ===
 
-// Module 11490 (ConjurePublishEvalCooldownStore)
+// Module 10632 (ConjurePublishEvalCooldownStore)
 import initializeDefault from "initialize" /* 504 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
 
@@ -45,6 +45,16 @@ obj = {
       flag = true;
     }
     return flag;
+  },
+  CONJURE_PUBLISH_EVAL_DISMISSED: function handleDismissed(arg0) {
+    obj = { submittedAt: null };
+    const obj2 = {};
+    ({ userId, projectId } = arg0);
+    const merged = Object.assign(obj.submittedAt);
+    const combined = "" + userId + ":" + projectId;
+    obj2[combined] = Date.now();
+    obj.submittedAt = obj2;
+    return true;
   }
 };
 const conjurePublishEvalCooldownStore = new ConjurePublishEvalCooldownStore(DispatcherDefault, obj);

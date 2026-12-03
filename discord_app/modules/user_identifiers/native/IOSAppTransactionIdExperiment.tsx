@@ -1,6 +1,6 @@
-// === Module 19781: IOSAppTransactionIdExperiment ===
+// === Module 19958: IOSAppTransactionIdExperiment ===
 
-// Module 19781 (IOSAppTransactionIdExperiment)
+// Module 19958 (IOSAppTransactionIdExperiment)
 import ApexExperiment from "ApexExperiment" /* 1452 */;
 import size from "module_2" /* 2 */;
 

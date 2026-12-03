@@ -1,12 +1,12 @@
-// === Module 9823: PremiumPerkGates ===
+// === Module 13690: PremiumPerkGates ===
 
-// Module 9823 (PremiumPerkGates)
+// Module 13690 (PremiumPerkGates)
 import PerksStateUtils from "PerksStateUtils" /* 1394 */;
 import user2 from "user" /* 1401 */;
-import PremiumTypeUtils from "PremiumTypeUtils" /* 2110 */;
-import FileSizeUtils from "FileSizeUtils" /* 5799 */;
-import NitroFileUploadExperiments from "NitroFileUploadExperiments" /* 8130 */;
-import ProductCatalog from "ProductCatalog" /* 9824 */;
+import PremiumTypeUtils from "PremiumTypeUtils" /* 2111 */;
+import FileSizeUtils from "FileSizeUtils" /* 5829 */;
+import NitroFileUploadExperiments from "NitroFileUploadExperiments" /* 6477 */;
+import ProductCatalog from "ProductCatalog" /* 13691 */;
 import PremiumConstants from "PremiumConstants" /* 1390 */;
 import size from "module_2" /* 2 */;
 
@@ -57,8 +57,8 @@ export function hasBoostDiscount(stateFromStores) {
 export function canUseAnimatedAvatar(user) {
   return ProductCatalog.canUserUse(user2.Perk.ANIMATED_AVATAR, user);
 }
-export function canInstallPremiumApplications(currentUser) {
-  return ProductCatalog.canUserUse(user2.Perk.INSTALL_PREMIUM_APPLICATIONS, currentUser);
+export function canInstallPremiumApplications(stateFromStores) {
+  return ProductCatalog.canUserUse(user2.Perk.INSTALL_PREMIUM_APPLICATIONS, stateFromStores);
 }
 export function canUseIncreasedMessageLength(currentUser) {
   return ProductCatalog.canUserUse(user2.Perk.INCREASED_MESSAGE_LENGTH, currentUser);
@@ -69,8 +69,8 @@ export function canUseIncreasedGuildCap(currentUser) {
 export function canRedeemPremiumPerks(currentUser) {
   return PremiumTypeUtils.isPremiumExactly(currentUser, React2.TIER_2);
 }
-export function canUsePremiumProfileCustomization(currentUser) {
-  return ProductCatalog.canUserUse(user2.Perk.PROFILE_PREMIUM_FEATURES, currentUser);
+export function canUsePremiumProfileCustomization(stateFromStores) {
+  return ProductCatalog.canUserUse(user2.Perk.PROFILE_PREMIUM_FEATURES, stateFromStores);
 }
 export function canUsePremiumAppIcons(currentUser) {
   return ProductCatalog.canUserUse(user2.Perk.APP_ICONS, currentUser);

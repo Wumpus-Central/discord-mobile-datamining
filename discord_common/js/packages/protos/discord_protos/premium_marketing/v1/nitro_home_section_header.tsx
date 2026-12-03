@@ -1,9 +1,9 @@
-// === Module 9210: nitro_home_section_header ===
+// === Module 9567: nitro_home_section_header ===
 
-// Module 9210 (nitro_home_section_header)
+// Module 9567 (nitro_home_section_header)
 import _mod1197 from "module_1197" /* 1197 */;
-import localized_string from "localized_string" /* 9170 */;
-import help_article from "help_article" /* 9171 */;
+import localized_string from "localized_string" /* 9527 */;
+import help_article from "help_article" /* 9528 */;
 import _slicedToArray from "module_32" /* 32 */;
 
 require = fn;

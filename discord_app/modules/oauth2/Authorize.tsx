@@ -1,14 +1,14 @@
-// === Module 5780: Authorize ===
+// === Module 5784: Authorize ===
 
-// Module 5780 (Authorize)
+// Module 5784 (Authorize)
 import BigFlagUtilsAll from "BigFlagUtils" /* 1083 */;
-import PermissionUtilsAll from "PermissionUtils" /* 4981 */;
-import QueryStringUtils from "QueryStringUtils" /* 5765 */;
-import scopes from "scopes" /* 5781 */;
-import OAuth2Scopes from "OAuth2Scopes" /* 5782 */;
-import keysSorter from "keysSorter" /* 5783 */;
-import ChannelStore from "ChannelStore" /* 4893 */;
-import SelectedGuildStore from "SelectedGuildStore" /* 5077 */;
+import PermissionUtilsAll from "PermissionUtils" /* 5088 */;
+import QueryStringUtils from "QueryStringUtils" /* 5770 */;
+import scopes from "scopes" /* 5785 */;
+import OAuth2Scopes from "OAuth2Scopes" /* 5786 */;
+import keysSorter from "keysSorter" /* 5787 */;
+import ChannelStore from "ChannelStore" /* 5000 */;
+import SelectedGuildStore from "SelectedGuildStore" /* 5184 */;
 
 require = fn;
 const Constants = fn(1071);

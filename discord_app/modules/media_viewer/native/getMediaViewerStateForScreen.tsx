@@ -1,7 +1,7 @@
-// === Module 14165: getMediaViewerStateForScreen ===
+// === Module 14482: getMediaViewerStateForScreen ===
 
-// Module 14165 (getMediaViewerStateForScreen)
-import MediaSourceUtil from "MediaSourceUtil" /* 8811 */;
+// Module 14482 (getMediaViewerStateForScreen)
+import MediaSourceUtil from "MediaSourceUtil" /* 8805 */;
 import size from "module_2" /* 2 */;
 
 let result = size.fileFinishedImporting("modules/media_viewer/native/getMediaViewerStateForScreen.tsx");

@@ -1,9 +1,9 @@
-// === Module 5082: matchPathCompat ===
+// === Module 5189: matchPathCompat ===
 
-// Module 5082 (matchPathCompat)
-import _mod5083 from "module_5083" /* 5083 */;
+// Module 5189 (matchPathCompat)
+import _mod5190 from "module_5190" /* 5190 */;
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/routing/matchPathCompat.tsx");
 
-export const matchPath = _mod5083.matchPath;
+export const matchPath = _mod5190.matchPath;

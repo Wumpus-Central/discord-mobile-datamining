@@ -1,19 +1,19 @@
-// === Module 13448: ChatInputGuardLurking ===
+// === Module 13201: ChatInputGuardLurking ===
 
-// Module 13448 (ChatInputGuardLurking)
+// Module 13201 (ChatInputGuardLurking)
 import preloaded_user_settings from "preloaded_user_settings" /* 1196 */;
-import AppAnalyticsUtilsDefault from "AppAnalyticsUtils" /* 6014 */;
-import GuildActionCreatorsDefault from "GuildActionCreators" /* 6992 */;
-import JoinGuildRefusedError from "JoinGuildRefusedError" /* 6996 */;
-import GuildDiscoveryUtilsAll from "GuildDiscoveryUtils" /* 8936 */;
-import HubProgressActionCreators from "HubProgressActionCreators" /* 10442 */;
-import showChannelFollowingActionSheet from "showChannelFollowingActionSheet" /* 11768 */;
+import AppAnalyticsUtilsDefault from "AppAnalyticsUtils" /* 5533 */;
+import GuildActionCreatorsDefault from "GuildActionCreators" /* 6539 */;
+import JoinGuildRefusedError from "JoinGuildRefusedError" /* 6543 */;
+import GuildDiscoveryUtilsAll from "GuildDiscoveryUtils" /* 8895 */;
+import HubProgressActionCreators from "HubProgressActionCreators" /* 10509 */;
+import showChannelFollowingActionSheet from "showChannelFollowingActionSheet" /* 11398 */;
 import noop from "module_19" /* 19 */;
-import LurkingStore from "LurkingStore" /* 4977 */;
-import ChannelStore from "ChannelStore" /* 4893 */;
+import LurkingStore from "LurkingStore" /* 5084 */;
+import ChannelStore from "ChannelStore" /* 5000 */;
 
 require = fn;
-const TextAreaCta = fn(12969).TextAreaCta;
+const TextAreaCta = fn(12716).TextAreaCta;
 const Constants = fn(1071);
 ({ AnalyticEvents: closure_8, JoinGuildSources: closure_9 } = Constants);
 const jsx = fn(21).jsx;
@@ -82,8 +82,8 @@ export default noop.memo(function ChatInputGuardLurking(channel) {
     const intl11 = tmp2(1112).intl;
     obj2.buttonPrimaryText = intl11.string(tmp2(1112).t.RLch70);
     obj2.buttonPrimaryOnPress = callback2;
-    let tmp15Result = jsx(guildId(13440), { type: "button-action", message: null, buttonSecondaryText: null, buttonSecondaryOnPress: null, buttonPrimaryText: null, buttonPrimaryOnPress: null });
-    const tmp14 = guildId(13440);
+    let tmp15Result = jsx(guildId(13194), { type: "button-action", message: null, buttonSecondaryText: null, buttonSecondaryOnPress: null, buttonPrimaryText: null, buttonPrimaryOnPress: null });
+    const tmp14 = guildId(13194);
   } else {
     if (null != pendingGameProfileReturn) {
       let obj3 = { type: "button-action", message: null, buttonSecondaryText: null, buttonSecondaryOnPress: null, buttonSecondaryLoading: null, buttonPrimaryText: null, buttonPrimaryOnPress: null };
@@ -123,8 +123,8 @@ export default noop.memo(function ChatInputGuardLurking(channel) {
       obj9.buttonPrimaryText = intl2.string(tmp2(1112).t.RLch70);
       obj9.buttonPrimaryOnPress = callback2;
     }
-    tmp15Result = jsx(guildId(13440), obj9);
-    const tmp17 = guildId(13440);
+    tmp15Result = jsx(guildId(13194), obj9);
+    const tmp17 = guildId(13194);
   }
   return tmp15Result;
 });

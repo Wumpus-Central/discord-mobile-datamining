@@ -1,8 +1,8 @@
-// === Module 7041: AuthBackgroundArt ===
+// === Module 6595: AuthBackgroundArt ===
 
-// Module 7041 (AuthBackgroundArt)
-import timing_timing from "timing/timing" /* 5254 */;
-import timingPresets from "timingPresets" /* 5257 */;
+// Module 6595 (AuthBackgroundArt)
+import timing_timing from "timing/timing" /* 5696 */;
+import timingPresets from "timingPresets" /* 6597 */;
 import noop from "module_19" /* 19 */;
 
 const require = globalThis.__r;
@@ -24,13 +24,13 @@ const size = fn(2);
 let result = size.fileFinishedImporting("modules/auth/native/components/atoms/AuthBackgroundArt.tsx");
 
 export default noop.memo(function AuthBackgroundArt() {
-  const tmp3 = sharedValue(7042)();
+  const tmp3 = sharedValue(6596)();
   _require = tmp3;
   let num = 0;
   if ("square" === tmp3) {
     num = 1;
   }
-  sharedValue = require("module_1655").useSharedValue(num);
+  sharedValue = require("module_1656").useSharedValue(num);
   items = [tmp3, sharedValue];
   const effect = noop.useEffect(() => {
     let num = 0;
@@ -39,7 +39,7 @@ export default noop.memo(function AuthBackgroundArt() {
     }
     const result = sharedValue.set(timing_timing.withTiming(num, timingPresets.timingStandard));
   }, items);
-  let obj = require("module_1655");
+  let obj = require("module_1656");
   const items1 = [closure_9, sharedValue];
   _require = undefined;
   [tmp7, tmp8] = items1;
@@ -54,19 +54,19 @@ export default noop.memo(function AuthBackgroundArt() {
   AuthBackgroundArtTsx1.__workletHash = 5771106652293;
   AuthBackgroundArtTsx1.__initData = tmp7;
   const obj2 = { style: container.container, pointerEvents: "none", accessible: false, accessibilityElementsHidden: true, importantForAccessibility: "no-hide-descendants", children: null };
-  const animatedStyle = require("module_1655").useAnimatedStyle(AuthBackgroundArtTsx1);
+  const animatedStyle = require("module_1656").useAnimatedStyle(AuthBackgroundArtTsx1);
   const obj3 = { backgroundImageSource: null, backgroundImageCover: true };
-  const tmp4Result = require("module_1655");
-  obj3.backgroundImageSource = sharedValue(7046);
-  const items3 = [closure_6(sharedValue(7043), obj3), ];
+  const tmp4Result = require("module_1656");
+  obj3.backgroundImageSource = sharedValue(6601);
+  const items3 = [closure_6(sharedValue(6598), obj3), ];
   const obj4 = { style: null, children: null };
   const items4 = [StyleSheet.absoluteFill, animatedStyle];
   obj4.style = items4;
   const obj5 = { backgroundImageSource: null, backgroundImageCover: true };
-  const tmpResult = sharedValue(7043);
-  obj5.backgroundImageSource = sharedValue(7047);
-  obj4.children = closure_6(sharedValue(7043), obj5);
-  items3[1] = closure_6(sharedValue(1655).View, obj4);
+  const tmpResult = sharedValue(6598);
+  obj5.backgroundImageSource = sharedValue(6602);
+  obj4.children = closure_6(sharedValue(6598), obj5);
+  items3[1] = closure_6(sharedValue(1656).View, obj4);
   obj2.children = items3;
   return closure_7(View, obj2);
 });

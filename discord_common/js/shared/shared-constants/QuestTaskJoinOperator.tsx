@@ -1,6 +1,6 @@
-// === Module 8371: QuestTaskJoinOperator ===
+// === Module 9602: QuestTaskJoinOperator ===
 
-// Module 8371 (QuestTaskJoinOperator)
+// Module 9602 (QuestTaskJoinOperator)
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("../discord_common/js/shared/shared-constants/QuestTaskJoinOperator.tsx");
