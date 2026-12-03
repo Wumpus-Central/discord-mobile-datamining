@@ -176,8 +176,8 @@ export function instrumentOpenAiClient(arg0, arg1) {
                       obj9.op = str(tmp2[2]).getSpanOperation(tmp2);
                       obj9.attributes = closure_129_1;
                       obj5.startSpanManual(obj9, (() => {
-                        closure_0 = closure_2(/* F143031 */ function() { ... });
-                        return /* F143032 */ function() { ... };
+                        closure_0 = closure_2(/* F143859 */ function() { ... });
+                        return /* F143860 */ function() { ... };
                       })());
                       let obj7 = str(tmp2[2]);
                     }
@@ -189,8 +189,8 @@ export function instrumentOpenAiClient(arg0, arg1) {
                     obj10.op = str(tmp2[2]).getSpanOperation(tmp2);
                     obj10.attributes = closure_129_1;
                     obj2.startSpan(obj10, (() => {
-                      closure_0 = closure_2(/* F143033 */ function() { ... });
-                      return /* F143034 */ function() { ... };
+                      closure_0 = closure_2(/* F143861 */ function() { ... });
+                      return /* F143862 */ function() { ... };
                     })());
                     let obj4 = str(tmp2[2]);
                   }
@@ -298,7 +298,7 @@ export function instrumentOpenAiClient(arg0, arg1) {
                                       let obj5 = str(tmp2[5]);
                                       obj9.op = str(tmp2[2]).getSpanOperation(tmp2);
                                       obj9.attributes = closure_129_1;
-                                      obj5.startSpanManual(obj9, (/* F141551 */ function() { ... })());
+                                      obj5.startSpanManual(obj9, (/* F142370 */ function() { ... })());
                                       let obj7 = str(tmp2[2]);
                                     }
                                     let obj = str(tmp2[2]);
@@ -308,7 +308,7 @@ export function instrumentOpenAiClient(arg0, arg1) {
                                     let obj2 = str(tmp2[5]);
                                     obj10.op = str(tmp2[2]).getSpanOperation(tmp2);
                                     obj10.attributes = closure_129_1;
-                                    obj2.startSpan(obj10, (/* F141552 */ function() { ... })());
+                                    obj2.startSpan(obj10, (/* F142371 */ function() { ... })());
                                     let obj4 = str(tmp2[2]);
                                   }
                                 } catch (tmp40) {
@@ -354,7 +354,7 @@ export function instrumentOpenAiClient(arg0, arg1) {
                                             closure_0 = [...arguments];
                                             c3 = 0;
                                             c4 = 0;
-                                            const iter = (/* F136596 */ function*() { ... })();
+                                            const iter = (/* F137379 */ function*() { ... })();
                                             iter.next();
                                             return iter;
                                           });
@@ -388,7 +388,7 @@ export function instrumentOpenAiClient(arg0, arg1) {
                                                           closure_1 = methodPath;
                                                           closure_2 = self;
                                                           closure_3 = closure_1_1;
-                                                          closure_2_2(/* F122183 */ function() { ... });
+                                                          closure_2_2(/* F122892 */ function() { ... });
                                                           function instrumentedMethod() { ... }
                                                         }
                                                         return instrumentedMethod;

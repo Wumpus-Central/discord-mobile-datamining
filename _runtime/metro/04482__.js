@@ -3,9 +3,9 @@ import registerAsset from "01118__.js";
 
 export default registerAsset.registerAsset({
   __packager_asset: true,
-  httpServerLocation: "/assets/.cache/intl/bW9kdWxlcy9pbnRlbGxpZ2VuY2VfbGF5ZXIvc2VhcmNo",
+  httpServerLocation: "/assets/modules/voice_channel_apps",
   scales: [1],
-  hash: "70a5ffab2df8152ebc5652349bee030a",
-  name: "hr.messages.70a5ffab2df8152ebc5652349bee030a.compiled.messages",
+  hash: "ca7c02c6161e21c214b1c1c8fec19b73",
+  name: "VoiceChannelApps.compiled.messages",
   type: "jsona",
 });

@@ -3,11 +3,11 @@ import registerAsset from "01118__.js";
 
 export default registerAsset.registerAsset({
   __packager_asset: true,
-  httpServerLocation: "/assets/images/native/premium/activated",
-  width: 302,
-  height: 42,
+  httpServerLocation: "/assets/design/components/Icon/native/redesign/generated/images",
+  width: 24,
+  height: 24,
   scales: [2, 3],
-  hash: "180afb9edd1653ca63d752893222f1c8",
-  name: "img_plan_activated",
+  hash: "89f7dd41fa8b5bbc58e4a48619a1a1a9",
+  name: "XLargeBoldIcon",
   type: "png",
 });

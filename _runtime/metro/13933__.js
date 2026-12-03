@@ -3,11 +3,11 @@ import registerAsset from "01118__.js";
 
 export default registerAsset.registerAsset({
   __packager_asset: true,
-  httpServerLocation: "/assets/images/native/premium/logos",
-  width: 134,
-  height: 56,
+  httpServerLocation: "/assets/images/native/gifting",
+  width: 50,
+  height: 50,
   scales: [2, 3],
-  hash: "5491d41ca2212b1f11c074c452801d84",
-  name: "img_discord_nitro_logo_centered_dark",
+  hash: "0e301977f4efaa448130147d6cf50520",
+  name: "img_premium_basic_icon",
   type: "png",
 });

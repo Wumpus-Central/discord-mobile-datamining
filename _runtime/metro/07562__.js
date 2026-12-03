@@ -1,0 +1,13 @@
+// _runtime/metro/07562__.js
+import registerAsset from "01118__.js";
+
+export default registerAsset.registerAsset({
+  __packager_asset: true,
+  httpServerLocation: "/assets/images/native/icons",
+  width: 16,
+  height: 16,
+  scales: [2, 3],
+  hash: "caac2b07bc236ca13298daea751700e3",
+  name: "ic_arrow_down",
+  type: "png",
+});

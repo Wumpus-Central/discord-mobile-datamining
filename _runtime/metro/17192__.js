@@ -1,7 +1,13 @@
 // _runtime/metro/17192__.js
-const require = globalThis.__r;
+import registerAsset from "01118__.js";
 
-const require = arg1;
-const dependencyMap = arg6;
-
-export const WebView = require("WebView").WebView;
+export default registerAsset.registerAsset({
+  __packager_asset: true,
+  httpServerLocation: "/assets/design/components/Icon/native/redesign/generated/images",
+  width: 24,
+  height: 24,
+  scales: [2, 3],
+  hash: "db35345983d690e62cbfaf36e7ceaebb",
+  name: "EmojiSquintingFaceWithTongueIcon",
+  type: "png",
+});

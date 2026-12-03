@@ -1,13 +1,48 @@
 // _runtime/metro/07130__.js
-import registerAsset from "01118__.js";
+import _objectWithoutProperties from "00109__objectWithoutProperties.js";
+import noop_mod from "00019__.js";
 
-export default registerAsset.registerAsset({
-  __packager_asset: true,
-  httpServerLocation: "/assets/design/components/Icon/native/redesign/generated/images",
-  width: 24,
-  height: 24,
-  scales: [2, 3],
-  hash: "aa3bf5fde9af21e55dfd8368b9aaaf36",
-  name: "TextControllerIcon",
-  type: "png",
-});
+let closure_2 = ["focusHook", "scrollEventsHandlersHook", "enableFooterMarginAdjustment"];
+let noop = fn(19);
+const forwardRef = noop.forwardRef;
+({ useMemo: closure_6, memo } = noop);
+let noop = noop_mod;
+const jsx = fn(21).jsx;
+try {
+  const FlashList = fn(7131);
+  const memoResult = memo(
+    forwardRef((focusHook, ref) => {
+      focusHook = focusHook.focusHook;
+      const scrollEventsHandlersHook = focusHook.scrollEventsHandlersHook;
+      const enableFooterMarginAdjustment = focusHook.enableFooterMarginAdjustment;
+      closure_6(() => {
+        if (!FlashList) {
+          throw "You need to install FlashList first, `yarn install @shopify/flash-list`";
+        }
+      }, []);
+      items = [focusHook, scrollEventsHandlersHook, enableFooterMarginAdjustment];
+      const tmp = _objectWithoutProperties(focusHook, enableFooterMarginAdjustment);
+      let merged = Object.assign(tmp);
+      return (
+        <FlashList.FlashList
+          ref={ref}
+          renderScrollComponent={closure_6(
+            () =>
+              forwardRef((arg0, ref) => {
+                const merged = Object.assign(arg0, Object.assign({ data: 0 }));
+                const obj = { ref };
+                const merged1 = Object.assign(merged);
+                obj.focusHook = focusHook;
+                obj.scrollEventsHandlersHook = scrollEventsHandlersHook;
+                obj.enableFooterMarginAdjustment = enableFooterMarginAdjustment;
+                return jsx(focusHook(scrollEventsHandlersHook[4]), { ref });
+              }),
+            items,
+          )}
+        />
+      );
+    }),
+  );
+  exports.default = memoResult;
+  exports.BottomSheetFlashList = memoResult;
+} catch (err) {}

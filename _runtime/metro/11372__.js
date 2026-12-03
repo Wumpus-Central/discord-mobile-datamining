@@ -7,7 +7,7 @@ export default registerAsset.registerAsset({
   width: 24,
   height: 24,
   scales: [2, 3],
-  hash: "70ec4d21f0658b5914c9170f9e0a91d6",
-  name: "TvIcon",
+  hash: "ce5302624e28acc38af07d238a4e16fe",
+  name: "BellZIcon",
   type: "png",
 });

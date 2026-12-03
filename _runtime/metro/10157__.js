@@ -3,11 +3,11 @@ import registerAsset from "01118__.js";
 
 export default registerAsset.registerAsset({
   __packager_asset: true,
-  httpServerLocation: "/assets/modules/video_calls/native/images",
+  httpServerLocation: "/assets/images/native/icons",
   width: 24,
   height: 24,
   scales: [2, 3],
-  hash: "a2b44ab2faf9e7aa1dac11a1e1d9c4d6",
-  name: "fullscreen",
+  hash: "3ffa9ed06dd765a4e4cda0729a10c2e1",
+  name: "ic_information_filled_24px",
   type: "png",
 });

@@ -3,9 +3,9 @@ import registerAsset from "01118__.js";
 
 export default registerAsset.registerAsset({
   __packager_asset: true,
-  httpServerLocation: "/assets/.cache/intl/bW9kdWxlcy9vdmVybGF5L3dlYi92Mw==",
+  httpServerLocation: "/assets/modules/premium/file_upload",
   scales: [1],
-  hash: "3becf3d00ba28354918c80437d0b26da",
-  name: "pt-BR.messages.3becf3d00ba28354918c80437d0b26da.compiled.messages",
+  hash: "067cc61b07694832d125fc742ff0cca3",
+  name: "Heron.compiled.messages",
   type: "jsona",
 });

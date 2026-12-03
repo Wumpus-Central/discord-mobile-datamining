@@ -1,16 +1,13 @@
 // _runtime/metro/07391__.js
-import GestureHandlerRefContext from "../07364_GestureHandlerRefContext.js";
-import noop from "00019__.js";
+import registerAsset from "01118__.js";
 
-require = arg1;
-
-export function useGestureHandlerRef() {
-  const context = noop.useContext(GestureHandlerRefContext.GestureHandlerRefContext);
-  if (undefined === context) {
-    const _Error = Error;
-    const error = new Error("Couldn't find a ref for gesture handler. Are you inside a screen in Stack?");
-    throw error;
-  } else {
-    return context;
-  }
-}
+export default registerAsset.registerAsset({
+  __packager_asset: true,
+  httpServerLocation: "/assets/images/platforms",
+  width: 255,
+  height: 255,
+  scales: [1],
+  hash: "f42a65d76bbabdff3fd54cfb0d130cfb",
+  name: "img_account_sync_bluesky_white",
+  type: "png",
+});

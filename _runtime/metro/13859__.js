@@ -3,11 +3,11 @@ import registerAsset from "01118__.js";
 
 export default registerAsset.registerAsset({
   __packager_asset: true,
-  httpServerLocation: "/assets/design/components/Icon/native/redesign/generated/images",
-  width: 24,
-  height: 24,
+  httpServerLocation: "/assets/design/components/Illustration/native/redesign/generated/images",
+  width: 48,
+  height: 48,
   scales: [2, 3],
-  hash: "01cd25a11a733a16463d72c98cca83b7",
-  name: "CloudIcon",
+  hash: "375e827d318b23a5d1a3b7afbb840275",
+  name: "tier_0_48px_darker",
   type: "png",
 });

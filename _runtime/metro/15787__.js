@@ -1,4 +1,7 @@
 // _runtime/metro/15787__.js
-import _mod15788 from "15788__.js";
-
-export default (arg0) => _mod15788(arg0.length);
+Object.defineProperty(Intl, "Locale", {
+  value: fn(15788).Locale,
+  writable: true,
+  enumerable: false,
+  configurable: true,
+});

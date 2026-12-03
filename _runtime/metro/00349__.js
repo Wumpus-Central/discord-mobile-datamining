@@ -65,7 +65,7 @@ class ScrollView {
       constructResult = obj.apply(self, items);
     }
     tmp3Result = tmp3(self, constructResult);
-    f121856 = tmp3Result;
+    f122565 = tmp3Result;
     tmp3Result._scrollAnimatedValueAttachment = null;
     map = new Map();
     tmp3Result._stickyHeaderRefs = map;
@@ -85,11 +85,11 @@ class ScrollView {
     tmp3Result._subscriptionKeyboardDidShow = null;
     tmp3Result._subscriptionKeyboardDidHide = null;
     tmp3Result.state = { layoutHeight: null };
-    tmp3Result.getScrollResponder = () => f121856;
-    tmp3Result.getScrollableNode = () => renderElement.findNodeHandle(f121856.getNativeScrollRef());
-    tmp3Result.getInnerViewNode = () => renderElement.findNodeHandle(f121856._innerView.nativeInstance);
-    tmp3Result.getInnerViewRef = () => f121856._innerView.nativeInstance;
-    tmp3Result.getNativeScrollRef = () => f121856._scrollView.nativeInstance;
+    tmp3Result.getScrollResponder = () => f122565;
+    tmp3Result.getScrollableNode = () => renderElement.findNodeHandle(f122565.getNativeScrollRef());
+    tmp3Result.getInnerViewNode = () => renderElement.findNodeHandle(f122565._innerView.nativeInstance);
+    tmp3Result.getInnerViewRef = () => f122565._innerView.nativeInstance;
+    tmp3Result.getNativeScrollRef = () => f122565._scrollView.nativeInstance;
     tmp3Result.scrollTo = (num, arg1, arg2) => {
       if (typeof num === "number") {
         x = arg1;
@@ -100,7 +100,7 @@ class ScrollView {
       } else if (num) {
         ({ y, x, animated } = num);
       }
-      const nativeScrollRef = f121856.getNativeScrollRef();
+      const nativeScrollRef = f122565.getNativeScrollRef();
       if (null != nativeScrollRef) {
         const obj = _modDef350;
         if (!x) {
@@ -116,14 +116,14 @@ class ScrollView {
       if (animated) {
         animated = animated.animated;
       }
-      const nativeScrollRef = f121856.getNativeScrollRef();
+      const nativeScrollRef = f122565.getNativeScrollRef();
       if (null != nativeScrollRef) {
         _modDef350.scrollToEnd(nativeScrollRef, false !== animated);
         const tmp2 = false !== animated;
       }
     };
     tmp3Result.flashScrollIndicators = () => {
-      const nativeScrollRef = f121856.getNativeScrollRef();
+      const nativeScrollRef = f122565.getNativeScrollRef();
       if (null != nativeScrollRef) {
         const result = _modDef350.flashScrollIndicators(nativeScrollRef);
       }
@@ -133,23 +133,23 @@ class ScrollView {
       if (!arg1) {
         num = 0;
       }
-      f121856._additionalScrollOffset = num;
-      f121856._preventNegativeScrollOffset = _preventNegativeScrollOffset;
-      if (null != f121856._innerView.nativeInstance) {
+      f122565._additionalScrollOffset = num;
+      f122565._preventNegativeScrollOffset = _preventNegativeScrollOffset;
+      if (null != f122565._innerView.nativeInstance) {
         if (typeof measureLayout === "number") {
           const obj = _modDef68;
           const tmp4 = nullthrowsDefault;
           obj.measureLayout(
             measureLayout,
-            tmp4(renderElement.findNodeHandle(f121856)),
-            f121856._textInputFocusError,
-            f121856._inputMeasureAndScrollToKeyboard,
+            tmp4(renderElement.findNodeHandle(f122565)),
+            f122565._textInputFocusError,
+            f122565._inputMeasureAndScrollToKeyboard,
           );
         } else {
           measureLayout.measureLayout(
-            f121856._innerView.nativeInstance,
-            f121856._inputMeasureAndScrollToKeyboard,
-            f121856._textInputFocusError,
+            f122565._innerView.nativeInstance,
+            f122565._inputMeasureAndScrollToKeyboard,
+            f122565._textInputFocusError,
           );
         }
       }
@@ -157,13 +157,13 @@ class ScrollView {
     tmp3Result.scrollResponderZoomTo = (animated, arg1) => {
       _modDef38(false, "zoomToRect is not implemented");
       if ("animated" in animated) {
-        f121856._animated = animated.animated;
+        f122565._animated = animated.animated;
         delete tmp[tmp2];
       } else if (undefined !== arg1) {
         const _console = console;
         console.warn("`scrollResponderZoomTo` `animated` argument is deprecated. Use `options.animated` instead");
       }
-      const nativeScrollRef = f121856.getNativeScrollRef();
+      const nativeScrollRef = f122565.getNativeScrollRef();
       if (null != nativeScrollRef) {
         _modDef350.zoomToRect(nativeScrollRef, animated, false !== arg1);
         const tmp3Result = _modDef350;
@@ -178,19 +178,19 @@ class ScrollView {
         const _setTimeout = setTimeout;
         const timerId = setTimeout(() => {
           if (typeof scrollTextInputIntoVisibleRect === "function") {
-            if (null != f121856._keyboardMetrics) {
-              screenY = f121856._keyboardMetrics.screenY;
+            if (null != f122565._keyboardMetrics) {
+              screenY = f122565._keyboardMetrics.screenY;
             }
-            const sum = closure_0 - screenY + closure_1 + f121856._additionalScrollOffset;
+            const sum = closure_0 - screenY + closure_1 + f122565._additionalScrollOffset;
             let bound = sum;
-            if (true === f121856._preventNegativeScrollOffset) {
+            if (true === f122565._preventNegativeScrollOffset) {
               const _Math = Math;
               bound = Math.max(0, sum);
             }
             const point = { x: 0, y: bound, animated: true };
-            f121856.scrollTo(point);
-            f121856._additionalScrollOffset = 0;
-            f121856._preventNegativeScrollOffset = false;
+            f122565.scrollTo(point);
+            f122565._additionalScrollOffset = 0;
+            f122565._preventNegativeScrollOffset = false;
           } else {
             throw new TypeError("Trying to call a non-function");
           }
@@ -212,29 +212,29 @@ class ScrollView {
       }
     };
     tmp3Result._handleScroll = (arg0) => {
-      f121856._observedScrollSinceBecomingResponder = true;
-      if (f121856.props.onScroll) {
+      f122565._observedScrollSinceBecomingResponder = true;
+      if (f122565.props.onScroll) {
         const props = tmp.props;
         props.onScroll(arg0);
       }
     };
     tmp3Result._handleLayout = (nativeEvent) => {
-      if (true === f121856.props.invertStickyHeaders) {
+      if (true === f122565.props.invertStickyHeaders) {
         const obj2 = { layoutHeight: nativeEvent.nativeEvent.layout.height };
-        f121856.setState(obj2);
+        f122565.setState(obj2);
       }
-      if (f121856.props.onLayout) {
-        const props = f121856.props;
+      if (f122565.props.onLayout) {
+        const props = f122565.props;
         props.onLayout(nativeEvent);
       }
     };
     tmp3Result._handleContentOnLayout = (arg0) => {
-      if (f121856.props.onContentSizeChange) {
-        const props = f121856.props;
+      if (f122565.props.onContentSizeChange) {
+        const props = f122565.props;
         props.onContentSizeChange(tmp, tmp2);
       }
     };
-    f121856 = (arg0) => arg0;
+    f122565 = (arg0) => arg0;
     closure_1 = undefined;
     obj1 = {
       getForwardingRef: c2(closure_4[29])((arg0) => {
@@ -242,7 +242,7 @@ class ScrollView {
         return (nativeInstance) => {
           let tmp = null;
           if (null != nativeInstance) {
-            tmp = f121856(nativeInstance);
+            tmp = f122565(nativeInstance);
           }
           obj3.nativeInstance = nativeInstance;
           obj3.publicInstance = tmp;
@@ -260,18 +260,18 @@ class ScrollView {
     };
     closure_1 = obj1;
     tmp3Result._innerView = obj1;
-    f121856 = (arg0) =>
+    f122565 = (arg0) =>
       Object.assign(arg0, {
-        getScrollResponder: f121856.getScrollResponder,
-        getScrollableNode: f121856.getScrollableNode,
-        getInnerViewNode: f121856.getInnerViewNode,
-        getInnerViewRef: f121856.getInnerViewRef,
-        getNativeScrollRef: f121856.getNativeScrollRef,
-        scrollTo: f121856.scrollTo,
-        scrollToEnd: f121856.scrollToEnd,
-        flashScrollIndicators: f121856.flashScrollIndicators,
-        scrollResponderZoomTo: f121856.scrollResponderZoomTo,
-        scrollResponderScrollNativeHandleToKeyboard: f121856.scrollResponderScrollNativeHandleToKeyboard,
+        getScrollResponder: f122565.getScrollResponder,
+        getScrollableNode: f122565.getScrollableNode,
+        getInnerViewNode: f122565.getInnerViewNode,
+        getInnerViewRef: f122565.getInnerViewRef,
+        getNativeScrollRef: f122565.getNativeScrollRef,
+        scrollTo: f122565.scrollTo,
+        scrollToEnd: f122565.scrollToEnd,
+        flashScrollIndicators: f122565.flashScrollIndicators,
+        scrollResponderZoomTo: f122565.scrollResponderZoomTo,
+        scrollResponderScrollNativeHandleToKeyboard: f122565.scrollResponderScrollNativeHandleToKeyboard,
       });
     closure_1 = undefined;
     obj4 = {
@@ -280,7 +280,7 @@ class ScrollView {
         return (nativeInstance) => {
           let tmp = null;
           if (null != nativeInstance) {
-            tmp = f121856(nativeInstance);
+            tmp = f122565(nativeInstance);
           }
           obj3.nativeInstance = nativeInstance;
           obj3.publicInstance = tmp;
@@ -299,63 +299,63 @@ class ScrollView {
     closure_1 = obj4;
     tmp3Result._scrollView = obj4;
     tmp3Result.scrollResponderKeyboardWillShow = (endCoordinates) => {
-      f121856._keyboardMetrics = endCoordinates.endCoordinates;
-      if (f121856.props.onKeyboardWillShow) {
-        const props = f121856.props;
+      f122565._keyboardMetrics = endCoordinates.endCoordinates;
+      if (f122565.props.onKeyboardWillShow) {
+        const props = f122565.props;
         props.onKeyboardWillShow(endCoordinates);
       }
     };
     tmp3Result.scrollResponderKeyboardWillHide = (arg0) => {
-      f121856._keyboardMetrics = null;
-      if (f121856.props.onKeyboardWillHide) {
+      f122565._keyboardMetrics = null;
+      if (f122565.props.onKeyboardWillHide) {
         const props = tmp.props;
         props.onKeyboardWillHide(arg0);
       }
     };
     tmp3Result.scrollResponderKeyboardDidShow = (endCoordinates) => {
-      f121856._keyboardMetrics = endCoordinates.endCoordinates;
-      if (f121856.props.onKeyboardDidShow) {
-        const props = f121856.props;
+      f122565._keyboardMetrics = endCoordinates.endCoordinates;
+      if (f122565.props.onKeyboardDidShow) {
+        const props = f122565.props;
         props.onKeyboardDidShow(endCoordinates);
       }
     };
     tmp3Result.scrollResponderKeyboardDidHide = (arg0) => {
-      f121856._keyboardMetrics = null;
-      if (f121856.props.onKeyboardDidHide) {
+      f122565._keyboardMetrics = null;
+      if (f122565.props.onKeyboardDidHide) {
         const props = tmp.props;
         props.onKeyboardDidHide(arg0);
       }
     };
     tmp3Result._handleMomentumScrollBegin = (arg0) => {
       const _performance = ScrollView.performance;
-      f121856._lastMomentumScrollBeginTime = _performance.now();
-      if (f121856.props.onMomentumScrollBegin) {
-        const props = f121856.props;
+      f122565._lastMomentumScrollBeginTime = _performance.now();
+      if (f122565.props.onMomentumScrollBegin) {
+        const props = f122565.props;
         const result = props.onMomentumScrollBegin(arg0);
       }
     };
     tmp3Result._handleMomentumScrollEnd = (arg0) => {
       _modDef351.endScroll();
       const _performance = ScrollView.performance;
-      f121856._lastMomentumScrollEndTime = _performance.now();
-      if (f121856.props.onMomentumScrollEnd) {
-        const props = f121856.props;
+      f122565._lastMomentumScrollEndTime = _performance.now();
+      if (f122565.props.onMomentumScrollEnd) {
+        const props = f122565.props;
         props.onMomentumScrollEnd(arg0);
       }
     };
     tmp3Result._handleScrollBeginDrag = (arg0) => {
       _modDef351.beginScroll();
-      if ("on-drag" === f121856.props.keyboardDismissMode) {
+      if ("on-drag" === f122565.props.keyboardDismissMode) {
         dismissKeyboardDefault();
       }
-      if (f121856.props.onScrollBeginDrag) {
-        const props = f121856.props;
+      if (f122565.props.onScrollBeginDrag) {
+        const props = f122565.props;
         props.onScrollBeginDrag(arg0);
       }
     };
     tmp3Result._handleScrollEndDrag = (nativeEvent) => {
       const velocity = nativeEvent.nativeEvent.velocity;
-      let _isAnimatingResult = f121856._isAnimating();
+      let _isAnimatingResult = f122565._isAnimating();
       if (!_isAnimatingResult) {
         let tmp3 = velocity;
         if (velocity) {
@@ -367,53 +367,53 @@ class ScrollView {
       if (!_isAnimatingResult) {
         _modDef351.endScroll();
       }
-      if (f121856.props.onScrollEndDrag) {
-        const props = f121856.props;
+      if (f122565.props.onScrollEndDrag) {
+        const props = f122565.props;
         props.onScrollEndDrag(nativeEvent);
       }
     };
     tmp3Result._isAnimating = () => {
       const _performance = ScrollView.performance;
       return (
-        _performance.now() - f121856._lastMomentumScrollEndTime < 16 ||
-        f121856._lastMomentumScrollEndTime < f121856._lastMomentumScrollBeginTime
+        _performance.now() - f122565._lastMomentumScrollEndTime < 16 ||
+        f122565._lastMomentumScrollEndTime < f122565._lastMomentumScrollBeginTime
       );
     };
     tmp3Result._handleResponderGrant = (arg0) => {
-      f121856._observedScrollSinceBecomingResponder = false;
-      if (f121856.props.onResponderGrant) {
-        const props = f121856.props;
+      f122565._observedScrollSinceBecomingResponder = false;
+      if (f122565.props.onResponderGrant) {
+        const props = f122565.props;
         props.onResponderGrant(arg0);
       }
-      f121856._becameResponderWhileAnimating = f121856._isAnimating();
+      f122565._becameResponderWhileAnimating = f122565._isAnimating();
     };
     tmp3Result._handleResponderReject = () => {};
     tmp3Result._handleResponderRelease = (nativeEvent) => {
-      f121856._isTouching = 0 !== nativeEvent.nativeEvent.touches.length;
-      if (f121856.props.onResponderRelease) {
-        const props = f121856.props;
+      f122565._isTouching = 0 !== nativeEvent.nativeEvent.touches.length;
+      if (f122565.props.onResponderRelease) {
+        const props = f122565.props;
         props.onResponderRelease(nativeEvent);
       }
       if (typeof nativeEvent.target !== "number") {
         const result = _modDef144.currentlyFocusedInput();
         let _becameResponderWhileAnimating = null == result;
         if (!_becameResponderWhileAnimating) {
-          _becameResponderWhileAnimating = true === f121856.props.keyboardShouldPersistTaps;
+          _becameResponderWhileAnimating = true === f122565.props.keyboardShouldPersistTaps;
         }
         if (!_becameResponderWhileAnimating) {
-          _becameResponderWhileAnimating = "always" === f121856.props.keyboardShouldPersistTaps;
+          _becameResponderWhileAnimating = "always" === f122565.props.keyboardShouldPersistTaps;
         }
         if (!_becameResponderWhileAnimating) {
-          _becameResponderWhileAnimating = !f121856._keyboardIsDismissible();
+          _becameResponderWhileAnimating = !f122565._keyboardIsDismissible();
         }
         if (!_becameResponderWhileAnimating) {
           _becameResponderWhileAnimating = nativeEvent.target === result;
         }
         if (!_becameResponderWhileAnimating) {
-          _becameResponderWhileAnimating = f121856._observedScrollSinceBecomingResponder;
+          _becameResponderWhileAnimating = f122565._observedScrollSinceBecomingResponder;
         }
         if (!_becameResponderWhileAnimating) {
-          _becameResponderWhileAnimating = f121856._becameResponderWhileAnimating;
+          _becameResponderWhileAnimating = f122565._becameResponderWhileAnimating;
         }
         if (!_becameResponderWhileAnimating) {
           _modDef144.blurTextInput(result);
@@ -421,17 +421,17 @@ class ScrollView {
         }
       }
     };
-    tmp3Result._handleResponderTerminationRequest = () => !f121856._observedScrollSinceBecomingResponder;
+    tmp3Result._handleResponderTerminationRequest = () => !f122565._observedScrollSinceBecomingResponder;
     tmp3Result._handleScrollShouldSetResponder = () =>
-      true !== f121856.props.disableScrollViewPanResponder && f121856._isTouching;
+      true !== f122565.props.disableScrollViewPanResponder && f122565._isTouching;
     tmp3Result._handleStartShouldSetResponder = (target) => {
-      if (true === f121856.props.disableScrollViewPanResponder) {
+      if (true === f122565.props.disableScrollViewPanResponder) {
         return false;
       } else {
-        let tmp4 = "handled" !== f121856.props.keyboardShouldPersistTaps;
+        let tmp4 = "handled" !== f122565.props.keyboardShouldPersistTaps;
         const result = _modDef144.currentlyFocusedInput();
         if (!tmp4) {
-          tmp4 = !f121856._keyboardIsDismissible();
+          tmp4 = !f122565._keyboardIsDismissible();
         }
         if (!tmp4) {
           tmp4 = target.target === result;
@@ -440,12 +440,12 @@ class ScrollView {
       }
     };
     tmp3Result._handleStartShouldSetResponderCapture = (target) => {
-      if (f121856._isAnimating()) {
+      if (f122565._isAnimating()) {
         return true;
-      } else if (true === f121856.props.disableScrollViewPanResponder) {
+      } else if (true === f122565.props.disableScrollViewPanResponder) {
         return false;
       } else {
-        const keyboardShouldPersistTaps = f121856.props.keyboardShouldPersistTaps;
+        const keyboardShouldPersistTaps = f122565.props.keyboardShouldPersistTaps;
         let tmp = !keyboardShouldPersistTaps;
         if (keyboardShouldPersistTaps) {
           tmp = "never" === keyboardShouldPersistTaps;
@@ -453,12 +453,12 @@ class ScrollView {
         target = target.target;
         let tmp3 = typeof target !== "number";
         if (typeof target !== "number") {
-          const result = f121856._softKeyboardIsDetached();
+          const result = f122565._softKeyboardIsDetached();
           let tmp8 = !result;
           if (!result) {
             let isTextInputResult = !tmp;
             if (tmp) {
-              isTextInputResult = !f121856._keyboardIsDismissible();
+              isTextInputResult = !f122565._keyboardIsDismissible();
             }
             if (!isTextInputResult) {
               isTextInputResult = null == target.target;
@@ -486,16 +486,16 @@ class ScrollView {
       return isTextInputResult;
     };
     tmp3Result._softKeyboardIsDetached = () => {
-      let tmp = null != f121856._keyboardMetrics;
+      let tmp = null != f122565._keyboardMetrics;
       if (tmp) {
-        tmp = 0 === f121856._keyboardMetrics.height;
+        tmp = 0 === f122565._keyboardMetrics.height;
       }
       return tmp;
     };
     tmp3Result._keyboardEventsAreUnreliable = () => get_VersionDefault.Version < 30;
     tmp3Result._handleTouchEnd = (nativeEvent) => {
-      f121856._isTouching = 0 !== nativeEvent.nativeEvent.touches.length;
-      const keyboardShouldPersistTaps = f121856.props.keyboardShouldPersistTaps;
+      f122565._isTouching = 0 !== nativeEvent.nativeEvent.touches.length;
+      const keyboardShouldPersistTaps = f122565.props.keyboardShouldPersistTaps;
       let tmp = !keyboardShouldPersistTaps;
       if (keyboardShouldPersistTaps) {
         tmp = "never" === keyboardShouldPersistTaps;
@@ -505,33 +505,33 @@ class ScrollView {
         _modDef144.blurTextInput(result);
         const tmp2Result = _modDef144;
       }
-      if (f121856.props.onTouchEnd) {
-        const props = f121856.props;
+      if (f122565.props.onTouchEnd) {
+        const props = f122565.props;
         props.onTouchEnd(nativeEvent);
       }
       tmp5 =
         null != result &&
         nativeEvent.target !== result &&
-        f121856._softKeyboardIsDetached() &&
-        f121856._keyboardIsDismissible() &&
+        f122565._softKeyboardIsDetached() &&
+        f122565._keyboardIsDismissible() &&
         tmp;
     };
     tmp3Result._handleTouchCancel = (arg0) => {
-      f121856._isTouching = false;
-      if (f121856.props.onTouchCancel) {
+      f122565._isTouching = false;
+      if (f122565.props.onTouchCancel) {
         const props = tmp.props;
         props.onTouchCancel(arg0);
       }
     };
     tmp3Result._handleTouchStart = (arg0) => {
-      f121856._isTouching = true;
-      if (f121856.props.onTouchStart) {
+      f122565._isTouching = true;
+      if (f122565.props.onTouchStart) {
         const props = tmp.props;
         props.onTouchStart(arg0);
       }
     };
     tmp3Result._handleTouchMove = (arg0) => {
-      if (f121856.props.onTouchMove) {
+      if (f122565.props.onTouchMove) {
         const props = tmp.props;
         props.onTouchMove(arg0);
       }

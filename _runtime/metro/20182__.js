@@ -3,11 +3,11 @@ import registerAsset from "01118__.js";
 
 export default registerAsset.registerAsset({
   __packager_asset: true,
-  httpServerLocation: "/assets/images/native/guild_settings/community_settings",
-  width: 88,
-  height: 80,
+  httpServerLocation: "/assets/images/native/empties",
+  width: 272,
+  height: 130,
   scales: [2, 3],
-  hash: "0b8a6fa235bbde823695fe5cdeccf7e4",
-  name: "channel_setup_light",
+  hash: "73bc70235c9f49d70c996bc5036e22a8",
+  name: "empty_server_settings_audit_log_dark",
   type: "png",
 });

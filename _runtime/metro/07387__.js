@@ -1,13 +1,13 @@
 // _runtime/metro/07387__.js
-import _mod17 from "00017__.js";
+import registerAsset from "01118__.js";
 
-const Platform = _mod17.Platform;
-
-export function getShadowStyle(color) {
-  let shadowColor = color.color;
-  ({ offset, radius, opacity } = color);
-  if (shadowColor === undefined) {
-    shadowColor = "#000";
-  }
-  return { shadowOffset, shadowRadius, shadowColor, shadowOpacity };
-}
+export default registerAsset.registerAsset({
+  __packager_asset: true,
+  httpServerLocation: "/assets/images/platforms",
+  width: 255,
+  height: 255,
+  scales: [1],
+  hash: "74748dfcc94ad61e313c4e70aacf64f7",
+  name: "img_account_sync_battlenet_white",
+  type: "png",
+});

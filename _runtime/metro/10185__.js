@@ -3,11 +3,11 @@ import registerAsset from "01118__.js";
 
 export default registerAsset.registerAsset({
   __packager_asset: true,
-  httpServerLocation: "/assets/images/native/icons",
-  width: 24,
-  height: 24,
+  httpServerLocation: "/assets/modules/premium/native/images/perks",
+  width: 300,
+  height: 175,
   scales: [2, 3],
-  hash: "877b669478b361f2484dc85d8ff27057",
-  name: "ic_warning_24px",
+  hash: "7e68c2960201e89a20761843ca26d40b",
+  name: "super_reaction",
   type: "png",
 });

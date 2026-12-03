@@ -1,13 +1,19 @@
 // _runtime/metro/07120__.js
-import registerAsset from "01118__.js";
+import _mod19 from "00019__.js";
+import _mod6900 from "06900__.js";
 
-export default registerAsset.registerAsset({
-  __packager_asset: true,
-  httpServerLocation: "/assets/design/components/Icon/native/redesign/generated/images",
-  width: 24,
-  height: 24,
-  scales: [2, 3],
-  hash: "50398ad483a7c69d1d35b3cb9c9b7bde",
-  name: "ForumSpoilerIcon",
-  type: "png",
-});
+_mod19.useCallback;
+
+export function useBottomSheetContentSizeSetter() {
+  const bottomSheetInternal = _mod6900.useBottomSheetInternal();
+  const enableDynamicSizing = bottomSheetInternal.enableDynamicSizing;
+  const animatedContentHeight = bottomSheetInternal.animatedContentHeight;
+  const obj2 = { setContentSize: null };
+  items = [enableDynamicSizing, animatedContentHeight];
+  obj2.setContentSize = useCallback((arg0) => {
+    if (enableDynamicSizing) {
+      const result = animatedContentHeight.set(arg0);
+    }
+  }, items);
+  return obj2;
+}

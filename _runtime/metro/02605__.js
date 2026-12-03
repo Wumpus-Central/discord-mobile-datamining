@@ -3,9 +3,9 @@ import registerAsset from "01118__.js";
 
 export default registerAsset.registerAsset({
   __packager_asset: true,
-  httpServerLocation: "/assets/.cache/intl/bW9kdWxlcy9nb19saXZl",
+  httpServerLocation: "/assets/modules/collectibles/web",
   scales: [1],
-  hash: "d5c9201b5d59debfcddeffefede24edc",
-  name: "lt.messages.d5c9201b5d59debfcddeffefede24edc.compiled.messages",
+  hash: "84f7d9cdf2bf301df423f836e8247433",
+  name: "CollectiblesSearchBar.compiled.messages",
   type: "jsona",
 });

@@ -3,9 +3,9 @@ import registerAsset from "01118__.js";
 
 export default registerAsset.registerAsset({
   __packager_asset: true,
-  httpServerLocation: "/assets/modules/guild_settings/server_monetization/tags/web",
+  httpServerLocation: "/assets/.cache/intl/bW9kdWxlcy9ndWlsZF9zcGFjZQ==",
   scales: [1],
-  hash: "c3685a2fecec4fcf3399bcc8edd129b0",
-  name: "GuildSettingsTags.compiled.messages",
+  hash: "f23ace40eb7b3e2d9899acdd28eb6452",
+  name: "fi.messages.f23ace40eb7b3e2d9899acdd28eb6452.compiled.messages",
   type: "jsona",
 });

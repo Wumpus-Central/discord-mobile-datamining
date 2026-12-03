@@ -1,37 +1,11 @@
 // _runtime/metro/05131__.js
-import _mod17 from "00017__.js";
-import _modAll65 from "00065__.js";
+import registerAsset from "01118__.js";
 
-const Platform = _mod17.Platform;
-
-export function getHostComponent(RiveView, arg1) {
-  closure_0 = arg1;
-  if (null == _modAll65) {
-    const _Error = Error;
-    const error = new Error("NativeComponentRegistry is not available on android!");
-    throw error;
-  } else {
-    return _modAll65.get(RiveView, () => {
-      const tmp = closure_0();
-      const validAttributes = tmp.validAttributes;
-      (function wrapValidAttributes(validAttributes) {
-        const keys = Object.keys(validAttributes);
-        for (const item10009 of keys) {
-          let obj = {
-            diff(arg0, arg1) {
-              return arg0 !== arg1;
-            },
-            process(arg0) {
-              return arg0;
-            },
-          };
-          arg0[item10009] = obj;
-          continue;
-        }
-        return validAttributes;
-      })(validAttributes);
-      tmp.validAttributes = validAttributes;
-      return tmp;
-    });
-  }
-}
+export default registerAsset.registerAsset({
+  __packager_asset: true,
+  httpServerLocation: "/assets/images/burst_reactions/mobile",
+  scales: [1],
+  hash: "d3b1a93b6c403640de12e8cae649e581",
+  name: "SuperReactions_Mobile_BlackHoles_v1",
+  type: "lottiejson",
+});

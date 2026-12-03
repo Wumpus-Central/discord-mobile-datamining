@@ -3,9 +3,9 @@ import registerAsset from "01118__.js";
 
 export default registerAsset.registerAsset({
   __packager_asset: true,
-  httpServerLocation: "/assets/design/components/LottieIcon/native/generated/lotties",
+  httpServerLocation: "/assets/../discord_common/js/shared/animations/app/gifts/standard/box",
   scales: [1],
-  hash: "a421bef75ae00154373ea36b10c7c903",
-  name: "Camera",
-  type: "lottie",
+  hash: "d938ae2bdc6f4f682225e84931c5e62e",
+  name: "box-idle",
+  type: "lottiejson",
 });

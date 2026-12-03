@@ -1,5 +1,4 @@
 // _runtime/metro/08033__.js
-import _modDef7971 from "07971__.js";
 import _classCallCheck from "00041__classCallCheck.js";
 import _createClass from "00042__createClass.js";
 import c3 from "00093__possibleConstructorReturn.js";
@@ -7,7 +6,7 @@ import _getPrototypeOf from "../00095__getPrototypeOf.js";
 import _inherits from "../00098__inherits.js";
 import noop from "00019__.js";
 
-const Pattern = importDefault;
+const Defs = importDefault;
 function _isNativeReflectConstruct() {
   try {
     const _Boolean = Boolean;
@@ -27,12 +26,12 @@ function _isNativeReflectConstruct() {
   } catch (err) {}
 }
 const jsx = fn(21).jsx;
-class Pattern {
+class Defs {
   constructor() {
     self = this;
-    tmp = c2(this, Pattern);
+    tmp = c2(this, Defs);
     tmp2 = closure_4;
-    obj = closure_4(Pattern);
+    obj = closure_4(Defs);
     tmp3 = closure_3;
     if (closure_6()) {
       tmp7 = globalThis;
@@ -47,64 +46,15 @@ class Pattern {
     return tmp3(self, constructResult);
   }
 }
-_inherits(Pattern, _modDef7971);
+_inherits(Defs, fn(19).Component);
 const entry = {
   key: "render",
   value: function render() {
-    const self = this;
-    const props = this.props;
-    ({ patternTransform, patternUnits, patternContentUnits } = props);
-    ({ transform, id, x, y, width, height, children, viewBox, preserveAspectRatio } = props);
-    if (!patternTransform) {
-      patternTransform = transform;
-    }
-    if (!patternTransform) {
-      patternTransform = props;
-    }
-    const tmp3Result = Pattern(7955)(patternTransform);
-    const size = {
-      x,
-      y,
-      width,
-      height,
-      name: id,
-      matrix: tmp3Result,
-      patternTransform: tmp3Result,
-      patternUnits: null,
-      patternContentUnits: null,
-    };
-    let num = patternUnits;
-    if (patternUnits) {
-      num = Pattern(8025)[patternUnits];
-    }
-    if (!num) {
-      num = 0;
-    }
-    size.patternUnits = num;
-    let num2 = 1;
-    if (patternContentUnits) {
-      num2 = Pattern(8025)[patternContentUnits];
-    }
-    size.patternContentUnits = num2;
-    const obj = {
-      ref(arg0) {
-        return self.refMethod(arg0);
-      },
-    };
-    const tmp3 = Pattern(7955);
-    const merged = Object.assign(size);
-    const merged1 = Object.assign(Pattern(7960)({ viewBox, preserveAspectRatio }));
-    obj.children = children;
-    return jsx(Pattern(8034), {
-      ref(arg0) {
-        return self.refMethod(arg0);
-      },
-    });
+    return jsx(Defs(8034), { children: this.props.children });
   },
 };
 const items = [entry];
-const importDefaultResultResult = _createClass(Pattern, items);
-importDefaultResultResult.displayName = "Pattern";
-importDefaultResultResult.defaultProps = { x: "0%", y: "0%", width: "100%", height: "100%" };
+const importDefaultResultResult = _createClass(Defs, items);
+importDefaultResultResult.displayName = "Defs";
 
 export default importDefaultResultResult;

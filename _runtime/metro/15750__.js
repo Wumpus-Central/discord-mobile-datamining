@@ -1,11 +1,13 @@
 // _runtime/metro/15750__.js
-import _mod15751 from "15751__.js";
+import registerAsset from "01118__.js";
 
-export default (arg0) => {
-  if (_mod15751(arg0)) {
-    const tmp4 = new TypeError("Can't call method on " + arg0);
-    throw tmp4;
-  } else {
-    return arg0;
-  }
-};
+export default registerAsset.registerAsset({
+  __packager_asset: true,
+  httpServerLocation: "/assets/images/native/status",
+  width: 36,
+  height: 24,
+  scales: [2, 3],
+  hash: "48a492306912f6e40271e3f606596ed0",
+  name: "StatusVROnline",
+  type: "png",
+});

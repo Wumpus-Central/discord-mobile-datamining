@@ -1,91 +1,77 @@
 // _runtime/metro/05420__.js
-import resolveInternalConfigProps from "../05375_resolveInternalConfigProps.js";
+import cloneArrayBuffer from "../05421_cloneArrayBuffer.js";
+import cloneDataView from "../05422_cloneDataView.js";
+import cloneTypedArray from "../05423_cloneTypedArray.js";
+import cloneRegExp from "../05424_cloneRegExp.js";
+import _mod5425 from "05425__.js";
 
-const require = globalThis.__r;
-
-require = arg1;
-let dependencyMap = arg6;
-
-export function useComposedGesture(type) {
-  _require = type;
-  const substr = [...arguments].slice();
-  const flatMapResult = substr.flatMap((type) => {
-    if (obj.isComposedGesture(type)) {
-      if (type.type === closure_0) {
-        let gestures = type.gestures;
-      }
-      return gestures;
-    }
-    gestures = [type];
-    obj = resolveInternalConfigProps;
-  });
-  dependencyMap = flatMapResult;
-  const flatMapResult1 = flatMapResult.flatMap((handlerTags) => {
-    if (obj.isComposedGesture(handlerTags)) {
-      handlerTags = handlerTags.handlerTags;
-    } else {
-      handlerTags = [];
-      handlerTags[0] = handlerTags.handlerTag;
-    }
-    return handlerTags;
-  });
-  if (obj2.containsDuplicates(flatMapResult1)) {
-    const _Error2 = Error;
-    const error = new Error(tmp2(5308).tagMessage("Each gesture can be used only once in the gesture composition."));
-    throw error;
-  } else {
-    let obj = {
-      shouldUseReanimatedDetector: flatMapResult.some((config) => config.config.shouldUseReanimatedDetector),
-      dispatchesAnimatedEvents: flatMapResult.some((config) => config.config.dispatchesAnimatedEvents),
-    };
-    if (obj.shouldUseReanimatedDetector) {
-      if (obj.dispatchesAnimatedEvents) {
-        const _Error = Error;
-        const error1 = new Error(
-          tmp2(5308).tagMessage("Composed gestures cannot use both Reanimated and Animated events at the same time."),
-        );
-        throw error1;
-      }
-    }
-    const Reanimated = tmp2(5348).Reanimated;
-    let composedEventHandler;
-    if (Reanimated != null) {
-      composedEventHandler = Reanimated.useComposedEventHandler(
-        flatMapResult.map((detectorCallbacks) => detectorCallbacks.detectorCallbacks.reanimatedEventHandler || null),
-      );
-    }
-    const found = flatMapResult.filter(
-      (detectorCallbacks) => undefined !== detectorCallbacks.detectorCallbacks.animatedEventHandler,
-    );
-    let animatedEventHandler;
-    if (found.length > 0) {
-      animatedEventHandler = found[0].detectorCallbacks.animatedEventHandler;
-    }
-    const obj3 = {
-      handlerTags: flatMapResult1,
-      type,
-      config: obj,
-      detectorCallbacks: null,
-      externalSimultaneousHandlers: null,
-      gestures: null,
-    };
-    const obj4 = {
-      jsEventHandler(arg0) {
-        for (const item10007 of c1) {
-          if (item10007.detectorCallbacks.jsEventHandler) {
-            let detectorCallbacks = tmp.detectorCallbacks;
-            let jsEventHandlerResult = detectorCallbacks.jsEventHandler(arg0);
-          }
-          continue;
-        }
-      },
-      reanimatedEventHandler: composedEventHandler,
-      animatedEventHandler,
-    };
-    obj3.detectorCallbacks = obj4;
-    obj3.externalSimultaneousHandlers = [];
-    obj3.gestures = flatMapResult;
-    return obj3;
+export default function initCloneByTag(arg0, arg1, arg2) {
+  const constructor = arg0.constructor;
+  switch (arg1) {
+    case "[object ArrayBuffer]":
+      return cloneArrayBuffer(arg0);
+    case "[object Boolean]":
+      let tmp20 = +arg0;
+      let constructor1 = new constructor(tmp20);
+      return constructor1;
+    case "[object Date]":
+      tmp20 = +arg0;
+      constructor1 = new constructor(tmp20);
+      return constructor1;
+    case "[object DataView]":
+      return cloneDataView(arg0, arg2);
+    case "[object Float32Array]":
+      let tmp16 = cloneTypedArray;
+      let tmp16Result = tmp16(arg0, arg2);
+      return tmp16Result;
+    case "[object Float64Array]":
+      tmp16 = cloneTypedArray;
+      tmp16Result = tmp16(arg0, arg2);
+      return tmp16Result;
+    case "[object Int8Array]":
+      tmp16 = cloneTypedArray;
+      tmp16Result = tmp16(arg0, arg2);
+      return tmp16Result;
+    case "[object Int16Array]":
+      tmp16 = cloneTypedArray;
+      tmp16Result = tmp16(arg0, arg2);
+      return tmp16Result;
+    case "[object Int32Array]":
+      tmp16 = cloneTypedArray;
+      tmp16Result = tmp16(arg0, arg2);
+      return tmp16Result;
+    case "[object Uint8Array]":
+      tmp16 = cloneTypedArray;
+      tmp16Result = tmp16(arg0, arg2);
+      return tmp16Result;
+    case "[object Uint8ClampedArray]":
+      tmp16 = cloneTypedArray;
+      tmp16Result = tmp16(arg0, arg2);
+      return tmp16Result;
+    case "[object Uint16Array]":
+      tmp16 = cloneTypedArray;
+      tmp16Result = tmp16(arg0, arg2);
+      return tmp16Result;
+    case "[object Uint32Array]":
+      tmp16 = cloneTypedArray;
+      tmp16Result = tmp16(arg0, arg2);
+      return tmp16Result;
+    case "[object Map]":
+      let constructor2 = new constructor();
+      return constructor2;
+    case "[object Set]":
+      constructor2 = new constructor();
+      return constructor2;
+    case "[object Number]":
+      let constructor3 = new constructor(arg0);
+      return constructor3;
+    case "[object String]":
+      constructor3 = new constructor(arg0);
+      return constructor3;
+    case "[object RegExp]":
+      return cloneRegExp(arg0);
+    case "[object Symbol]":
+      return _mod5425(arg0);
+    default:
   }
-  obj2 = require("resolveInternalConfigProps");
 }

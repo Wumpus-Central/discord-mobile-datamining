@@ -1,38 +1,33 @@
 // _runtime/metro/01961__.js
-import _mod1668 from "01668__.js";
-import _mod1708 from "01708__.js";
+import _mod1669 from "01669__.js";
+import _mod1709 from "01709__.js";
 
-let items = [
+const items = [
   {
-    code: "(function setNativePropsNative_Pnpm_setNativePropsNativeTs1(animatedRef,updates){let[RuntimeKind,logger,processColorsInProps]=this.__closure;if(globalThis.__RUNTIME_KIND===RuntimeKind.ReactNative){logger.warn('setNativeProps() can only be used on the UI runtime.');return;}const shadowNodeWrapper=animatedRef.value;processColorsInProps(updates);global._updateProps([{shadowNodeWrapper:shadowNodeWrapper,updates:updates}]);})",
+    code: "(function setGestureStateNative_Pnpm_setGestureStateNativeTs1(handlerTag,newState){let[RuntimeKind,logger]=this.__closure;if(globalThis.__RUNTIME_KIND===RuntimeKind.ReactNative){logger.warn('You can not use setGestureState in non-worklet function.');return;}global._setGestureState(handlerTag,newState);})",
   },
-  _mod1708.RuntimeKind,
-  _mod1668.logger,
-  _mod1668.processColorsInProps,
+  _mod1709.RuntimeKind,
+  _mod1669.logger,
 ];
 let c0;
 let c1;
-let c2;
-[tmp2, tmp3, tmp4, tmp5] = items;
-let setNativePropsJest = function setNativePropsNative(value, updates) {
+[tmp2, tmp3, tmp4] = items;
+let setGestureStateJest = function setGestureStateNative(arg0, arg1) {
   if (globalThis.__RUNTIME_KIND !== _undefined.ReactNative) {
-    _undefined3(updates);
-    const obj = { shadowNodeWrapper: value.value, updates };
-    items = [obj];
-    _undefined._updateProps(items);
+    _undefined._setGestureState(arg0, arg1);
   } else {
-    _undefined2.warn("setNativeProps() can only be used on the UI runtime.");
+    _undefined2.warn("You can not use setGestureState in non-worklet function.");
   }
 };
-const items1 = [tmp3, tmp4, tmp5];
-setNativePropsJest.__closure = items1;
-setNativePropsJest.__workletHash = 9620176991482;
-setNativePropsJest.__initData = tmp2;
-if (_mod1668.IS_JEST) {
-  setNativePropsJest = function setNativePropsJest() {
-    const logger = _undefined2(_undefined3[1]).logger;
-    logger.warn("setNativeProps() is not supported with Jest.");
+const items1 = [tmp3, tmp4];
+setGestureStateJest.__closure = items1;
+setGestureStateJest.__workletHash = 10884479007598;
+setGestureStateJest.__initData = tmp2;
+if (_mod1669.IS_JEST) {
+  setGestureStateJest = function setGestureStateJest() {
+    const logger = _undefined2(1669).logger;
+    logger.warn("setGestureState() cannot be used with Jest.");
   };
 }
 
-export const setNativeProps = setNativePropsJest;
+export const setGestureState = setGestureStateJest;

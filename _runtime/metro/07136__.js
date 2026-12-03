@@ -1,13 +1,9 @@
 // _runtime/metro/07136__.js
-import registerAsset from "01118__.js";
+import _mod7137 from "07137__.js";
+import _mod7138 from "07138__.js";
+import _mod7139 from "07139__.js";
+import _mod7141 from "07141__.js";
 
-export default registerAsset.registerAsset({
-  __packager_asset: true,
-  httpServerLocation: "/assets/design/components/Icon/native/redesign/generated/images",
-  width: 24,
-  height: 24,
-  scales: [2, 3],
-  hash: "fd096310d044f29ce2db7e98b6b0b4d7",
-  name: "AppsLockIcon",
-  type: "png",
-});
+export default function _slicedToArray(arg0, arg1) {
+  return _mod7137(arg0) || _mod7138(arg0, arg1) || _mod7139(arg0, arg1) || _mod7141();
+}

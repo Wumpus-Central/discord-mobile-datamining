@@ -1,13 +1,23 @@
 // _runtime/metro/15789__.js
-import _mod15790 from "15790__.js";
+const weakMap = new WeakMap();
 
-export default (arg0) => {
-  let num = 0;
-  {
-    num = 0;
-    if (0 !== tmp) {
-      num = _mod15790(tmp);
-    }
+export default function getInternalSlots(arg0, arg1) {
+  items = arg1;
+  if (undefined === arg1) {
+    items = [];
   }
-  return num;
-};
+  value = weakMap.get(arg0);
+  if (!value) {
+    const _Object = Object;
+    const obj2 = Object.create(
+      null,
+      items.reduce((acc, item) => {
+        acc[item] = { enumerable: false, writable: true, configurable: true };
+        return acc;
+      }, {}),
+    );
+    const result = weakMap.set(arg0, obj2);
+    value = obj2;
+  }
+  return value;
+}

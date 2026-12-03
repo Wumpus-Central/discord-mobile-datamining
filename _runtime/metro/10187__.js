@@ -3,11 +3,11 @@ import registerAsset from "01118__.js";
 
 export default registerAsset.registerAsset({
   __packager_asset: true,
-  httpServerLocation: "/assets/images/native/icons",
-  width: 24,
-  height: 24,
+  httpServerLocation: "/assets/modules/premium/native/images/perks",
+  width: 300,
+  height: 175,
   scales: [2, 3],
-  hash: "fbf405dd501ff5f4ce99f5ceed43f6b1",
-  name: "ic_headset_deafened_24px",
+  hash: "7d09a15a2a5682035199dcfee2a26d08",
+  name: "badge",
   type: "png",
 });

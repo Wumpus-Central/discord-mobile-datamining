@@ -7,7 +7,7 @@ export default registerAsset.registerAsset({
   width: 24,
   height: 24,
   scales: [2, 3],
-  hash: "0272dced0f6c0fbc37cda949ecb8a378",
-  name: "DiceIcon",
+  hash: "0f6346bda6a1fe957f683601cddba824",
+  name: "IdIcon",
   type: "png",
 });

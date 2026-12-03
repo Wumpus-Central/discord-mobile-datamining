@@ -3,9 +3,9 @@ import registerAsset from "01118__.js";
 
 export default registerAsset.registerAsset({
   __packager_asset: true,
-  httpServerLocation: "/assets/modules/premium/promotions/third_party/macaron",
+  httpServerLocation: "/assets/.cache/intl/bW9kdWxlcy9pbnRlbGxpZ2VuY2VfbGF5ZXIvc2VhcmNo",
   scales: [1],
-  hash: "a7545cdfe95ea5258ea978b753aaaa14",
-  name: "MacaronPhase1.compiled.messages",
+  hash: "c98d0a6b470ee21f91ee516caf193952",
+  name: "pl.messages.c98d0a6b470ee21f91ee516caf193952.compiled.messages",
   type: "jsona",
 });

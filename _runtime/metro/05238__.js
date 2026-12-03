@@ -1,38 +1,37 @@
 // _runtime/metro/05238__.js
-import ACTIONS from "../05240_ACTIONS.js";
-import noop from "00019__.js";
+import _mod17 from "00017__.js";
+import _modAll65 from "00065__.js";
 
-({ useCallback: c2, useContext: c3 } = noop);
+const Platform = _mod17.Platform;
 
-export () => {
-  let str = hostName;
-  if (hostName === undefined) {
-    str = "root";
-  }
-  const tmp = closure_3(str(5239).PortalDispatchContext);
-  dependencyMap = tmp;
-  if (null === tmp) {
+export function getHostComponent(RiveView, arg1) {
+  closure_0 = arg1;
+  if (null == _modAll65) {
     const _Error = Error;
-    const error = new Error("'PortalDispatchContext' cannot be null, please add 'PortalProvider' to the root component.");
+    const error = new Error("NativeComponentRegistry is not available on android!");
     throw error;
   } else {
-    const tmp3 = closure_2(() => {
-      closure_1({ type: ACTIONS.ACTIONS.REGISTER_HOST, hostName: str });
-    }, []);
-    const tmp5 = closure_2((portalName, node) => {
-      closure_1({ type: ACTIONS.ACTIONS.ADD_UPDATE_PORTAL, hostName: str, portalName, node });
-    }, []);
-    const obj = {
-      registerHost: tmp3,
-      deregisterHost: closure_2(() => {
-          closure_1({ type: ACTIONS.ACTIONS.DEREGISTER_HOST, hostName: str });
-        }, []),
-      addPortal: tmp5,
-      updatePortal: tmp5,
-      removePortal: closure_2((portalName) => {
-          closure_1({ type: ACTIONS.ACTIONS.REMOVE_PORTAL, hostName: str, portalName });
-        }, [])
-    };
-    return obj;
+    return _modAll65.get(RiveView, () => {
+      const tmp = closure_0();
+      const validAttributes = tmp.validAttributes;
+      (function wrapValidAttributes(validAttributes) {
+        const keys = Object.keys(validAttributes);
+        for (const item10009 of keys) {
+          let obj = {
+            diff(arg0, arg1) {
+              return arg0 !== arg1;
+            },
+            process(arg0) {
+              return arg0;
+            },
+          };
+          arg0[item10009] = obj;
+          continue;
+        }
+        return validAttributes;
+      })(validAttributes);
+      tmp.validAttributes = validAttributes;
+      return tmp;
+    });
   }
 }

@@ -3,9 +3,11 @@ import registerAsset from "01118__.js";
 
 export default registerAsset.registerAsset({
   __packager_asset: true,
-  httpServerLocation: "/assets/design/components/LottieIcon/native/generated/lotties",
-  scales: [1],
-  hash: "6a5cd110534b64950591f570afc3306f",
-  name: "NitroGem1",
-  type: "lottie",
+  httpServerLocation: "/assets/design/components/Icon/native/redesign/generated/images",
+  width: 24,
+  height: 24,
+  scales: [2, 3],
+  hash: "ad50b5e2cb199dc282a7ce82f2fb5245",
+  name: "FlashIcon",
+  type: "png",
 });

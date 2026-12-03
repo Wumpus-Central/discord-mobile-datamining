@@ -1,8 +1,10 @@
 // _runtime/metro/05239__.js
-import _mod19 from "00019__.js";
 
-const createContext = _mod19.createContext;
-const context = createContext(null);
-
-export const PortalStateContext = context;
-export const PortalDispatchContext = createContext(null);
+export function callback(f) {
+  let tmp = f;
+  if (typeof f === "function") {
+    const obj = { f };
+    tmp = obj;
+  }
+  return tmp;
+}

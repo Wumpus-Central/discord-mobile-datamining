@@ -1,13 +1,6 @@
 // _runtime/metro/07101__.js
-import registerAsset from "01118__.js";
+import BottomSheetFooter from "../07102_BottomSheetFooter.js";
+import BottomSheetFooterContainer from "../07104_BottomSheetFooterContainer.js";
 
-export default registerAsset.registerAsset({
-  __packager_asset: true,
-  httpServerLocation: "/assets/design/components/Icon/native/redesign/generated/images",
-  width: 24,
-  height: 24,
-  scales: [2, 3],
-  hash: "fee15a76bef55eb0f2b368d5439c39b9",
-  name: "TextIcon",
-  type: "png",
-});
+export const BottomSheetFooter = BottomSheetFooter.BottomSheetFooter;
+export const BottomSheetFooterContainer = BottomSheetFooterContainer.BottomSheetFooterContainer;

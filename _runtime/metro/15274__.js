@@ -1,13 +1,53 @@
 // _runtime/metro/15274__.js
-import registerAsset from "01118__.js";
+import defaultErrorMap from "../15275_defaultErrorMap.js";
+import _mod15277 from "15277__.js";
+import _mod15278 from "15278__.js";
+import DIRTY from "../15279_DIRTY.js";
+import _mod15280 from "15280__.js";
+import _mod15281 from "15281__.js";
 
-export default registerAsset.registerAsset({
-  __packager_asset: true,
-  httpServerLocation: "/assets/images/native",
-  width: 120,
-  height: 120,
-  scales: [2, 3],
-  hash: "0242e2e3975e7ca5a2256573e276d96f",
-  name: "logo",
-  type: "png",
-});
+const self = this;
+let self2 = this;
+if (this) {
+  self2 = self.__createBinding;
+}
+if (self2) {
+  let fn = self;
+  if (self) {
+    fn = self.__exportStar;
+  }
+  if (!fn) {
+    fn = (obj, exports) => {
+      for (const key10007 in arg0) {
+        let tmp6 = "default" === key10007;
+        if (tmp6) {
+          if (tmp6) {
+            continue;
+          } else {
+            let tmp4 = self2(arg1, arg0, key10007);
+            continue;
+          }
+          continue;
+        } else {
+          let _Object = Object;
+          hasOwnProperty = Object.prototype.hasOwnProperty;
+          let call = hasOwnProperty.call;
+          if (typeof call === "unknown") {
+            let hasOwnPropertyResult = hasOwnProperty(key10007);
+          } else {
+            hasOwnPropertyResult = call(arg1, key10007);
+          }
+        }
+      }
+    };
+  }
+  const _Object2 = Object;
+  fn(defaultErrorMap, exports);
+  fn(DIRTY, exports);
+  fn(_mod15280, exports);
+  fn(_mod15278, exports);
+  fn(_mod15281, exports);
+  fn(_mod15277, exports);
+} else {
+  let _Object = Object;
+}

@@ -1,11 +1,15 @@
 // _runtime/metro/06910__.js
-import registerAsset from "01118__.js";
+import _mod19 from "00019__.js";
+import BottomSheetContext from "../06906_BottomSheetContext.js";
 
-export default registerAsset.registerAsset({
-  __packager_asset: true,
-  httpServerLocation: "/assets/modules/emoji_terms",
-  scales: [1],
-  hash: "83de33ad0f3eb7e416c3126bc5e8559f",
-  name: "emoji-terms-no",
-  type: "jsona",
-});
+const useContext = _mod19.useContext;
+
+export function useBottomSheetModalInternal(arg0) {
+  const tmp = useContext(BottomSheetContext.BottomSheetModalInternalContext);
+  if (true !== arg0) {
+    if (null === tmp) {
+      throw "'BottomSheetModalInternalContext' cannot be null!";
+    }
+  }
+  return tmp;
+}

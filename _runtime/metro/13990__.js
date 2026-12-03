@@ -3,11 +3,9 @@ import registerAsset from "01118__.js";
 
 export default registerAsset.registerAsset({
   __packager_asset: true,
-  httpServerLocation: "/assets/design/components/Illustration/native/redesign/generated/images",
-  width: 375,
-  height: 301,
-  scales: [2, 3],
-  hash: "7326675c9312971f0f528c74fa69a335",
-  name: "img_top_pattern_darker",
-  type: "png",
+  httpServerLocation: "/assets/images/vc_effects/min/premium",
+  scales: [1],
+  hash: "79cea5ffee11e29d6ad26227f4bf1cba",
+  name: "FrameEffect02_4",
+  type: "lottiejson",
 });

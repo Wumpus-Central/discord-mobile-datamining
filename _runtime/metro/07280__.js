@@ -1,13 +1,16 @@
 // _runtime/metro/07280__.js
-import registerAsset from "01118__.js";
 
-export default registerAsset.registerAsset({
-  __packager_asset: true,
-  httpServerLocation: "/assets/design/components/Icon/native/redesign/generated/images",
-  width: 24,
-  height: 24,
-  scales: [2, 3],
-  hash: "80a1b67e775ddb8de80fde27e63a5302",
-  name: "CircleErrorIcon-secondary",
-  type: "png",
-});
+export function throttle(arg0, arg1) {
+  closure_0 = arg0;
+  closure_1 = arg1;
+  return function () {
+    if (null == timeout) {
+      const self = this;
+      closure_0.apply(this, tmp);
+      const _setTimeout = setTimeout;
+      timeout = setTimeout(() => {
+        c2 = undefined;
+      }, closure_1);
+    }
+  };
+}

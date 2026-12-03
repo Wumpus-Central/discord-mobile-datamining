@@ -20,7 +20,7 @@ function isAttributeObject(value) {
 function attributeValueToTypedAttributeValue(value, flag) {
   let tmp = value;
   if (!isAttributeObject(value)) {
-    let obj = { value, unit: "isArray" };
+    let obj = { value, unit: "t" };
     tmp = obj;
   }
   ({ value, unit } = tmp);

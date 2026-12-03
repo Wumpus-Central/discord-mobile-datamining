@@ -7,7 +7,7 @@ export default registerAsset.registerAsset({
   width: 24,
   height: 24,
   scales: [2, 3],
-  hash: "eac553938fe05ac1b820e85a05890a1f",
-  name: "SlashBoxIcon",
+  hash: "2bf7738cbb1d2827663b492fedbd65fb",
+  name: "MedalIcon",
   type: "png",
 });

@@ -1,10 +1,11 @@
 // _runtime/metro/05132__.js
+import registerAsset from "01118__.js";
 
-export function callback(f) {
-  let tmp = f;
-  if (typeof f === "function") {
-    const obj = { f };
-    tmp = obj;
-  }
-  return tmp;
-}
+export default registerAsset.registerAsset({
+  __packager_asset: true,
+  httpServerLocation: "/assets/images/burst_reactions/mobile",
+  scales: [1],
+  hash: "bbb79ec99b60b3175960b9efa0cd6722",
+  name: "SuperReactions_Mobile_Crystal_v1",
+  type: "lottiejson",
+});

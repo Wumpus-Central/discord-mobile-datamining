@@ -1,17 +1,22 @@
 // _runtime/metro/05404__.js
-import ComposedGestureName from "../05366_ComposedGestureName.js";
-import resolveInternalConfigProps from "../05375_resolveInternalConfigProps.js";
-import _mod5392 from "05392__.js";
 
-require = arg1;
-const dependencyMap = arg6;
-let closure_2 = {};
-
-export function useNativeGesture() {
-  let tmp = gestureHandlerProps;
-  if (gestureHandlerProps === undefined) {
-    tmp = closure_2;
+export default function initCloneArray(arg0) {
+  length = arg0.length;
+  const constructor = new arg0.constructor(length);
+  if (length) {
+    length = typeof arg0[0] === "string";
   }
-  const clonedAndRemappedConfig = resolveInternalConfigProps.useClonedAndRemappedConfig(tmp);
-  return _mod5392.useGesture(ComposedGestureName.SingleGestureName.Native, clonedAndRemappedConfig);
+  if (!length) {
+    if (length) {
+      ({ index: tmp.index, input: tmp.input } = arg0);
+    }
+    return constructor;
+  } else {
+    const call = hasOwnProperty.call;
+    if (typeof call === "unknown") {
+      let callResult = hasOwnProperty("index");
+    } else {
+      callResult = call(arg0, "index");
+    }
+  }
 }

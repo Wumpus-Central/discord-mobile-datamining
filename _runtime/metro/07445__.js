@@ -3,11 +3,11 @@ import registerAsset from "01118__.js";
 
 export default registerAsset.registerAsset({
   __packager_asset: true,
-  httpServerLocation: "/assets/images/native/icons",
+  httpServerLocation: "/assets/images/platforms",
   width: 24,
   height: 24,
-  scales: [2, 3],
-  hash: "cbc537237b49016109266eb9159316cf",
-  name: "ic_close_16px",
-  type: "png",
+  scales: [1],
+  hash: "18792494d95a201efe70aee5f49c4a4a",
+  name: "img_account_sync_github_light",
+  type: "svg",
 });

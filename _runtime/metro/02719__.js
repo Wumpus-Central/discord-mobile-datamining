@@ -3,9 +3,9 @@ import registerAsset from "01118__.js";
 
 export default registerAsset.registerAsset({
   __packager_asset: true,
-  httpServerLocation: "/assets/modules/guild_rooms",
+  httpServerLocation: "/assets/.cache/intl/bW9kdWxlcy93YXRlcndoZWVscw==",
   scales: [1],
-  hash: "ba2c65822693400e26b3312ce422a7e4",
-  name: "GuildRooms.compiled.messages",
+  hash: "72e557f1186b3303dbe4d73cb99256ea",
+  name: "fi.messages.72e557f1186b3303dbe4d73cb99256ea.compiled.messages",
   type: "jsona",
 });

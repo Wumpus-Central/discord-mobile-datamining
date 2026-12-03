@@ -1,11 +1,3 @@
 // _runtime/metro/05194__.js
-import registerAsset from "01118__.js";
 
-export default registerAsset.registerAsset({
-  __packager_asset: true,
-  httpServerLocation: "/assets/../discord_common/js/packages/design/components/Rive/native/generated/rives",
-  scales: [1],
-  hash: "1cf90953773f1995f76b7541cdaa4483",
-  name: "Microphone",
-  type: "riv",
-});
+export default "SECRET_DO_NOT_PASS_THIS_OR_YOU_WILL_BE_FIRED";

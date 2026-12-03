@@ -3,9 +3,9 @@ import registerAsset from "01118__.js";
 
 export default registerAsset.registerAsset({
   __packager_asset: true,
-  httpServerLocation: "/assets/.cache/intl/bW9kdWxlcy9mYXZvcml0ZXMvaW50bA==",
+  httpServerLocation: "/assets/modules/premium/tenure_reward",
   scales: [1],
-  hash: "d91910a1526efbe32233a9a8a2404936",
-  name: "hr.messages.d91910a1526efbe32233a9a8a2404936.compiled.messages",
+  hash: "68fd1257eed52bd73f2b4ddca518725b",
+  name: "Norbs.compiled.messages",
   type: "jsona",
 });

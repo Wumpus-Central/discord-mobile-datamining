@@ -1,0 +1,33 @@
+// _runtime/metro/08938__.js
+import nitroFetch from "../08939_nitroFetch.js";
+import NitroRequest from "../08942_NitroRequest.js";
+import normalizeName from "../08943_normalizeName.js";
+import decodeFormComponent from "../08947_decodeFormComponent.js";
+import NetworkInspectorImpl from "../08953_NetworkInspectorImpl.js";
+import shellEscape from "../08954_shellEscape.js";
+import hybridObject from "../08955_hybridObject.js";
+import _mod8962 from "08962__.js";
+import _mod8964 from "08964__.js";
+import _profileFetch from "../08965__profileFetch.js";
+
+export const fetch = nitroFetch.nitroFetch;
+export const nitroFetchOnWorklet = nitroFetch.nitroFetchOnWorklet;
+export const prefetch = nitroFetch.prefetch;
+export const prefetchOnAppStart = nitroFetch.prefetchOnAppStart;
+export const removeFromAutoPrefetch = nitroFetch.removeFromAutoPrefetch;
+export const removeAllFromAutoprefetch = nitroFetch.removeAllFromAutoprefetch;
+export const __readAutoPrefetchQueue = nitroFetch.__readAutoPrefetchQueue;
+export const Headers = normalizeName.NitroHeaders;
+export const Response = decodeFormComponent.NitroResponse;
+export const Request = NitroRequest.NitroRequest;
+export const XMLHttpRequest = _mod8962.NitroXMLHttpRequest;
+export const NitroFetch = hybridObject.NitroFetch;
+export const registerTokenRefresh = _mod8964.registerTokenRefresh;
+export const clearTokenRefresh = _mod8964.clearTokenRefresh;
+export const callRefreshEndpoint = _mod8964.callRefreshEndpoint;
+export const getStoredTokenRefreshConfig = _mod8964.getStoredTokenRefreshConfig;
+export const getNestedField = _mod8964.getNestedField;
+export const applyTemplate = _mod8964.applyTemplate;
+export const NetworkInspector = NetworkInspectorImpl.NetworkInspector;
+export const generateCurl = shellEscape.generateCurl;
+export const profileFetch = _profileFetch.profileFetch;

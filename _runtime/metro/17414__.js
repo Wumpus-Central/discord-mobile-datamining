@@ -7,7 +7,7 @@ export default registerAsset.registerAsset({
   width: 24,
   height: 24,
   scales: [2, 3],
-  hash: "d6f5a76861191f4dd121da59ef71950f",
-  name: "ArrowSmallUpIcon",
+  hash: "c6597e29df99a6319981970d49c96987",
+  name: "MagicDoorIcon",
   type: "png",
 });

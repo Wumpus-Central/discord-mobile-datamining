@@ -3,9 +3,9 @@ import registerAsset from "01118__.js";
 
 export default registerAsset.registerAsset({
   __packager_asset: true,
-  httpServerLocation: "/assets/.cache/intl/bW9kdWxlcy9wcmVtaXVtL2ZpbGVfdXBsb2Fk",
+  httpServerLocation: "/assets/modules/premium/powerups",
   scales: [1],
-  hash: "3a7efbd09bcc48e4ae9e6ef0e09ddbd2",
-  name: "ja.messages.3a7efbd09bcc48e4ae9e6ef0e09ddbd2.compiled.messages",
+  hash: "f127493b1bddfb34c8d1ec13605a4f53",
+  name: "GuildPowerups.compiled.messages",
   type: "jsona",
 });

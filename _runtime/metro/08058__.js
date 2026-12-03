@@ -1,8 +1,7 @@
 // _runtime/metro/08058__.js
-import _mod26 from "00026__.js";
 import 00065__ from "00065__.js";
 
-const __INTERNAL_VIEW_CONFIG = { uiViewClassName: "RNSVGSvgView", validAttributes: { bbWidth: true, bbHeight: true, minX: true, minY: true, vbWidth: true, vbHeight: true, align: true, meetOrSlice: true, color: _mod26.colorAttribute, pointerEvents: true, hitSlop: true } };
+const __INTERNAL_VIEW_CONFIG = { uiViewClassName: "RNSVGFeMerge", validAttributes: { x: true, y: true, width: true, height: true, result: true, nodes: true } };
 
-export default module_65.get("RNSVGSvgView", () => obj);
+export default module_65.get("RNSVGFeMerge", () => obj);
 export { __INTERNAL_VIEW_CONFIG };

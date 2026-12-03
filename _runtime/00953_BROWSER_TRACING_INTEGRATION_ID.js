@@ -171,7 +171,7 @@ export (arg0) => {
     name,
     setup(client) {
       dependencyMap = client;
-      const dependencyMap2 = function maybeEndActiveSpan() {
+      dependencyMap2 = function maybeEndActiveSpan() {
         let tmp = obj;
         if (dependencyMap[_sentry_idleSpan]) {
           tmp = !_mod681.spanToJSON(obj).timestamp;
@@ -555,12 +555,12 @@ export function startBrowserTracingNavigationSpan(client, name, arg2) {
   }
   return client[_sentry_idleSpan];
 }
-export function startBrowserTracingPageLoadSpan(f122406, tmp2Result, arg2) {
-  f122406.emit("startPageLoadSpan", tmp2Result, arg2);
+export function startBrowserTracingPageLoadSpan(f123115, tmp2Result, arg2) {
+  f123115.emit("startPageLoadSpan", tmp2Result, arg2);
   const currentScope = _mod681.getCurrentScope();
   currentScope.setTransactionName(tmp2Result.name);
-  if (f122406[_sentry_idleSpan]) {
-    f122406.emit("afterStartPageLoadSpan", tmp3);
+  if (f123115[_sentry_idleSpan]) {
+    f123115.emit("afterStartPageLoadSpan", tmp3);
   }
-  return f122406[_sentry_idleSpan];
+  return f123115[_sentry_idleSpan];
 }

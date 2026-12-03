@@ -3,9 +3,9 @@ import registerAsset from "01118__.js";
 
 export default registerAsset.registerAsset({
   __packager_asset: true,
-  httpServerLocation: "/assets/.cache/intl/bW9kdWxlcy9ndWlsZF9zcGFjZQ==",
+  httpServerLocation: "/assets/modules/waterwheels",
   scales: [1],
-  hash: "6ded8c52cbf120936cba1ddd5e0af542",
-  name: "pt-BR.messages.6ded8c52cbf120936cba1ddd5e0af542.compiled.messages",
+  hash: "95353ac019d7df40ffccd5eb142ec831",
+  name: "Waterwheels.compiled.messages",
   type: "jsona",
 });

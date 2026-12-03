@@ -3,11 +3,11 @@ import registerAsset from "01118__.js";
 
 export default registerAsset.registerAsset({
   __packager_asset: true,
-  httpServerLocation: "/assets/modules/guild_member_verification/images",
-  width: 88,
-  height: 80,
-  scales: [2, 3],
-  hash: "09e26e901d7a526750ca45756111519a",
-  name: "updateAppIcon",
+  httpServerLocation: "/assets/images/platforms",
+  width: 255,
+  height: 255,
+  scales: [1],
+  hash: "0532db77ab79fc799b897b15ddfe70e2",
+  name: "img_account_sync_playstation_light",
   type: "png",
 });

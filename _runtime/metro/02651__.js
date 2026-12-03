@@ -3,9 +3,9 @@ import registerAsset from "01118__.js";
 
 export default registerAsset.registerAsset({
   __packager_asset: true,
-  httpServerLocation: "/assets/modules/clips",
+  httpServerLocation: "/assets/.cache/intl/bW9kdWxlcy9nb19saXZl",
   scales: [1],
-  hash: "009a3b945627ea5281271ba2cfc85d58",
-  name: "Clips.compiled.messages",
+  hash: "84ba0e9777eebc421cca049a4fcf9730",
+  name: "fi.messages.84ba0e9777eebc421cca049a4fcf9730.compiled.messages",
   type: "jsona",
 });

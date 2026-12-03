@@ -1,88 +1,115 @@
 // _runtime/metro/07233__.js
-import _objectWithoutProperties from "00109__objectWithoutProperties.js";
-import _classCallCheck from "00041__classCallCheck.js";
-import _createClass from "00042__createClass.js";
-import c3 from "00093__possibleConstructorReturn.js";
-import _getPrototypeOf from "../00095__getPrototypeOf.js";
-import _inherits from "../00098__inherits.js";
-import noop from "00019__.js";
 
-function _isNativeReflectConstruct() {
-  try {
-    const _Boolean = Boolean;
-    const call = valueOf.call;
-    const _Reflect = Reflect;
-    const _Boolean2 = Boolean;
-    if (typeof call === "unknown") {
-      let callResult = valueOf();
-    } else {
-      callResult = call(constructResult);
-    }
-    closure_0 = !callResult;
-    _isNativeReflectConstruct = function _isNativeReflectConstruct() {
-      return closure_0;
-    };
-    return _isNativeReflectConstruct();
-  } catch (err) {}
-}
-const MaskedView = ["maskElement", "children"];
-get_ActivityIndicator = fn(17);
-({ View: closure_6, StyleSheet: metroImportDefault, requireNativeComponent } = get_ActivityIndicator);
-const jsxProd = fn(21);
-({ jsx: closure_8, jsxs: closure_9 } = jsxProd);
-let closure_11 = requireNativeComponent("RNCMaskedView");
-class MaskedView {
-  constructor() {
-    self = this;
-    items = [...arguments];
-    tmp = c2(this, MaskedView);
-    items1 = [...items];
-    tmp2 = closure_4;
-    obj = closure_4(MaskedView);
-    tmp3 = closure_3;
-    if (closure_10()) {
-      tmp5 = globalThis;
-      _Reflect = Reflect;
-      constructResult = Reflect.construct(obj, items1, tmp2(self).constructor);
-    } else {
-      constructResult = obj.apply(self, items1);
-    }
-    tmp3Result = tmp3(self, constructResult);
-    tmp3Result._hasWarnedInvalidRenderMask = false;
-    return tmp3Result;
+export (arg0) => {
+  let sum3;
+  let buffer = arg0;
+  if (!Buffer.isBuffer(arg0)) {
+    const _Buffer = Buffer;
+    buffer = new Buffer(arg0);
   }
-}
-_inherits(MaskedView, noop.Component);
-const entry = {
-  key: "render",
-  value: function render() {
-    const self = this;
-    const props = this.props;
-    ({ maskElement, children } = props);
-    const tmp = _objectWithoutProperties(props, MaskedView);
-    if (noop.isValidElement(maskElement)) {
-      const obj2 = {};
-      const merged = Object.assign(tmp);
-      const obj3 = { pointerEvents: "none", style: absoluteFill.absoluteFill, children: maskElement };
-      items = [React5(timestampProducer, obj3), children];
-      obj2.children = items;
-      let tmp9 = React6(closure_11, obj2);
-    } else {
-      if (!self._hasWarnedInvalidRenderMask) {
-        const _console = console;
-        console.warn(
-          "MaskedView: Invalid `maskElement` prop was passed to MaskedView. Expected a React Element. No mask will render.",
-        );
-        self._hasWarnedInvalidRenderMask = true;
+  const rounded = Math.floor(buffer.length / 5);
+  let sum = rounded;
+  if (buffer.length % 5 !== 0) {
+    sum = rounded + 1;
+  }
+  const buffer1 = new Buffer(8 * sum);
+  let num2 = 0;
+  let num3 = 0;
+  let num4 = 0;
+  let num5 = 0;
+  if (0 < buffer.length) {
+    do {
+      let tmp6 = buffer[num4];
+      if (3 < num2) {
+        let sum1 = num4 + 1;
+        let num6 = 0;
+        let tmp16 = tmp6 & 255 >> num2;
+        if (sum1 < buffer.length) {
+          num6 = buffer[sum1];
+        }
+        let result = (num2 + 5) % 8;
+        let tmp13 = tmp16 << result | num6 >> 8 - result;
+        let tmp14 = result;
+        sum3 = sum1;
+      } else {
+        let sum2 = num2 + 5;
+        let tmp11 = tmp6 >> 8 - sum2 & 31;
+        let result1 = sum2 % 8;
+        tmp13 = tmp11;
+        tmp14 = result1;
+        sum3 = num4;
+        if (0 === result1) {
+          sum3 = num4 + 1;
+          tmp13 = tmp11;
+          tmp14 = result1;
+        }
       }
-      const obj = {};
-      const merged1 = Object.assign(tmp);
-      obj.children = children;
-      tmp9 = React5(timestampProducer, obj);
+      let charCodeAt = "ABCDEFGHIJKLMNOPQRSTUVWXYZ234567".charCodeAt;
+      buffer1[num3] = "ABCDEFGHIJKLMNOPQRSTUVWXYZ234567".charCodeAt(tmp13);
+      num3 = num3 + 1;
+      num2 = tmp14;
+      num4 = sum3;
+      num5 = num3;
+    } while (sum3 < buffer.length);
+  }
+  if (num5 < buffer1.length) {
+    do {
+      buffer1[num5] = 61;
+      num5 = num5 + 1;
+      length = buffer1.length;
+    } while (num5 < length);
+  }
+  return buffer1;
+}
+export (arg0) => {
+  let buffer = arg0;
+  if (!Buffer.isBuffer(arg0)) {
+    const _Buffer = Buffer;
+    buffer = new Buffer(arg0);
+  }
+  const buffer1 = new Buffer(Math.ceil(5 * buffer.length / 8));
+  let num = 0;
+  if (0 < buffer.length) {
+    let num7 = 0;
+    let num8 = 0;
+    let num9 = 0;
+    num = 0;
+    if (61 !== buffer[0]) {
+      const diff = buffer[num7] - 48;
+      while (diff < length.length) {
+        let tmp14 = length[diff];
+        if (num9 <= 3) {
+          let result = (num9 + 5) % 8;
+          if (0 === result) {
+            buffer1[num8] = tmp4 | tmp14;
+            let sum = num8 + 1;
+            let result1 = result;
+            let num10 = 0;
+          } else {
+            num10 = tmp4 | 255 & tmp14 << 8 - result;
+            sum = num8;
+            result1 = result;
+          }
+        } else {
+          result1 = (num9 + 5) % 8;
+          buffer1[num8] = tmp4 | 255 & tmp14 >>> result1;
+          sum = num8 + 1;
+          num10 = 255 & tmp14 << 8 - result1;
+        }
+        let sum1 = num7 + 1;
+        num = sum;
+        if (sum1 < buffer.length) {
+          num7 = sum1;
+          num8 = sum;
+          num9 = result1;
+          tmp4 = num10;
+          num = sum;
+        }
+      }
+      const _Error = Error;
+      const error = new Error("Invalid input - it is not base32 encoded string");
+      throw error;
     }
-    return tmp9;
-  },
-};
-let items = [entry];
-
-export default _createClass(MaskedView, items);
+  }
+  return buffer1.slice(0, num);
+}

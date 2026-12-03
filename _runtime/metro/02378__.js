@@ -3,9 +3,9 @@ import registerAsset from "01118__.js";
 
 export default registerAsset.registerAsset({
   __packager_asset: true,
-  httpServerLocation: "/assets/.cache/intl/bW9kdWxlcy91c2VyX3NldHRpbmdzL2Rldl90b29scw==",
+  httpServerLocation: "/assets/modules/qualtrics",
   scales: [1],
-  hash: "9fa15bfa930ac7d15224a1ec649e8bef",
-  name: "ro.messages.9fa15bfa930ac7d15224a1ec649e8bef.compiled.messages",
+  hash: "e7bc4c51da074c2c6c91e9f2ab2d0e6c",
+  name: "CUJSurveyCard.compiled.messages",
   type: "jsona",
 });

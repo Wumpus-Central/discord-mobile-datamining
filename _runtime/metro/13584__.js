@@ -3,11 +3,11 @@ import registerAsset from "01118__.js";
 
 export default registerAsset.registerAsset({
   __packager_asset: true,
-  httpServerLocation: "/assets/design/components/Icon/native/redesign/generated/images",
+  httpServerLocation: "/assets/images/native/icons",
   width: 24,
   height: 24,
   scales: [2, 3],
-  hash: "60410ef8275ee557c4c66e4f0d7dfc15",
-  name: "BoostGemSlashIcon",
+  hash: "42d4c566c492e6c1bca17e306a613bb5",
+  name: "ic_home",
   type: "png",
 });

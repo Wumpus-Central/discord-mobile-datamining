@@ -3,11 +3,11 @@ import registerAsset from "01118__.js";
 
 export default registerAsset.registerAsset({
   __packager_asset: true,
-  httpServerLocation: "/assets/modules/conjure/presence/native/images",
-  width: 80,
-  height: 80,
-  scales: [2, 3],
-  hash: "e82db9a39bc88a52f5ab33a0afa12446",
-  name: "conjure_activity_light",
+  httpServerLocation: "/assets/modules/guild_boosting/native/images",
+  width: 424,
+  height: 254,
+  scales: [1],
+  hash: "16c887e8a2a3597bff0b1e42c0c69934",
+  name: "top_perk_vanity_url",
   type: "png",
 });

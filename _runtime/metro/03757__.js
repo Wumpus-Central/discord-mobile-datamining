@@ -3,9 +3,9 @@ import registerAsset from "01118__.js";
 
 export default registerAsset.registerAsset({
   __packager_asset: true,
-  httpServerLocation: "/assets/modules/application_account_linking",
+  httpServerLocation: "/assets/.cache/intl/bW9kdWxlcy9hcHBsaWNhdGlvbl93aWRnZXQ=",
   scales: [1],
-  hash: "2bd066e5e8eca0873ce8b4ef5256dac6",
-  name: "AccountLinking.compiled.messages",
+  hash: "86c5c28f1e2e5c509478bcdb7a115b5c",
+  name: "pl.messages.86c5c28f1e2e5c509478bcdb7a115b5c.compiled.messages",
   type: "jsona",
 });

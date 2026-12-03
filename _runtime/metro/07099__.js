@@ -1,13 +1,4 @@
 // _runtime/metro/07099__.js
-import registerAsset from "01118__.js";
+import _modDef7100 from "07100__.js";
 
-export default registerAsset.registerAsset({
-  __packager_asset: true,
-  httpServerLocation: "/assets/design/components/Icon/native/redesign/generated/images",
-  width: 24,
-  height: 24,
-  scales: [2, 3],
-  hash: "f5152f59510615cd9a196a52f24801ee",
-  name: "ThreadIcon",
-  type: "png",
-});
+export default _modDef7100;

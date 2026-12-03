@@ -1,13 +1,16 @@
 // _runtime/metro/07108__.js
-import registerAsset from "01118__.js";
+import _mod17 from "00017__.js";
+import value2 from "../06896_value2.js";
 
-export default registerAsset.registerAsset({
-  __packager_asset: true,
-  httpServerLocation: "/assets/design/components/Icon/native/redesign/generated/images",
-  width: 24,
-  height: 24,
-  scales: [2, 3],
-  hash: "e3a50d090de2ca1d8928677d5f100909",
-  name: "HubIcon",
-  type: "png",
-});
+const StyleSheet = _mod17.StyleSheet;
+const obj = { container: { padding: 10, cursor: "grab" }, indicator: null };
+const size = {
+  alignSelf: "center",
+  width: (7.5 * value2.WINDOW_WIDTH) / 100,
+  height: 4,
+  borderRadius: 4,
+  backgroundColor: "rgba(0, 0, 0, 0.75)",
+};
+obj.indicator = size;
+
+export const styles = StyleSheet.create(obj);

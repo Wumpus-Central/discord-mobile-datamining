@@ -3,11 +3,11 @@ import registerAsset from "01118__.js";
 
 export default registerAsset.registerAsset({
   __packager_asset: true,
-  httpServerLocation: "/assets/modules/premium/native/images",
-  width: 375,
-  height: 460,
-  scales: [1],
-  hash: "c8d53ba30e41e7296c825f2501df590c",
-  name: "premium_gift_plan_selection_header",
+  httpServerLocation: "/assets/images/native/community",
+  width: 120,
+  height: 80,
+  scales: [2, 3],
+  hash: "4ca23515516a1452487c5deb66a2aa5c",
+  name: "customize_empty_light",
   type: "png",
 });

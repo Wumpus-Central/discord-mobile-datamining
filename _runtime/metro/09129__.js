@@ -3,11 +3,11 @@ import registerAsset from "01118__.js";
 
 export default registerAsset.registerAsset({
   __packager_asset: true,
-  httpServerLocation: "/assets/images/native/premium/illustrations",
-  width: 343,
-  height: 112,
+  httpServerLocation: "/assets/images/native",
+  width: 160,
+  height: 160,
   scales: [2, 3],
-  hash: "a236f8cc27bca615087c819a6d4db4e6",
-  name: "img_clouds_header_tier_2",
+  hash: "9e9c2d9cc8f1fa482e39489caafdfd7e",
+  name: "img_no_results_dark_theme",
   type: "png",
 });
