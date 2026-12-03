@@ -19,15 +19,15 @@ export default function MessageRequestInAppNotification(notification) {
     return obj;
   }, items);
   const callback = noop.useCallback(() => {
-    numMutualGuilds(10690).clearNotification();
-    const obj = numMutualGuilds(10690);
-    const rootNavigationRef = author(5328).getRootNavigationRef();
+    numMutualGuilds(10694).clearNotification();
+    const obj = numMutualGuilds(10694);
+    const rootNavigationRef = author(5331).getRootNavigationRef();
     if (rootNavigationRef != null) {
       rootNavigationRef.navigate("message-requests");
     }
   }, []);
   let obj = {
-    icon: jsx(author(1187).Avatar, { user: author, size: author(1187).AvatarSizes.NORMAL, guildId: "t" }),
+    icon: jsx(author(1187).Avatar, { user: author, size: author(1187).AvatarSizes.NORMAL, guildId: "fileBytes" }),
     header: memo,
     children: null,
     onPress: null,
@@ -36,11 +36,11 @@ export default function MessageRequestInAppNotification(notification) {
   const obj3 = { text: null };
   let intl = author(1112).intl;
   obj3.text = intl.string(author(1112).t["Bx4/Lf"]);
-  obj.children = jsx(author(10706).SystemMessageText, { text: null });
+  obj.children = jsx(author(10710).SystemMessageText, { text: null });
   obj.onPress = callback;
   obj.notification = notification;
-  return jsx(author(10745).NotificationPressable, {
-    icon: jsx(author(1187).Avatar, { user: author, size: author(1187).AvatarSizes.NORMAL, guildId: "t" }),
+  return jsx(author(10749).NotificationPressable, {
+    icon: jsx(author(1187).Avatar, { user: author, size: author(1187).AvatarSizes.NORMAL, guildId: "fileBytes" }),
     header: memo,
     children: null,
     onPress: null,

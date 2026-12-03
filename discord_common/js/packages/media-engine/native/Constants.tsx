@@ -88,6 +88,7 @@ export const NativeFeatures = {
   KRISP_NATIVE_ERROR: "krisp_native_error",
   UDP_ENDPOINT_UPDATE: "udp_endpoint_update",
   ACTIVITY_CAPTURE: "activity_capture",
+  SECURE_FRAMES_EXECUTE_CALLBACK: "secure_frames_execute_callback",
 };
 export const ClipsRecordingEvent = {
   Started: 0,

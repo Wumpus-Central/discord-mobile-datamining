@@ -8,7 +8,7 @@ require = fn;
 const View = fn(17).View;
 const jsxProd = fn(21);
 ({ jsx: hasOwnProperty, jsxs: closure_6 } = jsxProd);
-const createStyles = fn(5151);
+const createStyles = fn(5154);
 let obj2 = {
   container: { flexDirection: "column", alignItems: "center", gap: nativeDefault.space.PX_16 },
   promoDetails: null,
@@ -28,59 +28,63 @@ const result = size.fileFinishedImporting("modules/premium/native/gifting/Premiu
 export default function PremiumGiftingPromotionSuccessActions(purchase) {
   let onClose;
   let navigation;
+  noop = undefined;
   let onCancel;
   const tmp = closure_7();
   const nativeGiftContext = onClose(navigation[5]).useNativeGiftContext();
   onClose = nativeGiftContext.onClose;
-  const prePurchaseGiftingBadgeProgress = nativeGiftContext.prePurchaseGiftingBadgeProgress;
+  let prop = null;
+  if (nativeGiftContext.canShowGiftingBadgePostPurchase) {
+    prop = nativeGiftContext.prePurchaseGiftingBadgeProgress;
+  }
   let obj = onClose(navigation[5]);
   navigation = onClose(navigation[6]).useNavigation();
-  let obj2 = onClose(navigation[6]);
+  const tmp2Result = onClose(navigation[6]);
   const fetchCollectiblesProduct = onClose(navigation[7]).useFetchCollectiblesProduct(purchase.purchase.skuId);
   const product = fetchCollectiblesProduct.product;
   noop = product;
-  let tmp12Result = null != product;
-  if (tmp12Result) {
-    tmp12Result = product.items.length > 0;
+  let tmp13Result = null != product;
+  if (tmp13Result) {
+    tmp13Result = product.items.length > 0;
   }
-  items = [prePurchaseGiftingBadgeProgress, navigation];
+  items = [prop, navigation];
   onCancel = noop.useCallback(() => {
-    if (null != prePurchaseGiftingBadgeProgress) {
+    if (null != prop) {
       const obj = { currentProgress: tmp };
       navigation.navigate(PremiumGiftModal.PremiumGiftScreens.GIFTING_BADGE, obj);
     }
   }, items);
-  const items1 = [product, onClose, onCancel, prePurchaseGiftingBadgeProgress, navigation];
-  const obj4 = { style: tmp.container, children: null };
+  const items1 = [product, onClose, onCancel, prop, navigation];
+  let obj2 = { style: tmp.container, children: null };
   const callback1 = noop.useCallback(() => {
     if (null != c3) {
       const obj3 = { product: tmp, onCancel };
       ProductPurchaseSuccessActionCreatorsDefault.open(obj3);
-    } else if (null != prePurchaseGiftingBadgeProgress) {
+    } else if (null != prop) {
       const obj = { currentProgress: tmp2 };
       navigation.navigate(PremiumGiftModal.PremiumGiftScreens.GIFTING_BADGE, obj);
     } else {
       onClose();
     }
   }, items1);
-  if (tmp12Result) {
-    const obj5 = { style: tmp.promoDetails, product, title: null, subtitle: null };
+  if (tmp13Result) {
+    let obj3 = { style: tmp.promoDetails, product, title: null, subtitle: null };
     const intl = tmp2(tmp3[11]).intl;
-    obj5.title = intl.string(prePurchaseGiftingBadgeProgress(tmp3[12]).XeLTZl);
+    obj3.title = intl.string(prop(tmp3[12]).XeLTZl);
     let name;
     if (product != null) {
       name = product.name;
     }
-    obj5.subtitle = name;
-    tmp12Result = closure_5(tmp2(tmp3[10]).PremiumGiftPromotionCollectibleRewardDetails, obj5);
+    obj3.subtitle = name;
+    tmp13Result = closure_5(tmp2(tmp3[10]).PremiumGiftPromotionCollectibleRewardDetails, obj3);
   }
-  const items2 = [tmp12Result];
-  const obj6 = { grow: true, text: null, loading: null, onPress: null };
+  const items2 = [tmp13Result];
+  const obj4 = { grow: true, text: null, loading: null, onPress: null };
   const intl2 = tmp2(tmp3[11]).intl;
-  obj6.text = intl2.string(onClose(navigation[11]).t.kMYVwv);
-  obj6.loading = fetchCollectiblesProduct.isFetching;
-  obj6.onPress = callback1;
-  items2[1] = closure_5(onClose(navigation[13]).Button, obj6);
-  obj4.children = items2;
-  return closure_6(onCancel, obj4);
+  obj4.text = intl2.string(onClose(navigation[11]).t.kMYVwv);
+  obj4.loading = fetchCollectiblesProduct.isFetching;
+  obj4.onPress = callback1;
+  items2[1] = closure_5(onClose(navigation[13]).Button, obj4);
+  obj2.children = items2;
+  return closure_6(onCancel, obj2);
 }

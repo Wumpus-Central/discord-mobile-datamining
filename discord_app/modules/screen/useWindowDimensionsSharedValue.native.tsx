@@ -1,18 +1,18 @@
 // discord_app/modules/screen/useWindowDimensionsSharedValue.native.tsx
 import updateSharedValueIfChangedDefault from "../reanimated/utils/updateSharedValueIfChanged.native.tsx";
 import subscribeToWindowDimensionsDefault from "subscribeToWindowDimensions.native.tsx";
-import module_1656_mod from "../../../_runtime/metro/01656__.js";
+import module_1657_mod from "../../../_runtime/metro/01657__.js";
 import useWindowDimensions_mod from "useWindowDimensions.native.tsx";
 import size from "../../../_runtime/metro/00002__.js";
 
-let module_1656 = module_1656_mod;
+let module_1657 = module_1657_mod;
 let useWindowDimensions = useWindowDimensions_mod;
 const merged = Object.assign(useWindowDimensions.getWindowDimensions());
-const mutable = module_1656.makeMutable({});
-let module_1656 = module_1656_mod;
+const mutable = module_1657.makeMutable({});
+let module_1657 = module_1657_mod;
 let useWindowDimensions = useWindowDimensions_mod;
 const merged1 = Object.assign(useWindowDimensions.getWindowDimensions({ ignoreKeyboard: true }));
-const mutable1 = module_1656.makeMutable({});
+const mutable1 = module_1657.makeMutable({});
 subscribeToWindowDimensionsDefault((arg0, arg1) => {
   updateSharedValueIfChangedDefault(mutable, arg0);
   updateSharedValueIfChangedDefault(mutable1, arg1);

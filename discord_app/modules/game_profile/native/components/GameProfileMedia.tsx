@@ -11,10 +11,10 @@ import AccessibilityStore from "../../../a11y/AccessibilityStore.tsx";
 
 require = fn;
 function Separator() {
-  return React6(hasOwnProperty, { style: closure_15().separator });
+  return React6(hasOwnProperty, { style: closure_16().separator });
 }
 function ListPadding() {
-  return React6(hasOwnProperty, { style: closure_15().listPadding });
+  return React6(hasOwnProperty, { style: closure_16().listPadding });
 }
 function keyExtractor(originalUrl, arg1) {
   return "" + originalUrl.originalUrl + "-" + arg1;
@@ -35,8 +35,9 @@ const jsxProd = fn(21);
 ({ jsx: closure_9, jsxs: closure_10, Fragment: closure_11 } = jsxProd);
 const PX_12 = nativeDefault.space.PX_12;
 const PX_16 = nativeDefault.space.PX_16;
-let closure_14 = 2 * (fn(9338).MEDIA_ITEM_MAX_WIDTH + PX_12);
-const createStyles = fn(5151);
+let closure_14 = 2 * (fn(9341).MEDIA_ITEM_MAX_WIDTH + PX_12);
+let closure_15 = { disabled: true };
+const createStyles = fn(5154);
 let obj = {
   container: { gap: nativeDefault.space.PX_12, marginHorizontal: -nativeDefault.space.PX_16 },
   list: { overflow: "visible" },
@@ -53,8 +54,8 @@ let obj = {
 let obj3 = { gap: nativeDefault.space.PX_12, marginHorizontal: -nativeDefault.space.PX_16 };
 const merged = Object.assign(nativeDefault.shadows.SHADOW_HIGH);
 obj.mediaItem = {
-  maxWidth: fn(9338).MEDIA_ITEM_MAX_WIDTH,
-  maxHeight: fn(9338).MEDIA_ITEM_MAX_HEIGHT,
+  maxWidth: fn(9341).MEDIA_ITEM_MAX_WIDTH,
+  maxHeight: fn(9341).MEDIA_ITEM_MAX_HEIGHT,
   borderRadius: nativeDefault.radii.lg,
   overflow: "hidden",
 };
@@ -76,8 +77,8 @@ const merged3 = Object.assign(StyleSheet.absoluteFillObject);
 obj7.alignItems = "center";
 obj7.justifyContent = "center";
 obj.playIconWrapper = obj7;
-let closure_15 = createStyles.createStyles(obj);
-let closure_20 = noop.memo(function ImageItem(index) {
+let closure_16 = createStyles.createStyles(obj);
+let closure_21 = noop.memo(function ImageItem(index) {
   ({ url, recordDimensions } = index);
   index = index.index;
   const sources = index.sources;
@@ -85,7 +86,7 @@ let closure_20 = noop.memo(function ImageItem(index) {
   const onScrollToIndex = index.onScrollToIndex;
   const setMediaModalOpen = index.setMediaModalOpen;
   ({ accessibilityLabel, width, height } = index);
-  const tmp = closure_15();
+  const tmp = closure_16();
   const ref = onScrollToIndex.useRef(null);
   let size = sources[index];
   let portraitImage = size.height > size.width;
@@ -157,14 +158,14 @@ let closure_20 = noop.memo(function ImageItem(index) {
   obj.children = items3;
   return closure_10(ref, obj);
 });
-let closure_21 = noop.memo(function TrailerItem(sources) {
+let closure_22 = noop.memo(function TrailerItem(sources) {
   ({ posterUrl, index } = sources);
   sources = sources.sources;
   const trackAction = sources.trackAction;
   const onScrollToIndex = sources.onScrollToIndex;
   const setMediaModalOpen = sources.setMediaModalOpen;
   ({ url, active, reducedMotion, width, height } = sources);
-  const tmp = closure_15();
+  const tmp = closure_16();
   setMediaModalOpen.useRef(null);
   const ref = setMediaModalOpen.useRef(0);
   const callback = setMediaModalOpen.useCallback((current) => {
@@ -263,7 +264,7 @@ export default function GameProfileMedia(game) {
   let memo5;
   let callback1;
   let num2;
-  const tmp = memo5();
+  const tmp = callback1();
   let obj = game(stateFromStores[15]);
   items = [ref1];
   stateFromStores = game(stateFromStores[16]).useStateFromStores(items, () => ref1.useReducedMotion);
@@ -398,7 +399,7 @@ export default function GameProfileMedia(game) {
       size.height = memo3;
       size.onScrollToIndex = callback1;
       size.setMediaModalOpen = setMediaModalOpen;
-      let tmp20Result = React6(closure_21, size);
+      let tmp20Result = React6(closure_22, size);
     } else {
       const size1 = {
         url: item.previewUrl,
@@ -427,15 +428,15 @@ export default function GameProfileMedia(game) {
       size1.height = memo3;
       size1.onScrollToIndex = callback1;
       size1.setMediaModalOpen = setMediaModalOpen;
-      tmp20Result = React6(closure_20, size1);
+      tmp20Result = React6(closure_21, size1);
     }
     return tmp20Result;
   }, items9);
-  let tmp30Result2 = null;
+  let tmp31Result2 = null;
   if (0 !== memo1.length) {
     const obj4 = { style: tmp.container, ref, onLayout, children: null };
-    let tmp30Result = memo2 > 0;
-    if (tmp30Result) {
+    let tmp31Result = memo2 > 0;
+    if (tmp31Result) {
       const obj5 = {
         ref: ref1,
         horizontal: true,
@@ -457,6 +458,7 @@ export default function GameProfileMedia(game) {
         snapToStart: false,
         snapToEnd: false,
         onMomentumScrollEnd: null,
+        maintainVisibleContentPosition: null,
       };
       const obj6 = { style: tmp.list };
       obj5.overrideProps = obj6;
@@ -466,15 +468,16 @@ export default function GameProfileMedia(game) {
       obj5.keyExtractor = keyExtractor;
       obj5.getItemType = getItemType;
       obj5.drawDistance = memo4;
-      obj5.ItemSeparatorComponent = callback1;
-      obj5.ListHeaderComponent = num2;
-      obj5.ListFooterComponent = num2;
+      obj5.ItemSeparatorComponent = num2;
+      obj5.ListHeaderComponent = ListPadding;
+      obj5.ListFooterComponent = ListPadding;
       obj5.snapToOffsets = memo5;
       obj5.onMomentumScrollEnd = callback;
-      tmp30Result = tmp30(tmp2(tmp3[20]).FlashList, obj5);
+      obj5.maintainVisibleContentPosition = memo5;
+      tmp31Result = tmp31(tmp2(tmp3[20]).FlashList, obj5);
     }
-    obj4.children = tmp30Result;
-    tmp30Result2 = tmp30(first, obj4);
+    obj4.children = tmp31Result;
+    tmp31Result2 = tmp31(first, obj4);
   }
-  return tmp30Result2;
+  return tmp31Result2;
 }

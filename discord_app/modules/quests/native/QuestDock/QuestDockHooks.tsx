@@ -2,9 +2,9 @@
 import initialize from "../../../../../discord_common/js/packages/flux/index.tsx";
 import nativeDefault from "../../../../../discord_common/js/packages/tokens/native.tsx";
 import useWindowDimensionsDefault from "../../../screen/useWindowDimensions.native.tsx";
-import _mod1656 from "../../../../../_runtime/metro/01656__.js";
-import _mod1709 from "../../../../../_runtime/metro/01709__.js";
-import asyncRequireImpl from "../../../../../_runtime/02122_asyncRequireImpl.js";
+import _mod1657 from "../../../../../_runtime/metro/01657__.js";
+import _mod1710 from "../../../../../_runtime/metro/01710__.js";
+import asyncRequireImpl from "../../../../../_runtime/02123_asyncRequireImpl.js";
 import ActionSheetActionCreatorsDefault from "../../../action_sheet/native/ActionSheetActionCreators.tsx";
 import useToken from "../../../../design/tokens/native/useToken.tsx";
 import QuestTypes from "../../QuestTypes.tsx";
@@ -28,9 +28,9 @@ import QuestDockStore from "QuestDockStore.tsx";
 const require = globalThis.__r;
 
 require = fn;
-const QuestConstants = fn(6012);
+const QuestConstants = fn(6014);
 ({ DEFAULT_PORTRAIT_ASPECT_RATIO: closure_6, QuestDockMode: metroImportDefault } = QuestConstants);
-const QuestDockConstants = fn(16861);
+const QuestDockConstants = fn(16918);
 ({
   QUEST_DOCK_CLOSED_HEIGHT: closure_8,
   QUEST_DOCK_COLLAPSED_HEIGHT: closure_9,
@@ -88,7 +88,7 @@ export function useQuestDockModeAnimatedReaction() {
     closure_15,
     cheapWorkletShallowEqual.cheapWorkletShallowEqual,
     height,
-    _mod1709.scheduleOnRN,
+    _mod1710.scheduleOnRN,
     setRestingQuestDockMode,
     questDockWrapperSpecs,
     QuestDockUtils.getQuestDockCollapsedWidth,
@@ -245,7 +245,7 @@ export function useQuestDockModeAnimatedReaction() {
   QuestDockHooksTsx2.__closure = items3;
   QuestDockHooksTsx2.__workletHash = 14570820956228;
   QuestDockHooksTsx2.__initData = tmp14;
-  const animatedReaction = _mod1656.useAnimatedReaction(QuestDockHooksTsx1, QuestDockHooksTsx2);
+  const animatedReaction = _mod1657.useAnimatedReaction(QuestDockHooksTsx1, QuestDockHooksTsx2);
 }
 export function useQuestDockExternalOffset() {
   items = [QuestDockStore];
@@ -342,7 +342,7 @@ export function useActionSheetPressHandler(questCreative) {
     obj2.impressionId = questImpressionId;
     obj.captureAdUserAction(obj2);
     ActionSheetActionCreatorsDefault.openLazy(
-      asyncRequireImpl(16870, dependencyMap.paths),
+      asyncRequireImpl(16927, dependencyMap.paths),
       "QuestDockContextMenuActionSheet",
       { creative, impressionId: questImpressionId },
     );

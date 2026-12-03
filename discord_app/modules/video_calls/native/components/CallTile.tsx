@@ -2,17 +2,17 @@
 import nativeDefault from "../../../../../discord_common/js/packages/tokens/native.tsx";
 import native from "../../../../design/void/native.tsx";
 import useSafeAreaInsetsDefault from "../../../safe_area/useSafeAreaInsets.native.tsx";
-import _mod1656 from "../../../../../_runtime/metro/01656__.js";
+import _mod1657 from "../../../../../_runtime/metro/01657__.js";
 import timing_timing from "../../../../design/animation/reanimated/timing/timing.tsx";
 import ChannelRTCActionCreatorsDefault from "../../../../actions/ChannelRTCActionCreators.tsx";
 import showUserProfileActionSheetDefault from "../../../user_profile/native/showUserProfileActionSheet.tsx";
-import _modDef7837 from "../../../../../_runtime/metro/07837__.js";
+import _modDef7841 from "../../../../../_runtime/metro/07841__.js";
 import RevealProvider from "RevealProvider.tsx";
 import TouchableStreamPreviewDefault from "../../../../components_native/TouchableStreamPreview.tsx";
-import _modDef14248 from "../../../../../_runtime/metro/14248__.js";
-import _modDef14249 from "../../../../../_runtime/metro/14249__.js";
-import _modDef14250 from "../../../../../_runtime/metro/14250__.js";
-import _modDef14251 from "../../../../../_runtime/metro/14251__.js";
+import _modDef14287 from "../../../../../_runtime/metro/14287__.js";
+import _modDef14288 from "../../../../../_runtime/metro/14288__.js";
+import _modDef14289 from "../../../../../_runtime/metro/14289__.js";
+import _modDef14290 from "../../../../../_runtime/metro/14290__.js";
 import ParticipantTitleDefault from "ParticipantTitle.tsx";
 import noop from "../../../../../_runtime/metro/00019__.js";
 import ApplicationStreamingStore from "../../../../stores/ApplicationStreamingStore.tsx";
@@ -30,7 +30,7 @@ class StreamPreviewTile {
     obj1 = {
       guildId: participant.stream.guildId,
       userId: participant.user.id,
-      style: { aspectRatio: "fileFinishedImporting", borderRadius: false },
+      style: { aspectRatio: "fileBytes", borderRadius: false },
       disableTransition: true,
       onPress() {
         return closure_1_8();
@@ -43,17 +43,17 @@ class StreamPreviewTile {
 function ParticipantIcon(participant) {
   participant = participant.participant;
   if (participant.type === constants.STREAM) {
-    let tmp3 = _modDef14248;
+    let tmp3 = _modDef14287;
   } else if (participant.type === tmp2.USER) {
     const voicePlatform = participant.voicePlatform;
     if (constants2.MOBILE === voicePlatform) {
-      tmp3 = _modDef14249;
+      tmp3 = _modDef14288;
     } else if (constants2.XBOX === voicePlatform) {
-      tmp3 = _modDef7837;
+      tmp3 = _modDef7841;
     } else if (constants2.PLAYSTATION === voicePlatform) {
-      tmp3 = _modDef14250;
+      tmp3 = _modDef14289;
     } else if (constants2.QUEST === voicePlatform) {
-      tmp3 = _modDef14251;
+      tmp3 = _modDef14290;
     }
   }
   let tmp14 = null;
@@ -160,13 +160,13 @@ class TileOverlay {
 }
 get_ActivityIndicator = fn(17);
 ({ StyleSheet: closure_4, View: hasOwnProperty } = get_ActivityIndicator);
-const ChannelCallStore = fn(9813);
+const ChannelCallStore = fn(9814);
 ({ resetFocus: closure_8, toggleFocus: closure_9 } = ChannelCallStore);
-const CallConstants = fn(5359);
+const CallConstants = fn(5362);
 ({ ParticipantTypes: closure_10, isStreamParticipant: closure_11, VoicePlatforms: closure_12 } = CallConstants);
 const jsxProd = fn(21);
 ({ jsx: map1, Fragment: closure_14, jsxs: closure_15 } = jsxProd);
-const createStyles = fn(5151);
+const createStyles = fn(5154);
 let obj = {
   liveContainer: { position: "absolute", top: 8, right: 8 },
   titleIcon: { marginRight: 6 },
@@ -185,7 +185,7 @@ let obj3 = {
   paddingHorizontal: 8,
   paddingVertical: 4,
 };
-const ColorUtils = fn(5148);
+const ColorUtils = fn(5151);
 obj3.backgroundColor = ColorUtils.hexOpacityToRgba(nativeDefault.unsafe_rawColors.PRIMARY_700, 0.5);
 obj3.borderRadius = nativeDefault.radii.sm;
 obj.usernameContainer = obj3;

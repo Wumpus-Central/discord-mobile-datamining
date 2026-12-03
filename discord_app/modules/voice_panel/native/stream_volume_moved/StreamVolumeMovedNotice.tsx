@@ -15,9 +15,9 @@ import AuthenticationStore from "../../../../stores/AuthenticationStore.tsx";
 const require = globalThis.__r;
 
 require = fn;
-const showStreamVolumeMovedHint = fn(15475).showStreamVolumeMovedHint;
-const VoicePanelControlsModes = fn(11422).VoicePanelControlsModes;
-const ContentDismissActionType = fn(4997).ContentDismissActionType;
+const showStreamVolumeMovedHint = fn(15527).showStreamVolumeMovedHint;
+const VoicePanelControlsModes = fn(11426).VoicePanelControlsModes;
+const ContentDismissActionType = fn(5000).ContentDismissActionType;
 const jsx = fn(21).jsx;
 const size = fn(2);
 const result = size.fileFinishedImporting("modules/voice_panel/native/stream_volume_moved/StreamVolumeMovedNotice.tsx");

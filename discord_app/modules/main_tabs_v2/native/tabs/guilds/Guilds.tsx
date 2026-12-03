@@ -20,11 +20,11 @@ const result = size.fileFinishedImporting("modules/main_tabs_v2/native/tabs/guil
 
 export default noop.memo(
   function GuildsOnly() {
-    const trackTabPerformance = enabled(17924).useTrackTabPerformance(YouBarNavigatorScreens.GUILDS);
-    let obj = enabled(17924);
-    const tmp5 = isChatBesideChannelList(5323)();
-    const isEligibleForQuests = enabled(9613).getIsEligibleForQuests();
-    const GuildsRenderExperiment = enabled(17925).GuildsRenderExperiment;
+    const trackTabPerformance = enabled(17978).useTrackTabPerformance(YouBarNavigatorScreens.GUILDS);
+    let obj = enabled(17978);
+    const tmp5 = isChatBesideChannelList(5326)();
+    const isEligibleForQuests = enabled(9615).getIsEligibleForQuests();
+    const GuildsRenderExperiment = enabled(17979).GuildsRenderExperiment;
     enabled = GuildsRenderExperiment.useConfig({ location: "GuildsOnly" }).enabled;
     isChatBesideChannelList = undefined;
     dependencyMap = undefined;
@@ -82,7 +82,7 @@ export default noop.memo(
         let ComponentDispatch = enabled(1107).ComponentDispatch;
         const subscription1 = ComponentDispatch.subscribe(constants.BOTTOM_CHANNEL_SCREEN_DRAG_START, allowRender);
         let obj = isChatBesideChannelList(572);
-        let rootNavigationRef = enabled(5328).getRootNavigationRef();
+        let rootNavigationRef = enabled(5331).getRootNavigationRef();
         if (rootNavigationRef != null) {
           rootNavigationRef.addListener("state", handleNavigationChange);
         }
@@ -100,26 +100,26 @@ export default noop.memo(
       }
     }, items);
     if (!isChatBesideChannelList) {
-      isChatBesideChannelList = isChatBesideChannelList(5330)().isChatBesideChannelList;
+      isChatBesideChannelList = isChatBesideChannelList(5333)().isChatBesideChannelList;
     }
     if (!enabled) {
       const obj3 = { gradient: tmp5, children: null };
       const items1 = [
-        closure_8(tmp4(17926), {}),
-        closure_8(tmp4(18332), {}),
-        closure_8(tmp4(18375), { placement: "channel-list" }),
+        closure_8(tmp4(17980), {}),
+        closure_8(tmp4(18715), {}),
+        closure_8(tmp4(18758), { placement: "channel-list" }),
         ,
       ];
       let tmp10Result = isEligibleForQuests;
       if (isEligibleForQuests) {
-        tmp10Result = closure_8(tmp4(16952), {});
+        tmp10Result = closure_8(tmp4(17009), {});
       }
       const obj4 = { children: null };
       items1[3] = tmp10Result;
-      items1[4] = closure_8(tmp(17908).BackgroundChatHost, {});
+      items1[4] = closure_8(tmp(17962).BackgroundChatHost, {});
       obj4.children = items1;
-      obj3.children = closure_9(tmp(16865).QuestDockExternalCoordinationContextProvider, obj4);
-      let tmp10Result2 = closure_8(tmp(5212).ThemeContextProvider, obj3);
+      obj3.children = closure_9(tmp(16922).QuestDockExternalCoordinationContextProvider, obj4);
+      let tmp10Result2 = closure_8(tmp(5215).ThemeContextProvider, obj3);
     } else {
       tmp10Result2 = null;
     }

@@ -1,6 +1,6 @@
 // discord_app/modules/channel/native/openStaticChannelRoute.tsx
 import GlobalUtils from "../../../utils/GlobalUtils.tsx";
-import asyncRequireImpl from "../../../../_runtime/02122_asyncRequireImpl.js";
+import asyncRequireImpl from "../../../../_runtime/02123_asyncRequireImpl.js";
 import ActionSheetActionCreatorsDefault from "../../action_sheet/native/ActionSheetActionCreators.tsx";
 import ModalActionCreatorsDefault from "../../../actions/ModalActionCreators.tsx";
 import safeTransitionToDefault from "../../links/safeTransitionTo.native.tsx";
@@ -9,11 +9,11 @@ import GuildRoleStore from "../../../stores/GuildRoleStore.tsx";
 import GuildStore from "../../../stores/GuildStore.tsx";
 
 require = fn;
-const StaticChannelRoute = fn(5007).StaticChannelRoute;
+const StaticChannelRoute = fn(5010).StaticChannelRoute;
 const Constants = fn(1071);
 ({ GuildFeatures: metroImportDefault, Routes: closure_8 } = Constants);
-const GuildOnboardingTab = fn(7369).GuildOnboardingTab;
-let closure_10 = fn(7365).CHANNELS_AND_ROLES_MODAL_KEY;
+const GuildOnboardingTab = fn(7372).GuildOnboardingTab;
+let closure_10 = fn(7368).CHANNELS_AND_ROLES_MODAL_KEY;
 const size = fn(2);
 const result = size.fileFinishedImporting("modules/channel/native/openStaticChannelRoute.tsx");
 

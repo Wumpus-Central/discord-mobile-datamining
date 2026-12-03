@@ -3,7 +3,7 @@ import SnowflakeUtilsDefault from "../../utils/SnowflakeUtils.tsx";
 import applyDefault from "../../../_runtime/00012_apply.js";
 import DispatcherDefault from "../../Dispatcher.tsx";
 import util from "../../intl/index.native.tsx";
-import _modDef2171 from "../../../_runtime/metro/02171__.js";
+import _modDef2172 from "../../../_runtime/metro/02172__.js";
 import UserUtilsDefault from "../../utils/UserUtils.tsx";
 import useChannelName from "../channel/useChannelName.tsx";
 import QueryTokenizerDefault from "../../lib/QueryTokenizer.tsx";
@@ -20,7 +20,7 @@ import UserStore from "../../stores/UserStore.tsx";
 const SearchTokensDefault = SearchTokens;
 
 require = fn;
-const SearchTabs = fn(8995).SearchTabs;
+const SearchTabs = fn(8998).SearchTabs;
 const Constants = fn(1071);
 ({ SearchTypes: closure_11, SearchTokenTypes } = Constants);
 ({
@@ -96,7 +96,7 @@ export function getSearchTabFetchId(searchContext, MESSAGES, searchResultsQuery)
   return "" + channelId + "-" + MESSAGES + "-" + searchResultsQuery;
 }
 export function getChannelActiveAgoTimestamp(arg0) {
-  const diffResult = _modDef2171().diff(_modDef2171(arg0), "s");
+  const diffResult = _modDef2172().diff(_modDef2172(arg0), "s");
   if (diffResult > c19) {
     const _Math5 = Math;
     const rounded = Math.round(diffResult / tmp3);
@@ -134,7 +134,7 @@ export function getChannelActiveAgoTimestamp(arg0) {
     const intl = util.intl;
     return intl.string(util.t["5Ldpkc"]);
   }
-  const obj = _modDef2171();
+  const obj = _modDef2172();
 }
 export function getIndexingErrorText(searchContext) {
   const type = searchContext.type;
@@ -561,8 +561,8 @@ export function queryHasFilter(arg0, arg1) {
   closure_0 = arg1;
   return navigation.tokenize(arg0).some((type) => type.type === closure_0);
 }
-export function tokenizeQuery(searchQueryString) {
-  return navigation.tokenize(searchQueryString);
+export function tokenizeQuery(queryString) {
+  return navigation.tokenize(queryString);
 }
 export function clearTokenCache() {
   navigation.clearCache();

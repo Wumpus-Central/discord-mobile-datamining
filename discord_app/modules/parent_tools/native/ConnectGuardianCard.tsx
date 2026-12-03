@@ -8,10 +8,10 @@ import UserStore from "../../../stores/UserStore.tsx";
 
 require = fn;
 const View = fn(17).View;
-let closure_6 = fn(8236).FAMILY_CENTER_REQUEST_QR_CODE_URL;
+let closure_6 = fn(8240).FAMILY_CENTER_REQUEST_QR_CODE_URL;
 const jsxProd = fn(21);
 ({ jsx: metroImportDefault, jsxs: closure_8 } = jsxProd);
-const createStyles = fn(5151);
+const createStyles = fn(5154);
 let obj2 = {
   container: { paddingHorizontal: nativeDefault.space.PX_16 },
   compactContainer: null,

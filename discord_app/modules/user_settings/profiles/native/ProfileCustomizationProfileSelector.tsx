@@ -8,9 +8,9 @@ const require = globalThis.__r;
 
 const require = fn;
 const View = fn(17).View;
-let closure_4 = fn(16229).PROFILE_SELECTOR_ACTION_SHEET_KEY;
+let closure_4 = fn(16284).PROFILE_SELECTOR_ACTION_SHEET_KEY;
 const jsx = fn(21).jsx;
-const createStyles = fn(5151);
+const createStyles = fn(5154);
 let obj2 = {
   container: {
     paddingTop: nativeDefault.space.PX_4,
@@ -46,8 +46,8 @@ export default function ProfileCustomizationProfileSelector(guild) {
     onPress: null,
   };
   if (null != guild) {
-    const obj3 = { guild, size: tmp3(6609).GuildIconSizes.XSMALL };
-    let tmpResult = jsx(GuildIconDefault, { guild, size: tmp3(6609).GuildIconSizes.XSMALL });
+    const obj3 = { guild, size: tmp3(6611).GuildIconSizes.XSMALL };
+    let tmpResult = jsx(GuildIconDefault, { guild, size: tmp3(6611).GuildIconSizes.XSMALL });
     let tmp8 = importDefault;
   } else {
     const obj4 = { size: "md", color: nativeDefault.colors.ICON_DEFAULT };
@@ -55,7 +55,7 @@ export default function ProfileCustomizationProfileSelector(guild) {
     tmp8 = importDefault;
   }
   obj2.icon = tmpResult;
-  obj2.trailing = jsx(guild(12685).ChevronSmallDownIcon, { size: "sm", color: tmp8(575).colors.ICON_SUBTLE });
+  obj2.trailing = jsx(guild(12678).ChevronSmallDownIcon, { size: "sm", color: tmp8(575).colors.ICON_SUBTLE });
   const intl2 = tmp3(1112).intl;
   let name1;
   if (guild != null) {
@@ -86,7 +86,7 @@ export default function ProfileCustomizationProfileSelector(guild) {
       });
     });
   };
-  obj6.children = jsx(guild(6756).TableRow, {
+  obj6.children = jsx(guild(6759).TableRow, {
     label: name,
     labelLineClamp: 1,
     icon: null,
@@ -95,6 +95,6 @@ export default function ProfileCustomizationProfileSelector(guild) {
     accessibilityHint: null,
     onPress: null,
   });
-  obj.children = jsx(guild(6847).TableRowGroup, { hasIcons: true, children: null });
+  obj.children = jsx(guild(6850).TableRowGroup, { hasIcons: true, children: null });
   return <View style={closure_6().container}>{null}</View>;
 }

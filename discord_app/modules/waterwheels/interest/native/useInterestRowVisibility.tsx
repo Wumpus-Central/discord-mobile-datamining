@@ -13,8 +13,8 @@ export default function useInterestRowVisibility(onRowSeen, arg1) {
   if (arg1 === undefined) {
     flag = true;
   }
-  let num = first1;
-  if (first1 === undefined) {
+  let num = sum1;
+  if (sum1 === undefined) {
     num = 0;
   }
   noop = undefined;

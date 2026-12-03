@@ -2,15 +2,15 @@
 import showUserProfileActionSheetDefault from "../../../user_profile/native/showUserProfileActionSheet.tsx";
 import BaseIconImage from "../../../../design/components/Icon/native/BaseIconImage.tsx";
 import UserProfileAnalyticsUtils from "../../../user_profile/UserProfileAnalyticsUtils.tsx";
-import _modDef9940 from "../../../../../_runtime/metro/09940__.js";
+import _modDef9941 from "../../../../../_runtime/metro/09941__.js";
 import UserProfileEditorV2Route from "profile_editor_v2/UserProfileEditorV2Route.tsx";
 import noop from "../../../../../_runtime/metro/00019__.js";
 
 require = fn;
 function NitroWheelGradientIcon(size) {
-  return timestampProducer(BaseIconImage.BaseIconImage, { source: _modDef9940, size: size.size });
+  return timestampProducer(BaseIconImage.BaseIconImage, { source: _modDef9941, size: size.size });
 }
-const Constants = fn(8674);
+const Constants = fn(8677);
 ({ TrackUserProfileEditActions: closure_4, UserProfileSections: hasOwnProperty } = Constants);
 const jsxProd = fn(21);
 ({ jsx: closure_6, jsxs: metroImportDefault } = jsxProd);

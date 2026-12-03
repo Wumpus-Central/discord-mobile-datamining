@@ -1,14 +1,17 @@
 // discord_app/modules/conjure/projects/ConjureActionCreators.tsx
 import BackoffDefault from "../../../../discord_common/js/packages/backoff/Backoff.tsx";
 import DispatcherDefault from "../../../Dispatcher.tsx";
+import BigFlagUtilsAll from "../../../../discord_common/js/shared/utils/BigFlagUtils.tsx";
 import EmbeddedSurfaceType from "../../../../discord_common/js/shared/shared-constants/EmbeddedSurfaceType.tsx";
 import conjureProjectSockets from "../connection/conjureProjectSockets.tsx";
 import ConjureWorkerTickets from "../connection/ConjureWorkerTickets.tsx";
 import prefetchConjurePreviewFrame from "../preview/prefetchConjurePreviewFrame.tsx";
 import conjurePreviewSurface from "../preview/conjurePreviewSurface.tsx";
 import createProxyTicket from "../../activities/createProxyTicket.tsx";
+import conjureAppInServer from "conjureAppInServer.tsx";
 import _objectWithoutProperties from "../../../../_runtime/metro/00109__objectWithoutProperties.js";
 import asyncGeneratorStep from "../../../../_runtime/00005_asyncGeneratorStep.js";
+import GuildStore from "../../../stores/GuildStore.tsx";
 import ReadStateStore from "../../../stores/ReadStateStore.tsx";
 import UserStore from "../../../stores/UserStore.tsx";
 import ConjureLastIntegrationStatusStore from "ConjureLastIntegrationStatusStore.tsx";
@@ -17,7 +20,7 @@ import ConjureProjectStore from "ConjureProjectStore.tsx";
 require = fn;
 function listMyProjects() {
   const self = this;
-  const apply = closure_15.apply;
+  const apply = closure_17.apply;
   if (typeof apply === "unknown") {
     let applyArgumentsResult = HermesBuiltin.applyArguments(self);
   } else {
@@ -25,7 +28,7 @@ function listMyProjects() {
   }
   return applyArgumentsResult;
 }
-let closure_15 = async function _listMyProjects() {
+let closure_17 = async function _listMyProjects() {
   if (c4 === 2) {
     c4 = 3;
     throw new TypeError("Generator functions may not be called on executing generators");
@@ -36,7 +39,7 @@ let closure_15 = async function _listMyProjects() {
       const obj2 = { value, done: true };
       return obj2;
     } else {
-      return { value: "JSON", done: "JSON" };
+      return { value: "JSON", done: null };
     }
   } else {
     try {
@@ -68,8 +71,8 @@ let closure_15 = async function _listMyProjects() {
       } else {
         if (1 === ownedProjectsFetchState) {
           c2 = 0;
-          closure_129_1(closure_129_2[9]).dispatch({ type: "CONJURE_PROJECTS_FETCH_FAIL", guildId: null });
-          const obj4 = closure_129_1(closure_129_2[9]);
+          closure_129_1(closure_129_3[10]).dispatch({ type: "CONJURE_PROJECTS_FETCH_FAIL", guildId: null });
+          const obj4 = closure_129_1(closure_129_3[10]);
         } else if (arg0 === 1) {
           c4 = 3;
           throw value;
@@ -81,11 +84,11 @@ let closure_15 = async function _listMyProjects() {
         } else {
           body = value.body;
           const obj9 = { type: "CONJURE_PROJECTS_FETCH_SUCCESS", projects: body, guildId: null };
-          closure_129_1(closure_129_2[9]).dispatch(obj9);
-          closure_129_17(body.map((id) => id.id));
+          closure_129_1(closure_129_3[10]).dispatch(obj9);
+          closure_129_19(body.map((id) => id.id));
           (function forgetMissingProjects() {
             const self = this;
-            const apply = closure_1_18.apply;
+            const apply = closure_1_20.apply;
             if (typeof apply === "unknown") {
               let applyArgumentsResult = HermesBuiltin.applyArguments(self);
             } else {
@@ -94,11 +97,11 @@ let closure_15 = async function _listMyProjects() {
             return applyArgumentsResult;
           })();
           c2 = 0;
-          obj = closure_129_1(closure_129_2[9]);
+          obj = closure_129_1(closure_129_3[10]);
         }
-        ownedProjectsFetchState = closure_129_10.isReconnectListPending();
+        ownedProjectsFetchState = closure_129_12.isReconnectListPending();
         if (ownedProjectsFetchState) {
-          ownedProjectsFetchState = closure_129_14();
+          ownedProjectsFetchState = closure_129_16();
         }
       }
       c4 = 3;
@@ -112,7 +115,7 @@ let closure_15 = async function _listMyProjects() {
     }
   }
 };
-let closure_16 = async function _listGuildProjects(arg0) {
+let closure_18 = async function _listGuildProjects(arg0) {
   if (c5 === 2) {
     c5 = 3;
     throw new TypeError("Generator functions may not be called on executing generators");
@@ -123,7 +126,7 @@ let closure_16 = async function _listGuildProjects(arg0) {
       const obj2 = { value, done: true };
       return obj2;
     } else {
-      return { value: "JSON", done: "JSON" };
+      return { value: "JSON", done: null };
     }
   } else {
     try {
@@ -159,18 +162,18 @@ let closure_16 = async function _listGuildProjects(arg0) {
         if (1 === tmp7) {
           c3 = 0;
           const obj9 = { type: "CONJURE_PROJECTS_FETCH_FAIL", guildId: closure_129_0 };
-          closure_130_1(closure_130_2[9]).dispatch(obj9);
-          const obj4 = closure_130_1(closure_130_2[9]);
+          closure_130_1(closure_130_3[10]).dispatch(obj9);
+          const obj4 = closure_130_1(closure_130_3[10]);
         } else if (arg0 === 1) {
           c5 = 3;
           throw value;
         } else if (arg0 !== 2) {
           body = value.body;
           const obj10 = { type: "CONJURE_PROJECTS_FETCH_SUCCESS", projects: body, guildId: closure_129_0 };
-          closure_130_1(closure_130_2[9]).dispatch(obj10);
-          closure_130_17(body.map((id) => id.id));
+          closure_130_1(closure_130_3[10]).dispatch(obj10);
+          closure_130_19(body.map((id) => id.id));
           c3 = 0;
-          obj = closure_130_1(closure_130_2[9]);
+          obj = closure_130_1(closure_130_3[10]);
         }
         c3 = 0;
         c5 = 3;
@@ -196,7 +199,7 @@ function markParticipatingProjects(arr) {
     DispatcherDefault.dispatch(obj2);
   }
 }
-let closure_18 = async function _forgetMissingProjects() {
+let closure_20 = async function _forgetMissingProjects() {
   if (c7 === 2) {
     c7 = 3;
     throw new TypeError("Generator functions may not be called on executing generators");
@@ -207,7 +210,7 @@ let closure_18 = async function _forgetMissingProjects() {
       const obj3 = { value, done: true };
       return obj3;
     } else {
-      return { value: "JSON", done: "JSON" };
+      return { value: "JSON", done: null };
     }
   } else {
     while (true) {
@@ -239,24 +242,24 @@ let closure_18 = async function _forgetMissingProjects() {
               if (_require !== undefined) {
                 c5 = 1;
                 closure_130_1 = tmp45;
-                if (null == closure_131_10.getProject(closure_130_1)) {
-                  let obj5 = closure_131_0(closure_131_2[11]);
+                if (null == closure_131_12.getProject(closure_130_1)) {
+                  let obj5 = closure_131_0(closure_131_3[12]);
                   if (obj5.isConjureProjectUnread(closure_130_1)) {
-                    let obj6 = closure_131_0(closure_131_2[12]);
+                    let obj6 = closure_131_0(closure_131_3[13]);
                     let _Math = Math;
                     c6 = 2;
                     c7 = 1;
                     let obj8 = { value: obj6.sleep(5000 * Math.random()), done: false };
                     return obj8;
                   } else {
-                    let tmp55 = closure_131_21(closure_130_1);
+                    let tmp55 = closure_131_23(closure_130_1);
                   }
                 }
               }
             }
           }
           c7 = 3;
-          return { value: "JSON", done: "JSON" };
+          return { value: "JSON", done: null };
         }
       } else if (1 === tmp5) {
         c5 = 0;
@@ -272,26 +275,26 @@ let closure_18 = async function _forgetMissingProjects() {
           c7 = 3;
           let obj9 = { value, done: true };
           return obj9;
-        } else if (closure_131_20(closure_130_0)) {
-          if (null == closure_131_10.getProject(closure_130_1)) {
+        } else if (closure_131_22(closure_130_0)) {
+          if (null == closure_131_12.getProject(closure_130_1)) {
             closure_130_2 = null;
             c5 = 2;
             c6 = 4;
             c7 = 1;
-            let obj11 = { value: closure_131_38(closure_130_1, undefined, closure_130_0), done: false };
+            let obj11 = { value: closure_131_40(closure_130_1, undefined, closure_130_0), done: false };
             return obj11;
           }
         } else {
           c5 = 0;
           _require.return();
           c7 = 3;
-          return { value: "JSON", done: "JSON" };
+          return { value: "JSON", done: null };
         }
       } else {
         if (3 === tmp5) {
           c5 = 1;
           closure_130_3 = closure_1_4;
-          let obj2 = closure_131_0(closure_131_2[13]);
+          let obj2 = closure_131_0(closure_131_3[14]);
           closure_130_2 = obj2.createFailureStatus(closure_130_3);
         } else if (arg0 === 1) {
           c7 = 3;
@@ -305,24 +308,24 @@ let closure_18 = async function _forgetMissingProjects() {
         } else {
           c5 = 1;
         }
-        if (closure_131_20(closure_130_0)) {
+        if (closure_131_22(closure_130_0)) {
           if (null == closure_130_2) {
             items = [closure_130_1];
-            let tmp33 = closure_131_17(items);
+            let tmp33 = closure_131_19(items);
           } else {
             let tmp23 = 403 !== closure_130_2;
             if (tmp23) {
               tmp23 = 404 !== closure_130_2;
             }
             if (!tmp23) {
-              let tmp28 = closure_131_21(closure_130_1);
+              let tmp28 = closure_131_23(closure_130_1);
             }
           }
         } else {
           c5 = 0;
           _require.return();
           c7 = 3;
-          return { value: "JSON", done: "JSON" };
+          return { value: "JSON", done: null };
         }
       }
       c5 = 0;
@@ -389,12 +392,12 @@ function resetMissingProjectsOnUserChange() {
     set.clear();
     set1.clear();
     set2.clear();
-    closure_22.cancel();
+    closure_24.cancel();
   }
 }
 function fetchMissingProject() {
   const self = this;
-  const apply = closure_31.apply;
+  const apply = closure_33.apply;
   if (typeof apply === "unknown") {
     let applyArgumentsResult = HermesBuiltin.applyArguments(self);
   } else {
@@ -402,7 +405,7 @@ function fetchMissingProject() {
   }
   return applyArgumentsResult;
 }
-let closure_31 = async function _fetchMissingProject(arg0) {
+let closure_33 = async function _fetchMissingProject(arg0) {
   if (c6 === 2) {
     c6 = 3;
     throw new TypeError("Generator functions may not be called on executing generators");
@@ -413,7 +416,7 @@ let closure_31 = async function _fetchMissingProject(arg0) {
       const obj3 = { value, done: true };
       return obj3;
     } else {
-      return { value: "JSON", done: "JSON" };
+      return { value: "JSON", done: null };
     }
   } else {
     try {
@@ -434,7 +437,7 @@ let closure_31 = async function _fetchMissingProject(arg0) {
           closure_129_2 = undefined;
           const tmp40 = currentSession();
           closure_129_2 = tmp40;
-          closure_28 = closure_0;
+          closure_30 = closure_0;
           c4 = 1;
           c5 = 2;
           c6 = 1;
@@ -445,8 +448,8 @@ let closure_31 = async function _fetchMissingProject(arg0) {
         if (1 === tmp7) {
           c4 = 0;
           closure_129_3 = closure_3;
-          closure_129_1 = closure_130_0(closure_130_2[13]).createFailureStatus(closure_129_3);
-          const obj2 = closure_130_0(closure_130_2[13]);
+          closure_129_1 = closure_130_0(closure_130_3[14]).createFailureStatus(closure_129_3);
+          const obj2 = closure_130_0(closure_130_3[14]);
         } else if (arg0 === 1) {
           c6 = 3;
           throw value;
@@ -459,10 +462,10 @@ let closure_31 = async function _fetchMissingProject(arg0) {
           closure_129_1 = 200;
           c4 = 0;
         }
-        closure_130_28 = null;
+        closure_130_30 = null;
         let tmp19 = 200 === closure_129_1;
         if (!tmp19) {
-          tmp19 = !closure_130_20(closure_129_2);
+          tmp19 = !closure_130_22(closure_129_2);
         }
         if (tmp19) {
           c6 = 3;
@@ -471,12 +474,12 @@ let closure_31 = async function _fetchMissingProject(arg0) {
         } else {
           if (403 !== closure_129_1) {
             if (404 !== closure_129_1) {
-              closure_130_24.delete(closure_129_0);
+              closure_130_26.delete(closure_129_0);
               let flag = true;
             }
           }
-          closure_130_25.add(closure_129_0);
-          closure_130_21(closure_129_0);
+          closure_130_27.add(closure_129_0);
+          closure_130_23(closure_129_0);
           flag = false;
         }
       }
@@ -491,7 +494,7 @@ let closure_31 = async function _fetchMissingProject(arg0) {
     }
   }
 };
-let closure_32 = async function _fetchMissingConjureProjectNow() {
+let closure_34 = async function _fetchMissingConjureProjectNow() {
   c3 = 0;
   c4 = 0;
   return (async (arg0) => {
@@ -505,7 +508,7 @@ let closure_32 = async function _fetchMissingConjureProjectNow() {
         const obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "JSON", done: "JSON" };
+        return { value: "JSON", done: null };
       }
     } else {
       try {
@@ -548,8 +551,8 @@ let closure_32 = async function _fetchMissingConjureProjectNow() {
             str = "failed";
           }
           obj7.status = str;
-          closure_130_1(closure_130_2[9]).dispatch(obj7);
-          obj = closure_130_1(closure_130_2[9]);
+          closure_130_1(closure_130_3[10]).dispatch(obj7);
+          obj = closure_130_1(closure_130_3[10]);
         }
         c4 = 3;
         const obj8 = { value, done: true };
@@ -563,7 +566,7 @@ let closure_32 = async function _fetchMissingConjureProjectNow() {
 };
 function drainMissingProjects() {
   const self = this;
-  const apply = closure_34.apply;
+  const apply = closure_36.apply;
   if (typeof apply === "unknown") {
     let applyArgumentsResult = HermesBuiltin.applyArguments(self);
   } else {
@@ -571,7 +574,7 @@ function drainMissingProjects() {
   }
   return applyArgumentsResult;
 }
-let closure_34 = async function _drainMissingProjects() {
+let closure_36 = async function _drainMissingProjects() {
   if (c8 === 2) {
     c8 = 3;
     throw new TypeError("Generator functions may not be called on executing generators");
@@ -582,7 +585,7 @@ let closure_34 = async function _drainMissingProjects() {
       const obj2 = { value, done: true };
       return obj2;
     } else {
-      return { value: "JSON", done: "JSON" };
+      return { value: "JSON", done: null };
     }
   } else {
     while (true) {
@@ -599,38 +602,38 @@ let closure_34 = async function _drainMissingProjects() {
           closure_4 = tmp;
           closure_3 = tmp2;
           closure_131_1 = undefined;
-          c27 = true;
+          c29 = true;
           closure_131_0 = [];
           closure_1 = dependencyMap;
           _require = dependencyMap[Symbol.iterator]();
           if (_require === undefined) {
-            closure_132_27 = false;
+            closure_132_29 = false;
             if (0 !== closure_131_0.length) {
-              let failResult = closure_132_22.fail(() => {
+              let failResult = closure_132_24.fail(() => {
                 for (const item10005 of closure_1_0) {
                   let addResult = set.add(item10005);
                   continue;
                 }
-                if (!closure_2_27) {
-                  closure_2_33();
+                if (!closure_2_29) {
+                  closure_2_35();
                 }
               });
             } else {
-              let succeedResult = closure_132_22.succeed();
+              let succeedResult = closure_132_24.succeed();
             }
             c8 = 3;
           } else {
             c6 = 1;
             closure_131_1 = tmp12;
-            let deleteResult = closure_132_26.delete(closure_131_1);
-            if (!closure_132_24.has(closure_131_1)) {
-              let addResult = closure_132_24.add(closure_131_1);
-              let tmp20 = null == closure_132_10.getProject(closure_131_1);
+            let deleteResult = closure_132_28.delete(closure_131_1);
+            if (!closure_132_26.has(closure_131_1)) {
+              let addResult = closure_132_26.add(closure_131_1);
+              let tmp20 = null == closure_132_12.getProject(closure_131_1);
               closure_2 = tmp20;
               if (tmp20) {
                 c7 = 2;
                 c8 = 1;
-                let obj4 = { value: closure_132_30(closure_131_1), done: false };
+                let obj4 = { value: closure_132_32(closure_131_1), done: false };
                 return obj4;
               }
             }
@@ -640,7 +643,7 @@ let closure_34 = async function _drainMissingProjects() {
       } else if (1 === tmp5) {
         c6 = 0;
         _require.return();
-        throw _objectWithoutProperties;
+        throw closure_1_5;
       } else if (arg0 === 1) {
         c8 = 3;
         throw value;
@@ -659,7 +662,7 @@ let closure_34 = async function _drainMissingProjects() {
     }
   }
 };
-let closure_36 = async function _requestProjectLimit(arg0) {
+let closure_38 = async function _requestProjectLimit(arg0) {
   if (c6 === 2) {
     c6 = 3;
     throw new TypeError("Generator functions may not be called on executing generators");
@@ -670,7 +673,7 @@ let closure_36 = async function _requestProjectLimit(arg0) {
       const obj3 = { value, done: true };
       return obj3;
     } else {
-      return { value: "JSON", done: "JSON" };
+      return { value: "JSON", done: null };
     }
   } else {
     try {
@@ -701,7 +704,7 @@ let closure_36 = async function _requestProjectLimit(arg0) {
         if (1 === tmp7) {
           c4 = 0;
           closure_129_3 = closure_3;
-          closure_129_2 = closure_130_1(closure_130_2[15])(closure_129_3);
+          closure_129_2 = closure_130_1(closure_130_3[16])(closure_129_3);
         } else if (arg0 === 1) {
           c6 = 3;
           throw value;
@@ -715,13 +718,13 @@ let closure_36 = async function _requestProjectLimit(arg0) {
           c4 = 0;
         }
         let userId;
-        if (closure_130_35 != null) {
-          userId = closure_130_35.userId;
+        if (closure_130_37 != null) {
+          userId = closure_130_37.userId;
         }
         if (userId === closure_129_0) {
-          closure_130_35 = null;
+          closure_130_37 = null;
         }
-        const currentUser = closure_130_8.getCurrentUser();
+        const currentUser = closure_130_10.getCurrentUser();
         let id;
         if (currentUser != null) {
           id = currentUser.id;
@@ -732,11 +735,11 @@ let closure_36 = async function _requestProjectLimit(arg0) {
             maxProjects: max_projects,
             failureCode: closure_129_2,
           };
-          closure_130_1(closure_130_2[9]).dispatch(obj7);
-          const obj2 = closure_130_1(closure_130_2[9]);
+          closure_130_1(closure_130_3[10]).dispatch(obj7);
+          const obj2 = closure_130_1(closure_130_3[10]);
         }
         c6 = 3;
-        return { value: "JSON", done: "JSON" };
+        return { value: "JSON", done: null };
       }
     } catch (tmp37) {
       closure_3 = tmp37;
@@ -751,7 +754,7 @@ let closure_36 = async function _requestProjectLimit(arg0) {
 };
 function getProject() {
   const self = this;
-  const apply = closure_39.apply;
+  const apply = closure_41.apply;
   if (typeof apply === "unknown") {
     let applyArgumentsResult = HermesBuiltin.applyArguments(self);
   } else {
@@ -759,7 +762,7 @@ function getProject() {
   }
   return applyArgumentsResult;
 }
-let closure_39 = async function _getProject(arg0) {
+let closure_41 = async function _getProject(arg0) {
   closure_0 = arg0;
   closure_2 = arg2;
   c6 = 0;
@@ -775,7 +778,7 @@ let closure_39 = async function _getProject(arg0) {
         const obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "JSON", done: "JSON" };
+        return { value: "JSON", done: null };
       }
     } else {
       try {
@@ -834,7 +837,7 @@ let closure_39 = async function _getProject(arg0) {
             aborted = closure_132_1.aborted;
           }
           if (true !== aborted) {
-            closure_133_42(closure_132_0, closure_132_4.body, closure_132_3);
+            closure_133_44(closure_132_0, closure_132_4.body, closure_132_3);
           }
           tmp14 = closure_132_1 == aborted;
         }
@@ -868,6 +871,9 @@ function applyProjectRead(projectId, project, applied) {
       owner_authorization_revoked: null,
       test_app_authorization_missing: null,
       preview_app_channels: null,
+      approvable_bot_permissions: null,
+      pending_bot_permissions: null,
+      approved_bot_permissions: null,
     };
     ({
       bot_permissions_changed: obj3.bot_permissions_changed,
@@ -877,60 +883,38 @@ function applyProjectRead(projectId, project, applied) {
       owner_authorization_revoked: obj3.owner_authorization_revoked,
     } = project);
     obj5.test_app_authorization_missing = true === project.test_app_authorization_missing;
-    obj5.preview_app_channels = project.preview_app_channels;
+    ({
+      preview_app_channels: obj3.preview_app_channels,
+      approvable_bot_permissions: obj3.approvable_bot_permissions,
+      pending_bot_permissions: obj3.pending_bot_permissions,
+      approved_bot_permissions: obj3.approved_bot_permissions,
+    } = project);
     const obj8 = { type: "CONJURE_PROJECT_INTEGRATION_STATUS_UPDATE", projectId, integrationStatus: obj5 };
     DispatcherDefault.dispatch(obj8);
   }
   tmp2 = null == value || applied < value.applied;
 }
 function applyProjectChange(projectId, project) {
-  let obj2 = map1.get(projectId);
-  if (obj2 == null) {
-    obj2 = { started: 0, applied: 0 };
+  let obj1 = map1.get(projectId);
+  if (obj1 == null) {
+    obj1 = { started: 0, applied: 0 };
   }
-  obj2.started = obj2.started + 1;
-  const result = map1.set(projectId, obj2);
-  const started = obj2.started;
-  const value2 = map1.get(projectId);
-  if (!tmp3) {
-    value2.applied = started;
-    const obj4 = { type: "CONJURE_PROJECT_UPDATE_SUCCESS", project: project.project };
-    DispatcherDefault.dispatch(obj4);
-    const obj7 = {
-      bot_permissions_changed: null,
-      integration_installed: null,
-      preview_ready: null,
-      has_activity: null,
-      owner_authorization_revoked: null,
-      test_app_authorization_missing: null,
-      preview_app_channels: null,
-    };
-    ({
-      bot_permissions_changed: obj5.bot_permissions_changed,
-      integration_installed: obj5.integration_installed,
-      preview_ready: obj5.preview_ready,
-      has_activity: obj5.has_activity,
-      owner_authorization_revoked: obj5.owner_authorization_revoked,
-    } = project);
-    obj7.test_app_authorization_missing = true === project.test_app_authorization_missing;
-    obj7.preview_app_channels = project.preview_app_channels;
-    const obj10 = { type: "CONJURE_PROJECT_INTEGRATION_STATUS_UPDATE", projectId, integrationStatus: obj7 };
-    DispatcherDefault.dispatch(obj10);
-  }
-  tmp3 = null == value2 || started < value2.applied;
+  obj1.started = obj1.started + 1;
+  const result = map1.set(projectId, obj1);
+  applyProjectRead(projectId, project, obj1.started);
 }
-let closure_44 = async function _createProject() {
+let closure_46 = async function _createProject() {
   closure_2 = tmp5;
   closure_1 = tmp2;
   await postProject(closure_0);
   closure_129_0 = value;
   const ws_ticket = closure_129_0.ws_ticket;
   const remix_preview = closure_129_0.remix_preview;
-  closure_129_1 = closure_130_5(closure_129_0, closure_130_3);
-  closure_130_1(closure_130_2[9]).dispatch({ type: "CONJURE_PROJECT_CREATE_SUCCESS", project: closure_129_1 });
+  closure_129_1 = closure_130_6(closure_129_0, closure_130_4);
+  closure_130_1(closure_130_3[10]).dispatch({ type: "CONJURE_PROJECT_CREATE_SUCCESS", project: closure_129_1 });
   return closure_129_1.id;
 };
-let closure_45 = async function _createRemix() {
+let closure_47 = async function _createRemix() {
   closure_2 = tmp5;
   closure_1 = tmp2;
   await postProject(closure_0);
@@ -938,13 +922,13 @@ let closure_45 = async function _createRemix() {
   const ws_ticket = closure_129_0.ws_ticket;
   const remix_preview = closure_129_0.remix_preview;
   const remix_accepted = closure_129_0.remix_accepted;
-  closure_129_1 = closure_130_5(closure_129_0, closure_130_4);
-  closure_130_1(closure_130_2[9]).dispatch({ type: "CONJURE_PROJECT_CREATE_SUCCESS", project: closure_129_1 });
+  closure_129_1 = closure_130_6(closure_129_0, closure_130_5);
+  closure_130_1(closure_130_3[10]).dispatch({ type: "CONJURE_PROJECT_CREATE_SUCCESS", project: closure_129_1 });
   return closure_129_0;
 };
 function postProject() {
   const self = this;
-  const apply = closure_47.apply;
+  const apply = closure_49.apply;
   if (typeof apply === "unknown") {
     let applyArgumentsResult = HermesBuiltin.applyArguments(self);
   } else {
@@ -952,7 +936,7 @@ function postProject() {
   }
   return applyArgumentsResult;
 }
-let closure_47 = async function _postProject(arg0) {
+let closure_49 = async function _postProject(arg0) {
   let flags = arg0;
   c6 = 0;
   c7 = 0;
@@ -968,7 +952,7 @@ let closure_47 = async function _postProject(arg0) {
         const obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "JSON", done: "JSON" };
+        return { value: "JSON", done: null };
       }
     } else {
       try {
@@ -1007,11 +991,11 @@ let closure_47 = async function _postProject(arg0) {
         } else if (1 === tmp7) {
           c5 = 0;
           closure_130_1 = closure_4;
-          const result = closure_131_0(closure_131_2[13]).classifyCreateFailure(closure_130_1);
-          const obj4 = closure_131_0(closure_131_2[13]);
-          const conjureCreateError = new closure_131_0(closure_131_2[13]).ConjureCreateError(
+          const result = closure_131_0(closure_131_3[14]).classifyCreateFailure(closure_130_1);
+          const obj4 = closure_131_0(closure_131_3[14]);
+          const conjureCreateError = new closure_131_0(closure_131_3[14]).ConjureCreateError(
             result,
-            closure_131_0(closure_131_2[13]).createFailureStatus(closure_130_1),
+            closure_131_0(closure_131_3[14]).createFailureStatus(closure_130_1),
           );
           throw conjureCreateError;
         } else if (arg0 === 1) {
@@ -1025,8 +1009,8 @@ let closure_47 = async function _postProject(arg0) {
         } else {
           body = value.body;
           if (null != body.ws_ticket) {
-            const result1 = closure_131_0(closure_131_2[17]).rememberCreatedProjectTicket(body.id, body.ws_ticket);
-            obj = closure_131_0(closure_131_2[17]);
+            const result1 = closure_131_0(closure_131_3[18]).rememberCreatedProjectTicket(body.id, body.ws_ticket);
+            obj = closure_131_0(closure_131_3[18]);
           }
           c5 = 0;
           c7 = 3;
@@ -1045,7 +1029,7 @@ let closure_47 = async function _postProject(arg0) {
     }
   })();
 };
-let closure_48 = async function _patchProject(arg0) {
+let closure_50 = async function _patchProject(arg0) {
   closure_0 = arg0;
   c4 = 0;
   c5 = 0;
@@ -1056,13 +1040,13 @@ let closure_48 = async function _patchProject(arg0) {
     const request = { url: Endpoints.CONJURE_PROJECT(closure_0), body, rejectWithError: false };
     await HTTP.patch(request);
     closure_130_0 = value;
-    closure_131_1(closure_131_2[9]).dispatch({ type: "CONJURE_PROJECT_UPDATE_SUCCESS", project: closure_130_0.body });
+    closure_131_1(closure_131_3[10]).dispatch({ type: "CONJURE_PROJECT_UPDATE_SUCCESS", project: closure_130_0.body });
     return closure_130_0;
   })();
 };
 function fetchConjureApplication() {
   const self = this;
-  const apply = closure_50.apply;
+  const apply = closure_52.apply;
   if (typeof apply === "unknown") {
     let applyArgumentsResult = HermesBuiltin.applyArguments(self);
   } else {
@@ -1070,7 +1054,7 @@ function fetchConjureApplication() {
   }
   return applyArgumentsResult;
 }
-let closure_50 = async function _fetchConjureApplication(arg0) {
+let closure_52 = async function _fetchConjureApplication(arg0) {
   if (c4 === 2) {
     c4 = 3;
     throw new TypeError("Generator functions may not be called on executing generators");
@@ -1081,7 +1065,7 @@ let closure_50 = async function _fetchConjureApplication(arg0) {
       const obj2 = { value, done: true };
       return obj2;
     } else {
-      return { value: "JSON", done: "JSON" };
+      return { value: "JSON", done: null };
     }
   } else {
     try {
@@ -1114,11 +1098,11 @@ let closure_50 = async function _fetchConjureApplication(arg0) {
         bot = value.bot;
         if (null != bot) {
           const obj7 = { type: "USER_UPDATE", user: bot };
-          closure_130_1(closure_130_2[9]).dispatch(obj7);
-          obj = closure_130_1(closure_130_2[9]);
+          closure_130_1(closure_130_3[10]).dispatch(obj7);
+          obj = closure_130_1(closure_130_3[10]);
         }
         c4 = 3;
-        return { value: "JSON", done: "JSON" };
+        return { value: "JSON", done: null };
       }
     } catch (tmp18) {
       c4 = tmp;
@@ -1126,7 +1110,7 @@ let closure_50 = async function _fetchConjureApplication(arg0) {
     }
   }
 };
-let closure_51 = async function _refreshPreviewApplication(arg0) {
+let closure_53 = async function _refreshPreviewApplication(arg0) {
   if (c1 === 2) {
     c1 = 3;
     throw new TypeError("Generator functions may not be called on executing generators");
@@ -1137,7 +1121,7 @@ let closure_51 = async function _refreshPreviewApplication(arg0) {
       const obj2 = { value, done: true };
       return obj2;
     } else {
-      return { value: "JSON", done: "JSON" };
+      return { value: "JSON", done: null };
     }
   } else {
     try {
@@ -1172,7 +1156,7 @@ let closure_51 = async function _refreshPreviewApplication(arg0) {
         return obj;
       }
       c1 = 3;
-      return { value: "JSON", done: "JSON" };
+      return { value: "JSON", done: null };
     } catch (tmp11) {
       c1 = tmp;
       throw tmp11;
@@ -1181,7 +1165,7 @@ let closure_51 = async function _refreshPreviewApplication(arg0) {
 };
 function updateProjectSettings() {
   const self = this;
-  const apply = closure_53.apply;
+  const apply = closure_55.apply;
   if (typeof apply === "unknown") {
     let applyArgumentsResult = HermesBuiltin.applyArguments(self);
   } else {
@@ -1189,7 +1173,7 @@ function updateProjectSettings() {
   }
   return applyArgumentsResult;
 }
-let closure_53 = async function _updateProjectSettings() {
+let closure_55 = async function _updateProjectSettings() {
   closure_3 = tmp5;
   closure_2 = tmp2;
   closure_130_0 = closure_1;
@@ -1200,7 +1184,7 @@ let closure_53 = async function _updateProjectSettings() {
   closure_130_1 = prop;
   await (function patchProject() {
     const self = this;
-    const apply = closure_1_48.apply;
+    const apply = closure_1_50.apply;
     if (typeof apply === "unknown") {
       let applyArgumentsResult = HermesBuiltin.applyArguments(self);
     } else {
@@ -1215,7 +1199,7 @@ let closure_53 = async function _updateProjectSettings() {
     tmp9 = closure_130_1 !== closure_130_3;
   }
   if (tmp9) {
-    closure_131_1(closure_131_2[24])(closure_130_1);
+    closure_131_1(closure_131_3[25])(closure_130_1);
   }
   let tmp18 = null == closure_130_3;
   if (!tmp18) {
@@ -1235,12 +1219,12 @@ let closure_53 = async function _updateProjectSettings() {
     tmp18 = tmp21;
   }
   if (!tmp18) {
-    closure_131_49(closure_130_3).catch(() => {});
-    closure_131_49(closure_130_3);
+    closure_131_51(closure_130_3).catch(() => {});
+    closure_131_51(closure_130_3);
   }
   return closure_130_2;
 };
-let closure_54 = async function _setConjureProjectServer(arg0) {
+let closure_56 = async function _setConjureProjectServer(arg0) {
   if (c5 === 2) {
     c5 = 3;
     throw new TypeError("Generator functions may not be called on executing generators");
@@ -1251,7 +1235,7 @@ let closure_54 = async function _setConjureProjectServer(arg0) {
       const obj2 = { value, done: true };
       return obj2;
     } else {
-      return { value: "JSON", done: "JSON" };
+      return { value: "JSON", done: null };
     }
   } else {
     try {
@@ -1283,13 +1267,13 @@ let closure_54 = async function _setConjureProjectServer(arg0) {
         obj = { value, done: true };
         return obj;
       } else {
-        closure_130_1 = closure_131_40.get(closure_130_0);
+        closure_130_1 = closure_131_42.get(closure_130_0);
         if (null != closure_130_1) {
-          closure_130_1.applied = closure_131_41(closure_130_0);
+          closure_130_1.applied = closure_131_43(closure_130_0);
         }
-        closure_131_60(closure_130_0);
+        closure_131_64(closure_130_0);
         c5 = 3;
-        return { value: "JSON", done: "JSON" };
+        return { value: "JSON", done: null };
       }
     } catch (tmp26) {
       c5 = tmp;
@@ -1297,7 +1281,7 @@ let closure_54 = async function _setConjureProjectServer(arg0) {
     }
   }
 };
-let closure_55 = async function _fetchApplicationChannels(arg0) {
+let closure_57 = async function _fetchApplicationChannels(arg0) {
   if (c1 === 2) {
     c1 = 3;
     throw new TypeError("Generator functions may not be called on executing generators");
@@ -1308,7 +1292,7 @@ let closure_55 = async function _fetchApplicationChannels(arg0) {
       const obj2 = { value, done: true };
       return obj2;
     } else {
-      return { value: "JSON", done: "JSON" };
+      return { value: "JSON", done: null };
     }
   } else {
     try {
@@ -1361,7 +1345,7 @@ let closure_55 = async function _fetchApplicationChannels(arg0) {
 };
 function deleteProject() {
   const self = this;
-  const apply = closure_57.apply;
+  const apply = closure_59.apply;
   if (typeof apply === "unknown") {
     let applyArgumentsResult = HermesBuiltin.applyArguments(self);
   } else {
@@ -1369,7 +1353,7 @@ function deleteProject() {
   }
   return applyArgumentsResult;
 }
-let closure_57 = async function _deleteProject() {
+let closure_59 = async function _deleteProject() {
   c5 = 0;
   c6 = 0;
   c4 = 0;
@@ -1384,7 +1368,7 @@ let closure_57 = async function _deleteProject() {
         const obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "JSON", done: "JSON" };
+        return { value: "JSON", done: null };
       }
     } else {
       try {
@@ -1416,7 +1400,7 @@ let closure_57 = async function _deleteProject() {
           c4 = 0;
           closure_129_2 = closure_3;
           const obj8 = { type: "CONJURE_PROJECT_DELETE_FAIL", projectId: closure_129_0 };
-          closure_130_1(closure_130_2[9]).dispatch(obj8);
+          closure_130_1(closure_130_3[10]).dispatch(obj8);
           throw closure_129_2;
         } else if (arg0 === 1) {
           c6 = 3;
@@ -1430,7 +1414,7 @@ let closure_57 = async function _deleteProject() {
           closure_129_1 = value;
           c4 = 0;
           const obj11 = { type: "CONJURE_PROJECT_DELETE_SUCCESS", projectId: closure_129_0 };
-          closure_130_1(closure_130_2[9]).dispatch(obj11);
+          closure_130_1(closure_130_3[10]).dispatch(obj11);
           c6 = 3;
           const obj12 = { value: closure_129_1, done: true };
           return obj12;
@@ -1447,7 +1431,7 @@ let closure_57 = async function _deleteProject() {
     }
   })();
 };
-let closure_58 = async function _makeConjureProjectPersonal(arg0) {
+let closure_60 = async function _makeConjureProjectPersonal(arg0) {
   if (c4 === 2) {
     c4 = 3;
     throw new TypeError("Generator functions may not be called on executing generators");
@@ -1458,7 +1442,7 @@ let closure_58 = async function _makeConjureProjectPersonal(arg0) {
       const obj2 = { value, done: true };
       return obj2;
     } else {
-      return { value: "JSON", done: "JSON" };
+      return { value: "JSON", done: null };
     }
   } else {
     try {
@@ -1501,16 +1485,16 @@ let closure_58 = async function _makeConjureProjectPersonal(arg0) {
         return obj;
       } else {
         body = value.body;
-        closure_130_43(closure_129_0, body);
+        closure_130_45(closure_129_0, body);
         let tmp9 = null != closure_129_1;
         if (tmp9) {
           tmp9 = closure_129_1 !== body.project.preview_application_id;
         }
         if (tmp9) {
-          closure_130_1(closure_130_2[24])(closure_129_1);
+          closure_130_1(closure_130_3[25])(closure_129_1);
         }
         c4 = 3;
-        return { value: "JSON", done: "JSON" };
+        return { value: "JSON", done: null };
       }
     } catch (tmp21) {
       c4 = tmp;
@@ -1518,7 +1502,7 @@ let closure_58 = async function _makeConjureProjectPersonal(arg0) {
     }
   }
 };
-let closure_59 = async function _installConjureProjectForCollaborator(arg0) {
+let closure_61 = async function _installConjureProjectForCollaborator(arg0) {
   if (c4 === 2) {
     c4 = 3;
     throw new TypeError("Generator functions may not be called on executing generators");
@@ -1529,7 +1513,7 @@ let closure_59 = async function _installConjureProjectForCollaborator(arg0) {
       const obj2 = { value, done: true };
       return obj2;
     } else {
-      return { value: "JSON", done: "JSON" };
+      return { value: "JSON", done: null };
     }
   } else {
     try {
@@ -1543,7 +1527,7 @@ let closure_59 = async function _installConjureProjectForCollaborator(arg0) {
           const obj3 = { value, done: true };
           return obj3;
         } else {
-          dependencyMap = applyProjectChange;
+          importAll = applyProjectChange;
           closure_1 = closure_0;
           const HTTP = require("HTTPUtils").HTTP;
           const obj4 = { url: null, rejectWithError: true };
@@ -1562,15 +1546,64 @@ let closure_59 = async function _installConjureProjectForCollaborator(arg0) {
         obj = { value, done: true };
         return obj;
       } else {
-        dependencyMap(closure_1, value.body);
+        importAll(closure_1, value.body);
         c4 = 3;
-        return { value: "JSON", done: "JSON" };
+        return { value: "JSON", done: null };
       }
     } catch (tmp8) {
       c4 = tmp;
       throw tmp8;
     }
   }
+};
+function updateConjureBotPermissions() {
+  const self = this;
+  const apply = closure_63.apply;
+  if (typeof apply === "unknown") {
+    let applyArgumentsResult = HermesBuiltin.applyArguments(self);
+  } else {
+    applyArgumentsResult = apply(self, arguments);
+  }
+  return applyArgumentsResult;
+}
+let closure_63 = async function _updateConjureBotPermissions() {
+  closure_6 = tmp2;
+  closure_133_0 = closure_0;
+  const deserializer3 = BigFlagUtilsAll;
+  integrationStatus = integrationStatus.getIntegrationStatus(closure_0);
+  if (integrationStatus != null) {
+    const prop = integrationStatus.approved_bot_permissions;
+  }
+  c2 = prop;
+  if (prop == null) {
+    c2 = "0";
+  }
+  const deserializer = BigFlagUtilsAll;
+  const allow = importDefault.allow;
+  c3 = allow;
+  if (allow == null) {
+    c3 = "0";
+  }
+  const deserializer2 = BigFlagUtilsAll;
+  const deny = importDefault.deny;
+  c4 = deny;
+  if (deny == null) {
+    c4 = "0";
+  }
+  const HTTP = require("HTTPUtils").HTTP;
+  const request = { url: Endpoints.CONJURE_PROJECT(closure_0), body: null, rejectWithError: true };
+  const obj4 = { approved_bot_permissions: null };
+  const deserializeResult = deserializer3.deserialize(c2);
+  const deserializeResult1 = deserializer.deserialize(c3);
+  BigFlagUtilsAll;
+  obj4.approved_bot_permissions = BigFlagUtilsAll.remove(
+    BigFlagUtilsAll.add(deserializeResult, deserializeResult1),
+    deserializer2.deserialize(c4),
+  ).toString();
+  request.body = obj4;
+  await HTTP.patch(request);
+  await closure_134_40(closure_133_0);
+  return value.body;
 };
 function refreshConjureInstallState(id) {
   _require = id;
@@ -1586,17 +1619,17 @@ function refreshConjureInstallState(id) {
     const obj2 = require("conjureAppInServer");
   }
 }
-let closure_3 = ["ws_ticket", "remix_preview"];
-let closure_4 = ["ws_ticket", "remix_preview", "remix_accepted"];
+let closure_4 = ["ws_ticket", "remix_preview"];
+let closure_5 = ["ws_ticket", "remix_preview", "remix_accepted"];
 const Endpoints = fn(1071).Endpoints;
-const ReadStateTypes = fn(6007).ReadStateTypes;
+const ReadStateTypes = fn(6009).ReadStateTypes;
 const logger = new fn(4).Logger("ConjureActionCreators");
-let closure_22 = new BackoffDefault(30000, 300000);
+let closure_24 = new BackoffDefault(30000, 300000);
 const set = new Set();
 const set1 = new Set();
 const set2 = new Set();
-let c27 = false;
-let c28 = null;
+let c29 = false;
+let c30 = null;
 const map = new Map();
 const map1 = new Map();
 const size = fn(2);
@@ -1636,18 +1669,51 @@ export function applyPublishedPreview(projectId, arg1) {
     obj4 = {};
   }
   const merged = Object.assign(obj4);
+  let prop;
+  if (integrationStatus != null) {
+    prop = integrationStatus.approvable_bot_permissions;
+  }
+  if (null != prop) {
+    const obj5 = { approvable_bot_permissions: integrationStatus.approvable_bot_permissions };
+    let obj6 = obj5;
+  } else {
+    obj6 = {};
+  }
+  const merged1 = Object.assign(obj6);
+  let prop1;
+  if (integrationStatus != null) {
+    prop1 = integrationStatus.pending_bot_permissions;
+  }
+  if (null != prop1) {
+    const obj7 = { pending_bot_permissions: integrationStatus.pending_bot_permissions };
+    let obj8 = obj7;
+  } else {
+    obj8 = {};
+  }
+  const merged2 = Object.assign(obj8);
+  let prop2;
+  if (integrationStatus != null) {
+    prop2 = integrationStatus.approved_bot_permissions;
+  }
+  if (null != prop2) {
+    const obj9 = { approved_bot_permissions: integrationStatus.approved_bot_permissions };
+    let obj10 = obj9;
+  } else {
+    obj10 = {};
+  }
+  const merged3 = Object.assign(obj10);
   obj2.preview_ready = true;
   obj2.has_activity = hasActivity;
   obj2.integration_installed = integrationInstalled;
   obj2.bot_permissions_changed = botPermissionsChanged;
   DispatcherDefault.dispatch({ type: "CONJURE_PROJECT_INTEGRATION_STATUS_UPDATE", projectId, integrationStatus: obj2 });
-  const obj5 = { type: "CONJURE_PROJECT_INTEGRATION_STATUS_UPDATE", projectId, integrationStatus: obj2 };
+  const obj11 = { type: "CONJURE_PROJECT_INTEGRATION_STATUS_UPDATE", projectId, integrationStatus: obj2 };
   const tmpResult = DispatcherDefault;
 }
 export { listMyProjects };
 export function listGuildProjects() {
   const self = this;
-  const apply = closure_16.apply;
+  const apply = closure_18.apply;
   if (typeof apply === "unknown") {
     let applyArgumentsResult = HermesBuiltin.applyArguments(self);
   } else {
@@ -1676,7 +1742,7 @@ export function isConjureProjectUnavailable(c1) {
 export function isConjureProjectReadDone(arg0) {
   let hasItem = set.has(arg0);
   if (hasItem) {
-    hasItem = c28 !== arg0;
+    hasItem = c30 !== arg0;
   }
   return hasItem;
 }
@@ -1691,7 +1757,7 @@ export function loadMissingConjureProjects(items) {
       hasItem = !set1.has(tmp3);
     }
     if (hasItem) {
-      hasItem = c28 !== tmp3;
+      hasItem = c30 !== tmp3;
     }
     if (hasItem) {
       hasItem = null == ConjureProjectStore.getProject(tmp3);
@@ -1704,9 +1770,9 @@ export function loadMissingConjureProjects(items) {
     }
     continue;
   }
-  let pending = c27;
-  if (!c27) {
-    pending = closure_22.pending;
+  let pending = c29;
+  if (!c29) {
+    pending = closure_24.pending;
   }
   if (!pending) {
     drainMissingProjects();
@@ -1714,7 +1780,7 @@ export function loadMissingConjureProjects(items) {
 }
 export function fetchMissingConjureProjectNow() {
   const self = this;
-  const apply = closure_32.apply;
+  const apply = closure_34.apply;
   if (typeof apply === "unknown") {
     let applyArgumentsResult = HermesBuiltin.applyArguments(self);
   } else {
@@ -1742,7 +1808,7 @@ export function fetchProjectLimit() {
       } else {
         const tmp5 = (function requestProjectLimit() {
           const self = this;
-          const apply = closure_1_36.apply;
+          const apply = closure_1_38.apply;
           if (typeof apply === "unknown") {
             let applyArgumentsResult = HermesBuiltin.applyArguments(self);
           } else {
@@ -1811,7 +1877,7 @@ export function takePrefetchedRead(arg0) {
 export { getProject };
 export function createProject() {
   const self = this;
-  const apply = closure_44.apply;
+  const apply = closure_46.apply;
   if (typeof apply === "unknown") {
     let applyArgumentsResult = HermesBuiltin.applyArguments(self);
   } else {
@@ -1821,7 +1887,7 @@ export function createProject() {
 }
 export function createRemix() {
   const self = this;
-  const apply = closure_45.apply;
+  const apply = closure_47.apply;
   if (typeof apply === "unknown") {
     let applyArgumentsResult = HermesBuiltin.applyArguments(self);
   } else {
@@ -1880,7 +1946,7 @@ export function applyRemixPreview(id, remix_preview) {
 export { fetchConjureApplication };
 export function refreshPreviewApplication() {
   const self = this;
-  const apply = closure_51.apply;
+  const apply = closure_53.apply;
   if (typeof apply === "unknown") {
     let applyArgumentsResult = HermesBuiltin.applyArguments(self);
   } else {
@@ -1891,7 +1957,7 @@ export function refreshPreviewApplication() {
 export { updateProjectSettings };
 export function setConjureProjectServer() {
   const self = this;
-  const apply = closure_54.apply;
+  const apply = closure_56.apply;
   if (typeof apply === "unknown") {
     let applyArgumentsResult = HermesBuiltin.applyArguments(self);
   } else {
@@ -1901,7 +1967,7 @@ export function setConjureProjectServer() {
 }
 export function fetchApplicationChannels() {
   const self = this;
-  const apply = closure_55.apply;
+  const apply = closure_57.apply;
   if (typeof apply === "unknown") {
     let applyArgumentsResult = HermesBuiltin.applyArguments(self);
   } else {
@@ -1915,7 +1981,7 @@ export function deleteProjectInBackground(id, arg1) {
 }
 export function makeConjureProjectPersonal() {
   const self = this;
-  const apply = closure_58.apply;
+  const apply = closure_60.apply;
   if (typeof apply === "unknown") {
     let applyArgumentsResult = HermesBuiltin.applyArguments(self);
   } else {
@@ -1925,7 +1991,7 @@ export function makeConjureProjectPersonal() {
 }
 export function installConjureProjectForCollaborator() {
   const self = this;
-  const apply = closure_59.apply;
+  const apply = closure_61.apply;
   if (typeof apply === "unknown") {
     let applyArgumentsResult = HermesBuiltin.applyArguments(self);
   } else {
@@ -1933,6 +1999,33 @@ export function installConjureProjectForCollaborator() {
   }
   return applyArgumentsResult;
 }
+export function approveConjureBotPermissions(id, allow) {
+  const project = ConjureProjectStore.getProject(id);
+  let guild_id;
+  if (project != null) {
+    guild_id = project.guild_id;
+  }
+  guild = null;
+  if (null != guild_id) {
+    guild = GuildStore.getGuild(project.guild_id);
+  }
+  if (null != project) {
+    if (null != guild) {
+      const result = conjureAppInServer.conjureChangeableBotPermissions(project, guild, allow);
+      if (null == result) {
+        const _Error = Error;
+        const error = new Error("The user can allow none of these permissions");
+        let rejectResult = Promise.reject(error);
+      } else {
+        const obj2 = { allow: result };
+        rejectResult = updateConjureBotPermissions(id, obj2);
+      }
+      return rejectResult;
+    }
+  }
+  return updateConjureBotPermissions(id, { allow });
+}
+export { updateConjureBotPermissions };
 export { refreshConjureInstallState };
 export function setSelectedProjectForGuild(guildId, c1) {
   DispatcherDefault.dispatch({ type: "CONJURE_PROJECT_SELECT", guildId, projectId: importDefault });

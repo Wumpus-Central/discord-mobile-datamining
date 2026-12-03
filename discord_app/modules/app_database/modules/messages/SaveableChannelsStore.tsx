@@ -83,9 +83,9 @@ function handleCacheLoadedLazyNoCache() {
 }
 let lastChannel = null;
 const bound = Math.max(25, 25, 1);
-let extendedMemoryLru = new fn(9651).ExtendedMemoryLru(750, 500);
+let extendedMemoryLru = new fn(9653).ExtendedMemoryLru(750, 500);
 let global = extendedMemoryLru;
-let lru = new fn(9652).Lru(15);
+let lru = new fn(9654).Lru(15);
 let c9 = false;
 let SaveableChannelsStore;
 class SaveableChannelsStore extends tmp3 {

@@ -21,16 +21,16 @@ export default noop.memo(function MediaModalYoutube(visible) {
   _slicedToArray = undefined;
   noop = undefined;
   ({ style, onError, onLoad, onLoadStart, onToggleOverlay } = visible);
-  [playerState, dependencyMap] = noop.useState(visible(8836).PlayerState.UNREADY);
+  [playerState, dependencyMap] = noop.useState(visible(8839).PlayerState.UNREADY);
   const tmp5 = _slicedToArray(noop.useState(undefined), 2);
   _slicedToArray = tmp5[1];
-  let tmp7 = playerState(5810)(playerState);
+  let tmp7 = playerState(5812)(playerState);
   noop = tmp7;
-  const tmp8 = playerState(5810)(visible);
+  const tmp8 = playerState(5812)(visible);
   closure_5 = tmp8;
   const ref = noop.useRef(null);
   const effect = noop.useEffect(() => {
-    const MediaViewerAnalytics = visible(8801).MediaViewerAnalytics;
+    const MediaViewerAnalytics = visible(8804).MediaViewerAnalytics;
     const result = MediaViewerAnalytics.trackMessageEmbedsActionCompleted({ platform: "youtube", action: "attempted" });
   }, []);
   items = [ref, visible, tmp8, tmp7, playerState];
@@ -154,18 +154,18 @@ export default noop.memo(function MediaModalYoutube(visible) {
       ref.current = null;
     }
   }, items1);
-  let youtubeVideoIdFromURI = visible(8805).getYoutubeVideoIdFromURI(source.uri);
+  let youtubeVideoIdFromURI = visible(8808).getYoutubeVideoIdFromURI(source.uri);
   if (youtubeVideoIdFromURI == null) {
-    youtubeVideoIdFromURI = tmp(8805).getYoutubeClipVideoIdFromURI(source.uri);
-    const tmpResult = tmp(8805);
+    youtubeVideoIdFromURI = tmp(8808).getYoutubeClipVideoIdFromURI(source.uri);
+    const tmpResult = tmp(8808);
   }
   if (null == youtubeVideoIdFromURI) {
     return null;
   } else {
-    if (playerState === tmp(8836).PlayerState.ERRORED) {
+    if (playerState === tmp(8839).PlayerState.ERRORED) {
       if ("embed_not_allowed" === tmp5[0]) {
         let obj2 = { videoId: youtubeVideoIdFromURI.videoId };
-        return jsx(tmp6(14468), { videoId: youtubeVideoIdFromURI.videoId });
+        return jsx(tmp6(14503), { videoId: youtubeVideoIdFromURI.videoId });
       }
     }
     const isAndroidResult = tmp(1380).isAndroid();
@@ -241,7 +241,7 @@ export default noop.memo(function MediaModalYoutube(visible) {
     }
     obj3.overScrollMode = str20;
     return jsx(
-      tmp6(8836),
+      tmp6(8839),
       {
         ref,
         style,
@@ -262,5 +262,5 @@ export default noop.memo(function MediaModalYoutube(visible) {
       youtubeVideoIdFromURI.videoId,
     );
   }
-  let obj = visible(8805);
+  let obj = visible(8808);
 });

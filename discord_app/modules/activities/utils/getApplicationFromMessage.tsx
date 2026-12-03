@@ -1,8 +1,8 @@
 // discord_app/modules/activities/utils/getApplicationFromMessage.tsx
 import ApplicationRecord from "../../../records/ApplicationRecord.tsx";
 
-const SpotifyApplication = fn(14629).SpotifyApplication;
-const isSpotifyParty = fn(7679).isSpotifyParty;
+const SpotifyApplication = fn(14664).SpotifyApplication;
+const isSpotifyParty = fn(7682).isSpotifyParty;
 const size = fn(2);
 const result = size.fileFinishedImporting("modules/activities/utils/getApplicationFromMessage.tsx");
 

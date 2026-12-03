@@ -4,7 +4,7 @@ import util from "../../../../intl/index.native.tsx";
 import PlatformUtils from "../../../../utils/PlatformUtils.tsx";
 import KeyboardUIStore from "../../../keyboard/native/KeyboardUIStore.native.tsx";
 import KeyboardTypes from "../../../keyboard/native/KeyboardTypes.tsx";
-import asyncRequireImpl from "../../../../../_runtime/02122_asyncRequireImpl.js";
+import asyncRequireImpl from "../../../../../_runtime/02123_asyncRequireImpl.js";
 import dismissible_content from "../../../../../discord_common/js/packages/protos/discord_protos/discord_users/v1/dismissible_content.tsx";
 import ActionSheetActionCreatorsDefault from "../../../action_sheet/native/ActionSheetActionCreators.tsx";
 import transitionToChannel from "../../../routing/transitionToChannel.tsx";
@@ -86,7 +86,7 @@ function ActionBar(channel) {
   const tmp6 = useKeyboardTypeDefault();
   closure_7 = tmp6;
   let isMediaChannelResult = channel.isMediaChannel();
-  const tmp8 = tmp6 === channel(1629).KeyboardTypes.MEDIA;
+  const tmp8 = tmp6 === channel(1630).KeyboardTypes.MEDIA;
   closure_8 = tmp8;
   if (!isMediaChannelResult) {
     let tmp9 = stateFromStores1;
@@ -131,7 +131,7 @@ function ActionBar(channel) {
       const items5 = [,];
       ({ actionButton: arr9[0], mediaButton: arr9[1] } = tmp);
       obj6.style = items5;
-      obj6.IconComponent = tmp2(8759).TagIcon;
+      obj6.IconComponent = tmp2(8762).TagIcon;
       obj6.onPress = function handlePressTagsButton() {
         timestampProducer.dismiss();
         const obj2 = {
@@ -142,8 +142,8 @@ function ActionBar(channel) {
               closure_1_5();
             }
             tmp5 =
-              closure_1_7 !== channel(1629).KeyboardTypes.SYSTEM &&
-              closure_1_7 !== channel(1629).KeyboardTypes.EXPRESSION;
+              closure_1_7 !== channel(1630).KeyboardTypes.SYSTEM &&
+              closure_1_7 !== channel(1630).KeyboardTypes.EXPRESSION;
           },
           title: null,
           tags: null,
@@ -158,15 +158,15 @@ function ActionBar(channel) {
             closure_1_5();
           }
           tmp4 =
-            closure_1_7 !== channel(1629).KeyboardTypes.SYSTEM &&
-            closure_1_7 !== channel(1629).KeyboardTypes.EXPRESSION;
+            closure_1_7 !== channel(1630).KeyboardTypes.SYSTEM &&
+            closure_1_7 !== channel(1630).KeyboardTypes.EXPRESSION;
         };
-        obj.openLazy(asyncRequireImpl(11276, dependencyMap.paths), "ForumPostTagsActionSheet", obj2);
+        obj.openLazy(asyncRequireImpl(11280, dependencyMap.paths), "ForumPostTagsActionSheet", obj2);
       };
-      tmp10 = closure_29(tmp2(7815).HeaderActionButton, obj6);
+      tmp10 = closure_29(tmp2(7819).HeaderActionButton, obj6);
     }
     items4[1] = tmp10;
-    let tmp18 = lastInput === tmp2(10834).PostComposerInputs.CONTENT;
+    let tmp18 = lastInput === tmp2(10838).PostComposerInputs.CONTENT;
     if (tmp18) {
       const obj7 = {
         accessibilityLabel: null,
@@ -178,9 +178,9 @@ function ActionBar(channel) {
       const intl3 = tmp2(1112).intl;
       obj7.accessibilityLabel = intl3.string(tmp2(1112).t.iZ7Mz9);
       obj7.style = tmp.actionButton;
-      obj7.IconComponent = tmp2(9412).ReactionIcon;
+      obj7.IconComponent = tmp2(9415).ReactionIcon;
       obj7.onPress = onShowExpressionPicker;
-      tmp18 = closure_29(tmp2(7815).HeaderActionButton, obj7);
+      tmp18 = closure_29(tmp2(7819).HeaderActionButton, obj7);
     }
     items4[2] = tmp18;
     const obj8 = { style: tmp.postButtonWrapper, children: null };
@@ -198,13 +198,13 @@ function ActionBar(channel) {
     }
     obj9.disabled = submitting;
     const obj10 = { size: "sm", color: nativeDefault.colors.WHITE };
-    obj9.icon = closure_29(tmp2(6696).ChatIcon, obj10);
+    obj9.icon = closure_29(tmp2(6699).ChatIcon, obj10);
     obj9.onPress = function handleSubmit() {
       if (canPost) {
         _slicedToArray({});
       }
     };
-    obj8.children = closure_29(tmp2(5684).Button, obj9);
+    obj8.children = closure_29(tmp2(5686).Button, obj9);
     items4[3] = closure_29(closure_9, obj8);
     obj5.children = items4;
     items3[1] = closure_30(closure_9, obj5);
@@ -218,9 +218,9 @@ function ActionBar(channel) {
     ({ actionButton: arr7[0], mediaButton: arr7[1] } = tmp);
     obj11.style = items6;
     if (tmp8) {
-      let ImageIcon = tmp2(11274).KeyboardIcon;
+      let ImageIcon = tmp2(11278).KeyboardIcon;
     } else {
-      ImageIcon = tmp2(6712).ImageIcon;
+      ImageIcon = tmp2(6715).ImageIcon;
     }
     obj11.IconComponent = ImageIcon;
     obj11.onPress = function handlePressMediaButton() {
@@ -232,7 +232,7 @@ function ActionBar(channel) {
       }
       const result1 = Tracking.trackForumChannelMediaUploaderClicked({ isMobile: true });
     };
-    closure_29(tmp2(7815).HeaderActionButton, obj11);
+    closure_29(tmp2(7819).HeaderActionButton, obj11);
   }
   let obj2 = channel(504);
 }
@@ -244,12 +244,12 @@ get_ActivityIndicator = fn(17);
   Text: closure_8,
   View: closure_9,
 } = get_ActivityIndicator);
-const DraftType = fn(8172).DraftType;
-const SlowmodeType = fn(9874).SlowmodeType;
+const DraftType = fn(8176).DraftType;
+const SlowmodeType = fn(9875).SlowmodeType;
 let Constants = fn(1071);
 ({ AbortCodes: closure_21, MAX_CHANNEL_NAME_LENGTH: closure_22, Permissions: closure_23 } = Constants);
-const ChannelFlags = fn(5007).ChannelFlags;
-const ContentDismissActionType = fn(4997).ContentDismissActionType;
+const ChannelFlags = fn(5010).ChannelFlags;
+const ContentDismissActionType = fn(5000).ContentDismissActionType;
 const ExpressionPickerViewType = fn(1228).ExpressionPickerViewType;
 let closure_27 = fn(1111).OpenThreadAnalyticsLocations;
 Constants = fn(1082);
@@ -257,7 +257,7 @@ Constants = fn(1082);
 const jsxProd = fn(21);
 ({ jsx: closure_29, jsxs: closure_30, Fragment: closure_31 } = jsxProd);
 const re32 = /(#"[^"]*"|[@#]\S+|:[\w+-]+:)/g;
-const createStyles = fn(5151);
+const createStyles = fn(5154);
 let obj2 = {
   container: { flex: 1, backgroundColor: nativeDefault.colors.BACKGROUND_BASE_LOW, position: "relative" },
   scrollViewContentContainer: { paddingBottom: 16 },
@@ -560,8 +560,8 @@ export default function ForumComposer(parentChannel) {
     }
   }, []);
   const tmp15Result9 = message(isEdit.useState(null), 2);
-  const sharedValue = require("../../../../../_runtime/metro/01656__.js").useSharedValue(0);
-  const tmp5Result17 = require("../../../../../_runtime/metro/01656__.js");
+  const sharedValue = require("../../../../../_runtime/metro/01657__.js").useSharedValue(0);
+  const tmp5Result17 = require("../../../../../_runtime/metro/01657__.js");
   const items7 = [onPressEmoji, sharedValue];
   _require = undefined;
   [tmp35, tmp36] = items7;
@@ -575,7 +575,7 @@ export default function ForumComposer(parentChannel) {
   ForumComposerTsx1.__workletHash = 16005391094673;
   ForumComposerTsx1.__initData = tmp35;
   const items9 = [isEdit, parentChannel.id];
-  const tmp5Result18 = require("../../../../../_runtime/metro/01656__.js");
+  const tmp5Result18 = require("../../../../../_runtime/metro/01657__.js");
   const items10 = [isEdit, parentChannel.id];
   const callback1 = obj.useCallback((name) => {
     if (!isEdit) {
@@ -617,7 +617,7 @@ export default function ForumComposer(parentChannel) {
           const obj2 = { value, done: true };
           return obj2;
         } else {
-          return { value: "JSON", done: "JSON" };
+          return { value: "JSON", done: null };
         }
       } else {
         try {
@@ -747,7 +747,7 @@ export default function ForumComposer(parentChannel) {
     }
     tmp50 = tmp51;
   }
-  const animatedScrollHandler = require("../../../../../_runtime/metro/01656__.js").useAnimatedScrollHandler(
+  const animatedScrollHandler = require("../../../../../_runtime/metro/01657__.js").useAnimatedScrollHandler(
     ForumComposerTsx1,
   );
   const tmp43 = onClose;
@@ -770,7 +770,7 @@ export default function ForumComposer(parentChannel) {
         const obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "JSON", done: "JSON" };
+        return { value: "JSON", done: null };
       }
     } else {
       try {

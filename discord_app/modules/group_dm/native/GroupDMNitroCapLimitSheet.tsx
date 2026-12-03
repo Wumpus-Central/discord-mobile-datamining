@@ -10,7 +10,7 @@ import AccessibilityStore from "../../a11y/AccessibilityStore.tsx";
 
 require = fn;
 const View = fn(17).View;
-const number = fn(11903).MAX_GROUP_DM_NITRO_PARTICIPANTS;
+const number = fn(11905).MAX_GROUP_DM_NITRO_PARTICIPANTS;
 const Constants = fn(1071);
 ({
   AnalyticEvents: metroImportDefault,
@@ -20,7 +20,7 @@ const Constants = fn(1071);
 } = Constants);
 const jsxProd = fn(21);
 ({ jsx: closure_11, jsxs: closure_12 } = jsxProd);
-const createStyles = fn(5151);
+const createStyles = fn(5154);
 let obj2 = {
   container: {
     alignItems: "center",
@@ -54,7 +54,7 @@ export default function GroupDMNitroCapLimitSheet(location) {
   items = [AccessibilityStore];
   const stateFromStores = _location(504).useStateFromStores(items, () => useReducedMotion.useReducedMotion);
   let obj = _location(504);
-  const groupDMNitroAudience = _location(11901).useGroupDMNitroAudience();
+  const groupDMNitroAudience = _location(11903).useGroupDMNitroAudience();
   importDefault = tmp6;
   const items1 = [_location];
   const callback = noop.useCallback(() => {
@@ -72,8 +72,8 @@ export default function GroupDMNitroCapLimitSheet(location) {
     loading = tmp9.loading;
   }
   const obj4 = { audience: groupDMNitroAudience, location: _location, acquisitionStrategy: null, onCheckout: null };
-  let obj2 = _location(11901);
-  obj4.acquisitionStrategy = _location(11901).GroupDMNitroAcquisitionStrategy.CHECKOUT;
+  let obj2 = _location(11903);
+  obj4.acquisitionStrategy = _location(11903).GroupDMNitroAcquisitionStrategy.CHECKOUT;
   obj4.onCheckout = tmp9.onPress;
   const tmp8ResultResult = useGroupDMNitroUpsellActionDefault(obj4);
   dependencyMap = tmp8ResultResult;
@@ -93,11 +93,11 @@ export default function GroupDMNitroCapLimitSheet(location) {
   };
   const intl = tmp2(1112).intl;
   obj6.children = intl.formatToPlainString(_location(1112).t.IyBYPN, { number: number2 });
-  const items3 = [closure_11(_location(5670).Text, obj6), ,];
+  const items3 = [closure_11(_location(5672).Text, obj6), ,];
   const obj8 = { style: tmp.body, variant: "body-md/medium", color: "text-subtle", children: null };
   const intl2 = tmp2(1112).intl;
   obj8.children = intl2.formatToPlainString(_location(1112).t["Ae97n/"], { number });
-  items3[1] = closure_11(_location(5670).Text, obj8);
+  items3[1] = closure_11(_location(5672).Text, obj8);
   const obj10 = { style: tmp.buttons, children: null };
   const obj11 = {
     text: null,
@@ -114,9 +114,9 @@ export default function GroupDMNitroCapLimitSheet(location) {
   const obj7 = { number: number2 };
   const obj9 = { number };
   const tmp8Result = useGroupDMNitroUpsellActionDefault;
-  obj11.text = intl3.string(_location(11901).getGroupDMNitroCapCTAMessage(groupDMNitroAudience));
-  const tmp2Result = _location(11901);
-  obj11.icon = closure_11(_location(8648).NitroWheelIcon, {
+  obj11.text = intl3.string(_location(11903).getGroupDMNitroCapCTAMessage(groupDMNitroAudience));
+  const tmp2Result = _location(11903);
+  obj11.icon = closure_11(_location(8651).NitroWheelIcon, {
     style: tmp.nitroWheelIcon,
     color: nativeDefault.unsafe_rawColors.WHITE,
     size: "custom",
@@ -129,15 +129,15 @@ export default function GroupDMNitroCapLimitSheet(location) {
   }
   const obj13 = { children: null };
   obj11.onPress = tmp16;
-  const items4 = [closure_11(_location(5684).Button, obj11)];
+  const items4 = [closure_11(_location(5686).Button, obj11)];
   const obj14 = { text: null, size: "lg", variant: "secondary", onPress: null, grow: true };
   const intl4 = tmp2(1112).intl;
   obj14.text = intl4.string(_location(1112).t.PUZmk4);
   obj14.onPress = callback;
-  items4[1] = closure_11(_location(5684).Button, obj14);
+  items4[1] = closure_11(_location(5686).Button, obj14);
   obj10.children = items4;
   items3[2] = closure_12(View, obj10);
   obj5.children = items3;
   obj13.children = closure_12(View, obj5);
-  return closure_11(_location(7552).BottomSheet, obj13);
+  return closure_11(_location(7555).BottomSheet, obj13);
 }

@@ -4,6 +4,7 @@ import util from "../../../intl/index.native.tsx";
 import HTTPUtils from "../../../../discord_common/js/packages/http-utils/HTTPUtils.tsx";
 import BillingUtils from "../../../utils/BillingUtils.tsx";
 import BillingErrorDefault from "../../../errors/BillingError.tsx";
+import SharedCaptchaUtils from "../../captcha/SharedCaptchaUtils.tsx";
 import _slicedToArray from "../../../../_runtime/metro/00032__.js";
 
 require = fn;
@@ -369,60 +370,71 @@ ClientBillingError["getKeyFor"] = function getKeyFor(classification) {
     return "unknown" === shape ? "unknown" : undefined;
   }
 };
+ClientBillingError["isClosedCaptcha"] = function isClosedCaptcha(error) {
+  let cause = error;
+  if (error instanceof BillingErrorDefault) {
+    cause = error.cause;
+  }
+  return cause instanceof SharedCaptchaUtils.CaptchaCancelError;
+};
 prototype["getShouldReport"] = function getShouldReport() {
   const self = this;
   const classification = this.classification;
-  const shape = classification.shape;
-  if ("billing_error" === shape) {
-    const error = classification.error;
-    let tmp17 = error.code !== BillingErrorDefault.ErrorCodes.INVALID_PAYMENT_SOURCE;
-    if (tmp17) {
-      const billingErrorFieldNames = ClientBillingError.getBillingErrorFieldNames(error);
-      let someResult = billingErrorFieldNames.some((item) => !set.has(item));
-      if (!someResult) {
-        someResult = !BillingUtils.isExpectedHttpClientError(error);
-      }
-      tmp17 = someResult;
-    }
-    return tmp17;
-  } else if ("stripe_error" === shape) {
-    let str6 = classification.error;
-    const hasItem = set.has(str6.type);
-    let tmp7 = !hasItem;
-    if (!hasItem) {
-      let tmp8 = "invalid_request_error" !== str6.type;
-      if (!tmp8) {
-        let tmp10 = null == str6.code;
-        if (!tmp10) {
-          tmp10 = !set2.has(str6.code);
-        }
-        if (!tmp10) {
-          tmp8 = tmp10;
-        } else {
-          if ("setup_intent_unexpected_state" !== str6.code) {
-            if (null != str6.code) {
-              let tmp12 = !set1.has(str6.code);
-            } else {
-              tmp12 = !self.isStripeWalletSelected();
-            }
-          }
-          str6 = "canceled";
-          tmp12 = "canceled" !== str6.setup_intent.status;
-        }
-      }
-      tmp7 = tmp8;
-    }
-    return tmp7;
-  } else if ("http_error" === shape) {
-    return !BillingUtils.isExpectedHttpClientError(classification.error);
-  } else if ("stripe_wallet_exception" === shape) {
+  if (ClientBillingError.isClosedCaptcha(classification.error)) {
     return false;
-  } else if ("error" === shape) {
-    return !re14.test(classification.error.message);
-  } else if ("gateway_sdk_error" === shape) {
-    return !set5.has(classification.error.code);
   } else {
-    return true;
+    const shape = classification.shape;
+    if ("billing_error" === shape) {
+      const error = classification.error;
+      let tmp17 = error.code !== BillingErrorDefault.ErrorCodes.INVALID_PAYMENT_SOURCE;
+      if (tmp17) {
+        const billingErrorFieldNames = ClientBillingError.getBillingErrorFieldNames(error);
+        let someResult = billingErrorFieldNames.some((item) => !set.has(item));
+        if (!someResult) {
+          someResult = !BillingUtils.isExpectedHttpClientError(error);
+        }
+        tmp17 = someResult;
+      }
+      return tmp17;
+    } else if ("stripe_error" === shape) {
+      let str7 = classification.error;
+      const hasItem = set.has(str7.type);
+      let tmp7 = !hasItem;
+      if (!hasItem) {
+        let tmp8 = "invalid_request_error" !== str7.type;
+        if (!tmp8) {
+          let tmp10 = null == str7.code;
+          if (!tmp10) {
+            tmp10 = !set2.has(str7.code);
+          }
+          if (!tmp10) {
+            tmp8 = tmp10;
+          } else {
+            if ("setup_intent_unexpected_state" !== str7.code) {
+              if (null != str7.code) {
+                let tmp12 = !set1.has(str7.code);
+              } else {
+                tmp12 = !self.isStripeWalletSelected();
+              }
+            }
+            str7 = "canceled";
+            tmp12 = "canceled" !== str7.setup_intent.status;
+          }
+        }
+        tmp7 = tmp8;
+      }
+      return tmp7;
+    } else if ("http_error" === shape) {
+      return !BillingUtils.isExpectedHttpClientError(classification.error);
+    } else if ("stripe_wallet_exception" === shape) {
+      return false;
+    } else if ("error" === shape) {
+      return !re14.test(classification.error.message);
+    } else if ("gateway_sdk_error" === shape) {
+      return !set5.has(classification.error.code);
+    } else {
+      return true;
+    }
   }
 };
 prototype["isStripeWalletSelected"] = function isStripeWalletSelected() {

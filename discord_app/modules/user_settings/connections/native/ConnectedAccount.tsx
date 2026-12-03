@@ -3,7 +3,7 @@ import nativeDefault from "../../../../../discord_common/js/packages/tokens/nati
 import util from "../../../../intl/index.native.tsx";
 import native2 from "../../../../design/void/native.tsx";
 import AvatarUtils from "../../../../utils/AvatarUtils.tsx";
-import _modDef3705 from "../../../application_account_linking/ApplicationAccountLinking.messages.js";
+import _modDef3708 from "../../../application_account_linking/ApplicationAccountLinking.messages.js";
 import shared from "../../../../design/shared.tsx";
 import AlertActionCreatorsDefault from "../../../../actions/AlertActionCreators.tsx";
 import Text_Text from "../../../../design/components/Text/native/Text.tsx";
@@ -32,8 +32,8 @@ require = fn;
 function Integration(integration) {
   integration = integration.integration;
   importDefault = undefined;
-  legacyClassComponentStyles = integration(5151).useLegacyClassComponentStyles(legacyClassComponentStyles);
-  const obj = integration(5151);
+  legacyClassComponentStyles = integration(5154).useLegacyClassComponentStyles(legacyClassComponentStyles);
+  const obj = integration(5154);
   [tmp5, c1] = noop.useState();
   const tmp4 = _slicedToArray(noop.useState(), 2);
   items = [ConnectedAccountsStore];
@@ -59,19 +59,19 @@ function Integration(integration) {
       };
       const intl2 = tmp(1112).intl;
       obj4.children = intl2.string(tmp(1112).t.fEptJP);
-      tmp12 = closure_14(tmp(5670).Text, obj4);
+      tmp12 = closure_14(tmp(5672).Text, obj4);
     }
     const obj5 = { style: legacyClassComponentStyles.integrationContainer, children: null };
     const obj6 = { style: legacyClassComponentStyles.integrationContainerInternal, children: null };
     const obj7 = {
       guild: integration.guild,
-      size: tmp(6609).GuildIconSizes.SMALL,
+      size: tmp(6611).GuildIconSizes.SMALL,
       style: legacyClassComponentStyles.integrationGuildIcon,
     };
     const items4 = [closure_14(GuildIconDefault, obj7), ,];
     const obj8 = { style: legacyClassComponentStyles.integrationTextRowContainer, children: null };
     const obj9 = { lineClamp: 1, variant: "body-sm/medium", children: integration.guild.name };
-    const items5 = [closure_14(tmp(5670).Text, obj9)];
+    const items5 = [closure_14(tmp(5672).Text, obj9)];
     value = PlatformsDefault.get(integration.type);
     let platformUserUrl;
     if (value != null) {
@@ -81,7 +81,7 @@ function Integration(integration) {
       }
     }
     const obj10 = { lineClamp: 1, variant: "body-xs/medium", color: "text-muted", children: platformUserUrl };
-    items5[1] = closure_14(tmp(5670).Text, obj10);
+    items5[1] = closure_14(tmp(5672).Text, obj10);
     obj8.children = items5;
     items4[1] = closure_15(View, obj8);
     items4[2] = tmp7;
@@ -112,7 +112,7 @@ function Integration(integration) {
       stringResult = string(RXvQQu.XpeFYr);
     }
     obj13.text = stringResult;
-    obj13 = closure_14(tmp(5684).Button, obj13);
+    obj13 = closure_14(tmp(5686).Button, obj13);
     obj11.children = obj13;
     closure_14(View, obj11);
   }
@@ -143,10 +143,10 @@ const Constants = fn(1071);
   HelpdeskArticles: closure_12,
   Fonts,
 } = Constants);
-const MetadataFields = fn(7591).MetadataFields;
+const MetadataFields = fn(7594).MetadataFields;
 const jsxProd = fn(21);
 ({ jsx: closure_14, jsxs: closure_15, Fragment: closure_16 } = jsxProd);
-const createStyles = fn(5151);
+const createStyles = fn(5154);
 let obj2 = {
   platformIcon: { marginRight: 4 },
   connectedApplicationIdentityIcon: null,
@@ -572,7 +572,7 @@ prototype["renderMetadata"] = function renderMetadata() {
     metadata = {};
   }
   let stringResult = dependencyMap;
-  const createdAtDate = account(7590).getCreatedAtDate(metadata[MetadataFields.CREATED_AT], props.locale);
+  const createdAtDate = account(7593).getCreatedAtDate(metadata[MetadataFields.CREATED_AT], props.locale);
   const type = account.type;
   if (constants.REDDIT === type) {
     let redditMetadataItems = tmp2(11706).generateRedditMetadataItems(metadata);
@@ -611,7 +611,7 @@ prototype["renderMetadata"] = function renderMetadata() {
     const intl = tmp2(1112).intl;
     const obj3 = { date: createdAtDate };
     obj.children = intl.format(tmp2(1112).t["9rfonh"], obj3);
-    redditMetadataItems.push(closure_14(tmp2(5670).Text, obj, MetadataFields.CREATED_AT));
+    redditMetadataItems.push(closure_14(tmp2(5672).Text, obj, MetadataFields.CREATED_AT));
   }
   let intl2 = self.state.metadataRefreshing || self.state.metadataAlreadyRefreshed;
   function handleRefresh() {
@@ -623,7 +623,7 @@ prototype["renderMetadata"] = function renderMetadata() {
     });
   }
   if (0 === redditMetadataItems.length) {
-    value = self(7377).get(account.type);
+    value = self(7380).get(account.type);
     let hasMetadata;
     if (value != null) {
       hasMetadata = value.hasMetadata;
@@ -643,11 +643,11 @@ prototype["renderMetadata"] = function renderMetadata() {
       const obj6 = { variant: "body-xs/normal", children: null };
       const intl5 = tmp2(1112).intl;
       obj6.children = intl5.string(tmp2(1112).t.eH16Gn);
-      items1[1] = closure_14(tmp2(5670).Text, obj6);
+      items1[1] = closure_14(tmp2(5672).Text, obj6);
       const obj7 = { style: tmp.rowDivider };
       items1[2] = closure_14(View, obj7);
       let obj8 = { style: tmp.addDetailsButton, children: null };
-      let string = tmp2(5684).Button;
+      let string = tmp2(5686).Button;
       const intl6 = tmp2(1112).intl;
       const string2 = intl6.string;
       let Button = tmp2(1112).t;
@@ -660,15 +660,15 @@ prototype["renderMetadata"] = function renderMetadata() {
       obj8.children = closure_14(string, obj9);
       items1[3] = closure_14(View, obj8);
       const obj10 = { style: tmp.learnMoreButton, children: null };
-      Button = tmp2(5684).Button;
+      Button = tmp2(5686).Button;
       const obj11 = { text: null, variant: "secondary", size: "sm", onPress: null };
       intl2 = tmp2(1112).intl;
       string = intl2.string;
       stringResult = string(tmp2(1112).t["8O0mlf"]);
       obj11.text = stringResult;
       obj11.onPress = function onPress() {
-        const obj = self(5856);
-        return obj.openURL(self(2190).getArticleURL(constants.CONNECTION_DETAILS));
+        const obj = self(5858);
+        return obj.openURL(self(2191).getArticleURL(constants.CONNECTION_DETAILS));
       };
       tmp = closure_14(Button, obj11);
       obj10.children = tmp;
@@ -677,12 +677,12 @@ prototype["renderMetadata"] = function renderMetadata() {
       obj4.children = items1;
       closure_15(View, obj4);
     }
-    const obj15 = self(7377);
+    const obj15 = self(7380);
   } else {
     if (self.state.metadataAlreadyRefreshed) {
-      let tmp19Result = closure_14(tmp2(8707).CheckmarkLargeBoldIcon, { size: "sm" });
+      let tmp19Result = closure_14(tmp2(8710).CheckmarkLargeBoldIcon, { size: "sm" });
     } else {
-      tmp19Result = closure_14(tmp2(14402).RefreshIcon, { size: "sm" });
+      tmp19Result = closure_14(tmp2(13649).RefreshIcon, { size: "sm" });
     }
     const obj12 = {
       size: "sm",
@@ -699,12 +699,12 @@ prototype["renderMetadata"] = function renderMetadata() {
     const obj13 = { style: tmp.metadataContainer, children: null };
     const obj14 = { style: tmp.metadataItemsContainer, children: redditMetadataItems };
     const items2 = [closure_14(View, obj14)];
-    const obj16 = { style: tmp.refreshButtonContainer, children: closure_14(tmp2(7999).IconButton, obj12) };
+    const obj16 = { style: tmp.refreshButtonContainer, children: closure_14(tmp2(8003).IconButton, obj12) };
     items2[1] = closure_14(View, obj16);
     obj13.children = items2;
     return closure_15(View, obj13);
   }
-  const obj2 = account(7590);
+  const obj2 = account(7593);
 };
 prototype["renderFriendSyncCheckRow"] = function renderFriendSyncCheckRow() {
   let tmp2 = null;
@@ -769,7 +769,7 @@ prototype["render"] = function render() {
   if (null != value.migrationData) {
     const intl = util.intl;
     const obj2 = { platformName: account.name };
-    let name = intl.format(_modDef3705.Glhokn, obj2);
+    let name = intl.format(_modDef3708.Glhokn, obj2);
   } else {
     name = account.name;
   }
@@ -831,7 +831,7 @@ prototype["render"] = function render() {
   obj7.children = gesture(View, obj8);
   return gesture(View, obj7);
 };
-ConnectedAccount.contextType = fn(5212).ThemeContext;
+ConnectedAccount.contextType = fn(5215).ThemeContext;
 const size = fn(2);
 let result = size.fileFinishedImporting("modules/user_settings/connections/native/ConnectedAccount.tsx");
 

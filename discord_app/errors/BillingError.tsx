@@ -158,117 +158,122 @@ const items1 = [, , , , , ,];
 const set1 = new Set(items1);
 class BillingError extends tmp4 {
   constructor(arg0, arg1) {
-    tmp1 = new tmp(global, fn, tmp6, tmp5, tmp4, tmp3, tmp2, new.target);
+    tmp1 = new tmp(global, fn, tmp6, tmp5, tmp4, tmp3, tmp2, new.target, tmp);
     tmp1.paymentId = null;
-    tmp8 = closure_2;
+    tmp8 = undefined;
+    if (global instanceof Error) {
+      tmp8 = global;
+    }
+    tmp1.cause = tmp8;
+    tmp9 = closure_2;
     if (tmp1.code === closure_2.BILLING_PURCHASE_BLOCKED_BY_RESTRICTION) {
-      tmp42 = closure_0;
-      tmp43 = closure_1;
+      tmp43 = closure_0;
+      tmp44 = closure_1;
       intl17 = closure_0(closure_1[2]).intl;
       tmp1.message = intl17.string(closure_0(closure_1[2]).t.ngZimk);
-    } else if (tmp1.code === tmp8.NEGATIVE_INVOICE_AMOUNT) {
-      tmp40 = closure_0;
-      tmp41 = closure_1;
+    } else if (tmp1.code === tmp9.NEGATIVE_INVOICE_AMOUNT) {
+      tmp41 = closure_0;
+      tmp42 = closure_1;
       intl16 = closure_0(closure_1[2]).intl;
       tmp1.message = intl16.string(closure_0(closure_1[2]).t["+4Empk"]);
-    } else if (tmp1.code === tmp8.INVALID_PAYMENT_SOURCE) {
-      tmp38 = closure_0;
-      tmp39 = closure_1;
+    } else if (tmp1.code === tmp9.INVALID_PAYMENT_SOURCE) {
+      tmp39 = closure_0;
+      tmp40 = closure_1;
       intl15 = closure_0(closure_1[2]).intl;
       tmp1.message = intl15.string(closure_0(closure_1[2]).t.DtFqEI);
-    } else if (tmp1.code === tmp8.UNKNOWN_PAYMENT_SOURCE) {
-      tmp36 = closure_0;
-      tmp37 = closure_1;
+    } else if (tmp1.code === tmp9.UNKNOWN_PAYMENT_SOURCE) {
+      tmp37 = closure_0;
+      tmp38 = closure_1;
       intl14 = closure_0(closure_1[2]).intl;
       tmp1.message = intl14.string(closure_0(closure_1[2]).t.yNYvK1);
-    } else if (tmp1.code === tmp8.SUBSCRIPTION_RENEWAL_IN_PROGRESS) {
-      tmp34 = closure_0;
-      tmp35 = closure_1;
+    } else if (tmp1.code === tmp9.SUBSCRIPTION_RENEWAL_IN_PROGRESS) {
+      tmp35 = closure_0;
+      tmp36 = closure_1;
       intl13 = closure_0(closure_1[2]).intl;
       tmp1.message = intl13.string(closure_0(closure_1[2]).t["3jprCb"]);
-    } else if (tmp1.code === tmp8.BILLING_TRIAL_REDEMPTION_DISABLED) {
-      tmp32 = closure_0;
-      tmp33 = closure_1;
+    } else if (tmp1.code === tmp9.BILLING_TRIAL_REDEMPTION_DISABLED) {
+      tmp33 = closure_0;
+      tmp34 = closure_1;
       intl12 = closure_0(closure_1[2]).intl;
       tmp1.message = intl12.string(closure_0(closure_1[2]).t.MHlpoJ);
-    } else if (tmp1.code === tmp8.BILLING_BUNDLE_ALREADY_PURCHASED) {
-      tmp30 = closure_0;
-      tmp31 = closure_1;
+    } else if (tmp1.code === tmp9.BILLING_BUNDLE_ALREADY_PURCHASED) {
+      tmp31 = closure_0;
+      tmp32 = closure_1;
       intl11 = closure_0(closure_1[2]).intl;
       tmp1.message = intl11.string(closure_0(closure_1[2]).t.Hiwqua);
-    } else if (tmp1.code === tmp8.BILLING_BUNDLE_PARTIALLY_OWNED) {
-      tmp28 = closure_0;
-      tmp29 = closure_1;
+    } else if (tmp1.code === tmp9.BILLING_BUNDLE_PARTIALLY_OWNED) {
+      tmp29 = closure_0;
+      tmp30 = closure_1;
       intl10 = closure_0(closure_1[2]).intl;
       tmp1.message = intl10.string(closure_0(closure_1[2]).t.c5zDr3);
-    } else if (tmp1.code === tmp8.BILLING_INSUFFICIENT_FUNDS) {
-      tmp26 = closure_0;
-      tmp27 = closure_1;
+    } else if (tmp1.code === tmp9.BILLING_INSUFFICIENT_FUNDS) {
+      tmp27 = closure_0;
+      tmp28 = closure_1;
       intl9 = closure_0(closure_1[2]).intl;
       tmp1.message = intl9.string(closure_0(closure_1[2]).t.yX8s2v);
-    } else if (tmp1.code === tmp8.CARD_DECLINED) {
-      tmp24 = closure_0;
-      tmp25 = closure_1;
+    } else if (tmp1.code === tmp9.CARD_DECLINED) {
+      tmp25 = closure_0;
+      tmp26 = closure_1;
       intl8 = closure_0(closure_1[2]).intl;
       tmp1.message = intl8.string(closure_0(closure_1[2]).t.p0UBvU);
-    } else if (tmp1.code === tmp8.BILLING_OUTDATED_REQUEST_PARAMETERS) {
-      tmp22 = closure_0;
-      tmp23 = closure_1;
+    } else if (tmp1.code === tmp9.BILLING_OUTDATED_REQUEST_PARAMETERS) {
+      tmp23 = closure_0;
+      tmp24 = closure_1;
       intl7 = closure_0(closure_1[2]).intl;
       tmp1.message = intl7.string(closure_0(closure_1[2]).t.uhPY5p);
-    } else if (tmp1.code === tmp8.BILLING_CURRENCY_NOT_ALLOWED_FOR_COUNTRY) {
-      tmp20 = closure_0;
-      tmp21 = closure_1;
+    } else if (tmp1.code === tmp9.BILLING_CURRENCY_NOT_ALLOWED_FOR_COUNTRY) {
+      tmp21 = closure_0;
+      tmp22 = closure_1;
       intl6 = closure_0(closure_1[2]).intl;
       tmp1.message = intl6.string(closure_0(closure_1[2]).t.ckFebQ);
-    } else if (tmp1.code === tmp8.ALREADY_PURCHASED) {
-      tmp18 = closure_0;
-      tmp19 = closure_1;
+    } else if (tmp1.code === tmp9.ALREADY_PURCHASED) {
+      tmp19 = closure_0;
+      tmp20 = closure_1;
       intl5 = closure_0(closure_1[2]).intl;
       tmp1.message = intl5.string(closure_0(closure_1[2]).t["3RT0Iu"]);
-    } else if (tmp1.code === tmp8.BILLING_CLAIM_IN_GAME_BEFORE_REPURCHASE) {
-      tmp16 = closure_0;
-      tmp17 = closure_1;
+    } else if (tmp1.code === tmp9.BILLING_CLAIM_IN_GAME_BEFORE_REPURCHASE) {
+      tmp17 = closure_0;
+      tmp18 = closure_1;
       intl4 = closure_0(closure_1[2]).intl;
       tmp1.message = intl4.string(closure_0(closure_1[2]).t.Zr0Z4K);
     } else {
       num2 = 429;
       if (429 === tmp1.status) {
-        tmp14 = closure_0;
-        tmp15 = closure_1;
+        tmp15 = closure_0;
+        tmp16 = closure_1;
         intl3 = closure_0(closure_1[2]).intl;
         tmp1.message = intl3.string(closure_0(closure_1[2]).t.sUWxgR);
-      } else if (tmp1.code === tmp8.UNKNOWN) {
-        tmp12 = closure_0;
-        tmp13 = closure_1;
+      } else if (tmp1.code === tmp9.UNKNOWN) {
+        tmp13 = closure_0;
+        tmp14 = closure_1;
         intl2 = closure_0(closure_1[2]).intl;
         tmp1.message = intl2.string(closure_0(closure_1[2]).t["5mlOCW"]);
       } else {
         num = 400;
-        tmp9 = 400 === tmp1.status && null != tmp1.fields.captcha_key;
-        if (tmp9) {
-          tmp10 = closure_0;
-          tmp11 = closure_1;
+        tmp10 = 400 === tmp1.status && null != tmp1.fields.captcha_key;
+        if (tmp10) {
+          tmp11 = closure_0;
+          tmp12 = closure_1;
           intl = closure_0(closure_1[2]).intl;
           tmp1.message = intl.string(closure_0(closure_1[2]).t["3s/vDN"]);
         }
       }
     }
-    for (const key10225 in tmp1.fields) {
-      tmp48 = key10225;
-      tmp49 = closure_3;
-      tmp45 = closure_3[key10225];
-      if (tmp45) {
+    for (const key10213 in tmp1.fields) {
+      tmp49 = key10213;
+      tmp50 = closure_3;
+      tmp46 = closure_3[key10213];
+      if (tmp46) {
       } else {
-        tmp44 = closure_4;
-        tmp45 = closure_4[key10225];
+        tmp45 = closure_4;
+        tmp46 = closure_4[key10213];
       }
-      if (null == tmp45) {
+      if (null == tmp46) {
         continue;
       } else {
         fields = tmp1.fields;
         delete tmp3[tmp6];
-        tmp1.fields[tmp45] = tmp1.fields[key10225];
+        tmp1.fields[tmp46] = tmp1.fields[key10213];
         continue;
       }
       continue;
@@ -277,15 +282,15 @@ class BillingError extends tmp4 {
     if (typeof global !== "string") {
       body = global.body;
     }
-    tmp47 = null != body;
-    if (tmp47) {
+    tmp48 = null != body;
+    if (tmp48) {
       str = "payment_id";
-      tmp47 = "payment_id" in body;
+      tmp48 = "payment_id" in body;
     }
-    if (tmp47) {
-      tmp47 = typeof body.payment_id === "string";
+    if (tmp48) {
+      tmp48 = typeof body.payment_id === "string";
     }
-    if (tmp47) {
+    if (tmp48) {
       tmp1.paymentId = body.payment_id;
     }
     return tmp1;

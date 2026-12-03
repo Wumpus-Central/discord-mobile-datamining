@@ -27,8 +27,8 @@ function useApplicationsInContext(allowFetch) {
   if ("channel" === context.type) {
     channel = context.channel;
   }
-  items = [onlyWithCommands(2120).ApplicationCommandType.CHAT];
-  const hasBaseAccessPermissions = onlyWithCommands(9864).usePermissionContext(channel, items).hasBaseAccessPermissions;
+  items = [onlyWithCommands(2121).ApplicationCommandType.CHAT];
+  const hasBaseAccessPermissions = onlyWithCommands(9865).usePermissionContext(channel, items).hasBaseAccessPermissions;
   const tmp2 = closure_9(context, hasBaseAccessPermissions, flag);
   let tmp3 = closure_10(hasBaseAccessPermissions, flag);
   const items1 = [includeEmbeddedApps, includeBuiltIn, onlyWithCommands];
@@ -102,7 +102,7 @@ function useApplicationsInContext(allowFetch) {
     includeBuiltIn = allowFetch.includeBuiltIn;
   }
   if (includeBuiltIn) {
-    items2.push(onlyWithCommands(11989).FAKE_BUILT_IN_APP);
+    items2.push(onlyWithCommands(11991).FAKE_BUILT_IN_APP);
   }
   let obj2 = { apps: items2, loading: null };
   let fetching;
@@ -131,16 +131,16 @@ function sortApplicationAlpha(FAKE_BUILT_IN_APP, FAKE_BUILT_IN_APP) {
 function sortCommandsAlpha(displayName, displayName2) {
   return metroImportDefault(displayName.displayName, displayName2.displayName);
 }
-const ApplicationCommandIndexStore = fn(9859);
+const ApplicationCommandIndexStore = fn(9860);
 ({
   appLauncherOnlyCompareNames: metroImportDefault,
   getSection: closure_8,
   useContextIndexState: closure_9,
   useUserIndexState: closure_10,
 } = ApplicationCommandIndexStore);
-const FetchState = fn(12789).FetchState;
-const BuiltInSectionId = fn(6631).BuiltInSectionId;
-const COMMAND_SENTINEL = fn(6632).COMMAND_SENTINEL;
+const FetchState = fn(12782).FetchState;
+const BuiltInSectionId = fn(6633).BuiltInSectionId;
+const COMMAND_SENTINEL = fn(6634).COMMAND_SENTINEL;
 const size = fn(2);
 let result = size.fileFinishedImporting("modules/app_launcher/utils/AppLauncherSearchUtils.tsx");
 
@@ -233,7 +233,7 @@ export function filterApplicationAllowed(type) {
     }
     let allowedForUser = null;
     if (null != guild_id) {
-      let obj = commandLimit(11016);
+      let obj = commandLimit(11020);
       let permissions;
       if (descriptor != null) {
         permissions = descriptor.permissions;
@@ -250,8 +250,8 @@ export function filterApplicationAllowed(type) {
       if (descriptor != null) {
         permissions1 = descriptor.permissions;
       }
-      allowedForChannel = commandLimit(11016).computeAllowedForChannel(permissions1, context, context.guild_id);
-      let obj2 = commandLimit(11016);
+      allowedForChannel = commandLimit(11020).computeAllowedForChannel(permissions1, context, context.guild_id);
+      let obj2 = commandLimit(11020);
     }
     let tmp17 = null != sectionCommands;
     if (tmp17) {
@@ -1154,7 +1154,7 @@ export function useLocalSearchResults(context) {
         }
         let allowedForUser = null;
         if (null != guild_id) {
-          let obj = commandLimit(11016);
+          let obj = commandLimit(11020);
           let permissions;
           if (descriptor != null) {
             permissions = descriptor.permissions;
@@ -1171,8 +1171,8 @@ export function useLocalSearchResults(context) {
           if (descriptor != null) {
             permissions1 = descriptor.permissions;
           }
-          allowedForChannel = commandLimit(11016).computeAllowedForChannel(permissions1, context, context.guild_id);
-          let obj2 = commandLimit(11016);
+          allowedForChannel = commandLimit(11020).computeAllowedForChannel(permissions1, context, context.guild_id);
+          let obj2 = commandLimit(11020);
         }
         let tmp17 = null != sectionCommands;
         if (tmp17) {
@@ -1300,7 +1300,7 @@ export function useGlobalSearchResults(fetches) {
     substr = query.substring(1);
     tmp = substr;
   }
-  const tmp5 = fetches.entrypoint === substr(11960).AppLauncherEntrypoint.VOICE;
+  const tmp5 = fetches.entrypoint === substr(11962).AppLauncherEntrypoint.VOICE;
   dependencyMap = tmp5;
   guild_id = undefined;
   if ("channel" === context.type) {

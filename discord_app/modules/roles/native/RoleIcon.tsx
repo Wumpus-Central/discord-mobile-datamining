@@ -30,7 +30,7 @@ export default function RoleIcon(layout) {
   if (isIOSResult) {
     str3 = "system-ui";
   }
-  const obj2 = { fontFamily: str3, fontSize: null, lineHeight: "t" };
+  const obj2 = { fontFamily: str3, fontSize: null, lineHeight: "fileBytes" };
   if (isIOSResult) {
     let result = size / c6;
   } else {

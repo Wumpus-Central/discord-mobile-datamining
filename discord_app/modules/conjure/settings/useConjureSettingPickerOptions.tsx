@@ -201,7 +201,7 @@ export function useConjureSettingsServers(projectId, flag) {
           }
           if (name == null) {
             const intl = projectId(1112).intl;
-            name = intl.string(stateFromStores(4353)["6bhivN"]);
+            name = intl.string(stateFromStores(4356)["6bhivN"]);
           }
           obj.name = name;
           return obj;

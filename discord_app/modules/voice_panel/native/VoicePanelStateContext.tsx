@@ -3,12 +3,12 @@ import VoicePanelCardLayoutManagerDefault from "card/VoicePanelCardLayoutManager
 import VoicePanelPIPHandoffDefault from "pip/VoicePanelPIPHandoff.tsx";
 import noop from "../../../../_runtime/metro/00019__.js";
 
-const VoicePanelModes = fn(11424).VoicePanelModes;
-const VoicePanelControlsConstants = fn(11422);
+const VoicePanelModes = fn(11428).VoicePanelModes;
+const VoicePanelControlsConstants = fn(11426);
 ({ CONTROLS_HEIGHT, VoicePanelControlsModes } = VoicePanelControlsConstants);
 const obj = {
   channelId: "context-not-initialized",
-  channelType: "getId",
+  channelType: "getCurrentUser",
   connected: true,
   contentDimensions: true,
   controlsSpecs: true,
@@ -60,65 +60,65 @@ const obj = {
   sheetExitProgress: null,
   showControls: "https://support.discord.com/hc/en-us/articles/208866998-Invites-101",
   showFloatingCTA: null,
-  streamOutputSinkStack: "\u{1F98E}",
-  windowDimensions: 9,
-  wrapperDimensions: 303,
+  streamOutputSinkStack: "\u{1F421}",
+  windowDimensions: 6,
+  wrapperDimensions: 312,
   useReducedMotion: "/developers",
   wrapperOffset: null,
   pipHandoff: "/developers/teams",
 };
-let ReanimatedHelperTypes = fn(7343);
+let ReanimatedHelperTypes = fn(7346);
 obj.connected = ReanimatedHelperTypes.createFakeSharedValue(false);
-ReanimatedHelperTypes = fn(7343);
+ReanimatedHelperTypes = fn(7346);
 obj.contentDimensions = ReanimatedHelperTypes.createFakeSharedValue({ width: 0, height: 0 });
-ReanimatedHelperTypes = fn(7343);
+ReanimatedHelperTypes = fn(7346);
 obj.controlsSpecs = ReanimatedHelperTypes.createFakeSharedValue({
   mode: VoicePanelControlsModes.FLOATING_DEFAULT,
   locked: false,
   height: CONTROLS_HEIGHT,
   pushToTalk: false,
 });
-ReanimatedHelperTypes = fn(7343);
+ReanimatedHelperTypes = fn(7346);
 obj.committedMode = ReanimatedHelperTypes.createFakeSharedValue(null);
 obj.dismissPanel = function dismissPanel() {
   const error = new Error("VoicePanelContextType.Provider.dismissDrawer: not called within a context provider");
   throw error;
 };
-ReanimatedHelperTypes = fn(7343);
+ReanimatedHelperTypes = fn(7346);
 obj.dockContentSwap = ReanimatedHelperTypes.createFakeSharedValue(0);
-ReanimatedHelperTypes = fn(7343);
+ReanimatedHelperTypes = fn(7346);
 obj.dockRestLeft = ReanimatedHelperTypes.createFakeSharedValue(0);
-ReanimatedHelperTypes = fn(7343);
+ReanimatedHelperTypes = fn(7346);
 obj.dockRestWidth = ReanimatedHelperTypes.createFakeSharedValue(0);
-ReanimatedHelperTypes = fn(7343);
+ReanimatedHelperTypes = fn(7346);
 obj.dockSlotWidth = ReanimatedHelperTypes.createFakeSharedValue(0);
-ReanimatedHelperTypes = fn(7343);
+ReanimatedHelperTypes = fn(7346);
 obj.dockSheetWidth = ReanimatedHelperTypes.createFakeSharedValue(0);
-ReanimatedHelperTypes = fn(7343);
+ReanimatedHelperTypes = fn(7346);
 obj.dockSheetLeft = ReanimatedHelperTypes.createFakeSharedValue(0);
-ReanimatedHelperTypes = fn(7343);
+ReanimatedHelperTypes = fn(7346);
 obj.dockTouched = ReanimatedHelperTypes.createFakeSharedValue(false);
-ReanimatedHelperTypes = fn(7343);
+ReanimatedHelperTypes = fn(7346);
 obj.isDockInLayout = ReanimatedHelperTypes.createFakeSharedValue(false);
-ReanimatedHelperTypes = fn(7343);
+ReanimatedHelperTypes = fn(7346);
 obj.isDockSlotEmpty = ReanimatedHelperTypes.createFakeSharedValue(false);
-ReanimatedHelperTypes = fn(7343);
+ReanimatedHelperTypes = fn(7346);
 obj.dockEntryProgress = ReanimatedHelperTypes.createFakeSharedValue(1);
-ReanimatedHelperTypes = fn(7343);
+ReanimatedHelperTypes = fn(7346);
 obj.dockHeight = ReanimatedHelperTypes.createFakeSharedValue(0);
-ReanimatedHelperTypes = fn(7343);
+ReanimatedHelperTypes = fn(7346);
 obj.dockJoinMorphOrigin = ReanimatedHelperTypes.createFakeSharedValue(null);
-ReanimatedHelperTypes = fn(7343);
+ReanimatedHelperTypes = fn(7346);
 obj.dockMinimizeProgress = ReanimatedHelperTypes.createFakeSharedValue(0);
-ReanimatedHelperTypes = fn(7343);
+ReanimatedHelperTypes = fn(7346);
 obj.dockPressProgress = ReanimatedHelperTypes.createFakeSharedValue(0);
-ReanimatedHelperTypes = fn(7343);
+ReanimatedHelperTypes = fn(7346);
 obj.dockPressed = ReanimatedHelperTypes.createFakeSharedValue(false);
 obj.dockPTTMeasureHostRef = { current: null };
-obj.dismissToPIPGestureRef = { current: "isArray" };
-ReanimatedHelperTypes = fn(7343);
+obj.dismissToPIPGestureRef = { current: "raw" };
+ReanimatedHelperTypes = fn(7346);
 obj.dragScrolling = ReanimatedHelperTypes.createFakeSharedValue(false);
-ReanimatedHelperTypes = fn(7343);
+ReanimatedHelperTypes = fn(7346);
 obj.focused = ReanimatedHelperTypes.createFakeSharedValue(null);
 obj.generateStateLocker = function generateStateLocker() {
   const error = new Error("VoicePanelContextType.Provider.generateStateLocker: not called within a context provider");
@@ -132,17 +132,17 @@ obj.hideControls = function hideControls() {
   const error = new Error("VoicePanelContextType.Provider.hideControls: not called within a context provider");
   throw error;
 };
-ReanimatedHelperTypes = fn(7343);
+ReanimatedHelperTypes = fn(7346);
 obj.isDockConnected = ReanimatedHelperTypes.createFakeSharedValue(false);
-ReanimatedHelperTypes = fn(7343);
+ReanimatedHelperTypes = fn(7346);
 obj.isDockExpanding = ReanimatedHelperTypes.createFakeSharedValue(true);
-ReanimatedHelperTypes = fn(7343);
+ReanimatedHelperTypes = fn(7346);
 obj.isFocusedVideoZoomed = ReanimatedHelperTypes.createFakeSharedValue(false);
 obj.layoutManager = new VoicePanelCardLayoutManagerDefault("invalid");
-ReanimatedHelperTypes = fn(7343);
+ReanimatedHelperTypes = fn(7346);
 obj.mode = ReanimatedHelperTypes.createFakeSharedValue(VoicePanelModes.PANEL);
-ReanimatedHelperTypes = fn(7343);
-obj.morphablePanelMode = ReanimatedHelperTypes.createFakeSharedValue(fn(11425).MorphablePanelModes.PANEL);
+ReanimatedHelperTypes = fn(7346);
+obj.morphablePanelMode = ReanimatedHelperTypes.createFakeSharedValue(fn(11429).MorphablePanelModes.PANEL);
 const obj2 = {
   mode: VoicePanelControlsModes.FLOATING_DEFAULT,
   locked: false,
@@ -151,17 +151,17 @@ const obj2 = {
 };
 const tmp3 = new VoicePanelCardLayoutManagerDefault("invalid");
 obj.mountedCards = new Set();
-ReanimatedHelperTypes = fn(7343);
+ReanimatedHelperTypes = fn(7346);
 obj.pipAvoidanceSpecs = ReanimatedHelperTypes.createFakeSharedValue({ top: 0, bottom: 0 });
-ReanimatedHelperTypes = fn(7343);
+ReanimatedHelperTypes = fn(7346);
 obj.preJoinContentSize = ReanimatedHelperTypes.createFakeSharedValue(0);
 obj.refreshIdleTimeout = function refreshIdleTimeout() {
   const error = new Error("VoicePanelContextType.Provider.refreshIdleTimeout: not called within a context provider");
   throw error;
 };
-ReanimatedHelperTypes = fn(7343);
-obj.safeArea = ReanimatedHelperTypes.createFakeSharedValue(fn(1633).EMPTY_SAFE_AREA_INSETS);
-ReanimatedHelperTypes = fn(7343);
+ReanimatedHelperTypes = fn(7346);
+obj.safeArea = ReanimatedHelperTypes.createFakeSharedValue(fn(1634).EMPTY_SAFE_AREA_INSETS);
+ReanimatedHelperTypes = fn(7346);
 obj.scrollPosition = ReanimatedHelperTypes.createFakeSharedValue(0);
 obj.setControlsMode = function setControlsMode() {
   const error = new Error("VoicePanelContextType.Provider.setControlsMode: not called within a context provider");
@@ -183,18 +183,18 @@ obj.setShowFloatingCTA = function setShowFloatingCTA() {
   const error = new Error("VoicePanelContextType.Provider.showFloatingCTA: not called within a context provider");
   throw error;
 };
-ReanimatedHelperTypes = fn(7343);
+ReanimatedHelperTypes = fn(7346);
 obj.sheetExitProgress = ReanimatedHelperTypes.createFakeSharedValue(0);
 obj.showControls = function showControls() {
   const error = new Error("VoicePanelContextType.Provider.showControls: not called within a context provider");
   throw error;
 };
-ReanimatedHelperTypes = fn(7343);
+ReanimatedHelperTypes = fn(7346);
 obj.showFloatingCTA = ReanimatedHelperTypes.createFakeSharedValue(null);
 obj.streamOutputSinkStack = {};
-ReanimatedHelperTypes = fn(7343);
+ReanimatedHelperTypes = fn(7346);
 obj.windowDimensions = ReanimatedHelperTypes.createFakeSharedValue({ width: 0, height: 0, landscape: false });
-ReanimatedHelperTypes = fn(7343);
+ReanimatedHelperTypes = fn(7346);
 obj.wrapperDimensions = ReanimatedHelperTypes.createFakeSharedValue({
   drawerWidth: 0,
   drawerHeight: 0,
@@ -205,9 +205,9 @@ obj.wrapperDimensions = ReanimatedHelperTypes.createFakeSharedValue({
   animated: true,
   mode: VoicePanelModes.PANEL,
 });
-ReanimatedHelperTypes = fn(7343);
+ReanimatedHelperTypes = fn(7346);
 obj.useReducedMotion = ReanimatedHelperTypes.createFakeSharedValue(false);
-ReanimatedHelperTypes = fn(7343);
+ReanimatedHelperTypes = fn(7346);
 obj.wrapperOffset = ReanimatedHelperTypes.createFakeSharedValue({ gestureActive: false, x: 0, y: 0 });
 const obj6 = {
   drawerWidth: 0,

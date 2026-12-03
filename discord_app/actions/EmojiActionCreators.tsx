@@ -28,7 +28,7 @@ let closure_11 = async function _updateEmoji(arg0) {
       const obj2 = { value, done: true };
       return obj2;
     } else {
-      return { value: "JSON", done: "JSON" };
+      return { value: "JSON", done: null };
     }
   } else {
     try {
@@ -239,7 +239,7 @@ export function favoriteEmoji(customEmojiFromJoinedGuild) {
   }
   name = tmp;
   if (null != tmp) {
-    const FrecencyUserSettingsActionCreators = name(4981).FrecencyUserSettingsActionCreators;
+    const FrecencyUserSettingsActionCreators = name(4984).FrecencyUserSettingsActionCreators;
     FrecencyUserSettingsActionCreators.updateAsync(
       "favoriteEmojis",
       async (emojis) => {
@@ -297,13 +297,13 @@ export function reorderFavoriteEmoji(id, id2) {
   if (null != id) {
     let name = id.id;
     if (name == null) {
-      const result = name2(5097).convertSurrogateToBase(id.surrogates);
+      const result = name2(5100).convertSurrogateToBase(id.surrogates);
       let name1;
       if (result != null) {
         name1 = result.name;
       }
       name = name1;
-      let obj = name2(5097);
+      let obj = name2(5100);
     }
     if (name == null) {
       name = id.name;
@@ -315,13 +315,13 @@ export function reorderFavoriteEmoji(id, id2) {
   if (null != id2) {
     name2 = id2.id;
     if (name2 == null) {
-      const result1 = name2(5097).convertSurrogateToBase(id2.surrogates);
+      const result1 = name2(5100).convertSurrogateToBase(id2.surrogates);
       let name3;
       if (result1 != null) {
         name3 = result1.name;
       }
       name2 = name3;
-      const obj2 = name2(5097);
+      const obj2 = name2(5100);
     }
     if (name2 == null) {
       name2 = id2.name;
@@ -330,7 +330,7 @@ export function reorderFavoriteEmoji(id, id2) {
   }
   name2 = tmp6;
   if (tmp11) {
-    const FrecencyUserSettingsActionCreators = name(4981).FrecencyUserSettingsActionCreators;
+    const FrecencyUserSettingsActionCreators = name(4984).FrecencyUserSettingsActionCreators;
     FrecencyUserSettingsActionCreators.updateAsync(
       "favoriteEmojis",
       async (emojis) => {
@@ -398,7 +398,7 @@ export function unfavoriteEmoji(customEmojiFromJoinedGuild) {
   }
   name = tmp;
   if (null != tmp) {
-    const FrecencyUserSettingsActionCreators = name(4981).FrecencyUserSettingsActionCreators;
+    const FrecencyUserSettingsActionCreators = name(4984).FrecencyUserSettingsActionCreators;
     FrecencyUserSettingsActionCreators.updateAsync(
       "favoriteEmojis",
       async (emojis) => {

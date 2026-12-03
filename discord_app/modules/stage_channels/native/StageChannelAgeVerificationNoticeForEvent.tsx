@@ -10,7 +10,7 @@ function StageChannelAgeVerificationNoticeWrapper(onConfirmPress) {
   let contentText = closure_8();
   let Text = onConfirmPress;
   let tmp = dependencyMap;
-  const isVerifiedTeen = onConfirmPress(5796).useIsVerifiedTeen();
+  const isVerifiedTeen = onConfirmPress(5798).useIsVerifiedTeen();
   const intl = onConfirmPress(1112).intl;
   const format = intl.format;
   const t = onConfirmPress(1112).t;
@@ -22,8 +22,8 @@ function StageChannelAgeVerificationNoticeWrapper(onConfirmPress) {
           color: "text-default",
           style: contentText.linkText,
           onPress() {
-            const tmp = contentText(5852);
-            tmp(contentText(2190).getArticleURL(constants.AGE_VERIFICATION_LEARN_MORE));
+            const tmp = contentText(5854);
+            tmp(contentText(2191).getArticleURL(constants.AGE_VERIFICATION_LEARN_MORE));
             if (onConfirmPress != null) {
               onConfirmPress();
             }
@@ -41,9 +41,9 @@ function StageChannelAgeVerificationNoticeWrapper(onConfirmPress) {
           color: "text-default",
           style: contentText.linkText,
           onPress() {
-            const obj = contentText(7935);
+            const obj = contentText(7939);
             const result = obj.showAgeVerificationGetStartedModal({
-              entryPoint: onConfirmPress(5806).AgeVerificationModalEntryPoint.START_STAGE_PROMPT,
+              entryPoint: onConfirmPress(5808).AgeVerificationModalEntryPoint.START_STAGE_PROMPT,
             });
             if (closure_1_0 != null) {
               closure_1_0();
@@ -58,13 +58,13 @@ function StageChannelAgeVerificationNoticeWrapper(onConfirmPress) {
   if (onConfirmPress.noBackground) {
     const obj4 = { style: contentText.noticeContainer, children: null };
     if (isVerifiedTeen) {
-      let WarningIcon = Text(5881).CircleInformationIcon;
+      let WarningIcon = Text(5883).CircleInformationIcon;
     } else {
-      WarningIcon = Text(7997).WarningIcon;
+      WarningIcon = Text(8001).WarningIcon;
     }
     const obj5 = { size: "refresh_sm", color: contentText(575).colors.TEXT_DEFAULT, style: contentText.icon };
     items = [closure_5(WarningIcon, obj5)];
-    Text = Text(5670).Text;
+    Text = Text(5672).Text;
     const obj6 = { variant: "body-sm/medium", color: "text-subtle", style: null, children: null };
     contentText = contentText.contentText;
     obj6.style = contentText;
@@ -79,15 +79,15 @@ function StageChannelAgeVerificationNoticeWrapper(onConfirmPress) {
       str = "info";
     }
     obj7 = { type: str, message: formatResult, role: "status" };
-    return closure_5(Text(7996).InlineNotice, obj7);
+    return closure_5(Text(8000).InlineNotice, obj7);
   }
-  let obj = onConfirmPress(5796);
+  let obj = onConfirmPress(5798);
 }
 const View = fn(17).View;
 const HelpdeskArticles = fn(1071).HelpdeskArticles;
 const jsxProd = fn(21);
 ({ jsx: hasOwnProperty, jsxs: closure_6, Fragment: metroImportDefault } = jsxProd);
-const createStyles = fn(5151);
+const createStyles = fn(5154);
 let obj2 = {
   container: { marginTop: nativeDefault.space.PX_16 },
   containerWithDivider: null,

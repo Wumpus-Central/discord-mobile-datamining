@@ -125,7 +125,7 @@ const jsxProd = fn(21);
 ({ jsx: metroImportDefault, jsxs: closure_8 } = jsxProd);
 const NativeStackNavigator = fn(10465);
 let closure_9 = NativeStackNavigator.createNativeStackNavigator();
-const createStyles = fn(5151);
+const createStyles = fn(5154);
 let obj = {
   wrap: { backgroundColor: nativeDefault.colors.BACKGROUND_BASE_LOW },
   container: null,

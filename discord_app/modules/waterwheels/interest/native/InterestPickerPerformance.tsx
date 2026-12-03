@@ -117,7 +117,7 @@ prototype2["settle"] = function settle(game_id) {
     self.checkReady();
   }
 };
-prototype2["setGames"] = function setGames(mapped, first1) {
+prototype2["setGames"] = function setGames(mapped, sum1) {
   const self = this;
   let finished = this.finished;
   if (!finished) {
@@ -125,7 +125,7 @@ prototype2["setGames"] = function setGames(mapped, first1) {
   }
   if (!finished) {
     self.games = mapped;
-    self.bottomInset = first1;
+    self.bottomInset = sum1;
     self.checkReady();
   }
 };

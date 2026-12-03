@@ -13,7 +13,7 @@ function resolveBotPermissionsTip(publish) {
     if (tmp2) {
       str = "hint";
     }
-    tmp2 = "action_needed" === state && publish.permissionsChanged;
+    tmp2 = "action_needed" === state && null != publish.pendingBotPermissions;
   }
   return str;
 }
@@ -24,7 +24,7 @@ export function isBotPermissionsReviewPending(state) {
   if (state != null) {
     state = state.state;
   }
-  return "action_needed" === state && state.permissionsChanged;
+  return "action_needed" === state && null != state.pendingBotPermissions;
 }
 export { resolveBotPermissionsTip };
 export const CONJURE_BOT_PERMISSIONS_TIP_BASE = {

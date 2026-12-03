@@ -7,20 +7,27 @@ import GameAutocompleteStore from "../../../games/autocomplete/GameAutocompleteS
 
 require = fn;
 let closure_6 = [];
-const DEFAULT = fn(8924).GameSearchFilterGroup.DEFAULT;
+const DEFAULT = fn(8927).GameSearchFilterGroup.DEFAULT;
 const size = fn(2);
 let result = size.fileFinishedImporting("modules/waterwheels/interest/native/useInterestGameSearch.tsx");
 
 export default function useInterestGameSearch(name) {
   const result = GameAutocompleteUtils.normalizeGameAutocompleteQuery(name);
   require = result;
-  [tmp4, tmp5] = noop.useState({ query: null, results: [], error: null });
+  [tmp4, tmp5] = first(noop.useState({ query: null, results: [], error: null }), 2);
   dependencyMap = tmp5;
   if (tmp6) {
     let obj3 = { query: null, results: [], error: null };
     tmp5(obj3);
   }
-  const first = _slicedToArray(
+  const tmp3 = first(noop.useState({ query: null, results: [], error: null }), 2);
+  tmp6 = null == result && null != tmp4.query;
+  [tmp9, asyncGeneratorStep] = first(noop.useState(0), 2);
+  const callback = noop.useCallback(() => {
+    tmp5({ query: null, results: [], error: null });
+    asyncGeneratorStep(async (arg0) => arg0 + 1);
+  }, []);
+  first = tmp2(
     noop.useState(() => {
       const gameSearchSession = new result(tmp5[6]).GameSearchSession(
         result(tmp5[7]).GameSearchSurface.INTEREST_PICKER,
@@ -32,13 +39,13 @@ export default function useInterestGameSearch(name) {
   )[0];
   items = [first];
   const effect = noop.useEffect(() => first.end, items);
-  const items1 = [result, first];
+  const items1 = [result, first, tmp9];
   const effect1 = noop.useEffect(() => {
     first.onQuery(closure_0);
     if (null != closure_0) {
       const _AbortController = AbortController;
       const abortController = new AbortController();
-      closure_0 = first(function* () {
+      closure_0 = asyncGeneratorStep(async () => {
         if (c6 === 2) {
           c6 = 3;
           throw new TypeError("Generator functions may not be called on executing generators");
@@ -49,7 +56,7 @@ export default function useInterestGameSearch(name) {
             const obj2 = { value, done: true };
             return obj2;
           } else {
-            return { value: "JSON", done: "JSON" };
+            return { value: "JSON", done: null };
           }
         } else {
           try {
@@ -78,7 +85,7 @@ export default function useInterestGameSearch(name) {
                 } else if (query.signal.aborted) {
                   c4 = 0;
                   c6 = 3;
-                  return { value: "JSON", done: "JSON" };
+                  return { value: "JSON", done: null };
                 } else {
                   const results = GameAutocompleteStore.getResults(query, DEFAULT);
                   query = results;
@@ -143,6 +150,7 @@ export default function useInterestGameSearch(name) {
     isLoading: null != result && tmp4.query !== result,
     error: null,
     onSelect: null,
+    retry: null,
   };
   let error = null;
   if (tmp4.query === result) {
@@ -150,6 +158,7 @@ export default function useInterestGameSearch(name) {
   }
   obj4.error = error;
   obj4.onSelect = first.select;
+  obj4.retry = callback;
   return obj4;
 }
 export const INTEREST_SEARCH_DEBOUNCE_MS = 200;

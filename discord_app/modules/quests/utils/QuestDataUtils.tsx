@@ -75,7 +75,7 @@ function getQuestDeliveryDataForPlacement(QUEST_HOME_BANNER_DESKTOP, item) {
     return tmp9;
   }
 }
-const QuestConstants = fn(6012);
+const QuestConstants = fn(6014);
 ({
   DismissibleQuestContentFlags: metroImportDefault,
   BILLABLE_PLACEMENTS: closure_8,
@@ -84,16 +84,16 @@ const QuestConstants = fn(6012);
 } = QuestConstants);
 let c11 = 2592000000;
 let obj = {};
-obj[fn(6015).QuestContent.QUEST_BAR] = fn(6015).AdPlacement.DESKTOP_ACCOUNT_PANEL_AREA;
-obj[fn(6015).QuestContent.QUEST_BAR_V2] = fn(6015).AdPlacement.DESKTOP_ACCOUNT_PANEL_AREA;
-obj[fn(6015).QuestContent.QUEST_BAR_MOBILE] = fn(6015).AdPlacement.MOBILE_HOME_DOCK_AREA;
-obj[fn(6015).QuestContent.QUEST_HOME_HERO] = fn(6015).AdPlacement.QUEST_HOME_BANNER_DESKTOP;
-obj[fn(6015).QuestContent.QUEST_HOME_HERO_SHELF] = fn(6015).AdPlacement.QUEST_HOME_BANNER_DESKTOP;
-obj[fn(6015).QuestContent.QUEST_HOME_HERO_BANNER] = fn(6015).AdPlacement.QUEST_HOME_BANNER_DESKTOP;
-obj[fn(6015).QuestContent.VIDEO_MODAL_MOBILE] = fn(6015).AdPlacement.VIDEO_MODAL_MOBILE;
-let items = [fn(6015).QuestContent.QUEST_HOME_HERO_SHELF];
+obj[fn(6017).QuestContent.QUEST_BAR] = fn(6017).AdPlacement.DESKTOP_ACCOUNT_PANEL_AREA;
+obj[fn(6017).QuestContent.QUEST_BAR_V2] = fn(6017).AdPlacement.DESKTOP_ACCOUNT_PANEL_AREA;
+obj[fn(6017).QuestContent.QUEST_BAR_MOBILE] = fn(6017).AdPlacement.MOBILE_HOME_DOCK_AREA;
+obj[fn(6017).QuestContent.QUEST_HOME_HERO] = fn(6017).AdPlacement.QUEST_HOME_BANNER_DESKTOP;
+obj[fn(6017).QuestContent.QUEST_HOME_HERO_SHELF] = fn(6017).AdPlacement.QUEST_HOME_BANNER_DESKTOP;
+obj[fn(6017).QuestContent.QUEST_HOME_HERO_BANNER] = fn(6017).AdPlacement.QUEST_HOME_BANNER_DESKTOP;
+obj[fn(6017).QuestContent.VIDEO_MODAL_MOBILE] = fn(6017).AdPlacement.VIDEO_MODAL_MOBILE;
+let items = [fn(6017).QuestContent.QUEST_HOME_HERO_SHELF];
 const set = new Set(items);
-const items1 = [fn(6015).AdPlacement.VIDEO_MODAL_MOBILE];
+const items1 = [fn(6017).AdPlacement.VIDEO_MODAL_MOBILE];
 const set1 = new Set(items1);
 const size = fn(2);
 const result = size.fileFinishedImporting("modules/quests/utils/QuestDataUtils.tsx");

@@ -1,5 +1,5 @@
 // discord_app/modules/parent_tools/hooks/useSelectedTeenUser.tsx
-import useIsInAdultAgeGroupDefault from "useIsInAdultAgeGroup.tsx";
+import useIsParentExperienceDefault from "useIsParentExperience.tsx";
 import UserStore from "../../../stores/UserStore.tsx";
 import FamilyCenterControlledSettingsStore from "../FamilyCenterControlledSettingsStore.tsx";
 import FamilyCenterStore from "../FamilyCenterStore.tsx";
@@ -11,18 +11,18 @@ const size = fn(2);
 const result = size.fileFinishedImporting("modules/parent_tools/hooks/useSelectedTeenUser.tsx");
 
 export function useSelectedTeenUser() {
-  _require = useIsInAdultAgeGroupDefault();
+  _require = useIsParentExperienceDefault();
   items = [FamilyCenterStore, UserStore];
   return require("useStateFromStores").useStateFromStores(items, () => {
-    if (true !== closure_0) {
-      return UserStore.getCurrentUser();
-    } else {
+    if (closure_0) {
       const selectedTeenId = FamilyCenterStore.getSelectedTeenId();
       let user;
       if (null !== selectedTeenId) {
         user = UserStore.getUser(selectedTeenId);
       }
       return user;
+    } else {
+      return UserStore.getCurrentUser();
     }
   });
 }

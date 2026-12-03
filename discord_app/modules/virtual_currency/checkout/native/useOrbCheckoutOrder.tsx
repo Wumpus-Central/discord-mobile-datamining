@@ -4,7 +4,7 @@ import _slicedToArray from "../../../../../_runtime/metro/00032__.js";
 import noop from "../../../../../_runtime/metro/00019__.js";
 
 const require = fn;
-const ItemPurchaseType = fn(5894).ItemPurchaseType;
+const ItemPurchaseType = fn(5896).ItemPurchaseType;
 const PaymentGateways = fn(1082).PaymentGateways;
 const size = fn(2);
 let result = size.fileFinishedImporting("modules/virtual_currency/checkout/native/useOrbCheckoutOrder.tsx");
@@ -16,8 +16,8 @@ export function useOrbCheckoutOrder(skuId) {
   c3 = undefined;
   _slicedToArray = undefined;
   noop = undefined;
-  isOrdersCheckout = isOrdersCheckout(14546).useConfig({ location: "orb_checkout_modal" }).enabled;
-  const obj = isOrdersCheckout(14546);
+  isOrdersCheckout = isOrdersCheckout(14581).useConfig({ location: "orb_checkout_modal" }).enabled;
+  const obj = isOrdersCheckout(14581);
   [tmp2, c2] = noop.useState(null);
   let tmp = _slicedToArray(noop.useState(null), 2);
   [tmp4, c3] = noop.useState(isOrdersCheckout);
@@ -47,7 +47,7 @@ export function useOrbCheckoutOrder(skuId) {
           const obj2 = { value, done: true };
           return obj2;
         } else {
-          return { value: "JSON", done: "JSON" };
+          return { value: "JSON", done: null };
         }
       } else {
         try {
@@ -72,7 +72,7 @@ export function useOrbCheckoutOrder(skuId) {
               obj4.paymentGateway = constants2.VIRTUAL_CURRENCY;
               c4 = 3;
               c5 = 1;
-              const obj8 = { value: skuId(5942).createOrder(obj4), done: false };
+              const obj8 = { value: skuId(5944).createOrder(obj4), done: false };
               return obj8;
             }
           } else if (1 === tmp8) {
@@ -83,10 +83,10 @@ export function useOrbCheckoutOrder(skuId) {
             v0 = 1;
             closure_128_1 = closure_2;
             if (obj5.isExpectedHttpClientError(closure_128_1)) {
-              if (closure_128_1 instanceof isOrdersCheckout(5825)) {
+              if (closure_128_1 instanceof isOrdersCheckout(5827)) {
                 let tmp56 = closure_128_1;
               } else {
-                tmp56 = new isOrdersCheckout(5825)(closure_128_1);
+                tmp56 = new isOrdersCheckout(5827)(closure_128_1);
               }
               c4(tmp56);
             } else {
@@ -103,10 +103,10 @@ export function useOrbCheckoutOrder(skuId) {
               const _String2 = String;
               obj10.paymentGateway = String(constants2.VIRTUAL_CURRENCY);
               obj9.extra = obj10;
-              const result = skuId(4964).captureBillingException(error, obj9);
-              const obj6 = skuId(4964);
+              const result = skuId(4967).captureBillingException(error, obj9);
+              const obj6 = skuId(4967);
             }
-            obj5 = skuId(4964);
+            obj5 = skuId(4967);
           } else if (arg0 === 1) {
             c5 = 3;
             throw value;

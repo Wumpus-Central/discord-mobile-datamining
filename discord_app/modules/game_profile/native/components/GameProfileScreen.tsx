@@ -33,7 +33,7 @@ get_ActivityIndicator = fn(17);
 ({ View: hasOwnProperty, ActivityIndicator: closure_6 } = get_ActivityIndicator);
 const jsxProd = fn(21);
 ({ jsx: closure_8, jsxs: closure_9 } = jsxProd);
-const createStyles = fn(5151);
+const createStyles = fn(5154);
 let obj2 = {
   loadingContainer: {
     flex: 1,
@@ -73,60 +73,68 @@ let closure_16 = {
 const size = fn(2);
 let result = size.fileFinishedImporting("modules/game_profile/native/components/GameProfileScreen.tsx");
 
-export default function GameProfileScreen(gameId) {
-  gameId = gameId.gameId;
-  _require = gameId;
-  const source = gameId.source;
-  importDefault = source;
-  const sourceUserId = gameId.sourceUserId;
-  dependencyMap = sourceUserId;
-  let num = gameId.initialScrollOffset;
+export default function GameProfileScreen(hideClaim) {
+  let flag = hideClaim.hideClaim;
+  if (flag === undefined) {
+    flag = false;
+  }
+  let flag2 = hideClaim.hideLinks;
+  if (flag2 === undefined) {
+    flag2 = false;
+  }
+  _require = flag2;
+  const gameId = hideClaim.gameId;
+  importDefault = gameId;
+  const source = hideClaim.source;
+  dependencyMap = source;
+  const sourceUserId = hideClaim.sourceUserId;
+  _slicedToArray = sourceUserId;
+  let num = hideClaim.initialScrollOffset;
   if (num === undefined) {
     num = 0;
   }
-  _slicedToArray = num;
-  closure_10 = undefined;
+  let ref;
+  closure_11 = undefined;
   let sharedValue1;
   let sharedValue3;
   let first2;
   let gameProfileStoreWebsites;
   let memo;
-  let ref2;
   let callback1;
   selectionVersion = undefined;
   first3 = undefined;
-  closure_21 = undefined;
+  closure_22 = undefined;
   let callback3;
-  let tmp = closure_10();
+  let tmp = ref();
   const bottomSheetRef1 = require("useBottomSheetRef").useBottomSheetRef();
   ({ bottomSheetRef, bottomSheetClose } = bottomSheetRef1);
   let obj = require("useBottomSheetRef");
   const tmp6Result = useOpenExternalUrlFromGameProfileDefault(LinkingDefault.openURL);
-  noop = tmp6Result;
+  closure_5 = tmp6Result;
   const viewId = _slicedToArray(
-    noop.useState(() => gameId(authorId[12]).generateViewId()),
+    num.useState(() => _undefined(source[12]).generateViewId()),
     1,
   )[0];
-  let ref = noop.useRef(null);
+  ref = num.useRef(null);
   const game = require("useGame").useGame(gameId);
   ({ data, isLoading } = game);
   let obj3 = require("useGame");
-  let tmp13 = _slicedToArray(noop.useState(null), 2);
+  let tmp13 = _slicedToArray(num.useState(null), 2);
   const first1 = tmp13[0];
   let name;
   if (data != null) {
     name = data.name;
   }
   const tmp12 = useGameProfileObscuredDefault(data);
-  const sharedValue = require("../../../../../_runtime/metro/01656__.js").useSharedValue(0);
+  const sharedValue = require("../../../../../_runtime/metro/01657__.js").useSharedValue(0);
   ref = obj2.useRef(false);
-  closure_10 = obj2.useRef(false);
+  closure_11 = obj2.useRef(false);
   items = [gameId, num];
   let items1 = [gameId];
   const callback = obj2.useCallback(() => {
-    closure_10.current = true;
-    const result = GameProfileActionCreatorsDefault.clearGameProfilePendingReturn(c0);
-    let tmp3 = y > 0;
+    closure_11.current = true;
+    const result = GameProfileActionCreatorsDefault.clearGameProfilePendingReturn(c1);
+    let tmp3 = num > 0;
     if (tmp3) {
       tmp3 = !ref.current;
     }
@@ -134,7 +142,7 @@ export default function GameProfileScreen(gameId) {
       ref.current = true;
       const current = ref.current;
       if (current != null) {
-        const obj2 = { y, animated: false };
+        const obj2 = { y: num, animated: false };
         current.scrollTo(obj2);
       }
     }
@@ -149,19 +157,19 @@ export default function GameProfileScreen(gameId) {
     items1,
   );
   let id;
-  const tmp2Result = require("../../../../../_runtime/metro/01656__.js");
+  const tmp2Result = require("../../../../../_runtime/metro/01657__.js");
   if (data != null) {
     id = data.id;
   }
   useInAppBrowserReturnDefault({ gameId: id, scrollY: sharedValue });
   const tmp5Result = useInAppBrowserReturnDefault;
-  sharedValue1 = require("../../../../../_runtime/metro/01656__.js").useSharedValue(0);
-  const tmp2Result8 = require("../../../../../_runtime/metro/01656__.js");
-  const sharedValue2 = require("../../../../../_runtime/metro/01656__.js").useSharedValue(0);
-  const tmp2Result9 = require("../../../../../_runtime/metro/01656__.js");
-  [tmp25, tmp26] = noop.useState(false);
-  const tmp8Result = _slicedToArray(noop.useState(false), 2);
-  const items2 = [sharedValue3, sharedValue1, sharedValue, 56];
+  sharedValue1 = require("../../../../../_runtime/metro/01657__.js").useSharedValue(0);
+  const tmp2Result8 = require("../../../../../_runtime/metro/01657__.js");
+  const sharedValue2 = require("../../../../../_runtime/metro/01657__.js").useSharedValue(0);
+  const tmp2Result9 = require("../../../../../_runtime/metro/01657__.js");
+  [tmp25, tmp26] = num.useState(false);
+  const tmp8Result = _slicedToArray(num.useState(false), 2);
+  const items2 = [sharedValue1, sharedValue1, sharedValue, 56];
   _require = undefined;
   importDefault = undefined;
   dependencyMap = undefined;
@@ -184,10 +192,10 @@ export default function GameProfileScreen(gameId) {
   GameProfileScreenTsx1.__workletHash = 9423056791928;
   GameProfileScreenTsx1.__initData = tmp27;
   const items4 = [
-    first2,
+    sharedValue3,
     sharedValue2,
     require("timing/timing").withTiming,
-    require("../../../../../_runtime/metro/01709__.js").scheduleOnRN,
+    require("../../../../../_runtime/metro/01710__.js").scheduleOnRN,
     tmp26,
   ];
   _require = undefined;
@@ -197,17 +205,17 @@ export default function GameProfileScreen(gameId) {
   [tmp31, tmp32, tmp33, tmp34, tmp35] = items4;
   class GameProfileScreenTsx2 {
     constructor(arg0, arg1) {
-      if (gameId !== arg1) {
+      if (hideClaim !== arg1) {
         num = 0;
         tmp = closure_0;
         tmp2 = closure_1;
-        if (gameId) {
+        if (hideClaim) {
           num = 1;
         }
         result = closure_0.set(tmp2(num, { duration: 150 }));
         tmp4 = closure_2;
         tmp5 = closure_3;
-        tmp6 = closure_2(closure_3, gameId);
+        tmp6 = closure_2(closure_3, hideClaim);
       }
       return;
     }
@@ -216,17 +224,12 @@ export default function GameProfileScreen(gameId) {
   GameProfileScreenTsx2.__closure = items5;
   GameProfileScreenTsx2.__workletHash = 7563632076181;
   GameProfileScreenTsx2.__initData = tmp31;
-  const animatedReaction = require("../../../../../_runtime/metro/01656__.js").useAnimatedReaction(
+  const animatedReaction = require("../../../../../_runtime/metro/01657__.js").useAnimatedReaction(
     GameProfileScreenTsx1,
     GameProfileScreenTsx2,
   );
-  const tmp2Result10 = require("../../../../../_runtime/metro/01656__.js");
-  const items6 = [
-    gameProfileStoreWebsites,
-    require("../../../../../_runtime/metro/01656__.js").interpolate,
-    sharedValue2,
-    56,
-  ];
+  const tmp2Result10 = require("../../../../../_runtime/metro/01657__.js");
+  const items6 = [first2, require("../../../../../_runtime/metro/01657__.js").interpolate, sharedValue2, 56];
   _require = undefined;
   importDefault = undefined;
   dependencyMap = undefined;
@@ -249,13 +252,13 @@ export default function GameProfileScreen(gameId) {
   GameProfileScreenTsx3.__closure = items7;
   GameProfileScreenTsx3.__workletHash = 8094450176409;
   GameProfileScreenTsx3.__initData = tmp37;
-  const animatedStyle = require("../../../../../_runtime/metro/01656__.js").useAnimatedStyle(GameProfileScreenTsx3);
-  const tmp2Result11 = require("../../../../../_runtime/metro/01656__.js");
-  sharedValue3 = require("../../../../../_runtime/metro/01656__.js").useSharedValue(Infinity);
-  const tmp8Result3 = _slicedToArray(noop.useState(false), 2);
+  const animatedStyle = require("../../../../../_runtime/metro/01657__.js").useAnimatedStyle(GameProfileScreenTsx3);
+  const tmp2Result11 = require("../../../../../_runtime/metro/01657__.js");
+  sharedValue3 = require("../../../../../_runtime/metro/01657__.js").useSharedValue(Infinity);
+  const tmp8Result3 = _slicedToArray(num.useState(false), 2);
   first2 = tmp8Result3[0];
-  const tmp2Result12 = require("../../../../../_runtime/metro/01656__.js");
-  const items8 = [memo, sharedValue, sharedValue3, 56];
+  const tmp2Result12 = require("../../../../../_runtime/metro/01657__.js");
+  const items8 = [gameProfileStoreWebsites, sharedValue, sharedValue3, 56];
   _require = undefined;
   importDefault = undefined;
   dependencyMap = undefined;
@@ -270,16 +273,16 @@ export default function GameProfileScreen(gameId) {
   GameProfileScreenTsx4.__closure = items9;
   GameProfileScreenTsx4.__workletHash = 6575373828455;
   GameProfileScreenTsx4.__initData = tmp45;
-  const items10 = [ref2, require("../../../../../_runtime/metro/01709__.js").scheduleOnRN, tmp8Result3[1]];
+  const items10 = [memo, require("../../../../../_runtime/metro/01710__.js").scheduleOnRN, tmp8Result3[1]];
   _require = undefined;
   importDefault = undefined;
   [tmp49, tmp50, tmp51] = items10;
   class GameProfileScreenTsx5 {
     constructor(arg0, arg1) {
-      if (gameId !== arg1) {
+      if (hideClaim !== arg1) {
         tmp = closure_0;
         tmp2 = closure_1;
-        tmp3 = closure_0(closure_1, gameId);
+        tmp3 = closure_0(closure_1, hideClaim);
       }
       return;
     }
@@ -288,26 +291,26 @@ export default function GameProfileScreen(gameId) {
   GameProfileScreenTsx5.__closure = items11;
   GameProfileScreenTsx5.__workletHash = 2265918368241;
   GameProfileScreenTsx5.__initData = tmp49;
-  const animatedReaction1 = require("../../../../../_runtime/metro/01656__.js").useAnimatedReaction(
+  const animatedReaction1 = require("../../../../../_runtime/metro/01657__.js").useAnimatedReaction(
     GameProfileScreenTsx4,
     GameProfileScreenTsx5,
   );
-  const tmp2Result13 = require("../../../../../_runtime/metro/01656__.js");
+  const tmp2Result13 = require("../../../../../_runtime/metro/01657__.js");
   gameProfileStoreWebsites = require("useGameProfileStoreWebsites").useGameProfileStoreWebsites(data);
   const items12 = [gameProfileStoreWebsites];
   memo = obj2.useMemo(() => {
     const mapped = gameProfileStoreWebsites.map(getGameProfileStoreWebsiteDataDefault);
     return mapped.filter((item) => null != item);
   }, items12);
-  ref2 = obj2.useRef(undefined);
-  noop.useRef(null);
+  num.useRef(undefined);
+  num.useRef(null);
   const items13 = [name];
   const effect1 = obj2.useEffect(() => {
-    closure_16.current = name;
+    closure_17.current = name;
   }, items13);
   const items14 = [first1];
   const effect2 = obj2.useEffect(() => {
-    closure_17.current = first1;
+    closure_18.current = first1;
   }, items14);
   const items15 = [gameId, viewId, source];
   callback1 = obj2.useCallback((action) => {
@@ -341,12 +344,12 @@ export default function GameProfileScreen(gameId) {
     const result = GameProfileAnalyticUtils.trackGameProfileAction(obj4);
   }, items15);
   const tmp2Result14 = require("useGameProfileStoreWebsites");
-  ({ navigation, selectionVersion } = useGameProfileNavigationDefault(callback1, gameId.initialTab));
+  ({ navigation, selectionVersion } = useGameProfileNavigationDefault(callback1, hideClaim.initialTab));
   const selectedTab = navigation.selectedTab;
-  [first3, closure_21] = noop.useState(0);
+  [first3, closure_22] = num.useState(0);
   const items16 = [first3];
   const callback2 = obj2.useCallback((nativeEvent) => {
-    closure_21(nativeEvent.nativeEvent.layout.height);
+    closure_22(nativeEvent.nativeEvent.layout.height);
   }, []);
   const items17 = [selectionVersion];
   const memo1 = obj2.useMemo(() => ({ paddingBottom: first3 }), items16);
@@ -363,7 +366,7 @@ export default function GameProfileScreen(gameId) {
     if (1 === memo.length) {
       const first = _slicedToArray(memo, 1)[0];
       callback1(first.action);
-      closure_4(first.url);
+      closure_5(first.url);
     } else if (memo.length > 1) {
       const obj3 = { key: GameProfileStoreLinksActionSheet.ACTION_SHEET_KEY, content: null, stackingBehavior: "stack" };
       let str = ref2.current;
@@ -391,9 +394,9 @@ export default function GameProfileScreen(gameId) {
   const items20 = [gameId, source, sourceUserId, viewId];
   const effect4 = obj2.useEffect(
     () => () => {
-      const guildIdAndVerifiedFromInvite = gameId(9297).getGuildIdAndVerifiedFromInvite(ref2.current);
+      const guildIdAndVerifiedFromInvite = c0(9300).getGuildIdAndVerifiedFromInvite(ref2.current);
       ({ guildId, isVerified } = guildIdAndVerifiedFromInvite);
-      const obj = gameId(9297);
+      const obj = c0(9300);
       const obj3 = {
         viewId,
         gameId,
@@ -411,15 +414,15 @@ export default function GameProfileScreen(gameId) {
       obj3.gameName = str;
       obj3.playedFriendIds = [];
       obj3.playedFriendsData = [];
-      let similarGames = first1.getSimilarGames(gameId);
+      let similarGames = ref.getSimilarGames(gameId);
       if (similarGames == null) {
         similarGames = [];
       }
       obj3.similarGames = similarGames;
       obj3.guildId = guildId;
       obj3.isVerified = isVerified;
-      const result = gameId(9297).trackGameProfileClose(obj3);
-      const obj2 = gameId(9297);
+      const result = c0(9300).trackGameProfileClose(obj3);
+      const obj2 = c0(9300);
     },
     items20,
   );
@@ -428,15 +431,17 @@ export default function GameProfileScreen(gameId) {
   const callback4 = obj2.useCallback((arg0) => {
     const result = sharedValue1.set(arg0);
   }, items21);
-  const items23 = [memo, first2, callback3];
+  const items23 = [flag2, memo, first2, callback3];
   const callback5 = obj2.useCallback((arg0) => {
     const result = sharedValue3.set(arg0);
   }, items22);
   const memo2 = obj2.useMemo(() => {
     let fn;
-    if (memo.length > 0) {
-      if (first2) {
-        fn = () => name(sharedValue1, { onPress });
+    if (!c0) {
+      if (memo.length > 0) {
+        if (first2) {
+          fn = () => first1(closure_11, { onPress });
+        }
       }
     }
     return fn;
@@ -451,7 +456,7 @@ export default function GameProfileScreen(gameId) {
   };
   if (!isLoading) {
     if (null != data) {
-      let tmp77 = name;
+      let tmp76 = first1;
       const obj5 = {
         ref,
         style: tmp.scrollView,
@@ -460,44 +465,52 @@ export default function GameProfileScreen(gameId) {
         children: null,
       };
       const obj6 = { obscured: tmp12, children: null };
-      let tmp77Result = selectedTab === tmp2(9322).GameProfileNavTab.OVERVIEW;
-      if (tmp77Result) {
+      let tmp76Result = selectedTab === tmp2(9325).GameProfileNavTab.OVERVIEW;
+      if (tmp76Result) {
         const obj7 = {
+          hideClaim: flag,
+          hideLinks: flag2,
           game: data,
           invite: first1,
           viewId,
           source,
           trackAction: callback1,
           onGuildInviteResolved: tmp13[1],
-          closeModal: tmp5(5579).hideAllActionSheets,
+          closeModal: tmp5(5581).hideAllActionSheets,
           scrollY: sharedValue,
-          websiteButtons: memo,
-          onStoreLinksMeasured: callback5,
-          onHeaderHeightMeasured: callback4,
+          websiteButtons: null,
+          onStoreLinksMeasured: null,
+          onHeaderHeightMeasured: null,
         };
-        tmp77Result = tmp77(tmp5(9326), obj7);
-        const tmp5Result5 = tmp5(9326);
+        if (flag2) {
+          memo = [];
+        }
+        obj7.websiteButtons = memo;
+        obj7.onStoreLinksMeasured = callback5;
+        obj7.onHeaderHeightMeasured = callback4;
+        tmp76Result = tmp76(tmp5(9329), obj7);
+        const tmp5Result5 = tmp5(9329);
       }
-      const items24 = [tmp77Result];
-      let tmp77Result4 = selectedTab === tmp2(9322).GameProfileNavTab.COMMUNITIES;
-      if (tmp77Result4) {
+      const items24 = [tmp76Result];
+      let tmp76Result4 = selectedTab === tmp2(9325).GameProfileNavTab.COMMUNITIES;
+      if (tmp76Result4) {
         const obj8 = {
           game: data,
           viewId,
           scrollY: sharedValue,
           trackAction: callback1,
-          closeModal: tmp5(5579).hideAllActionSheets,
+          closeModal: tmp5(5581).hideAllActionSheets,
         };
-        tmp77Result4 = tmp77(tmp5(9506), obj8);
-        const tmp5Result6 = tmp5(9506);
+        tmp76Result4 = tmp76(tmp5(9509), obj8);
+        const tmp5Result6 = tmp5(9509);
       }
-      items24[1] = tmp77Result4;
+      items24[1] = tmp76Result4;
       obj6.children = items24;
-      obj5.children = tmp70(tmp5(9324), obj6);
-      let tmp77Result5 = tmp77(tmp2(6895).BottomSheetScrollView, obj5);
-      const tmp5Result4 = tmp5(9324);
+      obj5.children = tmp69(tmp5(9327), obj6);
+      let tmp76Result5 = tmp76(tmp2(6898).BottomSheetScrollView, obj5);
+      const tmp5Result4 = tmp5(9327);
     }
-    const items25 = [tmp77Result5, , ,];
+    const items25 = [tmp76Result5, , ,];
     const obj9 = {
       style: null,
       pointerEvents: null,
@@ -519,23 +532,26 @@ export default function GameProfileScreen(gameId) {
     }
     obj9.importantForAccessibility = str2;
     const obj10 = { game: data, headerRight: memo2 };
-    obj9.children = tmp77(tmp5(9516), obj10);
-    items25[1] = tmp77(tmp5(1656).View, obj9);
-    let tmp77Result6 = !isLoading;
+    obj9.children = tmp76(tmp5(9519), obj10);
+    items25[1] = tmp76(tmp5(1657).View, obj9);
+    let tmp76Result6 = !isLoading;
     if (!isLoading) {
-      tmp77Result6 = null != data;
+      tmp76Result6 = null != data;
     }
-    if (tmp77Result6) {
+    if (tmp76Result6) {
       const obj11 = { game: data, navigation, onLayout: callback2 };
-      tmp77Result6 = tmp77(tmp5(9517), obj11);
+      tmp76Result6 = tmp76(tmp5(9520), obj11);
     }
-    items25[2] = tmp77Result6;
+    items25[2] = tmp76Result6;
     const obj12 = { variant: "overlay", onPress: bottomSheetClose };
-    items25[3] = tmp77(tmp2(7557).ActionSheetHeaderBar, obj12);
+    items25[3] = tmp76(tmp2(7560).ActionSheetHeaderBar, obj12);
     obj4.children = items25;
-    return tmp70(tmp71, obj4);
+    return tmp69(tmp70, obj4);
   }
-  const tmp58 = useGameProfileNavigationDefault(callback1, gameId.initialTab);
-  tmp77Result5 = name(viewId, { style: tmp.loadingContainer, children: name(ref, { animating: true, size: "large" }) });
-  tmp77 = name;
+  const tmp57 = useGameProfileNavigationDefault(callback1, hideClaim.initialTab);
+  tmp76Result5 = first1(closure_5, {
+    style: tmp.loadingContainer,
+    children: first1(viewId, { animating: true, size: "large" }),
+  });
+  tmp76 = first1;
 }

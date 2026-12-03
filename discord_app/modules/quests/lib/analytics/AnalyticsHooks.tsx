@@ -16,7 +16,7 @@ const size = fn(2);
 let result = size.fileFinishedImporting("modules/quests/lib/analytics/AnalyticsHooks.tsx");
 
 export function useTrackQuestEventWithImpression() {
-  getQuestImpressionId = getQuestImpressionId(9764).useGetQuestImpressionId();
+  getQuestImpressionId = getQuestImpressionId(9765).useGetQuestImpressionId();
   items = [getQuestImpressionId];
   return noop.useCallback((properties) => {
     const obj2 = {};
@@ -29,7 +29,7 @@ export function useTrackQuestEventWithImpression() {
   }, items);
 }
 export function useTrackQuestContentClickedWithImpression() {
-  const getQuestImpressionId = callback(9764).useGetQuestImpressionId();
+  const getQuestImpressionId = callback(9765).useGetQuestImpressionId();
   closure_129_0 = getQuestImpressionId;
   items = [getQuestImpressionId];
   callback = noop.useCallback((properties) => {
@@ -52,12 +52,12 @@ export function useTrackQuestContentClickedWithImpression() {
       trackGuildAndChannelMetadata: closure_5,
       sourceQuestContent,
     } = questId);
-    const adMetadataSealed = callback(9633).getAdMetadataSealed(sourceQuestContent);
-    let obj = callback(9633);
-    const adTrafficMetadataSealed = callback(9633).getAdTrafficMetadataSealed(sourceQuestContent, questId);
-    let obj2 = callback(9633);
-    let obj3 = callback(9640);
-    const adUser = obj3.getAdUser(callback(9639).getQuestContentName(questContent));
+    const adMetadataSealed = callback(9635).getAdMetadataSealed(sourceQuestContent);
+    let obj = callback(9635);
+    const adTrafficMetadataSealed = callback(9635).getAdTrafficMetadataSealed(sourceQuestContent, questId);
+    let obj2 = callback(9635);
+    let obj3 = callback(9642);
+    const adUser = obj3.getAdUser(callback(9641).getQuestContentName(questContent));
     adUser.then((advertisingId) => {
       const obj = {
         questId,
@@ -120,7 +120,7 @@ export function useTrackQuestContentClickedWithImpression() {
   }, items1);
 }
 export function useTrackAdContentEventWithImpression() {
-  getQuestImpressionId = getQuestImpressionId(9764).useGetQuestImpressionId();
+  getQuestImpressionId = getQuestImpressionId(9765).useGetQuestImpressionId();
   items = [getQuestImpressionId];
   return noop.useCallback((properties) => {
     const obj2 = {};
@@ -133,7 +133,7 @@ export function useTrackAdContentEventWithImpression() {
   }, items);
 }
 export function useTrackAdContentClickedWithImpression() {
-  const getQuestImpressionId = callback(9764).useGetQuestImpressionId();
+  const getQuestImpressionId = callback(9765).useGetQuestImpressionId();
   closure_129_0 = getQuestImpressionId;
   items = [getQuestImpressionId];
   callback = noop.useCallback((properties) => {
@@ -155,8 +155,8 @@ export function useTrackAdContentClickedWithImpression() {
       trackGuildAndChannelMetadata: closure_7,
       sourceQuestContent: closure_8,
     } = arg0);
-    let obj = callback(9640);
-    const adUser = obj.getAdUser(callback(9639).getQuestContentName(questContent));
+    let obj = callback(9642);
+    const adUser = obj.getAdUser(callback(9641).getQuestContentName(questContent));
     adUser.then((advertisingId) => {
       const obj = {
         adContentId,
@@ -231,7 +231,7 @@ export function useQuestHomeEntrypointAnalyticsEvents(questHomeHero) {
   questHomeHero = questHomeHero.questHomeHero;
   const shouldShowQuestHomeHeroContent = questHomeHero.shouldShowQuestHomeHeroContent;
   let memo;
-  const QuestContent = questHomeHero(6015).QuestContent;
+  const QuestContent = questHomeHero(6017).QuestContent;
   const tmp = shouldShowQuestHomeHeroContent
     ? QuestContent.QUEST_HOME_ENTRYPOINT_THEMED
     : QuestContent.QUEST_HOME_ENTRYPOINT;

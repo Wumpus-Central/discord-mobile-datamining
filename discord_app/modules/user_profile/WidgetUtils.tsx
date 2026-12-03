@@ -7,6 +7,7 @@ import UserProfileGameWidgetTypes from "UserProfileGameWidgetTypes.tsx";
 import UserProfileClipsGalleryWidgetTypes from "UserProfileClipsGalleryWidgetTypes.tsx";
 import useGame2 from "../games/hooks/useGame.tsx";
 import WidgetGameTag from "../../../discord_common/js/shared/shared-constants/WidgetGameTag.tsx";
+import UserWidgetLimits from "../../../discord_common/js/shared/shared-constants/UserWidgetLimits.tsx";
 import WidgetActionCreatorsDefault from "WidgetActionCreators.tsx";
 import _slicedToArray from "../../../_runtime/metro/00032__.js";
 import UserStore from "../../stores/UserStore.tsx";
@@ -103,7 +104,31 @@ function replaceWidgetInList(clipsGalleryWidget) {
     return items1;
   }
 }
-function reorderMovableWidgets(isBoardWidget, arg1, arg2) {
+function isWidgetLimitReached() {
+  if (found !== undefined) {
+    return found.length >= UserWidgetLimits.USER_WIDGETS_MAX_LENGTH;
+  } else if (WidgetStore.hasPendingChanges()) {
+    let pendingWidgets = WidgetStore.getPendingWidgets();
+    if (pendingWidgets == null) {
+      pendingWidgets = [];
+    }
+    let widgets = pendingWidgets;
+  } else {
+    const currentUser = UserStore.getCurrentUser();
+    let userProfile = null;
+    if (null != currentUser) {
+      userProfile = UserProfileStore.getUserProfile(currentUser.id);
+    }
+    widgets = undefined;
+    if (userProfile != null) {
+      widgets = userProfile.widgets;
+    }
+    if (widgets == null) {
+      widgets = [];
+    }
+  }
+}
+function reorderMovableWidgets(isBoardWidget, dragIndex, dropIndex) {
   const obj = getCurrentWidgets();
   const flatMapResult = obj.flatMap((item, index) => {
     if (isBoardWidget(item)) {
@@ -114,13 +139,13 @@ function reorderMovableWidgets(isBoardWidget, arg1, arg2) {
     }
     return items1;
   });
-  if (arg1 !== arg2) {
-    if (arg1 >= 0) {
-      if (arg1 < flatMapResult.length) {
-        if (arg2 >= 0) {
-          if (arg2 < flatMapResult.length) {
+  if (dragIndex !== dropIndex) {
+    if (dragIndex >= 0) {
+      if (dragIndex < flatMapResult.length) {
+        if (dropIndex >= 0) {
+          if (dropIndex < flatMapResult.length) {
             const mapped = flatMapResult.map((item) => obj[item]);
-            mapped.splice(arg2, 0, _slicedToArray(mapped.splice(arg1, 1), 1)[0]);
+            mapped.splice(dropIndex, 0, _slicedToArray(mapped.splice(dragIndex, 1), 1)[0]);
             items = [];
             HermesBuiltin.arraySpread(obj, 0);
             const entries = flatMapResult.entries();
@@ -137,8 +162,8 @@ function reorderMovableWidgets(isBoardWidget, arg1, arg2) {
     }
   }
 }
-const WIDGET_TITLES_BY_TYPE = fn(7751).WIDGET_TITLES_BY_TYPE;
-let closure_8 = fn(14670).USER_WIDGET_CLIPS_GALLERY_MAX_LENGTH;
+const WIDGET_TITLES_BY_TYPE = fn(7753).WIDGET_TITLES_BY_TYPE;
+let closure_8 = fn(14705).USER_WIDGET_CLIPS_GALLERY_MAX_LENGTH;
 const size = fn(2);
 let result = size.fileFinishedImporting("modules/user_profile/WidgetUtils.tsx");
 
@@ -194,6 +219,14 @@ export function getSavedWidgets() {
   return widgets;
 }
 export { replaceWidgetInList };
+export { isWidgetLimitReached };
+export function isNewGameWidgetBlockedByLimit(widgetType) {
+  let tmp = null == findGameWidget(widgetType);
+  if (tmp) {
+    tmp = isWidgetLimitReached();
+  }
+  return tmp;
+}
 export function addWidgetToPending(applicationWidget) {
   if (WidgetStore.hasPendingChanges()) {
     let pendingWidgets = WidgetStore.getPendingWidgets();
@@ -215,17 +248,22 @@ export function addWidgetToPending(applicationWidget) {
       widgets = [];
     }
   }
-  if (
+  let flag =
     null ==
     widgets.find((getUniqueKey) => {
       const uniqueKey = getUniqueKey.getUniqueKey();
       return uniqueKey === applicationWidget.getUniqueKey();
-    })
-  ) {
-    items = [applicationWidget];
-    HermesBuiltin.arraySpread(tmp7, 1);
-    WidgetActionCreatorsDefault.setPendingWidgets(items);
+    });
+  if (flag) {
+    flag = !isWidgetLimitReached(widgets);
   }
+  if (flag) {
+    items = [applicationWidget];
+    HermesBuiltin.arraySpread(widgets, 1);
+    WidgetActionCreatorsDefault.setPendingWidgets(items);
+    flag = true;
+  }
+  return flag;
 }
 export function removeWidgetFromPending(profileEditAnalyticsOptions) {
   let uniqueKey = profileEditAnalyticsOptions;
@@ -277,7 +315,7 @@ export function addUploadingClipToClipsGalleryWidget(arg0) {
       widgets = [];
     }
   }
-  let found = widgets.find((item) => item instanceof closure_0(dependencyMap[11]).ClipsGalleryWidget);
+  let found = widgets.find((item) => item instanceof closure_0(dependencyMap[12]).ClipsGalleryWidget);
   if (found == null) {
     found = null;
   }
@@ -336,7 +374,7 @@ export function hasUploadingClipInClipsGalleryWidget(arg0) {
       widgets = [];
     }
   }
-  let found = widgets.find((item) => item instanceof closure_0(dependencyMap[11]).ClipsGalleryWidget);
+  let found = widgets.find((item) => item instanceof closure_0(dependencyMap[12]).ClipsGalleryWidget);
   if (found == null) {
     found = null;
   }
@@ -378,7 +416,7 @@ export function updateUnsavedClipThumbnailInClipsGalleryWidget(arg0, thumbnail) 
       widgets = [];
     }
   }
-  let found = widgets.find((item) => item instanceof closure_0(dependencyMap[11]).ClipsGalleryWidget);
+  let found = widgets.find((item) => item instanceof closure_0(dependencyMap[12]).ClipsGalleryWidget);
   if (found == null) {
     found = null;
   }
@@ -430,7 +468,7 @@ export function commitUploadedClipInClipsGalleryWidget(arg0, uploadFilename) {
       widgets = [];
     }
   }
-  let found = widgets.find((item) => item instanceof closure_0(dependencyMap[11]).ClipsGalleryWidget);
+  let found = widgets.find((item) => item instanceof closure_0(dependencyMap[12]).ClipsGalleryWidget);
   if (found == null) {
     found = null;
   }
@@ -487,7 +525,7 @@ export function updateClipTitleInClipsGalleryWidget(arg0, str) {
       widgets = [];
     }
   }
-  let found = widgets.find((item) => item instanceof closure_0(dependencyMap[11]).ClipsGalleryWidget);
+  let found = widgets.find((item) => item instanceof closure_0(dependencyMap[12]).ClipsGalleryWidget);
   if (found == null) {
     found = null;
   }
@@ -534,7 +572,7 @@ export function reorderClipsInClipsGalleryWidget(arg0, arg1) {
       widgets = [];
     }
   }
-  let found = widgets.find((item) => item instanceof closure_0(dependencyMap[11]).ClipsGalleryWidget);
+  let found = widgets.find((item) => item instanceof closure_0(dependencyMap[12]).ClipsGalleryWidget);
   if (found == null) {
     found = null;
   }
@@ -581,7 +619,7 @@ export function updateClipTagsInClipsGalleryWidget(arg0, arg1) {
         widgets = [];
       }
     }
-    let found = widgets.find((item) => item instanceof closure_0(dependencyMap[11]).ClipsGalleryWidget);
+    let found = widgets.find((item) => item instanceof closure_0(dependencyMap[12]).ClipsGalleryWidget);
     if (found == null) {
       found = null;
     }
@@ -630,7 +668,7 @@ export function removeTagFromClip(arg0, arg1) {
       widgets = [];
     }
   }
-  let found = widgets.find((item) => item instanceof closure_0(dependencyMap[11]).ClipsGalleryWidget);
+  let found = widgets.find((item) => item instanceof closure_0(dependencyMap[12]).ClipsGalleryWidget);
   if (found == null) {
     found = null;
   }
@@ -670,7 +708,7 @@ export function removeTagFromClip(arg0, arg1) {
             widgets1 = [];
           }
         }
-        let found3 = widgets1.find((item) => item instanceof closure_0(dependencyMap[11]).ClipsGalleryWidget);
+        let found3 = widgets1.find((item) => item instanceof closure_0(dependencyMap[12]).ClipsGalleryWidget);
         if (found3 == null) {
           found3 = null;
         }
@@ -720,7 +758,7 @@ export function removeClipFromClipsGalleryWidget(arg0) {
       widgets = [];
     }
   }
-  let found = widgets.find((item) => item instanceof closure_0(dependencyMap[11]).ClipsGalleryWidget);
+  let found = widgets.find((item) => item instanceof closure_0(dependencyMap[12]).ClipsGalleryWidget);
   if (found == null) {
     found = null;
   }
@@ -847,13 +885,13 @@ export function addPendingGameToWidget(ignoreMaxGames) {
   if (flag === undefined) {
     flag = false;
   }
-  const tmp = findGameWidget(widgetType);
+  const tmp2 = findGameWidget(widgetType);
   let num = 0;
   if (widgetType in GameWidgetLimits.GAME_WIDGET_LIMITS_BY_TYPE) {
     num = GameWidgetLimits.GAME_WIDGET_LIMITS_BY_TYPE[widgetType];
   }
-  if (null != tmp) {
-    const games = tmp.games;
+  if (null != tmp2) {
+    const games = tmp2.games;
     let num2;
     if (games != null) {
       num2 = games.length;
@@ -866,18 +904,26 @@ export function addPendingGameToWidget(ignoreMaxGames) {
         return false;
       }
     }
-    let games1 = tmp.games;
+    let games1 = tmp2.games;
     if (games1 == null) {
       games1 = [];
     }
     if (games1.some((gameId) => gameId.gameId === game.gameId)) {
       return false;
     }
+  } else {
+    let tmp5 = null == findGameWidget(widgetType);
+    if (tmp5) {
+      tmp5 = isWidgetLimitReached();
+    }
+    if (tmp5) {
+      return false;
+    }
   }
   const obj = { gameId: game.gameId, comment: game.comment, tags: game.tags };
-  if (null != tmp) {
+  if (null != tmp2) {
     items = [obj];
-    let games2 = tmp.games;
+    let games2 = tmp2.games;
     if (games2 == null) {
       games2 = [];
     }
@@ -886,25 +932,25 @@ export function addPendingGameToWidget(ignoreMaxGames) {
   } else {
     items1 = [obj];
   }
-  let tmp8 = tmp;
-  if (tmp == null) {
+  let tmp11 = tmp2;
+  if (tmp2 == null) {
     const obj2 = { type: widgetType };
-    tmp8 = obj2;
+    tmp11 = obj2;
   }
   const obj3 = {};
-  const merged = Object.assign(tmp8);
+  const merged = Object.assign(tmp11);
   obj3.games = items1;
   const baseGameWidget = new UserProfileGameWidgetTypes.BaseGameWidget(obj3);
-  const tmp7Result = replaceWidgetInList(baseGameWidget);
-  WidgetActionCreatorsDefault.setPendingWidgets(tmp7Result);
+  const tmp10Result = replaceWidgetInList(baseGameWidget);
+  WidgetActionCreatorsDefault.setPendingWidgets(tmp10Result);
   const useGame = useGame2.useGame;
   const items2 = [game.gameId];
   const many = useGame.fetchMany(items2);
   return true;
 }
 export { reorderMovableWidgets };
-export function reorderWidgets(arg0, arg1) {
-  reorderMovableWidgets(() => true, arg0, arg1);
+export function reorderWidgets(dragIndex, dropIndex) {
+  reorderMovableWidgets(() => true, dragIndex, dropIndex);
 }
 export function reorderGamesInWidget(widgetType, arg1, arg2) {
   const tmp = findGameWidget(widgetType);
@@ -932,7 +978,7 @@ export function reorderGamesInWidget(widgetType, arg1, arg2) {
     }
   }
 }
-export function setGameOrderInWidget(widgetType, arr) {
+export function setGameOrderInWidget(widgetType, items) {
   const tmp = findGameWidget(widgetType);
   if (null != tmp) {
     if (null != tmp.games) {
@@ -943,7 +989,7 @@ export function setGameOrderInWidget(widgetType, arr) {
           return items;
         }),
       );
-      const flatMapResult = arr.flatMap((item) => {
+      const flatMapResult = items.flatMap((item) => {
         items = map.get(item);
         if (items == null) {
           items = [];
@@ -952,8 +998,8 @@ export function setGameOrderInWidget(widgetType, arr) {
       });
       if (flatMapResult.length === map.size) {
         const _Set = Set;
-        set = new Set(arr);
-        if (set.size === arr.length) {
+        set = new Set(items);
+        if (set.size === items.length) {
           const obj = {};
           const merged = Object.assign(tmp);
           obj.games = flatMapResult;

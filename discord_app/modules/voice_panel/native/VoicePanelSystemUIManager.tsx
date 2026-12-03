@@ -9,9 +9,9 @@ import ChannelRTCStore from "../../calls/ChannelRTCStore.tsx";
 const require = globalThis.__r;
 
 require = fn;
-const VoicePanelModes = fn(11424).VoicePanelModes;
-const VoicePanelControlsModes = fn(11422).VoicePanelControlsModes;
-const ParticipantTypes = fn(5359).ParticipantTypes;
+const VoicePanelModes = fn(11428).VoicePanelModes;
+const VoicePanelControlsModes = fn(11426).VoicePanelControlsModes;
+const ParticipantTypes = fn(5362).ParticipantTypes;
 const jsxProd = fn(21);
 ({ jsx: closure_9, Fragment: closure_10, jsxs: closure_11 } = jsxProd);
 let closure_12 = {
@@ -149,7 +149,7 @@ export default noop.memo(function VoicePanelSystemUIManager() {
   const items4 = [
     closure_13,
     require("cheapWorkletShallowEqual").cheapWorkletShallowEqual,
-    require("../../../../_runtime/metro/01709__.js").scheduleOnRN,
+    require("../../../../_runtime/metro/01710__.js").scheduleOnRN,
     memo.handleStateChange,
   ];
   _require = undefined;
@@ -172,14 +172,14 @@ export default noop.memo(function VoicePanelSystemUIManager() {
   VoicePanelSystemUIManagerTsx2.__closure = items5;
   VoicePanelSystemUIManagerTsx2.__workletHash = 4961093697158;
   VoicePanelSystemUIManagerTsx2.__initData = tmp18;
-  const animatedReaction = require("../../../../_runtime/metro/01656__.js").useAnimatedReaction(
+  const animatedReaction = require("../../../../_runtime/metro/01657__.js").useAnimatedReaction(
     VoicePanelSystemUIManagerTsx1,
     VoicePanelSystemUIManagerTsx2,
   );
   let tmp25 = null;
   if (tmp6[0]) {
     const obj2 = { hidden: !tmp5, barStyle: "light-content" };
-    tmp25 = closure_9(tmp(9828), obj2);
+    tmp25 = closure_9(tmp(9829), obj2);
   }
   const obj3 = { children: null };
   const items6 = [

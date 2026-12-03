@@ -24,7 +24,7 @@ require = fn;
 const View = fn(17).View;
 const jsxProd = fn(21);
 ({ jsx: hasOwnProperty, jsxs: closure_6 } = jsxProd);
-const createStyles = fn(5151);
+const createStyles = fn(5154);
 let obj2 = {
   container: {
     flex: 1,
@@ -44,7 +44,7 @@ obj2.body = {
   paddingVertical: nativeDefault.space.PX_16,
   paddingHorizontal: nativeDefault.space.PX_16,
   gap: nativeDefault.space.PX_32,
-  maxWidth: fn(9327).MOBILE_GAME_PROFILE_MAX_WIDTH,
+  maxWidth: fn(9330).MOBILE_GAME_PROFILE_MAX_WIDTH,
   alignSelf: "center",
   width: "100%",
 };
@@ -53,7 +53,7 @@ let obj4 = {
   paddingVertical: nativeDefault.space.PX_16,
   paddingHorizontal: nativeDefault.space.PX_16,
   gap: nativeDefault.space.PX_32,
-  maxWidth: fn(9327).MOBILE_GAME_PROFILE_MAX_WIDTH,
+  maxWidth: fn(9330).MOBILE_GAME_PROFILE_MAX_WIDTH,
   alignSelf: "center",
   width: "100%",
 };
@@ -64,7 +64,7 @@ let result = size.fileFinishedImporting("modules/game_profile/native/components/
 
 export default function GameProfileView(arg0) {
   ({ game, viewId, source, trackAction, closeModal, scrollY, websiteButtons, onStoreLinksMeasured } = arg0);
-  ({ invite, onGuildInviteResolved, onHeaderHeightMeasured } = arg0);
+  ({ hideClaim, hideLinks, invite, onGuildInviteResolved, onHeaderHeightMeasured } = arg0);
   const tmp = closure_7();
   noop.useRef(null);
   noop.useRef(null);
@@ -128,10 +128,10 @@ export default function GameProfileView(arg0) {
   });
   items2[7] = hasOwnProperty(GameProfileShopCarouselDefault, { game, closeModal, trackAction });
   items2[8] = hasOwnProperty(GameProfileSimilarGamesDefault, { gameId: game.id, trackAction });
-  items2[9] = hasOwnProperty(GameProfileDetailsDefault, { game, viewId, source, trackAction });
+  items2[9] = hasOwnProperty(GameProfileDetailsDefault, { game, viewId, source, trackAction, hideLinks });
   const obj9 = { style: tmp.buttonsContainer, children: null };
   const items3 = [
-    hasOwnProperty(GameProfileGameClaimCtaDefault, { game, trackAction }),
+    hasOwnProperty(GameProfileGameClaimCtaDefault, { game, trackAction, hideClaim }),
     hasOwnProperty(GameProfileReportButtonDefault, { applicationId: game.id, trackAction }),
   ];
   obj9.children = items3;

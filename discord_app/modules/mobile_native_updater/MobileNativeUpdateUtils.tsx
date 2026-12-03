@@ -18,7 +18,7 @@ let closure_5 = async function _checkForNewerBuild() {
       const obj2 = { value, done: true };
       return obj2;
     } else {
-      return { value: "JSON", done: "JSON" };
+      return { value: "JSON", done: null };
     }
   } else {
     try {
@@ -112,7 +112,7 @@ function openBuildInstallerUrl(install) {
     }
   } catch (err) {}
 }
-const UPDATE_CONFIG = fn(5893).UPDATE_CONFIG;
+const UPDATE_CONFIG = fn(5895).UPDATE_CONFIG;
 const logger = new LoggerDefault("MobileNativeUpdateUtils");
 const size = fn(2);
 const result = size.fileFinishedImporting("modules/mobile_native_updater/MobileNativeUpdateUtils.tsx");

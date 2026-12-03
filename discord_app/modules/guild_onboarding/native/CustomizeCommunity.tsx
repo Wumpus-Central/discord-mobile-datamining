@@ -1,8 +1,8 @@
 // discord_app/modules/guild_onboarding/native/CustomizeCommunity.tsx
 import nativeDefault from "../../../../discord_common/js/packages/tokens/native.tsx";
 import AvatarUtilsDefault from "../../../utils/AvatarUtils.tsx";
-import _modDef1656 from "../../../../_runtime/metro/01656__.js";
-import asyncRequireImpl from "../../../../_runtime/02122_asyncRequireImpl.js";
+import _modDef1657 from "../../../../_runtime/metro/01657__.js";
+import asyncRequireImpl from "../../../../_runtime/02123_asyncRequireImpl.js";
 import ActionSheetActionCreatorsDefault from "../../action_sheet/native/ActionSheetActionCreators.tsx";
 import Text_Text from "../../../design/components/Text/native/Text.tsx";
 import FastImageDefault from "../../../components_native/common/FastImage.tsx";
@@ -10,7 +10,7 @@ import useThemeDefault from "../../../hooks/useTheme.tsx";
 import GuildOnboardingPromptsActionCreators from "../GuildOnboardingPromptsActionCreators.tsx";
 import GuildOnboardingUtils from "../GuildOnboardingUtils.tsx";
 import EmojiDefault from "../../emojis/native/Emoji.tsx";
-import _modDef7562 from "../../../../_runtime/metro/07562__.js";
+import _modDef7565 from "../../../../_runtime/metro/07565__.js";
 import ConnectionCardDefault from "ConnectionCard.tsx";
 import AnalyticsLocationDefault from "../../app_analytics/AnalyticsLocation.tsx";
 import useBatchUpdateSelectOptionDefault from "../useBatchUpdateSelectOption.tsx";
@@ -27,9 +27,9 @@ function EmptyCustomizeCommunity(setTab) {
   setTab = setTab.setTab;
   importDefault = undefined;
   const tmp = closure_18();
-  const obj = setTab(5173);
+  const obj = setTab(5176);
   const tmp4 = importDefault;
-  const isThemeDarkResult = setTab(5173).isThemeDark(useThemeDefault());
+  const isThemeDarkResult = setTab(5176).isThemeDark(useThemeDefault());
   items = [SelectedGuildStore];
   importDefault = setTab(504).useStateFromStores(items, () => guildId.getGuildId());
   const obj3 = { style: tmp.emptyContainer, children: null };
@@ -50,7 +50,7 @@ function EmptyCustomizeCommunity(setTab) {
       }
     },
   });
-  items1[2] = closure_15(setTab(5670).Text, obj6);
+  items1[2] = closure_15(setTab(5672).Text, obj6);
   obj3.children = items1;
   return closure_16(closure_4, obj3);
 }
@@ -158,11 +158,11 @@ function ConnectionsPrompt(guildId) {
     };
     const intl = tmp2(1112).intl;
     obj3.children = intl.string(tmp2(1112).t.eDVMrA);
-    const items1 = [closure_15(tmp2(5670).Text, obj3), ,];
+    const items1 = [closure_15(tmp2(5672).Text, obj3), ,];
     const obj4 = { variant: "body-xs/medium", color: "text-muted", children: null };
     const intl2 = tmp2(1112).intl;
     obj4.children = intl2.string(tmp2(1112).t.BozOXu);
-    items1[1] = closure_15(tmp2(5670).Text, obj4);
+    items1[1] = closure_15(tmp2(5672).Text, obj4);
     const obj5 = {
       style: tmp.connectionsContainer,
       children: stateFromStores.map((connection, index) => {
@@ -237,7 +237,7 @@ function DropdownOption(option) {
     obj3.children = closure_15(EmojiDefault, obj5);
     tmp10Result = closure_15(closure_4, obj3);
   }
-  const items1 = [tmp10Result, closure_15(option(5670).Text, { variant: "body-md/semibold", children: option.title })];
+  const items1 = [tmp10Result, closure_15(option(5672).Text, { variant: "body-md/semibold", children: option.title })];
   obj2.children = items1;
   return closure_16(closure_4, obj2);
 }
@@ -263,10 +263,10 @@ function DropdownPrompt(guildId) {
     closure_24,
     _prompt.isNew,
     token,
-    require("../../../../_runtime/metro/01656__.js").withSequence,
+    require("../../../../_runtime/metro/01657__.js").withSequence,
     require("timing/timing").withTiming,
-    require("../../../../_runtime/metro/01656__.js").Easing,
-    require("../../../../_runtime/metro/01656__.js").withDelay,
+    require("../../../../_runtime/metro/01657__.js").Easing,
+    require("../../../../_runtime/metro/01657__.js").withDelay,
   ];
   _require = undefined;
   importDefault = undefined;
@@ -304,11 +304,11 @@ function DropdownPrompt(guildId) {
   CustomizeCommunityTsx1.__closure = items2;
   CustomizeCommunityTsx1.__workletHash = 9001393483162;
   CustomizeCommunityTsx1.__initData = tmp6;
-  const animatedStyle = require("../../../../_runtime/metro/01656__.js").useAnimatedStyle(CustomizeCommunityTsx1);
+  const animatedStyle = require("../../../../_runtime/metro/01657__.js").useAnimatedStyle(CustomizeCommunityTsx1);
   handleSelectOption = tmp4(11683)(guildId).handleSelectOption;
   const items3 = [guildId, _prompt, handleSelectOption, stateFromStoresArray.length];
   const callback = handleSelectOption.useCallback(() => {
-    ActionSheetActionCreatorsDefault.openLazy(asyncRequireImpl(7537, dependencyMap.paths), "DropdownOptions", {
+    ActionSheetActionCreatorsDefault.openLazy(asyncRequireImpl(7540, dependencyMap.paths), "DropdownOptions", {
       guildId,
       promptId: _undefined.id,
       onSelect: function handleOptionSelected(arg0, flag) {
@@ -348,20 +348,20 @@ function DropdownPrompt(guildId) {
     const obj8 = { style: tmp.emptyDropdownText, variant: "body-sm/normal", color: "text-muted", children: null };
     const intl2 = tmp2(1112).intl;
     obj8.children = intl2.string(tmp2(1112).t.GmSvdA);
-    tmp17Result = closure_15(tmp2(5670).Text, obj8);
+    tmp17Result = closure_15(tmp2(5672).Text, obj8);
   }
   const items6 = [tmp17Result, found.map((option) => closure_1_15(DropdownOption, { option }, option.id))];
   const obj9 = { style: tmp.dropdownIconContainer, children: null };
   const obj15 = { style: tmp.dropdownIcon, source: null };
-  let obj3 = require("../../../../_runtime/metro/01656__.js");
-  obj15.source = _modDef7562;
+  let obj3 = require("../../../../_runtime/metro/01657__.js");
+  obj15.source = _modDef7565;
   obj9.children = closure_15(FastImageDefault, obj15);
   items6[2] = closure_15(c4, obj9);
   obj7.children = items6;
   items5[2] = closure_16(require("Pressables").PressableHighlight, obj7);
   items5[3] = closure_15(PromptHelpText, { guildId, prompt: _prompt, selectedOptionIds: stateFromStoresArray });
   obj4.children = items5;
-  return closure_16(_modDef1656.View, obj4);
+  return closure_16(_modDef1657.View, obj4);
 }
 function MultipleChoicePrompt(guildId) {
   guildId = guildId.guildId;
@@ -381,10 +381,10 @@ function MultipleChoicePrompt(guildId) {
     closure_26,
     _prompt.isNew,
     token,
-    require("../../../../_runtime/metro/01656__.js").withSequence,
+    require("../../../../_runtime/metro/01657__.js").withSequence,
     require("timing/timing").withTiming,
-    require("../../../../_runtime/metro/01656__.js").Easing,
-    require("../../../../_runtime/metro/01656__.js").withDelay,
+    require("../../../../_runtime/metro/01657__.js").Easing,
+    require("../../../../_runtime/metro/01657__.js").withDelay,
   ];
   _require = undefined;
   importDefault = undefined;
@@ -422,7 +422,7 @@ function MultipleChoicePrompt(guildId) {
   CustomizeCommunityTsx2.__closure = items2;
   CustomizeCommunityTsx2.__workletHash = 5019237822905;
   CustomizeCommunityTsx2.__initData = tmp7;
-  const animatedStyle = require("../../../../_runtime/metro/01656__.js").useAnimatedStyle(CustomizeCommunityTsx2);
+  const animatedStyle = require("../../../../_runtime/metro/01657__.js").useAnimatedStyle(CustomizeCommunityTsx2);
   const obj4 = { style: null, children: null };
   const items3 = [tmp.promptContainer, animatedStyle];
   obj4.style = items3;
@@ -465,17 +465,17 @@ function MultipleChoicePrompt(guildId) {
   });
   items4[3] = closure_15(PromptHelpText, { guildId, prompt: _prompt, selectedOptionIds: stateFromStoresArray });
   obj4.children = items4;
-  return closure_16(_modDef1656.View, obj4);
+  return closure_16(_modDef1657.View, obj4);
 }
 get_ActivityIndicator = fn(17);
 ({ View: closure_4, ScrollView: hasOwnProperty } = get_ActivityIndicator);
-const GuildOnboardingPromptsConstants = fn(7369);
+const GuildOnboardingPromptsConstants = fn(7372);
 ({ GuildOnboardingTab: closure_11, OnboardingPromptType: closure_12 } = GuildOnboardingPromptsConstants);
 const EMOJI_URL_BASE_SIZE = fn(1391).EMOJI_URL_BASE_SIZE;
-const ReadStateTypes = fn(6007).ReadStateTypes;
+const ReadStateTypes = fn(6009).ReadStateTypes;
 const jsxProd = fn(21);
 ({ jsx: closure_15, jsxs: closure_16, Fragment: closure_17 } = jsxProd);
-const createStyles = fn(5151);
+const createStyles = fn(5154);
 let obj2 = {
   container: { paddingHorizontal: nativeDefault.space.PX_16 },
   sheetTitle: null,
@@ -621,7 +621,7 @@ export default function CustomizeCommunity(guildId) {
   guildId = guildId.guildId;
   let stateFromStores;
   const tmp = closure_18();
-  const bottom = stateFromStores(1631)().bottom;
+  const bottom = stateFromStores(1632)().bottom;
   items = [ReadStateStore];
   stateFromStores = guildId(504).useStateFromStores(items, () =>
     ReadStateStore.hasUnread(guildId, ReadStateTypes.GUILD_ONBOARDING_QUESTION),
@@ -655,13 +655,13 @@ export default function CustomizeCommunity(guildId) {
     () =>
       null != guildId
         ? () => {
-            guildId(7511).ackGuildFeature(
+            guildId(7514).ackGuildFeature(
               closure_1_0,
               constants.GUILD_ONBOARDING_QUESTION,
               GuildOnboardingPromptsStore.ackIdForGuild(closure_1_0),
             );
-            const obj = guildId(7511);
-            const result = stateFromStores(7373).updateOnboardingResponses(closure_1_0);
+            const obj = guildId(7514);
+            const result = stateFromStores(7376).updateOnboardingResponses(closure_1_0);
           }
         : undefined,
     items3,
@@ -701,7 +701,7 @@ export default function CustomizeCommunity(guildId) {
       const obj10 = { count: newOnboardingPrompts.length + newAnswersCount };
       obj9.children = intl.format(tmp4(1112).t.iB5Gqe, obj10);
       const items5 = [
-        closure_15(tmp4(5670).Text, obj9),
+        closure_15(tmp4(5672).Text, obj9),
         newOnboardingPrompts.map(callback),
         onboardingPromptsWithNewAnswers.map(callback),
       ];
@@ -722,11 +722,11 @@ export default function CustomizeCommunity(guildId) {
       };
       const intl2 = tmp4(1112).intl;
       obj13.children = intl2.string(tmp4(1112).t.BGkaer);
-      const items7 = [closure_15(tmp4(5670).Text, obj13), ,];
+      const items7 = [closure_15(tmp4(5672).Text, obj13), ,];
       const obj14 = { variant: "body-xs/medium", color: "text-muted", children: null };
       const intl3 = tmp4(1112).intl;
       obj14.children = intl3.string(tmp4(1112).t.r6Vm8T);
-      items7[1] = closure_15(tmp4(5670).Text, obj14);
+      items7[1] = closure_15(tmp4(5672).Text, obj14);
       items7[2] = onboardingPrompts.map(callback);
       obj12.children = items7;
       tmp24Result3 = closure_16(closure_17, obj12);

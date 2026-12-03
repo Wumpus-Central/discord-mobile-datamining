@@ -5,7 +5,7 @@ import asyncGeneratorStep from "../../../_runtime/00005_asyncGeneratorStep.js";
 import AuthenticationStore from "../../stores/AuthenticationStore.tsx";
 
 require = fn;
-let closure_5 = fn(7313).PHONE_VERIFICATION_MODAL_KEY;
+let closure_5 = fn(7316).PHONE_VERIFICATION_MODAL_KEY;
 const Endpoints = fn(1071).Endpoints;
 const size = fn(2);
 const result = size.fileFinishedImporting("modules/phone/PhoneActionCreators.tsx");
@@ -138,7 +138,7 @@ export default {
         event: phone(1265).NetworkActionNames.USER_VERIFY_PHONE;
       }
       request.rejectWithError = phone(1286).rejectWithMigratedError();
-      yield code(5822).post(request);
+      yield code(5824).post(request);
       closure_128_0 = value;
       if (closure_129_2) {
         code(572).dispatch({ type: "MODAL_POP", key });

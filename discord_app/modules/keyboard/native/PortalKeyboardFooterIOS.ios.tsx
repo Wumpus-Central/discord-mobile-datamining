@@ -4,18 +4,18 @@ import ConstantsIOS from "../../../ConstantsIOS.tsx";
 import useWindowDimensionsDefault from "../../screen/useWindowDimensions.native.tsx";
 import KeyboardTypes from "KeyboardTypes.tsx";
 import useSafeAreaInsetsDefault from "../../safe_area/useSafeAreaInsets.native.tsx";
-import KeyboardChatScrollView from "../../../../_runtime/01645_KeyboardChatScrollView.js";
-import _mod1656 from "../../../../_runtime/metro/01656__.js";
+import KeyboardChatScrollView from "../../../../_runtime/01646_KeyboardChatScrollView.js";
+import _mod1657 from "../../../../_runtime/metro/01657__.js";
 import useKeyboardType from "useKeyboardType.tsx";
-import Portal from "../../../../_runtime/05742_Portal.js";
+import Portal from "../../../../_runtime/05744_Portal.js";
 import Sheet_BottomSheet from "../../../design/components/Sheet/native/BottomSheet.native.tsx";
 import noop from "../../../../_runtime/metro/00019__.js";
 
-const _modDef1656 = _mod1656;
+const _modDef1657 = _mod1657;
 
 require = fn;
 const jsx = fn(21).jsx;
-const createStyles = fn(5151);
+const createStyles = fn(5154);
 let obj2 = { keyboardStickyFooter: null };
 const rect = {
   position: "absolute",
@@ -56,7 +56,7 @@ export default function PortalKeyboardFooterIOS(portalHostName) {
   const keyboardTypeSharedValue = useKeyboardType.useKeyboardTypeSharedValue();
   items = [
     _undefined4,
-    _mod1656.interpolate,
+    _mod1657.interpolate,
     progress,
     useSafeAreaInsetsDefault().bottom,
     flag,
@@ -115,7 +115,7 @@ export default function PortalKeyboardFooterIOS(portalHostName) {
   PortalKeyboardFooterIOSIosTsx1.__closure = items1;
   PortalKeyboardFooterIOSIosTsx1.__workletHash = 5822849225954;
   PortalKeyboardFooterIOSIosTsx1.__initData = tmp8;
-  animatedStyle = _mod1656.useAnimatedStyle(PortalKeyboardFooterIOSIosTsx1);
+  animatedStyle = _mod1657.useAnimatedStyle(PortalKeyboardFooterIOSIosTsx1);
   let items2 = [animatedStyle, tmp, flag2, bottomSheetContainerStyle];
   const memo = noop.useMemo(() => {
     items = [_undefined.keyboardStickyFooter, animatedStyle];
@@ -126,5 +126,5 @@ export default function PortalKeyboardFooterIOS(portalHostName) {
     items[2] = tmp;
     return items;
   }, items2);
-  return jsx(_modDef1656.View, { style: memo, children: jsx(Portal.PortalHost, { name: str }) });
+  return jsx(_modDef1657.View, { style: memo, children: jsx(Portal.PortalHost, { name: str }) });
 }

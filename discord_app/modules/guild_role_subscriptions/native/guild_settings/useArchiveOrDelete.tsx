@@ -31,7 +31,7 @@ export default function useArchiveOrDelete(guildId, groupListingId, editStateId,
         const obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "JSON", done: "JSON" };
+        return { value: "JSON", done: null };
       }
     } else {
       try {
@@ -48,7 +48,7 @@ export default function useArchiveOrDelete(guildId, groupListingId, editStateId,
             const obj4 = { title, body, confirmText, confirmColor: tmp2(1187).ButtonColors.RED };
             v2 = 1;
             c2 = 1;
-            const obj5 = { value: v2(5578).confirm(obj4), done: false };
+            const obj5 = { value: v2(5580).confirm(obj4), done: false };
             return obj5;
           }
         } else {

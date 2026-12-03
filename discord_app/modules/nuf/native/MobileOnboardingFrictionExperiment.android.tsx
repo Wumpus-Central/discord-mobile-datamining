@@ -6,13 +6,13 @@ import ParentalConsentStore from "../../parent_tools/ParentalConsentStore.tsx";
 import UserStore from "../../../stores/UserStore.tsx";
 
 require = fn;
-let closure_5 = 30 * fn(5367).MS_PER_MINUTE;
-const ApexExperiment = fn(1452);
+let closure_5 = 30 * fn(5370).MS_PER_MINUTE;
+const ApexExperiment = fn(1453);
 let obj2 = {
   name: "2026-10-android-mobile-onboarding-friction-negative-test",
   kind: "user",
-  defaultConfig: fn(17900).CONTROL,
-  variations: { 0: fn(17900).CONTROL, 1: fn(17900).LOW_FRICTION_V1 },
+  defaultConfig: fn(17955).CONTROL,
+  variations: { 0: fn(17955).CONTROL, 1: fn(17955).LOW_FRICTION_V1 },
 };
 let closure_6 = ApexExperiment.createApexExperiment(obj2);
 const size = fn(2);

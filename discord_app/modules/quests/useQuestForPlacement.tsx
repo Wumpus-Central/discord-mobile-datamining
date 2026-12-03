@@ -74,7 +74,7 @@ export default function useFetchQuestForAdPlacement(MOBILE_HOME_DOCK_AREA) {
     if (!tmpResult2.isQuestExpired(stateFromStores1)) {
       tmp7 = stateFromStores1;
     }
-    tmpResult2 = tmp(9595);
+    tmpResult2 = tmp(9597);
   }
   return tmp7;
 }

@@ -14,11 +14,11 @@ const ConjureTemplateWizardSheetDefault = ConjureTemplateWizardSheet;
 
 require = fn;
 const View = fn(17).View;
-const sendUserMessage = fn(7758).sendUserMessage;
+const sendUserMessage = fn(7763).sendUserMessage;
 const jsxProd = fn(21);
 ({ jsx: closure_8, jsxs: closure_9 } = jsxProd);
 const ConjureCreateSheet = "ConjureCreateSheet";
-const createStyles = fn(5151);
+const createStyles = fn(5154);
 let obj2 = { content: { gap: nativeDefault.space.PX_16 }, form: null, section: null, sectionHeading: null };
 let obj3 = { gap: nativeDefault.space.PX_16 };
 obj2.form = { gap: nativeDefault.space.PX_8 };
@@ -87,7 +87,7 @@ export default function ConjureCreateSheet(guildId) {
           const obj2 = { value, done: true };
           return obj2;
         } else {
-          return { value: "JSON", done: "JSON" };
+          return { value: "JSON", done: null };
         }
       } else {
         try {
@@ -180,7 +180,7 @@ export default function ConjureCreateSheet(guildId) {
         const obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "JSON", done: "JSON" };
+        return { value: "JSON", done: null };
       }
     } else {
       try {
@@ -219,7 +219,7 @@ export default function ConjureCreateSheet(guildId) {
           return obj;
         }
         c2 = 3;
-        return { value: "JSON", done: "JSON" };
+        return { value: "JSON", done: null };
       } catch (tmp10) {
         c2 = tmp;
         throw tmp10;
@@ -252,7 +252,7 @@ export default function ConjureCreateSheet(guildId) {
           const obj2 = { value, done: true };
           return obj2;
         } else {
-          return { value: "JSON", done: "JSON" };
+          return { value: "JSON", done: null };
         }
       } else {
         try {
@@ -397,7 +397,7 @@ export default function ConjureCreateSheet(guildId) {
           const obj3 = { value, done: true };
           return obj3;
         } else {
-          return { value: "JSON", done: "JSON" };
+          return { value: "JSON", done: null };
         }
       } else {
         try {
@@ -415,19 +415,19 @@ export default function ConjureCreateSheet(guildId) {
               closure_128_0 = undefined;
               closure_128_1 = undefined;
               if (!first) {
-                tmp3(5579).hideActionSheet(callback1);
+                tmp3(5581).hideActionSheet(callback1);
                 dependencyMap = 1;
-                const obj7 = tmp3(5579);
+                const obj7 = tmp3(5581);
                 c3 = 2;
                 c4 = 1;
-                const obj6 = { value: guildId(18792).pickConjureArchive(), done: false };
+                const obj6 = { value: guildId(19161).pickConjureArchive(), done: false };
                 return obj6;
               }
             }
           } else if (1 === tmp7) {
             dependencyMap = 0;
             const intl = guildId(1112).intl;
-            guildId(5858).presentError(intl.string(tmp3(4353)["Q+l4Hv"]));
+            guildId(5860).presentError(intl.string(tmp3(4356)["Q+l4Hv"]));
             c4 = 3;
             const obj9 = { value: undefined, done: true };
             return obj9;
@@ -444,12 +444,12 @@ export default function ConjureCreateSheet(guildId) {
               closure_128_0 = value;
               dependencyMap = 0;
               if (null != closure_128_0) {
-                closure_128_1 = guildId(18792).describeConjureArchiveRejection(closure_128_0);
+                closure_128_1 = guildId(19161).describeConjureArchiveRejection(closure_128_0);
                 if (null != closure_128_1) {
-                  guildId(5858).presentError(closure_128_1);
-                  const obj2 = guildId(5858);
+                  guildId(5860).presentError(closure_128_1);
+                  const obj2 = guildId(5860);
                 }
-                const obj12 = guildId(18792);
+                const obj12 = guildId(19161);
               }
               c3 = 3;
               c4 = 1;

@@ -1,18 +1,18 @@
 // discord_app/modules/slayer_storefront/utils/SlayerStorefrontTimeUtils.tsx
 import DurationsDefault from "../../../utils/Durations.tsx";
 import util from "../../../intl/index.native.tsx";
-import _modDef2171 from "../../../../_runtime/metro/02171__.js";
-import _modDef4223 from "../intl/SlayerStorefront.messages.js";
+import _modDef2172 from "../../../../_runtime/metro/02172__.js";
+import _modDef4226 from "../intl/SlayerStorefront.messages.js";
 import useIntervalDefault from "../../../hooks/useInterval.tsx";
 import _slicedToArray from "../../../../_runtime/metro/00032__.js";
 import noop from "../../../../_runtime/metro/00019__.js";
 
 require = fn;
-function getLimitedOfferTimeLeft(arg0) {
-  if (null == arg0) {
+function getLimitedOfferTimeLeft(stateFromStores) {
+  if (null == stateFromStores) {
     return null;
   } else {
-    const diffResult = _modDef2171(arg0).diff(_modDef2171(), "seconds");
+    const diffResult = _modDef2172(stateFromStores).diff(_modDef2172(), "seconds");
     let tmp4 = null;
     if (diffResult > 0) {
       const time = { days: null, hours: null, minutes: null, seconds: null };
@@ -30,8 +30,8 @@ function getLimitedOfferTimeLeft(arg0) {
     return tmp4;
   }
 }
-function formatLimitedOfferTimeLeft(arg0) {
-  const tmp = getLimitedOfferTimeLeft(arg0);
+function formatLimitedOfferTimeLeft(stateFromStores) {
+  const tmp = getLimitedOfferTimeLeft(stateFromStores);
   if (null == tmp) {
     return null;
   } else {
@@ -43,13 +43,13 @@ function formatLimitedOfferTimeLeft(arg0) {
     } else if (hours > 0) {
       const intl2 = util.intl;
       const obj3 = { hours };
-      formatToPlainStringResult = intl2.formatToPlainString(_modDef4223.PPaJSw, obj3);
+      formatToPlainStringResult = intl2.formatToPlainString(_modDef4226.PPaJSw, obj3);
     } else {
       const intl = util.intl;
       const obj = { minutes: null };
       const _Math = Math;
       obj.minutes = Math.max(tmp12, 1);
-      formatToPlainStringResult = intl.formatToPlainString(_modDef4223["7Z+aIf"], obj);
+      formatToPlainStringResult = intl.formatToPlainString(_modDef4226["7Z+aIf"], obj);
     }
     return formatToPlainStringResult;
   }
@@ -58,13 +58,13 @@ const size = fn(2);
 let result = size.fileFinishedImporting("modules/slayer_storefront/utils/SlayerStorefrontTimeUtils.tsx");
 
 export { getLimitedOfferTimeLeft };
-export function useIsLimitedOfferExpired(arg0) {
-  let tmp = null != arg0;
+export function useIsLimitedOfferExpired(stateFromStores) {
+  let tmp = null != stateFromStores;
   if (tmp) {
-    tmp = null == getLimitedOfferTimeLeft(arg0);
+    tmp = null == getLimitedOfferTimeLeft(stateFromStores);
   }
   let SECOND = null;
-  if (null != arg0) {
+  if (null != stateFromStores) {
     SECOND = null;
     if (!tmp) {
       SECOND = DurationsDefault.Millis.SECOND;

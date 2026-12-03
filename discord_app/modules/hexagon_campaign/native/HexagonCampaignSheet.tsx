@@ -33,20 +33,20 @@ function ScaledPreview(arg0) {
 }
 get_ActivityIndicator = fn(17);
 ({ Platform, View: closure_6, StyleSheet } = get_ActivityIndicator);
-const HexagonCampaignConstants = fn(5176);
+const HexagonCampaignConstants = fn(5179);
 const HEXAGON_CAMPAIGN_DISPLAY_NAME_FONT = HexagonCampaignConstants.HEXAGON_CAMPAIGN_DISPLAY_NAME_FONT;
 ({ HexagonCampaignPerk: closure_11, HexagonCampaignPerkAvailability: closure_12 } = HexagonCampaignConstants);
-let closure_13 = fn(7553).ACTION_SHEET_MINIMUM_BOTTOM_PADDING;
+let closure_13 = fn(7556).ACTION_SHEET_MINIMUM_BOTTOM_PADDING;
 const HEXAGON_GRADIENT_PRESET = fn(1241).HEXAGON_GRADIENT_PRESET;
 const jsxProd = fn(21);
 ({ jsx: closure_15, jsxs: closure_16, Fragment: closure_17 } = jsxProd);
 let size = Math.round(66.3);
 let obj = { fontId: fn(1398).DisplayNameFont.DEFAULT, effectId: fn(1399).DisplayNameEffect.SOLID, colors: [] };
-let PRIMARY_SEMIBOLD = fn(9255).DISPLAY_NAME_STYLES_FONT_FAMILY_MAP[HEXAGON_CAMPAIGN_DISPLAY_NAME_FONT];
+let PRIMARY_SEMIBOLD = fn(9258).DISPLAY_NAME_STYLES_FONT_FAMILY_MAP[HEXAGON_CAMPAIGN_DISPLAY_NAME_FONT];
 if (PRIMARY_SEMIBOLD == null) {
   PRIMARY_SEMIBOLD = fn(1082).Fonts.PRIMARY_SEMIBOLD;
 }
-const createStyles = fn(5151);
+const createStyles = fn(5154);
 let obj3 = {
   content: { paddingHorizontal: nativeDefault.space.PX_16 },
   card: null,
@@ -137,7 +137,7 @@ export default function HexagonCampaignSheet() {
         const obj3 = { value, done: true };
         return obj3;
       } else {
-        return { value: "JSON", done: "JSON" };
+        return { value: "JSON", done: null };
       }
     } else {
       try {
@@ -166,7 +166,7 @@ export default function HexagonCampaignSheet() {
                   isThemeSynced,
                   analyticsLocations,
                 };
-                const result = stateFromStores(16784).applyHexagonCampaignPerks(obj7);
+                const result = stateFromStores(16841).applyHexagonCampaignPerks(obj7);
                 HexagonCampaignPersistedStore.current = result;
                 c3 = 2;
                 c4 = 1;
@@ -198,30 +198,30 @@ export default function HexagonCampaignSheet() {
             const obj11 = { text: null };
             const intl = stateFromStores(1112).intl;
             obj11.text = intl.string(stateFromStores(1112).t.F8FvUy);
-            tmp3(5859).open("HEXAGON_CAMPAIGN_APPLY_ERROR", obj11);
-            const obj2 = tmp3(5859);
+            tmp3(5861).open("HEXAGON_CAMPAIGN_APPLY_ERROR", obj11);
+            const obj2 = tmp3(5861);
           }
         }
         obj12 = { perks: null, content: null, sourceQuestContent: null };
         const _Object = Object;
         const values = Object.values(result2);
         obj12.perks = values.filter((item) => closure_1_5[item]);
-        obj12.content = stateFromStores(6015).QuestContent.AD_PERK_MODAL;
-        obj12.sourceQuestContent = stateFromStores(6015).QuestContent.QUEST_HOME_MOBILE;
-        const result1 = stateFromStores(16217).trackHexagonCampaignPerkAction(obj12);
-        const obj4 = stateFromStores(16217);
-        tmp3(5579).hideActionSheet(stateFromStores(16782).HEXAGON_CAMPAIGN_SHEET_KEY);
+        obj12.content = stateFromStores(6017).QuestContent.AD_PERK_MODAL;
+        obj12.sourceQuestContent = stateFromStores(6017).QuestContent.QUEST_HOME_MOBILE;
+        const result1 = stateFromStores(16272).trackHexagonCampaignPerkAction(obj12);
+        const obj4 = stateFromStores(16272);
+        tmp3(5581).hideActionSheet(stateFromStores(16839).HEXAGON_CAMPAIGN_SHEET_KEY);
         const _Object2 = Object;
         const values2 = Object.values(closure_129_5);
         const _Boolean = Boolean;
         if (values2.some(Boolean)) {
           const obj13 = { text: null, variant: "success" };
           const intl2 = stateFromStores(1112).intl;
-          obj13.text = intl2.string(tmp3(4737).fX2UkH);
-          tmp3(5859).open("HEXAGON_CAMPAIGN_THEME_EQUIPPED", obj13);
-          const obj8 = tmp3(5859);
+          obj13.text = intl2.string(tmp3(4740).fX2UkH);
+          tmp3(5861).open("HEXAGON_CAMPAIGN_THEME_EQUIPPED", obj13);
+          const obj8 = tmp3(5861);
         }
-        const obj6 = tmp3(5579);
+        const obj6 = tmp3(5581);
       } catch (tmp59) {
         if (tmp4 === dependencyMap) {
           c4 = tmp2;
@@ -404,8 +404,8 @@ export default function HexagonCampaignSheet() {
           const obj7 = { text: null };
           const intl = tmp2(1112).intl;
           obj7.text = intl.string(tmp2(1112).t.F8FvUy);
-          closure_1(5859).open("HEXAGON_CAMPAIGN_APPLY_ERROR", obj7);
-          closure_1(5859);
+          closure_1(5861).open("HEXAGON_CAMPAIGN_APPLY_ERROR", obj7);
+          closure_1(5861);
         }
       }
       return value;

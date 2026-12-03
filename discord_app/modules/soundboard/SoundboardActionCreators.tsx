@@ -33,9 +33,9 @@ let closure_11 = async function _fetchDefaultSoundsFromApi2() {
   } else if (arg0 !== 2) {
     const body = value.body;
     const default_sounds = body.default_sounds;
-    closure_128_1 = default_sounds.map((item) => closure_1_0(6648).soundboardSoundFromAPI(item, closure_1_5));
+    closure_128_1 = default_sounds.map((item) => closure_1_0(6650).soundboardSoundFromAPI(item, closure_1_5));
     const premium_sounds = body.premium_sounds;
-    closure_128_2 = premium_sounds.map((item) => closure_1_0(6648).soundboardSoundFromAPI(item, closure_1_5));
+    closure_128_2 = premium_sounds.map((item) => closure_1_0(6650).soundboardSoundFromAPI(item, closure_1_5));
     closure_129_1(closure_129_2[7]).dispatch({
       type: "SOUNDBOARD_FETCH_DEFAULT_SOUNDS_SUCCESS",
       soundboardSounds: closure_128_1,
@@ -144,7 +144,7 @@ let closure_15 = async function _uploadSound(arg0) {
       const obj2 = { value, done: true };
       return obj2;
     } else {
-      return { value: "JSON", done: "JSON" };
+      return { value: "JSON", done: null };
     }
   } else {
     try {
@@ -241,7 +241,7 @@ let closure_16 = async function _updateSound(arg0) {
       const obj2 = { value, done: true };
       return obj2;
     } else {
-      return { value: "JSON", done: "JSON" };
+      return { value: "JSON", done: null };
     }
   } else {
     try {
@@ -337,7 +337,7 @@ let closure_17 = async function _deleteSound(arg0) {
       const obj2 = { value, done: true };
       return obj2;
     } else {
-      return { value: "JSON", done: "JSON" };
+      return { value: "JSON", done: null };
     }
   } else {
     try {
@@ -371,7 +371,7 @@ let closure_17 = async function _deleteSound(arg0) {
         return obj;
       } else {
         c2 = 3;
-        return { value: "JSON", done: "JSON" };
+        return { value: "JSON", done: null };
       }
     } catch (tmp5) {
       c2 = tmp;
@@ -390,7 +390,7 @@ let closure_18 = async function _fetchSoundGuildData(arg0) {
       const obj2 = { value, done: true };
       return obj2;
     } else {
-      return { value: "JSON", done: "JSON" };
+      return { value: "JSON", done: null };
     }
   } else {
     try {
@@ -454,7 +454,7 @@ let closure_18 = async function _fetchSoundGuildData(arg0) {
     }
   }
 };
-const DEFAULT_SOUND_GUILD_ID = fn(6646).DEFAULT_SOUND_GUILD_ID;
+const DEFAULT_SOUND_GUILD_ID = fn(6648).DEFAULT_SOUND_GUILD_ID;
 const Constants = fn(1071);
 ({ Endpoints: closure_6, AnalyticEvents: metroImportDefault } = Constants);
 const UserSettingsConstants = fn(1081);

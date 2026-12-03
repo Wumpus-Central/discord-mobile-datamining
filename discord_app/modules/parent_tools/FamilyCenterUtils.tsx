@@ -1,12 +1,12 @@
 // discord_app/modules/parent_tools/FamilyCenterUtils.tsx
 import util from "../../intl/index.native.tsx";
-import _modDef2171 from "../../../_runtime/metro/02171__.js";
-import _modDef2902 from "FamilyCenter.messages.js";
+import _modDef2172 from "../../../_runtime/metro/02172__.js";
+import _modDef2903 from "FamilyCenter.messages.js";
 import FamilyCenterActionCreatorsDefault from "FamilyCenterActionCreators.tsx";
 import FamilyCenterStore from "FamilyCenterStore.tsx";
 
 require = fn;
-const FamilyCenterConstants = fn(8236);
+const FamilyCenterConstants = fn(8240);
 ({
   ACTION_TO_TEXT: closure_4,
   FAMILY_CENTER_ERROR_CODE_TO_FAILURE: hasOwnProperty,
@@ -23,37 +23,37 @@ let result = size.fileFinishedImporting("modules/parent_tools/FamilyCenterUtils.
 export function getEmptyActivityFormatter() {
   const obj = { today: null, yesterday: null, days: null };
   const intl = util.intl;
-  obj.today = intl.string(_modDef2902.VjIAQQ);
+  obj.today = intl.string(_modDef2903.VjIAQQ);
   const intl2 = util.intl;
-  obj.yesterday = intl2.string(_modDef2902["2a8xHY"]);
-  obj.days = _modDef2902.Xt6oND;
+  obj.yesterday = intl2.string(_modDef2903["2a8xHY"]);
+  obj.days = _modDef2903.Xt6oND;
   return obj;
 }
 export function getActivityWindowTimestampFormatter(arg0) {
   const obj = { today: null, yesterday: null, days: null };
   const intl = util.intl;
   const string = intl.string;
-  const tmp4 = _modDef2902;
+  const tmp4 = _modDef2903;
   if (arg0) {
     obj.today = string(tmp4["2AtcIs"]);
     const intl3 = util.intl;
-    obj.yesterday = intl3.string(_modDef2902.stOECr);
-    obj.days = _modDef2902.n8n5Ba;
+    obj.yesterday = intl3.string(_modDef2903.stOECr);
+    obj.days = _modDef2903.n8n5Ba;
     let tmp5 = obj;
   } else {
     obj.today = string(tmp4.g1ZX6m);
     const intl2 = util.intl;
-    obj.yesterday = intl2.string(_modDef2902.s3qSVt);
-    obj.days = _modDef2902.f1UJiC;
+    obj.yesterday = intl2.string(_modDef2903.s3qSVt);
+    obj.days = _modDef2903.f1UJiC;
     tmp5 = obj;
   }
   return tmp5;
 }
 export function formatUserActivityTimestamp(time, timestampFormatter, arg2) {
-  const diffResult = _modDef2171().diff(_modDef2171(time), "s");
+  const diffResult = _modDef2172().diff(_modDef2172(time), "s");
   const tmp3 = timestampFormatter();
-  const obj = _modDef2171();
-  _modDef2171(time).format("LL");
+  const obj = _modDef2172();
+  _modDef2172(time).format("LL");
   if (diffResult < c10) {
     let yesterday = tmp3.today;
   } else if (diffResult < c11) {
@@ -72,9 +72,9 @@ export function formatUserActivityTimestamp(time, timestampFormatter, arg2) {
   return yesterday;
 }
 export function formatLinkTimestamp(arg0, SENT_TIMESTAMP_FORMATTER) {
-  const diffResult = _modDef2171().diff(_modDef2171(arg0), "s");
+  const diffResult = _modDef2172().diff(_modDef2172(arg0), "s");
   const time = SENT_TIMESTAMP_FORMATTER();
-  _modDef2171(arg0);
+  _modDef2172(arg0);
   if (diffResult < 60) {
     let yesterday = time.seconds;
   } else if (diffResult < 3600) {
@@ -185,7 +185,7 @@ export function getTopUserOrGuildDescription(dms_sent, call_count) {
     if (0 === dms_sent) {
       const intl3 = util.intl;
       const obj2 = { callCount: call_count };
-      let formatToPlainStringResult = intl3.formatToPlainString(_modDef2902["L/Cj7S"], obj2);
+      let formatToPlainStringResult = intl3.formatToPlainString(_modDef2903["L/Cj7S"], obj2);
     }
     return formatToPlainStringResult;
   }
@@ -193,11 +193,11 @@ export function getTopUserOrGuildDescription(dms_sent, call_count) {
     if (0 === call_count) {
       const intl2 = util.intl;
       const obj3 = { messageCount: dms_sent };
-      formatToPlainStringResult = intl2.formatToPlainString(_modDef2902["6X1F0i"], obj3);
+      formatToPlainStringResult = intl2.formatToPlainString(_modDef2903["6X1F0i"], obj3);
     }
   }
   const intl = util.intl;
-  formatToPlainStringResult = intl.formatToPlainString(_modDef2902.IYqGMG, {
+  formatToPlainStringResult = intl.formatToPlainString(_modDef2903.IYqGMG, {
     messageCount: dms_sent,
     callCount: call_count,
   });

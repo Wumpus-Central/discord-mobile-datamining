@@ -38,7 +38,7 @@ let closure_20 = async function _readNativeStats() {
       const obj2 = { value, done: true };
       return obj2;
     } else {
-      return { value: "JSON", done: "JSON" };
+      return { value: "JSON", done: null };
     }
   } else {
     try {
@@ -141,6 +141,8 @@ function takeSnapshot(isSpatial, arg1) {
       OFF_UNSUPPORTED = obj.FAILED_INIT;
     } else if (constants3.HRTF_FAILED === status) {
       OFF_UNSUPPORTED = obj.FAILED_HRTF;
+    } else if (constants3.MIX_TIMEOUT === status) {
+      OFF_UNSUPPORTED = obj.FAILED_MIX_TIMEOUT;
     } else {
       OFF_UNSUPPORTED = obj.IDLE;
     }
@@ -148,8 +150,8 @@ function takeSnapshot(isSpatial, arg1) {
     OFF_UNSUPPORTED = obj.OFF_UNSUPPORTED;
   }
 }
-const React6 = fn(5516).SpatialAudioOverrideSource;
-const Constants = fn(5363);
+const React6 = fn(5518).SpatialAudioOverrideSource;
+const Constants = fn(5366);
 ({ DEFAULT_DEVICE_ID: closure_10, Features: closure_11, SpatialAudioStatus: closure_12 } = Constants);
 let obj = {
   OFF_UNSUPPORTED: "off_unsupported",
@@ -161,6 +163,7 @@ let obj = {
   ACTIVE_MONO: "active_mono",
   FAILED_INIT: "failed_init",
   FAILED_HRTF: "failed_hrtf",
+  FAILED_MIX_TIMEOUT: "failed_mix_timeout",
 };
 let closure_14 = {
   [obj.OFF_UNSUPPORTED]: "duration_off_unsupported_ms",
@@ -172,8 +175,9 @@ let closure_14 = {
   [obj.ACTIVE_MONO]: "duration_active_mono_ms",
   [obj.FAILED_INIT]: "duration_failed_init_ms",
   [obj.FAILED_HRTF]: "duration_failed_hrtf_ms",
+  [obj.FAILED_MIX_TIMEOUT]: "duration_failed_mix_timeout_ms",
 };
-const dependencyMap = Object.values(fn(5555).OutputDeviceClass);
+const dependencyMap = Object.values(fn(5557).OutputDeviceClass);
 let closure_16 = {
   mixUs: "mix_us",
   positioningUs: "positioning_us",
@@ -583,7 +587,7 @@ prototype["resetCounters"] = function resetCounters() {
   self.firstFailureStatus = state;
 };
 prototype["isFailure"] = function isFailure(state) {
-  return state === obj.FAILED_INIT || state === obj.FAILED_HRTF;
+  return state === obj.FAILED_INIT || state === obj.FAILED_HRTF || state === obj.FAILED_MIX_TIMEOUT;
 };
 prototype["add"] = function add(arg0, arg1) {
   ({ durations, durations: durations2 } = this);

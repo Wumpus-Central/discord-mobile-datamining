@@ -63,6 +63,8 @@ const obj = {
     "socket_crashed",
     "spam_message_request_error_view",
     "spam_message_request_view",
+    "syntax_highlighting_duration",
+    "syntax_highlighting_plaintext",
   ]),
   DEPRECATED: null,
 };
@@ -127,6 +129,8 @@ const set = new Set([
   "socket_crashed",
   "spam_message_request_error_view",
   "spam_message_request_view",
+  "syntax_highlighting_duration",
+  "syntax_highlighting_plaintext",
 ]);
 obj.DEPRECATED = new Set([
   "debug_ota_200_timeout",
@@ -142,6 +146,8 @@ const result = size.fileFinishedImporting("../discord_common/js/shared/shared-co
 export const MetricEvents = {
   APP_CRASHED: "app_crashed",
   SOCKET_CRASHED: "socket_crashed",
+  SYNTAX_HIGHLIGHTING_DURATION: "syntax_highlighting_duration",
+  SYNTAX_HIGHLIGHTING_PLAINTEXT: "syntax_highlighting_plaintext",
   MESSAGE_REQUEST_VIEW: "message_request_view",
   SPAM_MESSAGE_REQUEST_VIEW: "spam_message_request_view",
   SPAM_MESSAGE_REQUEST_ERROR_VIEW: "spam_message_request_error_view",

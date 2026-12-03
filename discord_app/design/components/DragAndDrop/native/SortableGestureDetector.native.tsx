@@ -1,6 +1,6 @@
 // discord_app/design/components/DragAndDrop/native/SortableGestureDetector.native.tsx
-import _mod1709 from "../../../../../_runtime/metro/01709__.js";
-import LegacyBaseButton from "../../../../../_runtime/06923_LegacyBaseButton.js";
+import _mod1710 from "../../../../../_runtime/metro/01710__.js";
+import LegacyBaseButton from "../../../../../_runtime/06926_LegacyBaseButton.js";
 import roundToNearestPixelDefault from "../../../../modules/voice_panel/native/utils/roundToNearestPixel.tsx";
 import SortableHaptics from "SortableHaptics.native.tsx";
 import _slicedToArray from "../../../../../_runtime/metro/00032__.js";
@@ -74,42 +74,42 @@ export function SortableGestureDetector(simultaneousWith) {
   let callback6;
   let callback7;
   ({ children, renderDragPreview } = simultaneousWith);
-  const animatedRef = require("../../../../../_runtime/metro/01656__.js").useAnimatedRef();
+  const animatedRef = require("../../../../../_runtime/metro/01657__.js").useAnimatedRef();
   c3 = animatedRef;
-  let obj = require("../../../../../_runtime/metro/01656__.js");
-  const sharedValue = require("../../../../../_runtime/metro/01656__.js").useSharedValue(
+  let obj = require("../../../../../_runtime/metro/01657__.js");
+  const sharedValue = require("../../../../../_runtime/metro/01657__.js").useSharedValue(
     require("SortableListContext").INITIAL_GESTURE_STATE,
   );
   noop = sharedValue;
-  let obj2 = require("../../../../../_runtime/metro/01656__.js");
-  const sharedValue1 = require("../../../../../_runtime/metro/01656__.js").useSharedValue(0);
+  let obj2 = require("../../../../../_runtime/metro/01657__.js");
+  const sharedValue1 = require("../../../../../_runtime/metro/01657__.js").useSharedValue(0);
   c5 = sharedValue1;
-  let obj4 = require("../../../../../_runtime/metro/01656__.js");
-  const sharedValue2 = require("../../../../../_runtime/metro/01656__.js").useSharedValue(0);
+  let obj4 = require("../../../../../_runtime/metro/01657__.js");
+  const sharedValue2 = require("../../../../../_runtime/metro/01657__.js").useSharedValue(0);
   c6 = sharedValue2;
-  let obj5 = require("../../../../../_runtime/metro/01656__.js");
-  const sharedValue3 = require("../../../../../_runtime/metro/01656__.js").useSharedValue(0);
+  let obj5 = require("../../../../../_runtime/metro/01657__.js");
+  const sharedValue3 = require("../../../../../_runtime/metro/01657__.js").useSharedValue(0);
   c7 = sharedValue3;
-  let obj6 = require("../../../../../_runtime/metro/01656__.js");
+  let obj6 = require("../../../../../_runtime/metro/01657__.js");
   noop.useRef(new Map());
   const map = new Map();
   [tmp10, c8] = c3(noop.useState(null), 2);
   const tmp9 = c3(noop.useState(null), 2);
-  const sharedValue4 = require("../../../../../_runtime/metro/01656__.js").useSharedValue(null);
-  let obj8 = require("../../../../../_runtime/metro/01656__.js");
-  const sharedValue5 = require("../../../../../_runtime/metro/01656__.js").useSharedValue(null);
-  let obj9 = require("../../../../../_runtime/metro/01656__.js");
-  const sharedValue6 = require("../../../../../_runtime/metro/01656__.js").useSharedValue(null);
+  const sharedValue4 = require("../../../../../_runtime/metro/01657__.js").useSharedValue(null);
+  let obj8 = require("../../../../../_runtime/metro/01657__.js");
+  const sharedValue5 = require("../../../../../_runtime/metro/01657__.js").useSharedValue(null);
+  let obj9 = require("../../../../../_runtime/metro/01657__.js");
+  const sharedValue6 = require("../../../../../_runtime/metro/01657__.js").useSharedValue(null);
   const rect = { top: 0, bottom: 0 };
   let merged = Object.assign(listInsets);
   c13 = false;
   let tmp15 = "drag" === sharedValue.get().mode;
   closure_14 = tmp15;
-  const obj10 = require("../../../../../_runtime/metro/01656__.js");
-  const sharedValue7 = require("../../../../../_runtime/metro/01656__.js").useSharedValue(false);
+  const obj10 = require("../../../../../_runtime/metro/01657__.js");
+  const sharedValue7 = require("../../../../../_runtime/metro/01657__.js").useSharedValue(false);
   ref = noop.useRef(-1);
-  const obj12 = require("../../../../../_runtime/metro/01656__.js");
-  const sharedValue8 = require("../../../../../_runtime/metro/01656__.js").useSharedValue({
+  const obj12 = require("../../../../../_runtime/metro/01657__.js");
+  const sharedValue8 = require("../../../../../_runtime/metro/01657__.js").useSharedValue({
     top: 0,
     bottom: 0,
     left: 0,
@@ -126,7 +126,7 @@ export function SortableGestureDetector(simultaneousWith) {
       }
     }
   }, items);
-  let items1 = [c8, require("../../../../../_runtime/metro/01656__.js").measure, animatedRef, sharedValue8];
+  let items1 = [c8, require("../../../../../_runtime/metro/01657__.js").measure, animatedRef, sharedValue8];
   _require = undefined;
   importDefault = undefined;
   dependencyMap = undefined;
@@ -169,7 +169,7 @@ export function SortableGestureDetector(simultaneousWith) {
   let items3 = [sharedValue8, animatedRef];
   callback = noop.useCallback(SortableGestureDetectorNativeTsx1, items3);
   const effect1 = obj7.useEffect(() => {
-    _mod1709.scheduleOnUI(callback);
+    _mod1710.scheduleOnUI(callback);
   });
   let items4 = [sharedValue4, ref];
   [tmp25, tmp26] = items4;
@@ -271,14 +271,14 @@ export function SortableGestureDetector(simultaneousWith) {
   SortableGestureDetectorNativeTsx4.__initData = tmp29;
   let items10 = [sharedValue8, sharedValue4, sharedValue1];
   callback1 = obj7.useCallback(SortableGestureDetectorNativeTsx4, items10);
-  const obj13 = require("../../../../../_runtime/metro/01656__.js");
+  const obj13 = require("../../../../../_runtime/metro/01657__.js");
   let items11 = [
     rect,
     sharedValue,
     sharedValue3,
     16.666666666666668,
     sharedValue2,
-    require("../../../../../_runtime/metro/01656__.js").scrollTo,
+    require("../../../../../_runtime/metro/01657__.js").scrollTo,
     animatedRef,
     roundToNearestPixelDefault,
     sharedValue1,
@@ -331,7 +331,7 @@ export function SortableGestureDetector(simultaneousWith) {
   SortableGestureDetectorNativeTsx5.__closure = items12;
   SortableGestureDetectorNativeTsx5.__workletHash = 3244843828194;
   SortableGestureDetectorNativeTsx5.__initData = tmp35;
-  frameCallback = require("../../../../../_runtime/metro/01656__.js").useFrameCallback(
+  frameCallback = require("../../../../../_runtime/metro/01657__.js").useFrameCallback(
     SortableGestureDetectorNativeTsx5,
     false,
   );
@@ -615,7 +615,7 @@ export function SortableGestureDetector(simultaneousWith) {
   const memo = obj7.useMemo(() => {
     const Gesture = LegacyBaseButton.Gesture;
     let result = Gesture.LongPress().shouldCancelWhenOutside(false);
-    items = [closure_13, callback, c4, sharedValue8, _mod1709.scheduleOnRN, callback3];
+    items = [closure_13, callback, c4, sharedValue8, _mod1710.scheduleOnRN, callback3];
     c0 = undefined;
     c1 = undefined;
     c2 = undefined;
@@ -677,7 +677,7 @@ export function SortableGestureDetector(simultaneousWith) {
     SortableGestureDetectorNativeTsx7.__workletHash = 8709142786002;
     SortableGestureDetectorNativeTsx7.__initData = tmp11;
     const onTouchesDownResult = result.onTouchesDown(SortableGestureDetectorNativeTsx6);
-    const items4 = [closure_15, c4, _mod1709.scheduleOnRN, callback4];
+    const items4 = [closure_15, c4, _mod1710.scheduleOnRN, callback4];
     c0 = undefined;
     c1 = undefined;
     c2 = undefined;
@@ -700,7 +700,7 @@ export function SortableGestureDetector(simultaneousWith) {
     const onTouchesMoveResult = result
       .onTouchesDown(SortableGestureDetectorNativeTsx6)
       .onTouchesMove(SortableGestureDetectorNativeTsx7);
-    const items6 = [closure_16, c4, _mod1709.scheduleOnRN, callback6];
+    const items6 = [closure_16, c4, _mod1710.scheduleOnRN, callback6];
     c0 = undefined;
     c1 = undefined;
     c2 = undefined;
@@ -729,7 +729,7 @@ export function SortableGestureDetector(simultaneousWith) {
       .onTouchesDown(SortableGestureDetectorNativeTsx6)
       .onTouchesMove(SortableGestureDetectorNativeTsx7)
       .onStart(SortableGestureDetectorNativeTsx8);
-    const items8 = [closure_17, c4, _mod1709.scheduleOnRN, callback6];
+    const items8 = [closure_17, c4, _mod1710.scheduleOnRN, callback6];
     c0 = undefined;
     c1 = undefined;
     c2 = undefined;
@@ -774,7 +774,7 @@ export function SortableGestureDetector(simultaneousWith) {
     } else {
       const result3 = result1.simultaneousWithExternalGesture(c3);
     }
-    const items10 = [closure_18, c4, c13, 10, _mod1709.scheduleOnRN, callback7];
+    const items10 = [closure_18, c4, c13, 10, _mod1710.scheduleOnRN, callback7];
     c0 = undefined;
     c1 = undefined;
     c2 = undefined;
@@ -845,7 +845,7 @@ export function SortableGestureDetector(simultaneousWith) {
     SortableGestureDetectorNativeTsx11.__workletHash = 12782722641674;
     SortableGestureDetectorNativeTsx11.__initData = tmp33;
     const manualActivationResult = Gesture2.Pan().manualActivation(true);
-    const items12 = [closure_19, c4, sharedValue8, rect, c7, _mod1709.scheduleOnRN, callback7];
+    const items12 = [closure_19, c4, sharedValue8, rect, c7, _mod1710.scheduleOnRN, callback7];
     c0 = undefined;
     c1 = undefined;
     c2 = undefined;
@@ -898,7 +898,7 @@ export function SortableGestureDetector(simultaneousWith) {
     SortableGestureDetectorNativeTsx12.__workletHash = 11381897992437;
     SortableGestureDetectorNativeTsx12.__initData = tmp39;
     const onTouchesMoveResult1 = result1.onTouchesMove(SortableGestureDetectorNativeTsx11);
-    const items14 = [closure_20, c4, _mod1709.scheduleOnRN, callback6];
+    const items14 = [closure_20, c4, _mod1710.scheduleOnRN, callback6];
     c0 = undefined;
     c1 = undefined;
     c2 = undefined;
@@ -926,7 +926,7 @@ export function SortableGestureDetector(simultaneousWith) {
     const onUpdateResult = result1
       .onTouchesMove(SortableGestureDetectorNativeTsx11)
       .onUpdate(SortableGestureDetectorNativeTsx12);
-    const items16 = [closure_21, _mod1709.scheduleOnRN, callback6];
+    const items16 = [closure_21, _mod1710.scheduleOnRN, callback6];
     c0 = undefined;
     c1 = undefined;
     [tmp50, tmp51, tmp52] = items16;
@@ -964,7 +964,7 @@ export function SortableGestureDetector(simultaneousWith) {
     items20,
   );
   let obj3 = { value: memo1, children: null };
-  const tmpResult = require("../../../../../_runtime/metro/01656__.js");
+  const tmpResult = require("../../../../../_runtime/metro/01657__.js");
   const items21 = [
     c5(require("LegacyBaseButton").GestureDetector, {
       gesture: memo,

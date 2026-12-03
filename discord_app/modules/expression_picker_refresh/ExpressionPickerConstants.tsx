@@ -15,7 +15,7 @@ export const EMOJI_LIST_PADDING_LEFT = 12;
 export const EMOJI_LIST_PADDING_BOTTOM = 72;
 export const EMOJI_LIST_SCROLLBAR_WIDTH = 8;
 export const EMOJI_ROW_END_INSET = 4;
-export const EmojiSortOrder = {
+export const ExpressionSortOrder = {
   DEFAULT: "default",
   NEWEST: "newest",
   FREQUENT: "frequent",

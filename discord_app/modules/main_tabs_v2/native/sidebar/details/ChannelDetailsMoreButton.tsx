@@ -1,6 +1,6 @@
 // discord_app/modules/main_tabs_v2/native/sidebar/details/ChannelDetailsMoreButton.tsx
 import PressableNavigatorButtonWrapperDefault from "../../shared_components/navigator/PressableNavigatorButtonWrapper.tsx";
-import _modDef9178 from "../../../../../../_runtime/metro/09178__.js";
+import _modDef9181 from "../../../../../../_runtime/metro/09181__.js";
 import openChannelLongPressActionSheet from "../../../../channel/native/openChannelLongPressActionSheet.tsx";
 import noop from "../../../../../../_runtime/metro/00019__.js";
 
@@ -19,9 +19,9 @@ export default function MoreButton(channel) {
       let obj2 = { accessibilityLabel: null, source: null, onPress: null };
       const intl = channel(1112).intl;
       obj2.accessibilityLabel = intl.string(channel(1112).t["UKOtz+"]);
-      obj2.source = _modDef9178;
+      obj2.source = _modDef9181;
       obj2.onPress = tmp;
-      obj.children = jsx(channel(8973).HeaderIconButton, { accessibilityLabel: null, source: null, onPress: null });
+      obj.children = jsx(channel(8976).HeaderIconButton, { accessibilityLabel: null, source: null, onPress: null });
       tmp2 = jsx(PressableNavigatorButtonWrapperDefault, { children: null });
     } else {
       tmp2 = null;

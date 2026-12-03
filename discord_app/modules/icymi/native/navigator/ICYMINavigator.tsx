@@ -23,13 +23,13 @@ export default function ICYMINavigator() {
     closure_2(closure_4.Screen, {
       name: "icymi-screen",
       getComponent() {
-        return closure_0(18483).ICYMITab;
+        return closure_0(18866).ICYMITab;
       },
     }),
     closure_2(closure_4.Screen, {
       name: "notifications-screen",
       getComponent() {
-        return closure_0(18434).ThemedNotificationsModal;
+        return closure_0(18817).ThemedNotificationsModal;
       },
     }),
   ];

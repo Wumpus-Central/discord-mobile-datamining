@@ -223,7 +223,7 @@ export default {
                   event_id: timestamp.event_id,
                   timestamp: result,
                   level: formatted,
-                  tags: "button",
+                  tags: "text-muted",
                 };
                 const origin = timestamp.origin;
                 let tmp3 = typeof origin === "string";

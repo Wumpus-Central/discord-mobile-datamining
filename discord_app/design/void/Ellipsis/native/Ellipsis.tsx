@@ -1,12 +1,12 @@
 // discord_app/design/void/Ellipsis/native/Ellipsis.tsx
 import initialize from "../../../../../discord_common/js/packages/flux/index.tsx";
 import nativeDefault from "../../../../../discord_common/js/packages/tokens/native.tsx";
-import _mod1656 from "../../../../../_runtime/metro/01656__.js";
+import _mod1657 from "../../../../../_runtime/metro/01657__.js";
 import timing_timing from "../../../animation/reanimated/timing/timing.tsx";
 import noop from "../../../../../_runtime/metro/00019__.js";
 import AccessibilityStore from "../../../../modules/a11y/AccessibilityStore.tsx";
 
-const _modDef1656 = _mod1656;
+const _modDef1657 = _mod1657;
 
 require = fn;
 function AnimatedEllipsisDot(disableScale) {
@@ -16,16 +16,16 @@ function AnimatedEllipsisDot(disableScale) {
   const sequenceStartDelay = disableScale.sequenceStartDelay;
   const sequenceEndDelay = disableScale.sequenceEndDelay;
   let tmp = closure_9();
-  const sharedValue = require("../../../../../_runtime/metro/01656__.js").useSharedValue(0.4);
-  let obj = require("../../../../../_runtime/metro/01656__.js");
-  const sharedValue1 = require("../../../../../_runtime/metro/01656__.js").useSharedValue(0.75);
+  const sharedValue = require("../../../../../_runtime/metro/01657__.js").useSharedValue(0.4);
+  let obj = require("../../../../../_runtime/metro/01657__.js");
+  const sharedValue1 = require("../../../../../_runtime/metro/01657__.js").useSharedValue(0.75);
   items = [delay, sequenceStartDelay, sequenceEndDelay, disableScale, sharedValue, sharedValue1];
   const effect = sequenceEndDelay.useEffect(() => {
     items = [
       closure_10,
-      _mod1656.withRepeat,
-      _mod1656.withSequence,
-      _mod1656.withDelay,
+      _mod1657.withRepeat,
+      _mod1657.withSequence,
+      _mod1657.withDelay,
       c2,
       timing_timing.withTiming,
       c1,
@@ -92,7 +92,7 @@ function AnimatedEllipsisDot(disableScale) {
       _undefined(_undefined3[6]).cancelAnimation(c5);
     };
   }, items);
-  let obj2 = require("../../../../../_runtime/metro/01656__.js");
+  let obj2 = require("../../../../../_runtime/metro/01657__.js");
   let items1 = [closure_11, sharedValue, disableScale, sharedValue1];
   _require = undefined;
   importDefault = undefined;
@@ -118,11 +118,11 @@ function AnimatedEllipsisDot(disableScale) {
   EllipsisTsx2.__closure = items2;
   EllipsisTsx2.__workletHash = 17326421138636;
   EllipsisTsx2.__initData = tmp6;
-  const animatedStyle = require("../../../../../_runtime/metro/01656__.js").useAnimatedStyle(EllipsisTsx2);
+  const animatedStyle = require("../../../../../_runtime/metro/01657__.js").useAnimatedStyle(EllipsisTsx2);
   const obj4 = { style: null };
   const items3 = [tmp.typingIndicatorDot, disableScale.dotStyle, animatedStyle];
   obj4.style = items3;
-  return jsx(_modDef1656.View, { style: null });
+  return jsx(_modDef1657.View, { style: null });
 }
 function EllipsisDot(dotStyle) {
   const obj = { style: null };
@@ -134,7 +134,7 @@ const View = fn(17).View;
 const jsx = fn(21).jsx;
 let c7 = 233.33333333333334;
 let c8 = 116.66666666666667;
-const createStyles = fn(5151);
+const createStyles = fn(5154);
 let obj = {
   typingIndicator: { justifyContent: "center", alignItems: "center", flexDirection: "row", marginRight: 4 },
   typingIndicatorDot: null,

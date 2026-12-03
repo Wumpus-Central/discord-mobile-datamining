@@ -1,9 +1,9 @@
 // discord_app/modules/guild_profile/native/components/GuildProfileActionSheet.tsx
 import nativeDefault from "../../../../../discord_common/js/packages/tokens/native.tsx";
 import _modDef671 from "../../../../../_runtime/metro/00671__.js";
-import LinearGradientDefault from "../../../../../_runtime/05697_LinearGradient.js";
+import LinearGradientDefault from "../../../../../_runtime/05699_LinearGradient.js";
 import useThemeDefault from "../../../../hooks/useTheme.tsx";
-import BottomSheetModal from "../../../../../_runtime/06895_BottomSheetModal.js";
+import BottomSheetModal from "../../../../../_runtime/06898_BottomSheetModal.js";
 import Sheet_BottomSheet from "../../../../design/components/Sheet/native/BottomSheet.native.tsx";
 import ActionSheetHeaderBar from "../../../../design/components/Sheet/native/ActionSheetHeaderBar.native.tsx";
 import GuildProfileSheetBodyDefault from "GuildProfileSheetBody.tsx";
@@ -16,7 +16,7 @@ const View = fn(17).View;
 const VerticalGradient = fn(1071).VerticalGradient;
 const jsxProd = fn(21);
 ({ jsx: closure_6, jsxs: metroImportDefault } = jsxProd);
-const createStyles = fn(5151);
+const createStyles = fn(5154);
 let obj2 = {
   footerContainer: { paddingHorizontal: 16, paddingVertical: 40 },
   footerStack: { gap: 8 },
@@ -34,12 +34,12 @@ export default function GuildProfileActionSheet(guildId) {
   colors = undefined;
   noop = colors();
   const tmp = useThemeDefault();
-  const backgroundColor = guildId(5661).useToken(nativeDefault.colors.INTERACTIVE_TEXT_HOVER, tmp);
-  let obj = guildId(5661);
-  const bottomSheetRef = guildId(8609).useBottomSheetRef();
+  const backgroundColor = guildId(5663).useToken(nativeDefault.colors.INTERACTIVE_TEXT_HOVER, tmp);
+  let obj = guildId(5663);
+  const bottomSheetRef = guildId(8612).useBottomSheetRef();
   ({ bottomSheetRef: c5, bottomSheetClose } = bottomSheetRef);
-  const obj2 = guildId(8609);
-  const token = guildId(5661).useToken(nativeDefault.colors.BACKGROUND_BASE_LOW);
+  const obj2 = guildId(8612);
+  const token = guildId(5663).useToken(nativeDefault.colors.BACKGROUND_BASE_LOW);
   items = [token];
   colors = noop.useMemo(() => {
     const obj = _modDef671(token);

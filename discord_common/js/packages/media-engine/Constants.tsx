@@ -257,6 +257,8 @@ export const SpatialAudioStatus = {
   [3]: "INIT_FAILED",
   HRTF_FAILED: 4,
   [4]: "HRTF_FAILED",
+  MIX_TIMEOUT: 5,
+  [5]: "MIX_TIMEOUT",
 };
 export const ProcessPriority = {
   LOW: 2,

@@ -2,14 +2,14 @@
 import nativeDefault from "../../../../../discord_common/js/packages/tokens/native.tsx";
 import native from "../../../../../discord_common/js/packages/design/native.tsx";
 import FastImageDefault from "../../../../components_native/common/FastImage.tsx";
-import _modDef9181 from "../../../../../_runtime/metro/09181__.js";
+import _modDef9184 from "../../../../../_runtime/metro/09184__.js";
 import noop from "../../../../../_runtime/metro/00019__.js";
 
 require = fn;
 function StageSparkleInner(style) {
   ({ IconComponent, icon } = style);
   if (icon === undefined) {
-    icon = _modDef9181;
+    icon = _modDef9184;
   }
   const tmp3 = closure_6();
   const obj = { style: null, children: null };
@@ -27,15 +27,15 @@ function StageSparkleInner(style) {
   }
   obj2.children = tmp6Result;
   const items1 = [React4(View, obj2)];
-  const obj5 = { style: tmp3.sparkles, source: tmp10(9182) };
-  items1[1] = React4(tmp10(5864), obj5);
+  const obj5 = { style: tmp3.sparkles, source: tmp10(9185) };
+  items1[1] = React4(tmp10(5866), obj5);
   obj.children = items1;
   return hasOwnProperty(View, obj);
 }
 const View = fn(17).View;
 const jsxProd = fn(21);
 ({ jsx: closure_4, jsxs: hasOwnProperty } = jsxProd);
-const createStyles = fn(5151);
+const createStyles = fn(5154);
 let obj2 = {
   container: { width: 88, height: 88, alignItems: "center", justifyContent: "center" },
   iconContainer: null,

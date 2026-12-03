@@ -12,8 +12,8 @@ import useThemeDefault from "../../../../../hooks/useTheme.tsx";
 import usePremiumTrialOffer from "../../../hooks/usePremiumTrialOffer.android.tsx";
 import TableSwitchRow from "../../../../../design/components/TableRow/native/TableSwitchRow.native.tsx";
 import useMessageMaxLengthDefault from "../../../../messages/useMessageMaxLength.tsx";
-import _modDef9884 from "../../../../../../_runtime/metro/09884__.js";
 import _modDef9885 from "../../../../../../_runtime/metro/09885__.js";
+import _modDef9886 from "../../../../../../_runtime/metro/09886__.js";
 import _modDef9990 from "../../../../../../_runtime/metro/09990__.js";
 import _modDef9991 from "../../../../../../_runtime/metro/09991__.js";
 import _modDef9992 from "../../../../../../_runtime/metro/09992__.js";
@@ -102,7 +102,7 @@ function GlobalEmojiUpsell(arg0) {
     }
   }
   const obj5 = { alertWidth, upsellItem: null };
-  const obj6 = { image: _modDef9884, title: null, description: null };
+  const obj6 = { image: _modDef9885, title: null, description: null };
   const intl4 = util.intl;
   obj6.title = intl4.string(util.t.UNtcBV);
   obj6.description = formatResult1;
@@ -111,7 +111,7 @@ function GlobalEmojiUpsell(arg0) {
 }
 function AnimatedEmojiUpsell(alertWidth) {
   const obj = { alertWidth: alertWidth.alertWidth, upsellItem: null };
-  const obj2 = { image: _modDef9885, title: null, description: null };
+  const obj2 = { image: _modDef9886, title: null, description: null };
   const intl = util.intl;
   obj2.title = intl.string(util.t.F6rmyq);
   const intl2 = util.intl;
@@ -444,7 +444,7 @@ const Constants = fn(1071);
 const getIcons = fn(9963).getIcons;
 const jsxProd = fn(21);
 ({ jsx: map1, jsxs: closure_14, Fragment: closure_15 } = jsxProd);
-const createStyles = fn(5151);
+const createStyles = fn(5154);
 let obj2 = {
   carousel: { alignItems: "center" },
   upsellContainer: { alignItems: "center" },
@@ -494,7 +494,7 @@ UpsellItem.prototype["render"] = function render() {
   obj.children = items1;
   return gesture(View, obj);
 };
-UpsellItem.contextType = fn(5212).ThemeContext;
+UpsellItem.contextType = fn(5215).ThemeContext;
 UpsellItem.defaultProps = { isInitial: false };
 let c27 = 500;
 let c28 = 32;

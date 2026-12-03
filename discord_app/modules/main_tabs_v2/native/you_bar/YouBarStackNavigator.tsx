@@ -21,7 +21,7 @@ const jsxProd = fn(21);
 ({ jsx: closure_9, Fragment: closure_10, jsxs: closure_11 } = jsxProd);
 const NativeStackNavigator = fn(10465);
 const Navigator = NativeStackNavigator.createNativeStackNavigator();
-const createStyles = fn(5151);
+const createStyles = fn(5154);
 let closure_13 = createStyles.createStyles((marginTop) => {
   const obj = { container: null, screen: null };
   const obj2 = {};
@@ -45,14 +45,14 @@ export default noop.memo(function YouBarStackNavigator() {
     ref.current = obj3;
   }
   current = ref.current;
-  iCYMIEnabled(18555)();
+  iCYMIEnabled(18938)();
   let obj2 = current(504);
   tmp5 = null == ref.current && null != stateFromStores;
-  iCYMIEnabled = current(8886).useICYMIEnabled("TabsNavigator");
-  const tmp10 = closure_13(iCYMIEnabled(17904)().topGap);
+  iCYMIEnabled = current(8889).useICYMIEnabled("TabsNavigator");
+  const tmp10 = closure_13(iCYMIEnabled(11723)().topGap);
   dependencyMap = tmp10;
-  const tmp2Result = current(8886);
-  accessibilityNativeStackOptions = current(7268).useAccessibilityNativeStackOptions();
+  const tmp2Result = current(8889);
+  accessibilityNativeStackOptions = current(7271).useAccessibilityNativeStackOptions();
   const items1 = [accessibilityNativeStackOptions, tmp10];
   const obj4 = { style: tmp10.container, children: null };
   const memo = obj.useMemo(() => {
@@ -106,6 +106,6 @@ export default noop.memo(function YouBarStackNavigator() {
     return closure_2_11(refs, obj3);
   }, items2);
   obj5.children = closure_9(Navigator.Navigator, obj6);
-  obj4.children = closure_9(current(7560).LayerScope, obj5);
+  obj4.children = closure_9(current(7563).LayerScope, obj5);
   return closure_9(closure_5, obj4);
 });

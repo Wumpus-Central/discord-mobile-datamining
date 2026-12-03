@@ -1,11 +1,11 @@
 // discord_app/design/components/DragAndDrop/native/SortableDragPreview.native.tsx
-import _mod1656 from "../../../../../_runtime/metro/01656__.js";
-import _mod1709 from "../../../../../_runtime/metro/01709__.js";
+import _mod1657 from "../../../../../_runtime/metro/01657__.js";
+import _mod1710 from "../../../../../_runtime/metro/01710__.js";
 import spring_spring from "../../../animation/reanimated/spring/spring.tsx";
 import SortableListContext from "SortableListContext.native.tsx";
 import noop from "../../../../../_runtime/metro/00019__.js";
 
-const _modDef1656 = _mod1656;
+const _modDef1657 = _mod1657;
 
 require = fn;
 const jsx = fn(21).jsx;
@@ -23,7 +23,7 @@ export function SortableDragPreview(children) {
   const sortableListContext = SortableListContext.useSortableListContext();
   ({ gestureState, dragRegion, dragSource, dropPosition, scrollPosition, handleGestureEndCleanup } =
     sortableListContext);
-  const sharedValue = _mod1656.useSharedValue({ top: 0, left: 0, height: 0, width: 0 });
+  const sharedValue = _mod1657.useSharedValue({ top: 0, left: 0, height: 0, width: 0 });
   items = [
     _undefined3,
     gestureState,
@@ -35,7 +35,7 @@ export function SortableDragPreview(children) {
     spring_spring.withSpring,
     _undefined2,
     _undefined5,
-    _mod1709.scheduleOnRN,
+    _mod1710.scheduleOnRN,
     handleGestureEndCleanup,
   ];
   c0 = undefined;
@@ -204,6 +204,6 @@ export function SortableDragPreview(children) {
   SortableDragPreviewNativeTsx2.__closure = items1;
   SortableDragPreviewNativeTsx2.__workletHash = 14787216062451;
   SortableDragPreviewNativeTsx2.__initData = tmp4;
-  const style = _mod1656.useAnimatedStyle(SortableDragPreviewNativeTsx2);
-  return jsx(_modDef1656.View, { style, children: children.children });
+  const style = _mod1657.useAnimatedStyle(SortableDragPreviewNativeTsx2);
+  return jsx(_modDef1657.View, { style, children: children.children });
 }

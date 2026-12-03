@@ -751,8 +751,8 @@ function AddMembers(guildId) {
 }
 get_ActivityIndicator = fn(17);
 ({ ScrollView: hasOwnProperty, View: closure_6 } = get_ActivityIndicator);
-const isGuildVocalChannelType = fn(5004).isGuildVocalChannelType;
-let isGuildOwner = fn(5018).isGuildOwner;
+const isGuildVocalChannelType = fn(5007).isGuildVocalChannelType;
+let isGuildOwner = fn(5021).isGuildOwner;
 const Constants = fn(1071);
 const ChannelTypes = Constants.ChannelTypes;
 ({
@@ -761,10 +761,10 @@ const ChannelTypes = Constants.ChannelTypes;
   AnalyticEvents: closure_17,
   HelpdeskArticles: closure_18,
 } = Constants);
-const RowType = fn(7908).RowType;
+const RowType = fn(7912).RowType;
 const jsxProd = fn(21);
 ({ jsx: closure_20, Fragment: closure_21, jsxs: closure_22 } = jsxProd);
-const createStyles = fn(5151);
+const createStyles = fn(5154);
 let obj2 = {
   addMembersContainer: { backgroundColor: nativeDefault.colors.BACKGROUND_BASE_LOW, flex: 1 },
   errorMessage: { marginBottom: 0 },
@@ -774,34 +774,34 @@ let obj2 = {
 createStyles.createStyles(obj2);
 let obj4 = {};
 let obj3 = { backgroundColor: nativeDefault.colors.BACKGROUND_BASE_LOW, flex: 1 };
-obj4[ChannelTypes.GUILD_TEXT] = { IconComponent: fn(6705).TextIcon };
-let obj5 = { IconComponent: fn(6705).TextIcon };
-obj4[ChannelTypes.GUILD_FORUM] = { IconComponent: fn(6713).ForumIcon };
-let obj6 = { IconComponent: fn(6713).ForumIcon };
-obj4[ChannelTypes.GUILD_VOICE] = { IconComponent: fn(6726).VoiceNormalIcon };
-let obj7 = { IconComponent: fn(6726).VoiceNormalIcon };
-obj4[ChannelTypes.GUILD_STAGE_VOICE] = { IconComponent: fn(6722).StageIcon };
-let obj8 = { IconComponent: fn(6722).StageIcon };
-obj4[ChannelTypes.GUILD_ANNOUNCEMENT] = { IconComponent: fn(6719).AnnouncementsIcon };
-let obj9 = { IconComponent: fn(6719).AnnouncementsIcon };
-obj4[ChannelTypes.GUILD_MEDIA] = { IconComponent: fn(6712).ImageIcon };
-let obj10 = { IconComponent: fn(6712).ImageIcon };
-obj4[ChannelTypes.GUILD_APP] = { IconComponent: fn(6731).AppsIcon };
+obj4[ChannelTypes.GUILD_TEXT] = { IconComponent: fn(6708).TextIcon };
+let obj5 = { IconComponent: fn(6708).TextIcon };
+obj4[ChannelTypes.GUILD_FORUM] = { IconComponent: fn(6716).ForumIcon };
+let obj6 = { IconComponent: fn(6716).ForumIcon };
+obj4[ChannelTypes.GUILD_VOICE] = { IconComponent: fn(6729).VoiceNormalIcon };
+let obj7 = { IconComponent: fn(6729).VoiceNormalIcon };
+obj4[ChannelTypes.GUILD_STAGE_VOICE] = { IconComponent: fn(6725).StageIcon };
+let obj8 = { IconComponent: fn(6725).StageIcon };
+obj4[ChannelTypes.GUILD_ANNOUNCEMENT] = { IconComponent: fn(6722).AnnouncementsIcon };
+let obj9 = { IconComponent: fn(6722).AnnouncementsIcon };
+obj4[ChannelTypes.GUILD_MEDIA] = { IconComponent: fn(6715).ImageIcon };
+let obj10 = { IconComponent: fn(6715).ImageIcon };
+obj4[ChannelTypes.GUILD_APP] = { IconComponent: fn(6734).AppsIcon };
 let obj12 = {};
-let obj11 = { IconComponent: fn(6731).AppsIcon };
-obj12[ChannelTypes.GUILD_TEXT] = { IconComponent: fn(6703).TextLockIcon };
-let obj13 = { IconComponent: fn(6703).TextLockIcon };
-obj12[ChannelTypes.GUILD_FORUM] = { IconComponent: fn(6711).ForumLockIcon };
-let obj14 = { IconComponent: fn(6711).ForumLockIcon };
-obj12[ChannelTypes.GUILD_VOICE] = { IconComponent: fn(6723).VoiceLockIcon };
-let obj15 = { IconComponent: fn(6723).VoiceLockIcon };
-obj12[ChannelTypes.GUILD_STAGE_VOICE] = { IconComponent: fn(6721).StageLockIcon };
-let obj16 = { IconComponent: fn(6721).StageLockIcon };
-obj12[ChannelTypes.GUILD_ANNOUNCEMENT] = { IconComponent: fn(6718).AnnouncementsLockIcon };
-let obj17 = { IconComponent: fn(6718).AnnouncementsLockIcon };
-obj12[ChannelTypes.GUILD_MEDIA] = { IconComponent: fn(6710).ImageLockIcon };
-let obj18 = { IconComponent: fn(6710).ImageLockIcon };
-obj12[ChannelTypes.GUILD_APP] = { IconComponent: fn(6730).AppsLockIcon };
+let obj11 = { IconComponent: fn(6734).AppsIcon };
+obj12[ChannelTypes.GUILD_TEXT] = { IconComponent: fn(6706).TextLockIcon };
+let obj13 = { IconComponent: fn(6706).TextLockIcon };
+obj12[ChannelTypes.GUILD_FORUM] = { IconComponent: fn(6714).ForumLockIcon };
+let obj14 = { IconComponent: fn(6714).ForumLockIcon };
+obj12[ChannelTypes.GUILD_VOICE] = { IconComponent: fn(6726).VoiceLockIcon };
+let obj15 = { IconComponent: fn(6726).VoiceLockIcon };
+obj12[ChannelTypes.GUILD_STAGE_VOICE] = { IconComponent: fn(6724).StageLockIcon };
+let obj16 = { IconComponent: fn(6724).StageLockIcon };
+obj12[ChannelTypes.GUILD_ANNOUNCEMENT] = { IconComponent: fn(6721).AnnouncementsLockIcon };
+let obj17 = { IconComponent: fn(6721).AnnouncementsLockIcon };
+obj12[ChannelTypes.GUILD_MEDIA] = { IconComponent: fn(6713).ImageLockIcon };
+let obj18 = { IconComponent: fn(6713).ImageLockIcon };
+obj12[ChannelTypes.GUILD_APP] = { IconComponent: fn(6733).AppsLockIcon };
 let closure_29 = { CREATE_CHANNEL: "CREATE_CHANNEL", ADD_MEMBERS: "ADD_MEMBERS", ADD_MODERATORS: "ADD_MODERATORS" };
 const size = fn(2);
 let result = size.fileFinishedImporting("components_native/CreateChannelModal.tsx");

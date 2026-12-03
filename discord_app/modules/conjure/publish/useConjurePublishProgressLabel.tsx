@@ -1,5 +1,5 @@
 // discord_app/modules/conjure/publish/useConjurePublishProgressLabel.tsx
-import _modDef4353 from "../intl/ConjureUntranslated.messages.js";
+import _modDef4356 from "../intl/ConjureUntranslated.messages.js";
 import _slicedToArray from "../../../../_runtime/metro/00032__.js";
 import noop from "../../../../_runtime/metro/00019__.js";
 import ConjurePublishStatusStore from "ConjurePublishStatusStore.tsx";
@@ -8,14 +8,14 @@ const require = globalThis.__r;
 
 const require = fn;
 let obj = {
-  preparing: _modDef4353.GQeas1,
-  approval: _modDef4353["TkHHD+"],
-  approved_by_grant: _modDef4353["9+kNt8"],
-  setup: _modDef4353["F+AxgM"],
-  build: _modDef4353.oQeMIy,
-  deploy: _modDef4353.LqZvZ2,
-  discord: _modDef4353.LFcGAT,
-  activating: _modDef4353.ff1Fq1,
+  preparing: _modDef4356.GQeas1,
+  approval: _modDef4356["TkHHD+"],
+  approved_by_grant: _modDef4356["9+kNt8"],
+  setup: _modDef4356["F+AxgM"],
+  build: _modDef4356.oQeMIy,
+  deploy: _modDef4356.LqZvZ2,
+  discord: _modDef4356.LFcGAT,
+  activating: _modDef4356.ff1Fq1,
 };
 const size = fn(2);
 const result = size.fileFinishedImporting("modules/conjure/publish/useConjurePublishProgressLabel.tsx");
@@ -53,7 +53,7 @@ export default function useConjurePublishProgressLabel(arg0) {
     const intl2 = tmp(1112).intl;
     obj2.action = intl2.string(obj[stateFromStores.stage]);
     obj2.detail = tmp(10640).formatElapsed(tmp4[0] - stateFromStores.stageStartedAt);
-    formatToPlainStringResult = intl.formatToPlainString(stateFromStores(4353)["ndkR+x"], obj2);
+    formatToPlainStringResult = intl.formatToPlainString(stateFromStores(4356)["ndkR+x"], obj2);
     const tmpResult = tmp(10640);
   }
   return formatToPlainStringResult;

@@ -6,7 +6,7 @@ import useWindowDimensionsDefault from "../../../screen/useWindowDimensions.nati
 import AppAnalyticsUtils from "../../../app_analytics/AppAnalyticsUtils.tsx";
 import Text_Text from "../../../../design/components/Text/native/Text.tsx";
 import useIsWindowLargeDefault from "../../../screen/native/useIsWindowLarge.tsx";
-import _modDef8817 from "../../../../../_runtime/metro/08817__.js";
+import _modDef8820 from "../../../../../_runtime/metro/08820__.js";
 import PaginationDefault from "../../../../../_runtime/10285_Pagination.js";
 import _modDef11693 from "../../../../../_runtime/metro/11693__.js";
 import _slicedToArray from "../../../../../_runtime/metro/00032__.js";
@@ -19,7 +19,7 @@ const require = globalThis.__r;
 require = fn;
 get_ActivityIndicator = fn(17);
 ({ View: hasOwnProperty, Dimensions, ScrollView: closure_6 } = get_ActivityIndicator);
-const GuildSettingsRoleConstants = fn(20295);
+const GuildSettingsRoleConstants = fn(20665);
 ({
   PermissionTemplateTypes: closure_9,
   PermissionTemplates: closure_10,
@@ -30,7 +30,7 @@ const Constants = fn(1071);
 const jsxProd = fn(21);
 ({ jsx: closure_14, jsxs: closure_15 } = jsxProd);
 let width = Dimensions.get("window").width;
-const createStyles = fn(5151);
+const createStyles = fn(5154);
 let obj2 = {
   container: { backgroundColor: nativeDefault.colors.BACKGROUND_BASE_LOWER, flex: 1 },
   carousel: { flex: 1 },
@@ -132,10 +132,10 @@ export default function GuildSettingsRoleTemplate(arg0) {
   }, items);
   let items1 = [
     closure_18,
-    require("../../../../../_runtime/metro/01656__.js").interpolate,
+    require("../../../../../_runtime/metro/01657__.js").interpolate,
     tmp10,
     bound,
-    require("../../../../../_runtime/metro/01656__.js").Extrapolation,
+    require("../../../../../_runtime/metro/01657__.js").Extrapolation,
     num,
   ];
   _require = undefined;
@@ -190,7 +190,7 @@ export default function GuildSettingsRoleTemplate(arg0) {
     accessible: false,
     accessibilityElementsHidden: true,
     importantForAccessibility: "no-hide-descendants",
-    children: closure_14(_modDef8817, {
+    children: closure_14(_modDef8820, {
       maximumValue: values.length - 1,
       minimumTrackTintColor: values[value].color,
       minimumValue: constants.COSMETIC,

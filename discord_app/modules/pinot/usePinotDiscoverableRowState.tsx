@@ -9,7 +9,7 @@ require = fn;
 function getPinotDiscoverableRowState(guild) {
   guild = guild.guild;
   ({ flags, isPrivate, canManageGuild } = guild);
-  const values = Object.values(guild(9113).PINOT_FEATURES);
+  const values = Object.values(guild(9116).PINOT_FEATURES);
   const reduced = values.reduce((acc, channelFlag) => {
     let tmp = acc;
     if (!obj.isPinotFeatureEnabled(guild, channelFlag)) {
@@ -19,7 +19,7 @@ function getPinotDiscoverableRowState(guild) {
   }, 0);
   if (!(reduced & PinotChannelFlags.SWP_CHANNEL_SUMMARIES_EXCLUDED)) {
     if (tmp7) {
-      let SUMMARIES = tmp(9093).PinotDiscoverableOption.ALL_CONTENT;
+      let SUMMARIES = tmp(9096).PinotDiscoverableOption.ALL_CONTENT;
     }
     if (0 === tmp4[SUMMARIES].length) {
       obj = { kind: "hidden" };
@@ -28,11 +28,11 @@ function getPinotDiscoverableRowState(guild) {
     } else {
       if (!((flags | reduced) & PinotChannelFlags.SWP_CHANNEL_SUMMARIES_EXCLUDED)) {
         if (tmp10) {
-          let SUMMARIES2 = tmp(9093).PinotDiscoverableOption.ALL_CONTENT;
+          let SUMMARIES2 = tmp(9096).PinotDiscoverableOption.ALL_CONTENT;
         }
         obj = { kind: "select", value: SUMMARIES2, options: arr2, serverFlags: reduced, readOnly: !canManageGuild };
       }
-      const PinotDiscoverableOption2 = tmp(9093).PinotDiscoverableOption;
+      const PinotDiscoverableOption2 = tmp(9096).PinotDiscoverableOption;
       if (!((flags | reduced) & PinotChannelFlags.SWP_CHANNEL_SUMMARIES_EXCLUDED)) {
         SUMMARIES2 = PinotDiscoverableOption2.SUMMARIES;
       } else {
@@ -41,28 +41,28 @@ function getPinotDiscoverableRowState(guild) {
     }
     return obj;
   }
-  const PinotDiscoverableOption = tmp(9093).PinotDiscoverableOption;
+  const PinotDiscoverableOption = tmp(9096).PinotDiscoverableOption;
   if (!(reduced & PinotChannelFlags.SWP_CHANNEL_SUMMARIES_EXCLUDED)) {
     SUMMARIES = PinotDiscoverableOption.SUMMARIES;
   } else {
     SUMMARIES = tmp7 ? PinotDiscoverableOption.MESSAGES : PinotDiscoverableOption.NONE;
   }
 }
-const PinotChannelFlags = fn(9094).PinotChannelFlags;
+const PinotChannelFlags = fn(9097).PinotChannelFlags;
 const Permissions = fn(1071).Permissions;
 let obj = {};
 let items = [
-  fn(9093).PinotDiscoverableOption.ALL_CONTENT,
-  fn(9093).PinotDiscoverableOption.SUMMARIES,
-  fn(9093).PinotDiscoverableOption.MESSAGES,
-  fn(9093).PinotDiscoverableOption.NONE,
+  fn(9096).PinotDiscoverableOption.ALL_CONTENT,
+  fn(9096).PinotDiscoverableOption.SUMMARIES,
+  fn(9096).PinotDiscoverableOption.MESSAGES,
+  fn(9096).PinotDiscoverableOption.NONE,
 ];
-obj[fn(9093).PinotDiscoverableOption.ALL_CONTENT] = items;
-let items1 = [fn(9093).PinotDiscoverableOption.SUMMARIES, fn(9093).PinotDiscoverableOption.NONE];
-obj[fn(9093).PinotDiscoverableOption.SUMMARIES] = items1;
-const items2 = [fn(9093).PinotDiscoverableOption.MESSAGES, fn(9093).PinotDiscoverableOption.NONE];
-obj[fn(9093).PinotDiscoverableOption.MESSAGES] = items2;
-obj[fn(9093).PinotDiscoverableOption.NONE] = [];
+obj[fn(9096).PinotDiscoverableOption.ALL_CONTENT] = items;
+let items1 = [fn(9096).PinotDiscoverableOption.SUMMARIES, fn(9096).PinotDiscoverableOption.NONE];
+obj[fn(9096).PinotDiscoverableOption.SUMMARIES] = items1;
+const items2 = [fn(9096).PinotDiscoverableOption.MESSAGES, fn(9096).PinotDiscoverableOption.NONE];
+obj[fn(9096).PinotDiscoverableOption.MESSAGES] = items2;
+obj[fn(9096).PinotDiscoverableOption.NONE] = [];
 const size = fn(2);
 const result = size.fileFinishedImporting("modules/pinot/usePinotDiscoverableRowState.tsx");
 

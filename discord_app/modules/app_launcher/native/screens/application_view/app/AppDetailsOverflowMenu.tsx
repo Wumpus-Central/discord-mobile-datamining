@@ -13,10 +13,10 @@ const result = size.fileFinishedImporting(
 export default function AppDetailsOverflowMenu(application) {
   application = application.application;
   const onAddAppMenuClick = application.onAddAppMenuClick;
-  dependencyMap = application(11989).getInstallAppProps(application);
-  let obj = application(11989);
-  const tmp3 = onAddAppMenuClick(12855);
-  let tmp3Result = tmp3(application(11989).getInstallableApplication(application));
+  dependencyMap = application(11991).getInstallAppProps(application);
+  let obj = application(11991);
+  const tmp3 = onAddAppMenuClick(12848);
+  let tmp3Result = tmp3(application(11991).getInstallableApplication(application));
   if (tmp3Result) {
     tmp3Result = null != onAddAppMenuClick;
   }
@@ -28,10 +28,10 @@ export default function AppDetailsOverflowMenu(application) {
     obj3.action = function action() {
       return onAddAppMenuClick({ installAppProps });
     };
-    obj3.IconComponent = tmp(12856).CirclePlusIcon;
+    obj3.IconComponent = tmp(12849).CirclePlusIcon;
     items.push(obj3);
   }
-  const DeveloperMode = tmp(4976).DeveloperMode;
+  const DeveloperMode = tmp(4979).DeveloperMode;
   if (DeveloperMode.getSetting()) {
     const obj4 = { label: null, action: null, IconComponent: null };
     const intl2 = tmp(1112).intl;
@@ -40,7 +40,7 @@ export default function AppDetailsOverflowMenu(application) {
       ClipboardUtils.copy(application.id);
       ToastUtils.presentIdCopied();
     };
-    obj4.IconComponent = tmp(11227).IdIcon;
+    obj4.IconComponent = tmp(11231).IdIcon;
     items.push(obj4);
   }
   let tmp8 = null;
@@ -67,7 +67,7 @@ export default function AppDetailsOverflowMenu(application) {
         });
       },
     };
-    tmp8 = jsx(tmp(9926).ContextMenu, {
+    tmp8 = jsx(tmp(9927).ContextMenu, {
       items,
       children(ref) {
         const merged = Object.assign(ref, Object.assign({ ref: 0 }));

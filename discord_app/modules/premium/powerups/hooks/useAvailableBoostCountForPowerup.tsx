@@ -6,7 +6,7 @@ import GuildPowerupsStore from "../GuildPowerupsStore.tsx";
 const require = globalThis.__r;
 
 const require = fn;
-const GuildPowerupsConstants = fn(8415);
+const GuildPowerupsConstants = fn(8419);
 ({
   GuildPowerupType: closure_6,
   POWERUPS_INCLUDED_IN_LEVEL: metroImportDefault,

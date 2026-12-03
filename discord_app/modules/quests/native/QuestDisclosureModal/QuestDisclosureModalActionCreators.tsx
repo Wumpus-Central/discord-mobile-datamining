@@ -1,5 +1,5 @@
 // discord_app/modules/quests/native/QuestDisclosureModal/QuestDisclosureModalActionCreators.tsx
-import asyncRequireImpl from "../../../../../_runtime/02122_asyncRequireImpl.js";
+import asyncRequireImpl from "../../../../../_runtime/02123_asyncRequireImpl.js";
 import ModalActionCreatorsDefault from "../../../../actions/ModalActionCreators.tsx";
 import AdCreativeType from "../../../../../discord_common/js/shared/shared-constants/AdCreativeType.tsx";
 import captureAdUserAction from "../../../ads/analytics/captureAdUserAction.tsx";
@@ -65,8 +65,8 @@ export default {
     const obj9 = {};
     const merged1 = Object.assign(tmp6);
     obj9.isTargetedDisclosure = isTargetedDisclosure.isTargetedDisclosure;
-    obj4.pushLazy(asyncRequireImpl(16881, dependencyMap.paths), obj9, QUEST_DISCLOSURE_MODAL);
-    const tmp5 = asyncRequireImpl(16881, dependencyMap.paths);
+    obj4.pushLazy(asyncRequireImpl(16938, dependencyMap.paths), obj9, QUEST_DISCLOSURE_MODAL);
+    const tmp5 = asyncRequireImpl(16938, dependencyMap.paths);
   },
   hideModal() {
     ModalActionCreatorsDefault.popWithKey(QUEST_DISCLOSURE_MODAL);

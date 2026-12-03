@@ -5,10 +5,10 @@ import PollTextUtils from "../../../../polls/PollTextUtils.tsx";
 import parsePollResultSystemMessageEmbedDefault from "../../../../polls/parsePollResultSystemMessageEmbed.tsx";
 import size from "../../../../../../_runtime/metro/00002__.js";
 
-const AvatarUtilsDefault = getEmojiURL(1414);
-const UnicodeEmojisDefault = getEmojiURL(5097);
-const formatUsernameOnClickDefault = getEmojiURL(8363);
-const createCommonMessageDefault = getEmojiURL(8365);
+const AvatarUtilsDefault = getEmojiURL(1415);
+const UnicodeEmojisDefault = getEmojiURL(5100);
+const formatUsernameOnClickDefault = getEmojiURL(8367);
+const createCommonMessageDefault = getEmojiURL(8369);
 const EMOJI_URL_BASE_SIZE = EmojiConstants.EMOJI_URL_BASE_SIZE;
 const result = size.fileFinishedImporting(
   "modules/messages/native/renderer/system_messages/PollResultSystemMessage.tsx",
@@ -61,7 +61,7 @@ export function createPollResultSystemMessage(message) {
           items = [];
           let id = tmp.victorEmoji;
           if (null == id) {
-            const parsePollMarkupResult = v9dPxsm(8457).parsePollMarkup(tmp.victorAnswerText, false);
+            const parsePollMarkupResult = v9dPxsm(8461).parsePollMarkup(tmp.victorAnswerText, false);
             if (null != parsePollMarkupResult) {
               const push = items.push;
               const _Array = Array;
@@ -81,7 +81,7 @@ export function createPollResultSystemMessage(message) {
             obj7.answerHook = () => obj8;
             obj7.percentage = messageAuthorWithProcessedColor;
             formatToPartsResult = intl.formatToParts(v9dPxsm(1112).t.zFwIxC, obj7);
-            const v9dPxsmResult = v9dPxsm(8457);
+            const v9dPxsmResult = v9dPxsm(8461);
           } else {
             if (null != id.id) {
               const obj10 = { id: null, type: "customEmoji", alt: null, src: null, frozenSrc: null };

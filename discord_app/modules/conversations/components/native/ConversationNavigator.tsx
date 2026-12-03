@@ -3,6 +3,7 @@ import nativeDefault from "../../../../../discord_common/js/packages/tokens/nati
 import RootNavigationRef from "../../../main_tabs_v2/RootNavigationRef.native.tsx";
 import useSelectedConversationDefault from "../../useSelectedConversation.tsx";
 import ConversationsActionCreators from "../../ConversationsActionCreators.tsx";
+import AppFrameContainerDefault from "../../../main_tabs_v2/native/AppFrameContainer.tsx";
 import _slicedToArray from "../../../../../_runtime/metro/00032__.js";
 import noop from "../../../../../_runtime/metro/00019__.js";
 import SelectedConversationStore from "../../SelectedConversationStore.tsx";
@@ -43,26 +44,27 @@ export default function ConversationNavigator(route) {
     initialRouteName: null,
     children: null,
   };
+  let obj = require("Navigator");
   if (null != first) {
-    let LIST = tmp(11722).ConversationNavigatorScreens.FOCUS;
+    let LIST = tmp(11724).ConversationNavigatorScreens.FOCUS;
   } else {
-    LIST = tmp(11722).ConversationNavigatorScreens.LIST;
+    LIST = tmp(11724).ConversationNavigatorScreens.LIST;
   }
   obj2.initialRouteName = LIST;
-  let obj = require("Navigator");
+  const tmp6 = AppFrameContainerDefault;
   items = [
     closure_6(Navigator.Screen, {
       initialParams: { channelId, guildId },
       name: require("ConversationNavigatorUtils").ConversationNavigatorScreens.LIST,
       options(arg0) {
         ({ route, navigation } = arg0);
-        const obj = closure_0(11723);
+        const obj = closure_0(11725);
         return obj.conversationNavigatorListHeaderOptions(route, navigation, {
           backgroundColor: nativeDefault.colors.MOBILE_ACTIONSHEET_BACKGROUND,
         });
       },
       getComponent() {
-        return closure_0(11729).default;
+        return closure_0(11731).default;
       },
     }),
   ];
@@ -72,26 +74,28 @@ export default function ConversationNavigator(route) {
     options: null,
     getComponent: null,
   };
-  let tmp8;
+  let tmp9;
   if (null != first) {
     const obj5 = { channelId, guildId };
     const merged = Object.assign(first);
-    tmp8 = obj5;
+    tmp9 = obj5;
   }
-  obj4.initialParams = tmp8;
+  const obj6 = { children: null };
+  obj4.initialParams = tmp9;
   obj4.options = function options(arg0) {
     ({ route, navigation } = arg0);
-    const obj = closure_0(11723);
+    const obj = closure_0(11725);
     return obj.conversationNavigatorFocusHeaderOptions(route, navigation, {
       backgroundColor: nativeDefault.colors.MOBILE_ACTIONSHEET_BACKGROUND,
     });
   };
   obj4.getComponent = function getComponent() {
-    return closure_0(11735).default;
+    return closure_0(11737).default;
   };
   items[1] = closure_6(Navigator.Screen, obj4);
   obj2.children = items;
-  return closure_7(Navigator.Navigator, obj2);
+  obj6.children = closure_7(Navigator.Navigator, obj2);
+  return closure_6(tmp6, obj6);
 }
 export function openConversationNavigator(focusSelectedConversation) {
   let flag = focusSelectedConversation.focusSelectedConversation;

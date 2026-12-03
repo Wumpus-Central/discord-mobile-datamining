@@ -4,7 +4,7 @@ import util from "../../../intl/index.native.tsx";
 import SendMessageIcon from "../../../design/components/Icon/native/redesign/generated/SendMessageIcon.tsx";
 import ClockIcon from "../../../design/components/Icon/native/redesign/generated/ClockIcon.tsx";
 import CircleXIcon from "../../../design/components/Icon/native/redesign/generated/CircleXIcon.tsx";
-import _modDef7810 from "../../../../_runtime/metro/07810__.js";
+import _modDef7814 from "../../../../_runtime/metro/07814__.js";
 import IconButton from "../../../design/components/Button/native/IconButton.native.tsx";
 import ScheduledMessagesUtils from "ScheduledMessagesUtils.native.tsx";
 import PencilIcon from "../../../design/components/Icon/native/redesign/generated/PencilIcon.tsx";
@@ -65,7 +65,7 @@ export default function ScheduledMessageCardActionButtons(arg0) {
       obj.accessibilityLabel = intl.string(util.t.sHmiIC);
       obj.size = "sm";
       obj.disabled = disabled;
-      obj.icon = _modDef7810;
+      obj.icon = _modDef7814;
       return jsx(IconButton.IconButton, { ref: ref.ref });
     },
   });

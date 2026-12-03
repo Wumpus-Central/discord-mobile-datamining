@@ -83,9 +83,9 @@ let cooldownExpirationTimestamps = {
   userOffersLastFetchedAtDate: "isArray",
   userTrialOffers: {},
   userDiscountOffers: {},
-  userDiscounts: "\u{1F1F2}\u{1F1FA}",
+  userDiscounts: "\u{1F1F3}\u{1F1EA}",
   isFetching: 6,
-  lastFetchSuccessful: 1508,
+  lastFetchSuccessful: 1527,
   shouldTriggerOffer: "TRANSPARENT",
   cooldownExpirationTimestamps: {
     [OfferTriggerTypes.CHANNEL_OPENED]: 0,

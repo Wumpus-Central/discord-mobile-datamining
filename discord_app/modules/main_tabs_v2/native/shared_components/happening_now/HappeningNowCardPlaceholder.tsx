@@ -1,7 +1,7 @@
 // discord_app/modules/main_tabs_v2/native/shared_components/happening_now/HappeningNowCardPlaceholder.tsx
 import nativeDefault from "../../../../../../discord_common/js/packages/tokens/native.tsx";
-import _mod1656 from "../../../../../../_runtime/metro/01656__.js";
-import _mod1709 from "../../../../../../_runtime/metro/01709__.js";
+import _mod1657 from "../../../../../../_runtime/metro/01657__.js";
+import _mod1710 from "../../../../../../_runtime/metro/01710__.js";
 import timing_timing from "../../../../../design/animation/reanimated/timing/timing.tsx";
 import noop from "../../../../../../_runtime/metro/00019__.js";
 
@@ -9,10 +9,10 @@ const require = globalThis.__r;
 
 require = fn;
 const View = fn(17).View;
-const HAPPENING_NOW_CONTENT_HEIGHT = fn(17090).HAPPENING_NOW_CONTENT_HEIGHT;
+const HAPPENING_NOW_CONTENT_HEIGHT = fn(17147).HAPPENING_NOW_CONTENT_HEIGHT;
 const jsxProd = fn(21);
 ({ jsx: hasOwnProperty, jsxs: closure_6 } = jsxProd);
-const createStyles = fn(5151);
+const createStyles = fn(5154);
 let obj2 = {
   placeholderContainer: { flexDirection: "row", alignItems: "center" },
   placeholderIcon: null,
@@ -54,10 +54,10 @@ export function HappeningNowCardPlaceholder(panelVariant) {
   _require = 1000;
   importDefault = 0.6;
   let sharedValue;
-  sharedValue = require("../../../../../../_runtime/metro/01656__.js").useSharedValue(0.3);
+  sharedValue = require("../../../../../../_runtime/metro/01657__.js").useSharedValue(0.3);
   items = [sharedValue, 1000, 0.6];
   const effect = noop.useEffect(() => {
-    items = [closure_8, sharedValue, _mod1656.withRepeat, timing_timing.withTiming, c1, c0, _mod1656.Easing];
+    items = [closure_8, sharedValue, _mod1657.withRepeat, timing_timing.withTiming, c1, c0, _mod1657.Easing];
     c0 = undefined;
     c1 = undefined;
     c2 = undefined;
@@ -76,9 +76,9 @@ export function HappeningNowCardPlaceholder(panelVariant) {
     HappeningNowCardPlaceholderTsx1.__closure = items1;
     HappeningNowCardPlaceholderTsx1.__workletHash = 2445184542345;
     HappeningNowCardPlaceholderTsx1.__initData = tmp;
-    _mod1709.scheduleOnUI(HappeningNowCardPlaceholderTsx1);
+    _mod1710.scheduleOnUI(HappeningNowCardPlaceholderTsx1);
   }, items);
-  const obj = require("../../../../../../_runtime/metro/01656__.js");
+  const obj = require("../../../../../../_runtime/metro/01657__.js");
   let items1 = [closure_9, sharedValue];
   _require = undefined;
   [tmp5, tmp6] = items1;
@@ -92,11 +92,11 @@ export function HappeningNowCardPlaceholder(panelVariant) {
   HappeningNowCardPlaceholderTsx2.__closure = items2;
   HappeningNowCardPlaceholderTsx2.__workletHash = 8479372261668;
   HappeningNowCardPlaceholderTsx2.__initData = tmp5;
-  const animatedStyle = require("../../../../../../_runtime/metro/01656__.js").useAnimatedStyle(
+  const animatedStyle = require("../../../../../../_runtime/metro/01657__.js").useAnimatedStyle(
     HappeningNowCardPlaceholderTsx2,
   );
   let str = "medium";
-  const obj2 = require("../../../../../../_runtime/metro/01656__.js");
+  const obj2 = require("../../../../../../_runtime/metro/01657__.js");
   const tmp9 = importDefault;
   if (panelVariant.fullWidth) {
     str = "full";

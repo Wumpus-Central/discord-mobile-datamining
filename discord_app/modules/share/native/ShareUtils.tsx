@@ -15,7 +15,7 @@ let closure_6 = async function _sendShareMessage(arg0) {
       let obj2 = { value, done: true };
       return obj2;
     } else {
-      return { value: "JSON", done: "JSON" };
+      return { value: "JSON", done: null };
     }
   } else {
     try {
@@ -59,12 +59,12 @@ let closure_6 = async function _sendShareMessage(arg0) {
               originalUri: uri.uri,
               mimeType: uri.mimeType,
               filename: uri.name,
-              platform: closure_0(6475).UploadPlatform.REACT_NATIVE,
+              platform: closure_0(6477).UploadPlatform.REACT_NATIVE,
               width: uri.width,
               height: uri.height,
               preTranscodeSourceSize: uri.originalSize,
             };
-            const cloudUpload = new closure_0(6473).CloudUpload(size, guildId.id);
+            const cloudUpload = new closure_0(6475).CloudUpload(size, guildId.id);
             return cloudUpload;
           });
           c1 = closure_130_2;
@@ -87,10 +87,10 @@ let closure_6 = async function _sendShareMessage(arg0) {
               const obj = { uploadError: { file, guildId: guildId.getGuildId(), code, reason } };
               closure_1_6.reject(obj);
               const obj2 = { file, guildId: guildId.getGuildId(), code, reason };
-              guildId(9876).setUploads({ channelId, uploads, draftType: uploads.ChannelMessage, resetState: true });
-              const obj3 = guildId(9876);
+              guildId(9877).setUploads({ channelId, uploads, draftType: uploads.ChannelMessage, resetState: true });
+              const obj3 = guildId(9877);
               const obj4 = { channelId, uploads, draftType: uploads.ChannelMessage, resetState: true };
-              guildId(8195).saveDraft(channelId, dependencyMap, uploads.ChannelMessage);
+              guildId(8199).saveDraft(channelId, dependencyMap, uploads.ChannelMessage);
             },
           };
           c4 = 2;
@@ -117,14 +117,14 @@ let closure_6 = async function _sendShareMessage(arg0) {
     }
   }
 };
-const DraftType = fn(8172).DraftType;
-const MessageSendLocation = fn(5156).MessageSendLocation;
+const DraftType = fn(8176).DraftType;
+const MessageSendLocation = fn(5159).MessageSendLocation;
 let size = fn(2);
 const result = size.fileFinishedImporting("modules/share/native/ShareUtils.tsx");
 
-export function showInformationToast(intl3) {
-  const obj2 = { text: intl3, icon: null };
-  const combined = "INFORMATION_TOAST-" + intl3;
+export function showInformationToast(intl) {
+  const obj2 = { text: intl, icon: null };
+  const combined = "INFORMATION_TOAST-" + intl;
   obj2.icon = CircleInformationIcon.CircleInformationIcon;
   ToastActionCreatorsDefault.open(combined, obj2);
 }

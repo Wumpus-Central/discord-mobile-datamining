@@ -50,9 +50,9 @@ export default function useConjureIncompleteAppNotice(arg0) {
     if (tmp7[0] !== arg0) {
       const intl = require("util").intl;
       if ("channel" === missingSurface) {
-        let Lm7IRC = tmp(4353)["1cm4fj"];
+        let Lm7IRC = tmp(4356)["1cm4fj"];
       } else {
-        Lm7IRC = tmp(4353).Lm7IRC;
+        Lm7IRC = tmp(4356).Lm7IRC;
       }
       let str2 = stateFromStores;
       if (stateFromStores == null) {

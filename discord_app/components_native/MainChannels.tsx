@@ -1,13 +1,13 @@
 // discord_app/components_native/MainChannels.tsx
 import nativeDefault from "../../discord_common/js/packages/tokens/native.tsx";
 import useSafeAreaInsetsDefault from "../modules/safe_area/useSafeAreaInsets.native.tsx";
-import _modDef1656 from "../../_runtime/metro/01656__.js";
+import _modDef1657 from "../../_runtime/metro/01657__.js";
 import useChatLayoutDefault from "../modules/chat/native/useChatLayout.tsx";
 import useRefValueDefault from "../hooks/useRefValue.tsx";
 import LayerScope from "../design/components/Layers/native/LayerScope.native.tsx";
 import StartupProfiler from "../modules/app_startup/StartupProfiler.tsx";
-import HomeDrawerExperiment from "../modules/home_drawer/native/HomeDrawerExperiment.tsx";
 import useAppFrameDefault from "../modules/main_tabs_v2/native/useAppFrame.tsx";
+import HomeDrawerExperiment from "../modules/home_drawer/native/HomeDrawerExperiment.tsx";
 import isJankScreenReportingEnabled from "../modules/jank_stats/native/isJankScreenReportingEnabled.tsx";
 import getJankScreenName from "../modules/jank_stats/native/getJankScreenName.tsx";
 import JankSlidingSurfaceReporterDefault from "../modules/jank_stats/native/JankSlidingSurfaceReporter.native.tsx";
@@ -99,7 +99,7 @@ function LeftPanelContent(panelStyles) {
     const items7 = [memo, panelStyles];
     obj7.style = items7;
     obj7.children = tmp15Result;
-    tmp16Result2 = closure_1_11(_modDef1656.View, obj7);
+    tmp16Result2 = closure_1_11(_modDef1657.View, obj7);
   }
   items6[1] = tmp16Result2;
   obj5.children = application_id(LayerScope.LayerScope, { children: items6 });
@@ -145,10 +145,10 @@ get_ActivityIndicator = fn(17);
 ({ View: hasOwnProperty, StyleSheet: closure_6 } = get_ActivityIndicator);
 const Constants = fn(1071);
 ({ DM_WIDTH: closure_8, ME: closure_9 } = Constants);
-const HOME_DRAWER_SCREEN = fn(17916).HOME_DRAWER_SCREEN;
+const HOME_DRAWER_SCREEN = fn(17970).HOME_DRAWER_SCREEN;
 const jsxProd = fn(21);
 ({ jsx: closure_11, jsxs: closure_12, Fragment: map1 } = jsxProd);
-const createStyles = fn(5151);
+const createStyles = fn(5154);
 let closure_14 = createStyles.createStyles(() => {
   let flag = arg0;
   if (arg0 === undefined) {

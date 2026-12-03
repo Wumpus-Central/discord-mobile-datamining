@@ -1,8 +1,8 @@
 // discord_app/modules/conjure/history/native/ConjureHistorySheet.tsx
 import nativeDefault from "../../../../../discord_common/js/packages/tokens/native.tsx";
 import util from "../../../../intl/index.native.tsx";
-import asyncRequireImpl from "../../../../../_runtime/02122_asyncRequireImpl.js";
-import _modDef4353 from "../../intl/ConjureUntranslated.messages.js";
+import asyncRequireImpl from "../../../../../_runtime/02123_asyncRequireImpl.js";
+import _modDef4356 from "../../intl/ConjureUntranslated.messages.js";
 import ActionSheetActionCreatorsDefault from "../../../action_sheet/native/ActionSheetActionCreators.tsx";
 import Stack_Stack from "../../../../design/components/Stack/native/Stack.native.tsx";
 import Text_Text from "../../../../design/components/Text/native/Text.tsx";
@@ -11,7 +11,7 @@ import ActivityIndicator_ActivityIndicator from "../../../../design/components/A
 import TableRow from "../../../../design/components/TableRow/native/TableRow.native.tsx";
 import Card from "../../../../design/components/Card/native/Card.native.tsx";
 import TableRowGroup from "../../../../design/components/TableRow/native/TableRowGroup.native.tsx";
-import _modDef7810 from "../../../../../_runtime/metro/07810__.js";
+import _modDef7814 from "../../../../../_runtime/metro/07814__.js";
 import IconButton from "../../../../design/components/Button/native/IconButton.native.tsx";
 import useMeasuredLayoutDefault from "../../../screen/native/useMeasuredLayout.tsx";
 import ContextMenu from "../../../../design/components/ContextMenu/native/ContextMenu.native.tsx";
@@ -42,7 +42,7 @@ function HistoryMessage(onRetry) {
     const obj4 = { style: tmp.centeredRow, children: null };
     const obj5 = { variant: "secondary", size: "sm", text: null, onPress: null };
     const intl = util.intl;
-    obj5.text = intl.string(_modDef4353.HOuQ9H);
+    obj5.text = intl.string(_modDef4356.HOuQ9H);
     obj5.onPress = onRetry;
     obj4.children = metroImportDefault(components_Button_Button.Button, obj5);
     tmp2Result = metroImportDefault(View, obj4);
@@ -62,15 +62,15 @@ function HistoryDayGroups(renderItem) {
   renderItem = renderItem.renderItem;
   ({ items, getMs, nowMs } = renderItem);
   let obj = { spacing: 16, children: null };
-  const obj2 = renderItem(18761);
-  obj.children = renderItem(18761).groupHistoryByDay(items, getMs, nowMs).map((label) => {
+  const obj2 = renderItem(19130);
+  obj.children = renderItem(19130).groupHistoryByDay(items, getMs, nowMs).map((label) => {
     label = label.label;
     const obj = { title: label, hasIcons: false, children: null };
     items = label.items;
     obj.children = items.map(renderItem);
     return metroImportDefault(TableRowGroup.TableRowGroup, obj, label.key);
   });
-  return closure_7(renderItem(5669).Stack, obj);
+  return closure_7(renderItem(5671).Stack, obj);
 }
 function VersionsPanel(onRetry) {
   ({ versions, previewBackups: require, restoreDisabled: importDefault, showsPublishState: dependencyMap, onRestore: asyncGeneratorStep } = onRetry);
@@ -82,9 +82,9 @@ function VersionsPanel(onRetry) {
   } else if ("failed" === versions.status) {
     let obj2 = { title: null, body: null, onRetry: null };
     let intl3 = util.intl;
-    obj2.title = intl3.string(_modDef4353.Xduqn2);
+    obj2.title = intl3.string(_modDef4356.Xduqn2);
     let intl4 = util.intl;
-    obj2.body = intl4.string(_modDef4353.TOFCh3);
+    obj2.body = intl4.string(_modDef4356.TOFCh3);
     obj2.onRetry = onRetry.onRetry;
     return closure_7(HistoryMessage, obj2);
   } else {
@@ -93,9 +93,9 @@ function VersionsPanel(onRetry) {
     if (0 === entries.length) {
       let obj3 = { title: null, body: null };
       let intl = util.intl;
-      obj3.title = intl.string(_modDef4353.MczNnb);
+      obj3.title = intl.string(_modDef4356.MczNnb);
       let intl2 = util.intl;
-      obj3.body = intl2.string(_modDef4353["8L/U2T"]);
+      obj3.body = intl2.string(_modDef4356["8L/U2T"]);
       let tmp3 = closure_7(HistoryMessage, obj3);
     } else {
       let obj = {
@@ -118,7 +118,7 @@ function VersionsPanel(onRetry) {
               if (tmp7) {
                 const obj3 = { id: "preview", label: null };
                 const intl = require("util").intl;
-                obj3.label = intl.string(disabled(4353).KVnLPd);
+                obj3.label = intl.string(disabled(4356).KVnLPd);
                 items.push(obj3);
               }
               if (tmp6) {
@@ -127,7 +127,7 @@ function VersionsPanel(onRetry) {
               if (tmp6) {
                 const obj4 = { id: "published", label: null };
                 const intl2 = require("util").intl;
-                obj4.label = intl2.string(disabled(4353).qulPhb);
+                obj4.label = intl2.string(disabled(4356).qulPhb);
                 items.push(obj4);
               }
               const obj5 = { label: versionTitleResult.short, subLabel: null, trailing: null };
@@ -143,7 +143,7 @@ function VersionsPanel(onRetry) {
               if (items.length > 0) {
                 const obj8 = { label: null, items: null, size: "xs" };
                 const intl3 = require("util").intl;
-                obj8.label = intl3.string(disabled(4353).IxKJ5y);
+                obj8.label = intl3.string(disabled(4356).IxKJ5y);
                 obj8.items = items;
                 tmp13Result3 = closure_1_7(require("TagGroup").TagGroup, obj8);
               }
@@ -156,10 +156,10 @@ function VersionsPanel(onRetry) {
                 if (false !== subject.restorable) {
                   const obj9 = { variant: "secondary", size: "sm", text: null, accessibilityLabel: null, disabled: null, onPress: null };
                   const intl4 = require("util").intl;
-                  obj9.text = intl4.string(disabled(4353)["1NAPyC"]);
+                  obj9.text = intl4.string(disabled(4356)["1NAPyC"]);
                   const intl5 = require("util").intl;
                   const obj10 = { title: versionTitleResult.short };
-                  obj9.accessibilityLabel = intl5.formatToPlainString(disabled(4353)["2KgEnm"], obj10);
+                  obj9.accessibilityLabel = intl5.formatToPlainString(disabled(4356)["2KgEnm"], obj10);
                   obj9.disabled = disabled;
                   obj9.onPress = function onPress() {
                     const obj2 = { matchingBackup: null, onConfirm: null };
@@ -204,9 +204,9 @@ function DatabaseSection(sharedDatabase) {
   } else if ("failed" === state.status) {
     let obj2 = { title: null, body: null, onRetry: null };
     let intl3 = util.intl;
-    obj2.title = intl3.string(busy(4353).Xduqn2);
+    obj2.title = intl3.string(busy(4356).Xduqn2);
     const intl4 = util.intl;
-    obj2.body = intl4.string(busy(4353)["VGh9H+"]);
+    obj2.body = intl4.string(busy(4356)["VGh9H+"]);
     obj2.onRetry = backups.retry;
     tmp24Result = _window(HistoryMessage, obj2);
     tmp13 = _window;
@@ -214,7 +214,7 @@ function DatabaseSection(sharedDatabase) {
     let obj3 = { hasIcons: false, children: null };
     let obj4 = { label: null, disabled: true };
     let intl2 = util.intl;
-    obj4.label = intl2.string(busy(4353).G2DTWl);
+    obj4.label = intl2.string(busy(4356).G2DTWl);
     obj3.children = _window(TableRow.TableRow, obj4);
     tmp24Result = _window(TableRowGroup.TableRowGroup, obj3);
     tmp13 = _window;
@@ -233,7 +233,7 @@ function DatabaseSection(sharedDatabase) {
           } else {
             items = [backupRowResult.detail, ];
             const intl = require("util").intl;
-            items[1] = intl.string(busy(4353).zPhIa9);
+            items[1] = intl.string(busy(4356).zPhIa9);
             const found = items.filter((item) => "" !== item);
             detail = found.join(" \u00B7 ");
           }
@@ -243,10 +243,10 @@ function DatabaseSection(sharedDatabase) {
           if (null != restoreToMs) {
             const obj3 = { variant: "secondary", size: "sm", text: null, accessibilityLabel: null, disabled: null, onPress: null };
             const intl2 = require("util").intl;
-            obj3.text = intl2.string(busy(4353).K3Q49G);
+            obj3.text = intl2.string(busy(4356).K3Q49G);
             const intl3 = require("util").intl;
             const obj4 = { title: backupRowResult.title };
-            obj3.accessibilityLabel = intl3.formatToPlainString(busy(4353)["hXP0m/"], obj4);
+            obj3.accessibilityLabel = intl3.formatToPlainString(busy(4356)["hXP0m/"], obj4);
             obj3.disabled = restoreToMs;
             obj3.onPress = function onPress() {
               return dependencyMap(closure_0, restoreToMs);
@@ -267,7 +267,7 @@ function DatabaseSection(sharedDatabase) {
     } else {
       const obj7 = { style: tmp.showAll, children: null };
       let intl = util.intl;
-      let tmp26Result = busy(4353);
+      let tmp26Result = busy(4356);
       const obj8 = {
         variant: "tertiary",
         size: "sm",
@@ -284,11 +284,11 @@ function DatabaseSection(sharedDatabase) {
     let tmp4Result = ConjureHistoryFormat;
   }
   const intl5 = util.intl;
-  const formatToPlainStringResult = intl5.formatToPlainString(busy(4353).tmSDLN, { database: historyDatabaseTitleResult });
+  const formatToPlainStringResult = intl5.formatToPlainString(busy(4356).tmSDLN, { database: historyDatabaseTitleResult });
   c8 = formatToPlainStringResult;
   const obj9 = { label: null, disabled: null, action: null };
   const intl6 = util.intl;
-  obj9.label = intl6.string(busy(4353).uNd2Je);
+  obj9.label = intl6.string(busy(4356).uNd2Je);
   obj9.disabled = "failed" === state.status || busy;
   obj9.action = function action() {
     return _slicedToArray(environment);
@@ -296,7 +296,7 @@ function DatabaseSection(sharedDatabase) {
   const items1 = [obj9, ];
   const obj10 = { label: null, disabled: null, action: null };
   const intl7 = util.intl;
-  obj10.label = intl7.string(busy(4353).Xi6pDt);
+  obj10.label = intl7.string(busy(4356).Xi6pDt);
   obj10.disabled = null == _window || busy;
   obj10.action = function action() {
     if (null != _window) {
@@ -315,7 +315,7 @@ function DatabaseSection(sharedDatabase) {
       align: "below",
       children(arg0) {
         ({ ref, onPress, accessibilityActions, onAccessibilityAction } = arg0);
-        return metroImportDefault(IconButton.IconButton, { ref, icon: _modDef7810, size: "sm", variant: "secondary", accessibilityLabel, accessibilityActions, onAccessibilityAction, onPress });
+        return metroImportDefault(IconButton.IconButton, { ref, icon: _modDef7814, size: "sm", variant: "secondary", accessibilityLabel, accessibilityActions, onAccessibilityAction, onPress });
       }
     })
   ];
@@ -337,19 +337,19 @@ function HistoryTabs(onChange) {
   const memo = noop.useMemo(() => {
     const obj = { id: "versions", label: null, page: null };
     const intl = onChange(1112).intl;
-    obj.label = intl.string(_modDef4353.aEg2bh);
+    obj.label = intl.string(_modDef4356.aEg2bh);
     items = [obj, , ];
     const obj2 = { id: "database", label: null, page: null };
     const intl2 = onChange(1112).intl;
-    obj2.label = intl2.string(_modDef4353["GSu/n6"]);
+    obj2.label = intl2.string(_modDef4356["GSu/n6"]);
     items[1] = obj2;
     const obj3 = { id: "publishes", label: null, page: null };
     const intl3 = onChange(1112).intl;
-    obj3.label = intl3.string(_modDef4353["656Avb"]);
+    obj3.label = intl3.string(_modDef4356["656Avb"]);
     items[2] = obj3;
     return items;
   }, []);
-  let obj = onChange(9170);
+  let obj = onChange(9173);
   let obj3 = { ref, onLayout, accessibilityLabel: null, children: null };
   const segmentedControlState = obj.useSegmentedControlState({
     items: memo,
@@ -362,15 +362,15 @@ function HistoryTabs(onChange) {
     }
   });
   let intl = onChange(1112).intl;
-  obj3.accessibilityLabel = intl.string(_modDef4353["/2GnYy"]);
-  obj3.children = closure_7(onChange(13374).Tabs, { state: segmentedControlState });
+  obj3.accessibilityLabel = intl.string(_modDef4356["/2GnYy"]);
+  obj3.children = closure_7(onChange(13369).Tabs, { state: segmentedControlState });
   return closure_7(View, obj3);
 }
 const View = fn(17).View;
 const jsxProd = fn(21);
 ({ jsx: metroImportDefault, jsxs: closure_8, Fragment: closure_9 } = jsxProd);
 let closure_10 = ["versions", "database", "publishes"];
-const createStyles = fn(5151);
+const createStyles = fn(5154);
 let closure_11 = createStyles.createStyles((paddingBottom) => {
   const obj = { content: { gap: nativeDefault.space.PX_16, paddingTop: nativeDefault.space.PX_16, paddingBottom }, state: null, centeredRow: null, centered: null, sectionHeader: null, showAll: null, meta: null };
   const obj2 = { gap: nativeDefault.space.PX_16, paddingTop: nativeDefault.space.PX_16, paddingBottom };
@@ -397,16 +397,16 @@ export default function ConjureHistorySheet(projectId) {
   let conjureDatabaseBusy;
   c6 = undefined;
   let onSaveBackup;
-  const tmp3 = onSaveBackup(onRestoreVersion(1631)().bottom + onRestoreVersion(575).space.PX_16);
+  const tmp3 = onSaveBackup(onRestoreVersion(1632)().bottom + onRestoreVersion(575).space.PX_16);
   [tmp5, tmp6] = versionTitles(conjureDatabaseBusy.useState("versions"), 2);
-  const tmp7 = onRestoreVersion(18766)(projectId);
+  const tmp7 = onRestoreVersion(19135)(projectId);
   ({ sharedDatabase: c2, versions, databases, refreshAllBackups } = tmp7);
   versionTitles = tmp7.versionTitles;
   ({ previewBackups, previewBackupsLoading } = tmp7);
   const tmp4 = versionTitles(conjureDatabaseBusy.useState("versions"), 2);
   conjureDatabaseBusy = require("conjureDatabaseLock").useConjureDatabaseBusy(projectId);
   let obj = require("conjureDatabaseLock");
-  const tmp10 = onRestoreVersion(18767)(projectId);
+  const tmp10 = onRestoreVersion(19136)(projectId);
   [tmp12, c6] = versionTitles(conjureDatabaseBusy.useState(false), 2);
   const refresh = versions.refresh;
   _require = refreshAllBackups(function*(arg0, arg1) {
@@ -420,7 +420,7 @@ export default function ConjureHistorySheet(projectId) {
         const obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "JSON", done: "JSON" };
+        return { value: "JSON", done: null };
       }
     } else {
       try {
@@ -464,7 +464,7 @@ export default function ConjureHistorySheet(projectId) {
             tmp3();
           }
           v3 = 3;
-          return { value: "JSON", done: "JSON" };
+          return { value: "JSON", done: null };
         }
       } catch (tmp32) {
         closure_4 = tmp32;
@@ -510,7 +510,7 @@ export default function ConjureHistorySheet(projectId) {
           const obj3 = { value, done: true };
           return obj3;
         } else {
-          return { value: "JSON", done: "JSON" };
+          return { value: "JSON", done: null };
         }
       } else {
         try {
@@ -527,7 +527,7 @@ export default function ConjureHistorySheet(projectId) {
               closure_128_0 = undefined;
               c2 = 1;
               v3 = 1;
-              const obj6 = { value: tmp2(18762).runConjureDataRewind(tmp2, tmp2), done: false };
+              const obj6 = { value: tmp2(19131).runConjureDataRewind(tmp2, tmp2), done: false };
               return obj6;
             }
           } else if (arg0 === 1) {
@@ -543,20 +543,20 @@ export default function ConjureHistorySheet(projectId) {
             if (closure_128_0.ok) {
               const obj8 = { text: null };
               const intl2 = tmp2(1112).intl;
-              obj8.text = intl2.string(tmp5(4353).yHchfE);
-              tmp5(5859).open("CONJURE_HISTORY_REWIND_DONE", obj8);
-              const obj2 = tmp5(5859);
+              obj8.text = intl2.string(tmp5(4356).yHchfE);
+              tmp5(5861).open("CONJURE_HISTORY_REWIND_DONE", obj8);
+              const obj2 = tmp5(5861);
             } else {
               const intl = tmp2(1112).intl;
               if ("unconfirmed" === closure_128_0.code) {
-                let uyjFNZ = tmp5(4353).iqN7YA;
+                let uyjFNZ = tmp5(4356).iqN7YA;
               } else if ("expired" === closure_128_0.code) {
-                uyjFNZ = tmp5(4353).a5pfx4;
+                uyjFNZ = tmp5(4356).a5pfx4;
               } else {
-                uyjFNZ = tmp5(4353).uyjFNZ;
+                uyjFNZ = tmp5(4356).uyjFNZ;
               }
-              tmp2(5858).presentError(intl.string(uyjFNZ));
-              const obj = tmp2(5858);
+              tmp2(5860).presentError(intl.string(uyjFNZ));
+              const obj = tmp2(5860);
             }
             v3 = 3;
           }
@@ -613,7 +613,7 @@ export default function ConjureHistorySheet(projectId) {
         [obj2.minimumDate, obj2.maximumDate] = items;
         obj3.onSubmit = (arg0) => {
           const bound = Math.min(closure_1_1, Math.max(closure_1_0, arg0.valueOf()));
-          closure_1_8(bound, bound, /* F141445 */ function() { ... });
+          closure_1_8(bound, bound, /* F143335 */ function() { ... });
         };
         obj.openLazy(closure_0(paths[27])(paths[26], paths.paths), "ConjureHistoryRewindTime", obj3, "stack");
       }, 0);
@@ -623,13 +623,13 @@ export default function ConjureHistorySheet(projectId) {
   const items4 = [projectId, refreshAllBackups];
   onSaveBackup = conjureDatabaseBusy.useCallback((environment) => {
     const obj = ActionSheetActionCreatorsDefault;
-    return obj.openLazy(asyncRequireImpl(18769, dependencyMap.paths), ConjureSaveBackupSheet.CONJURE_SAVE_BACKUP_SHEET_KEY, { projectId, environment, onSaved: refreshAllBackups }, "stack");
+    return obj.openLazy(asyncRequireImpl(19138, dependencyMap.paths), ConjureSaveBackupSheet.CONJURE_SAVE_BACKUP_SHEET_KEY, { projectId, environment, onSaved: refreshAllBackups }, "stack");
   }, items4);
   let obj2 = { scrollable: true, startExpanded: true, header: null, children: null };
   let obj3 = { children: null };
   let obj4 = { title: null };
   let intl = require("util").intl;
-  obj4.title = intl.string(onRestoreVersion(4353)["3hIVou"]);
+  obj4.title = intl.string(onRestoreVersion(4356)["3hIVou"]);
   const items5 = [refresh(require("BottomSheetTitleHeader").BottomSheetTitleHeader, obj4), refresh(HistoryTabs, { tab: tmp5, onChange: tmp6 })];
   obj3.children = items5;
   obj2.header = callback1(onRestoreBackup, obj3);
@@ -649,14 +649,14 @@ export default function ConjureHistorySheet(projectId) {
     let tmp16Result = tmp15(VersionsPanel, obj6);
   } else if ("publishes" === tmp5) {
     let obj7 = { projectId };
-    tmp16Result = tmp15(tmp(18770), obj7, projectId);
+    tmp16Result = tmp15(tmp(19139), obj7, projectId);
   } else {
     let obj8 = { children: null };
     const obj9 = { variant: "body-sm/normal", color: "text-muted", children: null };
     let intl2 = tmp8(1112).intl;
-    const obj10 = { days: tmp8(18768).RESTORE_WINDOW_DAYS };
-    obj9.children = intl2.formatToPlainString(tmp(4353).ptsHZu, obj10);
-    const items6 = [tmp15(tmp8(5670).Text, obj9), databases.map((database) => metroImportDefault(DatabaseSection, { database, sharedDatabase, versionTitles, busy: conjureDatabaseBusy, onRestoreBackup, onRewindToTime, onSaveBackup }, database.environment))];
+    const obj10 = { days: tmp8(19137).RESTORE_WINDOW_DAYS };
+    obj9.children = intl2.formatToPlainString(tmp(4356).ptsHZu, obj10);
+    const items6 = [tmp15(tmp8(5672).Text, obj9), databases.map((database) => metroImportDefault(DatabaseSection, { database, sharedDatabase, versionTitles, busy: conjureDatabaseBusy, onRestoreBackup, onRewindToTime, onSaveBackup }, database.environment))];
     obj8.children = items6;
     tmp16Result = callback1(onRestoreBackup, obj8);
   }

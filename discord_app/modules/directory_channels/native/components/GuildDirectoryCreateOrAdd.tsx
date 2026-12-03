@@ -73,10 +73,10 @@ function GuildDirectoryCreateOrAddFooter(handleFooterPress) {
 }
 get_ActivityIndicator = fn(17);
 ({ View: hasOwnProperty, ActivityIndicator: closure_6 } = get_ActivityIndicator);
-const GuildDirectoryCreate = fn(13020).GuildDirectoryCreate;
+const GuildDirectoryCreate = fn(13013).GuildDirectoryCreate;
 const jsxProd = fn(21);
 ({ jsx: closure_9, jsxs: closure_10 } = jsxProd);
-const createStyles = fn(5151);
+const createStyles = fn(5154);
 let obj = {
   loadingContainer: { flex: 1, alignItems: "center", justifyContent: "center" },
   container: { flex: 1 },
@@ -117,12 +117,12 @@ let closure_12 = noop.memo(function GuildDirectoryEntryEditRow(guild) {
   );
   const obj2 = {
     label: guild.name,
-    icon: closure_9(directoryChannelId(6609), { style: tmp.guildIcon, guild }),
-    trailing: closure_9(directoryChannelId(13023), { entry: stateFromStores }),
+    icon: closure_9(directoryChannelId(6611), { style: tmp.guildIcon, guild }),
+    trailing: closure_9(directoryChannelId(13016), { entry: stateFromStores }),
     start,
     end,
   };
-  return closure_9(guild(6756).TableRow, obj2);
+  return closure_9(guild(6759).TableRow, obj2);
 });
 let closure_13 = noop.memo(function GuildDirectoryEntryAddRow(guild) {
   guild = guild.guild;

@@ -17,7 +17,7 @@ const ComponentActions = fn(1071).ComponentActions;
 const jsx = fn(21).jsx;
 let closure_9 = new LoggerDefault("PlayableFrameBanner");
 const PX_32 = nativeDefault.space.PX_32;
-const createStyles = fn(5151);
+const createStyles = fn(5154);
 let closure_11 = createStyles.createStyles((arg0) => {
   const obj = {
     banner: {
@@ -105,7 +105,7 @@ export default function PlayableFrameBanner(frameId) {
         const obj3 = { value, done: true };
         return obj3;
       } else {
-        return { value: "JSON", done: "JSON" };
+        return { value: "JSON", done: null };
       }
     } else {
       try {

@@ -2,7 +2,7 @@
 import findCodedLinks from "../coded_links/findCodedLinks.tsx";
 import UnicodeSanitizationUtils from "../markup/UnicodeSanitizationUtils.tsx";
 import MarkupLinkRule from "../markup/MarkupLinkRule.tsx";
-import _modDef11878 from "../../../_runtime/metro/11878__.js";
+import _modDef11880 from "../../../_runtime/metro/11880__.js";
 
 require = fn;
 function createLinkNode(arr) {
@@ -356,7 +356,7 @@ function parseMarkdownTokens(children1, remaining) {
   }
   return items[0].children;
 }
-let closure_2 = new _modDef11878({ html: false, linkify: false, typographer: false }).use(fn(11883).dollarmathPlugin, {
+let closure_2 = new _modDef11880({ html: false, linkify: false, typographer: false }).use(fn(11885).dollarmathPlugin, {
   allow_space: false,
   allow_digits: false,
   allow_labels: false,

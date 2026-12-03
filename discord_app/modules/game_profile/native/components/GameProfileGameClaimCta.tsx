@@ -10,9 +10,10 @@ const result = size.fileFinishedImporting("modules/game_profile/native/component
 
 export default function GameProfileGameClaimCta(trackAction) {
   trackAction = trackAction.trackAction;
+  ({ game, hideClaim } = trackAction);
   items = [trackAction];
-  const linkedApplications = trackAction.game.linkedApplications;
-  let someResult;
+  const linkedApplications = game.linkedApplications;
+  let flag;
   const callback = noop.useCallback(
     asyncGeneratorStep(async () => {
       if (v3 === 2) {
@@ -25,7 +26,7 @@ export default function GameProfileGameClaimCta(trackAction) {
           const obj2 = { value, done: true };
           return obj2;
         } else {
-          return { value: "JSON", done: "JSON" };
+          return { value: "JSON", done: null };
         }
       } else {
         try {
@@ -39,13 +40,13 @@ export default function GameProfileGameClaimCta(trackAction) {
               const obj3 = { value, done: true };
               return obj3;
             } else {
-              trackAction(v3(9297).GameProfileTrackActionActions.ClaimGame);
+              trackAction(v3(9300).GameProfileTrackActionActions.ClaimGame);
               v1 = 1;
               v3 = 1;
               const obj4 = {
-                value: v1(9498).redirectDeveloperPortalWithHandoffToken(
+                value: v1(9501).redirectDeveloperPortalWithHandoffToken(
                   constants.DEVELOPER_PORTAL_APPLICATIONS_GAME_IDENTITY,
-                  v3(9502).LoginHandoffSource.GAME_CLAIM,
+                  v3(9505).LoginHandoffSource.GAME_CLAIM,
                 ),
                 done: false,
               };
@@ -60,7 +61,7 @@ export default function GameProfileGameClaimCta(trackAction) {
             return obj;
           } else {
             v3 = 3;
-            return { value: "JSON", done: "JSON" };
+            return { value: "JSON", done: null };
           }
         } catch (tmp5) {
           v3 = tmp;
@@ -71,16 +72,21 @@ export default function GameProfileGameClaimCta(trackAction) {
     items,
   );
   if (linkedApplications != null) {
-    someResult = linkedApplications.some((type) => type.type === trackAction(dependencyMap[7]).GameLinkTypes.OFFICIAL);
+    flag = linkedApplications.some((type) => type.type === trackAction(dependencyMap[7]).GameLinkTypes.OFFICIAL);
   }
-  if (someResult == null) {
-    let obj = { variant: "secondary", size: "md", text: null, onPress: null };
-    const intl = trackAction(1112).intl;
-    obj.text = intl.string(trackAction(1112).t["mqg+to"]);
-    obj.onPress = callback;
-    let tmp3 = jsx(trackAction(5684).Button, { variant: "secondary", size: "md", text: null, onPress: null });
-  } else {
-    tmp3 = null;
+  if (flag == null) {
+    flag = false;
   }
-  return tmp3;
+  let tmp2 = null;
+  if (!hideClaim) {
+    tmp2 = null;
+    if (!flag) {
+      let obj = { variant: "secondary", size: "md", text: null, onPress: null };
+      const intl = trackAction(1112).intl;
+      obj.text = intl.string(trackAction(1112).t["mqg+to"]);
+      obj.onPress = callback;
+      tmp2 = jsx(trackAction(5686).Button, { variant: "secondary", size: "md", text: null, onPress: null });
+    }
+  }
+  return tmp2;
 }

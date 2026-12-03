@@ -9,9 +9,9 @@ import EmojiPackStore from "../modules/emojis/default_emojis/EmojiPackStore.tsx"
 import PermissionStore from "../stores/PermissionStore.tsx";
 import UserStore from "../stores/UserStore.tsx";
 
-const PremiumTypeUtils = isPremiumResult(2111);
-const CreatorMonetizationRestrictionsUtils = isPremiumResult(5075);
-const RoleSubscriptionEmojiUtils = isPremiumResult(5105);
+const PremiumTypeUtils = isPremiumResult(2112);
+const CreatorMonetizationRestrictionsUtils = isPremiumResult(5078);
+const RoleSubscriptionEmojiUtils = isPremiumResult(5108);
 require = fn;
 function getEmojiUnavailableReason(forceIncludeExternalGuilds) {
   ({ emoji, channel, guildId } = forceIncludeExternalGuilds);
@@ -178,7 +178,7 @@ let closure_21 = async function _getEmojiColors() {
   await EmojiUtilsPlatformedDefault.getEmojiColors(closure_0);
   return value;
 };
-const ChannelRecord = fn(5004);
+const ChannelRecord = fn(5007);
 ({ isGuildTextChannelType: hasOwnProperty, isGuildVocalChannelType: closure_6 } = ChannelRecord);
 const Permissions = fn(1071).Permissions;
 const EmojiConstants = fn(1391);

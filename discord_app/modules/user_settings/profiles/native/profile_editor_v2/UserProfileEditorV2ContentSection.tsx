@@ -16,11 +16,11 @@ function ContentTabPage(arg0) {
 }
 const View = fn(17).View;
 const jsx = fn(21).jsx;
-const createStyles = fn(5151);
+const createStyles = fn(5154);
 let obj2 = { tabsAnchor: { marginTop: nativeDefault.space.PX_12 }, page: null };
 let obj3 = { marginTop: nativeDefault.space.PX_12 };
 obj2.page = {
-  paddingHorizontal: fn(7617).PROFILE_SIDE_PADDING,
+  paddingHorizontal: fn(7620).PROFILE_SIDE_PADDING,
   paddingTop: nativeDefault.space.PX_24,
   gap: nativeDefault.space.PX_16,
 };

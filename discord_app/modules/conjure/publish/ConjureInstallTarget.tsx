@@ -18,7 +18,7 @@ let closure_3 = async function _repairConjureGuildHints(arg0) {
         const obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "JSON", done: "JSON" };
+        return { value: "JSON", done: null };
       }
     } else {
       try {
@@ -66,7 +66,7 @@ let closure_3 = async function _repairConjureGuildHints(arg0) {
           return obj;
         }
         c2 = 3;
-        return { value: "JSON", done: "JSON" };
+        return { value: "JSON", done: null };
       } catch (tmp10) {
         c2 = tmp;
         throw tmp10;
@@ -77,14 +77,14 @@ let closure_3 = async function _repairConjureGuildHints(arg0) {
 const size = fn(2);
 const result = size.fileFinishedImporting("modules/conjure/publish/ConjureInstallTarget.tsx");
 
-export function conjureInstallGuildId(project, guildId) {
+export function conjureInstallGuildId(project, arg1) {
   let install_scope;
   if (project != null) {
     install_scope = project.install_scope;
   }
-  let guild_id = guildId;
+  let guild_id = arg1;
   if ("guild" === install_scope) {
-    guild_id = guildId;
+    guild_id = arg1;
     if (null != project.guild_id) {
       guild_id = project.guild_id;
     }

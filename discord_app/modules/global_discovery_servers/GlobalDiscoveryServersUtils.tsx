@@ -31,7 +31,7 @@ let closure_13 = async function _navigateToGuild() {
   } = closure_0);
   return "formatToPlainString";
 };
-const GlobalDiscoveryServersConstants = fn(9137);
+const GlobalDiscoveryServersConstants = fn(9140);
 ({
   GlobalDiscoveryServerTab: closure_6,
   FEATURED_GUILDS_CACHE_DURATION: metroImportDefault,
@@ -216,9 +216,9 @@ export function fromDiscoverableGuildSearchResult(id) {
     presenceCount: null,
     memberCount: null,
     premiumSubscriptionCount: "isArray",
-    preferredLocale: "colors",
-    discoverySplash: true,
-    emojis: true,
+    preferredLocale: "color",
+    discoverySplash: "characterOrders",
+    emojis: "GUILD_ROLE_SUBSCRIPTION_IAP_UPSELL",
   };
   ({
     approximate_presence_count: obj.presenceCount,

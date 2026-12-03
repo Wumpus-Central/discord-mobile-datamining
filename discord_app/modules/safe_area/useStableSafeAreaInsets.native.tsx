@@ -11,7 +11,7 @@ const size = fn(2);
 const result = size.fileFinishedImporting("modules/safe_area/useStableSafeAreaInsets.native.tsx");
 
 export default function useStableSafeAreaInsets() {
-  appEntryKey = appEntryKey(1500).useAppEntryKey();
+  appEntryKey = appEntryKey(1501).useAppEntryKey();
   const tmp2 = _slicedToArray(
     noop.useState(() => {
       let DEFAULT_APP_ENTRY_KEY = appEntryKey;
@@ -35,14 +35,14 @@ export default function useStableSafeAreaInsets() {
       subscribeToSafeAreaInsetsDefault(() => {
         let DEFAULT_APP_ENTRY_KEY = closure_1_0;
         if (closure_1_0 === undefined) {
-          DEFAULT_APP_ENTRY_KEY = appEntryKey(1500).DEFAULT_APP_ENTRY_KEY;
+          DEFAULT_APP_ENTRY_KEY = appEntryKey(1501).DEFAULT_APP_ENTRY_KEY;
         }
         if (obj.isAndroid()) {
-          let stableSafeAreaInsets = closure_1(1643).getStableSafeAreaInsets(DEFAULT_APP_ENTRY_KEY);
-          const obj3 = closure_1(1643);
+          let stableSafeAreaInsets = closure_1(1644).getStableSafeAreaInsets(DEFAULT_APP_ENTRY_KEY);
+          const obj3 = closure_1(1644);
         } else {
-          stableSafeAreaInsets = appEntryKey(1631).getSafeAreaInsets(DEFAULT_APP_ENTRY_KEY);
-          const tmp4Result = appEntryKey(1631);
+          stableSafeAreaInsets = appEntryKey(1632).getSafeAreaInsets(DEFAULT_APP_ENTRY_KEY);
+          const tmp4Result = appEntryKey(1632);
         }
         closure_1_1(stableSafeAreaInsets);
         obj = appEntryKey(1380);

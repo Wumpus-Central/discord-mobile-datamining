@@ -6,7 +6,7 @@ import util from "../../../intl/index.native.tsx";
 import AnalyticsUtilsDefault from "../../../utils/AnalyticsUtils.tsx";
 import PlatformUtils from "../../../utils/PlatformUtils.tsx";
 import Server from "../../../flow/Server.tsx";
-import asyncRequireImpl from "../../../../_runtime/02122_asyncRequireImpl.js";
+import asyncRequireImpl from "../../../../_runtime/02123_asyncRequireImpl.js";
 import AppAnalyticsUtilsDefault from "../../app_analytics/AppAnalyticsUtils.tsx";
 import AlertActionCreatorsDefault from "../../../actions/AlertActionCreators.tsx";
 import ActionSheetActionCreatorsDefault from "../../action_sheet/native/ActionSheetActionCreators.tsx";
@@ -137,17 +137,17 @@ import SelfPresenceStore from "../../../stores/SelfPresenceStore.tsx";
 import UploadStore from "../../../stores/UploadStore.tsx";
 import UserStore from "../../../stores/UserStore.tsx";
 
-const InviteCodeUtils = trackInviteEmbedActioned(5769);
-const CodedLink = trackInviteEmbedActioned(5771);
-const InviteTypeUtils = trackInviteEmbedActioned(5779);
-const InstantInviteActionCreators = trackInviteEmbedActioned(7884);
+const InviteCodeUtils = trackInviteEmbedActioned(5771);
+const CodedLink = trackInviteEmbedActioned(5773);
+const InviteTypeUtils = trackInviteEmbedActioned(5781);
+const InstantInviteActionCreators = trackInviteEmbedActioned(7888);
 const SocialLayerStorefrontNativeActionCreators = trackInviteEmbedActioned(10325);
-const build_overrides_BuildOverrideUtils = trackInviteEmbedActioned(12063);
+const build_overrides_BuildOverrideUtils = trackInviteEmbedActioned(12065);
 require = fn;
 let closure_4 = ["messageId"];
 let closure_5 = ["messageId"];
-let closure_15 = fn(5780).isGuildScheduledEventActive;
-const SeparatorAction = fn(8305).SeparatorAction;
+let closure_15 = fn(5782).isGuildScheduledEventActive;
+const SeparatorAction = fn(8309).SeparatorAction;
 const Constants = fn(1071);
 ({
   ActivityActionTypes: closure_38,
@@ -170,13 +170,13 @@ const Constants = fn(1071);
   UserSettingsSections: closure_55,
   WebBrowserType: closure_56,
 } = Constants);
-const GameOrganizationInviteConstants = fn(11329);
+const GameOrganizationInviteConstants = fn(11333);
 ({ GAME_ORGANIZATION_JOIN_ACTION_SHEET_KEY: closure_57, GameOrganizationInviteStates: closure_58 } =
   GameOrganizationInviteConstants);
-const InviteTypes = fn(5781).InviteTypes;
+const InviteTypes = fn(5783).InviteTypes;
 const PremiumConstants = fn(1390);
 ({ PremiumTypes: closure_60, PremiumUpsellTypes: closure_61 } = PremiumConstants);
-let closure_62 = fn(7941).SafetySystemNotificationCtaType;
+let closure_62 = fn(7945).SafetySystemNotificationCtaType;
 let closure_63 = fn(1111).OpenThreadAnalyticsLocations;
 let items = [AnalyticsLocationDefault.PREMIUM_GIFT_INTENT_CARD];
 const size = fn(2);
@@ -248,10 +248,10 @@ class MessagesHandlers {
       if (!obj.isModalOrActionsheetObstructing()) {
         obj = MessageDataSnowflakeUtils;
         const data = obj.getNativeSyntheticEventData(nativeEvent).data;
-        asyncRequireImpl(11869, dependencyMap.paths).then((handleMessagesLongPressChannel) => {
+        asyncRequireImpl(11871, dependencyMap.paths).then((handleMessagesLongPressChannel) => {
           const result = handleMessagesLongPressChannel.handleMessagesLongPressChannel({ data });
         });
-        const promise = asyncRequireImpl(11869, dependencyMap.paths);
+        const promise = asyncRequireImpl(11871, dependencyMap.paths);
       }
     };
     obj.handleTapAttachmentLink = function handleTapAttachmentLink(arg0) {
@@ -379,10 +379,10 @@ class MessagesHandlers {
       if (!obj.isModalOrActionsheetObstructing()) {
         obj = MessageDataSnowflakeUtils;
         const gameId = obj.getNativeSyntheticEventData(nativeEvent);
-        asyncRequireImpl(11964, dependencyMap.paths).then((handleMessagesTapGameMention) => {
+        asyncRequireImpl(11966, dependencyMap.paths).then((handleMessagesTapGameMention) => {
           const result = handleMessagesTapGameMention.handleMessagesTapGameMention({ gameId: gameId.gameId });
         });
-        const promise = asyncRequireImpl(11964, dependencyMap.paths);
+        const promise = asyncRequireImpl(11966, dependencyMap.paths);
       }
     };
     obj.handleTapGuildEventLink = function handleTapGuildEventLink(node) {
@@ -595,7 +595,7 @@ class MessagesHandlers {
         if (null != messageId) {
           if (tmpResult.isPublicSystemMessage(message)) {
             ActionSheetActionCreatorsDefault.openLazy(
-              asyncRequireImpl(11965, dependencyMap.paths),
+              asyncRequireImpl(11967, dependencyMap.paths),
               "PublicGuildAnnouncementProfile",
             );
           } else {
@@ -610,11 +610,11 @@ class MessagesHandlers {
                 const tmp10Result = ActionSheetActionCreatorsDefault;
                 const obj2 = { guildId: guild_id };
                 tmp10Result.openLazy(
-                  asyncRequireImpl(9267, dependencyMap.paths),
+                  asyncRequireImpl(9270, dependencyMap.paths),
                   "GuildProfileActionSheet:" + guild_id,
                   obj2,
                 );
-                const tmp20 = asyncRequireImpl(9267, dependencyMap.paths);
+                const tmp20 = asyncRequireImpl(9270, dependencyMap.paths);
               }
             }
             tmp7 = user1;
@@ -637,11 +637,11 @@ class MessagesHandlers {
                           const tmp10Result2 = ActionSheetActionCreatorsDefault;
                           const obj3 = { guildId: guild_id2 };
                           tmp10Result2.openLazy(
-                            asyncRequireImpl(9267, dependencyMap.paths),
+                            asyncRequireImpl(9270, dependencyMap.paths),
                             "GuildProfileActionSheet:" + guild_id2,
                             obj3,
                           );
-                          const tmp17 = asyncRequireImpl(9267, dependencyMap.paths);
+                          const tmp17 = asyncRequireImpl(9270, dependencyMap.paths);
                         }
                       }
                     }
@@ -713,7 +713,7 @@ class MessagesHandlers {
         if (null != findSummaryResult) {
           const obj3 = { summary: findSummaryResult };
           ActionSheetActionCreatorsDefault.openLazy(
-            asyncRequireImpl(11968, dependencyMap.paths),
+            asyncRequireImpl(11970, dependencyMap.paths),
             "SummaryActionSheet",
             obj3,
           );
@@ -1467,8 +1467,8 @@ class MessagesHandlers {
     obj.handleTapInviteEmbed = function handleTapInviteEmbed(nativeEvent) {
       obj = MessageDataSnowflakeUtils;
       const nativeSyntheticEventData = obj.getNativeSyntheticEventData(nativeEvent);
-      ({ primary, secondary, action } = nativeSyntheticEventData);
-      ({ index, skuId } = nativeSyntheticEventData);
+      ({ primary, secondary } = nativeSyntheticEventData);
+      ({ index, skuId, action } = nativeSyntheticEventData);
       const messageData = obj.getMessageData(nativeSyntheticEventData.messageId);
       if (null != messageData) {
         const message2 = messageData.message;
@@ -1492,29 +1492,31 @@ class MessagesHandlers {
             if (tmp8.type !== CodedLink.CodedLinkType.INVITE) {
               if (tmp8.type !== CodedLink.CodedLinkType.EMBEDDED_ACTIVITY_INVITE) {
                 if (tmp8.type === CodedLink.CodedLinkType.CONJURE_PROJECT) {
-                  channel = ChannelStore.getChannel(message2.channel_id);
-                  let guild_id;
-                  if (channel != null) {
-                    guild_id = channel.guild_id;
-                  }
-                  if (guild_id == null) {
-                    guild_id = null;
-                  }
-                  let str7 = action;
-                  if ("launch" !== action) {
-                    str7 = action;
-                    if ("open" !== action) {
-                      str7 = "view";
-                      if (true === primary) {
-                        str7 = "remix";
+                  let str6 = "description";
+                  if ("description" !== action) {
+                    str6 = "copy";
+                    if (true !== primary) {
+                      str6 = null;
+                      if (true === secondary) {
+                        str6 = "make_your_own";
                       }
                     }
                   }
-                  const code = tmp8.code;
-                  const tmp40 = handleTapConjureProjectEmbedDefault;
-                  const obj3 = { guildId: guild_id, channelId: message2.channel_id };
-                  tmp40(code, conjureProjectLink.conjureProjectLinkTicket(tmp8.url), obj3, str7);
-                  const tmpResult = conjureProjectLink;
+                  if (null != str6) {
+                    const code = tmp8.code;
+                    const tmp65 = handleTapConjureProjectEmbedDefault;
+                    const result = conjureProjectLink.conjureProjectLinkTicket(tmp8.url);
+                    channel = ChannelStore.getChannel(message2.channel_id);
+                    let guild_id;
+                    if (channel != null) {
+                      guild_id = channel.guild_id;
+                    }
+                    if (guild_id == null) {
+                      guild_id = null;
+                    }
+                    tmp65(code, result, guild_id, message2.id, str6);
+                    const tmpResult = conjureProjectLink;
+                  }
                 } else if (tmp8.type === CodedLink.CodedLinkType.TEMPLATE) {
                   guild_templates_GuildTemplateActionCreatorsDefault.showModal(tmp8.code);
                 } else {
@@ -1526,7 +1528,7 @@ class MessagesHandlers {
                           const experimentTreatmentFromEmbedURL =
                             ExperimentEmbedUtils.getExperimentTreatmentFromEmbedURL(tmp8.code);
                           const tmpResult13 = ExperimentEmbedUtils;
-                          const result = ExperimentEmbedPlatformUtils.handleCodedLinkExperimentEmbedTap(
+                          const result1 = ExperimentEmbedPlatformUtils.handleCodedLinkExperimentEmbedTap(
                             experimentFromEmbedURL,
                             experimentTreatmentFromEmbedURL,
                           );
@@ -1535,7 +1537,7 @@ class MessagesHandlers {
                         const tmpResult12 = ExperimentEmbedUtils;
                       } else if (tmp8.type === CodedLink.CodedLinkType.EVENT) {
                         const tmp27 = _slicedToArray(tmp8.code.split("-"), 3);
-                        const obj4 = {
+                        const obj3 = {
                           invite: null,
                           isMember: GuildMemberStore.isMember(tmp27[0], id),
                           primary,
@@ -1543,12 +1545,12 @@ class MessagesHandlers {
                           guildEventId: tmp27[1],
                           recurrenceId: tmp27[2],
                         };
-                        const result1 = obj2.handleTapGuildEventInvite(obj4);
+                        const result2 = obj2.handleTapGuildEventInvite(obj3);
                       } else if (tmp8.type === CodedLink.CodedLinkType.CHANNEL_LINK) {
-                        const obj5 = { guildId: null, channelId: null, message: null };
+                        const obj4 = { guildId: null, channelId: null, message: null };
                         [obj8.guildId, obj8.channelId] = tmp8.code.split("/");
-                        obj5.message = message2;
-                        const result2 = obj2.handleTapVoiceChannelPreview(obj5);
+                        obj4.message = message2;
+                        const result3 = obj2.handleTapVoiceChannelPreview(obj4);
                         const tmp24 = _slicedToArray(tmp8.code.split("/"), 2);
                       } else if (tmp8.type === CodedLink.CodedLinkType.APP_DIRECTORY_PROFILE) {
                         application = ApplicationDirectoryApplicationsStore.getApplication(tmp8.code);
@@ -1566,7 +1568,7 @@ class MessagesHandlers {
                             integrationTypesConfig: null,
                             source: "app_directory_profile_embed",
                           });
-                          const obj6 = {
+                          const obj5 = {
                             applicationId: null,
                             customInstallUrl: null,
                             installParams: null,
@@ -1581,20 +1583,20 @@ class MessagesHandlers {
                         if (tmp8.type !== CodedLink.CodedLinkType.SOCIAL_LAYER_STOREFRONT) {
                           if (tmp8.type !== CodedLink.CodedLinkType.SOCIAL_LAYER_STOREFRONT_APP) {
                             if (tmp8.type === CodedLink.CodedLinkType.GAME_ORGANIZATION_INVITE) {
-                              const result3 = obj2.handleOpenGameOrganizationJoinFlow(tmp8.code);
+                              const result4 = obj2.handleOpenGameOrganizationJoinFlow(tmp8.code);
                             } else if (tmp8.type === CodedLink.CodedLinkType.APP_OAUTH2_LINK) {
                               const application1 = ApplicationStore.getApplication(tmp8.code);
                               if (null != application1) {
-                                const obj9 = { application_id: application1.id };
+                                const obj6 = { application_id: application1.id };
                                 AppAnalyticsUtilsDefault.trackWithMetadata(
                                   closure_2_40.APP_OAUTH2_LINK_EMBED_CTA_CLICKED,
-                                  obj9,
+                                  obj6,
                                 );
                                 ({
-                                  id: obj25.applicationId,
-                                  customInstallUrl: obj25.customInstallUrl,
-                                  installParams: obj25.installParams,
-                                  integrationTypesConfig: obj25.integrationTypesConfig,
+                                  id: obj23.applicationId,
+                                  customInstallUrl: obj23.customInstallUrl,
+                                  installParams: obj23.installParams,
+                                  integrationTypesConfig: obj23.integrationTypesConfig,
                                 } = application1);
                                 ApplicationUtils.installApplication({
                                   applicationId: null,
@@ -1603,7 +1605,7 @@ class MessagesHandlers {
                                   integrationTypesConfig: null,
                                   source: "app_oauth2_link_embed",
                                 });
-                                const obj10 = {
+                                const obj9 = {
                                   applicationId: null,
                                   customInstallUrl: null,
                                   installParams: null,
@@ -1627,12 +1629,12 @@ class MessagesHandlers {
                           ({ skuId: skuId2, wishlist } = socialLayerStorefrontEmbedTap);
                           const tmpResult18 = SocialLayerStorefrontNativeActionCreators;
                           if (wishlist) {
-                            const result4 = tmpResult18.toggleSocialLayerStorefrontWishlist(skuId2);
+                            const result5 = tmpResult18.toggleSocialLayerStorefrontWishlist(skuId2);
                           } else {
-                            const obj11 = { skuId: skuId2, analyticsLocations: null };
+                            const obj10 = { skuId: skuId2, analyticsLocations: null };
                             items = [AnalyticsLocationDefault.GIFT_CODE_EMBED];
-                            obj11.analyticsLocations = items;
-                            const result5 = tmpResult18.openSocialLayerStorefrontProductDetailsModal(obj11);
+                            obj10.analyticsLocations = items;
+                            const result6 = tmpResult18.openSocialLayerStorefrontProductDetailsModal(obj10);
                           }
                         }
                         const tmpResult17 = socialLayerStorefrontEmbedTap2;
@@ -1655,8 +1657,8 @@ class MessagesHandlers {
             const isMemberResult = GuildMemberStore.isMember(id1, id);
             if (null != invite) {
               if (tmpResult20.isGuildScheduledEventInviteEmbed(invite)) {
-                const obj12 = { invite, isMember: isMemberResult, primary, secondary };
-                let str9 = obj2.handleTapGuildEventInvite(obj12).action;
+                const obj11 = { invite, isMember: isMemberResult, primary, secondary };
+                let str7 = obj2.handleTapGuildEventInvite(obj11).action;
               } else {
                 const guild2 = invite.guild;
                 let id2;
@@ -1665,23 +1667,23 @@ class MessagesHandlers {
                 }
                 if (null != id2) {
                   const _HermesInternal2 = HermesInternal;
-                  const obj18 = ActionSheetActionCreatorsDefault;
-                  const obj13 = { guildId: invite.guild.id, context: null, inviteKey: null };
+                  const obj16 = ActionSheetActionCreatorsDefault;
+                  const obj12 = { guildId: invite.guild.id, context: null, inviteKey: null };
                   const combined = "GuildProfileActionSheet:" + invite.guild.id;
-                  obj13.context = useGuildProfileCTA.GuildProfileCTAContext.INVITE;
-                  obj13.inviteKey = tmp8.code;
-                  obj18.openLazy(asyncRequireImpl(9267, dependencyMap.paths), combined, obj13);
-                  str9 = "show profile";
-                  const tmp54 = asyncRequireImpl(9267, dependencyMap.paths);
+                  obj12.context = useGuildProfileCTA.GuildProfileCTAContext.INVITE;
+                  obj12.inviteKey = tmp8.code;
+                  obj16.openLazy(asyncRequireImpl(9270, dependencyMap.paths), combined, obj12);
+                  str7 = "show profile";
+                  const tmp51 = asyncRequireImpl(9270, dependencyMap.paths);
                 } else if (isMemberResult) {
-                  const result6 = obj2.handleTransitionToInviteChannel(invite);
-                  str9 = "transition";
+                  const result7 = obj2.handleTransitionToInviteChannel(invite);
+                  str7 = "transition";
                 } else {
-                  const result7 = obj2.handleAcceptInstantInvite(
+                  const result8 = obj2.handleAcceptInstantInvite(
                     invite,
                     InviteCodeUtils.getInviteInstanceId(tmp8.code, message2.id),
                   );
-                  str9 = "accept";
+                  str7 = "accept";
                   const tmpResult21 = InviteCodeUtils;
                 }
               }
@@ -1694,7 +1696,7 @@ class MessagesHandlers {
                   id3 = guild3.id;
                 }
               }
-              const result8 = InstantInviteActionCreators.trackInviteServerClicked(id3, str9, items1);
+              const result9 = InstantInviteActionCreators.trackInviteServerClicked(id3, str7, items1);
               const tmpResult22 = InstantInviteActionCreators;
             }
           }
@@ -1881,8 +1883,8 @@ class MessagesHandlers {
                 }
               }
               obj3.emojiName = name;
-              tmp12Result2.pushLazy(asyncRequireImpl(11587, dependencyMap.paths), obj3);
-              const tmp15 = asyncRequireImpl(11587, dependencyMap.paths);
+              tmp12Result2.pushLazy(asyncRequireImpl(11589, dependencyMap.paths), obj3);
+              const tmp15 = asyncRequireImpl(11589, dependencyMap.paths);
             }
           }
         } else {
@@ -1979,7 +1981,7 @@ class MessagesHandlers {
           channelId: giftIntentCtaContext.channel.id,
           giftIntentType: giftIntentCtaContext.giftIntentType,
         };
-        ModalActionCreatorsDefault.pushLazy(asyncRequireImpl(12150, dependencyMap.paths), obj4);
+        ModalActionCreatorsDefault.pushLazy(asyncRequireImpl(12142, dependencyMap.paths), obj4);
       }
       tmp2 = null != giftIntentCtaContext && null != giftIntentCtaContext.channel;
     };
@@ -2078,7 +2080,7 @@ class MessagesHandlers {
       if (!obj.isModalOrActionsheetObstructing()) {
         obj = ActionSheetActionCreatorsDefault;
         const obj2 = { applicationId: gameApplicationId, messageTimestamp: timestamp };
-        obj.openLazy(asyncRequireImpl(12154, dependencyMap.paths), "MessageGameIconActionSheet", obj2);
+        obj.openLazy(asyncRequireImpl(12146, dependencyMap.paths), "MessageGameIconActionSheet", obj2);
       }
     };
     obj.handleTapSuppressNotificationsIcon = function handleTapSuppressNotificationsIcon() {
@@ -2237,8 +2239,8 @@ class MessagesHandlers {
             const obj3 = { selectionActionComponent: value };
             const combined = "StringSelectComponentActionSheet:" + messageId;
             const merged = Object.assign(obj2);
-            obj9.openLazy(asyncRequireImpl(12157, dependencyMap.paths), combined, obj3);
-            const tmp19 = asyncRequireImpl(12157, dependencyMap.paths);
+            obj9.openLazy(asyncRequireImpl(12149, dependencyMap.paths), combined, obj3);
+            const tmp19 = asyncRequireImpl(12149, dependencyMap.paths);
           } else {
             if (Server.ComponentType.USER_SELECT !== type) {
               if (Server.ComponentType.ROLE_SELECT !== type) {
@@ -2249,8 +2251,8 @@ class MessagesHandlers {
                     const obj4 = { selectionActionComponent: value };
                     const combined1 = "ChannelSelectComponentActionSheet:" + messageId;
                     const merged1 = Object.assign(obj2);
-                    obj12.openLazy(asyncRequireImpl(12166, dependencyMap.paths), combined1, obj4);
-                    const tmp28 = asyncRequireImpl(12166, dependencyMap.paths);
+                    obj12.openLazy(asyncRequireImpl(12158, dependencyMap.paths), combined1, obj4);
+                    const tmp28 = asyncRequireImpl(12158, dependencyMap.paths);
                   }
                 }
               }
@@ -2260,8 +2262,8 @@ class MessagesHandlers {
             const obj5 = { selectionActionComponent: value };
             const combined2 = "MentionableSelectComponentActionSheet:" + messageId;
             const merged2 = Object.assign(obj2);
-            obj7.openLazy(asyncRequireImpl(12160, dependencyMap.paths), combined2, obj5);
-            const tmp11 = asyncRequireImpl(12160, dependencyMap.paths);
+            obj7.openLazy(asyncRequireImpl(12152, dependencyMap.paths), combined2, obj5);
+            const tmp11 = asyncRequireImpl(12152, dependencyMap.paths);
           }
           const tmpResult6 = InteractionComponentUtils;
         }
@@ -2283,7 +2285,7 @@ class MessagesHandlers {
         if (null != value) {
           if (value.type === Server.ComponentType.OVERFLOW_MENU) {
             const obj2 = ActionSheetActionCreatorsDefault;
-            const tmp6 = asyncRequireImpl(12167, dependencyMap.paths);
+            const tmp6 = asyncRequireImpl(12159, dependencyMap.paths);
             const obj3 = { component: value, containerProps: null };
             const obj4 = { message };
             obj3.containerProps = obj4;
@@ -2358,7 +2360,7 @@ class MessagesHandlers {
                     const tmpResult6 = GuildAntiRaidUtils;
                     const obj4 = { guild, analyticsData: obj3 };
                     ActionSheetActionCreatorsDefault.openLazy(
-                      asyncRequireImpl(12236, dependencyMap.paths),
+                      asyncRequireImpl(12228, dependencyMap.paths),
                       "GuildIncidentActionsActionSheet",
                       obj4,
                     );
@@ -2400,7 +2402,7 @@ class MessagesHandlers {
                 if (tmpResult6.isAutomodNotification(message)) {
                   const obj2 = { guildId: channel.guild_id, messageId };
                   ActionSheetActionCreatorsDefault.openLazy(
-                    asyncRequireImpl(12277, dependencyMap.paths),
+                    asyncRequireImpl(12269, dependencyMap.paths),
                     "GuildRaidResolveActionSheet",
                     obj2,
                   );
@@ -2585,7 +2587,7 @@ class MessagesHandlers {
           const obj2 = { value, done: true };
           return obj2;
         } else {
-          return { value: "JSON", done: "JSON" };
+          return { value: "JSON", done: null };
         }
       } else {
         try {

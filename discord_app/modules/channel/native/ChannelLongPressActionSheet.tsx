@@ -1,7 +1,7 @@
 // discord_app/modules/channel/native/ChannelLongPressActionSheet.tsx
 import router_utils from "../../routing/router_utils.tsx";
 import util from "../../../intl/index.native.tsx";
-import asyncRequireImpl from "../../../../_runtime/02122_asyncRequireImpl.js";
+import asyncRequireImpl from "../../../../_runtime/02123_asyncRequireImpl.js";
 import StageChannelPermissions from "../../stage_channels/StageChannelPermissions.tsx";
 import RootNavigationRef from "../../main_tabs_v2/RootNavigationRef.native.tsx";
 import ActionSheetActionCreators from "../../action_sheet/native/ActionSheetActionCreators.tsx";
@@ -83,7 +83,7 @@ let closure_35 = async function _handleVoiceOrStageChannelConnectPress(arg0) {
         const obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "JSON", done: "JSON" };
+        return { value: "JSON", done: null };
       }
     } else {
       try {
@@ -322,7 +322,7 @@ function ChannelLongPressActionSheetConnected(channel) {
     },
     items13,
   );
-  const tmp48 = onClose(tmp2[112])(channel, isConjureChannelCandidate);
+  const tmp48 = onClose(tmp2[112])(channel, isConjureChannelCandidate, onClose);
   const tmp5Result28 = tmp5(tmp2[96]);
   let tmp49 = null != tmpResult2Result;
   if (!tmp49) {
@@ -334,18 +334,24 @@ function ChannelLongPressActionSheetConnected(channel) {
   }
   let tmp52 = null;
   if (isConjureMobileEnabled) {
-    let id;
-    if (tmpResult2Result != null) {
-      id = tmpResult2Result.id;
+    tmp52 = null;
+    if (!tmp48.hasEditButton) {
+      let id;
+      if (tmpResult2Result != null) {
+        id = tmpResult2Result.id;
+      }
+      if (id == null) {
+        id = null;
+      }
+      tmp52 = id;
     }
-    if (id == null) {
-      id = null;
-    }
-    tmp52 = id;
   }
   let remixProject = null;
   if (isConjureMobileEnabled) {
-    remixProject = tmp48.remixProject;
+    remixProject = null;
+    if (!tmp48.hasCopyButton) {
+      remixProject = tmp48.remixProject;
+    }
   }
   let userMuted = null;
   if (stateFromStores10) {
@@ -837,7 +843,7 @@ function ChannelLongPressActionSheetConnected(channel) {
             obj43.IconComponent = tmp5(tmp2[74]).ChatIcon;
             obj43.onPress = function onPress() {
               ActionSheetActionCreatorsDefault.hideActionSheet();
-              ModalActionCreatorsDefault.pushLazy(asyncRequireImpl(10664, dependencyMap.paths), { channel });
+              ModalActionCreatorsDefault.pushLazy(asyncRequireImpl(10668, dependencyMap.paths), { channel });
               hideLaunchPadDefault();
             };
             buttons20.push(obj43);
@@ -871,7 +877,7 @@ function ChannelLongPressActionSheetConnected(channel) {
                   const obj2 = { value, done: true };
                   return obj2;
                 } else {
-                  return { value: "JSON", done: "JSON" };
+                  return { value: "JSON", done: null };
                 }
               } else {
                 try {
@@ -900,7 +906,7 @@ function ChannelLongPressActionSheetConnected(channel) {
                   } else {
                     value.openEndStageModal(closure_128_0);
                     paths = 3;
-                    return { value: "JSON", done: "JSON" };
+                    return { value: "JSON", done: null };
                   }
                 } catch (tmp10) {
                   paths = tmp;
@@ -1065,10 +1071,10 @@ function ChannelLongPressActionSheetConnected(channel) {
           tmp = 0 !== items14.length || setting;
         }, items19);
         const obj56 = { value: analyticsLocations, children: null };
-        const obj57 = { showGradient: true, startExpanded: null, header: null, children: null };
+        const obj57 = { showGradient: true, startExpanded: null, handleDisabled: null, header: null, children: null };
         tmp121 = channel.isGuildStageVoice() && stateFromStores6 && canConnect;
         obj57.startExpanded = tmp5(tmp2[115]).isMetaQuest();
-        let header = tmp48.header;
+        ({ hasCover: obj75.handleDisabled, header } = tmp48);
         if (header == null) {
           const obj58 = { icon: tmp24, title: tmpResultResult, subtitle: formatToPlainStringResult };
           header = tmp23(tmp5(tmp2[116]).ActionSheetIconHeader, obj58);
@@ -1085,11 +1091,11 @@ function ChannelLongPressActionSheetConnected(channel) {
               str = "danger";
             }
             return closure_1_33(
-              channel(7609).ActionSheetRow,
+              channel(7612).ActionSheetRow,
               {
                 variant: str,
                 label,
-                icon: closure_1_33(channel(7609).ActionSheetRow.Icon, {
+                icon: closure_1_33(channel(7612).ActionSheetRow.Icon, {
                   IconComponent,
                   style: iconStyle,
                   disableColor,
@@ -1228,7 +1234,7 @@ function ChannelLongPressActionSheetConnected(channel) {
   tmp72 = null != tmp52 && null != guildId1;
 }
 const SafetyWarningTypes = fn(10455).SafetyWarningTypes;
-const ChannelRecord = fn(5004);
+const ChannelRecord = fn(5007);
 ({
   isGuildTextChannelType: closure_9,
   isGuildVocalChannelType: closure_10,

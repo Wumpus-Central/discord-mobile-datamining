@@ -2893,7 +2893,7 @@ class VoiceAndVideoSettings$Type extends MessageType13 {
 }
 const prototype13 = VoiceAndVideoSettings$Type.prototype;
 prototype13["create"] = function create(partialSettings) {
-  const obj = { videoBackgroundFilterDesktop: { oneofKind: "isArray" } };
+  const obj = { videoBackgroundFilterDesktop: { oneofKind: "raw" } };
   const _Object = Object;
   _Object.defineProperty(obj, _mod1197.MESSAGE_TYPE, { enumerable: false, value: this });
   if (undefined !== partialSettings) {
@@ -9730,18 +9730,26 @@ class SafetySettings$Type extends MessageType43 {
         return items;
       },
     };
-    items = [, ,];
+    items = [, , ,];
     items[0] = obj;
     items[1] = { no: 2, name: "ignore_profile_speedbump_disabled", kind: "scalar", T: 8 };
-    items[2] = {
-      no: 3,
-      name: "spending_limit_settings",
+    obj1 = { no: 3, name: "spending_limit_settings", kind: "message", T: null };
+    class T {
+      constructor() {
+        return closure_1_65;
+      }
+    }
+    obj1.T = T;
+    items[2] = obj1;
+    items[3] = {
+      no: 4,
+      name: "subscription_purchases_allowed",
       kind: "message",
       T() {
-        return closure_1_65;
+        return require("wrappers").BoolValue;
       },
     };
-    tmp1 = new tmp("discord_protos.discord_users.v1.SafetySettings", items, new.target);
+    tmp1 = new tmp("discord_protos.discord_users.v1.SafetySettings", items, T);
     return tmp1;
   }
 }
@@ -9777,6 +9785,14 @@ prototype43["internalBinaryRead"] = function internalBinaryRead(pos, arg1, readU
           pos.uint32(),
           readUnknownField,
           obj.spendingLimitSettings,
+        );
+      } else if (4 === tmp5) {
+        let BoolValue = wrappers.BoolValue;
+        obj.subscriptionPurchasesAllowed = BoolValue.internalBinaryRead(
+          pos,
+          pos.uint32(),
+          readUnknownField,
+          obj.subscriptionPurchasesAllowed,
         );
       } else {
         let onRead = readUnknownField.readUnknownField;
@@ -9829,6 +9845,20 @@ prototype43["internalBinaryWrite"] = function internalBinaryWrite(safetySettings
       writeUnknownFields,
     );
   }
+  if (safetySettingsPreset.subscriptionPurchasesAllowed) {
+    const BoolValue = wrappers.BoolValue;
+    const tagResult3 = tag.tag(4, _mod1197.WireType.LengthDelimited);
+    const joined1 = BoolValue.internalBinaryWrite(
+      safetySettingsPreset.subscriptionPurchasesAllowed,
+      tag.tag(4, _mod1197.WireType.LengthDelimited).fork(),
+      writeUnknownFields,
+    ).join();
+    const internalBinaryWriteResult1 = BoolValue.internalBinaryWrite(
+      safetySettingsPreset.subscriptionPurchasesAllowed,
+      tag.tag(4, _mod1197.WireType.LengthDelimited).fork(),
+      writeUnknownFields,
+    );
+  }
   let onWrite = writeUnknownFields.writeUnknownFields;
   if (false !== onWrite) {
     if (1 == onWrite) {
@@ -9856,6 +9886,14 @@ const items36 = [
     kind: "message",
     T() {
       return closure_1_65;
+    },
+  },
+  {
+    no: 4,
+    name: "subscription_purchases_allowed",
+    kind: "message",
+    T() {
+      return require("wrappers").BoolValue;
     },
   },
 ];

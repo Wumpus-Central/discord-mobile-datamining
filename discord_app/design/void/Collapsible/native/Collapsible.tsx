@@ -1,18 +1,18 @@
 // discord_app/design/void/Collapsible/native/Collapsible.tsx
 import nativeDefault from "../../../../../discord_common/js/packages/tokens/native.tsx";
-import _mod1656 from "../../../../../_runtime/metro/01656__.js";
+import _mod1657 from "../../../../../_runtime/metro/01657__.js";
 import spring_spring from "../../../animation/reanimated/spring/spring.tsx";
 import _slicedToArray from "../../../../../_runtime/metro/00032__.js";
 import noop from "../../../../../_runtime/metro/00019__.js";
 
-const _modDef1656 = _mod1656;
+const _modDef1657 = _mod1657;
 
 require = fn;
 const View = fn(17).View;
 const jsxProd = fn(21);
 ({ jsx: closure_6, jsxs: metroImportDefault } = jsxProd);
 let closure_8 = { stiffness: 150, overshootClamping: true };
-const createStyles = fn(5151);
+const createStyles = fn(5154);
 const obj2 = {
   collapsible: { position: "relative", overflow: "hidden" },
   collapsibleContent: { backgroundColor: nativeDefault.colors.BACKGROUND_SURFACE_HIGH },
@@ -63,7 +63,7 @@ export default function Collapsible(isExpanded) {
     CollapsibleTsx1.__workletHash = 912890471066;
     CollapsibleTsx1.__initData = tmp17;
     const items3 = [first, tmp4];
-    const animatedStyle = _mod1656.useAnimatedStyle(CollapsibleTsx1);
+    const animatedStyle = _mod1657.useAnimatedStyle(CollapsibleTsx1);
     const obj3 = { style, children: null };
     const callback1 = noop.useCallback(() => {
       _undefined2(!c0);
@@ -83,7 +83,7 @@ export default function Collapsible(isExpanded) {
     const obj7 = { style: tmp.collapsibleContent, onLayout: tmp10, children: collapsibleContent };
     items5[1] = timestampProducer(View, obj7);
     obj4.children = items5;
-    obj3.children = metroImportDefault(_modDef1656.View, obj4);
+    obj3.children = metroImportDefault(_modDef1657.View, obj4);
     return timestampProducer(View, obj3);
   } else {
     num = 0;

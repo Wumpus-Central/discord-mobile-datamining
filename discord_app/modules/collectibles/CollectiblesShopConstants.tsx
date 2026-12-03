@@ -133,7 +133,7 @@ export const SHOP_CARD_PER_PRODUCT_NEW_BADGE_EXPIRY_SETTINGS = {};
 export const COLLECTIBLES_SHOP_CACHE_DURATION_MS = 600000;
 export const COLLECTIBLES_SHOP_FETCH_ERROR_RETRY_THRESHOLD_MS = 600000;
 export const ViewState = { VISIBLE: 0, [0]: "VISIBLE", HIDDEN: 1, [1]: "HIDDEN", IN: 2, [2]: "IN", OUT: 3, [3]: "OUT" };
-export const CollectiblesUpgradedSearchBarWidthPx = { DEFAULT: 182, [182]: "DEFAULT", WIDE: 256, [256]: "WIDE" };
+export const COLLECTIBLES_SEARCH_BAR_WIDTH_PX = 256;
 export const STATE_TRANSITION_THRESHOLD_PX = 20;
 export const SHOP_SEARCH_QUERY_MAX_LENGTH = 256;
 export const CollectiblesSearchBarCTAName = {
@@ -515,6 +515,7 @@ export const ProductBadgeType = {
   DYNAMIC: "dynamic",
   PROMO_DISCOUNT: "promo_discount",
   PROMO_ORBS_BACK: "promo_orbs_back",
+  PROMOTION: "promotion",
 };
 export const ShopPurchaseType = {
   FIAT: 0,

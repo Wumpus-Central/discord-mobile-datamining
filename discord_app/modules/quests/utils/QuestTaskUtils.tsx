@@ -278,33 +278,33 @@ function formatWatchTaskTimeFromSeconds(arg0, arg1) {
   const padStartResult1 = String(bound2).padStart(2, "0");
   return "" + padStartResult1 + ":" + String(bound3).padStart(2, "0");
 }
-let items = [fn(6020).FirstPartyQuestTaskTypes.PLAY_ON_XBOX, fn(6020).FirstPartyQuestTaskTypes.PLAY_ON_PLAYSTATION];
+let items = [fn(6022).FirstPartyQuestTaskTypes.PLAY_ON_XBOX, fn(6022).FirstPartyQuestTaskTypes.PLAY_ON_PLAYSTATION];
 let closure_129_0 = items;
 const hasSomeConsoleTasks = (arg0) => {
   const config = arg0;
   return config.some((item) => null != config.config.taskConfigV2.tasks[item]);
 };
-const items1 = [fn(6020).FirstPartyQuestTaskTypes.WATCH_VIDEO];
+const items1 = [fn(6022).FirstPartyQuestTaskTypes.WATCH_VIDEO];
 let closure_130_0 = items1;
 const fn2 = (arg0) => {
   const config = arg0;
   return config.some((item) => null != config.config.taskConfigV2.tasks[item]);
 };
-const items2 = [fn(6020).FirstPartyQuestTaskTypes.WATCH_VIDEO_ON_MOBILE];
+const items2 = [fn(6022).FirstPartyQuestTaskTypes.WATCH_VIDEO_ON_MOBILE];
 let closure_131_0 = items2;
 const fn3 = (arg0) => {
   const config = arg0;
   return config.some((item) => null != config.config.taskConfigV2.tasks[item]);
 };
-const items3 = [fn(6020).FirstPartyQuestTaskTypes.WATCH_VIDEO, fn(6020).FirstPartyQuestTaskTypes.WATCH_VIDEO_ON_MOBILE];
+const items3 = [fn(6022).FirstPartyQuestTaskTypes.WATCH_VIDEO, fn(6022).FirstPartyQuestTaskTypes.WATCH_VIDEO_ON_MOBILE];
 let closure_132_0 = items3;
 const fn4 = (arg0) => {
   const config = arg0;
   return config.some((item) => null != config.config.taskConfigV2.tasks[item]);
 };
-const items4 = [fn(6020).FirstPartyQuestTaskTypes.PLAY_ON_DESKTOP, fn(6020).FirstPartyQuestTaskTypes.STREAM_ON_DESKTOP, fn(6020).FirstPartyQuestTaskTypes.PLAY_ON_PLAYSTATION, fn(6020).FirstPartyQuestTaskTypes.PLAY_ON_XBOX, fn(6020).FirstPartyQuestTaskTypes.ACHIEVEMENT_IN_GAME];
+const items4 = [fn(6022).FirstPartyQuestTaskTypes.PLAY_ON_DESKTOP, fn(6022).FirstPartyQuestTaskTypes.STREAM_ON_DESKTOP, fn(6022).FirstPartyQuestTaskTypes.PLAY_ON_PLAYSTATION, fn(6022).FirstPartyQuestTaskTypes.PLAY_ON_XBOX, fn(6022).FirstPartyQuestTaskTypes.ACHIEVEMENT_IN_GAME];
 let closure_133_0 = items4;
-const items5 = [fn(6020).FirstPartyQuestTaskTypes.ACHIEVEMENT_IN_ACTIVITY, fn(6020).FirstPartyQuestTaskTypes.PLAY_ACTIVITY];
+const items5 = [fn(6022).FirstPartyQuestTaskTypes.ACHIEVEMENT_IN_ACTIVITY, fn(6022).FirstPartyQuestTaskTypes.PLAY_ACTIVITY];
 let closure_134_0 = items5;
 const size = fn(2);
 let result = size.fileFinishedImporting("modules/quests/utils/QuestTaskUtils.tsx");
@@ -375,6 +375,9 @@ export function hasAchievementActivityTask(quest) {
 }
 export function hasAchievementInGameTask(quest) {
   return null != quest.config.taskConfigV2.tasks[FirstPartyQuestTaskTypes.FirstPartyQuestTaskTypes.ACHIEVEMENT_IN_GAME];
+}
+export function hasAchievementInPlatformTask(arg0) {
+  return null != arg0.config.taskConfigV2.tasks[FirstPartyQuestTaskTypes.FirstPartyQuestTaskTypes.ACHIEVEMENT_IN_PLATFORM];
 }
 export function hasPlayActivityTask(quest) {
   return null != quest.config.taskConfigV2.tasks[FirstPartyQuestTaskTypes.FirstPartyQuestTaskTypes.PLAY_ACTIVITY];
@@ -465,178 +468,184 @@ export function getDefaultWatchVideoTask(config) {
   return tmp3;
 }
 export function getQuestTaskDetails(value, DESKTOP) {
-  if (arr.some((item) => null != value.config.taskConfigV2.tasks[item])) {
-    let obj = { progressSeconds: 0, targetSeconds: 1, targetMinutes: 1, percentComplete: 0, taskType: FirstPartyQuestTaskTypes.FirstPartyQuestTaskTypes.STREAM_ON_DESKTOP };
-    let tmp13Result = obj;
-  } else if (typeof fn === "function") {
-    if (closure_133_0.some((item) => null != config.config.taskConfigV2.tasks[item])) {
-      const obj2 = { quest: value, includeTaskTypes: null };
-      if (DESKTOP != null) {
-        obj2.includeTaskTypes = DESKTOP;
-        tmp13Result = (function _getLatestTaskDetails(arg0) {
-          ({ quest, includeTaskTypes } = arg0);
-          if (includeTaskTypes === undefined) {
-            includeTaskTypes = value(6020).FirstPartyQuestTaskTypesSets.ALL;
-          }
-          const userStatus = quest.userStatus;
-          let progress;
-          if (userStatus != null) {
-            progress = userStatus.progress;
-          }
-          if (progress == null) {
-            progress = {};
-          }
-          const values = Object.values(progress);
-          const sorted = values.sort((heartbeat, heartbeat2) => {
-            let lastBeatAt1;
-            if (heartbeat != null) {
-              heartbeat = heartbeat.heartbeat;
+  if (null != value.config.taskConfigV2.tasks[FirstPartyQuestTaskTypes.FirstPartyQuestTaskTypes.ACHIEVEMENT_IN_PLATFORM]) {
+    const obj2 = { quest: value, taskType: FirstPartyQuestTaskTypes.FirstPartyQuestTaskTypes.ACHIEVEMENT_IN_PLATFORM };
+    let tmp12Result = _getTaskDetailsForType(obj2);
+  } else {
+    const _Array = Array;
+    if (arr.some((item) => null != value.config.taskConfigV2.tasks[item])) {
+      let obj3 = { progressSeconds: 0, targetSeconds: 1, targetMinutes: 1, percentComplete: 0, taskType: FirstPartyQuestTaskTypes.FirstPartyQuestTaskTypes.STREAM_ON_DESKTOP };
+      tmp12Result = obj3;
+    } else if (typeof fn === "function") {
+      if (closure_133_0.some((item) => null != config.config.taskConfigV2.tasks[item])) {
+        const obj4 = { quest: value, includeTaskTypes: null };
+        if (DESKTOP != null) {
+          obj4.includeTaskTypes = DESKTOP;
+          tmp12Result = (function _getLatestTaskDetails(arg0) {
+            ({ quest, includeTaskTypes } = arg0);
+            if (includeTaskTypes === undefined) {
+              includeTaskTypes = value(6022).FirstPartyQuestTaskTypesSets.ALL;
+            }
+            const userStatus = quest.userStatus;
+            let progress;
+            if (userStatus != null) {
+              progress = userStatus.progress;
+            }
+            if (progress == null) {
+              progress = {};
+            }
+            const values = Object.values(progress);
+            const sorted = values.sort((heartbeat, heartbeat2) => {
+              let lastBeatAt1;
               if (heartbeat != null) {
-                lastBeatAt1 = heartbeat.lastBeatAt;
-              }
-            }
-            if (heartbeat2 != null) {
-              heartbeat2 = heartbeat2.heartbeat;
-              if (heartbeat2 != null) {
-                const lastBeatAt = heartbeat2.lastBeatAt;
-              }
-            }
-            if (null != lastBeatAt1) {
-              if (null != lastBeatAt) {
-                const _Date3 = Date;
-                const date = new Date(lastBeatAt1);
-                const _Date4 = Date;
-                const date1 = new Date(lastBeatAt);
-                let num3 = 1;
-                if (valueOfResult > date1.valueOf()) {
-                  num3 = -1;
-                }
-                let num = num3;
-                valueOfResult = date.valueOf();
-              }
-              return num;
-            }
-            if (null == lastBeatAt1) {
-              if (null == lastBeatAt) {
-                let updatedAt;
+                heartbeat = heartbeat.heartbeat;
                 if (heartbeat != null) {
-                  updatedAt = heartbeat.updatedAt;
+                  lastBeatAt1 = heartbeat.lastBeatAt;
                 }
-                if (null != updatedAt) {
-                  let updatedAt1;
-                  if (heartbeat2 != null) {
-                    updatedAt1 = heartbeat2.updatedAt;
+              }
+              if (heartbeat2 != null) {
+                heartbeat2 = heartbeat2.heartbeat;
+                if (heartbeat2 != null) {
+                  const lastBeatAt = heartbeat2.lastBeatAt;
+                }
+              }
+              if (null != lastBeatAt1) {
+                if (null != lastBeatAt) {
+                  const _Date3 = Date;
+                  const date = new Date(lastBeatAt1);
+                  const _Date4 = Date;
+                  const date1 = new Date(lastBeatAt);
+                  let num3 = 1;
+                  if (valueOfResult > date1.valueOf()) {
+                    num3 = -1;
                   }
-                  if (null != updatedAt1) {
-                    const _Date = Date;
-                    const date2 = new Date(heartbeat.updatedAt);
-                    const _Date2 = Date;
-                    const date3 = new Date(heartbeat2.updatedAt);
-                    let num2 = 1;
-                    if (valueOfResult2 > date3.valueOf()) {
-                      num2 = -1;
+                  let num = num3;
+                  valueOfResult = date.valueOf();
+                }
+                return num;
+              }
+              if (null == lastBeatAt1) {
+                if (null == lastBeatAt) {
+                  let updatedAt;
+                  if (heartbeat != null) {
+                    updatedAt = heartbeat.updatedAt;
+                  }
+                  if (null != updatedAt) {
+                    let updatedAt1;
+                    if (heartbeat2 != null) {
+                      updatedAt1 = heartbeat2.updatedAt;
                     }
-                    num = num2;
-                    valueOfResult2 = date2.valueOf();
+                    if (null != updatedAt1) {
+                      const _Date = Date;
+                      const date2 = new Date(heartbeat.updatedAt);
+                      const _Date2 = Date;
+                      const date3 = new Date(heartbeat2.updatedAt);
+                      let num2 = 1;
+                      if (valueOfResult2 > date3.valueOf()) {
+                        num2 = -1;
+                      }
+                      num = num2;
+                      valueOfResult2 = date2.valueOf();
+                    }
                   }
                 }
               }
-            }
-            num = 1;
-            if (null != lastBeatAt1) {
               num = 1;
-              if (null == lastBeatAt) {
-                num = -1;
-              }
-            }
-          });
-          const found = sorted.filter(value(1256).isNotNullish);
-          const obj3 = found[Symbol.iterator]();
-          while (obj3 !== undefined) {
-            let tmp6 = _parseFirstPartyTaskType(tmp4.eventName);
-            let tmp7 = tmp6;
-            if (null != tmp6) {
-              let hasItem;
-              if (includeTaskTypes != null) {
-                hasItem = includeTaskTypes.has(tmp7);
-              }
-              if (hasItem) {
-                let obj = { quest, taskType: null, includeTaskTypes: null };
-                obj.taskType = tmp7;
-                obj.includeTaskTypes = includeTaskTypes;
-                let tmp12 = _getTaskDetailsForType(obj);
-                if (null != tmp12) {
-                  obj3.return();
-                  return tmp12;
+              if (null != lastBeatAt1) {
+                num = 1;
+                if (null == lastBeatAt) {
+                  num = -1;
                 }
               }
+            });
+            const found = sorted.filter(value(1256).isNotNullish);
+            const obj3 = found[Symbol.iterator]();
+            while (obj3 !== undefined) {
+              let tmp6 = _parseFirstPartyTaskType(tmp4.eventName);
+              let tmp7 = tmp6;
+              if (null != tmp6) {
+                let hasItem;
+                if (includeTaskTypes != null) {
+                  hasItem = includeTaskTypes.has(tmp7);
+                }
+                if (hasItem) {
+                  let obj = { quest, taskType: null, includeTaskTypes: null };
+                  obj.taskType = tmp7;
+                  obj.includeTaskTypes = includeTaskTypes;
+                  let tmp12 = _getTaskDetailsForType(obj);
+                  if (null != tmp12) {
+                    obj3.return();
+                    return tmp12;
+                  }
+                }
+              }
+              continue;
             }
-            continue;
-          }
-          return _getTaskDetailsForType({ quest, includeTaskTypes });
-        })(obj2);
-      } else {
-        const FirstPartyQuestTaskTypesSets = FirstPartyQuestTaskTypes.FirstPartyQuestTaskTypesSets;
-        const tmp23 = isQuestProgressingOnConsole(value);
-      }
-    } else if (typeof fn4 === "function") {
-      if (closure_136_0.some((item) => null != config.config.taskConfigV2.tasks[item])) {
-        let obj3 = { quest: value, taskType: null };
-        const config = value.config;
-        let tmp14 = config.taskConfigV2.tasks[FirstPartyQuestTaskTypes.FirstPartyQuestTaskTypes.WATCH_VIDEO];
-        const tmp15 = config.taskConfigV2.tasks[FirstPartyQuestTaskTypes.FirstPartyQuestTaskTypes.WATCH_VIDEO_ON_MOBILE];
-        if (null == tmp14) {
-          let tmp18 = tmp15;
-          if (tmp15 == null) {
-            tmp18 = tmp14;
-          }
-          if (tmp18 == null) {
-            tmp18 = null;
-          }
-          let tmp17 = tmp18;
+            return _getTaskDetailsForType({ quest, includeTaskTypes });
+          })(obj4);
         } else {
-          tmp17 = tmp15;
+          const FirstPartyQuestTaskTypesSets = FirstPartyQuestTaskTypes.FirstPartyQuestTaskTypesSets;
+          const tmp20 = isQuestProgressingOnConsole(value);
         }
-        let type;
-        if (tmp17 != null) {
-          type = tmp17.type;
-        }
-        obj3.taskType = type;
-        tmp13Result = _getTaskDetailsForType(obj3);
-      } else {
-        let tmp8 = null != value;
-        if (tmp8) {
-          tmp8 = null != value.config.taskConfigV2.tasks[FirstPartyQuestTaskTypes.FirstPartyQuestTaskTypes.PLAY_ON_DESKTOP];
-        }
-        if (tmp8) {
-          const obj4 = { quest: value, taskType: FirstPartyQuestTaskTypes.FirstPartyQuestTaskTypes.PLAY_ON_DESKTOP };
-          tmp13Result = _getTaskDetailsForType(obj4);
-        } else if (null != value.config.taskConfigV2.tasks[FirstPartyQuestTaskTypes.FirstPartyQuestTaskTypes.PLAY_ACTIVITY]) {
-          const obj5 = { quest: value, taskType: FirstPartyQuestTaskTypes.FirstPartyQuestTaskTypes.PLAY_ACTIVITY };
-          tmp13Result = _getTaskDetailsForType(obj5);
+      } else if (typeof fn4 === "function") {
+        if (closure_136_0.some((item) => null != config.config.taskConfigV2.tasks[item])) {
+          const obj5 = { quest: value, taskType: null };
+          const config = value.config;
+          let tmp13 = config.taskConfigV2.tasks[FirstPartyQuestTaskTypes.FirstPartyQuestTaskTypes.WATCH_VIDEO];
+          let tmp14 = config.taskConfigV2.tasks[FirstPartyQuestTaskTypes.FirstPartyQuestTaskTypes.WATCH_VIDEO_ON_MOBILE];
+          if (null == tmp13) {
+            let tmp16 = tmp14;
+            if (tmp14 == null) {
+              tmp16 = tmp13;
+            }
+            if (tmp16 == null) {
+              tmp16 = null;
+            }
+            let tmp15 = tmp16;
+          } else {
+            tmp15 = tmp14;
+          }
+          let type;
+          if (tmp15 != null) {
+            type = tmp15.type;
+          }
+          obj5.taskType = type;
+          tmp12Result = _getTaskDetailsForType(obj5);
         } else {
-          const obj6 = { quest: value, taskType: FirstPartyQuestTaskTypes.FirstPartyQuestTaskTypes.STREAM_ON_DESKTOP };
-          tmp13Result = _getTaskDetailsForType(obj6);
+          let tmp7 = null != value;
+          if (tmp7) {
+            tmp7 = null != value.config.taskConfigV2.tasks[FirstPartyQuestTaskTypes.FirstPartyQuestTaskTypes.PLAY_ON_DESKTOP];
+          }
+          if (tmp7) {
+            const obj6 = { quest: value, taskType: FirstPartyQuestTaskTypes.FirstPartyQuestTaskTypes.PLAY_ON_DESKTOP };
+            tmp12Result = _getTaskDetailsForType(obj6);
+          } else if (null != value.config.taskConfigV2.tasks[FirstPartyQuestTaskTypes.FirstPartyQuestTaskTypes.PLAY_ACTIVITY]) {
+            const obj7 = { quest: value, taskType: FirstPartyQuestTaskTypes.FirstPartyQuestTaskTypes.PLAY_ACTIVITY };
+            tmp12Result = _getTaskDetailsForType(obj7);
+          } else {
+            let obj = { quest: value, taskType: FirstPartyQuestTaskTypes.FirstPartyQuestTaskTypes.STREAM_ON_DESKTOP };
+            tmp12Result = _getTaskDetailsForType(obj);
+          }
         }
+      } else {
+        throw new TypeError("Trying to call a non-function");
       }
     } else {
       throw new TypeError("Trying to call a non-function");
     }
-  } else {
-    throw new TypeError("Trying to call a non-function");
+    arr = Array.from(FirstPartyQuestTaskTypes.FirstPartyQuestTaskTypesSets.IN_GAME);
   }
-  if (null != tmp13Result) {
-    return tmp13Result;
+  if (null != tmp12Result) {
+    return tmp12Result;
   } else {
-    const obj7 = { quest: value };
-    let tmp26 = _getTaskDetailsForType(obj7);
-    if (null == tmp26) {
-      const obj8 = { progressSeconds: 0, targetSeconds: 1, targetMinutes: 1, percentComplete: 0, taskType: FirstPartyQuestTaskTypes.FirstPartyQuestTaskTypes.STREAM_ON_DESKTOP };
-      tmp26 = obj8;
+    const obj8 = { quest: value };
+    let tmp24 = _getTaskDetailsForType(obj8);
+    if (null == tmp24) {
+      const obj9 = { progressSeconds: 0, targetSeconds: 1, targetMinutes: 1, percentComplete: 0, taskType: FirstPartyQuestTaskTypes.FirstPartyQuestTaskTypes.STREAM_ON_DESKTOP };
+      tmp24 = obj9;
     }
-    return tmp26;
+    return tmp24;
   }
-  arr = Array.from(FirstPartyQuestTaskTypes.FirstPartyQuestTaskTypesSets.IN_GAME);
 }
 export function getDefaultInGameTask(config) {
   const tasks = config.taskConfigV2.tasks;

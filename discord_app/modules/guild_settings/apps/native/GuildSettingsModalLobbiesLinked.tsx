@@ -9,10 +9,10 @@ const require = fn;
 function SyncingToGamesItem(channels) {
   channels = channels.channels;
   const isOnlySection = channels.isOnlySection;
-  dependencyMap = channels(1503).useNavigation();
-  let obj = channels(1503);
+  dependencyMap = channels(1504).useNavigation();
+  let obj = channels(1504);
   const tmp = channels;
-  const getOrFetchApplication = channels(7572).useGetOrFetchApplication(channels.applicationId);
+  const getOrFetchApplication = channels(7575).useGetOrFetchApplication(channels.applicationId);
   let tmp5Result = null;
   if (0 !== channels.length) {
     let name;
@@ -25,15 +25,15 @@ function SyncingToGamesItem(channels) {
       children: channels.map((id) => {
         const channel = id;
         let obj = {
-          label: channels(5766).computeChannelName(id, UserStore, RelationshipStore),
+          label: channels(5768).computeChannelName(id, UserStore, RelationshipStore),
           icon: null,
           arrow: true,
           onPress: null,
         };
         const obj3 = { IconComponent: null };
-        const obj2 = channels(5766);
-        obj3.IconComponent = channels(6655).getChannelIconComponent(id);
-        obj.icon = closure_1_6(channels(6756).TableRow.Icon, obj3);
+        const obj2 = channels(5768);
+        obj3.IconComponent = channels(6658).getChannelIconComponent(id);
+        obj.icon = closure_1_6(channels(6759).TableRow.Icon, obj3);
         obj.onPress = function onPress() {
           const obj = { channel, numScreensToPop: null };
           let num = 1;
@@ -46,10 +46,10 @@ function SyncingToGamesItem(channels) {
           obj.numScreensToPop = num;
           closure_2.push(GuildSettingsSections.EDIT_LINKED_LOBBY, obj);
         };
-        return closure_1_6(channels(6756).TableRow, obj, id.id);
+        return closure_1_6(channels(6759).TableRow, obj, id.id);
       }),
     };
-    tmp5Result = closure_6(tmp(6847).TableRowGroup, obj3);
+    tmp5Result = closure_6(tmp(6850).TableRowGroup, obj3);
   }
   return tmp5Result;
 }

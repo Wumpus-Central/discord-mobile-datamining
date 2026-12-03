@@ -7,8 +7,8 @@ const size = fn(2);
 let result = size.fileFinishedImporting("modules/panels/morphable/native/useScreenNameSharedValue.tsx");
 
 export default function useScreenNameSharedValue() {
-  let rootNavigationRef = sharedValue(5328).getRootNavigationRef();
-  let obj = sharedValue(5328);
+  let rootNavigationRef = sharedValue(5331).getRootNavigationRef();
+  let obj = sharedValue(5331);
   let isReadyResult;
   if (rootNavigationRef != null) {
     isReadyResult = rootNavigationRef.isReady();
@@ -26,7 +26,7 @@ export default function useScreenNameSharedValue() {
   } else {
     tmp2 = unknown;
   }
-  sharedValue = sharedValue(1656).useSharedValue(tmp2);
+  sharedValue = sharedValue(1657).useSharedValue(tmp2);
   items = [sharedValue];
   const effect = noop.useEffect(() => {
     function handleStateChange() {

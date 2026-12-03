@@ -1,0 +1,71 @@
+// discord_app/modules/conjure/publish/conjureBotPermissions.tsx
+import Constants from "../../../Constants.tsx";
+import BigFlagUtilsAll from "../../../../discord_common/js/shared/utils/BigFlagUtils.tsx";
+import permissions from "../../oauth2/permissions.tsx";
+import size from "../../../../_runtime/metro/00002__.js";
+
+const require = globalThis.__r;
+
+const Permissions = Constants.Permissions;
+let result = size.fileFinishedImporting("modules/conjure/publish/conjureBotPermissions.tsx");
+
+export function approvesConjureProjectPermissions(integrationStatus) {
+  let prop;
+  if (integrationStatus != null) {
+    prop = integrationStatus.pending_bot_permissions;
+  }
+  return null != prop;
+}
+export function conjurePendingBotPermissions(integrationStatus) {
+  let prop;
+  if (integrationStatus != null) {
+    prop = integrationStatus.pending_bot_permissions;
+  }
+  let tmp2 = null;
+  if (null != prop) {
+    tmp2 = null;
+    if ("0" !== prop) {
+      tmp2 = prop;
+    }
+  }
+  return tmp2;
+}
+export function conjureBotPermissionsWithin(result, arg1) {
+  const deserializer = BigFlagUtilsAll;
+  const arr = BigFlagUtilsAll;
+  const deserializer2 = BigFlagUtilsAll;
+  const str = arr.filter(deserializer.deserialize(result), deserializer2.deserialize(arg1));
+  const deserializeResult = deserializer.deserialize(result);
+  let str1 = null;
+  if (!obj.equals(str, BigFlagUtilsAll.EMPTY_FLAG)) {
+    str1 = str.toString();
+  }
+  return str1;
+}
+export function conjureBotPermissionEntries(arg0) {
+  const deserializer = BigFlagUtilsAll;
+  const map = new Map();
+  const values = Object.values(Permissions);
+  for (const item10023 of values) {
+    let obj2 = BigFlagUtilsAll;
+    if (obj2.has(deserializeResult, item10023)) {
+      let str1 = item10023.toString();
+      let obj3 = permissions;
+      let result = map.set(str1, obj3.getPermissionName(item10023));
+    }
+    continue;
+  }
+  items = [...map];
+  return items.map((item) => {
+    [tmp, tmp2] = item;
+    return { permission, name };
+  });
+}
+export function conjureBotPermissionNames(pendingBotPermissions) {
+  const deserializer = BigFlagUtilsAll;
+  _require = deserializer.deserialize(pendingBotPermissions);
+  const values = Object.values(Permissions);
+  const found = values.filter((item) => BigFlagUtilsAll.has(closure_0, item));
+  items = [...new Set(found.map(require("permissions").getPermissionName))];
+  return items;
+}

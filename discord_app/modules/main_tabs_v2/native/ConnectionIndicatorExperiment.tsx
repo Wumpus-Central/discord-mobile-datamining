@@ -5,7 +5,7 @@ import size from "../../../../_runtime/metro/00002__.js";
 const obj = {
   name: "2025-12-connection-indicator",
   kind: "user",
-  defaultConfig: { timeoutMs: "JSON", hidden: "JSON" },
+  defaultConfig: { timeoutMs: "JSON", hidden: null },
   variations: null,
 };
 const obj2 = {

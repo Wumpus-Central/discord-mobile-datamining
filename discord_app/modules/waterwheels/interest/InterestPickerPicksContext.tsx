@@ -11,8 +11,8 @@ const value = {
   getPicks() {
     return InterestPickerSessionStore.getPicks();
   },
-  setPicks(gameIds) {
-    return InterestPickerActionCreators.setInterestPickerPicks(gameIds);
+  setPicks(items) {
+    return InterestPickerActionCreators.setInterestPickerPicks(items);
   },
 };
 const size = fn(2);

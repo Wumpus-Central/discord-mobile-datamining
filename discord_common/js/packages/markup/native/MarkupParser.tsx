@@ -1,5 +1,5 @@
 // discord_common/js/packages/markup/native/MarkupParser.tsx
-import _modDef2071 from "../../../../../_runtime/metro/02071__.js";
+import _modDef2072 from "../../../../../_runtime/metro/02072__.js";
 import MarkupASTUtils from "../MarkupASTUtils.tsx";
 import size from "../../../../../_runtime/metro/00002__.js";
 
@@ -35,7 +35,7 @@ let result = size.fileFinishedImporting("../discord_common/js/packages/markup/na
 
 export default {
   astParserFor(importDefaultResultResult) {
-    closure_0 = _modDef2071.parserFor(importDefaultResultResult);
+    closure_0 = _modDef2072.parserFor(importDefaultResultResult);
     return (arg0) => {
       let str = arg0;
       if (arg0 === undefined) {
@@ -63,9 +63,9 @@ export default {
     };
   },
   reactParserFor(rules) {
-    closure_0 = _modDef2071.parserFor(rules);
-    let obj2 = _modDef2071;
-    importDefault = obj2.reactFor(_modDef2071.ruleOutput(rules, "react"));
+    closure_0 = _modDef2072.parserFor(rules);
+    let obj2 = _modDef2072;
+    importDefault = obj2.reactFor(_modDef2072.ruleOutput(rules, "react"));
     return () => {
       let str = arg0;
       if (arg0 === undefined) {

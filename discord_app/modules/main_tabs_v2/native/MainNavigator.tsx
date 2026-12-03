@@ -84,19 +84,19 @@ function getOrbsArcadeGameComponent() {
   return require("OrbsArcadeGameScreen").default;
 }
 const View = fn(17).View;
-let closure_7 = fn(17833).StackNavigationAnimationSettings;
+let closure_7 = fn(17890).StackNavigationAnimationSettings;
 const Constants = fn(1071);
 ({ AnalyticEvents: closure_8, DrawerSourceTypes: closure_9 } = Constants);
 const jsxProd = fn(21);
 ({ jsx: closure_10, jsxs: closure_11, Fragment: closure_12 } = jsxProd);
 const mainNavigator = "mainNavigator";
-const createStyles = fn(5151);
+const createStyles = fn(5154);
 let closure_14 = createStyles.createStyles({ flex: { flex: 1 } });
 let PlatformUtils = fn(1380);
 PlatformUtils = PlatformUtils.isIOS();
 if (PlatformUtils) {
-  PlatformUtils = fn(5108).getSystemVersionMajor() <= 15;
-  let obj4 = fn(5108);
+  PlatformUtils = fn(5111).getSystemVersionMajor() <= 15;
+  let obj4 = fn(5111);
 }
 function getChannelScreen() {
   let animation = arg0;
@@ -111,9 +111,9 @@ function getChannelScreen() {
     listeners: {
       beforeRemove(data) {
         if (null != obj.getBestActiveInput()) {
-          const obj2 = { type: animation(1629).KeyboardTypes.SYSTEM };
-          animation(1501).setKeyboardType(obj2);
-          const tmpResult = animation(1501);
+          const obj2 = { type: animation(1630).KeyboardTypes.SYSTEM };
+          animation(1502).setKeyboardType(obj2);
+          const tmpResult = animation(1502);
         }
         data = data.data;
         let type;
@@ -123,20 +123,20 @@ function getChannelScreen() {
             type = action.type;
           }
         }
-        obj = animation(5735);
+        obj = animation(5737);
         if ("GO_BACK" === type) {
           let SWIPE = constants2.BACK_BUTTON;
         } else {
           SWIPE = constants2.SWIPE;
         }
-        closure_1_1(5533).trackWithMetadata(constants.CHANNEL_BACK_NAVIGATED, { source: SWIPE });
-        const obj4 = closure_1_1(5533);
+        closure_1_1(5535).trackWithMetadata(constants.CHANNEL_BACK_NAVIGATED, { source: SWIPE });
+        const obj4 = closure_1_1(5535);
       },
     },
     options(arg0) {
-      const obj = { headerShown: true, header: styles(8973).renderHeader };
+      const obj = { headerShown: true, header: styles(8976).renderHeader };
       ({ navigation, route } = arg0);
-      const merged = Object.assign(styles(8973).getDefaultChannelStackHeaderProps(navigation, route));
+      const merged = Object.assign(styles(8976).getDefaultChannelStackHeaderProps(navigation, route));
       const merged1 = Object.assign(animation2);
       obj.animation = animation;
       return obj;
@@ -213,7 +213,7 @@ export default noop.memo(function StackNavigator() {
               if (closure_1_15) {
                 str = "default";
               }
-              const merged = Object.assign(animation(8973).getDefaultStackHeaderProps(navigation.navigation));
+              const merged = Object.assign(animation(8976).getDefaultStackHeaderProps(navigation.navigation));
               const merged1 = Object.assign(animation2);
               return { orientation: str, headerShown: false };
             },
@@ -239,9 +239,9 @@ export default noop.memo(function StackNavigator() {
             listeners: {
               beforeRemove(data) {
                 if (null != obj.getBestActiveInput()) {
-                  const obj2 = { type: animation(1629).KeyboardTypes.SYSTEM };
-                  animation(1501).setKeyboardType(obj2);
-                  const tmpResult = animation(1501);
+                  const obj2 = { type: animation(1630).KeyboardTypes.SYSTEM };
+                  animation(1502).setKeyboardType(obj2);
+                  const tmpResult = animation(1502);
                 }
                 data = data.data;
                 let type;
@@ -251,20 +251,20 @@ export default noop.memo(function StackNavigator() {
                     type = action.type;
                   }
                 }
-                obj = animation(5735);
+                obj = animation(5737);
                 if ("GO_BACK" === type) {
                   let SWIPE = constants2.BACK_BUTTON;
                 } else {
                   SWIPE = constants2.SWIPE;
                 }
-                closure_1_1(5533).trackWithMetadata(constants.CHANNEL_BACK_NAVIGATED, { source: SWIPE });
-                const obj4 = closure_1_1(5533);
+                closure_1_1(5535).trackWithMetadata(constants.CHANNEL_BACK_NAVIGATED, { source: SWIPE });
+                const obj4 = closure_1_1(5535);
               },
             },
             options(arg0) {
-              const obj = { headerShown: true, header: styles(8973).renderHeader };
+              const obj = { headerShown: true, header: styles(8976).renderHeader };
               ({ navigation, route } = arg0);
-              const merged = Object.assign(styles(8973).getDefaultChannelStackHeaderProps(navigation, route));
+              const merged = Object.assign(styles(8976).getDefaultChannelStackHeaderProps(navigation, route));
               const merged1 = Object.assign(animation2);
               obj.animation = animation;
               return obj;
@@ -465,7 +465,7 @@ export default noop.memo(function StackNavigator() {
             if (closure_1_15) {
               str = "default";
             }
-            const merged = Object.assign(animation(8973).getDefaultStackHeaderProps(navigation.navigation));
+            const merged = Object.assign(animation(8976).getDefaultStackHeaderProps(navigation.navigation));
             const merged1 = Object.assign(animation2);
             return { orientation: str, headerShown: false };
           },
@@ -491,9 +491,9 @@ export default noop.memo(function StackNavigator() {
           listeners: {
             beforeRemove(data) {
               if (null != obj.getBestActiveInput()) {
-                const obj2 = { type: animation(1629).KeyboardTypes.SYSTEM };
-                animation(1501).setKeyboardType(obj2);
-                const tmpResult = animation(1501);
+                const obj2 = { type: animation(1630).KeyboardTypes.SYSTEM };
+                animation(1502).setKeyboardType(obj2);
+                const tmpResult = animation(1502);
               }
               data = data.data;
               let type;
@@ -503,20 +503,20 @@ export default noop.memo(function StackNavigator() {
                   type = action.type;
                 }
               }
-              obj = animation(5735);
+              obj = animation(5737);
               if ("GO_BACK" === type) {
                 let SWIPE = constants2.BACK_BUTTON;
               } else {
                 SWIPE = constants2.SWIPE;
               }
-              closure_1_1(5533).trackWithMetadata(constants.CHANNEL_BACK_NAVIGATED, { source: SWIPE });
-              const obj4 = closure_1_1(5533);
+              closure_1_1(5535).trackWithMetadata(constants.CHANNEL_BACK_NAVIGATED, { source: SWIPE });
+              const obj4 = closure_1_1(5535);
             },
           },
           options(arg0) {
-            const obj = { headerShown: true, header: styles(8973).renderHeader };
+            const obj = { headerShown: true, header: styles(8976).renderHeader };
             ({ navigation, route } = arg0);
-            const merged = Object.assign(styles(8973).getDefaultChannelStackHeaderProps(navigation, route));
+            const merged = Object.assign(styles(8976).getDefaultChannelStackHeaderProps(navigation, route));
             const merged1 = Object.assign(animation2);
             obj.animation = animation;
             return obj;
@@ -561,7 +561,7 @@ export default noop.memo(function StackNavigator() {
           if (!tmp3Result.isDuo()) {
             obj2 = { presentation: "modal" };
           }
-          tmp3Result = styles(5108);
+          tmp3Result = styles(5111);
         }
         const obj3 = {};
         const merged = Object.assign(tmp2(obj2));
@@ -587,7 +587,7 @@ export default noop.memo(function StackNavigator() {
           if (!tmp3Result.isDuo()) {
             obj2 = { presentation: "modal" };
           }
-          tmp3Result = styles(5108);
+          tmp3Result = styles(5111);
         }
         const obj3 = {};
         const merged = Object.assign(tmp2(obj2));

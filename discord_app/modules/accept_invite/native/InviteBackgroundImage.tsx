@@ -1,19 +1,19 @@
 // discord_app/modules/accept_invite/native/InviteBackgroundImage.tsx
 import FastImageDefault from "../../../components_native/common/FastImage.tsx";
-import _modDef13528 from "../../../../discord_assets/assets/images/native/invite-bg-3x.png.js";
-import _modDef13529 from "../../../../_runtime/metro/13529__.js";
+import _modDef13524 from "../../../../discord_assets/assets/images/native/invite-bg-3x.png.js";
+import _modDef13525 from "../../../../_runtime/metro/13525__.js";
 import noop from "../../../../_runtime/metro/00019__.js";
 
 const jsx = fn(21).jsx;
-let source = { uri: _modDef13528 };
+let source = { uri: _modDef13524 };
 let closure_4 = { width: 192.33333333333334, height: 416 };
 const size = fn(2);
 const result = size.fileFinishedImporting("modules/accept_invite/native/InviteBackgroundImage.tsx");
 
 export function InviteBackgroundImage(arg0) {
   ({ resizeMode, style } = arg0);
-  source = { source, placeholder: _modDef13529, style: null, resizeMode };
+  source = { source, placeholder: _modDef13525, style: null, resizeMode };
   items = [closure_4, style];
   source.style = items;
-  return jsx(FastImageDefault, { source, placeholder: _modDef13529, style: null, resizeMode });
+  return jsx(FastImageDefault, { source, placeholder: _modDef13525, style: null, resizeMode });
 }

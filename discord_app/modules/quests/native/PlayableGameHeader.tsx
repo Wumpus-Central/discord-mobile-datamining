@@ -1,6 +1,6 @@
 // discord_app/modules/quests/native/PlayableGameHeader.tsx
 import nativeDefault from "../../../../discord_common/js/packages/tokens/native.tsx";
-import _mod1656 from "../../../../_runtime/metro/01656__.js";
+import _mod1657 from "../../../../_runtime/metro/01657__.js";
 import spring_spring from "../../../design/animation/reanimated/spring/spring.tsx";
 import timing_timing from "../../../design/animation/reanimated/timing/timing.tsx";
 import noop from "../../../../_runtime/metro/00019__.js";
@@ -11,15 +11,15 @@ const require = globalThis.__r;
 require = fn;
 get_ActivityIndicator = fn(17);
 ({ PixelRatio: closure_4, View: hasOwnProperty } = get_ActivityIndicator);
-const orbAmount = fn(6012).PLAYABLE_REWARD_ORB_QUANTITY;
+const orbAmount = fn(6014).PLAYABLE_REWARD_ORB_QUANTITY;
 const jsxProd = fn(21);
 ({ jsx: closure_8, jsxs: closure_9 } = jsxProd);
 let c10 = 1.25;
-const TextVariantsFlat = fn(5671).TextVariantsFlat;
+const TextVariantsFlat = fn(5673).TextVariantsFlat;
 const lineHeight = TextVariantsFlat.find((name) => "body-sm/medium" === name.name).lineHeight;
 const PX_16 = nativeDefault.space.PX_16;
 let closure_13 = { damping: 20, stiffness: 240, mass: 1 };
-const createStyles = fn(5151);
+const createStyles = fn(5154);
 let obj2 = {
   header: {
     height: 56,
@@ -92,21 +92,21 @@ export default function PlayableGameHeader(playable) {
   if (isClaimed) {
     num = 1;
   }
-  sharedValue = require("../../../../_runtime/metro/01656__.js").useSharedValue(num);
-  let obj2 = require("../../../../_runtime/metro/01656__.js");
+  sharedValue = require("../../../../_runtime/metro/01657__.js").useSharedValue(num);
+  let obj2 = require("../../../../_runtime/metro/01657__.js");
   let num2 = 0;
   if (isClaimed) {
     num2 = 1;
   }
-  sharedValue1 = require("../../../../_runtime/metro/01656__.js").useSharedValue(num2);
-  const tmp5Result = require("../../../../_runtime/metro/01656__.js");
+  sharedValue1 = require("../../../../_runtime/metro/01657__.js").useSharedValue(num2);
+  const tmp5Result = require("../../../../_runtime/metro/01657__.js");
   let num3 = 0;
   if (isClaimed) {
     num3 = 1;
   }
-  sharedValue2 = require("../../../../_runtime/metro/01656__.js").useSharedValue(num3);
-  const tmp5Result7 = require("../../../../_runtime/metro/01656__.js");
-  sharedValue3 = require("../../../../_runtime/metro/01656__.js").useSharedValue(
+  sharedValue2 = require("../../../../_runtime/metro/01657__.js").useSharedValue(num3);
+  const tmp5Result7 = require("../../../../_runtime/metro/01657__.js");
+  sharedValue3 = require("../../../../_runtime/metro/01657__.js").useSharedValue(
     lineHeight * Math.min(sharedValue2.getFontScale(), maxFontSizeMultiplier),
   );
   const items1 = [isClaimed, stateFromStores, sharedValue, sharedValue1, sharedValue2];
@@ -115,10 +115,10 @@ export default function PlayableGameHeader(playable) {
       if (!c1) {
         const result = sharedValue.set(spring_spring.withSpring(1, closure_13));
         const result1 = sharedValue1.set(timing_timing.withTiming(1, { duration: 180 }));
-        const obj3 = _mod1656;
+        const obj3 = _mod1657;
         const obj5 = { duration: 280, easing: null };
-        const Easing = _mod1656.Easing;
-        obj5.easing = Easing.out(_mod1656.Easing.cubic);
+        const Easing = _mod1657.Easing;
+        obj5.easing = Easing.out(_mod1657.Easing.cubic);
         const result2 = sharedValue2.set(obj3.withDelay(100, timing_timing.withTiming(1, obj5)));
       }
     }
@@ -131,7 +131,7 @@ export default function PlayableGameHeader(playable) {
     const result5 = sharedValue2.set(num3);
   }, items1);
   const obj6 = sharedValue1;
-  const tmp5Result8 = require("../../../../_runtime/metro/01656__.js");
+  const tmp5Result8 = require("../../../../_runtime/metro/01657__.js");
   const items2 = [closure_15, sharedValue, sharedValue3];
   _require = undefined;
   importDefault = undefined;
@@ -152,8 +152,8 @@ export default function PlayableGameHeader(playable) {
   PlayableGameHeaderTsx1.__closure = items3;
   PlayableGameHeaderTsx1.__workletHash = 15030308431828;
   PlayableGameHeaderTsx1.__initData = tmp13;
-  const animatedStyle = require("../../../../_runtime/metro/01656__.js").useAnimatedStyle(PlayableGameHeaderTsx1);
-  const tmp5Result9 = require("../../../../_runtime/metro/01656__.js");
+  const animatedStyle = require("../../../../_runtime/metro/01657__.js").useAnimatedStyle(PlayableGameHeaderTsx1);
+  const tmp5Result9 = require("../../../../_runtime/metro/01657__.js");
   const items4 = [closure_16, sharedValue1];
   _require = undefined;
   [tmp17, tmp18] = items4;
@@ -167,8 +167,8 @@ export default function PlayableGameHeader(playable) {
   PlayableGameHeaderTsx2.__closure = items5;
   PlayableGameHeaderTsx2.__workletHash = 3813929649092;
   PlayableGameHeaderTsx2.__initData = tmp17;
-  const animatedStyle1 = require("../../../../_runtime/metro/01656__.js").useAnimatedStyle(PlayableGameHeaderTsx2);
-  const tmp5Result10 = require("../../../../_runtime/metro/01656__.js");
+  const animatedStyle1 = require("../../../../_runtime/metro/01657__.js").useAnimatedStyle(PlayableGameHeaderTsx2);
+  const tmp5Result10 = require("../../../../_runtime/metro/01657__.js");
   const items6 = [closure_17, sharedValue1];
   _require = undefined;
   [tmp20, tmp21] = items6;
@@ -182,8 +182,8 @@ export default function PlayableGameHeader(playable) {
   PlayableGameHeaderTsx3.__closure = items7;
   PlayableGameHeaderTsx3.__workletHash = 668716543321;
   PlayableGameHeaderTsx3.__initData = tmp20;
-  const animatedStyle2 = require("../../../../_runtime/metro/01656__.js").useAnimatedStyle(PlayableGameHeaderTsx3);
-  const tmp5Result11 = require("../../../../_runtime/metro/01656__.js");
+  const animatedStyle2 = require("../../../../_runtime/metro/01657__.js").useAnimatedStyle(PlayableGameHeaderTsx3);
+  const tmp5Result11 = require("../../../../_runtime/metro/01657__.js");
   const items8 = [closure_18, sharedValue2, PX_16];
   _require = undefined;
   importDefault = undefined;
@@ -203,7 +203,7 @@ export default function PlayableGameHeader(playable) {
   PlayableGameHeaderTsx4.__workletHash = 9012048609938;
   PlayableGameHeaderTsx4.__initData = tmp23;
   const items10 = [sharedValue3];
-  const animatedStyle3 = require("../../../../_runtime/metro/01656__.js").useAnimatedStyle(PlayableGameHeaderTsx4);
+  const animatedStyle3 = require("../../../../_runtime/metro/01657__.js").useAnimatedStyle(PlayableGameHeaderTsx4);
   let obj3 = { style: tmp.header, children: null };
   let obj4 = { style: tmp.info, children: null };
   let obj5 = { ref: timerRef, onLayout: onTimerLayout, collapsable: false, children: null };
@@ -237,7 +237,7 @@ export default function PlayableGameHeader(playable) {
     style: tmp.textShadow,
     children: playable.productName,
   });
-  const items13 = [closure_8(require("../../../../_runtime/metro/01656__.js").View, obj10)];
+  const items13 = [closure_8(require("../../../../_runtime/metro/01657__.js").View, obj10)];
   const obj12 = {
     style: animatedStyle2,
     accessibilityElementsHidden: !isClaimed,
@@ -261,9 +261,9 @@ export default function PlayableGameHeader(playable) {
   const intl = tmp5(tmp3[15]).intl;
   obj13.children = intl.string(require("PlayableReward.messages.js")["08Kgg0"]);
   obj12.children = closure_8(require("Text/Text").Text, obj13);
-  items13[1] = closure_8(require("../../../../_runtime/metro/01656__.js").View, obj12);
+  items13[1] = closure_8(require("../../../../_runtime/metro/01657__.js").View, obj12);
   obj9.children = items13;
-  const items14 = [closure_9(require("../../../../_runtime/metro/01656__.js").View, obj9)];
+  const items14 = [closure_9(require("../../../../_runtime/metro/01657__.js").View, obj9)];
   const obj14 = {
     style: animatedStyle3,
     onLayout: callback,
@@ -289,7 +289,7 @@ export default function PlayableGameHeader(playable) {
   const intl2 = tmp5(tmp3[15]).intl;
   obj15.children = intl2.formatToPlainString(require("PlayableReward.messages.js").Hshnic, { orbAmount });
   obj14.children = closure_8(require("Text/Text").Text, obj15);
-  items14[1] = closure_8(require("../../../../_runtime/metro/01656__.js").View, obj14);
+  items14[1] = closure_8(require("../../../../_runtime/metro/01657__.js").View, obj14);
   obj8.children = items14;
   items11[1] = closure_9(sharedValue3, obj8);
   obj4.children = items11;
@@ -309,7 +309,7 @@ export default function PlayableGameHeader(playable) {
     totalSeconds: playable.rewardTimerSeconds,
     remainingSeconds: tmp4.remainingSeconds,
   };
-  const tmp5Result12 = require("../../../../_runtime/metro/01656__.js");
+  const tmp5Result12 = require("../../../../_runtime/metro/01657__.js");
   obj17.icon = closure_8(require("XSmallIcon").XSmallIcon, {
     size: "sm",
     color: require("native").colors.CONTROL_OVERLAY_SECONDARY_TEXT_DEFAULT,

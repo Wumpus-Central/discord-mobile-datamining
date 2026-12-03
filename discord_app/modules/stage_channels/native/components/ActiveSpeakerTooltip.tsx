@@ -7,12 +7,12 @@ import ChannelRTCStore from "../../../calls/ChannelRTCStore.tsx";
 
 const require = fn;
 const View = fn(17).View;
-const StageChannelListStore = fn(14231);
+const StageChannelListStore = fn(14270);
 ({ useActiveSpeakerPillScrollHandler: closure_6, useActiveSpeakerPillState: metroImportDefault } =
   StageChannelListStore);
 const jsxProd = fn(21);
 ({ jsx: closure_8, jsxs: closure_9 } = jsxProd);
-const createStyles = fn(5151);
+const createStyles = fn(5154);
 const obj = {
   container: { width: "100%", flexDirection: "column", alignItems: "center", justifyContent: "center" },
   participantItemContainer: {
@@ -74,7 +74,7 @@ export default noop.memo(function ActiveSpeakerTooltip(channel) {
         return items;
       },
       items1,
-      channel(5997).isVersionEqual,
+      channel(5999).isVersionEqual,
     ),
     1,
   )[0];
@@ -104,11 +104,11 @@ export default noop.memo(function ActiveSpeakerTooltip(channel) {
       const intl = tmp2(1112).intl;
       const obj8 = { count: first.length };
       obj7.children = intl.format(tmp2(1112).t["+dia6l"], obj8);
-      obj6.children = closure_8(tmp2(5670).Text, obj7);
+      obj6.children = closure_8(tmp2(5672).Text, obj7);
       items2[1] = closure_8(View, obj6);
       obj3.children = items2;
       obj2.children = closure_9(View, obj3);
-      tmp5 = closure_8(tmp2(6765).PressableOpacity, obj2);
+      tmp5 = closure_8(tmp2(6768).PressableOpacity, obj2);
     }
   }
   return tmp5;

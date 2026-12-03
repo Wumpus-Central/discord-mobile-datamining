@@ -7,9 +7,9 @@ import size from "../../../../../_runtime/metro/00002__.js";
 const PRICE_PLACEHOLDER = PremiumConstants.PRICE_PLACEHOLDER;
 const result = size.fileFinishedImporting("modules/premium/native/hooks/usePremiumProductPricingString.tsx");
 
-export default function usePremiumProductPricingString(premiumType, YEAR) {
+export default function usePremiumProductPricingString(premiumType, planInterval) {
   const tmp = usePremiumPlanPriceDefault;
-  const tmpResult = tmp(PremiumUtils.getPlanIdForPremiumType(premiumType, YEAR), { isGift: true });
+  const tmpResult = tmp(PremiumUtils.getPlanIdForPremiumType(premiumType, planInterval), { isGift: true });
   let priceString;
   if (tmpResult != null) {
     priceString = tmpResult.priceString;

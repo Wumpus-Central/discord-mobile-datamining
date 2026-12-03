@@ -12,8 +12,8 @@ function getCreationDefaultFormatter() {
   time.month = intl.string(util.t["nBNJ/L"]);
   return time;
 }
-const ForumTimestampFormats = fn(8184).ForumTimestampFormats;
-const ChannelFlags = fn(5007).ChannelFlags;
+const ForumTimestampFormats = fn(8188).ForumTimestampFormats;
+const ChannelFlags = fn(5010).ChannelFlags;
 const size = fn(2);
 const result = size.fileFinishedImporting("modules/forums/ForumUtils.tsx");
 

@@ -66,7 +66,7 @@ function hasConjureGuildWithoutExposure(ConjureProjectReconnectManager) {
   return false;
 }
 const EMPTY_STRING_SNOWFLAKE_ID = fn(1071).EMPTY_STRING_SNOWFLAKE_ID;
-const ApexExperiment = fn(1452);
+const ApexExperiment = fn(1453);
 let closure_4 = ApexExperiment.createApexExperiment({
   name: "2026-07-vibegrations-guild",
   kind: "guild",
@@ -126,8 +126,8 @@ export function hasConjureExperimentGuild(guildsArray, useConjureServerWidgetOff
 }
 export { isConjureGuildEnabledWithoutExposure };
 export { hasConjureGuildWithoutExposure };
-export function useHasConjureGuild(DMAppChannel, arg1) {
-  _require = DMAppChannel;
+export function useHasConjureGuild(ConjureAppProfileActions, arg1) {
+  _require = ConjureAppProfileActions;
   let obj = arg1;
   if (arg1 === undefined) {
     obj = {};
@@ -137,7 +137,7 @@ export function useHasConjureGuild(DMAppChannel, arg1) {
     flag = true;
   }
   items = [GuildStore, require("ApexExperiment").ApexExperimentStore];
-  const items1 = [DMAppChannel, flag];
+  const items1 = [ConjureAppProfileActions, flag];
   return require("initialize").useStateFromStores(
     items,
     () => {

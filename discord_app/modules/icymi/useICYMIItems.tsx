@@ -75,23 +75,26 @@ function createItem(id, type, unread, waterwheelsDiscoverEnabled, isWaterwheelsC
         } else if (ICYMITypes.ICYMIItemTypes.DISCOVER_ITEM === type) {
           let tmp6 = null;
           if (waterwheelsDiscoverEnabled) {
-            let tmp8;
-            if (isWaterwheelsCardEligible != null) {
-              tmp8 = isWaterwheelsCardEligible(type.card);
-            }
             tmp6 = null;
-            if (false !== tmp8) {
-              const obj = { id: id.id, timestamp: null, data: null, score: null, debugScore: null, unread: null };
-              const _Date = Date;
-              obj.timestamp = Date.now();
-              ({ card: obj2.card, brokerPosition: obj2.brokerPosition } = type);
-              obj.data = { kind: "waterwheelsItem", card: null, brokerPosition: null };
-              obj.score = id.score;
-              const _JSON = JSON;
-              obj.debugScore = JSON.stringify(id.score_components);
-              obj.unread = unread;
-              tmp6 = obj;
-              const obj10 = { kind: "waterwheelsItem", card: null, brokerPosition: null };
+            if ("game_card" !== type.card.layout.type) {
+              let tmp7;
+              if (isWaterwheelsCardEligible != null) {
+                tmp7 = isWaterwheelsCardEligible(type.card);
+              }
+              tmp6 = null;
+              if (false !== tmp7) {
+                const obj = { id: id.id, timestamp: null, data: null, score: null, debugScore: null, unread: null };
+                const _Date = Date;
+                obj.timestamp = Date.now();
+                ({ card: obj2.card, brokerPosition: obj2.brokerPosition } = type);
+                obj.data = { kind: "waterwheelsItem", card: null, brokerPosition: null };
+                obj.score = id.score;
+                const _JSON = JSON;
+                obj.debugScore = JSON.stringify(id.score_components);
+                obj.unread = unread;
+                tmp6 = obj;
+                const obj10 = { kind: "waterwheelsItem", card: null, brokerPosition: null };
+              }
             }
           }
           return tmp6;
@@ -122,8 +125,8 @@ export default function useICYMIItems() {
   }
   const isWaterwheelsCardEligible = obj.isWaterwheelsCardEligible;
   let stateFromStores1;
-  const waterwheelsDiscoverEnabled = stateFromStores1(8881).useWaterwheelsDiscoverEnabled("icymi_items");
-  const obj2 = stateFromStores1(8881);
+  const waterwheelsDiscoverEnabled = stateFromStores1(8884).useWaterwheelsDiscoverEnabled("icymi_items");
+  const obj2 = stateFromStores1(8884);
   items = [ICYMIStore];
   const stateFromStores = stateFromStores1(504).useStateFromStores(items, () => ICYMIStore.getUnreadDisplayItems());
   const obj3 = stateFromStores1(504);
@@ -165,7 +168,7 @@ export default function useICYMIItems() {
           let tmp10 = stateFromStoresObject[tmp7.id];
           let tmp11 = null == tmp10;
           if (tmp11) {
-            tmp11 = tmp7.type === stateFromStores1(8876).ICYMIItemTypes.MESSAGE;
+            tmp11 = tmp7.type === stateFromStores1(8879).ICYMIItemTypes.MESSAGE;
           }
           if (tmp11) {
             let message_context = tmp7.data.message_context;
@@ -212,7 +215,7 @@ export default function useICYMIItems() {
           let tmp27 = stateFromStoresObject[tmp24.id];
           let tmp28 = null == tmp27;
           if (tmp28) {
-            tmp28 = tmp24.type === stateFromStores1(8876).ICYMIItemTypes.MESSAGE;
+            tmp28 = tmp24.type === stateFromStores1(8879).ICYMIItemTypes.MESSAGE;
           }
           if (tmp28) {
             let message_context2 = tmp24.data.message_context;

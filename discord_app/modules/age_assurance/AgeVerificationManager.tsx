@@ -1,11 +1,15 @@
 // discord_app/modules/age_assurance/AgeVerificationManager.tsx
 import LoggerDefault from "../debug/Logger.tsx";
 import MessageEmbedTypes from "../../../discord_common/js/shared/shared-constants/MessageEmbedTypes.tsx";
+import UserSettingsProtoActionCreators from "../user_settings/UserSettingsProtoActionCreators.tsx";
 import AgeVerificationUtils from "AgeVerificationUtils.tsx";
+import RegionalFeatureConfigUtils from "../regional_feature_config/RegionalFeatureConfigUtils.tsx";
 import MessageActionCreatorsDefault from "../../actions/MessageActionCreators.tsx";
 import ChannelMessagesDefault from "../../lib/ChannelMessages.tsx";
 import ManualReviewActionCreators from "ManualReviewActionCreators.tsx";
+import SettingsDefaultFeature from "../../../discord_common/js/shared/shared-constants/SettingsDefaultFeature.tsx";
 import AgeVerificationSystemNotificationUtils from "AgeVerificationSystemNotificationUtils.tsx";
+import asyncGeneratorStep from "../../../_runtime/00005_asyncGeneratorStep.js";
 import ChannelSectionStore from "../../stores/ChannelSectionStore.tsx";
 import ChannelStore from "../../stores/ChannelStore.tsx";
 import MessageStore from "../../stores/MessageStore.tsx";
@@ -60,12 +64,29 @@ function handleMessageCreate(channelId) {
 function handleLoadChannelMessages(channelId) {
   const messages = MessageActionCreatorsDefault.fetchMessages({ channelId, limit });
 }
+let closure_15 = async function _handleReloadSettings() {
+  closure_1 = tmp3;
+  const PreloadedUserSettingsActionCreators = UserSettingsProtoActionCreators.PreloadedUserSettingsActionCreators;
+  await PreloadedUserSettingsActionCreators.loadIfNecessary(true);
+  if (1 === tmp7) {
+    c3 = 0;
+    closure_128_0 = closure_2;
+    closure_129_12.warn("Error reloading settings", closure_128_0);
+    c5 = 3;
+  } else if (arg0 === 1) {
+    c5 = 3;
+    throw value;
+  } else if (arg0 !== 2) {
+    c3 = 0;
+  }
+  return value;
+};
 const transformUser = fn(1388).transformUser;
 const Constants = fn(1071);
-({ ChannelTypes: closure_9, MAX_MESSAGES_PER_CHANNEL: closure_10 } = Constants);
-let closure_11 = new LoggerDefault("AgeVerificationManager");
+({ ChannelTypes: closure_10, MAX_MESSAGES_PER_CHANNEL: closure_11 } = Constants);
+let closure_12 = new LoggerDefault("AgeVerificationManager");
 const prototype = function AgeVerificationManager() {
-  const applyArgumentsResult = HermesBuiltin.applyArguments(new.target, new.target);
+  let applyArgumentsResult = HermesBuiltin.applyArguments(new.target, new.target);
   require = applyArgumentsResult;
   applyArgumentsResult._previousAgeVerificationStatus = null;
   applyArgumentsResult.handlePostConnectionOpen = function handlePostConnectionOpen() {
@@ -93,10 +114,25 @@ const prototype = function AgeVerificationManager() {
     }
     try {
       if (isAdultStatusResult) {
-        const item = ChannelMessagesDefault.forEach((channelId) => closure_1_1(6462).clear(channelId.channelId));
+        if (
+          obj3.isSettingTeenByDefault(SettingsDefaultFeature.SettingsDefaultFeature.PROFILE_VISIBILITY_FRIENDS_ONLY)
+        ) {
+          (function handleReloadSettings() {
+            const self = this;
+            const apply = closure_1_15.apply;
+            if (typeof apply === "unknown") {
+              applyArgumentsResult = HermesBuiltin.applyArguments(self);
+            } else {
+              applyArgumentsResult = apply(self, arguments);
+            }
+            return applyArgumentsResult;
+          })();
+        }
+        obj3 = RegionalFeatureConfigUtils;
+        const item = ChannelMessagesDefault.forEach((channelId) => closure_1_1(6464).clear(channelId.channelId));
         const channelId = SelectedChannelStore.getChannelId();
         if (null != channelId) {
-          handleLoadChannelMessages(tmp17);
+          handleLoadChannelMessages(tmp22);
           (function handleLoadForumPosts(arg0) {
             channel = channel.getChannel(arg0);
             let type;
@@ -112,20 +148,20 @@ const prototype = function AgeVerificationManager() {
               tmp4 = type1 !== tmp3.GUILD_MEDIA;
             }
             if (!tmp4) {
-              closure_1_0(11340).preloadForumThreads(channel);
-              const obj = closure_1_0(11340);
+              closure_1_0(11344).preloadForumThreads(channel);
+              const obj = closure_1_0(11344);
             }
-          })(tmp17);
-          const currentSidebarChannelId = ChannelSectionStore.getCurrentSidebarChannelId(tmp17);
+          })(tmp22);
+          const currentSidebarChannelId = ChannelSectionStore.getCurrentSidebarChannelId(tmp22);
           if (null != currentSidebarChannelId) {
             handleLoadChannelMessages(currentSidebarChannelId);
           }
         }
       }
       applyArgumentsResult._previousAgeVerificationStatus = prop;
-    } catch (tmp26) {
+    } catch (tmp31) {
       tmp._previousAgeVerificationStatus = tmp2;
-      throw tmp26;
+      throw tmp31;
     }
   };
   applyArgumentsResult.actions = {

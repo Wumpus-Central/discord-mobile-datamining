@@ -459,7 +459,7 @@ function UnreadDotCutoutLayer(showDot) {
   const items1 = [tmp.cutoutLayerFill, showDot.style];
   obj2.style = items1;
   obj.children = closure_15(closure_6, obj2);
-  return closure_15(first(8726), obj);
+  return closure_15(first(8729), obj);
 }
 class ProfileBadgeRows {
   constructor(arg0) {
@@ -928,17 +928,17 @@ function GuildTag(primaryGuildOverride) {
 }
 get_ActivityIndicator = fn(17);
 ({ Image: hasOwnProperty, View: closure_6, StyleSheet } = get_ActivityIndicator);
-const getBadgeName = fn(8674).getBadgeName;
-const Constants = fn(7617);
+const getBadgeName = fn(8677).getBadgeName;
+const Constants = fn(7620);
 ({ DIVIDER_DOT: closure_10, PROFILE_SIDE_PADDING: closure_11, UserProfileThemeTypes } = Constants);
 const UserSettingsSections = fn(1071).UserSettingsSections;
-const GuildTagBadgeSize = fn(8333).GuildTagBadgeSize;
-const DEFAULT_PREMIUM_BADGE_ID = fn(8793).DEFAULT_PREMIUM_BADGE_ID;
+const GuildTagBadgeSize = fn(8337).GuildTagBadgeSize;
+const DEFAULT_PREMIUM_BADGE_ID = fn(8796).DEFAULT_PREMIUM_BADGE_ID;
 const jsxProd = fn(21);
 ({ jsx: closure_15, jsxs: closure_16, Fragment: closure_17 } = jsxProd);
 const PX_6 = nativeDefault.space.PX_6;
 let closure_19 = PX_6 + 4;
-let createStyles = fn(5151);
+let createStyles = fn(5154);
 let obj2 = {
   container: { flexDirection: "column" },
   displayName: { flexDirection: "row", alignItems: "center", columnGap: 4 },
@@ -1034,7 +1034,7 @@ const dependencyMap2 = {
     guildTagHorizontalPadding: 6,
   },
 };
-createStyles = fn(5151);
+createStyles = fn(5154);
 createStyles.createStyles((arg0) => {
   let sum = arg0;
   if (obj.isIOS()) {

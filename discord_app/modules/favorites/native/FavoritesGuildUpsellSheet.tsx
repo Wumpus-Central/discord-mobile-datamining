@@ -1,6 +1,6 @@
 // discord_app/modules/favorites/native/FavoritesGuildUpsellSheet.tsx
 import router_utils from "../../routing/router_utils.tsx";
-import _modDef3935 from "../intl/FavoritesGuild.messages.js";
+import _modDef3938 from "../intl/FavoritesGuild.messages.js";
 import PremiumFeaturesCards from "../../user_settings/premium/native/PremiumFeaturesCards.tsx";
 import openPremiumModalDefault from "../../premium/native/openPremiumModal.tsx";
 import useTrackFavoritesGuildUpsellModalOpenedDefault from "../analytics/useTrackFavoritesGuildUpsellModalOpened.tsx";
@@ -8,7 +8,7 @@ import FavoritesGuildAnalytics from "../analytics/FavoritesGuildAnalytics.tsx";
 import noop from "../../../../_runtime/metro/00019__.js";
 
 require = fn;
-const MAX_FAVORITE_CHANNELS = fn(5013).MAX_FAVORITE_CHANNELS;
+const MAX_FAVORITE_CHANNELS = fn(5016).MAX_FAVORITE_CHANNELS;
 const FAVORITES = fn(1071).FAVORITES;
 const jsxProd = fn(21);
 ({ jsx: closure_6, jsxs: metroImportDefault } = jsxProd);
@@ -22,13 +22,13 @@ export default function FavoritesGuildUpsellSheet(limit) {
   }
   analyticsLocations = useTrackFavoritesGuildUpsellModalOpenedDefault().analyticsLocations;
   importDefault = noop.useCallback(() => {
-    closure_1(5579).hideActionSheet(analyticsLocations(10576).FAVORITES_UPSELL_SHEET_KEY);
+    closure_1(5581).hideActionSheet(analyticsLocations(10576).FAVORITES_UPSELL_SHEET_KEY);
   }, []);
   let obj = { title: null, description: null, illustration: null, actions: null };
   const intl = analyticsLocations(1112).intl;
-  obj.title = intl.string(_modDef3935.hINqUs);
+  obj.title = intl.string(_modDef3938.hINqUs);
   const intl2 = analyticsLocations(1112).intl;
-  obj.description = intl2.formatToPlainString(_modDef3935.D7S0Zo, {
+  obj.description = intl2.formatToPlainString(_modDef3938.D7S0Zo, {
     count: FREE_FAVORITE_LIMIT,
     maxCount: MAX_FAVORITE_CHANNELS,
   });
@@ -45,17 +45,17 @@ export default function FavoritesGuildUpsellSheet(limit) {
     };
     openPremiumModalDefault(obj);
   };
-  items = [closure_6(analyticsLocations(5684).Button, obj4)];
+  items = [closure_6(analyticsLocations(5686).Button, obj4)];
   const obj5 = { size: "lg", variant: "secondary", text: null, onPress: null };
   const intl4 = analyticsLocations(1112).intl;
-  obj5.text = intl4.string(_modDef3935.PprSsy);
+  obj5.text = intl4.string(_modDef3938.PprSsy);
   obj5.onPress = function onPress() {
     closure_1();
     const result = FavoritesGuildAnalytics.setNextFavoritesGuildViewSource("upsell_modal");
     router_utils.transitionToGuild(FAVORITES);
   };
-  items[1] = closure_6(analyticsLocations(5684).Button, obj5);
+  items[1] = closure_6(analyticsLocations(5686).Button, obj5);
   obj3.children = items;
-  obj.actions = closure_7(analyticsLocations(5998).ButtonGroup, obj3);
+  obj.actions = closure_7(analyticsLocations(6000).ButtonGroup, obj3);
   return closure_6(analyticsLocations(10579).PromoSheet, obj);
 }

@@ -1,6 +1,6 @@
 // discord_app/modules/user_settings/design_system/native/UserSettingsDesignSystemAnimatedAsset.tsx
 import nativeDefault from "../../../../../discord_common/js/packages/tokens/native.tsx";
-import asyncRequireImpl from "../../../../../_runtime/02122_asyncRequireImpl.js";
+import asyncRequireImpl from "../../../../../_runtime/02123_asyncRequireImpl.js";
 import ActionSheetActionCreatorsDefault from "../../../action_sheet/native/ActionSheetActionCreators.tsx";
 import Text_Text from "../../../../design/components/Text/native/Text.tsx";
 import TableRadioGroup from "../../../../design/components/TableRow/native/TableRadioGroup.native.tsx";
@@ -196,7 +196,7 @@ function AnimationPlayground(arg0) {
         _undefined2(false);
         closure_1_0(arg0);
       };
-      obj.openLazy(asyncRequireImpl(17652, dependencyMap.paths), sheetKey, obj2);
+      obj.openLazy(asyncRequireImpl(17709, dependencyMap.paths), sheetKey, obj2);
     };
     obj12.children = closure_7(require("TableRow").TableRow, obj13);
     items4[3] = closure_7(require("TableRowGroup").TableRowGroup, obj12);
@@ -313,7 +313,13 @@ let closure_13 = {
   "300 × 300": { width: 300, height: 300 },
   "340 × 120": { width: 340, height: 120 },
 };
-let closure_14 = { "Asset's own": "colors", "1/1": "application", "16/9": "Error", "4/3": "round", "9/16": "header" };
+let closure_14 = {
+  "Asset's own": "color",
+  "1/1": "<string:1107986954>",
+  "16/9": "4/3",
+  "4/3": -884932606,
+  "9/16": 1895825923,
+};
 let items = [
   "Asset default",
   "center",
@@ -327,14 +333,14 @@ let items = [
   "bottom-right",
 ];
 let obj = {
-  "Asset default": "colors",
-  Transparent: 1463944743,
-  "Opaque #5865f2": 1476395432,
-  "Translucent #5865f280": 16777560,
-  "Translucent red #ff000080": 301613137,
+  "Asset default": "color",
+  Transparent: "#5865f2",
+  "Opaque #5865f2": "_meta",
+  "Translucent #5865f280": "PX_160",
+  "Translucent red #ff000080": "stickerImage",
   "Token: background base low": nativeDefault.colors.BACKGROUND_BASE_LOW,
 };
-const createStyles = fn(5151);
+const createStyles = fn(5154);
 let obj3 = {
   container: { padding: nativeDefault.space.PX_16 },
   stage: null,

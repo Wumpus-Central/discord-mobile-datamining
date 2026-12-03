@@ -1,6 +1,6 @@
 // discord_app/modules/guild_action_sheet/native/components/GuildActionSheetGameProfileButton.tsx
 import ActionSheetActionCreatorsDefault from "../../../action_sheet/native/ActionSheetActionCreators.tsx";
-import _modDef7821 from "../../../../../_runtime/metro/07821__.js";
+import _modDef7825 from "../../../../../_runtime/metro/07825__.js";
 import useOpenGameProfileModalDefault from "../../../game_profile/hooks/useOpenGameProfileModal.tsx";
 import GuildActionSheetAnalyticsUtils from "../GuildActionSheetAnalyticsUtils.tsx";
 import GuildActionSheetTypes from "../GuildActionSheetTypes.tsx";
@@ -11,7 +11,7 @@ function GameProfileButton(applicationId) {
   const guildId = applicationId.guildId;
   let obj = {
     applicationId: applicationId.applicationId,
-    source: guildId(9297).GameProfileSources.GuildActionSheet,
+    source: guildId(9300).GameProfileSources.GuildActionSheet,
     trackEntryPointImpression: true,
   };
   const tmp3Result = useOpenGameProfileModalDefault(obj, {
@@ -31,12 +31,12 @@ function GameProfileButton(applicationId) {
     const obj3 = { variant: "secondary", label: null, icon: null, grow: true, onPress: null };
     const intl = tmp4(1112).intl;
     obj3.label = intl.string(tmp4(1112).t.f7aVGn);
-    obj3.icon = _modDef7821;
+    obj3.icon = _modDef7825;
     obj3.onPress = function onPress() {
       ActionSheetActionCreatorsDefault.hideActionSheet();
       closure_1();
     };
-    tmp6 = jsx(tmp4(7999).IconButton, { variant: "secondary", label: null, icon: null, grow: true, onPress: null });
+    tmp6 = jsx(tmp4(8003).IconButton, { variant: "secondary", label: null, icon: null, grow: true, onPress: null });
   }
   return tmp6;
 }

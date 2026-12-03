@@ -22,7 +22,7 @@ let closure_6 = async function _exchangeConsentCode() {
         const obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "JSON", done: "JSON" };
+        return { value: "JSON", done: null };
       }
     } else {
       try {
@@ -61,7 +61,7 @@ let closure_6 = async function _exchangeConsentCode() {
           closure_130_0 = value;
           if (closure_130_0.ok) {
             c4 = 3;
-            return { value: "JSON", done: "JSON" };
+            return { value: "JSON", done: null };
           } else {
             const _Error = Error;
             const _HermesInternal = HermesInternal;
@@ -77,66 +77,89 @@ let closure_6 = async function _exchangeConsentCode() {
   })();
 };
 let closure_8 = async function _addWidget() {
+  c3 = 0;
   c2 = 0;
-  c1 = 0;
   return (async (arg0) => {
-    if (c1 === 2) {
-      c1 = 3;
+    if (c2 === 2) {
+      c2 = 3;
       throw new TypeError("Generator functions may not be called on executing generators");
     } else if (tmp3 === 3) {
       if (arg0 === 1) {
         throw value;
       } else if (arg0 === 2) {
-        const obj3 = { value, done: true };
-        return obj3;
+        const obj2 = { value, done: true };
+        return obj2;
       } else {
-        return { value: "JSON", done: "JSON" };
+        return { value: "JSON", done: null };
       }
     } else {
       try {
-        c1 = 2;
-        if (0 === c2) {
+        c2 = 2;
+        if (0 === c3) {
           if (arg0 === 1) {
-            c1 = 3;
+            c2 = 3;
             throw value;
           } else if (arg0 === 2) {
-            c1 = 3;
-            const obj4 = { value, done: true };
-            return obj4;
+            c2 = 3;
+            const obj3 = { value, done: true };
+            return obj3;
           } else {
             const obj5 = { applicationId };
             const applicationWidget = new require("UserProfileApplicationWidgetTypes").ApplicationWidget(obj5);
-            const obj7 = require("WidgetUtils");
-            if (hasPendingChangesResult) {
-              obj7.addWidgetToPending(applicationWidget);
+            if (WidgetStore.hasPendingChanges()) {
+              const pendingWidgets = WidgetStore.getPendingWidgets();
+              closure_1 = pendingWidgets;
+              if (pendingWidgets == null) {
+                closure_1 = [];
+              }
+              let addWidgetToPendingResult = closure_1.some((getUniqueKey) => {
+                const uniqueKey = getUniqueKey.getUniqueKey();
+                return uniqueKey === applicationWidget.getUniqueKey();
+              });
+              if (!addWidgetToPendingResult) {
+                addWidgetToPendingResult = require("WidgetUtils").addWidgetToPending(applicationWidget);
+                const tmp21Result = require("WidgetUtils");
+              }
+              c2 = 3;
+              const obj6 = { value: addWidgetToPendingResult, done: true };
+              return obj6;
             } else {
-              const savedWidgets = obj7.getSavedWidgets();
+              const savedWidgets = require("WidgetUtils").getSavedWidgets();
               const found = savedWidgets.filter((getUniqueKey) => {
                 const uniqueKey = getUniqueKey.getUniqueKey();
                 return uniqueKey !== applicationWidget.getUniqueKey();
               });
-              items = [applicationWidget];
-              HermesBuiltin.arraySpread(found, 1);
-              c2 = 1;
-              c1 = 1;
-              const obj6 = { value: WidgetActionCreatorsDefault.savePendingWidgets(items), done: false };
-              return obj6;
+              const tmp21Result3 = require("WidgetUtils");
+              const isWidgetLimitReachedResult = require("WidgetUtils").isWidgetLimitReached(found);
+              let flag = !isWidgetLimitReachedResult;
+              if (!isWidgetLimitReachedResult) {
+                items = [applicationWidget];
+                HermesBuiltin.arraySpread(found, 1);
+                c3 = 1;
+                c2 = 1;
+                const obj7 = { value: WidgetActionCreatorsDefault.savePendingWidgets(items), done: false };
+                return obj7;
+              }
+              const tmp21Result4 = require("WidgetUtils");
             }
-            hasPendingChangesResult = WidgetStore.hasPendingChanges();
           }
         } else if (arg0 === 1) {
-          c1 = 3;
+          c2 = 3;
           throw value;
-        } else if (arg0 === 2) {
-          c1 = 3;
-          const obj = { value, done: true };
-          return obj;
+        } else {
+          flag = true;
+          if (arg0 === 2) {
+            c2 = 3;
+            const obj = { value, done: true };
+            return obj;
+          }
         }
-        c1 = 3;
-        return { value: "JSON", done: "JSON" };
-      } catch (tmp10) {
-        c1 = tmp;
-        throw tmp10;
+        c2 = 3;
+        const obj8 = { value: flag, done: true };
+        return obj8;
+      } catch (tmp15) {
+        c2 = tmp;
+        throw tmp15;
       }
     }
   })();
@@ -149,10 +172,10 @@ let closure_9 = async function _exchangeAndAdd(arg0) {
     if (arg0 === 1) {
       throw value;
     } else if (arg0 === 2) {
-      const obj2 = { value, done: true };
-      return obj2;
+      const obj3 = { value, done: true };
+      return obj3;
     } else {
-      return { value: "JSON", done: "JSON" };
+      return { value: "JSON", done: null };
     }
   } else {
     try {
@@ -163,17 +186,18 @@ let closure_9 = async function _exchangeAndAdd(arg0) {
           throw value;
         } else if (arg0 === 2) {
           c9 = 3;
-          const obj3 = { value, done: true };
-          return obj3;
+          const obj4 = { value, done: true };
+          return obj4;
         } else {
           closure_5 = tmp4;
-          closure_4 = tmp6;
+          closure_4 = tmp9;
           closure_132_3 = undefined;
           closure_132_4 = undefined;
           closure_132_0 = closure_0;
           closure_132_1 = closure_1;
           closure_132_2 = closure_2;
           ({ onTurnedOn: closure_132_3, showToast: closure_132_4 } = closure_3);
+          closure_132_5 = undefined;
           c8 = 1;
           c9 = 1;
           return { value: "formatToPlainString", done: true };
@@ -184,11 +208,12 @@ let closure_9 = async function _exchangeAndAdd(arg0) {
           throw value;
         } else if (arg0 === 2) {
           c9 = 3;
-          const obj4 = { value, done: true };
-          return obj4;
+          const obj6 = { value, done: true };
+          return obj6;
         } else {
+          closure_132_5 = false;
           c7 = 1;
-          c8 = 4;
+          c8 = 3;
           c9 = 1;
           const obj7 = {
             value: (function exchangeConsentCode() {
@@ -208,60 +233,73 @@ let closure_9 = async function _exchangeAndAdd(arg0) {
       } else if (2 === tmp9) {
         c7 = 0;
         const obj8 = { text: null, variant: "critical" };
-        const intl = closure_133_0(closure_133_2[7]).intl;
-        obj8.text = intl.string(closure_133_1(closure_133_2[8]).to9Sp4);
+        const intl2 = closure_133_0(closure_133_2[7]).intl;
+        obj8.text = intl2.string(closure_133_1(closure_133_2[8]).to9Sp4);
         closure_132_4(obj8);
         c9 = 3;
         const obj9 = { value: undefined, done: true };
         return obj9;
-      } else {
-        if (3 === tmp9) {
+      } else if (3 === tmp9) {
+        if (arg0 === 1) {
+          c9 = 3;
+          throw value;
+        } else if (arg0 === 2) {
           c7 = 0;
-          closure_132_5 = closure_6;
-          closure_133_1(closure_133_2[9]).captureException(closure_132_5);
-          const obj5 = closure_133_1(closure_133_2[9]);
-          const result = closure_133_0(closure_133_2[10]).refreshApplicationWidget(closure_132_1);
-          c8 = 6;
+          c9 = 3;
+          const obj10 = { value, done: true };
+          return obj10;
+        } else {
+          c8 = 4;
           c9 = 1;
-          const obj6 = closure_133_0(closure_133_2[10]);
-        } else if (4 === tmp9) {
+          const obj11 = {
+            value: (function addWidget() {
+              const self = this;
+              const apply = closure_1_8.apply;
+              if (typeof apply === "unknown") {
+                let applyArgumentsResult = HermesBuiltin.applyArguments(self);
+              } else {
+                applyArgumentsResult = apply(self, arguments);
+              }
+              return applyArgumentsResult;
+            })(closure_132_1),
+            done: false,
+          };
+          return obj11;
+        }
+      } else {
+        if (4 === tmp9) {
           if (arg0 === 1) {
             c9 = 3;
             throw value;
           } else if (arg0 === 2) {
             c7 = 0;
             c9 = 3;
-            const obj10 = { value, done: true };
-            return obj10;
+            const obj12 = { value, done: true };
+            return obj12;
           } else {
-            c8 = 5;
-            c9 = 1;
-            const obj11 = {
-              value: (function addWidget() {
-                const self = this;
-                const apply = closure_1_8.apply;
-                if (typeof apply === "unknown") {
-                  let applyArgumentsResult = HermesBuiltin.applyArguments(self);
-                } else {
-                  applyArgumentsResult = apply(self, arguments);
-                }
-                return applyArgumentsResult;
-              })(closure_132_1),
-              done: false,
-            };
-            return obj11;
+            closure_132_5 = value;
+            c7 = 0;
+            if (closure_132_5) {
+              c7 = 2;
+              if (closure_132_3 != null) {
+                closure_132_3();
+              }
+              c7 = 0;
+            } else {
+              const obj13 = { text: null, variant: "critical" };
+              const intl = closure_133_0(closure_133_2[7]).intl;
+              const obj14 = { maxWidgets: closure_133_0(closure_133_2[9]).USER_WIDGETS_MAX_LENGTH };
+              obj13.text = intl.formatToPlainString(closure_133_0(closure_133_2[7]).t.PnKwcR, obj14);
+              closure_132_4(obj13);
+              c9 = 3;
+              return { value: "JSON", done: null };
+            }
           }
         } else if (5 === tmp9) {
-          if (arg0 === 1) {
-            c9 = 3;
-            throw value;
-          } else if (arg0 !== 2) {
-            c7 = 2;
-            if (closure_132_3 != null) {
-              closure_132_3();
-            }
-            c7 = 0;
-          }
+          c7 = 0;
+          closure_132_6 = closure_6;
+          closure_133_1(closure_133_2[10]).captureException(closure_132_6);
+          const obj2 = closure_133_1(closure_133_2[10]);
         } else if (arg0 === 1) {
           c9 = 3;
           throw value;
@@ -269,24 +307,21 @@ let closure_9 = async function _exchangeAndAdd(arg0) {
           c9 = 3;
           const obj = { value, done: true };
           return obj;
-        } else {
-          c9 = 3;
-          return { value: "JSON", done: "JSON" };
         }
-        c7 = 0;
-        c9 = 3;
-        const obj12 = { value, done: true };
-        return obj12;
+        const result = closure_133_0(closure_133_2[11]).refreshApplicationWidget(closure_132_1);
+        c8 = 6;
+        c9 = 1;
+        const obj5 = closure_133_0(closure_133_2[11]);
       }
-    } catch (tmp43) {
-      closure_6 = tmp43;
+    } catch (tmp51) {
+      closure_6 = tmp51;
       if (tmp5 === c7) {
         c9 = tmp3;
-        throw tmp43;
-      } else if (tmp2 === tmp45) {
+        throw tmp51;
+      } else if (tmp2 === tmp53) {
         c8 = tmp;
       } else {
-        c8 = tmp3;
+        c8 = tmp6;
       }
     }
   }
@@ -302,7 +337,7 @@ let closure_10 = async function _finishTurnOn(arg0) {
       const obj2 = { value, done: true };
       return obj2;
     } else {
-      return { value: "JSON", done: "JSON" };
+      return { value: "JSON", done: null };
     }
   } else {
     try {

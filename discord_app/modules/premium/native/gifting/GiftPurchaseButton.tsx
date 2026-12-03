@@ -63,7 +63,7 @@ export default function GiftPurchaseButton(style) {
     productIdForGift(function* () {
       yield createOrReuseGiftOrder({ planId, recipientUserId, productId: productIdForGift });
       closure_128_0 = value;
-      const premiumTypeFromPlanId = planId(2176).getPremiumTypeFromPlanId(closure_129_0);
+      const premiumTypeFromPlanId = planId(2177).getPremiumTypeFromPlanId(closure_129_0);
       const premiumType = premiumTypeFromPlanId.premiumType;
       const planInterval = premiumTypeFromPlanId.planInterval;
       planId(10248).openGiftModal({
@@ -80,7 +80,7 @@ export default function GiftPurchaseButton(style) {
       obj7.title = intl.string(planId(1112).t.R0RpRX);
       const intl2 = planId(1112).intl;
       obj7.body = intl2.string(planId(1112).t.CKsXk3);
-      tmp3(5578).show(obj7);
+      tmp3(5580).show(obj7);
     }),
     items3,
   );

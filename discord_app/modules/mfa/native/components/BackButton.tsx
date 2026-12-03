@@ -9,9 +9,9 @@ const result = size.fileFinishedImporting("modules/mfa/native/components/BackBut
 
 export default function BackButton(props) {
   props = props.props;
-  importDefault = props(1503).useNavigation();
+  importDefault = props(1504).useNavigation();
   const obj2 = { variant: "secondary", text: null, onPress: null };
-  const obj = props(1503);
+  const obj = props(1504);
   const intl = props(1112).intl;
   obj2.text = intl.string(props(1112).t.Tot4EC);
   obj2.onPress = function onPress() {

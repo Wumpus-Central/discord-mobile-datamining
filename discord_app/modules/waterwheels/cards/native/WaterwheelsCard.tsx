@@ -72,19 +72,19 @@ function WaterwheelsCardContent(card) {
     } else if ("carousel" === layout.type) {
       let obj4 = { style: tmp.card, children: null };
       const obj5 = { style: tmp.row, children: null };
-      let tmp15 = null;
+      let tmp16 = null;
       if (null != layout.header.iconUrl) {
         const obj6 = { style: tmp.icon, source: null };
         let obj7 = { uri: layout.header.iconUrl };
         obj6.source = obj7;
-        tmp15 = closure_10(onAction(5864), obj6);
+        tmp16 = closure_10(onAction(5866), obj6);
       }
-      const items1 = [tmp15];
+      const items1 = [tmp16];
       const obj8 = { children: null };
       const obj9 = { variant: "heading-xs/semibold", children: layout.header.title };
-      const items2 = [closure_10(tmp2(5670).Heading, obj9)];
+      const items2 = [closure_10(tmp2(5672).Heading, obj9)];
       const obj10 = { variant: "body-sm/normal", children: layout.header.subtitle };
-      items2[1] = closure_10(tmp2(5670).Text, obj10);
+      items2[1] = closure_10(tmp2(5672).Text, obj10);
       obj8.children = items2;
       items1[1] = closure_11(closure_5, obj8);
       obj5.children = items1;
@@ -116,34 +116,36 @@ function WaterwheelsCardContent(card) {
       items3[1] = closure_10(action, obj11);
       obj4.children = items3;
       return closure_11(closure_5, obj4);
+    } else if ("game_card" === layout.type) {
+      return null;
     } else {
       action = card.actions[0];
       let type;
       if (action != null) {
         type = action.type;
       }
-      if (type === tmp2(8892).WaterwheelsActionType.OPEN_CONNECTION) {
+      if (type === tmp2(8895).WaterwheelsActionType.OPEN_CONNECTION) {
         const obj12 = { style: tmp.card, children: null };
         const obj13 = { post: layout, action, onAction: handleAction };
-        obj12.children = closure_10(onAction(18199), obj13);
-        let tmp25Result = closure_10(closure_5, obj12);
+        obj12.children = closure_10(onAction(18253), obj13);
+        let tmp26Result = closure_10(closure_5, obj12);
       } else {
         const obj14 = { style: tmp.card, children: null };
         const obj15 = { variant: "heading-sm/semibold", children: layout.title };
-        const items5 = [closure_10(tmp2(5670).Heading, obj15), , ,];
+        const items5 = [closure_10(tmp2(5672).Heading, obj15), , ,];
         const obj16 = { variant: "body-md/normal", children: layout.body };
-        items5[1] = closure_10(tmp2(5670).Text, obj16);
-        let tmp27Result = null;
+        items5[1] = closure_10(tmp2(5672).Text, obj16);
+        let tmp28Result = null;
         if (null != layout.imageUrl) {
           const obj17 = { style: tmp.media, source: null };
           const obj18 = { uri: layout.imageUrl };
           obj17.source = obj18;
-          tmp27Result = closure_10(onAction(5864), obj17);
+          tmp28Result = closure_10(onAction(5866), obj17);
         }
-        items5[2] = tmp27Result;
-        let tmp27Result2 = null;
+        items5[2] = tmp28Result;
+        let tmp28Result2 = null;
         if (null != action) {
-          tmp27Result2 = null;
+          tmp28Result2 = null;
           if (null != layout.actionLabel) {
             const obj19 = {
               text: layout.actionLabel,
@@ -151,14 +153,14 @@ function WaterwheelsCardContent(card) {
                 onAction(first, card);
               },
             };
-            tmp27Result2 = closure_10(tmp2(5684).Button, obj19);
+            tmp28Result2 = closure_10(tmp2(5686).Button, obj19);
           }
         }
-        items5[3] = tmp27Result2;
+        items5[3] = tmp28Result2;
         obj14.children = items5;
-        tmp25Result = closure_11(closure_5, obj14);
+        tmp26Result = closure_11(closure_5, obj14);
       }
-      return tmp25Result;
+      return tmp26Result;
     }
   } else {
     return null;
@@ -295,10 +297,10 @@ function WaterwheelsServerRowRenderer(server) {
 get_ActivityIndicator = fn(17);
 ({ Pressable: c3, ScrollView: closure_4, View: hasOwnProperty } = get_ActivityIndicator);
 const GuildFeatures = fn(1071).GuildFeatures;
-const constants = fn(6486).NotificationAuthorizationStatus;
+const constants = fn(6488).NotificationAuthorizationStatus;
 const jsxProd = fn(21);
 ({ jsx: closure_10, jsxs: closure_11 } = jsxProd);
-const createStyles = fn(5151);
+const createStyles = fn(5154);
 let obj2 = {
   card: {
     padding: nativeDefault.space.PX_16,

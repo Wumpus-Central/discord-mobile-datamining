@@ -1,19 +1,19 @@
 // discord_app/modules/dice_roll/native/DiceRollBar.tsx
 import nativeDefault from "../../../../discord_common/js/packages/tokens/native.tsx";
-import _mod1656 from "../../../../_runtime/metro/01656__.js";
+import _mod1657 from "../../../../_runtime/metro/01657__.js";
 import timing_timing from "../../../design/animation/reanimated/timing/timing.tsx";
 import noop from "../../../../_runtime/metro/00019__.js";
 import AccessibilityStore from "../../a11y/AccessibilityStore.tsx";
 
 const require = globalThis.__r;
-const _modDef1656 = _mod1656;
+const _modDef1657 = _mod1657;
 
 require = fn;
 const View = fn(17).View;
-const useDiceRollState = fn(12713).useDiceRollState;
+const useDiceRollState = fn(12706).useDiceRollState;
 const jsxProd = fn(21);
 ({ jsx: metroImportDefault, jsxs: closure_8 } = jsxProd);
-const createStyles = fn(5151);
+const createStyles = fn(5154);
 let obj2 = {
   animatedContainer: { overflow: "hidden" },
   container: {
@@ -46,13 +46,13 @@ export default function DiceRollBar(channelId) {
   const stateFromStores = require("initialize").useStateFromStores(items, () => easing.useReducedMotion);
   _require = stateFromStores;
   let obj = require("initialize");
-  const sharedValue = require("../../../../_runtime/metro/01656__.js").useSharedValue(0);
+  const sharedValue = require("../../../../_runtime/metro/01657__.js").useSharedValue(0);
   importDefault = sharedValue;
-  let obj2 = require("../../../../_runtime/metro/01656__.js");
-  const sharedValue1 = require("../../../../_runtime/metro/01656__.js").useSharedValue(0);
+  let obj2 = require("../../../../_runtime/metro/01657__.js");
+  const sharedValue1 = require("../../../../_runtime/metro/01657__.js").useSharedValue(0);
   dependencyMap = sharedValue1;
-  let obj3 = require("../../../../_runtime/metro/01656__.js");
-  const sharedValue2 = require("../../../../_runtime/metro/01656__.js").useSharedValue(0);
+  let obj3 = require("../../../../_runtime/metro/01657__.js");
+  const sharedValue2 = require("../../../../_runtime/metro/01657__.js").useSharedValue(0);
   noop = sharedValue2;
   c4 = tmp9;
   let flag;
@@ -79,14 +79,14 @@ export default function DiceRollBar(channelId) {
   const effect1 = noop.useEffect(() => {
     if (c5) {
       if (!c0) {
-        const obj = _mod1656;
-        const obj3 = { duration: 800, easing: _mod1656.Easing.linear };
+        const obj = _mod1657;
+        const obj3 = { duration: 800, easing: _mod1657.Easing.linear };
         const result = _undefined4.set(obj.withRepeat(timing_timing.withTiming(360, obj3), -1, false));
       }
     }
     const result1 = _undefined4.set(0);
   }, items2);
-  const obj4 = require("../../../../_runtime/metro/01656__.js");
+  const obj4 = require("../../../../_runtime/metro/01657__.js");
   const items3 = [
     closure_10,
     stateFromStores,
@@ -135,8 +135,8 @@ export default function DiceRollBar(channelId) {
   DiceRollBarTsx1.__closure = items4;
   DiceRollBarTsx1.__workletHash = 2869558544264;
   DiceRollBarTsx1.__initData = tmp12;
-  const animatedStyle = require("../../../../_runtime/metro/01656__.js").useAnimatedStyle(DiceRollBarTsx1);
-  require("../../../../_runtime/metro/01656__.js");
+  const animatedStyle = require("../../../../_runtime/metro/01657__.js").useAnimatedStyle(DiceRollBarTsx1);
+  require("../../../../_runtime/metro/01657__.js");
   const items5 = [closure_11, sharedValue2];
   _require = undefined;
   [tmp21, tmp22] = items5;
@@ -157,18 +157,18 @@ export default function DiceRollBar(channelId) {
   if (null == tmp2) {
     return null;
   } else {
-    const barText = tmp3(13108).getBarText(flag, tmp2.results);
+    const barText = tmp3(13103).getBarText(flag, tmp2.results);
     const obj5 = { style: null, children: null };
     const items7 = [animatedStyle, tmp.animatedContainer];
     obj5.style = items7;
     const obj6 = { style: tmp.container, children: null };
-    const obj7 = { style: tmp23, children: closure_7(tmp3(8649).DiceIcon, { size: "md" }) };
-    const items8 = [closure_7(_modDef1656.View, obj7)];
+    const obj7 = { style: tmp23, children: closure_7(tmp3(8652).DiceIcon, { size: "md" }) };
+    const items8 = [closure_7(_modDef1657.View, obj7)];
     const obj8 = { variant: "body-sm/normal", color: "text-default", children: barText };
-    items8[1] = closure_7(tmp3(5670).Text, obj8);
+    items8[1] = closure_7(tmp3(5672).Text, obj8);
     obj6.children = items8;
     obj5.children = closure_8(c4, obj6);
-    return closure_7(_modDef1656.View, obj5);
+    return closure_7(_modDef1657.View, obj5);
   }
-  const tmp3Result = require("../../../../_runtime/metro/01656__.js");
+  const tmp3Result = require("../../../../_runtime/metro/01657__.js");
 }

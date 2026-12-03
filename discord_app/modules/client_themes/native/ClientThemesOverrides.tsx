@@ -4,7 +4,7 @@ import useIsUsingClientThemeDefault from "useIsUsingClientTheme.tsx";
 import noop from "../../../../_runtime/metro/00019__.js";
 
 require = fn;
-const createStyles = fn(5151);
+const createStyles = fn(5154);
 let closure_4 = createStyles.createStyles({ none: { backgroundColor: "transparent" } });
 const size = fn(2);
 const result = size.fileFinishedImporting("modules/client_themes/native/ClientThemesOverrides.tsx");

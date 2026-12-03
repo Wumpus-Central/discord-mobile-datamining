@@ -1,13 +1,15 @@
 // discord_app/modules/waterwheels/interest/native/InterestGameTray.tsx
 import nativeDefault from "../../../../../discord_common/js/packages/tokens/native.tsx";
-import _mod1656 from "../../../../../_runtime/metro/01656__.js";
-import _modDef2710 from "../../Waterwheels.messages.js";
+import _mod1657 from "../../../../../_runtime/metro/01657__.js";
+import _mod1710 from "../../../../../_runtime/metro/01710__.js";
+import _modDef2711 from "../../Waterwheels.messages.js";
 import timing_timing from "../../../../design/animation/reanimated/timing/timing.tsx";
+import LegacyBaseButton from "../../../../../_runtime/06926_LegacyBaseButton.js";
 import _slicedToArray from "../../../../../_runtime/metro/00032__.js";
 import noop from "../../../../../_runtime/metro/00019__.js";
 
 const require = globalThis.__r;
-const _modDef1656 = _mod1656;
+const _modDef1657 = _mod1657;
 
 require = fn;
 function TrayCover(game) {
@@ -62,9 +64,9 @@ function TrayCover(game) {
     firstRun = 1 === count;
   }
   first = _slicedToArray(sum1.useState(firstRun), 1)[0];
-  sharedValue = require("../../../../../_runtime/metro/01656__.js").useSharedValue(sum1);
+  sharedValue = require("../../../../../_runtime/metro/01657__.js").useSharedValue(sum1);
   let obj = sum1;
-  let obj2 = require("../../../../../_runtime/metro/01656__.js");
+  let obj2 = require("../../../../../_runtime/metro/01657__.js");
   let num7 = 0;
   if (!reduceMotion) {
     num7 = 0;
@@ -72,16 +74,16 @@ function TrayCover(game) {
       num7 = PX_12;
     }
   }
-  sharedValue1 = require("../../../../../_runtime/metro/01656__.js").useSharedValue(sum2 + num7);
-  let obj3 = require("../../../../../_runtime/metro/01656__.js");
-  sharedValue2 = require("../../../../../_runtime/metro/01656__.js").useSharedValue(num6);
-  const tmp14Result = require("../../../../../_runtime/metro/01656__.js");
+  sharedValue1 = require("../../../../../_runtime/metro/01657__.js").useSharedValue(sum2 + num7);
+  let obj3 = require("../../../../../_runtime/metro/01657__.js");
+  sharedValue2 = require("../../../../../_runtime/metro/01657__.js").useSharedValue(num6);
+  const tmp14Result = require("../../../../../_runtime/metro/01657__.js");
   if (reduceMotion) {
     let num8 = 1;
   } else {
     num8 = 0;
   }
-  sharedValue3 = require("../../../../../_runtime/metro/01656__.js").useSharedValue(num8);
+  sharedValue3 = require("../../../../../_runtime/metro/01657__.js").useSharedValue(num8);
   closure_11 = tmp19;
   items = [
     num6,
@@ -144,7 +146,7 @@ function TrayCover(game) {
       const result2 = sharedValue2.set(withTimingResult1);
     }
   }, items);
-  const tmp14Result3 = require("../../../../../_runtime/metro/01656__.js");
+  const tmp14Result3 = require("../../../../../_runtime/metro/01657__.js");
   const items1 = [closure_18, sharedValue3, sharedValue, sharedValue1, sharedValue2];
   _require = undefined;
   importDefault = undefined;
@@ -169,7 +171,7 @@ function TrayCover(game) {
   InterestGameTrayTsx1.__closure = items2;
   InterestGameTrayTsx1.__workletHash = 3577041238824;
   InterestGameTrayTsx1.__initData = tmp21;
-  const animatedStyle = require("../../../../../_runtime/metro/01656__.js").useAnimatedStyle(InterestGameTrayTsx1);
+  const animatedStyle = require("../../../../../_runtime/metro/01657__.js").useAnimatedStyle(InterestGameTrayTsx1);
   let obj4 = {
     style: null,
     pointerEvents: null,
@@ -185,15 +187,15 @@ function TrayCover(game) {
     str = "none";
   }
   obj4.pointerEvents = str;
-  const tmp14Result4 = require("../../../../../_runtime/metro/01656__.js");
+  const tmp14Result4 = require("../../../../../_runtime/metro/01657__.js");
   obj4.children = closure_12(sum2, {
     style: tmp.art,
-    children: closure_12(tmp9(18212), { game, width: 66, imageWidth: 66, compact: true }),
+    children: closure_12(tmp9(18289), { game, width: 66, imageWidth: 66, compact: true }),
   });
-  return closure_12(tmp9(1656).View, obj4);
+  return closure_12(tmp9(1657).View, obj4);
 }
 const View = fn(17).View;
-const InterestGamePickerConstants = fn(18213);
+const InterestGamePickerConstants = fn(18270);
 ({
   MAX_SELECTIONS: closure_6,
   TRAY_ENTER_MS: metroImportDefault,
@@ -207,7 +209,7 @@ const jsxProd = fn(21);
 let sum = 86 + nativeDefault.space.PX_24;
 const PX_8 = nativeDefault.space.PX_8;
 let PX_12 = nativeDefault.space.PX_12;
-const createStyles = fn(5151);
+const createStyles = fn(5154);
 let obj2 = {
   tray: { flex: 1, minWidth: 66 + 2 * PX_8 },
   viewportContainer: { flex: 1 },
@@ -250,13 +252,19 @@ let closure_18 = {
   code: '(function InterestGameTrayTsx1(){let[opacity,x,y,rotation]=this.__closure;return{opacity:opacity.get(),transform:[{translateX:x.get()},{translateY:y.get()},{rotateZ:rotation.get()+"deg"}]};})',
 };
 let closure_20 = {
-  code: "(function InterestGameTrayTsx2(){let[trayHeight]=this.__closure;return{height:trayHeight.get()};})",
+  code: "(function InterestGameTrayTsx2(event,success){let[scheduleOnRN,onOpenDeck]=this.__closure;if(success&&(event.translationY<-30||event.velocityY<-500)){scheduleOnRN(onOpenDeck);}})",
 };
 let closure_21 = {
-  code: "(function InterestGameTrayTsx3(finished){let[helperEntrance]=this.__closure;if(finished){helperEntrance.set(0);}})",
+  code: "(function InterestGameTrayTsx3(_event,success){let[scheduleOnRN,onOpenSheet]=this.__closure;if(success){scheduleOnRN(onOpenSheet);}})",
 };
 let closure_22 = {
-  code: "(function InterestGameTrayTsx4(){let[helperOpacity,helperEntrance,tokens,TRAY_HELPER_ENTER_SCALE]=this.__closure;return{opacity:helperOpacity.get(),transform:[{translateY:(1-helperEntrance.get())*tokens.space.PX_4},{scale:TRAY_HELPER_ENTER_SCALE+(1-TRAY_HELPER_ENTER_SCALE)*helperEntrance.get()}]};})",
+  code: "(function InterestGameTrayTsx4(){let[trayHeight]=this.__closure;return{height:trayHeight.get()};})",
+};
+let closure_23 = {
+  code: "(function InterestGameTrayTsx5(finished){let[helperEntrance]=this.__closure;if(finished){helperEntrance.set(0);}})",
+};
+let closure_24 = {
+  code: "(function InterestGameTrayTsx6(){let[helperOpacity,helperEntrance,tokens,TRAY_HELPER_ENTER_SCALE]=this.__closure;return{opacity:helperOpacity.get(),transform:[{translateY:(1-helperEntrance.get())*tokens.space.PX_4},{scale:TRAY_HELPER_ENTER_SCALE+(1-TRAY_HELPER_ENTER_SCALE)*helperEntrance.get()}]};})",
 };
 const size = fn(2);
 let result = size.fileFinishedImporting("modules/waterwheels/interest/native/InterestGameTray.tsx");
@@ -268,28 +276,112 @@ export default function InterestGameTray(games) {
   importDefault = reduceMotion;
   const firstRun = games.firstRun;
   dependencyMap = firstRun;
-  noop = undefined;
+  const onOpenSheet = games.onOpenSheet;
+  _slicedToArray = onOpenSheet;
+  const onOpenDeck = games.onOpenDeck;
+  width = undefined;
+  max = undefined;
   let sharedValue2;
-  closure_9 = undefined;
-  c10 = undefined;
+  closure_11 = undefined;
+  c12 = undefined;
   let onExit;
   let tmp = closure_17();
-  [first, noop] = noop.useState(0);
-  _slicedToArray = first;
-  closure_5 = tmp5;
-  const sharedValue = require("../../../../../_runtime/metro/01656__.js").useSharedValue(0);
-  let obj2 = require("../../../../../_runtime/metro/01656__.js");
+  [width, max] = onOpenDeck.useState(0);
+  closure_7 = tmp5;
+  const sharedValue = require("../../../../../_runtime/metro/01657__.js").useSharedValue(0);
+  let obj2 = require("../../../../../_runtime/metro/01657__.js");
   const tmp2 = _slicedToArray;
-  const sharedValue1 = require("../../../../../_runtime/metro/01656__.js").useSharedValue(0);
-  let obj3 = require("../../../../../_runtime/metro/01656__.js");
+  const sharedValue1 = require("../../../../../_runtime/metro/01657__.js").useSharedValue(0);
+  let obj3 = require("../../../../../_runtime/metro/01657__.js");
   if (firstRun) {
     let num = closure_14;
   } else {
     num = 0;
   }
-  sharedValue2 = require("../../../../../_runtime/metro/01656__.js").useSharedValue(num);
-  closure_9 = tmp11;
-  items = [firstRun, games.length > 0, reduceMotion, sharedValue2];
+  sharedValue2 = require("../../../../../_runtime/metro/01657__.js").useSharedValue(num);
+  closure_11 = tmp11;
+  const intl = tmp6(1112).intl;
+  const stringResult = intl.string(_modDef2711.OiGO6k);
+  const intl2 = tmp6(1112).intl;
+  let obj5 = { games: null };
+  const listFormat = new Intl.ListFormat(tmp6(1112).intl.currentLocale, { type: "conjunction" });
+  items = [...games];
+  const reversed = items.reverse();
+  obj5.games = listFormat.format(reversed.map((name) => name.name));
+  const obj4 = require("../../../../../_runtime/metro/01657__.js");
+  const intl3 = tmp6(1112).intl;
+  const formatToPlainStringResult = intl2.formatToPlainString(_modDef2711["V/fzLc"], obj5);
+  const obj6 = { count: games.length, max };
+  let items1 = [games.length > 0, onOpenDeck, onOpenSheet];
+  let items2 = [firstRun, games.length > 0, reduceMotion, sharedValue2];
+  const memo = obj.useMemo(() => {
+    const Gesture = LegacyBaseButton.Gesture;
+    const PanResult = Gesture.Pan();
+    const enabledResult = Gesture.Pan().enabled(closure_11);
+    const activeOffsetYResult = Gesture.Pan().enabled(closure_11).activeOffsetY(-10);
+    items = [closure_20, _mod1710.scheduleOnRN, onOpenDeck];
+    c0 = undefined;
+    c1 = undefined;
+    [tmp4, tmp5, tmp6] = items;
+    class InterestGameTrayTsx2 {
+      constructor(arg0, arg1) {
+        tmp = arg1;
+        if (arg1) {
+          tmp2 = arg0;
+          num = -30;
+          tmp3 = arg0.translationY < -30;
+          if (!tmp3) {
+            num2 = -500;
+            tmp3 = arg0.velocityY < -500;
+          }
+          tmp = tmp3;
+        }
+        if (tmp) {
+          tmp4 = closure_0;
+          tmp5 = closure_1;
+          tmp6 = closure_0(closure_1);
+        }
+        return;
+      }
+    }
+    const items1 = [tmp5, tmp6];
+    InterestGameTrayTsx2.__closure = items1;
+    InterestGameTrayTsx2.__workletHash = 449051662697;
+    InterestGameTrayTsx2.__initData = tmp4;
+    const failOffsetXResult = Gesture.Pan().enabled(closure_11).activeOffsetY(-10).failOffsetX([-15, 15]);
+    const Gesture2 = LegacyBaseButton.Gesture;
+    const onEndResult = Gesture.Pan()
+      .enabled(closure_11)
+      .activeOffsetY(-10)
+      .failOffsetX([-15, 15])
+      .onEnd(InterestGameTrayTsx2);
+    const TapResult = Gesture2.Tap();
+    const enabledResult1 = Gesture2.Tap().enabled(closure_11);
+    const items2 = [closure_21, _mod1710.scheduleOnRN, c3];
+    c0 = undefined;
+    c1 = undefined;
+    [tmp8, tmp9, tmp10] = items2;
+    class InterestGameTrayTsx3 {
+      constructor(arg0, arg1) {
+        if (arg1) {
+          tmp = closure_0;
+          tmp2 = closure_1;
+          tmp3 = closure_0(closure_1);
+        }
+        return;
+      }
+    }
+    const items3 = [tmp9, tmp10];
+    InterestGameTrayTsx3.__closure = items3;
+    InterestGameTrayTsx3.__workletHash = 8735727669052;
+    InterestGameTrayTsx3.__initData = tmp8;
+    const maxDistanceResult = Gesture2.Tap().enabled(closure_11).maxDistance(10);
+    const Gesture3 = LegacyBaseButton.Gesture;
+    return Gesture3.Exclusive(
+      onEndResult,
+      Gesture2.Tap().enabled(closure_11).maxDistance(10).onEnd(InterestGameTrayTsx3),
+    );
+  }, items1);
   const effect = obj.useEffect(() => {
     if (c2) {
       let num = sum;
@@ -299,54 +391,54 @@ export default function InterestGameTray(games) {
     let withTimingResult = num;
     if (!c1) {
       let num2 = 120;
-      if (closure_9) {
+      if (closure_11) {
         num2 = metroImportDefault;
       }
       const obj2 = { duration: num2 };
       withTimingResult = timing_timing.withTiming(num, obj2);
     }
     const result = sharedValue2.set(withTimingResult);
-  }, items);
-  const obj4 = require("../../../../../_runtime/metro/01656__.js");
-  let items1 = [closure_20, sharedValue2];
+  }, items2);
+  const formatToPlainStringResult1 = intl3.formatToPlainString(_modDef2711.v9v0uY, { count: games.length, max });
+  let items3 = [closure_22, sharedValue2];
   _require = undefined;
-  [tmp13, tmp14] = items1;
-  class InterestGameTrayTsx2 {
+  [tmp19, tmp20] = items3;
+  class InterestGameTrayTsx4 {
     constructor() {
       obj = { height: closure_0.get() };
       return obj;
     }
   }
-  const items2 = [tmp14];
-  InterestGameTrayTsx2.__closure = items2;
-  InterestGameTrayTsx2.__workletHash = 1737059789847;
-  InterestGameTrayTsx2.__initData = tmp13;
-  const items3 = [sharedValue1, sharedValue, reduceMotion, games.length >= 7];
-  const animatedStyle = require("../../../../../_runtime/metro/01656__.js").useAnimatedStyle(InterestGameTrayTsx2);
+  const items4 = [tmp20];
+  InterestGameTrayTsx4.__closure = items4;
+  InterestGameTrayTsx4.__workletHash = 7295165934033;
+  InterestGameTrayTsx4.__initData = tmp19;
+  const items5 = [sharedValue1, sharedValue, reduceMotion, games.length >= 7];
+  const animatedStyle = require("../../../../../_runtime/metro/01657__.js").useAnimatedStyle(InterestGameTrayTsx4);
   const effect1 = obj.useEffect(() => {
-    _mod1656.cancelAnimation(sharedValue);
-    _mod1656.cancelAnimation(sharedValue1);
+    _mod1657.cancelAnimation(sharedValue);
+    _mod1657.cancelAnimation(sharedValue1);
     if (c1) {
       const _Number = Number;
-      let result = sharedValue.set(Number(closure_5));
+      let result = sharedValue.set(Number(closure_7));
       const _Number2 = Number;
-      const result1 = sharedValue1.set(Number(closure_5));
-    } else if (closure_5) {
+      const result1 = sharedValue1.set(Number(closure_7));
+    } else if (closure_7) {
       const result2 = set(0);
       const result3 = sharedValue1.set(0);
-      const tmpResult = _mod1656;
+      const tmpResult = _mod1657;
       const result4 = sharedValue.set(tmpResult.withDelay(React6, timing_timing.withTiming(1, React5)));
       const tmpResult5 = timing_timing;
-      const tmpResult6 = _mod1656;
+      const tmpResult6 = _mod1657;
       const result5 = sharedValue1.set(tmpResult6.withDelay(React6, timing_timing.withTiming(1, React5)));
       const tmpResult7 = timing_timing;
     } else {
       const tmpResult8 = timing_timing;
       const obj5 = { duration };
-      items = [closure_21, sharedValue1];
+      items = [closure_23, sharedValue1];
       c0 = undefined;
       [tmp9, tmp10] = items;
-      class InterestGameTrayTsx3 {
+      class InterestGameTrayTsx5 {
         constructor(arg0) {
           if (arg0) {
             tmp = closure_0;
@@ -357,20 +449,20 @@ export default function InterestGameTray(games) {
         }
       }
       const items1 = [tmp10];
-      InterestGameTrayTsx3.__closure = items1;
-      InterestGameTrayTsx3.__workletHash = 15602521429075;
-      InterestGameTrayTsx3.__initData = tmp9;
-      const result6 = set(tmpResult8.withTiming(0, obj5, "respect-motion-settings", InterestGameTrayTsx3));
+      InterestGameTrayTsx5.__closure = items1;
+      InterestGameTrayTsx5.__workletHash = 9783758395669;
+      InterestGameTrayTsx5.__initData = tmp9;
+      const result6 = set(tmpResult8.withTiming(0, obj5, "respect-motion-settings", InterestGameTrayTsx5));
     }
-  }, items3);
-  const tmp6Result = require("../../../../../_runtime/metro/01656__.js");
-  const items4 = [closure_22, sharedValue, sharedValue1, nativeDefault, c10];
+  }, items5);
+  const tmp6Result = require("../../../../../_runtime/metro/01657__.js");
+  const items6 = [closure_24, sharedValue, sharedValue1, nativeDefault, sharedValue2];
   _require = undefined;
   importDefault = undefined;
   dependencyMap = undefined;
   _slicedToArray = undefined;
-  [tmp18, tmp19, tmp20, tmp21, tmp22] = items4;
-  class InterestGameTrayTsx4 {
+  [tmp23, tmp24, tmp25, tmp26, tmp27] = items6;
+  class InterestGameTrayTsx6 {
     constructor() {
       obj = { opacity: closure_0.get(), transform: null };
       obj1 = { translateY: (1 - closure_1.get()) * closure_2.space.PX_4 };
@@ -384,18 +476,18 @@ export default function InterestGameTray(games) {
       return obj;
     }
   }
-  const items5 = [tmp19, tmp20, tmp21, tmp22];
-  InterestGameTrayTsx4.__closure = items5;
-  InterestGameTrayTsx4.__workletHash = 16534540137397;
-  InterestGameTrayTsx4.__initData = tmp18;
-  const animatedStyle1 = require("../../../../../_runtime/metro/01656__.js").useAnimatedStyle(InterestGameTrayTsx4);
-  const tmp6Result2 = require("../../../../../_runtime/metro/01656__.js");
-  [tmp25, tmp26] = tmp2(noop.useState({ games, displayed: games }), 2);
-  c10 = tmp26;
-  if (tmp25.games !== games) {
-    let obj5 = { games, displayed: null };
-    let displayed = tmp25.displayed;
-    const items6 = [];
+  const items7 = [tmp24, tmp25, tmp26, tmp27];
+  InterestGameTrayTsx6.__closure = items7;
+  InterestGameTrayTsx6.__workletHash = 12627776754807;
+  InterestGameTrayTsx6.__initData = tmp23;
+  const animatedStyle1 = require("../../../../../_runtime/metro/01657__.js").useAnimatedStyle(InterestGameTrayTsx6);
+  const tmp6Result2 = require("../../../../../_runtime/metro/01657__.js");
+  [tmp30, tmp31] = tmp2(onOpenDeck.useState({ games, displayed: games }), 2);
+  c12 = tmp31;
+  if (tmp30.games !== games) {
+    const obj7 = { games, displayed: null };
+    let displayed = tmp30.displayed;
+    const items8 = [];
     HermesBuiltin.arraySpread(
       games,
       HermesBuiltin.arraySpread(
@@ -403,12 +495,12 @@ export default function InterestGameTray(games) {
         0,
       ),
     );
-    obj5.displayed = items6;
-    tmp26(obj5);
+    obj7.displayed = items8;
+    tmp31(obj7);
   }
   onExit = obj.useCallback((arg0) => {
     closure_0 = arg0;
-    return _undefined2((games) => {
+    return _undefined3((games) => {
       games = games.games;
       let tmp = games;
       if (!games.some((id) => id.id === closure_1_0)) {
@@ -421,56 +513,68 @@ export default function InterestGameTray(games) {
       return tmp;
     });
   }, []);
-  const obj6 = {
+  const obj8 = { gesture: memo, children: null };
+  const obj9 = {
     style: null,
     onLayout(nativeEvent) {
-      return closure_4(nativeEvent.nativeEvent.layout.width);
+      return closure_6(nativeEvent.nativeEvent.layout.width);
     },
+    accessible: games.length > 0,
+    accessibilityRole: "button",
+    accessibilityLabel: "" + stringResult + ". " + formatToPlainStringResult + ". " + formatToPlainStringResult1,
+    accessibilityActions: null,
+    onAccessibilityAction: null,
     children: null,
   };
-  const items7 = [tmp.tray, animatedStyle];
-  obj6.style = items7;
-  const items8 = [tmp.viewportContainer];
+  const items9 = [tmp.tray, animatedStyle];
+  obj9.style = items9;
+  const items10 = [{ name: "activate", label: stringResult }];
+  const obj10 = { name: "expand", label: null };
+  const intl4 = tmp6(1112).intl;
+  obj10.label = intl4.string(require("util").t.dcl9MQ);
+  items10[1] = obj10;
+  obj9.accessibilityActions = items10;
+  obj9.onAccessibilityAction = function onAccessibilityAction(nativeEvent) {
+    nativeEvent = nativeEvent.nativeEvent;
+    if ("activate" === nativeEvent.actionName) {
+      _undefined2();
+    } else if ("expand" === nativeEvent.actionName) {
+      onOpenDeck();
+    }
+  };
+  const items11 = [tmp.viewportContainer];
   let editViewportContainer = !firstRun;
   if (!firstRun) {
     editViewportContainer = tmp.editViewportContainer;
   }
-  const obj7 = { style: items8, pointerEvents: null, children: null };
-  items8[1] = editViewportContainer;
+  const obj11 = { style: items11, pointerEvents: null, children: null };
+  items11[1] = editViewportContainer;
   let str = "none";
   let str2 = "none";
   if (games.length > 0) {
     str2 = "auto";
   }
-  obj7.pointerEvents = str2;
-  const items9 = [tmp.viewport];
+  obj11.pointerEvents = str2;
+  const items12 = [tmp.viewport];
   let editViewport = !firstRun;
   if (!firstRun) {
     editViewport = tmp.editViewport;
   }
-  const obj8 = { style: items9, pointerEvents: null, accessible: null, accessibilityLabel: null, children: null };
-  items9[1] = editViewport;
+  const obj12 = {
+    style: items12,
+    pointerEvents: null,
+    accessibilityElementsHidden: true,
+    importantForAccessibility: "no-hide-descendants",
+    children: null,
+  };
+  items12[1] = editViewport;
   if (games.length > 0) {
     str = "auto";
   }
-  obj8.pointerEvents = str;
-  obj8.accessible = games.length > 0;
-  let formatToPlainStringResult;
-  if (games.length > 0) {
-    const intl = tmp6(1112).intl;
-    const obj9 = { games: null };
-    const _Intl = Intl;
-    const listFormat = new Intl.ListFormat(tmp6(1112).intl.currentLocale, { type: "conjunction" });
-    const items10 = [];
-    HermesBuiltin.arraySpread(games, 0);
-    const reversed = items10.reverse();
-    obj9.games = listFormat.format(reversed.map((name) => name.name));
-    formatToPlainStringResult = intl.formatToPlainString(tmp17(2710)["V/fzLc"], obj9);
-  }
-  obj8.accessibilityLabel = formatToPlainStringResult;
-  let mapped = first > 0;
+  obj12.pointerEvents = str;
+  let mapped = width > 0;
   if (mapped) {
-    const displayed1 = tmp25.displayed;
+    const displayed1 = tmp30.displayed;
     mapped = displayed1.map((game) => {
       const findIndexResult = _undefined.findIndex((id) => id.id === game.id);
       const obj = { game, index: null, count: null, width: null, reduceMotion: null, firstRun: null, onExit: null };
@@ -487,30 +591,31 @@ export default function InterestGameTray(games) {
       return application_id(TrayCover, obj, game.id);
     });
   }
-  obj8.children = mapped;
-  obj7.children = closure_12(closure_5, obj8);
-  const items11 = [closure_12(closure_5, obj7)];
-  const obj10 = {
+  obj12.children = mapped;
+  obj11.children = c12(width, obj12);
+  const items13 = [c12(width, obj11)];
+  const obj13 = {
     pointerEvents: "none",
     style: null,
     accessibilityElementsHidden: games.length < 7,
     importantForAccessibility: null,
     children: null,
   };
-  const items12 = [tmp.helper, animatedStyle1];
-  obj10.style = items12;
+  const items14 = [tmp.helper, animatedStyle1];
+  obj13.style = items14;
   let str3 = "no-hide-descendants";
   if (games.length >= 7) {
     str3 = "auto";
   }
-  obj10.importantForAccessibility = str3;
-  const obj11 = { variant: "body-xs/medium", color: "text-default", accessibilityLabel: null, children: null };
-  const intl2 = tmp6(1112).intl;
-  obj11.accessibilityLabel = intl2.formatToPlainString(_modDef2710.v9v0uY, { count: games.length, max: sharedValue });
-  const intl3 = tmp6(1112).intl;
-  obj11.children = intl3.format(_modDef2710["8g6QdR"], { count: games.length, max: sharedValue });
-  obj10.children = closure_12(require("Text/Text").Text, obj11);
-  items11[1] = closure_12(_modDef1656.View, obj10);
-  obj6.children = items11;
-  return closure_13(_modDef1656.View, obj6);
+  obj13.importantForAccessibility = str3;
+  const obj14 = { variant: "body-xs/medium", color: "text-default", accessibilityLabel: null, children: null };
+  const intl5 = tmp6(1112).intl;
+  obj14.accessibilityLabel = intl5.formatToPlainString(_modDef2711.v9v0uY, { count: games.length, max });
+  const intl6 = tmp6(1112).intl;
+  obj14.children = intl6.format(_modDef2711["8g6QdR"], { count: games.length, max });
+  obj13.children = c12(require("Text/Text").Text, obj14);
+  items13[1] = c12(_modDef1657.View, obj13);
+  obj9.children = items13;
+  obj8.children = onExit(_modDef1657.View, obj9);
+  return c12(require("LegacyBaseButton").GestureDetector, obj8);
 }

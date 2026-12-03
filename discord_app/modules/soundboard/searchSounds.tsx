@@ -2,6 +2,8 @@
 import debounceDefault from "../../../_runtime/00551_debounce.js";
 import AnalyticsUtilsDefault from "../../utils/AnalyticsUtils.tsx";
 import UnicodeEmojisDefault from "../emojis/UnicodeEmojis.tsx";
+import fuzzysearchDefault from "../../../_runtime/06538_fuzzysearch.js";
+import NitroPremiumSoundUtils from "NitroPremiumSoundUtils.tsx";
 import SoundboardUtils from "SoundboardUtils.tsx";
 import EmojiStore from "../emojis/EmojiStore.tsx";
 
@@ -35,7 +37,7 @@ export function searchSounds(arg0, availableSounds, stateFromStores, channel, ar
   closure_0 = arg0;
   closure_1 = stateFromStores;
   closure_3 = arg4;
-  dependencyMap = availableSounds.reduce((acc, name) => {
+  dependencyMap = availableSounds.reduce((acc, emojiId) => {
     id = undefined;
     if (id != null) {
       id = id.id;
@@ -43,15 +45,15 @@ export function searchSounds(arg0, availableSounds, stateFromStores, channel, ar
     closure_6(closure_3, id);
     const toLocaleLowerCaseResult = closure_0.toLocaleLowerCase();
     closure_0 = toLocaleLowerCaseResult;
-    name = name.name;
-    const toLocaleLowerCaseResult1 = name.toLocaleLowerCase();
+    const soundboardSoundName = NitroPremiumSoundUtils.getSoundboardSoundName(emojiId);
+    const toLocaleLowerCaseResult1 = soundboardSoundName.toLocaleLowerCase();
     let customEmojiById = null;
-    if (null != name.emojiId) {
-      customEmojiById = EmojiStore.getCustomEmojiById(name.emojiId);
+    if (null != emojiId.emojiId) {
+      customEmojiById = EmojiStore.getCustomEmojiById(emojiId.emojiId);
     }
     let result = null;
-    if (null != name.emojiName) {
-      result = UnicodeEmojisDefault.convertSurrogateToName(name.emojiName, false);
+    if (null != emojiId.emojiName) {
+      result = UnicodeEmojisDefault.convertSurrogateToName(emojiId.emojiName, false);
     }
     let byName = null;
     if (null != result) {
@@ -93,24 +95,24 @@ export function searchSounds(arg0, availableSounds, stateFromStores, channel, ar
     if (names.some((item) => item.endsWith(toLocaleLowerCaseResult))) {
       sum4 = sum3 + 3;
     }
-    const name2 = name.name;
     let sum5 = sum4;
-    if (tmp22(toLocaleLowerCaseResult, name2.toLocaleLowerCase())) {
+    if (fuzzysearchDefault(toLocaleLowerCaseResult, toLocaleLowerCaseResult1)) {
       sum5 = sum4 + 2;
     }
     let sum6 = sum5;
-    if (names.some((item) => closure_1(closure_2[5])(toLocaleLowerCaseResult, item))) {
+    if (names.some((item) => closure_1(closure_2[6])(toLocaleLowerCaseResult, item))) {
       sum6 = sum5 + 1;
     }
     let result1 = sum6 > 0;
     if (0 < sum6) {
-      result1 = SoundboardUtils.canUseSoundboardSound(closure_1, name, id);
+      result1 = SoundboardUtils.canUseSoundboardSound(closure_1, emojiId, id);
+      const tmp8Result = SoundboardUtils;
     }
     let sum7 = sum6;
     if (result1) {
       sum7 = sum6 + 100;
     }
-    acc[name.soundId] = sum7;
+    acc[emojiId.soundId] = sum7;
     return acc;
   }, {});
   const found = availableSounds.filter((item) => dependencyMap[item.soundId] > 0);

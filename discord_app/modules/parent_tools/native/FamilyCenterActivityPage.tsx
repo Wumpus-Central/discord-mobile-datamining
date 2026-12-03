@@ -4,6 +4,7 @@ import common_SafeAreaView from "../../../components_native/common/SafeAreaView.
 import useUserLinks from "../hooks/useUserLinks.tsx";
 import FamilyCenterDataConfirmationDefault from "FamilyCenterDataConfirmation.tsx";
 import FamilyCenterParentalConsentNoticeDefault from "FamilyCenterParentalConsentNotice.tsx";
+import FamilyCenterParentVerificationNoticeDefault from "FamilyCenterParentVerificationNotice.tsx";
 import FamilyCenterActivityBannerDefault from "FamilyCenterActivityBanner.tsx";
 import FamilyCenterFeatureRowDefault from "FamilyCenterFeatureRow.tsx";
 import FamilyCenterActivityCardDefault from "FamilyCenterActivityCard.tsx";
@@ -14,7 +15,7 @@ get_ActivityIndicator = fn(17);
 ({ View: c3, ScrollView: closure_4 } = get_ActivityIndicator);
 const jsxProd = fn(21);
 ({ jsx: hasOwnProperty, Fragment: closure_6, jsxs: metroImportDefault } = jsxProd);
-const createStyles = fn(5151);
+const createStyles = fn(5154);
 let obj2 = { scrollView: { flex: 1 }, dataConfirmation: { marginTop: nativeDefault.space.PX_8 }, container: null };
 let obj3 = { marginTop: nativeDefault.space.PX_8 };
 obj2.container = { paddingHorizontal: nativeDefault.space.PX_16, paddingBottom: nativeDefault.space.PX_16 };
@@ -31,11 +32,12 @@ export default function FamilyCenterActivityPage() {
   if (0 === activeLinkUserIds.length) {
     const obj4 = { children: null };
     const items1 = [
+      hasOwnProperty(FamilyCenterParentVerificationNoticeDefault, {}),
       hasOwnProperty(FamilyCenterActivityBannerDefault, {}),
       hasOwnProperty(FamilyCenterFeatureRowDefault, {}),
     ];
     const obj5 = { style: tmp.dataConfirmation, children: hasOwnProperty(FamilyCenterDataConfirmationDefault, {}) };
-    items1[2] = hasOwnProperty(React3, obj5);
+    items1[3] = hasOwnProperty(React3, obj5);
     obj4.children = items1;
     let tmp3Result = metroImportDefault(timestampProducer, obj4);
   } else {

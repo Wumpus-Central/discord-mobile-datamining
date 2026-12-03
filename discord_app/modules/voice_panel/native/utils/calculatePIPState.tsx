@@ -3,8 +3,8 @@ import VoicePanelPIPUtils from "../pip/VoicePanelPIPUtils.tsx";
 import ChannelRTCStore from "../../../calls/ChannelRTCStore.tsx";
 
 require = fn;
-const VoicePanelModes = fn(11424).VoicePanelModes;
-const ParticipantTypes = fn(5359).ParticipantTypes;
+const VoicePanelModes = fn(11428).VoicePanelModes;
+const ParticipantTypes = fn(5362).ParticipantTypes;
 const size = fn(2);
 const result = size.fileFinishedImporting("modules/voice_panel/native/utils/calculatePIPState.tsx");
 

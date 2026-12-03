@@ -3,15 +3,15 @@ import util from "../../../../intl/index.native.tsx";
 import Text_Text from "../../../../design/components/Text/native/Text.tsx";
 import FastImageDefault from "../../../../components_native/common/FastImage.tsx";
 import useThemeDefault from "../../../../hooks/useTheme.tsx";
-import _modDef13805 from "../../../../../_runtime/metro/13805__.js";
-import _modDef13806 from "../../../../../_runtime/metro/13806__.js";
+import _modDef13845 from "../../../../../_runtime/metro/13845__.js";
+import _modDef13846 from "../../../../../_runtime/metro/13846__.js";
 import noop from "../../../../../_runtime/metro/00019__.js";
 
 require = fn;
 const View = fn(17).View;
 const jsxProd = fn(21);
 ({ jsx: closure_4, jsxs: hasOwnProperty } = jsxProd);
-const createStyles = fn(5151);
+const createStyles = fn(5154);
 let closure_6 = createStyles.createStyles({
   container: { flexDirection: "column", alignItems: "center" },
   headerText: { marginTop: 16, marginBottom: 24 },
@@ -30,9 +30,9 @@ export default function Header(style) {
   obj2.accessibilityLabel = intl.string(util.t.lpNrPu);
   const tmp8 = FastImageDefault;
   if (obj3.isThemeDark(tmp4)) {
-    let tmp2Result = _modDef13805;
+    let tmp2Result = _modDef13845;
   } else {
-    tmp2Result = _modDef13806;
+    tmp2Result = _modDef13846;
   }
   obj2.source = tmp2Result;
   const items1 = [React4(tmp8, obj2)];

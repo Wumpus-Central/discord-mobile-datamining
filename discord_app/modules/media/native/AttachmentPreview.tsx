@@ -6,10 +6,6 @@ import Text_Text from "../../../design/components/Text/native/Text.tsx";
 import FastImageDefault from "../../../components_native/common/FastImage.tsx";
 import FileUtils from "../../../utils/FileUtils.tsx";
 import common_Video from "../../../components_native/common/Video.tsx";
-import _modDef10783 from "../../../../_runtime/metro/10783__.js";
-import _modDef10784 from "../../../../_runtime/metro/10784__.js";
-import _modDef10785 from "../../../../_runtime/metro/10785__.js";
-import _modDef10786 from "../../../../_runtime/metro/10786__.js";
 import _modDef10787 from "../../../../_runtime/metro/10787__.js";
 import _modDef10788 from "../../../../_runtime/metro/10788__.js";
 import _modDef10789 from "../../../../_runtime/metro/10789__.js";
@@ -20,6 +16,10 @@ import _modDef10793 from "../../../../_runtime/metro/10793__.js";
 import _modDef10794 from "../../../../_runtime/metro/10794__.js";
 import _modDef10795 from "../../../../_runtime/metro/10795__.js";
 import _modDef10796 from "../../../../_runtime/metro/10796__.js";
+import _modDef10797 from "../../../../_runtime/metro/10797__.js";
+import _modDef10798 from "../../../../_runtime/metro/10798__.js";
+import _modDef10799 from "../../../../_runtime/metro/10799__.js";
+import _modDef10800 from "../../../../_runtime/metro/10800__.js";
 import noop from "../../../../_runtime/metro/00019__.js";
 
 require = fn;
@@ -37,7 +37,7 @@ class AttachmentIcon {
       }
       let tmp2 = obj4[obj.classifyFileName(obj, str)];
       if (tmp2 == null) {
-        tmp2 = _modDef10794;
+        tmp2 = _modDef10798;
       }
       return tmp2;
     }, items);
@@ -102,7 +102,7 @@ function DefaultAttachmentPreview(fileName) {
 const View = fn(17).View;
 const jsxProd = fn(21);
 ({ jsx: hasOwnProperty, jsxs: closure_6 } = jsxProd);
-const createStyles = fn(5151);
+const createStyles = fn(5154);
 let obj = {
   fileInfoAttachmentPreviewFile: {
     flexDirection: "row",
@@ -128,20 +128,20 @@ let obj = {
 };
 const metroImportDefault = createStyles.createStyles(obj);
 let obj4 = {
-  archive: _modDef10783,
-  acrobat: _modDef10784,
-  ae: _modDef10785,
-  ai: _modDef10786,
-  audio: _modDef10787,
-  code: _modDef10788,
-  document: _modDef10789,
-  image: _modDef10790,
-  photoshop: _modDef10791,
-  sketch: _modDef10792,
-  spreadsheet: _modDef10793,
-  unknown: _modDef10794,
-  video: _modDef10795,
-  webcode: _modDef10796,
+  archive: _modDef10787,
+  acrobat: _modDef10788,
+  ae: _modDef10789,
+  ai: _modDef10790,
+  audio: _modDef10791,
+  code: _modDef10792,
+  document: _modDef10793,
+  image: _modDef10794,
+  photoshop: _modDef10795,
+  sketch: _modDef10796,
+  spreadsheet: _modDef10797,
+  unknown: _modDef10798,
+  video: _modDef10799,
+  webcode: _modDef10800,
 };
 let closure_12 = noop.memo(function ImageThumbnail(borderRadius) {
   ({ uri, width, height, style, fileName } = borderRadius);
@@ -263,7 +263,7 @@ export default function AttachmentPreview(height) {
       const obj8 = { style: null, children: null };
       videoIcon = videoIcon.videoIcon;
       obj8.style = videoIcon;
-      CirclePlayIcon = CirclePlayIcon(9339).CirclePlayIcon;
+      CirclePlayIcon = CirclePlayIcon(9342).CirclePlayIcon;
       tmp6 = hasOwnProperty(CirclePlayIcon, { size: "md", color: "white", secondaryColor: "black" });
       obj8.children = tmp6;
       items[1] = hasOwnProperty(View, obj8);

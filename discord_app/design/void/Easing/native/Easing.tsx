@@ -1,9 +1,9 @@
 // discord_app/design/void/Easing/native/Easing.tsx
-import _mod1656 from "../../../../../_runtime/metro/01656__.js";
+import _mod1657 from "../../../../../_runtime/metro/01657__.js";
 import size from "../../../../../_runtime/metro/00002__.js";
 
-const Easing = _mod1656.Easing;
-const Easing2 = _mod1656.Easing;
+const Easing = _mod1657.Easing;
+const Easing2 = _mod1657.Easing;
 const bezierResult = Easing.bezier(0.4, 0, 0.2, 1);
 const result = size.fileFinishedImporting("design/void/Easing/native/Easing.tsx");
 

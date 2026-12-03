@@ -2,10 +2,12 @@
 import _mod17 from "../../../../../_runtime/metro/00017__.js";
 import DurationsDefault from "../../../../utils/Durations.tsx";
 import spring_spring from "../../../../design/animation/reanimated/spring/spring.tsx";
+import QuestConstants from "../../QuestConstants.tsx";
 import QuestDockConstants from "QuestDockConstants.tsx";
 import size from "../../../../../_runtime/metro/00002__.js";
 
 const PixelRatio = _mod17.PixelRatio;
+const QuestDockMode = QuestConstants.QuestDockMode;
 const QUEST_DOCK_COLLAPSED_MAX_WIDTH = QuestDockConstants.QUEST_DOCK_COLLAPSED_MAX_WIDTH;
 const items = [
   {
@@ -15,10 +17,10 @@ const items = [
 ({ QUEST_DOCK_HORIZONTAL_EDGE_GUTTER_COLLAPSED, QUEST_DOCK_COLLAPSED_HEIGHT, QUEST_DOCK_MODE_CHANGE_PHYSICS } =
   QuestDockConstants);
 items[1] = PixelRatio.get();
-let c0;
+let closure_129_0;
 [tmp3, tmp4] = items;
 function roundToNearestPixel(arg0) {
-  return Math.round(arg0 * c0) / c0;
+  return Math.round(arg0 * QuestDockMode) / QuestDockMode;
 }
 const items1 = [tmp4];
 roundToNearestPixel.__closure = items1;
@@ -30,10 +32,10 @@ const items2 = [
   },
   QUEST_DOCK_COLLAPSED_HEIGHT,
 ];
-let closure_129_0;
+let closure_130_0;
 [tmp5, tmp6] = items2;
 function getQuestDockExpandedHeightLimits(c6, top, c2) {
-  return { minHeight, maxHeight: Math.min(c2, c6 - top) };
+  return { minHeight: QuestDockMode, maxHeight: Math.min(c2, c6 - top) };
 }
 const items3 = [tmp6];
 getQuestDockExpandedHeightLimits.__closure = items3;
@@ -46,15 +48,15 @@ const items4 = [
   QUEST_DOCK_HORIZONTAL_EDGE_GUTTER_COLLAPSED,
   QUEST_DOCK_COLLAPSED_MAX_WIDTH,
 ];
-let closure_130_0;
-let closure_130_1;
+let closure_131_0;
+let closure_131_1;
 [tmp7, tmp8, tmp9] = items4;
 function getQuestDockCollapsedWidth(width, left, right) {
   let num = youBarHorizontalMargin;
   if (youBarHorizontalMargin === undefined) {
     num = 0;
   }
-  return Math.min(width - left - right - 2 * Math.max(num, c0), duration);
+  return Math.min(width - left - right - 2 * Math.max(num, QuestDockMode), closure_1);
 }
 const items5 = [tmp8, tmp9];
 getQuestDockCollapsedWidth.__closure = items5;
@@ -66,10 +68,10 @@ const items6 = [
   },
   QUEST_DOCK_COLLAPSED_MAX_WIDTH,
 ];
-let closure_131_0;
+let closure_132_0;
 [tmp10, tmp11] = items6;
 function getQuestDockExpandedWidth(width, left, right) {
-  return Math.min(width - left - right, c0);
+  return Math.min(width - left - right, QuestDockMode);
 }
 const items7 = [tmp11];
 getQuestDockExpandedWidth.__closure = items7;
@@ -81,20 +83,20 @@ const items8 = [
   },
   QUEST_DOCK_COLLAPSED_MAX_WIDTH,
 ];
-let closure_132_0;
+let closure_133_0;
 [tmp12, tmp13] = items8;
 function getQuestDockClosedWidth(arg0, arg1, arg2) {
   let num = arg3;
   if (arg3 === undefined) {
     num = 0;
   }
-  return Math.min(arg0 - arg1 - arg2 - 2 * num, c0);
+  return Math.min(arg0 - arg1 - arg2 - 2 * num, QuestDockMode);
 }
 const items9 = [tmp13];
 getQuestDockClosedWidth.__closure = items9;
 getQuestDockClosedWidth.__workletHash = 13348040907675;
 getQuestDockClosedWidth.__initData = tmp12;
-let closure_133_0 = 3 * DurationsDefault.Millis.HOUR;
+let closure_1 = 3 * DurationsDefault.Millis.HOUR;
 const items10 = [
   {
     code: "(function dimensionsLayoutTransition_QuestDockUtilsTsx6(values){let[withSpring,QUEST_DOCK_MODE_CHANGE_PHYSICS]=this.__closure;return{initialValues:{originX:values.currentOriginX,originY:values.currentOriginY,width:values.currentWidth,height:values.currentHeight},animations:{originX:withSpring(values.targetOriginX,QUEST_DOCK_MODE_CHANGE_PHYSICS),originY:withSpring(values.targetOriginY,QUEST_DOCK_MODE_CHANGE_PHYSICS),height:withSpring(values.targetHeight,QUEST_DOCK_MODE_CHANGE_PHYSICS),width:withSpring(values.targetWidth,QUEST_DOCK_MODE_CHANGE_PHYSICS)}};})",
@@ -116,10 +118,10 @@ function dimensionsLayoutTransition(originX) {
     animations: null,
   };
   const size = {
-    originX: minHeight(originX.targetOriginX, duration),
-    originY: minHeight(originX.targetOriginY, duration),
-    height: minHeight(originX.targetHeight, duration),
-    width: minHeight(originX.targetWidth, duration),
+    originX: QuestDockMode(originX.targetOriginX, closure_1),
+    originY: QuestDockMode(originX.targetOriginY, closure_1),
+    height: QuestDockMode(originX.targetHeight, closure_1),
+    width: QuestDockMode(originX.targetWidth, closure_1),
   };
   obj.animations = size;
   return obj;
@@ -139,7 +141,15 @@ export function isSoftDismissed(questDockSoftDismissedAt) {
   let tmp = null != questDockSoftDismissedAt;
   if (tmp) {
     const _Date = Date;
-    tmp = Date.now() - questDockSoftDismissedAt < c0;
+    tmp = Date.now() - questDockSoftDismissedAt < closure_1;
+  }
+  return tmp;
+}
+export function isQuestDockBillableVisible(isVisibleToUser, stateFromStores) {
+  let tmp = isVisibleToUser;
+  if (isVisibleToUser) {
+    tmp = stateFromStores === QuestDockMode.COLLAPSED || stateFromStores === QuestDockMode.EXPANDED;
+    const tmp3 = stateFromStores === QuestDockMode.COLLAPSED || stateFromStores === QuestDockMode.EXPANDED;
   }
   return tmp;
 }

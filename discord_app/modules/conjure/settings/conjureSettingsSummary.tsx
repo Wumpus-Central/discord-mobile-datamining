@@ -1,12 +1,12 @@
 // discord_app/modules/conjure/settings/conjureSettingsSummary.tsx
-import _modDef4353 from "../intl/ConjureUntranslated.messages.js";
+import _modDef4356 from "../intl/ConjureUntranslated.messages.js";
 import conjureSettingsRequest from "conjureSettingsRequest.tsx";
 import size from "../../../../_runtime/metro/00002__.js";
 
 const require = globalThis.__r;
 
 const util = intl(1112);
-const conjureSettingValues = intl(14851);
+const conjureSettingValues = intl(14899);
 let result = size.fileFinishedImporting("modules/conjure/settings/conjureSettingsSummary.tsx");
 
 export function conjureSettingsSummary(request2, settings, arg2) {
@@ -32,7 +32,7 @@ export function conjureSettingsSummary(request2, settings, arg2) {
         let obj3 = { label, value: null };
         if ("secret" === result.kind) {
           intl = util.intl;
-          prop = _modDef4353["w0Pnu+"];
+          prop = _modDef4356["w0Pnu+"];
           let stringResult = intl.string(prop);
         } else {
           def2 = result.def;
@@ -49,9 +49,9 @@ export function conjureSettingsSummary(request2, settings, arg2) {
           if ("checkbox" === type) {
             const intl6 = util.intl;
             if (true === result1) {
-              let nXtpn3 = _modDef4353.nXtpn3;
+              let nXtpn3 = _modDef4356.nXtpn3;
             } else {
-              nXtpn3 = _modDef4353["0vfaMW"];
+              nXtpn3 = _modDef4356["0vfaMW"];
             }
             intl6.string(nXtpn3);
           } else if ("select" === type) {
@@ -79,7 +79,7 @@ export function conjureSettingsSummary(request2, settings, arg2) {
                 let combined = "#" + tmp;
               } else {
                 const intl = def2(1112).intl;
-                combined = intl.string(closure_1(4353).Fw9G9A);
+                combined = intl.string(closure_1(4356).Fw9G9A);
               }
               return combined;
             });
@@ -87,10 +87,10 @@ export function conjureSettingsSummary(request2, settings, arg2) {
           } else if ("game" === type) {
             if (0 === mapped.length) {
               const intl5 = util.intl;
-              let stringResult2 = intl5.string(_modDef4353.nEv677);
+              let stringResult2 = intl5.string(_modDef4356.nEv677);
             } else {
               const intl4 = util.intl;
-              stringResult2 = intl4.string(_modDef4353.Fw9G9A);
+              stringResult2 = intl4.string(_modDef4356.Fw9G9A);
             }
             stringResult = stringResult2;
           } else {
@@ -100,12 +100,12 @@ export function conjureSettingsSummary(request2, settings, arg2) {
               }
             }
             const intl3 = util.intl;
-            stringResult = intl3.string(_modDef4353.Fw9G9A);
+            stringResult = intl3.string(_modDef4356.Fw9G9A);
           }
           const intlResult = conjureSettingValues;
         }
         obj3.value = stringResult;
-        obj2.text = intl2.formatToPlainString(_modDef4353["Z+FC3j"], obj3);
+        obj2.text = intl2.formatToPlainString(_modDef4356["Z+FC3j"], obj3);
         obj3 = [obj2];
       }
     }
@@ -117,8 +117,8 @@ export function conjureSavedKeysSummary(arr) {
     const intl = require("util").intl;
     const obj = { label, value: null };
     const intl2 = require("util").intl;
-    obj.value = intl2.string(_modDef4353["w0Pnu+"]);
-    return intl.formatToPlainString(_modDef4353["Z+FC3j"], obj);
+    obj.value = intl2.string(_modDef4356["w0Pnu+"]);
+    return intl.formatToPlainString(_modDef4356["Z+FC3j"], obj);
   });
   return mapped.join(" \u00B7 ");
 }

@@ -2,14 +2,14 @@
 import nativeDefault from "../../../../../discord_common/js/packages/tokens/native.tsx";
 import util from "../../../../intl/index.native.tsx";
 import SentryInitUtils from "../../../../modules/errors/native/SentryInitUtils.tsx";
-import Link from "../../../../../_runtime/01504_Link.js";
+import Link from "../../../../../_runtime/01505_Link.js";
 import BackPressTracking from "../../../../modules/routing/native/BackPressTracking.android.tsx";
 import Text_Text from "../../Text/native/Text.tsx";
 import NavigatorHeader from "NavigatorHeader.native.tsx";
-import _mod6791 from "../../../../../_runtime/metro/06791__.js";
+import _mod6794 from "../../../../../_runtime/metro/06794__.js";
 import useNavigatorShouldCrossfade from "useNavigatorShouldCrossfade.native.tsx";
 import NavigatorBackgroundContext from "NavigatorBackgroundContext.native.tsx";
-import StackNavigator from "../../../../../_runtime/07271_StackNavigator.js";
+import StackNavigator from "../../../../../_runtime/07274_StackNavigator.js";
 import NavigatorScreen from "NavigatorScreen.native.tsx";
 import useNavigationTheme from "useNavigationTheme.native.tsx";
 import _slicedToArray from "../../../../../_runtime/metro/00032__.js";
@@ -303,7 +303,7 @@ function WrappedNavigationStack(arg0) {
     }),
     1,
   )[0];
-  const tmp5 = navigationContainerRef(5956)();
+  const tmp5 = navigationContainerRef(5958)();
   let navigationTheme1 = useNavigationTheme.useNavigationTheme(tmp5);
   const obj4 = {
     ref: navigationContainerRef,
@@ -342,13 +342,13 @@ function WrappedNavigationStack(arg0) {
     onStateChange: null,
     children: null,
   });
-  obj5.children = jsx(_mod6791.HeaderBackContext.Provider, { value: "t", children: 0 });
+  obj5.children = jsx(_mod6794.HeaderBackContext.Provider, { value: "t", children: 0 });
   return jsx(Link.NavigationIndependentTree, { children: null });
 }
 get_ActivityIndicator = fn(17);
 ({ StyleSheet, View: hasOwnProperty } = get_ActivityIndicator);
 const jsx = fn(21).jsx;
-const createStyles = fn(5151);
+const createStyles = fn(5154);
 let obj2 = {
   container: null,
   navbar: null,

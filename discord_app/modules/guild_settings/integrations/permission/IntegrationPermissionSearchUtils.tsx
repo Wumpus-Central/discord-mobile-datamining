@@ -1,5 +1,5 @@
 // discord_app/modules/guild_settings/integrations/permission/IntegrationPermissionSearchUtils.tsx
-import fuzzysearchDefault from "../../../../../_runtime/06536_fuzzysearch.js";
+import fuzzysearchDefault from "../../../../../_runtime/06538_fuzzysearch.js";
 import size from "../../../../../_runtime/metro/00002__.js";
 
 const result = size.fileFinishedImporting(

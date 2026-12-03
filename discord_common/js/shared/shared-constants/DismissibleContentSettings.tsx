@@ -296,8 +296,10 @@ const obj = {
   914: null,
   915: null,
   916: null,
+  917: null,
+  918: { is_server_arbitrated: true },
+  919: null,
 };
-obj[295] = { is_server_arbitrated: true };
 obj[316] = { is_server_arbitrated: false };
 obj[317] = { is_server_arbitrated: false };
 obj[350] = { is_server_arbitrated: false };
@@ -540,6 +542,9 @@ obj[913] = { is_server_arbitrated: false };
 obj[914] = { is_server_arbitrated: false };
 obj[915] = { is_server_arbitrated: false };
 obj[916] = { is_server_arbitrated: false };
+obj[917] = { is_server_arbitrated: true };
+obj[918] = { is_server_arbitrated: true };
+obj[919] = { is_server_arbitrated: false };
 const result = size.fileFinishedImporting(
   "../discord_common/js/shared/shared-constants/DismissibleContentSettings.tsx",
 );

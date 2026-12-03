@@ -19,8 +19,8 @@ export function useIsEligibleForBogoOffer() {
     premiumTypeSubscription.getPremiumTypeSubscription(),
   );
   const obj2 = forceUpdate(504);
-  const premiumTrialOffer = forceUpdate(5960).usePremiumTrialOffer();
-  const obj4 = forceUpdate(5960);
+  const premiumTrialOffer = forceUpdate(5962).usePremiumTrialOffer();
+  const obj4 = forceUpdate(5962);
   const premiumDiscountOffer = forceUpdate(10105).usePremiumDiscountOffer();
   const obj5 = forceUpdate(10105);
   const isPaymentsBlocked = forceUpdate(10036).useIsPaymentsBlocked();

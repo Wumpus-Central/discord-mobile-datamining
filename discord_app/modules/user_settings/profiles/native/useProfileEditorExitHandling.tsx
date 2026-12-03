@@ -28,10 +28,10 @@ export default function useProfileEditorExitHandling(hasUnsavedChanges) {
   closure_6 = tmp2[1];
   const effect = first.useEffect(
     () => () => {
-      const result = hasUnsavedChanges(7255).resetAndCloseUserProfileForm();
+      const result = hasUnsavedChanges(7258).resetAndCloseUserProfileForm();
       closure_1_6.resetState();
-      const obj = hasUnsavedChanges(7255);
-      shouldBlockExit(14671).clearPendingWidgets();
+      const obj = hasUnsavedChanges(7258);
+      shouldBlockExit(14707).clearPendingWidgets();
     },
     [],
   );

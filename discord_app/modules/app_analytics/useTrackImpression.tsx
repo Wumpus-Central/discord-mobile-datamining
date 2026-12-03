@@ -4,7 +4,7 @@ import AnalyticsUtils2 from "../../utils/AnalyticsUtils.tsx";
 import discord_common_AnalyticsUtils from "../../../discord_common/js/packages/analytics-utils/AnalyticsUtils.tsx";
 import _modDef1345 from "../../../_runtime/metro/01345__.js";
 import AppAnalyticsUtils from "AppAnalyticsUtils.tsx";
-import uniqueIdDefault from "../../../_runtime/05678_uniqueId.js";
+import uniqueIdDefault from "../../../_runtime/05680_uniqueId.js";
 import noop from "../../../_runtime/metro/00019__.js";
 import ChannelStore from "../../stores/ChannelStore.tsx";
 import SelectedChannelStore from "../../stores/SelectedChannelStore.tsx";
@@ -16,8 +16,8 @@ function trackImpression(type) {
   if (disableTrack === undefined) {
     flag = false;
   }
-  let flag2 = arg2;
-  if (arg2 === undefined) {
+  let flag2 = omitFromImpressionStack;
+  if (omitFromImpressionStack === undefined) {
     flag2 = false;
   }
   ({ name, type, properties } = type);
@@ -87,55 +87,63 @@ export default function useTrackImpression(current, arg1) {
   }
   dependencyMap = items;
   noop = undefined;
+  function cleanUpTrackedImpression() {
+    current = ref3.current;
+    if (current != null) {
+      current();
+    }
+    ref3.current = undefined;
+  }
+  function trackImpressionEffect() {
+    const tmp7 = _modDef1345(ref.current, current);
+    if (!tmp7) {
+      ref.current = current;
+    }
+    if (!tmp10) {
+      ref2.current = current2;
+    }
+    if (!tmp7) {
+      cleanUpTrackedImpression();
+      obj = {};
+      const merged = Object.assign(current);
+      obj.sequenceId = uniqueIdDefault("impression_");
+      try {
+        trackImpression(obj, obj.disableTrack, obj.omitFromImpressionStack);
+        if (!tmp17.omitFromImpressionStack) {
+          closure_5.current = () => closure_2_8(obj);
+        }
+        tmp17 = obj;
+      } catch (tmp20) {
+        React5(tmp2);
+        throw tmp20;
+      }
+    }
+    tmp10 = _modDef1345(ref2.current, current2);
+  }
   noop = noop.useRef(undefined);
   noop.useRef(undefined);
-  obj(5679)(() => {
+  noop.useRef(undefined);
+  obj(5681)(() => {
     if (obj.trackOnInitialLoad) {
-      const tmp6 = _modDef1345(ref.current, current);
-      if (!tmp6) {
-        ref.current = current;
-      }
-      const tmp10 = _modDef1345(ref2.current, current2);
-      if (!tmp10) {
-        ref2.current = current2;
-      }
-      if (!tmp6) {
-        obj = {};
-        const merged = Object.assign(current);
-        obj.sequenceId = uniqueIdDefault("impression_");
-        trackImpression(obj, tmp.disableTrack);
-        const fn = () => {
-          if (null != obj) {
-            closure_2_8(tmp);
-          }
-        };
-      }
-      return fn;
+      trackImpressionEffect();
     }
   });
   const effect = noop.useEffect(() => {
     if (!obj.trackOnInitialLoad) {
-      const tmp6 = _modDef1345(ref.current, current);
-      if (!tmp6) {
-        ref.current = current;
-      }
-      const tmp10 = _modDef1345(ref2.current, current2);
-      if (!tmp10) {
-        ref2.current = current2;
-      }
-      if (!tmp6) {
-        obj = {};
-        const merged = Object.assign(current);
-        obj.sequenceId = uniqueIdDefault("impression_");
-        trackImpression(obj, tmp.disableTrack);
-        const fn = () => {
-          if (null != obj) {
-            closure_2_8(tmp);
-          }
-        };
-      }
-      return fn;
+      trackImpressionEffect();
     }
   });
+  const effect1 = noop.useEffect(
+    () => () => {
+      current = ref.current;
+      if (current != null) {
+        current();
+      }
+      ref.current = undefined;
+      closure_1_3.current = undefined;
+      ref2.current = undefined;
+    },
+    [],
+  );
 }
 export { trackImpression };

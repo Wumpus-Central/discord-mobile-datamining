@@ -1,8 +1,8 @@
 // discord_app/modules/orbs_arcade/native/OrbsArcadeRewardRing.tsx
-import _mod1656 from "../../../../_runtime/metro/01656__.js";
+import _mod1657 from "../../../../_runtime/metro/01657__.js";
 import noop from "../../../../_runtime/metro/00019__.js";
 
-const module_1656 = _mod1656;
+const module_1657 = _mod1657;
 
 require = fn;
 function RingArc(arcLength) {
@@ -35,13 +35,13 @@ function RingArc(arcLength) {
       strokeWidth={strokeWidth}
       strokeLinecap="round"
       strokeDasharray={arcLength}
-      animatedProps={_mod1656.useAnimatedProps(OrbsArcadeRewardRingTsx1)}
+      animatedProps={_mod1657.useAnimatedProps(OrbsArcadeRewardRingTsx1)}
     />
   );
 }
 const StyleSheet = fn(17).StyleSheet;
 const jsx = fn(21).jsx;
-let closure_4 = module_1656.createAnimatedComponent(fn(8001).Path);
+let closure_4 = module_1657.createAnimatedComponent(fn(8005).Path);
 let closure_5 = {
   code: "(function OrbsArcadeRewardRingTsx1(){let[arcLength,progress]=this.__closure;return{strokeDashoffset:arcLength*(1-progress.get()),strokeOpacity:progress.get()>0?1:0};})",
 };

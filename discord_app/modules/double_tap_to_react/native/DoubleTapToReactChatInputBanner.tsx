@@ -3,8 +3,8 @@ import useStateFromStores from "../../../../discord_common/js/packages/flux/useS
 import nativeDefault from "../../../../discord_common/js/packages/tokens/native.tsx";
 import util from "../../../intl/index.native.tsx";
 import AvatarUtilsDefault from "../../../utils/AvatarUtils.tsx";
-import _modDef1656 from "../../../../_runtime/metro/01656__.js";
-import asyncRequireImpl from "../../../../_runtime/02122_asyncRequireImpl.js";
+import _modDef1657 from "../../../../_runtime/metro/01657__.js";
+import asyncRequireImpl from "../../../../_runtime/02123_asyncRequireImpl.js";
 import dismissible_content from "../../../../discord_common/js/packages/protos/discord_protos/discord_users/v1/dismissible_content.tsx";
 import ActionSheetActionCreatorsDefault from "../../action_sheet/native/ActionSheetActionCreators.tsx";
 import Text_Text from "../../../design/components/Text/native/Text.tsx";
@@ -115,7 +115,7 @@ function DoubleTapToReactChatInputBannerAnimationContainer(channel) {
   obj3.type = require("discord_common/AnalyticsUtils").ImpressionTypes.VIEW;
   obj3.name = require("discord_common/AnalyticsUtils").ImpressionNames.DOUBLE_TAP_REACT_UPSELL;
   useTrackImpressionDefault(obj3);
-  const sharedValue = require("../../../../_runtime/metro/01656__.js").useSharedValue(0);
+  const sharedValue = require("../../../../_runtime/metro/01657__.js").useSharedValue(0);
   const items1 = [sharedValue, first, first1];
   const effect = easing.useEffect(() => {
     if (first1) {
@@ -124,12 +124,12 @@ function DoubleTapToReactChatInputBannerAnimationContainer(channel) {
       const result1 = set(c3);
     }
   }, items1);
-  const obj4 = require("../../../../_runtime/metro/01656__.js");
+  const obj4 = require("../../../../_runtime/metro/01657__.js");
   const items2 = [
     closure_15,
     stateFromStores,
     sharedValue,
-    require("../../../../_runtime/metro/01656__.js").withDelay,
+    require("../../../../_runtime/metro/01657__.js").withDelay,
     require("timing/timing").withTiming,
     require("native").DECELERATED_EASING,
   ];
@@ -164,7 +164,7 @@ function DoubleTapToReactChatInputBannerAnimationContainer(channel) {
   DoubleTapToReactChatInputBannerTsx1.__closure = items3;
   DoubleTapToReactChatInputBannerTsx1.__workletHash = 11366133549482;
   DoubleTapToReactChatInputBannerTsx1.__initData = tmp14;
-  const animatedStyle = require("../../../../_runtime/metro/01656__.js").useAnimatedStyle(
+  const animatedStyle = require("../../../../_runtime/metro/01657__.js").useAnimatedStyle(
     DoubleTapToReactChatInputBannerTsx1,
   );
   const items4 = [emoji, markAsDismissed];
@@ -174,7 +174,7 @@ function DoubleTapToReactChatInputBannerAnimationContainer(channel) {
   const items5 = [markAsDismissed];
   const callback1 = obj.useCallback(() => {
     ActionSheetActionCreatorsDefault.openLazy(
-      asyncRequireImpl(13105, dependencyMap.paths),
+      asyncRequireImpl(13100, dependencyMap.paths),
       "DoubleTapToReactActionSheet",
       { emoji },
     );
@@ -198,7 +198,7 @@ function DoubleTapToReactChatInputBannerAnimationContainer(channel) {
       _undefined2(ContentDismissActionType.AUTO_DISMISS);
     }
   }, items6);
-  const obj5 = require("../../../../_runtime/metro/01656__.js");
+  const obj5 = require("../../../../_runtime/metro/01657__.js");
   const unmountEffect = require("hooks/useMountEffect").useUnmountEffect(() => {
     _undefined2(ContentDismissActionType.AUTO_DISMISS);
   });
@@ -225,17 +225,17 @@ function DoubleTapToReactChatInputBannerAnimationContainer(channel) {
     androidRippleConfig,
     children: closure_9(DoubleTapToReactChatInputBannerInner, { emoji, handleDismissBanner: callback2 }),
   });
-  items7[1] = closure_9(_modDef1656.View, obj8);
+  items7[1] = closure_9(_modDef1657.View, obj8);
   obj6.children = items7;
   return closure_10(closure_11, obj6);
 }
 const View = fn(17).View;
-const ContentDismissActionType = fn(4997).ContentDismissActionType;
+const ContentDismissActionType = fn(5000).ContentDismissActionType;
 const EMOJI_URL_BASE_SIZE = fn(1391).EMOJI_URL_BASE_SIZE;
 const jsxProd = fn(21);
 ({ jsx: closure_9, jsxs: closure_10, Fragment: closure_11 } = jsxProd);
 const androidRippleConfig = { cornerRadius: 0 };
-const createStyles = fn(5151);
+const createStyles = fn(5154);
 let obj2 = {
   animatedContainer: {
     borderTopWidth: 1,

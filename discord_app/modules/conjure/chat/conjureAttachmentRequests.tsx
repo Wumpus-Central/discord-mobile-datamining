@@ -31,7 +31,7 @@ let closure_4 = async function _importAttachmentFromUrl(arg0) {
         const obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "JSON", done: "JSON" };
+        return { value: "JSON", done: null };
       }
     } else {
       try {
@@ -126,19 +126,22 @@ function uploadAttachmentBytes() {
 let closure_6 = async function _uploadAttachmentBytes(arg0) {
   closure_0 = arg0;
   closure_3 = arg3;
-  c5 = 0;
   c6 = 0;
+  c7 = 0;
   return (async (arg0, value, arg2, arg3) => {
     closure_4 = tmp2;
     const request = { method: "POST", query: { name }, headers: null, body: null };
-    let str3 = "application/octet-stream";
+    let str4 = "application/octet-stream";
     if ("" !== closure_3) {
-      str3 = closure_3;
+      str4 = closure_3;
     }
-    request.headers = { "content-type": str3 };
+    request.headers = { "content-type": str4 };
     request.body = body;
     await conjureWorkerFetch.fetchConjureWorker(closure_0, attachmentPath(), request);
     closure_132_0 = value;
+    if (413 === closure_132_0.status) {
+      throw new closure_133_7("attachment upload over the size limit (413)");
+    }
     if (!closure_132_0.ok) {
       const _Error = Error;
       const _HermesInternal = HermesInternal;
@@ -149,7 +152,7 @@ let closure_6 = async function _uploadAttachmentBytes(arg0) {
     return value;
   })();
 };
-let closure_7 = async function _deleteStagedAttachment(arg0) {
+let closure_8 = async function _deleteStagedAttachment(arg0) {
   if (c4 === 2) {
     c4 = 3;
     throw new TypeError("Generator functions may not be called on executing generators");
@@ -160,7 +163,7 @@ let closure_7 = async function _deleteStagedAttachment(arg0) {
       const obj3 = { value, done: true };
       return obj3;
     } else {
-      return { value: "JSON", done: "JSON" };
+      return { value: "JSON", done: null };
     }
   } else {
     try {
@@ -198,7 +201,7 @@ let closure_7 = async function _deleteStagedAttachment(arg0) {
         closure_130_0 = value;
         if (closure_130_0.ok) {
           c4 = 3;
-          return { value: "JSON", done: "JSON" };
+          return { value: "JSON", done: null };
         } else {
           const _Error = Error;
           const _HermesInternal = HermesInternal;
@@ -214,7 +217,7 @@ let closure_7 = async function _deleteStagedAttachment(arg0) {
 };
 function getAttachmentUrl() {
   const self = this;
-  const apply = closure_9.apply;
+  const apply = closure_10.apply;
   if (typeof apply === "unknown") {
     let applyArgumentsResult = HermesBuiltin.applyArguments(self);
   } else {
@@ -222,7 +225,7 @@ function getAttachmentUrl() {
   }
   return applyArgumentsResult;
 }
-let closure_9 = async function _getAttachmentUrl(arg0) {
+let closure_10 = async function _getAttachmentUrl(arg0) {
   if (c6 === 2) {
     c6 = 3;
     throw new TypeError("Generator functions may not be called on executing generators");
@@ -233,7 +236,7 @@ let closure_9 = async function _getAttachmentUrl(arg0) {
       const obj2 = { value, done: true };
       return obj2;
     } else {
-      return { value: "JSON", done: "JSON" };
+      return { value: "JSON", done: null };
     }
   } else {
     try {
@@ -303,7 +306,7 @@ let closure_9 = async function _getAttachmentUrl(arg0) {
         }
         const _HermesInternal = HermesInternal;
         c6 = 3;
-        const obj = { value: "" + baseUrl + closure_132_11(closure_131_1) + "?" + closure_131_6, done: true };
+        const obj = { value: "" + baseUrl + closure_132_12(closure_131_1) + "?" + closure_131_6, done: true };
         return obj;
       }
     } catch (tmp23) {
@@ -312,7 +315,7 @@ let closure_9 = async function _getAttachmentUrl(arg0) {
     }
   }
 };
-let closure_10 = async function _isAttachmentAvailable(arg0) {
+let closure_11 = async function _isAttachmentAvailable(arg0) {
   if (c6 === 2) {
     c6 = 3;
     throw new TypeError("Generator functions may not be called on executing generators");
@@ -323,7 +326,7 @@ let closure_10 = async function _isAttachmentAvailable(arg0) {
       const obj3 = { value, done: true };
       return obj3;
     } else {
-      return { value: "JSON", done: "JSON" };
+      return { value: "JSON", done: null };
     }
   } else {
     try {
@@ -359,7 +362,7 @@ let closure_10 = async function _isAttachmentAvailable(arg0) {
             const tmp = closure_2(function* () {
               closure_1 = tmp4;
               const _fetch = fetch;
-              yield closure_1_8(closure_2_0, closure_2_1);
+              yield closure_1_9(closure_2_0, closure_2_1);
               return fetch(value, { method: "HEAD", cache: closure_129_2 });
             });
             closure_4 = tmp;
@@ -433,6 +436,10 @@ function attachmentPath(arg0) {
   }
   return str;
 }
+const prototype = function ConjureAttachmentTooLargeError() {
+  return HermesBuiltin.applyArguments(new.target, new.target);
+}.prototype;
+class prototype extends Error {}
 const size = fn(2);
 let result = size.fileFinishedImporting("modules/conjure/chat/conjureAttachmentRequests.tsx");
 
@@ -460,9 +467,10 @@ export function importAttachmentFromUrl() {
   return applyArgumentsResult;
 }
 export { uploadAttachmentBytes };
+export const ConjureAttachmentTooLargeError = prototype;
 export function deleteStagedAttachment() {
   const self = this;
-  const apply = closure_7.apply;
+  const apply = closure_8.apply;
   if (typeof apply === "unknown") {
     let applyArgumentsResult = HermesBuiltin.applyArguments(self);
   } else {
@@ -473,7 +481,7 @@ export function deleteStagedAttachment() {
 export { getAttachmentUrl };
 export function isAttachmentAvailable() {
   const self = this;
-  const apply = closure_10.apply;
+  const apply = closure_11.apply;
   if (typeof apply === "unknown") {
     let applyArgumentsResult = HermesBuiltin.applyArguments(self);
   } else {

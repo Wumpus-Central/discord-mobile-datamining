@@ -43,13 +43,82 @@ function isActionValid(value) {
   }
   obj = apply;
 }
+function mapGameCard(card) {
+  ({ server, description, hero_url, l30_rank } = card);
+  ({ game_id, cover_url } = card);
+  const obj = {};
+  const merged = Object.assign(
+    Object.assign(
+      card,
+      Object.assign({ game_id: 0, cover_url: 0, server: 0, description: 0, hero_url: 0, l30_rank: 0 }),
+    ),
+  );
+  obj.gameId = game_id;
+  let tmp2 = null;
+  if (typeof description === "string") {
+    tmp2 = null;
+    if ("" !== description.trim()) {
+      tmp2 = description;
+    }
+  }
+  obj.description = tmp2;
+  let tmp3 = null;
+  if (typeof hero_url === "string") {
+    tmp3 = hero_url;
+  }
+  obj.heroUrl = tmp3;
+  let tmp4 = null;
+  if (typeof l30_rank === "number") {
+    const _Number3 = Number;
+    tmp4 = null;
+    if (Number.isSafeInteger(l30_rank)) {
+      tmp4 = null;
+      if (l30_rank > 0) {
+        tmp4 = l30_rank;
+      }
+    }
+  }
+  obj.l30Rank = tmp4;
+  obj.coverUrl = cover_url;
+  let tmp5 = null;
+  if (null != server) {
+    ({ banner_url, description: description2, guild_id, icon_url, online, members, partnered } = server);
+    const obj3 = {};
+    const merged1 = Object.assign(
+      Object.assign(
+        server,
+        Object.assign({ guild_id: 0, icon_url: 0, banner_url: 0, online: 0, members: 0, description: 0, partnered: 0 }),
+      ),
+    );
+    obj3.guildId = guild_id;
+    obj3.iconUrl = icon_url;
+    let tmp9 = null;
+    if (typeof banner_url === "string") {
+      tmp9 = banner_url;
+    }
+    obj3.bannerUrl = tmp9;
+    let tmp10 = null;
+    if (typeof description2 === "string") {
+      tmp10 = description2;
+    }
+    obj3.description = tmp10;
+    obj3.partnered = true === partnered;
+    const _Number = Number;
+    obj3.online = Number(online);
+    const _Number2 = Number;
+    obj3.members = Number(members);
+    tmp5 = obj3;
+  }
+  obj.server = tmp5;
+  return obj;
+}
 function mapLayout(layout) {
   const type = layout.type;
   if ("server_row" === type) {
     ({ banner_url, description } = layout);
     ({ guild_id, icon_url, online, members, partnered } = layout);
     const obj4 = {};
-    let merged = Object.assign(
+    const merged = Object.assign(
       Object.assign(
         layout,
         Object.assign({ guild_id: 0, icon_url: 0, banner_url: 0, online: 0, members: 0, description: 0, partnered: 0 }),
@@ -57,112 +126,45 @@ function mapLayout(layout) {
     );
     obj4.guildId = guild_id;
     obj4.iconUrl = icon_url;
-    let tmp13 = null;
+    let tmp16 = null;
     if (typeof banner_url === "string") {
-      tmp13 = banner_url;
+      tmp16 = banner_url;
     }
-    obj4.bannerUrl = tmp13;
-    let tmp14 = null;
+    obj4.bannerUrl = tmp16;
+    let tmp17 = null;
     if (typeof description === "string") {
-      tmp14 = description;
+      tmp17 = description;
     }
-    obj4.description = tmp14;
+    obj4.description = tmp17;
     obj4.partnered = true === partnered;
-    let _Number = Number;
+    const _Number = Number;
     obj4.online = Number(online);
-    let _Number2 = Number;
+    const _Number2 = Number;
     obj4.members = Number(members);
     return obj4;
   } else if ("post" === type) {
+    const game_id = layout.game_id;
     const obj5 = {};
     ({ image_url, action_label } = layout);
-    let merged1 = Object.assign(_objectWithoutProperties(layout, closure_2));
+    const merged1 = Object.assign(_objectWithoutProperties(layout, closure_2));
     obj5.imageUrl = image_url;
     obj5.actionLabel = action_label;
+    let tmp11 = null;
+    if (typeof game_id === "string") {
+      tmp11 = game_id;
+    }
+    obj5.gameId = tmp11;
     return obj5;
+  } else if ("game_card" === type) {
+    const obj6 = { type: "game_card", card: mapGameCard(layout.card), reason: layout.reason };
+    return obj6;
   } else if ("carousel" === type) {
     ({ header, items } = layout);
-    let obj = {};
+    const obj = {};
     const merged2 = Object.assign(_objectWithoutProperties(layout, closure_3));
     ({ title: obj2.title, subtitle: obj2.subtitle, icon_url: obj2.iconUrl } = header);
     obj.header = { title: null, subtitle: null, iconUrl: null };
-    obj.items = items.map((item) => {
-      ({ server, description, hero_url, l30_rank } = item);
-      ({ game_id, cover_url } = item);
-      const obj = {};
-      const merged = Object.assign(
-        Object.assign(
-          item,
-          Object.assign({ game_id: 0, cover_url: 0, server: 0, description: 0, hero_url: 0, l30_rank: 0 }),
-        ),
-      );
-      obj.gameId = game_id;
-      let tmp2 = null;
-      if (typeof description === "string") {
-        tmp2 = null;
-        if ("" !== description.trim()) {
-          tmp2 = description;
-        }
-      }
-      obj.description = tmp2;
-      let tmp3 = null;
-      if (typeof hero_url === "string") {
-        tmp3 = hero_url;
-      }
-      obj.heroUrl = tmp3;
-      let tmp4 = null;
-      if (typeof l30_rank === "number") {
-        const _Number3 = Number;
-        tmp4 = null;
-        if (Number.isSafeInteger(l30_rank)) {
-          tmp4 = null;
-          if (l30_rank > 0) {
-            tmp4 = l30_rank;
-          }
-        }
-      }
-      obj.l30Rank = tmp4;
-      obj.coverUrl = cover_url;
-      let tmp5 = null;
-      if (null != server) {
-        ({ banner_url, description: description2, guild_id, icon_url, online, members, partnered } = server);
-        const obj3 = {};
-        const merged1 = Object.assign(
-          Object.assign(
-            server,
-            Object.assign({
-              guild_id: 0,
-              icon_url: 0,
-              banner_url: 0,
-              online: 0,
-              members: 0,
-              description: 0,
-              partnered: 0,
-            }),
-          ),
-        );
-        obj3.guildId = guild_id;
-        obj3.iconUrl = icon_url;
-        let tmp9 = null;
-        if (typeof banner_url === "string") {
-          tmp9 = banner_url;
-        }
-        obj3.bannerUrl = tmp9;
-        let tmp10 = null;
-        if (typeof description2 === "string") {
-          tmp10 = description2;
-        }
-        obj3.description = tmp10;
-        obj3.partnered = true === partnered;
-        const _Number = Number;
-        obj3.online = Number(online);
-        const _Number2 = Number;
-        obj3.members = Number(members);
-        tmp5 = obj3;
-      }
-      obj.server = tmp5;
-      return obj;
-    });
+    obj.items = items.map(mapGameCard);
     return obj;
   }
 }
@@ -170,9 +172,9 @@ function reject(reason) {
   logger.warn("Rejected Waterwheels card: " + reason);
   return { ok: false, reason };
 }
-let closure_2 = ["image_url", "action_label"];
+let closure_2 = ["image_url", "action_label", "game_id"];
 let closure_3 = ["header", "items"];
-let closure_5 = ["post", "carousel", "server_row"];
+let closure_5 = ["post", "carousel", "server_row", "game_card"];
 const re6 = /[\0- :\x7F\xA0\u1680\u2000-\u200A\u2028\u2029\u202F\u205F\u3000\uFEFF]/;
 const logger = new LoggerDefault("WaterwheelsCardParser");
 const size = fn(2);

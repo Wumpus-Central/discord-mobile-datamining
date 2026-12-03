@@ -41,7 +41,7 @@ function Username(userId) {
 const View = fn(17).View;
 const jsxProd = fn(21);
 ({ jsx: closure_11, jsxs: closure_12, Fragment: map1 } = jsxProd);
-const createStyles = fn(5151);
+const createStyles = fn(5154);
 let obj = {
   userText: { flexDirection: "column", justifyContent: "center", height: "100%", gap: 1 },
   statusRow: { flexDirection: "row", gap: nativeDefault.space.PX_4 },
@@ -62,8 +62,8 @@ export default noop.memo(function YouName(username) {
   items = [SelfPresenceStore];
   const stateFromStores = userId(504).useStateFromStores(items, () => status.getStatus());
   let obj = userId(504);
-  const customStatusActivity = userId(8771).useCustomStatusActivity();
-  let obj2 = userId(8771);
+  const customStatusActivity = userId(8774).useCustomStatusActivity();
+  let obj2 = userId(8774);
   state = undefined;
   if (customStatusActivity != null) {
     state = customStatusActivity.state;
@@ -126,12 +126,12 @@ export default noop.memo(function YouName(username) {
     };
     let humanizeStatusResult = gameMentionsAsPlainText;
     if (gameMentionsAsPlainText == null) {
-      humanizeStatusResult = tmp2(5207).humanizeStatus(stateFromStores);
-      const tmp2Result2 = tmp2(5207);
+      humanizeStatusResult = tmp2(5210).humanizeStatus(stateFromStores);
+      const tmp2Result2 = tmp2(5210);
     }
     const obj9 = { children: null };
     obj8.children = humanizeStatusResult;
-    items3[1] = closure_11(tmp2(5670).Text, obj8);
+    items3[1] = closure_11(tmp2(5672).Text, obj8);
     obj9.children = items3;
     tmp9Result = closure_12(closure_13, obj9);
   }

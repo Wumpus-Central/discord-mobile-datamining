@@ -272,7 +272,7 @@ let closure_36 = async function _addFavoriteChannelsToParent(arg0) {
       let obj2 = { value, done: true };
       return obj2;
     } else {
-      return { value: "JSON", done: "JSON" };
+      return { value: "JSON", done: null };
     }
   } else {
     try {
@@ -563,7 +563,7 @@ let closure_40 = async function _removeInactiveFavoriteThreads(arg0) {
       let obj2 = { value, done: true };
       return obj2;
     } else {
-      return { value: "JSON", done: "JSON" };
+      return { value: "JSON", done: null };
     }
   } else {
     try {
@@ -625,7 +625,7 @@ let closure_40 = async function _removeInactiveFavoriteThreads(arg0) {
         return obj;
       } else {
         c2 = 3;
-        return { value: "JSON", done: "JSON" };
+        return { value: "JSON", done: null };
       }
     } catch (tmp13) {
       c2 = tmp;
@@ -647,7 +647,7 @@ let closure_44 = async function _pruneInactiveFavoriteThreads() {
       const obj2 = { value, done: true };
       return obj2;
     } else {
-      return { value: "JSON", done: "JSON" };
+      return { value: "JSON", done: null };
     }
   } else {
     try {
@@ -748,7 +748,7 @@ let closure_45 = async function _addFavoriteCategory(arg0) {
       let obj2 = { value, done: true };
       return obj2;
     } else {
-      return { value: "JSON", done: "JSON" };
+      return { value: "JSON", done: null };
     }
   } else {
     try {
@@ -807,8 +807,8 @@ let closure_45 = async function _addFavoriteCategory(arg0) {
                     const intl2 = closure_0(1112).intl;
                     const obj5 = { count: limit };
                     obj4.body = intl2.formatToPlainString(closure_0(1112).t.JaIyFi, obj5);
-                    closure_1(5577).show(obj4);
-                    const tmp4Result2 = closure_1(5577);
+                    closure_1(5579).show(obj4);
+                    const tmp4Result2 = closure_1(5579);
                   }
                   return false;
                 } else {
@@ -867,7 +867,7 @@ let closure_47 = async function _autoAddJoinedThreadToFavorites(arg0) {
       const obj2 = { value, done: true };
       return obj2;
     } else {
-      return { value: "JSON", done: "JSON" };
+      return { value: "JSON", done: null };
     }
   } else {
     try {
@@ -938,16 +938,16 @@ let closure_47 = async function _autoAddJoinedThreadToFavorites(arg0) {
         return obj;
       }
       c2 = 3;
-      return { value: "JSON", done: "JSON" };
+      return { value: "JSON", done: null };
     } catch (tmp16) {
       c2 = tmp;
       throw tmp16;
     }
   }
 };
-const resetFatigueCooldown = fn(4992).resetFatigueCooldown;
-const THREAD_CHANNEL_TYPES = fn(5004).THREAD_CHANNEL_TYPES;
-const FavoritesConstants = fn(5013);
+const resetFatigueCooldown = fn(4995).resetFatigueCooldown;
+const THREAD_CHANNEL_TYPES = fn(5007).THREAD_CHANNEL_TYPES;
+const FavoritesConstants = fn(5016);
 ({
   FAVORITES_AUTO_ADD_THREADS_NEVER: map1,
   FAVORITES_AUTO_ADD_THREADS_OWN_CATEGORY: closure_14,
@@ -1122,8 +1122,8 @@ export function setFavoritesAutoAddJoinedThreads(autoAdd) {
               const intl2 = util.intl;
               const obj2 = { count: tmp14.limit };
               obj.body = intl2.formatToPlainString(util.t.JaIyFi, obj2);
-              tmp10(5577).show(obj);
-              const tmp10Result2 = tmp10(5577);
+              tmp10(5579).show(obj);
+              const tmp10Result2 = tmp10(5579);
             }
             str = tmp10(10576)(CATEGORY);
             obj5 = applyDefault;
@@ -1404,8 +1404,8 @@ export function setFavoritesGuildVisibilityFromSettings(value) {
   );
   let isFavoritesGuildIdResult = !value;
   if (!value) {
-    isFavoritesGuildIdResult = tmp(5025).isFavoritesGuildId(SelectedGuildStore.getGuildId());
-    const tmpResult = tmp(5025);
+    isFavoritesGuildIdResult = tmp(5028).isFavoritesGuildId(SelectedGuildStore.getGuildId());
+    const tmpResult = tmp(5028);
   }
   if (isFavoritesGuildIdResult) {
     tmp(1098).transitionTo(closure_22.ME);

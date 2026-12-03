@@ -10,7 +10,7 @@ get_ActivityIndicator = fn(17);
 const SubscriptionStatusTypes = fn(1071).SubscriptionStatusTypes;
 const jsxProd = fn(21);
 ({ jsx: closure_6, jsxs: metroImportDefault } = jsxProd);
-const createStyles = fn(5151);
+const createStyles = fn(5154);
 let obj2 = {
   container: { padding: 8, margin: 8, backgroundColor: nativeDefault.colors.BACKGROUND_SURFACE_HIGH },
   textContainer: { flexDirection: "row" },
@@ -34,10 +34,10 @@ export default function SubscriptionAccountHoldNotice(subscription) {
     const intl = subscription(1112).intl;
     const obj5 = {
       endDate: subscription.currentPeriodEnd,
-      planDescription: subscription(2176).getDisplayName(subscription.planId),
+      planDescription: subscription(2177).getDisplayName(subscription.planId),
     };
     obj4.children = intl.format(subscription(1112).t["7I21Iz"], obj5);
-    items[1] = closure_6(subscription(5670).Text, obj4);
+    items[1] = closure_6(subscription(5672).Text, obj4);
     obj2.children = items;
     const items1 = [closure_7(closure_4, obj2)];
     const obj7 = { size: "sm", text: null, onPress: null };
@@ -48,10 +48,10 @@ export default function SubscriptionAccountHoldNotice(subscription) {
         PremiumUtils.getExternalSubscriptionMethodUrl(subscription.paymentGateway, "PAYMENT_SOURCE_MANAGEMENT"),
       );
     };
-    items1[1] = closure_6(subscription(5684).Button, obj7);
+    items1[1] = closure_6(subscription(5686).Button, obj7);
     obj.children = items1;
     tmp2 = closure_7(closure_4, obj);
-    const obj6 = subscription(2176);
+    const obj6 = subscription(2177);
   }
   return tmp2;
 }

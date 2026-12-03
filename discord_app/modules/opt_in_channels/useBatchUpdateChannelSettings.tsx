@@ -65,7 +65,7 @@ export default function useBatchUpdateChannelSettings(guildId) {
           const tmp8Result3 = guildId(11684);
         }
       } else {
-        const tmp8Result4 = guildId(7514);
+        const tmp8Result4 = guildId(7517);
         const obj5 = { section: constants.CHANNEL_BROWSER };
         const result2 = tmp8Result4.updateOptInChannelsImmediate(guildId, channelId, !isChannelOptedInResult, obj5);
       }

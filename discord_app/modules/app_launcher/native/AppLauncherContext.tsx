@@ -1,5 +1,5 @@
 // discord_app/modules/app_launcher/native/AppLauncherContext.tsx
-import _mod1656 from "../../../../_runtime/metro/01656__.js";
+import _mod1657 from "../../../../_runtime/metro/01657__.js";
 import AppLauncherTypes from "../AppLauncherTypes.tsx";
 import useDefaultAppLauncherWidth from "hooks/useDefaultAppLauncherWidth.tsx";
 import noop from "../../../../_runtime/metro/00019__.js";
@@ -74,9 +74,9 @@ export function useRequiredAppLauncherContext() {
 export function useAppLauncherContext() {
   noop.useRef(obj.DISMISSED);
   const bottomSheetExpandReasonRef = noop.useRef(undefined);
-  obj = _mod1656;
+  obj = _mod1657;
   const sharedValue = obj.useSharedValue(-1);
-  const sharedValue1 = _mod1656.useSharedValue(0);
+  const sharedValue1 = _mod1657.useSharedValue(0);
   const TEXT = AppLauncherTypes.AppLauncherEntrypoint.TEXT;
   const defaultAppLauncherWidth = useDefaultAppLauncherWidth.useDefaultAppLauncherWidth(TEXT);
   c0 = false;

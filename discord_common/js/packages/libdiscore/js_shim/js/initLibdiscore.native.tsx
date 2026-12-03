@@ -13,7 +13,7 @@ let closure_2 = async function _initLibdiscore() {
       const obj2 = { value, done: true };
       return obj2;
     } else {
-      return { value: "JSON", done: "JSON" };
+      return { value: "JSON", done: null };
     }
   } else {
     try {
@@ -27,7 +27,7 @@ let closure_2 = async function _initLibdiscore() {
         return obj;
       } else {
         c0 = 3;
-        return { value: "JSON", done: "JSON" };
+        return { value: "JSON", done: null };
       }
     } catch (tmp4) {
       c0 = tmp;

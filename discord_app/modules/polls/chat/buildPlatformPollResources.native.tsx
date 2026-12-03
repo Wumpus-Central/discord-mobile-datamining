@@ -1,13 +1,13 @@
 // discord_app/modules/polls/chat/buildPlatformPollResources.native.tsx
 import nativeDefault from "../../../../discord_common/js/packages/tokens/native.tsx";
 import utils_AvatarUtils from "../../../utils/native/AvatarUtils.tsx";
-import _modDef6776 from "../../../../_runtime/metro/06776__.js";
-import _modDef7546 from "../../../../_runtime/metro/07546__.js";
+import _modDef6779 from "../../../../_runtime/metro/06779__.js";
+import _modDef7549 from "../../../../_runtime/metro/07549__.js";
 import renderer_EmbedUtils from "../../messages/native/renderer/EmbedUtils.tsx";
 import apply from "../../../../_runtime/00012_apply.js";
 
 require = fn;
-let closure_3 = apply.mapValues(fn(11843).pollStyleSets, (arg0) => {
+let closure_3 = apply.mapValues(fn(11845).pollStyleSets, (arg0) => {
   _require = arg0;
   closure_1 = require("createStyles").createNativeStyleProperties((arg0) => {
     let tmp = closure_0(nativeDefault, arg0);
@@ -45,8 +45,8 @@ export function buildPlatformPollResources(theme, layoutType) {
     selectedIcon: null,
     checkmarkIcon: null,
   };
-  obj.selectedIcon = renderer_EmbedUtils.getAssetUriForEmbed(_modDef7546);
-  obj.checkmarkIcon = renderer_EmbedUtils.getAssetUriForEmbed(_modDef6776);
+  obj.selectedIcon = renderer_EmbedUtils.getAssetUriForEmbed(_modDef7549);
+  obj.checkmarkIcon = renderer_EmbedUtils.getAssetUriForEmbed(_modDef6779);
   return obj;
 }
 export function getAvatarUrl(currentUser, guildId) {

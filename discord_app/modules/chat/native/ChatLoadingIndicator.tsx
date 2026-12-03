@@ -2,7 +2,7 @@
 import initialize from "../../../../discord_common/js/packages/flux/index.tsx";
 import nativeDefault from "../../../../discord_common/js/packages/tokens/native.tsx";
 import util from "../../../intl/index.native.tsx";
-import _mod1656 from "../../../../_runtime/metro/01656__.js";
+import _mod1657 from "../../../../_runtime/metro/01657__.js";
 import actions_AlertActionCreatorsDefault from "../../../actions/native/AlertActionCreators.tsx";
 import Text_Text from "../../../design/components/Text/native/Text.tsx";
 import timing_timing from "../../../design/animation/reanimated/timing/timing.tsx";
@@ -17,7 +17,7 @@ import UserStore from "../../../stores/UserStore.tsx";
 import AppStateStore from "../../../stores/native/AppStateStore.tsx";
 
 const require = globalThis.__r;
-const _modDef1656 = _mod1656;
+const _modDef1657 = _mod1657;
 
 require = fn;
 function openLoadingIndicatorDebugBody() {
@@ -56,7 +56,7 @@ const View = fn(17).View;
 const AppStates = fn(1071).AppStates;
 const jsxProd = fn(21);
 ({ jsx: map1, jsxs: closure_14, Fragment: closure_15 } = jsxProd);
-const createStyles = fn(5151);
+const createStyles = fn(5154);
 let obj = { container: { flexDirection: "row", alignItems: "center", gap: 4 }, pulse: null };
 let size = {
   height: 8,
@@ -245,10 +245,10 @@ export function ChannelHeaderLoadingIndicator() {
   const items2 = [
     closure_19,
     stateFromStores,
-    _mod1656.withRepeat,
-    _mod1656.withSequence,
+    _mod1657.withRepeat,
+    _mod1657.withSequence,
     timing_timing.withTiming,
-    _mod1656.Easing,
+    _mod1657.Easing,
   ];
   c0 = undefined;
   c1 = undefined;
@@ -301,11 +301,11 @@ export function ChannelHeaderLoadingIndicator() {
   ChatLoadingIndicatorTsx1.__workletHash = 6182376502575;
   ChatLoadingIndicatorTsx1.__initData = tmp6;
   let obj4 = { style: tmp.container, children: null };
-  const animatedStyle = _mod1656.useAnimatedStyle(ChatLoadingIndicatorTsx1);
+  const animatedStyle = _mod1657.useAnimatedStyle(ChatLoadingIndicatorTsx1);
   const obj5 = { style: null };
   const items4 = [tmp.pulse, animatedStyle];
   obj5.style = items4;
-  const items5 = [state(_modDef1656.View, obj5)];
+  const items5 = [state(_modDef1657.View, obj5)];
   const obj6 = { variant: "body-xs/medium", color: "text-muted", children: null };
   const intl = util.intl;
   obj6.children = intl.string(util.t.JwIJMV);

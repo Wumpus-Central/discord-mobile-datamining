@@ -3,19 +3,17 @@ import LoggerDefault from "../debug/Logger.tsx";
 import TimeUtils from "../../../discord_common/js/packages/time-utils/TimeUtils.tsx";
 import WorkSchedulerTelemetry from "WorkSchedulerTelemetry.tsx";
 import GatewaySocketAnalytics from "GatewaySocketAnalytics.tsx";
-import VoiceServerUpdateImmediateExperiment from "VoiceServerUpdateImmediateExperiment.tsx";
 import ConnectionStateDefault from "ConnectionState.tsx";
 import ActionBatcherDefault from "ActionBatcher.tsx";
 import _slicedToArray from "../../../_runtime/metro/00032__.js";
 
 require = fn;
-let closure_4 = fn(15230).DISPATCHER_IDEAL_TIME_LIMIT_MS;
+let closure_4 = fn(15279).DISPATCHER_IDEAL_TIME_LIMIT_MS;
 let closure_5 = new LoggerDefault("GatewaySocket");
 const set = new Set(["INITIAL_GUILD", "READY"]);
-const set1 = new Set(["READY", "INITIAL_GUILD"]);
-const set2 = new Set(["VOICE_SERVER_UPDATE", "STREAM_SERVER_UPDATE"]);
-const set3 = new Set(["READY", "READY_SUPPLEMENTAL", "RESUMED"]);
-const set4 = new Set([
+const set1 = new Set(["READY", "INITIAL_GUILD", "VOICE_SERVER_UPDATE", "STREAM_SERVER_UPDATE"]);
+const set2 = new Set(["READY", "READY_SUPPLEMENTAL", "RESUMED"]);
+const set3 = new Set([
   "READY",
   "INITIAL_GUILD",
   "READY_SUPPLEMENTAL",
@@ -35,8 +33,8 @@ const set4 = new Set([
   "STREAM_DELETE",
   "STREAM_UPDATE",
 ]);
-let closure_11 = { NotStarted: 0, [0]: "NotStarted", Loading: 1, [1]: "Loading", Loaded: 2, [2]: "Loaded" };
-let closure_12 = {};
+let closure_10 = { NotStarted: 0, [0]: "NotStarted", Loading: 1, [1]: "Loading", Loaded: 2, [2]: "Loaded" };
+let closure_11 = {};
 const size = fn(2);
 let result = size.fileFinishedImporting("modules/gateway/GatewaySocketDispatcher.tsx");
 class GatewaySocketDispatcher {
@@ -61,7 +59,7 @@ class GatewaySocketDispatcher {
           let num4 = 0;
           num2 = 0;
           obj = obj3;
-          if (obj3.queue[0].status === closure_11.Loaded) {
+          if (obj3.queue[0].status === closure_10.Loaded) {
             const sum = num4 + 1;
             num2 = sum;
             obj = obj3;
@@ -69,7 +67,7 @@ class GatewaySocketDispatcher {
               num4 = sum;
               num2 = sum;
               obj = obj3;
-              if (obj3.queue[sum].status !== closure_11.Loaded) {
+              if (obj3.queue[sum].status !== closure_10.Loaded) {
                 break;
               }
             }
@@ -104,7 +102,7 @@ const prototype = GatewaySocketDispatcher.prototype;
 prototype["hasStuffToDispatchNow"] = function hasStuffToDispatchNow() {
   let tmp = this.queue.length > 0;
   if (tmp) {
-    tmp = this.queue[0].status === closure_11.Loaded;
+    tmp = this.queue[0].status === closure_10.Loaded;
   }
   return tmp;
 };
@@ -113,13 +111,13 @@ prototype["processFirstQueuedDispatch"] = function processFirstQueuedDispatch(se
   items = [];
   if (this.queue.length > 0) {
     if (set.has(self.queue[0].type)) {
-      if (self.queue[0].status === closure_11.Loaded) {
+      if (self.queue[0].status === closure_10.Loaded) {
         const queue = self.queue;
         items.push(queue.shift());
         while (self.queue.length > 0) {
           if (!set.has(self.queue[0].type)) {
             break;
-          } else if (self.queue[0].status !== closure_11.Loaded) {
+          } else if (self.queue[0].status !== closure_10.Loaded) {
             break;
           }
         }
@@ -147,7 +145,7 @@ prototype["receiveDispatch"] = function receiveDispatch(data, type, compressionA
       data,
       type,
       compressionAnalytics,
-      status: closure_11.NotStarted,
+      status: closure_10.NotStarted,
       preloadPromise: null,
       preloadedData: null,
       receivedAt: TimeUtils.now(),
@@ -190,36 +188,25 @@ prototype["maybePreload"] = function maybePreload(item10007) {
   }
   return false;
 };
-prototype["shouldFlushImmediately"] = function shouldFlushImmediately(arg0) {
-  let hasItem = set1.has(arg0);
-  if (!hasItem) {
-    let result = set2.has(arg0);
-    if (result) {
-      result = VoiceServerUpdateImmediateExperiment.isVoiceServerUpdateImmediateEnabled("GatewaySocketDispatcher");
-    }
-    hasItem = result;
-  }
-  return hasItem;
-};
 prototype["scheduleFlush"] = function scheduleFlush(arg0) {
   const self = this;
   if (!this.paused) {
     const scheduler = self.scheduler;
-    if (self.shouldFlushImmediately(arg0)) {
+    if (set1.has(arg0)) {
       scheduler.clearWorkTimeout();
       self.flush();
     } else if (!scheduler.hasWorkScheduled) {
       const scheduler2 = self.scheduler;
       const workTimeout = scheduler2.requestWorkTimeout(self.flush);
     }
-    if (set4.has(arg0)) {
+    if (set3.has(arg0)) {
       const scheduler3 = self.scheduler;
       const result = scheduler3.markCriticalWorkScheduled();
     }
   }
 };
 prototype["getDispatchTimings"] = function getDispatchTimings() {
-  return closure_12;
+  return closure_11;
 };
 prototype["getSchedulerTelemetry"] = function getSchedulerTelemetry() {
   return this.scheduler.telemetry;
@@ -266,7 +253,7 @@ prototype["dispatchMultiple"] = function dispatchMultiple(items, arg1) {
             let tmp = items[num];
             type = tmp.type;
             if (!hasItem) {
-              hasItem = set3.has(tmp.type);
+              hasItem = set2.has(tmp.type);
             }
             let _performance = performance;
             let nowResult = performance.now();
@@ -274,7 +261,7 @@ prototype["dispatchMultiple"] = function dispatchMultiple(items, arg1) {
             let _performance2 = performance;
             closure_0 = performance.now() - nowResult;
             type = tmp.type;
-            items = closure_12[type];
+            items = closure_11[type];
             let tmp8 = closure_0;
             if (items == null) {
               items = [0, 0];
@@ -282,7 +269,7 @@ prototype["dispatchMultiple"] = function dispatchMultiple(items, arg1) {
             let tmp11 = _slicedToArray(items, 2);
             let tmp12 = tmp11[1];
             let items1 = [(tmp11[0] * tmp12 + tmp8) / (tmp12 + 1), tmp12 + 1];
-            closure_12[type] = items1;
+            closure_11[type] = items1;
             let flag = false;
             if (null != closure_2) {
               let diff = arr.length - 1;
@@ -330,7 +317,7 @@ prototype["dispatchMultiple"] = function dispatchMultiple(items, arg1) {
       if (closure_5.length > 0) {
         let telemetry = self.scheduler.telemetry;
         telemetry.measure(
-          tmp21(15233).WorkSchedulerTelemetryMeasurement.COUNT_DISPATCHES_LEFT_AFTER_YIELD,
+          tmp21(15282).WorkSchedulerTelemetryMeasurement.COUNT_DISPATCHES_LEFT_AFTER_YIELD,
           closure_5.length,
         );
         const queue = self.queue;

@@ -1,17 +1,19 @@
 // discord_app/modules/conjure/publish/useConjureStartPublish.tsx
+import conjureAppInServer from "../projects/conjureAppInServer.tsx";
 import useConjurePublishAction from "useConjurePublishAction.tsx";
 import conjurePublishReview from "conjurePublishReview.tsx";
 import conjureViewPlacement from "../views/conjureViewPlacement.tsx";
 import openConjurePublishReview from "openConjurePublishReview.native.tsx";
 import asyncGeneratorStep from "../../../../_runtime/00005_asyncGeneratorStep.js";
 import noop from "../../../../_runtime/metro/00019__.js";
+import GuildStore from "../../../stores/GuildStore.tsx";
 import ConjureProjectStore from "../projects/ConjureProjectStore.tsx";
 import ConjurePublishStatusStore from "ConjurePublishStatusStore.tsx";
 
 const require = globalThis.__r;
 
 require = fn;
-let closure_6 = async function _publishNow(arg0) {
+let closure_7 = async function _publishNow(arg0) {
   await require("useConjurePublishAction").runConjurePublishAction(closure_0, closure_1, closure_2);
   if (1 === tmp6) {
     c6 = 0;
@@ -31,41 +33,51 @@ function startConjurePublish(projectId, entryPoint, context) {
     flag = false;
     if (true !== context.busy) {
       flag = false;
-      if (!obj6.approvalPending(projectId)) {
+      if (!obj8.approvalPending(projectId)) {
         flag = false;
         if (!ConjurePublishStatusStore.isProjectPublishing(projectId)) {
           const publishStatus = ConjurePublishStatusStore.getPublishStatus(projectId);
-          let tmp3 = null != conjurePublishReview.conjurePublishReviewReason(project, publishStatus);
-          if (!tmp3) {
+          guild = null;
+          if (null != project.guild_id) {
+            guild = GuildStore.getGuild(project.guild_id);
+          }
+          const result = conjureAppInServer.conjureAllowableBotPermissions(
+            project,
+            guild,
+            ConjureProjectStore.getIntegrationStatus(projectId),
+          );
+          const tmp14Result = conjureAppInServer;
+          let tmp6 = null != conjurePublishReview.conjurePublishReviewReason(project, publishStatus, result);
+          if (!tmp6) {
             let safetyHold;
             if (publishStatus != null) {
               safetyHold = publishStatus.safetyHold;
             }
-            let result = true !== safetyHold;
-            if (result) {
+            let result1 = true !== safetyHold;
+            if (result1) {
               let views;
               if (publishStatus != null) {
                 views = publishStatus.views;
               }
-              result = conjureViewPlacement.conjureViewPlacementNeeded(views);
-              const tmp11Result2 = conjureViewPlacement;
+              result1 = conjureViewPlacement.conjureViewPlacementNeeded(views);
+              const tmp14Result4 = conjureViewPlacement;
             }
-            tmp3 = result;
+            tmp6 = result1;
           }
-          flag = tmp3;
-          const tmp11Result = conjurePublishReview;
+          flag = tmp6;
+          const tmp14Result3 = conjurePublishReview;
         }
       }
-      obj6 = useConjurePublishAction;
+      obj8 = useConjurePublishAction;
     }
   }
   if (flag) {
-    const obj2 = { projectId, publishOptions: context, entryPoint };
-    const result1 = openConjurePublishReview.openConjurePublishReview(obj2);
+    const obj3 = { projectId, publishOptions: context, entryPoint };
+    const result2 = openConjurePublishReview.openConjurePublishReview(obj3);
   } else {
     (function publishNow() {
       const self = this;
-      const apply = closure_1_6.apply;
+      const apply = closure_1_7.apply;
       if (typeof apply === "unknown") {
         let applyArgumentsResult = HermesBuiltin.applyArguments(self);
       } else {

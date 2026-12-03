@@ -1,16 +1,16 @@
 // discord_app/modules/parent_tools/native/FamilyCenterAcceptedLinks.tsx
 import nativeDefault from "../../../../discord_common/js/packages/tokens/native.tsx";
 import util from "../../../intl/index.native.tsx";
-import asyncRequireImpl from "../../../../_runtime/02122_asyncRequireImpl.js";
-import _modDef2902 from "../FamilyCenter.messages.js";
+import asyncRequireImpl from "../../../../_runtime/02123_asyncRequireImpl.js";
+import _modDef2903 from "../FamilyCenter.messages.js";
 import Text_Text from "../../../design/components/Text/native/Text.tsx";
 import ModalActionCreatorsDefault from "../../../actions/ModalActionCreators.tsx";
 import useUserLinks from "../hooks/useUserLinks.tsx";
-import useIsInAdultAgeGroupDefault from "../hooks/useIsInAdultAgeGroup.tsx";
 import useAgeSpecificText from "../hooks/useAgeSpecificText.tsx";
+import useIsParentExperienceDefault from "../hooks/useIsParentExperience.tsx";
 import FamilyCenterEmptyDefault from "FamilyCenterEmpty.tsx";
 import FamilyCenterLinkRowDefault from "FamilyCenterLinkRow.tsx";
-import _modDef16607 from "../../../../_runtime/metro/16607__.js";
+import _modDef16664 from "../../../../_runtime/metro/16664__.js";
 import noop from "../../../../_runtime/metro/00019__.js";
 
 require = fn;
@@ -25,20 +25,20 @@ function FamilyCenterAcceptedLinkRow(otherUser) {
     }
     const obj = { accessibilityRole: "button", accessibilityLabel: null, onPress: null, style: null, children: null };
     const obj3 = { name: str1 };
-    obj.accessibilityLabel = intl.formatToPlainString(_modDef2902.T7DUoU, obj3);
+    obj.accessibilityLabel = intl.formatToPlainString(_modDef2903.T7DUoU, obj3);
     obj.onPress = function handleDisconnect() {
-      ModalActionCreatorsDefault.pushLazy(asyncRequireImpl(16605, dependencyMap.paths), { otherUser: str });
+      ModalActionCreatorsDefault.pushLazy(asyncRequireImpl(16662, dependencyMap.paths), { otherUser: str });
     };
     obj.style = tmp.actionButton;
-    const obj4 = { size: str(1187).Icon.Sizes.SMALL, disableColor: true, source: _modDef16607 };
+    const obj4 = { size: str(1187).Icon.Sizes.SMALL, disableColor: true, source: _modDef16664 };
     obj.children = closure_7(str(1187).Icon, obj4);
-    obj2.actions = closure_7(str(6765).PressableOpacity, obj);
+    obj2.actions = closure_7(str(6768).PressableOpacity, obj);
     tmp4Result = closure_7(FamilyCenterLinkRowDefault, obj2);
   }
   return tmp4Result;
 }
 const View = fn(17).View;
-const FamilyCenterConstants = fn(8236);
+const FamilyCenterConstants = fn(8240);
 ({
   MAX_PARENT_TO_TEEN_ACTIVE_CONNECTIONS: closure_4,
   MAX_TEEN_TO_PARENT_ACTIVE_CONNECTIONS: hasOwnProperty,
@@ -46,7 +46,7 @@ const FamilyCenterConstants = fn(8236);
 } = FamilyCenterConstants);
 const jsxProd = fn(21);
 ({ jsx: metroImportDefault, jsxs: closure_8 } = jsxProd);
-let createStyles = fn(5151);
+let createStyles = fn(5154);
 let obj2 = {
   container: { marginTop: 24 },
   content: {
@@ -59,7 +59,7 @@ let obj2 = {
   header: { marginBottom: 10 },
 };
 let closure_9 = createStyles.createStyles(obj2);
-createStyles = fn(5151);
+createStyles = fn(5154);
 let obj5 = { actionButton: null };
 let size = {
   backgroundColor: nativeDefault.colors.BACKGROUND_SURFACE_HIGH,
@@ -77,7 +77,7 @@ const result = size.fileFinishedImporting("modules/parent_tools/native/FamilyCen
 
 export default function FamilyCenterAcceptedLinks() {
   const tmp = closure_9();
-  const tmp4 = useIsInAdultAgeGroupDefault();
+  const tmp4 = useIsParentExperienceDefault();
   const activeLinkUsers = useUserLinks.useActiveLinkUsers();
   const obj2 = { count: activeLinkUsers.length, max: tmp4 ? React4 : hasOwnProperty };
   const intl = util.intl;
@@ -85,8 +85,8 @@ export default function FamilyCenterAcceptedLinks() {
   const intl2 = util.intl;
   const obj3 = { style: tmp.container, children: null };
   const ageSpecificText = tmp5Result.useAgeSpecificText(
-    intl.formatToPlainString(_modDef2902["+tnO34"], obj2),
-    intl2.formatToPlainString(_modDef2902["pu6/U0"], obj2),
+    intl.formatToPlainString(_modDef2903["+tnO34"], obj2),
+    intl2.formatToPlainString(_modDef2903["pu6/U0"], obj2),
   );
   items = [
     metroImportDefault(Text_Text.Text, {
@@ -101,7 +101,7 @@ export default function FamilyCenterAcceptedLinks() {
     const obj6 = { style: tmp.empty, children: null };
     const obj7 = { text: null };
     const intl3 = util.intl;
-    obj7.text = intl3.string(_modDef2902.C4ScLD);
+    obj7.text = intl3.string(_modDef2903.C4ScLD);
     obj6.children = metroImportDefault(FamilyCenterEmptyDefault, obj7);
     let mapped = metroImportDefault(View, obj6);
     const tmp2Result = FamilyCenterEmptyDefault;

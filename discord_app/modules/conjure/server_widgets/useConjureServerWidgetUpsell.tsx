@@ -1,6 +1,7 @@
 // discord_app/modules/conjure/server_widgets/useConjureServerWidgetUpsell.tsx
 import Storage3 from "../../../../discord_common/js/packages/storage/Storage.tsx";
 import useConjureServerWidgetOffersDefault from "useConjureServerWidgetOffers.tsx";
+import useIsWidgetLimitReachedDefault from "../../user_profile/hooks/useIsWidgetLimitReached.tsx";
 import _slicedToArray from "../../../../_runtime/metro/00032__.js";
 import noop from "../../../../_runtime/metro/00019__.js";
 import GuildStore from "../../../stores/GuildStore.tsx";
@@ -16,6 +17,7 @@ let result = size.fileFinishedImporting("modules/conjure/server_widgets/useConju
 export function useConjureServerWidgetUpsellOffer(userId) {
   closure_0 = userId;
   const arr = useConjureServerWidgetOffersDefault();
+  const tmp = useIsWidgetLimitReachedDefault();
   [importDefault, dependencyMap] = guildId(
     noop.useState(() => {
       const Storage = Storage3.Storage;
@@ -40,15 +42,18 @@ export function useConjureServerWidgetUpsellOffer(userId) {
     const first = found.widgets[0];
   }
   items = [userId, guildId];
-  let tmp6 = null;
-  if (null != guildId) {
-    tmp6 = null;
-    if (null != first) {
-      let obj = { guildId, widget: first, dismiss: tmp5 };
-      tmp6 = obj;
+  let tmp7 = null;
+  if (!tmp) {
+    tmp7 = null;
+    if (null != guildId) {
+      tmp7 = null;
+      if (null != first) {
+        let obj = { guildId, widget: first, dismiss: tmp6 };
+        tmp7 = obj;
+      }
     }
   }
-  return tmp6;
+  return tmp7;
 }
 export function useConjureServerWidgetUpsellDetails(userId, widget, guildId) {
   _require = guildId;
@@ -74,7 +79,7 @@ export function useConjureServerWidgetUpsellDetails(userId, widget, guildId) {
   );
   const obj3 = require("initialize");
   const messageAuthorUser = require("conjureMessageAuthors").useMessageAuthorUser(stateFromStores1);
-  const tmp5 = applicationId(14762)(userId, applicationId);
+  const tmp5 = applicationId(14805)(userId, applicationId);
   dependencyMap = tmp5;
   [][0] = tmp5;
   let tmp7 = null;

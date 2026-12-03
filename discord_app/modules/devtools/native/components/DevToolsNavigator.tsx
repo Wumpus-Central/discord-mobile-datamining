@@ -48,14 +48,14 @@ let closure_8 = noop.memo(function DevToolsNavigator(screenKey) {
         return {
           headerTitle() {
             const obj = { style: { flexDirection: "row" }, children: null };
-            items = [closure_1_4(closure_1_0(12272).HammerIcon, { size: "sm" })];
+            items = [closure_1_4(closure_1_0(12264).HammerIcon, { size: "sm" })];
             const obj2 = {
               style: { marginLeft: closure_1_1(575).space.PX_8 },
               variant: "heading-sm/semibold",
               color: "mobile-text-heading-primary",
               children: "DevTools",
             };
-            items[1] = closure_1_4(closure_1_0(5670).Text, obj2);
+            items[1] = closure_1_4(closure_1_0(5672).Text, obj2);
             obj.children = items;
             return closure_1_5(closure_1_3, obj);
           },
@@ -65,8 +65,8 @@ let closure_8 = noop.memo(function DevToolsNavigator(screenKey) {
     }),
     ,
   ];
-  let merged = Object.assign(tmp(17388).DevToolsScreens);
-  let merged1 = Object.assign(tmp(17388).PerformanceTestingScreens);
+  let merged = Object.assign(tmp(17445).DevToolsScreens);
+  let merged1 = Object.assign(tmp(17445).PerformanceTestingScreens);
   const entries = Object.entries({});
   items1[1] = entries.map((item) => {
     [tmp] = item;
@@ -90,14 +90,14 @@ let closure_8 = noop.memo(function DevToolsNavigator(screenKey) {
       return {
         headerTitle() {
           const obj = { style: { flexDirection: "row" }, children: null };
-          items = [closure_1_4(closure_1_0(12272).HammerIcon, { size: "sm" })];
+          items = [closure_1_4(closure_1_0(12264).HammerIcon, { size: "sm" })];
           const obj2 = {
             style: { marginLeft: closure_1_1(575).space.PX_8 },
             variant: "heading-sm/semibold",
             color: "mobile-text-heading-primary",
             children: "DevTools",
           };
-          items[1] = closure_1_4(closure_1_0(5670).Text, obj2);
+          items[1] = closure_1_4(closure_1_0(5672).Text, obj2);
           obj.children = items;
           return closure_1_5(closure_1_3, obj);
         },

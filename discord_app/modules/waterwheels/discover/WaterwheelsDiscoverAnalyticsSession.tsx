@@ -130,8 +130,8 @@ prototype["trackSeenBatch"] = function trackSeenBatch(dwellItems) {
 prototype["trackAction"] = function trackAction(dependencyMap, discoverActionParameters) {
   const self = this;
   const parameters = discoverActionParameters;
-  let flag = identity;
-  if (identity === undefined) {
+  let flag = button;
+  if (button === undefined) {
     flag = false;
   }
   c3 = undefined;

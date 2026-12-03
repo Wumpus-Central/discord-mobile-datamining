@@ -15,6 +15,6 @@ function isBoardWidget(widget) {
 let result = size.fileFinishedImporting("modules/user_profile/native/BoardWidgetUtils.tsx");
 
 export { isBoardWidget };
-export function reorderBoardWidgets(arg0, arg1) {
-  const result = WidgetUtils.reorderMovableWidgets(isBoardWidget, arg0, arg1);
+export function reorderBoardWidgets(dragIndex, dropIndex) {
+  const result = WidgetUtils.reorderMovableWidgets(isBoardWidget, dragIndex, dropIndex);
 }

@@ -2,7 +2,7 @@
 import GuildStore from "../../../stores/GuildStore.tsx";
 
 const require = fn;
-const UserSettingsSafetySelectedGuildStore = fn(17753);
+const UserSettingsSafetySelectedGuildStore = fn(17810);
 ({ GUILD_SELECT_ALL_SERVERS_OPTION_ID: c3, useUserSafetySettingsSelectedGuildStore: closure_4 } =
   UserSettingsSafetySelectedGuildStore);
 const GuildFeatures = fn(1071).GuildFeatures;

@@ -45,7 +45,7 @@ export function createCodedLinkEmbeds(message, message2, channel, forcedTheme) {
               if (null == applicationCodedLinkData) {
                 return null;
               } else {
-                const obj2 = { appId: applicationCodedLinkData.applicationId, channel: tmp45, message, theme };
+                const obj2 = { appId: applicationCodedLinkData.applicationId, channel: tmp46, message, theme };
                 const appLinkGateResult = createAppMessageEmbed.getAppLinkGateResult(obj2);
                 if ("unavailable" === appLinkGateResult.state) {
                   return null;
@@ -96,11 +96,11 @@ export function createCodedLinkEmbeds(message, message2, channel, forcedTheme) {
             isStaffResult = isStaffPersonalResult;
           }
           if (!isStaffResult) {
-            let tmp37 = null != GuildStore.getGuild("943265993613008967");
-            if (tmp37) {
-              tmp37 = !LurkingStore.isLurking("943265993613008967");
+            let tmp38 = null != GuildStore.getGuild("943265993613008967");
+            if (tmp38) {
+              tmp38 = !LurkingStore.isLurking("943265993613008967");
             }
-            isStaffResult = tmp37;
+            isStaffResult = tmp38;
           }
           let buildOverrideEmbed = null;
           if (isStaffResult) {
@@ -156,7 +156,7 @@ export function createCodedLinkEmbeds(message, message2, channel, forcedTheme) {
                                 id = null;
                               }
                               obj7.channelId = id;
-                              return tmp8(code, result, theme, obj7);
+                              return tmp8(code, result, theme, obj7, message.id);
                             } else if (CodedLink.CodedLinkType.GAME_ORGANIZATION_INVITE === type) {
                               let gameOrganizationInviteEmbed = null;
                               if (tmpResult39.getLinkedGameOrgInvitesEnabled("mobile_coded_link_embed")) {

@@ -2,8 +2,8 @@
 import AnalyticsUtilsDefault from "../../../../utils/AnalyticsUtils.tsx";
 import ModalActionCreatorsDefault from "../../../../actions/ModalActionCreators.tsx";
 import ICYMIActionCreatorsDefault from "../../../icymi/ICYMIActionCreators.tsx";
-import WaterwheelsDiscoverNavigation from "../../discover/native/WaterwheelsDiscoverNavigation.tsx";
 import InterestPickerActionCreators from "../InterestPickerActionCreators.tsx";
+import WaterwheelsDiscoverNavigation from "../../discover/native/WaterwheelsDiscoverNavigation.tsx";
 import InterestPickerCatalogs from "InterestPickerCatalogs.tsx";
 import InterestPickerCompletion from "../InterestPickerCompletion.tsx";
 import _slicedToArray from "../../../../../_runtime/metro/00032__.js";
@@ -219,7 +219,7 @@ class WaterwheelsInterestPickerModal {
           intl = tmp2(tmp3[17]).intl;
           obj8.title = intl.string(closure_1(tmp3[18])["5MUKTF"]);
           intl2 = tmp2(tmp3[17]).intl;
-          obj8.subtitle = intl2.string(closure_1(tmp3[18])["z/57xV"]);
+          obj8.subtitle = intl2.string(closure_1(tmp3[18]).g99NWl);
           if (flag) {
             num = 0;
           }
@@ -273,7 +273,7 @@ const Constants = fn(1071);
 const jsx = fn(21).jsx;
 let c9 = "waterwheels-interest-picker-modal";
 const WaterwheelsInterestPickerModal = "WaterwheelsInterestPickerModal";
-const createStyles = fn(5151);
+const createStyles = fn(5154);
 let closure_11 = createStyles.createStyles({ screen: { flex: 1 } });
 WaterwheelsInterestPickerModal.modalConfig = { animation: ModalAnimation.SLIDE_IN_OUT };
 const size = fn(2);

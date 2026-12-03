@@ -1,11 +1,11 @@
 // discord_app/modules/soundboard/native/creation/SoundboardWaveformTrimFrame.tsx
 import nativeDefault from "../../../../../discord_common/js/packages/tokens/native.tsx";
-import _mod1656 from "../../../../../_runtime/metro/01656__.js";
-import LegacyBaseButton from "../../../../../_runtime/06923_LegacyBaseButton.js";
+import _mod1657 from "../../../../../_runtime/metro/01657__.js";
+import LegacyBaseButton from "../../../../../_runtime/06926_LegacyBaseButton.js";
 import noop from "../../../../../_runtime/metro/00019__.js";
 
 const require = globalThis.__r;
-const _modDef1656 = _mod1656;
+const _modDef1657 = _mod1657;
 
 require = fn;
 function InnerCorner(corner) {
@@ -53,7 +53,7 @@ const jsxProd = fn(21);
 ({ jsx: hasOwnProperty, jsxs: closure_6 } = jsxProd);
 const PX_12 = nativeDefault.space.PX_12;
 const lg = nativeDefault.radii.lg;
-let closure_8 = 1 / fn(20226).WAVEFORM_BAR_COUNT;
+let closure_8 = 1 / fn(20596).WAVEFORM_BAR_COUNT;
 let items = [{ name: "increment" }, { name: "decrement" }];
 let items1 = [
   {
@@ -114,7 +114,7 @@ function resizeTrimWindowEnd(start, arg1, minLength) {
 }
 resizeTrimWindowEnd.__workletHash = 16561760729733;
 resizeTrimWindowEnd.__initData = tmp7;
-const createStyles = fn(5151);
+const createStyles = fn(5154);
 let obj2 = {
   container: { position: "absolute", top: 0, left: 0 },
   frame: { position: "absolute", top: -2, borderRadius: lg, overflow: "hidden" },
@@ -227,13 +227,13 @@ export default function SoundboardWaveformTrimFrame(width) {
   let callback;
   let callback1;
   const tmp = closure_13();
-  const sharedValue = require("../../../../../_runtime/metro/01656__.js").useSharedValue(0);
-  let obj = require("../../../../../_runtime/metro/01656__.js");
-  const sharedValue1 = require("../../../../../_runtime/metro/01656__.js").useSharedValue(1);
-  const obj2 = require("../../../../../_runtime/metro/01656__.js");
-  const sharedValue2 = require("../../../../../_runtime/metro/01656__.js").useSharedValue(0);
-  let obj3 = require("../../../../../_runtime/metro/01656__.js");
-  const sharedValue3 = require("../../../../../_runtime/metro/01656__.js").useSharedValue(1);
+  const sharedValue = require("../../../../../_runtime/metro/01657__.js").useSharedValue(0);
+  let obj = require("../../../../../_runtime/metro/01657__.js");
+  const sharedValue1 = require("../../../../../_runtime/metro/01657__.js").useSharedValue(1);
+  const obj2 = require("../../../../../_runtime/metro/01657__.js");
+  const sharedValue2 = require("../../../../../_runtime/metro/01657__.js").useSharedValue(0);
+  let obj3 = require("../../../../../_runtime/metro/01657__.js");
+  const sharedValue3 = require("../../../../../_runtime/metro/01657__.js").useSharedValue(1);
   items = [
     closure_16,
     startRatio,
@@ -241,7 +241,7 @@ export default function SoundboardWaveformTrimFrame(width) {
     sharedValue2,
     sharedValue2,
     sharedValue3,
-    require("../../../../../_runtime/metro/01656__.js").runOnJS,
+    require("../../../../../_runtime/metro/01657__.js").runOnJS,
     onChange,
   ];
   _require = undefined;
@@ -344,7 +344,7 @@ export default function SoundboardWaveformTrimFrame(width) {
       .failOffsetY([-6, 6])
       .enabled(!c5)
       .onBegin(SoundboardWaveformTrimFrameTsx6);
-    const items4 = [closure_19, _mod1656.runOnJS, c4, tmp4, tmp6];
+    const items4 = [closure_19, _mod1657.runOnJS, c4, tmp4, tmp6];
     c0 = undefined;
     c1 = undefined;
     c2 = undefined;
@@ -404,7 +404,7 @@ export default function SoundboardWaveformTrimFrame(width) {
     SoundboardWaveformTrimFrameTsx10.__initData = tmp;
     return callback1(SoundboardWaveformTrimFrameTsx10);
   }, items6);
-  const obj4 = require("../../../../../_runtime/metro/01656__.js");
+  const obj4 = require("../../../../../_runtime/metro/01657__.js");
   const items7 = [closure_22, startRatio, width, sharedValue1, endRatio];
   _require = undefined;
   importDefault = undefined;
@@ -423,10 +423,10 @@ export default function SoundboardWaveformTrimFrame(width) {
   SoundboardWaveformTrimFrameTsx11.__closure = items8;
   SoundboardWaveformTrimFrameTsx11.__workletHash = 12407533988794;
   SoundboardWaveformTrimFrameTsx11.__initData = tmp22;
-  const animatedStyle = require("../../../../../_runtime/metro/01656__.js").useAnimatedStyle(
+  const animatedStyle = require("../../../../../_runtime/metro/01657__.js").useAnimatedStyle(
     SoundboardWaveformTrimFrameTsx11,
   );
-  const tmp2Result = require("../../../../../_runtime/metro/01656__.js");
+  const tmp2Result = require("../../../../../_runtime/metro/01657__.js");
   const items9 = [closure_23, startRatio, width, sharedValue1, 44];
   _require = undefined;
   importDefault = undefined;
@@ -443,10 +443,10 @@ export default function SoundboardWaveformTrimFrame(width) {
   SoundboardWaveformTrimFrameTsx12.__closure = items10;
   SoundboardWaveformTrimFrameTsx12.__workletHash = 11113988213351;
   SoundboardWaveformTrimFrameTsx12.__initData = tmp28;
-  const animatedStyle1 = require("../../../../../_runtime/metro/01656__.js").useAnimatedStyle(
+  const animatedStyle1 = require("../../../../../_runtime/metro/01657__.js").useAnimatedStyle(
     SoundboardWaveformTrimFrameTsx12,
   );
-  const tmp2Result3 = require("../../../../../_runtime/metro/01656__.js");
+  const tmp2Result3 = require("../../../../../_runtime/metro/01657__.js");
   const items11 = [closure_24, endRatio, width, sharedValue1, 44];
   _require = undefined;
   importDefault = undefined;
@@ -465,7 +465,7 @@ export default function SoundboardWaveformTrimFrame(width) {
   SoundboardWaveformTrimFrameTsx13.__initData = tmp34;
   const items13 = [tmp.container, { width, height }];
   let disabled = null;
-  const animatedStyle2 = require("../../../../../_runtime/metro/01656__.js").useAnimatedStyle(
+  const animatedStyle2 = require("../../../../../_runtime/metro/01657__.js").useAnimatedStyle(
     SoundboardWaveformTrimFrameTsx13,
   );
   if (flag) {
@@ -542,7 +542,7 @@ export default function SoundboardWaveformTrimFrame(width) {
   items16[3] = c5(c4, obj13);
   items16[4] = closure_14.map((corner) => _undefined6(InnerCorner, { corner }, corner));
   obj8.children = items16;
-  obj7.children = c6(_modDef1656.View, obj8);
+  obj7.children = c6(_modDef1657.View, obj8);
   const items20 = [c5(require("LegacyBaseButton").GestureDetector, obj7), ,];
   const obj14 = { gesture: memo1, children: null };
   const obj15 = {
@@ -585,7 +585,7 @@ export default function SoundboardWaveformTrimFrame(width) {
     }
   };
   obj15.children = c5(c4, { style: tmp.grip });
-  obj14.children = c5(_modDef1656.View, obj15);
+  obj14.children = c5(_modDef1657.View, obj15);
   items20[1] = c5(require("LegacyBaseButton").GestureDetector, obj14);
   const obj17 = { gesture: memo2, children: null };
   const obj18 = {
@@ -626,7 +626,7 @@ export default function SoundboardWaveformTrimFrame(width) {
     }
   };
   obj18.children = c5(c4, { style: tmp.grip });
-  obj17.children = c5(_modDef1656.View, obj18);
+  obj17.children = c5(_modDef1657.View, obj18);
   items20[2] = c5(require("LegacyBaseButton").GestureDetector, obj17);
   obj6.children = items20;
   return c6(c4, obj6);

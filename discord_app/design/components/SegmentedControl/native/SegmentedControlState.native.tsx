@@ -30,23 +30,23 @@ export function useSegmentedControlState(pageWidth) {
   let callback1;
   const enabled = onPageChange.useContext(require("AccessibilityPreferencesContext").AccessibilityPreferencesContext)
     .reducedMotion.enabled;
-  const sharedValue = require("../../../../../_runtime/metro/01656__.js").useSharedValue([]);
+  const sharedValue = require("../../../../../_runtime/metro/01657__.js").useSharedValue([]);
   let obj = onPageChange;
-  let obj2 = require("../../../../../_runtime/metro/01656__.js");
-  const sharedValue1 = require("../../../../../_runtime/metro/01656__.js").useSharedValue(-1);
-  let obj3 = require("../../../../../_runtime/metro/01656__.js");
-  const sharedValue2 = require("../../../../../_runtime/metro/01656__.js").useSharedValue(0);
-  let obj4 = require("../../../../../_runtime/metro/01656__.js");
-  const sharedValue3 = require("../../../../../_runtime/metro/01656__.js").useSharedValue(0);
-  const obj5 = require("../../../../../_runtime/metro/01656__.js");
-  const sharedValue4 = require("../../../../../_runtime/metro/01656__.js").useSharedValue(num);
-  const obj6 = require("../../../../../_runtime/metro/01656__.js");
+  let obj2 = require("../../../../../_runtime/metro/01657__.js");
+  const sharedValue1 = require("../../../../../_runtime/metro/01657__.js").useSharedValue(-1);
+  let obj3 = require("../../../../../_runtime/metro/01657__.js");
+  const sharedValue2 = require("../../../../../_runtime/metro/01657__.js").useSharedValue(0);
+  let obj4 = require("../../../../../_runtime/metro/01657__.js");
+  const sharedValue3 = require("../../../../../_runtime/metro/01657__.js").useSharedValue(0);
+  const obj5 = require("../../../../../_runtime/metro/01657__.js");
+  const sharedValue4 = require("../../../../../_runtime/metro/01657__.js").useSharedValue(num);
+  const obj6 = require("../../../../../_runtime/metro/01657__.js");
   const items1 = [num, num];
-  const sharedValue5 = require("../../../../../_runtime/metro/01656__.js").useSharedValue(items1);
-  const obj7 = require("../../../../../_runtime/metro/01656__.js");
-  const animatedRef = require("../../../../../_runtime/metro/01656__.js").useAnimatedRef();
-  const obj8 = require("../../../../../_runtime/metro/01656__.js");
-  const sharedValue6 = require("../../../../../_runtime/metro/01656__.js").useSharedValue(-1);
+  const sharedValue5 = require("../../../../../_runtime/metro/01657__.js").useSharedValue(items1);
+  const obj7 = require("../../../../../_runtime/metro/01657__.js");
+  const animatedRef = require("../../../../../_runtime/metro/01657__.js").useAnimatedRef();
+  const obj8 = require("../../../../../_runtime/metro/01657__.js");
+  const sharedValue6 = require("../../../../../_runtime/metro/01657__.js").useSharedValue(-1);
   const onPageChangeRef = onPageChange.useRef(onPageChange);
   const items2 = [onPageChange];
   const layoutEffect = onPageChange.useLayoutEffect(() => {

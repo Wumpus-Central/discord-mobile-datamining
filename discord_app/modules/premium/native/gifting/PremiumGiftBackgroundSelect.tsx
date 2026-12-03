@@ -2,14 +2,14 @@
 import nativeDefault from "../../../../../discord_common/js/packages/tokens/native.tsx";
 import native from "../../../../design/void/native.tsx";
 import useWindowDimensionsDefault from "../../../screen/useWindowDimensions.native.tsx";
-import _mod1656 from "../../../../../_runtime/metro/01656__.js";
+import _mod1657 from "../../../../../_runtime/metro/01657__.js";
 import timing_timing from "../../../../design/animation/reanimated/timing/timing.tsx";
 import NativeGiftContext from "../../../payments/native/NativeGiftContext.tsx";
 import PremiumGiftBackgroundAnimationDefault from "PremiumGiftBackgroundAnimation.android.tsx";
 import _slicedToArray from "../../../../../_runtime/metro/00032__.js";
 import noop from "../../../../../_runtime/metro/00019__.js";
 
-const module_1656 = _mod1656;
+const module_1657 = _mod1657;
 
 require = fn;
 class GiftBackgroundSelect {
@@ -108,8 +108,8 @@ class GiftBackgroundSelect {
 }
 const jsxProd = fn(21);
 ({ jsx: hasOwnProperty, Fragment: closure_6, jsxs: metroImportDefault } = jsxProd);
-let closure_8 = module_1656.createAnimatedComponent(fn(17).ScrollView);
-const createStyles = fn(5151);
+let closure_8 = module_1657.createAnimatedComponent(fn(17).ScrollView);
+const createStyles = fn(5154);
 let obj = {
   scrollView: { flex: 1, marginTop: nativeDefault.space.PX_24 },
   contentContainer: { justifyContent: "center" },

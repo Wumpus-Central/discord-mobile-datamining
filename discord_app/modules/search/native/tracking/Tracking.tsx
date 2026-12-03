@@ -1,17 +1,21 @@
 // discord_app/modules/search/native/tracking/Tracking.tsx
 import v1 from "../../../../../_runtime/01270_v1.js";
 import UserSettings from "../../../user_settings/UserSettings.tsx";
+import FavoritesUtils from "../../../favorites/FavoritesUtils.tsx";
 import AppAnalyticsUtilsDefault from "../../../app_analytics/AppAnalyticsUtils.tsx";
 import SearchUtils from "../../SearchUtils.tsx";
 import SearchSessionAnalyticsManagerDefault from "../../managers/native/SearchSessionAnalyticsManager.tsx";
+import getSearchQueryContentCounts from "../../tracking/getSearchQueryContentCounts.tsx";
+import getSearchFilterCountsFromTokens from "../../tracking/getSearchFilterCountsFromTokens.tsx";
 import SmartSearchAnalyticsManagerDefault from "../../../intelligence_layer/search/SmartSearchAnalyticsManager.tsx";
 import ChannelStore from "../../../../stores/ChannelStore.tsx";
+import SelectedGuildStore from "../../../../stores/SelectedGuildStore.tsx";
 import SearchQueryStore from "../stores/SearchQueryStore.tsx";
 
 require = fn;
-let closure_5 = fn(8994).SEARCH_HISTORY_TO_ANALYTICS_SEARCH_HISTORY;
+let closure_6 = fn(8997).SEARCH_HISTORY_TO_ANALYTICS_SEARCH_HISTORY;
 const Constants = fn(1071);
-({ SearchTokenTypes: closure_6, AnalyticEvents: metroImportDefault } = Constants);
+({ SearchTokenTypes: metroImportDefault, AnalyticEvents: closure_8 } = Constants);
 const size = fn(2);
 const result = size.fileFinishedImporting("modules/search/native/tracking/Tracking.tsx");
 
@@ -38,7 +42,7 @@ export default {
       type = channel.type;
     }
     obj4.channel_type = type;
-    obj3.trackWithMetadata(metroImportDefault.SEARCH_OPENED_MOBILE, obj4);
+    obj3.trackWithMetadata(React5.SEARCH_OPENED_MOBILE, obj4);
   },
   trackSearchStarted(searchContext) {
     searchContext = searchContext.searchContext;
@@ -47,8 +51,10 @@ export default {
       const channelIdFromSearchContext = SearchUtils.getChannelIdFromSearchContext(searchContext);
       const channel = ChannelStore.getChannel(channelIdFromSearchContext);
       const str = SearchQueryStore.getQueryString(searchContext);
+      const tokenizeQueryResult = SearchUtils.tokenizeQuery(str);
       const str2 = SearchQueryStore.getTextInputValue(searchContext);
-      const obj5 = {
+      const obj6 = {
+        is_favorites_server: null,
         search_session_id: null,
         search_query_id: null,
         search_location: null,
@@ -58,20 +64,27 @@ export default {
         search_query_length: null,
         search_query_content_length: null,
       };
-      const obj4 = AppAnalyticsUtilsDefault;
-      obj5.search_session_id = SearchSessionAnalyticsManagerDefault.getSessionId(searchContext);
-      obj5.search_query_id = SearchSessionAnalyticsManagerDefault.getQueryId(searchContext);
-      obj5.search_location = SearchSessionAnalyticsManagerDefault.getLocation(searchContext);
-      obj5.guild_id = SearchUtils.getGuildIdFromSearchContext(searchContext);
-      obj5.channel_id = channelIdFromSearchContext;
+      const obj5 = AppAnalyticsUtilsDefault;
+      obj6.is_favorites_server = FavoritesUtils.isFavoritesGuildId(SelectedGuildStore.getGuildId());
+      obj6.search_session_id = SearchSessionAnalyticsManagerDefault.getSessionId(searchContext);
+      obj6.search_query_id = SearchSessionAnalyticsManagerDefault.getQueryId(searchContext);
+      obj6.search_location = SearchSessionAnalyticsManagerDefault.getLocation(searchContext);
+      obj6.guild_id = SearchUtils.getGuildIdFromSearchContext(searchContext);
+      obj6.channel_id = channelIdFromSearchContext;
       let type;
       if (channel != null) {
         type = channel.type;
       }
-      obj5.channel_type = type;
-      obj5.search_query_length = str.trim().length;
-      obj5.search_query_content_length = str2.trim().length;
-      obj4.trackWithMetadata(metroImportDefault.SEARCH_STARTED_MOBILE, obj5);
+      obj6.channel_type = type;
+      obj6.search_query_length = str.trim().length;
+      obj6.search_query_content_length = str2.trim().length;
+      const merged = Object.assign(getSearchQueryContentCounts.getSearchQueryContentCounts(tokenizeQueryResult));
+      const tmp4Result = getSearchQueryContentCounts;
+      const merged1 = Object.assign(
+        getSearchFilterCountsFromTokens.getSearchFilterCountsFromTokens(tokenizeQueryResult),
+      );
+      obj5.trackWithMetadata(React5.SEARCH_STARTED_MOBILE, obj6);
+      const tmp4Result2 = getSearchFilterCountsFromTokens;
     }
   },
   trackSearchResultClicked(arg0) {
@@ -129,7 +142,7 @@ export default {
         type1 = channel.type;
       }
       obj5.channel_type = type1;
-      obj4.trackWithMetadata(metroImportDefault.SEARCH_RESULT_CLICKED_MOBILE, obj5);
+      obj4.trackWithMetadata(React5.SEARCH_RESULT_CLICKED_MOBILE, obj5);
     }
   },
   trackSearchResultReturned(searchContext) {
@@ -191,7 +204,7 @@ export default {
         type = channel.type;
       }
       obj5.channel_type = type;
-      obj4.trackWithMetadata(metroImportDefault.SEARCH_RESULT_RETURNED_MOBILE, obj5);
+      obj4.trackWithMetadata(React5.SEARCH_RESULT_RETURNED_MOBILE, obj5);
       const SearchResultExactCountEnabled = UserSettings.SearchResultExactCountEnabled;
     }
   },
@@ -226,7 +239,7 @@ export default {
         type = channel.type;
       }
       obj5.channel_type = type;
-      obj4.trackWithMetadata(metroImportDefault.SEARCH_EMPTY_RESULT_MOBILE, obj5);
+      obj4.trackWithMetadata(React5.SEARCH_EMPTY_RESULT_MOBILE, obj5);
     }
   },
   trackSearchEmptyMessageResult(searchContext) {
@@ -260,7 +273,7 @@ export default {
         type = channel.type;
       }
       obj5.channel_type = type;
-      obj4.trackWithMetadata(metroImportDefault.SEARCH_EMPTY_MESSAGE_RESULT_MOBILE, obj5);
+      obj4.trackWithMetadata(React5.SEARCH_EMPTY_MESSAGE_RESULT_MOBILE, obj5);
     }
   },
   trackSearchClosed(searchContext) {
@@ -283,7 +296,7 @@ export default {
     obj2.search_location = SearchSessionAnalyticsManagerDefault.getLocation(searchContext);
     obj2.search_session_id = SearchSessionAnalyticsManagerDefault.getSessionId(searchContext);
     obj2.search_query_id = SearchSessionAnalyticsManagerDefault.getQueryId(searchContext);
-    obj.trackWithMetadata(metroImportDefault.SEARCH_V2_INDEXING_VIEWED, obj2);
+    obj.trackWithMetadata(React5.SEARCH_V2_INDEXING_VIEWED, obj2);
   },
   trackSearchHistoryClicked(searchContext) {
     searchContext = searchContext.searchContext;
@@ -304,8 +317,8 @@ export default {
       type = channel.type;
     }
     obj2.search_result_channel_type = type;
-    obj2.search_history_type = closure_5[searchContext.searchHistoryItemType];
-    obj.trackWithMetadata(metroImportDefault.SEARCH_V2_HISTORY_CLICKED, obj2);
+    obj2.search_history_type = closure_6[searchContext.searchHistoryItemType];
+    obj.trackWithMetadata(React5.SEARCH_V2_HISTORY_CLICKED, obj2);
   },
   trackSuggestedSearchClicked(searchContext) {
     searchContext = searchContext.searchContext;
@@ -325,7 +338,7 @@ export default {
       type = channel.type;
     }
     obj2.search_result_channel_type = type;
-    obj.trackWithMetadata(metroImportDefault.SEARCH_V2_SUGGESTED_CLICKED, obj2);
+    obj.trackWithMetadata(React5.SEARCH_V2_SUGGESTED_CLICKED, obj2);
   },
   trackSearchFilterAdd(location) {
     ({ searchContext, searchTokenType } = location);
@@ -366,7 +379,7 @@ export default {
     }
     obj2.search_filter_type = str;
     obj2.location = location.location;
-    obj.trackWithMetadata(metroImportDefault.SEARCH_V2_FILTER_ADD, obj2);
+    obj.trackWithMetadata(React5.SEARCH_V2_FILTER_ADD, obj2);
   },
   trackSearchFilterRemove(isDefault) {
     ({ searchContext, searchTokenType } = isDefault);
@@ -407,7 +420,7 @@ export default {
     }
     obj2.search_filter_type = str;
     obj2.is_default_search_filter = isDefault.isDefault;
-    obj.trackWithMetadata(metroImportDefault.SEARCH_V2_FILTER_REMOVE, obj2);
+    obj.trackWithMetadata(React5.SEARCH_V2_FILTER_REMOVE, obj2);
   },
   trackSearchTabSelected(searchContext) {
     searchContext = searchContext.searchContext;
@@ -417,7 +430,7 @@ export default {
     obj2.search_query_id = SearchSessionAnalyticsManagerDefault.getQueryId(searchContext);
     obj2.search_tab_selected = SearchSessionAnalyticsManagerDefault.getSelectedTab(searchContext);
     obj2.search_location = SearchSessionAnalyticsManagerDefault.getLocation(searchContext);
-    obj.trackWithMetadata(metroImportDefault.SEARCH_V2_TAB_SELECTED, obj2);
+    obj.trackWithMetadata(React5.SEARCH_V2_TAB_SELECTED, obj2);
   },
   trackSearchJumpToMessage(arg0) {
     ({ searchContext, channelId } = arg0);
@@ -441,6 +454,6 @@ export default {
     }
     obj2.search_result_channel_type = type;
     obj2.search_result_channel_id = channelId;
-    obj.trackWithMetadata(metroImportDefault.SEARCH_V2_JUMP_TO_MESSAGE, obj2);
+    obj.trackWithMetadata(React5.SEARCH_V2_JUMP_TO_MESSAGE, obj2);
   },
 };

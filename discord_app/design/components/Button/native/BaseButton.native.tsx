@@ -5,21 +5,21 @@ import native from "../../../../../discord_common/js/packages/design/native.tsx"
 import ButtonHooks from "ButtonHooks.native.tsx";
 import _objectWithoutProperties from "../../../../../_runtime/metro/00109__objectWithoutProperties.js";
 import noop from "../../../../../_runtime/metro/00019__.js";
-import module_1656_mod from "../../../../../_runtime/metro/01656__.js";
+import module_1657_mod from "../../../../../_runtime/metro/01657__.js";
 
 require = fn;
 let closure_2 = ["style"];
 get_ActivityIndicator = fn(17);
 ({ Pressable, TouchableOpacity } = get_ActivityIndicator);
 const ThemeTypes = fn(1071).ThemeTypes;
-const IOS_POINTER_STYLE = fn(5693).IOS_POINTER_STYLE;
+const IOS_POINTER_STYLE = fn(5695).IOS_POINTER_STYLE;
 const jsx = fn(21).jsx;
-const createStyles = fn(5151);
+const createStyles = fn(5154);
 let closure_8 = createStyles.createStyles({ disabled: { opacity: 0.5 } });
-let module_1656 = module_1656_mod;
-let closure_9 = module_1656.createAnimatedComponent(Pressable);
-let module_1656 = module_1656_mod;
-let closure_10 = module_1656.createAnimatedComponent(TouchableOpacity);
+let module_1657 = module_1657_mod;
+let closure_9 = module_1657.createAnimatedComponent(Pressable);
+let module_1657 = module_1657_mod;
+let closure_10 = module_1657.createAnimatedComponent(TouchableOpacity);
 const size = fn(2);
 const result = size.fileFinishedImporting("design/components/Button/native/BaseButton.native.tsx");
 

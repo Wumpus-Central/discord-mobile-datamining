@@ -4,8 +4,8 @@ import utils_PlatformUtils from "../../../../../../discord_common/js/shared/util
 import useWindowDimensionsDefault from "../../../../screen/useWindowDimensions.native.tsx";
 import useSafeAreaInsetsDefault from "../../../../safe_area/useSafeAreaInsets.native.tsx";
 import useChatLayoutDefault from "../../../../chat/native/useChatLayout.tsx";
-import TabsPerformanceTracker from "../TabsPerformanceTracker.tsx";
 import AppFrameContainerDefault from "../../AppFrameContainer.tsx";
+import TabsPerformanceTracker from "../TabsPerformanceTracker.tsx";
 import YouScreenDefault from "YouScreen.tsx";
 import noop from "../../../../../../_runtime/metro/00019__.js";
 
@@ -13,7 +13,7 @@ require = fn;
 const View = fn(17).View;
 const RootNavigatorScreen = fn(10211).RootNavigatorScreen;
 const jsx = fn(21).jsx;
-const createStyles = fn(5151);
+const createStyles = fn(5154);
 let obj = {
   container: { flex: 1, overflow: "hidden", alignItems: "center", justifyContent: "center" },
   androidContainer: { backgroundColor: nativeDefault.colors.BACKGROUND_SCRIM, borderRadius: nativeDefault.radii.none },

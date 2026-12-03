@@ -1,5 +1,5 @@
 // discord_app/modules/premium/roadblocks/native/hooks/useShowNitroUpsellCallback.tsx
-import _mod1656 from "../../../../../../_runtime/metro/01656__.js";
+import _mod1657 from "../../../../../../_runtime/metro/01657__.js";
 import noop from "../../../../../../_runtime/metro/00019__.js";
 
 require = fn;
@@ -7,7 +7,7 @@ const size = fn(2);
 let result = size.fileFinishedImporting("modules/premium/roadblocks/native/hooks/useShowNitroUpsellCallback.tsx");
 
 export default function useShowNitroUpsellCallback() {
-  const sharedValue = _mod1656.useSharedValue(false);
+  const sharedValue = _mod1657.useSharedValue(false);
   items = [sharedValue];
   return {
     shouldShowUpsell: sharedValue,

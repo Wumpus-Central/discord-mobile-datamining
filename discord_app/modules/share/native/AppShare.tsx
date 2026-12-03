@@ -18,10 +18,10 @@ const require = globalThis.__r;
 
 require = fn;
 fn(17).BackHandler;
-const AnalyticsTrackingStore = fn(5977);
-const ShareStore = fn(15986);
+const AnalyticsTrackingStore = fn(5979);
+const ShareStore = fn(16041);
 const AnalyticEvents = fn(1071).AnalyticEvents;
-let closure_8 = fn(13147).MultiAccountSwitchLocation;
+let closure_8 = fn(13142).MultiAccountSwitchLocation;
 const jsxProd = fn(21);
 ({ jsx: closure_9, jsxs: closure_10 } = jsxProd);
 const share = "share";
@@ -58,8 +58,8 @@ export default function AppShare(targetUserId) {
     if (tmp2) {
       const _setTimeout = setTimeout;
       const timerId = setTimeout(() => {
-        const obj = closure_0(13150);
-        closure_0(13150)
+        const obj = closure_0(13145);
+        closure_0(13145)
           .switchAccount(targetUserId, false, constants.SHARE_EXTENSION)
           .then(() => {
             closure_1_3(true);
@@ -122,13 +122,13 @@ export default function AppShare(targetUserId) {
     }
     obj4.onClose = exitApp;
     closure_9(tmp14Result, obj4);
-    tmp9Result = tmp9(1628);
+    tmp9Result = tmp9(1629);
   } else {
-    const items5 = [closure_9(tmp9(7308).SceneLoadingIndicator, {}), , ,];
+    const items5 = [closure_9(tmp9(7311).SceneLoadingIndicator, {}), , ,];
     const obj5 = { appEntryKey: share };
-    items5[1] = closure_9(tmp9(19463).ActionSheetContainer, obj5);
+    items5[1] = closure_9(tmp9(19831).ActionSheetContainer, obj5);
     items5[2] = closure_9(AppToastContainerDefault, { appChrome: false });
-    items5[3] = closure_9(tmp9(5596).AlertModalContainer, {});
+    items5[3] = closure_9(tmp9(5598).AlertModalContainer, {});
     obj3.children = items5;
     return closure_10(tmp17, obj3);
   }

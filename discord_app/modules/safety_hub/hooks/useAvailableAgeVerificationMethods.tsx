@@ -28,7 +28,7 @@ export function useAvailableAgeVerificationMethods() {
         footerMessage: methods.footerMessage,
         outageBannerMessage: methods.outageBannerMessage,
       };
-      return _true(7973).getAvailableMethodsV2(methods.methods);
+      return _true(7977).getAvailableMethodsV2(methods.methods);
     });
     ageVerificationMethodsV2SuspendedUser
       .then((methods) => {
@@ -45,7 +45,7 @@ export function useAvailableAgeVerificationMethods() {
           footerMessage: methods.footerMessage,
           outageBannerMessage: methods.outageBannerMessage,
         };
-        return _true(7973).getAvailableMethodsV2(methods.methods);
+        return _true(7977).getAvailableMethodsV2(methods.methods);
       })
       .then((methods) => {
         if (!c0) {

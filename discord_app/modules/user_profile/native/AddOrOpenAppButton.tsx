@@ -37,7 +37,7 @@ function AddAppButton(application) {
   const customInstallUrl = application.customInstallUrl;
   if (null != customInstallUrl) {
     if (!obj2.isDiscordUrl(customInstallUrl)) {
-      let PlusSmallIcon = application(12233).LinkExternalSmallIcon;
+      let PlusSmallIcon = application(12225).LinkExternalSmallIcon;
       let tmp6 = application;
     }
     const items1 = [application];
@@ -71,7 +71,7 @@ function AddAppButton(application) {
     obj3.onAccessibilityAction = callback1;
     const obj4 = { size: "sm", color: guildId(575).colors.WHITE };
     obj3.icon = <PlusSmallIcon size="sm" color={guildId(575).colors.WHITE} />;
-    return jsx(tmp6(5684).Button, {
+    return jsx(tmp6(5686).Button, {
       text: null,
       onPress: null,
       onLongPress: null,
@@ -80,7 +80,7 @@ function AddAppButton(application) {
       icon: null,
     });
   }
-  PlusSmallIcon = application(9456).PlusSmallIcon;
+  PlusSmallIcon = application(9459).PlusSmallIcon;
   tmp6 = application;
 }
 function OpenAppButton(profileApplication) {
@@ -102,7 +102,7 @@ function OpenAppButton(profileApplication) {
           let obj2 = { value, done: true };
           return obj2;
         } else {
-          return { value: "JSON", done: "JSON" };
+          return { value: "JSON", done: null };
         }
       } else {
         try {
@@ -139,18 +139,18 @@ function OpenAppButton(profileApplication) {
               if (application1 == null) {
                 c3 = 1;
                 c4 = 1;
-                const obj7 = { value: tmp2(7567).fetchApplication(profileApplication.id), done: false };
+                const obj7 = { value: tmp2(7570).fetchApplication(profileApplication.id), done: false };
                 return obj7;
               } else {
                 closure_129_1 = closure_0;
                 closure_130_3(false);
                 if (null != closure_129_0) {
-                  tmp2(5579).hideAllActionSheets();
-                  const obj5 = tmp2(5579);
+                  tmp2(5581).hideAllActionSheets();
+                  const obj5 = tmp2(5581);
                   const obj8 = { recipientIds: closure_130_1 };
                   c3 = 2;
                   c4 = 1;
-                  const obj10 = { value: tmp2(7913).openPrivateChannel(obj8), done: false };
+                  const obj10 = { value: tmp2(7917).openPrivateChannel(obj8), done: false };
                   return obj10;
                 } else {
                   c4 = 3;
@@ -215,9 +215,9 @@ function OpenAppButton(profileApplication) {
   obj.onPress = callback;
   return jsx(profileApplication(channel[17]).Button, { text: null, loading: null, onPress: null });
 }
-const getSection = fn(9859).getSection;
+const getSection = fn(9860).getSection;
 const AnalyticEvents = fn(1071).AnalyticEvents;
-const AppLauncherRouteName = fn(1502).AppLauncherRouteName;
+const AppLauncherRouteName = fn(1503).AppLauncherRouteName;
 const jsx = fn(21).jsx;
 const size = fn(2);
 const result = size.fileFinishedImporting("modules/user_profile/native/AddOrOpenAppButton.tsx");

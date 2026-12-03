@@ -93,7 +93,7 @@ export default function InterestPickerFlow(arm) {
     const intl = tmp(tmp2[10]).intl;
     obj3.title = intl.string(onComplete(tmp2[11])["5MUKTF"]);
     const intl2 = tmp(tmp2[10]).intl;
-    obj3.subtitle = intl2.string(onComplete(tmp2[11])["z/57xV"]);
+    obj3.subtitle = intl2.string(onComplete(tmp2[11]).g99NWl);
     obj3.initialSelection = getPicks();
     obj3.onGameToggle = function onGameToggle(game_id, grid_position, selected) {
       const obj2 = {};

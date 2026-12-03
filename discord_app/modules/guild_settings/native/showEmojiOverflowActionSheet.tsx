@@ -1,5 +1,5 @@
 // discord_app/modules/guild_settings/native/showEmojiOverflowActionSheet.tsx
-import asyncRequireImpl from "../../../../_runtime/02122_asyncRequireImpl.js";
+import asyncRequireImpl from "../../../../_runtime/02123_asyncRequireImpl.js";
 import ActionSheetActionCreatorsDefault from "../../action_sheet/native/ActionSheetActionCreators.tsx";
 import size from "../../../../_runtime/metro/00002__.js";
 
@@ -13,5 +13,5 @@ export default function showEmojiOverflowActionSheet(arg0) {
     },
   };
   const merged = Object.assign(arg0);
-  obj.openLazy(asyncRequireImpl(20204, dependencyMap.paths), "EmojiOverflowActionSheet", obj2);
+  obj.openLazy(asyncRequireImpl(20574, dependencyMap.paths), "EmojiOverflowActionSheet", obj2);
 }

@@ -2,7 +2,6 @@
 import SentryUtilsDefault from "../../utils/SentryUtils.native.tsx";
 import QuestServerUtils from "utils/QuestServerUtils.tsx";
 import AssetUtils from "lib/AssetUtils.tsx";
-import QuestSeriesExperiment2 from "experiments/QuestSeriesExperiment.tsx";
 import QuestHomeHeroCta from "QuestHomeHeroCta.tsx";
 import size from "../../../_runtime/metro/00002__.js";
 
@@ -31,7 +30,6 @@ const result = size.fileFinishedImporting("modules/quests/QuestHomeHeroTypes.tsx
 
 export function questHomeHeroFromServer(creative_content) {
   creative_content = creative_content.creative_content;
-  const QuestSeriesExperiment = QuestSeriesExperiment2.QuestSeriesExperiment;
   const obj = {
     id: creative_content.id,
     labelTitle: creative_content.label_title,
@@ -87,10 +85,8 @@ export function questHomeHeroFromServer(creative_content) {
   }
   obj.features = features;
   let tmp4;
-  if (QuestSeriesExperiment.getConfig({ location: "quest_home_hero" }).enabled) {
-    if (null != creative_content.quest_series) {
-      tmp4 = questSeriesFromServer(creative_content.quest_series);
-    }
+  if (null != creative_content.quest_series) {
+    tmp4 = questSeriesFromServer(creative_content.quest_series);
   }
   obj.questSeries = tmp4;
   ({ starts_at: obj.startsAt, ends_at: obj.endsAt } = creative_content);

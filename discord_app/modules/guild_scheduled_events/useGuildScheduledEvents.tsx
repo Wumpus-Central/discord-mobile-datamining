@@ -11,10 +11,10 @@ import UpcomingEventNoticesStore from "UpcomingEventNoticesStore.tsx";
 const require = globalThis.__r;
 
 const require = fn;
-let GuildScheduledEventStore = fn(5780);
+let GuildScheduledEventStore = fn(5782);
 ({ isGuildScheduledEventActive: metroImportDefault, StaticGuildEventIndexes: closure_8 } = GuildScheduledEventStore);
 let GuildScheduledEventStore = GuildScheduledEventStore_mod;
-const GuildScheduledEventsConstants = fn(5006);
+const GuildScheduledEventsConstants = fn(5009);
 ({ GuildScheduledEventEntityTypes: closure_11, GuildScheduledEventStatus: closure_12 } = GuildScheduledEventsConstants);
 const Constants = fn(1071);
 ({ BasicPermissions: map1, GuildFeatures: closure_14 } = Constants);
@@ -387,11 +387,11 @@ export function useImminentUpcomingGuildEvents(id) {
   return noop.useMemo(
     () =>
       stateFromStores.filter((status) => {
-        const eventSchedule = id(9033).getEventSchedule(status);
+        const eventSchedule = id(9036).getEventSchedule(status);
         ({ startTime, endTime } = eventSchedule);
-        const obj = id(9033);
+        const obj = id(9036);
         let toISOStringResult1;
-        const obj2 = id(9030);
+        const obj2 = id(9033);
         if (endTime != null) {
           toISOStringResult1 = endTime.toISOString();
         }

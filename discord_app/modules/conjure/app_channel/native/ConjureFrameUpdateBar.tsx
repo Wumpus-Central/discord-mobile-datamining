@@ -1,11 +1,11 @@
 // discord_app/modules/conjure/app_channel/native/ConjureFrameUpdateBar.tsx
 import nativeDefault from "../../../../../discord_common/js/packages/tokens/native.tsx";
 import util from "../../../../intl/index.native.tsx";
-import _modDef4353 from "../../intl/ConjureUntranslated.messages.js";
+import _modDef4356 from "../../intl/ConjureUntranslated.messages.js";
 import Text_Text from "../../../../design/components/Text/native/Text.tsx";
 import Pressables from "../../../../design/void/Pressables/native/Pressables.tsx";
-import restartFrames from "../../../frames/native/restartFrames.tsx";
 import RefreshIcon from "../../../../design/components/Icon/native/redesign/generated/RefreshIcon.tsx";
+import restartFrames from "../../../frames/native/restartFrames.tsx";
 import noop from "../../../../../_runtime/metro/00019__.js";
 import FramesStore from "../../../frames/FramesStore.tsx";
 
@@ -30,10 +30,10 @@ class ConjureFrameUpdateBarContent {
   }
 }
 const View = fn(17).View;
-let closure_6 = fn(19112).useConjureFrameUpdateAvailable;
+let closure_6 = fn(19481).useConjureFrameUpdateAvailable;
 const jsxProd = fn(21);
 ({ jsx: metroImportDefault, jsxs: closure_8 } = jsxProd);
-const createStyles = fn(5151);
+const createStyles = fn(5154);
 let obj2 = { container: { flex: 1 }, bar: null, text: null };
 const rect = {
   position: "absolute",

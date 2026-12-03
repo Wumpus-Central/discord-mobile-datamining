@@ -14,11 +14,11 @@ export default function useActivityShelfItems(enableFilter) {
   items = [DeveloperActivityShelfStore];
   const filter = flag(504).useStateFromStoresObject(items, () => ({ filter: filter.getFilter() })).filter;
   const obj = flag(504);
-  const activityShelfData = flag(12759).useActivityShelfData(enableFilter.guildId);
-  const tmp2 = filter(12760)(activityShelfData);
+  const activityShelfData = flag(12752).useActivityShelfData(enableFilter.guildId);
+  const tmp2 = filter(12753)(activityShelfData);
   dependencyMap = tmp2;
-  const obj2 = flag(12759);
-  const developerActivityShelfItems = flag(12761).useDeveloperActivityShelfItems();
+  const obj2 = flag(12752);
+  const developerActivityShelfItems = flag(12754).useDeveloperActivityShelfItems();
   const items1 = [developerActivityShelfItems, flag, filter, tmp2];
   return developerActivityShelfItems.useMemo(() => {
     function shouldKeepShelfItem(application) {

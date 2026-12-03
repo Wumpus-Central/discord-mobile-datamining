@@ -14,12 +14,12 @@ import UserStore from "../../../../../stores/UserStore.tsx";
 require = fn;
 get_ActivityIndicator = fn(17);
 ({ View: closure_4, StyleSheet: hasOwnProperty } = get_ActivityIndicator);
-const useIntlLoaderStore = fn(2192).useIntlLoaderStore;
-const ContentDismissActionType = fn(4997).ContentDismissActionType;
+const useIntlLoaderStore = fn(2193).useIntlLoaderStore;
+const ContentDismissActionType = fn(5000).ContentDismissActionType;
 let closure_9 = fn(1390).PREMIUM_TIER_2_TRIAL_FOR_EVERYONE_TRIAL_ID;
 const jsxProd = fn(21);
 ({ jsx: closure_10, jsxs: closure_11 } = jsxProd);
-const createStyles = fn(5151);
+const createStyles = fn(5154);
 let closure_12 = createStyles.createStyles((arg0, backgroundColor, borderColor) => {
   const obj = {
     containerFloatingWrap: null,
@@ -108,48 +108,44 @@ export default noop.memo(function YouBannerDecorations(navigateToSettings) {
   if (stateFromStores != null) {
     id = stateFromStores.id;
   }
-  const tmp6 = navigateToPremium(8693);
-  const tmp6Result = navigateToPremium(8693)(id);
-  ({ theme, primaryColor, secondaryColor } = navigateToPremium(8768)({
+  const tmp6 = navigateToPremium(8696);
+  const tmp6Result = navigateToPremium(8696)(id);
+  ({ theme, primaryColor, secondaryColor } = navigateToPremium(8771)({
     user: stateFromStores,
-    displayProfile: navigateToPremium(8693)(id),
+    displayProfile: navigateToPremium(8696)(id),
   }));
-  const tmp10 = navigateToPremium(9584)({ theme, primaryColor, secondaryColor });
+  const tmp10 = navigateToPremium(9587)({ theme, primaryColor, secondaryColor });
   const tmp11 = closure_12(num, tmp10.baseColor, tmp10.borderColor);
-  const tmp9 = navigateToPremium(8768)({ user: stateFromStores, displayProfile: navigateToPremium(8693)(id) });
-  const hasPremiumSubscriptionToDisplay = navigateToSettings(2176).useHasPremiumSubscriptionToDisplay();
-  const tmp2Result = navigateToSettings(2176);
-  const mapleSyrup3Enabled = navigateToSettings(9585).useMapleSyrup3Enabled("YouBannerDecorations");
-  const tmp2Result7 = navigateToSettings(9585);
-  let tmp14 = navigateToSettings(9519).useUnseenOutboundPromotions().length > 0;
-  const tmp2Result8 = navigateToSettings(9519);
-  const tmp2Result9 = navigateToSettings(5962);
-  const tmp16 = null != navigateToSettings(5962).useTrialOffer(closure_9);
-  let result = navigateToSettings(5183).useIsDismissibleContentDismissed_UNSAFE(
-    tmp2(4984).DismissibleContent.TRIAL_FOR_ALL_2026_SETTINGS_BADGE,
+  const tmp9 = navigateToPremium(8771)({ user: stateFromStores, displayProfile: navigateToPremium(8696)(id) });
+  let tmp12 = navigateToSettings(9522).useUnseenOutboundPromotions().length > 0;
+  const tmp2Result = navigateToSettings(9522);
+  const tmp2Result5 = navigateToSettings(5964);
+  const tmp14 = null != navigateToSettings(5964).useTrialOffer(closure_9);
+  let result = navigateToSettings(5186).useIsDismissibleContentDismissed_UNSAFE(
+    tmp2(4987).DismissibleContent.TRIAL_FOR_ALL_2026_SETTINGS_BADGE,
   );
-  let tmp18 = !result;
+  let tmp16 = !result;
   if (!result) {
-    tmp18 = tmp16;
+    tmp16 = tmp14;
   }
-  if (!tmp14) {
-    tmp14 = tmp18;
+  if (!tmp12) {
+    tmp12 = tmp16;
   }
-  dependencyMap = tmp14;
-  const tmp19 = navigateToPremium(9586)();
-  showBadge = tmp19.showBadge;
-  dismissBadge = tmp19.dismissBadge;
-  const tmp2Result10 = navigateToSettings(5183);
-  const isEligibleForQuests = navigateToSettings(9613).getIsEligibleForQuests();
-  const tmp21 = navigateToPremium(9614)("YouBannerDecorations");
+  dependencyMap = tmp12;
+  const tmp17 = navigateToPremium(9588)();
+  showBadge = tmp17.showBadge;
+  dismissBadge = tmp17.dismissBadge;
+  const tmp2Result6 = navigateToSettings(5186);
+  const isEligibleForQuests = navigateToSettings(9615).getIsEligibleForQuests();
+  const tmp19 = navigateToPremium(9616)("YouBannerDecorations");
   let placement;
-  if (tmp21 != null) {
-    placement = tmp21.placement;
+  if (tmp19 != null) {
+    placement = tmp19.placement;
   }
-  const tmp2Result11 = navigateToSettings(9613);
-  const tmp23 = null != navigateToSettings(5962).useTrialOffer(closure_9);
-  closure_5 = tmp23;
-  const items1 = [tmp14, navigateToSettings, tmp23];
+  const tmp2Result7 = navigateToSettings(9615);
+  const tmp21 = null != navigateToSettings(5964).useTrialOffer(closure_9);
+  closure_5 = tmp21;
+  const items1 = [tmp12, navigateToSettings, tmp21];
   const items2 = [navigateToPremium];
   const callback = showBadge.useCallback(() => {
     const result = Tracking.trackYouTabSettingsIconPress({ isBadged });
@@ -174,7 +170,7 @@ export default noop.memo(function YouBannerDecorations(navigateToSettings) {
     const result = Tracking.trackYouTabNitroIconPress();
     navigateToPremium();
   }, items2);
-  let tmp27 = null;
+  let tmp25 = null;
   const callback2 = showBadge.useCallback(() => {
     if (showBadge) {
       dismissBadge(ContentDismissActionType.TAKE_ACTION);
@@ -184,34 +180,30 @@ export default noop.memo(function YouBannerDecorations(navigateToSettings) {
     const obj2 = { fromContent: QuestTypes.QuestContent.USER_PROFILE_HEADER };
   }, items3);
   if ("you_screen" === placement) {
-    tmp27 = closure_10(tmp5(14295), {}, "conjure");
+    tmp25 = closure_10(tmp5(14334), {}, "conjure");
   }
-  const items4 = [tmp27, , , ,];
-  let tmp29 = null;
+  const items4 = [tmp25, , , ,];
+  let tmp27 = null;
   if (isEligibleForQuests) {
-    let obj2 = { IconComponent: tmp2(14324).QuestsIcon, accessibilityLabel: null, onPress: null, showRedDot: null };
+    let obj2 = { IconComponent: tmp2(14361).QuestsIcon, accessibilityLabel: null, onPress: null, showRedDot: null };
     const intl = tmp2(1112).intl;
     obj2.accessibilityLabel = intl.string(tmp2(1112).t.JALI2K);
     obj2.onPress = callback2;
     obj2.showRedDot = showBadge;
-    tmp29 = closure_10(tmp5(14302), obj2, "quests");
-    const tmp5Result = tmp5(14302);
+    tmp27 = closure_10(tmp5(14341), obj2, "quests");
+    const tmp5Result = tmp5(14341);
   }
-  items4[1] = tmp29;
-  items4[2] = closure_10(navigateToPremium(14326), { shopButtonRef, navigateToShop }, "shop");
-  if (!hasPremiumSubscriptionToDisplay) {
-    const obj3 = { IconComponent: tmp2(8648).NitroWheelIcon, accessibilityLabel: null, label: null, onPress: null };
-    const intl2 = tmp2(1112).intl;
-    obj3.accessibilityLabel = intl2.string(tmp2(1112).t.Ipxkog);
-    const intl3 = tmp2(1112).intl;
-    obj3.label = intl3.string(tmp2(1112).t.Ipxkog);
-    obj3.onPress = callback1;
-    let tmp32Result = closure_10(tmp5(14302), obj3, "nitro");
-    const tmp5Result4 = tmp5(14302);
-  } else {
-    tmp32Result = null;
-  }
-  items4[3] = tmp32Result;
+  items4[1] = tmp27;
+  items4[2] = closure_10(navigateToPremium(14363), { shopButtonRef, navigateToShop }, "shop");
+  const obj3 = { IconComponent: null, accessibilityLabel: null, label: null, onPress: null };
+  const tmp2Result8 = navigateToSettings(5964);
+  obj3.IconComponent = navigateToSettings(8651).NitroWheelIcon;
+  const intl2 = tmp2(1112).intl;
+  obj3.accessibilityLabel = intl2.string(navigateToSettings(1112).t.Ipxkog);
+  const intl3 = tmp2(1112).intl;
+  obj3.label = intl3.string(navigateToSettings(1112).t.Ipxkog);
+  obj3.onPress = callback1;
+  items4[3] = closure_10(navigateToPremium(14341), obj3, "nitro");
   const obj4 = {
     ref: settingsButtonRef,
     IconComponent: null,
@@ -220,27 +212,27 @@ export default noop.memo(function YouBannerDecorations(navigateToSettings) {
     showRedDot: null,
     testID: "you_tab_settings_button",
   };
-  const tmp2Result12 = navigateToSettings(5962);
+  const tmp5Result4 = navigateToPremium(14341);
   obj4.IconComponent = navigateToSettings(10521).SettingsIcon;
   const intl4 = tmp2(1112).intl;
   obj4.accessibilityLabel = intl4.string(navigateToSettings(1112).t["3D5yo/"]);
   obj4.onPress = callback;
-  obj4.showRedDot = tmp14;
-  items4[4] = closure_10(navigateToPremium(14302), obj4, "settings");
+  obj4.showRedDot = tmp12;
+  items4[4] = closure_10(navigateToPremium(14341), obj4, "settings");
   const obj5 = { style: tmp11.buttonsFloating, pointerEvents: "box-none", children: null };
   const found = items4.filter((item) => null != item);
-  obj5.children = closure_10(navigateToSettings(14304).YouScreenNavIconMeasurer, { children: found }, tmp);
+  obj5.children = closure_10(navigateToSettings(14343).YouScreenNavIconMeasurer, { children: found }, tmp);
   const obj6 = { style: tmp11.containerFloatingWrap, pointerEvents: "box-none", children: null };
-  const tmp5Result5 = navigateToPremium(14302);
+  const tmp5Result5 = navigateToPremium(14341);
   const obj7 = { style: tmp11.containerFloatingGradient };
-  const tmp32Result2 = closure_10(dismissBadge, obj5);
+  const tmp33 = closure_10(dismissBadge, obj5);
   const merged = Object.assign(tmp10.gradientProps);
   obj7.pointerEvents = "none";
-  const items5 = [closure_10(navigateToPremium(5697), obj7)];
+  const items5 = [closure_10(navigateToPremium(5699), obj7)];
   const obj8 = { style: tmp11.containerFloating, children: null };
   const items6 = [
     closure_10(dismissBadge, { style: tmp11.endcap, pointerEvents: "none" }),
-    closure_10(dismissBadge, { style: tmp11.containerFloatingContent, children: tmp32Result2 }),
+    closure_10(dismissBadge, { style: tmp11.containerFloatingContent, children: tmp33 }),
     closure_10(dismissBadge, { style: tmp11.endcap, pointerEvents: "none" }),
   ];
   obj8.children = items6;

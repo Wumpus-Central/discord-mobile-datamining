@@ -4,7 +4,7 @@ import GlobalUtils from "../../../utils/GlobalUtils.tsx";
 import AvatarUtilsDefault from "../../../utils/AvatarUtils.tsx";
 import ImageLoaderUtils from "../../image_upload/ImageLoaderUtils.tsx";
 import useWindowDimensionsDefault from "../../screen/useWindowDimensions.native.tsx";
-import _mod1656 from "../../../../_runtime/metro/01656__.js";
+import _mod1657 from "../../../../_runtime/metro/01657__.js";
 import useToken from "../../../design/tokens/native/useToken.tsx";
 import FastImageDefault from "../../../components_native/common/FastImage.tsx";
 import useEaseInEaseOutLayoutAnimationsDefault from "../../animations/native/useEaseInEaseOutLayoutAnimations.tsx";
@@ -13,7 +13,7 @@ import InviteErrorDefault from "InviteError.tsx";
 import InviteBackgroundImage from "InviteBackgroundImage.tsx";
 import noop from "../../../../_runtime/metro/00019__.js";
 
-const module_1656 = _mod1656;
+const module_1657 = _mod1657;
 
 require = fn;
 function InviteResolving() {
@@ -80,7 +80,7 @@ function AcceptInviteCardComponent(invite) {
           const tmp2Result = InviteDetailsDefault;
         }
         const obj3 = { style: tmp.cardState, entering, exiting, children: tmp14Result };
-        return timestampProducer(module_1656.View, obj3, LOADING);
+        return timestampProducer(module_1657.View, obj3, LOADING);
       }
       let tmp18 = null != invite;
       if (tmp18) {
@@ -103,7 +103,7 @@ get_ActivityIndicator = fn(17);
 const InviteStates = fn(1071).InviteStates;
 const jsxProd = fn(21);
 ({ jsx: closure_6, jsxs: metroImportDefault } = jsxProd);
-const createStyles = fn(5151);
+const createStyles = fn(5154);
 let obj2 = {
   parentContainer: {
     backgroundColor: nativeDefault.colors.BACKGROUND_BASE_LOW,
@@ -139,7 +139,7 @@ obj2.cardContent = { padding: 16, flex: 1, justifyContent: "center", alignItems:
 obj2.cardState = { alignSelf: "stretch", alignItems: "center", justifyContent: "center" };
 obj2.resolvingContainer = { padding: 64 };
 let closure_8 = createStyles.createStyles(obj2);
-let closure_9 = module_1656.createAnimatedComponent(fn(6758).Card);
+let closure_9 = module_1657.createAnimatedComponent(fn(6761).Card);
 const constants = { LOADING: 0, [0]: "LOADING", DETAILS: 1, [1]: "DETAILS", ERROR: 2, [2]: "ERROR" };
 const size = fn(2);
 const result = size.fileFinishedImporting("modules/accept_invite/native/AcceptInvite.tsx");
@@ -191,7 +191,7 @@ export default function AcceptInvite(invite) {
   obj11.children = timestampProducer(AcceptInviteCardComponent, { invite });
   obj10.children = timestampProducer(React4, obj11);
   obj9.children = timestampProducer(closure_9, obj10);
-  items2[1] = timestampProducer(_mod1656.LayoutAnimationConfig, obj9);
+  items2[1] = timestampProducer(_mod1657.LayoutAnimationConfig, obj9);
   obj5.children = items2;
   return metroImportDefault(React4, obj5);
 }

@@ -1,0 +1,41 @@
+// discord_app/modules/user_profile/native/getSortableReorderIndices.tsx
+import size from "../../../../_runtime/metro/00002__.js";
+
+const result = size.fileFinishedImporting("modules/user_profile/native/getSortableReorderIndices.tsx");
+
+export function getSortableReorderIndices(memo, canceled) {
+  ({ id, targetId, targetPosition } = canceled);
+  if (!canceled.canceled) {
+    if (null != id) {
+      if (null != targetId) {
+        if ("before" !== targetPosition) {
+          if ("after" !== targetPosition) {
+            return null;
+          }
+        }
+        const index = memo.indexOf(id);
+        const index1 = memo.indexOf(targetId);
+        if (-1 !== index) {
+          if (-1 !== index1) {
+            let sum = index1;
+            if ("before" !== targetPosition) {
+              sum = index1 + 1;
+            }
+            let diff = sum;
+            if (sum > index) {
+              diff = sum - 1;
+            }
+            let tmp7 = null;
+            if (diff !== index) {
+              const obj = { dragIndex: index, dropIndex: diff };
+              tmp7 = obj;
+            }
+            return tmp7;
+          }
+        }
+        return null;
+      }
+    }
+  }
+  return null;
+}

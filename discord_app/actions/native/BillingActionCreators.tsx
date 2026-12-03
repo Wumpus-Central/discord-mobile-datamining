@@ -108,7 +108,7 @@ let closure_25 = async function _applyTransactionFromListener(arg0) {
       obj2 = { value, done: true };
       return obj2;
     } else {
-      return { value: "JSON", done: "JSON" };
+      return { value: "JSON", done: null };
     }
   } else {
     try {
@@ -159,10 +159,10 @@ let closure_25 = async function _applyTransactionFromListener(arg0) {
                         }
                         const GiftACOMOrderExperiment = ACOMExperiments.GiftACOMOrderExperiment;
                         c6 = 3;
-                        return { value: "JSON", done: "JSON" };
+                        return { value: "JSON", done: null };
                       } else if (!tmp61) {
                         c6 = 3;
-                        return { value: "JSON", done: "JSON" };
+                        return { value: "JSON", done: null };
                       }
                       const IAPTransactionApplyExperiment = ACOMExperiments.IAPTransactionApplyExperiment;
                       if (IAPTransactionApplyExperiment.getConfig({ location: "IAPTransactionListener" }).enabled) {
@@ -206,7 +206,7 @@ let closure_25 = async function _applyTransactionFromListener(arg0) {
       } else if (1 === tmp9) {
         c4 = 0;
         c6 = 3;
-        return { value: "JSON", done: "JSON" };
+        return { value: "JSON", done: null };
       } else if (2 !== tmp9) {
         if (3 === tmp9) {
           c4 = 2;
@@ -554,7 +554,7 @@ let closure_35 = async function _makeTrackedIAPRequest(arg0) {
       const obj3 = { value, done: true };
       return obj3;
     } else {
-      return { value: "JSON", done: "JSON" };
+      return { value: "JSON", done: null };
     }
   } else {
     try {
@@ -805,7 +805,7 @@ let closure_39 = async function _updateAppleSubscription() {
         obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "JSON", done: "JSON" };
+        return { value: "JSON", done: null };
       }
     } else {
       try {
@@ -853,7 +853,7 @@ let closure_39 = async function _updateAppleSubscription() {
           return obj;
         } else {
           c1 = 3;
-          return { value: "JSON", done: "JSON" };
+          return { value: "JSON", done: null };
         }
       } catch (tmp5) {
         c1 = tmp;
@@ -904,7 +904,7 @@ let closure_41 = async function _cancelGenericSubscription(arg0) {
       obj2 = { value, done: true };
       return obj2;
     } else {
-      return { value: "JSON", done: "JSON" };
+      return { value: "JSON", done: null };
     }
   } else {
     try {
@@ -1015,7 +1015,7 @@ let closure_44 = async function _createGenericSubscription(arg0) {
       obj2 = { value, done: true };
       return obj2;
     } else {
-      return { value: "JSON", done: "JSON" };
+      return { value: "JSON", done: null };
     }
   } else {
     try {
@@ -1222,7 +1222,7 @@ let closure_45 = async function _modifyGenericSubscription(arg0) {
       const obj3 = { value, done: true };
       return obj3;
     } else {
-      return { value: "JSON", done: "JSON" };
+      return { value: "JSON", done: null };
     }
   } else {
     try {
@@ -1499,7 +1499,7 @@ let closure_46 = async function _resubscribeGenericSubscription(arg0) {
       const obj3 = { value, done: true };
       return obj3;
     } else {
-      return { value: "JSON", done: "JSON" };
+      return { value: "JSON", done: null };
     }
   } else {
     try {
@@ -1699,7 +1699,7 @@ let closure_47 = async function _retryPendingPurchases(arg0) {
       obj2 = { value, done: true };
       return obj2;
     } else {
-      return { value: "JSON", done: "JSON" };
+      return { value: "JSON", done: null };
     }
   } else {
     while (true) {
@@ -1876,7 +1876,7 @@ let closure_48 = async function _mobilePurchaseSKU(arg0) {
       obj2 = { value, done: true };
       return obj2;
     } else {
-      return { value: "JSON", done: "JSON" };
+      return { value: "JSON", done: null };
     }
   } else {
     try {
@@ -2229,7 +2229,7 @@ let closure_49 = async function _migrateToACOM() {
       const obj3 = { value, done: true };
       return obj3;
     } else {
-      return { value: "JSON", done: "JSON" };
+      return { value: "JSON", done: null };
     }
   } else {
     try {
@@ -2258,20 +2258,15 @@ let closure_49 = async function _migrateToACOM() {
             closure_1 = [];
           }
           const values = Object.values(closure_1);
-          const found1 = values.filter((paymentGateway) => {
+          const tmp11 = values.filter((paymentGateway) => {
             let tmp = paymentGateway.paymentGateway === constants2.APPLE;
             if (tmp) {
               tmp = paymentGateway.type === constants.PREMIUM;
             }
             return tmp;
-          });
-          const NitroACOMSubscriptionExperiment = ACOMExperiments.NitroACOMSubscriptionExperiment;
-          let enabled = found1.length > 0;
-          if (enabled) {
-            enabled = NitroACOMSubscriptionExperiment.getConfig({ location: "migrateToACOM" }).enabled;
-          }
+          }).length > 0;
           if (0 === found.length) {
-            if (false === enabled) {
+            if (false === tmp11) {
               c2 = 3;
               return { value: false, done: true };
             }
@@ -2279,7 +2274,7 @@ let closure_49 = async function _migrateToACOM() {
           c4 = 1;
           const HTTP = HTTPUtils.HTTP;
           const request = { url: constants.BILLING_ACOM_SUBSCRIPTION_MIGRATION, rejectWithError: true, body: null };
-          const obj5 = { migrate_premium: enabled };
+          const obj5 = { migrate_premium: tmp11 };
           request.body = obj5;
           c3 = 2;
           c2 = 1;
@@ -2306,10 +2301,10 @@ let closure_49 = async function _migrateToACOM() {
         c2 = 3;
         return { value: true, done: true };
       }
-    } catch (tmp14) {
+    } catch (tmp15) {
       if (tmp3 === c4) {
         c2 = tmp2;
-        throw tmp14;
+        throw tmp15;
       } else {
         c3 = tmp;
       }
@@ -2319,8 +2314,8 @@ let closure_49 = async function _migrateToACOM() {
 let closure_4 = ["items", "country_code"];
 let closure_5 = ["subscription_items"];
 let closure_6 = ["sku_id", "country_code", "is_gift", "gift_info_options"];
-const GenericIAPStore = fn(9466);
-const PremiumPlanPurchasedStore = fn(5929);
+const GenericIAPStore = fn(9469);
+const PremiumPlanPurchasedStore = fn(5931);
 ({ setPaymentSuccess: closure_10, showOldPaymentFlowSuccess: closure_11 } = PremiumPlanPurchasedStore);
 const Constants = fn(1071);
 ({ SubscriptionTypes: closure_15, AnalyticEvents: closure_16, CurrencyCodes: closure_17, Endpoints: closure_18, StoreKitErrors } = Constants);
@@ -2340,8 +2335,8 @@ let result = size.fileFinishedImporting("actions/native/BillingActionCreators.ts
 
 export default {
   applyAppleReceipt,
-  fetchMostRecentSubscription: fn(5899).fetchMostRecentSubscription,
-  fetchIpCountryCode: fn(5899).fetchIpCountryCode,
+  fetchMostRecentSubscription: fn(5901).fetchMostRecentSubscription,
+  fetchIpCountryCode: fn(5901).fetchIpCountryCode,
   init() {
     let obj = arg0;
     if (arg0 === undefined) {
@@ -2363,7 +2358,7 @@ export default {
           obj2 = { value, done: true };
           return obj2;
         } else {
-          return { value: "JSON", done: "JSON" };
+          return { value: "JSON", done: null };
         }
       } else {
         try {
@@ -2484,7 +2479,7 @@ export default {
           obj2 = { value, done: true };
           return obj2;
         } else {
-          return { value: "JSON", done: "JSON" };
+          return { value: "JSON", done: null };
         }
       } else {
         try {
@@ -2557,7 +2552,7 @@ export default {
           const obj3 = { value, done: true };
           return obj3;
         } else {
-          return { value: "JSON", done: "JSON" };
+          return { value: "JSON", done: null };
         }
       } else {
         try {
@@ -2674,7 +2669,7 @@ export default {
           obj2 = { value, done: true };
           return obj2;
         } else {
-          return { value: "JSON", done: "JSON" };
+          return { value: "JSON", done: null };
         }
       } else {
         try {
@@ -2936,7 +2931,7 @@ export default {
                     importer() {
                       return transactionReceipt(paths[33])(paths[32], paths.paths).then((result) => {
                         closure_0 = result.default;
-                        return /* F144381 */ function() { ... };
+                        return /* F146275 */ function() { ... };
                       });
                     },
                     isDismissable: false
@@ -3026,7 +3021,7 @@ export default {
           let obj3 = { value, done: true };
           return obj3;
         } else {
-          return { value: "JSON", done: "JSON" };
+          return { value: "JSON", done: null };
         }
       } else {
         try {
@@ -3167,7 +3162,7 @@ export default {
                         str1 = str1.transactionIdentifier.toString();
                         let obj = skipDupCheck(dependencyMap[20]);
                         obj2 = { purchase: { productId: str1.productIdentifier, transactionDate: str1.transactionDate, transactionReceipt: str1.transactionReceipt, transactionId: str1 } };
-                        skipDupCheck(dependencyMap[20]).finishTransaction({ purchase: { productId: str1.productIdentifier, transactionDate: str1.transactionDate, transactionReceipt: str1.transactionReceipt, transactionId: str1 } }).then(/* F144382 */ function() { ... });
+                        skipDupCheck(dependencyMap[20]).finishTransaction({ purchase: { productId: str1.productIdentifier, transactionDate: str1.transactionDate, transactionReceipt: str1.transactionReceipt, transactionId: str1 } }).then(/* F146276 */ function() { ... });
                         if (null != result) {
                           const obj4 = { type: "GIFT_PROMOTION_GIFT_OPTIONS_CLEAR_CACHE_ACTION", key };
                           transactionReceipt(dependencyMap[22]).dispatch(obj4);
@@ -3208,8 +3203,8 @@ export default {
                     } else if (closure_134_3.length > 0) {
                       const item = closure_134_3.forEach((code) => {
                         if (!set.has(code.code)) {
-                          const result = closure_1_0(4964).captureBillingException(code);
-                          const obj = closure_1_0(4964);
+                          const result = closure_1_0(4967).captureBillingException(code);
+                          const obj = closure_1_0(4967);
                         }
                       });
                       const _Error = Error;

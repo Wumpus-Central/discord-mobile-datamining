@@ -1,6 +1,6 @@
 // discord_app/modules/conjure/linked_apps/conjureLinkedAppData.tsx
 import util from "../../../intl/index.native.tsx";
-import _modDef4353 from "../intl/ConjureUntranslated.messages.js";
+import _modDef4356 from "../intl/ConjureUntranslated.messages.js";
 import size from "../../../../_runtime/metro/00002__.js";
 
 const require = globalThis.__r;
@@ -10,7 +10,7 @@ function settingOption(targetLive, data, arg2, arg3) {
     if (!targetLive.targetLive) {
       const intl = util.intl;
       obj = { target: targetLive.target };
-      let formatToPlainStringResult = intl.formatToPlainString(_modDef4353.GNcOoY, obj);
+      let formatToPlainStringResult = intl.formatToPlainString(_modDef4356.GNcOoY, obj);
     }
     obj2 = { data, label: null, description: null, disabled: null };
     const intl3 = util.intl;
@@ -28,15 +28,15 @@ function settingOption(targetLive, data, arg2, arg3) {
     if ("preview" === data) {
       if (targetLive.callerLiveOnVibeyard) {
         const intl2 = util.intl;
-        stringResult = intl2.string(_modDef4353.bSQXpN);
+        stringResult = intl2.string(_modDef4356.bSQXpN);
       }
     }
   }
   formatToPlainStringResult = stringResult;
 }
-let obj = { live: _modDef4353.MLa86y, preview: _modDef4353["6uafcy"] };
-let obj2 = { live: _modDef4353["PeX+1n"], preview: _modDef4353["Gtd/KL"] };
-let obj3 = { gets: _modDef4353.aiHmSc, sends: _modDef4353.i1D8eM, both: _modDef4353.QEIP5j };
+let obj = { live: _modDef4356.MLa86y, preview: _modDef4356["6uafcy"] };
+let obj2 = { live: _modDef4356["PeX+1n"], preview: _modDef4356["Gtd/KL"] };
+let obj3 = { gets: _modDef4356.aiHmSc, sends: _modDef4356.i1D8eM, both: _modDef4356.QEIP5j };
 const result = size.fileFinishedImporting("modules/conjure/linked_apps/conjureLinkedAppData.tsx");
 
 export function linkedAppCallerSides(project_id, has_preview) {
@@ -66,7 +66,7 @@ export function linkedAppChatData(targetHasPreview, build) {
     if ("preview" === build) {
       obj3 = { sentence: null, options: null };
       const intl5 = util.intl;
-      obj3.sentence = intl5.formatToPlainString(_modDef4353.Q0D9Ie, obj2);
+      obj3.sentence = intl5.formatToPlainString(_modDef4356.Q0D9Ie, obj2);
       obj3.options = [];
       return obj3;
     } else if (targetHasPreview.callerHasPreview) {
@@ -75,9 +75,9 @@ export function linkedAppChatData(targetHasPreview, build) {
       }
       const intl2 = util.intl;
       if ("live" === str) {
-        let FKHnHv = _modDef4353["9iFuxr"];
+        let FKHnHv = _modDef4356["9iFuxr"];
       } else {
-        FKHnHv = _modDef4353.FKHnHv;
+        FKHnHv = _modDef4356.FKHnHv;
       }
       const obj4 = { sentence: intl2.formatToPlainString(FKHnHv, obj2), options: null };
       if (targetHasPreview.targetLive) {
@@ -99,7 +99,7 @@ export function linkedAppChatData(targetHasPreview, build) {
     } else {
       const obj7 = { sentence: null, options: null };
       const intl = util.intl;
-      obj7.sentence = intl.formatToPlainString(_modDef4353.QhPlAe, obj2);
+      obj7.sentence = intl.formatToPlainString(_modDef4356.QhPlAe, obj2);
       obj7.options = [];
       return obj7;
     }
@@ -189,7 +189,7 @@ export function linkedAppDataSummary(linkedAppTargetSidesResult, build) {
   if (linkedAppTargetSidesResult.targetHasPreview) {
     const intl = util.intl;
     const formatToPlainString = intl.formatToPlainString;
-    const tmp6 = _modDef4353;
+    const tmp6 = _modDef4356;
     if (linkedAppTargetSidesResult.callerHasPreview) {
       obj2 = { caller: linkedAppTargetSidesResult.caller, preview: null, live: null };
       let str5 = "preview";
@@ -239,7 +239,7 @@ export function linkedAppPurpose(purpose) {
 export function linkedAppHeaderAria(caller, flow) {
   const intl = util.intl;
   if (null == flow) {
-    let tkCyiM = _modDef4353.tkCyiM;
+    let tkCyiM = _modDef4356.tkCyiM;
   } else {
     tkCyiM = obj3[flow];
   }
@@ -247,5 +247,5 @@ export function linkedAppHeaderAria(caller, flow) {
 }
 export function linkedAppChatAria(caller) {
   const intl = util.intl;
-  return intl.formatToPlainString(_modDef4353.rCqv8t, { caller: caller.caller, target: caller.target });
+  return intl.formatToPlainString(_modDef4356.rCqv8t, { caller: caller.caller, target: caller.target });
 }

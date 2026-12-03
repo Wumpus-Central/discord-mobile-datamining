@@ -650,12 +650,12 @@ function computeFavoritesState(favoriteChannels, arg1) {
     },
   };
 }
-const ChannelRecord = fn(5004);
+const ChannelRecord = fn(5007);
 ({ THREAD_CHANNEL_TYPES: closure_8, isGuildReadableType: closure_9, isVoiceChannel: closure_10 } = ChannelRecord);
-let closure_19 = fn(5082).createFavoritesGuildChannelRecord;
-const FavoritesConstants = fn(5013);
+let closure_19 = fn(5085).createFavoritesGuildChannelRecord;
+const FavoritesConstants = fn(5016);
 ({ FAVORITES_RAW_GUILD_ID: closure_20, MAX_FAVORITE_CHANNELS: closure_21 } = FavoritesConstants);
-const constants = fn(9689).ChannelListChannelNoticeRow;
+const constants = fn(9691).ChannelListChannelNoticeRow;
 const Permissions = fn(1082).Permissions;
 let items = [
   EmbeddedActivitiesStore,

@@ -31,10 +31,10 @@ export default noop.memo(function GuildsBarFavorites() {
   const memo = noop.useMemo(
     () => ({
       onPress() {
-        closure_1_1(18219)(closure_1_5);
+        closure_1_1(18277)(closure_1_5);
       },
       onLongPress() {
-        closure_1_1(18045)();
+        closure_1_1(18099)();
       },
     }),
     [],
@@ -64,10 +64,10 @@ export default noop.memo(function GuildsBarFavorites() {
     config: memo,
     accessibilityActions,
     onAccessibilityAction,
-    label: null,
-    externalChildren: "box-none",
-    expandedChildren: null,
-    children: null,
+    label: "transparent",
+    externalChildren: 0,
+    expandedChildren: "&rbrack;",
+    children: "absolute",
   };
   const tmp5 = useGuildsBarBottomRightBadgeDefault({ mentionCount: badge });
   let intl = util.intl;
@@ -88,9 +88,9 @@ export default noop.memo(function GuildsBarFavorites() {
     config: memo,
     accessibilityActions,
     onAccessibilityAction,
-    label: null,
-    externalChildren: "box-none",
-    expandedChildren: null,
-    children: null,
+    label: "transparent",
+    externalChildren: 0,
+    expandedChildren: "&rbrack;",
+    children: "absolute",
   });
 });

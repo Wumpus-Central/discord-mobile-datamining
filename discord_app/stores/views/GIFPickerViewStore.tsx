@@ -51,6 +51,9 @@ prototype["getTrendingCategories"] = function getTrendingCategories() {
 prototype["getSelectedFormat"] = function getSelectedFormat() {
   return tinywebp;
 };
+prototype["getSelectedFormatType"] = function getSelectedFormatType() {
+  return IMAGE;
+};
 prototype["getSuggestions"] = function getSuggestions() {
   return items;
 };

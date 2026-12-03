@@ -2,7 +2,7 @@
 import nativeDefault from "../../../../../../discord_common/js/packages/tokens/native.tsx";
 import util from "../../../../../intl/index.native.tsx";
 import DisplayNameEffect from "../../../../../../discord_common/js/shared/shared-constants/DisplayNameEffect.tsx";
-import _modDef3381 from "../../../../display_name_styles/intl/DisplayNameStyles.messages.js";
+import _modDef3384 from "../../../../display_name_styles/intl/DisplayNameStyles.messages.js";
 import Stack_Stack from "../../../../../design/components/Stack/native/Stack.native.tsx";
 import Text_Text from "../../../../../design/components/Text/native/Text.tsx";
 import UsernameWithEffectsDefault from "../../../../display_name_styles/native/UsernameWithEffects.tsx";
@@ -20,7 +20,7 @@ function effectName(arg0) {
   const intl = util.intl;
   let OpWJ3f = useDisplayNameStylesEffectConfigs.DISPLAY_NAME_STYLES_EFFECT_NAMES[arg0];
   if (OpWJ3f == null) {
-    OpWJ3f = _modDef3381.OpWJ3f;
+    OpWJ3f = _modDef3384.OpWJ3f;
   }
   return intl.string(OpWJ3f);
 }
@@ -80,7 +80,7 @@ let items = [
   { key: "medium", label: "Medium", name: "NebulaWanderer" },
   { key: "long", label: "Long", name: "GalacticOverlord2049" },
 ];
-const createStyles = fn(5151);
+const createStyles = fn(5154);
 let obj2 = {
   wrap: { backgroundColor: nativeDefault.colors.BACKGROUND_BASE_LOW, paddingHorizontal: nativeDefault.space.PX_16 },
   container: null,

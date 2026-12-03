@@ -98,7 +98,7 @@ function MainProfileFields(arg0) {
   obj3.value = str;
   obj3.onFocus = onFocus;
   obj3.onChange = function onChange(globalName) {
-    return closure_0(8603).setPendingChanges({ globalName });
+    return closure_0(8606).setPendingChanges({ globalName });
   };
   obj3.placeholder = user.toString();
   obj3.maxLength = maxLength;
@@ -139,7 +139,7 @@ function MainProfileFields(arg0) {
   obj4.value = str2;
   obj4.onFocus = onFocus;
   obj4.onChange = function onChange(pronouns) {
-    return closure_0(8603).setPendingChanges({ pronouns });
+    return closure_0(8606).setPendingChanges({ pronouns });
   };
   const intl3 = tmp2(1112).intl;
   obj4.placeholder = intl3.string(require("util").t["76Aqhl"]);
@@ -198,7 +198,7 @@ function MainProfileFields(arg0) {
   obj6.value = str3;
   obj6.onFocus = onFocus;
   obj6.onChange = function onChange(bio) {
-    return closure_0(8603).setPendingChanges({ bio });
+    return closure_0(8606).setPendingChanges({ bio });
   };
   obj6.maxLength = bioMaxLength;
   obj6.disabled = disabled;
@@ -211,8 +211,8 @@ function GuildProfileFields(user) {
   ({ guild, displayProfile, pendingChanges, errors, disabled } = user);
   const id = guild.id;
   const tmp = closure_17();
-  const bioMaxLength = user(8601).useBioMaxLength({ location: "profile_editor_text_fields" });
-  const obj = user(8601);
+  const bioMaxLength = user(8604).useBioMaxLength({ location: "profile_editor_text_fields" });
+  const obj = user(8604);
   ({ onFocus, nameRef, pronounsRef, bioRef } = useKeyboardAvoidingTextFields(user.scrollViewRef));
   const tmp5 = useKeyboardAvoidingTextFields(user.scrollViewRef);
   items = [GuildMemberStore];
@@ -233,10 +233,10 @@ function GuildProfileFields(user) {
     UserProfileStore.getGuildMemberProfile(user.id, id),
   );
   const obj3 = user(504);
-  const canEditNickname = user(15083).useGuildActionSheetPermissions(guild).canEditNickname;
-  const obj4 = user(15083);
+  const canEditNickname = user(15138).useGuildActionSheetPermissions(guild).canEditNickname;
+  const obj4 = user(15138);
   const obj6 = { style: tmp.fields, children: null };
-  const result = id(2176).canUsePremiumGuildMemberProfile(user);
+  const result = id(2177).canUsePremiumGuildMemberProfile(user);
   const obj7 = {
     inputRef: nameRef,
     label: null,
@@ -248,7 +248,7 @@ function GuildProfileFields(user) {
     maxLength: null,
     disabled: null,
   };
-  const obj5 = id(2176);
+  const obj5 = id(2177);
   const intl = user(1112).intl;
   obj7.label = intl.string(user(1112).t.me1lRk);
   const nick = errors.nick;
@@ -266,8 +266,8 @@ function GuildProfileFields(user) {
   obj7.onChange = function onChange(nickname) {
     return UserProfileSettingsActionCreators.setPendingChanges({ guildId: id, nickname });
   };
-  const tmp13 = id(16236);
-  obj7.placeholder = id(5207).getName(user);
+  const tmp13 = id(16291);
+  obj7.placeholder = id(5210).getName(user);
   obj7.maxLength = maxLength;
   let tmp15 = !canEditNickname;
   if (canEditNickname) {
@@ -289,7 +289,7 @@ function GuildProfileFields(user) {
     autoCorrect: false,
     disabled: null,
   };
-  const tmp8Result = id(5207);
+  const tmp8Result = id(5210);
   const intl2 = tmp2(1112).intl;
   obj8.label = intl2.string(user(1112).t["+T3RI/"]);
   const pronouns = errors.pronouns;
@@ -326,7 +326,7 @@ function GuildProfileFields(user) {
   obj8.placeholder = str2;
   obj8.maxLength = maxLength2;
   obj8.disabled = disabled;
-  items2[1] = closure_15(id(16236), obj8);
+  items2[1] = closure_15(id(16291), obj8);
   let tmp12Result = null;
   if (result) {
     const obj9 = {
@@ -378,8 +378,8 @@ function GuildProfileFields(user) {
     obj9.placeholder = str4;
     obj9.maxLength = bioMaxLength;
     obj9.disabled = disabled;
-    tmp12Result = closure_15(tmp8(16236), obj9);
-    const tmp8Result4 = tmp8(16236);
+    tmp12Result = closure_15(tmp8(16291), obj9);
+    const tmp8Result4 = tmp8(16291);
   }
   items2[2] = tmp12Result;
   obj6.children = items2;
@@ -393,7 +393,7 @@ const Constants = fn(1071);
 ({ DISPLAY_NAME_MAX_LENGTH: map1, PRONOUNS_MAX_LENGTH: closure_14 } = Constants);
 const jsxProd = fn(21);
 ({ jsx: closure_15, jsxs: closure_16 } = jsxProd);
-const createStyles = fn(5151);
+const createStyles = fn(5154);
 let obj2 = { fields: { rowGap: nativeDefault.space.PX_24 } };
 let closure_17 = createStyles.createStyles(obj2);
 const size = fn(2);
@@ -445,7 +445,7 @@ export default function UserProfileEditorV2MainPage(arg0) {
     items6,
   );
   const obj4 = require("initialize");
-  stateFromStores1(8693);
+  stateFromStores1(8696);
   if (stateFromStores != null) {
     const id = stateFromStores.id;
   }
@@ -476,5 +476,5 @@ export default function UserProfileEditorV2MainPage(arg0) {
     }
     return tmp14;
   }
-  tmp6 = stateFromStores1(16242)(stateFromStores1);
+  tmp6 = stateFromStores1(16297)(stateFromStores1);
 }

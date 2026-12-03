@@ -11,9 +11,9 @@ require = fn;
 const View = fn(17).View;
 const jsxProd = fn(21);
 ({ jsx: hasOwnProperty, Fragment: closure_6, jsxs: metroImportDefault } = jsxProd);
-const createStyles = fn(5151);
+const createStyles = fn(5154);
 let obj2 = { title: { marginTop: nativeDefault.space.PX_24, textAlign: "center" }, description: null };
-let obj3 = { marginTop: nativeDefault.space.PX_24, textAlign: "center" };
+const obj3 = { marginTop: nativeDefault.space.PX_24, textAlign: "center" };
 obj2.description = { marginTop: nativeDefault.space.PX_8, textAlign: "center" };
 let closure_8 = createStyles.createStyles(obj2);
 const size = fn(2);
@@ -44,21 +44,24 @@ export default function PremiumGiftDMSuccessBody() {
 export function PremiumGiftDMSuccessActions() {
   const nativeGiftContext = onClose(navigation[5]).useNativeGiftContext();
   onClose = nativeGiftContext.onClose;
-  const prePurchaseGiftingBadgeProgress = nativeGiftContext.prePurchaseGiftingBadgeProgress;
+  let prop = null;
+  if (nativeGiftContext.canShowGiftingBadgePostPurchase) {
+    prop = nativeGiftContext.prePurchaseGiftingBadgeProgress;
+  }
   let obj = onClose(navigation[5]);
   navigation = onClose(navigation[6]).useNavigation();
-  items = [prePurchaseGiftingBadgeProgress, navigation, onClose];
+  items = [prop, navigation, onClose];
   const callback = noop.useCallback(() => {
-    if (null != prePurchaseGiftingBadgeProgress) {
+    if (null != prop) {
       const obj = { currentProgress: tmp };
       navigation.navigate(PremiumGiftModal.PremiumGiftScreens.GIFTING_BADGE, obj);
     } else {
       onClose();
     }
   }, items);
-  const obj3 = { text: null, variant: "primary", onPress: null };
-  const intl = onClose(navigation[9]).intl;
-  obj3.text = intl.string(prePurchaseGiftingBadgeProgress(navigation[10]).bGKjmg);
-  obj3.onPress = callback;
-  return closure_5(onClose(navigation[8]).Button, obj3);
+  const obj2 = { text: null, variant: "primary", onPress: null };
+  const intl = tmp(tmp2[9]).intl;
+  obj2.text = intl.string(prop(navigation[10]).bGKjmg);
+  obj2.onPress = callback;
+  return closure_5(onClose(navigation[8]).Button, obj2);
 }

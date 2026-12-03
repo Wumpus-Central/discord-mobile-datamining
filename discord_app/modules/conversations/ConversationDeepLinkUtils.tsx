@@ -25,7 +25,7 @@ let closure_8 = async function _resolveConversationFocusLink(arg0) {
       const obj2 = { value, done: true };
       return obj2;
     } else {
-      return { value: "JSON", done: "JSON" };
+      return { value: "JSON", done: null };
     }
   } else {
     try {
@@ -104,8 +104,8 @@ let closure_8 = async function _resolveConversationFocusLink(arg0) {
     }
   }
 };
-fn(5722).addPostConnectionCallback;
-const CONVERSATION_QUERY_PARAM = fn(5715).CONVERSATION_QUERY_PARAM;
+fn(5724).addPostConnectionCallback;
+const CONVERSATION_QUERY_PARAM = fn(5717).CONVERSATION_QUERY_PARAM;
 const size = fn(2);
 let result = size.fileFinishedImporting("modules/conversations/ConversationDeepLinkUtils.tsx");
 
@@ -156,7 +156,7 @@ export function consumeConversationFocusParam(state) {
                     const obj2 = { value, done: true };
                     return obj2;
                   } else {
-                    return { value: "JSON", done: "JSON" };
+                    return { value: "JSON", done: null };
                   }
                 } else {
                   try {
@@ -208,7 +208,7 @@ export function consumeConversationFocusParam(state) {
                         const obj = channelId(11716);
                       }
                       dependencyMap = 3;
-                      return { value: "JSON", done: "JSON" };
+                      return { value: "JSON", done: null };
                     }
                   } catch (tmp17) {
                     dependencyMap = tmp;

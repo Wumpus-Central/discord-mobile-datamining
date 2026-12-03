@@ -1,46 +1,46 @@
 // discord_app/modules/premium/native/gifting/PremiumGiftBackgroundSelectTile.tsx
 import nativeDefault from "../../../../../discord_common/js/packages/tokens/native.tsx";
 import util from "../../../../intl/index.native.tsx";
-import _modDef2966 from "../../gifting/PremiumGifting.messages.js";
+import _modDef2967 from "../../gifting/PremiumGifting.messages.js";
 import FastImageDefault from "../../../../components_native/common/FastImage.tsx";
-import _modDef13650 from "../../../../../_runtime/metro/13650__.js";
-import _modDef13651 from "../../../../../_runtime/metro/13651__.js";
-import _modDef13652 from "../../../../../_runtime/metro/13652__.js";
-import _modDef13653 from "../../../../../_runtime/metro/13653__.js";
-import _modDef13654 from "../../../../../discord_assets/assets/premium/gifting/halloween-card-small.png.js";
-import _modDef13655 from "../../../../../discord_assets/assets/premium/gifting/seasonal/gift_cake.png.js";
-import _modDef13656 from "../../../../../discord_assets/assets/premium/gifting/seasonal/gift_chest.png.js";
-import _modDef13657 from "../../../../../discord_assets/assets/premium/gifting/seasonal/gift_coffee.png.js";
-import _modDef13658 from "../../../../../discord_assets/assets/premium/gifting/seasonal/gift_box.png.js";
+import _modDef13675 from "../../../../../_runtime/metro/13675__.js";
+import _modDef13676 from "../../../../../_runtime/metro/13676__.js";
+import _modDef13677 from "../../../../../_runtime/metro/13677__.js";
+import _modDef13678 from "../../../../../_runtime/metro/13678__.js";
+import _modDef13679 from "../../../../../discord_assets/assets/premium/gifting/halloween-card-small.png.js";
+import _modDef13680 from "../../../../../discord_assets/assets/premium/gifting/seasonal/gift_cake.png.js";
+import _modDef13681 from "../../../../../discord_assets/assets/premium/gifting/seasonal/gift_chest.png.js";
+import _modDef13682 from "../../../../../discord_assets/assets/premium/gifting/seasonal/gift_coffee.png.js";
+import _modDef13683 from "../../../../../discord_assets/assets/premium/gifting/seasonal/gift_box.png.js";
 import noop from "../../../../../_runtime/metro/00019__.js";
 
 require = fn;
 get_ActivityIndicator = fn(17);
 ({ View: c3, Pressable: closure_4 } = get_ActivityIndicator);
 const PremiumGiftStyles = fn(1390).PremiumGiftStyles;
-const GIFT_STYLE_DESCRIPTIONS = fn(13649).GIFT_STYLE_DESCRIPTIONS;
+const GIFT_STYLE_DESCRIPTIONS = fn(13674).GIFT_STYLE_DESCRIPTIONS;
 const jsxProd = fn(21);
 ({ jsx: closure_6, jsxs: metroImportDefault } = jsxProd);
 const GIFT_STYLE_IMG = {
-  [STANDARD_BOX]: _modDef13650,
-  [CAKE]: _modDef13651,
-  [CHEST]: _modDef13652,
-  [COFFEE]: _modDef13653,
+  [STANDARD_BOX]: _modDef13675,
+  [CAKE]: _modDef13676,
+  [CHEST]: _modDef13677,
+  [COFFEE]: _modDef13678,
 };
 ({ STANDARD_BOX, CAKE, CHEST, COFFEE } = PremiumGiftStyles);
-GIFT_STYLE_IMG[PremiumGiftStyles.NITROWEEN_STANDARD] = { uri: _modDef13654 };
+GIFT_STYLE_IMG[PremiumGiftStyles.NITROWEEN_STANDARD] = { uri: _modDef13679 };
 GIFT_STYLE_IMG[PremiumGiftStyles.SNOWGLOBE] = null;
 GIFT_STYLE_IMG[PremiumGiftStyles.BOX] = null;
 GIFT_STYLE_IMG[PremiumGiftStyles.CUP] = null;
-let obj2 = { uri: _modDef13654 };
-GIFT_STYLE_IMG[PremiumGiftStyles.SEASONAL_CAKE] = { uri: _modDef13655 };
-let obj3 = { uri: _modDef13655 };
-GIFT_STYLE_IMG[PremiumGiftStyles.SEASONAL_CHEST] = { uri: _modDef13656 };
-let obj4 = { uri: _modDef13656 };
-GIFT_STYLE_IMG[PremiumGiftStyles.SEASONAL_COFFEE] = { uri: _modDef13657 };
-const obj5 = { uri: _modDef13657 };
-GIFT_STYLE_IMG[PremiumGiftStyles.SEASONAL_STANDARD_BOX] = { uri: _modDef13658 };
-const createStyles = fn(5151);
+let obj2 = { uri: _modDef13679 };
+GIFT_STYLE_IMG[PremiumGiftStyles.SEASONAL_CAKE] = { uri: _modDef13680 };
+let obj3 = { uri: _modDef13680 };
+GIFT_STYLE_IMG[PremiumGiftStyles.SEASONAL_CHEST] = { uri: _modDef13681 };
+let obj4 = { uri: _modDef13681 };
+GIFT_STYLE_IMG[PremiumGiftStyles.SEASONAL_COFFEE] = { uri: _modDef13682 };
+const obj5 = { uri: _modDef13682 };
+GIFT_STYLE_IMG[PremiumGiftStyles.SEASONAL_STANDARD_BOX] = { uri: _modDef13683 };
+const createStyles = fn(5154);
 let closure_9 = createStyles.createStyles((arg0) => {
   const size = {
     width: 78,
@@ -81,7 +81,7 @@ export default function GiftBackgroundSelectTile(index) {
     const obj2 = { giftStyle: null };
     const intl2 = util.intl;
     obj2.giftStyle = intl2.string(GIFT_STYLE_DESCRIPTIONS[giftStyle]);
-    obj["aria-label"] = intl.formatToPlainString(_modDef2966["+utqaz"], obj2);
+    obj["aria-label"] = intl.formatToPlainString(_modDef2967["+utqaz"], obj2);
     obj["aria-selected"] = selected;
     obj.style = tmp.container;
     obj.onPress = index.onPress;

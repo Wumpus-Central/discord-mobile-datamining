@@ -2,7 +2,7 @@
 import nativeDefault from "../../../../../discord_common/js/packages/tokens/native.tsx";
 import util from "../../../../intl/index.native.tsx";
 import native from "../../../../design/void/native.tsx";
-import _modDef4353 from "../../intl/ConjureUntranslated.messages.js";
+import _modDef4356 from "../../intl/ConjureUntranslated.messages.js";
 import ActionSheetActionCreatorsDefault from "../../../action_sheet/native/ActionSheetActionCreators.tsx";
 import GuildIcon from "../../../guild/native/GuildIcon.tsx";
 import useConjurePublishActionDefault from "../useConjurePublishAction.tsx";
@@ -25,7 +25,7 @@ function PublishSheetBody(project) {
   noop = undefined;
   let current;
   closure_6 = undefined;
-  function saveEdits() {
+  function saveEdits(arg0) {
     const self = this;
     const apply = closure_8.apply;
     if (typeof apply === "unknown") {
@@ -35,9 +35,9 @@ function PublishSheetBody(project) {
     }
     return applyArgumentsResult;
   }
-  closure_8 = async function _saveEdits() {
-    if (c4 === 2) {
-      c4 = 3;
+  closure_8 = async function _saveEdits(arg0) {
+    if (c5 === 2) {
+      c5 = 3;
       throw new TypeError("Generator functions may not be called on executing generators");
     } else if (tmp7 === 3) {
       if (arg0 === 1) {
@@ -46,68 +46,70 @@ function PublishSheetBody(project) {
         const obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "JSON", done: "JSON" };
+        return { value: "JSON", done: null };
       }
     } else {
       try {
-        c4 = 2;
-        if (0 === v3) {
+        c5 = 2;
+        if (0 === dependencyMap) {
           if (arg0 === 1) {
-            c4 = 3;
+            c5 = 3;
             throw value;
           } else if (arg0 === 2) {
-            c4 = 3;
+            c5 = 3;
             const obj4 = { value, done: true };
             return obj4;
           } else if (ref.current) {
-            c4 = 3;
+            c5 = 3;
             return { value: false, done: true };
           } else {
             ref.current = true;
-            c3 = 2;
-            v3 = 3;
-            c4 = 1;
-            const obj5 = { value: asyncGeneratorStep.save(), done: false };
-            return obj5;
+            c4 = 2;
+            const obj5 = { publishing: tmp24 };
+            dependencyMap = 3;
+            c5 = 1;
+            const obj6 = { value: asyncGeneratorStep.save(obj5), done: false };
+            return obj6;
           }
         } else if (1 === tmp8) {
-          c3 = 0;
-          closure_128_4.current = false;
-          throw tmp27;
+          c4 = 0;
+          closure_129_4.current = false;
+          throw closure_3;
         } else if (2 === tmp8) {
-          c3 = 1;
-          const obj6 = { text: null, variant: "critical" };
-          const intl = tmp4(tmp27[16]).intl;
-          obj6.text = intl.string(v3(tmp27[17]).Fi7boI);
-          v3(tmp27[15]).open("CONJURE_PUBLISH_SHEET_ERROR", obj6);
-          c3 = 0;
-          closure_128_4.current = false;
-          c4 = 3;
+          c4 = 1;
+          const obj7 = { text: null, variant: "critical" };
+          const intl = project(1112).intl;
+          obj7.text = intl.string(tmp4(4356).Fi7boI);
+          tmp4(5861).open("CONJURE_PUBLISH_SHEET_ERROR", obj7);
+          c4 = 0;
+          closure_129_4.current = false;
+          c5 = 3;
           return { value: false, done: true };
         } else if (arg0 === 1) {
-          c4 = 3;
+          c5 = 3;
           throw value;
         } else if (arg0 === 2) {
-          c3 = 0;
-          closure_128_4.current = false;
-          c4 = 3;
-          const obj7 = { value, done: true };
-          return obj7;
+          c4 = 0;
+          closure_129_4.current = false;
+          c5 = 3;
+          const obj8 = { value, done: true };
+          return obj8;
         } else {
-          c3 = 0;
-          closure_128_4.current = false;
-          c4 = 3;
+          c4 = 0;
+          closure_129_4.current = false;
+          c5 = 3;
           const obj = { value, done: true };
           return obj;
         }
-      } catch (tmp27) {
-        if (tmp5 === c3) {
-          c4 = tmp3;
-          throw tmp27;
-        } else if (tmp2 === tmp29) {
-          v3 = tmp2;
+      } catch (tmp28) {
+        closure_3 = tmp28;
+        if (tmp5 === c4) {
+          c5 = tmp3;
+          throw tmp28;
+        } else if (tmp2 === tmp30) {
+          dependencyMap = tmp2;
         } else {
-          v3 = tmp;
+          dependencyMap = tmp;
         }
       }
     }
@@ -123,7 +125,7 @@ function PublishSheetBody(project) {
         const obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "JSON", done: "JSON" };
+        return { value: "JSON", done: null };
       }
     } else {
       try {
@@ -140,7 +142,7 @@ function PublishSheetBody(project) {
             closure_0 = tmp2;
             v1 = 1;
             entryPoint = 1;
-            const obj4 = { value: saveEdits(), done: false };
+            const obj4 = { value: saveEdits(false), done: false };
             return obj4;
           }
         } else if (arg0 === 1) {
@@ -156,7 +158,7 @@ function PublishSheetBody(project) {
             v1(entryPoint[18])(closure_128_0.id);
           }
           entryPoint = 3;
-          return { value: "JSON", done: "JSON" };
+          return { value: "JSON", done: null };
         }
       } catch (tmp14) {
         entryPoint = tmp;
@@ -175,7 +177,7 @@ function PublishSheetBody(project) {
         const obj = { value, done: true };
         return obj;
       } else {
-        return { value: "JSON", done: "JSON" };
+        return { value: "JSON", done: null };
       }
     } else {
       try {
@@ -192,7 +194,7 @@ function PublishSheetBody(project) {
             closure_0 = tmp2;
             c1 = 1;
             c2 = 1;
-            const obj3 = { value: saveEdits(), done: false };
+            const obj3 = { value: saveEdits(true), done: false };
             return obj3;
           }
         } else if (arg0 === 1) {
@@ -209,7 +211,7 @@ function PublishSheetBody(project) {
           }
           if (!current) {
             c2 = 3;
-            return { value: "JSON", done: "JSON" };
+            return { value: "JSON", done: null };
           } else {
             hidePublishSheet();
             const appChannelsPrivate = closure_128_3.appChannelsPrivate;
@@ -345,7 +347,7 @@ function PublishDestination(destination) {
     let name = destination.guild.name;
   } else {
     const intl = util.intl;
-    name = intl.string(_modDef4353["11Xr/r"]);
+    name = intl.string(_modDef4356["11Xr/r"]);
   }
   const obj = { style: tmp.destination, accessible: true, children: null };
   if ("server" === destination.type) {
@@ -363,10 +365,10 @@ function PublishDestination(destination) {
   const obj4 = { style: tmp.destinationText, children: null };
   const obj5 = { variant: "body-xs/normal", color: "text-subtle", children: null };
   const intl2 = tmp8(1112).intl;
-  obj5.children = intl2.string(_modDef4353.XHjO6t);
+  obj5.children = intl2.string(_modDef4356.XHjO6t);
   const items1 = [
-    tmp10(tmp8(5670).Text, obj5),
-    tmp10(tmp8(5670).Text, { variant: "body-md/medium", color: "text-strong", lineClamp: 1, children: name }),
+    tmp10(tmp8(5672).Text, obj5),
+    tmp10(tmp8(5672).Text, { variant: "body-md/medium", color: "text-strong", lineClamp: 1, children: name }),
   ];
   obj4.children = items1;
   items[1] = React5(View, obj4);
@@ -376,7 +378,7 @@ function PublishDestination(destination) {
 const View = fn(17).View;
 const jsxProd = fn(21);
 ({ jsx: metroImportDefault, jsxs: closure_8 } = jsxProd);
-let createStyles = fn(5151);
+let createStyles = fn(5154);
 let closure_9 = createStyles.createStyles((arg0) => {
   const obj = {
     content: { gap: nativeDefault.space.PX_24, paddingBottom: arg0 + nativeDefault.space.PX_24 },
@@ -404,7 +406,7 @@ let closure_9 = createStyles.createStyles((arg0) => {
   };
   return obj;
 });
-createStyles = fn(5151);
+createStyles = fn(5154);
 let obj3 = {
   destination: { flex: 1, flexDirection: "row", alignItems: "center", gap: nativeDefault.space.PX_12 },
   destinationText: null,
