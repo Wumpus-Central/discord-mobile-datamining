@@ -1,10 +1,10 @@
-// === Module 15765: EmptyState ===
+// === Module 15820: EmptyState ===
 
-// Module 15765 (EmptyState)
+// Module 15820 (EmptyState)
 import nativeDefault from "native" /* 575 */;
-import shared from "shared" /* 5158 */;
-import Text_Text from "Text/Text" /* 5670 */;
-import FastImageDefault from "FastImage" /* 5864 */;
+import shared from "shared" /* 5161 */;
+import Text_Text from "Text/Text" /* 5672 */;
+import FastImageDefault from "FastImage" /* 5866 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
@@ -12,7 +12,7 @@ const View = fn(17).View;
 const jsxProd = fn(21);
 ({ jsx: closure_4, jsxs: hasOwnProperty } = jsxProd);
 let closure_6 = { accessible: false, accessibilityRole: "none", accessibilityElementsHidden: true, importantForAccessibility: "no-hide-descendants" };
-const createStyles = fn(5151);
+const createStyles = fn(5154);
 let obj2 = { container: { flex: 1, justifyContent: "center", alignItems: "center", paddingHorizontal: 36, paddingBottom: 80, backgroundColor: nativeDefault.colors.BACKGROUND_BASE_LOWER }, emptyImage: { flex: 1, maxWidth: 300, maxHeight: 200 }, textGroup: { alignSelf: "stretch", alignItems: "center" }, emptyTitle: { marginTop: 20 }, emptyBody: { textAlign: "center", marginTop: 8 } };
 let closure_7 = createStyles.createStyles(obj2);
 const size = fn(2);

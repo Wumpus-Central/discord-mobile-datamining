@@ -1,13 +1,13 @@
-// === Module 2142: RunningGameStore ===
+// === Module 2143: RunningGameStore ===
 
-// Module 2142 (RunningGameStore)
+// Module 2143 (RunningGameStore)
 import initializeDefault from "initialize" /* 504 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
-import SocialSdkGameResolver from "SocialSdkGameResolver" /* 14862 */;
-import OverlayTypes from "OverlayTypes" /* 15639 */;
-import GameStore from "GameStore" /* 2143 */;
-import DetectableGameStore from "DetectableGameStore" /* 2161 */;
-import LibraryApplicationStore from "LibraryApplicationStore" /* 2165 */;
+import SocialSdkGameResolver from "SocialSdkGameResolver" /* 14911 */;
+import OverlayTypes from "OverlayTypes" /* 15694 */;
+import GameStore from "GameStore" /* 2144 */;
+import DetectableGameStore from "DetectableGameStore" /* 2162 */;
+import LibraryApplicationStore from "LibraryApplicationStore" /* 2166 */;
 
 require = fn;
 const Store = initializeDefault.Store;

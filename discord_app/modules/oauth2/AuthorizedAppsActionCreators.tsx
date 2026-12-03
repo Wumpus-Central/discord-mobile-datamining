@@ -1,11 +1,11 @@
-// === Module 7574: AuthorizedAppsActionCreators ===
+// === Module 7577: AuthorizedAppsActionCreators ===
 
-// Module 7574 (AuthorizedAppsActionCreators)
+// Module 7577 (AuthorizedAppsActionCreators)
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import HTTPUtils from "HTTPUtils" /* 1286 */;
-import Timers from "Timers" /* 4995 */;
+import Timers from "Timers" /* 4998 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
-import AuthorizedAppsStore from "AuthorizedAppsStore" /* 7508 */;
+import AuthorizedAppsStore from "AuthorizedAppsStore" /* 7511 */;
 
 require = fn;
 function tokensToAppTokensMap(arg0, arr) {
@@ -53,7 +53,7 @@ let closure_10 = async function _fetchAuthorizedApps() {
         const obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "JSON", done: "JSON" };
+        return { value: "JSON", done: null };
       }
     } else {
       try {
@@ -120,9 +120,9 @@ let closure_10 = async function _fetchAuthorizedApps() {
     }
   })();
 };
-const FetchState = fn(7508).FetchState;
+const FetchState = fn(7511).FetchState;
 const Endpoints = fn(1071).Endpoints;
-const batchInvocationManager = new fn(4995).BatchInvocationManager(fetchAuthorizedApps, {
+const batchInvocationManager = new fn(4998).BatchInvocationManager(fetchAuthorizedApps, {
   predicate(arg0) {
     return AuthorizedAppsStore.getFetchStateForApplication(arg0) !== FetchState.FETCHING;
   },

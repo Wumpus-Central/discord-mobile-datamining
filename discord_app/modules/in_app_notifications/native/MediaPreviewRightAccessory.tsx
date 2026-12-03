@@ -1,29 +1,29 @@
-// === Module 10749: MediaPreviewRightAccessory ===
+// === Module 10753: MediaPreviewRightAccessory ===
 
-// Module 10749 (MediaPreviewRightAccessory)
+// Module 10753 (MediaPreviewRightAccessory)
 import useStateFromStores from "useStateFromStores" /* 563 */;
 import nativeDefault from "native" /* 575 */;
 import native from "native" /* 1187 */;
-import utils_ImageUtils from "utils/ImageUtils" /* 1496 */;
-import VisualEffectViewDefault from "VisualEffectView" /* 5656 */;
-import useToken from "useToken" /* 5661 */;
-import Text_Text from "Text/Text" /* 5670 */;
-import FastImageDefault from "FastImage" /* 5864 */;
-import ImageWarningIcon from "ImageWarningIcon" /* 6706 */;
-import EyeIcon from "EyeIcon" /* 6885 */;
-import PlayIcon from "PlayIcon" /* 7862 */;
-import ObscuredMediaUtils from "ObscuredMediaUtils" /* 8550 */;
-import ExplicitMediaRedactionModels from "ExplicitMediaRedactionModels" /* 8555 */;
-import ExplicitMediaRedactionUtils from "ExplicitMediaRedactionUtils" /* 8556 */;
-import ExplicitMediaUtils from "ExplicitMediaUtils" /* 8580 */;
-import ClipView from "ClipView" /* 8726 */;
-import MediaSourceUtil from "MediaSourceUtil" /* 8805 */;
-import common_VideoDefault from "common/Video" /* 8838 */;
-import usePreviewableMedia from "usePreviewableMedia" /* 10728 */;
-import useContentHarmTypes from "useContentHarmTypes" /* 10750 */;
-import StickerDefault from "Sticker" /* 10751 */;
+import utils_ImageUtils from "utils/ImageUtils" /* 1497 */;
+import VisualEffectViewDefault from "VisualEffectView" /* 5658 */;
+import useToken from "useToken" /* 5663 */;
+import Text_Text from "Text/Text" /* 5672 */;
+import FastImageDefault from "FastImage" /* 5866 */;
+import ImageWarningIcon from "ImageWarningIcon" /* 6709 */;
+import EyeIcon from "EyeIcon" /* 6888 */;
+import PlayIcon from "PlayIcon" /* 7866 */;
+import ObscuredMediaUtils from "ObscuredMediaUtils" /* 8553 */;
+import ExplicitMediaRedactionModels from "ExplicitMediaRedactionModels" /* 8558 */;
+import ExplicitMediaRedactionUtils from "ExplicitMediaRedactionUtils" /* 8559 */;
+import ExplicitMediaUtils from "ExplicitMediaUtils" /* 8583 */;
+import ClipView from "ClipView" /* 8729 */;
+import MediaSourceUtil from "MediaSourceUtil" /* 8808 */;
+import common_VideoDefault from "common/Video" /* 8841 */;
+import usePreviewableMedia from "usePreviewableMedia" /* 10732 */;
+import useContentHarmTypes from "useContentHarmTypes" /* 10754 */;
+import StickerDefault from "Sticker" /* 10755 */;
 import noop from "module_19" /* 19 */;
-import AccessibilityStore from "AccessibilityStore" /* 5152 */;
+import AccessibilityStore from "AccessibilityStore" /* 5155 */;
 
 const ClipViewDefault = ClipView;
 
@@ -250,18 +250,18 @@ get_ActivityIndicator = fn(17);
 const View = get_ActivityIndicator.View;
 const jsxProd = fn(21);
 ({ jsx: closure_8, Fragment: closure_9, jsxs: closure_10 } = jsxProd);
-let createStyles = fn(5151);
+let createStyles = fn(5154);
 let obj2 = { badge: null, icon: null };
 let size = { alignItems: "center", justifyContent: "center", backgroundColor: nativeDefault.colors.CONTROL_OVERLAY_SECONDARY_BACKGROUND_DEFAULT, borderRadius: nativeDefault.radii.xs, width: 16, height: 16, position: "absolute", bottom: 4, left: 4 };
 obj2.badge = size;
 obj2.icon = { width: 10, height: 10 };
 let closure_11 = createStyles.createStyles(obj2);
-createStyles = fn(5151);
+createStyles = fn(5154);
 let obj3 = { badge: null };
 let size1 = { width: 20, height: 20, backgroundColor: nativeDefault.colors.BACKGROUND_MOD_SUBTLE, borderRadius: nativeDefault.radii.round, alignItems: "center", justifyContent: "center", position: "absolute", right: -5, top: -5 };
 obj3.badge = size1;
 let closure_12 = createStyles.createStyles(obj3);
-createStyles = fn(5151);
+createStyles = fn(5154);
 let obj5 = { mediaThumbnailContainer: { borderRadius: nativeDefault.radii.sm, overflow: "hidden" }, mediaThumbnail: { width: "100%", height: "100%" }, iconContainer: null, obscureBackground: null, spoilerIconContainer: null, spoilerPill: null };
 let obj6 = { borderRadius: nativeDefault.radii.sm, overflow: "hidden" };
 obj5.iconContainer = { alignItems: "center", justifyContent: "center", backgroundColor: nativeDefault.colors.BACKGROUND_MOD_SUBTLE, borderRadius: nativeDefault.radii.sm };
@@ -277,11 +277,11 @@ obj5.spoilerIconContainer = obj10;
 let obj8 = { alignItems: "center", justifyContent: "center", backgroundColor: nativeDefault.colors.BACKGROUND_MOD_SUBTLE, borderRadius: nativeDefault.radii.sm };
 obj5.spoilerPill = { padding: nativeDefault.space.PX_4, borderRadius: nativeDefault.radii.xs, backgroundColor: nativeDefault.colors.CONTROL_OVERLAY_SECONDARY_BACKGROUND_DEFAULT, justifyContent: "center", alignItems: "center" };
 let closure_13 = createStyles.createStyles(obj5);
-createStyles = fn(5151);
+createStyles = fn(5154);
 let closure_14 = createStyles.createStyles({ container: { overflow: "visible" } });
-createStyles = fn(5151);
+createStyles = fn(5154);
 let obj11 = { padding: nativeDefault.space.PX_4, borderRadius: nativeDefault.radii.xs, backgroundColor: nativeDefault.colors.CONTROL_OVERLAY_SECONDARY_BACKGROUND_DEFAULT, justifyContent: "center", alignItems: "center" };
-let closure_15 = createStyles.createStyles({ rightAccessoryContainer: { marginLeft: fn(10689).RIGHT_ACCESSORY_LEFT_MARGIN } });
+let closure_15 = createStyles.createStyles({ rightAccessoryContainer: { marginLeft: fn(10693).RIGHT_ACCESSORY_LEFT_MARGIN } });
 size = fn(2);
 const result = size.fileFinishedImporting("modules/in_app_notifications/native/MediaPreviewRightAccessory.tsx");
 

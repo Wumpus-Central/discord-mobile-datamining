@@ -4,10 +4,10 @@
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1112 */;
 import discord_common_AnalyticsUtils from "discord_common/AnalyticsUtils" /* 1265 */;
-import _modDef2998 from "module_2998" /* 2998 */;
-import Text_Text from "Text/Text" /* 5670 */;
-import useTrackImpressionDefault from "useTrackImpression" /* 5677 */;
-import useAnalyticsLocationsDefault from "useAnalyticsLocations" /* 7566 */;
+import _modDef2999 from "module_2999" /* 2999 */;
+import Text_Text from "Text/Text" /* 5672 */;
+import useTrackImpressionDefault from "useTrackImpression" /* 5679 */;
+import useAnalyticsLocationsDefault from "useAnalyticsLocations" /* 7569 */;
 import GiftingBadgeIconDefault from "GiftingBadgeIcon" /* 10276 */;
 import noop from "module_19" /* 19 */;
 
@@ -16,7 +16,7 @@ const View = fn(17).View;
 const jsxProd = fn(21);
 ({ jsx: closure_4, jsxs: hasOwnProperty } = jsxProd);
 const PX_40 = nativeDefault.space.PX_40;
-const createStyles = fn(5151);
+const createStyles = fn(5154);
 let obj2 = { container: null, iconContainer: null };
 const merged = Object.assign(nativeDefault.shadows.SHADOW_LOW);
 obj2.container = { flexDirection: "row", alignItems: "center", padding: nativeDefault.space.PX_8, backgroundColor: nativeDefault.colors.BACKGROUND_SURFACE_HIGH, borderRadius: nativeDefault.radii.sm, borderWidth: 1, borderStyle: "solid", borderColor: nativeDefault.colors.BORDER_MUTED };
@@ -52,7 +52,7 @@ export default function GiftingBadgeProgressBanner(arg0) {
   const items2 = [React4(View, obj3), ];
   const obj5 = { variant: "body-md/semibold", children: null };
   const intl = util.intl;
-  obj5.children = intl.formatToPlainString(_modDef2998["0+xfd9"], { giftsRemaining: giftsToNextTier, nextTier: nextTierName });
+  obj5.children = intl.formatToPlainString(_modDef2999["0+xfd9"], { giftsRemaining: giftsToNextTier, nextTier: nextTierName });
   items2[1] = React4(Text_Text.Text, obj5);
   obj2.children = items2;
   return hasOwnProperty(View, obj2);

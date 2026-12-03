@@ -1,7 +1,7 @@
-// === Module 5490: noise_cancellation/KrispUtils ===
+// === Module 5492: noise_cancellation/KrispUtils ===
 
-// Module 5490 (noise_cancellation/KrispUtils)
-import inject from "inject" /* 2136 */;
+// Module 5492 (noise_cancellation/KrispUtils)
+import inject from "inject" /* 2137 */;
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/noise_cancellation/native/KrispUtils.tsx");

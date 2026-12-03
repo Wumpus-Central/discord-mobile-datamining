@@ -1,14 +1,14 @@
-// === Module 12003: _tryJoinAsFrame ===
+// === Module 12005: _tryJoinAsFrame ===
 
-// Module 12003 (_tryJoinAsFrame)
-import ChannelActionCreatorsDefault from "ChannelActionCreators" /* 7913 */;
-import getFrameSurfaces from "getFrameSurfaces" /* 11988 */;
-import getOrFetchApplicationDefault from "getOrFetchApplication" /* 12000 */;
+// Module 12005 (_tryJoinAsFrame)
+import ChannelActionCreatorsDefault from "ChannelActionCreators" /* 7917 */;
+import getFrameSurfaces from "getFrameSurfaces" /* 11990 */;
+import getOrFetchApplicationDefault from "getOrFetchApplication" /* 12002 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
-import EmbeddedActivitiesStore from "EmbeddedActivitiesStore" /* 4999 */;
-import ChannelRTCStore from "ChannelRTCStore" /* 5345 */;
-import ChannelStore from "ChannelStore" /* 5000 */;
-import PresenceStore from "PresenceStore" /* 5535 */;
+import EmbeddedActivitiesStore from "EmbeddedActivitiesStore" /* 5002 */;
+import ChannelRTCStore from "ChannelRTCStore" /* 5348 */;
+import ChannelStore from "ChannelStore" /* 5003 */;
+import PresenceStore from "PresenceStore" /* 5537 */;
 
 require = fn;
 let closure_10 = async function _tryJoinAsFrame(arg0) {
@@ -25,7 +25,7 @@ let closure_10 = async function _tryJoinAsFrame(arg0) {
         const obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "JSON", done: "JSON" };
+        return { value: "JSON", done: null };
       }
     } else {
       try {
@@ -135,7 +135,7 @@ let closure_11 = async function _tryStartAsEmbeddedApp(arg0) {
         const obj3 = { value, done: true };
         return obj3;
       } else {
-        return { value: "JSON", done: "JSON" };
+        return { value: "JSON", done: null };
       }
     } else {
       try {
@@ -220,7 +220,7 @@ let closure_12 = async function _startFrame(arg0) {
       const obj2 = { value, done: true };
       return obj2;
     } else {
-      return { value: "JSON", done: "JSON" };
+      return { value: "JSON", done: null };
     }
   } else {
     try {
@@ -366,7 +366,7 @@ let closure_13 = async function _startActivity(arg0, arg1) {
         const obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "JSON", done: "JSON" };
+        return { value: "JSON", done: null };
       }
     } else {
       try {
@@ -469,7 +469,7 @@ let closure_13 = async function _startActivity(arg0, arg1) {
   })();
 };
 const ActivityFlags = fn(1071).ActivityFlags;
-const MAIN_SURFACE = fn(5347).MAIN_SURFACE;
+const MAIN_SURFACE = fn(5350).MAIN_SURFACE;
 const size = fn(2);
 const result = size.fileFinishedImporting("actions/GamesActionCreators.shared.tsx");
 

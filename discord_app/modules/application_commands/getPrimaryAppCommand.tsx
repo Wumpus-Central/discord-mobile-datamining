@@ -1,14 +1,14 @@
-// === Module 12842: getPrimaryAppCommand ===
+// === Module 12835: getPrimaryAppCommand ===
 
-// Module 12842 (getPrimaryAppCommand)
-import Server from "Server" /* 2120 */;
-import ApplicationIntegrationType from "ApplicationIntegrationType" /* 7791 */;
-import ApplicationCommandIndexActionCreators from "ApplicationCommandIndexActionCreators" /* 9863 */;
-import ApplicationCommandQueryTypes from "ApplicationCommandQueryTypes" /* 9865 */;
+// Module 12835 (getPrimaryAppCommand)
+import Server from "Server" /* 2121 */;
+import ApplicationIntegrationType from "ApplicationIntegrationType" /* 7796 */;
+import ApplicationCommandIndexActionCreators from "ApplicationCommandIndexActionCreators" /* 9864 */;
+import ApplicationCommandQueryTypes from "ApplicationCommandQueryTypes" /* 9866 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import noop from "module_19" /* 19 */;
-import ChannelStore from "ChannelStore" /* 5000 */;
-import ApplicationCommandIndexStore_mod from "ApplicationCommandIndexStore" /* 9859 */;
+import ChannelStore from "ChannelStore" /* 5003 */;
+import ApplicationCommandIndexStore_mod from "ApplicationCommandIndexStore" /* 9860 */;
 
 const require = globalThis.__r;
 
@@ -28,7 +28,7 @@ let closure_10 = async function _getPrimaryAppCommand(arg0) {
         const obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "JSON", done: "JSON" };
+        return { value: "JSON", done: null };
       }
     } else {
       try {
@@ -98,11 +98,11 @@ function queryForPrimaryAppCommand(withAffinitySuggestions, id) {
   obj.commandTypes = items;
   return ApplicationCommandIndexStore.query(withAffinitySuggestions, obj, { placeholderCount: 1, scoreMethod: ApplicationCommandQueryTypes.ScoreMethod.COMMAND_ONLY, applicationId: id, allowFetch: false, allowApplicationState: true }).commands[0];
 }
-let ApplicationCommandIndexStore = fn(9859);
+let ApplicationCommandIndexStore = fn(9860);
 ({ getOrFetchApplicationCommandIndexForTarget: hasOwnProperty, useQueryState: closure_6 } = ApplicationCommandIndexStore);
 let ApplicationCommandIndexStore = ApplicationCommandIndexStore_mod;
 let c8 = "no primary app command for application";
-let items = [fn(2120).ApplicationCommandType.PRIMARY_ENTRY_POINT];
+let items = [fn(2121).ApplicationCommandType.PRIMARY_ENTRY_POINT];
 const size = fn(2);
 const result = size.fileFinishedImporting("modules/application_commands/getPrimaryAppCommand.tsx");
 

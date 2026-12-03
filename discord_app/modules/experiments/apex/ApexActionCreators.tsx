@@ -1,10 +1,10 @@
-// === Module 11633: ApexActionCreators ===
+// === Module 11635: ApexActionCreators ===
 
-// Module 11633 (ApexActionCreators)
+// Module 11635 (ApexActionCreators)
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import HTTPUtils from "HTTPUtils" /* 1286 */;
-import apex_ApexTypes from "apex/ApexTypes" /* 1455 */;
-import experiment from "experiment" /* 5776 */;
+import apex_ApexTypes from "apex/ApexTypes" /* 1456 */;
+import experiment from "experiment" /* 5778 */;
 import _objectWithoutProperties from "_objectWithoutProperties" /* 109 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import ApexExperimentStore from "ApexExperimentStore" /* 1247 */;
@@ -57,7 +57,7 @@ let closure_9 = async function _fetchUserExperimentAssignments() {
         const obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "JSON", done: "JSON" };
+        return { value: "JSON", done: null };
       }
     } else {
       try {
@@ -146,7 +146,7 @@ let closure_10 = async function _fetchInstallationExperiments(arg0) {
       let obj2 = { value, done: true };
       return obj2;
     } else {
-      return { value: "JSON", done: "JSON" };
+      return { value: "JSON", done: null };
     }
   } else {
     try {
@@ -214,8 +214,8 @@ let closure_10 = async function _fetchInstallationExperiments(arg0) {
                 const obj = closure_1(572);
               }
               const obj3 = closure_1(572);
-              obj3.dispatch({ type: "APEX_EXPERIMENTS_FETCH_SUCCESS", unitId: request(1455).INSTALLATION_UNIT_ID, request, experiments });
-              const obj4 = { type: "APEX_EXPERIMENTS_FETCH_SUCCESS", unitId: request(1455).INSTALLATION_UNIT_ID, request, experiments };
+              obj3.dispatch({ type: "APEX_EXPERIMENTS_FETCH_SUCCESS", unitId: request(1456).INSTALLATION_UNIT_ID, request, experiments });
+              const obj4 = { type: "APEX_EXPERIMENTS_FETCH_SUCCESS", unitId: request(1456).INSTALLATION_UNIT_ID, request, experiments };
             });
           } else {
             const obj11 = { type: "APEX_EXPERIMENTS_FETCH_FAILURE", unitId: closure_130_0(closure_130_2[7]).INSTALLATION_UNIT_ID, request: closure_129_0 };

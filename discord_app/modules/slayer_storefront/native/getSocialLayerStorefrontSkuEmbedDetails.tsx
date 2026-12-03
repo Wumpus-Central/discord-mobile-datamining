@@ -1,9 +1,9 @@
-// === Module 14618: getSocialLayerStorefrontSkuEmbedDetails ===
+// === Module 14653: getSocialLayerStorefrontSkuEmbedDetails ===
 
-// Module 14618 (getSocialLayerStorefrontSkuEmbedDetails)
+// Module 14653 (getSocialLayerStorefrontSkuEmbedDetails)
 import _mod17 from "module_17" /* 17 */;
 import util from "util" /* 1112 */;
-import SlayerStorefrontUtils from "SlayerStorefrontUtils" /* 7651 */;
+import SlayerStorefrontUtils from "SlayerStorefrontUtils" /* 7654 */;
 import _modDef10341 from "module_10341" /* 10341 */;
 import size from "module_2" /* 2 */;
 

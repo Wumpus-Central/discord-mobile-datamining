@@ -1,19 +1,19 @@
-// === Module 5805: AgeVerificationConstants ===
+// === Module 5807: AgeVerificationConstants ===
 
-// Module 5805 (AgeVerificationConstants)
-import _modDef3577 from "module_3577" /* 3577 */;
-import AgeVerificationAnalyticsUtils from "AgeVerificationAnalyticsUtils" /* 5806 */;
+// Module 5807 (AgeVerificationConstants)
+import _modDef3580 from "module_3580" /* 3580 */;
+import AgeVerificationAnalyticsUtils from "AgeVerificationAnalyticsUtils" /* 5808 */;
 import size from "module_2" /* 2 */;
 
 const items = [AgeVerificationAnalyticsUtils.AgeVerificationModalEntryPoint.NSFW_GUILD];
 const obj = { FACIAL_AGE_ESTIMATION: 1, [1]: "FACIAL_AGE_ESTIMATION", ID_VERIFICATION: 2, [2]: "ID_VERIFICATION", MODULAR: 3, [3]: "MODULAR", GOOGLE_WALLET: 9, [9]: "GOOGLE_WALLET" };
 const obj2 = {};
 const set = new Set(items);
-obj2[obj.FACIAL_AGE_ESTIMATION] = { title: _modDef3577["2yLvkS"], description: _modDef3577.eJmat5 };
-const obj3 = { title: _modDef3577["2yLvkS"], description: _modDef3577.eJmat5 };
-obj2[obj.ID_VERIFICATION] = { title: _modDef3577.dwkwo0, description: _modDef3577.ZdmRwW };
-const obj4 = { title: _modDef3577.dwkwo0, description: _modDef3577.ZdmRwW };
-obj2[obj.GOOGLE_WALLET] = { title: _modDef3577.Y9sLpR, description: _modDef3577.dah4bF };
+obj2[obj.FACIAL_AGE_ESTIMATION] = { title: _modDef3580["2yLvkS"], description: _modDef3580.eJmat5 };
+const obj3 = { title: _modDef3580["2yLvkS"], description: _modDef3580.eJmat5 };
+obj2[obj.ID_VERIFICATION] = { title: _modDef3580.dwkwo0, description: _modDef3580.ZdmRwW };
+const obj4 = { title: _modDef3580.dwkwo0, description: _modDef3580.ZdmRwW };
+obj2[obj.GOOGLE_WALLET] = { title: _modDef3580.Y9sLpR, description: _modDef3580.dah4bF };
 const result = size.fileFinishedImporting("modules/age_assurance/AgeVerificationConstants.tsx");
 
 export const FULLSCREEN_AGE_VERIFICATION_ENTRY_POINTS = set;

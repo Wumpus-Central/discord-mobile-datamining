@@ -1,6 +1,6 @@
-// === Module 6498: NativePermissionActionCreators ===
+// === Module 6500: NativePermissionActionCreators ===
 
-// Module 6498 (NativePermissionActionCreators)
+// Module 6500 (NativePermissionActionCreators)
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import size from "module_2" /* 2 */;
 

@@ -1,11 +1,11 @@
-// === Module 19137: SearchScreenLayout ===
+// === Module 19506: SearchScreenLayout ===
 
-// Module 19137 (SearchScreenLayout)
-import AppFreezerDefault from "AppFreezer" /* 18554 */;
-import SearchTabsLayoutDefault from "SearchTabsLayout" /* 19138 */;
-import AutocompleteScreenDefault from "AutocompleteScreen" /* 19249 */;
+// Module 19506 (SearchScreenLayout)
+import AppFreezerDefault from "AppFreezer" /* 18937 */;
+import SearchTabsLayoutDefault from "SearchTabsLayout" /* 19507 */;
+import AutocompleteScreenDefault from "AutocompleteScreen" /* 19618 */;
 import noop from "module_19" /* 19 */;
-import SearchQueryStore from "SearchQueryStore" /* 13064 */;
+import SearchQueryStore from "SearchQueryStore" /* 13057 */;
 
 const require = fn;
 function SearchFreezeContainer(visible) {
@@ -20,7 +20,7 @@ function SearchFreezeContainer(visible) {
 const View = fn(17).View;
 const jsxProd = fn(21);
 ({ jsx: hasOwnProperty, Fragment: closure_6, jsxs: metroImportDefault } = jsxProd);
-const createStyles = fn(5151);
+const createStyles = fn(5154);
 let closure_8 = createStyles.createStyles({ hidden: { opacity: 0 }, visible: { flex: 1 } });
 const size = fn(2);
 const result = size.fileFinishedImporting("modules/search/native/components/layout/SearchScreenLayout.tsx");

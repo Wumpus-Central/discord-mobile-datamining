@@ -1,15 +1,15 @@
-// === Module 14700: UserProfileGameDetailsList ===
+// === Module 14743: UserProfileGameDetailsList ===
 
-// Module 14700 (UserProfileGameDetailsList)
+// Module 14743 (UserProfileGameDetailsList)
 import nativeDefault from "native" /* 575 */;
-import UserProfileWidgetExpandableItems from "UserProfileWidgetExpandableItems" /* 14701 */;
+import UserProfileWidgetExpandableItems from "UserProfileWidgetExpandableItems" /* 14744 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
 const View = fn(17).View;
 const jsxProd = fn(21);
 ({ jsx: c3, Fragment: closure_4, jsxs: hasOwnProperty } = jsxProd);
-const createStyles = fn(5151);
+const createStyles = fn(5154);
 let obj2 = { list: { gap: nativeDefault.space.PX_16 } };
 let closure_6 = createStyles.createStyles(obj2);
 const size = fn(2);

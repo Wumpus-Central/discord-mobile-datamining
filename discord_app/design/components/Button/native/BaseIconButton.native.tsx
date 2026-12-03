@@ -1,19 +1,19 @@
-// === Module 6761: BaseIconButton ===
+// === Module 6764: BaseIconButton ===
 
-// Module 6761 (BaseIconButton)
-import _mod1656 from "module_1656" /* 1656 */;
-import IconDefault from "Icon" /* 5686 */;
-import ButtonConstants from "ButtonConstants" /* 5689 */;
-import ButtonHooks from "ButtonHooks" /* 5690 */;
-import Button_BaseButton from "Button/BaseButton" /* 5692 */;
-import ButtonPill from "ButtonPill" /* 5694 */;
+// Module 6764 (BaseIconButton)
+import _mod1657 from "module_1657" /* 1657 */;
+import IconDefault from "Icon" /* 5688 */;
+import ButtonConstants from "ButtonConstants" /* 5691 */;
+import ButtonHooks from "ButtonHooks" /* 5692 */;
+import Button_BaseButton from "Button/BaseButton" /* 5694 */;
+import ButtonPill from "ButtonPill" /* 5696 */;
 import noop from "module_19" /* 19 */;
 
-const module_1656 = _mod1656;
+const module_1657 = _mod1657;
 
 require = fn;
 const jsx = fn(21).jsx;
-const createStyles = fn(5151);
+const createStyles = fn(5154);
 let closure_4 = createStyles.createStyles((arg0, arg1) => {
   if ("sm" === arg1) {
     const obj2 = { paddingHorizontal: ButtonConstants.SMALL_BUTTON_PADDING, paddingVertical: ButtonConstants.SMALL_BUTTON_PADDING };
@@ -33,7 +33,7 @@ let closure_4 = createStyles.createStyles((arg0, arg1) => {
   obj5.pill = {};
   return obj5;
 });
-const Icon = module_1656.createAnimatedComponent(IconDefault);
+const Icon = module_1657.createAnimatedComponent(IconDefault);
 const size = fn(2);
 const result = size.fileFinishedImporting("design/components/Button/native/BaseIconButton.native.tsx");
 
@@ -56,7 +56,7 @@ export function BaseIconButton(ref) {
     num = scaleAmountInPx;
   }
   const tmp4 = closure_4(str, DEFAULT_BUTTON_SIZE);
-  const sharedValue = _mod1656.useSharedValue(0);
+  const sharedValue = _mod1657.useSharedValue(0);
   const iconTintStyles = ButtonHooks.useIconTintStyles(str, sharedValue);
   const iconSizeStyles = ButtonHooks.useIconSizeStyles(DEFAULT_BUTTON_SIZE, true, maxFontSizeMultiplier);
   let MEDIUM_BUTTON_HEIGHT = ButtonConstants.LARGE_BUTTON_HEIGHT;

@@ -1,9 +1,9 @@
-// === Module 9359: GameProfileSummary ===
+// === Module 9362: GameProfileSummary ===
 
-// Module 9359 (GameProfileSummary)
-import GameProfileAnalyticUtils from "GameProfileAnalyticUtils" /* 9297 */;
-import findTextStart from "findTextStart" /* 9361 */;
-import GameProfileSummaryUtils from "GameProfileSummaryUtils" /* 9389 */;
+// Module 9362 (GameProfileSummary)
+import GameProfileAnalyticUtils from "GameProfileAnalyticUtils" /* 9300 */;
+import findTextStart from "findTextStart" /* 9364 */;
+import GameProfileSummaryUtils from "GameProfileSummaryUtils" /* 9392 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
 
@@ -12,7 +12,7 @@ get_ActivityIndicator = fn(17);
 ({ View: closure_4, Pressable: hasOwnProperty } = get_ActivityIndicator);
 const jsxProd = fn(21);
 ({ jsx: closure_6, jsxs: metroImportDefault } = jsxProd);
-const createStyles = fn(5151);
+const createStyles = fn(5154);
 let closure_8 = createStyles.createStyles({ container: { flexDirection: "column", overflow: "hidden" }, measurement: { position: "absolute", top: 0, left: 0, right: 0, opacity: 0 } });
 let size = fn(2);
 let result = size.fileFinishedImporting("modules/game_profile/native/components/GameProfileSummary.tsx");

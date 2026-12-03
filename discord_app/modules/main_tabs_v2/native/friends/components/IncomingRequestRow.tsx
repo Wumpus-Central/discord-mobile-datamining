@@ -1,13 +1,13 @@
-// === Module 19287: IncomingRequestRow ===
+// === Module 19656: IncomingRequestRow ===
 
-// Module 19287 (IncomingRequestRow)
+// Module 19656 (IncomingRequestRow)
 import util from "util" /* 1112 */;
-import UserUtilsDefault from "UserUtils" /* 5207 */;
-import ApplicationIconAndNameDefault from "ApplicationIconAndName" /* 13391 */;
-import AddFriendsScreenUtils from "AddFriendsScreenUtils" /* 17954 */;
+import UserUtilsDefault from "UserUtils" /* 5210 */;
+import ApplicationIconAndNameDefault from "ApplicationIconAndName" /* 13387 */;
+import AddFriendsScreenUtils from "AddFriendsScreenUtils" /* 18008 */;
 import noop from "module_19" /* 19 */;
-import AccessibilityStore from "AccessibilityStore" /* 5152 */;
-import ApplicationStore from "ApplicationStore" /* 2167 */;
+import AccessibilityStore from "AccessibilityStore" /* 5155 */;
+import ApplicationStore from "ApplicationStore" /* 2168 */;
 
 require = fn;
 function IncomingRequestRow(user) {
@@ -116,7 +116,7 @@ function IncomingGameFriendRequestRow(arg0) {
   const merged1 = Object.assign(merged);
   return <IncomingRequestRow user={user} applicationId={application.id} accessibilityLabel={null} acceptedRequestLabel={null} acceptedRequestAccessibilityLabel={null} acceptRequestAccessibilityLabel={null} ignoreRequestAccessibilityLabel={null} />;
 }
-const UserRowModes = fn(8912).UserRowModes;
+const UserRowModes = fn(8915).UserRowModes;
 const RelationshipTypes = fn(1071).RelationshipTypes;
 const jsx = fn(21).jsx;
 let closure_9 = { ACCEPT: "accept", DECLINE: "decline", WAVE: "wave" };

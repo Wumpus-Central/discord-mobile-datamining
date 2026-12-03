@@ -1,20 +1,20 @@
-// === Module 17040: VoiceSetting ===
+// === Module 17097: VoiceSetting ===
 
-// Module 17040 (VoiceSetting)
+// Module 17097 (VoiceSetting)
 import util from "util" /* 1112 */;
-import MediaEngineStore from "MediaEngineStore" /* 2134 */;
+import MediaEngineStore from "MediaEngineStore" /* 2135 */;
 
 require = fn;
 const Constants = fn(1071);
 ({ InputModes: c3, UserSettingsSections } = Constants);
-const SettingBuilders = fn(11617);
+const SettingBuilders = fn(11619);
 const route = SettingBuilders.createRoute({
   useTitle() {
     const intl = util.intl;
     return intl.string(util.t.B1fFpf);
   },
   parent: null,
-  IconComponent: fn(12394).MicrophoneIcon,
+  IconComponent: fn(12387).MicrophoneIcon,
   useTrailing: function useVoiceSettingTrailing() {
     items = [MediaEngineStore];
     if (obj.useStateFromStores(items, () => mode.getMode()) === constants.PUSH_TO_TALK) {

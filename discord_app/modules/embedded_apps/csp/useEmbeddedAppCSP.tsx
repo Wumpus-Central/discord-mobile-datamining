@@ -1,11 +1,11 @@
-// === Module 14044: useEmbeddedAppCSP ===
+// === Module 14083: useEmbeddedAppCSP ===
 
-// Module 14044 (useEmbeddedAppCSP)
-import getURLForApplication from "getURLForApplication" /* 5350 */;
-import EmbeddedAppFramePolicyExperiment from "EmbeddedAppFramePolicyExperiment" /* 7733 */;
-import EmbeddedAppCSPActionCreators from "EmbeddedAppCSPActionCreators" /* 7734 */;
+// Module 14083 (useEmbeddedAppCSP)
+import getURLForApplication from "getURLForApplication" /* 5353 */;
+import EmbeddedAppFramePolicyExperiment from "EmbeddedAppFramePolicyExperiment" /* 7736 */;
+import EmbeddedAppCSPActionCreators from "EmbeddedAppCSPActionCreators" /* 7737 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
-import EmbeddedAppCSPStore from "EmbeddedAppCSPStore" /* 7732 */;
+import EmbeddedAppCSPStore from "EmbeddedAppCSPStore" /* 7735 */;
 
 require = fn;
 const initialize = fn(504);
@@ -38,7 +38,7 @@ let closure_2 = asyncGeneratorStep(async (arg0) => {
       const obj3 = { value, done: true };
       return obj3;
     } else {
-      return { value: "JSON", done: "JSON" };
+      return { value: "JSON", done: null };
     }
   } else {
     try {
@@ -66,7 +66,7 @@ let closure_2 = asyncGeneratorStep(async (arg0) => {
         return obj;
       }
       c1 = 3;
-      return { value: "JSON", done: "JSON" };
+      return { value: "JSON", done: null };
     } catch (tmp9) {
       c1 = tmp;
       throw tmp9;

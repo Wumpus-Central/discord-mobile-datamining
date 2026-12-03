@@ -1,14 +1,14 @@
-// === Module 13680: PremiumGiftPurchaseSuccess ===
+// === Module 13720: PremiumGiftPurchaseSuccess ===
 
-// Module 13680 (PremiumGiftPurchaseSuccess)
+// Module 13720 (PremiumGiftPurchaseSuccess)
 import nativeDefault from "native" /* 575 */;
-import ToastUtils from "ToastUtils" /* 5858 */;
-import GiftCodeUtils from "GiftCodeUtils" /* 5896 */;
-import ClipboardUtils from "ClipboardUtils" /* 7599 */;
-import showShareActionSheet from "showShareActionSheet" /* 8898 */;
+import ToastUtils from "ToastUtils" /* 5860 */;
+import GiftCodeUtils from "GiftCodeUtils" /* 5898 */;
+import ClipboardUtils from "ClipboardUtils" /* 7602 */;
+import showShareActionSheet from "showShareActionSheet" /* 8901 */;
 import PremiumGiftModal from "PremiumGiftModal" /* 10249 */;
 import noop from "module_19" /* 19 */;
-import SKUStore from "SKUStore" /* 6533 */;
+import SKUStore from "SKUStore" /* 6535 */;
 
 require = fn;
 const View = fn(17).View;
@@ -16,7 +16,7 @@ const SubscriptionIntervalTypes = fn(1390).SubscriptionIntervalTypes;
 const AnalyticsSections = fn(1071).AnalyticsSections;
 const jsxProd = fn(21);
 ({ jsx: closure_8, Fragment: closure_9, jsxs: closure_10 } = jsxProd);
-const createStyles = fn(5151);
+const createStyles = fn(5154);
 let obj2 = { disclaimer: { marginTop: nativeDefault.space.PX_4, marginBottom: nativeDefault.space.PX_16 }, title: null, description: null, input: null, inputLabel: null };
 let obj3 = { marginTop: nativeDefault.space.PX_4, marginBottom: nativeDefault.space.PX_16 };
 obj2.title = { marginTop: nativeDefault.space.PX_24, textAlign: "center" };
@@ -36,20 +36,20 @@ export default function PremiumGiftSuccessBody(giftCodeRecord) {
   const nativeGiftContext = giftCodeRecord(10251).useNativeGiftContext();
   ({ giftStyle, premiumType, planInterval } = nativeGiftContext);
   let obj = giftCodeRecord(10251);
-  const giftCodeURL = giftCodeRecord(5896).getGiftCodeURL(giftCodeRecord.code);
+  const giftCodeURL = giftCodeRecord(5898).getGiftCodeURL(giftCodeRecord.code);
   if (null != giftCodeRecord.giftStyle) {
     giftStyle = giftCodeRecord.giftStyle;
   }
   if (null != giftCodeRecord.subscriptionPlanId) {
     let subscriptionPlanId = giftCodeRecord.subscriptionPlanId;
   } else {
-    subscriptionPlanId = tmp2(2176).getPlanIdForPremiumType(premiumType, planInterval);
-    const tmp2Result = tmp2(2176);
+    subscriptionPlanId = tmp2(2177).getPlanIdForPremiumType(premiumType, planInterval);
+    const tmp2Result = tmp2(2177);
   }
-  let obj2 = giftCodeRecord(5896);
+  let obj2 = giftCodeRecord(5898);
   const tmp6 = giftCodeURL;
-  const tierDisplayNameByPlanId = giftCodeURL(2176).getTierDisplayNameByPlanId(subscriptionPlanId);
-  const obj4 = giftCodeURL(2176);
+  const tierDisplayNameByPlanId = giftCodeURL(2177).getTierDisplayNameByPlanId(subscriptionPlanId);
+  const obj4 = giftCodeURL(2177);
   items = [giftCodeRecord, giftCodeURL];
   let obj3 = { children: null };
   const callback = noop.useCallback(() => {
@@ -65,7 +65,7 @@ export default function PremiumGiftSuccessBody(giftCodeRecord) {
   const obj6 = { style: tmp.title, variant: "heading-lg/semibold", children: null };
   const intl = tmp2(1112).intl;
   obj6.children = intl.string(giftCodeRecord(1112).t["/s1xR7"]);
-  items1[1] = closure_8(giftCodeRecord(5670).Text, obj6);
+  items1[1] = closure_8(giftCodeRecord(5672).Text, obj6);
   const obj7 = { style: tmp.description, variant: "body-md/medium", children: null };
   const intl2 = tmp2(1112).intl;
   if (obj5.getInterval(subscriptionPlanId).intervalType === SubscriptionIntervalTypes.YEAR) {
@@ -75,62 +75,66 @@ export default function PremiumGiftSuccessBody(giftCodeRecord) {
   }
   const obj8 = { children: null };
   obj7.children = intl2.format(bUdTqI, { intervalCount: 1, name: tierDisplayNameByPlanId });
-  items1[2] = closure_8(giftCodeRecord(5670).Text, obj7);
+  items1[2] = closure_8(giftCodeRecord(5672).Text, obj7);
   const obj9 = { style: tmp.input, children: null };
   const obj10 = { style: tmp.inputLabel, variant: "heading-sm/semibold", children: null };
   const intl3 = tmp2(1112).intl;
   obj10.children = intl3.string(giftCodeRecord(1112).t["qS+yMo"]);
-  const items2 = [closure_8(giftCodeRecord(5670).Text, obj10), ];
-  obj5 = giftCodeURL(2176);
-  items2[1] = closure_8(giftCodeRecord(9052).InputButton, { text: giftCodeURL, icon: tmp6(5878), iconPosition: "end", onPress: callback });
+  const items2 = [closure_8(giftCodeRecord(5672).Text, obj10), ];
+  obj5 = giftCodeURL(2177);
+  items2[1] = closure_8(giftCodeRecord(9055).InputButton, { text: giftCodeURL, icon: tmp6(5880), iconPosition: "end", onPress: callback });
   obj9.children = items2;
   items1[3] = closure_10(View, obj9);
   const obj12 = { style: tmp.disclaimer, variant: "body-xs/normal", children: null };
   const intl4 = tmp2(1112).intl;
   obj12.children = intl4.string(giftCodeRecord(1112).t.As9eLl);
-  items1[4] = closure_8(giftCodeRecord(5670).Text, obj12);
+  items1[4] = closure_8(giftCodeRecord(5672).Text, obj12);
   obj8.children = items1;
   return closure_10(closure_9, obj8);
 };
 export function PremiumGiftSuccessActions(giftCodeRecord) {
   let onClose;
   let navigation;
+  let giftCodeURL;
   const nativeGiftContext = onClose(navigation[8]).useNativeGiftContext();
   onClose = nativeGiftContext.onClose;
-  const prePurchaseGiftingBadgeProgress = nativeGiftContext.prePurchaseGiftingBadgeProgress;
+  let prop = null;
+  if (nativeGiftContext.canShowGiftingBadgePostPurchase) {
+    prop = nativeGiftContext.prePurchaseGiftingBadgeProgress;
+  }
   let obj = onClose(navigation[8]);
   navigation = onClose(navigation[9]).useNavigation();
-  let obj2 = onClose(navigation[9]);
-  const giftCodeURL = onClose(navigation[10]).getGiftCodeURL(giftCodeRecord.giftCodeRecord.code);
-  items = [prePurchaseGiftingBadgeProgress, navigation, onClose];
-  const items1 = [giftCodeURL, prePurchaseGiftingBadgeProgress, navigation];
+  const tmpResult = onClose(navigation[9]);
+  giftCodeURL = onClose(navigation[10]).getGiftCodeURL(giftCodeRecord.giftCodeRecord.code);
+  items = [prop, navigation, onClose];
+  const items1 = [giftCodeURL, prop, navigation];
   const callback = giftCodeURL.useCallback(() => {
-    if (null != prePurchaseGiftingBadgeProgress) {
+    if (null != prop) {
       const obj = { currentProgress: tmp };
       navigation.navigate(PremiumGiftModal.PremiumGiftScreens.GIFTING_BADGE, obj);
     } else {
       onClose();
     }
   }, items);
-  const obj4 = { children: null };
+  let obj2 = { children: null };
   const callback1 = giftCodeURL.useCallback(() => {
     showShareActionSheet.showShareActionSheet({ url: giftCodeURL }, AnalyticsSections.PREMIUM_GIFT_SUCCESS_MODAL);
-    if (null != prePurchaseGiftingBadgeProgress) {
+    if (null != prop) {
       const obj3 = { currentProgress: tmp4 };
       navigation.navigate(PremiumGiftModal.PremiumGiftScreens.GIFTING_BADGE, obj3);
     }
     const obj2 = { url: giftCodeURL };
   }, items1);
-  const obj5 = { variant: "primary", text: null, onPress: null };
-  const intl = onClose(navigation[14]).intl;
-  obj5.text = intl.string(onClose(navigation[14]).t.RDE0Sc);
-  obj5.onPress = callback1;
-  const items2 = [closure_8(onClose(navigation[13]).Button, obj5), ];
-  const obj6 = { variant: "secondary", text: null, onPress: null };
-  const intl2 = onClose(navigation[14]).intl;
-  obj6.text = intl2.string(onClose(navigation[14]).t.cpT0Cq);
-  obj6.onPress = callback;
-  items2[1] = closure_8(onClose(navigation[13]).Button, obj6);
-  obj4.children = items2;
-  return closure_10(closure_9, obj4);
+  let obj3 = { variant: "primary", text: null, onPress: null };
+  const intl = tmp(tmp2[14]).intl;
+  obj3.text = intl.string(onClose(navigation[14]).t.RDE0Sc);
+  obj3.onPress = callback1;
+  const items2 = [closure_8(onClose(navigation[13]).Button, obj3), ];
+  const obj4 = { variant: "secondary", text: null, onPress: null };
+  const intl2 = tmp(tmp2[14]).intl;
+  obj4.text = intl2.string(onClose(navigation[14]).t.cpT0Cq);
+  obj4.onPress = callback;
+  items2[1] = closure_8(onClose(navigation[13]).Button, obj4);
+  obj2.children = items2;
+  return closure_10(closure_9, obj2);
 }

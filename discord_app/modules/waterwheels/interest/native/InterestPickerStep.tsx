@@ -1,6 +1,6 @@
-// === Module 20017: InterestPickerStep ===
+// === Module 20387: InterestPickerStep ===
 
-// Module 20017 (InterestPickerStep)
+// Module 20387 (InterestPickerStep)
 import SentryUtilsDefault from "SentryUtils" /* 1243 */;
 import noop from "module_19" /* 19 */;
 
@@ -12,12 +12,12 @@ const result = size.fileFinishedImporting("modules/waterwheels/interest/native/I
 export default function InterestPickerStep(navigation) {
   navigation = navigation.navigation;
   let onComplete = navigation.route.params.onComplete;
-  const interestPickerGameList = navigation(18224).useInterestPickerGameList("InterestPickerStep");
-  const tmp4 = onComplete(20018)("InterestPickerStep");
+  const interestPickerGameList = navigation(18281).useInterestPickerGameList("InterestPickerStep");
+  const tmp4 = onComplete(20388)("InterestPickerStep");
   dependencyMap = tmp4;
-  let obj = navigation(18224);
+  let obj = navigation(18281);
   const tmp3 = onComplete;
-  const setPicks = navigation(20015).useInterestPickerPicks().setPicks;
+  const setPicks = navigation(20385).useInterestPickerPicks().setPicks;
   jsx = setPicks.useRef(false);
   items = [navigation, onComplete, setPicks];
   onComplete = setPicks.useCallback((arg0, arg1) => {
@@ -44,7 +44,7 @@ export default function InterestPickerStep(navigation) {
     tmp7 = null;
     if (null != interestPickerGameList) {
       const obj3 = { arm: interestPickerGameList, catalog: tmp4, onComplete };
-      tmp7 = jsx(tmp3(20019), { arm: interestPickerGameList, catalog: tmp4, onComplete });
+      tmp7 = jsx(tmp3(20389), { arm: interestPickerGameList, catalog: tmp4, onComplete });
     }
   }
   return tmp7;

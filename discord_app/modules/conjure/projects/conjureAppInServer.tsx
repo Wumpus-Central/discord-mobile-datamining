@@ -1,13 +1,16 @@
-// === Module 7747: conjureAppInServer ===
+// === Module 7749: conjureAppInServer ===
 
-// Module 7747 (conjureAppInServer)
-import ConjureUtils from "ConjureUtils" /* 7635 */;
+// Module 7749 (conjureAppInServer)
+import BigFlagUtilsAll from "BigFlagUtils" /* 1083 */;
+import ConjureUtils from "ConjureUtils" /* 7638 */;
+import conjureBotPermissions from "conjureBotPermissions" /* 7761 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
-import ApplicationStore from "ApplicationStore" /* 2167 */;
-import UserProfileStore from "UserProfileStore" /* 7748 */;
-import GuildChannelStore from "GuildChannelStore" /* 5081 */;
-import GuildStore from "GuildStore" /* 5022 */;
-import PermissionStore from "PermissionStore" /* 5083 */;
+import ApplicationStore from "ApplicationStore" /* 2168 */;
+import UserProfileStore from "UserProfileStore" /* 7750 */;
+import GuildChannelStore from "GuildChannelStore" /* 5084 */;
+import GuildRoleStore from "GuildRoleStore" /* 5060 */;
+import GuildStore from "GuildStore" /* 5025 */;
+import PermissionStore from "PermissionStore" /* 5086 */;
 
 require = fn;
 function conjureProductionBotUserId(project) {
@@ -43,12 +46,12 @@ function conjurePreviewBotUserId(project) {
   }
   return tmp;
 }
-let closure_12 = async function _fetchConjureAppInGuild() {
+let closure_14 = async function _fetchConjureAppInGuild() {
   closure_2 = tmp2;
   closure_130_0 = closure_1;
   items = [conjureProductionBotUserId(closure_0), conjurePreviewBotUserId(closure_0)];
   await Promise.all(items.map((() => {
-    closure_0 = closure_1_2(function*(arg0) {
+    closure_0 = closure_1_3(function*(arg0) {
       if (c5 === 2) {
         c5 = 3;
         throw new TypeError("Generator functions may not be called on executing generators");
@@ -59,7 +62,7 @@ let closure_12 = async function _fetchConjureAppInGuild() {
           const obj2 = { value, done: true };
           return obj2;
         } else {
-          return { value: "JSON", done: "JSON" };
+          return { value: "JSON", done: null };
         }
       } else {
         try {
@@ -84,7 +87,7 @@ let closure_12 = async function _fetchConjureAppInGuild() {
                 c3 = 1;
                 c4 = 2;
                 c5 = 1;
-                const obj5 = { value: closure_0(closure_2_1[7]).fetchProfile(tmp25, { withMutualGuilds: true }), done: false };
+                const obj5 = { value: closure_0(closure_2_2[8]).fetchProfile(tmp25, { withMutualGuilds: true }), done: false };
                 return obj5;
               }
             }
@@ -143,10 +146,77 @@ let closure_12 = async function _fetchConjureAppInGuild() {
   }
   return hasItem;
 };
-let closure_6 = fn(5081).GUILD_SELECTABLE_CHANNELS_KEY;
+function canEditConjureProjectRole(project, guild) {
+  if (PermissionStore.can(Permissions.MANAGE_GUILD, guild)) {
+    if (PermissionStore.can(Permissions.MANAGE_ROLES, guild)) {
+      const sortedRoles = GuildRoleStore.getSortedRoles(guild.id);
+      const application = ApplicationStore.getApplication(project.application_id);
+      let id;
+      if (application != null) {
+        const bot = application.bot;
+        if (bot != null) {
+          id = bot.id;
+        }
+      }
+      if (id == null) {
+        id = project.application_id;
+      }
+      let id1 = id;
+      let found;
+      if (null != id) {
+        found = sortedRoles.find((tags) => {
+          tags = tags.tags;
+          let bot_id;
+          if (tags != null) {
+            bot_id = tags.bot_id;
+          }
+          return bot_id === id1;
+        });
+      }
+      if (found == null) {
+        const preview_application_id = project.preview_application_id;
+        let tmp8 = null;
+        if (null != preview_application_id) {
+          const application1 = ApplicationStore.getApplication(preview_application_id);
+          id1 = undefined;
+          if (application1 != null) {
+            const bot2 = application1.bot;
+            if (bot2 != null) {
+              id1 = bot2.id;
+            }
+          }
+          if (id1 == null) {
+            id1 = preview_application_id;
+          }
+          tmp8 = id1;
+        }
+        id1 = tmp8;
+        let found1;
+        if (null != tmp8) {
+          found1 = sortedRoles.find((tags) => {
+            tags = tags.tags;
+            let bot_id;
+            if (tags != null) {
+              bot_id = tags.bot_id;
+            }
+            return bot_id === id1;
+          });
+        }
+        found = found1;
+      }
+      let isRoleHigherResult = null == found;
+      if (!isRoleHigherResult) {
+        isRoleHigherResult = PermissionStore.isRoleHigher(guild, PermissionStore.getHighestRole(guild), found);
+      }
+      return isRoleHigherResult;
+    }
+  }
+  return false;
+}
+let closure_7 = fn(5084).GUILD_SELECTABLE_CHANNELS_KEY;
 const Permissions = fn(1071).Permissions;
 const size = fn(2);
-const result = size.fileFinishedImporting("modules/conjure/projects/conjureAppInServer.tsx");
+let result = size.fileFinishedImporting("modules/conjure/projects/conjureAppInServer.tsx");
 
 export { conjureProductionBotUserId };
 export { conjurePreviewBotUserId };
@@ -176,7 +246,7 @@ export function readConjureBotInGuild(project, guild_id) {
 }
 export function fetchConjureAppInGuild() {
   const self = this;
-  const apply = closure_12.apply;
+  const apply = closure_14.apply;
   if (typeof apply === "unknown") {
     let applyArgumentsResult = HermesBuiltin.applyArguments(self);
   } else {
@@ -194,9 +264,41 @@ export function canRemoveConjureBot(guild, found1) {
   }
   return canManageUserResult;
 }
+export { canEditConjureProjectRole };
+export function conjureChangeableBotPermissions(project, guild, allow) {
+  if (canEditConjureProjectRole(project, guild)) {
+    let str = PermissionStore.getGuildPermissions(guild);
+    if (str == null) {
+      str = BigFlagUtilsAll.EMPTY_FLAG;
+    }
+    return conjureBotPermissions.conjureBotPermissionsWithin(allow, str.toString());
+  } else {
+    return null;
+  }
+}
+export function conjureAllowableBotPermissions(project, guild, integrationStatus) {
+  const result = conjureBotPermissions.conjurePendingBotPermissions(integrationStatus);
+  let tmp4 = null;
+  if (null != result) {
+    tmp4 = null;
+    if (null != guild) {
+      let result1 = null;
+      if (canEditConjureProjectRole(project, guild)) {
+        let str = PermissionStore.getGuildPermissions(guild);
+        if (str == null) {
+          str = BigFlagUtilsAll.EMPTY_FLAG;
+        }
+        result1 = conjureBotPermissions.conjureBotPermissionsWithin(result, str.toString());
+        const tmpResult = conjureBotPermissions;
+      }
+      tmp4 = result1;
+    }
+  }
+  return tmp4;
+}
 export function findConjureAppChannels(id, application_id) {
   closure_0 = application_id;
-  const mapped = GuildChannelStore.getChannels(id)[closure_6].map((channel) => channel.channel);
+  const mapped = GuildChannelStore.getChannels(id)[closure_7].map((channel) => channel.channel);
   return mapped.filter((item) => ConjureUtils.conjureChannelAppId(item) === application_id);
 }
 export function readConjureAppServerPresence(install_scope) {
@@ -230,7 +332,7 @@ export function readConjureAppServerPresence(install_scope) {
         let str2 = "in_server";
         if (true !== tmp6) {
           application_id = install_scope.application_id;
-          const mapped = GuildChannelStore.getChannels(install_scope.guild_id)[closure_6].map((channel) => channel.channel);
+          const mapped = GuildChannelStore.getChannels(install_scope.guild_id)[closure_7].map((channel) => channel.channel);
           str2 = "in_server";
           if (mapped.filter((item) => ConjureUtils.conjureChannelAppId(item) === application_id).length <= 0) {
             const supported_surfaces = install_scope.supported_surfaces;
@@ -248,11 +350,11 @@ export function readConjureAppServerPresence(install_scope) {
               } else {
                 tmp7 = null;
               }
-              obj2 = application_id(5336);
+              obj2 = application_id(5339);
             }
             str2 = tmp7;
           }
-          const arr2 = GuildChannelStore.getChannels(install_scope.guild_id)[closure_6];
+          const arr2 = GuildChannelStore.getChannels(install_scope.guild_id)[closure_7];
         }
         return str2;
       }

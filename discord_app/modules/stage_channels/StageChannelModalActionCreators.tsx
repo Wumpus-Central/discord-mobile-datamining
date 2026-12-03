@@ -1,14 +1,14 @@
-// === Module 7899: StageChannelModalActionCreators ===
+// === Module 7903: StageChannelModalActionCreators ===
 
-// Module 7899 (StageChannelModalActionCreators)
-import SelectedChannelActionCreatorsDefault from "SelectedChannelActionCreators" /* 5980 */;
-import StageChannelActionCreatorExtrasAll from "StageChannelActionCreatorExtras" /* 7900 */;
+// Module 7903 (StageChannelModalActionCreators)
+import SelectedChannelActionCreatorsDefault from "SelectedChannelActionCreators" /* 5982 */;
+import StageChannelActionCreatorExtrasAll from "StageChannelActionCreatorExtras" /* 7904 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
-import ApplicationStreamingStore from "ApplicationStreamingStore" /* 5730 */;
-import ChannelStore from "ChannelStore" /* 5000 */;
-import GuildStore from "GuildStore" /* 5022 */;
-import PermissionStore from "PermissionStore" /* 5083 */;
-import SelectedChannelStore from "SelectedChannelStore" /* 5054 */;
+import ApplicationStreamingStore from "ApplicationStreamingStore" /* 5732 */;
+import ChannelStore from "ChannelStore" /* 5003 */;
+import GuildStore from "GuildStore" /* 5025 */;
+import PermissionStore from "PermissionStore" /* 5086 */;
+import SelectedChannelStore from "SelectedChannelStore" /* 5057 */;
 
 const require = fn;
 let closure_10 = async function _connectOrLurkStage(arg0) {
@@ -22,7 +22,7 @@ let closure_10 = async function _connectOrLurkStage(arg0) {
       const obj2 = { value, done: true };
       return obj2;
     } else {
-      return { value: "JSON", done: "JSON" };
+      return { value: "JSON", done: null };
     }
   } else {
     try {
@@ -199,15 +199,15 @@ function connectAndOpen(channel) {
     const obj = require("shouldShowVoiceChannelChangeConfirmation");
   }
   if (result) {
-    result = flag2(7900).showChannelChangeConfirmationAlert(channel, () => {
+    result = flag2(7904).showChannelChangeConfirmationAlert(channel, () => {
       connectAndOpen(closure_0, flag, flag2, true);
     });
-    const obj2 = flag2(7900);
+    const obj2 = flag2(7904);
   }
   if (!result) {
     if (connectToStage(channel, flag)) {
-      flag2(7900).navigateToStage(channel, voiceChannelId);
-      const obj3 = flag2(7900);
+      flag2(7904).navigateToStage(channel, voiceChannelId);
+      const obj3 = flag2(7904);
     }
   }
 }

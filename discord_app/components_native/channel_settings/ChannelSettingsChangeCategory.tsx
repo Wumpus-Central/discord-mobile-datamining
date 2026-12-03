@@ -1,32 +1,32 @@
-// === Module 19391: ChannelSettingsChangeCategory ===
+// === Module 19759: ChannelSettingsChangeCategory ===
 
-// Module 19391 (ChannelSettingsChangeCategory)
+// Module 19759 (ChannelSettingsChangeCategory)
 import _modDef38 from "module_38" /* 38 */;
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1112 */;
-import AlertActionCreatorsDefault from "AlertActionCreators" /* 5577 */;
-import Stack_Stack from "Stack/Stack" /* 5669 */;
-import Text_Text from "Text/Text" /* 5670 */;
-import useChannelName from "useChannelName" /* 5766 */;
-import GuildActionCreatorsDefault from "GuildActionCreators" /* 6539 */;
-import TableRow from "TableRow" /* 6756 */;
-import TableRowGroup from "TableRowGroup" /* 6847 */;
-import Form from "Form" /* 8143 */;
+import AlertActionCreatorsDefault from "AlertActionCreators" /* 5579 */;
+import Stack_Stack from "Stack/Stack" /* 5671 */;
+import Text_Text from "Text/Text" /* 5672 */;
+import useChannelName from "useChannelName" /* 5768 */;
+import GuildActionCreatorsDefault from "GuildActionCreators" /* 6541 */;
+import TableRow from "TableRow" /* 6759 */;
+import TableRowGroup from "TableRowGroup" /* 6850 */;
+import Form from "Form" /* 8147 */;
 import _slicedToArray from "module_32" /* 32 */;
 import _toArray from "_toArray" /* 717 */;
 import noop from "module_19" /* 19 */;
-import ChannelStore from "ChannelStore" /* 5000 */;
-import GuildCategoryStore from "GuildCategoryStore" /* 7512 */;
-import GuildStore from "GuildStore" /* 5022 */;
-import PermissionStore from "PermissionStore" /* 5083 */;
-import RelationshipStore from "RelationshipStore" /* 5093 */;
+import ChannelStore from "ChannelStore" /* 5003 */;
+import GuildCategoryStore from "GuildCategoryStore" /* 7515 */;
+import GuildStore from "GuildStore" /* 5025 */;
+import PermissionStore from "PermissionStore" /* 5086 */;
+import RelationshipStore from "RelationshipStore" /* 5096 */;
 import UserStore from "UserStore" /* 1388 */;
 
 require = fn;
 const Permissions = fn(1071).Permissions;
 const jsxProd = fn(21);
 ({ jsx: map1, jsxs: closure_14 } = jsxProd);
-const createStyles = fn(5151);
+const createStyles = fn(5154);
 let obj2 = { screenContainer: { flex: 1, backgroundColor: nativeDefault.colors.BACKGROUND_BASE_LOWER, paddingTop: nativeDefault.space.PX_16 }, stackPadding: null };
 let obj3 = { flex: 1, backgroundColor: nativeDefault.colors.BACKGROUND_BASE_LOWER, paddingTop: nativeDefault.space.PX_16 };
 obj2.stackPadding = { paddingHorizontal: nativeDefault.modules.mobile.TABLE_ROW_PADDING };
@@ -275,7 +275,7 @@ prototype["render"] = function render() {
   obj.children = gesture(Stack_Stack.Stack, obj2);
   return state(Form.Form, obj);
 };
-ChannelSettingsChangeCategory.contextType = fn(5212).ThemeContext;
+ChannelSettingsChangeCategory.contextType = fn(5215).ThemeContext;
 const size = fn(2);
 let result = size.fileFinishedImporting("components_native/channel_settings/ChannelSettingsChangeCategory.tsx");
 
@@ -284,9 +284,9 @@ export default function ConnectedChannelSettingsChangeCategory(channelId) {
   items = [ChannelStore];
   const channel = channelId(504).useStateFromStores(items, () => ChannelStore.getChannel(channelId));
   const obj = channelId(504);
-  const navigation = channelId(1503).useNavigation();
-  const obj2 = channelId(1503);
-  const appChannelBotUserId = channelId(11922).useAppChannelBotUserId(channel);
+  const navigation = channelId(1504).useNavigation();
+  const obj2 = channelId(1504);
+  const appChannelBotUserId = channelId(11924).useAppChannelBotUserId(channel);
   _modDef38(null != channel, "ConnectedChannelSettingsChangeCategory: channel cannot be undefined");
   return closure_13(ChannelSettingsChangeCategory, { channel, navigation, appChannelBotUserId });
 };

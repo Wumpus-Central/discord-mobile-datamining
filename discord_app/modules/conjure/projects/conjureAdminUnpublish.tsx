@@ -1,16 +1,16 @@
-// === Module 18784: conjureAdminUnpublish ===
+// === Module 19153: conjureAdminUnpublish ===
 
-// Module 18784 (conjureAdminUnpublish)
-import conjureAppInServer from "conjureAppInServer" /* 7747 */;
+// Module 19153 (conjureAdminUnpublish)
+import conjureAppInServer from "conjureAppInServer" /* 7749 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import noop from "module_19" /* 19 */;
-import ApplicationStore from "ApplicationStore" /* 2167 */;
-import UserProfileStore from "UserProfileStore" /* 7748 */;
-import GuildChannelStore from "GuildChannelStore" /* 5081 */;
-import GuildStore from "GuildStore" /* 5022 */;
-import PermissionStore from "PermissionStore" /* 5083 */;
+import ApplicationStore from "ApplicationStore" /* 2168 */;
+import UserProfileStore from "UserProfileStore" /* 7750 */;
+import GuildChannelStore from "GuildChannelStore" /* 5084 */;
+import GuildStore from "GuildStore" /* 5025 */;
+import PermissionStore from "PermissionStore" /* 5086 */;
 import UserStore from "UserStore" /* 1388 */;
-import ConjureProjectStore from "ConjureProjectStore" /* 5335 */;
+import ConjureProjectStore from "ConjureProjectStore" /* 5338 */;
 
 const require = globalThis.__r;
 
@@ -71,7 +71,7 @@ let closure_13 = async function _loadConjureAdminUnpublishLookup(arg0) {
       const obj2 = { value, done: true };
       return obj2;
     } else {
-      return { value: "JSON", done: "JSON" };
+      return { value: "JSON", done: null };
     }
   } else {
     try {
@@ -102,7 +102,7 @@ let closure_13 = async function _loadConjureAdminUnpublishLookup(arg0) {
         return obj;
       }
       c1 = 3;
-      return { value: "JSON", done: "JSON" };
+      return { value: "JSON", done: null };
     } catch (tmp10) {
       c1 = tmp;
       throw tmp10;
@@ -132,7 +132,7 @@ let closure_15 = async function _loadBotServers(arg0) {
   }
   return value;
 };
-const isProjectOwner = fn(5335).isProjectOwner;
+const isProjectOwner = fn(5338).isProjectOwner;
 const size = fn(2);
 let result = size.fileFinishedImporting("modules/conjure/projects/conjureAdminUnpublish.tsx");
 

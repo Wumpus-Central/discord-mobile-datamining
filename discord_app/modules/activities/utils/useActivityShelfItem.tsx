@@ -1,21 +1,21 @@
-// === Module 12776: useActivityShelfItem ===
+// === Module 12769: useActivityShelfItem ===
 
-// Module 12776 (useActivityShelfItem)
+// Module 12769 (useActivityShelfItem)
 import PlatformUtils from "PlatformUtils" /* 1380 */;
-import Server from "Server" /* 2120 */;
-import embeddedActivityLocationUtils from "embeddedActivityLocationUtils" /* 5072 */;
-import useAnalyticsLocationsDefault from "useAnalyticsLocations" /* 7566 */;
-import useGetOrFetchApplications from "useGetOrFetchApplications" /* 7572 */;
-import ApplicationFlagUtils from "ApplicationFlagUtils" /* 7801 */;
-import leaveEmbeddedActivity from "leaveEmbeddedActivity" /* 9805 */;
-import getPlatformDefault from "getPlatform" /* 11991 */;
-import useEmbeddedActivityBackgroundDefault from "useEmbeddedActivityBackground" /* 12777 */;
-import getPreviewVideoAssetUrlDefault from "getPreviewVideoAssetUrl" /* 12778 */;
-import useEmbeddedAppsForChannelDefault from "useEmbeddedAppsForChannel" /* 12779 */;
-import useCurrentEmbeddedActivityDefault from "useCurrentEmbeddedActivity" /* 12780 */;
-import useCurrentEmbeddedApplicationDefault from "useCurrentEmbeddedApplication" /* 12781 */;
+import Server from "Server" /* 2121 */;
+import embeddedActivityLocationUtils from "embeddedActivityLocationUtils" /* 5075 */;
+import useAnalyticsLocationsDefault from "useAnalyticsLocations" /* 7569 */;
+import useGetOrFetchApplications from "useGetOrFetchApplications" /* 7575 */;
+import ApplicationFlagUtils from "ApplicationFlagUtils" /* 7806 */;
+import leaveEmbeddedActivity from "leaveEmbeddedActivity" /* 9806 */;
+import getPlatformDefault from "getPlatform" /* 11993 */;
+import useEmbeddedActivityBackgroundDefault from "useEmbeddedActivityBackground" /* 12770 */;
+import getPreviewVideoAssetUrlDefault from "getPreviewVideoAssetUrl" /* 12771 */;
+import useEmbeddedAppsForChannelDefault from "useEmbeddedAppsForChannel" /* 12772 */;
+import useCurrentEmbeddedActivityDefault from "useCurrentEmbeddedActivity" /* 12773 */;
+import useCurrentEmbeddedApplicationDefault from "useCurrentEmbeddedApplication" /* 12774 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
-import EmbeddedActivitiesStore from "EmbeddedActivitiesStore" /* 4999 */;
+import EmbeddedActivitiesStore from "EmbeddedActivitiesStore" /* 5002 */;
 
 require = fn;
 function useActivityAction(applicationId) {
@@ -97,7 +97,7 @@ function useOnActivityItemSelected(arg0) {
           const obj2 = { value, done: true };
           return obj2;
         } else {
-          return { value: "JSON", done: "JSON" };
+          return { value: "JSON", done: null };
         }
       } else {
         try {
@@ -147,7 +147,7 @@ function useOnActivityItemSelected(arg0) {
               }
             }
             dependencyMap = 3;
-            return { value: "JSON", done: "JSON" };
+            return { value: "JSON", done: null };
           }
         } catch (tmp22) {
           dependencyMap = tmp;
@@ -167,7 +167,7 @@ function useOnActivityItemSelected(arg0) {
           const obj2 = { value, done: true };
           return obj2;
         } else {
-          return { value: "JSON", done: "JSON" };
+          return { value: "JSON", done: null };
         }
       } else {
         try {
@@ -230,7 +230,7 @@ function useOnActivityItemSelected(arg0) {
             return obj;
           }
           dependencyMap = 3;
-          return { value: "JSON", done: "JSON" };
+          return { value: "JSON", done: null };
         } catch (tmp24) {
           dependencyMap = tmp;
           throw tmp24;
@@ -252,7 +252,7 @@ function useOnActivityItemSelected(arg0) {
     }) : undefined;
   }
 }
-const STAFF_RELEASE_PHASES = fn(2147).STAFF_RELEASE_PHASES;
+const STAFF_RELEASE_PHASES = fn(2148).STAFF_RELEASE_PHASES;
 const ApplicationFlags = fn(1071).ApplicationFlags;
 const ActivityAction = { START: 0, [0]: "START", JOIN: 1, [1]: "JOIN", LEAVE: 2, [2]: "LEAVE" };
 const size = fn(2);

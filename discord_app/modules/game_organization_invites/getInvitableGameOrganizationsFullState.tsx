@@ -1,9 +1,9 @@
-// === Module 11899: getInvitableGameOrganizationsFullState ===
+// === Module 11901: getInvitableGameOrganizationsFullState ===
 
-// Module 11899 (getInvitableGameOrganizationsFullState)
+// Module 11901 (getInvitableGameOrganizationsFullState)
 import util from "util" /* 1112 */;
-import _modDef2706 from "module_2706" /* 2706 */;
-import isGameOrganizationFullDefault from "isGameOrganizationFull" /* 11337 */;
+import _modDef2707 from "module_2707" /* 2707 */;
+import isGameOrganizationFullDefault from "isGameOrganizationFull" /* 11341 */;
 import _slicedToArray from "module_32" /* 32 */;
 
 require = fn;
@@ -41,7 +41,7 @@ export function getGameOrganizationFullSubLabel(data) {
     str = "other";
   }
   obj.displayNoun = str;
-  return intl.formatToPlainString(_modDef2706.xuM052, obj);
+  return intl.formatToPlainString(_modDef2707.xuM052, obj);
 }
 export function getInvitableGameOrganizationsFullSubLabel(kind) {
   kind = kind.kind;
@@ -57,10 +57,10 @@ export function getInvitableGameOrganizationsFullSubLabel(kind) {
         str2 = "other";
       }
       obj.displayNoun = str2;
-      return intl2.formatToPlainString(_modDef2706.xuM052, obj);
+      return intl2.formatToPlainString(_modDef2707.xuM052, obj);
     } else if ("all_full" === kind) {
       const intl = util.intl;
-      return intl.string(_modDef2706.bY80Jh);
+      return intl.string(_modDef2707.bY80Jh);
     }
   }
 }

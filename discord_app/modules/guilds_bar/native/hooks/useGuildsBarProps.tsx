@@ -1,21 +1,21 @@
-// === Module 18263: useGuildsBarProps ===
+// === Module 18646: useGuildsBarProps ===
 
-// Module 18263 (useGuildsBarProps)
-import useWindowDimensions from "useWindowDimensions" /* 1497 */;
-import GuildsBarFooterWrapperDefault from "GuildsBarFooterWrapper" /* 18317 */;
+// Module 18646 (useGuildsBarProps)
+import useWindowDimensions from "useWindowDimensions" /* 1498 */;
+import GuildsBarFooterWrapperDefault from "GuildsBarFooterWrapper" /* 18700 */;
 import noop from "module_19" /* 19 */;
-import GatewayConnectionStore from "GatewayConnectionStore" /* 5724 */;
-import LurkingStore from "LurkingStore" /* 5084 */;
-import MessageRequestStore from "MessageRequestStore" /* 5342 */;
-import SpamMessageRequestStore from "SpamMessageRequestStore" /* 5343 */;
-import GeoRestrictedGuildStore from "GeoRestrictedGuildStore" /* 15359 */;
-import GuildAvailabilityStore from "GuildAvailabilityStore" /* 6005 */;
-import GuildMemberStore from "GuildMemberStore" /* 5063 */;
-import GuildStore from "GuildStore" /* 5022 */;
-import PrivateChannelReadStateStore from "PrivateChannelReadStateStore" /* 15367 */;
-import SelectedGuildStore from "SelectedGuildStore" /* 5184 */;
-import SortedGuildStore from "SortedGuildStore" /* 6003 */;
-import GuildsBarDnDStore from "GuildsBarDnDStore" /* 18256 */;
+import GatewayConnectionStore from "GatewayConnectionStore" /* 5726 */;
+import LurkingStore from "LurkingStore" /* 5087 */;
+import MessageRequestStore from "MessageRequestStore" /* 5345 */;
+import SpamMessageRequestStore from "SpamMessageRequestStore" /* 5346 */;
+import GeoRestrictedGuildStore from "GeoRestrictedGuildStore" /* 15407 */;
+import GuildAvailabilityStore from "GuildAvailabilityStore" /* 6007 */;
+import GuildMemberStore from "GuildMemberStore" /* 5066 */;
+import GuildStore from "GuildStore" /* 5025 */;
+import PrivateChannelReadStateStore from "PrivateChannelReadStateStore" /* 15415 */;
+import SelectedGuildStore from "SelectedGuildStore" /* 5187 */;
+import SortedGuildStore from "SortedGuildStore" /* 6005 */;
+import GuildsBarDnDStore from "GuildsBarDnDStore" /* 18639 */;
 
 const require = globalThis.__r;
 
@@ -75,8 +75,8 @@ function isAnchorIdEqual(arg0, arg1, arg2) {
   }
   return tmp;
 }
-const GuildsNodeType = fn(6003).GuildsNodeType;
-const GuildsBarConstants = fn(17903);
+const GuildsNodeType = fn(6005).GuildsNodeType;
+const GuildsBarConstants = fn(17958);
 ({ FastListRenderSections: closure_17, useGuildWrapperSize: closure_18 } = GuildsBarConstants);
 const jsx = fn(21).jsx;
 let closure_21 = { MESSAGES: "section-messages", FAVORITES: "section-favorites", PENDING_JOIN_REQUESTS: "section-pending-join-requests", LURKING_GUILDS: "section-lurking-guilds", GUEST_GUILDS: "section-guest-guilds", UNREAD_PRIVATE_CHANNELS: "section-private-channels", CHECKPOINT_INTRO: "section-checkpoint-intro", SEPARATOR: "section-separator", GUILDS: "section-guilds" };
@@ -469,26 +469,26 @@ export default function useGuildsBarProps(arg0) {
         const obj = {
           children: items1.map((item) => {
             if ("unavailable-guilds" === item) {
-              return pendingFolderNode(closure_1_1(18318), {}, item);
+              return pendingFolderNode(closure_1_1(18701), {}, item);
             } else if ("empty-nux" === item) {
-              return pendingFolderNode(closure_1_1(18319), {}, item);
+              return pendingFolderNode(closure_1_1(18702), {}, item);
             } else if ("waterwheels" === item) {
-              return pendingFolderNode(closure_1_1(18320), {}, item);
+              return pendingFolderNode(closure_1_1(18703), {}, item);
             } else if ("create-join-guild" === item) {
-              return pendingFolderNode(closure_1_1(18321), {}, item);
+              return pendingFolderNode(closure_1_1(18704), {}, item);
             }
           })
         };
         return jsx(GuildsBarFooterWrapperDefault, {
           children: items1.map((item) => {
             if ("unavailable-guilds" === item) {
-              return pendingFolderNode(closure_1_1(18318), {}, item);
+              return pendingFolderNode(closure_1_1(18701), {}, item);
             } else if ("empty-nux" === item) {
-              return pendingFolderNode(closure_1_1(18319), {}, item);
+              return pendingFolderNode(closure_1_1(18702), {}, item);
             } else if ("waterwheels" === item) {
-              return pendingFolderNode(closure_1_1(18320), {}, item);
+              return pendingFolderNode(closure_1_1(18703), {}, item);
             } else if ("create-join-guild" === item) {
-              return pendingFolderNode(closure_1_1(18321), {}, item);
+              return pendingFolderNode(closure_1_1(18704), {}, item);
             }
           })
         });

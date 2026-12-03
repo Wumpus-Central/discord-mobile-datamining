@@ -1,11 +1,11 @@
-// === Module 8907: ForwardModalUtils ===
+// === Module 8910: ForwardModalUtils ===
 
-// Module 8907 (ForwardModalUtils)
-import asyncRequireImpl from "asyncRequireImpl" /* 2122 */;
-import useAlertStore from "useAlertStore" /* 5592 */;
-import ModalActionCreatorsDefault from "ModalActionCreators" /* 5717 */;
-import ForwardingAnalyticsUtils from "ForwardingAnalyticsUtils" /* 8908 */;
-import showSearchableDestinationListModalDefault from "showSearchableDestinationListModal" /* 8909 */;
+// Module 8910 (ForwardModalUtils)
+import asyncRequireImpl from "asyncRequireImpl" /* 2123 */;
+import useAlertStore from "useAlertStore" /* 5594 */;
+import ModalActionCreatorsDefault from "ModalActionCreators" /* 5719 */;
+import ForwardingAnalyticsUtils from "ForwardingAnalyticsUtils" /* 8911 */;
+import showSearchableDestinationListModalDefault from "showSearchableDestinationListModal" /* 8912 */;
 import noop from "module_19" /* 19 */;
 
 const require = globalThis.__r;
@@ -24,7 +24,7 @@ export function openForwardModal(arg0) {
   }
   ({ forwardOptions, customSendHandler } = arg0);
   ForwardingAnalyticsUtils.trackForwardStart(message.channel_id, message.id, source);
-  showSearchableDestinationListModalDefault(asyncRequireImpl(8910, dependencyMap.paths), { message, initialSelectedDestinations, forwardOptions, source, customSendHandler }, c5);
+  showSearchableDestinationListModalDefault(asyncRequireImpl(8913, dependencyMap.paths), { message, initialSelectedDestinations, forwardOptions, source, customSendHandler }, c5);
 }
 export function closeForwardModal() {
   ModalActionCreatorsDefault.popWithKey(c5);

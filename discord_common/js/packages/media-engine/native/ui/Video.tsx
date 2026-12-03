@@ -1,7 +1,7 @@
-// === Module 5388: Video ===
+// === Module 5391: Video ===
 
-// Module 5388 (Video)
-import DirectVideoDefault from "DirectVideo" /* 5389 */;
+// Module 5391 (Video)
+import DirectVideoDefault from "DirectVideo" /* 5392 */;
 import size from "module_2" /* 2 */;
 
 class Video {

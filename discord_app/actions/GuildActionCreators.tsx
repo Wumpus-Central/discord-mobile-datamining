@@ -1,28 +1,28 @@
-// === Module 6539: GuildActionCreators ===
+// === Module 6541: GuildActionCreators ===
 
-// Module 6539 (GuildActionCreators)
+// Module 6541 (GuildActionCreators)
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import router_utils from "router_utils" /* 1098 */;
 import util from "util" /* 1112 */;
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1257 */;
 import discord_common_AnalyticsUtils from "discord_common/AnalyticsUtils" /* 1265 */;
 import HTTPUtils from "HTTPUtils" /* 1286 */;
-import AlertActionCreatorsDefault from "AlertActionCreators" /* 5577 */;
-import AgeGateUtils from "AgeGateUtils" /* 5812 */;
-import TrackedHTTPUtilsDefault from "TrackedHTTPUtils" /* 5822 */;
-import SpoilerChannelUtils from "SpoilerChannelUtils" /* 5839 */;
-import GuildTemplateTooltipActionCreatorsDefault from "GuildTemplateTooltipActionCreators" /* 7931 */;
-import LurkerActionCreators from "LurkerActionCreators" /* 14798 */;
-import getPreviousSafeRouteForNsfwReturnDefault from "getPreviousSafeRouteForNsfwReturn" /* 14869 */;
+import AlertActionCreatorsDefault from "AlertActionCreators" /* 5579 */;
+import AgeGateUtils from "AgeGateUtils" /* 5814 */;
+import TrackedHTTPUtilsDefault from "TrackedHTTPUtils" /* 5824 */;
+import SpoilerChannelUtils from "SpoilerChannelUtils" /* 5841 */;
+import GuildTemplateTooltipActionCreatorsDefault from "GuildTemplateTooltipActionCreators" /* 7935 */;
+import LurkerActionCreators from "LurkerActionCreators" /* 14841 */;
+import getPreviousSafeRouteForNsfwReturnDefault from "getPreviousSafeRouteForNsfwReturn" /* 14918 */;
 import _objectWithoutProperties from "_objectWithoutProperties" /* 109 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
-import BulkBanStore from "BulkBanStore" /* 6540 */;
+import BulkBanStore from "BulkBanStore" /* 6542 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
-import ExpandedGuildFolderStore from "ExpandedGuildFolderStore" /* 6004 */;
-import GuildChannelStore from "GuildChannelStore" /* 5081 */;
-import GuildStore from "GuildStore" /* 5022 */;
-import SelectedChannelStore from "SelectedChannelStore" /* 5054 */;
-import SelectedGuildStore from "SelectedGuildStore" /* 5184 */;
+import ExpandedGuildFolderStore from "ExpandedGuildFolderStore" /* 6006 */;
+import GuildChannelStore from "GuildChannelStore" /* 5084 */;
+import GuildStore from "GuildStore" /* 5025 */;
+import SelectedChannelStore from "SelectedChannelStore" /* 5057 */;
+import SelectedGuildStore from "SelectedGuildStore" /* 5187 */;
 import UserStore from "UserStore" /* 1388 */;
 
 const require = globalThis.__r;
@@ -51,7 +51,7 @@ let closure_26 = async function _joinGuild(arg0) {
       let obj2 = { value, done: true };
       return obj2;
     } else {
-      return { value: "JSON", done: "JSON" };
+      return { value: "JSON", done: null };
     }
   } else {
     try {
@@ -209,7 +209,7 @@ let closure_26 = async function _joinGuild(arg0) {
                 obj2.title = intl.string(closure_1_0(1112).t.ZZlox4);
                 const intl2 = closure_1_0(1112).intl;
                 obj2.body = intl2.string(closure_1_0(1112).t.ZUEGFn);
-                closure_1_1(5577).show(obj2);
+                closure_1_1(5579).show(obj2);
               })();
               const obj17 = { cause: closure_131_12 };
               const joinGuildRefusedError3 = new closure_132_0(closure_132_3[16]).JoinGuildRefusedError(obj17);
@@ -390,7 +390,7 @@ export default {
           const obj2 = { value, done: true };
           return obj2;
         } else {
-          return { value: "JSON", done: "JSON" };
+          return { value: "JSON", done: null };
         }
       } else {
         try {
@@ -465,7 +465,7 @@ export default {
             return obj;
           } else {
             c5 = 3;
-            return { value: "JSON", done: "JSON" };
+            return { value: "JSON", done: null };
           }
         } catch (tmp36) {
           c5 = tmp;
@@ -571,7 +571,7 @@ export default {
           const obj2 = { value, done: true };
           return obj2;
         } else {
-          return { value: "JSON", done: "JSON" };
+          return { value: "JSON", done: null };
         }
       } else {
         try {
@@ -615,7 +615,7 @@ export default {
             }
             dependencyMap = 0;
             c4 = 3;
-            return { value: "JSON", done: "JSON" };
+            return { value: "JSON", done: null };
           }
         } catch (tmp25) {
           closure_2 = tmp25;
@@ -653,7 +653,7 @@ export default {
           const obj2 = { value, done: true };
           return obj2;
         } else {
-          return { value: "JSON", done: "JSON" };
+          return { value: "JSON", done: null };
         }
       } else {
         try {
@@ -691,7 +691,7 @@ export default {
                 obj6 = { primary_color, secondary_color: null, tertiary_color: null };
               }
               obj5.colors = obj6;
-              obj5.permissions = primary_color(5088).NONE;
+              obj5.permissions = primary_color(5091).NONE;
               c6 = 1;
               const HTTP = color(1286).HTTP;
               const request = { url: closure_1_16.GUILD_ROLES(closure_0), oldFormErrors: true, body: obj5, rejectWithError: color(1286).rejectWithMigratedError() };
@@ -703,7 +703,7 @@ export default {
           } else if (1 === tmp7) {
             c6 = 0;
             closure_131_2 = closure_5;
-            const tmp30 = new obj6(4972)(closure_131_2);
+            const tmp30 = new obj6(4975)(closure_131_2);
             throw tmp30;
           } else if (arg0 === 1) {
             c8 = 3;
@@ -723,7 +723,7 @@ export default {
               obj6(572).dispatch(obj10);
               const obj = obj6(572);
             }
-            const result = obj6(7931).checkGuildTemplateDirty(closure_132_0);
+            const result = obj6(7935).checkGuildTemplateDirty(closure_132_0);
             c6 = 0;
             c8 = 3;
             const obj11 = { value: body, done: true };
@@ -762,7 +762,7 @@ export default {
       request.rejectWithError = tmp5(1286).rejectWithMigratedError();
       await HTTP.patch(request);
       closure_128_0 = value;
-      const result = tmp2(7931).checkGuildTemplateDirty(closure_129_0);
+      const result = tmp2(7935).checkGuildTemplateDirty(closure_129_0);
       return closure_128_0;
     })();
   },
@@ -788,7 +788,7 @@ export default {
       const request = { url: closure_1_16.GUILD_CHANNELS(tmp5), body, oldFormErrors: true, rejectWithError: tmp5(1286).rejectWithMigratedError() };
       await HTTP.patch(request);
       closure_128_0 = value;
-      const result = body(7931).checkGuildTemplateDirty(closure_129_0);
+      const result = body(7935).checkGuildTemplateDirty(closure_129_0);
       return closure_128_0;
     })();
   },
@@ -801,7 +801,7 @@ export default {
       const request = { url: closure_1_16.GUILD_ROLES(tmp5), body, oldFormErrors: true, rejectWithError: tmp5(1286).rejectWithMigratedError() };
       await HTTP.patch(request);
       closure_128_0 = value;
-      const result = body(7931).checkGuildTemplateDirty(closure_129_0);
+      const result = body(7935).checkGuildTemplateDirty(closure_129_0);
       return closure_128_0;
     })();
   },
@@ -967,7 +967,7 @@ export default {
           const obj2 = { value, done: true };
           return obj2;
         } else {
-          return { value: "JSON", done: "JSON" };
+          return { value: "JSON", done: null };
         }
       } else {
         try {
@@ -1005,7 +1005,7 @@ export default {
             const obj8 = { type: "GUILD_APPLICATIONS_FETCH_SUCCESS", guildId: closure_129_0, applications: body };
             tmp2(572).dispatch(obj8);
             dependencyMap = 3;
-            return { value: "JSON", done: "JSON" };
+            return { value: "JSON", done: null };
           }
         } catch (tmp14) {
           dependencyMap = tmp;
@@ -1032,7 +1032,7 @@ export default {
           const obj2 = { value, done: true };
           return obj2;
         } else {
-          return { value: "JSON", done: "JSON" };
+          return { value: "JSON", done: null };
         }
       } else {
         try {
@@ -1072,7 +1072,7 @@ export default {
             return obj;
           } else {
             v3 = 3;
-            return { value: "JSON", done: "JSON" };
+            return { value: "JSON", done: null };
           }
         } catch (tmp9) {
           v3 = tmp;
@@ -1096,7 +1096,7 @@ export default {
           const obj2 = { value, done: true };
           return obj2;
         } else {
-          return { value: "JSON", done: "JSON" };
+          return { value: "JSON", done: null };
         }
       } else {
         try {
@@ -1147,7 +1147,7 @@ export default {
             return obj;
           } else {
             v3 = 3;
-            return { value: "JSON", done: "JSON" };
+            return { value: "JSON", done: null };
           }
         } catch (tmp11) {
           v3 = tmp;
@@ -1169,7 +1169,7 @@ export default {
           const obj2 = { value, done: true };
           return obj2;
         } else {
-          return { value: "JSON", done: "JSON" };
+          return { value: "JSON", done: null };
         }
       } else {
         try {
@@ -1205,7 +1205,7 @@ export default {
             return obj;
           } else {
             v3 = 3;
-            return { value: "JSON", done: "JSON" };
+            return { value: "JSON", done: null };
           }
         } catch (tmp5) {
           v3 = tmp;
@@ -1239,7 +1239,7 @@ export default {
           const obj2 = { value, done: true };
           return obj2;
         } else {
-          return { value: "JSON", done: "JSON" };
+          return { value: "JSON", done: null };
         }
       } else {
         try {
@@ -1269,7 +1269,7 @@ export default {
             return obj;
           } else {
             v3 = 3;
-            return { value: "JSON", done: "JSON" };
+            return { value: "JSON", done: null };
           }
         } catch (tmp5) {
           v3 = tmp;
@@ -1292,7 +1292,7 @@ export default {
           const obj2 = { value, done: true };
           return obj2;
         } else {
-          return { value: "JSON", done: "JSON" };
+          return { value: "JSON", done: null };
         }
       } else {
         try {
@@ -1322,7 +1322,7 @@ export default {
             return obj;
           } else {
             v3 = 3;
-            return { value: "JSON", done: "JSON" };
+            return { value: "JSON", done: null };
           }
         } catch (tmp5) {
           v3 = tmp;

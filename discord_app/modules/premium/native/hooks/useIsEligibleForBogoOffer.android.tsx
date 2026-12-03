@@ -2,8 +2,8 @@
 
 // Module 10258 (useIsEligibleForBogoOffer)
 import noop from "module_19" /* 19 */;
-import SubscriptionStore from "SubscriptionStore" /* 2181 */;
-import PromotionsStore from "PromotionsStore" /* 9520 */;
+import SubscriptionStore from "SubscriptionStore" /* 2182 */;
+import PromotionsStore from "PromotionsStore" /* 9523 */;
 
 const require = fn;
 const PremiumTypes = fn(1390).PremiumTypes;
@@ -17,8 +17,8 @@ export function useIsEligibleForBogoOffer() {
   const items1 = [SubscriptionStore];
   const stateFromStores1 = forceUpdate(504).useStateFromStores(items1, () => premiumTypeSubscription.getPremiumTypeSubscription());
   const obj2 = forceUpdate(504);
-  const premiumTrialOffer = forceUpdate(5960).usePremiumTrialOffer();
-  const obj4 = forceUpdate(5960);
+  const premiumTrialOffer = forceUpdate(5962).usePremiumTrialOffer();
+  const obj4 = forceUpdate(5962);
   const premiumDiscountOffer = forceUpdate(10105).usePremiumDiscountOffer();
   const obj5 = forceUpdate(10105);
   const isPaymentsBlocked = forceUpdate(10036).useIsPaymentsBlocked();

@@ -1,9 +1,9 @@
-// === Module 9106: useGuildProfile ===
+// === Module 9109: useGuildProfile ===
 
-// Module 9106 (useGuildProfile)
+// Module 9109 (useGuildProfile)
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import noop from "module_19" /* 19 */;
-import GuildProfileStore from "GuildProfileStore" /* 9105 */;
+import GuildProfileStore from "GuildProfileStore" /* 9108 */;
 
 const require = globalThis.__r;
 
@@ -31,7 +31,7 @@ export function useGuildProfile(guildId) {
         const obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "JSON", done: "JSON" };
+        return { value: "JSON", done: null };
       }
     } else {
       try {

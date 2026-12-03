@@ -1,16 +1,16 @@
-// === Module 20632: handleIncomingURL ===
+// === Module 21002: handleIncomingURL ===
 
-// Module 20632 (handleIncomingURL)
+// Module 21002 (handleIncomingURL)
 import LoggerDefault from "Logger" /* 3 */;
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1257 */;
-import handleSupportedURLDefault from "handleSupportedURL" /* 5928 */;
-import PrivateChannelCallUtils from "PrivateChannelCallUtils" /* 9013 */;
-import TTIAnalyticsUtils from "TTIAnalyticsUtils" /* 9646 */;
-import DeepLinkTypes from "DeepLinkTypes" /* 20631 */;
+import handleSupportedURLDefault from "handleSupportedURL" /* 5930 */;
+import PrivateChannelCallUtils from "PrivateChannelCallUtils" /* 9016 */;
+import TTIAnalyticsUtils from "TTIAnalyticsUtils" /* 9648 */;
+import DeepLinkTypes from "DeepLinkTypes" /* 21001 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
-import ChannelStore from "ChannelStore" /* 5000 */;
-import RTCConnectionStore from "RTCConnectionStore" /* 5361 */;
-import AppStateStore from "AppStateStore" /* 2121 */;
+import ChannelStore from "ChannelStore" /* 5003 */;
+import RTCConnectionStore from "RTCConnectionStore" /* 5364 */;
+import AppStateStore from "AppStateStore" /* 2122 */;
 
 require = fn;
 let closure_11 = async function _handleIncomingURL(arg0) {
@@ -29,7 +29,7 @@ let closure_11 = async function _handleIncomingURL(arg0) {
         const obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "JSON", done: "JSON" };
+        return { value: "JSON", done: null };
       }
     } else {
       try {
@@ -145,17 +145,17 @@ let closure_11 = async function _handleIncomingURL(arg0) {
                     }
                   }
                   c8 = 3;
-                  return { value: "JSON", done: "JSON" };
+                  return { value: "JSON", done: null };
                 } else {
                   const parts = url.split("voice/");
                   if (2 !== parts.length) {
                     c8 = 3;
-                    return { value: "JSON", done: "JSON" };
+                    return { value: "JSON", done: null };
                   } else {
                     const parts1 = parts[1].split("/");
                     if (0 === parts1.length) {
                       c8 = 3;
-                      return { value: "JSON", done: "JSON" };
+                      return { value: "JSON", done: null };
                     } else if ("user" !== parts1[0]) {
                       if ("invite" === parts1[0]) {
                         const obj15 = { payload: null, isAppStartupNavigation: null };

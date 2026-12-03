@@ -1,13 +1,13 @@
-// === Module 19238: MessagesScreen ===
+// === Module 19607: MessagesScreen ===
 
-// Module 19238 (MessagesScreen)
-import MessageSearchResultParserDefault from "MessageSearchResultParser" /* 19201 */;
-import BaseMessagesScreen from "BaseMessagesScreen" /* 19224 */;
+// Module 19607 (MessagesScreen)
+import MessageSearchResultParserDefault from "MessageSearchResultParser" /* 19570 */;
+import BaseMessagesScreen from "BaseMessagesScreen" /* 19593 */;
 import noop from "module_19" /* 19 */;
-import SearchQueryStore from "SearchQueryStore" /* 13064 */;
+import SearchQueryStore from "SearchQueryStore" /* 13057 */;
 
 require = fn;
-const SearchConstants = fn(8995);
+const SearchConstants = fn(8998);
 ({ SEARCH_FILTERS_BY_TAB: hasOwnProperty, SearchFilter: closure_6, SEARCH_PINNED_MESSAGES_LINE_CLAMP: metroImportDefault, SEARCH_MESSAGES_DEFAULT_LINE_CLAMP: closure_8, MESSAGE_PLACEHOLDER_ITEM_SIZE: closure_9, SearchListItemTypes: closure_10 } = SearchConstants);
 const jsx = fn(21).jsx;
 const size = fn(2);

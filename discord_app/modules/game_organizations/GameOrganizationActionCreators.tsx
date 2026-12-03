@@ -1,10 +1,10 @@
-// === Module 15085: GameOrganizationActionCreators ===
+// === Module 15140: GameOrganizationActionCreators ===
 
-// Module 15085 (GameOrganizationActionCreators)
+// Module 15140 (GameOrganizationActionCreators)
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import HTTPUtils from "HTTPUtils" /* 1286 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
-import ApplicationRecord from "ApplicationRecord" /* 2145 */;
+import ApplicationRecord from "ApplicationRecord" /* 2146 */;
 
 require = fn;
 let closure_6 = async function _fetchGameOrganization() {
@@ -22,7 +22,7 @@ let closure_6 = async function _fetchGameOrganization() {
         const obj3 = { value, done: true };
         return obj3;
       } else {
-        return { value: "JSON", done: "JSON" };
+        return { value: "JSON", done: null };
       }
     } else {
       try {
@@ -120,7 +120,7 @@ let closure_7 = async function _fetchLinkableGameOrganizations(arg0) {
       const obj2 = { value, done: true };
       return obj2;
     } else {
-      return { value: "JSON", done: "JSON" };
+      return { value: "JSON", done: null };
     }
   } else {
     try {

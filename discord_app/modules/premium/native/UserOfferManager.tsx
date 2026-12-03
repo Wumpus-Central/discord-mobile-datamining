@@ -1,9 +1,9 @@
-// === Module 20090: UserOfferManager ===
+// === Module 20460: UserOfferManager ===
 
-// Module 20090 (UserOfferManager)
+// Module 20460 (UserOfferManager)
 import UserStore from "UserStore" /* 1388 */;
-import UserOfferStore from "UserOfferStore" /* 5963 */;
-import AutomaticLifecycleManager from "AutomaticLifecycleManager" /* 7519 */;
+import UserOfferStore from "UserOfferStore" /* 5965 */;
+import AutomaticLifecycleManager from "AutomaticLifecycleManager" /* 7522 */;
 
 let require = fn;
 const PaymentGateways = fn(1082).PaymentGateways;
@@ -17,10 +17,9 @@ const prototype = function UserOfferManager() {
   };
   applyArgumentsResult.handlePostConnectionOpen = function handlePostConnectionOpen() {
     currentUser = currentUser.getCurrentUser();
-    const NitroACOMSubscriptionExperiment = applyArgumentsResult(dependencyMap[4]).NitroACOMSubscriptionExperiment;
-    if (NitroACOMSubscriptionExperiment.getConfig({ location: "UserOfferManager.handlePostConnectionOpen" }).enabled) {
-      const obj = { offerId: "t", paymentGatewayOverride: constants.APPLE_ADVANCED_COMMERCE };
-      const tmp4 = obj;
+    if (obj.isIOS()) {
+      const obj2 = { offerId: "t", paymentGatewayOverride: constants.APPLE_ADVANCED_COMMERCE };
+      const tmp4 = obj2;
     }
     let isPremiumResult = null == currentUser || !currentUser.verified;
     if (!isPremiumResult) {
@@ -34,6 +33,7 @@ const prototype = function UserOfferManager() {
       const userOffer = applyArgumentsResult(dependencyMap[6]).fetchUserOffer("MobilePremiumOfferManager", true, tmp4);
       const tmp2Result2 = applyArgumentsResult(dependencyMap[6]);
     }
+    obj = applyArgumentsResult(dependencyMap[4]);
   };
   return applyArgumentsResult;
 }.prototype;

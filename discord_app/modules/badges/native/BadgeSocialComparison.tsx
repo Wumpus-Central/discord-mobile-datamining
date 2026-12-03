@@ -1,19 +1,19 @@
-// === Module 13749: BadgeSocialComparison ===
+// === Module 13789: BadgeSocialComparison ===
 
-// Module 13749 (BadgeSocialComparison)
+// Module 13789 (BadgeSocialComparison)
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1112 */;
-import _modDef1656 from "module_1656" /* 1656 */;
-import StringUtils from "StringUtils" /* 2155 */;
-import Text_Text from "Text/Text" /* 5670 */;
-import FastImageDefault from "FastImage" /* 5864 */;
-import BadgeId from "BadgeId" /* 8675 */;
-import BadgeUtils from "BadgeUtils" /* 13722 */;
-import BadgeArtImageDefault from "BadgeArtImage" /* 13742 */;
-import BadgeUnit from "BadgeUnit" /* 13750 */;
+import _modDef1657 from "module_1657" /* 1657 */;
+import StringUtils from "StringUtils" /* 2156 */;
+import Text_Text from "Text/Text" /* 5672 */;
+import FastImageDefault from "FastImage" /* 5866 */;
+import BadgeId from "BadgeId" /* 8678 */;
+import BadgeUtils from "BadgeUtils" /* 13762 */;
+import BadgeArtImageDefault from "BadgeArtImage" /* 13782 */;
+import BadgeUnit from "BadgeUnit" /* 13790 */;
 import noop from "module_19" /* 19 */;
 import UserStore from "UserStore" /* 1388 */;
-import BadgeDirectoryStore from "BadgeDirectoryStore" /* 8791 */;
+import BadgeDirectoryStore from "BadgeDirectoryStore" /* 8794 */;
 
 require = fn;
 function getActivityStatCount(badge) {
@@ -66,8 +66,8 @@ function EligibleBadgeSocialComparison(arg0) {
   BadgeSocialComparisonTsx1.__closure = items1;
   BadgeSocialComparisonTsx1.__workletHash = 17178513634755;
   BadgeSocialComparisonTsx1.__initData = tmp5;
-  const animatedStyle = require("module_1656").useAnimatedStyle(BadgeSocialComparisonTsx1);
-  const obj2 = require("module_1656");
+  const animatedStyle = require("module_1657").useAnimatedStyle(BadgeSocialComparisonTsx1);
+  const obj2 = require("module_1657");
   const items2 = [UserStore];
   const stateFromStores = require("initialize").useStateFromStores(items2, () => currentUser.getCurrentUser());
   const tmp2Result = require("initialize");
@@ -128,14 +128,14 @@ function EligibleBadgeSocialComparison(arg0) {
         items7[1] = closure_6(closure_10, obj6);
         obj4.children = items7;
         obj3.children = closure_7(View, obj4);
-        tmp13Result = closure_6(_modDef1656.View, obj3);
+        tmp13Result = closure_6(_modDef1657.View, obj3);
       } else {
         tmp13Result = null;
         if (null != getActivityStatCount(viewerBadge)) {
           tmp13Result = null;
         }
       }
-      tmp11 = badge_id === tmp2(8675).BadgeId.GAME_VARIETY || badge_id === tmp2(8675).BadgeId.STREAMING || badge_id === tmp2(8675).BadgeId.GAME_TIME;
+      tmp11 = badge_id === tmp2(8678).BadgeId.GAME_VARIETY || badge_id === tmp2(8678).BadgeId.STREAMING || badge_id === tmp2(8678).BadgeId.GAME_TIME;
     }
   }
   return tmp13Result;
@@ -143,11 +143,11 @@ function EligibleBadgeSocialComparison(arg0) {
 const View = fn(17).View;
 const jsxProd = fn(21);
 ({ jsx: closure_6, jsxs: metroImportDefault } = jsxProd);
-const createStyles = fn(5151);
+const createStyles = fn(5154);
 let obj = { wrapper: { marginBottom: -nativeDefault.space.PX_12 }, comparison: null, card: null, label: null, metric: null, user: null, username: null, avatar: null };
 let obj3 = { marginBottom: -nativeDefault.space.PX_12 };
-obj.comparison = { flexDirection: "row", gap: nativeDefault.space.PX_12, marginHorizontal: nativeDefault.space.PX_8 };
-let obj4 = { flexDirection: "row", gap: nativeDefault.space.PX_12, marginHorizontal: nativeDefault.space.PX_8 };
+obj.comparison = { flexDirection: "row", gap: nativeDefault.space.PX_12 };
+let obj4 = { flexDirection: "row", gap: nativeDefault.space.PX_12 };
 obj.card = { flex: 1, minWidth: 0, alignItems: "center", gap: nativeDefault.space.PX_4, paddingHorizontal: nativeDefault.space.PX_12, paddingVertical: nativeDefault.space.PX_8, borderRadius: nativeDefault.radii.md, backgroundColor: nativeDefault.colors.BACKGROUND_MOD_MUTED };
 obj.label = { width: "100%", alignItems: "center" };
 obj.metric = { textAlign: "center" };

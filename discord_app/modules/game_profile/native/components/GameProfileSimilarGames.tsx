@@ -1,31 +1,32 @@
-// === Module 9472: GameProfileSimilarGames ===
+// === Module 9475: GameProfileSimilarGames ===
 
-// Module 9472 (GameProfileSimilarGames)
+// Module 9475 (GameProfileSimilarGames)
 import nativeDefault from "native" /* 575 */;
-import useWindowDimensionsDefault from "useWindowDimensions" /* 1497 */;
-import GameProfileActionCreatorsDefault from "GameProfileActionCreators" /* 9292 */;
-import GameProfileAnalyticUtils from "GameProfileAnalyticUtils" /* 9297 */;
-import GameProfileSkeleton from "GameProfileSkeleton" /* 9396 */;
-import GameProfileSkeletonCardRowDefault from "GameProfileSkeletonCardRow" /* 9405 */;
-import useSimilarGamesDefault from "useSimilarGames" /* 9473 */;
+import useWindowDimensionsDefault from "useWindowDimensions" /* 1498 */;
+import GameProfileActionCreatorsDefault from "GameProfileActionCreators" /* 9295 */;
+import GameProfileAnalyticUtils from "GameProfileAnalyticUtils" /* 9300 */;
+import GameProfileSkeleton from "GameProfileSkeleton" /* 9399 */;
+import GameProfileSkeletonCardRowDefault from "GameProfileSkeletonCardRow" /* 9408 */;
+import useSimilarGamesDefault from "useSimilarGames" /* 9476 */;
 import noop from "module_19" /* 19 */;
 
 const GameProfileSkeletonDefault = GameProfileSkeleton;
 
 require = fn;
 function Spacer() {
-  return <hasOwnProperty style={closure_11().spacer} />;
+  return <hasOwnProperty style={closure_12().spacer} />;
 }
 function ListPadding() {
-  return <hasOwnProperty style={closure_11().listPadding} />;
+  return <hasOwnProperty style={closure_12().listPadding} />;
 }
 get_ActivityIndicator = fn(17);
 ({ Pressable: closure_4, View: hasOwnProperty } = get_ActivityIndicator);
-let closure_6 = fn(9327).MOBILE_GAME_PROFILE_MAX_WIDTH;
+let closure_6 = fn(9330).MOBILE_GAME_PROFILE_MAX_WIDTH;
 const jsx = fn(21).jsx;
 const PX_16 = nativeDefault.space.PX_16;
 const PX_12 = nativeDefault.space.PX_12;
-const createStyles = fn(5151);
+const maintainVisibleContentPosition = { disabled: true };
+const createStyles = fn(5154);
 let obj = { container: { gap: nativeDefault.space.PX_8, marginHorizontal: -1 * nativeDefault.space.PX_16 }, header: null, card: null, spacer: null, listPadding: null, coverArtContainer: null, coverArt: null, skeletonCards: null, skeletonArtwork: null };
 let obj3 = { gap: nativeDefault.space.PX_8, marginHorizontal: -1 * nativeDefault.space.PX_16 };
 obj.header = { paddingHorizontal: nativeDefault.space.PX_16 };
@@ -42,13 +43,13 @@ obj.skeletonCards = { paddingHorizontal: nativeDefault.space.PX_16 };
 const obj7 = { paddingHorizontal: nativeDefault.space.PX_16 };
 const merged1 = Object.assign(nativeDefault.shadows.SHADOW_LOW);
 obj.skeletonArtwork = { borderRadius: nativeDefault.radii.sm };
-let closure_11 = createStyles.createStyles(obj);
-let closure_14 = noop.memo(function SimilarGameCard(game) {
+let closure_12 = createStyles.createStyles(obj);
+let closure_15 = noop.memo(function SimilarGameCard(game) {
   game = game.game;
   const trackAction = game.trackAction;
   const cardWidth = game.cardWidth;
   let shouldOpenGameProfile;
-  const tmp = closure_11();
+  const tmp = closure_12();
   let obj = { gameId: game.id, source: game(shouldOpenGameProfile[7]).GameProfileSources.SimilarGames };
   const tmp2Result = trackAction(shouldOpenGameProfile[6])(obj);
   shouldOpenGameProfile = tmp2Result.shouldOpenGameProfile;
@@ -106,37 +107,37 @@ let closure_14 = noop.memo(function SimilarGameCard(game) {
     const obj = { similarGameId: game.id };
   }, items)} accessibilityRole="button" accessibilityLabel={null}>{null}</closure_4>;
 });
-let closure_15 = noop.memo(function GameProfileSimilarGameSkeleton(animationDelayMs) {
+let closure_16 = noop.memo(function GameProfileSimilarGameSkeleton(animationDelayMs) {
   const cardWidth = animationDelayMs.cardWidth;
   const obj = { animationDelayMs: animationDelayMs.animationDelayMs, style: { width: cardWidth }, children: null };
   const obj2 = { style: null };
-  items = [closure_11().skeletonArtwork, ];
+  items = [closure_12().skeletonArtwork, ];
   const size = { width: cardWidth, height: cardWidth / 0.75 };
   items[1] = size;
   obj2.style = items;
   obj.children = jsx(GameProfileSkeletonDefault, { style: null });
   return jsx(GameProfileSkeleton.GameProfileSkeletonContainer, { animationDelayMs: animationDelayMs.animationDelayMs, style: { width: cardWidth }, children: null });
 });
-let closure_16 = noop.memo(function GameProfileSimilarGamesSkeleton(cardWidth) {
+let closure_17 = noop.memo(function GameProfileSimilarGamesSkeleton(cardWidth) {
   cardWidth = cardWidth.cardWidth;
-  const tmp = closure_11();
+  const tmp = closure_12();
   const obj = { style: tmp.container, headerStyle: tmp.header, showViewAllSkeleton: false, skeletonTitleWidth: 124, children: null };
-  const obj2 = { contentContainerStyle: tmp.skeletonCards, children: Array.from({ length: 4 }, (arg0, key) => <closure_15 key={key} animationDelayMs={key * GameProfileSkeleton.SKELETON_CARD_ANIMATION_DELAY_MS} cardWidth={cardWidth} />) };
-  obj.children = jsx(GameProfileSkeletonCardRowDefault, { contentContainerStyle: tmp.skeletonCards, children: Array.from({ length: 4 }, (arg0, key) => <closure_15 key={key} animationDelayMs={key * GameProfileSkeleton.SKELETON_CARD_ANIMATION_DELAY_MS} cardWidth={cardWidth} />) });
-  return jsx(cardWidth(9395).GameProfileSectionSkeleton, { style: tmp.container, headerStyle: tmp.header, showViewAllSkeleton: false, skeletonTitleWidth: 124, children: null });
+  const obj2 = { contentContainerStyle: tmp.skeletonCards, children: Array.from({ length: 4 }, (arg0, key) => <closure_16 key={key} animationDelayMs={key * GameProfileSkeleton.SKELETON_CARD_ANIMATION_DELAY_MS} cardWidth={cardWidth} />) };
+  obj.children = jsx(GameProfileSkeletonCardRowDefault, { contentContainerStyle: tmp.skeletonCards, children: Array.from({ length: 4 }, (arg0, key) => <closure_16 key={key} animationDelayMs={key * GameProfileSkeleton.SKELETON_CARD_ANIMATION_DELAY_MS} cardWidth={cardWidth} />) });
+  return jsx(cardWidth(9398).GameProfileSectionSkeleton, { style: tmp.container, headerStyle: tmp.header, showViewAllSkeleton: false, skeletonTitleWidth: 124, children: null });
 });
 let size = fn(2);
 let result = size.fileFinishedImporting("modules/game_profile/native/components/GameProfileSimilarGames.tsx");
 
 export default function GameProfileSimilarGames(trackAction) {
   trackAction = trackAction.trackAction;
-  const tmp = closure_11();
+  const tmp = closure_12();
   ({ similarGames, isFetching } = useSimilarGamesDefault(trackAction.gameId));
   const result = (Math.min(useWindowDimensionsDefault().width, closure_6) - 2 * PX_16 - 2 * PX_12 - PX_12) / 3;
   importDefault = result;
   if (isFetching) {
     const obj = { cardWidth: result };
-    let tmp7 = <closure_16 cardWidth={result} />;
+    let tmp7 = <closure_17 cardWidth={result} />;
   } else {
     tmp7 = null;
     if (0 !== similarGames.length) {
@@ -146,34 +147,36 @@ export default function GameProfileSimilarGames(trackAction) {
       obj3.title = intl.string(trackAction(1112).t["6rLyQB"]);
       const obj5 = {
         horizontal: true,
-        renderScrollComponent: tmp2(9343),
+        renderScrollComponent: tmp2(9346),
         data: similarGames,
         renderItem(game) {
-              return <closure_14 game={game.item} trackAction={trackAction} cardWidth={cardWidth} />;
+              return <closure_15 game={game.item} trackAction={trackAction} cardWidth={cardWidth} />;
             },
         showsHorizontalScrollIndicator: false,
         ItemSeparatorComponent: Spacer,
         ListHeaderComponent: ListPadding,
         ListFooterComponent: ListPadding,
         decelerationRate: "fast",
-        snapToInterval: result + tmp5
+        snapToInterval: result + tmp5,
+        maintainVisibleContentPosition
       };
-      obj3.children = jsx(trackAction(7526).FlashList, {
+      obj3.children = jsx(trackAction(7529).FlashList, {
         horizontal: true,
-        renderScrollComponent: tmp2(9343),
+        renderScrollComponent: tmp2(9346),
         data: similarGames,
         renderItem(game) {
-              return <closure_14 game={game.item} trackAction={trackAction} cardWidth={cardWidth} />;
+              return <closure_15 game={game.item} trackAction={trackAction} cardWidth={cardWidth} />;
             },
         showsHorizontalScrollIndicator: false,
         ItemSeparatorComponent: Spacer,
         ListHeaderComponent: ListPadding,
         ListFooterComponent: ListPadding,
         decelerationRate: "fast",
-        snapToInterval: result + tmp5
+        snapToInterval: result + tmp5,
+        maintainVisibleContentPosition
       });
-      tmp7 = jsx(tmp2(9395), { style: null, headerStyle: null, title: null, children: null });
-      const tmp2Result = tmp2(9395);
+      tmp7 = jsx(tmp2(9398), { style: null, headerStyle: null, title: null, children: null });
+      const tmp2Result = tmp2(9398);
     }
   }
   return tmp7;

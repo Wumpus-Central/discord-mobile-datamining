@@ -1,6 +1,6 @@
-// === Module 20331: ChangeVanityURLModalStore ===
+// === Module 20701: ChangeVanityURLModalStore ===
 
-// Module 20331 (ChangeVanityURLModalStore)
+// Module 20701 (ChangeVanityURLModalStore)
 import initializeDefault from "initialize" /* 504 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import Constants from "Constants" /* 1071 */;

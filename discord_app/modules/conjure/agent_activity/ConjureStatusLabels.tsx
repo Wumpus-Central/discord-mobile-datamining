@@ -1,9 +1,9 @@
-// === Module 18849: ConjureStatusLabels ===
+// === Module 19218: ConjureStatusLabels ===
 
-// Module 18849 (ConjureStatusLabels)
+// Module 19218 (ConjureStatusLabels)
 import util from "util" /* 1112 */;
-import _modDef4353 from "module_4353" /* 4353 */;
-import ConjureUsageTypes from "ConjureUsageTypes" /* 7761 */;
+import _modDef4356 from "module_4356" /* 4356 */;
+import ConjureUsageTypes from "ConjureUsageTypes" /* 7766 */;
 
 require = fn;
 function thinkingLabel(saving) {
@@ -44,19 +44,19 @@ function thinkingLabel(saving) {
     tmp = "end" !== activity.phase;
   }
   if (flag5) {
-    let xnCAaP = _modDef4353["1jqaAc"];
+    let xnCAaP = _modDef4356["1jqaAc"];
   } else if (flag6) {
-    xnCAaP = _modDef4353.xCdlEF;
+    xnCAaP = _modDef4356.xCdlEF;
   } else if (flag7) {
-    xnCAaP = _modDef4353.Rhx0rn;
+    xnCAaP = _modDef4356.Rhx0rn;
   } else if (flag2) {
-    xnCAaP = _modDef4353.M4KI5F;
+    xnCAaP = _modDef4356.M4KI5F;
   } else if (flag3) {
-    xnCAaP = _modDef4353.j8tmjK;
+    xnCAaP = _modDef4356.j8tmjK;
   } else if (flag4) {
     xnCAaP = items[0];
   } else {
-    const tmp4 = _modDef4353;
+    const tmp4 = _modDef4356;
     if (flag) {
       xnCAaP = tmp4.mKK6wB;
     } else if (compacting) {
@@ -67,7 +67,7 @@ function thinkingLabel(saving) {
   }
   return xnCAaP;
 }
-const items = [_modDef4353["AX+5lk"], _modDef4353.VAU6A7, _modDef4353["1emysd"], _modDef4353.EXHX3L, _modDef4353.ChslmX];
+const items = [_modDef4356["AX+5lk"], _modDef4356.VAU6A7, _modDef4356["1emysd"], _modDef4356.EXHX3L, _modDef4356.ChslmX];
 const size = fn(2);
 const result = size.fileFinishedImporting("modules/conjure/agent_activity/ConjureStatusLabels.tsx");
 
@@ -76,16 +76,16 @@ export const INDICATOR_PASS_STAGGER_MS = 1800;
 export const RECALLING_LINES = items;
 export function isPublishLineSwitch(line, text) {
   const intl = util.intl;
-  let tmp4 = line === intl.string(_modDef4353.xCdlEF);
+  let tmp4 = line === intl.string(_modDef4356.xCdlEF);
   if (!tmp4) {
     const intl2 = util.intl;
-    tmp4 = line === intl2.string(_modDef4353.Rhx0rn);
+    tmp4 = line === intl2.string(_modDef4356.Rhx0rn);
   }
   const intl3 = util.intl;
-  let tmp5 = text === intl3.string(_modDef4353.xCdlEF);
+  let tmp5 = text === intl3.string(_modDef4356.xCdlEF);
   if (!tmp5) {
     const intl4 = util.intl;
-    tmp5 = text === intl4.string(_modDef4353.Rhx0rn);
+    tmp5 = text === intl4.string(_modDef4356.Rhx0rn);
   }
   return tmp4 !== tmp5;
 }
@@ -103,13 +103,13 @@ export function isRecallingLine(current) {
 export function connectionLabel(stateFromStores8) {
   if ("connecting" === stateFromStores8) {
     const intl3 = util.intl;
-    return intl3.string(_modDef4353["ECl+Dx"]);
+    return intl3.string(_modDef4356["ECl+Dx"]);
   } else if ("closed" === stateFromStores8) {
     const intl2 = util.intl;
-    return intl2.string(_modDef4353.mQZSp1);
+    return intl2.string(_modDef4356.mQZSp1);
   } else if ("failed" === stateFromStores8) {
     const intl = util.intl;
-    return intl.string(_modDef4353.xzJSZ6);
+    return intl.string(_modDef4356.xzJSZ6);
   }
 }
 export { thinkingLabel };
@@ -121,8 +121,8 @@ export function runesUsedLabels(projectUsage) {
   const runesFromUsdResult = ConjureUsageTypes.runesFromUsd(projectUsage.cost_usd);
   const obj2 = { text: null, aria: null };
   const intl = util.intl;
-  obj2.text = intl.formatToPlainString(_modDef4353.gMuw5d, { runes: runesFromUsdResult.toLocaleString() });
+  obj2.text = intl.formatToPlainString(_modDef4356.gMuw5d, { runes: runesFromUsdResult.toLocaleString() });
   const intl2 = util.intl;
-  obj2.aria = intl2.formatToPlainString(_modDef4353.Z4LvGa, { runes: runesFromUsdResult, turns: projectUsage.turns });
+  obj2.aria = intl2.formatToPlainString(_modDef4356.Z4LvGa, { runes: runesFromUsdResult, turns: projectUsage.turns });
   return obj2;
 }

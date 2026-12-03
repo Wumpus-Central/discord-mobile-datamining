@@ -1,10 +1,10 @@
-// === Module 6590: MemberVerificationFormStore ===
+// === Module 6592: MemberVerificationFormStore ===
 
-// Module 6590 (MemberVerificationFormStore)
+// Module 6592 (MemberVerificationFormStore)
 import applyDefault from "apply" /* 12 */;
 import initializeDefault from "initialize" /* 504 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
-import MemberVerificationTypes from "MemberVerificationTypes" /* 5187 */;
+import MemberVerificationTypes from "MemberVerificationTypes" /* 5190 */;
 
 require = fn;
 const NO_MEMBER_VERIFICATION_FORM = { version: "", description: "", formFields: [] };

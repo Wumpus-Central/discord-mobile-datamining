@@ -1,8 +1,8 @@
-// === Module 13796: useFPDurationLeft ===
+// === Module 13836: useFPDurationLeft ===
 
-// Module 13796 (useFPDurationLeft)
+// Module 13836 (useFPDurationLeft)
 import util from "util" /* 1112 */;
-import useCountdownDefault from "useCountdown" /* 5957 */;
+import useCountdownDefault from "useCountdown" /* 5959 */;
 import size from "module_2" /* 2 */;
 
 function roundFPCountdownUnits(arg0) {

@@ -1,6 +1,6 @@
-// === Module 12498: ? ===
+// === Module 12491: ? ===
 
-// Module 12498
+// Module 12491
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("../discord_assets/assets/checkpoint/2026/character/rive/tex_outfit_02_trash_toxic.webp.js");

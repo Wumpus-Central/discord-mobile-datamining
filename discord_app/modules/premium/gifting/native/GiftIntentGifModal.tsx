@@ -1,14 +1,14 @@
-// === Module 12150: GiftIntentGifModal ===
+// === Module 12142: GiftIntentGifModal ===
 
-// Module 12150 (GiftIntentGifModal)
+// Module 12142 (GiftIntentGifModal)
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1112 */;
-import ModalActionCreatorsDefault from "ModalActionCreators" /* 5717 */;
-import NavigatorHeader from "NavigatorHeader" /* 6784 */;
+import ModalActionCreatorsDefault from "ModalActionCreators" /* 5719 */;
+import NavigatorHeader from "NavigatorHeader" /* 6787 */;
 import _slicedToArray from "module_32" /* 32 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import noop from "module_19" /* 19 */;
-import ChannelStore from "ChannelStore" /* 5000 */;
+import ChannelStore from "ChannelStore" /* 5003 */;
 
 const require = globalThis.__r;
 
@@ -51,7 +51,7 @@ let closure_13 = async function _sendGiftIntentGif(arg0) {
     obj12.location_stack = items;
     closure_130_1(closure_130_2[12]).track(closure_130_8.GIFT_INTENT_MESSAGE_SENT, obj12);
     c4 = 3;
-    return { value: "JSON", done: "JSON" };
+    return { value: "JSON", done: null };
   }
   const id = closure_129_0.id;
   await closure_130_1(closure_130_2[10]).sendMessage(id, closure_130_1(closure_130_2[11]).parse(closure_129_0, closure_129_3.url), true, { location: closure_130_9.GIFTING });
@@ -170,10 +170,10 @@ function GiftIntentGifModalBody(channelId) {
 }
 const View = fn(17).View;
 const AnalyticEvents = fn(1071).AnalyticEvents;
-const MessageSendLocation = fn(5156).MessageSendLocation;
+const MessageSendLocation = fn(5159).MessageSendLocation;
 const jsxProd = fn(21);
 ({ jsx: closure_10, jsxs: closure_11 } = jsxProd);
-const createStyles = fn(5151);
+const createStyles = fn(5154);
 let obj2 = { container: { flex: 1, backgroundColor: nativeDefault.colors.BACKGROUND_BASE_LOW }, messageContainer: null, pickerContainer: null, footer: null };
 let obj3 = { flex: 1, backgroundColor: nativeDefault.colors.BACKGROUND_BASE_LOW };
 obj2.messageContainer = { paddingHorizontal: nativeDefault.space.PX_16, paddingBottom: nativeDefault.space.PX_8 };

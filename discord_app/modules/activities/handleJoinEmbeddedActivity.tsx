@@ -1,12 +1,12 @@
-// === Module 12004: handleJoinEmbeddedActivity ===
+// === Module 12006: handleJoinEmbeddedActivity ===
 
-// Module 12004 (handleJoinEmbeddedActivity)
+// Module 12006 (handleJoinEmbeddedActivity)
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
-import ApplicationStore from "ApplicationStore" /* 2167 */;
-import ChannelStore from "ChannelStore" /* 5000 */;
-import SelectedChannelStore from "SelectedChannelStore" /* 5054 */;
+import ApplicationStore from "ApplicationStore" /* 2168 */;
+import ChannelStore from "ChannelStore" /* 5003 */;
+import SelectedChannelStore from "SelectedChannelStore" /* 5057 */;
 import UserStore from "UserStore" /* 1388 */;
-import EmbeddedActivitiesStore from "EmbeddedActivitiesStore" /* 4999 */;
+import EmbeddedActivitiesStore from "EmbeddedActivitiesStore" /* 5002 */;
 
 const require = globalThis.__r;
 
@@ -22,7 +22,7 @@ let closure_10 = async function _handleJoinEmbeddedActivityInternal(arg0) {
       const obj2 = { value, done: true };
       return obj2;
     } else {
-      return { value: "JSON", done: "JSON" };
+      return { value: "JSON", done: null };
     }
   } else {
     try {
@@ -212,7 +212,7 @@ let closure_10 = async function _handleJoinEmbeddedActivityInternal(arg0) {
     }
   }
 };
-let closure_9 = fn(2147).SUPPORTED_ACTIVITY_IN_TEXT_CHANNEL_TYPES;
+let closure_9 = fn(2148).SUPPORTED_ACTIVITY_IN_TEXT_CHANNEL_TYPES;
 const size = fn(2);
 let result = size.fileFinishedImporting("modules/activities/handleJoinEmbeddedActivity.tsx");
 

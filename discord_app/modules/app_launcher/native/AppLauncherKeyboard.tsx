@@ -1,21 +1,21 @@
-// === Module 12754: AppLauncherKeyboard ===
+// === Module 12747: AppLauncherKeyboard ===
 
-// Module 12754 (AppLauncherKeyboard)
+// Module 12747 (AppLauncherKeyboard)
 import nativeDefault from "native" /* 575 */;
 import PlatformUtils from "PlatformUtils" /* 1380 */;
-import KeyboardUIStore from "KeyboardUIStore" /* 1501 */;
-import MetaQuestUtils from "MetaQuestUtils" /* 1628 */;
-import KeyboardTypes from "KeyboardTypes" /* 1629 */;
-import native from "native" /* 5212 */;
-import AppAnalyticsUtils from "AppAnalyticsUtils" /* 5533 */;
-import setAccessibilityFocus from "setAccessibilityFocus" /* 5663 */;
-import BottomSheetModal from "BottomSheetModal" /* 6895 */;
-import useKeyboardActionSheetHeightDefault from "useKeyboardActionSheetHeight" /* 11454 */;
-import useAppLauncherOnboardingContentDefault from "useAppLauncherOnboardingContent" /* 12756 */;
-import completeAppLauncherOnboardingDefault from "completeAppLauncherOnboarding" /* 12765 */;
-import AppLauncherOnboardingLayerDefault from "AppLauncherOnboardingLayer" /* 12766 */;
-import PortalKeyboardBottomSheetDefault from "PortalKeyboardBottomSheet" /* 12800 */;
-import AppLauncherNavigatorDefault from "AppLauncherNavigator" /* 12803 */;
+import KeyboardUIStore from "KeyboardUIStore" /* 1502 */;
+import MetaQuestUtils from "MetaQuestUtils" /* 1629 */;
+import KeyboardTypes from "KeyboardTypes" /* 1630 */;
+import native from "native" /* 5215 */;
+import AppAnalyticsUtils from "AppAnalyticsUtils" /* 5535 */;
+import setAccessibilityFocus from "setAccessibilityFocus" /* 5665 */;
+import BottomSheetModal from "BottomSheetModal" /* 6898 */;
+import useKeyboardActionSheetHeightDefault from "useKeyboardActionSheetHeight" /* 11458 */;
+import useAppLauncherOnboardingContentDefault from "useAppLauncherOnboardingContent" /* 12749 */;
+import completeAppLauncherOnboardingDefault from "completeAppLauncherOnboarding" /* 12758 */;
+import AppLauncherOnboardingLayerDefault from "AppLauncherOnboardingLayer" /* 12759 */;
+import PortalKeyboardBottomSheetDefault from "PortalKeyboardBottomSheet" /* 12793 */;
+import AppLauncherNavigatorDefault from "AppLauncherNavigator" /* 12796 */;
 import noop from "module_19" /* 19 */;
 
 const require = globalThis.__r;
@@ -23,11 +23,11 @@ const require = globalThis.__r;
 require = fn;
 const View = fn(17).View;
 const AnalyticEvents = fn(1071).AnalyticEvents;
-const ContentDismissActionType = fn(4997).ContentDismissActionType;
-const KEYBOARD_ANIMATION_CONFIG = fn(12755).KEYBOARD_ANIMATION_CONFIG;
+const ContentDismissActionType = fn(5000).ContentDismissActionType;
+const KEYBOARD_ANIMATION_CONFIG = fn(12748).KEYBOARD_ANIMATION_CONFIG;
 const jsxProd = fn(21);
 ({ jsx: closure_8, Fragment: closure_9, jsxs: closure_10 } = jsxProd);
-const createStyles = fn(5151);
+const createStyles = fn(5154);
 let obj = { onboardingRoundingView: { borderTopLeftRadius: nativeDefault.radii.sm, borderTopRightRadius: nativeDefault.radii.sm }, onboardingHeader: null, onboardingNavigatorContent: null };
 let obj3 = { borderTopLeftRadius: nativeDefault.radii.sm, borderTopRightRadius: nativeDefault.radii.sm };
 obj.onboardingHeader = { borderWidth: 2, borderBottomWidth: 0, borderColor: nativeDefault.colors.BACKGROUND_BRAND, borderBottomColor: "transparent", borderTopLeftRadius: nativeDefault.radii.sm, borderTopRightRadius: nativeDefault.radii.sm };
@@ -65,9 +65,9 @@ export default noop.memo(function AppLauncherKeyboard(context) {
   onboardingNavigatorContent = null != visibleContent;
   let obj3 = require("useIsScreenReaderEnabled");
   let obj4 = { channelId: context.channel.id };
-  const sharedValue = require("module_1656").useSharedValue(-1);
-  let obj5 = require("module_1656");
-  const sharedValue1 = require("module_1656").useSharedValue(0);
+  const sharedValue = require("module_1657").useSharedValue(-1);
+  let obj5 = require("module_1657");
+  const sharedValue1 = require("module_1657").useSharedValue(0);
   const ref2 = transitionState.useRef(null);
   items = [ref2];
   const callback = transitionState.useCallback(() => {
@@ -91,7 +91,7 @@ export default noop.memo(function AppLauncherKeyboard(context) {
   const effect = transitionState.useEffect(() => {
     callback1(sharedValue.get(), onboardingNavigatorContent);
   }, items1);
-  let obj6 = require("module_1656");
+  let obj6 = require("module_1657");
   const items2 = [ref2, sharedValue];
   _require = undefined;
   [tmp16, tmp17] = items2;
@@ -104,7 +104,7 @@ export default noop.memo(function AppLauncherKeyboard(context) {
   AppLauncherKeyboardTsx1.__closure = items3;
   AppLauncherKeyboardTsx1.__workletHash = 14642690748519;
   AppLauncherKeyboardTsx1.__initData = tmp16;
-  const items4 = [callback1, require("module_1709").scheduleOnRN, callback1, onboardingNavigatorContent];
+  const items4 = [callback1, require("module_1710").scheduleOnRN, callback1, onboardingNavigatorContent];
   _require = undefined;
   importDefault = undefined;
   dependencyMap = undefined;
@@ -124,7 +124,7 @@ export default noop.memo(function AppLauncherKeyboard(context) {
   AppLauncherKeyboardTsx2.__closure = items5;
   AppLauncherKeyboardTsx2.__workletHash = 335137472657;
   AppLauncherKeyboardTsx2.__initData = tmp18;
-  const animatedReaction = require("module_1656").useAnimatedReaction(AppLauncherKeyboardTsx1, AppLauncherKeyboardTsx2);
+  const animatedReaction = require("module_1657").useAnimatedReaction(AppLauncherKeyboardTsx1, AppLauncherKeyboardTsx2);
   const items6 = [transitionState];
   const layoutEffect = obj2.useLayoutEffect(() => {
     if (transitionState === native.TransitionStates.YEETED) {
@@ -160,20 +160,20 @@ export default noop.memo(function AppLauncherKeyboard(context) {
         let trackWithMetadata = require;
         let APP_LAUNCHER_EXPANDED = dependencyMap;
         if (arg2 === BottomSheetModal.ANIMATION_SOURCE.KEYBOARD) {
-          let current = trackWithMetadata(11959).AppLauncherBottomSheetExpandReason.KEYBOARD;
-        } else if (arg2 === trackWithMetadata(6895).ANIMATION_SOURCE.GESTURE) {
-          current = trackWithMetadata(11959).AppLauncherBottomSheetExpandReason.GESTURE;
-        } else if (arg2 !== trackWithMetadata(6895).ANIMATION_SOURCE.USER) {
-          current = trackWithMetadata(11959).AppLauncherBottomSheetExpandReason.OTHER;
+          let current = trackWithMetadata(11961).AppLauncherBottomSheetExpandReason.KEYBOARD;
+        } else if (arg2 === trackWithMetadata(6898).ANIMATION_SOURCE.GESTURE) {
+          current = trackWithMetadata(11961).AppLauncherBottomSheetExpandReason.GESTURE;
+        } else if (arg2 !== trackWithMetadata(6898).ANIMATION_SOURCE.USER) {
+          current = trackWithMetadata(11961).AppLauncherBottomSheetExpandReason.OTHER;
         } else {
           current = ref1.current;
         }
-        trackWithMetadata = trackWithMetadata(5533).trackWithMetadata;
+        trackWithMetadata = trackWithMetadata(5535).trackWithMetadata;
         APP_LAUNCHER_EXPANDED = AnalyticEvents.APP_LAUNCHER_EXPANDED;
         const obj = { reason: current };
         trackWithMetadata(APP_LAUNCHER_EXPANDED, obj);
         ref1.current = undefined;
-        const trackWithMetadataResult = trackWithMetadata(5533);
+        const trackWithMetadataResult = trackWithMetadata(5535);
       }
     }
   }, items8);
@@ -211,10 +211,10 @@ export default noop.memo(function AppLauncherKeyboard(context) {
     obj3 = MetaQuestUtils;
   }, items9);
   const obj8 = { ref: ref2, animationConfigs, animatedIndex: sharedValue, animatedPosition: sharedValue1, chatInputRef, forceMaxHeight: null, enablePanDownToClose: null, onAnimate: null, onClose: null, transitionState: null, backdropComponent: null, disableHeaderRoundingAnimation: null, roundingViewStyle: null, headerStyle: null, isAppsKeyboard: true, rendersHandle: null, width: null, children: null };
-  let obj7 = require("module_1656");
+  let obj7 = require("module_1657");
   if (!isScreenReaderEnabled) {
-    isScreenReaderEnabled = tmp(1628).isMetaQuest();
-    const tmpResult = tmp(1628);
+    isScreenReaderEnabled = tmp(1629).isMetaQuest();
+    const tmpResult = tmp(1629);
   }
   obj8.forceMaxHeight = isScreenReaderEnabled;
   const tmp7Result = PortalKeyboardBottomSheetDefault;
@@ -225,7 +225,7 @@ export default noop.memo(function AppLauncherKeyboard(context) {
   obj8.backdropComponent = callback2;
   let tmp29 = onboardingNavigatorContent;
   if (!onboardingNavigatorContent) {
-    tmp29 = entrypoint === tmp(11960).AppLauncherEntrypoint.VOICE;
+    tmp29 = entrypoint === tmp(11962).AppLauncherEntrypoint.VOICE;
   }
   obj8.disableHeaderRoundingAnimation = tmp29;
   let onboardingRoundingView = onboardingNavigatorContent;

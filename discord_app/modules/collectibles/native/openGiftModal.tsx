@@ -1,8 +1,8 @@
-// === Module 13639: openGiftModal ===
+// === Module 13664: openGiftModal ===
 
-// Module 13639 (openGiftModal)
-import asyncRequireImpl from "asyncRequireImpl" /* 2122 */;
-import ModalActionCreatorsDefault from "ModalActionCreators" /* 5717 */;
+// Module 13664 (openGiftModal)
+import asyncRequireImpl from "asyncRequireImpl" /* 2123 */;
+import ModalActionCreatorsDefault from "ModalActionCreators" /* 5719 */;
 import size from "module_2" /* 2 */;
 
 let c3 = "Shop Gift Modal";
@@ -11,7 +11,7 @@ const result = size.fileFinishedImporting("modules/collectibles/native/openGiftM
 export const ShopGiftModalKey = "Shop Gift Modal";
 export function openShopGiftModal(items1) {
   ({ navigationParams, skuId, analyticsLocations, lockedRecipientUser, onGiftModalDismiss, giftingOrigin } = items1);
-  ModalActionCreatorsDefault.pushLazy(asyncRequireImpl(13640, dependencyMap.paths), { skuId, analyticsLocations, lockedRecipientUser, onGiftModalDismiss, giftingOrigin }, c3, navigationParams);
+  ModalActionCreatorsDefault.pushLazy(asyncRequireImpl(13665, dependencyMap.paths), { skuId, analyticsLocations, lockedRecipientUser, onGiftModalDismiss, giftingOrigin }, c3, navigationParams);
 }
 export function closeShopGiftModal() {
   ModalActionCreatorsDefault.popWithKey(c3);

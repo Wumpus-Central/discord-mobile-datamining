@@ -3,16 +3,16 @@
 // Module 10512 (InviteSuggestionsStore)
 import initializeDefault from "initialize" /* 504 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
-import InviteTargetTypes from "InviteTargetTypes" /* 5782 */;
-import autocompleter_sortByMatchScoreDefault from "autocompleter/sortByMatchScore" /* 6537 */;
+import InviteTargetTypes from "InviteTargetTypes" /* 5784 */;
+import autocompleter_sortByMatchScoreDefault from "autocompleter/sortByMatchScore" /* 6539 */;
 import InstantInviteUtils from "InstantInviteUtils" /* 10501 */;
-import QuickSwitcherStore from "QuickSwitcherStore" /* 8914 */;
-import UserAffinitiesV2Store from "UserAffinitiesV2Store" /* 8521 */;
-import ChannelStore from "ChannelStore" /* 5000 */;
-import GuildMemberRequesterStore from "GuildMemberRequesterStore" /* 5991 */;
-import GuildMemberStore from "GuildMemberStore" /* 5063 */;
-import PermissionStore from "PermissionStore" /* 5083 */;
-import RelationshipStore from "RelationshipStore" /* 5093 */;
+import QuickSwitcherStore from "QuickSwitcherStore" /* 8917 */;
+import UserAffinitiesV2Store from "UserAffinitiesV2Store" /* 8524 */;
+import ChannelStore from "ChannelStore" /* 5003 */;
+import GuildMemberRequesterStore from "GuildMemberRequesterStore" /* 5993 */;
+import GuildMemberStore from "GuildMemberStore" /* 5066 */;
+import PermissionStore from "PermissionStore" /* 5086 */;
+import RelationshipStore from "RelationshipStore" /* 5096 */;
 
 require = fn;
 function compareRowsByMatchScore(score, score2) {
@@ -102,7 +102,7 @@ const inviteSuggestionsStore = new InviteSuggestionsStore(DispatcherDefault, {
         continue;
       }
       set1 = new Set();
-      if (inviteTargetType === set1(5782).InviteTargetTypes.EMBEDDED_APPLICATION) {
+      if (inviteTargetType === set1(5784).InviteTargetTypes.EMBEDDED_APPLICATION) {
         channelHistory = channelHistory.getChannelHistory();
         const mapped = channelHistory.map((item) => channel.getChannel(item));
         const found = mapped.filter(tmp9(1256).isNotNullish);
@@ -163,7 +163,7 @@ const inviteSuggestionsStore = new InviteSuggestionsStore(DispatcherDefault, {
         continue;
       }
       set1 = new Set();
-      if (inviteTargetType === set1(5782).InviteTargetTypes.EMBEDDED_APPLICATION) {
+      if (inviteTargetType === set1(5784).InviteTargetTypes.EMBEDDED_APPLICATION) {
         channelHistory = channelHistory.getChannelHistory();
         const mapped = channelHistory.map((item) => channel.getChannel(item));
         const found = mapped.filter(tmp9(1256).isNotNullish);
@@ -217,7 +217,7 @@ const inviteSuggestionsStore = new InviteSuggestionsStore(DispatcherDefault, {
         continue;
       }
       set1 = new Set();
-      if (inviteTargetType === set1(5782).InviteTargetTypes.EMBEDDED_APPLICATION) {
+      if (inviteTargetType === set1(5784).InviteTargetTypes.EMBEDDED_APPLICATION) {
         channelHistory = channelHistory.getChannelHistory();
         const mapped = channelHistory.map((item) => channel.getChannel(item));
         const found = mapped.filter(tmp9(1256).isNotNullish);
@@ -278,7 +278,7 @@ const inviteSuggestionsStore = new InviteSuggestionsStore(DispatcherDefault, {
             continue;
           }
           set1 = new Set();
-          if (inviteTargetType === set1(5782).InviteTargetTypes.EMBEDDED_APPLICATION) {
+          if (inviteTargetType === set1(5784).InviteTargetTypes.EMBEDDED_APPLICATION) {
             channelHistory = channelHistory.getChannelHistory();
             const mapped = channelHistory.map((item) => channel.getChannel(item));
             const found = mapped.filter(tmp9(1256).isNotNullish);
@@ -311,7 +311,7 @@ const inviteSuggestionsStore = new InviteSuggestionsStore(DispatcherDefault, {
             continue;
           }
           set1 = new Set();
-          if (inviteTargetType === set1(5782).InviteTargetTypes.EMBEDDED_APPLICATION) {
+          if (inviteTargetType === set1(5784).InviteTargetTypes.EMBEDDED_APPLICATION) {
             channelHistory = channelHistory.getChannelHistory();
             const mapped = channelHistory.map((item) => channel.getChannel(item));
             const found = mapped.filter(tmp9(1256).isNotNullish);

@@ -1,20 +1,20 @@
-// === Module 7520: NotificationSettingsModalActionCreators ===
+// === Module 7523: NotificationSettingsModalActionCreators ===
 
-// Module 7520 (NotificationSettingsModalActionCreators)
+// Module 7523 (NotificationSettingsModalActionCreators)
 import SnowflakeUtilsDefault from "SnowflakeUtils" /* 11 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import util from "util" /* 1112 */;
-import shared from "shared" /* 5158 */;
-import NotificationSettingsUtils from "NotificationSettingsUtils" /* 7515 */;
-import UserGuildSettingsManagerDefault from "UserGuildSettingsManager" /* 7517 */;
+import shared from "shared" /* 5161 */;
+import NotificationSettingsUtils from "NotificationSettingsUtils" /* 7518 */;
+import UserGuildSettingsManagerDefault from "UserGuildSettingsManager" /* 7520 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
-import UserGuildSettingsStore from "UserGuildSettingsStore" /* 6006 */;
+import UserGuildSettingsStore from "UserGuildSettingsStore" /* 6008 */;
 
 const require = globalThis.__r;
 
 require = fn;
 const Endpoints = fn(1071).Endpoints;
-fn(5096).NotificationSettingsUpdateType;
+fn(5099).NotificationSettingsUpdateType;
 const constants = fn(1081).ChannelNotificationSettingsFlags;
 const size = fn(2);
 let result = size.fileFinishedImporting("actions/NotificationSettingsModalActionCreators.tsx");
@@ -135,7 +135,7 @@ export default {
           const obj3 = { value, done: true };
           return obj3;
         } else {
-          return { value: "JSON", done: "JSON" };
+          return { value: "JSON", done: null };
         }
       } else {
         try {
@@ -190,7 +190,7 @@ export default {
             return obj;
           } else {
             c3 = 3;
-            return { value: "JSON", done: "JSON" };
+            return { value: "JSON", done: null };
           }
         } catch (tmp11) {
           c3 = tmp;

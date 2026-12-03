@@ -1,6 +1,6 @@
-// === Module 13289: useGuildBoostPurchaseHandler ===
+// === Module 13284: useGuildBoostPurchaseHandler ===
 
-// Module 13289 (useGuildBoostPurchaseHandler)
+// Module 13284 (useGuildBoostPurchaseHandler)
 import LoggerDefault from "Logger" /* 3 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import noop from "module_19" /* 19 */;
@@ -27,7 +27,7 @@ export default function useGuildBoostPurchaseHandler(arg0) {
         let obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "JSON", done: "JSON" };
+        return { value: "JSON", done: null };
       }
     } else {
       try {
@@ -77,9 +77,9 @@ export default function useGuildBoostPurchaseHandler(arg0) {
           const obj5 = { value, done: true };
           return obj5;
         } else {
-          args(5999).closeApplyBoostModal();
+          args(6001).closeApplyBoostModal();
           c4 = 3;
-          return { value: "JSON", done: "JSON" };
+          return { value: "JSON", done: null };
         }
       } catch (tmp10) {
         c4 = tmp;

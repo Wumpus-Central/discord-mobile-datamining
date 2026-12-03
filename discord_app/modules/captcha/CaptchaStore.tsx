@@ -1,9 +1,9 @@
-// === Module 5903: CaptchaStore ===
+// === Module 5905: CaptchaStore ===
 
-// Module 5903 (CaptchaStore)
+// Module 5905 (CaptchaStore)
 import ReactBatchUpdates from "ReactBatchUpdates" /* 1264 */;
-import MonitoringAgentDefault from "MonitoringAgent" /* 5904 */;
-import MetricEvents from "MetricEvents" /* 5909 */;
+import MonitoringAgentDefault from "MonitoringAgent" /* 5906 */;
+import MetricEvents from "MetricEvents" /* 5911 */;
 import _slicedToArray from "module_32" /* 32 */;
 
 const require = globalThis.__r;

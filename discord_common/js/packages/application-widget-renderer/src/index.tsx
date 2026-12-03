@@ -1,7 +1,7 @@
-// === Module 14710: resolvedValuesFromUserApplicationIdentityProfile ===
+// === Module 14753: resolvedValuesFromUserApplicationIdentityProfile ===
 
-// Module 14710 (resolvedValuesFromUserApplicationIdentityProfile)
-import discord_common_resolvedValuesFromUserApplicationIdentityProfile from "discord_common/resolvedValuesFromUserApplicationIdentityProfile" /* 14751 */;
+// Module 14753 (resolvedValuesFromUserApplicationIdentityProfile)
+import discord_common_resolvedValuesFromUserApplicationIdentityProfile from "discord_common/resolvedValuesFromUserApplicationIdentityProfile" /* 14794 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;

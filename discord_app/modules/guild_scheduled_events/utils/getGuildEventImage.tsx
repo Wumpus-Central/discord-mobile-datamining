@@ -1,8 +1,8 @@
-// === Module 9156: getGuildEventImage ===
+// === Module 9159: getGuildEventImage ===
 
-// Module 9156 (getGuildEventImage)
+// Module 9159 (getGuildEventImage)
 import Constants from "Constants" /* 1071 */;
-import ImageLoaderUtils from "ImageLoaderUtils" /* 1449 */;
+import ImageLoaderUtils from "ImageLoaderUtils" /* 1450 */;
 import size from "module_2" /* 2 */;
 
 const Endpoints = Constants.Endpoints;

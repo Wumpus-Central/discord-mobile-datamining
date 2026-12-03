@@ -1,9 +1,9 @@
-// === Module 11832: useExplicitMediaAttachmentsForMessage ===
+// === Module 11834: useExplicitMediaAttachmentsForMessage ===
 
-// Module 11832 (useExplicitMediaAttachmentsForMessage)
-import ObscuredMediaUtils from "ObscuredMediaUtils" /* 8550 */;
-import ExplicitMediaRedactionModels from "ExplicitMediaRedactionModels" /* 8555 */;
-import MessageStore from "MessageStore" /* 6074 */;
+// Module 11834 (useExplicitMediaAttachmentsForMessage)
+import ObscuredMediaUtils from "ObscuredMediaUtils" /* 8553 */;
+import ExplicitMediaRedactionModels from "ExplicitMediaRedactionModels" /* 8558 */;
+import MessageStore from "MessageStore" /* 6076 */;
 
 const require = globalThis.__r;
 

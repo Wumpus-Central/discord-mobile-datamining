@@ -1,24 +1,24 @@
-// === Module 17902: MainTabs ===
+// === Module 17957: MainTabs ===
 
-// Module 17902 (MainTabs)
+// Module 17957 (MainTabs)
 import nativeDefault from "native" /* 575 */;
-import native from "native" /* 5212 */;
-import useColorThemeBackgroundDefault from "useColorThemeBackground" /* 5323 */;
-import useToken from "useToken" /* 5661 */;
-import useActiveTheme from "useActiveTheme" /* 8991 */;
+import native from "native" /* 5215 */;
+import useColorThemeBackgroundDefault from "useColorThemeBackground" /* 5326 */;
+import useToken from "useToken" /* 5663 */;
+import useActiveTheme from "useActiveTheme" /* 8994 */;
 import ThemedGradientDefault from "ThemedGradient" /* 10392 */;
-import useAppFrameDefault from "useAppFrame" /* 17904 */;
-import MainTabsNavigatorPanelDefault from "MainTabsNavigatorPanel" /* 17905 */;
-import AccountSwitcherRailDefault from "AccountSwitcherRail" /* 19264 */;
+import useAppFrameDefault from "useAppFrame" /* 11723 */;
+import MainTabsNavigatorPanelDefault from "MainTabsNavigatorPanel" /* 17959 */;
+import AccountSwitcherRailDefault from "AccountSwitcherRail" /* 19633 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
 get_ActivityIndicator = fn(17);
 ({ StyleSheet: c3, View: closure_4 } = get_ActivityIndicator);
-const GUILD_LIST_WIDTH = fn(17903).GUILD_LIST_WIDTH;
+const GUILD_LIST_WIDTH = fn(17958).GUILD_LIST_WIDTH;
 const jsxProd = fn(21);
 ({ jsx: closure_6, jsxs: metroImportDefault } = jsxProd);
-const createStyles = fn(5151);
+const createStyles = fn(5154);
 let closure_8 = createStyles.createStyles((paddingLeft, paddingRight, top, marginTop) => {
   const obj = { container: { flex: 1, backgroundColor: nativeDefault.colors.BACKGROUND_BASE_LOWER, paddingLeft, paddingRight }, content: { flex: 1 }, edgeToEdgeContent: { marginTop: -marginTop, paddingTop: marginTop }, gradient: { top: marginTop }, gapCover: null, frameBorderClip: null, frameBorderOffset: null };
   const rect = { position: "absolute", top: 0, left: GUILD_LIST_WIDTH, right: -marginTop, height: nativeDefault.radii.md + marginTop, borderTopWidth: marginTop, borderRightWidth: marginTop, borderTopRightRadius: nativeDefault.radii.md + marginTop, borderColor: nativeDefault.colors.BACKGROUND_BASE_LOWEST };

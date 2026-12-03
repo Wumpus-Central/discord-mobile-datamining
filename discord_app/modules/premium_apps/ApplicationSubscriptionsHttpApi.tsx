@@ -1,8 +1,8 @@
-// === Module 12008: ApplicationSubscriptionsHttpApi ===
+// === Module 12010: ApplicationSubscriptionsHttpApi ===
 
-// Module 12008 (ApplicationSubscriptionsHttpApi)
+// Module 12010 (ApplicationSubscriptionsHttpApi)
 import DispatcherDefault from "Dispatcher" /* 572 */;
-import APIErrorDefault from "APIError" /* 5824 */;
+import APIErrorDefault from "APIError" /* 5826 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 
 const require = globalThis.__r;

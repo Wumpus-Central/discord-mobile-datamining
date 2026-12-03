@@ -1,9 +1,9 @@
-// === Module 6701: TextWarningIcon ===
+// === Module 6704: TextWarningIcon ===
 
-// Module 6701 (TextWarningIcon)
+// Module 6704 (TextWarningIcon)
 import nativeDefault from "native" /* 575 */;
-import BaseIconImage from "BaseIconImage" /* 5863 */;
-import _mod6671 from "module_6671" /* 6671 */;
+import BaseIconImage from "BaseIconImage" /* 5865 */;
+import _mod6674 from "module_6674" /* 6674 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
@@ -18,5 +18,5 @@ export function TextWarningIcon(color) {
   }
   const merged = Object.assign(color, Object.assign({ style: 0, color: 0 }));
   const merged1 = Object.assign(merged);
-  return jsx(BaseIconImage.BaseIconImage, { source: _mod6671, color: INTERACTIVE_ICON_DEFAULT, style: color.style });
+  return jsx(BaseIconImage.BaseIconImage, { source: _mod6674, color: INTERACTIVE_ICON_DEFAULT, style: color.style });
 }

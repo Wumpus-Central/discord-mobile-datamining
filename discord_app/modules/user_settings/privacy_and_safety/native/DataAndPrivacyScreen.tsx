@@ -1,14 +1,14 @@
-// === Module 17749: DataAndPrivacyScreen ===
+// === Module 17806: DataAndPrivacyScreen ===
 
-// Module 17749 (DataAndPrivacyScreen)
+// Module 17806 (DataAndPrivacyScreen)
 import util from "util" /* 1112 */;
-import SecureFramesUtils from "SecureFramesUtils" /* 9233 */;
-import SettingBuilders from "SettingBuilders" /* 11617 */;
+import SecureFramesUtils from "SecureFramesUtils" /* 9236 */;
+import SettingBuilders from "SettingBuilders" /* 11619 */;
 import noop from "module_19" /* 19 */;
-import ConsentStore from "ConsentStore" /* 5820 */;
+import ConsentStore from "ConsentStore" /* 5822 */;
 
 require = fn;
-const MobileUserSettings = fn(8375).MobileUserSettings;
+const MobileUserSettings = fn(8379).MobileUserSettings;
 const Constants = fn(1071);
 ({ HelpdeskArticles: closure_6, UserSettingsSections: metroImportDefault } = Constants);
 const jsxProd = fn(21);
@@ -17,19 +17,19 @@ const size = fn(2);
 const result = size.fileFinishedImporting("modules/user_settings/privacy_and_safety/native/DataAndPrivacyScreen.tsx");
 
 export default function DataAndPrivacySettings() {
-  stackNavigation = stackNavigation(1503).useStackNavigation();
+  stackNavigation = stackNavigation(1504).useStackNavigation();
   closure_129_0 = stackNavigation;
-  let obj = stackNavigation(1503);
-  const pinotDataPrivacySections = stackNavigation(17741).usePinotDataPrivacySections();
-  let obj2 = stackNavigation(17741);
+  let obj = stackNavigation(1504);
+  const pinotDataPrivacySections = stackNavigation(17798).usePinotDataPrivacySections();
+  let obj2 = stackNavigation(17798);
   let obj4 = { settings: null, subLabel: null };
   items = [MobileUserSettings.USE_DATA_TO_IMPROVE_DISCORD];
   obj4.settings = items;
-  const isProfilePrivacyLocked = stackNavigation(16495).useIsProfilePrivacyLocked();
+  const isProfilePrivacyLocked = stackNavigation(16550).useIsProfilePrivacyLocked();
   let intl = stackNavigation(1112).intl;
   const obj5 = { helpdeskArticle: null };
-  let obj3 = stackNavigation(16495);
-  obj5.helpdeskArticle = items1(2190).getArticleURL(constants.DATA_PRIVACY_CONTROLS);
+  let obj3 = stackNavigation(16550);
+  obj5.helpdeskArticle = items1(2191).getArticleURL(constants.DATA_PRIVACY_CONTROLS);
   obj4.subLabel = intl.format(stackNavigation(1112).t["igTSG/"], obj5);
   items1 = [obj4, , , ];
   const obj7 = { settings: null, subLabel: null };
@@ -37,8 +37,8 @@ export default function DataAndPrivacySettings() {
   obj7.settings = items2;
   let intl2 = stackNavigation(1112).intl;
   const obj8 = { helpdeskArticle: null };
-  let obj6 = items1(2190);
-  obj8.helpdeskArticle = items1(2190).getArticleURL(constants.DATA_USED_FOR_RECOMMENDED);
+  let obj6 = items1(2191);
+  obj8.helpdeskArticle = items1(2191).getArticleURL(constants.DATA_USED_FOR_RECOMMENDED);
   obj7.subLabel = intl2.format(stackNavigation(1112).t["eQL/Mr"], obj8);
   items1[1] = obj7;
   const obj10 = { settings: null, subLabel: null };
@@ -46,8 +46,8 @@ export default function DataAndPrivacySettings() {
   obj10.settings = items3;
   let intl3 = stackNavigation(1112).intl;
   const obj11 = { helpdeskArticle: null };
-  const obj9 = items1(2190);
-  obj11.helpdeskArticle = items1(2190).getArticleURL(constants.QUESTS_PRIVACY_CONTROLS);
+  const obj9 = items1(2191);
+  obj11.helpdeskArticle = items1(2191).getArticleURL(constants.QUESTS_PRIVACY_CONTROLS);
   obj10.subLabel = intl3.format(stackNavigation(1112).t.cf9mvV, obj11);
   items1[2] = obj10;
   const obj13 = { settings: null, subLabel: null };
@@ -55,8 +55,8 @@ export default function DataAndPrivacySettings() {
   obj13.settings = items4;
   let intl4 = stackNavigation(1112).intl;
   const obj14 = { helpdeskArticle: null };
-  const obj12 = items1(2190);
-  obj14.helpdeskArticle = items1(2190).getArticleURL(constants.QUESTS_PRIVACY_CONTROLS);
+  const obj12 = items1(2191);
+  obj14.helpdeskArticle = items1(2191).getArticleURL(constants.QUESTS_PRIVACY_CONTROLS);
   obj13.subLabel = intl4.format(stackNavigation(1112).t["2QFDU/"], obj14);
   items1[3] = obj13;
   HermesBuiltin.arraySpread(pinotDataPrivacySections, 4);
@@ -67,13 +67,13 @@ export default function DataAndPrivacySettings() {
   obj16.settings = items5;
   const intl6 = stackNavigation(1112).intl;
   const obj17 = { helpdeskArticle: null };
-  const obj15 = items1(2190);
-  obj17.helpdeskArticle = items1(2190).getArticleURL(constants.GDPR_REQUEST_DATA);
+  const obj15 = items1(2191);
+  obj17.helpdeskArticle = items1(2191).getArticleURL(constants.GDPR_REQUEST_DATA);
   obj16.subLabel = intl6.format(stackNavigation(1112).t.P3kNfr, obj17);
   items1.push(obj16);
   let tmp10;
   if (isProfilePrivacyLocked) {
-    tmp10 = closure_8(tmp(16493).ProfilePrivacyNotice, {});
+    tmp10 = closure_8(tmp(16548).ProfilePrivacyNotice, {});
   }
   const obj19 = { label: tmp10, settings: null, subLabel: null };
   const items6 = [MobileUserSettings.PROFILE_PRIVACY];
@@ -91,11 +91,11 @@ export default function DataAndPrivacySettings() {
   items1.push(obj21);
   const effect = noop.useEffect(() => {
     if (!fetchedConsents.fetchedConsents) {
-      const consents = stackNavigation(16535).fetchConsents();
-      const obj = stackNavigation(16535);
+      const consents = stackNavigation(16590).fetchConsents();
+      const obj = stackNavigation(16590);
     }
-    const harvestStatus = stackNavigation(16538).fetchHarvestStatus();
-    const obj2 = stackNavigation(16538);
+    const harvestStatus = stackNavigation(16593).fetchHarvestStatus();
+    const obj2 = stackNavigation(16593);
   }, []);
   const items8 = [stackNavigation, items1];
   const obj22 = { children: null };
@@ -133,14 +133,14 @@ export default function DataAndPrivacySettings() {
     return obj.createList(obj2);
   }, items8);
   const obj23 = { screen: null };
-  const obj18 = items1(2190);
+  const obj18 = items1(2191);
   const obj20 = {
     onClick() {
       return stackNavigation.navigate(constants2.CONTENT_AND_SOCIAL);
     }
   };
-  obj23.screen = stackNavigation(16491).SettingsScreen.DATA_AND_PRIVACY;
-  const items9 = [closure_8(items1(16491), obj23), closure_8(items1(16362), { node: memo })];
+  obj23.screen = stackNavigation(16546).SettingsScreen.DATA_AND_PRIVACY;
+  const items9 = [closure_8(items1(16546), obj23), closure_8(items1(16417), { node: memo })];
   obj22.children = items9;
   return closure_10(closure_9, obj22);
 };

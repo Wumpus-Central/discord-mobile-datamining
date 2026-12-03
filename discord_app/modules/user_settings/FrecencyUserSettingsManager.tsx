@@ -1,19 +1,19 @@
-// === Module 19933: FrecencyUserSettingsManager ===
+// === Module 20303: FrecencyUserSettingsManager ===
 
-// Module 19933 (FrecencyUserSettingsManager)
+// Module 20303 (FrecencyUserSettingsManager)
 import DurationsDefault from "Durations" /* 1088 */;
 import frecency_user_settings from "frecency_user_settings" /* 1233 */;
 import user_settings_UserSettingsUtils from "user_settings/UserSettingsUtils" /* 1234 */;
-import UserSettingsProtoActionCreators from "UserSettingsProtoActionCreators" /* 4981 */;
+import UserSettingsProtoActionCreators from "UserSettingsProtoActionCreators" /* 4984 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
-import ApplicationCommandFrecencyStore from "ApplicationCommandFrecencyStore" /* 9861 */;
-import ApplicationFrecencyStore from "ApplicationFrecencyStore" /* 9860 */;
-import EmojiStore from "EmojiStore" /* 6024 */;
-import SoundboardStore from "SoundboardStore" /* 5360 */;
-import StickersPersistedStore from "StickersPersistedStore" /* 6064 */;
-import FrecencyStore from "FrecencyStore" /* 6073 */;
+import ApplicationCommandFrecencyStore from "ApplicationCommandFrecencyStore" /* 9862 */;
+import ApplicationFrecencyStore from "ApplicationFrecencyStore" /* 9861 */;
+import EmojiStore from "EmojiStore" /* 6026 */;
+import SoundboardStore from "SoundboardStore" /* 5363 */;
+import StickersPersistedStore from "StickersPersistedStore" /* 6066 */;
+import FrecencyStore from "FrecencyStore" /* 6075 */;
 import UserSettingsProtoStore from "UserSettingsProtoStore" /* 1232 */;
-import AutomaticLifecycleManager from "AutomaticLifecycleManager" /* 7519 */;
+import AutomaticLifecycleManager from "AutomaticLifecycleManager" /* 7522 */;
 
 require = fn;
 function handleConnectionOpen() {
@@ -71,7 +71,7 @@ let closure_23 = async function _saveProtos(arg0) {
       const obj3 = { value, done: true };
       return obj3;
     } else {
-      return { value: "JSON", done: "JSON" };
+      return { value: "JSON", done: null };
     }
   } else {
     try {
@@ -89,7 +89,7 @@ let closure_23 = async function _saveProtos(arg0) {
           closure_1 = tmp3;
           if (!closure_2_17) {
             c5 = 3;
-            return { value: "JSON", done: "JSON" };
+            return { value: "JSON", done: null };
           } else {
             resetTimer(colors, false);
             if (!UserSettingsProtoStore.hasLoaded(constants.FRECENCY_AND_FAVORITES_SETTINGS)) {
@@ -110,7 +110,7 @@ let closure_23 = async function _saveProtos(arg0) {
       } else if (1 === tmp7) {
         c3 = 0;
         c5 = 3;
-        return { value: "JSON", done: "JSON" };
+        return { value: "JSON", done: null };
       } else if (arg0 === 1) {
         c5 = 3;
         throw value;
@@ -139,7 +139,7 @@ function resetTimer(arg0, arg1) {
   }
   timeout = setTimeout(() => saveProtos(c0), arg0);
 }
-const MAX_NUM_SELECTED_ITEMS = fn(6073).MAX_NUM_SELECTED_ITEMS;
+const MAX_NUM_SELECTED_ITEMS = fn(6075).MAX_NUM_SELECTED_ITEMS;
 const UserSettingsTypes = fn(1081).UserSettingsTypes;
 const FREQUENCY_ITEM_LIMIT = fn(1365).FREQUENCY_ITEM_LIMIT;
 const random = Math.random();

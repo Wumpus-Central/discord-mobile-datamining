@@ -1,8 +1,8 @@
-// === Module 5506: ProcessBoostExperiment ===
+// === Module 5508: ProcessBoostExperiment ===
 
-// Module 5506 (ProcessBoostExperiment)
-import Constants from "Constants" /* 5363 */;
-import ApexExperiment from "ApexExperiment" /* 1452 */;
+// Module 5508 (ProcessBoostExperiment)
+import Constants from "Constants" /* 5366 */;
+import ApexExperiment from "ApexExperiment" /* 1453 */;
 import size from "module_2" /* 2 */;
 
 const ProcessPriority = Constants.ProcessPriority;

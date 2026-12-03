@@ -1,12 +1,12 @@
-// === Module 5672: useManaTextMigrationHighlight ===
+// === Module 5674: useManaTextMigrationHighlight ===
 
-// Module 5672 (useManaTextMigrationHighlight)
+// Module 5674 (useManaTextMigrationHighlight)
 import _mod17 from "module_17" /* 17 */;
 import initialize from "initialize" /* 504 */;
 import nativeDefault from "native" /* 575 */;
-import DevSettingsStore from "DevSettingsStore" /* 5673 */;
+import DevSettingsStore from "DevSettingsStore" /* 5675 */;
 import ThemeStore from "ThemeStore" /* 1192 */;
-import createStyles from "createStyles" /* 5151 */;
+import createStyles from "createStyles" /* 5154 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;

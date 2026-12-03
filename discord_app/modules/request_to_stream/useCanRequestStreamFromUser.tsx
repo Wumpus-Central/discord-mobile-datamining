@@ -1,11 +1,11 @@
-// === Module 15456: useCanRequestStreamFromUser ===
+// === Module 15508: useCanRequestStreamFromUser ===
 
-// Module 15456 (useCanRequestStreamFromUser)
+// Module 15508 (useCanRequestStreamFromUser)
 import applyDefault from "apply" /* 12 */;
-import ChannelStore from "ChannelStore" /* 5000 */;
-import GuildMemberStore from "GuildMemberStore" /* 5063 */;
-import GuildRoleStore from "GuildRoleStore" /* 5057 */;
-import PermissionStore from "PermissionStore" /* 5083 */;
+import ChannelStore from "ChannelStore" /* 5003 */;
+import GuildMemberStore from "GuildMemberStore" /* 5066 */;
+import GuildRoleStore from "GuildRoleStore" /* 5060 */;
+import PermissionStore from "PermissionStore" /* 5086 */;
 
 const require = globalThis.__r;
 

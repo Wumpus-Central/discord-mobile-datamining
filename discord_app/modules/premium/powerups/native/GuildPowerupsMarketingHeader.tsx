@@ -1,16 +1,16 @@
-// === Module 14877: GuildPowerupsMarketingHeader ===
+// === Module 14927: GuildPowerupsMarketingHeader ===
 
-// Module 14877 (GuildPowerupsMarketingHeader)
+// Module 14927 (GuildPowerupsMarketingHeader)
 import nativeDefault from "native" /* 575 */;
 import _modDef671 from "module_671" /* 671 */;
-import _modDef2934 from "module_2934" /* 2934 */;
-import Text_Text from "Text/Text" /* 5670 */;
-import GuildPowerupsActionCreators from "GuildPowerupsActionCreators" /* 13238 */;
-import useHasAllocateBoostPermissionDefault from "useHasAllocateBoostPermission" /* 13262 */;
-import useMarketablePowerupPerksDefault from "useMarketablePowerupPerks" /* 14878 */;
-import orderMarketablePerksForDisplayDefault from "orderMarketablePerksForDisplay" /* 14879 */;
+import _modDef2935 from "module_2935" /* 2935 */;
+import Text_Text from "Text/Text" /* 5672 */;
+import GuildPowerupsActionCreators from "GuildPowerupsActionCreators" /* 13233 */;
+import useHasAllocateBoostPermissionDefault from "useHasAllocateBoostPermission" /* 13257 */;
+import useMarketablePowerupPerksDefault from "useMarketablePowerupPerks" /* 14928 */;
+import orderMarketablePerksForDisplayDefault from "orderMarketablePerksForDisplay" /* 14929 */;
 import noop from "module_19" /* 19 */;
-import GuildPowerupsStore from "GuildPowerupsStore" /* 8414 */;
+import GuildPowerupsStore from "GuildPowerupsStore" /* 8418 */;
 
 require = fn;
 function PerkText(children) {
@@ -18,7 +18,7 @@ function PerkText(children) {
 }
 const View = fn(17).View;
 const jsx = fn(21).jsx;
-const createStyles = fn(5151);
+const createStyles = fn(5154);
 let obj2 = { container: null, text: null };
 let obj3 = { padding: nativeDefault.space.PX_12, backgroundColor: null };
 let obj4 = _modDef671("#000000");
@@ -72,13 +72,13 @@ export default function GuildPowerupsMarketingHeader(guild) {
             obj4.perk1 = <PerkText powerup={first[0]} />;
             const obj6 = { powerup: first[1] };
             obj4.perk2 = <PerkText powerup={first[1]} />;
-            formatResult = intl2.format(_modDef2934.MNO3sG, obj4);
+            formatResult = intl2.format(_modDef2935.MNO3sG, obj4);
           }
         }
       }
       const obj7 = { perks: str2 };
-      obj2.children = intl.format(_modDef2934["7lwpzR"], obj7);
-      obj.children = jsx(guild(5670).Text, { style: tmp.text, variant: "body-sm/semibold", children: null });
+      obj2.children = intl.format(_modDef2935["7lwpzR"], obj7);
+      obj.children = jsx(guild(5672).Text, { style: tmp.text, variant: "body-sm/semibold", children: null });
       return <View style={tmp.container}>{null}</View>;
     }
   }

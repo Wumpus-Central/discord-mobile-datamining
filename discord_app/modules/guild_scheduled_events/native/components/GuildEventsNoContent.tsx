@@ -1,11 +1,11 @@
-// === Module 14352: GuildEventsNoContent ===
+// === Module 14389: GuildEventsNoContent ===
 
-// Module 14352 (GuildEventsNoContent)
+// Module 14389 (GuildEventsNoContent)
 import nativeDefault from "native" /* 575 */;
-import GuildSettingsActionCreatorsDefault from "GuildSettingsActionCreators" /* 9135 */;
+import GuildSettingsActionCreatorsDefault from "GuildSettingsActionCreators" /* 9138 */;
 import noop from "module_19" /* 19 */;
-import PermissionStore from "PermissionStore" /* 5083 */;
-import TextStyles from "TextStyles" /* 5754 */;
+import PermissionStore from "PermissionStore" /* 5086 */;
+import TextStyles from "TextStyles" /* 5756 */;
 
 const require = fn;
 const View = fn(17).View;
@@ -14,7 +14,7 @@ const Constants = fn(1082);
 ({ Permissions: closure_6, Fonts } = Constants);
 const jsxProd = fn(21);
 ({ jsx: metroImportDefault, jsxs: closure_8 } = jsxProd);
-const createStyles = fn(5151);
+const createStyles = fn(5154);
 let obj2 = { container: { display: "flex", flexDirection: "column", justifyContent: "center", alignItems: "center", paddingHorizontal: nativeDefault.space.PX_16, paddingTop: nativeDefault.space.PX_32, paddingBottom: nativeDefault.space.PX_80 }, title: null, subtitle: null };
 let obj4 = {};
 const merged = Object.assign(TextStyles(Fonts.DISPLAY_EXTRABOLD, nativeDefault.colors.MOBILE_TEXT_HEADING_PRIMARY, 24, { marginBottom: 8 }));
@@ -36,11 +36,11 @@ export default function GuildEventsNoContent(guild) {
   const obj3 = { style: tmp.title, accessibilityRole: "header", variant: "heading-xl/semibold", color: "mobile-text-heading-primary", children: null };
   const intl = guild(1112).intl;
   obj3.children = intl.string(guild(1112).t["WgZ+3D"]);
-  const items2 = [closure_7(guild(5670).Text, obj3), , ];
+  const items2 = [closure_7(guild(5672).Text, obj3), , ];
   const obj4 = { style: tmp.subtitle, variant: "body-sm/normal", color: "text-default", children: null };
   const intl2 = guild(1112).intl;
   obj4.children = intl2.string(guild(1112).t["v/S/PG"]);
-  items2[1] = closure_7(guild(5670).Text, obj4);
+  items2[1] = closure_7(guild(5672).Text, obj4);
   if (stateFromStores) {
     const obj5 = { style: tmp.subtitle, variant: "body-sm/normal", color: "text-default", children: null };
     const intl3 = tmp2(1112).intl;
@@ -51,7 +51,7 @@ export default function GuildEventsNoContent(guild) {
         }
     };
     obj5.children = intl3.format(tmp2(1112).t["K+DH2o"], obj6);
-    stateFromStores = closure_7(tmp2(5670).Text, obj5);
+    stateFromStores = closure_7(tmp2(5672).Text, obj5);
   }
   items2[2] = stateFromStores;
   obj2.children = items2;

@@ -1,13 +1,13 @@
-// === Module 8608: RecentAvatarUtils ===
+// === Module 8611: RecentAvatarUtils ===
 
-// Module 8608 (RecentAvatarUtils)
+// Module 8611 (RecentAvatarUtils)
 import Constants from "Constants" /* 1071 */;
 import util from "util" /* 1112 */;
 import GlobalUtils from "GlobalUtils" /* 1256 */;
-import AvatarUtils from "AvatarUtils" /* 1414 */;
-import ImageLoaderUtils from "ImageLoaderUtils" /* 1449 */;
-import _modDef1490 from "module_1490" /* 1490 */;
-import ProfilePendingImageTypes from "ProfilePendingImageTypes" /* 7259 */;
+import AvatarUtils from "AvatarUtils" /* 1415 */;
+import ImageLoaderUtils from "ImageLoaderUtils" /* 1450 */;
+import _modDef1491 from "module_1491" /* 1491 */;
+import ProfilePendingImageTypes from "ProfilePendingImageTypes" /* 7262 */;
 import size from "module_2" /* 2 */;
 
 function getArchivedAvatarURL(allowWebp) {
@@ -59,7 +59,7 @@ function getArchivedAvatarURL(allowWebp) {
     }
     const ARCHIVED_AVATARResult = Endpoints.ARCHIVED_AVATAR(userId, avatarId, storageHash, str2);
     const _HermesInternal2 = HermesInternal;
-    return "" + combined + ARCHIVED_AVATARResult + "?" + _modDef1490.stringify(obj2);
+    return "" + combined + ARCHIVED_AVATARResult + "?" + _modDef1491.stringify(obj2);
   }
   str2 = "jpg";
   if (null != window.GLOBAL_ENV.CDN_HOST) {

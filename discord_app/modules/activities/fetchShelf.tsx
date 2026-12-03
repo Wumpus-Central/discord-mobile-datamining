@@ -1,10 +1,10 @@
-// === Module 9851: fetchShelf ===
+// === Module 9852: fetchShelf ===
 
-// Module 9851 (fetchShelf)
+// Module 9852 (fetchShelf)
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
-import ApplicationStore from "ApplicationStore" /* 2167 */;
-import ApplicationRecord from "ApplicationRecord" /* 2145 */;
-import EmbeddedActivitiesStore from "EmbeddedActivitiesStore" /* 4999 */;
+import ApplicationStore from "ApplicationStore" /* 2168 */;
+import ApplicationRecord from "ApplicationRecord" /* 2146 */;
+import EmbeddedActivitiesStore from "EmbeddedActivitiesStore" /* 5002 */;
 
 const require = fn;
 function handleFetchDone(arg0, fn, guildId) {
@@ -29,7 +29,7 @@ let closure_9 = async function _fetchShelf(arg0) {
       const obj2 = { value, done: true };
       return obj2;
     } else {
-      return { value: "JSON", done: "JSON" };
+      return { value: "JSON", done: null };
     }
   } else {
     try {

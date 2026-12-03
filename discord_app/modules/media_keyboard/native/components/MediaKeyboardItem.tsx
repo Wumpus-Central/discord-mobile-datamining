@@ -1,21 +1,21 @@
-// === Module 11246: MediaKeyboardItem ===
+// === Module 11250: MediaKeyboardItem ===
 
-// Module 11246 (MediaKeyboardItem)
+// Module 11250 (MediaKeyboardItem)
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1112 */;
 import native from "native" /* 1187 */;
-import useWindowDimensionsDefault from "useWindowDimensions" /* 1497 */;
-import _mod1656 from "module_1656" /* 1656 */;
-import Text_Text from "Text/Text" /* 5670 */;
-import timing_timing from "timing/timing" /* 5696 */;
-import ImageIcon from "ImageIcon" /* 6712 */;
-import AttachmentIcon from "AttachmentIcon" /* 9919 */;
-import _modDef10980 from "module_10980" /* 10980 */;
-import CameraIcon from "CameraIcon" /* 11251 */;
+import useWindowDimensionsDefault from "useWindowDimensions" /* 1498 */;
+import _mod1657 from "module_1657" /* 1657 */;
+import Text_Text from "Text/Text" /* 5672 */;
+import timing_timing from "timing/timing" /* 5698 */;
+import ImageIcon from "ImageIcon" /* 6715 */;
+import AttachmentIcon from "AttachmentIcon" /* 9920 */;
+import _modDef10984 from "module_10984" /* 10984 */;
+import CameraIcon from "CameraIcon" /* 11255 */;
 import noop from "module_19" /* 19 */;
-import UploadAttachmentStore from "UploadAttachmentStore" /* 8179 */;
+import UploadAttachmentStore from "UploadAttachmentStore" /* 8183 */;
 
-const module_1656 = _mod1656;
+const module_1657 = _mod1657;
 
 require = fn;
 function NewCaption(arg0) {
@@ -24,7 +24,7 @@ function NewCaption(arg0) {
   const obj = { style: null, children: null };
   items = [tmp.labelContainer, style];
   obj.style = items;
-  const items1 = [React6(native.Icon, { source: _modDef10980, style: tmp.icon }), React6(Text_Text.Text, { style: textStyle, color: "text-overlay-light", variant: "body-xs/semibold", children: label })];
+  const items1 = [React6(native.Icon, { source: _modDef10984, style: tmp.icon }), React6(Text_Text.Text, { style: textStyle, color: "text-overlay-light", variant: "body-xs/semibold", children: label })];
   obj.children = items1;
   return refs(React4, obj);
 }
@@ -229,10 +229,10 @@ function MediaKeyboardSpecialButton(arg0) {
   ({ size, disabled, index, totalNumItems, numItemsPerRow } = arg0);
   ({ onPress, accessibilityLabel, children } = arg0);
   const tmp = closure_12();
-  const sharedValue = _mod1656.useSharedValue(0);
+  const sharedValue = _mod1657.useSharedValue(0);
   ({ backgroundColor, pressedBackgroundColor } = closure_16());
   const tmp3 = closure_16();
-  items = [closure_17, timing_timing.withTiming, _mod1656.interpolateColor, sharedValue, backgroundColor, pressedBackgroundColor, _mod1656.Easing];
+  items = [closure_17, timing_timing.withTiming, _mod1657.interpolateColor, sharedValue, backgroundColor, pressedBackgroundColor, _mod1657.Easing];
   index = undefined;
   numItemsPerRow = undefined;
   totalNumItems = undefined;
@@ -258,7 +258,7 @@ function MediaKeyboardSpecialButton(arg0) {
   MediaKeyboardItemTsx1.__workletHash = 14962449975931;
   MediaKeyboardItemTsx1.__initData = tmp4;
   const items2 = [index, numItemsPerRow, totalNumItems];
-  const animatedStyle = _mod1656.useAnimatedStyle(MediaKeyboardItemTsx1);
+  const animatedStyle = _mod1657.useAnimatedStyle(MediaKeyboardItemTsx1);
   const obj3 = {
     disabled,
     accessibilityRole: "button",
@@ -333,17 +333,17 @@ function MediaKeyboardSpecialButton(arg0) {
 }
 get_ActivityIndicator = fn(17);
 ({ View: closure_4, Pressable } = get_ActivityIndicator);
-const DeviceConstants = fn(11247);
+const DeviceConstants = fn(11251);
 ({ ALAssetsType: metroImportDefault, DeviceMediaType: closure_8 } = DeviceConstants);
 const jsxProd = fn(21);
 ({ jsx: closure_9, jsxs: closure_10 } = jsxProd);
-let closure_11 = module_1656.createAnimatedComponent(Pressable);
-let createStyles = fn(5151);
+let closure_11 = module_1657.createAnimatedComponent(Pressable);
+let createStyles = fn(5154);
 let obj = { container: { flexDirection: "row", paddingHorizontal: 12, alignItems: "center" }, image: { backgroundColor: nativeDefault.colors.MOBILE_KEYBOARD_PANEL_BACKGROUND }, imageContainer: null, labelContainer: null, mediaKeyboardItemLabelContainer: null, icon: null, checkIcon: null, checkIconContainer: null, selectedOverlay: null, specialButton: null, disabled: null, imageDisabled: null };
 let obj2 = { backgroundColor: nativeDefault.colors.MOBILE_KEYBOARD_PANEL_BACKGROUND };
 obj.imageContainer = { borderRadius: nativeDefault.radii.xs, overflow: "hidden", position: "relative" };
 const rect = { flexDirection: "row", alignItems: "center", backgroundColor: null, borderRadius: null, paddingHorizontal: 5, paddingVertical: 4, position: "absolute", left: 8, bottom: 8 };
-let ColorUtils = fn(5148);
+let ColorUtils = fn(5151);
 rect.backgroundColor = ColorUtils.hexWithOpacity(nativeDefault.unsafe_rawColors.PRIMARY_700, 0.6);
 rect.borderRadius = nativeDefault.radii.xs;
 obj.labelContainer = rect;
@@ -353,20 +353,20 @@ obj.icon = size;
 let size1 = { width: 14, height: 14, color: nativeDefault.colors.BACKGROUND_BRAND };
 obj.checkIcon = size1;
 let size2 = { width: 24, height: 24, position: "absolute", justifyContent: "center", alignItems: "center", right: 6, top: 6, borderRadius: nativeDefault.radii.round, backgroundColor: nativeDefault.colors.WHITE, borderWidth: 1, borderColor: null };
-ColorUtils = fn(5148);
+ColorUtils = fn(5151);
 size2.borderColor = ColorUtils.hexWithOpacity(nativeDefault.unsafe_rawColors.BLACK, 0.1);
 obj.checkIconContainer = size2;
 let obj5 = {};
 const merged = Object.assign(get_ActivityIndicator.StyleSheet.absoluteFillObject);
 obj5.borderRadius = nativeDefault.radii.xs;
-ColorUtils = fn(5148);
+ColorUtils = fn(5151);
 obj5.backgroundColor = ColorUtils.hexWithOpacity(nativeDefault.unsafe_rawColors.BLACK, 0.3);
 obj.selectedOverlay = obj5;
 obj.specialButton = { flexDirection: "column", justifyContent: "center", alignItems: "center", gap: 8 };
 obj.disabled = { opacity: 0.4 };
 obj.imageDisabled = { opacity: 0.2 };
 let closure_12 = createStyles.createStyles(obj);
-createStyles = fn(5151);
+createStyles = fn(5154);
 let obj4 = { borderRadius: nativeDefault.radii.xs, overflow: "hidden", position: "relative" };
 let closure_16 = createStyles.createStyleProperties({ backgroundColor: nativeDefault.colors.CONTROL_SECONDARY_BACKGROUND_DEFAULT, pressedBackgroundColor: nativeDefault.colors.CONTROL_SECONDARY_BACKGROUND_ACTIVE });
 let closure_17 = { code: "(function MediaKeyboardItemTsx1(){let[withTiming,interpolateColor,pressed,backgroundColor,pressedBackgroundColor,Easing]=this.__closure;return{backgroundColor:withTiming(interpolateColor(pressed.get(),[0,1],[backgroundColor,pressedBackgroundColor]),{duration:200,easing:Easing.out(Easing.quad)})};})" };

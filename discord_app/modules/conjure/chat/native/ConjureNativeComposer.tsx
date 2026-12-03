@@ -1,39 +1,39 @@
-// === Module 19032: ConjureNativeComposer ===
+// === Module 19401: ConjureNativeComposer ===
 
-// Module 19032 (ConjureNativeComposer)
+// Module 19401 (ConjureNativeComposer)
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1112 */;
 import PlatformUtils from "PlatformUtils" /* 1380 */;
-import _modDef4353 from "module_4353" /* 4353 */;
-import ActionSheetActionCreators from "ActionSheetActionCreators" /* 5579 */;
-import useToken from "useToken" /* 5661 */;
-import SendMessageIcon from "SendMessageIcon" /* 5875 */;
-import WarningIcon from "WarningIcon" /* 7997 */;
-import PlusLargeIcon from "PlusLargeIcon" /* 9936 */;
+import _modDef4356 from "module_4356" /* 4356 */;
+import ActionSheetActionCreators from "ActionSheetActionCreators" /* 5581 */;
+import useToken from "useToken" /* 5663 */;
+import SendMessageIcon from "SendMessageIcon" /* 5877 */;
+import WarningIcon from "WarningIcon" /* 8001 */;
+import PlusLargeIcon from "PlusLargeIcon" /* 9937 */;
 import MusicIcon from "MusicIcon" /* 10414 */;
-import ImageCarousel from "ImageCarousel" /* 11229 */;
-import ChatArrowRightIcon from "ChatArrowRightIcon" /* 11369 */;
-import FileUpIcon from "FileUpIcon" /* 12182 */;
-import ChatInputParser from "ChatInputParser" /* 12189 */;
-import ChatInputNativeCommandsDefault from "ChatInputNativeCommands" /* 12743 */;
-import ChatInputActionButtonDefault from "ChatInputActionButton" /* 12954 */;
-import ChatInputActionButtonTransitionItemDefault from "ChatInputActionButtonTransitionItem" /* 12961 */;
-import ImagesIcon from "ImagesIcon" /* 13282 */;
-import FiltersHorizontalIcon from "FiltersHorizontalIcon" /* 16692 */;
-import conjureStoredAttachments2 from "conjureStoredAttachments" /* 18705 */;
-import ConjureModelSettingsSheet from "ConjureModelSettingsSheet" /* 18733 */;
-import conjureAttachmentDrafts from "conjureAttachmentDrafts" /* 18839 */;
-import conjureMentions from "conjureMentions" /* 18877 */;
-import StopIcon from "StopIcon" /* 18909 */;
-import conjurePickedFiles from "conjurePickedFiles" /* 19002 */;
-import conjureComposerPills from "conjureComposerPills" /* 19033 */;
-import ConjureChatActionCreators from "ConjureChatActionCreators" /* 19034 */;
+import ImageCarousel from "ImageCarousel" /* 11233 */;
+import ChatArrowRightIcon from "ChatArrowRightIcon" /* 11373 */;
+import FileUpIcon from "FileUpIcon" /* 12174 */;
+import ChatInputParser from "ChatInputParser" /* 12181 */;
+import ChatInputNativeCommandsDefault from "ChatInputNativeCommands" /* 12736 */;
+import ChatInputActionButtonDefault from "ChatInputActionButton" /* 12947 */;
+import ChatInputActionButtonTransitionItemDefault from "ChatInputActionButtonTransitionItem" /* 12954 */;
+import ImagesIcon from "ImagesIcon" /* 13277 */;
+import FiltersHorizontalIcon from "FiltersHorizontalIcon" /* 16749 */;
+import conjureStoredAttachments2 from "conjureStoredAttachments" /* 19082 */;
+import ConjureModelSettingsSheet from "ConjureModelSettingsSheet" /* 19112 */;
+import conjureAttachmentDrafts from "conjureAttachmentDrafts" /* 19208 */;
+import conjureMentions from "conjureMentions" /* 19246 */;
+import StopIcon from "StopIcon" /* 19278 */;
+import conjurePickedFiles from "conjurePickedFiles" /* 19371 */;
+import conjureComposerPills from "conjureComposerPills" /* 19402 */;
+import ConjureChatActionCreators from "ConjureChatActionCreators" /* 19403 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
-import AccessibilityStore from "AccessibilityStore" /* 5152 */;
-import ConjureModelSettingsStore from "ConjureModelSettingsStore" /* 7768 */;
-import ConjureComposerDraftStore from "ConjureComposerDraftStore" /* 18841 */;
+import AccessibilityStore from "AccessibilityStore" /* 5155 */;
+import ConjureModelSettingsStore from "ConjureModelSettingsStore" /* 7773 */;
+import ConjureComposerDraftStore from "ConjureComposerDraftStore" /* 19210 */;
 
 const require = globalThis.__r;
 const ConjureModelSettingsSheetDefault = ConjureModelSettingsSheet;
@@ -62,11 +62,11 @@ function ConjureNativeDraftTile(draft) {
   if ("uploading" === draft.status) {
     const intl3 = util.intl;
     const obj5 = { name: draft.name };
-    let formatToPlainStringResult = intl3.formatToPlainString(_modDef4353.MWTYwv, obj5);
+    let formatToPlainStringResult = intl3.formatToPlainString(_modDef4356.MWTYwv, obj5);
   } else if (null != draft.errorText) {
     const intl2 = util.intl;
     ({ name: obj4.name, errorText: obj4.error } = draft);
-    formatToPlainStringResult = intl2.formatToPlainString(_modDef4353.U2WbGx, { name: null, error: null });
+    formatToPlainStringResult = intl2.formatToPlainString(_modDef4356.U2WbGx, { name: null, error: null });
     const obj6 = { name: null, error: null };
   } else {
     const intl = util.intl;
@@ -99,10 +99,10 @@ get_ActivityIndicator = fn(17);
 const jsxProd = fn(21);
 ({ jsx: closure_12, jsxs: map1 } = jsxProd);
 const PX_8 = nativeDefault.space.PX_8;
-let createStyles = fn(5151);
+let createStyles = fn(5154);
 let obj2 = { pill: { backgroundColor: nativeDefault.colors.MENTION_BACKGROUND, color: nativeDefault.colors.MENTION_FOREGROUND, borderRadius: nativeDefault.radii.xs } };
 let closure_15 = createStyles.createStyles(obj2);
-createStyles = fn(5151);
+createStyles = fn(5154);
 let obj5 = { container: null, containerFlushTop: null, box: null, boxFocused: null, boxContentsStacked: null, actionsRow: null, actionsAccessory: null, boxContents: null, input: null, inputStacked: null, draftCarousel: null, draftOverlay: null, trailingButton: null, trailingSlot: null, sendButtonActive: null, sendIconActive: null, sendingButton: null };
 let obj3 = { backgroundColor: nativeDefault.colors.MENTION_BACKGROUND, color: nativeDefault.colors.MENTION_FOREGROUND, borderRadius: nativeDefault.radii.xs };
 obj5.container = { paddingHorizontal: nativeDefault.modules.mobile.CHAT_INPUT_CONTAINER_HORIZONTAL_PADDING, paddingTop: nativeDefault.space.PX_4, paddingBottom: nativeDefault.space.PX_8, gap: nativeDefault.space.PX_8 };
@@ -122,7 +122,7 @@ let obj11 = { flexDirection: "row", alignItems: "flex-end", paddingHorizontal: n
 obj5.input = { flex: 1, paddingHorizontal: nativeDefault.space.PX_4 };
 let obj12 = { flex: 1, paddingHorizontal: nativeDefault.space.PX_4 };
 obj5.inputStacked = { paddingHorizontal: nativeDefault.space.PX_4 };
-obj5.draftCarousel = { marginTop: -fn(11230).IMAGE_CAROUSEL_TILE_CLOSE_BUTTON_PADDING, marginBottom: 0 };
+obj5.draftCarousel = { marginTop: -fn(11234).IMAGE_CAROUSEL_TILE_CLOSE_BUTTON_PADDING, marginBottom: 0 };
 let obj14 = {};
 let merged = Object.assign(StyleSheet.absoluteFillObject);
 obj14.alignItems = "center";
@@ -572,7 +572,7 @@ export default function ConjureNativeComposer(projectId) {
         const obj3 = { value, done: true };
         return obj3;
       } else {
-        return { value: "JSON", done: "JSON" };
+        return { value: "JSON", done: null };
       }
     } else {
       try {
@@ -589,7 +589,7 @@ export default function ConjureNativeComposer(projectId) {
             projectId = callback6;
             c1 = 1;
             dependencyMap = 1;
-            const obj5 = { value: projectId(19002).pickConjurePhotos("mixed", projectId(18673).CONJURE_MAX_ATTACHMENTS_PER_MESSAGE), done: false };
+            const obj5 = { value: projectId(19371).pickConjurePhotos("mixed", projectId(19052).CONJURE_MAX_ATTACHMENTS_PER_MESSAGE), done: false };
             return obj5;
           }
         } else if (arg0 === 1) {
@@ -602,7 +602,7 @@ export default function ConjureNativeComposer(projectId) {
         } else {
           projectId(value);
           dependencyMap = 3;
-          return { value: "JSON", done: "JSON" };
+          return { value: "JSON", done: null };
         }
       } catch (tmp10) {
         dependencyMap = tmp;
@@ -637,7 +637,7 @@ export default function ConjureNativeComposer(projectId) {
           const obj3 = { value, done: true };
           return obj3;
         } else {
-          return { value: "JSON", done: "JSON" };
+          return { value: "JSON", done: null };
         }
       } else {
         try {
@@ -686,7 +686,7 @@ export default function ConjureNativeComposer(projectId) {
               }));
             }
             c4 = 3;
-            return { value: "JSON", done: "JSON" };
+            return { value: "JSON", done: null };
           }
         } catch (tmp17) {
           c4 = tmp;
@@ -727,13 +727,13 @@ export default function ConjureNativeComposer(projectId) {
   const memo3 = obj.useMemo(() => {
     const obj = { label: null, IconComponent: null, action: null };
     const intl = util.intl;
-    obj.label = intl.string(_modDef4353["51+9lc"]);
+    obj.label = intl.string(_modDef4356["51+9lc"]);
     obj.IconComponent = ImagesIcon.ImagesIcon;
     obj.action = callback7;
     items = [obj, , ];
     const obj2 = { label: null, IconComponent: null, action: null };
     const intl2 = util.intl;
-    obj2.label = intl2.string(_modDef4353["10ljr2"]);
+    obj2.label = intl2.string(_modDef4356["10ljr2"]);
     obj2.IconComponent = MusicIcon.MusicIcon;
     obj2.action = function action() {
       items = [closure_0(onSend[33]).types.audio];
@@ -742,7 +742,7 @@ export default function ConjureNativeComposer(projectId) {
     items[1] = obj2;
     const obj3 = { label: null, IconComponent: null, action: null };
     const intl3 = util.intl;
-    obj3.label = intl3.string(_modDef4353.aotDee);
+    obj3.label = intl3.string(_modDef4356.aotDee);
     obj3.IconComponent = FileUpIcon.FileUpIcon;
     obj3.action = function action() {
       return callback9();
@@ -751,7 +751,7 @@ export default function ConjureNativeComposer(projectId) {
     if (null != onSendToOtherProjects) {
       const obj4 = { label: null, IconComponent: null, action: null };
       const intl4 = util.intl;
-      obj4.label = intl4.string(_modDef4353["5HmLrK"]);
+      obj4.label = intl4.string(_modDef4356["5HmLrK"]);
       obj4.IconComponent = ChatArrowRightIcon.ChatArrowRightIcon;
       obj4.action = callback10;
       const items1 = [obj4];
@@ -802,7 +802,7 @@ export default function ConjureNativeComposer(projectId) {
         const obj4 = { value, done: true };
         return obj4;
       } else {
-        return { value: "JSON", done: "JSON" };
+        return { value: "JSON", done: null };
       }
     } else {
       try {
@@ -817,10 +817,10 @@ export default function ConjureNativeComposer(projectId) {
             return obj5;
           } else {
             if (c43) {
-              const obj2 = tmp4(18877);
-              const conjureTypedMentions = obj2.resolveConjureTypedMentions(tmp4(19033).encodeConjurePills(str, ref.current), closure_34);
+              const obj2 = tmp4(19246);
+              const conjureTypedMentions = obj2.resolveConjureTypedMentions(tmp4(19402).encodeConjurePills(str, ref.current), closure_34);
               if (null == onSendFiles) {
-                const result = tmp4(18839).takeConjureAttachmentRefs(tmp4, "chat");
+                const result = tmp4(19208).takeConjureAttachmentRefs(tmp4, "chat");
                 if (onSend != null) {
                   let tmp21;
                   if (result.length > 0) {
@@ -829,14 +829,14 @@ export default function ConjureNativeComposer(projectId) {
                   tmp20(conjureTypedMentions, tmp21);
                 }
                 callback11();
-                const tmp10Result = tmp4(18839);
+                const tmp10Result = tmp4(19208);
               } else {
                 c1 = 1;
                 dependencyMap = 1;
                 const obj6 = { value: tmp16(conjureTypedMentions, first1.map((file) => file.file)), done: false };
                 return obj6;
               }
-              const obj3 = tmp4(19033);
+              const obj3 = tmp4(19402);
             }
             dependencyMap = 3;
           }
@@ -911,12 +911,12 @@ export default function ConjureNativeComposer(projectId) {
     } else if ("stop" === key.key) {
       const obj4 = { style: closure_36.trailingButton, IconComponent: StopIcon.StopIcon, onPress: onInterrupt, disabled: null == onInterrupt, accessibilityLabel: null };
       const intl2 = util.intl;
-      obj4.accessibilityLabel = intl2.string(_modDef4353.wiguT0);
+      obj4.accessibilityLabel = intl2.string(_modDef4356.wiguT0);
       tmp14 = application_id(ChatInputActionButtonDefault, obj4);
     } else if ("models" === key.key) {
       const obj = { style: closure_36.trailingButton, IconComponent: FiltersHorizontalIcon.FiltersHorizontalIcon, onPress: callback13, disabled: !canSend, accessibilityLabel: null };
       const intl = util.intl;
-      obj.accessibilityLabel = intl.string(_modDef4353["3E7Yc0"]);
+      obj.accessibilityLabel = intl.string(_modDef4356["3E7Yc0"]);
       tmp14 = application_id(ChatInputActionButtonDefault, obj);
     } else {
       const obj9 = { active: true, style: null, activeStyle: null, activeIconStyle: null, IconComponent: null, accessibilityLabel: null, onPress: null, disabled: null };
@@ -957,7 +957,7 @@ export default function ConjureNativeComposer(projectId) {
         ({ ref, onPress, accessibilityActions, onAccessibilityAction } = arg0);
         const obj = { ref, IconComponent: PlusLargeIcon.PlusLargeIcon, onPress, disabled: !canSend, accessibilityLabel: null, accessibilityActions: null, onAccessibilityAction: null };
         const intl = util.intl;
-        obj.accessibilityLabel = intl.string(_modDef4353.hFS71Z);
+        obj.accessibilityLabel = intl.string(_modDef4356.hFS71Z);
         obj.accessibilityActions = accessibilityActions;
         obj.onAccessibilityAction = onAccessibilityAction;
         return application_id(ChatInputActionButtonDefault, obj);

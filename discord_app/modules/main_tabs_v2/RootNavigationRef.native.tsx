@@ -1,7 +1,7 @@
-// === Module 5328: RootNavigationRef ===
+// === Module 5331: RootNavigationRef ===
 
-// Module 5328 (RootNavigationRef)
-import Link from "Link" /* 1504 */;
+// Module 5331 (RootNavigationRef)
+import Link from "Link" /* 1505 */;
 import size from "module_2" /* 2 */;
 
 let ready = Link.createNavigationContainerRef();

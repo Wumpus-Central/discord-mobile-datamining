@@ -1,8 +1,8 @@
-// === Module 13909: GiftedSubscriptionUtils ===
+// === Module 13949: GiftedSubscriptionUtils ===
 
-// Module 13909 (GiftedSubscriptionUtils)
+// Module 13949 (GiftedSubscriptionUtils)
 import SnowflakeUtilsDefault from "SnowflakeUtils" /* 11 */;
-import GiftSubscriptionConstants from "GiftSubscriptionConstants" /* 13910 */;
+import GiftSubscriptionConstants from "GiftSubscriptionConstants" /* 13950 */;
 import PremiumConstants from "PremiumConstants" /* 1390 */;
 import Constants from "Constants" /* 1071 */;
 import size from "module_2" /* 2 */;

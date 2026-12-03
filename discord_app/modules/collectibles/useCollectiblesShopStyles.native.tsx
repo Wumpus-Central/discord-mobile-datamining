@@ -3,7 +3,7 @@
 // Module 10203 (useCollectiblesShopStyles)
 import nativeDefault from "native" /* 575 */;
 import createUseCollectiblesShopStylesDefault from "createUseCollectiblesShopStyles" /* 10204 */;
-import tinycolor_mod from "tinycolor" /* 8250 */;
+import tinycolor_mod from "tinycolor" /* 8254 */;
 
 let tinycolor = tinycolor_mod;
 const importDefaultResultResult = tinycolor(nativeDefault.unsafe_rawColors.WHITE);

@@ -1,7 +1,7 @@
-// === Module 17587: useDesignSystemsSettingPredicate ===
+// === Module 17644: useDesignSystemsSettingPredicate ===
 
-// Module 17587 (useDesignSystemsSettingPredicate)
-import useIsStaffOrDeveloperSettingPredicate from "useIsStaffOrDeveloperSettingPredicate" /* 16522 */;
+// Module 17644 (useDesignSystemsSettingPredicate)
+import useIsStaffOrDeveloperSettingPredicate from "useIsStaffOrDeveloperSettingPredicate" /* 16577 */;
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/user_settings/design_system/native/useDesignSystemsSettingPredicate.tsx");

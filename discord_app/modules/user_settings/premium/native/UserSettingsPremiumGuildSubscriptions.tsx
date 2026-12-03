@@ -1,26 +1,26 @@
-// === Module 13849: UserSettingsPremiumGuildSubscriptions ===
+// === Module 13889: UserSettingsPremiumGuildSubscriptions ===
 
-// Module 13849 (UserSettingsPremiumGuildSubscriptions)
+// Module 13889 (UserSettingsPremiumGuildSubscriptions)
 import util from "util" /* 1112 */;
 import user from "user" /* 1401 */;
-import HelpdeskUtilsDefault from "HelpdeskUtils" /* 2190 */;
-import Text_Text from "Text/Text" /* 5670 */;
-import actions_BillingActionCreators from "actions/BillingActionCreators" /* 5899 */;
-import UserSettingsModalActionCreatorsDefault from "UserSettingsModalActionCreators" /* 7260 */;
-import UserSettingsUtils from "UserSettingsUtils" /* 7264 */;
-import SubscriptionPlanActionCreators from "SubscriptionPlanActionCreators" /* 7646 */;
-import actions_BoostingActionCreators from "actions/BoostingActionCreators" /* 8407 */;
-import GuildBoostSlotsInventoryDefault from "GuildBoostSlotsInventory" /* 13850 */;
-import BoostingUnavailablePillDefault from "BoostingUnavailablePill" /* 13864 */;
-import BoostingCountDownPillDefault from "BoostingCountDownPill" /* 13866 */;
-import TopPattern from "TopPattern" /* 13868 */;
-import GuildBoostingUpsellDefault from "GuildBoostingUpsell" /* 13872 */;
+import HelpdeskUtilsDefault from "HelpdeskUtils" /* 2191 */;
+import Text_Text from "Text/Text" /* 5672 */;
+import actions_BillingActionCreators from "actions/BillingActionCreators" /* 5901 */;
+import UserSettingsModalActionCreatorsDefault from "UserSettingsModalActionCreators" /* 7263 */;
+import UserSettingsUtils from "UserSettingsUtils" /* 7267 */;
+import SubscriptionPlanActionCreators from "SubscriptionPlanActionCreators" /* 7649 */;
+import actions_BoostingActionCreators from "actions/BoostingActionCreators" /* 8411 */;
+import GuildBoostSlotsInventoryDefault from "GuildBoostSlotsInventory" /* 13890 */;
+import BoostingUnavailablePillDefault from "BoostingUnavailablePill" /* 13904 */;
+import BoostingCountDownPillDefault from "BoostingCountDownPill" /* 13906 */;
+import TopPattern from "TopPattern" /* 13908 */;
+import GuildBoostingUpsellDefault from "GuildBoostingUpsell" /* 13912 */;
 import noop from "module_19" /* 19 */;
 import UserStore from "UserStore" /* 1388 */;
-import BillingInfoStore from "BillingInfoStore" /* 2177 */;
-import GuildBoostSlotStore from "GuildBoostSlotStore" /* 8405 */;
-import SubscriptionPlanStore from "SubscriptionPlanStore" /* 2180 */;
-import SubscriptionStore from "SubscriptionStore" /* 2181 */;
+import BillingInfoStore from "BillingInfoStore" /* 2178 */;
+import GuildBoostSlotStore from "GuildBoostSlotStore" /* 8409 */;
+import SubscriptionPlanStore from "SubscriptionPlanStore" /* 2181 */;
+import SubscriptionStore from "SubscriptionStore" /* 2182 */;
 
 const require = globalThis.__r;
 
@@ -32,8 +32,8 @@ const Constants = fn(1071);
 const FractionalPremiumStates = fn(1390).FractionalPremiumStates;
 const jsxProd = fn(21);
 ({ jsx: closure_14, jsxs: closure_15 } = jsxProd);
-const createStyles = fn(5151);
-let obj2 = { upsellSection: { position: "relative" }, background: { position: "absolute", width: "100%" }, scroller: { flex: 1, backgroundColor: fn(6009).DARK_TRANSPARENT_LIGHT_WHITE_500, marginTop: 16 }, subscriptionHeader: { paddingHorizontal: 16, paddingBottom: 32 }, blurb: { lineHeight: 18 }, blurbNotLast: { marginBottom: 8 }, boostingUnavailablePill: { marginHorizontal: 16, alignContent: "center" }, externalManagement: { marginTop: 8 } };
+const createStyles = fn(5154);
+let obj2 = { upsellSection: { position: "relative" }, background: { position: "absolute", width: "100%" }, scroller: { flex: 1, backgroundColor: fn(6011).DARK_TRANSPARENT_LIGHT_WHITE_500, marginTop: 16 }, subscriptionHeader: { paddingHorizontal: 16, paddingBottom: 32 }, blurb: { lineHeight: 18 }, blurbNotLast: { marginBottom: 8 }, boostingUnavailablePill: { marginHorizontal: 16, alignContent: "center" }, externalManagement: { marginTop: 8 } };
 let closure_16 = createStyles.createLegacyClassComponentStyles(obj2);
 const PureComponent = noop.PureComponent;
 class UserSettingsPremiumGuildSubscriptions extends PureComponent {
@@ -135,7 +135,7 @@ prototype["render"] = function render() {
   obj3.children = items;
   return colors(hasOwnProperty, obj3);
 };
-UserSettingsPremiumGuildSubscriptions.contextType = fn(5212).ThemeContext;
+UserSettingsPremiumGuildSubscriptions.contextType = fn(5215).ThemeContext;
 const size = fn(2);
 let result = size.fileFinishedImporting("modules/user_settings/premium/native/UserSettingsPremiumGuildSubscriptions.tsx");
 
@@ -157,12 +157,12 @@ export default function ConnectedUserSettingsPremiumGuildSubscriptions(route) {
     flag = true;
   }
   let obj = require("useSubscriptionPlansLoaded");
-  ({ fractionalState: c2, endsAt } = flag(8287)({ forceFetch: true }));
-  const tmp3 = flag(8287)({ forceFetch: true });
+  ({ fractionalState: c2, endsAt } = flag(8291)({ forceFetch: true }));
+  const tmp3 = flag(8291)({ forceFetch: true });
   isInReverseTrial = require("ReverseTrialUtils").useIsInReverseTrial();
   const tmpResult = require("ReverseTrialUtils");
-  fpDurationText = flag(13796)(endsAt, tmp(13796).CountDownMessageTypes.LONG_TIME_LEFT);
-  const tmp4 = flag(13796);
+  fpDurationText = flag(13836)(endsAt, tmp(13836).CountDownMessageTypes.LONG_TIME_LEFT);
+  const tmp4 = flag(13836);
   items = [GuildBoostSlotStore, BillingInfoStore, SubscriptionPlanStore, UserStore];
   const stateFromStoresObject = require("initialize").useStateFromStoresObject(items, () => {
     const obj = { hasFetchedSlots: GuildBoostSlotStore.hasFetched, hasSlots: Object.keys(GuildBoostSlotStore.boostSlots).length > 0, hasAvailableSlots: null, hasFetchedSubscriptionPlans: null, isFetchingSubscriptionPlans: null, isFetchingPaymentSources: null, shouldFetchSubscriptionPlans: null, fractionalState: null, isInReverseTrial: null, fpDurationText: null, premiumGroupRole: null };

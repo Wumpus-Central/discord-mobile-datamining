@@ -1,24 +1,24 @@
-// === Module 11445: ChatViewWrapperAnimatedKeyboard ===
+// === Module 11449: ChatViewWrapperAnimatedKeyboard ===
 
-// Module 11445 (ChatViewWrapperAnimatedKeyboard)
-import _mod1656 from "module_1656" /* 1656 */;
-import timing_timing from "timing/timing" /* 5696 */;
-import useCustomKeyboardHeightDefault from "useCustomKeyboardHeight" /* 6605 */;
-import LayerScope from "LayerScope" /* 7560 */;
-import useChannelSafeAreaHeightSharedValueDefault from "useChannelSafeAreaHeightSharedValue" /* 11446 */;
-import useChannelSafeAreaBottomStylesDefault from "useChannelSafeAreaBottomStyles" /* 11457 */;
-import useChatViewPointerEventsDefault from "useChatViewPointerEvents" /* 11459 */;
-import StickyWrapper from "StickyWrapper" /* 11460 */;
+// Module 11449 (ChatViewWrapperAnimatedKeyboard)
+import _mod1657 from "module_1657" /* 1657 */;
+import timing_timing from "timing/timing" /* 5698 */;
+import useCustomKeyboardHeightDefault from "useCustomKeyboardHeight" /* 6607 */;
+import LayerScope from "LayerScope" /* 7563 */;
+import useChannelSafeAreaHeightSharedValueDefault from "useChannelSafeAreaHeightSharedValue" /* 11450 */;
+import useChannelSafeAreaBottomStylesDefault from "useChannelSafeAreaBottomStyles" /* 11461 */;
+import useChatViewPointerEventsDefault from "useChatViewPointerEvents" /* 11463 */;
+import StickyWrapper from "StickyWrapper" /* 11464 */;
 import noop from "module_19" /* 19 */;
 
-const _modDef1656 = _mod1656;
+const _modDef1657 = _mod1657;
 
 require = fn;
 const View = fn(17).View;
 const jsxProd = fn(21);
 ({ jsx: hasOwnProperty, jsxs: closure_6 } = jsxProd);
-const Easing = fn(1656).Easing;
-let obj = { duration: fn(6597).timingStandardDuration, easing: Easing.bezier(0.2, 0, 0, 1) };
+const Easing = fn(1657).Easing;
+let obj = { duration: fn(6599).timingStandardDuration, easing: Easing.bezier(0.2, 0, 0, 1) };
 let closure_8 = { code: "(function ChatViewWrapperAnimatedKeyboardTsx1(){let[animatedHeight]=this.__closure;return animatedHeight.get();})" };
 let closure_9 = { code: "(function ChatViewWrapperAnimatedKeyboardTsx2(height,heightPrev){let[animatedAdjustedMargin,animatedAdjustedMarginPending]=this.__closure;if(heightPrev==null){return;}if(height<heightPrev){animatedAdjustedMargin.set(height);animatedAdjustedMarginPending.set(-1);}else{animatedAdjustedMarginPending.set(height);}})" };
 let closure_10 = { code: "(function ChatViewWrapperAnimatedKeyboardTsx3(finished){let[animatedAdjustedMarginPending,animatedAdjustedMargin]=this.__closure;if(!finished){return;}if(animatedAdjustedMarginPending.get()!==-1){animatedAdjustedMargin.set(animatedAdjustedMarginPending.get());animatedAdjustedMarginPending.set(-1);}})" };
@@ -46,8 +46,8 @@ export default function ChatViewWrapperAnimatedKeyboard(arg0) {
   ({ children, stickyHeader } = arg0);
   obj = useChannelSafeAreaHeightSharedValueDefault();
   const tmp3 = useChatViewPointerEventsDefault(channelId);
-  const sharedValue = _mod1656.useSharedValue(obj.get());
-  const sharedValue1 = _mod1656.useSharedValue(-1);
+  const sharedValue = _mod1657.useSharedValue(obj.get());
+  const sharedValue1 = _mod1657.useSharedValue(-1);
   items = [closure_8, obj];
   c0 = undefined;
   [tmp7, tmp8] = items;
@@ -86,7 +86,7 @@ export default function ChatViewWrapperAnimatedKeyboard(arg0) {
   ChatViewWrapperAnimatedKeyboardTsx2.__closure = items3;
   ChatViewWrapperAnimatedKeyboardTsx2.__workletHash = 10320676760625;
   ChatViewWrapperAnimatedKeyboardTsx2.__initData = tmp9;
-  const animatedReaction = _mod1656.useAnimatedReaction(ChatViewWrapperAnimatedKeyboardTsx1, ChatViewWrapperAnimatedKeyboardTsx2);
+  const animatedReaction = _mod1657.useAnimatedReaction(ChatViewWrapperAnimatedKeyboardTsx1, ChatViewWrapperAnimatedKeyboardTsx2);
   const items4 = [closure_11, sharedValue, timing_timing.withTiming, obj, obj, closure_10, sharedValue1];
   c0 = undefined;
   c1 = undefined;
@@ -144,13 +144,13 @@ export default function ChatViewWrapperAnimatedKeyboard(arg0) {
   ChatViewWrapperAnimatedKeyboardTsx4.__closure = items5;
   ChatViewWrapperAnimatedKeyboardTsx4.__workletHash = 8586064025936;
   ChatViewWrapperAnimatedKeyboardTsx4.__initData = tmp13;
-  const animatedStyle = _mod1656.useAnimatedStyle(ChatViewWrapperAnimatedKeyboardTsx4);
+  const animatedStyle = _mod1657.useAnimatedStyle(ChatViewWrapperAnimatedKeyboardTsx4);
   const obj5 = { children: null };
   const obj6 = { header: stickyHeader, style, pointerEvents: tmp3, children: null };
   const obj7 = { style: animatedStyle, children: null };
   const items6 = [hasOwnProperty(View, { style, children }), hasOwnProperty(closure_12, { channelId })];
   obj7.children = items6;
-  obj6.children = timestampProducer(_modDef1656.View, obj7);
+  obj6.children = timestampProducer(_modDef1657.View, obj7);
   obj5.children = hasOwnProperty(StickyWrapper.StickyWrapper, obj6);
   return hasOwnProperty(LayerScope.LayerScope, obj5);
 };

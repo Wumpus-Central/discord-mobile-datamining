@@ -1,9 +1,9 @@
-// === Module 11725: ThumbsUpIcon ===
+// === Module 11727: ThumbsUpIcon ===
 
-// Module 11725 (ThumbsUpIcon)
+// Module 11727 (ThumbsUpIcon)
 import nativeDefault from "native" /* 575 */;
-import BaseIconImage from "BaseIconImage" /* 5863 */;
-import _mod11726 from "module_11726" /* 11726 */;
+import BaseIconImage from "BaseIconImage" /* 5865 */;
+import _mod11728 from "module_11728" /* 11728 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
@@ -18,5 +18,5 @@ export function ThumbsUpIcon(color) {
   }
   const merged = Object.assign(color, Object.assign({ style: 0, color: 0 }));
   const merged1 = Object.assign(merged);
-  return jsx(BaseIconImage.BaseIconImage, { source: _mod11726, color: INTERACTIVE_ICON_DEFAULT, style: color.style });
+  return jsx(BaseIconImage.BaseIconImage, { source: _mod11728, color: INTERACTIVE_ICON_DEFAULT, style: color.style });
 }

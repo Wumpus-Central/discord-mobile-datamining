@@ -1,38 +1,38 @@
-// === Module 16124: MobileVoiceOverlayLifecycleManager ===
+// === Module 16179: MobileVoiceOverlayLifecycleManager ===
 
-// Module 16124 (MobileVoiceOverlayLifecycleManager)
+// Module 16179 (MobileVoiceOverlayLifecycleManager)
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1257 */;
-import AppAnalyticsUtils from "AppAnalyticsUtils" /* 5533 */;
-import useChannelName from "useChannelName" /* 5766 */;
-import AutocompleteUtilsDefault from "AutocompleteUtils" /* 6010 */;
-import ForegroundServiceManagerDefault from "ForegroundServiceManager" /* 10823 */;
-import MobileVoiceOverlayActionCreatorsDefault from "MobileVoiceOverlayActionCreators" /* 14163 */;
-import NativeMobileVoiceOverlayModuleDefault from "NativeMobileVoiceOverlayModule" /* 16131 */;
-import ChannelStore from "ChannelStore" /* 5000 */;
-import GuildStore from "GuildStore" /* 5022 */;
-import MediaEngineStore from "MediaEngineStore" /* 2134 */;
-import PermissionStore from "PermissionStore" /* 5083 */;
-import RTCConnectionStore from "RTCConnectionStore" /* 5361 */;
-import RelationshipStore from "RelationshipStore" /* 5093 */;
-import SpeakingStore from "SpeakingStore" /* 5987 */;
+import AppAnalyticsUtils from "AppAnalyticsUtils" /* 5535 */;
+import useChannelName from "useChannelName" /* 5768 */;
+import AutocompleteUtilsDefault from "AutocompleteUtils" /* 6012 */;
+import ForegroundServiceManagerDefault from "ForegroundServiceManager" /* 10827 */;
+import MobileVoiceOverlayActionCreatorsDefault from "MobileVoiceOverlayActionCreators" /* 14202 */;
+import NativeMobileVoiceOverlayModuleDefault from "NativeMobileVoiceOverlayModule" /* 16186 */;
+import ChannelStore from "ChannelStore" /* 5003 */;
+import GuildStore from "GuildStore" /* 5025 */;
+import MediaEngineStore from "MediaEngineStore" /* 2135 */;
+import PermissionStore from "PermissionStore" /* 5086 */;
+import RTCConnectionStore from "RTCConnectionStore" /* 5364 */;
+import RelationshipStore from "RelationshipStore" /* 5096 */;
+import SpeakingStore from "SpeakingStore" /* 5989 */;
 import UserStore from "UserStore" /* 1388 */;
-import VoiceStateStore from "VoiceStateStore" /* 5357 */;
-import MobileVoiceOverlayStore from "MobileVoiceOverlayStore" /* 14142 */;
-import LifecycleManager from "LifecycleManager" /* 2124 */;
+import VoiceStateStore from "VoiceStateStore" /* 5360 */;
+import MobileVoiceOverlayStore from "MobileVoiceOverlayStore" /* 14181 */;
+import LifecycleManager from "LifecycleManager" /* 2125 */;
 
 require = fn;
-const GUILD_VOCAL_CHANNELS_KEY = fn(5081).GUILD_VOCAL_CHANNELS_KEY;
+const GUILD_VOCAL_CHANNELS_KEY = fn(5084).GUILD_VOCAL_CHANNELS_KEY;
 const Constants = fn(1071);
 ({ AnalyticEvents: closure_14, Permissions: closure_15 } = Constants);
-fn(16125);
-fn(16126);
-fn(16127);
-fn(16128);
-fn(7816);
-fn(14371);
-fn(16129);
-fn(16130);
-const registerAsset = fn(8163);
+fn(16180);
+fn(16181);
+fn(16182);
+fn(16183);
+fn(7820);
+fn(14408);
+fn(16184);
+fn(16185);
+const registerAsset = fn(8167);
 let items = [VoiceStateStore, RTCConnectionStore, MediaEngineStore];
 const constants3 = { DISABLED: 0, [0]: "DISABLED", NOT_SHOWING: 1, [1]: "NOT_SHOWING", WAITING_FOR_SERVICE: 2, [2]: "WAITING_FOR_SERVICE", SHOWING: 3, [3]: "SHOWING" };
 let obj = { useSpeaker: null, mute: null, disconnectFromVoice: null, getInvite: null, switchChannels: null, openDiscord: null, inviteLinkCopied: null, channelSelect: null, closeWindow: null, searchChannels: null, noResults: null };

@@ -1,16 +1,16 @@
-// === Module 14270: convertRouteToNavigation ===
+// === Module 14309: convertRouteToNavigation ===
 
-// Module 14270 (convertRouteToNavigation)
+// Module 14309 (convertRouteToNavigation)
 import Constants from "Constants" /* 1071 */;
-import ChannelConstants from "ChannelConstants" /* 5007 */;
-import matchPathCompat from "matchPathCompat" /* 5189 */;
-import RouteUtils from "RouteUtils" /* 5202 */;
-import NavigationRouteUtils from "NavigationRouteUtils" /* 5327 */;
-import RootNavigationRef from "RootNavigationRef" /* 5328 */;
-import useChatLayout from "useChatLayout" /* 5330 */;
-import ConjureGuildExperiment from "ConjureGuildExperiment" /* 7636 */;
-import openChannelSecondaryViewChat from "openChannelSecondaryViewChat" /* 8998 */;
-import openConjureHomeScreenDefault from "openConjureHomeScreen" /* 10606 */;
+import ChannelConstants from "ChannelConstants" /* 5010 */;
+import matchPathCompat from "matchPathCompat" /* 5192 */;
+import RouteUtils from "RouteUtils" /* 5205 */;
+import NavigationRouteUtils from "NavigationRouteUtils" /* 5330 */;
+import RootNavigationRef from "RootNavigationRef" /* 5331 */;
+import useChatLayout from "useChatLayout" /* 5333 */;
+import ConjureGuildExperiment from "ConjureGuildExperiment" /* 7639 */;
+import openChannelSecondaryViewChat from "openChannelSecondaryViewChat" /* 9001 */;
+import openConjureHomeScreenDefault from "openConjureHomeScreen" /* 10607 */;
 import size from "module_2" /* 2 */;
 
 const Routes = Constants.Routes;
@@ -103,7 +103,7 @@ export function convertRouteToNavigation(pathname) {
                   const tmpResult26 = NavigationRouteUtils;
                 }
                 if (tmp18) {
-                  const obj11 = { channelId, guildId, messageId, subRouteId: tmp15, replaceChannelAndFixRoot: "getId" };
+                  const obj11 = { channelId, guildId, messageId, subRouteId: tmp15, replaceChannelAndFixRoot: "getCurrentUser" };
                   NavigationRouteUtils.navigateToChannel(obj11);
                   const tmpResult27 = NavigationRouteUtils;
                 }

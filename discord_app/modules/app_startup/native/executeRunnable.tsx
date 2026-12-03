@@ -1,13 +1,13 @@
-// === Module 19814: executeRunnable ===
+// === Module 20182: executeRunnable ===
 
-// Module 19814 (executeRunnable)
+// Module 20182 (executeRunnable)
 import LoggerDefault from "Logger" /* 3 */;
-import RequestGatewaySocketAll from "RequestGatewaySocket" /* 10824 */;
-import PauseGatewaySocketAll from "PauseGatewaySocket" /* 15257 */;
+import RequestGatewaySocketAll from "RequestGatewaySocket" /* 10828 */;
+import PauseGatewaySocketAll from "PauseGatewaySocket" /* 15305 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 
 const require = fn;
-const NativeAppStartup = fn(19815);
+const NativeAppStartup = fn(20183);
 ({ init: hasOwnProperty, applicationReady: closure_6 } = NativeAppStartup);
 const size = fn(2);
 const result = size.fileFinishedImporting("modules/app_startup/native/executeRunnable.tsx");
@@ -25,7 +25,7 @@ export default function executeRunnable(arg0, arg1) {
     await init.measureAsync(closure_1_5);
     await promise.promise;
     const _HermesInternal = HermesInternal;
-    v2(10824).startBridgeTo("AppContainer:" + closure_129_0.toLowerCase());
+    v2(10828).startBridgeTo("AppContainer:" + closure_129_0.toLowerCase());
     return closure_1(10).time("\u{1F3C3}", "Run", () => {
       const Emitter = closure_1(c3[8]).Emitter;
       return Emitter.batched(closure_1_1);

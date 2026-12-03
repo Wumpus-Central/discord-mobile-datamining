@@ -1,11 +1,11 @@
-// === Module 14864: isGuildSpaceEmbeddedActivity ===
+// === Module 14913: isGuildSpaceEmbeddedActivity ===
 
-// Module 14864 (isGuildSpaceEmbeddedActivity)
+// Module 14913 (isGuildSpaceEmbeddedActivity)
 import ChannelTypes from "ChannelTypes" /* 1092 */;
-import embeddedActivityLocationUtils from "embeddedActivityLocationUtils" /* 5072 */;
-import ActivityGamePlatforms from "ActivityGamePlatforms" /* 7832 */;
-import ChannelStore from "ChannelStore" /* 5000 */;
-import EmbeddedActivitiesStore from "EmbeddedActivitiesStore" /* 4999 */;
+import embeddedActivityLocationUtils from "embeddedActivityLocationUtils" /* 5075 */;
+import ActivityGamePlatforms from "ActivityGamePlatforms" /* 7836 */;
+import ChannelStore from "ChannelStore" /* 5003 */;
+import EmbeddedActivitiesStore from "EmbeddedActivitiesStore" /* 5002 */;
 
 require = fn;
 const size = fn(2);

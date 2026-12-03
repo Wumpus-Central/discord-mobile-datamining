@@ -1,17 +1,17 @@
-// === Module 12135: ExperimentEmbed ===
+// === Module 12127: ExperimentEmbed ===
 
-// Module 12135 (ExperimentEmbed)
-import ExperimentEmbedUtils from "ExperimentEmbedUtils" /* 5773 */;
-import ExperimentDevToolsUtils from "ExperimentDevToolsUtils" /* 5775 */;
-import getEmbedThemeColorsDefault from "getEmbedThemeColors" /* 8335 */;
-import renderer_EmbedUtils from "renderer/EmbedUtils" /* 8337 */;
-import useCodedLinksExperimentEmbeds from "useCodedLinksExperimentEmbeds" /* 11630 */;
-import useLegacyExperiments from "useLegacyExperiments" /* 11631 */;
-import useApexExperiments from "useApexExperiments" /* 11632 */;
-import _modDef12136 from "module_12136" /* 12136 */;
-import _modDef12137 from "module_12137" /* 12137 */;
-import useExperimentAssignments from "useExperimentAssignments" /* 12138 */;
-import _modDef12139 from "module_12139" /* 12139 */;
+// Module 12127 (ExperimentEmbed)
+import ExperimentEmbedUtils from "ExperimentEmbedUtils" /* 5775 */;
+import ExperimentDevToolsUtils from "ExperimentDevToolsUtils" /* 5777 */;
+import getEmbedThemeColorsDefault from "getEmbedThemeColors" /* 8339 */;
+import renderer_EmbedUtils from "renderer/EmbedUtils" /* 8341 */;
+import useCodedLinksExperimentEmbeds from "useCodedLinksExperimentEmbeds" /* 11632 */;
+import useLegacyExperiments from "useLegacyExperiments" /* 11633 */;
+import useApexExperiments from "useApexExperiments" /* 11634 */;
+import _modDef12128 from "module_12128" /* 12128 */;
+import _modDef12129 from "module_12129" /* 12129 */;
+import useExperimentAssignments from "useExperimentAssignments" /* 12130 */;
+import _modDef12131 from "module_12131" /* 12131 */;
 import noop from "module_19" /* 19 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
 
@@ -69,8 +69,8 @@ function ExperimentOverrideActionSheet(override) {
   return jsx(id(memo[19]).BottomSheet, { header: jsx(id(memo[20]).BottomSheetTitleHeader, { title: experiment.title, subtitle: id }), children: jsx(id(memo[21]).ExperimentDetails, { experiment, override: override.override, id, options: memo1, onCopyLink: callback }) });
 }
 const Image = fn(17).Image;
-const ExperimentEmbedType = fn(5569).ExperimentEmbedType;
-const InviteTypes = fn(5781).InviteTypes;
+const ExperimentEmbedType = fn(5571).ExperimentEmbedType;
+const InviteTypes = fn(5783).InviteTypes;
 const jsx = fn(21).jsx;
 const size = fn(2);
 let result = size.fileFinishedImporting("modules/messages/native/renderer/row_data/embeds/coded_links/ExperimentEmbed.tsx");
@@ -169,7 +169,7 @@ export function createExperimentEmbed(url, theme) {
         obj5.titleColor = colors.titleColor;
         obj5.subtitle = label;
         obj5.subtitleColor = colors.subtitleColor;
-        obj5.thumbnailUrl = renderer_EmbedUtils.getAssetUriForEmbed(_modDef12139);
+        obj5.thumbnailUrl = renderer_EmbedUtils.getAssetUriForEmbed(_modDef12131);
         obj5.thumbnailBackgroundColor = colors.backgroundColor;
         obj5.acceptLabelColor = null != tmp12 && null != iter && tmp12.variantId === iter.value ? colors.clearLabelRedColor : colors.acceptLabelGreenColor;
         obj5.acceptLabelBackgroundColor = null != tmp12 && null != iter && tmp12.variantId === iter.value ? colors.clearLabelRedBackgroundColor : colors.acceptLabelGreenBackgroundColor;
@@ -198,7 +198,7 @@ export function createExperimentEmbed(url, theme) {
         }
         obj6.subtitle = combined1;
         obj6.subtitleColor = colors.subtitleColor;
-        obj6.thumbnailUrl = renderer_EmbedUtils.getAssetUriForEmbed(_modDef12139);
+        obj6.thumbnailUrl = renderer_EmbedUtils.getAssetUriForEmbed(_modDef12131);
         ({ backgroundColor: obj13.thumbnailBackgroundColor, acceptLabelGreenColor: obj13.acceptLabelColor, acceptLabelGreenBackgroundColor: obj13.acceptLabelBackgroundColor } = colors);
         obj6.acceptLabelText = "View Experiment Details";
         obj6.embedCanBeTapped = true;
@@ -222,9 +222,9 @@ export function createExperimentEmbed(url, theme) {
   obj7.bodyText = "This client is missing this experiment. You may need to open the surface where the experiment is used first.";
   obj7.bodyTextColor = colors.bodyTextColor;
   if (tmp4Result10.isThemeDark(theme)) {
-    let tmpResult = _modDef12136;
+    let tmpResult = _modDef12128;
   } else {
-    tmpResult = _modDef12137;
+    tmpResult = _modDef12129;
   }
   obj7.thumbnailUrl = Image.resolveAssetSource(tmpResult).uri;
   obj7.thumbnailBackgroundColor = colors.thumbnailBackgroundColor;

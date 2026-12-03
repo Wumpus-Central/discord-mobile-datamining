@@ -1,6 +1,6 @@
-// === Module 19794: HideSelfStreamAndVideoConstants ===
+// === Module 20162: HideSelfStreamAndVideoConstants ===
 
-// Module 19794 (HideSelfStreamAndVideoConstants)
+// Module 20162 (HideSelfStreamAndVideoConstants)
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/calls/HideSelfStreamAndVideoConstants.tsx");

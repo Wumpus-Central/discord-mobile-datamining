@@ -1,7 +1,7 @@
-// === Module 10877: getEmojiPickerDataRowPremiumInlineRoadblock ===
+// === Module 10881: getEmojiPickerDataRowPremiumInlineRoadblock ===
 
-// Module 10877 (getEmojiPickerDataRowPremiumInlineRoadblock)
-import useEmojiPickerData from "useEmojiPickerData" /* 10875 */;
+// Module 10881 (getEmojiPickerDataRowPremiumInlineRoadblock)
+import useEmojiPickerData from "useEmojiPickerData" /* 10879 */;
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/emoji_picker/native/components/data/getEmojiPickerDataRowPremiumInlineRoadblock.tsx");

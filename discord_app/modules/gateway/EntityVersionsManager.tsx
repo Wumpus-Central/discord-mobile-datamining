@@ -1,18 +1,18 @@
-// === Module 19909: EntityVersionsManager ===
+// === Module 20279: EntityVersionsManager ===
 
-// Module 19909 (EntityVersionsManager)
+// Module 20279 (EntityVersionsManager)
 import LoggerDefault from "Logger" /* 3 */;
 import SnowflakeUtilsDefault from "SnowflakeUtils" /* 11 */;
 import initializeDefault from "initialize" /* 504 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
-import GuildsRequiringDeletedIdsSyncDefault from "GuildsRequiringDeletedIdsSync" /* 9701 */;
-import EmojiStore from "EmojiStore" /* 6024 */;
-import StickersStore from "StickersStore" /* 6065 */;
-import ChannelStore from "ChannelStore" /* 5000 */;
-import GuildRoleStore from "GuildRoleStore" /* 5057 */;
-import GuildStore from "GuildStore" /* 5022 */;
-import GatewayConnectionStore from "GatewayConnectionStore" /* 5724 */;
-import AutomaticLifecycleManager from "AutomaticLifecycleManager" /* 7519 */;
+import GuildsRequiringDeletedIdsSyncDefault from "GuildsRequiringDeletedIdsSync" /* 9703 */;
+import EmojiStore from "EmojiStore" /* 6026 */;
+import StickersStore from "StickersStore" /* 6067 */;
+import ChannelStore from "ChannelStore" /* 5003 */;
+import GuildRoleStore from "GuildRoleStore" /* 5060 */;
+import GuildStore from "GuildStore" /* 5025 */;
+import GatewayConnectionStore from "GatewayConnectionStore" /* 5726 */;
+import AutomaticLifecycleManager from "AutomaticLifecycleManager" /* 7522 */;
 
 function handleDeletedEntityIds(guild_id) {
   importDefault = guild_id;
@@ -36,7 +36,7 @@ function handleDeletedEntityIds(guild_id) {
       const item = keys.forEach((id) => {
         if (!set1.has(id)) {
           const obj2 = { type: "CHANNEL_DELETE", channel: null };
-          const obj3 = { guild_id: set3, id, parent_id: "t" };
+          const obj3 = { guild_id: set3, id, parent_id: "fileBytes" };
           obj2.channel = obj3;
           set3(572).dispatch(obj2);
           const obj = set3(572);

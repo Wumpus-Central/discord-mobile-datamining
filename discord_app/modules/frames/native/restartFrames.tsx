@@ -1,8 +1,8 @@
-// === Module 14396: restartFrames ===
+// === Module 14433: restartFrames ===
 
-// Module 14396 (restartFrames)
-import FramesActionCreatorsDefault from "FramesActionCreators" /* 9801 */;
-import FramesStore from "FramesStore" /* 5346 */;
+// Module 14433 (restartFrames)
+import FramesActionCreatorsDefault from "FramesActionCreators" /* 9802 */;
+import FramesStore from "FramesStore" /* 5349 */;
 
 function restartFrame(frame) {
   if (tmp) {
@@ -13,7 +13,7 @@ function restartFrame(frame) {
   }
   tmp = isLaunched(frame) && !frame.data.proxyTicketRefreshing;
 }
-const isLaunched = fn(5347).isLaunched;
+const isLaunched = fn(5350).isLaunched;
 const size = fn(2);
 const result = size.fileFinishedImporting("modules/frames/native/restartFrames.tsx");
 

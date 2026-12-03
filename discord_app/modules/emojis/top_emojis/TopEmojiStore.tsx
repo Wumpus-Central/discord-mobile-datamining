@@ -1,6 +1,6 @@
-// === Module 6026: TopEmojiStore ===
+// === Module 6028: TopEmojiStore ===
 
-// Module 6026 (TopEmojiStore)
+// Module 6028 (TopEmojiStore)
 import initializeDefault from "initialize" /* 504 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
 

@@ -1,22 +1,22 @@
-// === Module 11013: PlaintextResolvers ===
+// === Module 11017: PlaintextResolvers ===
 
-// Module 11013 (PlaintextResolvers)
+// Module 11017 (PlaintextResolvers)
 import SnowflakeUtilsDefault from "SnowflakeUtils" /* 11 */;
-import UnicodeEmojisDefault from "UnicodeEmojis" /* 5097 */;
-import EmojiUtilsDefault from "EmojiUtils" /* 5101 */;
-import useChannelName from "useChannelName" /* 5766 */;
-import getGuildOrPackEmojiByNameDefault from "getGuildOrPackEmojiByName" /* 8536 */;
-import SlateUtils from "SlateUtils" /* 11014 */;
+import UnicodeEmojisDefault from "UnicodeEmojis" /* 5100 */;
+import EmojiUtilsDefault from "EmojiUtils" /* 5104 */;
+import useChannelName from "useChannelName" /* 5768 */;
+import getGuildOrPackEmojiByNameDefault from "getGuildOrPackEmojiByName" /* 8539 */;
+import SlateUtils from "SlateUtils" /* 11018 */;
 import _slicedToArray from "module_32" /* 32 */;
-import EmojiStore from "EmojiStore" /* 6024 */;
-import ActiveJoinedThreadsStore from "ActiveJoinedThreadsStore" /* 6070 */;
-import ChannelStore from "ChannelStore" /* 5000 */;
-import GuildChannelStore from "GuildChannelStore" /* 5081 */;
-import GuildMemberStore from "GuildMemberStore" /* 5063 */;
-import GuildRoleStore from "GuildRoleStore" /* 5057 */;
-import GuildStore from "GuildStore" /* 5022 */;
-import PermissionStore from "PermissionStore" /* 5083 */;
-import RelationshipStore from "RelationshipStore" /* 5093 */;
+import EmojiStore from "EmojiStore" /* 6026 */;
+import ActiveJoinedThreadsStore from "ActiveJoinedThreadsStore" /* 6072 */;
+import ChannelStore from "ChannelStore" /* 5003 */;
+import GuildChannelStore from "GuildChannelStore" /* 5084 */;
+import GuildMemberStore from "GuildMemberStore" /* 5066 */;
+import GuildRoleStore from "GuildRoleStore" /* 5060 */;
+import GuildStore from "GuildStore" /* 5025 */;
+import PermissionStore from "PermissionStore" /* 5086 */;
+import RelationshipStore from "RelationshipStore" /* 5096 */;
 import UserStore from "UserStore" /* 1388 */;
 
 require = fn;
@@ -187,7 +187,7 @@ function matchesUser(arg0, arg1, username) {
   }
   return tmp;
 }
-let closure_8 = fn(5081).GUILD_SELECTABLE_CHANNELS_KEY;
+let closure_8 = fn(5084).GUILD_SELECTABLE_CHANNELS_KEY;
 const Permissions = fn(1071).Permissions;
 const EmojiIntention = fn(1391).EmojiIntention;
 const size = fn(2);

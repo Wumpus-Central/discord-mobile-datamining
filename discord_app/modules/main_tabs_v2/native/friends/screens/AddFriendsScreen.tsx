@@ -1,20 +1,20 @@
-// === Module 19284: AddFriendsScreen ===
+// === Module 19653: AddFriendsScreen ===
 
-// Module 19284 (AddFriendsScreen)
+// Module 19653 (AddFriendsScreen)
 import applyDefault from "apply" /* 12 */;
 import nativeDefault from "native" /* 575 */;
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1257 */;
-import showUserProfileActionSheetDefault from "showUserProfileActionSheet" /* 5721 */;
-import InstantInviteActionCreatorsDefault from "InstantInviteActionCreators" /* 7884 */;
-import ContactSyncModalActionCreators from "ContactSyncModalActionCreators" /* 13436 */;
-import ContactSyncUtils from "ContactSyncUtils" /* 13440 */;
-import IncomingRequestRow from "IncomingRequestRow" /* 19287 */;
-import ContactSuggestionRow from "ContactSuggestionRow" /* 19289 */;
+import showUserProfileActionSheetDefault from "showUserProfileActionSheet" /* 5723 */;
+import InstantInviteActionCreatorsDefault from "InstantInviteActionCreators" /* 7888 */;
+import ContactSyncModalActionCreators from "ContactSyncModalActionCreators" /* 13432 */;
+import ContactSyncUtils from "ContactSyncUtils" /* 13436 */;
+import IncomingRequestRow from "IncomingRequestRow" /* 19656 */;
+import ContactSuggestionRow from "ContactSuggestionRow" /* 19658 */;
 import _slicedToArray from "module_32" /* 32 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import noop from "module_19" /* 19 */;
-import GameRelationshipStore from "GameRelationshipStore" /* 9708 */;
-import RelationshipStore from "RelationshipStore" /* 5093 */;
+import GameRelationshipStore from "GameRelationshipStore" /* 9710 */;
+import RelationshipStore from "RelationshipStore" /* 5096 */;
 import UserStore from "UserStore" /* 1388 */;
 
 const require = globalThis.__r;
@@ -59,14 +59,14 @@ function areHydratedGameFriendRequestRowStatesEqual(arr, arg1) {
 }
 get_ActivityIndicator = fn(17);
 ({ View: closure_6, ScrollView: metroImportDefault } = get_ActivityIndicator);
-const Sections = fn(13460).Sections;
+const Sections = fn(13456).Sections;
 const Constants = fn(1071);
 ({ AnalyticEvents: closure_12, AnalyticsSections: map1, InstantInviteSources: closure_14, RelationshipTypes: closure_15 } = Constants);
-const ContactPermissions = fn(13438).ContactPermissions;
+const ContactPermissions = fn(13434).ContactPermissions;
 const jsxProd = fn(21);
 ({ jsx: closure_17, jsxs: closure_18 } = jsxProd);
 let closure_19 = { FIND_FRIENDS: 0, [0]: "FIND_FRIENDS", INCOMING_FRIEND_REQUESTS: 1, [1]: "INCOMING_FRIEND_REQUESTS", INCOMING_GAME_FRIEND_REQUESTS: 2, [2]: "INCOMING_GAME_FRIEND_REQUESTS", CONTACT_SUGGESTIONS: 3, [3]: "CONTACT_SUGGESTIONS" };
-const createStyles = fn(5151);
+const createStyles = fn(5154);
 let obj2 = { container: { flex: 1 }, inviteAppsContainerNonSticky: { backgroundColor: nativeDefault.colors.MOBILE_ACTIONSHEET_BACKGROUND, paddingVertical: nativeDefault.space.PX_16 }, inviteAppsContentContainer: { paddingTop: 0, paddingBottom: 0, minWidth: "100%" }, emptyContainer: null, emptyActionContainer: null, loading: null };
 let obj3 = { backgroundColor: nativeDefault.colors.MOBILE_ACTIONSHEET_BACKGROUND, paddingVertical: nativeDefault.space.PX_16 };
 obj2.emptyContainer = { backgroundColor: nativeDefault.colors.MOBILE_ACTIONSHEET_BACKGROUND };
@@ -186,9 +186,9 @@ export default function AddFriendsScreen(navigation) {
       }
     });
     return applyDefault.unionBy(items1, items, (id) => id.id).sort((arg0, arg1) => {
-      const name = source_page(5207).getName(arg0);
-      const obj = source_page(5207);
-      return name.localeCompare(source_page(5207).getName(arg1));
+      const name = source_page(5210).getName(arg0);
+      const obj = source_page(5210);
+      return name.localeCompare(source_page(5210).getName(arg1));
     });
   });
   let obj5 = navigation(analyticsLocations[27]);
@@ -223,9 +223,9 @@ export default function AddFriendsScreen(navigation) {
     });
     let obj = source_page(analyticsLocations[28]);
     return source_page(analyticsLocations[28]).unionBy(items1, items, (user) => user.user.id).sort((user, user2) => {
-      const name = items1(5207).getName(user.user);
-      const obj = items1(5207);
-      return name.localeCompare(items1(5207).getName(user2.user));
+      const name = items1(5210).getName(user.user);
+      const obj = items1(5210);
+      return name.localeCompare(items1(5210).getName(user2.user));
     });
   }, items4, closure_24);
   let obj6 = navigation(analyticsLocations[27]);

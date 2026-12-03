@@ -1,24 +1,24 @@
-// === Module 16055: links ===
+// === Module 16110: links ===
 
-// Module 16055 (links)
+// Module 16110 (links)
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1257 */;
 import PlatformUtils from "PlatformUtils" /* 1380 */;
-import embeddedActivityLocationUtils from "embeddedActivityLocationUtils" /* 5072 */;
-import CrossPlatformNativeUtilsDefault from "CrossPlatformNativeUtils" /* 5157 */;
-import RPCErrorDefault from "RPCError" /* 7691 */;
-import openUserSettings from "openUserSettings" /* 8164 */;
-import createRpcJoiSchemaObjectDefault from "createRpcJoiSchemaObject" /* 14032 */;
-import RPCHelpers from "RPCHelpers" /* 14035 */;
-import validateEmbeddedAppFrame from "validateEmbeddedAppFrame" /* 16021 */;
-import createSocketGateDefault from "createSocketGate" /* 16045 */;
-import getEmbeddedActivityPopoutWindowKeyDefault from "getEmbeddedActivityPopoutWindowKey" /* 16056 */;
-import internalDeepLinks from "internalDeepLinks" /* 16057 */;
-import fetchIsLinkTrusted from "fetchIsLinkTrusted" /* 16058 */;
-import openActivityShareLinkModal from "openActivityShareLinkModal" /* 16060 */;
-import getFrameChannelIdDefault from "getFrameChannelId" /* 16063 */;
+import embeddedActivityLocationUtils from "embeddedActivityLocationUtils" /* 5075 */;
+import CrossPlatformNativeUtilsDefault from "CrossPlatformNativeUtils" /* 5160 */;
+import RPCErrorDefault from "RPCError" /* 7694 */;
+import openUserSettings from "openUserSettings" /* 8168 */;
+import createRpcJoiSchemaObjectDefault from "createRpcJoiSchemaObject" /* 14071 */;
+import RPCHelpers from "RPCHelpers" /* 14074 */;
+import validateEmbeddedAppFrame from "validateEmbeddedAppFrame" /* 16076 */;
+import createSocketGateDefault from "createSocketGate" /* 16100 */;
+import getEmbeddedActivityPopoutWindowKeyDefault from "getEmbeddedActivityPopoutWindowKey" /* 16111 */;
+import internalDeepLinks from "internalDeepLinks" /* 16112 */;
+import fetchIsLinkTrusted from "fetchIsLinkTrusted" /* 16113 */;
+import openActivityShareLinkModal from "openActivityShareLinkModal" /* 16115 */;
+import getFrameChannelIdDefault from "getFrameChannelId" /* 16118 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
-import EmbeddedActivitiesStore from "EmbeddedActivitiesStore" /* 4999 */;
-import ApplicationStore from "ApplicationStore" /* 2167 */;
+import EmbeddedActivitiesStore from "EmbeddedActivitiesStore" /* 5002 */;
+import ApplicationStore from "ApplicationStore" /* 2168 */;
 
 require = fn;
 function trackExternalLink(application, arg1, arg2) {
@@ -58,7 +58,7 @@ let closure_12 = async function _openExternalLink(arg0, arg1) {
         let obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "JSON", done: "JSON" };
+        return { value: "JSON", done: null };
       }
     } else {
       try {
@@ -163,7 +163,7 @@ let closure_12 = async function _openExternalLink(arg0, arg1) {
                   return false;
                 },
                 onConfirm() {
-                  closure_1(5852)(href);
+                  closure_1(5854)(href);
                   const str = new URL(href);
                   let tmp5 = "client.vibeyard.tools" === str.hostname;
                   if (tmp5) {
@@ -226,17 +226,17 @@ let closure_12 = async function _openExternalLink(arg0, arg1) {
     }
   })();
 };
-let Constants = fn(5828);
+let Constants = fn(5830);
 ({ RPC_AUTHENTICATED_SCOPE, RPC_SCOPE_CONFIG, RPC_EMBEDDED_APP_SCOPE } = Constants);
 Constants = fn(1071);
 ({ RPCCommands, RPCErrors: closure_6, UserSettingsSections: metroImportDefault, AnalyticEvents: closure_8 } = Constants);
-Constants = fn(2147);
+Constants = fn(2148);
 const items = [, ];
 ({ AM_HARMONY_PRD_APPLICATION_ID: arr[0], AM_HARMONY_STG_APPLICATION_ID: arr[1] } = Constants);
 const set = new Set(items);
 let closure_10 = createSocketGateDefault({ cooldownMs: 1000 });
 let obj = {};
-let CONTEXT_MENU_ICON_NAMES = fn(16028);
+let CONTEXT_MENU_ICON_NAMES = fn(16083);
 let obj3 = {
   scope: null,
   handler(socket) {
@@ -283,16 +283,16 @@ let obj4 = {
 const items2 = [RPC_AUTHENTICATED_SCOPE];
 obj4.scope = { [RPC_SCOPE_CONFIG.ANY]: items2 };
 obj[RPCCommands.NAVIGATE_TO_CONNECTIONS] = obj4;
-CONTEXT_MENU_ICON_NAMES = fn(16028);
+CONTEXT_MENU_ICON_NAMES = fn(16083);
 let obj6 = {
   scope: null,
   handler(socket) {
     socket = socket.socket;
     ({ custom_id: importDefault, message: dependencyMap, link_id: asyncGeneratorStep } = socket.args);
-    let result = socket(14035).validatePostMessageTransport(socket.transport);
-    let obj = socket(14035);
+    let result = socket(14074).validatePostMessageTransport(socket.transport);
+    let obj = socket(14074);
     let tmp = socket;
-    const validateApplicationResult = socket(14035).validateApplication(socket.application);
+    const validateApplicationResult = socket(14074).validateApplication(socket.application);
     c4 = validateApplicationResult;
     if (null == validateApplicationResult) {
       const obj3 = { errorCode: constants.INVALID_COMMAND };
@@ -323,9 +323,9 @@ let obj6 = {
         const tmp10 = new RPCErrorDefault(obj4, "This application cannot access this API");
         throw tmp10;
       }
-      tmpResult = tmp(2153);
+      tmpResult = tmp(2154);
     }
-    let obj2 = socket(14035);
+    let obj2 = socket(14074);
   }
 };
 const items3 = [RPC_AUTHENTICATED_SCOPE];

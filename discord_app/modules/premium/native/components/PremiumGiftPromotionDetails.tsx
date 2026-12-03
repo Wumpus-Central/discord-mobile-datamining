@@ -3,18 +3,18 @@
 // Module 10282 (PremiumGiftPromotionDetails)
 import initialize from "initialize" /* 504 */;
 import nativeDefault from "native" /* 575 */;
-import CollectiblesItemType from "CollectiblesItemType" /* 2115 */;
-import Text_Text from "Text/Text" /* 5670 */;
-import FastImageDefault from "FastImage" /* 5864 */;
-import SKUPreview from "SKUPreview" /* 8676 */;
+import CollectiblesItemType from "CollectiblesItemType" /* 2116 */;
+import Text_Text from "Text/Text" /* 5672 */;
+import FastImageDefault from "FastImage" /* 5866 */;
+import SKUPreview from "SKUPreview" /* 8679 */;
 import noop from "module_19" /* 19 */;
-import AccessibilityStore from "AccessibilityStore" /* 5152 */;
+import AccessibilityStore from "AccessibilityStore" /* 5155 */;
 
 require = fn;
 function PremiumGiftPromotionDetailsBase(arg0) {
   ({ titleVariant, titleColor, subtitleVariant, subtitleColor } = arg0);
   ({ style, graphic, topContent, title, subtitle } = arg0);
-  const tmp = closure_9();
+  const tmp = closure_10();
   const obj = { style: null, children: null };
   items = [tmp.container, style];
   obj.style = items;
@@ -30,7 +30,7 @@ function PremiumGiftPromotionDetailsBase(arg0) {
   }
   obj3.color = titleColor;
   obj3.children = title;
-  items2[1] = timestampProducer(Text_Text.Text, obj3);
+  items2[1] = metroImportDefault(Text_Text.Text, obj3);
   if (subtitleVariant == null) {
     subtitleVariant = "body-sm/medium";
   }
@@ -40,11 +40,11 @@ function PremiumGiftPromotionDetailsBase(arg0) {
   }
   obj4.color = subtitleColor;
   obj4.children = subtitle;
-  items2[2] = timestampProducer(Text_Text.Text, obj4);
+  items2[2] = metroImportDefault(Text_Text.Text, obj4);
   obj2.children = items2;
-  items1[1] = metroImportDefault(View, obj2);
+  items1[1] = React5(hasOwnProperty, obj2);
   obj.children = items1;
-  return metroImportDefault(View, obj);
+  return React5(hasOwnProperty, obj);
 }
 function AnimatedImage(shouldAnimate) {
   let flag = shouldAnimate.shouldAnimate;
@@ -59,26 +59,35 @@ function AnimatedImage(shouldAnimate) {
     flag = !stateFromStores;
   }
   obj2.enableAnimation = flag;
-  return timestampProducer(FastImageDefault, obj2);
+  return metroImportDefault(FastImageDefault, obj2);
 }
-const View = fn(17).View;
+get_ActivityIndicator = fn(17);
+({ StyleSheet: closure_4, View: hasOwnProperty } = get_ActivityIndicator);
 const jsxProd = fn(21);
-({ jsx: closure_6, jsxs: metroImportDefault } = jsxProd);
+({ jsx: metroImportDefault, jsxs: closure_8 } = jsxProd);
 const PX_40 = nativeDefault.space.PX_40;
-let createStyles = fn(5151);
-let closure_9 = createStyles.createStyles(() => {
+let createStyles = fn(5154);
+let closure_10 = createStyles.createStyles(() => {
   const obj = { container: { flexDirection: "row", alignItems: "flex-start", gap: nativeDefault.space.PX_12 }, image: null, textContainer: null };
   const size = { width: 64, height: 64, borderRadius: nativeDefault.radii.xs };
   obj.image = size;
   obj.textContainer = { flex: 1, alignSelf: "center" };
   return obj;
 });
-createStyles = fn(5151);
-let obj3 = { preview: null };
-let size = { width: PX_40, height: PX_40, borderRadius: nativeDefault.radii.xs, backgroundColor: nativeDefault.colors.BACKGROUND_MOD_SUBTLE, border: { borderBottomColor: nativeDefault.colors.BORDER_SUBTLE, borderBottomWidth: 1 }, overflow: "hidden" };
-obj3.preview = size;
-let closure_12 = createStyles.createStyles(obj3);
-size = fn(2);
+createStyles = fn(5154);
+let closure_13 = createStyles.createStyles((width) => {
+  const obj = { preview: null, lockedOverlay: null };
+  const size = { width, height: width, borderRadius: nativeDefault.radii.xs, backgroundColor: nativeDefault.colors.BACKGROUND_MOD_SUBTLE, border: { borderBottomColor: nativeDefault.colors.BORDER_SUBTLE, borderBottomWidth: 1 }, overflow: "hidden" };
+  obj.preview = size;
+  const obj3 = {};
+  const merged = Object.assign(absoluteFillObject.absoluteFillObject);
+  obj3.alignItems = "center";
+  obj3.justifyContent = "center";
+  obj3.backgroundColor = nativeDefault.colors.BACKGROUND_SCRIM;
+  obj.lockedOverlay = obj3;
+  return obj;
+});
+let size = fn(2);
 const result = size.fileFinishedImporting("modules/premium/native/components/PremiumGiftPromotionDetails.tsx");
 
 export default function PremiumGiftPromotionDetails(imageUrl) {
@@ -87,15 +96,24 @@ export default function PremiumGiftPromotionDetails(imageUrl) {
   let tmp3Result = null != imageUrl;
   if (tmp3Result) {
     const obj = { style: tmp2.image, imageUrl, shouldAnimate: imageUrl.shouldAnimate };
-    tmp3Result = timestampProducer(AnimatedImage, obj);
+    tmp3Result = metroImportDefault(AnimatedImage, obj);
   }
   const merged1 = Object.assign(merged);
-  return timestampProducer(PremiumGiftPromotionDetailsBase, { graphic: tmp3Result });
+  return metroImportDefault(PremiumGiftPromotionDetailsBase, { graphic: tmp3Result });
 };
 export function PremiumGiftPromotionCollectibleRewardDetails(product) {
   product = product.product;
   require = product;
-  const merged = Object.assign(product, Object.assign({ product: 0 }));
+  let previewSize = product.previewSize;
+  if (previewSize === undefined) {
+    previewSize = PX_40;
+  }
+  let flag = product.isLocked;
+  if (flag === undefined) {
+    flag = false;
+  }
+  const merged = Object.assign(product, Object.assign({ product: 0, previewSize: 0, isLocked: 0 }));
+  const tmp2 = closure_13(previewSize);
   items = [product];
   const memo = noop.useMemo(() => {
     if (null != product) {
@@ -111,28 +129,32 @@ export function PremiumGiftPromotionCollectibleRewardDetails(product) {
       }
     }
   }, items);
-  if (null == memo) {
-    const obj2 = { graphic: tmp6 };
-    const merged1 = Object.assign(merged);
-    return closure_6(tmp5, obj2);
-  } else {
+  let tmp7Result = null != memo;
+  if (tmp7Result) {
     let obj = { style: tmp2.preview, children: null };
-    let obj3 = { collectiblesItemData: memo, size: null };
+    const obj2 = { collectiblesItemData: memo, size: null };
     if ("bundle" === memo.type) {
       const _Math2 = Math;
-      let rounded = Math.floor(1.2 * PX_40);
+      let rounded = Math.floor(1.2 * previewSize);
     } else {
-      rounded = PX_40;
-      if (memo.item.type === tmp8(2115).CollectiblesItemType.AVATAR_DECORATION) {
+      rounded = previewSize;
+      if (memo.item.type === tmp9(2116).CollectiblesItemType.AVATAR_DECORATION) {
         const _Math = Math;
-        rounded = Math.floor(1.5 * PX_40);
+        rounded = Math.floor(1.5 * previewSize);
       }
     }
-    obj3.size = rounded;
-    obj3 = closure_6(SKUPreview.CollectiblesPreview, obj3);
-    obj.children = obj3;
-    closure_6(View, obj);
-    tmp8 = require;
+    obj2.size = rounded;
+    const items1 = [closure_7(SKUPreview.CollectiblesPreview, obj2), ];
+    if (flag) {
+      let obj3 = { style: tmp2.lockedOverlay, children: null };
+      const obj4 = { size: "xs", color: nativeDefault.colors.ICON_OVERLAY_LIGHT };
+      obj3.children = closure_7(tmp9(6723).LockIcon, obj4);
+      flag = closure_7(closure_5, obj3);
+    }
+    items1[1] = flag;
+    obj.children = items1;
+    tmp7Result = closure_8(closure_5, obj);
   }
-  tmp2 = closure_12();
+  const merged1 = Object.assign(merged);
+  return closure_7(PremiumGiftPromotionDetailsBase, { graphic: tmp7Result });
 }

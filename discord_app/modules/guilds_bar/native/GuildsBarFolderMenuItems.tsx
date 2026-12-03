@@ -1,8 +1,8 @@
-// === Module 18258: GuildsBarFolderMenuItems ===
+// === Module 18641: GuildsBarFolderMenuItems ===
 
-// Module 18258 (GuildsBarFolderMenuItems)
+// Module 18641 (GuildsBarFolderMenuItems)
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
-import SortedGuildStore from "SortedGuildStore" /* 6003 */;
+import SortedGuildStore from "SortedGuildStore" /* 6005 */;
 
 const require = globalThis.__r;
 
@@ -28,7 +28,7 @@ export function getGuildFolderMenuItems(id) {
           const obj2 = { value, done: true };
           return obj2;
         } else {
-          return { value: "JSON", done: "JSON" };
+          return { value: "JSON", done: null };
         }
       } else {
         try {
@@ -86,7 +86,7 @@ export function getGuildFolderMenuItems(id) {
           const obj2 = { value, done: true };
           return obj2;
         } else {
-          return { value: "JSON", done: "JSON" };
+          return { value: "JSON", done: null };
         }
       } else {
         try {
@@ -115,7 +115,7 @@ export function getGuildFolderMenuItems(id) {
           } else {
             const result = value.showGuildsBarFolderModal(closure_128_0);
             c2 = 3;
-            return { value: "JSON", done: "JSON" };
+            return { value: "JSON", done: null };
           }
         } catch (tmp10) {
           c2 = tmp;

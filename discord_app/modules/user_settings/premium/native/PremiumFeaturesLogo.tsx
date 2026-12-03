@@ -1,8 +1,8 @@
 // === Module 10020: PremiumFeaturesLogo ===
 
 // Module 10020 (PremiumFeaturesLogo)
-import PremiumUtils from "PremiumUtils" /* 2176 */;
-import _modDef5954 from "module_5954" /* 5954 */;
+import PremiumUtils from "PremiumUtils" /* 2177 */;
+import _modDef5956 from "module_5956" /* 5956 */;
 import _modDef10021 from "module_10021" /* 10021 */;
 import noop from "module_19" /* 19 */;
 
@@ -19,10 +19,10 @@ export default function PremiumFeaturesLogo(premiumType) {
     let tmp = importDefault;
   } else {
     tmp = importDefault;
-    tmp3 = _modDef5954;
+    tmp3 = _modDef5956;
   }
   const obj = { accessible: true, accessibilityLabel: null, accessibilityRole: "header", style: null, resizeMode: "contain", source: null };
-  const tmpResult = tmp(5864);
+  const tmpResult = tmp(5866);
   obj.accessibilityLabel = PremiumUtils.getPremiumTypeDisplayName(premiumType);
   obj.style = premiumType.style;
   obj.source = tmp3;

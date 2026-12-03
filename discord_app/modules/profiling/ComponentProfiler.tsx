@@ -1,6 +1,6 @@
-// === Module 10767: ComponentProfiler ===
+// === Module 10771: ComponentProfiler ===
 
-// Module 10767 (ComponentProfiler)
+// Module 10771 (ComponentProfiler)
 import noop from "module_19" /* 19 */;
 
 const jsx = fn(21).jsx;

@@ -1,7 +1,7 @@
-// === Module 17798: NotifyFriendsOnCustomStatusUpdateExperiment ===
+// === Module 17855: NotifyFriendsOnCustomStatusUpdateExperiment ===
 
-// Module 17798 (NotifyFriendsOnCustomStatusUpdateExperiment)
-import ApexExperiment from "ApexExperiment" /* 1452 */;
+// Module 17855 (NotifyFriendsOnCustomStatusUpdateExperiment)
+import ApexExperiment from "ApexExperiment" /* 1453 */;
 import size from "module_2" /* 2 */;
 
 const apexExperiment = ApexExperiment.createApexExperiment({ kind: "user", name: "2026-11-notify-friends-on-custom-status-update", defaultConfig: { enabled: false }, variations: { 0: { enabled: false }, 1: { enabled: true } } });

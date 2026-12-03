@@ -1,6 +1,6 @@
-// === Module 6004: ExpandedGuildFolderStore ===
+// === Module 6006: ExpandedGuildFolderStore ===
 
-// Module 6004 (ExpandedGuildFolderStore)
+// Module 6006 (ExpandedGuildFolderStore)
 import initializeDefault from "initialize" /* 504 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import UserSettingsProtoStore from "UserSettingsProtoStore" /* 1232 */;

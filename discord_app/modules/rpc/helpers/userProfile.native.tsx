@@ -1,9 +1,9 @@
-// === Module 16081: userProfile ===
+// === Module 16136: userProfile ===
 
-// Module 16081 (userProfile)
-import showUserProfileActionSheet from "showUserProfileActionSheet" /* 5721 */;
+// Module 16136 (userProfile)
+import showUserProfileActionSheet from "showUserProfileActionSheet" /* 5723 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
-import ActionSheetStore from "ActionSheetStore" /* 5580 */;
+import ActionSheetStore from "ActionSheetStore" /* 5582 */;
 import UserStore from "UserStore" /* 1388 */;
 
 require = fn;
@@ -27,7 +27,7 @@ export function openUserProfile(arg0) {
         const obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "JSON", done: "JSON" };
+        return { value: "JSON", done: null };
       }
     } else {
       try {
@@ -45,7 +45,7 @@ export function openUserProfile(arg0) {
             if (null == authStore.getUser(require)) {
               v2 = 3;
               c3 = 1;
-              const obj4 = { value: tmp3(7746).getUser(require), done: false };
+              const obj4 = { value: tmp3(7760).getUser(require), done: false };
               return obj4;
             }
           }
@@ -86,7 +86,7 @@ export function openUserProfile(arg0) {
           const obj8 = { userId: closure_128_0, channelId: closure_128_1, onClose: closure_128_3 };
           v2 = 2;
           c3 = 1;
-          const obj9 = { value: v2(5721)(obj8), done: false };
+          const obj9 = { value: v2(5723)(obj8), done: false };
           return obj9;
         }
       } catch (tmp29) {

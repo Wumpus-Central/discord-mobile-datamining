@@ -1,11 +1,11 @@
-// === Module 1453: apex/ApexExperiment ===
+// === Module 1454: apex/ApexExperiment ===
 
-// Module 1453 (apex/ApexExperiment)
+// Module 1454 (apex/ApexExperiment)
 import initialize from "initialize" /* 504 */;
 import ApexUnitUtils from "ApexUnitUtils" /* 1254 */;
 import FingerprintUtils from "FingerprintUtils" /* 1255 */;
 import GlobalUtils from "GlobalUtils" /* 1256 */;
-import discord_common_apex_ApexExperimentDefault from "discord_common/apex/ApexExperiment" /* 1454 */;
+import discord_common_apex_ApexExperimentDefault from "discord_common/apex/ApexExperiment" /* 1455 */;
 import _slicedToArray from "module_32" /* 32 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
 import ApexExperimentStore from "ApexExperimentStore" /* 1247 */;
@@ -38,5 +38,5 @@ const result = size.fileFinishedImporting("modules/experiments/apex/ApexExperime
 export default function createApexExperiment(definition) {
   return discord_common_apex_ApexExperimentDefault(definition, ApexExperimentStore, ApexUnitUtils.getUnitId, useUnitId);
 };
-export const ApexExperiment = fn(1454).ApexExperiment;
+export const ApexExperiment = fn(1455).ApexExperiment;
 export const getUnitId = fn(1254).getUnitId;

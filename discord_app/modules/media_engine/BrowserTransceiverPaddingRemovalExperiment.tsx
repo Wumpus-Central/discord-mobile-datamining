@@ -1,7 +1,7 @@
-// === Module 5482: BrowserTransceiverPaddingRemovalExperiment ===
+// === Module 5484: BrowserTransceiverPaddingRemovalExperiment ===
 
-// Module 5482 (BrowserTransceiverPaddingRemovalExperiment)
-import ApexExperiment from "ApexExperiment" /* 1452 */;
+// Module 5484 (BrowserTransceiverPaddingRemovalExperiment)
+import ApexExperiment from "ApexExperiment" /* 1453 */;
 import size from "module_2" /* 2 */;
 
 const obj = { name: "2026-04-browser-transceiver-padding-removal", kind: "user", defaultConfig: { enabled: false }, variations: null };

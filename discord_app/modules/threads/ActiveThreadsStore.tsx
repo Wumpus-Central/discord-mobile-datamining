@@ -1,12 +1,12 @@
-// === Module 6071: ActiveThreadsStore ===
+// === Module 6073: ActiveThreadsStore ===
 
-// Module 6071 (ActiveThreadsStore)
+// Module 6073 (ActiveThreadsStore)
 import SnowflakeUtilsDefault from "SnowflakeUtils" /* 11 */;
 import applyDefault from "apply" /* 12 */;
 import initializeDefault from "initialize" /* 504 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
-import ChannelRecord from "ChannelRecord" /* 5004 */;
-import ChannelStore from "ChannelStore" /* 5000 */;
+import ChannelRecord from "ChannelRecord" /* 5007 */;
+import ChannelStore from "ChannelStore" /* 5003 */;
 import size from "module_2" /* 2 */;
 
 function handleThreadCreateOrUpdate(channel) {

@@ -1,12 +1,12 @@
-// === Module 17591: UserSettingsDesignSystemButton ===
+// === Module 17648: UserSettingsDesignSystemButton ===
 
-// Module 17591 (UserSettingsDesignSystemButton)
+// Module 17648 (UserSettingsDesignSystemButton)
 import nativeDefault from "native" /* 575 */;
-import components_Button_Button from "components/Button/Button" /* 5684 */;
-import LinearGradientDefault from "LinearGradient" /* 5697 */;
-import IconButton from "IconButton" /* 7999 */;
-import _modDef8340 from "module_8340" /* 8340 */;
-import _modDef9211 from "module_9211" /* 9211 */;
+import components_Button_Button from "components/Button/Button" /* 5686 */;
+import LinearGradientDefault from "LinearGradient" /* 5699 */;
+import IconButton from "IconButton" /* 8003 */;
+import _modDef8344 from "module_8344" /* 8344 */;
+import _modDef9214 from "module_9214" /* 9214 */;
 import _modDef10522 from "module_10522" /* 10522 */;
 import _modDef10548 from "module_10548" /* 10548 */;
 import _modDef10552 from "module_10552" /* 10552 */;
@@ -15,13 +15,13 @@ import _modDef10554 from "module_10554" /* 10554 */;
 import _modDef10555 from "module_10555" /* 10555 */;
 import _modDef10556 from "module_10556" /* 10556 */;
 import ImageButton from "ImageButton" /* 10558 */;
-import _modDef10659 from "module_10659" /* 10659 */;
-import _modDef11250 from "module_11250" /* 11250 */;
-import ToggleButton from "ToggleButton" /* 15167 */;
-import useToggleButtonProps from "useToggleButtonProps" /* 15168 */;
-import ToggleIconButton from "ToggleIconButton" /* 15169 */;
-import useDesignSystemSettingsStateDefault from "useDesignSystemSettingsState" /* 17592 */;
-import _modDef17593 from "module_17593" /* 17593 */;
+import _modDef10663 from "module_10663" /* 10663 */;
+import _modDef11254 from "module_11254" /* 11254 */;
+import ToggleButton from "ToggleButton" /* 15222 */;
+import useToggleButtonProps from "useToggleButtonProps" /* 15223 */;
+import ToggleIconButton from "ToggleIconButton" /* 15224 */;
+import useDesignSystemSettingsStateDefault from "useDesignSystemSettingsState" /* 17649 */;
+import _modDef17650 from "module_17650" /* 17650 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
 
@@ -71,7 +71,7 @@ function ExampleButton(arg0) {
   obj.size = buttonSize;
   let tmpResult;
   if (showIcon) {
-    tmpResult = _modDef17593;
+    tmpResult = _modDef17650;
   }
   obj.icon = tmpResult;
   obj.iconPosition = iconPosition;
@@ -203,7 +203,7 @@ function ExampleToggleButton() {
   [pressed, closure_1] = noop.useState(false);
   return refs(ToggleButton.ToggleButton, {
     text: "Notifications",
-    icon: _modDef8340,
+    icon: _modDef8344,
     pressed,
     onPress() {
       return closure_1(!first);
@@ -218,8 +218,8 @@ function ExampleToggleIconButton(variant) {
   [pressed, closure_1] = noop.useState(false);
   return refs(ToggleIconButton.ToggleIconButton, {
     accessibilityLabel: "" + variant + " notifications",
-    icon: _modDef8340,
-    selectedIcon: _modDef10659,
+    icon: _modDef8344,
+    selectedIcon: _modDef10663,
     pressed,
     onPress() {
       return closure_1(!first);
@@ -232,9 +232,9 @@ function ExampleCustomIconToggleButton() {
   [first, closure_1] = noop.useState(false);
   const obj2 = { on: null, off: null };
   const obj = useToggleButtonProps;
-  obj2.on = { variant: "destructive", accessibilityLabel: "Mute", icon: _modDef9211 };
-  const obj3 = { variant: "destructive", accessibilityLabel: "Mute", icon: _modDef9211 };
-  obj2.off = { variant: "secondary", accessibilityLabel: "Mute", icon: _modDef9211 };
+  obj2.on = { variant: "destructive", accessibilityLabel: "Mute", icon: _modDef9214 };
+  const obj3 = { variant: "destructive", accessibilityLabel: "Mute", icon: _modDef9214 };
+  obj2.off = { variant: "secondary", accessibilityLabel: "Mute", icon: _modDef9214 };
   const toggleIconButtonProps = obj.useToggleIconButtonProps(obj2, first);
   const obj5 = {};
   const merged = Object.assign(toggleIconButtonProps);
@@ -256,7 +256,7 @@ let closure_14 = ["primary-overlay", "secondary-overlay"];
 let closure_15 = ["destructive", "active"];
 let closure_16 = ["expressive"];
 let closure_17 = ["experimental_premium-primary", "experimental_premium-secondary"];
-const createStyles = fn(5151);
+const createStyles = fn(5154);
 let obj2 = { container: { paddingHorizontal: nativeDefault.space.PX_16 }, buttonContainer: null, toggleIconButtonRow: null, overlayButtonContainer: null };
 let obj3 = { paddingHorizontal: nativeDefault.space.PX_16 };
 obj2.buttonContainer = { paddingHorizontal: nativeDefault.space.PX_16, paddingVertical: nativeDefault.space.PX_8 };
@@ -398,7 +398,7 @@ export default function UserSettingsDesignSystemButton() {
       return refs(hasOwnProperty, obj, variant);
     })
   };
-  obj25.icon = closure_10(require("components/Button/Button").Button.Icon, { source: _modDef11250 });
+  obj25.icon = closure_10(require("components/Button/Button").Button.Icon, { source: _modDef11254 });
   obj24.children = closure_10(require("components/Button/Button").Button, obj25);
   const items9 = [closure_10(closure_5, obj24), ];
   const obj27 = { style: tmp.buttonContainer, children: null };
@@ -411,7 +411,7 @@ export default function UserSettingsDesignSystemButton() {
     size: "md",
     icon: null
   };
-  const obj26 = { source: _modDef11250 };
+  const obj26 = { source: _modDef11254 };
   obj28.icon = closure_10(require("components/Button/Button").Button.Icon, { variant: "entity", source: _modDef10548 });
   obj27.children = closure_10(require("components/Button/Button").Button, obj28);
   items9[1] = closure_10(closure_5, obj27);
@@ -432,7 +432,7 @@ export default function UserSettingsDesignSystemButton() {
     variant: "secondary",
     text: "Neque porro quisquam est qui dolorem ipsum quia dolor sit amet, consectetur",
     size: "md",
-    icon: _modDef11250
+    icon: _modDef11254
   });
   const items11 = [closure_10(closure_5, obj33), , , ];
   const obj35 = { style: tmp.buttonContainer, children: null };
@@ -443,7 +443,7 @@ export default function UserSettingsDesignSystemButton() {
     variant: "secondary",
     text: "Neque porro quisquam est qui dolorem ipsum quia dolor sit amet, consectetur",
     size: "md",
-    icon: _modDef11250
+    icon: _modDef11254
   };
   obj35.children = closure_10(require("components/Button/Button").Button, {
     onPress() {
@@ -452,7 +452,7 @@ export default function UserSettingsDesignSystemButton() {
     variant: "secondary",
     text: "Neque porro quisquam est qui dolorem ipsum quia dolor sit amet, consectetur",
     size: "md",
-    icon: _modDef11250,
+    icon: _modDef11254,
     iconPosition: "end"
   });
   items11[1] = closure_10(closure_5, obj35);
@@ -497,7 +497,7 @@ export default function UserSettingsDesignSystemButton() {
     variant: "secondary",
     text: "Neque porro quisquam est qui dolorem ipsum quia dolor sit amet, consectetur",
     size: "md",
-    icon: _modDef11250,
+    icon: _modDef11254,
     iconPosition: "end"
   };
   const obj38 = {

@@ -1,18 +1,18 @@
-// === Module 19232: ThreadsScreen ===
+// === Module 19601: ThreadsScreen ===
 
-// Module 19232 (ThreadsScreen)
+// Module 19601 (ThreadsScreen)
 import nativeDefault from "native" /* 575 */;
-import useSafeAreaInsetsKeyboardAwareDefault from "useSafeAreaInsetsKeyboardAware" /* 7252 */;
-import navigateToThreadCreation from "navigateToThreadCreation" /* 11259 */;
-import ThreadListDefault from "ThreadList" /* 19233 */;
+import useSafeAreaInsetsKeyboardAwareDefault from "useSafeAreaInsetsKeyboardAware" /* 7255 */;
+import navigateToThreadCreation from "navigateToThreadCreation" /* 11263 */;
+import ThreadListDefault from "ThreadList" /* 19602 */;
 import noop from "module_19" /* 19 */;
-import ChannelStore from "ChannelStore" /* 5000 */;
+import ChannelStore from "ChannelStore" /* 5003 */;
 
 require = fn;
 function ThreadsScreen(channel) {
   channel = channel.channel;
   const tmp = closure_9();
-  const canStartThread = channel(7675).useCanStartThread(channel);
+  const canStartThread = channel(7678).useCanStartThread(channel);
   items = [channel];
   const callback = noop.useCallback(() => {
     const result = navigateToThreadCreation.navigateToThreadCreation(channel, "Thread Browser Empty State");
@@ -30,7 +30,7 @@ function ThreadsScreen(channel) {
   }, []);
   const obj3 = { channel, onCreateThreadPress: null, onThreadPress: null, contentContainerStyle: null };
   let tmp10;
-  let obj = channel(7675);
+  let obj = channel(7678);
   if (canStartThread) {
     tmp10 = callback;
   }
@@ -44,7 +44,7 @@ const View = fn(17).View;
 const SearchTypes = fn(1071).SearchTypes;
 let closure_7 = fn(1111).OpenThreadAnalyticsLocations;
 const jsx = fn(21).jsx;
-const createStyles = fn(5151);
+const createStyles = fn(5154);
 let obj = { container: { flex: 1 }, screen: { backgroundColor: nativeDefault.colors.BACKGROUND_BASE_LOWER } };
 let closure_9 = createStyles.createStyles(obj);
 let obj3 = { backgroundColor: nativeDefault.colors.BACKGROUND_BASE_LOWER };
@@ -69,8 +69,8 @@ const size = fn(2);
 let result = size.fileFinishedImporting("modules/main_tabs_v2/native/sidebar/details/screens/ThreadsScreen.tsx");
 
 export default noop.memo(function ConnectedThreadsScreen() {
-  channelId = channelId(1504).useRoute().params.channelId;
-  const obj = channelId(1504);
+  channelId = channelId(1505).useRoute().params.channelId;
+  const obj = channelId(1505);
   items = [ChannelStore];
   const stateFromStores = channelId(563).useStateFromStores(items, () => ChannelStore.getChannel(channelId));
   let tmp3 = null;

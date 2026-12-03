@@ -1,8 +1,8 @@
-// === Module 10950: FavoriteGIFHooks ===
+// === Module 10954: FavoriteGIFHooks ===
 
-// Module 10950 (FavoriteGIFHooks)
+// Module 10954 (FavoriteGIFHooks)
 import applyDefault from "apply" /* 12 */;
-import FrecencyUserSettingsHooks from "FrecencyUserSettingsHooks" /* 10951 */;
+import FrecencyUserSettingsHooks from "FrecencyUserSettingsHooks" /* 10955 */;
 import noop from "module_19" /* 19 */;
 
 const require = globalThis.__r;

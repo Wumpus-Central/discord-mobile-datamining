@@ -1,11 +1,11 @@
-// === Module 2192: IntlLoaderStore ===
+// === Module 2193: IntlLoaderStore ===
 
-// Module 2192 (IntlLoaderStore)
+// Module 2193 (IntlLoaderStore)
 import util from "util" /* 1112 */;
-import formatjs from "formatjs" /* 4901 */;
-import moment from "moment" /* 4932 */;
+import formatjs from "formatjs" /* 4904 */;
+import moment from "moment" /* 4935 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
-import module_2029 from "module_2029" /* 2029 */;
+import module_2030 from "module_2030" /* 2030 */;
 
 require = fn;
 let closure_5 = async function _setAppLocale(arg0) {
@@ -19,7 +19,7 @@ let closure_5 = async function _setAppLocale(arg0) {
       const obj2 = { value, done: true };
       return obj2;
     } else {
-      return { value: "JSON", done: "JSON" };
+      return { value: "JSON", done: null };
     }
   } else {
     try {
@@ -54,7 +54,7 @@ let closure_5 = async function _setAppLocale(arg0) {
                 const obj3 = { value, done: true };
                 return obj3;
               } else {
-                return { value: "JSON", done: "JSON" };
+                return { value: "JSON", done: null };
               }
             } else {
               try {
@@ -71,7 +71,7 @@ let closure_5 = async function _setAppLocale(arg0) {
                     closure_0 = tmp4;
                     dependencyMap = 1;
                     c2 = 1;
-                    const obj6 = { value: closure_0(2193).preloadAllIntlMessageFiles(), done: false };
+                    const obj6 = { value: closure_0(2194).preloadAllIntlMessageFiles(), done: false };
                     return obj6;
                   }
                 } else if (1 === tmp4) {
@@ -97,7 +97,7 @@ let closure_5 = async function _setAppLocale(arg0) {
                   return obj;
                 } else {
                   c2 = 3;
-                  return { value: "JSON", done: "JSON" };
+                  return { value: "JSON", done: null };
                 }
               } catch (tmp11) {
                 c2 = tmp;
@@ -156,7 +156,7 @@ let closure_5 = async function _setAppLocale(arg0) {
       } else {
         closure_129_1.setLoadingSucceeded(closure_129_0);
         c3 = 3;
-        return { value: "JSON", done: "JSON" };
+        return { value: "JSON", done: null };
       }
     } catch (tmp10) {
       c3 = tmp;
@@ -175,7 +175,7 @@ let closure_6 = async function _loadDateFnsLocale() {
       const obj2 = { value, done: true };
       return obj2;
     } else {
-      return { value: "JSON", done: "JSON" };
+      return { value: "JSON", done: null };
     }
   } else {
     try {
@@ -189,7 +189,7 @@ let closure_6 = async function _loadDateFnsLocale() {
         return obj;
       } else {
         c0 = 3;
-        return { value: "JSON", done: "JSON" };
+        return { value: "JSON", done: null };
       }
     } catch (tmp4) {
       c0 = tmp;
@@ -208,7 +208,7 @@ let closure_7 = async function _loadFormatJsLocale(arg0) {
       const obj2 = { value, done: true };
       return obj2;
     } else {
-      return { value: "JSON", done: "JSON" };
+      return { value: "JSON", done: null };
     }
   } else {
     try {
@@ -239,7 +239,7 @@ let closure_7 = async function _loadFormatJsLocale(arg0) {
         return obj;
       }
       c1 = 3;
-      return { value: "JSON", done: "JSON" };
+      return { value: "JSON", done: null };
     } catch (tmp10) {
       c1 = tmp;
       throw tmp10;
@@ -257,7 +257,7 @@ let closure_8 = async function _setMomentLocale(arg0) {
       const obj3 = { value, done: true };
       return obj3;
     } else {
-      return { value: "JSON", done: "JSON" };
+      return { value: "JSON", done: null };
     }
   } else {
     try {
@@ -308,7 +308,7 @@ let closure_8 = async function _setMomentLocale(arg0) {
       closure_129_1.push("en-US");
       closure_130_0(closure_130_1[8]).locale(closure_129_1);
       c4 = 3;
-      return { value: "JSON", done: "JSON" };
+      return { value: "JSON", done: null };
     } catch (tmp26) {
       c4 = tmp;
       throw tmp26;
@@ -322,14 +322,14 @@ const withEqualityFn = identity.createWithEqualityFn((arg0, arg1) => {
   let obj = {
     isLoading: false,
     inProgressLocale: "y",
-    error: "fileFinishedImporting",
-    localeData: "HermesInternal",
+    error: "code",
+    localeData: "source",
     setLoadingStarted(inProgressLocale) {
       return closure_0({ isLoading: true, inProgressLocale });
     },
     setLoadingSucceeded(arg0) {
       if (closure_1().inProgressLocale === arg0) {
-        closure_0({ isLoading: false, inProgressLocale: "fileFinishedImporting", error: "AnalyticEvents" });
+        closure_0({ isLoading: false, inProgressLocale: "fileBytes", error: "AnalyticEvents" });
       }
     },
     setLoadingFailed(error, arg1) {

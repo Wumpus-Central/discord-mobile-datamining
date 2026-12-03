@@ -1,8 +1,8 @@
-// === Module 10726: useFormattedTimestamp ===
+// === Module 10730: useFormattedTimestamp ===
 
-// Module 10726 (useFormattedTimestamp)
+// Module 10730 (useFormattedTimestamp)
 import DurationsDefault from "Durations" /* 1088 */;
-import _modDef2171 from "module_2171" /* 2171 */;
+import _modDef2172 from "module_2172" /* 2172 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
 
@@ -12,7 +12,7 @@ const require = fn;
 function getTimestampUpdateInterval(parsed) {
   let tmp = timestamp;
   if (timestamp === undefined) {
-    tmp = _modDef2171();
+    tmp = _modDef2172();
   }
   const absolute = Math.abs(parsed.diff(tmp));
   const obj = items1[Symbol.iterator]();

@@ -1,11 +1,11 @@
-// === Module 18304: getGuildsBarGuildAccessibilityActions ===
+// === Module 18687: getGuildsBarGuildAccessibilityActions ===
 
-// Module 18304 (getGuildsBarGuildAccessibilityActions)
-import shared from "shared" /* 5158 */;
-import GuildActionCreatorsDefault from "GuildActionCreators" /* 6539 */;
-import getGuildBarNeighborsDefault from "getGuildBarNeighbors" /* 18305 */;
-import moveGuildNode from "moveGuildNode" /* 18306 */;
-import GuildStore from "GuildStore" /* 5022 */;
+// Module 18687 (getGuildsBarGuildAccessibilityActions)
+import shared from "shared" /* 5161 */;
+import GuildActionCreatorsDefault from "GuildActionCreators" /* 6541 */;
+import getGuildBarNeighborsDefault from "getGuildBarNeighbors" /* 18688 */;
+import moveGuildNode from "moveGuildNode" /* 18689 */;
+import GuildStore from "GuildStore" /* 5025 */;
 
 const require = globalThis.__r;
 const moveGuildNodeDefault = moveGuildNode;

@@ -1,10 +1,10 @@
-// === Module 13313: useGuildPowerupsWarningConfig ===
+// === Module 13308: useGuildPowerupsWarningConfig ===
 
-// Module 13313 (useGuildPowerupsWarningConfig)
+// Module 13308 (useGuildPowerupsWarningConfig)
 import util from "util" /* 1112 */;
-import _modDef2934 from "module_2934" /* 2934 */;
+import _modDef2935 from "module_2935" /* 2935 */;
 import noop from "module_19" /* 19 */;
-import AppliedGuildBoostStore from "AppliedGuildBoostStore" /* 13314 */;
+import AppliedGuildBoostStore from "AppliedGuildBoostStore" /* 13309 */;
 
 const require = globalThis.__r;
 
@@ -50,10 +50,10 @@ export default function useGuildPowerupsWarningConfig(arg0, arg1) {
     } else {
       obj = { shouldShow: true, title: null, description: null, requiredBoostCount: null };
       const intl = util.intl;
-      obj.title = intl.string(_modDef2934.n5hQhc);
+      obj.title = intl.string(_modDef2935.n5hQhc);
       const intl2 = util.intl;
       const obj2 = { boostCount: diff, perksString: closure_1.join(", ") };
-      obj.description = intl2.formatToPlainString(_modDef2934.iAaAiG, obj2);
+      obj.description = intl2.formatToPlainString(_modDef2935.iAaAiG, obj2);
       obj.requiredBoostCount = diff;
     }
     return obj;

@@ -1,7 +1,7 @@
-// === Module 18653: useConjureAppIdentityDraft ===
+// === Module 19038: useConjureAppIdentityDraft ===
 
-// Module 18653 (useConjureAppIdentityDraft)
-import ConjureActionCreators from "ConjureActionCreators" /* 7715 */;
+// Module 19038 (useConjureAppIdentityDraft)
+import ConjureActionCreators from "ConjureActionCreators" /* 7718 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
 
@@ -11,7 +11,7 @@ let result = size.fileFinishedImporting("modules/conjure/identity/useConjureAppI
 
 export default function useConjureAppIdentityDraft(arg0) {
   closure_0 = arg0;
-  const tmp = first(18654)(arg0);
+  const tmp = first(19039)(arg0);
   items = [arg0];
   const effect = trimmed.useEffect(() => {
     const result = ConjureActionCreators.refreshPreviewApplication(closure_0);

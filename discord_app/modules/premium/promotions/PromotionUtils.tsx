@@ -1,16 +1,16 @@
-// === Module 9582: PromotionUtils ===
+// === Module 9585: PromotionUtils ===
 
-// Module 9582 (PromotionUtils)
+// Module 9585 (PromotionUtils)
 import SnowflakeUtilsDefault from "SnowflakeUtils" /* 11 */;
 import PlatformUtils from "PlatformUtils" /* 1380 */;
 import FlagUtils from "FlagUtils" /* 1406 */;
-import dismissible_content from "dismissible_content" /* 4984 */;
-import DismissibleContentUtils from "DismissibleContentUtils" /* 4985 */;
-import constants from "constants" /* 9569 */;
+import dismissible_content from "dismissible_content" /* 4987 */;
+import DismissibleContentUtils from "DismissibleContentUtils" /* 4988 */;
+import constants from "constants" /* 9572 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import UserSettingsProtoStore from "UserSettingsProtoStore" /* 1232 */;
-import PromotionRecord from "PromotionRecord" /* 9521 */;
-import PromotionsStore from "PromotionsStore" /* 9520 */;
+import PromotionRecord from "PromotionRecord" /* 9524 */;
+import PromotionsStore from "PromotionsStore" /* 9523 */;
 
 require = fn;
 function claimedOutboundPromotionCodeFromServer(code) {
@@ -27,7 +27,7 @@ let closure_12 = async function _claimOutboundPromotion(arg0) {
       const obj2 = { value, done: true };
       return obj2;
     } else {
-      return { value: "JSON", done: "JSON" };
+      return { value: "JSON", done: null };
     }
   } else {
     try {

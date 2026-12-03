@@ -4,12 +4,12 @@
 import canUseGuildSpace from "canUseGuildSpace" /* 10431 */;
 import useActiveLeaderboardWinnerDataDefault from "useActiveLeaderboardWinnerData" /* 10434 */;
 import noop from "module_19" /* 19 */;
-import GuildStore from "GuildStore" /* 5022 */;
+import GuildStore from "GuildStore" /* 5025 */;
 
 require = fn;
 const View = fn(17).View;
 const jsx = fn(21).jsx;
-const createStyles = fn(5151);
+const createStyles = fn(5154);
 let closure_6 = createStyles.createStyles({ container: { marginLeft: 4 } });
 const size = fn(2);
 let result = size.fileFinishedImporting("modules/guild_space/gaming_leaderboard/native/LeaderboardWinnerBadge.tsx");

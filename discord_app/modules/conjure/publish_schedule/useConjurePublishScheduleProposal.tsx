@@ -1,16 +1,16 @@
-// === Module 19014: useConjurePublishScheduleProposal ===
+// === Module 19383: useConjurePublishScheduleProposal ===
 
-// Module 19014 (useConjurePublishScheduleProposal)
-import _modDef4353 from "module_4353" /* 4353 */;
+// Module 19383 (useConjurePublishScheduleProposal)
+import _modDef4356 from "module_4356" /* 4356 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
-import ConjureProjectStore from "ConjureProjectStore" /* 5335 */;
+import ConjureProjectStore from "ConjureProjectStore" /* 5338 */;
 
 const require = globalThis.__r;
 
 const require = fn;
-const canPublishProject = fn(5335).canPublishProject;
+const canPublishProject = fn(5338).canPublishProject;
 const size = fn(2);
 const result = size.fileFinishedImporting("modules/conjure/publish_schedule/useConjurePublishScheduleProposal.tsx");
 
@@ -42,7 +42,7 @@ export default function useConjurePublishScheduleProposal(arg0, trigger, arg2) {
         const obj3 = { value, done: true };
         return obj3;
       } else {
-        return { value: "JSON", done: "JSON" };
+        return { value: "JSON", done: null };
       }
     } else {
       try {
@@ -103,9 +103,9 @@ export default function useConjurePublishScheduleProposal(arg0, trigger, arg2) {
   let formatToPlainStringResult = null;
   if (trigger.next_run_at > _slicedToArray(noop.useState(() => Date.now()), 1)[0]) {
     let intl = tmp(1112).intl;
-    const obj2 = { time: tmp(18725).formatPublishScheduleTime(trigger.next_run_at) };
-    formatToPlainStringResult = intl.formatToPlainString(_modDef4353.orZDqY, obj2);
-    const tmpResult = tmp(18725);
+    const obj2 = { time: tmp(19103).formatPublishScheduleTime(trigger.next_run_at) };
+    formatToPlainStringResult = intl.formatToPlainString(_modDef4356.orZDqY, obj2);
+    const tmpResult = tmp(19103);
   }
   let obj3 = { summary: null, firstPublish: null, status: null, error: null, onTurnOn: null };
   const tmp4 = _slicedToArray(noop.useState("idle"), 2);

@@ -1,6 +1,6 @@
-// === Module 8194: ThreadSummaryStore ===
+// === Module 8198: ThreadSummaryStore ===
 
-// Module 8194 (ThreadSummaryStore)
+// Module 8198 (ThreadSummaryStore)
 import initializeDefault from "initialize" /* 504 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
 

@@ -1,15 +1,15 @@
-// === Module 20552: MessageSendFailureNotificationManager ===
+// === Module 20922: MessageSendFailureNotificationManager ===
 
-// Module 20552 (MessageSendFailureNotificationManager)
+// Module 20922 (MessageSendFailureNotificationManager)
 import util from "util" /* 1112 */;
-import InAppNotificationUtils from "InAppNotificationUtils" /* 10688 */;
-import InAppNotificationActionCreatorsDefault from "InAppNotificationActionCreators" /* 10690 */;
-import PushNotificationDefault from "PushNotification" /* 13139 */;
-import SelectedChannelStore from "SelectedChannelStore" /* 5054 */;
-import SelectedGuildStore from "SelectedGuildStore" /* 5184 */;
+import InAppNotificationUtils from "InAppNotificationUtils" /* 10692 */;
+import InAppNotificationActionCreatorsDefault from "InAppNotificationActionCreators" /* 10694 */;
+import PushNotificationDefault from "PushNotification" /* 13134 */;
+import SelectedChannelStore from "SelectedChannelStore" /* 5057 */;
+import SelectedGuildStore from "SelectedGuildStore" /* 5187 */;
 import UserStore from "UserStore" /* 1388 */;
-import AppStateStore from "AppStateStore" /* 2121 */;
-import AutomaticLifecycleManager from "AutomaticLifecycleManager" /* 7519 */;
+import AppStateStore from "AppStateStore" /* 2122 */;
+import AutomaticLifecycleManager from "AutomaticLifecycleManager" /* 7522 */;
 
 require = fn;
 function handleMessageSendFailure(shouldNotify) {
@@ -76,7 +76,7 @@ function handleMessageCreate(message) {
 }
 const Constants = fn(1071);
 ({ InAppNotificationTypes: metroImportDefault, MessageStates: closure_8 } = Constants);
-const LocalNotificationTypes = fn(7790).LocalNotificationTypes;
+const LocalNotificationTypes = fn(7795).LocalNotificationTypes;
 const prototype = function MessageSendFailureNotificationManager() {
   const applyArgumentsResult = HermesBuiltin.applyArguments(new.target, new.target);
   applyArgumentsResult.actions = { MESSAGE_CREATE: handleMessageCreate, MESSAGE_SEND_FAILED: handleMessageSendFailure };

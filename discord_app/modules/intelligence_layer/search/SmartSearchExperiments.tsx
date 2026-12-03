@@ -1,16 +1,16 @@
-// === Module 13074: SmartSearchExperiments ===
+// === Module 13067: SmartSearchExperiments ===
 
-// Module 13074 (SmartSearchExperiments)
+// Module 13067 (SmartSearchExperiments)
 import ConversationExperiments from "ConversationExperiments" /* 11718 */;
-import GuildStore from "GuildStore" /* 5022 */;
+import GuildStore from "GuildStore" /* 5025 */;
 
 const require = globalThis.__r;
 
 require = fn;
 const GuildFeatures = fn(1071).GuildFeatures;
-let ApexExperiment = fn(1452);
+let ApexExperiment = fn(1453);
 const apexExperiment = ApexExperiment.createApexExperiment({ kind: "user", name: "2026-09-mobile-nlp-search-user-flag", defaultConfig: { enabled: false }, variations: { 0: { enabled: false }, 1: { enabled: true } } });
-ApexExperiment = fn(1452);
+ApexExperiment = fn(1453);
 const apexExperiment1 = ApexExperiment.createApexExperiment({ kind: "guild", name: "2026-09-mobile-nlp-search-guild-experiment", defaultConfig: { enabled: false }, variations: { 0: { enabled: false }, 1: { enabled: true } } });
 const size = fn(2);
 const result = size.fileFinishedImporting("modules/intelligence_layer/search/SmartSearchExperiments.tsx");

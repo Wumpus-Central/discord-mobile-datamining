@@ -4,14 +4,14 @@
 import apply from "apply" /* 12 */;
 import DurationsDefault from "Durations" /* 1088 */;
 import GlobalUtils from "GlobalUtils" /* 1256 */;
-import WishlistActionCreatorsDefault from "WishlistActionCreators" /* 8688 */;
-import maybeFetchUserProfileDefault from "maybeFetchUserProfile" /* 8690 */;
+import WishlistActionCreatorsDefault from "WishlistActionCreators" /* 8691 */;
+import maybeFetchUserProfileDefault from "maybeFetchUserProfile" /* 8693 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
-import UserProfileStore from "UserProfileStore" /* 7748 */;
+import UserProfileStore from "UserProfileStore" /* 7750 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
 import WishlistRecommendationsStore from "WishlistRecommendationsStore" /* 10321 */;
-import WishlistRecommendationRecord from "WishlistRecommendationRecord" /* 7652 */;
+import WishlistRecommendationRecord from "WishlistRecommendationRecord" /* 7655 */;
 
 require = fn;
 function useWishlistRecommendationsWithWishlists(userIdsAndWishlistIds) {
@@ -225,7 +225,7 @@ function useWishlistRecommendationsWithWishlists(userIdsAndWishlistIds) {
   const getOrFetchStorefrontPricesForSkuIds = userIdsAndWishlistIds(memo3[13]).useGetOrFetchStorefrontPricesForSkuIds({ skuIds: memo7 });
   return { recommendations, wishlistAndRecommendations, skusToUserAndReason: skusToUserAndReason.combinedSkusToUserAndReason, status };
 }
-let closure_8 = fn(7652).WishlistRecommendationReason;
+let closure_8 = fn(7655).WishlistRecommendationReason;
 let closure_9 = 30 * DurationsDefault.Millis.MINUTE;
 let combinedSkusToUserAndReason = { state: "success", data: new WishlistRecommendationRecord({ skus: [], skus_to_user_and_reason: {}, applications: [] }), fetchedAt: 0 };
 const size = fn(2);
@@ -234,7 +234,7 @@ const result = size.fileFinishedImporting("modules/wishlists/hooks/useWishlistRe
 export function useWishlistRecommendationsForSingleUser(arg0) {
   ({ userId, numItems, source } = arg0);
   if (source === undefined) {
-    source = userId(8687).WishlistFetchSource.USER_PROFILE;
+    source = userId(8690).WishlistFetchSource.USER_PROFILE;
   }
   items = [userId];
   const effect = noop.useEffect(() => {
@@ -313,7 +313,7 @@ export function useRecommendationsForSingleUser(source) {
   userId = numItems;
   let USER_PROFILE = source.source;
   if (USER_PROFILE === undefined) {
-    USER_PROFILE = userId(8687).WishlistFetchSource.USER_PROFILE;
+    USER_PROFILE = userId(8690).WishlistFetchSource.USER_PROFILE;
   }
   const obj = { userIdsAndWishlistIds: null, applicationIds: null, numItems: null, source: null };
   items = [userId];

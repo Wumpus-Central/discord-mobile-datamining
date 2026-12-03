@@ -1,17 +1,17 @@
-// === Module 20496: AllChannelsSwitch ===
+// === Module 20866: AllChannelsSwitch ===
 
-// Module 20496 (AllChannelsSwitch)
+// Module 20866 (AllChannelsSwitch)
 import util from "util" /* 1112 */;
-import TableRow from "TableRow" /* 6756 */;
-import TableRadioGroup from "TableRadioGroup" /* 6845 */;
-import TableRadioRow from "TableRadioRow" /* 6848 */;
-import _modDef20497 from "module_20497" /* 20497 */;
-import _modDef20498 from "module_20498" /* 20498 */;
+import TableRow from "TableRow" /* 6759 */;
+import TableRadioGroup from "TableRadioGroup" /* 6848 */;
+import TableRadioRow from "TableRadioRow" /* 6851 */;
+import _modDef20867 from "module_20867" /* 20867 */;
+import _modDef20868 from "module_20868" /* 20868 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
 const View = fn(17).View;
-const AllChannelAccessOptions = fn(17020).AllChannelAccessOptions;
+const AllChannelAccessOptions = fn(17077).AllChannelAccessOptions;
 const jsxProd = fn(21);
 ({ jsx: hasOwnProperty, jsxs: closure_6 } = jsxProd);
 const size = fn(2);
@@ -34,14 +34,14 @@ export default function AllChannelsSwitch(channelAccessFormat) {
     },
     children: null
   };
-  const obj3 = { value: AllChannelAccessOptions.SOME_CHANNELS_ACCESS, icon: hasOwnProperty(TableRow.TableRow.Icon, { source: _modDef20497 }), label: null, disabled: null };
+  const obj3 = { value: AllChannelAccessOptions.SOME_CHANNELS_ACCESS, icon: hasOwnProperty(TableRow.TableRow.Icon, { source: _modDef20867 }), label: null, disabled: null };
   const intl = util.intl;
   obj3.label = intl.string(util.t["vs2T+B"]);
   obj3.disabled = disabled;
   items = [hasOwnProperty(TableRadioRow.TableRadioRow, obj3), ];
   const obj5 = { value: AllChannelAccessOptions.ALL_CHANNELS_ACCESS, icon: null, label: null, disabled: null };
-  const obj4 = { source: _modDef20497 };
-  obj5.icon = hasOwnProperty(TableRow.TableRow.Icon, { source: _modDef20498 });
+  const obj4 = { source: _modDef20867 };
+  obj5.icon = hasOwnProperty(TableRow.TableRow.Icon, { source: _modDef20868 });
   const intl2 = util.intl;
   obj5.label = intl2.string(util.t.l4Tr7X);
   obj5.disabled = disabled;

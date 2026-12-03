@@ -1,10 +1,10 @@
-// === Module 7657: SKUPricesStore ===
+// === Module 7660: SKUPricesStore ===
 
-// Module 7657 (SKUPricesStore)
+// Module 7660 (SKUPricesStore)
 import initializeDefault from "initialize" /* 504 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import GlobalUtils from "GlobalUtils" /* 1256 */;
-import LocaleStore from "LocaleStore" /* 2191 */;
+import LocaleStore from "LocaleStore" /* 2192 */;
 
 require = fn;
 function setPriceIdState(priceId, arg1) {

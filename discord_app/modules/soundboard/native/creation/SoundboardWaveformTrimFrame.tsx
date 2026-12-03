@@ -1,13 +1,13 @@
-// === Module 20234: SoundboardWaveformTrimFrame ===
+// === Module 20604: SoundboardWaveformTrimFrame ===
 
-// Module 20234 (SoundboardWaveformTrimFrame)
+// Module 20604 (SoundboardWaveformTrimFrame)
 import nativeDefault from "native" /* 575 */;
-import _mod1656 from "module_1656" /* 1656 */;
-import LegacyBaseButton from "LegacyBaseButton" /* 6923 */;
+import _mod1657 from "module_1657" /* 1657 */;
+import LegacyBaseButton from "LegacyBaseButton" /* 6926 */;
 import noop from "module_19" /* 19 */;
 
 const require = globalThis.__r;
-const _modDef1656 = _mod1656;
+const _modDef1657 = _mod1657;
 
 require = fn;
 function InnerCorner(corner) {
@@ -55,7 +55,7 @@ const jsxProd = fn(21);
 ({ jsx: hasOwnProperty, jsxs: closure_6 } = jsxProd);
 const PX_12 = nativeDefault.space.PX_12;
 const lg = nativeDefault.radii.lg;
-let closure_8 = 1 / fn(20226).WAVEFORM_BAR_COUNT;
+let closure_8 = 1 / fn(20596).WAVEFORM_BAR_COUNT;
 let items = [{ name: "increment" }, { name: "decrement" }];
 let items1 = [{ code: "(function getTrimWindowLimits_SoundboardWaveformTrimFrameTsx1(durationMs,maxLengthMs){let[MIN_TRIM_WINDOW_MS]=this.__closure;const maxLength=durationMs>0?Math.min(1,maxLengthMs/durationMs):1;return{minLength:Math.min(MIN_TRIM_WINDOW_MS/durationMs,maxLength),maxLength:maxLength};})" }, 500];
 let closure_129_0;
@@ -99,7 +99,7 @@ function resizeTrimWindowEnd(start, arg1, minLength) {
 }
 resizeTrimWindowEnd.__workletHash = 16561760729733;
 resizeTrimWindowEnd.__initData = tmp7;
-const createStyles = fn(5151);
+const createStyles = fn(5154);
 let obj2 = { container: { position: "absolute", top: 0, left: 0 }, frame: { position: "absolute", top: -2, borderRadius: lg, overflow: "hidden" }, frameSide: null, frameStartSide: null, frameEndSide: null, frameEdge: null, frameTopEdge: null, frameBottomEdge: null, innerCorner: null, innerCornerRing: null, sideTouchTarget: null, grip: null, disabled: null };
 const rect = { position: "absolute", top: 0, bottom: 0, width: PX_12, backgroundColor: nativeDefault.colors.BACKGROUND_BRAND };
 obj2.frameSide = rect;
@@ -148,14 +148,14 @@ export default function SoundboardWaveformTrimFrame(width) {
   let callback;
   let callback1;
   const tmp = closure_13();
-  const sharedValue = require("module_1656").useSharedValue(0);
-  let obj = require("module_1656");
-  const sharedValue1 = require("module_1656").useSharedValue(1);
-  const obj2 = require("module_1656");
-  const sharedValue2 = require("module_1656").useSharedValue(0);
-  let obj3 = require("module_1656");
-  const sharedValue3 = require("module_1656").useSharedValue(1);
-  items = [closure_16, startRatio, endRatio, sharedValue2, sharedValue2, sharedValue3, require("module_1656").runOnJS, onChange];
+  const sharedValue = require("module_1657").useSharedValue(0);
+  let obj = require("module_1657");
+  const sharedValue1 = require("module_1657").useSharedValue(1);
+  const obj2 = require("module_1657");
+  const sharedValue2 = require("module_1657").useSharedValue(0);
+  let obj3 = require("module_1657");
+  const sharedValue3 = require("module_1657").useSharedValue(1);
+  items = [closure_16, startRatio, endRatio, sharedValue2, sharedValue2, sharedValue3, require("module_1657").runOnJS, onChange];
   _require = undefined;
   importDefault = undefined;
   dependencyMap = undefined;
@@ -241,7 +241,7 @@ export default function SoundboardWaveformTrimFrame(width) {
     SoundboardWaveformTrimFrameTsx7.__workletHash = 3938607383577;
     SoundboardWaveformTrimFrameTsx7.__initData = tmp14;
     const onBeginResult = Gesture.Pan().activeOffsetX([-8, 8]).failOffsetY([-6, 6]).enabled(!c5).onBegin(SoundboardWaveformTrimFrameTsx6);
-    const items4 = [closure_19, _mod1656.runOnJS, c4, tmp4, tmp6];
+    const items4 = [closure_19, _mod1657.runOnJS, c4, tmp4, tmp6];
     c0 = undefined;
     c1 = undefined;
     c2 = undefined;
@@ -295,7 +295,7 @@ export default function SoundboardWaveformTrimFrame(width) {
     SoundboardWaveformTrimFrameTsx10.__initData = tmp;
     return callback1(SoundboardWaveformTrimFrameTsx10);
   }, items6);
-  const obj4 = require("module_1656");
+  const obj4 = require("module_1657");
   const items7 = [closure_22, startRatio, width, sharedValue1, endRatio];
   _require = undefined;
   importDefault = undefined;
@@ -314,8 +314,8 @@ export default function SoundboardWaveformTrimFrame(width) {
   SoundboardWaveformTrimFrameTsx11.__closure = items8;
   SoundboardWaveformTrimFrameTsx11.__workletHash = 12407533988794;
   SoundboardWaveformTrimFrameTsx11.__initData = tmp22;
-  const animatedStyle = require("module_1656").useAnimatedStyle(SoundboardWaveformTrimFrameTsx11);
-  const tmp2Result = require("module_1656");
+  const animatedStyle = require("module_1657").useAnimatedStyle(SoundboardWaveformTrimFrameTsx11);
+  const tmp2Result = require("module_1657");
   const items9 = [closure_23, startRatio, width, sharedValue1, 44];
   _require = undefined;
   importDefault = undefined;
@@ -332,8 +332,8 @@ export default function SoundboardWaveformTrimFrame(width) {
   SoundboardWaveformTrimFrameTsx12.__closure = items10;
   SoundboardWaveformTrimFrameTsx12.__workletHash = 11113988213351;
   SoundboardWaveformTrimFrameTsx12.__initData = tmp28;
-  const animatedStyle1 = require("module_1656").useAnimatedStyle(SoundboardWaveformTrimFrameTsx12);
-  const tmp2Result3 = require("module_1656");
+  const animatedStyle1 = require("module_1657").useAnimatedStyle(SoundboardWaveformTrimFrameTsx12);
+  const tmp2Result3 = require("module_1657");
   const items11 = [closure_24, endRatio, width, sharedValue1, 44];
   _require = undefined;
   importDefault = undefined;
@@ -352,7 +352,7 @@ export default function SoundboardWaveformTrimFrame(width) {
   SoundboardWaveformTrimFrameTsx13.__initData = tmp34;
   const items13 = [tmp.container, { width, height }, ];
   let disabled = null;
-  const animatedStyle2 = require("module_1656").useAnimatedStyle(SoundboardWaveformTrimFrameTsx13);
+  const animatedStyle2 = require("module_1657").useAnimatedStyle(SoundboardWaveformTrimFrameTsx13);
   if (flag) {
     disabled = tmp.disabled;
   }
@@ -417,7 +417,7 @@ export default function SoundboardWaveformTrimFrame(width) {
   items16[3] = c5(c4, obj13);
   items16[4] = closure_14.map((corner) => _undefined6(InnerCorner, { corner }, corner));
   obj8.children = items16;
-  obj7.children = c6(_modDef1656.View, obj8);
+  obj7.children = c6(_modDef1657.View, obj8);
   const items20 = [c5(require("LegacyBaseButton").GestureDetector, obj7), , ];
   const obj14 = { gesture: memo1, children: null };
   const obj15 = { style: null, accessible: true, accessibilityRole: "adjustable", accessibilityLabel: null, accessibilityState: null, accessibilityValue: null, accessibilityActions: null, onAccessibilityAction: null, children: null };
@@ -450,7 +450,7 @@ export default function SoundboardWaveformTrimFrame(width) {
     }
   };
   obj15.children = c5(c4, { style: tmp.grip });
-  obj14.children = c5(_modDef1656.View, obj15);
+  obj14.children = c5(_modDef1657.View, obj15);
   items20[1] = c5(require("LegacyBaseButton").GestureDetector, obj14);
   const obj17 = { gesture: memo2, children: null };
   const obj18 = { style: null, accessible: true, accessibilityRole: "adjustable", accessibilityLabel: null, accessibilityState: null, accessibilityValue: null, accessibilityActions: null, onAccessibilityAction: null, children: null };
@@ -481,7 +481,7 @@ export default function SoundboardWaveformTrimFrame(width) {
     }
   };
   obj18.children = c5(c4, { style: tmp.grip });
-  obj17.children = c5(_modDef1656.View, obj18);
+  obj17.children = c5(_modDef1657.View, obj18);
   items20[2] = c5(require("LegacyBaseButton").GestureDetector, obj17);
   obj6.children = items20;
   return c6(c4, obj6);

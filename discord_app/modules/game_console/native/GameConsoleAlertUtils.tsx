@@ -1,16 +1,16 @@
-// === Module 14190: game_console/GameConsoleAlertUtils ===
+// === Module 14229: game_console/GameConsoleAlertUtils ===
 
-// Module 14190 (game_console/GameConsoleAlertUtils)
+// Module 14229 (game_console/GameConsoleAlertUtils)
 import util from "util" /* 1112 */;
-import actions_AlertActionCreatorsDefault from "actions/AlertActionCreators" /* 5578 */;
-import authorizeConnectionDefault from "authorizeConnection" /* 7811 */;
+import actions_AlertActionCreatorsDefault from "actions/AlertActionCreators" /* 5580 */;
+import authorizeConnectionDefault from "authorizeConnection" /* 7815 */;
 import noop from "module_19" /* 19 */;
-import MediaEngineStore from "MediaEngineStore" /* 2134 */;
+import MediaEngineStore from "MediaEngineStore" /* 2135 */;
 
 const require = globalThis.__r;
 
 require = fn;
-let closure_4 = fn(7831).GAME_CONSOLE_ALERT_MODAL_LOCATION;
+let closure_4 = fn(7835).GAME_CONSOLE_ALERT_MODAL_LOCATION;
 const Constants = fn(1071);
 ({ InputModes: hasOwnProperty, PlatformTypes: closure_6 } = Constants);
 const jsx = fn(21).jsx;
@@ -38,7 +38,7 @@ export default {
             const intl = util.intl;
             obj2.body = intl.string(util.t.bL21zs);
             obj2.onConfirm = function onConfirm() {
-              const result = closure_0(5183).UNSAFE_markDismissibleContentAsDismissed(closure_0(4984).DismissibleContent.CONSOLE_PTT_DISABLE_ALERT);
+              const result = closure_0(5186).UNSAFE_markDismissibleContentAsDismissed(closure_0(4987).DismissibleContent.CONSOLE_PTT_DISABLE_ALERT);
               closure_0();
             };
             actions_AlertActionCreatorsDefault.show(obj2);
@@ -55,7 +55,7 @@ export default {
     ({ title, body, errorCodeMessage } = reconnectPlatformType);
     const obj2 = { title, body: null, onConfirm: null, isDismissable: false };
     let obj = actions_AlertActionCreatorsDefault;
-    obj2.body = jsx(reconnectPlatformType(14191).SelfDismissibleAlertBody, { body, errorCodeMessage, dismissCallback: actions_AlertActionCreatorsDefault.close });
+    obj2.body = jsx(reconnectPlatformType(14230).SelfDismissibleAlertBody, { body, errorCodeMessage, dismissCallback: actions_AlertActionCreatorsDefault.close });
     obj2.onConfirm = function handleConfirm() {
       if (null != reconnectPlatformType) {
         const obj = { platformType: tmp, location: _location };

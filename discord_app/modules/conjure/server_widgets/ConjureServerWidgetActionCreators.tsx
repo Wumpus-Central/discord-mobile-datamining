@@ -1,12 +1,12 @@
-// === Module 15521: ConjureServerWidgetActionCreators ===
+// === Module 15573: ConjureServerWidgetActionCreators ===
 
-// Module 15521 (ConjureServerWidgetActionCreators)
+// Module 15573 (ConjureServerWidgetActionCreators)
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import HTTPUtils from "HTTPUtils" /* 1286 */;
-import ConjureProjectTypes from "ConjureProjectTypes" /* 5336 */;
+import ConjureProjectTypes from "ConjureProjectTypes" /* 5339 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
-import ConjureServerWidgetStore from "ConjureServerWidgetStore" /* 15519 */;
+import ConjureServerWidgetStore from "ConjureServerWidgetStore" /* 15571 */;
 
 require = fn;
 let closure_7 = async function _fetchConjureServerProfileWidgets() {
@@ -20,7 +20,7 @@ let closure_7 = async function _fetchConjureServerProfileWidgets() {
       const obj2 = { value, done: true };
       return obj2;
     } else {
-      return { value: "JSON", done: "JSON" };
+      return { value: "JSON", done: null };
     }
   } else {
     try {
@@ -57,7 +57,7 @@ let closure_7 = async function _fetchConjureServerProfileWidgets() {
           c2 = 0;
           if (closure_129_4.getId() !== id2) {
             c4 = 3;
-            return { value: "JSON", done: "JSON" };
+            return { value: "JSON", done: null };
           } else {
             closure_129_1(closure_129_2[4]).dispatch({ type: "CONJURE_SERVER_PROFILE_WIDGETS_FETCH_FAIL" });
             const obj4 = closure_129_1(closure_129_2[4]);
@@ -81,7 +81,7 @@ let closure_7 = async function _fetchConjureServerProfileWidgets() {
         }
         c2 = 0;
         c4 = 3;
-        return { value: "JSON", done: "JSON" };
+        return { value: "JSON", done: null };
       }
       c4 = 3;
     } catch (tmp30) {

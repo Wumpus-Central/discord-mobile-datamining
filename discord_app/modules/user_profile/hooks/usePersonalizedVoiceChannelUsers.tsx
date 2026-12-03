@@ -1,10 +1,10 @@
-// === Module 15461: usePersonalizedVoiceChannelUsers ===
+// === Module 15513: usePersonalizedVoiceChannelUsers ===
 
-// Module 15461 (usePersonalizedVoiceChannelUsers)
-import UserAffinitiesV2Store from "UserAffinitiesV2Store" /* 8521 */;
-import ConsentStore from "ConsentStore" /* 5820 */;
+// Module 15513 (usePersonalizedVoiceChannelUsers)
+import UserAffinitiesV2Store from "UserAffinitiesV2Store" /* 8524 */;
+import ConsentStore from "ConsentStore" /* 5822 */;
 import UserStore from "UserStore" /* 1388 */;
-import SortedVoiceStateStore from "SortedVoiceStateStore" /* 5362 */;
+import SortedVoiceStateStore from "SortedVoiceStateStore" /* 5365 */;
 
 const require = globalThis.__r;
 

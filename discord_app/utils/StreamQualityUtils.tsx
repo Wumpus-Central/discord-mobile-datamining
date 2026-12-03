@@ -1,24 +1,24 @@
-// === Module 5549: StreamQualityUtils ===
+// === Module 5551: StreamQualityUtils ===
 
-// Module 5549 (StreamQualityUtils)
+// Module 5551 (StreamQualityUtils)
 import util from "util" /* 1112 */;
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1257 */;
-import getReportedStreamResolutionDefault from "getReportedStreamResolution" /* 5551 */;
+import getReportedStreamResolutionDefault from "getReportedStreamResolution" /* 5553 */;
 import noop from "module_19" /* 19 */;
-import ApplicationStreamingSettingsStore from "ApplicationStreamingSettingsStore" /* 5550 */;
+import ApplicationStreamingSettingsStore from "ApplicationStreamingSettingsStore" /* 5552 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
-import GuildStore from "GuildStore" /* 5022 */;
-import RTCConnectionStore from "RTCConnectionStore" /* 5361 */;
+import GuildStore from "GuildStore" /* 5025 */;
+import RTCConnectionStore from "RTCConnectionStore" /* 5364 */;
 import UserStore from "UserStore" /* 1388 */;
 
 const require = globalThis.__r;
 
 require = fn;
 const AnalyticEvents = fn(1071).AnalyticEvents;
-const StreamSettingsConstants = fn(5459);
+const StreamSettingsConstants = fn(5461);
 ({ ApplicationStreamFPS: closure_10, ApplicationStreamResolutions: closure_11, ApplicationStreamSettingRequirements: closure_12, getApplicationFramerate: map1, getApplicationResolution: closure_14 } = StreamSettingsConstants);
 let closure_15 = fn(1390).StreamQualitiesToPremiumType;
-const ResolutionTypes = fn(5363).ResolutionTypes;
+const ResolutionTypes = fn(5366).ResolutionTypes;
 let size = fn(2);
 const result = size.fileFinishedImporting("utils/StreamQualityUtils.tsx");
 

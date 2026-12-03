@@ -1,8 +1,8 @@
-// === Module 2024: useSystemKeyboardHeight ===
+// === Module 2025: useSystemKeyboardHeight ===
 
-// Module 2024 (useSystemKeyboardHeight)
-import AppEntryKeyContext from "AppEntryKeyContext" /* 1500 */;
-import KeyboardUIStoreDefault from "KeyboardUIStore" /* 1501 */;
+// Module 2025 (useSystemKeyboardHeight)
+import AppEntryKeyContext from "AppEntryKeyContext" /* 1501 */;
+import KeyboardUIStoreDefault from "KeyboardUIStore" /* 1502 */;
 import size from "module_2" /* 2 */;
 
 let closure_3 = { excludeSafeAreaInsets: false };

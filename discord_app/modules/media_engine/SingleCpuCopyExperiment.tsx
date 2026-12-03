@@ -1,7 +1,7 @@
-// === Module 5512: SingleCpuCopyExperiment ===
+// === Module 5514: SingleCpuCopyExperiment ===
 
-// Module 5512 (SingleCpuCopyExperiment)
-import ApexExperiment from "ApexExperiment" /* 1452 */;
+// Module 5514 (SingleCpuCopyExperiment)
+import ApexExperiment from "ApexExperiment" /* 1453 */;
 import size from "module_2" /* 2 */;
 
 const obj = { name: "2026-09-single-cpu-copy", kind: "user", defaultConfig: { enabled: false }, variations: null };

@@ -5,18 +5,18 @@ import initialize from "initialize" /* 504 */;
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1112 */;
 import native from "native" /* 1187 */;
-import asyncRequireImpl from "asyncRequireImpl" /* 2122 */;
-import utils_StringUtils from "utils/StringUtils" /* 2156 */;
-import UserUtils from "UserUtils" /* 5207 */;
-import Text_Text from "Text/Text" /* 5670 */;
-import components_Button_Button from "components/Button/Button" /* 5684 */;
-import ToastUtils from "ToastUtils" /* 5858 */;
-import ChatIcon from "ChatIcon" /* 6696 */;
-import CheckmarkLargeIcon from "CheckmarkLargeIcon" /* 6779 */;
-import ChannelActionCreatorsDefault from "ChannelActionCreators" /* 7913 */;
-import RelationshipActionCreatorsDefault from "RelationshipActionCreators" /* 7916 */;
-import PhoneCallIcon from "PhoneCallIcon" /* 8999 */;
-import FriendSuggestionActionCreatorsDefault from "FriendSuggestionActionCreators" /* 9711 */;
+import asyncRequireImpl from "asyncRequireImpl" /* 2123 */;
+import utils_StringUtils from "utils/StringUtils" /* 2157 */;
+import UserUtils from "UserUtils" /* 5210 */;
+import Text_Text from "Text/Text" /* 5672 */;
+import components_Button_Button from "components/Button/Button" /* 5686 */;
+import ToastUtils from "ToastUtils" /* 5860 */;
+import ChatIcon from "ChatIcon" /* 6699 */;
+import CheckmarkLargeIcon from "CheckmarkLargeIcon" /* 6782 */;
+import ChannelActionCreatorsDefault from "ChannelActionCreators" /* 7917 */;
+import RelationshipActionCreatorsDefault from "RelationshipActionCreators" /* 7920 */;
+import PhoneCallIcon from "PhoneCallIcon" /* 9002 */;
+import FriendSuggestionActionCreatorsDefault from "FriendSuggestionActionCreators" /* 9713 */;
 import BoostGemIcon from "BoostGemIcon" /* 10012 */;
 import PeopleUtilsDefault from "PeopleUtils" /* 10397 */;
 import GameRelationshipActionCreatorsDefault from "GameRelationshipActionCreators" /* 10398 */;
@@ -25,12 +25,12 @@ import ActionButtonDefault from "ActionButton" /* 10423 */;
 import XLargeIcon from "XLargeIcon" /* 10424 */;
 import CrownIcon from "CrownIcon" /* 10427 */;
 import noop from "module_19" /* 19 */;
-import AccessibilityStore from "AccessibilityStore" /* 5152 */;
-import ApplicationStore from "ApplicationStore" /* 2167 */;
-import FriendSuggestionStore from "FriendSuggestionStore" /* 9710 */;
-import ChannelStore from "ChannelStore" /* 5000 */;
-import PresenceStore from "PresenceStore" /* 5535 */;
-import RelationshipStore from "RelationshipStore" /* 5093 */;
+import AccessibilityStore from "AccessibilityStore" /* 5155 */;
+import ApplicationStore from "ApplicationStore" /* 2168 */;
+import FriendSuggestionStore from "FriendSuggestionStore" /* 9712 */;
+import ChannelStore from "ChannelStore" /* 5003 */;
+import PresenceStore from "PresenceStore" /* 5537 */;
+import RelationshipStore from "RelationshipStore" /* 5096 */;
 
 const UserUtilsDefault = UserUtils;
 
@@ -76,19 +76,19 @@ function UserRowSubLabel(arg0) {
   }
 }
 const View = fn(17).View;
-const UserRowModes = fn(8912).UserRowModes;
+const UserRowModes = fn(8915).UserRowModes;
 const Constants = fn(1071);
 ({ RelationshipTypes: closure_12, StatusTypes: map1 } = Constants);
 const jsxProd = fn(21);
 ({ jsx: closure_14, jsxs: closure_15, Fragment: closure_16 } = jsxProd);
 const PlatformUtils = fn(1360);
 if (PlatformUtils.isIOS()) {
-  let obj = { lineHeight: "isArray" };
+  let obj = { lineHeight: "raw" };
 }
 let closure_18 = { CALL: "call", MESSAGE: "message", ACCEPT: "accept", DECLINE: "decline", CANCEL: "cancel", ACCEPT_SUGGESTION: "accept-suggestion", IGNORE_SUGGESTION: "ignore-suggestion", TOGGLE: "toggle" };
-let createStyles = fn(5151);
+let createStyles = fn(5154);
 let closure_19 = createStyles.createStyles({ avatar: { flexShrink: 0, flexGrow: 0 }, actions: { flexDirection: "row" }, action: { marginLeft: 12, alignSelf: "center" }, buttonWrapper: { marginLeft: 8 }, labelContainer: { flexDirection: "row", alignItems: "center" }, roleDot: { marginRight: 4, paddingTop: 0 }, usernameLabelContainer: { display: "flex", flexDirection: "row", alignItems: "center", gap: 4 }, usernameLabel: { display: "flex", flexShrink: 1 } });
-createStyles = fn(5151);
+createStyles = fn(5154);
 let obj3 = { activityText: { color: nativeDefault.colors.TEXT_SUBTLE }, gameContainer: null, gameIcon: null };
 let obj6 = { color: nativeDefault.colors.TEXT_SUBTLE };
 obj3.gameContainer = { flexDirection: "row", gap: 4, cornerRadius: nativeDefault.radii.xs };
@@ -192,7 +192,7 @@ export default noop.memo(function UserRow(type) {
   const memo = flag2.useMemo(() => {
     items = [];
     if (NONE !== UserRowModes.ACTIONS) {
-      let obj2 = { accessibilityActions: items, actions: "t" };
+      let obj2 = { accessibilityActions: items, actions: "isArray" };
       return obj2;
     } else {
       if (constants.PENDING_INCOMING === type) {
@@ -241,11 +241,11 @@ export default noop.memo(function UserRow(type) {
             location: isMobileOnline,
             onConfirm() {
               if (null != closure_0) {
-                const result = type(5858).presentGameFriendRequestAcceptedToast();
-                const obj2 = type(5858);
+                const result = type(5860).presentGameFriendRequestAcceptedToast();
+                const obj2 = type(5860);
               } else {
-                const result1 = type(5858).presentFriendRequestAcceptedToast();
-                obj = type(5858);
+                const result1 = type(5860).presentFriendRequestAcceptedToast();
+                obj = type(5860);
               }
             }
           });
@@ -341,8 +341,8 @@ export default noop.memo(function UserRow(type) {
               }
               const tmp3 = user(38);
               obj = { recipientIds: current.id };
-              user(7913).openPrivateChannel(obj);
-              const tmpResult = user(7913);
+              user(7917).openPrivateChannel(obj);
+              const tmpResult = user(7917);
             }
           });
         };
@@ -391,8 +391,8 @@ export default noop.memo(function UserRow(type) {
           }
           const tmp3 = user(38);
           obj = { recipientIds: current.id };
-          user(7913).openPrivateChannel(obj);
-          const tmpResult = user(7913);
+          user(7917).openPrivateChannel(obj);
+          const tmpResult = user(7917);
         }
       });
       const ensurePrivateChannelResult = ChannelActionCreatorsDefault.ensurePrivateChannel(user.id);
@@ -410,11 +410,11 @@ export default noop.memo(function UserRow(type) {
         location: Friends_v2,
         onConfirm() {
             if (null != closure_0) {
-              const result = type(5858).presentGameFriendRequestAcceptedToast();
-              const obj2 = type(5858);
+              const result = type(5860).presentGameFriendRequestAcceptedToast();
+              const obj2 = type(5860);
             } else {
-              const result1 = type(5858).presentFriendRequestAcceptedToast();
-              obj = type(5858);
+              const result1 = type(5860).presentFriendRequestAcceptedToast();
+              obj = type(5860);
             }
           }
       };
@@ -446,8 +446,8 @@ export default noop.memo(function UserRow(type) {
   }, items7);
   const callback2 = flag2.useCallback(() => {
     if (null == onLongPress) {
-      asyncRequireImpl(5721, dependencyMap.paths).then((result) => result.default({ userId: localUser.id, localUser, sourceAnalyticsLocations }));
-      const promise = asyncRequireImpl(5721, dependencyMap.paths);
+      asyncRequireImpl(5723, dependencyMap.paths).then((result) => result.default({ userId: localUser.id, localUser, sourceAnalyticsLocations }));
+      const promise = asyncRequireImpl(5723, dependencyMap.paths);
     } else {
       tmp(user);
     }

@@ -1,32 +1,32 @@
-// === Module 8935: MessageManager ===
+// === Module 8938: MessageManager ===
 
-// Module 8935 (MessageManager)
+// Module 8938 (MessageManager)
 import LoggerDefault from "Logger" /* 3 */;
 import Storage3 from "Storage" /* 510 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import DurationsDefault from "Durations" /* 1088 */;
 import router_utils from "router_utils" /* 1098 */;
 import util from "util" /* 1112 */;
-import matchPathCompat from "matchPathCompat" /* 5189 */;
-import AlertActionCreatorsDefault from "AlertActionCreators" /* 5577 */;
-import MessageActionCreatorsDefault from "MessageActionCreators" /* 5969 */;
-import ChannelMessagesDefault from "ChannelMessages" /* 6462 */;
-import Client from "Client" /* 6464 */;
-import isChangelogChannelDefault from "isChangelogChannel" /* 7880 */;
-import SidebarActionTypes from "SidebarActionTypes" /* 8201 */;
-import getNitroMessagePrefetchKey from "getNitroMessagePrefetchKey" /* 8936 */;
-import AttachmentUrlUtilsAll from "AttachmentUrlUtils" /* 8966 */;
-import getAdaptiveMessageLimit from "getAdaptiveMessageLimit" /* 8967 */;
+import matchPathCompat from "matchPathCompat" /* 5192 */;
+import AlertActionCreatorsDefault from "AlertActionCreators" /* 5579 */;
+import MessageActionCreatorsDefault from "MessageActionCreators" /* 5971 */;
+import ChannelMessagesDefault from "ChannelMessages" /* 6464 */;
+import Client from "Client" /* 6466 */;
+import isChangelogChannelDefault from "isChangelogChannel" /* 7884 */;
+import SidebarActionTypes from "SidebarActionTypes" /* 8205 */;
+import getNitroMessagePrefetchKey from "getNitroMessagePrefetchKey" /* 8939 */;
+import AttachmentUrlUtilsAll from "AttachmentUrlUtils" /* 8969 */;
+import getAdaptiveMessageLimit from "getAdaptiveMessageLimit" /* 8970 */;
 import _slicedToArray from "module_32" /* 32 */;
-import ChannelRTCStore from "ChannelRTCStore" /* 5345 */;
-import GatewayConnectionStore from "GatewayConnectionStore" /* 5724 */;
-import ChannelSectionStore from "ChannelSectionStore" /* 8199 */;
-import ChannelStore from "ChannelStore" /* 5000 */;
-import GuildStore from "GuildStore" /* 5022 */;
-import ReadStateStore from "ReadStateStore" /* 5344 */;
-import SelectedChannelStore from "SelectedChannelStore" /* 5054 */;
-import SelectedGuildStore from "SelectedGuildStore" /* 5184 */;
-import AutomaticLifecycleManager from "AutomaticLifecycleManager" /* 7519 */;
+import ChannelRTCStore from "ChannelRTCStore" /* 5348 */;
+import GatewayConnectionStore from "GatewayConnectionStore" /* 5726 */;
+import ChannelSectionStore from "ChannelSectionStore" /* 8203 */;
+import ChannelStore from "ChannelStore" /* 5003 */;
+import GuildStore from "GuildStore" /* 5025 */;
+import ReadStateStore from "ReadStateStore" /* 5347 */;
+import SelectedChannelStore from "SelectedChannelStore" /* 5057 */;
+import SelectedGuildStore from "SelectedGuildStore" /* 5187 */;
+import AutomaticLifecycleManager from "AutomaticLifecycleManager" /* 7522 */;
 
 require = fn;
 function fetchMessages(arg0) {
@@ -429,10 +429,10 @@ function handleAppWillBecomeActive() {
     const newLocalMessages = MessageActionCreatorsDefault.fetchNewLocalMessages(channelId, gesture);
   }
 }
-const isTextChannel = fn(5004).isTextChannel;
+const isTextChannel = fn(5007).isTextChannel;
 const Constants = fn(1071);
 ({ MAX_MESSAGES_PER_CHANNEL: closure_14, MAX_MESSAGES_FOR_JUMP: closure_15, CURRENT_APP_CONTEXT: closure_16, ChannelTypes: closure_17, AbortCodes: closure_18, Routes: closure_19, ChannelTypesSets: closure_20 } = Constants);
-const isStaticChannelRoute = fn(5007).isStaticChannelRoute;
+const isStaticChannelRoute = fn(5010).isStaticChannelRoute;
 let closure_22 = 10 * DurationsDefault.Millis.SECOND;
 const logger = new LoggerDefault("MessageManager");
 let closure_26 = 90 * DurationsDefault.Millis.DAY;

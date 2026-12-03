@@ -1,7 +1,7 @@
-// === Module 6751: markup/MarkupParser ===
+// === Module 6754: markup/MarkupParser ===
 
-// Module 6751 (markup/MarkupParser)
-import MarkupParser from "MarkupParser" /* 6627 */;
+// Module 6754 (markup/MarkupParser)
+import MarkupParser from "MarkupParser" /* 6629 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;

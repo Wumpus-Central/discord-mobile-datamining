@@ -1,11 +1,11 @@
-// === Module 15120: Easing/Easing ===
+// === Module 15175: Easing/Easing ===
 
-// Module 15120 (Easing/Easing)
-import _mod1656 from "module_1656" /* 1656 */;
+// Module 15175 (Easing/Easing)
+import _mod1657 from "module_1657" /* 1657 */;
 import size from "module_2" /* 2 */;
 
-const Easing = _mod1656.Easing;
-const Easing2 = _mod1656.Easing;
+const Easing = _mod1657.Easing;
+const Easing2 = _mod1657.Easing;
 const bezierResult = Easing.bezier(0.4, 0, 0.2, 1);
 const result = size.fileFinishedImporting("design/void/Easing/native/Easing.tsx");
 

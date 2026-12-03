@@ -1,7 +1,7 @@
-// === Module 6513: MobileLosslessImageUploadV2Experiment ===
+// === Module 6515: MobileLosslessImageUploadV2Experiment ===
 
-// Module 6513 (MobileLosslessImageUploadV2Experiment)
-import ApexExperiment from "ApexExperiment" /* 1452 */;
+// Module 6515 (MobileLosslessImageUploadV2Experiment)
+import ApexExperiment from "ApexExperiment" /* 1453 */;
 import size from "module_2" /* 2 */;
 
 const config = ApexExperiment.createApexExperiment({ kind: "user", name: "2025-12-mobile-lossless-image-upload-v2", defaultConfig: { enabled: false }, variations: { 0: { enabled: false }, 1: { enabled: true } } });

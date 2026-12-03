@@ -1,10 +1,10 @@
-// === Module 16141: BaseSoundboardManager ===
+// === Module 16196: BaseSoundboardManager ===
 
-// Module 16141 (BaseSoundboardManager)
+// Module 16196 (BaseSoundboardManager)
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
-import MediaEngineStore from "MediaEngineStore" /* 2134 */;
-import LifecycleManager from "LifecycleManager" /* 2124 */;
+import MediaEngineStore from "MediaEngineStore" /* 2135 */;
+import LifecycleManager from "LifecycleManager" /* 2125 */;
 
 class BaseSoundboardManager extends tmp2 {
   constructor() {

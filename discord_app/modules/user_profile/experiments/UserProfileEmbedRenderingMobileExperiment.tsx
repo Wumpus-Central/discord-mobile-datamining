@@ -1,7 +1,7 @@
-// === Module 11629: UserProfileEmbedRenderingMobileExperiment ===
+// === Module 11631: UserProfileEmbedRenderingMobileExperiment ===
 
-// Module 11629 (UserProfileEmbedRenderingMobileExperiment)
-import ApexExperiment from "ApexExperiment" /* 1452 */;
+// Module 11631 (UserProfileEmbedRenderingMobileExperiment)
+import ApexExperiment from "ApexExperiment" /* 1453 */;
 import size from "module_2" /* 2 */;
 
 const obj = { name: "2026-11-profile-embed-rendering-mobile", kind: "user", defaultConfig: { enabled: false }, variations: null };

@@ -1,7 +1,7 @@
-// === Module 18109: handleFavoritesGuildAddSuggestedChannel ===
+// === Module 18163: handleFavoritesGuildAddSuggestedChannel ===
 
-// Module 18109 (handleFavoritesGuildAddSuggestedChannel)
-import formatResults from "formatResults" /* 8913 */;
+// Module 18163 (handleFavoritesGuildAddSuggestedChannel)
+import formatResults from "formatResults" /* 8916 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 
 require = fn;
@@ -16,7 +16,7 @@ let closure_3 = async function _handleFavoritesGuildAddSuggestedChannel(arg0) {
       const obj3 = { value, done: true };
       return obj3;
     } else {
-      return { value: "JSON", done: "JSON" };
+      return { value: "JSON", done: null };
     }
   } else {
     try {
@@ -70,7 +70,7 @@ let closure_3 = async function _handleFavoritesGuildAddSuggestedChannel(arg0) {
           return obj;
         }
         c4 = 3;
-        return { value: "JSON", done: "JSON" };
+        return { value: "JSON", done: null };
       }
     } catch (tmp18) {
       c4 = tmp;

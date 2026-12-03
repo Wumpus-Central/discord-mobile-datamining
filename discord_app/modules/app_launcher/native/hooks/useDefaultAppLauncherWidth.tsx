@@ -1,9 +1,9 @@
-// === Module 11961: useDefaultAppLauncherWidth ===
+// === Module 11963: useDefaultAppLauncherWidth ===
 
-// Module 11961 (useDefaultAppLauncherWidth)
-import useWindowDimensionsDefault from "useWindowDimensions" /* 1497 */;
-import ActionSheetConstants from "ActionSheetConstants" /* 7553 */;
-import AppLauncherTypes from "AppLauncherTypes" /* 11960 */;
+// Module 11963 (useDefaultAppLauncherWidth)
+import useWindowDimensionsDefault from "useWindowDimensions" /* 1498 */;
+import ActionSheetConstants from "ActionSheetConstants" /* 7556 */;
+import AppLauncherTypes from "AppLauncherTypes" /* 11962 */;
 import size from "module_2" /* 2 */;
 
 const ACTION_SHEET_MAX_WIDTH = ActionSheetConstants.ACTION_SHEET_MAX_WIDTH;

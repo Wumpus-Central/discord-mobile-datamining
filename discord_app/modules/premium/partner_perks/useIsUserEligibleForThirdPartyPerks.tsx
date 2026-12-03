@@ -2,10 +2,10 @@
 
 // Module 10170 (useIsUserEligibleForThirdPartyPerks)
 import initialize from "initialize" /* 504 */;
-import PremiumTypeUtils from "PremiumTypeUtils" /* 2111 */;
+import PremiumTypeUtils from "PremiumTypeUtils" /* 2112 */;
 import ThirdPartyPerkUtils from "ThirdPartyPerkUtils" /* 10171 */;
 import UserStore from "UserStore" /* 1388 */;
-import SubscriptionStore from "SubscriptionStore" /* 2181 */;
+import SubscriptionStore from "SubscriptionStore" /* 2182 */;
 
 require = fn;
 const size = fn(2);

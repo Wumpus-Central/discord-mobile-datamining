@@ -1,17 +1,17 @@
-// === Module 17513: OrbsFlowTestModal ===
+// === Module 17570: OrbsFlowTestModal ===
 
-// Module 17513 (OrbsFlowTestModal)
+// Module 17570 (OrbsFlowTestModal)
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1112 */;
-import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5579 */;
-import Stack_Stack from "Stack/Stack" /* 5669 */;
-import Text_Text from "Text/Text" /* 5670 */;
-import useSafeAreaInsetsKeyboardAwareDefault from "useSafeAreaInsetsKeyboardAware" /* 7252 */;
-import LayerScope from "LayerScope" /* 7560 */;
-import HeaderShared from "HeaderShared" /* 8973 */;
+import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5581 */;
+import Stack_Stack from "Stack/Stack" /* 5671 */;
+import Text_Text from "Text/Text" /* 5672 */;
+import useSafeAreaInsetsKeyboardAwareDefault from "useSafeAreaInsetsKeyboardAware" /* 7255 */;
+import LayerScope from "LayerScope" /* 7563 */;
+import HeaderShared from "HeaderShared" /* 8976 */;
 import getNavigationModalPresentationDefault from "getNavigationModalPresentation" /* 10475 */;
-import BalanceWidgetMenuDefault from "BalanceWidgetMenu" /* 17514 */;
-import OrbCheckoutMenuDefault from "OrbCheckoutMenu" /* 17517 */;
+import BalanceWidgetMenuDefault from "BalanceWidgetMenu" /* 17571 */;
+import OrbCheckoutMenuDefault from "OrbCheckoutMenu" /* 17574 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
 
@@ -87,7 +87,7 @@ const jsxProd = fn(21);
 ({ jsx: metroImportDefault, jsxs: closure_8 } = jsxProd);
 const NativeStackNavigator = fn(10465);
 let closure_9 = NativeStackNavigator.createNativeStackNavigator();
-const createStyles = fn(5151);
+const createStyles = fn(5154);
 let obj = { wrap: { backgroundColor: nativeDefault.colors.BACKGROUND_BASE_LOW }, container: null, title: null, balancePillContainer: null };
 let obj4 = { backgroundColor: nativeDefault.colors.BACKGROUND_BASE_LOW };
 obj.container = { padding: nativeDefault.space.PX_16 };

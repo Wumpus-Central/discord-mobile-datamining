@@ -1,19 +1,19 @@
-// === Module 17602: UserSettingsDesignSystemExperimentalButtons ===
+// === Module 17659: UserSettingsDesignSystemExperimentalButtons ===
 
-// Module 17602 (UserSettingsDesignSystemExperimentalButtons)
+// Module 17659 (UserSettingsDesignSystemExperimentalButtons)
 import nativeDefault from "native" /* 575 */;
-import native from "native" /* 5212 */;
-import useToken from "useToken" /* 5661 */;
-import Stack_Stack from "Stack/Stack" /* 5669 */;
-import Text_Text from "Text/Text" /* 5670 */;
-import components_Button_Button from "components/Button/Button" /* 5684 */;
-import LinearGradientDefault from "LinearGradient" /* 5697 */;
-import _modDef5878 from "module_5878" /* 5878 */;
-import _modDef6770 from "module_6770" /* 6770 */;
-import TableRowGroup from "TableRowGroup" /* 6847 */;
-import _modDef7322 from "module_7322" /* 7322 */;
-import RowButton from "RowButton" /* 8145 */;
-import native2 from "native" /* 9052 */;
+import native from "native" /* 5215 */;
+import useToken from "useToken" /* 5663 */;
+import Stack_Stack from "Stack/Stack" /* 5671 */;
+import Text_Text from "Text/Text" /* 5672 */;
+import components_Button_Button from "components/Button/Button" /* 5686 */;
+import LinearGradientDefault from "LinearGradient" /* 5699 */;
+import _modDef5880 from "module_5880" /* 5880 */;
+import _modDef6773 from "module_6773" /* 6773 */;
+import TableRowGroup from "TableRowGroup" /* 6850 */;
+import _modDef7325 from "module_7325" /* 7325 */;
+import RowButton from "RowButton" /* 8149 */;
+import native2 from "native" /* 9055 */;
 import _modDef10522 from "module_10522" /* 10522 */;
 import noop from "module_19" /* 19 */;
 
@@ -41,7 +41,7 @@ export default function UserSettingsDesignSystemExperimentalButtons() {
 
     },
     text: "Channel Name",
-    icon: _modDef6770,
+    icon: _modDef6773,
     iconPosition: "end",
     accessibilityHint: "double-tap for more options",
     iconOpticalOffsetMargin: -6
@@ -55,7 +55,7 @@ export default function UserSettingsDesignSystemExperimentalButtons() {
 
     },
     text: "Channel Name",
-    icon: _modDef6770,
+    icon: _modDef6773,
     iconPosition: "end",
     accessibilityHint: "double-tap for more options",
     iconOpticalOffsetMargin: -6
@@ -67,7 +67,7 @@ export default function UserSettingsDesignSystemExperimentalButtons() {
       },
       size: "lg",
       text: "Search",
-      icon: _modDef7322,
+      icon: _modDef7325,
       round: true
     }),
 
@@ -78,7 +78,7 @@ export default function UserSettingsDesignSystemExperimentalButtons() {
     },
     size: "lg",
     text: "Search",
-    icon: _modDef7322,
+    icon: _modDef7325,
     round: true
   };
   items1[1] = timestampProducer(native2.InputButton, {
@@ -87,7 +87,7 @@ export default function UserSettingsDesignSystemExperimentalButtons() {
     },
     size: "lg",
     text: "http://discord.com/xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx",
-    icon: _modDef5878,
+    icon: _modDef5880,
     iconPosition: "end",
     accessibilityLabel: "Copy, http://discord.com/xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx"
   });
@@ -127,7 +127,7 @@ export default function UserSettingsDesignSystemExperimentalButtons() {
     },
     size: "lg",
     text: "http://discord.com/xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx",
-    icon: _modDef5878,
+    icon: _modDef5880,
     iconPosition: "end",
     accessibilityLabel: "Copy, http://discord.com/xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx"
   };

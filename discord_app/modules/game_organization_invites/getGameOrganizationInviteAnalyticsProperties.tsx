@@ -1,6 +1,6 @@
-// === Module 12069: getGameOrganizationInviteAnalyticsProperties ===
+// === Module 12071: getGameOrganizationInviteAnalyticsProperties ===
 
-// Module 12069 (getGameOrganizationInviteAnalyticsProperties)
+// Module 12071 (getGameOrganizationInviteAnalyticsProperties)
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/game_organization_invites/getGameOrganizationInviteAnalyticsProperties.tsx");

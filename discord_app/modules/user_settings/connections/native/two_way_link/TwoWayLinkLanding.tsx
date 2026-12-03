@@ -1,23 +1,23 @@
-// === Module 7823: TwoWayLinkLanding ===
+// === Module 7827: TwoWayLinkLanding ===
 
-// Module 7823 (TwoWayLinkLanding)
+// Module 7827 (TwoWayLinkLanding)
 import initialize from "initialize" /* 504 */;
 import util from "util" /* 1112 */;
-import Stack_Stack from "Stack/Stack" /* 5669 */;
-import Text_Text from "Text/Text" /* 5670 */;
-import components_Button_Button from "components/Button/Button" /* 5684 */;
-import TableRow from "TableRow" /* 6756 */;
-import common_SafeAreaView from "common/SafeAreaView" /* 7524 */;
-import TwoWayLinkStyles from "TwoWayLinkStyles" /* 7824 */;
+import Stack_Stack from "Stack/Stack" /* 5671 */;
+import Text_Text from "Text/Text" /* 5672 */;
+import components_Button_Button from "components/Button/Button" /* 5686 */;
+import TableRow from "TableRow" /* 6759 */;
+import common_SafeAreaView from "common/SafeAreaView" /* 7527 */;
+import TwoWayLinkStyles from "TwoWayLinkStyles" /* 7828 */;
 import noop from "module_19" /* 19 */;
-import ConnectedAccountsStore from "ConnectedAccountsStore" /* 7375 */;
+import ConnectedAccountsStore from "ConnectedAccountsStore" /* 7378 */;
 
 require = fn;
 get_ActivityIndicator = fn(17);
 ({ View: c3, ScrollView: closure_4 } = get_ActivityIndicator);
 const jsxProd = fn(21);
 ({ jsx: closure_6, jsxs: metroImportDefault } = jsxProd);
-const createStyles = fn(5151);
+const createStyles = fn(5154);
 let closure_8 = createStyles.createStyles({ image: { marginBottom: 32 }, valueProps: { marginTop: 24, maxWidth: "100%" } });
 const size = fn(2);
 const result = size.fileFinishedImporting("modules/user_settings/connections/native/two_way_link/TwoWayLinkLanding.tsx");
@@ -46,7 +46,7 @@ export function TwoWayLinkLanding(learnMoreLink) {
   }
   items1[1] = imgStyle;
   obj5.style = items1;
-  const items2 = [closure_6(valueProps(5864), obj5), , , ];
+  const items2 = [closure_6(valueProps(5866), obj5), , , ];
   const obj6 = { variant: "heading-xl/semibold", color: "mobile-text-heading-primary", style: twoWayLinkStyles.title, accessibilityRole: "header", children: null };
   let tmp11 = headerConnect;
   if (stateFromStores) {
@@ -59,7 +59,7 @@ export function TwoWayLinkLanding(learnMoreLink) {
   items2[1] = closure_6(Text_Text.Text, obj6);
   items2[2] = closure_6(Text_Text.Text, { variant: "body-md/medium", color: "text-default", style: twoWayLinkStyles.body, children: body });
   const obj7 = { variant: "body-md/medium", color: "text-default", style: twoWayLinkStyles.body, children: body };
-  const tmp10 = valueProps(5864);
+  const tmp10 = valueProps(5866);
   items2[3] = closure_6(closure_3, {
     style: tmp.valueProps,
     children: valueProps.map((label, index) => {

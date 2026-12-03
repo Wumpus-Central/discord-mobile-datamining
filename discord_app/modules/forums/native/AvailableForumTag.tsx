@@ -1,13 +1,13 @@
-// === Module 11277: AvailableForumTag ===
+// === Module 11281: AvailableForumTag ===
 
-// Module 11277 (AvailableForumTag)
+// Module 11281 (AvailableForumTag)
 import nativeDefault from "native" /* 575 */;
-import AvatarUtilsDefault from "AvatarUtils" /* 1414 */;
-import Text_Text from "Text/Text" /* 5670 */;
-import EmojiDefault from "Emoji" /* 7532 */;
-import native from "native" /* 9052 */;
+import AvatarUtilsDefault from "AvatarUtils" /* 1415 */;
+import Text_Text from "Text/Text" /* 5672 */;
+import EmojiDefault from "Emoji" /* 7535 */;
+import native from "native" /* 9055 */;
 import noop from "module_19" /* 19 */;
-import EmojiStore from "EmojiStore" /* 6024 */;
+import EmojiStore from "EmojiStore" /* 6026 */;
 
 const require = globalThis.__r;
 
@@ -15,7 +15,7 @@ require = fn;
 const EMOJI_URL_BASE_SIZE = fn(1391).EMOJI_URL_BASE_SIZE;
 const jsxProd = fn(21);
 ({ jsx: closure_6, jsxs: metroImportDefault } = jsxProd);
-const createStyles = fn(5151);
+const createStyles = fn(5154);
 const obj2 = { pill: { display: "flex", flexDirection: "row", alignItems: "center", paddingHorizontal: 12, borderRadius: 20, backgroundColor: nativeDefault.colors.BACKGROUND_BASE_LOWEST, margin: 6, borderWidth: 2, borderColor: nativeDefault.colors.BACKGROUND_BASE_LOWEST, overflow: "hidden", height: 32 }, pillSelected: null, pillDisabled: null, emoji: null, imageEmoji: null, textEmoji: null };
 const obj3 = { display: "flex", flexDirection: "row", alignItems: "center", paddingHorizontal: 12, borderRadius: 20, backgroundColor: nativeDefault.colors.BACKGROUND_BASE_LOWEST, margin: 6, borderWidth: 2, borderColor: nativeDefault.colors.BACKGROUND_BASE_LOWEST, overflow: "hidden", height: 32 };
 obj2.pillSelected = { borderColor: nativeDefault.colors.BACKGROUND_BRAND, borderWidth: 1 };

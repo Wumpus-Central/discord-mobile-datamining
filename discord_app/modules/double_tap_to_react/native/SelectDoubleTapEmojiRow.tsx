@@ -1,22 +1,22 @@
-// === Module 13106: SelectDoubleTapEmojiRow ===
+// === Module 13101: SelectDoubleTapEmojiRow ===
 
-// Module 13106 (SelectDoubleTapEmojiRow)
+// Module 13101 (SelectDoubleTapEmojiRow)
 import nativeDefault from "native" /* 575 */;
-import AvatarUtilsDefault from "AvatarUtils" /* 1414 */;
-import EmojiDefault from "Emoji" /* 7532 */;
-import MessageReactionsTypes from "MessageReactionsTypes" /* 8347 */;
-import openEmojiPickerActionSheet from "openEmojiPickerActionSheet" /* 11293 */;
+import AvatarUtilsDefault from "AvatarUtils" /* 1415 */;
+import EmojiDefault from "Emoji" /* 7535 */;
+import MessageReactionsTypes from "MessageReactionsTypes" /* 8351 */;
+import openEmojiPickerActionSheet from "openEmojiPickerActionSheet" /* 11297 */;
 import noop from "module_19" /* 19 */;
-import AccessibilityStore from "AccessibilityStore" /* 5152 */;
+import AccessibilityStore from "AccessibilityStore" /* 5155 */;
 
 require = fn;
 const View = fn(17).View;
-const ACTION_SHEET_MAX_WIDTH = fn(7553).ACTION_SHEET_MAX_WIDTH;
+const ACTION_SHEET_MAX_WIDTH = fn(7556).ACTION_SHEET_MAX_WIDTH;
 const EmojiConstants = fn(1391);
 ({ EMOJI_URL_BASE_SIZE: metroImportDefault, EmojiIntention: closure_8 } = EmojiConstants);
 const jsxProd = fn(21);
 ({ jsx: closure_9, Fragment: closure_10, jsxs: closure_11 } = jsxProd);
-const createStyles = fn(5151);
+const createStyles = fn(5154);
 let obj = { emoji: { width: 24, height: 24 }, customEmoji: { width: 24, height: 24 }, textEmoji: null, emojiRow: null, emojiPressable: null, selectedEmojiPressable: null, emojiWrapper: null, selectedEmojiWrapper: null, chooseEmojiButton: null, customReactionOverlay: null, selectedCustomReactionIcon: null };
 let PlatformUtils = fn(1380);
 let num = 20;
@@ -100,7 +100,7 @@ let closure_13 = noop.memo(function EmojiButton(emoji) {
   obj4.src = url;
   obj3.children = closure_9(EmojiDefault, obj4);
   obj2.children = closure_9(View, obj3);
-  return closure_9(emoji(6765).PressableOpacity, obj2);
+  return closure_9(emoji(6768).PressableOpacity, obj2);
 });
 const obj11 = { color: nativeDefault.colors.REDESIGN_BUTTON_TERTIARY_TEXT };
 size = fn(2);

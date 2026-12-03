@@ -1,16 +1,16 @@
-// === Module 19960: ImageLoadMetricsManager ===
+// === Module 20330: ImageLoadMetricsManager ===
 
-// Module 19960 (ImageLoadMetricsManager)
+// Module 20330 (ImageLoadMetricsManager)
 import Constants from "Constants" /* 1071 */;
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1257 */;
-import NativeImageLoadMetricsModuleDefault from "NativeImageLoadMetricsModule" /* 19961 */;
-import buildImageLoadMetricProperties from "buildImageLoadMetricProperties" /* 19962 */;
+import NativeImageLoadMetricsModuleDefault from "NativeImageLoadMetricsModule" /* 20331 */;
+import buildImageLoadMetricProperties from "buildImageLoadMetricProperties" /* 20332 */;
 import get_ActivityIndicator from "module_17" /* 17 */;
 import ApexExperimentStore from "ApexExperimentStore" /* 1247 */;
 import UnsyncedUserSettingsStore from "UnsyncedUserSettingsStore" /* 1194 */;
-import NetworkStore from "NetworkStore" /* 5499 */;
-import ApexExperiment from "ApexExperiment" /* 1452 */;
-import AutomaticLifecycleManager from "AutomaticLifecycleManager" /* 7519 */;
+import NetworkStore from "NetworkStore" /* 5501 */;
+import ApexExperiment from "ApexExperiment" /* 1453 */;
+import AutomaticLifecycleManager from "AutomaticLifecycleManager" /* 7522 */;
 import size from "module_2" /* 2 */;
 
 ({ PixelRatio: c3, NativeEventEmitter } = get_ActivityIndicator);

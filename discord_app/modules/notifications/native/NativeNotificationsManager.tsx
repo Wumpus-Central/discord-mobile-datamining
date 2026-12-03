@@ -1,13 +1,13 @@
-// === Module 20542: NativeNotificationsManager ===
+// === Module 20912: NativeNotificationsManager ===
 
-// Module 20542 (NativeNotificationsManager)
+// Module 20912 (NativeNotificationsManager)
 import LoggerDefault from "Logger" /* 3 */;
 import PlatformUtils from "PlatformUtils" /* 1380 */;
-import PushNotificationDefault from "PushNotification" /* 13139 */;
-import NativeNotificationManagerModuleDefault from "NativeNotificationManagerModule" /* 13141 */;
+import PushNotificationDefault from "PushNotification" /* 13134 */;
+import NativeNotificationManagerModuleDefault from "NativeNotificationManagerModule" /* 13136 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
-import GuildReadStateStore from "GuildReadStateStore" /* 8976 */;
-import AutomaticLifecycleManager from "AutomaticLifecycleManager" /* 7519 */;
+import GuildReadStateStore from "GuildReadStateStore" /* 8979 */;
+import AutomaticLifecycleManager from "AutomaticLifecycleManager" /* 7522 */;
 
 require = fn;
 const AnalyticEvents = fn(1071).AnalyticEvents;
@@ -35,7 +35,7 @@ const prototype = function NativeNotificationsManager() {
         const obj4 = { value, done: true };
         return obj4;
       } else {
-        return { value: "JSON", done: "JSON" };
+        return { value: "JSON", done: null };
       }
     } else {
       try {
@@ -160,7 +160,7 @@ const prototype = function NativeNotificationsManager() {
                 if (null == closure_131_3) {
                   c6 = 0;
                   c8 = 3;
-                  return { value: "JSON", done: "JSON" };
+                  return { value: "JSON", done: null };
                 } else {
                   const _Map = Map;
                   const map = new Map();

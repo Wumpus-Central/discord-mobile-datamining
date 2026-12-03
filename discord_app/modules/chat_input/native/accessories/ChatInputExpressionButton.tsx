@@ -1,16 +1,16 @@
-// === Module 12902: ChatInputExpressionButton ===
+// === Module 12895: ChatInputExpressionButton ===
 
-// Module 12902 (ChatInputExpressionButton)
+// Module 12895 (ChatInputExpressionButton)
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1112 */;
 import native from "native" /* 1187 */;
-import useToken from "useToken" /* 5661 */;
-import Pressables from "Pressables" /* 6765 */;
+import useToken from "useToken" /* 5663 */;
+import Pressables from "Pressables" /* 6768 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
 const jsx = fn(21).jsx;
-const createStyles = fn(5151);
+const createStyles = fn(5154);
 let closure_5 = createStyles.createStyles((height) => {
   const obj = { expressionButton: null, expressionButtonIconTint: null };
   const size = { borderRadius: nativeDefault.radii.sm, height, width: height, alignItems: "center", justifyContent: "center" };
@@ -53,6 +53,6 @@ export default noop.memo(function ExpressionButton(active) {
   obj4.accessibilityState = { expanded: flag };
   obj4.onPress = callback;
   const ref = noop.useRef(null);
-  obj4.children = jsx(native.Icon, { size: token1, style: tmp7.expressionButtonIconTint, source: importDefault(showKeyboardIcon ? 11275 : 9413) });
+  obj4.children = jsx(native.Icon, { size: token1, style: tmp7.expressionButtonIconTint, source: importDefault(showKeyboardIcon ? 11279 : 9416) });
   return jsx(Pressables.PressableOpacity, { ref: noop.useRef(null), style: null, hitSlop: null, accessibilityRole: "button", accessibilityLabel: null, accessibilityState: null, onPress: null, children: null });
 });

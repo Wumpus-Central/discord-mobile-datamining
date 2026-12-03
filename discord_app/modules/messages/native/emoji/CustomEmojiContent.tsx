@@ -1,34 +1,34 @@
-// === Module 10915: CustomEmojiContent ===
+// === Module 10919: CustomEmojiContent ===
 
-// Module 10915 (CustomEmojiContent)
+// Module 10919 (CustomEmojiContent)
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1112 */;
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1257 */;
-import asyncRequireImpl from "asyncRequireImpl" /* 2122 */;
-import PremiumUtilsDefault from "PremiumUtils" /* 2176 */;
-import RoleSubscriptionEmojiUtilsAll from "RoleSubscriptionEmojiUtils" /* 5105 */;
-import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5579 */;
-import ToastActionCreatorsDefault from "ToastActionCreators" /* 5859 */;
-import openUserSettings from "openUserSettings" /* 8164 */;
-import StarOutlineIcon from "StarOutlineIcon" /* 9777 */;
-import StarIcon from "StarIcon" /* 9779 */;
+import asyncRequireImpl from "asyncRequireImpl" /* 2123 */;
+import PremiumUtilsDefault from "PremiumUtils" /* 2177 */;
+import RoleSubscriptionEmojiUtilsAll from "RoleSubscriptionEmojiUtils" /* 5108 */;
+import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5581 */;
+import ToastActionCreatorsDefault from "ToastActionCreators" /* 5861 */;
+import openUserSettings from "openUserSettings" /* 8168 */;
+import StarOutlineIcon from "StarOutlineIcon" /* 9778 */;
+import StarIcon from "StarIcon" /* 9780 */;
 import openPremiumModalDefault from "openPremiumModal" /* 10030 */;
-import EmojiActionCreators from "EmojiActionCreators" /* 10913 */;
-import guild_GuildUtils from "guild/GuildUtils" /* 10918 */;
+import EmojiActionCreators from "EmojiActionCreators" /* 10917 */;
+import guild_GuildUtils from "guild/GuildUtils" /* 10922 */;
 import noop from "module_19" /* 19 */;
-import SubscriptionRoleStore from "SubscriptionRoleStore" /* 5106 */;
-import SelectedGuildStore from "SelectedGuildStore" /* 5184 */;
+import SubscriptionRoleStore from "SubscriptionRoleStore" /* 5109 */;
+import SelectedGuildStore from "SelectedGuildStore" /* 5187 */;
 import UserStore from "UserStore" /* 1388 */;
 
 require = fn;
 get_ActivityIndicator = fn(17);
 ({ Pressable: hasOwnProperty, View: closure_6 } = get_ActivityIndicator);
-const EmojiSourceDataTypes = fn(6610).EmojiSourceDataTypes;
+const EmojiSourceDataTypes = fn(6612).EmojiSourceDataTypes;
 const Constants = fn(1071);
 ({ UserSettingsSections: closure_11, AnalyticEvents: closure_12, AnalyticsPages: map1, AnalyticsSections: closure_14 } = Constants);
 const jsxProd = fn(21);
 ({ jsx: closure_15, jsxs: closure_16, Fragment: closure_17 } = jsxProd);
-const createStyles = fn(5151);
+const createStyles = fn(5154);
 let obj2 = { nitroWheel: { height: 32, width: 32 }, nitroWheelPurple: { tintColor: nativeDefault.colors.CONTROL_BRAND_FOREGROUND_NEW }, emojiDescriptionWrapperOuter: { flexDirection: "row", flex: 1, alignItems: "center", gap: 8 }, moreMenuIcon: null, bottomCtaButton: null, ctaDescriptionWrapper: null, betaTag: null, betaTagTextAddPack: null, betaTagTextRemovePack: null, favoriteButtonContainer: null };
 let size = { height: 32, width: 32, justifyContent: "center", alignItems: "center", color: nativeDefault.colors.INTERACTIVE_ICON_DEFAULT };
 obj2.moreMenuIcon = size;
@@ -208,7 +208,7 @@ export default function CustomEmojiContent(emojiNode) {
     if (sourceType !== isFavoriteEmoji.PACK) {
       const obj17 = { accessibilityLabel: null, style: null, onPress: null, children: null };
       function handleOpenEmojiOptionsMenu() {
-        ActionSheetActionCreatorsDefault.openLazy(asyncRequireImpl(10917, dependencyMap.paths), "EmojiOptionsActionSheet", { emojiSrc: emojiNode.src }, "stack");
+        ActionSheetActionCreatorsDefault.openLazy(asyncRequireImpl(10921, dependencyMap.paths), "EmojiOptionsActionSheet", { emojiSrc: emojiNode.src }, "stack");
       }
       const intl4 = tmp2(nonce[27]).intl;
       obj17.accessibilityLabel = intl4.string(tmp2(nonce[27]).t.PdRCRg);

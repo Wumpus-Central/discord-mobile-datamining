@@ -1,9 +1,9 @@
-// === Module 11898: GameOrganizationCharacterEligibilityStore ===
+// === Module 11900: GameOrganizationCharacterEligibilityStore ===
 
-// Module 11898 (GameOrganizationCharacterEligibilityStore)
+// Module 11900 (GameOrganizationCharacterEligibilityStore)
 import initializeDefault from "initialize" /* 504 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
-import fromServerGameOrganization from "fromServerGameOrganization" /* 11331 */;
+import fromServerGameOrganization from "fromServerGameOrganization" /* 11335 */;
 
 require = fn;
 let map = new Map();

@@ -1,6 +1,6 @@
-// === Module 10701: ? ===
+// === Module 10705: ? ===
 
-// Module 10701
+// Module 10705
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("../discord_assets/assets/sounds/stage_waiting.mp3.js");

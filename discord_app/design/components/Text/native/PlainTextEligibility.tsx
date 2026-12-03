@@ -1,6 +1,6 @@
-// === Module 5675: PlainTextEligibility ===
+// === Module 5677: PlainTextEligibility ===
 
-// Module 5675 (PlainTextEligibility)
+// Module 5677 (PlainTextEligibility)
 import _mod17 from "module_17" /* 17 */;
 import size from "module_2" /* 2 */;
 

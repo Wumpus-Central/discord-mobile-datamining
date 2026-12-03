@@ -1,13 +1,13 @@
-// === Module 9030: ScheduleUtils ===
+// === Module 9033: ScheduleUtils ===
 
-// Module 9030 (ScheduleUtils)
+// Module 9033 (ScheduleUtils)
 import SnowflakeUtilsDefault from "SnowflakeUtils" /* 11 */;
 import apply from "apply" /* 12 */;
 import DurationsDefault from "Durations" /* 1088 */;
 import util from "util" /* 1112 */;
-import _modDef2171 from "module_2171" /* 2171 */;
-import DateUtils from "DateUtils" /* 4973 */;
-import m from "m" /* 9032 */;
+import _modDef2172 from "module_2172" /* 2172 */;
+import DateUtils from "DateUtils" /* 4976 */;
+import m from "m" /* 9035 */;
 import UserStore from "UserStore" /* 1388 */;
 
 require = fn;
@@ -90,16 +90,16 @@ function getValidWeekends(toDate) {
   }
   return tmp5;
 }
-const RecurrenceOptions = fn(9031).RecurrenceOptions;
-const GuildScheduledEventsConstants = fn(5006);
+const RecurrenceOptions = fn(9034).RecurrenceOptions;
+const GuildScheduledEventsConstants = fn(5009);
 ({ GuildScheduledEventEntityTypes: hasOwnProperty, GuildScheduledEventStatus: closure_6 } = GuildScheduledEventsConstants);
-let items = [fn(9032).RRule.MO.weekday, fn(9032).RRule.TU.weekday, fn(9032).RRule.WE.weekday, fn(9032).RRule.TH.weekday, fn(9032).RRule.FR.weekday];
-let items1 = [fn(9032).RRule.SU.weekday, fn(9032).RRule.MO.weekday, fn(9032).RRule.TU.weekday, fn(9032).RRule.WE.weekday, fn(9032).RRule.TH.weekday];
-let items2 = [fn(9032).RRule.TU.weekday, fn(9032).RRule.WE.weekday, fn(9032).RRule.TH.weekday, fn(9032).RRule.FR.weekday, fn(9032).RRule.SA.weekday];
-let items3 = [fn(9032).RRule.SA.weekday, fn(9032).RRule.SU.weekday];
-const items4 = [fn(9032).RRule.FR.weekday, fn(9032).RRule.SA.weekday];
-const items5 = [fn(9032).RRule.SU.weekday, fn(9032).RRule.MO.weekday];
-const items6 = [fn(9032).RRule.SU.weekday, fn(9032).RRule.MO.weekday, fn(9032).RRule.TU.weekday, fn(9032).RRule.WE.weekday, fn(9032).RRule.TH.weekday, fn(9032).RRule.FR.weekday, fn(9032).RRule.SA.weekday];
+let items = [fn(9035).RRule.MO.weekday, fn(9035).RRule.TU.weekday, fn(9035).RRule.WE.weekday, fn(9035).RRule.TH.weekday, fn(9035).RRule.FR.weekday];
+let items1 = [fn(9035).RRule.SU.weekday, fn(9035).RRule.MO.weekday, fn(9035).RRule.TU.weekday, fn(9035).RRule.WE.weekday, fn(9035).RRule.TH.weekday];
+let items2 = [fn(9035).RRule.TU.weekday, fn(9035).RRule.WE.weekday, fn(9035).RRule.TH.weekday, fn(9035).RRule.FR.weekday, fn(9035).RRule.SA.weekday];
+let items3 = [fn(9035).RRule.SA.weekday, fn(9035).RRule.SU.weekday];
+const items4 = [fn(9035).RRule.FR.weekday, fn(9035).RRule.SA.weekday];
+const items5 = [fn(9035).RRule.SU.weekday, fn(9035).RRule.MO.weekday];
+const items6 = [fn(9035).RRule.SU.weekday, fn(9035).RRule.MO.weekday, fn(9035).RRule.TU.weekday, fn(9035).RRule.WE.weekday, fn(9035).RRule.TH.weekday, fn(9035).RRule.FR.weekday, fn(9035).RRule.SA.weekday];
 const set = new Set([0, 6]);
 const size = fn(2);
 let result = size.fileFinishedImporting("modules/guild_scheduled_events/utils/ScheduleUtils.tsx");
@@ -156,43 +156,43 @@ export function getRecurrenceOptions(startDate) {
   return items;
 }
 export function getInitialEventStartDate() {
-  const addResult = _modDef2171().add(1, "hour");
+  const addResult = _modDef2172().add(1, "hour");
   const hourResult = addResult.hour();
   let sum = hourResult;
   if (addResult.minutes() >= 30) {
     sum = hourResult + 1;
   }
-  const obj = _modDef2171();
+  const obj = _modDef2172();
   const hourResult1 = addResult.hour(sum);
   return addResult.hour(sum).minutes(0).seconds(0);
 }
 export function getInitialEventEndDate(arg0) {
   if (null != arg0) {
-    let obj = _modDef2171(arg0);
+    let obj = _modDef2172(arg0);
     let tmp = importDefault;
   } else {
     tmp = importDefault;
-    obj = _modDef2171();
+    obj = _modDef2172();
   }
   const addResult = obj.add(1, "hour");
   const result = addResult.minutes() % 60;
-  const obj3 = tmp(2171)(addResult);
-  return tmp(2171)(addResult).add(60 - result, "minutes").seconds(0);
+  const obj3 = tmp(2172)(addResult);
+  return tmp(2172)(addResult).add(60 - result, "minutes").seconds(0);
 }
 export function getNextBucketedTime(minutes, arg1) {
   const diff = arg1 - minutes.minutes() % arg1;
-  const obj = _modDef2171(minutes);
-  return _modDef2171(minutes).add(diff, "minutes").seconds(0);
+  const obj = _modDef2172(minutes);
+  return _modDef2172(minutes).add(diff, "minutes").seconds(0);
 }
 export function getEventTimeData(scheduled_start_time, toISOStringResult1, arg2) {
   let obj = arg2;
   if (null == arg2) {
-    obj = _modDef2171();
+    obj = _modDef2172();
   }
-  const obj2 = _modDef2171(scheduled_start_time);
+  const obj2 = _modDef2172(scheduled_start_time);
   if (null != toISOStringResult1) {
     if ("" !== toISOStringResult1) {
-      const obj3 = _modDef2171(toISOStringResult1);
+      const obj3 = _modDef2172(toISOStringResult1);
     }
   }
   let isSameResult = null != toISOStringResult1;
@@ -215,9 +215,9 @@ export function getEventTimeData(scheduled_start_time, toISOStringResult1, arg2)
     if (null == obj3) {
       obj5.endDateTimeString = undefined;
       obj5.currentOrPastEvent = obj2 <= obj;
-      obj5.upcomingEvent = obj2 <= _modDef2171().add(1, "hour");
-      const obj10 = _modDef2171();
-      obj5.withinStartWindow = obj2 <= _modDef2171().add(15, "minute");
+      obj5.upcomingEvent = obj2 <= _modDef2172().add(1, "hour");
+      const obj10 = _modDef2172();
+      obj5.withinStartWindow = obj2 <= _modDef2172().add(15, "minute");
       obj5.diffMinutes = obj2.diff(obj, "minutes");
       return obj5;
     } else if (isSameResult) {
@@ -249,14 +249,14 @@ export function getBaseScheduleForRecurrence(nextRecurrenceIdInEvent, guildEvent
   ({ scheduled_start_time, scheduled_end_time } = guildEvent);
   let tmp;
   if (null != scheduled_start_time) {
-    const obj = { startDate: _modDef2171(scheduled_start_time), endDate: "t" };
+    const obj = { startDate: _modDef2172(scheduled_start_time), endDate: "isArray" };
     tmp = obj;
     if (null != scheduled_end_time) {
-      obj.endDate = _modDef2171(scheduled_end_time);
+      obj.endDate = _modDef2172(scheduled_end_time);
       tmp = obj;
     }
   }
-  const tmp4 = _modDef2171;
+  const tmp4 = _modDef2172;
   const startDate = tmp4(SnowflakeUtilsDefault.extractTimestamp(nextRecurrenceIdInEvent));
   let endDate1;
   if (tmp != null) {
@@ -279,14 +279,14 @@ export function getScheduleForRecurrenceWithException(baseScheduleForRecurrence,
       endDate = baseScheduleForRecurrence.endDate;
     }
     if (null != scheduled_end_time.scheduled_start_time) {
-      let startDate = _modDef2171(scheduled_end_time.scheduled_start_time);
+      let startDate = _modDef2172(scheduled_end_time.scheduled_start_time);
     } else {
       startDate = baseScheduleForRecurrence.startDate;
     }
     const obj = { startDate, endDate: null };
     let tmp3;
     if (null != endDate) {
-      tmp3 = _modDef2171(endDate);
+      tmp3 = _modDef2172(endDate);
     }
     obj.endDate = tmp3;
     return obj;
@@ -296,10 +296,10 @@ export function getScheduleFromEventData(arg0) {
   ({ scheduledStartTime, scheduledEndTime } = arg0);
   let tmp;
   if (null != scheduledStartTime) {
-    const obj = { startDate: _modDef2171(scheduledStartTime), endDate: "t" };
+    const obj = { startDate: _modDef2172(scheduledStartTime), endDate: "isArray" };
     tmp = obj;
     if (null != scheduledEndTime) {
-      obj.endDate = _modDef2171(scheduledEndTime);
+      obj.endDate = _modDef2172(scheduledEndTime);
       tmp = obj;
     }
   }
@@ -309,10 +309,10 @@ export function getScheduleFromEvent(arg0) {
   ({ scheduled_start_time, scheduled_end_time } = arg0);
   let tmp;
   if (null != scheduled_start_time) {
-    const obj = { startDate: _modDef2171(scheduled_start_time), endDate: "t" };
+    const obj = { startDate: _modDef2172(scheduled_start_time), endDate: "isArray" };
     tmp = obj;
     if (null != scheduled_end_time) {
-      obj.endDate = _modDef2171(scheduled_end_time);
+      obj.endDate = _modDef2172(scheduled_end_time);
       tmp = obj;
     }
   }
@@ -322,7 +322,7 @@ export function hasValidSchedule(arg0, arg1) {
   ({ startDate, endDate } = arg0);
   let tmp = null != startDate;
   if (tmp) {
-    let tmp4 = startDate >= _modDef2171();
+    let tmp4 = startDate >= _modDef2172();
     if (tmp4) {
       let tmp6 = !tmp5;
       if (!(null != endDate && endDate < startDate)) {

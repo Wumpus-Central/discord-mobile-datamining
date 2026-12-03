@@ -1,8 +1,8 @@
-// === Module 6477: NitroFileUploadExperiments ===
+// === Module 6479: NitroFileUploadExperiments ===
 
-// Module 6477 (NitroFileUploadExperiments)
+// Module 6479 (NitroFileUploadExperiments)
 import PremiumConstants from "PremiumConstants" /* 1390 */;
-import ApexExperiment_mod from "ApexExperiment" /* 1452 */;
+import ApexExperiment_mod from "ApexExperiment" /* 1453 */;
 import size from "module_2" /* 2 */;
 
 ({ MAX_PREMIUM_TIER_2_ATTACHMENT_SIZE: closure_0, MAX_PREMIUM_TIER_2_ATTACHMENT_SIZE_1GB: closure_1 } = PremiumConstants);

@@ -1,7 +1,7 @@
-// === Module 16521: StaffOnlyFindYourFriendsDeletionSetting ===
+// === Module 16576: StaffOnlyFindYourFriendsDeletionSetting ===
 
-// Module 16521 (StaffOnlyFindYourFriendsDeletionSetting)
-import _mod5066 from "module_5066" /* 5066 */;
+// Module 16576 (StaffOnlyFindYourFriendsDeletionSetting)
+import _mod5069 from "module_5069" /* 5069 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 
 require = fn;
@@ -20,7 +20,7 @@ let closure_8 = async function _onFindYourFriendsDeletionPress() {
       const obj2 = { value, done: true };
       return obj2;
     } else {
-      return { value: "JSON", done: "JSON" };
+      return { value: "JSON", done: null };
     }
   } else {
     try {
@@ -96,14 +96,14 @@ const ActivityIndicator = fn(17).ActivityIndicator;
 const jsx = fn(21).jsx;
 const identity = fn(1259);
 let closure_6 = identity.createWithEqualityFn(() => ({ isLoading: false }));
-const SettingBuilders = fn(11617);
+const SettingBuilders = fn(11619);
 const pressable = SettingBuilders.createPressable({
   useTitle() {
     return "STAFF ONLY - Find your friends deletion";
   },
-  parent: fn(8375).MobileUserSettings.CONTENT_AND_SOCIAL_DISCORD,
+  parent: fn(8379).MobileUserSettings.CONTENT_AND_SOCIAL_DISCORD,
   useIsDisabled: function useIsFindYourFriendsDeletionDisabled() {
-    return closure_6((isLoading) => isLoading.isLoading, _mod5066.shallow);
+    return closure_6((isLoading) => isLoading.isLoading, _mod5069.shallow);
   },
   onPress: function onFindYourFriendsDeletionPress() {
     const self = this;
@@ -115,10 +115,10 @@ const pressable = SettingBuilders.createPressable({
     }
     return applyArgumentsResult;
   },
-  usePredicate: fn(16522).useStaffOrDeveloperSettingPredicate,
+  usePredicate: fn(16577).useStaffOrDeveloperSettingPredicate,
   useTrailing: function useIsFindYourFriendsDeletionTrailing() {
     let tmp = null;
-    if (closure_6((isLoading) => isLoading.isLoading, _mod5066.shallow)) {
+    if (closure_6((isLoading) => isLoading.isLoading, _mod5069.shallow)) {
       tmp = <ActivityIndicator />;
     }
     return tmp;

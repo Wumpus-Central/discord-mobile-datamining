@@ -1,19 +1,19 @@
-// === Module 19212: PeopleScreen ===
+// === Module 19581: PeopleScreen ===
 
-// Module 19212 (PeopleScreen)
-import TrackingDefault from "Tracking" /* 13071 */;
+// Module 19581 (PeopleScreen)
+import TrackingDefault from "Tracking" /* 13064 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
-import SearchPeopleTabStore from "SearchPeopleTabStore" /* 13080 */;
-import SearchQueryStore from "SearchQueryStore" /* 13064 */;
+import SearchPeopleTabStore from "SearchPeopleTabStore" /* 13075 */;
+import SearchQueryStore from "SearchQueryStore" /* 13057 */;
 
 const require = globalThis.__r;
 
 const require = fn;
-const SearchConstants = fn(8995);
+const SearchConstants = fn(8998);
 ({ SearchListItemTypes: closure_8, USER_ESTIMATED_ITEM_SIZE: closure_9 } = SearchConstants);
-let closure_10 = fn(8994).SearchResultContentEntityTypes;
+let closure_10 = fn(8997).SearchResultContentEntityTypes;
 const jsx = fn(21).jsx;
 const size = fn(2);
 let result = size.fileFinishedImporting("modules/search/native/components/tabs/pages/PeopleScreen.tsx");
@@ -69,7 +69,7 @@ export default noop.memo(function PeopleScreen(searchContext) {
           const obj3 = { value, done: true };
           return obj3;
         } else {
-          return { value: "JSON", done: "JSON" };
+          return { value: "JSON", done: null };
         }
       } else {
         try {
@@ -106,7 +106,7 @@ export default noop.memo(function PeopleScreen(searchContext) {
             const result = closure_1(stateFromStores[13]).trackSearchResultClicked(obj7);
             onPressDMItem(closure_130_0, closure_130_2);
             c5 = 3;
-            return { value: "JSON", done: "JSON" };
+            return { value: "JSON", done: null };
           }
         } catch (tmp10) {
           c5 = tmp;

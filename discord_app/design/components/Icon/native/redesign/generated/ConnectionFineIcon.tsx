@@ -1,9 +1,9 @@
-// === Module 18373: ConnectionFineIcon ===
+// === Module 18756: ConnectionFineIcon ===
 
-// Module 18373 (ConnectionFineIcon)
+// Module 18756 (ConnectionFineIcon)
 import nativeDefault from "native" /* 575 */;
-import BaseIconImage from "BaseIconImage" /* 5863 */;
-import _mod18374 from "module_18374" /* 18374 */;
+import BaseIconImage from "BaseIconImage" /* 5865 */;
+import _mod18757 from "module_18757" /* 18757 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
@@ -18,5 +18,5 @@ export function ConnectionFineIcon(color) {
   }
   const merged = Object.assign(color, Object.assign({ style: 0, color: 0 }));
   const merged1 = Object.assign(merged);
-  return jsx(BaseIconImage.BaseIconImage, { source: _mod18374, color: ICON_FEEDBACK_POSITIVE, style: color.style });
+  return jsx(BaseIconImage.BaseIconImage, { source: _mod18757, color: ICON_FEEDBACK_POSITIVE, style: color.style });
 }

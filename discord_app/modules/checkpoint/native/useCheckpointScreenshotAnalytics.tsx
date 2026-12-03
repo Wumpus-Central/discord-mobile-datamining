@@ -1,7 +1,7 @@
-// === Module 12403: useCheckpointScreenshotAnalytics ===
+// === Module 12396: useCheckpointScreenshotAnalytics ===
 
-// Module 12403 (useCheckpointScreenshotAnalytics)
-import Tracking from "Tracking" /* 12367 */;
+// Module 12396 (useCheckpointScreenshotAnalytics)
+import Tracking from "Tracking" /* 12360 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;

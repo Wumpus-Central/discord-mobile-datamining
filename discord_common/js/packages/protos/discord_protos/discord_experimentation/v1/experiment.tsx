@@ -1,11 +1,11 @@
-// === Module 5776: experiment ===
+// === Module 5778: experiment ===
 
-// Module 5776 (experiment)
+// Module 5778 (experiment)
 import _mod1197 from "module_1197" /* 1197 */;
 import timestamp from "timestamp" /* 1226 */;
 import wrappers from "wrappers" /* 1227 */;
-import rules from "rules" /* 5777 */;
-import duration from "duration" /* 5778 */;
+import rules from "rules" /* 5779 */;
+import duration from "duration" /* 5780 */;
 import _slicedToArray from "module_32" /* 32 */;
 
 require = fn;
@@ -22,13 +22,14 @@ const obj10 = { DEFAULT: 0, [0]: "DEFAULT", OFF: 1, [1]: "OFF", OVERRIDES_ONLY: 
 const obj11 = { STICKY: 0, [0]: "STICKY", RANDOM_PER_CHECK: 1, [1]: "RANDOM_PER_CHECK", LEGACY_HASH: 2, [2]: "LEGACY_HASH" };
 const obj12 = { LEVEL_UNSPECIFIED: 0, [0]: "LEVEL_UNSPECIFIED", ORGANIZATION: 1, [1]: "ORGANIZATION", SQUAD: 2, [2]: "SQUAD" };
 const obj13 = { FISCAL_PERIOD_UNSPECIFIED: 0, [0]: "FISCAL_PERIOD_UNSPECIFIED", H1: 1, [1]: "H1", H2: 2, [2]: "H2" };
-const obj14 = { UNSPECIFIED: 0, [0]: "UNSPECIFIED", CONTROL: 1, [1]: "CONTROL", TREATMENT: 2, [2]: "TREATMENT", OVERRIDE: 3, [3]: "OVERRIDE" };
-const obj15 = { UNSPECIFIED: 0, [0]: "UNSPECIFIED", FULL: 1, [1]: "FULL", FORCE_CONTROL: 2, [2]: "FORCE_CONTROL", OFF: 3, [3]: "OFF" };
-const obj16 = { UNSPECIFIED: 0, [0]: "UNSPECIFIED", ENABLED: 1, [1]: "ENABLED", DISABLED: 2, [2]: "DISABLED" };
-const obj17 = { UNSPECIFIED: 0, [0]: "UNSPECIFIED", ACTIVE: 1, [1]: "ACTIVE", UNUSED: 2, [2]: "UNUSED", BURNED: 3, [3]: "BURNED", PRESERVED: 4, [4]: "PRESERVED" };
-const obj18 = { UNSPECIFIED: 0, [0]: "UNSPECIFIED", DRAFT: 1, [1]: "DRAFT", ACTIVE: 2, [2]: "ACTIVE", PAUSED_MANUAL: 3, [3]: "PAUSED_MANUAL", PAUSED_HEALTH_CHECK: 4, [4]: "PAUSED_HEALTH_CHECK", COMPLETED: 5, [5]: "COMPLETED", CANCELED: 6, [6]: "CANCELED" };
-const obj19 = { UNSPECIFIED: 0, [0]: "UNSPECIFIED", PENDING: 1, [1]: "PENDING", IN_PROGRESS: 2, [2]: "IN_PROGRESS", AWAITING_MANUAL_APPROVAL: 3, [3]: "AWAITING_MANUAL_APPROVAL", COMPLETED: 4, [4]: "COMPLETED", AWAITING_FINAL_HEALTH_CHECK: 5, [5]: "AWAITING_FINAL_HEALTH_CHECK" };
-const obj20 = { UNSPECIFIED: 0, [0]: "UNSPECIFIED", DRAFT: 1, [1]: "DRAFT", MEASUREMENT: 2, [2]: "MEASUREMENT", ROLLING_OUT: 4, [4]: "ROLLING_OUT", ARCHIVED: 6, [6]: "ARCHIVED", AA_MODE: 7, [7]: "AA_MODE", PAUSED: 8, [8]: "PAUSED" };
+const obj14 = { OFF: 0, [0]: "OFF", MONTHLY: 1, [1]: "MONTHLY" };
+const obj15 = { UNSPECIFIED: 0, [0]: "UNSPECIFIED", CONTROL: 1, [1]: "CONTROL", TREATMENT: 2, [2]: "TREATMENT", OVERRIDE: 3, [3]: "OVERRIDE" };
+const obj16 = { UNSPECIFIED: 0, [0]: "UNSPECIFIED", FULL: 1, [1]: "FULL", FORCE_CONTROL: 2, [2]: "FORCE_CONTROL", OFF: 3, [3]: "OFF" };
+const obj17 = { UNSPECIFIED: 0, [0]: "UNSPECIFIED", ENABLED: 1, [1]: "ENABLED", DISABLED: 2, [2]: "DISABLED" };
+const obj18 = { UNSPECIFIED: 0, [0]: "UNSPECIFIED", ACTIVE: 1, [1]: "ACTIVE", UNUSED: 2, [2]: "UNUSED", BURNED: 3, [3]: "BURNED", PRESERVED: 4, [4]: "PRESERVED" };
+const obj19 = { UNSPECIFIED: 0, [0]: "UNSPECIFIED", DRAFT: 1, [1]: "DRAFT", ACTIVE: 2, [2]: "ACTIVE", PAUSED_MANUAL: 3, [3]: "PAUSED_MANUAL", PAUSED_HEALTH_CHECK: 4, [4]: "PAUSED_HEALTH_CHECK", COMPLETED: 5, [5]: "COMPLETED", CANCELED: 6, [6]: "CANCELED" };
+const obj20 = { UNSPECIFIED: 0, [0]: "UNSPECIFIED", PENDING: 1, [1]: "PENDING", IN_PROGRESS: 2, [2]: "IN_PROGRESS", AWAITING_MANUAL_APPROVAL: 3, [3]: "AWAITING_MANUAL_APPROVAL", COMPLETED: 4, [4]: "COMPLETED", AWAITING_FINAL_HEALTH_CHECK: 5, [5]: "AWAITING_FINAL_HEALTH_CHECK" };
+const obj21 = { UNSPECIFIED: 0, [0]: "UNSPECIFIED", DRAFT: 1, [1]: "DRAFT", MEASUREMENT: 2, [2]: "MEASUREMENT", ROLLING_OUT: 4, [4]: "ROLLING_OUT", ARCHIVED: 6, [6]: "ARCHIVED", AA_MODE: 7, [7]: "AA_MODE", PAUSED: 8, [8]: "PAUSED" };
 const MessageType = fn(1197).MessageType;
 class Experiment$Type extends MessageType {
   constructor() {
@@ -89,7 +90,7 @@ class Experiment$Type extends MessageType {
       kind: "message",
       repeat: 1,
       T() {
-            return closure_1_26;
+            return closure_1_27;
           }
     };
     items[15] = {
@@ -106,7 +107,7 @@ class Experiment$Type extends MessageType {
       name: "phase",
       kind: "enum",
       T() {
-            items = ["discord_protos.discord_experimentation.v1.Phase", obj20];
+            items = ["discord_protos.discord_experimentation.v1.Phase", obj21];
             return items;
           }
     };
@@ -233,7 +234,7 @@ class Experiment$Type extends MessageType {
       name: "number_line_settings",
       kind: "message",
       T() {
-            return closure_1_23;
+            return closure_1_24;
           }
     };
     items[44] = {
@@ -267,7 +268,7 @@ class Experiment$Type extends MessageType {
     obj = { no: 52, name: "holdout_scope", kind: "message", T: null };
     class T {
       constructor() {
-        return closure_1_25;
+        return closure_1_26;
       }
     }
     obj.T = T;
@@ -279,7 +280,7 @@ class Experiment$Type extends MessageType {
       name: "change_source",
       kind: "message",
       T() {
-            return closure_1_24;
+            return closure_1_25;
           }
     };
     tmp1 = new tmp("discord_protos.discord_experimentation.v1.Experiment", items, T);
@@ -384,7 +385,7 @@ prototype["internalBinaryWrite"] = function internalBinaryWrite(id, tag, writeUn
   if (0 < id.variations.length) {
     do {
       let tagResult14 = tag.tag(15, _mod1197.WireType.LengthDelimited);
-      let internalBinaryWriteResult4 = closure_26.internalBinaryWrite(id.variations[num15], tagResult14.fork(), writeUnknownFields);
+      let internalBinaryWriteResult4 = closure_27.internalBinaryWrite(id.variations[num15], tagResult14.fork(), writeUnknownFields);
       let joined4 = internalBinaryWriteResult4.join();
       num15 = num15 + 1;
       length = id.variations.length;
@@ -559,8 +560,8 @@ prototype["internalBinaryWrite"] = function internalBinaryWrite(id, tag, writeUn
   }
   if (id.numberLineSettings) {
     const tagResult43 = tag.tag(43, _mod1197.WireType.LengthDelimited);
-    const joined15 = closure_23.internalBinaryWrite(id.numberLineSettings, tag.tag(43, _mod1197.WireType.LengthDelimited).fork(), writeUnknownFields).join();
-    const internalBinaryWriteResult12 = closure_23.internalBinaryWrite(id.numberLineSettings, tag.tag(43, _mod1197.WireType.LengthDelimited).fork(), writeUnknownFields);
+    const joined15 = closure_24.internalBinaryWrite(id.numberLineSettings, tag.tag(43, _mod1197.WireType.LengthDelimited).fork(), writeUnknownFields).join();
+    const internalBinaryWriteResult12 = closure_24.internalBinaryWrite(id.numberLineSettings, tag.tag(43, _mod1197.WireType.LengthDelimited).fork(), writeUnknownFields);
   }
   if (0 !== id.eligibilityPersistence) {
     tag.tag(42, _mod1197.WireType.Varint).int32(id.eligibilityPersistence);
@@ -585,8 +586,8 @@ prototype["internalBinaryWrite"] = function internalBinaryWrite(id, tag, writeUn
   }
   if (id.holdoutScope) {
     const tagResult49 = tag.tag(52, _mod1197.WireType.LengthDelimited);
-    const joined17 = closure_25.internalBinaryWrite(id.holdoutScope, tag.tag(52, _mod1197.WireType.LengthDelimited).fork(), writeUnknownFields).join();
-    const internalBinaryWriteResult14 = closure_25.internalBinaryWrite(id.holdoutScope, tag.tag(52, _mod1197.WireType.LengthDelimited).fork(), writeUnknownFields);
+    const joined17 = closure_26.internalBinaryWrite(id.holdoutScope, tag.tag(52, _mod1197.WireType.LengthDelimited).fork(), writeUnknownFields).join();
+    const internalBinaryWriteResult14 = closure_26.internalBinaryWrite(id.holdoutScope, tag.tag(52, _mod1197.WireType.LengthDelimited).fork(), writeUnknownFields);
   }
   if (false !== id.optOutOfOfficialHoldout) {
     tag.tag(54, _mod1197.WireType.Varint).bool(id.optOutOfOfficialHoldout);
@@ -598,8 +599,8 @@ prototype["internalBinaryWrite"] = function internalBinaryWrite(id, tag, writeUn
   }
   if (id.changeSource) {
     const tagResult52 = tag.tag(51, _mod1197.WireType.LengthDelimited);
-    const joined18 = closure_24.internalBinaryWrite(id.changeSource, tag.tag(51, _mod1197.WireType.LengthDelimited).fork(), writeUnknownFields).join();
-    const internalBinaryWriteResult15 = closure_24.internalBinaryWrite(id.changeSource, tag.tag(51, _mod1197.WireType.LengthDelimited).fork(), writeUnknownFields);
+    const joined18 = closure_25.internalBinaryWrite(id.changeSource, tag.tag(51, _mod1197.WireType.LengthDelimited).fork(), writeUnknownFields).join();
+    const internalBinaryWriteResult15 = closure_25.internalBinaryWrite(id.changeSource, tag.tag(51, _mod1197.WireType.LengthDelimited).fork(), writeUnknownFields);
   }
   let onWrite = writeUnknownFields.writeUnknownFields;
   if (false !== onWrite) {
@@ -725,7 +726,7 @@ let items = [
   { no: 3, name: "shared_control", kind: "scalar", T: 8 }
 ];
 const tmp9 = new "AWAITING_MANUAL_APPROVAL"("discord_protos.discord_experimentation.v1.Experiment.NumberLineSettings", items, tmp6, tmp5, "create", tmp4, "internalBinaryRead", "internalBinaryWrite", tmp3, tmp2, tmp, fn, dependencyMap, Experiment_NumberLineSettings_Mode, obj2);
-let closure_23 = tmp9;
+let closure_24 = tmp9;
 const MessageType3 = fn(1197).MessageType;
 class Experiment_ChangeSource$Type extends MessageType3 {
   constructor() {
@@ -870,7 +871,7 @@ const items1 = [
   { no: 7, name: "conversation_type", kind: "scalar", T: 9 }
 ];
 let tmp10 = new "AWAITING_MANUAL_APPROVAL"("discord_protos.discord_experimentation.v1.Experiment.ChangeSource", items1, tmp6, tmp5, "create", tmp4, "internalBinaryRead", "internalBinaryWrite", tmp3, undefined, tmp, fn, dependencyMap, Experiment_NumberLineSettings_Mode, obj2);
-let closure_24 = tmp10;
+let closure_25 = tmp10;
 const MessageType4 = fn(1197).MessageType;
 class HoldoutScope$Type extends MessageType4 {
   constructor() {
@@ -883,25 +884,35 @@ class HoldoutScope$Type extends MessageType4 {
             return items;
           }
     };
-    items = [, , ];
+    items = [, , , ];
     items[0] = obj;
-    items[1] = {
-      no: 2,
-      name: "fiscal_period",
+    obj1 = { no: 2, name: "fiscal_period", kind: "enum", T: null };
+    class T {
+      constructor() {
+        items = ["discord_protos.discord_experimentation.v1.HoldoutScope.FiscalPeriod"];
+        items[1] = closure_1_15;
+        return items;
+      }
+    }
+    obj1.T = T;
+    items[1] = obj1;
+    items[2] = { no: 3, name: "fiscal_year", kind: "scalar", T: 5 };
+    items[3] = {
+      no: 4,
+      name: "readout_frequency",
       kind: "enum",
       T() {
-            items = ["discord_protos.discord_experimentation.v1.HoldoutScope.FiscalPeriod", obj13];
+            items = ["discord_protos.discord_experimentation.v1.HoldoutScope.ReadoutFrequency", obj14];
             return items;
           }
     };
-    items[2] = { no: 3, name: "fiscal_year", kind: "scalar", T: 5 };
-    tmp1 = new tmp("discord_protos.discord_experimentation.v1.HoldoutScope", items, new.target);
+    tmp1 = new tmp("discord_protos.discord_experimentation.v1.HoldoutScope", items, T);
     return tmp1;
   }
 }
 const prototype4 = HoldoutScope$Type.prototype;
 prototype4["create"] = function create(partialSettings) {
-  const obj = { level: 0, fiscalPeriod: 0, fiscalYear: 0 };
+  const obj = { level: 0, fiscalPeriod: 0, fiscalYear: 0, readoutFrequency: 0 };
   const _Object = Object;
   _Object.defineProperty(obj, _mod1197.MESSAGE_TYPE, { enumerable: false, value: this });
   if (undefined !== partialSettings) {
@@ -927,6 +938,8 @@ prototype4["internalBinaryRead"] = function internalBinaryRead(pos, arg1, readUn
         obj.fiscalPeriod = pos.int32();
       } else if (3 === tmp5) {
         obj.fiscalYear = pos.int32();
+      } else if (4 === tmp5) {
+        obj.readoutFrequency = pos.int32();
       } else {
         let onRead = readUnknownField.readUnknownField;
         if ("throw" === onRead) {
@@ -967,6 +980,10 @@ prototype4["internalBinaryWrite"] = function internalBinaryWrite(level, tag, wri
     tag.tag(3, _mod1197.WireType.Varint).int32(level.fiscalYear);
     const tagResult2 = tag.tag(3, _mod1197.WireType.Varint);
   }
+  if (0 !== level.readoutFrequency) {
+    tag.tag(4, _mod1197.WireType.Varint).int32(level.readoutFrequency);
+    const tagResult3 = tag.tag(4, _mod1197.WireType.Varint);
+  }
   let onWrite = writeUnknownFields.writeUnknownFields;
   if (false !== onWrite) {
     if (1 == onWrite) {
@@ -996,10 +1013,19 @@ const items2 = [
       return items;
     }
   },
-  { no: 3, name: "fiscal_year", kind: "scalar", T: 5 }
+  { no: 3, name: "fiscal_year", kind: "scalar", T: 5 },
+  {
+    no: 4,
+    name: "readout_frequency",
+    kind: "enum",
+    T() {
+      items = ["discord_protos.discord_experimentation.v1.HoldoutScope.ReadoutFrequency", obj14];
+      return items;
+    }
+  }
 ];
 const tmp11 = new "AWAITING_MANUAL_APPROVAL"("discord_protos.discord_experimentation.v1.HoldoutScope", items2, tmp6, tmp5, "create", tmp4, "internalBinaryRead", "internalBinaryWrite", tmp3, undefined, tmp, fn, dependencyMap, Experiment_NumberLineSettings_Mode, obj2);
-let closure_25 = tmp11;
+let closure_26 = tmp11;
 const MessageType5 = fn(1197).MessageType;
 class Variation$Type extends MessageType5 {
   constructor() {
@@ -1013,14 +1039,14 @@ class Variation$Type extends MessageType5 {
       kind: "message",
       repeat: 1,
       T() {
-            return closure_1_27;
+            return closure_1_28;
           }
     };
     obj = { no: 5, name: "type", kind: "enum", T: null };
     class T {
       constructor() {
         items = ["discord_protos.discord_experimentation.v1.Variation.Type"];
-        items[1] = closure_1_16;
+        items[1] = closure_1_17;
         return items;
       }
     }
@@ -1070,7 +1096,7 @@ prototype5["internalBinaryRead"] = function internalBinaryRead(pos, arg1, readUn
         obj.targetAllocation = pos.int32();
       } else if (4 === tmp5) {
         let buckets = obj.buckets;
-        let arr = buckets.push(closure_27.internalBinaryRead(pos, pos.uint32(), readUnknownField));
+        let arr = buckets.push(closure_28.internalBinaryRead(pos, pos.uint32(), readUnknownField));
       } else if (5 === tmp5) {
         obj.type = pos.int32();
       } else if (6 === tmp5) {
@@ -1125,7 +1151,7 @@ prototype5["internalBinaryWrite"] = function internalBinaryWrite(id, tag, writeU
   if (0 < id.buckets.length) {
     do {
       let tagResult3 = tag.tag(4, _mod1197.WireType.LengthDelimited);
-      let internalBinaryWriteResult = closure_27.internalBinaryWrite(id.buckets[num4], tagResult3.fork(), writeUnknownFields);
+      let internalBinaryWriteResult = closure_28.internalBinaryWrite(id.buckets[num4], tagResult3.fork(), writeUnknownFields);
       let joined = internalBinaryWriteResult.join();
       num4 = num4 + 1;
       length = id.buckets.length;
@@ -1169,7 +1195,7 @@ const items3 = [
     kind: "message",
     repeat: 1,
     T() {
-      return closure_1_27;
+      return closure_1_28;
     }
   },
   {
@@ -1177,7 +1203,7 @@ const items3 = [
     name: "type",
     kind: "enum",
     T() {
-      items = ["discord_protos.discord_experimentation.v1.Variation.Type", obj14];
+      items = ["discord_protos.discord_experimentation.v1.Variation.Type", obj15];
       return items;
     }
   },
@@ -1193,7 +1219,7 @@ const items3 = [
   { no: 8, name: "owning_slot_id", kind: "scalar", T: 5 }
 ];
 const tmp12 = new "AWAITING_MANUAL_APPROVAL"("discord_protos.discord_experimentation.v1.Variation", items3, tmp6, tmp5, "create", tmp4, "internalBinaryRead", "internalBinaryWrite", tmp3, undefined, tmp, fn, dependencyMap, Experiment_NumberLineSettings_Mode, obj2);
-let closure_26 = tmp12;
+let closure_27 = tmp12;
 const MessageType6 = fn(1197).MessageType;
 class Bucket$Type extends MessageType6 {
   constructor() {
@@ -1205,7 +1231,7 @@ class Bucket$Type extends MessageType6 {
       name: "type",
       kind: "enum",
       T() {
-            items = ["discord_protos.discord_experimentation.v1.Bucket.Type", obj17];
+            items = ["discord_protos.discord_experimentation.v1.Bucket.Type", obj18];
             return items;
           }
     };
@@ -1213,7 +1239,7 @@ class Bucket$Type extends MessageType6 {
     class T {
       constructor() {
         items = ["discord_protos.discord_experimentation.v1.Bucket.AllocationAssignmentMode.Enum"];
-        items[1] = closure_1_17;
+        items[1] = closure_1_18;
         return items;
       }
     }
@@ -1224,7 +1250,7 @@ class Bucket$Type extends MessageType6 {
       name: "exposure_mode",
       kind: "enum",
       T() {
-            items = ["discord_protos.discord_experimentation.v1.Bucket.AllocationExposureMode.Enum", obj16];
+            items = ["discord_protos.discord_experimentation.v1.Bucket.AllocationExposureMode.Enum", obj17];
             return items;
           }
     };
@@ -1330,7 +1356,7 @@ const items4 = [
     name: "type",
     kind: "enum",
     T() {
-      items = ["discord_protos.discord_experimentation.v1.Bucket.Type", obj17];
+      items = ["discord_protos.discord_experimentation.v1.Bucket.Type", obj18];
       return items;
     }
   },
@@ -1339,7 +1365,7 @@ const items4 = [
     name: "assignment_mode",
     kind: "enum",
     T() {
-      items = ["discord_protos.discord_experimentation.v1.Bucket.AllocationAssignmentMode.Enum", obj15];
+      items = ["discord_protos.discord_experimentation.v1.Bucket.AllocationAssignmentMode.Enum", obj16];
       return items;
     }
   },
@@ -1348,13 +1374,13 @@ const items4 = [
     name: "exposure_mode",
     kind: "enum",
     T() {
-      items = ["discord_protos.discord_experimentation.v1.Bucket.AllocationExposureMode.Enum", obj16];
+      items = ["discord_protos.discord_experimentation.v1.Bucket.AllocationExposureMode.Enum", obj17];
       return items;
     }
   }
 ];
 let tmp13 = new "AWAITING_MANUAL_APPROVAL"("discord_protos.discord_experimentation.v1.Bucket", items4, tmp6, tmp5, "create", tmp4, "internalBinaryRead", "internalBinaryWrite", tmp3, undefined, tmp, fn, dependencyMap, Experiment_NumberLineSettings_Mode, obj2);
-let closure_27 = tmp13;
+let closure_28 = tmp13;
 const MessageType7 = fn(1197).MessageType;
 class Bucket_AllocationAssignmentMode$Type extends MessageType7 {
   constructor() {
@@ -1669,7 +1695,7 @@ class LifecyclePlan_MeasurementPlan$Type extends MessageType11 {
       name: "status",
       kind: "enum",
       T() {
-            items = ["discord_protos.discord_experimentation.v1.LifecyclePlan.PlanStatus", obj18, "PLAN_STATUS_"];
+            items = ["discord_protos.discord_experimentation.v1.LifecyclePlan.PlanStatus", obj19, "PLAN_STATUS_"];
             return items;
           }
     };
@@ -1781,7 +1807,7 @@ const items7 = [
     name: "status",
     kind: "enum",
     T() {
-      items = ["discord_protos.discord_experimentation.v1.LifecyclePlan.PlanStatus", obj18, "PLAN_STATUS_"];
+      items = ["discord_protos.discord_experimentation.v1.LifecyclePlan.PlanStatus", obj19, "PLAN_STATUS_"];
       return items;
     }
   },
@@ -1796,9 +1822,9 @@ const items7 = [
   },
 
 ];
-const obj26 = { no: 3, name: "id", kind: "scalar", T: 6 };
-items7[2] = obj26;
-const bucket_AllocationExposureModeType2 = new Bucket_AllocationExposureMode$Type("discord_protos.discord_experimentation.v1.LifecyclePlan.MeasurementPlan", items7, tmp6, tmp5, "create", tmp4, "internalBinaryRead", "internalBinaryWrite", LifecyclePlan_MeasurementPlan$Type, undefined, tmp, fn, dependencyMap, Experiment_NumberLineSettings_Mode, obj2, obj3, obj4, obj5, obj6, obj7, obj8, obj9, obj10, obj11, obj12, obj13, obj14, obj15, obj16, obj17, obj18, obj19, obj20, experimentType, tmp9, tmp10, tmp11, tmp12, tmp13, new.target, items41, new.target, items42, bucket_AllocationExposureModeType, bucket_AllocationExposureModeType1, Bucket_AllocationExposureMode$Type, items7, new.target, exports, obj26, undefined);
+const obj27 = { no: 3, name: "id", kind: "scalar", T: 6 };
+items7[2] = obj27;
+const bucket_AllocationExposureModeType2 = new Bucket_AllocationExposureMode$Type("discord_protos.discord_experimentation.v1.LifecyclePlan.MeasurementPlan", items7, tmp6, tmp5, "create", tmp4, "internalBinaryRead", "internalBinaryWrite", LifecyclePlan_MeasurementPlan$Type, undefined, tmp, fn, dependencyMap, Experiment_NumberLineSettings_Mode, obj2, obj3, obj4, obj5, obj6, obj7, obj8, obj9, obj10, obj11, obj12, obj13, obj14, obj15, obj16, obj17, obj18, obj19, obj20, obj21, experimentType, tmp9, tmp10, tmp11, tmp12, tmp13, new.target, items41, new.target, items42, bucket_AllocationExposureModeType, bucket_AllocationExposureModeType1, Bucket_AllocationExposureMode$Type, items7, new.target, exports, obj27, undefined);
 const MessageType12 = fn(1197).MessageType;
 class LifecyclePlan_RolloutPlan$Type extends MessageType12 {
   constructor() {
@@ -1807,7 +1833,7 @@ class LifecyclePlan_RolloutPlan$Type extends MessageType12 {
       name: "status",
       kind: "enum",
       T() {
-            items = ["discord_protos.discord_experimentation.v1.LifecyclePlan.PlanStatus", obj18, "PLAN_STATUS_"];
+            items = ["discord_protos.discord_experimentation.v1.LifecyclePlan.PlanStatus", obj19, "PLAN_STATUS_"];
             return items;
           }
     };
@@ -1919,7 +1945,7 @@ const items8 = [
     name: "status",
     kind: "enum",
     T() {
-      items = ["discord_protos.discord_experimentation.v1.LifecyclePlan.PlanStatus", obj18, "PLAN_STATUS_"];
+      items = ["discord_protos.discord_experimentation.v1.LifecyclePlan.PlanStatus", obj19, "PLAN_STATUS_"];
       return items;
     }
   },
@@ -1934,9 +1960,9 @@ const items8 = [
   },
 
 ];
-const obj28 = { no: 3, name: "id", kind: "scalar", T: 6 };
-items8[2] = obj28;
-const lifecyclePlan_MeasurementPlanType = new LifecyclePlan_MeasurementPlan$Type("discord_protos.discord_experimentation.v1.LifecyclePlan.RolloutPlan", items8, tmp6, tmp5, "create", LifecyclePlan_RolloutPlan$Type, "internalBinaryRead", "internalBinaryWrite", LifecyclePlan_MeasurementPlan$Type, undefined, tmp, fn, dependencyMap, Experiment_NumberLineSettings_Mode, obj2, obj3, obj4, obj5, obj6, obj7, obj8, obj9, obj10, obj11, obj12, obj13, obj14, obj15, obj16, obj17, obj18, obj19, obj20, experimentType, tmp9, tmp10, tmp11, tmp12, tmp13, new.target, items41, new.target, items42, bucket_AllocationExposureModeType, bucket_AllocationExposureModeType1, bucket_AllocationExposureModeType2, items8, new.target, exports, obj28, undefined, 8, 7, 6);
+const obj29 = { no: 3, name: "id", kind: "scalar", T: 6 };
+items8[2] = obj29;
+const lifecyclePlan_MeasurementPlanType = new LifecyclePlan_MeasurementPlan$Type("discord_protos.discord_experimentation.v1.LifecyclePlan.RolloutPlan", items8, tmp6, tmp5, "create", LifecyclePlan_RolloutPlan$Type, "internalBinaryRead", "internalBinaryWrite", LifecyclePlan_MeasurementPlan$Type, undefined, tmp, fn, dependencyMap, Experiment_NumberLineSettings_Mode, obj2, obj3, obj4, obj5, obj6, obj7, obj8, obj9, obj10, obj11, obj12, obj13, obj14, obj15, obj16, obj17, obj18, obj19, obj20, obj21, experimentType, tmp9, tmp10, tmp11, tmp12, tmp13, new.target, items41, new.target, items42, bucket_AllocationExposureModeType, bucket_AllocationExposureModeType1, bucket_AllocationExposureModeType2, items8, new.target, exports, obj29, undefined, 8, 7, 6);
 const MessageType13 = fn(1197).MessageType;
 class LifecyclePlan_RampStep$Type extends MessageType13 {
   constructor() {
@@ -1946,7 +1972,7 @@ class LifecyclePlan_RampStep$Type extends MessageType13 {
       kind: "message",
       repeat: 1,
       T() {
-            return closure_1_33;
+            return closure_1_34;
           }
     };
     items = [, , , , , , ];
@@ -1973,7 +1999,7 @@ class LifecyclePlan_RampStep$Type extends MessageType13 {
       name: "status",
       kind: "enum",
       T() {
-            items = ["discord_protos.discord_experimentation.v1.LifecyclePlan.StepStatus", obj19, "STEP_STATUS_"];
+            items = ["discord_protos.discord_experimentation.v1.LifecyclePlan.StepStatus", obj20, "STEP_STATUS_"];
             return items;
           }
     };
@@ -2021,7 +2047,7 @@ prototype13["internalBinaryRead"] = function internalBinaryRead(pos, arg1, readU
       [tmp5, tmp6] = tmp4;
       if (1 === tmp5) {
         let variationBuckets = obj.variationBuckets;
-        let arr = variationBuckets.push(closure_33.internalBinaryRead(pos, pos.uint32(), readUnknownField));
+        let arr = variationBuckets.push(closure_34.internalBinaryRead(pos, pos.uint32(), readUnknownField));
       } else if (2 === tmp5) {
         let Duration2 = duration.Duration;
         obj.holdDuration = Duration2.internalBinaryRead(pos, pos.uint32(), readUnknownField, obj.holdDuration);
@@ -2070,7 +2096,7 @@ prototype13["internalBinaryWrite"] = function internalBinaryWrite(variationBucke
   if (0 < variationBuckets.variationBuckets.length) {
     do {
       let tagResult = tag.tag(1, _mod1197.WireType.LengthDelimited);
-      let internalBinaryWriteResult = closure_33.internalBinaryWrite(variationBuckets.variationBuckets[num], tagResult.fork(), writeUnknownFields);
+      let internalBinaryWriteResult = closure_34.internalBinaryWrite(variationBuckets.variationBuckets[num], tagResult.fork(), writeUnknownFields);
       let joined = internalBinaryWriteResult.join();
       num = num + 1;
       length = variationBuckets.variationBuckets.length;
@@ -2125,7 +2151,7 @@ const items9 = [
     kind: "message",
     repeat: 1,
     T() {
-      return closure_1_33;
+      return closure_1_34;
     }
   },
   {
@@ -2150,7 +2176,7 @@ const items9 = [
     name: "status",
     kind: "enum",
     T() {
-      items = ["discord_protos.discord_experimentation.v1.LifecyclePlan.StepStatus", obj19, "STEP_STATUS_"];
+      items = ["discord_protos.discord_experimentation.v1.LifecyclePlan.StepStatus", obj20, "STEP_STATUS_"];
       return items;
     }
   },
@@ -2164,7 +2190,7 @@ const items9 = [
   },
 
 ];
-const obj30 = {
+const obj31 = {
   no: 7,
   name: "paused_duration",
   kind: "message",
@@ -2172,8 +2198,8 @@ const obj30 = {
     return require("duration").Duration;
   }
 };
-items9[6] = obj30;
-const lifecyclePlan_RolloutPlanType = new LifecyclePlan_RolloutPlan$Type("discord_protos.discord_experimentation.v1.LifecyclePlan.RampStep", items9, tmp6, LifecyclePlan_RampStep$Type, "create", LifecyclePlan_RolloutPlan$Type, "internalBinaryRead", "internalBinaryWrite", items9, undefined, tmp, fn, dependencyMap, Experiment_NumberLineSettings_Mode, obj2, obj3, obj4, obj5, obj6, obj7, obj8, obj9, obj10, obj11, obj12, obj13, obj14, obj15, obj16, obj17, obj18, obj19, obj20, experimentType, tmp9, tmp10, tmp11, tmp12, tmp13, new.target, items41, new.target, items42, bucket_AllocationExposureModeType, bucket_AllocationExposureModeType1, bucket_AllocationExposureModeType2, lifecyclePlan_MeasurementPlanType, new.target, exports, obj30, undefined, 8, 7, 6, 4, 2);
+items9[6] = obj31;
+const lifecyclePlan_RolloutPlanType = new LifecyclePlan_RolloutPlan$Type("discord_protos.discord_experimentation.v1.LifecyclePlan.RampStep", items9, tmp6, LifecyclePlan_RampStep$Type, "create", LifecyclePlan_RolloutPlan$Type, "internalBinaryRead", "internalBinaryWrite", items9, undefined, tmp, fn, dependencyMap, Experiment_NumberLineSettings_Mode, obj2, obj3, obj4, obj5, obj6, obj7, obj8, obj9, obj10, obj11, obj12, obj13, obj14, obj15, obj16, obj17, obj18, obj19, obj20, obj21, experimentType, tmp9, tmp10, tmp11, tmp12, tmp13, new.target, items41, new.target, items42, bucket_AllocationExposureModeType, bucket_AllocationExposureModeType1, bucket_AllocationExposureModeType2, lifecyclePlan_MeasurementPlanType, new.target, exports, obj31, undefined, 8, 7, 6, 4, 2);
 const MessageType14 = fn(1197).MessageType;
 class LifecyclePlan_VariationBuckets$Type extends MessageType14 {
   constructor() {
@@ -2185,7 +2211,7 @@ class LifecyclePlan_VariationBuckets$Type extends MessageType14 {
       kind: "message",
       repeat: 1,
       T() {
-            return closure_1_27;
+            return closure_1_28;
           }
     };
     tmp1 = new tmp("discord_protos.discord_experimentation.v1.LifecyclePlan.VariationBuckets", items, new.target);
@@ -2218,7 +2244,7 @@ prototype14["internalBinaryRead"] = function internalBinaryRead(pos, arg1, readU
         obj.variationId = pos.int32();
       } else if (2 === tmp5) {
         let buckets = obj.buckets;
-        let arr = buckets.push(closure_27.internalBinaryRead(pos, pos.uint32(), readUnknownField));
+        let arr = buckets.push(closure_28.internalBinaryRead(pos, pos.uint32(), readUnknownField));
       } else {
         let onRead = readUnknownField.readUnknownField;
         if ("throw" === onRead) {
@@ -2255,7 +2281,7 @@ prototype14["internalBinaryWrite"] = function internalBinaryWrite(variationId, t
   if (0 < variationId.buckets.length) {
     do {
       let tagResult1 = tag.tag(2, _mod1197.WireType.LengthDelimited);
-      let internalBinaryWriteResult = closure_27.internalBinaryWrite(variationId.buckets[num2], tagResult1.fork(), writeUnknownFields);
+      let internalBinaryWriteResult = closure_28.internalBinaryWrite(variationId.buckets[num2], tagResult1.fork(), writeUnknownFields);
       let joined = internalBinaryWriteResult.join();
       num2 = num2 + 1;
       length = variationId.buckets.length;
@@ -2272,18 +2298,18 @@ prototype14["internalBinaryWrite"] = function internalBinaryWrite(variationId, t
   return tag;
 };
 const items10 = [{ no: 1, name: "variation_id", kind: "scalar", T: 5 }, ];
-const obj31 = {
+const obj32 = {
   no: 2,
   name: "buckets",
   kind: "message",
   repeat: 1,
   T() {
-    return closure_1_27;
+    return closure_1_28;
   }
 };
-items10[1] = obj31;
-let tmp21 = new "internalBinaryRead"("discord_protos.discord_experimentation.v1.LifecyclePlan.VariationBuckets", items10, tmp6, LifecyclePlan_RampStep$Type, "create", LifecyclePlan_VariationBuckets$Type, "internalBinaryRead", items10, new.target, undefined, tmp, fn, dependencyMap, Experiment_NumberLineSettings_Mode, obj2, obj3, obj4, obj5, obj6, obj7, obj8, obj9, obj10, obj11, obj12, obj13, obj14, obj15, obj16, obj17, obj18, obj19, obj20, experimentType, tmp9, tmp10, tmp11, tmp12, tmp13, new.target, items41, new.target, items42, bucket_AllocationExposureModeType, bucket_AllocationExposureModeType1, bucket_AllocationExposureModeType2, lifecyclePlan_MeasurementPlanType, lifecyclePlan_RolloutPlanType, exports, obj31, undefined, 8, 7, 6);
-let closure_33 = tmp21;
+items10[1] = obj32;
+let tmp21 = new "internalBinaryRead"("discord_protos.discord_experimentation.v1.LifecyclePlan.VariationBuckets", items10, tmp6, LifecyclePlan_RampStep$Type, "create", LifecyclePlan_VariationBuckets$Type, "internalBinaryRead", items10, new.target, undefined, tmp, fn, dependencyMap, Experiment_NumberLineSettings_Mode, obj2, obj3, obj4, obj5, obj6, obj7, obj8, obj9, obj10, obj11, obj12, obj13, obj14, obj15, obj16, obj17, obj18, obj19, obj20, obj21, experimentType, tmp9, tmp10, tmp11, tmp12, tmp13, new.target, items41, new.target, items42, bucket_AllocationExposureModeType, bucket_AllocationExposureModeType1, bucket_AllocationExposureModeType2, lifecyclePlan_MeasurementPlanType, lifecyclePlan_RolloutPlanType, exports, obj32, undefined, 8, 7, 6);
+let closure_34 = tmp21;
 const size = fn(2);
 let result = size.fileFinishedImporting("../discord_common/js/packages/protos/discord_protos/discord_experimentation/v1/experiment.tsx");
 
@@ -2300,13 +2326,14 @@ export const Experiment_EligibilityPersistence = obj10;
 export const Experiment_FeatureFlagAssignment = obj11;
 export const HoldoutScope_Level = obj12;
 export const HoldoutScope_FiscalPeriod = obj13;
-export const Variation_Type = obj14;
-export const Bucket_AllocationAssignmentMode_Enum = obj15;
-export const Bucket_AllocationExposureMode_Enum = obj16;
-export const Bucket_Type = obj17;
-export const LifecyclePlan_PlanStatus = obj18;
-export const LifecyclePlan_StepStatus = obj19;
-export const Phase = obj20;
+export const HoldoutScope_ReadoutFrequency = obj14;
+export const Variation_Type = obj15;
+export const Bucket_AllocationAssignmentMode_Enum = obj16;
+export const Bucket_AllocationExposureMode_Enum = obj17;
+export const Bucket_Type = obj18;
+export const LifecyclePlan_PlanStatus = obj19;
+export const LifecyclePlan_StepStatus = obj20;
+export const Phase = obj21;
 export const Experiment = experimentType;
 export const Experiment_NumberLineSettings = tmp9;
 export const Experiment_ChangeSource = tmp10;

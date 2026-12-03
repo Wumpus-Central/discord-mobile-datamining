@@ -2,7 +2,7 @@
 
 // Module 10570 (ServerIcon)
 import nativeDefault from "native" /* 575 */;
-import BaseIconImage from "BaseIconImage" /* 5863 */;
+import BaseIconImage from "BaseIconImage" /* 5865 */;
 import _mod10571 from "module_10571" /* 10571 */;
 import noop from "module_19" /* 19 */;
 

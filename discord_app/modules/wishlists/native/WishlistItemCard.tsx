@@ -1,9 +1,9 @@
-// === Module 13665: WishlistItemCard ===
+// === Module 13690: WishlistItemCard ===
 
-// Module 13665 (WishlistItemCard)
-import CollectiblesWishlistItemCardDefault from "CollectiblesWishlistItemCard" /* 13666 */;
-import PremiumWishlistItemCardDefault from "PremiumWishlistItemCard" /* 13668 */;
-import SocialLayerStorefrontWishlistItemCardDefault from "SocialLayerStorefrontWishlistItemCard" /* 13669 */;
+// Module 13690 (WishlistItemCard)
+import CollectiblesWishlistItemCardDefault from "CollectiblesWishlistItemCard" /* 13691 */;
+import PremiumWishlistItemCardDefault from "PremiumWishlistItemCard" /* 13693 */;
+import SocialLayerStorefrontWishlistItemCardDefault from "SocialLayerStorefrontWishlistItemCard" /* 13694 */;
 import noop from "module_19" /* 19 */;
 
 const SKUProductLines = fn(1071).SKUProductLines;

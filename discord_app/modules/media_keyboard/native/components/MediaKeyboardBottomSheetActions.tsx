@@ -1,13 +1,13 @@
-// === Module 11240: MediaKeyboardBottomSheetActions ===
+// === Module 11244: MediaKeyboardBottomSheetActions ===
 
-// Module 11240 (MediaKeyboardBottomSheetActions)
+// Module 11244 (MediaKeyboardBottomSheetActions)
 import nativeDefault from "native" /* 575 */;
 import _modDef671 from "module_671" /* 671 */;
 import PlatformUtils from "PlatformUtils" /* 1380 */;
-import useSafeAreaInsetsDefault from "useSafeAreaInsets" /* 1631 */;
-import Text_Text from "Text/Text" /* 5670 */;
-import LinearGradientDefault from "LinearGradient" /* 5697 */;
-import Pressables from "Pressables" /* 6765 */;
+import useSafeAreaInsetsDefault from "useSafeAreaInsets" /* 1632 */;
+import Text_Text from "Text/Text" /* 5672 */;
+import LinearGradientDefault from "LinearGradient" /* 5699 */;
+import Pressables from "Pressables" /* 6768 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
@@ -15,7 +15,7 @@ get_ActivityIndicator = fn(17);
 ({ StyleSheet: closure_4, View: hasOwnProperty } = get_ActivityIndicator);
 const jsxProd = fn(21);
 ({ jsx: closure_6, jsxs: metroImportDefault } = jsxProd);
-const createStyles = fn(5151);
+const createStyles = fn(5154);
 let closure_8 = createStyles.createStyles((arg0, arg1, arg2) => {
   let PX_24 = arg0;
   const obj = { wrap: null, container: null, buttonsContainer: null, button: null, gradient: null };
@@ -60,22 +60,22 @@ export default noop.memo(function MediaKeyboardBottomSheetActions(onHeightChange
   dependencyMap = undefined;
   noop = undefined;
   let variant;
-  const gradientValue = onHeightChange(5321).useGradientValue(onHeightChange(5321).GradientPercentage.END);
+  const gradientValue = onHeightChange(5324).useGradientValue(onHeightChange(5324).GradientPercentage.END);
   let hexResult = null;
   if (null != gradientValue) {
     let obj2 = _modDef671(gradientValue);
     hexResult = _modDef671(gradientValue).alpha(0.95).hex();
     let alphaResult = _modDef671(gradientValue).alpha(0.95);
   }
-  let obj = onHeightChange(5321);
-  const tmp6 = closure_8(useSafeAreaInsetsDefault().bottom, onHeightChange(5661).useToken(nativeDefault.colors.MOBILE_FLOATINGBAR_BACKGROUND_HIGHER), hexResult);
+  let obj = onHeightChange(5324);
+  const tmp6 = closure_8(useSafeAreaInsetsDefault().bottom, onHeightChange(5663).useToken(nativeDefault.colors.MOBILE_FLOATINGBAR_BACKGROUND_HIGHER), hexResult);
   importDefault = tmp6;
-  const tmpResult = onHeightChange(5661);
-  dependencyMap = onHeightChange(5661).useToken(nativeDefault.modules.mobile.MEDIA_KEYBOARD_BUTTON_ICON_COLOR_ACTIVE);
-  const tmpResult4 = onHeightChange(5661);
-  noop = onHeightChange(5661).useToken(nativeDefault.modules.mobile.MEDIA_KEYBOARD_BUTTON_TEXT_COLOR_ACTIVE);
-  const tmpResult5 = onHeightChange(5661);
-  variant = onHeightChange(5661).useToken(nativeDefault.modules.mobile.MEDIA_KEYBOARD_BUTTON_TEXT_VARIANT);
+  const tmpResult = onHeightChange(5663);
+  dependencyMap = onHeightChange(5663).useToken(nativeDefault.modules.mobile.MEDIA_KEYBOARD_BUTTON_ICON_COLOR_ACTIVE);
+  const tmpResult4 = onHeightChange(5663);
+  noop = onHeightChange(5663).useToken(nativeDefault.modules.mobile.MEDIA_KEYBOARD_BUTTON_TEXT_COLOR_ACTIVE);
+  const tmpResult5 = onHeightChange(5663);
+  variant = onHeightChange(5663).useToken(nativeDefault.modules.mobile.MEDIA_KEYBOARD_BUTTON_TEXT_VARIANT);
   items = [tmp6.gradient.color];
   const memo = noop.useMemo(() => {
     const obj = { start: { x: 0, y: 0 }, end: { x: 0, y: 1 }, colors: null };
@@ -97,7 +97,7 @@ export default noop.memo(function MediaKeyboardBottomSheetActions(onHeightChange
     children: null
   };
   let obj4 = { style: tmp6.gradient };
-  const tmpResult6 = onHeightChange(5661);
+  const tmpResult6 = onHeightChange(5663);
   const merged = Object.assign(memo);
   obj4.pointerEvents = "none";
   const items2 = [closure_6(LinearGradientDefault, obj4), ];

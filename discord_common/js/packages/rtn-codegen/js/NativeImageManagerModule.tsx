@@ -1,6 +1,6 @@
-// === Module 2026: NativeImageManagerModule ===
+// === Module 2027: NativeImageManagerModule ===
 
-// Module 2026 (NativeImageManagerModule)
+// Module 2027 (NativeImageManagerModule)
 import _mod17 from "module_17" /* 17 */;
 import size from "module_2" /* 2 */;
 

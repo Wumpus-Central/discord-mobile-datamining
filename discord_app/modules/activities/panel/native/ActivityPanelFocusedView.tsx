@@ -1,17 +1,17 @@
-// === Module 19614: ActivityPanelFocusedView ===
+// === Module 19982: ActivityPanelFocusedView ===
 
-// Module 19614 (ActivityPanelFocusedView)
+// Module 19982 (ActivityPanelFocusedView)
 import nativeDefault from "native" /* 575 */;
-import useWindowDimensionsDefault from "useWindowDimensions" /* 1497 */;
-import useSafeAreaInsetsDefault from "useSafeAreaInsets" /* 1631 */;
-import _modDef1656 from "module_1656" /* 1656 */;
-import EmbeddedActivityViewDefault from "EmbeddedActivityView" /* 14014 */;
-import useAnimatedKeyboardHeightDefault from "useAnimatedKeyboardHeight" /* 18629 */;
-import ActivityPanelStateContextDefault from "ActivityPanelStateContext" /* 19607 */;
+import useWindowDimensionsDefault from "useWindowDimensions" /* 1498 */;
+import useSafeAreaInsetsDefault from "useSafeAreaInsets" /* 1632 */;
+import _modDef1657 from "module_1657" /* 1657 */;
+import EmbeddedActivityViewDefault from "EmbeddedActivityView" /* 14053 */;
+import useAnimatedKeyboardHeightDefault from "useAnimatedKeyboardHeight" /* 19012 */;
+import ActivityPanelStateContextDefault from "ActivityPanelStateContext" /* 19975 */;
 import noop from "module_19" /* 19 */;
-import AccessibilityStore from "AccessibilityStore" /* 5152 */;
-import ChannelStore from "ChannelStore" /* 5000 */;
-import EmbeddedActivitiesStore from "EmbeddedActivitiesStore" /* 4999 */;
+import AccessibilityStore from "AccessibilityStore" /* 5155 */;
+import ChannelStore from "ChannelStore" /* 5003 */;
+import EmbeddedActivitiesStore from "EmbeddedActivitiesStore" /* 5002 */;
 
 const require = fn;
 class BaseActivityPanelFocusedView {
@@ -340,17 +340,17 @@ class BaseActivityPanelFocusedView {
     return tmp48(tmp(tmp2[19]).ThemeContextProvider, obj1);
   }
 }
-const ActivityPanelConstants = fn(5349);
+const ActivityPanelConstants = fn(5352);
 ({ ACTIVITY_LAYOUT_PHYSICS_GESTURE: metroImportDefault, ACTIVITY_LAYOUT_PHYSICS_DEFAULT: closure_8, ActivityPanelModes: closure_9 } = ActivityPanelConstants);
-const ActivityPanelNativeConstants = fn(19450);
+const ActivityPanelNativeConstants = fn(19818);
 ({ DEFAULT_PORTRAIT_SAFE_AREAS_CONFIG: closure_10, DEFAULT_PORTRAIT_LETTERBOX_CONFIG: closure_11, DEFAULT_LANDSCAPE_PILLERBOX_CONFIG: closure_12 } = ActivityPanelNativeConstants);
 let ThemeTypes = fn(1071).ThemeTypes;
-const IS_IOS = fn(11424).IS_IOS;
-const ActivityLayoutMode = fn(11999).ActivityLayoutMode;
+const IS_IOS = fn(11428).IS_IOS;
+const ActivityLayoutMode = fn(12001).ActivityLayoutMode;
 const jsxProd = fn(21);
 ({ jsx: closure_16, jsxs: closure_17 } = jsxProd);
 let closure_18 = { duration: 300 };
-const createStyles = fn(5151);
+const createStyles = fn(5154);
 let obj = { wrapper: { position: "absolute", flexDirection: "row", alignItems: "center", justifyContent: "center", overflow: "hidden", backgroundColor: nativeDefault.colors.BACKGROUND_BASE_LOW }, shade: null };
 let obj4 = {};
 const merged = Object.assign(fn(17).StyleSheet.absoluteFillObject);
@@ -420,7 +420,7 @@ export default noop.memo(function ActivityPanelFocusedView(transitionState) {
 });
 export function useBaseActivityPanelFocusedView(context) {
   let isWindowLandscape;
-  const tmp = isWindowLandscape(1631)();
+  const tmp = isWindowLandscape(1632)();
   closure_0 = tmp;
   const wrapperDimensions = noop.useContext(context.context).wrapperDimensions;
   const isLandscape = wrapperDimensions.isLandscape;

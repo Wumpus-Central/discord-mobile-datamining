@@ -1,9 +1,9 @@
-// === Module 20637: BundleUpdaterActionCreators ===
+// === Module 21007: BundleUpdaterActionCreators ===
 
-// Module 20637 (BundleUpdaterActionCreators)
+// Module 21007 (BundleUpdaterActionCreators)
 import _mod17 from "module_17" /* 17 */;
 import util from "util" /* 1112 */;
-import AlertActionCreatorsDefault from "AlertActionCreators" /* 5577 */;
+import AlertActionCreatorsDefault from "AlertActionCreators" /* 5579 */;
 import size from "module_2" /* 2 */;
 
 const NativeModules = _mod17.NativeModules;

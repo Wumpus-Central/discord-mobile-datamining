@@ -1,6 +1,6 @@
-// === Module 13420: WelcomeScreenStore ===
+// === Module 13416: WelcomeScreenStore ===
 
-// Module 13420 (WelcomeScreenStore)
+// Module 13416 (WelcomeScreenStore)
 import initializeDefault from "initialize" /* 504 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
 

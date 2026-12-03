@@ -1,6 +1,6 @@
-// === Module 5832: UploadVoiceDebugLogsError ===
+// === Module 5834: UploadVoiceDebugLogsError ===
 
-// Module 5832 (UploadVoiceDebugLogsError)
+// Module 5834 (UploadVoiceDebugLogsError)
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;

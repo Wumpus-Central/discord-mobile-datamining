@@ -1,9 +1,9 @@
-// === Module 5662: VisualEffectViewAndroid ===
+// === Module 5664: VisualEffectViewAndroid ===
 
-// Module 5662 (VisualEffectViewAndroid)
-import VisualEffectViewNativeComponentDefault from "VisualEffectViewNativeComponent" /* 5660 */;
-import DeviceUtils from "DeviceUtils" /* 5108 */;
-import requireNativeComponentOrDefault from "requireNativeComponentOrDefault" /* 5659 */;
+// Module 5664 (VisualEffectViewAndroid)
+import VisualEffectViewNativeComponentDefault from "VisualEffectViewNativeComponent" /* 5662 */;
+import DeviceUtils from "DeviceUtils" /* 5111 */;
+import requireNativeComponentOrDefault from "requireNativeComponentOrDefault" /* 5661 */;
 import size from "module_2" /* 2 */;
 
 const obj = { componentName: "DCDVisualEffectView", componentFoundInstance: null };

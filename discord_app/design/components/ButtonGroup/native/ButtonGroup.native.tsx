@@ -1,12 +1,12 @@
-// === Module 5998: ButtonGroup ===
+// === Module 6000: ButtonGroup ===
 
-// Module 5998 (ButtonGroup)
-import Stack_Stack from "Stack/Stack" /* 5669 */;
+// Module 6000 (ButtonGroup)
+import Stack_Stack from "Stack/Stack" /* 5671 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
 const jsx = fn(21).jsx;
-const createStyles = fn(5151);
+const createStyles = fn(5154);
 let closure_3 = createStyles.createStyles({ container: { paddingVertical: 16 } });
 const size = fn(2);
 const result = size.fileFinishedImporting("design/components/ButtonGroup/native/ButtonGroup.native.tsx");

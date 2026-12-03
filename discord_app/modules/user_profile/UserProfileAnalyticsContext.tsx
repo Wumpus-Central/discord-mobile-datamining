@@ -1,9 +1,9 @@
-// === Module 8789: UserProfileAnalyticsContext ===
+// === Module 8792: UserProfileAnalyticsContext ===
 
-// Module 8789 (UserProfileAnalyticsContext)
+// Module 8792 (UserProfileAnalyticsContext)
 import v1 from "v1" /* 1270 */;
-import useAnalyticsLocationsDefault from "useAnalyticsLocations" /* 7566 */;
-import UserProfileAnalyticsUtils from "UserProfileAnalyticsUtils" /* 8790 */;
+import useAnalyticsLocationsDefault from "useAnalyticsLocations" /* 7569 */;
+import UserProfileAnalyticsUtils from "UserProfileAnalyticsUtils" /* 8793 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
@@ -104,7 +104,7 @@ export function useCreateUserProfileAnalyticsContext(layout) {
 }
 export function useUserProfileAnalyticsContext() {
   const context = noop.useContext(closure_5);
-  analyticsLocations = analyticsLocations(7566)().analyticsLocations;
+  analyticsLocations = analyticsLocations(7569)().analyticsLocations;
   let obj = { context, trackUserProfileAction: null, trackUserProfileEditAction: null, trackUserProfileEditSaved: null, trackUserProfileWishlistAction: null };
   items = [context, analyticsLocations];
   obj.trackUserProfileAction = noop.useCallback((arg0) => {

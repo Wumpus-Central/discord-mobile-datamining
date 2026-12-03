@@ -1,8 +1,8 @@
-// === Module 5809: RegionalFeatureConfigUtils ===
+// === Module 5811: RegionalFeatureConfigUtils ===
 
-// Module 5809 (RegionalFeatureConfigUtils)
+// Module 5811 (RegionalFeatureConfigUtils)
 import initialize from "initialize" /* 504 */;
-import RegionalFeatureConfigStore from "RegionalFeatureConfigStore" /* 5797 */;
+import RegionalFeatureConfigStore from "RegionalFeatureConfigStore" /* 5799 */;
 
 const require = globalThis.__r;
 

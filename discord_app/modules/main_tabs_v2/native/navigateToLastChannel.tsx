@@ -1,9 +1,9 @@
-// === Module 11962: navigateToLastChannel ===
+// === Module 11964: navigateToLastChannel ===
 
-// Module 11962 (navigateToLastChannel)
-import NavigationRouteUtils from "NavigationRouteUtils" /* 5327 */;
-import transitionToChannel from "transitionToChannel" /* 5710 */;
-import getNavigatorCurrentRouteDefault from "getNavigatorCurrentRoute" /* 11963 */;
+// Module 11964 (navigateToLastChannel)
+import NavigationRouteUtils from "NavigationRouteUtils" /* 5330 */;
+import transitionToChannel from "transitionToChannel" /* 5712 */;
+import getNavigatorCurrentRouteDefault from "getNavigatorCurrentRoute" /* 11965 */;
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/main_tabs_v2/native/navigateToLastChannel.tsx");

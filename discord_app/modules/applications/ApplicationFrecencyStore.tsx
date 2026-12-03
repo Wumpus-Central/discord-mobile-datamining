@@ -1,11 +1,11 @@
-// === Module 9860: ApplicationFrecencyStore ===
+// === Module 9861: ApplicationFrecencyStore ===
 
-// Module 9860 (ApplicationFrecencyStore)
+// Module 9861 (ApplicationFrecencyStore)
 import applyDefault from "apply" /* 12 */;
 import initializeDefault from "initialize" /* 504 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
-import FrecencyDefault from "Frecency" /* 5375 */;
-import EmbeddedActivitiesStore from "EmbeddedActivitiesStore" /* 4999 */;
+import FrecencyDefault from "Frecency" /* 5378 */;
+import EmbeddedActivitiesStore from "EmbeddedActivitiesStore" /* 5002 */;
 import UserSettingsProtoStore from "UserSettingsProtoStore" /* 1232 */;
 
 function handleUserSettingsProtoStoreChange() {
@@ -27,7 +27,7 @@ function handleUserSettingsProtoStoreChange() {
   }), global.pendingUsages);
 }
 const UserSettingsTypes = fn(1081).UserSettingsTypes;
-let items = [fn(2120).ApplicationCommandType.CHAT, fn(2120).ApplicationCommandType.PRIMARY_ENTRY_POINT];
+let items = [fn(2121).ApplicationCommandType.CHAT, fn(2121).ApplicationCommandType.PRIMARY_ENTRY_POINT];
 let global = { pendingUsages: [] };
 let obj = {
   computeBonus() {

@@ -1,8 +1,8 @@
-// === Module 11888: GuildSubscriptionsActionCreators ===
+// === Module 11890: GuildSubscriptionsActionCreators ===
 
-// Module 11888 (GuildSubscriptionsActionCreators)
+// Module 11890 (GuildSubscriptionsActionCreators)
 import DispatcherDefault from "Dispatcher" /* 572 */;
-import GuildChannelSubscriptions from "GuildChannelSubscriptions" /* 11889 */;
+import GuildChannelSubscriptions from "GuildChannelSubscriptions" /* 11891 */;
 import size from "module_2" /* 2 */;
 
 let result = size.fileFinishedImporting("actions/GuildSubscriptionsActionCreators.tsx");

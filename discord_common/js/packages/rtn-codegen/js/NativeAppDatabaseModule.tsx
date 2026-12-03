@@ -1,6 +1,6 @@
-// === Module 5048: NativeAppDatabaseModule ===
+// === Module 5051: NativeAppDatabaseModule ===
 
-// Module 5048 (NativeAppDatabaseModule)
+// Module 5051 (NativeAppDatabaseModule)
 import _mod17 from "module_17" /* 17 */;
 import size from "module_2" /* 2 */;
 

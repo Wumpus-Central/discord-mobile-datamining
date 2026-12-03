@@ -1,7 +1,7 @@
-// === Module 7356: useCharacterLimitAnnouncement ===
+// === Module 7359: useCharacterLimitAnnouncement ===
 
-// Module 7356 (useCharacterLimitAnnouncement)
-import AccessibilityAnnouncer2 from "AccessibilityAnnouncer" /* 5160 */;
+// Module 7359 (useCharacterLimitAnnouncement)
+import AccessibilityAnnouncer2 from "AccessibilityAnnouncer" /* 5163 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;

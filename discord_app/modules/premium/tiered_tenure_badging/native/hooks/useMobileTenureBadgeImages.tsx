@@ -1,50 +1,50 @@
-// === Module 13694: useMobileTenureBadgeImages ===
+// === Module 13734: useMobileTenureBadgeImages ===
 
-// Module 13694 (useMobileTenureBadgeImages)
+// Module 13734 (useMobileTenureBadgeImages)
 import PremiumConstants from "PremiumConstants" /* 1390 */;
-import _modDef13695 from "module_13695" /* 13695 */;
-import _modDef13696 from "module_13696" /* 13696 */;
-import _modDef13697 from "module_13697" /* 13697 */;
-import _modDef13698 from "module_13698" /* 13698 */;
-import _modDef13699 from "module_13699" /* 13699 */;
-import _modDef13700 from "module_13700" /* 13700 */;
-import _modDef13701 from "module_13701" /* 13701 */;
-import _modDef13702 from "module_13702" /* 13702 */;
-import _modDef13703 from "module_13703" /* 13703 */;
-import _modDef13704 from "module_13704" /* 13704 */;
-import _modDef13705 from "module_13705" /* 13705 */;
-import _modDef13706 from "module_13706" /* 13706 */;
-import _modDef13707 from "module_13707" /* 13707 */;
-import _modDef13708 from "module_13708" /* 13708 */;
-import _modDef13709 from "module_13709" /* 13709 */;
-import _modDef13710 from "module_13710" /* 13710 */;
-import _modDef13711 from "module_13711" /* 13711 */;
-import _modDef13712 from "module_13712" /* 13712 */;
-import _modDef13713 from "module_13713" /* 13713 */;
-import _modDef13714 from "module_13714" /* 13714 */;
-import _modDef13715 from "module_13715" /* 13715 */;
-import _modDef13716 from "module_13716" /* 13716 */;
-import _modDef13717 from "module_13717" /* 13717 */;
-import _modDef13718 from "module_13718" /* 13718 */;
+import _modDef13735 from "module_13735" /* 13735 */;
+import _modDef13736 from "module_13736" /* 13736 */;
+import _modDef13737 from "module_13737" /* 13737 */;
+import _modDef13738 from "module_13738" /* 13738 */;
+import _modDef13739 from "module_13739" /* 13739 */;
+import _modDef13740 from "module_13740" /* 13740 */;
+import _modDef13741 from "module_13741" /* 13741 */;
+import _modDef13742 from "module_13742" /* 13742 */;
+import _modDef13743 from "module_13743" /* 13743 */;
+import _modDef13744 from "module_13744" /* 13744 */;
+import _modDef13745 from "module_13745" /* 13745 */;
+import _modDef13746 from "module_13746" /* 13746 */;
+import _modDef13747 from "module_13747" /* 13747 */;
+import _modDef13748 from "module_13748" /* 13748 */;
+import _modDef13749 from "module_13749" /* 13749 */;
+import _modDef13750 from "module_13750" /* 13750 */;
+import _modDef13751 from "module_13751" /* 13751 */;
+import _modDef13752 from "module_13752" /* 13752 */;
+import _modDef13753 from "module_13753" /* 13753 */;
+import _modDef13754 from "module_13754" /* 13754 */;
+import _modDef13755 from "module_13755" /* 13755 */;
+import _modDef13756 from "module_13756" /* 13756 */;
+import _modDef13757 from "module_13757" /* 13757 */;
+import _modDef13758 from "module_13758" /* 13758 */;
 import size from "module_2" /* 2 */;
 
 const TieredTenureBadge = PremiumConstants.TieredTenureBadge;
 const obj = {};
-obj[TieredTenureBadge.PREMIUM_TENURE_1_MONTH] = { small: _modDef13695, medium: _modDef13696, large: _modDef13697 };
-const obj2 = { small: _modDef13695, medium: _modDef13696, large: _modDef13697 };
-obj[TieredTenureBadge.PREMIUM_TENURE_3_MONTH] = { small: _modDef13698, medium: _modDef13699, large: _modDef13700 };
-const obj3 = { small: _modDef13698, medium: _modDef13699, large: _modDef13700 };
-obj[TieredTenureBadge.PREMIUM_TENURE_6_MONTH] = { small: _modDef13701, medium: _modDef13702, large: _modDef13703 };
-const obj4 = { small: _modDef13701, medium: _modDef13702, large: _modDef13703 };
-obj[TieredTenureBadge.PREMIUM_TENURE_12_MONTH] = { small: _modDef13704, medium: _modDef13705, large: _modDef13706 };
-const obj5 = { small: _modDef13704, medium: _modDef13705, large: _modDef13706 };
-obj[TieredTenureBadge.PREMIUM_TENURE_24_MONTH] = { small: _modDef13707, medium: _modDef13708, large: _modDef13709 };
-const obj6 = { small: _modDef13707, medium: _modDef13708, large: _modDef13709 };
-obj[TieredTenureBadge.PREMIUM_TENURE_36_MONTH] = { small: _modDef13710, medium: _modDef13711, large: _modDef13712 };
-const obj7 = { small: _modDef13710, medium: _modDef13711, large: _modDef13712 };
-obj[TieredTenureBadge.PREMIUM_TENURE_60_MONTH] = { small: _modDef13713, medium: _modDef13714, large: _modDef13715 };
-const obj8 = { small: _modDef13713, medium: _modDef13714, large: _modDef13715 };
-obj[TieredTenureBadge.PREMIUM_TENURE_72_MONTH] = { small: _modDef13716, medium: _modDef13717, large: _modDef13718 };
+obj[TieredTenureBadge.PREMIUM_TENURE_1_MONTH] = { small: _modDef13735, medium: _modDef13736, large: _modDef13737 };
+const obj2 = { small: _modDef13735, medium: _modDef13736, large: _modDef13737 };
+obj[TieredTenureBadge.PREMIUM_TENURE_3_MONTH] = { small: _modDef13738, medium: _modDef13739, large: _modDef13740 };
+const obj3 = { small: _modDef13738, medium: _modDef13739, large: _modDef13740 };
+obj[TieredTenureBadge.PREMIUM_TENURE_6_MONTH] = { small: _modDef13741, medium: _modDef13742, large: _modDef13743 };
+const obj4 = { small: _modDef13741, medium: _modDef13742, large: _modDef13743 };
+obj[TieredTenureBadge.PREMIUM_TENURE_12_MONTH] = { small: _modDef13744, medium: _modDef13745, large: _modDef13746 };
+const obj5 = { small: _modDef13744, medium: _modDef13745, large: _modDef13746 };
+obj[TieredTenureBadge.PREMIUM_TENURE_24_MONTH] = { small: _modDef13747, medium: _modDef13748, large: _modDef13749 };
+const obj6 = { small: _modDef13747, medium: _modDef13748, large: _modDef13749 };
+obj[TieredTenureBadge.PREMIUM_TENURE_36_MONTH] = { small: _modDef13750, medium: _modDef13751, large: _modDef13752 };
+const obj7 = { small: _modDef13750, medium: _modDef13751, large: _modDef13752 };
+obj[TieredTenureBadge.PREMIUM_TENURE_60_MONTH] = { small: _modDef13753, medium: _modDef13754, large: _modDef13755 };
+const obj8 = { small: _modDef13753, medium: _modDef13754, large: _modDef13755 };
+obj[TieredTenureBadge.PREMIUM_TENURE_72_MONTH] = { small: _modDef13756, medium: _modDef13757, large: _modDef13758 };
 const result = size.fileFinishedImporting("modules/premium/tiered_tenure_badging/native/hooks/useMobileTenureBadgeImages.tsx");
 
 export function useMobileTenureBadgeImages(id) {

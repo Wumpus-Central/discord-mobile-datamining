@@ -1,10 +1,10 @@
-// === Module 18050: useFavoritesCleanup ===
+// === Module 18104: useFavoritesCleanup ===
 
-// Module 18050 (useFavoritesCleanup)
+// Module 18104 (useFavoritesCleanup)
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
-import FavoriteStore from "FavoriteStore" /* 5003 */;
+import FavoriteStore from "FavoriteStore" /* 5006 */;
 
 const require = globalThis.__r;
 
@@ -25,7 +25,7 @@ export default function useFavoritesCleanup(arg0) {
         const obj4 = { value, done: true };
         return obj4;
       } else {
-        return { value: "JSON", done: "JSON" };
+        return { value: "JSON", done: null };
       }
     } else {
       try {

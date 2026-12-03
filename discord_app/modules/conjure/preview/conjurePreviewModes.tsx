@@ -1,8 +1,8 @@
 // === Module 10611: conjurePreviewModes ===
 
 // Module 10611 (conjurePreviewModes)
-import ConjureProjectTypes from "ConjureProjectTypes" /* 5336 */;
-import conjurePreviewFrameSurfaces from "conjurePreviewFrameSurfaces" /* 7729 */;
+import ConjureProjectTypes from "ConjureProjectTypes" /* 5339 */;
+import conjurePreviewFrameSurfaces from "conjurePreviewFrameSurfaces" /* 7732 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;

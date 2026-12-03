@@ -1,9 +1,9 @@
-// === Module 16391: AgeNoticeVisibility ===
+// === Module 16446: AgeNoticeVisibility ===
 
-// Module 16391 (AgeNoticeVisibility)
-import Server from "Server" /* 2120 */;
-import AgeGatedFeature from "AgeGatedFeature" /* 5808 */;
-import RegionalFeatureConfigUtils from "RegionalFeatureConfigUtils" /* 5809 */;
+// Module 16446 (AgeNoticeVisibility)
+import Server from "Server" /* 2121 */;
+import AgeGatedFeature from "AgeGatedFeature" /* 5810 */;
+import RegionalFeatureConfigUtils from "RegionalFeatureConfigUtils" /* 5811 */;
 import UserStore from "UserStore" /* 1388 */;
 
 require = fn;

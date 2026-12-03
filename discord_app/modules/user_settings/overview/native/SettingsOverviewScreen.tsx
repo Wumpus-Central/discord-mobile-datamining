@@ -1,15 +1,15 @@
-// === Module 19446: SettingsOverviewScreen ===
+// === Module 19814: SettingsOverviewScreen ===
 
-// Module 19446 (SettingsOverviewScreen)
+// Module 19814 (SettingsOverviewScreen)
 import util from "util" /* 1112 */;
 import GlobalUtils from "GlobalUtils" /* 1256 */;
-import SettingBuilders from "SettingBuilders" /* 11617 */;
-import MobileNotifSettings from "MobileNotifSettings" /* 17285 */;
+import SettingBuilders from "SettingBuilders" /* 11619 */;
+import MobileNotifSettings from "MobileNotifSettings" /* 17342 */;
 import noop from "module_19" /* 19 */;
-import LocaleStore from "LocaleStore" /* 2191 */;
+import LocaleStore from "LocaleStore" /* 2192 */;
 
 require = fn;
-const MobileUserSettings = fn(8375).MobileUserSettings;
+const MobileUserSettings = fn(8379).MobileUserSettings;
 const jsx = fn(21).jsx;
 const size = fn(2);
 const result = size.fileFinishedImporting("modules/user_settings/overview/native/SettingsOverviewScreen.tsx");
@@ -19,14 +19,9 @@ export default function SettingsOverviewScreen() {
   let obj = hasPremiumSubscriptionToDisplay(staffOrDeveloperSettingPredicate[7]);
   staffOrDeveloperSettingPredicate = hasPremiumSubscriptionToDisplay(staffOrDeveloperSettingPredicate[8]).useStaffOrDeveloperSettingPredicate();
   let obj2 = hasPremiumSubscriptionToDisplay(staffOrDeveloperSettingPredicate[8]);
-  items = [mapleSyrup3Enabled];
-  const stateFromStores = hasPremiumSubscriptionToDisplay(staffOrDeveloperSettingPredicate[9]).useStateFromStores(items, () => mapleSyrup3Enabled.locale);
-  let obj3 = hasPremiumSubscriptionToDisplay(staffOrDeveloperSettingPredicate[9]);
-  const mapleSyrup1Enabled = hasPremiumSubscriptionToDisplay(staffOrDeveloperSettingPredicate[10]).useMapleSyrup1Enabled("SettingsOverviewScreen");
-  let obj4 = hasPremiumSubscriptionToDisplay(staffOrDeveloperSettingPredicate[10]);
-  mapleSyrup3Enabled = hasPremiumSubscriptionToDisplay(staffOrDeveloperSettingPredicate[10]).useMapleSyrup3Enabled("SettingsOverviewScreen");
-  let items1 = [hasPremiumSubscriptionToDisplay, staffOrDeveloperSettingPredicate, stateFromStores, mapleSyrup1Enabled, mapleSyrup3Enabled];
-  const node = mapleSyrup1Enabled.useMemo(() => {
+  items = [LocaleStore];
+  let items1 = [hasPremiumSubscriptionToDisplay, staffOrDeveloperSettingPredicate, hasPremiumSubscriptionToDisplay(staffOrDeveloperSettingPredicate[9]).useStateFromStores(items, () => locale.locale)];
+  const node = noop.useMemo(() => {
     const obj2 = { label: null, settings: null };
     const intl = util.intl;
     obj2.label = intl.string(util.t.C6COaT);
@@ -41,28 +36,9 @@ export default function SettingsOverviewScreen() {
     const obj3 = { label: null, settings: null };
     const intl2 = util.intl;
     obj3.label = intl2.string(util.t["SuS+RB"]);
-    const items2 = [, , , , , , , , ];
-    ({ COLLECTIBLES_SHOP: arr3[0], QUEST_HOME: arr3[1] } = MobileUserSettings);
-    let PREMIUM1 = null;
-    if (hasPremiumSubscriptionToDisplay) {
-      PREMIUM1 = null;
-      if (!mapleSyrup3Enabled) {
-        PREMIUM1 = MobileUserSettings.PREMIUM;
-      }
-    }
-    items2[2] = PREMIUM1;
-    let prop = null;
-    if (!mapleSyrup1Enabled) {
-      prop = MobileUserSettings.PREMIUM_MANAGE_SUBSCRIPTIONS;
-    }
-    items2[3] = prop;
-    ({ PREMIUM_GUILD_BOOSTING: arr3[4], PREMIUM_GIFTING: arr3[5], GUILD_ROLE_SUBSCRIPTIONS: arr3[6], PREMIUM_RESTORE_SUBSCRIPTION: arr3[7] } = MobileUserSettings);
-    let prop1 = null;
-    if (mapleSyrup1Enabled) {
-      prop1 = MobileUserSettings.PREMIUM_MANAGE_SUBSCRIPTIONS;
-    }
-    items2[8] = prop1;
-    obj3.settings = items2.filter(GlobalUtils.isNotNullish);
+    const items2 = [, , , , , , ];
+    ({ COLLECTIBLES_SHOP: arr3[0], QUEST_HOME: arr3[1], PREMIUM_MANAGE_SUBSCRIPTIONS: arr3[2], PREMIUM_GUILD_BOOSTING: arr3[3], PREMIUM_GIFTING: arr3[4], GUILD_ROLE_SUBSCRIPTIONS: arr3[5], PREMIUM_RESTORE_SUBSCRIPTION: arr3[6] } = MobileUserSettings);
+    obj3.settings = items2;
     items1[1] = obj3;
     const obj4 = { label: null, settings: null };
     const intl3 = util.intl;
@@ -122,5 +98,5 @@ export default function SettingsOverviewScreen() {
     obj11.sections = items1;
     return obj.createList(obj11);
   }, items1);
-  return jsx(hasPremiumSubscriptionToDisplay(staffOrDeveloperSettingPredicate[12]).SearchableSettingsList, { node });
+  return jsx(hasPremiumSubscriptionToDisplay(staffOrDeveloperSettingPredicate[11]).SearchableSettingsList, { node });
 };

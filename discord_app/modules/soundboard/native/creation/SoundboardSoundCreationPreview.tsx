@@ -1,18 +1,18 @@
-// === Module 20233: SoundboardSoundCreationPreview ===
+// === Module 20603: SoundboardSoundCreationPreview ===
 
-// Module 20233 (SoundboardSoundCreationPreview)
+// Module 20603 (SoundboardSoundCreationPreview)
 import nativeDefault from "native" /* 575 */;
-import _mod1656 from "module_1656" /* 1656 */;
-import useToken from "useToken" /* 5661 */;
-import timing_timing from "timing/timing" /* 5696 */;
-import _modDef8844 from "module_8844" /* 8844 */;
-import SoundboardWaveformTrimFrame from "SoundboardWaveformTrimFrame" /* 20234 */;
+import _mod1657 from "module_1657" /* 1657 */;
+import useToken from "useToken" /* 5663 */;
+import timing_timing from "timing/timing" /* 5698 */;
+import _modDef8847 from "module_8847" /* 8847 */;
+import SoundboardWaveformTrimFrame from "SoundboardWaveformTrimFrame" /* 20604 */;
 import _slicedToArray from "module_32" /* 32 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import noop from "module_19" /* 19 */;
-import AccessibilityStore from "AccessibilityStore" /* 5152 */;
+import AccessibilityStore from "AccessibilityStore" /* 5155 */;
 
-const _modDef1656 = _mod1656;
+const _modDef1657 = _mod1657;
 
 require = fn;
 function PlayheadLine(arg0) {
@@ -41,26 +41,26 @@ function PlayheadLine(arg0) {
   SoundboardSoundCreationPreviewTsx1.__closure = items1;
   SoundboardSoundCreationPreviewTsx1.__workletHash = 710320565142;
   SoundboardSoundCreationPreviewTsx1.__initData = tmp5;
-  const animatedStyle = _mod1656.useAnimatedStyle(SoundboardSoundCreationPreviewTsx1);
+  const animatedStyle = _mod1657.useAnimatedStyle(SoundboardSoundCreationPreviewTsx1);
   const obj3 = { pointerEvents: "none", style: null };
   const items2 = [tmp.playheadLine, animatedStyle, { backgroundColor: token }];
   obj3.style = items2;
-  return refs(_modDef1656.View, obj3);
+  return refs(_modDef1657.View, obj3);
 }
 const View = fn(17).View;
-const MAX_SOUND_LENGTH_SECONDS = fn(6646).MAX_SOUND_LENGTH_SECONDS;
-const SoundOutputChannel = fn(5520).SoundOutputChannel;
+const MAX_SOUND_LENGTH_SECONDS = fn(6648).MAX_SOUND_LENGTH_SECONDS;
+const SoundOutputChannel = fn(5522).SoundOutputChannel;
 const jsxProd = fn(21);
 ({ jsx: closure_10, Fragment: closure_11, jsxs: closure_12 } = jsxProd);
 const PX_48 = nativeDefault.space.PX_48;
-const createStyles = fn(5151);
+const createStyles = fn(5154);
 let obj2 = { waveformRow: { flexDirection: "row", alignItems: "center", gap: nativeDefault.space.PX_12, marginBottom: nativeDefault.space.PX_16 }, playButton: null, playButtonDisabled: null, waveformCard: null, waveformCardBackground: null, waveformContainer: null, playheadLine: null, trimError: null, hiddenPlayer: null };
-let size = { width: fn(5689).SMALL_BUTTON_HEIGHT, height: fn(5689).SMALL_BUTTON_HEIGHT, borderRadius: fn(5689).SMALL_BUTTON_HEIGHT / 2, flexShrink: 0, alignItems: "center", justifyContent: "center", backgroundColor: nativeDefault.colors.CONTROL_SECONDARY_BACKGROUND_DEFAULT };
+let size = { width: fn(5691).SMALL_BUTTON_HEIGHT, height: fn(5691).SMALL_BUTTON_HEIGHT, borderRadius: fn(5691).SMALL_BUTTON_HEIGHT / 2, flexShrink: 0, alignItems: "center", justifyContent: "center", backgroundColor: nativeDefault.colors.CONTROL_SECONDARY_BACKGROUND_DEFAULT };
 obj2.playButton = size;
 obj2.playButtonDisabled = { opacity: 0.5 };
 let obj3 = { flexDirection: "row", alignItems: "center", gap: nativeDefault.space.PX_12, marginBottom: nativeDefault.space.PX_16 };
-obj2.waveformCard = { flex: 1, borderRadius: fn(20234).OUTER_RADIUS, paddingVertical: fn(20234).TOP_BORDER_WIDTH, paddingHorizontal: fn(20234).SIDE_BORDER_WIDTH };
-let obj4 = { flex: 1, borderRadius: fn(20234).OUTER_RADIUS, paddingVertical: fn(20234).TOP_BORDER_WIDTH, paddingHorizontal: fn(20234).SIDE_BORDER_WIDTH };
+obj2.waveformCard = { flex: 1, borderRadius: fn(20604).OUTER_RADIUS, paddingVertical: fn(20604).TOP_BORDER_WIDTH, paddingHorizontal: fn(20604).SIDE_BORDER_WIDTH };
+let obj4 = { flex: 1, borderRadius: fn(20604).OUTER_RADIUS, paddingVertical: fn(20604).TOP_BORDER_WIDTH, paddingHorizontal: fn(20604).SIDE_BORDER_WIDTH };
 obj2.waveformCardBackground = { backgroundColor: nativeDefault.colors.INPUT_BACKGROUND_DEFAULT };
 obj2.waveformContainer = { height: PX_48, justifyContent: "center" };
 const size1 = { position: "absolute", top: 0, width: 3, height: PX_48, borderRadius: nativeDefault.radii.sm };
@@ -75,7 +75,7 @@ let closure_17 = PlatformUtils.isIOS() ? (function VideoPreviewPlayer(onLoad) {
   onLoad = onLoad.onLoad;
   ({ uri, volume, onEnd, onError } = onLoad);
   const tmp = closure_14();
-  return refs(_modDef8844, {
+  return refs(_modDef8847, {
     source: { uri },
     audioOnly: true,
     paused: false,
@@ -92,11 +92,11 @@ let closure_17 = PlatformUtils.isIOS() ? (function VideoPreviewPlayer(onLoad) {
   uri = uri.uri;
   let volume = uri.volume;
   ({ onLoad, onEnd, onError } = uri);
-  const tmp = volume(7244)(onLoad);
+  const tmp = volume(7247)(onLoad);
   dependencyMap = tmp;
-  const tmp2 = volume(7244)(onEnd);
+  const tmp2 = volume(7247)(onEnd);
   closure_3 = tmp2;
-  const tmp3 = volume(7244)(onError);
+  const tmp3 = volume(7247)(onError);
   closure_4 = tmp3;
   items = [uri, volume, tmp, tmp2, tmp3];
   const effect = noop.useEffect(() => {
@@ -186,7 +186,7 @@ export default function SoundboardSoundCreationPreview(source) {
   const effect = obj.useEffect(() => {
     closure_1 = async function _load() {
       closure_1 = tmp3;
-      await closure_2_0(20226).loadSoundboardAudioPreview(c4, closure_2_0(20226).WAVEFORM_BAR_COUNT);
+      await closure_2_0(20596).loadSoundboardAudioPreview(c4, closure_2_0(20596).WAVEFORM_BAR_COUNT);
       if (1 === tmp7) {
         c2 = 0;
         if (!closure_129_0) {
@@ -293,7 +293,7 @@ export default function SoundboardSoundCreationPreview(source) {
     }
     if (!tmp2) {
       const result = sharedValue.set(first.fromRatio);
-      const obj2 = { duration: first.durationMs, easing: _mod1656.Easing.linear };
+      const obj2 = { duration: first.durationMs, easing: _mod1657.Easing.linear };
       const result1 = sharedValue.set(timing_timing.withTiming(first.toRatio, obj2));
     }
   }, items8);
@@ -315,7 +315,7 @@ export default function SoundboardSoundCreationPreview(source) {
         const obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "JSON", done: "JSON" };
+        return { value: "JSON", done: null };
       }
     } else {
       try {
@@ -406,7 +406,7 @@ export default function SoundboardSoundCreationPreview(source) {
                 closure_129_12(false);
               }
               c5 = 3;
-              return { value: "JSON", done: "JSON" };
+              return { value: "JSON", done: null };
             }
           }
           c3 = 0;

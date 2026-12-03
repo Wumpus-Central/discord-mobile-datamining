@@ -1,6 +1,6 @@
-// === Module 14845: conjureWorkerFetch ===
+// === Module 14893: conjureWorkerFetch ===
 
-// Module 14845 (conjureWorkerFetch)
+// Module 14893 (conjureWorkerFetch)
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 
 const require = fn;
@@ -15,7 +15,7 @@ let closure_3 = async function _fetchConjureWorker(arg0) {
       let obj4 = { value, done: true };
       return obj4;
     } else {
-      return { value: "JSON", done: "JSON" };
+      return { value: "JSON", done: null };
     }
   } else {
     try {

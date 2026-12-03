@@ -4,11 +4,11 @@
 import _mod19 from "module_19" /* 19 */;
 import Constants from "Constants" /* 1071 */;
 import UserSettingsConstants from "UserSettingsConstants" /* 1081 */;
-import openUserSettings from "openUserSettings" /* 8164 */;
+import openUserSettings from "openUserSettings" /* 8168 */;
 import GuildIdentityActionCreators from "GuildIdentityActionCreators" /* 10218 */;
 import UserStore from "UserStore" /* 1388 */;
 import ProfileCustomizationNavigationStore from "ProfileCustomizationNavigationStore" /* 10216 */;
-import UserProfileSettingsStore from "UserProfileSettingsStore" /* 8599 */;
+import UserProfileSettingsStore from "UserProfileSettingsStore" /* 8602 */;
 import size from "module_2" /* 2 */;
 
 _mod19.useCallback;

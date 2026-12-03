@@ -1,8 +1,8 @@
-// === Module 16001: SystemTelecomUtils ===
+// === Module 16056: SystemTelecomUtils ===
 
-// Module 16001 (SystemTelecomUtils)
-import NativeSystemTelecomModuleDefault from "NativeSystemTelecomModule" /* 15999 */;
-import ChannelStore from "ChannelStore" /* 5000 */;
+// Module 16056 (SystemTelecomUtils)
+import NativeSystemTelecomModuleDefault from "NativeSystemTelecomModule" /* 16054 */;
+import ChannelStore from "ChannelStore" /* 5003 */;
 
 const ChannelTypes = fn(1071).ChannelTypes;
 const size = fn(2);

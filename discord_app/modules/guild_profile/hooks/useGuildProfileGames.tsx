@@ -1,10 +1,10 @@
-// === Module 14334: useGuildProfileGames ===
+// === Module 14371: useGuildProfileGames ===
 
-// Module 14334 (useGuildProfileGames)
+// Module 14371 (useGuildProfileGames)
 import GlobalUtils from "GlobalUtils" /* 1256 */;
 import noop from "module_19" /* 19 */;
-import GameRecord from "GameRecord" /* 2144 */;
-import GameStore from "GameStore" /* 2143 */;
+import GameRecord from "GameRecord" /* 2145 */;
+import GameStore from "GameStore" /* 2144 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
 
 const require = globalThis.__r;

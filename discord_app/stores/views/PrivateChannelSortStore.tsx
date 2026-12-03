@@ -1,17 +1,17 @@
-// === Module 5341: PrivateChannelSortStore ===
+// === Module 5344: PrivateChannelSortStore ===
 
-// Module 5341 (PrivateChannelSortStore)
+// Module 5344 (PrivateChannelSortStore)
 import SnowflakeUtilsDefault from "SnowflakeUtils" /* 11 */;
 import initializeDefault from "initialize" /* 504 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
-import _modDef2171 from "module_2171" /* 2171 */;
-import FakePlaceholderPrivateChannel from "FakePlaceholderPrivateChannel" /* 8349 */;
-import MessageRequestStore from "MessageRequestStore" /* 5342 */;
-import SpamMessageRequestStore from "SpamMessageRequestStore" /* 5343 */;
-import ChannelStore from "ChannelStore" /* 5000 */;
-import GuildStore from "GuildStore" /* 5022 */;
-import ReadStateStore from "ReadStateStore" /* 5344 */;
-import UserGuildSettingsStore from "UserGuildSettingsStore" /* 6006 */;
+import _modDef2172 from "module_2172" /* 2172 */;
+import FakePlaceholderPrivateChannel from "FakePlaceholderPrivateChannel" /* 8353 */;
+import MessageRequestStore from "MessageRequestStore" /* 5345 */;
+import SpamMessageRequestStore from "SpamMessageRequestStore" /* 5346 */;
+import ChannelStore from "ChannelStore" /* 5003 */;
+import GuildStore from "GuildStore" /* 5025 */;
+import ReadStateStore from "ReadStateStore" /* 5347 */;
+import UserGuildSettingsStore from "UserGuildSettingsStore" /* 6008 */;
 import UserStore from "UserStore" /* 1388 */;
 
 require = fn;
@@ -28,8 +28,8 @@ function makeSortedChannel(channel) {
     const isMessageRequestTimestamp = channel.isMessageRequestTimestamp;
     let tmp2 = id;
     if (null != isMessageRequestTimestamp) {
-      const obj = _modDef2171(isMessageRequestTimestamp);
-      const valueOfResult = _modDef2171(isMessageRequestTimestamp).valueOf();
+      const obj = _modDef2172(isMessageRequestTimestamp);
+      const valueOfResult = _modDef2172(isMessageRequestTimestamp).valueOf();
       let fromTimestampResult = SnowflakeUtilsDefault.fromTimestamp(valueOfResult);
       if (obj3.compare(id, fromTimestampResult) > 0) {
         fromTimestampResult = id;
@@ -61,10 +61,10 @@ function handleCacheLoaded() {
     continue;
   }
 }
-const isPrivate = fn(5004).isPrivate;
-const ChannelFlags = fn(5007).ChannelFlags;
+const isPrivate = fn(5007).isPrivate;
+const ChannelFlags = fn(5010).ChannelFlags;
 const constants = { DEFAULT: "DEFAULT", FAVORITE: "FAVORITE" };
-const secondaryIndexMap = new fn(5078).SecondaryIndexMap(function indexBy(value) {
+const secondaryIndexMap = new fn(5081).SecondaryIndexMap(function indexBy(value) {
   if (value.isRequest) {
     items = [];
   } else {
@@ -77,7 +77,7 @@ const secondaryIndexMap = new fn(5078).SecondaryIndexMap(function indexBy(value)
 let values = [];
 let values2 = [];
 let closure_18 = [];
-const f34687 = () => {
+const f35093 = () => {
 
 };
 const Store = initializeDefault.Store;
@@ -90,7 +90,7 @@ prototype["initialize"] = function initialize() {
   this.syncWith(items, handleConnectionOpen);
 };
 prototype["getPrivateChannelIds"] = function getPrivateChannelIds() {
-  if (typeof f34687 === "function") {
+  if (typeof f35093 === "function") {
     values = secondaryIndexMap.values(constants.FAVORITE);
     values2 = secondaryIndexMap.values(constants.DEFAULT);
     let tmp4 = values === values;

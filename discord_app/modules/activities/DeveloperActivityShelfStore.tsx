@@ -1,10 +1,10 @@
-// === Module 5352: DeveloperActivityShelfStore ===
+// === Module 5355: DeveloperActivityShelfStore ===
 
-// Module 5352 (DeveloperActivityShelfStore)
+// Module 5355 (DeveloperActivityShelfStore)
 import initializeDefault from "initialize" /* 504 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
-import UserSettings from "UserSettings" /* 4976 */;
-import EmbeddedSurfaceType from "EmbeddedSurfaceType" /* 5348 */;
+import UserSettings from "UserSettings" /* 4979 */;
+import EmbeddedSurfaceType from "EmbeddedSurfaceType" /* 5351 */;
 
 require = fn;
 let closure_2 = { lastUsedObject: {}, useActivityUrlOverride: false, activityUrlOverride: null, filter: "" };

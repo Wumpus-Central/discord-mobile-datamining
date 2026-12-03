@@ -1,20 +1,20 @@
-// === Module 18358: YouBarNameplate ===
+// === Module 18741: YouBarNameplate ===
 
-// Module 18358 (YouBarNameplate)
+// Module 18741 (YouBarNameplate)
 import initialize from "initialize" /* 504 */;
 import nativeDefault from "native" /* 575 */;
-import _mod1656 from "module_1656" /* 1656 */;
-import useToken from "useToken" /* 5661 */;
-import spring_spring from "spring/spring" /* 5681 */;
-import NameplateDefault from "Nameplate" /* 8731 */;
-import useQuestDockAnimatedBorderRadiusDefault from "useQuestDockAnimatedBorderRadius" /* 16953 */;
+import _mod1657 from "module_1657" /* 1657 */;
+import useToken from "useToken" /* 5663 */;
+import spring_spring from "spring/spring" /* 5683 */;
+import NameplateDefault from "Nameplate" /* 8734 */;
+import useQuestDockAnimatedBorderRadiusDefault from "useQuestDockAnimatedBorderRadius" /* 17010 */;
 import noop from "module_19" /* 19 */;
-import AccessibilityStore from "AccessibilityStore" /* 5152 */;
+import AccessibilityStore from "AccessibilityStore" /* 5155 */;
 
-const _modDef1656 = _mod1656;
+const _modDef1657 = _mod1657;
 
 require = fn;
-const YOU_BAR_SPRING_CONFIG = fn(16864).YOU_BAR_SPRING_CONFIG;
+const YOU_BAR_SPRING_CONFIG = fn(16921).YOU_BAR_SPRING_CONFIG;
 const jsx = fn(21).jsx;
 let closure_6 = { code: "(function YouBarNameplateTsx1(){let[withSpring,isQuestRendered,questDockAnimatedBorderRadius,borderRadius,YOU_BAR_SPRING_CONFIG]=this.__closure;return{borderTopRightRadius:withSpring(isQuestRendered?questDockAnimatedBorderRadius.get():borderRadius,YOU_BAR_SPRING_CONFIG)};})" };
 const size = fn(2);
@@ -51,7 +51,7 @@ export default noop.memo(function YouBarNameplate(arg0) {
   YouBarNameplateTsx1.__closure = items2;
   YouBarNameplateTsx1.__workletHash = 1217151381395;
   YouBarNameplateTsx1.__initData = tmp6;
-  const animatedStyle = _mod1656.useAnimatedStyle(YouBarNameplateTsx1);
+  const animatedStyle = _mod1657.useAnimatedStyle(YouBarNameplateTsx1);
   const rect = { position: "absolute", top: 0, left: avatarSize, right: -1, bottom: 0, borderTopRightRadius: null, borderTopLeftRadius: 0, borderBottomRightRadius: null, borderBottomLeftRadius: 0, overflow: "hidden", width: null };
   let num = 0;
   if (!isQuestRendered) {
@@ -70,5 +70,5 @@ export default noop.memo(function YouBarNameplate(arg0) {
   }
   obj5.animate = str;
   obj4.children = jsx(NameplateDefault, { nameplate, isFocused: true, animate: null });
-  return jsx(_modDef1656.View, { style: null, pointerEvents: "none", children: null });
+  return jsx(_modDef1657.View, { style: null, pointerEvents: "none", children: null });
 });

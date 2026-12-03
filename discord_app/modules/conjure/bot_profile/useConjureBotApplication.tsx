@@ -1,7 +1,7 @@
-// === Module 15393: useConjureBotApplication ===
+// === Module 15440: useConjureBotApplication ===
 
-// Module 15393 (useConjureBotApplication)
-import ApplicationStore from "ApplicationStore" /* 2167 */;
+// Module 15440 (useConjureBotApplication)
+import ApplicationStore from "ApplicationStore" /* 2168 */;
 
 const require = globalThis.__r;
 
@@ -9,9 +9,9 @@ const require = fn;
 const size = fn(2);
 const result = size.fileFinishedImporting("modules/conjure/bot_profile/useConjureBotApplication.tsx");
 
-export default function useConjureBotApplication(autoTrackExposure, DMAppChannel) {
+export default function useConjureBotApplication(autoTrackExposure, ConjureAppProfileActions) {
   _require = autoTrackExposure;
-  hasConjureGuild = require("ConjureGuildExperiment").useHasConjureGuild(DMAppChannel, { autoTrackExposure: autoTrackExposure.bot });
+  hasConjureGuild = require("ConjureGuildExperiment").useHasConjureGuild(ConjureAppProfileActions, { autoTrackExposure: autoTrackExposure.bot });
   const obj = require("ConjureGuildExperiment");
   const obj2 = { autoTrackExposure: autoTrackExposure.bot };
   items = [ApplicationStore];

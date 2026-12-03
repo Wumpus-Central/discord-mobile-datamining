@@ -1,8 +1,8 @@
-// === Module 15741: ThemedIcon ===
+// === Module 15796: ThemedIcon ===
 
-// Module 15741 (ThemedIcon)
-import useToken from "useToken" /* 5661 */;
-import IconDefault from "Icon" /* 5686 */;
+// Module 15796 (ThemedIcon)
+import useToken from "useToken" /* 5663 */;
+import IconDefault from "Icon" /* 5688 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;

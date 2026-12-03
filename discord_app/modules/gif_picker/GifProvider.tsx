@@ -1,6 +1,6 @@
-// === Module 10947: GifProvider ===
+// === Module 10951: GifProvider ===
 
-// Module 10947 (GifProvider)
+// Module 10951 (GifProvider)
 import util from "util" /* 1112 */;
 import size from "module_2" /* 2 */;
 

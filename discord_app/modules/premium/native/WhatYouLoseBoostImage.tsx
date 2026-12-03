@@ -1,8 +1,8 @@
 // === Module 10143: WhatYouLoseBoostImage ===
 
 // Module 10143 (WhatYouLoseBoostImage)
-import FastImageDefault from "FastImage" /* 5864 */;
-import assetHelpers from "assetHelpers" /* 6856 */;
+import FastImageDefault from "FastImage" /* 5866 */;
+import assetHelpers from "assetHelpers" /* 6859 */;
 import _modDef10144 from "module_10144" /* 10144 */;
 import _modDef10145 from "module_10145" /* 10145 */;
 import noop from "module_19" /* 19 */;

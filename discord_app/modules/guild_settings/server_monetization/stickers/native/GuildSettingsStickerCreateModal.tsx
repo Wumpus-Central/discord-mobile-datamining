@@ -1,9 +1,9 @@
-// === Module 20216: GuildSettingsStickerCreateModal ===
+// === Module 20586: GuildSettingsStickerCreateModal ===
 
-// Module 20216 (GuildSettingsStickerCreateModal)
+// Module 20586 (GuildSettingsStickerCreateModal)
 import util from "util" /* 1112 */;
-import Link from "Link" /* 1504 */;
-import GuildSettingsStickerCreateDefault from "GuildSettingsStickerCreate" /* 20217 */;
+import Link from "Link" /* 1505 */;
+import GuildSettingsStickerCreateDefault from "GuildSettingsStickerCreate" /* 20587 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
@@ -18,7 +18,7 @@ export default function GuildSettingsStickerCreateModal(arg0) {
   ({ onGoBack: c2, ref: c3 } = stickerId(10461)());
   const tmp2 = stickerId(10461)();
   const isFocused = Link.useIsFocused();
-  stickerId(5664)(() => {
+  stickerId(5666)(() => {
     onFinish(true);
     return true;
   }, isFocused);

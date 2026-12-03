@@ -1,20 +1,20 @@
-// === Module 10756: BugReporterNotification ===
+// === Module 10760: BugReporterNotification ===
 
-// Module 10756 (BugReporterNotification)
+// Module 10760 (BugReporterNotification)
 import nativeDefault from "native" /* 575 */;
-import asyncRequireImpl from "asyncRequireImpl" /* 2122 */;
-import ModalActionCreatorsDefault from "ModalActionCreators" /* 5717 */;
-import FastImageDefault from "FastImage" /* 5864 */;
-import InAppNotificationUtils from "InAppNotificationUtils" /* 10688 */;
-import InAppNotificationActionCreatorsDefault from "InAppNotificationActionCreators" /* 10690 */;
+import asyncRequireImpl from "asyncRequireImpl" /* 2123 */;
+import ModalActionCreatorsDefault from "ModalActionCreators" /* 5719 */;
+import FastImageDefault from "FastImage" /* 5866 */;
+import InAppNotificationUtils from "InAppNotificationUtils" /* 10692 */;
+import InAppNotificationActionCreatorsDefault from "InAppNotificationActionCreators" /* 10694 */;
 import noop from "module_19" /* 19 */;
-import BugReportStore from "BugReportStore" /* 10757 */;
+import BugReportStore from "BugReportStore" /* 10761 */;
 
 require = fn;
 const View = fn(17).View;
 const UserSettingsSections = fn(1071).UserSettingsSections;
 const jsx = fn(21).jsx;
-const createStyles = fn(5151);
+const createStyles = fn(5154);
 let obj2 = { preview: null, rightAccessoryContainer: null };
 let size = { height: 64, width: 32, borderRadius: nativeDefault.radii.sm };
 obj2.preview = size;
@@ -31,9 +31,9 @@ export function BugReporterNotification(notification) {
   obj.children = jsx(FastImageDefault, { source: { uri: notification.imageUri }, style: tmp.preview });
   let obj2 = { source: { uri: notification.imageUri }, style: tmp.preview };
   const tmp3 = <View style={tmp.rightAccessoryContainer}>{null}</View>;
-  return jsx(notification(10745).NotificationPressable, {
+  return jsx(notification(10749).NotificationPressable, {
     header: memo,
-    children: jsx(notification(10706).SystemMessageText, { text: "Bzzz! Found a bug? Tap to submit." }),
+    children: jsx(notification(10710).SystemMessageText, { text: "Bzzz! Found a bug? Tap to submit." }),
     rightAccessory: <View style={tmp.rightAccessoryContainer}>{null}</View>,
     onPress() {
       if (!BugReportStore.getField("isReportOpen")) {
@@ -44,7 +44,7 @@ export function BugReporterNotification(notification) {
         InAppNotificationActionCreatorsDefault.clearNotification();
         BugReportStore.setState({ isReportOpen: true });
         ({ imageUri: obj7.screenshotUri, image: obj7.screenshot } = notification);
-        ModalActionCreatorsDefault.pushLazy(asyncRequireImpl(10758, dependencyMap.paths), { screenshotUri: null, screenshot: null });
+        ModalActionCreatorsDefault.pushLazy(asyncRequireImpl(10762, dependencyMap.paths), { screenshotUri: null, screenshot: null });
         const obj10 = { screenshotUri: null, screenshot: null };
       }
     },

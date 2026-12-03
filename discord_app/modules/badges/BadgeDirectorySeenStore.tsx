@@ -1,9 +1,9 @@
-// === Module 13721: BadgeDirectorySeenStore ===
+// === Module 13761: BadgeDirectorySeenStore ===
 
-// Module 13721 (BadgeDirectorySeenStore)
+// Module 13761 (BadgeDirectorySeenStore)
 import initializeDefault from "initialize" /* 504 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
-import BadgeUtils from "BadgeUtils" /* 13722 */;
+import BadgeUtils from "BadgeUtils" /* 13762 */;
 
 require = fn;
 let obj = { seenBadgeIndicatorIds: new Set() };

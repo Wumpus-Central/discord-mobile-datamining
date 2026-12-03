@@ -1,6 +1,6 @@
-// === Module 11368: SavedMessageSources ===
+// === Module 11372: SavedMessageSources ===
 
-// Module 11368 (SavedMessageSources)
+// Module 11372 (SavedMessageSources)
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/saved_messages/SavedMessageSources.tsx");

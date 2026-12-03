@@ -1,20 +1,20 @@
-// === Module 14243: TouchableStreamPreview ===
+// === Module 14282: TouchableStreamPreview ===
 
-// Module 14243 (TouchableStreamPreview)
+// Module 14282 (TouchableStreamPreview)
 import nativeDefault from "native" /* 575 */;
-import ChannelRTCActionCreatorsDefault from "ChannelRTCActionCreators" /* 5713 */;
-import StreamKeyUtils from "StreamKeyUtils" /* 5731 */;
-import SelectedChannelActionCreatorsDefault from "SelectedChannelActionCreators" /* 5980 */;
-import StreamActionCreators from "StreamActionCreators" /* 11748 */;
-import transitionToStreamDefault from "transitionToStream" /* 11777 */;
+import ChannelRTCActionCreatorsDefault from "ChannelRTCActionCreators" /* 5715 */;
+import StreamKeyUtils from "StreamKeyUtils" /* 5733 */;
+import SelectedChannelActionCreatorsDefault from "SelectedChannelActionCreators" /* 5982 */;
+import StreamActionCreators from "StreamActionCreators" /* 11750 */;
+import transitionToStreamDefault from "transitionToStream" /* 11779 */;
 import noop from "module_19" /* 19 */;
-import GameConsoleStore from "GameConsoleStore" /* 5355 */;
-import ApplicationStreamingStore from "ApplicationStreamingStore" /* 5730 */;
+import GameConsoleStore from "GameConsoleStore" /* 5358 */;
+import ApplicationStreamingStore from "ApplicationStreamingStore" /* 5732 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
-import ChannelStore from "ChannelStore" /* 5000 */;
-import GuildStore from "GuildStore" /* 5022 */;
-import PermissionStore from "PermissionStore" /* 5083 */;
-import VoiceStateStore from "VoiceStateStore" /* 5357 */;
+import ChannelStore from "ChannelStore" /* 5003 */;
+import GuildStore from "GuildStore" /* 5025 */;
+import PermissionStore from "PermissionStore" /* 5086 */;
+import VoiceStateStore from "VoiceStateStore" /* 5360 */;
 
 const require = globalThis.__r;
 
@@ -111,13 +111,13 @@ get_ActivityIndicator = fn(17);
 ({ View: closure_4, StyleSheet } = get_ActivityIndicator);
 const Permissions = fn(1071).Permissions;
 const jsx = fn(21).jsx;
-const createStyles = fn(5151);
+const createStyles = fn(5154);
 let obj2 = { touchable: { borderRadius: 5, overflow: "hidden" }, ctaWrapper: null, ctaBackground: null, ctaText: null };
 let obj3 = {};
 let merged = Object.assign(StyleSheet.absoluteFillObject);
 obj3.alignItems = "center";
 obj3.justifyContent = "center";
-const ColorUtils = fn(5148);
+const ColorUtils = fn(5151);
 obj3.backgroundColor = ColorUtils.hexWithOpacity(nativeDefault.unsafe_rawColors.PRIMARY_700, 0.7);
 obj2.ctaWrapper = obj3;
 obj2.ctaBackground = { height: 40, paddingHorizontal: 16, borderRadius: 20, backgroundColor: nativeDefault.unsafe_rawColors.PRIMARY_500, justifyContent: "center", alignItems: "center" };

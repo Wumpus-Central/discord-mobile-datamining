@@ -1,22 +1,22 @@
-// === Module 19111: AppChannel ===
+// === Module 19480: AppChannel ===
 
-// Module 19111 (AppChannel)
+// Module 19480 (AppChannel)
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1112 */;
-import AvatarUtilsDefault from "AvatarUtils" /* 1414 */;
-import EmbeddedSurfaceType from "EmbeddedSurfaceType" /* 5348 */;
-import components_Button_Button from "components/Button/Button" /* 5684 */;
-import transitionToChannel from "transitionToChannel" /* 5710 */;
-import FastImageDefault from "FastImage" /* 5864 */;
-import ApplicationActionCreators from "ApplicationActionCreators" /* 7567 */;
-import ConjurePreviewActionCreators from "ConjurePreviewActionCreators" /* 7787 */;
-import openChannelSecondaryViewChat from "openChannelSecondaryViewChat" /* 8998 */;
-import conjureDMAppChannel from "conjureDMAppChannel" /* 10683 */;
-import useChannelContentGate from "useChannelContentGate" /* 11416 */;
-import ConjureAppIconTileDefault from "ConjureAppIconTile" /* 11551 */;
-import getInlineFramePresentationDefault from "getInlineFramePresentation" /* 18802 */;
-import FrameSurfaceState from "FrameSurfaceState" /* 19120 */;
-import useChannelAppFrameTeardownDefault from "useChannelAppFrameTeardown" /* 19122 */;
+import AvatarUtilsDefault from "AvatarUtils" /* 1415 */;
+import EmbeddedSurfaceType from "EmbeddedSurfaceType" /* 5351 */;
+import components_Button_Button from "components/Button/Button" /* 5686 */;
+import transitionToChannel from "transitionToChannel" /* 5712 */;
+import FastImageDefault from "FastImage" /* 5866 */;
+import ApplicationActionCreators from "ApplicationActionCreators" /* 7570 */;
+import ConjurePreviewActionCreators from "ConjurePreviewActionCreators" /* 7792 */;
+import openChannelSecondaryViewChat from "openChannelSecondaryViewChat" /* 9001 */;
+import conjureDMAppChannel from "conjureDMAppChannel" /* 10687 */;
+import useChannelContentGate from "useChannelContentGate" /* 11420 */;
+import ConjureAppIconTileDefault from "ConjureAppIconTile" /* 11553 */;
+import getInlineFramePresentationDefault from "getInlineFramePresentation" /* 19171 */;
+import FrameSurfaceState from "FrameSurfaceState" /* 19489 */;
+import useChannelAppFrameTeardownDefault from "useChannelAppFrameTeardown" /* 19491 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
@@ -171,15 +171,15 @@ function AppChannel(arg0) {
   return tmp4Result;
 }
 const View = fn(17).View;
-let closure_5 = fn(19112).useConjureFrameUpdateAvailable;
+let closure_5 = fn(19481).useConjureFrameUpdateAvailable;
 const jsxProd = fn(21);
 ({ jsx: closure_6, jsxs: metroImportDefault } = jsxProd);
-let createStyles = fn(5151);
+let createStyles = fn(5154);
 let obj2 = { icon: null };
 let size = { width: 64, height: 64, borderRadius: nativeDefault.radii.lg, overflow: "hidden" };
 obj2.icon = size;
 let closure_8 = createStyles.createStyles(obj2);
-createStyles = fn(5151);
+createStyles = fn(5154);
 let closure_9 = createStyles.createStyles((paddingBottom) => {
   const obj = { container: { flex: 1, paddingBottom } };
   return obj;

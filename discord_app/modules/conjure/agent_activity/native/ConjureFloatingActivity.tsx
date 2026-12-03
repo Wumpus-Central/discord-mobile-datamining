@@ -1,10 +1,10 @@
-// === Module 19023: ConjureFloatingActivity ===
+// === Module 19392: ConjureFloatingActivity ===
 
-// Module 19023 (ConjureFloatingActivity)
+// Module 19392 (ConjureFloatingActivity)
 import nativeDefault from "native" /* 575 */;
-import _modDef1656 from "module_1656" /* 1656 */;
-import _modDef4353 from "module_4353" /* 4353 */;
-import timing_timing from "timing/timing" /* 5696 */;
+import _modDef1657 from "module_1657" /* 1657 */;
+import _modDef4356 from "module_4356" /* 4356 */;
+import timing_timing from "timing/timing" /* 5698 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
 
@@ -14,7 +14,7 @@ require = fn;
 const View = fn(17).View;
 const jsxProd = fn(21);
 ({ jsx: closure_6, jsxs: metroImportDefault } = jsxProd);
-const createStyles = fn(5151);
+const createStyles = fn(5154);
 const obj2 = { root: null, pill: null, pillMain: null, checklistButton: null, panel: null, label: null };
 const rect = { position: "absolute", left: nativeDefault.space.PX_16, right: nativeDefault.space.PX_16, alignItems: "center" };
 obj2.root = rect;
@@ -42,14 +42,14 @@ export default function ConjureFloatingActivity(agents) {
   _require = undefined;
   importDefault = undefined;
   const tmp = closure_8();
-  const sharedValue = require("module_1656").useSharedValue(0);
+  const sharedValue = require("module_1657").useSharedValue(0);
   _require = sharedValue;
   items = [sharedValue];
   const effect = noop.useEffect(() => {
     const result = _undefined.set(timing_timing.withTiming(1, { duration: 150 }));
     return () => c0(dependencyMap[6]).cancelAnimation(_undefined);
   }, items);
-  const obj = require("module_1656");
+  const obj = require("module_1657");
   const items1 = [closure_9, sharedValue];
   _require = undefined;
   [tmp6, tmp7] = items1;
@@ -63,8 +63,8 @@ export default function ConjureFloatingActivity(agents) {
   ConjureFloatingActivityTsx1.__closure = items2;
   ConjureFloatingActivityTsx1.__workletHash = 8355728640531;
   ConjureFloatingActivityTsx1.__initData = tmp6;
-  const animatedStyle = require("module_1656").useAnimatedStyle(ConjureFloatingActivityTsx1);
-  const obj3 = require("module_1656");
+  const animatedStyle = require("module_1657").useAnimatedStyle(ConjureFloatingActivityTsx1);
+  const obj3 = require("module_1657");
   [tmp10, c1] = noop.useState(false);
   const callback = noop.useCallback(() => _undefined2((arg0) => !arg0), []);
   const obj4 = { style: null, pointerEvents: "box-none", children: null };
@@ -76,7 +76,7 @@ export default function ConjureFloatingActivity(agents) {
     if (null != todos) {
       const obj5 = { style: tmp.panel, children: null };
       const obj6 = { todos, agents: agents.agents, live: todosLive, announceProgress: false };
-      obj5.children = closure_6(tmp13(18963), obj6);
+      obj5.children = closure_6(tmp13(19332), obj6);
       tmp14 = closure_6(View, obj5);
     }
   }
@@ -84,7 +84,7 @@ export default function ConjureFloatingActivity(agents) {
   const obj7 = { style: tmp.pill, children: null };
   const obj8 = { style: tmp.pillMain, accessibilityRole: "button", accessibilityLabel: null, hitSlop: 8, onPress: null, children: null };
   const intl = tmp2(1112).intl;
-  obj8.accessibilityLabel = intl.formatToPlainString(_modDef4353.xuQfOT, { activity: line });
+  obj8.accessibilityLabel = intl.formatToPlainString(_modDef4356.xuQfOT, { activity: line });
   obj8.onPress = onJumpToActivity;
   const tmp9 = _slicedToArray(noop.useState(false), 2);
   const items5 = [closure_6(require("MagicWandIcon").MagicWandIcon, { size: "xs", color: nativeDefault.colors.TEXT_BRAND }), ];
@@ -95,16 +95,16 @@ export default function ConjureFloatingActivity(agents) {
   let tmp18Result = null;
   if (null != todos) {
     const obj11 = { style: tmp.checklistButton, children: null };
-    const obj12 = { variant: "default", size: "sm", icon: tmp13(6557), pressed: tmp10, accessibilityLabel: null, onPress: null };
+    const obj12 = { variant: "default", size: "sm", icon: tmp13(6559), pressed: tmp10, accessibilityLabel: null, onPress: null };
     const intl2 = tmp2(1112).intl;
-    obj12.accessibilityLabel = intl2.string(tmp13(4353).Qp2isI);
+    obj12.accessibilityLabel = intl2.string(tmp13(4356).Qp2isI);
     obj12.onPress = callback;
-    obj11.children = closure_6(tmp2(15169).ToggleIconButton, obj12);
+    obj11.children = closure_6(tmp2(15224).ToggleIconButton, obj12);
     tmp18Result = closure_6(View, obj11);
   }
   items6[1] = tmp18Result;
   obj7.children = items6;
   items4[1] = closure_7(View, obj7);
   obj4.children = items4;
-  return closure_7(_modDef1656.View, obj4);
+  return closure_7(_modDef1657.View, obj4);
 };

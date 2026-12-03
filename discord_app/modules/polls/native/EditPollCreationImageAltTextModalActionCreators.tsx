@@ -1,15 +1,15 @@
-// === Module 12942: EditPollCreationImageAltTextModalActionCreators ===
+// === Module 12935: EditPollCreationImageAltTextModalActionCreators ===
 
-// Module 12942 (EditPollCreationImageAltTextModalActionCreators)
-import asyncRequireImpl from "asyncRequireImpl" /* 2122 */;
-import ModalActionCreatorsDefault from "ModalActionCreators" /* 5717 */;
+// Module 12935 (EditPollCreationImageAltTextModalActionCreators)
+import asyncRequireImpl from "asyncRequireImpl" /* 2123 */;
+import ModalActionCreatorsDefault from "ModalActionCreators" /* 5719 */;
 import size from "module_2" /* 2 */;
 
 let c3 = "edit-poll-creation-image-alt-text-modal";
 const result = size.fileFinishedImporting("modules/polls/native/EditPollCreationImageAltTextModalActionCreators.tsx");
 
 export function openEditPollCreationImageAltTextModal(merged) {
-  ModalActionCreatorsDefault.pushLazy(asyncRequireImpl(12943, dependencyMap.paths), merged, c3);
+  ModalActionCreatorsDefault.pushLazy(asyncRequireImpl(12936, dependencyMap.paths), merged, c3);
 }
 export function closeEditPollCreationImageAltTextModal() {
   ModalActionCreatorsDefault.popWithKey(c3);

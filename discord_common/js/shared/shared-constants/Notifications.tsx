@@ -1,6 +1,6 @@
-// === Module 5728: Notifications ===
+// === Module 5730: Notifications ===
 
-// Module 5728 (Notifications)
+// Module 5730 (Notifications)
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("../discord_common/js/shared/shared-constants/Notifications.tsx");

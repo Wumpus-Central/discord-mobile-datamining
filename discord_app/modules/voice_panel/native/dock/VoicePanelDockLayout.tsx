@@ -1,15 +1,15 @@
-// === Module 11447: VoicePanelDockLayout ===
+// === Module 11451: VoicePanelDockLayout ===
 
-// Module 11447 (VoicePanelDockLayout)
-import MainTabsNavigatorPanelContextDefault from "MainTabsNavigatorPanelContext" /* 11450 */;
+// Module 11451 (VoicePanelDockLayout)
+import MainTabsNavigatorPanelContextDefault from "MainTabsNavigatorPanelContext" /* 11454 */;
 import noop from "module_19" /* 19 */;
-import RTCConnectionStore from "RTCConnectionStore" /* 5361 */;
-import VoicePanelStore from "VoicePanelStore" /* 7901 */;
+import RTCConnectionStore from "RTCConnectionStore" /* 5364 */;
+import VoicePanelStore from "VoicePanelStore" /* 7905 */;
 
 const require = globalThis.__r;
 
 const require = fn;
-const getVoicePanelDockHeight = fn(11448).getVoicePanelDockHeight;
+const getVoicePanelDockHeight = fn(11452).getVoicePanelDockHeight;
 const size = fn(2);
 const result = size.fileFinishedImporting("modules/voice_panel/native/dock/VoicePanelDockLayout.tsx");
 

@@ -1,30 +1,30 @@
-// === Module 19159: SearchList ===
+// === Module 19528: SearchList ===
 
-// Module 19159 (SearchList)
+// Module 19528 (SearchList)
 import util from "util" /* 1112 */;
-import useSafeAreaInsetsDefault from "useSafeAreaInsets" /* 1631 */;
-import _mod7526 from "module_7526" /* 7526 */;
-import SuggestedSearchRowDefault from "SuggestedSearchRow" /* 19144 */;
-import pages_ErrorScreenDefault from "pages/ErrorScreen" /* 19146 */;
-import MediaGridPlaceholderDefault from "MediaGridPlaceholder" /* 19156 */;
-import DMRowDefault from "DMRow" /* 19160 */;
-import rows_GroupDMRowDefault from "rows/GroupDMRow" /* 19161 */;
-import SearchHistoryRowDefault from "SearchHistoryRow" /* 19162 */;
-import GuildVoiceOrStageChannelRowDefault from "GuildVoiceOrStageChannelRow" /* 19163 */;
-import GuildTextChannelRowDefault from "GuildTextChannelRow" /* 19176 */;
-import MediaGridItemDefault from "MediaGridItem" /* 19177 */;
-import FileOrLinkGridPlaceholderDefault from "FileOrLinkGridPlaceholder" /* 19179 */;
-import MediaGridDefault from "MediaGrid" /* 19181 */;
-import MessageRowDefault from "MessageRow" /* 19182 */;
-import FormRowPlaceholderDefault from "FormRowPlaceholder" /* 19185 */;
-import LinkGridItemDefault from "LinkGridItem" /* 19186 */;
-import FileGridItemDefault from "FileGridItem" /* 19189 */;
-import GuildChannelMemberRowDefault from "GuildChannelMemberRow" /* 19190 */;
-import MemberRowPlaceholderDefault from "MemberRowPlaceholder" /* 19191 */;
-import GenericTextRowDefault from "GenericTextRow" /* 19192 */;
-import SearchListSectionDefault from "SearchListSection" /* 19193 */;
-import SmartSearchRowDefault from "SmartSearchRow" /* 19194 */;
-import SuggestedSearchSkeletonDefault from "SuggestedSearchSkeleton" /* 19211 */;
+import useSafeAreaInsetsDefault from "useSafeAreaInsets" /* 1632 */;
+import _mod7529 from "module_7529" /* 7529 */;
+import SuggestedSearchRowDefault from "SuggestedSearchRow" /* 19513 */;
+import pages_ErrorScreenDefault from "pages/ErrorScreen" /* 19515 */;
+import MediaGridPlaceholderDefault from "MediaGridPlaceholder" /* 19525 */;
+import DMRowDefault from "DMRow" /* 19529 */;
+import rows_GroupDMRowDefault from "rows/GroupDMRow" /* 19530 */;
+import SearchHistoryRowDefault from "SearchHistoryRow" /* 19531 */;
+import GuildVoiceOrStageChannelRowDefault from "GuildVoiceOrStageChannelRow" /* 19532 */;
+import GuildTextChannelRowDefault from "GuildTextChannelRow" /* 19545 */;
+import MediaGridItemDefault from "MediaGridItem" /* 19546 */;
+import FileOrLinkGridPlaceholderDefault from "FileOrLinkGridPlaceholder" /* 19548 */;
+import MediaGridDefault from "MediaGrid" /* 19550 */;
+import MessageRowDefault from "MessageRow" /* 19551 */;
+import FormRowPlaceholderDefault from "FormRowPlaceholder" /* 19554 */;
+import LinkGridItemDefault from "LinkGridItem" /* 19555 */;
+import FileGridItemDefault from "FileGridItem" /* 19558 */;
+import GuildChannelMemberRowDefault from "GuildChannelMemberRow" /* 19559 */;
+import MemberRowPlaceholderDefault from "MemberRowPlaceholder" /* 19560 */;
+import GenericTextRowDefault from "GenericTextRow" /* 19561 */;
+import SearchListSectionDefault from "SearchListSection" /* 19562 */;
+import SmartSearchRowDefault from "SmartSearchRow" /* 19563 */;
+import SuggestedSearchSkeletonDefault from "SuggestedSearchSkeleton" /* 19580 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
@@ -202,11 +202,11 @@ function renderItem(item) {
 }
 get_ActivityIndicator = fn(17);
 ({ View: closure_4, StyleSheet: hasOwnProperty } = get_ActivityIndicator);
-const SearchConstants = fn(8995);
+const SearchConstants = fn(8998);
 ({ SearchHistoryItemTypes: closure_6, SearchListItemTypes: metroImportDefault } = SearchConstants);
 const jsxProd = fn(21);
 ({ jsx: closure_8, jsxs: closure_9 } = jsxProd);
-const createStyles = fn(5151);
+const createStyles = fn(5154);
 let closure_10 = createStyles.createStyles({ container: { flex: 1 } });
 const size = fn(2);
 const result = size.fileFinishedImporting("modules/search/native/components/list/SearchList.tsx");
@@ -271,7 +271,7 @@ export default noop.memo(function SearchList(arg0) {
   obj4.ItemSeparatorComponent = ItemSeparatorComponent;
   obj4.numColumns = numColumns;
   obj4.viewabilityConfigCallbackPairs = viewabilityConfigCallbackPairs;
-  items1[1] = React5(_mod7526.AnimatedFlashList, obj4);
+  items1[1] = React5(_mod7529.AnimatedFlashList, obj4);
   obj.children = items1;
   return React6(React4, obj);
 });

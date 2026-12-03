@@ -1,16 +1,16 @@
-// === Module 13455: ContactSyncError ===
+// === Module 13451: ContactSyncError ===
 
-// Module 13455 (ContactSyncError)
-import _mod1656 from "module_1656" /* 1656 */;
-import Text_Text from "Text/Text" /* 5670 */;
-import timing_timing from "timing/timing" /* 5696 */;
+// Module 13451 (ContactSyncError)
+import _mod1657 from "module_1657" /* 1657 */;
+import Text_Text from "Text/Text" /* 5672 */;
+import timing_timing from "timing/timing" /* 5698 */;
 import noop from "module_19" /* 19 */;
 
-const _modDef1656 = _mod1656;
+const _modDef1657 = _mod1657;
 
 require = fn;
 const jsx = fn(21).jsx;
-const createStyles = fn(5151);
+const createStyles = fn(5154);
 let closure_4 = createStyles.createStyles({ container: { justifyContent: "center" }, error: { paddingHorizontal: 16, textAlign: "center" } });
 let closure_5 = { code: "(function ContactSyncErrorTsx1(){let[withTiming,hasError,ERROR_HEIGHT]=this.__closure;return{height:withTiming(hasError?ERROR_HEIGHT:0)};})" };
 const size = fn(2);
@@ -42,9 +42,9 @@ export default function ContactSyncError(error) {
   ContactSyncErrorTsx1.__closure = items1;
   ContactSyncErrorTsx1.__workletHash = 13817117600464;
   ContactSyncErrorTsx1.__initData = tmp5;
-  const animatedStyle = _mod1656.useAnimatedStyle(ContactSyncErrorTsx1);
+  const animatedStyle = _mod1657.useAnimatedStyle(ContactSyncErrorTsx1);
   const obj2 = { style: null, children: jsx(Text_Text.Text, { variant: "body-sm/medium", color: "text-feedback-critical", style: tmp.error, children: error }) };
   const items2 = [tmp.container, error.style, animatedStyle];
   obj2.style = items2;
-  return jsx(_modDef1656.View, { style: null, children: jsx(Text_Text.Text, { variant: "body-sm/medium", color: "text-feedback-critical", style: tmp.error, children: error }) });
+  return jsx(_modDef1657.View, { style: null, children: jsx(Text_Text.Text, { variant: "body-sm/medium", color: "text-feedback-critical", style: tmp.error, children: error }) });
 };

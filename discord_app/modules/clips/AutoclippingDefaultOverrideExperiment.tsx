@@ -1,7 +1,7 @@
-// === Module 15645: AutoclippingDefaultOverrideExperiment ===
+// === Module 15700: AutoclippingDefaultOverrideExperiment ===
 
-// Module 15645 (AutoclippingDefaultOverrideExperiment)
-import ApexExperiment from "ApexExperiment" /* 1452 */;
+// Module 15700 (AutoclippingDefaultOverrideExperiment)
+import ApexExperiment from "ApexExperiment" /* 1453 */;
 import size from "module_2" /* 2 */;
 
 const obj = { kind: "user", name: "2026-07-autoclipping-default-override", defaultConfig: { enabled: false }, variations: null };

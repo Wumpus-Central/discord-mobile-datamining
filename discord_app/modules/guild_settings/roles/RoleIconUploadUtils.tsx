@@ -1,7 +1,7 @@
-// === Module 20314: RoleIconUploadUtils ===
+// === Module 20684: RoleIconUploadUtils ===
 
-// Module 20314 (RoleIconUploadUtils)
-import AvatarUtils from "AvatarUtils" /* 1414 */;
+// Module 20684 (RoleIconUploadUtils)
+import AvatarUtils from "AvatarUtils" /* 1415 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 
 require = fn;

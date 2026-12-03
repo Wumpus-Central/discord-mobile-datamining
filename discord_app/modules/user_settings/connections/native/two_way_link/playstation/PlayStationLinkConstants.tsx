@@ -1,6 +1,6 @@
-// === Module 7849: PlayStationLinkConstants ===
+// === Module 7853: PlayStationLinkConstants ===
 
-// Module 7849 (PlayStationLinkConstants)
+// Module 7853 (PlayStationLinkConstants)
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/user_settings/connections/native/two_way_link/playstation/PlayStationLinkConstants.tsx");

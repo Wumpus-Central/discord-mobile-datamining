@@ -1,9 +1,9 @@
-// === Module 17634: SparklesIcon ===
+// === Module 17691: SparklesIcon ===
 
-// Module 17634 (SparklesIcon)
+// Module 17691 (SparklesIcon)
 import nativeDefault from "native" /* 575 */;
-import BaseIconImage from "BaseIconImage" /* 5863 */;
-import _mod17635 from "module_17635" /* 17635 */;
+import BaseIconImage from "BaseIconImage" /* 5865 */;
+import _mod17692 from "module_17692" /* 17692 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
@@ -18,5 +18,5 @@ export function SparklesIcon(color) {
   }
   const merged = Object.assign(color, Object.assign({ style: 0, color: 0 }));
   const merged1 = Object.assign(merged);
-  return jsx(BaseIconImage.BaseIconImage, { source: _mod17635, color: INTERACTIVE_ICON_DEFAULT, style: color.style });
+  return jsx(BaseIconImage.BaseIconImage, { source: _mod17692, color: INTERACTIVE_ICON_DEFAULT, style: color.style });
 }

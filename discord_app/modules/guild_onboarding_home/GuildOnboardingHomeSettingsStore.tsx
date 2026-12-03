@@ -1,6 +1,6 @@
-// === Module 7665: GuildOnboardingHomeSettingsStore ===
+// === Module 7668: GuildOnboardingHomeSettingsStore ===
 
-// Module 7665 (GuildOnboardingHomeSettingsStore)
+// Module 7668 (GuildOnboardingHomeSettingsStore)
 import initializeDefault from "initialize" /* 504 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
 

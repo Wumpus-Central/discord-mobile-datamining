@@ -1,9 +1,9 @@
-// === Module 5711: useGuildIdForChannelRoute ===
+// === Module 5713: useGuildIdForChannelRoute ===
 
-// Module 5711 (useGuildIdForChannelRoute)
+// Module 5713 (useGuildIdForChannelRoute)
 import initialize from "initialize" /* 504 */;
-import FavoriteStore from "FavoriteStore" /* 5003 */;
-import SelectedGuildStore from "SelectedGuildStore" /* 5184 */;
+import FavoriteStore from "FavoriteStore" /* 5006 */;
+import SelectedGuildStore from "SelectedGuildStore" /* 5187 */;
 
 require = fn;
 const FAVORITES = fn(1071).FAVORITES;

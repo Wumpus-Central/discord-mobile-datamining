@@ -1,18 +1,18 @@
-// === Module 14624: createConjureProjectLinkEmbed ===
+// === Module 14659: createConjureProjectLinkEmbed ===
 
-// Module 14624 (createConjureProjectLinkEmbed)
+// Module 14659 (createConjureProjectLinkEmbed)
 import _mod17 from "module_17" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1112 */;
-import _modDef4353 from "module_4353" /* 4353 */;
-import getEmbedThemeColorsDefault from "getEmbedThemeColors" /* 8335 */;
-import resolveMessageContentColorsDefault from "resolveMessageContentColors" /* 8354 */;
-import conjureDefaultAppIcon2 from "conjureDefaultAppIcon" /* 11553 */;
-import conjureProjectLinkCard2 from "conjureProjectLinkCard" /* 11651 */;
-import conjureSharedProjectSurfaces from "conjureSharedProjectSurfaces" /* 11652 */;
-import CodedLinksConstants from "CodedLinksConstants" /* 12691 */;
-import CodedLinksTypes from "CodedLinksTypes" /* 12693 */;
-import createStyles from "createStyles" /* 5151 */;
+import _modDef4356 from "module_4356" /* 4356 */;
+import getEmbedThemeColorsDefault from "getEmbedThemeColors" /* 8339 */;
+import conjureDefaultAppIcon2 from "conjureDefaultAppIcon" /* 11555 */;
+import conjureProjectLinkCard2 from "conjureProjectLinkCard" /* 11653 */;
+import conjureSharedProjectSurfaces from "conjureSharedProjectSurfaces" /* 11654 */;
+import conjureProjectLinkExpansion from "conjureProjectLinkExpansion" /* 11657 */;
+import CodedLinksConstants from "CodedLinksConstants" /* 12684 */;
+import CodedLinksTypes from "CodedLinksTypes" /* 12686 */;
+import createStyles from "createStyles" /* 5154 */;
 import size from "module_2" /* 2 */;
 
 const processColor = _mod17.processColor;
@@ -20,8 +20,8 @@ const CodedLinkExtendedType = CodedLinksConstants.CodedLinkExtendedType;
 let closure_5 = createStyles.createNativeStyleProperties({ titleColor: nativeDefault.colors.TEXT_STRONG, bodyTextColor: nativeDefault.colors.TEXT_SUBTLE, headerColor: nativeDefault.colors.TEXT_MUTED, coverBackgroundColor: nativeDefault.colors.BACKGROUND_SURFACE_HIGHEST, tagBackgroundColor: nativeDefault.colors.BACKGROUND_MOD_SUBTLE, tagCoverBackgroundColor: nativeDefault.colors.BACKGROUND_SURFACE_HIGH, tagTextColor: nativeDefault.colors.TEXT_DEFAULT });
 const result = size.fileFinishedImporting("modules/conjure/share/native/createConjureProjectLinkEmbed.tsx");
 
-export default function createConjureProjectLinkEmbed(applicationId, ticket, theme, memo2) {
-  const conjureProjectLinkCard = conjureProjectLinkCard2.readConjureProjectLinkCard(applicationId, ticket, memo2);
+export default function createConjureProjectLinkEmbed(applicationId, ticket, theme, channelId, id) {
+  const conjureProjectLinkCard = conjureProjectLinkCard2.readConjureProjectLinkCard(applicationId, ticket, channelId);
   if (null == conjureProjectLinkCard) {
     return null;
   } else {
@@ -29,27 +29,29 @@ export default function createConjureProjectLinkEmbed(applicationId, ticket, the
     if (!tmp4) {
       tmp4 = "expired" === conjureProjectLinkCard.type;
     }
+    const tmp7 = closure_5(theme);
     const obj2 = {};
     const merged = Object.assign(getEmbedThemeColorsDefault(theme).baseColors);
-    const merged1 = Object.assign(closure_5(theme));
+    const merged1 = Object.assign(tmp7);
     obj2.extendedType = CodedLinkExtendedType.CONJURE_PROJECT_EMBED;
     obj2.type = null;
     obj2.headerText = null;
     obj2.applicationId = applicationId;
-    obj2.embedCanBeTapped = !tmp4;
+    obj2.embedCanBeTapped = false;
     if (tmp4) {
-      const intl7 = util.intl;
+      const intl5 = util.intl;
       if ("expired" === conjureProjectLinkCard.type) {
-        let mQma36 = _modDef4353.wahvH2;
+        let mQma36 = _modDef4356.wahvH2;
       } else {
-        mQma36 = _modDef4353.mQma36;
+        mQma36 = _modDef4356.mQma36;
       }
-      const stringResult = intl7.string(mQma36);
+      const stringResult = intl5.string(mQma36);
       const obj3 = {};
       const merged2 = Object.assign(obj2);
       obj3.displayType = CodedLinksTypes.ConjureProjectEmbedDisplayType.NO_ACCESS;
       obj3.title = null;
       obj3.description = null;
+      obj3.descriptionExpanded = false;
       obj3.creatorContent = null;
       obj3.creatorAvatarUrl = null;
       obj3.projectTypes = [];
@@ -59,8 +61,6 @@ export default function createConjureProjectLinkEmbed(applicationId, ticket, the
       obj3.coverUrl = null;
       obj3.installLabel = null;
       obj3.remixLabel = null;
-      obj3.coverAction = null;
-      obj3.coverActionLabel = null;
       obj3.accessibilityLabel = stringResult;
       return obj3;
     } else {
@@ -76,73 +76,72 @@ export default function createConjureProjectLinkEmbed(applicationId, ticket, the
       if (str3 == null) {
         str3 = "";
       }
-      let canRemix = tmp14;
+      let tmp16 = null;
       if ("ready" === conjureProjectLinkCard.type) {
-        canRemix = conjureProjectLinkCard.canRemix;
-      }
-      let coverAction = null;
-      if ("ready" === conjureProjectLinkCard.type) {
-        coverAction = conjureProjectLinkCard.coverAction;
-      }
-      let creator = null;
-      if ("ready" === conjureProjectLinkCard.type) {
-        creator = conjureProjectLinkCard.creator;
+        tmp16 = conjureProjectLinkCard;
       }
       const obj4 = {};
       const merged3 = Object.assign(obj2);
-      const ConjureProjectEmbedDisplayType = CodedLinksTypes.ConjureProjectEmbedDisplayType;
-      obj4.displayType = "ready" === conjureProjectLinkCard.type ? ConjureProjectEmbedDisplayType.READY : ConjureProjectEmbedDisplayType.INFO_ONLY;
+      if (null != tmp16) {
+        let INFO_ONLY = CodedLinksTypes.ConjureProjectEmbedDisplayType.READY;
+      } else {
+        INFO_ONLY = CodedLinksTypes.ConjureProjectEmbedDisplayType.INFO_ONLY;
+      }
+      obj4.displayType = INFO_ONLY;
       obj4.title = application.name;
       let tmp20 = null;
       if ("" !== str3) {
         tmp20 = str3;
       }
       obj4.description = tmp20;
+      obj4.descriptionExpanded = conjureProjectLinkExpansion.isConjureProjectLinkDescriptionExpanded(id, applicationId);
+      let creatorName;
+      if (tmp16 != null) {
+        creatorName = tmp16.creatorName;
+      }
       let formatToPartsResult = null;
-      if (null != creator) {
+      if (null != creatorName) {
         const intl = util.intl;
-        const obj5 = { name: creator.name, nameOnClick: null };
-        const obj6 = {};
-        const merged4 = Object.assign(creator.onClick);
-        let defaultUsernameColor = creator.onClick.linkColor;
-        if (defaultUsernameColor == null) {
-          defaultUsernameColor = resolveMessageContentColorsDefault(theme).defaultUsernameColor;
-        }
-        obj6.linkColor = defaultUsernameColor;
+        const obj5 = { name: tmp16.creatorName, nameOnClick: null };
+        const obj6 = { action: "bindUserMenu", userId: tmp16.ownerId, linkColor: tmp7.titleColor, roleColor: null, roleColors: null, shouldShowRoleDot: false, messageChannelId: channelId.channelId, fontId: null };
         obj5.nameOnClick = obj6;
-        formatToPartsResult = intl.formatToParts(_modDef4353.dMdop9, obj5);
+        formatToPartsResult = intl.formatToParts(_modDef4356.dMdop9, obj5);
       }
       obj4.creatorContent = formatToPartsResult;
-      let creatorAvatarUrl = null;
-      if ("ready" === conjureProjectLinkCard.type) {
-        creatorAvatarUrl = conjureProjectLinkCard.creatorAvatarUrl;
+      let creatorAvatarUrl;
+      if (tmp16 != null) {
+        creatorAvatarUrl = tmp16.creatorAvatarUrl;
+      }
+      if (creatorAvatarUrl == null) {
+        creatorAvatarUrl = null;
       }
       obj4.creatorAvatarUrl = creatorAvatarUrl;
-      if ("ready" === conjureProjectLinkCard.type) {
-        const projectTypes = conjureProjectLinkCard.projectTypes;
-        let mapped = projectTypes.map((type) => {
-          const obj = { type, label: conjureSharedProjectSurfaces.conjureSharedProjectTypeLabel(type) };
-          return obj;
-        });
-      } else {
-        mapped = [];
+      let projectTypes;
+      if (tmp16 != null) {
+        projectTypes = tmp16.projectTypes;
       }
-      obj4.projectTypes = mapped;
+      if (projectTypes == null) {
+        projectTypes = [];
+      }
+      obj4.projectTypes = projectTypes.map((type) => {
+        const obj = { type, label: conjureSharedProjectSurfaces.conjureSharedProjectTypeLabel(type) };
+        return obj;
+      });
       let stringResult1 = null;
-      if ("ready" !== conjureProjectLinkCard.type) {
+      if (null == tmp16) {
         const intl2 = util.intl;
-        stringResult1 = intl2.string(_modDef4353["2DSRxV"]);
+        stringResult1 = intl2.string(_modDef4356["2DSRxV"]);
       }
       obj4.noticeText = stringResult1;
       obj4.iconUrl = iconURL;
       let tmp26 = null;
       if (null == iconURL) {
         ({ id, name } = application);
-        const tmpResult = conjureDefaultAppIcon2;
-        const conjureDefaultAppIcon = tmpResult.getConjureDefaultAppIcon(id, name);
+        const tmpResult2 = conjureDefaultAppIcon2;
+        const conjureDefaultAppIcon = tmpResult2.getConjureDefaultAppIcon(id, name);
         ({ color, character } = conjureDefaultAppIcon);
         const internal = nativeDefault.internal;
-        const conjureDefaultAppIconColors = tmpResult.getConjureDefaultAppIconColors(color, internal.resolveSemanticColor(theme, nativeDefault.colors.BACKGROUND_BASE_LOWER));
+        const conjureDefaultAppIconColors = tmpResult2.getConjureDefaultAppIconColors(color, internal.resolveSemanticColor(theme, nativeDefault.colors.BACKGROUND_BASE_LOWER));
         const obj7 = { character, backgroundColor: null, foregroundColor: null };
         let tmp30 = processColor(conjureDefaultAppIconColors.backgroundColor);
         if (tmp30 == null) {
@@ -162,28 +161,27 @@ export default function createConjureProjectLinkEmbed(applicationId, ticket, the
         coverImageURL = null;
       }
       obj4.coverUrl = coverImageURL;
+      let canRemix;
+      if (tmp16 != null) {
+        canRemix = tmp16.canRemix;
+      }
       let stringResult2 = null;
-      if (canRemix) {
+      if (true === canRemix) {
         const intl3 = util.intl;
-        stringResult2 = intl3.string(_modDef4353.XWgAfc);
+        stringResult2 = intl3.string(_modDef4356.XWgAfc);
       }
       obj4.installLabel = stringResult2;
-      obj4.remixLabel = null;
-      obj4.coverAction = coverAction;
-      if ("launch" === coverAction) {
-        const intl5 = util.intl;
-        let stringResult3 = intl5.string(_modDef4353["1cF7L4"]);
-      } else {
-        stringResult3 = null;
-        if ("open" === coverAction) {
-          const intl4 = util.intl;
-          stringResult3 = intl4.string(util.t["3xjX0U"]);
-        }
+      let canMakeYourOwn;
+      if (tmp16 != null) {
+        canMakeYourOwn = tmp16.canMakeYourOwn;
       }
-      obj4.coverActionLabel = stringResult3;
-      const intl6 = util.intl;
-      const obj8 = { name: application.name };
-      obj4.accessibilityLabel = intl6.formatToPlainString(_modDef4353.c8DqSD, obj8);
+      let stringResult3 = null;
+      if (true === canMakeYourOwn) {
+        const intl4 = util.intl;
+        stringResult3 = intl4.string(_modDef4356.ORN9V2);
+      }
+      obj4.remixLabel = stringResult3;
+      obj4.accessibilityLabel = application.name;
       return obj4;
     }
   }

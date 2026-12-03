@@ -2,15 +2,15 @@
 
 // Module 10275 (GiftingBadgesUtils)
 import util from "util" /* 1112 */;
-import _modDef2998 from "module_2998" /* 2998 */;
-import BadgeId from "BadgeId" /* 8675 */;
-import BadgeDirectoryActionCreators from "BadgeDirectoryActionCreators" /* 8796 */;
+import _modDef2999 from "module_2999" /* 2999 */;
+import BadgeId from "BadgeId" /* 8678 */;
+import BadgeDirectoryActionCreators from "BadgeDirectoryActionCreators" /* 8799 */;
 import noop from "module_19" /* 19 */;
-import BadgeDirectoryStore from "BadgeDirectoryStore" /* 8791 */;
+import BadgeDirectoryStore from "BadgeDirectoryStore" /* 8794 */;
 import UserStore from "UserStore" /* 1388 */;
 
 require = fn;
-let closure_5 = fn(8791).getSingleRequirementThreshold;
+let closure_5 = fn(8794).getSingleRequirementThreshold;
 const size = fn(2);
 let result = size.fileFinishedImporting("modules/premium/gifting/GiftingBadgesUtils.tsx");
 
@@ -24,7 +24,7 @@ export function getGiftingBadgeAccessibilityLabel(name) {
     str = "";
   }
   const intl = util.intl;
-  return "" + str + ", " + intl.formatToPlainString(_modDef2998.qvx9E4, { count });
+  return "" + str + ", " + intl.formatToPlainString(_modDef2999.qvx9E4, { count });
 }
 export function getGiftingBadgeProgressPercent(badgeProgress, currentTier, nextTier) {
   const tmp = closure_5(currentTier);
@@ -81,8 +81,8 @@ export function useIsEligibleToShowGiftingBadgeCoachmark() {
     return flag;
   });
   const obj2 = stateFromStores(504);
-  const result = stateFromStores(5183).useIsDismissibleContentDismissed_UNSAFE(stateFromStores(4984).DismissibleContent.NEW_GIFTING_BADGES_COACHMARK);
-  const obj3 = stateFromStores(5183);
+  const result = stateFromStores(5186).useIsDismissibleContentDismissed_UNSAFE(stateFromStores(4987).DismissibleContent.NEW_GIFTING_BADGES_COACHMARK);
+  const obj3 = stateFromStores(5186);
   const items1 = [BadgeDirectoryStore];
   let tmp4 = !result;
   const stateFromStores1 = stateFromStores(504).useStateFromStores(items1, () => badgeById.getBadgeById(stateFromStores(dependencyMap[8]).BadgeId.GIFTING));

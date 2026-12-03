@@ -1,9 +1,9 @@
-// === Module 9414: useGameAnnouncements ===
+// === Module 9417: useGameAnnouncements ===
 
-// Module 9414 (useGameAnnouncements)
+// Module 9417 (useGameAnnouncements)
 import _mod19 from "module_19" /* 19 */;
-import GameProfileHttpUtils from "GameProfileHttpUtils" /* 9415 */;
-import GameProfileStore from "GameProfileStore" /* 9294 */;
+import GameProfileHttpUtils from "GameProfileHttpUtils" /* 9418 */;
+import GameProfileStore from "GameProfileStore" /* 9297 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;

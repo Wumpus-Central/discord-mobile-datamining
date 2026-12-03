@@ -1,10 +1,10 @@
-// === Module 9697: Channels ===
+// === Module 9699: Channels ===
 
-// Module 9697 (Channels)
-import ChannelRecord from "ChannelRecord" /* 5004 */;
-import DatabaseDaosDefault from "DatabaseDaos" /* 5029 */;
+// Module 9699 (Channels)
+import ChannelRecord from "ChannelRecord" /* 5007 */;
+import DatabaseDaosDefault from "DatabaseDaos" /* 5032 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
-import ChannelStore from "ChannelStore" /* 5000 */;
+import ChannelStore from "ChannelStore" /* 5003 */;
 import size from "module_2" /* 2 */;
 
 let closure_2 = ChannelRecord.createChannelRecordFromServer;

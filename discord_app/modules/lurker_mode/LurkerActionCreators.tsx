@@ -1,10 +1,10 @@
-// === Module 14798: LurkerActionCreators ===
+// === Module 14841: LurkerActionCreators ===
 
-// Module 14798 (LurkerActionCreators)
+// Module 14841 (LurkerActionCreators)
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
-import RTCConnectionStore from "RTCConnectionStore" /* 5361 */;
-import LurkingStore from "LurkingStore" /* 5084 */;
+import RTCConnectionStore from "RTCConnectionStore" /* 5364 */;
+import LurkingStore from "LurkingStore" /* 5087 */;
 
 const require = fn;
 function stopLurkingAll() {
@@ -31,7 +31,7 @@ let closure_8 = async function _stopLurkingAll() {
         const obj3 = { value, done: true };
         return obj3;
       } else {
-        return { value: "JSON", done: "JSON" };
+        return { value: "JSON", done: null };
       }
     } else {
       try {
@@ -110,7 +110,7 @@ let closure_8 = async function _stopLurkingAll() {
           return obj;
         }
         c1 = 3;
-        return { value: "JSON", done: "JSON" };
+        return { value: "JSON", done: null };
       } catch (tmp13) {
         c1 = tmp;
         throw tmp13;

@@ -1,27 +1,27 @@
-// === Module 13581: ChannelNavbar ===
+// === Module 13577: ChannelNavbar ===
 
-// Module 13581 (ChannelNavbar)
+// Module 13577 (ChannelNavbar)
 import initialize from "initialize" /* 504 */;
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1112 */;
 import native from "native" /* 1187 */;
-import dismissible_content from "dismissible_content" /* 4984 */;
-import DismissibleContentUnsafeUtils from "DismissibleContentUnsafeUtils" /* 5183 */;
-import UserUtilsDefault from "UserUtils" /* 5207 */;
-import Text_Text from "Text/Text" /* 5670 */;
-import useChannelName from "useChannelName" /* 5766 */;
-import utils_ChannelUtils from "utils/ChannelUtils" /* 6655 */;
-import Pressables from "Pressables" /* 6765 */;
-import isStreamingDefault from "isStreaming" /* 8788 */;
+import dismissible_content from "dismissible_content" /* 4987 */;
+import DismissibleContentUnsafeUtils from "DismissibleContentUnsafeUtils" /* 5186 */;
+import UserUtilsDefault from "UserUtils" /* 5210 */;
+import Text_Text from "Text/Text" /* 5672 */;
+import useChannelName from "useChannelName" /* 5768 */;
+import utils_ChannelUtils from "utils/ChannelUtils" /* 6658 */;
+import Pressables from "Pressables" /* 6768 */;
+import isStreamingDefault from "isStreaming" /* 8791 */;
 import ActivityStatusDefault from "ActivityStatus" /* 10402 */;
 import noop from "module_19" /* 19 */;
-import GatewayConnectionStore from "GatewayConnectionStore" /* 5724 */;
-import ChannelStore from "ChannelStore" /* 5000 */;
-import GuildStore from "GuildStore" /* 5022 */;
-import PresenceStore from "PresenceStore" /* 5535 */;
-import RelationshipStore from "RelationshipStore" /* 5093 */;
+import GatewayConnectionStore from "GatewayConnectionStore" /* 5726 */;
+import ChannelStore from "ChannelStore" /* 5003 */;
+import GuildStore from "GuildStore" /* 5025 */;
+import PresenceStore from "PresenceStore" /* 5537 */;
+import RelationshipStore from "RelationshipStore" /* 5096 */;
 import UserStore from "UserStore" /* 1388 */;
-import TextStyles from "TextStyles" /* 5754 */;
+import TextStyles from "TextStyles" /* 5756 */;
 
 require = fn;
 function ChannelTitleContent(arg0) {
@@ -99,15 +99,15 @@ function ConnectedStatus(style) {
   return closure_16(userId(1187).Status, { isMobileOnline, isVROnline, status, streaming, size: userId(1187).StatusSizes.SMALL, style: style.style });
 }
 const View = fn(17).View;
-const THREAD_CHANNEL_TYPES = fn(5004).THREAD_CHANNEL_TYPES;
+const THREAD_CHANNEL_TYPES = fn(5007).THREAD_CHANNEL_TYPES;
 const Constants = fn(1071);
 ({ ChannelTypes: closure_12, Fonts } = Constants);
-const StaticChannelRoute = fn(5007).StaticChannelRoute;
-const DismissibleContentConstants = fn(4997);
+const StaticChannelRoute = fn(5010).StaticChannelRoute;
+const DismissibleContentConstants = fn(5000);
 ({ ContentDismissActionType: closure_14, DismissibleContentGroupName: closure_15 } = DismissibleContentConstants);
 const jsxProd = fn(21);
 ({ jsx: closure_16, jsxs: closure_17 } = jsxProd);
-const createStyles = fn(5151);
+const createStyles = fn(5154);
 let obj = { navbarTitleContainer: { height: "100%", flex: 1, flexDirection: "row", alignItems: "center" }, navbarTitlePrimaryText: null, navbarTitleSecondaryText: null, channelIcon: null, channelIconColor: null, homeIcon: null, premiumIcon: null, status: null, channelTextContainer: null, channelNameContainer: null, channelName: null, flexRow: null };
 let obj3 = {};
 const merged = Object.assign(TextStyles(Fonts.DISPLAY_SEMIBOLD, nativeDefault.colors.MOBILE_TEXT_HEADING_PRIMARY, 18));
@@ -420,11 +420,11 @@ export function ChannelButtons(buttons) {
       obj.disabled = disabled;
       obj.style = style;
       obj.children = children;
-      const children1 = [closure_16(closure_1(12296), obj), ];
+      const children1 = [closure_16(closure_1(12288), obj), ];
       let tmp3Result = null;
       if (hasActivitiesPrivateChannelTooltip) {
         const obj2 = { contentTypes: null, groupName: null, children: null };
-        const items1 = [onPress(4984).DismissibleContent.ACTIVITY_GDM_CALL_TOOLTIP];
+        const items1 = [onPress(4987).DismissibleContent.ACTIVITY_GDM_CALL_TOOLTIP];
         obj2.contentTypes = items1;
         obj2.groupName = constants2.CHANNEL_HEADER_CALL_BUTTON_TOOLTIPS;
         obj2.children = function children(markAsDismissed) {
@@ -440,8 +440,8 @@ export function ChannelButtons(buttons) {
           }
           return tmp2;
         };
-        tmp3Result = closure_16(closure_1(11223), obj2);
-        const tmp4Result = closure_1(11223);
+        tmp3Result = closure_16(closure_1(11227), obj2);
+        const tmp4Result = closure_1(11227);
       }
       children1[1] = tmp3Result;
       return closure_17(closure_4, { children: children1 }, index);

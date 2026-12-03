@@ -1,6 +1,6 @@
-// === Module 5174: shared/Colors ===
+// === Module 5177: shared/Colors ===
 
-// Module 5174 (shared/Colors)
+// Module 5177 (shared/Colors)
 import _modDef671 from "module_671" /* 671 */;
 import _slicedToArray from "module_32" /* 32 */;
 

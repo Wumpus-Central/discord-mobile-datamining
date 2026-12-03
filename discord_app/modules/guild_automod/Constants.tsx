@@ -1,9 +1,9 @@
-// === Module 12279: Constants ===
+// === Module 12271: Constants ===
 
-// Module 12279 (Constants)
-import AutomodTriggerType from "AutomodTriggerType" /* 12280 */;
-import AutomodEventType from "AutomodEventType" /* 12281 */;
-import AutomodActionType from "AutomodActionType" /* 12282 */;
+// Module 12271 (Constants)
+import AutomodTriggerType from "AutomodTriggerType" /* 12272 */;
+import AutomodEventType from "AutomodEventType" /* 12273 */;
+import AutomodActionType from "AutomodActionType" /* 12274 */;
 import size from "module_2" /* 2 */;
 
 const items = [AutomodTriggerType.AutomodTriggerType.USER_PROFILE, AutomodTriggerType.AutomodTriggerType.SERVER_POLICY, AutomodTriggerType.AutomodTriggerType.MENTION_SPAM, AutomodTriggerType.AutomodTriggerType.ML_SPAM, AutomodTriggerType.AutomodTriggerType.DEFAULT_KEYWORD_LIST, AutomodTriggerType.AutomodTriggerType.KEYWORD];

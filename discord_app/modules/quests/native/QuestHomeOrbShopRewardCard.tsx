@@ -1,10 +1,10 @@
-// === Module 16779: QuestHomeOrbShopRewardCard ===
+// === Module 16836: QuestHomeOrbShopRewardCard ===
 
-// Module 16779 (QuestHomeOrbShopRewardCard)
+// Module 16836 (QuestHomeOrbShopRewardCard)
 import nativeDefault from "native" /* 575 */;
-import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5579 */;
-import CollectiblesProductUtils from "CollectiblesProductUtils" /* 8251 */;
-import openProductDetailsActionSheet from "openProductDetailsActionSheet" /* 8615 */;
+import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5581 */;
+import CollectiblesProductUtils from "CollectiblesProductUtils" /* 8255 */;
+import openProductDetailsActionSheet from "openProductDetailsActionSheet" /* 8618 */;
 import noop from "module_19" /* 19 */;
 import UserStore from "UserStore" /* 1388 */;
 
@@ -14,7 +14,7 @@ get_ActivityIndicator = fn(17);
 const ShopCtaEnum = fn(1073).ShopCtaEnum;
 const jsxProd = fn(21);
 ({ jsx: metroImportDefault, Fragment: closure_8, jsxs: closure_9 } = jsxProd);
-const createStyles = fn(5151);
+const createStyles = fn(5154);
 let obj2 = { card: { overflow: "hidden", backgroundColor: nativeDefault.colors.BACKGROUND_BASE_LOW, borderWidth: 1, borderColor: nativeDefault.colors.BORDER_SUBTLE, borderRadius: nativeDefault.radii.sm, position: "relative" }, assetTile: null };
 const merged = Object.assign(StyleSheet.absoluteFillObject);
 obj2.assetTile = {};

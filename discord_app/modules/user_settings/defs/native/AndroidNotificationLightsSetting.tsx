@@ -1,14 +1,14 @@
-// === Module 17299: AndroidNotificationLightsSetting ===
+// === Module 17356: AndroidNotificationLightsSetting ===
 
-// Module 17299 (AndroidNotificationLightsSetting)
+// Module 17356 (AndroidNotificationLightsSetting)
 import util from "util" /* 1112 */;
 import PlatformUtils from "PlatformUtils" /* 1380 */;
-import _modDef3285 from "module_3285" /* 3285 */;
-import SettingsConstants from "SettingsConstants" /* 8375 */;
-import SettingsNotificationUtils from "SettingsNotificationUtils" /* 17281 */;
-import MobileNotifSettings from "MobileNotifSettings" /* 17285 */;
-import AndroidNotificationSettingsStore from "AndroidNotificationSettingsStore" /* 17279 */;
-import SettingBuilders_mod from "SettingBuilders" /* 11617 */;
+import _modDef3288 from "module_3288" /* 3288 */;
+import SettingsConstants from "SettingsConstants" /* 8379 */;
+import SettingsNotificationUtils from "SettingsNotificationUtils" /* 17338 */;
+import MobileNotifSettings from "MobileNotifSettings" /* 17342 */;
+import AndroidNotificationSettingsStore from "AndroidNotificationSettingsStore" /* 17336 */;
+import SettingBuilders_mod from "SettingBuilders" /* 11619 */;
 import size from "module_2" /* 2 */;
 
 ({ useAndroidNotificationLightsEnabled: c3, setAndroidNotificationLightsEnabled } = AndroidNotificationSettingsStore);
@@ -52,7 +52,7 @@ const obj3 = {};
 const merged1 = Object.assign(obj);
 obj3.useTitle = function useTitle() {
   const intl = util.intl;
-  return intl.string(_modDef3285.ndEta2);
+  return intl.string(_modDef3288.ndEta2);
 };
 obj3.parent = MobileNotifSettings.MobileNotifSettings.NOTIFICATIONS_REDESIGN;
 obj3.usePredicate = function usePredicate() {

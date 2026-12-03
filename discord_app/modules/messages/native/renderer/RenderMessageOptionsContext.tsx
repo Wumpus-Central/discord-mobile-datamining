@@ -1,6 +1,6 @@
-// === Module 8306: RenderMessageOptionsContext ===
+// === Module 8310: RenderMessageOptionsContext ===
 
-// Module 8306 (RenderMessageOptionsContext)
+// Module 8310 (RenderMessageOptionsContext)
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/messages/native/renderer/RenderMessageOptionsContext.tsx");

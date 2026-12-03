@@ -1,16 +1,16 @@
-// === Module 19848: AgeAssuranceGateModal ===
+// === Module 20218: AgeAssuranceGateModal ===
 
-// Module 19848 (AgeAssuranceGateModal)
+// Module 20218 (AgeAssuranceGateModal)
 import discord_common_AnalyticsUtils from "discord_common/AnalyticsUtils" /* 1265 */;
-import AgeGateModalActionCreators from "AgeGateModalActionCreators" /* 5817 */;
-import NavigatorHeader from "NavigatorHeader" /* 6784 */;
-import ageGateNavigationCallbacks from "ageGateNavigationCallbacks" /* 19850 */;
+import AgeGateModalActionCreators from "AgeGateModalActionCreators" /* 5819 */;
+import NavigatorHeader from "NavigatorHeader" /* 6787 */;
+import ageGateNavigationCallbacks from "ageGateNavigationCallbacks" /* 20220 */;
 import noop from "module_19" /* 19 */;
-import ChannelStore from "ChannelStore" /* 5000 */;
+import ChannelStore from "ChannelStore" /* 5003 */;
 
 require = fn;
 const AgeGateSource = fn(1096).AgeGateSource;
-let closure_6 = fn(19849).ExistingUserAgeGateScreens;
+let closure_6 = fn(20219).ExistingUserAgeGateScreens;
 const jsx = fn(21).jsx;
 const size = fn(2);
 const result = size.fileFinishedImporting("modules/age_gate/native/components/AgeAssuranceGateModal.tsx");
@@ -47,24 +47,24 @@ export default function AgeAssuranceGateModal(source) {
   obj2.screens = noop.useMemo(() => {
     let renderHeaderTitle = closure_3;
     let guild_id = stateFromStores;
-    let onReturnToSafety = ageGateNavigationCallbacks.generateOnBack(source);
-    if (onReturnToSafety == null) {
-      onReturnToSafety = () => {
+    let fn = ageGateNavigationCallbacks.generateOnBack(source);
+    if (fn == null) {
+      fn = () => {
 
       };
     }
     let obj2 = {};
     const obj3 = { fullscreen: true, headerLeft: null, impressionName: null, headerTitle: null, render: null };
-    obj3.headerLeft = NavigatorHeader.getHeaderBackButton(onReturnToSafety);
+    obj3.headerLeft = NavigatorHeader.getHeaderBackButton(fn);
     obj3.impressionName = discord_common_AnalyticsUtils.ImpressionNames.USER_AGE_GATE_VERIFY;
     obj3.headerTitle = ageGateNavigationCallbacks.renderHeaderTitle;
     obj3.render = function render() {
-      return jsx(channelId(stateFromStores[8]), { source });
+      return jsx(channelId(stateFromStores[8]), { source, onBack });
     };
     obj2[closure_6.AgeVerify] = obj3;
     const obj4 = { fullscreen: true, headerLeft: null, headerTitle: null, impressionName: null, render: null };
     const tmpResult = NavigatorHeader;
-    obj4.headerLeft = NavigatorHeader.getHeaderBackButton(onReturnToSafety);
+    obj4.headerLeft = NavigatorHeader.getHeaderBackButton(fn);
     if (renderHeaderTitle == null) {
       renderHeaderTitle = ageGateNavigationCallbacks.renderHeaderTitle;
     }
@@ -76,8 +76,8 @@ export default function AgeAssuranceGateModal(source) {
         guild_id = guild_id.guild_id;
       }
       if (null == guild_id) {
-        const obj2 = { source };
-        let tmp7 = jsx(channelId(stateFromStores[8]), { source });
+        const obj2 = { source, onBack: onReturnToSafety };
+        let tmp7 = jsx(channelId(stateFromStores[8]), { source, onBack: onReturnToSafety });
       } else {
         const obj = { guildId: null, channelId: null, onReturnToSafety: null, returnToSafety: false };
         ({ guild_id: obj.guildId, id: obj.channelId } = guild_id);

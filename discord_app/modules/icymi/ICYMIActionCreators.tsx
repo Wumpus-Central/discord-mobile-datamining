@@ -1,13 +1,13 @@
-// === Module 8883: ICYMIActionCreators ===
+// === Module 8886: ICYMIActionCreators ===
 
-// Module 8883 (ICYMIActionCreators)
+// Module 8886 (ICYMIActionCreators)
 import HTTPUtils from "HTTPUtils" /* 1286 */;
-import UserSettings from "UserSettings" /* 4976 */;
-import DiscoverRequestState from "DiscoverRequestState" /* 8880 */;
-import WaterwheelsDiscoverExperiment from "WaterwheelsDiscoverExperiment" /* 8881 */;
-import ICYMIExperiment from "ICYMIExperiment" /* 8886 */;
+import UserSettings from "UserSettings" /* 4979 */;
+import DiscoverRequestState from "DiscoverRequestState" /* 8883 */;
+import WaterwheelsDiscoverExperiment from "WaterwheelsDiscoverExperiment" /* 8884 */;
+import ICYMIExperiment from "ICYMIExperiment" /* 8889 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
-import InterestPickerSessionStore from "InterestPickerSessionStore" /* 8884 */;
+import InterestPickerSessionStore from "InterestPickerSessionStore" /* 8887 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
 import UserStore from "UserStore" /* 1388 */;
 import Dispatcher_mod from "Dispatcher" /* 572 */;
@@ -150,7 +150,7 @@ function fetchDiscoverDehydrated(arg0) {
         const obj3 = { value, done: true };
         return obj3;
       } else {
-        return { value: "JSON", done: "JSON" };
+        return { value: "JSON", done: null };
       }
     } else {
       try {
@@ -306,7 +306,7 @@ function fetchDiscoverDehydrated(arg0) {
                   const obj4 = picks2(572);
                 }
                 c9 = 3;
-                return { value: "JSON", done: "JSON" };
+                return { value: "JSON", done: null };
               }
             }
           } else if (arg0 === 1) {
@@ -396,9 +396,9 @@ function fetchDiscoverDehydrated(arg0) {
               c8 = 5;
               c9 = 1;
               const obj21 = {
-                value: closure_0(8885).withDiscoverRequestDeadline(closure_133_10, () => {
+                value: closure_0(8888).withDiscoverRequestDeadline(closure_133_10, () => {
                             const HTTP = closure_0(1286).HTTP;
-                            const request = { url: constants.GRAVITY_ITEMS_DEHYDRATED, query: closure_1_1.toString(), rejectWithError: false, failImmediatelyWhenRateLimited: true, signal, timeout: { deadline: closure_0(8885).DISCOVER_REQUEST_DEADLINE_MS } };
+                            const request = { url: constants.GRAVITY_ITEMS_DEHYDRATED, query: closure_1_1.toString(), rejectWithError: false, failImmediatelyWhenRateLimited: true, signal, timeout: { deadline: closure_0(8888).DISCOVER_REQUEST_DEADLINE_MS } };
                             return HTTP.get(request);
                           }),
                 done: false
@@ -431,7 +431,7 @@ function fetchDiscoverDehydrated(arg0) {
         const obj3 = { value, done: true };
         return obj3;
       } else {
-        return { value: "JSON", done: "JSON" };
+        return { value: "JSON", done: null };
       }
     } else {
       try {
@@ -774,7 +774,7 @@ export default {
           const obj2 = { value, done: true };
           return obj2;
         } else {
-          return { value: "JSON", done: "JSON" };
+          return { value: "JSON", done: null };
         }
       } else {
         try {
@@ -859,7 +859,7 @@ export default {
           const obj2 = { value, done: true };
           return obj2;
         } else {
-          return { value: "JSON", done: "JSON" };
+          return { value: "JSON", done: null };
         }
       } else {
         try {
@@ -901,11 +901,11 @@ export default {
                 }
                 closure_14 = {};
                 { picks: null }.picks = tmp3.getPicks();
-                const discoverRequestGuard = _null(8880).discoverRequestGuard;
-                discoverRequestGuard.observeGate(_null(8881).getWaterwheelsDiscoverEnabled("fetchDehydrated"));
-                const discoverRequestGuard2 = _null(8880).discoverRequestGuard;
+                const discoverRequestGuard = _null(8883).discoverRequestGuard;
+                discoverRequestGuard.observeGate(_null(8884).getWaterwheelsDiscoverEnabled("fetchDehydrated"));
+                const discoverRequestGuard2 = _null(8883).discoverRequestGuard;
                 discoverRequestGuard2.commitPicker();
-                const discoverRequestGuard3 = _null(8880).discoverRequestGuard;
+                const discoverRequestGuard3 = _null(8883).discoverRequestGuard;
                 authSessionIdHash = tmp48.getAuthSessionIdHash();
                 let _null2 = authSessionIdHash;
                 if (authSessionIdHash == null) {
@@ -914,7 +914,7 @@ export default {
                 const clearDiscoverSnapshot = tmp66.clearDiscoverSnapshot;
                 dependencyMap = clearDiscoverSnapshot;
                 const obj7 = { picks: null };
-                const obj8 = _null(8881);
+                const obj8 = _null(8884);
                 if (clearDiscoverSnapshot == null) {
                   dependencyMap = false;
                 }
@@ -934,7 +934,7 @@ export default {
                 if (tmp38Result.getWaterwheelsDiscoverEnabled("fetchDehydrated")) {
                   if (tmp66.isDiscoverBackground) {
                     c8 = 3;
-                    return { value: "JSON", done: "JSON" };
+                    return { value: "JSON", done: null };
                   }
                   c8 = 3;
                   const obj10 = { value: fetchDiscoverDehydrated(tmp66), done: true };
@@ -956,9 +956,9 @@ export default {
                   const obj13 = { value: HTTP.get(request), done: false };
                   return obj13;
                 }
-                tmp38Result = tmp38(8881);
+                tmp38Result = tmp38(8884);
               }
-              obj9 = _null(8886);
+              obj9 = _null(8889);
             }
           } else {
             if (1 === tmp8) {
@@ -1019,7 +1019,7 @@ export default {
           const obj3 = { value, done: true };
           return obj3;
         } else {
-          return { value: "JSON", done: "JSON" };
+          return { value: "JSON", done: null };
         }
       } else {
         try {
@@ -1049,7 +1049,7 @@ export default {
                 }
               }
               c5 = 3;
-              return { value: "JSON", done: "JSON" };
+              return { value: "JSON", done: null };
             }
           } else if (1 === tmp7) {
             c3 = 0;
@@ -1095,7 +1095,7 @@ export default {
           const obj2 = { value, done: true };
           return obj2;
         } else {
-          return { value: "JSON", done: "JSON" };
+          return { value: "JSON", done: null };
         }
       } else {
         try {
@@ -1155,7 +1155,7 @@ export default {
             }
             c3 = 0;
             c5 = 3;
-            return { value: "JSON", done: "JSON" };
+            return { value: "JSON", done: null };
           }
           c5 = 3;
         } catch (tmp26) {
@@ -1191,7 +1191,7 @@ export default {
           const obj5 = { value, done: true };
           return obj5;
         } else {
-          return { value: "JSON", done: "JSON" };
+          return { value: "JSON", done: null };
         }
       } else {
         try {
@@ -1285,7 +1285,7 @@ export default {
           const obj2 = { value, done: true };
           return obj2;
         } else {
-          return { value: "JSON", done: "JSON" };
+          return { value: "JSON", done: null };
         }
       } else {
         try {
@@ -1359,7 +1359,7 @@ export default {
           const obj2 = { value, done: true };
           return obj2;
         } else {
-          return { value: "JSON", done: "JSON" };
+          return { value: "JSON", done: null };
         }
       } else {
         try {
@@ -1433,7 +1433,7 @@ export default {
           const obj2 = { value, done: true };
           return obj2;
         } else {
-          return { value: "JSON", done: "JSON" };
+          return { value: "JSON", done: null };
         }
       } else {
         try {

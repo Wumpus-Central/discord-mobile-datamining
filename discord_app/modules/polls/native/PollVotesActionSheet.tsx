@@ -1,29 +1,29 @@
-// === Module 11840: PollVotesActionSheet ===
+// === Module 11842: PollVotesActionSheet ===
 
-// Module 11840 (PollVotesActionSheet)
+// Module 11842 (PollVotesActionSheet)
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1112 */;
-import AvatarUtilsDefault from "AvatarUtils" /* 1414 */;
-import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5579 */;
-import Text_Text from "Text/Text" /* 5670 */;
-import timing_timing from "timing/timing" /* 5696 */;
-import showUserProfileActionSheetDefault from "showUserProfileActionSheet" /* 5721 */;
-import FastImageDefault from "FastImage" /* 5864 */;
-import useThemeDefault from "useTheme" /* 5956 */;
-import MarkupUtilsDefault from "MarkupUtils" /* 6625 */;
-import EmojiDefault from "Emoji" /* 7532 */;
-import PollsUtils from "PollsUtils" /* 8344 */;
-import PollTextUtils from "PollTextUtils" /* 8456 */;
-import chat_formatPollMessageChatData from "chat/formatPollMessageChatData" /* 11841 */;
-import _modDef11848 from "module_11848" /* 11848 */;
-import _modDef11849 from "module_11849" /* 11849 */;
+import AvatarUtilsDefault from "AvatarUtils" /* 1415 */;
+import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5581 */;
+import Text_Text from "Text/Text" /* 5672 */;
+import timing_timing from "timing/timing" /* 5698 */;
+import showUserProfileActionSheetDefault from "showUserProfileActionSheet" /* 5723 */;
+import FastImageDefault from "FastImage" /* 5866 */;
+import useThemeDefault from "useTheme" /* 5958 */;
+import MarkupUtilsDefault from "MarkupUtils" /* 6627 */;
+import EmojiDefault from "Emoji" /* 7535 */;
+import PollsUtils from "PollsUtils" /* 8348 */;
+import PollTextUtils from "PollTextUtils" /* 8460 */;
+import chat_formatPollMessageChatData from "chat/formatPollMessageChatData" /* 11843 */;
+import _modDef11850 from "module_11850" /* 11850 */;
+import _modDef11851 from "module_11851" /* 11851 */;
 import _slicedToArray from "module_32" /* 32 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import noop from "module_19" /* 19 */;
-import AccessibilityStore from "AccessibilityStore" /* 5152 */;
-import EmojiStore from "EmojiStore" /* 6024 */;
-import ChannelStore from "ChannelStore" /* 5000 */;
-import MessageStore from "MessageStore" /* 6074 */;
+import AccessibilityStore from "AccessibilityStore" /* 5155 */;
+import EmojiStore from "EmojiStore" /* 6026 */;
+import ChannelStore from "ChannelStore" /* 5003 */;
+import MessageStore from "MessageStore" /* 6076 */;
 import UserStore from "UserStore" /* 1388 */;
 
 require = fn;
@@ -152,7 +152,7 @@ function PollVotesHeader(message) {
           const obj = { value, done: true };
           return obj;
         } else {
-          return { value: "JSON", done: "JSON" };
+          return { value: "JSON", done: null };
         }
       } else {
         try {
@@ -243,7 +243,7 @@ function PollVotesHeader(message) {
               }
               closure_129_6.current = true;
               v3 = 3;
-              return { value: "JSON", done: "JSON" };
+              return { value: "JSON", done: null };
             }
           }
           const current2 = closure_129_4.current;
@@ -362,7 +362,7 @@ function VotersList(channelId) {
   if (0 === reactors.length) {
     num = 0;
   }
-  sharedValue = require("module_1656").useSharedValue(num);
+  sharedValue = require("module_1657").useSharedValue(num);
   const items2 = [sharedValue, reactors.length];
   const effect = obj4.useEffect(() => {
     if (0 !== reactors.length) {
@@ -371,7 +371,7 @@ function VotersList(channelId) {
       const result1 = sharedValue.set(0);
     }
   }, items2);
-  const obj5 = require("module_1656");
+  const obj5 = require("module_1657");
   const items3 = [closure_19, sharedValue];
   _require = undefined;
   [tmp11, tmp12] = items3;
@@ -385,8 +385,8 @@ function VotersList(channelId) {
   PollVotesActionSheetTsx1.__closure = items4;
   PollVotesActionSheetTsx1.__workletHash = 11579760846087;
   PollVotesActionSheetTsx1.__initData = tmp11;
-  const animatedStyle = require("module_1656").useAnimatedStyle(PollVotesActionSheetTsx1);
-  const obj6 = { style: animatedStyle, children: closure_13(require("module_7526").BottomSheetFlashList, { contentContainerStyle: tmp.list, data: reactors, renderItem: callback, onScroll: reactorsOnScrollNative }) };
+  const animatedStyle = require("module_1657").useAnimatedStyle(PollVotesActionSheetTsx1);
+  const obj6 = { style: animatedStyle, children: closure_13(require("module_7529").BottomSheetFlashList, { contentContainerStyle: tmp.list, data: reactors, renderItem: callback, onScroll: reactorsOnScrollNative }) };
   return closure_13(tmp2(analyticsLocations[33]).View, obj6);
 }
 function NoResults() {
@@ -396,9 +396,9 @@ function NoResults() {
   const tmp4 = useThemeDefault();
   const tmp8 = FastImageDefault;
   if (obj3.isThemeDark(tmp4)) {
-    let tmp2Result = _modDef11848;
+    let tmp2Result = _modDef11850;
   } else {
-    tmp2Result = _modDef11849;
+    tmp2Result = _modDef11851;
   }
   obj2.source = tmp2Result;
   items = [state(tmp8, obj2), , ];
@@ -417,7 +417,7 @@ get_ActivityIndicator = fn(17);
 ({ View: closure_6, ScrollView: metroImportDefault } = get_ActivityIndicator);
 const jsxProd = fn(21);
 ({ jsx: map1, jsxs: closure_14 } = jsxProd);
-const createStyles = fn(5151);
+const createStyles = fn(5154);
 let obj2 = { headerText: { textAlign: "center", paddingHorizontal: 16 }, subheaderText: { textAlign: "center", marginTop: 2, paddingHorizontal: 16 }, answerScroll: { marginTop: 24 }, answerScrollContainer: { gap: 4, paddingHorizontal: 16 }, answerName: { marginTop: 16, marginHorizontal: 16, marginBottom: 8 }, list: { paddingHorizontal: 16 }, answerButton: { padding: 8, flexDirection: "row", alignItems: "center", borderRadius: nativeDefault.radii.xs, maxWidth: 200 }, answerSelected: null, answerEmoji: null, answerText: null, emojiText: null, emojiImage: null, noResultsContainer: null, noResultsImage: null, noResultsTitle: null, noResultsSubtitle: null };
 let obj3 = { padding: 8, flexDirection: "row", alignItems: "center", borderRadius: nativeDefault.radii.xs, maxWidth: 200 };
 obj2.answerSelected = { backgroundColor: nativeDefault.colors.BORDER_SUBTLE };

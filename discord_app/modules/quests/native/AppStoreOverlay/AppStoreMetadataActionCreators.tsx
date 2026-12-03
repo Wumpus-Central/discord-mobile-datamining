@@ -1,9 +1,9 @@
-// === Module 9770: AppStoreMetadataActionCreators ===
+// === Module 9771: AppStoreMetadataActionCreators ===
 
-// Module 9770 (AppStoreMetadataActionCreators)
+// Module 9771 (AppStoreMetadataActionCreators)
 import DurationsDefault from "Durations" /* 1088 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
-import LocaleStore from "LocaleStore" /* 2191 */;
+import LocaleStore from "LocaleStore" /* 2192 */;
 import Dispatcher from "Dispatcher" /* 572 */;
 
 const require = fn;
@@ -65,7 +65,7 @@ export function fetchAppStoreMetadata(os) {
             const obj2 = { value, done: true };
             return obj2;
           } else {
-            return { value: "JSON", done: "JSON" };
+            return { value: "JSON", done: null };
           }
         } else {
           try {

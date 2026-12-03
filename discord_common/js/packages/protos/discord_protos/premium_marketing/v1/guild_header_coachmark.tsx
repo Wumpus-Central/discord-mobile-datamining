@@ -1,11 +1,11 @@
-// === Module 9551: guild_header_coachmark ===
+// === Module 9554: guild_header_coachmark ===
 
-// Module 9551 (guild_header_coachmark)
+// Module 9554 (guild_header_coachmark)
 import _mod1197 from "module_1197" /* 1197 */;
-import localized_string from "localized_string" /* 9527 */;
-import help_article from "help_article" /* 9528 */;
-import cta_button from "cta_button" /* 9529 */;
-import theme_aware_asset from "theme_aware_asset" /* 9531 */;
+import localized_string from "localized_string" /* 9530 */;
+import help_article from "help_article" /* 9531 */;
+import cta_button from "cta_button" /* 9532 */;
+import theme_aware_asset from "theme_aware_asset" /* 9534 */;
 import _slicedToArray from "module_32" /* 32 */;
 
 require = fn;

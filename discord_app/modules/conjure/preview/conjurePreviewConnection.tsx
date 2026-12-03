@@ -1,23 +1,23 @@
-// === Module 7786: conjurePreviewConnection ===
+// === Module 7791: conjurePreviewConnection ===
 
-// Module 7786 (conjurePreviewConnection)
+// Module 7791 (conjurePreviewConnection)
 import DispatcherDefault from "Dispatcher" /* 572 */;
-import ConjureActionCreators from "ConjureActionCreators" /* 7715 */;
-import conjureProjectSockets from "conjureProjectSockets" /* 7721 */;
-import prefetchConjurePreviewFrame from "prefetchConjurePreviewFrame" /* 7724 */;
-import conjureChatConnection from "conjureChatConnection" /* 7775 */;
-import ConjurePreviewActionCreators from "ConjurePreviewActionCreators" /* 7787 */;
-import ConjurePlatformUtilsDefault from "ConjurePlatformUtils" /* 7789 */;
+import ConjureActionCreators from "ConjureActionCreators" /* 7718 */;
+import conjureProjectSockets from "conjureProjectSockets" /* 7724 */;
+import prefetchConjurePreviewFrame from "prefetchConjurePreviewFrame" /* 7727 */;
+import conjureChatConnection from "conjureChatConnection" /* 7780 */;
+import ConjurePreviewActionCreators from "ConjurePreviewActionCreators" /* 7792 */;
+import ConjurePlatformUtilsDefault from "ConjurePlatformUtils" /* 7794 */;
 import ConjurePublishActionCreators from "ConjurePublishActionCreators" /* 10625 */;
-import UserApplicationIdentityActionCreatorsDefault from "UserApplicationIdentityActionCreators" /* 14765 */;
-import conjurePreviewControlLease from "conjurePreviewControlLease" /* 14836 */;
-import conjureMediaTickets from "conjureMediaTickets" /* 14841 */;
-import conjurePreviewClaims from "conjurePreviewClaims" /* 14844 */;
-import conjureWorkerFetch from "conjureWorkerFetch" /* 14845 */;
-import conjurePreviewModeRequests from "conjurePreviewModeRequests" /* 14846 */;
+import UserApplicationIdentityActionCreatorsDefault from "UserApplicationIdentityActionCreators" /* 14808 */;
+import conjurePreviewControlLease from "conjurePreviewControlLease" /* 14884 */;
+import conjureMediaTickets from "conjureMediaTickets" /* 14889 */;
+import conjurePreviewClaims from "conjurePreviewClaims" /* 14892 */;
+import conjureWorkerFetch from "conjureWorkerFetch" /* 14893 */;
+import conjurePreviewModeRequests from "conjurePreviewModeRequests" /* 14894 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import UserStore from "UserStore" /* 1388 */;
-import ConjureProjectStore from "ConjureProjectStore" /* 5335 */;
+import ConjureProjectStore from "ConjureProjectStore" /* 5338 */;
 
 require = fn;
 let closure_6 = async function _refetchWidgetData() {
@@ -31,7 +31,7 @@ let closure_6 = async function _refetchWidgetData() {
       const obj3 = { value, done: true };
       return obj3;
     } else {
-      return { value: "JSON", done: "JSON" };
+      return { value: "JSON", done: null };
     }
   } else {
     try {
@@ -112,7 +112,7 @@ let closure_8 = async function _uploadOverlayBackground(arg0) {
         const obj3 = { value, done: true };
         return obj3;
       } else {
-        return { value: "JSON", done: "JSON" };
+        return { value: "JSON", done: null };
       }
     } else {
       try {
@@ -145,7 +145,7 @@ let closure_8 = async function _uploadOverlayBackground(arg0) {
           closure_130_0 = value;
           if (closure_130_0.ok) {
             c4 = 3;
-            return { value: "JSON", done: "JSON" };
+            return { value: "JSON", done: null };
           } else {
             const _Error = Error;
             const _HermesInternal = HermesInternal;
@@ -171,7 +171,7 @@ let closure_9 = async function _resetOverlayBackground(arg0) {
       const obj3 = { value, done: true };
       return obj3;
     } else {
-      return { value: "JSON", done: "JSON" };
+      return { value: "JSON", done: null };
     }
   } else {
     try {
@@ -203,7 +203,7 @@ let closure_9 = async function _resetOverlayBackground(arg0) {
         closure_129_0 = value;
         if (closure_129_0.ok) {
           c3 = 3;
-          return { value: "JSON", done: "JSON" };
+          return { value: "JSON", done: null };
         } else {
           const _Error = Error;
           const _HermesInternal = HermesInternal;

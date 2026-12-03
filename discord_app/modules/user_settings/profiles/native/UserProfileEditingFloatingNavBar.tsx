@@ -1,18 +1,18 @@
-// === Module 16246: UserProfileEditingFloatingNavBar ===
+// === Module 16301: UserProfileEditingFloatingNavBar ===
 
-// Module 16246 (UserProfileEditingFloatingNavBar)
-import showUserProfileActionSheetDefault from "showUserProfileActionSheet" /* 5721 */;
-import BaseIconImage from "BaseIconImage" /* 5863 */;
-import UserProfileAnalyticsUtils from "UserProfileAnalyticsUtils" /* 8790 */;
-import _modDef9940 from "module_9940" /* 9940 */;
-import UserProfileEditorV2Route from "UserProfileEditorV2Route" /* 16213 */;
+// Module 16301 (UserProfileEditingFloatingNavBar)
+import showUserProfileActionSheetDefault from "showUserProfileActionSheet" /* 5723 */;
+import BaseIconImage from "BaseIconImage" /* 5865 */;
+import UserProfileAnalyticsUtils from "UserProfileAnalyticsUtils" /* 8793 */;
+import _modDef9941 from "module_9941" /* 9941 */;
+import UserProfileEditorV2Route from "UserProfileEditorV2Route" /* 16268 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
 function NitroWheelGradientIcon(size) {
-  return timestampProducer(BaseIconImage.BaseIconImage, { source: _modDef9940, size: size.size });
+  return timestampProducer(BaseIconImage.BaseIconImage, { source: _modDef9941, size: size.size });
 }
-const Constants = fn(8674);
+const Constants = fn(8677);
 ({ TrackUserProfileEditActions: closure_4, UserProfileSections: hasOwnProperty } = Constants);
 const jsxProd = fn(21);
 ({ jsx: closure_6, jsxs: metroImportDefault } = jsxProd);

@@ -1,9 +1,9 @@
-// === Module 14810: ProtocolUtils ===
+// === Module 14853: ProtocolUtils ===
 
-// Module 14810 (ProtocolUtils)
-import _modDef5468 from "module_5468" /* 5468 */;
+// Module 14853 (ProtocolUtils)
+import _modDef5470 from "module_5470" /* 5470 */;
 
-const os = _modDef5468.os;
+const os = _modDef5470.os;
 let family;
 if (os != null) {
   family = os.family;
@@ -15,7 +15,7 @@ function launchMobile(href, arg1) {
 }
 let tmp3 = launchMobile;
 if ("Android" !== family) {
-  const os2 = _modDef5468.os;
+  const os2 = _modDef5470.os;
   let family1;
   if (os2 != null) {
     family1 = os2.family;
@@ -66,7 +66,7 @@ if ("Android" !== family) {
         return process.nextTick(() => closure_0(true));
       }
     }
-    if ("Gecko" !== _modDef5468.layout) {
+    if ("Gecko" !== _modDef5470.layout) {
       function launchChrome(href, arg1) {
         closure_0 = arg1;
         function handleBlur() {
@@ -81,8 +81,8 @@ if ("Android" !== family) {
         }, 1000);
       }
       let launchSteam = launchChrome;
-      if (null != _modDef5468.ua) {
-        const ua = _modDef5468.ua;
+      if (null != _modDef5470.ua) {
+        const ua = _modDef5470.ua;
         launchSteam = launchChrome;
         if (-1 !== ua.indexOf("Valve Steam GameOverlay")) {
           launchSteam = function launchSteam(arg0, fn) {

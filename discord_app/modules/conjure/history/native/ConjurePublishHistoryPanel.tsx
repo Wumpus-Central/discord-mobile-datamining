@@ -1,13 +1,13 @@
-// === Module 18770: ConjurePublishHistoryPanel ===
+// === Module 19139: ConjurePublishHistoryPanel ===
 
-// Module 18770 (ConjurePublishHistoryPanel)
+// Module 19139 (ConjurePublishHistoryPanel)
 import util from "util" /* 1112 */;
-import _modDef4353 from "module_4353" /* 4353 */;
-import Stack_Stack from "Stack/Stack" /* 5669 */;
-import Text_Text from "Text/Text" /* 5670 */;
-import components_Button_Button from "components/Button/Button" /* 5684 */;
-import useConjurePublishHistory from "useConjurePublishHistory" /* 18771 */;
-import ConjureNativeMarkdownDefault from "ConjureNativeMarkdown" /* 18773 */;
+import _modDef4356 from "module_4356" /* 4356 */;
+import Stack_Stack from "Stack/Stack" /* 5671 */;
+import Text_Text from "Text/Text" /* 5672 */;
+import components_Button_Button from "components/Button/Button" /* 5686 */;
+import useConjurePublishHistory from "useConjurePublishHistory" /* 19140 */;
+import ConjureNativeMarkdownDefault from "ConjureNativeMarkdown" /* 19142 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
 
@@ -20,11 +20,11 @@ function ReleaseNotes(arg0) {
     const obj2 = { spacing: 8, children: null };
     const obj3 = { variant: "body-sm/normal", color: "text-muted", children: null };
     const intl4 = util.intl;
-    obj3.children = intl4.string(_modDef4353.cBIaeW);
+    obj3.children = intl4.string(_modDef4356.cBIaeW);
     items = [timestampProducer(Text_Text.Text, obj3), ];
     const obj4 = { variant: "secondary", size: "sm", text: null, onPress: null };
     const intl5 = util.intl;
-    obj4.text = intl5.string(_modDef4353.HOuQ9H);
+    obj4.text = intl5.string(_modDef4356.HOuQ9H);
     obj4.onPress = tmp4;
     items[1] = timestampProducer(components_Button_Button.Button, obj4);
     obj2.children = items;
@@ -43,13 +43,13 @@ function ReleaseNotes(arg0) {
     }
     if ("loading" === state.status) {
       const intl3 = util.intl;
-      let stringResult = intl3.string(_modDef4353["LmWLc+"]);
+      let stringResult = intl3.string(_modDef4356["LmWLc+"]);
     } else if (null == data) {
       const intl2 = util.intl;
-      stringResult = intl2.string(_modDef4353.hcrQOo);
+      stringResult = intl2.string(_modDef4356.hcrQOo);
     } else {
       const intl = util.intl;
-      stringResult = intl.string(_modDef4353["0bDcBs"]);
+      stringResult = intl.string(_modDef4356["0bDcBs"]);
     }
     const obj6 = { accessibilityLiveRegion: "polite", children: null };
     const obj7 = { variant: "body-sm/normal", children: stringResult };
@@ -69,7 +69,7 @@ let closure_9 = noop.memo(function PublishRow(entry) {
   const publishHistoryTitleResult = useConjurePublishHistory.publishHistoryTitle(entry.publishedAt);
   const children = [timestampProducer(Text_Text.Text, { variant: "body-md/medium", children: publishHistoryTitleResult }), , ];
   const intl = util.intl;
-  const tmp9 = _modDef4353;
+  const tmp9 = _modDef4356;
   if (tmp2) {
     let ufHcsq = tmp9["Qro2x/"];
     let tmp10 = importDefault;
@@ -79,7 +79,7 @@ let closure_9 = noop.memo(function PublishRow(entry) {
   }
   const obj2 = { variant: "secondary", size: "sm", text: intl.string(ufHcsq), accessibilityLabel: null, accessibilityState: null, onPress: null };
   const intl2 = util.intl;
-  obj2.accessibilityLabel = intl2.formatToPlainString(tmp10(4353)["M9L+3I"], { title: publishHistoryTitleResult });
+  obj2.accessibilityLabel = intl2.formatToPlainString(tmp10(4356)["M9L+3I"], { title: publishHistoryTitleResult });
   obj2.accessibilityState = { expanded: tmp2 };
   obj2.onPress = function onPress() {
     return _undefined((arg0) => !arg0);
@@ -98,61 +98,61 @@ const result = size.fileFinishedImporting("modules/conjure/history/native/Conjur
 
 export default function ConjurePublishHistoryPanel(projectId) {
   projectId = projectId.projectId;
-  const iter = projectId(18771).useConjurePublishHistory(projectId);
+  const iter = projectId(19140).useConjurePublishHistory(projectId);
   state = iter.state;
   if ("loading" === state.status) {
     const obj2 = { variant: "body-sm/normal", children: null };
     const intl4 = tmp(1112).intl;
-    obj2.children = intl4.string(iter(4353)["d/Wf8N"]);
-    let tmp5 = closure_6(tmp(5670).Text, obj2);
+    obj2.children = intl4.string(iter(4356)["d/Wf8N"]);
+    let tmp5 = closure_6(tmp(5672).Text, obj2);
   } else if ("failed" === state.status) {
     const obj3 = { spacing: 12, children: null };
     const obj4 = { variant: "body-sm/normal", children: null };
     const intl2 = tmp(1112).intl;
-    obj4.children = intl2.string(iter(4353).TzCJWI);
-    items = [closure_6(tmp(5670).Text, obj4), ];
+    obj4.children = intl2.string(iter(4356).TzCJWI);
+    items = [closure_6(tmp(5672).Text, obj4), ];
     const obj5 = { variant: "secondary", text: null, onPress: null };
     const intl3 = tmp(1112).intl;
-    obj5.text = intl3.string(iter(4353).HOuQ9H);
+    obj5.text = intl3.string(iter(4356).HOuQ9H);
     obj5.onPress = iter.retry;
-    items[1] = closure_6(tmp(5684).Button, obj5);
+    items[1] = closure_6(tmp(5686).Button, obj5);
     obj3.children = items;
-    tmp5 = closure_7(tmp(5669).Stack, obj3);
+    tmp5 = closure_7(tmp(5671).Stack, obj3);
   } else if (0 === state.data.entries.length) {
     const obj6 = { variant: "body-sm/normal", color: "text-muted", children: null };
     const intl = tmp(1112).intl;
-    obj6.children = intl.string(iter(4353)["19L92G"]);
-    tmp5 = closure_6(tmp(5670).Text, obj6);
+    obj6.children = intl.string(iter(4356)["19L92G"]);
+    tmp5 = closure_6(tmp(5672).Text, obj6);
   } else {
     const obj7 = { spacing: 24, children: null };
     const obj8 = { variant: "body-sm/normal", color: "text-muted", children: null };
     const intl5 = tmp(1112).intl;
-    obj8.children = intl5.string(iter(4353).Kzt1rI);
-    const items1 = [closure_6(tmp(5670).Text, obj8), , ];
+    obj8.children = intl5.string(iter(4356).Kzt1rI);
+    const items1 = [closure_6(tmp(5672).Text, obj8), , ];
     const entries = state.data.entries;
     items1[1] = entries.map((entry) => timestampProducer(closure_9, { projectId, entry, notesCache: iter.notesCache }, entry.id));
     const obj9 = { direction: "horizontal", spacing: 8, align: "center", justify: "space-between", children: null };
     const obj10 = { variant: "secondary", size: "sm", shrink: true, text: null, disabled: null, onPress: null };
     const intl6 = tmp(1112).intl;
-    obj10.text = intl6.string(iter(4353)["4un98A"]);
+    obj10.text = intl6.string(iter(4356)["4un98A"]);
     obj10.disabled = !iter.hasPrevious;
     obj10.onPress = iter.previous;
-    const items2 = [closure_6(tmp(5684).Button, obj10), , ];
+    const items2 = [closure_6(tmp(5686).Button, obj10), , ];
     const obj11 = { variant: "body-sm/normal", children: null };
     const intl7 = tmp(1112).intl;
     const obj12 = { page: iter.page };
-    obj11.children = intl7.formatToPlainString(iter(4353)["54samz"], obj12);
-    items2[1] = closure_6(tmp(5670).Text, obj11);
+    obj11.children = intl7.formatToPlainString(iter(4356)["54samz"], obj12);
+    items2[1] = closure_6(tmp(5672).Text, obj11);
     const obj13 = { variant: "secondary", size: "sm", shrink: true, text: null, disabled: null, onPress: null };
     const intl8 = tmp(1112).intl;
-    obj13.text = intl8.string(iter(4353).HqheLL);
+    obj13.text = intl8.string(iter(4356).HqheLL);
     obj13.disabled = !iter.hasNext;
     obj13.onPress = iter.next;
-    items2[2] = closure_6(tmp(5684).Button, obj13);
+    items2[2] = closure_6(tmp(5686).Button, obj13);
     obj9.children = items2;
-    items1[2] = closure_7(tmp(5669).Stack, obj9);
+    items1[2] = closure_7(tmp(5671).Stack, obj9);
     obj7.children = items1;
-    tmp5 = closure_7(tmp(5669).Stack, obj7);
+    tmp5 = closure_7(tmp(5671).Stack, obj7);
   }
   return tmp5;
 };

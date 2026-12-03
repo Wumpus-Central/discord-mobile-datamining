@@ -1,10 +1,10 @@
 // === Module 10096: openLinkedUsersChannel ===
 
 // Module 10096 (openLinkedUsersChannel)
-import transitionToChannel from "transitionToChannel" /* 5710 */;
-import ChannelActionCreatorsDefault from "ChannelActionCreators" /* 7913 */;
+import transitionToChannel from "transitionToChannel" /* 5712 */;
+import ChannelActionCreatorsDefault from "ChannelActionCreators" /* 7917 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
-import ChannelStore from "ChannelStore" /* 5000 */;
+import ChannelStore from "ChannelStore" /* 5003 */;
 
 require = fn;
 let closure_5 = async function _openLinkedUsersChannel(arg0) {

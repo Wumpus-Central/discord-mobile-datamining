@@ -1,19 +1,19 @@
-// === Module 17543: SafetyChatSpotIllustration ===
+// === Module 17600: SafetyChatSpotIllustration ===
 
-// Module 17543 (SafetyChatSpotIllustration)
-import assetHelpers from "assetHelpers" /* 6856 */;
-import _modDef17544 from "module_17544" /* 17544 */;
-import _modDef17545 from "module_17545" /* 17545 */;
-import _modDef17546 from "module_17546" /* 17546 */;
+// Module 17600 (SafetyChatSpotIllustration)
+import assetHelpers from "assetHelpers" /* 6859 */;
+import _modDef17601 from "module_17601" /* 17601 */;
+import _modDef17602 from "module_17602" /* 17602 */;
+import _modDef17603 from "module_17603" /* 17603 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
 const jsx = fn(21).jsx;
-let obj = { 1: null, 2: { uri: _modDef17544 }, 3: null };
-let obj2 = { uri: _modDef17544 };
-obj[2] = { uri: _modDef17545 };
-const obj3 = { uri: _modDef17545 };
-obj[3] = { uri: _modDef17546 };
+let obj = { 1: null, 2: { uri: _modDef17601 }, 3: null };
+let obj2 = { uri: _modDef17601 };
+obj[2] = { uri: _modDef17602 };
+const obj3 = { uri: _modDef17602 };
+obj[3] = { uri: _modDef17603 };
 let size = fn(2);
 const result = size.fileFinishedImporting("design/components/mana-assets/native/generated/SafetyChatSpotIllustration.native.tsx");
 

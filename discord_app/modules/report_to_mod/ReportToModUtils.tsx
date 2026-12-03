@@ -1,24 +1,24 @@
-// === Module 10815: ReportToModUtils ===
+// === Module 10819: ReportToModUtils ===
 
-// Module 10815 (ReportToModUtils)
+// Module 10819 (ReportToModUtils)
 import BigFlagUtilsAll from "BigFlagUtils" /* 1083 */;
-import PermissionUtilsAll from "PermissionUtils" /* 5088 */;
-import MemberSafetyPermissionsUtils from "MemberSafetyPermissionsUtils" /* 7669 */;
-import getGuildModeratorReportingEnabledDefault from "getGuildModeratorReportingEnabled" /* 7671 */;
-import ObscuredMediaUtils from "ObscuredMediaUtils" /* 8550 */;
-import HarmTypeConfiguration from "HarmTypeConfiguration" /* 8553 */;
-import SelfModUtils from "SelfModUtils" /* 8557 */;
-import getGuildModeratorReportChannelIdDefault from "getGuildModeratorReportChannelId" /* 9690 */;
-import ReportUtils from "ReportUtils" /* 10817 */;
-import ForumChannelTypes from "ForumChannelTypes" /* 10818 */;
-import ForumPostMessagesStore from "ForumPostMessagesStore" /* 8174 */;
-import ChannelStore from "ChannelStore" /* 5000 */;
-import GuildStore from "GuildStore" /* 5022 */;
-import MessageStore from "MessageStore" /* 6074 */;
+import PermissionUtilsAll from "PermissionUtils" /* 5091 */;
+import MemberSafetyPermissionsUtils from "MemberSafetyPermissionsUtils" /* 7672 */;
+import getGuildModeratorReportingEnabledDefault from "getGuildModeratorReportingEnabled" /* 7674 */;
+import ObscuredMediaUtils from "ObscuredMediaUtils" /* 8553 */;
+import HarmTypeConfiguration from "HarmTypeConfiguration" /* 8556 */;
+import SelfModUtils from "SelfModUtils" /* 8560 */;
+import getGuildModeratorReportChannelIdDefault from "getGuildModeratorReportChannelId" /* 9692 */;
+import ReportUtils from "ReportUtils" /* 10821 */;
+import ForumChannelTypes from "ForumChannelTypes" /* 10822 */;
+import ForumPostMessagesStore from "ForumPostMessagesStore" /* 8178 */;
+import ChannelStore from "ChannelStore" /* 5003 */;
+import GuildStore from "GuildStore" /* 5025 */;
+import MessageStore from "MessageStore" /* 6076 */;
 import UserStore from "UserStore" /* 1388 */;
 
 require = fn;
-const ReportToModPermissions = fn(10816).ReportToModPermissions;
+const ReportToModPermissions = fn(10820).ReportToModPermissions;
 const size = fn(2);
 let result = size.fileFinishedImporting("modules/report_to_mod/ReportToModUtils.tsx");
 

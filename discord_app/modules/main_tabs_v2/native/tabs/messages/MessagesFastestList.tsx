@@ -1,21 +1,21 @@
-// === Module 18013: MessagesFastestList ===
+// === Module 18067: MessagesFastestList ===
 
-// Module 18013 (MessagesFastestList)
+// Module 18067 (MessagesFastestList)
 import nativeDefault from "native" /* 575 */;
-import FastestListPropsPlaceholder from "FastestListPropsPlaceholder" /* 7332 */;
-import FastestListItemTypeDefault from "FastestListItemType" /* 7334 */;
-import MessagesItemChannel from "MessagesItemChannel" /* 17941 */;
-import MessagesItemPlaceholderDefault from "MessagesItemPlaceholder" /* 17951 */;
-import MessagesItemSuggestedFriend from "MessagesItemSuggestedFriend" /* 17952 */;
-import useMessagesData from "useMessagesData" /* 17955 */;
-import MessagesItemSeparator from "MessagesItemSeparator" /* 18008 */;
+import FastestListPropsPlaceholder from "FastestListPropsPlaceholder" /* 7335 */;
+import FastestListItemTypeDefault from "FastestListItemType" /* 7337 */;
+import MessagesItemChannel from "MessagesItemChannel" /* 17995 */;
+import MessagesItemPlaceholderDefault from "MessagesItemPlaceholder" /* 18005 */;
+import MessagesItemSuggestedFriend from "MessagesItemSuggestedFriend" /* 18006 */;
+import useMessagesData from "useMessagesData" /* 18009 */;
+import MessagesItemSeparator from "MessagesItemSeparator" /* 18062 */;
 import noop from "module_19" /* 19 */;
 
 const MessagesItemSeparatorDefault = MessagesItemSeparator;
 
 require = fn;
 const jsx = fn(21).jsx;
-const createStyles = fn(5151);
+const createStyles = fn(5154);
 let closure_5 = createStyles.createStyles(() => {
   const obj = { placeholder: { backgroundColor: nativeDefault.colors.BORDER_SUBTLE } };
   return obj;

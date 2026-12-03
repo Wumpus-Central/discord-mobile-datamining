@@ -1,7 +1,7 @@
-// === Module 18612: useSubscribeToGuildMemberUpdates ===
+// === Module 18995: useSubscribeToGuildMemberUpdates ===
 
-// Module 18612 (useSubscribeToGuildMemberUpdates)
-import GuildSubscriptionsActionCreatorsAll from "GuildSubscriptionsActionCreators" /* 11888 */;
+// Module 18995 (useSubscribeToGuildMemberUpdates)
+import GuildSubscriptionsActionCreatorsAll from "GuildSubscriptionsActionCreators" /* 11890 */;
 import noop from "module_19" /* 19 */;
 
 const size = fn(2);

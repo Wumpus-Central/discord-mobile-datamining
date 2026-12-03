@@ -1,6 +1,6 @@
-// === Module 9593: QuestRewardTypes ===
+// === Module 9595: QuestRewardTypes ===
 
-// Module 9593 (QuestRewardTypes)
+// Module 9595 (QuestRewardTypes)
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("../discord_common/js/shared/shared-constants/QuestRewardTypes.tsx");

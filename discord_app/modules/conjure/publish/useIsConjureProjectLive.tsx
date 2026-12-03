@@ -1,7 +1,7 @@
-// === Module 18678: useIsConjureProjectLive ===
+// === Module 13627: useIsConjureProjectLive ===
 
-// Module 18678 (useIsConjureProjectLive)
-import ConjurePublishStatusStore from "ConjurePublishStatusStore" /* 7725 */;
+// Module 13627 (useIsConjureProjectLive)
+import ConjurePublishStatusStore from "ConjurePublishStatusStore" /* 7728 */;
 
 const require = fn;
 const size = fn(2);

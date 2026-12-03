@@ -1,10 +1,10 @@
-// === Module 18993: ConjurePlanAutomodOutcomes ===
+// === Module 19362: ConjurePlanAutomodOutcomes ===
 
-// Module 18993 (ConjurePlanAutomodOutcomes)
+// Module 19362 (ConjurePlanAutomodOutcomes)
 import util from "util" /* 1112 */;
-import _modDef4353 from "module_4353" /* 4353 */;
-import GuildDisableCommunicationConstants from "GuildDisableCommunicationConstants" /* 5065 */;
-import MarkupUtilsDefault from "MarkupUtils" /* 6625 */;
+import _modDef4356 from "module_4356" /* 4356 */;
+import GuildDisableCommunicationConstants from "GuildDisableCommunicationConstants" /* 5068 */;
+import MarkupUtilsDefault from "MarkupUtils" /* 6627 */;
 import size from "module_2" /* 2 */;
 
 const getFriendlyDurationString = GuildDisableCommunicationConstants.getFriendlyDurationString;
@@ -17,28 +17,28 @@ export const CONJURE_PLAN_AUTOMOD_OUTCOMES = {
   alert: {
     label() {
       const intl = util.intl;
-      return intl.string(_modDef4353.Vi4cjL);
+      return intl.string(_modDef4356.Vi4cjL);
     },
     blockedStyle: false
   },
   block: {
     label() {
       const intl = util.intl;
-      return intl.string(_modDef4353.YdnZ8q);
+      return intl.string(_modDef4356.YdnZ8q);
     },
     blockedStyle: true
   },
   timeout: {
     label() {
       const intl = util.intl;
-      return intl.string(_modDef4353.QGrx9O);
+      return intl.string(_modDef4356.QGrx9O);
     },
     blockedStyle: true
   },
   allow: {
     label() {
       const intl = util.intl;
-      return intl.string(_modDef4353.RGzFNK);
+      return intl.string(_modDef4356.RGzFNK);
     },
     blockedStyle: false
   }
@@ -47,21 +47,21 @@ export const CONJURE_PLAN_AUTOMOD_SECTIONS = {
   blocked: {
     label() {
       const intl = util.intl;
-      return intl.string(_modDef4353.YdnZ8q);
+      return intl.string(_modDef4356.YdnZ8q);
     },
     tone: "red"
   },
   alert: {
     label() {
       const intl = util.intl;
-      return intl.string(_modDef4353["8ockl9"]);
+      return intl.string(_modDef4356["8ockl9"]);
     },
     tone: "blurple"
   },
   allowed: {
     label() {
       const intl = util.intl;
-      return intl.string(_modDef4353.RGzFNK);
+      return intl.string(_modDef4356.RGzFNK);
     },
     tone: "green"
   }

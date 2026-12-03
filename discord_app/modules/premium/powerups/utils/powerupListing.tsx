@@ -1,9 +1,9 @@
-// === Module 13265: powerupListing ===
+// === Module 13260: powerupListing ===
 
-// Module 13265 (powerupListing)
+// Module 13260 (powerupListing)
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
-import GuildPowerupsStore from "GuildPowerupsStore" /* 8414 */;
+import GuildPowerupsStore from "GuildPowerupsStore" /* 8418 */;
 
 const require = globalThis.__r;
 
@@ -115,11 +115,11 @@ function buildPowerupListings(type, arr, gameServerEnabled) {
   }
   return orderPowerupListings(items);
 }
-const GuildPowerupsConstants = fn(8415);
+const GuildPowerupsConstants = fn(8419);
 const GuildPowerupType = GuildPowerupsConstants.GuildPowerupType;
 const PERK_SKU_BADGES = GuildPowerupsConstants.PERK_SKU_BADGES;
 const POWERUP_GROUP_TO_SKU_IDS = { guildTagsBadgePacks: null };
-let items = [fn(8334).GUILD_TAGS_BADGE_PACK_CREEPY_CRAWLIES_POWERUP_SKU_ID, fn(8334).GUILD_TAGS_BADGE_PACK_PETS_POWERUP_SKU_ID, fn(8334).GUILD_TAGS_BADGE_PACK_PLANT_POWERUP_SKU_ID, fn(8334).GUILD_TAGS_BADGE_PACK_FLEX_POWERUP_SKU_ID];
+let items = [fn(8338).GUILD_TAGS_BADGE_PACK_CREEPY_CRAWLIES_POWERUP_SKU_ID, fn(8338).GUILD_TAGS_BADGE_PACK_PETS_POWERUP_SKU_ID, fn(8338).GUILD_TAGS_BADGE_PACK_PLANT_POWERUP_SKU_ID, fn(8338).GUILD_TAGS_BADGE_PACK_FLEX_POWERUP_SKU_ID];
 POWERUP_GROUP_TO_SKU_IDS.guildTagsBadgePacks = items;
 const entries = Object.entries(POWERUP_GROUP_TO_SKU_IDS);
 let closure_8 = entries.reduce((acc, item) => {

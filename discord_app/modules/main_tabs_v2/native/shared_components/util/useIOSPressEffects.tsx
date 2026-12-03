@@ -1,8 +1,8 @@
-// === Module 6767: useIOSPressEffects ===
+// === Module 6770: useIOSPressEffects ===
 
-// Module 6767 (useIOSPressEffects)
+// Module 6770 (useIOSPressEffects)
 import PlatformUtils from "PlatformUtils" /* 1380 */;
-import useWindowDimensionsDefault from "useWindowDimensions" /* 1497 */;
+import useWindowDimensionsDefault from "useWindowDimensions" /* 1498 */;
 import noop from "module_19" /* 19 */;
 
 const require = globalThis.__r;
@@ -22,13 +22,13 @@ export function useIOSPressEffects(arg0) {
   }
   noop = undefined;
   const width = useWindowDimensionsDefault().width;
-  const sharedValue = require("module_1656").useSharedValue(1 - arg0 / width);
+  const sharedValue = require("module_1657").useSharedValue(1 - arg0 / width);
   items = [width, arg0, sharedValue];
   const effect = noop.useEffect(() => {
     const result = _undefined3.set(1 - c0 / c1);
   }, items);
-  const obj = require("module_1656");
-  const sharedValue1 = require("module_1656").useSharedValue(0);
+  const obj = require("module_1657");
+  const sharedValue1 = require("module_1657").useSharedValue(0);
   noop = sharedValue1;
   let items1 = [sharedValue1];
   let items2 = [sharedValue1];
@@ -46,8 +46,8 @@ export function useIOSPressEffects(arg0) {
     }
     return isIOSResult;
   }, items2);
-  let obj2 = require("module_1656");
-  const items3 = [c5, require("spring/spring").withSpring, require("module_1656").interpolate, sharedValue1, sharedValue, c4, flag];
+  let obj2 = require("module_1657");
+  const items3 = [c5, require("spring/spring").withSpring, require("module_1657").interpolate, sharedValue1, sharedValue, c4, flag];
   _require = undefined;
   importDefault = undefined;
   dependencyMap = undefined;
@@ -78,6 +78,6 @@ export function useIOSPressEffects(arg0) {
   useIOSPressEffectsTsx1.__closure = items4;
   useIOSPressEffectsTsx1.__workletHash = 16251534857998;
   useIOSPressEffectsTsx1.__initData = tmp6;
-  let obj3 = require("module_1656");
-  return { sharedPressState: sharedValue1, onPressOut: callback1, onPressIn: callback, pressableStyles: require("module_1656").useAnimatedStyle(useIOSPressEffectsTsx1) };
+  let obj3 = require("module_1657");
+  return { sharedPressState: sharedValue1, onPressOut: callback1, onPressIn: callback, pressableStyles: require("module_1657").useAnimatedStyle(useIOSPressEffectsTsx1) };
 }

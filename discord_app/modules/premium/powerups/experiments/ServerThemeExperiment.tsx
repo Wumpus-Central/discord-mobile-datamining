@@ -1,7 +1,7 @@
-// === Module 13247: ServerThemeExperiment ===
+// === Module 13242: ServerThemeExperiment ===
 
-// Module 13247 (ServerThemeExperiment)
-import createExperiment from "module_5566" /* 5566 */;
+// Module 13242 (ServerThemeExperiment)
+import createExperiment from "module_5568" /* 5568 */;
 import size from "module_2" /* 2 */;
 
 const obj = { kind: "guild", id: "2026-04_server_theme", label: "Server Theme", defaultConfig: { enabled: false, rollbackEnabled: false }, treatments: null };

@@ -1,9 +1,9 @@
-// === Module 15381: useMaybeTrackProfileFrameViewed ===
+// === Module 15429: useMaybeTrackProfileFrameViewed ===
 
-// Module 15381 (useMaybeTrackProfileFrameViewed)
-import UserProfileAnalyticsUtils from "UserProfileAnalyticsUtils" /* 8790 */;
+// Module 15429 (useMaybeTrackProfileFrameViewed)
+import UserProfileAnalyticsUtils from "UserProfileAnalyticsUtils" /* 8793 */;
 import noop from "module_19" /* 19 */;
-import CollectiblesCategoryStore from "CollectiblesCategoryStore" /* 8240 */;
+import CollectiblesCategoryStore from "CollectiblesCategoryStore" /* 8244 */;
 import size from "module_2" /* 2 */;
 
 ({ useEffect: c2, useRef: c3 } = noop);

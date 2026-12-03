@@ -1,9 +1,9 @@
-// === Module 19643: EventBannerStore ===
+// === Module 20011: EventBannerStore ===
 
-// Module 19643 (EventBannerStore)
+// Module 20011 (EventBannerStore)
 import initializeDefault from "initialize" /* 504 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
-import GuildScheduledEventsConstants from "GuildScheduledEventsConstants" /* 5006 */;
+import GuildScheduledEventsConstants from "GuildScheduledEventsConstants" /* 5009 */;
 import size from "module_2" /* 2 */;
 
 const GuildScheduledEventStatus = GuildScheduledEventsConstants.GuildScheduledEventStatus;

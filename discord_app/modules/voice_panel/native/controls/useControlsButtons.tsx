@@ -1,29 +1,29 @@
-// === Module 19763: useControlsButtons ===
+// === Module 20131: useControlsButtons ===
 
-// Module 19763 (useControlsButtons)
-import useCanSpeakInChannelDefault from "useCanSpeakInChannel" /* 9853 */;
-import VoicePanelStateContextDefault from "VoicePanelStateContext" /* 11423 */;
-import MobileGoLiveEntrypointExperiment from "MobileGoLiveEntrypointExperiment" /* 19669 */;
-import VoicePanelMicButton from "VoicePanelMicButton" /* 19764 */;
-import VoicePanelConnectButtonDefault from "VoicePanelConnectButton" /* 19767 */;
-import VoicePanelChatButtonDefault from "VoicePanelChatButton" /* 19773 */;
-import VoicePanelDisconnectCancelButtonDefault from "VoicePanelDisconnectCancelButton" /* 19775 */;
-import VoicePanelVideoButtonDefault from "VoicePanelVideoButton" /* 19777 */;
-import VoicePanelSoundboardButtonDefault from "VoicePanelSoundboardButton" /* 19778 */;
-import VoicePanelScreenshareButtonDefault from "VoicePanelScreenshareButton" /* 19779 */;
-import VoicePanelDrawerToggleButtonDefault from "VoicePanelDrawerToggleButton" /* 19782 */;
-import VoicePanelRaiseHandButtonDefault from "VoicePanelRaiseHandButton" /* 19783 */;
-import VoicePanelStageAudienceButtonDefault from "VoicePanelStageAudienceButton" /* 19784 */;
-import VoicePanelLeaveStageButtonDefault from "VoicePanelLeaveStageButton" /* 19786 */;
-import useShowConnectedControlsDefault from "useShowConnectedControls" /* 19787 */;
+// Module 20131 (useControlsButtons)
+import useCanSpeakInChannelDefault from "useCanSpeakInChannel" /* 9854 */;
+import VoicePanelStateContextDefault from "VoicePanelStateContext" /* 11427 */;
+import MobileGoLiveEntrypointExperiment from "MobileGoLiveEntrypointExperiment" /* 20037 */;
+import VoicePanelMicButton from "VoicePanelMicButton" /* 20132 */;
+import VoicePanelConnectButtonDefault from "VoicePanelConnectButton" /* 20135 */;
+import VoicePanelChatButtonDefault from "VoicePanelChatButton" /* 20141 */;
+import VoicePanelDisconnectCancelButtonDefault from "VoicePanelDisconnectCancelButton" /* 20143 */;
+import VoicePanelVideoButtonDefault from "VoicePanelVideoButton" /* 20145 */;
+import VoicePanelSoundboardButtonDefault from "VoicePanelSoundboardButton" /* 20146 */;
+import VoicePanelScreenshareButtonDefault from "VoicePanelScreenshareButton" /* 20147 */;
+import VoicePanelDrawerToggleButtonDefault from "VoicePanelDrawerToggleButton" /* 20150 */;
+import VoicePanelRaiseHandButtonDefault from "VoicePanelRaiseHandButton" /* 20151 */;
+import VoicePanelStageAudienceButtonDefault from "VoicePanelStageAudienceButton" /* 20152 */;
+import VoicePanelLeaveStageButtonDefault from "VoicePanelLeaveStageButton" /* 20154 */;
+import useShowConnectedControlsDefault from "useShowConnectedControls" /* 20155 */;
 import noop from "module_19" /* 19 */;
-import ChannelStore from "ChannelStore" /* 5000 */;
-import MediaEngineStore from "MediaEngineStore" /* 2134 */;
+import ChannelStore from "ChannelStore" /* 5003 */;
+import MediaEngineStore from "MediaEngineStore" /* 2135 */;
 
 const require = globalThis.__r;
 const MobileGoLiveEntrypointExperimentDefault = MobileGoLiveEntrypointExperiment;
 
-const useStateFromSharedValueDefault = tmp(8807);
+const useStateFromSharedValueDefault = tmp(8810);
 require = fn;
 function getButtons(c1, stateFromStores, c2, memo) {
   if (c1) {
@@ -113,7 +113,7 @@ function getButtons(c1, stateFromStores, c2, memo) {
     arr2 = items1;
   }
 }
-const VoicePanelControlsConstants = fn(11422);
+const VoicePanelControlsConstants = fn(11426);
 ({ CONTROLS_BUTTON_SIZE_LARGE: closure_6, CONTROLS_BUTTON_SIZE_NORMAL: metroImportDefault } = VoicePanelControlsConstants);
 const InputModes = fn(1071).InputModes;
 const jsx = fn(21).jsx;
@@ -222,7 +222,7 @@ export default function useControlsButtons() {
   useControlsButtonsTsx1.__closure = items5;
   useControlsButtonsTsx1.__workletHash = 5736026634823;
   useControlsButtonsTsx1.__initData = tmp13;
-  const derivedValue = require("module_1656").useDerivedValue(useControlsButtonsTsx1);
+  const derivedValue = require("module_1657").useDerivedValue(useControlsButtonsTsx1);
   const tmp18 = useStateFromSharedValueDefault(derivedValue);
   constants = tmp18;
   const items6 = [tmp4, stateFromStores, tmp18, treatment, memo];

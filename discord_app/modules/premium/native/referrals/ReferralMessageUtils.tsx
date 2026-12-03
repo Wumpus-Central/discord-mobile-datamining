@@ -1,8 +1,8 @@
-// === Module 12148: ReferralMessageUtils ===
+// === Module 12140: ReferralMessageUtils ===
 
-// Module 12148 (ReferralMessageUtils)
-import SubscriptionStore from "SubscriptionStore" /* 2181 */;
-import UserOfferStore from "UserOfferStore" /* 5963 */;
+// Module 12140 (ReferralMessageUtils)
+import SubscriptionStore from "SubscriptionStore" /* 2182 */;
+import UserOfferStore from "UserOfferStore" /* 5965 */;
 
 const size = fn(2);
 let result = size.fileFinishedImporting("modules/premium/native/referrals/ReferralMessageUtils.tsx");

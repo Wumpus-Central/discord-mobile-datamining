@@ -1,13 +1,13 @@
-// === Module 19347: ThreadAutoArchiveBottomSheet ===
+// === Module 19715: ThreadAutoArchiveBottomSheet ===
 
-// Module 19347 (ThreadAutoArchiveBottomSheet)
-import TableRadioRow from "TableRadioRow" /* 6848 */;
+// Module 19715 (ThreadAutoArchiveBottomSheet)
+import TableRadioRow from "TableRadioRow" /* 6851 */;
 import noop from "module_19" /* 19 */;
 
 const require = globalThis.__r;
 
 require = fn;
-const ChannelFlags = fn(5007).ChannelFlags;
+const ChannelFlags = fn(5010).ChannelFlags;
 const jsx = fn(21).jsx;
 const size = fn(2);
 const result = size.fileFinishedImporting("modules/threads/native/components/ThreadAutoArchiveBottomSheet.tsx");

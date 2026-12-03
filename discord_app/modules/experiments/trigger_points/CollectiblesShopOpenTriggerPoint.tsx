@@ -1,7 +1,7 @@
-// === Module 17667: CollectiblesShopOpenTriggerPoint ===
+// === Module 17724: CollectiblesShopOpenTriggerPoint ===
 
-// Module 17667 (CollectiblesShopOpenTriggerPoint)
-import ExperimentConstants from "ExperimentConstants" /* 5569 */;
+// Module 17724 (CollectiblesShopOpenTriggerPoint)
+import ExperimentConstants from "ExperimentConstants" /* 5571 */;
 import Helpers from "Helpers" /* 10103 */;
 import size from "module_2" /* 2 */;
 

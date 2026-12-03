@@ -1,12 +1,12 @@
-// === Module 9007: ForumActionCreators ===
+// === Module 9010: ForumActionCreators ===
 
-// Module 9007 (ForumActionCreators)
+// Module 9010 (ForumActionCreators)
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import util from "util" /* 1112 */;
 import HTTPUtils from "HTTPUtils" /* 1286 */;
-import AnalyticsFeedItemSeenActionCreators from "AnalyticsFeedItemSeenActionCreators" /* 9008 */;
-import ForumChannelSeenManager from "ForumChannelSeenManager" /* 9009 */;
-import AnalyticsFeedItemSeenManager from "AnalyticsFeedItemSeenManager" /* 9010 */;
+import AnalyticsFeedItemSeenActionCreators from "AnalyticsFeedItemSeenActionCreators" /* 9011 */;
+import ForumChannelSeenManager from "ForumChannelSeenManager" /* 9012 */;
+import AnalyticsFeedItemSeenManager from "AnalyticsFeedItemSeenManager" /* 9013 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 
 require = fn;
@@ -31,7 +31,7 @@ let closure_7 = async function _withErrorHandling(arg0) {
       const obj2 = { value, done: true };
       return obj2;
     } else {
-      return { value: "JSON", done: "JSON" };
+      return { value: "JSON", done: null };
     }
   } else {
     try {
@@ -172,7 +172,7 @@ export default {
     closure_0 = id;
     closure_1 = arg1;
     return (async () => {
-      await v1(8169).unarchiveThreadIfNecessary(tmp4);
+      await v1(8173).unarchiveThreadIfNecessary(tmp4);
       const HTTP = tmp4(1286).HTTP;
       const request = { url: closure_1_5.CHANNEL(closure_128_0), body: { applied_tags: closure_128_1 }, rejectWithError: tmp4(1286).rejectWithMigratedError() };
       return HTTP.patch(request);
@@ -204,7 +204,7 @@ export default {
     return (async () => {
       const channelId = tmp3;
       channelId(572).dispatch({ type: "FORUM_SEARCH_START", channelId });
-      await channelId(8169).searchThreads(closure_0, channelId, closure_2, closure_3, closure_4);
+      await channelId(8173).searchThreads(closure_0, channelId, closure_2, closure_3, closure_4);
       if (1 === tmp7) {
         dependencyMap = 0;
         channelId(572).dispatch({ type: "FORUM_SEARCH_FAILURE", channelId: closure_129_1 });
@@ -215,8 +215,8 @@ export default {
         throw value;
       } else if (arg0 !== 2) {
         closure_128_0 = value;
-        guild_id(8171).trackForumSearched({ guildId: closure_129_0, channelId: closure_129_1, numSearchResults: closure_128_0.length });
-        guild_id(8171);
+        guild_id(8175).trackForumSearched({ guildId: closure_129_0, channelId: closure_129_1, numSearchResults: closure_128_0.length });
+        guild_id(8175);
         channelId(572).dispatch({ type: "FORUM_SEARCH_SUCCESS", channelId: closure_129_1, threadIds: closure_128_0 });
         dependencyMap = 0;
         channelId(572);

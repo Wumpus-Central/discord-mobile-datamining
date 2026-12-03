@@ -1,16 +1,16 @@
-// === Module 13134: ChatInputAppCommandManager ===
+// === Module 13129: ChatInputAppCommandManager ===
 
-// Module 13134 (ChatInputAppCommandManager)
+// Module 13129 (ChatInputAppCommandManager)
 import nativeDefault from "native" /* 575 */;
-import useGameProfileObscured from "useGameProfileObscured" /* 6736 */;
-import ChatInputCommandOptionParser from "ChatInputCommandOptionParser" /* 12188 */;
-import ApplicationCommandManagerDefault from "ApplicationCommandManager" /* 13135 */;
+import useGameProfileObscured from "useGameProfileObscured" /* 6739 */;
+import ChatInputCommandOptionParser from "ChatInputCommandOptionParser" /* 12180 */;
+import ApplicationCommandManagerDefault from "ApplicationCommandManager" /* 13130 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
-import ApplicationCommandAutocompleteStore from "ApplicationCommandAutocompleteStore" /* 8197 */;
-import ApplicationCommandStore from "ApplicationCommandStore" /* 8198 */;
-import GameStore from "GameStore" /* 2143 */;
-import GameAutocompleteStore from "GameAutocompleteStore" /* 6733 */;
+import ApplicationCommandAutocompleteStore from "ApplicationCommandAutocompleteStore" /* 8201 */;
+import ApplicationCommandStore from "ApplicationCommandStore" /* 8202 */;
+import GameStore from "GameStore" /* 2144 */;
+import GameAutocompleteStore from "GameAutocompleteStore" /* 6736 */;
 import UserStore from "UserStore" /* 1388 */;
 
 require = fn;
@@ -303,9 +303,9 @@ class ChatInputAppCommandManager {
     return null;
   }
 }
-const ChannelAutocompleteConstants = fn(6632);
+const ChannelAutocompleteConstants = fn(6634);
 ({ extractGameMentionIds: closure_11, GAME_MENTION_RAW_RE_GLOBAL: closure_12, GAME_MENTION_SENTINEL: map1 } = ChannelAutocompleteConstants);
-const createStyles = fn(5151);
+const createStyles = fn(5154);
 let obj = { commandOption: { backgroundColor: nativeDefault.colors.KEYWORD_HIGHLIGHT_BACKGROUND, color: nativeDefault.colors.TEXT_DEFAULT, borderRadius: nativeDefault.radii.xs, fontSize: 14 }, commandErrorOption: null, gameMention: null, timestampMention: null, autocomplete: null };
 let obj3 = { backgroundColor: nativeDefault.colors.KEYWORD_HIGHLIGHT_BACKGROUND, color: nativeDefault.colors.TEXT_DEFAULT, borderRadius: nativeDefault.radii.xs, fontSize: 14 };
 obj.commandErrorOption = { backgroundColor: nativeDefault.colors.KEYWORD_HIGHLIGHT_BACKGROUND, color: nativeDefault.colors.TEXT_FEEDBACK_CRITICAL, borderRadius: nativeDefault.radii.xs, fontSize: 14 };

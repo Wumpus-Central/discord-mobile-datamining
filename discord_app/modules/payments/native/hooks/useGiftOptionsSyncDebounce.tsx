@@ -2,7 +2,7 @@
 
 // Module 10253 (useGiftOptionsSyncDebounce)
 import applyDefault from "apply" /* 12 */;
-import useInitialValueDefault from "useInitialValue" /* 6620 */;
+import useInitialValueDefault from "useInitialValue" /* 6622 */;
 import noop from "module_19" /* 19 */;
 
 const size = fn(2);

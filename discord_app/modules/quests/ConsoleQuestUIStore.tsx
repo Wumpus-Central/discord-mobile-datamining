@@ -1,6 +1,6 @@
-// === Module 9589: ConsoleQuestUIStore ===
+// === Module 9591: ConsoleQuestUIStore ===
 
-// Module 9589 (ConsoleQuestUIStore)
+// Module 9591 (ConsoleQuestUIStore)
 import module_560 from "module_560" /* 560 */;
 import size from "module_2" /* 2 */;
 

@@ -1,17 +1,17 @@
-// === Module 11541: PinotChannelLabel ===
+// === Module 11543: PinotChannelLabel ===
 
-// Module 11541 (PinotChannelLabel)
+// Module 11543 (PinotChannelLabel)
 import util from "util" /* 1112 */;
-import _modDef3641 from "module_3641" /* 3641 */;
-import PinotChannelLabelAnchor from "PinotChannelLabelAnchor" /* 11542 */;
-import useAttachPinotMemberCoachmark from "useAttachPinotMemberCoachmark" /* 11543 */;
-import ChannelHeaderShared from "ChannelHeaderShared" /* 11548 */;
+import _modDef3644 from "module_3644" /* 3644 */;
+import PinotChannelLabelAnchor from "PinotChannelLabelAnchor" /* 11544 */;
+import useAttachPinotMemberCoachmark from "useAttachPinotMemberCoachmark" /* 11545 */;
+import ChannelHeaderShared from "ChannelHeaderShared" /* 11550 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
 const View = fn(17).View;
 const jsx = fn(21).jsx;
-const createStyles = fn(5151);
+const createStyles = fn(5154);
 let closure_6 = createStyles.createStyles((marginStart) => {
   const obj = { label: { marginStart } };
   return obj;
@@ -21,7 +21,7 @@ const result = size.fileFinishedImporting("modules/pinot/native/PinotChannelLabe
 
 export function getPinotChannelLabelText() {
   const intl = util.intl;
-  return intl.string(_modDef3641.uneDIi);
+  return intl.string(_modDef3644.uneDIi);
 }
 export function PinotChannelLabel(arg0) {
   ({ channel, insetStart } = arg0);
@@ -46,7 +46,7 @@ export function PinotChannelLabel(arg0) {
   };
   const obj4 = { children: null };
   const intl = util.intl;
-  obj4.children = intl.string(_modDef3641.uneDIi);
+  obj4.children = intl.string(_modDef3644.uneDIi);
   obj3.children = jsx(ChannelHeaderShared.SubtitleText, { children: null });
   return <View ref={noop.useCallback((current) => {
     ref1.current = current;

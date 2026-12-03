@@ -1,15 +1,15 @@
-// === Module 16212: UserProfileEditorV2RouteContext ===
+// === Module 16267: UserProfileEditorV2RouteContext ===
 
-// Module 16212 (UserProfileEditorV2RouteContext)
-import ContextUtilsDefault from "ContextUtils" /* 5941 */;
-import UserProfileEditorV2Route from "UserProfileEditorV2Route" /* 16213 */;
+// Module 16267 (UserProfileEditorV2RouteContext)
+import ContextUtilsDefault from "ContextUtils" /* 5943 */;
+import UserProfileEditorV2Route from "UserProfileEditorV2Route" /* 16268 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
 import ProfileCustomizationNavigationStore from "ProfileCustomizationNavigationStore" /* 10216 */;
 
 require = fn;
 let closure_5 = fn(1081).ProfileCustomizationSubsection;
-let UserProfileSections = fn(8674).UserProfileSections;
+let UserProfileSections = fn(8677).UserProfileSections;
 const jsx = fn(21).jsx;
 [closure_8, tmp4] = ContextUtilsDefault();
 const size = fn(2);
@@ -23,9 +23,9 @@ export function UserProfileEditorV2RouteProvider(children) {
   UserProfileSections = undefined;
   const tmp = memo.useField("subsection") === route.GUILD;
   dependencyMap = tmp;
-  const isMobileWidgetEditingEnabled = defaultSection(15516).useIsMobileWidgetEditingEnabled("ProfileCustomizationSettingScreenV2");
-  let obj = defaultSection(15516);
-  const params = defaultSection(7263).useSettingNavigationRoute().params;
+  const isMobileWidgetEditingEnabled = defaultSection(15568).useIsMobileWidgetEditingEnabled("ProfileCustomizationSettingScreenV2");
+  let obj = defaultSection(15568);
+  const params = defaultSection(7266).useSettingNavigationRoute().params;
   let initialTab;
   if (params != null) {
     initialTab = params.initialTab;
@@ -45,7 +45,7 @@ export function UserProfileEditorV2RouteProvider(children) {
   }), 2);
   route = tmp4[0];
   UserProfileSections = tmp6;
-  let obj2 = defaultSection(7263);
+  let obj2 = defaultSection(7266);
   const obj3 = initialTab;
   if (!tmp7) {
     const obj4 = { section: "content", tab: UserProfileSections.MAIN };

@@ -1,6 +1,6 @@
-// === Module 5736: ScreenIndexFrozen ===
+// === Module 5738: ScreenIndexFrozen ===
 
-// Module 5736 (ScreenIndexFrozen)
+// Module 5738 (ScreenIndexFrozen)
 import noop from "module_19" /* 19 */;
 
 const require = globalThis.__r;
@@ -34,7 +34,7 @@ export function removeFrozenScreenIndexesChangedListener(arg0) {
 }
 export function useIsScreenIndexFrozenSharedValue(arg0) {
   _require = arg0;
-  sharedValue = require("module_1656").useSharedValue(set.has(arg0));
+  sharedValue = require("module_1657").useSharedValue(set.has(arg0));
   items = [arg0, sharedValue];
   const effect = noop.useEffect(() => {
     const fn = () => {

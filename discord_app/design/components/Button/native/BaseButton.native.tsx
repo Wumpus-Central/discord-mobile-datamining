@@ -1,27 +1,27 @@
-// === Module 5692: Button/BaseButton ===
+// === Module 5694: Button/BaseButton ===
 
-// Module 5692 (Button/BaseButton)
+// Module 5694 (Button/BaseButton)
 import GlobalUtils from "GlobalUtils" /* 1256 */;
 import PlatformUtils from "PlatformUtils" /* 1380 */;
-import native from "native" /* 5212 */;
-import ButtonHooks from "ButtonHooks" /* 5690 */;
+import native from "native" /* 5215 */;
+import ButtonHooks from "ButtonHooks" /* 5692 */;
 import _objectWithoutProperties from "_objectWithoutProperties" /* 109 */;
 import noop from "module_19" /* 19 */;
-import module_1656_mod from "module_1656" /* 1656 */;
+import module_1657_mod from "module_1657" /* 1657 */;
 
 require = fn;
 let closure_2 = ["style"];
 get_ActivityIndicator = fn(17);
 ({ Pressable, TouchableOpacity } = get_ActivityIndicator);
 const ThemeTypes = fn(1071).ThemeTypes;
-const IOS_POINTER_STYLE = fn(5693).IOS_POINTER_STYLE;
+const IOS_POINTER_STYLE = fn(5695).IOS_POINTER_STYLE;
 const jsx = fn(21).jsx;
-const createStyles = fn(5151);
+const createStyles = fn(5154);
 let closure_8 = createStyles.createStyles({ disabled: { opacity: 0.5 } });
-let module_1656 = module_1656_mod;
-let closure_9 = module_1656.createAnimatedComponent(Pressable);
-let module_1656 = module_1656_mod;
-let closure_10 = module_1656.createAnimatedComponent(TouchableOpacity);
+let module_1657 = module_1657_mod;
+let closure_9 = module_1657.createAnimatedComponent(Pressable);
+let module_1657 = module_1657_mod;
+let closure_10 = module_1657.createAnimatedComponent(TouchableOpacity);
 const size = fn(2);
 const result = size.fileFinishedImporting("design/components/Button/native/BaseButton.native.tsx");
 

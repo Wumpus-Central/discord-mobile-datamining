@@ -1,14 +1,14 @@
-// === Module 16345: UserProfilePremiumUpsellCard ===
+// === Module 16400: UserProfilePremiumUpsellCard ===
 
-// Module 16345 (UserProfilePremiumUpsellCard)
-import useSafeAreaInsetsDefault from "useSafeAreaInsets" /* 1631 */;
-import Text_Text from "Text/Text" /* 5670 */;
-import UserSettingsModalActionCreatorsDefault from "UserSettingsModalActionCreators" /* 7260 */;
-import useAnalyticsLocationsDefault from "useAnalyticsLocations" /* 7566 */;
-import AnalyticsLocationDefault from "AnalyticsLocation" /* 7593 */;
+// Module 16400 (UserProfilePremiumUpsellCard)
+import useSafeAreaInsetsDefault from "useSafeAreaInsets" /* 1632 */;
+import Text_Text from "Text/Text" /* 5672 */;
+import UserSettingsModalActionCreatorsDefault from "UserSettingsModalActionCreators" /* 7263 */;
+import useAnalyticsLocationsDefault from "useAnalyticsLocations" /* 7569 */;
+import AnalyticsLocationDefault from "AnalyticsLocation" /* 7596 */;
 import PremiumFeaturesCards from "PremiumFeaturesCards" /* 10000 */;
 import openPremiumModalDefault from "openPremiumModal" /* 10030 */;
-import UserProfileUpsellCardDefault from "UserProfileUpsellCard" /* 16319 */;
+import UserProfileUpsellCardDefault from "UserProfileUpsellCard" /* 16374 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
@@ -19,7 +19,7 @@ function UpsellCardLayout(arg0) {
 }
 function PreviewNitroCard(style) {
   let navigation;
-  navigation = navigation(1503).useNavigation();
+  navigation = navigation(1504).useNavigation();
   items = [navigation];
   const obj2 = { style: style.style, ctaText: null, description: null, onPress: null };
   const callback = noop.useCallback(() => {
@@ -35,7 +35,7 @@ function PreviewNitroCard(style) {
 }
 function GetNitroCard(style) {
   let analyticsLocations;
-  let nitroTrialCtaOverride = analyticsLocations(5959).useNitroTrialCtaOverride();
+  let nitroTrialCtaOverride = analyticsLocations(5961).useNitroTrialCtaOverride();
   analyticsLocations = useAnalyticsLocationsDefault(items).analyticsLocations;
   items = [analyticsLocations];
   const obj2 = { style: style.style, ctaText: null, description: null, onPress: null };
@@ -57,7 +57,7 @@ const Constants = fn(1071);
 ({ AnalyticsObjects: closure_4, AnalyticsPages: hasOwnProperty, AnalyticsSections: closure_6, UserSettingsSections: metroImportDefault } = Constants);
 const jsx = fn(21).jsx;
 let items = [AnalyticsLocationDefault.USER_SETTINGS_TRY_OUT_PREMIUM];
-const createStyles = fn(5151);
+const createStyles = fn(5154);
 let closure_10 = createStyles.createStyles((bottom) => {
   const obj = { container: { position: "absolute", bottom, start: 0, end: 0 } };
   return obj;

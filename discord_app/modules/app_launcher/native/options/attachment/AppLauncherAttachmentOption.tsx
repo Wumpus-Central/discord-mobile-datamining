@@ -1,11 +1,11 @@
-// === Module 12903: AppLauncherAttachmentOption ===
+// === Module 12896: AppLauncherAttachmentOption ===
 
-// Module 12903 (AppLauncherAttachmentOption)
+// Module 12896 (AppLauncherAttachmentOption)
 import nativeDefault from "native" /* 575 */;
-import FileIcon from "FileIcon" /* 10731 */;
-import AttachmentPreviewDefault from "AttachmentPreview" /* 10782 */;
+import FileIcon from "FileIcon" /* 10735 */;
+import AttachmentPreviewDefault from "AttachmentPreview" /* 10786 */;
 import noop from "module_19" /* 19 */;
-import UploadAttachmentStore from "UploadAttachmentStore" /* 8179 */;
+import UploadAttachmentStore from "UploadAttachmentStore" /* 8183 */;
 
 require = fn;
 function AttachmentPreviewAppLauncher(arg0) {
@@ -16,9 +16,9 @@ function AttachmentPreviewAppLauncher(arg0) {
   return jsx(AttachmentPreviewDefault, { uri, isImage, isVideo, width, height, style: tmp.selectedImage, defaultPreview: jsx(FileIcon.FileIcon, { size: "sm" }) });
 }
 const View = fn(17).View;
-const DraftType = fn(8172).DraftType;
+const DraftType = fn(8176).DraftType;
 const jsx = fn(21).jsx;
-const createStyles = fn(5151);
+const createStyles = fn(5154);
 let obj2 = { imageIconWrapper: null, selectedImage: null };
 let size = { justifyContent: "center", alignItems: "center", backgroundColor: nativeDefault.colors.BACKGROUND_MOD_SUBTLE, width: 32, height: 32, borderRadius: nativeDefault.radii.lg };
 obj2.imageIconWrapper = size;

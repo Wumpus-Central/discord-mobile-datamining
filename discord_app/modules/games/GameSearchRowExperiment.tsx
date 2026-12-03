@@ -1,7 +1,7 @@
-// === Module 13112: GameSearchRowExperiment ===
+// === Module 13107: GameSearchRowExperiment ===
 
-// Module 13112 (GameSearchRowExperiment)
-import ApexExperiment from "ApexExperiment" /* 1452 */;
+// Module 13107 (GameSearchRowExperiment)
+import ApexExperiment from "ApexExperiment" /* 1453 */;
 import size from "module_2" /* 2 */;
 
 const apexExperiment = ApexExperiment.createApexExperiment({ name: "2026-09-game-search-row", kind: "user", defaultConfig: { extraChromeEnabled: false }, variations: { 0: { extraChromeEnabled: false }, 1: { extraChromeEnabled: true } } });

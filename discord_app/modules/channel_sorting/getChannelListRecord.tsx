@@ -1,12 +1,12 @@
-// === Module 13617: getChannelListRecord ===
+// === Module 13613: getChannelListRecord ===
 
-// Module 13617 (getChannelListRecord)
-import FavoritesUtils from "FavoritesUtils" /* 5025 */;
-import ChannelStore from "ChannelStore" /* 5000 */;
-import GuildChannelStore_mod from "GuildChannelStore" /* 5081 */;
+// Module 13613 (getChannelListRecord)
+import FavoritesUtils from "FavoritesUtils" /* 5028 */;
+import ChannelStore from "ChannelStore" /* 5003 */;
+import GuildChannelStore_mod from "GuildChannelStore" /* 5084 */;
 
 require = fn;
-let GuildChannelStore = fn(5081);
+let GuildChannelStore = fn(5084);
 ({ GUILD_SELECTABLE_CHANNELS_KEY: c3, GUILD_VOCAL_CHANNELS_KEY: closure_4 } = GuildChannelStore);
 let GuildChannelStore = GuildChannelStore_mod;
 const ChannelTypes = fn(1071).ChannelTypes;

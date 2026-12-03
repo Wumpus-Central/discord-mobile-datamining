@@ -1,27 +1,27 @@
-// === Module 13180: ChatInputGuardWrapper ===
+// === Module 13175: ChatInputGuardWrapper ===
 
-// Module 13180 (ChatInputGuardWrapper)
-import CommunicationDisabledUtils from "CommunicationDisabledUtils" /* 5070 */;
-import AutomodPermissionUtils from "AutomodPermissionUtils" /* 5089 */;
-import AppAnalyticsUtilsDefault from "AppAnalyticsUtils" /* 5533 */;
-import MemberVerificationUtils from "MemberVerificationUtils" /* 6621 */;
-import RelationshipActionCreatorsDefault from "RelationshipActionCreators" /* 7916 */;
-import navigateToThreadCreation from "navigateToThreadCreation" /* 11259 */;
+// Module 13175 (ChatInputGuardWrapper)
+import CommunicationDisabledUtils from "CommunicationDisabledUtils" /* 5073 */;
+import AutomodPermissionUtils from "AutomodPermissionUtils" /* 5092 */;
+import AppAnalyticsUtilsDefault from "AppAnalyticsUtils" /* 5535 */;
+import MemberVerificationUtils from "MemberVerificationUtils" /* 6623 */;
+import RelationshipActionCreatorsDefault from "RelationshipActionCreators" /* 7920 */;
+import navigateToThreadCreation from "navigateToThreadCreation" /* 11263 */;
 import GuildRoleConnectionsModalActionCreators from "GuildRoleConnectionsModalActionCreators" /* 11699 */;
 import noop from "module_19" /* 19 */;
-import LurkingStore from "LurkingStore" /* 5084 */;
-import GuildMemberStore from "GuildMemberStore" /* 5063 */;
-import GuildStore from "GuildStore" /* 5022 */;
-import GuildVerificationStore from "GuildVerificationStore" /* 5982 */;
-import RelationshipStore from "RelationshipStore" /* 5093 */;
+import LurkingStore from "LurkingStore" /* 5087 */;
+import GuildMemberStore from "GuildMemberStore" /* 5066 */;
+import GuildStore from "GuildStore" /* 5025 */;
+import GuildVerificationStore from "GuildVerificationStore" /* 5984 */;
+import RelationshipStore from "RelationshipStore" /* 5096 */;
 import UserStore from "UserStore" /* 1388 */;
 
 require = fn;
-const isThread = fn(5004).isThread;
-const TextAreaCta = fn(12716).TextAreaCta;
+const isThread = fn(5007).isThread;
+const TextAreaCta = fn(12709).TextAreaCta;
 const Constants = fn(1071);
 ({ AnalyticEvents: closure_11, ChannelTypes: closure_12, VerificationCriteria: map1 } = Constants);
-let closure_14 = fn(7313).PHONE_VERIFICATION_MODAL_KEY;
+let closure_14 = fn(7316).PHONE_VERIFICATION_MODAL_KEY;
 const jsx = fn(21).jsx;
 const size = fn(2);
 let result = size.fileFinishedImporting("modules/chat_input/native/guard/ChatInputGuardWrapper.tsx");

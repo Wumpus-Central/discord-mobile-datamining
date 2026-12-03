@@ -1,6 +1,6 @@
-// === Module 11266: AttachmentConstants ===
+// === Module 11270: AttachmentConstants ===
 
-// Module 11266 (AttachmentConstants)
+// Module 11270 (AttachmentConstants)
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("../discord_common/js/shared/shared-constants/AttachmentConstants.tsx");

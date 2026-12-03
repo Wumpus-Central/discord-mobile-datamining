@@ -2,7 +2,7 @@
 
 // Module 10424 (XLargeIcon)
 import nativeDefault from "native" /* 575 */;
-import BaseIconImage from "BaseIconImage" /* 5863 */;
+import BaseIconImage from "BaseIconImage" /* 5865 */;
 import _mod10425 from "module_10425" /* 10425 */;
 import noop from "module_19" /* 19 */;
 

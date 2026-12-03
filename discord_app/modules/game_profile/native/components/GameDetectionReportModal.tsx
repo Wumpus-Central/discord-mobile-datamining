@@ -1,11 +1,11 @@
-// === Module 9504: GameDetectionReportModal ===
+// === Module 9507: GameDetectionReportModal ===
 
-// Module 9504 (GameDetectionReportModal)
+// Module 9507 (GameDetectionReportModal)
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1112 */;
-import NavigatorHeader from "NavigatorHeader" /* 6784 */;
-import Navigator from "Navigator" /* 7268 */;
-import GameProfileAnalyticUtils from "GameProfileAnalyticUtils" /* 9297 */;
+import NavigatorHeader from "NavigatorHeader" /* 6787 */;
+import Navigator from "Navigator" /* 7271 */;
+import GameProfileAnalyticUtils from "GameProfileAnalyticUtils" /* 9300 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
 
@@ -124,7 +124,7 @@ function ReportContent(applicationId) {
           }, 100);
         },
       hasIcons: null,
-      children: "none"
+      children: "USER_GUILD_SETTINGS_GUILD_AND_CHANNELS_UPDATE"
     };
     const obj8 = { value: "wrong_game_shown", label: null };
     const intl5 = tmp2(tmp3[12]).intl;
@@ -229,7 +229,7 @@ get_ActivityIndicator = fn(17);
 const jsxProd = fn(21);
 ({ jsx: metroImportDefault, jsxs: closure_8, Fragment: closure_9 } = jsxProd);
 let c10 = "game-detection-report";
-const createStyles = fn(5151);
+const createStyles = fn(5154);
 let obj2 = { container: { flex: 1, backgroundColor: nativeDefault.colors.BACKGROUND_BASE_LOW }, content: null, submitContainer: null };
 let obj3 = { flex: 1, backgroundColor: nativeDefault.colors.BACKGROUND_BASE_LOW };
 obj2.content = { padding: nativeDefault.space.PX_16, gap: nativeDefault.space.PX_24 };

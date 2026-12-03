@@ -1,24 +1,24 @@
-// === Module 6079: CheckpointConstants ===
+// === Module 6081: CheckpointConstants ===
 
-// Module 6079 (CheckpointConstants)
-import _modDef3573 from "module_3573" /* 3573 */;
+// Module 6081 (CheckpointConstants)
+import _modDef3576 from "module_3576" /* 3576 */;
 
-const items = [{ list: "gamesByPlayers", label: _modDef3573.b4s18j }, , , ];
-const obj = { list: "gamesByPlayers", label: _modDef3573.b4s18j };
-items[1] = { list: "newGamesByPlayers", label: _modDef3573.DcxpNj };
-const obj2 = { list: "newGamesByPlayers", label: _modDef3573.DcxpNj };
-items[2] = { list: "indieGamesByPlayers", label: _modDef3573.OAUTki };
-const obj3 = { list: "indieGamesByPlayers", label: _modDef3573.OAUTki };
-items[3] = { list: "gamesByStreamWatchMinutes", label: _modDef3573.M1L00s };
+const items = [{ list: "gamesByPlayers", label: _modDef3576.b4s18j }, , , ];
+const obj = { list: "gamesByPlayers", label: _modDef3576.b4s18j };
+items[1] = { list: "newGamesByPlayers", label: _modDef3576.DcxpNj };
+const obj2 = { list: "newGamesByPlayers", label: _modDef3576.DcxpNj };
+items[2] = { list: "indieGamesByPlayers", label: _modDef3576.OAUTki };
+const obj3 = { list: "indieGamesByPlayers", label: _modDef3576.OAUTki };
+items[3] = { list: "gamesByStreamWatchMinutes", label: _modDef3576.M1L00s };
 const obj5 = {};
-obj5[fn(6080).CheckpointTraitRarity.DEFAULT] = _modDef3573.bP4GV1;
-obj5[fn(6080).CheckpointTraitRarity.COMMON] = _modDef3573.QwkKWr;
-obj5[fn(6080).CheckpointTraitRarity.RARE] = _modDef3573.KLmNgL;
-obj5[fn(6080).CheckpointTraitRarity.EPIC] = _modDef3573.hAmdLZ;
-obj5[fn(6080).CheckpointTraitRarity.ULTRA] = _modDef3573.Tv4xyf;
-obj5[fn(6080).CheckpointTraitRarity.NITRO] = _modDef3573["0ModIv"];
-const items1 = [fn(6080).CheckpointTraitRarity.ULTRA, fn(6080).CheckpointTraitRarity.EPIC, fn(6080).CheckpointTraitRarity.RARE, fn(6080).CheckpointTraitRarity.COMMON, fn(6080).CheckpointTraitRarity.DEFAULT, fn(6080).CheckpointTraitRarity.NITRO];
-const items2 = [fn(6080).CheckpointTraitRarity.DEFAULT, fn(6080).CheckpointTraitRarity.COMMON, fn(6080).CheckpointTraitRarity.RARE, fn(6080).CheckpointTraitRarity.EPIC, fn(6080).CheckpointTraitRarity.ULTRA, fn(6080).CheckpointTraitRarity.NITRO];
+obj5[fn(6082).CheckpointTraitRarity.DEFAULT] = _modDef3576.bP4GV1;
+obj5[fn(6082).CheckpointTraitRarity.COMMON] = _modDef3576.QwkKWr;
+obj5[fn(6082).CheckpointTraitRarity.RARE] = _modDef3576.KLmNgL;
+obj5[fn(6082).CheckpointTraitRarity.EPIC] = _modDef3576.hAmdLZ;
+obj5[fn(6082).CheckpointTraitRarity.ULTRA] = _modDef3576.Tv4xyf;
+obj5[fn(6082).CheckpointTraitRarity.NITRO] = _modDef3576["0ModIv"];
+const items1 = [fn(6082).CheckpointTraitRarity.ULTRA, fn(6082).CheckpointTraitRarity.EPIC, fn(6082).CheckpointTraitRarity.RARE, fn(6082).CheckpointTraitRarity.COMMON, fn(6082).CheckpointTraitRarity.DEFAULT, fn(6082).CheckpointTraitRarity.NITRO];
+const items2 = [fn(6082).CheckpointTraitRarity.DEFAULT, fn(6082).CheckpointTraitRarity.COMMON, fn(6082).CheckpointTraitRarity.RARE, fn(6082).CheckpointTraitRarity.EPIC, fn(6082).CheckpointTraitRarity.ULTRA, fn(6082).CheckpointTraitRarity.NITRO];
 const size = fn(2);
 const result = size.fileFinishedImporting("modules/checkpoint/CheckpointConstants.tsx");
 
@@ -53,7 +53,7 @@ export const CHECKPOINT_INTRODUCTION_FADE_IN_DURATION_MS = 1000;
 export const CHECKPOINT_2026_POWER_BAR_UNITS = 6;
 export const CHECKPOINT_2026_POWER_BAR_MIN_FILLED_UNITS = 1;
 export const CHECKPOINT_2026_POWER_BAR_MAX_FILLED_UNITS = 5;
-export const CHECKPOINT_RARITY_TO_COLOR = { [fn(6080).CheckpointTraitRarity.DEFAULT]: "#FFE047", [fn(6080).CheckpointTraitRarity.COMMON]: "#35ED7E", [fn(6080).CheckpointTraitRarity.RARE]: "#EF3054", [fn(6080).CheckpointTraitRarity.EPIC]: "#7D53DE", [fn(6080).CheckpointTraitRarity.ULTRA]: "#FC7A1E", [fn(6080).CheckpointTraitRarity.NITRO]: "#ABACB2" };
+export const CHECKPOINT_RARITY_TO_COLOR = { [fn(6082).CheckpointTraitRarity.DEFAULT]: "#FFE047", [fn(6082).CheckpointTraitRarity.COMMON]: "#35ED7E", [fn(6082).CheckpointTraitRarity.RARE]: "#EF3054", [fn(6082).CheckpointTraitRarity.EPIC]: "#7D53DE", [fn(6082).CheckpointTraitRarity.ULTRA]: "#FC7A1E", [fn(6082).CheckpointTraitRarity.NITRO]: "#ABACB2" };
 export const CHECKPOINT_RARITY_TO_LABEL_MESSAGE = obj5;
 export const CHECKPOINT_RARITY_ORDER_MOBILE = items1;
 export const CHECKPOINT_RARITY_ORDER_WEB = items2;

@@ -1,6 +1,6 @@
-// === Module 7696: RpcCommandInterception ===
+// === Module 7699: RpcCommandInterception ===
 
-// Module 7696 (RpcCommandInterception)
+// Module 7699 (RpcCommandInterception)
 import size from "module_2" /* 2 */;
 
 let global = null;

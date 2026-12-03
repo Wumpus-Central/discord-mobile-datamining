@@ -1,11 +1,11 @@
-// === Module 8697: matchUtils ===
+// === Module 8700: matchUtils ===
 
-// Module 8697 (matchUtils)
-import SpotifyConstants from "SpotifyConstants" /* 7679 */;
-import CrunchyrollConnectionConstants from "CrunchyrollConnectionConstants" /* 7866 */;
-import ContentInventoryTypes from "ContentInventoryTypes" /* 8698 */;
-import ContentInventoryListenedMediaProvider from "ContentInventoryListenedMediaProvider" /* 8700 */;
-import isCrunchyrollActivityDefault from "isCrunchyrollActivity" /* 8701 */;
+// Module 8700 (matchUtils)
+import SpotifyConstants from "SpotifyConstants" /* 7682 */;
+import CrunchyrollConnectionConstants from "CrunchyrollConnectionConstants" /* 7870 */;
+import ContentInventoryTypes from "ContentInventoryTypes" /* 8701 */;
+import ContentInventoryListenedMediaProvider from "ContentInventoryListenedMediaProvider" /* 8703 */;
+import isCrunchyrollActivityDefault from "isCrunchyrollActivity" /* 8704 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;
@@ -108,7 +108,7 @@ export function findMatchingEntry(entries, activity) {
   _require = activity;
   const found = entries.filter(require("utils").isEntryActive);
   if (activity.type === require("ActivityTypes").ActivityTypes.PLAYING) {
-    const found1 = found.filter(tmp(8698).isGamingLikeEntry);
+    const found1 = found.filter(tmp(8701).isGamingLikeEntry);
     let found2 = found1.find((extra) => {
       let name = closure_0;
       let game_name = extra.extra;
@@ -126,11 +126,11 @@ export function findMatchingEntry(entries, activity) {
       }
       return tmp;
     });
-  } else if (activity.type === tmp(5536).ActivityTypes.LISTENING) {
-    const found3 = found.filter(tmp(8698).isListenedSessionEntry);
+  } else if (activity.type === tmp(5538).ActivityTypes.LISTENING) {
+    const found3 = found.filter(tmp(8701).isListenedSessionEntry);
     found2 = found3.find((item) => isMatchingListeningActivity(item, closure_0));
-  } else if (activity.type === tmp(5536).ActivityTypes.WATCHING) {
-    const found4 = entries.filter(tmp(8698).isWatchedMediaEntry);
+  } else if (activity.type === tmp(5538).ActivityTypes.WATCHING) {
+    const found4 = entries.filter(tmp(8701).isWatchedMediaEntry);
     found2 = found4.find((extra) => {
       const tmp3 = isCrunchyrollActivityDefault(activity);
       let tmp4 = !tmp3;

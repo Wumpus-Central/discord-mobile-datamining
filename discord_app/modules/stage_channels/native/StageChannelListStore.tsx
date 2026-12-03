@@ -1,7 +1,7 @@
-// === Module 14231: StageChannelListStore ===
+// === Module 14270: StageChannelListStore ===
 
-// Module 14231 (StageChannelListStore)
-import _mod5066 from "module_5066" /* 5066 */;
+// Module 14270 (StageChannelListStore)
+import _mod5069 from "module_5069" /* 5069 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
 
@@ -28,7 +28,7 @@ export function useActiveSpeakerPillScrollHandler() {
     items = [, ];
     ({ listRef: arr[0], setListRef: arr[1] } = arg0);
     return items;
-  }, _mod5066.shallow), 2);
+  }, _mod5069.shallow), 2);
   const first = tmp[0];
   closure_1 = tmp3;
   items = [tmp[1]];
@@ -51,5 +51,5 @@ export function useActiveSpeakerPillState() {
     items = [, ];
     ({ showActiveSpeakerPill: arr[0], setShowActiveSpeakerPill: arr[1] } = arg0);
     return items;
-  }, _mod5066.shallow);
+  }, _mod5069.shallow);
 }

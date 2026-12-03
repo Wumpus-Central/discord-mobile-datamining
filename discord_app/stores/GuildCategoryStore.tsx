@@ -1,14 +1,14 @@
-// === Module 7512: GuildCategoryStore ===
+// === Module 7515: GuildCategoryStore ===
 
-// Module 7512 (GuildCategoryStore)
+// Module 7515 (GuildCategoryStore)
 import initializeDefault from "initialize" /* 504 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
-import getFlattedChannelListDefault from "getFlattedChannelList" /* 7513 */;
-import FavoriteStore from "FavoriteStore" /* 5003 */;
+import getFlattedChannelListDefault from "getFlattedChannelList" /* 7516 */;
+import FavoriteStore from "FavoriteStore" /* 5006 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
-import ChannelStore from "ChannelStore" /* 5000 */;
-import GuildChannelStore_mod from "GuildChannelStore" /* 5081 */;
-import GuildStore from "GuildStore" /* 5022 */;
+import ChannelStore from "ChannelStore" /* 5003 */;
+import GuildChannelStore_mod from "GuildChannelStore" /* 5084 */;
+import GuildStore from "GuildStore" /* 5025 */;
 
 function setIndex(arg0, index) {
   arg0.index = index;
@@ -236,7 +236,7 @@ function handleFavoritesUpdate() {
   const item3 = getFlattedChannelListDefault(obj._categories, obj).forEach(setIndex);
   closure_12[refs] = obj;
 }
-let GuildChannelStore = fn(5081);
+let GuildChannelStore = fn(5084);
 ({ GUILD_SELECTABLE_CHANNELS_KEY: hasOwnProperty, GUILD_VOCAL_CHANNELS_KEY: closure_6 } = GuildChannelStore);
 let GuildChannelStore = GuildChannelStore_mod;
 const Constants = fn(1071);

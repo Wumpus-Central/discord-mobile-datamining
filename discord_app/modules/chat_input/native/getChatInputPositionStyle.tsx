@@ -1,6 +1,6 @@
-// === Module 12980: getChatInputPositionStyle ===
+// === Module 12973: getChatInputPositionStyle ===
 
-// Module 12980 (getChatInputPositionStyle)
+// Module 12973 (getChatInputPositionStyle)
 import _mod17 from "module_17" /* 17 */;
 import PlatformUtils from "PlatformUtils" /* 1380 */;
 import size from "module_2" /* 2 */;

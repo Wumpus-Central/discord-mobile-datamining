@@ -1,17 +1,17 @@
-// === Module 15356: ActivityInviteModalStore ===
+// === Module 15404: ActivityInviteModalStore ===
 
-// Module 15356 (ActivityInviteModalStore)
+// Module 15404 (ActivityInviteModalStore)
 import initializeDefault from "initialize" /* 504 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import util from "util" /* 1112 */;
-import sortByMatchScore from "sortByMatchScore" /* 8915 */;
-import ChannelStore from "ChannelStore" /* 5000 */;
-import GuildStore from "GuildStore" /* 5022 */;
-import LocalActivityStore from "LocalActivityStore" /* 7703 */;
-import PresenceStore from "PresenceStore" /* 5535 */;
-import RelationshipStore from "RelationshipStore" /* 5093 */;
+import sortByMatchScore from "sortByMatchScore" /* 8918 */;
+import ChannelStore from "ChannelStore" /* 5003 */;
+import GuildStore from "GuildStore" /* 5025 */;
+import LocalActivityStore from "LocalActivityStore" /* 7706 */;
+import PresenceStore from "PresenceStore" /* 5537 */;
+import RelationshipStore from "RelationshipStore" /* 5096 */;
 import UserStore from "UserStore" /* 1388 */;
-import PrivateChannelSortStore from "PrivateChannelSortStore" /* 5341 */;
+import PrivateChannelSortStore from "PrivateChannelSortStore" /* 5344 */;
 
 const sortByMatchScoreDefault = sortByMatchScore;
 
@@ -138,7 +138,7 @@ function handleLocalActivityUpdate() {
 }
 const Constants = fn(1071);
 ({ ChannelTypes: closure_11, ActivityActionTypes: closure_12 } = Constants);
-let items = [fn(8915).AutocompleterResultTypes.TEXT_CHANNEL, fn(8915).AutocompleterResultTypes.GROUP_DM, fn(8915).AutocompleterResultTypes.USER];
+let items = [fn(8918).AutocompleterResultTypes.TEXT_CHANNEL, fn(8918).AutocompleterResultTypes.GROUP_DM, fn(8918).AutocompleterResultTypes.USER];
 let c14 = null;
 let c15 = null;
 items = [];
@@ -269,8 +269,8 @@ const activityInviteModalStoreClass = new ActivityInviteModalStoreClass(Dispatch
       const userId = channelId.userId;
       if (null != channelId) {
         const obj2 = { channelId, type: constants.JOIN, activity, location: "Channel Text Area - Invite to Join Modal" };
-        let obj = userId(11621);
-        userId(11621).sendActivityInvite(obj2).then(() => {
+        let obj = userId(11623);
+        userId(11623).sendActivityInvite(obj2).then(() => {
           items = [];
           items[HermesBuiltin.arraySpread(items, 0)] = channelId;
           mapped = mapped.map((type) => {
@@ -286,10 +286,10 @@ const activityInviteModalStoreClass = new ActivityInviteModalStoreClass(Dispatch
           closure_18 = withSameGameSection(mapped);
           activityInviteModalStoreClass.emitChange();
         });
-        const sendActivityInviteResult = userId(11621).sendActivityInvite(obj2);
+        const sendActivityInviteResult = userId(11623).sendActivityInvite(obj2);
       } else if (null != userId) {
         const obj4 = { userId, type: constants.JOIN, activity, location: "Channel Text Area - Invite to Join Modal" };
-        const result = userId(11621).sendActivityInviteUser(obj4);
+        const result = userId(11623).sendActivityInviteUser(obj4);
         result.then(() => {
           items = [];
           items[HermesBuiltin.arraySpread(items, 0)] = userId;
@@ -306,7 +306,7 @@ const activityInviteModalStoreClass = new ActivityInviteModalStoreClass(Dispatch
           closure_18 = withSameGameSection(mapped);
           activityInviteModalStoreClass.emitChange();
         });
-        const obj3 = userId(11621);
+        const obj3 = userId(11623);
       }
       return false;
     }

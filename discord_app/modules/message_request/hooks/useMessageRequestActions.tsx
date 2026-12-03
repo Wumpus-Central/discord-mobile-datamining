@@ -1,16 +1,16 @@
-// === Module 13188: useMessageRequestActions ===
+// === Module 13183: useMessageRequestActions ===
 
-// Module 13188 (useMessageRequestActions)
+// Module 13183 (useMessageRequestActions)
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1257 */;
-import UserSettings from "UserSettings" /* 4976 */;
-import ReportModals from "ReportModals" /* 8213 */;
+import UserSettings from "UserSettings" /* 4979 */;
+import ReportModals from "ReportModals" /* 8217 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
-import UserProfileStore from "UserProfileStore" /* 7748 */;
+import UserProfileStore from "UserProfileStore" /* 7750 */;
 
 require = fn;
-const MessageRequestConstants = fn(13189);
+const MessageRequestConstants = fn(13184);
 ({ MessageRequestAnalyticsAction: metroImportDefault, BATCH_REJECT_LIMIT: closure_8 } = MessageRequestConstants);
 const AnalyticEvents = fn(1071).AnalyticEvents;
 const size = fn(2);
@@ -57,7 +57,7 @@ export function useMessageRequestActions(user) {
         const obj3 = { value, done: true };
         return obj3;
       } else {
-        return { value: "JSON", done: "JSON" };
+        return { value: "JSON", done: null };
       }
     } else {
       try {
@@ -151,7 +151,7 @@ export function useMessageRequestActions(user) {
         const obj3 = { value, done: true };
         return obj3;
       } else {
-        return { value: "JSON", done: "JSON" };
+        return { value: "JSON", done: null };
       }
     } else {
       try {
@@ -244,7 +244,7 @@ export function useMessageRequestActions(user) {
         const obj3 = { value, done: true };
         return obj3;
       } else {
-        return { value: "JSON", done: "JSON" };
+        return { value: "JSON", done: null };
       }
     } else {
       while (true) {
@@ -265,7 +265,7 @@ export function useMessageRequestActions(user) {
             closure_131_1 = undefined;
             if (isUserProfileLoading) {
               v3 = 3;
-              return { value: "JSON", done: "JSON" };
+              return { value: "JSON", done: null };
             } else {
               let tmp30 = _undefined(true);
               let tmp34 = onAcceptSuccess(onRejectSuccess[9])(tmp58, closure_8);
@@ -347,7 +347,7 @@ export function useMessageRequestActions(user) {
         let obj4 = { value, done: true };
         return obj4;
       } else {
-        return { value: "JSON", done: "JSON" };
+        return { value: "JSON", done: null };
       }
     } else {
       try {
@@ -377,7 +377,7 @@ export function useMessageRequestActions(user) {
                     const obj3 = { value, done: true };
                     return obj3;
                   } else {
-                    return { value: "JSON", done: "JSON" };
+                    return { value: "JSON", done: null };
                   }
                 } else {
                   try {
@@ -427,7 +427,7 @@ export function useMessageRequestActions(user) {
                       return obj;
                     } else {
                       c1 = 3;
-                      return { value: "JSON", done: "JSON" };
+                      return { value: "JSON", done: null };
                     }
                   } catch (tmp16) {
                     c1 = tmp;

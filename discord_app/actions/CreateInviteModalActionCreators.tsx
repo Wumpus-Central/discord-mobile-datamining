@@ -3,7 +3,7 @@
 // Module 10505 (CreateInviteModalActionCreators)
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1257 */;
-import InstantInviteActionCreatorsDefault from "InstantInviteActionCreators" /* 7884 */;
+import InstantInviteActionCreatorsDefault from "InstantInviteActionCreators" /* 7888 */;
 import CreateInviteModalStore from "CreateInviteModalStore" /* 10500 */;
 
 const require = fn;

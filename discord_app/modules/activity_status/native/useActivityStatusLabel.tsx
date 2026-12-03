@@ -1,16 +1,16 @@
-// === Module 14416: useActivityStatusLabel ===
+// === Module 14451: useActivityStatusLabel ===
 
-// Module 14416 (useActivityStatusLabel)
+// Module 14451 (useActivityStatusLabel)
 import useDiscoverableApplicationStream from "useDiscoverableApplicationStream" /* 10404 */;
 import useUserVoiceActivity from "useUserVoiceActivity" /* 10405 */;
 import isGameActivityDefault from "isGameActivity" /* 10412 */;
 import getActivityStatusTextDefault from "getActivityStatusText" /* 10415 */;
-import ApplicationStreamingStore from "ApplicationStreamingStore" /* 5730 */;
-import ChannelStore from "ChannelStore" /* 5000 */;
-import PermissionStore from "PermissionStore" /* 5083 */;
-import PresenceStore from "PresenceStore" /* 5535 */;
-import RelationshipStore from "RelationshipStore" /* 5093 */;
-import VoiceStateStore from "VoiceStateStore" /* 5357 */;
+import ApplicationStreamingStore from "ApplicationStreamingStore" /* 5732 */;
+import ChannelStore from "ChannelStore" /* 5003 */;
+import PermissionStore from "PermissionStore" /* 5086 */;
+import PresenceStore from "PresenceStore" /* 5537 */;
+import RelationshipStore from "RelationshipStore" /* 5096 */;
+import VoiceStateStore from "VoiceStateStore" /* 5360 */;
 
 const util = v0wJXSh(1112);
 const VoiceActivityStatus = v0wJXSh(10420);

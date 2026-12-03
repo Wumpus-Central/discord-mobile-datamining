@@ -1,16 +1,16 @@
-// === Module 8455: PollResultSystemMessage ===
+// === Module 8459: PollResultSystemMessage ===
 
-// Module 8455 (PollResultSystemMessage)
+// Module 8459 (PollResultSystemMessage)
 import EmojiConstants from "EmojiConstants" /* 1391 */;
-import useAuthorWithProcessedColor from "useAuthorWithProcessedColor" /* 8361 */;
-import PollTextUtils from "PollTextUtils" /* 8456 */;
-import parsePollResultSystemMessageEmbedDefault from "parsePollResultSystemMessageEmbed" /* 8491 */;
+import useAuthorWithProcessedColor from "useAuthorWithProcessedColor" /* 8365 */;
+import PollTextUtils from "PollTextUtils" /* 8460 */;
+import parsePollResultSystemMessageEmbedDefault from "parsePollResultSystemMessageEmbed" /* 8495 */;
 import size from "module_2" /* 2 */;
 
-const AvatarUtilsDefault = getEmojiURL(1414);
-const UnicodeEmojisDefault = getEmojiURL(5097);
-const formatUsernameOnClickDefault = getEmojiURL(8363);
-const createCommonMessageDefault = getEmojiURL(8365);
+const AvatarUtilsDefault = getEmojiURL(1415);
+const UnicodeEmojisDefault = getEmojiURL(5100);
+const formatUsernameOnClickDefault = getEmojiURL(8367);
+const createCommonMessageDefault = getEmojiURL(8369);
 const EMOJI_URL_BASE_SIZE = EmojiConstants.EMOJI_URL_BASE_SIZE;
 const result = size.fileFinishedImporting("modules/messages/native/renderer/system_messages/PollResultSystemMessage.tsx");
 
@@ -51,7 +51,7 @@ export function createPollResultSystemMessage(message) {
           items = [];
           let id = tmp.victorEmoji;
           if (null == id) {
-            const parsePollMarkupResult = v9dPxsm(8457).parsePollMarkup(tmp.victorAnswerText, false);
+            const parsePollMarkupResult = v9dPxsm(8461).parsePollMarkup(tmp.victorAnswerText, false);
             if (null != parsePollMarkupResult) {
               const push = items.push;
               const _Array = Array;
@@ -71,7 +71,7 @@ export function createPollResultSystemMessage(message) {
             obj7.answerHook = () => obj8;
             obj7.percentage = messageAuthorWithProcessedColor;
             formatToPartsResult = intl.formatToParts(v9dPxsm(1112).t.zFwIxC, obj7);
-            const v9dPxsmResult = v9dPxsm(8457);
+            const v9dPxsmResult = v9dPxsm(8461);
           } else {
             if (null != id.id) {
               const obj10 = { id: null, type: "customEmoji", alt: null, src: null, frozenSrc: null };

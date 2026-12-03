@@ -1,10 +1,10 @@
-// === Module 14481: MediaViewerItem ===
+// === Module 14516: MediaViewerItem ===
 
-// Module 14481 (MediaViewerItem)
+// Module 14516 (MediaViewerItem)
 import PlatformUtils2 from "PlatformUtils" /* 1380 */;
-import LegacyBaseButton from "LegacyBaseButton" /* 6923 */;
-import useMediaViewerSources from "useMediaViewerSources" /* 8800 */;
-import useEntranceAnimation from "useEntranceAnimation" /* 14483 */;
+import LegacyBaseButton from "LegacyBaseButton" /* 6926 */;
+import useMediaViewerSources from "useMediaViewerSources" /* 8803 */;
+import useEntranceAnimation from "useEntranceAnimation" /* 14518 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
 

@@ -1,8 +1,8 @@
-// === Module 15558: useIsGameFriends ===
+// === Module 15613: useIsGameFriends ===
 
-// Module 15558 (useIsGameFriends)
+// Module 15613 (useIsGameFriends)
 import _slicedToArray from "module_32" /* 32 */;
-import GameRelationshipStore from "GameRelationshipStore" /* 9708 */;
+import GameRelationshipStore from "GameRelationshipStore" /* 9710 */;
 
 const require = globalThis.__r;
 

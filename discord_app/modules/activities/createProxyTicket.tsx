@@ -1,10 +1,10 @@
-// === Module 7742: createProxyTicket ===
+// === Module 7745: createProxyTicket ===
 
-// Module 7742 (createProxyTicket)
+// Module 7745 (createProxyTicket)
 import HTTPUtils from "HTTPUtils" /* 1286 */;
-import getURLForApplicationDefault from "getURLForApplication" /* 5350 */;
+import getURLForApplicationDefault from "getURLForApplication" /* 5353 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
-import FrameTraceGrantStore from "FrameTraceGrantStore" /* 7736 */;
+import FrameTraceGrantStore from "FrameTraceGrantStore" /* 7739 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
 
 require = fn;
@@ -33,7 +33,7 @@ let closure_11 = async function _takeProxyTicket(arg0) {
       const obj2 = { value, done: true };
       return obj2;
     } else {
-      return { value: "JSON", done: "JSON" };
+      return { value: "JSON", done: null };
     }
   } else {
     try {
@@ -153,7 +153,7 @@ let closure_12 = async function _prefetchProxyTicket(arg0) {
       const obj2 = { value, done: true };
       return obj2;
     } else {
-      return { value: "JSON", done: "JSON" };
+      return { value: "JSON", done: null };
     }
   } else {
     try {
@@ -261,9 +261,9 @@ let closure_15 = async function _mintProxyTicket(arg0) {
       const tmp = closure_1_16(arg0);
       if (null != tmp) {
         const _fetch = fetch;
-        const obj = closure_1_0(5271);
-        obj.ignoreErrors(fetch(closure_1_0(7735).withTraceGrant(tmp), { method: "GET", mode: "no-cors", credentials: "omit" }));
-        const obj2 = closure_1_0(7735);
+        const obj = closure_1_0(5274);
+        obj.ignoreErrors(fetch(closure_1_0(7738).withTraceGrant(tmp), { method: "GET", mode: "no-cors", credentials: "omit" }));
+        const obj2 = closure_1_0(7738);
       }
     })(closure_0);
     const obj4 = { use_stateless_ticket: true };
@@ -309,7 +309,7 @@ function getPrewarmURL(arg0) {
   }
 }
 const Endpoints = fn(1071).Endpoints;
-const TRACE_GRANT_HEADER = fn(7737).TRACE_GRANT_HEADER;
+const TRACE_GRANT_HEADER = fn(7740).TRACE_GRANT_HEADER;
 const map = new Map();
 const size = fn(2);
 let result = size.fileFinishedImporting("modules/activities/createProxyTicket.tsx");

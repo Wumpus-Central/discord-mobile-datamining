@@ -1,16 +1,16 @@
-// === Module 13743: useBadgeDirectoryBadgeIndicators ===
+// === Module 13783: useBadgeDirectoryBadgeIndicators ===
 
-// Module 13743 (useBadgeDirectoryBadgeIndicators)
-import BadgeDirectoryActionCreators from "BadgeDirectoryActionCreators" /* 8796 */;
-import BadgeUtils from "BadgeUtils" /* 13722 */;
+// Module 13783 (useBadgeDirectoryBadgeIndicators)
+import BadgeDirectoryActionCreators from "BadgeDirectoryActionCreators" /* 8799 */;
+import BadgeUtils from "BadgeUtils" /* 13762 */;
 import noop from "module_19" /* 19 */;
-import BadgeDirectorySeenStore from "BadgeDirectorySeenStore" /* 13721 */;
+import BadgeDirectorySeenStore from "BadgeDirectorySeenStore" /* 13761 */;
 
 require = fn;
 const size = fn(2);
 let result = size.fileFinishedImporting("modules/badges/useBadgeDirectoryBadgeIndicators.tsx");
 
-export const NEW_INDICATOR_BADGE_IDS = fn(13722).BETA_BADGE_IDS;
+export const NEW_INDICATOR_BADGE_IDS = fn(13762).BETA_BADGE_IDS;
 export function isNewIndicatorBadgeId(badgeId) {
   const BETA_BADGE_IDS = BadgeUtils.BETA_BADGE_IDS;
   return BETA_BADGE_IDS.has(badgeId);

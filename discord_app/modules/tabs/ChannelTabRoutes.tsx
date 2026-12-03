@@ -1,13 +1,13 @@
-// === Module 13607: ChannelTabRoutes ===
+// === Module 13603: ChannelTabRoutes ===
 
-// Module 13607 (ChannelTabRoutes)
+// Module 13603 (ChannelTabRoutes)
 import _mod1099 from "module_1099" /* 1099 */;
 import util from "util" /* 1112 */;
-import _modDef4353 from "module_4353" /* 4353 */;
-import matchPathCompat from "matchPathCompat" /* 5189 */;
-import RouteUtils from "RouteUtils" /* 5202 */;
+import _modDef4356 from "module_4356" /* 4356 */;
+import matchPathCompat from "matchPathCompat" /* 5192 */;
+import RouteUtils from "RouteUtils" /* 5205 */;
 import Constants from "Constants" /* 1071 */;
-import ChannelConstants from "ChannelConstants" /* 5007 */;
+import ChannelConstants from "ChannelConstants" /* 5010 */;
 import size from "module_2" /* 2 */;
 
 function getRouteTabForLocation(location) {
@@ -47,7 +47,7 @@ function getRouteTabForLocation(location) {
       const _HermesInternal = HermesInternal;
       obj7.routePath = "" + pathname + search + str;
       const intl = util.intl;
-      obj7.routeLabel = intl.string(_modDef4353.uk6jhJ);
+      obj7.routeLabel = intl.string(_modDef4356.uk6jhJ);
       tmp5 = obj7;
     }
     obj = matchPathCompat;

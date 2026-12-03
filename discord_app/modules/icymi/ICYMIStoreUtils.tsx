@@ -1,10 +1,10 @@
-// === Module 18516: ICYMIStoreUtils ===
+// === Module 18899: ICYMIStoreUtils ===
 
-// Module 18516 (ICYMIStoreUtils)
-import ICYMIItemTypes from "ICYMIItemTypes" /* 18517 */;
+// Module 18899 (ICYMIStoreUtils)
+import ICYMIItemTypes from "ICYMIItemTypes" /* 18900 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
-import MessageStore from "MessageStore" /* 6074 */;
-import ICYMIStore from "ICYMIStore" /* 8871 */;
+import MessageStore from "MessageStore" /* 6076 */;
+import ICYMIStore from "ICYMIStore" /* 8874 */;
 
 const require = globalThis.__r;
 
@@ -20,7 +20,7 @@ let closure_5 = async function _hydrateNextPage() {
       const obj2 = { value, done: true };
       return obj2;
     } else {
-      return { value: "JSON", done: "JSON" };
+      return { value: "JSON", done: null };
     }
   } else {
     try {
@@ -55,7 +55,7 @@ let closure_5 = async function _hydrateNextPage() {
         return obj;
       } else {
         c0 = 3;
-        return { value: "JSON", done: "JSON" };
+        return { value: "JSON", done: null };
       }
     } catch (tmp5) {
       c0 = tmp;

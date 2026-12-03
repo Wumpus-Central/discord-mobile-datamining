@@ -1,6 +1,6 @@
-// === Module 5829: FileSizeUtils ===
+// === Module 5831: FileSizeUtils ===
 
-// Module 5829 (FileSizeUtils)
+// Module 5831 (FileSizeUtils)
 import util from "util" /* 1112 */;
 import size from "module_2" /* 2 */;
 

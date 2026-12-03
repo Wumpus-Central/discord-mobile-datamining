@@ -1,29 +1,29 @@
-// === Module 9250: SecureFramesUserVerificationBottomSheet ===
+// === Module 9253: SecureFramesUserVerificationBottomSheet ===
 
-// Module 9250 (SecureFramesUserVerificationBottomSheet)
+// Module 9253 (SecureFramesUserVerificationBottomSheet)
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1112 */;
-import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5579 */;
-import ToastActionCreatorsDefault from "ToastActionCreators" /* 5859 */;
-import UserActionCreators from "UserActionCreators" /* 7746 */;
-import CheckmarkLargeBoldIcon from "CheckmarkLargeBoldIcon" /* 8707 */;
-import SecureFramesUtils from "SecureFramesUtils" /* 9233 */;
-import SecureFramesTracking from "SecureFramesTracking" /* 9236 */;
-import XLargeBoldIcon from "XLargeBoldIcon" /* 9252 */;
+import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5581 */;
+import ToastActionCreatorsDefault from "ToastActionCreators" /* 5861 */;
+import UserActionCreators from "UserActionCreators" /* 7760 */;
+import CheckmarkLargeBoldIcon from "CheckmarkLargeBoldIcon" /* 8710 */;
+import SecureFramesUtils from "SecureFramesUtils" /* 9236 */;
+import SecureFramesTracking from "SecureFramesTracking" /* 9239 */;
+import XLargeBoldIcon from "XLargeBoldIcon" /* 9255 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
-import RTCConnectionStore from "RTCConnectionStore" /* 5361 */;
+import RTCConnectionStore from "RTCConnectionStore" /* 5364 */;
 import UserStore from "UserStore" /* 1388 */;
 
 require = fn;
 get_ActivityIndicator = fn(17);
 ({ ActivityIndicator: hasOwnProperty, View: closure_6 } = get_ActivityIndicator);
-const SecureFramesConstants = fn(9234);
+const SecureFramesConstants = fn(9237);
 ({ AnalyticsSecureFramesUserVerification: closure_9, SECURE_FRAMES_PUBLIC_KEY_VERSION: closure_10, USER_VERIFIED_TOAST_KEY: closure_11 } = SecureFramesConstants);
 const AnalyticsLocations = fn(1071).AnalyticsLocations;
 const jsxProd = fn(21);
 ({ jsx: map1, jsxs: closure_14 } = jsxProd);
-const createStyles = fn(5151);
+const createStyles = fn(5154);
 let obj2 = { iconContainer: null, icon: null, content: null, subtitle: null, buttons: null, helpMessage: null };
 let size = { height: 80, width: 80, borderRadius: 40, alignItems: "center", justifyContent: "center", backgroundColor: nativeDefault.colors.BACKGROUND_MOD_STRONG, marginBottom: 16 };
 obj2.iconContainer = size;

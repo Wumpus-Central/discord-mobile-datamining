@@ -1,17 +1,17 @@
-// === Module 15460: UserProfileActivityVoiceChannel ===
+// === Module 15512: UserProfileActivityVoiceChannel ===
 
-// Module 15460 (UserProfileActivityVoiceChannel)
+// Module 15512 (UserProfileActivityVoiceChannel)
 import _mod17 from "module_17" /* 17 */;
 import Constants from "Constants" /* 1082 */;
 import native from "native" /* 1187 */;
-import asyncRequireImpl from "asyncRequireImpl" /* 2122 */;
-import GuildRecord from "GuildRecord" /* 5018 */;
-import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5579 */;
-import ToastActionCreatorsDefault from "ToastActionCreators" /* 5859 */;
-import PrivateChannelCallUtils from "PrivateChannelCallUtils" /* 9013 */;
-import PermissionStore from "PermissionStore" /* 5083 */;
+import asyncRequireImpl from "asyncRequireImpl" /* 2123 */;
+import GuildRecord from "GuildRecord" /* 5021 */;
+import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5581 */;
+import ToastActionCreatorsDefault from "ToastActionCreators" /* 5861 */;
+import PrivateChannelCallUtils from "PrivateChannelCallUtils" /* 9016 */;
+import PermissionStore from "PermissionStore" /* 5086 */;
 import jsxProd from "jsxProd" /* 21 */;
-import createStyles from "createStyles" /* 5151 */;
+import createStyles from "createStyles" /* 5154 */;
 import PlatformUtils from "PlatformUtils" /* 1380 */;
 import size from "module_2" /* 2 */;
 
@@ -116,7 +116,7 @@ export default function UserProfileActivityVoiceChannel(guild) {
   obj15.accessibilityLabel = intl3.formatToPlainString(guild(onAction[15]).t.e95u3C, { count: users.length });
   obj15.onPress = function handlePressAvatars() {
     onAction({ action: "PRESS_VOICE_CHANNEL_AVATARS" });
-    ActionSheetActionCreatorsDefault.openLazy(asyncRequireImpl(15462, dependencyMap.paths), "UserProfileActivityVoiceChannelUsers", {
+    ActionSheetActionCreatorsDefault.openLazy(asyncRequireImpl(15514, dependencyMap.paths), "UserProfileActivityVoiceChannelUsers", {
       users,
       channel,
       onPressUser(userId) {

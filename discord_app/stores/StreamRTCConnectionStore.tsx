@@ -1,20 +1,20 @@
-// === Module 5726: StreamRTCConnectionStore ===
+// === Module 5728: StreamRTCConnectionStore ===
 
-// Module 5726 (StreamRTCConnectionStore)
+// Module 5728 (StreamRTCConnectionStore)
 import applyDefault from "apply" /* 12 */;
 import _modDef38 from "module_38" /* 38 */;
 import initializeDefault from "initialize" /* 504 */;
 import PlatformUtils from "PlatformUtils" /* 1380 */;
-import BaseConnectionEvent from "BaseConnectionEvent" /* 5384 */;
-import StreamRTCConnection from "StreamRTCConnection" /* 5729 */;
-import StreamKeyUtils from "StreamKeyUtils" /* 5731 */;
-import canSpectateDefault from "canSpectate" /* 5841 */;
-import StreamerApplicationSelectors from "StreamerApplicationSelectors" /* 9257 */;
-import RunningGameStore from "RunningGameStore" /* 2142 */;
+import BaseConnectionEvent from "BaseConnectionEvent" /* 5387 */;
+import StreamRTCConnection from "StreamRTCConnection" /* 5731 */;
+import StreamKeyUtils from "StreamKeyUtils" /* 5733 */;
+import canSpectateDefault from "canSpectate" /* 5843 */;
+import StreamerApplicationSelectors from "StreamerApplicationSelectors" /* 9260 */;
+import RunningGameStore from "RunningGameStore" /* 2143 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
-import MediaEngineStore from "MediaEngineStore" /* 2134 */;
-import PresenceStore from "PresenceStore" /* 5535 */;
-import RTCConnectionStore from "RTCConnectionStore" /* 5361 */;
+import MediaEngineStore from "MediaEngineStore" /* 2135 */;
+import PresenceStore from "PresenceStore" /* 5537 */;
+import RTCConnectionStore from "RTCConnectionStore" /* 5364 */;
 import Dispatcher from "Dispatcher" /* 572 */;
 
 const StreamRTCConnectionDefault = StreamRTCConnection;
@@ -22,7 +22,7 @@ const StreamRTCConnectionDefault = StreamRTCConnection;
 require = fn;
 const Constants = fn(1071);
 ({ RTCConnectionQuality: closure_9, StreamLayouts } = Constants);
-const StreamTypes = fn(5727).StreamTypes;
+const StreamTypes = fn(5729).StreamTypes;
 const dependencyMap = {};
 const dependencyMap2 = {};
 const dependencyMap3 = {};
@@ -296,7 +296,7 @@ if (MediaEngineStore.isSupported()) {
     STREAM_STOP: function handleStreamStop(appContext) {
         appContext = appContext.appContext;
         const streamKey = appContext.streamKey;
-        closure_11[streamKey] = { appContext, analyticsLocations: "t" };
+        closure_11[streamKey] = { appContext, analyticsLocations: "isArray" };
         const item = applyDefault.forEach(closure_18, (analyticsContext) => {
           analyticsContext = analyticsContext.analyticsContext;
           analyticsContext.setActionContext(appContext);

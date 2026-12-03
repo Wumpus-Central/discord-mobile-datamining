@@ -1,9 +1,9 @@
-// === Module 10823: ForegroundServiceManager ===
+// === Module 10827: ForegroundServiceManager ===
 
-// Module 10823 (ForegroundServiceManager)
+// Module 10827 (ForegroundServiceManager)
 import _mod17 from "module_17" /* 17 */;
-import RequestGatewaySocketAll from "RequestGatewaySocket" /* 10824 */;
-import LifecycleManager from "LifecycleManager" /* 2124 */;
+import RequestGatewaySocketAll from "RequestGatewaySocket" /* 10828 */;
+import LifecycleManager from "LifecycleManager" /* 2125 */;
 import size from "module_2" /* 2 */;
 
 let obj = importDefault;

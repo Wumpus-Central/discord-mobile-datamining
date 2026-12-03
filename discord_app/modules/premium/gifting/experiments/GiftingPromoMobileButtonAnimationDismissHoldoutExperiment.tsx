@@ -1,7 +1,7 @@
-// === Module 12964: GiftingPromoMobileButtonAnimationDismissHoldoutExperiment ===
+// === Module 12957: GiftingPromoMobileButtonAnimationDismissHoldoutExperiment ===
 
-// Module 12964 (GiftingPromoMobileButtonAnimationDismissHoldoutExperiment)
-import ApexExperiment from "ApexExperiment" /* 1452 */;
+// Module 12957 (GiftingPromoMobileButtonAnimationDismissHoldoutExperiment)
+import ApexExperiment from "ApexExperiment" /* 1453 */;
 import size from "module_2" /* 2 */;
 
 const obj = { name: "2026-10-gifting-promo-mobile-button-animation-dismiss", kind: "user", defaultConfig: { inHoldout: false }, variations: null };

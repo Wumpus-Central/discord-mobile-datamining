@@ -2,7 +2,7 @@
 
 // Module 10485 (ArrowSmallRightIcon)
 import nativeDefault from "native" /* 575 */;
-import BaseIconImage from "BaseIconImage" /* 5863 */;
+import BaseIconImage from "BaseIconImage" /* 5865 */;
 import _mod10486 from "module_10486" /* 10486 */;
 import noop from "module_19" /* 19 */;
 

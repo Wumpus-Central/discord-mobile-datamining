@@ -1,17 +1,17 @@
-// === Module 5995: StageBoostingActionSheet ===
+// === Module 5997: StageBoostingActionSheet ===
 
-// Module 5995 (StageBoostingActionSheet)
+// Module 5997 (StageBoostingActionSheet)
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1257 */;
-import StageChannelPermissions from "StageChannelPermissions" /* 5008 */;
-import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5579 */;
-import BoostingActionCreators from "BoostingActionCreators" /* 5999 */;
+import StageChannelPermissions from "StageChannelPermissions" /* 5011 */;
+import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5581 */;
+import BoostingActionCreators from "BoostingActionCreators" /* 6001 */;
 import noop from "module_19" /* 19 */;
-import AccessibilityStore from "AccessibilityStore" /* 5152 */;
-import GuildStore from "GuildStore" /* 5022 */;
-import PermissionStore from "PermissionStore" /* 5083 */;
+import AccessibilityStore from "AccessibilityStore" /* 5155 */;
+import GuildStore from "GuildStore" /* 5025 */;
+import PermissionStore from "PermissionStore" /* 5086 */;
 
 require = fn;
-const STAGE_BOOSTING_SHEET_KEY = fn(5983).STAGE_BOOSTING_SHEET_KEY;
+const STAGE_BOOSTING_SHEET_KEY = fn(5985).STAGE_BOOSTING_SHEET_KEY;
 const Constants = fn(1071);
 ({ AnalyticEvents: metroImportDefault, BoostedGuildTiers: closure_8, GuildFeatures: closure_9, MAX_STAGE_VIDEO_USER_LIMIT_TIER2: closure_10, MAX_STAGE_VIDEO_USER_LIMIT_UNCAPPED: closure_11 } = Constants);
 const PremiumConstants = fn(1390);
@@ -101,10 +101,10 @@ export default function StageBoostingActionSheet(channel) {
       AnalyticsUtilsDefault.track(constants.BOOSTING_UPSELL_CLICKED, { guild_id: channel.guild_id, type: constants4.VIDEO_STAGE_LIMIT, is_moderator: stateFromStores2, action: constants3.DISMISS });
     }
     const string3Result1 = string3(t1.pqPQL0);
-    dependencyMap = tmp(5996).useActualStageSpeakerCount(channel.id);
-    const tmpResult3 = tmp(5996);
-    useReducedMotion = tmp(5996).useStageParticipantsCount(channel.id, tmp(5990).StageChannelParticipantNamedIndex.AUDIENCE);
-    stateFromStores2(5679)(() => {
+    dependencyMap = tmp(5998).useActualStageSpeakerCount(channel.id);
+    const tmpResult3 = tmp(5998);
+    useReducedMotion = tmp(5998).useStageParticipantsCount(channel.id, tmp(5992).StageChannelParticipantNamedIndex.AUDIENCE);
+    stateFromStores2(5681)(() => {
       AnalyticsUtilsDefault.track(constants.BOOSTING_UPSELL_VIEWED, { guild_id: channel.guild_id, type: constants4.VIDEO_STAGE_LIMIT, is_moderator: stateFromStores2, listener_count: closure_2 + closure_3 });
     });
     if (tmp9) {
@@ -119,14 +119,14 @@ export default function StageBoostingActionSheet(channel) {
         BoostingActionCreators.openApplyBoostModal(channel.guild_id);
         AnalyticsUtilsDefault.track(constants.BOOSTING_UPSELL_CLICKED, { guild_id: channel.guild_id, type: constants4.VIDEO_STAGE_LIMIT, is_moderator: stateFromStores2, action: constants3.BOOST });
       };
-      const items5 = [closure_14(tmp(5684).Button, obj4), ];
+      const items5 = [closure_14(tmp(5686).Button, obj4), ];
       const obj5 = { variant: "secondary", size: "lg", text: null, onPress: null };
       const intl7 = tmp(1112).intl;
       obj5.text = intl7.string(tmp(1112).t.f3Pet9);
       obj5.onPress = handleClose;
-      items5[1] = closure_14(tmp(5684).Button, obj5);
+      items5[1] = closure_14(tmp(5686).Button, obj5);
       obj3.children = items5;
-      let tmp24Result = closure_15(tmp(5998).ButtonGroup, obj3);
+      let tmp24Result = closure_15(tmp(6000).ButtonGroup, obj3);
       let tmp24 = closure_14;
     } else {
       tmp24 = closure_14;
@@ -142,15 +142,15 @@ export default function StageBoostingActionSheet(channel) {
         obj7.text = intl4.string(tmp(1112).t["NX+WJN"]);
         obj7.onPress = handleClose;
       }
-      tmp24Result = tmp24(tmp(5684).Button, obj7);
+      tmp24Result = tmp24(tmp(5686).Button, obj7);
     }
     const obj8 = { title: string3Result1, description: stringResult, illustration: null, actions: null };
     if (tmp9) {
-      let tmp24Result2 = tmp24(tmp(14930).HoldingGemSpotIllustration, { accessible: false });
+      let tmp24Result2 = tmp24(tmp(14980).HoldingGemSpotIllustration, { accessible: false });
     } else {
-      const obj9 = { source: tmp22(14934) };
-      tmp24Result2 = tmp24(tmp22(5864), obj9);
-      const tmp22Result = tmp22(5864);
+      const obj9 = { source: tmp22(14984) };
+      tmp24Result2 = tmp24(tmp22(5866), obj9);
+      const tmp22Result = tmp22(5866);
     }
     obj8.illustration = tmp24Result2;
     obj8.actions = tmp24Result;

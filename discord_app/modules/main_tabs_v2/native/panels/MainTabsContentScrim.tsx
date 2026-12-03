@@ -1,14 +1,14 @@
-// === Module 18559: MainTabsContentScrim ===
+// === Module 18942: MainTabsContentScrim ===
 
-// Module 18559 (MainTabsContentScrim)
+// Module 18942 (MainTabsContentScrim)
 import _mod17 from "module_17" /* 17 */;
 import jsxProd from "jsxProd" /* 21 */;
 import nativeDefault from "native" /* 575 */;
-import _mod1656 from "module_1656" /* 1656 */;
-import createStyles from "createStyles" /* 5151 */;
+import _mod1657 from "module_1657" /* 1657 */;
+import createStyles from "createStyles" /* 5154 */;
 import size from "module_2" /* 2 */;
 
-const _modDef1656 = _mod1656;
+const _modDef1657 = _mod1657;
 
 const jsx = jsxProd.jsx;
 let obj = { scrim: null };
@@ -24,7 +24,7 @@ const result = size.fileFinishedImporting("modules/main_tabs_v2/native/panels/Ma
 export function MainTabsContentScrim(arg0) {
   ({ translateX, maxWidth } = arg0);
   const tmp = closure_4();
-  items = [closure_5, _mod1656.interpolate, translateX, maxWidth, _mod1656.Extrapolation];
+  items = [closure_5, _mod1657.interpolate, translateX, maxWidth, _mod1657.Extrapolation];
   c0 = undefined;
   c1 = undefined;
   c2 = undefined;
@@ -44,9 +44,9 @@ export function MainTabsContentScrim(arg0) {
   MainTabsContentScrimTsx1.__closure = items1;
   MainTabsContentScrimTsx1.__workletHash = 7095253436147;
   MainTabsContentScrimTsx1.__initData = tmp3;
-  const animatedStyle = _mod1656.useAnimatedStyle(MainTabsContentScrimTsx1);
+  const animatedStyle = _mod1657.useAnimatedStyle(MainTabsContentScrimTsx1);
   const obj2 = { style: null, pointerEvents: "none" };
   const items2 = [tmp.scrim, animatedStyle];
   obj2.style = items2;
-  return jsx(_modDef1656.View, { style: null, pointerEvents: "none" });
+  return jsx(_modDef1657.View, { style: null, pointerEvents: "none" });
 }

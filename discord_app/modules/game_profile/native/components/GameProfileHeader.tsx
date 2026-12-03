@@ -1,28 +1,28 @@
-// === Module 9329: GameProfileHeader ===
+// === Module 9332: GameProfileHeader ===
 
-// Module 9329 (GameProfileHeader)
+// Module 9332 (GameProfileHeader)
 import nativeDefault from "native" /* 575 */;
-import _mod1656 from "module_1656" /* 1656 */;
-import Text_Text from "Text/Text" /* 5670 */;
-import LinearGradientDefault from "LinearGradient" /* 5697 */;
-import FastImageDefault from "FastImage" /* 5864 */;
-import SKUUtils from "SKUUtils" /* 9330 */;
-import useGameProfileHeroBackgroundURLDefault from "useGameProfileHeroBackgroundURL" /* 9331 */;
-import GameCoverArt from "GameCoverArt" /* 9332 */;
-import GameProfileRankPillDefault from "GameProfileRankPill" /* 9334 */;
-import _modDef9336 from "module_9336" /* 9336 */;
+import _mod1657 from "module_1657" /* 1657 */;
+import Text_Text from "Text/Text" /* 5672 */;
+import LinearGradientDefault from "LinearGradient" /* 5699 */;
+import FastImageDefault from "FastImage" /* 5866 */;
+import SKUUtils from "SKUUtils" /* 9333 */;
+import useGameProfileHeroBackgroundURLDefault from "useGameProfileHeroBackgroundURL" /* 9334 */;
+import GameCoverArt from "GameCoverArt" /* 9335 */;
+import GameProfileRankPillDefault from "GameProfileRankPill" /* 9337 */;
+import _modDef9339 from "module_9339" /* 9339 */;
 import noop from "module_19" /* 19 */;
 
-const _modDef1656 = _mod1656;
+const _modDef1657 = _mod1657;
 const GameCoverArtDefault = GameCoverArt;
 
 require = fn;
 const View = fn(17).View;
-const GameProfileConstants = fn(9327);
+const GameProfileConstants = fn(9330);
 ({ DISCORD_APP_GAME_ID: hasOwnProperty, MOBILE_GAME_PROFILE_MAX_WIDTH } = GameProfileConstants);
 const jsxProd = fn(21);
 ({ jsx: closure_6, jsxs: metroImportDefault } = jsxProd);
-const createStyles = fn(5151);
+const createStyles = fn(5154);
 let obj2 = { container: { backgroundColor: nativeDefault.colors.BACKGROUND_BASE_LOWEST }, artHero: null, artHeroImage: null, artHeroGradient: null, headerContent: null, shadowContainer: null, coverContainer: null, titleContainer: null, titleRow: null, title: null, wavingWumpus: null, textShadow: null };
 const rect = { width: "100%", position: "absolute", top: 0, bottom: -nativeDefault.space.PX_80, left: 0, right: 0 };
 obj2.artHero = rect;
@@ -50,7 +50,7 @@ const result = size.fileFinishedImporting("modules/game_profile/native/component
 export default function GameProfileHeader(arg0) {
   ({ game, scrollY, onHeightMeasured } = arg0);
   const tmp = closure_8();
-  const sharedValue = _mod1656.useSharedValue(0);
+  const sharedValue = _mod1657.useSharedValue(0);
   items = [closure_9, ];
   if (scrollY == null) {
     scrollY = sharedValue;
@@ -68,7 +68,7 @@ export default function GameProfileHeader(arg0) {
   GameProfileHeaderTsx1.__workletHash = 14790445044571;
   GameProfileHeaderTsx1.__initData = tmp5;
   const genres = game.genres;
-  const animatedStyle = _mod1656.useAnimatedStyle(GameProfileHeaderTsx1);
+  const animatedStyle = _mod1657.useAnimatedStyle(GameProfileHeaderTsx1);
   const mapped = genres.map(SKUUtils.getGenreText);
   const joined = mapped.join(", ");
   const l30Rank = game.l30Rank;
@@ -100,7 +100,7 @@ export default function GameProfileHeader(arg0) {
   obj7.colors = items5;
   items4[1] = timestampProducer(LinearGradientDefault, obj7);
   obj4.children = items4;
-  const items6 = [metroImportDefault(_modDef1656.View, obj4), ];
+  const items6 = [metroImportDefault(_modDef1657.View, obj4), ];
   const obj8 = { style: tmp.headerContent, children: null };
   const obj9 = { style: tmp.shadowContainer, children: null };
   const obj10 = { game, imageSize: 114, size: null, style: null };
@@ -123,7 +123,7 @@ export default function GameProfileHeader(arg0) {
   const items10 = [timestampProducer(Text_Text.Text, obj14), ];
   let tmp15Result3 = game.id === hasOwnProperty;
   if (tmp15Result3) {
-    const obj15 = { source: _modDef9336, style: tmp.wavingWumpus, accessible: false, importantForAccessibility: "no" };
+    const obj15 = { source: _modDef9339, style: tmp.wavingWumpus, accessible: false, importantForAccessibility: "no" };
     tmp15Result3 = timestampProducer(FastImageDefault, obj15);
     const tmp9Result2 = FastImageDefault;
   }

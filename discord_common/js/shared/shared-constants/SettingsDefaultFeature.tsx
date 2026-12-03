@@ -1,6 +1,6 @@
-// === Module 8229: SettingsDefaultFeature ===
+// === Module 8233: SettingsDefaultFeature ===
 
-// Module 8229 (SettingsDefaultFeature)
+// Module 8233 (SettingsDefaultFeature)
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("../discord_common/js/shared/shared-constants/SettingsDefaultFeature.tsx");

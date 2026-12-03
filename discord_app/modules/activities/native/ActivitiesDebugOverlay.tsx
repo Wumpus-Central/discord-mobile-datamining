@@ -1,21 +1,21 @@
-// === Module 19708: ActivitiesDebugOverlay ===
+// === Module 20076: ActivitiesDebugOverlay ===
 
-// Module 19708 (ActivitiesDebugOverlay)
+// Module 20076 (ActivitiesDebugOverlay)
 import nativeDefault from "native" /* 575 */;
-import useSafeAreaInsetsDefault from "useSafeAreaInsets" /* 1631 */;
-import Text_Text from "Text/Text" /* 5670 */;
-import useThermalStateDefault from "useThermalState" /* 16025 */;
-import ThermalStates from "ThermalStates" /* 16026 */;
+import useSafeAreaInsetsDefault from "useSafeAreaInsets" /* 1632 */;
+import Text_Text from "Text/Text" /* 5672 */;
+import useThermalStateDefault from "useThermalState" /* 16080 */;
+import ThermalStates from "ThermalStates" /* 16081 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
 const View = fn(17).View;
 const jsxProd = fn(21);
 ({ jsxs: closure_4, jsx: hasOwnProperty } = jsxProd);
-const createStyles = fn(5151);
+const createStyles = fn(5154);
 const obj2 = { container: null, row: null };
 let rect = { position: "absolute", top: 0, left: 0, backgroundColor: null, paddingRight: 16, paddingBottom: 16 };
-const ColorUtils = fn(5148);
+const ColorUtils = fn(5151);
 rect.backgroundColor = ColorUtils.hexWithOpacity(nativeDefault.unsafe_rawColors.BLACK, 0.7);
 obj2.container = rect;
 obj2.row = { flexDirection: "row" };

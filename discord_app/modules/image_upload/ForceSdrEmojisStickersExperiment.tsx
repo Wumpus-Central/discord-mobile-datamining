@@ -1,7 +1,7 @@
-// === Module 2027: ForceSdrEmojisStickersExperiment ===
+// === Module 2028: ForceSdrEmojisStickersExperiment ===
 
-// Module 2027 (ForceSdrEmojisStickersExperiment)
-import ApexExperiment from "ApexExperiment" /* 1452 */;
+// Module 2028 (ForceSdrEmojisStickersExperiment)
+import ApexExperiment from "ApexExperiment" /* 1453 */;
 import size from "module_2" /* 2 */;
 
 const config = ApexExperiment.createApexExperiment({ kind: "user", name: "2025-10-force-sdr-emojis-stickers", defaultConfig: { enabled: false }, variations: { 0: { enabled: false }, 1: { enabled: true } } });

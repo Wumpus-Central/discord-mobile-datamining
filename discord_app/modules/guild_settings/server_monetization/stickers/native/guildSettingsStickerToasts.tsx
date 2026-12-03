@@ -1,9 +1,9 @@
-// === Module 20218: guildSettingsStickerToasts ===
+// === Module 20588: guildSettingsStickerToasts ===
 
-// Module 20218 (guildSettingsStickerToasts)
+// Module 20588 (guildSettingsStickerToasts)
 import util from "util" /* 1112 */;
-import ToastActionCreatorsDefault from "ToastActionCreators" /* 5859 */;
-import CircleInformationIcon from "CircleInformationIcon" /* 5881 */;
+import ToastActionCreatorsDefault from "ToastActionCreators" /* 5861 */;
+import CircleInformationIcon from "CircleInformationIcon" /* 5883 */;
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/guild_settings/server_monetization/stickers/native/guildSettingsStickerToasts.tsx");

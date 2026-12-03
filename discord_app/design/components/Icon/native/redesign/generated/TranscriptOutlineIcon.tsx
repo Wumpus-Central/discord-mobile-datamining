@@ -1,9 +1,9 @@
-// === Module 16727: TranscriptOutlineIcon ===
+// === Module 16784: TranscriptOutlineIcon ===
 
-// Module 16727 (TranscriptOutlineIcon)
+// Module 16784 (TranscriptOutlineIcon)
 import nativeDefault from "native" /* 575 */;
-import BaseIconImage from "BaseIconImage" /* 5863 */;
-import _mod16728 from "module_16728" /* 16728 */;
+import BaseIconImage from "BaseIconImage" /* 5865 */;
+import _mod16785 from "module_16785" /* 16785 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
@@ -18,5 +18,5 @@ export function TranscriptOutlineIcon(color) {
   }
   const merged = Object.assign(color, Object.assign({ style: 0, color: 0 }));
   const merged1 = Object.assign(merged);
-  return jsx(BaseIconImage.BaseIconImage, { source: _mod16728, color: INTERACTIVE_ICON_DEFAULT, style: color.style });
+  return jsx(BaseIconImage.BaseIconImage, { source: _mod16785, color: INTERACTIVE_ICON_DEFAULT, style: color.style });
 }

@@ -1,22 +1,22 @@
-// === Module 14584: ExecutedCommand ===
+// === Module 14619: ExecutedCommand ===
 
-// Module 14584 (ExecutedCommand)
+// Module 14619 (ExecutedCommand)
 import _mod17 from "module_17" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import Constants from "Constants" /* 1071 */;
 import util from "util" /* 1112 */;
-import AvatarUtilsDefault from "AvatarUtils" /* 1414 */;
-import utils_AvatarUtils from "utils/AvatarUtils" /* 1417 */;
-import InteractionTypes from "InteractionTypes" /* 6083 */;
-import useMessageAuthor from "useMessageAuthor" /* 6451 */;
-import ApplicationCommandUtils from "ApplicationCommandUtils" /* 8204 */;
-import enhanced_role_colors_EnhancedRoleColorUtils from "enhanced_role_colors/EnhancedRoleColorUtils" /* 8362 */;
-import createDisplayNameStylesMobile from "createDisplayNameStylesMobile" /* 8364 */;
-import ApplicationInteractionInfoUtils from "ApplicationInteractionInfoUtils" /* 11780 */;
-import AppLauncherUtils from "AppLauncherUtils" /* 11989 */;
-import ActivitiesInTextUtils from "ActivitiesInTextUtils" /* 12017 */;
+import AvatarUtilsDefault from "AvatarUtils" /* 1415 */;
+import utils_AvatarUtils from "utils/AvatarUtils" /* 1418 */;
+import InteractionTypes from "InteractionTypes" /* 6085 */;
+import useMessageAuthor from "useMessageAuthor" /* 6453 */;
+import ApplicationCommandUtils from "ApplicationCommandUtils" /* 8208 */;
+import enhanced_role_colors_EnhancedRoleColorUtils from "enhanced_role_colors/EnhancedRoleColorUtils" /* 8366 */;
+import createDisplayNameStylesMobile from "createDisplayNameStylesMobile" /* 8368 */;
+import ApplicationInteractionInfoUtils from "ApplicationInteractionInfoUtils" /* 11782 */;
+import AppLauncherUtils from "AppLauncherUtils" /* 11991 */;
+import ActivitiesInTextUtils from "ActivitiesInTextUtils" /* 12019 */;
 import UserRecord from "UserRecord" /* 1407 */;
-import ChannelStore from "ChannelStore" /* 5000 */;
+import ChannelStore from "ChannelStore" /* 5003 */;
 import UserStore from "UserStore" /* 1388 */;
 import size from "module_2" /* 2 */;
 

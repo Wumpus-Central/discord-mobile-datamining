@@ -1,15 +1,15 @@
-// === Module 14014: EmbeddedActivityView ===
+// === Module 14053: EmbeddedActivityView ===
 
-// Module 14014 (EmbeddedActivityView)
+// Module 14053 (EmbeddedActivityView)
 import DispatcherDefault from "Dispatcher" /* 572 */;
-import ChannelRTCActionCreatorsDefault from "ChannelRTCActionCreators" /* 5713 */;
-import leaveEmbeddedActivity from "leaveEmbeddedActivity" /* 9805 */;
-import doesOrientationMatchLockStateDefault from "doesOrientationMatchLockState" /* 14015 */;
-import activityWebViewController from "activityWebViewController" /* 14018 */;
+import ChannelRTCActionCreatorsDefault from "ChannelRTCActionCreators" /* 5715 */;
+import leaveEmbeddedActivity from "leaveEmbeddedActivity" /* 9806 */;
+import doesOrientationMatchLockStateDefault from "doesOrientationMatchLockState" /* 14054 */;
+import activityWebViewController from "activityWebViewController" /* 14057 */;
 import _objectWithoutProperties from "_objectWithoutProperties" /* 109 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
-import EmbeddedActivitiesStore from "EmbeddedActivitiesStore" /* 4999 */;
+import EmbeddedActivitiesStore from "EmbeddedActivitiesStore" /* 5002 */;
 
 require = fn;
 function useBaseActivityView(orientationLockState) {
@@ -102,17 +102,17 @@ function EmbeddedActivityWebView(applicationId) {
   const merged = Object.assign(applicationId, Object.assign({ deepLinkQueryParams: 0, applicationId: 0 }));
   ({ iframeId, shellBridgeSecret } = _slicedToArray(noop.useState(() => activityWebViewController.getOrCreateActivityWebViewController(applicationId)), 1)[0]);
   const merged1 = Object.assign(merged);
-  return closure_13(applicationId(14043).BaseEmbeddedAppWebView, { iframeId, shellBridgeSecret, deepLinkQueryParams: applicationId.deepLinkQueryParams, applicationId });
+  return closure_13(applicationId(14082).BaseEmbeddedAppWebView, { iframeId, shellBridgeSecret, deepLinkQueryParams: applicationId.deepLinkQueryParams, applicationId });
 }
 let closure_3 = ["ui_density"];
 get_ActivityIndicator = fn(17);
 ({ ActivityIndicator: metroImportDefault, View: closure_8 } = get_ActivityIndicator);
-const ActivityScreenOrientation = fn(2147).ActivityScreenOrientation;
+const ActivityScreenOrientation = fn(2148).ActivityScreenOrientation;
 fn(1365).OBEY_SILENT_HARDWARE_SWITCH_APP_IDS;
-const ActivityLayoutMode = fn(11999).ActivityLayoutMode;
+const ActivityLayoutMode = fn(12001).ActivityLayoutMode;
 const jsxProd = fn(21);
 ({ jsx: map1, jsxs: closure_14 } = jsxProd);
-const createStyles = fn(5151);
+const createStyles = fn(5154);
 const colors = createStyles.createStyles({ loadingContainer: { flex: 1, justifyContent: "center" } });
 const memoResult = noop.memo(function EmbeddedActivityViewInner(channel) {
   channel = channel.channel;

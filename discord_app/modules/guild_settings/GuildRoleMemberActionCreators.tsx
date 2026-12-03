@@ -1,11 +1,11 @@
-// === Module 7531: GuildRoleMemberActionCreators ===
+// === Module 7534: GuildRoleMemberActionCreators ===
 
-// Module 7531 (GuildRoleMemberActionCreators)
+// Module 7534 (GuildRoleMemberActionCreators)
 import DispatcherDefault from "Dispatcher" /* 572 */;
-import privDefault from "priv" /* 1456 */;
-import GuildActionCreatorsDefault from "GuildActionCreators" /* 6539 */;
+import privDefault from "priv" /* 1457 */;
+import GuildActionCreatorsDefault from "GuildActionCreators" /* 6541 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
-import GuildRoleMemberCountStore from "GuildRoleMemberCountStore" /* 7530 */;
+import GuildRoleMemberCountStore from "GuildRoleMemberCountStore" /* 7533 */;
 
 const require = globalThis.__r;
 
@@ -48,7 +48,7 @@ let closure_7 = async function _fetchMemberCounts(arg0) {
       const obj2 = { value, done: true };
       return obj2;
     } else {
-      return { value: "JSON", done: "JSON" };
+      return { value: "JSON", done: null };
     }
   } else {
     try {
@@ -88,7 +88,7 @@ let closure_7 = async function _fetchMemberCounts(arg0) {
         return obj;
       }
       c1 = 3;
-      return { value: "JSON", done: "JSON" };
+      return { value: "JSON", done: null };
     } catch (tmp7) {
       c1 = tmp;
       throw tmp7;

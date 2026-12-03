@@ -1,19 +1,19 @@
-// === Module 7359: MemberVerificationAlertUpdate ===
+// === Module 7362: MemberVerificationAlertUpdate ===
 
-// Module 7359 (MemberVerificationAlertUpdate)
+// Module 7362 (MemberVerificationAlertUpdate)
 import util from "util" /* 1112 */;
-import Text_Text from "Text/Text" /* 5670 */;
-import common_AlertDefault from "common/Alert" /* 5702 */;
-import LinkingDefault from "Linking" /* 5856 */;
-import FastImageDefault from "FastImage" /* 5864 */;
-import _modDef7360 from "module_7360" /* 7360 */;
+import Text_Text from "Text/Text" /* 5672 */;
+import common_AlertDefault from "common/Alert" /* 5704 */;
+import LinkingDefault from "Linking" /* 5858 */;
+import FastImageDefault from "FastImage" /* 5866 */;
+import _modDef7363 from "module_7363" /* 7363 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
 const DownloadLinks = fn(1071).DownloadLinks;
 const jsxProd = fn(21);
 ({ jsx: closure_4, jsxs: hasOwnProperty } = jsxProd);
-const createStyles = fn(5151);
+const createStyles = fn(5154);
 let closure_6 = createStyles.createStyles({ headerImage: { marginLeft: "auto", marginRight: "auto", marginTop: 8 }, header: { marginTop: 24, textAlign: "center" }, text: { marginVertical: 8, lineHeight: 18, textAlign: "center" } });
 const size = fn(2);
 const result = size.fileFinishedImporting("modules/guild_member_verification/native/components/alerts/MemberVerificationAlertUpdate.tsx");
@@ -32,7 +32,7 @@ export default function MemberVerificationAlertUpdate(onClose) {
   obj.onCancel = onClose.onClose;
   const obj2 = { source: null, style: null };
   const tmp2 = common_AlertDefault;
-  obj2.source = _modDef7360;
+  obj2.source = _modDef7363;
   obj2.style = tmp.headerImage;
   items = [React4(FastImageDefault, obj2), , ];
   const obj3 = { style: tmp.header, variant: "heading-lg/semibold", color: "mobile-text-heading-primary", children: null };

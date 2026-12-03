@@ -1,20 +1,20 @@
-// === Module 7991: AgeVerificationOtherWindowScreen ===
+// === Module 7995: AgeVerificationOtherWindowScreen ===
 
-// Module 7991 (AgeVerificationOtherWindowScreen)
+// Module 7995 (AgeVerificationOtherWindowScreen)
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1112 */;
-import _modDef3577 from "module_3577" /* 3577 */;
-import Stack_Stack from "Stack/Stack" /* 5669 */;
-import Text_Text from "Text/Text" /* 5670 */;
-import MobilePhoneIcon from "MobilePhoneIcon" /* 7240 */;
-import ModalScreen from "ModalScreen" /* 7943 */;
-import ModalContent from "ModalContent" /* 7945 */;
+import _modDef3580 from "module_3580" /* 3580 */;
+import Stack_Stack from "Stack/Stack" /* 5671 */;
+import Text_Text from "Text/Text" /* 5672 */;
+import MobilePhoneIcon from "MobilePhoneIcon" /* 7243 */;
+import ModalScreen from "ModalScreen" /* 7947 */;
+import ModalContent from "ModalContent" /* 7949 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
 const jsxProd = fn(21);
 ({ jsx: c3, jsxs: closure_4 } = jsxProd);
-const createStyles = fn(5151);
+const createStyles = fn(5154);
 let closure_5 = createStyles.createStyles({ container: { flex: 1, alignSelf: "stretch" }, text: { textAlign: "center" } });
 const size = fn(2);
 const result = size.fileFinishedImporting("modules/age_assurance/native/AgeVerificationOtherWindowScreen.tsx");
@@ -28,7 +28,7 @@ export default function AgeVerificationOtherWindowScreen(copy) {
   }
   if (title == null) {
     const intl = util.intl;
-    title = intl.string(_modDef3577.MLPgsX);
+    title = intl.string(_modDef3580.MLPgsX);
   }
   let description;
   if (copy != null) {
@@ -36,7 +36,7 @@ export default function AgeVerificationOtherWindowScreen(copy) {
   }
   if (description == null) {
     const intl2 = util.intl;
-    description = intl2.string(_modDef3577.VcZF1q);
+    description = intl2.string(_modDef3580.VcZF1q);
   }
   const obj = { children: null };
   const obj2 = { children: null };

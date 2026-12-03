@@ -1,7 +1,7 @@
-// === Module 14512: useCanOpenBadgeDirectoryFromProfile ===
+// === Module 14547: useCanOpenBadgeDirectoryFromProfile ===
 
-// Module 14512 (useCanOpenBadgeDirectoryFromProfile)
-import BadgeManagementExperiment from "BadgeManagementExperiment" /* 13687 */;
+// Module 14547 (useCanOpenBadgeDirectoryFromProfile)
+import BadgeManagementExperiment from "BadgeManagementExperiment" /* 13727 */;
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/badges/native/useCanOpenBadgeDirectoryFromProfile.tsx");

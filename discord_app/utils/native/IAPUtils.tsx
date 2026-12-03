@@ -7,14 +7,14 @@ import _modDef38 from "module_38" /* 38 */;
 import v1 from "v1" /* 1270 */;
 import ClientInfoUtilsAll from "ClientInfoUtils" /* 1379 */;
 import PlatformUtils2 from "PlatformUtils" /* 1380 */;
-import DeviceUtils from "DeviceUtils" /* 5108 */;
-import ProductIds from "ProductIds" /* 8503 */;
+import DeviceUtils from "DeviceUtils" /* 5111 */;
+import ProductIds from "ProductIds" /* 8507 */;
 import StorekitIAPQueueDefault from "StorekitIAPQueue" /* 10061 */;
 import GeneratedPaymentCurrencies from "GeneratedPaymentCurrencies" /* 10062 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
-import DevSettingsStore from "DevSettingsStore" /* 5673 */;
+import DevSettingsStore from "DevSettingsStore" /* 5675 */;
 import UserStore from "UserStore" /* 1388 */;
-import IAPStore from "IAPStore" /* 5946 */;
+import IAPStore from "IAPStore" /* 5948 */;
 
 const require = globalThis.__r;
 
@@ -51,7 +51,7 @@ let closure_16 = async function _makeIAPRequest() {
         const obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "JSON", done: "JSON" };
+        return { value: "JSON", done: null };
       }
     } else {
       try {
@@ -141,7 +141,7 @@ let closure_17 = async function _purchaseProduct(arg0) {
       const obj2 = { value, done: true };
       return obj2;
     } else {
-      return { value: "JSON", done: "JSON" };
+      return { value: "JSON", done: null };
     }
   } else {
     try {
@@ -228,7 +228,7 @@ let closure_18 = async function _restorePurchases(arg0) {
         const obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "JSON", done: "JSON" };
+        return { value: "JSON", done: null };
       }
     } else {
       try {
@@ -425,7 +425,7 @@ let closure_21 = async function _fetchStoreFront() {
       const obj4 = { value, done: true };
       return obj4;
     } else {
-      return { value: "JSON", done: "JSON" };
+      return { value: "JSON", done: null };
     }
   } else {
     try {
@@ -486,7 +486,7 @@ let closure_21 = async function _fetchStoreFront() {
     }
   }
 };
-const convertToAlpha2 = fn(5798).convertToAlpha2;
+const convertToAlpha2 = fn(5800).convertToAlpha2;
 const Constants = fn(1071);
 ({ CurrencyCodes: closure_8, IOS_BUNDLE_ID } = Constants);
 const NAMESPACE_SNOWFLAKE_UUID = fn(1390).NAMESPACE_SNOWFLAKE_UUID;
@@ -581,8 +581,8 @@ if (PlatformUtils) {
     let _HermesInternal = HermesInternal;
     let isRunningOnSimulator = Identifier.startsWith("" + IOS_BUNDLE_ID + ".local");
     if (!isRunningOnSimulator) {
-      isRunningOnSimulator = fn(5108).getIsRunningOnSimulator();
-      let obj7 = fn(5108);
+      isRunningOnSimulator = fn(5111).getIsRunningOnSimulator();
+      let obj7 = fn(5111);
     }
     isIOSResult1 = isRunningOnSimulator;
     const importAllResult = ClientInfoUtilsAll;

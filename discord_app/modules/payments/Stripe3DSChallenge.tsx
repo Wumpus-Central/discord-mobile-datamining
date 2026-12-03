@@ -1,7 +1,7 @@
-// === Module 9449: Stripe3DSChallenge ===
+// === Module 9452: Stripe3DSChallenge ===
 
-// Module 9449 (Stripe3DSChallenge)
-import StripeUtils from "StripeUtils" /* 5914 */;
+// Module 9452 (Stripe3DSChallenge)
+import StripeUtils from "StripeUtils" /* 5916 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 
 require = fn;
@@ -56,7 +56,7 @@ let closure_6 = async function _confirmCardPayment(arg0) {
       const obj2 = { value, done: true };
       return obj2;
     } else {
-      return { value: "JSON", done: "JSON" };
+      return { value: "JSON", done: null };
     }
   } else {
     try {
@@ -93,7 +93,7 @@ let closure_6 = async function _confirmCardPayment(arg0) {
           throw error;
         } else {
           c5 = 3;
-          return { value: "JSON", done: "JSON" };
+          return { value: "JSON", done: null };
         }
       }
     } catch (tmp19) {

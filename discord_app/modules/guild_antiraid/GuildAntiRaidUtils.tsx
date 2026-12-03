@@ -1,10 +1,10 @@
-// === Module 8428: GuildAntiRaidUtils ===
+// === Module 8432: GuildAntiRaidUtils ===
 
-// Module 8428 (GuildAntiRaidUtils)
+// Module 8432 (GuildAntiRaidUtils)
 import util from "util" /* 1112 */;
-import _modDef2171 from "module_2171" /* 2171 */;
-import GuildAntiRaidTypes from "GuildAntiRaidTypes" /* 8430 */;
-import GuildAntiRaidConstants from "GuildAntiRaidConstants" /* 8429 */;
+import _modDef2172 from "module_2172" /* 2172 */;
+import GuildAntiRaidTypes from "GuildAntiRaidTypes" /* 8434 */;
+import GuildAntiRaidConstants from "GuildAntiRaidConstants" /* 8433 */;
 import size from "module_2" /* 2 */;
 
 ({ NAGBAR_DISPLAY_MAX_HOURS: c3, DEFAULT_LOCKDOWN_DURATION: closure_4, getTimeframes: hasOwnProperty } = GuildAntiRaidConstants);
@@ -15,16 +15,16 @@ export const DATE_CONFIG = date;
 export function hasDetectedActivity(incidentsData) {
   let tmp = null != incidentsData.dmSpamDetectedAt;
   if (tmp) {
-    const obj = _modDef2171(incidentsData.dmSpamDetectedAt);
-    tmp = _modDef2171(incidentsData.dmSpamDetectedAt).add(React3, "hours") > _modDef2171();
-    const addResult = _modDef2171(incidentsData.dmSpamDetectedAt).add(React3, "hours");
+    const obj = _modDef2172(incidentsData.dmSpamDetectedAt);
+    tmp = _modDef2172(incidentsData.dmSpamDetectedAt).add(React3, "hours") > _modDef2172();
+    const addResult = _modDef2172(incidentsData.dmSpamDetectedAt).add(React3, "hours");
   }
   if (!tmp) {
     let tmp6 = null != incidentsData.raidDetectedAt;
     if (tmp6) {
-      const obj2 = _modDef2171(incidentsData.raidDetectedAt);
-      tmp6 = _modDef2171(incidentsData.raidDetectedAt).add(React3, "hours") > _modDef2171();
-      const addResult1 = _modDef2171(incidentsData.raidDetectedAt).add(React3, "hours");
+      const obj2 = _modDef2172(incidentsData.raidDetectedAt);
+      tmp6 = _modDef2172(incidentsData.raidDetectedAt).add(React3, "hours") > _modDef2172();
+      const addResult1 = _modDef2172(incidentsData.raidDetectedAt).add(React3, "hours");
     }
     tmp = tmp6;
   }
@@ -33,18 +33,18 @@ export function hasDetectedActivity(incidentsData) {
 export function hasDetectedRaid(raidDetectedAt) {
   let tmp = null != raidDetectedAt.raidDetectedAt;
   if (tmp) {
-    const obj = _modDef2171(raidDetectedAt.raidDetectedAt);
-    tmp = _modDef2171(raidDetectedAt.raidDetectedAt).add(React3, "hours") > _modDef2171();
-    const addResult = _modDef2171(raidDetectedAt.raidDetectedAt).add(React3, "hours");
+    const obj = _modDef2172(raidDetectedAt.raidDetectedAt);
+    tmp = _modDef2172(raidDetectedAt.raidDetectedAt).add(React3, "hours") > _modDef2172();
+    const addResult = _modDef2172(raidDetectedAt.raidDetectedAt).add(React3, "hours");
   }
   return tmp;
 }
 export function hasDetectedDMRaid(dmSpamDetectedAt) {
   let tmp = null != dmSpamDetectedAt.dmSpamDetectedAt;
   if (tmp) {
-    const obj = _modDef2171(dmSpamDetectedAt.dmSpamDetectedAt);
-    tmp = _modDef2171(dmSpamDetectedAt.dmSpamDetectedAt).add(React3, "hours") > _modDef2171();
-    const addResult = _modDef2171(dmSpamDetectedAt.dmSpamDetectedAt).add(React3, "hours");
+    const obj = _modDef2172(dmSpamDetectedAt.dmSpamDetectedAt);
+    tmp = _modDef2172(dmSpamDetectedAt.dmSpamDetectedAt).add(React3, "hours") > _modDef2172();
+    const addResult = _modDef2172(dmSpamDetectedAt.dmSpamDetectedAt).add(React3, "hours");
   }
   return tmp;
 }
@@ -52,9 +52,9 @@ export function getIncidentAlertType(guildIncident) {
   if (null != guildIncident) {
     let tmp = null != guildIncident.raidDetectedAt;
     if (tmp) {
-      const obj = _modDef2171(guildIncident.raidDetectedAt);
-      tmp = _modDef2171(guildIncident.raidDetectedAt).add(React3, "hours") > _modDef2171();
-      const addResult = _modDef2171(guildIncident.raidDetectedAt).add(React3, "hours");
+      const obj = _modDef2172(guildIncident.raidDetectedAt);
+      tmp = _modDef2172(guildIncident.raidDetectedAt).add(React3, "hours") > _modDef2172();
+      const addResult = _modDef2172(guildIncident.raidDetectedAt).add(React3, "hours");
     }
     const GuildIncidentAlertTypes = GuildAntiRaidTypes.GuildIncidentAlertTypes;
   }

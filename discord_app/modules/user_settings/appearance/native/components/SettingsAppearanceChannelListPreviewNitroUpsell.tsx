@@ -1,23 +1,23 @@
-// === Module 17097: SettingsAppearanceChannelListPreviewNitroUpsell ===
+// === Module 17154: SettingsAppearanceChannelListPreviewNitroUpsell ===
 
-// Module 17097 (SettingsAppearanceChannelListPreviewNitroUpsell)
+// Module 17154 (SettingsAppearanceChannelListPreviewNitroUpsell)
 import initialize from "initialize" /* 504 */;
 import nativeDefault from "native" /* 575 */;
-import LinearGradientDefault from "LinearGradient" /* 5697 */;
-import useAnalyticsLocationsDefault from "useAnalyticsLocations" /* 7566 */;
-import AnalyticsLocationDefault from "AnalyticsLocation" /* 7593 */;
-import AnimatedEnterExitItemDefault from "AnimatedEnterExitItem" /* 8644 */;
+import LinearGradientDefault from "LinearGradient" /* 5699 */;
+import useAnalyticsLocationsDefault from "useAnalyticsLocations" /* 7569 */;
+import AnalyticsLocationDefault from "AnalyticsLocation" /* 7596 */;
+import AnimatedEnterExitItemDefault from "AnimatedEnterExitItem" /* 8647 */;
 import PremiumFeaturesCards from "PremiumFeaturesCards" /* 10000 */;
 import openPremiumModalDefault from "openPremiumModal" /* 10030 */;
 import noop from "module_19" /* 19 */;
-import AccessibilityStore from "AccessibilityStore" /* 5152 */;
-import module_1656 from "module_1656" /* 1656 */;
+import AccessibilityStore from "AccessibilityStore" /* 5155 */;
+import module_1657 from "module_1657" /* 1657 */;
 
 require = fn;
 function SettingsAppearanceChannelListPreviewNitroUpsellComponent(theme) {
   let analyticsLocations;
   const tmp = closure_16();
-  items = [closure_17, theme.theme, closure_9, c4, analyticsLocations(5681).withSpring, analyticsLocations(5687).springStandard];
+  items = [closure_17, theme.theme, closure_9, c4, analyticsLocations(5683).withSpring, analyticsLocations(5689).springStandard];
   analyticsLocations = undefined;
   importDefault = undefined;
   dependencyMap = undefined;
@@ -40,8 +40,8 @@ function SettingsAppearanceChannelListPreviewNitroUpsellComponent(theme) {
   SettingsAppearanceChannelListPreviewNitroUpsellTsx4.__closure = items1;
   SettingsAppearanceChannelListPreviewNitroUpsellTsx4.__workletHash = 15416580407479;
   SettingsAppearanceChannelListPreviewNitroUpsellTsx4.__initData = tmp4;
-  const animatedStyle = analyticsLocations(1656).useAnimatedStyle(SettingsAppearanceChannelListPreviewNitroUpsellTsx4);
-  let obj = analyticsLocations(1656);
+  const animatedStyle = analyticsLocations(1657).useAnimatedStyle(SettingsAppearanceChannelListPreviewNitroUpsellTsx4);
+  let obj = analyticsLocations(1657);
   analyticsLocations = useAnalyticsLocationsDefault(AnalyticsLocationDefault.CLIENT_THEMES_EDITOR).analyticsLocations;
   const items2 = [analyticsLocations];
   const obj2 = { style: tmp.nitroUpsell, children: null };
@@ -55,7 +55,7 @@ function SettingsAppearanceChannelListPreviewNitroUpsellComponent(theme) {
   obj4.text = intl.string(analyticsLocations(1112).t.pj0XBN);
   obj4.icon = closure_10(analyticsLocations(1187).NitroWheel, { style: tmp.nitroWheelIcon });
   obj4.onPress = callback;
-  items3[1] = closure_10(analyticsLocations(5684).Button, obj4);
+  items3[1] = closure_10(analyticsLocations(5686).Button, obj4);
   obj2.children = items3;
   return closure_11(View, obj2);
 }
@@ -66,9 +66,9 @@ const Constants = fn(1071);
 ({ AnalyticsPages: metroImportDefault, AnalyticsSections: closure_8, ThemeTypes: closure_9 } = Constants);
 const jsxProd = fn(21);
 ({ jsx: closure_10, jsxs: closure_11 } = jsxProd);
-const LinearGradient = module_1656.createAnimatedComponent(LinearGradientDefault);
+const LinearGradient = module_1657.createAnimatedComponent(LinearGradientDefault);
 const colors = ["rgba(0, 0, 0, 0)", "rgba(0, 0, 0, 1)"];
-let items = [{ code: "(function animationEntering_SettingsAppearanceChannelListPreviewNitroUpsellTsx1(visible){let[withSpring,springStandard]=this.__closure;return{opacity:withSpring(visible,springStandard)};})" }, fn(5681).withSpring, fn(5687).springStandard];
+let items = [{ code: "(function animationEntering_SettingsAppearanceChannelListPreviewNitroUpsellTsx1(visible){let[withSpring,springStandard]=this.__closure;return{opacity:withSpring(visible,springStandard)};})" }, fn(5683).withSpring, fn(5689).springStandard];
 let closure_129_0;
 let closure_129_1;
 [tmp5, tmp6, tmp7] = items;
@@ -79,7 +79,7 @@ let items1 = [tmp6, tmp7];
 animationEntering.__closure = items1;
 animationEntering.__workletHash = 2802270631824;
 animationEntering.__initData = tmp5;
-let items2 = [{ code: "(function animationExiting_SettingsAppearanceChannelListPreviewNitroUpsellTsx3(visible,cleanUp){let[withSpring,springStandard,_worklet_1236385840160_init_data]=this.__closure;return{opacity:withSpring(visible,springStandard,'respect-motion-settings',function animationExiting_SettingsAppearanceChannelListPreviewNitroUpsellTsx3([_worklet_1236385840160_init_data,cleanUp]){const SettingsAppearanceChannelListPreviewNitroUpsellTsx2=function(finished){cleanUp===null||cleanUp===void 0||cleanUp(finished);};SettingsAppearanceChannelListPreviewNitroUpsellTsx2.__closure=[cleanUp];SettingsAppearanceChannelListPreviewNitroUpsellTsx2.__workletHash=1236385840160;SettingsAppearanceChannelListPreviewNitroUpsellTsx2.__initData=_worklet_1236385840160_init_data;return SettingsAppearanceChannelListPreviewNitroUpsellTsx2;}([_worklet_1236385840160_init_data,cleanUp]))};})" }, fn(5681).withSpring, fn(5687).springStandard, { code: "(function SettingsAppearanceChannelListPreviewNitroUpsellTsx2(finished){let[cleanUp]=this.__closure;var _cleanUp;(_cleanUp=cleanUp)===null||_cleanUp===void 0||_cleanUp(finished);})" }];
+let items2 = [{ code: "(function animationExiting_SettingsAppearanceChannelListPreviewNitroUpsellTsx3(visible,cleanUp){let[withSpring,springStandard,_worklet_1236385840160_init_data]=this.__closure;return{opacity:withSpring(visible,springStandard,'respect-motion-settings',function animationExiting_SettingsAppearanceChannelListPreviewNitroUpsellTsx3([_worklet_1236385840160_init_data,cleanUp]){const SettingsAppearanceChannelListPreviewNitroUpsellTsx2=function(finished){cleanUp===null||cleanUp===void 0||cleanUp(finished);};SettingsAppearanceChannelListPreviewNitroUpsellTsx2.__closure=[cleanUp];SettingsAppearanceChannelListPreviewNitroUpsellTsx2.__workletHash=1236385840160;SettingsAppearanceChannelListPreviewNitroUpsellTsx2.__initData=_worklet_1236385840160_init_data;return SettingsAppearanceChannelListPreviewNitroUpsellTsx2;}([_worklet_1236385840160_init_data,cleanUp]))};})" }, fn(5683).withSpring, fn(5689).springStandard, { code: "(function SettingsAppearanceChannelListPreviewNitroUpsellTsx2(finished){let[cleanUp]=this.__closure;var _cleanUp;(_cleanUp=cleanUp)===null||_cleanUp===void 0||_cleanUp(finished);})" }];
 let closure_130_0;
 let closure_130_1;
 let closure_130_2;
@@ -108,7 +108,7 @@ let items3 = [tmp9, tmp10, tmp11];
 animationExiting.__closure = items3;
 animationExiting.__workletHash = 2573458161713;
 animationExiting.__initData = tmp8;
-const createStyles = fn(5151);
+const createStyles = fn(5154);
 let obj = { nitroUpsell: null, nitroWheelIcon: null };
 let obj2 = {};
 let merged = Object.assign(StyleSheet.absoluteFillObject);
@@ -139,7 +139,7 @@ export default noop.memo(function SettingsAppearanceChannelListPreviewNitroUpsel
       tmpResult = closure_1_10(SettingsAppearanceChannelListPreviewNitroUpsellComponent, obj2);
     }
     obj.children = tmpResult;
-    return closure_1_10(module_1656.View, obj);
+    return closure_1_10(module_1657.View, obj);
   }, []);
   let obj2 = { useReducedMotion: stateFromStores, item: null, entering: null, exiting: null, renderItem: null };
   let tmp5;

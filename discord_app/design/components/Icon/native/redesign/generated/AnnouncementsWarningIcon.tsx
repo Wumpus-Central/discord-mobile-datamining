@@ -1,9 +1,9 @@
-// === Module 6716: AnnouncementsWarningIcon ===
+// === Module 6719: AnnouncementsWarningIcon ===
 
-// Module 6716 (AnnouncementsWarningIcon)
+// Module 6719 (AnnouncementsWarningIcon)
 import nativeDefault from "native" /* 575 */;
-import BaseIconImage from "BaseIconImage" /* 5863 */;
-import _mod6673 from "module_6673" /* 6673 */;
+import BaseIconImage from "BaseIconImage" /* 5865 */;
+import _mod6676 from "module_6676" /* 6676 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
@@ -18,5 +18,5 @@ export function AnnouncementsWarningIcon(color) {
   }
   const merged = Object.assign(color, Object.assign({ style: 0, color: 0 }));
   const merged1 = Object.assign(merged);
-  return jsx(BaseIconImage.BaseIconImage, { source: _mod6673, color: INTERACTIVE_ICON_DEFAULT, style: color.style });
+  return jsx(BaseIconImage.BaseIconImage, { source: _mod6676, color: INTERACTIVE_ICON_DEFAULT, style: color.style });
 }

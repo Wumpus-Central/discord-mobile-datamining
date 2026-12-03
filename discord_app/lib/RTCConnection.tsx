@@ -1,6 +1,6 @@
-// === Module 5365: RTCConnection ===
+// === Module 5368: RTCConnection ===
 
-// Module 5365 (RTCConnection)
+// Module 5368 (RTCConnection)
 import LoggerDefault from "Logger" /* 3 */;
 import debounceDefault from "debounce" /* 551 */;
 import BackoffDefault from "Backoff" /* 559 */;
@@ -13,62 +13,62 @@ import v1 from "v1" /* 1270 */;
 import PlatformUtils from "PlatformUtils" /* 1380 */;
 import URLUtilsDefault from "URLUtils" /* 1381 */;
 import FlagUtils from "FlagUtils" /* 1406 */;
-import NetworkUtilsDefault from "NetworkUtils" /* 1480 */;
-import RTCControlSocket from "RTCControlSocket" /* 2133 */;
-import DiscordNativeDefault from "DiscordNative" /* 4962 */;
-import CrossPlatformNativeUtilsDefault from "CrossPlatformNativeUtils" /* 5157 */;
-import TimeUtils from "TimeUtils" /* 5367 */;
-import flatRestDefault from "flatRest" /* 5431 */;
-import DaveJoinTimerDefault from "DaveJoinTimer" /* 5462 */;
-import DaveRecipientTrackerDefault from "DaveRecipientTracker" /* 5463 */;
-import RTCMediaSinkWantsManagerDefault from "RTCMediaSinkWantsManager" /* 5466 */;
-import WindowVisibilityVideoManager3 from "WindowVisibilityVideoManager" /* 5469 */;
-import GoLiveQualityManagerDefault from "GoLiveQualityManager" /* 5475 */;
-import setShouldRecordNextConnectionDefault from "setShouldRecordNextConnection" /* 5476 */;
-import RTCConnectionEvent from "RTCConnectionEvent" /* 5478 */;
-import DesktopGeneralPerfExperiment from "DesktopGeneralPerfExperiment" /* 5479 */;
-import ProportionalVadIndicatorExperimentDefault from "ProportionalVadIndicatorExperiment" /* 5480 */;
-import VoiceQualityScoringExperiment2 from "VoiceQualityScoringExperiment" /* 5481 */;
-import BrowserTransceiverPaddingRemovalExperiment2 from "BrowserTransceiverPaddingRemovalExperiment" /* 5482 */;
-import WebScreenShareAudioExperiment2 from "WebScreenShareAudioExperiment" /* 5483 */;
-import WebStreamingOptimizationsExperiment2 from "WebStreamingOptimizationsExperiment" /* 5484 */;
-import VideoStabilizationExperimentDefault from "VideoStabilizationExperiment" /* 5485 */;
-import SurfaceDirectRendererExperiment from "SurfaceDirectRendererExperiment" /* 5486 */;
-import LinuxGpuDecodeExperiment from "LinuxGpuDecodeExperiment" /* 5487 */;
-import getMediaPerformanceClassDefault from "getMediaPerformanceClass" /* 5488 */;
-import VoiceQuality from "VoiceQuality" /* 5491 */;
-import SystemResourcesDefault from "SystemResources" /* 5500 */;
-import SystemResponsivenessDefault from "SystemResponsiveness" /* 5504 */;
-import getFrontierTuningConfigIfEligibleDefault from "getFrontierTuningConfigIfEligible" /* 5508 */;
-import ServerLadderExperiment2 from "ServerLadderExperiment" /* 5510 */;
-import AV1BitrateTuningExperiment from "AV1BitrateTuningExperiment" /* 5511 */;
-import NativeMuteManagerDefault from "NativeMuteManager" /* 5513 */;
-import sanitizeAudioDeviceHardwareIdDefault from "sanitizeAudioDeviceHardwareId" /* 5521 */;
-import VoiceDurationDefault from "VoiceDuration" /* 5553 */;
-import SpatialAudioSessionStatsDefault from "SpatialAudioSessionStats" /* 5554 */;
-import AVError from "AVError" /* 5556 */;
-import VideoQuality from "VideoQuality" /* 5558 */;
-import VideoHealthManager from "VideoHealthManager" /* 5560 */;
-import ThermalUtilsDefault from "ThermalUtils" /* 5563 */;
-import BandwidthEstimationExperimentDefault from "BandwidthEstimationExperiment" /* 5565 */;
-import DaveMessageValidator from "DaveMessageValidator" /* 5576 */;
-import AlertActionCreatorsDefault from "AlertActionCreators" /* 5577 */;
-import E2eLatencyMeasurementExperiment2 from "E2eLatencyMeasurementExperiment" /* 15614 */;
+import NetworkUtilsDefault from "NetworkUtils" /* 1481 */;
+import RTCControlSocket from "RTCControlSocket" /* 2134 */;
+import DiscordNativeDefault from "DiscordNative" /* 4965 */;
+import CrossPlatformNativeUtilsDefault from "CrossPlatformNativeUtils" /* 5160 */;
+import TimeUtils from "TimeUtils" /* 5370 */;
+import flatRestDefault from "flatRest" /* 5434 */;
+import DaveJoinTimerDefault from "DaveJoinTimer" /* 5464 */;
+import DaveRecipientTrackerDefault from "DaveRecipientTracker" /* 5465 */;
+import RTCMediaSinkWantsManagerDefault from "RTCMediaSinkWantsManager" /* 5468 */;
+import WindowVisibilityVideoManager3 from "WindowVisibilityVideoManager" /* 5471 */;
+import GoLiveQualityManagerDefault from "GoLiveQualityManager" /* 5477 */;
+import setShouldRecordNextConnectionDefault from "setShouldRecordNextConnection" /* 5478 */;
+import RTCConnectionEvent from "RTCConnectionEvent" /* 5480 */;
+import DesktopGeneralPerfExperiment from "DesktopGeneralPerfExperiment" /* 5481 */;
+import ProportionalVadIndicatorExperimentDefault from "ProportionalVadIndicatorExperiment" /* 5482 */;
+import VoiceQualityScoringExperiment2 from "VoiceQualityScoringExperiment" /* 5483 */;
+import BrowserTransceiverPaddingRemovalExperiment2 from "BrowserTransceiverPaddingRemovalExperiment" /* 5484 */;
+import WebScreenShareAudioExperiment2 from "WebScreenShareAudioExperiment" /* 5485 */;
+import WebStreamingOptimizationsExperiment2 from "WebStreamingOptimizationsExperiment" /* 5486 */;
+import VideoStabilizationExperimentDefault from "VideoStabilizationExperiment" /* 5487 */;
+import SurfaceDirectRendererExperiment from "SurfaceDirectRendererExperiment" /* 5488 */;
+import LinuxGpuDecodeExperiment from "LinuxGpuDecodeExperiment" /* 5489 */;
+import getMediaPerformanceClassDefault from "getMediaPerformanceClass" /* 5490 */;
+import VoiceQuality from "VoiceQuality" /* 5493 */;
+import SystemResourcesDefault from "SystemResources" /* 5502 */;
+import SystemResponsivenessDefault from "SystemResponsiveness" /* 5506 */;
+import getFrontierTuningConfigIfEligibleDefault from "getFrontierTuningConfigIfEligible" /* 5510 */;
+import ServerLadderExperiment2 from "ServerLadderExperiment" /* 5512 */;
+import AV1BitrateTuningExperiment from "AV1BitrateTuningExperiment" /* 5513 */;
+import NativeMuteManagerDefault from "NativeMuteManager" /* 5515 */;
+import sanitizeAudioDeviceHardwareIdDefault from "sanitizeAudioDeviceHardwareId" /* 5523 */;
+import VoiceDurationDefault from "VoiceDuration" /* 5555 */;
+import SpatialAudioSessionStatsDefault from "SpatialAudioSessionStats" /* 5556 */;
+import AVError from "AVError" /* 5558 */;
+import VideoQuality from "VideoQuality" /* 5560 */;
+import VideoHealthManager from "VideoHealthManager" /* 5562 */;
+import ThermalUtilsDefault from "ThermalUtils" /* 5565 */;
+import BandwidthEstimationExperimentDefault from "BandwidthEstimationExperiment" /* 5567 */;
+import DaveMessageValidator from "DaveMessageValidator" /* 5578 */;
+import AlertActionCreatorsDefault from "AlertActionCreators" /* 5579 */;
+import E2eLatencyMeasurementExperiment2 from "E2eLatencyMeasurementExperiment" /* 15669 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
-import DeviceFrecencyStore from "DeviceFrecencyStore" /* 5366 */;
-import MediaEngineStatsStore from "MediaEngineStatsStore" /* 5376 */;
-import SecureFramesPersistedStore from "SecureFramesPersistedStore" /* 5377 */;
-import AudioRouteStore from "AudioRouteStore" /* 5379 */;
+import DeviceFrecencyStore from "DeviceFrecencyStore" /* 5369 */;
+import MediaEngineStatsStore from "MediaEngineStatsStore" /* 5379 */;
+import SecureFramesPersistedStore from "SecureFramesPersistedStore" /* 5380 */;
+import AudioRouteStore from "AudioRouteStore" /* 5382 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
-import ChannelStore from "ChannelStore" /* 5000 */;
-import GuildStore from "GuildStore" /* 5022 */;
-import MediaEngineStore from "MediaEngineStore" /* 2134 */;
-import RTCConnectionStore from "RTCConnectionStore" /* 5361 */;
-import RTCDebugStore from "RTCDebugStore" /* 5382 */;
-import RTCRegionStore from "RTCRegionStore" /* 5458 */;
+import ChannelStore from "ChannelStore" /* 5003 */;
+import GuildStore from "GuildStore" /* 5025 */;
+import MediaEngineStore from "MediaEngineStore" /* 2135 */;
+import RTCConnectionStore from "RTCConnectionStore" /* 5364 */;
+import RTCDebugStore from "RTCDebugStore" /* 5385 */;
+import RTCRegionStore from "RTCRegionStore" /* 5460 */;
 import UserStore from "UserStore" /* 1388 */;
-import VoiceStateStore from "VoiceStateStore" /* 5357 */;
-import TypedEventEmitter from "TypedEventEmitter" /* 5387 */;
+import VoiceStateStore from "VoiceStateStore" /* 5360 */;
+import TypedEventEmitter from "TypedEventEmitter" /* 5390 */;
 
 const RTCControlSocketDefault = RTCControlSocket;
 const VoiceQualityDefault = VoiceQuality;
@@ -117,13 +117,13 @@ function getEventHistoryString() {
   }
   return JSON.stringify(items);
 }
-const getSystemAnalyticsInfo = fn(5378).getSystemAnalyticsInfo;
+const getSystemAnalyticsInfo = fn(5381).getSystemAnalyticsInfo;
 let Constants = fn(1071);
 ({ AnalyticEvents: closure_18, ChannelTypes: closure_19, RTCConnectionStates: closure_20, RTCConnectionQuality: closure_21, BoostedGuildTiers: closure_22 } = Constants);
-const StreamSettingsConstants = fn(5459);
+const StreamSettingsConstants = fn(5461);
 ({ ApplicationStreamFPS: closure_23, ApplicationStreamResolutions: closure_24 } = StreamSettingsConstants);
-let closure_25 = fn(5460).BROWSER_SUPPORTS_UNIFIED_PLAN;
-Constants = fn(5363);
+let closure_25 = fn(5462).BROWSER_SUPPORTS_UNIFIED_PLAN;
+Constants = fn(5366);
 ({ ExperimentFlags: closure_26, Features: closure_27, MediaEngineContextTypes: closure_28, ConnectionStates: closure_29, Codecs: closure_30, MediaTypes: closure_31, SpeakingFlags: closure_32, DISABLED_DEVICE_ID: items, VideoEncoderLatencyProfile: closure_34 } = Constants);
 let str = "ws:";
 if (obj.test("https:")) {
@@ -1487,7 +1487,7 @@ prototype["_handleDisconnect"] = function _handleDisconnect(arg0, arg1, code, re
     self._secureFramesLastExecutedTransitionId = undefined;
     const _daveJoinTimer = self._daveJoinTimer;
     _daveJoinTimer.socketLost();
-    const tmp49 = new self(5463)();
+    const tmp49 = new self(5465)();
     self._daveRecipientTracker = tmp49;
     self._daveRecipientsActive = false;
     if (null != self._connection) {
@@ -1507,8 +1507,8 @@ prototype["_handleDisconnect"] = function _handleDisconnect(arg0, arg1, code, re
     self.setState(constants3.DISCONNECTED, obj6);
   } else {
     if (code !== require("RTCControlSocket").RTCSocketCloseCode.REPEATED_MLS_INVALID_MESSAGES) {
-      if (code !== tmp11(2133).RTCSocketCloseCode.DAVE_DOWNGRADE_REFUSED) {
-        if (code !== tmp11(2133).RTCSocketCloseCode.DAVE_INVALID_MESSAGE) {
+      if (code !== tmp11(2134).RTCSocketCloseCode.DAVE_DOWNGRADE_REFUSED) {
+        if (code !== tmp11(2134).RTCSocketCloseCode.DAVE_INVALID_MESSAGE) {
           let _scheduleReconnectResult = self._scheduleReconnect();
         }
         const logger2 = self.logger;
@@ -1768,7 +1768,7 @@ prototype["_trackSpatialAudioSessionEnded"] = function _trackSpatialAudioSession
         const obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "JSON", done: "JSON" };
+        return { value: "JSON", done: null };
       }
     } else {
       try {
@@ -2316,7 +2316,7 @@ prototype["_setAvx512EntropyHistogramIfSupported"] = function _setAvx512EntropyH
         const obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "JSON", done: "JSON" };
+        return { value: "JSON", done: null };
       }
     } else {
       try {
@@ -2352,7 +2352,7 @@ prototype["_setAvx512EntropyHistogramIfSupported"] = function _setAvx512EntropyH
             const obj = tmp2(dependencyMap[59]);
           }
           dependencyMap = 3;
-          return { value: "JSON", done: "JSON" };
+          return { value: "JSON", done: null };
         }
       } catch (tmp16) {
         dependencyMap = tmp;
@@ -4053,7 +4053,7 @@ prototype["_handleMLSPrepareCommitTransition"] = function _handleMLSPrepareCommi
   dependencyMap = arg1;
   let logger = this.logger;
   logger.info("Received MLS commit for transition ID " + arg0);
-  const commitReceivedTime = _connection(5367).now();
+  const commitReceivedTime = _connection(5370).now();
   _connection = this._connection;
   if (null != _connection) {
     let _daveRecipientTracker = this._daveRecipientTracker;
@@ -4095,7 +4095,7 @@ prototype["_handleMLSWelcome"] = function _handleMLSWelcome(arg0, arg1) {
   dependencyMap = arg1;
   const logger = this.logger;
   logger.info("Received MLS welcome for transition ID " + arg0);
-  const welcomeReceivedTime = _connection(5367).now();
+  const welcomeReceivedTime = _connection(5370).now();
   _connection = this._connection;
   if (null != _connection) {
     let _daveRecipientTracker = this._daveRecipientTracker;

@@ -1,6 +1,6 @@
-// === Module 10693: getGuildSafetyAlertsChannelId ===
+// === Module 10697: getGuildSafetyAlertsChannelId ===
 
-// Module 10693 (getGuildSafetyAlertsChannelId)
+// Module 10697 (getGuildSafetyAlertsChannelId)
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/guild_antiraid/getGuildSafetyAlertsChannelId.tsx");

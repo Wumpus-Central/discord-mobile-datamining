@@ -1,18 +1,18 @@
-// === Module 18733: ConjureModelSettingsSheet ===
+// === Module 19112: ConjureModelSettingsSheet ===
 
-// Module 18733 (ConjureModelSettingsSheet)
+// Module 19112 (ConjureModelSettingsSheet)
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1112 */;
-import _modDef4353 from "module_4353" /* 4353 */;
-import BottomSheetTitleHeader from "BottomSheetTitleHeader" /* 7551 */;
-import ActionSheet from "ActionSheet" /* 7607 */;
-import conjureModelSettingsConnection from "conjureModelSettingsConnection" /* 7785 */;
-import useConjureModelSettingsDraftDefault from "useConjureModelSettingsDraft" /* 18734 */;
-import ConjureEffortPickerDefault from "ConjureEffortPicker" /* 18735 */;
+import _modDef4356 from "module_4356" /* 4356 */;
+import BottomSheetTitleHeader from "BottomSheetTitleHeader" /* 7554 */;
+import ActionSheet from "ActionSheet" /* 7610 */;
+import conjureModelSettingsConnection from "conjureModelSettingsConnection" /* 7790 */;
+import useConjureModelSettingsDraftDefault from "useConjureModelSettingsDraft" /* 19113 */;
+import ConjureEffortPickerDefault from "ConjureEffortPicker" /* 19114 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
-import ConjureConnectionStore from "ConjureConnectionStore" /* 7758 */;
-import ConjureModelSettingsStore from "ConjureModelSettingsStore" /* 7768 */;
+import ConjureConnectionStore from "ConjureConnectionStore" /* 7763 */;
+import ConjureModelSettingsStore from "ConjureModelSettingsStore" /* 7773 */;
 
 require = fn;
 class ConjureModelSettingsContent {
@@ -55,15 +55,15 @@ function ModelSettingsPicker(projectId) {
   const items3 = [closure_8(ConjureEffortPickerDefault, { settings: tmp4, tiers: modelSettings.tiers, choices: modelSettings.choices, disabled: tmp, onChange: tmp5 }), ];
   const intl = projectId(1112).intl;
   const string = intl.string;
-  const tmp8 = _modDef4353;
+  const tmp8 = _modDef4356;
   if (tmp) {
     let stringResult = string(tmp8.GxpdUR);
   } else {
     stringResult = string(tmp8["/rJzr6"]);
   }
-  items3[1] = closure_8(projectId(5670).Text, { variant: "body-xs/normal", color: "text-muted", children: stringResult });
+  items3[1] = closure_8(projectId(5672).Text, { variant: "body-xs/normal", color: "text-muted", children: stringResult });
   obj2.children = items3;
-  return closure_9(projectId(5669).Stack, obj2);
+  return closure_9(projectId(5671).Stack, obj2);
 }
 const View = fn(17).View;
 const jsxProd = fn(21);
@@ -75,7 +75,7 @@ export default function ConjureModelSettingsSheet(projectId) {
   const obj = { header: null, children: null };
   const obj2 = { title: null };
   const intl = util.intl;
-  obj2.title = intl.string(_modDef4353["3E7Yc0"]);
+  obj2.title = intl.string(_modDef4356["3E7Yc0"]);
   obj.header = React5(BottomSheetTitleHeader.BottomSheetTitleHeader, obj2);
   obj.children = React5(View, { children: React5(ConjureModelSettingsContent, { projectId: projectId.projectId }) });
   return React5(ActionSheet.ActionSheet, obj);

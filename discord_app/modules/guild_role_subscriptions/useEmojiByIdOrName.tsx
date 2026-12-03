@@ -1,7 +1,7 @@
-// === Module 17034: useEmojiByIdOrName ===
+// === Module 17091: useEmojiByIdOrName ===
 
-// Module 17034 (useEmojiByIdOrName)
-import EmojiStore from "EmojiStore" /* 6024 */;
+// Module 17091 (useEmojiByIdOrName)
+import EmojiStore from "EmojiStore" /* 6026 */;
 
 const require = fn;
 function useEmojiByIdOrName(guildId, emojiId) {

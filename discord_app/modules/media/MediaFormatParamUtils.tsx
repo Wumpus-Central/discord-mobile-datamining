@@ -1,6 +1,6 @@
-// === Module 5764: MediaFormatParamUtils ===
+// === Module 5766: MediaFormatParamUtils ===
 
-// Module 5764 (MediaFormatParamUtils)
+// Module 5766 (MediaFormatParamUtils)
 import URLUtilsDefault from "URLUtils" /* 1381 */;
 import size from "module_2" /* 2 */;
 

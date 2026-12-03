@@ -1,20 +1,20 @@
-// === Module 19220: ChannelsScreen ===
+// === Module 19589: ChannelsScreen ===
 
-// Module 19220 (ChannelsScreen)
+// Module 19589 (ChannelsScreen)
 import util from "util" /* 1112 */;
-import AccessibilityAnnouncer2 from "AccessibilityAnnouncer" /* 5160 */;
-import TrackingDefault from "Tracking" /* 13071 */;
+import AccessibilityAnnouncer2 from "AccessibilityAnnouncer" /* 5163 */;
+import TrackingDefault from "Tracking" /* 13064 */;
 import noop from "module_19" /* 19 */;
-import SortedVoiceStateStore from "SortedVoiceStateStore" /* 5362 */;
-import SearchGuildChannelTabStore from "SearchGuildChannelTabStore" /* 13078 */;
-import SearchQueryStore from "SearchQueryStore" /* 13064 */;
+import SortedVoiceStateStore from "SortedVoiceStateStore" /* 5365 */;
+import SearchGuildChannelTabStore from "SearchGuildChannelTabStore" /* 13073 */;
+import SearchQueryStore from "SearchQueryStore" /* 13057 */;
 
 const require = globalThis.__r;
 
 require = fn;
-const SearchConstants = fn(8995);
+const SearchConstants = fn(8998);
 ({ EMPTY_VOICE_STATES: metroImportDefault, SearchListItemTypes: closure_8, CHANNELS_ESTIMATED_ITEM_SIZE: closure_9 } = SearchConstants);
-let closure_10 = fn(8994).SearchResultContentEntityTypes;
+let closure_10 = fn(8997).SearchResultContentEntityTypes;
 const jsx = fn(21).jsx;
 const size = fn(2);
 let result = size.fileFinishedImporting("modules/search/native/components/tabs/pages/ChannelsScreen.tsx");

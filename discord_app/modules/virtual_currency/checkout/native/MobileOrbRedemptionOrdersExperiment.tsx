@@ -1,7 +1,7 @@
-// === Module 14546: MobileOrbRedemptionOrdersExperiment ===
+// === Module 14581: MobileOrbRedemptionOrdersExperiment ===
 
-// Module 14546 (MobileOrbRedemptionOrdersExperiment)
-import ApexExperiment from "ApexExperiment" /* 1452 */;
+// Module 14581 (MobileOrbRedemptionOrdersExperiment)
+import ApexExperiment from "ApexExperiment" /* 1453 */;
 import size from "module_2" /* 2 */;
 
 const apexExperiment = ApexExperiment.createApexExperiment({ name: "2026-11-mobile-orb-redemption-thru-orders", kind: "user", defaultConfig: { enabled: false }, variations: { 0: { enabled: false }, 1: { enabled: true } } });

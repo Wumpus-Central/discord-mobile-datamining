@@ -1,9 +1,9 @@
-// === Module 7965: ManualReviewFallbackGate ===
+// === Module 7969: ManualReviewFallbackGate ===
 
-// Module 7965 (ManualReviewFallbackGate)
-import SafetyHubUtils from "SafetyHubUtils" /* 7940 */;
-import ManualAgeAssuranceFallbackExperiment from "ManualAgeAssuranceFallbackExperiment" /* 7966 */;
-import AgeVerificationMethodsV2 from "AgeVerificationMethodsV2" /* 7972 */;
+// Module 7969 (ManualReviewFallbackGate)
+import SafetyHubUtils from "SafetyHubUtils" /* 7944 */;
+import ManualAgeAssuranceFallbackExperiment from "ManualAgeAssuranceFallbackExperiment" /* 7970 */;
+import AgeVerificationMethodsV2 from "AgeVerificationMethodsV2" /* 7976 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 
 require = fn;
@@ -24,7 +24,7 @@ export function shouldShowManualReviewFallback(AUTOMATED_UNDERAGE_APPEALS) {
             const obj2 = { value, done: true };
             return obj2;
           } else {
-            return { value: "JSON", done: "JSON" };
+            return { value: "JSON", done: null };
           }
         } else {
           try {
@@ -128,7 +128,7 @@ export function shouldShowManualReviewFallback(AUTOMATED_UNDERAGE_APPEALS) {
             const obj2 = { value, done: true };
             return obj2;
           } else {
-            return { value: "JSON", done: "JSON" };
+            return { value: "JSON", done: null };
           }
         } else {
           try {

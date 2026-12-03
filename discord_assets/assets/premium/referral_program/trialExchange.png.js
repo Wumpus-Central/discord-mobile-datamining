@@ -1,6 +1,6 @@
-// === Module 8504: ? ===
+// === Module 8508: ? ===
 
-// Module 8504
+// Module 8508
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("../discord_assets/assets/premium/referral_program/trialExchange.png.js");

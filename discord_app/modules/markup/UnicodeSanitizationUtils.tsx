@@ -1,6 +1,6 @@
-// === Module 5793: UnicodeSanitizationUtils ===
+// === Module 5795: UnicodeSanitizationUtils ===
 
-// Module 5793 (UnicodeSanitizationUtils)
+// Module 5795 (UnicodeSanitizationUtils)
 import URLUtilsDefault from "URLUtils" /* 1381 */;
 import size from "module_2" /* 2 */;
 

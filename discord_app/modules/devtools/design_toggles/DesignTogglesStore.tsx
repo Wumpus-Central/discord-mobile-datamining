@@ -1,6 +1,6 @@
-// === Module 6787: DesignTogglesStore ===
+// === Module 6790: DesignTogglesStore ===
 
-// Module 6787 (DesignTogglesStore)
+// Module 6790 (DesignTogglesStore)
 import initializeDefault from "initialize" /* 504 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
 

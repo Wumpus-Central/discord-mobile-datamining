@@ -1,8 +1,8 @@
-// === Module 20019: InterestPickerFlow ===
+// === Module 20389: InterestPickerFlow ===
 
-// Module 20019 (InterestPickerFlow)
+// Module 20389 (InterestPickerFlow)
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1257 */;
-import InterestPickerCatalogs from "InterestPickerCatalogs" /* 18225 */;
+import InterestPickerCatalogs from "InterestPickerCatalogs" /* 18282 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
 
@@ -80,7 +80,7 @@ export default function InterestPickerFlow(arm) {
     const intl = tmp(tmp2[10]).intl;
     obj3.title = intl.string(onComplete(tmp2[11])["5MUKTF"]);
     const intl2 = tmp(tmp2[10]).intl;
-    obj3.subtitle = intl2.string(onComplete(tmp2[11])["z/57xV"]);
+    obj3.subtitle = intl2.string(onComplete(tmp2[11]).g99NWl);
     obj3.initialSelection = getPicks();
     obj3.onGameToggle = function onGameToggle(game_id, grid_position, selected) {
       const obj2 = {};

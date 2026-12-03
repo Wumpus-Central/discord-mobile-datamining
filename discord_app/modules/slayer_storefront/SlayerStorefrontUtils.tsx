@@ -1,17 +1,17 @@
-// === Module 7651: SlayerStorefrontUtils ===
+// === Module 7654: SlayerStorefrontUtils ===
 
-// Module 7651 (SlayerStorefrontUtils)
+// Module 7654 (SlayerStorefrontUtils)
 import applyDefault from "apply" /* 12 */;
 import URLUtilsDefault from "URLUtils" /* 1381 */;
-import keysSorter from "keysSorter" /* 5787 */;
-import StoreUtils from "StoreUtils" /* 5898 */;
-import SocialLayerStorefrontTypes from "SocialLayerStorefrontTypes" /* 7655 */;
-import StorefrontUtils from "StorefrontUtils" /* 7656 */;
-import ApplicationStore from "ApplicationStore" /* 2167 */;
-import ApplicationRecord from "ApplicationRecord" /* 2145 */;
-import GuildStore from "GuildStore" /* 5022 */;
-import SelectedGuildStore from "SelectedGuildStore" /* 5184 */;
-import SocialLayerStorefrontStore from "SocialLayerStorefrontStore" /* 7653 */;
+import keysSorter from "keysSorter" /* 5789 */;
+import StoreUtils from "StoreUtils" /* 5900 */;
+import SocialLayerStorefrontTypes from "SocialLayerStorefrontTypes" /* 7658 */;
+import StorefrontUtils from "StorefrontUtils" /* 7659 */;
+import ApplicationStore from "ApplicationStore" /* 2168 */;
+import ApplicationRecord from "ApplicationRecord" /* 2146 */;
+import GuildStore from "GuildStore" /* 5025 */;
+import SelectedGuildStore from "SelectedGuildStore" /* 5187 */;
+import SocialLayerStorefrontStore from "SocialLayerStorefrontStore" /* 7656 */;
 
 const require = globalThis.__r;
 
@@ -159,14 +159,14 @@ function getSKUShareURL(guildId, applicationId) {
   }
   combined = "" + location.protocol + window.GLOBAL_ENV.WEBAPP_ENDPOINT + gesture.COLLECTIBLES_SHOP_GAME_SHOP(applicationId.applicationId, undefined, applicationId.id, applicationId.slug);
 }
-let closure_4 = fn(7652).WishlistRecommendationReason;
-const SocialLayerStorefrontConstants = fn(7654);
+let closure_4 = fn(7655).WishlistRecommendationReason;
+const SocialLayerStorefrontConstants = fn(7657);
 ({ BLOONS_TD6_SPLIT_TENDER_PROMOTION_ID: closure_9, getChannelsGameShopPrefix: closure_10, STOREFRONT_MARKETING_GUILD_ID: closure_11, STOREFRONT_MARKETING_GUILD_ID_TEST: closure_12 } = SocialLayerStorefrontConstants);
 const Constants = fn(1071);
 ({ GuildFeatures: map1, Routes: closure_14, SKUProductLines: closure_15 } = Constants);
 const CollectibleShopTab = fn(1073).CollectibleShopTab;
 let str = "jpg";
-if (fn(5898).SUPPORTS_WEBP) {
+if (fn(5900).SUPPORTS_WEBP) {
   str = "webp";
 }
 function getRequiredSubscriptionPlanIds(arr) {
@@ -433,7 +433,7 @@ export function getPrimaryCarouselItemInfo(tenantMetadata, id) {
       if (0 !== tenantMetadata.tenantMetadata.socialLayer.carouselItems.length) {
         const first = tenantMetadata.tenantMetadata.socialLayer.carouselItems[0];
         if (null == first.labelIconAssetId) {
-          let obj4 = { primaryIconAsset: "find", primaryIconLabel: "AnalyticEvents" };
+          let obj4 = { primaryIconAsset: "useEffect", primaryIconLabel: "color" };
         } else {
           const obj3 = StoreUtils;
           obj4 = { primaryIconAsset: URLUtilsDefault.toURLSafe(obj3.getAssetURL(id, first.labelIconAssetId, num, "webp")), primaryIconLabel: first.label };
@@ -443,7 +443,7 @@ export function getPrimaryCarouselItemInfo(tenantMetadata, id) {
       }
     }
   }
-  return { primaryIconAsset: "find", primaryIconLabel: "AnalyticEvents" };
+  return { primaryIconAsset: "useEffect", primaryIconLabel: "color" };
 }
 export function getGameItemThumbnailUrl(value2) {
   let obj = arg1;

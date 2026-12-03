@@ -1,7 +1,7 @@
-// === Module 2126: ZoomedInAnalyticsExperiment ===
+// === Module 2127: ZoomedInAnalyticsExperiment ===
 
-// Module 2126 (ZoomedInAnalyticsExperiment)
-import ApexExperiment from "ApexExperiment" /* 1452 */;
+// Module 2127 (ZoomedInAnalyticsExperiment)
+import ApexExperiment from "ApexExperiment" /* 1453 */;
 import size from "module_2" /* 2 */;
 
 const obj = { kind: "user", name: "2025-12-zoomed-analytics", defaultConfig: { enabled: false }, variations: null };

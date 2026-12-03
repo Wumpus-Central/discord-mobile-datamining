@@ -1,8 +1,8 @@
-// === Module 8311: AutomodErrorUtils ===
+// === Module 8315: AutomodErrorUtils ===
 
-// Module 8311 (AutomodErrorUtils)
+// Module 8315 (AutomodErrorUtils)
 import util from "util" /* 1112 */;
-import ChannelStore from "ChannelStore" /* 5000 */;
+import ChannelStore from "ChannelStore" /* 5003 */;
 
 require = fn;
 function getAutomodErrorMessageFromErrorResponse(errorResponseBody, id) {

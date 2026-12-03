@@ -1,10 +1,10 @@
-// === Module 12235: system_message/GuildRoleSubscriptionSystemMessageUtils ===
+// === Module 12227: system_message/GuildRoleSubscriptionSystemMessageUtils ===
 
-// Module 12235 (system_message/GuildRoleSubscriptionSystemMessageUtils)
+// Module 12227 (system_message/GuildRoleSubscriptionSystemMessageUtils)
 import Constants from "Constants" /* 1071 */;
-import AppAnalyticsUtilsDefault from "AppAnalyticsUtils" /* 5533 */;
-import MessageActionCreatorsDefault from "MessageActionCreators" /* 5969 */;
-import GuildRoleSubscriptionSystemMessageUtils from "GuildRoleSubscriptionSystemMessageUtils" /* 8390 */;
+import AppAnalyticsUtilsDefault from "AppAnalyticsUtils" /* 5535 */;
+import MessageActionCreatorsDefault from "MessageActionCreators" /* 5971 */;
+import GuildRoleSubscriptionSystemMessageUtils from "GuildRoleSubscriptionSystemMessageUtils" /* 8394 */;
 import size from "module_2" /* 2 */;
 
 const AnalyticEvents = Constants.AnalyticEvents;

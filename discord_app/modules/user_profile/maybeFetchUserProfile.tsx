@@ -1,15 +1,15 @@
-// === Module 8690: maybeFetchUserProfile ===
+// === Module 8693: maybeFetchUserProfile ===
 
-// Module 8690 (maybeFetchUserProfile)
-import utils_FunctionUtils from "utils/FunctionUtils" /* 5271 */;
-import ConnectionsUtils from "ConnectionsUtils" /* 7590 */;
-import UserActionCreators from "UserActionCreators" /* 7746 */;
-import CollectiblesActionCreators from "CollectiblesActionCreators" /* 8239 */;
-import useAvatarColor from "useAvatarColor" /* 8586 */;
-import preloadUserBannerImageDefault from "preloadUserBannerImage" /* 8691 */;
-import ChannelStore from "ChannelStore" /* 5000 */;
-import GuildMemberStore from "GuildMemberStore" /* 5063 */;
-import UserProfileStore from "UserProfileStore" /* 7748 */;
+// Module 8693 (maybeFetchUserProfile)
+import utils_FunctionUtils from "utils/FunctionUtils" /* 5274 */;
+import ConnectionsUtils from "ConnectionsUtils" /* 7593 */;
+import UserActionCreators from "UserActionCreators" /* 7760 */;
+import CollectiblesActionCreators from "CollectiblesActionCreators" /* 8243 */;
+import useAvatarColor from "useAvatarColor" /* 8589 */;
+import preloadUserBannerImageDefault from "preloadUserBannerImage" /* 8694 */;
+import ChannelStore from "ChannelStore" /* 5003 */;
+import GuildMemberStore from "GuildMemberStore" /* 5066 */;
+import UserProfileStore from "UserProfileStore" /* 7750 */;
 
 require = fn;
 const size = fn(2);

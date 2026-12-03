@@ -3,7 +3,7 @@
 // Module 10208
 import initialize from "initialize" /* 504 */;
 import useMaybeFetchCollectiblesCategoriesShared from "useMaybeFetchCollectiblesCategoriesShared" /* 10209 */;
-import DevSettingsStore from "DevSettingsStore" /* 5673 */;
+import DevSettingsStore from "DevSettingsStore" /* 5675 */;
 
 require = fn;
 const size = fn(2);

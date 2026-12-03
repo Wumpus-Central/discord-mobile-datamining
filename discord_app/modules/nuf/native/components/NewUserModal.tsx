@@ -1,9 +1,9 @@
-// === Module 20013: NewUserModal ===
+// === Module 20383: NewUserModal ===
 
-// Module 20013 (NewUserModal)
+// Module 20383 (NewUserModal)
 import nativeDefault from "native" /* 575 */;
-import NewUserUtils from "NewUserUtils" /* 20012 */;
-import InterestPickerPicksContextDefault from "InterestPickerPicksContext" /* 20015 */;
+import NewUserUtils from "NewUserUtils" /* 20382 */;
+import InterestPickerPicksContextDefault from "InterestPickerPicksContext" /* 20385 */;
 import noop from "module_19" /* 19 */;
 
 const require = globalThis.__r;
@@ -14,7 +14,7 @@ const jsxProd = fn(21);
 ({ jsx: hasOwnProperty, jsxs: closure_6 } = jsxProd);
 const NativeStackNavigator = fn(10465);
 const Navigator = NativeStackNavigator.createNativeStackNavigator();
-const createStyles = fn(5151);
+const createStyles = fn(5154);
 let obj3 = { header: { borderBottomWidth: 0, backgroundColor: nativeDefault.colors.BACKGROUND_BASE_LOW, shadowColor: "transparent" } };
 let closure_8 = createStyles.createStyles(obj3);
 const size = fn(2);
@@ -91,14 +91,14 @@ export default function NewUserModal(arg0) {
     closure_5(Navigator.Screen, {
       name: "enable-notification",
       getComponent() {
-        return closure_0(17894).RedesignNotificationScreen;
+        return closure_0(17949).RedesignNotificationScreen;
       },
       initialParams: { onComplete }
     }),
     closure_5(Navigator.Screen, {
       name: "choose-avatar",
       getComponent() {
-        return closure_0(20016).default;
+        return closure_0(20386).default;
       },
       options() {
         return {
@@ -108,13 +108,13 @@ export default function NewUserModal(arg0) {
             obj.onPress = function onPress() {
               closure_0 = closure_1_4;
               const lazyResult = React.lazy(() => closure_0(paths[7])(paths[6], paths.paths));
-              closure_2_0(5592).openAlert("skip-avatar-upload", closure_2_5(lazyResult, {
+              closure_2_0(5594).openAlert("skip-avatar-upload", closure_2_5(lazyResult, {
                 onConfirm() {
                   return closure_0(true);
                 }
               }));
             };
-            return closure_2_5(closure_1(13457), obj);
+            return closure_2_5(closure_1(13453), obj);
           }
         };
       },
@@ -124,7 +124,7 @@ export default function NewUserModal(arg0) {
       name: "contact-sync",
       options: { headerShown: false },
       getComponent() {
-        return closure_0(13445).ContactSyncOnboardingModal;
+        return closure_0(13441).ContactSyncOnboardingModal;
       },
       initialParams: { onComplete }
     }),
@@ -132,7 +132,7 @@ export default function NewUserModal(arg0) {
       name: "interest-picker",
       options: { headerShown: false },
       getComponent() {
-        return closure_0(20017).default;
+        return closure_0(20387).default;
       },
       initialParams: { onComplete }
     }),
@@ -140,14 +140,14 @@ export default function NewUserModal(arg0) {
       name: "discoverability",
       options: { headerShown: false },
       getComponent() {
-        return closure_0(20024).default;
+        return closure_0(20394).default;
       },
       initialParams: { onComplete }
     }),
     closure_5(Navigator.Screen, {
       name: "connect-guardian",
       getComponent() {
-        return closure_0(20030).default;
+        return closure_0(20400).default;
       },
       initialParams: { onComplete }
     })

@@ -1,7 +1,7 @@
-// === Module 13411: WakeLock ===
+// === Module 13407: WakeLock ===
 
-// Module 13411 (WakeLock)
-import NativeScreenWakeLockModuleDefault from "NativeScreenWakeLockModule" /* 13412 */;
+// Module 13407 (WakeLock)
+import NativeScreenWakeLockModuleDefault from "NativeScreenWakeLockModule" /* 13408 */;
 import noop from "module_19" /* 19 */;
 
 const size = fn(2);

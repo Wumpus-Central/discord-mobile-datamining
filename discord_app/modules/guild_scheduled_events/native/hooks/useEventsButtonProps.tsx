@@ -1,19 +1,19 @@
-// === Module 13097: useEventsButtonProps ===
+// === Module 13092: useEventsButtonProps ===
 
-// Module 13097 (useEventsButtonProps)
-import asyncRequireImpl from "asyncRequireImpl" /* 2122 */;
-import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5579 */;
-import MemberVerificationModalActionCreators from "MemberVerificationModalActionCreators" /* 6586 */;
-import useGuildScheduledEventsDefault from "useGuildScheduledEvents" /* 9027 */;
-import GuildScheduledEventModalActionCreators from "GuildScheduledEventModalActionCreators" /* 9037 */;
+// Module 13092 (useEventsButtonProps)
+import asyncRequireImpl from "asyncRequireImpl" /* 2123 */;
+import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5581 */;
+import MemberVerificationModalActionCreators from "MemberVerificationModalActionCreators" /* 6588 */;
+import useGuildScheduledEventsDefault from "useGuildScheduledEvents" /* 9030 */;
+import GuildScheduledEventModalActionCreators from "GuildScheduledEventModalActionCreators" /* 9040 */;
 import noop from "module_19" /* 19 */;
-import ReadStateStore from "ReadStateStore" /* 5344 */;
-import UserGuildSettingsStore from "UserGuildSettingsStore" /* 6006 */;
+import ReadStateStore from "ReadStateStore" /* 5347 */;
+import UserGuildSettingsStore from "UserGuildSettingsStore" /* 6008 */;
 
 const require = globalThis.__r;
 
 require = fn;
-const ReadStateTypes = fn(6007).ReadStateTypes;
+const ReadStateTypes = fn(6009).ReadStateTypes;
 const size = fn(2);
 let result = size.fileFinishedImporting("modules/guild_scheduled_events/native/hooks/useEventsButtonProps.tsx");
 
@@ -41,7 +41,7 @@ export default function useEventsButtonProps(id) {
   }, items3);
   const handleLongPress = noop.useCallback(() => {
     const obj = ActionSheetActionCreatorsDefault;
-    obj.openLazy(asyncRequireImpl(13098, dependencyMap.paths), "UpcomingEventsLongPress-" + user.id, { guildId: user.id });
+    obj.openLazy(asyncRequireImpl(13093, dependencyMap.paths), "UpcomingEventsLongPress-" + user.id, { guildId: user.id });
   }, items4);
   if (arr4.length > 0) {
     const intl2 = tmp(1112).intl;
@@ -51,13 +51,13 @@ export default function useEventsButtonProps(id) {
     const intl = tmp(1112).intl;
     name = intl.string(tmp(1112).t.tlopTM);
   }
-  let mode = tmp(13102).ChannelModes.DEFAULT;
+  let mode = tmp(13097).ChannelModes.DEFAULT;
   let tmp8 = hasUnread;
   if (hasUnread) {
     tmp8 = !eventsMuted;
   }
   if (tmp8) {
-    mode = tmp(13102).ChannelModes.UNREAD_IMPORTANT;
+    mode = tmp(13097).ChannelModes.UNREAD_IMPORTANT;
   }
   return { hasUnread, mentionCount, mode, name, eventsMuted, handlePress, handleLongPress };
 };

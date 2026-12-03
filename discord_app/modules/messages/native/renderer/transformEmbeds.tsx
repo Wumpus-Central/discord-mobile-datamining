@@ -1,24 +1,24 @@
-// === Module 8558: transformEmbeds ===
+// === Module 8561: transformEmbeds ===
 
-// Module 8558 (transformEmbeds)
+// Module 8561 (transformEmbeds)
 import _mod17 from "module_17" /* 17 */;
 import Constants from "Constants" /* 1071 */;
 import utils_ColorUtils from "utils/ColorUtils" /* 1089 */;
 import util from "util" /* 1112 */;
 import PlatformUtils from "PlatformUtils" /* 1380 */;
-import DateUtils from "DateUtils" /* 4973 */;
-import MediaFormatTesters from "MediaFormatTesters" /* 5762 */;
-import AgeVerificationUtils from "AgeVerificationUtils" /* 5796 */;
-import EmbedUtils from "EmbedUtils" /* 6458 */;
-import renderer_EmbedUtils from "renderer/EmbedUtils" /* 8337 */;
-import MarkupParsers from "MarkupParsers" /* 8457 */;
-import ObscuredMediaUtils from "ObscuredMediaUtils" /* 8550 */;
-import ExplicitMediaRedactionModels from "ExplicitMediaRedactionModels" /* 8555 */;
-import sanitizeMediaDimension from "sanitizeMediaDimension" /* 8559 */;
-import RowGeneratorUtilsDefault from "RowGeneratorUtils" /* 8560 */;
-import utils from "utils" /* 8561 */;
-import isConjureProjectLinkEmbedDefault from "isConjureProjectLinkEmbed" /* 8562 */;
-import NativeChatCapabilities from "NativeChatCapabilities" /* 8563 */;
+import DateUtils from "DateUtils" /* 4976 */;
+import MediaFormatTesters from "MediaFormatTesters" /* 5764 */;
+import AgeVerificationUtils from "AgeVerificationUtils" /* 5798 */;
+import EmbedUtils from "EmbedUtils" /* 6460 */;
+import renderer_EmbedUtils from "renderer/EmbedUtils" /* 8341 */;
+import MarkupParsers from "MarkupParsers" /* 8461 */;
+import ObscuredMediaUtils from "ObscuredMediaUtils" /* 8553 */;
+import ExplicitMediaRedactionModels from "ExplicitMediaRedactionModels" /* 8558 */;
+import sanitizeMediaDimension from "sanitizeMediaDimension" /* 8562 */;
+import RowGeneratorUtilsDefault from "RowGeneratorUtils" /* 8563 */;
+import utils from "utils" /* 8564 */;
+import isConjureProjectLinkEmbedDefault from "isConjureProjectLinkEmbed" /* 8565 */;
+import NativeChatCapabilities from "NativeChatCapabilities" /* 8566 */;
 import size from "module_2" /* 2 */;
 
 const processColor = _mod17.processColor;
@@ -88,11 +88,11 @@ export default function transformEmbeds(arg0) {
                           obj2.height = sanitizeMediaDimension.sanitizeMediaDimension(height);
                           let imageSrc = proxyURL;
                           if (null != proxyURL) {
-                            const obj4Result = obj4(8560);
+                            const obj4Result = obj4(8563);
                             imageSrc = obj4Result.getImageSrc(proxyURL, width, height, !closure_1_1, srcIsAnimated);
                           }
                           obj2.proxyURL = imageSrc;
-                          const obj4Result3 = obj4(8560);
+                          const obj4Result3 = obj4(8563);
                           if (proxyURL == null) {
                             proxyURL = thumbnail.url;
                           }
@@ -226,14 +226,14 @@ export default function transformEmbeds(arg0) {
                             const mapped1 = fields.map((rawName) => {
                               let result = null;
                               if (null != rawName.rawName) {
-                                result = channelId(8457).parseEmbedTitleMarkup(rawName.rawName, channelId);
-                                const obj = channelId(8457);
+                                result = channelId(8461).parseEmbedTitleMarkup(rawName.rawName, channelId);
+                                const obj = channelId(8461);
                               }
                               let result1 = null;
                               if (null != rawName.rawValue) {
                                 const obj3 = { description: rawName.rawValue, channelId, isField: true, ignoreCache, replaceMap: { "\t": "" }, showListsAndHeaders, showMaskedLinks };
-                                result1 = channelId(8457).parseEmbedDescriptionMarkup(obj3);
-                                const obj2 = channelId(8457);
+                                result1 = channelId(8461).parseEmbedDescriptionMarkup(obj3);
+                                const obj2 = channelId(8461);
                               }
                               const obj4 = {};
                               const merged = Object.assign(rawName);
@@ -262,7 +262,7 @@ export default function transformEmbeds(arg0) {
                                 }
                                 let tmp66 = obj10;
                                 if (null != iconURL) {
-                                  const obj4Result4 = obj4(8560);
+                                  const obj4Result4 = obj4(8563);
                                   obj10.iconURL = obj4Result4.getImageSrc(iconURL, 16, 16, !closure_1_1);
                                   tmp66 = obj10;
                                 }
@@ -377,7 +377,7 @@ export default function transformEmbeds(arg0) {
                                 if (null != iconURL2) {
                                   const obj15 = {};
                                   const merged7 = Object.assign(type.author);
-                                  obj4 = obj4(8560);
+                                  obj4 = obj4(8563);
                                   obj15.iconURL = obj4.getImageSrc(iconURL2, 16, 16, !closure_1_1);
                                   let author = obj15;
                                 } else {

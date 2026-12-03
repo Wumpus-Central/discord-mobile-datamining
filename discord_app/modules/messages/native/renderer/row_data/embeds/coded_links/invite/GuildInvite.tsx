@@ -1,39 +1,39 @@
-// === Module 14599: invite/GuildInvite ===
+// === Module 14634: invite/GuildInvite ===
 
-// Module 14599 (invite/GuildInvite)
+// Module 14634 (invite/GuildInvite)
 import _mod17 from "module_17" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1112 */;
 import FlagUtils from "FlagUtils" /* 1406 */;
-import AvatarUtilsDefault from "AvatarUtils" /* 1414 */;
-import getDevicePixelRatioDefault from "getDevicePixelRatio" /* 2025 */;
-import HelpdeskUtilsDefault from "HelpdeskUtils" /* 2190 */;
-import GuildRecordUtils from "GuildRecordUtils" /* 5014 */;
-import UserUtilsDefault from "UserUtils" /* 5207 */;
-import useChannelName from "useChannelName" /* 5766 */;
-import Constants2 from "Constants" /* 5781 */;
-import InviteTargetTypes from "InviteTargetTypes" /* 5782 */;
-import utils_ChannelUtils from "utils/ChannelUtils" /* 6655 */;
-import GuildInviteFlags from "GuildInviteFlags" /* 7898 */;
-import RowGeneratorStyleSheet from "RowGeneratorStyleSheet" /* 8308 */;
-import getEmbedThemeColorsDefault from "getEmbedThemeColors" /* 8335 */;
-import renderer_EmbedUtils from "renderer/EmbedUtils" /* 8337 */;
-import GuildBadgeImageSource from "GuildBadgeImageSource" /* 9282 */;
-import _modDef12136 from "module_12136" /* 12136 */;
-import _modDef12137 from "module_12137" /* 12137 */;
-import CodedLinksConstants from "CodedLinksConstants" /* 12691 */;
-import InviteErrorUtils from "InviteErrorUtils" /* 13525 */;
-import _modDef13526 from "module_13526" /* 13526 */;
-import GuestUtilsDefault from "GuestUtils" /* 14600 */;
-import getChannelAndRecipientsFromInviteDefault from "getChannelAndRecipientsFromInvite" /* 14601 */;
-import getHeaderTextForInvite from "getHeaderTextForInvite" /* 14602 */;
-import GuildRecord from "GuildRecord" /* 5018 */;
-import ApplicationStreamingStore from "ApplicationStreamingStore" /* 5730 */;
-import ChannelStore from "ChannelStore" /* 5000 */;
-import GuildMemberStore from "GuildMemberStore" /* 5063 */;
-import GuildStore from "GuildStore" /* 5022 */;
-import InviteStore from "InviteStore" /* 5768 */;
-import RelationshipStore from "RelationshipStore" /* 5093 */;
+import AvatarUtilsDefault from "AvatarUtils" /* 1415 */;
+import getDevicePixelRatioDefault from "getDevicePixelRatio" /* 2026 */;
+import HelpdeskUtilsDefault from "HelpdeskUtils" /* 2191 */;
+import GuildRecordUtils from "GuildRecordUtils" /* 5017 */;
+import UserUtilsDefault from "UserUtils" /* 5210 */;
+import useChannelName from "useChannelName" /* 5768 */;
+import Constants2 from "Constants" /* 5783 */;
+import InviteTargetTypes from "InviteTargetTypes" /* 5784 */;
+import utils_ChannelUtils from "utils/ChannelUtils" /* 6658 */;
+import GuildInviteFlags from "GuildInviteFlags" /* 7902 */;
+import RowGeneratorStyleSheet from "RowGeneratorStyleSheet" /* 8312 */;
+import getEmbedThemeColorsDefault from "getEmbedThemeColors" /* 8339 */;
+import renderer_EmbedUtils from "renderer/EmbedUtils" /* 8341 */;
+import GuildBadgeImageSource from "GuildBadgeImageSource" /* 9285 */;
+import _modDef12128 from "module_12128" /* 12128 */;
+import _modDef12129 from "module_12129" /* 12129 */;
+import CodedLinksConstants from "CodedLinksConstants" /* 12684 */;
+import InviteErrorUtils from "InviteErrorUtils" /* 13521 */;
+import _modDef13522 from "module_13522" /* 13522 */;
+import GuestUtilsDefault from "GuestUtils" /* 14635 */;
+import getChannelAndRecipientsFromInviteDefault from "getChannelAndRecipientsFromInvite" /* 14636 */;
+import getHeaderTextForInvite from "getHeaderTextForInvite" /* 14637 */;
+import GuildRecord from "GuildRecord" /* 5021 */;
+import ApplicationStreamingStore from "ApplicationStreamingStore" /* 5732 */;
+import ChannelStore from "ChannelStore" /* 5003 */;
+import GuildMemberStore from "GuildMemberStore" /* 5066 */;
+import GuildStore from "GuildStore" /* 5025 */;
+import InviteStore from "InviteStore" /* 5770 */;
+import RelationshipStore from "RelationshipStore" /* 5096 */;
 import UserStore from "UserStore" /* 1388 */;
 import Constants from "Constants" /* 1071 */;
 import size from "module_2" /* 2 */;
@@ -70,7 +70,7 @@ export function createExpiredGuildInvite(author, arg1, theme) {
     tmp6 = require;
   }
   obj.headerText = str.toUpperCase();
-  obj.titleColor = tmp6(8308).processColorOrThrow(nativeDefault.unsafe_rawColors.RED_400);
+  obj.titleColor = tmp6(8312).processColorOrThrow(nativeDefault.unsafe_rawColors.RED_400);
   if (arg1) {
     const intl4 = tmp6(1112).intl;
     let stringResult = intl4.string(tmp6(1112).t["F/OLvL"]);
@@ -93,11 +93,11 @@ export function createExpiredGuildInvite(author, arg1, theme) {
   obj.subtitle = stringResult;
   const intl5 = tmp6(1112).intl;
   obj.titleText = intl5.string(tmp6(1112).t["Jhx/ud"]);
-  const tmp6Result = tmp6(8308);
+  const tmp6Result = tmp6(8312);
   if (tmp6Result2.isThemeDark(theme)) {
-    let tmpResult2 = _modDef12136;
+    let tmpResult2 = _modDef12128;
   } else {
-    tmpResult2 = _modDef12137;
+    tmpResult2 = _modDef12129;
   }
   obj.thumbnailUrl = Image.resolveAssetSource(tmpResult2).uri;
   ({ thumbnailBackgroundColor: obj.thumbnailBackgroundColor, subtitleColor: obj.subtitleColor } = tmp3.colors);
@@ -150,7 +150,7 @@ export function createDisabledGuildInvite(invite, theme) {
   obj2.helpCenterArticleURL = HelpdeskUtilsDefault.getArticleURL(constants.INVITE_DISABLED);
   obj2.guildIcon = tmp11;
   const tmpResult = HelpdeskUtilsDefault;
-  obj2.thumbnailUrl = renderer_EmbedUtils.getAssetUriForEmbed(_modDef13526);
+  obj2.thumbnailUrl = renderer_EmbedUtils.getAssetUriForEmbed(_modDef13522);
   let tmp17;
   if (null == tmp11) {
     let tmp18;
@@ -208,9 +208,9 @@ export function createErroredGuildInvite(code, arg1, theme) {
   obj3.titleText = title;
   const tmp5Result = RowGeneratorStyleSheet;
   if (tmp5Result2.isThemeDark(theme)) {
-    let tmpResult = _modDef12136;
+    let tmpResult = _modDef12128;
   } else {
-    tmpResult = _modDef12137;
+    tmpResult = _modDef12129;
   }
   obj3.thumbnailUrl = Image.resolveAssetSource(tmpResult).uri;
   ({ thumbnailBackgroundColor: obj2.thumbnailBackgroundColor, subtitleColor: obj2.subtitleColor } = colors);

@@ -1,10 +1,10 @@
-// === Module 17427: GameCommunityUpsellDevTools ===
+// === Module 17484: GameCommunityUpsellDevTools ===
 
-// Module 17427 (GameCommunityUpsellDevTools)
+// Module 17484 (GameCommunityUpsellDevTools)
 import nativeDefault from "native" /* 575 */;
 import noop from "module_19" /* 19 */;
-import LocalAppDetectionStore from "LocalAppDetectionStore" /* 15325 */;
-import MobileGameCommunitiesStore from "MobileGameCommunitiesStore" /* 17428 */;
+import LocalAppDetectionStore from "LocalAppDetectionStore" /* 15373 */;
+import MobileGameCommunitiesStore from "MobileGameCommunitiesStore" /* 17485 */;
 
 const require = fn;
 function MultiGuildDevTools() {
@@ -127,7 +127,7 @@ get_ActivityIndicator = fn(17);
 ({ View: c3, ScrollView: closure_4 } = get_ActivityIndicator);
 const jsxProd = fn(21);
 ({ jsx: metroImportDefault, jsxs: closure_8 } = jsxProd);
-const createStyles = fn(5151);
+const createStyles = fn(5154);
 let obj2 = { container: { backgroundColor: nativeDefault.colors.BACKGROUND_BASE_LOW, flex: 1 }, scrollView: { flex: 1 }, section: null };
 let obj3 = { backgroundColor: nativeDefault.colors.BACKGROUND_BASE_LOW, flex: 1 };
 obj2.section = { paddingHorizontal: nativeDefault.space.PX_16, paddingTop: nativeDefault.space.PX_16, paddingBottom: nativeDefault.space.PX_8 };

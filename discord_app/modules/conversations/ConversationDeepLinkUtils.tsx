@@ -1,9 +1,9 @@
 // === Module 11715: ConversationDeepLinkUtils ===
 
 // Module 11715 (ConversationDeepLinkUtils)
-import ChannelUtils from "ChannelUtils" /* 5757 */;
+import ChannelUtils from "ChannelUtils" /* 5759 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
-import ConversationPreviewStore from "ConversationPreviewStore" /* 8331 */;
+import ConversationPreviewStore from "ConversationPreviewStore" /* 8335 */;
 
 require = fn;
 function resolveConversationFocusLink() {
@@ -27,7 +27,7 @@ let closure_8 = async function _resolveConversationFocusLink(arg0) {
       const obj2 = { value, done: true };
       return obj2;
     } else {
-      return { value: "JSON", done: "JSON" };
+      return { value: "JSON", done: null };
     }
   } else {
     try {
@@ -100,8 +100,8 @@ let closure_8 = async function _resolveConversationFocusLink(arg0) {
     }
   }
 };
-fn(5722).addPostConnectionCallback;
-const CONVERSATION_QUERY_PARAM = fn(5715).CONVERSATION_QUERY_PARAM;
+fn(5724).addPostConnectionCallback;
+const CONVERSATION_QUERY_PARAM = fn(5717).CONVERSATION_QUERY_PARAM;
 const size = fn(2);
 let result = size.fileFinishedImporting("modules/conversations/ConversationDeepLinkUtils.tsx");
 
@@ -151,7 +151,7 @@ export function consumeConversationFocusParam(state) {
                   const obj2 = { value, done: true };
                   return obj2;
                 } else {
-                  return { value: "JSON", done: "JSON" };
+                  return { value: "JSON", done: null };
                 }
               } else {
                 try {
@@ -199,7 +199,7 @@ export function consumeConversationFocusParam(state) {
                       const obj = channelId(11716);
                     }
                     dependencyMap = 3;
-                    return { value: "JSON", done: "JSON" };
+                    return { value: "JSON", done: null };
                   }
                 } catch (tmp17) {
                   dependencyMap = tmp;

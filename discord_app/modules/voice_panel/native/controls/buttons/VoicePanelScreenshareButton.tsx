@@ -1,15 +1,15 @@
-// === Module 19779: VoicePanelScreenshareButton ===
+// === Module 20147: VoicePanelScreenshareButton ===
 
-// Module 19779 (VoicePanelScreenshareButton)
+// Module 20147 (VoicePanelScreenshareButton)
 import util from "util" /* 1112 */;
-import NativeViewDefault from "NativeView" /* 6612 */;
-import VoicePanelStateContextDefault from "VoicePanelStateContext" /* 11423 */;
-import useVoicePanelScreenshareToggleDefault from "useVoicePanelScreenshareToggle" /* 18382 */;
-import VoicePanelStyles from "VoicePanelStyles" /* 19765 */;
-import VoicePanelAnimatedButtonWrapperDefault from "VoicePanelAnimatedButtonWrapper" /* 19766 */;
-import MobilePhoneDenyIcon2 from "MobilePhoneDenyIcon" /* 19780 */;
+import NativeViewDefault from "NativeView" /* 6614 */;
+import VoicePanelStateContextDefault from "VoicePanelStateContext" /* 11427 */;
+import useVoicePanelScreenshareToggleDefault from "useVoicePanelScreenshareToggle" /* 18765 */;
+import VoicePanelStyles from "VoicePanelStyles" /* 20133 */;
+import VoicePanelAnimatedButtonWrapperDefault from "VoicePanelAnimatedButtonWrapper" /* 20134 */;
+import MobilePhoneDenyIcon2 from "MobilePhoneDenyIcon" /* 20148 */;
 import noop from "module_19" /* 19 */;
-import ChannelStore from "ChannelStore" /* 5000 */;
+import ChannelStore from "ChannelStore" /* 5003 */;
 
 require = fn;
 function ScreenshareButtonInner(arg0) {
@@ -57,13 +57,13 @@ function ScreenshareButtonInner(arg0) {
   return <tmp5Result onPress={tmp6.onPress} disabled={tmp7} props={props} accessibilityLabel={null} style={null}>{null}</tmp5Result>;
 }
 const jsx = fn(21).jsx;
-const MetaQuestUtils = fn(1628);
+const MetaQuestUtils = fn(1629);
 if (MetaQuestUtils.isMetaQuest()) {
-  let MobilePhoneShareIcon = fn(13281).ScreenArrowIcon;
+  let MobilePhoneShareIcon = fn(13276).ScreenArrowIcon;
 } else {
-  MobilePhoneShareIcon = fn(18388).MobilePhoneShareIcon;
+  MobilePhoneShareIcon = fn(18771).MobilePhoneShareIcon;
 }
-const createStyles = fn(5151);
+const createStyles = fn(5154);
 let closure_7 = createStyles.createStyles({ iconContainer: { position: "absolute", justifyContent: "center", alignItems: "center", width: "100%", height: "100%" } });
 const size = fn(2);
 const result = size.fileFinishedImporting("modules/voice_panel/native/controls/buttons/VoicePanelScreenshareButton.tsx");

@@ -1,15 +1,15 @@
-// === Module 10861: ExpressionPickerGridStores ===
+// === Module 10865: ExpressionPickerGridStores ===
 
-// Module 10861 (ExpressionPickerGridStores)
+// Module 10865 (ExpressionPickerGridStores)
 import identity_mod from "module_1259" /* 1259 */;
-import module_5740_mod from "module_5740" /* 5740 */;
+import module_5742_mod from "module_5742" /* 5742 */;
 import size from "module_2" /* 2 */;
 
 let closure_2 = Object.freeze({ inspectedExpressionPosition: { rowIndex: 0, columnIndex: 0 }, hasInteracted: false, activeCategoryIndex: 0, searchPlaceholder: null, bottomPosition: null, analyticsId: null });
 let identity = identity_mod;
 identity = identity.createWithEqualityFn();
-let module_5740 = module_5740_mod;
-let withEqualityFnResult = identity(module_5740.subscribeWithSelector(() => closure_1_2));
+let module_5742 = module_5742_mod;
+let withEqualityFnResult = identity(module_5742.subscribeWithSelector(() => closure_1_2));
 let store = {
   useStore: withEqualityFnResult,
   getState() {
@@ -46,8 +46,8 @@ let store = {
 };
 let identity = identity_mod;
 identity = identity.createWithEqualityFn();
-let module_5740 = module_5740_mod;
-const withEqualityFn1Result = identity(module_5740.subscribeWithSelector(() => closure_1_2));
+let module_5742 = module_5742_mod;
+const withEqualityFn1Result = identity(module_5742.subscribeWithSelector(() => closure_1_2));
 const store1 = {
   useStore: withEqualityFn1Result,
   getState() {
@@ -84,8 +84,8 @@ const store1 = {
 };
 let identity = identity_mod;
 identity = identity.createWithEqualityFn();
-let module_5740 = module_5740_mod;
-const withEqualityFn2Result = identity(module_5740.subscribeWithSelector(() => closure_1_2));
+let module_5742 = module_5742_mod;
+const withEqualityFn2Result = identity(module_5742.subscribeWithSelector(() => closure_1_2));
 const store2 = {
   useStore: withEqualityFn2Result,
   getState() {
@@ -122,8 +122,8 @@ const store2 = {
 };
 let identity = identity_mod;
 identity = identity.createWithEqualityFn();
-let module_5740 = module_5740_mod;
-const withEqualityFn3Result = identity(module_5740.subscribeWithSelector(() => closure_1_2));
+let module_5742 = module_5742_mod;
+const withEqualityFn3Result = identity(module_5742.subscribeWithSelector(() => closure_1_2));
 let c0 = withEqualityFn3Result;
 const store3 = {
   useStore: withEqualityFn3Result,
@@ -164,7 +164,7 @@ const result = size.fileFinishedImporting("modules/expression_picker/ExpressionP
 export default function createStore() {
   const withEqualityFn = _undefined(1259).createWithEqualityFn();
   let obj = _undefined(1259);
-  const withEqualityFnResult = withEqualityFn(_undefined(5740).subscribeWithSelector(() => closure_1_2));
+  const withEqualityFnResult = withEqualityFn(_undefined(5742).subscribeWithSelector(() => closure_1_2));
   _undefined = withEqualityFnResult;
   const store = {
     useStore: withEqualityFnResult,

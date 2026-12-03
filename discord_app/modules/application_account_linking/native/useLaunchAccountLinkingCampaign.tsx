@@ -1,20 +1,20 @@
-// === Module 19534: useLaunchAccountLinkingCampaign ===
+// === Module 19902: useLaunchAccountLinkingCampaign ===
 
-// Module 19534 (useLaunchAccountLinkingCampaign)
-import useAuthorizationApp from "useAuthorizationApp" /* 7571 */;
+// Module 19902 (useLaunchAccountLinkingCampaign)
+import useAuthorizationApp from "useAuthorizationApp" /* 7574 */;
 import _slicedToArray from "module_32" /* 32 */;
-import ApplicationStore from "ApplicationStore" /* 2167 */;
-import LocalAppDetectionStore from "LocalAppDetectionStore" /* 15325 */;
-import AuthorizedAppsStore from "AuthorizedAppsStore" /* 7508 */;
-import ConsentStore from "ConsentStore" /* 5820 */;
-import AccountLinkingCampaignStore from "AccountLinkingCampaignStore" /* 19513 */;
+import ApplicationStore from "ApplicationStore" /* 2168 */;
+import LocalAppDetectionStore from "LocalAppDetectionStore" /* 15373 */;
+import AuthorizedAppsStore from "AuthorizedAppsStore" /* 7511 */;
+import ConsentStore from "ConsentStore" /* 5822 */;
+import AccountLinkingCampaignStore from "AccountLinkingCampaignStore" /* 19881 */;
 
 const require = globalThis.__r;
 
 require = fn;
 const noop = fn(19);
 ({ useEffect: closure_4, useState: hasOwnProperty } = noop);
-const FetchState = fn(7508).FetchState;
+const FetchState = fn(7511).FetchState;
 const Consents = fn(1071).Consents;
 const size = fn(2);
 let result = size.fileFinishedImporting("modules/application_account_linking/native/useLaunchAccountLinkingCampaign.tsx");
@@ -68,9 +68,9 @@ export default function useLaunchAccountLinkingCampaign(disableFetch) {
     }
   }, items2);
   let obj = require("initialize");
-  const tmp4Result = first(7572)(stateFromStoresArray.map((applicationId) => applicationId.applicationId), disableFetch);
-  const tmp4 = first(7572);
-  first(7572)(tmp4Result.map((linkedGames) => {
+  const tmp4Result = first(7575)(stateFromStoresArray.map((applicationId) => applicationId.applicationId), disableFetch);
+  const tmp4 = first(7575);
+  first(7575)(tmp4Result.map((linkedGames) => {
     let id;
     if (linkedGames != null) {
       linkedGames = linkedGames.linkedGames;
@@ -83,7 +83,7 @@ export default function useLaunchAccountLinkingCampaign(disableFetch) {
     }
     return id;
   }), disableFetch);
-  const tmp5 = first(7572);
+  const tmp5 = first(7575);
   const flatMapResult = tmp4Result.flatMap((item) => {
     const authorizationApp = disableFetch(closure_2[12]).getAuthorizationApp(item);
     let prop;

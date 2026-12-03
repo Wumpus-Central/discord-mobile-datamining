@@ -1,14 +1,14 @@
-// === Module 8240: CollectiblesCategoryStore ===
+// === Module 8244: CollectiblesCategoryStore ===
 
-// Module 8240 (CollectiblesCategoryStore)
+// Module 8244 (CollectiblesCategoryStore)
 import apply from "apply" /* 12 */;
 import initializeDefault from "initialize" /* 504 */;
 import BackoffDefault from "Backoff" /* 559 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import DurationsDefault from "Durations" /* 1088 */;
-import CollectiblesUtils from "CollectiblesUtils" /* 8252 */;
-import LocaleStore from "LocaleStore" /* 2191 */;
-import CollectiblesCategoryRecord from "CollectiblesCategoryRecord" /* 8241 */;
+import CollectiblesUtils from "CollectiblesUtils" /* 8256 */;
+import LocaleStore from "LocaleStore" /* 2192 */;
+import CollectiblesCategoryRecord from "CollectiblesCategoryRecord" /* 8245 */;
 
 require = fn;
 function updateCategoriesAndProducts(map) {
@@ -92,11 +92,11 @@ prototype["isFetchingProduct"] = function isFetchingProduct(arg0) {
   }
   return tmp;
 };
-prototype["isProductFetchBackedOff"] = function isProductFetchBackedOff(arg0) {
-  let tmp = null != arg0;
+prototype["isProductFetchBackedOff"] = function isProductFetchBackedOff(item) {
+  let tmp = null != item;
   if (tmp) {
     let pending;
-    if (dependencyMap[arg0] != null) {
+    if (dependencyMap[item] != null) {
       pending = tmp3.pending;
     }
     tmp = true === pending;

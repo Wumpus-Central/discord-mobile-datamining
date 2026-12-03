@@ -1,12 +1,12 @@
-// === Module 18566: useMainTabsChannelScreenStyles ===
+// === Module 18949: useMainTabsChannelScreenStyles ===
 
-// Module 18566 (useMainTabsChannelScreenStyles)
+// Module 18949 (useMainTabsChannelScreenStyles)
 import nativeDefault from "native" /* 575 */;
-import _mod1656 from "module_1656" /* 1656 */;
+import _mod1657 from "module_1657" /* 1657 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
-const createStyles = fn(5151);
+const createStyles = fn(5154);
 const obj2 = { elevation: null };
 const merged = Object.assign(fn(17).StyleSheet.absoluteFillObject);
 const merged1 = Object.assign(nativeDefault.shadows.SHADOW_LOW);
@@ -65,7 +65,7 @@ export function useMainTabsChannelScreenStyles(isDragging, translateX, maxWidth,
   useMainTabsChannelScreenStylesTsx1.__closure = items1;
   useMainTabsChannelScreenStylesTsx1.__workletHash = 1877489175721;
   useMainTabsChannelScreenStylesTsx1.__initData = tmp2;
-  const animatedStyle = _mod1656.useAnimatedStyle(useMainTabsChannelScreenStylesTsx1);
+  const animatedStyle = _mod1657.useAnimatedStyle(useMainTabsChannelScreenStylesTsx1);
   const items2 = [tmp, animatedStyle];
   return noop.useMemo(() => {
     items = [_undefined.elevation, animatedStyle];

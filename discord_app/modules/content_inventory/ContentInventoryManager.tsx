@@ -1,18 +1,18 @@
-// === Module 20546: ContentInventoryManager ===
+// === Module 20916: ContentInventoryManager ===
 
-// Module 20546 (ContentInventoryManager)
+// Module 20916 (ContentInventoryManager)
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import DurationsDefault from "Durations" /* 1088 */;
-import ContentInventoryExperiments from "ContentInventoryExperiments" /* 15305 */;
-import ContentInventoryFeature from "ContentInventoryFeature" /* 20547 */;
+import ContentInventoryExperiments from "ContentInventoryExperiments" /* 15353 */;
+import ContentInventoryFeature from "ContentInventoryFeature" /* 20917 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
-import GatewayConnectionStore from "GatewayConnectionStore" /* 5724 */;
-import ConnectedAccountsStore from "ConnectedAccountsStore" /* 7375 */;
-import IdleStore from "IdleStore" /* 5979 */;
-import WindowStore from "WindowStore" /* 6583 */;
-import ContentInventoryPersistedStore from "ContentInventoryPersistedStore" /* 12364 */;
-import ContentInventoryStore from "ContentInventoryStore" /* 8872 */;
-import AutomaticLifecycleManager from "AutomaticLifecycleManager" /* 7519 */;
+import GatewayConnectionStore from "GatewayConnectionStore" /* 5726 */;
+import ConnectedAccountsStore from "ConnectedAccountsStore" /* 7378 */;
+import IdleStore from "IdleStore" /* 5981 */;
+import WindowStore from "WindowStore" /* 6585 */;
+import ContentInventoryPersistedStore from "ContentInventoryPersistedStore" /* 12357 */;
+import ContentInventoryStore from "ContentInventoryStore" /* 8875 */;
+import AutomaticLifecycleManager from "AutomaticLifecycleManager" /* 7522 */;
 
 require = fn;
 function getBackoffJitter() {
@@ -173,7 +173,7 @@ let closure_24 = async function _fetchInventory(arg0) {
       const obj3 = { value, done: true };
       return obj3;
     } else {
-      return { value: "JSON", done: "JSON" };
+      return { value: "JSON", done: null };
     }
   } else {
     try {
@@ -363,7 +363,7 @@ function handleFetchGameProfileFeed() {
     fetchInventory(obj);
   }
 }
-const ContentInventoryFeedKey = fn(8879).ContentInventoryFeedKey;
+const ContentInventoryFeedKey = fn(8882).ContentInventoryFeedKey;
 const PlatformTypes = fn(1071).PlatformTypes;
 let closure_11 = 2 * DurationsDefault.Millis.MINUTE;
 const GLOBAL_FEED = ContentInventoryFeedKey.GLOBAL_FEED;
@@ -373,7 +373,7 @@ const set = new Set();
 const map1 = new Map();
 let closure_17 = null;
 let apply = fn(12);
-let closure_18 = apply.debounce(fn(15551).postTrackToContentInventory, 3000, { trailing: true });
+let closure_18 = apply.debounce(fn(15606).postTrackToContentInventory, 3000, { trailing: true });
 const prototype = function ContentInventoryManager() {
   const applyArgumentsResult = HermesBuiltin.applyArguments(new.target, new.target);
   applyArgumentsResult.actions = { POST_CONNECTION_OPEN: handlePostConnectionOpen, CONNECTION_CLOSED: handleConnectionClosed, WINDOW_FOCUS: handleUpdatePollingState, IDLE: handleUpdatePollingState, CONTENT_INVENTORY_TOGGLE_FEED_HIDDEN: handleUpdatePollingState, CONTENT_INVENTORY_MANUAL_REFRESH: handleManualRefresh, CONTENT_INVENTORY_INBOX_STALE: handleInboxStale, SPOTIFY_NEW_TRACK: handleSpotifyNewTrack, GAME_PROFILE_OPEN: handleFetchGameProfileFeed };

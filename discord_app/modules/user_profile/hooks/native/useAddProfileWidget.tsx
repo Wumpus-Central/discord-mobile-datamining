@@ -1,16 +1,19 @@
-// === Module 15539: useAddProfileWidget ===
+// === Module 15594: useAddProfileWidget ===
 
-// Module 15539 (useAddProfileWidget)
-import NavigationRouteUtils from "NavigationRouteUtils" /* 5327 */;
-import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5579 */;
-import UserProfileAnalyticsUtils from "UserProfileAnalyticsUtils" /* 8790 */;
+// Module 15594 (useAddProfileWidget)
+import util from "util" /* 1112 */;
+import NavigationRouteUtils from "NavigationRouteUtils" /* 5330 */;
+import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5581 */;
+import ToastActionCreatorsDefault from "ToastActionCreators" /* 5861 */;
+import UserProfileAnalyticsUtils from "UserProfileAnalyticsUtils" /* 8793 */;
 import useOpenProfileSettingsDefault from "useOpenProfileSettings" /* 10215 */;
-import WidgetUtils from "WidgetUtils" /* 14669 */;
+import WidgetUtils from "WidgetUtils" /* 14704 */;
+import UserWidgetLimits from "UserWidgetLimits" /* 14706 */;
 import noop from "module_19" /* 19 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
 
 require = fn;
-const Constants = fn(8674);
+const Constants = fn(8677);
 ({ TrackUserProfileEditActions: hasOwnProperty, UserProfileSections: closure_6 } = Constants);
 const UserSettingsSections = fn(1071).UserSettingsSections;
 const size = fn(2);
@@ -21,15 +24,26 @@ export default function useAddProfileWidget() {
   closure_0 = tmp;
   items = [tmp];
   return noop.useCallback((getProfileEditAnalyticsOptions) => {
-    WidgetUtils.addWidgetToPending(getProfileEditAnalyticsOptions);
-    const obj2 = UserProfileAnalyticsUtils;
-    const merged = Object.assign(getProfileEditAnalyticsOptions.getProfileEditAnalyticsOptions());
-    const result = obj2.trackUserProfileEditAction({ userId: AuthenticationStore.getId(), action: constants.WIDGET_ADDED });
-    const obj3 = { userId: AuthenticationStore.getId(), action: constants.WIDGET_ADDED };
-    ActionSheetActionCreatorsDefault.hideAllActionSheets();
-    if (obj5.getCurrentNavigationRouteName() !== UserSettingsSections.PROFILE_CUSTOMIZATION) {
-      closure_0();
+    if (obj.addWidgetToPending(getProfileEditAnalyticsOptions)) {
+      const obj2 = { userId: AuthenticationStore.getId(), action: constants.WIDGET_ADDED };
+      const merged = Object.assign(getProfileEditAnalyticsOptions.getProfileEditAnalyticsOptions());
+      const result = UserProfileAnalyticsUtils.trackUserProfileEditAction(obj2);
+      const tmpResult = UserProfileAnalyticsUtils;
+      ActionSheetActionCreatorsDefault.hideAllActionSheets();
+      if (tmpResult3.getCurrentNavigationRouteName() !== UserSettingsSections.PROFILE_CUSTOMIZATION) {
+        closure_0();
+      }
+      tmpResult3 = NavigationRouteUtils;
+    } else {
+      if (tmpResult4.isWidgetLimitReached()) {
+        const obj4 = { text: null, variant: "critical" };
+        const intl = util.intl;
+        const obj5 = { maxWidgets: UserWidgetLimits.USER_WIDGETS_MAX_LENGTH };
+        obj4.text = intl.formatToPlainString(util.t.PnKwcR, obj5);
+        ToastActionCreatorsDefault.open("WIDGET_LIMIT_REACHED", obj4);
+      }
+      tmpResult4 = WidgetUtils;
     }
-    obj5 = NavigationRouteUtils;
+    obj = WidgetUtils;
   }, items);
 };

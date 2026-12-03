@@ -1,16 +1,16 @@
-// === Module 20532: useInviteAssignableRoles ===
+// === Module 20902: useInviteAssignableRoles ===
 
-// Module 20532 (useInviteAssignableRoles)
-import PermissionUtilsAll from "PermissionUtils" /* 5088 */;
+// Module 20902 (useInviteAssignableRoles)
+import PermissionUtilsAll from "PermissionUtils" /* 5091 */;
 import noop from "module_19" /* 19 */;
-import GuildRoleStore from "GuildRoleStore" /* 5057 */;
-import PermissionStore from "PermissionStore" /* 5083 */;
+import GuildRoleStore from "GuildRoleStore" /* 5060 */;
+import PermissionStore from "PermissionStore" /* 5086 */;
 import UserStore from "UserStore" /* 1388 */;
 
 const require = globalThis.__r;
 
 const require = fn;
-const isEveryoneRole = fn(5058).isEveryoneRole;
+const isEveryoneRole = fn(5061).isEveryoneRole;
 const Permissions = fn(1071).Permissions;
 const size = fn(2);
 const result = size.fileFinishedImporting("modules/instant_invite/useInviteAssignableRoles.tsx");

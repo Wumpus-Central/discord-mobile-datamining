@@ -1,6 +1,6 @@
-// === Module 6080: CheckpointTraitRarity ===
+// === Module 6082: CheckpointTraitRarity ===
 
-// Module 6080 (CheckpointTraitRarity)
+// Module 6082 (CheckpointTraitRarity)
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("../discord_common/js/shared/shared-constants/CheckpointTraitRarity.tsx");

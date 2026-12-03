@@ -1,11 +1,11 @@
-// === Module 8232: SensitiveMediaGoreRedactionSettingsUtils ===
+// === Module 8236: SensitiveMediaGoreRedactionSettingsUtils ===
 
-// Module 8232 (SensitiveMediaGoreRedactionSettingsUtils)
+// Module 8236 (SensitiveMediaGoreRedactionSettingsUtils)
 import preloaded_user_settings from "preloaded_user_settings" /* 1196 */;
-import UserSettings from "UserSettings" /* 4976 */;
-import AgeVerificationUtils from "AgeVerificationUtils" /* 5796 */;
-import RegionalFeatureConfigUtils from "RegionalFeatureConfigUtils" /* 5809 */;
-import SettingsDefaultFeature from "SettingsDefaultFeature" /* 8229 */;
+import UserSettings from "UserSettings" /* 4979 */;
+import AgeVerificationUtils from "AgeVerificationUtils" /* 5798 */;
+import RegionalFeatureConfigUtils from "RegionalFeatureConfigUtils" /* 5811 */;
+import SettingsDefaultFeature from "SettingsDefaultFeature" /* 8233 */;
 import noop from "module_19" /* 19 */;
 import UserStore from "UserStore" /* 1388 */;
 

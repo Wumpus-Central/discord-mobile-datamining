@@ -1,14 +1,14 @@
-// === Module 1449: ImageLoaderUtils ===
+// === Module 1450: ImageLoaderUtils ===
 
-// Module 1449 (ImageLoaderUtils)
+// Module 1450 (ImageLoaderUtils)
 import URLUtilsDefault from "URLUtils" /* 1381 */;
-import AttachmentImageLadderExperiment from "AttachmentImageLadderExperiment" /* 1450 */;
-import AttachmentImageLadder from "AttachmentImageLadder" /* 1451 */;
-import privDefault from "priv" /* 1456 */;
-import _modDef1490 from "module_1490" /* 1490 */;
-import MediaAnimationUtils from "MediaAnimationUtils" /* 1493 */;
-import ImageUtils from "ImageUtils" /* 1494 */;
-import getDevicePixelRatioDefault from "getDevicePixelRatio" /* 2025 */;
+import AttachmentImageLadderExperiment from "AttachmentImageLadderExperiment" /* 1451 */;
+import AttachmentImageLadder from "AttachmentImageLadder" /* 1452 */;
+import privDefault from "priv" /* 1457 */;
+import _modDef1491 from "module_1491" /* 1491 */;
+import MediaAnimationUtils from "MediaAnimationUtils" /* 1494 */;
+import ImageUtils from "ImageUtils" /* 1495 */;
+import getDevicePixelRatioDefault from "getDevicePixelRatio" /* 2026 */;
 import _slicedToArray from "module_32" /* 32 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 
@@ -44,10 +44,10 @@ function getSrcWithWidthAndHeight(quality) {
     if (!obj.isDiscordCdnUrl(src)) {
       [tmp8, tmp9] = src.split("?");
       const tmp7 = _slicedToArray(src.split("?"), 2);
-      const parsed = _modDef1490.parse(tmp9);
+      const parsed = _modDef1491.parse(tmp9);
       delete tmp2[tmp];
       items = [tmp8, parsed];
-      const tmp4Result = _modDef1490;
+      const tmp4Result = _modDef1491;
       [tmp12, tmp13] = items;
       if (null != format) {
         tmp13.format = format;
@@ -105,7 +105,7 @@ function getSrcWithWidthAndHeight(quality) {
       const fitResult = ImageUtils.fit(size1);
       let text = tmp12;
       if (!tmp4Result3.isEmpty(tmp13)) {
-        _modDef1490;
+        _modDef1491;
         text = `${tmp12}?${obj11.stringify(tmp13)}`;
       }
       return text;
@@ -176,7 +176,7 @@ export function loadImage(url, bind) {
           let obj3 = { value, done: true };
           return obj3;
         } else {
-          return { value: "JSON", done: "JSON" };
+          return { value: "JSON", done: null };
         }
       } else {
         try {
@@ -224,7 +224,7 @@ export function loadImage(url, bind) {
                       let obj3 = { value, done: true };
                       return obj3;
                     } else {
-                      return { value: "JSON", done: "JSON" };
+                      return { value: "JSON", done: null };
                     }
                   } else {
                     try {
@@ -261,7 +261,7 @@ export function loadImage(url, bind) {
                               tmp.backoff = tmp7;
                             }
                             backoff = tmp.backoff;
-                            image.onerror = closure_2_4(/* F123388 */ function() { ... });
+                            image.onerror = closure_2_4(/* F125142 */ function() { ... });
                             image.onload = function onload() { ... };
                             image.src = backoff.url;
                           });

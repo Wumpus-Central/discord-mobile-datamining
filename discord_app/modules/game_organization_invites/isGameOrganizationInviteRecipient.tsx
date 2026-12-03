@@ -1,6 +1,6 @@
-// === Module 11891: isGameOrganizationInviteRecipient ===
+// === Module 11893: isGameOrganizationInviteRecipient ===
 
-// Module 11891 (isGameOrganizationInviteRecipient)
+// Module 11893 (isGameOrganizationInviteRecipient)
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/game_organization_invites/isGameOrganizationInviteRecipient.tsx");

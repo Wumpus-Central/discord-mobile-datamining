@@ -1,7 +1,7 @@
-// === Module 12717: MobileEmojiSuggestionsExperiment ===
+// === Module 12710: MobileEmojiSuggestionsExperiment ===
 
-// Module 12717 (MobileEmojiSuggestionsExperiment)
-import ApexExperiment from "ApexExperiment" /* 1452 */;
+// Module 12710 (MobileEmojiSuggestionsExperiment)
+import ApexExperiment from "ApexExperiment" /* 1453 */;
 import size from "module_2" /* 2 */;
 
 let closure_0 = ApexExperiment.createApexExperiment({ name: "2026-07-mobile-emoji-suggestions", kind: "user", defaultConfig: { enabled: false }, variations: { 0: { enabled: false }, 1: { enabled: true, style: "large", searchDebounceMs: 500 }, 2: { enabled: true, style: "small" }, 3: { enabled: true, style: "button" } } });

@@ -1,16 +1,16 @@
-// === Module 12769: ApplicationsImage ===
+// === Module 12762: ApplicationsImage ===
 
-// Module 12769 (ApplicationsImage)
+// Module 12762 (ApplicationsImage)
 import nativeDefault from "native" /* 575 */;
-import FastImageDefault from "FastImage" /* 5864 */;
-import AppLauncherNativeUtils from "AppLauncherNativeUtils" /* 12770 */;
+import FastImageDefault from "FastImage" /* 5866 */;
+import AppLauncherNativeUtils from "AppLauncherNativeUtils" /* 12763 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
 const View = fn(17).View;
 const jsxProd = fn(21);
 ({ jsx: closure_4, Fragment: hasOwnProperty, jsxs: closure_6 } = jsxProd);
-const createStyles = fn(5151);
+const createStyles = fn(5154);
 let obj2 = { appIconContainer: { backgroundColor: nativeDefault.colors.BACKGROUND_BRAND, borderRadius: nativeDefault.radii.sm + 3, position: "absolute", padding: 3 }, appIconLeftContainer: null, appIconRightContainer: null, appIcon: null };
 let obj4 = { transform: null };
 let items = [{ rotate: "-10deg" }];

@@ -1,10 +1,10 @@
-// === Module 6533: SKUStore ===
+// === Module 6535: SKUStore ===
 
-// Module 6533 (SKUStore)
+// Module 6535 (SKUStore)
 import initializeAll from "initialize" /* 504 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
-import SKURecord from "SKURecord" /* 2169 */;
-import LocaleStore from "LocaleStore" /* 2191 */;
+import SKURecord from "SKURecord" /* 2170 */;
+import LocaleStore from "LocaleStore" /* 2192 */;
 
 function addSku(sku) {
   value = map1.get(sku.id);

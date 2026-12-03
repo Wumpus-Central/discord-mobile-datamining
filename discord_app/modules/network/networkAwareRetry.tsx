@@ -1,6 +1,6 @@
-// === Module 15618: networkAwareRetry ===
+// === Module 15673: networkAwareRetry ===
 
-// Module 15618 (networkAwareRetry)
+// Module 15673 (networkAwareRetry)
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
 

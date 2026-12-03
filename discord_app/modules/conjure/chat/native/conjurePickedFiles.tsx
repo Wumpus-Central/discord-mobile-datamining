@@ -1,11 +1,11 @@
-// === Module 19002: conjurePickedFiles ===
+// === Module 19371: conjurePickedFiles ===
 
-// Module 19002 (conjurePickedFiles)
-import UploadDefault from "Upload" /* 6474 */;
-import UploadPlatform from "UploadPlatform" /* 6475 */;
-import utils_UploadUtils from "utils/UploadUtils" /* 6485 */;
-import ImagePickerDefault from "ImagePicker" /* 6487 */;
-import conjureAttachmentDrafts from "conjureAttachmentDrafts" /* 18839 */;
+// Module 19371 (conjurePickedFiles)
+import UploadDefault from "Upload" /* 6476 */;
+import UploadPlatform from "UploadPlatform" /* 6477 */;
+import utils_UploadUtils from "utils/UploadUtils" /* 6487 */;
+import ImagePickerDefault from "ImagePicker" /* 6489 */;
+import conjureAttachmentDrafts from "conjureAttachmentDrafts" /* 19208 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 
 require = fn;
@@ -23,7 +23,7 @@ let closure_4 = async function _pickConjurePhotos() {
         const obj3 = { value, done: true };
         return obj3;
       } else {
-        return { value: "JSON", done: "JSON" };
+        return { value: "JSON", done: null };
       }
     } else {
       try {
@@ -129,7 +129,7 @@ let closure_7 = async function _uploadConjurePickedFile(arg0, arg1) {
         const obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "JSON", done: "JSON" };
+        return { value: "JSON", done: null };
       }
     } else {
       try {

@@ -1,10 +1,10 @@
-// === Module 12062: AcceptGuildTemplateActionCreators ===
+// === Module 12064: AcceptGuildTemplateActionCreators ===
 
-// Module 12062 (AcceptGuildTemplateActionCreators)
+// Module 12064 (AcceptGuildTemplateActionCreators)
 import DispatcherDefault from "Dispatcher" /* 572 */;
-import transitionToGuild from "transitionToGuild" /* 8896 */;
-import GatewayConnectionStore from "GatewayConnectionStore" /* 5724 */;
-import GuildStore from "GuildStore" /* 5022 */;
+import transitionToGuild from "transitionToGuild" /* 8899 */;
+import GatewayConnectionStore from "GatewayConnectionStore" /* 5726 */;
+import GuildStore from "GuildStore" /* 5025 */;
 
 require = fn;
 const Endpoints = fn(1071).Endpoints;

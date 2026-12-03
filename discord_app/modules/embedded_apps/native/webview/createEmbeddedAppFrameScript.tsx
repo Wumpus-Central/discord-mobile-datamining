@@ -1,6 +1,6 @@
-// === Module 14057: createEmbeddedAppFrameScript ===
+// === Module 14096: createEmbeddedAppFrameScript ===
 
-// Module 14057 (createEmbeddedAppFrameScript)
+// Module 14096 (createEmbeddedAppFrameScript)
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/embedded_apps/native/webview/createEmbeddedAppFrameScript.tsx");

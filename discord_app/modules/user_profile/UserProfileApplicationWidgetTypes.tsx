@@ -1,7 +1,7 @@
-// === Module 7752: UserProfileApplicationWidgetTypes ===
+// === Module 7754: UserProfileApplicationWidgetTypes ===
 
-// Module 7752 (UserProfileApplicationWidgetTypes)
-import WidgetType from "WidgetType" /* 7749 */;
+// Module 7754 (UserProfileApplicationWidgetTypes)
+import WidgetType from "WidgetType" /* 7751 */;
 import size from "module_2" /* 2 */;
 
 let ApplicationWidget;

@@ -1,6 +1,6 @@
-// === Module 7591: Constants ===
+// === Module 7594: Constants ===
 
-// Module 7591 (Constants)
+// Module 7594 (Constants)
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/connections/Constants.tsx");

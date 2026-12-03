@@ -1,18 +1,18 @@
-// === Module 15222: GatewaySocketSingleton ===
+// === Module 15272: GatewaySocketSingleton ===
 
-// Module 15222 (GatewaySocketSingleton)
+// Module 15272 (GatewaySocketSingleton)
 import LoggerDefault from "Logger" /* 3 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1257 */;
-import DiscordNativeDefault from "DiscordNative" /* 4962 */;
-import DiscordAppStateDefault from "DiscordAppState" /* 9754 */;
-import RequestGatewaySocketAll from "RequestGatewaySocket" /* 10824 */;
-import GatewaySocketDefault from "GatewaySocket" /* 15224 */;
-import LocalPresenceStateManagerDefault from "LocalPresenceStateManager" /* 15259 */;
-import LocalVoiceStateManagerDefault from "LocalVoiceStateManager" /* 15262 */;
-import MultiAccountSwitchStore from "MultiAccountSwitchStore" /* 15223 */;
+import DiscordNativeDefault from "DiscordNative" /* 4965 */;
+import DiscordAppStateDefault from "DiscordAppState" /* 9756 */;
+import RequestGatewaySocketAll from "RequestGatewaySocket" /* 10828 */;
+import GatewaySocketDefault from "GatewaySocket" /* 15273 */;
+import LocalPresenceStateManagerDefault from "LocalPresenceStateManager" /* 15307 */;
+import LocalVoiceStateManagerDefault from "LocalVoiceStateManager" /* 15310 */;
+import MultiAccountSwitchStore from "MultiAccountSwitchStore" /* 15067 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
-import NetworkUtils_mod from "NetworkUtils" /* 1480 */;
+import NetworkUtils_mod from "NetworkUtils" /* 1481 */;
 
 let closure_5 = new LoggerDefault("ConnectionStore");
 const socket = new GatewaySocketDefault();

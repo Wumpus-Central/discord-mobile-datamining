@@ -1,8 +1,8 @@
-// === Module 11359: SavedMessageHelpers ===
+// === Module 11363: SavedMessageHelpers ===
 
-// Module 11359 (SavedMessageHelpers)
+// Module 11363 (SavedMessageHelpers)
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
-import SavedMessagesStore from "SavedMessagesStore" /* 11353 */;
+import SavedMessagesStore from "SavedMessagesStore" /* 11357 */;
 
 const require = fn;
 let closure_8 = async function _addOrUpdateSavedMessage(arg0) {
@@ -20,7 +20,7 @@ let closure_8 = async function _addOrUpdateSavedMessage(arg0) {
         const obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "JSON", done: "JSON" };
+        return { value: "JSON", done: null };
       }
     } else {
       try {
@@ -83,10 +83,10 @@ let closure_8 = async function _addOrUpdateSavedMessage(arg0) {
                           const intl5 = tmp9(1112).intl;
                           obj3.cancelText = intl5.string(closure_0(1112).t.ZGbTcy);
                           obj3.onCancel = function onCancel() {
-                            const SavedMessageSortTypes = displayToast(11349).SavedMessageSortTypes;
-                            return displayToast(11348).showForLaterModal(closure_0 ? SavedMessageSortTypes.REMINDER : SavedMessageSortTypes.BOOKMARK);
+                            const SavedMessageSortTypes = displayToast(11353).SavedMessageSortTypes;
+                            return displayToast(11352).showForLaterModal(closure_0 ? SavedMessageSortTypes.REMINDER : SavedMessageSortTypes.BOOKMARK);
                           };
-                          closure_1(5577).show(obj3);
+                          closure_1(5579).show(obj3);
                           return null;
                         } else {
                           let message;
@@ -101,7 +101,7 @@ let closure_8 = async function _addOrUpdateSavedMessage(arg0) {
                             message = intl.string(closure_0(1112).t.R0RpRX);
                           }
                           const obj = { text: message, variant: "critical" };
-                          closure_1(5859).open("SAVED_MESSAGE_CREATE_ERROR", obj);
+                          closure_1(5861).open("SAVED_MESSAGE_CREATE_ERROR", obj);
                           return null;
                         }
                       }),
@@ -166,7 +166,7 @@ let closure_9 = async function _removeSavedMessage(arg0) {
       const obj3 = { value, done: true };
       return obj3;
     } else {
-      return { value: "JSON", done: "JSON" };
+      return { value: "JSON", done: null };
     }
   } else {
     try {
@@ -273,7 +273,7 @@ let closure_9 = async function _removeSavedMessage(arg0) {
   }
 };
 const AbortCodes = fn(1071).AbortCodes;
-const SavedMessagesConstants = fn(11360);
+const SavedMessagesConstants = fn(11364);
 ({ SAVED_BOOKMARKS_MAX: closure_6, SAVED_REMINDERS_MAX: metroImportDefault } = SavedMessagesConstants);
 const size = fn(2);
 const result = size.fileFinishedImporting("modules/saved_messages/SavedMessageHelpers.native.tsx");

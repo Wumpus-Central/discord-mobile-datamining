@@ -62,7 +62,7 @@ let closure_10 = async function _undoPendingPlanChange(arg0) {
 const View = fn(17).View;
 const SubscriptionStatusTypes = fn(1071).SubscriptionStatusTypes;
 const jsx = fn(21).jsx;
-const createStyles = fn(5151);
+const createStyles = fn(5154);
 let obj2 = { container: { alignSelf: "flex-start", marginTop: nativeDefault.space.PX_8 } };
 let closure_9 = createStyles.createStyles(obj2);
 const size = fn(2);
@@ -82,7 +82,7 @@ export default function UndoPendingPlanChangeButton(subscription) {
         const obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "JSON", done: "JSON" };
+        return { value: "JSON", done: null };
       }
     } else {
       try {
@@ -133,7 +133,7 @@ export default function UndoPendingPlanChangeButton(subscription) {
           c3 = 0;
           closure_128_1(false);
           c4 = 3;
-          return { value: "JSON", done: "JSON" };
+          return { value: "JSON", done: null };
         }
       } catch (tmp22) {
         closure_2 = tmp22;
@@ -177,7 +177,7 @@ export default function UndoPendingPlanChangeButton(subscription) {
             obj3.text = intl.string(tmp4(1112).t.KyUKhT);
             obj3.disabled = tmp3;
             obj3.loading = tmp3;
-            obj2.children = jsx(tmp4(5684).Button, {
+            obj2.children = jsx(tmp4(5686).Button, {
               onPress: function handleUndo() {
                           const self = this;
                           const apply = closure_2.apply;

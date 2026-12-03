@@ -1,13 +1,13 @@
-// === Module 17823: NotifSettingsActionCreators ===
+// === Module 17880: NotifSettingsActionCreators ===
 
-// Module 17823 (NotifSettingsActionCreators)
+// Module 17880 (NotifSettingsActionCreators)
 import LoggerDefault from "Logger" /* 3 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
-import settings_NotifSettingsUtils from "settings/NotifSettingsUtils" /* 15268 */;
-import notification_settings from "notification_settings" /* 15270 */;
-import DeclarativeNotificationSettingsRedesignExperiment from "DeclarativeNotificationSettingsRedesignExperiment" /* 15283 */;
+import settings_NotifSettingsUtils from "settings/NotifSettingsUtils" /* 15316 */;
+import notification_settings from "notification_settings" /* 15318 */;
+import DeclarativeNotificationSettingsRedesignExperiment from "DeclarativeNotificationSettingsRedesignExperiment" /* 15331 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
-import NotifSettingsProtoStore from "NotifSettingsProtoStore" /* 15269 */;
+import NotifSettingsProtoStore from "NotifSettingsProtoStore" /* 15317 */;
 
 const require = globalThis.__r;
 
@@ -36,7 +36,7 @@ let closure_10 = async function _persistPendingEdit() {
       const obj3 = { value, done: true };
       return obj3;
     } else {
-      return { value: "JSON", done: "JSON" };
+      return { value: "JSON", done: null };
     }
   } else {
     try {
@@ -74,7 +74,7 @@ let closure_10 = async function _persistPendingEdit() {
               logger.log("Unable to take ownership of notification settings apply");
               skipEdit(pendingEdit);
               c9 = 3;
-              return { value: "JSON", done: "JSON" };
+              return { value: "JSON", done: null };
             } else {
               const protoToB64Result = require("user_settings/UserSettingsUtils").protoToB64(require("notification_settings").DeclarativeSettings, pendingEdit.partialSettings);
               if (null != protoToB64Result) {
@@ -95,7 +95,7 @@ let closure_10 = async function _persistPendingEdit() {
               logger.log("Not persisting proto because there is nothing to change");
               skipEdit(pendingEdit);
               c9 = 3;
-              return { value: "JSON", done: "JSON" };
+              return { value: "JSON", done: null };
             }
           } else {
             c9 = 3;
@@ -107,7 +107,7 @@ let closure_10 = async function _persistPendingEdit() {
           closure_132_10 = closure_6;
           if (closure_133_4.applyingEdit !== closure_132_0) {
             c9 = 3;
-            return { value: "JSON", done: "JSON" };
+            return { value: "JSON", done: null };
           } else {
             let tmp49;
             if (closure_132_10 instanceof closure_133_0(closure_133_2[7]).HTTPResponseError) {
@@ -149,7 +149,7 @@ let closure_10 = async function _persistPendingEdit() {
           if (closure_133_4.applyingEdit !== closure_132_0) {
             c7 = 0;
             c9 = 3;
-            return { value: "JSON", done: "JSON" };
+            return { value: "JSON", done: null };
           } else {
             closure_132_5 = body2.declarative_settings_out_of_date;
             if (closure_132_5) {
@@ -246,7 +246,7 @@ let closure_11 = async function _reload() {
       const obj2 = { value, done: true };
       return obj2;
     } else {
-      return { value: "JSON", done: "JSON" };
+      return { value: "JSON", done: null };
     }
   } else {
     try {

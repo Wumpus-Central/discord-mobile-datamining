@@ -1,8 +1,8 @@
-// === Module 7636: ConjureGuildExperiment ===
+// === Module 7639: ConjureGuildExperiment ===
 
-// Module 7636 (ConjureGuildExperiment)
-import ConjureUserExperiment from "ConjureUserExperiment" /* 7637 */;
-import GuildStore from "GuildStore" /* 5022 */;
+// Module 7639 (ConjureGuildExperiment)
+import ConjureUserExperiment from "ConjureUserExperiment" /* 7640 */;
+import GuildStore from "GuildStore" /* 5025 */;
 
 const require = globalThis.__r;
 
@@ -65,7 +65,7 @@ function hasConjureGuildWithoutExposure(ConjureProjectReconnectManager) {
   return false;
 }
 const EMPTY_STRING_SNOWFLAKE_ID = fn(1071).EMPTY_STRING_SNOWFLAKE_ID;
-const ApexExperiment = fn(1452);
+const ApexExperiment = fn(1453);
 let closure_4 = ApexExperiment.createApexExperiment({ name: "2026-07-vibegrations-guild", kind: "guild", defaultConfig: { enabled: false, requiresUserExperiment: false }, variations: { 0: { enabled: false, requiresUserExperiment: false }, 1: { enabled: true, requiresUserExperiment: false }, 2: { enabled: true, requiresUserExperiment: true } } });
 const size = fn(2);
 const result = size.fileFinishedImporting("modules/conjure/experiments/ConjureGuildExperiment.tsx");
@@ -112,8 +112,8 @@ export function hasConjureExperimentGuild(guildsArray, useConjureServerWidgetOff
 }
 export { isConjureGuildEnabledWithoutExposure };
 export { hasConjureGuildWithoutExposure };
-export function useHasConjureGuild(DMAppChannel, arg1) {
-  _require = DMAppChannel;
+export function useHasConjureGuild(ConjureAppProfileActions, arg1) {
+  _require = ConjureAppProfileActions;
   let obj = arg1;
   if (arg1 === undefined) {
     obj = {};
@@ -123,7 +123,7 @@ export function useHasConjureGuild(DMAppChannel, arg1) {
     flag = true;
   }
   items = [GuildStore, require("ApexExperiment").ApexExperimentStore];
-  const items1 = [DMAppChannel, flag];
+  const items1 = [ConjureAppProfileActions, flag];
   return require("initialize").useStateFromStores(items, () => {
     if (flag) {
       const _Object = Object;

@@ -1,10 +1,10 @@
-// === Module 15084: useLinkedGameOrganization ===
+// === Module 15139: useLinkedGameOrganization ===
 
-// Module 15084 (useLinkedGameOrganization)
+// Module 15139 (useLinkedGameOrganization)
 import DurationsDefault from "Durations" /* 1088 */;
-import GameOrganizationActionCreators from "GameOrganizationActionCreators" /* 15085 */;
-import GuildStore from "GuildStore" /* 5022 */;
-import GameOrganizationStore from "GameOrganizationStore" /* 15028 */;
+import GameOrganizationActionCreators from "GameOrganizationActionCreators" /* 15140 */;
+import GuildStore from "GuildStore" /* 5025 */;
+import GameOrganizationStore from "GameOrganizationStore" /* 15083 */;
 
 require = fn;
 const result = 5 * DurationsDefault.Seconds.MINUTE;

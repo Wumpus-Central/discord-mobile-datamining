@@ -1,8 +1,8 @@
-// === Module 2113: NameplateRecord ===
+// === Module 2114: NameplateRecord ===
 
-// Module 2113 (NameplateRecord)
-import CollectiblesItemType from "CollectiblesItemType" /* 2115 */;
-import BaseCollectiblesItemRecord from "BaseCollectiblesItemRecord" /* 2114 */;
+// Module 2114 (NameplateRecord)
+import CollectiblesItemType from "CollectiblesItemType" /* 2116 */;
+import BaseCollectiblesItemRecord from "BaseCollectiblesItemRecord" /* 2115 */;
 
 require = fn;
 const prototype = function NameplateRecord(arg0) {

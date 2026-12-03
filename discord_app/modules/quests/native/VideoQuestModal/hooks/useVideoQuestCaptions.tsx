@@ -1,6 +1,6 @@
-// === Module 16918: useVideoQuestCaptions ===
+// === Module 16975: useVideoQuestCaptions ===
 
-// Module 16918 (useVideoQuestCaptions)
+// Module 16975 (useVideoQuestCaptions)
 import HTTPUtils from "HTTPUtils" /* 1286 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
@@ -11,12 +11,12 @@ const size = fn(2);
 const result = size.fileFinishedImporting("modules/quests/native/VideoQuestModal/hooks/useVideoQuestCaptions.tsx");
 
 export (quest) => {
-  const questAsset = url(9738).getQuestAsset(quest, url(9738).QuestAssetType.VIDEO_PLAYER_CAPTION, undefined, true);
+  const questAsset = url(9740).getQuestAsset(quest, url(9740).QuestAssetType.VIDEO_PLAYER_CAPTION, undefined, true);
   url = undefined;
   if (questAsset != null) {
     url = questAsset.url;
   }
-  let obj = url(9738);
+  let obj = url(9740);
   [tmp4, dependencyMap] = noop.useState(constants.NONE);
   const captions = _slicedToArray(noop.useState(null), 2);
   _slicedToArray = captions[1];
@@ -28,9 +28,9 @@ export (quest) => {
       value = HTTP.get(obj);
       value.then((text) => {
         try {
-          closure_1_2(url(16919).parseVtt(text.text).cues);
+          closure_1_2(url(16976).parseVtt(text.text).cues);
           dependencyMap(constants.SUCCESS);
-          const obj = url(16919);
+          const obj = url(16976);
         } catch (err) {
           dependencyMap(constants.ERROR);
         }
@@ -39,9 +39,9 @@ export (quest) => {
       });
       const nextPromise = value.then((text) => {
         try {
-          closure_1_2(url(16919).parseVtt(text.text).cues);
+          closure_1_2(url(16976).parseVtt(text.text).cues);
           dependencyMap(constants.SUCCESS);
-          const obj = url(16919);
+          const obj = url(16976);
         } catch (err) {
           dependencyMap(constants.ERROR);
         }

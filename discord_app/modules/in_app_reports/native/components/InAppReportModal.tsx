@@ -1,18 +1,18 @@
-// === Module 8218: InAppReportModal ===
+// === Module 8222: InAppReportModal ===
 
-// Module 8218 (InAppReportModal)
+// Module 8222 (InAppReportModal)
 import util from "util" /* 1112 */;
-import Navigator from "Navigator" /* 7268 */;
-import HeaderActionButton2 from "HeaderActionButton" /* 7815 */;
-import showReportModal from "showReportModal" /* 8215 */;
-import in_app_reports_ReportUtils from "in_app_reports/ReportUtils" /* 8217 */;
-import FamilyCenterUtils from "FamilyCenterUtils" /* 8299 */;
+import Navigator from "Navigator" /* 7271 */;
+import HeaderActionButton2 from "HeaderActionButton" /* 7819 */;
+import showReportModal from "showReportModal" /* 8219 */;
+import in_app_reports_ReportUtils from "in_app_reports/ReportUtils" /* 8221 */;
+import FamilyCenterUtils from "FamilyCenterUtils" /* 8303 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
-const IN_APP_REPORTS_NODE = fn(8219).IN_APP_REPORTS_NODE;
+const IN_APP_REPORTS_NODE = fn(8223).IN_APP_REPORTS_NODE;
 let jsx = fn(21).jsx;
 const size = fn(2);
 let result = size.fileFinishedImporting("modules/in_app_reports/native/components/InAppReportModal.tsx");
@@ -56,7 +56,7 @@ export default function InAppReportModal(arg0) {
   [c12, c13] = noop.useState([]);
   const tmp4 = _slicedToArray(noop.useState([]), 2);
   [c14, c15] = noop.useState([]);
-  menu(5679)(() => {
+  menu(5681)(() => {
     const orFetchLinkedUsers = FamilyCenterUtils.getOrFetchLinkedUsers();
   });
   items = [closeModal, first];
@@ -72,7 +72,7 @@ export default function InAppReportModal(arg0) {
           const obj3 = { value, done: true };
           return obj3;
         } else {
-          return { value: "JSON", done: "JSON" };
+          return { value: "JSON", done: null };
         }
       } else {
         try {
@@ -123,7 +123,7 @@ export default function InAppReportModal(arg0) {
               addOnCloseCallback(closure_2);
             }
             c4 = 3;
-            return { value: "JSON", done: "JSON" };
+            return { value: "JSON", done: null };
           }
         } catch (tmp32) {
           c4 = tmp;
@@ -177,7 +177,7 @@ export default function InAppReportModal(arg0) {
       const obj6 = {};
       const obj7 = {
         headerRight() {
-            const obj = { source: menu(7816), onPress, accessibilityLabel: null };
+            const obj = { source: menu(7820), onPress, accessibilityLabel: null };
             const intl = util.intl;
             obj.accessibilityLabel = intl.string(util.t.cpT0Cq);
             return addOnCloseCallback(HeaderActionButton2.HeaderActionButton, obj);

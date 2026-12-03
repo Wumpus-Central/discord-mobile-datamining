@@ -1,20 +1,20 @@
-// === Module 8176: TrackingUtils ===
+// === Module 8180: TrackingUtils ===
 
-// Module 8176 (TrackingUtils)
+// Module 8180 (TrackingUtils)
 import SnowflakeUtilsDefault from "SnowflakeUtils" /* 11 */;
-import ThreadSortOrder from "ThreadSortOrder" /* 5009 */;
-import ForumSessionAnalyticsManagerDefault from "ForumSessionAnalyticsManager" /* 8180 */;
-import ForumChannelAnalyticsManagerDefault from "ForumChannelAnalyticsManager" /* 8181 */;
-import ForumPostAnalyticsManagerDefault from "ForumPostAnalyticsManager" /* 8182 */;
-import ActiveThreadsStore from "ActiveThreadsStore" /* 6071 */;
-import JoinedThreadsStore from "JoinedThreadsStore" /* 5085 */;
-import ThreadMembersStore from "ThreadMembersStore" /* 8177 */;
-import ThreadMessageStore from "ThreadMessageStore" /* 8178 */;
-import ChannelStore from "ChannelStore" /* 5000 */;
-import DraftStore from "DraftStore" /* 8172 */;
-import PermissionStore from "PermissionStore" /* 5083 */;
-import UploadAttachmentStore from "UploadAttachmentStore" /* 8179 */;
-import ForumPostMessagesStore from "ForumPostMessagesStore" /* 8174 */;
+import ThreadSortOrder from "ThreadSortOrder" /* 5012 */;
+import ForumSessionAnalyticsManagerDefault from "ForumSessionAnalyticsManager" /* 8184 */;
+import ForumChannelAnalyticsManagerDefault from "ForumChannelAnalyticsManager" /* 8185 */;
+import ForumPostAnalyticsManagerDefault from "ForumPostAnalyticsManager" /* 8186 */;
+import ActiveThreadsStore from "ActiveThreadsStore" /* 6073 */;
+import JoinedThreadsStore from "JoinedThreadsStore" /* 5088 */;
+import ThreadMembersStore from "ThreadMembersStore" /* 8181 */;
+import ThreadMessageStore from "ThreadMessageStore" /* 8182 */;
+import ChannelStore from "ChannelStore" /* 5003 */;
+import DraftStore from "DraftStore" /* 8176 */;
+import PermissionStore from "PermissionStore" /* 5086 */;
+import UploadAttachmentStore from "UploadAttachmentStore" /* 8183 */;
+import ForumPostMessagesStore from "ForumPostMessagesStore" /* 8178 */;
 
 require = fn;
 function collectForumAnalyticsMetadata(sessionId) {
@@ -71,9 +71,9 @@ function collectForumAnalyticsMetadata(sessionId) {
   }
   return tmp;
 }
-const DraftType = fn(8172).DraftType;
+const DraftType = fn(8176).DraftType;
 const Permissions = fn(1071).Permissions;
-const ChannelFlags = fn(5007).ChannelFlags;
+const ChannelFlags = fn(5010).ChannelFlags;
 const constants = fn(1111).ThreadSortOrderReadableForAnalytics;
 const size = fn(2);
 const result = size.fileFinishedImporting("modules/forums/tracking/TrackingUtils.tsx");

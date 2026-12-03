@@ -1,8 +1,8 @@
-// === Module 16703: useBountyRecurringSwipeUpNux ===
+// === Module 16760: useBountyRecurringSwipeUpNux ===
 
-// Module 16703 (useBountyRecurringSwipeUpNux)
-import dismissible_content from "dismissible_content" /* 4984 */;
-import useSelectedDismissibleContent from "useSelectedDismissibleContent" /* 9606 */;
+// Module 16760 (useBountyRecurringSwipeUpNux)
+import dismissible_content from "dismissible_content" /* 4987 */;
+import useSelectedDismissibleContent from "useSelectedDismissibleContent" /* 9608 */;
 import _slicedToArray from "module_32" /* 32 */;
 
 require = fn;

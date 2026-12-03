@@ -1,35 +1,50 @@
 // === Module 13629: ConjureAppChannelSheetHeader ===
 
 // Module 13629 (ConjureAppChannelSheetHeader)
-import nativeDefault from "native" /* 575 */;
-import Stack_Stack from "Stack/Stack" /* 5669 */;
-import Text_Text from "Text/Text" /* 5670 */;
-import ConjureAppSheetIconDefault from "ConjureAppSheetIcon" /* 12128 */;
-import ConjureCreatorBylineDefault from "ConjureCreatorByline" /* 12131 */;
+import conjureSharedProjectSurfaces from "conjureSharedProjectSurfaces" /* 11654 */;
 import noop from "module_19" /* 19 */;
+import ConjureProjectStore from "ConjureProjectStore" /* 5338 */;
 
 require = fn;
-const jsxProd = fn(21);
-({ jsx: c3, jsxs: closure_4 } = jsxProd);
-const createStyles = fn(5151);
-let closure_5 = createStyles.createStyles({ details: { flex: 1 } });
+const jsx = fn(21).jsx;
 const size = fn(2);
 const result = size.fileFinishedImporting("modules/conjure/app_hover_card/native/ConjureAppChannelSheetHeader.tsx");
 
-export default function ConjureAppChannelSheetHeader(guildId) {
-  ({ application, creator } = guildId);
-  const obj = { direction: "horizontal", spacing: nativeDefault.space.PX_12, align: "center", children: null };
-  items = [React3(ConjureAppSheetIconDefault, { application }), ];
-  const obj2 = { spacing: nativeDefault.space.PX_4, style: closure_5().details, children: null };
-  const items1 = [React3(Text_Text.Text, { variant: "heading-md/semibold", color: "mobile-text-heading-primary", accessibilityRole: "header", lineClamp: 2, children: application.name }), ];
-  let tmp5Result = null;
+export default function ConjureAppChannelSheetHeader(arg0) {
+  ({ application, creator, guildId, onClose } = arg0);
+  const conjureProjectId = application.conjureProjectId;
+  ({ coverURL, onCoverError, remixProject, editProject } = arg0);
+  items = [ConjureProjectStore];
+  const items1 = [conjureProjectId];
+  const stateFromStores = conjureProjectId(504).useStateFromStores(items, () => {
+    let tmp2;
+    if (null != conjureProjectId) {
+      const project = ConjureProjectStore.getProject(tmp);
+      let supported_surfaces;
+      if (project != null) {
+        supported_surfaces = project.supported_surfaces;
+      }
+      tmp2 = supported_surfaces;
+    }
+    return tmp2;
+  }, items1);
+  const items2 = [stateFromStores];
+  const memo = noop.useMemo(() => {
+    items = stateFromStores;
+    if (stateFromStores == null) {
+      items = [];
+    }
+    return conjureSharedProjectSurfaces.conjureSharedProjectTypes(items);
+  }, items2);
+  const obj2 = { application, coverURL, onCoverError, onClose, types: memo, actions: null, footer: null };
+  const obj = conjureProjectId(504);
+  const tmp5 = stateFromStores;
+  obj2.actions = jsx(stateFromStores(13635), { remixProject, editProject, guildId, onClose });
+  let tmp4Result = null;
   if (null != creator) {
-    const obj4 = { creator, guildId: guildId.guildId };
-    tmp5Result = React3(ConjureCreatorBylineDefault, obj4);
+    const obj3 = { creator, guildId, onClose };
+    tmp4Result = jsx(tmp5(13654), { creator, guildId, onClose });
   }
-  items1[1] = tmp5Result;
-  obj2.children = items1;
-  items[1] = React4(Stack_Stack.Stack, obj2);
-  obj.children = items;
-  return React4(Stack_Stack.Stack, obj);
+  obj2.footer = tmp4Result;
+  return jsx(stateFromStores(13630), { application, coverURL, onCoverError, onClose, types: memo, actions: null, footer: null });
 };

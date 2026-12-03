@@ -1,47 +1,46 @@
-// === Module 14680: UserProfileWidgetGameDetailsReorderActionSheet ===
+// === Module 14716: UserProfileWidgetGameDetailsReorderActionSheet ===
 
-// Module 14680 (UserProfileWidgetGameDetailsReorderActionSheet)
-import nativeDefault from "native" /* 575 */;
-import WidgetUtils from "WidgetUtils" /* 14669 */;
-import useGameCoverLayoutDefault from "useGameCoverLayout" /* 14674 */;
-import UserProfileWidgetDraggableCardDefault from "UserProfileWidgetDraggableCard" /* 14681 */;
-import UserProfileGameDetailsRowDefault from "UserProfileGameDetailsRow" /* 14682 */;
+// Module 14716 (UserProfileWidgetGameDetailsReorderActionSheet)
+import WidgetUtils from "WidgetUtils" /* 14704 */;
+import useGameCoverLayoutDefault from "useGameCoverLayout" /* 14710 */;
+import UserProfileGameDetailsRowDefault from "UserProfileGameDetailsRow" /* 14717 */;
+import UserProfileWidgetDraggableCard from "UserProfileWidgetDraggableCard" /* 14730 */;
+import getSortableReorderIndices from "getSortableReorderIndices" /* 14733 */;
+import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
+
+const UserProfileWidgetDraggableCardDefault = UserProfileWidgetDraggableCard;
 
 require = fn;
 const View = fn(17).View;
 const jsx = fn(21).jsx;
-const createStyles = fn(5151);
-let obj = { list: { gap: nativeDefault.space.PX_16 } };
-let closure_7 = createStyles.createStyles(obj);
-let closure_8 = noop.memo(function CompactGameWithDetailsCard(arg0) {
+let closure_8 = noop.memo(function CompactGameWithDetails(arg0) {
   ({ userId, game } = arg0);
   const tmp3 = useGameCoverLayoutDefault();
   let isMeasured = tmp3.isMeasured;
-  ({ ref, onLayout, coverWidth } = tmp3);
-  const obj = { contentRef: ref, onContentLayout: onLayout, children: null };
+  const obj = { ref: tmp3.ref, onLayout: tmp3.onLayout, children: null };
   if (isMeasured) {
-    const obj2 = { userId, game, coverWidth, compact: true, disableInteraction: true };
-    isMeasured = jsx(UserProfileGameDetailsRowDefault, { userId, game, coverWidth, compact: true, disableInteraction: true });
+    const obj2 = { userId, game, coverWidth: tmp4, compact: true, disableInteraction: true };
+    isMeasured = jsx(UserProfileGameDetailsRowDefault, { userId, game, coverWidth: tmp4, compact: true, disableInteraction: true });
   }
   obj.children = isMeasured;
-  return jsx(UserProfileWidgetDraggableCardDefault, { contentRef: ref, onContentLayout: onLayout, children: null });
+  return <View ref={tmp3.ref} onLayout={tmp3.onLayout}>{null}</View>;
 });
 const size = fn(2);
 const result = size.fileFinishedImporting("modules/user_profile/native/UserProfileWidgetGameDetailsReorderActionSheet.tsx");
 
 export default function UserProfileWidgetGameDetailsReorderActionSheet(widgetType) {
   widgetType = widgetType.widgetType;
-  const tmp = closure_7();
+  let memo1;
   items = [AuthenticationStore];
   const stateFromStores = widgetType(504).useStateFromStores(items, () => id.getId());
-  const tmp3 = stateFromStores(14665)(stateFromStores);
-  dependencyMap = tmp3;
-  const items1 = [tmp3, widgetType];
-  const memo = noop.useMemo(() => {
+  let tmp2 = stateFromStores(14700)(stateFromStores);
+  dependencyMap = tmp2;
+  const items1 = [tmp2, widgetType];
+  const memo = memo1.useMemo(() => {
     const found = closure_2.find((type) => {
-      let isGameWidgetResult = widgetType(closure_2[11]).isGameWidget(type);
+      let isGameWidgetResult = widgetType(closure_2[9]).isGameWidget(type);
       if (isGameWidgetResult) {
         isGameWidgetResult = type.type === closure_1_0;
       }
@@ -54,12 +53,42 @@ export default function UserProfileWidgetGameDetailsReorderActionSheet(widgetTyp
     }
     return uniqueWidgetGames;
   }, items1);
-  const obj2 = { dismissAccessibilityLabel: null, returnFocusRef: null, children: null };
+  const items2 = [memo];
+  memo1 = memo1.useMemo(() => memo.map((gameId) => gameId.gameId), items2);
+  const items3 = [memo, stateFromStores];
+  const items4 = [memo1, widgetType];
+  const callback = memo1.useCallback((arg0) => {
+    closure_0 = arg0;
+    const found = memo.find((gameId) => gameId.gameId === closure_0);
+    let tmp2 = null;
+    if (null != found) {
+      const obj = { children: null };
+      const obj2 = { userId: stateFromStores, game: found };
+      obj.children = <closure_8 userId={stateFromStores} game={found} />;
+      tmp2 = jsx(UserProfileWidgetDraggableCard.UserProfileWidgetDraggableCardBase, { children: null });
+    }
+    return tmp2;
+  }, items3);
+  const callback1 = memo1.useCallback((canceled) => {
+    const sortableReorderIndices = getSortableReorderIndices.getSortableReorderIndices(memo1, canceled);
+    if (null != sortableReorderIndices) {
+      items = [];
+      HermesBuiltin.arraySpread(memo1, 0);
+      items.splice(sortableReorderIndices.dropIndex, 0, _slicedToArray(items.splice(sortableReorderIndices.dragIndex, 1), 1)[0]);
+      WidgetUtils.setGameOrderInWidget(widgetType, items);
+      const tmpResult = WidgetUtils;
+    }
+  }, items4);
+  let obj2 = { dismissAccessibilityLabel: null, returnFocusRef: null, renderDragPreview: null, onDragEnd: null, children: null };
   let obj = widgetType(504);
   const intl = widgetType(1112).intl;
   obj2.dismissAccessibilityLabel = intl.string(widgetType(1112).t.rnh54p);
   obj2.returnFocusRef = widgetType.returnFocusRef;
-  const tmp4 = stateFromStores(14695);
-  obj2.children = <View accessibilityRole="list" style={tmp.list}>{memo.map((game) => <closure_8 key={game.gameId} userId={stateFromStores} game={game} />)}</View>;
-  return <tmp4 dismissAccessibilityLabel={null} returnFocusRef={null}>{null}</tmp4>;
+  obj2.renderDragPreview = callback;
+  obj2.onDragEnd = callback1;
+  obj2.children = memo.map((game) => {
+    const obj = { id: game.gameId, children: <closure_8 userId={stateFromStores} game={game} /> };
+    return jsx(UserProfileWidgetDraggableCardDefault, { id: game.gameId, children: <closure_8 userId={stateFromStores} game={game} /> }, game.gameId);
+  });
+  return jsx(stateFromStores(14734), { dismissAccessibilityLabel: null, returnFocusRef: null, renderDragPreview: null, onDragEnd: null, children: null });
 };

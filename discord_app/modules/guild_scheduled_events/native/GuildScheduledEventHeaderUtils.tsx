@@ -1,13 +1,13 @@
-// === Module 9159: GuildScheduledEventHeaderUtils ===
+// === Module 9162: GuildScheduledEventHeaderUtils ===
 
-// Module 9159 (GuildScheduledEventHeaderUtils)
+// Module 9162 (GuildScheduledEventHeaderUtils)
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1112 */;
-import GuildScheduledEventsConstants from "GuildScheduledEventsConstants" /* 5006 */;
-import _modDef8162 from "module_8162" /* 8162 */;
-import _modDef9160 from "module_9160" /* 9160 */;
-import _modDef9161 from "module_9161" /* 9161 */;
-import GuildScheduledEventStore from "GuildScheduledEventStore" /* 5780 */;
+import GuildScheduledEventsConstants from "GuildScheduledEventsConstants" /* 5009 */;
+import _modDef8166 from "module_8166" /* 8166 */;
+import _modDef9163 from "module_9163" /* 9163 */;
+import _modDef9164 from "module_9164" /* 9164 */;
+import GuildScheduledEventStore from "GuildScheduledEventStore" /* 5782 */;
 import size from "module_2" /* 2 */;
 
 ({ isGuildEventEnded: c3, isGuildScheduledEventActive: closure_4 } = GuildScheduledEventStore);
@@ -29,12 +29,12 @@ export function getGuildScheduledEventHeaderProps(eventTimeData) {
   }
   const tmp7 = React3(event);
   const ICON_SUBTLE = nativeDefault.colors.ICON_SUBTLE;
-  let tmp8Result = _modDef9160;
+  let tmp8Result = _modDef9163;
   if (tmp4) {
     const intl4 = util.intl;
     let stringResult = intl4.string(util.t["X2K3/4"]);
     if (isStage) {
-      tmp8Result = _modDef8162;
+      tmp8Result = _modDef8166;
     }
     let entity_type;
     if (event != null) {
@@ -48,11 +48,11 @@ export function getGuildScheduledEventHeaderProps(eventTimeData) {
     let stringResult1 = stringResult;
     let tmp8Result3 = tmp8Result;
   } else if (tmp7) {
-    tmp8Result3 = _modDef9161;
+    tmp8Result3 = _modDef9164;
     stringResult1 = startDateTimeString;
     ICON_FEEDBACK_CRITICAL = ICON_SUBTLE;
   } else if (currentOrPastEvent) {
-    tmp8Result3 = _modDef9161;
+    tmp8Result3 = _modDef9164;
     const intl3 = util.intl;
     stringResult1 = intl3.string(util.t.WINqKV);
     ICON_FEEDBACK_CRITICAL = ICON_SUBTLE;
@@ -70,9 +70,9 @@ export function getGuildScheduledEventHeaderProps(eventTimeData) {
         formatToPlainStringResult = intl.string(util.t.WINqKV);
       }
       stringResult1 = formatToPlainStringResult;
-      tmp8Result3 = _modDef9161;
+      tmp8Result3 = _modDef9164;
       ICON_FEEDBACK_CRITICAL = ICON_SUBTLE;
-      const tmp8Result4 = _modDef9161;
+      const tmp8Result4 = _modDef9164;
     }
   }
   if (isCanceled) {

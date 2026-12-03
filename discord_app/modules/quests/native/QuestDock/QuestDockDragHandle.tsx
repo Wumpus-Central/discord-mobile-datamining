@@ -1,25 +1,25 @@
-// === Module 16957: QuestDockDragHandle ===
+// === Module 17014: QuestDockDragHandle ===
 
-// Module 16957 (QuestDockDragHandle)
+// Module 17014 (QuestDockDragHandle)
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1112 */;
-import _mod1656 from "module_1656" /* 1656 */;
-import spring_spring from "spring/spring" /* 5681 */;
-import ActionSheetHeaderBar from "ActionSheetHeaderBar" /* 7557 */;
-import QuestDockUtils from "QuestDockUtils" /* 16860 */;
-import QuestDockGestureContext from "QuestDockGestureContext" /* 16862 */;
+import _mod1657 from "module_1657" /* 1657 */;
+import spring_spring from "spring/spring" /* 5683 */;
+import ActionSheetHeaderBar from "ActionSheetHeaderBar" /* 7560 */;
+import QuestDockUtils from "QuestDockUtils" /* 16917 */;
+import QuestDockGestureContext from "QuestDockGestureContext" /* 16919 */;
 import noop from "module_19" /* 19 */;
 
-const _modDef1656 = _mod1656;
+const _modDef1657 = _mod1657;
 
 require = fn;
 get_ActivityIndicator = fn(17);
 ({ StyleSheet, View: closure_4 } = get_ActivityIndicator);
-const QuestDockMode = fn(6012).QuestDockMode;
-let closure_6 = fn(16861).QUEST_DOCK_MODE_CHANGE_PHYSICS;
+const QuestDockMode = fn(6014).QuestDockMode;
+let closure_6 = fn(16918).QUEST_DOCK_MODE_CHANGE_PHYSICS;
 const jsxProd = fn(21);
 ({ jsx: metroImportDefault, jsxs: closure_8 } = jsxProd);
-const createStyles = fn(5151);
+const createStyles = fn(5154);
 let obj = { dragHandleWrapper: null, dragHandle: null, dragHandleOverlay: null };
 let obj3 = {};
 const merged = Object.assign(StyleSheet.absoluteFillObject);
@@ -68,7 +68,7 @@ export default noop.memo(function QuestDockDragHandle(arg0) {
   QuestDockDragHandleTsx1.__closure = items1;
   QuestDockDragHandleTsx1.__workletHash = 17506228702630;
   QuestDockDragHandleTsx1.__initData = tmp5;
-  const animatedStyle = _mod1656.useAnimatedStyle(QuestDockDragHandleTsx1);
+  const animatedStyle = _mod1657.useAnimatedStyle(QuestDockDragHandleTsx1);
   const items2 = [closure_11, spring_spring.withSpring, "default" === variant, activeQuestDockMode, QuestDockMode, closure_6];
   c0 = undefined;
   c1 = undefined;
@@ -96,8 +96,8 @@ export default noop.memo(function QuestDockDragHandle(arg0) {
   QuestDockDragHandleTsx2.__closure = items3;
   QuestDockDragHandleTsx2.__workletHash = 5329516175324;
   QuestDockDragHandleTsx2.__initData = tmp11;
-  const animatedStyle1 = _mod1656.useAnimatedStyle(QuestDockDragHandleTsx2);
-  const tmp2Result = _mod1656;
+  const animatedStyle1 = _mod1657.useAnimatedStyle(QuestDockDragHandleTsx2);
+  const tmp2Result = _mod1657;
   const items4 = [closure_12, spring_spring.withSpring, "default" === variant, activeQuestDockMode, QuestDockMode, closure_6];
   c0 = undefined;
   c1 = undefined;
@@ -126,7 +126,7 @@ export default noop.memo(function QuestDockDragHandle(arg0) {
   QuestDockDragHandleTsx3.__workletHash = 1737041725862;
   QuestDockDragHandleTsx3.__initData = tmp18;
   let obj2 = { style: tmp.dragHandleWrapper, children: null };
-  const animatedStyle2 = _mod1656.useAnimatedStyle(QuestDockDragHandleTsx3);
+  const animatedStyle2 = _mod1657.useAnimatedStyle(QuestDockDragHandleTsx3);
   const obj3 = { style: null, layout: QuestDockUtils.dimensionsLayoutTransition, children: null };
   const items6 = [tmp.dragHandle, animatedStyle];
   obj3.style = items6;
@@ -142,12 +142,12 @@ export default noop.memo(function QuestDockDragHandle(arg0) {
     stringResult = string(t.Yplnt6);
   }
   obj4.children = metroImportDefault(ActionSheetHeaderBar.ActionSheetHeaderBar, { variant: "overlay", accessibilityLabel: stringResult });
-  const items8 = [metroImportDefault(_modDef1656.View, obj4), ];
+  const items8 = [metroImportDefault(_modDef1657.View, obj4), ];
   const obj5 = { style: null, pointerEvents: "none", accessibilityElementsHidden: true, importantForAccessibility: "no-hide-descendants", children: metroImportDefault(ActionSheetHeaderBar.ActionSheetHeaderBar, { variant: "default" }) };
   const items9 = [tmp.dragHandleOverlay, animatedStyle1];
   obj5.style = items9;
-  items8[1] = metroImportDefault(_modDef1656.View, obj5);
+  items8[1] = metroImportDefault(_modDef1657.View, obj5);
   obj3.children = items8;
-  obj2.children = React5(_modDef1656.View, obj3);
+  obj2.children = React5(_modDef1657.View, obj3);
   return metroImportDefault(React4, obj2);
 });

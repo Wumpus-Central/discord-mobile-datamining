@@ -1,10 +1,10 @@
-// === Module 14996: useDeviceCodeAuthorizeCallback ===
+// === Module 15046: useDeviceCodeAuthorizeCallback ===
 
-// Module 14996 (useDeviceCodeAuthorizeCallback)
-import ConnectedAccountsActionCreatorsDefault from "ConnectedAccountsActionCreators" /* 7589 */;
-import oauth2_actions from "oauth2/actions" /* 7802 */;
-import TwoWayLinkType from "TwoWayLinkType" /* 7829 */;
-import ActivateDeviceUtils from "ActivateDeviceUtils" /* 14995 */;
+// Module 15046 (useDeviceCodeAuthorizeCallback)
+import ConnectedAccountsActionCreatorsDefault from "ConnectedAccountsActionCreators" /* 7592 */;
+import oauth2_actions from "oauth2/actions" /* 7807 */;
+import TwoWayLinkType from "TwoWayLinkType" /* 7833 */;
+import ActivateDeviceUtils from "ActivateDeviceUtils" /* 15045 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import noop from "module_19" /* 19 */;
 
@@ -26,7 +26,7 @@ let closure_5 = async function _createTwoWayLink(arg0, arg1) {
         const obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "JSON", done: "JSON" };
+        return { value: "JSON", done: null };
       }
     } else {
       try {
@@ -181,7 +181,7 @@ let closure_5 = async function _createTwoWayLink(arg0, arg1) {
           } else {
             c8 = 0;
             c10 = 3;
-            return { value: "JSON", done: "JSON" };
+            return { value: "JSON", done: null };
           }
         } else if (arg0 === 1) {
           c10 = 3;
@@ -249,7 +249,7 @@ export function useDeviceCodeAuthorizeCallback(callback, callback2, callback1) {
         const obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "JSON", done: "JSON" };
+        return { value: "JSON", done: null };
       }
     } else {
       try {

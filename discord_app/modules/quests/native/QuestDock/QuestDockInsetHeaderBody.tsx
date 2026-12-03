@@ -1,29 +1,29 @@
-// === Module 16974: QuestDockInsetHeaderBody ===
+// === Module 17031: QuestDockInsetHeaderBody ===
 
-// Module 16974 (QuestDockInsetHeaderBody)
+// Module 17031 (QuestDockInsetHeaderBody)
 import nativeDefault from "native" /* 575 */;
 import native from "native" /* 1187 */;
-import useSafeAreaInsetsDefault from "useSafeAreaInsets" /* 1631 */;
-import Text_Text from "Text/Text" /* 5670 */;
-import components_Button_Button from "components/Button/Button" /* 5684 */;
-import QuestRewardTileDefault from "QuestRewardTile" /* 14275 */;
-import QuestDockRewardTileDefault from "QuestDockRewardTile" /* 14276 */;
-import QuestDockHooks from "QuestDockHooks" /* 16858 */;
-import QuestDockBlurredContentBackgroundDefault from "QuestDockBlurredContentBackground" /* 16933 */;
-import PremiumRewardGradientDefault from "PremiumRewardGradient" /* 16936 */;
-import QuestDockVisibilityContextDefault from "QuestDockVisibilityContext" /* 16951 */;
-import MobileQuestBarStandardCtaExperiment2 from "MobileQuestBarStandardCtaExperiment" /* 16975 */;
+import useSafeAreaInsetsDefault from "useSafeAreaInsets" /* 1632 */;
+import Text_Text from "Text/Text" /* 5672 */;
+import components_Button_Button from "components/Button/Button" /* 5686 */;
+import QuestRewardTileDefault from "QuestRewardTile" /* 14314 */;
+import QuestDockRewardTileDefault from "QuestDockRewardTile" /* 14315 */;
+import QuestDockHooks from "QuestDockHooks" /* 16915 */;
+import QuestDockBlurredContentBackgroundDefault from "QuestDockBlurredContentBackground" /* 16990 */;
+import PremiumRewardGradientDefault from "PremiumRewardGradient" /* 16993 */;
+import QuestDockVisibilityContextDefault from "QuestDockVisibilityContext" /* 17008 */;
+import MobileQuestBarStandardCtaExperiment2 from "MobileQuestBarStandardCtaExperiment" /* 17032 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
 const View = fn(17).View;
-const QuestsExperimentLocations = fn(6012).QuestsExperimentLocations;
-const QuestDockConstants = fn(16861);
+const QuestsExperimentLocations = fn(6014).QuestsExperimentLocations;
+const QuestDockConstants = fn(16918);
 const QUEST_DOCK_EXPANDED_PADDING_BOTTOM = QuestDockConstants.QUEST_DOCK_EXPANDED_PADDING_BOTTOM;
 const jsxProd = fn(21);
 ({ jsx: metroImportDefault, jsxs: closure_8 } = jsxProd);
 const PX_80 = nativeDefault.space.PX_80;
-const createStyles = fn(5151);
+const createStyles = fn(5154);
 let obj = { rewardTile: { borderRadius: nativeDefault.radii.lg }, wrapper: { flexGrow: 1, flexShrink: 0, justifyContent: "flex-end", paddingHorizontal: QuestDockConstants.QUEST_DOCK_EXPANDED_PADDING_HORIZONTAL, paddingBottom: QUEST_DOCK_EXPANDED_PADDING_BOTTOM, pointerEvents: "box-none" }, rewardContentContainer: { position: "relative" }, rewardContentWrapper: null, contentBadge: null, rewardContent: null, rewardContentCopy: null, premiumRewardPerkPill: null, titleRow: null, questDockCtaWrapper: null, questDockCta: null, questDockCtaStandardRadius: null, questDockCtaRow: null, questDockCtaSaparator: null };
 let obj3 = { borderRadius: nativeDefault.radii.lg };
 obj.rewardContentWrapper = { borderRadius: nativeDefault.modules.mobile.QUEST_DOCK_BORDER_RADIUS, overflow: "hidden", padding: 8, paddingRight: 16 };

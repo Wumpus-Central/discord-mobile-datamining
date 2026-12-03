@@ -1,29 +1,29 @@
-// === Module 14591: CodedLinks ===
+// === Module 14626: CodedLinks ===
 
-// Module 14591 (CodedLinks)
+// Module 14626 (CodedLinks)
 import GlobalUtils from "GlobalUtils" /* 1256 */;
-import CodedLink from "CodedLink" /* 5771 */;
-import storefrontCodedLink from "storefrontCodedLink" /* 5791 */;
-import conjureProjectLink from "conjureProjectLink" /* 5792 */;
-import ExperimentEmbed from "ExperimentEmbed" /* 12135 */;
-import createAppMessageEmbed from "createAppMessageEmbed" /* 12690 */;
-import ApplicationCodedLink from "ApplicationCodedLink" /* 14592 */;
-import createActivityMessageEmbed from "createActivityMessageEmbed" /* 14593 */;
-import InviteEmbed from "InviteEmbed" /* 14598 */;
-import GuildScheduledEventEmbed from "GuildScheduledEventEmbed" /* 14606 */;
-import EmbeddedActivityInviteEmbed from "EmbeddedActivityInviteEmbed" /* 14609 */;
-import GuildTemplateEmbed from "GuildTemplateEmbed" /* 14612 */;
-import BuildOverrideEmbed from "BuildOverrideEmbed" /* 14614 */;
-import VoiceChannelLinkEmbed from "VoiceChannelLinkEmbed" /* 14616 */;
-import createSocialLayerStorefrontMultiSkuEmbed from "createSocialLayerStorefrontMultiSkuEmbed" /* 14617 */;
-import createSocialLayerStorefrontProductDetailsEmbed from "createSocialLayerStorefrontProductDetailsEmbed" /* 14620 */;
-import QuestEmbed from "QuestEmbed" /* 14621 */;
-import UserProfileEmbed from "UserProfileEmbed" /* 14623 */;
-import createConjureProjectLinkEmbedDefault from "createConjureProjectLinkEmbed" /* 14624 */;
-import GameOrganizationInviteEmbed from "GameOrganizationInviteEmbed" /* 14625 */;
+import CodedLink from "CodedLink" /* 5773 */;
+import storefrontCodedLink from "storefrontCodedLink" /* 5793 */;
+import conjureProjectLink from "conjureProjectLink" /* 5794 */;
+import ExperimentEmbed from "ExperimentEmbed" /* 12127 */;
+import createAppMessageEmbed from "createAppMessageEmbed" /* 12683 */;
+import ApplicationCodedLink from "ApplicationCodedLink" /* 14627 */;
+import createActivityMessageEmbed from "createActivityMessageEmbed" /* 14628 */;
+import InviteEmbed from "InviteEmbed" /* 14633 */;
+import GuildScheduledEventEmbed from "GuildScheduledEventEmbed" /* 14641 */;
+import EmbeddedActivityInviteEmbed from "EmbeddedActivityInviteEmbed" /* 14644 */;
+import GuildTemplateEmbed from "GuildTemplateEmbed" /* 14647 */;
+import BuildOverrideEmbed from "BuildOverrideEmbed" /* 14649 */;
+import VoiceChannelLinkEmbed from "VoiceChannelLinkEmbed" /* 14651 */;
+import createSocialLayerStorefrontMultiSkuEmbed from "createSocialLayerStorefrontMultiSkuEmbed" /* 14652 */;
+import createSocialLayerStorefrontProductDetailsEmbed from "createSocialLayerStorefrontProductDetailsEmbed" /* 14655 */;
+import QuestEmbed from "QuestEmbed" /* 14656 */;
+import UserProfileEmbed from "UserProfileEmbed" /* 14658 */;
+import createConjureProjectLinkEmbedDefault from "createConjureProjectLinkEmbed" /* 14659 */;
+import GameOrganizationInviteEmbed from "GameOrganizationInviteEmbed" /* 14660 */;
 import _slicedToArray from "module_32" /* 32 */;
-import LurkingStore from "LurkingStore" /* 5084 */;
-import GuildStore from "GuildStore" /* 5022 */;
+import LurkingStore from "LurkingStore" /* 5087 */;
+import GuildStore from "GuildStore" /* 5025 */;
 import UserStore from "UserStore" /* 1388 */;
 
 require = fn;
@@ -47,7 +47,7 @@ export function createCodedLinkEmbeds(message, message2, channel, forcedTheme) {
               if (null == applicationCodedLinkData) {
                 return null;
               } else {
-                const obj2 = { appId: applicationCodedLinkData.applicationId, channel: tmp45, message, theme };
+                const obj2 = { appId: applicationCodedLinkData.applicationId, channel: tmp46, message, theme };
                 const appLinkGateResult = createAppMessageEmbed.getAppLinkGateResult(obj2);
                 if ("unavailable" === appLinkGateResult.state) {
                   return null;
@@ -98,11 +98,11 @@ export function createCodedLinkEmbeds(message, message2, channel, forcedTheme) {
             isStaffResult = isStaffPersonalResult;
           }
           if (!isStaffResult) {
-            let tmp37 = null != GuildStore.getGuild("943265993613008967");
-            if (tmp37) {
-              tmp37 = !LurkingStore.isLurking("943265993613008967");
+            let tmp38 = null != GuildStore.getGuild("943265993613008967");
+            if (tmp38) {
+              tmp38 = !LurkingStore.isLurking("943265993613008967");
             }
-            isStaffResult = tmp37;
+            isStaffResult = tmp38;
           }
           let buildOverrideEmbed = null;
           if (isStaffResult) {
@@ -158,7 +158,7 @@ export function createCodedLinkEmbeds(message, message2, channel, forcedTheme) {
                                 id = null;
                               }
                               obj7.channelId = id;
-                              return tmp8(code, result, theme, obj7);
+                              return tmp8(code, result, theme, obj7, message.id);
                             } else if (CodedLink.CodedLinkType.GAME_ORGANIZATION_INVITE === type) {
                               let gameOrganizationInviteEmbed = null;
                               if (tmpResult39.getLinkedGameOrgInvitesEnabled("mobile_coded_link_embed")) {

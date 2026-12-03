@@ -1,6 +1,6 @@
-// === Module 19591: VoicePanelPIPConstants ===
+// === Module 19959: VoicePanelPIPConstants ===
 
-// Module 19591 (VoicePanelPIPConstants)
+// Module 19959 (VoicePanelPIPConstants)
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/voice_panel/native/pip/VoicePanelPIPConstants.tsx");

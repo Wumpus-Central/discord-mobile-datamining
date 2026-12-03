@@ -1,13 +1,13 @@
-// === Module 20121: AssetChooser ===
+// === Module 20491: AssetChooser ===
 
-// Module 20121 (AssetChooser)
+// Module 20491 (AssetChooser)
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1112 */;
 import native from "native" /* 1187 */;
-import FastImageDefault from "FastImage" /* 5864 */;
-import Pressables from "Pressables" /* 6765 */;
-import AssetChooserGradientImage from "AssetChooserGradientImage" /* 20122 */;
-import _modDef20125 from "module_20125" /* 20125 */;
+import FastImageDefault from "FastImage" /* 5866 */;
+import Pressables from "Pressables" /* 6768 */;
+import AssetChooserGradientImage from "AssetChooserGradientImage" /* 20492 */;
+import _modDef20495 from "module_20495" /* 20495 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import noop from "module_19" /* 19 */;
 
@@ -17,7 +17,7 @@ get_ActivityIndicator = fn(17);
 const UPLOAD_MEDIUM_SIZE = fn(1071).UPLOAD_MEDIUM_SIZE;
 const jsxProd = fn(21);
 ({ jsx: metroImportDefault, jsxs: closure_8, Fragment: closure_9 } = jsxProd);
-const createStyles = fn(5151);
+const createStyles = fn(5154);
 let obj2 = { assetWrapper: { width: "100%", alignItems: "center" }, asset: null, assetImage: null, uploadIconWrapper: null, uploadIcon: null, remove: null };
 let size = { width: "100%", height: 192, borderRadius: nativeDefault.radii.xs, overflow: "hidden", backgroundColor: nativeDefault.colors.BACKGROUND_BASE_LOW };
 obj2.asset = size;
@@ -48,7 +48,7 @@ class AssetChooser extends PureComponent {
           const obj2 = { value, done: true };
           return obj2;
         } else {
-          return { value: "JSON", done: "JSON" };
+          return { value: "JSON", done: null };
         }
       } else {
         try {
@@ -95,7 +95,7 @@ class AssetChooser extends PureComponent {
               }
             }
             c3 = 3;
-            return { value: "JSON", done: "JSON" };
+            return { value: "JSON", done: null };
           }
         } catch (tmp17) {
           c3 = tmp;
@@ -146,7 +146,7 @@ prototype["render"] = function render() {
   let tmp5Result3 = null;
   if (!disabled) {
     const obj5 = { style: tmp.uploadIconWrapper, children: null };
-    const obj6 = { style: tmp.uploadIcon, source: _modDef20125 };
+    const obj6 = { style: tmp.uploadIcon, source: _modDef20495 };
     obj5.children = metroImportDefault(FastImageDefault, obj6);
     tmp5Result3 = metroImportDefault(React4, obj5);
   }
@@ -169,7 +169,7 @@ prototype["render"] = function render() {
   children[1] = tmp5Result4;
   return React5(React6, { children });
 };
-AssetChooser.contextType = fn(5212).ThemeContext;
+AssetChooser.contextType = fn(5215).ThemeContext;
 size = fn(2);
 const result = size.fileFinishedImporting("modules/guild_settings/native/AssetChooser.tsx");
 

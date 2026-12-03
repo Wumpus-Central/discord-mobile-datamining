@@ -1,17 +1,17 @@
-// === Module 10882: EmojiPickerListRow ===
+// === Module 10886: EmojiPickerListRow ===
 
-// Module 10882 (EmojiPickerListRow)
+// Module 10886 (EmojiPickerListRow)
 import nativeDefault from "native" /* 575 */;
 import _modDef671 from "module_671" /* 671 */;
 import native from "native" /* 1187 */;
 import PlatformUtils2 from "PlatformUtils" /* 1380 */;
-import shared from "shared" /* 5158 */;
-import FastImageDefault from "FastImage" /* 5864 */;
-import LockIcon from "LockIcon" /* 6720 */;
-import Pressables from "Pressables" /* 6765 */;
-import _modDef7534 from "module_7534" /* 7534 */;
-import getEmojiItemUrlDefault from "getEmojiItemUrl" /* 10883 */;
-import EmojiPickerListRowViewDefault from "EmojiPickerListRowView" /* 10884 */;
+import shared from "shared" /* 5161 */;
+import FastImageDefault from "FastImage" /* 5866 */;
+import LockIcon from "LockIcon" /* 6723 */;
+import Pressables from "Pressables" /* 6768 */;
+import _modDef7537 from "module_7537" /* 7537 */;
+import getEmojiItemUrlDefault from "getEmojiItemUrl" /* 10887 */;
+import EmojiPickerListRowViewDefault from "EmojiPickerListRowView" /* 10888 */;
 import noop from "module_19" /* 19 */;
 import ThemeStore from "ThemeStore" /* 1192 */;
 
@@ -92,12 +92,12 @@ class EmojiItem {
 }
 get_ActivityIndicator = fn(17);
 ({ View: c3, StyleSheet } = get_ActivityIndicator);
-const EmojiPickerListConstants = fn(10864);
+const EmojiPickerListConstants = fn(10868);
 const IMAGE_SIZE = EmojiPickerListConstants.IMAGE_SIZE;
 const PADDING_VERTICAL = fn(1228).PADDING_VERTICAL;
 const jsxProd = fn(21);
 ({ jsx: metroImportDefault, jsxs: closure_8 } = jsxProd);
-const createStyles = fn(5151);
+const createStyles = fn(5154);
 let obj = { image: { height: IMAGE_SIZE, width: IMAGE_SIZE }, surrogatesFrame: { height: IMAGE_SIZE, width: IMAGE_SIZE, alignItems: "center", justifyContent: "center" }, disabledOverlay: { borderRadius: nativeDefault.radii.sm, overflow: "hidden" }, surrogates: null, row: null, lockContainer: null, lock: null };
 const PlatformUtils = fn(1380);
 let num = 28;

@@ -1,6 +1,6 @@
-// === Module 19819: IdGenerator ===
+// === Module 20187: IdGenerator ===
 
-// Module 19819 (IdGenerator)
+// Module 20187 (IdGenerator)
 import discord_common_IdGenerator from "discord_common/IdGenerator" /* 1267 */;
 import size from "module_2" /* 2 */;
 

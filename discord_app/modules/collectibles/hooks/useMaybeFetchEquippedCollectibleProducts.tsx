@@ -1,17 +1,17 @@
-// === Module 15383: useMaybeFetchEquippedCollectibleProducts ===
+// === Module 13719: useMaybeFetchEquippedCollectibleProducts ===
 
-// Module 15383 (useMaybeFetchEquippedCollectibleProducts)
-import StorefrontProductActionCreators from "StorefrontProductActionCreators" /* 9469 */;
+// Module 13719 (useMaybeFetchEquippedCollectibleProducts)
+import StorefrontProductActionCreators from "StorefrontProductActionCreators" /* 9472 */;
 import noop from "module_19" /* 19 */;
 import UserStore from "UserStore" /* 1388 */;
 
 require = fn;
-function useEquippedCollectibleSkuIds(id, guildId) {
-  _require = id;
+function useEquippedCollectibleSkuIds(currentUserId, guildId) {
+  _require = currentUserId;
   items = [skuId3];
-  const items1 = [id];
+  const items1 = [currentUserId];
   const stateFromStores = require("initialize").useStateFromStores(items, () => UserStore.getUser(closure_0), items1);
-  const tmp2 = skuId(skuId1[3])(id, guildId);
+  const tmp2 = skuId(skuId1[3])(currentUserId, guildId);
   const obj = require("initialize");
   const avatarDecoration = require("useAvatarDecoration").useAvatarDecoration(stateFromStores, guildId);
   const obj2 = require("useAvatarDecoration");
@@ -47,9 +47,9 @@ function useEquippedCollectibleSkuIds(id, guildId) {
 const size = fn(2);
 let result = size.fileFinishedImporting("modules/collectibles/hooks/useMaybeFetchEquippedCollectibleProducts.tsx");
 
-export default function useMaybeFetchEquippedCollectibleProducts(id, guildId, arg2) {
+export default function useMaybeFetchEquippedCollectibleProducts(currentUserId, guildId, arg2) {
   closure_0 = arg2;
-  let tmp = useEquippedCollectibleSkuIds(id, guildId);
+  let tmp = useEquippedCollectibleSkuIds(currentUserId, guildId);
   const skuIds = tmp;
   items = [arg2, tmp];
   const effect = noop.useEffect(() => {

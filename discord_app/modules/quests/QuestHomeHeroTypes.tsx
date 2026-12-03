@@ -1,11 +1,10 @@
-// === Module 9757: QuestHomeHeroTypes ===
+// === Module 9759: QuestHomeHeroTypes ===
 
-// Module 9757 (QuestHomeHeroTypes)
+// Module 9759 (QuestHomeHeroTypes)
 import SentryUtilsDefault from "SentryUtils" /* 1243 */;
-import QuestServerUtils from "QuestServerUtils" /* 9597 */;
-import AssetUtils from "AssetUtils" /* 9738 */;
-import QuestSeriesExperiment2 from "QuestSeriesExperiment" /* 9758 */;
-import QuestHomeHeroCta from "QuestHomeHeroCta" /* 9759 */;
+import QuestServerUtils from "QuestServerUtils" /* 9599 */;
+import AssetUtils from "AssetUtils" /* 9740 */;
+import QuestHomeHeroCta from "QuestHomeHeroCta" /* 9760 */;
 import size from "module_2" /* 2 */;
 
 function questSeriesFromServer(quest_series) {
@@ -27,7 +26,6 @@ const result = size.fileFinishedImporting("modules/quests/QuestHomeHeroTypes.tsx
 
 export function questHomeHeroFromServer(creative_content) {
   creative_content = creative_content.creative_content;
-  const QuestSeriesExperiment = QuestSeriesExperiment2.QuestSeriesExperiment;
   const obj = { id: creative_content.id, labelTitle: creative_content.label_title, labelSubtitle: creative_content.label_subtitle, heroImage: AssetUtils.resolveAdCreativeCdnUrl(creative_content.hero_image), heroVideo: null, sponsorImage: null, cta: null, questIds: null, questHomeEntrypoint: null, shelfImage: null, shelfVideo: null, features: null, questSeries: null, startsAt: null, endsAt: null };
   obj.heroVideo = AssetUtils.resolveOptionalAdCreativeCdnUrl(creative_content.hero_video);
   obj.sponsorImage = AssetUtils.resolveOptionalAdCreativeCdnUrl(creative_content.sponsor_image);
@@ -55,10 +53,8 @@ export function questHomeHeroFromServer(creative_content) {
   }
   obj.features = features;
   let tmp4;
-  if (QuestSeriesExperiment.getConfig({ location: "quest_home_hero" }).enabled) {
-    if (null != creative_content.quest_series) {
-      tmp4 = questSeriesFromServer(creative_content.quest_series);
-    }
+  if (null != creative_content.quest_series) {
+    tmp4 = questSeriesFromServer(creative_content.quest_series);
   }
   obj.questSeries = tmp4;
   ({ starts_at: obj.startsAt, ends_at: obj.endsAt } = creative_content);

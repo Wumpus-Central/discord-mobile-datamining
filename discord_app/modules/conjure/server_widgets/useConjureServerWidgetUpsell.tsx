@@ -1,12 +1,13 @@
-// === Module 15518: useConjureServerWidgetUpsell ===
+// === Module 15570: useConjureServerWidgetUpsell ===
 
-// Module 15518 (useConjureServerWidgetUpsell)
+// Module 15570 (useConjureServerWidgetUpsell)
 import Storage3 from "Storage" /* 510 */;
-import useConjureServerWidgetOffersDefault from "useConjureServerWidgetOffers" /* 15520 */;
+import useConjureServerWidgetOffersDefault from "useConjureServerWidgetOffers" /* 15572 */;
+import useIsWidgetLimitReachedDefault from "useIsWidgetLimitReached" /* 15578 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
-import GuildStore from "GuildStore" /* 5022 */;
-import ConjureServerWidgetStore from "ConjureServerWidgetStore" /* 15519 */;
+import GuildStore from "GuildStore" /* 5025 */;
+import ConjureServerWidgetStore from "ConjureServerWidgetStore" /* 15571 */;
 
 const require = globalThis.__r;
 
@@ -18,6 +19,7 @@ let result = size.fileFinishedImporting("modules/conjure/server_widgets/useConju
 export function useConjureServerWidgetUpsellOffer(userId) {
   closure_0 = userId;
   const arr = useConjureServerWidgetOffersDefault();
+  const tmp = useIsWidgetLimitReachedDefault();
   [importDefault, dependencyMap] = guildId(noop.useState(() => {
     const Storage = Storage3.Storage;
     value = Storage.get(conjureServerWidgetUpsellDismissals);
@@ -39,15 +41,18 @@ export function useConjureServerWidgetUpsellOffer(userId) {
     const first = found.widgets[0];
   }
   items = [userId, guildId];
-  let tmp6 = null;
-  if (null != guildId) {
-    tmp6 = null;
-    if (null != first) {
-      let obj = { guildId, widget: first, dismiss: tmp5 };
-      tmp6 = obj;
+  let tmp7 = null;
+  if (!tmp) {
+    tmp7 = null;
+    if (null != guildId) {
+      tmp7 = null;
+      if (null != first) {
+        let obj = { guildId, widget: first, dismiss: tmp6 };
+        tmp7 = obj;
+      }
     }
   }
-  return tmp6;
+  return tmp7;
 }
 export function useConjureServerWidgetUpsellDetails(userId, widget, guildId) {
   _require = guildId;
@@ -69,7 +74,7 @@ export function useConjureServerWidgetUpsellDetails(userId, widget, guildId) {
   }, items2);
   const obj3 = require("initialize");
   const messageAuthorUser = require("conjureMessageAuthors").useMessageAuthorUser(stateFromStores1);
-  const tmp5 = applicationId(14762)(userId, applicationId);
+  const tmp5 = applicationId(14805)(userId, applicationId);
   dependencyMap = tmp5;
   [][0] = tmp5;
   let tmp7 = null;

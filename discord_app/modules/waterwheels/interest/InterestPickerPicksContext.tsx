@@ -1,10 +1,10 @@
-// === Module 20015: InterestPickerPicksContext ===
+// === Module 20385: InterestPickerPicksContext ===
 
-// Module 20015 (InterestPickerPicksContext)
+// Module 20385 (InterestPickerPicksContext)
 import _modDef38 from "module_38" /* 38 */;
-import InterestPickerActionCreators from "InterestPickerActionCreators" /* 18222 */;
+import InterestPickerActionCreators from "InterestPickerActionCreators" /* 18271 */;
 import noop from "module_19" /* 19 */;
-import InterestPickerSessionStore from "InterestPickerSessionStore" /* 8884 */;
+import InterestPickerSessionStore from "InterestPickerSessionStore" /* 8887 */;
 
 require = fn;
 const jsx = fn(21).jsx;
@@ -13,8 +13,8 @@ const value = {
   getPicks() {
     return InterestPickerSessionStore.getPicks();
   },
-  setPicks(gameIds) {
-    return InterestPickerActionCreators.setInterestPickerPicks(gameIds);
+  setPicks(items) {
+    return InterestPickerActionCreators.setInterestPickerPicks(items);
   }
 };
 const size = fn(2);

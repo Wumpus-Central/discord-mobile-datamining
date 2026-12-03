@@ -1,9 +1,9 @@
-// === Module 17032: GuildRoleSubscriptionEmojiGallery ===
+// === Module 17089: GuildRoleSubscriptionEmojiGallery ===
 
-// Module 17032 (GuildRoleSubscriptionEmojiGallery)
-import Stack_Stack from "Stack/Stack" /* 5669 */;
-import chunkDefault from "chunk" /* 10921 */;
-import EmojiIconDefault from "EmojiIcon" /* 17033 */;
+// Module 17089 (GuildRoleSubscriptionEmojiGallery)
+import Stack_Stack from "Stack/Stack" /* 5671 */;
+import chunkDefault from "chunk" /* 10925 */;
+import EmojiIconDefault from "EmojiIcon" /* 17090 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;

@@ -1,15 +1,15 @@
-// === Module 8570: InteractionUtils ===
+// === Module 8573: InteractionUtils ===
 
-// Module 8570 (InteractionUtils)
+// Module 8573 (InteractionUtils)
 import SnowflakeUtilsDefault from "SnowflakeUtils" /* 11 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
-import Server from "Server" /* 2120 */;
-import InteractionTypes from "InteractionTypes" /* 6083 */;
-import InteractionActionCreators from "InteractionActionCreators" /* 8571 */;
-import SkemaUtils from "SkemaUtils" /* 8572 */;
+import Server from "Server" /* 2121 */;
+import InteractionTypes from "InteractionTypes" /* 6085 */;
+import InteractionActionCreators from "InteractionActionCreators" /* 8574 */;
+import SkemaUtils from "SkemaUtils" /* 8575 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
-import InteractionStore from "InteractionStore" /* 8324 */;
+import InteractionStore from "InteractionStore" /* 8328 */;
 
 require = fn;
 let closure_10 = async function _executeMessageComponentInteraction(arg0) {
@@ -34,7 +34,7 @@ let closure_10 = async function _executeMessageComponentInteraction(arg0) {
   } else if (2 === tmp7) {
     c3 = 0;
     c5 = 3;
-    return { value: "JSON", done: "JSON" };
+    return { value: "JSON", done: null };
   } else if (3 === tmp7) {
     if (arg0 === 1) {
       c5 = 3;
@@ -350,4 +350,4 @@ export function canRetryInteractionData(interactionData) {
   }
   return true;
 }
-export const interactionCallbackErrorReason = fn(6081).interactionCallbackErrorReason;
+export const interactionCallbackErrorReason = fn(6083).interactionCallbackErrorReason;

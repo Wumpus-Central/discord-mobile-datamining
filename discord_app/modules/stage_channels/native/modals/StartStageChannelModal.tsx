@@ -1,24 +1,24 @@
-// === Module 14358: StartStageChannelModal ===
+// === Module 14395: StartStageChannelModal ===
 
-// Module 14358 (StartStageChannelModal)
+// Module 14395 (StartStageChannelModal)
 import initialize from "initialize" /* 504 */;
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1112 */;
 import native from "native" /* 1187 */;
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1257 */;
-import KeyboardManagerUtilsAll from "KeyboardManagerUtils" /* 2021 */;
-import Text_Text from "Text/Text" /* 5670 */;
-import ModalActionCreatorsDefault from "ModalActionCreators" /* 5717 */;
-import GuildIcon from "GuildIcon" /* 6609 */;
-import Pressables from "Pressables" /* 6765 */;
-import _modDef7358 from "module_7358" /* 7358 */;
-import HotspotStore2 from "HotspotStore" /* 7622 */;
-import Form from "Form" /* 8143 */;
-import StageSparkleDefault from "StageSparkle" /* 9180 */;
+import KeyboardManagerUtilsAll from "KeyboardManagerUtils" /* 2022 */;
+import Text_Text from "Text/Text" /* 5672 */;
+import ModalActionCreatorsDefault from "ModalActionCreators" /* 5719 */;
+import GuildIcon from "GuildIcon" /* 6611 */;
+import Pressables from "Pressables" /* 6768 */;
+import _modDef7361 from "module_7361" /* 7361 */;
+import HotspotStore2 from "HotspotStore" /* 7625 */;
+import Form from "Form" /* 8147 */;
+import StageSparkleDefault from "StageSparkle" /* 9183 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
-import StageInstanceStore from "StageInstanceStore" /* 5005 */;
+import StageInstanceStore from "StageInstanceStore" /* 5008 */;
 
 const require = globalThis.__r;
 const GuildIconDefault = GuildIcon;
@@ -38,7 +38,7 @@ function NavigationBar(guild) {
     const intl = util.intl;
     obj2.accessibilityLabel = intl.string(util.t.cpT0Cq);
     obj2.onPress = closeModal;
-    const obj3 = { source: _modDef7358 };
+    const obj3 = { source: _modDef7361 };
     obj2.children = gesture(native.Icon, obj3);
     obj.children = gesture(Pressables.PressableOpacity, obj2);
     tmp2 = gesture(metroImportDefault, obj);
@@ -99,13 +99,13 @@ class NotificationToggle {
 }
 get_ActivityIndicator = fn(17);
 ({ View: metroImportDefault, ScrollView: closure_8 } = get_ActivityIndicator);
-const StageChannelsConstants = fn(5983);
+const StageChannelsConstants = fn(5985);
 ({ MAX_STAGE_TOPIC_LENGTH: closure_10, START_STAGE_CHANNEL_EVENT_MODAL_KEY: closure_11 } = StageChannelsConstants);
 const AnalyticEvents = fn(1071).AnalyticEvents;
-let constants = fn(5006).GuildScheduledEventPrivacyLevel;
+let constants = fn(5009).GuildScheduledEventPrivacyLevel;
 const jsxProd = fn(21);
 ({ jsx: closure_14, jsxs: closure_15 } = jsxProd);
-const createStyles = fn(5151);
+const createStyles = fn(5154);
 let obj2 = { keyboardAwareView: { flex: 1 }, closeButtonContainer: { right: 10 }, container: { flex: 1, backgroundColor: nativeDefault.colors.BACKGROUND_BASE_LOW }, contentContainer: { paddingHorizontal: 16 }, contentTopSpacing: { paddingTop: 16 }, header: { alignItems: "center", paddingBottom: 24 }, headerTitle: { marginTop: 16, marginBottom: 8 }, headerSubtitle: { textAlign: "center" }, textInput: null, startButton: null, error: null, optionExplanation: null, guildIcon: null, label: null, pill: null, pillLabel: null, notificationToggle: null, ageVerificationNotice: null };
 let obj3 = { flex: 1, backgroundColor: nativeDefault.colors.BACKGROUND_BASE_LOW };
 obj2.textInput = { padding: 12, width: "100%", borderRadius: nativeDefault.radii.xs, backgroundColor: nativeDefault.colors.BACKGROUND_BASE_LOWEST, marginBottom: 16 };
@@ -153,7 +153,7 @@ export default function StartStageChannelModal(arg0) {
         const obj3 = { value, done: true };
         return obj3;
       } else {
-        return { value: "JSON", done: "JSON" };
+        return { value: "JSON", done: null };
       }
     } else {
       try {
@@ -174,21 +174,21 @@ export default function StartStageChannelModal(arg0) {
               if (null != first2) {
                 React5(true);
                 StageInstanceStore(null);
-                const result = tmp66(2021).dismissGlobalKeyboard();
+                const result = tmp66(2022).dismissGlobalKeyboard();
                 dependencyMap = 1;
                 if (null != memo) {
                   c4 = 3;
                   c5 = 1;
-                  const obj8 = { value: tmp66(7905).editStage(channel, first1, first2), done: false };
+                  const obj8 = { value: tmp66(7909).editStage(channel, first1, first2), done: false };
                   return obj8;
                 } else {
-                  obj5 = tmp66(7905);
+                  obj5 = tmp66(7909);
                   c4 = 2;
                   c5 = 1;
                   const obj9 = { value: obj5.startStage(channel, first1, first2, first3), done: false };
                   return obj9;
                 }
-                const obj4 = tmp66(2021);
+                const obj4 = tmp66(2022);
               }
             }
           }
@@ -196,7 +196,7 @@ export default function StartStageChannelModal(arg0) {
           if (1 === tmp7) {
             dependencyMap = 0;
             closure_128_1 = tmp66;
-            const aPIError = new closure_0(5823).APIError(closure_128_1);
+            const aPIError = new closure_0(5825).APIError(closure_128_1);
             closure_128_0 = aPIError;
             closure_129_9(closure_128_0);
             closure_129_8(false);
@@ -211,8 +211,8 @@ export default function StartStageChannelModal(arg0) {
                   tmp8 = closure_129_13;
                 }
                 if (tmp8) {
-                  tmp66(7625).hideHotspot(closure_0(7622).HotspotLocations.LIVE_STAGE_NOTIFICATION_BADGE);
-                  const obj2 = tmp66(7625);
+                  tmp66(7628).hideHotspot(closure_0(7625).HotspotLocations.LIVE_STAGE_NOTIFICATION_BADGE);
+                  const obj2 = tmp66(7628);
                 }
               }
             } else if (arg0 === 1) {
@@ -260,7 +260,7 @@ export default function StartStageChannelModal(arg0) {
       const tmp = c16();
       const intl = require("util").intl;
       obj.accessibilityLabel = intl.string(require("util").t.cpT0Cq);
-      obj.source = require("module_7358");
+      obj.source = require("module_7361");
       obj.onPress = onPress;
       return obj5(require("TouchableHitBox"), obj);
     }

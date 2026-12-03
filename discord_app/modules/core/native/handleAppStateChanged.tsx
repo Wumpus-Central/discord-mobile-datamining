@@ -1,17 +1,17 @@
-// === Module 20638: handleAppStateChanged ===
+// === Module 21008: handleAppStateChanged ===
 
-// Module 20638 (handleAppStateChanged)
+// Module 21008 (handleAppStateChanged)
 import LoggerDefault from "Logger" /* 3 */;
 import TTITrackerDefault from "TTITracker" /* 9 */;
 import AppStartPerformanceDefault from "AppStartPerformance" /* 10 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1257 */;
-import ThemeActionCreators from "ThemeActionCreators" /* 5211 */;
-import RTCConnectionStore from "RTCConnectionStore" /* 5361 */;
-import TTIAnalyticsUtils from "TTIAnalyticsUtils" /* 9646 */;
-import BundleUpdaterActionCreatorsDefault from "BundleUpdaterActionCreators" /* 20637 */;
+import ThemeActionCreators from "ThemeActionCreators" /* 5214 */;
+import RTCConnectionStore from "RTCConnectionStore" /* 5364 */;
+import TTIAnalyticsUtils from "TTIAnalyticsUtils" /* 9648 */;
+import BundleUpdaterActionCreatorsDefault from "BundleUpdaterActionCreators" /* 21007 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
-import AppStateStore from "AppStateStore" /* 2121 */;
+import AppStateStore from "AppStateStore" /* 2122 */;
 
 require = fn;
 const Constants = fn(1071);

@@ -1,6 +1,6 @@
-// === Module 1630: ChatInputFocused ===
+// === Module 1631: ChatInputFocused ===
 
-// Module 1630 (ChatInputFocused)
+// Module 1631 (ChatInputFocused)
 import size from "module_2" /* 2 */;
 
 let global = false;

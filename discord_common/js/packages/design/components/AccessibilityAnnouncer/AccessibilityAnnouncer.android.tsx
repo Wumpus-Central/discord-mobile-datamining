@@ -1,8 +1,8 @@
-// === Module 5160: AccessibilityAnnouncer ===
+// === Module 5163: AccessibilityAnnouncer ===
 
-// Module 5160 (AccessibilityAnnouncer)
+// Module 5163 (AccessibilityAnnouncer)
 import _mod17 from "module_17" /* 17 */;
-import AccessibilityAnnouncerLiveRegion from "AccessibilityAnnouncerLiveRegion" /* 5161 */;
+import AccessibilityAnnouncerLiveRegion from "AccessibilityAnnouncerLiveRegion" /* 5164 */;
 import size from "module_2" /* 2 */;
 
 const AccessibilityInfo = _mod17.AccessibilityInfo;

@@ -1,11 +1,11 @@
-// === Module 19698: useTapGestures ===
+// === Module 20066: useTapGestures ===
 
-// Module 19698 (useTapGestures)
-import _mod1709 from "module_1709" /* 1709 */;
-import HapticUtils from "HapticUtils" /* 5581 */;
-import spring_spring from "spring/spring" /* 5681 */;
-import timing_timing from "timing/timing" /* 5696 */;
-import LegacyBaseButton from "LegacyBaseButton" /* 6923 */;
+// Module 20066 (useTapGestures)
+import _mod1710 from "module_1710" /* 1710 */;
+import HapticUtils from "HapticUtils" /* 5583 */;
+import spring_spring from "spring/spring" /* 5683 */;
+import timing_timing from "timing/timing" /* 5698 */;
+import LegacyBaseButton from "LegacyBaseButton" /* 6926 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
@@ -20,7 +20,7 @@ let result = size.fileFinishedImporting("modules/voice_panel/native/hooks/useTap
 
 export default function useTapGestures(onSingleTap) {
   let current = onSingleTap;
-  isFocusedVideoZoomed = noop.useContext(isFocusedVideoZoomed(11423)).isFocusedVideoZoomed;
+  isFocusedVideoZoomed = noop.useContext(isFocusedVideoZoomed(11427)).isFocusedVideoZoomed;
   dependencyMap = noop.useRef(onSingleTap);
   noop = tmp;
   closure_4 = tmp2;
@@ -75,7 +75,7 @@ export default function useTapGestures(onSingleTap) {
     useTapGesturesTsx1.__workletHash = 2872964709820;
     useTapGesturesTsx1.__initData = tmp5;
     const numberOfTapsResult = Gesture2.Tap().enabled(tmp4).maxDistance(30).numberOfTaps(2);
-    const items2 = [closure_5, _mod1709.scheduleOnRN, handleEvent];
+    const items2 = [closure_5, _mod1710.scheduleOnRN, handleEvent];
     c0 = undefined;
     c1 = undefined;
     [tmp7, tmp8, tmp9] = items2;
@@ -95,7 +95,7 @@ export default function useTapGestures(onSingleTap) {
     }
     const TapResult1 = Gesture3.Tap();
     const enabledResult1 = Gesture3.Tap().enabled(tmp11);
-    const items4 = [closure_6, _mod1709.scheduleOnRN, handleEvent];
+    const items4 = [closure_6, _mod1710.scheduleOnRN, handleEvent];
     c0 = undefined;
     c1 = undefined;
     [tmp12, tmp13, tmp14] = items4;
@@ -139,7 +139,7 @@ export default function useTapGestures(onSingleTap) {
     useTapGesturesTsx5.__workletHash = 13921288921257;
     useTapGesturesTsx5.__initData = tmp21;
     const onBeginResult = Gesture4.LongPress().enabled(tmp3).minDuration(500).onBegin(useTapGesturesTsx4);
-    const items10 = [closure_9, _mod1709.scheduleOnRN, HapticUtils.triggerHapticFeedback, HapticUtils.HapticFeedbackTypes, handleEvent];
+    const items10 = [closure_9, _mod1710.scheduleOnRN, HapticUtils.triggerHapticFeedback, HapticUtils.HapticFeedbackTypes, handleEvent];
     c0 = undefined;
     c1 = undefined;
     c2 = undefined;

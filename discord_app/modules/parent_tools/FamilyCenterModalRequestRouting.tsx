@@ -1,8 +1,8 @@
-// === Module 12339: FamilyCenterModalRequestRouting ===
+// === Module 12331: FamilyCenterModalRequestRouting ===
 
-// Module 12339 (FamilyCenterModalRequestRouting)
-import FamilyCenterActionCreatorsDefault from "FamilyCenterActionCreators" /* 8237 */;
-import FamilyCenterUtils from "FamilyCenterUtils" /* 8299 */;
+// Module 12331 (FamilyCenterModalRequestRouting)
+import FamilyCenterActionCreatorsDefault from "FamilyCenterActionCreators" /* 8241 */;
+import FamilyCenterUtils from "FamilyCenterUtils" /* 8303 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 
 require = fn;
@@ -50,7 +50,7 @@ let closure_9 = async function _resolveConnectionPrereqTarget(arg0) {
       const obj2 = { value, done: true };
       return obj2;
     } else {
-      return { value: "JSON", done: "JSON" };
+      return { value: "JSON", done: null };
     }
   } else {
     try {
@@ -105,7 +105,7 @@ let closure_9 = async function _resolveConnectionPrereqTarget(arg0) {
     }
   }
 };
-const FamilyCenterConstants = fn(8236);
+const FamilyCenterConstants = fn(8240);
 let closure_4 = FamilyCenterConstants.FAMILY_CENTER_INVALID_LINK_CODE_ERROR_CODE;
 const frozen = Object.freeze({ PREREQ_LOADING: "PREREQ_LOADING", CONFIRM_AGE: "CONFIRM_AGE", VERIFYING: "VERIFYING", REQUEST: "REQUEST", SENT: "SENT", ERROR: "ERROR", INVALID_CODE: "INVALID_CODE", MUST_BE_ADULT: "MUST_BE_ADULT" });
 let obj = { section: frozen.ERROR, params: { failureCode: FamilyCenterConstants.FamilyCenterFailureCode.GENERIC_ERROR } };

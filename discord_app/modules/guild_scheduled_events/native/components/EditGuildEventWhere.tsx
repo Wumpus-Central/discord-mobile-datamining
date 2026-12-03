@@ -1,26 +1,26 @@
-// === Module 9079: EditGuildEventWhere ===
+// === Module 9082: EditGuildEventWhere ===
 
-// Module 9079 (EditGuildEventWhere)
-import KeyboardManagerUtilsAll from "KeyboardManagerUtils" /* 2021 */;
-import _modDef2171 from "module_2171" /* 2171 */;
-import EditGuildEventUtils from "EditGuildEventUtils" /* 9043 */;
-import GuildSettingsActionCreatorsDefault from "GuildSettingsActionCreators" /* 9135 */;
+// Module 9082 (EditGuildEventWhere)
+import KeyboardManagerUtilsAll from "KeyboardManagerUtils" /* 2022 */;
+import _modDef2172 from "module_2172" /* 2172 */;
+import EditGuildEventUtils from "EditGuildEventUtils" /* 9046 */;
+import GuildSettingsActionCreatorsDefault from "GuildSettingsActionCreators" /* 9138 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
-import ChannelStore from "ChannelStore" /* 5000 */;
-import PermissionStore from "PermissionStore" /* 5083 */;
+import ChannelStore from "ChannelStore" /* 5003 */;
+import PermissionStore from "PermissionStore" /* 5086 */;
 
 const require = globalThis.__r;
 
 require = fn;
-let closure_8 = fn(5780).isGuildScheduledEventActive;
-const GuildScheduledEventsConstants = fn(5006);
+let closure_8 = fn(5782).isGuildScheduledEventActive;
+const GuildScheduledEventsConstants = fn(5009);
 ({ AGE_VERIFICATION_STAGE_CHANNEL_TYPES: closure_9, GuildScheduledEventEntityTypes: closure_10 } = GuildScheduledEventsConstants);
 const Constants = fn(1071);
 ({ Permissions: closure_11, GuildSettingsSections: closure_12 } = Constants);
 const jsxProd = fn(21);
 ({ jsx: map1, Fragment: closure_14, jsxs: closure_15 } = jsxProd);
-const createStyles = fn(5151);
+const createStyles = fn(5154);
 let closure_16 = createStyles.createStyles({ channelSelection: { marginTop: 16 }, error: { paddingVertical: 8 }, text: { marginTop: 24 } });
 const size = fn(2);
 let result = size.fileFinishedImporting("modules/guild_scheduled_events/native/components/EditGuildEventWhere.tsx");
@@ -113,7 +113,7 @@ export default function EditGuildEventWhere(guild) {
               const error1 = new Error(intl2.string(guild(1112).t.q91szp));
               throw error1;
             }
-            obj = guild(9044);
+            obj = guild(9047);
           }
           if (null == tmp) {
             if (entityType !== constants.EXTERNAL) {
@@ -151,11 +151,11 @@ export default function EditGuildEventWhere(guild) {
       entityType: guildEvent.entityType,
       onChange: function handleChangeEventEntityType(entityType) {
         _undefined(null);
-        const obj = { entityType, scheduledEndTime: "t" };
+        const obj = { entityType, scheduledEndTime: "isArray" };
         if (entityType === constants.EXTERNAL) {
-          let obj2 = _modDef2171(guildEvent.scheduledStartTime);
+          let obj2 = _modDef2172(guildEvent.scheduledStartTime);
           if (obj2 == null) {
-            obj2 = _modDef2171();
+            obj2 = _modDef2172();
           }
           obj.scheduledEndTime = obj2.add(1, "hour").toISOString();
           const addResult = obj2.add(1, "hour");
@@ -173,11 +173,11 @@ export default function EditGuildEventWhere(guild) {
     entityType: guildEvent.entityType,
     onChange: function handleChangeEventEntityType(entityType) {
       _undefined(null);
-      const obj = { entityType, scheduledEndTime: "t" };
+      const obj = { entityType, scheduledEndTime: "isArray" };
       if (entityType === constants.EXTERNAL) {
-        let obj2 = _modDef2171(guildEvent.scheduledStartTime);
+        let obj2 = _modDef2172(guildEvent.scheduledStartTime);
         if (obj2 == null) {
-          obj2 = _modDef2171();
+          obj2 = _modDef2172();
         }
         obj.scheduledEndTime = obj2.add(1, "hour").toISOString();
         const addResult = obj2.add(1, "hour");

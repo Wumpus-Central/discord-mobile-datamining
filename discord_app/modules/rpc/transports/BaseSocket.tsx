@@ -1,8 +1,8 @@
-// === Module 14041: BaseSocket ===
+// === Module 14080: BaseSocket ===
 
-// Module 14041 (BaseSocket)
+// Module 14080 (BaseSocket)
 import applyDefault from "apply" /* 12 */;
-import RPCErrorDefault from "RPCError" /* 7691 */;
+import RPCErrorDefault from "RPCError" /* 7694 */;
 import Constants from "Constants" /* 1071 */;
 import size from "module_2" /* 2 */;
 

@@ -1,9 +1,9 @@
-// === Module 18702: conjureMarkup ===
+// === Module 19079: conjureMarkup ===
 
-// Module 18702 (conjureMarkup)
-import MarkupUtilsDefault from "MarkupUtils" /* 6625 */;
-import conjureFileMentions from "conjureFileMentions" /* 18703 */;
-import ConjureFileMentionDefault from "ConjureFileMention" /* 18704 */;
+// Module 19079 (conjureMarkup)
+import MarkupUtilsDefault from "MarkupUtils" /* 6627 */;
+import conjureFileMentions from "conjureFileMentions" /* 19080 */;
+import ConjureFileMentionDefault from "ConjureFileMention" /* 19081 */;
 import noop from "module_19" /* 19 */;
 import apply from "apply" /* 12 */;
 

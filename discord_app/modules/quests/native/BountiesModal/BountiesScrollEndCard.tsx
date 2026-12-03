@@ -1,21 +1,21 @@
-// === Module 16741: BountiesScrollEndCard ===
+// === Module 16798: BountiesScrollEndCard ===
 
-// Module 16741 (BountiesScrollEndCard)
+// Module 16798 (BountiesScrollEndCard)
 import initialize from "initialize" /* 504 */;
 import nativeDefault from "native" /* 575 */;
-import _mod1656 from "module_1656" /* 1656 */;
-import timing_timing from "timing/timing" /* 5696 */;
-import LinearGradientDefault from "LinearGradient" /* 5697 */;
-import timingPresets from "timingPresets" /* 6597 */;
-import AnimatedEnterExitItemDefault from "AnimatedEnterExitItem" /* 8644 */;
-import BountiesModalTransitionsRefactorExperiment from "BountiesModalTransitionsRefactorExperiment" /* 16701 */;
-import useVisibilityTransition from "useVisibilityTransition" /* 16702 */;
-import BountiesEndCardPressableCtaDefault from "BountiesEndCardPressableCta" /* 16742 */;
-import BountiesModalEndedCtaButtonsDefault from "BountiesModalEndedCtaButtons" /* 16744 */;
+import _mod1657 from "module_1657" /* 1657 */;
+import timing_timing from "timing/timing" /* 5698 */;
+import LinearGradientDefault from "LinearGradient" /* 5699 */;
+import timingPresets from "timingPresets" /* 6599 */;
+import AnimatedEnterExitItemDefault from "AnimatedEnterExitItem" /* 8647 */;
+import BountiesModalTransitionsRefactorExperiment from "BountiesModalTransitionsRefactorExperiment" /* 16758 */;
+import useVisibilityTransition from "useVisibilityTransition" /* 16759 */;
+import BountiesEndCardPressableCtaDefault from "BountiesEndCardPressableCta" /* 16799 */;
+import BountiesModalEndedCtaButtonsDefault from "BountiesModalEndedCtaButtons" /* 16801 */;
 import noop from "module_19" /* 19 */;
-import AccessibilityStore from "AccessibilityStore" /* 5152 */;
+import AccessibilityStore from "AccessibilityStore" /* 5155 */;
 
-const _modDef1656 = _mod1656;
+const _modDef1657 = _mod1657;
 
 require = fn;
 function BountiesScrollEndCardContent(arg0) {
@@ -51,7 +51,7 @@ function BountiesScrollEndCardContent(arg0) {
   BountiesScrollEndCardTsx3.__closure = items1;
   BountiesScrollEndCardTsx3.__workletHash = 11141440579356;
   BountiesScrollEndCardTsx3.__initData = tmp3;
-  const animatedStyle = _mod1656.useAnimatedStyle(BountiesScrollEndCardTsx3);
+  const animatedStyle = _mod1657.useAnimatedStyle(BountiesScrollEndCardTsx3);
   const obj2 = { style: null, pointerEvents: "box-none", children: null };
   const items2 = [tmp.container, opacityStyle];
   obj2.style = items2;
@@ -76,16 +76,16 @@ function BountiesScrollEndCardContent(arg0) {
   };
   items5[1] = React5(hasOwnProperty, obj7);
   obj5.children = items5;
-  items3[2] = React6(_modDef1656.View, obj5);
+  items3[2] = React6(_modDef1657.View, obj5);
   obj2.children = items3;
-  return React6(_modDef1656.View, obj2);
+  return React6(_modDef1657.View, obj2);
 }
 get_ActivityIndicator = fn(17);
 ({ StyleSheet: closure_4, View: hasOwnProperty } = get_ActivityIndicator);
-const QuestsExperimentLocations = fn(6012).QuestsExperimentLocations;
+const QuestsExperimentLocations = fn(6014).QuestsExperimentLocations;
 const jsxProd = fn(21);
 ({ jsx: closure_8, jsxs: closure_9 } = jsxProd);
-const createStyles = fn(5151);
+const createStyles = fn(5154);
 let closure_10 = createStyles.createStyles(() => {
   const obj = { container: null, backdropTint: null, backdropGradient: null, overlayContent: null, endedCtaButtonsContainer: null };
   const merged = Object.assign(React4.absoluteFillObject);
@@ -105,7 +105,7 @@ let closure_10 = createStyles.createStyles(() => {
   obj.endedCtaButtonsContainer = rect;
   return obj;
 });
-let items = [{ code: "(function BountiesScrollEndCardTsx1(visible){let[withTiming,timingStandard]=this.__closure;return{opacity:withTiming(visible,timingStandard,'respect-motion-settings')};})" }, fn(5696).withTiming, fn(6597).timingStandard];
+let items = [{ code: "(function BountiesScrollEndCardTsx1(visible){let[withTiming,timingStandard]=this.__closure;return{opacity:withTiming(visible,timingStandard,'respect-motion-settings')};})" }, fn(5698).withTiming, fn(6599).timingStandard];
 let closure_129_0;
 let closure_129_1;
 [tmp4, tmp5, tmp6] = items;
@@ -119,7 +119,7 @@ let items1 = [tmp5, tmp6];
 BountiesScrollEndCardTsx1.__closure = items1;
 BountiesScrollEndCardTsx1.__workletHash = 17037395898182;
 BountiesScrollEndCardTsx1.__initData = tmp4;
-let items2 = [{ code: "(function BountiesScrollEndCardTsx2(visible,cleanUp){let[withTiming,timingStandard]=this.__closure;return{opacity:withTiming(visible,timingStandard,'respect-motion-settings',cleanUp)};})" }, fn(5696).withTiming, fn(6597).timingStandard];
+let items2 = [{ code: "(function BountiesScrollEndCardTsx2(visible,cleanUp){let[withTiming,timingStandard]=this.__closure;return{opacity:withTiming(visible,timingStandard,'respect-motion-settings',cleanUp)};})" }, fn(5698).withTiming, fn(6599).timingStandard];
 let closure_130_0;
 let closure_130_1;
 [tmp7, tmp8, tmp9] = items2;

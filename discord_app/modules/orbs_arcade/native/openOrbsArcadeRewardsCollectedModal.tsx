@@ -1,8 +1,8 @@
-// === Module 16831: openOrbsArcadeRewardsCollectedModal ===
+// === Module 16888: openOrbsArcadeRewardsCollectedModal ===
 
-// Module 16831 (openOrbsArcadeRewardsCollectedModal)
-import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5579 */;
-import ModalActionCreatorsDefault from "ModalActionCreators" /* 5717 */;
+// Module 16888 (openOrbsArcadeRewardsCollectedModal)
+import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5581 */;
+import ModalActionCreatorsDefault from "ModalActionCreators" /* 5719 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 
 const require = globalThis.__r;

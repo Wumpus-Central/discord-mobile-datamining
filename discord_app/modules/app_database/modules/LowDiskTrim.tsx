@@ -1,8 +1,8 @@
-// === Module 9705: LowDiskTrim ===
+// === Module 9707: LowDiskTrim ===
 
-// Module 9705 (LowDiskTrim)
-import DatabaseDaosDefault from "DatabaseDaos" /* 5029 */;
-import FileSystemStore from "FileSystemStore" /* 9650 */;
+// Module 9707 (LowDiskTrim)
+import DatabaseDaosDefault from "DatabaseDaos" /* 5032 */;
+import FileSystemStore from "FileSystemStore" /* 9652 */;
 
 class LowDiskTrim {
   constructor() {

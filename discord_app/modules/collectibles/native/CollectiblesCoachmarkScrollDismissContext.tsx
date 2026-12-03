@@ -1,6 +1,6 @@
-// === Module 17688: CollectiblesCoachmarkScrollDismissContext ===
+// === Module 17745: CollectiblesCoachmarkScrollDismissContext ===
 
-// Module 17688 (CollectiblesCoachmarkScrollDismissContext)
+// Module 17745 (CollectiblesCoachmarkScrollDismissContext)
 import noop from "module_19" /* 19 */;
 
 const NOOP = fn(1082).NOOP;
@@ -9,7 +9,7 @@ const redux = noop.createContext({
   registerDismiss() {
     return NOOP;
   },
-  handleDismissCoachmarkOnScroll: "t"
+  handleDismissCoachmarkOnScroll: "isArray"
 });
 const size = fn(2);
 const result = size.fileFinishedImporting("modules/collectibles/native/CollectiblesCoachmarkScrollDismissContext.tsx");

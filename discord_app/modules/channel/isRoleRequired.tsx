@@ -1,10 +1,10 @@
-// === Module 6687: isRoleRequired ===
+// === Module 6690: isRoleRequired ===
 
-// Module 6687 (isRoleRequired)
+// Module 6690 (isRoleRequired)
 import Constants from "Constants" /* 1082 */;
 import BigFlagUtilsAll from "BigFlagUtils" /* 1083 */;
-import ChannelRecord from "ChannelRecord" /* 5004 */;
-import PermissionUtilsAll from "PermissionUtils" /* 5088 */;
+import ChannelRecord from "ChannelRecord" /* 5007 */;
+import PermissionUtilsAll from "PermissionUtils" /* 5091 */;
 import size from "module_2" /* 2 */;
 
 ChannelRecord.GUILD_NON_CATEGORY_CHANNEL_TYPES;

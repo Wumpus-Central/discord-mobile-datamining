@@ -2,8 +2,8 @@
 
 // Module 10431 (canUseGuildSpace)
 import GuildSpaceTypes from "GuildSpaceTypes" /* 10432 */;
-import GuildStore from "GuildStore" /* 5022 */;
-import PermissionStore from "PermissionStore" /* 5083 */;
+import GuildStore from "GuildStore" /* 5025 */;
+import PermissionStore from "PermissionStore" /* 5086 */;
 
 const require = globalThis.__r;
 

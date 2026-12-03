@@ -1,7 +1,7 @@
-// === Module 11778: openPinnedMessages ===
+// === Module 11780: openPinnedMessages ===
 
-// Module 11778 (openPinnedMessages)
-import RootNavigationRef from "RootNavigationRef" /* 5328 */;
+// Module 11780 (openPinnedMessages)
+import RootNavigationRef from "RootNavigationRef" /* 5331 */;
 import ChannelDetailsConstants from "ChannelDetailsConstants" /* 10456 */;
 import size from "module_2" /* 2 */;
 

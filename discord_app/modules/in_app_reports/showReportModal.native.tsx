@@ -1,7 +1,7 @@
-// === Module 8215: showReportModal ===
+// === Module 8219: showReportModal ===
 
-// Module 8215 (showReportModal)
-import ModalActionCreatorsDefault from "ModalActionCreators" /* 5717 */;
+// Module 8219 (showReportModal)
+import ModalActionCreatorsDefault from "ModalActionCreators" /* 5719 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 
 const require = fn;
@@ -16,7 +16,7 @@ let closure_5 = async function _showReportModal(arg0) {
       const obj3 = { value, done: true };
       return obj3;
     } else {
-      return { value: "JSON", done: "JSON" };
+      return { value: "JSON", done: null };
     }
   } else {
     try {

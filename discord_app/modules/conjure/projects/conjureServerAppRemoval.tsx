@@ -1,18 +1,18 @@
-// === Module 12260: conjureServerAppRemoval ===
+// === Module 12252: conjureServerAppRemoval ===
 
-// Module 12260 (conjureServerAppRemoval)
-import GuildActionCreatorsDefault from "GuildActionCreators" /* 6539 */;
-import ApplicationActionCreators from "ApplicationActionCreators" /* 7567 */;
-import ConjureUtils from "ConjureUtils" /* 7635 */;
-import conjureAppInServer from "conjureAppInServer" /* 7747 */;
+// Module 12252 (conjureServerAppRemoval)
+import GuildActionCreatorsDefault from "GuildActionCreators" /* 6541 */;
+import ApplicationActionCreators from "ApplicationActionCreators" /* 7570 */;
+import ConjureUtils from "ConjureUtils" /* 7638 */;
+import conjureAppInServer from "conjureAppInServer" /* 7749 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import noop from "module_19" /* 19 */;
-import ApplicationStore from "ApplicationStore" /* 2167 */;
-import GuildChannelStore from "GuildChannelStore" /* 5081 */;
-import GuildMemberStore from "GuildMemberStore" /* 5063 */;
-import GuildStore from "GuildStore" /* 5022 */;
-import PermissionStore from "PermissionStore" /* 5083 */;
-import RelationshipStore from "RelationshipStore" /* 5093 */;
+import ApplicationStore from "ApplicationStore" /* 2168 */;
+import GuildChannelStore from "GuildChannelStore" /* 5084 */;
+import GuildMemberStore from "GuildMemberStore" /* 5066 */;
+import GuildStore from "GuildStore" /* 5025 */;
+import PermissionStore from "PermissionStore" /* 5086 */;
+import RelationshipStore from "RelationshipStore" /* 5096 */;
 import UserStore from "UserStore" /* 1388 */;
 
 const require = globalThis.__r;
@@ -259,7 +259,7 @@ let closure_22 = async function _loadMissingApplication(arg0) {
       const obj3 = { value, done: true };
       return obj3;
     } else {
-      return { value: "JSON", done: "JSON" };
+      return { value: "JSON", done: null };
     }
   } else {
     try {
@@ -293,14 +293,14 @@ let closure_22 = async function _loadMissingApplication(arg0) {
         return obj;
       }
       c1 = 3;
-      return { value: "JSON", done: "JSON" };
+      return { value: "JSON", done: null };
     } catch (tmp7) {
       c1 = tmp;
       throw tmp7;
     }
   }
 };
-let closure_7 = fn(5081).GUILD_SELECTABLE_CHANNELS_KEY;
+let closure_7 = fn(5084).GUILD_SELECTABLE_CHANNELS_KEY;
 const Permissions = fn(1071).Permissions;
 let c14 = " (Preview)";
 const size = fn(2);

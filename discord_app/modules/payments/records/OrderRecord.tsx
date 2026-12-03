@@ -1,16 +1,16 @@
-// === Module 5933: OrderRecord ===
+// === Module 5935: OrderRecord ===
 
-// Module 5933 (OrderRecord)
-import OrderConstraintUtils from "OrderConstraintUtils" /* 5940 */;
+// Module 5935 (OrderRecord)
+import OrderConstraintUtils from "OrderConstraintUtils" /* 5942 */;
 import Record from "Record" /* 1408 */;
-import CheckoutContextRecord from "CheckoutContextRecord" /* 5934 */;
-import SubscriptionFacetRecord from "SubscriptionFacetRecord" /* 5938 */;
+import CheckoutContextRecord from "CheckoutContextRecord" /* 5936 */;
+import SubscriptionFacetRecord from "SubscriptionFacetRecord" /* 5940 */;
 
 require = fn;
-const BaseInvoiceRecord = fn(2184).BaseInvoiceRecord;
+const BaseInvoiceRecord = fn(2185).BaseInvoiceRecord;
 const PaymentGateways = fn(1082).PaymentGateways;
 const items = [, ];
-({ PAYMENT_SOURCE_INVALID_BILLING_ADDRESS: arr[0], PAYMENT_SOURCE_REQUIRED: arr[1] } = fn(5939).ConstraintReasonCode);
+({ PAYMENT_SOURCE_INVALID_BILLING_ADDRESS: arr[0], PAYMENT_SOURCE_REQUIRED: arr[1] } = fn(5941).ConstraintReasonCode);
 const set = new Set(items);
 let BillingFacetRecord;
 class BillingFacetRecord extends tmp2 {
@@ -26,6 +26,11 @@ class BillingFacetRecord extends tmp2 {
       currency = null;
     }
     tmp.currency = currency;
+    pricingOption = global.pricingOption;
+    if (pricingOption == null) {
+      pricingOption = null;
+    }
+    tmp.pricingOption = pricingOption;
     invoicePreview = global.invoicePreview;
     if (invoicePreview == null) {
       invoicePreview = null;
@@ -46,23 +51,31 @@ BillingFacetRecord["createFromOrder"] = function createFromOrder(billing_facet) 
     if (currency == null) {
       currency = null;
     }
+    let pricing_option = billing_facet.pricing_option;
+    if (pricing_option == null) {
+      pricing_option = null;
+    }
     let invoiceFromOrder = BaseInvoiceRecord.createInvoiceFromOrder(billing_facet);
     if (typeof BillingFacetRecord === "function") {
-      const tmp11 = new BillingFacetRecord(tmp, billing_facet, BillingFacetRecord, new.target, payment_gateway, payment_source_id, currency, invoiceFromOrder);
-      tmp11.paymentGateway = payment_gateway;
+      const tmp12 = new BillingFacetRecord(tmp, billing_facet, BillingFacetRecord, new.target, payment_gateway, payment_source_id, currency, pricing_option, invoiceFromOrder);
+      tmp12.paymentGateway = payment_gateway;
       if (payment_source_id == null) {
         payment_source_id = null;
       }
-      tmp11.paymentSourceId = payment_source_id;
+      tmp12.paymentSourceId = payment_source_id;
       if (currency == null) {
         currency = null;
       }
-      tmp11.currency = currency;
+      tmp12.currency = currency;
+      if (pricing_option == null) {
+        pricing_option = null;
+      }
+      tmp12.pricingOption = pricing_option;
       if (invoiceFromOrder == null) {
         invoiceFromOrder = null;
       }
-      tmp11.invoicePreview = invoiceFromOrder;
-      tmp2 = tmp11;
+      tmp12.invoicePreview = invoiceFromOrder;
+      tmp2 = tmp12;
     } else {
       throw new TypeError("Trying to call a non-function");
     }

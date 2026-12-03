@@ -1,6 +1,6 @@
-// === Module 6480: ClipsSpeakerVolume ===
+// === Module 6482: ClipsSpeakerVolume ===
 
-// Module 6480 (ClipsSpeakerVolume)
+// Module 6482 (ClipsSpeakerVolume)
 import apply from "apply" /* 12 */;
 import size from "module_2" /* 2 */;
 

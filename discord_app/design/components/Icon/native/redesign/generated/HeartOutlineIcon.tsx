@@ -1,9 +1,9 @@
-// === Module 8668: HeartOutlineIcon ===
+// === Module 8671: HeartOutlineIcon ===
 
-// Module 8668 (HeartOutlineIcon)
+// Module 8671 (HeartOutlineIcon)
 import nativeDefault from "native" /* 575 */;
-import BaseIconImage from "BaseIconImage" /* 5863 */;
-import _mod8669 from "module_8669" /* 8669 */;
+import BaseIconImage from "BaseIconImage" /* 5865 */;
+import _mod8672 from "module_8672" /* 8672 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
@@ -18,5 +18,5 @@ export function HeartOutlineIcon(color) {
   }
   const merged = Object.assign(color, Object.assign({ style: 0, color: 0 }));
   const merged1 = Object.assign(merged);
-  return jsx(BaseIconImage.BaseIconImage, { source: _mod8669, color: INTERACTIVE_ICON_DEFAULT, style: color.style });
+  return jsx(BaseIconImage.BaseIconImage, { source: _mod8672, color: INTERACTIVE_ICON_DEFAULT, style: color.style });
 }

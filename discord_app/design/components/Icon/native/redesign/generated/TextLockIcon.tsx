@@ -1,9 +1,9 @@
-// === Module 6703: TextLockIcon ===
+// === Module 6706: TextLockIcon ===
 
-// Module 6703 (TextLockIcon)
+// Module 6706 (TextLockIcon)
 import nativeDefault from "native" /* 575 */;
-import BaseIconImage from "BaseIconImage" /* 5863 */;
-import _mod6681 from "module_6681" /* 6681 */;
+import BaseIconImage from "BaseIconImage" /* 5865 */;
+import _mod6684 from "module_6684" /* 6684 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
@@ -18,5 +18,5 @@ export function TextLockIcon(color) {
   }
   const merged = Object.assign(color, Object.assign({ style: 0, color: 0 }));
   const merged1 = Object.assign(merged);
-  return jsx(BaseIconImage.BaseIconImage, { source: _mod6681, color: INTERACTIVE_ICON_DEFAULT, style: color.style });
+  return jsx(BaseIconImage.BaseIconImage, { source: _mod6684, color: INTERACTIVE_ICON_DEFAULT, style: color.style });
 }

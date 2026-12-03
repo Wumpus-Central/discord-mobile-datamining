@@ -1,25 +1,25 @@
-// === Module 17536: DevToolsShopScreen ===
+// === Module 17593: DevToolsShopScreen ===
 
-// Module 17536 (DevToolsShopScreen)
+// Module 17593 (DevToolsShopScreen)
 import initialize from "initialize" /* 504 */;
 import nativeDefault from "native" /* 575 */;
-import dismissible_content from "dismissible_content" /* 4984 */;
-import Stack_Stack from "Stack/Stack" /* 5669 */;
-import TableRow from "TableRow" /* 6756 */;
-import TableRowGroup from "TableRowGroup" /* 6847 */;
-import useSafeAreaInsetsKeyboardAwareDefault from "useSafeAreaInsetsKeyboardAware" /* 7252 */;
-import TableSwitchRow from "TableSwitchRow" /* 7610 */;
-import FormSwitch from "FormSwitch" /* 7611 */;
-import toggleDismissibleContentDismissStateDefault from "toggleDismissibleContentDismissState" /* 17424 */;
-import DevSettingsActions from "DevSettingsActions" /* 17509 */;
+import dismissible_content from "dismissible_content" /* 4987 */;
+import Stack_Stack from "Stack/Stack" /* 5671 */;
+import TableRow from "TableRow" /* 6759 */;
+import TableRowGroup from "TableRowGroup" /* 6850 */;
+import useSafeAreaInsetsKeyboardAwareDefault from "useSafeAreaInsetsKeyboardAware" /* 7255 */;
+import TableSwitchRow from "TableSwitchRow" /* 7613 */;
+import FormSwitch from "FormSwitch" /* 7614 */;
+import toggleDismissibleContentDismissStateDefault from "toggleDismissibleContentDismissState" /* 17481 */;
+import DevSettingsActions from "DevSettingsActions" /* 17566 */;
 import noop from "module_19" /* 19 */;
-import DevSettingsStore from "DevSettingsStore" /* 5673 */;
+import DevSettingsStore from "DevSettingsStore" /* 5675 */;
 
 require = fn;
 const ScrollView = fn(17).ScrollView;
 const jsxProd = fn(21);
 ({ jsx: hasOwnProperty, jsxs: closure_6 } = jsxProd);
-const createStyles = fn(5151);
+const createStyles = fn(5154);
 let obj2 = { wrap: { backgroundColor: nativeDefault.colors.BACKGROUND_BASE_LOW, paddingHorizontal: nativeDefault.space.PX_16 } };
 let closure_7 = createStyles.createStyles(obj2);
 const size = fn(2);

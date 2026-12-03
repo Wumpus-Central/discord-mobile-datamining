@@ -1,6 +1,6 @@
-// === Module 9103: GuildEmbeddedApplicationUnsupportedReason ===
+// === Module 9106: GuildEmbeddedApplicationUnsupportedReason ===
 
-// Module 9103 (GuildEmbeddedApplicationUnsupportedReason)
+// Module 9106 (GuildEmbeddedApplicationUnsupportedReason)
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("../discord_common/js/shared/shared-constants/GuildEmbeddedApplicationUnsupportedReason.tsx");

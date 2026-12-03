@@ -1,29 +1,29 @@
-// === Module 16350: GuildProfileEditForm ===
+// === Module 16405: GuildProfileEditForm ===
 
-// Module 16350 (GuildProfileEditForm)
+// Module 16405 (GuildProfileEditForm)
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1112 */;
-import asyncRequireImpl from "asyncRequireImpl" /* 2122 */;
-import PremiumUtilsDefault from "PremiumUtils" /* 2176 */;
-import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5579 */;
-import Text_Text from "Text/Text" /* 5670 */;
-import useAnalyticsLocationsDefault from "useAnalyticsLocations" /* 7566 */;
-import AnalyticsLocationDefault from "AnalyticsLocation" /* 7593 */;
-import UserProfileSettingsActionCreators from "UserProfileSettingsActionCreators" /* 8603 */;
-import ProfileCustomizationUtils from "ProfileCustomizationUtils" /* 8605 */;
-import BadgeDirectoryActionCreators from "BadgeDirectoryActionCreators" /* 8796 */;
-import PremiumUpsellUtilsDefault from "PremiumUpsellUtils" /* 9883 */;
+import asyncRequireImpl from "asyncRequireImpl" /* 2123 */;
+import PremiumUtilsDefault from "PremiumUtils" /* 2177 */;
+import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5581 */;
+import Text_Text from "Text/Text" /* 5672 */;
+import useAnalyticsLocationsDefault from "useAnalyticsLocations" /* 7569 */;
+import AnalyticsLocationDefault from "AnalyticsLocation" /* 7596 */;
+import UserProfileSettingsActionCreators from "UserProfileSettingsActionCreators" /* 8606 */;
+import ProfileCustomizationUtils from "ProfileCustomizationUtils" /* 8608 */;
+import BadgeDirectoryActionCreators from "BadgeDirectoryActionCreators" /* 8799 */;
+import PremiumUpsellUtilsDefault from "PremiumUpsellUtils" /* 9884 */;
 import PremiumFeaturesCards from "PremiumFeaturesCards" /* 10000 */;
 import openPremiumModalDefault from "openPremiumModal" /* 10030 */;
-import UserProfilePremiumTryItOutMobileRefreshExperiment from "UserProfilePremiumTryItOutMobileRefreshExperiment" /* 14959 */;
-import UserProfileEditBannerButtonDefault from "UserProfileEditBannerButton" /* 16202 */;
-import UserProfileFloatingUpsellDefault from "UserProfileFloatingUpsell" /* 16272 */;
-import UserProfileUpsellCardDefault from "UserProfileUpsellCard" /* 16319 */;
+import UserProfilePremiumTryItOutMobileRefreshExperiment from "UserProfilePremiumTryItOutMobileRefreshExperiment" /* 15009 */;
+import UserProfileEditBannerButtonDefault from "UserProfileEditBannerButton" /* 16257 */;
+import UserProfileFloatingUpsellDefault from "UserProfileFloatingUpsell" /* 16327 */;
+import UserProfileUpsellCardDefault from "UserProfileUpsellCard" /* 16374 */;
 import _objectWithoutProperties from "_objectWithoutProperties" /* 109 */;
 import noop from "module_19" /* 19 */;
-import BadgeDirectoryStore from "BadgeDirectoryStore" /* 8791 */;
-import GuildMemberStore from "GuildMemberStore" /* 5063 */;
-import UserProfileStore from "UserProfileStore" /* 7748 */;
+import BadgeDirectoryStore from "BadgeDirectoryStore" /* 8794 */;
+import GuildMemberStore from "GuildMemberStore" /* 5066 */;
+import UserProfileStore from "UserProfileStore" /* 7750 */;
 
 require = fn;
 function EditGuildProfileBanner(user) {
@@ -43,7 +43,7 @@ function EditGuildProfileBanner(user) {
     if (c4) {
       let obj = { user, analyticsLocations, guildId, showRemoveBanner: null, onBannerChange: null, onGifBannerSelect: null };
       const tmpResult = ActionSheetActionCreatorsDefault;
-      const tmp13 = asyncRequireImpl(16187, dependencyMap.paths);
+      const tmp13 = asyncRequireImpl(16242, dependencyMap.paths);
       banner = undefined;
       if (banner != null) {
         banner = banner.banner;
@@ -78,7 +78,7 @@ function EditGuildProfileBanner(user) {
   obj3.editButtonAccessibilityLabel = intl.string(user(1112).t["95hPAe"]);
   obj3.editDisabled = disabled;
   obj2.children = closure_17(UserProfileEditBannerButtonDefault, obj3);
-  return closure_17(user(7566).AnalyticsLocationProvider, obj2);
+  return closure_17(user(7569).AnalyticsLocationProvider, obj2);
 }
 function GuildProfileTryItOutUpsellExperimentWrapper(onButtonPress) {
   onButtonPress = onButtonPress.onButtonPress;

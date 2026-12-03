@@ -1,12 +1,12 @@
-// === Module 14308: useConjureProjectGroups ===
+// === Module 14347: useConjureProjectGroups ===
 
-// Module 14308 (useConjureProjectGroups)
-import conjureProjectGroups from "conjureProjectGroups" /* 14309 */;
-import filterConjureProjectsByName from "filterConjureProjectsByName" /* 14310 */;
+// Module 14347 (useConjureProjectGroups)
+import conjureProjectGroups from "conjureProjectGroups" /* 14348 */;
+import filterConjureProjectsByName from "filterConjureProjectsByName" /* 14349 */;
 import noop from "module_19" /* 19 */;
-import SortedGuildStore from "SortedGuildStore" /* 6003 */;
+import SortedGuildStore from "SortedGuildStore" /* 6005 */;
 import UserStore from "UserStore" /* 1388 */;
-import ConjureProjectStore from "ConjureProjectStore" /* 5335 */;
+import ConjureProjectStore from "ConjureProjectStore" /* 5338 */;
 
 const require = globalThis.__r;
 

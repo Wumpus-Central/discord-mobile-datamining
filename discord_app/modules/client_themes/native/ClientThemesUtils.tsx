@@ -1,20 +1,20 @@
-// === Module 5321: client_themes/ClientThemesUtils ===
+// === Module 5324: client_themes/ClientThemesUtils ===
 
-// Module 5321 (client_themes/ClientThemesUtils)
+// Module 5324 (client_themes/ClientThemesUtils)
 import nativeDefault from "native" /* 575 */;
 import _modDef671 from "module_671" /* 671 */;
 import ClientThemesTypes from "ClientThemesTypes" /* 1242 */;
-import ColorUtils from "ColorUtils" /* 5148 */;
-import utils_ColorDefault from "utils/Color" /* 5149 */;
-import shared from "shared" /* 5158 */;
-import OverlayOpacityMultiplier from "OverlayOpacityMultiplier" /* 5322 */;
-import useColorThemeBackgroundDefault from "useColorThemeBackground" /* 5323 */;
-import useThemeDefault from "useTheme" /* 5956 */;
-import MobileThemesUtils from "MobileThemesUtils" /* 15625 */;
+import ColorUtils from "ColorUtils" /* 5151 */;
+import utils_ColorDefault from "utils/Color" /* 5152 */;
+import shared from "shared" /* 5161 */;
+import OverlayOpacityMultiplier from "OverlayOpacityMultiplier" /* 5325 */;
+import useColorThemeBackgroundDefault from "useColorThemeBackground" /* 5326 */;
+import useThemeDefault from "useTheme" /* 5958 */;
+import MobileThemesUtils from "MobileThemesUtils" /* 15680 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
 import ThemeStore from "ThemeStore" /* 1192 */;
-import ClientThemesBackgroundStore from "ClientThemesBackgroundStore" /* 5175 */;
+import ClientThemesBackgroundStore from "ClientThemesBackgroundStore" /* 5178 */;
 import CustomThemeMobileStore from "CustomThemeMobileStore" /* 1239 */;
 
 require = fn;

@@ -1,6 +1,6 @@
-// === Module 18859: conjureTipImpressions ===
+// === Module 19228: conjureTipImpressions ===
 
-// Module 18859 (conjureTipImpressions)
+// Module 19228 (conjureTipImpressions)
 import size from "module_2" /* 2 */;
 
 const map = new Map();

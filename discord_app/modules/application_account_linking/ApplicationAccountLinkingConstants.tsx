@@ -1,6 +1,6 @@
-// === Module 7570: ApplicationAccountLinkingConstants ===
+// === Module 7573: ApplicationAccountLinkingConstants ===
 
-// Module 7570 (ApplicationAccountLinkingConstants)
+// Module 7573 (ApplicationAccountLinkingConstants)
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/application_account_linking/ApplicationAccountLinkingConstants.tsx");
@@ -13,4 +13,4 @@ export const AccountLinkingCampaignEndpoints = {
     return "/oauth2/account-linking-campaigns/" + arg0 + "/dismiss";
   }
 };
-export const ApplicationAccountLinkingConstants = { ACTIVISION_APPLICATION_ID: "1526711602038968440", CALL_OF_DUTY_APPLICATION_ID: "1554868854029811803", IMGUI_APPLICATION_ID: "1412940519742636124", BLOONS_TD_BATTLES_2_APPLICATION_ID: "939116807078420520" };
+export const ApplicationAccountLinkingConstants = { CALL_OF_DUTY_APPLICATION_ID: "1554868854029811803", IMGUI_APPLICATION_ID: "1412940519742636124", BLOONS_TD_BATTLES_2_APPLICATION_ID: "939116807078420520" };

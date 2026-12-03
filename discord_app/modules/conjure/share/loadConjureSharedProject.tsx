@@ -1,13 +1,13 @@
-// === Module 11656: loadConjureSharedProject ===
+// === Module 11655: loadConjureSharedProject ===
 
-// Module 11656 (loadConjureSharedProject)
-import conjureProjectLink from "conjureProjectLink" /* 5792 */;
-import ApplicationActionCreatorsDefault from "ApplicationActionCreators" /* 7567 */;
-import ConjureActionCreators from "ConjureActionCreators" /* 7715 */;
+// Module 11655 (loadConjureSharedProject)
+import conjureProjectLink from "conjureProjectLink" /* 5794 */;
+import ApplicationActionCreatorsDefault from "ApplicationActionCreators" /* 7570 */;
+import ConjureActionCreators from "ConjureActionCreators" /* 7718 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
-import ApplicationStore from "ApplicationStore" /* 2167 */;
-import ConjureProjectStore from "ConjureProjectStore" /* 5335 */;
-import ConjureSharedProjectStore from "ConjureSharedProjectStore" /* 11650 */;
+import ApplicationStore from "ApplicationStore" /* 2168 */;
+import ConjureProjectStore from "ConjureProjectStore" /* 5338 */;
+import ConjureSharedProjectStore from "ConjureSharedProjectStore" /* 11652 */;
 import Dispatcher from "Dispatcher" /* 572 */;
 
 require = fn;
@@ -35,55 +35,49 @@ let closure_11 = async function _load(arg0, arg1, arg2) {
   let loading = arg0;
   closure_1 = arg1;
   closure_2 = arg2;
-  c6 = 0;
+  c4 = 0;
   c7 = 0;
-  c5 = 0;
+  c6 = 0;
   return (async (arg0, value, arg2) => {
     if (c7 === 2) {
       c7 = 3;
       throw new TypeError("Generator functions may not be called on executing generators");
-    } else if (tmp6 === 3) {
+    } else if (tmp5 === 3) {
       if (arg0 === 1) {
         throw value;
       } else if (arg0 === 2) {
-        const obj4 = { value, done: true };
-        return obj4;
+        obj2 = { value, done: true };
+        return obj2;
       } else {
-        return { value: "JSON", done: "JSON" };
+        return { value: "JSON", done: null };
       }
     } else {
       try {
         c7 = 2;
-        if (0 === c6) {
+        if (0 === c4) {
           if (arg0 === 1) {
             c7 = 3;
             throw value;
           } else if (arg0 === 2) {
             c7 = 3;
-            const obj5 = { value, done: true };
-            return obj5;
+            const obj3 = { value, done: true };
+            return obj3;
           } else {
-            closure_4 = tmp3;
-            closure_3 = tmp7;
-            closure_131_0 = loading;
-            closure_131_1 = closure_1;
-            closure_131_2 = closure_2;
-            closure_131_3 = undefined;
-            closure_131_4 = undefined;
-            closure_131_5 = undefined;
+            closure_3 = tmp6;
+            closure_131_0 = function finish() {
+
+            };
+            loading = loading.loading;
             const result = conjureProjectLink.conjureProjectLinkCode(closure_1, closure_2);
-            closure_131_3 = result;
-            const loading3 = loading.loading;
-            loading3.add(result);
-            if (null == status.getStatus(closure_1, closure_2)) {
-              dispatchStatus(result, { type: "loading" });
-            }
-            closure_131_4 = null;
-            c5 = 1;
-            c6 = 2;
+            const promise = new Promise((arg0) => {
+              closure_0 = arg0;
+            });
+            const result1 = loading.set(result, promise);
+            c6 = 1;
+            c4 = 2;
             c7 = 1;
-            const obj6 = {
-              value: (function resolveStatus() {
+            const obj4 = {
+              value: (function attemptLoad() {
                         const self = this;
                         const apply = closure_1_12.apply;
                         if (typeof apply === "unknown") {
@@ -92,94 +86,181 @@ let closure_11 = async function _load(arg0, arg1, arg2) {
                           applyArgumentsResult = apply(self, arguments);
                         }
                         return applyArgumentsResult;
-                      })(closure_1, closure_2, loading),
+                      })(loading, closure_1, closure_2),
               done: false
             };
-            return obj6;
+            return obj4;
           }
+        } else if (1 === tmp6) {
+          c6 = 0;
+          closure_131_0();
+          throw closure_5;
+        } else if (arg0 === 1) {
+          c7 = 3;
+          throw value;
+        } else if (arg0 === 2) {
+          c6 = 0;
+          closure_131_0();
+          c7 = 3;
+          const obj = { value, done: true };
+          return obj;
         } else {
-          if (1 === tmp7) {
-            c5 = 0;
-          } else if (arg0 === 1) {
-            c7 = 3;
-            throw value;
-          } else if (arg0 === 2) {
-            c5 = 0;
-            c7 = 3;
-            const obj = { value, done: true };
-            return obj;
-          } else {
-            closure_131_4 = value;
-            c5 = 0;
-          }
-          loading = closure_131_0.loading;
-          loading.delete(closure_131_3);
-          if (closure_131_0 !== closure_132_8) {
-            let hasItem;
-            if (closure_132_8 != null) {
-              const loading2 = tmp22.loading;
-              hasItem = loading2.has(closure_131_3);
-            }
-            let tmp26 = true === hasItem;
-            if (!tmp26) {
-              status = closure_132_6.getStatus(closure_131_1, closure_131_2);
-              let type;
-              if (status != null) {
-                type = status.type;
-              }
-              tmp26 = "loading" !== type;
-            }
-            if (!tmp26) {
-              closure_132_13(closure_131_3, null);
-            }
-            c7 = 3;
-          } else {
-            closure_132_0(closure_132_2[5]);
-          }
-          const backoffs = closure_131_0.backoffs;
-          closure_131_5 = backoffs.get(closure_131_3);
-          if (null == closure_131_4) {
-            if (null == closure_131_5) {
-              const tmp62 = new closure_132_1(closure_132_2[8])(5000, 300000);
-              closure_131_5 = tmp62;
-              const backoffs3 = closure_131_0.backoffs;
-              const result1 = backoffs3.set(closure_131_3, closure_131_5);
-            }
-            closure_131_5.fail(() => {
-              let hasItem = loading !== closure_2_8;
-              if (!hasItem) {
-                loading = loading.loading;
-                hasItem = loading.has(closure_1_3);
-              }
-              if (!hasItem) {
-                closure_2_10(loading, closure_1_1, closure_1_2);
-              }
-            });
-            c7 = 3;
-            const obj7 = { value: undefined, done: true };
-            return obj7;
-          } else {
-            if (closure_131_5 != null) {
-              obj3.succeed();
-            }
-            const backoffs2 = closure_131_0.backoffs;
-            backoffs2.delete(closure_131_3);
-            closure_132_13(closure_131_3, closure_131_4);
-            obj3 = closure_131_5;
-          }
+          c6 = 0;
+          closure_131_0();
+          c7 = 3;
+          return { value: "JSON", done: null };
         }
-      } catch (tmp73) {
-        if (tmp4 === c5) {
+      } catch (tmp18) {
+        closure_5 = tmp18;
+        if (tmp3 === c6) {
           c7 = tmp2;
-          throw tmp73;
+          throw tmp18;
         } else {
-          c6 = tmp;
+          c4 = tmp;
         }
       }
     }
   })();
 };
-let closure_12 = async function _resolveStatus(arg0) {
+let closure_12 = async function _attemptLoad(arg0) {
+  if (c7 === 2) {
+    c7 = 3;
+    throw new TypeError("Generator functions may not be called on executing generators");
+  } else if (tmp6 === 3) {
+    if (arg0 === 1) {
+      throw value;
+    } else if (arg0 === 2) {
+      const obj4 = { value, done: true };
+      return obj4;
+    } else {
+      return { value: "JSON", done: null };
+    }
+  } else {
+    try {
+      c7 = 2;
+      if (0 === c6) {
+        if (arg0 === 1) {
+          c7 = 3;
+          throw value;
+        } else if (arg0 === 2) {
+          c7 = 3;
+          const obj5 = { value, done: true };
+          return obj5;
+        } else {
+          closure_4 = tmp3;
+          closure_3 = tmp7;
+          closure_131_0 = loading;
+          closure_131_1 = closure_1;
+          closure_131_2 = closure_2;
+          closure_131_3 = undefined;
+          closure_131_4 = undefined;
+          closure_131_5 = undefined;
+          const result = conjureProjectLink.conjureProjectLinkCode(closure_1, closure_2);
+          closure_131_3 = result;
+          if (null == status.getStatus(closure_1, closure_2)) {
+            dispatchStatus(result, { type: "loading" });
+          }
+          closure_131_4 = null;
+          c5 = 1;
+          c6 = 2;
+          c7 = 1;
+          const obj6 = {
+            value: (function resolveStatus() {
+                      const self = this;
+                      const apply = closure_1_13.apply;
+                      if (typeof apply === "unknown") {
+                        let applyArgumentsResult = HermesBuiltin.applyArguments(self);
+                      } else {
+                        applyArgumentsResult = apply(self, arguments);
+                      }
+                      return applyArgumentsResult;
+                    })(closure_1, closure_2, loading),
+            done: false
+          };
+          return obj6;
+        }
+      } else {
+        if (1 === tmp7) {
+          c5 = 0;
+        } else if (arg0 === 1) {
+          c7 = 3;
+          throw value;
+        } else if (arg0 === 2) {
+          c5 = 0;
+          c7 = 3;
+          const obj = { value, done: true };
+          return obj;
+        } else {
+          closure_131_4 = value;
+          c5 = 0;
+        }
+        loading = closure_131_0.loading;
+        loading.delete(closure_131_3);
+        if (closure_131_0 !== closure_132_8) {
+          let hasItem;
+          if (closure_132_8 != null) {
+            const loading2 = tmp22.loading;
+            hasItem = loading2.has(closure_131_3);
+          }
+          let tmp26 = true === hasItem;
+          if (!tmp26) {
+            status = closure_132_6.getStatus(closure_131_1, closure_131_2);
+            let type;
+            if (status != null) {
+              type = status.type;
+            }
+            tmp26 = "loading" !== type;
+          }
+          if (!tmp26) {
+            closure_132_14(closure_131_3, null);
+          }
+          c7 = 3;
+        } else {
+          closure_132_0(closure_132_2[5]);
+        }
+        const backoffs = closure_131_0.backoffs;
+        closure_131_5 = backoffs.get(closure_131_3);
+        if (null == closure_131_4) {
+          if (null == closure_131_5) {
+            const tmp62 = new closure_132_1(closure_132_2[8])(5000, 300000);
+            closure_131_5 = tmp62;
+            const backoffs3 = closure_131_0.backoffs;
+            const result1 = backoffs3.set(closure_131_3, closure_131_5);
+          }
+          closure_131_5.fail(() => {
+            let hasItem = loading !== closure_2_8;
+            if (!hasItem) {
+              loading = loading.loading;
+              hasItem = loading.has(closure_1_3);
+            }
+            if (!hasItem) {
+              closure_2_10(loading, closure_1_1, closure_1_2);
+            }
+          });
+          c7 = 3;
+          const obj7 = { value: undefined, done: true };
+          return obj7;
+        } else {
+          if (closure_131_5 != null) {
+            obj3.succeed();
+          }
+          const backoffs2 = closure_131_0.backoffs;
+          backoffs2.delete(closure_131_3);
+          closure_132_14(closure_131_3, closure_131_4);
+          obj3 = closure_131_5;
+        }
+      }
+    } catch (tmp73) {
+      if (tmp4 === c5) {
+        c7 = tmp2;
+        throw tmp73;
+      } else {
+        c6 = tmp;
+      }
+    }
+  }
+};
+let closure_13 = async function _resolveStatus(arg0) {
   if (c9 === 2) {
     c9 = 3;
     throw new TypeError("Generator functions may not be called on executing generators");
@@ -190,7 +271,7 @@ let closure_12 = async function _resolveStatus(arg0) {
       obj2 = { value, done: true };
       return obj2;
     } else {
-      return { value: "JSON", done: "JSON" };
+      return { value: "JSON", done: null };
     }
   } else {
     try {
@@ -363,39 +444,41 @@ export default function loadConjureSharedProject(arg0) {
   if (!isCurrentSessionResult) {
     resetSessionLoads();
     obj2 = { session: ConjureActionCreators.currentSession(), loading: null, backoffs: null, ticketOnlyProjectIds: null };
-    const _Set = Set;
-    set = new Set();
-    obj2.loading = set;
     const _Map = Map;
     const map = new Map();
-    obj2.backoffs = map;
-    const _Set2 = Set;
-    const set1 = new Set();
-    obj2.ticketOnlyProjectIds = set1;
+    obj2.loading = map;
+    const _Map2 = Map;
+    const map1 = new Map();
+    obj2.backoffs = map1;
+    const _Set = Set;
+    set = new Set();
+    obj2.ticketOnlyProjectIds = set;
   }
-  if (null != obj2.session.userId) {
+  if (null == obj2.session.userId) {
+    return Promise.resolve();
+  } else {
     const result = conjureProjectLink.conjureProjectLinkCode(arg0, tmp);
     const loading = tmp23.loading;
-    if (!loading.has(result)) {
+    value = loading.get(result);
+    if (null != value) {
+      return value;
+    } else {
       const backoffs = tmp23.backoffs;
-      value = backoffs.get(result);
+      const value2 = backoffs.get(result);
       let pending;
-      if (value != null) {
-        pending = value.pending;
+      if (value2 != null) {
+        pending = value2.pending;
       }
-      if (true !== pending) {
+      if (true === pending) {
+        return Promise.resolve();
+      } else {
         const status = ConjureSharedProjectStore.getStatus(arg0, tmp);
-        let tmp28 = null == status;
-        if (!tmp28) {
-          let tmp29 = "ready" === status.type;
-          if (tmp29) {
-            tmp29 = null == ConjureProjectStore.getProject(status.projectId);
-          }
-          tmp28 = tmp29;
+        if (null == status) {
+          let resolved = load(tmp23, arg0, tmp);
+        } else {
+          resolved = Promise.resolve();
         }
-        if (tmp28) {
-          load(tmp23, arg0, tmp);
-        }
+        return resolved;
       }
     }
   }

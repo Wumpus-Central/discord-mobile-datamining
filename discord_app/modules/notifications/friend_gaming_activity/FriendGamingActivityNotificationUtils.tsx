@@ -1,10 +1,10 @@
-// === Module 17318: FriendGamingActivityNotificationUtils ===
+// === Module 17375: FriendGamingActivityNotificationUtils ===
 
-// Module 17318 (FriendGamingActivityNotificationUtils)
+// Module 17375 (FriendGamingActivityNotificationUtils)
 import Constants from "Constants" /* 1071 */;
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1257 */;
-import UserSettings from "UserSettings" /* 4976 */;
-import NotificationConstants from "NotificationConstants" /* 5096 */;
+import UserSettings from "UserSettings" /* 4979 */;
+import NotificationConstants from "NotificationConstants" /* 5099 */;
 import size from "module_2" /* 2 */;
 
 const constants = NotificationConstants.NotificationSettingsUpdateType;

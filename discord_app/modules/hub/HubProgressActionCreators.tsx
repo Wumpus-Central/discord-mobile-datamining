@@ -2,7 +2,7 @@
 
 // Module 10509 (HubProgressActionCreators)
 import FlagUtils from "FlagUtils" /* 1406 */;
-import GuildStore from "GuildStore" /* 5022 */;
+import GuildStore from "GuildStore" /* 5025 */;
 
 const require = globalThis.__r;
 
@@ -22,7 +22,7 @@ export function setHubProgressActionComplete(guildId, JOIN_GUILD) {
     }
     if (hasItem) {
       items = [JOIN_GUILD];
-      const result = items(4981).updateUserGuildSettings(guildId, (hubProgress) => {
+      const result = items(4984).updateUserGuildSettings(guildId, (hubProgress) => {
         let flag = false;
         for (const item10008 of closure_0) {
           let obj = FlagUtils;
@@ -34,8 +34,8 @@ export function setHubProgressActionComplete(guildId, JOIN_GUILD) {
           continue;
         }
         return flag;
-      }, items(4981).UserSettingsDelay.INFREQUENT_USER_ACTION);
-      const obj = items(4981);
+      }, items(4984).UserSettingsDelay.INFREQUENT_USER_ACTION);
+      const obj = items(4984);
     }
   }
 }

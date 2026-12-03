@@ -1,7 +1,7 @@
-// === Module 11349: SavedMessagesTypes ===
+// === Module 11353: SavedMessagesTypes ===
 
-// Module 11349 (SavedMessagesTypes)
-import MessageRecordUtils from "MessageRecordUtils" /* 6076 */;
+// Module 11353 (SavedMessagesTypes)
+import MessageRecordUtils from "MessageRecordUtils" /* 6078 */;
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/saved_messages/SavedMessagesTypes.tsx");

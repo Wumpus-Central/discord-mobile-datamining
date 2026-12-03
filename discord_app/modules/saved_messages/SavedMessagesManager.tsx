@@ -1,9 +1,9 @@
-// === Module 20062: SavedMessagesManager ===
+// === Module 20432: SavedMessagesManager ===
 
-// Module 20062 (SavedMessagesManager)
-import SavedMessagesActions from "SavedMessagesActions" /* 11356 */;
+// Module 20432 (SavedMessagesManager)
+import SavedMessagesActions from "SavedMessagesActions" /* 11360 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
-import AutomaticLifecycleManager from "AutomaticLifecycleManager" /* 7519 */;
+import AutomaticLifecycleManager from "AutomaticLifecycleManager" /* 7522 */;
 
 require = fn;
 let closure_3 = async function _refreshSavedMessages() {
@@ -17,7 +17,7 @@ let closure_3 = async function _refreshSavedMessages() {
       const obj2 = { value, done: true };
       return obj2;
     } else {
-      return { value: "JSON", done: "JSON" };
+      return { value: "JSON", done: null };
     }
   } else {
     try {
@@ -47,7 +47,7 @@ let closure_3 = async function _refreshSavedMessages() {
       } else {
         const result = closure_128_0(closure_128_1[2]).showOverdueRemindersToast();
         c2 = 3;
-        return { value: "JSON", done: "JSON" };
+        return { value: "JSON", done: null };
       }
     } catch (tmp11) {
       c2 = tmp;

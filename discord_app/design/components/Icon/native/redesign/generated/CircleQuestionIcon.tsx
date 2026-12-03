@@ -2,7 +2,7 @@
 
 // Module 10235 (CircleQuestionIcon)
 import nativeDefault from "native" /* 575 */;
-import BaseIconImage from "BaseIconImage" /* 5863 */;
+import BaseIconImage from "BaseIconImage" /* 5865 */;
 import _mod10236 from "module_10236" /* 10236 */;
 import _mod10237 from "module_10237" /* 10237 */;
 import noop from "module_19" /* 19 */;

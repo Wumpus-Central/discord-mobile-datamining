@@ -1,12 +1,12 @@
-// === Module 11340: ForumPostDataLoader ===
+// === Module 11344: ForumPostDataLoader ===
 
-// Module 11340 (ForumPostDataLoader)
+// Module 11344 (ForumPostDataLoader)
 import SnowflakeUtilsDefault from "SnowflakeUtils" /* 11 */;
 import applyDefault from "apply" /* 12 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
-import ChannelStore from "ChannelStore" /* 5000 */;
-import ForumPostMessagesStore from "ForumPostMessagesStore" /* 8174 */;
-import ForumPostRecentMessageStore from "ForumPostRecentMessageStore" /* 10804 */;
+import ChannelStore from "ChannelStore" /* 5003 */;
+import ForumPostMessagesStore from "ForumPostMessagesStore" /* 8178 */;
+import ForumPostRecentMessageStore from "ForumPostRecentMessageStore" /* 10808 */;
 
 const require = globalThis.__r;
 
@@ -32,7 +32,7 @@ let closure_13 = async function _loadForumPostData() {
       const obj2 = { value, done: true };
       return obj2;
     } else {
-      return { value: "JSON", done: "JSON" };
+      return { value: "JSON", done: null };
     }
   } else {
     try {
@@ -104,7 +104,7 @@ let closure_15 = async function _loadForumPostDataForChannelId(arg0) {
       const obj2 = { value, done: true };
       return obj2;
     } else {
-      return { value: "JSON", done: "JSON" };
+      return { value: "JSON", done: null };
     }
   } else {
     try {
@@ -131,7 +131,7 @@ let closure_15 = async function _loadForumPostDataForChannelId(arg0) {
             c4 = 0;
             refs.finishRequesting(closure_0, nextBatch);
             c6 = 3;
-            return { value: "JSON", done: "JSON" };
+            return { value: "JSON", done: null };
           } else {
             channel = channel.getChannel(closure_0);
             let guild_id;
@@ -143,7 +143,7 @@ let closure_15 = async function _loadForumPostDataForChannelId(arg0) {
               c4 = 0;
               refs.finishRequesting(closure_0, nextBatch);
               c6 = 3;
-              return { value: "JSON", done: "JSON" };
+              return { value: "JSON", done: null };
             } else {
               const HTTP = require("HTTPUtils").HTTP;
               const request = { url: Endpoints.FORUM_POSTS(closure_0), body: null, rejectWithError: true };
@@ -195,7 +195,7 @@ let closure_15 = async function _loadForumPostDataForChannelId(arg0) {
     }
   }
 };
-const computeThreadIdsSnapshot = fn(9005).computeThreadIdsSnapshot;
+const computeThreadIdsSnapshot = fn(9008).computeThreadIdsSnapshot;
 const Endpoints = fn(1071).Endpoints;
 class DefaultDict {
   constructor(arg0) {

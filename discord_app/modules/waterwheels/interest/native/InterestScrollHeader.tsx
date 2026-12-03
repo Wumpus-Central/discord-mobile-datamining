@@ -1,18 +1,18 @@
-// === Module 18234: InterestScrollHeader ===
+// === Module 18295: InterestScrollHeader ===
 
-// Module 18234 (InterestScrollHeader)
+// Module 18295 (InterestScrollHeader)
 import nativeDefault from "native" /* 575 */;
-import _mod1656 from "module_1656" /* 1656 */;
-import _mod1709 from "module_1709" /* 1709 */;
-import Text_Text from "Text/Text" /* 5670 */;
+import _mod1657 from "module_1657" /* 1657 */;
+import _mod1710 from "module_1710" /* 1710 */;
+import Text_Text from "Text/Text" /* 5672 */;
 import noop from "module_19" /* 19 */;
 
-const _modDef1656 = _mod1656;
+const _modDef1657 = _mod1657;
 
 require = fn;
 const View = fn(17).View;
 const jsx = fn(21).jsx;
-const createStyles = fn(5151);
+const createStyles = fn(5154);
 let closure_5 = createStyles.createStyles({ title: { flex: 1, alignItems: "center", justifyContent: "center", minWidth: 0 }, normal: { maxWidth: "100%" } });
 let closure_6 = { code: "(function InterestScrollHeaderTsx1(event){let[scrollY,onViewportScroll,scheduleOnRN]=this.__closure;scrollY.set(event.contentOffset.y);if(onViewportScroll!=null)scheduleOnRN(onViewportScroll,event.contentOffset.y,event.layoutMeasurement.height);})" };
 let items = [{ code: "(function interestHeaderElevation_InterestScrollHeaderTsx2(scrollOffset,collapseOffset){let[tokens]=this.__closure;const progress=Math.max(0,Math.min(1,(scrollOffset-collapseOffset-tokens.space.PX_16)/tokens.space.PX_48));return progress*progress*(3-2*progress);})" }, nativeDefault];
@@ -31,8 +31,8 @@ const size = fn(2);
 let result = size.fileFinishedImporting("modules/waterwheels/interest/native/InterestScrollHeader.tsx");
 
 export function useInterestScrollHeader(onScroll) {
-  const sharedValue = _mod1656.useSharedValue(0);
-  items = [closure_6, sharedValue, onScroll, _mod1709.scheduleOnRN];
+  const sharedValue = _mod1657.useSharedValue(0);
+  items = [closure_6, sharedValue, onScroll, _mod1710.scheduleOnRN];
   c0 = undefined;
   c1 = undefined;
   c2 = undefined;
@@ -51,7 +51,7 @@ export function useInterestScrollHeader(onScroll) {
   InterestScrollHeaderTsx1.__closure = items1;
   InterestScrollHeaderTsx1.__workletHash = 6332981046127;
   InterestScrollHeaderTsx1.__initData = tmp2;
-  return { scrollY: sharedValue, onScroll: _mod1656.useAnimatedScrollHandler(InterestScrollHeaderTsx1) };
+  return { scrollY: sharedValue, onScroll: _mod1657.useAnimatedScrollHandler(InterestScrollHeaderTsx1) };
 }
 export { interestHeaderElevation };
 export function InterestCompactTitle(collapseOffset) {
@@ -78,10 +78,10 @@ export function InterestCompactTitle(collapseOffset) {
   InterestScrollHeaderTsx3.__workletHash = 14684811456024;
   InterestScrollHeaderTsx3.__initData = tmp4;
   const obj2 = { style: tmp.title, collapsable: false, children: null };
-  const animatedStyle = _mod1656.useAnimatedStyle(InterestScrollHeaderTsx3);
+  const animatedStyle = _mod1657.useAnimatedStyle(InterestScrollHeaderTsx3);
   const obj3 = { pointerEvents: "none", accessibilityElementsHidden: true, importantForAccessibility: "no-hide-descendants", style: null, children: jsx(Text_Text.Text, { variant: "body-md/semibold", lineClamp: 1, children: title }) };
   const items2 = [tmp.normal, animatedStyle];
   obj3.style = items2;
-  obj2.children = jsx(_modDef1656.View, { pointerEvents: "none", accessibilityElementsHidden: true, importantForAccessibility: "no-hide-descendants", style: null, children: jsx(Text_Text.Text, { variant: "body-md/semibold", lineClamp: 1, children: title }) });
+  obj2.children = jsx(_modDef1657.View, { pointerEvents: "none", accessibilityElementsHidden: true, importantForAccessibility: "no-hide-descendants", style: null, children: jsx(Text_Text.Text, { variant: "body-md/semibold", lineClamp: 1, children: title }) });
   return <View style={tmp.title} collapsable={false}>{null}</View>;
 }

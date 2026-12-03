@@ -1,10 +1,10 @@
-// === Module 20197: IntegrationAppUtils ===
+// === Module 20567: IntegrationAppUtils ===
 
-// Module 20197 (IntegrationAppUtils)
+// Module 20567 (IntegrationAppUtils)
 import SnowflakeUtilsDefault from "SnowflakeUtils" /* 11 */;
 import util from "util" /* 1112 */;
-import UserUtilsDefault from "UserUtils" /* 5207 */;
-import OAuth2Scopes from "OAuth2Scopes" /* 5786 */;
+import UserUtilsDefault from "UserUtils" /* 5210 */;
+import OAuth2Scopes from "OAuth2Scopes" /* 5788 */;
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/integration_settings/IntegrationAppUtils.tsx");

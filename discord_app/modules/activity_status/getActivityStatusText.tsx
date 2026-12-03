@@ -2,10 +2,10 @@
 
 // Module 10415 (getActivityStatusText)
 import util from "util" /* 1112 */;
-import ActivityTypes from "ActivityTypes" /* 5536 */;
-import conjurePresenceActivity from "conjurePresenceActivity" /* 7714 */;
-import isCrunchyrollActivityDefault from "isCrunchyrollActivity" /* 8701 */;
-import isEmbeddedActivityDefault from "isEmbeddedActivity" /* 9258 */;
+import ActivityTypes from "ActivityTypes" /* 5538 */;
+import conjurePresenceActivity from "conjurePresenceActivity" /* 7717 */;
+import isCrunchyrollActivityDefault from "isCrunchyrollActivity" /* 8704 */;
+import isEmbeddedActivityDefault from "isEmbeddedActivity" /* 9261 */;
 import StatusDisplayTypes from "StatusDisplayTypes" /* 10416 */;
 import getChannelCopyForEmbeddedActivityDefault from "getChannelCopyForEmbeddedActivity" /* 10417 */;
 import isListeningOnSpotifyDefault from "isListeningOnSpotify" /* 10418 */;

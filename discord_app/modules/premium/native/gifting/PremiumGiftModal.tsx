@@ -2,7 +2,7 @@
 
 // Module 10249 (PremiumGiftModal)
 import nativeDefault from "native" /* 575 */;
-import ModalActionCreatorsDefault from "ModalActionCreators" /* 5717 */;
+import ModalActionCreatorsDefault from "ModalActionCreators" /* 5719 */;
 import PremiumAnalyticsUtils from "PremiumAnalyticsUtils" /* 10070 */;
 import PremiumGiftPlanSelectDefault from "PremiumGiftPlanSelect" /* 10250 */;
 import _slicedToArray from "module_32" /* 32 */;
@@ -14,7 +14,7 @@ const jsx = fn(21).jsx;
 const PremiumGiftScreens = { PLAN_SELECT: "PremiumGiftPlanSelect", REWARD_SELECT: "GiftingSKUSelect", CUSTOMIZATION: "PremiumGiftCustomization", SUCCESS: "PremiumGiftSuccess", GIFTING_BADGE: "GiftingBadgePostPurchase" };
 let obj2 = { [PLAN_SELECT]: fn(10070).PaymentFlowStep.SKU_SELECT, [REWARD_SELECT]: fn(10070).PaymentFlowStep.REWARD_SKU_SELECT, [CUSTOMIZATION]: fn(10070).PaymentFlowStep.PLAN_SELECT, [SUCCESS]: fn(10070).PaymentFlowStep.CONFIRM, [GIFTING_BADGE]: fn(10070).PaymentFlowStep.CONFIRM };
 ({ PLAN_SELECT, REWARD_SELECT, CUSTOMIZATION, SUCCESS, GIFTING_BADGE } = PremiumGiftScreens);
-const createStyles = fn(5151);
+const createStyles = fn(5154);
 let obj4 = { header: { backgroundColor: nativeDefault.colors.BACKGROUND_BASE_LOW, shadowColor: "transparent" } };
 let closure_9 = createStyles.createStyles(obj4);
 const size = fn(2);
@@ -156,7 +156,7 @@ export default function PremiumGiftModal(analyticsLocations) {
         currentProgress: currentProgress.currentProgress,
         onSendGift() {
           obj2 = { analyticsLocations: null };
-          items = [analyticsLocations(7593).GIFTING_BADGE_POST_PURCHASE];
+          items = [analyticsLocations(7596).GIFTING_BADGE_POST_PURCHASE];
           obj2.analyticsLocations = items;
           analyticsLocation(10248).openGiftModal(obj2);
         }

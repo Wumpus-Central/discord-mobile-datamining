@@ -1,19 +1,19 @@
-// === Module 13440: ContactSyncUtils ===
+// === Module 13436: ContactSyncUtils ===
 
-// Module 13440 (ContactSyncUtils)
+// Module 13436 (ContactSyncUtils)
 import initialize from "initialize" /* 504 */;
 import SentryUtilsDefault from "SentryUtils" /* 1243 */;
 import discord_common_AnalyticsUtils from "discord_common/AnalyticsUtils" /* 1265 */;
 import utils_PlatformUtils from "utils/PlatformUtils" /* 1360 */;
 import FlagUtils from "FlagUtils" /* 1406 */;
-import HelpdeskUtilsDefault from "HelpdeskUtils" /* 2190 */;
-import UserSettings from "UserSettings" /* 4976 */;
-import ModalActionCreatorsDefault from "ModalActionCreators" /* 5717 */;
-import TrackedHTTPUtilsDefault from "TrackedHTTPUtils" /* 5822 */;
-import LinkingDefault from "Linking" /* 5856 */;
-import ContactSyncManager from "ContactSyncManager" /* 13441 */;
+import HelpdeskUtilsDefault from "HelpdeskUtils" /* 2191 */;
+import UserSettings from "UserSettings" /* 4979 */;
+import ModalActionCreatorsDefault from "ModalActionCreators" /* 5719 */;
+import TrackedHTTPUtilsDefault from "TrackedHTTPUtils" /* 5824 */;
+import LinkingDefault from "Linking" /* 5858 */;
+import ContactSyncManager from "ContactSyncManager" /* 13437 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
-import ConnectedAccountsStore from "ConnectedAccountsStore" /* 7375 */;
+import ConnectedAccountsStore from "ConnectedAccountsStore" /* 7378 */;
 
 require = fn;
 let closure_18 = async function _uploadContacts(arg0) {
@@ -27,7 +27,7 @@ let closure_18 = async function _uploadContacts(arg0) {
       const obj2 = { value, done: true };
       return obj2;
     } else {
-      return { value: "JSON", done: "JSON" };
+      return { value: "JSON", done: null };
     }
   } else {
     try {
@@ -99,9 +99,9 @@ let closure_18 = async function _uploadContacts(arg0) {
   }
 };
 const NativeModules = fn(17).NativeModules;
-const ContactSyncPersistedStore = fn(13439);
+const ContactSyncPersistedStore = fn(13435);
 ({ useContactSyncStore: closure_6, clearDismissState: metroImportDefault, deleteStoredContacts: closure_8 } = ContactSyncPersistedStore);
-const ContactSyncConstants = fn(13438);
+const ContactSyncConstants = fn(13434);
 ({ CONTACT_SYNC_MODAL_KEY: closure_9, ContactPermissions: closure_10, ContactSyncSuggestionsSetting: closure_11 } = ContactSyncConstants);
 const Constants = fn(1071);
 ({ Endpoints: closure_12, PlatformTypes: map1, FriendDiscoveryFlags: closure_14, HelpdeskArticles: closure_15 } = Constants);

@@ -1,7 +1,7 @@
-// === Module 12040: MobileGoLiveUpsellExperiment ===
+// === Module 12042: MobileGoLiveUpsellExperiment ===
 
-// Module 12040 (MobileGoLiveUpsellExperiment)
-import ApexExperiment from "ApexExperiment" /* 1452 */;
+// Module 12042 (MobileGoLiveUpsellExperiment)
+import ApexExperiment from "ApexExperiment" /* 1453 */;
 import size from "module_2" /* 2 */;
 
 const obj = { name: "2026-04-mobile-go-live-upsell", kind: "user", defaultConfig: { showMobileGoLiveUpsell: false }, variations: null };

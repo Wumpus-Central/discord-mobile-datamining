@@ -1,10 +1,10 @@
-// === Module 18682: useConjureProjectSettingsDraft ===
+// === Module 19060: useConjureProjectSettingsDraft ===
 
-// Module 18682 (useConjureProjectSettingsDraft)
+// Module 19060 (useConjureProjectSettingsDraft)
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
-import ConjureProjectStore from "ConjureProjectStore" /* 5335 */;
+import ConjureProjectStore from "ConjureProjectStore" /* 5338 */;
 
 const require = globalThis.__r;
 
@@ -312,7 +312,7 @@ export default function useConjureProjectSettingsDraft(arg0, arg1) {
         const obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "JSON", done: "JSON" };
+        return { value: "JSON", done: null };
       }
     } else {
       try {
@@ -334,18 +334,21 @@ export default function useConjureProjectSettingsDraft(arg0, arg1) {
               if (null != closure_1) {
                 if (null != stateFromStores.preview_application_id) {
                   if (ref.current !== closure_1) {
-                    if (ref2.current) {
-                      c5 = 3;
-                      return { value: false, done: true };
-                    } else {
-                      ref2.current = true;
-                      closure_2_26(true);
-                      c3 = 1;
-                      c4 = 2;
-                      c5 = 1;
-                      const obj5 = { value: closure_0(tmp62[14]).fetchConjureAppInGuild(stateFromStores, closure_1), done: false };
-                      return obj5;
+                    if (!obj13.approvesConjureProjectPermissions(integrationStatus.getIntegrationStatus(stateFromStores.id))) {
+                      if (ref2.current) {
+                        c5 = 3;
+                        return { value: false, done: true };
+                      } else {
+                        ref2.current = true;
+                        closure_2_26(true);
+                        c3 = 1;
+                        c4 = 2;
+                        c5 = 1;
+                        const obj5 = { value: closure_0(tmp63[15]).fetchConjureAppInGuild(stateFromStores, closure_1), done: false };
+                        return obj5;
+                      }
                     }
+                    obj13 = closure_0(tmp63[14]);
                   }
                 }
               }
@@ -357,7 +360,7 @@ export default function useConjureProjectSettingsDraft(arg0, arg1) {
           c3 = 0;
           closure_129_28.current = false;
           closure_129_26(false);
-          throw tmp62;
+          throw tmp63;
         } else if (2 === tmp7) {
           if (arg0 === 1) {
             c5 = 3;
@@ -383,7 +386,7 @@ export default function useConjureProjectSettingsDraft(arg0, arg1) {
             } else {
               c4 = 3;
               c5 = 1;
-              const obj8 = { value: closure_0(tmp62[15]).requestConjureInstallConsent(closure_129_2.id, closure_129_1), done: false };
+              const obj8 = { value: closure_0(tmp63[16]).requestConjureInstallConsent(closure_129_2.id, closure_129_1), done: false };
               return obj8;
             }
           }
@@ -401,7 +404,7 @@ export default function useConjureProjectSettingsDraft(arg0, arg1) {
           } else {
             c4 = 4;
             c5 = 1;
-            const obj11 = { value: closure_0(tmp62[14]).fetchConjureAppInGuild(closure_129_2, closure_129_1), done: false };
+            const obj11 = { value: closure_0(tmp63[15]).fetchConjureAppInGuild(closure_129_2, closure_129_1), done: false };
             return obj11;
           }
         } else if (arg0 === 1) {
@@ -415,7 +418,7 @@ export default function useConjureProjectSettingsDraft(arg0, arg1) {
           const obj12 = { value, done: true };
           return obj12;
         } else {
-          closure_128_1 = tmp70;
+          closure_128_1 = tmp71;
           if (closure_128_1) {
             closure_129_27.current = closure_129_1;
           }
@@ -426,10 +429,10 @@ export default function useConjureProjectSettingsDraft(arg0, arg1) {
           const obj = { value: closure_128_1, done: true };
           return obj;
         }
-      } catch (tmp62) {
+      } catch (tmp63) {
         if (tmp4 === c3) {
           c5 = tmp2;
-          throw tmp62;
+          throw tmp63;
         } else {
           c4 = tmp;
         }
@@ -447,7 +450,7 @@ export default function useConjureProjectSettingsDraft(arg0, arg1) {
         const obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "JSON", done: "JSON" };
+        return { value: "JSON", done: null };
       }
     } else {
       try {
@@ -464,9 +467,9 @@ export default function useConjureProjectSettingsDraft(arg0, arg1) {
             closure_129_0 = closure_0;
             closure_129_1 = undefined;
             if (closure_0.length > closure_0(stateFromStores[11]).MAX_PROJECT_COLLABORATOR_ROLES) {
-              const intl = closure_0(stateFromStores[16]).intl;
+              const intl = closure_0(stateFromStores[17]).intl;
               const obj4 = { max: closure_0(stateFromStores[11]).MAX_PROJECT_COLLABORATOR_ROLES };
-              closure_1_23(intl.formatToPlainString(tmp16(stateFromStores[17])["dH7+/Z"], obj4));
+              closure_1_23(intl.formatToPlainString(tmp16(stateFromStores[18])["dH7+/Z"], obj4));
             } else {
               function apply() {
                 closure_2_15(closure_1_0);
@@ -548,7 +551,7 @@ export default function useConjureProjectSettingsDraft(arg0, arg1) {
         const obj4 = { value, done: true };
         return obj4;
       } else {
-        return { value: "JSON", done: "JSON" };
+        return { value: "JSON", done: null };
       }
     } else {
       try {
@@ -567,8 +570,8 @@ export default function useConjureProjectSettingsDraft(arg0, arg1) {
                 if (!first3) {
                   let result = null;
                   if (closure_32) {
-                    result = tmp4(tmp92[18]).conjureProjectNameError(trimmed);
-                    const obj2 = tmp4(tmp92[18]);
+                    result = tmp4(tmp92[19]).conjureProjectNameError(trimmed);
+                    const obj2 = tmp4(tmp92[19]);
                   }
                   if (null != result) {
                     closure_2_22(result);
@@ -619,7 +622,7 @@ export default function useConjureProjectSettingsDraft(arg0, arg1) {
                     if (changed) {
                       guild_id = 3;
                       c4 = 1;
-                      const obj7 = { value: tmp4(tmp92[19]).updateProjectSettings(tmp4, obj6), done: false };
+                      const obj7 = { value: tmp4(tmp92[20]).updateProjectSettings(tmp4, obj6), done: false };
                       return obj7;
                     }
                   }
@@ -635,8 +638,8 @@ export default function useConjureProjectSettingsDraft(arg0, arg1) {
           throw tmp92;
         } else if (2 === tmp8) {
           c3 = 1;
-          const intl = tmp4(tmp92[16]).intl;
-          closure_128_24(intl.string(guild_id(tmp92[17])["9JPr8h"]));
+          const intl = tmp4(tmp92[17]).intl;
+          closure_128_24(intl.string(guild_id(tmp92[18])["9JPr8h"]));
           c3 = 0;
           closure_128_21(false);
           c4 = 3;
@@ -665,13 +668,13 @@ export default function useConjureProjectSettingsDraft(arg0, arg1) {
         }
         if (closure_128_3()) {
           if (!closure_128_6()) {
-            const intl3 = tmp4(tmp92[16]).intl;
-            closure_128_25(intl3.string(guild_id(tmp92[17])["9JPr8h"]));
+            const intl3 = tmp4(tmp92[17]).intl;
+            closure_128_25(intl3.string(guild_id(tmp92[18])["9JPr8h"]));
             const tmp75 = "experimental";
           }
         } else {
-          const intl2 = tmp4(tmp92[16]).intl;
-          closure_128_24(intl2.string(guild_id(tmp92[17]).XzkNBw));
+          const intl2 = tmp4(tmp92[17]).intl;
+          closure_128_24(intl2.string(guild_id(tmp92[18]).XzkNBw));
         }
         c3 = 0;
         closure_128_21(false);

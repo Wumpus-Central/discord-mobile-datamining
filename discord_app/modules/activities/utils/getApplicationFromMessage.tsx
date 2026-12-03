@@ -1,10 +1,10 @@
-// === Module 14632: getApplicationFromMessage ===
+// === Module 14667: getApplicationFromMessage ===
 
-// Module 14632 (getApplicationFromMessage)
-import ApplicationRecord from "ApplicationRecord" /* 2145 */;
+// Module 14667 (getApplicationFromMessage)
+import ApplicationRecord from "ApplicationRecord" /* 2146 */;
 
-const SpotifyApplication = fn(14629).SpotifyApplication;
-const isSpotifyParty = fn(7679).isSpotifyParty;
+const SpotifyApplication = fn(14664).SpotifyApplication;
+const isSpotifyParty = fn(7682).isSpotifyParty;
 const size = fn(2);
 const result = size.fileFinishedImporting("modules/activities/utils/getApplicationFromMessage.tsx");
 

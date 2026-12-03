@@ -1,9 +1,9 @@
-// === Module 17649: DesignSystemAnimatedAssetSetting ===
+// === Module 17706: DesignSystemAnimatedAssetSetting ===
 
-// Module 17649 (DesignSystemAnimatedAssetSetting)
+// Module 17706 (DesignSystemAnimatedAssetSetting)
 import Constants from "Constants" /* 1071 */;
-import SettingsConstants from "SettingsConstants" /* 8375 */;
-import SettingBuilders from "SettingBuilders" /* 11617 */;
+import SettingsConstants from "SettingsConstants" /* 8379 */;
+import SettingBuilders from "SettingBuilders" /* 11619 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;

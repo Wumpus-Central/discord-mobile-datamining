@@ -1,10 +1,10 @@
-// === Module 13169: ChatInputCharCounter ===
+// === Module 13164: ChatInputCharCounter ===
 
-// Module 13169 (ChatInputCharCounter)
+// Module 13164 (ChatInputCharCounter)
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1112 */;
-import ToastActionCreatorsDefault from "ToastActionCreators" /* 5859 */;
-import PremiumUpsellUtilsDefault from "PremiumUpsellUtils" /* 9883 */;
+import ToastActionCreatorsDefault from "ToastActionCreators" /* 5861 */;
+import PremiumUpsellUtilsDefault from "PremiumUpsellUtils" /* 9884 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
 import UserStore from "UserStore" /* 1388 */;
@@ -15,7 +15,7 @@ const Constants = fn(1071);
 const PremiumUpsellTypes = fn(1390).PremiumUpsellTypes;
 const jsxProd = fn(21);
 ({ jsx: closure_9, jsxs: closure_10 } = jsxProd);
-const createStyles = fn(5151);
+const createStyles = fn(5154);
 let obj = { container: { flexDirection: "row", alignItems: "center", gap: nativeDefault.space.PX_4 } };
 let closure_11 = createStyles.createStyles(obj);
 class ChatCounter {

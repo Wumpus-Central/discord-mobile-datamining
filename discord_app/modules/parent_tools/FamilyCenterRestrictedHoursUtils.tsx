@@ -1,9 +1,9 @@
-// === Module 10673: FamilyCenterRestrictedHoursUtils ===
+// === Module 10677: FamilyCenterRestrictedHoursUtils ===
 
-// Module 10673 (FamilyCenterRestrictedHoursUtils)
+// Module 10677 (FamilyCenterRestrictedHoursUtils)
 import util from "util" /* 1112 */;
 import user from "user" /* 1401 */;
-import _modDef2902 from "module_2902" /* 2902 */;
+import _modDef2903 from "module_2903" /* 2903 */;
 import size from "module_2" /* 2 */;
 
 function setsEqual(set, set2) {
@@ -27,13 +27,13 @@ function formatDays(days) {
   set = new Set(days);
   if (setsEqual(set, set2)) {
     const intl3 = util.intl;
-    return intl3.string(_modDef2902.bPjqd1);
+    return intl3.string(_modDef2903.bPjqd1);
   } else if (setsEqual(set, set)) {
     const intl2 = util.intl;
-    return intl2.string(_modDef2902["4dr9L9"]);
+    return intl2.string(_modDef2903["4dr9L9"]);
   } else if (setsEqual(set, set1)) {
     const intl = util.intl;
-    return intl.string(_modDef2902["6lTTJ+"]);
+    return intl.string(_modDef2903["6lTTJ+"]);
   } else {
     const _Intl = Intl;
     const dateTimeFormat = new Intl.DateTimeFormat(util.intl.currentLocale, { weekday: "short" });
@@ -96,7 +96,7 @@ export function formatDuration(arg0) {
   const result = arg0 / 60;
   const intl = util.intl;
   const formatToPlainString = intl.formatToPlainString;
-  const tmp3 = _modDef2902;
+  const tmp3 = _modDef2903;
   if (isIntegerResult) {
     const obj2 = { hours: result };
     let formatToPlainStringResult = formatToPlainString(tmp3.hFDcmZ, obj2);
@@ -127,9 +127,9 @@ export function formatRestrictedScheduleInAppSubtitle(startTime) {
       const endTime2 = startTime.endTime;
       const formatResult = dateTimeFormat.format(date);
       if (60 * startTime2.hours + startTime2.minutes > 60 * endTime2.hours + endTime2.minutes) {
-        let OxveI8 = _modDef2902.OxveI8;
+        let OxveI8 = _modDef2903.OxveI8;
       } else {
-        OxveI8 = _modDef2902["ERTn+E"];
+        OxveI8 = _modDef2903["ERTn+E"];
       }
       const intl = util.intl;
       const obj = { days: tmp5, startTime: formatResult, endTime: dateTimeFormat1.format(date1) };

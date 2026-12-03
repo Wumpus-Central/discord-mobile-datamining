@@ -1,7 +1,7 @@
-// === Module 19871: CampInDmExperiment ===
+// === Module 20241: CampInDmExperiment ===
 
-// Module 19871 (CampInDmExperiment)
-import ApexExperiment from "ApexExperiment" /* 1452 */;
+// Module 20241 (CampInDmExperiment)
+import ApexExperiment from "ApexExperiment" /* 1453 */;
 import size from "module_2" /* 2 */;
 
 const obj = { kind: "user", name: "2026-10-camp-in-dm", defaultConfig: { disableIdleDisconnect: false }, variations: null };

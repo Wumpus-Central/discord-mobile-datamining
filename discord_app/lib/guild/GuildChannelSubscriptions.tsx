@@ -1,8 +1,8 @@
-// === Module 11889: GuildChannelSubscriptions ===
+// === Module 11891: GuildChannelSubscriptions ===
 
-// Module 11889 (GuildChannelSubscriptions)
+// Module 11891 (GuildChannelSubscriptions)
 import applyDefault from "apply" /* 12 */;
-import privDefault from "priv" /* 1456 */;
+import privDefault from "priv" /* 1457 */;
 import size from "module_2" /* 2 */;
 
 let result = size.fileFinishedImporting("lib/guild/GuildChannelSubscriptions.tsx");

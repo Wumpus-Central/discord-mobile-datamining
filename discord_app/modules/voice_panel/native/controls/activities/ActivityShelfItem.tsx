@@ -1,27 +1,27 @@
-// === Module 19713: ActivityShelfItem ===
+// === Module 20081: ActivityShelfItem ===
 
-// Module 19713 (ActivityShelfItem)
+// Module 20081 (ActivityShelfItem)
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1112 */;
 import native from "native" /* 1187 */;
-import getDevicePixelRatioDefault from "getDevicePixelRatio" /* 2025 */;
-import native2 from "native" /* 5212 */;
-import Text_Text from "Text/Text" /* 5670 */;
-import NicknameUtilsDefault from "NicknameUtils" /* 5765 */;
-import NativeViewDefault from "NativeView" /* 6612 */;
-import Pressables from "Pressables" /* 6765 */;
-import ApplicationCommandTypes from "ApplicationCommandTypes" /* 8206 */;
-import TestModeUtils from "TestModeUtils" /* 9444 */;
-import useActivityShelfItem from "useActivityShelfItem" /* 12776 */;
-import useEmbeddedActivityBackgroundDefault from "useEmbeddedActivityBackground" /* 12777 */;
-import ActivityShelfBadgeDefault from "ActivityShelfBadge" /* 12808 */;
-import useLaunchingActivityButtonStateDefault from "useLaunchingActivityButtonState" /* 12866 */;
-import getItemSubtitleForMaxPlayers from "getItemSubtitleForMaxPlayers" /* 12874 */;
-import _modDef13585 from "module_13585" /* 13585 */;
-import ActivityShelfItemBackgroundDefault from "ActivityShelfItemBackground" /* 19710 */;
-import ActivityShelfItemSummaryDefault from "ActivityShelfItemSummary" /* 19711 */;
-import useActivityUsersDefault from "useActivityUsers" /* 19712 */;
-import _modDef19714 from "module_19714" /* 19714 */;
+import getDevicePixelRatioDefault from "getDevicePixelRatio" /* 2026 */;
+import native2 from "native" /* 5215 */;
+import Text_Text from "Text/Text" /* 5672 */;
+import NicknameUtilsDefault from "NicknameUtils" /* 5767 */;
+import NativeViewDefault from "NativeView" /* 6614 */;
+import Pressables from "Pressables" /* 6768 */;
+import ApplicationCommandTypes from "ApplicationCommandTypes" /* 8210 */;
+import TestModeUtils from "TestModeUtils" /* 9447 */;
+import useActivityShelfItem from "useActivityShelfItem" /* 12769 */;
+import useEmbeddedActivityBackgroundDefault from "useEmbeddedActivityBackground" /* 12770 */;
+import ActivityShelfBadgeDefault from "ActivityShelfBadge" /* 12801 */;
+import useLaunchingActivityButtonStateDefault from "useLaunchingActivityButtonState" /* 12859 */;
+import getItemSubtitleForMaxPlayers from "getItemSubtitleForMaxPlayers" /* 12867 */;
+import _modDef13581 from "module_13581" /* 13581 */;
+import ActivityShelfItemBackgroundDefault from "ActivityShelfItemBackground" /* 20078 */;
+import ActivityShelfItemSummaryDefault from "ActivityShelfItemSummary" /* 20079 */;
+import useActivityUsersDefault from "useActivityUsers" /* 20080 */;
+import _modDef20082 from "module_20082" /* 20082 */;
 import noop from "module_19" /* 19 */;
 
 const useActivityShelfItemDefault = useActivityShelfItem;
@@ -67,7 +67,7 @@ function ParticipantsText(arg0) {
   ({ participantsContainer: arr2[0], overlayBubble: arr2[1] } = tmp);
   obj2.style = items;
   const tmp2Result = NativeViewDefault;
-  const items1 = [timestampProducer(native.Icon, { source: _modDef13585, size: native.Icon.Sizes.EXTRA_SMALL, color: "white" }), ];
+  const items1 = [timestampProducer(native.Icon, { source: _modDef13581, size: native.Icon.Sizes.EXTRA_SMALL, color: "white" }), ];
   const obj4 = { lineClamp: 1, style: tmp.participantsText, variant: "footnote/medium", color: "text-overlay-light", children: null };
   if (action === useActivityShelfItem.ActivityAction.START) {
     let num2 = activityItem.application.maxParticipants;
@@ -93,10 +93,10 @@ const ThemeTypes = fn(1071).ThemeTypes;
 const ANDROID_FOREGROUND_RIPPLE = fn(1191).ANDROID_FOREGROUND_RIPPLE;
 const jsxProd = fn(21);
 ({ jsx: closure_6, Fragment: metroImportDefault, jsxs: closure_8 } = jsxProd);
-const createStyles = fn(5151);
+const createStyles = fn(5154);
 let obj2 = { container: { borderRadius: nativeDefault.radii.md, overflow: "hidden", height: 120, position: "relative", backgroundColor: "black", justifyContent: "center" }, imageOuterContainer: { justifyContent: "center", alignItems: "center" }, ongoingActivityJoinedContainer: { position: "absolute", width: "100%", height: "100%", backgroundColor: "rgba(255,255,255,0.5)", zIndex: 1 }, overlayBubble: null, participantsContainer: null, participantsText: null, developerIconContainer: null, developerIconColor: null };
 let obj4 = { backgroundColor: null, borderRadius: null };
-const ColorUtils = fn(5148);
+const ColorUtils = fn(5151);
 obj4.backgroundColor = ColorUtils.hexWithOpacity(nativeDefault.unsafe_rawColors.BLACK, 0.5);
 obj4.borderRadius = nativeDefault.radii.round;
 obj2.overlayBubble = obj4;
@@ -162,7 +162,7 @@ export default function ActivityShelfItem(arg0) {
     tmp15Result3 = null;
     if (isTestModeForApplication) {
       const obj9 = { style: tmp.developerIconContainer, children: null };
-      const obj10 = { size: native.Icon.Sizes.REFRESH_SMALL_16, source: _modDef19714, color: tmp.developerIconColor.color };
+      const obj10 = { size: native.Icon.Sizes.REFRESH_SMALL_16, source: _modDef20082, color: tmp.developerIconColor.color };
       obj9.children = timestampProducer(native.Icon, obj10);
       tmp15Result3 = timestampProducer(NativeViewDefault, obj9);
       const tmp3Result4 = NativeViewDefault;

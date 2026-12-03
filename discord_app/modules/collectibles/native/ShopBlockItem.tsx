@@ -1,15 +1,15 @@
-// === Module 17680: ShopBlockItem ===
+// === Module 17737: ShopBlockItem ===
 
-// Module 17680 (ShopBlockItem)
+// Module 17737 (ShopBlockItem)
 import nativeDefault from "native" /* 575 */;
-import ShopBlockType from "ShopBlockType" /* 8270 */;
+import ShopBlockType from "ShopBlockType" /* 8274 */;
 import noop from "module_19" /* 19 */;
-import CollectiblesCategoryStore from "CollectiblesCategoryStore" /* 8240 */;
+import CollectiblesCategoryStore from "CollectiblesCategoryStore" /* 8244 */;
 
 require = fn;
 const View = fn(17).View;
 const jsx = fn(21).jsx;
-const createStyles = fn(5151);
+const createStyles = fn(5154);
 let obj2 = { shopBlockSpacing: { marginTop: nativeDefault.space.PX_16 } };
 let closure_7 = createStyles.createStyles(obj2);
 const size = fn(2);

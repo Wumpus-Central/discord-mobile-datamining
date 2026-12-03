@@ -1,27 +1,27 @@
-// === Module 19455: PlayableGameHeader ===
+// === Module 19823: PlayableGameHeader ===
 
-// Module 19455 (PlayableGameHeader)
+// Module 19823 (PlayableGameHeader)
 import nativeDefault from "native" /* 575 */;
-import _mod1656 from "module_1656" /* 1656 */;
-import spring_spring from "spring/spring" /* 5681 */;
-import timing_timing from "timing/timing" /* 5696 */;
+import _mod1657 from "module_1657" /* 1657 */;
+import spring_spring from "spring/spring" /* 5683 */;
+import timing_timing from "timing/timing" /* 5698 */;
 import noop from "module_19" /* 19 */;
-import AccessibilityStore from "AccessibilityStore" /* 5152 */;
+import AccessibilityStore from "AccessibilityStore" /* 5155 */;
 
 const require = globalThis.__r;
 
 require = fn;
 get_ActivityIndicator = fn(17);
 ({ PixelRatio: closure_4, View: hasOwnProperty } = get_ActivityIndicator);
-const orbAmount = fn(6012).PLAYABLE_REWARD_ORB_QUANTITY;
+const orbAmount = fn(6014).PLAYABLE_REWARD_ORB_QUANTITY;
 const jsxProd = fn(21);
 ({ jsx: closure_8, jsxs: closure_9 } = jsxProd);
 let c10 = 1.25;
-const TextVariantsFlat = fn(5671).TextVariantsFlat;
+const TextVariantsFlat = fn(5673).TextVariantsFlat;
 const lineHeight = TextVariantsFlat.find((name) => "body-sm/medium" === name.name).lineHeight;
 const PX_16 = nativeDefault.space.PX_16;
 let closure_13 = { damping: 20, stiffness: 240, mass: 1 };
-const createStyles = fn(5151);
+const createStyles = fn(5154);
 let obj2 = { header: { height: 56, flexDirection: "row", alignItems: "center", justifyContent: "space-between", paddingHorizontal: nativeDefault.space.PX_12, gap: nativeDefault.space.PX_12, paddingTop: nativeDefault.space.PX_8 }, info: null, titleGroup: null, productNameLayer: null, textShadow: null, subtitle: null };
 let obj3 = { height: 56, flexDirection: "row", alignItems: "center", justifyContent: "space-between", paddingHorizontal: nativeDefault.space.PX_12, gap: nativeDefault.space.PX_12, paddingTop: nativeDefault.space.PX_8 };
 obj2.info = { flexDirection: "row", alignItems: "center", gap: nativeDefault.space.PX_12, flex: 1, minWidth: 0 };
@@ -57,31 +57,31 @@ export default function PlayableGameHeader(playable) {
   if (isClaimed) {
     num = 1;
   }
-  sharedValue = require("module_1656").useSharedValue(num);
-  let obj2 = require("module_1656");
+  sharedValue = require("module_1657").useSharedValue(num);
+  let obj2 = require("module_1657");
   let num2 = 0;
   if (isClaimed) {
     num2 = 1;
   }
-  sharedValue1 = require("module_1656").useSharedValue(num2);
-  const tmp5Result = require("module_1656");
+  sharedValue1 = require("module_1657").useSharedValue(num2);
+  const tmp5Result = require("module_1657");
   let num3 = 0;
   if (isClaimed) {
     num3 = 1;
   }
-  sharedValue2 = require("module_1656").useSharedValue(num3);
-  const tmp5Result7 = require("module_1656");
-  sharedValue3 = require("module_1656").useSharedValue(lineHeight * Math.min(sharedValue2.getFontScale(), maxFontSizeMultiplier));
+  sharedValue2 = require("module_1657").useSharedValue(num3);
+  const tmp5Result7 = require("module_1657");
+  sharedValue3 = require("module_1657").useSharedValue(lineHeight * Math.min(sharedValue2.getFontScale(), maxFontSizeMultiplier));
   const items1 = [isClaimed, stateFromStores, sharedValue, sharedValue1, sharedValue2];
   const effect = sharedValue1.useEffect(() => {
     if (c0) {
       if (!c1) {
         const result = sharedValue.set(spring_spring.withSpring(1, closure_13));
         const result1 = sharedValue1.set(timing_timing.withTiming(1, { duration: 180 }));
-        const obj3 = _mod1656;
+        const obj3 = _mod1657;
         const obj5 = { duration: 280, easing: null };
-        const Easing = _mod1656.Easing;
-        obj5.easing = Easing.out(_mod1656.Easing.cubic);
+        const Easing = _mod1657.Easing;
+        obj5.easing = Easing.out(_mod1657.Easing.cubic);
         const result2 = sharedValue2.set(obj3.withDelay(100, timing_timing.withTiming(1, obj5)));
       }
     }
@@ -94,7 +94,7 @@ export default function PlayableGameHeader(playable) {
     const result5 = sharedValue2.set(num3);
   }, items1);
   const obj6 = sharedValue1;
-  const tmp5Result8 = require("module_1656");
+  const tmp5Result8 = require("module_1657");
   const items2 = [closure_15, sharedValue, sharedValue3];
   _require = undefined;
   importDefault = undefined;
@@ -115,8 +115,8 @@ export default function PlayableGameHeader(playable) {
   PlayableGameHeaderTsx1.__closure = items3;
   PlayableGameHeaderTsx1.__workletHash = 15030308431828;
   PlayableGameHeaderTsx1.__initData = tmp13;
-  const animatedStyle = require("module_1656").useAnimatedStyle(PlayableGameHeaderTsx1);
-  const tmp5Result9 = require("module_1656");
+  const animatedStyle = require("module_1657").useAnimatedStyle(PlayableGameHeaderTsx1);
+  const tmp5Result9 = require("module_1657");
   const items4 = [closure_16, sharedValue1];
   _require = undefined;
   [tmp17, tmp18] = items4;
@@ -130,8 +130,8 @@ export default function PlayableGameHeader(playable) {
   PlayableGameHeaderTsx2.__closure = items5;
   PlayableGameHeaderTsx2.__workletHash = 3813929649092;
   PlayableGameHeaderTsx2.__initData = tmp17;
-  const animatedStyle1 = require("module_1656").useAnimatedStyle(PlayableGameHeaderTsx2);
-  const tmp5Result10 = require("module_1656");
+  const animatedStyle1 = require("module_1657").useAnimatedStyle(PlayableGameHeaderTsx2);
+  const tmp5Result10 = require("module_1657");
   const items6 = [closure_17, sharedValue1];
   _require = undefined;
   [tmp20, tmp21] = items6;
@@ -145,8 +145,8 @@ export default function PlayableGameHeader(playable) {
   PlayableGameHeaderTsx3.__closure = items7;
   PlayableGameHeaderTsx3.__workletHash = 668716543321;
   PlayableGameHeaderTsx3.__initData = tmp20;
-  const animatedStyle2 = require("module_1656").useAnimatedStyle(PlayableGameHeaderTsx3);
-  const tmp5Result11 = require("module_1656");
+  const animatedStyle2 = require("module_1657").useAnimatedStyle(PlayableGameHeaderTsx3);
+  const tmp5Result11 = require("module_1657");
   const items8 = [closure_18, sharedValue2, PX_16];
   _require = undefined;
   importDefault = undefined;
@@ -166,7 +166,7 @@ export default function PlayableGameHeader(playable) {
   PlayableGameHeaderTsx4.__workletHash = 9012048609938;
   PlayableGameHeaderTsx4.__initData = tmp23;
   const items10 = [sharedValue3];
-  const animatedStyle3 = require("module_1656").useAnimatedStyle(PlayableGameHeaderTsx4);
+  const animatedStyle3 = require("module_1657").useAnimatedStyle(PlayableGameHeaderTsx4);
   let obj3 = { style: tmp.header, children: null };
   let obj4 = { style: tmp.info, children: null };
   let obj5 = { ref: timerRef, onLayout: onTimerLayout, collapsable: false, children: null };
@@ -184,7 +184,7 @@ export default function PlayableGameHeader(playable) {
   }
   obj10.importantForAccessibility = str;
   obj10.children = closure_8(require("Text/Text").Text, { variant: "body-md/semibold", color: "text-strong", lineClamp: 1, maxFontSizeMultiplier, style: tmp.textShadow, children: playable.productName });
-  const items13 = [closure_8(require("module_1656").View, obj10), ];
+  const items13 = [closure_8(require("module_1657").View, obj10), ];
   const obj12 = { style: animatedStyle2, accessibilityElementsHidden: !isClaimed, importantForAccessibility: null, children: null };
   let str2 = "no-hide-descendants";
   let str3 = "no-hide-descendants";
@@ -194,11 +194,11 @@ export default function PlayableGameHeader(playable) {
   obj12.importantForAccessibility = str3;
   const obj13 = { variant: "body-md/semibold", color: "text-strong", lineClamp: 1, maxFontSizeMultiplier, style: tmp.textShadow, children: null };
   const intl = tmp5(tmp3[15]).intl;
-  obj13.children = intl.string(require("module_4801")["08Kgg0"]);
+  obj13.children = intl.string(require("module_4804")["08Kgg0"]);
   obj12.children = closure_8(require("Text/Text").Text, obj13);
-  items13[1] = closure_8(require("module_1656").View, obj12);
+  items13[1] = closure_8(require("module_1657").View, obj12);
   obj9.children = items13;
-  const items14 = [closure_9(require("module_1656").View, obj9), ];
+  const items14 = [closure_9(require("module_1657").View, obj9), ];
   const obj14 = { style: animatedStyle3, onLayout: callback, accessibilityElementsHidden: !isClaimed, importantForAccessibility: null, children: null };
   if (isClaimed) {
     str2 = "auto";
@@ -209,9 +209,9 @@ export default function PlayableGameHeader(playable) {
   ({ textShadow: arr16[0], subtitle: arr16[1] } = tmp);
   obj15.style = items15;
   const intl2 = tmp5(tmp3[15]).intl;
-  obj15.children = intl2.formatToPlainString(require("module_4801").Hshnic, { orbAmount });
+  obj15.children = intl2.formatToPlainString(require("module_4804").Hshnic, { orbAmount });
   obj14.children = closure_8(require("Text/Text").Text, obj15);
-  items14[1] = closure_8(require("module_1656").View, obj14);
+  items14[1] = closure_8(require("module_1657").View, obj14);
   obj8.children = items14;
   items11[1] = closure_9(sharedValue3, obj8);
   obj4.children = items11;
@@ -220,7 +220,7 @@ export default function PlayableGameHeader(playable) {
   const obj11 = { variant: "body-md/semibold", color: "text-strong", lineClamp: 1, maxFontSizeMultiplier, style: tmp.textShadow, children: playable.productName };
   const obj16 = { orbAmount };
   const obj7 = { isCompleted: isClaimed, totalSeconds: playable.rewardTimerSeconds, remainingSeconds: tmp4.remainingSeconds };
-  const tmp5Result12 = require("module_1656");
+  const tmp5Result12 = require("module_1657");
   obj17.icon = closure_8(require("XSmallIcon").XSmallIcon, { size: "sm", color: require("native").colors.CONTROL_OVERLAY_SECONDARY_TEXT_DEFAULT });
   const intl3 = tmp5(tmp3[15]).intl;
   obj17.accessibilityLabel = intl3.string(require("util").t.cpT0Cq);

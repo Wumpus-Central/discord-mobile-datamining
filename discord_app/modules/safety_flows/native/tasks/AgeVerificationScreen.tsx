@@ -1,9 +1,9 @@
-// === Module 20610: AgeVerificationScreen ===
+// === Module 20980: AgeVerificationScreen ===
 
-// Module 20610 (AgeVerificationScreen)
-import Server from "Server" /* 2120 */;
-import AgeVerificationAnalyticsUtils from "AgeVerificationAnalyticsUtils" /* 5806 */;
-import types from "types" /* 20598 */;
+// Module 20980 (AgeVerificationScreen)
+import Server from "Server" /* 2121 */;
+import AgeVerificationAnalyticsUtils from "AgeVerificationAnalyticsUtils" /* 5808 */;
+import types from "types" /* 20968 */;
 import noop from "module_19" /* 19 */;
 import UserStore from "UserStore" /* 1388 */;
 
@@ -11,7 +11,7 @@ require = fn;
 const Pressable = fn(17).Pressable;
 const HelpdeskArticles = fn(1071).HelpdeskArticles;
 const jsx = fn(21).jsx;
-const createStyles = fn(5151);
+const createStyles = fn(5154);
 let closure_8 = createStyles.createStyles({ helpLink: { textAlign: "center" } });
 const size = fn(2);
 let result = size.fileFinishedImporting("modules/safety_flows/native/tasks/AgeVerificationScreen.tsx");

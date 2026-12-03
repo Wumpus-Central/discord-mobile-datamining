@@ -1,9 +1,9 @@
-// === Module 17523: DevToolsGuildTagBadgesModal ===
+// === Module 17580: DevToolsGuildTagBadgesModal ===
 
-// Module 17523 (DevToolsGuildTagBadgesModal)
-import HeaderShared from "HeaderShared" /* 8973 */;
+// Module 17580 (DevToolsGuildTagBadgesModal)
+import HeaderShared from "HeaderShared" /* 8976 */;
 import getNavigationModalPresentationDefault from "getNavigationModalPresentation" /* 10475 */;
-import DevToolsGuildTagBadgesScreenDefault from "DevToolsGuildTagBadgesScreen" /* 17524 */;
+import DevToolsGuildTagBadgesScreenDefault from "DevToolsGuildTagBadgesScreen" /* 17581 */;
 import noop from "module_19" /* 19 */;
 
 const require = globalThis.__r;

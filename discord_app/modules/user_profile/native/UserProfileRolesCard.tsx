@@ -1,16 +1,16 @@
-// === Module 7596: UserProfileRolesCard ===
+// === Module 7599: UserProfileRolesCard ===
 
-// Module 7596 (UserProfileRolesCard)
+// Module 7599 (UserProfileRolesCard)
 import nativeDefault from "native" /* 575 */;
-import GuildRoleUtils from "GuildRoleUtils" /* 5061 */;
-import Text_Text from "Text/Text" /* 5670 */;
-import ToastUtils from "ToastUtils" /* 5858 */;
-import ClipboardUtils from "ClipboardUtils" /* 7599 */;
-import VerifiedRoleIconDefault from "VerifiedRoleIcon" /* 7613 */;
-import RoleIconDefault from "RoleIcon" /* 7615 */;
+import GuildRoleUtils from "GuildRoleUtils" /* 5064 */;
+import Text_Text from "Text/Text" /* 5672 */;
+import ToastUtils from "ToastUtils" /* 5860 */;
+import ClipboardUtils from "ClipboardUtils" /* 7602 */;
+import VerifiedRoleIconDefault from "VerifiedRoleIcon" /* 7616 */;
+import RoleIconDefault from "RoleIcon" /* 7618 */;
 import noop from "module_19" /* 19 */;
-import GuildMemberStore from "GuildMemberStore" /* 5063 */;
-import GuildRoleStore from "GuildRoleStore" /* 5057 */;
+import GuildMemberStore from "GuildMemberStore" /* 5066 */;
+import GuildRoleStore from "GuildRoleStore" /* 5060 */;
 
 require = fn;
 function RoleDot(color) {
@@ -153,7 +153,7 @@ const Constants = fn(1071);
 ({ DEFAULT_ROLE_COLOR_HEX: metroImportDefault, MAX_VISUAL_ROLE_LENGTH: closure_8 } = Constants);
 const jsxProd = fn(21);
 ({ jsx: closure_9, Fragment: closure_10, jsxs: closure_11 } = jsxProd);
-const createStyles = fn(5151);
+const createStyles = fn(5154);
 let obj2 = { roleContainer: { flexDirection: "row", gap: 8, flexWrap: "wrap" }, role: { flexDirection: "row", alignItems: "center", columnGap: 4, padding: 6, backgroundColor: nativeDefault.colors.BACKGROUND_MOD_MUTED, borderRadius: nativeDefault.radii.sm }, roleDot: null };
 let size = { borderRadius: nativeDefault.radii.round, height: 12, width: 12 };
 obj2.roleDot = size;
@@ -182,8 +182,8 @@ export default function UserProfileRolesCard(userId) {
     obj2.style = userId.style;
     const obj3 = { guildId, guildMemberRoleIds: roles };
     obj2.children = closure_9(RolesList, obj3);
-    tmp4 = closure_9(guildId(7616), obj2);
-    const tmp7 = guildId(7616);
+    tmp4 = closure_9(guildId(7619), obj2);
+    const tmp7 = guildId(7619);
   }
   return tmp4;
 };

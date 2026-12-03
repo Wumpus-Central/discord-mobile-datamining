@@ -1,25 +1,25 @@
-// === Module 8388: SystemMessageUtils ===
+// === Module 8392: SystemMessageUtils ===
 
-// Module 8388 (SystemMessageUtils)
+// Module 8392 (SystemMessageUtils)
 import SnowflakeUtilsDefault from "SnowflakeUtils" /* 11 */;
 import util from "util" /* 1112 */;
-import NicknameUtilsDefault from "NicknameUtils" /* 5765 */;
-import useChannelName from "useChannelName" /* 5766 */;
-import MessageRecordUtils from "MessageRecordUtils" /* 6076 */;
-import useMessageAuthor from "useMessageAuthor" /* 6451 */;
-import markup_MarkupParser from "markup/MarkupParser" /* 6751 */;
-import GuildSpaceSystemMessageUtils from "GuildSpaceSystemMessageUtils" /* 8350 */;
-import AutomodNotificationEmbedTypeKeys from "AutomodNotificationEmbedTypeKeys" /* 8389 */;
-import GuildRoleSubscriptionSystemMessageUtils from "GuildRoleSubscriptionSystemMessageUtils" /* 8390 */;
-import GuildProductSystemMessageUtils from "GuildProductSystemMessageUtils" /* 8392 */;
-import ApplicationSubscriptionSystemMessageUtils from "ApplicationSubscriptionSystemMessageUtils" /* 8393 */;
-import PrivateChannelIntegrationSystemMessageUtils from "PrivateChannelIntegrationSystemMessageUtils" /* 8394 */;
+import NicknameUtilsDefault from "NicknameUtils" /* 5767 */;
+import useChannelName from "useChannelName" /* 5768 */;
+import MessageRecordUtils from "MessageRecordUtils" /* 6078 */;
+import useMessageAuthor from "useMessageAuthor" /* 6453 */;
+import markup_MarkupParser from "markup/MarkupParser" /* 6754 */;
+import GuildSpaceSystemMessageUtils from "GuildSpaceSystemMessageUtils" /* 8354 */;
+import AutomodNotificationEmbedTypeKeys from "AutomodNotificationEmbedTypeKeys" /* 8393 */;
+import GuildRoleSubscriptionSystemMessageUtils from "GuildRoleSubscriptionSystemMessageUtils" /* 8394 */;
+import GuildProductSystemMessageUtils from "GuildProductSystemMessageUtils" /* 8396 */;
+import ApplicationSubscriptionSystemMessageUtils from "ApplicationSubscriptionSystemMessageUtils" /* 8397 */;
+import PrivateChannelIntegrationSystemMessageUtils from "PrivateChannelIntegrationSystemMessageUtils" /* 8398 */;
 import _slicedToArray from "module_32" /* 32 */;
-import MessageRecord from "MessageRecord" /* 5094 */;
+import MessageRecord from "MessageRecord" /* 5097 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
-import ChannelStore from "ChannelStore" /* 5000 */;
-import GuildStore from "GuildStore" /* 5022 */;
-import RelationshipStore from "RelationshipStore" /* 5093 */;
+import ChannelStore from "ChannelStore" /* 5003 */;
+import GuildStore from "GuildStore" /* 5025 */;
+import RelationshipStore from "RelationshipStore" /* 5096 */;
 import UserStore from "UserStore" /* 1388 */;
 
 const require = globalThis.__r;

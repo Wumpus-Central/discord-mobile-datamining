@@ -1,15 +1,15 @@
-// === Module 4899: ? ===
+// === Module 4902: ? ===
 
-// Module 4899
+// Module 4902
 import AssetJsonUtils from "AssetJsonUtils" /* 1116 */;
-import _mod4900 from "module_4900" /* 4900 */;
+import _mod4903 from "module_4903" /* 4903 */;
 import module_1152_mod from "module_1152" /* 1152 */;
 import size from "module_2" /* 2 */;
 
 let module_1152 = module_1152_mod;
 const loader = module_1152.createLoader({
   () => {
-    const jsonAsset = AssetJsonUtils.loadJsonAsset(_mod4900);
+    const jsonAsset = AssetJsonUtils.loadJsonAsset(_mod4903);
     return jsonAsset.then((result) => ({ default: result }));
   }
 }, "en-US");

@@ -1,19 +1,19 @@
-// === Module 16801: HexagonCampaignLogoImage ===
+// === Module 16858: HexagonCampaignLogoImage ===
 
-// Module 16801 (HexagonCampaignLogoImage)
-import FastImageDefault from "FastImage" /* 5864 */;
-import assetHelpers from "assetHelpers" /* 6856 */;
-import _modDef16802 from "module_16802" /* 16802 */;
-import _modDef16803 from "module_16803" /* 16803 */;
+// Module 16858 (HexagonCampaignLogoImage)
+import FastImageDefault from "FastImage" /* 5866 */;
+import assetHelpers from "assetHelpers" /* 6859 */;
+import _modDef16859 from "module_16859" /* 16859 */;
+import _modDef16860 from "module_16860" /* 16860 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
 const jsx = fn(21).jsx;
-let obj = { 1: null, 2: { uri: _modDef16802 }, 3: null };
-const obj2 = { uri: _modDef16802 };
-obj[2] = { uri: _modDef16802 };
-const obj3 = { uri: _modDef16802 };
-obj[3] = { uri: _modDef16803 };
+let obj = { 1: null, 2: { uri: _modDef16859 }, 3: null };
+const obj2 = { uri: _modDef16859 };
+obj[2] = { uri: _modDef16859 };
+const obj3 = { uri: _modDef16859 };
+obj[3] = { uri: _modDef16860 };
 let closure_5 = { width: 88, height: 88 };
 const size = fn(2);
 const result = size.fileFinishedImporting("modules/hexagon_campaign/native/HexagonCampaignLogoImage.tsx");

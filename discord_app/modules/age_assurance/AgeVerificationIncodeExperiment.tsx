@@ -1,7 +1,7 @@
-// === Module 7963: AgeVerificationIncodeExperiment ===
+// === Module 7967: AgeVerificationIncodeExperiment ===
 
-// Module 7963 (AgeVerificationIncodeExperiment)
-import ApexExperiment from "ApexExperiment" /* 1452 */;
+// Module 7967 (AgeVerificationIncodeExperiment)
+import ApexExperiment from "ApexExperiment" /* 1453 */;
 import size from "module_2" /* 2 */;
 
 const obj = { kind: "user", name: "2026-06-age-verification-incode", defaultConfig: { enabled: false }, variations: null };

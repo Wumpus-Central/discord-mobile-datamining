@@ -1,8 +1,8 @@
-// === Module 19626: VoicePanelIconButton ===
+// === Module 19994: VoicePanelIconButton ===
 
-// Module 19626 (VoicePanelIconButton)
-import _modDef1656 from "module_1656" /* 1656 */;
-import IconButton from "IconButton" /* 7999 */;
+// Module 19994 (VoicePanelIconButton)
+import _modDef1657 from "module_1657" /* 1657 */;
+import IconButton from "IconButton" /* 8003 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
@@ -24,5 +24,5 @@ export default noop.memo(function VoicePanelIconButton(overrideVariant) {
   obj2.variant = str;
   obj2.maxFontSizeMultiplier = 2;
   obj.children = jsx(IconButton.IconButton, {});
-  return jsx(_modDef1656.View, { ref, style, layout, children: null });
+  return jsx(_modDef1657.View, { ref, style, layout, children: null });
 });

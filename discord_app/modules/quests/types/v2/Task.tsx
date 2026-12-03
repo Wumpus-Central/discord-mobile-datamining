@@ -1,10 +1,10 @@
-// === Module 9599: Task ===
+// === Module 9601: Task ===
 
-// Module 9599 (Task)
-import FirstPartyQuestTaskTypes from "FirstPartyQuestTaskTypes" /* 6020 */;
-import QuestTaskConfigTypes from "QuestTaskConfigTypes" /* 9600 */;
-import v2_Video from "v2/Video" /* 9601 */;
-import QuestTaskJoinOperator from "QuestTaskJoinOperator" /* 9602 */;
+// Module 9601 (Task)
+import FirstPartyQuestTaskTypes from "FirstPartyQuestTaskTypes" /* 6022 */;
+import QuestTaskConfigTypes from "QuestTaskConfigTypes" /* 9602 */;
+import v2_Video from "v2/Video" /* 9603 */;
+import QuestTaskJoinOperator from "QuestTaskJoinOperator" /* 9604 */;
 import size from "module_2" /* 2 */;
 
 function _firstPartyTasksFromServer(tasks) {
@@ -69,47 +69,51 @@ export function questTaskConfigV2FromServer(task_config_v2) {
         let tmp5 = obj2;
         const tmp3Result4 = v2_Video;
       } else if (FirstPartyQuestTaskTypes.FirstPartyQuestTaskTypes.WATCH_VIDEO_ON_MOBILE === type) {
-        const obj8 = { type: FirstPartyQuestTaskTypes.FirstPartyQuestTaskTypes.WATCH_VIDEO_ON_MOBILE, target: tmp2.target, assets: v2_Video.mobileVideoAssetsFromServer(tmp2.assets), messages: null };
+        const obj4 = { type: FirstPartyQuestTaskTypes.FirstPartyQuestTaskTypes.WATCH_VIDEO_ON_MOBILE, target: tmp2.target, assets: v2_Video.mobileVideoAssetsFromServer(tmp2.assets), messages: null };
         const tmp3Result5 = v2_Video;
-        obj8.messages = v2_Video.mobileVideoMessagesFromServer(tmp2.messages);
-        tmp5 = obj8;
+        obj4.messages = v2_Video.mobileVideoMessagesFromServer(tmp2.messages);
+        tmp5 = obj4;
         const tmp3Result6 = v2_Video;
       } else if (FirstPartyQuestTaskTypes.FirstPartyQuestTaskTypes.PLAY_ON_DESKTOP === type) {
-        const obj9 = { type: FirstPartyQuestTaskTypes.FirstPartyQuestTaskTypes.PLAY_ON_DESKTOP, target: null, applications: null };
-        ({ target: obj7.target, applications: obj7.applications } = tmp2);
-        tmp5 = obj9;
-      } else if (FirstPartyQuestTaskTypes.FirstPartyQuestTaskTypes.STREAM_ON_DESKTOP === type) {
-        const obj10 = { type: FirstPartyQuestTaskTypes.FirstPartyQuestTaskTypes.STREAM_ON_DESKTOP, target: null, applications: null };
-        ({ target: obj6.target, applications: obj6.applications } = tmp2);
+        const obj10 = { type: FirstPartyQuestTaskTypes.FirstPartyQuestTaskTypes.PLAY_ON_DESKTOP, target: null, applications: null };
+        ({ target: obj9.target, applications: obj9.applications } = tmp2);
         tmp5 = obj10;
-      } else if (FirstPartyQuestTaskTypes.FirstPartyQuestTaskTypes.PLAY_ACTIVITY === type) {
-        const obj11 = { type: FirstPartyQuestTaskTypes.FirstPartyQuestTaskTypes.PLAY_ACTIVITY, target: null, applications: null };
-        ({ target: obj5.target, applications: obj5.applications } = tmp2);
+      } else if (FirstPartyQuestTaskTypes.FirstPartyQuestTaskTypes.STREAM_ON_DESKTOP === type) {
+        const obj11 = { type: FirstPartyQuestTaskTypes.FirstPartyQuestTaskTypes.STREAM_ON_DESKTOP, target: null, applications: null };
+        ({ target: obj8.target, applications: obj8.applications } = tmp2);
         tmp5 = obj11;
-      } else if (FirstPartyQuestTaskTypes.FirstPartyQuestTaskTypes.PLAY_ON_XBOX === type) {
-        const obj12 = { type: FirstPartyQuestTaskTypes.FirstPartyQuestTaskTypes.PLAY_ON_XBOX, target: null, externalIds: null, applications: null };
-        ({ target: obj4.target, external_ids: obj4.externalIds, applications: obj4.applications } = tmp2);
+      } else if (FirstPartyQuestTaskTypes.FirstPartyQuestTaskTypes.PLAY_ACTIVITY === type) {
+        const obj12 = { type: FirstPartyQuestTaskTypes.FirstPartyQuestTaskTypes.PLAY_ACTIVITY, target: null, applications: null };
+        ({ target: obj7.target, applications: obj7.applications } = tmp2);
         tmp5 = obj12;
-      } else if (FirstPartyQuestTaskTypes.FirstPartyQuestTaskTypes.PLAY_ON_PLAYSTATION === type) {
-        const obj13 = { type: FirstPartyQuestTaskTypes.FirstPartyQuestTaskTypes.PLAY_ON_PLAYSTATION, target: null, externalIds: null, applications: null };
-        ({ target: obj3.target, external_ids: obj3.externalIds, applications: obj3.applications } = tmp2);
+      } else if (FirstPartyQuestTaskTypes.FirstPartyQuestTaskTypes.PLAY_ON_XBOX === type) {
+        const obj13 = { type: FirstPartyQuestTaskTypes.FirstPartyQuestTaskTypes.PLAY_ON_XBOX, target: null, externalIds: null, applications: null };
+        ({ target: obj6.target, external_ids: obj6.externalIds, applications: obj6.applications } = tmp2);
         tmp5 = obj13;
+      } else if (FirstPartyQuestTaskTypes.FirstPartyQuestTaskTypes.PLAY_ON_PLAYSTATION === type) {
+        const obj14 = { type: FirstPartyQuestTaskTypes.FirstPartyQuestTaskTypes.PLAY_ON_PLAYSTATION, target: null, externalIds: null, applications: null };
+        ({ target: obj5.target, external_ids: obj5.externalIds, applications: obj5.applications } = tmp2);
+        tmp5 = obj14;
       } else if (FirstPartyQuestTaskTypes.FirstPartyQuestTaskTypes.ACHIEVEMENT_IN_GAME === type) {
-        const obj = { type: FirstPartyQuestTaskTypes.FirstPartyQuestTaskTypes.ACHIEVEMENT_IN_GAME, target: null, eventName: null, messages: null, applications: null, accountLinkInstructions: null };
+        const obj15 = { type: FirstPartyQuestTaskTypes.FirstPartyQuestTaskTypes.ACHIEVEMENT_IN_GAME, target: null, eventName: null, messages: null, applications: null, accountLinkInstructions: null };
+        ({ target: obj3.target, event_name: obj3.eventName } = tmp2);
+        const obj27 = { taskTitle: tmp2.messages.task_title, taskDescription: tmp2.messages.task_description };
+        obj15.messages = obj27;
+        ({ applications: obj3.applications, account_link_instructions: obj3.accountLinkInstructions } = tmp2);
+        tmp5 = obj15;
+      } else if (FirstPartyQuestTaskTypes.FirstPartyQuestTaskTypes.ACHIEVEMENT_IN_ACTIVITY === type) {
+        const obj = { type: FirstPartyQuestTaskTypes.FirstPartyQuestTaskTypes.ACHIEVEMENT_IN_ACTIVITY, target: null, eventName: null, messages: null, applications: null };
         ({ target: obj.target, event_name: obj.eventName } = tmp2);
-        const obj15 = { taskTitle: tmp2.messages.task_title, taskDescription: tmp2.messages.task_description };
-        obj.messages = obj15;
-        ({ applications: obj.applications, account_link_instructions: obj.accountLinkInstructions } = tmp2);
+        const obj28 = { taskTitle: tmp2.messages.task_title, taskDescription: tmp2.messages.task_description };
+        obj.messages = obj28;
+        obj.applications = tmp2.applications;
         tmp5 = obj;
       } else {
         tmp5 = null;
-        if (FirstPartyQuestTaskTypes.FirstPartyQuestTaskTypes.ACHIEVEMENT_IN_ACTIVITY === type) {
-          const obj25 = { type: FirstPartyQuestTaskTypes.FirstPartyQuestTaskTypes.ACHIEVEMENT_IN_ACTIVITY, target: null, eventName: null, messages: null, applications: null };
-          ({ target: obj14.target, event_name: obj14.eventName } = tmp2);
-          const obj26 = { taskTitle: tmp2.messages.task_title, taskDescription: tmp2.messages.task_description };
-          obj25.messages = obj26;
-          obj25.applications = tmp2.applications;
-          tmp5 = obj25;
+        if (FirstPartyQuestTaskTypes.FirstPartyQuestTaskTypes.ACHIEVEMENT_IN_PLATFORM === type) {
+          const obj29 = { type: FirstPartyQuestTaskTypes.FirstPartyQuestTaskTypes.ACHIEVEMENT_IN_PLATFORM, target: null, eventName: null, entityIds: null, deepLink: null };
+          ({ target: obj16.target, event_name: obj16.eventName, entity_ids: obj16.entityIds, deep_link: obj16.deepLink } = tmp2);
+          tmp5 = obj29;
         }
       }
       items[1] = tmp5;

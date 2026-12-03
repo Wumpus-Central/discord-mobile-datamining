@@ -3,15 +3,15 @@
 // Module 10351 (PremiumGiftBackgroundSelect)
 import nativeDefault from "native" /* 575 */;
 import native from "native" /* 1187 */;
-import useWindowDimensionsDefault from "useWindowDimensions" /* 1497 */;
-import _mod1656 from "module_1656" /* 1656 */;
-import timing_timing from "timing/timing" /* 5696 */;
+import useWindowDimensionsDefault from "useWindowDimensions" /* 1498 */;
+import _mod1657 from "module_1657" /* 1657 */;
+import timing_timing from "timing/timing" /* 5698 */;
 import NativeGiftContext from "NativeGiftContext" /* 10251 */;
 import PremiumGiftBackgroundAnimationDefault from "PremiumGiftBackgroundAnimation" /* 10352 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
 
-const module_1656 = _mod1656;
+const module_1657 = _mod1657;
 
 require = fn;
 class GiftBackgroundSelect {
@@ -110,8 +110,8 @@ class GiftBackgroundSelect {
 }
 const jsxProd = fn(21);
 ({ jsx: hasOwnProperty, Fragment: closure_6, jsxs: metroImportDefault } = jsxProd);
-let closure_8 = module_1656.createAnimatedComponent(fn(17).ScrollView);
-const createStyles = fn(5151);
+let closure_8 = module_1657.createAnimatedComponent(fn(17).ScrollView);
+const createStyles = fn(5154);
 let obj = { scrollView: { flex: 1, marginTop: nativeDefault.space.PX_24 }, contentContainer: { justifyContent: "center" } };
 const React6 = createStyles.createStyles(obj);
 let closure_10 = { code: "(function PremiumGiftBackgroundSelectTsx1(){let[STANDARD_EASING,withTiming,visibility]=this.__closure;const animationSettings={easing:STANDARD_EASING,duration:100};return{opacity:withTiming(visibility.get()?1:0,animationSettings)};})" };

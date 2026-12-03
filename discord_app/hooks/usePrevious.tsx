@@ -1,6 +1,6 @@
-// === Module 5810: usePrevious ===
+// === Module 5812: usePrevious ===
 
-// Module 5810 (usePrevious)
+// Module 5812 (usePrevious)
 import noop from "module_19" /* 19 */;
 import size from "module_2" /* 2 */;
 

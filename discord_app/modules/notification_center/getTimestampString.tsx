@@ -1,8 +1,8 @@
-// === Module 6089: getTimestampString ===
+// === Module 6091: getTimestampString ===
 
-// Module 6089 (getTimestampString)
+// Module 6091 (getTimestampString)
 import util from "util" /* 1112 */;
-import _modDef2171 from "module_2171" /* 2171 */;
+import _modDef2172 from "module_2172" /* 2172 */;
 import size from "module_2" /* 2 */;
 
 function getDurationString(getFormatter) {
@@ -69,7 +69,7 @@ let c5 = 31104000;
 const result = size.fileFinishedImporting("modules/notification_center/getTimestampString.tsx");
 
 export default function getTimestampString(arg0) {
-  const obj = { seconds: _modDef2171().diff(_modDef2171(since), "s"), getFormatter, includeWeeks };
+  const obj = { seconds: _modDef2172().diff(_modDef2172(since), "s"), getFormatter, includeWeeks };
   ({ since, getFormatter, includeWeeks } = arg0);
   return getDurationString(obj);
 };

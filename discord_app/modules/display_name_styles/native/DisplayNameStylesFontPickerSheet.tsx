@@ -1,11 +1,11 @@
-// === Module 17133: DisplayNameStylesFontPickerSheet ===
+// === Module 17190: DisplayNameStylesFontPickerSheet ===
 
-// Module 17133 (DisplayNameStylesFontPickerSheet)
+// Module 17190 (DisplayNameStylesFontPickerSheet)
 import nativeDefault from "native" /* 575 */;
-import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5579 */;
-import HapticUtils from "HapticUtils" /* 5581 */;
-import Text_Text from "Text/Text" /* 5670 */;
-import openHexagonCampaignLearnMore from "openHexagonCampaignLearnMore" /* 16309 */;
+import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5581 */;
+import HapticUtils from "HapticUtils" /* 5583 */;
+import Text_Text from "Text/Text" /* 5672 */;
+import openHexagonCampaignLearnMore from "openHexagonCampaignLearnMore" /* 16364 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
 
@@ -14,14 +14,14 @@ const require = globalThis.__r;
 require = fn;
 get_ActivityIndicator = fn(17);
 ({ View: hasOwnProperty, Pressable: closure_6 } = get_ActivityIndicator);
-const HexagonCampaignConstants = fn(5176);
+const HexagonCampaignConstants = fn(5179);
 const HEXAGON_CAMPAIGN_DISPLAY_NAME_FONT = HexagonCampaignConstants.HEXAGON_CAMPAIGN_DISPLAY_NAME_FONT;
 ({ HEXAGON_CAMPAIGN_NON_PREMIUM_CUTOFF_AT_MS: closure_8, HEXAGON_CAMPAIGN_PREMIUM_CUTOFF_AT_MS: closure_9, HexagonCampaignPerk: closure_10 } = HexagonCampaignConstants);
 const Fonts = fn(1082).Fonts;
 const jsxProd = fn(21);
 ({ jsx: closure_12, jsxs: map1 } = jsxProd);
 let result = 3 * nativeDefault.space.PX_8;
-const createStyles = fn(5151);
+const createStyles = fn(5154);
 let obj2 = { container: { flex: 1 }, contentContainer: { padding: nativeDefault.space.PX_8, alignItems: "center" }, gridContainer: { flexWrap: "wrap", maxWidth: 350 }, fontCard: null, fontCardSelected: null, fontText: null, campaignSection: null, campaignContent: null, campaignHeader: null, campaignCard: null, campaignCardSelected: null, campaignLogoFrame: null, campaignLogo: null, campaignName: null, campaignNameFallback: null, campaignLegal: null, learnMoreLinkUnderline: null, tileNewDot: null, nonLatinDisclaimer: null, disclaimerText: null };
 let size = { width: 79, height: 79, backgroundColor: nativeDefault.colors.BACKGROUND_MOD_MUTED, borderRadius: nativeDefault.radii.sm, borderWidth: 1, borderColor: nativeDefault.colors.BACKGROUND_MOD_SUBTLE, justifyContent: "center", alignItems: "center" };
 obj2.fontCard = size;
@@ -40,7 +40,7 @@ let obj8 = { height: 64, flexDirection: "row", alignItems: "center", gap: native
 obj2.campaignCardSelected = { borderColor: nativeDefault.colors.CONTROL_BRAND_FOREGROUND };
 obj2.campaignLogoFrame = { width: 48, height: 48, alignItems: "center", justifyContent: "center" };
 obj2.campaignLogo = { width: 32, height: 24 };
-obj2.campaignName = { flex: 1, fontFamily: fn(9255).DISPLAY_NAME_STYLES_FONT_FAMILY_MAP[HEXAGON_CAMPAIGN_DISPLAY_NAME_FONT] };
+obj2.campaignName = { flex: 1, fontFamily: fn(9258).DISPLAY_NAME_STYLES_FONT_FAMILY_MAP[HEXAGON_CAMPAIGN_DISPLAY_NAME_FONT] };
 obj2.campaignNameFallback = { fontFamily: Fonts.PRIMARY_SEMIBOLD };
 obj2.campaignLegal = { paddingHorizontal: 2 };
 obj2.learnMoreLinkUnderline = { textDecorationLine: "underline" };
@@ -97,7 +97,7 @@ export default function DisplayNameStylesFontPickerSheet(arg0) {
   const obj8 = { title: null, trailing: null };
   const hasNonLatinLettersResult = onSelectFont(displayNameFontsAvailable[16]).hasNonLatinLetters(displayName);
   let intl = onSelectFont(displayNameFontsAvailable[21]).intl;
-  obj8.title = intl.string(require("module_3381")["0JCuGm"]);
+  obj8.title = intl.string(require("module_3384")["0JCuGm"]);
   const obj9 = { text: null, onPress: null, variant: "primary", size: "sm" };
   const intl2 = onSelectFont(displayNameFontsAvailable[21]).intl;
   obj9.text = intl2.string(onSelectFont(displayNameFontsAvailable[21]).t.XqMe3N);

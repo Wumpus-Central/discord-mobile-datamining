@@ -1,8 +1,8 @@
-// === Module 12815: RecommendationAppRow ===
+// === Module 12808: RecommendationAppRow ===
 
-// Module 12815 (RecommendationAppRow)
-import AvatarUtilsDefault from "AvatarUtils" /* 1414 */;
-import AppLauncherHomeScreen from "AppLauncherHomeScreen" /* 12804 */;
+// Module 12808 (RecommendationAppRow)
+import AvatarUtilsDefault from "AvatarUtils" /* 1415 */;
+import AppLauncherHomeScreen from "AppLauncherHomeScreen" /* 12797 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;

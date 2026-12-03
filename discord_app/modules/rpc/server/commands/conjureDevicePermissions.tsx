@@ -1,18 +1,18 @@
-// === Module 16086: commands/conjureDevicePermissions ===
+// === Module 16141: commands/conjureDevicePermissions ===
 
-// Module 16086 (commands/conjureDevicePermissions)
+// Module 16141 (commands/conjureDevicePermissions)
 import requestConjureDevicePermissions from "requestConjureDevicePermissions" /* 10616 */;
-import validateConjureAppFrameDefault from "validateConjureAppFrame" /* 16020 */;
+import validateConjureAppFrameDefault from "validateConjureAppFrame" /* 16075 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 
 require = fn;
-const Constants = fn(5828);
+const Constants = fn(5830);
 ({ RPC_AUTHENTICATED_SCOPE, RPC_EMBEDDED_APP_SCOPE, RPC_SCOPE_CONFIG } = Constants);
 const RPCCommands = fn(1071).RPCCommands;
 let obj = { [RPC_SCOPE_CONFIG.ANY]: items };
 items = [RPC_EMBEDDED_APP_SCOPE, RPC_AUTHENTICATED_SCOPE];
 const obj2 = {};
-let CONTEXT_MENU_ICON_NAMES = fn(16028);
+let CONTEXT_MENU_ICON_NAMES = fn(16083);
 obj2[RPCCommands.GET_DEVICE_PERMISSIONS] = CONTEXT_MENU_ICON_NAMES.createRPCCommand(RPCCommands.GET_DEVICE_PERMISSIONS, {
   scope: obj,
   handler(socket) {
@@ -23,14 +23,14 @@ obj2[RPCCommands.GET_DEVICE_PERMISSIONS] = CONTEXT_MENU_ICON_NAMES.createRPCComm
     return obj;
   }
 });
-CONTEXT_MENU_ICON_NAMES = fn(16028);
+CONTEXT_MENU_ICON_NAMES = fn(16083);
 obj2[RPCCommands.REQUEST_DEVICE_PERMISSIONS] = CONTEXT_MENU_ICON_NAMES.createRPCCommand(RPCCommands.REQUEST_DEVICE_PERMISSIONS, {
   scope: obj,
   handler(arg0) {
     ({ socket: require, args: importDefault } = arg0);
     return (async () => {
       value = {};
-      ({ frame, iframeId } = v1(16020)(require));
+      ({ frame, iframeId } = v1(16075)(require));
       await v1(10616)({ applicationId: frame.applicationId, iframeId, permissions: permissions.permissions });
       value.permissions = value;
       return value;

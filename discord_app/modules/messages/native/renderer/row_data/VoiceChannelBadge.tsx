@@ -1,15 +1,15 @@
-// === Module 14578: VoiceChannelBadge ===
+// === Module 14613: VoiceChannelBadge ===
 
-// Module 14578 (VoiceChannelBadge)
+// Module 14613 (VoiceChannelBadge)
 import _mod17 from "module_17" /* 17 */;
 import Constants from "Constants" /* 1071 */;
-import shouldAgeVerifyForAgeGate from "shouldAgeVerifyForAgeGate" /* 5795 */;
-import AgeGateUtils from "AgeGateUtils" /* 5812 */;
-import utils_ChannelUtils from "utils/ChannelUtils" /* 6655 */;
-import VoiceChannelBadgeExperiment from "VoiceChannelBadgeExperiment" /* 14579 */;
-import ChannelStore from "ChannelStore" /* 5000 */;
-import PermissionStore from "PermissionStore" /* 5083 */;
-import VoiceStateStore from "VoiceStateStore" /* 5357 */;
+import shouldAgeVerifyForAgeGate from "shouldAgeVerifyForAgeGate" /* 5797 */;
+import AgeGateUtils from "AgeGateUtils" /* 5814 */;
+import utils_ChannelUtils from "utils/ChannelUtils" /* 6658 */;
+import VoiceChannelBadgeExperiment from "VoiceChannelBadgeExperiment" /* 14614 */;
+import ChannelStore from "ChannelStore" /* 5003 */;
+import PermissionStore from "PermissionStore" /* 5086 */;
+import VoiceStateStore from "VoiceStateStore" /* 5360 */;
 import size from "module_2" /* 2 */;
 
 const Image = _mod17.Image;

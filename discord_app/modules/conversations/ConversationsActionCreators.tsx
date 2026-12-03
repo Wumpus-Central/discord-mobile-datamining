@@ -3,14 +3,14 @@
 // Module 11716 (ConversationsActionCreators)
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import HTTPUtils from "HTTPUtils" /* 1286 */;
-import MessageActionCreatorsDefault from "MessageActionCreators" /* 5969 */;
-import QualtricsActionCreatorsDefault from "QualtricsActionCreators" /* 7921 */;
-import SurveyActionTypes from "SurveyActionTypes" /* 7928 */;
+import MessageActionCreatorsDefault from "MessageActionCreators" /* 5971 */;
+import QualtricsActionCreatorsDefault from "QualtricsActionCreators" /* 7925 */;
+import SurveyActionTypes from "SurveyActionTypes" /* 7932 */;
 import ConversationsAnalytics2 from "ConversationsAnalytics" /* 11719 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
-import ChannelConversationsStore from "ChannelConversationsStore" /* 8328 */;
-import ConversationPreviewStore from "ConversationPreviewStore" /* 8331 */;
-import SelectedConversationStore from "SelectedConversationStore" /* 11636 */;
+import ChannelConversationsStore from "ChannelConversationsStore" /* 8332 */;
+import ConversationPreviewStore from "ConversationPreviewStore" /* 8335 */;
+import SelectedConversationStore from "SelectedConversationStore" /* 11638 */;
 import TopicalNavigationSurveyStore from "TopicalNavigationSurveyStore" /* 11717 */;
 
 require = fn;
@@ -142,7 +142,7 @@ let closure_12 = async function _fetchConversation(arg0) {
       const obj2 = { value, done: true };
       return obj2;
     } else {
-      return { value: "JSON", done: "JSON" };
+      return { value: "JSON", done: null };
     }
   } else {
     try {
@@ -210,7 +210,7 @@ let closure_13 = async function _hydrateSelectedConversation(arg0) {
       const obj2 = { value, done: true };
       return obj2;
     } else {
-      return { value: "JSON", done: "JSON" };
+      return { value: "JSON", done: null };
     }
   } else {
     try {
@@ -247,7 +247,7 @@ let closure_13 = async function _hydrateSelectedConversation(arg0) {
       const obj5 = { includeReactions: true, includeMessageReferences: true, cacheType: closure_131_2 };
       closure_132_14(closure_131_0, closure_131_1, obj5);
       c6 = 3;
-      return { value: "JSON", done: "JSON" };
+      return { value: "JSON", done: null };
     } catch (tmp14) {
       c6 = tmp;
       throw tmp14;
@@ -280,7 +280,7 @@ let closure_15 = async function _fetchConversationMessages() {
         const obj3 = { value, done: true };
         return obj3;
       } else {
-        return { value: "JSON", done: "JSON" };
+        return { value: "JSON", done: null };
       }
     } else {
       try {
@@ -313,7 +313,7 @@ let closure_15 = async function _fetchConversationMessages() {
               }
               if (isFullyHydratedResult) {
                 c7 = 3;
-                return { value: "JSON", done: "JSON" };
+                return { value: "JSON", done: null };
               }
             } else {
               if ("preview" === cacheType) {
@@ -323,7 +323,7 @@ let closure_15 = async function _fetchConversationMessages() {
               }
               if (null != hydratedMessages) {
                 c7 = 3;
-                return { value: "JSON", done: "JSON" };
+                return { value: "JSON", done: null };
               }
             }
             if ("preview" === cacheType) {
@@ -378,7 +378,7 @@ let closure_15 = async function _fetchConversationMessages() {
     }
   })();
 };
-const FETCH_LIMIT = fn(5715).FETCH_LIMIT;
+const FETCH_LIMIT = fn(5717).FETCH_LIMIT;
 const Endpoints = fn(1071).Endpoints;
 const size = fn(2);
 let result = size.fileFinishedImporting("modules/conversations/ConversationsActionCreators.tsx");

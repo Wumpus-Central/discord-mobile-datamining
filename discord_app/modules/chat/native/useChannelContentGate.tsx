@@ -1,12 +1,12 @@
-// === Module 11416: useChannelContentGate ===
+// === Module 11420: useChannelContentGate ===
 
-// Module 11416 (useChannelContentGate)
-import AgeGateUtils from "AgeGateUtils" /* 5812 */;
-import SpoilerChannelUtils from "SpoilerChannelUtils" /* 5839 */;
-import age_gate_AgeGateUtils from "age_gate/AgeGateUtils" /* 10868 */;
-import NsfwGateChatDefault from "NsfwGateChat" /* 11417 */;
-import GuildNSFWDefault from "GuildNSFW" /* 11419 */;
-import ChannelSpoilerDefault from "ChannelSpoiler" /* 11421 */;
+// Module 11420 (useChannelContentGate)
+import AgeGateUtils from "AgeGateUtils" /* 5814 */;
+import SpoilerChannelUtils from "SpoilerChannelUtils" /* 5841 */;
+import age_gate_AgeGateUtils from "age_gate/AgeGateUtils" /* 10872 */;
+import NsfwGateChatDefault from "NsfwGateChat" /* 11421 */;
+import GuildNSFWDefault from "GuildNSFW" /* 11423 */;
+import ChannelSpoilerDefault from "ChannelSpoiler" /* 11425 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;

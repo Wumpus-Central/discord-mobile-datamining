@@ -1,9 +1,9 @@
 // === Module 10515: AppCrash ===
 
 // Module 10515 (AppCrash)
-import shared from "shared" /* 5158 */;
-import FastImageDefault from "FastImage" /* 5864 */;
-import _mod9128 from "module_9128" /* 9128 */;
+import shared from "shared" /* 5161 */;
+import FastImageDefault from "FastImage" /* 5866 */;
+import _mod9131 from "module_9131" /* 9131 */;
 import noop from "module_19" /* 19 */;
 
 const require = globalThis.__r;
@@ -14,7 +14,7 @@ const size = fn(2);
 const result = size.fileFinishedImporting("design/components/Illustration/native/redesign/generated/AppCrash.tsx");
 
 export function getAppCrashSource(theme) {
-  return _mod9128.getIllustrationSource(theme, {
+  return _mod9131.getIllustrationSource(theme, {
     dark() {
       return require("module_10516");
     },
@@ -28,7 +28,7 @@ export function getAppCrashSource(theme) {
 }
 export function useAppCrashSource() {
   const obj = shared;
-  return _mod9128.getIllustrationSource(obj.useThemeContext().theme, {
+  return _mod9131.getIllustrationSource(obj.useThemeContext().theme, {
     dark() {
       return require("module_10516");
     },
@@ -42,7 +42,7 @@ export function useAppCrashSource() {
 }
 export function AppCrash(arg0) {
   const obj = shared;
-  const illustrationSource = _mod9128.getIllustrationSource(obj.useThemeContext().theme, {
+  const illustrationSource = _mod9131.getIllustrationSource(obj.useThemeContext().theme, {
     dark() {
       return require("module_10516");
     },

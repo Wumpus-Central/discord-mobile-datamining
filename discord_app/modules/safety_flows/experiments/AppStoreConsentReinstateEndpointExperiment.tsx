@@ -1,7 +1,7 @@
-// === Module 8122: AppStoreConsentReinstateEndpointExperiment ===
+// === Module 8126: AppStoreConsentReinstateEndpointExperiment ===
 
-// Module 8122 (AppStoreConsentReinstateEndpointExperiment)
-import ApexExperiment from "ApexExperiment" /* 1452 */;
+// Module 8126 (AppStoreConsentReinstateEndpointExperiment)
+import ApexExperiment from "ApexExperiment" /* 1453 */;
 import size from "module_2" /* 2 */;
 
 const config = ApexExperiment.createApexExperiment({ name: "2026-10-app-store-consent-reinstate-endpoint", kind: "user", defaultConfig: { enabled: false }, variations: { 0: { enabled: false }, 1: { enabled: true } } });

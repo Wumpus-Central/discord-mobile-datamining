@@ -1,6 +1,6 @@
-// === Module 7972: AgeVerificationMethodsV2 ===
+// === Module 7976: AgeVerificationMethodsV2 ===
 
-// Module 7972 (AgeVerificationMethodsV2)
+// Module 7976 (AgeVerificationMethodsV2)
 import HTTPUtils from "HTTPUtils" /* 1286 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;

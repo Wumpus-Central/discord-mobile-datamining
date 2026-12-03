@@ -1,19 +1,19 @@
-// === Module 17779: ParentalControlsMessageRequests ===
+// === Module 17836: ParentalControlsMessageRequests ===
 
-// Module 17779 (ParentalControlsMessageRequests)
+// Module 17836 (ParentalControlsMessageRequests)
 import util from "util" /* 1112 */;
-import _modDef2902 from "module_2902" /* 2902 */;
-import AgeVerificationAnalyticsUtils from "AgeVerificationAnalyticsUtils" /* 5806 */;
-import AgeVerificationActionCreatorsDefault from "AgeVerificationActionCreators" /* 7935 */;
-import useSelectedTeen from "useSelectedTeen" /* 8298 */;
-import useParentalControlSettings from "useParentalControlSettings" /* 16496 */;
-import ParentalControlledUserSettings from "ParentalControlledUserSettings" /* 16497 */;
-import FamilyCenterSaveErrorUtils from "FamilyCenterSaveErrorUtils" /* 16501 */;
-import DefaultDMSettingsExperiment from "DefaultDMSettingsExperiment" /* 17765 */;
-import FamilyCenterStore from "FamilyCenterStore" /* 8235 */;
+import _modDef2903 from "module_2903" /* 2903 */;
+import AgeVerificationAnalyticsUtils from "AgeVerificationAnalyticsUtils" /* 5808 */;
+import AgeVerificationActionCreatorsDefault from "AgeVerificationActionCreators" /* 7939 */;
+import useSelectedTeen from "useSelectedTeen" /* 8302 */;
+import useParentalControlSettings from "useParentalControlSettings" /* 16551 */;
+import ParentalControlledUserSettings from "ParentalControlledUserSettings" /* 16552 */;
+import FamilyCenterSaveErrorUtils from "FamilyCenterSaveErrorUtils" /* 16556 */;
+import DefaultDMSettingsExperiment from "DefaultDMSettingsExperiment" /* 17822 */;
+import FamilyCenterStore from "FamilyCenterStore" /* 8239 */;
 
 require = fn;
-const SettingBuilders = fn(11617);
+const SettingBuilders = fn(11619);
 const toggle = SettingBuilders.createToggle({
   useTitle() {
     const intl = util.intl;
@@ -21,9 +21,9 @@ const toggle = SettingBuilders.createToggle({
   },
   useDescription() {
     const intl = util.intl;
-    return intl.string(_modDef2902["7aYkh1"]);
+    return intl.string(_modDef2903["7aYkh1"]);
   },
-  parent: fn(8375).MobileUserSettings.FAMILY_CENTER_PARENTAL_CONTROLS_SETTINGS,
+  parent: fn(8379).MobileUserSettings.FAMILY_CENTER_PARENTAL_CONTROLS_SETTINGS,
   useValue() {
     const defaultGuildsRestricted = useParentalControlSettings.useDefaultGuildsRestricted();
     const selectedTeenId = useSelectedTeen.useSelectedTeenId();

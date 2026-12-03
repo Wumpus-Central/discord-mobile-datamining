@@ -1,16 +1,16 @@
-// === Module 10667: ChannelContainer ===
+// === Module 10671: ChannelContainer ===
 
-// Module 10667 (ChannelContainer)
+// Module 10671 (ChannelContainer)
 import initialize from "initialize" /* 504 */;
-import dismissible_content from "dismissible_content" /* 4984 */;
-import DismissibleContentUnsafeUtils from "DismissibleContentUnsafeUtils" /* 5183 */;
-import useChatLayoutDefault from "useChatLayout" /* 5330 */;
-import common_NotificationsDefault from "common/Notifications" /* 10668 */;
-import useChannelStylesShared from "useChannelStylesShared" /* 11396 */;
+import dismissible_content from "dismissible_content" /* 4987 */;
+import DismissibleContentUnsafeUtils from "DismissibleContentUnsafeUtils" /* 5186 */;
+import useChatLayoutDefault from "useChatLayout" /* 5333 */;
+import common_NotificationsDefault from "common/Notifications" /* 10672 */;
+import useChannelStylesShared from "useChannelStylesShared" /* 11400 */;
 import noop from "module_19" /* 19 */;
-import LurkingStore from "LurkingStore" /* 5084 */;
-import ChannelStore from "ChannelStore" /* 5000 */;
-import SelectedChannelStore from "SelectedChannelStore" /* 5054 */;
+import LurkingStore from "LurkingStore" /* 5087 */;
+import ChannelStore from "ChannelStore" /* 5003 */;
+import SelectedChannelStore from "SelectedChannelStore" /* 5057 */;
 
 require = fn;
 function NotificationsContainer() {
@@ -23,10 +23,10 @@ function NotificationsContainer() {
 }
 const View = fn(17).View;
 const ChannelTypes = fn(1071).ChannelTypes;
-const ContentDismissActionType = fn(4997).ContentDismissActionType;
+const ContentDismissActionType = fn(5000).ContentDismissActionType;
 const jsxProd = fn(21);
 ({ jsx: closure_10, jsxs: closure_11 } = jsxProd);
-const createStyles = fn(5151);
+const createStyles = fn(5154);
 let closure_12 = createStyles.createStyles({ container: { position: "absolute", left: 0, right: 0, backgroundColor: "transparent", marginTop: 8 } });
 const size = fn(2);
 let result = size.fileFinishedImporting("components_native/ChannelContainer.tsx");
@@ -51,7 +51,7 @@ export function ChannelContainer(children) {
   ({ channel, isStageChannel } = stateFromStoresObject);
   let tmp5 = !isStageChannel;
   if (isStageChannel) {
-    tmp5 = channelId(9853)(stateFromStoresObject.voiceChannelId);
+    tmp5 = channelId(9854)(stateFromStoresObject.voiceChannelId);
   }
   const items1 = [LurkingStore];
   let isPrivateResult = null != channel;
@@ -66,9 +66,9 @@ export function ChannelContainer(children) {
     isPrivateResult = channel.isPrivate();
   }
   dependencyMap = isPrivateResult;
-  const tmp8 = channelId(5810)(isPrivateResult);
+  const tmp8 = channelId(5812)(isPrivateResult);
   noop = tmp8;
-  const tmp9 = channelId(5810)(channelId);
+  const tmp9 = channelId(5812)(channelId);
   closure_4 = tmp9;
   const items2 = [channelId, tmp9, isPrivateResult, tmp8];
   const effect = noop.useEffect(() => {
@@ -104,13 +104,13 @@ export function ChannelContainer(children) {
     tmp15 = null;
     if (stateFromStores) {
       const obj4 = { channel };
-      tmp15 = closure_10(channelId(11397), obj4);
+      tmp15 = closure_10(channelId(11401), obj4);
     }
   }
   const items3 = [tmp15, children.children, ];
   if (tmp5) {
     const obj5 = { style: channelStyles.callPTTButton };
-    tmp5 = closure_10(channelId(11413), obj5);
+    tmp5 = closure_10(channelId(11417), obj5);
   }
   items3[2] = tmp5;
   obj3.children = items3;

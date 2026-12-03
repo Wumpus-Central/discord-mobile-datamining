@@ -1,6 +1,6 @@
-// === Module 5851: NativeIntentsModule ===
+// === Module 5853: NativeIntentsModule ===
 
-// Module 5851 (NativeIntentsModule)
+// Module 5853 (NativeIntentsModule)
 import _mod17 from "module_17" /* 17 */;
 import size from "module_2" /* 2 */;
 

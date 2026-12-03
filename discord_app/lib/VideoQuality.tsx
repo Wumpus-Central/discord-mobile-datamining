@@ -1,16 +1,16 @@
-// === Module 5558: VideoQuality ===
+// === Module 5560: VideoQuality ===
 
-// Module 5558 (VideoQuality)
+// Module 5560 (VideoQuality)
 import SnowflakeUtilsDefault from "SnowflakeUtils" /* 11 */;
 import applyDefault from "apply" /* 12 */;
 import PlatformUtils from "PlatformUtils" /* 1380 */;
-import TimeUtils from "TimeUtils" /* 5367 */;
-import BaseConnectionEvent from "BaseConnectionEvent" /* 5384 */;
-import Histogram from "Histogram" /* 5492 */;
-import NetworkQualityDefault from "NetworkQuality" /* 5498 */;
-import VideoQualityStats from "VideoQualityStats" /* 5559 */;
-import VideoBackgroundStore from "VideoBackgroundStore" /* 5527 */;
-import TypedEventEmitter from "TypedEventEmitter" /* 5387 */;
+import TimeUtils from "TimeUtils" /* 5370 */;
+import BaseConnectionEvent from "BaseConnectionEvent" /* 5387 */;
+import Histogram from "Histogram" /* 5494 */;
+import NetworkQualityDefault from "NetworkQuality" /* 5500 */;
+import VideoQualityStats from "VideoQualityStats" /* 5561 */;
+import VideoBackgroundStore from "VideoBackgroundStore" /* 5529 */;
+import TypedEventEmitter from "TypedEventEmitter" /* 5390 */;
 
 require = fn;
 function round(arg0) {
@@ -1413,12 +1413,12 @@ prototype["receivedStats"] = function receivedStats(nowResult, transport, stream
     const set1 = new Set();
     const obj2 = { receivers: 1 };
     self.updateSendState(obj2);
-    let tmp23 = self.connection.context === tmp(5384).MediaEngineContextTypes.DEFAULT;
+    let tmp23 = self.connection.context === tmp(5387).MediaEngineContextTypes.DEFAULT;
     if (tmp23) {
       tmp23 = null != transport.camera;
     }
     self.cameraDuration.value = tmp23;
-    let tmp25 = self.connection.context === tmp(5384).MediaEngineContextTypes.DEFAULT;
+    let tmp25 = self.connection.context === tmp(5387).MediaEngineContextTypes.DEFAULT;
     if (tmp25) {
       tmp25 = null != transport.camera;
     }
@@ -1426,7 +1426,7 @@ prototype["receivedStats"] = function receivedStats(nowResult, transport, stream
       tmp25 = self.callUserIdsCount > 1;
     }
     self.cameraOpportunityDuration.value = tmp25;
-    let tmp27 = self.connection.context === tmp(5384).MediaEngineContextTypes.DEFAULT;
+    let tmp27 = self.connection.context === tmp(5387).MediaEngineContextTypes.DEFAULT;
     if (tmp27) {
       tmp27 = null != transport.camera;
     }
@@ -1437,7 +1437,7 @@ prototype["receivedStats"] = function receivedStats(nowResult, transport, stream
     if (tmp29) {
       self.cameraToggles = self.cameraToggles + 1;
     }
-    let liveBackgroundEnabled = self.connection.context === tmp(5384).MediaEngineContextTypes.DEFAULT;
+    let liveBackgroundEnabled = self.connection.context === tmp(5387).MediaEngineContextTypes.DEFAULT;
     if (liveBackgroundEnabled) {
       liveBackgroundEnabled = null != transport.camera;
     }
@@ -1769,7 +1769,7 @@ prototype["receivedStats"] = function receivedStats(nowResult, transport, stream
       } else {
         self.asymmetricCodecUpdates = self.asymmetricCodecUpdates + 1;
       }
-      tmpResult = tmp(5017);
+      tmpResult = tmp(5020);
     }
   } else {
     const receiverReports2 = receiverReports.receiverReports;

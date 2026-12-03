@@ -1,11 +1,11 @@
-// === Module 16233: UserProfileEditorV2ContentTabPages ===
+// === Module 16288: UserProfileEditorV2ContentTabPages ===
 
-// Module 16233 (UserProfileEditorV2ContentTabPages)
+// Module 16288 (UserProfileEditorV2ContentTabPages)
 import util from "util" /* 1112 */;
-import Constants from "Constants" /* 8674 */;
-import UserProfileEditorV2MainPageDefault from "UserProfileEditorV2MainPage" /* 16234 */;
-import UserProfileEditorV2WidgetsPageDefault from "UserProfileEditorV2WidgetsPage" /* 16243 */;
-import UserProfileEditorV2WishlistPageDefault from "UserProfileEditorV2WishlistPage" /* 16244 */;
+import Constants from "Constants" /* 8677 */;
+import UserProfileEditorV2MainPageDefault from "UserProfileEditorV2MainPage" /* 16289 */;
+import UserProfileEditorV2WidgetsPageDefault from "UserProfileEditorV2WidgetsPage" /* 16298 */;
+import UserProfileEditorV2WishlistPageDefault from "UserProfileEditorV2WishlistPage" /* 16299 */;
 import size from "module_2" /* 2 */;
 
 const UserProfileSections = Constants.UserProfileSections;

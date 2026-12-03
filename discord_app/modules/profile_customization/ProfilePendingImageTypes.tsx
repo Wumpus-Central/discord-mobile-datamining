@@ -1,6 +1,6 @@
-// === Module 7259: ProfilePendingImageTypes ===
+// === Module 7262: ProfilePendingImageTypes ===
 
-// Module 7259 (ProfilePendingImageTypes)
+// Module 7262 (ProfilePendingImageTypes)
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/profile_customization/ProfilePendingImageTypes.tsx");

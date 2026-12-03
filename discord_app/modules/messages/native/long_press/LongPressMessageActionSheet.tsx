@@ -1,29 +1,29 @@
-// === Module 11813: LongPressMessageActionSheet ===
+// === Module 11815: LongPressMessageActionSheet ===
 
-// Module 11813 (LongPressMessageActionSheet)
+// Module 11815 (LongPressMessageActionSheet)
 import FlagUtils from "FlagUtils" /* 1406 */;
-import MetaQuestUtils from "MetaQuestUtils" /* 1628 */;
-import AppAnalyticsUtilsDefault from "AppAnalyticsUtils" /* 5533 */;
-import useAnalyticsLocations from "useAnalyticsLocations" /* 7566 */;
-import ActionSheet from "ActionSheet" /* 7607 */;
-import showLongPressMessageActionSheet from "showLongPressMessageActionSheet" /* 11812 */;
-import LongPressMessageActionSheetUtils from "LongPressMessageActionSheetUtils" /* 11821 */;
-import EmojiRowUtils from "EmojiRowUtils" /* 11852 */;
-import EmojiRowDefault from "EmojiRow" /* 11853 */;
+import MetaQuestUtils from "MetaQuestUtils" /* 1629 */;
+import AppAnalyticsUtilsDefault from "AppAnalyticsUtils" /* 5535 */;
+import useAnalyticsLocations from "useAnalyticsLocations" /* 7569 */;
+import ActionSheet from "ActionSheet" /* 7610 */;
+import showLongPressMessageActionSheet from "showLongPressMessageActionSheet" /* 11814 */;
+import LongPressMessageActionSheetUtils from "LongPressMessageActionSheetUtils" /* 11823 */;
+import EmojiRowUtils from "EmojiRowUtils" /* 11854 */;
+import EmojiRowDefault from "EmojiRow" /* 11855 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
-import GuildAutomodMessageStore from "GuildAutomodMessageStore" /* 8310 */;
-import ReportToModStore from "ReportToModStore" /* 11814 */;
-import SavedMessagesStore from "SavedMessagesStore" /* 11353 */;
+import GuildAutomodMessageStore from "GuildAutomodMessageStore" /* 8314 */;
+import ReportToModStore from "ReportToModStore" /* 11816 */;
+import SavedMessagesStore from "SavedMessagesStore" /* 11357 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
-import GuildStore from "GuildStore" /* 5022 */;
-import PermissionStore from "PermissionStore" /* 5083 */;
+import GuildStore from "GuildStore" /* 5025 */;
+import PermissionStore from "PermissionStore" /* 5086 */;
 
 const require = globalThis.__r;
 
 require = fn;
-let isMessageComponentsV2 = fn(5094).isMessageComponentsV2;
-const FileUploadErrorTypes = fn(5156).FileUploadErrorTypes;
+let isMessageComponentsV2 = fn(5097).isMessageComponentsV2;
+const FileUploadErrorTypes = fn(5159).FileUploadErrorTypes;
 const Constants = fn(1071);
 ({ AnalyticEvents: map1, AnalyticsPages: closure_14, ChannelTypes: closure_15, GuildFeatures: closure_16, LOCAL_BOT_ID: closure_17, MessageAttachmentFlags: closure_18, MessageFlags: closure_19, MessageStates: closure_20, MessageTypes: closure_21, MessageTypesSets: closure_22, Permissions: closure_23 } = Constants);
 const jsx = fn(21).jsx;

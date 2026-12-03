@@ -3,12 +3,12 @@
 // Module 10107 (PremiumSubscriptionDetails)
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1112 */;
-import PremiumUtilsDefault from "PremiumUtils" /* 2176 */;
-import Text_Text from "Text/Text" /* 5670 */;
-import FastImageDefault from "FastImage" /* 5864 */;
-import useAnalyticsLocationsDefault from "useAnalyticsLocations" /* 7566 */;
-import AnalyticsLocationDefault from "AnalyticsLocation" /* 7593 */;
-import _modDef8517 from "module_8517" /* 8517 */;
+import PremiumUtilsDefault from "PremiumUtils" /* 2177 */;
+import Text_Text from "Text/Text" /* 5672 */;
+import FastImageDefault from "FastImage" /* 5866 */;
+import useAnalyticsLocationsDefault from "useAnalyticsLocations" /* 7569 */;
+import AnalyticsLocationDefault from "AnalyticsLocation" /* 7596 */;
+import _modDef8520 from "module_8520" /* 8520 */;
 import PremiumBundledPlansUtils from "PremiumBundledPlansUtils" /* 10016 */;
 import _modDef10023 from "module_10023" /* 10023 */;
 import PremiumAnalyticsUtils from "PremiumAnalyticsUtils" /* 10070 */;
@@ -50,7 +50,7 @@ import _slicedToArray from "module_32" /* 32 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import noop from "module_19" /* 19 */;
 import UserStore from "UserStore" /* 1388 */;
-import IAPStore from "IAPStore" /* 5946 */;
+import IAPStore from "IAPStore" /* 5948 */;
 
 const require = globalThis.__r;
 
@@ -80,7 +80,7 @@ let closure_27 = async function _handleCancelSubscription() {
         const obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "JSON", done: "JSON" };
+        return { value: "JSON", done: null };
       }
     } else {
       try {
@@ -126,7 +126,7 @@ let closure_27 = async function _handleCancelSubscription() {
           return obj;
         }
         c3 = 3;
-        return { value: "JSON", done: "JSON" };
+        return { value: "JSON", done: null };
       } catch (tmp9) {
         c3 = tmp;
         throw tmp9;
@@ -226,7 +226,7 @@ let closure_30 = async function _onResubscribeClick(arg0) {
         const obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "JSON", done: "JSON" };
+        return { value: "JSON", done: null };
       }
     } else {
       try {
@@ -292,7 +292,7 @@ let closure_30 = async function _onResubscribeClick(arg0) {
           return obj;
         }
         c3 = 3;
-        return { value: "JSON", done: "JSON" };
+        return { value: "JSON", done: null };
       } catch (tmp19) {
         c3 = tmp;
         throw tmp19;
@@ -461,7 +461,7 @@ class PremiumSubscriptionHeader {
               const obj2 = { value, done: true };
               return obj2;
             } else {
-              return { value: "JSON", done: "JSON" };
+              return { value: "JSON", done: null };
             }
           } else {
             try {
@@ -500,7 +500,7 @@ class PremiumSubscriptionHeader {
                 c3 = 0;
                 closure_128_2(false);
                 c4 = 3;
-                return { value: "JSON", done: "JSON" };
+                return { value: "JSON", done: null };
               }
             } catch (tmp23) {
               closure_2 = tmp23;
@@ -627,7 +627,7 @@ let size = { height: 35, width: 49 };
 const size1 = { height: 36, width: 51 };
 const size2 = { width: 51, height: 36 };
 let obj = { fontSize: 14, marginTop: 10, color: nativeDefault.unsafe_rawColors.WHITE };
-const createStyles = fn(5151);
+const createStyles = fn(5154);
 let obj3 = { title: { paddingHorizontal: USER_SETTINGS_CONTAINER_HORIZONTAL_PADDING }, header: { padding: 16 }, headerBackground: null, wumpusImg: null, logoContainer: null, container: null, buttonContainer: null, buttonWrapper: null, cancelLink: null, appleAccountMismatchNotice: null, appleAccountMismatchNoticeText: null, desktopSubtext: null };
 let obj4 = {};
 const merged = Object.assign(StyleSheet.absoluteFillObject);
@@ -652,81 +652,81 @@ let obj10 = {};
 obj10[obj8.ACTIVE] = _modDef10075;
 obj10[obj8.ERROR] = _modDef10108;
 obj10[obj8.RESUB] = _modDef10109;
-obj9[fn(2176).Branding.BUNDLE] = obj10;
+obj9[fn(2177).Branding.BUNDLE] = obj10;
 let obj11 = {};
 obj11[obj8.ACTIVE] = _modDef10072;
 obj11[obj8.ERROR] = _modDef10108;
 obj11[obj8.RESUB] = _modDef10109;
-obj9[fn(2176).Branding.TIER_0] = obj11;
+obj9[fn(2177).Branding.TIER_0] = obj11;
 let obj12 = {};
 obj12[obj8.ACTIVE] = _modDef10073;
 obj12[obj8.ERROR] = _modDef10108;
 obj12[obj8.RESUB] = _modDef10109;
-obj9[fn(2176).Branding.TIER_1] = obj12;
+obj9[fn(2177).Branding.TIER_1] = obj12;
 let obj13 = {};
 obj13[obj8.ACTIVE] = _modDef10074;
 obj13[obj8.ERROR] = _modDef10108;
 obj13[obj8.RESUB] = _modDef10109;
-obj9[fn(2176).Branding.TIER_2] = obj13;
+obj9[fn(2177).Branding.TIER_2] = obj13;
 let obj14 = {};
 obj14[obj8.ACTIVE] = _modDef10076;
 obj14[obj8.ERROR] = _modDef10110;
 obj14[obj8.RESUB] = _modDef10111;
-obj9[fn(2176).Branding.PREMIUM_GUILD] = obj14;
+obj9[fn(2177).Branding.PREMIUM_GUILD] = obj14;
 let obj15 = {};
 let obj16 = {};
 obj16[obj8.ACTIVE] = _modDef10112;
 obj16[obj8.ERROR] = _modDef10112;
 obj16[obj8.RESUB] = _modDef10112;
-obj15[fn(2176).Branding.BUNDLE] = obj16;
+obj15[fn(2177).Branding.BUNDLE] = obj16;
 let obj17 = {};
 obj17[obj8.ACTIVE] = _modDef10023;
 obj17[obj8.ERROR] = _modDef10113;
 obj17[obj8.RESUB] = _modDef10114;
-obj15[fn(2176).Branding.TIER_0] = obj17;
+obj15[fn(2177).Branding.TIER_0] = obj17;
 let obj18 = {};
 obj18[obj8.ACTIVE] = _modDef10115;
 obj18[obj8.ERROR] = _modDef10116;
 obj18[obj8.RESUB] = _modDef10117;
-obj15[fn(2176).Branding.TIER_1] = obj18;
+obj15[fn(2177).Branding.TIER_1] = obj18;
 let obj19 = {};
 obj19[obj8.ACTIVE] = _modDef10078;
 obj19[obj8.ERROR] = _modDef10118;
 obj19[obj8.RESUB] = _modDef10119;
-obj15[fn(2176).Branding.TIER_2] = obj19;
+obj15[fn(2177).Branding.TIER_2] = obj19;
 let obj20 = {};
 obj20[obj8.ACTIVE] = _modDef10120;
 obj20[obj8.ERROR] = _modDef10121;
 obj20[obj8.RESUB] = _modDef10122;
-obj15[fn(2176).Branding.PREMIUM_GUILD] = obj20;
-let closure_22 = { [fn(2176).Branding.BUNDLE]: { [obj8.ACTIVE]: size, [obj8.ERROR]: size, [obj8.RESUB]: size }, [fn(2176).Branding.TIER_0]: { [obj8.ACTIVE]: { height: 35, width: 29 }, [obj8.ERROR]: size1, [obj8.RESUB]: size1 }, [fn(2176).Branding.TIER_1]: { [obj8.ACTIVE]: { height: 35, width: 49 }, [obj8.ERROR]: size1, [obj8.RESUB]: size1 }, [fn(2176).Branding.TIER_2]: { [obj8.ACTIVE]: { height: 37, width: 49 }, [obj8.ERROR]: size1, [obj8.RESUB]: size1 }, [fn(2176).Branding.PREMIUM_GUILD]: { [obj8.ACTIVE]: { width: 51, height: 36 }, [obj8.ERROR]: size2, [obj8.RESUB]: size2 } };
+obj15[fn(2177).Branding.PREMIUM_GUILD] = obj20;
+let closure_22 = { [fn(2177).Branding.BUNDLE]: { [obj8.ACTIVE]: size, [obj8.ERROR]: size, [obj8.RESUB]: size }, [fn(2177).Branding.TIER_0]: { [obj8.ACTIVE]: { height: 35, width: 29 }, [obj8.ERROR]: size1, [obj8.RESUB]: size1 }, [fn(2177).Branding.TIER_1]: { [obj8.ACTIVE]: { height: 35, width: 49 }, [obj8.ERROR]: size1, [obj8.RESUB]: size1 }, [fn(2177).Branding.TIER_2]: { [obj8.ACTIVE]: { height: 37, width: 49 }, [obj8.ERROR]: size1, [obj8.RESUB]: size1 }, [fn(2177).Branding.PREMIUM_GUILD]: { [obj8.ACTIVE]: { width: 51, height: 36 }, [obj8.ERROR]: size2, [obj8.RESUB]: size2 } };
 let obj21 = {};
 let obj22 = {};
 obj22[obj8.ACTIVE] = _modDef10123;
 obj22[obj8.ERROR] = _modDef10123;
 obj22[obj8.RESUB] = _modDef10124;
-obj21[fn(2176).Branding.BUNDLE] = obj22;
+obj21[fn(2177).Branding.BUNDLE] = obj22;
 let obj23 = {};
 obj23[obj8.ACTIVE] = _modDef10081;
 obj23[obj8.ERROR] = _modDef10081;
 obj23[obj8.RESUB] = _modDef10125;
-obj21[fn(2176).Branding.TIER_0] = obj23;
+obj21[fn(2177).Branding.TIER_0] = obj23;
 let obj24 = {};
 obj24[obj8.ACTIVE] = _modDef10126;
 obj24[obj8.ERROR] = _modDef10126;
 obj24[obj8.RESUB] = _modDef10127;
-obj21[fn(2176).Branding.TIER_1] = obj24;
+obj21[fn(2177).Branding.TIER_1] = obj24;
 let obj25 = {};
-obj25[obj8.ACTIVE] = _modDef8517;
-obj25[obj8.ERROR] = _modDef8517;
+obj25[obj8.ACTIVE] = _modDef8520;
+obj25[obj8.ERROR] = _modDef8520;
 obj25[obj8.RESUB] = _modDef10128;
-obj21[fn(2176).Branding.TIER_2] = obj25;
+obj21[fn(2177).Branding.TIER_2] = obj25;
 let obj26 = {};
 obj26[obj8.ACTIVE] = _modDef10129;
 obj26[obj8.ERROR] = _modDef10129;
 obj26[obj8.RESUB] = _modDef10130;
-obj21[fn(2176).Branding.PREMIUM_GUILD] = obj26;
-const dependencyMap2 = { [fn(2176).Branding.BUNDLE]: { height: 33, width: 205 }, [fn(2176).Branding.TIER_0]: { height: 32, width: 59 }, [fn(2176).Branding.TIER_1]: { height: 16, width: 156 }, [fn(2176).Branding.TIER_2]: { height: 32, width: 78 }, [fn(2176).Branding.PREMIUM_GUILD]: { height: 17, width: 184 } };
+obj21[fn(2177).Branding.PREMIUM_GUILD] = obj26;
+const dependencyMap2 = { [fn(2177).Branding.BUNDLE]: { height: 33, width: 205 }, [fn(2177).Branding.TIER_0]: { height: 32, width: 59 }, [fn(2177).Branding.TIER_1]: { height: 16, width: 156 }, [fn(2177).Branding.TIER_2]: { height: 32, width: 78 }, [fn(2177).Branding.PREMIUM_GUILD]: { height: 17, width: 184 } };
 let closure_25 = { [obj8.ACTIVE]: obj, [obj8.ERROR]: obj, [obj8.RESUB]: obj2 };
 size = fn(2);
 let result = size.fileFinishedImporting("modules/premium/native/PremiumSubscriptionDetails.tsx");

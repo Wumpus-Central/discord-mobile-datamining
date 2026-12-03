@@ -1,9 +1,9 @@
-// === Module 11501: DenyIcon ===
+// === Module 11503: DenyIcon ===
 
-// Module 11501 (DenyIcon)
+// Module 11503 (DenyIcon)
 import nativeDefault from "native" /* 575 */;
-import BaseIconImage from "BaseIconImage" /* 5863 */;
-import _mod11498 from "module_11498" /* 11498 */;
+import BaseIconImage from "BaseIconImage" /* 5865 */;
+import _mod11500 from "module_11500" /* 11500 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
@@ -18,5 +18,5 @@ export function DenyIcon(color) {
   }
   const merged = Object.assign(color, Object.assign({ style: 0, color: 0 }));
   const merged1 = Object.assign(merged);
-  return jsx(BaseIconImage.BaseIconImage, { source: _mod11498, color: INTERACTIVE_ICON_DEFAULT, style: color.style });
+  return jsx(BaseIconImage.BaseIconImage, { source: _mod11500, color: INTERACTIVE_ICON_DEFAULT, style: color.style });
 }

@@ -1,6 +1,6 @@
-// === Module 13910: GiftSubscriptionConstants ===
+// === Module 13950: GiftSubscriptionConstants ===
 
-// Module 13910 (GiftSubscriptionConstants)
+// Module 13950 (GiftSubscriptionConstants)
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/premium/gifting/GiftSubscriptionConstants.tsx");

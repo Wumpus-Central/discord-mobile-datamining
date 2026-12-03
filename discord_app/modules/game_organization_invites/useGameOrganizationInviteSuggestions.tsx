@@ -1,13 +1,13 @@
-// === Module 15087: useGameOrganizationInviteSuggestions ===
+// === Module 15142: useGameOrganizationInviteSuggestions ===
 
-// Module 15087 (useGameOrganizationInviteSuggestions)
+// Module 15142 (useGameOrganizationInviteSuggestions)
 import InstantInviteUtils from "InstantInviteUtils" /* 10501 */;
 import InviteSuggestionsActionCreators from "InviteSuggestionsActionCreators" /* 10514 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
 import InviteSuggestionsStore from "InviteSuggestionsStore" /* 10512 */;
-import RelationshipStore from "RelationshipStore" /* 5093 */;
+import RelationshipStore from "RelationshipStore" /* 5096 */;
 import UserStore from "UserStore" /* 1388 */;
 
 const require = globalThis.__r;
@@ -58,7 +58,7 @@ export default function useGameOrganizationInviteSuggestions() {
           const obj2 = { value, done: true };
           return obj2;
         } else {
-          return { value: "JSON", done: "JSON" };
+          return { value: "JSON", done: null };
         }
       } else {
         try {
@@ -91,7 +91,7 @@ export default function useGameOrganizationInviteSuggestions() {
             c3 = 0;
             tmp4(false);
             c5 = 3;
-            return { value: "JSON", done: "JSON" };
+            return { value: "JSON", done: null };
           } else if (arg0 === 1) {
             c5 = 3;
             throw value;
@@ -121,7 +121,7 @@ export default function useGameOrganizationInviteSuggestions() {
               const obj = closure_2_0(10514);
             }
             c5 = 3;
-            return { value: "JSON", done: "JSON" };
+            return { value: "JSON", done: null };
           }
         } catch (tmp31) {
           if (tmp5 === c3) {

@@ -1,10 +1,10 @@
-// === Module 7567: ApplicationActionCreators ===
+// === Module 7570: ApplicationActionCreators ===
 
-// Module 7567 (ApplicationActionCreators)
+// Module 7570 (ApplicationActionCreators)
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
-import ApplicationDirectoryApplicationsStore from "ApplicationDirectoryApplicationsStore" /* 7568 */;
-import ApplicationRecord from "ApplicationRecord" /* 2145 */;
-import ApplicationStore from "ApplicationStore" /* 2167 */;
+import ApplicationDirectoryApplicationsStore from "ApplicationDirectoryApplicationsStore" /* 7571 */;
+import ApplicationRecord from "ApplicationRecord" /* 2146 */;
+import ApplicationStore from "ApplicationStore" /* 2168 */;
 
 const require = globalThis.__r;
 
@@ -30,7 +30,7 @@ let closure_10 = async function _fetchApplication(arg0) {
       const obj2 = { value, done: true };
       return obj2;
     } else {
-      return { value: "JSON", done: "JSON" };
+      return { value: "JSON", done: null };
     }
   } else {
     try {
@@ -246,7 +246,7 @@ export default {
           const obj3 = { value, done: true };
           return obj3;
         } else {
-          return { value: "JSON", done: "JSON" };
+          return { value: "JSON", done: null };
         }
       } else {
         try {

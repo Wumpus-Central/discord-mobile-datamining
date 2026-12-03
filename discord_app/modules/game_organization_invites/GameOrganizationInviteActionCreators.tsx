@@ -1,12 +1,12 @@
-// === Module 11897: GameOrganizationInviteActionCreators ===
+// === Module 11899: GameOrganizationInviteActionCreators ===
 
-// Module 11897 (GameOrganizationInviteActionCreators)
+// Module 11899 (GameOrganizationInviteActionCreators)
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
-import GameOrganizationCharacterEligibilityStore from "GameOrganizationCharacterEligibilityStore" /* 11898 */;
-import GameOrganizationInviteStore from "GameOrganizationInviteStore" /* 11328 */;
+import GameOrganizationCharacterEligibilityStore from "GameOrganizationCharacterEligibilityStore" /* 11900 */;
+import GameOrganizationInviteStore from "GameOrganizationInviteStore" /* 11332 */;
 
 const require = fn;
-const GameOrganizationInviteConstants = fn(11329);
+const GameOrganizationInviteConstants = fn(11333);
 ({ GameOrganizationCharacterMode: closure_6, GameOrganizationInviteAcceptFailureReason: metroImportDefault, GameOrganizationInviteAcceptStatus: closure_8, GameOrganizationInviteStates: closure_9, GameOrganizationLinkedGuildJoinStatus: closure_10 } = GameOrganizationInviteConstants);
 const Endpoints = fn(1071).Endpoints;
 let obj = {
@@ -23,7 +23,7 @@ let obj = {
           const obj2 = { value, done: true };
           return obj2;
         } else {
-          return { value: "JSON", done: "JSON" };
+          return { value: "JSON", done: null };
         }
       } else {
         try {
@@ -95,7 +95,7 @@ let obj = {
             tmp3(tmp44[6]).dispatch(obj15);
             c3 = 0;
             c5 = 3;
-            return { value: "JSON", done: "JSON" };
+            return { value: "JSON", done: null };
           }
         } catch (tmp44) {
           if (tmp4 === c3) {
@@ -121,7 +121,7 @@ let obj = {
           const obj2 = { value, done: true };
           return obj2;
         } else {
-          return { value: "JSON", done: "JSON" };
+          return { value: "JSON", done: null };
         }
       } else {
         try {
@@ -158,7 +158,7 @@ let obj = {
             const obj7 = { type: "INVITABLE_GAME_ORGANIZATIONS_FETCH_SUCCESS", guildIds: closure_129_0, gameOrganizations: body };
             tmp2(572).dispatch(obj7);
             c3 = 3;
-            return { value: "JSON", done: "JSON" };
+            return { value: "JSON", done: null };
           }
         } catch (tmp13) {
           c3 = tmp;
@@ -180,7 +180,7 @@ let obj = {
           const obj2 = { value, done: true };
           return obj2;
         } else {
-          return { value: "JSON", done: "JSON" };
+          return { value: "JSON", done: null };
         }
       } else {
         try {
@@ -214,7 +214,7 @@ let obj = {
             const obj7 = { type: "GAME_ORGANIZATION_CHARACTER_ELIGIBILITY_FETCH_SUCCESS", code: closure_129_0, characters: body.characters };
             tmp2(572).dispatch(obj7);
             c3 = 3;
-            return { value: "JSON", done: "JSON" };
+            return { value: "JSON", done: null };
           }
         } catch (tmp17) {
           c3 = tmp;
@@ -237,7 +237,7 @@ let obj = {
           let obj2 = { value, done: true };
           return obj2;
         } else {
-          return { value: "JSON", done: "JSON" };
+          return { value: "JSON", done: null };
         }
       } else {
         try {

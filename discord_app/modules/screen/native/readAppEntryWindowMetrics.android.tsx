@@ -1,6 +1,6 @@
-// === Module 2023: readAppEntryWindowMetrics ===
+// === Module 2024: readAppEntryWindowMetrics ===
 
-// Module 2023 (readAppEntryWindowMetrics)
+// Module 2024 (readAppEntryWindowMetrics)
 import NativeDeviceModuleDefault from "NativeDeviceModule" /* 1352 */;
 import size from "module_2" /* 2 */;
 

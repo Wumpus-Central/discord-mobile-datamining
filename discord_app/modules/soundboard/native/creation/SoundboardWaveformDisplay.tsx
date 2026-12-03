@@ -1,22 +1,22 @@
-// === Module 20235: SoundboardWaveformDisplay ===
+// === Module 20605: SoundboardWaveformDisplay ===
 
-// Module 20235 (SoundboardWaveformDisplay)
+// Module 20605 (SoundboardWaveformDisplay)
 import nativeDefault from "native" /* 575 */;
-import downsampleWaveformDefault from "downsampleWaveform" /* 12976 */;
-import VoiceMessageChat from "VoiceMessageChat" /* 13413 */;
+import downsampleWaveformDefault from "downsampleWaveform" /* 12969 */;
+import VoiceMessageChat from "VoiceMessageChat" /* 13409 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
 const View = fn(17).View;
-const WAVEFORM_WAVE_MAX_VALUE = fn(12715).WAVEFORM_WAVE_MAX_VALUE;
+const WAVEFORM_WAVE_MAX_VALUE = fn(12708).WAVEFORM_WAVE_MAX_VALUE;
 const jsx = fn(21).jsx;
-const createStyles = fn(5151);
-let obj2 = { container: { flexDirection: "row", alignItems: "center", justifyContent: "space-between" }, bar: { width: fn(13413).WAVE_WIDTH, borderRadius: fn(13413).WAVE_WIDTH / 2 }, barActive: null, barTrimmedOut: null };
-const obj3 = { width: fn(13413).WAVE_WIDTH, borderRadius: fn(13413).WAVE_WIDTH / 2 };
+const createStyles = fn(5154);
+let obj2 = { container: { flexDirection: "row", alignItems: "center", justifyContent: "space-between" }, bar: { width: fn(13409).WAVE_WIDTH, borderRadius: fn(13409).WAVE_WIDTH / 2 }, barActive: null, barTrimmedOut: null };
+const obj3 = { width: fn(13409).WAVE_WIDTH, borderRadius: fn(13409).WAVE_WIDTH / 2 };
 obj2.barActive = { backgroundColor: nativeDefault.colors.MOBILE_VOICE_MESSAGE_RECORDING_WAVEFORM_BAR_BACKGROUND };
 const obj4 = { backgroundColor: nativeDefault.colors.MOBILE_VOICE_MESSAGE_RECORDING_WAVEFORM_BAR_BACKGROUND };
-obj2.barTrimmedOut = { backgroundColor: nativeDefault.colors.BACKGROUND_MOD_MUTED };
+obj2.barTrimmedOut = { backgroundColor: nativeDefault.colors.ICON_MUTED };
 let closure_8 = createStyles.createStyles(obj2);
 const size = fn(2);
 let result = size.fileFinishedImporting("modules/soundboard/native/creation/SoundboardWaveformDisplay.tsx");

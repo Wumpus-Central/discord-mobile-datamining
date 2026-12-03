@@ -2,7 +2,7 @@
 
 // Module 10156 (SubscriptionAccountHoldNotice)
 import nativeDefault from "native" /* 575 */;
-import PremiumUtils from "PremiumUtils" /* 2176 */;
+import PremiumUtils from "PremiumUtils" /* 2177 */;
 import _modDef10157 from "module_10157" /* 10157 */;
 import noop from "module_19" /* 19 */;
 
@@ -12,7 +12,7 @@ get_ActivityIndicator = fn(17);
 const SubscriptionStatusTypes = fn(1071).SubscriptionStatusTypes;
 const jsxProd = fn(21);
 ({ jsx: closure_6, jsxs: metroImportDefault } = jsxProd);
-const createStyles = fn(5151);
+const createStyles = fn(5154);
 let obj2 = { container: { padding: 8, margin: 8, backgroundColor: nativeDefault.colors.BACKGROUND_SURFACE_HIGH }, textContainer: { flexDirection: "row" }, icon: { marginRight: 4 }, text: { marginBottom: 8, flex: 1 } };
 let closure_8 = createStyles.createStyles(obj2);
 const size = fn(2);
@@ -29,9 +29,9 @@ export default function SubscriptionAccountHoldNotice(subscription) {
     items = [closure_6(subscription(1187).Icon, obj3), ];
     const obj4 = { style: tmp.text, variant: "body-sm/medium", children: null };
     const intl = subscription(1112).intl;
-    const obj5 = { endDate: subscription.currentPeriodEnd, planDescription: subscription(2176).getDisplayName(subscription.planId) };
+    const obj5 = { endDate: subscription.currentPeriodEnd, planDescription: subscription(2177).getDisplayName(subscription.planId) };
     obj4.children = intl.format(subscription(1112).t["7I21Iz"], obj5);
-    items[1] = closure_6(subscription(5670).Text, obj4);
+    items[1] = closure_6(subscription(5672).Text, obj4);
     obj2.children = items;
     const items1 = [closure_7(closure_4, obj2), ];
     const obj7 = { size: "sm", text: null, onPress: null };
@@ -40,10 +40,10 @@ export default function SubscriptionAccountHoldNotice(subscription) {
     obj7.onPress = function onPress() {
       return React3.openURL(PremiumUtils.getExternalSubscriptionMethodUrl(subscription.paymentGateway, "PAYMENT_SOURCE_MANAGEMENT"));
     };
-    items1[1] = closure_6(subscription(5684).Button, obj7);
+    items1[1] = closure_6(subscription(5686).Button, obj7);
     obj.children = items1;
     tmp2 = closure_7(closure_4, obj);
-    const obj6 = subscription(2176);
+    const obj6 = subscription(2177);
   }
   return tmp2;
 };

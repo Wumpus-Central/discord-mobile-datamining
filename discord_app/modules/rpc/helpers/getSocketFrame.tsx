@@ -1,8 +1,8 @@
-// === Module 7684: getSocketFrame ===
+// === Module 7687: getSocketFrame ===
 
-// Module 7684 (getSocketFrame)
-import isPostMessageSocketDefault from "isPostMessageSocket" /* 7685 */;
-import FramesStore from "FramesStore" /* 5346 */;
+// Module 7687 (getSocketFrame)
+import isPostMessageSocketDefault from "isPostMessageSocket" /* 7688 */;
+import FramesStore from "FramesStore" /* 5349 */;
 
 const size = fn(2);
 const result = size.fileFinishedImporting("modules/rpc/helpers/getSocketFrame.tsx");

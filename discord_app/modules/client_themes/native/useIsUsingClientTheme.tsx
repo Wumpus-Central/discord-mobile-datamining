@@ -1,7 +1,7 @@
-// === Module 8990: useIsUsingClientTheme ===
+// === Module 8993: useIsUsingClientTheme ===
 
-// Module 8990 (useIsUsingClientTheme)
-import useActiveTheme from "useActiveTheme" /* 8991 */;
+// Module 8993 (useIsUsingClientTheme)
+import useActiveTheme from "useActiveTheme" /* 8994 */;
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/client_themes/native/useIsUsingClientTheme.tsx");

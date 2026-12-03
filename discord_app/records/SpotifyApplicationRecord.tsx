@@ -1,8 +1,8 @@
-// === Module 14629: SpotifyApplicationRecord ===
+// === Module 14664: SpotifyApplicationRecord ===
 
-// Module 14629 (SpotifyApplicationRecord)
-import ApplicationRecord from "ApplicationRecord" /* 2145 */;
-import Platforms from "Platforms" /* 7377 */;
+// Module 14664 (SpotifyApplicationRecord)
+import ApplicationRecord from "ApplicationRecord" /* 2146 */;
+import Platforms from "Platforms" /* 7380 */;
 
 const spotify = "spotify";
 const value = Platforms.get("spotify");

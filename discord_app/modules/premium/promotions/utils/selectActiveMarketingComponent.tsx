@@ -1,7 +1,7 @@
-// === Module 9580: selectActiveMarketingComponent ===
+// === Module 9583: selectActiveMarketingComponent ===
 
-// Module 9580 (selectActiveMarketingComponent)
-import filterActiveMarketingComponentsUnprioritizedDefault from "filterActiveMarketingComponentsUnprioritized" /* 9581 */;
+// Module 9583 (selectActiveMarketingComponent)
+import filterActiveMarketingComponentsUnprioritizedDefault from "filterActiveMarketingComponentsUnprioritized" /* 9584 */;
 import size from "module_2" /* 2 */;
 
 function comparePriorityDescending(promotionPriority, promotionPriority2) {

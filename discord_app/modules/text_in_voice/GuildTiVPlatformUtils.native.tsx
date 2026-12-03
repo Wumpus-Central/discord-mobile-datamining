@@ -1,6 +1,6 @@
-// === Module 7910: GuildTiVPlatformUtils ===
+// === Module 7914: GuildTiVPlatformUtils ===
 
-// Module 7910 (GuildTiVPlatformUtils)
+// Module 7914 (GuildTiVPlatformUtils)
 import util from "util" /* 1112 */;
 import size from "module_2" /* 2 */;
 

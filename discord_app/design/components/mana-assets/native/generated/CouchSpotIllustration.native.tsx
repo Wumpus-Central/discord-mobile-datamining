@@ -1,19 +1,19 @@
-// === Module 13960: CouchSpotIllustration ===
+// === Module 13999: CouchSpotIllustration ===
 
-// Module 13960 (CouchSpotIllustration)
-import assetHelpers from "assetHelpers" /* 6856 */;
-import _modDef13961 from "module_13961" /* 13961 */;
-import _modDef13962 from "module_13962" /* 13962 */;
-import _modDef13963 from "module_13963" /* 13963 */;
+// Module 13999 (CouchSpotIllustration)
+import assetHelpers from "assetHelpers" /* 6859 */;
+import _modDef14000 from "module_14000" /* 14000 */;
+import _modDef14001 from "module_14001" /* 14001 */;
+import _modDef14002 from "module_14002" /* 14002 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
 const jsx = fn(21).jsx;
-let obj = { 1: null, 2: { uri: _modDef13961 }, 3: null };
-let obj2 = { uri: _modDef13961 };
-obj[2] = { uri: _modDef13962 };
-const obj3 = { uri: _modDef13962 };
-obj[3] = { uri: _modDef13963 };
+let obj = { 1: null, 2: { uri: _modDef14000 }, 3: null };
+let obj2 = { uri: _modDef14000 };
+obj[2] = { uri: _modDef14001 };
+const obj3 = { uri: _modDef14001 };
+obj[3] = { uri: _modDef14002 };
 let size = fn(2);
 const result = size.fileFinishedImporting("design/components/mana-assets/native/generated/CouchSpotIllustration.native.tsx");
 

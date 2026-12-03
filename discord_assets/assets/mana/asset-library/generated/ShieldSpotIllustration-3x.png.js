@@ -1,6 +1,6 @@
-// === Module 7949: ? ===
+// === Module 7953: ? ===
 
-// Module 7949
+// Module 7953
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("../discord_assets/assets/mana/asset-library/generated/ShieldSpotIllustration-3x.png.js");

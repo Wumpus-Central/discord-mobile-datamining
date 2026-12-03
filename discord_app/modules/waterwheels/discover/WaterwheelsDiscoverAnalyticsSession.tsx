@@ -1,6 +1,6 @@
-// === Module 18203: WaterwheelsDiscoverAnalyticsSession ===
+// === Module 18257: WaterwheelsDiscoverAnalyticsSession ===
 
-// Module 18203 (WaterwheelsDiscoverAnalyticsSession)
+// Module 18257 (WaterwheelsDiscoverAnalyticsSession)
 import v1 from "v1" /* 1270 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import _slicedToArray from "module_32" /* 32 */;
@@ -115,8 +115,8 @@ prototype["trackSeenBatch"] = function trackSeenBatch(dwellItems) {
 prototype["trackAction"] = function trackAction(dependencyMap, discoverActionParameters) {
   const self = this;
   const parameters = discoverActionParameters;
-  let flag = identity;
-  if (identity === undefined) {
+  let flag = button;
+  if (button === undefined) {
     flag = false;
   }
   c3 = undefined;

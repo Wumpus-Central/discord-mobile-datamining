@@ -1,14 +1,14 @@
-// === Module 18076: useGuildPowerupsBoostAction ===
+// === Module 18130: useGuildPowerupsBoostAction ===
 
-// Module 18076 (useGuildPowerupsBoostAction)
-import useAnalyticsLocationsDefault from "useAnalyticsLocations" /* 7566 */;
-import useGuildBoostPurchaseHandlerDefault from "useGuildBoostPurchaseHandler" /* 13289 */;
+// Module 18130 (useGuildPowerupsBoostAction)
+import useAnalyticsLocationsDefault from "useAnalyticsLocations" /* 7569 */;
+import useGuildBoostPurchaseHandlerDefault from "useGuildBoostPurchaseHandler" /* 13284 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import noop from "module_19" /* 19 */;
-import GuildBoostSlotStore from "GuildBoostSlotStore" /* 8405 */;
+import GuildBoostSlotStore from "GuildBoostSlotStore" /* 8409 */;
 
 const require = fn;
-const GuildPowerupsConstants = fn(8415);
+const GuildPowerupsConstants = fn(8419);
 ({ BoostPurchaseIntent: closure_6, GuildPowerupType: metroImportDefault } = GuildPowerupsConstants);
 const Constants = fn(1071);
 ({ AnalyticsObjects: closure_8, AnalyticsObjectTypes: closure_9 } = Constants);
@@ -36,7 +36,7 @@ export default function useGuildPowerupsBoostAction(arg0, arg1, arg2, arg3, arg4
         const obj4 = { value, done: true };
         return obj4;
       } else {
-        return { value: "JSON", done: "JSON" };
+        return { value: "JSON", done: null };
       }
     } else {
       try {
@@ -59,7 +59,7 @@ export default function useGuildPowerupsBoostAction(arg0, arg1, arg2, arg3, arg4
                 if (!handleMobileWebRedirectCheckout.hasFetched) {
                   items = [tmp2(10038).init(), ];
                   let obj2 = tmp2(10038);
-                  items[1] = tmp3(8407).fetchGuildBoostSlots();
+                  items[1] = tmp3(8411).fetchGuildBoostSlots();
                   dependencyMap = 1;
                   c3 = 1;
                   const obj8 = { value: Promise.all(items), done: false };
@@ -84,9 +84,9 @@ export default function useGuildPowerupsBoostAction(arg0, arg1, arg2, arg3, arg4
           PERK = constants.PERK;
         }
         closure_128_0 = PERK;
-        availableGuildBoostSlots = tmp3(8404).getAvailableGuildBoostSlots(handleMobileWebRedirectCheckout.boostSlots);
+        availableGuildBoostSlots = tmp3(8408).getAvailableGuildBoostSlots(handleMobileWebRedirectCheckout.boostSlots);
         if (availableGuildBoostSlots.length >= closure_129_2) {
-          tmp15 = tmp3(5999);
+          tmp15 = tmp3(6001);
           const obj9 = { guildBoostSlots: availableGuildBoostSlots.slice(0, closure_129_2), guildId: closure_129_0, intent: closure_128_0 };
           tmp15.openTransferModal(obj9);
         } else if (!closure_129_4) {
@@ -107,10 +107,10 @@ export default function useGuildPowerupsBoostAction(arg0, arg1, arg2, arg3, arg4
             }
             const obj = guildId(dependencyMap[9]);
           };
-          const result = tmp3(13290).launchGuildBoostFlowOrAlert(obj10);
-          const obj6 = tmp3(13290);
+          const result = tmp3(13285).launchGuildBoostFlowOrAlert(obj10);
+          const obj6 = tmp3(13285);
         }
-        const obj5 = tmp3(8404);
+        const obj5 = tmp3(8408);
       } catch (tmp50) {
         c3 = tmp;
         throw tmp50;

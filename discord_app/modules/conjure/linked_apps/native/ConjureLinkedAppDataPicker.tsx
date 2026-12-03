@@ -1,10 +1,10 @@
-// === Module 19006: ConjureLinkedAppDataPicker ===
+// === Module 19375: ConjureLinkedAppDataPicker ===
 
-// Module 19006 (ConjureLinkedAppDataPicker)
+// Module 19375 (ConjureLinkedAppDataPicker)
 import nativeDefault from "native" /* 575 */;
-import _modDef4353 from "module_4353" /* 4353 */;
-import TableRadioRow from "TableRadioRow" /* 6848 */;
-import ConjureLinkedAppHeaderDefault from "ConjureLinkedAppHeader" /* 18729 */;
+import _modDef4356 from "module_4356" /* 4356 */;
+import TableRadioRow from "TableRadioRow" /* 6851 */;
+import ConjureLinkedAppHeaderDefault from "ConjureLinkedAppHeader" /* 19107 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
 
@@ -12,7 +12,7 @@ require = fn;
 const View = fn(17).View;
 const jsxProd = fn(21);
 ({ jsx: closure_6, jsxs: metroImportDefault } = jsxProd);
-const createStyles = fn(5151);
+const createStyles = fn(5154);
 const obj2 = { sentence: { flexDirection: "row", flexWrap: "wrap", alignItems: "center", columnGap: nativeDefault.space.PX_8 }, choices: null };
 let obj3 = { flexDirection: "row", flexWrap: "wrap", alignItems: "center", columnGap: nativeDefault.space.PX_8 };
 obj2.choices = { marginTop: nativeDefault.space.PX_8 };
@@ -31,26 +31,26 @@ export default function ConjureLinkedAppDataPicker(arg0) {
   let tmp9Result = null;
   if (null != link.purpose) {
     const obj3 = { variant: "body-sm/normal", color: "text-default", lineClamp: 1, children: link.purpose };
-    tmp9Result = closure_6(disabled(5670).Text, obj3);
+    tmp9Result = closure_6(disabled(5672).Text, obj3);
   }
   items[1] = tmp9Result;
   let tmp5Result = null;
   if (null != sentence) {
     const obj4 = { style: tmp.sentence, children: null };
     const obj5 = { variant: "body-sm/normal", color: "text-subtle", children: sentence };
-    const items1 = [closure_6(disabled(5670).Text, obj5), ];
+    const items1 = [closure_6(disabled(5672).Text, obj5), ];
     let tmp9Result3 = null;
     if (tmp4) {
       tmp9Result3 = null;
       if (!tmp3) {
         const obj6 = { variant: "tertiary", size: "sm", text: null, disabled: null, onPress: null };
         const intl = disabled(1112).intl;
-        obj6.text = intl.string(_modDef4353.I5F6YX);
+        obj6.text = intl.string(_modDef4356.I5F6YX);
         obj6.disabled = disabled;
         obj6.onPress = function onPress() {
           return _undefined(true);
         };
-        tmp9Result3 = closure_6(disabled(5684).Button, obj6);
+        tmp9Result3 = closure_6(disabled(5686).Button, obj6);
       }
     }
     items1[1] = tmp9Result3;
@@ -66,11 +66,11 @@ export default function ConjureLinkedAppDataPicker(arg0) {
       const obj15 = { hasIcons: false, accessibilityLabel: null, value: null, onChange: null, children: null };
       ({ aria: obj8.accessibilityLabel, value: obj8.value, onChange: obj8.onChange } = link);
       obj15.children = options.map((build) => timestampProducer(TableRadioRow.TableRadioRow, { value: build.build, label: build.label, disabled }, build.build));
-      obj7.children = closure_6(disabled(6845).TableRadioGroup, obj15);
+      obj7.children = closure_6(disabled(6848).TableRadioGroup, obj15);
       tmp9Result4 = closure_6(View, obj7);
     }
   }
   items[3] = tmp9Result4;
   obj.children = items;
-  return closure_7(disabled(5669).Stack, obj);
+  return closure_7(disabled(5671).Stack, obj);
 };

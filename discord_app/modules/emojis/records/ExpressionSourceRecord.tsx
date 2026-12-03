@@ -1,10 +1,10 @@
-// === Module 6610: ExpressionSourceRecord ===
+// === Module 6612: ExpressionSourceRecord ===
 
-// Module 6610 (ExpressionSourceRecord)
+// Module 6612 (ExpressionSourceRecord)
 import HTTPUtils from "HTTPUtils" /* 1286 */;
-import AvatarUtilsDefault from "AvatarUtils" /* 1414 */;
-import GuildRecordUtils from "GuildRecordUtils" /* 5014 */;
-import SetUtils from "SetUtils" /* 5017 */;
+import AvatarUtilsDefault from "AvatarUtils" /* 1415 */;
+import GuildRecordUtils from "GuildRecordUtils" /* 5017 */;
+import SetUtils from "SetUtils" /* 5020 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import Record from "Record" /* 1408 */;
 
@@ -94,7 +94,7 @@ prototype["getIconSource"] = function getIconSource(size) {
   if (flag === undefined) {
     flag = false;
   }
-  return self(1414).getAnimatableSourceWithFallback(flag, (canAnimate) => AvatarUtilsDefault.getGuildIconSource({ id: self.id, size, icon: self.icon, canAnimate }));
+  return self(1415).getAnimatableSourceWithFallback(flag, (canAnimate) => AvatarUtilsDefault.getGuildIconSource({ id: self.id, size, icon: self.icon, canAnimate }));
 };
 prototype["hasFeature"] = function hasFeature(arg0) {
   const features = this.features;

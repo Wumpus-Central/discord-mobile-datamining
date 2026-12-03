@@ -1,7 +1,7 @@
-// === Module 18565: HideCoveredChannelsExperiment ===
+// === Module 18948: HideCoveredChannelsExperiment ===
 
-// Module 18565 (HideCoveredChannelsExperiment)
-import ApexExperiment from "ApexExperiment" /* 1452 */;
+// Module 18948 (HideCoveredChannelsExperiment)
+import ApexExperiment from "ApexExperiment" /* 1453 */;
 import size from "module_2" /* 2 */;
 
 const obj = { name: "2026-04-hide-covered-channels", kind: "user", defaultConfig: { enabled: false }, variations: null };

@@ -1,23 +1,23 @@
-// === Module 13223: GuildProgressActionSheet ===
+// === Module 13218: GuildProgressActionSheet ===
 
-// Module 13223 (GuildProgressActionSheet)
+// Module 13218 (GuildProgressActionSheet)
 import nativeDefault from "native" /* 575 */;
 import ComponentDispatchUtils from "ComponentDispatchUtils" /* 1107 */;
 import native from "native" /* 1187 */;
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1257 */;
-import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5579 */;
-import Text_Text from "Text/Text" /* 5670 */;
-import transitionToChannel from "transitionToChannel" /* 5710 */;
-import ToastUtils from "ToastUtils" /* 5858 */;
-import AnalyticsLocationDefault from "AnalyticsLocation" /* 7593 */;
+import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5581 */;
+import Text_Text from "Text/Text" /* 5672 */;
+import transitionToChannel from "transitionToChannel" /* 5712 */;
+import ToastUtils from "ToastUtils" /* 5860 */;
+import AnalyticsLocationDefault from "AnalyticsLocation" /* 7596 */;
 import instant_invite_InstantInviteUtils from "instant_invite/InstantInviteUtils" /* 10499 */;
-import GuildProgressUtils from "GuildProgressUtils" /* 13221 */;
-import GuildProgressActionCreatorsDefault from "GuildProgressActionCreators" /* 13224 */;
-import openGuildPowerupsModalDefault from "openGuildPowerupsModal" /* 13229 */;
+import GuildProgressUtils from "GuildProgressUtils" /* 13216 */;
+import GuildProgressActionCreatorsDefault from "GuildProgressActionCreators" /* 13219 */;
+import openGuildPowerupsModalDefault from "openGuildPowerupsModal" /* 13224 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import noop from "module_19" /* 19 */;
-import GuildSettingsStore from "GuildSettingsStore" /* 9136 */;
-import GuildChannelStore from "GuildChannelStore" /* 5081 */;
+import GuildSettingsStore from "GuildSettingsStore" /* 9139 */;
+import GuildChannelStore from "GuildChannelStore" /* 5084 */;
 
 const require = globalThis.__r;
 
@@ -37,13 +37,13 @@ class GuildProgressHeader {
   }
 }
 const View = fn(17).View;
-const GuildProgressConstants = fn(13215);
+const GuildProgressConstants = fn(13210);
 ({ AnalyticsSetupTypes: closure_8, AnalyticsActions: closure_9 } = GuildProgressConstants);
 const Constants = fn(1071);
 ({ UPLOAD_MEDIUM_SIZE: closure_10, AnalyticEvents: closure_11, ComponentActions: closure_12, InstantInviteSources: map1 } = Constants);
 const jsxProd = fn(21);
 ({ jsx: closure_14, jsxs: closure_15 } = jsxProd);
-const createStyles = fn(5151);
+const createStyles = fn(5154);
 let obj2 = { container: { padding: 16 }, header: { alignItems: "center", paddingTop: 8, paddingBottom: 16 }, headerTitle: { marginBottom: 8, textAlign: "center" }, headerSubtitle: { fontSize: 14, fontWeight: "500", color: nativeDefault.colors.TEXT_SUBTLE }, footer: { marginTop: 4 }, center: { alignItems: "center" } };
 const value = createStyles.createStyles(obj2);
 const size = fn(2);
@@ -63,7 +63,7 @@ export default function GuildProgressActionSheet(guild) {
         const obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "JSON", done: "JSON" };
+        return { value: "JSON", done: null };
       }
     } else {
       try {
@@ -78,14 +78,14 @@ export default function GuildProgressActionSheet(guild) {
             return obj3;
           } else {
             let base64;
-            tmp5(9135).init(View);
-            const obj6 = tmp5(9135);
-            tmp2(13221).hideActionSheet(id.id);
-            const obj7 = tmp2(13221);
+            tmp5(9138).init(View);
+            const obj6 = tmp5(9138);
+            tmp2(13216).hideActionSheet(id.id);
+            const obj7 = tmp2(13216);
             const obj4 = { size };
             dependencyMap = 1;
             c3 = 1;
-            const obj5 = { value: tmp5(6485).openImagePicker(obj4), done: false };
+            const obj5 = { value: tmp5(6487).openImagePicker(obj4), done: false };
             return obj5;
           }
         } else if (arg0 === 1) {
@@ -98,11 +98,11 @@ export default function GuildProgressActionSheet(guild) {
         } else {
           base64 = value.base64;
           if (null != base64) {
-            tmp5(9135).updateIcon(closure_129_5, base64);
-            const obj = tmp5(9135);
+            tmp5(9138).updateIcon(closure_129_5, base64);
+            const obj = tmp5(9138);
           }
           c3 = 3;
-          return { value: "JSON", done: "JSON" };
+          return { value: "JSON", done: null };
         }
       } catch (tmp16) {
         c3 = tmp;
@@ -153,7 +153,7 @@ export default function GuildProgressActionSheet(guild) {
   };
   let obj5 = { uri: null };
   let obj3 = guild(numFinished[10]);
-  obj5.uri = require("module_13226");
+  obj5.uri = require("module_13221");
   obj4.source = obj5;
   const intl = guild(numFinished[18]).intl;
   obj4.title = intl.string(guild(numFinished[18]).t.q9n0Ta);
@@ -180,7 +180,7 @@ export default function GuildProgressActionSheet(guild) {
   };
   let obj7 = { uri: null };
   const tmp11 = closure_14(require("ProgressItem"), obj4);
-  obj7.uri = require("module_13227");
+  obj7.uri = require("module_13222");
   obj6.source = obj7;
   const intl2 = guild(numFinished[18]).intl;
   obj6.title = intl2.string(guild(numFinished[18]).t.DWB2YZ);
@@ -210,7 +210,7 @@ export default function GuildProgressActionSheet(guild) {
   };
   let obj9 = { uri: null };
   const tmp13 = closure_14(require("ProgressItem"), obj6);
-  obj9.uri = require("module_13228");
+  obj9.uri = require("module_13223");
   obj8.source = obj9;
   const intl3 = guild(numFinished[18]).intl;
   obj8.title = intl3.string(guild(numFinished[18]).t.dNktpr);
@@ -233,7 +233,7 @@ export default function GuildProgressActionSheet(guild) {
   };
   const obj11 = { uri: null };
   const tmp15 = closure_14(require("ProgressItem"), obj8);
-  obj11.uri = require("module_13342");
+  obj11.uri = require("module_13337");
   obj10.source = obj11;
   const intl4 = guild(numFinished[18]).intl;
   obj10.title = intl4.string(guild(numFinished[18]).t["6Qbqxw"]);

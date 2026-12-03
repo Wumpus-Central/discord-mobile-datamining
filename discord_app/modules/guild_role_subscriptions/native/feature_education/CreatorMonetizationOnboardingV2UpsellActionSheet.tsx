@@ -1,22 +1,22 @@
-// === Module 18158: CreatorMonetizationOnboardingV2UpsellActionSheet ===
+// === Module 18212: CreatorMonetizationOnboardingV2UpsellActionSheet ===
 
-// Module 18158 (CreatorMonetizationOnboardingV2UpsellActionSheet)
+// Module 18212 (CreatorMonetizationOnboardingV2UpsellActionSheet)
 import util from "util" /* 1112 */;
-import Text_Text from "Text/Text" /* 5670 */;
-import components_Button_Button from "components/Button/Button" /* 5684 */;
-import FastImageDefault from "FastImage" /* 5864 */;
-import Sheet_BottomSheet from "Sheet/BottomSheet" /* 7552 */;
-import GuildSettingsActionCreatorsDefault from "GuildSettingsActionCreators" /* 9135 */;
-import _modDef18159 from "module_18159" /* 18159 */;
+import Text_Text from "Text/Text" /* 5672 */;
+import components_Button_Button from "components/Button/Button" /* 5686 */;
+import FastImageDefault from "FastImage" /* 5866 */;
+import Sheet_BottomSheet from "Sheet/BottomSheet" /* 7555 */;
+import GuildSettingsActionCreatorsDefault from "GuildSettingsActionCreators" /* 9138 */;
+import _modDef18213 from "module_18213" /* 18213 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
 const View = fn(17).View;
 const GuildSettingsSections = fn(1071).GuildSettingsSections;
-const ContentDismissActionType = fn(4997).ContentDismissActionType;
+const ContentDismissActionType = fn(5000).ContentDismissActionType;
 const jsxProd = fn(21);
 ({ jsx: closure_6, jsxs: metroImportDefault } = jsxProd);
-const createStyles = fn(5151);
+const createStyles = fn(5154);
 let closure_8 = createStyles.createStyles({ container: { paddingLeft: 24, paddingRight: 24, paddingTop: 24 }, title: { marginBottom: 6 }, description: { marginBottom: 24 }, image: { marginBottom: 24, width: "100%" }, dismissButton: { marginTop: 4 } });
 const size = fn(2);
 const result = size.fileFinishedImporting("modules/guild_role_subscriptions/native/feature_education/CreatorMonetizationOnboardingV2UpsellActionSheet.tsx");
@@ -40,7 +40,7 @@ export default function CreatorMonetizationOnboardingV2UpsellActionSheet(arg0) {
   const intl2 = util.intl;
   obj4.children = intl2.string(util.t.kUUFbG);
   items[1] = closure_6(Text_Text.Text, obj4);
-  const obj5 = { style: tmp.image, resizeMode: "contain", source: _modDef18159 };
+  const obj5 = { style: tmp.image, resizeMode: "contain", source: _modDef18213 };
   items[2] = closure_6(FastImageDefault, obj5);
   const obj6 = {
     onPress: function handleCheckItOut() {

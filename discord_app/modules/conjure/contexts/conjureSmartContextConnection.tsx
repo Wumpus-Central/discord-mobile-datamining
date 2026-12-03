@@ -1,8 +1,8 @@
-// === Module 14852: conjureSmartContextConnection ===
+// === Module 14900: conjureSmartContextConnection ===
 
-// Module 14852 (conjureSmartContextConnection)
+// Module 14900 (conjureSmartContextConnection)
 import DispatcherDefault from "Dispatcher" /* 572 */;
-import conjureProjectSockets from "conjureProjectSockets" /* 7721 */;
+import conjureProjectSockets from "conjureProjectSockets" /* 7724 */;
 import ConjurePublishActionCreators from "ConjurePublishActionCreators" /* 10625 */;
 import size from "module_2" /* 2 */;
 

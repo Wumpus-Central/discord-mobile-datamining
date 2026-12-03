@@ -1,22 +1,22 @@
-// === Module 16067: relationships ===
+// === Module 16122: relationships ===
 
-// Module 16067 (relationships)
+// Module 16122 (relationships)
 import BigFlagUtilsAll from "BigFlagUtils" /* 1083 */;
-import RPCErrorDefault from "RPCError" /* 7691 */;
-import RPCHelpers from "RPCHelpers" /* 14035 */;
+import RPCErrorDefault from "RPCError" /* 7694 */;
+import RPCHelpers from "RPCHelpers" /* 14074 */;
 import _slicedToArray from "module_32" /* 32 */;
-import RelationshipStore from "RelationshipStore" /* 5093 */;
+import RelationshipStore from "RelationshipStore" /* 5096 */;
 import UserStore from "UserStore" /* 1388 */;
 
 require = fn;
 const Constants = fn(1071);
 ({ ApplicationFlags: metroImportDefault, RelationshipTypes: closure_8, RPCCommands, RPCErrors: closure_9 } = Constants);
 let obj = {};
-const CONTEXT_MENU_ICON_NAMES = fn(16028);
+const CONTEXT_MENU_ICON_NAMES = fn(16083);
 let obj3 = { scope: null, handler: null };
 let obj4 = {};
-let items = [fn(5786).OAuth2Scopes.RELATIONSHIPS_READ];
-obj4[fn(5828).RPC_SCOPE_CONFIG.ANY] = items;
+let items = [fn(5788).OAuth2Scopes.RELATIONSHIPS_READ];
+obj4[fn(5830).RPC_SCOPE_CONFIG.ANY] = items;
 obj3.scope = obj4;
 obj3.handler = function handler(socket) {
   const deserializer = BigFlagUtilsAll;

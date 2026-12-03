@@ -1,10 +1,10 @@
-// === Module 11554: useConjureProjectIcon ===
+// === Module 11556: useConjureProjectIcon ===
 
-// Module 11554 (useConjureProjectIcon)
-import AvatarUtilsDefault from "AvatarUtils" /* 1414 */;
-import prefetchConjureApplicationDefault from "prefetchConjureApplication" /* 11555 */;
+// Module 11556 (useConjureProjectIcon)
+import AvatarUtilsDefault from "AvatarUtils" /* 1415 */;
+import prefetchConjureApplicationDefault from "prefetchConjureApplication" /* 11557 */;
 import noop from "module_19" /* 19 */;
-import ApplicationStore from "ApplicationStore" /* 2167 */;
+import ApplicationStore from "ApplicationStore" /* 2168 */;
 
 const require = fn;
 const size = fn(2);

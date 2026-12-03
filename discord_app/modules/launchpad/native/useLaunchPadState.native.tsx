@@ -1,19 +1,19 @@
-// === Module 19570: useLaunchPadState ===
+// === Module 19938: useLaunchPadState ===
 
-// Module 19570 (useLaunchPadState)
-import _mod1709 from "module_1709" /* 1709 */;
-import updateSharedValueIfChangedDefault from "updateSharedValueIfChanged" /* 11428 */;
-import useSafeAreaInsetsSharedValue from "useSafeAreaInsetsSharedValue" /* 11451 */;
-import useWindowDimensionsSharedValue from "useWindowDimensionsSharedValue" /* 12752 */;
-import LaunchPadPullTabCache2 from "LaunchPadPullTabCache" /* 19544 */;
+// Module 19938 (useLaunchPadState)
+import _mod1710 from "module_1710" /* 1710 */;
+import updateSharedValueIfChangedDefault from "updateSharedValueIfChanged" /* 11432 */;
+import useSafeAreaInsetsSharedValue from "useSafeAreaInsetsSharedValue" /* 11455 */;
+import useWindowDimensionsSharedValue from "useWindowDimensionsSharedValue" /* 12745 */;
+import LaunchPadPullTabCache2 from "LaunchPadPullTabCache" /* 19912 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
-const LaunchPadConstants = fn(11613);
+const LaunchPadConstants = fn(11615);
 ({ LAUNCH_PAD_PULL_TAB_MAX_POSITION: closure_4, LAUNCH_PAD_PULL_TAB_SCALE_OFFSET: hasOwnProperty } = LaunchPadConstants);
 let closure_6 = { active: false, initialLaunchPadPosition: 0, initialPullTabPosition: 0, initialTouchX: 0, initialTouchY: 0, positionOffsetX: 0, positionOffsetY: 0, startTime: -1, requiresPop: false, startShown: false };
 let obj = { position: null, scale: 1, offset: 0, minimized: false };
-const LaunchPadPullTabCache = fn(19544);
+const LaunchPadPullTabCache = fn(19912);
 obj.position = LaunchPadPullTabCache.getLaunchPadPullTabPositionCached();
 let closure_8 = { code: "(function setLaunchPadShown_useLaunchPadStateNativeTsx1(shown){let[launchPadShown]=this.__closure;launchPadShown.set(shown);})" };
 let closure_9 = { code: "(function setLaunchPadPosition_useLaunchPadStateNativeTsx2(value){let[launchPadSharedState]=this.__closure;launchPadSharedState.set(Math.max(Math.min(value,1),0));})" };
@@ -60,7 +60,7 @@ export default function useLaunchPadState() {
       setLaunchPadPosition.__closure = items3;
       setLaunchPadPosition.__workletHash = 13366630538162;
       setLaunchPadPosition.__initData = tmp3;
-      const items4 = [closure_10, useWindowDimensionsSharedValue.getWindowDimensionsWorklet, sharedValue1, React4, useSafeAreaInsetsSharedValue.getSafeAreaInsetsWorklet, hasOwnProperty, updateSharedValueIfChangedDefault, _mod1709.scheduleOnRN, LaunchPadPullTabCache2.persistLaunchPadPullTabPosition];
+      const items4 = [closure_10, useWindowDimensionsSharedValue.getWindowDimensionsWorklet, sharedValue1, React4, useSafeAreaInsetsSharedValue.getSafeAreaInsetsWorklet, hasOwnProperty, updateSharedValueIfChangedDefault, _mod1710.scheduleOnRN, LaunchPadPullTabCache2.persistLaunchPadPullTabPosition];
       c2 = undefined;
       c3 = undefined;
       c4 = undefined;

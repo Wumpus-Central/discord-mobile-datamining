@@ -1,10 +1,10 @@
-// === Module 17316: FriendOnlineNotificationUtils ===
+// === Module 17373: FriendOnlineNotificationUtils ===
 
-// Module 17316 (FriendOnlineNotificationUtils)
+// Module 17373 (FriendOnlineNotificationUtils)
 import Constants from "Constants" /* 1071 */;
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1257 */;
-import UserSettings from "UserSettings" /* 4976 */;
-import NotificationConstants from "NotificationConstants" /* 5096 */;
+import UserSettings from "UserSettings" /* 4979 */;
+import NotificationConstants from "NotificationConstants" /* 5099 */;
 import size from "module_2" /* 2 */;
 
 const constants = NotificationConstants.NotificationSettingsUpdateType;

@@ -1,14 +1,14 @@
-// === Module 12374: openCheckpoint ===
+// === Module 12367: openCheckpoint ===
 
-// Module 12374 (openCheckpoint)
-import NativeImageManagerModuleDefault from "NativeImageManagerModule" /* 2026 */;
-import asyncRequireImpl from "asyncRequireImpl" /* 2122 */;
-import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5579 */;
-import ModalActionCreatorsDefault from "ModalActionCreators" /* 5717 */;
-import CheckpointModalConstants from "CheckpointModalConstants" /* 12375 */;
-import _modDef12376 from "module_12376" /* 12376 */;
-import CheckpointActionCreators from "CheckpointActionCreators" /* 12377 */;
-import useCheckpointGuildsBarEntrypoint from "useCheckpointGuildsBarEntrypoint" /* 12378 */;
+// Module 12367 (openCheckpoint)
+import NativeImageManagerModuleDefault from "NativeImageManagerModule" /* 2027 */;
+import asyncRequireImpl from "asyncRequireImpl" /* 2123 */;
+import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5581 */;
+import ModalActionCreatorsDefault from "ModalActionCreators" /* 5719 */;
+import CheckpointModalConstants from "CheckpointModalConstants" /* 12368 */;
+import _modDef12369 from "module_12369" /* 12369 */;
+import CheckpointActionCreators from "CheckpointActionCreators" /* 12370 */;
+import useCheckpointGuildsBarEntrypoint from "useCheckpointGuildsBarEntrypoint" /* 12371 */;
 import size from "module_2" /* 2 */;
 
 const CHECKPOINT_MODAL_KEY = CheckpointModalConstants.CHECKPOINT_MODAL_KEY;
@@ -22,7 +22,7 @@ export function openCheckpoint(devtools) {
   if (obj2.isModalOpen(CHECKPOINT_MODAL_KEY)) {
     let resolved = Promise.resolve(false);
   } else {
-    const obj4 = { uri: _modDef12376 };
+    const obj4 = { uri: _modDef12369 };
     NativeImageManagerModuleDefault.preload(obj4);
     ActionSheetActionCreatorsDefault.hideAllActionSheets();
     const checkpointData = CheckpointActionCreators.fetchCheckpointData(obj);
@@ -30,7 +30,7 @@ export function openCheckpoint(devtools) {
     const result = useCheckpointGuildsBarEntrypoint.dismissCheckpointIntro(devtools);
     const tmpResult2 = useCheckpointGuildsBarEntrypoint;
     const obj6 = { source: devtools };
-    ModalActionCreatorsDefault.pushLazy(asyncRequireImpl(12379, dependencyMap.paths), obj6, CHECKPOINT_MODAL_KEY);
+    ModalActionCreatorsDefault.pushLazy(asyncRequireImpl(12372, dependencyMap.paths), obj6, CHECKPOINT_MODAL_KEY);
     resolved = Promise.resolve(true);
   }
   return resolved;

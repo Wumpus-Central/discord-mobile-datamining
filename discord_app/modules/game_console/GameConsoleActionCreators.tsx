@@ -1,15 +1,15 @@
-// === Module 14185: GameConsoleActionCreators ===
+// === Module 14224: GameConsoleActionCreators ===
 
-// Module 14185 (GameConsoleActionCreators)
+// Module 14224 (GameConsoleActionCreators)
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1257 */;
 import HTTPUtils from "HTTPUtils" /* 1286 */;
-import AudioSettingsUtils from "AudioSettingsUtils" /* 5522 */;
-import ConsoleHandoffType from "ConsoleHandoffType" /* 14186 */;
+import AudioSettingsUtils from "AudioSettingsUtils" /* 5524 */;
+import ConsoleHandoffType from "ConsoleHandoffType" /* 14225 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
-import RTCConnectionStore from "RTCConnectionStore" /* 5361 */;
-import SessionsStore from "SessionsStore" /* 5356 */;
-import GameConsoleStore from "GameConsoleStore" /* 5355 */;
+import RTCConnectionStore from "RTCConnectionStore" /* 5364 */;
+import SessionsStore from "SessionsStore" /* 5359 */;
+import GameConsoleStore from "GameConsoleStore" /* 5358 */;
 
 require = fn;
 function disconnectRemote() {
@@ -91,7 +91,7 @@ let closure_12 = async function _getConnectNonce() {
       const obj3 = { value, done: true };
       return obj3;
     } else {
-      return { value: "JSON", done: "JSON" };
+      return { value: "JSON", done: null };
     }
   } else {
     try {
@@ -175,7 +175,7 @@ let closure_14 = async function _fetchDevices() {
         const obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "JSON", done: "JSON" };
+        return { value: "JSON", done: null };
       }
     } else {
       try {
@@ -265,7 +265,7 @@ let closure_16 = async function _cancelCommand() {
         const obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "JSON", done: "JSON" };
+        return { value: "JSON", done: null };
       }
     } else {
       try {
@@ -313,7 +313,7 @@ let closure_16 = async function _cancelCommand() {
           const obj11 = { type: "GAME_CONSOLE_DEVICE_CANCEL_COMMAND_SUCCESS", platform: closure_131_0, deviceId: closure_131_1, commandId: closure_131_2 };
           closure_132_1(closure_132_2[6]).dispatch(obj11);
           c8 = 3;
-          return { value: "JSON", done: "JSON" };
+          return { value: "JSON", done: null };
         }
       } catch (tmp28) {
         closure_5 = tmp28;

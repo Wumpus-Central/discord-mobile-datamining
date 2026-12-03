@@ -6,30 +6,30 @@ import applyDefault from "apply" /* 12 */;
 import discord_common_shallowEqualDefault from "discord_common/shallowEqual" /* 558 */;
 import SentryUtilsDefault from "SentryUtils" /* 1243 */;
 import PlatformUtils from "PlatformUtils" /* 1380 */;
-import KeyboardTypes from "KeyboardTypes" /* 1629 */;
-import CodedLink from "CodedLink" /* 5771 */;
-import InviteTypeUtils from "InviteTypeUtils" /* 5779 */;
-import MessageActionCreatorsDefault from "MessageActionCreators" /* 5969 */;
-import QuestTypes from "QuestTypes" /* 6015 */;
-import Client from "Client" /* 6464 */;
-import QuestActionCreators from "QuestActionCreators" /* 9624 */;
-import messages_MessagesUtils from "messages/MessagesUtils" /* 11280 */;
-import computeScrollData from "computeScrollData" /* 11322 */;
-import NativeChatUtilsDefault from "NativeChatUtils" /* 11323 */;
-import ChatChangesetUpdateTracker from "ChatChangesetUpdateTracker" /* 11325 */;
-import MessageImpressionAnalyticsHelpers from "MessageImpressionAnalyticsHelpers" /* 11327 */;
-import useSocialLayerStorefrontEmbedData from "useSocialLayerStorefrontEmbedData" /* 11643 */;
+import KeyboardTypes from "KeyboardTypes" /* 1630 */;
+import CodedLink from "CodedLink" /* 5773 */;
+import InviteTypeUtils from "InviteTypeUtils" /* 5781 */;
+import MessageActionCreatorsDefault from "MessageActionCreators" /* 5971 */;
+import QuestTypes from "QuestTypes" /* 6017 */;
+import Client from "Client" /* 6466 */;
+import QuestActionCreators from "QuestActionCreators" /* 9626 */;
+import messages_MessagesUtils from "messages/MessagesUtils" /* 11284 */;
+import computeScrollData from "computeScrollData" /* 11326 */;
+import NativeChatUtilsDefault from "NativeChatUtils" /* 11327 */;
+import ChatChangesetUpdateTracker from "ChatChangesetUpdateTracker" /* 11329 */;
+import MessageImpressionAnalyticsHelpers from "MessageImpressionAnalyticsHelpers" /* 11331 */;
+import useSocialLayerStorefrontEmbedData from "useSocialLayerStorefrontEmbedData" /* 11645 */;
 import openMediaModalOverlayAltTextSheetDefault from "openMediaModalOverlayAltTextSheet" /* 11660 */;
 import MessagesHandlers from "MessagesHandlers" /* 11670 */;
 import MessageDataSnowflakeUtils from "MessageDataSnowflakeUtils" /* 11674 */;
-import NavigationSpanTrackerDefault from "NavigationSpanTracker" /* 11948 */;
-import NavigationTTIDefinition from "NavigationTTIDefinition" /* 12709 */;
-import MessagesUtilsDefault from "MessagesUtils" /* 12710 */;
+import NavigationSpanTrackerDefault from "NavigationSpanTracker" /* 11950 */;
+import NavigationTTIDefinition from "NavigationTTIDefinition" /* 12702 */;
+import MessagesUtilsDefault from "MessagesUtils" /* 12703 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
-import PermissionStore from "PermissionStore" /* 5083 */;
-import ReadStateStore from "ReadStateStore" /* 5344 */;
+import PermissionStore from "PermissionStore" /* 5086 */;
+import ReadStateStore from "ReadStateStore" /* 5347 */;
 
 require = fn;
 function handleTapShowAltText(description) {
@@ -54,9 +54,9 @@ function isLoadingAtTop(arg0, arg1) {
     return false;
   }
 }
-let closure_6 = fn(9832).updateShouldShowJumpToPresentButton;
-let closure_7 = fn(5063).getUserCommunicationDisabledVersion;
-const Changeset = fn(8305).Changeset;
+let closure_6 = fn(9833).updateShouldShowJumpToPresentButton;
+let closure_7 = fn(5066).getUserCommunicationDisabledVersion;
+const Changeset = fn(8309).Changeset;
 const Constants = fn(1071);
 ({ ActivityActionTypes: closure_11, MAX_MESSAGES_PER_CHANNEL: closure_12, MessageFlags: map1, MessageTypes: closure_14, Permissions: closure_15 } = Constants);
 const jsxProd = fn(21);
@@ -133,7 +133,7 @@ class MessagesRenderer {
           const obj3 = { value, done: true };
           return obj3;
         } else {
-          return { value: "JSON", done: "JSON" };
+          return { value: "JSON", done: null };
         }
       } else {
         try {
@@ -166,7 +166,7 @@ class MessagesRenderer {
                     const tmp26 = findMessageIndex(tmp11(tmp12[19]).castChannelIdAsMessageId(channel.id));
                     if (null == tmp26) {
                       hasJumpedToOriginalPost = 3;
-                      return { value: "JSON", done: "JSON" };
+                      return { value: "JSON", done: null };
                     } else {
                       const obj8 = { animated: !useReducedMotion };
                       tmp11(tmp12[16]).scrollTo(ref.current, tmp26, obj8);

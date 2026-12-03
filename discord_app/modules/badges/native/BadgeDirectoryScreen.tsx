@@ -1,18 +1,18 @@
-// === Module 13739: BadgeDirectoryScreen ===
+// === Module 13779: BadgeDirectoryScreen ===
 
-// Module 13739 (BadgeDirectoryScreen)
+// Module 13779 (BadgeDirectoryScreen)
 import nativeDefault from "native" /* 575 */;
-import NavigatorHeader from "NavigatorHeader" /* 6784 */;
-import openBadgeDirectoryScreen from "openBadgeDirectoryScreen" /* 13738 */;
+import NavigatorHeader from "NavigatorHeader" /* 6787 */;
+import openBadgeDirectoryScreen from "openBadgeDirectoryScreen" /* 13778 */;
 import noop from "module_19" /* 19 */;
 import UserStore from "UserStore" /* 1388 */;
 
 require = fn;
 const jsx = fn(21).jsx;
 let c6 = "badge-directory";
-const createStyles = fn(5151);
-let obj2 = { sheetHeader: { height: fn(6842).NAV_BAR_HEIGHT }, view: null };
-let obj3 = { height: fn(6842).NAV_BAR_HEIGHT };
+const createStyles = fn(5154);
+let obj2 = { sheetHeader: { height: fn(6845).NAV_BAR_HEIGHT }, view: null };
+let obj3 = { height: fn(6845).NAV_BAR_HEIGHT };
 obj2.view = { backgroundColor: nativeDefault.colors.BACKGROUND_BASE_LOW };
 let closure_7 = createStyles.createStyles(obj2);
 const size = fn(2);
@@ -74,10 +74,10 @@ export default function BadgeDirectoryScreen(targetUserId) {
       if (tmp2Result.isBadgeDirectoryIOSPageSheet()) {
         const obj4 = { screens: memo, initialRouteName, headerStatusBarHeight: 0, headerStyle: null, viewStyle: null };
         ({ sheetHeader: obj6.headerStyle, view: obj6.viewStyle } = tmp);
-        let tmp9Result = jsx(tmp2(7268).Navigator, { screens: memo, initialRouteName, headerStatusBarHeight: 0, headerStyle: null, viewStyle: null });
+        let tmp9Result = jsx(tmp2(7271).Navigator, { screens: memo, initialRouteName, headerStatusBarHeight: 0, headerStyle: null, viewStyle: null });
       } else {
         const obj5 = { screens: memo, initialRouteName, viewStyle: tmp.view };
-        tmp9Result = jsx(tmp2(11885).Modal, { screens: memo, initialRouteName, viewStyle: tmp.view });
+        tmp9Result = jsx(tmp2(11887).Modal, { screens: memo, initialRouteName, viewStyle: tmp.view });
       }
       return tmp9Result;
     }

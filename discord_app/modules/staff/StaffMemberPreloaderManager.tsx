@@ -1,7 +1,7 @@
-// === Module 20077: StaffMemberPreloaderManager ===
+// === Module 20447: StaffMemberPreloaderManager ===
 
-// Module 20077 (StaffMemberPreloaderManager)
-import AutomaticLifecycleManager from "AutomaticLifecycleManager" /* 7519 */;
+// Module 20447 (StaffMemberPreloaderManager)
+import AutomaticLifecycleManager from "AutomaticLifecycleManager" /* 7522 */;
 
 let require = fn;
 const prototype = function StaffMemberPreloaderManager() {

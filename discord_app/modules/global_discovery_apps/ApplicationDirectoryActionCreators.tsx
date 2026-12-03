@@ -1,21 +1,21 @@
-// === Module 12792: ApplicationDirectoryActionCreators ===
+// === Module 12785: ApplicationDirectoryActionCreators ===
 
-// Module 12792 (ApplicationDirectoryActionCreators)
+// Module 12785 (ApplicationDirectoryActionCreators)
 import BackoffDefault from "Backoff" /* 559 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import HTTPUtils from "HTTPUtils" /* 1286 */;
-import ApplicationCollectionSurface from "ApplicationCollectionSurface" /* 12798 */;
-import ApplicationCollectionActiveState from "ApplicationCollectionActiveState" /* 12799 */;
+import ApplicationCollectionSurface from "ApplicationCollectionSurface" /* 12791 */;
+import ApplicationCollectionActiveState from "ApplicationCollectionActiveState" /* 12792 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
-import DevSettingsStore from "DevSettingsStore" /* 5673 */;
-import LocaleStore from "LocaleStore" /* 2191 */;
+import DevSettingsStore from "DevSettingsStore" /* 5675 */;
+import LocaleStore from "LocaleStore" /* 2192 */;
 import DeveloperOptionsStore from "DeveloperOptionsStore" /* 1362 */;
-import ApplicationDirectoryApplicationsStore from "ApplicationDirectoryApplicationsStore" /* 7568 */;
-import ApplicationDirectoryCategoriesStore from "ApplicationDirectoryCategoriesStore" /* 12793 */;
-import ApplicationDirectoryCollectionsStore from "ApplicationDirectoryCollectionsStore" /* 12794 */;
-import ApplicationDirectorySearchStore from "ApplicationDirectorySearchStore" /* 12789 */;
-import ApplicationDirectorySimilarApplicationsStore from "ApplicationDirectorySimilarApplicationsStore" /* 12795 */;
-import MyGuildApplicationsStore from "MyGuildApplicationsStore" /* 12796 */;
+import ApplicationDirectoryApplicationsStore from "ApplicationDirectoryApplicationsStore" /* 7571 */;
+import ApplicationDirectoryCategoriesStore from "ApplicationDirectoryCategoriesStore" /* 12786 */;
+import ApplicationDirectoryCollectionsStore from "ApplicationDirectoryCollectionsStore" /* 12787 */;
+import ApplicationDirectorySearchStore from "ApplicationDirectorySearchStore" /* 12782 */;
+import ApplicationDirectorySimilarApplicationsStore from "ApplicationDirectorySimilarApplicationsStore" /* 12788 */;
+import MyGuildApplicationsStore from "MyGuildApplicationsStore" /* 12789 */;
 
 require = fn;
 let closure_20 = async function _getEmbedApplication() {
@@ -33,7 +33,7 @@ let closure_20 = async function _getEmbedApplication() {
         const obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "JSON", done: "JSON" };
+        return { value: "JSON", done: null };
       }
     } else {
       try {
@@ -141,7 +141,7 @@ let closure_21 = async function _getApplication(arg0) {
       const obj2 = { value, done: true };
       return obj2;
     } else {
-      return { value: "JSON", done: "JSON" };
+      return { value: "JSON", done: null };
     }
   } else {
     try {
@@ -255,7 +255,7 @@ let closure_22 = async function _getCategories() {
       const obj2 = { value, done: true };
       return obj2;
     } else {
-      return { value: "JSON", done: "JSON" };
+      return { value: "JSON", done: null };
     }
   } else {
     try {
@@ -319,7 +319,7 @@ let closure_23 = async function _getSimilarApplications(arg0) {
       const obj3 = { value, done: true };
       return obj3;
     } else {
-      return { value: "JSON", done: "JSON" };
+      return { value: "JSON", done: null };
     }
   } else {
     try {
@@ -433,7 +433,7 @@ let closure_24 = async function _search(arg0) {
       const obj3 = { value, done: true };
       return obj3;
     } else {
-      return { value: "JSON", done: "JSON" };
+      return { value: "JSON", done: null };
     }
   } else {
     try {
@@ -583,7 +583,7 @@ let closure_25 = async function _fetchCollections() {
       const obj2 = { value, done: true };
       return obj2;
     } else {
-      return { value: "JSON", done: "JSON" };
+      return { value: "JSON", done: null };
     }
   } else {
     try {
@@ -727,7 +727,7 @@ let closure_26 = async function _fetchIntegrationApplicationIdsForMyGuilds() {
       const obj2 = { value, done: true };
       return obj2;
     } else {
-      return { value: "JSON", done: "JSON" };
+      return { value: "JSON", done: null };
     }
   } else {
     try {
@@ -812,11 +812,11 @@ let closure_26 = async function _fetchIntegrationApplicationIdsForMyGuilds() {
     }
   }
 };
-fn(7568).FetchState;
-fn(12794).FetchState;
-fn(12789).FetchState;
-fn(12795).FetchState;
-const FetchState = fn(12796).FetchState;
+fn(7571).FetchState;
+fn(12787).FetchState;
+fn(12782).FetchState;
+fn(12788).FetchState;
+const FetchState = fn(12789).FetchState;
 const Endpoints = fn(1071).Endpoints;
 let c18 = 600000;
 const map = new Map();

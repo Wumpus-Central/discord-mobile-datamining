@@ -1,9 +1,9 @@
-// === Module 11356: SavedMessagesActions ===
+// === Module 11360: SavedMessagesActions ===
 
-// Module 11356 (SavedMessagesActions)
+// Module 11360 (SavedMessagesActions)
 import HTTPUtils from "HTTPUtils" /* 1286 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
-import SavedMessagesStore from "SavedMessagesStore" /* 11353 */;
+import SavedMessagesStore from "SavedMessagesStore" /* 11357 */;
 
 require = fn;
 let closure_6 = async function _upsertSavedMessage() {
@@ -47,7 +47,7 @@ let closure_11 = async function _fetchBookmarks() {
       const obj2 = { value, done: true };
       return obj2;
     } else {
-      return { value: "JSON", done: "JSON" };
+      return { value: "JSON", done: null };
     }
   } else {
     try {

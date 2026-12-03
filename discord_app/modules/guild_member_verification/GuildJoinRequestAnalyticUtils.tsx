@@ -1,9 +1,9 @@
-// === Module 6560: GuildJoinRequestAnalyticUtils ===
+// === Module 6562: GuildJoinRequestAnalyticUtils ===
 
-// Module 6560 (GuildJoinRequestAnalyticUtils)
+// Module 6562 (GuildJoinRequestAnalyticUtils)
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1257 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
-import GuildMemberStore from "GuildMemberStore" /* 5063 */;
+import GuildMemberStore from "GuildMemberStore" /* 5066 */;
 
 const AnalyticEvents = fn(1071).AnalyticEvents;
 const size = fn(2);

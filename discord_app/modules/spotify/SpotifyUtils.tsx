@@ -1,13 +1,13 @@
-// === Module 11975: SpotifyUtils ===
+// === Module 11977: SpotifyUtils ===
 
-// Module 11975 (SpotifyUtils)
+// Module 11977 (SpotifyUtils)
 import DurationsDefault from "Durations" /* 1088 */;
-import SpotifyActionCreators from "SpotifyActionCreators" /* 7680 */;
-import UserActivityActionCreators from "UserActivityActionCreators" /* 11976 */;
+import SpotifyActionCreators from "SpotifyActionCreators" /* 7683 */;
+import UserActivityActionCreators from "UserActivityActionCreators" /* 11978 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
-import RunningGameStore from "RunningGameStore" /* 2142 */;
-import SpotifyProtocolStore from "SpotifyProtocolStore" /* 7681 */;
-import SpotifyStore from "SpotifyStore" /* 7678 */;
+import RunningGameStore from "RunningGameStore" /* 2143 */;
+import SpotifyProtocolStore from "SpotifyProtocolStore" /* 7684 */;
+import SpotifyStore from "SpotifyStore" /* 7681 */;
 
 require = fn;
 function asString(str) {
@@ -30,7 +30,7 @@ let closure_13 = async function _getSpotifyMetadataFromActivity(arg0) {
       const obj2 = { value, done: true };
       return obj2;
     } else {
-      return { value: "JSON", done: "JSON" };
+      return { value: "JSON", done: null };
     }
   } else {
     try {
@@ -109,7 +109,7 @@ let closure_13 = async function _getSpotifyMetadataFromActivity(arg0) {
     }
   }
 };
-const SpotifyConstants = fn(7679);
+const SpotifyConstants = fn(7682);
 ({ SPOTIFY_APP_PROTOCOL: metroImportDefault, SpotifyResourceTypes: closure_8, getSpotifyResourceType: closure_9 } = SpotifyConstants);
 const PlatformTypes = fn(1071).PlatformTypes;
 let closure_11 = 30 * DurationsDefault.Millis.SECOND;
@@ -132,7 +132,7 @@ export function ensureSpotifyPlayable() {
     if (RunningGameStore.isObservedAppRunning(obj2.get(PlatformTypes.SPOTIFY).name)) {
       if (playableComputerDevices.length > 0) {
         ({ socket, device } = playableComputerDevices[0]);
-        playableComputerDevices(7680).setActiveDevice(socket.accountId, device.id);
+        playableComputerDevices(7683).setActiveDevice(socket.accountId, device.id);
         const obj4 = { socket, device };
         return Promise.resolve(obj4);
       }

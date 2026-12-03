@@ -1,9 +1,9 @@
-// === Module 12406: useCheckpointRouteSounds ===
+// === Module 12399: useCheckpointRouteSounds ===
 
-// Module 12406 (useCheckpointRouteSounds)
-import CheckpointSounds from "CheckpointSounds" /* 12407 */;
+// Module 12399 (useCheckpointRouteSounds)
+import CheckpointSounds from "CheckpointSounds" /* 12400 */;
 import noop from "module_19" /* 19 */;
-import CheckpointStore from "CheckpointStore" /* 12369 */;
+import CheckpointStore from "CheckpointStore" /* 12362 */;
 
 require = fn;
 const size = fn(2);

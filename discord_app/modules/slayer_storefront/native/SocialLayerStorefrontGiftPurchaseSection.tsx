@@ -1,6 +1,6 @@
-// === Module 13636: SocialLayerStorefrontGiftPurchaseSection ===
+// === Module 13661: SocialLayerStorefrontGiftPurchaseSection ===
 
-// Module 13636 (SocialLayerStorefrontGiftPurchaseSection)
+// Module 13661 (SocialLayerStorefrontGiftPurchaseSection)
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import nativeDefault from "native" /* 575 */;
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1257 */;
@@ -13,12 +13,12 @@ import UserStore from "UserStore" /* 1388 */;
 
 require = fn;
 const View = fn(17).View;
-let useNativeCheckoutStore = fn(5932).useNativeCheckoutStore;
+let useNativeCheckoutStore = fn(5934).useNativeCheckoutStore;
 const AnalyticEvents = fn(1071).AnalyticEvents;
 const GiftingOrigin = fn(1390).GiftingOrigin;
 const jsxProd = fn(21);
 ({ jsx: closure_11, jsxs: closure_12 } = jsxProd);
-const createStyles = fn(5151);
+const createStyles = fn(5154);
 let closure_13 = createStyles.createStyles((arg0) => {
   const obj = { container: null, legalCopy: null };
   const merged = Object.assign(nativeDefault.shadows.SHADOW_TOP_HIGH);
@@ -145,7 +145,7 @@ export default function SocialLayerStorefrontGiftPurchaseSection(skuId) {
           const obj2 = { value, done: true };
           return obj2;
         } else {
-          return { value: "JSON", done: "JSON" };
+          return { value: "JSON", done: null };
         }
       } else {
         try {

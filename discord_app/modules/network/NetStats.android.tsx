@@ -1,16 +1,16 @@
-// === Module 5976: NetStats ===
+// === Module 5978: NetStats ===
 
-// Module 5976 (NetStats)
+// Module 5978 (NetStats)
 import LoggerDefault from "Logger" /* 3 */;
 import DurationsDefault from "Durations" /* 1088 */;
-import configure from "configure" /* 1482 */;
-import RTCBandwidthMonitor from "RTCBandwidthMonitor" /* 5557 */;
-import NativeTTIManagerModuleDefault from "NativeTTIManagerModule" /* 9719 */;
+import configure from "configure" /* 1483 */;
+import RTCBandwidthMonitor from "RTCBandwidthMonitor" /* 5559 */;
+import NativeTTIManagerModuleDefault from "NativeTTIManagerModule" /* 9721 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
-import GatewayConnectionStore from "GatewayConnectionStore" /* 5724 */;
-import AnalyticsTrackingStore from "stores/AnalyticsTrackingStore" /* 5977 */;
-import GuildStore from "GuildStore" /* 5022 */;
-import NetworkUtils_mod from "utils/NetworkUtils" /* 1481 */;
+import GatewayConnectionStore from "GatewayConnectionStore" /* 5726 */;
+import AnalyticsTrackingStore from "stores/AnalyticsTrackingStore" /* 5979 */;
+import GuildStore from "GuildStore" /* 5025 */;
+import NetworkUtils_mod from "utils/NetworkUtils" /* 1482 */;
 import Dispatcher_mod from "Dispatcher" /* 572 */;
 
 require = fn;
@@ -53,7 +53,7 @@ let closure_9 = new LoggerDefault("NetStats");
 let closure_10 = { signalStrengthLevel: null, isNetworkRoaming: false, cellularReceiveBytes: 0, cellularSendBytes: 0, totalReceiveBytes: 0, totalSendBytes: 0, uidReceiveBytes: 0, uidSendBytes: 0, socketBytesReceived: 0, otaBytesReceived: 0, otaNumRequests: 0, xhrBytesReceived: 0, xhrNumRequests: 0, frescoBytesReceived: 0, frescoNumRequests: 0, downloadBytesReceived: 0, downloadNumRequests: 0, mediaPlayerBytesReceived: 0 };
 let c11 = null;
 const tmp3 = new LoggerDefault("NetStats");
-let global = { type: fn(1482).NetInfoStateType.unknown, effectiveSpeed: null, serviceProvider: null };
+let global = { type: fn(1483).NetInfoStateType.unknown, effectiveSpeed: null, serviceProvider: null };
 global = null;
 let closure_14 = "active" === AppState.currentState;
 let closure_15 = 0;
@@ -158,7 +158,7 @@ prototype["writeExistingEventStorage"] = function writeExistingEventStorage() {
         const obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "JSON", done: "JSON" };
+        return { value: "JSON", done: null };
       }
     } else {
       try {
@@ -226,7 +226,7 @@ prototype["track"] = function track() {
         const obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "JSON", done: "JSON" };
+        return { value: "JSON", done: null };
       }
     } else {
       try {

@@ -1,7 +1,7 @@
-// === Module 13687: BadgeManagementExperiment ===
+// === Module 13727: BadgeManagementExperiment ===
 
-// Module 13687 (BadgeManagementExperiment)
-import ApexExperiment from "ApexExperiment" /* 1452 */;
+// Module 13727 (BadgeManagementExperiment)
+import ApexExperiment from "ApexExperiment" /* 1453 */;
 import size from "module_2" /* 2 */;
 
 const obj = { name: "2026-08-badge-management", kind: "user", defaultConfig: { enabled: false, tenureBadgeHideable: false }, variations: null };

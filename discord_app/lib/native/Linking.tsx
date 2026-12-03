@@ -1,8 +1,8 @@
-// === Module 5856: Linking ===
+// === Module 5858: Linking ===
 
-// Module 5856 (Linking)
+// Module 5858 (Linking)
 import _mod17 from "module_17" /* 17 */;
-import handleURL from "handleURL" /* 5853 */;
+import handleURL from "handleURL" /* 5855 */;
 import size from "module_2" /* 2 */;
 
 const Linking = _mod17.Linking;

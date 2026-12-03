@@ -1,6 +1,6 @@
-// === Module 20403: formatDurationFromDays ===
+// === Module 20773: formatDurationFromDays ===
 
-// Module 20403 (formatDurationFromDays)
+// Module 20773 (formatDurationFromDays)
 import util from "util" /* 1112 */;
 import size from "module_2" /* 2 */;
 

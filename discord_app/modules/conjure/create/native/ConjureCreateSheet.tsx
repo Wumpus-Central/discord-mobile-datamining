@@ -1,11 +1,11 @@
-// === Module 19063: ConjureCreateSheet ===
+// === Module 19432: ConjureCreateSheet ===
 
-// Module 19063 (ConjureCreateSheet)
+// Module 19432 (ConjureCreateSheet)
 import nativeDefault from "native" /* 575 */;
-import ActionSheetActionCreators from "ActionSheetActionCreators" /* 5579 */;
-import ConjureEffortPicker from "ConjureEffortPicker" /* 18735 */;
-import ConjureLandingModelChoices from "ConjureLandingModelChoices" /* 19054 */;
-import ConjureTemplateWizardSheet from "ConjureTemplateWizardSheet" /* 19065 */;
+import ActionSheetActionCreators from "ActionSheetActionCreators" /* 5581 */;
+import ConjureEffortPicker from "ConjureEffortPicker" /* 19114 */;
+import ConjureLandingModelChoices from "ConjureLandingModelChoices" /* 19423 */;
+import ConjureTemplateWizardSheet from "ConjureTemplateWizardSheet" /* 19434 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
@@ -16,11 +16,11 @@ const ConjureTemplateWizardSheetDefault = ConjureTemplateWizardSheet;
 
 require = fn;
 const View = fn(17).View;
-const sendUserMessage = fn(7758).sendUserMessage;
+const sendUserMessage = fn(7763).sendUserMessage;
 const jsxProd = fn(21);
 ({ jsx: closure_8, jsxs: closure_9 } = jsxProd);
 const ConjureCreateSheet = "ConjureCreateSheet";
-const createStyles = fn(5151);
+const createStyles = fn(5154);
 let obj2 = { content: { gap: nativeDefault.space.PX_16 }, form: null, section: null, sectionHeading: null };
 let obj3 = { gap: nativeDefault.space.PX_16 };
 obj2.form = { gap: nativeDefault.space.PX_8 };
@@ -89,7 +89,7 @@ export default function ConjureCreateSheet(guildId) {
           const obj2 = { value, done: true };
           return obj2;
         } else {
-          return { value: "JSON", done: "JSON" };
+          return { value: "JSON", done: null };
         }
       } else {
         try {
@@ -182,7 +182,7 @@ export default function ConjureCreateSheet(guildId) {
         const obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "JSON", done: "JSON" };
+        return { value: "JSON", done: null };
       }
     } else {
       try {
@@ -221,7 +221,7 @@ export default function ConjureCreateSheet(guildId) {
           return obj;
         }
         c2 = 3;
-        return { value: "JSON", done: "JSON" };
+        return { value: "JSON", done: null };
       } catch (tmp10) {
         c2 = tmp;
         throw tmp10;
@@ -254,7 +254,7 @@ export default function ConjureCreateSheet(guildId) {
           const obj2 = { value, done: true };
           return obj2;
         } else {
-          return { value: "JSON", done: "JSON" };
+          return { value: "JSON", done: null };
         }
       } else {
         try {
@@ -391,7 +391,7 @@ export default function ConjureCreateSheet(guildId) {
         const obj3 = { value, done: true };
         return obj3;
       } else {
-        return { value: "JSON", done: "JSON" };
+        return { value: "JSON", done: null };
       }
     } else {
       try {
@@ -409,19 +409,19 @@ export default function ConjureCreateSheet(guildId) {
             closure_128_0 = undefined;
             closure_128_1 = undefined;
             if (!first) {
-              tmp3(5579).hideActionSheet(callback1);
+              tmp3(5581).hideActionSheet(callback1);
               dependencyMap = 1;
-              const obj7 = tmp3(5579);
+              const obj7 = tmp3(5581);
               c3 = 2;
               c4 = 1;
-              const obj6 = { value: guildId(18792).pickConjureArchive(), done: false };
+              const obj6 = { value: guildId(19161).pickConjureArchive(), done: false };
               return obj6;
             }
           }
         } else if (1 === tmp7) {
           dependencyMap = 0;
           const intl = guildId(1112).intl;
-          guildId(5858).presentError(intl.string(tmp3(4353)["Q+l4Hv"]));
+          guildId(5860).presentError(intl.string(tmp3(4356)["Q+l4Hv"]));
           c4 = 3;
           const obj9 = { value: undefined, done: true };
           return obj9;
@@ -438,12 +438,12 @@ export default function ConjureCreateSheet(guildId) {
             closure_128_0 = value;
             dependencyMap = 0;
             if (null != closure_128_0) {
-              closure_128_1 = guildId(18792).describeConjureArchiveRejection(closure_128_0);
+              closure_128_1 = guildId(19161).describeConjureArchiveRejection(closure_128_0);
               if (null != closure_128_1) {
-                guildId(5858).presentError(closure_128_1);
-                const obj2 = guildId(5858);
+                guildId(5860).presentError(closure_128_1);
+                const obj2 = guildId(5860);
               }
-              const obj12 = guildId(18792);
+              const obj12 = guildId(19161);
             }
             c3 = 3;
             c4 = 1;
@@ -504,21 +504,21 @@ export default function ConjureCreateSheet(guildId) {
     }
   }, items8);
   let intl = tmp4(tmp5[15]).intl;
-  const items9 = [intl.string(require("module_4353")["9w+Chc"]), , ];
+  const items9 = [intl.string(require("module_4356")["9w+Chc"]), , ];
   let intl2 = tmp4(tmp5[15]).intl;
-  items9[1] = intl2.string(require("module_4353").WAvmdq);
+  items9[1] = intl2.string(require("module_4356").WAvmdq);
   const intl3 = tmp4(tmp5[15]).intl;
-  items9[2] = intl3.string(require("module_4353").SKsrzl);
+  items9[2] = intl3.string(require("module_4356").SKsrzl);
   let obj3 = { startExpanded: true, keyboardShouldPersistTaps: "handled", header: null, children: null };
   let obj4 = { title: null };
   const intl4 = tmp4(tmp5[15]).intl;
-  obj4.title = intl4.string(require("module_4353")["+5XyCR"]);
+  obj4.title = intl4.string(require("module_4356")["+5XyCR"]);
   obj3.header = callback(require("BottomSheetTitleHeader").BottomSheetTitleHeader, obj4);
   let obj5 = { style: tmp.content, children: null };
   let obj6 = { style: tmp.form, children: null };
   let obj7 = { placeholder: null, autoComplete: "off", value: null, onChange: null, disabled: null };
   const intl5 = tmp4(tmp5[15]).intl;
-  obj7.placeholder = intl5.string(require("module_4353").ab1sMf);
+  obj7.placeholder = intl5.string(require("module_4356").ab1sMf);
   obj7.value = str;
   obj7.onChange = tmp3[1];
   obj7.disabled = disabled;
@@ -526,7 +526,7 @@ export default function ConjureCreateSheet(guildId) {
   let obj8 = { hasIcons: false, children: null };
   let obj9 = { label: null, trailing: null, arrow: true, disabled: null, onPress: null };
   const intl6 = tmp4(tmp5[15]).intl;
-  obj9.label = intl6.string(require("module_4353").aBPQxX);
+  obj9.label = intl6.string(require("module_4356").aBPQxX);
   let obj10 = { variant: "body-md/normal", color: "text-muted", children: null };
   const conjureTemplatesResult = require("ConjureTemplates").conjureTemplates();
   obj10.children = require("ConjureEffortTiers").conjureTierDescription(CONJURE_DEFAULT_TIER_SETTINGS.tier);
@@ -554,7 +554,7 @@ export default function ConjureCreateSheet(guildId) {
   items10[3] = tmp21Result2;
   let obj13 = { variant: "body-xs/normal", color: "text-muted", children: null };
   const intl7 = tmp4(tmp5[15]).intl;
-  obj13.children = intl7.string(require("module_4353").NvvCzX);
+  obj13.children = intl7.string(require("module_4356").NvvCzX);
   items10[4] = callback(require("Text/Text").Text, obj13);
   const obj14 = { variant: "primary", text: null, disabled: null, loading: null, onPress: null };
   const intl8 = tmp4(tmp5[15]).intl;
@@ -571,18 +571,18 @@ export default function ConjureCreateSheet(guildId) {
   const obj16 = { style: tmp.sectionHeading, children: null };
   const obj17 = { variant: "body-md/medium", color: "text-default", children: null };
   const intl9 = tmp4(tmp5[15]).intl;
-  obj17.children = intl9.string(require("module_4353").I7nPgX);
+  obj17.children = intl9.string(require("module_4356").I7nPgX);
   const items12 = [callback(require("Text/Text").Text, obj17), ];
   const obj18 = { variant: "body-sm/normal", color: "text-muted", children: null };
   const intl10 = tmp4(tmp5[15]).intl;
-  obj18.children = intl10.string(require("module_4353").FXB8wQ);
+  obj18.children = intl10.string(require("module_4356").FXB8wQ);
   items12[1] = callback(require("Text/Text").Text, obj18);
   obj16.children = items12;
   const items13 = [closure_9(closure_6, obj16), ];
   const obj19 = { hasIcons: false, children: null };
   const obj20 = { label: null, arrow: true, disabled: null, onPress: null };
   const intl11 = tmp4(tmp5[15]).intl;
-  obj20.label = intl11.string(require("module_4353")["C8/T2E"]);
+  obj20.label = intl11.string(require("module_4356")["C8/T2E"]);
   obj20.disabled = disabled;
   obj20.onPress = function onPress() {
     closure_11().catch(() => {
@@ -597,11 +597,11 @@ export default function ConjureCreateSheet(guildId) {
   const obj22 = { style: tmp.sectionHeading, children: null };
   const obj23 = { variant: "body-md/medium", color: "text-default", children: null };
   const intl12 = tmp4(tmp5[15]).intl;
-  obj23.children = intl12.string(require("module_4353").zzYLlW);
+  obj23.children = intl12.string(require("module_4356").zzYLlW);
   const items14 = [callback(require("Text/Text").Text, obj23), ];
   const obj24 = { variant: "body-sm/normal", color: "text-muted", children: null };
   const intl13 = tmp4(tmp5[15]).intl;
-  obj24.children = intl13.string(require("module_4353")["N88+Ld"]);
+  obj24.children = intl13.string(require("module_4356")["N88+Ld"]);
   items14[1] = callback(require("Text/Text").Text, obj24);
   obj22.children = items14;
   const items15 = [closure_9(closure_6, obj22), ];
@@ -625,11 +625,11 @@ export default function ConjureCreateSheet(guildId) {
   const obj27 = { style: tmp.sectionHeading, children: null };
   const obj28 = { variant: "body-md/medium", color: "text-default", children: null };
   const intl14 = tmp4(tmp5[15]).intl;
-  obj28.children = intl14.string(require("module_4353")["2XcV3x"]);
+  obj28.children = intl14.string(require("module_4356")["2XcV3x"]);
   const items16 = [callback(require("Text/Text").Text, obj28), ];
   const obj29 = { variant: "body-sm/normal", color: "text-muted", children: null };
   const intl15 = tmp4(tmp5[15]).intl;
-  obj29.children = intl15.string(require("module_4353").JnJOAn);
+  obj29.children = intl15.string(require("module_4356").JnJOAn);
   items16[1] = callback(require("Text/Text").Text, obj29);
   obj27.children = items16;
   const items17 = [closure_9(closure_6, obj27), ];

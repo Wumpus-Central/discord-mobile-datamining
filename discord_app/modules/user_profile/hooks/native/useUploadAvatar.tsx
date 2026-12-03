@@ -1,7 +1,7 @@
-// === Module 16206: useUploadAvatar ===
+// === Module 16261: useUploadAvatar ===
 
-// Module 16206 (useUploadAvatar)
-import PremiumUpsellUtilsDefault from "PremiumUpsellUtils" /* 9883 */;
+// Module 16261 (useUploadAvatar)
+import PremiumUpsellUtilsDefault from "PremiumUpsellUtils" /* 9884 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import UserStore from "UserStore" /* 1388 */;
 
@@ -41,7 +41,7 @@ export default function useUploadAvatar(guildId) {
         const obj3 = { value, done: true };
         return obj3;
       } else {
-        return { value: "JSON", done: "JSON" };
+        return { value: "JSON", done: null };
       }
     } else {
       try {
@@ -61,12 +61,12 @@ export default function useUploadAvatar(guildId) {
             let originalMd5;
             closure_128_3 = undefined;
             closure_128_4 = undefined;
-            tmp22(5579).hideActionSheet();
-            const obj13 = tmp22(5579);
+            tmp22(5581).hideActionSheet();
+            const obj13 = tmp22(5581);
             const obj6 = { size };
             dependencyMap = 1;
             c3 = 1;
-            const obj8 = { value: tmp22(6485).openImagePicker(obj6), done: false };
+            const obj8 = { value: tmp22(6487).openImagePicker(obj6), done: false };
             return obj8;
           }
         } else if (arg0 === 1) {
@@ -85,8 +85,8 @@ export default function useUploadAvatar(guildId) {
           } else {
             let canUseAnimatedAvatarResult = closure_129_1;
             if (!closure_129_1) {
-              canUseAnimatedAvatarResult = tmp22(2176).canUseAnimatedAvatar(closure_129_3);
-              const obj = tmp22(2176);
+              canUseAnimatedAvatarResult = tmp22(2177).canUseAnimatedAvatar(closure_129_3);
+              const obj = tmp22(2177);
             }
             closure_128_3 = canUseAnimatedAvatarResult;
             if ((function isGIF(str) {
@@ -100,21 +100,21 @@ export default function useUploadAvatar(guildId) {
           }
           const obj10 = { imageUri: base64, description: null, originalMd5: null };
           tmp22 = tmp2;
-          const obj2 = tmp2(16189);
-          obj10.description = tmp2(8608).generateAvatarDescription();
+          const obj2 = tmp2(16244);
+          obj10.description = tmp2(8611).generateAvatarDescription();
           obj10.originalMd5 = originalMd5;
           closure_128_4 = obj2.createPendingImage(obj10);
           if (closure_129_1) {
-            tmp2(8606).setTryItOutAvatar(closure_128_4);
-            const tmp28Result = tmp2(8606);
+            tmp2(8609).setTryItOutAvatar(closure_128_4);
+            const tmp28Result = tmp2(8609);
           } else {
             const obj11 = { guildId: closure_129_0, avatar: closure_128_4 };
-            tmp2(8603).setPendingChanges(obj11);
-            const tmp28Result2 = tmp2(8603);
-            const result = tmp2(8605).announcePendingAvatarChange("set");
-            const obj7 = tmp2(8605);
+            tmp2(8606).setPendingChanges(obj11);
+            const tmp28Result2 = tmp2(8606);
+            const result = tmp2(8608).announcePendingAvatarChange("set");
+            const obj7 = tmp2(8608);
           }
-          const obj4 = tmp2(8608);
+          const obj4 = tmp2(8611);
         }
       } catch (tmp38) {
         c3 = tmp;

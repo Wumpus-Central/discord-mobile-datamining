@@ -1,8 +1,8 @@
 // === Module 10464: ModalStackNavigator ===
 
 // Module 10464 (ModalStackNavigator)
-import Navigator from "Navigator" /* 7268 */;
-import HeaderShared from "HeaderShared" /* 8973 */;
+import Navigator from "Navigator" /* 7271 */;
+import HeaderShared from "HeaderShared" /* 8976 */;
 import getNavigationModalPresentationDefault from "getNavigationModalPresentation" /* 10475 */;
 import noop from "module_19" /* 19 */;
 

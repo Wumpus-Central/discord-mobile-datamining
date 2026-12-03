@@ -1,21 +1,21 @@
-// === Module 13027: GuildDirectoryEditDescriptionTemplate ===
+// === Module 13020: GuildDirectoryEditDescriptionTemplate ===
 
-// Module 13027 (GuildDirectoryEditDescriptionTemplate)
+// Module 13020 (GuildDirectoryEditDescriptionTemplate)
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
-import GuildDirectoryStore from "GuildDirectoryStore" /* 13022 */;
+import GuildDirectoryStore from "GuildDirectoryStore" /* 13015 */;
 
 const require = globalThis.__r;
 
 const require = fn;
 get_ActivityIndicator = fn(17);
 ({ View: closure_6, Keyboard: metroImportDefault } = get_ActivityIndicator);
-const GuildDirectoryConstants = fn(13015);
+const GuildDirectoryConstants = fn(13008);
 ({ DirectoryEntryCategories: closure_9, getHubCategories: closure_10 } = GuildDirectoryConstants);
 const jsxProd = fn(21);
 ({ jsx: closure_11, jsxs: closure_12 } = jsxProd);
-const createStyles = fn(5151);
+const createStyles = fn(5154);
 let closure_13 = createStyles.createStyles({ container: { marginHorizontal: 16, gap: 24 } });
 const size = fn(2);
 const result = size.fileFinishedImporting("modules/directory_channels/native/components/GuildDirectoryEditDescriptionTemplate.tsx");
@@ -38,7 +38,7 @@ export default function GuildDirectoryEditDescriptionTemplate(buttonLabel) {
         const obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "JSON", done: "JSON" };
+        return { value: "JSON", done: null };
       }
     } else {
       try {

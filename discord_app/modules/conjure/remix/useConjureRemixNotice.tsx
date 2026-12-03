@@ -1,10 +1,10 @@
-// === Module 18823: useConjureRemixNotice ===
+// === Module 19192: useConjureRemixNotice ===
 
-// Module 18823 (useConjureRemixNotice)
-import _modDef4353 from "module_4353" /* 4353 */;
+// Module 19192 (useConjureRemixNotice)
+import _modDef4356 from "module_4356" /* 4356 */;
 import conjureRemixConnection from "conjureRemixConnection" /* 10596 */;
 import noop from "module_19" /* 19 */;
-import ConjureRemixStore from "ConjureRemixStore" /* 7771 */;
+import ConjureRemixStore from "ConjureRemixStore" /* 7776 */;
 
 const require = globalThis.__r;
 
@@ -22,10 +22,10 @@ export default function useConjureRemixNotice(arg0) {
     const obj2 = { message: null, retry: null };
     const intl = tmp(1112).intl;
     const obj3 = { reason: stateFromStores };
-    obj2.message = intl.format(_modDef4353.Up6Ssw, obj3);
+    obj2.message = intl.format(_modDef4356.Up6Ssw, obj3);
     const obj4 = { text: null, onClick: null };
     const intl2 = tmp(1112).intl;
-    obj4.text = intl2.string(_modDef4353["ywA+ET"]);
+    obj4.text = intl2.string(_modDef4356["ywA+ET"]);
     obj4.onClick = tmp4;
     obj2.retry = obj4;
     tmp5 = obj2;

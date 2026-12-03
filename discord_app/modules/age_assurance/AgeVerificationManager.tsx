@@ -1,19 +1,23 @@
-// === Module 19856: AgeVerificationManager ===
+// === Module 20226: AgeVerificationManager ===
 
-// Module 19856 (AgeVerificationManager)
+// Module 20226 (AgeVerificationManager)
 import LoggerDefault from "Logger" /* 3 */;
 import MessageEmbedTypes from "MessageEmbedTypes" /* 1093 */;
-import AgeVerificationUtils from "AgeVerificationUtils" /* 5796 */;
-import MessageActionCreatorsDefault from "MessageActionCreators" /* 5969 */;
-import ChannelMessagesDefault from "ChannelMessages" /* 6462 */;
-import ManualReviewActionCreators from "ManualReviewActionCreators" /* 8138 */;
-import AgeVerificationSystemNotificationUtils from "AgeVerificationSystemNotificationUtils" /* 12333 */;
-import ChannelSectionStore from "ChannelSectionStore" /* 8199 */;
-import ChannelStore from "ChannelStore" /* 5000 */;
-import MessageStore from "MessageStore" /* 6074 */;
-import SelectedChannelStore from "SelectedChannelStore" /* 5054 */;
+import UserSettingsProtoActionCreators from "UserSettingsProtoActionCreators" /* 4984 */;
+import AgeVerificationUtils from "AgeVerificationUtils" /* 5798 */;
+import RegionalFeatureConfigUtils from "RegionalFeatureConfigUtils" /* 5811 */;
+import MessageActionCreatorsDefault from "MessageActionCreators" /* 5971 */;
+import ChannelMessagesDefault from "ChannelMessages" /* 6464 */;
+import ManualReviewActionCreators from "ManualReviewActionCreators" /* 8142 */;
+import SettingsDefaultFeature from "SettingsDefaultFeature" /* 8233 */;
+import AgeVerificationSystemNotificationUtils from "AgeVerificationSystemNotificationUtils" /* 12325 */;
+import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
+import ChannelSectionStore from "ChannelSectionStore" /* 8203 */;
+import ChannelStore from "ChannelStore" /* 5003 */;
+import MessageStore from "MessageStore" /* 6076 */;
+import SelectedChannelStore from "SelectedChannelStore" /* 5057 */;
 import UserStore from "UserStore" /* 1388 */;
-import AutomaticLifecycleManager from "AutomaticLifecycleManager" /* 7519 */;
+import AutomaticLifecycleManager from "AutomaticLifecycleManager" /* 7522 */;
 
 require = fn;
 function handleMessageCreate(channelId) {
@@ -55,12 +59,29 @@ function handleMessageCreate(channelId) {
 function handleLoadChannelMessages(channelId) {
   const messages = MessageActionCreatorsDefault.fetchMessages({ channelId, limit });
 }
+let closure_15 = async function _handleReloadSettings() {
+  closure_1 = tmp3;
+  const PreloadedUserSettingsActionCreators = UserSettingsProtoActionCreators.PreloadedUserSettingsActionCreators;
+  await PreloadedUserSettingsActionCreators.loadIfNecessary(true);
+  if (1 === tmp7) {
+    c3 = 0;
+    closure_128_0 = closure_2;
+    closure_129_12.warn("Error reloading settings", closure_128_0);
+    c5 = 3;
+  } else if (arg0 === 1) {
+    c5 = 3;
+    throw value;
+  } else if (arg0 !== 2) {
+    c3 = 0;
+  }
+  return value;
+};
 const transformUser = fn(1388).transformUser;
 const Constants = fn(1071);
-({ ChannelTypes: closure_9, MAX_MESSAGES_PER_CHANNEL: closure_10 } = Constants);
-let closure_11 = new LoggerDefault("AgeVerificationManager");
+({ ChannelTypes: closure_10, MAX_MESSAGES_PER_CHANNEL: closure_11 } = Constants);
+let closure_12 = new LoggerDefault("AgeVerificationManager");
 const prototype = function AgeVerificationManager() {
-  const applyArgumentsResult = HermesBuiltin.applyArguments(new.target, new.target);
+  let applyArgumentsResult = HermesBuiltin.applyArguments(new.target, new.target);
   require = applyArgumentsResult;
   applyArgumentsResult._previousAgeVerificationStatus = null;
   applyArgumentsResult.handlePostConnectionOpen = function handlePostConnectionOpen() {
@@ -88,10 +109,23 @@ const prototype = function AgeVerificationManager() {
     }
     try {
       if (isAdultStatusResult) {
-        const item = ChannelMessagesDefault.forEach((channelId) => closure_1_1(6462).clear(channelId.channelId));
+        if (obj3.isSettingTeenByDefault(SettingsDefaultFeature.SettingsDefaultFeature.PROFILE_VISIBILITY_FRIENDS_ONLY)) {
+          (function handleReloadSettings() {
+            const self = this;
+            const apply = closure_1_15.apply;
+            if (typeof apply === "unknown") {
+              applyArgumentsResult = HermesBuiltin.applyArguments(self);
+            } else {
+              applyArgumentsResult = apply(self, arguments);
+            }
+            return applyArgumentsResult;
+          })();
+        }
+        obj3 = RegionalFeatureConfigUtils;
+        const item = ChannelMessagesDefault.forEach((channelId) => closure_1_1(6464).clear(channelId.channelId));
         const channelId = SelectedChannelStore.getChannelId();
         if (null != channelId) {
-          handleLoadChannelMessages(tmp17);
+          handleLoadChannelMessages(tmp22);
           (function handleLoadForumPosts(arg0) {
             channel = channel.getChannel(arg0);
             let type;
@@ -107,20 +141,20 @@ const prototype = function AgeVerificationManager() {
               tmp4 = type1 !== tmp3.GUILD_MEDIA;
             }
             if (!tmp4) {
-              closure_1_0(11340).preloadForumThreads(channel);
-              const obj = closure_1_0(11340);
+              closure_1_0(11344).preloadForumThreads(channel);
+              const obj = closure_1_0(11344);
             }
-          })(tmp17);
-          const currentSidebarChannelId = ChannelSectionStore.getCurrentSidebarChannelId(tmp17);
+          })(tmp22);
+          const currentSidebarChannelId = ChannelSectionStore.getCurrentSidebarChannelId(tmp22);
           if (null != currentSidebarChannelId) {
             handleLoadChannelMessages(currentSidebarChannelId);
           }
         }
       }
       applyArgumentsResult._previousAgeVerificationStatus = prop;
-    } catch (tmp26) {
+    } catch (tmp31) {
       tmp._previousAgeVerificationStatus = tmp2;
-      throw tmp26;
+      throw tmp31;
     }
   };
   applyArgumentsResult.actions = { POST_CONNECTION_OPEN: applyArgumentsResult.handlePostConnectionOpen, CURRENT_USER_UPDATE: applyArgumentsResult.handleCurrentUserUpdate, MESSAGE_CREATE: handleMessageCreate };

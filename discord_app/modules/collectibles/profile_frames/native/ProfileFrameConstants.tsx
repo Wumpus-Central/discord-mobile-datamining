@@ -1,7 +1,7 @@
-// === Module 8747: ProfileFrameConstants ===
+// === Module 8750: ProfileFrameConstants ===
 
-// Module 8747 (ProfileFrameConstants)
-import ProfileFrameLayerOrder from "ProfileFrameLayerOrder" /* 8742 */;
+// Module 8750 (ProfileFrameConstants)
+import ProfileFrameLayerOrder from "ProfileFrameLayerOrder" /* 8745 */;
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/collectibles/profile_frames/native/ProfileFrameConstants.tsx");

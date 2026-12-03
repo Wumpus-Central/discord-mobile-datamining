@@ -1,10 +1,10 @@
-// === Module 16424: AccountChangePasswordSetting ===
+// === Module 16479: AccountChangePasswordSetting ===
 
-// Module 16424 (AccountChangePasswordSetting)
+// Module 16479 (AccountChangePasswordSetting)
 import Constants from "Constants" /* 1071 */;
 import util from "util" /* 1112 */;
-import SettingsConstants from "SettingsConstants" /* 8375 */;
-import SettingBuilders from "SettingBuilders" /* 11617 */;
+import SettingsConstants from "SettingsConstants" /* 8379 */;
+import SettingBuilders from "SettingBuilders" /* 11619 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;

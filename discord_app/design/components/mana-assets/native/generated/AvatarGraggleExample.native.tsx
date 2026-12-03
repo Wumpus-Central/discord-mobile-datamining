@@ -1,19 +1,19 @@
-// === Module 20427: AvatarGraggleExample ===
+// === Module 20797: AvatarGraggleExample ===
 
-// Module 20427 (AvatarGraggleExample)
-import assetHelpers from "assetHelpers" /* 6856 */;
-import _modDef20428 from "module_20428" /* 20428 */;
-import _modDef20429 from "module_20429" /* 20429 */;
-import _modDef20430 from "module_20430" /* 20430 */;
+// Module 20797 (AvatarGraggleExample)
+import assetHelpers from "assetHelpers" /* 6859 */;
+import _modDef20798 from "module_20798" /* 20798 */;
+import _modDef20799 from "module_20799" /* 20799 */;
+import _modDef20800 from "module_20800" /* 20800 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
 const jsx = fn(21).jsx;
-let obj = { 1: null, 2: { uri: _modDef20428 }, 3: null };
-let obj2 = { uri: _modDef20428 };
-obj[2] = { uri: _modDef20429 };
-const obj3 = { uri: _modDef20429 };
-obj[3] = { uri: _modDef20430 };
+let obj = { 1: null, 2: { uri: _modDef20798 }, 3: null };
+let obj2 = { uri: _modDef20798 };
+obj[2] = { uri: _modDef20799 };
+const obj3 = { uri: _modDef20799 };
+obj[3] = { uri: _modDef20800 };
 let size = fn(2);
 const result = size.fileFinishedImporting("design/components/mana-assets/native/generated/AvatarGraggleExample.native.tsx");
 

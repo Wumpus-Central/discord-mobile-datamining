@@ -1,12 +1,12 @@
-// === Module 8198: ApplicationCommandStore ===
+// === Module 8202: ApplicationCommandStore ===
 
-// Module 8198 (ApplicationCommandStore)
+// Module 8202 (ApplicationCommandStore)
 import initializeDefault from "initialize" /* 504 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
-import ApplicationCommandUtils from "ApplicationCommandUtils" /* 8204 */;
+import ApplicationCommandUtils from "ApplicationCommandUtils" /* 8208 */;
 import _slicedToArray from "module_32" /* 32 */;
-import ChannelSectionStore from "ChannelSectionStore" /* 8199 */;
-import SelectedChannelStore from "SelectedChannelStore" /* 5054 */;
+import ChannelSectionStore from "ChannelSectionStore" /* 8203 */;
+import SelectedChannelStore from "SelectedChannelStore" /* 5057 */;
 
 require = fn;
 function handleInit() {

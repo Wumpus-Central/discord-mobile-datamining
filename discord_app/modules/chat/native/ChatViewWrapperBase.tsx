@@ -1,9 +1,9 @@
-// === Module 11461: ChatViewWrapperBase ===
+// === Module 11465: ChatViewWrapperBase ===
 
-// Module 11461 (ChatViewWrapperBase)
-import LayerScope from "LayerScope" /* 7560 */;
-import useChatViewPointerEventsDefault from "useChatViewPointerEvents" /* 11459 */;
-import StickyWrapper from "StickyWrapper" /* 11460 */;
+// Module 11465 (ChatViewWrapperBase)
+import LayerScope from "LayerScope" /* 7563 */;
+import useChatViewPointerEventsDefault from "useChatViewPointerEvents" /* 11463 */;
+import StickyWrapper from "StickyWrapper" /* 11464 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;

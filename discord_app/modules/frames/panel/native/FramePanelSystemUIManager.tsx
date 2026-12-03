@@ -1,8 +1,8 @@
-// === Module 19636: FramePanelSystemUIManager ===
+// === Module 20004: FramePanelSystemUIManager ===
 
-// Module 19636 (FramePanelSystemUIManager)
-import ActivityPanelSystemUIManager from "ActivityPanelSystemUIManager" /* 19627 */;
-import FramePanelStateContextDefault from "FramePanelStateContext" /* 19630 */;
+// Module 20004 (FramePanelSystemUIManager)
+import ActivityPanelSystemUIManager from "ActivityPanelSystemUIManager" /* 19995 */;
+import FramePanelStateContextDefault from "FramePanelStateContext" /* 19998 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;

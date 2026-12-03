@@ -1,10 +1,10 @@
-// === Module 4964: BillingUtils ===
+// === Module 4967: BillingUtils ===
 
-// Module 4964 (BillingUtils)
+// Module 4967 (BillingUtils)
 import SentryUtilsDefault from "SentryUtils" /* 1243 */;
 import HTTPUtils from "HTTPUtils" /* 1286 */;
-import BraintreeUtils from "BraintreeUtils" /* 4966 */;
-import errors_V6OrEarlierAPIErrorDefault from "errors/V6OrEarlierAPIError" /* 4972 */;
+import BraintreeUtils from "BraintreeUtils" /* 4969 */;
+import errors_V6OrEarlierAPIErrorDefault from "errors/V6OrEarlierAPIError" /* 4975 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 
 require = fn;
@@ -23,7 +23,7 @@ let closure_6 = async function _createGatewayCheckoutContext(arg0) {
         const obj3 = { value, done: true };
         return obj3;
       } else {
-        return { value: "JSON", done: "JSON" };
+        return { value: "JSON", done: null };
       }
     } else {
       try {
@@ -70,7 +70,7 @@ let closure_6 = async function _createGatewayCheckoutContext(arg0) {
     }
   })();
 };
-const StripeErrorTypes = fn(4965).StripeErrorTypes;
+const StripeErrorTypes = fn(4968).StripeErrorTypes;
 const PaymentGateways = fn(1082).PaymentGateways;
 const size = fn(2);
 const result = size.fileFinishedImporting("utils/BillingUtils.tsx");

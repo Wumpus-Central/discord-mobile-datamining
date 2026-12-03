@@ -1,8 +1,8 @@
-// === Module 5290: CheckpointIntroRive ===
+// === Module 5293: CheckpointIntroRive ===
 
-// Module 5290 (CheckpointIntroRive)
-import BaseRive from "BaseRive" /* 5220 */;
-import RiveErrorBoundary from "RiveErrorBoundary" /* 5273 */;
+// Module 5293 (CheckpointIntroRive)
+import BaseRive from "BaseRive" /* 5223 */;
+import RiveErrorBoundary from "RiveErrorBoundary" /* 5276 */;
 import _objectWithoutProperties from "_objectWithoutProperties" /* 109 */;
 import noop from "module_19" /* 19 */;
 

@@ -3,7 +3,7 @@
 // Module 10637 (conjurePublishEvalConnection)
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import v1 from "v1" /* 1270 */;
-import conjureProjectSockets from "conjureProjectSockets" /* 7721 */;
+import conjureProjectSockets from "conjureProjectSockets" /* 7724 */;
 import size from "module_2" /* 2 */;
 
 function rejectPendingPublishEval(projectId) {

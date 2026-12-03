@@ -2,7 +2,7 @@
 
 // Module 11719 (ConversationsAnalytics)
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1257 */;
-import ChannelStore from "ChannelStore" /* 5000 */;
+import ChannelStore from "ChannelStore" /* 5003 */;
 
 const AnalyticEvents = fn(1071).AnalyticEvents;
 const size = fn(2);

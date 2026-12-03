@@ -1,8 +1,8 @@
-// === Module 16063: getFrameChannelId ===
+// === Module 16118: getFrameChannelId ===
 
-// Module 16063 (getFrameChannelId)
-import getChannelIdForEmbeddedSurfaceDefault from "getChannelIdForEmbeddedSurface" /* 5354 */;
-import ChannelStore from "ChannelStore" /* 5000 */;
+// Module 16118 (getFrameChannelId)
+import getChannelIdForEmbeddedSurfaceDefault from "getChannelIdForEmbeddedSurface" /* 5357 */;
+import ChannelStore from "ChannelStore" /* 5003 */;
 
 const ChannelTypes = fn(1071).ChannelTypes;
 const size = fn(2);

@@ -1,10 +1,10 @@
-// === Module 16574: useSelectedTeenUser ===
+// === Module 16631: useSelectedTeenUser ===
 
-// Module 16574 (useSelectedTeenUser)
-import useIsInAdultAgeGroupDefault from "useIsInAdultAgeGroup" /* 8297 */;
+// Module 16631 (useSelectedTeenUser)
+import useIsParentExperienceDefault from "useIsParentExperience" /* 12336 */;
 import UserStore from "UserStore" /* 1388 */;
-import FamilyCenterControlledSettingsStore from "FamilyCenterControlledSettingsStore" /* 8238 */;
-import FamilyCenterStore from "FamilyCenterStore" /* 8235 */;
+import FamilyCenterControlledSettingsStore from "FamilyCenterControlledSettingsStore" /* 8242 */;
+import FamilyCenterStore from "FamilyCenterStore" /* 8239 */;
 
 const require = globalThis.__r;
 
@@ -13,18 +13,18 @@ const size = fn(2);
 const result = size.fileFinishedImporting("modules/parent_tools/hooks/useSelectedTeenUser.tsx");
 
 export function useSelectedTeenUser() {
-  _require = useIsInAdultAgeGroupDefault();
+  _require = useIsParentExperienceDefault();
   items = [FamilyCenterStore, UserStore];
   return require("useStateFromStores").useStateFromStores(items, () => {
-    if (true !== closure_0) {
-      return UserStore.getCurrentUser();
-    } else {
+    if (closure_0) {
       const selectedTeenId = FamilyCenterStore.getSelectedTeenId();
       let user;
       if (null !== selectedTeenId) {
         user = UserStore.getUser(selectedTeenId);
       }
       return user;
+    } else {
+      return UserStore.getCurrentUser();
     }
   });
 }

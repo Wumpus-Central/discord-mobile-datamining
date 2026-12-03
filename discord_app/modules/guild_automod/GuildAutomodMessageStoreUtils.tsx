@@ -1,6 +1,6 @@
-// === Module 6529: GuildAutomodMessageStoreUtils ===
+// === Module 6531: GuildAutomodMessageStoreUtils ===
 
-// Module 6529 (GuildAutomodMessageStoreUtils)
+// Module 6531 (GuildAutomodMessageStoreUtils)
 import MessageEmbedTypes from "MessageEmbedTypes" /* 1093 */;
 import size from "module_2" /* 2 */;
 

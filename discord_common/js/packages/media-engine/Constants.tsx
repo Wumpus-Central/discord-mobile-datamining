@@ -1,7 +1,7 @@
-// === Module 5363: Constants ===
+// === Module 5366: Constants ===
 
-// Module 5363 (Constants)
-import discord_common_DiscordNative from "discord_common/DiscordNative" /* 5364 */;
+// Module 5366 (Constants)
+import discord_common_DiscordNative from "discord_common/DiscordNative" /* 5367 */;
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("../discord_common/js/packages/media-engine/Constants.tsx");
@@ -71,5 +71,5 @@ export const VideoEncoderLatencyProfile = { DEFAULT: "default", ULTRA_LOW: "ultr
 export const NoiseCancellerError = { KRISP_CPU_OVERUSE: 1, [1]: "KRISP_CPU_OVERUSE", KRISP_FAILED: 2, [2]: "KRISP_FAILED", KRISP_VAD_CPU_OVERUSE: 3, [3]: "KRISP_VAD_CPU_OVERUSE", KRISP_INIT_ERROR: 4, [4]: "KRISP_INIT_ERROR", KRISP_INIT_ERROR_NATIVE: 5, [5]: "KRISP_INIT_ERROR_NATIVE", KRISP_INIT_ERROR_SSE4_NOT_SUPPORTED: -1, [-1]: "KRISP_INIT_ERROR_SSE4_NOT_SUPPORTED", KRISP_INIT_ERROR_AVX2_NOT_SUPPORTED: -2, [-2]: "KRISP_INIT_ERROR_AVX2_NOT_SUPPORTED", KRISP_INIT_ERROR_UNSIGNED: -3, [-3]: "KRISP_INIT_ERROR_UNSIGNED", KRISP_INIT_ERROR_GLOBAL_INIT: -4, [-4]: "KRISP_INIT_ERROR_GLOBAL_INIT", KRISP_INIT_ERROR_WEIGHT_8K: -5, [-5]: "KRISP_INIT_ERROR_WEIGHT_8K", KRISP_INIT_ERROR_WEIGHT_16K: -6, [-6]: "KRISP_INIT_ERROR_WEIGHT_16K", KRISP_INIT_ERROR_WEIGHT_32K: -7, [-7]: "KRISP_INIT_ERROR_WEIGHT_32K", KRISP_INIT_ERROR_WEIGHT_VAD: -8, [-8]: "KRISP_INIT_ERROR_WEIGHT_VAD" };
 export const VideoFilterError = { INIT_FAILED: 1, [1]: "INIT_FAILED", UNSUPPORTED: 2, [2]: "UNSUPPORTED" };
 export const VideoFilterTarget = { LIVE: 0, [0]: "LIVE", PREVIEW: 1, [1]: "PREVIEW" };
-export const SpatialAudioStatus = { UNKNOWN: 0, [0]: "UNKNOWN", ACTIVE: 1, [1]: "ACTIVE", MONO_OUTPUT: 2, [2]: "MONO_OUTPUT", INIT_FAILED: 3, [3]: "INIT_FAILED", HRTF_FAILED: 4, [4]: "HRTF_FAILED" };
+export const SpatialAudioStatus = { UNKNOWN: 0, [0]: "UNKNOWN", ACTIVE: 1, [1]: "ACTIVE", MONO_OUTPUT: 2, [2]: "MONO_OUTPUT", INIT_FAILED: 3, [3]: "INIT_FAILED", HRTF_FAILED: 4, [4]: "HRTF_FAILED", MIX_TIMEOUT: 5, [5]: "MIX_TIMEOUT" };
 export const ProcessPriority = { LOW: 2, [2]: "LOW", BELOW_NORMAL: 1, [1]: "BELOW_NORMAL", NORMAL: 0, [0]: "NORMAL", ABOVE_NORMAL: -1, [-1]: "ABOVE_NORMAL", HIGH: -2, [-2]: "HIGH" };

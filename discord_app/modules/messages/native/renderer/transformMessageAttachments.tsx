@@ -1,21 +1,21 @@
-// === Module 14575: transformMessageAttachments ===
+// === Module 14610: transformMessageAttachments ===
 
-// Module 14575 (transformMessageAttachments)
+// Module 14610 (transformMessageAttachments)
 import Constants from "Constants" /* 1071 */;
 import util from "util" /* 1112 */;
 import PlatformUtils from "PlatformUtils" /* 1380 */;
 import FlagUtils from "FlagUtils" /* 1406 */;
-import MediaFormatTesters from "MediaFormatTesters" /* 5762 */;
-import MediaFormatParamUtils from "MediaFormatParamUtils" /* 5764 */;
-import noConflictDefault from "noConflict" /* 6482 */;
-import RowGeneratorConstants from "RowGeneratorConstants" /* 8305 */;
-import sanitizeMediaDimension from "sanitizeMediaDimension" /* 8559 */;
-import RowGeneratorUtilsDefault from "RowGeneratorUtils" /* 8560 */;
-import ExplicitMediaUtils from "ExplicitMediaUtils" /* 8580 */;
-import SuspiciousDownloadUtils from "SuspiciousDownloadUtils" /* 8582 */;
-import getDisplayFilenameDefault from "getDisplayFilename" /* 8806 */;
-import MediaPlaybackFacts from "MediaPlaybackFacts" /* 11326 */;
-import PlaintextFilePreviewHelpers from "PlaintextFilePreviewHelpers" /* 11884 */;
+import MediaFormatTesters from "MediaFormatTesters" /* 5764 */;
+import MediaFormatParamUtils from "MediaFormatParamUtils" /* 5766 */;
+import noConflictDefault from "noConflict" /* 6484 */;
+import RowGeneratorConstants from "RowGeneratorConstants" /* 8309 */;
+import sanitizeMediaDimension from "sanitizeMediaDimension" /* 8562 */;
+import RowGeneratorUtilsDefault from "RowGeneratorUtils" /* 8563 */;
+import ExplicitMediaUtils from "ExplicitMediaUtils" /* 8583 */;
+import SuspiciousDownloadUtils from "SuspiciousDownloadUtils" /* 8585 */;
+import getDisplayFilenameDefault from "getDisplayFilename" /* 8809 */;
+import MediaPlaybackFacts from "MediaPlaybackFacts" /* 11330 */;
+import PlaintextFilePreviewHelpers from "PlaintextFilePreviewHelpers" /* 11886 */;
 import size from "module_2" /* 2 */;
 
 const AttachmentType = RowGeneratorConstants.AttachmentType;

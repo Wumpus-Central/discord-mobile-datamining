@@ -1,21 +1,21 @@
-// === Module 8565: transformMessageComponents ===
+// === Module 8568: transformMessageComponents ===
 
-// Module 8565 (transformMessageComponents)
+// Module 8568 (transformMessageComponents)
 import DurationsDefault from "Durations" /* 1088 */;
 import URLUtilsDefault from "URLUtils" /* 1381 */;
-import MediaFormatTesters from "MediaFormatTesters" /* 5762 */;
-import InteractionComponentUtils from "InteractionComponentUtils" /* 6078 */;
-import RowGeneratorUtilsDefault from "RowGeneratorUtils" /* 8560 */;
-import RowGeneratorTypes from "RowGeneratorTypes" /* 8581 */;
+import MediaFormatTesters from "MediaFormatTesters" /* 5764 */;
+import InteractionComponentUtils from "InteractionComponentUtils" /* 6080 */;
+import RowGeneratorUtilsDefault from "RowGeneratorUtils" /* 8563 */;
+import RowGeneratorTypes from "RowGeneratorTypes" /* 8584 */;
 import _objectWithoutProperties from "_objectWithoutProperties" /* 109 */;
-import priv from "priv" /* 1456 */;
+import priv from "priv" /* 1457 */;
 
 const util = tmp4(1112);
 const FlagUtils = tmp4(1406);
-const AgeVerificationUtils = tmp4(5796);
-const MediaTypes = tmp4(6085);
-const sanitizeMediaDimension = tmp4(8559);
-const ExplicitMediaUtils = tmp4(8580);
+const AgeVerificationUtils = tmp4(5798);
+const MediaTypes = tmp4(6087);
+const sanitizeMediaDimension = tmp4(8562);
+const ExplicitMediaUtils = tmp4(8583);
 require = fn;
 function transformToRowGeneratedComponent(message, accessory) {
   _require = message;
@@ -553,8 +553,8 @@ function transformUnfurledMediaItem(media, shouldShowMedia) {
 }
 let closure_3 = ["checkpointData"];
 const processColor = fn(17).processColor;
-const CheckpointVersions = fn(6079).CheckpointVersions;
-let closure_7 = fn(8566).TEXT_DISPLAY_COMPONENT_MARKDOWN_RENDER_OPTIONS;
+const CheckpointVersions = fn(6081).CheckpointVersions;
+let closure_7 = fn(8569).TEXT_DISPLAY_COMPONENT_MARKDOWN_RENDER_OPTIONS;
 let obj = { max: Infinity, maxAge: null, updateAgeOnGet: true };
 obj.maxAge = 15 * DurationsDefault.Millis.MINUTE;
 const importDefaultResult1 = new priv(obj);
@@ -562,7 +562,7 @@ let size = fn(2);
 let result = size.fileFinishedImporting("modules/messages/native/renderer/transformMessageComponents.tsx");
 
 export default function transformMessageComponents(message, arr) {
-  const obj = { type: "textDisplayComponent", parserState: obj3(8476).getInitialParserStateFromMessage(message.message, closure_7) };
+  const obj = { type: "textDisplayComponent", parserState: obj3(8480).getInitialParserStateFromMessage(message.message, closure_7) };
   obj3 = {};
   const merged = Object.assign(message);
   obj3.markdownConfigs = { textDisplayComponent: obj };

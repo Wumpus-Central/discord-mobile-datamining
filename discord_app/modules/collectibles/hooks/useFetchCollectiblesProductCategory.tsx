@@ -3,7 +3,7 @@
 // Module 10206 (useFetchCollectiblesProductCategory)
 import useMaybeFetchCollectiblesCategoriesDefault from "useMaybeFetchCollectiblesCategories" /* 10207 */;
 import _slicedToArray from "module_32" /* 32 */;
-import CollectiblesCategoryStore from "CollectiblesCategoryStore" /* 8240 */;
+import CollectiblesCategoryStore from "CollectiblesCategoryStore" /* 8244 */;
 
 const require = globalThis.__r;
 

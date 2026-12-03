@@ -1,7 +1,7 @@
-// === Module 15294: conjureOverlayApps ===
+// === Module 15342: conjureOverlayApps ===
 
-// Module 15294 (conjureOverlayApps)
-import ConjureProjectTypes from "ConjureProjectTypes" /* 5336 */;
+// Module 15342 (conjureOverlayApps)
+import ConjureProjectTypes from "ConjureProjectTypes" /* 5339 */;
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/conjure/overlay/conjureOverlayApps.tsx");

@@ -1,21 +1,21 @@
-// === Module 14164: UserSettingsVoiceProcessing ===
+// === Module 14203: UserSettingsVoiceProcessing ===
 
-// Module 14164 (UserSettingsVoiceProcessing)
+// Module 14203 (UserSettingsVoiceProcessing)
 import initialize from "initialize" /* 504 */;
 import nativeDefault from "native" /* 575 */;
-import AudioActionCreatorsDefault from "AudioActionCreators" /* 5514 */;
-import UserSettingsVoiceUtils from "UserSettingsVoiceUtils" /* 14165 */;
-import NoiseCancellationUtils from "NoiseCancellationUtils" /* 14166 */;
-import KrispLogoDefault from "KrispLogo" /* 14169 */;
+import AudioActionCreatorsDefault from "AudioActionCreators" /* 5516 */;
+import UserSettingsVoiceUtils from "UserSettingsVoiceUtils" /* 14204 */;
+import NoiseCancellationUtils from "NoiseCancellationUtils" /* 14205 */;
+import KrispLogoDefault from "KrispLogo" /* 14208 */;
 import noop from "module_19" /* 19 */;
-import MediaEngineStore from "MediaEngineStore" /* 2134 */;
+import MediaEngineStore from "MediaEngineStore" /* 2135 */;
 
 const util = EUNgko(1112);
-const Text_Text = EUNgko(5670);
-const TableRadioGroup = EUNgko(6845);
-const TableRadioRow = EUNgko(6848);
-const TableSwitchRow = EUNgko(7610);
-const UserSettingsVoice = EUNgko(14141);
+const Text_Text = EUNgko(5672);
+const TableRadioGroup = EUNgko(6848);
+const TableRadioRow = EUNgko(6851);
+const TableSwitchRow = EUNgko(7613);
+const UserSettingsVoice = EUNgko(14180);
 require = fn;
 class VoiceProcessingOptions {
   constructor() {
@@ -120,7 +120,7 @@ class VoiceProcessingOptions {
 const View = fn(17).View;
 const jsxProd = fn(21);
 ({ jsx: hasOwnProperty, jsxs: closure_6, Fragment: metroImportDefault } = jsxProd);
-const createStyles = fn(5151);
+const createStyles = fn(5154);
 let obj2 = { optionsParentContainer: { marginTop: 12 }, optionsDescriptionContainer: { paddingTop: nativeDefault.space.PX_4, gap: nativeDefault.space.PX_4 }, krisp: { marginStart: -20 } };
 const React5 = createStyles.createStyles(obj2);
 const size = fn(2);

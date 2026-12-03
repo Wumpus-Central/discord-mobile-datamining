@@ -1,14 +1,14 @@
-// === Module 10696: SoundUtils ===
+// === Module 10700: SoundUtils ===
 
-// Module 10696 (SoundUtils)
+// Module 10700 (SoundUtils)
 import LoggerDefault from "Logger" /* 3 */;
-import getSoundsForPackDefault from "getSoundsForPack" /* 10699 */;
-import sound_playback_SoundUtils from "sound_playback/SoundUtils" /* 10700 */;
-import SoundpackStore from "SoundpackStore" /* 10697 */;
-import StreamerModeStore from "StreamerModeStore" /* 5208 */;
+import getSoundsForPackDefault from "getSoundsForPack" /* 10703 */;
+import sound_playback_SoundUtils from "sound_playback/SoundUtils" /* 10704 */;
+import SoundpackStore from "SoundpackStore" /* 10701 */;
+import StreamerModeStore from "StreamerModeStore" /* 5211 */;
 
 require = fn;
-const SoundOutputChannel = fn(5520).SoundOutputChannel;
+const SoundOutputChannel = fn(5522).SoundOutputChannel;
 const logger = new LoggerDefault("SoundUtils");
 const size = fn(2);
 const result = size.fileFinishedImporting("modules/sound_playback/SoundUtils.tsx");

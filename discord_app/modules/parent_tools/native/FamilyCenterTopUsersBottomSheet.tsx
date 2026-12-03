@@ -1,15 +1,15 @@
-// === Module 16578: FamilyCenterTopUsersBottomSheet ===
+// === Module 16635: FamilyCenterTopUsersBottomSheet ===
 
-// Module 16578 (FamilyCenterTopUsersBottomSheet)
+// Module 16635 (FamilyCenterTopUsersBottomSheet)
 import util from "util" /* 1112 */;
 import native from "native" /* 1187 */;
-import _modDef2902 from "module_2902" /* 2902 */;
-import UserUtilsDefault from "UserUtils" /* 5207 */;
-import Text_Text from "Text/Text" /* 5670 */;
-import TableRow from "TableRow" /* 6756 */;
-import TableRowGroup from "TableRowGroup" /* 6847 */;
-import ActionSheet from "ActionSheet" /* 7607 */;
-import FamilyCenterUtils from "FamilyCenterUtils" /* 8299 */;
+import _modDef2903 from "module_2903" /* 2903 */;
+import UserUtilsDefault from "UserUtils" /* 5210 */;
+import Text_Text from "Text/Text" /* 5672 */;
+import TableRow from "TableRow" /* 6759 */;
+import TableRowGroup from "TableRowGroup" /* 6850 */;
+import ActionSheet from "ActionSheet" /* 7610 */;
+import FamilyCenterUtils from "FamilyCenterUtils" /* 8303 */;
 import noop from "module_19" /* 19 */;
 import UserStore from "UserStore" /* 1388 */;
 
@@ -24,14 +24,14 @@ function UserRow(userActivity) {
     const obj2 = { label: null, subLabel: null, icon: null };
     obj2.label = UserUtilsDefault.getName(user);
     obj2.subLabel = topUserOrGuildDescription;
-    const obj4 = { size: native.AvatarSizes.SMALL, user, guildId: "t" };
+    const obj4 = { size: native.AvatarSizes.SMALL, user, guildId: "fileBytes" };
     obj2.icon = React4(native.Avatar, obj4);
     return React4(TableRow.TableRow, obj2);
   }
 }
 const jsxProd = fn(21);
 ({ jsx: closure_4, jsxs: hasOwnProperty } = jsxProd);
-const createStyles = fn(5151);
+const createStyles = fn(5154);
 let closure_6 = createStyles.createStyles({ header: { textAlign: "center" } });
 const size = fn(2);
 const result = size.fileFinishedImporting("modules/parent_tools/native/FamilyCenterTopUsersBottomSheet.tsx");
@@ -41,7 +41,7 @@ export default function FamilyCenterTopUsersBottomSheet(topUserActivities) {
   const obj = { children: null };
   const obj2 = { variant: "body-md/semibold", style: closure_6().header, children: null };
   const intl = util.intl;
-  obj2.children = intl.string(_modDef2902.BxbvS7);
+  obj2.children = intl.string(_modDef2903.BxbvS7);
   items = [React4(Text_Text.Text, obj2), ];
   const tmp = closure_6();
   items[1] = React4(TableRowGroup.TableRowGroup, { hasIcons: true, children: topUserActivities.map((userActivity) => closure_1_4(UserRow, { userActivity }, userActivity.user_id)) });

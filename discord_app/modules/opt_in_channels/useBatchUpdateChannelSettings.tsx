@@ -2,10 +2,10 @@
 
 // Module 11686 (useBatchUpdateChannelSettings)
 import DispatcherDefault from "Dispatcher" /* 572 */;
-import OptInChannelsActionCreators from "OptInChannelsActionCreators" /* 7514 */;
+import OptInChannelsActionCreators from "OptInChannelsActionCreators" /* 7517 */;
 import noop from "module_19" /* 19 */;
-import CategoryCollapseStore from "CategoryCollapseStore" /* 7518 */;
-import UserGuildSettingsStore from "UserGuildSettingsStore" /* 6006 */;
+import CategoryCollapseStore from "CategoryCollapseStore" /* 7521 */;
+import UserGuildSettingsStore from "UserGuildSettingsStore" /* 6008 */;
 
 const require = globalThis.__r;
 
@@ -65,7 +65,7 @@ export default function useBatchUpdateChannelSettings(guildId) {
           const tmp8Result3 = guildId(11684);
         }
       } else {
-        const tmp8Result4 = guildId(7514);
+        const tmp8Result4 = guildId(7517);
         const obj5 = { section: constants.CHANNEL_BROWSER };
         const result2 = tmp8Result4.updateOptInChannelsImmediate(guildId, channelId, !isChannelOptedInResult, obj5);
       }

@@ -2,7 +2,7 @@
 
 // Module 10521 (SettingsIcon)
 import nativeDefault from "native" /* 575 */;
-import BaseIconImage from "BaseIconImage" /* 5863 */;
+import BaseIconImage from "BaseIconImage" /* 5865 */;
 import _mod10522 from "module_10522" /* 10522 */;
 import noop from "module_19" /* 19 */;
 

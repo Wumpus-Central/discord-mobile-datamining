@@ -1,11 +1,11 @@
-// === Module 20037: AppStoreConsentReinstatement ===
+// === Module 20407: AppStoreConsentReinstatement ===
 
-// Module 20037 (AppStoreConsentReinstatement)
+// Module 20407 (AppStoreConsentReinstatement)
 import LoggerDefault from "Logger" /* 3 */;
-import AppStoreAgeSignalReport from "AppStoreAgeSignalReport" /* 8117 */;
-import AppStoreConsentReinstateEndpointExperiment from "AppStoreConsentReinstateEndpointExperiment" /* 8122 */;
+import AppStoreAgeSignalReport from "AppStoreAgeSignalReport" /* 8121 */;
+import AppStoreConsentReinstateEndpointExperiment from "AppStoreConsentReinstateEndpointExperiment" /* 8126 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
-import RegionalFeatureConfigStore from "RegionalFeatureConfigStore" /* 5797 */;
+import RegionalFeatureConfigStore from "RegionalFeatureConfigStore" /* 5799 */;
 import UserStore from "UserStore" /* 1388 */;
 
 require = fn;
@@ -90,7 +90,7 @@ let closure_9 = async function _settleAppStoreConsentReinstatement() {
       let obj2 = { value, done: true };
       return obj2;
     } else {
-      return { value: "JSON", done: "JSON" };
+      return { value: "JSON", done: null };
     }
   } else {
     try {
@@ -165,7 +165,7 @@ let closure_9 = async function _settleAppStoreConsentReinstatement() {
                                             const obj2 = { value, done: true };
                                             return obj2;
                                           } else {
-                                            return { value: "JSON", done: "JSON" };
+                                            return { value: "JSON", done: null };
                                           }
                                         } else {
                                           try {
@@ -218,7 +218,7 @@ let closure_9 = async function _settleAppStoreConsentReinstatement() {
                                                 return obj;
                                               }
                                               c3 = 3;
-                                              return { value: "JSON", done: "JSON" };
+                                              return { value: "JSON", done: null };
                                             }
                                           } catch (tmp15) {
                                             c3 = tmp;
@@ -353,7 +353,7 @@ export function beginAppStoreConsentReinstatement() {
                   let obj2 = { value, done: true };
                   return obj2;
                 } else {
-                  return { value: "JSON", done: "JSON" };
+                  return { value: "JSON", done: null };
                 }
               } else {
                 try {
@@ -384,7 +384,7 @@ export function beginAppStoreConsentReinstatement() {
                                       const obj2 = { value, done: true };
                                       return obj2;
                                     } else {
-                                      return { value: "JSON", done: "JSON" };
+                                      return { value: "JSON", done: null };
                                     }
                                   } else {
                                     try {
@@ -406,10 +406,10 @@ export function beginAppStoreConsentReinstatement() {
                                             if (obj9.isAppStoreAgeSignalColdLaunch()) {
                                               c2 = 1;
                                               c3 = 1;
-                                              const obj4 = { value: closure_2_0(8129).getAppStoreConsentReinstatementProof(), done: false };
+                                              const obj4 = { value: closure_2_0(8133).getAppStoreConsentReinstatementProof(), done: false };
                                               return obj4;
                                             }
-                                            obj9 = closure_2_0(8117);
+                                            obj9 = closure_2_0(8121);
                                           }
                                         }
                                       } else if (1 === tmp5) {
@@ -426,7 +426,7 @@ export function beginAppStoreConsentReinstatement() {
                                             if (closure_2_7(c2)) {
                                               c2 = 2;
                                               c3 = 1;
-                                              const obj7 = { value: closure_2_0(8130).reinstateAppStoreConsent(closure_128_0), done: false };
+                                              const obj7 = { value: closure_2_0(8134).reinstateAppStoreConsent(closure_128_0), done: false };
                                               return obj7;
                                             }
                                           } else {

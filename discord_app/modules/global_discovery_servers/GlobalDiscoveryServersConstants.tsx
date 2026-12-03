@@ -1,6 +1,6 @@
-// === Module 9137: GlobalDiscoveryServersConstants ===
+// === Module 9140: GlobalDiscoveryServersConstants ===
 
-// Module 9137 (GlobalDiscoveryServersConstants)
+// Module 9140 (GlobalDiscoveryServersConstants)
 import DurationsDefault from "Durations" /* 1088 */;
 import util from "util" /* 1112 */;
 

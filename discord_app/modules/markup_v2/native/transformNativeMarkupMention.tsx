@@ -1,11 +1,11 @@
-// === Module 8487: transformNativeMarkupMention ===
+// === Module 8491: transformNativeMarkupMention ===
 
-// Module 8487 (transformNativeMarkupMention)
-import MarkupTypes from "MarkupTypes" /* 5704 */;
-import MarkupRules from "MarkupRules" /* 6630 */;
-import MarkupChannelMentionRule from "MarkupChannelMentionRule" /* 6638 */;
-import PlatformMarkupRules from "PlatformMarkupRules" /* 6654 */;
-import StaticMentionRoutes from "StaticMentionRoutes" /* 8488 */;
+// Module 8491 (transformNativeMarkupMention)
+import MarkupTypes from "MarkupTypes" /* 5706 */;
+import MarkupRules from "MarkupRules" /* 6632 */;
+import MarkupChannelMentionRule from "MarkupChannelMentionRule" /* 6640 */;
+import PlatformMarkupRules from "PlatformMarkupRules" /* 6657 */;
+import StaticMentionRoutes from "StaticMentionRoutes" /* 8492 */;
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/markup_v2/native/transformNativeMarkupMention.tsx");
@@ -21,15 +21,15 @@ export function transformNativeMention(value, allowGameMentions) {
   const type = value.type;
   if ("user" === type) {
     const str1 = value.value.toString();
-    const obj5 = { fullMatch: null, id: null, everyoneOrHere: "t" };
+    const obj5 = { fullMatch: null, id: null, everyoneOrHere: "fileBytes" };
     const _HermesInternal2 = HermesInternal;
     obj5.fullMatch = "<@" + str1 + ">";
     obj5.id = str1;
     return MarkupRules.hydrateUserMention(obj5, allowGameMentions);
   } else if ("everyone" === type) {
-    return MarkupRules.hydrateUserMention({ fullMatch: "@everyone", id: "backgroundColor", everyoneOrHere: null }, allowGameMentions);
+    return MarkupRules.hydrateUserMention({ fullMatch: "@everyone", id: "assign", everyoneOrHere: -197066751 }, allowGameMentions);
   } else if ("here" === type) {
-    return MarkupRules.hydrateUserMention({ fullMatch: "@here", id: "backgroundColor", everyoneOrHere: null }, allowGameMentions);
+    return MarkupRules.hydrateUserMention({ fullMatch: "@here", id: "assign", everyoneOrHere: 289472513 }, allowGameMentions);
   } else if ("role" === type) {
     return MarkupRules.hydrateRoleMention(value.value.toString(), allowGameMentions);
   } else if ("game" === type) {

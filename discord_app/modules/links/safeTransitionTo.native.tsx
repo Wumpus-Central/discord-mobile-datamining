@@ -1,12 +1,12 @@
-// === Module 7632: safeTransitionTo ===
+// === Module 7635: safeTransitionTo ===
 
-// Module 7632 (safeTransitionTo)
+// Module 7635 (safeTransitionTo)
 import router_utils from "router_utils" /* 1098 */;
-import LinkUtils from "LinkUtils" /* 5714 */;
-import DiceRollActionCreators from "DiceRollActionCreators" /* 7633 */;
-import isAccessibleChannelOrThreadPathDefault from "isAccessibleChannelOrThreadPath" /* 7634 */;
+import LinkUtils from "LinkUtils" /* 5716 */;
+import DiceRollActionCreators from "DiceRollActionCreators" /* 7636 */;
+import isAccessibleChannelOrThreadPathDefault from "isAccessibleChannelOrThreadPath" /* 7637 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
-import GuildStore from "GuildStore" /* 5022 */;
+import GuildStore from "GuildStore" /* 5025 */;
 
 require = fn;
 let closure_6 = async function _safeTransitionTo(arg0) {
@@ -20,7 +20,7 @@ let closure_6 = async function _safeTransitionTo(arg0) {
       const obj3 = { value, done: true };
       return obj3;
     } else {
-      return { value: "JSON", done: "JSON" };
+      return { value: "JSON", done: null };
     }
   } else {
     try {
@@ -141,7 +141,7 @@ let closure_6 = async function _safeTransitionTo(arg0) {
       }
       closure_2 = closure_131_2;
       if (closure_131_2 == null) {
-        closure_2 = { guildId: "isArray" };
+        closure_2 = { guildId: "raw" };
       }
       c5 = 2;
       c6 = 1;

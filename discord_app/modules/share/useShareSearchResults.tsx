@@ -1,16 +1,16 @@
-// === Module 13604: useShareSearchResults ===
+// === Module 13600: useShareSearchResults ===
 
-// Module 13604 (useShareSearchResults)
-import formatResultsDefault from "formatResults" /* 8913 */;
-import QuickSwitcherActionCreators from "QuickSwitcherActionCreators" /* 13605 */;
+// Module 13600 (useShareSearchResults)
+import formatResultsDefault from "formatResults" /* 8916 */;
+import QuickSwitcherActionCreators from "QuickSwitcherActionCreators" /* 13601 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
-import GatewayConnectionStore from "GatewayConnectionStore" /* 5724 */;
+import GatewayConnectionStore from "GatewayConnectionStore" /* 5726 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
-import FrecencyStore from "FrecencyStore" /* 6073 */;
+import FrecencyStore from "FrecencyStore" /* 6075 */;
 
 require = fn;
-const ALLOWED_TYPES = fn(8929).ALLOWED_TYPES;
+const ALLOWED_TYPES = fn(8932).ALLOWED_TYPES;
 const size = fn(2);
 const result = size.fileFinishedImporting("modules/share/useShareSearchResults.tsx");
 

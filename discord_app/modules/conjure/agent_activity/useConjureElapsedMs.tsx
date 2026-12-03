@@ -1,6 +1,6 @@
-// === Module 19028: useConjureElapsedMs ===
+// === Module 19397: useConjureElapsedMs ===
 
-// Module 19028 (useConjureElapsedMs)
+// Module 19397 (useConjureElapsedMs)
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
 

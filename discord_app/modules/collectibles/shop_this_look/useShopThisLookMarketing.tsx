@@ -1,9 +1,9 @@
-// === Module 15403: useShopThisLookMarketing ===
+// === Module 15451: useShopThisLookMarketing ===
 
-// Module 15403 (useShopThisLookMarketing)
-import dismissible_content from "dismissible_content" /* 4984 */;
-import useSelectedDismissibleContent from "useSelectedDismissibleContent" /* 9606 */;
-import useMaybeFetchEquippedCollectibleProducts from "useMaybeFetchEquippedCollectibleProducts" /* 15383 */;
+// Module 15451 (useShopThisLookMarketing)
+import dismissible_content from "dismissible_content" /* 4987 */;
+import useSelectedDismissibleContent from "useSelectedDismissibleContent" /* 9608 */;
+import useMaybeFetchEquippedCollectibleProducts from "useMaybeFetchEquippedCollectibleProducts" /* 13719 */;
 import _slicedToArray from "module_32" /* 32 */;
 
 require = fn;

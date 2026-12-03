@@ -1,8 +1,8 @@
-// === Module 14765: UserApplicationIdentityActionCreators ===
+// === Module 14808: UserApplicationIdentityActionCreators ===
 
-// Module 14765 (UserApplicationIdentityActionCreators)
+// Module 14808 (UserApplicationIdentityActionCreators)
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
-import UserApplicationIdentityStore from "UserApplicationIdentityStore" /* 14764 */;
+import UserApplicationIdentityStore from "UserApplicationIdentityStore" /* 14807 */;
 
 const require = fn;
 const Constants = fn(1071);
@@ -22,7 +22,7 @@ let obj = {
           const obj2 = { value, done: true };
           return obj2;
         } else {
-          return { value: "JSON", done: "JSON" };
+          return { value: "JSON", done: null };
         }
       } else {
         try {
@@ -69,7 +69,7 @@ let obj = {
             signal(tmp24[3]).dispatch(obj10);
             c3 = 0;
             c5 = 3;
-            return { value: "JSON", done: "JSON" };
+            return { value: "JSON", done: null };
           }
         } catch (tmp24) {
           if (tmp4 === c3) {
@@ -97,7 +97,7 @@ let obj = {
           const obj2 = { value, done: true };
           return obj2;
         } else {
-          return { value: "JSON", done: "JSON" };
+          return { value: "JSON", done: null };
         }
       } else {
         try {
@@ -127,7 +127,7 @@ let obj = {
             return obj;
           } else {
             v3 = 3;
-            return { value: "JSON", done: "JSON" };
+            return { value: "JSON", done: null };
           }
         } catch (tmp11) {
           v3 = tmp;

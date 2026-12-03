@@ -1,14 +1,14 @@
-// === Module 6572: Spellchecker ===
+// === Module 6574: Spellchecker ===
 
-// Module 6572 (Spellchecker)
+// Module 6574 (Spellchecker)
 import LoggerDefault from "Logger" /* 3 */;
-import DOMUtils from "DOMUtils" /* 2158 */;
-import fallbackLocalesDefault from "fallbackLocales" /* 6573 */;
-import _mod6574 from "module_6574" /* 6574 */;
+import DOMUtils from "DOMUtils" /* 2159 */;
+import fallbackLocalesDefault from "fallbackLocales" /* 6575 */;
+import _mod6576 from "module_6576" /* 6576 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import _slicedToArray from "module_32" /* 32 */;
-import LocaleStore from "LocaleStore" /* 2191 */;
-import DiscordNative from "DiscordNative" /* 4962 */;
+import LocaleStore from "LocaleStore" /* 2192 */;
+import DiscordNative from "DiscordNative" /* 4965 */;
 import apply from "apply" /* 12 */;
 
 require = fn;
@@ -59,7 +59,7 @@ class Spellchecker {
       if (str2 == null) {
         str2 = str;
       }
-      obj = _mod6574;
+      obj = _mod6576;
       const parsed = obj.parse(str2.replace(/[_-]/g, "-"));
       if (null != parsed) {
         if (null != parsed.langtag.language) {
@@ -226,7 +226,7 @@ prototype["applyLanguages"] = function applyLanguages(locale) {
     if (str2 == null) {
       str2 = str;
     }
-    const parsed = _mod6574.parse(str2.replace(/[_-]/g, "-"));
+    const parsed = _mod6576.parse(str2.replace(/[_-]/g, "-"));
     if (null != parsed) {
       if (null != parsed.langtag.language) {
         if (null != parsed.langtag.region) {

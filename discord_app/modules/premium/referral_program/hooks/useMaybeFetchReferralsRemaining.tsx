@@ -1,9 +1,9 @@
-// === Module 8507: useMaybeFetchReferralsRemaining ===
+// === Module 8511: useMaybeFetchReferralsRemaining ===
 
-// Module 8507 (useMaybeFetchReferralsRemaining)
+// Module 8511 (useMaybeFetchReferralsRemaining)
 import noop from "module_19" /* 19 */;
 import UserStore from "UserStore" /* 1388 */;
-import ReferralTrialStore from "ReferralTrialStore" /* 5965 */;
+import ReferralTrialStore from "ReferralTrialStore" /* 5967 */;
 
 const require = fn;
 const size = fn(2);
@@ -17,10 +17,10 @@ export function useMaybeFetchReferralsRemaining() {
   items = [UserStore];
   const stateFromStores = flag(504).useStateFromStores(items, () => currentUser.getCurrentUser());
   const obj = flag(504);
-  const hasDiscountApplied = flag(8508).useHasDiscountApplied();
-  const obj3 = flag(8508);
+  const hasDiscountApplied = flag(8512).useHasDiscountApplied();
+  const obj3 = flag(8512);
   let verified;
-  const hasActiveTrial = flag(8509).useHasActiveTrial();
+  const hasActiveTrial = flag(8513).useHasActiveTrial();
   if (stateFromStores != null) {
     verified = stateFromStores.verified;
   }

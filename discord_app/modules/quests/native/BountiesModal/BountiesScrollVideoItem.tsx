@@ -1,15 +1,15 @@
-// === Module 16706: BountiesScrollVideoItem ===
+// === Module 16763: BountiesScrollVideoItem ===
 
-// Module 16706 (BountiesScrollVideoItem)
-import QuestContent from "QuestContent" /* 6017 */;
-import AdCreativeType from "AdCreativeType" /* 6019 */;
-import QuestContentImpressionTracker from "QuestContentImpressionTracker" /* 14282 */;
-import AdsVideoTypes from "AdsVideoTypes" /* 16707 */;
+// Module 16763 (BountiesScrollVideoItem)
+import QuestContent from "QuestContent" /* 6019 */;
+import AdCreativeType from "AdCreativeType" /* 6021 */;
+import QuestContentImpressionTracker from "QuestContentImpressionTracker" /* 14321 */;
+import AdsVideoTypes from "AdsVideoTypes" /* 16764 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
-import VirtualCurrencyStore from "VirtualCurrencyStore" /* 9442 */;
-import BountyStore from "BountyStore" /* 9623 */;
+import VirtualCurrencyStore from "VirtualCurrencyStore" /* 9445 */;
+import BountyStore from "BountyStore" /* 9625 */;
 
 require = fn;
 function BountiesScrollVideoItemInner(bounty) {
@@ -124,7 +124,7 @@ function BountiesScrollVideoItemInner(bounty) {
         const obj4 = { value, done: true };
         return obj4;
       } else {
-        return { value: "JSON", done: "JSON" };
+        return { value: "JSON", done: null };
       }
     } else {
       try {
@@ -179,7 +179,7 @@ function BountiesScrollVideoItemInner(bounty) {
             });
           }
           c5 = 3;
-          return { value: "JSON", done: "JSON" };
+          return { value: "JSON", done: null };
         }
       } catch (tmp27) {
         if (tmp4 === c3) {
@@ -278,7 +278,7 @@ function BountiesScrollVideoItemInner(bounty) {
   return handleVideoProgressAnalytics(closure_6, obj6);
 }
 const View = fn(17).View;
-const BOUNTY_ORB_AMOUNT = fn(6012).BOUNTY_ORB_AMOUNT;
+const BOUNTY_ORB_AMOUNT = fn(6014).BOUNTY_ORB_AMOUNT;
 const jsx = fn(21).jsx;
 let size = fn(2);
 let result = size.fileFinishedImporting("modules/quests/native/BountiesModal/BountiesScrollVideoItem.tsx");
@@ -310,10 +310,10 @@ export function BountiesScrollVideoItem(bounty) {
   if (flag4 === undefined) {
     flag4 = false;
   }
-  return flag3(bounty(14282).BillableAdPlacementImpressionTrackerNative, {
+  return flag3(bounty(14321).BillableAdPlacementImpressionTrackerNative, {
     adContentId: bounty.id,
-    adCreativeType: bounty(6019).AdCreativeType.BOUNTY,
-    questContent: bounty(6017).QuestContent.VIDEO_MODAL_MOBILE,
+    adCreativeType: bounty(6021).AdCreativeType.BOUNTY,
+    questContent: bounty(6019).QuestContent.VIDEO_MODAL_MOBILE,
     sourceQuestContent,
     overrideVisibility: isActive,
     children() {

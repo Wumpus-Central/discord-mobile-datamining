@@ -1,7 +1,7 @@
-// === Module 18825: conjureQueuedMessage ===
+// === Module 19194: conjureQueuedMessage ===
 
-// Module 18825 (conjureQueuedMessage)
-import conjureChatConnection from "conjureChatConnection" /* 7775 */;
+// Module 19194 (conjureQueuedMessage)
+import conjureChatConnection from "conjureChatConnection" /* 7780 */;
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/conjure/chat/conjureQueuedMessage.tsx");

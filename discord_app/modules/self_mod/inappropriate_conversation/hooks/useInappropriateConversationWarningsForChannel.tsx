@@ -1,6 +1,6 @@
-// === Module 11468: useInappropriateConversationWarningsForChannel ===
+// === Module 11472: useInappropriateConversationWarningsForChannel ===
 
-// Module 11468 (useInappropriateConversationWarningsForChannel)
+// Module 11472 (useInappropriateConversationWarningsForChannel)
 import ChannelSafetyWarningsStore from "ChannelSafetyWarningsStore" /* 10455 */;
 
 const require = globalThis.__r;

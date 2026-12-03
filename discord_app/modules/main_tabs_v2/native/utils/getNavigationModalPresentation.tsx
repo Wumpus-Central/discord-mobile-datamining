@@ -1,10 +1,10 @@
 // === Module 10475: getNavigationModalPresentation ===
 
 // Module 10475 (getNavigationModalPresentation)
-import useWindowDimensions from "useWindowDimensions" /* 1497 */;
-import DeviceUtils from "DeviceUtils" /* 5108 */;
-import useIsWindowLarge from "useIsWindowLarge" /* 7225 */;
-import DeviceOrientation from "DeviceOrientation" /* 8868 */;
+import useWindowDimensions from "useWindowDimensions" /* 1498 */;
+import DeviceUtils from "DeviceUtils" /* 5111 */;
+import useIsWindowLarge from "useIsWindowLarge" /* 7228 */;
+import DeviceOrientation from "DeviceOrientation" /* 8871 */;
 import PlatformUtils_mod from "PlatformUtils" /* 1380 */;
 import size from "module_2" /* 2 */;
 

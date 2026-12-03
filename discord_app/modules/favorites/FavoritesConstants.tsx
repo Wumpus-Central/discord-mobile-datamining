@@ -1,7 +1,7 @@
-// === Module 5013: FavoritesConstants ===
+// === Module 5016: FavoritesConstants ===
 
-// Module 5013 (FavoritesConstants)
-import GuildRecordUtils from "GuildRecordUtils" /* 5014 */;
+// Module 5016 (FavoritesConstants)
+import GuildRecordUtils from "GuildRecordUtils" /* 5017 */;
 import size from "module_2" /* 2 */;
 
 const obj = { id: "373", name: "Favorites", description: "The place for all your favorite channels!", joinedAt: new Date(), maxMembers: 500000 };

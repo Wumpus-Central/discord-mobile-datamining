@@ -1,16 +1,16 @@
-// === Module 8328: ChannelConversationsStore ===
+// === Module 8332: ChannelConversationsStore ===
 
-// Module 8328 (ChannelConversationsStore)
+// Module 8332 (ChannelConversationsStore)
 import SnowflakeUtilsDefault from "SnowflakeUtils" /* 11 */;
 import initializeDefault from "initialize" /* 504 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
-import privDefault from "priv" /* 1456 */;
-import MessageRecordUtils from "MessageRecordUtils" /* 6076 */;
-import ConversationMessageCacheUtils from "ConversationMessageCacheUtils" /* 8329 */;
+import privDefault from "priv" /* 1457 */;
+import MessageRecordUtils from "MessageRecordUtils" /* 6078 */;
+import ConversationMessageCacheUtils from "ConversationMessageCacheUtils" /* 8333 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
-import ChannelStore from "ChannelStore" /* 5000 */;
-import RelationshipStore from "RelationshipStore" /* 5093 */;
-import SelectedChannelStore from "SelectedChannelStore" /* 5054 */;
+import ChannelStore from "ChannelStore" /* 5003 */;
+import RelationshipStore from "RelationshipStore" /* 5096 */;
+import SelectedChannelStore from "SelectedChannelStore" /* 5057 */;
 import UserStore from "UserStore" /* 1388 */;
 
 require = fn;
@@ -162,7 +162,7 @@ function evictChannel(arg0) {
   }
   return hasItem;
 }
-const ConversationConstants = fn(5715);
+const ConversationConstants = fn(5717);
 ({ CONVERSATION_COLORS: closure_8, CONVERSATION_FEEDBACK_RATINGS_CACHE_MAX: closure_9, MAX_CONVERSATIONS_PER_CHANNEL: closure_10, MAX_CHANNELS_WITH_CONVERSATIONS } = ConversationConstants);
 const navigation = new privDefault({
   max: MAX_CHANNELS_WITH_CONVERSATIONS,
@@ -461,7 +461,7 @@ const channelConversationsStore = new ChannelConversationsStore(DispatcherDefaul
     ({ channelId, rawConversations, direction, anchor, isJump, fullyHydrated, selectedConversationId } = requestKey);
     set = undefined;
     if (removePendingListFetch(channelId, requestKey.requestKey)) {
-      const mapped = rawConversations.map(set(8330).mapConversation);
+      const mapped = rawConversations.map(set(8334).mapConversation);
       const found = mapped.filter(set(1256).isNotNullish);
       const peekResult = navigation.peek(channelId);
       if (isJump) {

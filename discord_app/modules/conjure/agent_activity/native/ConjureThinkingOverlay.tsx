@@ -1,12 +1,12 @@
-// === Module 19021: ConjureThinkingOverlay ===
+// === Module 19390: ConjureThinkingOverlay ===
 
-// Module 19021 (ConjureThinkingOverlay)
+// Module 19390 (ConjureThinkingOverlay)
 import nativeDefault from "native" /* 575 */;
-import _modDef4353 from "module_4353" /* 4353 */;
-import ConjureNativeMarkdownDefault from "ConjureNativeMarkdown" /* 18773 */;
-import conjureThinkingTail from "conjureThinkingTail" /* 19022 */;
+import _modDef4356 from "module_4356" /* 4356 */;
+import ConjureNativeMarkdownDefault from "ConjureNativeMarkdown" /* 19142 */;
+import conjureThinkingTail from "conjureThinkingTail" /* 19391 */;
 import noop from "module_19" /* 19 */;
-import ConjureChatStore from "ConjureChatStore" /* 7707 */;
+import ConjureChatStore from "ConjureChatStore" /* 7710 */;
 
 require = fn;
 function ThinkingScroll(arg0) {
@@ -57,7 +57,7 @@ get_ActivityIndicator = fn(17);
 ({ ScrollView: closure_4, View: hasOwnProperty } = get_ActivityIndicator);
 const jsxProd = fn(21);
 ({ jsx: metroImportDefault, jsxs: closure_8 } = jsxProd);
-const createStyles = fn(5151);
+const createStyles = fn(5154);
 let obj2 = { root: null, opaque: null, body: null, header: null, panel: null };
 const rect = { position: "absolute", top: nativeDefault.space.PX_8, left: nativeDefault.space.PX_8, right: nativeDefault.space.PX_8 };
 obj2.root = rect;
@@ -89,17 +89,17 @@ export default function ConjureThinkingOverlay(projectId) {
   if (tmp5) {
     tmp5 = "end" !== stateFromStores.phase;
   }
-  const text = projectId(18775).useConjureRevealedText(str, { streaming: tmp5 }).text;
+  const text = projectId(19144).useConjureRevealedText(str, { streaming: tmp5 }).text;
   const obj3 = { style: tmp.root, children: null };
   const obj4 = { style: tmp.opaque, children: null };
   const obj5 = { style: tmp.body, children: null };
   const obj6 = { style: tmp.header, children: null };
-  const obj2 = projectId(18775);
-  const items2 = [closure_7(projectId(10926).LightbulbIcon, { size: "xs", color: nativeDefault.colors.TEXT_BRAND }), ];
+  const obj2 = projectId(19144);
+  const items2 = [closure_7(projectId(10930).LightbulbIcon, { size: "xs", color: nativeDefault.colors.TEXT_BRAND }), ];
   const obj8 = { variant: "body-sm/semibold", color: "text-strong", children: null };
   const intl = tmp2(1112).intl;
-  obj8.children = intl.string(_modDef4353.XXYIeI);
-  items2[1] = closure_7(projectId(5670).Text, obj8);
+  obj8.children = intl.string(_modDef4356.XXYIeI);
+  items2[1] = closure_7(projectId(5672).Text, obj8);
   obj6.children = items2;
   const items3 = [closure_8(closure_5, obj6), ];
   if ("" !== text) {
@@ -108,13 +108,13 @@ export default function ConjureThinkingOverlay(projectId) {
   } else {
     const obj10 = { variant: "body-sm/normal", color: "text-muted", children: null };
     const intl2 = tmp2(1112).intl;
-    obj10.children = intl2.string(_modDef4353.LfoD6c);
-    tmp6Result = closure_7(tmp2(5670).Text, obj10);
+    obj10.children = intl2.string(_modDef4356.LfoD6c);
+    tmp6Result = closure_7(tmp2(5672).Text, obj10);
   }
   const obj7 = { size: "xs", color: nativeDefault.colors.TEXT_BRAND };
   items3[1] = tmp6Result;
   obj5.children = items3;
-  obj4.children = closure_7(projectId(6758).Card, { variant: "primary", shadow: "high", children: closure_8(closure_5, obj5) });
+  obj4.children = closure_7(projectId(6761).Card, { variant: "primary", shadow: "high", children: closure_8(closure_5, obj5) });
   obj3.children = closure_7(closure_5, obj4);
   return closure_7(closure_5, obj3);
 };

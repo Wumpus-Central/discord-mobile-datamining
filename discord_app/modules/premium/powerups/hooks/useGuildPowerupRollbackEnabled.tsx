@@ -1,8 +1,8 @@
-// === Module 13246: useGuildPowerupRollbackEnabled ===
+// === Module 13241: useGuildPowerupRollbackEnabled ===
 
-// Module 13246 (useGuildPowerupRollbackEnabled)
-import Powerups from "Powerups" /* 8334 */;
-import ServerThemeExperiment from "ServerThemeExperiment" /* 13247 */;
+// Module 13241 (useGuildPowerupRollbackEnabled)
+import Powerups from "Powerups" /* 8338 */;
+import ServerThemeExperiment from "ServerThemeExperiment" /* 13242 */;
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/premium/powerups/hooks/useGuildPowerupRollbackEnabled.tsx");

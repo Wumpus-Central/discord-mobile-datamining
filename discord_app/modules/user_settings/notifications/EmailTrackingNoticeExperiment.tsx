@@ -1,7 +1,7 @@
-// === Module 17293: EmailTrackingNoticeExperiment ===
+// === Module 17350: EmailTrackingNoticeExperiment ===
 
-// Module 17293 (EmailTrackingNoticeExperiment)
-import ApexExperiment from "ApexExperiment" /* 1452 */;
+// Module 17350 (EmailTrackingNoticeExperiment)
+import ApexExperiment from "ApexExperiment" /* 1453 */;
 import size from "module_2" /* 2 */;
 
 const obj = { kind: "user", name: "2026-09-update-email-settings-copy-subtext", defaultConfig: { enabled: false }, variations: null };

@@ -1,13 +1,13 @@
 // === Module 10495: guild_instant_invites/InstantInviteUtils ===
 
 // Module 10495 (guild_instant_invites/InstantInviteUtils)
-import ToastUtils from "ToastUtils" /* 5858 */;
-import ClipboardUtils from "ClipboardUtils" /* 7599 */;
+import ToastUtils from "ToastUtils" /* 5860 */;
+import ClipboardUtils from "ClipboardUtils" /* 7602 */;
 import _modDef10496 from "module_10496" /* 10496 */;
 import getInviteURLDefault from "getInviteURL" /* 10498 */;
 import instant_invite_InstantInviteUtils from "instant_invite/InstantInviteUtils" /* 10499 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
-import ChannelStore from "ChannelStore" /* 5000 */;
+import ChannelStore from "ChannelStore" /* 5003 */;
 import UserStore from "UserStore" /* 1388 */;
 
 require = fn;

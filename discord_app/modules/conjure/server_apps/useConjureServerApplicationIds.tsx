@@ -1,10 +1,10 @@
-// === Module 20188: useConjureServerApplicationIds ===
+// === Module 20558: useConjureServerApplicationIds ===
 
-// Module 20188 (useConjureServerApplicationIds)
-import ConjureGuildExperiment from "ConjureGuildExperiment" /* 7636 */;
-import prefetchConjureApplicationDefault from "prefetchConjureApplication" /* 11555 */;
+// Module 20558 (useConjureServerApplicationIds)
+import ConjureGuildExperiment from "ConjureGuildExperiment" /* 7639 */;
+import prefetchConjureApplicationDefault from "prefetchConjureApplication" /* 11557 */;
 import noop from "module_19" /* 19 */;
-import ApplicationStore from "ApplicationStore" /* 2167 */;
+import ApplicationStore from "ApplicationStore" /* 2168 */;
 
 const require = globalThis.__r;
 

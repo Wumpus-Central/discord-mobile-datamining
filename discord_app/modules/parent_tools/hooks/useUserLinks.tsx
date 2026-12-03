@@ -1,15 +1,16 @@
-// === Module 8234: useUserLinks ===
+// === Module 8238: useUserLinks ===
 
-// Module 8234 (useUserLinks)
+// Module 8238 (useUserLinks)
 import useStateFromStores from "useStateFromStores" /* 563 */;
+import useIsInAdultAgeGroupDefault from "useIsInAdultAgeGroup" /* 8301 */;
 import noop from "module_19" /* 19 */;
 import UserStore from "UserStore" /* 1388 */;
-import FamilyCenterStore from "FamilyCenterStore" /* 8235 */;
+import FamilyCenterStore from "FamilyCenterStore" /* 8239 */;
 
 const require = globalThis.__r;
 
 require = fn;
-const FamilyCenterConstants = fn(8236);
+const FamilyCenterConstants = fn(8240);
 ({ ACCEPTED_LINK_REQUEST_TIMESTAMP_FORMATTER: closure_6, FAMILY_CENTER_REQUEST_QR_CODE_URL: metroImportDefault, MAX_PARENT_TO_TEEN_ACTIVE_CONNECTIONS: closure_8, MAX_TEEN_TO_PARENT_ACTIVE_CONNECTIONS: closure_9, PENDING_LINK_REQUEST_TIMESTAMP_FORMATTER: closure_10, UserLinkStatus: closure_11, UserLinkType: closure_12 } = FamilyCenterConstants);
 const size = fn(2);
 let result = size.fileFinishedImporting("modules/parent_tools/hooks/useUserLinks.tsx");
@@ -176,6 +177,24 @@ export function useHasActiveParentLinks() {
     });
   }, items1);
 }
+export function useHasActiveTeenLinks() {
+  items = [FamilyCenterStore];
+  stateFromStores = stateFromStores(563).useStateFromStores(items, () => linkedUsers.getLinkedUsers());
+  const items1 = [stateFromStores];
+  return noop.useMemo(() => {
+    const values = Object.values(stateFromStores);
+    return values.some((link_status) => {
+      let tmp = null != link_status;
+      if (tmp) {
+        tmp = link_status.link_status === constants.ACTIVE;
+      }
+      if (tmp) {
+        tmp = link_status.link_type === constants2.CHILD;
+      }
+      return tmp;
+    });
+  }, items1);
+}
 export function useUserQRLinkUrl() {
   items = [FamilyCenterStore];
   const stateFromStores = useStateFromStores.useStateFromStores(items, () => linkCode.getLinkCode());
@@ -191,29 +210,38 @@ export function useUserQRLinkUrl() {
   return tmp3;
 }
 export function useHasMaxConnections() {
-  const ACTIVE = constants.ACTIVE;
   let stateFromStores;
-  const tmp = stateFromStores(8297)();
+  let tmp = useIsInAdultAgeGroupDefault();
   items = [FamilyCenterStore];
-  stateFromStores = ACTIVE(563).useStateFromStores(items, () => linkedUsers.getLinkedUsers());
-  const items1 = [stateFromStores, ACTIVE];
-  return noop.useMemo(() => {
+  stateFromStores = stateFromStores(563).useStateFromStores(items, () => linkedUsers.getLinkedUsers());
+  const items1 = [stateFromStores];
+  const ACTIVE = constants.ACTIVE;
+  closure_129_0 = ACTIVE;
+  const memo = noop.useMemo(() => {
     const values = Object.values(stateFromStores);
-    const found = values.filter((link_status) => {
+    return values.some((link_status) => {
       let tmp = null != link_status;
       if (tmp) {
-        tmp = link_status.link_status === ACTIVE;
+        tmp = link_status.link_status === constants.ACTIVE;
+      }
+      if (tmp) {
+        tmp = link_status.link_type === constants2.CHILD;
       }
       return tmp;
     });
-    const sorted = found.sort((updated_at, updated_at2) => {
-      const time = new Date(updated_at.updated_at).getTime();
-      const date = new Date(updated_at.updated_at);
-      return time - new Date(updated_at2.updated_at).getTime();
-    });
-    const mapped = sorted.map((user_id) => user_id.user_id);
-    return mapped.filter((item) => null != item);
-  }, items1).length >= (tmp ? closure_8 : closure_9);
+  }, items1);
+  const obj = stateFromStores(563);
+  const items2 = [FamilyCenterStore];
+  const stateFromStores1 = stateFromStores(563).useStateFromStores(items2, () => linkedUsers.getLinkedUsers());
+  closure_129_1 = stateFromStores1;
+  const items3 = [stateFromStores1, ACTIVE];
+  if (!tmp) {
+    if (!memo) {
+      let tmp5 = closure_9;
+    }
+    return arr5.length >= tmp5;
+  }
+  tmp5 = closure_8;
 }
 export function usePendingRequestCount() {
   items = [UserStore];
@@ -293,8 +321,8 @@ export function useActivityWindowTimeStamp(activityWindowTimestampFormatter) {
   if (null != stateFromStores) {
     const _Date = Date;
     const date = new Date(stateFromStores);
-    result = tmp(8299).formatUserActivityTimestamp(date.getTime(), () => closure_0, 7);
-    const tmpResult = tmp(8299);
+    result = tmp(8303).formatUserActivityTimestamp(date.getTime(), () => closure_0, 7);
+    const tmpResult = tmp(8303);
   }
   return result;
 }
@@ -306,8 +334,8 @@ export function useLinkTimestampText(id, status) {
     return null;
   } else {
     const _Date = Date;
-    tmp(8299).formatLinkTimestamp(Date.parse(stateFromStores), status === constants.PENDING ? closure_10 : closure_6);
-    const tmpResult = tmp(8299);
+    tmp(8303).formatLinkTimestamp(Date.parse(stateFromStores), status === constants.PENDING ? closure_10 : closure_6);
+    const tmpResult = tmp(8303);
   }
   const obj = require("useStateFromStores");
   tmp = _require;

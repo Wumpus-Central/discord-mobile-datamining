@@ -1,9 +1,9 @@
-// === Module 11959: AppLauncherContext ===
+// === Module 11961: AppLauncherContext ===
 
-// Module 11959 (AppLauncherContext)
-import _mod1656 from "module_1656" /* 1656 */;
-import AppLauncherTypes from "AppLauncherTypes" /* 11960 */;
-import useDefaultAppLauncherWidth from "useDefaultAppLauncherWidth" /* 11961 */;
+// Module 11961 (AppLauncherContext)
+import _mod1657 from "module_1657" /* 1657 */;
+import AppLauncherTypes from "AppLauncherTypes" /* 11962 */;
+import useDefaultAppLauncherWidth from "useDefaultAppLauncherWidth" /* 11963 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
@@ -54,9 +54,9 @@ export function useRequiredAppLauncherContext() {
 export function useAppLauncherContext() {
   noop.useRef(obj.DISMISSED);
   const bottomSheetExpandReasonRef = noop.useRef(undefined);
-  obj = _mod1656;
+  obj = _mod1657;
   const sharedValue = obj.useSharedValue(-1);
-  const sharedValue1 = _mod1656.useSharedValue(0);
+  const sharedValue1 = _mod1657.useSharedValue(0);
   const TEXT = AppLauncherTypes.AppLauncherEntrypoint.TEXT;
   const defaultAppLauncherWidth = useDefaultAppLauncherWidth.useDefaultAppLauncherWidth(TEXT);
   c0 = false;

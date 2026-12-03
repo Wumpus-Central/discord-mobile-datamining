@@ -1,7 +1,7 @@
-// === Module 8262: CollectiblesMarketingBadgeRecord ===
+// === Module 8266: CollectiblesMarketingBadgeRecord ===
 
-// Module 8262 (CollectiblesMarketingBadgeRecord)
-import CollectiblesMarketingType from "CollectiblesMarketingType" /* 8263 */;
+// Module 8266 (CollectiblesMarketingBadgeRecord)
+import CollectiblesMarketingType from "CollectiblesMarketingType" /* 8267 */;
 import size from "module_2" /* 2 */;
 
 const prototype = function CollectiblesMarketingBadgeRecord(arg0) {

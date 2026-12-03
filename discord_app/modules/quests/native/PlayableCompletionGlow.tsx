@@ -1,14 +1,14 @@
-// === Module 19452: PlayableCompletionGlow ===
+// === Module 19820: PlayableCompletionGlow ===
 
-// Module 19452 (PlayableCompletionGlow)
+// Module 19820 (PlayableCompletionGlow)
 import PlatformUtils from "PlatformUtils" /* 1380 */;
-import NativeImageManagerModuleDefault from "NativeImageManagerModule" /* 2026 */;
-import FastImageDefault from "FastImage" /* 5864 */;
-import _modDef19453 from "module_19453" /* 19453 */;
-import usePlayableRewardProgressDefault from "usePlayableRewardProgress" /* 19454 */;
+import NativeImageManagerModuleDefault from "NativeImageManagerModule" /* 2027 */;
+import FastImageDefault from "FastImage" /* 5866 */;
+import _modDef19821 from "module_19821" /* 19821 */;
+import usePlayableRewardProgressDefault from "usePlayableRewardProgress" /* 19822 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
-import AccessibilityStore from "AccessibilityStore" /* 5152 */;
+import AccessibilityStore from "AccessibilityStore" /* 5155 */;
 
 const require = globalThis.__r;
 
@@ -35,7 +35,7 @@ function PlayableEdgeGlow(onFinished) {
   obj.renderToHardwareTextureAndroid = PlatformUtils.isAndroid();
   const obj4 = { source: null, style: null, resizeMode: "stretch", enableAnimation: true, fadeDuration: 0, accessible: false, importantForAccessibility: "no-hide-descendants", onLoad: null, onError: null };
   const obj5 = { uri: null };
-  obj5.uri = _modDef19453;
+  obj5.uri = _modDef19821;
   obj4.source = obj5;
   obj4.style = StyleSheet.absoluteFillObject;
   obj4.onLoad = callback;
@@ -47,7 +47,7 @@ get_ActivityIndicator = fn(17);
 const StyleSheet = get_ActivityIndicator.StyleSheet;
 const View = get_ActivityIndicator.View;
 const jsx = fn(21).jsx;
-const createStyles = fn(5151);
+const createStyles = fn(5154);
 let obj2 = { glow: null };
 let obj3 = {};
 const merged = Object.assign(StyleSheet.absoluteFillObject);
@@ -80,7 +80,7 @@ export default function PlayableCompletionGlow(playable) {
   const items1 = [tmp8];
   const effect = noop.useEffect(() => {
     if (closure_1) {
-      const obj2 = { uri: _modDef19453 };
+      const obj2 = { uri: _modDef19821 };
       NativeImageManagerModuleDefault.preload(obj2);
     }
   }, items1);

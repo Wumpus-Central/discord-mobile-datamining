@@ -1,17 +1,17 @@
-// === Module 8204: ApplicationCommandUtils ===
+// === Module 8208: ApplicationCommandUtils ===
 
-// Module 8204 (ApplicationCommandUtils)
+// Module 8208 (ApplicationCommandUtils)
 import applyDefault from "apply" /* 12 */;
 import IntegerDefault from "Integer" /* 14 */;
 import _modDef38 from "module_38" /* 38 */;
 import Constants2 from "Constants" /* 1082 */;
-import Server from "Server" /* 2120 */;
-import ChannelRecord from "ChannelRecord" /* 5004 */;
-import AppAnalyticsUtils from "AppAnalyticsUtils" /* 5533 */;
-import DraftStore from "DraftStore" /* 8172 */;
-import IntegrationPermissionUtils from "IntegrationPermissionUtils" /* 8205 */;
-import ApplicationCommandTypes from "ApplicationCommandTypes" /* 8206 */;
-import ApplicationCommandConstants from "ApplicationCommandConstants" /* 6631 */;
+import Server from "Server" /* 2121 */;
+import ChannelRecord from "ChannelRecord" /* 5007 */;
+import AppAnalyticsUtils from "AppAnalyticsUtils" /* 5535 */;
+import DraftStore from "DraftStore" /* 8176 */;
+import IntegrationPermissionUtils from "IntegrationPermissionUtils" /* 8209 */;
+import ApplicationCommandTypes from "ApplicationCommandTypes" /* 8210 */;
+import ApplicationCommandConstants from "ApplicationCommandConstants" /* 6633 */;
 import Constants from "Constants" /* 1071 */;
 import BigFlagUtils from "BigFlagUtils" /* 1083 */;
 import size from "module_2" /* 2 */;
@@ -122,13 +122,13 @@ function buildCommand(arg0) {
                     choices = choices.choices;
                     let mapped;
                     if (choices != null) {
-                      mapped = choices.map(/* F126906 */ function() { ... });
+                      mapped = choices.map(/* F128662 */ function() { ... });
                     }
                     obj.choices = mapped;
                     let options = choices.options;
                     let mapped1;
                     if (options != null) {
-                      mapped1 = options.map(/* F93598 */ function() { ... });
+                      mapped1 = options.map(/* F94842 */ function() { ... });
                     }
                     obj.options = mapped1;
                     ({ name_localized: obj.serverLocalizedName, name_localized } = choices);

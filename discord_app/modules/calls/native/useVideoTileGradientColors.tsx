@@ -1,8 +1,8 @@
-// === Module 8783: useVideoTileGradientColors ===
+// === Module 8786: useVideoTileGradientColors ===
 
-// Module 8783 (useVideoTileGradientColors)
+// Module 8786 (useVideoTileGradientColors)
 import utils_ColorUtils from "utils/ColorUtils" /* 1089 */;
-import UserProfileGradientUtils from "UserProfileGradientUtils" /* 8679 */;
+import UserProfileGradientUtils from "UserProfileGradientUtils" /* 8682 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;

@@ -3,18 +3,18 @@
 // Module 10281 (SlayerStorefrontTimeUtils)
 import DurationsDefault from "Durations" /* 1088 */;
 import util from "util" /* 1112 */;
-import _modDef2171 from "module_2171" /* 2171 */;
-import _modDef4223 from "module_4223" /* 4223 */;
-import useIntervalDefault from "useInterval" /* 5958 */;
+import _modDef2172 from "module_2172" /* 2172 */;
+import _modDef4226 from "module_4226" /* 4226 */;
+import useIntervalDefault from "useInterval" /* 5960 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
-function getLimitedOfferTimeLeft(arg0) {
-  if (null == arg0) {
+function getLimitedOfferTimeLeft(stateFromStores) {
+  if (null == stateFromStores) {
     return null;
   } else {
-    const diffResult = _modDef2171(arg0).diff(_modDef2171(), "seconds");
+    const diffResult = _modDef2172(stateFromStores).diff(_modDef2172(), "seconds");
     let tmp4 = null;
     if (diffResult > 0) {
       const time = { days: null, hours: null, minutes: null, seconds: null };
@@ -32,8 +32,8 @@ function getLimitedOfferTimeLeft(arg0) {
     return tmp4;
   }
 }
-function formatLimitedOfferTimeLeft(arg0) {
-  const tmp = getLimitedOfferTimeLeft(arg0);
+function formatLimitedOfferTimeLeft(stateFromStores) {
+  const tmp = getLimitedOfferTimeLeft(stateFromStores);
   if (null == tmp) {
     return null;
   } else {
@@ -45,13 +45,13 @@ function formatLimitedOfferTimeLeft(arg0) {
     } else if (hours > 0) {
       const intl2 = util.intl;
       const obj3 = { hours };
-      formatToPlainStringResult = intl2.formatToPlainString(_modDef4223.PPaJSw, obj3);
+      formatToPlainStringResult = intl2.formatToPlainString(_modDef4226.PPaJSw, obj3);
     } else {
       const intl = util.intl;
       const obj = { minutes: null };
       const _Math = Math;
       obj.minutes = Math.max(tmp12, 1);
-      formatToPlainStringResult = intl.formatToPlainString(_modDef4223["7Z+aIf"], obj);
+      formatToPlainStringResult = intl.formatToPlainString(_modDef4226["7Z+aIf"], obj);
     }
     return formatToPlainStringResult;
   }
@@ -60,13 +60,13 @@ const size = fn(2);
 let result = size.fileFinishedImporting("modules/slayer_storefront/utils/SlayerStorefrontTimeUtils.tsx");
 
 export { getLimitedOfferTimeLeft };
-export function useIsLimitedOfferExpired(arg0) {
-  let tmp = null != arg0;
+export function useIsLimitedOfferExpired(stateFromStores) {
+  let tmp = null != stateFromStores;
   if (tmp) {
-    tmp = null == getLimitedOfferTimeLeft(arg0);
+    tmp = null == getLimitedOfferTimeLeft(stateFromStores);
   }
   let SECOND = null;
-  if (null != arg0) {
+  if (null != stateFromStores) {
     SECOND = null;
     if (!tmp) {
       SECOND = DurationsDefault.Millis.SECOND;

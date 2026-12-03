@@ -1,6 +1,6 @@
-// === Module 2022: NativeKeyboardModule ===
+// === Module 2023: NativeKeyboardModule ===
 
-// Module 2022 (NativeKeyboardModule)
+// Module 2023 (NativeKeyboardModule)
 import _mod17 from "module_17" /* 17 */;
 import size from "module_2" /* 2 */;
 

@@ -1,9 +1,9 @@
-// === Module 16223: useProfileEditorExitHandling ===
+// === Module 16278: useProfileEditorExitHandling ===
 
-// Module 16223 (useProfileEditorExitHandling)
-import UserSettingsAccountActionCreators from "UserSettingsAccountActionCreators" /* 7255 */;
-import maybeShowUnsavedChangesAlertDefault from "maybeShowUnsavedChangesAlert" /* 14502 */;
-import WidgetActionCreatorsDefault from "WidgetActionCreators" /* 14671 */;
+// Module 16278 (useProfileEditorExitHandling)
+import UserSettingsAccountActionCreators from "UserSettingsAccountActionCreators" /* 7258 */;
+import maybeShowUnsavedChangesAlertDefault from "maybeShowUnsavedChangesAlert" /* 14537 */;
+import WidgetActionCreatorsDefault from "WidgetActionCreators" /* 14707 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
@@ -29,10 +29,10 @@ export default function useProfileEditorExitHandling(hasUnsavedChanges) {
   first = tmp2[0];
   closure_6 = tmp2[1];
   const effect = first.useEffect(() => () => {
-    const result = hasUnsavedChanges(7255).resetAndCloseUserProfileForm();
+    const result = hasUnsavedChanges(7258).resetAndCloseUserProfileForm();
     closure_1_6.resetState();
-    const obj = hasUnsavedChanges(7255);
-    shouldBlockExit(14671).clearPendingWidgets();
+    const obj = hasUnsavedChanges(7258);
+    shouldBlockExit(14707).clearPendingWidgets();
   }, []);
   items = [onSave, getReturnSection];
   onSave = first.useCallback(onSave(function*() {

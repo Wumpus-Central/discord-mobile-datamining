@@ -1,6 +1,6 @@
-// === Module 19343: RegionActionCreators ===
+// === Module 19711: RegionActionCreators ===
 
-// Module 19343 (RegionActionCreators)
+// Module 19711 (RegionActionCreators)
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import Constants from "Constants" /* 1071 */;
 import HTTPUtils from "HTTPUtils" /* 1286 */;

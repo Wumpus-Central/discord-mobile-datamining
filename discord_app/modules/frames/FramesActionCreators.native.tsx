@@ -1,9 +1,9 @@
-// === Module 9801: FramesActionCreators ===
+// === Module 9802: FramesActionCreators ===
 
-// Module 9801 (FramesActionCreators)
-import _launchFrameAll from "_launchFrame" /* 9803 */;
+// Module 9802 (FramesActionCreators)
+import _launchFrameAll from "_launchFrame" /* 9804 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
-import VoiceStateStore from "VoiceStateStore" /* 5357 */;
+import VoiceStateStore from "VoiceStateStore" /* 5360 */;
 
 const require = fn;
 let closure_6 = async function _launchFrameOnNative() {

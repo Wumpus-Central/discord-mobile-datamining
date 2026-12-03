@@ -1,9 +1,9 @@
-// === Module 15766: Atoms ===
+// === Module 15821: Atoms ===
 
-// Module 15766 (Atoms)
+// Module 15821 (Atoms)
 import _mod17 from "module_17" /* 17 */;
-import Text_Text from "Text/Text" /* 5670 */;
-import LegacyText_LegacyTextDefault from "LegacyText/LegacyText" /* 8160 */;
+import Text_Text from "Text/Text" /* 5672 */;
+import LegacyText_LegacyTextDefault from "LegacyText/LegacyText" /* 8164 */;
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("design/void/Atoms/native/Atoms.tsx");

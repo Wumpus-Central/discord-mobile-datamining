@@ -1,9 +1,9 @@
-// === Module 9478: PlaystationNeutralIcon ===
+// === Module 9481: PlaystationNeutralIcon ===
 
-// Module 9478 (PlaystationNeutralIcon)
+// Module 9481 (PlaystationNeutralIcon)
 import nativeDefault from "native" /* 575 */;
-import BaseIconImage from "BaseIconImage" /* 5863 */;
-import _mod9479 from "module_9479" /* 9479 */;
+import BaseIconImage from "BaseIconImage" /* 5865 */;
+import _mod9482 from "module_9482" /* 9482 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
@@ -18,5 +18,5 @@ export function PlaystationNeutralIcon(color) {
   }
   const merged = Object.assign(color, Object.assign({ style: 0, color: 0 }));
   const merged1 = Object.assign(merged);
-  return jsx(BaseIconImage.BaseIconImage, { source: _mod9479, color: INTERACTIVE_ICON_DEFAULT, style: color.style });
+  return jsx(BaseIconImage.BaseIconImage, { source: _mod9482, color: INTERACTIVE_ICON_DEFAULT, style: color.style });
 }

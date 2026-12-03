@@ -2,9 +2,9 @@
 
 // Module 10418 (isListeningOnSpotify)
 import Constants from "Constants" /* 1071 */;
-import ActivityTypes from "ActivityTypes" /* 5536 */;
-import PlatformsDefault from "Platforms" /* 7377 */;
-import SpotifyConstants from "SpotifyConstants" /* 7679 */;
+import ActivityTypes from "ActivityTypes" /* 5538 */;
+import PlatformsDefault from "Platforms" /* 7380 */;
+import SpotifyConstants from "SpotifyConstants" /* 7682 */;
 import size from "module_2" /* 2 */;
 
 const PlatformTypes = Constants.PlatformTypes;

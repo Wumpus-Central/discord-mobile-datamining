@@ -1,16 +1,16 @@
-// === Module 19795: HideSelfStreamAndVideoConfirmDialog ===
+// === Module 20163: HideSelfStreamAndVideoConfirmDialog ===
 
-// Module 19795 (HideSelfStreamAndVideoConfirmDialog)
-import UserSettingsActionCreatorsDefault from "UserSettingsActionCreators" /* 5539 */;
-import common_AlertDefault from "common/Alert" /* 5702 */;
+// Module 20163 (HideSelfStreamAndVideoConfirmDialog)
+import UserSettingsActionCreatorsDefault from "UserSettingsActionCreators" /* 5541 */;
+import common_AlertDefault from "common/Alert" /* 5704 */;
 import noop from "module_19" /* 19 */;
 
 const require = fn;
 const View = fn(17).View;
-const constants = fn(19794).SelfStreamAndVideoAlertType;
+const constants = fn(20162).SelfStreamAndVideoAlertType;
 const jsxProd = fn(21);
 ({ jsx: hasOwnProperty, jsxs: closure_6 } = jsxProd);
-const createStyles = fn(5151);
+const createStyles = fn(5154);
 let closure_7 = createStyles.createStyles({ wrapper: { padding: 16 }, body: { paddingTop: 16 }, description: { lineHeight: 18 }, ctaLink: { paddingTop: 8, textAlign: "center", textDecorationLine: "underline" } });
 const size = fn(2);
 let result = size.fileFinishedImporting("modules/video_calls/native/components/HideSelfStreamAndVideoConfirmDialog.tsx");
@@ -50,7 +50,7 @@ export default function HideSelfStreamAndVideoConfirmDialog(arg0) {
   obj.confirmText = intl6.string(tmp6(1112).t["cY+Oob"]);
   obj.onConfirm = onConfirm;
   const obj2 = { style: tmp2.body, children: null };
-  items = [closure_5(tmp6(5670).Text, { style: tmp2.description, variant: "body-sm/medium", children: stringResult1 }), ];
+  items = [closure_5(tmp6(5672).Text, { style: tmp2.description, variant: "body-sm/medium", children: stringResult1 }), ];
   const obj4 = {
     accessibilityRole: "link",
     style: null,
@@ -66,7 +66,7 @@ export default function HideSelfStreamAndVideoConfirmDialog(arg0) {
   obj4.style = items1;
   const intl7 = tmp6(1112).intl;
   obj4.children = intl7.string(tmp6(1112).t["JdIQ/Y"]);
-  items[1] = closure_5(tmp6(5670).Text, obj4);
+  items[1] = closure_5(tmp6(5672).Text, obj4);
   obj2.children = items;
   obj.children = closure_6(View, obj2);
   return closure_5(common_AlertDefault, obj);

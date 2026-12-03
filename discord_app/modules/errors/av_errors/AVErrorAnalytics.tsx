@@ -1,21 +1,21 @@
-// === Module 20586: AVErrorAnalytics ===
+// === Module 20956: AVErrorAnalytics ===
 
-// Module 20586 (AVErrorAnalytics)
+// Module 20956 (AVErrorAnalytics)
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1257 */;
 import ProcessUtilsDefault from "ProcessUtils" /* 1374 */;
-import CrossPlatformNativeUtilsDefault from "CrossPlatformNativeUtils" /* 5157 */;
-import WindowVisibilityVideoManager2 from "WindowVisibilityVideoManager" /* 5469 */;
-import sanitizeAudioDeviceHardwareIdDefault from "sanitizeAudioDeviceHardwareId" /* 5521 */;
-import VideoQualityStats from "VideoQualityStats" /* 5559 */;
+import CrossPlatformNativeUtilsDefault from "CrossPlatformNativeUtils" /* 5160 */;
+import WindowVisibilityVideoManager2 from "WindowVisibilityVideoManager" /* 5471 */;
+import sanitizeAudioDeviceHardwareIdDefault from "sanitizeAudioDeviceHardwareId" /* 5523 */;
+import VideoQualityStats from "VideoQualityStats" /* 5561 */;
 import _slicedToArray from "module_32" /* 32 */;
-import MediaEngineStatsStore from "MediaEngineStatsStore" /* 5376 */;
-import ApplicationStreamingSettingsStore from "ApplicationStreamingSettingsStore" /* 5550 */;
-import ChannelStore from "ChannelStore" /* 5000 */;
-import MediaEngineStore from "MediaEngineStore" /* 2134 */;
-import RTCConnectionStore from "RTCConnectionStore" /* 5361 */;
-import RTCRegionStore from "RTCRegionStore" /* 5458 */;
-import SelectedChannelStore from "SelectedChannelStore" /* 5054 */;
-import StreamRTCConnectionStore from "StreamRTCConnectionStore" /* 5726 */;
+import MediaEngineStatsStore from "MediaEngineStatsStore" /* 5379 */;
+import ApplicationStreamingSettingsStore from "ApplicationStreamingSettingsStore" /* 5552 */;
+import ChannelStore from "ChannelStore" /* 5003 */;
+import MediaEngineStore from "MediaEngineStore" /* 2135 */;
+import RTCConnectionStore from "RTCConnectionStore" /* 5364 */;
+import RTCRegionStore from "RTCRegionStore" /* 5460 */;
+import SelectedChannelStore from "SelectedChannelStore" /* 5057 */;
+import StreamRTCConnectionStore from "StreamRTCConnectionStore" /* 5728 */;
 
 const require = globalThis.__r;
 
@@ -73,9 +73,9 @@ function getCurrentScreenshareCaptureMethod(mediaEngineConnectionId) {
   }
   return null;
 }
-const getSystemAnalyticsInfo = fn(5378).getSystemAnalyticsInfo;
+const getSystemAnalyticsInfo = fn(5381).getSystemAnalyticsInfo;
 const AnalyticEvents = fn(1071).AnalyticEvents;
-const Constants = fn(5363);
+const Constants = fn(5366);
 ({ MediaEngineContextTypes: closure_14, SIMULCAST_HQ_QUALITY: closure_15 } = Constants);
 const size = fn(2);
 const result = size.fileFinishedImporting("modules/errors/av_errors/AVErrorAnalytics.tsx");

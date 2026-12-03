@@ -1,6 +1,6 @@
-// === Module 2146: CompanyRecord ===
+// === Module 2147: CompanyRecord ===
 
-// Module 2146 (CompanyRecord)
+// Module 2147 (CompanyRecord)
 import Record from "Record" /* 1408 */;
 
 const prototype = function CompanyRecord(arg0) {

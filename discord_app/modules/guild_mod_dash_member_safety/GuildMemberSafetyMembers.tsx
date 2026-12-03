@@ -1,13 +1,13 @@
-// === Module 9667: GuildMemberSafetyMembers ===
+// === Module 9669: GuildMemberSafetyMembers ===
 
-// Module 9667 (GuildMemberSafetyMembers)
-import SecondaryIndexMap from "SecondaryIndexMap" /* 5078 */;
-import _modDef5449 from "module_5449" /* 5449 */;
-import MemberSafetyElasticSearchQueryTypes from "MemberSafetyElasticSearchQueryTypes" /* 9668 */;
-import guild_mod_dash_member_safety_DateUtils from "guild_mod_dash_member_safety/DateUtils" /* 9669 */;
-import SortUtils from "SortUtils" /* 9670 */;
-import MemberSafetyStoreSupplemental from "MemberSafetyStoreSupplemental" /* 9671 */;
-import isSpam from "isSpam" /* 9677 */;
+// Module 9669 (GuildMemberSafetyMembers)
+import _modDef1411 from "module_1411" /* 1411 */;
+import SecondaryIndexMap from "SecondaryIndexMap" /* 5081 */;
+import MemberSafetyElasticSearchQueryTypes from "MemberSafetyElasticSearchQueryTypes" /* 9670 */;
+import guild_mod_dash_member_safety_DateUtils from "guild_mod_dash_member_safety/DateUtils" /* 9671 */;
+import SortUtils from "SortUtils" /* 9672 */;
+import MemberSafetyStoreSupplemental from "MemberSafetyStoreSupplemental" /* 9673 */;
+import isSpam from "isSpam" /* 9679 */;
 import UserStore from "UserStore" /* 1388 */;
 
 require = fn;
@@ -173,7 +173,7 @@ prototype["updateMember"] = function updateMember(userId, arg1) {
       flag2 = flag;
       while (keys[tmp] !== undefined) {
         let tmp15 = obj2[tmp6];
-        if (_modDef5449(tmp15, obj[tmp6])) {
+        if (_modDef1411(tmp15, obj[tmp6])) {
           continue;
         } else {
           obj[tmp6] = tmp15;

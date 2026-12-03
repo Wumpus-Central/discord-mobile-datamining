@@ -1,20 +1,20 @@
-// === Module 18939: ButterflyIllocon ===
+// === Module 19308: ButterflyIllocon ===
 
-// Module 18939 (ButterflyIllocon)
-import FastImageDefault from "FastImage" /* 5864 */;
-import assetHelpers from "assetHelpers" /* 6856 */;
-import _modDef18940 from "module_18940" /* 18940 */;
-import _modDef18941 from "module_18941" /* 18941 */;
-import _modDef18942 from "module_18942" /* 18942 */;
+// Module 19308 (ButterflyIllocon)
+import FastImageDefault from "FastImage" /* 5866 */;
+import assetHelpers from "assetHelpers" /* 6859 */;
+import _modDef19309 from "module_19309" /* 19309 */;
+import _modDef19310 from "module_19310" /* 19310 */;
+import _modDef19311 from "module_19311" /* 19311 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
 const jsx = fn(21).jsx;
-let obj = { 1: null, 2: { uri: _modDef18940 }, 3: null };
-const obj2 = { uri: _modDef18940 };
-obj[2] = { uri: _modDef18941 };
-const obj3 = { uri: _modDef18941 };
-obj[3] = { uri: _modDef18942 };
+let obj = { 1: null, 2: { uri: _modDef19309 }, 3: null };
+const obj2 = { uri: _modDef19309 };
+obj[2] = { uri: _modDef19310 };
+const obj3 = { uri: _modDef19310 };
+obj[3] = { uri: _modDef19311 };
 let size = fn(2);
 const result = size.fileFinishedImporting("design/components/mana-assets/native/generated/ButterflyIllocon.native.tsx");
 
@@ -30,7 +30,7 @@ export function ButterflyIllocon(size) {
     return assetHelpers.getAssetSizeStyle(size);
   }, items);
   obj = { fadeDuration: 0, source: null, style: null, accessible: null, accessibilityLabel: null, resizeMode: null };
-  obj.source = num(6856).getAssetSource(obj);
+  obj.source = num(6859).getAssetSource(obj);
   obj.style = memo;
   obj.accessible = accessible;
   obj.accessibilityLabel = accessibilityLabel;

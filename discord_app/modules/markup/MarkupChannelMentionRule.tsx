@@ -1,21 +1,21 @@
-// === Module 6638: MarkupChannelMentionRule ===
+// === Module 6640: MarkupChannelMentionRule ===
 
-// Module 6638 (MarkupChannelMentionRule)
+// Module 6640 (MarkupChannelMentionRule)
 import util from "util" /* 1112 */;
-import AvatarUtilsDefault from "AvatarUtils" /* 1414 */;
-import _modDef2071 from "module_2071" /* 2071 */;
-import StringUtils from "StringUtils" /* 2155 */;
-import LinkUtils from "LinkUtils" /* 5714 */;
-import ChannelUtils from "ChannelUtils" /* 5757 */;
-import useChannelName from "useChannelName" /* 5766 */;
-import MarkupTextRuleDefault from "MarkupTextRule" /* 6637 */;
-import useChannelRoleSubscriptionStatus from "useChannelRoleSubscriptionStatus" /* 6639 */;
-import markup_ChannelUtils from "markup/ChannelUtils" /* 6640 */;
-import GatedChannelStore from "GatedChannelStore" /* 5055 */;
-import ChannelStore from "ChannelStore" /* 5000 */;
-import GuildStore from "GuildStore" /* 5022 */;
-import PermissionStore from "PermissionStore" /* 5083 */;
-import RelationshipStore from "RelationshipStore" /* 5093 */;
+import AvatarUtilsDefault from "AvatarUtils" /* 1415 */;
+import _modDef2072 from "module_2072" /* 2072 */;
+import StringUtils from "StringUtils" /* 2156 */;
+import LinkUtils from "LinkUtils" /* 5716 */;
+import ChannelUtils from "ChannelUtils" /* 5759 */;
+import useChannelName from "useChannelName" /* 5768 */;
+import MarkupTextRuleDefault from "MarkupTextRule" /* 6639 */;
+import useChannelRoleSubscriptionStatus from "useChannelRoleSubscriptionStatus" /* 6641 */;
+import markup_ChannelUtils from "markup/ChannelUtils" /* 6642 */;
+import GatedChannelStore from "GatedChannelStore" /* 5058 */;
+import ChannelStore from "ChannelStore" /* 5003 */;
+import GuildStore from "GuildStore" /* 5025 */;
+import PermissionStore from "PermissionStore" /* 5086 */;
+import RelationshipStore from "RelationshipStore" /* 5096 */;
 import UserStore from "UserStore" /* 1388 */;
 
 require = fn;
@@ -125,7 +125,7 @@ function parseChannel(channel, messageId, guildIdFromChannelId, url) {
           obj4.content = items3;
           let obj11 = obj4;
         } else if (null != url) {
-          const obj9 = { type: "link", content: null, target: null, title: "color" };
+          const obj9 = { type: "link", content: null, target: null, title: "code" };
           const obj10 = { type: "text", content: url };
           const items4 = [obj10];
           obj9.content = items4;
@@ -326,7 +326,7 @@ let obj2 = {
   }
 };
 obj.channelOrMessageUrl = {
-  order: _modDef2071.defaultRules.url.order - 0.5,
+  order: _modDef2072.defaultRules.url.order - 0.5,
   requiredFirstCharacters: ["h"],
   match(arg0) {
     const CHANNEL_OR_MESSAGES_URL_WITH_QUERY_RE = LinkUtils.CHANNEL_OR_MESSAGES_URL_WITH_QUERY_RE;
@@ -351,7 +351,7 @@ obj.channelOrMessageUrl = {
     [tmp, tmp2, tmp3, tmp4] = arg0;
     LinkUtils;
     if (null == tmp3) {
-      const obj = { type: "link", content: null, target: null, title: "color" };
+      const obj = { type: "link", content: null, target: null, title: "code" };
       const obj2 = { type: "text", content: tmp };
       items = [obj2];
       obj.content = items;
@@ -386,7 +386,7 @@ obj.channelOrMessageUrl = {
   }
 };
 let obj3 = {
-  order: _modDef2071.defaultRules.url.order - 0.5,
+  order: _modDef2072.defaultRules.url.order - 0.5,
   requiredFirstCharacters: ["h"],
   match(arg0) {
     const CHANNEL_OR_MESSAGES_URL_WITH_QUERY_RE = LinkUtils.CHANNEL_OR_MESSAGES_URL_WITH_QUERY_RE;
@@ -411,7 +411,7 @@ let obj3 = {
     [tmp, tmp2, tmp3, tmp4] = arg0;
     LinkUtils;
     if (null == tmp3) {
-      const obj = { type: "link", content: null, target: null, title: "color" };
+      const obj = { type: "link", content: null, target: null, title: "code" };
       const obj2 = { type: "text", content: tmp };
       items = [obj2];
       obj.content = items;
@@ -446,7 +446,7 @@ let obj3 = {
   }
 };
 obj.mediaPostLink = {
-  order: _modDef2071.defaultRules.url.order - 0.5,
+  order: _modDef2072.defaultRules.url.order - 0.5,
   requiredFirstCharacters: ["h"],
   match(arg0) {
     const MEDIA_POST_URL_RE = LinkUtils.MEDIA_POST_URL_RE;
@@ -485,7 +485,7 @@ obj.mediaPostLink = {
         }
       }
     }
-    const obj = { type: "link", content: null, target: tmp, title: "color" };
+    const obj = { type: "link", content: null, target: tmp, title: "code" };
     items = [{ type: "text", content: tmp }];
     obj.content = items;
     return obj;

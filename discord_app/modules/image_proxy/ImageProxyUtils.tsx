@@ -1,9 +1,9 @@
-// === Module 2159: ImageProxyUtils ===
+// === Module 2160: ImageProxyUtils ===
 
-// Module 2159 (ImageProxyUtils)
+// Module 2160 (ImageProxyUtils)
 import URLUtilsDefault from "URLUtils" /* 1381 */;
-import ImageLoaderUtils from "ImageLoaderUtils" /* 1449 */;
-import UrlHostUtils from "UrlHostUtils" /* 2160 */;
+import ImageLoaderUtils from "ImageLoaderUtils" /* 1450 */;
+import UrlHostUtils from "UrlHostUtils" /* 2161 */;
 import size from "module_2" /* 2 */;
 
 function getSizedImageProxyURL(bannerUrl, size) {

@@ -1,6 +1,6 @@
-// === Module 15354: OrbChallengeActionCreators ===
+// === Module 15402: OrbChallengeActionCreators ===
 
-// Module 15354 (OrbChallengeActionCreators)
+// Module 15402 (OrbChallengeActionCreators)
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import HTTPUtils from "HTTPUtils" /* 1286 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
@@ -21,7 +21,7 @@ let closure_5 = async function _claimOrbChallenge() {
         const obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "JSON", done: "JSON" };
+        return { value: "JSON", done: null };
       }
     } else {
       try {
@@ -106,7 +106,7 @@ let closure_6 = async function _fetchOrbChallenges(arg0) {
       const obj2 = { value, done: true };
       return obj2;
     } else {
-      return { value: "JSON", done: "JSON" };
+      return { value: "JSON", done: null };
     }
   } else {
     try {

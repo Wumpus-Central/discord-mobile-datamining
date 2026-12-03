@@ -1,6 +1,6 @@
-// === Module 11332: MessageEmbedConstants ===
+// === Module 11336: MessageEmbedConstants ===
 
-// Module 11332 (MessageEmbedConstants)
+// Module 11336 (MessageEmbedConstants)
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/applications/message_embed/MessageEmbedConstants.tsx");

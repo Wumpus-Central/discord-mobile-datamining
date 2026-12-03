@@ -1,6 +1,6 @@
-// === Module 9654: isPrivateChannel ===
+// === Module 9656: isPrivateChannel ===
 
-// Module 9654 (isPrivateChannel)
+// Module 9656 (isPrivateChannel)
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/app_database/modules/messages/isPrivateChannel.tsx");

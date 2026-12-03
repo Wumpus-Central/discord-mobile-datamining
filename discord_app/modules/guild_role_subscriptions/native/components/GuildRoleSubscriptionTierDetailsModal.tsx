@@ -1,18 +1,18 @@
-// === Module 20505: GuildRoleSubscriptionTierDetailsModal ===
+// === Module 20875: GuildRoleSubscriptionTierDetailsModal ===
 
-// Module 20505 (GuildRoleSubscriptionTierDetailsModal)
+// Module 20875 (GuildRoleSubscriptionTierDetailsModal)
 import util from "util" /* 1112 */;
-import TableRowGroup from "TableRowGroup" /* 6847 */;
-import TextInput from "TextInput" /* 6869 */;
-import TextArea from "TextArea" /* 7354 */;
-import GuildRoleSubscriptionsHooks from "GuildRoleSubscriptionsHooks" /* 17006 */;
-import GuildRoleSubscriptionListingEditStateUtilsAll from "GuildRoleSubscriptionListingEditStateUtils" /* 17019 */;
-import RoleSubscriptionSettingsDisabledContext from "RoleSubscriptionSettingsDisabledContext" /* 20463 */;
-import FormStylesDefault from "FormStyles" /* 20468 */;
-import FormImagePicker from "FormImagePicker" /* 20469 */;
-import GuildRoleSubscriptionTierEditStepDefault from "GuildRoleSubscriptionTierEditStep" /* 20470 */;
-import EditStateContextProvider from "EditStateContextProvider" /* 20478 */;
-import FormPriceTierDefault from "FormPriceTier" /* 20506 */;
+import TableRowGroup from "TableRowGroup" /* 6850 */;
+import TextInput from "TextInput" /* 6872 */;
+import TextArea from "TextArea" /* 7357 */;
+import GuildRoleSubscriptionsHooks from "GuildRoleSubscriptionsHooks" /* 17063 */;
+import GuildRoleSubscriptionListingEditStateUtilsAll from "GuildRoleSubscriptionListingEditStateUtils" /* 17076 */;
+import RoleSubscriptionSettingsDisabledContext from "RoleSubscriptionSettingsDisabledContext" /* 20833 */;
+import FormStylesDefault from "FormStyles" /* 20838 */;
+import FormImagePicker from "FormImagePicker" /* 20839 */;
+import GuildRoleSubscriptionTierEditStepDefault from "GuildRoleSubscriptionTierEditStep" /* 20840 */;
+import EditStateContextProvider from "EditStateContextProvider" /* 20848 */;
+import FormPriceTierDefault from "FormPriceTier" /* 20876 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
 
@@ -98,7 +98,7 @@ function Content() {
   return closure_1_11(View, obj7);
 }
 const View = fn(17).View;
-const GuildRoleSubscriptionsConstants = fn(16999);
+const GuildRoleSubscriptionsConstants = fn(17056);
 ({ GuildRoleSubscriptionsTierScenes: closure_6, MAX_SUBSCRIPTION_TIER_DESCRIPTION_LENGTH: metroImportDefault, MAX_SUBSCRIPTION_TIER_NAME_LENGTH: closure_8 } = GuildRoleSubscriptionsConstants);
 const UPLOAD_MEDIUM_SIZE = fn(1071).UPLOAD_MEDIUM_SIZE;
 const jsxProd = fn(21);

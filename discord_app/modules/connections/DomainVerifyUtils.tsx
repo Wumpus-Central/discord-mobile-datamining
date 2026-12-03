@@ -1,6 +1,6 @@
-// === Module 7873: DomainVerifyUtils ===
+// === Module 7877: DomainVerifyUtils ===
 
-// Module 7873 (DomainVerifyUtils)
+// Module 7877 (DomainVerifyUtils)
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/connections/DomainVerifyUtils.tsx");

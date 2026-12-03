@@ -1,6 +1,6 @@
-// === Module 14749: ApplicationWidgetConfigSurface ===
+// === Module 14792: ApplicationWidgetConfigSurface ===
 
-// Module 14749 (ApplicationWidgetConfigSurface)
+// Module 14792 (ApplicationWidgetConfigSurface)
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("../discord_common/js/shared/shared-constants/ApplicationWidgetConfigSurface.tsx");

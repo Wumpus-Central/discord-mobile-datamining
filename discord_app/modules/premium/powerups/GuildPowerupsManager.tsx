@@ -1,19 +1,19 @@
-// === Module 19939: GuildPowerupsManager ===
+// === Module 20309: GuildPowerupsManager ===
 
-// Module 19939 (GuildPowerupsManager)
-import FavoritesUtils from "FavoritesUtils" /* 5025 */;
-import shared_PlatformUtils from "shared/PlatformUtils" /* 5561 */;
-import GameServerExperiment2 from "GameServerExperiment" /* 7672 */;
-import actions_BoostingActionCreators from "actions/BoostingActionCreators" /* 8407 */;
-import GuildPowerupsActionCreators from "GuildPowerupsActionCreators" /* 13238 */;
-import ServerThemeExperiment2 from "ServerThemeExperiment" /* 13247 */;
-import useHasAllocateBoostPermission from "useHasAllocateBoostPermission" /* 13262 */;
-import useIsCurrentUserEligibleForPowerupUpsells from "useIsCurrentUserEligibleForPowerupUpsells" /* 18072 */;
-import GuildStore from "GuildStore" /* 5022 */;
-import PermissionStore from "PermissionStore" /* 5083 */;
-import SelectedGuildStore from "SelectedGuildStore" /* 5184 */;
-import GuildPowerupsStore from "GuildPowerupsStore" /* 8414 */;
-import AutomaticLifecycleManager from "AutomaticLifecycleManager" /* 7519 */;
+// Module 20309 (GuildPowerupsManager)
+import FavoritesUtils from "FavoritesUtils" /* 5028 */;
+import shared_PlatformUtils from "shared/PlatformUtils" /* 5563 */;
+import GameServerExperiment2 from "GameServerExperiment" /* 7675 */;
+import actions_BoostingActionCreators from "actions/BoostingActionCreators" /* 8411 */;
+import GuildPowerupsActionCreators from "GuildPowerupsActionCreators" /* 13233 */;
+import ServerThemeExperiment2 from "ServerThemeExperiment" /* 13242 */;
+import useHasAllocateBoostPermission from "useHasAllocateBoostPermission" /* 13257 */;
+import useIsCurrentUserEligibleForPowerupUpsells from "useIsCurrentUserEligibleForPowerupUpsells" /* 18126 */;
+import GuildStore from "GuildStore" /* 5025 */;
+import PermissionStore from "PermissionStore" /* 5086 */;
+import SelectedGuildStore from "SelectedGuildStore" /* 5187 */;
+import GuildPowerupsStore from "GuildPowerupsStore" /* 8418 */;
+import AutomaticLifecycleManager from "AutomaticLifecycleManager" /* 7522 */;
 
 require = fn;
 class GuildPowerupsManager extends tmp2 {

@@ -1,6 +1,6 @@
-// === Module 6016: QuestRewardCodePlatforms ===
+// === Module 6018: QuestRewardCodePlatforms ===
 
-// Module 6016 (QuestRewardCodePlatforms)
+// Module 6018 (QuestRewardCodePlatforms)
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("../discord_common/js/shared/shared-constants/QuestRewardCodePlatforms.tsx");

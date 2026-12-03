@@ -1,18 +1,18 @@
-// === Module 7374: GuildOnboardingUtils ===
+// === Module 7377: GuildOnboardingUtils ===
 
-// Module 7374 (GuildOnboardingUtils)
+// Module 7377 (GuildOnboardingUtils)
 import discord_common_shallowEqualDefault from "discord_common/shallowEqual" /* 558 */;
 import GlobalUtils from "GlobalUtils" /* 1256 */;
 import FlagUtilsAll from "FlagUtils" /* 1406 */;
-import StringUtils from "StringUtils" /* 2155 */;
-import PermissionUtilsAll from "PermissionUtils" /* 5088 */;
-import isRoleRequiredDefault from "isRoleRequired" /* 6687 */;
-import DefaultChannelUtils from "DefaultChannelUtils" /* 7370 */;
-import ChannelStore from "ChannelStore" /* 5000 */;
-import ConnectedAccountsStore from "ConnectedAccountsStore" /* 7375 */;
-import GuildChannelStore from "GuildChannelStore" /* 5081 */;
-import GuildStore from "GuildStore" /* 5022 */;
-import PermissionStore from "PermissionStore" /* 5083 */;
+import StringUtils from "StringUtils" /* 2156 */;
+import PermissionUtilsAll from "PermissionUtils" /* 5091 */;
+import isRoleRequiredDefault from "isRoleRequired" /* 6690 */;
+import DefaultChannelUtils from "DefaultChannelUtils" /* 7373 */;
+import ChannelStore from "ChannelStore" /* 5003 */;
+import ConnectedAccountsStore from "ConnectedAccountsStore" /* 7378 */;
+import GuildChannelStore from "GuildChannelStore" /* 5084 */;
+import GuildStore from "GuildStore" /* 5025 */;
+import PermissionStore from "PermissionStore" /* 5086 */;
 
 const require = globalThis.__r;
 
@@ -79,11 +79,11 @@ function areStatesEqual(arg0, arg1) {
   }
   return tmp;
 }
-let closure_7 = fn(5081).GUILD_SELECTABLE_CHANNELS_KEY;
-const OnboardingConnectionType = fn(7369).OnboardingConnectionType;
+let closure_7 = fn(5084).GUILD_SELECTABLE_CHANNELS_KEY;
+const OnboardingConnectionType = fn(7372).OnboardingConnectionType;
 const Constants = fn(1071);
 ({ GuildFeatures: closure_11, Permissions: closure_12 } = Constants);
-const GuildMemberFlags = fn(5069).GuildMemberFlags;
+const GuildMemberFlags = fn(5072).GuildMemberFlags;
 let date = new Date(1682488800000);
 const size = fn(2);
 const result = size.fileFinishedImporting("modules/guild_onboarding/GuildOnboardingUtils.tsx");

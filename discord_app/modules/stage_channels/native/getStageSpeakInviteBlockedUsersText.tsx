@@ -1,6 +1,6 @@
-// === Module 14082: getStageSpeakInviteBlockedUsersText ===
+// === Module 14121: getStageSpeakInviteBlockedUsersText ===
 
-// Module 14082 (getStageSpeakInviteBlockedUsersText)
+// Module 14121 (getStageSpeakInviteBlockedUsersText)
 import util from "util" /* 1112 */;
 import size from "module_2" /* 2 */;
 

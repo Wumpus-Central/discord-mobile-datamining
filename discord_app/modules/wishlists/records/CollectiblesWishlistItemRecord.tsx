@@ -1,13 +1,13 @@
-// === Module 8684: CollectiblesWishlistItemRecord ===
+// === Module 8687: CollectiblesWishlistItemRecord ===
 
-// Module 8684 (CollectiblesWishlistItemRecord)
-import CollectiblesItemType from "CollectiblesItemType" /* 2115 */;
-import AvatarDecorationRecord from "AvatarDecorationRecord" /* 8245 */;
-import NameplateRecord from "NameplateRecord" /* 2113 */;
-import ProfileEffectRecord from "ProfileEffectRecord" /* 8246 */;
-import ProfileFrameRecord from "ProfileFrameRecord" /* 8247 */;
-import SKURecord from "SKURecord" /* 2169 */;
-import BaseWishlistItemRecord from "BaseWishlistItemRecord" /* 8683 */;
+// Module 8687 (CollectiblesWishlistItemRecord)
+import CollectiblesItemType from "CollectiblesItemType" /* 2116 */;
+import AvatarDecorationRecord from "AvatarDecorationRecord" /* 8249 */;
+import NameplateRecord from "NameplateRecord" /* 2114 */;
+import ProfileEffectRecord from "ProfileEffectRecord" /* 8250 */;
+import ProfileFrameRecord from "ProfileFrameRecord" /* 8251 */;
+import SKURecord from "SKURecord" /* 2170 */;
+import BaseWishlistItemRecord from "BaseWishlistItemRecord" /* 8686 */;
 
 require = fn;
 function createCollectiblesItemFromServerResponse(collectibles_item) {
@@ -24,7 +24,7 @@ function createCollectiblesItemFromServerResponse(collectibles_item) {
     return null;
   }
 }
-let closure_3 = fn(8244).transformSKUToCollectiblesItem;
+let closure_3 = fn(8248).transformSKUToCollectiblesItem;
 const SKUProductLines = fn(1071).SKUProductLines;
 const prototype = function CollectiblesWishlistItemRecord(bundle_items) {
   const tmp2 = new prototype(bundle_items, tmp);

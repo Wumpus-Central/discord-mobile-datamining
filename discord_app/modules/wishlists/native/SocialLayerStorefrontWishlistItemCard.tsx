@@ -1,17 +1,17 @@
-// === Module 13669: SocialLayerStorefrontWishlistItemCard ===
+// === Module 13694: SocialLayerStorefrontWishlistItemCard ===
 
-// Module 13669 (SocialLayerStorefrontWishlistItemCard)
+// Module 13694 (SocialLayerStorefrontWishlistItemCard)
 import nativeDefault from "native" /* 575 */;
-import FastImageDefault from "FastImage" /* 5864 */;
-import SlayerStorefrontItemCardDefault from "SlayerStorefrontItemCard" /* 8753 */;
+import FastImageDefault from "FastImage" /* 5866 */;
+import SlayerStorefrontItemCardDefault from "SlayerStorefrontItemCard" /* 8756 */;
 import noop from "module_19" /* 19 */;
-import ApplicationStore from "ApplicationStore" /* 2167 */;
-import SentGiftsStore from "SentGiftsStore" /* 13667 */;
+import ApplicationStore from "ApplicationStore" /* 2168 */;
+import SentGiftsStore from "SentGiftsStore" /* 13692 */;
 
 const require = fn;
 const jsxProd = fn(21);
 ({ jsx: closure_6, Fragment: metroImportDefault, jsxs: closure_8 } = jsxProd);
-const createStyles = fn(5151);
+const createStyles = fn(5154);
 let obj2 = { applicationIcon: null, nestedCard: null };
 let size = { position: "absolute", top: nativeDefault.space.PX_8, left: nativeDefault.space.PX_8, width: 24, height: 24, borderRadius: nativeDefault.radii.sm, zIndex: 1 };
 obj2.applicationIcon = size;

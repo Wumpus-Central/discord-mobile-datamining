@@ -1,6 +1,6 @@
-// === Module 5997: SecondaryIndexMapUtils ===
+// === Module 5999: SecondaryIndexMapUtils ===
 
-// Module 5997 (SecondaryIndexMapUtils)
+// Module 5999 (SecondaryIndexMapUtils)
 import _modDef1345 from "module_1345" /* 1345 */;
 import size from "module_2" /* 2 */;
 

@@ -1,14 +1,14 @@
-// === Module 15552: UserProfileActivityEmptyStates ===
+// === Module 15607: UserProfileActivityEmptyStates ===
 
-// Module 15552 (UserProfileActivityEmptyStates)
+// Module 15607 (UserProfileActivityEmptyStates)
 import apply from "apply" /* 12 */;
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1112 */;
-import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5579 */;
-import Text_Text from "Text/Text" /* 5670 */;
-import components_Button_Button from "components/Button/Button" /* 5684 */;
-import ChannelActionCreatorsDefault from "ChannelActionCreators" /* 7913 */;
-import openUserSettings from "openUserSettings" /* 8164 */;
+import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5581 */;
+import Text_Text from "Text/Text" /* 5672 */;
+import components_Button_Button from "components/Button/Button" /* 5686 */;
+import ChannelActionCreatorsDefault from "ChannelActionCreators" /* 7917 */;
+import openUserSettings from "openUserSettings" /* 8168 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
 
@@ -94,7 +94,7 @@ let items = [
     return intl.string(util.t.YolGh4);
   }
 ];
-const createStyles = fn(5151);
+const createStyles = fn(5154);
 let obj = { container: { alignItems: "center", paddingVertical: nativeDefault.space.PX_32, gap: nativeDefault.space.PX_16 }, text: null, centeredText: null, buttons: null };
 let obj3 = { alignItems: "center", paddingVertical: nativeDefault.space.PX_32, gap: nativeDefault.space.PX_16 };
 obj.text = { gap: nativeDefault.space.PX_8, alignItems: "center" };
@@ -108,9 +108,9 @@ const memoResult = noop.memo(function UserProfileActivityEmptyOtherUser(user) {
   let name;
   ({ guildId, channelId } = user);
   const tmp = closure_10();
-  name = name(5765).getName(guildId, channelId, user);
+  name = name(5767).getName(guildId, channelId, user);
   const intl = user(1112).intl;
-  let obj = name(5765);
+  let obj = name(5767);
   items = [user.id];
   let obj2 = {
     heading: intl.formatToPlainString(user(1112).t.sjSitP, { name }),
@@ -133,7 +133,7 @@ const memoResult = noop.memo(function UserProfileActivityEmptyOtherUser(user) {
   const intl2 = user(1112).intl;
   obj4.text = intl2.string(user(1112).t["g33r/P"]);
   obj4.onPress = callback;
-  obj3.children = closure_7(user(5684).Button, obj4);
+  obj3.children = closure_7(user(5686).Button, obj4);
   obj2.children = closure_7(View, obj3);
   return closure_7(EmptyState, obj2);
 });

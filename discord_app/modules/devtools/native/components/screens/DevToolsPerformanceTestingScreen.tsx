@@ -1,9 +1,9 @@
-// === Module 17548: DevToolsPerformanceTestingScreen ===
+// === Module 17605: DevToolsPerformanceTestingScreen ===
 
-// Module 17548 (DevToolsPerformanceTestingScreen)
+// Module 17605 (DevToolsPerformanceTestingScreen)
 import nativeDefault from "native" /* 575 */;
-import useSafeAreaInsetsDefault from "useSafeAreaInsets" /* 1631 */;
-import DevToolsNavigator from "DevToolsNavigator" /* 16178 */;
+import useSafeAreaInsetsDefault from "useSafeAreaInsets" /* 1632 */;
+import DevToolsNavigator from "DevToolsNavigator" /* 16233 */;
 import noop from "module_19" /* 19 */;
 
 const require = globalThis.__r;
@@ -11,7 +11,7 @@ const require = globalThis.__r;
 require = fn;
 const ScrollView = fn(17).ScrollView;
 const jsx = fn(21).jsx;
-const createStyles = fn(5151);
+const createStyles = fn(5154);
 let obj = { container: { backgroundColor: nativeDefault.colors.BACKGROUND_BASE_LOW, padding: nativeDefault.space.PX_16 } };
 let closure_5 = createStyles.createStyles(obj);
 const obj3 = { backgroundColor: nativeDefault.colors.BACKGROUND_BASE_LOW, padding: nativeDefault.space.PX_16 };
@@ -28,9 +28,9 @@ export default noop.memo(function DevToolsPerformanceTestingScreen() {
   const entries = Object.entries(require("DevToolsScreens").PerformanceTestingScreens);
   obj4.children = entries.map((item) => {
     [tmp, ] = item;
-    return jsx(screenKey(6756).TableRow, {
+    return jsx(screenKey(6759).TableRow, {
       label: tmp2,
-      icon: jsx(screenKey(6756).TableRow.Icon, { IconComponent: tmp3 }),
+      icon: jsx(screenKey(6759).TableRow.Icon, { IconComponent: tmp3 }),
       arrow: true,
       onPress() {
         if (null != screenKey.push) {

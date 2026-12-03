@@ -1,10 +1,10 @@
 // === Module 10413: PresenceActivityStatus ===
 
 // Module 10413 (PresenceActivityStatus)
-import ActivityTypes from "ActivityTypes" /* 5536 */;
-import AppsIcon from "AppsIcon" /* 6731 */;
-import GameControllerIcon2 from "GameControllerIcon" /* 7820 */;
-import isEmbeddedActivityDefault from "isEmbeddedActivity" /* 9258 */;
+import ActivityTypes from "ActivityTypes" /* 5538 */;
+import AppsIcon from "AppsIcon" /* 6734 */;
+import GameControllerIcon2 from "GameControllerIcon" /* 7824 */;
+import isEmbeddedActivityDefault from "isEmbeddedActivity" /* 9261 */;
 import ActivityStatusIconDefault from "ActivityStatusIcon" /* 10408 */;
 import TvIcon from "TvIcon" /* 10409 */;
 import ActivityStatusTextDefault from "ActivityStatusText" /* 10411 */;

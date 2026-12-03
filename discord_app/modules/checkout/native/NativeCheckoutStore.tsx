@@ -1,18 +1,18 @@
-// === Module 5932: NativeCheckoutStore ===
+// === Module 5934: NativeCheckoutStore ===
 
-// Module 5932 (NativeCheckoutStore)
+// Module 5934 (NativeCheckoutStore)
 import _mod1259 from "module_1259" /* 1259 */;
-import _mod5066 from "module_5066" /* 5066 */;
-import ContextUtilsDefault from "ContextUtils" /* 5941 */;
-import OrderActionCreators from "OrderActionCreators" /* 5942 */;
-import payments_OrderActionCreators from "payments/OrderActionCreators" /* 5943 */;
+import _mod5069 from "module_5069" /* 5069 */;
+import ContextUtilsDefault from "ContextUtils" /* 5943 */;
+import OrderActionCreators from "OrderActionCreators" /* 5944 */;
+import payments_OrderActionCreators from "payments/OrderActionCreators" /* 5945 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
-import OrderRecord from "OrderRecord" /* 5933 */;
+import OrderRecord from "OrderRecord" /* 5935 */;
 
 require = fn;
-const OrderStatus = fn(5894).OrderStatus;
+const OrderStatus = fn(5896).OrderStatus;
 [exports.NativeCheckoutStoreContext, closure_7] = ContextUtilsDefault();
 let context = noop.createContext("unset_context");
 const size = fn(2);
@@ -21,14 +21,14 @@ let result = size.fileFinishedImporting("modules/checkout/native/NativeCheckoutS
 export const NativeCheckoutStoreContextOrNull = context;
 export function useNativeCheckoutStore(arg0) {
   if (shallow === undefined) {
-    shallow = _mod5066.shallow;
+    shallow = _mod5069.shallow;
   }
   const tmp3 = closure_7();
   return _mod1259.useStoreWithEqualityFn(tmp3, arg0, shallow);
 }
 export function useNativeCheckoutStoreOrNull(arg0) {
   if (shallow === undefined) {
-    shallow = _mod5066.shallow;
+    shallow = _mod5069.shallow;
   }
   context = noop.useContext(context);
   let storeWithEqualityFn = null;
@@ -96,7 +96,7 @@ export function createNativeStore(arg0) {
             const obj2 = { value, done: true };
             return obj2;
           } else {
-            return { value: "JSON", done: "JSON" };
+            return { value: "JSON", done: null };
           }
         } else {
           try {
@@ -191,7 +191,7 @@ export function createNativeStore(arg0) {
           const obj2 = { value, done: true };
           return obj2;
         } else {
-          return { value: "JSON", done: "JSON" };
+          return { value: "JSON", done: null };
         }
       } else {
         try {
@@ -333,7 +333,7 @@ export function createNativeStore(arg0) {
           const obj2 = { value, done: true };
           return obj2;
         } else {
-          return { value: "JSON", done: "JSON" };
+          return { value: "JSON", done: null };
         }
       } else {
         try {
@@ -446,7 +446,7 @@ export function createNativeStore(arg0) {
           const obj2 = { value, done: true };
           return obj2;
         } else {
-          return { value: "JSON", done: "JSON" };
+          return { value: "JSON", done: null };
         }
       } else {
         try {
@@ -518,7 +518,7 @@ export function createNativeStore(arg0) {
             c4 = 0;
             closure_130_0({ isCreateOrderLoading: false });
             c6 = 3;
-            return { value: "JSON", done: "JSON" };
+            return { value: "JSON", done: null };
           }
         } catch (tmp42) {
           closure_3 = tmp42;
@@ -554,7 +554,7 @@ export function createNativeStore(arg0) {
           const obj2 = { value, done: true };
           return obj2;
         } else {
-          return { value: "JSON", done: "JSON" };
+          return { value: "JSON", done: null };
         }
       } else {
         try {
@@ -625,7 +625,7 @@ export function createNativeStore(arg0) {
             c3 = 0;
             closure_129_0({ isCreateOrderLoading: false });
             c5 = 3;
-            return { value: "JSON", done: "JSON" };
+            return { value: "JSON", done: null };
           }
         } catch (tmp41) {
           closure_2 = tmp41;
@@ -668,5 +668,5 @@ export function createNativeStore(arg0) {
     };
     obj.onOrderRetryCancellation = runRevertOrderToDraft;
     return obj;
-  }, _mod5066.shallow);
+  }, _mod5069.shallow);
 }

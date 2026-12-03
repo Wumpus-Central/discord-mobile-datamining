@@ -1,8 +1,8 @@
-// === Module 15365: isOnXbox ===
+// === Module 15413: isOnXbox ===
 
-// Module 15365 (isOnXbox)
-import Constants from "Constants" /* 2147 */;
-import ActivityGamePlatforms from "ActivityGamePlatforms" /* 7832 */;
+// Module 15413 (isOnXbox)
+import Constants from "Constants" /* 2148 */;
+import ActivityGamePlatforms from "ActivityGamePlatforms" /* 7836 */;
 import size from "module_2" /* 2 */;
 
 let closure_2 = Constants.XBOX_ACTIVITY_APPLICATION_ID;

@@ -1,7 +1,7 @@
-// === Module 18844: useConjureProjectPickerOptions ===
+// === Module 19213: useConjureProjectPickerOptions ===
 
-// Module 18844 (useConjureProjectPickerOptions)
-import useConjureProjects from "useConjureProjects" /* 18742 */;
+// Module 19213 (useConjureProjectPickerOptions)
+import useConjureProjects from "useConjureProjects" /* 19121 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;

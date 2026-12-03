@@ -1,13 +1,13 @@
-// === Module 9328: useGameProfileInvite ===
+// === Module 9331: useGameProfileInvite ===
 
-// Module 9328 (useGameProfileInvite)
+// Module 9331 (useGameProfileInvite)
 import DurationsDefault from "Durations" /* 1088 */;
-import InstantInviteActionCreatorsDefault from "InstantInviteActionCreators" /* 7884 */;
+import InstantInviteActionCreatorsDefault from "InstantInviteActionCreators" /* 7888 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import noop from "module_19" /* 19 */;
-import GameStore from "GameStore" /* 2143 */;
-import GuildMembershipStore from "GuildMembershipStore" /* 5002 */;
-import InviteStore from "InviteStore" /* 5768 */;
+import GameStore from "GameStore" /* 2144 */;
+import GuildMembershipStore from "GuildMembershipStore" /* 5005 */;
+import InviteStore from "InviteStore" /* 5770 */;
 
 const require = globalThis.__r;
 
@@ -85,7 +85,7 @@ let closure_9 = asyncGeneratorStep(async (arg0) => {
       const obj3 = { value, done: true };
       return obj3;
     } else {
-      return { value: "JSON", done: "JSON" };
+      return { value: "JSON", done: null };
     }
   } else {
     try {
@@ -123,7 +123,7 @@ let closure_9 = asyncGeneratorStep(async (arg0) => {
         throw error;
       }
       c4 = 3;
-      return { value: "JSON", done: "JSON" };
+      return { value: "JSON", done: null };
     } catch (tmp22) {
       c4 = tmp;
       throw tmp22;

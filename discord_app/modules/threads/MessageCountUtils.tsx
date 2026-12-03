@@ -1,6 +1,6 @@
-// === Module 8336: MessageCountUtils ===
+// === Module 8340: MessageCountUtils ===
 
-// Module 8336 (MessageCountUtils)
+// Module 8340 (MessageCountUtils)
 import SnowflakeUtilsDefault from "SnowflakeUtils" /* 11 */;
 import util from "util" /* 1112 */;
 import ThreadConstants from "ThreadConstants" /* 1111 */;

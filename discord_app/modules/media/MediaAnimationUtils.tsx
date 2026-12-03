@@ -1,6 +1,6 @@
-// === Module 1493: MediaAnimationUtils ===
+// === Module 1494: MediaAnimationUtils ===
 
-// Module 1493 (MediaAnimationUtils)
+// Module 1494 (MediaAnimationUtils)
 import size from "module_2" /* 2 */;
 
 let tmp2 = /\.gif($|\?|#)/i;

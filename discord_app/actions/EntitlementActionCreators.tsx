@@ -1,6 +1,6 @@
-// === Module 8291: EntitlementActionCreators ===
+// === Module 8295: EntitlementActionCreators ===
 
-// Module 8291 (EntitlementActionCreators)
+// Module 8295 (EntitlementActionCreators)
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 
@@ -23,7 +23,7 @@ let closure_5 = async function _fetchUserEntitlements(arg0) {
         const obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "JSON", done: "JSON" };
+        return { value: "JSON", done: null };
       }
     } else {
       try {

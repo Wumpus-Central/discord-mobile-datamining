@@ -1,6 +1,6 @@
-// === Module 18711: conjureLinkifyBareDomains ===
+// === Module 19088: conjureLinkifyBareDomains ===
 
-// Module 18711 (conjureLinkifyBareDomains)
+// Module 19088 (conjureLinkifyBareDomains)
 import size from "module_2" /* 2 */;
 
 function linkifyToken(arg0) {

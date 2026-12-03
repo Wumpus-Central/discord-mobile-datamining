@@ -1,9 +1,9 @@
-// === Module 20171: AuditLogActionCreators ===
+// === Module 20541: AuditLogActionCreators ===
 
-// Module 20171 (AuditLogActionCreators)
+// Module 20541 (AuditLogActionCreators)
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import HTTPUtils from "HTTPUtils" /* 1286 */;
-import GuildSettingsAuditLogStore from "GuildSettingsAuditLogStore" /* 20166 */;
+import GuildSettingsAuditLogStore from "GuildSettingsAuditLogStore" /* 20536 */;
 
 require = fn;
 function makeRequest(arg0, arg1) {
@@ -109,7 +109,7 @@ export function filterByUserId(id, guildId) {
       if (!tmp5) {
         if (null != guildId) {
           DispatcherDefault.dispatch({ type: "AUDIT_LOG_FETCH_START" });
-          const obj2 = { userId: id, action: "t", targetId: "backgroundColor" };
+          const obj2 = { userId: id, action: "t", targetId: "code" };
           const tmp10Result = DispatcherDefault;
           nextPromise = makeRequest(guildId, obj2).then((body) => {
             ({ audit_log_entries, integrations, users, webhooks, guild_scheduled_events, auto_moderation_rules, threads, application_commands } = body.body);

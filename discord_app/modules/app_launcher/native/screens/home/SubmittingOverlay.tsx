@@ -1,16 +1,16 @@
-// === Module 12782: SubmittingOverlay ===
+// === Module 12775: SubmittingOverlay ===
 
-// Module 12782 (SubmittingOverlay)
+// Module 12775 (SubmittingOverlay)
 import jsxProd from "jsxProd" /* 21 */;
 import nativeDefault from "native" /* 575 */;
-import _mod1656 from "module_1656" /* 1656 */;
-import spring_spring from "spring/spring" /* 5681 */;
-import springPresets from "springPresets" /* 5687 */;
-import ButtonEllipsis from "ButtonEllipsis" /* 5701 */;
-import createStyles from "createStyles" /* 5151 */;
+import _mod1657 from "module_1657" /* 1657 */;
+import spring_spring from "spring/spring" /* 5683 */;
+import springPresets from "springPresets" /* 5689 */;
+import ButtonEllipsis from "ButtonEllipsis" /* 5703 */;
+import createStyles from "createStyles" /* 5154 */;
 import size from "module_2" /* 2 */;
 
-const _modDef1656 = _mod1656;
+const _modDef1657 = _mod1657;
 
 const jsx = jsxProd.jsx;
 const obj = { ellipsis: { backgroundColor: nativeDefault.colors.BACKGROUND_SCRIM, justifyContent: "center", alignItems: "center" } };
@@ -41,7 +41,7 @@ export function SubmittingOverlay(submitting) {
   SubmittingOverlayTsx1.__closure = items1;
   SubmittingOverlayTsx1.__workletHash = 16951680167717;
   SubmittingOverlayTsx1.__initData = tmp4;
-  const animatedStyle = _mod1656.useAnimatedStyle(SubmittingOverlayTsx1);
+  const animatedStyle = _mod1657.useAnimatedStyle(SubmittingOverlayTsx1);
   const obj2 = { style: null, children: null };
   const items2 = [submitting.style, tmp.ellipsis, animatedStyle];
   obj2.style = items2;
@@ -49,5 +49,5 @@ export function SubmittingOverlay(submitting) {
     submitting = jsx(ButtonEllipsis.Ellipsis, { variant: "active", size: "md" });
   }
   obj2.children = submitting;
-  return jsx(_modDef1656.View, { style: null, children: null });
+  return jsx(_modDef1657.View, { style: null, children: null });
 }

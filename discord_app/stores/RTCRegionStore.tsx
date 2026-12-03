@@ -1,6 +1,6 @@
-// === Module 5458: RTCRegionStore ===
+// === Module 5460: RTCRegionStore ===
 
-// Module 5458 (RTCRegionStore)
+// Module 5460 (RTCRegionStore)
 import applyDefault from "apply" /* 12 */;
 import initializeDefault from "initialize" /* 504 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;

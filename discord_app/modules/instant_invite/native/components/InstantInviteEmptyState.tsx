@@ -2,7 +2,7 @@
 
 // Module 10519 (InstantInviteEmptyState)
 import nativeDefault from "native" /* 575 */;
-import FreeFormTextInputDefault from "FreeFormTextInput" /* 7219 */;
+import FreeFormTextInputDefault from "FreeFormTextInput" /* 7222 */;
 import InstantInviteUtilsDefault from "InstantInviteUtils" /* 10501 */;
 import _modDef10520 from "module_10520" /* 10520 */;
 import noop from "module_19" /* 19 */;
@@ -12,7 +12,7 @@ const require = fn;
 const View = fn(17).View;
 const jsxProd = fn(21);
 ({ jsx: hasOwnProperty, jsxs: closure_6 } = jsxProd);
-const createStyles = fn(5151);
+const createStyles = fn(5154);
 let obj2 = { container: { padding: 16 }, emptyStateContainer: { padding: 0, marginBottom: 16 }, emptyStateArt: { marginBottom: 16 }, emptyStateTitle: { marginBottom: 4 }, linkContainer: { maxWidth: "100%", flexDirection: "row", marginBottom: 8, gap: 8 }, inviteInput: { flexShrink: 1 }, expireCaption: { marginBottom: 16 }, settingsButton: null };
 let size = { width: 48, height: 48, justifyContent: "center", alignItems: "center", backgroundColor: nativeDefault.colors.BACKGROUND_BASE_LOWEST, borderRadius: nativeDefault.radii.xs };
 obj2.settingsButton = size;
@@ -50,7 +50,7 @@ export default function InstantInviteEmptyState(link) {
   obj6.onPress = onPressSettings;
   obj6.style = tmp.settingsButton;
   obj6.children = closure_5(stateFromStores(10521).SettingsIcon, {});
-  items2[1] = closure_5(stateFromStores(6765).PressableOpacity, obj6);
+  items2[1] = closure_5(stateFromStores(6768).PressableOpacity, obj6);
   obj4.children = items2;
   items1[1] = closure_6(View, obj4);
   const obj7 = { style: tmp.expireCaption, variant: "body-xs/medium", color: "text-muted", children: null };
@@ -61,7 +61,7 @@ export default function InstantInviteEmptyState(link) {
     const intl5 = tmp2(1112).intl;
     obj8.text = intl5.string(tmp2(1112).t.Ej3B3Y);
     obj8.onPress = onShare;
-    items1[3] = closure_5(tmp2(5684).Button, obj8);
+    items1[3] = closure_5(tmp2(5686).Button, obj8);
     obj2.children = items1;
     return closure_6(View, obj2);
   } else {

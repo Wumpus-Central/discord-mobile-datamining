@@ -1,13 +1,13 @@
-// === Module 7315: PhoneActionCreators ===
+// === Module 7318: PhoneActionCreators ===
 
-// Module 7315 (PhoneActionCreators)
+// Module 7318 (PhoneActionCreators)
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import HTTPUtils from "HTTPUtils" /* 1286 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
 
 require = fn;
-let closure_5 = fn(7313).PHONE_VERIFICATION_MODAL_KEY;
+let closure_5 = fn(7316).PHONE_VERIFICATION_MODAL_KEY;
 const Endpoints = fn(1071).Endpoints;
 const size = fn(2);
 const result = size.fileFinishedImporting("modules/phone/PhoneActionCreators.tsx");
@@ -94,7 +94,7 @@ export default {
       const request = { url: constants.VERIFY_PHONE, headers: obj4, body: { phone, code }, oldFormErrors: true, trackedActionData: { event: phone(1265).NetworkActionNames.USER_VERIFY_PHONE }, rejectWithError: null };
       { event: phone(1265).NetworkActionNames.USER_VERIFY_PHONE };
       request.rejectWithError = phone(1286).rejectWithMigratedError();
-      yield code(5822).post(request);
+      yield code(5824).post(request);
       closure_128_0 = value;
       if (closure_129_2) {
         code(572).dispatch({ type: "MODAL_POP", key });

@@ -1,8 +1,8 @@
-// === Module 11997: startAuthorizationNoHook ===
+// === Module 11999: startAuthorizationNoHook ===
 
-// Module 11997 (startAuthorizationNoHook)
-import LinkingDefault from "Linking" /* 5856 */;
-import useAuthorizationApp from "useAuthorizationApp" /* 7571 */;
+// Module 11999 (startAuthorizationNoHook)
+import LinkingDefault from "Linking" /* 5858 */;
+import useAuthorizationApp from "useAuthorizationApp" /* 7574 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 
 require = fn;
@@ -17,7 +17,7 @@ let closure_5 = async function _startAuthorizationNoHook(arg0) {
       const obj2 = { value, done: true };
       return obj2;
     } else {
-      return { value: "JSON", done: "JSON" };
+      return { value: "JSON", done: null };
     }
   } else {
     try {

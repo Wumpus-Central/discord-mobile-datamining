@@ -1,22 +1,22 @@
-// === Module 16986: QuestDockBountyHeader ===
+// === Module 17043: QuestDockBountyHeader ===
 
-// Module 16986 (QuestDockBountyHeader)
+// Module 17043 (QuestDockBountyHeader)
 import nativeDefault from "native" /* 575 */;
-import QuestTypes from "QuestTypes" /* 6015 */;
-import AnalyticsTypes from "AnalyticsTypes" /* 9639 */;
-import QuestDisclosureModalActionCreatorsDefault from "QuestDisclosureModalActionCreators" /* 16880 */;
+import QuestTypes from "QuestTypes" /* 6017 */;
+import AnalyticsTypes from "AnalyticsTypes" /* 9641 */;
+import QuestDisclosureModalActionCreatorsDefault from "QuestDisclosureModalActionCreators" /* 16937 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
 get_ActivityIndicator = fn(17);
 ({ View: closure_4, StyleSheet } = get_ActivityIndicator);
-const QuestDockMode = fn(6012).QuestDockMode;
-const QuestDockConstants = fn(16861);
+const QuestDockMode = fn(6014).QuestDockMode;
+const QuestDockConstants = fn(16918);
 ({ QUEST_DOCK_COLLAPSED_HEADER_PADDING_LEFT, QUEST_DOCK_MODE_CHANGE_PHYSICS_CLAMPED: closure_6 } = QuestDockConstants);
 const jsxProd = fn(21);
 ({ jsx: metroImportDefault, jsxs: closure_8 } = jsxProd);
 const PX_32 = nativeDefault.space.PX_32;
-const createStyles = fn(5151);
+const createStyles = fn(5154);
 let obj = { title: { lineHeight: 16 }, wrapper: { alignItems: "center", alignSelf: "stretch", display: "flex", flexDirection: "row", gap: nativeDefault.space.PX_12, justifyContent: "flex-start", flex: 1, paddingLeft: nativeDefault.space.PX_12 - QUEST_DOCK_COLLAPSED_HEADER_PADDING_LEFT }, productIcon: null, crossFadeWrapper: null, copy: null, promotedLabel: null, smokeArt: null, smokeArtFade: null };
 let size = { backgroundColor: nativeDefault.colors.BACKGROUND_BASE_LOWEST, borderRadius: nativeDefault.radii.sm, flexGrow: 0, flexShrink: 0, height: PX_32, width: PX_32 };
 obj.productIcon = size;

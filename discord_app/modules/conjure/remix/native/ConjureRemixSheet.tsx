@@ -2,16 +2,20 @@
 
 // Module 10593 (ConjureRemixSheet)
 import nativeDefault from "native" /* 575 */;
-import ActionSheetActionCreators from "ActionSheetActionCreators" /* 5579 */;
-import AppsIcon from "AppsIcon" /* 6731 */;
-import TableRowIcon from "TableRowIcon" /* 6768 */;
+import _mod1657 from "module_1657" /* 1657 */;
+import ActionSheetActionCreators from "ActionSheetActionCreators" /* 5581 */;
+import timing_timing from "timing/timing" /* 5698 */;
+import AppsIcon from "AppsIcon" /* 6734 */;
+import TableRowIcon from "TableRowIcon" /* 6771 */;
 import ConjureRemix from "ConjureRemix" /* 10595 */;
 import conjureCopyDefaultNameDefault from "conjureCopyDefaultName" /* 10598 */;
-import ConjureServerPickerSheetDefault from "ConjureServerPickerSheet" /* 10608 */;
+import ConjureServerPickerSheetDefault from "ConjureServerPickerSheet" /* 10609 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
-import GuildStore from "GuildStore" /* 5022 */;
+import GuildStore from "GuildStore" /* 5025 */;
+
+const require = globalThis.__r;
 
 require = fn;
 const View = fn(17).View;
@@ -19,25 +23,32 @@ const jsxProd = fn(21);
 ({ jsx: closure_8, jsxs: closure_9 } = jsxProd);
 const ConjureRemixSheet = "ConjureRemixSheet";
 const ConjureRemixServerSheet = "ConjureRemixServerSheet";
-const createStyles = fn(5151);
+const createStyles = fn(5154);
 let closure_12 = createStyles.createStyles((arg0) => {
-  const obj = { list: { gap: nativeDefault.space.PX_24, paddingBottom: arg0 + nativeDefault.space.PX_24 }, footer: null, footerBody: null };
+  const obj = { list: { gap: nativeDefault.space.PX_24, paddingBottom: arg0 + nativeDefault.space.PX_24 }, footer: null, footerBody: null, permissions: null, permissionsScreen: null };
   const obj2 = { gap: nativeDefault.space.PX_24, paddingBottom: arg0 + nativeDefault.space.PX_24 };
   obj.footer = { backgroundColor: nativeDefault.colors.MOBILE_ACTIONSHEET_BACKGROUND, paddingHorizontal: nativeDefault.space.PX_16, paddingTop: nativeDefault.space.PX_16 };
   const obj3 = { backgroundColor: nativeDefault.colors.MOBILE_ACTIONSHEET_BACKGROUND, paddingHorizontal: nativeDefault.space.PX_16, paddingTop: nativeDefault.space.PX_16 };
   obj.footerBody = { gap: nativeDefault.space.PX_16 };
+  const obj4 = { gap: nativeDefault.space.PX_16 };
+  obj.permissions = { gap: nativeDefault.space.PX_8 };
+  const obj5 = { gap: nativeDefault.space.PX_8 };
+  obj.permissionsScreen = { gap: nativeDefault.space.PX_16, paddingBottom: arg0 + nativeDefault.space.PX_24 };
   return obj;
 });
+let closure_13 = { code: "(function ConjureRemixSheetTsx1(){let[slideOffset,SLIDE_DISTANCE]=this.__closure;return{opacity:1-Math.abs(slideOffset.get())/SLIDE_DISTANCE,transform:[{translateX:slideOffset.get()}]};})" };
 const size = fn(2);
 let result = size.fileFinishedImporting("modules/conjure/remix/native/ConjureRemixSheet.tsx");
 
 export default function ConjureRemixSheet(project) {
   project = project.project;
+  _require = project;
   let str = project.mode;
   if (str === undefined) {
     str = "copy";
   }
-  let onRemixed = project.onRemixed;
+  const onRemixed = project.onRemixed;
+  importDefault = onRemixed;
   const shareTicket = project.shareTicket;
   setDestination = undefined;
   noop = undefined;
@@ -45,17 +56,18 @@ export default function ConjureRemixSheet(project) {
   c9 = undefined;
   c10 = undefined;
   let memo;
-  c12 = undefined;
+  c14 = undefined;
   let stringResult1;
   let id;
-  c15 = undefined;
-  closure_16 = undefined;
+  c17 = undefined;
+  closure_18 = undefined;
+  closure_19 = undefined;
   const tmp2 = shareTicket;
-  const tmp3 = onRemixed(shareTicket[8])(project, project.currentGuildId, "ConjureRemixSheet");
+  const tmp3 = require("useConjureRemixDestination")(project, project.currentGuildId, "ConjureRemixSheet");
   const guilds = tmp3.guilds;
   ({ destinationGuild, setDestination } = tmp3);
   [tmp5, c5] = setDestination(noop.useState(str), 2);
-  const tmp6 = setDestination(noop.useState(() => conjureCopyDefaultNameDefault(project.name)), 2);
+  const tmp6 = setDestination(noop.useState(() => conjureCopyDefaultNameDefault(_undefined.name)), 2);
   const str2 = tmp6[0];
   const tmp4 = setDestination(noop.useState(str), 2);
   [tmp8, c7] = setDestination(noop.useState(false), 2);
@@ -65,25 +77,51 @@ export default function ConjureRemixSheet(project) {
   [tmp11, c9] = setDestination(noop.useState(null), 2);
   const tmp10 = setDestination(noop.useState(null), 2);
   [tmp13, c10] = setDestination(noop.useState(null), 2);
-  const tmp14 = onRemixed(shareTicket[10])();
-  const height = tmp14.height;
+  const tmp12 = setDestination(noop.useState(null), 2);
+  ({ permissions, loading } = require("useConjureRemixPermissions")(project.id));
+  const tmp15 = setDestination(noop.useState("details"), 2);
+  closure_11 = tmp15[1];
+  let tmp14 = require("useConjureRemixPermissions")(project.id);
+  const sharedValue = require("module_1657").useSharedValue(0);
+  let obj2 = require("module_1657");
+  items = [memo, sharedValue, 32];
+  _require = undefined;
+  importDefault = undefined;
+  [tmp18, tmp19, tmp20] = items;
+  class ConjureRemixSheetTsx1 {
+    constructor() {
+      obj = { opacity: 1 - Math.abs(closure_0.get()) / closure_1, transform: null };
+      obj1 = { translateX: closure_0.get() };
+      items = [];
+      items[0] = obj1;
+      obj.transform = items;
+      return obj;
+    }
+  }
+  const items1 = [tmp19, tmp20];
+  ConjureRemixSheetTsx1.__closure = items1;
+  ConjureRemixSheetTsx1.__workletHash = 11450531526791;
+  ConjureRemixSheetTsx1.__initData = tmp18;
+  const animatedStyle = require("module_1657").useAnimatedStyle(ConjureRemixSheetTsx1);
+  const tmp22 = require("useMeasuredLayout")();
+  const height = tmp22.height;
   let num = 0;
-  ({ ref, onLayout } = tmp14);
+  ({ ref, onLayout } = tmp22);
   if (undefined !== height) {
     num = height;
   }
-  const tmp15Result = c12(num);
-  items = [project, shareTicket];
-  memo = obj.useMemo(() => ConjureRemix.createConjureRemix(project, undefined, shareTicket), items);
-  const items1 = [memo];
-  const effect = obj.useEffect(() => () => memo.dismiss(), items1);
-  const intl = project(tmp2[12]).intl;
-  const stringResult = intl.string(onRemixed(tmp2[13])["maL0+X"]);
-  c12 = stringResult;
-  const intl2 = project(tmp2[12]).intl;
-  stringResult1 = intl2.string(tmp(tmp2[13])["0Vceid"]);
-  const intl3 = project(tmp2[12]).intl;
-  const stringResult2 = intl3.string(onRemixed(tmp2[13])["pgbZu+"]);
+  const tmp23Result = sharedValue(num);
+  const items2 = [project, shareTicket];
+  memo = obj.useMemo(() => ConjureRemix.createConjureRemix(c0, undefined, shareTicket), items2);
+  const items3 = [memo];
+  const effect = obj.useEffect(() => () => memo.dismiss(), items3);
+  const intl = tmp16(tmp2[14]).intl;
+  const stringResult = intl.string(require("module_4356")["maL0+X"]);
+  c14 = stringResult;
+  const intl2 = tmp16(tmp2[14]).intl;
+  stringResult1 = intl2.string(tmp(tmp2[15])["0Vceid"]);
+  const intl3 = tmp16(tmp2[14]).intl;
+  const stringResult2 = intl3.string(require("module_4356")["pgbZu+"]);
   id = undefined;
   if (destinationGuild != null) {
     id = destinationGuild.id;
@@ -91,29 +129,42 @@ export default function ConjureRemixSheet(project) {
   if (id == null) {
     id = null;
   }
-  const tmp12 = setDestination(noop.useState(null), 2);
-  let result = project(tmp2[14]).conjureCopyKeepsUpdates(project, id, "copy" === tmp5);
-  c15 = result;
-  let tmp25 = 0 === tmp(tmp2[15])();
-  if (tmp25) {
-    tmp25 = !tmp8;
-  }
-  if (tmp25) {
-    tmp25 = !tmp9[0];
-  }
-  const tmp19Result = project(tmp2[14]);
-  const tmp26 = project(tmp2[11]).isValidCopyName(str2) && !tmp25;
-  closure_16 = tmp26;
+  let obj3 = require("module_1657");
+  let result = require("conjureCopyPlan").conjureCopyKeepsUpdates(project, id, "copy" === tmp5);
+  c17 = result;
+  const tmp32 = 0 === require("useConjureAppSlotsLeft")() && !tmp8 && !tmp9[0];
+  const tmp16Result = require("conjureCopyPlan");
+  const tmp33 = require("ConjureRemix").isValidCopyName(str2) && !tmp32;
+  closure_18 = tmp33;
   if (tmp13 == null) {
     let stringResult3 = null;
-    if (tmp25) {
-      const intl4 = tmp19(tmp2[12]).intl;
-      stringResult3 = intl4.string(tmp(tmp2[13])["lh+h/p"]);
+    if (tmp32) {
+      const intl4 = tmp16(tmp2[14]).intl;
+      stringResult3 = intl4.string(tmp(tmp2[15])["lh+h/p"]);
     }
   }
-  const intl5 = tmp19(tmp2[12]).intl;
-  const items2 = [id, stringResult, guilds, stringResult1, setDestination];
-  const tmp19Result2 = project(tmp2[11]);
+  const intl5 = tmp16(tmp2[14]).intl;
+  let tmp36 = null != destinationGuild;
+  const tmp16Result2 = require("ConjureRemix");
+  if (tmp36) {
+    tmp36 = permissions.length > 0;
+  }
+  let tmp37 = tmp36;
+  if (tmp36) {
+    tmp37 = "permissions" === tmp15[0];
+  }
+  const items4 = [sharedValue];
+  closure_19 = obj.useCallback((arg0) => {
+    closure_11(arg0);
+    let num = -32;
+    if ("permissions" === arg0) {
+      num = 32;
+    }
+    const obj = _mod1657;
+    const withTimingResult = timing_timing.withTiming(num, { duration: 0 });
+    const result = sharedValue.set(obj.withSequence(withTimingResult, timing_timing.withTiming(0, { duration: 200 })));
+  }, items4);
+  const items5 = [id, stringResult, guilds, stringResult1, setDestination];
   const callback = obj.useCallback(() => {
     const obj2 = { key: ConjureRemixServerSheet, stackingBehavior: "stack", content: null };
     const obj3 = {
@@ -132,13 +183,13 @@ export default function ConjureRemixSheet(project) {
     obj4.icon = React5(TableRowIcon.TableRowIcon, { IconComponent: AppsIcon.AppsIcon });
     obj4.selected = null == id;
     obj4.onPick = function onPick() {
-      return setDestination(project(shareTicket[8]).CONJURE_REMIX_LIBRARY);
+      return setDestination(c0(shareTicket[8]).CONJURE_REMIX_LIBRARY);
     };
     obj3.otherOption = obj4;
     obj2.content = React5(tmp, obj3);
     obj.showActionSheet(obj2);
-  }, items2);
-  const items3 = [tmp26, id, result, str2, onRemixed, project, memo];
+  }, items5);
+  const items6 = [tmp33, id, result, str2, onRemixed, project, memo];
   const callback1 = obj.useCallback(guilds(function*() {
     if (c4 === 2) {
       c4 = 3;
@@ -150,7 +201,7 @@ export default function ConjureRemixSheet(project) {
         const obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "JSON", done: "JSON" };
+        return { value: "JSON", done: null };
       }
     } else {
       try {
@@ -162,36 +213,36 @@ export default function ConjureRemixSheet(project) {
             throw value;
           } else if (arg0 === 2) {
             c4 = 3;
-            const obj4 = { value, done: true };
-            return obj4;
+            const obj5 = { value, done: true };
+            return obj5;
           } else {
-            onRemixed = tmp5;
+            _undefined = tmp5;
             closure_129_0 = undefined;
             closure_129_1 = undefined;
             let projectId;
             let guildId;
             closure_129_4 = undefined;
-            let tmp88 = closure_16;
-            if (closure_16) {
+            let tmp99 = closure_18;
+            if (closure_18) {
               guild(true);
-              _undefined(null);
+              _undefined2(null);
               closure_129_0 = null;
-              if (c15) {
-                const obj7 = { name: str2, copy: true };
-                let obj10 = obj7;
+              if (c17) {
+                const obj8 = { name: str2, copy: true };
+                let obj11 = obj8;
               } else {
-                obj10 = { name: str2 };
+                obj11 = { name: str2 };
               }
-              memo.confirm(id, obj10, (arg0, arg1) => {
-                let tmp = closure_2_15;
-                if (closure_2_15) {
+              memo.confirm(id, obj11, (arg0, arg1) => {
+                let tmp = closure_2_17;
+                if (closure_2_17) {
                   tmp = null != arg1;
                 }
                 if (!tmp) {
                   closure_0 = arg0;
-                  onRemixed(shareTicket[16]).hideActionSheet(c10);
+                  c1(shareTicket[19]).hideActionSheet(c10);
                   closure_1(arg0, arg1);
-                  const obj = onRemixed(shareTicket[16]);
+                  const obj = c1(shareTicket[19]);
                 }
               });
               c3 = num10;
@@ -206,54 +257,62 @@ export default function ConjureRemixSheet(project) {
               throw value;
             } else if (arg0 === 2) {
               c4 = 3;
-              const obj11 = { value, done: true };
-              return obj11;
+              const obj12 = { value, done: true };
+              return obj12;
             } else {
               closure_129_1 = value;
-              tmp88 = null;
+              tmp99 = null;
               if (null != closure_129_1) {
                 if (closure_129_1.ok) {
-                  const result = _var(tmp2[14]).sendConjureCopyFirstMessage(closure_130_0, closure_129_1.projectId, closure_130_14);
-                  const obj3 = _var(tmp2[14]);
+                  const result = _var(tmp2[16]).sendConjureCopyFirstMessage(closure_130_0, closure_129_1.projectId, closure_130_16);
+                  let tmp14 = closure_130_17;
+                  if (!closure_130_17) {
+                    tmp14 = tmp99 == closure_129_1.guildId;
+                  }
+                  if (!tmp14) {
+                    const result1 = _var(tmp2[23]).allowConjureRemixPermissions(closure_129_1.projectId, closure_130_0.id);
+                    const obj4 = _var(tmp2[23]);
+                  }
+                  const obj3 = _var(tmp2[16]);
                 }
-                if (tmp88 != closure_129_0) {
+                if (tmp99 != closure_129_0) {
                   if (closure_129_1.ok) {
                     c4 = 3;
-                    return { value: "JSON", done: "JSON" };
+                    return { value: "JSON", done: null };
                   } else {
-                    _var(tmp2[20]).presentError(closure_129_1.message);
+                    _var(tmp2[24]).presentError(closure_129_1.message);
                     if (!closure_129_1.kept) {
-                      const conjureProjectLeave = _var(tmp2[21]).requestConjureProjectLeave(closure_129_0, { type: "remix_not_created" });
-                      const obj9 = _var(tmp2[21]);
+                      const conjureProjectLeave = _var(tmp2[25]).requestConjureProjectLeave(closure_129_0, { type: "remix_not_created" });
+                      const obj10 = _var(tmp2[25]);
                     }
                     c4 = 3;
-                    const obj12 = { value: undefined, done: true };
-                    return obj12;
+                    const obj13 = { value: undefined, done: true };
+                    return obj13;
                   }
                 } else if (closure_129_1.ok) {
                   projectId = closure_129_1.projectId;
                   guildId = closure_129_1.guildId;
                   guild = guild.getGuild(guildId);
                   let name;
-                  if (guild != tmp88) {
+                  if (guild != tmp99) {
                     name = guild.name;
                   }
                   _var = name;
-                  if (name == tmp88) {
+                  if (name == tmp99) {
                     _var = "";
                   }
                   closure_130_9(_var);
                   c3 = 2;
                   c4 = num10;
-                  const obj13 = { value: _var(tmp2[22]).publishConjureCopy(projectId, guildId), done: false };
-                  return obj13;
+                  const obj14 = { value: _var(tmp2[23]).publishConjureCopy(projectId, guildId, closure_130_0.id), done: false };
+                  return obj14;
                 } else {
                   closure_130_10(closure_129_1.message);
                   closure_130_8(closure_129_1.kept);
                   closure_130_7(false);
                   c4 = 3;
-                  const obj14 = { value: undefined, done: true };
-                  return obj14;
+                  const obj15 = { value: undefined, done: true };
+                  return obj15;
                 }
               }
             }
@@ -262,132 +321,188 @@ export default function ConjureRemixSheet(project) {
             throw value;
           } else if (arg0 === 2) {
             c4 = 3;
-            const obj15 = { value, done: true };
-            return obj15;
+            const obj16 = { value, done: true };
+            return obj16;
           } else {
             closure_129_4 = value;
-            tmp88 = closure_129_4;
+            tmp99 = closure_129_4;
             if (null != closure_129_4) {
-              onRemixed(tmp2[16]).hideActionSheet(closure_1_10);
-              const obj16 = onRemixed(tmp2[16]);
-              _var(tmp2[22]).openConjureCopy(guildId, closure_129_4.appChannelId);
+              _undefined(tmp2[19]).hideActionSheet(closure_1_10);
+              const obj17 = _undefined(tmp2[19]);
+              _var(tmp2[23]).openConjureCopy(guildId, closure_129_4.appChannelId);
               c4 = 3;
               let obj = { value: undefined, done: true };
               return obj;
             }
           }
-          onRemixed(tmp2[16]).hideActionSheet(closure_1_10);
+          _undefined(tmp2[19]).hideActionSheet(closure_1_10);
           closure_130_1(projectId, guildId);
-          const obj5 = onRemixed(tmp2[16]);
+          const obj6 = _undefined(tmp2[19]);
         }
         c4 = 3;
-      } catch (tmp82) {
+      } catch (tmp93) {
         c4 = tmp;
-        throw tmp82;
+        throw tmp93;
       }
     }
-  }), items3);
-  let obj2 = { startExpanded: true, keyboardShouldPersistTaps: "handled", header: null, footer: null, children: null };
-  let obj3 = { title: null, subtitle: null };
-  const intl6 = tmp19(tmp2[12]).intl;
-  obj3.title = intl6.formatToPlainString(onRemixed(tmp2[13]).vU1gB6, { projectName: project.name });
-  const intl7 = tmp19(tmp2[12]).intl;
-  obj3.subtitle = intl7.string(onRemixed(tmp2[13]).PrV2rD);
-  obj2.header = closure_8(project(tmp2[24]).BottomSheetTitleHeader, obj3);
-  let obj5 = { style: tmp15Result.footer, ref, onLayout, children: null };
-  const obj6 = { bottom: true, style: tmp15Result.footerBody, children: null };
-  let tmp31Result = null;
+  }), items6);
+  let obj4 = { startExpanded: true, keyboardShouldPersistTaps: "handled", header: null, footer: null, children: null };
+  let obj5 = { title: null, subtitle: null };
+  const intl6 = tmp16(tmp2[14]).intl;
+  obj5.title = intl6.formatToPlainString(require("module_4356").vU1gB6, { projectName: project.name });
+  const intl7 = tmp16(tmp2[14]).intl;
+  obj5.subtitle = intl7.string(require("module_4356").PrV2rD);
+  obj4.header = closure_8(require("BottomSheetTitleHeader").BottomSheetTitleHeader, obj5);
+  const obj7 = { style: tmp23Result.footer, ref, onLayout, children: null };
+  let obj8 = { bottom: true, style: tmp23Result.footerBody, children: null };
+  let tmp40Result = null;
   if (null != tmp13) {
-    let obj7 = { accessibilityRole: "alert", children: null };
-    const obj8 = { variant: "body-xs/normal", color: "text-feedback-critical", children: tmp13 };
-    obj7.children = tmp31(tmp19(tmp2[26]).Text, obj8);
-    tmp31Result = tmp31(tmp32, obj7);
+    const obj9 = { accessibilityRole: "alert", children: null };
+    let obj10 = { variant: "body-xs/normal", color: "text-feedback-critical", children: tmp13 };
+    obj9.children = tmp40(tmp16(tmp2[29]).Text, obj10);
+    tmp40Result = tmp40(tmp41, obj9);
   }
-  const items4 = [tmp31Result, , ];
-  let tmp31Result3 = null;
+  const items7 = [tmp40Result, , , ];
+  let tmp40Result4 = null;
   if (null != tmp11) {
-    let obj9 = { accessibilityLiveRegion: "polite", children: null };
-    let obj10 = { variant: "body-xs/normal", color: "text-muted", children: null };
-    const intl8 = tmp19(tmp2[12]).intl;
-    let obj11 = { projectName: str2.trim(), server: tmp11 };
-    obj10.children = intl8.formatToPlainString(tmp(tmp2[13]).O25g5n, obj11);
-    obj9.children = tmp31(tmp19(tmp2[26]).Text, obj10);
-    tmp31Result3 = tmp31(tmp32, obj9);
+    let obj11 = { accessibilityLiveRegion: "polite", children: null };
+    let obj12 = { variant: "body-xs/normal", color: "text-muted", children: null };
+    const intl8 = tmp16(tmp2[14]).intl;
+    let obj13 = { projectName: str2.trim(), server: tmp11 };
+    obj12.children = intl8.formatToPlainString(tmp(tmp2[15]).O25g5n, obj13);
+    obj11.children = tmp40(tmp16(tmp2[29]).Text, obj12);
+    tmp40Result4 = tmp40(tmp41, obj11);
   }
-  items4[1] = tmp31Result3;
-  let obj4 = { projectName: project.name };
-  const stringResult4 = intl5.string(onRemixed(tmp2[13]).XWgAfc);
-  items4[2] = closure_8(project(tmp2[27]).Button, { variant: "primary", size: "md", text: intl5.string(onRemixed(tmp2[13]).XWgAfc), loading: tmp8, disabled: !tmp26, onPress: callback1 });
-  obj6.children = items4;
-  obj5.children = c9(project(tmp2[25]).SafeAreaPaddingView, obj6);
-  obj2.footer = closure_8(str2, obj5);
-  let obj13 = { style: tmp15Result.list, children: null };
-  let obj14 = { label: null, value: null, onChange: null, maxLength: null, disabled: null };
-  const intl9 = tmp19(tmp2[12]).intl;
-  obj14.label = intl9.string(onRemixed(tmp2[13])["7gI+sw"]);
-  obj14.value = str2;
-  obj14.onChange = tmp6[1];
-  obj14.maxLength = project(tmp2[29]).MAX_PROJECT_NAME_LENGTH;
-  obj14.disabled = tmp8;
-  const items5 = [closure_8(project(tmp2[28]).TextInput, obj14), , ];
-  let obj15 = { title: stringResult, hasIcons: true, children: null };
-  if (null != destinationGuild) {
-    let obj16 = { guild: destinationGuild, size: tmp19(tmp2[32]).GuildIconSizes.SMALL_32 };
-    let tmp31Result4 = tmp31(tmp(tmp2[32]), obj16);
-    const tmpResult = tmp(tmp2[32]);
-  } else {
-    const obj17 = { IconComponent: tmp19(tmp2[19]).AppsIcon };
-    tmp31Result4 = tmp31(tmp19(tmp2[18]).TableRowIcon, obj17);
+  items7[1] = tmp40Result4;
+  if (tmp36) {
+    if (!tmp37) {
+      let obj14 = { variant: "primary", size: "md", text: null, disabled: null, onPress: null };
+      const intl9 = tmp16(tmp2[14]).intl;
+      obj14.text = intl9.string(tmp16(tmp2[14]).t.PDTjLN);
+      let tmp46 = !tmp33;
+      if (tmp33) {
+        tmp46 = loading;
+      }
+      obj14.disabled = tmp46;
+      obj14.onPress = function onPress() {
+        return closure_19("permissions");
+      };
+    }
+    items7[2] = tmp40(tmp45, obj14);
+    let tmp40Result5 = null;
+    if (tmp37) {
+      let obj15 = { variant: "secondary", size: "md", text: null, disabled: null, onPress: null };
+      const intl10 = tmp16(tmp2[14]).intl;
+      obj15.text = intl10.string(tmp16(tmp2[14]).t["13/7kX"]);
+      obj15.disabled = tmp8;
+      obj15.onPress = function onPress() {
+        return closure_19("details");
+      };
+      tmp40Result5 = tmp40(tmp16(tmp2[30]).Button, obj15);
+    }
+    items7[3] = tmp40Result5;
+    obj8.children = items7;
+    obj7.children = tmp42(tmp16(tmp2[28]).SafeAreaPaddingView, obj8);
+    obj4.footer = tmp40(tmp41, obj7);
+    let obj16 = { style: animatedStyle, children: null };
+    if (tmp37) {
+      if (null != destinationGuild) {
+        let obj17 = { style: tmp23Result.permissionsScreen, children: null };
+        const obj18 = { variant: "body-md/normal", color: "text-subtle", children: null };
+        const intl16 = tmp16(tmp2[14]).intl;
+        const obj19 = { projectName: str2.trim(), server: destinationGuild.name };
+        obj18.children = intl16.formatToPlainString(tmp(tmp2[15])["j6ScA+"], obj19);
+        const items8 = [tmp40(tmp16(tmp2[29]).Text, obj18), ];
+        const obj20 = { style: tmp23Result.permissions, children: null };
+        const obj21 = { variant: "body-sm/medium", color: "text-subtle", accessibilityRole: "header", children: null };
+        const intl17 = tmp16(tmp2[14]).intl;
+        obj21.children = intl17.string(tmp(tmp2[15]).BQlj3j);
+        const items9 = [tmp40(tmp16(tmp2[29]).Text, obj21), ];
+        const obj22 = { permissions };
+        items9[1] = tmp40(tmp(tmp2[31]), obj22);
+        obj20.children = items9;
+        items8[1] = tmp42(tmp41, obj20);
+        obj17.children = items8;
+        let obj23 = obj17;
+      }
+      obj16.children = tmp42(tmp41, obj23);
+      obj4.children = tmp40(tmp49, obj16);
+      return tmp40(tmp16(tmp2[26]).ActionSheet, obj4);
+    }
+    obj23 = { style: tmp23Result.list, children: null };
+    const obj24 = { label: null, value: null, onChange: null, maxLength: null, disabled: null };
+    const intl11 = tmp16(tmp2[14]).intl;
+    obj24.label = intl11.string(tmp(tmp2[15])["7gI+sw"]);
+    obj24.value = str2;
+    obj24.onChange = tmp6[1];
+    obj24.maxLength = tmp16(tmp2[33]).MAX_PROJECT_NAME_LENGTH;
+    obj24.disabled = tmp8;
+    const items10 = [tmp40(tmp16(tmp2[32]).TextInput, obj24), , ];
+    const obj25 = { title: stringResult, hasIcons: true, children: null };
+    if (null != destinationGuild) {
+      const obj26 = { guild: destinationGuild, size: tmp16(tmp2[36]).GuildIconSizes.SMALL_32 };
+      let tmp40Result6 = tmp40(tmp(tmp2[36]), obj26);
+      const tmpResult = tmp(tmp2[36]);
+    } else {
+      const obj27 = { IconComponent: tmp16(tmp2[22]).AppsIcon };
+      tmp40Result6 = tmp40(tmp16(tmp2[21]).TableRowIcon, obj27);
+    }
+    const obj28 = { icon: tmp40Result6, label: null, labelLineClamp: 1, arrow: true, disabled: null, onPress: null };
+    let name;
+    if (destinationGuild != null) {
+      name = destinationGuild.name;
+    }
+    if (name == null) {
+      name = stringResult1;
+    }
+    obj28.label = name;
+    obj28.disabled = tmp8;
+    obj28.onPress = callback;
+    obj25.children = tmp40(tmp16(tmp2[35]).TableRow, obj28);
+    items10[1] = tmp40(tmp16(tmp2[34]).TableRowGroup, obj25);
+    const obj29 = { title: stringResult2, hasIcons: true, value: null, onChange: null, accessibilityLabel: null, children: null };
+    let str4 = "remix";
+    if (result) {
+      str4 = "copy";
+    }
+    obj29.value = str4;
+    obj29.onChange = function onChange(arg0) {
+      return _undefined2(arg0);
+    };
+    obj29.accessibilityLabel = stringResult2;
+    const obj30 = { value: "copy", icon: null, label: null, subLabel: null, disabled: null };
+    const obj31 = { IconComponent: tmp16(tmp2[39]).CopyIcon };
+    obj30.icon = tmp40(tmp16(tmp2[21]).TableRowIcon, obj31);
+    const intl12 = tmp16(tmp2[14]).intl;
+    obj30.label = intl12.string(tmp(tmp2[15]).sx5jYE);
+    const intl13 = tmp16(tmp2[14]).intl;
+    obj30.subLabel = intl13.string(tmp(tmp2[15])["S+Fcvd"]);
+    let changesType = tmp8;
+    if (!tmp8) {
+      changesType = tmp3.changesType;
+    }
+    obj30.disabled = changesType;
+    const items11 = [tmp40(tmp16(tmp2[38]).TableRadioRow, obj30), ];
+    const obj32 = { value: "remix", icon: null, label: null, subLabel: null, disabled: null };
+    const obj33 = { IconComponent: tmp16(tmp2[40]).MagicWandIcon };
+    obj32.icon = tmp40(tmp16(tmp2[21]).TableRowIcon, obj33);
+    const intl14 = tmp16(tmp2[14]).intl;
+    obj32.label = intl14.string(tmp(tmp2[15]).ZdvGpk);
+    const intl15 = tmp16(tmp2[14]).intl;
+    obj32.subLabel = intl15.string(tmp(tmp2[15]).EIh4da);
+    obj32.disabled = tmp8;
+    items11[1] = tmp40(tmp16(tmp2[38]).TableRadioRow, obj32);
+    obj29.children = items11;
+    items10[2] = tmp42(tmp16(tmp2[37]).TableRadioGroup, obj29);
+    obj23.children = items10;
   }
-  const obj18 = { icon: tmp31Result4, label: null, labelLineClamp: 1, arrow: true, disabled: null, onPress: null };
-  let name;
-  if (destinationGuild != null) {
-    name = destinationGuild.name;
+  const obj34 = { variant: "primary", size: "md", text: intl5.string(require("module_4356").XWgAfc), loading: tmp8, disabled: null, onPress: null };
+  let tmp47 = !tmp33;
+  if (tmp33) {
+    tmp47 = loading;
   }
-  if (name == null) {
-    name = stringResult1;
-  }
-  obj18.label = name;
-  obj18.disabled = tmp8;
-  obj18.onPress = callback;
-  obj15.children = closure_8(project(tmp2[31]).TableRow, obj18);
-  items5[1] = closure_8(project(tmp2[30]).TableRowGroup, obj15);
-  const obj19 = { title: stringResult2, hasIcons: true, value: null, onChange: null, accessibilityLabel: null, children: null };
-  let str3 = "remix";
-  if (result) {
-    str3 = "copy";
-  }
-  obj19.value = str3;
-  obj19.onChange = function onChange(arg0) {
-    return _undefined(arg0);
-  };
-  obj19.accessibilityLabel = stringResult2;
-  const obj20 = { value: "copy", icon: null, label: null, subLabel: null, disabled: null };
-  let obj12 = { variant: "primary", size: "md", text: intl5.string(onRemixed(tmp2[13]).XWgAfc), loading: tmp8, disabled: !tmp26, onPress: callback1 };
-  obj20.icon = closure_8(project(tmp2[18]).TableRowIcon, { IconComponent: project(tmp2[35]).CopyIcon });
-  const intl10 = tmp19(tmp2[12]).intl;
-  obj20.label = intl10.string(onRemixed(tmp2[13]).sx5jYE);
-  const intl11 = tmp19(tmp2[12]).intl;
-  obj20.subLabel = intl11.string(onRemixed(tmp2[13])["S+Fcvd"]);
-  let changesType = tmp8;
-  if (!tmp8) {
-    changesType = tmp3.changesType;
-  }
-  obj20.disabled = changesType;
-  const items6 = [closure_8(project(tmp2[34]).TableRadioRow, obj20), ];
-  const obj22 = { value: "remix", icon: null, label: null, subLabel: null, disabled: null };
-  const obj21 = { IconComponent: project(tmp2[35]).CopyIcon };
-  obj22.icon = closure_8(project(tmp2[18]).TableRowIcon, { IconComponent: project(tmp2[36]).MagicWandIcon });
-  const intl12 = tmp19(tmp2[12]).intl;
-  obj22.label = intl12.string(onRemixed(tmp2[13]).ZdvGpk);
-  const intl13 = tmp19(tmp2[12]).intl;
-  obj22.subLabel = intl13.string(onRemixed(tmp2[13]).EIh4da);
-  obj22.disabled = tmp8;
-  items6[1] = closure_8(project(tmp2[34]).TableRadioRow, obj22);
-  obj19.children = items6;
-  items5[2] = c9(project(tmp2[33]).TableRadioGroup, obj19);
-  obj13.children = items5;
-  obj2.children = c9(str2, obj13);
-  return closure_8(project(tmp2[23]).ActionSheet, obj2);
+  obj34.disabled = tmp47;
+  obj34.onPress = callback1;
+  obj14 = obj34;
 };
 export const CONJURE_REMIX_SHEET_KEY = "ConjureRemixSheet";

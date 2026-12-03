@@ -1,11 +1,11 @@
-// === Module 9388: HTMLParserLinkUtils ===
+// === Module 9391: HTMLParserLinkUtils ===
 
-// Module 9388 (HTMLParserLinkUtils)
-import UnicodeSanitizationUtils from "UnicodeSanitizationUtils" /* 5793 */;
-import MarkupLinkRule2 from "MarkupLinkRule" /* 6633 */;
-import HTMLParserRunUtils from "HTMLParserRunUtils" /* 9387 */;
+// Module 9391 (HTMLParserLinkUtils)
+import UnicodeSanitizationUtils from "UnicodeSanitizationUtils" /* 5795 */;
+import MarkupLinkRule2 from "MarkupLinkRule" /* 6635 */;
+import HTMLParserRunUtils from "HTMLParserRunUtils" /* 9390 */;
 import _objectWithoutProperties from "_objectWithoutProperties" /* 109 */;
-import t from "module_2071" /* 2071 */;
+import t from "module_2072" /* 2072 */;
 
 const require = globalThis.__r;
 const MarkupLinkRuleDefault = MarkupLinkRule2;
@@ -389,7 +389,7 @@ function validateSplitURLs(items) {
   }
 }
 let closure_3 = ["rawURL"];
-const HTMLParserConstants = fn(9362);
+const HTMLParserConstants = fn(9365);
 ({ ALLOWED_MAILTO_HEADERS: hasOwnProperty, BIDI_CONTROL_CHARACTERS: closure_6, BIDI_CONTROL_CHARACTERS_GLOBAL: metroImportDefault, BIDI_PARAGRAPH_SEPARATOR: closure_8, BIDI_PARAGRAPH_SEPARATORS: closure_9, BROKEN_URL_SCHEME_IN_LABEL: closure_10, EMAIL_IN_LABEL: closure_11, HTTP_URL_SCHEME: closure_12, URL_IN_LABEL: map1, URL_LABEL_IGNORABLE_CHARACTERS: closure_14, URL_MATCH: closure_15, URL_TEXT_BOUNDARY: closure_16 } = HTMLParserConstants);
 let obj = { text: t.defaultRules.text, link: null, url: null };
 let obj2 = {};

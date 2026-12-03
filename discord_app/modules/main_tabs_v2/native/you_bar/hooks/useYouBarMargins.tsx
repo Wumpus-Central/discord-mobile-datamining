@@ -1,13 +1,13 @@
-// === Module 16863: useYouBarMargins ===
+// === Module 16920: useYouBarMargins ===
 
-// Module 16863 (useYouBarMargins)
+// Module 16920 (useYouBarMargins)
 import nativeDefault from "native" /* 575 */;
 import utils_PlatformUtils from "utils/PlatformUtils" /* 1360 */;
-import useSafeAreaInsetsDefault from "useSafeAreaInsets" /* 1631 */;
-import useChatLayoutDefault from "useChatLayout" /* 5330 */;
-import useToken from "useToken" /* 5661 */;
-import VoicePanelDockLayout from "VoicePanelDockLayout" /* 11447 */;
-import YouBarConstants from "YouBarConstants" /* 16864 */;
+import useSafeAreaInsetsDefault from "useSafeAreaInsets" /* 1632 */;
+import useChatLayoutDefault from "useChatLayout" /* 5333 */;
+import useToken from "useToken" /* 5663 */;
+import VoicePanelDockLayout from "VoicePanelDockLayout" /* 11451 */;
+import YouBarConstants from "YouBarConstants" /* 16921 */;
 import size from "module_2" /* 2 */;
 
 ({ YOU_BAR_MARGIN_IOS: c3, YOU_BAR_MARGIN: closure_4 } = YouBarConstants);

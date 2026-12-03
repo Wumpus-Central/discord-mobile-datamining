@@ -2,8 +2,8 @@
 
 // Module 10596 (conjureRemixConnection)
 import DispatcherDefault from "Dispatcher" /* 572 */;
-import conjureProjectSockets from "conjureProjectSockets" /* 7721 */;
-import ConjureWorkerTickets from "ConjureWorkerTickets" /* 7722 */;
+import conjureProjectSockets from "conjureProjectSockets" /* 7724 */;
+import ConjureWorkerTickets from "ConjureWorkerTickets" /* 7725 */;
 import _slicedToArray from "module_32" /* 32 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 
@@ -19,7 +19,7 @@ let closure_5 = async function _acceptRemix(arg0) {
       const obj2 = { value, done: true };
       return obj2;
     } else {
-      return { value: "JSON", done: "JSON" };
+      return { value: "JSON", done: null };
     }
   } else {
     try {

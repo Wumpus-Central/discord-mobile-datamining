@@ -1,9 +1,9 @@
-// === Module 12118: usePendingFolderGuildIds ===
+// === Module 12120: usePendingFolderGuildIds ===
 
-// Module 12118 (usePendingFolderGuildIds)
+// Module 12120 (usePendingFolderGuildIds)
 import initialize from "initialize" /* 504 */;
-import UserGuildJoinRequestStore from "UserGuildJoinRequestStore" /* 5185 */;
-import GuildStore from "GuildStore" /* 5022 */;
+import UserGuildJoinRequestStore from "UserGuildJoinRequestStore" /* 5188 */;
+import GuildStore from "GuildStore" /* 5025 */;
 
 require = fn;
 const size = fn(2);

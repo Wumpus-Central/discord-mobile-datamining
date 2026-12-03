@@ -1,8 +1,8 @@
-// === Module 20356: EnableCommunitySharedStyles ===
+// === Module 20726: EnableCommunitySharedStyles ===
 
-// Module 20356 (EnableCommunitySharedStyles)
+// Module 20726 (EnableCommunitySharedStyles)
 import _mod17 from "module_17" /* 17 */;
-import createStyles from "createStyles" /* 5151 */;
+import createStyles from "createStyles" /* 5154 */;
 import size from "module_2" /* 2 */;
 
 const Platform = _mod17.Platform;

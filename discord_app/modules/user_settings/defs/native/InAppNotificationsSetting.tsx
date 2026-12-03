@@ -1,16 +1,16 @@
-// === Module 17284: InAppNotificationsSetting ===
+// === Module 17341: InAppNotificationsSetting ===
 
-// Module 17284 (InAppNotificationsSetting)
+// Module 17341 (InAppNotificationsSetting)
 import Constants from "Constants" /* 1071 */;
 import util from "util" /* 1112 */;
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1257 */;
-import _modDef3285 from "module_3285" /* 3285 */;
-import UserSettings from "UserSettings" /* 4976 */;
-import SettingsConstants from "SettingsConstants" /* 8375 */;
-import FocusModeUtils from "FocusModeUtils" /* 10684 */;
-import notifications_NotificationSettingsUtils from "notifications/NotificationSettingsUtils" /* 16008 */;
-import MobileNotifSettings from "MobileNotifSettings" /* 17285 */;
-import SettingBuilders_mod from "SettingBuilders" /* 11617 */;
+import _modDef3288 from "module_3288" /* 3288 */;
+import UserSettings from "UserSettings" /* 4979 */;
+import SettingsConstants from "SettingsConstants" /* 8379 */;
+import FocusModeUtils from "FocusModeUtils" /* 10688 */;
+import notifications_NotificationSettingsUtils from "notifications/NotificationSettingsUtils" /* 16063 */;
+import MobileNotifSettings from "MobileNotifSettings" /* 17342 */;
+import SettingBuilders_mod from "SettingBuilders" /* 11619 */;
 import size from "module_2" /* 2 */;
 
 const AnalyticEvents = Constants.AnalyticEvents;
@@ -57,13 +57,13 @@ const obj3 = {};
 const merged1 = Object.assign(obj);
 obj3.useTitle = function useTitle() {
   const intl = util.intl;
-  return intl.string(_modDef3285.sH5mu9);
+  return intl.string(_modDef3288.sH5mu9);
 };
 obj3.useDescription = function useRedesignInAppNotificationsDescription() {
   const focusModeEnabled = FocusModeUtils.useFocusModeEnabled();
   const intl = util.intl;
   const string = intl.string;
-  const tmp2 = _modDef3285;
+  const tmp2 = _modDef3288;
   if (focusModeEnabled) {
     let stringResult = string(tmp2.Zt0MV8);
   } else {

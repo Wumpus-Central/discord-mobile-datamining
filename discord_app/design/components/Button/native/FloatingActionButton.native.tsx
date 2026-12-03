@@ -1,18 +1,18 @@
-// === Module 9059: FloatingActionButton ===
+// === Module 9062: FloatingActionButton ===
 
-// Module 9059 (FloatingActionButton)
+// Module 9062 (FloatingActionButton)
 import nativeDefault from "native" /* 575 */;
-import _mod1656 from "module_1656" /* 1656 */;
-import spring_spring from "spring/spring" /* 5681 */;
-import ButtonConstants from "ButtonConstants" /* 5689 */;
-import BaseIconButton from "BaseIconButton" /* 6761 */;
+import _mod1657 from "module_1657" /* 1657 */;
+import spring_spring from "spring/spring" /* 5683 */;
+import ButtonConstants from "ButtonConstants" /* 5691 */;
+import BaseIconButton from "BaseIconButton" /* 6764 */;
 import noop from "module_19" /* 19 */;
 
-const _modDef1656 = _mod1656;
+const _modDef1657 = _mod1657;
 
 require = fn;
 const jsx = fn(21).jsx;
-const createStyles = fn(5151);
+const createStyles = fn(5154);
 const styles = createStyles.createStyles(() => {
   const obj = { button: null, iconButtonPill: null };
   const merged = Object.assign(nativeDefault.shadows.SHADOW_HIGH);
@@ -60,7 +60,7 @@ export function FloatingActionButton(icon) {
   FloatingActionButtonNativeTsx1.__closure = items1;
   FloatingActionButtonNativeTsx1.__workletHash = 14949608342118;
   FloatingActionButtonNativeTsx1.__initData = tmp5;
-  const animatedStyle = _mod1656.useAnimatedStyle(FloatingActionButtonNativeTsx1);
+  const animatedStyle = _mod1657.useAnimatedStyle(FloatingActionButtonNativeTsx1);
   const obj2 = { style: animatedStyle, children: null };
   const obj5 = {};
   const merged1 = Object.assign(merged);
@@ -75,5 +75,5 @@ export function FloatingActionButton(icon) {
   obj5.icon = cloneElementResult;
   ({ button: obj3.style, iconButtonPill: obj3.pillStyle } = tmp2);
   obj2.children = jsx(BaseIconButton.BaseIconButton, {});
-  return jsx(_modDef1656.View, { style: animatedStyle, children: null });
+  return jsx(_modDef1657.View, { style: animatedStyle, children: null });
 }

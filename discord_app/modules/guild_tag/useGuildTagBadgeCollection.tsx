@@ -1,10 +1,10 @@
-// === Module 20244: useGuildTagBadgeCollection ===
+// === Module 20614: useGuildTagBadgeCollection ===
 
-// Module 20244 (useGuildTagBadgeCollection)
+// Module 20614 (useGuildTagBadgeCollection)
 import _mod19 from "module_19" /* 19 */;
-import GuildSettingsStore from "GuildSettingsStore" /* 9136 */;
-import GuildPowerupsStore from "GuildPowerupsStore" /* 8414 */;
-import GuildTagConstants from "GuildTagConstants" /* 8333 */;
+import GuildSettingsStore from "GuildSettingsStore" /* 9139 */;
+import GuildPowerupsStore from "GuildPowerupsStore" /* 8418 */;
+import GuildTagConstants from "GuildTagConstants" /* 8337 */;
 import size from "module_2" /* 2 */;
 
 const useMemo = _mod19.useMemo;

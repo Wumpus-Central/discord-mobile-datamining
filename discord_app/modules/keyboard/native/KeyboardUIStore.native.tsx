@@ -1,21 +1,21 @@
-// === Module 1501: KeyboardUIStore ===
+// === Module 1502: KeyboardUIStore ===
 
-// Module 1501 (KeyboardUIStore)
+// Module 1502 (KeyboardUIStore)
 import Storage5 from "Storage" /* 510 */;
 import discord_common_shallowEqualDefault from "discord_common/shallowEqual" /* 558 */;
 import ExpressionPickerConstants from "ExpressionPickerConstants" /* 1228 */;
-import AppEntryKeyContext from "AppEntryKeyContext" /* 1500 */;
-import AppLauncherNativeConstants from "AppLauncherNativeConstants" /* 1502 */;
-import MediaKeyboardConstants from "MediaKeyboardConstants" /* 1627 */;
-import KeyboardTypes from "KeyboardTypes" /* 1629 */;
-import ChatInputFocused from "ChatInputFocused" /* 1630 */;
-import useSafeAreaInsets from "useSafeAreaInsets" /* 1631 */;
-import NativeSafeAreaInsetsModuleDefault from "NativeSafeAreaInsetsModule" /* 1643 */;
-import KeyboardChatScrollView from "KeyboardChatScrollView" /* 1645 */;
-import KeyboardStateDebuggingDefault from "KeyboardStateDebugging" /* 2020 */;
+import AppEntryKeyContext from "AppEntryKeyContext" /* 1501 */;
+import AppLauncherNativeConstants from "AppLauncherNativeConstants" /* 1503 */;
+import MediaKeyboardConstants from "MediaKeyboardConstants" /* 1628 */;
+import KeyboardTypes from "KeyboardTypes" /* 1630 */;
+import ChatInputFocused from "ChatInputFocused" /* 1631 */;
+import useSafeAreaInsets from "useSafeAreaInsets" /* 1632 */;
+import NativeSafeAreaInsetsModuleDefault from "NativeSafeAreaInsetsModule" /* 1644 */;
+import KeyboardChatScrollView from "KeyboardChatScrollView" /* 1646 */;
+import KeyboardStateDebuggingDefault from "KeyboardStateDebugging" /* 2021 */;
 import PlatformUtils_mod from "PlatformUtils" /* 1380 */;
 import module_560 from "module_560" /* 560 */;
-import SafeAreaStore from "SafeAreaStore" /* 1632 */;
+import SafeAreaStore from "SafeAreaStore" /* 1633 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;

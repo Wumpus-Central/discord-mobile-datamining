@@ -1,20 +1,20 @@
-// === Module 18192: useWaterwheelsActions ===
+// === Module 18246: useWaterwheelsActions ===
 
-// Module 18192 (useWaterwheelsActions)
+// Module 18246 (useWaterwheelsActions)
 import DispatcherDefault from "Dispatcher" /* 572 */;
-import ToastActionCreatorsDefault from "ToastActionCreators" /* 5859 */;
-import openPrivacySettingsDefault from "openPrivacySettings" /* 6501 */;
-import GuildActionCreatorsDefault from "GuildActionCreators" /* 6539 */;
-import WaterwheelsCardTypes from "WaterwheelsCardTypes" /* 8892 */;
-import GameActionCreators from "GameActionCreators" /* 9264 */;
-import NotificationUtilsDefault from "NotificationUtils" /* 13151 */;
-import WaterwheelsDiscoverJoinAttribution from "WaterwheelsDiscoverJoinAttribution" /* 18193 */;
+import ToastActionCreatorsDefault from "ToastActionCreators" /* 5861 */;
+import openPrivacySettingsDefault from "openPrivacySettings" /* 6503 */;
+import GuildActionCreatorsDefault from "GuildActionCreators" /* 6541 */;
+import WaterwheelsCardTypes from "WaterwheelsCardTypes" /* 8895 */;
+import GameActionCreators from "GameActionCreators" /* 9267 */;
+import NotificationUtilsDefault from "NotificationUtils" /* 13146 */;
+import WaterwheelsDiscoverJoinAttribution from "WaterwheelsDiscoverJoinAttribution" /* 18247 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import noop from "module_19" /* 19 */;
-import GameStore from "GameStore" /* 2143 */;
+import GameStore from "GameStore" /* 2144 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
-import GuildStore from "GuildStore" /* 5022 */;
-import PushNotificationPermissionStore from "PushNotificationPermissionStore" /* 13138 */;
+import GuildStore from "GuildStore" /* 5025 */;
+import PushNotificationPermissionStore from "PushNotificationPermissionStore" /* 13133 */;
 
 require = fn;
 function openErrorToast(text) {
@@ -31,8 +31,8 @@ function openWaterwheelsGame() {
   return applyArgumentsResult;
 }
 let closure_16 = async function _openWaterwheelsGame(arg0) {
-  if (c13 === 2) {
-    c13 = 3;
+  if (c14 === 2) {
+    c14 = 3;
     throw new TypeError("Generator functions may not be called on executing generators");
   } else if (tmp26 === 3) {
     if (arg0 === 1) {
@@ -41,40 +41,41 @@ let closure_16 = async function _openWaterwheelsGame(arg0) {
       const obj2 = { value, done: true };
       return obj2;
     } else {
-      return { value: "JSON", done: "JSON" };
+      return { value: "JSON", done: null };
     }
   } else {
     try {
-      c13 = 2;
-      switch (c12) {
+      c14 = 2;
+      switch (c13) {
         case 0:
           if (arg0 === 1) {
-            c13 = 3;
+            c14 = 3;
             throw value;
           } else if (arg0 === 2) {
-            c13 = 3;
+            c14 = 3;
             const obj3 = { value, done: true };
             return obj3;
           } else {
-            closure_6 = tmp3;
-            closure_7 = tmp24;
-            closure_135_0 = closure_0;
-            closure_135_1 = closure_1;
-            closure_135_2 = undefined;
-            closure_135_3 = undefined;
-            closure_135_4 = undefined;
-            closure_135_3 = WaterwheelsDiscoverJoinAttribution.captureDiscoverJoinAttribution(AuthenticationStore, () => {
+            closure_7 = tmp3;
+            closure_8 = tmp24;
+            closure_136_0 = closure_0;
+            closure_136_1 = closure_1;
+            closure_136_2 = closure_2;
+            closure_136_3 = undefined;
+            closure_136_4 = undefined;
+            closure_136_5 = undefined;
+            closure_136_4 = WaterwheelsDiscoverJoinAttribution.captureDiscoverJoinAttribution(AuthenticationStore, () => {
 
             }, DispatcherDefault);
-            c10 = 3;
+            c11 = 3;
             if (null == game.getGame(closure_0)) {
               items = [closure_0];
-              c12 = 4;
-              c13 = 1;
+              c13 = 4;
+              c14 = 1;
               const obj4 = { value: GameActionCreators.fetchGamesWithSupplementalData(items), done: false };
               return obj4;
-            } else if (closure_135_3.isValid()) {
-              closure_135_4 = (function isOpenable() {
+            } else if (closure_136_4.isValid()) {
+              closure_136_5 = (function isOpenable() {
                 game = game.getGame(closure_1_0);
                 let tmp2 = null != game;
                 if (tmp2) {
@@ -83,493 +84,494 @@ let closure_16 = async function _openWaterwheelsGame(arg0) {
                 }
                 return tmp2;
               })();
-              if (closure_135_4) {
-                const obj5 = { gameId: closure_135_0, gameProfileModalChecks: null, source: null };
-                const obj6 = { gameId: closure_135_0, shouldOpenGameProfile: closure_135_4 };
+              if (closure_136_5) {
+                const obj5 = { gameId: closure_136_0, gameProfileModalChecks: null, source: null, presentation: null };
+                const obj6 = { gameId: closure_136_0, shouldOpenGameProfile: closure_136_5 };
                 obj5.gameProfileModalChecks = obj6;
-                obj5.source = closure_134_0(closure_134_2[19]).GameProfileSources.GameSheet;
-                closure_134_1(closure_134_2[18]).openGameProfileModal(obj5);
-                if (closure_135_3.isValid()) {
-                  closure_135_2 = { outcome: "succeeded" };
+                obj5.source = closure_135_0(closure_135_2[19]).GameProfileSources.GameSheet;
+                obj5.presentation = closure_136_2;
+                closure_135_1(closure_135_2[18]).openGameProfileModal(obj5);
+                if (closure_136_4.isValid()) {
+                  closure_136_3 = { outcome: "succeeded" };
                 }
-                const obj15 = closure_134_1(closure_134_2[18]);
+                const obj15 = closure_135_1(closure_135_2[18]);
               } else {
-                closure_135_2 = { outcome: "failed", reason: "other" };
+                closure_136_3 = { outcome: "failed", reason: "other" };
               }
-              c10 = 1;
+              c11 = 1;
             } else {
-              c10 = 9;
+              c11 = 9;
               let outcome;
-              if (closure_135_2 != null) {
-                outcome = closure_135_2.outcome;
+              if (closure_136_3 != null) {
+                outcome = closure_136_3.outcome;
               }
               let isValidResult = "failed" === outcome;
               if (isValidResult) {
-                isValidResult = closure_135_3.isValid();
+                isValidResult = closure_136_4.isValid();
               }
               if (isValidResult) {
-                const intl3 = closure_134_0(closure_134_2[11]).intl;
-                closure_134_14(intl3.string(closure_134_0(closure_134_2[11]).t.F8FvUy));
+                const intl3 = closure_135_0(closure_135_2[11]).intl;
+                closure_135_14(intl3.string(closure_135_0(closure_135_2[11]).t.F8FvUy));
               }
-              c10 = 12;
-              let isValidResult1 = null != closure_135_2;
+              c11 = 12;
+              let isValidResult1 = null != closure_136_3;
               if (isValidResult1) {
-                isValidResult1 = closure_135_3.isValid();
+                isValidResult1 = closure_136_4.isValid();
               }
               if (isValidResult1) {
                 let tmp206Result;
-                if (closure_135_1 != null) {
-                  tmp206Result = tmp206(closure_135_2);
+                if (closure_136_1 != null) {
+                  tmp206Result = tmp206(closure_136_3);
                 }
-                c12 = 16;
-                c13 = 1;
+                c13 = 16;
+                c14 = 1;
                 const obj7 = { value: tmp206Result, done: false };
                 return obj7;
               } else {
-                c10 = 11;
-                c10 = 0;
-                closure_135_3.dispose();
-                c13 = 3;
-                c10 = 0;
-                closure_135_3.dispose();
-                throw closure_11;
+                c11 = 11;
+                c11 = 0;
+                closure_136_4.dispose();
+                c14 = 3;
+                c11 = 0;
+                closure_136_4.dispose();
+                throw closure_12;
               }
             }
           }
         break;
         case 1:
-          closure_8 = closure_11;
-          c10 = 2;
+          closure_9 = closure_12;
+          c11 = 2;
           let outcome1;
-          if (closure_135_2 != null) {
-            outcome1 = closure_135_2.outcome;
+          if (closure_136_3 != null) {
+            outcome1 = closure_136_3.outcome;
           }
           let isValidResult2 = "failed" === outcome1;
           if (isValidResult2) {
-            isValidResult2 = closure_135_3.isValid();
+            isValidResult2 = closure_136_4.isValid();
           }
           if (isValidResult2) {
-            const intl2 = closure_134_0(closure_134_2[11]).intl;
-            closure_134_14(intl2.string(closure_134_0(closure_134_2[11]).t.F8FvUy));
+            const intl2 = closure_135_0(closure_135_2[11]).intl;
+            closure_135_14(intl2.string(closure_135_0(closure_135_2[11]).t.F8FvUy));
           }
-          c10 = 21;
-          let isValidResult3 = null != closure_135_2;
+          c11 = 21;
+          let isValidResult3 = null != closure_136_3;
           if (isValidResult3) {
-            isValidResult3 = closure_135_3.isValid();
+            isValidResult3 = closure_136_4.isValid();
           }
           if (isValidResult3) {
             let tmp179Result;
-            if (closure_135_1 != null) {
-              tmp179Result = tmp179(closure_135_2);
+            if (closure_136_1 != null) {
+              tmp179Result = tmp179(closure_136_3);
             }
-            c12 = 29;
-            c13 = 1;
+            c13 = 29;
+            c14 = 1;
             const obj8 = { value: tmp179Result, done: false };
             return obj8;
           } else {
-            c10 = 20;
-            c10 = 0;
-            closure_135_3.dispose();
-            throw closure_8;
+            c11 = 20;
+            c11 = 0;
+            closure_136_4.dispose();
+            throw closure_9;
           }
         break;
         case 2:
-          closure_3 = closure_11;
-          c10 = 22;
-          let isValidResult4 = null != closure_135_2;
+          closure_4 = closure_12;
+          c11 = 22;
+          let isValidResult4 = null != closure_136_3;
           if (isValidResult4) {
-            isValidResult4 = closure_135_3.isValid();
+            isValidResult4 = closure_136_4.isValid();
           }
           if (!isValidResult4) {
-            c10 = 19;
-            c10 = 0;
-            closure_135_3.dispose();
-            throw closure_3;
+            c11 = 19;
+            c11 = 0;
+            closure_136_4.dispose();
+            throw closure_4;
           } else {
             let tmp151Result;
-            if (closure_135_1 != null) {
-              tmp151Result = tmp151(closure_135_2);
+            if (closure_136_1 != null) {
+              tmp151Result = tmp151(closure_136_3);
             }
-            c12 = 31;
-            c13 = 1;
+            c13 = 31;
+            c14 = 1;
             const obj9 = { value: tmp151Result, done: false };
             return obj9;
           }
         break;
         case 3:
-          c10 = 1;
-          if (closure_135_3.isValid()) {
-            closure_135_2 = { outcome: "failed", reason: "other" };
+          c11 = 1;
+          if (closure_136_4.isValid()) {
+            closure_136_3 = { outcome: "failed", reason: "other" };
           }
-          c10 = 14;
+          c11 = 14;
           let outcome2;
-          if (closure_135_2 != null) {
-            outcome2 = closure_135_2.outcome;
+          if (closure_136_3 != null) {
+            outcome2 = closure_136_3.outcome;
           }
           let isValidResult5 = "failed" === outcome2;
           if (isValidResult5) {
-            isValidResult5 = closure_135_3.isValid();
+            isValidResult5 = closure_136_4.isValid();
           }
           if (isValidResult5) {
-            const intl4 = closure_134_0(closure_134_2[11]).intl;
-            closure_134_14(intl4.string(closure_134_0(closure_134_2[11]).t.F8FvUy));
+            const intl4 = closure_135_0(closure_135_2[11]).intl;
+            closure_135_14(intl4.string(closure_135_0(closure_135_2[11]).t.F8FvUy));
           }
-          c10 = 17;
-          let isValidResult6 = null != closure_135_2;
+          c11 = 17;
+          let isValidResult6 = null != closure_136_3;
           if (isValidResult6) {
-            isValidResult6 = closure_135_3.isValid();
+            isValidResult6 = closure_136_4.isValid();
           }
           if (isValidResult6) {
-            let tmp244Result;
-            if (closure_135_1 != null) {
-              tmp244Result = tmp244(closure_135_2);
+            let tmp245Result;
+            if (closure_136_1 != null) {
+              tmp245Result = tmp245(closure_136_3);
             }
-            c12 = 23;
-            c13 = 1;
-            const obj10 = { value: tmp244Result, done: false };
+            c13 = 23;
+            c14 = 1;
+            const obj10 = { value: tmp245Result, done: false };
             return obj10;
           } else {
-            c10 = 16;
-            c10 = 0;
-            closure_135_3.dispose();
-            c13 = 3;
-            c10 = 0;
-            closure_135_3.dispose();
-            throw closure_11;
+            c11 = 16;
+            c11 = 0;
+            closure_136_4.dispose();
+            c14 = 3;
+            c11 = 0;
+            closure_136_4.dispose();
+            throw closure_12;
           }
         break;
         case 4:
           if (arg0 === 1) {
-            c13 = 3;
+            c14 = 3;
             throw value;
           } else {
-            closure_2 = value;
+            closure_3 = value;
             if (arg0 === 2) {
-              c10 = 4;
+              c11 = 4;
               let outcome3;
-              if (closure_135_2 != null) {
-                outcome3 = closure_135_2.outcome;
+              if (closure_136_3 != null) {
+                outcome3 = closure_136_3.outcome;
               }
               let isValidResult7 = "failed" === outcome3;
               if (isValidResult7) {
-                isValidResult7 = closure_135_3.isValid();
+                isValidResult7 = closure_136_4.isValid();
               }
               if (isValidResult7) {
-                const intl = closure_134_0(closure_134_2[11]).intl;
-                closure_134_14(intl.string(closure_134_0(closure_134_2[11]).t.F8FvUy));
+                const intl = closure_135_0(closure_135_2[11]).intl;
+                closure_135_14(intl.string(closure_135_0(closure_135_2[11]).t.F8FvUy));
               }
-              c10 = 7;
-              let isValidResult8 = null != closure_135_2;
+              c11 = 7;
+              let isValidResult8 = null != closure_136_3;
               if (isValidResult8) {
-                isValidResult8 = closure_135_3.isValid();
+                isValidResult8 = closure_136_4.isValid();
               }
               if (isValidResult8) {
                 let tmp136Result;
-                if (closure_135_1 != null) {
-                  tmp136Result = tmp136(closure_135_2);
+                if (closure_136_1 != null) {
+                  tmp136Result = tmp136(closure_136_3);
                 }
-                c12 = 9;
-                c13 = 1;
+                c13 = 9;
+                c14 = 1;
                 const obj11 = { value: tmp136Result, done: false };
                 return obj11;
               } else {
-                c10 = 6;
-                c10 = 0;
-                closure_135_3.dispose();
-                c13 = 3;
-                c10 = 0;
-                closure_135_3.dispose();
-                throw closure_11;
+                c11 = 6;
+                c11 = 0;
+                closure_136_4.dispose();
+                c14 = 3;
+                c11 = 0;
+                closure_136_4.dispose();
+                throw closure_12;
               }
             }
           }
         break;
         case 5:
-          closure_9 = closure_11;
-          c10 = 8;
-          let isValidResult9 = null != closure_135_2;
+          closure_10 = closure_12;
+          c11 = 8;
+          let isValidResult9 = null != closure_136_3;
           if (isValidResult9) {
-            isValidResult9 = closure_135_3.isValid();
+            isValidResult9 = closure_136_4.isValid();
           }
           if (isValidResult9) {
             let tmp112Result;
-            if (closure_135_1 != null) {
-              tmp112Result = tmp112(closure_135_2);
+            if (closure_136_1 != null) {
+              tmp112Result = tmp112(closure_136_3);
             }
-            c12 = 11;
-            c13 = 1;
+            c13 = 11;
+            c14 = 1;
             const obj12 = { value: tmp112Result, done: false };
             return obj12;
           } else {
-            c10 = 5;
-            c10 = 0;
-            closure_135_3.dispose();
-            throw closure_9;
+            c11 = 5;
+            c11 = 0;
+            closure_136_4.dispose();
+            throw closure_10;
           }
         break;
         case 6:
-          c10 = 0;
-          closure_135_3.dispose();
-          throw closure_11;
+          c11 = 0;
+          closure_136_4.dispose();
+          throw closure_12;
         case 7:
         break;
         case 8:
-          c10 = 6;
+          c11 = 6;
         break;
         case 9:
           if (arg0 === 1) {
-            c13 = 3;
+            c14 = 3;
             throw value;
           } else if (arg0 === 2) {
-            c10 = 0;
-            closure_135_3.dispose();
-            c13 = 3;
+            c11 = 0;
+            closure_136_4.dispose();
+            c14 = 3;
             const obj13 = { value, done: true };
             return obj13;
           }
         break;
         case 10:
-          c10 = 5;
+          c11 = 5;
         break;
         case 11:
           if (arg0 === 1) {
-            c13 = 3;
+            c14 = 3;
             throw value;
           } else if (arg0 === 2) {
-            c10 = 0;
-            closure_135_3.dispose();
-            c13 = 3;
+            c11 = 0;
+            closure_136_4.dispose();
+            c14 = 3;
             const obj14 = { value, done: true };
             return obj14;
           }
         break;
         case 12:
-          game = closure_11;
-          c10 = 13;
-          let isValidResult10 = null != closure_135_2;
+          closure_6 = closure_12;
+          c11 = 13;
+          let isValidResult10 = null != closure_136_3;
           if (isValidResult10) {
-            isValidResult10 = closure_135_3.isValid();
+            isValidResult10 = closure_136_4.isValid();
           }
           if (isValidResult10) {
             let tmp86Result;
-            if (closure_135_1 != null) {
-              tmp86Result = tmp86(closure_135_2);
+            if (closure_136_1 != null) {
+              tmp86Result = tmp86(closure_136_3);
             }
-            c12 = 18;
-            c13 = 1;
+            c13 = 18;
+            c14 = 1;
             const obj16 = { value: tmp86Result, done: false };
             return obj16;
           } else {
-            c10 = 10;
-            c10 = 0;
-            closure_135_3.dispose();
-            throw game;
+            c11 = 10;
+            c11 = 0;
+            closure_136_4.dispose();
+            throw closure_6;
           }
         break;
         case 13:
-          c10 = 0;
-          closure_135_3.dispose();
-          throw closure_11;
+          c11 = 0;
+          closure_136_4.dispose();
+          throw closure_12;
         case 14:
         break;
         case 15:
-          c10 = 11;
+          c11 = 11;
         break;
         case 16:
           if (arg0 === 1) {
-            c13 = 3;
+            c14 = 3;
             throw value;
           } else if (arg0 === 2) {
-            c10 = 0;
-            closure_135_3.dispose();
-            c13 = 3;
+            c11 = 0;
+            closure_136_4.dispose();
+            c14 = 3;
             const obj17 = { value, done: true };
             return obj17;
           }
         break;
         case 17:
-          c10 = 10;
+          c11 = 10;
         break;
         case 18:
           if (arg0 === 1) {
-            c13 = 3;
+            c14 = 3;
             throw value;
           } else if (arg0 === 2) {
-            c10 = 0;
-            closure_135_3.dispose();
-            c13 = 3;
+            c11 = 0;
+            closure_136_4.dispose();
+            c14 = 3;
             const obj18 = { value, done: true };
             return obj18;
           }
         break;
         case 19:
-          closure_4 = closure_11;
-          c10 = 18;
-          let isValidResult11 = null != closure_135_2;
+          game = closure_12;
+          c11 = 18;
+          let isValidResult11 = null != closure_136_3;
           if (isValidResult11) {
-            isValidResult11 = closure_135_3.isValid();
+            isValidResult11 = closure_136_4.isValid();
           }
           if (isValidResult11) {
             let tmp60Result;
-            if (closure_135_1 != null) {
-              tmp60Result = tmp60(closure_135_2);
+            if (closure_136_1 != null) {
+              tmp60Result = tmp60(closure_136_3);
             }
-            c12 = 25;
-            c13 = 1;
+            c13 = 25;
+            c14 = 1;
             const obj20 = { value: tmp60Result, done: false };
             return obj20;
           } else {
-            c10 = 15;
-            c10 = 0;
-            closure_135_3.dispose();
-            throw closure_4;
+            c11 = 15;
+            c11 = 0;
+            closure_136_4.dispose();
+            throw game;
           }
         break;
         case 20:
-          c10 = 0;
-          closure_135_3.dispose();
-          throw closure_11;
+          c11 = 0;
+          closure_136_4.dispose();
+          throw closure_12;
         case 21:
         break;
         case 22:
-          c10 = 16;
+          c11 = 16;
         break;
         case 23:
           if (arg0 === 1) {
-            c13 = 3;
+            c14 = 3;
             throw value;
           } else if (arg0 === 2) {
-            c10 = 0;
-            closure_135_3.dispose();
-            c13 = 3;
+            c11 = 0;
+            closure_136_4.dispose();
+            c14 = 3;
             const obj21 = { value, done: true };
             return obj21;
           }
         break;
         case 24:
-          c10 = 15;
+          c11 = 15;
         break;
         case 25:
           if (arg0 === 1) {
-            c13 = 3;
+            c14 = 3;
             throw value;
           } else if (arg0 === 2) {
-            c10 = 0;
-            closure_135_3.dispose();
-            c13 = 3;
+            c11 = 0;
+            closure_136_4.dispose();
+            c14 = 3;
             const obj22 = { value, done: true };
             return obj22;
           }
         break;
         case 26:
-          c10 = 0;
-          closure_135_3.dispose();
-          throw closure_11;
+          c11 = 0;
+          closure_136_4.dispose();
+          throw closure_12;
         case 27:
-          c10 = 0;
-          closure_135_3.dispose();
-          throw closure_11;
+          c11 = 0;
+          closure_136_4.dispose();
+          throw closure_12;
         case 28:
-          c10 = 20;
+          c11 = 20;
         break;
         case 29:
           if (arg0 === 1) {
-            c13 = 3;
+            c14 = 3;
             throw value;
           } else if (arg0 === 2) {
-            c10 = 0;
-            closure_135_3.dispose();
-            c13 = 3;
+            c11 = 0;
+            closure_136_4.dispose();
+            c14 = 3;
             let obj = { value, done: true };
             return obj;
           }
         break;
         case 30:
-          c10 = 19;
+          c11 = 19;
         break;
         default:
           if (arg0 === 1) {
-            c13 = 3;
+            c14 = 3;
             throw value;
           } else if (arg0 === 2) {
-            c10 = 0;
-            closure_135_3.dispose();
-            c13 = 3;
+            c11 = 0;
+            closure_136_4.dispose();
+            c14 = 3;
             const obj23 = { value, done: true };
             return obj23;
           }
       }
-    } catch (tmp257) {
-      closure_11 = tmp257;
-      switch (c10) {
+    } catch (tmp258) {
+      closure_12 = tmp258;
+      switch (c11) {
         case 0:
-          c13 = tmp23;
-          throw tmp258;
+          c14 = tmp23;
+          throw tmp259;
         case 1:
-          c12 = tmp2;
+          c13 = tmp2;
         break;
         case 2:
-          c12 = tmp;
+          c13 = tmp;
         break;
         case 3:
-          c12 = tmp23;
+          c13 = tmp23;
         break;
         case 4:
-          c12 = tmp21;
+          c13 = tmp21;
         break;
         case 5:
-          c12 = tmp20;
+          c13 = tmp20;
         break;
         case 6:
-          c12 = tmp19;
+          c13 = tmp19;
         break;
         case 7:
-          c12 = tmp18;
+          c13 = tmp18;
         break;
         case 8:
-          c12 = tmp17;
+          c13 = tmp17;
         break;
         case 9:
-          c12 = tmp16;
+          c13 = tmp16;
         break;
         case 10:
-          c12 = tmp15;
+          c13 = tmp15;
         break;
         case 11:
-          c12 = tmp14;
+          c13 = tmp14;
         break;
         case 12:
-          c12 = tmp13;
+          c13 = tmp13;
         break;
         case 13:
-          c12 = tmp12;
+          c13 = tmp12;
         break;
         case 14:
-          c12 = tmp11;
+          c13 = tmp11;
         break;
         case 15:
-          c12 = tmp10;
+          c13 = tmp10;
         break;
         case 16:
-          c12 = tmp9;
+          c13 = tmp9;
         break;
         case 17:
-          c12 = tmp8;
+          c13 = tmp8;
         break;
         case 18:
-          c12 = tmp7;
+          c13 = tmp7;
         break;
         case 19:
-          c12 = tmp6;
+          c13 = tmp6;
         break;
         case 20:
-          c12 = tmp5;
+          c13 = tmp5;
         break;
         case 21:
-          c12 = tmp4;
+          c13 = tmp4;
         break;
         default:
-          c12 = tmp22;
+          c13 = tmp22;
       }
     }
   }
@@ -595,7 +597,7 @@ let closure_18 = async function _requestNotifications() {
       const obj3 = { value, done: true };
       return obj3;
     } else {
-      return { value: "JSON", done: "JSON" };
+      return { value: "JSON", done: null };
     }
   } else {
     try {
@@ -625,7 +627,7 @@ let closure_18 = async function _requestNotifications() {
         return obj;
       }
       c0 = 3;
-      return { value: "JSON", done: "JSON" };
+      return { value: "JSON", done: null };
     } catch (tmp10) {
       c0 = tmp;
       throw tmp10;
@@ -660,7 +662,7 @@ let closure_21 = async function _joinWaterwheelsGuild() {
         let obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "JSON", done: "JSON" };
+        return { value: "JSON", done: null };
       }
     } else {
       try {
@@ -734,7 +736,7 @@ let closure_21 = async function _joinWaterwheelsGuild() {
                 }
               }
               c14 = 3;
-              return { value: "JSON", done: "JSON" };
+              return { value: "JSON", done: null };
             }
           break;
           case 1:
@@ -763,7 +765,7 @@ let closure_21 = async function _joinWaterwheelsGuild() {
                     const obj2 = { value, done: true };
                     return obj2;
                   } else {
-                    return { value: "JSON", done: "JSON" };
+                    return { value: "JSON", done: null };
                   }
                 } else {
                   try {
@@ -903,7 +905,7 @@ let closure_21 = async function _joinWaterwheelsGuild() {
             let isValidResult1 = closure_138_10.isValid();
             if (isValidResult1) {
               isValidResult1 = !(function isJoinFailureAlreadyShown(body) {
-                if (body instanceof closure_1_0(6543).JoinGuildRefusedError) {
+                if (body instanceof closure_1_0(6545).JoinGuildRefusedError) {
                   return true;
                 } else {
                   let code;
@@ -949,7 +951,7 @@ let closure_21 = async function _joinWaterwheelsGuild() {
                     const obj2 = { value, done: true };
                     return obj2;
                   } else {
-                    return { value: "JSON", done: "JSON" };
+                    return { value: "JSON", done: null };
                   }
                 } else {
                   try {
@@ -1088,7 +1090,7 @@ let closure_21 = async function _joinWaterwheelsGuild() {
                         const obj2 = { value, done: true };
                         return obj2;
                       } else {
-                        return { value: "JSON", done: "JSON" };
+                        return { value: "JSON", done: null };
                       }
                     } else {
                       try {
@@ -1235,7 +1237,7 @@ let closure_21 = async function _joinWaterwheelsGuild() {
                               const obj2 = { value, done: true };
                               return obj2;
                             } else {
-                              return { value: "JSON", done: "JSON" };
+                              return { value: "JSON", done: null };
                             }
                           } else {
                             try {
@@ -1365,7 +1367,7 @@ let closure_21 = async function _joinWaterwheelsGuild() {
                                                 const HTTP = closure_0(1286).HTTP;
                                                 const obj = { url: closure_9.GUILD_MEMBER_REQUEST_TO_JOIN(closure_1_1), rejectWithError: closure_0(1286).rejectWithMigratedError(), signal: signal.signal, timeout: null };
                                                 const obj2 = closure_0(1286);
-                                                obj.timeout = { deadline: closure_0(8885).DISCOVER_REQUEST_DEADLINE_MS };
+                                                obj.timeout = { deadline: closure_0(8888).DISCOVER_REQUEST_DEADLINE_MS };
                                                 return HTTP.get(obj);
                                               }),
                           done: false
@@ -1417,7 +1419,7 @@ let closure_21 = async function _joinWaterwheelsGuild() {
                           const obj2 = { value, done: true };
                           return obj2;
                         } else {
-                          return { value: "JSON", done: "JSON" };
+                          return { value: "JSON", done: null };
                         }
                       } else {
                         try {
@@ -1584,7 +1586,7 @@ let closure_21 = async function _joinWaterwheelsGuild() {
               return obj29;
             } else {
               c14 = 3;
-              return { value: "JSON", done: "JSON" };
+              return { value: "JSON", done: null };
             }
           break;
           case 10:
@@ -1678,7 +1680,7 @@ let closure_21 = async function _joinWaterwheelsGuild() {
                       const obj2 = { value, done: true };
                       return obj2;
                     } else {
-                      return { value: "JSON", done: "JSON" };
+                      return { value: "JSON", done: null };
                     }
                   } else {
                     try {
@@ -1871,7 +1873,7 @@ let closure_21 = async function _joinWaterwheelsGuild() {
                         const obj2 = { value, done: true };
                         return obj2;
                       } else {
-                        return { value: "JSON", done: "JSON" };
+                        return { value: "JSON", done: null };
                       }
                     } else {
                       try {
@@ -2037,7 +2039,7 @@ let closure_21 = async function _joinWaterwheelsGuild() {
               return obj60;
             } else {
               c14 = 3;
-              return { value: "JSON", done: "JSON" };
+              return { value: "JSON", done: null };
             }
           break;
           case 21:
@@ -2199,13 +2201,13 @@ let closure_23 = async function _runGuarded(arg0) {
 };
 const Constants = fn(1071);
 ({ AbortCodes, Endpoints: closure_9, PlatformTypes } = Constants);
-let closure_10 = fn(6486).NotificationAuthorizationStatus;
+let closure_10 = fn(6488).NotificationAuthorizationStatus;
 let items = [, , ];
 ({ USER_GUILD_JOIN_LARGE_GUILD_UNDERAGE_DISALLOWED: arr[0], TOO_MANY_USER_GUILDS: arr[1], GUILD_AT_CAPACITY: arr[2] } = AbortCodes);
 const set = new Set(items);
 const set1 = new Set(Object.values(PlatformTypes));
 const waterwheels = "waterwheels";
-const set2 = new Set(Object.values(fn(5187).GuildJoinRequestApplicationStatuses));
+const set2 = new Set(Object.values(fn(5190).GuildJoinRequestApplicationStatuses));
 const size = fn(2);
 let result = size.fileFinishedImporting("modules/waterwheels/actions/native/useWaterwheelsActions.tsx");
 
@@ -2213,38 +2215,38 @@ export function useWaterwheelsActions(callback) {
   closure_0 = callback;
   noop.useRef(new Set());
   items = [callback];
-  return noop.useCallback((type, arg1) => {
+  return noop.useCallback((type, onJoinSettled) => {
     type = type.type;
     if (WaterwheelsCardTypes.WaterwheelsActionType.JOIN_GUILD === type) {
-      return joinWaterwheelsGuild(ref.current, type.value.guild_id, arg1, type);
+      return joinWaterwheelsGuild(ref.current, type.value.guild_id, onJoinSettled, type);
     } else if (WaterwheelsCardTypes.WaterwheelsActionType.OPEN_GUILD === type) {
-      return runGuarded(() => type(8895).startLurking(type.value.guild_id, {}), () => {
+      return runGuarded(() => type(8898).startLurking(type.value.guild_id, {}), () => {
         const intl = type(1112).intl;
-        return intl.string(ref(2710).d6U01J);
+        return intl.string(ref(2711).d6U01J);
       });
     } else if (WaterwheelsCardTypes.WaterwheelsActionType.OPEN_CONNECTION === type) {
       return runGuarded(() => {
         const provider = type.value.provider;
         if (set.has(provider)) {
           const obj = { platformType: provider, location: _location };
-          closure_1(7811)(obj);
+          closure_1(7815)(obj);
         }
       }, () => {
         const intl = type(1112).intl;
-        return intl.string(ref(2710)["rdTp+3"]);
+        return intl.string(ref(2711)["rdTp+3"]);
       });
     } else if (WaterwheelsCardTypes.WaterwheelsActionType.OPEN_URI === type) {
-      return runGuarded(() => type(7876).handleClick({ href: type.value.url }), () => {
+      return runGuarded(() => type(7880).handleClick({ href: type.value.url }), () => {
         const intl = type(1112).intl;
-        return intl.string(ref(2710)["4a9Wgk"]);
+        return intl.string(ref(2711)["4a9Wgk"]);
       });
     } else if (WaterwheelsCardTypes.WaterwheelsActionType.OPEN_NUDGE === type) {
       return runGuarded(requestNotifications, () => {
         const intl = type(1112).intl;
-        return intl.string(ref(2710)["4BoMhv"]);
+        return intl.string(ref(2711)["4BoMhv"]);
       });
     } else if (WaterwheelsCardTypes.WaterwheelsActionType.OPEN_GAME === type) {
-      return openWaterwheelsGame(type.value.game_id, arg1);
+      return openWaterwheelsGame(type.value.game_id, onJoinSettled);
     } else {
       return Promise.resolve(type);
     }

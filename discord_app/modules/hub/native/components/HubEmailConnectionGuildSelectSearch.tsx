@@ -1,19 +1,19 @@
-// === Module 13548: HubEmailConnectionGuildSelectSearch ===
+// === Module 13544: HubEmailConnectionGuildSelectSearch ===
 
-// Module 13548 (HubEmailConnectionGuildSelectSearch)
+// Module 13544 (HubEmailConnectionGuildSelectSearch)
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1112 */;
 import native from "native" /* 1187 */;
-import useNavigation from "useNavigation" /* 1503 */;
-import useSafeAreaInsetsDefault from "useSafeAreaInsets" /* 1631 */;
-import Text_Text from "Text/Text" /* 5670 */;
-import FastImageDefault from "FastImage" /* 5864 */;
-import fuzzysearchDefault from "fuzzysearch" /* 6536 */;
-import NavigatorHeader from "NavigatorHeader" /* 6784 */;
-import _mod7526 from "module_7526" /* 7526 */;
-import SearchBarNavDefault from "SearchBarNav" /* 13048 */;
-import HubActionCreatorsDefault from "HubActionCreators" /* 13536 */;
-import _modDef13549 from "module_13549" /* 13549 */;
+import useNavigation from "useNavigation" /* 1504 */;
+import useSafeAreaInsetsDefault from "useSafeAreaInsets" /* 1632 */;
+import Text_Text from "Text/Text" /* 5672 */;
+import FastImageDefault from "FastImage" /* 5866 */;
+import fuzzysearchDefault from "fuzzysearch" /* 6538 */;
+import NavigatorHeader from "NavigatorHeader" /* 6787 */;
+import _mod7529 from "module_7529" /* 7529 */;
+import SearchBarNavDefault from "SearchBarNav" /* 13041 */;
+import HubActionCreatorsDefault from "HubActionCreators" /* 13532 */;
+import _modDef13545 from "module_13545" /* 13545 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
@@ -24,7 +24,7 @@ require = fn;
 function EmptyState() {
   const tmp = closure_11();
   const obj = { style: tmp.emptyWrapper, children: null };
-  const obj2 = { style: tmp.emptyStateImage, source: _modDef13549 };
+  const obj2 = { style: tmp.emptyStateImage, source: _modDef13545 };
   items = [React5(FastImageDefault, obj2), ];
   const obj3 = { style: tmp.emptyStateTitle, variant: "body-sm/semibold", color: "mobile-text-heading-primary", children: null };
   const intl = util.intl;
@@ -34,10 +34,10 @@ function EmptyState() {
   return React6(View, obj);
 }
 const View = fn(17).View;
-const HubEmailConnectionSteps = fn(13520).HubEmailConnectionSteps;
+const HubEmailConnectionSteps = fn(13516).HubEmailConnectionSteps;
 const jsxProd = fn(21);
 ({ jsx: closure_8, jsxs: closure_9, Fragment: closure_10 } = jsxProd);
-const createStyles = fn(5151);
+const createStyles = fn(5154);
 let obj2 = { scrollContainer: { flex: 1, width: "100%", backgroundColor: nativeDefault.colors.BACKGROUND_BASE_LOW }, fauxHeader: { paddingHorizontal: 0 }, emptyWrapper: { flex: 1, alignItems: "center", justifyContent: "center", marginTop: 64, paddingHorizontal: 16 }, emptyStateImage: { marginBottom: 24 }, emptyStateTitle: { marginBottom: 4, textAlign: "center" }, error: null };
 let obj3 = { flex: 1, width: "100%", backgroundColor: nativeDefault.colors.BACKGROUND_BASE_LOW };
 obj2.error = { color: nativeDefault.unsafe_rawColors.RED_400, alignSelf: "center", fontSize: 14, marginBottom: 8 };
@@ -106,7 +106,7 @@ export default function HubEmailConnectionGuildSelectSearch(arg0) {
               const obj2 = { value, done: true };
               return obj2;
             } else {
-              return { value: "JSON", done: "JSON" };
+              return { value: "JSON", done: null };
             }
           } else {
             try {
@@ -138,7 +138,7 @@ export default function HubEmailConnectionGuildSelectSearch(arg0) {
                 if (2 === tmp8) {
                   c3 = 1;
                   closure_128_0 = closure_2;
-                  const aPIError = new id(5823).APIError(closure_128_0);
+                  const aPIError = new id(5825).APIError(closure_128_0);
                   v3(aPIError);
                   c3 = 0;
                   constants(false);
@@ -188,7 +188,7 @@ export default function HubEmailConnectionGuildSelectSearch(arg0) {
   };
   const tmp8Result = SearchBarNavDefault;
   obj6.contentContainerStyle = { paddingBottom: useSafeAreaInsetsDefault().bottom + 16, paddingTop: 16 };
-  items[1] = anyErrorMessage(_mod7526.FlashList, obj6);
+  items[1] = anyErrorMessage(_mod7529.FlashList, obj6);
   obj3.children = items;
   return closure_9(closure_10, obj3);
 };

@@ -1,13 +1,13 @@
-// === Module 13250: guildTheme ===
+// === Module 13245: guildTheme ===
 
-// Module 13250 (guildTheme)
-import usePowerupActiveStatusDefault from "usePowerupActiveStatus" /* 13251 */;
-import GuildPowerupsStore from "GuildPowerupsStore" /* 8414 */;
+// Module 13245 (guildTheme)
+import usePowerupActiveStatusDefault from "usePowerupActiveStatus" /* 13246 */;
+import GuildPowerupsStore from "GuildPowerupsStore" /* 8418 */;
 
 const require = globalThis.__r;
 
 const require = fn;
-const PowerupActiveStatusType = fn(8415).PowerupActiveStatusType;
+const PowerupActiveStatusType = fn(8419).PowerupActiveStatusType;
 const size = fn(2);
 const result = size.fileFinishedImporting("modules/premium/powerups/utils/guildTheme.tsx");
 
@@ -30,7 +30,7 @@ export function useShouldShowGuildThemeRollback(guildId, useMarketablePowerupPer
   const stateFromStores = require("initialize").useStateFromStores(items, () => GuildPowerupsStore.getStateForGuild(closure_0));
   let tmp4;
   if (stateFromStores != null) {
-    tmp4 = stateFromStores.allPowerups[tmp(undefined, 8334).GUILD_POWERUP_GUILD_THEME_SKU_ID];
+    tmp4 = stateFromStores.allPowerups[tmp(undefined, 8338).GUILD_POWERUP_GUILD_THEME_SKU_ID];
   }
   const obj = require("initialize");
   const tmp5 = usePowerupActiveStatusDefault(guildId, tmp4);

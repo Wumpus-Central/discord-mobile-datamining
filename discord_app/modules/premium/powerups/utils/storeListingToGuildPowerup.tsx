@@ -1,8 +1,8 @@
-// === Module 13240: storeListingToGuildPowerup ===
+// === Module 13235: storeListingToGuildPowerup ===
 
-// Module 13240 (storeListingToGuildPowerup)
+// Module 13235 (storeListingToGuildPowerup)
 import EmojiConstants from "EmojiConstants" /* 1391 */;
-import GuildPowerupsConstants from "GuildPowerupsConstants" /* 8415 */;
+import GuildPowerupsConstants from "GuildPowerupsConstants" /* 8419 */;
 import PremiumConstants from "PremiumConstants" /* 1390 */;
 import size from "module_2" /* 2 */;
 

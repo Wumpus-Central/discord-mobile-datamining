@@ -1,12 +1,12 @@
-// === Module 14502: maybeShowUnsavedChangesAlert ===
+// === Module 14537: maybeShowUnsavedChangesAlert ===
 
-// Module 14502 (maybeShowUnsavedChangesAlert)
+// Module 14537 (maybeShowUnsavedChangesAlert)
 import util from "util" /* 1112 */;
-import actions_AlertActionCreatorsDefault from "actions/AlertActionCreators" /* 5578 */;
-import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5579 */;
-import useAlertStore2 from "useAlertStore" /* 5592 */;
-import AlertModal from "AlertModal" /* 5596 */;
-import ChatInputUtils from "ChatInputUtils" /* 5735 */;
+import actions_AlertActionCreatorsDefault from "actions/AlertActionCreators" /* 5580 */;
+import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5581 */;
+import useAlertStore2 from "useAlertStore" /* 5594 */;
+import AlertModal from "AlertModal" /* 5598 */;
+import ChatInputUtils from "ChatInputUtils" /* 5737 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
@@ -26,7 +26,7 @@ function UnsavedChangesSavePromptAlert(arg0) {
         const obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "JSON", done: "JSON" };
+        return { value: "JSON", done: null };
       }
     } else {
       try {
@@ -79,7 +79,7 @@ function UnsavedChangesSavePromptAlert(arg0) {
           c3 = 0;
           closure_129_3(false);
           c5 = 3;
-          return { value: "JSON", done: "JSON" };
+          return { value: "JSON", done: null };
         }
       } catch (tmp27) {
         if (tmp4 === c3) {

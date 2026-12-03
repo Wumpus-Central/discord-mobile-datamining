@@ -1,20 +1,20 @@
-// === Module 13362: UserProfileStackedActionSheet ===
+// === Module 13357: UserProfileStackedActionSheet ===
 
-// Module 13362 (UserProfileStackedActionSheet)
+// Module 13357 (UserProfileStackedActionSheet)
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1112 */;
-import Text_Text from "Text/Text" /* 5670 */;
-import Pressables from "Pressables" /* 6765 */;
-import ArrowLargeLeftIcon from "ArrowLargeLeftIcon" /* 6788 */;
-import Sheet_BottomSheet from "Sheet/BottomSheet" /* 7552 */;
-import Form from "Form" /* 8143 */;
+import Text_Text from "Text/Text" /* 5672 */;
+import Pressables from "Pressables" /* 6768 */;
+import ArrowLargeLeftIcon from "ArrowLargeLeftIcon" /* 6791 */;
+import Sheet_BottomSheet from "Sheet/BottomSheet" /* 7555 */;
+import Form from "Form" /* 8147 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
 const View = fn(17).View;
 const jsxProd = fn(21);
 ({ jsx: closure_4, jsxs: hasOwnProperty } = jsxProd);
-const createStyles = fn(5151);
+const createStyles = fn(5154);
 let obj2 = { header: { flexDirection: "row", marginHorizontal: nativeDefault.space.PX_16 }, headerSpacer: null, list: null, contentContainer: null, divider: null };
 let size = { width: nativeDefault.space.PX_24, height: nativeDefault.space.PX_24 };
 obj2.headerSpacer = size;
@@ -79,14 +79,14 @@ export function UserProfileStackedActionSheetList(data) {
   if (obj2.isAndroid()) {
     num = renderItem(575).space.PX_16;
   }
-  items[1] = { paddingBottom: renderItem(1631)().bottom + num };
+  items[1] = { paddingBottom: renderItem(1632)().bottom + num };
   items[2] = data.contentContainerStyle;
   obj.contentContainerStyle = items;
   obj.renderItem = function renderItem(index) {
     index = index.index;
     return renderItem({ item: index.item, index, start: 0 === index, end: index === data.length - 1 });
   };
-  return closure_4(data(7526).BottomSheetFlashList, obj);
+  return closure_4(data(7529).BottomSheetFlashList, obj);
 }
 export function UserProfileStackedActionSheetSectionList(renderItem) {
   renderItem = renderItem.renderItem;
@@ -102,5 +102,5 @@ export function UserProfileStackedActionSheetSectionList(renderItem) {
   obj.ItemSeparatorComponent = function ItemSeparatorComponent() {
     return React4(Form.FormDivider, { style: divider.divider });
   };
-  return closure_4(renderItem(6895).BottomSheetSectionList, obj);
+  return closure_4(renderItem(6898).BottomSheetSectionList, obj);
 }

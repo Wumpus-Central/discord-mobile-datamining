@@ -1,7 +1,7 @@
-// === Module 15705: WindowsMediaFoundationGpuEncodeIntel ===
+// === Module 15760: WindowsMediaFoundationGpuEncodeIntel ===
 
-// Module 15705 (WindowsMediaFoundationGpuEncodeIntel)
-import ApexExperiment from "ApexExperiment" /* 1452 */;
+// Module 15760 (WindowsMediaFoundationGpuEncodeIntel)
+import ApexExperiment from "ApexExperiment" /* 1453 */;
 import size from "module_2" /* 2 */;
 
 const obj = { name: "2026-01-wmf-gpu-encode-intel", kind: "user", defaultConfig: { enabled: false }, variations: null };

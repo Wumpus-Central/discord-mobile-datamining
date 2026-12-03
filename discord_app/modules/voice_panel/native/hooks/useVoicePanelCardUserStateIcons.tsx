@@ -1,21 +1,21 @@
-// === Module 19673: useVoicePanelCardUserStateIcons ===
+// === Module 20041: useVoicePanelCardUserStateIcons ===
 
-// Module 19673 (useVoicePanelCardUserStateIcons)
-import VoiceStateIconUtils from "VoiceStateIconUtils" /* 9202 */;
-import VoicePanelStateContextDefault from "VoicePanelStateContext" /* 11423 */;
-import MobileAudioOutputExperimentDefault from "MobileAudioOutputExperiment" /* 14144 */;
-import useMuteAwareLocalVolumeDefault from "useMuteAwareLocalVolume" /* 14207 */;
-import VoicePanelFloatingCTAUtils from "VoicePanelFloatingCTAUtils" /* 19642 */;
+// Module 20041 (useVoicePanelCardUserStateIcons)
+import VoiceStateIconUtils from "VoiceStateIconUtils" /* 9205 */;
+import VoicePanelStateContextDefault from "VoicePanelStateContext" /* 11427 */;
+import MobileAudioOutputExperimentDefault from "MobileAudioOutputExperiment" /* 14183 */;
+import useMuteAwareLocalVolumeDefault from "useMuteAwareLocalVolume" /* 14246 */;
+import VoicePanelFloatingCTAUtils from "VoicePanelFloatingCTAUtils" /* 20010 */;
 import noop from "module_19" /* 19 */;
-import StageChannelRoleStore from "StageChannelRoleStore" /* 5988 */;
-import ChannelStore from "ChannelStore" /* 5000 */;
-import RTCConnectionStore from "RTCConnectionStore" /* 5361 */;
-import VoiceStateStore from "VoiceStateStore" /* 5357 */;
+import StageChannelRoleStore from "StageChannelRoleStore" /* 5990 */;
+import ChannelStore from "ChannelStore" /* 5003 */;
+import RTCConnectionStore from "RTCConnectionStore" /* 5364 */;
+import VoiceStateStore from "VoiceStateStore" /* 5360 */;
 
 const require = globalThis.__r;
 
 require = fn;
-const ParticipantTypes = fn(5359).ParticipantTypes;
+const ParticipantTypes = fn(5362).ParticipantTypes;
 const VoicePanelCardUserStateIconType = { STREAM_ICON: "STREAM_ICON", USER_VIDEO_ICON: "USER_VIDEO_ICON", MUTE_DEAFEN_ICON: "MUTE_DEAFEN_ICON", USER_DISCONNECTED_ICON: "DISCONNECTED_ICON", SPEAKER_MUTE_ICON: "SPEAKER_MUTE_ICON", STAGE_MODERATOR_ICON: "STAGE_MODERATOR_ICON" };
 const size = fn(2);
 const result = size.fileFinishedImporting("modules/voice_panel/native/hooks/useVoicePanelCardUserStateIcons.tsx");
@@ -75,7 +75,7 @@ export default function useVoicePanelCardUserStateIcons(type, id, guildId) {
   const tmp2Result = useMuteAwareLocalVolumeDefault;
   showTileVolumeIndicator = MobileAudioOutputExperimentDefault.useConfig({ location: "useVoicePanelCardUserStateIcons" }).showTileVolumeIndicator;
   if (showTileVolumeIndicator) {
-    showTileVolumeIndicator = 0 === tmp2Result(tmp13, tmp4(5384).MediaEngineContextTypes.STREAM).effectiveVolume;
+    showTileVolumeIndicator = 0 === tmp2Result(tmp13, tmp4(5387).MediaEngineContextTypes.STREAM).effectiveVolume;
   }
   if (showTileVolumeIndicator) {
     showTileVolumeIndicator = type === tmp5.STREAM;
@@ -132,7 +132,7 @@ export default function useVoicePanelCardUserStateIcons(type, id, guildId) {
                     const combined = "" + id + "-stream-status";
                     const intl = closure_0(1112).intl;
                     obj2.text = intl.string(closure_0(1112).t.Q8Uzof);
-                    closure_1(5859).open(combined, obj2);
+                    closure_1(5861).open(combined, obj2);
                   }
           };
           items.push(obj2);
@@ -172,46 +172,46 @@ export default function useVoicePanelCardUserStateIcons(type, id, guildId) {
             muteDeafenIconState: tmp19,
             withLeftMargin: items1.length > 0,
             onPress() {
-                    if (closure_0(9202).MuteDeafenIconState.DEAFENED_SERVER === muteDeafenIconState) {
+                    if (closure_0(9205).MuteDeafenIconState.DEAFENED_SERVER === muteDeafenIconState) {
                       const _HermesInternal4 = HermesInternal;
                       const obj2 = { text: null };
                       const combined = "" + id + "-status";
                       const intl4 = closure_0(1112).intl;
                       obj2.text = intl4.string(closure_0(1112).t.btxSdB);
-                      closure_1(5859).open(combined, obj2);
-                      const obj7 = closure_1(5859);
-                    } else if (closure_0(9202).MuteDeafenIconState.DEAFENED === muteDeafenIconState) {
+                      closure_1(5861).open(combined, obj2);
+                      const obj7 = closure_1(5861);
+                    } else if (closure_0(9205).MuteDeafenIconState.DEAFENED === muteDeafenIconState) {
                       const _HermesInternal3 = HermesInternal;
                       const obj4 = { text: null };
                       const combined1 = "" + id + "-status";
                       const intl3 = closure_0(1112).intl;
                       obj4.text = intl3.string(closure_0(1112).t.NjmiOL);
-                      closure_1(5859).open(combined1, obj4);
-                      const obj5 = closure_1(5859);
-                    } else if (closure_0(9202).MuteDeafenIconState.MUTED_SERVER === muteDeafenIconState) {
+                      closure_1(5861).open(combined1, obj4);
+                      const obj5 = closure_1(5861);
+                    } else if (closure_0(9205).MuteDeafenIconState.MUTED_SERVER === muteDeafenIconState) {
                       const _HermesInternal2 = HermesInternal;
                       const obj6 = { text: null };
                       const combined2 = "" + id + "-status";
                       const intl2 = closure_0(1112).intl;
                       obj6.text = intl2.string(closure_0(1112).t.uLddbQ);
-                      closure_1(5859).open(combined2, obj6);
-                      const obj3 = closure_1(5859);
-                    } else if (closure_0(9202).MuteDeafenIconState.MUTED_LOCAL === muteDeafenIconState) {
+                      closure_1(5861).open(combined2, obj6);
+                      const obj3 = closure_1(5861);
+                    } else if (closure_0(9205).MuteDeafenIconState.MUTED_LOCAL === muteDeafenIconState) {
                       const _HermesInternal = HermesInternal;
                       const obj8 = { text: null };
                       const combined3 = "" + id + "-status";
                       const intl = closure_0(1112).intl;
                       obj8.text = intl.string(closure_0(1112).t.Q8Uzof);
-                      closure_1(5859).open(combined3, obj8);
-                      const obj = closure_1(5859);
-                    } else if (closure_0(9202).MuteDeafenIconState.MUTED === muteDeafenIconState) {
+                      closure_1(5861).open(combined3, obj8);
+                      const obj = closure_1(5861);
+                    } else if (closure_0(9205).MuteDeafenIconState.MUTED === muteDeafenIconState) {
                       const _HermesInternal5 = HermesInternal;
                       const obj10 = { text: null };
                       const combined4 = "" + id + "-status";
                       const intl5 = closure_0(1112).intl;
                       obj10.text = intl5.string(closure_0(1112).t.tjtv3P);
-                      closure_1(5859).open(combined4, obj10);
-                      const obj9 = closure_1(5859);
+                      closure_1(5861).open(combined4, obj10);
+                      const obj9 = closure_1(5861);
                     }
                   }
           };

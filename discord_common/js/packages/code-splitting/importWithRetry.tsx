@@ -1,6 +1,6 @@
-// === Module 4970: importWithRetry ===
+// === Module 4973: importWithRetry ===
 
-// Module 4970 (importWithRetry)
+// Module 4973 (importWithRetry)
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 
 const require = fn;
@@ -15,7 +15,7 @@ let closure_4 = async function _importWithRetry(arg0) {
       const obj2 = { value, done: true };
       return obj2;
     } else {
-      return { value: "JSON", done: "JSON" };
+      return { value: "JSON", done: null };
     }
   } else {
     try {

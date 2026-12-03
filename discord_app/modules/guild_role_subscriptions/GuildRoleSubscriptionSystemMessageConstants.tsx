@@ -1,8 +1,8 @@
-// === Module 8391: GuildRoleSubscriptionSystemMessageConstants ===
+// === Module 8395: GuildRoleSubscriptionSystemMessageConstants ===
 
-// Module 8391 (GuildRoleSubscriptionSystemMessageConstants)
+// Module 8395 (GuildRoleSubscriptionSystemMessageConstants)
 import util from "util" /* 1112 */;
-import StickersTypes from "StickersTypes" /* 6067 */;
+import StickersTypes from "StickersTypes" /* 6069 */;
 import size from "module_2" /* 2 */;
 
 let items = [{ id: "781323471249604648", format_type: StickersTypes.StickerFormat.APNG, description: "Cheerful Choco jumps out of gift box", name: "Surprise" }, , , , ];

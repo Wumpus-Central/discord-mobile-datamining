@@ -1,15 +1,15 @@
-// === Module 12117: useGuildProfileCTA ===
+// === Module 12119: useGuildProfileCTA ===
 
-// Module 12117 (useGuildProfileCTA)
+// Module 12119 (useGuildProfileCTA)
 import FlagUtils from "FlagUtils" /* 1406 */;
-import GuildInviteFlags from "GuildInviteFlags" /* 7898 */;
-import GuildTagUtils from "GuildTagUtils" /* 8604 */;
-import usePendingFolderGuildIds from "usePendingFolderGuildIds" /* 12118 */;
+import GuildInviteFlags from "GuildInviteFlags" /* 7902 */;
+import GuildTagUtils from "GuildTagUtils" /* 8607 */;
+import usePendingFolderGuildIds from "usePendingFolderGuildIds" /* 12120 */;
 import noop from "module_19" /* 19 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
-import GuildMemberStore from "GuildMemberStore" /* 5063 */;
-import GuildStore from "GuildStore" /* 5022 */;
-import InviteStore from "InviteStore" /* 5768 */;
+import GuildMemberStore from "GuildMemberStore" /* 5066 */;
+import GuildStore from "GuildStore" /* 5025 */;
+import InviteStore from "InviteStore" /* 5770 */;
 import UserStore from "UserStore" /* 1388 */;
 
 const require = globalThis.__r;

@@ -1,7 +1,7 @@
 // === Module 10441: StreakTrophyBadge ===
 
 // Module 10441 (StreakTrophyBadge)
-import assetHelpers from "assetHelpers" /* 6856 */;
+import assetHelpers from "assetHelpers" /* 6859 */;
 import _modDef10442 from "module_10442" /* 10442 */;
 import _modDef10443 from "module_10443" /* 10443 */;
 import _modDef10444 from "module_10444" /* 10444 */;

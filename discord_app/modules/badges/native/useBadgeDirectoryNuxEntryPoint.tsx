@@ -1,9 +1,9 @@
-// === Module 15498: useBadgeDirectoryNuxEntryPoint ===
+// === Module 15550: useBadgeDirectoryNuxEntryPoint ===
 
-// Module 15498 (useBadgeDirectoryNuxEntryPoint)
+// Module 15550 (useBadgeDirectoryNuxEntryPoint)
 import noop from "module_19" /* 19 */;
 
-const ContentDismissActionType = fn(4997).ContentDismissActionType;
+const ContentDismissActionType = fn(5000).ContentDismissActionType;
 const size = fn(2);
 const result = size.fileFinishedImporting("modules/badges/native/useBadgeDirectoryNuxEntryPoint.tsx");
 

@@ -1,12 +1,12 @@
-// === Module 9753: QuestBarRenderDelayTracker ===
+// === Module 9755: QuestBarRenderDelayTracker ===
 
-// Module 9753 (QuestBarRenderDelayTracker)
+// Module 9755 (QuestBarRenderDelayTracker)
 import Constants from "Constants" /* 1071 */;
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1257 */;
-import MonitoringAgentDefault from "MonitoringAgent" /* 5904 */;
-import MetricEvents from "MetricEvents" /* 5909 */;
-import AdCreativeType from "AdCreativeType" /* 6019 */;
-import DiscordAppStateDefault from "DiscordAppState" /* 9754 */;
+import MonitoringAgentDefault from "MonitoringAgent" /* 5906 */;
+import MetricEvents from "MetricEvents" /* 5911 */;
+import AdCreativeType from "AdCreativeType" /* 6021 */;
+import DiscordAppStateDefault from "DiscordAppState" /* 9756 */;
 import size from "module_2" /* 2 */;
 
 const AnalyticEvents = Constants.AnalyticEvents;

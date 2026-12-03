@@ -1,11 +1,11 @@
-// === Module 13379: GuildIconPile ===
+// === Module 13374: GuildIconPile ===
 
-// Module 13379 (GuildIconPile)
-import GuildIcon from "GuildIcon" /* 6609 */;
-import ClipView from "ClipView" /* 8726 */;
-import ListUtils from "ListUtils" /* 12130 */;
-import Pile from "Pile" /* 13380 */;
-import PileOverflow from "PileOverflow" /* 13381 */;
+// Module 13374 (GuildIconPile)
+import GuildIcon from "GuildIcon" /* 6611 */;
+import ClipView from "ClipView" /* 8729 */;
+import Pile from "Pile" /* 13375 */;
+import PileOverflow from "PileOverflow" /* 13376 */;
+import ListUtils from "ListUtils" /* 13377 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;

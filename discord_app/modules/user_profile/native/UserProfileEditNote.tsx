@@ -1,8 +1,8 @@
-// === Module 15488: UserProfileEditNote ===
+// === Module 15540: UserProfileEditNote ===
 
-// Module 15488 (UserProfileEditNote)
-import NavigatorHeader from "NavigatorHeader" /* 6784 */;
-import NoteActionCreatorsDefault from "NoteActionCreators" /* 15489 */;
+// Module 15540 (UserProfileEditNote)
+import NavigatorHeader from "NavigatorHeader" /* 6787 */;
+import NoteActionCreatorsDefault from "NoteActionCreators" /* 15541 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
 
@@ -11,7 +11,7 @@ const ScrollView = fn(17).ScrollView;
 const NOTE_MAX_LENGTH = fn(1071).NOTE_MAX_LENGTH;
 const jsxProd = fn(21);
 ({ jsx: metroImportDefault, jsxs: closure_8 } = jsxProd);
-const createStyles = fn(5151);
+const createStyles = fn(5154);
 let closure_9 = createStyles.createStyles({ contentContainer: { paddingVertical: 24, paddingHorizontal: 16, gap: 8 } });
 const size = fn(2);
 const result = size.fileFinishedImporting("modules/user_profile/native/UserProfileEditNote.tsx");
@@ -65,7 +65,7 @@ export default function UserProfileEditNote(userId) {
         if (closure_5 == null) {
           str = "";
         }
-        closure_1_1(14502)({
+        closure_1_1(14537)({
           hasUnsavedChanges: str !== closure_6,
           onReset() {
             let str = closure_1_5;

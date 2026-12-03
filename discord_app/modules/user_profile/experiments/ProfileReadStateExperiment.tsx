@@ -1,6 +1,6 @@
-// === Module 15555: ProfileReadStateExperiment ===
+// === Module 15610: ProfileReadStateExperiment ===
 
-// Module 15555 (ProfileReadStateExperiment)
+// Module 15610 (ProfileReadStateExperiment)
 import initialize from "initialize" /* 504 */;
 import ApexExperimentStore from "ApexExperimentStore" /* 1247 */;
 import UserStore from "UserStore" /* 1388 */;
@@ -36,7 +36,7 @@ function getProfileReadStateConfigPeek() {
 }
 const obj = { enabled: false };
 const obj2 = { 0: obj, 1: { enabled: true } };
-const ApexExperiment = fn(1452);
+const ApexExperiment = fn(1453);
 const apexExperiment = ApexExperiment.createApexExperiment({ name: "2026-10-profile-read-state", kind: "user", defaultConfig: obj, variations: obj2 });
 const size = fn(2);
 const result = size.fileFinishedImporting("modules/user_profile/experiments/ProfileReadStateExperiment.tsx");

@@ -1,8 +1,8 @@
-// === Module 7824: TwoWayLinkStyles ===
+// === Module 7828: TwoWayLinkStyles ===
 
-// Module 7824 (TwoWayLinkStyles)
+// Module 7828 (TwoWayLinkStyles)
 import nativeDefault from "native" /* 575 */;
-import createStyles from "createStyles" /* 5151 */;
+import createStyles from "createStyles" /* 5154 */;
 import size from "module_2" /* 2 */;
 
 const obj = { container: { flex: 1, alignItems: "stretch", justifyContent: "flex-start", backgroundColor: nativeDefault.colors.BACKGROUND_BASE_LOW }, navHeader: null, content: null, title: null, body: null, bodyContent: null, footerContainer: null, footerButton: null };

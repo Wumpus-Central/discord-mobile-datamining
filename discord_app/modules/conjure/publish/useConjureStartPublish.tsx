@@ -1,19 +1,21 @@
-// === Module 18645: useConjureStartPublish ===
+// === Module 19030: useConjureStartPublish ===
 
-// Module 18645 (useConjureStartPublish)
+// Module 19030 (useConjureStartPublish)
+import conjureAppInServer from "conjureAppInServer" /* 7749 */;
 import useConjurePublishAction from "useConjurePublishAction" /* 10613 */;
-import conjurePublishReview from "conjurePublishReview" /* 18646 */;
-import conjureViewPlacement from "conjureViewPlacement" /* 18647 */;
-import openConjurePublishReview from "openConjurePublishReview" /* 18649 */;
+import conjurePublishReview from "conjurePublishReview" /* 19031 */;
+import conjureViewPlacement from "conjureViewPlacement" /* 19032 */;
+import openConjurePublishReview from "openConjurePublishReview" /* 19034 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import noop from "module_19" /* 19 */;
-import ConjureProjectStore from "ConjureProjectStore" /* 5335 */;
-import ConjurePublishStatusStore from "ConjurePublishStatusStore" /* 7725 */;
+import GuildStore from "GuildStore" /* 5025 */;
+import ConjureProjectStore from "ConjureProjectStore" /* 5338 */;
+import ConjurePublishStatusStore from "ConjurePublishStatusStore" /* 7728 */;
 
 const require = globalThis.__r;
 
 require = fn;
-let closure_6 = async function _publishNow(arg0) {
+let closure_7 = async function _publishNow(arg0) {
   await require("useConjurePublishAction").runConjurePublishAction(closure_0, closure_1, closure_2);
   if (1 === tmp6) {
     c6 = 0;
@@ -33,41 +35,47 @@ function startConjurePublish(projectId, entryPoint, context) {
     flag = false;
     if (true !== context.busy) {
       flag = false;
-      if (!obj6.approvalPending(projectId)) {
+      if (!obj8.approvalPending(projectId)) {
         flag = false;
         if (!ConjurePublishStatusStore.isProjectPublishing(projectId)) {
           const publishStatus = ConjurePublishStatusStore.getPublishStatus(projectId);
-          let tmp3 = null != conjurePublishReview.conjurePublishReviewReason(project, publishStatus);
-          if (!tmp3) {
+          guild = null;
+          if (null != project.guild_id) {
+            guild = GuildStore.getGuild(project.guild_id);
+          }
+          const result = conjureAppInServer.conjureAllowableBotPermissions(project, guild, ConjureProjectStore.getIntegrationStatus(projectId));
+          const tmp14Result = conjureAppInServer;
+          let tmp6 = null != conjurePublishReview.conjurePublishReviewReason(project, publishStatus, result);
+          if (!tmp6) {
             let safetyHold;
             if (publishStatus != null) {
               safetyHold = publishStatus.safetyHold;
             }
-            let result = true !== safetyHold;
-            if (result) {
+            let result1 = true !== safetyHold;
+            if (result1) {
               let views;
               if (publishStatus != null) {
                 views = publishStatus.views;
               }
-              result = conjureViewPlacement.conjureViewPlacementNeeded(views);
-              const tmp11Result2 = conjureViewPlacement;
+              result1 = conjureViewPlacement.conjureViewPlacementNeeded(views);
+              const tmp14Result4 = conjureViewPlacement;
             }
-            tmp3 = result;
+            tmp6 = result1;
           }
-          flag = tmp3;
-          const tmp11Result = conjurePublishReview;
+          flag = tmp6;
+          const tmp14Result3 = conjurePublishReview;
         }
       }
-      obj6 = useConjurePublishAction;
+      obj8 = useConjurePublishAction;
     }
   }
   if (flag) {
-    const obj2 = { projectId, publishOptions: context, entryPoint };
-    const result1 = openConjurePublishReview.openConjurePublishReview(obj2);
+    const obj3 = { projectId, publishOptions: context, entryPoint };
+    const result2 = openConjurePublishReview.openConjurePublishReview(obj3);
   } else {
     (function publishNow() {
       const self = this;
-      const apply = closure_1_6.apply;
+      const apply = closure_1_7.apply;
       if (typeof apply === "unknown") {
         let applyArgumentsResult = HermesBuiltin.applyArguments(self);
       } else {

@@ -1,6 +1,6 @@
-// === Module 16157: DiscordGestureHandlerRootViewNativeComponent ===
+// === Module 16212: DiscordGestureHandlerRootViewNativeComponent ===
 
-// Module 16157 (DiscordGestureHandlerRootViewNativeComponent)
+// Module 16212 (DiscordGestureHandlerRootViewNativeComponent)
 import module_65 from "module_65" /* 65 */;
 import size from "module_2" /* 2 */;
 

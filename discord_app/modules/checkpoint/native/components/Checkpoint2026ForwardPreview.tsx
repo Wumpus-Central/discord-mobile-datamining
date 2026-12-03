@@ -1,18 +1,18 @@
-// === Module 14442: Checkpoint2026ForwardPreview ===
+// === Module 14477: Checkpoint2026ForwardPreview ===
 
-// Module 14442 (Checkpoint2026ForwardPreview)
+// Module 14477 (Checkpoint2026ForwardPreview)
 import jsxProd from "jsxProd" /* 21 */;
-import CheckpointCardColors from "CheckpointCardColors" /* 6103 */;
-import CheckpointExperiments from "CheckpointExperiments" /* 6450 */;
-import useCheckpointCharacterImagesDefault from "useCheckpointCharacterImages" /* 12388 */;
-import ExperimentalCheckpointIcon from "ExperimentalCheckpointIcon" /* 14443 */;
+import CheckpointCardColors from "CheckpointCardColors" /* 6105 */;
+import CheckpointExperiments from "CheckpointExperiments" /* 6452 */;
+import useCheckpointCharacterImagesDefault from "useCheckpointCharacterImages" /* 12381 */;
+import ExperimentalCheckpointIcon from "ExperimentalCheckpointIcon" /* 14478 */;
 import get_ActivityIndicator from "module_17" /* 17 */;
-import createStyles from "createStyles" /* 5151 */;
+import createStyles from "createStyles" /* 5154 */;
 import size from "module_2" /* 2 */;
 
 const nativeDefault = tmp4(575);
-const _modDef1656 = tmp4(1656);
-const CheckpointCharacterCompositeDefault = tmp4(12385);
+const _modDef1657 = tmp4(1657);
+const CheckpointCharacterCompositeDefault = tmp4(12378);
 ({ StyleSheet: c3, View: closure_4 } = get_ActivityIndicator);
 const jsx = jsxProd.jsx;
 let obj = { preview: { width: 56, height: 56, alignItems: "center", justifyContent: "center" }, layer: null };
@@ -48,7 +48,7 @@ export default function Checkpoint2026ForwardPreview(checkpointData) {
       const obj6 = { images: tmp5 };
       tmp7Result = <tmp4 images={tmp5} />;
       obj5.children = tmp7Result;
-      let tmp7Result3 = jsx(_modDef1656.View, { style: null, children: null });
+      let tmp7Result3 = jsx(_modDef1657.View, { style: null, children: null });
     } else {
       const obj7 = { color: nativeDefault.colors.BLACK };
       tmp7Result3 = jsx(ExperimentalCheckpointIcon.ExperimentalCheckpointIcon, { color: nativeDefault.colors.BLACK });

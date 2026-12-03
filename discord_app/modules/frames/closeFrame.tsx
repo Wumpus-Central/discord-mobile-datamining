@@ -1,11 +1,11 @@
-// === Module 13594: closeFrame ===
+// === Module 13590: closeFrame ===
 
-// Module 13594 (closeFrame)
-import EmbeddedSurfaceType from "EmbeddedSurfaceType" /* 5348 */;
-import leaveFrame from "leaveFrame" /* 7745 */;
-import closeFramePopoutDefault from "closeFramePopout" /* 13595 */;
-import VoiceChannelAppActionCreators from "VoiceChannelAppActionCreators" /* 13596 */;
-import FramesStore from "FramesStore" /* 5346 */;
+// Module 13590 (closeFrame)
+import EmbeddedSurfaceType from "EmbeddedSurfaceType" /* 5351 */;
+import leaveFrame from "leaveFrame" /* 7748 */;
+import closeFramePopoutDefault from "closeFramePopout" /* 13591 */;
+import VoiceChannelAppActionCreators from "VoiceChannelAppActionCreators" /* 13592 */;
+import FramesStore from "FramesStore" /* 5349 */;
 
 require = fn;
 const size = fn(2);

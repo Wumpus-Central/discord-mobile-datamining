@@ -1,8 +1,8 @@
-// === Module 18108: SearchableDestinationListRow ===
+// === Module 18162: SearchableDestinationListRow ===
 
-// Module 18108 (SearchableDestinationListRow)
-import formatResults from "formatResults" /* 8913 */;
-import sortByMatchScore from "sortByMatchScore" /* 8915 */;
+// Module 18162 (SearchableDestinationListRow)
+import formatResults from "formatResults" /* 8916 */;
+import sortByMatchScore from "sortByMatchScore" /* 8918 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
@@ -22,23 +22,23 @@ export default function SearchableDestinationListRow(result) {
     if (null != onPressDestination) {
       const fn = () => onPressDestination(formatResults.getDestinationIdFromResult(result));
     }
-    if (tmp2(8915).AutocompleterResultTypes.USER === type) {
+    if (tmp2(8918).AutocompleterResultTypes.USER === type) {
       const obj = {};
       const merged1 = Object.assign(merged);
       obj.user = record;
       const tmp18 = onPressDestination(10395);
-      obj.type = tmp2(9709).getRelationshipType(record.id);
+      obj.type = tmp2(9711).getRelationshipType(record.id);
       obj.onPress = fn;
       return <tmp18 />;
-    } else if (tmp2(8915).AutocompleterResultTypes.GROUP_DM === type) {
+    } else if (tmp2(8918).AutocompleterResultTypes.GROUP_DM === type) {
       const obj2 = {};
       const merged2 = Object.assign(merged);
       obj2.channel = record;
       obj2.onPress = fn;
       return jsx(onPressDestination(10450), {});
     } else {
-      if (tmp2(8915).AutocompleterResultTypes.TEXT_CHANNEL !== type) {
-        if (tmp2(8915).AutocompleterResultTypes.VOICE_CHANNEL !== type) {
+      if (tmp2(8918).AutocompleterResultTypes.TEXT_CHANNEL !== type) {
+        if (tmp2(8918).AutocompleterResultTypes.VOICE_CHANNEL !== type) {
           return tmp2(1256).assertNever(type);
         }
       }

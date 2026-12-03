@@ -1,7 +1,7 @@
-// === Module 6596: useAuthBackgroundVariant ===
+// === Module 6598: useAuthBackgroundVariant ===
 
-// Module 6596 (useAuthBackgroundVariant)
-import useWindowDimensionsDefault from "useWindowDimensions" /* 1497 */;
+// Module 6598 (useAuthBackgroundVariant)
+import useWindowDimensionsDefault from "useWindowDimensions" /* 1498 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
 

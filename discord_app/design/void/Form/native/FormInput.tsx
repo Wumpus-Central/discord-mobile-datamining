@@ -1,20 +1,20 @@
-// === Module 8151: FormInput ===
+// === Module 8155: FormInput ===
 
-// Module 8151 (FormInput)
+// Module 8155 (FormInput)
 import nativeDefault from "native" /* 575 */;
 import PlatformUtils from "PlatformUtils" /* 1380 */;
-import native2 from "native" /* 5212 */;
+import native2 from "native" /* 5215 */;
 import noop from "module_19" /* 19 */;
 
 const native = TextArea(1187);
-const shared = TextArea(5158);
-const RedesignCompat = TextArea(6846);
-const TextInput = TextArea(6869);
-const TextArea2 = TextArea(7354);
+const shared = TextArea(5161);
+const RedesignCompat = TextArea(6849);
+const TextInput = TextArea(6872);
+const TextArea2 = TextArea(7357);
 require = fn;
 const KeyboardThemes = fn(1071).KeyboardThemes;
 const jsx = fn(21).jsx;
-const createStyles = fn(5151);
+const createStyles = fn(5154);
 let obj2 = { inputViewContainer: { paddingVertical: 13, paddingHorizontal: 15 }, placeholderText: { color: nativeDefault.colors.INPUT_PLACEHOLDER_TEXT_DEFAULT }, inputText: null };
 let obj3 = { color: nativeDefault.colors.INPUT_PLACEHOLDER_TEXT_DEFAULT };
 obj2.inputText = { color: nativeDefault.colors.TEXT_DEFAULT };

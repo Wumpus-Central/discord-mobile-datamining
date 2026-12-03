@@ -1,9 +1,9 @@
-// === Module 6696: ChatIcon ===
+// === Module 6699: ChatIcon ===
 
-// Module 6696 (ChatIcon)
+// Module 6699 (ChatIcon)
 import nativeDefault from "native" /* 575 */;
-import BaseIconImage from "BaseIconImage" /* 5863 */;
-import _mod6675 from "module_6675" /* 6675 */;
+import BaseIconImage from "BaseIconImage" /* 5865 */;
+import _mod6678 from "module_6678" /* 6678 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
@@ -18,5 +18,5 @@ export function ChatIcon(color) {
   }
   const merged = Object.assign(color, Object.assign({ style: 0, color: 0 }));
   const merged1 = Object.assign(merged);
-  return jsx(BaseIconImage.BaseIconImage, { source: _mod6675, color: INTERACTIVE_ICON_DEFAULT, style: color.style });
+  return jsx(BaseIconImage.BaseIconImage, { source: _mod6678, color: INTERACTIVE_ICON_DEFAULT, style: color.style });
 }

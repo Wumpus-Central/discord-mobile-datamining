@@ -1,20 +1,20 @@
-// === Module 16742: BountiesEndCardPressableCta ===
+// === Module 16799: BountiesEndCardPressableCta ===
 
-// Module 16742 (BountiesEndCardPressableCta)
+// Module 16799 (BountiesEndCardPressableCta)
 import nativeDefault from "native" /* 575 */;
-import QuestContent from "QuestContent" /* 6017 */;
-import AdCreativeType from "AdCreativeType" /* 6019 */;
-import AnalyticsTypes from "AnalyticsTypes" /* 9639 */;
-import QuestPlatformUtils from "QuestPlatformUtils" /* 9766 */;
+import QuestContent from "QuestContent" /* 6019 */;
+import AdCreativeType from "AdCreativeType" /* 6021 */;
+import AnalyticsTypes from "AnalyticsTypes" /* 9641 */;
+import QuestPlatformUtils from "QuestPlatformUtils" /* 9767 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
 get_ActivityIndicator = fn(17);
 ({ Pressable: closure_4, View: hasOwnProperty } = get_ActivityIndicator);
-const END_CARD_IMAGE_SIZE = fn(16743).END_CARD_IMAGE_SIZE;
+const END_CARD_IMAGE_SIZE = fn(16800).END_CARD_IMAGE_SIZE;
 const jsxProd = fn(21);
 ({ jsx: metroImportDefault, jsxs: closure_8 } = jsxProd);
-const createStyles = fn(5151);
+const createStyles = fn(5154);
 let closure_9 = createStyles.createStyles(() => {
   const obj = { image: null, info: null, ctaContainer: null };
   const size = { width: END_CARD_IMAGE_SIZE, height: END_CARD_IMAGE_SIZE, borderRadius: nativeDefault.radii.xl, borderWidth: 1, borderColor: nativeDefault.colors.BORDER_MUTED };

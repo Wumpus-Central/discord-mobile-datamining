@@ -1,16 +1,16 @@
-// === Module 18803: useInlineFrameOAuthNavigation ===
+// === Module 19172: useInlineFrameOAuthNavigation ===
 
-// Module 18803 (useInlineFrameOAuthNavigation)
+// Module 19172 (useInlineFrameOAuthNavigation)
 import ComponentDispatchUtils from "ComponentDispatchUtils" /* 1107 */;
-import ModalActionCreatorsDefault from "ModalActionCreators" /* 5717 */;
+import ModalActionCreatorsDefault from "ModalActionCreators" /* 5719 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import noop from "module_19" /* 19 */;
-import FramesStore from "FramesStore" /* 5346 */;
+import FramesStore from "FramesStore" /* 5349 */;
 
 require = fn;
-const isLaunched = fn(5347).isLaunched;
+const isLaunched = fn(5350).isLaunched;
 const ComponentActions = fn(1071).ComponentActions;
-let closure_8 = fn(12143).OAUTH2_AUTHORIZE_MODAL_KEY;
+let closure_8 = fn(12135).OAUTH2_AUTHORIZE_MODAL_KEY;
 const size = fn(2);
 const result = size.fileFinishedImporting("modules/frames/native/useInlineFrameOAuthNavigation.tsx");
 
@@ -49,7 +49,7 @@ export default function useInlineFrameOAuthNavigation(arg0) {
             const obj4 = { value, done: true };
             return obj4;
           } else {
-            return { value: "JSON", done: "JSON" };
+            return { value: "JSON", done: null };
           }
         } else {
           try {

@@ -1,11 +1,11 @@
-// === Module 15455: useStreamRequestActivities ===
+// === Module 15507: useStreamRequestActivities ===
 
-// Module 15455 (useStreamRequestActivities)
-import isPlayingGameActivityDefault from "isPlayingGameActivity" /* 9261 */;
+// Module 15507 (useStreamRequestActivities)
+import isPlayingGameActivityDefault from "isPlayingGameActivity" /* 9264 */;
 import noop from "module_19" /* 19 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
-import PresenceStore from "PresenceStore" /* 5535 */;
-import SelfPresenceStore from "SelfPresenceStore" /* 7702 */;
+import PresenceStore from "PresenceStore" /* 5537 */;
+import SelfPresenceStore from "SelfPresenceStore" /* 7705 */;
 
 const require = globalThis.__r;
 
@@ -24,7 +24,7 @@ function isStreamRequestActivity(platform) {
   }
   return tmp;
 }
-let items = [fn(7832).ActivityGamePlatforms.XBOX, fn(7832).ActivityGamePlatforms.PLAYSTATION_4, fn(7832).ActivityGamePlatforms.PLAYSTATION_5];
+let items = [fn(7836).ActivityGamePlatforms.XBOX, fn(7836).ActivityGamePlatforms.PLAYSTATION_4, fn(7836).ActivityGamePlatforms.PLAYSTATION_5];
 const set = new Set(items);
 const size = fn(2);
 const result = size.fileFinishedImporting("modules/request_to_stream/useStreamRequestActivities.tsx");

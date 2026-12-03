@@ -1,25 +1,23 @@
-// === Module 15229: GatewaySocketDispatcher ===
+// === Module 15278: GatewaySocketDispatcher ===
 
-// Module 15229 (GatewaySocketDispatcher)
+// Module 15278 (GatewaySocketDispatcher)
 import LoggerDefault from "Logger" /* 3 */;
-import TimeUtils from "TimeUtils" /* 5367 */;
-import WorkSchedulerTelemetry from "WorkSchedulerTelemetry" /* 15233 */;
-import GatewaySocketAnalytics from "GatewaySocketAnalytics" /* 15234 */;
-import VoiceServerUpdateImmediateExperiment from "VoiceServerUpdateImmediateExperiment" /* 15235 */;
-import ConnectionStateDefault from "ConnectionState" /* 15236 */;
-import ActionBatcherDefault from "ActionBatcher" /* 15237 */;
+import TimeUtils from "TimeUtils" /* 5370 */;
+import WorkSchedulerTelemetry from "WorkSchedulerTelemetry" /* 15282 */;
+import GatewaySocketAnalytics from "GatewaySocketAnalytics" /* 15283 */;
+import ConnectionStateDefault from "ConnectionState" /* 15284 */;
+import ActionBatcherDefault from "ActionBatcher" /* 15285 */;
 import _slicedToArray from "module_32" /* 32 */;
 
 require = fn;
-let closure_4 = fn(15230).DISPATCHER_IDEAL_TIME_LIMIT_MS;
+let closure_4 = fn(15279).DISPATCHER_IDEAL_TIME_LIMIT_MS;
 let closure_5 = new LoggerDefault("GatewaySocket");
 const set = new Set(["INITIAL_GUILD", "READY"]);
-const set1 = new Set(["READY", "INITIAL_GUILD"]);
-const set2 = new Set(["VOICE_SERVER_UPDATE", "STREAM_SERVER_UPDATE"]);
-const set3 = new Set(["READY", "READY_SUPPLEMENTAL", "RESUMED"]);
-const set4 = new Set(["READY", "INITIAL_GUILD", "READY_SUPPLEMENTAL", "RESUMED", "VOICE_CHANNEL_SELECT", "VOICE_STATE_UPDATE", "VOICE_SERVER_UPDATE", "RTC_CONNECTION_STATE", "RTC_CONNECTION_VIDEO", "RTC_CONNECTION_CLIENT_CONNECT", "RTC_CONNECTION_PING", "MEDIA_SESSION_JOINED", "MEDIA_ENGINE_PERMISSION", "SESSIONS_REPLACE", "STREAM_CREATE", "STREAM_SERVER_UPDATE", "STREAM_DELETE", "STREAM_UPDATE"]);
-let closure_11 = { NotStarted: 0, [0]: "NotStarted", Loading: 1, [1]: "Loading", Loaded: 2, [2]: "Loaded" };
-let closure_12 = {};
+const set1 = new Set(["READY", "INITIAL_GUILD", "VOICE_SERVER_UPDATE", "STREAM_SERVER_UPDATE"]);
+const set2 = new Set(["READY", "READY_SUPPLEMENTAL", "RESUMED"]);
+const set3 = new Set(["READY", "INITIAL_GUILD", "READY_SUPPLEMENTAL", "RESUMED", "VOICE_CHANNEL_SELECT", "VOICE_STATE_UPDATE", "VOICE_SERVER_UPDATE", "RTC_CONNECTION_STATE", "RTC_CONNECTION_VIDEO", "RTC_CONNECTION_CLIENT_CONNECT", "RTC_CONNECTION_PING", "MEDIA_SESSION_JOINED", "MEDIA_ENGINE_PERMISSION", "SESSIONS_REPLACE", "STREAM_CREATE", "STREAM_SERVER_UPDATE", "STREAM_DELETE", "STREAM_UPDATE"]);
+let closure_10 = { NotStarted: 0, [0]: "NotStarted", Loading: 1, [1]: "Loading", Loaded: 2, [2]: "Loaded" };
+let closure_11 = {};
 const size = fn(2);
 let result = size.fileFinishedImporting("modules/gateway/GatewaySocketDispatcher.tsx");
 class GatewaySocketDispatcher {
@@ -44,7 +42,7 @@ class GatewaySocketDispatcher {
           let num4 = 0;
           num2 = 0;
           obj = obj3;
-          if (obj3.queue[0].status === closure_11.Loaded) {
+          if (obj3.queue[0].status === closure_10.Loaded) {
             const sum = num4 + 1;
             num2 = sum;
             obj = obj3;
@@ -52,7 +50,7 @@ class GatewaySocketDispatcher {
               num4 = sum;
               num2 = sum;
               obj = obj3;
-              if (obj3.queue[sum].status !== closure_11.Loaded) {
+              if (obj3.queue[sum].status !== closure_10.Loaded) {
                 break;
               }
             }
@@ -87,7 +85,7 @@ const prototype = GatewaySocketDispatcher.prototype;
 prototype["hasStuffToDispatchNow"] = function hasStuffToDispatchNow() {
   let tmp = this.queue.length > 0;
   if (tmp) {
-    tmp = this.queue[0].status === closure_11.Loaded;
+    tmp = this.queue[0].status === closure_10.Loaded;
   }
   return tmp;
 };
@@ -96,13 +94,13 @@ prototype["processFirstQueuedDispatch"] = function processFirstQueuedDispatch(se
   items = [];
   if (this.queue.length > 0) {
     if (set.has(self.queue[0].type)) {
-      if (self.queue[0].status === closure_11.Loaded) {
+      if (self.queue[0].status === closure_10.Loaded) {
         const queue = self.queue;
         items.push(queue.shift());
         while (self.queue.length > 0) {
           if (!set.has(self.queue[0].type)) {
             break;
-          } else if (self.queue[0].status !== closure_11.Loaded) {
+          } else if (self.queue[0].status !== closure_10.Loaded) {
             break;
           }
         }
@@ -126,7 +124,7 @@ prototype["receiveDispatch"] = function receiveDispatch(data, type, compressionA
     const _Error = Error;
     throw Error("getDispatchHandler needs to be passed in first!");
   } else {
-    const obj = { data, type, compressionAnalytics, status: closure_11.NotStarted, preloadPromise: null, preloadedData: null, receivedAt: TimeUtils.now() };
+    const obj = { data, type, compressionAnalytics, status: closure_10.NotStarted, preloadPromise: null, preloadedData: null, receivedAt: TimeUtils.now() };
     const queue = self.queue;
     queue.push(obj);
     if (!self.maybePreload(obj)) {
@@ -163,36 +161,25 @@ prototype["maybePreload"] = function maybePreload(item10007) {
   }
   return false;
 };
-prototype["shouldFlushImmediately"] = function shouldFlushImmediately(arg0) {
-  let hasItem = set1.has(arg0);
-  if (!hasItem) {
-    let result = set2.has(arg0);
-    if (result) {
-      result = VoiceServerUpdateImmediateExperiment.isVoiceServerUpdateImmediateEnabled("GatewaySocketDispatcher");
-    }
-    hasItem = result;
-  }
-  return hasItem;
-};
 prototype["scheduleFlush"] = function scheduleFlush(arg0) {
   const self = this;
   if (!this.paused) {
     const scheduler = self.scheduler;
-    if (self.shouldFlushImmediately(arg0)) {
+    if (set1.has(arg0)) {
       scheduler.clearWorkTimeout();
       self.flush();
     } else if (!scheduler.hasWorkScheduled) {
       const scheduler2 = self.scheduler;
       const workTimeout = scheduler2.requestWorkTimeout(self.flush);
     }
-    if (set4.has(arg0)) {
+    if (set3.has(arg0)) {
       const scheduler3 = self.scheduler;
       const result = scheduler3.markCriticalWorkScheduled();
     }
   }
 };
 prototype["getDispatchTimings"] = function getDispatchTimings() {
-  return closure_12;
+  return closure_11;
 };
 prototype["getSchedulerTelemetry"] = function getSchedulerTelemetry() {
   return this.scheduler.telemetry;
@@ -236,7 +223,7 @@ prototype["dispatchMultiple"] = function dispatchMultiple(items, arg1) {
             let tmp = items[num];
             type = tmp.type;
             if (!hasItem) {
-              hasItem = set3.has(tmp.type);
+              hasItem = set2.has(tmp.type);
             }
             let _performance = performance;
             let nowResult = performance.now();
@@ -244,7 +231,7 @@ prototype["dispatchMultiple"] = function dispatchMultiple(items, arg1) {
             let _performance2 = performance;
             closure_0 = performance.now() - nowResult;
             type = tmp.type;
-            items = closure_12[type];
+            items = closure_11[type];
             let tmp8 = closure_0;
             if (items == null) {
               items = [0, 0];
@@ -252,7 +239,7 @@ prototype["dispatchMultiple"] = function dispatchMultiple(items, arg1) {
             let tmp11 = _slicedToArray(items, 2);
             let tmp12 = tmp11[1];
             let items1 = [(tmp11[0] * tmp12 + tmp8) / (tmp12 + 1), tmp12 + 1];
-            closure_12[type] = items1;
+            closure_11[type] = items1;
             let flag = false;
             if (null != closure_2) {
               let diff = arr.length - 1;
@@ -296,7 +283,7 @@ prototype["dispatchMultiple"] = function dispatchMultiple(items, arg1) {
       }
       if (closure_5.length > 0) {
         let telemetry = self.scheduler.telemetry;
-        telemetry.measure(tmp21(15233).WorkSchedulerTelemetryMeasurement.COUNT_DISPATCHES_LEFT_AFTER_YIELD, closure_5.length);
+        telemetry.measure(tmp21(15282).WorkSchedulerTelemetryMeasurement.COUNT_DISPATCHES_LEFT_AFTER_YIELD, closure_5.length);
         const queue = self.queue;
         const unshift = queue.unshift;
         items = [];

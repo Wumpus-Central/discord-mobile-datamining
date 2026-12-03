@@ -1,13 +1,13 @@
-// === Module 14227: StageChannelCallView ===
+// === Module 14266: StageChannelCallView ===
 
-// Module 14227 (StageChannelCallView)
-import useSafeAreaInsetsDefault from "useSafeAreaInsets" /* 1631 */;
-import _modDef1656 from "module_1656" /* 1656 */;
-import StatusBarDefault from "StatusBar" /* 9828 */;
-import FocusedControls from "FocusedControls" /* 14074 */;
-import StageChannelAnimationUtils from "StageChannelAnimationUtils" /* 14228 */;
-import StageChannelBackgroundDefault from "StageChannelBackground" /* 14229 */;
-import StageChannelCallListDefault from "StageChannelCallList" /* 14230 */;
+// Module 14266 (StageChannelCallView)
+import useSafeAreaInsetsDefault from "useSafeAreaInsets" /* 1632 */;
+import _modDef1657 from "module_1657" /* 1657 */;
+import StatusBarDefault from "StatusBar" /* 9829 */;
+import FocusedControls from "FocusedControls" /* 14113 */;
+import StageChannelAnimationUtils from "StageChannelAnimationUtils" /* 14267 */;
+import StageChannelBackgroundDefault from "StageChannelBackground" /* 14268 */;
+import StageChannelCallListDefault from "StageChannelCallList" /* 14269 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
@@ -19,12 +19,12 @@ function StageChannelCallBackground(arg0) {
   const obj3 = { style: null, children };
   items = [tmp.container, stageActionBarAnimation];
   obj3.style = items;
-  obj2.children = React3(_modDef1656.View, obj3);
+  obj2.children = React3(_modDef1657.View, obj3);
   return React3(StageChannelBackgroundDefault, obj2);
 }
 const jsxProd = fn(21);
 ({ jsx: c3, Fragment: closure_4, jsxs: hasOwnProperty } = jsxProd);
-const createStyles = fn(5151);
+const createStyles = fn(5154);
 let closure_6 = createStyles.createStyles({ container: { flex: 1, paddingHorizontal: 12 } });
 const size = fn(2);
 const result = size.fileFinishedImporting("modules/stage_channels/native/components/StageChannelCallView.tsx");

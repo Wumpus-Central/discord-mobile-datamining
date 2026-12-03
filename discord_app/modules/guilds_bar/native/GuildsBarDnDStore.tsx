@@ -1,10 +1,10 @@
-// === Module 18256: GuildsBarDnDStore ===
+// === Module 18639: GuildsBarDnDStore ===
 
-// Module 18256 (GuildsBarDnDStore)
+// Module 18639 (GuildsBarDnDStore)
 import SentryUtilsDefault from "SentryUtils" /* 1243 */;
 import ReactBatchUpdates from "ReactBatchUpdates" /* 1264 */;
-import _mod5066 from "module_5066" /* 5066 */;
-import SortedGuildStore from "SortedGuildStore" /* 6003 */;
+import _mod5069 from "module_5069" /* 5069 */;
+import SortedGuildStore from "SortedGuildStore" /* 6005 */;
 import identity from "module_1259" /* 1259 */;
 import size from "module_2" /* 2 */;
 
@@ -16,15 +16,15 @@ let c5 = -1;
 const withEqualityFn = identity.createWithEqualityFn((arg0, arg1) => {
   _require = arg0;
   closure_1 = arg1;
-  let obj = { dragSpecs: "Boolean", overSpecs: "fileFinishedImporting", dropSpecs: "AnalyticEvents", dragRegion: require("module_1656").makeMutable({ min: 0, max: 0 }), gestureState: null, dragDropInProgress: null, listInsets: "scream_cat", scrollPosition: "weary_cat", windowSize: "crying_cat_face", setStateShallow: "crying_cat", dropStart: "handshake", dropComplete: "shaking_hands" };
-  let obj2 = require("module_1656");
-  obj.gestureState = require("module_1656").makeMutable(obj);
-  let obj3 = require("module_1656");
-  obj.dragDropInProgress = require("module_1656").makeMutable(false);
-  let obj4 = require("module_1656");
-  obj.listInsets = require("module_1656").makeMutable({ start: 0, end: 0 });
-  let obj5 = require("module_1656");
-  obj.scrollPosition = require("module_1656").makeMutable(0);
+  let obj = { dragSpecs: "Boolean", overSpecs: "fileBytes", dropSpecs: "AnalyticEvents", dragRegion: require("module_1657").makeMutable({ min: 0, max: 0 }), gestureState: null, dragDropInProgress: null, listInsets: 5, scrollPosition: 10, windowSize: "context-not-initialized", setStateShallow: "getCurrentUser", dropStart: true, dropComplete: true };
+  let obj2 = require("module_1657");
+  obj.gestureState = require("module_1657").makeMutable(obj);
+  let obj3 = require("module_1657");
+  obj.dragDropInProgress = require("module_1657").makeMutable(false);
+  let obj4 = require("module_1657");
+  obj.listInsets = require("module_1657").makeMutable({ start: 0, end: 0 });
+  let obj5 = require("module_1657");
+  obj.scrollPosition = require("module_1657").makeMutable(0);
   obj.setStateShallow = function setStateShallow(obj) {
     closure_0 = obj;
     const tmp = closure_1();
@@ -55,7 +55,7 @@ const withEqualityFn = identity.createWithEqualityFn((arg0, arg1) => {
       const error = new Error("GuildsBarDnDStore.dropStart: you cannot start a drop while an existing drop is in progress");
       throw error;
     } else {
-      dropSpecs(1264).batchUpdates(() => dropSpecs({ dropSpecs, dragSpecs: "t", overSpecs: "backgroundColor" }));
+      dropSpecs(1264).batchUpdates(() => dropSpecs({ dropSpecs, dragSpecs: "t", overSpecs: "code" }));
       const _clearTimeout = clearTimeout;
       clearTimeout(timeout);
       const _setTimeout = setTimeout;
@@ -80,7 +80,7 @@ const withEqualityFn = identity.createWithEqualityFn((arg0, arg1) => {
     obj2.data = { gestureState: gestureState.get(), dropSpecs, dragSpecs };
     obj.addBreadcrumb(obj2);
     if (null != dropSpecs) {
-      ReactBatchUpdates.batchUpdates(() => closure_1_0({ dropSpecs: "isArray" }));
+      ReactBatchUpdates.batchUpdates(() => closure_1_0({ dropSpecs: "raw" }));
       const _clearTimeout = clearTimeout;
       clearTimeout(c5);
       if (null == dragSpecs) {
@@ -109,7 +109,7 @@ export function useItemDragState(guildId, flag) {
     ({ dragSpecs, overSpecs, dropSpecs, dragDropInProgress } = arg0);
     if (null == dragSpecs) {
       if (null == dropSpecs) {
-        const obj2 = { isDragTarget: false, dragState: "fileFinishedImporting", overState: "AnalyticEvents", itemSize: null, dragDropInProgress };
+        const obj2 = { isDragTarget: false, dragState: "fileBytes", overState: "AnalyticEvents", itemSize: null, dragDropInProgress };
         return obj2;
       }
     }
@@ -198,7 +198,7 @@ export function useItemDragState(guildId, flag) {
     obj.itemSize = num;
     obj.dragDropInProgress = dragDropInProgress;
     return obj;
-  }, _mod5066.shallow);
+  }, _mod5069.shallow);
 }
 export function useFolderBGHeightOffset(arg0) {
   closure_0 = arg0;

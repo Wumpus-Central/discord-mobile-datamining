@@ -1,8 +1,8 @@
-// === Module 6452: useDisplayNameStyles ===
+// === Module 6454: useDisplayNameStyles ===
 
-// Module 6452 (useDisplayNameStyles)
+// Module 6454 (useDisplayNameStyles)
 import _mod19 from "module_19" /* 19 */;
-import GuildMemberStore from "GuildMemberStore" /* 5063 */;
+import GuildMemberStore from "GuildMemberStore" /* 5066 */;
 import UserStore from "UserStore" /* 1388 */;
 import size from "module_2" /* 2 */;
 

@@ -1,12 +1,12 @@
-// === Module 14755: ApplicationWidgetMarkupUtils ===
+// === Module 14798: ApplicationWidgetMarkupUtils ===
 
-// Module 14755 (ApplicationWidgetMarkupUtils)
-import MarkupReactRulesDefault from "MarkupReactRules" /* 5705 */;
-import MarkupRulesDefault from "MarkupRules" /* 6630 */;
-import MarkupLiteralImageRuleDefault from "MarkupLiteralImageRule" /* 14756 */;
-import combineMarkupRules from "combineMarkupRules" /* 6629 */;
+// Module 14798 (ApplicationWidgetMarkupUtils)
+import MarkupReactRulesDefault from "MarkupReactRules" /* 5707 */;
+import MarkupRulesDefault from "MarkupRules" /* 6632 */;
+import MarkupLiteralImageRuleDefault from "MarkupLiteralImageRule" /* 14799 */;
+import combineMarkupRules from "combineMarkupRules" /* 6631 */;
 import apply from "apply" /* 12 */;
-import MarkupParser_mod from "markup/MarkupParser" /* 6751 */;
+import MarkupParser_mod from "markup/MarkupParser" /* 6754 */;
 
 const items = ["text", "link", "emoji"];
 const items1 = [apply.pick(MarkupRulesDefault.RULES, items), { image: MarkupLiteralImageRuleDefault }, MarkupReactRulesDefault()];

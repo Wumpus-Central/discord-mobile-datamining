@@ -1,9 +1,9 @@
-// === Module 11544: ExperimentalWebIcon ===
+// === Module 11546: ExperimentalWebIcon ===
 
-// Module 11544 (ExperimentalWebIcon)
+// Module 11546 (ExperimentalWebIcon)
 import nativeDefault from "native" /* 575 */;
-import BaseIconImage from "BaseIconImage" /* 5863 */;
-import _mod11545 from "module_11545" /* 11545 */;
+import BaseIconImage from "BaseIconImage" /* 5865 */;
+import _mod11547 from "module_11547" /* 11547 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
@@ -18,5 +18,5 @@ export function ExperimentalWebIcon(dependencyMap) {
   }
   const merged = Object.assign(dependencyMap, Object.assign({ style: 0, color: 0 }));
   const merged1 = Object.assign(merged);
-  return jsx(BaseIconImage.BaseIconImage, { source: _mod11545, color: INTERACTIVE_ICON_DEFAULT, style: dependencyMap.style });
+  return jsx(BaseIconImage.BaseIconImage, { source: _mod11547, color: INTERACTIVE_ICON_DEFAULT, style: dependencyMap.style });
 }

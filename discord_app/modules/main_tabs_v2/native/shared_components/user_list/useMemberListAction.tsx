@@ -1,13 +1,13 @@
-// === Module 11890: useMemberListAction ===
+// === Module 11892: useMemberListAction ===
 
-// Module 11890 (useMemberListAction)
-import isGameOrganizationInviteRecipientDefault from "isGameOrganizationInviteRecipient" /* 11891 */;
-import openGroupDMAddMembersDefault from "openGroupDMAddMembers" /* 11900 */;
+// Module 11892 (useMemberListAction)
+import isGameOrganizationInviteRecipientDefault from "isGameOrganizationInviteRecipient" /* 11893 */;
+import openGroupDMAddMembersDefault from "openGroupDMAddMembers" /* 11902 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
-import ChannelStore from "ChannelStore" /* 5000 */;
-import PermissionStore from "PermissionStore" /* 5083 */;
-import RelationshipStore from "RelationshipStore" /* 5093 */;
+import ChannelStore from "ChannelStore" /* 5003 */;
+import PermissionStore from "PermissionStore" /* 5086 */;
+import RelationshipStore from "RelationshipStore" /* 5096 */;
 import UserStore from "UserStore" /* 1388 */;
 
 const require = globalThis.__r;
@@ -17,12 +17,12 @@ const View = fn(17).View;
 const USERS_LIST_PADDING_BETWEEN_SECTIONS = fn(10390).USERS_LIST_PADDING_BETWEEN_SECTIONS;
 const Constants = fn(1071);
 ({ Permissions: closure_11, AnalyticsSections: closure_12, InstantInviteSources: map1 } = Constants);
-let closure_14 = fn(11329).GameOrganizationInviteSources;
+let closure_14 = fn(11333).GameOrganizationInviteSources;
 const jsxProd = fn(21);
 ({ jsx: closure_15, jsxs: closure_16 } = jsxProd);
-let closure_17 = { listActionRenderer: "find", listActionHeight: "AnalyticEvents" };
+let closure_17 = { listActionRenderer: "useEffect", listActionHeight: "color" };
 let closure_18 = [];
-const createStyles = fn(5151);
+const createStyles = fn(5154);
 let closure_19 = createStyles.createStyles({ wrapper: { paddingTop: USERS_LIST_PADDING_BETWEEN_SECTIONS } });
 const size = fn(2);
 let result = size.fileFinishedImporting("modules/main_tabs_v2/native/shared_components/user_list/useMemberListAction.tsx");

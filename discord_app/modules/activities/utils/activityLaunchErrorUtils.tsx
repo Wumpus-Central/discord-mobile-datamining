@@ -1,16 +1,16 @@
-// === Module 9806: activityLaunchErrorUtils ===
+// === Module 9807: activityLaunchErrorUtils ===
 
-// Module 9806 (activityLaunchErrorUtils)
+// Module 9807 (activityLaunchErrorUtils)
 import util from "util" /* 1112 */;
-import UserSettings from "UserSettings" /* 4976 */;
-import InteractionCallbackErrorDefault from "InteractionCallbackError" /* 6082 */;
-import EmbeddedActivityClientErrorDefault from "EmbeddedActivityClientError" /* 7738 */;
-import InteractionUtils from "InteractionUtils" /* 8570 */;
-import fetchDeveloperApplications from "fetchDeveloperApplications" /* 9808 */;
+import UserSettings from "UserSettings" /* 4979 */;
+import InteractionCallbackErrorDefault from "InteractionCallbackError" /* 6084 */;
+import EmbeddedActivityClientErrorDefault from "EmbeddedActivityClientError" /* 7741 */;
+import InteractionUtils from "InteractionUtils" /* 8573 */;
+import fetchDeveloperApplications from "fetchDeveloperApplications" /* 9809 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import noop from "module_19" /* 19 */;
-import LocationMetadataStore from "LocationMetadataStore" /* 9807 */;
-import DeveloperActivityShelfStore from "DeveloperActivityShelfStore" /* 5352 */;
+import LocationMetadataStore from "LocationMetadataStore" /* 9808 */;
+import DeveloperActivityShelfStore from "DeveloperActivityShelfStore" /* 5355 */;
 
 require = fn;
 let closure_10 = async function _getActivityLaunchErrorInfo(arg0) {
@@ -24,7 +24,7 @@ let closure_10 = async function _getActivityLaunchErrorInfo(arg0) {
       const obj2 = { value, done: true };
       return obj2;
     } else {
-      return { value: "JSON", done: "JSON" };
+      return { value: "JSON", done: null };
     }
   } else {
     try {
@@ -162,7 +162,7 @@ let closure_10 = async function _getActivityLaunchErrorInfo(arg0) {
     }
   }
 };
-const DevShelfFetchState = fn(5352).DevShelfFetchState;
+const DevShelfFetchState = fn(5355).DevShelfFetchState;
 const AbortCodes = fn(1071).AbortCodes;
 const jsx = fn(21).jsx;
 const ActivityLaunchFailErrorType = { ClientError: 0, [0]: "ClientError", CallbackError: 1, [1]: "CallbackError", ApiError: 2, [2]: "ApiError" };

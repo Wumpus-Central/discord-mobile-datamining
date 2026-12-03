@@ -1,9 +1,9 @@
-// === Module 17399: TreehouseIcon ===
+// === Module 17456: TreehouseIcon ===
 
-// Module 17399 (TreehouseIcon)
+// Module 17456 (TreehouseIcon)
 import nativeDefault from "native" /* 575 */;
-import BaseIconImage from "BaseIconImage" /* 5863 */;
-import _mod17400 from "module_17400" /* 17400 */;
+import BaseIconImage from "BaseIconImage" /* 5865 */;
+import _mod17457 from "module_17457" /* 17457 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
@@ -18,5 +18,5 @@ export function TreehouseIcon(color) {
   }
   const merged = Object.assign(color, Object.assign({ style: 0, color: 0 }));
   const merged1 = Object.assign(merged);
-  return jsx(BaseIconImage.BaseIconImage, { source: _mod17400, color: INTERACTIVE_ICON_DEFAULT, style: color.style });
+  return jsx(BaseIconImage.BaseIconImage, { source: _mod17457, color: INTERACTIVE_ICON_DEFAULT, style: color.style });
 }

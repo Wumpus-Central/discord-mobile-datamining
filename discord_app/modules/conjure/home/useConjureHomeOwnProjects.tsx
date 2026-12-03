@@ -1,9 +1,9 @@
-// === Module 14299: useConjureHomeOwnProjects ===
+// === Module 14338: useConjureHomeOwnProjects ===
 
-// Module 14299 (useConjureHomeOwnProjects)
-import conjureHomeProjectOrder from "conjureHomeProjectOrder" /* 14300 */;
-import ConjureChatStore from "ConjureChatStore" /* 7707 */;
-import ConjureProjectStore from "ConjureProjectStore" /* 5335 */;
+// Module 14338 (useConjureHomeOwnProjects)
+import conjureHomeProjectOrder from "conjureHomeProjectOrder" /* 14339 */;
+import ConjureChatStore from "ConjureChatStore" /* 7710 */;
+import ConjureProjectStore from "ConjureProjectStore" /* 5338 */;
 
 const require = globalThis.__r;
 
@@ -12,11 +12,11 @@ const size = fn(2);
 const result = size.fileFinishedImporting("modules/conjure/home/useConjureHomeOwnProjects.tsx");
 
 export default function useConjureHomeOwnProjects() {
-  const f106499 = () => ownedProjects.getOwnedProjects();
+  const f107802 = () => ownedProjects.getOwnedProjects();
   items = [ConjureProjectStore, ConjureChatStore];
-  return f106499(504).useStateFromStoresArray(items, () => {
+  return f107802(504).useStateFromStoresArray(items, () => {
     const obj = conjureHomeProjectOrder;
-    return obj.sortConjureProjectsByActivity(f106499().map((id) => {
+    return obj.sortConjureProjectsByActivity(f107802().map((id) => {
       const findOpenTurnResult = closure_1_0(dependencyMap[4]).findOpenTurn(messages.getMessages(id.id));
       const obj3 = { project: id, turnStartedAt: null, finishedAt: null };
       let conjureTurnStartedAtResult = null;
@@ -38,7 +38,7 @@ export function useConjureProjectsByActivity(getListedConjureProjects) {
   const items1 = [ConjureProjectStore, ConjureChatStore];
   return require("initialize").useStateFromStoresArray(items1, () => {
     const obj = conjureHomeProjectOrder;
-    return obj.sortConjureProjectsByActivity(f106499().map((id) => {
+    return obj.sortConjureProjectsByActivity(f107802().map((id) => {
       const findOpenTurnResult = closure_1_0(dependencyMap[4]).findOpenTurn(messages.getMessages(id.id));
       const obj3 = { project: id, turnStartedAt: null, finishedAt: null };
       let conjureTurnStartedAtResult = null;

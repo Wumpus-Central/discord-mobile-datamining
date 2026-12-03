@@ -1,6 +1,6 @@
-// === Module 15299: CreatorMonetizationStore ===
+// === Module 15347: CreatorMonetizationStore ===
 
-// Module 15299 (CreatorMonetizationStore)
+// Module 15347 (CreatorMonetizationStore)
 import initializeDefault from "initialize" /* 504 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
 

@@ -1,6 +1,6 @@
-// === Module 11298: useBurstToggleCoachmark ===
+// === Module 11302: useBurstToggleCoachmark ===
 
-// Module 11298 (useBurstToggleCoachmark)
+// Module 11302 (useBurstToggleCoachmark)
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1112 */;
 import SuperReactionIcon from "SuperReactionIcon" /* 10010 */;
@@ -14,10 +14,10 @@ function EducationCoachmarkImg() {
   return <View style={closure_10().upsellImageContainer}>{jsx(SuperReactionIcon.SuperReactionIcon, { color: nativeDefault.colors.WHITE, size: "md" })}</View>;
 }
 const View = fn(17).View;
-const ContentDismissActionType = fn(4997).ContentDismissActionType;
+const ContentDismissActionType = fn(5000).ContentDismissActionType;
 const jsx = fn(21).jsx;
-let closure_9 = fn(4984).DismissibleContent.SUPER_REACTION_TOGGLE_EDUCATION_MOBILE;
-const createStyles = fn(5151);
+let closure_9 = fn(4987).DismissibleContent.SUPER_REACTION_TOGGLE_EDUCATION_MOBILE;
+const createStyles = fn(5154);
 let obj2 = { upsellImageContainer: null };
 let size = { backgroundColor: nativeDefault.colors.BACKGROUND_BRAND, borderRadius: nativeDefault.radii.round, height: 40, width: 40, display: "flex", alignItems: "center", justifyContent: "center" };
 obj2.upsellImageContainer = size;
@@ -35,8 +35,8 @@ export default function useBurstToggleCoachmark(targetRef) {
   } else {
     items2 = [];
   }
-  obj2 = first(2176);
-  const tmp5 = _slicedToArray(first(9606).useSelectedDismissibleContent(items2), 2);
+  obj2 = first(2177);
+  const tmp5 = _slicedToArray(first(9608).useSelectedDismissibleContent(items2), 2);
   first = tmp5[0];
   closure_1 = tmp7;
   const items3 = [first, tmp5[1]];
@@ -55,7 +55,7 @@ export default function useBurstToggleCoachmark(targetRef) {
     obj.visible = first === closure_9;
     return obj;
   }, items3);
-  const tmpResult = first(9606);
-  const coachmark = first(11299).useCoachmark(targetRef, memo);
+  const tmpResult = first(9608);
+  const coachmark = first(11303).useCoachmark(targetRef, memo);
   return tmp5[1];
 };

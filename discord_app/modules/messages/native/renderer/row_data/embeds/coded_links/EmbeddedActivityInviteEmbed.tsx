@@ -1,28 +1,28 @@
-// === Module 14609: EmbeddedActivityInviteEmbed ===
+// === Module 14644: EmbeddedActivityInviteEmbed ===
 
-// Module 14609 (EmbeddedActivityInviteEmbed)
+// Module 14644 (EmbeddedActivityInviteEmbed)
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import util from "util" /* 1112 */;
-import useChannelName from "useChannelName" /* 5766 */;
-import InviteTargetTypes from "InviteTargetTypes" /* 5782 */;
-import utils_ChannelUtils from "utils/ChannelUtils" /* 6655 */;
-import ApplicationAssetUtils from "ApplicationAssetUtils" /* 7699 */;
-import getEmbedThemeColorsDefault from "getEmbedThemeColors" /* 8335 */;
-import useEmbeddedActivityParticipantAvatarUris from "useEmbeddedActivityParticipantAvatarUris" /* 14610 */;
+import useChannelName from "useChannelName" /* 5768 */;
+import InviteTargetTypes from "InviteTargetTypes" /* 5784 */;
+import utils_ChannelUtils from "utils/ChannelUtils" /* 6658 */;
+import ApplicationAssetUtils from "ApplicationAssetUtils" /* 7702 */;
+import getEmbedThemeColorsDefault from "getEmbedThemeColors" /* 8339 */;
+import useEmbeddedActivityParticipantAvatarUris from "useEmbeddedActivityParticipantAvatarUris" /* 14645 */;
 import _slicedToArray from "module_32" /* 32 */;
-import EmbeddedActivitiesStore from "EmbeddedActivitiesStore" /* 4999 */;
-import ApplicationAssetsStore from "ApplicationAssetsStore" /* 7700 */;
-import ApplicationStore from "ApplicationStore" /* 2167 */;
+import EmbeddedActivitiesStore from "EmbeddedActivitiesStore" /* 5002 */;
+import ApplicationAssetsStore from "ApplicationAssetsStore" /* 7703 */;
+import ApplicationStore from "ApplicationStore" /* 2168 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
-import ChannelStore from "ChannelStore" /* 5000 */;
-import InviteStore from "InviteStore" /* 5768 */;
-import RelationshipStore from "RelationshipStore" /* 5093 */;
+import ChannelStore from "ChannelStore" /* 5003 */;
+import InviteStore from "InviteStore" /* 5770 */;
+import RelationshipStore from "RelationshipStore" /* 5096 */;
 import UserStore from "UserStore" /* 1388 */;
 
 require = fn;
 const Image = fn(17).Image;
-const FetchState = fn(7700).FetchState;
-const CodedLinkExtendedType = fn(12691).CodedLinkExtendedType;
+const FetchState = fn(7703).FetchState;
+const CodedLinkExtendedType = fn(12684).CodedLinkExtendedType;
 let closure_15 = ["embedded_cover"];
 const size = fn(2);
 const result = size.fileFinishedImporting("modules/messages/native/renderer/row_data/embeds/coded_links/EmbeddedActivityInviteEmbed.tsx");

@@ -1,27 +1,27 @@
-// === Module 12770: AppLauncherNativeUtils ===
+// === Module 12763: AppLauncherNativeUtils ===
 
-// Module 12770 (AppLauncherNativeUtils)
-import AvatarUtilsDefault from "AvatarUtils" /* 1414 */;
-import _modDef2110 from "module_2110" /* 2110 */;
-import Server from "Server" /* 2120 */;
-import AppAnalyticsUtils from "AppAnalyticsUtils" /* 5533 */;
-import HapticUtils from "HapticUtils" /* 5581 */;
-import ApplicationCommandActionCreatorsAll from "ApplicationCommandActionCreators" /* 8196 */;
-import ApplicationCommandUtils from "ApplicationCommandUtils" /* 8204 */;
-import ApplicationCommandTypes from "ApplicationCommandTypes" /* 8206 */;
-import AppLauncherUtils from "AppLauncherUtils" /* 11989 */;
-import FrecencySection from "FrecencySection" /* 12771 */;
+// Module 12763 (AppLauncherNativeUtils)
+import AvatarUtilsDefault from "AvatarUtils" /* 1415 */;
+import _modDef2111 from "module_2111" /* 2111 */;
+import Server from "Server" /* 2121 */;
+import AppAnalyticsUtils from "AppAnalyticsUtils" /* 5535 */;
+import HapticUtils from "HapticUtils" /* 5583 */;
+import ApplicationCommandActionCreatorsAll from "ApplicationCommandActionCreators" /* 8200 */;
+import ApplicationCommandUtils from "ApplicationCommandUtils" /* 8208 */;
+import ApplicationCommandTypes from "ApplicationCommandTypes" /* 8210 */;
+import AppLauncherUtils from "AppLauncherUtils" /* 11991 */;
+import FrecencySection from "FrecencySection" /* 12764 */;
 import noop from "module_19" /* 19 */;
-import ChannelStore from "ChannelStore" /* 5000 */;
+import ChannelStore from "ChannelStore" /* 5003 */;
 import UserStore from "UserStore" /* 1388 */;
 
 const require = globalThis.__r;
 
 require = fn;
-const AppLauncherNativeConstants = fn(1502);
+const AppLauncherNativeConstants = fn(1503);
 ({ APP_LAUNCHER_BUILT_IN_SECTION_ICON: metroImportDefault, AppLauncherRouteName: closure_8 } = AppLauncherNativeConstants);
 const AnalyticEvents = fn(1071).AnalyticEvents;
-const BuiltInSectionId = fn(6631).BuiltInSectionId;
+const BuiltInSectionId = fn(6633).BuiltInSectionId;
 const size = fn(2);
 let result = size.fileFinishedImporting("modules/app_launcher/native/AppLauncherNativeUtils.tsx");
 
@@ -211,7 +211,7 @@ export function getInitialOptionValues(option) {
 }
 export function getAppLauncherIconSource(application) {
   if (null == application) {
-    let applicationIconSource = _modDef2110;
+    let applicationIconSource = _modDef2111;
   } else {
     const obj2 = AvatarUtilsDefault;
     if (isRealApplicationResult) {

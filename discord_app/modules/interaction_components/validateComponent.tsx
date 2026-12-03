@@ -1,10 +1,10 @@
-// === Module 8573: validateComponent ===
+// === Module 8576: validateComponent ===
 
-// Module 8573 (validateComponent)
+// Module 8576 (validateComponent)
 import _modDef38 from "module_38" /* 38 */;
 import util from "util" /* 1112 */;
-import Server from "Server" /* 2120 */;
-import InteractionComponentUtils from "InteractionComponentUtils" /* 6078 */;
+import Server from "Server" /* 2121 */;
+import InteractionComponentUtils from "InteractionComponentUtils" /* 6080 */;
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/interaction_components/validateComponent.tsx");

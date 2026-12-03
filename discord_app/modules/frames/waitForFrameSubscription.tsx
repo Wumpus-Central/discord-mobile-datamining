@@ -1,7 +1,7 @@
-// === Module 7683: waitForFrameSubscription ===
+// === Module 7686: waitForFrameSubscription ===
 
-// Module 7683 (waitForFrameSubscription)
-import getSocketFrameDefault from "getSocketFrame" /* 7684 */;
+// Module 7686 (waitForFrameSubscription)
+import getSocketFrameDefault from "getSocketFrame" /* 7687 */;
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/frames/waitForFrameSubscription.tsx");

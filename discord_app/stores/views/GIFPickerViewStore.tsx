@@ -1,6 +1,6 @@
-// === Module 10945: GIFPickerViewStore ===
+// === Module 10949: GIFPickerViewStore ===
 
-// Module 10945 (GIFPickerViewStore)
+// Module 10949 (GIFPickerViewStore)
 import initializeDefault from "initialize" /* 504 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import Constants from "Constants" /* 1071 */;
@@ -54,6 +54,9 @@ prototype["getTrendingCategories"] = function getTrendingCategories() {
 };
 prototype["getSelectedFormat"] = function getSelectedFormat() {
   return tinywebp;
+};
+prototype["getSelectedFormatType"] = function getSelectedFormatType() {
+  return IMAGE;
 };
 prototype["getSuggestions"] = function getSuggestions() {
   return items;

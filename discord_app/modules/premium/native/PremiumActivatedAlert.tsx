@@ -3,12 +3,12 @@
 // Module 10071 (PremiumActivatedAlert)
 import util from "util" /* 1112 */;
 import native from "native" /* 1187 */;
-import PremiumUtils from "PremiumUtils" /* 2176 */;
-import shared from "shared" /* 5158 */;
-import common_AlertDefault from "common/Alert" /* 5702 */;
-import FastImageDefault from "FastImage" /* 5864 */;
-import useThemeDefault from "useTheme" /* 5956 */;
-import _modDef8517 from "module_8517" /* 8517 */;
+import PremiumUtils from "PremiumUtils" /* 2177 */;
+import shared from "shared" /* 5161 */;
+import common_AlertDefault from "common/Alert" /* 5704 */;
+import FastImageDefault from "FastImage" /* 5866 */;
+import useThemeDefault from "useTheme" /* 5958 */;
+import _modDef8520 from "module_8520" /* 8520 */;
 import _modDef10023 from "module_10023" /* 10023 */;
 import _modDef10072 from "module_10072" /* 10072 */;
 import _modDef10073 from "module_10073" /* 10073 */;
@@ -41,7 +41,7 @@ get_ActivityIndicator = fn(17);
 const SubscriptionStatusTypes = fn(1071).SubscriptionStatusTypes;
 const jsxProd = fn(21);
 ({ jsx: hasOwnProperty, jsxs: closure_6 } = jsxProd);
-let createStyles = fn(5151);
+let createStyles = fn(5154);
 let obj2 = { alert: { overflow: "hidden", paddingBottom: 24 }, header: { alignSelf: "stretch", margin: -16, padding: 16, height: 100, position: "relative" }, headerBackground: null, headerImage: null, body: null, logoPlusPremiumGuild: null, description: null };
 let obj3 = {};
 const merged = Object.assign(StyleSheet.absoluteFillObject);
@@ -51,9 +51,9 @@ obj2.headerBackground = obj3;
 obj2.headerImage = { position: "absolute", left: "50%" };
 obj2.body = { paddingHorizontal: 16, marginTop: 40, maxWidth: 300, alignSelf: "center", alignItems: "center" };
 obj2.logoPlusPremiumGuild = { marginTop: 3, width: 101, height: 19 };
-obj2.description = { fontSize: 14, lineHeight: 16, textAlign: "center", marginTop: 20, color: fn(6009).DARK_PRIMARY_300_LIGHT_PRIMARY_400 };
+obj2.description = { fontSize: 14, lineHeight: 16, textAlign: "center", marginTop: 20, color: fn(6011).DARK_PRIMARY_300_LIGHT_PRIMARY_400 };
 let closure_7 = createStyles.createStyles(obj2);
-createStyles = fn(5151);
+createStyles = fn(5154);
 let closure_8 = createStyles.createStyles((arg0) => {
   if (PremiumUtils.Branding.TIER_0 === arg0) {
     const obj2 = { headerImage: { marginLeft: -27, width: 88, top: 18 } };
@@ -72,7 +72,7 @@ let closure_8 = createStyles.createStyles((arg0) => {
     return obj;
   }
 });
-createStyles = fn(5151);
+createStyles = fn(5154);
 let closure_9 = createStyles.createStyles((arg0) => {
   if (PremiumUtils.Branding.BUNDLE === arg0) {
     const obj2 = { animation: { borderRadius: 6 } };
@@ -166,7 +166,7 @@ export default function PremiumActivatedAlert(onClose) {
         }
       }
     }
-    tmp4Result17 = _modDef8517;
+    tmp4Result17 = _modDef8520;
   }
   items[1] = hasOwnProperty(FastImageDefault, { source: tmp4Result17, style: tmp9.logo });
   let tmp15Result = null;

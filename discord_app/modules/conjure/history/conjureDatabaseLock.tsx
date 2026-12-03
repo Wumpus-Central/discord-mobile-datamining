@@ -1,6 +1,6 @@
-// === Module 18763: conjureDatabaseLock ===
+// === Module 19132: conjureDatabaseLock ===
 
-// Module 18763 (conjureDatabaseLock)
+// Module 19132 (conjureDatabaseLock)
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import noop from "module_19" /* 19 */;
 
@@ -28,7 +28,7 @@ let closure_6 = async function _withConjureDatabaseLock(arg0) {
       const obj2 = { value, done: true };
       return obj2;
     } else {
-      return { value: "JSON", done: "JSON" };
+      return { value: "JSON", done: null };
     }
   } else {
     try {

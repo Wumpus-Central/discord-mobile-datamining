@@ -1,10 +1,10 @@
-// === Module 5977: stores/AnalyticsTrackingStore ===
+// === Module 5979: stores/AnalyticsTrackingStore ===
 
-// Module 5977 (stores/AnalyticsTrackingStore)
+// Module 5979 (stores/AnalyticsTrackingStore)
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import AnalyticsUtils2 from "AnalyticsUtils" /* 1257 */;
 import discord_common_AnalyticsUtils from "discord_common/AnalyticsUtils" /* 1265 */;
-import SessionHeartbeatScheduler from "SessionHeartbeatScheduler" /* 5978 */;
+import SessionHeartbeatScheduler from "SessionHeartbeatScheduler" /* 5980 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
 
 require = fn;
@@ -50,8 +50,8 @@ const obj2 = {
   getLaunchSignature() {
     return AnalyticsUtils2.launchSignature;
   },
-  scheduleWhenIdle: fn(10825).requestSafeIdleCallback,
-  sendUnloadRequest: fn(14941).sendUnloadRequest
+  scheduleWhenIdle: fn(10829).requestSafeIdleCallback,
+  sendUnloadRequest: fn(14991).sendUnloadRequest
 };
 const items = [AuthenticationStore];
 obj2.waitFor = items;

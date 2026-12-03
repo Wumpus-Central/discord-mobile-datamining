@@ -1,7 +1,7 @@
-// === Module 15721: VoiceGatewayProtocolVersionExperiment ===
+// === Module 15776: VoiceGatewayProtocolVersionExperiment ===
 
-// Module 15721 (VoiceGatewayProtocolVersionExperiment)
-import ApexExperiment from "ApexExperiment" /* 1452 */;
+// Module 15776 (VoiceGatewayProtocolVersionExperiment)
+import ApexExperiment from "ApexExperiment" /* 1453 */;
 import size from "module_2" /* 2 */;
 
 let obj = { name: "2026-04-voice-gateway-protocol-version", kind: "user", defaultConfig: { enabled: false }, variations: null };

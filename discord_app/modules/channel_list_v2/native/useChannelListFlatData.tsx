@@ -1,7 +1,7 @@
-// === Module 18168: useChannelListFlatData ===
+// === Module 18222: useChannelListFlatData ===
 
-// Module 18168 (useChannelListFlatData)
-import FastList from "FastList" /* 7342 */;
+// Module 18222 (useChannelListFlatData)
+import FastList from "FastList" /* 7345 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
@@ -92,7 +92,7 @@ export default function useChannelListFlatData(getItemSize) {
           let tmp39 = getSectionFooterSize(num);
           sum1 = tmp15;
           if (tmp39 > 0) {
-            let SECTION_FOOTER = tmp36(7342).FastListItemTypes.SECTION_FOOTER;
+            let SECTION_FOOTER = tmp36(7345).FastListItemTypes.SECTION_FOOTER;
             let _HermesInternal6 = HermesInternal;
             let str16 = "";
             let str17 = ":";

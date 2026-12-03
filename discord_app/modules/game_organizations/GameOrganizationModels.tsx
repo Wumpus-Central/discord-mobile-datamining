@@ -1,6 +1,6 @@
-// === Module 11330: GameOrganizationModels ===
+// === Module 11334: GameOrganizationModels ===
 
-// Module 11330 (GameOrganizationModels)
+// Module 11334 (GameOrganizationModels)
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/game_organizations/GameOrganizationModels.tsx");

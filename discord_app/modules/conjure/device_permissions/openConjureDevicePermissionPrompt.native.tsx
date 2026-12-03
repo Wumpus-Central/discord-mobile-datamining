@@ -2,8 +2,8 @@
 
 // Module 10619 (openConjureDevicePermissionPrompt)
 import util from "util" /* 1112 */;
-import _modDef4353 from "module_4353" /* 4353 */;
-import AlertModal from "AlertModal" /* 5596 */;
+import _modDef4356 from "module_4356" /* 4356 */;
+import AlertModal from "AlertModal" /* 5598 */;
 import conjureDevicePermissions from "conjureDevicePermissions" /* 10618 */;
 import size from "module_2" /* 2 */;
 
@@ -19,9 +19,9 @@ export default function _default(arg0) {
     const mapped = closure_1_1.map(conjureDevicePermissions.getConjureDevicePermissionLabel);
     obj2.content = mapped.join("\n");
     const intl = util.intl;
-    obj2.confirmText = intl.string(_modDef4353.xbsXd9);
+    obj2.confirmText = intl.string(_modDef4356.xbsXd9);
     const intl2 = util.intl;
-    obj2.cancelText = intl2.string(_modDef4353.rDyl56);
+    obj2.cancelText = intl2.string(_modDef4356.rDyl56);
     obj2.onConfirm = function onConfirm() {
       return closure_0(true);
     };

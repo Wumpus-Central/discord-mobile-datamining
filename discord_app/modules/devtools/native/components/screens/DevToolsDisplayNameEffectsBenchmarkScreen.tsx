@@ -1,12 +1,12 @@
-// === Module 17550: DevToolsDisplayNameEffectsBenchmarkScreen ===
+// === Module 17607: DevToolsDisplayNameEffectsBenchmarkScreen ===
 
-// Module 17550 (DevToolsDisplayNameEffectsBenchmarkScreen)
+// Module 17607 (DevToolsDisplayNameEffectsBenchmarkScreen)
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1112 */;
 import DisplayNameEffect from "DisplayNameEffect" /* 1399 */;
-import _modDef3381 from "module_3381" /* 3381 */;
-import Stack_Stack from "Stack/Stack" /* 5669 */;
-import Text_Text from "Text/Text" /* 5670 */;
+import _modDef3384 from "module_3384" /* 3384 */;
+import Stack_Stack from "Stack/Stack" /* 5671 */;
+import Text_Text from "Text/Text" /* 5672 */;
 import UsernameWithEffectsDefault from "UsernameWithEffects" /* 10240 */;
 import types from "types" /* 10241 */;
 import useDisplayNameStylesEffectConfigs from "useDisplayNameStylesEffectConfigs" /* 10243 */;
@@ -22,7 +22,7 @@ function effectName(arg0) {
   const intl = util.intl;
   let OpWJ3f = useDisplayNameStylesEffectConfigs.DISPLAY_NAME_STYLES_EFFECT_NAMES[arg0];
   if (OpWJ3f == null) {
-    OpWJ3f = _modDef3381.OpWJ3f;
+    OpWJ3f = _modDef3384.OpWJ3f;
   }
   return intl.string(OpWJ3f);
 }
@@ -70,7 +70,7 @@ let closure_10 = EFFECT_ORDER.filter((item) => item !== DisplayNameEffect.Displa
 let closure_12 = [10, 50, 100, 200];
 let closure_13 = { overrideSettings: true };
 let items = [{ key: "short", label: "Short", name: "Pixel7" }, { key: "medium", label: "Medium", name: "NebulaWanderer" }, { key: "long", label: "Long", name: "GalacticOverlord2049" }];
-const createStyles = fn(5151);
+const createStyles = fn(5154);
 let obj2 = { wrap: { backgroundColor: nativeDefault.colors.BACKGROUND_BASE_LOW, paddingHorizontal: nativeDefault.space.PX_16 }, container: null, batchRow: null, optionButtons: null };
 let obj3 = { backgroundColor: nativeDefault.colors.BACKGROUND_BASE_LOW, paddingHorizontal: nativeDefault.space.PX_16 };
 obj2.container = { paddingVertical: nativeDefault.space.PX_16 };

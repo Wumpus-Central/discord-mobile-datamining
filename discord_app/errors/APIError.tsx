@@ -1,6 +1,6 @@
-// === Module 5824: APIError ===
+// === Module 5826: APIError ===
 
-// Module 5824 (APIError)
+// Module 5826 (APIError)
 import Constants from "Constants" /* 1071 */;
 import util from "util" /* 1112 */;
 import HTTPUtils from "HTTPUtils" /* 1286 */;

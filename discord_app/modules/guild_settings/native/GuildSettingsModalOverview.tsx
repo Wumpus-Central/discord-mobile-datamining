@@ -1,48 +1,48 @@
-// === Module 20117: GuildSettingsModalOverview ===
+// === Module 20487: GuildSettingsModalOverview ===
 
-// Module 20117 (GuildSettingsModalOverview)
+// Module 20487 (GuildSettingsModalOverview)
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1112 */;
 import FlagUtils from "FlagUtils" /* 1406 */;
-import AvatarUtilsDefault from "AvatarUtils" /* 1414 */;
-import HelpdeskUtilsDefault from "HelpdeskUtils" /* 2190 */;
-import actions_AlertActionCreatorsDefault from "actions/AlertActionCreators" /* 5578 */;
-import Stack_Stack from "Stack/Stack" /* 5669 */;
-import common_AlertDefault from "common/Alert" /* 5702 */;
-import useChannelName from "useChannelName" /* 5766 */;
-import ToastUtils from "ToastUtils" /* 5858 */;
-import GuildProfileLimits from "GuildProfileLimits" /* 6566 */;
-import TableRow from "TableRow" /* 6756 */;
-import TableRadioGroup from "TableRadioGroup" /* 6845 */;
-import TableRowGroup from "TableRowGroup" /* 6847 */;
-import TableRadioRow from "TableRadioRow" /* 6848 */;
-import TextInput from "TextInput" /* 6869 */;
-import NavScrim from "NavScrim" /* 7309 */;
-import TextArea from "TextArea" /* 7354 */;
-import TableSwitchRow from "TableSwitchRow" /* 7610 */;
-import HeaderActionButton from "HeaderActionButton" /* 7815 */;
-import Form from "Form" /* 8143 */;
-import GuildSettingsActionCreatorsDefault from "GuildSettingsActionCreators" /* 9135 */;
-import openChannelPickerDefault from "openChannelPicker" /* 11402 */;
-import ChannelSummariesExperiment from "ChannelSummariesExperiment" /* 11441 */;
-import AssetChooserDefault from "AssetChooser" /* 20121 */;
+import AvatarUtilsDefault from "AvatarUtils" /* 1415 */;
+import HelpdeskUtilsDefault from "HelpdeskUtils" /* 2191 */;
+import actions_AlertActionCreatorsDefault from "actions/AlertActionCreators" /* 5580 */;
+import Stack_Stack from "Stack/Stack" /* 5671 */;
+import common_AlertDefault from "common/Alert" /* 5704 */;
+import useChannelName from "useChannelName" /* 5768 */;
+import ToastUtils from "ToastUtils" /* 5860 */;
+import GuildProfileLimits from "GuildProfileLimits" /* 6568 */;
+import TableRow from "TableRow" /* 6759 */;
+import TableRadioGroup from "TableRadioGroup" /* 6848 */;
+import TableRowGroup from "TableRowGroup" /* 6850 */;
+import TableRadioRow from "TableRadioRow" /* 6851 */;
+import TextInput from "TextInput" /* 6872 */;
+import NavScrim from "NavScrim" /* 7312 */;
+import TextArea from "TextArea" /* 7357 */;
+import TableSwitchRow from "TableSwitchRow" /* 7613 */;
+import HeaderActionButton from "HeaderActionButton" /* 7819 */;
+import Form from "Form" /* 8147 */;
+import GuildSettingsActionCreatorsDefault from "GuildSettingsActionCreators" /* 9138 */;
+import openChannelPickerDefault from "openChannelPicker" /* 11406 */;
+import ChannelSummariesExperiment from "ChannelSummariesExperiment" /* 11445 */;
+import AssetChooserDefault from "AssetChooser" /* 20491 */;
 import noop from "module_19" /* 19 */;
-import ChannelStore from "ChannelStore" /* 5000 */;
-import GuildMemberCountStore from "GuildMemberCountStore" /* 5534 */;
-import PermissionStore from "PermissionStore" /* 5083 */;
-import RelationshipStore from "RelationshipStore" /* 5093 */;
+import ChannelStore from "ChannelStore" /* 5003 */;
+import GuildMemberCountStore from "GuildMemberCountStore" /* 5536 */;
+import PermissionStore from "PermissionStore" /* 5086 */;
+import RelationshipStore from "RelationshipStore" /* 5096 */;
 import UserStore from "UserStore" /* 1388 */;
-import GuildSettingsStore from "GuildSettingsStore" /* 9136 */;
+import GuildSettingsStore from "GuildSettingsStore" /* 9139 */;
 
 require = fn;
-let closure_3 = fn(5018).isGuildOwnerWithRequiredMfaLevel;
-const GuildChannelStore = fn(5081);
+let closure_3 = fn(5021).isGuildOwnerWithRequiredMfaLevel;
+const GuildChannelStore = fn(5084);
 ({ GUILD_SELECTABLE_CHANNELS_KEY: hasOwnProperty, GUILD_VOCAL_CHANNELS_KEY: closure_6 } = GuildChannelStore);
 const Constants = fn(1071);
 ({ UserNotificationSettings: closure_12, ChannelTypes: map1, Permissions: closure_14, GuildFeatures: closure_15, GuildSettingsSections: closure_16, HelpdeskArticles: closure_17, SystemChannelFlags: closure_18, MAX_MEMBERS_NOTIFY_ALL_MESSAGES: closure_19 } = Constants);
 const jsxProd = fn(21);
 ({ jsx: closure_20, jsxs: closure_21, Fragment: closure_22 } = jsxProd);
-const createStyles = fn(5151);
+const createStyles = fn(5154);
 let obj2 = { overview: { flex: 1 }, overviewContent: { paddingTop: 16 }, stackPadding: { paddingHorizontal: nativeDefault.modules.mobile.TABLE_ROW_PADDING } };
 let closure_23 = createStyles.createLegacyClassComponentStyles(obj2);
 let items = [
@@ -138,8 +138,8 @@ class GuildSettingsModalOverview extends PureComponent {
         }
         GuildSettingsActionCreatorsDefault.updateGuild({ systemChannelId: id });
         if (null != systemChannel !== null != id) {
-          const result = applyArgumentsResult(20118).trackServerHubToggleSetting(guild.id, applyArgumentsResult(20118).ServerHubSettingType.ALL_SYSTEM_MESSAGES, tmp);
-          const obj2 = applyArgumentsResult(20118);
+          const result = applyArgumentsResult(20488).trackServerHubToggleSetting(guild.id, applyArgumentsResult(20488).ServerHubSettingType.ALL_SYSTEM_MESSAGES, tmp);
+          const obj2 = applyArgumentsResult(20488);
         }
       };
       if (systemChannel == null) {
@@ -174,7 +174,7 @@ class GuildSettingsModalOverview extends PureComponent {
       navigation.push(constants4.GUILD_SPACE);
     };
     applyArgumentsResult.handleAFKTimeoutChange = function handleAFKTimeoutChange() {
-      const obj = applyArgumentsResult(7604);
+      const obj = applyArgumentsResult(7607);
       const result = obj.showSimpleActionSheet({
         key: "AFKTimeout",
         options: closure_1_24.map((label) => ({
@@ -332,9 +332,9 @@ prototype["renderAFKSettings"] = function renderAFKSettings() {
   const intl4 = tmp4(1112).intl;
   obj4.label = intl4.string(tmp4(1112).t.KuYcnU);
   obj4.disabled = !canManage;
-  obj4.trailing = dependencyMap(tmp4(6756).TableRow.TrailingText, { text: channelName });
+  obj4.trailing = dependencyMap(tmp4(6759).TableRow.TrailingText, { text: channelName });
   obj4.onPress = self.handleAfkChannelChange;
-  items = [dependencyMap(tmp4(6756).TableRow, obj4), ];
+  items = [dependencyMap(tmp4(6759).TableRow, obj4), ];
   const obj5 = { label: null, disabled: null, trailing: null, arrow: true, onPress: null };
   const intl5 = tmp4(1112).intl;
   obj5.label = intl5.string(tmp4(1112).t.brhYaR);
@@ -343,11 +343,11 @@ prototype["renderAFKSettings"] = function renderAFKSettings() {
     tmp15 = null == guild.afkChannelId;
   }
   obj5.disabled = tmp15;
-  obj5.trailing = dependencyMap(tmp4(6756).TableRow.TrailingText, { text: labelResult });
+  obj5.trailing = dependencyMap(tmp4(6759).TableRow.TrailingText, { text: labelResult });
   obj5.onPress = self.handleAFKTimeoutChange;
-  items[1] = dependencyMap(tmp4(6756).TableRow, obj5);
+  items[1] = dependencyMap(tmp4(6759).TableRow, obj5);
   obj3.children = items;
-  return closure_1_21(tmp4(6847).TableRowGroup, obj3);
+  return closure_1_21(tmp4(6850).TableRowGroup, obj3);
 };
 prototype["renderSystemMessageSettings"] = function renderSystemMessageSettings() {
   const self = this;
@@ -360,7 +360,7 @@ prototype["renderSystemMessageSettings"] = function renderSystemMessageSettings(
     const intl = util.intl;
     channelName = intl.string(util.t.ibUhoa);
   }
-  const result = tmp(8390).isEligibleForRoleSubscriptionPurchaseSystemMessageSettings(guild);
+  const result = tmp(8394).isEligibleForRoleSubscriptionPurchaseSystemMessageSettings(guild);
   let hasFlagResult = result;
   if (!result) {
     hasFlagResult = tmp(1406).hasFlag(guild.systemChannelFlags, constants6.SUPPRESS_ROLE_SUBSCRIPTION_PURCHASE_NOTIFICATIONS);
@@ -371,13 +371,13 @@ prototype["renderSystemMessageSettings"] = function renderSystemMessageSettings(
     hasFlagResult1 = tmp(1406).hasFlag(guild.systemChannelFlags, constants6.SUPPRESS_ROLE_SUBSCRIPTION_PURCHASE_NOTIFICATION_REPLIES);
     const tmpResult14 = tmp(1406);
   }
-  const tmpResult = tmp(8390);
-  let result1 = tmp(19884).isPastVcActivityMessagesEnabled(guild.id, "GuildSettingsModalOverview");
+  const tmpResult = tmp(8394);
+  let result1 = tmp(20254).isPastVcActivityMessagesEnabled(guild.id, "GuildSettingsModalOverview");
   if (!result1) {
     result1 = tmp(1406).hasFlag(guild.systemChannelFlags, constants6.SUPPRESS_VOICE_SESSION_NOTIFICATIONS);
     const tmpResult16 = tmp(1406);
   }
-  const tmpResult15 = tmp(19884);
+  const tmpResult15 = tmp(20254);
   let guildSpaceExperimentEnabled = tmp(10433).getGuildSpaceExperimentEnabled(guild.id, "GuildSettingsModalOverview");
   const obj2 = { title: null, description: null, hasIcons: false, children: null };
   const intl2 = tmp(1112).intl;
@@ -388,9 +388,9 @@ prototype["renderSystemMessageSettings"] = function renderSystemMessageSettings(
   const intl4 = tmp(1112).intl;
   obj3.label = intl4.string(tmp(1112).t.GK18KJ);
   obj3.disabled = !canManage;
-  obj3.trailing = dependencyMap(tmp(6756).TableRow.TrailingText, { text: channelName });
+  obj3.trailing = dependencyMap(tmp(6759).TableRow.TrailingText, { text: channelName });
   obj3.onPress = self.handleSystemChannelChange;
-  items = [dependencyMap(tmp(6756).TableRow, obj3), , , , , , , , ];
+  items = [dependencyMap(tmp(6759).TableRow, obj3), , , , , , , , ];
   const obj4 = { label: null, disabled: null, value: null, onValueChange: null };
   const intl5 = tmp(1112).intl;
   obj4.label = intl5.string(tmp(1112).t["+f0bXQ"]);
@@ -398,7 +398,7 @@ prototype["renderSystemMessageSettings"] = function renderSystemMessageSettings(
   const tmpResult17 = tmp(10433);
   obj4.value = !tmp(1406).hasFlag(guild.systemChannelFlags, constants6.SUPPRESS_JOIN_NOTIFICATIONS);
   obj4.onValueChange = self.handleSystemJoinMessages;
-  items[1] = dependencyMap(tmp(7610).TableSwitchRow, obj4);
+  items[1] = dependencyMap(tmp(7613).TableSwitchRow, obj4);
   const obj5 = { label: null, disabled: null, value: null, onValueChange: null };
   const intl6 = tmp(1112).intl;
   obj5.label = intl6.string(tmp(1112).t["72k7jf"]);
@@ -406,7 +406,7 @@ prototype["renderSystemMessageSettings"] = function renderSystemMessageSettings(
   const tmpResult18 = tmp(1406);
   obj5.value = !tmp(1406).hasFlag(guild.systemChannelFlags, constants6.SUPPRESS_JOIN_NOTIFICATION_REPLIES);
   obj5.onValueChange = self.handleSystemJoinMessageReplies;
-  items[2] = dependencyMap(tmp(7610).TableSwitchRow, obj5);
+  items[2] = dependencyMap(tmp(7613).TableSwitchRow, obj5);
   const obj6 = { label: null, disabled: null, value: null, onValueChange: null };
   const intl7 = tmp(1112).intl;
   obj6.label = intl7.string(tmp(1112).t["2L8NCN"]);
@@ -414,7 +414,7 @@ prototype["renderSystemMessageSettings"] = function renderSystemMessageSettings(
   const tmpResult19 = tmp(1406);
   obj6.value = !tmp(1406).hasFlag(guild.systemChannelFlags, constants6.SUPPRESS_PREMIUM_SUBSCRIPTIONS);
   obj6.onValueChange = self.handleSystemPremiumSubscribe;
-  items[3] = dependencyMap(tmp(7610).TableSwitchRow, obj6);
+  items[3] = dependencyMap(tmp(7613).TableSwitchRow, obj6);
   const obj7 = { label: null, disabled: null, value: null, onValueChange: null };
   const intl8 = tmp(1112).intl;
   obj7.label = intl8.string(tmp(1112).t["NvnW+V"]);
@@ -422,7 +422,7 @@ prototype["renderSystemMessageSettings"] = function renderSystemMessageSettings(
   const tmpResult20 = tmp(1406);
   obj7.value = !tmp(1406).hasFlag(guild.systemChannelFlags, constants6.SUPPRESS_GUILD_REMINDER_NOTIFICATIONS);
   obj7.onValueChange = self.handleSystemReminderNotifications;
-  items[4] = dependencyMap(tmp(7610).TableSwitchRow, obj7);
+  items[4] = dependencyMap(tmp(7613).TableSwitchRow, obj7);
   if (hasFlagResult) {
     const obj8 = { label: null, disabled: null, value: null, onValueChange: null };
     const intl9 = tmp(1112).intl;
@@ -430,7 +430,7 @@ prototype["renderSystemMessageSettings"] = function renderSystemMessageSettings(
     obj8.disabled = !canManage;
     obj8.value = !tmp(1406).hasFlag(guild.systemChannelFlags, constants6.SUPPRESS_ROLE_SUBSCRIPTION_PURCHASE_NOTIFICATIONS);
     obj8.onValueChange = self.handleSystemGuildRoleSubscriptionPurchaseMessages;
-    hasFlagResult = dependencyMap(tmp(7610).TableSwitchRow, obj8);
+    hasFlagResult = dependencyMap(tmp(7613).TableSwitchRow, obj8);
     const tmpResult22 = tmp(1406);
   }
   items[5] = hasFlagResult;
@@ -441,7 +441,7 @@ prototype["renderSystemMessageSettings"] = function renderSystemMessageSettings(
     obj9.disabled = !canManage;
     obj9.value = !tmp(1406).hasFlag(guild.systemChannelFlags, constants6.SUPPRESS_ROLE_SUBSCRIPTION_PURCHASE_NOTIFICATION_REPLIES);
     obj9.onValueChange = self.handleSystemGuildRoleSubscriptionPurchaseMessageReplies;
-    hasFlagResult1 = dependencyMap(tmp(7610).TableSwitchRow, obj9);
+    hasFlagResult1 = dependencyMap(tmp(7613).TableSwitchRow, obj9);
     const tmpResult23 = tmp(1406);
   }
   items[6] = hasFlagResult1;
@@ -452,7 +452,7 @@ prototype["renderSystemMessageSettings"] = function renderSystemMessageSettings(
     obj10.disabled = !canManage;
     obj10.value = !tmp(1406).hasFlag(guild.systemChannelFlags, constants6.SUPPRESS_VOICE_SESSION_NOTIFICATIONS);
     obj10.onValueChange = self.handleSystemVoiceSessionMessages;
-    result1 = dependencyMap(tmp(7610).TableSwitchRow, obj10);
+    result1 = dependencyMap(tmp(7613).TableSwitchRow, obj10);
     const tmpResult24 = tmp(1406);
   }
   items[7] = result1;
@@ -461,11 +461,11 @@ prototype["renderSystemMessageSettings"] = function renderSystemMessageSettings(
     const intl12 = tmp(1112).intl;
     obj11.label = intl12.string(tmp(1112).t.OBskVU);
     obj11.onPress = self.handleGuildSpaceSettingsPress;
-    guildSpaceExperimentEnabled = dependencyMap(tmp(6756).TableRow, obj11);
+    guildSpaceExperimentEnabled = dependencyMap(tmp(6759).TableRow, obj11);
   }
   items[8] = guildSpaceExperimentEnabled;
   obj2.children = items;
-  return closure_1_21(tmp(6847).TableRowGroup, obj2);
+  return closure_1_21(tmp(6850).TableRowGroup, obj2);
 };
 prototype["renderDefaultNotificationSettings"] = function renderDefaultNotificationSettings() {
   const self = this;
@@ -651,14 +651,14 @@ prototype["render"] = function render() {
   obj.children = items2;
   return guild(closure_1_22, obj);
 };
-GuildSettingsModalOverview.contextType = fn(5212).ThemeContext;
+GuildSettingsModalOverview.contextType = fn(5215).ThemeContext;
 const size = fn(2);
 let result = size.fileFinishedImporting("modules/guild_settings/native/GuildSettingsModalOverview.tsx");
 
 export default function ConnectedGuildSettingsModalOverview(contentContainerStyle) {
   guild = undefined;
-  const navigation = guild(1503).useNavigation();
-  const obj = guild(1503);
+  const navigation = guild(1504).useNavigation();
+  const obj = guild(1504);
   items = [GuildSettingsStore];
   const stateFromStoresObject = guild(504).useStateFromStoresObject(items, () => ({ guild: GuildSettingsStore.getGuild(), submitting: GuildSettingsStore.isSubmitting(), hasChanges: GuildSettingsStore.hasChanges(), errors: GuildSettingsStore.getErrors() }), []);
   guild = stateFromStoresObject.guild;

@@ -1,6 +1,6 @@
-// === Module 6646: SoundboardConstants ===
+// === Module 6648: SoundboardConstants ===
 
-// Module 6646 (SoundboardConstants)
+// Module 6648 (SoundboardConstants)
 import size from "module_2" /* 2 */;
 
 const obj = { SUCCESS: 0, [0]: "SUCCESS", INTERRUPTED: 1, [1]: "INTERRUPTED" };
@@ -23,3 +23,6 @@ export const EMPTY_SOUND_ID_LIST = [];
 export const CUSTOM_CALL_SOUND_GLOBAL_GUILD_ID = "0";
 export const EFFECT_BUTTON_HOVER_TIME_HIDE_MS = 300;
 export const EFFECT_BUTTON_HOVER_TIME_SHOW_MS = 200;
+export const NITRO_PREMIUM_SOUND_PACK = "nitro_sounds";
+export const NITRO_PREMIUM_COLLECTION_ICON_SIZE = 14;
+export const NITRO_PREMIUM_PICKER_LOCATION = "SoundboardSoundGrid";

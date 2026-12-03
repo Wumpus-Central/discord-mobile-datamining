@@ -1,6 +1,6 @@
-// === Module 6001: PremiumGuildSubscribeConstants ===
+// === Module 6003: PremiumGuildSubscribeConstants ===
 
-// Module 6001 (PremiumGuildSubscribeConstants)
+// Module 6003 (PremiumGuildSubscribeConstants)
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/guild_boosting/native/premium_guild_subscribe_modal/PremiumGuildSubscribeConstants.tsx");

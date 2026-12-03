@@ -1,10 +1,10 @@
-// === Module 17390: openBuildOverridesSettings ===
+// === Module 17447: openBuildOverridesSettings ===
 
-// Module 17390 (openBuildOverridesSettings)
-import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5579 */;
-import ModalActionCreatorsDefault from "ModalActionCreators" /* 5717 */;
-import openUserSettings from "openUserSettings" /* 8164 */;
-import SettingsConstants from "SettingsConstants" /* 8375 */;
+// Module 17447 (openBuildOverridesSettings)
+import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5581 */;
+import ModalActionCreatorsDefault from "ModalActionCreators" /* 5719 */;
+import openUserSettings from "openUserSettings" /* 8168 */;
+import SettingsConstants from "SettingsConstants" /* 8379 */;
 import size from "module_2" /* 2 */;
 
 const MobileUserSettings = SettingsConstants.MobileUserSettings;

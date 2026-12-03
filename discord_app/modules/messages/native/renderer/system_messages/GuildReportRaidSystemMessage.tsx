@@ -1,17 +1,17 @@
-// === Module 8453: GuildReportRaidSystemMessage ===
+// === Module 8457: GuildReportRaidSystemMessage ===
 
-// Module 8453 (GuildReportRaidSystemMessage)
+// Module 8457 (GuildReportRaidSystemMessage)
 import util from "util" /* 1112 */;
-import AvatarUtils from "AvatarUtils" /* 1414 */;
-import utils_AvatarUtils from "utils/AvatarUtils" /* 1417 */;
-import resolveMessageContentColorsDefault from "resolveMessageContentColors" /* 8354 */;
-import useAuthorWithProcessedColor from "useAuthorWithProcessedColor" /* 8361 */;
-import formatUsernameOnClickDefault from "formatUsernameOnClick" /* 8363 */;
-import createCommonMessageDefault from "createCommonMessage" /* 8365 */;
-import GuildAlertModeSystemMessage from "GuildAlertModeSystemMessage" /* 8446 */;
-import getTagPropertiesDefault from "getTagProperties" /* 8447 */;
-import ChannelStore from "ChannelStore" /* 5000 */;
-import GuildStore from "GuildStore" /* 5022 */;
+import AvatarUtils from "AvatarUtils" /* 1415 */;
+import utils_AvatarUtils from "utils/AvatarUtils" /* 1418 */;
+import resolveMessageContentColorsDefault from "resolveMessageContentColors" /* 8358 */;
+import useAuthorWithProcessedColor from "useAuthorWithProcessedColor" /* 8365 */;
+import formatUsernameOnClickDefault from "formatUsernameOnClick" /* 8367 */;
+import createCommonMessageDefault from "createCommonMessage" /* 8369 */;
+import GuildAlertModeSystemMessage from "GuildAlertModeSystemMessage" /* 8450 */;
+import getTagPropertiesDefault from "getTagProperties" /* 8451 */;
+import ChannelStore from "ChannelStore" /* 5003 */;
+import GuildStore from "GuildStore" /* 5025 */;
 
 require = fn;
 const size = fn(2);

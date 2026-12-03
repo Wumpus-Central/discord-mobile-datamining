@@ -1,6 +1,6 @@
-// === Module 7554: BottomSheetSnapPoints ===
+// === Module 7557: BottomSheetSnapPoints ===
 
-// Module 7554 (BottomSheetSnapPoints)
+// Module 7557 (BottomSheetSnapPoints)
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("design/components/Sheet/native/BottomSheetSnapPoints.tsx");

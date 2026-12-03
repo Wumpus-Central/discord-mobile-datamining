@@ -1,6 +1,6 @@
-// === Module 8887: generateHydrationId ===
+// === Module 8890: generateHydrationId ===
 
-// Module 8887 (generateHydrationId)
+// Module 8890 (generateHydrationId)
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/icymi/generateHydrationId.tsx");

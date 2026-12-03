@@ -1,6 +1,7 @@
-// === Module 6648: SoundboardTypes ===
+// === Module 6650: SoundboardTypes ===
 
-// Module 6648 (SoundboardTypes)
+// Module 6650 (SoundboardTypes)
+import NitroPremiumSoundUtils from "NitroPremiumSoundUtils" /* 6651 */;
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/soundboard/SoundboardTypes.tsx");
@@ -10,21 +11,22 @@ export const AnalyticsSoundType = { ENTRY: "entry_sound", EXIT: "exit_sound", DE
 export const AnalyticsChangeType = { ADDED: "added", UPDATED: "updated", REMOVED: "removed" };
 export const AnalyticsSoundSource = { DEFAULT: "default", CUSTOM: "custom" };
 export function soundboardSoundFromAPI(body, guild_id) {
-  let flag = body.available;
-  ({ sound_id, emoji_id, emoji_name, user_id, sound_pack } = body);
-  const obj = {};
-  const merged = Object.assign(Object.assign(body, Object.assign({ sound_id: 0, emoji_id: 0, emoji_name: 0, user_id: 0, sound_pack: 0, available: 0 })));
-  obj.soundId = sound_id;
-  obj.guildId = guild_id;
-  obj.emojiId = emoji_id;
-  obj.emojiName = emoji_name;
-  obj.userId = user_id;
-  obj.soundPack = sound_pack;
-  if (flag == null) {
-    flag = true;
+  ({ sound_pack, available } = body);
+  ({ sound_id, emoji_id, emoji_name, user_id } = body);
+  const merged = Object.assign(body, Object.assign({ sound_id: 0, emoji_id: 0, emoji_name: 0, user_id: 0, sound_pack: 0, available: 0 }));
+  const obj2 = {};
+  const merged1 = Object.assign(merged);
+  obj2.soundId = sound_id;
+  obj2.guildId = guild_id;
+  obj2.emojiId = emoji_id;
+  obj2.emojiName = emoji_name;
+  obj2.userId = user_id;
+  obj2.soundPack = sound_pack;
+  if (available == null) {
+    available = tmp2;
   }
-  obj.available = flag;
-  return obj;
+  obj2.available = available;
+  return obj2;
 }
 export function soundboardSoundToAPI(item) {
   ({ soundId, guildId, emojiId, emojiName, userId, soundPack } = item);
@@ -38,5 +40,5 @@ export function soundboardSoundToAPI(item) {
   obj.sound_pack = soundPack;
   return obj;
 }
-export const SoundboardSoundGridSectionType = { FAVORITES: 0, [0]: "FAVORITES", GUILD: 1, [1]: "GUILD", DEFAULTS: 2, [2]: "DEFAULTS", SEARCH: 3, [3]: "SEARCH", FREQUENTLY_USED: 4, [4]: "FREQUENTLY_USED", TOP_SOUNDS: 5, [5]: "TOP_SOUNDS" };
+export const SoundboardSoundGridSectionType = { FAVORITES: 0, [0]: "FAVORITES", GUILD: 1, [1]: "GUILD", DEFAULTS: 2, [2]: "DEFAULTS", SEARCH: 3, [3]: "SEARCH", FREQUENTLY_USED: 4, [4]: "FREQUENTLY_USED", TOP_SOUNDS: 5, [5]: "TOP_SOUNDS", NITRO_PREMIUM: 6, [6]: "NITRO_PREMIUM" };
 export const SoundboardSoundItemType = { SOUND: 0, [0]: "SOUND", ADD_SOUND: 1, [1]: "ADD_SOUND" };

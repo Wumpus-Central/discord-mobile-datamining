@@ -1,6 +1,6 @@
-// === Module 4975: NativeTimezoneHermesFixModule ===
+// === Module 4978: NativeTimezoneHermesFixModule ===
 
-// Module 4975 (NativeTimezoneHermesFixModule)
+// Module 4978 (NativeTimezoneHermesFixModule)
 import _mod17 from "module_17" /* 17 */;
 import size from "module_2" /* 2 */;
 

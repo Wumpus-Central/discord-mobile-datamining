@@ -1,6 +1,6 @@
-// === Module 17295: EmailSettingsConstants ===
+// === Module 17352: EmailSettingsConstants ===
 
-// Module 17295 (EmailSettingsConstants)
+// Module 17352 (EmailSettingsConstants)
 import util from "util" /* 1112 */;
 import size from "module_2" /* 2 */;
 

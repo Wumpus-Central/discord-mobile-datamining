@@ -1,14 +1,14 @@
-// === Module 18313: GuildsBarSeparator ===
+// === Module 18696: GuildsBarSeparator ===
 
-// Module 18313 (GuildsBarSeparator)
+// Module 18696 (GuildsBarSeparator)
 import nativeDefault from "native" /* 575 */;
-import _mod1656 from "module_1656" /* 1656 */;
-import useToken from "useToken" /* 5661 */;
-import NativeViewDefault from "NativeView" /* 6612 */;
-import useHomeDrawerGesture from "useHomeDrawerGesture" /* 17933 */;
+import _mod1657 from "module_1657" /* 1657 */;
+import useToken from "useToken" /* 5663 */;
+import NativeViewDefault from "NativeView" /* 6614 */;
+import useHomeDrawerGesture from "useHomeDrawerGesture" /* 17987 */;
 import noop from "module_19" /* 19 */;
 
-const _modDef1656 = _mod1656;
+const _modDef1657 = _mod1657;
 
 require = fn;
 function GuildsBarHomeDrawerSeparator(guildItemSize) {
@@ -35,14 +35,14 @@ function GuildsBarHomeDrawerSeparator(guildItemSize) {
   GuildsBarSeparatorTsx1.__closure = items1;
   GuildsBarSeparatorTsx1.__workletHash = 17321522248050;
   GuildsBarSeparatorTsx1.__initData = tmp5;
-  const animatedStyle = _mod1656.useAnimatedStyle(GuildsBarSeparatorTsx1);
+  const animatedStyle = _mod1657.useAnimatedStyle(GuildsBarSeparatorTsx1);
   const obj4 = { style: null };
   const items2 = [tmp.separator, animatedStyle];
   obj4.style = items2;
-  return jsx(_modDef1656.View, { style: null });
+  return jsx(_modDef1657.View, { style: null });
 }
 const jsx = fn(21).jsx;
-const createStyles = fn(5151);
+const createStyles = fn(5154);
 let closure_4 = createStyles.createStyles((width) => {
   const obj = { separator: null };
   const size = { height: 1, width, marginTop: nativeDefault.modules.mobile.GUILD_BAR_ITEM_MARGIN, marginBottom: nativeDefault.modules.mobile.GUILD_BAR_ITEM_MARGIN, marginLeft: 12, marginRight: 12, backgroundColor: nativeDefault.colors.BORDER_SUBTLE, transformOrigin: "0% 50%" };

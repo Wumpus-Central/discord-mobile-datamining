@@ -1,17 +1,17 @@
-// === Module 19726: VoicePanelVoiceChannelApp ===
+// === Module 20094: VoicePanelVoiceChannelApp ===
 
-// Module 19726 (VoicePanelVoiceChannelApp)
+// Module 20094 (VoicePanelVoiceChannelApp)
 import nativeDefault from "native" /* 575 */;
-import _modDef1656 from "module_1656" /* 1656 */;
-import useSystemKeyboardHeightDefault from "useSystemKeyboardHeight" /* 2024 */;
-import VoicePanelStateContextDefault from "VoicePanelStateContext" /* 11423 */;
-import useIsConnectedToVoiceChannelDefault from "useIsConnectedToVoiceChannel" /* 18430 */;
-import useControlsLockDefault from "useControlsLock" /* 19661 */;
-import useVoiceChannelAppSurface from "useVoiceChannelAppSurface" /* 19686 */;
-import VoiceChannelAppSurfaceDefault from "VoiceChannelAppSurface" /* 19728 */;
+import _modDef1657 from "module_1657" /* 1657 */;
+import useSystemKeyboardHeightDefault from "useSystemKeyboardHeight" /* 2025 */;
+import VoicePanelStateContextDefault from "VoicePanelStateContext" /* 11427 */;
+import useIsConnectedToVoiceChannelDefault from "useIsConnectedToVoiceChannel" /* 18813 */;
+import useControlsLockDefault from "useControlsLock" /* 20029 */;
+import useVoiceChannelAppSurface from "useVoiceChannelAppSurface" /* 20054 */;
+import VoiceChannelAppSurfaceDefault from "VoiceChannelAppSurface" /* 20096 */;
 import noop from "module_19" /* 19 */;
-import ChannelStore from "ChannelStore" /* 5000 */;
-import VoicePanelStore from "VoicePanelStore" /* 7901 */;
+import ChannelStore from "ChannelStore" /* 5003 */;
+import VoicePanelStore from "VoicePanelStore" /* 7905 */;
 
 require = fn;
 function VoiceChannelAppLayer(applicationId) {
@@ -41,7 +41,7 @@ function VoiceChannelAppLayer(applicationId) {
   VoicePanelVoiceChannelAppTsx1.__closure = items2;
   VoicePanelVoiceChannelAppTsx1.__workletHash = 3536903528120;
   VoicePanelVoiceChannelAppTsx1.__initData = tmp10;
-  const items3 = [closure_10, require("voiceChannelAppLayerLayout").shouldRestoreVoiceChannelAppControls, require("module_1709").scheduleOnRN, showControls];
+  const items3 = [closure_10, require("voiceChannelAppLayerLayout").shouldRestoreVoiceChannelAppControls, require("module_1710").scheduleOnRN, showControls];
   _require = undefined;
   importDefault = undefined;
   dependencyMap = undefined;
@@ -60,8 +60,8 @@ function VoiceChannelAppLayer(applicationId) {
   VoicePanelVoiceChannelAppTsx2.__closure = items4;
   VoicePanelVoiceChannelAppTsx2.__workletHash = 6881977336877;
   VoicePanelVoiceChannelAppTsx2.__initData = tmp12;
-  const animatedReaction = require("module_1656").useAnimatedReaction(VoicePanelVoiceChannelAppTsx1, VoicePanelVoiceChannelAppTsx2);
-  const obj2 = require("module_1656");
+  const animatedReaction = require("module_1657").useAnimatedReaction(VoicePanelVoiceChannelAppTsx1, VoicePanelVoiceChannelAppTsx2);
+  const obj2 = require("module_1657");
   const items5 = [closure_11, require("voiceChannelAppLayerLayout").getVoiceChannelAppLayerInsets, safeArea, token, controlsSpecs, tmp7];
   _require = undefined;
   importDefault = undefined;
@@ -79,11 +79,11 @@ function VoiceChannelAppLayer(applicationId) {
   VoicePanelVoiceChannelAppTsx3.__closure = items6;
   VoicePanelVoiceChannelAppTsx3.__workletHash = 7326712047373;
   VoicePanelVoiceChannelAppTsx3.__initData = tmp17;
-  const animatedStyle = require("module_1656").useAnimatedStyle(VoicePanelVoiceChannelAppTsx3);
+  const animatedStyle = require("module_1657").useAnimatedStyle(VoicePanelVoiceChannelAppTsx3);
   const obj3 = { style: null, children: jsx(VoiceChannelAppSurfaceDefault, { applicationId: applicationId.applicationId, channelId: channel.id, guildId: channel.guild_id }) };
   const items7 = [tmp.layer, animatedStyle];
   obj3.style = items7;
-  return jsx(_modDef1656.View, { style: null, children: jsx(VoiceChannelAppSurfaceDefault, { applicationId: applicationId.applicationId, channelId: channel.id, guildId: channel.guild_id }) });
+  return jsx(_modDef1657.View, { style: null, children: jsx(VoiceChannelAppSurfaceDefault, { applicationId: applicationId.applicationId, channelId: channel.id, guildId: channel.guild_id }) });
 }
 function VoicePanelVoiceChannelAppForChannel(channel) {
   channel = channel.channel;
@@ -103,9 +103,9 @@ function VoicePanelVoiceChannelAppForChannel(channel) {
   }
   return tmp5;
 }
-const VoicePanelControlsModes = fn(11422).VoicePanelControlsModes;
+const VoicePanelControlsModes = fn(11426).VoicePanelControlsModes;
 const jsx = fn(21).jsx;
-const createStyles = fn(5151);
+const createStyles = fn(5154);
 let obj2 = { layer: null };
 let obj3 = {};
 const merged = Object.assign(fn(17).StyleSheet.absoluteFillObject);

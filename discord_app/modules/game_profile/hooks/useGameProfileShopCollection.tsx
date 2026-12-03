@@ -1,9 +1,9 @@
-// === Module 9463: useGameProfileShopCollection ===
+// === Module 9466: useGameProfileShopCollection ===
 
-// Module 9463 (useGameProfileShopCollection)
-import GameProfileHttpUtils from "GameProfileHttpUtils" /* 9415 */;
+// Module 9466 (useGameProfileShopCollection)
+import GameProfileHttpUtils from "GameProfileHttpUtils" /* 9418 */;
 import noop from "module_19" /* 19 */;
-import GameProfileStore from "GameProfileStore" /* 9294 */;
+import GameProfileStore from "GameProfileStore" /* 9297 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;

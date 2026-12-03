@@ -1,8 +1,8 @@
-// === Module 19681: activityPlatformToConnectedAccountType ===
+// === Module 20049: activityPlatformToConnectedAccountType ===
 
-// Module 19681 (activityPlatformToConnectedAccountType)
+// Module 20049 (activityPlatformToConnectedAccountType)
 import Constants from "Constants" /* 1071 */;
-import ActivityGamePlatforms from "ActivityGamePlatforms" /* 7832 */;
+import ActivityGamePlatforms from "ActivityGamePlatforms" /* 7836 */;
 import size from "module_2" /* 2 */;
 
 const PlatformTypes = Constants.PlatformTypes;

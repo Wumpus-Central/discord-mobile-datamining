@@ -1,8 +1,8 @@
-// === Module 19843: ManagerRegistry ===
+// === Module 20213: ManagerRegistry ===
 
-// Module 19843 (ManagerRegistry)
+// Module 20213 (ManagerRegistry)
 import PlatformUtils from "PlatformUtils" /* 1380 */;
-import ManagerRegistryShared from "ManagerRegistryShared" /* 20630 */;
+import ManagerRegistryShared from "ManagerRegistryShared" /* 21000 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;

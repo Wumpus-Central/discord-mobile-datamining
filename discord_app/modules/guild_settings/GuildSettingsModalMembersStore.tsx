@@ -1,9 +1,9 @@
-// === Module 12246: GuildSettingsModalMembersStore ===
+// === Module 12238: GuildSettingsModalMembersStore ===
 
-// Module 12246 (GuildSettingsModalMembersStore)
+// Module 12238 (GuildSettingsModalMembersStore)
 import initializeDefault from "initialize" /* 504 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
-import GuildMemberStore from "GuildMemberStore" /* 5063 */;
+import GuildMemberStore from "GuildMemberStore" /* 5066 */;
 
 function handleStopEditingRoles() {
   SUBMITTING = null;

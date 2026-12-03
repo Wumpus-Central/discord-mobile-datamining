@@ -1,6 +1,6 @@
-// === Module 6581: FileExtensionUtils ===
+// === Module 6583: FileExtensionUtils ===
 
-// Module 6581 (FileExtensionUtils)
+// Module 6583 (FileExtensionUtils)
 import URLUtilsDefault from "URLUtils" /* 1381 */;
 import size from "module_2" /* 2 */;
 

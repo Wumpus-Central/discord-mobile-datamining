@@ -1,15 +1,15 @@
-// === Module 20048: MobileGiftIntentCardManager ===
+// === Module 20418: MobileGiftIntentCardManager ===
 
-// Module 20048 (MobileGiftIntentCardManager)
+// Module 20418 (MobileGiftIntentCardManager)
 import ChannelTypes from "ChannelTypes" /* 1092 */;
-import Timers from "Timers" /* 4995 */;
+import Timers from "Timers" /* 4998 */;
 import UserAffinitiesActionCreators from "UserAffinitiesActionCreators" /* 10384 */;
-import UserAffinitiesV2Store from "UserAffinitiesV2Store" /* 8521 */;
-import ChannelStore from "ChannelStore" /* 5000 */;
-import MessageStore from "MessageStore" /* 6074 */;
-import SelectedChannelStore from "SelectedChannelStore" /* 5054 */;
-import PremiumGiftingIntentStore from "PremiumGiftingIntentStore" /* 8529 */;
-import GiftIntentReconcilingManager from "GiftIntentReconcilingManager" /* 20049 */;
+import UserAffinitiesV2Store from "UserAffinitiesV2Store" /* 8524 */;
+import ChannelStore from "ChannelStore" /* 5003 */;
+import MessageStore from "MessageStore" /* 6076 */;
+import SelectedChannelStore from "SelectedChannelStore" /* 5057 */;
+import PremiumGiftingIntentStore from "PremiumGiftingIntentStore" /* 8532 */;
+import GiftIntentReconcilingManager from "GiftIntentReconcilingManager" /* 20419 */;
 
 require = fn;
 const PremiumConstants = fn(1390);
@@ -42,8 +42,8 @@ prototype["maybeSendCard"] = function maybeSendCard(id, found) {
             obj2.dm_affinity = dmProbability;
             obj2.channel_id = id;
             obj.properties = obj2;
-            tmp(5677).trackImpression(obj);
-            const tmpResult2 = tmp(5677);
+            tmp(5679).trackImpression(obj);
+            const tmpResult2 = tmp(5679);
           }
         } else {
           MessageStore.whenReady(id, () => {

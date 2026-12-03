@@ -1,9 +1,9 @@
-// === Module 11941: sendGameOrganizationInvite ===
+// === Module 11943: sendGameOrganizationInvite ===
 
-// Module 11941 (sendGameOrganizationInvite)
+// Module 11943 (sendGameOrganizationInvite)
 import util from "util" /* 1112 */;
-import shared from "shared" /* 5158 */;
-import GameOrganizationInviteSendActionCreatorsDefault from "GameOrganizationInviteSendActionCreators" /* 11942 */;
+import shared from "shared" /* 5161 */;
+import GameOrganizationInviteSendActionCreatorsDefault from "GameOrganizationInviteSendActionCreators" /* 11944 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 
 require = fn;
@@ -27,7 +27,7 @@ let closure_7 = async function _sendGameOrganizationInvite(arg0, arg1, arg2, arg
         const obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "JSON", done: "JSON" };
+        return { value: "JSON", done: null };
       }
     } else {
       try {
@@ -119,7 +119,7 @@ let closure_7 = async function _sendGameOrganizationInvite(arg0, arg1, arg2, arg
   })();
 };
 const setSendState = fn(10562).setSendState;
-const InviteSendStates = fn(5781).InviteSendStates;
+const InviteSendStates = fn(5783).InviteSendStates;
 const map = new Map();
 const size = fn(2);
 let result = size.fileFinishedImporting("modules/game_organization_invites/sendGameOrganizationInvite.tsx");

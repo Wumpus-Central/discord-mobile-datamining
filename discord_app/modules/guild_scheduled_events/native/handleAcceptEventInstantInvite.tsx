@@ -1,8 +1,8 @@
-// === Module 11741: handleAcceptEventInstantInvite ===
+// === Module 11743: handleAcceptEventInstantInvite ===
 
-// Module 11741 (handleAcceptEventInstantInvite)
-import InstantInviteActionCreatorsDefault from "InstantInviteActionCreators" /* 7884 */;
-import GuildScheduledEventStore from "GuildScheduledEventStore" /* 5780 */;
+// Module 11743 (handleAcceptEventInstantInvite)
+import InstantInviteActionCreatorsDefault from "InstantInviteActionCreators" /* 7888 */;
+import GuildScheduledEventStore from "GuildScheduledEventStore" /* 5782 */;
 
 const require = fn;
 const size = fn(2);
@@ -37,13 +37,13 @@ export default function handleAcceptEventInstantInvite(code) {
                       const result = code(dependencyMap[3]).transitionToEventDetailsFromInvite(guildScheduledEvent);
                     }
           };
-          guildScheduledEvent(7884).acceptInvite(obj3);
-          const obj4 = guildScheduledEvent(7884);
+          guildScheduledEvent(7888).acceptInvite(obj3);
+          const obj4 = guildScheduledEvent(7888);
         }
-        tmpResult = tmp(11742);
+        tmpResult = tmp(11744);
       }
     }
   }
-  obj = code(5779);
+  obj = code(5781);
   tmp = code;
 };

@@ -1,13 +1,13 @@
-// === Module 8468: ChangelogInlineImage ===
+// === Module 8472: ChangelogInlineImage ===
 
-// Module 8468 (ChangelogInlineImage)
+// Module 8472 (ChangelogInlineImage)
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1112 */;
-import useWindowDimensionsDefault from "useWindowDimensions" /* 1497 */;
-import UserSettings from "UserSettings" /* 4976 */;
-import FastImageDefault from "FastImage" /* 5864 */;
-import ChangelogImageUtils from "ChangelogImageUtils" /* 8467 */;
-import GifTagDefault from "GifTag" /* 8469 */;
+import useWindowDimensionsDefault from "useWindowDimensions" /* 1498 */;
+import UserSettings from "UserSettings" /* 4979 */;
+import FastImageDefault from "FastImage" /* 5866 */;
+import ChangelogImageUtils from "ChangelogImageUtils" /* 8471 */;
+import GifTagDefault from "GifTag" /* 8473 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
 
@@ -16,7 +16,7 @@ get_ActivityIndicator = fn(17);
 ({ Pressable: hasOwnProperty, View: closure_6 } = get_ActivityIndicator);
 const jsxProd = fn(21);
 ({ jsx: metroImportDefault, jsxs: closure_8 } = jsxProd);
-const createStyles = fn(5151);
+const createStyles = fn(5154);
 let obj2 = { container: { alignSelf: "center", marginBottom: nativeDefault.space.PX_8 }, image: null, gifTag: null };
 let obj3 = { alignSelf: "center", marginBottom: nativeDefault.space.PX_8 };
 obj2.image = { borderRadius: nativeDefault.radii.xs };

@@ -1,9 +1,9 @@
-// === Module 18668: WindowTopIcon ===
+// === Module 13633: WindowTopIcon ===
 
-// Module 18668 (WindowTopIcon)
+// Module 13633 (WindowTopIcon)
 import nativeDefault from "native" /* 575 */;
-import BaseIconImage from "BaseIconImage" /* 5863 */;
-import _mod18669 from "module_18669" /* 18669 */;
+import BaseIconImage from "BaseIconImage" /* 5865 */;
+import _mod13634 from "module_13634" /* 13634 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
@@ -18,5 +18,5 @@ export function WindowTopIcon(color) {
   }
   const merged = Object.assign(color, Object.assign({ style: 0, color: 0 }));
   const merged1 = Object.assign(merged);
-  return jsx(BaseIconImage.BaseIconImage, { source: _mod18669, color: INTERACTIVE_ICON_DEFAULT, style: color.style });
+  return jsx(BaseIconImage.BaseIconImage, { source: _mod13634, color: INTERACTIVE_ICON_DEFAULT, style: color.style });
 }

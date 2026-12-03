@@ -1,8 +1,8 @@
-// === Module 13619: canManageChannelList ===
+// === Module 13615: canManageChannelList ===
 
-// Module 13619 (canManageChannelList)
-import ChannelStore from "ChannelStore" /* 5000 */;
-import PermissionStore from "PermissionStore" /* 5083 */;
+// Module 13615 (canManageChannelList)
+import ChannelStore from "ChannelStore" /* 5003 */;
+import PermissionStore from "PermissionStore" /* 5086 */;
 
 const Permissions = fn(1071).Permissions;
 const size = fn(2);

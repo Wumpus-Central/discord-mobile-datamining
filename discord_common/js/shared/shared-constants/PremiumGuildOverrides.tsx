@@ -1,6 +1,6 @@
-// === Module 8406: PremiumGuildOverrides ===
+// === Module 8410: PremiumGuildOverrides ===
 
-// Module 8406 (PremiumGuildOverrides)
+// Module 8410 (PremiumGuildOverrides)
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("../discord_common/js/shared/shared-constants/PremiumGuildOverrides.tsx");

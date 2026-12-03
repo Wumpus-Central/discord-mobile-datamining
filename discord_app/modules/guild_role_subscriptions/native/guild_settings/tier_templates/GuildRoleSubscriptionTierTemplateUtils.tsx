@@ -1,13 +1,13 @@
-// === Module 20521: GuildRoleSubscriptionTierTemplateUtils ===
+// === Module 20891: GuildRoleSubscriptionTierTemplateUtils ===
 
-// Module 20521 (GuildRoleSubscriptionTierTemplateUtils)
+// Module 20891 (GuildRoleSubscriptionTierTemplateUtils)
 import ChannelTypes from "ChannelTypes" /* 1092 */;
-import TextLockIcon from "TextLockIcon" /* 6703 */;
-import ImageLockIcon from "ImageLockIcon" /* 6710 */;
-import ForumLockIcon from "ForumLockIcon" /* 6711 */;
-import AnnouncementsLockIcon from "AnnouncementsLockIcon" /* 6718 */;
-import StageLockIcon from "StageLockIcon" /* 6721 */;
-import VoiceLockIcon from "VoiceLockIcon" /* 6723 */;
+import TextLockIcon from "TextLockIcon" /* 6706 */;
+import ImageLockIcon from "ImageLockIcon" /* 6713 */;
+import ForumLockIcon from "ForumLockIcon" /* 6714 */;
+import AnnouncementsLockIcon from "AnnouncementsLockIcon" /* 6721 */;
+import StageLockIcon from "StageLockIcon" /* 6724 */;
+import VoiceLockIcon from "VoiceLockIcon" /* 6726 */;
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/guild_role_subscriptions/native/guild_settings/tier_templates/GuildRoleSubscriptionTierTemplateUtils.tsx");

@@ -1,14 +1,14 @@
-// === Module 11956: MarkupReactCommandRule ===
+// === Module 11958: MarkupReactCommandRule ===
 
-// Module 11956 (MarkupReactCommandRule)
-import KeyboardTypes from "KeyboardTypes" /* 1629 */;
-import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5579 */;
-import ToastUtils from "ToastUtils" /* 5858 */;
-import ClipboardUtils from "ClipboardUtils" /* 7599 */;
-import ApplicationCommandTypes from "ApplicationCommandTypes" /* 8206 */;
-import navigateToLastChannelDefault from "navigateToLastChannel" /* 11962 */;
+// Module 11958 (MarkupReactCommandRule)
+import KeyboardTypes from "KeyboardTypes" /* 1630 */;
+import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5581 */;
+import ToastUtils from "ToastUtils" /* 5860 */;
+import ClipboardUtils from "ClipboardUtils" /* 7602 */;
+import ApplicationCommandTypes from "ApplicationCommandTypes" /* 8210 */;
+import navigateToLastChannelDefault from "navigateToLastChannel" /* 11964 */;
 import noop from "module_19" /* 19 */;
-import ChannelStore from "ChannelStore" /* 5000 */;
+import ChannelStore from "ChannelStore" /* 5003 */;
 
 require = fn;
 function handleTapCommandMention(channelId) {
@@ -114,7 +114,7 @@ function handleLongPressCommandMention(arg0, arg1) {
     const obj2 = { label: null, IconComponent: null, onPress: null };
     const intl2 = tmp(1112).intl;
     obj2.label = intl2.string(tmp(1112).t.oJ1Muw);
-    obj2.IconComponent = tmp(11227).IdIcon;
+    obj2.IconComponent = tmp(11231).IdIcon;
     obj2.onPress = function onPress() {
       ToastUtils.presentIdCopied();
       ClipboardUtils.copy(closure_1);
@@ -124,10 +124,10 @@ function handleLongPressCommandMention(arg0, arg1) {
   const result = require("showSimpleActionSheet").showSimpleActionSheet({ key: "LongPressCommandMention", options: items, hasIcons: true });
   const tmpResult = require("showSimpleActionSheet");
 }
-const AppLauncherNativeConstants = fn(1502);
+const AppLauncherNativeConstants = fn(1503);
 ({ AppLauncherRouteName: hasOwnProperty, useAppLauncherNavigation: closure_6 } = AppLauncherNativeConstants);
-const SUB_COMMAND_KEY_SEPARATOR = fn(6631).SUB_COMMAND_KEY_SEPARATOR;
-const COMMAND_SENTINEL = fn(6632).COMMAND_SENTINEL;
+const SUB_COMMAND_KEY_SEPARATOR = fn(6633).SUB_COMMAND_KEY_SEPARATOR;
+const COMMAND_SENTINEL = fn(6634).COMMAND_SENTINEL;
 const jsxs = fn(21).jsxs;
 const size = fn(2);
 let result = size.fileFinishedImporting("modules/markup/native/MarkupReactCommandRule.tsx");
@@ -135,7 +135,7 @@ let result = size.fileFinishedImporting("modules/markup/native/MarkupReactComman
 export default function MarkupReactCommandRule(node) {
   node = node.node;
   ({ output, state, style } = node);
-  closure_1 = null != noop.useContext(node(11959).AppLauncherContext);
+  closure_1 = null != noop.useContext(node(11961).AppLauncherContext);
   dependencyMap = closure_6();
   let obj = {
     style,
@@ -184,9 +184,9 @@ export default function MarkupReactCommandRule(node) {
     },
     children: null
   };
-  items = ["/", node(6750).smartOutput(node, output, state)];
+  items = ["/", node(6753).smartOutput(node, output, state)];
   obj.children = items;
-  return jsxs(node(5670).Text, {
+  return jsxs(node(5672).Text, {
     style,
     variant: "body-md/semibold",
     onPress() {

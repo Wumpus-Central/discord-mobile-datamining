@@ -1,11 +1,11 @@
 // === Module 10095: showSpendingLimitReachedAlert ===
 
 // Module 10095 (showSpendingLimitReachedAlert)
-import _modDef2902 from "module_2902" /* 2902 */;
-import actions_AlertActionCreatorsDefault from "actions/AlertActionCreators" /* 5578 */;
-import V6OrEarlierAPIError from "V6OrEarlierAPIError" /* 5823 */;
-import BillingError from "BillingError" /* 5825 */;
-import LayerActionCreators from "LayerActionCreators" /* 8284 */;
+import _modDef2903 from "module_2903" /* 2903 */;
+import actions_AlertActionCreatorsDefault from "actions/AlertActionCreators" /* 5580 */;
+import V6OrEarlierAPIError from "V6OrEarlierAPIError" /* 5825 */;
+import BillingError from "BillingError" /* 5827 */;
+import LayerActionCreators from "LayerActionCreators" /* 8288 */;
 import openLinkedUsersChannelDefault from "openLinkedUsersChannel" /* 10096 */;
 import size from "module_2" /* 2 */;
 
@@ -23,8 +23,8 @@ export function isSpendingLimitError(billingError) {
   return tmp3;
 }
 export function showSpendingLimitReachedAlert() {
-  activeLinkUserIds = activeLinkUserIds(8234).getActiveLinkUserIds();
-  const obj = activeLinkUserIds(8234);
+  activeLinkUserIds = activeLinkUserIds(8238).getActiveLinkUserIds();
+  const obj = activeLinkUserIds(8238);
   const obj3 = { title: null, body: null, isDismissable: true };
   let intl = activeLinkUserIds(1112).intl;
   obj3.title = intl.string(activeLinkUserIds(1112).t.QJKKrT);
@@ -37,7 +37,7 @@ export function showSpendingLimitReachedAlert() {
     obj4.onConfirm = function onConfirm() {
       return openLinkedUsersChannelDefault(activeLinkUserIds, LayerActionCreators.popLayer, () => {
         const intl = activeLinkUserIds(1112).intl;
-        return activeLinkUserIds(5858).presentFailedToast(intl.formatToPlainString(_modDef2902.D1BwNC, { count: length.length }));
+        return activeLinkUserIds(5860).presentFailedToast(intl.formatToPlainString(_modDef2903.D1BwNC, { count: length.length }));
       });
     };
     const intl4 = tmp(1112).intl;

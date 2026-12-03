@@ -1,11 +1,11 @@
-// === Module 20559: BasicGuildActionCreators ===
+// === Module 20929: BasicGuildActionCreators ===
 
-// Module 20559 (BasicGuildActionCreators)
+// Module 20929 (BasicGuildActionCreators)
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import HTTPUtils from "HTTPUtils" /* 1286 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
-import GuildStore from "GuildStore" /* 5022 */;
-import BasicGuildStore from "BasicGuildStore" /* 8356 */;
+import GuildStore from "GuildStore" /* 5025 */;
+import BasicGuildStore from "BasicGuildStore" /* 8360 */;
 
 require = fn;
 let closure_8 = async function _fetchBasicGuild() {
@@ -23,7 +23,7 @@ let closure_8 = async function _fetchBasicGuild() {
         const obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "JSON", done: "JSON" };
+        return { value: "JSON", done: null };
       }
     } else {
       try {

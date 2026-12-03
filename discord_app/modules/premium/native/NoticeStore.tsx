@@ -1,11 +1,11 @@
-// === Module 15333: NoticeStore ===
+// === Module 15381: NoticeStore ===
 
-// Module 15333 (NoticeStore)
+// Module 15381 (NoticeStore)
 import initializeDefault from "initialize" /* 504 */;
 import Storage4 from "Storage" /* 510 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
-import _modDef2171 from "module_2171" /* 2171 */;
-import UserOfferStore from "UserOfferStore" /* 5963 */;
+import _modDef2172 from "module_2172" /* 2172 */;
+import UserOfferStore from "UserOfferStore" /* 5965 */;
 
 require = fn;
 function clearDismissUntil(arg0) {
@@ -21,10 +21,10 @@ function isNoticeDismissed(PREMIUM_TIER_0_TRIAL_ENDING) {
       value = Storage.get(`${tmp10[PREMIUM_TIER_0_TRIAL_ENDING]}-untilAtLeast`);
       let tmp4 = null;
       if (null != value) {
-        tmp4 = _modDef2171(value);
+        tmp4 = _modDef2172(value);
       }
       if (null != tmp4) {
-        return tmp4.isAfter(_modDef2171());
+        return tmp4.isAfter(_modDef2172());
       }
     }
     let tmp6 = null != tmp11;

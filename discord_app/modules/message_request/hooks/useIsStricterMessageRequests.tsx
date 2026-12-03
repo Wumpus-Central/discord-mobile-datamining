@@ -1,7 +1,7 @@
-// === Module 13191: useIsStricterMessageRequests ===
+// === Module 13186: useIsStricterMessageRequests ===
 
-// Module 13191 (useIsStricterMessageRequests)
-import RegionalTeenUtils from "RegionalTeenUtils" /* 13152 */;
+// Module 13186 (useIsStricterMessageRequests)
+import RegionalTeenUtils from "RegionalTeenUtils" /* 13147 */;
 import size from "module_2" /* 2 */;
 
 const set = new Set(["GB"]);

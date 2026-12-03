@@ -1,10 +1,10 @@
-// === Module 10865: useExpressionPickerListWidth ===
+// === Module 10869: useExpressionPickerListWidth ===
 
-// Module 10865 (useExpressionPickerListWidth)
+// Module 10869 (useExpressionPickerListWidth)
 import ExpressionPickerConstants from "ExpressionPickerConstants" /* 1228 */;
-import useWindowDimensionsDefault from "useWindowDimensions" /* 1497 */;
-import useSafeAreaInsetsDefault from "useSafeAreaInsets" /* 1631 */;
-import ActionSheetConstants from "ActionSheetConstants" /* 7553 */;
+import useWindowDimensionsDefault from "useWindowDimensions" /* 1498 */;
+import useSafeAreaInsetsDefault from "useSafeAreaInsets" /* 1632 */;
+import ActionSheetConstants from "ActionSheetConstants" /* 7556 */;
 import size from "module_2" /* 2 */;
 
 const PADDING_HORIZONTAL = ExpressionPickerConstants.PADDING_HORIZONTAL;

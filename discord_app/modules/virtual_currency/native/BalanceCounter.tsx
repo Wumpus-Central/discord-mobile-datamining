@@ -1,9 +1,9 @@
 // === Module 10228: BalanceCounter ===
 
 // Module 10228 (BalanceCounter)
-import _modDef1656 from "module_1656" /* 1656 */;
-import _mod1709 from "module_1709" /* 1709 */;
-import spring_spring from "spring/spring" /* 5681 */;
+import _modDef1657 from "module_1657" /* 1657 */;
+import _mod1710 from "module_1710" /* 1710 */;
+import spring_spring from "spring/spring" /* 5683 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop_mod from "module_19" /* 19 */;
 
@@ -71,7 +71,7 @@ class BalanceCounter {
     [tmp12, closure_8] = tmp11;
     tmp13 = closure_7((set, _undefined2, duration) => {
       _undefined7(true);
-      items = [closure_10, _mod1709.scheduleOnRN, _undefined7];
+      items = [closure_10, _mod1710.scheduleOnRN, _undefined7];
       c0 = undefined;
       c1 = undefined;
       [tmp2, tmp3, tmp4] = items;

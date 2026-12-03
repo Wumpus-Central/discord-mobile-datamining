@@ -3,9 +3,9 @@
 // Module 1407 (UserRecord)
 import BigFlagUtilsAll from "BigFlagUtils" /* 1083 */;
 import FlagUtils from "FlagUtils" /* 1406 */;
-import AvatarUtils from "AvatarUtils" /* 1414 */;
-import AvatarDecorationUtils from "AvatarDecorationUtils" /* 2107 */;
-import PremiumTypeUtils from "PremiumTypeUtils" /* 2111 */;
+import AvatarUtils from "AvatarUtils" /* 1415 */;
+import AvatarDecorationUtils from "AvatarDecorationUtils" /* 2108 */;
+import PremiumTypeUtils from "PremiumTypeUtils" /* 2112 */;
 import Record from "Record" /* 1408 */;
 
 const AvatarUtilsDefault = AvatarUtils;

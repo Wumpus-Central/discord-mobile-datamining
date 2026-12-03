@@ -1,9 +1,9 @@
-// === Module 17915: getJankScreenName ===
+// === Module 17969: getJankScreenName ===
 
-// Module 17915 (getJankScreenName)
-import RootNavigationRef from "RootNavigationRef" /* 5328 */;
-import getScreenAnalyticsName from "getScreenAnalyticsName" /* 17917 */;
-import JankScreenConstants from "JankScreenConstants" /* 17916 */;
+// Module 17969 (getJankScreenName)
+import RootNavigationRef from "RootNavigationRef" /* 5331 */;
+import getScreenAnalyticsName from "getScreenAnalyticsName" /* 17971 */;
+import JankScreenConstants from "JankScreenConstants" /* 17970 */;
 import size from "module_2" /* 2 */;
 
 function resolveScreenName(items) {
@@ -212,7 +212,7 @@ export default function getJankScreenName() {
         obj7.chatScreens = mapped.join(",");
         ({ focused, rendered } = obj7);
         if (0 === focused.length) {
-          let obj9 = { screen, expectedScreenIds: "", focusedRoute: "t", chatScreens: "Subscriptions" };
+          let obj9 = { screen, expectedScreenIds: "", focusedRoute: "t", chatScreens: 21 };
           let obj10 = obj9;
         } else {
           obj10 = { screen: resolveScreenName(focused), expectedScreenIds: null, focusedRoute: null, chatScreens: null };

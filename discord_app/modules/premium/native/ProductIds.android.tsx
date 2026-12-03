@@ -1,8 +1,8 @@
-// === Module 8503: ProductIds ===
+// === Module 8507: ProductIds ===
 
-// Module 8503 (ProductIds)
+// Module 8507 (ProductIds)
 import PremiumConstants from "PremiumConstants" /* 1390 */;
-import MetaQuestUtils from "MetaQuestUtils" /* 1628 */;
+import MetaQuestUtils from "MetaQuestUtils" /* 1629 */;
 import size from "module_2" /* 2 */;
 
 ({ PremiumTypes, SubscriptionIntervalTypes, SubscriptionPlans } = PremiumConstants);

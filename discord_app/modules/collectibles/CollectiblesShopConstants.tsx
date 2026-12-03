@@ -32,7 +32,7 @@ export const SHOP_CARD_PER_PRODUCT_NEW_BADGE_EXPIRY_SETTINGS = {};
 export const COLLECTIBLES_SHOP_CACHE_DURATION_MS = 600000;
 export const COLLECTIBLES_SHOP_FETCH_ERROR_RETRY_THRESHOLD_MS = 600000;
 export const ViewState = { VISIBLE: 0, [0]: "VISIBLE", HIDDEN: 1, [1]: "HIDDEN", IN: 2, [2]: "IN", OUT: 3, [3]: "OUT" };
-export const CollectiblesUpgradedSearchBarWidthPx = { DEFAULT: 182, [182]: "DEFAULT", WIDE: 256, [256]: "WIDE" };
+export const COLLECTIBLES_SEARCH_BAR_WIDTH_PX = 256;
 export const STATE_TRANSITION_THRESHOLD_PX = 20;
 export const SHOP_SEARCH_QUERY_MAX_LENGTH = 256;
 export const CollectiblesSearchBarCTAName = { SEARCH_ICON: "search icon", SEARCH_BAR: "search bar", SEARCH_BAR_CLEAR: "search bar clear" };
@@ -65,7 +65,7 @@ export const PAGE_SIZE = 12;
 export const LIMITED_TIME_BADGE_DAYS_THRESHOLD = 60;
 export const MAX_FEED_SIZE = 36;
 export const SHOP_ALL_PAGE_SIZE = 5;
-export const ProductBadgeType = { NONE: "none", NEW: "new", ORBS_EXCLUSIVE: "orbs_exclusive", LIMITED_TIME: "limited_time", NITRO_EXCLUSIVE: "nitro_exclusive", BADGE_OVERRIDE: "badge_override", DYNAMIC: "dynamic", PROMO_DISCOUNT: "promo_discount", PROMO_ORBS_BACK: "promo_orbs_back" };
+export const ProductBadgeType = { NONE: "none", NEW: "new", ORBS_EXCLUSIVE: "orbs_exclusive", LIMITED_TIME: "limited_time", NITRO_EXCLUSIVE: "nitro_exclusive", BADGE_OVERRIDE: "badge_override", DYNAMIC: "dynamic", PROMO_DISCOUNT: "promo_discount", PROMO_ORBS_BACK: "promo_orbs_back", PROMOTION: "promotion" };
 export const ShopPurchaseType = { FIAT: 0, [0]: "FIAT", ORB: 1, [1]: "ORB", PREMIUM_PURCHASE: 2, [2]: "PREMIUM_PURCHASE", PROMOTIONAL: 3, [3]: "PROMOTIONAL", TENURE_REWARD: 4, [4]: "TENURE_REWARD", GIFT: 5, [5]: "GIFT" };
 export const EXTERNAL_PRODUCT_SKU_IDS = obj2;
 export function isFractionalPremiumSku(skuId) {

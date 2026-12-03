@@ -1,6 +1,6 @@
-// === Module 19831: ? ===
+// === Module 20201: ? ===
 
-// Module 19831
+// Module 20201
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("../discord_assets/assets/mana/asset-library/generated/DisguiseSpotIllustration-3x.png.js");

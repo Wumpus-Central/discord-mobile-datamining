@@ -2,7 +2,7 @@
 
 // Module 10340 (ClydeIcon)
 import nativeDefault from "native" /* 575 */;
-import BaseIconImage from "BaseIconImage" /* 5863 */;
+import BaseIconImage from "BaseIconImage" /* 5865 */;
 import _mod10341 from "module_10341" /* 10341 */;
 import noop from "module_19" /* 19 */;
 

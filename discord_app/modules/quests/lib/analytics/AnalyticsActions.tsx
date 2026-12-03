@@ -1,20 +1,20 @@
-// === Module 9628: AnalyticsActions ===
+// === Module 9630: AnalyticsActions ===
 
-// Module 9628 (AnalyticsActions)
+// Module 9630 (AnalyticsActions)
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1257 */;
-import AppAnalyticsUtilsDefault from "AppAnalyticsUtils" /* 5533 */;
-import SessionHeartbeatScheduler from "SessionHeartbeatScheduler" /* 5978 */;
-import QuestTypes from "QuestTypes" /* 6015 */;
-import AdCreativeType from "AdCreativeType" /* 6019 */;
-import SessionAdGenerator from "SessionAdGenerator" /* 9631 */;
-import QuestDataUtils from "QuestDataUtils" /* 9633 */;
-import utils_QuestUtils from "utils/QuestUtils" /* 9634 */;
-import QuestTaskUtils from "QuestTaskUtils" /* 9636 */;
-import AnalyticsTypes from "AnalyticsTypes" /* 9639 */;
+import AppAnalyticsUtilsDefault from "AppAnalyticsUtils" /* 5535 */;
+import SessionHeartbeatScheduler from "SessionHeartbeatScheduler" /* 5980 */;
+import QuestTypes from "QuestTypes" /* 6017 */;
+import AdCreativeType from "AdCreativeType" /* 6021 */;
+import SessionAdGenerator from "SessionAdGenerator" /* 9633 */;
+import QuestDataUtils from "QuestDataUtils" /* 9635 */;
+import utils_QuestUtils from "utils/QuestUtils" /* 9636 */;
+import QuestTaskUtils from "QuestTaskUtils" /* 9638 */;
+import AnalyticsTypes from "AnalyticsTypes" /* 9641 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
-import DevToolsSettingsStore from "DevToolsSettingsStore" /* 9629 */;
+import DevToolsSettingsStore from "DevToolsSettingsStore" /* 9631 */;
 import DeveloperOptionsStore from "DeveloperOptionsStore" /* 1362 */;
-import QuestStore from "QuestStore" /* 9588 */;
+import QuestStore from "QuestStore" /* 9590 */;
 
 require = fn;
 function getCommonProperties(adContentId, sourceQuestContent, QUEST, shouldExtendSession) {
@@ -180,7 +180,7 @@ let closure_13 = async function _getCommonClickEventProperties(arg0) {
       const obj4 = { value, done: true };
       return obj4;
     } else {
-      return { value: "JSON", done: "JSON" };
+      return { value: "JSON", done: null };
     }
   } else {
     try {

@@ -1,12 +1,12 @@
-// === Module 14147: UserSettingsVoiceInputOptions ===
+// === Module 14186: UserSettingsVoiceInputOptions ===
 
-// Module 14147 (UserSettingsVoiceInputOptions)
+// Module 14186 (UserSettingsVoiceInputOptions)
 import util from "util" /* 1112 */;
-import AudioActionCreatorsDefault from "AudioActionCreators" /* 5514 */;
-import showSimpleActionSheet from "showSimpleActionSheet" /* 7604 */;
-import VoiceSensitivityDefault from "VoiceSensitivity" /* 14148 */;
+import AudioActionCreatorsDefault from "AudioActionCreators" /* 5516 */;
+import showSimpleActionSheet from "showSimpleActionSheet" /* 7607 */;
+import VoiceSensitivityDefault from "VoiceSensitivity" /* 14187 */;
 import noop from "module_19" /* 19 */;
-import MediaEngineStore from "MediaEngineStore" /* 2134 */;
+import MediaEngineStore from "MediaEngineStore" /* 2135 */;
 
 require = fn;
 function handleInputModePress() {
@@ -36,7 +36,7 @@ const View = fn(17).View;
 const InputModes = fn(1071).InputModes;
 const jsxProd = fn(21);
 ({ jsx: closure_6, Fragment: metroImportDefault, jsxs: closure_8 } = jsxProd);
-const createStyles = fn(5151);
+const createStyles = fn(5154);
 let closure_9 = createStyles.createStyles({ value: { textAlign: "right" }, slider: { marginTop: 4 } });
 const size = fn(2);
 let result = size.fileFinishedImporting("modules/user_settings/voice/native/UserSettingsVoiceInputOptions.tsx");
@@ -62,9 +62,9 @@ export default function UserSettingsVoiceInputOptions() {
     stringResult = intl3.string(tmp(1112).t.cHCEOJ);
   }
   obj4.children = stringResult;
-  obj3.trailing = closure_6(inputMode(5670).Text, obj4);
+  obj3.trailing = closure_6(inputMode(5672).Text, obj4);
   obj3.onPress = handleInputModePress;
-  const items1 = [closure_6(inputMode(6756).TableRow, obj3), ];
+  const items1 = [closure_6(inputMode(6759).TableRow, obj3), ];
   let tmp4Result = null;
   if (inputMode !== InputModes.PUSH_TO_TALK) {
     const obj5 = { children: null };
@@ -75,7 +75,7 @@ export default function UserSettingsVoiceInputOptions() {
     obj6.onValueChange = function onValueChange(autoThreshold) {
       return AudioActionCreatorsDefault.setMode(inputMode, { autoThreshold });
     };
-    const items2 = [closure_6(tmp(7610).TableSwitchRow, obj6), ];
+    const items2 = [closure_6(tmp(7613).TableSwitchRow, obj6), ];
     const obj7 = { label: null, subLabel: null };
     const intl6 = tmp(1112).intl;
     obj7.label = intl6.string(tmp(1112).t["o+2oMK"]);
@@ -89,12 +89,12 @@ export default function UserSettingsVoiceInputOptions() {
     };
     obj8.children = closure_6(VoiceSensitivityDefault, obj9);
     obj7.subLabel = closure_6(View, obj8);
-    items2[1] = closure_6(tmp(6756).TableRow, obj7);
+    items2[1] = closure_6(tmp(6759).TableRow, obj7);
     obj5.children = items2;
     tmp4Result = closure_8(closure_7, obj5);
   }
   items1[1] = tmp4Result;
   obj2.children = items1;
-  return closure_8(inputMode(14141).UserSettingsTableRowGroup, obj2);
+  return closure_8(inputMode(14180).UserSettingsTableRowGroup, obj2);
 };
 export { handleInputModePress };

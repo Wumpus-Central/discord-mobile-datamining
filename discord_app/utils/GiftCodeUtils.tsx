@@ -1,18 +1,18 @@
-// === Module 5896: GiftCodeUtils ===
+// === Module 5898: GiftCodeUtils ===
 
-// Module 5896 (GiftCodeUtils)
+// Module 5898 (GiftCodeUtils)
 import util from "util" /* 1112 */;
 import GlobalUtils from "GlobalUtils" /* 1256 */;
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1257 */;
-import PremiumUtils from "PremiumUtils" /* 2176 */;
-import shared_PlatformUtils from "shared/PlatformUtils" /* 5561 */;
-import getAnalyticsDataForSKUDefault from "getAnalyticsDataForSKU" /* 5920 */;
-import GiftSubscriptionCodeUtils from "GiftSubscriptionCodeUtils" /* 5922 */;
+import PremiumUtils from "PremiumUtils" /* 2177 */;
+import shared_PlatformUtils from "shared/PlatformUtils" /* 5563 */;
+import getAnalyticsDataForSKUDefault from "getAnalyticsDataForSKU" /* 5922 */;
+import GiftSubscriptionCodeUtils from "GiftSubscriptionCodeUtils" /* 5924 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import _slicedToArray from "module_32" /* 32 */;
-import PremiumPaymentModalStore from "PremiumPaymentModalStore" /* 5897 */;
+import PremiumPaymentModalStore from "PremiumPaymentModalStore" /* 5899 */;
 import UserStore from "UserStore" /* 1388 */;
-import RegexUtils from "RegexUtils" /* 5716 */;
+import RegexUtils from "RegexUtils" /* 5718 */;
 
 const require = globalThis.__r;
 
@@ -28,7 +28,7 @@ let closure_18 = async function _resolveGiftCode(arg0) {
       const obj2 = { value, done: true };
       return obj2;
     } else {
-      return { value: "JSON", done: "JSON" };
+      return { value: "JSON", done: null };
     }
   } else {
     try {
@@ -440,9 +440,9 @@ export function getButtonText(arg0, giftStyle, isCustomGift) {
 }
 export function getSubscriptionGiftSuccessText(getOrFetchSubscriptionPlan) {
   _require = getOrFetchSubscriptionPlan;
-  const match = require("module_5921").match(getOrFetchSubscriptionPlan);
+  const match = require("module_5923").match(getOrFetchSubscriptionPlan);
   const obj = { interval: constants6.MONTH, premiumSubscriptionType: closure_13.TIER_2 };
-  const str = require("module_5921");
+  const str = require("module_5923");
   const obj2 = { interval: constants6.YEAR, premiumSubscriptionType: closure_13.TIER_2 };
   const withResult = match.with({ interval: constants6.MONTH, premiumSubscriptionType: closure_13.TIER_2 }, () => {
     const intl = util.intl;
@@ -500,9 +500,9 @@ export function getSubscriptionGiftStartHeaderText(getOrFetchSubscriptionPlan, s
   } else {
     intervalCount = getOrFetchSubscriptionPlan.intervalCount;
     if (null != sender) {
-      const match = require("module_5921").match(getOrFetchSubscriptionPlan);
+      const match = require("module_5923").match(getOrFetchSubscriptionPlan);
       const obj2 = { interval: constants6.MONTH };
-      const str = require("module_5921");
+      const str = require("module_5923");
       const obj3 = { interval: constants6.YEAR };
       const withResult = match.with(obj2, () => {
         const intl = util.intl;
@@ -526,9 +526,9 @@ export function getSubscriptionGiftStartHeaderText(getOrFetchSubscriptionPlan, s
         return intl.formatToPlainString(util.t["3CX6Ev"], { username: sender, skuName, intervalCount });
       });
     } else {
-      const match1 = require("module_5921").match(getOrFetchSubscriptionPlan);
+      const match1 = require("module_5923").match(getOrFetchSubscriptionPlan);
       const obj4 = { interval: constants6.MONTH };
-      const str2 = require("module_5921");
+      const str2 = require("module_5923");
       const obj5 = { interval: constants6.YEAR };
       const withResult2 = match1.with(obj4, () => {
         const intl = util.intl;
@@ -581,9 +581,9 @@ export function getBodyText(arg0) {
     return formatResult;
   } else if (constants3.SUCCESS === step) {
     if (null != subscriptionPlan) {
-      const match = subscriptionPlan(5921).match(subscriptionPlan);
+      const match = subscriptionPlan(5923).match(subscriptionPlan);
       const obj3 = { interval: constants6.MONTH, premiumSubscriptionType: closure_13.TIER_2 };
-      const str = subscriptionPlan(5921);
+      const str = subscriptionPlan(5923);
       const obj4 = { interval: constants6.YEAR, premiumSubscriptionType: closure_13.TIER_2 };
       const withResult = match.with(obj3, () => {
         const intl = util.intl;

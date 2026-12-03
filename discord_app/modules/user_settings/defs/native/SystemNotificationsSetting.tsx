@@ -1,8 +1,8 @@
-// === Module 17286: SystemNotificationsSetting ===
+// === Module 17343: SystemNotificationsSetting ===
 
-// Module 17286 (SystemNotificationsSetting)
+// Module 17343 (SystemNotificationsSetting)
 import util from "util" /* 1112 */;
-import NativePermissionManagerModuleDefault from "NativePermissionManagerModule" /* 6500 */;
+import NativePermissionManagerModuleDefault from "NativePermissionManagerModule" /* 6502 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 
 require = fn;
@@ -17,7 +17,7 @@ let closure_8 = async function _handleEnableSystemNotification() {
       let obj2 = { value, done: true };
       return obj2;
     } else {
-      return { value: "JSON", done: "JSON" };
+      return { value: "JSON", done: null };
     }
   } else {
     try {
@@ -79,16 +79,16 @@ let closure_8 = async function _handleEnableSystemNotification() {
   }
 };
 const AnalyticEvents = fn(1071).AnalyticEvents;
-let closure_5 = fn(6486).NotificationAuthorizationStatus;
-const NotificationPermissionConstants = fn(13143);
+let closure_5 = fn(6488).NotificationAuthorizationStatus;
+const NotificationPermissionConstants = fn(13138);
 ({ EventActionType: closure_6, EventActionLocation: metroImportDefault } = NotificationPermissionConstants);
-const SettingBuilders = fn(11617);
+const SettingBuilders = fn(11619);
 const pressable = SettingBuilders.createPressable({
   useTitle() {
     const intl = util.intl;
     return intl.string(util.t.nl2Dqx);
   },
-  parent: fn(8375).MobileUserSettings.NOTIFICATIONS,
+  parent: fn(8379).MobileUserSettings.NOTIFICATIONS,
   onPress: function handleEnableSystemNotification() {
     const self = this;
     const apply = closure_8.apply;

@@ -1,14 +1,14 @@
-// === Module 18023: FavoritesGuildCategorySettingsModal ===
+// === Module 18077: FavoritesGuildCategorySettingsModal ===
 
-// Module 18023 (FavoritesGuildCategorySettingsModal)
+// Module 18077 (FavoritesGuildCategorySettingsModal)
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1112 */;
 import native from "native" /* 1187 */;
-import AlertActionCreatorsDefault from "AlertActionCreators" /* 5577 */;
+import AlertActionCreatorsDefault from "AlertActionCreators" /* 5579 */;
 import FavoritesActionCreators from "FavoritesActionCreators" /* 10573 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
-import FavoriteStore from "FavoriteStore" /* 5003 */;
+import FavoriteStore from "FavoriteStore" /* 5006 */;
 
 require = fn;
 function FavoritesGuildCategorySettings(categoryId) {
@@ -118,10 +118,10 @@ function FavoritesGuildCategorySettings(categoryId) {
   return ref(c5, obj6);
 }
 const ScrollView = fn(17).ScrollView;
-let maxLength = fn(5013).MAX_FAVORITE_CATEGORY_NAME_LENGTH;
+let maxLength = fn(5016).MAX_FAVORITE_CATEGORY_NAME_LENGTH;
 const jsxProd = fn(21);
 ({ jsx: closure_8, jsxs: closure_9 } = jsxProd);
-const createStyles = fn(5151);
+const createStyles = fn(5154);
 let obj2 = { container: { flex: 1, backgroundColor: nativeDefault.colors.BACKGROUND_BASE_LOW }, content: null };
 let obj3 = { flex: 1, backgroundColor: nativeDefault.colors.BACKGROUND_BASE_LOW };
 obj2.content = { padding: nativeDefault.space.PX_16 };

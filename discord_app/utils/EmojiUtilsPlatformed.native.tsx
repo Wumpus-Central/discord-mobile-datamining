@@ -1,17 +1,17 @@
-// === Module 5107: EmojiUtilsPlatformed ===
+// === Module 5110: EmojiUtilsPlatformed ===
 
-// Module 5107 (EmojiUtilsPlatformed)
+// Module 5110 (EmojiUtilsPlatformed)
 import applyDefault from "apply" /* 12 */;
 import PlatformUtils from "PlatformUtils" /* 1380 */;
-import AvatarUtilsDefault from "AvatarUtils" /* 1414 */;
-import NativeImageManagerModuleDefault from "NativeImageManagerModule" /* 2026 */;
-import DeviceUtils from "DeviceUtils" /* 5108 */;
-import burst_reactions_BurstReactionEffectUtils from "burst_reactions/BurstReactionEffectUtils" /* 5109 */;
-import BurstReactionFirstSendActionSheet from "BurstReactionFirstSendActionSheet" /* 5150 */;
+import AvatarUtilsDefault from "AvatarUtils" /* 1415 */;
+import NativeImageManagerModuleDefault from "NativeImageManagerModule" /* 2027 */;
+import DeviceUtils from "DeviceUtils" /* 5111 */;
+import burst_reactions_BurstReactionEffectUtils from "burst_reactions/BurstReactionEffectUtils" /* 5112 */;
+import BurstReactionFirstSendActionSheet from "BurstReactionFirstSendActionSheet" /* 5153 */;
 import _slicedToArray from "module_32" /* 32 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
-import defaultImageSrcGenerator from "defaultImageSrcGenerator" /* 5098 */;
-import MemoizerUtils from "MemoizerUtils" /* 15628 */;
+import defaultImageSrcGenerator from "defaultImageSrcGenerator" /* 5101 */;
+import MemoizerUtils from "MemoizerUtils" /* 15683 */;
 
 require = fn;
 function getURL(name) {
@@ -40,7 +40,7 @@ let closure_8 = async function _getEmojiColors(arg0) {
         const obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "JSON", done: "JSON" };
+        return { value: "JSON", done: null };
       }
     } else {
       try {

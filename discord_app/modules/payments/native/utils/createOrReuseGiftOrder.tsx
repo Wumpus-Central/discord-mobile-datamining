@@ -6,7 +6,7 @@ import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import noop from "module_19" /* 19 */;
 
 const require = fn;
-const ItemPurchaseType = fn(5894).ItemPurchaseType;
+const ItemPurchaseType = fn(5896).ItemPurchaseType;
 const SubscriptionPlanInfo = fn(1390).SubscriptionPlanInfo;
 const PaymentGateways = fn(1082).PaymentGateways;
 let closure_8 = new LoggerDefault("createOrReuseGiftOrder");
@@ -26,7 +26,7 @@ export function useCreateOrReuseGiftOrder(GiftPurchaseButton) {
         const obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "JSON", done: "JSON" };
+        return { value: "JSON", done: null };
       }
     } else {
       try {
@@ -110,10 +110,10 @@ export function useCreateOrReuseGiftOrder(GiftPurchaseButton) {
                 }
               }
               const obj8 = { skuId, paymentGateway: closure_129_5, recipientUserId: closure_129_1, purchaseType: constants.ONE_TIME, isGift: true, createdAfter: null, subscriptionPlanId: null, externalGatewayFacet: null, countryCode: null };
-              const obj9 = _location(5942);
-              const obj11 = mobileStoreFront(2171)();
-              const utcResult = mobileStoreFront(2171)().utc();
-              obj8.createdAfter = mobileStoreFront(2171)().utc().subtract(_location(5942).DRAFT_ORDER_LOOKBACK_DAYS, "days").toISOString();
+              const obj9 = _location(5944);
+              const obj11 = mobileStoreFront(2172)();
+              const utcResult = mobileStoreFront(2172)().utc();
+              obj8.createdAfter = mobileStoreFront(2172)().utc().subtract(_location(5944).DRAFT_ORDER_LOOKBACK_DAYS, "days").toISOString();
               obj8.subscriptionPlanId = closure_129_0;
               obj8.externalGatewayFacet = closure_129_6;
               obj8.countryCode = closure_129_7;
@@ -133,7 +133,7 @@ export function useCreateOrReuseGiftOrder(GiftPurchaseButton) {
           const _HermesInternal = HermesInternal;
           obj14.source = "" + _location + "_createOrder";
           obj13.tags = obj14;
-          const result = _location(4964).captureBillingException(closure_129_8, obj13);
+          const result = _location(4967).captureBillingException(closure_129_8, obj13);
           throw closure_129_8;
         } else if (_location === 1) {
           c6 = 3;

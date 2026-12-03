@@ -1,16 +1,16 @@
-// === Module 8327: ReferencedMessageStore ===
+// === Module 8331: ReferencedMessageStore ===
 
-// Module 8327 (ReferencedMessageStore)
+// Module 8331 (ReferencedMessageStore)
 import initializeDefault from "initialize" /* 504 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
-import privDefault from "priv" /* 1456 */;
-import MessageRecordUtils from "MessageRecordUtils" /* 6076 */;
-import handleExplicitMediaScanTimeoutForMessage from "handleExplicitMediaScanTimeoutForMessage" /* 6467 */;
+import privDefault from "priv" /* 1457 */;
+import MessageRecordUtils from "MessageRecordUtils" /* 6078 */;
+import handleExplicitMediaScanTimeoutForMessage from "handleExplicitMediaScanTimeoutForMessage" /* 6469 */;
 import _slicedToArray from "module_32" /* 32 */;
-import ChannelConversationsStore from "ChannelConversationsStore" /* 8328 */;
-import ConversationPreviewStore from "ConversationPreviewStore" /* 8331 */;
-import ChannelStore from "ChannelStore" /* 5000 */;
-import MessageStore from "MessageStore" /* 6074 */;
+import ChannelConversationsStore from "ChannelConversationsStore" /* 8332 */;
+import ConversationPreviewStore from "ConversationPreviewStore" /* 8335 */;
+import ChannelStore from "ChannelStore" /* 5003 */;
+import MessageStore from "MessageStore" /* 6076 */;
 
 require = fn;
 function processMessage(message) {

@@ -1,21 +1,21 @@
-// === Module 18113: GuildActionRows ===
+// === Module 18167: GuildActionRows ===
 
-// Module 18113 (GuildActionRows)
+// Module 18167 (GuildActionRows)
 import nativeDefault from "native" /* 575 */;
-import asyncRequireImpl from "asyncRequireImpl" /* 2122 */;
-import ModalActionCreatorsDefault from "ModalActionCreators" /* 5717 */;
-import ChannelListState from "ChannelListState" /* 9683 */;
+import asyncRequireImpl from "asyncRequireImpl" /* 2123 */;
+import ModalActionCreatorsDefault from "ModalActionCreators" /* 5719 */;
+import ChannelListState from "ChannelListState" /* 9685 */;
 import noop from "module_19" /* 19 */;
-import NewChannelsStore from "NewChannelsStore" /* 9687 */;
-import ReadStateStore from "ReadStateStore" /* 5344 */;
+import NewChannelsStore from "NewChannelsStore" /* 9689 */;
+import ReadStateStore from "ReadStateStore" /* 5347 */;
 
 require = fn;
 const View = fn(17).View;
-let closure_7 = fn(7365).CHANNELS_AND_ROLES_MODAL_KEY;
-const ReadStateTypes = fn(6007).ReadStateTypes;
+let closure_7 = fn(7368).CHANNELS_AND_ROLES_MODAL_KEY;
+const ReadStateTypes = fn(6009).ReadStateTypes;
 const jsx = fn(21).jsx;
-const createStyles = fn(5151);
-let obj2 = { container: { marginVertical: fn(5707).CHANNEL_MARGIN_VERTICAL, marginHorizontal: 8, borderRadius: nativeDefault.radii.md }, channelInfoContainer: { paddingStart: 4 } };
+const createStyles = fn(5154);
+let obj2 = { container: { marginVertical: fn(5709).CHANNEL_MARGIN_VERTICAL, marginHorizontal: 8, borderRadius: nativeDefault.radii.md }, channelInfoContainer: { paddingStart: 4 } };
 let closure_10 = createStyles.createStyles(obj2);
 const size = fn(2);
 let result = size.fileFinishedImporting("modules/guild_sidebar/native/GuildActionRows.tsx");
@@ -27,8 +27,8 @@ export function GuildRolesAndChannelsRow(guild) {
   const tmp = closure_10();
   const tmp4 = id(11678)(guild);
   id = guild.id;
-  const result = guild(5183).useIsDismissibleContentDismissed_UNSAFE(guild(4984).DismissibleContent.CHANNEL_BROWSER_NEW_BADGE_NUX);
-  const obj = guild(5183);
+  const result = guild(5186).useIsDismissibleContentDismissed_UNSAFE(guild(4987).DismissibleContent.CHANNEL_BROWSER_NEW_BADGE_NUX);
+  const obj = guild(5186);
   const tmp2 = id;
   items = [ReadStateStore];
   const stateFromStores = guild(563).useStateFromStores(items, () => ReadStateStore.hasUnread(guild.id, ReadStateTypes.GUILD_ONBOARDING_QUESTION));
@@ -39,9 +39,9 @@ export function GuildRolesAndChannelsRow(guild) {
   const callback = noop.useCallback(() => {
     ModalActionCreatorsDefault.pushLazy(asyncRequireImpl(11677, dependencyMap.paths), { guildId: id }, closure_7);
   }, items2);
-  let SELECTED = guild(13102).ChannelModes.DEFAULT;
+  let SELECTED = guild(13097).ChannelModes.DEFAULT;
   if (selected) {
-    SELECTED = tmp5(13102).ChannelModes.SELECTED;
+    SELECTED = tmp5(13097).ChannelModes.SELECTED;
   }
   let tmp10 = !result;
   if (result) {
@@ -52,8 +52,8 @@ export function GuildRolesAndChannelsRow(guild) {
   }
   let tmp11 = null;
   if (tmp10) {
-    const obj4 = { style: tmp.channelInfoContainer, children: jsx(tmp5(13001).NewBadge, {}) };
-    tmp11 = <View style={tmp.channelInfoContainer}>{jsx(tmp5(13001).NewBadge, {})}</View>;
+    const obj4 = { style: tmp.channelInfoContainer, children: jsx(tmp5(12994).NewBadge, {}) };
+    tmp11 = <View style={tmp.channelInfoContainer}>{jsx(tmp5(12994).NewBadge, {})}</View>;
   }
   const obj5 = { onPress: callback, style: tmp.container, accessible: true, accessibilityLabel: null, accessibilityState: null, mode: null, name: null, icon: null, channelInfo: null };
   const obj3 = guild(563);
@@ -76,9 +76,9 @@ export function GuildRolesAndChannelsRow(guild) {
   } else {
     string2Result = string2(t2.et6wav);
   }
-  obj5.name = jsx(guild(13102).BaseChannelName, { name: string2Result, mode: SELECTED });
-  const tmp2Result = tmp2(13102);
-  obj5.icon = jsx(guild(13102).BaseChannelIcon, { mode: SELECTED, IconComponent: guild(15611).ChannelListMagnifyingGlassIcon });
+  obj5.name = jsx(guild(13097).BaseChannelName, { name: string2Result, mode: SELECTED });
+  const tmp2Result = tmp2(13097);
+  obj5.icon = jsx(guild(13097).BaseChannelIcon, { mode: SELECTED, IconComponent: guild(15666).ChannelListMagnifyingGlassIcon });
   obj5.channelInfo = tmp11;
   return <tmp2Result onPress={callback} style={tmp.container} accessible accessibilityLabel={null} accessibilityState={null} mode={null} name={null} icon={null} channelInfo={null} />;
 }

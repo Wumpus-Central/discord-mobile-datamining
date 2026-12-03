@@ -1,43 +1,43 @@
-// === Module 9525: premium_marketing_component_properties ===
+// === Module 9528: premium_marketing_component_properties ===
 
-// Module 9525 (premium_marketing_component_properties)
+// Module 9528 (premium_marketing_component_properties)
 import _mod1197 from "module_1197" /* 1197 */;
-import announcement_modal_variant_1_properties from "announcement_modal_variant_1_properties" /* 9526 */;
-import premium_tab from "premium_tab" /* 9530 */;
-import marketing_page_banner from "marketing_page_banner" /* 9533 */;
-import payment_modal_banner from "payment_modal_banner" /* 9534 */;
-import mobile_bottom_sheet from "mobile_bottom_sheet" /* 9535 */;
-import gift_icon from "gift_icon" /* 9536 */;
-import gift_icon_coachmark from "gift_icon_coachmark" /* 9538 */;
-import gift_plan_selection_card_banner from "gift_plan_selection_card_banner" /* 9539 */;
-import gift_customization_banner from "gift_customization_banner" /* 9540 */;
-import billing_settings_nitro_gift_banner from "billing_settings_nitro_gift_banner" /* 9541 */;
-import gift_reminder_nagbar from "gift_reminder_nagbar" /* 9542 */;
-import gift_reminder_coachmark from "gift_reminder_coachmark" /* 9543 */;
-import premium_tab_tooltip from "premium_tab_tooltip" /* 9544 */;
-import premium_tab_popover from "premium_tab_popover" /* 9545 */;
-import nagbar from "nagbar" /* 9546 */;
-import plan_select_card_banner from "plan_select_card_banner" /* 9547 */;
-import billing_settings_banner from "billing_settings_banner" /* 9548 */;
-import shop_nagbar from "shop_nagbar" /* 9549 */;
-import admin_editor_test_component from "admin_editor_test_component" /* 9550 */;
-import guild_header_coachmark from "guild_header_coachmark" /* 9551 */;
-import guild_boost_checkout_banner from "guild_boost_checkout_banner" /* 9552 */;
-import guild_boost_marketing_page_banner from "guild_boost_marketing_page_banner" /* 9553 */;
-import guild_boost_tab_banner from "guild_boost_tab_banner" /* 9554 */;
-import shop_tab_tooltip from "shop_tab_tooltip" /* 9555 */;
-import premium_home_perk_card from "premium_home_perk_card" /* 9556 */;
-import marketing_page_bento_box from "marketing_page_bento_box" /* 9557 */;
-import outbound_promotion_popover from "outbound_promotion_popover" /* 9558 */;
-import outbound_promotion_claim_modal_card from "outbound_promotion_claim_modal_card" /* 9559 */;
-import shop_coachmark from "shop_coachmark" /* 9560 */;
-import nitro_perk_card from "nitro_perk_card" /* 9561 */;
-import collection_page_marketing_block from "collection_page_marketing_block" /* 9562 */;
-import game_exit_panel from "game_exit_panel" /* 9563 */;
-import announcement_modal_video_led from "announcement_modal_video_led" /* 9564 */;
-import announcement_modal_two_panel from "announcement_modal_two_panel" /* 9566 */;
-import nitro_home_section_header from "nitro_home_section_header" /* 9567 */;
-import orbs_confirmation_modal from "orbs_confirmation_modal" /* 9568 */;
+import announcement_modal_variant_1_properties from "announcement_modal_variant_1_properties" /* 9529 */;
+import premium_tab from "premium_tab" /* 9533 */;
+import marketing_page_banner from "marketing_page_banner" /* 9536 */;
+import payment_modal_banner from "payment_modal_banner" /* 9537 */;
+import mobile_bottom_sheet from "mobile_bottom_sheet" /* 9538 */;
+import gift_icon from "gift_icon" /* 9539 */;
+import gift_icon_coachmark from "gift_icon_coachmark" /* 9541 */;
+import gift_plan_selection_card_banner from "gift_plan_selection_card_banner" /* 9542 */;
+import gift_customization_banner from "gift_customization_banner" /* 9543 */;
+import billing_settings_nitro_gift_banner from "billing_settings_nitro_gift_banner" /* 9544 */;
+import gift_reminder_nagbar from "gift_reminder_nagbar" /* 9545 */;
+import gift_reminder_coachmark from "gift_reminder_coachmark" /* 9546 */;
+import premium_tab_tooltip from "premium_tab_tooltip" /* 9547 */;
+import premium_tab_popover from "premium_tab_popover" /* 9548 */;
+import nagbar from "nagbar" /* 9549 */;
+import plan_select_card_banner from "plan_select_card_banner" /* 9550 */;
+import billing_settings_banner from "billing_settings_banner" /* 9551 */;
+import shop_nagbar from "shop_nagbar" /* 9552 */;
+import admin_editor_test_component from "admin_editor_test_component" /* 9553 */;
+import guild_header_coachmark from "guild_header_coachmark" /* 9554 */;
+import guild_boost_checkout_banner from "guild_boost_checkout_banner" /* 9555 */;
+import guild_boost_marketing_page_banner from "guild_boost_marketing_page_banner" /* 9556 */;
+import guild_boost_tab_banner from "guild_boost_tab_banner" /* 9557 */;
+import shop_tab_tooltip from "shop_tab_tooltip" /* 9558 */;
+import premium_home_perk_card from "premium_home_perk_card" /* 9559 */;
+import marketing_page_bento_box from "marketing_page_bento_box" /* 9560 */;
+import outbound_promotion_popover from "outbound_promotion_popover" /* 9561 */;
+import outbound_promotion_claim_modal_card from "outbound_promotion_claim_modal_card" /* 9562 */;
+import shop_coachmark from "shop_coachmark" /* 9563 */;
+import nitro_perk_card from "nitro_perk_card" /* 9564 */;
+import collection_page_marketing_block from "collection_page_marketing_block" /* 9565 */;
+import game_exit_panel from "game_exit_panel" /* 9566 */;
+import announcement_modal_video_led from "announcement_modal_video_led" /* 9567 */;
+import announcement_modal_two_panel from "announcement_modal_two_panel" /* 9569 */;
+import nitro_home_section_header from "nitro_home_section_header" /* 9570 */;
+import orbs_confirmation_modal from "orbs_confirmation_modal" /* 9571 */;
 import _slicedToArray from "module_32" /* 32 */;
 
 require = fn;
@@ -377,7 +377,7 @@ class PremiumMarketingComponentProperties$Type extends MessageType {
 }
 const prototype = PremiumMarketingComponentProperties$Type.prototype;
 prototype["create"] = function create(partialSettings) {
-  const obj = { properties: { oneofKind: "isArray" }, contentIdentifier: "", isDefaultBase: false };
+  const obj = { properties: { oneofKind: "raw" }, contentIdentifier: "", isDefaultBase: false };
   const _Object = Object;
   _Object.defineProperty(obj, _mod1197.MESSAGE_TYPE, { enumerable: false, value: this });
   if (undefined !== partialSettings) {

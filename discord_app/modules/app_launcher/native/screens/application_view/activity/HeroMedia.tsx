@@ -1,19 +1,19 @@
-// === Module 12806: HeroMedia ===
+// === Module 12799: HeroMedia ===
 
-// Module 12806 (HeroMedia)
+// Module 12799 (HeroMedia)
 import initialize from "initialize" /* 504 */;
 import util from "util" /* 1112 */;
-import useGetOrFetchApplications from "useGetOrFetchApplications" /* 7572 */;
-import useDefaultAppLauncherWidth from "useDefaultAppLauncherWidth" /* 11961 */;
-import useEmbeddedActivityBackgroundDefault from "useEmbeddedActivityBackground" /* 12777 */;
-import getPreviewVideoAssetUrlDefault from "getPreviewVideoAssetUrl" /* 12778 */;
+import useGetOrFetchApplications from "useGetOrFetchApplications" /* 7575 */;
+import useDefaultAppLauncherWidth from "useDefaultAppLauncherWidth" /* 11963 */;
+import useEmbeddedActivityBackgroundDefault from "useEmbeddedActivityBackground" /* 12770 */;
+import getPreviewVideoAssetUrlDefault from "getPreviewVideoAssetUrl" /* 12771 */;
 import noop from "module_19" /* 19 */;
-import AccessibilityStore from "AccessibilityStore" /* 5152 */;
+import AccessibilityStore from "AccessibilityStore" /* 5155 */;
 
 require = fn;
-const DEFAULT_CONTENT_PADDING = fn(1502).DEFAULT_CONTENT_PADDING;
+const DEFAULT_CONTENT_PADDING = fn(1503).DEFAULT_CONTENT_PADDING;
 const jsx = fn(21).jsx;
-const createStyles = fn(5151);
+const createStyles = fn(5154);
 let closure_6 = createStyles.createStyles({ mediaBackground: { backgroundColor: "black" } });
 let size = fn(2);
 const result = size.fileFinishedImporting("modules/app_launcher/native/screens/application_view/activity/HeroMedia.tsx");

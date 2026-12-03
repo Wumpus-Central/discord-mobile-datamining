@@ -1,9 +1,9 @@
-// === Module 5869: UserPlatformIcon ===
+// === Module 5871: UserPlatformIcon ===
 
-// Module 5869 (UserPlatformIcon)
+// Module 5871 (UserPlatformIcon)
 import nativeDefault from "native" /* 575 */;
-import BaseIconImage from "BaseIconImage" /* 5863 */;
-import _mod5870 from "module_5870" /* 5870 */;
+import BaseIconImage from "BaseIconImage" /* 5865 */;
+import _mod5872 from "module_5872" /* 5872 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
@@ -18,5 +18,5 @@ export function UserPlatformIcon(color) {
   }
   const merged = Object.assign(color, Object.assign({ style: 0, color: 0 }));
   const merged1 = Object.assign(merged);
-  return jsx(BaseIconImage.BaseIconImage, { source: _mod5870, color: INTERACTIVE_ICON_DEFAULT, style: color.style });
+  return jsx(BaseIconImage.BaseIconImage, { source: _mod5872, color: INTERACTIVE_ICON_DEFAULT, style: color.style });
 }
