@@ -1,7 +1,57 @@
 // === Module 18312: ? ===
 
 // Module 18312
-import registerAsset from "module_1118" /* 1118 */;
+import module_18309_mod from "module_18309" /* 18309 */;
+import _typeof_mod from "module_18310" /* 18310 */;
+import requiredArgs_mod from "requiredArgs" /* 18311 */;
 
+let module_18309 = module_18309_mod;
+if (!module_18309) {
+  const obj = { default: module_18309 };
+  let tmp3 = obj;
+} else {
+  tmp3 = module_18309;
+}
+module_18309 = tmp3;
+let _typeof = _typeof_mod;
+if (!_typeof) {
+  const obj2 = { default: _typeof };
+  let tmp5 = obj2;
+} else {
+  tmp5 = _typeof;
+}
+_typeof = tmp5;
+let requiredArgs = requiredArgs_mod;
+if (!requiredArgs) {
+  const obj3 = { default: requiredArgs };
+  let tmp7 = obj3;
+} else {
+  tmp7 = requiredArgs;
+}
+requiredArgs = tmp7;
 
-export default registerAsset.registerAsset({ __packager_asset: true, httpServerLocation: "/assets/modules/checkpoint/images", width: 160, height: 90, scales: [1, 2, 3], hash: "f404e1b294341c3b14b3f8f916c3a675", name: "checkpoint_2026_intro_graphic", type: "webp" });
+export default function addMonths(interval, arg1) {
+  requiredArgs.default(2, arguments);
+  const defaultResult1 = _typeof.default(interval);
+  const defaultResult2 = module_18309.default(arg1);
+  if (isNaN(defaultResult2)) {
+    const _Date2 = Date;
+    const date = new Date(NaN);
+    return date;
+  } else if (defaultResult2) {
+    const date1 = defaultResult1.getDate();
+    const _Date = Date;
+    const date2 = new Date(defaultResult1.getTime());
+    date2.setMonth(defaultResult1.getMonth() + defaultResult2 + 1, 0);
+    let tmp8 = date2;
+    if (date1 < date2.getDate()) {
+      const fullYear = date2.getFullYear();
+      defaultResult1.setFullYear(fullYear, date2.getMonth(), date1);
+      tmp8 = defaultResult1;
+    }
+    return tmp8;
+  } else {
+    return defaultResult1;
+  }
+};
+export default exports.default;

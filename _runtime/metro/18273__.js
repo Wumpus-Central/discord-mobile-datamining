@@ -4,4 +4,4 @@
 import registerAsset from "module_1118" /* 1118 */;
 
 
-export default registerAsset.registerAsset({ __packager_asset: true, httpServerLocation: "/assets/images/native/community", width: 16, height: 16, scales: [2, 3], hash: "c441a933ba8590ca808c363551c43aa6", name: "ic-application-required", type: "png" });
+export default registerAsset.registerAsset({ __packager_asset: true, httpServerLocation: "/assets/modules/waterwheels/discover/native/assets", width: 201, height: 81, scales: [1], hash: "3bd43d0b483d4b0b34f21b043d38fbc2", name: "connection-facepile", type: "webp" });

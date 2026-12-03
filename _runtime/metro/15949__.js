@@ -1,14 +1,27 @@
 // === Module 15949: ? ===
 
 // Module 15949
-import _mod15887 from "module_15887" /* 15887 */;
-import all from "module_15913" /* 15913 */;
+import module_15950_mod from "module_15950" /* 15950 */;
 
-let _moduleResult = all(_mod15887.WeakMap);
-if (_moduleResult) {
-  const _String = String;
-  _moduleResult = /native code/.test(String(_mod15887.WeakMap));
-  const obj = /native code/;
+const call = prototype.call;
+let module_15950 = module_15950_mod;
+if (module_15950) {
+  const bind = prototype.bind;
+  module_15950 = bind.bind(call, call);
+}
+if (!module_15950) {
+  module_15950 = (arg0) => {
+    closure_0 = arg0;
+    return () => {
+      const apply = call.apply;
+      if (typeof apply === "unknown") {
+        let applyArgumentsResult = HermesBuiltin.applyArguments(closure_0);
+      } else {
+        applyArgumentsResult = apply(closure_0, arguments);
+      }
+      return applyArgumentsResult;
+    };
+  };
 }
 
-export default _moduleResult;
+export default module_15950;

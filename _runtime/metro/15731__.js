@@ -1,7 +1,7 @@
 // === Module 15731: ? ===
 
 // Module 15731
-import registerAsset from "module_1118" /* 1118 */;
+import _mod15729 from "module_15729" /* 15729 */;
 
 
-export default registerAsset.registerAsset({ __packager_asset: true, httpServerLocation: "/assets/images/native/icons", width: 24, height: 24, scales: [2, 3], hash: "4d498b99244dd74c9e2dd5b1de10ead7", name: "ic_radio_square_checked_24px", type: "png" });
+export default (arg0, arg1) => _mod15729(arg0, arg1, true);

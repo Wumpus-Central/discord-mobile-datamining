@@ -1,55 +1,13 @@
 // === Module 1972: ? ===
 
 // Module 1972
-import _mod17 from "module_17" /* 17 */;
-import _mod19 from "module_19" /* 19 */;
-import _mod1973 from "module_1973" /* 1973 */;
+import _mod1710 from "module_1710" /* 1710 */;
 
-const useRef = _mod19.useRef;
-const Animated = _mod17.Animated;
 
-export function useEventHandlerRegistration(arg0) {
-  return (workletEventHandler) => {
-    if (workletEventHandler.current) {
-      let findNodeHandleResult = ref(dependencyMap[2]).findNodeHandle(tmp.current);
-      if (findNodeHandleResult) {
-        if ("workletEventHandler" in workletEventHandler) {
-          workletEventHandler.workletEventHandler.registerForEvents(findNodeHandleResult);
-        } else {
-          workletEventHandler.registerForEvents(findNodeHandleResult);
-        }
-      }
-      const obj = ref(dependencyMap[2]);
-    } else {
-      const _queueMicrotask = queueMicrotask;
-      queueMicrotask(function attachWorkletHandlers() {
-        const findNodeHandleResult = _mod1973.findNodeHandle(workletEventHandler.current);
-        if (findNodeHandleResult) {
-          if ("workletEventHandler" in workletEventHandler) {
-            obj2.workletEventHandler.registerForEvents(findNodeHandleResult);
-          } else {
-            obj2.registerForEvents(findNodeHandleResult);
-          }
-        }
-      });
-    }
-    return () => {
-      const findNodeHandleResult = _mod1973.findNodeHandle(workletEventHandler.current);
-      if (findNodeHandleResult) {
-        if ("workletEventHandler" in workletEventHandler) {
-          obj2.workletEventHandler.unregisterFromEvents(findNodeHandleResult);
-        } else {
-          obj2.unregisterFromEvents(findNodeHandleResult);
-        }
-      }
-    };
-  };
-}
-export function useAnimatedValue(arg0, arg1) {
-  const tmp = useRef(null);
-  if (null === tmp.current) {
-    value = new Animated.Value(arg0, arg1);
-    tmp.current = value;
-  }
-  return tmp.current;
-}
+export const makeShareableCloneRecursive = _mod1710.createSerializable;
+export const createWorkletRuntime = _mod1710.createWorkletRuntime;
+export const executeOnUIRuntimeSync = _mod1710.executeOnUIRuntimeSync;
+export const runOnJS = _mod1710.runOnJS;
+export const runOnUI = _mod1710.runOnUI;
+export const runOnRuntime = _mod1710.runOnRuntime;
+export const isWorkletFunction = _mod1710.isWorkletFunction;

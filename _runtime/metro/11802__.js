@@ -4,4 +4,4 @@
 import registerAsset from "module_1118" /* 1118 */;
 
 
-export default registerAsset.registerAsset({ __packager_asset: true, httpServerLocation: "/assets/images/native/stream_feedback", width: 72, height: 72, scales: [2, 3], hash: "381415c36ceece56b352cafcc4e1c625", name: "feedback-modal-happy", type: "png" });
+export default registerAsset.registerAsset({ __packager_asset: true, httpServerLocation: "/assets/design/components/Illustration/native/redesign/generated/images", width: 48, height: 48, scales: [2, 3], hash: "047af24ad7333177fbe250a3bbe8025e", name: "feedback-modal-neutral-desaturated_darker", type: "png" });

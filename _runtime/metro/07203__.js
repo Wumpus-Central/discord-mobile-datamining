@@ -1,21 +1,24 @@
 // === Module 7203: ? ===
 
 // Module 7203
-import _mod19 from "module_19" /* 19 */;
-import _mod7155 from "module_7155" /* 7155 */;
 
-_mod19.useCallback;
-
-export () => {
-  const recyclerViewContext = _mod7155.useRecyclerViewContext();
-  const obj2 = { getMappingKey: null };
-  items = [recyclerViewContext];
-  obj2.getMappingKey = useCallback((arg0, arg1) => {
-    let tmp = arg0;
-    if (recyclerViewContext) {
-      tmp = arg1;
+export function useDataMultiplier(arg0, arg1) {
+  const array = new Array(arg1);
+  let flag = false;
+  if (typeof arg0[0] === "object") {
+    flag = true;
+  }
+  for (let num = 0; num < arg1; num = num + 1) {
+    let tmp3 = arg0[num % tmp];
+    if (flag) {
+      let obj = {};
+      let merged = Object.assign(tmp3);
+      let tmp5 = obj;
+    } else {
+      tmp5 = tmp3;
     }
-    return tmp;
-  }, items);
-  return obj2;
+    array[num] = tmp5;
+  }
+  items = [array];
+  return items;
 }

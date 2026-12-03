@@ -1,5 +1,7 @@
 // === Module 8848: ? ===
 
 // Module 8848
+import _modDef8849 from "module_8849" /* 8849 */;
 
-export default { WIDEVINE: "widevine", PLAYREADY: "playready", CLEARKEY: "clearkey", FAIRPLAY: "fairplay" };
+
+export default _modDef8849({ contain: null, cover: null, stretch: null });

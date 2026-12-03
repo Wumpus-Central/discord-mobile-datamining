@@ -1,7 +1,28 @@
 // === Module 18451: ? ===
 
 // Module 18451
-import registerAsset from "module_1118" /* 1118 */;
+import _typeof_mod from "module_18310" /* 18310 */;
+import requiredArgs_mod from "requiredArgs" /* 18311 */;
 
+let _typeof = _typeof_mod;
+if (!_typeof) {
+  const obj = { default: _typeof };
+  let tmp3 = obj;
+} else {
+  tmp3 = _typeof;
+}
+_typeof = tmp3;
+let requiredArgs = requiredArgs_mod;
+if (!requiredArgs) {
+  const obj2 = { default: requiredArgs };
+  let tmp5 = obj2;
+} else {
+  tmp5 = requiredArgs;
+}
+requiredArgs = tmp5;
 
-export default registerAsset.registerAsset({ __packager_asset: true, httpServerLocation: "/assets/images/native/icons", width: 24, height: 24, scales: [2, 3], hash: "ca5ed05660659bd429f0c8e3c3fa0755", name: "ic_trash_24px", type: "png" });
+export default function getMonth(arg0) {
+  requiredArgs.default(1, arguments);
+  return _typeof.default(arg0).getMonth();
+};
+export default exports.default;

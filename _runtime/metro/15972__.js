@@ -1,47 +1,14 @@
 // === Module 15972: ? ===
 
 // Module 15972
-import _typeof from "module_15973" /* 15973 */;
+import _mod15953 from "module_15953" /* 15953 */;
+import _mod15973 from "module_15973" /* 15973 */;
 
-if (_typeof) {
-  if (typeof _typeof === "object") {
-    let _default = _typeof;
+
+export default (arg0, arg1) => {
+  let tmp4;
+  if (!_mod15953(arg0[arg1])) {
+    tmp4 = _mod15973(tmp);
   }
-  let obj = globalThis;
-  const _Intl = Intl;
-  if (typeof Intl === "undefined") {
-    if (undefined !== global) {
-      obj = { PluralRules: _default.default };
-      global.Intl = obj;
-      _default = _default.default;
-      _default.polyfill = true;
-    } else {
-      const _window = window;
-      if (typeof window === "undefined") {
-        const self = this;
-        const obj2 = { PluralRules: _default.default };
-        this.Intl = obj2;
-      }
-    }
-    obj = { PluralRules: _default.default };
-    obj.window.Intl = obj;
-  } else {
-    const _Intl5 = Intl;
-    if (Intl.PluralRules) {
-      const _Intl2 = Intl;
-      if (Intl.PluralRules.prototype.selectRange) {
-        const items = ["en", "es", "ru", "zh"];
-        const _Intl4 = Intl;
-        if (PluralRules.supportedLocalesOf(items).length < items.length) {
-          const _Intl6 = Intl;
-          Intl.PluralRules = _default.default;
-          _default.default.polyfill = true;
-        }
-      }
-    }
-    const _Intl3 = Intl;
-    Intl.PluralRules = _default.default;
-    _default.default.polyfill = true;
-  }
-}
-_default = { default: _typeof };
+  return tmp4;
+};

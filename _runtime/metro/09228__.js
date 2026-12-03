@@ -1,177 +1,110 @@
 // === Module 9228: ? ===
 
 // Module 9228
-import _mod9224 from "module_9224" /* 9224 */;
-import _classCallCheck from "_classCallCheck" /* 41 */;
-import _createClass from "_createClass" /* 42 */;
-import c3 from "_possibleConstructorReturn" /* 93 */;
-import _getPrototypeOf from "_getPrototypeOf" /* 95 */;
-import _inherits from "_inherits" /* 98 */;
+function number(blockLen) {
+  const error = new Error("positive integer expected, not " + blockLen);
+  throw error;
+}
+function bool(flag) {
+  if (typeof flag !== "boolean") {
+    const _Error = Error;
+    const _HermesInternal = HermesInternal;
+    const error = new Error("boolean expected, not " + flag);
+    throw error;
+  }
+}
+function bytes(obj) {
+  const substr = [...arguments].slice();
+  let tmp = obj instanceof Uint8Array;
+  if (!tmp) {
+    let tmp3 = null != obj && typeof obj === "object";
+    if (tmp3) {
+      tmp3 = "Uint8Array" === obj.constructor.name;
+    }
+    tmp = tmp3;
+  }
+  if (tmp) {
+    if (substr.length > 0) {
+      if (!substr.includes(obj.length)) {
+        const _Error2 = Error;
+        const _HermesInternal = HermesInternal;
+        const error = new Error("Uint8Array expected of length " + substr + ", not of length=" + obj.length);
+        throw error;
+      }
+    }
+  } else {
+    const _Error = Error;
+    const error1 = new Error("Uint8Array expected");
+    throw error1;
+  }
+}
+function hash(create) {
+  if (typeof create === "function") {
+    if (typeof create.create === "function") {
+      const outputLen = create.outputLen;
+      const _Number2 = Number;
+      if (Number.isSafeInteger(outputLen)) {
+        if (outputLen >= 0) {
+          const blockLen = create.blockLen;
+          const _Number = Number;
+          const _Error = Error;
+          const _HermesInternal = HermesInternal;
+          const error = new Error("positive integer expected, not " + blockLen);
+          throw error;
+        }
+      }
+      const _Error2 = Error;
+      const _HermesInternal2 = HermesInternal;
+      const error1 = new Error("positive integer expected, not " + outputLen);
+      throw error1;
+    }
+  }
+  const error2 = new Error("Hash should be wrapped by utils.wrapConstructor");
+  throw error2;
+}
+function exists(destroyed) {
+  let flag = arg1;
+  if (arg1 === undefined) {
+    flag = true;
+  }
+  if (destroyed.destroyed) {
+    const _Error2 = Error;
+    const error = new Error("Hash instance has been destroyed");
+    throw error;
+  } else if (flag) {
+    if (destroyed.finished) {
+      const _Error = Error;
+      const error1 = new Error("Hash#digest() has already been called");
+      throw error1;
+    }
+  }
+}
+function output(arg0, outputLen) {
+  bytes(arg0);
+  outputLen = outputLen.outputLen;
+  if (arg0.length < outputLen) {
+    const _Error = Error;
+    const _HermesInternal = HermesInternal;
+    const error = new Error("digestInto() expects output buffer of length at least " + outputLen);
+    throw error;
+  }
+}
 
-const HMAC = require;
-function _isNativeReflectConstruct() {
-  try {
-    const _Boolean = Boolean;
-    const call = valueOf.call;
-    const _Reflect = Reflect;
-    const _Boolean2 = Boolean;
-    if (typeof call === "unknown") {
-      let callResult = valueOf();
-    } else {
-      callResult = call(constructResult);
+export function isBytes(obj) {
+  let tmp = obj instanceof Uint8Array;
+  if (!tmp) {
+    let tmp3 = null != obj && typeof obj === "object";
+    if (tmp3) {
+      tmp3 = "Uint8Array" === obj.constructor.name;
     }
-    closure_0 = !callResult;
-    _isNativeReflectConstruct = function _isNativeReflectConstruct() {
-      return closure_0;
-    };
-    return _isNativeReflectConstruct();
-  } catch (err) {
+    tmp = tmp3;
   }
+  return tmp;
 }
-class HMAC {
-  constructor(arg0, arg1) {
-    self = this;
-    tmp = c2(this, HMAC);
-    tmp2 = closure_4;
-    obj = closure_4(HMAC);
-    tmp3 = closure_3;
-    if (hasOwnProperty()) {
-      tmp5 = globalThis;
-      _Reflect = Reflect;
-      constructResult = Reflect.construct(obj, [], tmp2(self).constructor);
-    } else {
-      constructResult = obj.apply(self, undefined);
-    }
-    tmp3Result = tmp3(self, constructResult);
-    tmp3Result.finished = false;
-    tmp3Result.destroyed = false;
-    hashResult = closure_0(closure_1[5]).hash(global);
-    toBytesResult = closure_0(closure_1[6]).toBytes(require);
-    tmp3Result.iHash = global.create();
-    if (typeof tmp3Result.iHash.update !== "function") {
-      tmp13 = globalThis;
-      _Error = Error;
-      tmp14 = new.target;
-      str = "Expected instance of class which extends utils.Hash";
-      tmp15 = new.target;
-      error = new Error("Expected instance of class which extends utils.Hash");
-      tmp17 = error;
-      throw error;
-    } else {
-      tmp3Result.blockLen = tmp3Result.iHash.blockLen;
-      tmp3Result.outputLen = tmp3Result.iHash.outputLen;
-      blockLen = tmp3Result.blockLen;
-      tmp18 = globalThis;
-      _Uint8Array = Uint8Array;
-      tmp19 = new.target;
-      tmp20 = new.target;
-      tmp21 = blockLen;
-      uint8Array = new Uint8Array(blockLen);
-      tmp22 = uint8Array;
-      digestResult = toBytesResult;
-      if (toBytesResult.length > blockLen) {
-        obj1 = global.create();
-        updateResult = obj1.update(toBytesResult);
-        digestResult = updateResult.digest();
-      }
-      result = uint8Array.set(digestResult);
-      num = 0;
-      num2 = 54;
-      num3 = 1;
-      num4 = 0;
-      if (0 < uint8Array.length) {
-        do {
-          uint8Array[num4] = uint8Array[num4] ^ 54;
-          num4 = num4 + 1;
-          length = uint8Array.length;
-        } while (num4 < length);
-      }
-      iHash = tmp3Result.iHash;
-      updateResult1 = iHash.update(uint8Array);
-      tmp3Result.oHash = global.create();
-      num5 = 106;
-      num6 = 0;
-      if (0 < uint8Array.length) {
-        do {
-          uint8Array[num6] = uint8Array[num6] ^ 106;
-          num6 = num6 + 1;
-          length2 = uint8Array.length;
-        } while (num6 < length2);
-      }
-      oHash = tmp3Result.oHash;
-      updateResult2 = oHash.update(uint8Array);
-      fillResult = uint8Array.fill(0);
-      return tmp3Result;
-    }
-  }
-}
-_inherits(HMAC, _mod9224.Hash);
-const entry = {
-  key: "update",
-  value: function update(arg0) {
-    HMAC(9225).exists(this);
-    const iHash = this.iHash;
-    iHash.update(arg0);
-    return this;
-  }
-};
-const items = [
-  entry,
-  {
-    key: "digestInto",
-    value: function digestInto(arg0) {
-      HMAC(9225).exists(this);
-      HMAC(9225).bytes(arg0, this.outputLen);
-      this.finished = true;
-      const iHash = this.iHash;
-      iHash.digestInto(arg0);
-      const oHash = this.oHash;
-      oHash.update(arg0);
-      const oHash2 = this.oHash;
-      oHash2.digestInto(arg0);
-      this.destroy();
-    }
-  },
-  {
-    key: "digest",
-    value: function digest() {
-      const uint8Array = new Uint8Array(this.oHash.outputLen);
-      this.digestInto(uint8Array);
-      return uint8Array;
-    }
-  },
-  {
-    key: "_cloneInto",
-    value: function _cloneInto(arg0) {
-      const self = this;
-      let obj = arg0;
-      if (!arg0) {
-        const _Object = Object;
-        const _Object2 = Object;
-        obj = Object.create(Object.getPrototypeOf(self), {});
-      }
-      ({ oHash, iHash, finished: tmp.finished, destroyed: tmp.destroyed, blockLen: tmp.blockLen, outputLen: tmp.outputLen } = self);
-      obj.oHash = oHash._cloneInto(obj.oHash);
-      obj.iHash = iHash._cloneInto(obj.iHash);
-      return obj;
-    }
-  },
-  {
-    key: "destroy",
-    value: function destroy() {
-      this.destroyed = true;
-      const oHash = this.oHash;
-      oHash.destroy();
-      const iHash = this.iHash;
-      iHash.destroy();
-    }
-  }
-];
-const _moduleResult = _createClass(HMAC, items);
-exports.hmac.create = (arg0, arg1) => new _moduleResult(arg0, arg1);
-
-export const HMAC = _moduleResult;
-export (arg0, arg1, arg2) => {
-  const obj = new _moduleResult(arg0, arg1);
-  return new _moduleResult(arg0, arg1).update(arg2).digest();
-}
+export { number };
+export { bool };
+export { bytes };
+export { hash };
+export { exists };
+export { output };
+export default { number, bool, bytes, hash, exists, output };

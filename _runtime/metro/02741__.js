@@ -4,4 +4,4 @@
 import registerAsset from "module_1118" /* 1118 */;
 
 
-export default registerAsset.registerAsset({ __packager_asset: true, httpServerLocation: "/assets/modules/waterwheels", scales: [1], hash: "95353ac019d7df40ffccd5eb142ec831", name: "Waterwheels.compiled.messages", type: "jsona" });
+export default registerAsset.registerAsset({ __packager_asset: true, httpServerLocation: "/assets/.cache/intl/bW9kdWxlcy93YXRlcndoZWVscw==", scales: [1], hash: "b934c9d20c611f703f716cb836a68e4e", name: "zh-TW.messages.b934c9d20c611f703f716cb836a68e4e.compiled.messages", type: "jsona" });

@@ -1,7 +1,7 @@
 // === Module 10473: ? ===
 
 // Module 10473
-import Link from "Link" /* 1504 */;
+import Link from "Link" /* 1505 */;
 import noop from "module_19" /* 19 */;
 
 require = arg1;

@@ -2,15 +2,15 @@
 
 // Module 8041
 import _possibleConstructorReturnDefault from "_possibleConstructorReturn" /* 93 */;
-import _modDef8040 from "module_8040" /* 8040 */;
 import _modDef8042 from "module_8042" /* 8042 */;
+import _modDef8044 from "module_8044" /* 8044 */;
 import _classCallCheck from "_classCallCheck" /* 41 */;
 import _createClass from "_createClass" /* 42 */;
 import _getPrototypeOf from "_getPrototypeOf" /* 95 */;
 import _inherits from "_inherits" /* 98 */;
 import noop from "module_19" /* 19 */;
 
-const FeColorMatrix = fn;
+const FeBlend = fn;
 function _isNativeReflectConstruct() {
   try {
     const _Boolean = Boolean;
@@ -32,12 +32,12 @@ function _isNativeReflectConstruct() {
 }
 _possibleConstructorReturnDefault;
 const jsx = fn(21).jsx;
-class FeColorMatrix {
+class FeBlend {
   constructor() {
     self = this;
-    tmp = closure_3(this, FeColorMatrix);
+    tmp = closure_3(this, FeBlend);
     tmp2 = hasOwnProperty;
-    obj = hasOwnProperty(FeColorMatrix);
+    obj = hasOwnProperty(FeBlend);
     tmp3 = closure_4;
     if (metroImportDefault()) {
       tmp7 = globalThis;
@@ -52,7 +52,7 @@ class FeColorMatrix {
     return tmp3(self, constructResult);
   }
 }
-_inherits(FeColorMatrix, _modDef8040);
+_inherits(FeBlend, _modDef8044);
 const entry = {
   key: "render",
   value: function render() {
@@ -62,23 +62,22 @@ const entry = {
         return self.refMethod(arg0);
       }
     };
-    const merged = Object.assign(FeColorMatrix(8039).extractFilter(this.props));
-    const obj2 = FeColorMatrix(8039);
-    const merged1 = Object.assign(FeColorMatrix(8039).extractIn(this.props));
-    const obj3 = FeColorMatrix(8039);
-    const merged2 = Object.assign(FeColorMatrix(8039).extractFeColorMatrix(this.props));
+    const merged = Object.assign(FeBlend(8043).extractFilter(this.props));
+    const obj2 = FeBlend(8043);
+    const merged1 = Object.assign(FeBlend(8043).extractIn(this.props));
+    const obj3 = FeBlend(8043);
+    const merged2 = Object.assign(FeBlend(8043).extractFeBlend(this.props));
     return <tmp ref={function ref(arg0) {
       return self.refMethod(arg0);
     }} />;
   }
 };
 const items = [entry];
-const importDefaultResultResult = _createClass(FeColorMatrix, items);
-importDefaultResultResult.displayName = "FeColorMatrix";
+const importDefaultResultResult = _createClass(FeBlend, items);
+importDefaultResultResult.displayName = "FeBlend";
 let obj = {};
 let merged = Object.assign(importDefaultResultResult.defaultPrimitiveProps);
-obj.type = "matrix";
-obj.values = "";
+obj.mode = "normal";
 importDefaultResultResult.defaultProps = obj;
 
 export default importDefaultResultResult;

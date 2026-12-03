@@ -1,9 +1,16 @@
 // === Module 15960: ? ===
 
 // Module 15960
-import _mod15961 from "module_15961" /* 15961 */;
-import _mod15968 from "module_15968" /* 15968 */;
+import prop_mod from "module_15961" /* 15961 */;
 
+let prop = prop_mod;
+if (prop) {
+  const _Symbol = Symbol;
+  prop = !Symbol.sham;
+}
+if (prop) {
+  const _Symbol2 = Symbol;
+  prop = typeof Symbol.iterator === "symbol";
+}
 
-export const URL = _mod15961;
-export const URLSearchParams = _mod15968;
+export default prop;

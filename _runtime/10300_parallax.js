@@ -1,7 +1,7 @@
 // === Module 10300: parallax ===
 
 // Module 10300 (parallax)
-import _mod1656 from "module_1656" /* 1656 */;
+import _mod1657 from "module_1657" /* 1657 */;
 
 require = arg1;
 const dependencyMap = arg6;
@@ -27,7 +27,7 @@ export function parallaxLayout(arg0) {
   if (undefined === parallaxAdjacentItemScale) {
     parallaxAdjacentItemScale = num2 ** 2;
   }
-  items = [closure_2, _mod1656.interpolate, size, num, _mod1656.Extrapolation, parallaxAdjacentItemScale, num2, vertical];
+  items = [closure_2, _mod1657.interpolate, size, num, _mod1657.Extrapolation, parallaxAdjacentItemScale, num2, vertical];
   c0 = undefined;
   c1 = undefined;
   c2 = undefined;

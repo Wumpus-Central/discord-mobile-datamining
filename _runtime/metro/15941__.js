@@ -1,73 +1,80 @@
 // === Module 15941: ? ===
 
 // Module 15941
-import _mod15890 from "module_15890" /* 15890 */;
-import text from "text" /* 15899 */;
-import _mod15922 from "module_15922" /* 15922 */;
-import _mod15939 from "module_15939" /* 15939 */;
 import _mod15942 from "module_15942" /* 15942 */;
+import _mod15943 from "module_15943" /* 15943 */;
+import _mod15944 from "module_15944" /* 15944 */;
+import _mod15981 from "module_15981" /* 15981 */;
+import _mod15982 from "module_15982" /* 15982 */;
+import _mod15998 from "module_15998" /* 15998 */;
+import _mod15999 from "module_15999" /* 15999 */;
 
-const enumerable = "enumerable";
-const configurable = "configurable";
-const writable = "writable";
-if (_mod15890) {
-  if (_mod15942) {
-    defineProperty = function defineProperty(fn, arg1, value) {
-      _mod15939(fn);
-      const tmp2 = text(arg1);
-      _mod15939(value);
-      let tmp4 = value;
-      if (typeof fn === "function") {
-        tmp4 = value;
-        if ("prototype" === tmp2) {
-          tmp4 = value;
-          if ("value" in value) {
-            tmp4 = value;
-            if (writable in value) {
-              tmp4 = value;
-              if (!value[writable]) {
-                const tmp7 = getOwnPropertyDescriptor(fn, tmp2);
-                let tmp8 = tmp7;
-                if (tmp7) {
-                  tmp8 = tmp7[writable];
-                }
-                tmp4 = value;
-                if (tmp8) {
-                  fn[tmp2] = value.value;
-                  const obj = { configurable: configurable in value ? value[configurable] : tmp7[configurable], enumerable: enumerable in value ? value[enumerable] : tmp7[enumerable], writable: false };
-                }
-              }
-            }
-          }
-        }
+
+export default (dontCallGetSet, obj) => {
+  ({ target, global: _global, stat } = dontCallGetSet);
+  const tmp3 = _mod15942;
+  if (_global) {
+    let prototype = tmp3;
+  } else {
+    let tmp4 = tmp3[target];
+    if (stat) {
+      if (!tmp4) {
+        tmp4 = _mod15943(target, {});
       }
-      return defineProperty(fn, tmp2, tmp4);
-    };
-  }
-  let defineProperty2 = defineProperty;
-} else {
-  defineProperty2 = function defineProperty(arg0, arg1, value) {
-    _mod15939(arg0);
-    const tmp2 = text(arg1);
-    _mod15939(value);
-    if (!_mod15922) {
-      if (!("get" in value)) {
-        if (!("set" in value)) {
-          if ("value" in value) {
-            arg0[tmp2] = value.value;
-          }
-          return arg0;
-        }
-      }
-      const tmp8 = new TypeError("Accessors not supported");
-      throw tmp8;
+      prototype = tmp4;
     } else {
-      try {
-        return defineProperty(arg0, tmp2, value);
-      } catch (err) {
+      prototype = tmp4;
+      if (tmp4) {
+        prototype = _mod15942[target].prototype;
       }
     }
-  };
-}
-
-export const f = defineProperty2;
+  }
+  if (prototype) {
+    for (const key10024 in arg1) {
+      let tmp21 = arg1[key10024];
+      if (arg0.dontCallGetSet) {
+        obj = _mod15944;
+        let iter = obj.f(prototype, key10024);
+        value = iter;
+        if (iter) {
+          value = iter.value;
+        }
+        let tmp7 = value;
+      } else {
+        tmp7 = prototype[key10024];
+      }
+      let sum = key10024;
+      let tmp12 = _mod15981;
+      if (!_global) {
+        let str4 = "#";
+        if (stat) {
+          str4 = ".";
+        }
+        sum = target + str4 + key10024;
+      }
+      if (!tmp12(sum, arg0.forced)) {
+        if (undefined !== tmp7) {
+          if (typeof tmp21 === typeof tmp7) {
+            continue;
+          } else {
+            let tmp22 = _mod15982(tmp21, tmp7);
+          }
+        }
+        continue;
+      }
+      let sham = arg0.sham;
+      if (!sham) {
+        let sham2 = tmp7;
+        if (tmp7) {
+          sham2 = tmp7.sham;
+        }
+        sham = sham2;
+      }
+      if (sham) {
+        let tmp14 = _mod15998(tmp21, "sham", true);
+      }
+      let tmp19 = _mod15999(prototype, key10024, tmp21, arg0);
+      continue;
+    }
+  }
+};

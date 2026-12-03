@@ -4,4 +4,4 @@
 import registerAsset from "module_1118" /* 1118 */;
 
 
-export default registerAsset.registerAsset({ __packager_asset: true, httpServerLocation: "/assets/modules/accept_invite/native", width: 64, height: 138, scales: [1], hash: "7bc2f28f10c0c58cdb162a4e68c0dba7", name: "invite-bg-placeholder", type: "png" });
+export default registerAsset.registerAsset({ __packager_asset: true, httpServerLocation: "/assets/modules/hub/native/images", width: 48, height: 48, scales: [2, 3], hash: "86784427552781db486093aa5270f6fc", name: "conversation", type: "png" });

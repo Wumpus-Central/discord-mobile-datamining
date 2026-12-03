@@ -1,7 +1,8 @@
 // === Module 7099: ? ===
 
 // Module 7099
-import _modDef7100 from "module_7100" /* 7100 */;
+import _mod17 from "module_17" /* 17 */;
 
+const StyleSheet = _mod17.StyleSheet;
 
-export default _modDef7100;
+export const styles = StyleSheet.create({ container: StyleSheet.absoluteFillObject, background: { backgroundColor: "white", borderRadius: 15 } });

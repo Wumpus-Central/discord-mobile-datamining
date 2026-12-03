@@ -4,4 +4,4 @@
 import registerAsset from "module_1118" /* 1118 */;
 
 
-export default registerAsset.registerAsset({ __packager_asset: true, httpServerLocation: "/assets/images/native/icons", width: 24, height: 32, scales: [2, 3], hash: "8a8353e482328d9aa21e8e471c23bbea", name: "ic_file_small_ps", type: "png" });
+export default registerAsset.registerAsset({ __packager_asset: true, httpServerLocation: "/assets/images/native/icons", width: 24, height: 32, scales: [2, 3], hash: "e608917fa673d64bfa291e353107626b", name: "ic_file_small_audio", type: "png" });

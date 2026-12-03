@@ -1,9 +1,21 @@
 // === Module 15896: ? ===
 
 // Module 15896
-import _mod15894 from "module_15894" /* 15894 */;
+import _mod15886 from "module_15886" /* 15886 */;
+import BestAvailableLocale from "BestAvailableLocale" /* 15889 */;
 
-let closure_0 = _mod15894({}.toString);
-let closure_1 = _mod15894("".slice);
+require = arg1;
+const dependencyMap = arg6;
 
-export default (arg0) => closure_1(closure_0(arg0), 8, -1);
+export function LookupSupportedLocales(arg0, arg1) {
+  items = [];
+  for (let num = 0; num < arg1.length; num = num + 1) {
+    let str = arg1[num];
+    let replaced = str.replace(_mod15886.UNICODE_EXTENSION_SEQUENCE_REGEX, "");
+    let BestAvailableLocaleResult = BestAvailableLocale.BestAvailableLocale(arg0, replaced);
+    if (BestAvailableLocaleResult) {
+      let arr = items.push(BestAvailableLocaleResult);
+    }
+  }
+  return items;
+}

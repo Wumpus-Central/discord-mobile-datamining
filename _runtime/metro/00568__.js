@@ -356,7 +356,7 @@ if (null) {
         } else {
           self = this;
           tmp6 = global;
-          obj = { fired: false, wrapFn: "Array", target: "hidden", type: "center", listener: "center" };
+          obj = { fired: false, wrapFn: "Array", target: "formatToPlainString", type: "default", listener: "family_wwg" };
           obj.target = this;
           obj.type = global;
           obj.listener = require;
@@ -381,7 +381,7 @@ if (null) {
         } else {
           self = this;
           tmp6 = global;
-          obj = { fired: false, wrapFn: "Array", target: "hidden", type: "center", listener: "center" };
+          obj = { fired: false, wrapFn: "Array", target: "formatToPlainString", type: "default", listener: "family_wwg" };
           obj.target = this;
           obj.type = global;
           obj.listener = require;

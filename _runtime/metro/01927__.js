@@ -1,11 +1,7 @@
 // === Module 1927: ? ===
 
 // Module 1927
-import _mod17 from "module_17" /* 17 */;
-import module_65 from "module_65" /* 65 */;
+import _modDef1928 from "module_1928" /* 1928 */;
 
-const codegenNativeComponent = _mod17.codegenNativeComponent;
-const __INTERNAL_VIEW_CONFIG = { uiViewClassName: "REASharedTransitionBoundary", validAttributes: { isActive: true } };
 
-export default module_65.get("REASharedTransitionBoundary", () => obj);
-export { __INTERNAL_VIEW_CONFIG };
+export default _modDef1928;

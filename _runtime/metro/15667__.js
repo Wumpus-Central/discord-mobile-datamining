@@ -1,15 +1,7 @@
 // === Module 15667: ? ===
 
 // Module 15667
-import _mod15659 from "module_15659" /* 15659 */;
+import registerAsset from "module_1118" /* 1118 */;
 
 
-export default (str, arg1) => {
-  str = str.trim();
-  const tmpResult = _mod15659(str.replace(/^[=v]+/, ""), arg1);
-  let version = null;
-  if (tmpResult) {
-    version = tmpResult.version;
-  }
-  return version;
-};
+export default registerAsset.registerAsset({ __packager_asset: true, httpServerLocation: "/assets/design/components/Icon/native/redesign/generated/images", width: 24, height: 24, scales: [2, 3], hash: "b3429e38ab32663de7a271eafbda6e13", name: "ChannelListMagnifyingGlassIcon", type: "png" });

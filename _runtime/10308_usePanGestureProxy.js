@@ -2,7 +2,7 @@
 
 // Module 10308 (usePanGestureProxy)
 import _mod19 from "module_19" /* 19 */;
-import LegacyBaseButton from "LegacyBaseButton" /* 6923 */;
+import LegacyBaseButton from "LegacyBaseButton" /* 6926 */;
 
 const useMemo = _mod19.useMemo;
 let closure_3 = { code: "(function pnpm_usePanGestureProxyTs1(e){let[userDefinedConflictGestures]=this.__closure;if(userDefinedConflictGestures.onBegin)userDefinedConflictGestures.onBegin(e);})" };
@@ -25,7 +25,7 @@ export (onConfigurePanGesture) => {
     const Gesture = LegacyBaseButton.Gesture;
     const withTestIdResult = Gesture.Pan().withTestId("rnrc-gesture-handler");
     c0 = withTestIdResult;
-    const obj = { onBegin: "t", onStart: "color", onUpdate: "internalBinaryWrite", onEnd: "username", onFinalize: "JSON" };
+    const obj = { onBegin: "t", onStart: "code", onUpdate: "rejectWithError", onEnd: "values", onFinalize: "set" };
     c1 = obj;
     withTestIdResult.onBegin = (onBegin) => {
       c1.onBegin = onBegin;

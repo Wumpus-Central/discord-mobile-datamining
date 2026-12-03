@@ -1,7 +1,7 @@
 // === Module 10466: ? ===
 
 // Module 10466
-import Link2 from "Link" /* 1504 */;
+import Link2 from "Link" /* 1505 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
@@ -58,7 +58,7 @@ function NativeStackNavigator(arg0) {
   return <NavigationContent>{null}</NavigationContent>;
 }
 const jsx = fn(21).jsx;
-const Link = fn(1504);
+const Link = fn(1505);
 
 export function createNativeStackNavigator(arg0) {
   return Link2.createNavigatorFactory(NativeStackNavigator)(arg0);

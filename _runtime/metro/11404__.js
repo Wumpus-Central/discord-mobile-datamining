@@ -4,4 +4,4 @@
 import registerAsset from "module_1118" /* 1118 */;
 
 
-export default registerAsset.registerAsset({ __packager_asset: true, httpServerLocation: "/assets/images/native/icons", width: 24, height: 24, scales: [2, 3], hash: "bc68703a8162a8cd77c8d9dee0d592a8", name: "ic_input_clear_24px", type: "png" });
+export default registerAsset.registerAsset({ __packager_asset: true, httpServerLocation: "/assets/images/channel_following", width: 400, height: 96, scales: [2, 3], hash: "81ef5e3417f1e2b40d1fc625c4a63add", name: "channel-following-backdrop-dark", type: "png" });

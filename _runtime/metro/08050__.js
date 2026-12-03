@@ -1,15 +1,14 @@
 // === Module 8050: ? ===
 
 // Module 8050
-import _modDef8040 from "module_8040" /* 8040 */;
+import _modDef8044 from "module_8044" /* 8044 */;
 import _classCallCheck from "_classCallCheck" /* 41 */;
 import _createClass from "_createClass" /* 42 */;
 import c3 from "_possibleConstructorReturn" /* 93 */;
 import _getPrototypeOf from "_getPrototypeOf" /* 95 */;
 import _inherits from "_inherits" /* 98 */;
-import noop from "module_19" /* 19 */;
 
-const FeDropShadow = importDefault;
+const FeConvolveMatrix = arg1;
 function _isNativeReflectConstruct() {
   try {
     const _Boolean = Boolean;
@@ -29,16 +28,14 @@ function _isNativeReflectConstruct() {
   } catch (err) {
   }
 }
-const jsxProd = fn(21);
-({ jsx: closure_6, jsxs: metroImportDefault } = jsxProd);
-class FeDropShadow {
+class FeConvolveMatrix {
   constructor() {
     self = this;
-    tmp = c2(this, FeDropShadow);
+    tmp = c2(this, FeConvolveMatrix);
     tmp2 = closure_4;
-    obj = closure_4(FeDropShadow);
+    obj = closure_4(FeConvolveMatrix);
     tmp3 = closure_3;
-    if (closure_8()) {
+    if (hasOwnProperty()) {
       tmp7 = globalThis;
       _Reflect = Reflect;
       tmp8 = arguments;
@@ -51,31 +48,17 @@ class FeDropShadow {
     return tmp3(self, constructResult);
   }
 }
-_inherits(FeDropShadow, _modDef8040);
+_inherits(FeConvolveMatrix, _modDef8044);
 const entry = {
   key: "render",
   value: function render() {
-    const self = this;
-    const props = this.props;
-    const _in = props.in;
-    let str = "SourceGraphic";
-    if (undefined !== _in) {
-      str = _in;
-    }
-    const obj = { children: null };
-    ({ dx, dy, result } = props);
-    items = [timestampProducer(FeDropShadow(8051), { in: str, stdDeviation: props.stdDeviation }), timestampProducer(FeDropShadow(8053), { dx, dy, result: "offsetblur" }), timestampProducer(FeDropShadow(8055), { floodColor: self.props.floodColor, floodOpacity: self.props.floodOpacity }), timestampProducer(FeDropShadow(8044), { in2: "offsetblur", operator: "in" }), ];
-    const obj3 = { result, children: null };
-    const items1 = [timestampProducer(FeDropShadow(8059), {}), timestampProducer(FeDropShadow(8059), { in: str })];
-    obj3.children = items1;
-    items[4] = metroImportDefault(FeDropShadow(8057), obj3);
-    obj.children = items;
-    return metroImportDefault(noop.Fragment, obj);
+    const result = FeConvolveMatrix(8021).warnUnimplementedFilter();
+    return null;
   }
 };
-let items = [entry];
-const importDefaultResultResult = _createClass(FeDropShadow, items);
-importDefaultResultResult.displayName = "FeDropShadow";
+const items = [entry];
+const importDefaultResultResult = _createClass(FeConvolveMatrix, items);
+importDefaultResultResult.displayName = "FeConvolveMatrix";
 const merged = Object.assign(importDefaultResultResult.defaultPrimitiveProps);
 importDefaultResultResult.defaultProps = {};
 

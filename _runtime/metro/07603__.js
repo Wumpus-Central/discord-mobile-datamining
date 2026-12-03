@@ -1,37 +1,10 @@
 // === Module 7603: ? ===
 
 // Module 7603
-import get_ActivityIndicator from "module_17" /* 17 */;
+import _mod7605 from "module_7605" /* 7605 */;
 
-const TurboModuleRegistry = get_ActivityIndicator.TurboModuleRegistry;
-const enforcing = TurboModuleRegistry.getEnforcing("RNCClipboard");
-const RNCClipboard_TEXT_CHANGED = "RNCClipboard_TEXT_CHANGED";
-const nativeEventEmitter = new get_ActivityIndicator.NativeEventEmitter(enforcing);
-const listenerCount = nativeEventEmitter.listenerCount;
-let fn = listenerCount;
-if (listenerCount) {
-  const listenerCount2 = nativeEventEmitter.listenerCount;
-  fn = listenerCount2.bind(nativeEventEmitter);
-} else {
-  fn = (arg0) => nativeEventEmitter.listeners(arg0).length;
-}
+const require = globalThis.__r;
 
-export default enforcing;
-export (arg0) => {
-  if (0 === fn(RNCClipboard_TEXT_CHANGED)) {
-    enforcing.setListener();
-  }
-  const addListenerResult = nativeEventEmitter.addListener(RNCClipboard_TEXT_CHANGED, arg0);
-  addListenerResult._remove = addListenerResult.remove;
-  addListenerResult.remove = function() {
-    this._remove();
-    if (0 === fn(RNCClipboard_TEXT_CHANGED)) {
-      enforcing.removeListener();
-    }
-  };
-  return addListenerResult;
-}
-export () => {
-  nativeEventEmitter.removeAllListeners(RNCClipboard_TEXT_CHANGED);
-  enforcing.removeListener();
-}
+
+export const useClipboard = require("module_7604").useClipboard;
+export default _mod7605.Clipboard;

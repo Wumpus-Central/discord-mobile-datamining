@@ -1,11 +1,35 @@
 // === Module 7030: ? ===
 
 // Module 7030
-import noop from "module_19" /* 19 */;
+import _mod17 from "module_17" /* 17 */;
 
-const jsx = fn(21).jsx;
+const Platform = _mod17.Platform;
 
-export default function _default(simultaneousWith) {
-  const merged = Object.assign(simultaneousWith);
-  return jsx(importDefault(null != simultaneousWith.simultaneousWith || null != simultaneousWith.requireToFail || null != simultaneousWith.block ? 7031 : 7042), {});
-};
+export function getTVProps(focusable) {
+  if (Platform.isTV) {
+    let flag = focusable.focusable;
+    if (flag == null) {
+      flag = focusable.isTVSelectable;
+    }
+    if (flag == null) {
+      flag = true;
+    }
+    const obj2 = { isTVSelectable: flag };
+    let obj = obj2;
+  } else {
+    obj = {};
+  }
+  return obj;
+}
+export function applyRelationProp(arg0, arg1, arg2) {
+  if (arg2) {
+    const _Array = Array;
+    if (Array.isArray(arg2)) {
+      items = [];
+      HermesBuiltin.arraySpread(arg2, 0);
+      HermesBuiltin.apply(items, arg0);
+    } else {
+      tmp4(arg2);
+    }
+  }
+}

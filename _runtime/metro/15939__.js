@@ -1,14 +1,8 @@
 // === Module 15939: ? ===
 
 // Module 15939
-import _mod15912 from "module_15912" /* 15912 */;
+import _mod16008 from "module_16008" /* 16008 */;
+import module_15940 from "module_15940" /* 15940 */;
 
 
-export default (arg0) => {
-  if (_mod15912(arg0)) {
-    return arg0;
-  } else {
-    const tmp5 = new TypeError(String(arg0) + " is not an object");
-    throw tmp5;
-  }
-};
+export default _mod16008.Object.assign;
