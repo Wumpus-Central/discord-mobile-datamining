@@ -7,7 +7,7 @@ export default registerAsset.registerAsset({
   width: 24,
   height: 32,
   scales: [2, 3],
-  hash: "fd39dff26107c3d0c3bca7791b98ee2f",
-  name: "ic_file_small_webcode",
+  hash: "946d14ad474e6cea41d905e1dbadfd70",
+  name: "ic_file_small_sketch",
   type: "png",
 });

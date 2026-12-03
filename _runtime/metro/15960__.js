@@ -1,6 +1,14 @@
 // _runtime/metro/15960__.js
-import _mod15961 from "15961__.js";
-import _mod15968 from "15968__.js";
+import prop_mod from "15961__.js";
 
-export const URL = _mod15961;
-export const URLSearchParams = _mod15968;
+let prop = prop_mod;
+if (prop) {
+  const _Symbol = Symbol;
+  prop = !Symbol.sham;
+}
+if (prop) {
+  const _Symbol2 = Symbol;
+  prop = typeof Symbol.iterator === "symbol";
+}
+
+export default prop;

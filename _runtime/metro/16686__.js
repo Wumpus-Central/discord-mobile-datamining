@@ -3,11 +3,11 @@ import registerAsset from "01118__.js";
 
 export default registerAsset.registerAsset({
   __packager_asset: true,
-  httpServerLocation: "/assets/modules/virtual_currency/native/orb_wallet/svgs",
-  width: 56,
-  height: 37,
-  scales: [1],
-  hash: "377389c9144977b74c1cf1d53250b6ef",
-  name: "nitro_upsell_graphic",
-  type: "svg",
+  httpServerLocation: "/assets/images/consoles",
+  width: 84,
+  height: 46,
+  scales: [2, 3],
+  hash: "1dc3d638940bcdf9b267c8229f603041",
+  name: "xbox_upsell",
+  type: "png",
 });

@@ -3,11 +3,11 @@ import registerAsset from "01118__.js";
 
 export default registerAsset.registerAsset({
   __packager_asset: true,
-  httpServerLocation: "/assets/modules/virtual_currency/images/native",
-  width: 576,
-  height: 324,
-  scales: [1],
-  hash: "83d6f52e41f68a6a0f493020b6be93e9",
-  name: "hero-orbs",
+  httpServerLocation: "/assets/images/native/premium/guild_boosting/tier_icons/flower_star/dark",
+  width: 16,
+  height: 16,
+  scales: [2, 3],
+  hash: "90c1dc5d32c0284bd720743e9ec59702",
+  name: "tier_0_24px",
   type: "png",
 });

@@ -1,45 +1,28 @@
 // _runtime/metro/15944__.js
-import _mod15888 from "15888__.js";
-import _mod15913 from "15913__.js";
-import _mod15941 from "15941__.js";
 import _mod15945 from "15945__.js";
+import _mod15947 from "15947__.js";
+import text from "../15954_text.js";
+import _mod15965 from "15965__.js";
+import _mod15975 from "15975__.js";
+import _mod15977 from "15977__.js";
+import _mod15979 from "15979__.js";
+import _mod15980 from "15980__.js";
 
-export default (arg0, arg1, value, arg3) => {
-  let obj = arg3;
-  if (!arg3) {
-    obj = {};
-  }
-  let flag = obj.enumerable;
-  let name = arg1;
-  if (undefined !== obj.name) {
-    name = obj.name;
-  }
-  if (_mod15913(value)) {
-    _mod15945(value, name, obj);
-  }
-  if (obj.global) {
-    if (flag) {
-      arg0[arg1] = value;
+if (!_mod15945) {
+  getOwnPropertyDescriptor = function getOwnPropertyDescriptor(arg0, arg1) {
+    const tmp3 = _mod15947(arg0);
+    const tmp4 = text(arg1);
+    if (!_mod15977) {
+      if (_mod15965(tmp3, tmp4)) {
+        const tmpResult = _mod15979;
+        return tmpResult(!_mod15975(_mod15980.f, tmp3, tmp4), tmp3[tmp4]);
+      }
     } else {
-      _mod15888(arg1, value);
+      try {
+        return getOwnPropertyDescriptor(tmp3, tmp4);
+      } catch (err) {}
     }
-  } else {
-    try {
-      if (obj.unsafe) {
-        if (arg0[arg1]) {
-          flag = true;
-        }
-      } else {
-        delete tmp[tmp2];
-      }
-      if (flag) {
-        arg0[arg1] = value;
-      } else {
-        const obj2 = { value, enumerable: false, configurable: !obj.nonConfigurable, writable: !obj.nonWritable };
-        _mod15941.f(arg0, arg1, obj2);
-        const tmp3Result = _mod15941;
-      }
-    } catch (err) {}
-  }
-  return arg0;
-};
+  };
+}
+
+export const f = getOwnPropertyDescriptor;

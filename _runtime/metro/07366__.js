@@ -3,9 +3,11 @@ import registerAsset from "01118__.js";
 
 export default registerAsset.registerAsset({
   __packager_asset: true,
-  httpServerLocation: "/assets/modules/guild_onboarding/native/animations",
-  scales: [1],
-  hash: "a2c13af4842f96250b032b9ee6a721c3",
-  name: "landing",
-  type: "lottiejson",
+  httpServerLocation: "/assets/design/components/Icon/native/redesign/generated/images",
+  width: 24,
+  height: 24,
+  scales: [2, 3],
+  hash: "87455c29d9dd2f3e04ebd45e93b772ba",
+  name: "ListViewIcon",
+  type: "png",
 });

@@ -3,9 +3,9 @@ import registerAsset from "01118__.js";
 
 export default registerAsset.registerAsset({
   __packager_asset: true,
-  httpServerLocation: "/assets/.cache/intl/bW9kdWxlcw==",
+  httpServerLocation: "/assets/modules/user_settings/send_feedback",
   scales: [1],
-  hash: "d76687f6b245860bc0ea13051f30ad62",
-  name: "cs.messages.d76687f6b245860bc0ea13051f30ad62.compiled.messages",
+  hash: "fbec9fdbd35082e7a6b1005d1ca0417b",
+  name: "SendFeedback.compiled.messages",
   type: "jsona",
 });

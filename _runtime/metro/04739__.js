@@ -3,9 +3,9 @@ import registerAsset from "01118__.js";
 
 export default registerAsset.registerAsset({
   __packager_asset: true,
-  httpServerLocation: "/assets/.cache/intl/bW9kdWxlcy9oZXhhZ29uX2NhbXBhaWdu",
+  httpServerLocation: "/assets/modules/premium/promotions/third_party/voicemod",
   scales: [1],
-  hash: "fcbd85cd01a8feaebf53da2cf812e4c3",
-  name: "cs.messages.fcbd85cd01a8feaebf53da2cf812e4c3.compiled.messages",
+  hash: "0847665ebb4c7a8ea57a089e5a9dcec8",
+  name: "Voicemod.compiled.messages",
   type: "jsona",
 });

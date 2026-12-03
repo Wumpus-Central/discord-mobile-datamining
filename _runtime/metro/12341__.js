@@ -3,11 +3,11 @@ import registerAsset from "01118__.js";
 
 export default registerAsset.registerAsset({
   __packager_asset: true,
-  httpServerLocation: "/assets/modules/parent_tools/images",
-  width: 240,
-  height: 150,
+  httpServerLocation: "/assets/design/components/Icon/native/redesign/generated/images",
+  width: 24,
+  height: 24,
   scales: [2, 3],
-  hash: "c2eb0116929382e00b3bb673c7aef843",
-  name: "family_center_activity_checklist_image",
+  hash: "538100cf5ed1ed88cced15fcffad07fd",
+  name: "PiggyBankIcon",
   type: "png",
 });

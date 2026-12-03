@@ -7,7 +7,7 @@ export default registerAsset.registerAsset({
   width: 24,
   height: 24,
   scales: [2, 3],
-  hash: "2a494bf31a8fce454d9a34e7b4733430",
-  name: "OrbsIcon",
+  hash: "0272dced0f6c0fbc37cda949ecb8a378",
+  name: "DiceIcon",
   type: "png",
 });

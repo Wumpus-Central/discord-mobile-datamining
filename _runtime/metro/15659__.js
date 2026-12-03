@@ -1,19 +1,13 @@
 // _runtime/metro/15659__.js
-import _mod15660 from "15660__.js";
+import registerAsset from "01118__.js";
 
-export default (arg0, arg1) => {
-  if (arg0 instanceof _mod15660) {
-    return arg0;
-  } else {
-    try {
-      const tmp8 = new _mod15660(arg0, arg1);
-      return tmp8;
-    } catch (tmp10) {
-      if (tmp) {
-        throw tmp10;
-      } else {
-        return null;
-      }
-    }
-  }
-};
+export default registerAsset.registerAsset({
+  __packager_asset: true,
+  httpServerLocation: "/assets/design/components/Icon/native/redesign/generated/images",
+  width: 24,
+  height: 24,
+  scales: [2, 3],
+  hash: "3d5f9f8f212b24a0f18f5afb706f5f80",
+  name: "UserClockIcon",
+  type: "png",
+});

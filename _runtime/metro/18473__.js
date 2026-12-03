@@ -1,13 +1,26 @@
 // _runtime/metro/18473__.js
-import registerAsset from "01118__.js";
+import _typeof_mod from "18310__.js";
+import requiredArgs_mod from "../18311_requiredArgs.js";
 
-export default registerAsset.registerAsset({
-  __packager_asset: true,
-  httpServerLocation: "/assets/images/native/icons",
-  width: 24,
-  height: 24,
-  scales: [2, 3],
-  hash: "4a70f7aa7e8a3ecde1dcede1f7baaaa2",
-  name: "ic_send",
-  type: "png",
-});
+let _typeof = _typeof_mod;
+if (!_typeof) {
+  const obj = { default: _typeof };
+  let tmp3 = obj;
+} else {
+  tmp3 = _typeof;
+}
+_typeof = tmp3;
+let requiredArgs = requiredArgs_mod;
+if (!requiredArgs) {
+  const obj2 = { default: requiredArgs };
+  let tmp5 = obj2;
+} else {
+  tmp5 = requiredArgs;
+}
+requiredArgs = tmp5;
+
+export default function isFirstDayOfMonth(arg0) {
+  requiredArgs.default(1, arguments);
+  return 1 === _typeof.default(arg0).getDate();
+};
+export default exports.default;

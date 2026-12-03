@@ -1,18 +1,53 @@
 // _runtime/metro/05589__.js
-import PATTERN_CHARS_mod from "../05590_PATTERN_CHARS.js";
+import _mod19 from "00019__.js";
+import _modDef5586 from "05586__.js";
 
-const obj = { success: null, error: null, warning: null, heartbeat: null, tripleClick: null, notification: null };
-let PATTERN_CHARS = PATTERN_CHARS_mod;
-obj.success = PATTERN_CHARS.pattern("oO.O");
-let PATTERN_CHARS = PATTERN_CHARS_mod;
-obj.error = PATTERN_CHARS.pattern("OO.OO");
-let PATTERN_CHARS = PATTERN_CHARS_mod;
-obj.warning = PATTERN_CHARS.pattern("O.O");
-let PATTERN_CHARS = PATTERN_CHARS_mod;
-obj.heartbeat = PATTERN_CHARS.pattern("oO--oO");
-let PATTERN_CHARS = PATTERN_CHARS_mod;
-obj.tripleClick = PATTERN_CHARS.pattern("o.o.o");
-let PATTERN_CHARS = PATTERN_CHARS_mod;
-obj.notification = PATTERN_CHARS.pattern("o-O=o");
+const useMemo = _mod19.useMemo;
 
-export const Patterns = obj;
+export function useHaptics(enableVibrateFallback) {
+  closure_0 = enableVibrateFallback;
+  let prop;
+  if (enableVibrateFallback != null) {
+    prop = enableVibrateFallback.enableVibrateFallback;
+  }
+  let prop1;
+  if (enableVibrateFallback != null) {
+    prop1 = enableVibrateFallback.ignoreAndroidSystemSettings;
+  }
+  items = [prop, prop1];
+  return useMemo(
+    () => ({
+      trigger(arg0, arg1) {
+        const merged = Object.assign(enableVibrateFallback);
+        const merged1 = Object.assign(arg1);
+        _modDef5586.trigger(arg0, {});
+      },
+      triggerPattern(arg0, arg1) {
+        const merged = Object.assign(enableVibrateFallback);
+        const merged1 = Object.assign(arg1);
+        _modDef5586.triggerPattern(arg0, {});
+      },
+      stop() {
+        closure_1_1(5586).stop();
+      },
+      isSupported() {
+        return closure_1_1(5586).isSupported();
+      },
+      playHaptic(arg0, arg1, arg2) {
+        const merged = Object.assign(enableVibrateFallback);
+        const merged1 = Object.assign(arg2);
+        return closure_0(5590).playHaptic(arg0, arg1, {});
+      },
+      impact(arg0, arg1, arg2) {
+        const merged = Object.assign(enableVibrateFallback);
+        const merged1 = Object.assign(arg2);
+        _modDef5586.impact(arg0, arg1, {});
+      },
+      setEnabled: _modDef5586.setEnabled,
+      isEnabled: _modDef5586.isEnabled,
+      getSystemHapticStatus: _modDef5586.getSystemHapticStatus,
+      playAHAP: _modDef5586.playAHAP,
+    }),
+    items,
+  );
+}

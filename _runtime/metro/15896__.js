@@ -1,7 +1,19 @@
 // _runtime/metro/15896__.js
-import _mod15894 from "15894__.js";
+import _mod15886 from "15886__.js";
+import BestAvailableLocale from "../15889_BestAvailableLocale.js";
 
-let closure_0 = _mod15894({}.toString);
-let closure_1 = _mod15894("".slice);
+require = arg1;
+const dependencyMap = arg6;
 
-export default (arg0) => closure_1(closure_0(arg0), 8, -1);
+export function LookupSupportedLocales(arg0, arg1) {
+  items = [];
+  for (let num = 0; num < arg1.length; num = num + 1) {
+    let str = arg1[num];
+    let replaced = str.replace(_mod15886.UNICODE_EXTENSION_SEQUENCE_REGEX, "");
+    let BestAvailableLocaleResult = BestAvailableLocale.BestAvailableLocale(arg0, replaced);
+    if (BestAvailableLocaleResult) {
+      let arr = items.push(BestAvailableLocaleResult);
+    }
+  }
+  return items;
+}

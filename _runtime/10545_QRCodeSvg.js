@@ -1,5 +1,5 @@
 // _runtime/10545_QRCodeSvg.js
-import inlineStyles from "08001_inlineStyles.js";
+import inlineStyles from "08005_inlineStyles.js";
 import emptyFunction from "metro/10542__.js";
 import noop_mod from "metro/00019__.js";
 

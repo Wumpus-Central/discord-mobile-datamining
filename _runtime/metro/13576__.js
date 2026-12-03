@@ -3,11 +3,11 @@ import registerAsset from "01118__.js";
 
 export default registerAsset.registerAsset({
   __packager_asset: true,
-  httpServerLocation: "/assets/modules/forums/native/images",
-  width: 120,
-  height: 80,
+  httpServerLocation: "/assets/images/native/icons",
+  width: 24,
+  height: 24,
   scales: [2, 3],
-  hash: "78be237a71ac693684ba99bcd912e5ac",
-  name: "img_forum_empty_state_dark",
+  hash: "eec9a2ec4dcc06384027a08d15add7ac",
+  name: "ic_add_24px",
   type: "png",
 });

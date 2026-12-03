@@ -3,9 +3,9 @@ import registerAsset from "01118__.js";
 
 export default registerAsset.registerAsset({
   __packager_asset: true,
-  httpServerLocation: "/assets/modules/premium/nitro_sounds",
+  httpServerLocation: "/assets/.cache/intl/bW9kdWxlcy9wcmVtaXVtL25pdHJvX3NvdW5kcw==",
   scales: [1],
-  hash: "e0b38d6b27fba6043f00d2c057c7ee4e",
-  name: "NitroSounds.compiled.messages",
+  hash: "7589756d075a5d62b6cd4911a18a4701",
+  name: "vi.messages.7589756d075a5d62b6cd4911a18a4701.compiled.messages",
   type: "jsona",
 });

@@ -1,4 +1,6 @@
 // _runtime/metro/07211__.js
-import BottomSheetBackdrop from "../07212_BottomSheetBackdrop.js";
+import _mod17 from "00017__.js";
 
-export const BottomSheetBackdrop = BottomSheetBackdrop.BottomSheetBackdrop;
+const StyleSheet = _mod17.StyleSheet;
+
+export const styles = StyleSheet.create({ container: {} });

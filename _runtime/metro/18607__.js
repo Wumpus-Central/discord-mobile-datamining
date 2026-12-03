@@ -1,13 +1,105 @@
 // _runtime/metro/18607__.js
-import registerAsset from "01118__.js";
+import subDays_mod from "../18546_subDays.js";
+import subMonths_mod from "../18608_subMonths.js";
+import requiredArgs_mod from "../18311_requiredArgs.js";
+import module_18309_mod from "18309__.js";
 
-export default registerAsset.registerAsset({
-  __packager_asset: true,
-  httpServerLocation: "/assets/modules/guild_onboarding_home/images",
-  width: 223,
-  height: 145.5,
-  scales: [2, 3],
-  hash: "fa8d8980f41bbcb7aeb9d5dc519482cb",
-  name: "mobile-empty-state",
-  type: "png",
-});
+function _typeof(arg0) {
+  if (typeof Symbol === "function") {
+    let _Symbol = Symbol;
+    if (typeof Symbol.iterator === "symbol") {
+      _typeof = function _typeof(arg0) {
+        return typeof arg0;
+      };
+    }
+    return _typeof(arg0);
+  }
+  _typeof = function _typeof(arg0) {
+    if (arg0) {
+      const _Symbol = Symbol;
+      if (typeof Symbol === "function") {
+        const _Symbol3 = Symbol;
+        if (arg0.constructor === Symbol) {
+          const _Symbol2 = Symbol;
+          let str = "symbol";
+        }
+        return str;
+      }
+    }
+    str = typeof arg0;
+  };
+}
+let subDays = subDays_mod;
+if (!subDays) {
+  const obj = { default: subDays };
+  let tmp3 = obj;
+} else {
+  tmp3 = subDays;
+}
+subDays = tmp3;
+let subMonths = subMonths_mod;
+if (!subMonths) {
+  const obj2 = { default: subMonths };
+  let tmp5 = obj2;
+} else {
+  tmp5 = subMonths;
+}
+subMonths = tmp5;
+let requiredArgs = requiredArgs_mod;
+if (!requiredArgs) {
+  const obj3 = { default: requiredArgs };
+  let tmp7 = obj3;
+} else {
+  tmp7 = requiredArgs;
+}
+requiredArgs = tmp7;
+let module_18309 = module_18309_mod;
+if (!module_18309) {
+  const obj4 = { default: module_18309 };
+  let tmp9 = obj4;
+} else {
+  tmp9 = module_18309;
+}
+module_18309 = tmp9;
+
+export default function sub(arg0, years) {
+  requiredArgs.default(2, arguments);
+  if (years) {
+    if ("object" === _typeof(years)) {
+      let num = 0;
+      if (years.years) {
+        num = module_18309.default(years.years);
+      }
+      let num2 = 0;
+      if (years.months) {
+        num2 = module_18309.default(years.months);
+      }
+      let num3 = 0;
+      if (years.weeks) {
+        num3 = module_18309.default(years.weeks);
+      }
+      let num4 = 0;
+      if (years.days) {
+        num4 = module_18309.default(years.days);
+      }
+      let num5 = 0;
+      if (years.hours) {
+        num5 = module_18309.default(years.hours);
+      }
+      let num6 = 0;
+      if (years.minutes) {
+        num6 = module_18309.default(years.minutes);
+      }
+      let num7 = 0;
+      if (years.seconds) {
+        num7 = module_18309.default(years.seconds);
+      }
+      const _Date = Date;
+      const sum = num7 + 60 * (num6 + 60 * num5);
+      const date = new Date(subDays.default(subMonths.default(arg0, num2 + 12 * num), num4 + 7 * num3).getTime() - 1000 * sum);
+      return date;
+    }
+  }
+  return new Date(NaN);
+};
+export default exports.default;

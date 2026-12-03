@@ -3,9 +3,9 @@ import registerAsset from "01118__.js";
 
 export default registerAsset.registerAsset({
   __packager_asset: true,
-  httpServerLocation: "/assets/modules/native_surveys",
+  httpServerLocation: "/assets/.cache/intl/bW9kdWxlcy9uYXRpdmVfc3VydmV5cw==",
   scales: [1],
-  hash: "48c4eef5191a69527efe8e7b2fca2f37",
-  name: "NativeSurvey.compiled.messages",
+  hash: "abe6d020dff566bfd06fb838ac77d05c",
+  name: "vi.messages.abe6d020dff566bfd06fb838ac77d05c.compiled.messages",
   type: "jsona",
 });

@@ -1,15 +1,8 @@
 // _runtime/metro/06910__.js
 import _mod19 from "00019__.js";
-import BottomSheetContext from "../06906_BottomSheetContext.js";
 
-const useContext = _mod19.useContext;
+const createContext = _mod19.createContext;
+const context = createContext(null);
 
-export function useBottomSheetModalInternal(arg0) {
-  const tmp = useContext(BottomSheetContext.BottomSheetModalInternalContext);
-  if (true !== arg0) {
-    if (null === tmp) {
-      throw "'BottomSheetModalInternalContext' cannot be null!";
-    }
-  }
-  return tmp;
-}
+export const BottomSheetGestureHandlersContext = context;
+export const BottomSheetDraggableContext = createContext(null);

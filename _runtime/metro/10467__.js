@@ -1,5 +1,5 @@
 // _runtime/metro/10467__.js
-import Link from "../01504_Link.js";
+import Link from "../01505_Link.js";
 import _slicedToArray from "00032__.js";
 import noop from "00019__.js";
 
@@ -123,18 +123,18 @@ function SceneView(arg0) {
   if (0 === index) {
     str = "card";
   }
-  let obj = num6(1504);
+  let obj = num6(1505);
   const tmp2 = undefined === fullScreenGestureShadowEnabled || fullScreenGestureShadowEnabled;
   const tmp3 = undefined !== sheetGrabberVisible && sheetGrabberVisible;
   const tmp4 = undefined === sheetExpandsWhenScrolledToEdge || sheetExpandsWhenScrolledToEdge;
   const tmp5 = undefined !== sheetShouldOverflowTopInset && sheetShouldOverflowTopInset;
   const tmp6 = undefined === sheetResizeAnimationEnabled || sheetResizeAnimationEnabled;
-  safeAreaInsets = num6(1634).useSafeAreaInsets();
-  const context = noop.useContext(num6(6791).HeaderShownContext);
-  let num5 = noop.useContext(num6(6791).HeaderHeightContext);
-  const context1 = noop.useContext(num6(6791).HeaderBackContext);
-  const obj2 = num6(1634);
-  const frameSize = num6(6791).useFrameSize((width) => width.width > width.height);
+  safeAreaInsets = num6(1635).useSafeAreaInsets();
+  const context = noop.useContext(num6(6794).HeaderShownContext);
+  let num5 = noop.useContext(num6(6794).HeaderHeightContext);
+  const context1 = noop.useContext(num6(6794).HeaderBackContext);
+  const obj2 = num6(1635);
+  const frameSize = num6(6794).useFrameSize((width) => width.width > width.height);
   num6 = 0;
   if (!context) {
     let top;
@@ -146,18 +146,18 @@ function SceneView(arg0) {
       num6 = safeAreaInsets.top;
     }
   }
-  const obj4 = num6(6791);
-  const frameSize1 = num6(6791).useFrameSize((arg0) => 56 + num6);
-  const tmp8Result = num6(6791);
+  const obj4 = num6(6794);
+  const frameSize1 = num6(6794).useFrameSize((arg0) => 56 + num6);
+  const tmp8Result = num6(6794);
   let num7 = 2;
-  const tmp8Result5 = num6(1504);
+  const tmp8Result5 = num6(1505);
   [tmp17, tmp18] = noop.useState(frameSize1);
   dependencyMap = tmp18;
   const tmp16 = _slicedToArray(noop.useState(frameSize1), 2);
   const callback = obj3.useCallback(num6(10468).debounce(tmp18, 100), []);
-  let tmp21 = "usesNewAndroidHeaderHeightImplementation" in tmp8(5598).compatibilityFlags;
+  let tmp21 = "usesNewAndroidHeaderHeightImplementation" in tmp8(5600).compatibilityFlags;
   if (tmp21) {
-    tmp21 = true === tmp8(5598).compatibilityFlags.usesNewAndroidHeaderHeightImplementation;
+    tmp21 = true === tmp8(5600).compatibilityFlags.usesNewAndroidHeaderHeightImplementation;
   }
   _slicedToArray = 0;
   let num8 = 0;
@@ -183,8 +183,8 @@ function SceneView(arg0) {
   }
   set = tmp27;
   if (previousDescriptor) {
-    title = tmp8(6791).getHeaderTitle(previousDescriptor.options, previousDescriptor.route.name);
-    const tmp8Result7 = tmp8(6791);
+    title = tmp8(6794).getHeaderTitle(previousDescriptor.options, previousDescriptor.route.name);
+    const tmp8Result7 = tmp8(6794);
   } else if (context1 != null) {
     title = context1.title;
   }
@@ -462,13 +462,13 @@ function SceneView(arg0) {
   }
   const obj20 = { value: tmp47, children: null };
   const tmp8Result8 = num6(10469);
-  obj20.children = closure_10(num6(6791).HeaderBackContext.Provider, { value: memo1, children: descriptor.render() });
-  items5[2] = closure_10(num6(6791).HeaderShownContext.Provider, obj20);
+  obj20.children = closure_10(num6(6794).HeaderBackContext.Provider, { value: memo1, children: descriptor.render() });
+  items5[2] = closure_10(num6(6794).HeaderShownContext.Provider, obj20);
   obj13.children = items5;
-  obj12.children = closure_11(num6(6791).HeaderHeightContext.Provider, obj13);
+  obj12.children = closure_11(num6(6794).HeaderHeightContext.Provider, obj13);
   obj10.children = closure_10(num6(10471).AnimatedHeaderHeightContext.Provider, obj12);
-  obj9.children = closure_10(num6(5598).ScreenStackItem, obj10);
-  return closure_10(num6(1504).NavigationProvider, obj9);
+  obj9.children = closure_10(num6(5600).ScreenStackItem, obj10);
+  return closure_10(num6(1505).NavigationProvider, obj9);
 }
 const styles = StyleSheet.create({
   container: { flex: 1 },
@@ -612,5 +612,5 @@ export function NativeStackView(state) {
     );
   });
   obj4.children = closure_10(require("enableScreens").ScreenStack, obj5);
-  return closure_10(require("06791__.js").SafeAreaProviderCompat, obj4);
+  return closure_10(require("06794__.js").SafeAreaProviderCompat, obj4);
 }

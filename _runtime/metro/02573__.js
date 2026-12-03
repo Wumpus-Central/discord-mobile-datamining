@@ -3,9 +3,9 @@ import registerAsset from "01118__.js";
 
 export default registerAsset.registerAsset({
   __packager_asset: true,
-  httpServerLocation: "/assets/modules/gift_cards/messages",
+  httpServerLocation: "/assets/.cache/intl/bW9kdWxlcy9naWZ0X2NhcmRzL21lc3NhZ2Vz",
   scales: [1],
-  hash: "9432328417014236176ba16391c52922",
-  name: "GiftCards.compiled.messages",
+  hash: "f9605ebd8163dbc107f8b3c421085412",
+  name: "zh-TW.messages.f9605ebd8163dbc107f8b3c421085412.compiled.messages",
   type: "jsona",
 });

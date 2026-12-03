@@ -1,4 +1,10 @@
 // _runtime/metro/06919__.js
-import _mod17 from "00017__.js";
+function print() {
 
-export const findNodeHandle = _mod17.findNodeHandle;
+}
+const frozen = Object.freeze(print);
+
+export { print };
+export (arg0) => {
+  console.warn("[BottomSheet] could not enable logging on production!");
+}

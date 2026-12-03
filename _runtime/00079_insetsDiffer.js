@@ -1,5 +1,5 @@
 // _runtime/00079_insetsDiffer.js
-let closure_0 = { top: "color", left: "data", right: "color", bottom: "Boolean" };
+let closure_0 = { top: "t", left: "Symbol", right: "constructor", bottom: "mode" };
 
 export default function insetsDiffer(arg0, arg1) {
   let rect = arg0;

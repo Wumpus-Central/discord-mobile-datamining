@@ -3,11 +3,11 @@ import registerAsset from "01118__.js";
 
 export default registerAsset.registerAsset({
   __packager_asset: true,
-  httpServerLocation: "/assets/modules/quests/images",
-  width: 608,
-  height: 608,
+  httpServerLocation: "/assets/images/native/gifting",
+  width: 120,
+  height: 124.5,
   scales: [2, 3],
-  hash: "6936c050862daceed7175a327466cd4a",
-  name: "quests_embed_mobile_missing",
+  hash: "e47b48a44f8c0dbf28b5b3eee1a3189c",
+  name: "wumpus_cup_premium120",
   type: "png",
 });

@@ -3,9 +3,9 @@ import registerAsset from "01118__.js";
 
 export default registerAsset.registerAsset({
   __packager_asset: true,
-  httpServerLocation: "/assets/modules/slayer_storefront/intl",
+  httpServerLocation: "/assets/.cache/intl/bW9kdWxlcy9zbGF5ZXJfc3RvcmVmcm9udC9pbnRs",
   scales: [1],
-  hash: "10960215f0e34be09c00b9747b613992",
-  name: "BlackFridayGameExitPromo.compiled.messages",
+  hash: "7e9edbaf44b537b6c9de37bbd9237989",
+  name: "vi.messages.7e9edbaf44b537b6c9de37bbd9237989.compiled.messages",
   type: "jsona",
 });

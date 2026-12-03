@@ -1,8 +1,8 @@
 // _runtime/10316_PaginationItem.js
-import _mod1656 from "metro/01656__.js";
+import _mod1657 from "metro/01657__.js";
 import noop from "metro/00019__.js";
 
-const _modDef1656 = _mod1656;
+const _modDef1657 = _mod1657;
 
 require = fn;
 get_ActivityIndicator = fn(17);
@@ -34,7 +34,7 @@ export (arg0) => {
   if (!size) {
     size = 10;
   }
-  items = [_undefined, horizontal, size, num, index, animValue, count, _mod1656.interpolate, _mod1656.Extrapolation];
+  items = [_undefined, horizontal, size, num, index, animValue, count, _mod1657.interpolate, _mod1657.Extrapolation];
   c0 = undefined;
   c1 = undefined;
   c2 = undefined;
@@ -78,7 +78,7 @@ export (arg0) => {
   let items2 = [animValue, index, count, horizontal];
   const obj2 = { onPress, accessibilityLabel, accessibilityRole: "button", accessibilityHint: null, accessibilityState: null, children: null };
   let str = "";
-  const animatedStyle = _mod1656.useAnimatedStyle(pnpm_PaginationItemTsx1, items2);
+  const animatedStyle = _mod1657.useAnimatedStyle(pnpm_PaginationItemTsx1, items2);
   if (animValue.value !== index) {
     const _HermesInternal = HermesInternal;
     str = "Go to " + accessibilityLabel;
@@ -98,7 +98,7 @@ export (arg0) => {
   const obj4 = { style: null, children };
   const items5 = [{ backgroundColor: "black", flex: 1 }, animatedStyle, activeDotStyle];
   obj4.style = items5;
-  obj3.children = jsx(_modDef1656.View, { style: null, children });
+  obj3.children = jsx(_modDef1657.View, { style: null, children });
   obj2.children = <React4 style={null}>{null}</React4>;
   return <React3 onPress={onPress} accessibilityLabel={accessibilityLabel} accessibilityRole="button" accessibilityHint={null} accessibilityState={null}>{null}</React3>;
 }

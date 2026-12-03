@@ -1,13 +1,48 @@
 // _runtime/metro/18400__.js
-import registerAsset from "01118__.js";
+import _typeof_mod from "18310__.js";
+import startOfUTCISOWeek_mod from "../18401_startOfUTCISOWeek.js";
+import startOfUTCISOWeekYear_mod from "../18402_startOfUTCISOWeekYear.js";
+import requiredArgs_mod from "../18311_requiredArgs.js";
 
-export default registerAsset.registerAsset({
-  __packager_asset: true,
-  httpServerLocation: "/assets/modules/voice_panel/native/images",
-  width: 24,
-  height: 24,
-  scales: [2, 3, 4],
-  hash: "10d4fca455cecd708fd329431845cd33",
-  name: "deafen",
-  type: "png",
-});
+let _typeof = _typeof_mod;
+if (!_typeof) {
+  const obj = { default: _typeof };
+  let tmp3 = obj;
+} else {
+  tmp3 = _typeof;
+}
+_typeof = tmp3;
+let startOfUTCISOWeek = startOfUTCISOWeek_mod;
+if (!startOfUTCISOWeek) {
+  const obj2 = { default: startOfUTCISOWeek };
+  let tmp5 = obj2;
+} else {
+  tmp5 = startOfUTCISOWeek;
+}
+startOfUTCISOWeek = tmp5;
+let startOfUTCISOWeekYear = startOfUTCISOWeekYear_mod;
+if (!startOfUTCISOWeekYear) {
+  const obj3 = { default: startOfUTCISOWeekYear };
+  let tmp7 = obj3;
+} else {
+  tmp7 = startOfUTCISOWeekYear;
+}
+startOfUTCISOWeekYear = tmp7;
+let requiredArgs = requiredArgs_mod;
+if (!requiredArgs) {
+  const obj4 = { default: requiredArgs };
+  let tmp9 = obj4;
+} else {
+  tmp9 = requiredArgs;
+}
+requiredArgs = tmp9;
+let c4 = 604800000;
+
+export default function getUTCISOWeek(arg0) {
+  requiredArgs.default(1, arguments);
+  const defaultResult1 = _typeof.default(arg0);
+  const time = startOfUTCISOWeek.default(defaultResult1).getTime();
+  const defaultResult2 = startOfUTCISOWeek.default(defaultResult1);
+  return Math.round((time - startOfUTCISOWeekYear.default(defaultResult1).getTime()) / c4) + 1;
+};
+export default exports.default;

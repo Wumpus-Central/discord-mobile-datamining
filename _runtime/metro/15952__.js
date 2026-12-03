@@ -1,8 +1,11 @@
 // _runtime/metro/15952__.js
-import _mod15930 from "15930__.js";
-import _mod15931 from "15931__.js";
+import _mod15953 from "15953__.js";
 
-export default Object.keys ||
-  function keys(arg0) {
-    return _mod15931(arg0, _mod15930);
-  };
+export default (arg0) => {
+  if (_mod15953(arg0)) {
+    const tmp4 = new TypeError("Can't call method on " + arg0);
+    throw tmp4;
+  } else {
+    return arg0;
+  }
+};

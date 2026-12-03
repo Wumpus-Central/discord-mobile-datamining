@@ -1,33 +1,29 @@
 // _runtime/metro/07013__.js
-import _mod19 from "00019__.js";
+import ComposedGestureName from "../06988_ComposedGestureName.js";
+import resolveInternalConfigProps from "../06997_resolveInternalConfigProps.js";
+import _mod7014 from "07014__.js";
 
-let useMemo = _mod19.useMemo;
+require = arg1;
+const dependencyMap = arg6;
+function transformTapProps(shouldCancelWhenOutside) {
+  if (undefined === shouldCancelWhenOutside.shouldCancelWhenOutside) {
+    shouldCancelWhenOutside.shouldCancelWhenOutside = true;
+  }
+  return shouldCancelWhenOutside;
+}
+const items = [
+  ["maxDistance", "maxDist"],
+  ["maxDuration", "maxDurationMs"],
+  ["maxDelay", "maxDelayMs"],
+];
+const map = new Map(items);
+let closure_4 = {};
 
-export function useGestureEventHandler(arg0, memoizedGestureCallbacks, disableReanimated) {
-  closure_0 = arg0;
-  closure_1 = memoizedGestureCallbacks;
-  useMemo = disableReanimated;
-  const tmp = useMemo(() => ({ lastUpdateEvent: "isArray" }), []);
-  closure_3 = tmp;
-  items = [arg0, memoizedGestureCallbacks, , , ,];
-  ({
-    changeEventCalculator: arr[2],
-    dispatchesAnimatedEvents: arr[3],
-    fillInDefaultValues: arr[4],
-  } = disableReanimated);
-  items[5] = tmp;
-  return useMemo(
-    () => (arg0) => {
-      closure_0(closure_1[1]).eventHandler(
-        closure_1_0,
-        arg0,
-        memoizedGestureCallbacks,
-        disableReanimated.changeEventCalculator,
-        closure_1_3,
-        disableReanimated.dispatchesAnimatedEvents,
-        disableReanimated.fillInDefaultValues,
-      );
-    },
-    items,
-  );
+export function useTapGesture() {
+  let tmp = tmp82Result;
+  if (tmp82Result === undefined) {
+    tmp = closure_4;
+  }
+  const clonedAndRemappedConfig = resolveInternalConfigProps.useClonedAndRemappedConfig(tmp, map, transformTapProps);
+  return _mod7014.useGesture(ComposedGestureName.SingleGestureName.Tap, clonedAndRemappedConfig);
 }

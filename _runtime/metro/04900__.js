@@ -3,9 +3,9 @@ import registerAsset from "01118__.js";
 
 export default registerAsset.registerAsset({
   __packager_asset: true,
-  httpServerLocation: "/assets/modules/premium/announcement",
+  httpServerLocation: "/assets/.cache/intl/bW9kdWxlcw==",
   scales: [1],
-  hash: "b241ffc933956de5fcf8decaa99c4ce0",
-  name: "AnnouncementModal.compiled.messages",
+  hash: "de2c19c30f885928f4d075b6c7e857cb",
+  name: "zh-TW.messages.de2c19c30f885928f4d075b6c7e857cb.compiled.messages",
   type: "jsona",
 });

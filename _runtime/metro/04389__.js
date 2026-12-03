@@ -3,9 +3,9 @@ import registerAsset from "01118__.js";
 
 export default registerAsset.registerAsset({
   __packager_asset: true,
-  httpServerLocation: "/assets/.cache/intl/bW9kdWxlcy9jb25uZWN0ZWRfZGV2aWNlcw==",
+  httpServerLocation: "/assets/modules/custom_typing_indicator/intl",
   scales: [1],
-  hash: "8f03cee2e43404f1fdf0eed5e6742cf9",
-  name: "cs.messages.8f03cee2e43404f1fdf0eed5e6742cf9.compiled.messages",
+  hash: "688d23f426aa3cb750726eba47cfb6a1",
+  name: "CustomTypingIndicator.compiled.messages",
   type: "jsona",
 });

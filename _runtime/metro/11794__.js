@@ -3,11 +3,11 @@ import registerAsset from "01118__.js";
 
 export default registerAsset.registerAsset({
   __packager_asset: true,
-  httpServerLocation: "/assets/images/native/stream_feedback/dark-theme-desaturated",
-  width: 64,
-  height: 64,
+  httpServerLocation: "/assets/images/native/stream_feedback",
+  width: 72,
+  height: 72,
   scales: [2, 3],
-  hash: "8c873b9cb75ee33da36a337b20746c97",
-  name: "feedback-modal-sad-desaturated",
+  hash: "cc3d396b0ab1caeda3d3dea4855c5cb9",
+  name: "feedback-modal-sad",
   type: "png",
 });

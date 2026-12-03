@@ -3,11 +3,11 @@ import registerAsset from "01118__.js";
 
 export default registerAsset.registerAsset({
   __packager_asset: true,
-  httpServerLocation: "/assets/modules/video_calls/native/images",
-  width: 18,
-  height: 18,
+  httpServerLocation: "/assets/images/native/icons/voice_calls/light_theme",
+  width: 24,
+  height: 24,
   scales: [2, 3],
-  hash: "ade8732f10573e5215aa029a138cb853",
-  name: "watch",
+  hash: "f879d4980a2e6ef68873178eb4fe3d9c",
+  name: "voice_bar_deafen_on",
   type: "png",
 });

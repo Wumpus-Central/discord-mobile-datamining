@@ -1,13 +1,7 @@
 // _runtime/metro/15755__.js
-import registerAsset from "01118__.js";
+import _mod15744 from "15744__.js";
 
-export default registerAsset.registerAsset({
-  __packager_asset: true,
-  httpServerLocation: "/assets/images/native/status",
-  width: 16,
-  height: 16,
-  scales: [2, 3],
-  hash: "82f333ceda03bd515ab62e8f0d1ea043",
-  name: "StatusOnline",
-  type: "png",
-});
+export default (arg0, arg1, arg2) => {
+  const obj = new _mod15744(arg0, arg2);
+  return obj.intersects(new _mod15744(arg1, arg2), arg2);
+};

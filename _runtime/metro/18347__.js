@@ -1,13 +1,55 @@
 // _runtime/metro/18347__.js
-import registerAsset from "01118__.js";
+import requiredArgs_mod from "../18311_requiredArgs.js";
 
-export default registerAsset.registerAsset({
-  __packager_asset: true,
-  httpServerLocation: "/assets/design/components/Icon/native/redesign/generated/images",
-  width: 24,
-  height: 24,
-  scales: [2, 3],
-  hash: "7be3110b214c461d7e01ca61fbcd6cc0",
-  name: "ThemeGrayIcon",
-  type: "png",
-});
+function _typeof(arg0) {
+  if (typeof Symbol === "function") {
+    let _Symbol = Symbol;
+    if (typeof Symbol.iterator === "symbol") {
+      _typeof = function _typeof(arg0) {
+        return typeof arg0;
+      };
+    }
+    return _typeof(arg0);
+  }
+  _typeof = function _typeof(arg0) {
+    if (arg0) {
+      const _Symbol = Symbol;
+      if (typeof Symbol === "function") {
+        const _Symbol3 = Symbol;
+        if (arg0.constructor === Symbol) {
+          const _Symbol2 = Symbol;
+          let str = "symbol";
+        }
+        return str;
+      }
+    }
+    str = typeof arg0;
+  };
+}
+let requiredArgs = requiredArgs_mod;
+if (!requiredArgs) {
+  const obj = { default: requiredArgs };
+  let tmp3 = obj;
+} else {
+  tmp3 = requiredArgs;
+}
+requiredArgs = tmp3;
+
+export default function isDate(arg0) {
+  requiredArgs.default(1, arguments);
+  let tmp2 = arg0 instanceof Date;
+  if (!tmp2) {
+    const tmp4 = "object" === _typeof(arg0);
+    if (!tmp4) {
+      tmp2 = tmp4;
+    } else {
+      const _Object = Object;
+      let str2 = Object.prototype.toString;
+      const call = str2.call;
+      str2 = "[object Date]";
+      const tmp5 = typeof call === "unknown" ? str2() : call(arg0);
+    }
+  }
+  return tmp2;
+};
+export default exports.default;
