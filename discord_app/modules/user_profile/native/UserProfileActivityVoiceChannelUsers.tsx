@@ -12,8 +12,8 @@ function UserRow(user) {
   user = user.user;
   const channel = user.channel;
   ({ onPress, start, end } = user);
-  const avatarDecoration = user(6945).useAvatarDecoration(user, channel.guild_id);
-  const obj = user(6945);
+  const avatarDecoration = user(9827).useAvatarDecoration(user, channel.guild_id);
+  const obj = user(9827);
   items = [PresenceStore];
   const stateFromStoresObject = user(504).useStateFromStoresObject(items, () => ({
     status: PresenceStore.getStatus(user.id),
@@ -36,7 +36,7 @@ function UserRow(user) {
   });
   obj3.start = start;
   obj3.end = end;
-  return jsx(user(6145).TableRow, { onPress, label: null, icon: null, start: null, end: null });
+  return jsx(user(6756).TableRow, { onPress, label: null, icon: null, start: null, end: null });
 }
 const jsx = fn(21).jsx;
 const size = fn(2);

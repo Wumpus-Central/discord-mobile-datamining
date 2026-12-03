@@ -2,8 +2,8 @@
 import util from "../../intl/index.native.tsx";
 import PerceptualVolumeUtils from "../../utils/PerceptualVolumeUtils.tsx";
 import VoiceNormalIcon from "../../design/components/Icon/native/redesign/generated/VoiceNormalIcon.tsx";
-import Slider from "../../design/components/Slider/native/Slider.native.tsx";
 import VoiceXIcon from "../../design/components/Icon/native/redesign/generated/VoiceXIcon.tsx";
+import Slider from "../../design/components/Slider/native/Slider.native.tsx";
 import noop from "../../../_runtime/metro/00019__.js";
 
 require = fn;
@@ -11,7 +11,7 @@ function formatVolume(arg0) {
   return "" + Math.round(arg0) + "%";
 }
 const View = fn(17).View;
-let closure_3 = fn(5856).MAX_EMBEDDED_VOLUME_PERCEPTUAL;
+let closure_3 = fn(5363).MAX_EMBEDDED_VOLUME_PERCEPTUAL;
 const jsx = fn(21).jsx;
 const size = fn(2);
 const result = size.fileFinishedImporting("components_native/common/VolumeSlider.tsx");

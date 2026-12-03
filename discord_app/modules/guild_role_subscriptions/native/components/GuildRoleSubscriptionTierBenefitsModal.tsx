@@ -4,8 +4,8 @@ import nativeDefault from "../../../../../discord_common/js/packages/tokens/nati
 import util from "../../../../intl/index.native.tsx";
 import AvatarUtilsDefault from "../../../../utils/AvatarUtils.tsx";
 import FastImageDefault from "../../../../components_native/common/FastImage.tsx";
-import TableRowGroup from "../../../../design/components/TableRow/native/TableRowGroup.native.tsx";
 import TableRow from "../../../../design/components/TableRow/native/TableRow.native.tsx";
+import TableRowGroup from "../../../../design/components/TableRow/native/TableRowGroup.native.tsx";
 import CirclePlusIcon from "../../../../design/components/Icon/native/redesign/generated/CirclePlusIcon.tsx";
 import GuildRoleSubscriptionListingEditStateUtilsAll from "../../edit_state/GuildRoleSubscriptionListingEditStateUtils.tsx";
 import useRoleSubscriptionFormatDefault from "../../useRoleSubscriptionFormat.tsx";
@@ -16,7 +16,7 @@ import GuildRoleSubscriptionsModalActionCreatorsAll from "../../GuildRoleSubscri
 import _slicedToArray from "../../../../../_runtime/metro/00032__.js";
 import noop from "../../../../../_runtime/metro/00019__.js";
 
-const AllChannelsSwitchDefault = tmp10(20315);
+const AllChannelsSwitchDefault = tmp10(20496);
 require = fn;
 function AddBenefitRow(disabled) {
   let flag = disabled.disabled;
@@ -52,7 +52,7 @@ function ListFooterSection(onChangeTrialInterval) {
   onChangeTrialInterval = onChangeTrialInterval.onChangeTrialInterval;
   let options;
   ({ interval, trialActiveUserLimit, onChangeTrialActiveUserLimit } = onChangeTrialInterval);
-  const tmp4 = options(16856)(interval);
+  const tmp4 = options(17024)(interval);
   options = tmp4.options;
   const selectedOption = tmp4.selectedOption;
   items = [onChangeTrialInterval, options];
@@ -66,7 +66,7 @@ function ListFooterSection(onChangeTrialInterval) {
     onChangeTrialInterval(value);
   }, items);
   const tmp = closure_14();
-  const roleSubscriptionSettingsDisabled = onChangeTrialInterval(20282).useRoleSubscriptionSettingsDisabled();
+  const roleSubscriptionSettingsDisabled = onChangeTrialInterval(20463).useRoleSubscriptionSettingsDisabled();
   let tmp9 = !tmp6;
   if (null != selectedOption) {
     tmp9 = roleSubscriptionSettingsDisabled;
@@ -83,9 +83,9 @@ function ListFooterSection(onChangeTrialInterval) {
   obj4.value = null != selectedOption;
   obj4.onValueChange = callback;
   obj4.disabled = roleSubscriptionSettingsDisabled;
-  const items1 = [closure_12(onChangeTrialInterval(7550).TableSwitchRow, obj4), closure_12(options(20302), { interval: selectedOption, onChange: onChangeTrialInterval, trialIntervalOptions: options, disabled: tmp9 }), closure_12(options(20303), { activeTrialUserlimit: trialActiveUserLimit, onChange: onChangeTrialActiveUserLimit, disabled: tmp9 })];
+  const items1 = [closure_12(onChangeTrialInterval(7610).TableSwitchRow, obj4), closure_12(options(20483), { interval: selectedOption, onChange: onChangeTrialInterval, trialIntervalOptions: options, disabled: tmp9 }), closure_12(options(20484), { activeTrialUserlimit: trialActiveUserLimit, onChange: onChangeTrialActiveUserLimit, disabled: tmp9 })];
   obj3.children = items1;
-  obj2.children = closure_13(onChangeTrialInterval(6141).TableRowGroup, obj3);
+  obj2.children = closure_13(onChangeTrialInterval(6847).TableRowGroup, obj3);
   return closure_12(closure_7, obj2);
 }
 function Content(arg0) {
@@ -215,9 +215,9 @@ function Content(arg0) {
                 onDelete() {
                   ref_type = closure_1;
                   if (ref_type.ref_type === constants.CHANNEL) {
-                    closure_2_8((arr) => arr.filter(/* F143447 */ function() { ... }));
+                    closure_2_8((arr) => arr.filter(/* F144278 */ function() { ... }));
                   } else {
-                    closure_2_10((arr) => arr.filter(/* F143448 */ function() { ... }));
+                    closure_2_10((arr) => arr.filter(/* F144279 */ function() { ... }));
                   }
                 },
                 onSave(ref_type) {
@@ -239,7 +239,7 @@ function Content(arg0) {
             },
           disabled: roleSubscriptionSettingsDisabled
         };
-        tmp3Result = closure_12(closure_1(20314), obj);
+        tmp3Result = closure_12(closure_1(20495), obj);
       }
       return tmp3Result;
     },
@@ -320,13 +320,13 @@ class GuildRoleSubscriptionTierBenefitsTab {
 }
 get_ActivityIndicator = fn(17);
 ({ SectionList: closure_6, View: metroImportDefault } = get_ActivityIndicator);
-let AllChannelAccessOptions = fn(16852).AllChannelAccessOptions;
-const useGroupIsFullGateState = fn(20286).useGroupIsFullGateState;
-const GuildRoleSubscriptionsConstants = fn(16831);
+let AllChannelAccessOptions = fn(17020).AllChannelAccessOptions;
+const useGroupIsFullGateState = fn(20467).useGroupIsFullGateState;
+const GuildRoleSubscriptionsConstants = fn(16999);
 ({ GuildRoleSubscriptionBenefitTypes: closure_10, GuildRoleSubscriptionsTierScenes: closure_11 } = GuildRoleSubscriptionsConstants);
 const jsxProd = fn(21);
 ({ jsx: closure_12, jsxs: map1 } = jsxProd);
-const createStyles = fn(5044);
+const createStyles = fn(5151);
 let obj2 = { listContainer: { paddingHorizontal: nativeDefault.modules.mobile.TABLE_ROW_PADDING, paddingBottom: 16 }, sectionTitle: null, listFooterContainer: null, allChannelsSwitch: null, emojiImage: null, addBenefitRowAfterBenefits: null };
 let obj3 = { paddingHorizontal: nativeDefault.modules.mobile.TABLE_ROW_PADDING, paddingBottom: 16 };
 obj2.sectionTitle = { marginTop: nativeDefault.space.PX_24 };

@@ -46,7 +46,9 @@ let closure_6 = async function _trackVoiceFeedback() {
     voice_output_volume: settings.outputVolume,
     noise_cancellation_enabled: noiseCancellation,
     input_device_name: null,
+    input_device_hardware_id: null,
     output_device_name: null,
+    output_device_hardware_id: null,
     video_device_name: null,
     audio_subsystem: null,
     audio_layer: null,
@@ -58,10 +60,19 @@ let closure_6 = async function _trackVoiceFeedback() {
     const name = closure_132_10.name;
   }
   obj7.input_device_name = name;
+  if (closure_132_10 != null) {
+    const hardwareId = closure_132_10.hardwareId;
+  }
+  obj7.input_device_hardware_id = closure_133_0(closure_133_1[5])(hardwareId);
   if (closure_132_12 != null) {
     const name1 = closure_132_12.name;
   }
   obj7.output_device_name = name1;
+  closure_133_0(closure_133_1[5]);
+  if (closure_132_12 != null) {
+    const hardwareId1 = closure_132_12.hardwareId;
+  }
+  obj7.output_device_hardware_id = closure_133_0(closure_133_1[5])(hardwareId1);
   if (closure_132_14 != null) {
     const name2 = closure_132_14.name;
   }

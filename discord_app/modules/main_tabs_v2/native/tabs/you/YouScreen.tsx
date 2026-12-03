@@ -7,8 +7,8 @@ import utils_PlatformUtils from "../../../../../../discord_common/js/shared/util
 import RootNavigationRef from "../../../RootNavigationRef.native.tsx";
 import Pressables from "../../../../../design/void/Pressables/native/Pressables.tsx";
 import maybeFetchUserProfileDefault from "../../../../user_profile/maybeFetchUserProfile.tsx";
-import VisualEffectViewThemedDefault from "../../../../visual_effect_view/native/VisualEffectViewThemed.tsx";
 import YouBannerDecorations from "YouBannerDecorations.tsx";
+import VisualEffectViewThemedDefault from "../../../../visual_effect_view/native/VisualEffectViewThemed.tsx";
 import BackIconWithBadge from "../../shared_components/BackIconWithBadge.tsx";
 import _slicedToArray from "../../../../../../_runtime/metro/00032__.js";
 import noop from "../../../../../../_runtime/metro/00019__.js";
@@ -17,7 +17,7 @@ import LocaleStore from "../../../../user_settings/LocaleStore.tsx";
 import UserSettingSearchStore from "../../../../user_settings/UserSettingSearchStore.tsx";
 import GuildReadStateStore from "../../../../../stores/GuildReadStateStore.tsx";
 import UserStore from "../../../../../stores/UserStore.tsx";
-import module_1655_mod from "../../../../../../_runtime/metro/01655__.js";
+import module_1656_mod from "../../../../../../_runtime/metro/01656__.js";
 
 require = fn;
 function handleBackButtonPress() {
@@ -97,8 +97,8 @@ function UnconnectedYouScreen(isCard) {
   ({ theme, primaryColor, secondaryColor } = navigateToShop(tmp2[31])({ user, displayProfile: obj2 }));
   const tmp11 = navigateToShop(tmp2[31])({ user, displayProfile: obj2 });
   const tmp12 = navigateToShop(tmp2[32])();
-  const sharedValue = require("../../../../../../_runtime/metro/01655__.js").useSharedValue(0);
-  const obj3 = require("../../../../../../_runtime/metro/01655__.js");
+  const sharedValue = require("../../../../../../_runtime/metro/01656__.js").useSharedValue(0);
+  const obj3 = require("../../../../../../_runtime/metro/01656__.js");
   items = [closure_29, sharedValue];
   _require = undefined;
   [tmp14, tmp15] = items;
@@ -112,8 +112,8 @@ function UnconnectedYouScreen(isCard) {
   YouScreenTsx1.__closure = items1;
   YouScreenTsx1.__workletHash = 11467832296045;
   YouScreenTsx1.__initData = tmp14;
-  const obj4 = require("../../../../../../_runtime/metro/01655__.js");
-  const animatedScrollHandler = require("../../../../../../_runtime/metro/01655__.js").useAnimatedScrollHandler(
+  const obj4 = require("../../../../../../_runtime/metro/01656__.js");
+  const animatedScrollHandler = require("../../../../../../_runtime/metro/01656__.js").useAnimatedScrollHandler(
     YouScreenTsx1,
   );
   ({ bannerAnimatedStyle, bannerImageAnimatedStyle, contentAnimatedStyle, blurAnimatedProps, showBlur } =
@@ -623,7 +623,7 @@ function UnconnectedYouScreen(isCard) {
 }
 get_ActivityIndicator = fn(17);
 ({ StyleSheet: hasOwnProperty, View: closure_6, ScrollView } = get_ActivityIndicator);
-const YouConstants = fn(18177);
+const YouConstants = fn(18344);
 ({
   YOU_ACTION_SHEET_TOP_INSET: closure_12,
   YOU_AVATAR_SIZE: map1,
@@ -632,14 +632,14 @@ const YouConstants = fn(18177);
 } = YouConstants);
 const UserSettingsSections = fn(1071).UserSettingsSections;
 let closure_17 = fn(1073).CollectiblesMobileShopScreen;
-const ContentDismissActionType = fn(4890).ContentDismissActionType;
-const Constants = fn(7558);
+const ContentDismissActionType = fn(4997).ContentDismissActionType;
+const Constants = fn(7617);
 ({ BANNER_ASPECT_RATIO: closure_19, UserProfileThemeTypes: closure_20 } = Constants);
 const jsxProd = fn(21);
 ({ jsx: closure_21, jsxs: closure_22 } = jsxProd);
-let module_1655 = module_1655_mod;
-const VisualEffectViewThemed = module_1655.createAnimatedComponent(VisualEffectViewThemedDefault);
-let createStyles = fn(5044);
+let module_1656 = module_1656_mod;
+const VisualEffectViewThemed = module_1656.createAnimatedComponent(VisualEffectViewThemedDefault);
+let createStyles = fn(5151);
 let closure_24 = createStyles.createStyles(() => {
   let xl;
   if (obj.isIOS()) {
@@ -693,7 +693,7 @@ let closure_24 = createStyles.createStyles(() => {
   obj3.cardDecorations = obj10;
   return obj3;
 });
-createStyles = fn(5044);
+createStyles = fn(5151);
 let closure_25 = createStyles.createStyles(() => {
   const obj = {
     backButton: {
@@ -707,8 +707,8 @@ let closure_25 = createStyles.createStyles(() => {
   };
   return obj;
 });
-let module_1655 = module_1655_mod;
-let closure_26 = module_1655.createAnimatedComponent(ScrollView);
+let module_1656 = module_1656_mod;
+let closure_26 = module_1656.createAnimatedComponent(ScrollView);
 let closure_29 = {
   code: "(function YouScreenTsx1(e){let[scrollPosition]=this.__closure;scrollPosition.set(e.contentOffset.y);})",
 };

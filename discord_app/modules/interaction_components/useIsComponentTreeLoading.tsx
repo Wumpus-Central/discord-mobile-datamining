@@ -1,7 +1,7 @@
 // discord_app/modules/interaction_components/useIsComponentTreeLoading.tsx
+import usePreviousDefault from "../../hooks/usePrevious.tsx";
 import InteractionComponentUtils from "InteractionComponentUtils.tsx";
 import InteractionComponentTypes from "InteractionComponentTypes.tsx";
-import usePreviousDefault from "../../hooks/usePrevious.tsx";
 import noop from "../../../_runtime/metro/00019__.js";
 
 const require = globalThis.__r;

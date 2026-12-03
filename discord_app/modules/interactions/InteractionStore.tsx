@@ -2,9 +2,9 @@
 import initializeDefault from "../../../discord_common/js/packages/flux/index.tsx";
 import DispatcherDefault from "../../Dispatcher.tsx";
 import DurationsDefault from "../../utils/Durations.tsx";
+import MessageActionCreatorsDefault from "../../actions/MessageActionCreators.tsx";
 import InteractionTypes from "../../../discord_common/js/shared/shared-constants/InteractionTypes.tsx";
 import interactions_InteractionTypes from "InteractionTypes.tsx";
-import MessageActionCreatorsDefault from "../../actions/MessageActionCreators.tsx";
 import _slicedToArray from "../../../_runtime/metro/00032__.js";
 import AuthenticationStore from "../../stores/AuthenticationStore.tsx";
 import ChannelStore from "../../stores/ChannelStore.tsx";
@@ -279,7 +279,7 @@ obj = {
       interactionId: applicationId.id,
       customId: applicationId.customId,
       channelId: applicationId.channelId,
-      modalKey: "getGuild",
+      modalKey: "getId",
     };
     if (null != nonce) {
       if (null != dependencyMap[nonce]) {

@@ -1,6 +1,6 @@
 // discord_app/modules/a11y/native/useIsAccessibilityServiceEnabled.native.tsx
-import useIsScreenReaderEnabled from "useIsScreenReaderEnabled.native.tsx";
 import NativeDeviceAccessibilityModuleDefault from "../../../../discord_common/js/packages/rtn-codegen/js/NativeDeviceAccessibilityModule.tsx";
+import useIsScreenReaderEnabled from "useIsScreenReaderEnabled.native.tsx";
 import 00560__ from "../../../../_runtime/metro/00560__.js";
 import size from "../../../../_runtime/metro/00002__.js";
 

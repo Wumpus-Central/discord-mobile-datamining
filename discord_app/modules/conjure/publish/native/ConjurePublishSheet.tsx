@@ -2,7 +2,7 @@
 import nativeDefault from "../../../../../discord_common/js/packages/tokens/native.tsx";
 import util from "../../../../intl/index.native.tsx";
 import native from "../../../../design/void/native.tsx";
-import _modDef4246 from "../../intl/ConjureUntranslated.messages.js";
+import _modDef4353 from "../../intl/ConjureUntranslated.messages.js";
 import ActionSheetActionCreatorsDefault from "../../../action_sheet/native/ActionSheetActionCreators.tsx";
 import GuildIcon from "../../../guild/native/GuildIcon.tsx";
 import useConjurePublishActionDefault from "../useConjurePublishAction.tsx";
@@ -218,7 +218,12 @@ function PublishSheetBody(project) {
               isPrivate = appChannelsPrivate.isPrivate;
             }
             let runResult = { appChannelsPrivate: true === isPrivate };
-            if (null != closure_128_3.placement) {
+            const placement = closure_128_3.placement;
+            let wire;
+            if (placement != null) {
+              wire = placement.wire;
+            }
+            if (null != wire) {
               const obj5 = { viewMounts: closure_128_3.placement.wire };
               let obj6 = obj5;
             } else {
@@ -228,9 +233,9 @@ function PublishSheetBody(project) {
             runResult = closure_128_1.run(closure_128_2, runResult);
           }
         }
-      } catch (tmp24) {
+      } catch (tmp25) {
         c2 = tmp;
-        throw tmp24;
+        throw tmp25;
       }
     }
   };
@@ -291,7 +296,7 @@ function PublishSheetBody(project) {
     disabled = null != tmp6.nameError;
   }
   if (!disabled) {
-    const placement = tmp6.placement;
+    let placement = tmp6.placement;
     let blocked;
     if (placement != null) {
       blocked = placement.blocked;
@@ -340,7 +345,7 @@ function PublishDestination(destination) {
     let name = destination.guild.name;
   } else {
     const intl = util.intl;
-    name = intl.string(_modDef4246["11Xr/r"]);
+    name = intl.string(_modDef4353["11Xr/r"]);
   }
   const obj = { style: tmp.destination, accessible: true, children: null };
   if ("server" === destination.type) {
@@ -358,10 +363,10 @@ function PublishDestination(destination) {
   const obj4 = { style: tmp.destinationText, children: null };
   const obj5 = { variant: "body-xs/normal", color: "text-subtle", children: null };
   const intl2 = tmp8(1112).intl;
-  obj5.children = intl2.string(_modDef4246.XHjO6t);
+  obj5.children = intl2.string(_modDef4353.XHjO6t);
   const items1 = [
-    tmp10(tmp8(5635).Text, obj5),
-    tmp10(tmp8(5635).Text, { variant: "body-md/medium", color: "text-strong", lineClamp: 1, children: name }),
+    tmp10(tmp8(5670).Text, obj5),
+    tmp10(tmp8(5670).Text, { variant: "body-md/medium", color: "text-strong", lineClamp: 1, children: name }),
   ];
   obj4.children = items1;
   items[1] = React5(View, obj4);
@@ -371,7 +376,7 @@ function PublishDestination(destination) {
 const View = fn(17).View;
 const jsxProd = fn(21);
 ({ jsx: metroImportDefault, jsxs: closure_8 } = jsxProd);
-let createStyles = fn(5044);
+let createStyles = fn(5151);
 let closure_9 = createStyles.createStyles((arg0) => {
   const obj = {
     content: { gap: nativeDefault.space.PX_24, paddingBottom: arg0 + nativeDefault.space.PX_24 },
@@ -399,7 +404,7 @@ let closure_9 = createStyles.createStyles((arg0) => {
   };
   return obj;
 });
-createStyles = fn(5044);
+createStyles = fn(5151);
 let obj3 = {
   destination: { flex: 1, flexDirection: "row", alignItems: "center", gap: nativeDefault.space.PX_12 },
   destinationText: null,

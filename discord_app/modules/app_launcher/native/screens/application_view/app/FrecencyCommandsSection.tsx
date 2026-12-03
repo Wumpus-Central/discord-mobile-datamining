@@ -1,6 +1,6 @@
 // discord_app/modules/app_launcher/native/screens/application_view/app/FrecencyCommandsSection.tsx
-import ApplicationCommandTypes from "../../../../../application_commands/ApplicationCommandTypes.tsx";
 import AppAnalyticsUtils from "../../../../../app_analytics/AppAnalyticsUtils.tsx";
+import ApplicationCommandTypes from "../../../../../application_commands/ApplicationCommandTypes.tsx";
 import AppLauncherTypes from "../../../../AppLauncherTypes.tsx";
 import AppDetailContent from "AppDetailContent.tsx";
 import useFilterAndSortToOnlyFrecentCommandsDefault from "../../../../hooks/useFilterAndSortToOnlyFrecentCommands.tsx";
@@ -11,9 +11,9 @@ const View = fn(17).View;
 const AnalyticEvents = fn(1071).AnalyticEvents;
 const jsxProd = fn(21);
 ({ jsx: closure_6, jsxs: metroImportDefault } = jsxProd);
-const createStyles = fn(5044);
+const createStyles = fn(5151);
 let obj2 = {
-  container: { marginBottom: fn(13098).BETWEEN_SECTIONS_MARGIN },
+  container: { marginBottom: fn(12850).BETWEEN_SECTIONS_MARGIN },
   header: { flexDirection: "row", alignItems: "center", gap: 4, marginBottom: 8 },
 };
 let closure_8 = createStyles.createStyles(obj2);
@@ -51,7 +51,7 @@ export default function FrecencyCommandsSection(commands) {
     const obj3 = { variant: "body-md/medium", color: "text-default", children: null };
     const intl = context(1112).intl;
     obj3.children = intl.string(context(1112).t.acSE0h);
-    obj2.children = arr(context(5635).Heading, obj3);
+    obj2.children = arr(context(5670).Heading, obj3);
     const items1 = [
       arr(View, obj2),
       arr.map((command, index) =>

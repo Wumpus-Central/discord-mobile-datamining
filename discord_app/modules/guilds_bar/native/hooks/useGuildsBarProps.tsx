@@ -73,8 +73,8 @@ function isAnchorIdEqual(arg0, arg1, arg2) {
   }
   return tmp;
 }
-const GuildsNodeType = fn(6165).GuildsNodeType;
-const GuildsBarConstants = fn(18086);
+const GuildsNodeType = fn(6003).GuildsNodeType;
+const GuildsBarConstants = fn(17903);
 ({ FastListRenderSections: closure_17, useGuildWrapperSize: closure_18 } = GuildsBarConstants);
 const jsx = fn(21).jsx;
 let closure_21 = {
@@ -537,26 +537,26 @@ export default function useGuildsBarProps(arg0) {
         const obj = {
           children: items1.map((item) => {
             if ("unavailable-guilds" === item) {
-              return pendingFolderNode(closure_1_1(18151), {}, item);
+              return pendingFolderNode(closure_1_1(18318), {}, item);
             } else if ("empty-nux" === item) {
-              return pendingFolderNode(closure_1_1(18152), {}, item);
+              return pendingFolderNode(closure_1_1(18319), {}, item);
             } else if ("waterwheels" === item) {
-              return pendingFolderNode(closure_1_1(18153), {}, item);
+              return pendingFolderNode(closure_1_1(18320), {}, item);
             } else if ("create-join-guild" === item) {
-              return pendingFolderNode(closure_1_1(18154), {}, item);
+              return pendingFolderNode(closure_1_1(18321), {}, item);
             }
           }),
         };
         return jsx(GuildsBarFooterWrapperDefault, {
           children: items1.map((item) => {
             if ("unavailable-guilds" === item) {
-              return pendingFolderNode(closure_1_1(18151), {}, item);
+              return pendingFolderNode(closure_1_1(18318), {}, item);
             } else if ("empty-nux" === item) {
-              return pendingFolderNode(closure_1_1(18152), {}, item);
+              return pendingFolderNode(closure_1_1(18319), {}, item);
             } else if ("waterwheels" === item) {
-              return pendingFolderNode(closure_1_1(18153), {}, item);
+              return pendingFolderNode(closure_1_1(18320), {}, item);
             } else if ("create-join-guild" === item) {
-              return pendingFolderNode(closure_1_1(18154), {}, item);
+              return pendingFolderNode(closure_1_1(18321), {}, item);
             }
           }),
         });

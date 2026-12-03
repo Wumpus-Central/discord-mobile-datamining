@@ -1,6 +1,6 @@
 // discord_app/modules/voice_panel/native/pip/VoicePanelSecondaryPIPContent.tsx
-import roundToNearestPixelDefault from "../utils/roundToNearestPixel.tsx";
 import VoicePanelStateContextDefault from "../VoicePanelStateContext.tsx";
+import roundToNearestPixelDefault from "../utils/roundToNearestPixel.tsx";
 import noop from "../../../../../_runtime/metro/00019__.js";
 import EmbeddedActivitiesStore from "../../../activities/EmbeddedActivitiesStore.tsx";
 import FramesStore from "../../../frames/FramesStore.tsx";
@@ -8,22 +8,22 @@ import ChannelStore from "../../../../stores/ChannelStore.tsx";
 
 const require = globalThis.__r;
 
-const _modDef1655 = tmp(1655);
-const isVoiceEmbeddedActivityDefault = tmp(5691);
-const EmbeddedActivityViewDefault = tmp(10202);
-const FrameRenderTargetDefault = tmp(18638);
-const getActivityContainerPIPStylesSpecDefault = tmp(19430);
+const _modDef1656 = tmp(1656);
+const isVoiceEmbeddedActivityDefault = tmp(11572);
+const EmbeddedActivityViewDefault = tmp(14014);
+const FrameRenderTargetDefault = tmp(18806);
+const getActivityContainerPIPStylesSpecDefault = tmp(19611);
 const require = fn;
-const ActivityPanelModes = fn(5670).ActivityPanelModes;
-const FramesConstants = fn(6938);
+const ActivityPanelModes = fn(5349).ActivityPanelModes;
+const FramesConstants = fn(5347);
 ({
   asLaunched: closure_8,
   FrameLayoutModes: closure_9,
   getPipOrientationLockStateForFrame: closure_10,
 } = FramesConstants);
-const ActivityLayoutMode = fn(10193).ActivityLayoutMode;
+const ActivityLayoutMode = fn(11999).ActivityLayoutMode;
 const jsx = fn(21).jsx;
-const createStyles = fn(5044);
+const createStyles = fn(5151);
 let closure_13 = createStyles.createStyles({
   activityContainer: { flex: 1 },
   wrapper: { position: "absolute", left: "50%", top: "50%" },
@@ -119,7 +119,7 @@ export default function VoicePanelSecondaryPIPContent() {
   VoicePanelSecondaryPIPContentTsx1.__workletHash = 16590500926098;
   VoicePanelSecondaryPIPContentTsx1.__initData = tmp8;
   let tmp12 = null != connectedEmbeddedActivity;
-  const animatedStyle = require("../../../../../_runtime/metro/01655__.js").useAnimatedStyle(
+  const animatedStyle = require("../../../../../_runtime/metro/01656__.js").useAnimatedStyle(
     VoicePanelSecondaryPIPContentTsx1,
   );
   if (tmp12) {
@@ -135,7 +135,7 @@ export default function VoicePanelSecondaryPIPContent() {
   if (tmp14) {
     pipOrientationLockState = framePipOrientationLockState;
   }
-  const obj6 = require("../../../../../_runtime/metro/01655__.js");
+  const obj6 = require("../../../../../_runtime/metro/01656__.js");
   const items5 = [
     closure_15,
     pIPState,
@@ -178,7 +178,7 @@ export default function VoicePanelSecondaryPIPContent() {
   VoicePanelSecondaryPIPContentTsx2.__closure = items6;
   VoicePanelSecondaryPIPContentTsx2.__workletHash = 3337225503971;
   VoicePanelSecondaryPIPContentTsx2.__initData = tmp16;
-  const animatedStyle1 = require("../../../../../_runtime/metro/01655__.js").useAnimatedStyle(
+  const animatedStyle1 = require("../../../../../_runtime/metro/01656__.js").useAnimatedStyle(
     VoicePanelSecondaryPIPContentTsx2,
   );
   if (!tmp12) {
@@ -201,7 +201,7 @@ export default function VoicePanelSecondaryPIPContent() {
     obj8.children = tmp23Result;
     obj8 = <tmp24 {...obj8} />;
     obj7.children = obj8;
-    jsx(_modDef1655.View, obj7);
+    jsx(_modDef1656.View, obj7);
   }
   const obj10 = {
     frameId: mainFrameId,
@@ -213,5 +213,5 @@ export default function VoicePanelSecondaryPIPContent() {
   tmp23Result = (
     <tmp frameId={mainFrameId} level={require("FrameStackLevel").FrameStackLevel.AboveAppContent} presentation={null} />
   );
-  const tmp2Result = require("../../../../../_runtime/metro/01655__.js");
+  const tmp2Result = require("../../../../../_runtime/metro/01656__.js");
 }

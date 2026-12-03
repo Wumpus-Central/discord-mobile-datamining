@@ -55,7 +55,7 @@ function convertStreamParametersFromWire(streams) {
   }
   return mapped;
 }
-const Constants = fn(5856);
+const Constants = fn(5363);
 ({
   Features: hasOwnProperty,
   MediaEngineContextTypes: closure_6,
@@ -255,7 +255,7 @@ prototype["createWebSocket"] = function createWebSocket() {
     logger2.error("Connect called with already existing websocket");
     self.cleanupWebSocket((close) => close.close(4000));
   }
-  self.connectionStartTime = self(5828).now();
+  self.connectionStartTime = self(5367).now();
   self.helloTimeout = setTimeout(() => {
     self.handleClose(
       false,
@@ -266,8 +266,8 @@ prototype["createWebSocket"] = function createWebSocket() {
         " ms - did not receive OP_HELLO in time.",
     );
   }, closure_13);
-  const obj = self(5828);
-  obj2 = self(15574);
+  const obj = self(5367);
+  obj2 = self(15721);
   const webSocket = new WebSocket(
     "" +
       self.url +
@@ -591,7 +591,7 @@ prototype["handleHello"] = function handleHello(d) {
       tmp4 = require;
     }
   }
-  const diff = tmp4(5828).now() - self.connectionStartTime;
+  const diff = tmp4(5367).now() - self.connectionStartTime;
   ({ logger, heartbeatInterval } = self);
   if (heartbeatInterval == null) {
     heartbeatInterval = "??";
@@ -600,7 +600,7 @@ prototype["handleHello"] = function handleHello(d) {
     "[HELLO] heartbeat interval: " + heartbeatInterval + ", version: " + self.serverVersion + ", took " + diff + " ms",
   );
   self.startHeartbeater();
-  const tmp4Result = tmp4(5828);
+  const tmp4Result = tmp4(5367);
 };
 prototype["handleReady"] = function handleReady(experiments) {
   const self = this;

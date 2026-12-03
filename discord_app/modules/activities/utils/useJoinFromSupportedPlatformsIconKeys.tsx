@@ -61,15 +61,15 @@ const result = size.fileFinishedImporting("modules/activities/utils/useJoinFromS
 
 export { IconKey };
 export const ACTIVITY_GAME_PLATFORM_TO_ICON_KEY = {
-  [fn(7769).ActivityGamePlatforms.DESKTOP]: IconKey.DESKTOP,
-  [fn(7769).ActivityGamePlatforms.ANDROID]: IconKey.ANDROID,
-  [fn(7769).ActivityGamePlatforms.IOS]: IconKey.IOS,
-  [fn(7769).ActivityGamePlatforms.XBOX]: IconKey.XBOX,
-  [fn(7769).ActivityGamePlatforms.PLAYSTATION_4]: IconKey.PLAYSTATION,
-  [fn(7769).ActivityGamePlatforms.PLAYSTATION_5]: IconKey.PLAYSTATION,
-  [fn(7769).ActivityGamePlatforms.SAMSUNG]: null,
-  [fn(7769).ActivityGamePlatforms.EMBEDDED]: null,
-  [fn(7769).ActivityGamePlatforms.META_QUEST]: IconKey.VR,
+  [fn(7832).ActivityGamePlatforms.DESKTOP]: IconKey.DESKTOP,
+  [fn(7832).ActivityGamePlatforms.ANDROID]: IconKey.ANDROID,
+  [fn(7832).ActivityGamePlatforms.IOS]: IconKey.IOS,
+  [fn(7832).ActivityGamePlatforms.XBOX]: IconKey.XBOX,
+  [fn(7832).ActivityGamePlatforms.PLAYSTATION_4]: IconKey.PLAYSTATION,
+  [fn(7832).ActivityGamePlatforms.PLAYSTATION_5]: IconKey.PLAYSTATION,
+  [fn(7832).ActivityGamePlatforms.SAMSUNG]: null,
+  [fn(7832).ActivityGamePlatforms.EMBEDDED]: null,
+  [fn(7832).ActivityGamePlatforms.META_QUEST]: IconKey.VR,
 };
 export { getJoinFromSupportedPlatformsIconKeys };
 export function useJoinFromSupportedPlatformsIconKeys(platforms) {

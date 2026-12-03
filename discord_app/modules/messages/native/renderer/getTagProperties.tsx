@@ -2,9 +2,9 @@
 import _mod17 from "../../../../../_runtime/metro/00017__.js";
 import util from "../../../../intl/index.native.tsx";
 import MessageConstants from "../../MessageConstants.tsx";
-import isCrosspostDefault from "../../isCrosspost.tsx";
 import PublicGuildsUtils from "../../../public_guilds/PublicGuildsUtils.tsx";
-import _modDef14421 from "../../../../../_runtime/metro/14421__.js";
+import isCrosspostDefault from "../../isCrosspost.tsx";
+import _modDef8452 from "../../../../../_runtime/metro/08452__.js";
 import size from "../../../../../_runtime/metro/00002__.js";
 
 const Image = _mod17.Image;
@@ -33,7 +33,7 @@ export default function getTagProperties(arg0) {
           const intl = util.intl;
           let uri;
           if (isVerifiedBotResult) {
-            uri = Image.resolveAssetSource(_modDef14421).uri;
+            uri = Image.resolveAssetSource(_modDef8452).uri;
           }
           flag = isVerifiedBotResult;
           stringResult = intl.string(util.t["9RNkeF"]);
@@ -65,12 +65,12 @@ export default function getTagProperties(arg0) {
         tagAccessibilityLabel: null,
         tagVerified: flag,
         tagTextColor: "Boolean",
-        tagBackgroundColor: "code",
+        tagBackgroundColor: "backgroundColor",
         tagType: SYSTEM_DM_TAG_SYSTEM_TYPE,
         tagIconUrl: tmp5,
         opTagText: stringResult2,
-        opTagTextColor: false,
-        opTagBackgroundColor: false,
+        opTagTextColor: "t",
+        opTagBackgroundColor: "jestAnimatedStyle",
       };
       ({ opTagTextColor: obj3.opTagTextColor, opTagBackgroundColor: obj3.opTagBackgroundColor } = colors);
       return obj2;

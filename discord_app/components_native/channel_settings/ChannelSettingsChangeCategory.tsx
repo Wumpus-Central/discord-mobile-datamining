@@ -2,13 +2,13 @@
 import _modDef38 from "../../../_runtime/metro/00038__.js";
 import nativeDefault from "../../../discord_common/js/packages/tokens/native.tsx";
 import util from "../../intl/index.native.tsx";
-import Text_Text from "../../design/components/Text/native/Text.tsx";
-import useChannelName from "../../modules/channel/useChannelName.tsx";
 import AlertActionCreatorsDefault from "../../actions/AlertActionCreators.tsx";
 import Stack_Stack from "../../design/components/Stack/native/Stack.native.tsx";
-import TableRowGroup from "../../design/components/TableRow/native/TableRowGroup.native.tsx";
-import TableRow from "../../design/components/TableRow/native/TableRow.native.tsx";
+import Text_Text from "../../design/components/Text/native/Text.tsx";
+import useChannelName from "../../modules/channel/useChannelName.tsx";
 import GuildActionCreatorsDefault from "../../actions/GuildActionCreators.tsx";
+import TableRow from "../../design/components/TableRow/native/TableRow.native.tsx";
+import TableRowGroup from "../../design/components/TableRow/native/TableRowGroup.native.tsx";
 import Form from "../../design/void/Form/native/index.tsx";
 import _slicedToArray from "../../../_runtime/metro/00032__.js";
 import _toArray from "../../../_runtime/00717__toArray.js";
@@ -24,7 +24,7 @@ require = fn;
 const Permissions = fn(1071).Permissions;
 const jsxProd = fn(21);
 ({ jsx: map1, jsxs: closure_14 } = jsxProd);
-const createStyles = fn(5044);
+const createStyles = fn(5151);
 let obj2 = {
   screenContainer: {
     flex: 1,
@@ -313,7 +313,7 @@ prototype["render"] = function render() {
   obj.children = gesture(Stack_Stack.Stack, obj2);
   return state(Form.Form, obj);
 };
-ChannelSettingsChangeCategory.contextType = fn(5105).ThemeContext;
+ChannelSettingsChangeCategory.contextType = fn(5212).ThemeContext;
 const size = fn(2);
 let result = size.fileFinishedImporting("components_native/channel_settings/ChannelSettingsChangeCategory.tsx");
 
@@ -322,9 +322,9 @@ export default function ConnectedChannelSettingsChangeCategory(channelId) {
   items = [ChannelStore];
   const channel = channelId(504).useStateFromStores(items, () => ChannelStore.getChannel(channelId));
   const obj = channelId(504);
-  const navigation = channelId(1502).useNavigation();
-  const obj2 = channelId(1502);
-  const appChannelBotUserId = channelId(12128).useAppChannelBotUserId(channel);
+  const navigation = channelId(1503).useNavigation();
+  const obj2 = channelId(1503);
+  const appChannelBotUserId = channelId(11922).useAppChannelBotUserId(channel);
   _modDef38(null != channel, "ConnectedChannelSettingsChangeCategory: channel cannot be undefined");
   return closure_13(ChannelSettingsChangeCategory, { channel, navigation, appChannelBotUserId });
 }

@@ -6,8 +6,8 @@ import util from "../../../../../intl/index.native.tsx";
 import native from "../../../../../design/void/native.tsx";
 import AvatarUtilsDefault from "../../../../../utils/AvatarUtils.tsx";
 import Text_Text from "../../../../../design/components/Text/native/Text.tsx";
-import FastImageDefault from "../../../../../components_native/common/FastImage.tsx";
 import NicknameUtilsDefault from "../../../../../utils/NicknameUtils.tsx";
+import FastImageDefault from "../../../../../components_native/common/FastImage.tsx";
 import RoleIconUtils from "../../../../guild_boosting/RoleIconUtils.tsx";
 import RoleIconDefault from "../../../../roles/native/RoleIcon.tsx";
 import noop from "../../../../../../_runtime/metro/00019__.js";
@@ -17,7 +17,7 @@ require = fn;
 const View = fn(17).View;
 const jsxProd = fn(21);
 ({ jsx: closure_6, Fragment: metroImportDefault, jsxs: closure_8 } = jsxProd);
-const createStyles = fn(5044);
+const createStyles = fn(5151);
 let obj2 = {
   container: {
     flexDirection: "row",

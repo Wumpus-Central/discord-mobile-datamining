@@ -1,8 +1,8 @@
 // discord_app/modules/auth/native/components/RegisterUsernameInput.tsx
 import nativeDefault from "../../../../../discord_common/js/packages/tokens/native.tsx";
 import util from "../../../../intl/index.native.tsx";
-import Text_Text from "../../../../design/components/Text/native/Text.tsx";
 import Stack_Stack from "../../../../design/components/Stack/native/Stack.native.tsx";
+import Text_Text from "../../../../design/components/Text/native/Text.tsx";
 import CircleErrorIcon from "../../../../design/components/Icon/native/redesign/generated/CircleErrorIcon.tsx";
 import useFocusRefOnNavigationDefault from "../../../../design/components/Navigator/native/useFocusRefOnNavigation.tsx";
 import UniqueUsernamesTypes from "../../../unique_usernames/UniqueUsernamesTypes.tsx";
@@ -65,21 +65,21 @@ function UsernameStatusMessage(arg0) {
   return tmp6;
 }
 let closure_3 = ["username"];
-const RegistrationUIStore = fn(17671);
+const RegistrationUIStore = fn(17838);
 ({ setRegistrationErrors: metroImportDefault, useRegistrationUIStore: closure_8 } = RegistrationUIStore);
 const jsxProd = fn(21);
 ({ jsx: closure_9, jsxs: closure_10, Fragment: closure_11 } = jsxProd);
-const createStyles = fn(5044);
+const createStyles = fn(5151);
 let closure_12 = createStyles.createStyles({ status: { width: "90%" }, inputHint: { width: "100%" } });
 let obj2 = { entering: null, exiting: null };
-const FadeIn = fn(1655).FadeIn;
+const FadeIn = fn(1656).FadeIn;
 obj2.entering = FadeIn.duration(300);
-const FadeOut = fn(1655).FadeOut;
+const FadeOut = fn(1656).FadeOut;
 obj2.exiting = FadeOut.duration(300);
 let obj3 = { layout: null };
-const LinearTransition = fn(1655).LinearTransition;
-const Easing = fn(1655).Easing;
-obj3.layout = LinearTransition.easing(Easing.inOut(fn(1655).Easing.quad)).duration(300);
+const LinearTransition = fn(1656).LinearTransition;
+const Easing = fn(1656).Easing;
+obj3.layout = LinearTransition.easing(Easing.inOut(fn(1656).Easing.quad)).duration(300);
 const size = fn(2);
 const result = size.fileFinishedImporting("modules/auth/native/components/RegisterUsernameInput.tsx");
 
@@ -158,14 +158,14 @@ export function RegisterUsernameInput(setUsername) {
     type = usernameStatus.type;
   }
   let str2;
-  if (type === tmp14(16216).NameValidationState.ERROR) {
+  if (type === tmp14(16380).NameValidationState.ERROR) {
     str2 = "error";
   }
   const obj6 = { children: null };
   obj3.status = str2;
   obj3.submitBehavior = submitBehavior;
   const items3 = [
-    closure_9(setUsername(7275).TextInput, obj3),
+    closure_9(setUsername(6869).TextInput, obj3),
     closure_9(UsernameStatusMessage, { usernameStatus, isUsernameFocused: tmp5[0] }),
   ];
   obj6.children = items3;

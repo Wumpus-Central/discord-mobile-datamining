@@ -2,9 +2,9 @@
 import initialize from "../../../discord_common/js/packages/flux/index.tsx";
 import util from "../../intl/index.native.tsx";
 import Server from "../../flow/Server.tsx";
-import _modDef3500 from "AgeAssurance.messages.js";
-import RegionalFeatureConfigUtils from "../regional_feature_config/RegionalFeatureConfigUtils.tsx";
+import _modDef3577 from "AgeAssurance.messages.js";
 import AgeGatedFeature from "../../../discord_common/js/shared/shared-constants/AgeGatedFeature.tsx";
+import RegionalFeatureConfigUtils from "../regional_feature_config/RegionalFeatureConfigUtils.tsx";
 import usePreviousDefault from "../../hooks/usePrevious.tsx";
 import ReactiveCheckActionCreators from "ReactiveCheckActionCreators.tsx";
 import asyncGeneratorStep from "../../../_runtime/00005_asyncGeneratorStep.js";
@@ -19,23 +19,23 @@ const require = globalThis.__r;
 require = fn;
 function useShouldCallReactiveCheck() {
   items = [UserStore];
-  const stateFromStores = require("initialize").useStateFromStores(items, () => currentUser.getCurrentUser());
+  const stateFromStores = require("initialize").useStateFromStores(items, () => authStore.getCurrentUser());
   let prop;
   if (stateFromStores != null) {
     prop = stateFromStores.ageVerificationStatus;
   }
-  let tmp5 = prop !== tmp(2119).AgeVerificationStatusUkAndAusOnly.UNVERIFIED;
+  let tmp5 = prop !== tmp(2120).AgeVerificationStatusUkAndAusOnly.UNVERIFIED;
   if (tmp5) {
     let prop1;
     if (stateFromStores != null) {
       prop1 = stateFromStores.ageVerificationStatus;
     }
-    tmp5 = prop1 !== tmp(2119).AgeVerificationStatusUkAndAusOnly.CLIENT_ONLY_PENDING;
+    tmp5 = prop1 !== tmp(2120).AgeVerificationStatusUkAndAusOnly.CLIENT_ONLY_PENDING;
   }
   _require = tmp5;
   const obj = require("initialize");
   const isFeatureAgeGated = require("RegionalFeatureConfigUtils").useIsFeatureAgeGated(
-    tmp(6831).AgeGatedFeature.REACTIVE_CHECK,
+    tmp(5808).AgeGatedFeature.REACTIVE_CHECK,
   );
   const tmpResult = require("RegionalFeatureConfigUtils");
   const items1 = [AgeVerificationStore];
@@ -135,13 +135,13 @@ let closure_15 = async function _maybePerformReactiveCheck() {
     }
   }
 };
-fn(6828).FULLSCREEN_AGE_VERIFICATION_ENTRY_POINTS;
+fn(5805).FULLSCREEN_AGE_VERIFICATION_ENTRY_POINTS;
 const AgeGateConstants = fn(1096);
 ({ AgeGateSource, REACTIVE_CHECK_AGE_GATE_SOURCES: closure_10 } = AgeGateConstants);
 let items = [
-  fn(6829).AgeVerificationModalEntryPoint.STAGE_CHANNEL_AGE_VERIFICATION_PROMPT,
-  fn(6829).AgeVerificationModalEntryPoint.START_STAGE_PROMPT,
-  fn(6829).AgeVerificationModalEntryPoint.STAGE_CHANNEL_RAISE_HAND,
+  fn(5806).AgeVerificationModalEntryPoint.STAGE_CHANNEL_AGE_VERIFICATION_PROMPT,
+  fn(5806).AgeVerificationModalEntryPoint.START_STAGE_PROMPT,
+  fn(5806).AgeVerificationModalEntryPoint.STAGE_CHANNEL_RAISE_HAND,
 ];
 const set = new Set(items);
 let items1 = [, , , , ,];
@@ -173,7 +173,7 @@ export function needsAgeVerification() {
 }
 export function useNeedsAgeVerification() {
   items = [UserStore];
-  const stateFromStores = initialize.useStateFromStores(items, () => currentUser.getCurrentUser());
+  const stateFromStores = initialize.useStateFromStores(items, () => authStore.getCurrentUser());
   let prop;
   if (stateFromStores != null) {
     prop = stateFromStores.ageVerificationStatus;
@@ -227,7 +227,7 @@ export function isVerifiedAdult() {
 }
 export function useIsVerifiedAdult() {
   items = [UserStore];
-  const stateFromStores = initialize.useStateFromStores(items, () => currentUser.getCurrentUser());
+  const stateFromStores = initialize.useStateFromStores(items, () => authStore.getCurrentUser());
   let prop;
   if (stateFromStores != null) {
     prop = stateFromStores.ageVerificationStatus;
@@ -297,7 +297,7 @@ export function isAgeVerified() {
 }
 export function useIsAgeVerified() {
   items = [UserStore];
-  const stateFromStores = initialize.useStateFromStores(items, () => currentUser.getCurrentUser());
+  const stateFromStores = initialize.useStateFromStores(items, () => authStore.getCurrentUser());
   let prop;
   if (stateFromStores != null) {
     prop = stateFromStores.ageVerificationStatus;
@@ -359,6 +359,75 @@ export function useWatchAgeVerificationStatusChange(callback) {
     }
   }, items3);
 }
+export function useOnAgeGroupChange(current) {
+  _require = current;
+  items = [UserStore];
+  const stateFromStores = require("initialize").useStateFromStores(items, () => authStore.getCurrentUser());
+  let prop;
+  if (stateFromStores != null) {
+    prop = stateFromStores.ageVerificationStatus;
+  }
+  let tmp6 = prop !== tmp(2120).AgeVerificationStatusUkAndAusOnly.UNVERIFIED;
+  if (tmp6) {
+    let prop1;
+    if (stateFromStores != null) {
+      prop1 = stateFromStores.ageVerificationStatus;
+    }
+    tmp6 = prop1 !== tmp(2120).AgeVerificationStatusUkAndAusOnly.CLIENT_ONLY_PENDING;
+  }
+  const isAgeVerified = tmp6;
+  let obj = require("initialize");
+  const items1 = [UserStore];
+  const stateFromStores1 = require("initialize").useStateFromStores(items1, () => authStore.getCurrentUser());
+  let prop2;
+  if (stateFromStores1 != null) {
+    prop2 = stateFromStores1.ageVerificationStatus;
+  }
+  const tmp10 =
+    prop2 === require("Server").AgeVerificationStatusUkAndAusOnly.VERIFIED_ADULT ||
+    prop2 === require("Server").AgeVerificationStatusUkAndAusOnly.INFERRED_ADULT;
+  dependencyMap = tmp10;
+  const tmpResult = require("initialize");
+  const items2 = [UserStore];
+  const stateFromStores2 = require("initialize").useStateFromStores(items2, () => {
+    const currentUser = authStore.getCurrentUser();
+    let prop;
+    if (currentUser != null) {
+      prop = currentUser.ageVerificationStatus;
+    }
+    return prop === current(isVerifiedAdult[10]).AgeVerificationStatusUkAndAusOnly.CLIENT_ONLY_PENDING;
+  });
+  let tmp12 = null;
+  if (!stateFromStores2) {
+    const obj2 = { isAgeVerified: tmp6, isVerifiedAdult: tmp10 };
+    tmp12 = obj2;
+  }
+  noop = noop.useRef(tmp12);
+  noop.useRef(current);
+  const items3 = [current];
+  const effect = obj4.useEffect(() => {
+    closure_5.current = current;
+  }, items3);
+  const items4 = [stateFromStores2, tmp6, tmp10];
+  const effect1 = obj4.useEffect(() => {
+    if (!stateFromStores2) {
+      current = ref.current;
+      const obj = { isAgeVerified, isVerifiedAdult };
+      ref.current = obj;
+      let tmp5 = null != current;
+      if (tmp5) {
+        tmp5 = tmp2 === current.isAgeVerified;
+      }
+      if (tmp5) {
+        tmp5 = isVerifiedAdult === current.isVerifiedAdult;
+      }
+      if (!tmp5) {
+        ref2.current();
+      }
+    }
+  }, items4);
+  const tmpResult2 = require("initialize");
+}
 export function isFullscreenAgeVerificationEntryPoint(arg0) {
   let hasItem = null != arg0;
   if (hasItem) {
@@ -377,7 +446,7 @@ export function getAgeVerificationGetStartedTitle(entryPoint, arg1) {
   if (hasItem) {
     let stringResult = string(util.t.lSWVTM);
   } else if (flag) {
-    stringResult = string(_modDef3500["/kgWIg"]);
+    stringResult = string(_modDef3577["/kgWIg"]);
   } else {
     stringResult = string(util.t.xYXsr6);
   }
@@ -397,14 +466,14 @@ export function getAgeVerificationGetStartedSubtitle(entryPoint, handleOnHelpUrl
     let stringResult = intl6.string(util.t["S/xS/w"]);
   } else if (flag) {
     const intl5 = util.intl;
-    stringResult = intl5.string(_modDef3500.h7qzoa);
+    stringResult = intl5.string(_modDef3577.h7qzoa);
   } else {
     if (flag2) {
       if (null != handleOnHelpUrlHook) {
         if (null != fn) {
           const intl4 = util.intl;
           const obj2 = { handleOnHelpUrlHook, handleOnTrustedProvidersHook: fn };
-          stringResult = intl4.format(_modDef3500["+Ft5ch"], obj2);
+          stringResult = intl4.format(_modDef3577["+Ft5ch"], obj2);
         }
       }
     }
@@ -412,13 +481,13 @@ export function getAgeVerificationGetStartedSubtitle(entryPoint, handleOnHelpUrl
       if (null != handleOnHelpUrlHook) {
         const intl3 = util.intl;
         const obj3 = { handleOnHelpUrlHook };
-        stringResult = intl3.format(_modDef3500["22HSSI"], obj3);
+        stringResult = intl3.format(_modDef3577["22HSSI"], obj3);
       }
     }
     if (null != handleOnHelpUrlHook) {
       const intl2 = util.intl;
       const obj = { handleOnHelpUrlHook };
-      stringResult = intl2.format(_modDef3500.RpMIT0, obj);
+      stringResult = intl2.format(_modDef3577.RpMIT0, obj);
     } else {
       const intl = util.intl;
       stringResult = intl.string(util.t.HxS3oQ);

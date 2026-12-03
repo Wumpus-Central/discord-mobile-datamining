@@ -1,8 +1,8 @@
 // discord_app/modules/go_live/native/StreamQualityLiveIndicator.tsx
 import nativeDefault from "../../../../discord_common/js/packages/tokens/native.tsx";
 import AnalyticsUtilsDefault from "../../../utils/AnalyticsUtils.tsx";
-import openPremiumModalDefault from "../../premium/native/openPremiumModal.tsx";
 import PremiumFeaturesCards from "../../user_settings/premium/native/PremiumFeaturesCards.tsx";
+import openPremiumModalDefault from "../../premium/native/openPremiumModal.tsx";
 import noop from "../../../../_runtime/metro/00019__.js";
 
 const require = globalThis.__r;
@@ -12,10 +12,10 @@ const View = fn(17).View;
 const AnalyticEvents = fn(1071).AnalyticEvents;
 const PremiumConstants = fn(1390);
 ({ PremiumTypes: closure_6, PremiumUpsellTypes: metroImportDefault } = PremiumConstants);
-const ResolutionTypes = fn(5856).ResolutionTypes;
+const ResolutionTypes = fn(5363).ResolutionTypes;
 const jsxProd = fn(21);
 ({ jsx: closure_9, jsxs: closure_10 } = jsxProd);
-const createStyles = fn(5044);
+const createStyles = fn(5151);
 let obj2 = {
   liveIndicator: { flexDirection: "row", alignItems: "center", height: 18 },
   liveTag: {
@@ -84,7 +84,7 @@ export default function StreamQualityLiveIndicator(arg0) {
     analyticsLocations.useContext(require("RevealProvider").RevealContext).reveal,
     require("native").STANDARD_EASING,
   ];
-  const animatedStyle = require("../../../../_runtime/metro/01655__.js").useAnimatedStyle(
+  const animatedStyle = require("../../../../_runtime/metro/01656__.js").useAnimatedStyle(
     (function StreamQualityLiveIndicatorTsx1Factory(items) {
       [tmp, tmp2, tmp3, tmp4] = items;
       class StreamQualityLiveIndicatorTsx1 {
@@ -107,7 +107,7 @@ export default function StreamQualityLiveIndicator(arg0) {
       return StreamQualityLiveIndicatorTsx1;
     })(items),
   );
-  const obj3 = require("../../../../_runtime/metro/01655__.js");
+  const obj3 = require("../../../../_runtime/metro/01656__.js");
   const maxQuality = require("StreamQualityUtils").useMaxQuality(participant);
   try {
     const isPremiumFPSResult = tmp3(tmp4[14]).isPremiumFPS(maxQuality);

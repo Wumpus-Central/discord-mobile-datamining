@@ -7,19 +7,19 @@ import Server from "../../flow/Server.tsx";
 import UserSettings from "../user_settings/UserSettings.tsx";
 import UserUtilsDefault from "../../utils/UserUtils.tsx";
 import RootNavigationRef from "../main_tabs_v2/RootNavigationRef.native.tsx";
-import isForwardMessage from "../forwarding/isForwardMessage.tsx";
-import useChannelName from "../channel/useChannelName.tsx";
-import isMessageMentioned from "../messages/isMessageMentioned.tsx";
 import NicknameUtilsDefault from "../../utils/NicknameUtils.tsx";
+import useChannelName from "../channel/useChannelName.tsx";
 import AgeGateUtils from "../age_gate/AgeGateUtils.tsx";
-import isChannelFocused from "../panels/isChannelFocused.native.tsx";
+import isMessageMentioned from "../messages/isMessageMentioned.tsx";
 import isSystemMessageDefault from "../messages/isSystemMessage.tsx";
-import ThreadNotificationSettings from "../threads/ThreadNotificationSettings.tsx";
+import isForwardMessage from "../forwarding/isForwardMessage.tsx";
+import SystemMessageUtilsDefault from "../../utils/SystemMessageUtils.tsx";
 import MessageParserDefault from "../messages/MessageParser.tsx";
 import IsolateString from "../bidi/IsolateString.tsx";
 import getDisplayFilenameDefault from "../messages/getDisplayFilename.tsx";
 import ChannelVisibilityUtils from "../channel/ChannelVisibilityUtils.tsx";
-import SystemMessageUtilsDefault from "../../utils/SystemMessageUtils.tsx";
+import ThreadNotificationSettings from "../threads/ThreadNotificationSettings.tsx";
+import isChannelFocused from "../panels/isChannelFocused.native.tsx";
 import FocusModeUtils from "FocusModeUtils.tsx";
 import EmbeddedActivitiesStore from "../activities/EmbeddedActivitiesStore.tsx";
 import LurkingStore from "../lurker_mode/LurkingStore.tsx";
@@ -161,7 +161,7 @@ function getInviteEmbedFormatString(type, _TD0la, _TD0la2, _TD0la3) {
     return _TD0la;
   }
 }
-const ChannelRecord = fn(4897);
+const ChannelRecord = fn(5004);
 ({ GUILD_VOCAL_CHANNEL_TYPES: closure_8, THREAD_CHANNEL_TYPES: closure_9 } = ChannelRecord);
 const Constants = fn(1071);
 ({
@@ -173,7 +173,7 @@ const Constants = fn(1071);
   StatusTypes: closure_26,
   UserFlags: closure_27,
 } = Constants);
-const ActivityPanelModes = fn(5670).ActivityPanelModes;
+const ActivityPanelModes = fn(5349).ActivityPanelModes;
 const ThreadMemberFlags = fn(1111).ThreadMemberFlags;
 const size = fn(2);
 let result = size.fileFinishedImporting("modules/notifications/NotificationTextUtils.tsx");

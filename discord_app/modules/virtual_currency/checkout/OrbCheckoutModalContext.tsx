@@ -18,18 +18,19 @@ let obj = {
   analyticsSourceLocation: null,
   isRedeeming: null,
   isCreatingOrder: null,
-  orbRedemptionError: false,
-  orbCheckoutErrorMessage: null,
-  orbProductContext: true,
+  orbRedemptionError: null,
+  orbCheckoutErrorMessage: false,
+  blockingConstraintReasonCode: null,
+  orbProductContext: "extend",
   orbChargeAmount: null,
-  isOrdersCheckout: 500,
-  onRedeemVirtualCurrency: null,
+  isOrdersCheckout: null,
+  onRedeemVirtualCurrency: 172,
 };
 obj.loadId = v1.v4();
 obj.analyticsLocations = [];
 obj.onRedeemVirtualCurrency = function onRedeemVirtualCurrency() {};
 const context = noop.createContext(obj);
-let result = size.fileFinishedImporting("modules/virtual_currency/checkout/OrbCheckoutModalContext.tsx");
+const result = size.fileFinishedImporting("modules/virtual_currency/checkout/OrbCheckoutModalContext.tsx");
 
 export function useOrbCheckoutModalContextProvider(arg0) {
   ({ skuId, loadId, isOrdersCheckout } = arg0);
@@ -86,6 +87,7 @@ export function OrbCheckoutModalContextProvider(children) {
   let invoicePreview;
   orbProductContext = undefined;
   let orbPriceAmount;
+  let blockingConstraintReasonCode;
   let orbCheckoutErrorMessage;
   let flag3 = flag;
   if (flag === undefined) {
@@ -145,18 +147,36 @@ export function OrbCheckoutModalContextProvider(children) {
       tmp7 = orbPriceAmount;
     }
   }
-  const items2 = [flag, orbRedemptionError, createOrderError, obj3];
-  const tmp4Result2 = analyticsLocations(() => {
+  const items2 = [flag, obj3];
+  const tmp4Result3 = analyticsLocations(() => {
+    let tmp = null;
     if (flag) {
-      let result = null;
-      if (null != obj3) {
-        result = obj3.firstUnsatisfiedConstraintReasonCode();
+      blockingConstraintReasonCode = undefined;
+      if (obj3 != null) {
+        blockingConstraintReasonCode = obj3.getBlockingConstraintReasonCode();
       }
-      let tmp6 = createOrderError;
+      if (blockingConstraintReasonCode == null) {
+        blockingConstraintReasonCode = null;
+      }
+      tmp = blockingConstraintReasonCode;
+    }
+    return tmp;
+  }, items2);
+  blockingConstraintReasonCode = tmp4Result3;
+  const items3 = [flag, orbRedemptionError, createOrderError, tmp4Result3];
+  const tmp4Result4 = analyticsLocations(() => {
+    if (flag) {
+      let tmp2 = createOrderError;
       if (createOrderError == null) {
-        tmp6 = orbRedemptionError;
+        tmp2 = orbRedemptionError;
       }
-      return OrbCheckoutUtils.resolveOrbCheckoutErrorMessage(tmp6, result);
+      if (null == tmp2) {
+        if (null != closure_18) {
+          let orbConstraintMessage = OrbCheckoutUtils.getOrbConstraintMessage(tmp4);
+        }
+        return orbConstraintMessage;
+      }
+      orbConstraintMessage = OrbCheckoutUtils.resolveOrbCheckoutErrorMessage(tmp2, closure_18);
     } else {
       let message = null;
       if (null != orbRedemptionError) {
@@ -164,9 +184,9 @@ export function OrbCheckoutModalContextProvider(children) {
       }
       return message;
     }
-  }, items2);
-  orbCheckoutErrorMessage = tmp4Result2;
-  const items3 = [
+  }, items3);
+  orbCheckoutErrorMessage = tmp4Result4;
+  const items4 = [
     skuId,
     skuProductLine,
     skuApplicationId,
@@ -180,7 +200,8 @@ export function OrbCheckoutModalContextProvider(children) {
     isRedeeming,
     flag2,
     orbRedemptionError,
-    tmp4Result2,
+    tmp4Result4,
+    tmp4Result3,
   ];
   let obj2 = skuId(loadId[4]);
   return flag(flag2.Provider, {
@@ -200,6 +221,7 @@ export function OrbCheckoutModalContextProvider(children) {
         isCreatingOrder: null,
         orbRedemptionError: null,
         orbCheckoutErrorMessage: null,
+        blockingConstraintReasonCode: null,
       };
       items = analyticsLocations;
       if (analyticsLocations == null) {
@@ -215,8 +237,9 @@ export function OrbCheckoutModalContextProvider(children) {
       obj.isCreatingOrder = flag2;
       obj.orbRedemptionError = orbRedemptionError;
       obj.orbCheckoutErrorMessage = orbCheckoutErrorMessage;
+      obj.blockingConstraintReasonCode = blockingConstraintReasonCode;
       return obj;
-    }, items3),
+    }, items4),
     children: children.children,
   });
 }

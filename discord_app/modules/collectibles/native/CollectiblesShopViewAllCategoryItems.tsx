@@ -3,8 +3,8 @@ import nativeDefault from "../../../../discord_common/js/packages/tokens/native.
 import AnalyticsUtilsDefault from "../../../utils/AnalyticsUtils.tsx";
 import spring_spring from "../../../design/animation/reanimated/spring/spring.tsx";
 import springPresets from "../../../design/animation/reanimated/spring/springPresets.tsx";
-import CollectiblesPerfLogging from "../utils/CollectiblesPerfLogging.tsx";
 import AnalyticsLocationDefault from "../../app_analytics/AnalyticsLocation.tsx";
+import CollectiblesPerfLogging from "../utils/CollectiblesPerfLogging.tsx";
 import collectibles_CollectiblesUtils from "CollectiblesUtils.tsx";
 import asyncGeneratorStep from "../../../../_runtime/00005_asyncGeneratorStep.js";
 import _slicedToArray from "../../../../_runtime/metro/00032__.js";
@@ -238,7 +238,7 @@ function CategoryItemsBySku(categorySkuId) {
   if (category != null) {
     logoUrl = category.logoUrl;
   }
-  const obj8 = { logoUrl, buttonColor: "t", categoryName: "<string:1090645249>" };
+  const obj8 = { logoUrl, buttonColor: "t", categoryName: "c\u0338" };
   let name;
   if (category != null) {
     name = category.name;
@@ -299,7 +299,7 @@ function CategoryItemsContent(category) {
   });
   let obj = require("useFilteredAndSortedProducts");
   let obj2 = { products: category.products };
-  const sharedValue = require("../../../../_runtime/metro/01655__.js").useSharedValue(0);
+  const sharedValue = require("../../../../_runtime/metro/01656__.js").useSharedValue(0);
   const items1 = [sharedValue];
   const callback = noop.useCallback((nativeEvent) => {
     let num = 0;
@@ -308,7 +308,7 @@ function CategoryItemsContent(category) {
     }
     const result = sharedValue.set(spring_spring.withSpring(num, springPresets.Reanimated3DefaultSpringConfig));
   }, items1);
-  let obj3 = require("../../../../_runtime/metro/01655__.js");
+  let obj3 = require("../../../../_runtime/metro/01656__.js");
   const items2 = [closure_20, sharedValue];
   _require = undefined;
   [tmp9, tmp10] = items2;
@@ -323,7 +323,7 @@ function CategoryItemsContent(category) {
   CollectiblesShopViewAllCategoryItemsTsx1.__workletHash = 3426078799765;
   CollectiblesShopViewAllCategoryItemsTsx1.__initData = tmp9;
   let sessionId;
-  const animatedStyle = require("../../../../_runtime/metro/01655__.js").useAnimatedStyle(
+  const animatedStyle = require("../../../../_runtime/metro/01656__.js").useAnimatedStyle(
     CollectiblesShopViewAllCategoryItemsTsx1,
   );
   if (analyticsContext != null) {
@@ -385,7 +385,7 @@ function CategoryItemsContent(category) {
   const obj12 = { logoUrl, buttonColor: null, categoryName: null };
   let toHexStringResult;
   const obj11 = { source: { uri: mobileBgUrl }, style: absoluteFill.absoluteFill };
-  const obj5 = require("../../../../_runtime/metro/01655__.js");
+  const obj5 = require("../../../../_runtime/metro/01656__.js");
   if (backgroundColors != null) {
     const label = backgroundColors.label;
     toHexStringResult = label.toHexString();
@@ -435,7 +435,7 @@ const Constants = fn(1071);
 ({ AnalyticEvents: closure_14, UserSettingsSections: closure_15 } = Constants);
 const jsxProd = fn(21);
 ({ jsx: closure_16, jsxs: closure_17 } = jsxProd);
-const createStyles = fn(5044);
+const createStyles = fn(5151);
 let obj = {
   rootContainer: { flex: 1, backgroundColor: nativeDefault.colors.BACKGROUND_BASE_LOW },
   border: null,

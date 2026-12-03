@@ -4,16 +4,16 @@ import GlobalUtils from "../../../utils/GlobalUtils.tsx";
 import AvatarUtilsDefault from "../../../utils/AvatarUtils.tsx";
 import ImageLoaderUtils from "../../image_upload/ImageLoaderUtils.tsx";
 import useWindowDimensionsDefault from "../../screen/useWindowDimensions.native.tsx";
-import _mod1655 from "../../../../_runtime/metro/01655__.js";
+import _mod1656 from "../../../../_runtime/metro/01656__.js";
 import useToken from "../../../design/tokens/native/useToken.tsx";
 import FastImageDefault from "../../../components_native/common/FastImage.tsx";
 import useEaseInEaseOutLayoutAnimationsDefault from "../../animations/native/useEaseInEaseOutLayoutAnimations.tsx";
 import InviteDetailsDefault from "InviteDetails.tsx";
 import InviteErrorDefault from "InviteError.tsx";
-import _modDef13769 from "../../../../_runtime/metro/13769__.js";
+import InviteBackgroundImage from "InviteBackgroundImage.tsx";
 import noop from "../../../../_runtime/metro/00019__.js";
 
-const module_1655 = _mod1655;
+const module_1656 = _mod1656;
 
 require = fn;
 function InviteResolving() {
@@ -80,7 +80,7 @@ function AcceptInviteCardComponent(invite) {
           const tmp2Result = InviteDetailsDefault;
         }
         const obj3 = { style: tmp.cardState, entering, exiting, children: tmp14Result };
-        return timestampProducer(module_1655.View, obj3, LOADING);
+        return timestampProducer(module_1656.View, obj3, LOADING);
       }
       let tmp18 = null != invite;
       if (tmp18) {
@@ -103,7 +103,7 @@ get_ActivityIndicator = fn(17);
 const InviteStates = fn(1071).InviteStates;
 const jsxProd = fn(21);
 ({ jsx: closure_6, jsxs: metroImportDefault } = jsxProd);
-const createStyles = fn(5044);
+const createStyles = fn(5151);
 let obj2 = {
   parentContainer: {
     backgroundColor: nativeDefault.colors.BACKGROUND_BASE_LOW,
@@ -139,7 +139,7 @@ obj2.cardContent = { padding: 16, flex: 1, justifyContent: "center", alignItems:
 obj2.cardState = { alignSelf: "stretch", alignItems: "center", justifyContent: "center" };
 obj2.resolvingContainer = { padding: 64 };
 let closure_8 = createStyles.createStyles(obj2);
-let closure_9 = module_1655.createAnimatedComponent(fn(6146).Card);
+let closure_9 = module_1656.createAnimatedComponent(fn(6758).Card);
 const constants = { LOADING: 0, [0]: "LOADING", DETAILS: 1, [1]: "DETAILS", ERROR: 2, [2]: "ERROR" };
 const size = fn(2);
 const result = size.fileFinishedImporting("modules/accept_invite/native/AcceptInvite.tsx");
@@ -158,32 +158,40 @@ export default function AcceptInvite(invite) {
   if (guild != null) {
     splash = guild.splash;
   }
-  if (null == splash) {
-    let guildSplashSource = _modDef13769;
-  } else {
+  let tmp7 = null;
+  if (null != splash) {
     const obj2 = { id: null, splash: null, size: null };
     ({ id: obj3.id, splash: obj3.splash } = guild);
-    const tmp3Result2 = AvatarUtilsDefault;
+    const tmp3Result = AvatarUtilsDefault;
     obj2.size = width * ImageLoaderUtils.getDevicePixelRatio();
-    guildSplashSource = tmp3Result2.getGuildSplashSource(obj2);
+    const guildSplashSource = tmp3Result.getGuildSplashSource(obj2);
+    tmp7 = null;
+    if (null != guildSplashSource) {
+      tmp7 = guildSplashSource;
+    }
   }
+  items = [tmp2.imageStyle, { height, width }];
   const obj5 = { style: null, children: null };
-  items = [tmp2.parentContainer, { height, width }];
-  obj5.style = items;
+  const items1 = [tmp2.parentContainer, { height, width }];
+  obj5.style = items1;
   const obj6 = { style: { height, width }, children: null };
-  const obj7 = { source: guildSplashSource, style: null };
-  const items1 = [tmp2.imageStyle, { height, width }];
-  obj7.style = items1;
-  obj6.children = timestampProducer(FastImageDefault, obj7);
+  if (null != tmp7) {
+    const obj7 = { source: tmp7, style: items };
+    let tmp12Result = timestampProducer(FastImageDefault, obj7);
+  } else {
+    const obj8 = { style: items };
+    tmp12Result = timestampProducer(InviteBackgroundImage.InviteBackgroundImage, obj8);
+  }
+  obj6.children = tmp12Result;
   const items2 = [timestampProducer(React4, obj6)];
-  const obj8 = { skipEntering: true, children: null };
-  const obj9 = { style: tmp2.cardContainer, layout: useEaseInEaseOutLayoutAnimationsDefault().layout, children: null };
-  const obj10 = { style: tmp2.cardContent, children: null };
+  const obj9 = { skipEntering: true, children: null };
+  const obj10 = { style: tmp2.cardContainer, layout: useEaseInEaseOutLayoutAnimationsDefault().layout, children: null };
+  const obj11 = { style: tmp2.cardContent, children: null };
   const merged1 = Object.assign(merged);
-  obj10.children = timestampProducer(AcceptInviteCardComponent, { invite });
-  obj9.children = timestampProducer(React4, obj10);
-  obj8.children = timestampProducer(closure_9, obj9);
-  items2[1] = timestampProducer(_mod1655.LayoutAnimationConfig, obj8);
+  obj11.children = timestampProducer(AcceptInviteCardComponent, { invite });
+  obj10.children = timestampProducer(React4, obj11);
+  obj9.children = timestampProducer(closure_9, obj10);
+  items2[1] = timestampProducer(_mod1656.LayoutAnimationConfig, obj9);
   obj5.children = items2;
   return metroImportDefault(React4, obj5);
 }

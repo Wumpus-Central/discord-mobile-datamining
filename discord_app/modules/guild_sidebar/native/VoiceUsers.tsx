@@ -46,7 +46,7 @@ const jsxProd = fn(21);
 let closure_8 = {};
 let closure_9 = [];
 let c10 = "body-sm/medium";
-const createStyles = fn(5044);
+const createStyles = fn(5151);
 let closure_11 = createStyles.createStyles((arg0) => {
   colors = nativeDefault.colors;
   if (arg0) {
@@ -110,10 +110,10 @@ let closure_12 = noop.memo(function VoiceStateUserItem(voiceState) {
   const channel = voiceState.channel;
   const collapsed = voiceState.collapsed;
   const tmp = channel;
-  const tmp3 = closure_11(channel(9015)());
-  const obj = user(8652);
-  const result = obj.withLocalSelfMuteDeaf(voiceState.voiceState, user(8652).useLocalSelfMuteDeaf());
-  const obj2 = user(8652);
+  const tmp3 = closure_11(channel(8990)());
+  const obj = user(9203);
+  const result = obj.withLocalSelfMuteDeaf(voiceState.voiceState, user(9203).useLocalSelfMuteDeaf());
+  const obj2 = user(9203);
   items = [GuildMemberStore];
   const items1 = [channel.guild_id, user.id];
   const stateFromStoresObject = user(504).useStateFromStoresObject(
@@ -164,7 +164,7 @@ let closure_12 = noop.memo(function VoiceStateUserItem(voiceState) {
   obj7.sessionId = result.sessionId;
   obj7.channel = channel;
   obj7.isGuest = isGuest;
-  obj4.children = closure_6(tmp(17865), obj7, user.id);
+  obj4.children = closure_6(tmp(18033), obj7, user.id);
   return closure_6(View, obj4);
 });
 const size = fn(2);

@@ -5,8 +5,8 @@ import noop from "../../../../../_runtime/metro/00019__.js";
 
 require = fn;
 const Routes = fn(1071).Routes;
-const StaticChannelRoute = fn(4900).StaticChannelRoute;
-const ContentDismissActionType = fn(4890).ContentDismissActionType;
+const StaticChannelRoute = fn(5007).StaticChannelRoute;
+const ContentDismissActionType = fn(4997).ContentDismissActionType;
 const jsx = fn(21).jsx;
 const size = fn(2);
 const result = size.fileFinishedImporting(
@@ -16,7 +16,7 @@ const result = size.fileFinishedImporting(
 export default function IAPUpsellActionSheet(arg0) {
   ({ guildId: require, markAsDismissed } = arg0);
   const obj = {
-    imageSource: markAsDismissed(17989),
+    imageSource: markAsDismissed(18157),
     header: null,
     body: null,
     cta: null,
@@ -34,8 +34,8 @@ export default function IAPUpsellActionSheet(arg0) {
     markAsDismissed(ContentDismissActionType.UNKNOWN);
   };
   obj.markAsDismissed = markAsDismissed;
-  return jsx(markAsDismissed(17988), {
-    imageSource: markAsDismissed(17989),
+  return jsx(markAsDismissed(18156), {
+    imageSource: markAsDismissed(18157),
     header: null,
     body: null,
     cta: null,

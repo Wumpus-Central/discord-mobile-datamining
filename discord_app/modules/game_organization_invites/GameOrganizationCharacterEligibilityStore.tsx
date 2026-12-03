@@ -7,8 +7,8 @@ require = fn;
 let map = new Map();
 const Store = initializeDefault.Store;
 class GameOrganizationCharacterEligibilityStore extends Store {}
-GameOrganizationCharacterEligibilityStore.prototype["getCharacters"] = function getCharacters(arg0) {
-  value = map.get(arg0);
+GameOrganizationCharacterEligibilityStore.prototype["getCharacters"] = function getCharacters(invite_code) {
+  value = map.get(invite_code);
   if (value == null) {
     value = null;
   }

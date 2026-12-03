@@ -2,15 +2,15 @@
 import util from "../../../../intl/index.native.tsx";
 import AnalyticsLocationDefault from "../../../app_analytics/AnalyticsLocation.tsx";
 import SettingsConstants from "../../core/native/SettingsConstants.tsx";
-import SoundboardUtils from "../../../soundboard/SoundboardUtils.tsx";
 import SoundboardActionCreators from "../../../soundboard/SoundboardActionCreators.tsx";
+import SoundboardUtils from "../../../soundboard/SoundboardUtils.tsx";
 import SettingBuilders from "../../../settings/native/renderer/SettingBuilders.tsx";
 import size from "../../../../../_runtime/metro/00002__.js";
 
 const volumeSlider = SettingBuilders.createVolumeSlider({
   useTitle() {
     const intl = util.intl;
-    return intl.string(util.t.kbFsAD);
+    return intl.string(util.t.wQKOBb);
   },
   parent: SettingsConstants.MobileUserSettings.VOICE,
   maximum: 100,

@@ -1,5 +1,5 @@
 // discord_app/modules/user_profile/hooks/native/useOpenChangeBannerActionSheet.tsx
-import asyncRequireImpl from "../../../../../_runtime/02121_asyncRequireImpl.js";
+import asyncRequireImpl from "../../../../../_runtime/02122_asyncRequireImpl.js";
 import ActionSheetActionCreatorsDefault from "../../../action_sheet/native/ActionSheetActionCreators.tsx";
 import UserProfileActionCreators from "../../UserProfileActionCreators.tsx";
 import noop from "../../../../../_runtime/metro/00019__.js";
@@ -61,7 +61,7 @@ export default function useOpenChangeBannerActionSheet(user) {
         obj3,
       );
     };
-    obj.openLazy(asyncRequireImpl(16040, dependencyMap.paths), "Change Banner", obj2);
-    const tmp3 = asyncRequireImpl(16040, dependencyMap.paths);
+    obj.openLazy(asyncRequireImpl(16187, dependencyMap.paths), "Change Banner", obj2);
+    const tmp3 = asyncRequireImpl(16187, dependencyMap.paths);
   }, items);
 }

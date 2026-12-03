@@ -489,7 +489,7 @@ export function fetchBadgeDirectory(id, arg1) {
   }
 }
 export { fetchBadge };
-export function fetchBadgeSummary(GIFTING, id) {
+export function fetchBadgeSummary(arg0, id) {
   let tmp = id;
   if (id == null) {
     const currentUser = UserStore.getCurrentUser();
@@ -503,7 +503,7 @@ export function fetchBadgeSummary(GIFTING, id) {
     return Promise.resolve();
   } else {
     const _HermesInternal = HermesInternal;
-    const combined = "" + tmp + "#" + GIFTING;
+    const combined = "" + tmp + "#" + arg0;
     value = map2.get(combined);
     if (null != value) {
       return value;
@@ -529,7 +529,7 @@ export function fetchBadgeSummary(GIFTING, id) {
             applyArgumentsResult = apply(self, arguments);
           }
           return applyArgumentsResult;
-        })(combined, GIFTING, tmp).finally(() => {
+        })(combined, arg0, tmp).finally(() => {
           if (map2.get(combined) === cleanupPromise) {
             map2.delete(combined);
           }

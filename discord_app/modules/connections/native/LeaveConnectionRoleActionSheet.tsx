@@ -1,15 +1,15 @@
 // discord_app/modules/connections/native/LeaveConnectionRoleActionSheet.tsx
 import util from "../../../intl/index.native.tsx";
-import Sheet_BottomSheet from "../../../design/components/Sheet/native/BottomSheet.native.tsx";
 import Text_Text from "../../../design/components/Text/native/Text.tsx";
 import components_Button_Button from "../../../design/components/Button/native/Button.native.tsx";
+import Sheet_BottomSheet from "../../../design/components/Sheet/native/BottomSheet.native.tsx";
 import noop from "../../../../_runtime/metro/00019__.js";
 
 require = fn;
 const View = fn(17).View;
 const jsxProd = fn(21);
 ({ jsx: c3, jsxs: closure_4 } = jsxProd);
-const createStyles = fn(5044);
+const createStyles = fn(5151);
 let closure_5 = createStyles.createStyles({
   container: { padding: 12 },
   marginTop: { marginTop: 8 },

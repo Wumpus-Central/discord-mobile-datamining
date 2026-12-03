@@ -3,9 +3,9 @@ import nativeDefault from "../../../../discord_common/js/packages/tokens/native.
 import util from "../../../intl/index.native.tsx";
 import PlatformUtils from "../../../utils/PlatformUtils.tsx";
 import useChatLayoutDefault from "../../chat/native/useChatLayout.tsx";
-import LinearGradientDefault from "../../../../_runtime/05599_LinearGradient.js";
 import useToken from "../../../design/tokens/native/useToken.tsx";
 import Text_Text from "../../../design/components/Text/native/Text.tsx";
+import LinearGradientDefault from "../../../../_runtime/05697_LinearGradient.js";
 import common_SafeAreaView from "../../../components_native/common/SafeAreaView.tsx";
 import QuestHomeEmptyStateImage from "QuestHomeEmptyStateImage.tsx";
 import noop from "../../../../_runtime/metro/00019__.js";
@@ -16,7 +16,7 @@ get_ActivityIndicator = fn(17);
 const VerticalGradient = fn(1071).VerticalGradient;
 const jsxProd = fn(21);
 ({ jsx: hasOwnProperty, Fragment: closure_6, jsxs: metroImportDefault } = jsxProd);
-const createStyles = fn(5044);
+const createStyles = fn(5151);
 let obj2 = {
   container: { flex: 1 },
   emptyStateContainer: { justifyContent: "center", alignItems: "center", flex: 1 },

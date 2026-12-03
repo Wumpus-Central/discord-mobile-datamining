@@ -4,6 +4,7 @@ import utils_AvatarUtils from "AvatarUtils.tsx";
 import AttachmentImageLadderExperiment from "../../modules/image_upload/AttachmentImageLadderExperiment.tsx";
 import AttachmentImageLadder from "../../modules/image_upload/AttachmentImageLadder.tsx";
 import _modDef1490 from "../../../_runtime/metro/01490__.js";
+import MediaAnimationUtils from "../../modules/media/MediaAnimationUtils.tsx";
 import useWindowDimensions from "../../modules/screen/useWindowDimensions.native.tsx";
 import getDevicePixelRatioDefault from "../getDevicePixelRatio.native.tsx";
 import NativeImageManagerModuleDefault from "../../../discord_common/js/packages/rtn-codegen/js/NativeImageManagerModule.tsx";
@@ -75,13 +76,25 @@ function getSrcWithWidthAndHeight(animated) {
   }
   return text;
 }
-function getMobileOptimizedSrc(proxy_url, width, height) {
+function getMobileOptimizedSrc(animatedMediaUrl, width, height) {
   let tmp = png;
   if (png === undefined) {
     tmp = null;
   }
+  let obj = arg4;
+  if (arg4 === undefined) {
+    obj = {};
+  }
+  let flag = obj.animated;
+  if (flag === undefined) {
+    flag = false;
+  }
+  let flag2 = obj.srcIsAnimated;
+  if (flag2 === undefined) {
+    flag2 = false;
+  }
   let num = 1;
-  if (re6.test(proxy_url)) {
+  if (re6.test(animatedMediaUrl)) {
     num = 0.3;
   }
   const size = useWindowDimensions.getWindowDimensions();
@@ -98,14 +111,28 @@ function getMobileOptimizedSrc(proxy_url, width, height) {
     const _Math2 = Math;
     rounded1 = Math.ceil(height * bound);
   }
-  return getSrcWithWidthAndHeight({
-    src: proxy_url,
+  if (flag) {
+    flag = MediaAnimationUtils.needsAnimatedMediaProxyParam(animatedMediaUrl, flag2);
+    const tmp2Result = MediaAnimationUtils;
+  }
+  const obj3 = {
+    src: animatedMediaUrl,
     sourceWidth: width,
     sourceHeight: height,
     targetWidth: rounded,
     targetHeight: rounded1,
-    format: tmp,
-  });
+    format: null,
+    animated: null,
+  };
+  if (!flag) {
+    let str = tmp;
+  } else {
+    MediaAnimationUtils;
+    str = "webp";
+  }
+  obj3.format = str;
+  obj3.animated = flag;
+  return getSrcWithWidthAndHeight(obj3);
 }
 function getPaletteForAvatarMobile(automodAvatarURL) {
   const obj = utils_AvatarUtils;

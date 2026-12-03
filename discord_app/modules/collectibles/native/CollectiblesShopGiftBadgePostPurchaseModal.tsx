@@ -2,13 +2,13 @@
 import nativeDefault from "../../../../discord_common/js/packages/tokens/native.tsx";
 import util from "../../../intl/index.native.tsx";
 import useSafeAreaInsetsDefault from "../../safe_area/useSafeAreaInsets.native.tsx";
-import _modDef2944 from "../../premium/gifting/GiftingBadge.messages.js";
+import _modDef2998 from "../../premium/gifting/GiftingBadge.messages.js";
 import Text_Text from "../../../design/components/Text/native/Text.tsx";
 import ModalActionCreatorsDefault from "../../../actions/ModalActionCreators.tsx";
-import CollectiblesActionCreators from "../CollectiblesActionCreators.tsx";
-import AnalyticsLocationDefault from "../../app_analytics/AnalyticsLocation.tsx";
 import XSmallIcon from "../../../design/components/Icon/native/redesign/generated/XSmallIcon.tsx";
+import AnalyticsLocationDefault from "../../app_analytics/AnalyticsLocation.tsx";
 import ModalScreen from "../../../design/components/Modal/native/ModalScreen.native.tsx";
+import CollectiblesActionCreators from "../CollectiblesActionCreators.tsx";
 import GiftBadgePostPurchaseDefault from "../../premium/native/gifting/GiftBadgePostPurchase.tsx";
 import noop from "../../../../_runtime/metro/00019__.js";
 
@@ -17,7 +17,7 @@ get_ActivityIndicator = fn(17);
 ({ Pressable: closure_4, View: hasOwnProperty } = get_ActivityIndicator);
 const jsxProd = fn(21);
 ({ jsx: closure_6, jsxs: metroImportDefault } = jsxProd);
-const createStyles = fn(5044);
+const createStyles = fn(5151);
 let closure_8 = createStyles.createStyles((paddingTop) => {
   const obj = { header: null, closeButton: null, closeIcon: null };
   const rect = {
@@ -83,7 +83,7 @@ export default function CollectiblesShopGiftBadgePostPurchaseModal(currentProgre
     children: null,
   };
   const intl2 = util.intl;
-  obj5.children = intl2.string(_modDef2944.roVAey);
+  obj5.children = intl2.string(_modDef2998.roVAey);
   items[1] = timestampProducer(Text_Text.Text, obj5);
   obj2.children = items;
   const items1 = [

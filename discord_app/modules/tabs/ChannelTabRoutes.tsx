@@ -1,7 +1,7 @@
 // discord_app/modules/tabs/ChannelTabRoutes.tsx
 import _mod1099 from "../../../_runtime/metro/01099__.js";
 import util from "../../intl/index.native.tsx";
-import _modDef4246 from "../conjure/intl/ConjureUntranslated.messages.js";
+import _modDef4353 from "../conjure/intl/ConjureUntranslated.messages.js";
 import matchPathCompat from "../routing/matchPathCompat.tsx";
 import RouteUtils from "../routing/RouteUtils.tsx";
 import Constants from "../../Constants.tsx";
@@ -45,7 +45,7 @@ function getRouteTabForLocation(location) {
       const _HermesInternal = HermesInternal;
       obj7.routePath = "" + pathname + search + str;
       const intl = util.intl;
-      obj7.routeLabel = intl.string(_modDef4246.uk6jhJ);
+      obj7.routeLabel = intl.string(_modDef4353.uk6jhJ);
       tmp5 = obj7;
     }
     obj = matchPathCompat;
@@ -113,12 +113,12 @@ export function getTabLocationForPath(path) {
   }
   const obj2 = { pathname, search: parsePathResult.search, hash: parsePathResult.hash };
 }
-export function isSameTabLocation(atResult, routeTabForLocation1) {
+export function isSameTabLocation(atResult, routeTabForLocation2) {
   if ("route" === atResult.kind) {
-    let tmp = "route" === routeTabForLocation1.kind && atResult.routePath === routeTabForLocation1.routePath;
-    const tmp2 = "route" === routeTabForLocation1.kind && atResult.routePath === routeTabForLocation1.routePath;
+    let tmp = "route" === routeTabForLocation2.kind && atResult.routePath === routeTabForLocation2.routePath;
+    const tmp2 = "route" === routeTabForLocation2.kind && atResult.routePath === routeTabForLocation2.routePath;
   } else {
-    tmp = "channel" === routeTabForLocation1.kind && atResult.channelId === routeTabForLocation1.channelId;
+    tmp = "channel" === routeTabForLocation2.kind && atResult.channelId === routeTabForLocation2.channelId;
   }
   return tmp;
 }

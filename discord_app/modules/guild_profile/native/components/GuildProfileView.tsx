@@ -5,10 +5,10 @@ import useWindowDimensionsDefault from "../../../screen/useWindowDimensions.nati
 import GuildRecordUtils from "../../../../utils/GuildRecordUtils.tsx";
 import themes from "../../../../design/utils/shared/themes.tsx";
 import native from "../../../../../discord_common/js/packages/design/native.tsx";
-import useThemeDefault from "../../../../hooks/useTheme.tsx";
-import LinearGradientDefault from "../../../../../_runtime/05599_LinearGradient.js";
 import useToken from "../../../../design/tokens/native/useToken.tsx";
+import LinearGradientDefault from "../../../../../_runtime/05697_LinearGradient.js";
 import FastImageDefault from "../../../../components_native/common/FastImage.tsx";
+import useThemeDefault from "../../../../hooks/useTheme.tsx";
 import utils_getDevicePixelRatioDefault from "../../../../utils/getDevicePixelRatio.web.tsx";
 import guild_profile_GuildProfileUtils from "../GuildProfileUtils.tsx";
 import GuildProfileHeaderDefault from "GuildProfileHeader.tsx";
@@ -63,7 +63,7 @@ const View = fn(17).View;
 const GuildFeatures = fn(1071).GuildFeatures;
 const jsxProd = fn(21);
 ({ jsx: metroImportDefault, jsxs: closure_8 } = jsxProd);
-const createStyles = fn(5044);
+const createStyles = fn(5151);
 let obj2 = {
   container: { backgroundColor: nativeDefault.colors.BACKGROUND_BASE_LOW },
   colorBanner: { height: 140, width: "100%" },
@@ -135,7 +135,7 @@ export default function GuildProfileView(disableNameNavigation) {
   }
   if (tmp7Result) {
     const obj4 = { variant: "body-md/medium", color: "text-subtle", children: guildProfile.description };
-    tmp7Result = closure_7(guildProfile(5635).Text, obj4);
+    tmp7Result = closure_7(guildProfile(5670).Text, obj4);
   }
   const items2 = [
     tmp7Result,

@@ -5,8 +5,8 @@ import native from "../../../../design/void/native.tsx";
 import AnalyticsUtilsDefault from "../../../../utils/AnalyticsUtils.tsx";
 import ActionSheetActionCreatorsDefault from "../../../action_sheet/native/ActionSheetActionCreators.tsx";
 import Text_Text from "../../../../design/components/Text/native/Text.tsx";
-import ToastUtils from "../../../toast/native/ToastUtils.tsx";
 import transitionToChannel from "../../../routing/transitionToChannel.tsx";
+import ToastUtils from "../../../toast/native/ToastUtils.tsx";
 import AnalyticsLocationDefault from "../../../app_analytics/AnalyticsLocation.tsx";
 import instant_invite_InstantInviteUtils from "../../../instant_invite/native/InstantInviteUtils.tsx";
 import GuildProgressUtils from "../GuildProgressUtils.tsx";
@@ -41,7 +41,7 @@ class GuildProgressHeader {
   }
 }
 const View = fn(17).View;
-const GuildProgressConstants = fn(13462);
+const GuildProgressConstants = fn(13215);
 ({ AnalyticsSetupTypes: closure_8, AnalyticsActions: closure_9 } = GuildProgressConstants);
 const Constants = fn(1071);
 ({
@@ -52,7 +52,7 @@ const Constants = fn(1071);
 } = Constants);
 const jsxProd = fn(21);
 ({ jsx: closure_14, jsxs: closure_15 } = jsxProd);
-const createStyles = fn(5044);
+const createStyles = fn(5151);
 let obj2 = {
   container: { padding: 16 },
   header: { alignItems: "center", paddingTop: 8, paddingBottom: 16 },
@@ -94,14 +94,14 @@ export default function GuildProgressActionSheet(guild) {
             return obj3;
           } else {
             let base64;
-            tmp5(8575).init(View);
-            const obj6 = tmp5(8575);
-            tmp2(13467).hideActionSheet(id.id);
-            const obj7 = tmp2(13467);
+            tmp5(9135).init(View);
+            const obj6 = tmp5(9135);
+            tmp2(13221).hideActionSheet(id.id);
+            const obj7 = tmp2(13221);
             const obj4 = { size };
             dependencyMap = 1;
             c3 = 1;
-            const obj5 = { value: tmp5(8138).openImagePicker(obj4), done: false };
+            const obj5 = { value: tmp5(6485).openImagePicker(obj4), done: false };
             return obj5;
           }
         } else if (arg0 === 1) {
@@ -114,8 +114,8 @@ export default function GuildProgressActionSheet(guild) {
         } else {
           base64 = value.base64;
           if (null != base64) {
-            tmp5(8575).updateIcon(closure_129_5, base64);
-            const obj = tmp5(8575);
+            tmp5(9135).updateIcon(closure_129_5, base64);
+            const obj = tmp5(9135);
           }
           c3 = 3;
           return { value: "JSON", done: "JSON" };

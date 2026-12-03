@@ -1,6 +1,6 @@
 // discord_app/modules/voice_panel/native/card/useUserTileBackground.tsx
-import useProfileTileGradientDefault from "../../../calls/native/useProfileTileGradient.tsx";
 import DominantColorUtils from "DominantColorUtils.tsx";
+import useProfileTileGradientDefault from "../../../calls/native/useProfileTileGradient.tsx";
 import size from "../../../../../_runtime/metro/00002__.js";
 
 const result = size.fileFinishedImporting("modules/voice_panel/native/card/useUserTileBackground.tsx");

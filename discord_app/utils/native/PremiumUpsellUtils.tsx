@@ -1,18 +1,18 @@
 // discord_app/utils/native/PremiumUpsellUtils.tsx
 import util from "../../intl/index.native.tsx";
 import AnalyticsUtilsDefault from "../AnalyticsUtils.tsx";
-import asyncRequireImpl from "../../../_runtime/02121_asyncRequireImpl.js";
+import asyncRequireImpl from "../../../_runtime/02122_asyncRequireImpl.js";
 import PremiumUtils from "../PremiumUtils.tsx";
-import ChatInputUtils from "ChatInputUtils.tsx";
 import ActionSheetActionCreatorsDefault from "../../modules/action_sheet/native/ActionSheetActionCreators.tsx";
-import openPremiumModalDefault from "../../modules/premium/native/openPremiumModal.tsx";
-import _modDef9588 from "../../../_runtime/metro/09588__.js";
-import _modDef9589 from "../../../_runtime/metro/09589__.js";
-import _modDef9590 from "../../../_runtime/metro/09590__.js";
-import _modDef9591 from "../../../_runtime/metro/09591__.js";
-import _modDef9592 from "../../../_runtime/metro/09592__.js";
-import _modDef9593 from "../../../_runtime/metro/09593__.js";
+import ChatInputUtils from "ChatInputUtils.tsx";
+import _modDef9884 from "../../../_runtime/metro/09884__.js";
+import _modDef9885 from "../../../_runtime/metro/09885__.js";
+import _modDef9886 from "../../../_runtime/metro/09886__.js";
+import _modDef9887 from "../../../_runtime/metro/09887__.js";
+import _modDef9888 from "../../../_runtime/metro/09888__.js";
+import _modDef9889 from "../../../_runtime/metro/09889__.js";
 import PremiumFeaturesCards from "../../modules/user_settings/premium/native/PremiumFeaturesCards.tsx";
+import openPremiumModalDefault from "../../modules/premium/native/openPremiumModal.tsx";
 import noop from "../../../_runtime/metro/00019__.js";
 import UserStore from "../../stores/UserStore.tsx";
 
@@ -207,7 +207,7 @@ export default {
       if (!analyticsLocation(analyticsLocations[13])(initialUpsellKey)) {
         let obj = {
           importer() {
-            return asyncRequireImpl(9658, dependencyMap.paths).then((result) => {
+            return asyncRequireImpl(9962, dependencyMap.paths).then((result) => {
               closure_0 = result.default;
               return (arg0) => {
                 const obj = {};
@@ -237,7 +237,7 @@ export default {
 export function getUpsellItems() {
   const obj = {
     key: constants3.GLOBAL_EMOJI,
-    image: _modDef9588,
+    image: _modDef9884,
     activeTitle: null,
     passiveTitle: null,
     description: null,
@@ -251,7 +251,7 @@ export function getUpsellItems() {
   items = [obj, , , , ,];
   const obj2 = {
     key: constants3.ANIMATED_EMOJI,
-    image: _modDef9589,
+    image: _modDef9885,
     activeTitle: null,
     passiveTitle: null,
     description: null,
@@ -265,7 +265,7 @@ export function getUpsellItems() {
   items[1] = obj2;
   const obj3 = {
     key: constants3.ANIMATED_AVATAR,
-    image: _modDef9590,
+    image: _modDef9886,
     activeTitle: null,
     passiveTitle: null,
     description: null,
@@ -277,7 +277,7 @@ export function getUpsellItems() {
   const intl9 = util.intl;
   obj3.description = intl9.format(util.t["Tso/Fn"], {});
   items[2] = obj3;
-  const obj4 = { key: constants3.UPLOAD, image: _modDef9591, activeTitle: null, passiveTitle: null, description: null };
+  const obj4 = { key: constants3.UPLOAD, image: _modDef9887, activeTitle: null, passiveTitle: null, description: null };
   const intl10 = util.intl;
   obj4.activeTitle = intl10.string(util.t["1EOZqw"]);
   const intl11 = util.intl;
@@ -289,7 +289,7 @@ export function getUpsellItems() {
   obj5.maxUploadPremium = PremiumUtils.getMaxFileSizeForPremiumType(React6.TIER_2);
   obj4.description = intl12.format(util.t.DUT5IC, obj5);
   items[3] = obj4;
-  const obj7 = { key: constants3.BADGE, image: _modDef9592, activeTitle: null, passiveTitle: null, description: null };
+  const obj7 = { key: constants3.BADGE, image: _modDef9888, activeTitle: null, passiveTitle: null, description: null };
   const intl14 = util.intl;
   obj7.activeTitle = intl14.string(util.t["602BK4"]);
   const intl15 = util.intl;
@@ -299,7 +299,7 @@ export function getUpsellItems() {
   items[4] = obj7;
   const obj8 = {
     key: constants3.APP_ICONS,
-    image: _modDef9593,
+    image: _modDef9889,
     activeTitle: null,
     passiveTitle: null,
     description: null,

@@ -1,6 +1,6 @@
 // discord_app/modules/message_request/hooks/useIsMessageRequestRestrictedViewer.tsx
-import SettingsDefaultFeature from "../../../../discord_common/js/shared/shared-constants/SettingsDefaultFeature.tsx";
 import AgeVerificationUtils from "../../age_assurance/AgeVerificationUtils.tsx";
+import SettingsDefaultFeature from "../../../../discord_common/js/shared/shared-constants/SettingsDefaultFeature.tsx";
 import size from "../../../../_runtime/metro/00002__.js";
 
 const result = size.fileFinishedImporting("modules/message_request/hooks/useIsMessageRequestRestrictedViewer.tsx");

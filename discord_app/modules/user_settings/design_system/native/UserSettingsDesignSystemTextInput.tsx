@@ -1,23 +1,22 @@
 // discord_app/modules/user_settings/design_system/native/UserSettingsDesignSystemTextInput.tsx
 import nativeDefault from "../../../../../discord_common/js/packages/tokens/native.tsx";
 import ActionSheetActionCreatorsDefault from "../../../action_sheet/native/ActionSheetActionCreators.tsx";
-import Sheet_BottomSheet from "../../../../design/components/Sheet/native/BottomSheet.native.tsx";
+import Stack_Stack from "../../../../design/components/Stack/native/Stack.native.tsx";
 import Text_Text from "../../../../design/components/Text/native/Text.tsx";
 import components_Button_Button from "../../../../design/components/Button/native/Button.native.tsx";
-import Stack_Stack from "../../../../design/components/Stack/native/Stack.native.tsx";
-import Card from "../../../../design/components/Card/native/Card.native.tsx";
 import TextIcon from "../../../../design/components/Icon/native/redesign/generated/TextIcon.tsx";
 import AtIcon from "../../../../design/components/Icon/native/redesign/generated/AtIcon.tsx";
+import Card from "../../../../design/components/Card/native/Card.native.tsx";
 import TextInput from "../../../../design/components/TextInput/native/TextInput.native.tsx";
 import Input from "../../../../design/components/Input/native/Input.native.tsx";
 import TextField from "../../../../design/components/TextField/native/TextField.native.tsx";
 import Search_SearchBar from "../../../../design/components/Search/native/SearchBar.native.tsx";
 import TextArea from "../../../../design/components/TextInput/native/TextArea.native.tsx";
 import BottomSheetTitleHeader from "../../../../design/components/Sheet/native/BottomSheetTitleHeader.native.tsx";
+import Sheet_BottomSheet from "../../../../design/components/Sheet/native/BottomSheet.native.tsx";
 import IconButton from "../../../../design/components/Button/native/IconButton.native.tsx";
 import SettingsIcon from "../../../../design/components/Icon/native/redesign/generated/SettingsIcon.tsx";
 import GhostInput from "../../../../design/components/TextInput/native/GhostInput.native.tsx";
-import SplitTextInput from "../../../../design/components/SplitTextInput/native/SplitTextInput.native.tsx";
 import _slicedToArray from "../../../../../_runtime/metro/00032__.js";
 import noop from "../../../../../_runtime/metro/00019__.js";
 
@@ -227,7 +226,7 @@ const ScrollView = fn(17).ScrollView;
 const jsxProd = fn(21);
 ({ jsx: closure_6, jsxs: metroImportDefault } = jsxProd);
 let closure_8 = ["US +1", "CA +1", "GB +44", "JP +81"];
-const createStyles = fn(5044);
+const createStyles = fn(5151);
 let obj2 = {
   container: { padding: 16 },
   sample: { backgroundColor: nativeDefault.colors.BACKGROUND_BASE_LOW, borderRadius: nativeDefault.radii.xl },
@@ -276,9 +275,6 @@ export default function UserSettingsDesignSystemTextInput() {
       children:
         "All inputs except TextArea accept a size prop, either sm, md, or lg. By default, inputs will use the large variant.",
     }),
-    ,
-    ,
-    ,
     ,
     ,
     ,
@@ -524,7 +520,7 @@ export default function UserSettingsDesignSystemTextInput() {
   items1[39] = timestampProducer(Text_Text.Text, {
     variant: "body-md/normal",
     children:
-      "Static leading attachments are muted. Passing leadingPressableProps gives them the value color, and pressable leading text is also separated from the value by a divider. Compare the pressable text with the deprecated SplitTextInput below.",
+      "Static leading attachments are muted. Passing leadingPressableProps gives them the value color, and pressable leading text is also separated from the value by a divider.",
   });
   const obj22 = { children: null };
   const items6 = [
@@ -570,49 +566,8 @@ export default function UserSettingsDesignSystemTextInput() {
   items6[4] = timestampProducer(PhoneOrEmailExample, {});
   obj22.children = items6;
   items1[40] = metroImportDefault(Sample, obj22);
-  items1[41] = timestampProducer(Text_Text.Text, {
-    variant: "heading-lg/semibold",
-    children: "Split Text Input (Deprecated)",
-  });
+  items1[41] = timestampProducer(Text_Text.Text, { variant: "heading-lg/semibold", children: "Data Types" });
   items1[42] = timestampProducer(Text_Text.Text, {
-    variant: "body-md/normal",
-    children:
-      "SplitTextInput is deprecated and should not be used in new work; use TextInput with pressable leading text instead. It's kept here for comparison.",
-  });
-  const obj25 = { children: null };
-  const items7 = [
-    timestampProducer(SplitTextInput.SplitTextInput, {
-      label: "SplitTextInput (deprecated)",
-      placeholder: "Phone number",
-      leadingText: "US +1",
-      leadingPressableProps: { accessibilityLabel: "Country code US +1" },
-    }),
-    timestampProducer(SplitTextInput.SplitTextInput, {
-      label: "Small",
-      size: "sm",
-      placeholder: "Placeholder",
-      leadingText: "Click",
-      leadingPressableProps: { accessibilityLabel: "Click" },
-    }),
-    timestampProducer(SplitTextInput.SplitTextInput, {
-      label: "Medium",
-      size: "md",
-      placeholder: "Placeholder",
-      leadingText: "Me",
-      leadingPressableProps: { accessibilityLabel: "Me" },
-    }),
-    timestampProducer(SplitTextInput.SplitTextInput, {
-      label: "Large",
-      size: "lg",
-      placeholder: "Placeholder",
-      leadingText: "Here",
-      leadingPressableProps: { accessibilityLabel: "Here" },
-    }),
-  ];
-  obj25.children = items7;
-  items1[43] = metroImportDefault(Sample, obj25);
-  items1[44] = timestampProducer(Text_Text.Text, { variant: "heading-lg/semibold", children: "Data Types" });
-  items1[45] = timestampProducer(Text_Text.Text, {
     variant: "body-md/normal",
     children:
       "Many special input types will have their own components. All inputs use a similar interface and support roughly the same set of props for styling and functionality. Examples will be added as these different types get implemented.",

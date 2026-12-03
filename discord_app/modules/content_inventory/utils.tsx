@@ -2,9 +2,9 @@
 import SnowflakeUtilsDefault from "../../utils/SnowflakeUtils.tsx";
 import DurationsDefault from "../../utils/Durations.tsx";
 import util from "../../intl/index.native.tsx";
-import _modDef2170 from "../../../_runtime/metro/02170__.js";
-import ContentInventoryTraitType from "../../../discord_common/js/shared/shared-constants/ContentInventoryTraitType.tsx";
+import _modDef2171 from "../../../_runtime/metro/02171__.js";
 import ContentInventoryEntryType from "../../../discord_common/js/shared/shared-constants/ContentInventoryEntryType.tsx";
+import ContentInventoryTraitType from "../../../discord_common/js/shared/shared-constants/ContentInventoryTraitType.tsx";
 import size from "../../../_runtime/metro/00002__.js";
 
 function calculateTimestampDurations(end, now) {
@@ -94,8 +94,8 @@ function formatEndedTimestamp(entry, arg1, timestamp, arg3) {
   if (formatSet === undefined) {
     formatSet = closure_6;
   }
-  const obj2 = _modDef2170(timestamp);
-  const tmp3 = _modDef2170;
+  const obj2 = _modDef2171(timestamp);
+  const tmp3 = _modDef2171;
   const diffResult = obj2.diff(tmp3(SnowflakeUtilsDefault.extractTimestamp(entry.id)), "s");
   const absolute = Math.abs(diffResult);
   if (absolute < DurationsDefault.Seconds.MINUTE) {
@@ -388,7 +388,7 @@ export function getResurrectedEntryLastPlayTime(entry) {
   return date;
 }
 export function getFullResurrectedBadgeText(arg0) {
-  const obj = _modDef2170();
+  const obj = _modDef2171();
   const diffResult = obj.diff(arg0, "months");
   const intl = util.intl;
   const obj2 = { months: diffResult, weeks: 0, days: null };

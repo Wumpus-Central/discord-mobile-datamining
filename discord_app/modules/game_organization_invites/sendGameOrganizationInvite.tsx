@@ -5,17 +5,18 @@ import GameOrganizationInviteSendActionCreatorsDefault from "GameOrganizationInv
 import asyncGeneratorStep from "../../../_runtime/00005_asyncGeneratorStep.js";
 
 require = fn;
-let closure_7 = async function _sendGameOrganizationInvite(arg0, arg1, arg2, arg3) {
+let closure_7 = async function _sendGameOrganizationInvite(arg0, arg1, arg2, arg3, arg4) {
   closure_0 = arg0;
   closure_1 = arg1;
   let user = arg2;
   closure_3 = arg3;
-  c7 = 0;
+  closure_4 = arg4;
   c8 = 0;
-  c6 = 0;
-  return (async (arg0, value, arg2, arg3) => {
-    if (c8 === 2) {
-      c8 = 3;
+  c9 = 0;
+  c7 = 0;
+  return (async (arg0, value, arg2, arg3, arg4) => {
+    if (c9 === 2) {
+      c9 = 3;
       throw new TypeError("Generator functions may not be called on executing generators");
     } else if (tmp7 === 3) {
       if (arg0 === 1) {
@@ -28,101 +29,98 @@ let closure_7 = async function _sendGameOrganizationInvite(arg0, arg1, arg2, arg
       }
     } else {
       try {
-        c8 = 2;
-        if (0 === c7) {
+        c9 = 2;
+        if (0 === c8) {
           if (arg0 === 1) {
-            c8 = 3;
+            c9 = 3;
             throw value;
           } else if (arg0 === 2) {
-            c8 = 3;
+            c9 = 3;
             const obj5 = { value, done: true };
             return obj5;
           } else {
-            closure_5 = tmp3;
-            closure_4 = tmp5;
-            closure_132_0 = closure_0;
-            closure_132_1 = user;
-            closure_132_2 = closure_3;
-            closure_132_3 = undefined;
-            closure_132_4 = undefined;
+            closure_6 = tmp3;
+            closure_5 = tmp5;
+            closure_133_0 = closure_0;
+            closure_133_1 = user;
+            closure_133_2 = closure_3;
+            closure_133_3 = undefined;
+            closure_133_4 = undefined;
             setSendState(closure_0, user.id, constants.SENDING);
             const AccessibilityAnnouncer3 = shared.AccessibilityAnnouncer;
             const intl3 = util.intl;
             AccessibilityAnnouncer3.announce(intl3.string(util.t.kC3ZRG));
-            c6 = 1;
+            c7 = 1;
             const _HermesInternal = HermesInternal;
             const combined = "" + closure_0 + ":" + user.id;
-            closure_132_3 = combined;
-            closure_132_4 = map.get(combined);
-            if (null == closure_132_4) {
-              c7 = 2;
-              c8 = 1;
+            closure_133_3 = combined;
+            closure_133_4 = map.get(combined);
+            if (null == closure_133_4) {
+              const obj4 = GameOrganizationInviteSendActionCreatorsDefault;
+              c8 = 2;
+              c9 = 1;
               const obj6 = {
-                value: GameOrganizationInviteSendActionCreatorsDefault.createInvite(
-                  closure_1.applicationId,
-                  closure_1.gameOrganizationId,
-                  user.id,
-                ),
+                value: obj4.createInvite(closure_1.applicationId, closure_1.gameOrganizationId, user.id, closure_4),
                 done: false,
               };
               return obj6;
             } else {
-              closure_133_1(closure_133_2[5]).sendInvite(closure_132_1.id, closure_132_4);
-              c7 = 3;
-              c8 = 1;
-              const obj3 = closure_133_1(closure_133_2[5]);
+              closure_134_1(closure_134_2[5]).sendInvite(closure_133_1.id, closure_133_4);
+              c8 = 3;
+              c9 = 1;
+              const obj3 = closure_134_1(closure_134_2[5]);
             }
           }
         } else {
           if (1 === tmp8) {
-            c6 = 0;
-            closure_133_4(closure_132_0, closure_132_1.id, closure_133_5.ERROR);
-            const AccessibilityAnnouncer = closure_133_0(closure_133_2[3]).AccessibilityAnnouncer;
-            const intl = closure_133_0(closure_133_2[4]).intl;
-            AccessibilityAnnouncer.announce(intl.string(closure_133_0(closure_133_2[4]).t.fEptJP));
-            closure_132_2();
-            c8 = 3;
+            c7 = 0;
+            closure_134_4(closure_133_0, closure_133_1.id, closure_134_5.ERROR);
+            const AccessibilityAnnouncer = closure_134_0(closure_134_2[3]).AccessibilityAnnouncer;
+            const intl = closure_134_0(closure_134_2[4]).intl;
+            AccessibilityAnnouncer.announce(intl.string(closure_134_0(closure_134_2[4]).t.fEptJP));
+            closure_133_2();
+            c9 = 3;
           } else if (2 === tmp8) {
             if (arg0 === 1) {
-              c8 = 3;
+              c9 = 3;
               throw value;
             } else if (arg0 !== 2) {
-              closure_132_4 = value;
-              const result = closure_133_6.set(closure_132_3, closure_132_4);
+              closure_133_4 = value;
+              const result = closure_134_6.set(closure_133_3, closure_133_4);
             }
           } else if (arg0 === 1) {
-            c8 = 3;
+            c9 = 3;
             throw value;
           } else if (arg0 !== 2) {
-            closure_133_6.delete(closure_132_3);
-            closure_133_4(closure_132_0, closure_132_1.id, closure_133_5.SENT);
-            const AccessibilityAnnouncer2 = closure_133_0(closure_133_2[3]).AccessibilityAnnouncer;
-            const intl2 = closure_133_0(closure_133_2[4]).intl;
-            AccessibilityAnnouncer2.announce(intl2.string(closure_133_0(closure_133_2[4]).t.PuLLzP));
-            c6 = 0;
+            closure_134_6.delete(closure_133_3);
+            closure_134_4(closure_133_0, closure_133_1.id, closure_134_5.SENT);
+            const AccessibilityAnnouncer2 = closure_134_0(closure_134_2[3]).AccessibilityAnnouncer;
+            const intl2 = closure_134_0(closure_134_2[4]).intl;
+            AccessibilityAnnouncer2.announce(intl2.string(closure_134_0(closure_134_2[4]).t.PuLLzP));
+            c7 = 0;
           }
-          c6 = 0;
-          c8 = 3;
+          c7 = 0;
+          c9 = 3;
           const obj = { value, done: true };
           return obj;
         }
-        c6 = 0;
-        c8 = 3;
+        c7 = 0;
+        c9 = 3;
         const obj7 = { value, done: true };
         return obj7;
-      } catch (tmp40) {
-        if (tmp4 === c6) {
-          c8 = tmp2;
-          throw tmp40;
+      } catch (tmp42) {
+        if (tmp4 === c7) {
+          c9 = tmp2;
+          throw tmp42;
         } else {
-          c7 = tmp;
+          c8 = tmp;
         }
       }
     }
   })();
 };
-const setSendState = fn(10498).setSendState;
-const InviteSendStates = fn(5777).InviteSendStates;
+const setSendState = fn(10562).setSendState;
+const InviteSendStates = fn(5781).InviteSendStates;
 const map = new Map();
 const size = fn(2);
 let result = size.fileFinishedImporting("modules/game_organization_invites/sendGameOrganizationInvite.tsx");

@@ -2,6 +2,7 @@
 import SmartSearchResultsStoreDefault from "SmartSearchResultsStore.tsx";
 import SmartSearchTypes from "SmartSearchTypes.tsx";
 import QueryTokenizer from "../../../lib/QueryTokenizer.tsx";
+import isSupportedSearchContext from "isSupportedSearchContext.tsx";
 import SearchUtils from "../../search/SearchUtils.tsx";
 
 require = fn;
@@ -13,31 +14,29 @@ function isUnsupportedFilterToken(type) {
   return tmp;
 }
 SmartSearchResultsStoreDefault;
-const SmartSearchConstants = fn(13297);
+const SmartSearchConstants = fn(13051);
 ({ MAX_PRESENTED_CITATIONS: c3, SUGGESTED_SEARCH_CHANNEL_KEY_DELIMITER: closure_4 } = SmartSearchConstants);
-const Constants = fn(1071);
-({ SearchTokenTypes, SearchTypes: hasOwnProperty } = Constants);
-const SearchTabs = fn(9020).SearchTabs;
+const SearchTabs = fn(8995).SearchTabs;
 let items = [,];
-({ FILTER_IN: arr[0], ANSWER_IN: arr[1] } = SearchTokenTypes);
+({ FILTER_IN: arr[0], ANSWER_IN: arr[1] } = fn(1071).SearchTokenTypes);
 const set = new Set(items);
 const size = fn(2);
 const result = size.fileFinishedImporting("modules/intelligence_layer/search/SmartSearchUtils.tsx");
 
 export function getSmartSearchQuery(searchContext, searchQueryString) {
-  if (tmp2) {
+  if (obj.isSupportedSearchContext(searchContext)) {
     const guildIdFromSearchContext = SearchUtils.getGuildIdFromSearchContext(searchContext);
     if (null == guildIdFromSearchContext) {
       return null;
     } else {
       const searchTabFetchId = SearchUtils.getSearchTabFetchId(searchContext, SearchTabs.MESSAGES, searchQueryString);
-      const tmp4Result = SearchUtils;
+      const tmpResult5 = SearchUtils;
       const tokenizeQueryResult = SearchUtils.tokenizeQuery(searchQueryString);
-      const tmp4Result4 = SearchUtils;
+      const tmpResult6 = SearchUtils;
       const searchQueryFromTokens = SearchUtils.getSearchQueryFromTokens(tokenizeQueryResult);
-      const tmp4Result5 = SearchUtils;
+      const tmpResult7 = SearchUtils;
       const nonTokenQuery = SearchUtils.getNonTokenQuery(tokenizeQueryResult);
-      let tmp8 = null;
+      let tmp6 = null;
       if (!tokenizeQueryResult.some(isUnsupportedFilterToken)) {
         const obj2 = {
           queryText: nonTokenQuery,
@@ -54,17 +53,15 @@ export function getSmartSearchQuery(searchContext, searchQueryString) {
         obj2.channelIds = channel_id;
         obj2.searchContext = searchContext;
         obj2.searchQueryString = searchQueryString;
-        tmp8 = obj2;
+        tmp6 = obj2;
       }
-      return tmp8;
+      return tmp6;
     }
+    const tmpResult = SearchUtils;
   } else {
     return null;
   }
-  tmp2 = searchContext.type === constants.GUILD || searchContext.type === tmp.GUILD_CHANNEL;
-}
-export function isSupportedSearchContext(type) {
-  return type.type === constants.GUILD || type.type === tmp.GUILD_CHANNEL;
+  obj = isSupportedSearchContext;
 }
 export function getChannelFilterKey(channelIds) {
   items = [...channelIds];

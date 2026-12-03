@@ -1,7 +1,7 @@
 // discord_app/modules/in_app_reports/native/components/InAppReportsSettingsUpsellsElement.tsx
 import nativeDefault from "../../../../../discord_common/js/packages/tokens/native.tsx";
-import useMountEffectDefault from "../../../../hooks/useMountEffect.tsx";
 import AppAnalyticsUtilsDefault from "../../../app_analytics/AppAnalyticsUtils.tsx";
+import useMountEffectDefault from "../../../../hooks/useMountEffect.tsx";
 import openUserSettings from "../../../user_settings/core/native/openUserSettings.tsx";
 import in_app_reports_ReportUtils from "../../ReportUtils.tsx";
 import SettingsIcon from "../../../../design/components/Icon/native/redesign/generated/SettingsIcon.tsx";
@@ -38,7 +38,7 @@ const Constants = fn(1071);
 ({ AnalyticEvents: metroImportDefault, UserSettingsSections: closure_8 } = Constants);
 const jsxProd = fn(21);
 ({ jsx: closure_9, jsxs: closure_10 } = jsxProd);
-const createStyles = fn(5044);
+const createStyles = fn(5151);
 let obj2 = {
   container: { paddingHorizontal: nativeDefault.space.PX_16 },
   settingsContainer: null,

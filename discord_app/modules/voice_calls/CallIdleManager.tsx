@@ -1,8 +1,8 @@
 // discord_app/modules/voice_calls/CallIdleManager.tsx
 import util from "../../intl/index.native.tsx";
 import Timers from "../../../discord_common/js/packages/timers/Timers.tsx";
-import SelectedChannelActionCreatorsDefault from "../../actions/SelectedChannelActionCreators.tsx";
 import MessageActionCreatorsDefault from "../../actions/MessageActionCreators.tsx";
+import SelectedChannelActionCreatorsDefault from "../../actions/SelectedChannelActionCreators.tsx";
 import CampInDmExperiment from "CampInDmExperiment.tsx";
 import EmbeddedActivitiesStore from "../activities/EmbeddedActivitiesStore.tsx";
 import ChannelStore from "../../stores/ChannelStore.tsx";

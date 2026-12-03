@@ -201,6 +201,25 @@ export function updateEmoji() {
   }
   return applyArgumentsResult;
 }
+export function getFavoriteEmojiNameOrId(id) {
+  let tmp = null;
+  if (null != id) {
+    let name = id.id;
+    if (name == null) {
+      const result = UnicodeEmojisDefault.convertSurrogateToBase(id.surrogates);
+      let name1;
+      if (result != null) {
+        name1 = result.name;
+      }
+      name = name1;
+    }
+    if (name == null) {
+      name = id.name;
+    }
+    tmp = name;
+  }
+  return tmp;
+}
 export function favoriteEmoji(customEmojiFromJoinedGuild) {
   let tmp = null;
   if (null != customEmojiFromJoinedGuild) {
@@ -220,7 +239,7 @@ export function favoriteEmoji(customEmojiFromJoinedGuild) {
   }
   name = tmp;
   if (null != tmp) {
-    const FrecencyUserSettingsActionCreators = name(4874).FrecencyUserSettingsActionCreators;
+    const FrecencyUserSettingsActionCreators = name(4981).FrecencyUserSettingsActionCreators;
     FrecencyUserSettingsActionCreators.updateAsync(
       "favoriteEmojis",
       async (emojis) => {
@@ -273,6 +292,93 @@ export function favoriteEmoji(customEmojiFromJoinedGuild) {
     );
   }
 }
+export function reorderFavoriteEmoji(id, id2) {
+  let tmp = null;
+  if (null != id) {
+    let name = id.id;
+    if (name == null) {
+      const result = name2(5097).convertSurrogateToBase(id.surrogates);
+      let name1;
+      if (result != null) {
+        name1 = result.name;
+      }
+      name = name1;
+      let obj = name2(5097);
+    }
+    if (name == null) {
+      name = id.name;
+    }
+    tmp = name;
+  }
+  name = tmp;
+  let tmp6 = null;
+  if (null != id2) {
+    name2 = id2.id;
+    if (name2 == null) {
+      const result1 = name2(5097).convertSurrogateToBase(id2.surrogates);
+      let name3;
+      if (result1 != null) {
+        name3 = result1.name;
+      }
+      name2 = name3;
+      const obj2 = name2(5097);
+    }
+    if (name2 == null) {
+      name2 = id2.name;
+    }
+    tmp6 = name2;
+  }
+  name2 = tmp6;
+  if (tmp11) {
+    const FrecencyUserSettingsActionCreators = name(4981).FrecencyUserSettingsActionCreators;
+    FrecencyUserSettingsActionCreators.updateAsync(
+      "favoriteEmojis",
+      async (emojis) => {
+        emojis = emojis.emojis;
+        let tmp = emojis;
+        if (GuildAvailabilityStore.totalUnavailableGuilds <= 0) {
+          tmp = emojis;
+          if (GatewayConnectionStore.isConnected()) {
+            const mapped = emojis.map((item) => {
+              customEmojiById = customEmojiById.getCustomEmojiById(item);
+              if (customEmojiById == null) {
+                customEmojiById = emoji.getEmoji(item);
+              }
+              if (customEmojiById == null) {
+                customEmojiById = closure_1_1(dependencyMap[15]).getByName(item);
+                const obj = closure_1_1(dependencyMap[15]);
+              }
+              return customEmojiById;
+            });
+            const found = mapped.filter(GlobalUtils.isNotNullish);
+            items = [];
+            HermesBuiltin.arraySpread(dedupeEmojisByNameOrIdDefault(found).keys(), 0);
+            tmp = items;
+            const obj = dedupeEmojisByNameOrIdDefault(found);
+          }
+        }
+        emojis.emojis = tmp;
+        const emojis1 = emojis.emojis;
+        const index = emojis1.indexOf(name);
+        const emojis2 = emojis.emojis;
+        const index1 = emojis2.indexOf(name2);
+        if (-1 !== index) {
+          if (-1 !== index1) {
+            if (index !== index1) {
+              const emojis3 = emojis.emojis;
+              emojis3.splice(index, 1);
+              const emojis4 = emojis.emojis;
+              emojis4.splice(index1, 0, name);
+            }
+          }
+        }
+        return false;
+      },
+      constants.INFREQUENT_USER_ACTION,
+    );
+  }
+  tmp11 = null != tmp && null != tmp6 && tmp !== tmp6;
+}
 export function unfavoriteEmoji(customEmojiFromJoinedGuild) {
   let tmp = null;
   if (null != customEmojiFromJoinedGuild) {
@@ -292,7 +398,7 @@ export function unfavoriteEmoji(customEmojiFromJoinedGuild) {
   }
   name = tmp;
   if (null != tmp) {
-    const FrecencyUserSettingsActionCreators = name(4874).FrecencyUserSettingsActionCreators;
+    const FrecencyUserSettingsActionCreators = name(4981).FrecencyUserSettingsActionCreators;
     FrecencyUserSettingsActionCreators.updateAsync(
       "favoriteEmojis",
       async (emojis) => {

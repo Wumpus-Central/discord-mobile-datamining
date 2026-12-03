@@ -1,10 +1,10 @@
 // discord_app/modules/devtools/native/components/screens/DevToolsLocalMessageCache.tsx
 import _mod17 from "../../../../../../_runtime/metro/00017__.js";
 import nativeDefault from "../../../../../../discord_common/js/packages/tokens/native.tsx";
-import Text_Text from "../../../../../design/components/Text/native/Text.tsx";
 import Stack_Stack from "../../../../../design/components/Stack/native/Stack.native.tsx";
-import TableRowGroup from "../../../../../design/components/TableRow/native/TableRowGroup.native.tsx";
+import Text_Text from "../../../../../design/components/Text/native/Text.tsx";
 import TableRow from "../../../../../design/components/TableRow/native/TableRow.native.tsx";
+import TableRowGroup from "../../../../../design/components/TableRow/native/TableRowGroup.native.tsx";
 import MessageCacheStatsDefault from "../../../../local_message_caching/MessageCacheStats.tsx";
 import ChannelStore from "../../../../../stores/ChannelStore.tsx";
 import jsxProd from "../../../../../../_runtime/react/00021_jsxProd.js";

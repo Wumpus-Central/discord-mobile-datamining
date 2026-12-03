@@ -4,9 +4,9 @@ import DurationsDefault from "../../utils/Durations.tsx";
 import ComponentDispatchUtils from "../../utils/ComponentDispatchUtils.tsx";
 import util from "../../intl/index.native.tsx";
 import EmojiUtils from "../../utils/EmojiUtils.tsx";
-import MessageReactionsTypes from "../messages/MessageReactionsTypes.tsx";
 import AlertActionCreatorsDefault from "../../actions/AlertActionCreators.tsx";
 import ThreadActionCreatorsDefault from "../threads/ThreadActionCreators.tsx";
+import MessageReactionsTypes from "../messages/MessageReactionsTypes.tsx";
 import asyncGeneratorStep from "../../../_runtime/00005_asyncGeneratorStep.js";
 import AuthenticationStore from "../../stores/AuthenticationStore.tsx";
 import ChannelStore from "../../stores/ChannelStore.tsx";
@@ -867,7 +867,7 @@ let closure_23 = async function _removeReaction(arg0) {
                     if (burst != null) {
                       burst = burst.burst;
                     }
-                    const AccessibilityAnnouncer = channelId(5051).AccessibilityAnnouncer;
+                    const AccessibilityAnnouncer = channelId(5158).AccessibilityAnnouncer;
                     intl = channelId(1112).intl;
                     if (!burst) {
                       const obj6 = { name: tmp2.name };

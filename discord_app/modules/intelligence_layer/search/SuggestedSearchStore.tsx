@@ -20,7 +20,7 @@ let closure_4 = new privDefault({ max: MAX_CACHED_SUGGESTED_SEARCH_CHANNELS });
 const Store = initializeDefault.Store;
 class SuggestedSearchStore extends Store {}
 const prototype = SuggestedSearchStore.prototype;
-prototype["getNextSuggestions"] = function getNextSuggestions(channelIds, arg1) {
+prototype["getNextSuggestions"] = function getNextSuggestions(channelIds, windowSize) {
   channelIds = channelIds.channelIds;
   if (0 === channelIds.length) {
     let peekResult = closure_3.peek(tmp);
@@ -38,14 +38,14 @@ prototype["getNextSuggestions"] = function getNextSuggestions(channelIds, arg1) 
     let suggestedSearches = items;
   } else if (0 === peekResult1.suggestedSearches.length) {
     suggestedSearches = items;
-  } else if (peekResult1.suggestedSearches.length < arg1) {
+  } else if (peekResult1.suggestedSearches.length < windowSize) {
     suggestedSearches = peekResult1.suggestedSearches;
   } else {
     const suggestedSearches1 = peekResult1.suggestedSearches;
-    const substr = suggestedSearches1.slice(peekResult1.currentIndex, peekResult1.currentIndex + arg1);
-    const result = (peekResult1.currentIndex + arg1) % peekResult1.suggestedSearches.length;
+    const substr = suggestedSearches1.slice(peekResult1.currentIndex, peekResult1.currentIndex + windowSize);
+    const result = (peekResult1.currentIndex + windowSize) % peekResult1.suggestedSearches.length;
     suggestedSearches = substr;
-    if (result < arg1) {
+    if (result < windowSize) {
       const push = substr.push;
       const suggestedSearches2 = peekResult1.suggestedSearches;
       items = [];

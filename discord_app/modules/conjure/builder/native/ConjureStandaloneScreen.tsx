@@ -1,10 +1,10 @@
 // discord_app/modules/conjure/builder/native/ConjureStandaloneScreen.tsx
 import nativeDefault from "../../../../../discord_common/js/packages/tokens/native.tsx";
 import util from "../../../../intl/index.native.tsx";
-import _modDef4246 from "../../intl/ConjureUntranslated.messages.js";
+import _modDef4353 from "../../intl/ConjureUntranslated.messages.js";
+import ConjureActivity from "../../projects/ConjureActivity.tsx";
 import GuildIcon from "../../../guild/native/GuildIcon.tsx";
 import NavigatorHeader from "../../../../design/components/Navigator/native/NavigatorHeader.native.tsx";
-import ConjureActivity from "../../projects/ConjureActivity.tsx";
 import ConjureActionCreators from "../../projects/ConjureActionCreators.tsx";
 import PressableNavigatorBackIcon from "../../../main_tabs_v2/native/shared_components/navigator/PressableNavigatorBackIcon.tsx";
 import ConjureChatSceneDefault from "ConjureChatScene.tsx";
@@ -27,12 +27,12 @@ function ServerProjectsHeader(guild) {
   if (null == guild) {
     const obj = { title: null };
     const intl = util.intl;
-    obj.title = intl.string(_modDef4246.uk6jhJ);
+    obj.title = intl.string(_modDef4353.uk6jhJ);
     let obj2 = obj;
   } else {
     obj2 = { title: guild.name, subtitle: null, icon: null };
     const intl2 = util.intl;
-    obj2.subtitle = intl2.string(_modDef4246.IF7qLs);
+    obj2.subtitle = intl2.string(_modDef4353.IF7qLs);
     const obj3 = { style: tmp.headerGuildIcon, children: null };
     const obj4 = { guild, size: GuildIcon.GuildIconSizes.XSMALL_20, selected: false };
     obj3.children = closure_1_11(GuildIconDefault, obj4);
@@ -61,7 +61,7 @@ function GlobalChatScene(projectId) {
     },
     items1,
   );
-  return closure_11(fallbackGuildId(18460), { guildId, projectId, entryPoint, onExit });
+  return closure_11(fallbackGuildId(18627), { guildId, projectId, entryPoint, onExit });
 }
 function RoutedProjectOpener(request) {
   request = request.request;
@@ -101,7 +101,7 @@ const View = fn(17).View;
 const Permissions = fn(1071).Permissions;
 const jsxProd = fn(21);
 ({ jsx: closure_11, Fragment: closure_12, jsxs: map1 } = jsxProd);
-const createStyles = fn(5044);
+const createStyles = fn(5151);
 let obj2 = { headerGuildIcon: { flexShrink: 0, marginRight: nativeDefault.space.PX_8 } };
 let closure_14 = createStyles.createStyles(obj2);
 const size = fn(2);
@@ -193,11 +193,12 @@ export default function ConjureStandaloneScreen(guildId) {
   ];
   const effect = obj2.useEffect(() => {
     if (isConjureMobileEnabled) {
-      let tmp4;
-      if (!closure_5) {
-        tmp4 = guildId;
+      const obj = ConjureActionCreators;
+      if (closure_5) {
+        obj.listMyProjects();
+      } else {
+        obj.listGuildProjects(guildId);
       }
-      ConjureActionCreators.listProjects(tmp4);
     }
   }, items7);
   const items8 = [stateFromStores, isConjureMobileEnabled, onClose];
@@ -245,7 +246,7 @@ export default function ConjureStandaloneScreen(guildId) {
     if (closure_5) {
       const obj2 = { title: null };
       const intl = util.intl;
-      obj2.title = intl.string(_modDef4246.uk6jhJ);
+      obj2.title = intl.string(_modDef4353.uk6jhJ);
       let tmpResult = closure_2_11(NavigatorHeader.NavigatorHeader, obj2);
     } else {
       const obj = { guild: stateFromStores };

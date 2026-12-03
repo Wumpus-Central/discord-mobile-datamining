@@ -2,9 +2,9 @@
 import util from "../../../intl/index.native.tsx";
 import UserSettings from "../../user_settings/UserSettings.tsx";
 import createStyles from "../../../design/components/Styles/native/createStyles.tsx";
-import ChannelListLayoutTypes from "../../main_tabs_v2/ChannelListLayoutTypes.tsx";
 import RowGeneratorDefault from "../../messages/native/renderer/RowGenerator.tsx";
 import RowGeneratorTypes from "../../messages/native/renderer/RowGeneratorTypes.tsx";
+import ChannelListLayoutTypes from "../../main_tabs_v2/ChannelListLayoutTypes.tsx";
 import noop from "../../../../_runtime/metro/00019__.js";
 
 require = fn;
@@ -15,7 +15,7 @@ function ICYMIMessageRowPreview(pointerEvents) {
   if (str === undefined) {
     str = "none";
   }
-  const tmp = messageOptions(5253)();
+  const tmp = messageOptions(5956)();
   let obj = createStyles;
   dependencyMap = obj.createNativeStyleProperties({ seeMoreLabelColor: messageOptions(575).colors.TEXT_DEFAULT })(tmp);
   const RenderEmbeds = UserSettings.RenderEmbeds;
@@ -48,7 +48,7 @@ function ICYMIMessageRowPreview(pointerEvents) {
     });
     return obj;
   }, items);
-  return setting2(messageOptions(9081), {
+  return setting2(messageOptions(9915), {
     pointerEvents: str,
     horizontalOffset: 0,
     modifyRow(arg0) {
@@ -202,11 +202,11 @@ export const MessageRowPreview = noop.memo(function MessageRowPreview(message) {
     obj.pointerEvents = merged.pointerEvents;
     return obj;
   }, items);
-  const tmp3 = merged(5658)(message);
+  const tmp3 = merged(6532)(message);
   let obj = {};
   const merged1 = Object.assign(memo);
   const obj2 = {};
-  const merged2 = Object.assign(message(8227).DEFAULT_OPTIONS);
+  const merged2 = Object.assign(message(8306).DEFAULT_OPTIONS);
   obj2.ignoreMentioned = true;
   obj2.renderReplies = false;
   obj2.renderThreadEmbeds = false;

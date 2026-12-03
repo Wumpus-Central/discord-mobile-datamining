@@ -1,7 +1,7 @@
 // discord_app/modules/guilds_bar/native/GuildsBarDnDStore.tsx
 import SentryUtilsDefault from "../../../utils/SentryUtils.native.tsx";
 import ReactBatchUpdates from "../../../../discord_common/js/shared/utils/ReactBatchUpdates.native.tsx";
-import _mod4959 from "../../../../_runtime/metro/04959__.js";
+import _mod5066 from "../../../../_runtime/metro/05066__.js";
 import SortedGuildStore from "../../../stores/SortedGuildStore.tsx";
 import identity from "../../../../_runtime/metro/01259__.js";
 import size from "../../../../_runtime/metro/00002__.js";
@@ -18,24 +18,24 @@ const withEqualityFn = identity.createWithEqualityFn((arg0, arg1) => {
     dragSpecs: "Boolean",
     overSpecs: "fileFinishedImporting",
     dropSpecs: "AnalyticEvents",
-    dragRegion: require("../../../../_runtime/metro/01655__.js").makeMutable({ min: 0, max: 0 }),
+    dragRegion: require("../../../../_runtime/metro/01656__.js").makeMutable({ min: 0, max: 0 }),
     gestureState: null,
     dragDropInProgress: null,
-    listInsets: "kiss_man_man_tone2_tone5",
-    scrollPosition: "kiss_man_man_medium_light_skin_tone_dark_skin_tone",
-    windowSize: true,
-    setStateShallow: true,
-    dropStart: true,
-    dropComplete: true,
+    listInsets: "scream_cat",
+    scrollPosition: "weary_cat",
+    windowSize: "crying_cat_face",
+    setStateShallow: "crying_cat",
+    dropStart: "handshake",
+    dropComplete: "shaking_hands",
   };
-  let obj2 = require("../../../../_runtime/metro/01655__.js");
-  obj.gestureState = require("../../../../_runtime/metro/01655__.js").makeMutable(obj);
-  let obj3 = require("../../../../_runtime/metro/01655__.js");
-  obj.dragDropInProgress = require("../../../../_runtime/metro/01655__.js").makeMutable(false);
-  let obj4 = require("../../../../_runtime/metro/01655__.js");
-  obj.listInsets = require("../../../../_runtime/metro/01655__.js").makeMutable({ start: 0, end: 0 });
-  let obj5 = require("../../../../_runtime/metro/01655__.js");
-  obj.scrollPosition = require("../../../../_runtime/metro/01655__.js").makeMutable(0);
+  let obj2 = require("../../../../_runtime/metro/01656__.js");
+  obj.gestureState = require("../../../../_runtime/metro/01656__.js").makeMutable(obj);
+  let obj3 = require("../../../../_runtime/metro/01656__.js");
+  obj.dragDropInProgress = require("../../../../_runtime/metro/01656__.js").makeMutable(false);
+  let obj4 = require("../../../../_runtime/metro/01656__.js");
+  obj.listInsets = require("../../../../_runtime/metro/01656__.js").makeMutable({ start: 0, end: 0 });
+  let obj5 = require("../../../../_runtime/metro/01656__.js");
+  obj.scrollPosition = require("../../../../_runtime/metro/01656__.js").makeMutable(0);
   obj.setStateShallow = function setStateShallow(obj) {
     closure_0 = obj;
     const tmp = closure_1();
@@ -68,7 +68,7 @@ const withEqualityFn = identity.createWithEqualityFn((arg0, arg1) => {
       );
       throw error;
     } else {
-      dropSpecs(1264).batchUpdates(() => dropSpecs({ dropSpecs, dragSpecs: "t", overSpecs: "assign" }));
+      dropSpecs(1264).batchUpdates(() => dropSpecs({ dropSpecs, dragSpecs: "t", overSpecs: "backgroundColor" }));
       const _clearTimeout = clearTimeout;
       clearTimeout(timeout);
       const _setTimeout = setTimeout;
@@ -217,7 +217,7 @@ export function useItemDragState(guildId, flag) {
     obj.itemSize = num;
     obj.dragDropInProgress = dragDropInProgress;
     return obj;
-  }, _mod4959.shallow);
+  }, _mod5066.shallow);
 }
 export function useFolderBGHeightOffset(arg0) {
   closure_0 = arg0;

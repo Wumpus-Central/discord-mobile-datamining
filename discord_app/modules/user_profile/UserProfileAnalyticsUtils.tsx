@@ -283,8 +283,8 @@ function trackUserProfileAction(dependencyMap) {
   obj2.has_unread_indicator = hasUnreadIndicator;
   obj.track(AnalyticEvents.USER_PROFILE_ACTION, obj2);
 }
-const FetchState = fn(6390).FetchState;
-const constants = fn(6138).TrackUserProfileProperties;
+const FetchState = fn(7508).FetchState;
+const constants = fn(8674).TrackUserProfileProperties;
 const AnalyticEvents = fn(1071).AnalyticEvents;
 const StatusTypes = fn(1082).StatusTypes;
 const size = fn(2);

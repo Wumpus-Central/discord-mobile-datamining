@@ -1,8 +1,8 @@
 // discord_app/modules/guild_automod/native/components/RuleActionRows.tsx
 import nativeDefault from "../../../../../discord_common/js/packages/tokens/native.tsx";
 import util from "../../../../intl/index.native.tsx";
-import Text_Text from "../../../../design/components/Text/native/Text.tsx";
 import Stack_Stack from "../../../../design/components/Stack/native/Stack.native.tsx";
+import Text_Text from "../../../../design/components/Text/native/Text.tsx";
 import TableRow from "../../../../design/components/TableRow/native/TableRow.native.tsx";
 import FormCheckbox from "../../../../design/components/Forms/native/FormCheckbox.native.tsx";
 import getActionInfo from "../getActionInfo.tsx";
@@ -61,11 +61,11 @@ function RuleActionRow(onPress) {
     return timestampProducer(TableRow.TableRow, obj2);
   }
 }
-let closure_4 = fn(4974).GUILD_SELECTABLE_CHANNELS_KEY;
-const AutomodActionType = fn(12531).AutomodActionType;
+let closure_4 = fn(5081).GUILD_SELECTABLE_CHANNELS_KEY;
+const AutomodActionType = fn(12279).AutomodActionType;
 const jsxProd = fn(21);
 ({ jsx: closure_6, jsxs: metroImportDefault } = jsxProd);
-const createStyles = fn(5044);
+const createStyles = fn(5151);
 let obj2 = { subLabel: { marginTop: nativeDefault.space.PX_4 } };
 let closure_8 = createStyles.createStyles(obj2);
 const size = fn(2);
@@ -74,7 +74,7 @@ const result = size.fileFinishedImporting("modules/guild_automod/native/componen
 export default function RuleActionRows(rule) {
   rule = rule.rule;
   const onChangeRule = rule.onChangeRule;
-  const availableActionTypes = rule(19951).getAvailableActionTypes(rule.triggerType);
+  const availableActionTypes = rule(20132).getAvailableActionTypes(rule.triggerType);
   let tmp3 = null;
   if (0 !== availableActionTypes.length) {
     let obj2 = { title: null, hasIcons: true, children: null };
@@ -207,7 +207,7 @@ export default function RuleActionRows(rule) {
         actionType,
       );
     });
-    tmp3 = closure_6(tmp(6141).TableRowGroup, obj2);
+    tmp3 = closure_6(tmp(6847).TableRowGroup, obj2);
   }
   return tmp3;
 }

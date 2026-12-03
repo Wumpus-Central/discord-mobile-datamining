@@ -3,9 +3,9 @@ import nativeDefault from "../../../../discord_common/js/packages/tokens/native.
 import util from "../../../intl/index.native.tsx";
 import ColorUtils from "../../../utils/ColorUtils.tsx";
 import themes from "../../../design/utils/shared/themes.tsx";
-import useTheme from "../../../hooks/useTheme.tsx";
 import useToken from "../../../design/tokens/native/useToken.tsx";
 import Text_Text from "../../../design/components/Text/native/Text.tsx";
+import useTheme from "../../../hooks/useTheme.tsx";
 import Pressables from "../../../design/void/Pressables/native/Pressables.tsx";
 import NitroWheelIcon from "../../../design/components/Icon/native/redesign/generated/NitroWheelIcon.tsx";
 import hooks_QuestHooks from "../hooks/QuestHooks.tsx";
@@ -23,7 +23,7 @@ const jsxProd = fn(21);
 ({ jsx: closure_6, Fragment: metroImportDefault, jsxs: closure_8 } = jsxProd);
 const start = { x: 0, y: 0 };
 const end = { x: 1, y: 0 };
-const createStyles = fn(5044);
+const createStyles = fn(5151);
 let obj2 = {
   fullGradientContainer: {
     borderRadius: nativeDefault.radii.round,
@@ -127,7 +127,7 @@ export function QuestOrbMultiplierPerkPill(questId) {
     obj16.style = items3;
     if (!tmp13) {
       const obj18 = { style: tmp.fullGradient, colors: items, start, end };
-      tmp21Result = tmp21(orbMultiplierEligibility(5599), obj18);
+      tmp21Result = tmp21(orbMultiplierEligibility(5697), obj18);
     }
     const items4 = [tmp21Result];
     const obj19 = { style: tmp.fullGradientContent, children: closure_8(closure_7, obj13) };

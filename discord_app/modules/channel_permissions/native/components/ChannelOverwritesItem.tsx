@@ -2,14 +2,14 @@
 import util from "../../../../intl/index.native.tsx";
 import native from "../../../../design/void/native.tsx";
 import useA11yRolesNative from "../../../../../discord_common/js/packages/design/hooks/useA11yRolesNative.tsx";
-import Text_Text from "../../../../design/components/Text/native/Text.tsx";
 import AlertModal from "../../../../design/components/AlertModal/native/AlertModal.native.tsx";
+import Text_Text from "../../../../design/components/Text/native/Text.tsx";
 import TableRow from "../../../../design/components/TableRow/native/TableRow.native.tsx";
 import FormCheckbox from "../../../../design/components/Forms/native/FormCheckbox.native.tsx";
 import ChannelPermissionsUtilsAll from "../../ChannelPermissionsUtils.tsx";
 import ShieldUserIcon from "../../../../design/components/Icon/native/redesign/generated/ShieldUserIcon.tsx";
-import _modDef8560 from "../../../../../_runtime/metro/08560__.js";
-import _modDef8561 from "../../../../../_runtime/metro/08561__.js";
+import _modDef9120 from "../../../../../_runtime/metro/09120__.js";
+import _modDef9121 from "../../../../../_runtime/metro/09121__.js";
 import noop from "../../../../../_runtime/metro/00019__.js";
 import UserStore from "../../../../stores/UserStore.tsx";
 
@@ -59,8 +59,8 @@ function RemoveIcon(item) {
       prop = tmp.rowRemoveIconDisabled;
     }
     let obj2 = { style: prop };
-    obj.children = closure_7(item(7285).CircleXIcon, obj2);
-    tmp3Result = closure_7(item(6153).PressableOpacity, obj);
+    obj.children = closure_7(item(6879).CircleXIcon, obj2);
+    tmp3Result = closure_7(item(6765).PressableOpacity, obj);
   }
   return tmp3Result;
 }
@@ -141,7 +141,7 @@ function MemberItem(arg0) {
   if (item.rowType === RowType.OWNER) {
     const obj3 = {
       size: native.Icon.Sizes.REFRESH_SMALL_16,
-      source: _modDef8560,
+      source: _modDef9120,
       disableColor: true,
       style: tmp.ownerIcon,
     };
@@ -190,7 +190,7 @@ function EmptyRoleItem(item) {
   const obj = { icon: null, label: null };
   const tmp = closure_9();
   obj.icon = metroImportDefault(native.Icon, {
-    source: _modDef8561,
+    source: _modDef9121,
     color: item.colorString,
     size: native.IconSizes.MEDIUM,
     style: closure_9().roleIcon,
@@ -240,10 +240,10 @@ class ChannelOverwritesItem {
   }
 }
 const View = fn(17).View;
-const RowType = fn(7843).RowType;
+const RowType = fn(7908).RowType;
 const jsxProd = fn(21);
 ({ jsx: metroImportDefault, jsxs: closure_8 } = jsxProd);
-const createStyles = fn(5044);
+const createStyles = fn(5151);
 let closure_9 = createStyles.createStyles({
   nameWrapper: { flexDirection: "row", alignItems: "flex-end", marginRight: 16 },
   name: { paddingRight: 4 },

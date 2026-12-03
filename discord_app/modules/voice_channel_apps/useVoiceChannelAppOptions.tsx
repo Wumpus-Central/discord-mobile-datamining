@@ -54,7 +54,7 @@ export function useVoiceChannelAppSettingOptions(guildId, application_id) {
   closure_129_0 = guildId;
   items = [guildId];
   const effect = getOrFetchApplication.useEffect(() => {
-    ConjureActionCreators.listProjects(closure_0);
+    ConjureActionCreators.listGuildProjects(closure_0);
   }, items);
   const items1 = [ConjureProjectStore];
   const stateFromStoresArray = require("initialize").useStateFromStoresArray(items1, () => ref.getOwnedProjects());
@@ -76,7 +76,7 @@ export function useVoiceChannelAppSettingOptions(guildId, application_id) {
     () => application_id.map((application_id) => application_id.application_id),
     items5,
   );
-  const tmp9 = memo5(7516)(memo1, false);
+  const tmp9 = memo5(7572)(memo1, false);
   closure_129_4 = tmp9;
   let obj3 = require("initialize");
   const tmp8 = memo5;
@@ -173,7 +173,7 @@ export function useVoiceChannelAppSettingOptions(guildId, application_id) {
       }),
     items11,
   );
-  const tmp21 = tmp8(7516)(memo4);
+  const tmp21 = tmp8(7572)(memo4);
   closure_129_11 = tmp21;
   const items12 = [memo3, tmp21];
   memo5 = obj.useMemo(

@@ -2,7 +2,7 @@
 import DispatcherDefault from "../../../Dispatcher.tsx";
 import router_utils from "../../routing/router_utils.tsx";
 import PlatformUtils from "../../../utils/PlatformUtils.tsx";
-import Link from "../../../../_runtime/01503_Link.js";
+import Link from "../../../../_runtime/01504_Link.js";
 import ModalActionCreatorsDefault from "../../../actions/ModalActionCreators.tsx";
 import NativePermissionManagerModuleDefault from "../../../../discord_common/js/packages/rtn-codegen/js/NativePermissionManagerModule.tsx";
 import WaterwheelsDiscoverExperiment from "../../waterwheels/WaterwheelsDiscoverExperiment.tsx";
@@ -255,13 +255,13 @@ let closure_23 = async function _getNextOnboardingStep() {
     }
   }
 };
-const NewUserTypes = fn(13708).NewUserTypes;
-const NotificationPermissionConstants = fn(13391);
+const NewUserTypes = fn(13466).NewUserTypes;
+const NotificationPermissionConstants = fn(13143);
 ({ EventActionLocation: closure_9, EventActionType: closure_10 } = NotificationPermissionConstants);
 const Constants = fn(1071);
 ({ PlatformTypes: closure_11, Routes: closure_12 } = Constants);
-const ContactPermissions = fn(13680).ContactPermissions;
-let closure_14 = fn(7873).NotificationAuthorizationStatus;
+const ContactPermissions = fn(13438).ContactPermissions;
+let closure_14 = fn(6486).NotificationAuthorizationStatus;
 const NewUserUtils = "NewUserUtils";
 let obj2 = { key: "enable-notification", shouldShowStep: null };
 let closure_18 = asyncGeneratorStep(async () => {
@@ -523,7 +523,7 @@ let items = [
   },
   {
     key: "accept-invite",
-    shouldShowStep: fn(10430).hasDeferredInvite,
+    shouldShowStep: fn(10499).hasDeferredInvite,
     transitionStep() {
       DispatcherDefault.dispatch({ type: "DEFERRED_INVITE_SHOW" });
     },

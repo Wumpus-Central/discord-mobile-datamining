@@ -179,8 +179,12 @@ function navigateAwayFromChannel(id, guild_id, id2) {
   if (null != GuildStore.getGuild(tmp4)) {
     tmp9 = tmp4;
   }
+  let tmp10 = flag2;
+  if (flag2) {
+    tmp10 = selectedVoiceChannelId === id;
+  }
   let flag3 = false;
-  if (selectedVoiceChannelId === id) {
+  if (tmp10) {
     selectedVoiceChannelId = null;
     flag3 = true;
   }
@@ -193,32 +197,32 @@ function navigateAwayFromChannel(id, guild_id, id2) {
         id = defaultChannel.id;
       }
     }
-    let tmp11 = id;
+    let tmp13 = id;
   } else {
-    tmp11 = id2;
+    tmp13 = id2;
   }
   if (selectedChannelIds[StringResult] === id) {
-    selectedChannelIds[StringResult] = tmp11;
+    selectedChannelIds[StringResult] = tmp13;
     flag3 = true;
   }
-  let tmp16 = null != tmp9;
-  if (tmp16) {
-    tmp16 = mostRecentSelectedTextChannelIds[tmp9] === id;
+  let tmp18 = null != tmp9;
+  if (tmp18) {
+    tmp18 = mostRecentSelectedTextChannelIds[tmp9] === id;
   }
-  if (tmp16) {
+  if (tmp18) {
     delete tmp[tmp2];
     flag3 = true;
   }
-  let tmp19 = SelectedGuildStore.getGuildId() === tmp9;
-  if (tmp19) {
-    let tmp20 = flag2;
-    if (tmp20) {
-      tmp20 = NavigationRouteUtils.getSelectedChannelFromRoute() === id;
+  let tmp21 = SelectedGuildStore.getGuildId() === tmp9;
+  if (tmp21) {
+    let tmp22 = flag2;
+    if (tmp22) {
+      tmp22 = NavigationRouteUtils.getSelectedChannelFromRoute() === id;
     }
-    tmp19 = tmp20;
+    tmp21 = tmp22;
   }
-  if (tmp19) {
-    router_utils.replaceWith(dependencyMap.CHANNEL(tmp4, tmp11));
+  if (tmp21) {
+    router_utils.replaceWith(dependencyMap2.CHANNEL(tmp4, tmp13));
   }
   if (flag3) {
     const Storage = Storage3.Storage;
@@ -334,11 +338,11 @@ function navigateAwayFromSelectedIfInaccessible(guildId) {
 function handleGuildRoleChange(guildId) {
   return navigateAwayFromSelectedIfInaccessible(guildId.guildId);
 }
-const ChannelRecord = fn(4897);
+const ChannelRecord = fn(5004);
 ({ isGuildTextChannelType: closure_12, THREAD_CHANNEL_TYPES: map1 } = ChannelRecord);
 const Constants = fn(1071);
 ({ ChannelTypes: closure_21, ME: closure_22, Permissions: closure_23, Routes: closure_24 } = Constants);
-const isGuildHomeChannel = fn(4900).isGuildHomeChannel;
+const isGuildHomeChannel = fn(5007).isGuildHomeChannel;
 const SelectedChannelStore = "SelectedChannelStore";
 let selectedChannelIds = {};
 const dependencyMap = {};

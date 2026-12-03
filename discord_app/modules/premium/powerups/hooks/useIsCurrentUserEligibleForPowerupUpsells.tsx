@@ -36,7 +36,7 @@ export default function useIsCurrentUserEligibleForPowerupUpsells() {
     const isPremiumGroupMemberResult = stateFromStores.isPremiumGroupMember();
     let tmp5 = !isPremiumGroupMemberResult;
     if (!isPremiumGroupMemberResult) {
-      let isPremiumResult = tmp(2110).isPremium(stateFromStores, PremiumTypes.TIER_2);
+      let isPremiumResult = tmp(2111).isPremium(stateFromStores, PremiumTypes.TIER_2);
       if (!isPremiumResult) {
         isPremiumResult =
           stateFromStoresArray.some(
@@ -64,7 +64,7 @@ export default function useIsCurrentUserEligibleForPowerupUpsells() {
           });
       }
       tmp5 = isPremiumResult;
-      const tmpResult = tmp(2110);
+      const tmpResult = tmp(2111);
     }
     tmp3 = tmp5;
   }
@@ -84,7 +84,7 @@ export function getIsCurrentUserEligibleForPowerupUpsells() {
     const isPremiumGroupMemberResult = currentUser.isPremiumGroupMember();
     let tmp5 = !isPremiumGroupMemberResult;
     if (!isPremiumGroupMemberResult) {
-      let isPremiumResult = currentUser(2110).isPremium(currentUser, PremiumTypes.TIER_2);
+      let isPremiumResult = currentUser(2111).isPremium(currentUser, PremiumTypes.TIER_2);
       if (!isPremiumResult) {
         isPremiumResult =
           items.some((premiumGuildSubscription) => null != premiumGuildSubscription.premiumGuildSubscription) ||
@@ -108,7 +108,7 @@ export function getIsCurrentUserEligibleForPowerupUpsells() {
           });
       }
       tmp5 = isPremiumResult;
-      const obj3 = currentUser(2110);
+      const obj3 = currentUser(2111);
     }
     tmp3 = tmp5;
   }

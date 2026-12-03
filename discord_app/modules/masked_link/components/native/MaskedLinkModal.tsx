@@ -1,9 +1,9 @@
 // discord_app/modules/masked_link/components/native/MaskedLinkModal.tsx
 import nativeDefault from "../../../../../discord_common/js/packages/tokens/native.tsx";
 import util from "../../../../intl/index.native.tsx";
-import Text_Text from "../../../../design/components/Text/native/Text.tsx";
 import AlertModal from "../../../../design/components/AlertModal/native/AlertModal.native.tsx";
 import Stack_Stack from "../../../../design/components/Stack/native/Stack.native.tsx";
+import Text_Text from "../../../../design/components/Text/native/Text.tsx";
 import Form from "../../../../design/void/Form/native/index.tsx";
 import SharedStateUtils from "../../SharedStateUtils.tsx";
 import get_ActivityIndicator from "../../../../../_runtime/metro/00017__.js";

@@ -20,17 +20,22 @@ const previewAddBotPromptStore = new PreviewAddBotPromptStore(DispatcherDefault,
     if (value != null) {
       id = value.id;
     }
-    if (id == null) {
-      id = null;
-    }
     let id1;
     if (_prompt != null) {
       id1 = _prompt.id;
     }
-    if (id1 == null) {
-      id1 = null;
-    }
     let flag = id !== id1;
+    if (!flag) {
+      let reason;
+      if (value != null) {
+        reason = value.reason;
+      }
+      let reason1;
+      if (_prompt != null) {
+        reason1 = _prompt.reason;
+      }
+      flag = reason !== reason1;
+    }
     if (flag) {
       if (null == _prompt) {
         map.delete(projectId);

@@ -1,7 +1,7 @@
 // discord_app/modules/guild_settings/integrations/permission/useCommandPermissionSections.tsx
 import applyDefault from "../../../../../_runtime/00012_apply.js";
-import ApplicationCommandTypes from "../../../application_commands/ApplicationCommandTypes.tsx";
 import ApplicationCommandUtils from "../../../application_commands/ApplicationCommandUtils.tsx";
+import ApplicationCommandTypes from "../../../application_commands/ApplicationCommandTypes.tsx";
 import IntegrationPermissionActionCreatorsAll from "IntegrationPermissionActionCreators.tsx";
 import CommandPermissionLockout from "CommandPermissionLockout.tsx";
 import _slicedToArray from "../../../../../_runtime/metro/00032__.js";
@@ -13,7 +13,7 @@ import IntegrationPermissionStore from "IntegrationPermissionStore.tsx";
 
 require = fn;
 const Permissions = fn(1071).Permissions;
-let closure_11 = fn(7074).APPLICATION_COMMAND_PERMISSIONS_LIMIT;
+let closure_11 = fn(6631).APPLICATION_COMMAND_PERMISSIONS_LIMIT;
 const size = fn(2);
 const result = size.fileFinishedImporting(
   "modules/guild_settings/integrations/permission/useCommandPermissionSections.tsx",

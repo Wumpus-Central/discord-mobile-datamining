@@ -1,7 +1,7 @@
 // discord_app/modules/main_tabs_v2/native/AppComponents.tsx
 import AccessibilityAnnouncerLiveRegion from "../../../../discord_common/js/packages/design/components/AccessibilityAnnouncer/AccessibilityAnnouncerLiveRegion.native.tsx";
-import PortalKeyboard from "../../keyboard/native/PortalKeyboard.tsx";
 import AlertModal from "../../../design/components/AlertModal/native/AlertModal.native.tsx";
+import PortalKeyboard from "../../keyboard/native/PortalKeyboard.tsx";
 import common_NotificationsDefault from "../../../components_native/common/Notifications.tsx";
 import ContextMenuContainer from "../../../design/components/ContextMenu/native/ContextMenuContainer.native.tsx";
 import PortalKeyboardRenderer from "../../keyboard/native/PortalKeyboardRenderer.tsx";

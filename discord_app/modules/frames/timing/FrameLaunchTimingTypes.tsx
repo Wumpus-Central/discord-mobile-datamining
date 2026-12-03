@@ -18,7 +18,9 @@ export const LaunchStep = {
   IFRAME_CREATED: "iframe_created",
   IFRAME_LOAD: "iframe_load",
   HANDSHAKE: "handshake",
+  SHIM_CONNECTED: "shim_connected",
   READY: "ready",
+  FRAME_REPORT: "frame_report",
 };
 export const StepStatus = {
   OK: "ok",
@@ -29,7 +31,13 @@ export const StepStatus = {
   FAILED: "failed",
   PENDING: "pending",
 };
-export const ResourceKind = { PROXY_TICKET: "proxy_ticket", PREWARM: "prewarm", CSP: "csp", IFRAME: "iframe" };
+export const ResourceKind = {
+  PROXY_TICKET: "proxy_ticket",
+  PREWARM: "prewarm",
+  CSP: "csp",
+  APPLICATION: "application",
+  IFRAME: "iframe",
+};
 export const FrameLaunchOutcomeType = {
   READY: "ready",
   FAILED: "failed",
@@ -49,4 +57,5 @@ export const FrameLaunchCloseType = {
   REUSED: "reused",
   ABANDONED: "abandoned",
 };
-export const PageLoadSource = { HOST: "host" };
+export const PageLoadSource = { HOST: "host", SHIM: "shim" };
+export const FrameReportState = { NOT_REQUESTED: "not_requested", RECEIVED: "received", MISSING: "missing" };

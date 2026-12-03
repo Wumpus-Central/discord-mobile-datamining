@@ -41,8 +41,8 @@ export default function useGuildBoostPurchaseHandler(arg0) {
           } else {
             let newAnalyticsLoadId = tmp2;
             newAnalyticsLoadId = undefined;
-            newAnalyticsLoadId = args(9230).getNewAnalyticsLoadId();
-            const obj7 = args(9262);
+            newAnalyticsLoadId = args(10070).getNewAnalyticsLoadId();
+            const obj7 = args(10161);
             c3 = 1;
             c4 = 1;
             const obj4 = {
@@ -86,7 +86,7 @@ export default function useGuildBoostPurchaseHandler(arg0) {
           const obj5 = { value, done: true };
           return obj5;
         } else {
-          args(6865).closeApplyBoostModal();
+          args(5999).closeApplyBoostModal();
           c4 = 3;
           return { value: "JSON", done: "JSON" };
         }

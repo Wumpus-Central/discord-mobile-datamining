@@ -2,8 +2,8 @@
 import SnowflakeUtilsDefault from "../../../utils/SnowflakeUtils.tsx";
 import nativeDefault from "../../../../discord_common/js/packages/tokens/native.tsx";
 import ActionSheetActionCreatorsDefault from "../../action_sheet/native/ActionSheetActionCreators.tsx";
-import Tracking from "../tracking/Tracking.tsx";
 import utils_UploadUtils from "../../../utils/native/UploadUtils.tsx";
+import Tracking from "../tracking/Tracking.tsx";
 import _slicedToArray from "../../../../_runtime/metro/00032__.js";
 import asyncGeneratorStep from "../../../../_runtime/00005_asyncGeneratorStep.js";
 import noop from "../../../../_runtime/metro/00019__.js";
@@ -76,13 +76,13 @@ let closure_16 = async function _upload2(arg0) {
             dependencyMap(true);
           });
           closure_132_5.on("progress", (currentSize) => {
-            const maxFileSizeResult = closure_0(8134).maxFileSize(id.id);
-            const obj = closure_0(8134);
-            const effectiveUploadLimit = closure_0(8149).getEffectiveUploadLimit(maxFileSizeResult);
+            const maxFileSizeResult = closure_0(6481).maxFileSize(id.id);
+            const obj = closure_0(6481);
+            const effectiveUploadLimit = closure_0(6510).getEffectiveUploadLimit(maxFileSizeResult);
             if (currentSize.currentSize > effectiveUploadLimit) {
               closure_1_5.cancel();
               dependencyMap(false);
-              closure_1(5258).hideActionSheet();
+              closure_1(5579).hideActionSheet();
               const obj4 = {
                 file: currentSize,
                 maxSize: effectiveUploadLimit,
@@ -90,20 +90,20 @@ let closure_16 = async function _upload2(arg0) {
                 guildId: id.id,
                 analyticsLocations,
               };
-              closure_1(10067)(obj4);
-              const obj3 = closure_1(5258);
+              closure_1(9879)(obj4);
+              const obj3 = closure_1(5579);
             }
-            const obj2 = closure_0(8149);
+            const obj2 = closure_0(6510);
           });
           closure_132_5.on("error", () => {
             dependencyMap(false);
-            closure_1(5258).hideActionSheet();
+            closure_1(5579).hideActionSheet();
           });
           closure_132_5.on("complete", () => {
             dependencyMap(false);
-            closure_1(10064).clearAll(closure_1_0, ChannelMessage.ChannelMessage);
-            const obj = closure_1(10064);
-            closure_1(5258).hideActionSheet();
+            closure_1(9876).clearAll(closure_1_0, ChannelMessage.ChannelMessage);
+            const obj = closure_1(9876);
+            closure_1(5579).hideActionSheet();
           });
           const messages = closure_133_10.getMessages(closure_132_0);
           closure_132_7 = messages.get(closure_133_1(closure_133_2[18]).castChannelIdAsMessageId(closure_132_0));
@@ -157,7 +157,7 @@ let closure_16 = async function _upload2(arg0) {
           closure_1 = 0;
           items = [];
           closure_1 = HermesBuiltin.arraySpread(closure_132_8, 0);
-          const mapped = closure_132_9.map((item, index) => closure_1_0(8129).getAttachmentPayload(item, index));
+          const mapped = closure_132_9.map((item, index) => closure_1_0(6476).getAttachmentPayload(item, index));
           dependencyMap = mapped;
           if (mapped == null) {
             dependencyMap = [];
@@ -258,12 +258,12 @@ let closure_16 = async function _upload2(arg0) {
   }
 };
 const View = fn(17).View;
-const DraftType = fn(8118).DraftType;
+const DraftType = fn(8172).DraftType;
 const Constants = fn(1071);
 ({ AbortCodes: closure_11, Endpoints: closure_12 } = Constants);
 const jsxProd = fn(21);
 ({ jsx: map1, jsxs: closure_14 } = jsxProd);
-const createStyles = fn(5044);
+const createStyles = fn(5151);
 let obj2 = {
   container: { paddingHorizontal: 16, paddingTop: 24 },
   post: {

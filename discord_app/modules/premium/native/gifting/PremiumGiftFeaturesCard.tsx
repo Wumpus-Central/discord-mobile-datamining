@@ -4,14 +4,14 @@ import nativeDefault from "../../../../../discord_common/js/packages/tokens/nati
 import util from "../../../../intl/index.native.tsx";
 import StringUtils from "../../../../utils/StringUtils.tsx";
 import native from "../../../../../discord_common/js/packages/design/native.tsx";
-import LinearGradientDefault from "../../../../../_runtime/05599_LinearGradient.js";
 import Text_Text from "../../../../design/components/Text/native/Text.tsx";
 import components_Button_Button from "../../../../design/components/Button/native/Button.native.tsx";
-import ClockIcon from "../../../../design/components/Icon/native/redesign/generated/ClockIcon.tsx";
+import LinearGradientDefault from "../../../../../_runtime/05697_LinearGradient.js";
 import TextStylesDefault from "../../../rebrand/native/TextStyles.tsx";
+import ClockIcon from "../../../../design/components/Icon/native/redesign/generated/ClockIcon.tsx";
+import PremiumFeaturesBackgroundDefault from "../../../user_settings/premium/native/PremiumFeaturesBackground.tsx";
 import MarketingSurfaceType from "../../../../../discord_common/js/shared/shared-constants/MarketingSurfaceType.tsx";
 import usePremiumFeaturesDefault from "../../../user_settings/premium/native/utils/usePremiumFeatures.tsx";
-import PremiumFeaturesBackgroundDefault from "../../../user_settings/premium/native/PremiumFeaturesBackground.tsx";
 import PremiumFeaturesLogoDefault from "../../../user_settings/premium/native/PremiumFeaturesLogo.tsx";
 import PremiumFeaturesWumpusDefault from "../../../user_settings/premium/native/PremiumFeaturesWumpus.tsx";
 import PremiumFeatureListDefault from "../components/PremiumFeatureList.tsx";
@@ -126,7 +126,7 @@ const obj13 = { marginTop: nativeDefault.space.PX_24 };
 obj12.compact = { marginTop: nativeDefault.space.PX_12 };
 const obj14 = { marginTop: nativeDefault.space.PX_12 };
 obj12.smallCompact = { marginTop: nativeDefault.space.PX_8 };
-const createStyles = fn(5044);
+const createStyles = fn(5151);
 let closure_15 = createStyles.createStyles(() => {
   obj = {
     card: null,

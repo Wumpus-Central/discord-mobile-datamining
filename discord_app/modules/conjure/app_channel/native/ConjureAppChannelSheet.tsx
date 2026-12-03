@@ -1,9 +1,9 @@
 // discord_app/modules/conjure/app_channel/native/ConjureAppChannelSheet.tsx
 import nativeDefault from "../../../../../discord_common/js/packages/tokens/native.tsx";
 import ActionSheetActionCreators from "../../../action_sheet/native/ActionSheetActionCreators.tsx";
+import Stack_Stack from "../../../../design/components/Stack/native/Stack.native.tsx";
 import Text_Text from "../../../../design/components/Text/native/Text.tsx";
 import useChannelNameDefault from "../../../channel/useChannelName.tsx";
-import Stack_Stack from "../../../../design/components/Stack/native/Stack.native.tsx";
 import useAppChannelApplication from "../../../app_channels/useAppChannelApplication.tsx";
 import ChannelSettingsActionCreatorsDefault from "../../../../actions/ChannelSettingsActionCreators.tsx";
 import instant_invite_InstantInviteUtils from "../../../instant_invite/native/InstantInviteUtils.tsx";
@@ -346,7 +346,7 @@ const Constants = fn(1071);
 ({ ChannelSettingsSections: metroImportDefault, InstantInviteSources: closure_8, Permissions: closure_9 } = Constants);
 const jsxProd = fn(21);
 ({ jsx: closure_10, jsxs: closure_11, Fragment: closure_12 } = jsxProd);
-const createStyles = fn(5044);
+const createStyles = fn(5151);
 let obj = {
   content: { paddingTop: nativeDefault.space.PX_8, paddingHorizontal: nativeDefault.space.PX_16 },
   centered: { textAlign: "center" },
@@ -376,10 +376,10 @@ export default noop.memo(function ConjureAppChannelSheet(channelId) {
     const obj5 = { spacing: stateFromStores(575).space.PX_24, children: null };
     const obj6 = { channel: stateFromStores };
     obj5.children = closure_10(ConjureAppChannelSheetContent, obj6);
-    obj4.children = closure_10(tmp2(6116).Stack, obj5);
-    obj3.children = closure_10(tmp2(7481).SafeAreaPaddingView, obj4);
-    obj2.children = closure_10(tmp2(5276).BottomSheetScrollView, obj3);
-    tmp6 = closure_10(tmp2(5272).BottomSheet, obj2);
+    obj4.children = closure_10(tmp2(5669).Stack, obj5);
+    obj3.children = closure_10(tmp2(7524).SafeAreaPaddingView, obj4);
+    obj2.children = closure_10(tmp2(6895).BottomSheetScrollView, obj3);
+    tmp6 = closure_10(tmp2(7552).BottomSheet, obj2);
   }
   return tmp6;
 });

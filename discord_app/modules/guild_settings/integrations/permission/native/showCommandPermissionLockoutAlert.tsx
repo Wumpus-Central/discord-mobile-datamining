@@ -2,8 +2,8 @@
 import Constants from "../../../../../Constants.tsx";
 import util from "../../../../../intl/index.native.tsx";
 import HelpdeskUtilsDefault from "../../../../../utils/HelpdeskUtils.tsx";
-import LinkingDefault from "../../../../../lib/native/Linking.tsx";
 import actions_AlertActionCreatorsDefault from "../../../../../actions/native/AlertActionCreators.tsx";
+import LinkingDefault from "../../../../../lib/native/Linking.tsx";
 import CommandPermissionLockout from "../CommandPermissionLockout.tsx";
 import size from "../../../../../../_runtime/metro/00002__.js";
 

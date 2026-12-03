@@ -2,8 +2,8 @@
 import nativeDefault from "../../../../../discord_common/js/packages/tokens/native.tsx";
 import Text_Text from "../../../../design/components/Text/native/Text.tsx";
 import BaseTextButton from "../../../../design/components/Button/native/BaseTextButton.native.tsx";
-import ProductPurchaseSuccessActionCreatorsDefault from "../ProductPurchaseSuccessActionCreators.tsx";
 import CollectiblesShopCardV2Default from "../CollectiblesShopCardV2.tsx";
+import ProductPurchaseSuccessActionCreatorsDefault from "../ProductPurchaseSuccessActionCreators.tsx";
 import actions_GiftCodeActionCreators from "../../../../actions/native/GiftCodeActionCreators.tsx";
 import _slicedToArray from "../../../../../_runtime/metro/00032__.js";
 import noop from "../../../../../_runtime/metro/00019__.js";
@@ -136,12 +136,12 @@ function FramePreviewOverrideSection() {
 }
 get_ActivityIndicator = fn(17);
 ({ ScrollView: hasOwnProperty, View: closure_6 } = get_ActivityIndicator);
-let closure_11 = fn(9493).useFramePreviewOverrideStore;
+let closure_11 = fn(8738).useFramePreviewOverrideStore;
 const application_id = fn(1071).COLLECTIBLES_APPLICATION_ID;
 const PremiumGiftStyles = fn(1390).PremiumGiftStyles;
 const jsxProd = fn(21);
 ({ jsx: closure_14, jsxs: closure_15 } = jsxProd);
-const createStyles = fn(5044);
+const createStyles = fn(5151);
 let obj2 = {
   container: { flex: 1, backgroundColor: nativeDefault.colors.BACKGROUND_BASE_LOW },
   scrollContainer: null,

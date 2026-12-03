@@ -1,10 +1,10 @@
 // discord_app/modules/main_tabs_v2/helpers/NavigationRouteUtils.native.tsx
 import v1 from "../../../../_runtime/01270_v1.js";
-import Link from "../../../../_runtime/01503_Link.js";
+import Link from "../../../../_runtime/01504_Link.js";
 import RootNavigationRef from "../RootNavigationRef.native.tsx";
-import NativeTTIManagerModuleDefault from "../../../../discord_common/js/packages/rtn-codegen/js/NativeTTIManagerModule.tsx";
 import Types from "../Types.tsx";
 import ChatInputUtils from "../../../utils/native/ChatInputUtils.tsx";
+import NativeTTIManagerModuleDefault from "../../../../discord_common/js/packages/rtn-codegen/js/NativeTTIManagerModule.tsx";
 import _slicedToArray from "../../../../_runtime/metro/00032__.js";
 
 const require = globalThis.__r;
@@ -264,7 +264,7 @@ export function navigateToChannel(openChannel) {
   return false;
 }
 export function navigateToRootTab(drawerOpen) {
-  const rootNavigationRef = icymiScreen(5221).getRootNavigationRef();
+  const rootNavigationRef = icymiScreen(5328).getRootNavigationRef();
   ({ screen, forceNavigate } = drawerOpen);
   if (null != rootNavigationRef) {
     if (rootNavigationRef.isReady()) {
@@ -283,13 +283,13 @@ export function navigateToRootTab(drawerOpen) {
             const obj2 = { screen, params: null };
             const obj3 = { guildId, channelId, drawerOpen: drawerOpen.drawerOpen };
             obj2.params = obj3;
-            const rootNavigationRef1 = tmp(5221).getRootNavigationRef();
+            const rootNavigationRef1 = tmp(5328).getRootNavigationRef();
             if (null != rootNavigationRef1) {
               if (rootNavigationRef1.isReady()) {
                 if (tmp3) {
                   const rootState = rootNavigationRef1.getRootState();
                   const obj4 = { name: "tabs", key: null, params: null };
-                  const tmpResult3 = tmp(5222);
+                  const tmpResult3 = tmp(5329);
                   const _HermesInternal = HermesInternal;
                   obj4.key = "tabs-" + tmp(1270).v4();
                   obj4.params = obj2;
@@ -300,7 +300,7 @@ export function navigateToRootTab(drawerOpen) {
                     modalRoutesAboveMain(rootState.routes),
                     HermesBuiltin.arraySpread(tmpResult3.wrapRouteForRootNavigator(items), 0),
                   );
-                  let CommonActions = tmp(1503).CommonActions;
+                  let CommonActions = tmp(1504).CommonActions;
                   const obj5 = {};
                   const merged = Object.assign(rootState);
                   obj5.routes = items1;
@@ -312,7 +312,7 @@ export function navigateToRootTab(drawerOpen) {
                 }
               }
             }
-            const tmpResult = tmp(5221);
+            const tmpResult = tmp(5328);
           } else {
             const obj6 = { guildId, channelId, drawerOpen: drawerOpen.drawerOpen };
             rootNavigationRef.setParams(obj6);
@@ -739,7 +739,7 @@ export function getOpenModalKey() {
 export function useOpenModalKey() {
   let tmp = _slicedToArray(
     closure_5(() => {
-      const rootNavigationRef = closure_0(5221).getRootNavigationRef();
+      const rootNavigationRef = closure_0(5328).getRootNavigationRef();
       let tmp;
       if (null != rootNavigationRef) {
         if (rootNavigationRef.isReady()) {
@@ -774,7 +774,7 @@ export function useOpenModalKey() {
     let rootNavigationRef = RootNavigationRef.getRootNavigationRef();
     if (null != rootNavigationRef) {
       return rootNavigationRef.addListener("state", () => {
-        const rootNavigationRef = closure_0(5221).getRootNavigationRef();
+        const rootNavigationRef = closure_0(5328).getRootNavigationRef();
         let tmp2;
         if (null != rootNavigationRef) {
           if (rootNavigationRef.isReady()) {
@@ -801,7 +801,7 @@ export function useOpenModalKey() {
           }
         }
         closure_1_0(tmp2);
-        const obj = closure_0(5221);
+        const obj = closure_0(5328);
       });
     }
   }, []);
@@ -823,7 +823,7 @@ export function getCurrentNavigationRouteName() {
 export function useCurrentNavigationRouteName() {
   let tmp = _slicedToArray(
     closure_5(() => {
-      const rootNavigationRef = closure_0(5221).getRootNavigationRef();
+      const rootNavigationRef = closure_0(5328).getRootNavigationRef();
       let tmp;
       if (null != rootNavigationRef) {
         if (rootNavigationRef.isReady()) {
@@ -844,7 +844,7 @@ export function useCurrentNavigationRouteName() {
     let rootNavigationRef = RootNavigationRef.getRootNavigationRef();
     if (null != rootNavigationRef) {
       return rootNavigationRef.addListener("state", () => {
-        const rootNavigationRef = closure_0(5221).getRootNavigationRef();
+        const rootNavigationRef = closure_0(5328).getRootNavigationRef();
         let tmp2;
         if (null != rootNavigationRef) {
           if (rootNavigationRef.isReady()) {
@@ -857,7 +857,7 @@ export function useCurrentNavigationRouteName() {
           }
         }
         closure_1_0(tmp2);
-        const obj = closure_0(5221);
+        const obj = closure_0(5328);
       });
     }
   }, []);

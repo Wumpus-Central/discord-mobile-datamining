@@ -8,15 +8,15 @@ import haptics_HapticFeedbackTypesDefault from "../../../haptics/HapticFeedbackT
 import useToken from "../../../../design/tokens/native/useToken.tsx";
 import Text_Text from "../../../../design/components/Text/native/Text.tsx";
 import ToastUtils from "../../../toast/native/ToastUtils.tsx";
-import TableRow from "../../../../design/components/TableRow/native/TableRow.native.tsx";
 import GuildIcon from "../../../guild/native/GuildIcon.tsx";
+import TableRow from "../../../../design/components/TableRow/native/TableRow.native.tsx";
 import TableRadioGroup from "../../../../design/components/TableRow/native/TableRadioGroup.native.tsx";
 import TableRadioRow from "../../../../design/components/TableRow/native/TableRadioRow.native.tsx";
 import ClipboardUtils from "../../../../utils/ClipboardUtils.native.tsx";
 import TableSwitchRow from "../../../../design/components/TableRow/native/TableSwitchRow.native.tsx";
 import FormSwitch from "../../../../design/components/Forms/native/FormSwitch.native.tsx";
-import VolumeSliderDefault from "../../../../components_native/common/VolumeSlider.tsx";
 import ClydeIcon from "../../../../design/components/Icon/native/redesign/generated/ClydeIcon.tsx";
+import VolumeSliderDefault from "../../../../components_native/common/VolumeSlider.tsx";
 import SettingRendererUtils from "SettingRendererUtils.tsx";
 import useHighlightSettingItem from "hooks/useHighlightSettingItem.tsx";
 import SettingListItemHighlightDefault from "SettingListItemHighlight.tsx";
@@ -260,11 +260,11 @@ let closure_3 = [
 ];
 let closure_4 = ["settingData"];
 const View = fn(17).View;
-const SettingRendererConstants = fn(11973);
+const SettingRendererConstants = fn(11618);
 ({ GUILD_SELECT_ALL_SERVERS_OPTION_ID: closure_12, NodeType: map1 } = SettingRendererConstants);
 const jsxProd = fn(21);
 ({ jsx: closure_14, Fragment: closure_15, jsxs: closure_16 } = jsxProd);
-const createStyles = fn(5044);
+const createStyles = fn(5151);
 let obj = {
   slider: { marginTop: nativeDefault.space.PX_16, marginBottom: nativeDefault.space.PX_8 },
   sliderTitle: { flexDirection: "row", justifyContent: "space-between" },
@@ -609,8 +609,8 @@ let closure_26 = noop.memo(function StaticSetting(arg0) {
   ({ variant, useTrailing, useIsDisabled, useDescription, start, end, IconComponent } = arg0);
   let trailing;
   ({ setting, useTitle } = arg0);
-  let highlightSettingItem = trailing(16204).useHighlightSettingItem(setting);
-  let obj = trailing(16204);
+  let highlightSettingItem = trailing(16368).useHighlightSettingItem(setting);
+  let obj = trailing(16368);
   items = [LocaleStore];
   const stateFromStores = trailing(504).useStateFromStores(items, () => callback.locale);
   trailing = undefined;
@@ -654,18 +654,18 @@ let closure_26 = noop.memo(function StaticSetting(arg0) {
   let tmp12Result = null;
   if (null != IconComponent) {
     const obj4 = { IconComponent, variant };
-    tmp12Result = closure_14(tmp(6145).TableRow.Icon, obj4);
+    tmp12Result = closure_14(tmp(6756).TableRow.Icon, obj4);
   }
   obj3.icon = tmp12Result;
   let tmp12Result2 = null;
   if (null != trailing) {
     const obj5 = { text: trailing };
-    tmp12Result2 = closure_14(tmp(6145).TableRow.TrailingText, obj5);
+    tmp12Result2 = closure_14(tmp(6756).TableRow.TrailingText, obj5);
   }
   obj3.trailing = tmp12Result2;
   obj3.start = start;
   obj3.end = end;
-  const children = [closure_14(trailing(6145).TableRow, obj3)];
+  const children = [closure_14(trailing(6756).TableRow, obj3)];
   if (highlightSettingItem) {
     const obj6 = { start, end };
     highlightSettingItem = closure_14(SettingListItemHighlightDefault, obj6);

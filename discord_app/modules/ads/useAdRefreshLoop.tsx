@@ -1,8 +1,8 @@
 // discord_app/modules/ads/useAdRefreshLoop.tsx
 import _mod19 from "../../../_runtime/metro/00019__.js";
 import QuestConstants from "../quests/QuestConstants.tsx";
-import DiscordAppStateDefault from "../app_state/DiscordAppState.native.tsx";
 import QuestsEligibility from "../quests/lib/QuestsEligibility.tsx";
+import DiscordAppStateDefault from "../app_state/DiscordAppState.native.tsx";
 import AdDeliveryActionCreators from "AdDeliveryActionCreators.tsx";
 import AdDeliveryStore from "AdDeliveryStore.tsx";
 import size from "../../../_runtime/metro/00002__.js";

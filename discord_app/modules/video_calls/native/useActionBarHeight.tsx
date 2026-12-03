@@ -6,8 +6,8 @@ import MediaEngineStore from "../../../stores/MediaEngineStore.tsx";
 
 require = fn;
 const InputModes = fn(1071).InputModes;
-let closure_5 = fn(5273).ACTION_SHEET_HANDLE_SPACING;
-let sum = 2 * fn(10034).SMALL_ACTION_BUTTON_DIMENSIONS.buttonRadius + 16 + 16;
+let closure_5 = fn(7553).ACTION_SHEET_HANDLE_SPACING;
+let sum = 2 * fn(9844).SMALL_ACTION_BUTTON_DIMENSIONS.buttonRadius + 16 + 16;
 const size = fn(2);
 const result = size.fileFinishedImporting("modules/video_calls/native/useActionBarHeight.tsx");
 

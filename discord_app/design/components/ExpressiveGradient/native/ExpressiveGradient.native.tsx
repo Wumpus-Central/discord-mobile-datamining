@@ -1,8 +1,8 @@
 // discord_app/design/components/ExpressiveGradient/native/ExpressiveGradient.native.tsx
 import nativeDefault from "../../../../../discord_common/js/packages/tokens/native.tsx";
 import _modDef671 from "../../../../../_runtime/metro/00671__.js";
-import LinearGradientDefault from "../../../../../_runtime/05599_LinearGradient.js";
 import useToken from "../../../tokens/native/useToken.tsx";
+import LinearGradientDefault from "../../../../../_runtime/05697_LinearGradient.js";
 import noop from "../../../../../_runtime/metro/00019__.js";
 
 require = fn;

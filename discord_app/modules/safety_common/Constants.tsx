@@ -31,6 +31,7 @@ export const SafetySettingsNoticeType = {
   CONTENT_AND_SOCIAL_PARENTAL_CONTROLS_NOTICE: "content_and_social_parental_controls_notice",
   AGE_CONFIRMATION_NOTICE: "age_confirmation_notice",
   CONTENT_AND_SOCIAL_NOTICE: "content_and_social_notice",
+  PROFILE_PRIVACY_NOTICE: "profile_privacy_notice",
 };
 export const SafetySettingsNoticeAction = {
   DISMISS: "dismiss",

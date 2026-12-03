@@ -2,7 +2,7 @@
 import initializeDefault from "../../discord_common/js/packages/flux/index.tsx";
 import DispatcherDefault from "../Dispatcher.tsx";
 import DurationsDefault from "../utils/Durations.tsx";
-import asyncRequireImpl from "../../_runtime/02121_asyncRequireImpl.js";
+import asyncRequireImpl from "../../_runtime/02122_asyncRequireImpl.js";
 import CrossPlatformNativeUtilsDefault from "../utils/CrossPlatformNativeUtils.native.tsx";
 import StreamKeyUtils from "../modules/go_live/utils/StreamKeyUtils.tsx";
 import windowSourceMatchesDefault from "../modules/go_live/utils/windowSourceMatches.tsx";
@@ -35,7 +35,7 @@ function handleStreamUpdate(streamKey) {
   let tmp2 = null == value;
   if (!tmp2) {
     const _Date = Date;
-    tmp2 = Date.now() - value < closure_27;
+    tmp2 = Date.now() - value < closure_26;
   }
   if (!tmp2) {
     map1.delete(streamKey);
@@ -54,10 +54,9 @@ const Constants = fn(1071);
   NULL_STRING_GUILD_ID: closure_21,
   BasicPermissions: closure_22,
 } = Constants);
-const StreamTypes = fn(6815).StreamTypes;
+const StreamTypes = fn(5727).StreamTypes;
 const selfStreamParticipantsHidden = {};
-let intent = null;
-let closure_27 = 10 * DurationsDefault.Millis.SECOND;
+let closure_26 = 10 * DurationsDefault.Millis.SECOND;
 let map = new Map();
 let streamsByUserAndGuild = {};
 const rtcStreams = {};
@@ -460,9 +459,6 @@ prototype["getViewerIds"] = function getViewerIds(currentUserActiveStream) {
     return [];
   }
 };
-prototype["getCurrentAppIntent"] = function getCurrentAppIntent() {
-  return intent;
-};
 prototype["getStreamingState"] = function getStreamingState() {
   const obj = {
     activeStreams: null,
@@ -701,7 +697,7 @@ const applicationStreamingStore = new ApplicationStreamingStore(DispatcherDefaul
   STREAM_START: function handleStreamStart(arg0) {
     ({ streamType, guildId, channelId, pid, sourceId } = arg0);
     ({ sourceName, sourceIcon, previewDisabled } = arg0);
-    const obj = sourceId(6817);
+    const obj = sourceId(5731);
     const encodeStreamKeyResult = obj.encodeStreamKey({
       streamType,
       guildId,
@@ -720,8 +716,8 @@ const applicationStreamingStore = new ApplicationStreamingStore(DispatcherDefaul
       startsWithResult1 = sourceId.startsWith("prepicked:");
     }
     if (startsWithResult1) {
-      if (null != closure_29) {
-        let gameForPID = closure_29;
+      if (null != closure_28) {
+        let gameForPID = closure_28;
       }
       if (gameForPID == null) {
         gameForPID = null;
@@ -823,11 +819,11 @@ const applicationStreamingStore = new ApplicationStreamingStore(DispatcherDefaul
         FAILED = constants.FAILED;
       } else if (reason === constants3.SAFETY_GUILD_RATE_LIMITED) {
         guildId = StreamKeyUtils.decodeStreamKey(streamKey).guildId;
-        asyncRequireImpl(6820, dependencyMap.paths).then((result) => {
+        asyncRequireImpl(5734, dependencyMap.paths).then((result) => {
           result.default(guildId);
         });
         FAILED = constants.ENDED;
-        const promise = asyncRequireImpl(6820, dependencyMap.paths);
+        const promise = asyncRequireImpl(5734, dependencyMap.paths);
       } else {
         if (tmp9) {
           FAILED = constants.FAILED;
@@ -888,9 +884,6 @@ const applicationStreamingStore = new ApplicationStreamingStore(DispatcherDefaul
       });
       return closure_1;
     }
-  },
-  SET_STREAM_APP_INTENT: function handleStreamSetAppIntent(intent) {
-    intent = intent.intent;
   },
   RTC_CONNECTION_STATE: function handleRTCConnectionState(arg0) {
     ({ streamKey, state } = arg0);

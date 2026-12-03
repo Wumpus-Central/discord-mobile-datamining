@@ -1,6 +1,6 @@
 // discord_app/modules/waterwheels/discover/native/WaterwheelsDiscoverNavigation.tsx
-import transitionToGuild from "../../../routing/transitionToGuild.native.tsx";
 import WaterwheelsDiscoverExperiment from "../../WaterwheelsDiscoverExperiment.tsx";
+import transitionToGuild from "../../../routing/transitionToGuild.native.tsx";
 import transitionGuildsBarToGuildOrOpenSelectedChannelDefault from "../../../guilds_bar/native/utils/transitionGuildsBarToGuildOrOpenSelectedChannel.tsx";
 import SelectedGuildStore from "../../../../stores/SelectedGuildStore.tsx";
 

@@ -1,7 +1,7 @@
 // discord_app/modules/stage_channels/useStageSpeakingForCurrentUser.tsx
-import RegionalFeatureConfigUtils from "../regional_feature_config/RegionalFeatureConfigUtils.tsx";
 import AgeVerificationUtils from "../age_assurance/AgeVerificationUtils.tsx";
 import AgeGatedFeature from "../../../discord_common/js/shared/shared-constants/AgeGatedFeature.tsx";
+import RegionalFeatureConfigUtils from "../regional_feature_config/RegionalFeatureConfigUtils.tsx";
 import ChannelStore from "../../stores/ChannelStore.tsx";
 import PermissionStore from "../../stores/PermissionStore.tsx";
 import SelectedChannelStore from "../../stores/SelectedChannelStore.tsx";
@@ -67,11 +67,11 @@ export function useShouldAgeVerifyToSpeakForCurrentUser(id) {
     items1,
   );
   const obj = channelId(504);
-  const isVerifiedAdult = channelId(6826).useIsVerifiedAdult();
-  const obj2 = channelId(6826);
-  const obj3 = channelId(5706);
+  const isVerifiedAdult = channelId(5796).useIsVerifiedAdult();
+  const obj2 = channelId(5796);
+  const obj3 = channelId(5809);
   return (
-    channelId(5706).useIsFeatureAgeGated(channelId(6831).AgeGatedFeature.STAGE_SPEAKING) &&
+    channelId(5809).useIsFeatureAgeGated(channelId(5808).AgeGatedFeature.STAGE_SPEAKING) &&
     !isVerifiedAdult &&
     stateFromStores
   );
@@ -99,11 +99,11 @@ export function useShouldShowAgeVerificationPopover(id) {
     items1,
   );
   const obj = channelId(504);
-  const isAgeVerified = channelId(6826).useIsAgeVerified();
-  const obj2 = channelId(6826);
-  const obj3 = channelId(5706);
+  const isAgeVerified = channelId(5796).useIsAgeVerified();
+  const obj2 = channelId(5796);
+  const obj3 = channelId(5809);
   return (
-    channelId(5706).useIsFeatureAgeGated(channelId(6831).AgeGatedFeature.STAGE_SPEAKING) &&
+    channelId(5809).useIsFeatureAgeGated(channelId(5808).AgeGatedFeature.STAGE_SPEAKING) &&
     !isAgeVerified &&
     stateFromStores
   );

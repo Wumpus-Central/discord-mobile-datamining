@@ -1,9 +1,9 @@
 // discord_app/modules/auth/native/components/Login.tsx
 import util from "../../../../intl/index.native.tsx";
-import Text_Text from "../../../../design/components/Text/native/Text.tsx";
 import actions_AlertActionCreatorsDefault from "../../../../actions/native/AlertActionCreators.tsx";
-import Pressables from "../../../../design/void/Pressables/native/Pressables.tsx";
+import Text_Text from "../../../../design/components/Text/native/Text.tsx";
 import NativeDeviceSettingsModuleDefault from "../../../../../discord_common/js/packages/rtn-codegen/js/NativeDeviceSettingsModule.tsx";
+import Pressables from "../../../../design/void/Pressables/native/Pressables.tsx";
 import asyncGeneratorStep from "../../../../../_runtime/00005_asyncGeneratorStep.js";
 import _slicedToArray from "../../../../../_runtime/metro/00032__.js";
 import noop from "../../../../../_runtime/metro/00019__.js";
@@ -56,7 +56,7 @@ const View = fn(17).View;
 const AuthStates = fn(1071).AuthStates;
 const jsxProd = fn(21);
 ({ jsx: closure_10, jsxs: closure_11 } = jsxProd);
-const createStyles = fn(5044);
+const createStyles = fn(5151);
 let closure_12 = createStyles.createStyles((arg0) => {
   const obj = {
     password: { marginTop: 24 },

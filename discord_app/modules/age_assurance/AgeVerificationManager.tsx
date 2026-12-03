@@ -1,10 +1,10 @@
 // discord_app/modules/age_assurance/AgeVerificationManager.tsx
 import LoggerDefault from "../debug/Logger.tsx";
 import MessageEmbedTypes from "../../../discord_common/js/shared/shared-constants/MessageEmbedTypes.tsx";
-import ChannelMessagesDefault from "../../lib/ChannelMessages.tsx";
 import AgeVerificationUtils from "AgeVerificationUtils.tsx";
-import ManualReviewActionCreators from "ManualReviewActionCreators.tsx";
 import MessageActionCreatorsDefault from "../../actions/MessageActionCreators.tsx";
+import ChannelMessagesDefault from "../../lib/ChannelMessages.tsx";
+import ManualReviewActionCreators from "ManualReviewActionCreators.tsx";
 import AgeVerificationSystemNotificationUtils from "AgeVerificationSystemNotificationUtils.tsx";
 import ChannelSectionStore from "../../stores/ChannelSectionStore.tsx";
 import ChannelStore from "../../stores/ChannelStore.tsx";
@@ -93,7 +93,7 @@ const prototype = function AgeVerificationManager() {
     }
     try {
       if (isAdultStatusResult) {
-        const item = ChannelMessagesDefault.forEach((channelId) => closure_1_1(6783).clear(channelId.channelId));
+        const item = ChannelMessagesDefault.forEach((channelId) => closure_1_1(6462).clear(channelId.channelId));
         const channelId = SelectedChannelStore.getChannelId();
         if (null != channelId) {
           handleLoadChannelMessages(tmp17);
@@ -112,8 +112,8 @@ const prototype = function AgeVerificationManager() {
               tmp4 = type1 !== tmp3.GUILD_MEDIA;
             }
             if (!tmp4) {
-              closure_1_0(11715).preloadForumThreads(channel);
-              const obj = closure_1_0(11715);
+              closure_1_0(11340).preloadForumThreads(channel);
+              const obj = closure_1_0(11340);
             }
           })(tmp17);
           const currentSidebarChannelId = ChannelSectionStore.getCurrentSidebarChannelId(tmp17);

@@ -1,7 +1,7 @@
 // discord_app/modules/app_launcher/native/options/text_input/AppLauncherTextInputOption.tsx
 import KeyboardManagerUtils from "../../../../../utils/native/KeyboardManagerUtils.tsx";
-import openEmojiPickerActionSheet from "../../../../emoji_picker/native/openEmojiPickerActionSheet.tsx";
 import TopEmojisUtils from "../../../../emojis/top_emojis/TopEmojisUtils.tsx";
+import openEmojiPickerActionSheet from "../../../../emoji_picker/native/openEmojiPickerActionSheet.tsx";
 import _slicedToArray from "../../../../../../_runtime/metro/00032__.js";
 import noop from "../../../../../../_runtime/metro/00019__.js";
 
@@ -12,7 +12,7 @@ const View = fn(17).View;
 const EmojiIntention = fn(1391).EmojiIntention;
 const jsxProd = fn(21);
 ({ jsx: metroImportDefault, jsxs: closure_8 } = jsxProd);
-const createStyles = fn(5044);
+const createStyles = fn(5151);
 let closure_9 = createStyles.createStyles({
   content: { flex: 1, flexDirection: "row", alignItems: "center" },
   stringOptionInput: { maxHeight: 100, flex: 1, padding: 0, paddingTop: 0 },
@@ -141,7 +141,7 @@ export default function AppLauncherTextInputOption(initialValue) {
     returnKeyType: true,
     multiline: null,
     keyboardType: null,
-    onPressIn: "USER_NON_CHANNEL_ACK",
+    onPressIn: "getScrollResponder",
   };
   const items4 = [inputStyles.text, tmp.stringOptionInput];
   obj6.style = items4;

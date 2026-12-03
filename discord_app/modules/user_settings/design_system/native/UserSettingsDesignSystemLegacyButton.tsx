@@ -1,9 +1,9 @@
 // discord_app/modules/user_settings/design_system/native/UserSettingsDesignSystemLegacyButton.tsx
 import nativeDefault from "../../../../../discord_common/js/packages/tokens/native.tsx";
 import native from "../../../../design/void/native.tsx";
+import Stack_Stack from "../../../../design/components/Stack/native/Stack.native.tsx";
 import Text_Text from "../../../../design/components/Text/native/Text.tsx";
 import components_Button_Button from "../../../../design/components/Button/native/Button.native.tsx";
-import Stack_Stack from "../../../../design/components/Stack/native/Stack.native.tsx";
 import Form from "../../../../design/void/Form/native/index.tsx";
 import noop from "../../../../../_runtime/metro/00019__.js";
 
@@ -756,7 +756,7 @@ items[40] = {
 };
 let items1 = [fn(1187).ButtonColors.WHITE];
 let set = new Set(items1);
-const createStyles = fn(5044);
+const createStyles = fn(5151);
 const obj43 = {
   comboRow: null,
   darkText: null,

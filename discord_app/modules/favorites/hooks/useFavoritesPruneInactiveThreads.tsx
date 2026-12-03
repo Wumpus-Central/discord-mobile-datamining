@@ -2,6 +2,7 @@
 import asyncGeneratorStep from "../../../../_runtime/00005_asyncGeneratorStep.js";
 import noop from "../../../../_runtime/metro/00019__.js";
 import GatewayConnectionStore from "../../gateway/GatewayConnectionStore.tsx";
+import SelectedChannelStore from "../../../stores/SelectedChannelStore.tsx";
 import FavoriteStore from "../FavoriteStore.tsx";
 
 const require = fn;
@@ -10,14 +11,20 @@ const result = size.fileFinishedImporting("modules/favorites/hooks/useFavoritesP
 
 export default function useFavoritesPruneInactiveThreads() {
   items = [GatewayConnectionStore];
-  stateFromStores = stateFromStores(stateFromStores1[4]).useStateFromStores(items, () => connected.isConnected());
-  let obj = stateFromStores(stateFromStores1[4]);
+  stateFromStores = stateFromStores(stateFromStores1[5]).useStateFromStores(items, () => connected.isConnected());
+  let obj = stateFromStores(stateFromStores1[5]);
   const items1 = [FavoriteStore];
-  stateFromStores1 = stateFromStores(stateFromStores1[4]).useStateFromStores(
+  stateFromStores1 = stateFromStores(stateFromStores1[5]).useStateFromStores(
     items1,
     () => pruneInactiveThreads.pruneInactiveThreads,
   );
-  const items2 = [stateFromStores, stateFromStores1];
+  const obj2 = stateFromStores(stateFromStores1[5]);
+  const items2 = [SelectedChannelStore];
+  const items3 = [
+    stateFromStores,
+    stateFromStores1,
+    stateFromStores(stateFromStores1[5]).useStateFromStores(items2, () => channelId.getChannelId()),
+  ];
   const effect = noop.useEffect(() => {
     closure_0 = async function _prune() {
       if (v3 === 2) {
@@ -47,7 +54,7 @@ export default function useFavoritesPruneInactiveThreads() {
               c2 = 1;
               c1 = 2;
               v3 = 1;
-              const obj5 = { value: v3(c1[5]).pruneInactiveFavoriteThreads(), done: false };
+              const obj5 = { value: v3(c1[6]).pruneInactiveFavoriteThreads(), done: false };
               return obj5;
             }
           } else if (1 === tmp6) {
@@ -93,5 +100,5 @@ export default function useFavoritesPruneInactiveThreads() {
         return applyArgumentsResult;
       })();
     }
-  }, items2);
+  }, items3);
 }

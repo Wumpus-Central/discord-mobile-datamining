@@ -1,6 +1,6 @@
 // discord_app/modules/conjure/remix/conjureRemixSettingsRequest.tsx
 import util from "../../../intl/index.native.tsx";
-import _modDef4246 from "../intl/ConjureUntranslated.messages.js";
+import _modDef4353 from "../intl/ConjureUntranslated.messages.js";
 import size from "../../../../_runtime/metro/00002__.js";
 
 const result = size.fileFinishedImporting("modules/conjure/remix/conjureRemixSettingsRequest.tsx");
@@ -20,7 +20,7 @@ export function conjureRemixSettingsRequest(projectEvent) {
     if (0 !== settings_keys.length) {
       const obj = { keys: settings_keys, note: null };
       const intl = util.intl;
-      obj.note = intl.string(_modDef4246.F2yVHg);
+      obj.note = intl.string(_modDef4353.F2yVHg);
       tmp3 = obj;
     }
   }

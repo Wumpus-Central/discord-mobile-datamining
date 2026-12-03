@@ -181,9 +181,9 @@ function handleUserSettingsProtoStoreUpdate() {
     user = undefined;
   }
 }
-const isGuildTextChannelType = fn(4897).isGuildTextChannelType;
+const isGuildTextChannelType = fn(5004).isGuildTextChannelType;
 const dependencyMap = fn(1241).BACKGROUND_GRADIENT_PRESETS_MAP;
-const HexagonCampaignPerk = fn(5069).HexagonCampaignPerk;
+const HexagonCampaignPerk = fn(5176).HexagonCampaignPerk;
 const SystemThemeState = fn(1195).SystemThemeState;
 let closure_15 = true;
 let c16 = false;

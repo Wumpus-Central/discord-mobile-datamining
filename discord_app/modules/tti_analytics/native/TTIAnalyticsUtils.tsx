@@ -6,8 +6,8 @@ import AnalyticsUtilsDefault from "../../../utils/AnalyticsUtils.tsx";
 import DeviceUtils from "../../../utils/native/DeviceUtils.tsx";
 import NavigationRouteUtils from "../../main_tabs_v2/helpers/NavigationRouteUtils.native.tsx";
 import RootNavigationRef from "../../main_tabs_v2/RootNavigationRef.native.tsx";
-import NativeTTIManagerModuleDefault from "../../../../discord_common/js/packages/rtn-codegen/js/NativeTTIManagerModule.tsx";
 import getMediaPerformanceClassDefault from "../../device/getMediaPerformanceClass.android.tsx";
+import NativeTTIManagerModuleDefault from "../../../../discord_common/js/packages/rtn-codegen/js/NativeTTIManagerModule.tsx";
 import AppStartInfo2 from "AppStartInfo.android.tsx";
 import _slicedToArray from "../../../../_runtime/metro/00032__.js";
 import asyncGeneratorStep from "../../../../_runtime/00005_asyncGeneratorStep.js";
@@ -807,8 +807,8 @@ let closure_38 = async function _trackAppLaunchCompletedAsync(arg0) {
   }
 };
 const AnalyticEvents = fn(1071).AnalyticEvents;
-const ACCEPT_INVITE_MODAL_KEY = fn(8335).ACCEPT_INVITE_MODAL_KEY;
-const StaticChannelRoutes = fn(4900).StaticChannelRoutes;
+const ACCEPT_INVITE_MODAL_KEY = fn(9718).ACCEPT_INVITE_MODAL_KEY;
+const StaticChannelRoutes = fn(5007).StaticChannelRoutes;
 const jsx = fn(21).jsx;
 const v1 = fn(1270);
 const load_id = v1.v4();

@@ -1,10 +1,10 @@
 // discord_app/modules/guild_profile/native/components/RestrictedGuildProfileView.tsx
 import nativeDefault from "../../../../../discord_common/js/packages/tokens/native.tsx";
 import util from "../../../../intl/index.native.tsx";
-import useThemeDefault from "../../../../hooks/useTheme.tsx";
-import LinearGradientDefault from "../../../../../_runtime/05599_LinearGradient.js";
 import useToken from "../../../../design/tokens/native/useToken.tsx";
 import Text_Text from "../../../../design/components/Text/native/Text.tsx";
+import LinearGradientDefault from "../../../../../_runtime/05697_LinearGradient.js";
+import useThemeDefault from "../../../../hooks/useTheme.tsx";
 import GuildIcon from "../../../guild/native/GuildIcon.tsx";
 import GuildProfileView from "GuildProfileView.tsx";
 import noop from "../../../../../_runtime/metro/00019__.js";

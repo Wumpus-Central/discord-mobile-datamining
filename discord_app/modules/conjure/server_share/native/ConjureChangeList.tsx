@@ -1,8 +1,8 @@
 // discord_app/modules/conjure/server_share/native/ConjureChangeList.tsx
 import nativeDefault from "../../../../../discord_common/js/packages/tokens/native.tsx";
-import _modDef4246 from "../../intl/ConjureUntranslated.messages.js";
-import Text_Text from "../../../../design/components/Text/native/Text.tsx";
+import _modDef4353 from "../../intl/ConjureUntranslated.messages.js";
 import Stack_Stack from "../../../../design/components/Stack/native/Stack.native.tsx";
+import Text_Text from "../../../../design/components/Text/native/Text.tsx";
 import noop from "../../../../../_runtime/metro/00019__.js";
 
 const require = globalThis.__r;
@@ -12,19 +12,19 @@ const View = fn(17).View;
 const jsxProd = fn(21);
 ({ jsx: closure_4, jsxs: hasOwnProperty } = jsxProd);
 let obj = {
-  bots: fn(12279).RobotIcon,
-  channels: fn(7173).AppsIcon,
-  test_app: fn(17223).BeakerIcon,
-  profile_widget: fn(7926).IdCardIcon,
-  overlay: fn(7757).GameControllerIcon,
-  automod: fn(10080).ShieldIcon,
-  collaboration: fn(7156).GroupIcon,
-  only_you: fn(12418).UserIcon,
-  location: fn(11497).MagicWandIcon,
-  server: fn(11447).ServerIcon,
-  settings: fn(10456).SettingsIcon,
+  bots: fn(11867).RobotIcon,
+  channels: fn(6731).AppsIcon,
+  test_app: fn(17391).BeakerIcon,
+  profile_widget: fn(7980).IdCardIcon,
+  overlay: fn(7820).GameControllerIcon,
+  automod: fn(11489).ShieldIcon,
+  collaboration: fn(6714).GroupIcon,
+  only_you: fn(12164).UserIcon,
+  location: fn(10641).MagicWandIcon,
+  server: fn(10570).ServerIcon,
+  settings: fn(10521).SettingsIcon,
 };
-const createStyles = fn(5044);
+const createStyles = fn(5151);
 let obj3 = {
   box: {
     padding: nativeDefault.space.PX_12,
@@ -44,7 +44,7 @@ export default function ConjureChangeList(rows) {
   obj = { spacing: 8, children: null };
   const obj2 = { variant: "body-md/semibold", color: "text-strong", children: null };
   const intl = require("util").intl;
-  obj2.children = intl.string(_modDef4246["kG/2e8"]);
+  obj2.children = intl.string(_modDef4353["kG/2e8"]);
   items = [closure_4(require("Text/Text").Text, obj2)];
   const obj3 = {
     style: tmp.box,

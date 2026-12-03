@@ -3,9 +3,9 @@ import nativeDefault from "../../../../discord_common/js/packages/tokens/native.
 import util from "../../../intl/index.native.tsx";
 import HapticUtils from "../../haptics/HapticUtils.native.tsx";
 import haptics_HapticFeedbackTypesDefault from "../../haptics/HapticFeedbackTypes.tsx";
+import ChannelUtils from "../../../utils/ChannelUtils.tsx";
 import ToastUtils from "../../toast/native/ToastUtils.tsx";
 import LinkIcon from "../../../design/components/Icon/native/redesign/generated/LinkIcon.tsx";
-import ChannelUtils from "../../../utils/ChannelUtils.tsx";
 import ClipboardUtils from "../../../utils/ClipboardUtils.native.tsx";
 import HeaderActionButton from "../../../design/components/Navigator/native/HeaderActionButton.native.tsx";
 import ForwardModalUtils from "ForwardModalUtils.tsx";
@@ -26,11 +26,11 @@ const require = globalThis.__r;
 
 require = fn;
 const View = fn(17).View;
-const MAX_DESTINATION_COUNT = fn(8944).MAX_DESTINATION_COUNT;
-let UserRowModes = fn(8945).UserRowModes;
+const MAX_DESTINATION_COUNT = fn(8911).MAX_DESTINATION_COUNT;
+let UserRowModes = fn(8912).UserRowModes;
 const jsxProd = fn(21);
 ({ jsx: closure_15, jsxs: closure_16 } = jsxProd);
-const createStyles = fn(5044);
+const createStyles = fn(5151);
 let obj2 = {
   container: { flex: 1, display: "flex", backgroundColor: nativeDefault.colors.MOBILE_ACTIONSHEET_BACKGROUND },
 };
@@ -261,9 +261,9 @@ export default function ForwardModal(message) {
                 if (forwardOptions(source[25])(message, closure_129_1)) {
                   const promise = new Promise((arg0) => {
                     closure_0 = arg0;
-                    closure_1_0(6049).openAlert(
+                    closure_1_0(5592).openAlert(
                       "staff-to-non-staff-forward",
-                      closure_1_15(forwardOptions(8966), {
+                      closure_1_15(forwardOptions(8934), {
                         onConfirm() {
                           return closure_0(true);
                         },

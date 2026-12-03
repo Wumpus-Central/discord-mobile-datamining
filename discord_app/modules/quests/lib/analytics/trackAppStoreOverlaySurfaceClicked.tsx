@@ -1,9 +1,9 @@
 // discord_app/modules/quests/lib/analytics/trackAppStoreOverlaySurfaceClicked.tsx
 import QuestTypes from "../../QuestTypes.tsx";
 import AdCreativeType from "../../../../../discord_common/js/shared/shared-constants/AdCreativeType.tsx";
+import captureAdUserAction from "../../../ads/analytics/captureAdUserAction.tsx";
 import AnalyticsActions from "AnalyticsActions.tsx";
 import AnalyticsTypes from "AnalyticsTypes.tsx";
-import captureAdUserAction from "../../../ads/analytics/captureAdUserAction.tsx";
 import captureAdUserActionTypes from "../../../ads/analytics/captureAdUserActionTypes.tsx";
 import size from "../../../../../_runtime/metro/00002__.js";
 

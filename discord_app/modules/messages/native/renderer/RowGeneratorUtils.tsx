@@ -7,20 +7,19 @@ import GuildOfficialMessageUtils from "../../GuildOfficialMessageUtils.tsx";
 import AccessibilityStore from "../../../a11y/AccessibilityStore.tsx";
 import ChannelStore from "../../../../stores/ChannelStore.tsx";
 import GuildStore from "../../../../stores/GuildStore.tsx";
-import NativeMediaManagerModule from "../../../../../discord_common/js/packages/rtn-codegen/js/NativeMediaManagerModule.tsx";
 
 require = fn;
-const MessageConstants = fn(5049);
+const MessageConstants = fn(5156);
 ({ DEFAULT_GUILD_OFFICIAL_COLOR: closure_6, GUILD_OFFICIAL_HIGHLIGHT_ALPHA_COLOR: metroImportDefault } =
   MessageConstants);
-const SwipeActionsType = fn(8226).SwipeActionsType;
+const SwipeActionsType = fn(8305).SwipeActionsType;
 const Constants = fn(1071);
 ({ MessageFlags: closure_9, MessageTypes: closure_10 } = Constants);
-let createStyles = fn(5044);
+let createStyles = fn(5151);
 const result = createStyles.experimental_createToken(() =>
   ColorUtils.hexWithOpacity(nativeDefault.unsafe_rawColors.BRAND_500, 0.1),
 );
-createStyles = fn(5044);
+createStyles = fn(5151);
 const nativeStyleProperties = createStyles.createNativeStyleProperties({
   ephemeralBackgroundColor: nativeDefault.colors.INTERACTIVE_BACKGROUND_ACTIVE,
   ephemeralGutterColor: nativeDefault.colors.BACKGROUND_BRAND,
@@ -31,29 +30,23 @@ const nativeStyleProperties = createStyles.createNativeStyleProperties({
   automodBlockedGutterColor: nativeDefault.unsafe_rawColors.RED_345,
   editingColor: nativeDefault.colors.MESSAGE_HIGHLIGHT_BACKGROUND_DEFAULT,
 });
-const set = new Set(NativeMediaManagerModule.getConstants().supportedExtensions);
 const size = fn(2);
 const result1 = size.fileFinishedImporting("modules/messages/native/renderer/RowGeneratorUtils.tsx");
 
 export default {
-  getImageSrc(proxy_url, width, height, arg3) {
-    const endsWithResult = proxy_url.endsWith(".webp");
-    let hasItem = !endsWithResult;
-    if (!endsWithResult) {
-      hasItem = !proxy_url.endsWith(".avif");
+  getImageSrc(animatedMediaUrl, width, height, animated) {
+    let flag = arg4;
+    if (arg4 === undefined) {
+      flag = false;
     }
-    if (!hasItem) {
-      hasItem = set.has("webp");
+    let str = null;
+    if (animated) {
+      str = "png";
     }
-    let flag = arg3;
-    if (!hasItem) {
-      flag = true;
-    }
-    let str3 = null;
-    if (flag) {
-      str3 = "png";
-    }
-    return utils_ImageUtilsDefault.getMobileOptimizedSrc(proxy_url, width, height, str3);
+    return utils_ImageUtilsDefault.getMobileOptimizedSrc(animatedMediaUrl, width, height, str, {
+      animated: !animated,
+      srcIsAnimated: flag,
+    });
   },
   createBackgroundHighlight(message) {
     message = message.message;

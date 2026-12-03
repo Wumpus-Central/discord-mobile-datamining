@@ -3,10 +3,10 @@ import initialize from "../../../../discord_common/js/packages/flux/index.tsx";
 import nativeDefault from "../../../../discord_common/js/packages/tokens/native.tsx";
 import util from "../../../intl/index.native.tsx";
 import Text_Text from "../../../design/components/Text/native/Text.tsx";
-import AnalyticsActions from "../lib/analytics/AnalyticsActions.tsx";
-import AnalyticsTypes from "../lib/analytics/AnalyticsTypes.tsx";
 import CollectiblesAnalyticsContext from "../../collectibles/CollectiblesAnalyticsContext.tsx";
 import SkeletonCardDefault from "../../collectibles/native/SkeletonCard.tsx";
+import AnalyticsActions from "../lib/analytics/AnalyticsActions.tsx";
+import AnalyticsTypes from "../lib/analytics/AnalyticsTypes.tsx";
 import usePopularOrbShopProducts from "../../collectibles/native/hooks/usePopularOrbShopProducts.tsx";
 import QuestHomeOrbShopRewardCardDefault from "QuestHomeOrbShopRewardCard.tsx";
 import _slicedToArray from "../../../../_runtime/metro/00032__.js";
@@ -109,14 +109,14 @@ function QuestHomeOrbShopCarouselPlaceholder(cardWidth) {
   return closure_10(cardWidth(listEdgeSpacing[15]).FlashList, obj);
 }
 const View = fn(17).View;
-const BOUNTY_ORB_AMOUNT = fn(6872).BOUNTY_ORB_AMOUNT;
+const BOUNTY_ORB_AMOUNT = fn(6012).BOUNTY_ORB_AMOUNT;
 const jsxProd = fn(21);
 ({ jsx: closure_10, jsxs: closure_11 } = jsxProd);
 const PX_20 = nativeDefault.space.PX_20;
 const PX_12 = nativeDefault.space.PX_12;
 const contentContainerStyle = { backgroundColor: "transparent" };
-const data = Array.from({ length: fn(16599).MIN_PRODUCTS_FOR_ORB_SHOP_CAROUSEL }, (arg0, arg1) => arg1);
-const createStyles = fn(5044);
+const data = Array.from({ length: fn(16765).MIN_PRODUCTS_FOR_ORB_SHOP_CAROUSEL }, (arg0, arg1) => arg1);
+const createStyles = fn(5151);
 let closure_18 = createStyles.createStyles(() => {
   const obj = { standaloneRoot: { marginTop: nativeDefault.space.PX_32 }, headerMediaRoot: null };
   const obj2 = { marginTop: nativeDefault.space.PX_32 };

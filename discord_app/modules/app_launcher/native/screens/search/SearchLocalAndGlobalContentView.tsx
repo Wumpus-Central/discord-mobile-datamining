@@ -2,9 +2,9 @@
 import nativeDefault from "../../../../../../discord_common/js/packages/tokens/native.tsx";
 import util from "../../../../../intl/index.native.tsx";
 import AccessibilityAnnouncer2 from "../../../../../../discord_common/js/packages/design/components/AccessibilityAnnouncer/AccessibilityAnnouncer.android.tsx";
-import ApplicationCommandTypes from "../../../../application_commands/ApplicationCommandTypes.tsx";
 import TableRow from "../../../../../design/components/TableRow/native/TableRow.native.tsx";
 import ApplicationCommandUtils from "../../../../application_commands/ApplicationCommandUtils.tsx";
+import ApplicationCommandTypes from "../../../../application_commands/ApplicationCommandTypes.tsx";
 import AppLauncherTypes from "../../../AppLauncherTypes.tsx";
 import AppLauncherNativeUtils from "../../AppLauncherNativeUtils.tsx";
 import usePlaceholderSize from "../../hooks/usePlaceholderSize.tsx";
@@ -37,20 +37,20 @@ function CommandRow(arg0) {
   let hasOptions;
   let onPressSend;
   ({ context, onPress, isFirstRow, isLastRow, beforeExecuteCommand, onExecuteCommand } = arg0);
-  const appLauncherIconSource = hasOptions(13023).getAppLauncherIconSource(application);
+  const appLauncherIconSource = hasOptions(12770).getAppLauncherIconSource(application);
   let tmp4 = null != appLauncherIconSource;
   if (tmp4) {
     const obj2 = { iconSource: appLauncherIconSource };
-    tmp4 = closure_10(onPressSend(13028), obj2);
+    tmp4 = closure_10(onPressSend(12775), obj2);
   }
-  obj = hasOptions(13023);
-  const tmpResult = hasOptions(13076);
+  obj = hasOptions(12770);
+  const tmpResult = hasOptions(12827);
   const commandRowSend = tmpResult.useCommandRowSend({
     command,
     context,
     beforeExecuteCommand,
     onExecuteCommand,
-    sectionName: hasOptions(10091).AppLauncherSectionName.SEARCH,
+    sectionName: hasOptions(11960).AppLauncherSectionName.SEARCH,
   });
   hasOptions = commandRowSend.hasOptions;
   onPressSend = commandRowSend.onPressSend;
@@ -89,16 +89,16 @@ function CommandRow(arg0) {
     context,
     beforeExecuteCommand,
     onExecuteCommand,
-    sectionName: hasOptions(10091).AppLauncherSectionName.SEARCH,
+    sectionName: hasOptions(11960).AppLauncherSectionName.SEARCH,
   };
-  obj4.subLabel = hasOptions(10089).getSectionName(application);
+  obj4.subLabel = hasOptions(11989).getSectionName(application);
   obj4.start = isFirstRow;
   obj4.end = isLastRow;
   obj4.onPress = onPress;
   obj4.accessibilityActions = memo;
   obj4.onAccessibilityAction = callback;
-  obj4.trailing = closure_10(onPressSend(13076), { hasOptions, sending: commandRowSend.sending, onPressSend });
-  return closure_10(hasOptions(6145).TableRow, obj4);
+  obj4.trailing = closure_10(onPressSend(12827), { hasOptions, sending: commandRowSend.sending, onPressSend });
+  return closure_10(hasOptions(6756).TableRow, obj4);
 }
 function PlaceholderCommandRow(isFirstRow) {
   let flag = isFirstRow.isFirstRow;
@@ -188,9 +188,9 @@ function CommandsExpandableList(expandedOverride) {
   });
 }
 const View = fn(17).View;
-const getSection = fn(10049).getSection;
-const FetchState = fn(13039).FetchState;
-const AppLauncherNativeConstants = fn(1501);
+const getSection = fn(9859).getSection;
+const FetchState = fn(12789).FetchState;
+const AppLauncherNativeConstants = fn(1502);
 const DEFAULT_CONTENT_PADDING = AppLauncherNativeConstants.DEFAULT_CONTENT_PADDING;
 const useAppLauncherNavigation = AppLauncherNativeConstants.useAppLauncherNavigation;
 const jsxProd = fn(21);
@@ -208,7 +208,7 @@ const array = new Array(6);
 let closure_17 = array.fill("placeholder");
 const array2 = new Array(3);
 let closure_18 = array2.fill({ type: obj.PLACERHOLDER });
-const createStyles = fn(5044);
+const createStyles = fn(5151);
 let obj3 = {
   sectionHeader: { marginBottom: 8 },
   list: {

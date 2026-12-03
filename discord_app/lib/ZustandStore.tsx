@@ -12,7 +12,7 @@ export function createZustandStore(arg0) {
   _require = arg0;
   let obj = require("../../_runtime/metro/01259__.js");
   dependencyMap = obj.createWithEqualityFn(
-    require("../../_runtime/metro/05234__.js").subscribeWithSelector((arg0, arg1, arg2) => {
+    require("../../_runtime/metro/05740__.js").subscribeWithSelector((arg0, arg1, arg2) => {
       closure_0 = arg0;
       return closure_0(
         (arg0) => {
@@ -44,8 +44,8 @@ export function createZustandStore(arg0) {
       }
       return tmp2;
     },
-    useField(blocklist) {
-      closure_0 = blocklist;
+    useField(subsection) {
+      closure_0 = subsection;
       let tmp = arg1;
       if (arg1 === undefined) {
         tmp = defaultStatesAreEqual;

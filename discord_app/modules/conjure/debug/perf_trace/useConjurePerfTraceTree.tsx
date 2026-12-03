@@ -1,5 +1,6 @@
 // discord_app/modules/conjure/debug/perf_trace/useConjurePerfTraceTree.tsx
 import ConjurePerfTraceLayout from "ConjurePerfTraceLayout.tsx";
+import ConjurePerfTraceCategories from "ConjurePerfTraceCategories.tsx";
 import _slicedToArray from "../../../../../_runtime/metro/00032__.js";
 import noop from "../../../../../_runtime/metro/00019__.js";
 
@@ -18,7 +19,8 @@ export default function useConjurePerfTraceTree(arg0) {
   const memo = noop.useMemo(() => {
     let perfTraceTreeResult = null;
     if (null != closure_0) {
-      perfTraceTreeResult = ConjurePerfTraceLayout.perfTraceTree(tmp);
+      obj = ConjurePerfTraceLayout;
+      perfTraceTreeResult = obj.perfTraceTree(closure_0, ConjurePerfTraceCategories.perfTraceCategorySet(closure_0));
     }
     return perfTraceTreeResult;
   }, items);
@@ -43,7 +45,7 @@ export default function useConjurePerfTraceTree(arg0) {
     set = new Set();
   } else {
     set = require("ConjurePerfTraceLayout").perfTraceKeys(memo);
-    const obj2 = require("ConjurePerfTraceLayout");
+    let obj2 = require("ConjurePerfTraceLayout");
   }
   noop.useRef(set);
   const items1 = [memo];

@@ -19,7 +19,7 @@ const WebBrowserType = fn(1071).WebBrowserType;
 const jsxProd = fn(21);
 ({ jsx: closure_8, jsxs: closure_9 } = jsxProd);
 let closure_10 = new LoggerDefault("TwoWayLink");
-const createStyles = fn(5044);
+const createStyles = fn(5151);
 let closure_11 = createStyles.createStyles({ image: { marginBottom: 32 }, redirect: { marginTop: 8 } });
 const size = fn(2);
 const result = size.fileFinishedImporting(
@@ -130,7 +130,7 @@ export function TwoWayLinkPreConnect(platformType) {
               let tmp13 = closure_128_0;
               let tmp17 = onPress;
               if (obj.isAndroid()) {
-                let IN_APP = tmp17.CHROME;
+                let IN_APP = tmp17.EXTERNAL;
               } else {
                 IN_APP = tmp17.IN_APP;
               }

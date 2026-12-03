@@ -1,7 +1,7 @@
 // discord_app/modules/activities/native/activityWebViewController.tsx
 import util from "../../../intl/index.native.tsx";
-import actions_AlertActionCreatorsDefault from "../../../actions/native/AlertActionCreators.tsx";
 import EmbeddedAppTypes from "../../embedded_apps/EmbeddedAppTypes.tsx";
+import actions_AlertActionCreatorsDefault from "../../../actions/native/AlertActionCreators.tsx";
 import leaveEmbeddedActivity from "../leaveEmbeddedActivity.tsx";
 import makeIframeIdDefault from "../../embedded_apps/utils/makeIframeId.tsx";
 import createWebViewControllerDefault from "../../embedded_apps/native/webview/createWebViewController.tsx";

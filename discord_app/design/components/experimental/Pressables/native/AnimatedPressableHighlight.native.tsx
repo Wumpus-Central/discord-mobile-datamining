@@ -3,12 +3,12 @@ import nativeDefault from "../../../../../../discord_common/js/packages/tokens/n
 import useToken from "../../../../tokens/native/useToken.tsx";
 import useIOSPressEffects from "../../../../../modules/main_tabs_v2/native/shared_components/util/useIOSPressEffects.tsx";
 import noop from "../../../../../../_runtime/metro/00019__.js";
-import 01655__ from "../../../../../../_runtime/metro/01655__.js";
+import 01656__ from "../../../../../../_runtime/metro/01656__.js";
 
 require = fn;
 const Pressable = fn(17).Pressable;
 const jsx = fn(21).jsx;
-let closure_6 = module_1655.createAnimatedComponent(fn(6153).PressableHighlight);
+let closure_6 = module_1656.createAnimatedComponent(fn(6765).PressableHighlight);
 const PlatformUtils = fn(1380);
 const size = fn(2);
 const result = size.fileFinishedImporting("design/components/experimental/Pressables/native/AnimatedPressableHighlight.native.tsx");

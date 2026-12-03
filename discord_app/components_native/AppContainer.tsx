@@ -7,25 +7,25 @@ import SentryInitUtils from "../modules/errors/native/SentryInitUtils.tsx";
 import GlobalUtils from "../utils/GlobalUtils.tsx";
 import AnalyticsUtilsDefault from "../utils/AnalyticsUtils.tsx";
 import AppEntryKeyContext from "../modules/window/native/AppEntryKeyContext.tsx";
-import Link from "../../_runtime/01503_Link.js";
+import Link from "../../_runtime/01504_Link.js";
 import ManaContext from "../../discord_common/js/packages/design/components/ManaContext/ManaContext.native.tsx";
 import NavigationRouteUtils from "../modules/main_tabs_v2/helpers/NavigationRouteUtils.native.tsx";
 import RootNavigationRef from "../modules/main_tabs_v2/RootNavigationRef.native.tsx";
-import getInitialNavigationStateDefault from "../modules/main_tabs_v2/native/getInitialNavigationState.tsx";
-import Portal from "../../_runtime/05236_Portal.js";
-import useThemeDefault from "../hooks/useTheme.tsx";
+import getInitialNavigationState from "../modules/main_tabs_v2/native/getInitialNavigationState.tsx";
 import BackPressTracking from "../modules/routing/native/BackPressTracking.android.tsx";
 import ModalDispatchQueueDefault from "../modules/main_tabs_v2/native/modal/ModalDispatchQueue.tsx";
-import getChannelDetailsFromRouteDefault from "../modules/navigation/native/getChannelDetailsFromRoute.tsx";
+import Portal from "../../_runtime/05742_Portal.js";
+import useThemeDefault from "../hooks/useTheme.tsx";
 import useNavigationTheme from "../design/components/Navigator/native/useNavigationTheme.native.tsx";
 import useIsScreenLandscape from "../modules/screen/useIsScreenLandscape.native.tsx";
-import WebViewContext from "../modules/embedded_apps/native/WebViewContext.tsx";
+import getChannelDetailsFromRouteDefault from "../modules/navigation/native/getChannelDetailsFromRoute.tsx";
 import StartupProfiler from "../modules/app_startup/StartupProfiler.tsx";
-import MemoryRouter from "../../_runtime/13830_MemoryRouter.js";
+import WebViewContext from "../modules/embedded_apps/native/WebViewContext.tsx";
+import MemoryRouter from "../../_runtime/14262_MemoryRouter.js";
 import RouteManagerDefault from "../modules/routing/RouteManager.tsx";
 import DiscordGestureHandlerRootViewDefault from "../modules/gesture_handler/native/DiscordGestureHandlerRootView.android.tsx";
 import MainNavigationLoggerDefault from "../modules/main_tabs_v2/helpers/MainNavigationLogger.tsx";
-import ReanimatedScreenProvider from "../../_runtime/16014_ReanimatedScreenProvider.js";
+import ReanimatedScreenProvider from "../../_runtime/16161_ReanimatedScreenProvider.js";
 import RootThemeContextProvider from "../modules/themes/RootThemeContextProvider.native.tsx";
 import AccessibilityPreferencesContextProviderDefault from "../modules/a11y/native/AccessibilityPreferencesContextProvider.native.tsx";
 import ErrorBoundaryDefault from "ErrorBoundary.tsx";
@@ -39,6 +39,7 @@ import ChannelStore from "../stores/ChannelStore.tsx";
 import SelectedChannelStore from "../stores/SelectedChannelStore.tsx";
 import SelectedGuildStore from "../stores/SelectedGuildStore.tsx";
 
+const getInitialNavigationStateDefault = getInitialNavigationState;
 const StartupProfilerDefault = StartupProfiler;
 
 require = fn;
@@ -65,6 +66,14 @@ function handleNavigationOnReady() {
   const routingInstrumentation = SentryInitUtils.routingInstrumentation;
   const result = routingInstrumentation.registerNavigationContainer(RootNavigationRef.getRootNavigationRef());
   closure_7();
+  const tmp5 = getInitialNavigationState;
+  const tmp6 = getChannelDetailsFromRouteDefault;
+  const rootNavigationRef = RootNavigationRef.getRootNavigationRef();
+  if (rootNavigationRef != null) {
+    const currentRoute = rootNavigationRef.getCurrentRoute();
+  }
+  items = [...tmp6(currentRoute, true)];
+  tmp5.selectInitialPrivateChannel.apply(items);
 }
 function AppNavigationContainer(children) {
   _require = undefined;
@@ -141,13 +150,13 @@ function AppNavigationContainer(children) {
         const rootNavigationRef = ref2(dependencyMap[18]).getRootNavigationRef();
         if (null != rootNavigationRef) {
           if (rootNavigationRef.isReady()) {
-            const tmpResult = ref2(dependencyMap[23]);
+            const tmpResult = ref2(dependencyMap[24]);
             rootNavigationRef.reset(
-              closure_1_2(dependencyMap[28])(
-                ref2(dependencyMap[23]).modalRoutesAboveMain(rootNavigationRef.getState().routes),
+              closure_1_2(dependencyMap[19])(
+                ref2(dependencyMap[24]).modalRoutesAboveMain(rootNavigationRef.getState().routes),
               ),
             );
-            const modalRoutesAboveMainResult = ref2(dependencyMap[23]).modalRoutesAboveMain(
+            const modalRoutesAboveMainResult = ref2(dependencyMap[24]).modalRoutesAboveMain(
               rootNavigationRef.getState().routes,
             );
           }
@@ -198,35 +207,35 @@ function AppNavigationContainerOrEmpty(arg0) {
   }
 }
 const NativeModules = fn(17).NativeModules;
-let closure_7 = fn(6965).handleHistoryStoreNavigationChange;
+let closure_7 = fn(10680).handleHistoryStoreNavigationChange;
 const Constants = fn(1071);
 ({ AnalyticEvents: closure_11, ComponentActions: closure_12, Routes: map1 } = Constants);
-const isStaticChannelRoute = fn(4900).isStaticChannelRoute;
+const isStaticChannelRoute = fn(5007).isStaticChannelRoute;
 const jsxProd = fn(21);
 ({ jsx: closure_15, jsxs: closure_16 } = jsxProd);
-const createStyles = fn(5044);
+const createStyles = fn(5151);
 let obj2 = {
   flex: { flex: 1 },
   rootBackgroundColor: { backgroundColor: nativeDefault.colors.ANDROID_NAVIGATION_BAR_BACKGROUND },
 };
 let closure_17 = createStyles.createStyles(obj2);
-const module_1655 = fn(1655);
+const module_1656 = fn(1656);
 let obj3 = { backgroundColor: nativeDefault.colors.ANDROID_NAVIGATION_BAR_BACKGROUND };
-let result = module_1655.configureReanimatedLogger({ level: fn(1655).ReanimatedLogLevel.error, strict: false });
+let result = module_1656.configureReanimatedLogger({ level: fn(1656).ReanimatedLogLevel.error, strict: false });
 try {
-  fn(6055).enableFreeze();
-  let obj6 = fn(6055);
-  let obj8 = { useTrackNavigatorScreenImpression: fn(16011).useTrackNavigatorScreenImpression };
-  fn(7393).setDesignConfig(obj8);
+  fn(5598).enableFreeze();
+  let obj6 = fn(5598);
+  let obj8 = { useTrackNavigatorScreenImpression: fn(16158).useTrackNavigatorScreenImpression };
+  fn(7305).setDesignConfig(obj8);
   let c23 = false;
   let closure_24 = {
     code: "(function AppContainerTsx1(){let[RNScreensTurboModule]=this.__closure;global.RNScreensTurboModule=RNScreensTurboModule;})",
   };
-  let obj7 = fn(7393);
+  let obj7 = fn(7305);
   const result1 = SentryUtilsDefault.profiledRootComponent(function AppContainer(children) {
     children = children.children;
     const appEntryKey = children.appEntryKey;
-    const requestGatewaySocket = appEntryKey(16013).useRequestGatewaySocket("AppContainer:" + appEntryKey);
+    const requestGatewaySocket = appEntryKey(16160).useRequestGatewaySocket("AppContainer:" + appEntryKey);
     const effect = noop.useEffect(() => {
       if (!c23) {
         items = [closure_24, RNScreensTurboModule.RNScreensTurboModule];
@@ -242,9 +251,9 @@ try {
         AppContainerTsx1.__closure = items1;
         AppContainerTsx1.__workletHash = 16271393189451;
         AppContainerTsx1.__initData = tmp6;
-        appEntryKey(1708).scheduleOnUI(AppContainerTsx1);
+        appEntryKey(1709).scheduleOnUI(AppContainerTsx1);
         c23 = true;
-        const obj = appEntryKey(1708);
+        const obj = appEntryKey(1709);
       }
     }, []);
     const effect1 = noop.useEffect(() => {
@@ -258,8 +267,8 @@ try {
       }
       const obj = appEntryKey(1380);
     }, []);
-    let obj = appEntryKey(16013);
-    const riveAppStatePlaybackExperiment = appEntryKey(17664).useRiveAppStatePlaybackExperiment("AppContainer");
+    let obj = appEntryKey(16160);
+    const riveAppStatePlaybackExperiment = appEntryKey(17831).useRiveAppStatePlaybackExperiment("AppContainer");
     closure_129_0 = riveAppStatePlaybackExperiment;
     items = [riveAppStatePlaybackExperiment];
     const memo = noop.useMemo(() => {

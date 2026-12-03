@@ -2,8 +2,11 @@
 import initializeDefault from "../../../../discord_common/js/packages/flux/index.tsx";
 import DispatcherDefault from "../../../Dispatcher.tsx";
 
+function handleHideAllActionSheets() {
+  closure_0 = [];
+}
 const array = new Array();
-let found = array;
+let closure_0 = array;
 let zIndex;
 const QuickSwitcher = "QuickSwitcher";
 function setContent(arg0) {}
@@ -12,7 +15,7 @@ class ActionSheetStore extends Store {
   constructor() {
     applyArgumentsResult = HermesBuiltin.applyArguments(new.target, new.target);
     applyArgumentsResult.getContent = function getContent() {
-      const atResult = found.at(-1);
+      const atResult = closure_1_0.at(-1);
       let content;
       if (atResult != null) {
         content = atResult.content;
@@ -20,13 +23,13 @@ class ActionSheetStore extends Store {
       return content;
     };
     applyArgumentsResult.getStack = function getStack() {
-      return found;
+      return closure_1_0;
     };
     applyArgumentsResult.isOpen = function isOpen() {
-      return found.length > 0;
+      return closure_1_0.length > 0;
     };
     applyArgumentsResult.getKey = function getKey() {
-      const atResult = found.at(-1);
+      const atResult = closure_1_0.at(-1);
       let key;
       if (atResult != null) {
         key = atResult.key;
@@ -40,7 +43,7 @@ const prototype = ActionSheetStore.prototype;
 prototype["initialize"] = function initialize() {};
 Object.defineProperty(prototype, "impressionName", {
   get: function impressionName() {
-    const atResult = found.at(-1);
+    const atResult = closure_0.at(-1);
     let impressionName;
     if (atResult != null) {
       impressionName = atResult.impressionName;
@@ -51,7 +54,7 @@ Object.defineProperty(prototype, "impressionName", {
 });
 Object.defineProperty(prototype, "impressionProperties", {
   get: function impressionProperties() {
-    const atResult = found.at(-1);
+    const atResult = closure_0.at(-1);
     let impressionProperties;
     if (atResult != null) {
       impressionProperties = atResult.impressionProperties;
@@ -62,7 +65,7 @@ Object.defineProperty(prototype, "impressionProperties", {
 });
 Object.defineProperty(prototype, "backdropKind", {
   get: function backdropKind() {
-    const atResult = found.at(-1);
+    const atResult = closure_0.at(-1);
     let backdropKind;
     if (atResult != null) {
       backdropKind = atResult.backdropKind;
@@ -92,14 +95,14 @@ const actionSheetStore = new ActionSheetStore(DispatcherDefault, {
         if ("stack" === str) {
           if (tmp4) {
             const items1 = [];
-            items1[HermesBuiltin.arraySpread(found, 0)] = obj;
+            items1[HermesBuiltin.arraySpread(closure_0, 0)] = obj;
             combined = items1;
           }
         }
-        const substr = found.slice(0, -1);
+        const substr = closure_0.slice(0, -1);
         combined = substr.concat(obj);
       }
-      found = combined;
+      closure_0 = combined;
     } else {
       throw new TypeError("Trying to call a non-function");
     }
@@ -125,14 +128,14 @@ const actionSheetStore = new ActionSheetStore(DispatcherDefault, {
         if ("stack" === str) {
           if (tmp4) {
             const items1 = [];
-            items1[HermesBuiltin.arraySpread(found, 0)] = obj2;
+            items1[HermesBuiltin.arraySpread(closure_0, 0)] = obj2;
             combined = items1;
           }
         }
-        const substr = found.slice(0, -1);
+        const substr = closure_0.slice(0, -1);
         combined = substr.concat(obj2);
       }
-      found = combined;
+      closure_0 = combined;
     } else {
       throw new TypeError("Trying to call a non-function");
     }
@@ -140,28 +143,36 @@ const actionSheetStore = new ActionSheetStore(DispatcherDefault, {
   HIDE_ACTION_SHEET: function handleHideActionSheet(key) {
     key = key.key;
     if (null == key) {
-      found = found.slice(0, -1);
+      closure_0 = closure_0.slice(0, -1);
     }
-    found = found.filter((key) => key.key !== closure_0);
+    closure_0 = closure_0.filter((key) => key.key !== closure_0);
   },
-  HIDE_ALL_ACTION_SHEETS: function handleHideAllActionSheets() {
-    found = [];
-  },
+  HIDE_ALL_ACTION_SHEETS: handleHideAllActionSheets,
   HIDE_ACTION_SHEET_QUICK_SWITCHER: function handleHideActionSheetQuickSwitcher() {
     closure_0 = QuickSwitcher;
     if (null == QuickSwitcher) {
-      found = found.slice(0, -1);
+      closure_0 = closure_0.slice(0, -1);
     }
-    found = found.filter((key) => key.key !== closure_0);
+    closure_0 = closure_0.filter((key) => key.key !== closure_0);
   },
   SET_ACTION_SHEET_Z_INDEX: function handleSetActionSheetZIndex(zIndex) {
     zIndex = zIndex.zIndex;
   },
   RESET_ACTION_SHEETS_FOR_APP_ENTRY_KEY: function handleResetActionSheetsForAppEntryKey(appEntryKey) {
     appEntryKey = appEntryKey.appEntryKey;
-    found = found.filter((appEntryKey) => appEntryKey.appEntryKey !== appEntryKey);
-    if (found.length === found.length) {
+    const found = closure_0.filter((appEntryKey) => appEntryKey.appEntryKey !== appEntryKey);
+    if (found.length === closure_0.length) {
       return false;
+    } else {
+      closure_0 = found;
+    }
+  },
+  LOGOUT: handleHideAllActionSheets,
+  CONNECTION_CLOSED: function handleConnectionClosed(code) {
+    if (4004 !== code.code) {
+      return false;
+    } else {
+      closure_0 = [];
     }
   },
 });

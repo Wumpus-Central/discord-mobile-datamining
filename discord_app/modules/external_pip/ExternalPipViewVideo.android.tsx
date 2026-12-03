@@ -1,9 +1,9 @@
 // discord_app/modules/external_pip/ExternalPipViewVideo.android.tsx
 import nativeDefault from "../../../discord_common/js/packages/tokens/native.tsx";
 import util from "../../intl/index.native.tsx";
+import ExternalPipDefault from "ExternalPip.android.tsx";
 import Text_Text from "../../design/components/Text/native/Text.tsx";
 import CircleInformationIcon from "../../design/components/Icon/native/redesign/generated/CircleInformationIcon.tsx";
-import ExternalPipDefault from "ExternalPip.android.tsx";
 import VideoActionCreators from "../media/VideoActionCreators.tsx";
 import useExternalPipParticipantDefault from "useExternalPipParticipant.android.tsx";
 import _slicedToArray from "../../../_runtime/metro/00032__.js";
@@ -42,17 +42,17 @@ function ExternalPipViewVideoUser(userId) {
     return guild_id;
   });
   const obj3 = userId(504);
-  const avatarDecoration = userId(6945).useAvatarDecoration(stateFromStores, stateFromStores1);
+  const avatarDecoration = userId(9827).useAvatarDecoration(stateFromStores, stateFromStores1);
   const obj2 = { userId, guildId: stateFromStores1, avatarURI: null, location: "ExternalPipViewVideo-native" };
   let avatarURL;
-  const obj4 = userId(6945);
+  const obj4 = userId(9827);
   const tmp6 = channelId;
   if (stateFromStores != null) {
     avatarURL = stateFromStores.getAvatarURL(stateFromStores1, 80, false);
   }
   obj2.avatarURI = avatarURL;
-  const tmp7 = channelId(19406);
-  ({ gradientStops, backgroundColor } = channelId(19406)(obj2));
+  const tmp7 = channelId(19587);
+  ({ gradientStops, backgroundColor } = channelId(19587)(obj2));
   const items2 = [tmp.user, backgroundColor];
   const obj5 = {
     style: noop.useMemo(() => {
@@ -64,7 +64,7 @@ function ExternalPipViewVideoUser(userId) {
   let tmp12 = null;
   if (null != gradientStops) {
     const obj6 = { colors: gradientStops, start, end, style: StyleSheet.absoluteFill, pointerEvents: "none" };
-    tmp12 = closure_11(tmp6(5599), obj6);
+    tmp12 = closure_11(tmp6(5697), obj6);
   }
   const items3 = [tmp12];
   let tmp17 = null;
@@ -87,7 +87,7 @@ function ExternalPipViewVideoStream(streamId) {
   first = 300;
   _slicedToArray = undefined;
   noop = undefined;
-  const surfaceDirectRendererExperiment = streamId(5969).useSurfaceDirectRendererExperiment(streamId.userId, {
+  const surfaceDirectRendererExperiment = streamId(5486).useSurfaceDirectRendererExperiment(streamId.userId, {
     location: "ExternalPipViewVideoStream",
   });
   [first, _slicedToArray] = noop.useState(undefined);
@@ -127,8 +127,8 @@ function ExternalPipViewVideoStream(streamId) {
     items[1] = { opacity: num };
     return items;
   }, items3);
-  let obj = streamId(5969);
-  const token = streamId(5608).useToken(first(575).colors.TEXT_FEEDBACK_INFO);
+  let obj = streamId(5486);
+  const token = streamId(5661).useToken(first(575).colors.TEXT_FEEDBACK_INFO);
   value = closure_8.get();
   _slicedToArray = value;
   const items4 = [streamId, value];
@@ -140,7 +140,7 @@ function ExternalPipViewVideoStream(streamId) {
     }
   }, items4);
   const children = [
-    closure_11(first(10153), {
+    closure_11(first(13972), {
       useSurfaceDirectRenderer: surfaceDirectRendererExperiment,
       style: memo,
       streamId,
@@ -166,7 +166,7 @@ get_ActivityIndicator = fn(17);
 ({ View: metroImportDefault, PixelRatio: closure_8 } = get_ActivityIndicator);
 const jsxProd = fn(21);
 ({ jsx: closure_11, jsxs: closure_12, Fragment: map1 } = jsxProd);
-const createStyles = fn(5044);
+const createStyles = fn(5151);
 let obj = {
   container: null,
   video: null,

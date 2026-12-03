@@ -2,15 +2,15 @@
 import ActionSheetActionCreatorsDefault from "../../../action_sheet/native/ActionSheetActionCreators.tsx";
 import QuestTypes from "../../QuestTypes.tsx";
 import AdCreativeType from "../../../../../discord_common/js/shared/shared-constants/AdCreativeType.tsx";
-import AnalyticsTypes from "../../lib/analytics/AnalyticsTypes.tsx";
 import captureAdUserAction from "../../../ads/analytics/captureAdUserAction.tsx";
+import AnalyticsTypes from "../../lib/analytics/AnalyticsTypes.tsx";
 import captureAdUserActionTypes from "../../../ads/analytics/captureAdUserActionTypes.tsx";
 import openVideoQuestModalDefault from "../VideoQuestModal/openVideoQuestModal.tsx";
 import asyncGeneratorStep from "../../../../../_runtime/00005_asyncGeneratorStep.js";
 import noop from "../../../../../_runtime/metro/00019__.js";
 
 require = fn;
-const QuestDockMode = fn(6872).QuestDockMode;
+const QuestDockMode = fn(6012).QuestDockMode;
 const size = fn(2);
 const result = size.fileFinishedImporting("modules/quests/native/QuestBottomSheet/QuestBottomSheetHooks.tsx");
 
@@ -129,11 +129,11 @@ export function useMobileActivityPressHandler(questId) {
             return obj5;
           } else {
             const obj7 = {
-              type: tmp4(9863).AdUserActionType.CLICK_INTERNAL,
-              adCreativeType: tmp4(6879).AdCreativeType.QUEST,
+              type: tmp4(9728).AdUserActionType.CLICK_INTERNAL,
+              adCreativeType: tmp4(6019).AdCreativeType.QUEST,
               adCreativeId: closure_128_0,
-              questContentCTA: tmp4(8394).QuestContentCTA.LAUNCH_MOBILE_ACTIVITY,
-              surfaceId: tmp4(6875).QuestContent.QUEST_BOTTOM_SHEET,
+              questContentCTA: tmp4(9639).QuestContentCTA.LAUNCH_MOBILE_ACTIVITY,
+              surfaceId: tmp4(6015).QuestContent.QUEST_BOTTOM_SHEET,
               sourceQuestContent: closure_128_1,
               impressionId: null,
               questContentPosition: null,
@@ -148,7 +148,7 @@ export function useMobileActivityPressHandler(questId) {
               questContentPosition = closure_128_4.getQuestContentPosition();
             }
             obj7.questContentPosition = questContentPosition;
-            tmp4(9859).captureAdUserAction(obj7);
+            tmp4(9627).captureAdUserAction(obj7);
             dependencyMap = 3;
             return { value: "JSON", done: "JSON" };
           }

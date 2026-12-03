@@ -1,8 +1,8 @@
 // discord_app/modules/settings/native/search/components/SettingsSearchEmptyState.tsx
 import util from "../../../../../intl/index.native.tsx";
 import AccessibilityAnnouncer2 from "../../../../../../discord_common/js/packages/design/components/AccessibilityAnnouncer/AccessibilityAnnouncer.android.tsx";
-import Text_Text from "../../../../../design/components/Text/native/Text.tsx";
 import Stack_Stack from "../../../../../design/components/Stack/native/Stack.native.tsx";
+import Text_Text from "../../../../../design/components/Text/native/Text.tsx";
 import NoResultsAlt from "../../../../../design/components/Illustration/native/redesign/generated/NoResultsAlt.tsx";
 import noop from "../../../../../../_runtime/metro/00019__.js";
 
@@ -10,7 +10,7 @@ require = fn;
 const View = fn(17).View;
 const jsxProd = fn(21);
 ({ jsx: closure_4, jsxs: hasOwnProperty } = jsxProd);
-const createStyles = fn(5044);
+const createStyles = fn(5151);
 let closure_6 = createStyles.createStyles({
   container: { paddingTop: 24, justifyContent: "center", alignItems: "center" },
   textContainer: { marginTop: 24 },

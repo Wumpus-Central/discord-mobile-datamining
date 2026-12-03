@@ -70,7 +70,7 @@ export function useConjurePreviewAddBotPrompt(projectId, guildId) {
                   c3 = 1;
                   dependencyMap = 2;
                   c4 = 1;
-                  const obj6 = { value: tmp3(11471).requestConjureInstallConsent(tmp3, closure_1), done: false };
+                  const obj6 = { value: tmp3(10613).requestConjureInstallConsent(tmp3, closure_1), done: false };
                   return obj6;
                 }
               }
@@ -87,10 +87,10 @@ export function useConjurePreviewAddBotPrompt(projectId, guildId) {
             c3 = 0;
             closure_128_4(false);
             if (obj.conjurePreviewBotAdded(closure_128_0)) {
-              const result = tmp3(14756).answerConjurePreviewAddBotPrompt(closure_128_0, closure_128_5, "added");
-              const obj2 = tmp3(14756);
+              const result = tmp3(14847).answerConjurePreviewAddBotPrompt(closure_128_0, closure_128_5, "added");
+              const obj2 = tmp3(14847);
             }
-            obj = tmp3(14756);
+            obj = tmp3(14847);
           }
           c3 = 0;
           closure_128_4(false);
@@ -124,7 +124,7 @@ export function useConjurePreviewAddBotPrompt(projectId, guildId) {
   return noop.useMemo(() => {
     let tmp2 = null;
     if (null != stateFromStores) {
-      const obj = { prompt: tmp, adding, onAddBot, onSkip: callback1 };
+      const obj = { prompt: tmp, adding, onAddBot, onDismiss: callback1 };
       tmp2 = obj;
     }
     return tmp2;

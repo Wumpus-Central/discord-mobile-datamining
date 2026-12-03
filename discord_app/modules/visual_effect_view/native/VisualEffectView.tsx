@@ -1,7 +1,7 @@
 // discord_app/modules/visual_effect_view/native/VisualEffectView.tsx
 import nativeDefault from "../../../../discord_common/js/packages/tokens/native.tsx";
-import useToken from "../../../design/tokens/native/useToken.tsx";
 import VisualEffectViewIOS from "VisualEffectViewIOS.tsx";
+import useToken from "../../../design/tokens/native/useToken.tsx";
 import VisualEffectViewAndroid from "VisualEffectViewAndroid.tsx";
 import noop from "../../../../_runtime/metro/00019__.js";
 
@@ -9,7 +9,7 @@ const VisualEffectViewAndroidDefault = VisualEffectViewAndroid;
 
 require = fn;
 const View = fn(17).View;
-let closure_4 = fn(5613).useVisualEffectViewOverrides;
+let closure_4 = fn(5657).useVisualEffectViewOverrides;
 const ThemeTypes = fn(1071).ThemeTypes;
 const jsx = fn(21).jsx;
 const PlatformUtils = fn(1380);

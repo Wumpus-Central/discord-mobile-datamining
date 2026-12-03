@@ -1,12 +1,12 @@
 // discord_app/modules/share/native/AppShare.tsx
 import AnalyticsUtilsDefault from "../../../utils/AnalyticsUtils.tsx";
 import PlatformUtils from "../../../utils/PlatformUtils.tsx";
-import useMountEffectDefault from "../../../hooks/useMountEffect.tsx";
 import actions_AlertActionCreatorsDefault from "../../../actions/native/AlertActionCreators.tsx";
+import useMountEffectDefault from "../../../hooks/useMountEffect.tsx";
 import AuthenticationActionCreatorsDefault from "../../../actions/AuthenticationActionCreators.tsx";
 import NativePermissionManagerModuleDefault from "../../../../discord_common/js/packages/rtn-codegen/js/NativePermissionManagerModule.tsx";
-import TTIAnalyticsUtils from "../../tti_analytics/native/TTIAnalyticsUtils.tsx";
 import NativeShareManagerModuleDefault from "../../../../discord_common/js/packages/rtn-codegen/js/NativeShareManagerModule.tsx";
+import TTIAnalyticsUtils from "../../tti_analytics/native/TTIAnalyticsUtils.tsx";
 import ShareScreenDefault from "ShareScreen.tsx";
 import AccessibilityManagerDefault from "../../a11y/native/AccessibilityManager.tsx";
 import AppToastContainerDefault from "../../toast/native/AppToastContainer.tsx";
@@ -18,10 +18,10 @@ const require = globalThis.__r;
 
 require = fn;
 fn(17).BackHandler;
-const AnalyticsTrackingStore = fn(6795);
-const ShareStore = fn(15839);
+const AnalyticsTrackingStore = fn(5977);
+const ShareStore = fn(15986);
 const AnalyticEvents = fn(1071).AnalyticEvents;
-let closure_8 = fn(13395).MultiAccountSwitchLocation;
+let closure_8 = fn(13147).MultiAccountSwitchLocation;
 const jsxProd = fn(21);
 ({ jsx: closure_9, jsxs: closure_10 } = jsxProd);
 const share = "share";
@@ -58,8 +58,8 @@ export default function AppShare(targetUserId) {
     if (tmp2) {
       const _setTimeout = setTimeout;
       const timerId = setTimeout(() => {
-        const obj = closure_0(13397);
-        closure_0(13397)
+        const obj = closure_0(13150);
+        closure_0(13150)
           .switchAccount(targetUserId, false, constants.SHARE_EXTENSION)
           .then(() => {
             closure_1_3(true);
@@ -122,13 +122,13 @@ export default function AppShare(targetUserId) {
     }
     obj4.onClose = exitApp;
     closure_9(tmp14Result, obj4);
-    tmp9Result = tmp9(1627);
+    tmp9Result = tmp9(1628);
   } else {
-    const items5 = [closure_9(tmp9(7396).SceneLoadingIndicator, {}), , ,];
+    const items5 = [closure_9(tmp9(7308).SceneLoadingIndicator, {}), , ,];
     const obj5 = { appEntryKey: share };
-    items5[1] = closure_9(tmp9(19282).ActionSheetContainer, obj5);
+    items5[1] = closure_9(tmp9(19463).ActionSheetContainer, obj5);
     items5[2] = closure_9(AppToastContainerDefault, { appChrome: false });
-    items5[3] = closure_9(tmp9(6053).AlertModalContainer, {});
+    items5[3] = closure_9(tmp9(5596).AlertModalContainer, {});
     obj3.children = items5;
     return closure_10(tmp17, obj3);
   }

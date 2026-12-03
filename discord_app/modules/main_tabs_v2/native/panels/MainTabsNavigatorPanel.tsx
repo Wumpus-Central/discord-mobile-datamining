@@ -2,8 +2,8 @@
 import LoggerDefault from "../../../debug/Logger.tsx";
 import nativeDefault from "../../../../../discord_common/js/packages/tokens/native.tsx";
 import RootNavigationRef from "../../RootNavigationRef.native.tsx";
-import ChatInputUtils from "../../../../utils/native/ChatInputUtils.tsx";
 import transitionToChannel from "../../../routing/transitionToChannel.tsx";
+import ChatInputUtils from "../../../../utils/native/ChatInputUtils.tsx";
 import ChannelActionCreatorsDefault from "../../../../actions/ChannelActionCreators.tsx";
 import useChannelScreensFromNavigation from "useChannelScreensFromNavigation.tsx";
 import PanelsNavigationUtils from "PanelsNavigationUtils.tsx";
@@ -18,11 +18,11 @@ get_ActivityIndicator = fn(17);
 ({ View: hasOwnProperty, StyleSheet: closure_6, Pressable: metroImportDefault } = get_ActivityIndicator);
 const Constants = fn(1071);
 ({ ComponentActions: closure_8, ME: closure_9 } = Constants);
-const isStaticChannelRoute = fn(4900).isStaticChannelRoute;
+const isStaticChannelRoute = fn(5007).isStaticChannelRoute;
 const jsxProd = fn(21);
 ({ jsx: closure_11, jsxs: closure_12 } = jsxProd);
 let closure_13 = new LoggerDefault("MainTabsNavigatorPanel");
-const createStyles = fn(5044);
+const createStyles = fn(5151);
 let obj = { container: { flex: 1 }, containerBackground: null, tabsContainer: null };
 const tmp5 = new LoggerDefault("MainTabsNavigatorPanel");
 obj.containerBackground = { backgroundColor: nativeDefault.colors.BACKGROUND_BASE_LOWEST };
@@ -86,11 +86,11 @@ export default noop.memo(function MainTabsNavigatorPanel(showHeaderGradient) {
       let obj = require;
       let result = dependencyMap;
       if (current) {
-        obj = obj(17739);
+        obj = obj(17907);
         result = obj.convertPortraitToLandscapeScreens();
       } else {
-        obj(5229).dismissKeyboard();
-        const objResult = obj(5229);
+        obj(5735).dismissKeyboard();
+        const objResult = obj(5735);
         const result1 = PanelsNavigationUtils.convertLandscapeToPortraitScreens();
       }
       closure_4.current = true;

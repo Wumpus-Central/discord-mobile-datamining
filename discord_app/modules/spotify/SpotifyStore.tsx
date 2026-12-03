@@ -7,9 +7,9 @@ import DispatcherDefault from "../../Dispatcher.tsx";
 import DurationsDefault from "../../utils/Durations.tsx";
 import AnalyticsUtilsDefault from "../../utils/AnalyticsUtils.tsx";
 import Timers from "../../../discord_common/js/packages/timers/Timers.tsx";
-import useIsSpeaking from "../../hooks/useIsSpeaking.tsx";
 import SpotifyActionCreators from "SpotifyActionCreators.tsx";
 import stopSyncingUserActivityDefault from "../activities/utils/stopSyncingUserActivity.tsx";
+import useIsSpeaking from "../../hooks/useIsSpeaking.tsx";
 import ApplicationAssetUtils from "../../utils/ApplicationAssetUtils.tsx";
 import RunningGameStore from "../game_detection/RunningGameStore.native.tsx";
 import AuthenticationStore from "../../stores/AuthenticationStore.tsx";
@@ -78,7 +78,7 @@ function upsertAccount(accountId, accessToken) {
     }, closure_29);
     obj.accountId = accountId;
     obj.accessToken = accessToken;
-    const interval = new obj(4888).Interval();
+    const interval = new obj(4995).Interval();
     obj.pingInterval = interval;
     const tmp14 = new BackoffDefault(undefined, MINUTE);
     obj.backoff = tmp14;
@@ -529,7 +529,7 @@ function updatePlayerState(accountId, arg1, device) {
     }
   }
 }
-const SpotifyConstants = fn(7633);
+const SpotifyConstants = fn(7679);
 ({
   getSpotifyResourceType: map1,
   isSpotifyParty: closure_14,
@@ -554,11 +554,11 @@ const message = "message";
 const ping = "ping";
 const single = "single";
 const logger = new LoggerDefault("Spotify");
-const timeout = new fn(4888).Timeout();
-const timeout1 = new fn(4888).Timeout();
-const timeout2 = new fn(4888).Timeout();
-const timeout3 = new fn(4888).Timeout();
-const timeout4 = new fn(4888).Timeout();
+const timeout = new fn(4995).Timeout();
+const timeout1 = new fn(4995).Timeout();
+const timeout2 = new fn(4995).Timeout();
+const timeout3 = new fn(4995).Timeout();
+const timeout4 = new fn(4995).Timeout();
 const dependencyMap = {};
 const dependencyMap2 = {};
 const dependencyMap3 = {};
@@ -649,7 +649,7 @@ prototype["connect"] = function connect() {
     ({ accountId, accessToken } = self);
     closure_129_0 = accountId;
     closure_129_1 = accessToken;
-    const SpotifyAPI = self(7634).SpotifyAPI;
+    const SpotifyAPI = self(7680).SpotifyAPI;
     const request = { url: constants.PLAYER, query: null, onlyRetryOnAuthorizationErrors: true };
     const obj = { additional_types: null };
     const _HermesInternal = HermesInternal;
@@ -1338,7 +1338,7 @@ const spotifyStore = new SpotifyStore(DispatcherDefault, {
           }
         }
         timeout1.start(100, () => closure_1_35.stop(), false);
-        obj9 = device(6944);
+        obj9 = device(7698);
       }
       if (null != tmp10) {
         if (!tmp22) {

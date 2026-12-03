@@ -2,12 +2,12 @@
 import nativeDefault from "../../../../discord_common/js/packages/tokens/native.tsx";
 import util from "../../../intl/index.native.tsx";
 import AnalyticsUtilsDefault from "../../../utils/AnalyticsUtils.tsx";
-import useMountEffectDefault from "../../../hooks/useMountEffect.tsx";
-import useSafeAreaInsetsKeyboardAwareDefault from "../../safe_area/useSafeAreaInsetsKeyboardAware.native.tsx";
 import Text_Text from "../../../design/components/Text/native/Text.tsx";
+import useMountEffectDefault from "../../../hooks/useMountEffect.tsx";
 import components_Button_Button from "../../../design/components/Button/native/Button.native.tsx";
 import TableRadioGroup from "../../../design/components/TableRow/native/TableRadioGroup.native.tsx";
 import TableRadioRow from "../../../design/components/TableRow/native/TableRadioRow.native.tsx";
+import useSafeAreaInsetsKeyboardAwareDefault from "../../safe_area/useSafeAreaInsetsKeyboardAware.native.tsx";
 import TextArea from "../../../design/components/TextInput/native/TextArea.native.tsx";
 import useSafeAreaAvoidingInputsDefault from "../../safe_area/useSafeAreaAvoidingInputs.native.tsx";
 import asyncGeneratorStep from "../../../../_runtime/00005_asyncGeneratorStep.js";
@@ -17,7 +17,7 @@ import noop from "../../../../_runtime/metro/00019__.js";
 require = fn;
 get_ActivityIndicator = fn(17);
 ({ View: closure_6, ScrollView: metroImportDefault } = get_ActivityIndicator);
-const GuildDisableCommunicationConstants = fn(4958);
+const GuildDisableCommunicationConstants = fn(5065);
 ({
   DisableCommunicationDuration,
   GUILD_COMMUNICATION_DISABLED_RESOURCE_LINK: closure_8,
@@ -70,7 +70,7 @@ let items = [
     },
   },
 ];
-const createStyles = fn(5044);
+const createStyles = fn(5151);
 let obj2 = {
   container: { backgroundColor: nativeDefault.colors.BACKGROUND_BASE_LOW },
   reasonTextArea: null,
@@ -122,7 +122,7 @@ export default noop.memo(function GuildDisableCommunication(arg0) {
             const obj3 = { value, done: true };
             return obj3;
           } else {
-            const obj4 = tmp4(12504);
+            const obj4 = tmp4(12252);
             dependencyMap = 1;
             c3 = 1;
             const obj5 = {
@@ -145,8 +145,8 @@ export default noop.memo(function GuildDisableCommunication(arg0) {
           return obj6;
         } else {
           const intl = user(1112).intl;
-          const obj8 = tmp4(5726);
-          const name = tmp4(6808).getName(closure_129_1, null, closure_129_0);
+          const obj8 = tmp4(5859);
+          const name = tmp4(5765).getName(closure_129_1, null, closure_129_0);
           user = name;
           if (name == null) {
             user = "";

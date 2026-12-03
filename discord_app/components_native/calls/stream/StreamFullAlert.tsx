@@ -1,7 +1,7 @@
 // discord_app/components_native/calls/stream/StreamFullAlert.tsx
 import util from "../../../intl/index.native.tsx";
-import Text_Text from "../../../design/components/Text/native/Text.tsx";
 import AVError from "../../../modules/errors/av_errors/AVError.tsx";
+import Text_Text from "../../../design/components/Text/native/Text.tsx";
 import common_AlertDefault from "../../common/Alert.tsx";
 import noop from "../../../../_runtime/metro/00019__.js";
 

@@ -7,20 +7,41 @@ import useFontScale from "../../screen/native/useFontScale.tsx";
 import FastImageDefault from "../../../components_native/common/FastImage.tsx";
 import noop from "../../../../_runtime/metro/00019__.js";
 
-const UserProfileApplicationWidgetSkeletons = TextSkeleton(14663);
-const ApplicationWidgetMarkupUtils = TextSkeleton(14664);
+const UserProfileApplicationWidgetSkeletons = TextSkeleton(14754);
+const ApplicationWidgetMarkupUtils = TextSkeleton(14755);
 require = fn;
+function getPlainText(content) {
+  if (Array.isArray(content)) {
+    const mapped = content.map(getPlainText);
+    let str = mapped.join("");
+  } else {
+    if (typeof content.surrogate === "string") {
+      if ("" !== content.surrogate) {
+        str = content.surrogate;
+      }
+    }
+    if (typeof content.content === "string") {
+      str = content.content;
+    } else {
+      str = "";
+      if (null != content.content) {
+        str = getPlainText(content.content);
+      }
+    }
+  }
+  return str;
+}
 get_ActivityIndicator = fn(17);
 ({ PixelRatio: c3, View: closure_4 } = get_ActivityIndicator);
 const jsxProd = fn(21);
 ({ jsx: hasOwnProperty, jsxs: closure_6 } = jsxProd);
-let createStyles = fn(5044);
+let createStyles = fn(5151);
 let obj2 = {
   fieldTextRow: { flexDirection: "row", alignItems: "center", gap: nativeDefault.space.PX_4 },
   fieldIcon: { width: 16, height: 16 },
 };
 let closure_7 = createStyles.createStyles(obj2);
-createStyles = fn(5044);
+createStyles = fn(5151);
 let closure_8 = createStyles.createStyles((paddingTop) => ({ text: { paddingTop, marginTop: -paddingTop } }));
 const size = fn(2);
 let result = size.fileFinishedImporting("modules/user_profile/native/UserProfileApplicationWidgetFieldUtils.tsx");
@@ -71,7 +92,7 @@ export function formatDurationNarrow(result1) {
 }
 export function FieldText(arg0) {
   ({ field, variant } = arg0);
-  ({ color, skeletonWidthChars } = arg0);
+  ({ color, skeletonWidthChars, disableInteraction } = arg0);
   const tmp = closure_7();
   let TextSkeleton = require;
   let obj = dependencyMap;
@@ -88,25 +109,59 @@ export function FieldText(arg0) {
   } else if ("skeleton" === field.status) {
     TextSkeleton = UserProfileApplicationWidgetSkeletons.TextSkeleton;
     obj = { variant, widthChars: skeletonWidthChars };
-    let tmp9Result = hasOwnProperty(TextSkeleton, obj);
+    let tmp15Result = hasOwnProperty(TextSkeleton, obj);
   } else {
     const obj4 = { style: tmp.fieldTextRow, children: null };
     const obj5 = { variant, color, lineClamp: 2, style: text, children: null };
-    const obj6 = { linkVariant: variant };
-    obj5.children = ApplicationWidgetMarkupUtils.parseApplicationWidgetText(field.text, obj6);
-    items = [hasOwnProperty(Text_Text.Text, obj5)];
-    let tmp11Result = null != field.icon;
-    if (tmp11Result) {
-      const obj7 = { source: null, style: null, resizeMode: "contain" };
-      const obj8 = { uri: field.icon.url };
-      obj7.source = obj8;
-      obj7.style = tmp.fieldIcon;
-      tmp11Result = hasOwnProperty(FastImageDefault, obj7);
-    }
-    items[1] = tmp11Result;
-    obj4.children = items;
-    tmp9Result = timestampProducer(React4, obj4);
     const TextSkeletonResult = ApplicationWidgetMarkupUtils;
+    if (disableInteraction) {
+      let result = TextSkeletonResult.parseApplicationWidgetTextToAST(field.text);
+      const _Array = Array;
+      if (Array.isArray(result)) {
+        result = result.map(getPlainText);
+        let str2 = result.join("");
+      } else {
+        if (typeof result.surrogate === "string") {
+        }
+        if (typeof result.content === "string") {
+        } else {
+          str2 = "";
+          if (null != result.content) {
+            const content = result.content;
+            const _Array2 = Array;
+            if (Array.isArray(content)) {
+              const mapped = content.map(getPlainText);
+              let str = mapped.join("");
+            } else {
+              if (typeof content.surrogate === "string") {
+              }
+              if (typeof content.content === "string") {
+              } else {
+                str = "";
+                if (null != content.content) {
+                  str = getPlainText(content.content);
+                }
+              }
+            }
+          }
+        }
+      }
+    } else {
+      const obj6 = { linkVariant: variant };
+      obj5.children = TextSkeletonResult.parseApplicationWidgetText(field.text, obj6);
+      items = [hasOwnProperty(Text_Text.Text, obj5)];
+      let tmp17Result = null != field.icon;
+      if (tmp17Result) {
+        const obj7 = { source: null, style: null, resizeMode: "contain" };
+        const obj8 = { uri: field.icon.url };
+        obj7.source = obj8;
+        obj7.style = tmp.fieldIcon;
+        tmp17Result = hasOwnProperty(FastImageDefault, obj7);
+      }
+      items[1] = tmp17Result;
+      obj4.children = items;
+      tmp15Result = timestampProducer(React4, obj4);
+    }
   }
   obj3 = PlatformUtils;
 }

@@ -5,12 +5,12 @@ import util from "../../../../../../../intl/index.native.tsx";
 import ClientInfoUtilsAll from "../../../../../../../utils/native/ClientInfoUtils.tsx";
 import Constants from "../../../../../../instant_invite/Constants.tsx";
 import RowGeneratorStyleSheet from "../../../RowGeneratorStyleSheet.tsx";
+import getEmbedThemeColorsDefault from "../getEmbedThemeColors.tsx";
 import BuildOverrideStore2 from "../../../../../../build_overrides/BuildOverrideStore.tsx";
 import build_overrides_BuildOverrideUtils from "../../../../../../build_overrides/native/BuildOverrideUtils.tsx";
-import getEmbedThemeColorsDefault from "../getEmbedThemeColors.tsx";
-import _modDef12395 from "../../../../../../../../_runtime/metro/12395__.js";
-import _modDef12396 from "../../../../../../../../_runtime/metro/12396__.js";
-import _modDef14521 from "../../../../../../../../_runtime/metro/14521__.js";
+import _modDef12136 from "../../../../../../../../_runtime/metro/12136__.js";
+import _modDef12137 from "../../../../../../../../_runtime/metro/12137__.js";
+import _modDef14613 from "../../../../../../../../_runtime/metro/14613__.js";
 import validateBuildOverrideDefault from "../../../../../../build_overrides/validateBuildOverride.tsx";
 import size from "../../../../../../../../_runtime/metro/00002__.js";
 
@@ -94,7 +94,7 @@ export function createBuildOverrideEmbed(code, theme) {
               obj3.titleColor = colors.titleColor;
               obj3.subtitle = id;
               obj3.subtitleColor = colors.subtitleColor;
-              obj3.thumbnailUrl = Image.resolveAssetSource(_modDef14521).uri;
+              obj3.thumbnailUrl = Image.resolveAssetSource(_modDef14613).uri;
               let str2 = "primary";
               if (tmp10) {
                 str2 = "destructive";
@@ -139,9 +139,9 @@ export function createBuildOverrideEmbed(code, theme) {
     }
     obj5.subtitleColor = subtitleColor;
     if (tmp20Result.isThemeDark(theme)) {
-      let tmpResult2 = _modDef12395;
+      let tmpResult2 = _modDef12136;
     } else {
-      tmpResult2 = _modDef12396;
+      tmpResult2 = _modDef12137;
     }
     obj5.thumbnailUrl = Image.resolveAssetSource(tmpResult2).uri;
     obj5.thumbnailBackgroundColor = colors.thumbnailBackgroundColor;

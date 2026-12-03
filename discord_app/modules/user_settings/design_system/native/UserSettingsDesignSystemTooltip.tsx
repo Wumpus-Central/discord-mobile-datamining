@@ -1,7 +1,7 @@
 // discord_app/modules/user_settings/design_system/native/UserSettingsDesignSystemTooltip.tsx
-import LayerScope from "../../../../design/components/Layers/native/LayerScope.native.tsx";
 import Text_Text from "../../../../design/components/Text/native/Text.tsx";
 import common_SafeAreaView from "../../../../components_native/common/SafeAreaView.tsx";
+import LayerScope from "../../../../design/components/Layers/native/LayerScope.native.tsx";
 import DeviceOrientation from "../../../device/native/DeviceOrientation.tsx";
 import _slicedToArray from "../../../../../_runtime/metro/00032__.js";
 import noop from "../../../../../_runtime/metro/00019__.js";
@@ -46,11 +46,11 @@ function Content() {
     items1,
   );
   const tmp8 = first2(items, 2);
-  const tooltip = visible(9570).useTooltip(ref, memo);
+  const tooltip = visible(8639).useTooltip(ref, memo);
   const obj3 = { children: null };
   const obj4 = {
     style: tmp.container,
-    children: closure_5(visible(5642).Button, {
+    children: closure_5(visible(5684).Button, {
       ref,
       onPress() {
         dependencyMap(!first);
@@ -62,10 +62,10 @@ function Content() {
   };
   const items2 = [
     closure_5(View, obj4),
-    closure_5(visible(7550).TableSwitchRow, { label: "Unlock Orientation", value: tmp9, onValueChange: tmp10 }),
+    closure_5(visible(7610).TableSwitchRow, { label: "Unlock Orientation", value: tmp9, onValueChange: tmp10 }),
     ,
   ];
-  const obj2 = visible(9570);
+  const obj2 = visible(8639);
   const obj5 = {
     ref,
     onPress() {
@@ -75,12 +75,12 @@ function Content() {
     text: str,
     size: "md",
   };
-  items2[2] = closure_5(visible(7252).TableRadioGroup, {
+  items2[2] = closure_5(visible(6845).TableRadioGroup, {
     title: "Position",
     value: first2,
     onChange: tmp11[1],
     hasIcons: false,
-    children: closure_9.map((label) => closure_1_5(first(7254).TableRadioRow, { label, value: label }, label)),
+    children: closure_9.map((label) => closure_1_5(first(6848).TableRadioRow, { label, value: label }, label)),
   });
   items2[3] = closure_5(TooltipNote, {});
   obj3.children = items2;
@@ -101,7 +101,7 @@ class TooltipNote {
 const View = fn(17).View;
 const jsxProd = fn(21);
 ({ jsx: hasOwnProperty, Fragment: closure_6, jsxs: metroImportDefault } = jsxProd);
-const createStyles = fn(5044);
+const createStyles = fn(5151);
 let closure_8 = createStyles.createStyles({
   container: { padding: 16, flex: 1, alignItems: "center", justifyContent: "center" },
   flex: { flex: 1 },

@@ -4,10 +4,10 @@ import utils_ColorUtils from "../../../../discord_common/js/shared/utils/ColorUt
 import MessageEmbedTypes from "../../../../discord_common/js/shared/shared-constants/MessageEmbedTypes.tsx";
 import util from "../../../intl/index.native.tsx";
 import Text_Text from "../../../design/components/Text/native/Text.tsx";
-import isForwardMessageDefault from "../../forwarding/isForwardMessage.tsx";
-import ChannelListLayoutTypes from "../../main_tabs_v2/ChannelListLayoutTypes.tsx";
 import FastImageDefault from "../../../components_native/common/FastImage.tsx";
 import useMessageAuthor from "../../messages/useMessageAuthor.tsx";
+import isForwardMessageDefault from "../../forwarding/isForwardMessage.tsx";
+import ChannelListLayoutTypes from "../../main_tabs_v2/ChannelListLayoutTypes.tsx";
 import InAppNotificationUtils from "InAppNotificationUtils.tsx";
 import useTruncatedGradientColorsDefault from "hooks/useTruncatedGradientColors.tsx";
 import ChannelRowPreview from "../../main_tabs_v2/native/shared_components/ChannelRowPreview.tsx";
@@ -148,13 +148,13 @@ function EmbedCard(embed) {
   return React6(View, obj2);
 }
 const View = fn(17).View;
-const InAppNotificationConstants = fn(10629);
+const InAppNotificationConstants = fn(10689);
 ({ IN_APP_NOTIFICATION_MAX_HEIGHT: closure_6, NOTIFICATION_PREVIEW_LINE_CLAMP: metroImportDefault } =
   InAppNotificationConstants);
 const Fonts = fn(1082).Fonts;
 const jsxProd = fn(21);
 ({ jsx: closure_8, jsxs: closure_9 } = jsxProd);
-let createStyles = fn(5044);
+let createStyles = fn(5151);
 const PlatformUtils = fn(1360);
 let obj3 = {
   italic: {
@@ -163,7 +163,7 @@ let obj3 = {
   },
 };
 const refs = createStyles.createStyles(obj3);
-createStyles = fn(5044);
+createStyles = fn(5151);
 let obj6 = {
   embedContainer: null,
   embedAccentBar: null,
@@ -211,7 +211,7 @@ obj6.embedTextContainer = {
   paddingVertical: nativeDefault.space.PX_4,
   paddingHorizontal: nativeDefault.space.PX_8,
 };
-let size = { borderRadius: nativeDefault.radii.xs, overflow: "hidden", height: 60, width: "JSON" };
+let size = { borderRadius: nativeDefault.radii.xs, overflow: "hidden", height: 60, width: "color" };
 obj6.embedMediaContainer = size;
 obj6.embedMedia = { width: "100%", height: "100%" };
 let closure_11 = createStyles.createStyles(obj6);

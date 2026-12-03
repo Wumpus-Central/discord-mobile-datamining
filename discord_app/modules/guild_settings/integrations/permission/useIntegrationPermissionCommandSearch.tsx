@@ -37,7 +37,7 @@ export function useIntegrationPermissionCommandSearch() {
         let hasItem = null == integration_types.integration_types;
         if (!hasItem) {
           integration_types = integration_types.integration_types;
-          hasItem = integration_types.includes(stateFromStoresObject(5659).ApplicationIntegrationType.GUILD_INSTALL);
+          hasItem = integration_types.includes(stateFromStoresObject(7791).ApplicationIntegrationType.GUILD_INSTALL);
         }
         if (hasItem) {
           let tmp4 = null == integration_types.contexts;
@@ -45,7 +45,7 @@ export function useIntegrationPermissionCommandSearch() {
             const contexts = integration_types.contexts;
             let hasItem1;
             if (contexts != null) {
-              hasItem1 = contexts.includes(stateFromStoresObject(2119).InteractionContextType.GUILD);
+              hasItem1 = contexts.includes(stateFromStoresObject(2120).InteractionContextType.GUILD);
             }
             tmp4 = hasItem1;
           }

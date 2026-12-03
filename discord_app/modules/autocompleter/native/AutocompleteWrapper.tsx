@@ -3,17 +3,17 @@ import nativeDefault from "../../../../discord_common/js/packages/tokens/native.
 import PlatformUtils from "../../../utils/PlatformUtils.tsx";
 import KeyboardTypes from "../../keyboard/native/KeyboardTypes.tsx";
 import Server from "../../../flow/Server.tsx";
-import ApplicationCommandTypes from "../../application_commands/ApplicationCommandTypes.tsx";
 import AppAnalyticsUtils from "../../app_analytics/AppAnalyticsUtils.tsx";
 import utils_AutocompleteUtilsDefault from "../../../utils/native/AutocompleteUtils.tsx";
 import TimestampUtils from "../../markup/TimestampUtils.tsx";
 import RunAfterInteractionsUtils from "../../../utils/native/RunAfterInteractionsUtils.tsx";
+import ApplicationCommandTypes from "../../application_commands/ApplicationCommandTypes.tsx";
 import GameSearchSession from "../../games/autocomplete/GameSearchSession.tsx";
 import GameSearchFilterGroup from "../../../../discord_common/js/shared/shared-constants/GameSearchFilterGroup.tsx";
+import GameSearchSurfaces from "../../games/autocomplete/GameSearchSurfaces.tsx";
 import PremiumUpsellUtilsDefault from "../../../utils/native/PremiumUpsellUtils.tsx";
 import autocompleter_AutocompleteUtils from "AutocompleteUtils.tsx";
 import AutocompleteOptions from "AutocompleteOptions.tsx";
-import GameSearchSurfaces from "../../games/autocomplete/GameSearchSurfaces.tsx";
 import TimestampSuggestionUtils from "../../timestamp_autocomplete/TimestampSuggestionUtils.tsx";
 import application_commands_ApplicationCommandUtils from "../../application_commands/native/ApplicationCommandUtils.tsx";
 import Autocomplete from "Autocomplete.tsx";
@@ -77,10 +77,10 @@ const Constants = fn(1071);
   AnalyticEvents: map1,
   UpsellTypes: closure_14,
 } = Constants);
-const BOOLEAN_CHOICES = fn(7074).BOOLEAN_CHOICES;
-const ApplicationCommandsConstants = fn(10792);
+const BOOLEAN_CHOICES = fn(6631).BOOLEAN_CHOICES;
+const ApplicationCommandsConstants = fn(10838);
 ({ AUTOCOMPLETE_EMOJI_ROW_HEIGHT: closure_16, AUTOCOMPLETE_ROW_HEIGHT: closure_17 } = ApplicationCommandsConstants);
-const ChannelAutocompleteConstants = fn(7075);
+const ChannelAutocompleteConstants = fn(6632);
 ({
   MENTION_SENTINEL: closure_18,
   CHANNEL_SENTINEL: closure_19,
@@ -89,7 +89,7 @@ const ChannelAutocompleteConstants = fn(7075);
   GAME_MENTION_INPUT_PREFIX: closure_22,
   TIMESTAMP_MENTION_INPUT_PREFIX: closure_23,
 } = ChannelAutocompleteConstants);
-const AutocompleteTypes = fn(10872).AutocompleteTypes;
+const AutocompleteTypes = fn(11008).AutocompleteTypes;
 const EmojiInteractionPoint = fn(1391).EmojiInteractionPoint;
 const jsxProd = fn(21);
 ({ jsx: closure_26, Fragment: closure_27, jsxs: closure_28 } = jsxProd);
@@ -97,8 +97,8 @@ let c29 = "body-sm/semibold";
 const hairlineWidth = StyleSheet.hairlineWidth;
 let c31 = 200;
 let closure_32 = { allowSpaces: true, maxQueryLength: 64 };
-let obj = { allowSpaces: true, maxQueryLength: fn(7176).GAME_AUTOCOMPLETE_MAX_QUERY_LENGTH };
-const createStyles = fn(5044);
+let obj = { allowSpaces: true, maxQueryLength: fn(6734).GAME_AUTOCOMPLETE_MAX_QUERY_LENGTH };
+const createStyles = fn(5151);
 let closure_34 = createStyles.createStyles(
   (borderRadius, borderWidth, borderTopWidth, marginHorizontal, marginBottom) => {
     obj = {
@@ -373,7 +373,7 @@ class ACWrapper {
                     const tmp32Result2 = autocompleter_AutocompleteUtils;
                     if (tmp32Result2.isSpaceJustTypedAtCaret(text, selectionEnd, tmp, tmp2)) {
                       current = chatInputRef.current;
-                      current.insertText(closure_2_23, result.tokenStart, false, undefined, tmp2);
+                      current.insertText(set, result.tokenStart, false, undefined, tmp2);
                       beginSearch2(result.tokenStart);
                     }
                   }
@@ -958,9 +958,9 @@ class ACWrapper {
       () =>
         autocompleteType === AutocompleteTypes.GAME_MENTIONS
           ? () => {
-              const gameSearchSession = analyticsLocations(8956).getGameSearchSession(
-                analyticsLocations(10873).GameSearchSurface.CHAT_MENTION,
-                analyticsLocations(8957).GameSearchFilterGroup.DEFAULT,
+              const gameSearchSession = analyticsLocations(8923).getGameSearchSession(
+                analyticsLocations(9505).GameSearchSurface.CHAT_MENTION,
+                analyticsLocations(8924).GameSearchFilterGroup.DEFAULT,
               );
               return gameSearchSession.end();
             }
@@ -1207,7 +1207,7 @@ class ACWrapper {
         if (type.type === constants.GLOBAL) {
           if ("timestampMentionInput" === type.inlineAutocompleteType) {
             const current4 = chatInputRef.current;
-            current4.insertText(closure_2_23, tokenStart, false);
+            current4.insertText(set, tokenStart, false);
             beginSearch2(tokenStart);
           }
         }

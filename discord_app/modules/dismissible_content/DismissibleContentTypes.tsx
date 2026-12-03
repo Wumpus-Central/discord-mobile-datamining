@@ -66,6 +66,7 @@ const items1 = [
   dismissible_content.DismissibleContent.LAUNCH_ACCOUNT_LINKING_CAMPAIGN_ACTION_SHEET,
 ];
 const items2 = [
+  dismissible_content.DismissibleContent.GAME_EXIT_PROMO_CAMPAIGN,
   dismissible_content.DismissibleContent.GIFTING_PROMOTION_ICON,
   dismissible_content.DismissibleContent.THIRD_PARTY_OUTBOUND_PROMO_NAGBAR,
   dismissible_content.DismissibleContent.GOOGLE_PLAY_PRICE_CHANGE_ACTION_SHEET,

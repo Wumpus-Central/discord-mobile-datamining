@@ -64,7 +64,7 @@ export function estimateAttachmentWidth(arg0, arg1) {
   }
   return num;
 }
-export function renderInputAttachment(BaseIconImage, leadingText, text) {
+export function renderInputAttachment(BaseIconImage, children, style) {
   let tmp = arg3;
   if (arg3 === undefined) {
     tmp = c7;
@@ -74,9 +74,9 @@ export function renderInputAttachment(BaseIconImage, leadingText, text) {
     let tmp3 = <BaseIconImage size="xs" color={tmp} />;
   } else {
     tmp3 = null;
-    if (null != leadingText) {
-      const obj = { variant: "body-md/normal", style: text, children: leadingText };
-      tmp3 = jsx(Text_Text.Text, { variant: "body-md/normal", style: text, children: leadingText });
+    if (null != children) {
+      const obj = { variant: "body-md/normal", style, children };
+      tmp3 = jsx(Text_Text.Text, { variant: "body-md/normal", style, children });
     }
   }
   return tmp3;

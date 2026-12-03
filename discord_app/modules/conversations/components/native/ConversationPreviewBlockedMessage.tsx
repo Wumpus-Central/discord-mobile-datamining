@@ -1,8 +1,8 @@
 // discord_app/modules/conversations/components/native/ConversationPreviewBlockedMessage.tsx
 import nativeDefault from "../../../../../discord_common/js/packages/tokens/native.tsx";
 import util from "../../../../intl/index.native.tsx";
-import Text_Text from "../../../../design/components/Text/native/Text.tsx";
 import Stack_Stack from "../../../../design/components/Stack/native/Stack.native.tsx";
+import Text_Text from "../../../../design/components/Text/native/Text.tsx";
 import EyeSlashIcon2 from "../../../../design/components/Icon/native/redesign/generated/EyeSlashIcon.tsx";
 import DenyIcon from "../../../../design/components/Icon/native/redesign/generated/DenyIcon.tsx";
 import noop from "../../../../../_runtime/metro/00019__.js";

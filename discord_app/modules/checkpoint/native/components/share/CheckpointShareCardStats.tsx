@@ -8,8 +8,8 @@ import ChatIcon from "../../../../../design/components/Icon/native/redesign/gene
 import GameControllerIcon from "../../../../../design/components/Icon/native/redesign/generated/GameControllerIcon.tsx";
 import UnknownGameIcon from "../../../../../design/components/Icon/native/redesign/generated/UnknownGameIcon.tsx";
 import ReactionIcon from "../../../../../design/components/Icon/native/redesign/generated/ReactionIcon.tsx";
-import MicrophoneIcon from "../../../../../design/components/Icon/native/redesign/generated/MicrophoneIcon.tsx";
 import ServerIcon from "../../../../../design/components/Icon/native/redesign/generated/ServerIcon.tsx";
+import MicrophoneIcon from "../../../../../design/components/Icon/native/redesign/generated/MicrophoneIcon.tsx";
 import noop from "../../../../../../_runtime/metro/00019__.js";
 
 require = fn;
@@ -66,7 +66,7 @@ function StatRow(stat) {
 const View = fn(17).View;
 const jsxProd = fn(21);
 ({ jsx: hasOwnProperty, jsxs: closure_6 } = jsxProd);
-const createStyles = fn(5044);
+const createStyles = fn(5151);
 let obj2 = {
   statRow: { flexDirection: "row", alignItems: "center", paddingHorizontal: nativeDefault.space.PX_4 },
   statText: null,

@@ -107,6 +107,7 @@ export function applyTimingTraceBatch(found, batch, live) {
     spans: null,
     dropped: null,
     live: null,
+    category_set: "agent",
   };
   items = [...map.values()];
   const sorted = items.sort((id, id2) => id.id - id2.id);

@@ -1,6 +1,6 @@
 // discord_app/modules/app_dms/useShowTryItOutButtonInAppLauncher.tsx
-import canLaunchContextlessFrame from "../frames/utils/canLaunchContextlessFrame.tsx";
 import getPrimaryAppCommand from "../application_commands/getPrimaryAppCommand.tsx";
+import canLaunchContextlessFrame from "../frames/utils/canLaunchContextlessFrame.tsx";
 import useIsAppDMDefault from "useIsAppDM.tsx";
 import size from "../../../_runtime/metro/00002__.js";
 

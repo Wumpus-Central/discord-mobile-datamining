@@ -15,8 +15,8 @@ import UserStore from "../../../stores/UserStore.tsx";
 import MultiAccountStore from "../MultiAccountStore.tsx";
 import MultiAccountSwitchStore from "../MultiAccountSwitchStore.tsx";
 
-const CircleInformationIcon = CheckmarkSmallIcon(5748);
-const CheckmarkSmallIcon2 = CheckmarkSmallIcon(7492);
+const CircleInformationIcon = CheckmarkSmallIcon(5881);
+const CheckmarkSmallIcon2 = CheckmarkSmallIcon(7535);
 require = fn;
 function RailButton(arg0) {
   closure_0 = closure_22();
@@ -38,9 +38,9 @@ function AccountButton(user) {
   const selected = user.selected;
   ({ disabled, onSelect: importAll } = user);
   dependencyMap = closure_22();
-  const radioA11yNative = user(5106).useRadioA11yNative({ selected, disabled });
+  const radioA11yNative = user(5213).useRadioA11yNative({ selected, disabled });
   ({ accessibilityRole, accessibilityState } = radioA11yNative);
-  let obj = user(5106);
+  let obj = user(5213);
   closure_4 = tmp5;
   let obj2 = {
     accessibilityRole,
@@ -56,7 +56,7 @@ function AccountButton(user) {
   if (user.hidePersonalInformation) {
     str = "never";
   }
-  obj2.accessibilityLabel = selected(5100).getUserTag(tmp4, { mode: "username", identifiable: str });
+  obj2.accessibilityLabel = selected(5207).getUserTag(tmp4, { mode: "username", identifiable: str });
   if (user.tokenStatus === MultiAccountTokenStatus.INVALID) {
     const intl2 = tmp(1112).intl;
     let stringResult = intl2.string(tmp(1112).t.tYX2ps);
@@ -267,22 +267,22 @@ function AccountSwitcherRailContent() {
 }
 get_ActivityIndicator = fn(17);
 ({ Pressable: hasOwnProperty, View: closure_6 } = get_ActivityIndicator);
-const MultiAccountTokenStatus = fn(13394).MultiAccountTokenStatus;
-let Constants = fn(13395);
+const MultiAccountTokenStatus = fn(13146).MultiAccountTokenStatus;
+let Constants = fn(13147);
 ({ MAX_ACCOUNTS: map1, MultiAccountSwitchLocation: closure_14 } = Constants);
 Constants = fn(1071);
 ({ AnalyticEvents: closure_15, AuthStates: closure_16 } = Constants);
 const jsxProd = fn(21);
 ({ jsx: closure_17, Fragment: closure_18, jsxs: closure_19 } = jsxProd);
 const diff = 41 - 2 * nativeDefault.space.PX_4;
-let createStyles = fn(5044);
+let createStyles = fn(5151);
 let closure_21 = createStyles.createStyles((width, bottom) => {
   const obj = { gutter: null };
   const rect = { position: "absolute", right: nativeDefault.space.PX_6, bottom, width, alignItems: "center" };
   obj.gutter = rect;
   return obj;
 });
-createStyles = fn(5044);
+createStyles = fn(5151);
 let obj = {
   accounts: { gap: nativeDefault.space.PX_8, marginBottom: nativeDefault.space.PX_8 },
   button: null,

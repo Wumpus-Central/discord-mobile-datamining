@@ -9,8 +9,8 @@ import Text_Text from "../../../design/components/Text/native/Text.tsx";
 import CollectiblesProductUtils from "../utils/CollectiblesProductUtils.tsx";
 import CollectiblesUtils from "../CollectiblesUtils.tsx";
 import useCurrentUser from "../hooks/useCurrentUser.tsx";
-import OrbsIcon from "../../../design/components/Icon/native/redesign/generated/OrbsIcon.tsx";
 import NitroWheelIcon from "../../../design/components/Icon/native/redesign/generated/NitroWheelIcon.tsx";
+import OrbsIcon from "../../../design/components/Icon/native/redesign/generated/OrbsIcon.tsx";
 import TagIcon from "../../../design/components/Icon/native/redesign/generated/TagIcon.tsx";
 import collectibles_CollectiblesUtils from "CollectiblesUtils.tsx";
 import useVirtualCurrencyData from "hooks/useVirtualCurrencyData.tsx";
@@ -147,7 +147,7 @@ const View = fn(17).View;
 const CurrencyCodes = fn(1071).CurrencyCodes;
 const jsxProd = fn(21);
 ({ jsx: closure_6, Fragment: metroImportDefault, jsxs: closure_8 } = jsxProd);
-let createStyles = fn(5044);
+let createStyles = fn(5151);
 let closure_9 = createStyles.createStyles({
   priceTag: { flexDirection: "row", alignItems: "center" },
   strikedPrice: { textDecorationLine: "line-through", textDecorationStyle: "solid", opacity: 0.7 },
@@ -161,7 +161,7 @@ let closure_9 = createStyles.createStyles({
   orbsIcon: { marginRight: 4 },
   disabled: { opacity: 0.5 },
 });
-createStyles = fn(5044);
+createStyles = fn(5151);
 let closure_12 = createStyles.createStyles(() => {
   const discount = {
     backgroundColor: "rgba(46, 204, 113, 0.25)",

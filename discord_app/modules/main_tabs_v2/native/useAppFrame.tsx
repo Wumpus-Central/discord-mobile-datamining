@@ -59,7 +59,15 @@ export default function useAppFrame() {
   if (flag) {
     flag = rect.right > 0;
   }
-  const obj3 = { insets: rect, hasFrame: flag, styles: null };
+  const obj3 = { insets: rect, hasFrame: flag, topGap: null, styles: null };
+  let num2 = 0;
+  if (flag) {
+    num2 = 0;
+    if (0 === rect.top) {
+      num2 = nativeDefault.space.PX_16;
+    }
+  }
+  obj3.topGap = num2;
   if (flag) {
     const obj4 = { container, content, body, border, topBorder };
     let obj5 = obj4;

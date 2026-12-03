@@ -1,9 +1,9 @@
 // discord_app/modules/premium/native/launchPremiumPlanSelect.tsx
 import Constants from "../../../Constants.tsx";
-import asyncRequireImpl from "../../../../_runtime/02121_asyncRequireImpl.js";
+import asyncRequireImpl from "../../../../_runtime/02122_asyncRequireImpl.js";
 import UserSettingsUtils from "../../../utils/UserSettingsUtils.tsx";
-import PremiumModal from "PremiumModal.tsx";
 import PremiumBundledPlansUtils from "PremiumBundledPlansUtils.tsx";
+import PremiumModal from "PremiumModal.tsx";
 import size from "../../../../_runtime/metro/00002__.js";
 
 const UserSettingsSections = Constants.UserSettingsSections;
@@ -69,9 +69,9 @@ export function launchPremiumPlanSelect(isBoostPurchaseFlow) {
       onPaymentSuccess,
       onPaymentDismiss,
     };
-    const obj3 = flag2(6131);
-    obj3.pushLazy(asyncRequireImpl(9103, dependencyMap.paths), obj4, PremiumModal.PREMIUM_KEY);
-    const tmp7 = asyncRequireImpl(9103, dependencyMap.paths);
+    const obj3 = flag2(5717);
+    obj3.pushLazy(asyncRequireImpl(10031, dependencyMap.paths), obj4, PremiumModal.PREMIUM_KEY);
+    const tmp7 = asyncRequireImpl(10031, dependencyMap.paths);
   }
   let result = UserSettingsUtils.trackUserSettingsPaneViewed({ destinationPane: PREMIUM_PLAN_SELECT });
 }

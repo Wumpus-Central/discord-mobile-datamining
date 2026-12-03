@@ -1,12 +1,12 @@
 // discord_app/modules/voice_panel/native/hooks/useControlsTranslation.tsx
-import _mod1655 from "../../../../../_runtime/metro/01655__.js";
+import _mod1656 from "../../../../../_runtime/metro/01656__.js";
 import spring_spring from "../../../../design/animation/reanimated/spring/spring.tsx";
 import VoicePanelStateContextDefault from "../VoicePanelStateContext.tsx";
 import noop from "../../../../../_runtime/metro/00019__.js";
 
 require = fn;
-const MODE_CHANGE_PHYSICS = fn(11792).MODE_CHANGE_PHYSICS;
-const CALL_TILE_GUTTER = fn(11795).CALL_TILE_GUTTER;
+const MODE_CHANGE_PHYSICS = fn(11424).MODE_CHANGE_PHYSICS;
+const CALL_TILE_GUTTER = fn(11427).CALL_TILE_GUTTER;
 let closure_6 = {
   code: "(function useControlsTranslationTsx1(){let[withSpring,wrapperSpecs,MODE_CHANGE_PHYSICS,useReducedMotion,CALL_TILE_GUTTER,viewHeight]=this.__closure;return{transform:[{translateX:withSpring(wrapperSpecs.get().x,MODE_CHANGE_PHYSICS)},{translateY:withSpring(!useReducedMotion.get()&&wrapperSpecs.get().hidden?wrapperSpecs.get().height+CALL_TILE_GUTTER+viewHeight.get():wrapperSpecs.get().y,MODE_CHANGE_PHYSICS)}]};})",
 };
@@ -50,5 +50,5 @@ export default function useControlsTranslation(arg0, arg1, arg2) {
   useControlsTranslationTsx1.__closure = items1;
   useControlsTranslationTsx1.__workletHash = 16744357992443;
   useControlsTranslationTsx1.__initData = tmp;
-  return _mod1655.useAnimatedStyle(useControlsTranslationTsx1);
+  return _mod1656.useAnimatedStyle(useControlsTranslationTsx1);
 }

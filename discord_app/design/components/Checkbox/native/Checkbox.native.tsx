@@ -1,8 +1,8 @@
 // discord_app/design/components/Checkbox/native/Checkbox.native.tsx
 import util from "../../../../intl/index.native.tsx";
 import useA11yRolesNative from "../../../../../discord_common/js/packages/design/hooks/useA11yRolesNative.tsx";
-import Text_Text from "../../Text/native/Text.tsx";
 import Stack_Stack from "../../Stack/native/Stack.native.tsx";
+import Text_Text from "../../Text/native/Text.tsx";
 import FormCheckbox from "../../Forms/native/FormCheckbox.native.tsx";
 import get_ActivityIndicator from "../../../../../_runtime/metro/00017__.js";
 import jsxProd from "../../../../../_runtime/react/00021_jsxProd.js";

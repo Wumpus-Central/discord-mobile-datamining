@@ -1,14 +1,14 @@
 // discord_app/modules/app_icons/native/AppIcon.tsx
 import nativeDefault from "../../../../discord_common/js/packages/tokens/native.tsx";
-import useThemeDefault from "../../../hooks/useTheme.tsx";
 import FastImageDefault from "../../../components_native/common/FastImage.tsx";
+import useThemeDefault from "../../../hooks/useTheme.tsx";
 import noop from "../../../../_runtime/metro/00019__.js";
 
 const require = fn;
 const View = fn(17).View;
-const getIconById = fn(9659).getIconById;
+const getIconById = fn(9963).getIconById;
 const jsx = fn(21).jsx;
-const createStyles = fn(5044);
+const createStyles = fn(5151);
 let obj2 = {
   container: { overflow: "hidden", borderColor: nativeDefault.colors.BACKGROUND_BASE_LOWEST },
   image: { resizeMode: "contain", height: "100%", width: "100%" },

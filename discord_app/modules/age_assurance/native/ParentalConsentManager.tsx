@@ -11,20 +11,20 @@ class ParentalConsentManager extends tmp2 {
     closure_0 = applyArgumentsResult;
     applyArgumentsResult.actions = {
       CONNECTION_OPEN_SUPPLEMENTAL() {
-        const result = applyArgumentsResult(19860).isAppStoreConsentReinstatementEnabledForSession();
-        const obj = applyArgumentsResult(19860);
-        const result1 = applyArgumentsResult(8063).beginAppStoreAgeSignalReport(result);
-        const obj2 = applyArgumentsResult(8063);
-        const result2 = applyArgumentsResult(19860).beginAppStoreConsentReinstatement();
+        const result = applyArgumentsResult(20037).isAppStoreConsentReinstatementEnabledForSession();
+        const obj = applyArgumentsResult(20037);
+        const result1 = applyArgumentsResult(8117).beginAppStoreAgeSignalReport(result);
+        const obj2 = applyArgumentsResult(8117);
+        const result2 = applyArgumentsResult(20037).beginAppStoreConsentReinstatement();
       },
       POST_CONNECTION_OPEN() {
-        return applyArgumentsResult(8063).startPendingAppStoreAgeSignalReport();
+        return applyArgumentsResult(8117).startPendingAppStoreAgeSignalReport();
       },
       APP_STATE_UPDATE(arg0) {
         return applyArgumentsResult.handleAppStateUpdate(arg0);
       },
       LOGOUT() {
-        return applyArgumentsResult(19860).cancelAppStoreConsentReinstatement();
+        return applyArgumentsResult(20037).cancelAppStoreConsentReinstatement();
       },
     };
     return applyArgumentsResult;

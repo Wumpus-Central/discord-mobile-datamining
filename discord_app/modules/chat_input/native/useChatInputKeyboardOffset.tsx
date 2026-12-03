@@ -3,9 +3,9 @@ import nativeDefault from "../../../../discord_common/js/packages/tokens/native.
 import PlatformUtils from "../../../utils/PlatformUtils.tsx";
 import KeyboardTypes from "../../keyboard/native/KeyboardTypes.tsx";
 import useSafeAreaInsetsDefault from "../../safe_area/useSafeAreaInsets.native.tsx";
-import KeyboardChatScrollView from "../../../../_runtime/01644_KeyboardChatScrollView.js";
-import useKeyboardTypeDefault from "../../keyboard/native/useKeyboardType.tsx";
+import KeyboardChatScrollView from "../../../../_runtime/01645_KeyboardChatScrollView.js";
 import useToken from "../../../design/tokens/native/useToken.tsx";
+import useKeyboardTypeDefault from "../../keyboard/native/useKeyboardType.tsx";
 import useCustomKeyboardHeightDefault from "../../keyboard/native/useCustomKeyboardHeight.tsx";
 import size from "../../../../_runtime/metro/00002__.js";
 

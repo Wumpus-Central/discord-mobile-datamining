@@ -6,21 +6,21 @@ import UserStore from "../../../stores/UserStore.tsx";
 
 const util = ShopIcon(1112);
 const native = ShopIcon(1187);
-const Text_Text = ShopIcon(5635);
-const components_Button_Button = ShopIcon(5642);
-const Pressables = ShopIcon(6153);
-const XSmallIcon = ShopIcon(7248);
-const NitroWheelIcon = ShopIcon(9638);
-const ShopIcon2 = ShopIcon(13111);
+const Text_Text = ShopIcon(5670);
+const components_Button_Button = ShopIcon(5684);
+const Pressables = ShopIcon(6765);
+const XSmallIcon = ShopIcon(6840);
+const NitroWheelIcon = ShopIcon(8648);
+const ShopIcon2 = ShopIcon(12863);
 require = fn;
 const View = fn(17).View;
-const TrackUserProfileActions = fn(6138).TrackUserProfileActions;
-const ContentDismissActionType = fn(4890).ContentDismissActionType;
+const TrackUserProfileActions = fn(8674).TrackUserProfileActions;
+const ContentDismissActionType = fn(4997).ContentDismissActionType;
 const jsxProd = fn(21);
 ({ jsx: closure_8, jsxs: closure_9 } = jsxProd);
-let items = [...fn(9127).Gradients.PREMIUM_GUILD];
+let items = [...fn(5949).Gradients.PREMIUM_GUILD];
 let closure_10 = items.reverse();
-const createStyles = fn(5044);
+const createStyles = fn(5151);
 let obj2 = {
   upsellContainer: {
     paddingVertical: 16,

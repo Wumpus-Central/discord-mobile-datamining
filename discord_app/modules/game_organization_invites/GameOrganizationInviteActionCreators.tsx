@@ -1,8 +1,17 @@
 // discord_app/modules/game_organization_invites/GameOrganizationInviteActionCreators.tsx
 import asyncGeneratorStep from "../../../_runtime/00005_asyncGeneratorStep.js";
+import GameOrganizationCharacterEligibilityStore from "GameOrganizationCharacterEligibilityStore.tsx";
+import GameOrganizationInviteStore from "GameOrganizationInviteStore.tsx";
 
 const require = fn;
-let closure_4 = fn(11927).GameOrganizationInviteAcceptStatus;
+const GameOrganizationInviteConstants = fn(11329);
+({
+  GameOrganizationCharacterMode: closure_6,
+  GameOrganizationInviteAcceptFailureReason: metroImportDefault,
+  GameOrganizationInviteAcceptStatus: closure_8,
+  GameOrganizationInviteStates: closure_9,
+  GameOrganizationLinkedGuildJoinStatus: closure_10,
+} = GameOrganizationInviteConstants);
 const Endpoints = fn(1071).Endpoints;
 let obj = {
   resolveGameOrganizationInvite(arg0) {
@@ -42,16 +51,16 @@ let obj = {
                 return obj5;
               } else {
                 const obj6 = { type: "GAME_ORGANIZATION_INVITE_RESOLVE", code };
-                tmp3(tmp44[3]).dispatch(obj6);
+                tmp3(tmp44[6]).dispatch(obj6);
                 c3 = 1;
-                const HTTP = code(tmp44[4]).HTTP;
-                const obj7 = { url: c5.GAME_ORGANIZATION_INVITE(code), rejectWithError: true };
+                const HTTP = code(tmp44[7]).HTTP;
+                const obj7 = { url: Endpoints.GAME_ORGANIZATION_INVITE(code), rejectWithError: true };
                 c4 = 3;
                 c5 = 1;
                 const obj8 = { value: HTTP.get(obj7), done: false };
                 return obj8;
               }
-              obj16 = tmp3(tmp44[3]);
+              obj16 = tmp3(tmp44[6]);
             }
           } else if (1 === tmp7) {
             if (arg0 === 1) {
@@ -69,12 +78,12 @@ let obj = {
           } else if (2 === tmp7) {
             c3 = 0;
             closure_128_2 = tmp44;
-            const tmp24 = new tmp3(tmp44[5])(closure_128_2);
+            const tmp24 = new tmp3(tmp44[8])(closure_128_2);
             closure_128_1 = tmp24;
             const obj12 = { type: "GAME_ORGANIZATION_INVITE_RESOLVE_FAILURE", code: closure_129_0, error: null };
             const obj13 = { code: closure_128_1.code, message: closure_128_1.message };
             obj12.error = obj13;
-            tmp3(tmp44[3]).dispatch(obj12);
+            tmp3(tmp44[6]).dispatch(obj12);
             throw closure_128_2;
           } else if (arg0 === 1) {
             c5 = 3;
@@ -87,7 +96,7 @@ let obj = {
           } else {
             body = value.body;
             const obj15 = { type: "GAME_ORGANIZATION_INVITE_RESOLVE_SUCCESS", code: closure_129_0, invite: body };
-            tmp3(tmp44[3]).dispatch(obj15);
+            tmp3(tmp44[6]).dispatch(obj15);
             c3 = 0;
             c5 = 3;
             return { value: "JSON", done: "JSON" };
@@ -227,6 +236,7 @@ let obj = {
     })();
   },
   acceptGameOrganizationInvite(code, id) {
+    closure_0 = code;
     closure_1 = id;
     return (async () => {
       if (c5 === 2) {
@@ -236,7 +246,7 @@ let obj = {
         if (arg0 === 1) {
           throw value;
         } else if (arg0 === 2) {
-          const obj2 = { value, done: true };
+          let obj2 = { value, done: true };
           return obj2;
         } else {
           return { value: "JSON", done: "JSON" };
@@ -244,7 +254,7 @@ let obj = {
       } else {
         try {
           c5 = 2;
-          if (0 === constants) {
+          if (0 === c4) {
             if (arg0 === 1) {
               c5 = 3;
               throw value;
@@ -254,22 +264,113 @@ let obj = {
               return obj3;
             } else {
               const character_id = tmp3;
-              code = tmp7;
+              const invite_code = tmp7;
+              closure_128_0 = undefined;
               let body;
               c3 = 1;
-              const HTTP = code(tmp25[4]).HTTP;
-              const request = { url: c5.GAME_ORGANIZATION_INVITE_JOIN(code), body: null, rejectWithError: true };
+              const request = {
+                url: Endpoints.GAME_ORGANIZATION_INVITE_JOIN(invite_code),
+                body: null,
+                rejectWithError: true,
+                trackedActionData: null,
+              };
               const obj4 = { character_id };
               request.body = obj4;
-              constants = 2;
+              const obj5 = {
+                event: invite_code(tmp25[10]).NetworkActionNames.GAME_ORGANIZATION_INVITE_ACCEPT,
+                properties(ok) {
+                  invite = invite.getInvite(invite_code);
+                  state = undefined;
+                  if (invite != null) {
+                    state = invite.state;
+                  }
+                  let tmp4 = null;
+                  if (state === constants2.RESOLVED) {
+                    tmp4 = invite;
+                  }
+                  let body = null;
+                  if (ok.ok) {
+                    body = ok.body;
+                  }
+                  let prop;
+                  if (body != null) {
+                    prop = body.game_organization_join_failure_reason;
+                  }
+                  let guild_join_status;
+                  if (body != null) {
+                    guild_join_status = body.guild_join_status;
+                  }
+                  const obj2 = {
+                    invite_code,
+                    inviter_id: null,
+                    character_mode: null,
+                    eligible_characters: null,
+                    join_status: null,
+                    join_failure_reason: null,
+                    guild_join_status: null,
+                    application_id: null,
+                    game_organization_id: null,
+                    linked_guild_id: null,
+                  };
+                  let inviterId;
+                  if (tmp4 != null) {
+                    inviterId = tmp4.inviterId;
+                  }
+                  obj2.inviter_id = inviterId;
+                  let tmp9;
+                  if (null != tmp4) {
+                    tmp9 = closure_2_6[tmp4.characterMode];
+                  }
+                  obj2.character_mode = tmp9;
+                  characters = characters.getCharacters(invite_code);
+                  length = undefined;
+                  if (characters != null) {
+                    length = characters.filter((eligible) => eligible.eligible).length;
+                  }
+                  obj2.eligible_characters = length;
+                  let tmp12;
+                  if (null != body) {
+                    tmp12 = constants[body.game_organization_join_status];
+                  }
+                  obj2.join_status = tmp12;
+                  let tmp14;
+                  if (null != prop) {
+                    tmp14 = closure_2_7[prop];
+                  }
+                  obj2.join_failure_reason = tmp14;
+                  let tmp16;
+                  if (null != guild_join_status) {
+                    tmp16 = closure_2_10[guild_join_status];
+                  }
+                  obj2.guild_join_status = tmp16;
+                  id = undefined;
+                  if (tmp4 != null) {
+                    id = tmp4.application.id;
+                  }
+                  obj2.application_id = id;
+                  let id1;
+                  if (tmp4 != null) {
+                    id1 = tmp4.organization.id;
+                  }
+                  obj2.game_organization_id = id1;
+                  let guildId;
+                  if (tmp4 != null) {
+                    guildId = tmp4.guildId;
+                  }
+                  obj2.linked_guild_id = guildId;
+                  return invite_code(closure_2[5]).exact(obj2);
+                },
+              };
+              request.trackedActionData = obj5;
+              c4 = 2;
               c5 = 1;
-              const obj5 = { value: HTTP.post(request), done: false };
-              return obj5;
+              const obj6 = { value: character_id(tmp25[9]).post(request), done: false };
+              return obj6;
             }
           } else if (1 === tmp7) {
             c3 = 0;
-            closure_128_1 = tmp25;
-            const tmp23 = new character_id(tmp25[5])(closure_128_1);
+            closure_128_2 = tmp25;
+            const tmp23 = new character_id(tmp25[8])(closure_128_2);
             throw tmp23;
           } else if (arg0 === 1) {
             c5 = 3;
@@ -277,26 +378,27 @@ let obj = {
           } else if (arg0 === 2) {
             c3 = 0;
             c5 = 3;
-            const obj6 = { value, done: true };
-            return obj6;
+            const obj7 = { value, done: true };
+            return obj7;
           } else {
-            body = value.body;
+            closure_128_0 = value;
+            body = closure_128_0.body;
             if (body.game_organization_join_status === constants.JOINED) {
-              const obj7 = { type: "GAME_ORGANIZATION_INVITE_ACCEPT_SUCCESS", code: closure_129_0 };
-              character_id(tmp25[3]).dispatch(obj7);
-              obj = character_id(tmp25[3]);
+              const obj9 = { type: "GAME_ORGANIZATION_INVITE_ACCEPT_SUCCESS", code: closure_129_0 };
+              character_id(tmp25[6]).dispatch(obj9);
+              obj = character_id(tmp25[6]);
             }
             c3 = 0;
             c5 = 3;
-            const obj8 = { value: body, done: true };
-            return obj8;
+            const obj10 = { value: body, done: true };
+            return obj10;
           }
         } catch (tmp25) {
           if (tmp4 === c3) {
             c5 = tmp2;
             throw tmp25;
           } else {
-            constants = tmp;
+            c4 = tmp;
           }
         }
       }

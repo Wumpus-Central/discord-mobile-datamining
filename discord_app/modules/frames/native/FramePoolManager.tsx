@@ -42,9 +42,9 @@ prototype["setWebViewLoaded"] = function setWebViewLoaded(id, iframeId) {
     self.emitChange();
   }
 };
-prototype["isWebViewLoaded"] = function isWebViewLoaded(layoutMode, arg1) {
+prototype["isWebViewLoaded"] = function isWebViewLoaded(frameId, frameEntry) {
   const loadedWebViewKeys = this.loadedWebViewKeys;
-  return loadedWebViewKeys.get(layoutMode) === arg1;
+  return loadedWebViewKeys.get(frameId) === frameEntry;
 };
 prototype["place"] = function place(id, target, level) {
   let str = "hidden";

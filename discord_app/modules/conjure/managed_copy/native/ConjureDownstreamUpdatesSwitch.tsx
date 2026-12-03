@@ -1,6 +1,6 @@
 // discord_app/modules/conjure/managed_copy/native/ConjureDownstreamUpdatesSwitch.tsx
 import nativeDefault from "../../../../../discord_common/js/packages/tokens/native.tsx";
-import _modDef4246 from "../../intl/ConjureUntranslated.messages.js";
+import _modDef4353 from "../../intl/ConjureUntranslated.messages.js";
 import conjureManagedCopyConnection from "../conjureManagedCopyConnection.tsx";
 import _slicedToArray from "../../../../../_runtime/metro/00032__.js";
 import noop from "../../../../../_runtime/metro/00019__.js";
@@ -9,7 +9,7 @@ require = fn;
 const View = fn(17).View;
 const jsxProd = fn(21);
 ({ jsx: closure_6, jsxs: metroImportDefault } = jsxProd);
-const createStyles = fn(5044);
+const createStyles = fn(5151);
 let obj2 = { container: { gap: nativeDefault.space.PX_8 } };
 let closure_8 = createStyles.createStyles(obj2);
 const size = fn(2);
@@ -18,7 +18,7 @@ const result = size.fileFinishedImporting("modules/conjure/managed_copy/native/C
 export default function ConjureDownstreamUpdatesSwitch(projectId) {
   projectId = projectId.projectId;
   const tmp = closure_8();
-  const conjureDownstreamUpdates = projectId(18488).useConjureDownstreamUpdates(projectId);
+  const conjureDownstreamUpdates = projectId(18655).useConjureDownstreamUpdates(projectId);
   const tmp5 = _slicedToArray(noop.useState(false), 2);
   importDefault = tmp5[1];
   [][0] = projectId;
@@ -28,19 +28,19 @@ export default function ConjureDownstreamUpdatesSwitch(projectId) {
     const obj3 = { hasIcons: false, children: null };
     const obj5 = { label: null, subLabel: null, value: null, disabled: null, onValueChange: null };
     const intl = tmp2(1112).intl;
-    obj5.label = intl.string(_modDef4246["Nf+zrD"]);
+    obj5.label = intl.string(_modDef4353["Nf+zrD"]);
     const intl2 = tmp2(1112).intl;
-    obj5.subLabel = intl2.string(_modDef4246.heoCNf);
+    obj5.subLabel = intl2.string(_modDef4353.heoCNf);
     ({ enabled: obj4.value, pending: obj4.disabled } = conjureDownstreamUpdates);
     obj5.onValueChange = tmp6;
-    obj3.children = closure_6(tmp2(7550).TableSwitchRow, obj5);
-    items = [closure_6(tmp2(6141).TableRowGroup, obj3)];
+    obj3.children = closure_6(tmp2(7610).TableSwitchRow, obj5);
+    items = [closure_6(tmp2(6847).TableRowGroup, obj3)];
     if (tmp5[0]) {
       const obj6 = { accessibilityRole: "alert", children: null };
       const obj11 = { variant: "body-sm/normal", color: "text-feedback-critical", children: null };
       const intl3 = tmp2(1112).intl;
-      obj11.children = intl3.string(tmp11(4246)["UU+oef"]);
-      obj6.children = closure_6(tmp2(5635).Text, obj11);
+      obj11.children = intl3.string(tmp11(4353)["UU+oef"]);
+      obj6.children = closure_6(tmp2(5670).Text, obj11);
       let tmp10Result = closure_6(View, obj6);
     } else {
       tmp10Result = null;

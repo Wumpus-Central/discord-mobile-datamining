@@ -2,9 +2,9 @@
 import util from "../../../intl/index.native.tsx";
 import NavigationRouteUtils from "../../main_tabs_v2/helpers/NavigationRouteUtils.native.tsx";
 import QuestExpirationUtils from "QuestExpirationUtils.tsx";
+import QuestActionCreators from "../QuestActionCreators.tsx";
 import AnalyticsActions from "../lib/analytics/AnalyticsActions.tsx";
 import QuestTaskUtils from "QuestTaskUtils.tsx";
-import QuestActionCreators from "../QuestActionCreators.tsx";
 import NetworkStore from "../../../stores/NetworkStore.tsx";
 import QuestStore from "../QuestStore.tsx";
 import VideoQuestUIStore from "../VideoQuestUIStore.tsx";
@@ -15,7 +15,7 @@ const portrait = "portrait";
 const size = fn(2);
 const result = size.fileFinishedImporting("modules/quests/utils/VideoQuestUtils.tsx");
 
-export const getVideoQuestWatchCtaText = fn(9992).getVideoQuestWatchCtaText;
+export const getVideoQuestWatchCtaText = fn(9795).getVideoQuestWatchCtaText;
 export function sendVideoProgress(quest, currentTime) {
   let isQuestExpiredResult = QuestExpirationUtils.isQuestExpired(quest);
   if (!isQuestExpiredResult) {

@@ -3,8 +3,8 @@ import util from "../../../intl/index.native.tsx";
 import AvatarUtils from "../../../utils/AvatarUtils.tsx";
 import Text_Text from "../../../design/components/Text/native/Text.tsx";
 import components_Button_Button from "../../../design/components/Button/native/Button.native.tsx";
-import FastImageDefault from "../../../components_native/common/FastImage.tsx";
 import scopes2 from "../../oauth2/scopes.tsx";
+import FastImageDefault from "../../../components_native/common/FastImage.tsx";
 import ActivateDeviceSharedStylesDefault from "ActivateDeviceSharedStyles.tsx";
 import noop from "../../../../_runtime/metro/00019__.js";
 
@@ -12,7 +12,7 @@ require = fn;
 const View = fn(17).View;
 const jsxProd = fn(21);
 ({ jsx: closure_4, jsxs: hasOwnProperty, Fragment: closure_6 } = jsxProd);
-const createStyles = fn(5044);
+const createStyles = fn(5151);
 let closure_7 = createStyles.createStyles({ image: { width: 300, height: 200, alignSelf: "center" } });
 const size = fn(2);
 const result = size.fileFinishedImporting("modules/activate_device/native/ActivateDeviceSuccess.tsx");

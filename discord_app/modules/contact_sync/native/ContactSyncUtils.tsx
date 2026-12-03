@@ -6,9 +6,9 @@ import utils_PlatformUtils from "../../../../discord_common/js/shared/utils/Plat
 import FlagUtils from "../../../../discord_common/js/shared/utils/FlagUtils.tsx";
 import HelpdeskUtilsDefault from "../../../utils/HelpdeskUtils.tsx";
 import UserSettings from "../../user_settings/UserSettings.tsx";
-import LinkingDefault from "../../../lib/native/Linking.tsx";
 import ModalActionCreatorsDefault from "../../../actions/ModalActionCreators.tsx";
 import TrackedHTTPUtilsDefault from "../../../utils/TrackedHTTPUtils.tsx";
+import LinkingDefault from "../../../lib/native/Linking.tsx";
 import ContactSyncManager from "ContactSyncManager.tsx";
 import asyncGeneratorStep from "../../../../_runtime/00005_asyncGeneratorStep.js";
 import ConnectedAccountsStore from "../../../stores/ConnectedAccountsStore.tsx";
@@ -107,13 +107,13 @@ let closure_18 = async function _uploadContacts(arg0) {
   }
 };
 const NativeModules = fn(17).NativeModules;
-const ContactSyncPersistedStore = fn(13681);
+const ContactSyncPersistedStore = fn(13439);
 ({
   useContactSyncStore: closure_6,
   clearDismissState: metroImportDefault,
   deleteStoredContacts: closure_8,
 } = ContactSyncPersistedStore);
-const ContactSyncConstants = fn(13680);
+const ContactSyncConstants = fn(13438);
 ({
   CONTACT_SYNC_MODAL_KEY: closure_9,
   ContactPermissions: closure_10,

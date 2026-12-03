@@ -1,16 +1,16 @@
 // discord_app/modules/user_settings/notifications/native/SettingsEmailNotificationsScreen.tsx
 import nativeDefault from "../../../../../discord_common/js/packages/tokens/native.tsx";
 import util from "../../../../intl/index.native.tsx";
-import _modDef3208 from "../../../notifications/NotificationSettings.messages.js";
+import _modDef3285 from "../../../notifications/NotificationSettings.messages.js";
 import SettingBuilders from "../../../settings/native/renderer/SettingBuilders.tsx";
 import EmailSettingsActionCreators from "../EmailSettingsActionCreators.tsx";
 import noop from "../../../../../_runtime/metro/00019__.js";
 import EmailSettingsStore from "../EmailSettingsStore.tsx";
 
 require = fn;
-const MobileUserSettings = fn(9556).MobileUserSettings;
+const MobileUserSettings = fn(8375).MobileUserSettings;
 const jsx = fn(21).jsx;
-const createStyles = fn(5044);
+const createStyles = fn(5151);
 let obj = { notice: { padding: nativeDefault.space.PX_16 } };
 let closure_6 = createStyles.createStyles(obj);
 let obj4 = { categories: null, unsubscribeFromAllMarketing: MobileUserSettings.EMAIL_UNSUBSCRIBE_FROM_ALL_MARKETING };
@@ -74,7 +74,7 @@ export default noop.memo(function SettingsEmailNotificationsScreen() {
     let stringResult;
     if (isDeclarativeSettingsUIAvailable) {
       const intl = util.intl;
-      stringResult = intl.string(_modDef3208.dpeWco);
+      stringResult = intl.string(_modDef3285.dpeWco);
     }
     const obj2 = { label: stringResult, settings: tmp2.categories, subLabel: null };
     if (!enabled) {
@@ -90,7 +90,7 @@ export default noop.memo(function SettingsEmailNotificationsScreen() {
     } else {
       const intl2 = util.intl;
       if (isDeclarativeSettingsUIAvailable) {
-        tmp4 = _modDef3208;
+        tmp4 = _modDef3285;
         let WViBDk = tmp4.aPtRHt;
       } else {
         WViBDk = util.t.WViBDk;

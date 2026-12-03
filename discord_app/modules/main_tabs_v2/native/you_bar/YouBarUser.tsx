@@ -8,7 +8,7 @@ const require = globalThis.__r;
 
 require = fn;
 const View = fn(17).View;
-const YouBarConstants = fn(16698);
+const YouBarConstants = fn(16864);
 ({
   YOU_BAR_SPRING_CONFIG: closure_6,
   YOU_BAR_LARGE_AVATAR_NAME_MARGIN: metroImportDefault,
@@ -16,7 +16,7 @@ const YouBarConstants = fn(16698);
 } = YouBarConstants);
 const jsxProd = fn(21);
 ({ jsx: closure_9, jsxs: closure_10 } = jsxProd);
-const createStyles = fn(5044);
+const createStyles = fn(5151);
 let obj = {
   youButton: {
     flexDirection: "row",
@@ -55,14 +55,14 @@ export default noop.memo(function YouBarUser(isCondensed) {
   _require = tmp5;
   let obj = require("initialize");
   const tmp2 = _require;
-  const sharedValue = require("../../../../../_runtime/metro/01655__.js").useSharedValue(
+  const sharedValue = require("../../../../../_runtime/metro/01656__.js").useSharedValue(
     isCondensed ? closure_8 : closure_7,
   );
   const items1 = [!isCondensed, sharedValue];
   const effect = noop.useEffect(() => {
     const result = sharedValue.set(spring_spring.withSpring(c0 ? metroImportDefault : React5, timestampProducer));
   }, items1);
-  const obj2 = require("../../../../../_runtime/metro/01655__.js");
+  const obj2 = require("../../../../../_runtime/metro/01656__.js");
   const items2 = [closure_12, sharedValue];
   _require = undefined;
   [tmp8, tmp9] = items2;
@@ -76,32 +76,32 @@ export default noop.memo(function YouBarUser(isCondensed) {
   YouBarUserTsx1.__closure = items3;
   YouBarUserTsx1.__workletHash = 12382860773339;
   YouBarUserTsx1.__initData = tmp8;
-  const animatedStyle = tmp2(1655).useAnimatedStyle(YouBarUserTsx1);
-  const tmp2Result = tmp2(1655);
-  const name = sharedValue(5100).useName(stateFromStores);
+  const animatedStyle = tmp2(1656).useAnimatedStyle(YouBarUserTsx1);
+  const tmp2Result = tmp2(1656);
+  const name = sharedValue(5207).useName(stateFromStores);
   if (null != stateFromStores) {
     if (null != name) {
       let obj3 = { style: tmp.youButton, children: null };
       const obj5 = { isLargeAvatar: tmp5, onPress: onAvatarPress, coachmarkAnchorRef: avatarCoachmarkAnchorRef };
-      const items4 = [closure_9(tmp11(18194), obj5)];
+      const items4 = [closure_9(tmp11(18361), obj5)];
       const obj6 = { style: null, children: null };
       const items5 = [tmp.userText, animatedStyle, { flexShrink: 1 }];
       obj6.style = items5;
       const obj7 = { userId: stateFromStores.id, username: name };
-      obj6.children = closure_9(tmp11(18195), obj7);
-      items4[1] = closure_9(tmp11(1655).View, obj6);
+      obj6.children = closure_9(tmp11(18362), obj7);
+      items4[1] = closure_9(tmp11(1656).View, obj6);
       obj3.children = items4;
     }
     return tmp13(View, obj3);
   }
   const obj8 = { style: tmp.youButton, children: null };
-  const items6 = [closure_9(sharedValue(18193), { isLarge: !isCondensed })];
+  const items6 = [closure_9(sharedValue(18360), { isLarge: !isCondensed })];
   const obj9 = { style: null, children: closure_9(View, { style: tmp.placeholder }) };
   const items7 = [tmp.userText, animatedStyle, { flexShrink: 1 }];
   obj9.style = items7;
-  items6[1] = closure_9(sharedValue(1655).View, obj9);
+  items6[1] = closure_9(sharedValue(1656).View, obj9);
   obj8.children = items6;
   obj3 = obj8;
   const obj10 = { style: tmp.placeholder };
-  const obj4 = sharedValue(5100);
+  const obj4 = sharedValue(5207);
 });

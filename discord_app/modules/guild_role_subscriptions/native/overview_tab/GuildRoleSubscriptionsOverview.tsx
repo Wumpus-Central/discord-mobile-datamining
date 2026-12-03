@@ -1,8 +1,8 @@
 // discord_app/modules/guild_role_subscriptions/native/overview_tab/GuildRoleSubscriptionsOverview.tsx
 import router_utils from "../../../routing/router_utils.tsx";
 import util from "../../../../intl/index.native.tsx";
-import Text_Text from "../../../../design/components/Text/native/Text.tsx";
 import actions_AlertActionCreatorsDefault from "../../../../actions/native/AlertActionCreators.tsx";
+import Text_Text from "../../../../design/components/Text/native/Text.tsx";
 import NativePaymentHooksDefault from "../../../payments/native/hooks/NativePaymentHooks.android.tsx";
 import GroupListingsFetchContext from "../../GroupListingsFetchContext.tsx";
 import UnavailableNoticeDefault from "../components/UnavailableNotice.tsx";

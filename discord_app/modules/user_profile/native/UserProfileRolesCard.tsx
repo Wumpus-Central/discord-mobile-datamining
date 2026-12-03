@@ -1,11 +1,11 @@
 // discord_app/modules/user_profile/native/UserProfileRolesCard.tsx
 import nativeDefault from "../../../../discord_common/js/packages/tokens/native.tsx";
+import GuildRoleUtils from "../../../utils/GuildRoleUtils.tsx";
 import Text_Text from "../../../design/components/Text/native/Text.tsx";
 import ToastUtils from "../../toast/native/ToastUtils.tsx";
 import ClipboardUtils from "../../../utils/ClipboardUtils.native.tsx";
 import VerifiedRoleIconDefault from "../../connections/native/VerifiedRoleIcon.tsx";
 import RoleIconDefault from "../../roles/native/RoleIcon.tsx";
-import UserProfileRoleUtils from "../UserProfileRoleUtils.tsx";
 import noop from "../../../../_runtime/metro/00019__.js";
 import GuildMemberStore from "../../../stores/GuildMemberStore.tsx";
 import GuildRoleStore from "../../../stores/GuildRoleStore.tsx";
@@ -142,7 +142,7 @@ class RolesList {
       items,
       () => {
         const manyRoles = GuildRoleStore.getManyRoles(guildId, guildMemberRoleIds);
-        return manyRoles.sort(UserProfileRoleUtils.sortRolesByVerification);
+        return manyRoles.sort(GuildRoleUtils.compareGuildRoles);
       },
       items1,
     );
@@ -163,7 +163,7 @@ const Constants = fn(1071);
 ({ DEFAULT_ROLE_COLOR_HEX: metroImportDefault, MAX_VISUAL_ROLE_LENGTH: closure_8 } = Constants);
 const jsxProd = fn(21);
 ({ jsx: closure_9, Fragment: closure_10, jsxs: closure_11 } = jsxProd);
-const createStyles = fn(5044);
+const createStyles = fn(5151);
 let obj2 = {
   roleContainer: { flexDirection: "row", gap: 8, flexWrap: "wrap" },
   role: {
@@ -207,8 +207,8 @@ export default function UserProfileRolesCard(userId) {
     obj2.style = userId.style;
     const obj3 = { guildId, guildMemberRoleIds: roles };
     obj2.children = closure_9(RolesList, obj3);
-    tmp4 = closure_9(guildId(7557), obj2);
-    const tmp7 = guildId(7557);
+    tmp4 = closure_9(guildId(7616), obj2);
+    const tmp7 = guildId(7616);
   }
   return tmp4;
 }

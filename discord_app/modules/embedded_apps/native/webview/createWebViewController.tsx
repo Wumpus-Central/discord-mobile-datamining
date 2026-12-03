@@ -7,9 +7,9 @@ import asyncGeneratorStep from "../../../../../_runtime/00005_asyncGeneratorStep
 const require = globalThis.__r;
 
 require = fn;
-let closure_4 = fn(10209).EMBEDDED_APP_DISALLOWED_NAVIGATION_MESSAGE;
+let closure_4 = fn(14021).EMBEDDED_APP_DISALLOWED_NAVIGATION_MESSAGE;
 let ComponentActions = fn(1071).ComponentActions;
-const Constants = fn(5798);
+const Constants = fn(5828);
 ({ MAX_POST_MESSAGE_STRING_LENGTH: closure_6, TransportTypes: metroImportDefault } = Constants);
 const size = fn(2);
 let result = size.fileFinishedImporting("modules/embedded_apps/native/webview/createWebViewController.tsx");
@@ -29,7 +29,7 @@ export default function createWebViewController(id, contextSource) {
   }
   ComponentActions = async function _postMessageToWebView(arg0) {
     closure_3 = tmp3;
-    await webViewProxy.injectJavaScript(closure_1(10210)(closure_0, closure_1));
+    await webViewProxy.injectJavaScript(closure_1(14022)(closure_0, closure_1));
     if (1 === tmp7) {
       c5 = 0;
       closure_130_0 = closure_4;

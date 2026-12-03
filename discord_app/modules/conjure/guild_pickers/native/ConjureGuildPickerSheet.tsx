@@ -1,8 +1,8 @@
 // discord_app/modules/conjure/guild_pickers/native/ConjureGuildPickerSheet.tsx
 import ActionSheetActionCreatorsDefault from "../../../action_sheet/native/ActionSheetActionCreators.tsx";
-import TableRowIcon from "../../../../design/components/TableRow/native/TableRowIcon.native.tsx";
 import InteractionComponentTypes from "../../../interaction_components/InteractionComponentTypes.tsx";
 import utils_ChannelUtils from "../../../../utils/native/ChannelUtils.tsx";
+import TableRowIcon from "../../../../design/components/TableRow/native/TableRowIcon.native.tsx";
 import MentionableSelectOptionParts from "../../../interaction_components/native/components/MentionableSelectOptionParts.tsx";
 import _slicedToArray from "../../../../../_runtime/metro/00032__.js";
 import noop from "../../../../../_runtime/metro/00019__.js";
@@ -12,9 +12,9 @@ import GuildStore from "../../../../stores/GuildStore.tsx";
 require = fn;
 const jsx = fn(21).jsx;
 let obj = {
-  channel: fn(6406).SelectOptionType.CHANNEL,
-  role: fn(6406).SelectOptionType.ROLE,
-  user: fn(6406).SelectOptionType.USER,
+  channel: fn(6086).SelectOptionType.CHANNEL,
+  role: fn(6086).SelectOptionType.ROLE,
+  user: fn(6086).SelectOptionType.USER,
 };
 const size = fn(2);
 const result = size.fileFinishedImporting("modules/conjure/guild_pickers/native/ConjureGuildPickerSheet.tsx");

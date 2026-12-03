@@ -2,16 +2,16 @@
 import PlatformUtils from "../../../utils/PlatformUtils.tsx";
 import Server from "../../../flow/Server.tsx";
 import embeddedActivityLocationUtils from "embeddedActivityLocationUtils.tsx";
-import getPlatformDefault from "getPlatform.tsx";
 import useAnalyticsLocationsDefault from "../../app_analytics/useAnalyticsLocations.tsx";
-import ApplicationFlagUtils from "../../applications/utils/ApplicationFlagUtils.tsx";
 import useGetOrFetchApplications from "../../applications/useGetOrFetchApplications.tsx";
+import ApplicationFlagUtils from "../../applications/utils/ApplicationFlagUtils.tsx";
 import leaveEmbeddedActivity from "../leaveEmbeddedActivity.tsx";
-import useCurrentEmbeddedApplicationDefault from "useCurrentEmbeddedApplication.tsx";
-import useCurrentEmbeddedActivityDefault from "useCurrentEmbeddedActivity.tsx";
+import getPlatformDefault from "getPlatform.tsx";
 import useEmbeddedActivityBackgroundDefault from "useEmbeddedActivityBackground.tsx";
 import getPreviewVideoAssetUrlDefault from "getPreviewVideoAssetUrl.tsx";
 import useEmbeddedAppsForChannelDefault from "../useEmbeddedAppsForChannel.tsx";
+import useCurrentEmbeddedActivityDefault from "useCurrentEmbeddedActivity.tsx";
+import useCurrentEmbeddedApplicationDefault from "useCurrentEmbeddedApplication.tsx";
 import asyncGeneratorStep from "../../../../_runtime/00005_asyncGeneratorStep.js";
 import EmbeddedActivitiesStore from "../EmbeddedActivitiesStore.tsx";
 
@@ -286,7 +286,7 @@ function useOnActivityItemSelected(arg0) {
       : undefined;
   }
 }
-const STAFF_RELEASE_PHASES = fn(2146).STAFF_RELEASE_PHASES;
+const STAFF_RELEASE_PHASES = fn(2147).STAFF_RELEASE_PHASES;
 const ApplicationFlags = fn(1071).ApplicationFlags;
 const ActivityAction = { START: 0, [0]: "START", JOIN: 1, [1]: "JOIN", LEAVE: 2, [2]: "LEAVE" };
 const size = fn(2);

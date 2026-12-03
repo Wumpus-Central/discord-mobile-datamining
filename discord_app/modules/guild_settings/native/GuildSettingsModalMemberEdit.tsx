@@ -6,12 +6,12 @@ import native from "../../../design/void/native.tsx";
 import CommunicationDisabledUtils from "../../guild_communication_disabled/CommunicationDisabledUtils.tsx";
 import PermissionUtilsAll from "../../../utils/PermissionUtils.tsx";
 import UserUtilsDefault from "../../../utils/UserUtils.tsx";
+import Stack_Stack from "../../../design/components/Stack/native/Stack.native.tsx";
 import Text_Text from "../../../design/components/Text/native/Text.tsx";
 import ToastUtils from "../../toast/native/ToastUtils.tsx";
-import Stack_Stack from "../../../design/components/Stack/native/Stack.native.tsx";
-import TableRowGroup2 from "../../../design/components/TableRow/native/TableRowGroup.native.tsx";
 import TableRow2 from "../../../design/components/TableRow/native/TableRow.native.tsx";
 import NavigatorHeader from "../../../design/components/Navigator/native/NavigatorHeader.native.tsx";
+import TableRowGroup2 from "../../../design/components/TableRow/native/TableRowGroup.native.tsx";
 import TextInput from "../../../design/components/TextInput/native/TextInput.native.tsx";
 import HeaderActionButton from "../../../design/components/Navigator/native/HeaderActionButton.native.tsx";
 import Form from "../../../design/void/Form/native/index.tsx";
@@ -168,14 +168,14 @@ class GuildSettingsModalMemberEditScene {
   }
 }
 const View = fn(17).View;
-const GuildRecord = fn(4911);
+const GuildRecord = fn(5018);
 ({ isGuildOwner: closure_6, isGuildOwnerWithRequiredMfaLevel: metroImportDefault } = GuildRecord);
-const isEveryoneRole = fn(4951).isEveryoneRole;
+const isEveryoneRole = fn(5058).isEveryoneRole;
 const Constants = fn(1071);
 ({ Permissions: closure_15, GuildFeatures: closure_16, GuildSettingsSections: closure_17 } = Constants);
 const jsxProd = fn(21);
 ({ jsx: closure_18, jsxs: closure_19, Fragment: closure_20 } = jsxProd);
-const createStyles = fn(5044);
+const createStyles = fn(5151);
 let obj2 = {
   form: { flex: 1 },
   formContent: { paddingTop: 16 },
@@ -406,8 +406,8 @@ prototype["updateNavigator"] = function updateNavigator(submitting) {
         return collapsedCategories(HeaderActionButton.HeaderActionButton, obj);
       };
     } else if (null != onClose) {
-      fn = self(7192).getHeaderCloseButton(onClose);
-      let obj = self(7192);
+      fn = self(6784).getHeaderCloseButton(onClose);
+      let obj = self(6784);
     }
     let obj2 = { headerLeft: fn, headerRight: null, headerTitle: null };
     if (submitting) {
@@ -608,7 +608,7 @@ prototype["render"] = function render() {
     }
   }
 };
-GuildSettingsModalMemberEdit.contextType = fn(5105).ThemeContext;
+GuildSettingsModalMemberEdit.contextType = fn(5212).ThemeContext;
 const size = fn(2);
 let result = size.fileFinishedImporting("modules/guild_settings/native/GuildSettingsModalMemberEdit.tsx");
 
@@ -616,7 +616,7 @@ export default function MemberModalEdit(onClose) {
   onClose = onClose.onClose;
   const onRemove = onClose.onRemove;
   ({ guildId, userId } = onClose);
-  const tmp = onRemove(5623)(guildId);
+  const tmp = onRemove(6620)(guildId);
   closure_2 = tmp;
   items = [onClose, onRemove, tmp];
   const memo = noop.useMemo(() => {
@@ -641,7 +641,7 @@ export default function MemberModalEdit(onClose) {
           const merged = Object.assign(arg0);
           obj.guildId = guildId;
           obj.onKick = onKick;
-          return closure_2_18(onRemove(12511), obj);
+          return closure_2_18(onRemove(12259), obj);
         },
       },
       [closure_2_17.MEMBER_BAN]: {
@@ -653,7 +653,7 @@ export default function MemberModalEdit(onClose) {
           const merged = Object.assign(arg0);
           obj.guildId = guildId;
           obj.onBan = onBan;
-          return closure_2_18(onRemove(12518), obj);
+          return closure_2_18(onRemove(12266), obj);
         },
       },
     };
@@ -661,6 +661,6 @@ export default function MemberModalEdit(onClose) {
   let obj = { screens: memo, initialRouteName: constants3.MEMBER_EDIT, initialRouteStack: null };
   const items1 = [{ name: constants3.MEMBER_EDIT, params: { userId } }];
   obj.initialRouteStack = items1;
-  return closure_18(onClose(7356).Navigator, obj);
+  return closure_18(onClose(7268).Navigator, obj);
 }
 export { GuildSettingsModalMemberEditScene };

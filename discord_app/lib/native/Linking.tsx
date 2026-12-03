@@ -15,8 +15,8 @@ export default {
     const merged = Object.assign(arg3);
     handleURL.default(arg0, arg1, { allowExternal: flag });
   },
-  openURLExternally(href, SAFARI) {
-    handleURL.default(href, SAFARI, { forceExternalBrowser: true });
+  openURLExternally(href, EXTERNAL) {
+    handleURL.default(href, EXTERNAL, { forceExternalBrowser: true });
   },
   performURLNavigation(href) {
     Linking.openURL(href).catch(() => {});

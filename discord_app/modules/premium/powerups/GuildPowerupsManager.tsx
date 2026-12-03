@@ -5,7 +5,6 @@ import GameServerExperiment2 from "../../game_server/GameServerExperiment.tsx";
 import actions_BoostingActionCreators from "../../../actions/BoostingActionCreators.tsx";
 import GuildPowerupsActionCreators from "GuildPowerupsActionCreators.tsx";
 import ServerThemeExperiment2 from "experiments/ServerThemeExperiment.tsx";
-import ServerThemeApexShadowExperiment2 from "experiments/ServerThemeApexShadowExperiment.tsx";
 import useHasAllocateBoostPermission from "hooks/useHasAllocateBoostPermission.tsx";
 import useIsCurrentUserEligibleForPowerupUpsells from "hooks/useIsCurrentUserEligibleForPowerupUpsells.tsx";
 import GuildStore from "../../../stores/GuildStore.tsx";
@@ -48,9 +47,6 @@ prototype["handleSelectedGuildChange"] = function handleSelectedGuildChange() {
         const ServerThemeExperiment = ServerThemeExperiment2.ServerThemeExperiment;
         const obj2 = { guildId: guild.id, location: "GuildPowerupsManager" };
         ServerThemeExperiment.trackExposure(obj2);
-        const ServerThemeApexShadowExperiment = ServerThemeApexShadowExperiment2.ServerThemeApexShadowExperiment;
-        const obj4 = { guildId: guild.id, location: "GuildPowerupsManager" };
-        const config = ServerThemeApexShadowExperiment.getConfig(obj4);
         if (!tmp7Result.getHasAllocateBoostPermission(PermissionStore, guild)) {
           let isCurrentUserEligibleForPowerupUpsells =
             useIsCurrentUserEligibleForPowerupUpsells.getIsCurrentUserEligibleForPowerupUpsells();

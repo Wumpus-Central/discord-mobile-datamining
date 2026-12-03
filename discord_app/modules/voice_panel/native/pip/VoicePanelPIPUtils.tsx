@@ -1,22 +1,22 @@
 // discord_app/modules/voice_panel/native/pip/VoicePanelPIPUtils.tsx
 import nativeDefault from "../../../../../discord_common/js/packages/tokens/native.tsx";
-import isActivityParticipantCurrentUserCurrentSession from "../../../activities/isActivityParticipantCurrentUserCurrentSession.tsx";
 import StreamKeyUtils from "../../../go_live/utils/StreamKeyUtils.tsx";
 import participantHasVideo from "../../../video_calls/participantHasVideo.tsx";
+import isActivityParticipantCurrentUserCurrentSession from "../../../activities/isActivityParticipantCurrentUserCurrentSession.tsx";
 import ChannelRTCStore from "../../../calls/ChannelRTCStore.tsx";
 import ApplicationStreamingStore from "../../../../stores/ApplicationStreamingStore.tsx";
 import AuthenticationStore from "../../../../stores/AuthenticationStore.tsx";
 
 require = fn;
-const VoicePanelConstants = fn(11792);
+const VoicePanelConstants = fn(11424);
 const SECONDARY_PIP_TOP_MARGIN = VoicePanelConstants.SECONDARY_PIP_TOP_MARGIN;
 const VoicePanelModes = VoicePanelConstants.VoicePanelModes;
-const VoicePanelPIPConstants = fn(19410);
+const VoicePanelPIPConstants = fn(19591);
 ({ VoicePanelPIPModes: metroImportDefault, PIPReferenceDimensions } = VoicePanelPIPConstants);
 const SquarePIPReferenceDimensions = VoicePanelPIPConstants.SquarePIPReferenceDimensions;
 const SquareActivityPIPReferenceDimensions = VoicePanelPIPConstants.SquareActivityPIPReferenceDimensions;
-const ParticipantTypes = fn(5694).ParticipantTypes;
-const MorphablePanelConstants = fn(11793);
+const ParticipantTypes = fn(5359).ParticipantTypes;
+const MorphablePanelConstants = fn(11425);
 ({ MIN_PIP_TOSS_VELOCITY, PIP_WINDOW_OFFSET } = MorphablePanelConstants);
 let set = new Set();
 let items = [

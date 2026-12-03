@@ -9,10 +9,10 @@ import InteractionTypes from "../../../../../../../discord_common/js/shared/shar
 import useMessageAuthor from "../../../../useMessageAuthor.tsx";
 import ApplicationCommandUtils from "../../../../../application_commands/ApplicationCommandUtils.tsx";
 import enhanced_role_colors_EnhancedRoleColorUtils from "../../../../../premium/enhanced_role_colors/native/EnhancedRoleColorUtils.tsx";
-import AppLauncherUtils from "../../../../../app_launcher/utils/AppLauncherUtils.tsx";
-import ActivitiesInTextUtils from "../../../../../activities/ActivitiesInTextUtils.tsx";
 import createDisplayNameStylesMobile from "../../../../../display_name_styles/native/createDisplayNameStylesMobile.tsx";
 import ApplicationInteractionInfoUtils from "../../../../../applications/ApplicationInteractionInfoUtils.tsx";
+import AppLauncherUtils from "../../../../../app_launcher/utils/AppLauncherUtils.tsx";
+import ActivitiesInTextUtils from "../../../../../activities/ActivitiesInTextUtils.tsx";
 import UserRecord from "../../../../../../records/UserRecord.tsx";
 import ChannelStore from "../../../../../../stores/ChannelStore.tsx";
 import UserStore from "../../../../../../stores/UserStore.tsx";

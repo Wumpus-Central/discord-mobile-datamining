@@ -92,7 +92,6 @@ const items = [
   dismissible_content.DismissibleContent.USER_PROFILE_WIDGET_SUGGESTIONS,
   dismissible_content.DismissibleContent.PRIVATE_PROFILE_INLINE_NOTICE,
   dismissible_content.DismissibleContent.QUEST_HOME_NEW_QUEST_BADGE,
-  dismissible_content.DismissibleContent.PREMIUM_GROUP_POPOVER_UPSELL_V2,
   dismissible_content.DismissibleContent.PROFILE_FRAME_USER_PROFILE_NEW_BADGE,
   dismissible_content.DismissibleContent.GUILD_THEME_NUX,
   dismissible_content.DismissibleContent.BOUNTIES_RECURRING_SWIPE_UP_NUX,

@@ -36,20 +36,20 @@ export default function useProfileNewContent(id) {
           id = currentUser.id;
         }
         if (id.id !== id) {
-          const firstWishlistId = UserProfileStore.getFirstWishlistId(tmp8.id);
+          const firstWishlistId = UserProfileStore.getFirstWishlistId(tmp7.id);
           if (null == firstWishlistId) {
             return null;
           } else {
-            const wishlistSettings = UserProfileStore.getWishlistSettings(tmp8.id, firstWishlistId);
+            const wishlistSettings = UserProfileStore.getWishlistSettings(tmp7.id, firstWishlistId);
             profileReadStateSectionAckedAt = UserProfileStore.getProfileReadStateSectionAckedAt(
-              tmp8.id,
+              tmp7.id,
               ProfileReadStateSection.ProfileReadStateSection.WISHLIST,
             );
-            let tmp7 = null;
-            if (obj2.hasWishlistBeenUpdatedSinceAcked(wishlistSettings, profileReadStateSectionAckedAt)) {
-              tmp7 = firstWishlistId;
+            let tmp6 = null;
+            if (obj.hasWishlistBeenUpdatedSinceAcked(wishlistSettings, profileReadStateSectionAckedAt)) {
+              tmp6 = firstWishlistId;
             }
-            return tmp7;
+            return tmp6;
           }
         }
       }

@@ -1,35 +1,35 @@
 // discord_app/modules/checkpoint/CheckpointConstants.tsx
-import _modDef3496 from "Checkpoint2026.messages.js";
+import _modDef3573 from "Checkpoint2026.messages.js";
 
-const items = [{ list: "gamesByPlayers", label: _modDef3496.b4s18j }, , ,];
-const obj = { list: "gamesByPlayers", label: _modDef3496.b4s18j };
-items[1] = { list: "newGamesByPlayers", label: _modDef3496.DcxpNj };
-const obj2 = { list: "newGamesByPlayers", label: _modDef3496.DcxpNj };
-items[2] = { list: "indieGamesByPlayers", label: _modDef3496.OAUTki };
-const obj3 = { list: "indieGamesByPlayers", label: _modDef3496.OAUTki };
-items[3] = { list: "gamesByStreamWatchMinutes", label: _modDef3496.M1L00s };
+const items = [{ list: "gamesByPlayers", label: _modDef3573.b4s18j }, , ,];
+const obj = { list: "gamesByPlayers", label: _modDef3573.b4s18j };
+items[1] = { list: "newGamesByPlayers", label: _modDef3573.DcxpNj };
+const obj2 = { list: "newGamesByPlayers", label: _modDef3573.DcxpNj };
+items[2] = { list: "indieGamesByPlayers", label: _modDef3573.OAUTki };
+const obj3 = { list: "indieGamesByPlayers", label: _modDef3573.OAUTki };
+items[3] = { list: "gamesByStreamWatchMinutes", label: _modDef3573.M1L00s };
 const obj5 = {};
-obj5[fn(6398).CheckpointTraitRarity.DEFAULT] = _modDef3496.bP4GV1;
-obj5[fn(6398).CheckpointTraitRarity.COMMON] = _modDef3496.QwkKWr;
-obj5[fn(6398).CheckpointTraitRarity.RARE] = _modDef3496.KLmNgL;
-obj5[fn(6398).CheckpointTraitRarity.EPIC] = _modDef3496.hAmdLZ;
-obj5[fn(6398).CheckpointTraitRarity.ULTRA] = _modDef3496.Tv4xyf;
-obj5[fn(6398).CheckpointTraitRarity.NITRO] = _modDef3496["0ModIv"];
+obj5[fn(6080).CheckpointTraitRarity.DEFAULT] = _modDef3573.bP4GV1;
+obj5[fn(6080).CheckpointTraitRarity.COMMON] = _modDef3573.QwkKWr;
+obj5[fn(6080).CheckpointTraitRarity.RARE] = _modDef3573.KLmNgL;
+obj5[fn(6080).CheckpointTraitRarity.EPIC] = _modDef3573.hAmdLZ;
+obj5[fn(6080).CheckpointTraitRarity.ULTRA] = _modDef3573.Tv4xyf;
+obj5[fn(6080).CheckpointTraitRarity.NITRO] = _modDef3573["0ModIv"];
 const items1 = [
-  fn(6398).CheckpointTraitRarity.ULTRA,
-  fn(6398).CheckpointTraitRarity.EPIC,
-  fn(6398).CheckpointTraitRarity.RARE,
-  fn(6398).CheckpointTraitRarity.COMMON,
-  fn(6398).CheckpointTraitRarity.DEFAULT,
-  fn(6398).CheckpointTraitRarity.NITRO,
+  fn(6080).CheckpointTraitRarity.ULTRA,
+  fn(6080).CheckpointTraitRarity.EPIC,
+  fn(6080).CheckpointTraitRarity.RARE,
+  fn(6080).CheckpointTraitRarity.COMMON,
+  fn(6080).CheckpointTraitRarity.DEFAULT,
+  fn(6080).CheckpointTraitRarity.NITRO,
 ];
 const items2 = [
-  fn(6398).CheckpointTraitRarity.DEFAULT,
-  fn(6398).CheckpointTraitRarity.COMMON,
-  fn(6398).CheckpointTraitRarity.RARE,
-  fn(6398).CheckpointTraitRarity.EPIC,
-  fn(6398).CheckpointTraitRarity.ULTRA,
-  fn(6398).CheckpointTraitRarity.NITRO,
+  fn(6080).CheckpointTraitRarity.DEFAULT,
+  fn(6080).CheckpointTraitRarity.COMMON,
+  fn(6080).CheckpointTraitRarity.RARE,
+  fn(6080).CheckpointTraitRarity.EPIC,
+  fn(6080).CheckpointTraitRarity.ULTRA,
+  fn(6080).CheckpointTraitRarity.NITRO,
 ];
 const size = fn(2);
 const result = size.fileFinishedImporting("modules/checkpoint/CheckpointConstants.tsx");
@@ -66,12 +66,12 @@ export const CHECKPOINT_2026_POWER_BAR_UNITS = 6;
 export const CHECKPOINT_2026_POWER_BAR_MIN_FILLED_UNITS = 1;
 export const CHECKPOINT_2026_POWER_BAR_MAX_FILLED_UNITS = 5;
 export const CHECKPOINT_RARITY_TO_COLOR = {
-  [fn(6398).CheckpointTraitRarity.DEFAULT]: "#FFE047",
-  [fn(6398).CheckpointTraitRarity.COMMON]: "#35ED7E",
-  [fn(6398).CheckpointTraitRarity.RARE]: "#EF3054",
-  [fn(6398).CheckpointTraitRarity.EPIC]: "#7D53DE",
-  [fn(6398).CheckpointTraitRarity.ULTRA]: "#FC7A1E",
-  [fn(6398).CheckpointTraitRarity.NITRO]: "#ABACB2",
+  [fn(6080).CheckpointTraitRarity.DEFAULT]: "#FFE047",
+  [fn(6080).CheckpointTraitRarity.COMMON]: "#35ED7E",
+  [fn(6080).CheckpointTraitRarity.RARE]: "#EF3054",
+  [fn(6080).CheckpointTraitRarity.EPIC]: "#7D53DE",
+  [fn(6080).CheckpointTraitRarity.ULTRA]: "#FC7A1E",
+  [fn(6080).CheckpointTraitRarity.NITRO]: "#ABACB2",
 };
 export const CHECKPOINT_RARITY_TO_LABEL_MESSAGE = obj5;
 export const CHECKPOINT_RARITY_ORDER_MOBILE = items1;

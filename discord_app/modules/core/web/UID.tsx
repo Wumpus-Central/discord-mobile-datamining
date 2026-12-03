@@ -1,6 +1,6 @@
 // discord_app/modules/core/web/UID.tsx
+import uniqueIdDefault from "../../../../_runtime/05678_uniqueId.js";
 import useInitialValueDefault from "../../../hooks/useInitialValue.tsx";
-import uniqueIdDefault from "../../../../_runtime/06118_uniqueId.js";
 import size from "../../../../_runtime/metro/00002__.js";
 
 const result = size.fileFinishedImporting("modules/core/web/UID.tsx");

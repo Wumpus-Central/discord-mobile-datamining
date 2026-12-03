@@ -19,8 +19,8 @@ let result = size.fileFinishedImporting(
   "../discord_common/js/packages/application-widget-renderer/src/createCompactNumberFormat.tsx",
 );
 
-export function createCompactNumberFormat(stateFromStores) {
-  const numberFormat = new Intl.NumberFormat(stateFromStores, { useGrouping: false });
+export function createCompactNumberFormat(locale) {
+  const numberFormat = new Intl.NumberFormat(locale, { useGrouping: false });
   const map = new Map();
   let num = 0;
   do {
@@ -29,7 +29,7 @@ export function createCompactNumberFormat(stateFromStores) {
     let result = map.set(formatResult, String(num));
     num = num + 1;
   } while (num <= 9);
-  const numberFormat1 = new Intl.NumberFormat(stateFromStores, { notation: "compact", compactDisplay: "short" });
+  const numberFormat1 = new Intl.NumberFormat(locale, { notation: "compact", compactDisplay: "short" });
   const map1 = new Map();
   return {
     format(scrollLength) {

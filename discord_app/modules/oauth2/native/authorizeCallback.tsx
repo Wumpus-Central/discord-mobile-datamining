@@ -1,10 +1,10 @@
 // discord_app/modules/oauth2/native/authorizeCallback.tsx
 import ConstantsIOS from "../../../ConstantsIOS.tsx";
 import URLUtilsDefault from "../../../utils/URLUtils.tsx";
-import asyncRequireImpl from "../../../../_runtime/02121_asyncRequireImpl.js";
+import asyncRequireImpl from "../../../../_runtime/02122_asyncRequireImpl.js";
+import ModalActionCreatorsDefault from "../../../actions/ModalActionCreators.tsx";
 import LinkingDefault from "../../../lib/native/Linking.tsx";
 import BrowserManager from "../../links/native/BrowserManager.tsx";
-import ModalActionCreatorsDefault from "../../../actions/ModalActionCreators.tsx";
 import Constants from "Constants.tsx";
 import size from "../../../../_runtime/metro/00002__.js";
 
@@ -26,7 +26,7 @@ export default function authorizeCallback(arg0) {
         if (null != pathname) {
           if (null != pathname.match(re5)) {
             const obj3 = { application: tmp, guild: tmp2 };
-            ModalActionCreatorsDefault.pushLazy(asyncRequireImpl(10116, dependencyMap.paths), obj3, React3);
+            ModalActionCreatorsDefault.pushLazy(asyncRequireImpl(12145, dependencyMap.paths), obj3, React3);
             const tmp8Result4 = ModalActionCreatorsDefault;
           } else if (null != pathname.match(re6)) {
             if (!canceled) {
@@ -49,8 +49,8 @@ export default function authorizeCallback(arg0) {
                 str1 = str5;
               }
               const obj4 = { error: str1 };
-              tmp8Result5.pushLazy(asyncRequireImpl(7743, dependencyMap.paths), obj4, React4);
-              const tmp17 = asyncRequireImpl(7743, dependencyMap.paths);
+              tmp8Result5.pushLazy(asyncRequireImpl(7806, dependencyMap.paths), obj4, React4);
+              const tmp17 = asyncRequireImpl(7806, dependencyMap.paths);
             }
           }
         }
@@ -61,13 +61,13 @@ export default function authorizeCallback(arg0) {
       const browserManagerSelectedBrowser = BrowserManager.getBrowserManagerSelectedBrowser();
       wasDeepLink = browserManagerSelectedBrowser === ConstantsIOS.WebBrowserType.IN_APP;
     }
-    let SAFARI;
+    let EXTERNAL;
     if (wasDeepLink) {
-      SAFARI = ConstantsIOS.WebBrowserType.SAFARI;
+      EXTERNAL = ConstantsIOS.WebBrowserType.EXTERNAL;
     }
-    LinkingDefault.openURL(_location, SAFARI);
+    LinkingDefault.openURL(_location, EXTERNAL);
     const tmp8Result6 = LinkingDefault;
   } else if (!canceled) {
-    ModalActionCreatorsDefault.pushLazy(asyncRequireImpl(7743, dependencyMap.paths), undefined, React4);
+    ModalActionCreatorsDefault.pushLazy(asyncRequireImpl(7806, dependencyMap.paths), undefined, React4);
   }
 }

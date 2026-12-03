@@ -10,7 +10,7 @@ const View = fn(17).View;
 const Fonts = fn(1071).Fonts;
 const jsxProd = fn(21);
 ({ jsx: closure_4, jsxs: hasOwnProperty } = jsxProd);
-const createStyles = fn(5044);
+const createStyles = fn(5151);
 let obj2 = {
   emptyContainer: { flex: 1, justifyContent: "center", alignItems: "center", marginHorizontal: 36 },
   emptyImage: { width: 170, height: 130 },

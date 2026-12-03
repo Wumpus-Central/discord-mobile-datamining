@@ -4,10 +4,10 @@ import util from "../../../../intl/index.native.tsx";
 import HapticUtils from "../../../haptics/HapticUtils.native.tsx";
 import SelectedChannelActionCreatorsDefault from "../../../../actions/SelectedChannelActionCreators.tsx";
 import IconButton from "../../../../design/components/Button/native/IconButton.native.tsx";
-import _modDef9026 from "../../../../../_runtime/metro/09026__.js";
-import VoiceActionUtils from "../../../video_calls/native/VoiceActionUtils.tsx";
+import _modDef9002 from "../../../../../_runtime/metro/09002__.js";
 import VoicePanelStateContextDefault from "../VoicePanelStateContext.tsx";
-import _modDef13525 from "../../../../../_runtime/metro/13525__.js";
+import VoiceActionUtils from "../../../video_calls/native/VoiceActionUtils.tsx";
+import _modDef13278 from "../../../../../_runtime/metro/13278__.js";
 import useDockBoxShadowDefault from "useDockBoxShadow.tsx";
 import useSoundboardConfig from "../hooks/useSoundboardConfig.tsx";
 import VoicePanelDockPTTButtonDefault from "VoicePanelDockPTTButton.tsx";
@@ -89,9 +89,9 @@ function DockHangUpButton(channelId) {
   const obj = { accessibilityLabel: null, variant: "critical-primary", size: "sm", icon: null, onPress: null };
   const intl = channelId(1112).intl;
   obj.accessibilityLabel = intl.string(channelId(1112).t["6vrfgt"]);
-  obj.icon = _modDef9026;
+  obj.icon = _modDef9002;
   obj.onPress = callback;
-  return closure_9(channelId(7945).IconButton, obj);
+  return closure_9(channelId(7999).IconButton, obj);
 }
 function DockSoundboardButton(arg0) {
   ({ onPress, disabled, disabledAccessibilityHint } = arg0);
@@ -106,7 +106,7 @@ function DockSoundboardButton(arg0) {
   };
   const intl = util.intl;
   obj.accessibilityLabel = intl.string(util.t.ABjMWI);
-  obj.icon = _modDef13525;
+  obj.icon = _modDef13278;
   obj.onPress = onPress;
   obj.disabled = disabled;
   obj.accessibilityHint = disabledAccessibilityHint;
@@ -116,9 +116,9 @@ const View = fn(17).View;
 const InputModes = fn(1071).InputModes;
 const jsxProd = fn(21);
 ({ jsx: closure_9, jsxs: closure_10 } = jsxProd);
-const createStyles = fn(5044);
+const createStyles = fn(5151);
 let obj = {
-  actions: { flexDirection: "row", alignItems: "center", gap: fn(11815).DOCK_GAP },
+  actions: { flexDirection: "row", alignItems: "center", gap: fn(11448).DOCK_GAP },
   buttonShadow: { borderRadius: nativeDefault.modules.button.BORDER_RADIUS },
 };
 let closure_11 = createStyles.createStyles(obj);

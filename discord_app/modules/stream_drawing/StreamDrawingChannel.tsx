@@ -1,76 +1,68 @@
 // discord_app/modules/stream_drawing/StreamDrawingChannel.tsx
 import StreamKeyUtils from "../go_live/utils/StreamKeyUtils.tsx";
+import isRearchVoiceEndpoint from "isRearchVoiceEndpoint.tsx";
 import ChannelStore from "../../stores/ChannelStore.tsx";
 import GuildStore from "../../stores/GuildStore.tsx";
+import RTCConnectionStore from "../../stores/RTCConnectionStore.tsx";
 
 require = fn;
-const size = fn(2);
-const result = size.fileFinishedImporting("modules/stream_drawing/StreamDrawingChannel.tsx");
-
-export function supportsStreamDrawing(channel, guild) {
-  let tmp = null != channel && !channel.isGuildStageVoice();
-  if (tmp) {
-    let flag;
+function supportsStreamDrawing(channel, guild) {
+  if (rTCConnection === undefined) {
+    rTCConnection = RTCConnectionStore.getRTCConnection();
+  }
+  let tmp3 = null != channel && !channel.isGuildStageVoice();
+  if (tmp3) {
+    let hasItem;
     if (guild != null) {
       const features = guild.features;
-      flag = features.has("AV_INFRA_REARCH");
+      hasItem = features.has("AV_INFRA_REARCH");
     }
-    if (flag == null) {
-      flag = false;
-    }
-    tmp = flag;
-  }
-  return tmp;
-}
-export function isStreamDrawingChannelSupported(streamKey) {
-  const guildId = StreamKeyUtils.decodeStreamKey(streamKey).guildId;
-  let tmp3 = null != guildId;
-  if (tmp3) {
-    const channel = ChannelStore.getChannel(tmp2);
-    guild = GuildStore.getGuild(guildId);
-    let tmp7 = null != channel && !channel.isGuildStageVoice();
-    if (tmp7) {
-      let flag;
-      if (guild != null) {
-        const features = guild.features;
-        flag = features.has("AV_INFRA_REARCH");
+    let tmp6 = hasItem;
+    if (!tmp6) {
+      state = undefined;
+      if (rTCConnection != null) {
+        state = rTCConnection.state;
       }
-      if (flag == null) {
-        flag = false;
+      let result = state === RTCConnectionStates.RTC_CONNECTED && rTCConnection.channelId === channel.id;
+      if (result) {
+        result = isRearchVoiceEndpoint.isRearchVoiceEndpoint(rTCConnection.endpoint);
       }
-      tmp7 = flag;
+      tmp6 = result;
     }
-    tmp3 = tmp7;
+    tmp3 = tmp6;
   }
   return tmp3;
 }
+const RTCConnectionStates = fn(1071).RTCConnectionStates;
+const size = fn(2);
+let result = size.fileFinishedImporting("modules/stream_drawing/StreamDrawingChannel.tsx");
+
+export { supportsStreamDrawing };
+export function isStreamDrawingChannelSupported(streamKey) {
+  const decodeStreamKeyResult = StreamKeyUtils.decodeStreamKey(streamKey);
+  const guildId = decodeStreamKeyResult.guildId;
+  guild = undefined;
+  if (null != guildId) {
+    guild = GuildStore.getGuild(guildId);
+  }
+  return supportsStreamDrawing(ChannelStore.getChannel(decodeStreamKeyResult.channelId), guild);
+}
 export function useIsStreamDrawingChannelSupported(streamKey) {
-  const decodeStreamKeyResult = guildId(channelId[2]).decodeStreamKey(streamKey);
+  const decodeStreamKeyResult = guildId(channelId[5]).decodeStreamKey(streamKey);
   guildId = decodeStreamKeyResult.guildId;
   channelId = decodeStreamKeyResult.channelId;
-  const obj = guildId(channelId[2]);
-  items = [ChannelStore, GuildStore];
+  const obj = guildId(channelId[5]);
+  items = [ChannelStore, GuildStore, RTCConnectionStore];
   const items1 = [channelId, guildId];
-  return guildId(channelId[3]).useStateFromStores(
+  return guildId(channelId[6]).useStateFromStores(
     items,
     () => {
+      guild = undefined;
       const channel = ChannelStore.getChannel(channelId);
       if (null != guildId) {
-        guild = GuildStore.getGuild(tmp);
+        guild = GuildStore.getGuild(tmp3);
       }
-      let tmp4 = null != channel && !channel.isGuildStageVoice();
-      if (tmp4) {
-        let flag;
-        if (guild != null) {
-          const features = guild.features;
-          flag = features.has("AV_INFRA_REARCH");
-        }
-        if (flag == null) {
-          flag = false;
-        }
-        tmp4 = flag;
-      }
-      return tmp4;
+      return supportsStreamDrawing(channel, guild, RTCConnectionStore.getRTCConnection());
     },
     items1,
   );

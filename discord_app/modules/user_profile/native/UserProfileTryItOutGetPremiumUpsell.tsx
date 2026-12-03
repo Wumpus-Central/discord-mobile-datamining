@@ -1,7 +1,7 @@
 // discord_app/modules/user_profile/native/UserProfileTryItOutGetPremiumUpsell.tsx
 import useAnalyticsLocationsDefault from "../../app_analytics/useAnalyticsLocations.tsx";
-import openPremiumModalDefault from "../../premium/native/openPremiumModal.tsx";
 import PremiumFeaturesCards from "../../user_settings/premium/native/PremiumFeaturesCards.tsx";
+import openPremiumModalDefault from "../../premium/native/openPremiumModal.tsx";
 import UserProfileFloatingUpsellDefault from "UserProfileFloatingUpsell.tsx";
 import noop from "../../../../_runtime/metro/00019__.js";
 
@@ -14,7 +14,7 @@ const result = size.fileFinishedImporting("modules/user_profile/native/UserProfi
 
 export default function UserProfileTryItOutGetPremiumUpsell(onLayout) {
   let analyticsLocations;
-  let nitroTrialCtaOverride = analyticsLocations(9136).useNitroTrialCtaOverride();
+  let nitroTrialCtaOverride = analyticsLocations(5959).useNitroTrialCtaOverride();
   analyticsLocations = useAnalyticsLocationsDefault().analyticsLocations;
   items = [analyticsLocations];
   const callback = noop.useCallback(() => {
@@ -36,7 +36,7 @@ export default function UserProfileTryItOutGetPremiumUpsell(onLayout) {
     onButtonPress: null,
     onLayout: null,
   };
-  let obj = analyticsLocations(9136);
+  let obj = analyticsLocations(5959);
   const intl = analyticsLocations(1112).intl;
   obj2.text = intl.format(analyticsLocations(1112).t.TmfgI2, { onClick: callback });
   if (nitroTrialCtaOverride == null) {

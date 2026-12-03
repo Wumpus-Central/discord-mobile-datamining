@@ -35,7 +35,7 @@ const conjureServerProjectActivityStore = new ConjureServerProjectActivityStore(
     }
     return flag;
   },
-  CONJURE_PROJECT_RUNNING_UPDATE: function handleRunningUpdate(projectId) {
+  CONJURE_PROJECT_UPDATE: function handleRunningUpdate(projectId) {
     projectId = projectId.projectId;
     if (projectId.running) {
       const _Date = Date;

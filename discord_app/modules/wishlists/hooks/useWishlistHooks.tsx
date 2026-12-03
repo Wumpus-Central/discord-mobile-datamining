@@ -1,7 +1,7 @@
 // discord_app/modules/wishlists/hooks/useWishlistHooks.tsx
 import apply from "../../../../_runtime/00012_apply.js";
-import maybeFetchUserProfileDefault from "../../user_profile/maybeFetchUserProfile.tsx";
 import WishlistActionCreatorsDefault from "../WishlistActionCreators.tsx";
+import maybeFetchUserProfileDefault from "../../user_profile/maybeFetchUserProfile.tsx";
 import _slicedToArray from "../../../../_runtime/metro/00032__.js";
 import noop from "../../../../_runtime/metro/00019__.js";
 import UserProfileStore from "../../user_profile/UserProfileStore.tsx";
@@ -111,7 +111,7 @@ function useFetchWishlist(wishlistId) {
   return obj4;
 }
 let useEffect = fn(19).useEffect;
-const getWishlistSkuIds = fn(11119).getWishlistSkuIds;
+const getWishlistSkuIds = fn(8682).getWishlistSkuIds;
 const size = fn(2);
 const result = size.fileFinishedImporting("modules/wishlists/hooks/useWishlistHooks.tsx");
 

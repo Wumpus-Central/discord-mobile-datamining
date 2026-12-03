@@ -3,17 +3,18 @@ import asyncGeneratorStep from "../../../_runtime/00005_asyncGeneratorStep.js";
 
 const require = fn;
 const Endpoints = fn(1071).Endpoints;
-const MessageSendLocation = fn(5049).MessageSendLocation;
+const MessageSendLocation = fn(5156).MessageSendLocation;
 const size = fn(2);
 const result = size.fileFinishedImporting(
   "modules/game_organization_invites/GameOrganizationInviteSendActionCreators.tsx",
 );
 
 export default {
-  createInvite(arg0, arg1, arg2) {
+  createInvite(arg0, arg1, arg2, arg3) {
     closure_0 = arg0;
     closure_1 = arg1;
     closure_2 = arg2;
+    ({ source: asyncGeneratorStep, linkedGuildId: Endpoints } = arg3);
     return (async () => {
       if (c5 === 2) {
         c5 = 3;
@@ -22,7 +23,7 @@ export default {
         if (arg0 === 1) {
           throw value;
         } else if (arg0 === 2) {
-          const obj2 = { value, done: true };
+          let obj2 = { value, done: true };
           return obj2;
         } else {
           return { value: "JSON", done: "JSON" };
@@ -39,21 +40,59 @@ export default {
               const obj3 = { value, done: true };
               return obj3;
             } else {
-              closure_0 = tmp7;
+              application_id = tmp7;
               c3 = 1;
-              const HTTP = closure_0(target_user_id[3]).HTTP;
-              const request = { url: c4.GAME_ORGANIZATION_INVITES(closure_0, tmp3), body: null, rejectWithError: true };
+              const request = {
+                url: c4.GAME_ORGANIZATION_INVITES(application_id, tmp3),
+                body: null,
+                rejectWithError: true,
+                trackedActionData: null,
+              };
               const obj4 = { target_user_id };
               request.body = obj4;
+              const obj5 = {
+                event: application_id(target_user_id[4]).NetworkActionNames.GAME_ORGANIZATION_INVITE_CREATE,
+                properties(ok) {
+                  let code;
+                  if (ok.ok) {
+                    code = ok.body.code;
+                  }
+                  const obj2 = {
+                    invite_code: code,
+                    target_user_id,
+                    source,
+                    max_uses: null,
+                    expires_at: null,
+                    application_id: null,
+                    game_organization_id: null,
+                    linked_guild_id: null,
+                  };
+                  let max_uses;
+                  if (ok.ok) {
+                    max_uses = ok.body.max_uses;
+                  }
+                  obj2.max_uses = max_uses;
+                  let expires_at;
+                  if (ok.ok) {
+                    expires_at = ok.body.expires_at;
+                  }
+                  obj2.expires_at = expires_at;
+                  obj2.application_id = application_id;
+                  obj2.game_organization_id = game_organization_id;
+                  obj2.linked_guild_id = linked_guild_id;
+                  return application_id(target_user_id[5]).exact(obj2);
+                },
+              };
+              request.trackedActionData = obj5;
               c4 = 2;
               c5 = 1;
-              const obj5 = { value: HTTP.post(request), done: false };
-              return obj5;
+              const obj7 = { value: tmp3(target_user_id[3]).post(request), done: false };
+              return obj7;
             }
           } else if (1 === tmp7) {
             c3 = 0;
             closure_128_0 = target_user_id;
-            const tmp17 = new tmp3(target_user_id[4])(closure_128_0);
+            const tmp17 = new tmp3(target_user_id[6])(closure_128_0);
             throw tmp17;
           } else if (arg0 === 1) {
             c5 = 3;
@@ -61,8 +100,8 @@ export default {
           } else if (arg0 === 2) {
             c3 = 0;
             c5 = 3;
-            const obj6 = { value, done: true };
-            return obj6;
+            const obj8 = { value, done: true };
+            return obj8;
           } else {
             c3 = 0;
             c5 = 3;
@@ -114,7 +153,7 @@ export default {
               closure_128_0 = undefined;
               dependencyMap = 1;
               c3 = 1;
-              const obj5 = { value: closure_1(7848).getOrEnsurePrivateChannel(closure_0), done: false };
+              const obj5 = { value: closure_1(7913).getOrEnsurePrivateChannel(closure_0), done: false };
               return obj5;
             }
           } else if (1 === tmp5) {
@@ -127,9 +166,9 @@ export default {
               return obj6;
             } else {
               closure_128_0 = value;
-              const obj8 = closure_1(8246);
+              const obj8 = closure_1(5969);
               const obj7 = {
-                content: closure_1(12149)(closure_129_1),
+                content: closure_1(11943)(closure_129_1),
                 tts: false,
                 invalidEmojis: [],
                 validNonShortcutEmojis: [],

@@ -159,6 +159,7 @@ function handleLogout(isSwitchingAccount) {
       "NativePermissionsStore",
       "MultiAccountStore",
       "DraftStore",
+      "ChannelTabsStore",
       "OverlayStoreV2",
       "StreamerModeStore",
       "LoginRequiredActionStore",

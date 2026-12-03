@@ -25,7 +25,7 @@ export function parseApplicationWidgetText(text, arg1) {
   const merged = Object.assign(arg1);
   return closure_0(text, true, { allowLinks: true });
 }
-export function parseApplicationWidgetTextToAST(arg0, arg1) {
+export function parseApplicationWidgetTextToAST(text, arg1) {
   const merged = Object.assign(arg1);
-  return closure_1(arg0, true, { allowLinks: true });
+  return closure_1(text, true, { allowLinks: true });
 }

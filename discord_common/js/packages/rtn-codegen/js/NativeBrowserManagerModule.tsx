@@ -9,4 +9,4 @@ const result = size.fileFinishedImporting(
 );
 
 export default enforcing;
-export const BrowserType = { SAFARI: 0, [0]: "SAFARI", IN_APP: 1, [1]: "IN_APP", CHROME: 2, [2]: "CHROME" };
+export const BrowserType = { EXTERNAL: 0, [0]: "EXTERNAL", IN_APP: 1, [1]: "IN_APP" };

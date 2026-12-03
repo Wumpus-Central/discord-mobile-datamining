@@ -11,10 +11,10 @@ const obj2 = {
   staleAfter: DurationsDefault.Seconds.MINUTE,
   failureStaleAfter: DurationsDefault.Seconds.MINUTE,
   retryConfig: { retryableErrors: isRetryableFetchErrorDefault },
-  get(arg0) {
+  get(invite_code) {
     let characters = null;
-    if (null != arg0) {
-      characters = GameOrganizationCharacterEligibilityStore.getCharacters(arg0);
+    if (null != invite_code) {
+      characters = GameOrganizationCharacterEligibilityStore.getCharacters(invite_code);
     }
     return characters;
   },

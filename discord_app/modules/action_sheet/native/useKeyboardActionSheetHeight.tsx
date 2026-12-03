@@ -1,8 +1,8 @@
 // discord_app/modules/action_sheet/native/useKeyboardActionSheetHeight.tsx
 import useWindowDimensions from "../../screen/useWindowDimensions.native.tsx";
 import useSafeAreaInsets from "../../safe_area/useSafeAreaInsets.native.tsx";
-import NavigatorConstants from "../../../design/components/Navigator/native/NavigatorConstants.native.tsx";
 import useCustomKeyboardHeight from "../../keyboard/native/useCustomKeyboardHeight.tsx";
+import NavigatorConstants from "../../../design/components/Navigator/native/NavigatorConstants.native.tsx";
 import size from "../../../../_runtime/metro/00002__.js";
 
 const useWindowDimensionsDefault = useWindowDimensions;

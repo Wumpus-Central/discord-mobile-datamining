@@ -4,8 +4,8 @@ import nativeDefault from "../../../discord_common/js/packages/tokens/native.tsx
 import util from "../../intl/index.native.tsx";
 import useNavigation from "../../design/components/Navigator/native/useNavigation.native.tsx";
 import Stack_Stack from "../../design/components/Stack/native/Stack.native.tsx";
-import TableRowGroup from "../../design/components/TableRow/native/TableRowGroup.native.tsx";
 import TableRow from "../../design/components/TableRow/native/TableRow.native.tsx";
+import TableRowGroup from "../../design/components/TableRow/native/TableRowGroup.native.tsx";
 import Form from "../../design/void/Form/native/index.tsx";
 import TableRowApplicationIconDefault from "../../modules/applications/native/TableRowApplicationIcon.tsx";
 import WebhookIcon from "../../design/components/Icon/native/redesign/generated/WebhookIcon.tsx";
@@ -16,14 +16,14 @@ import ChannelStore from "../../stores/ChannelStore.tsx";
 require = fn;
 function LinkedLobbyFormSection(channel) {
   channel = channel.channel;
-  importDefault = channel(1502).useNavigation();
-  const obj = channel(1502);
+  importDefault = channel(1503).useNavigation();
+  const obj = channel(1503);
   const linkedLobby = channel.linkedLobby;
   application_id = undefined;
   if (linkedLobby != null) {
     application_id = linkedLobby.application_id;
   }
-  const getOrFetchApplication = channel(7516).useGetOrFetchApplication(application_id);
+  const getOrFetchApplication = channel(7572).useGetOrFetchApplication(application_id);
   let tmp5 = null;
   if (null != getOrFetchApplication) {
     const obj3 = { title: null, hasIcons: true, children: null };
@@ -35,16 +35,16 @@ function LinkedLobbyFormSection(channel) {
     obj4.onPress = function onPress() {
       closure_1.push(ChannelSettingsSections.EDIT_LINKED_LOBBY, { channel, numScreensToPop: 1 });
     };
-    obj3.children = closure_6(tmp(6145).TableRow, obj4);
-    tmp5 = closure_6(tmp(6141).TableRowGroup, obj3);
+    obj3.children = closure_6(tmp(6756).TableRow, obj4);
+    tmp5 = closure_6(tmp(6847).TableRowGroup, obj3);
   }
   return tmp5;
 }
-fn(4897).GUILD_FOLLOW_DESTINATION_CHANNEL_TYPES;
+fn(5004).GUILD_FOLLOW_DESTINATION_CHANNEL_TYPES;
 const ChannelSettingsSections = fn(1071).ChannelSettingsSections;
 const jsxProd = fn(21);
 ({ jsx: closure_6, jsxs: metroImportDefault } = jsxProd);
-const createStyles = fn(5044);
+const createStyles = fn(5151);
 const obj2 = {
   screenContainer: {
     flex: 1,

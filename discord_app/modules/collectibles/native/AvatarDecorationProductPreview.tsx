@@ -1,14 +1,14 @@
 // discord_app/modules/collectibles/native/AvatarDecorationProductPreview.tsx
 import util from "../../../intl/index.native.tsx";
 import native from "../../../design/void/native.tsx";
-import useCurrentUser from "../hooks/useCurrentUser.tsx";
 import useShopProductItems from "../hooks/useShopProductItems.tsx";
+import useCurrentUser from "../hooks/useCurrentUser.tsx";
 import noop from "../../../../_runtime/metro/00019__.js";
 
 require = fn;
 const View = fn(17).View;
 const jsx = fn(21).jsx;
-const createStyles = fn(5044);
+const createStyles = fn(5151);
 let closure_4 = createStyles.createStyles({
   fullSizePreview: { flex: 1, alignItems: "center", justifyContent: "center" },
 });
@@ -37,14 +37,14 @@ export default function AvatarDecorationProductPreview(product) {
       guildId: "isArray",
       size: native.AvatarSizes.GIFT_START,
       avatarDecoration: firstAvatarDecoration,
-      animate: false,
+      animate: null,
     };
     obj3.children = jsx(native.Avatar, {
       user: currentUser,
       guildId: "isArray",
       size: native.AvatarSizes.GIFT_START,
       avatarDecoration: firstAvatarDecoration,
-      animate: false,
+      animate: null,
     });
     tmp5 = (
       <View

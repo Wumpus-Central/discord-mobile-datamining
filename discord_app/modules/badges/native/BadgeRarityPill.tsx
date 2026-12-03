@@ -4,8 +4,8 @@ import util from "../../../intl/index.native.tsx";
 import BadgeRarity from "../../../../discord_common/js/shared/shared-constants/BadgeRarity.tsx";
 import ColorUtils from "../../../utils/ColorUtils.tsx";
 import shared from "../../../design/shared.tsx";
-import useThemeDefault from "../../../hooks/useTheme.tsx";
 import Text_Text from "../../../design/components/Text/native/Text.tsx";
+import useThemeDefault from "../../../hooks/useTheme.tsx";
 import ExperimentalCommonIcon from "../../../design/components/Icon/native/redesign/generated/ExperimentalCommonIcon.tsx";
 import ExperimentalRareIcon from "../../../design/components/Icon/native/redesign/generated/ExperimentalRareIcon.tsx";
 import ExperimentalEpicIcon from "../../../design/components/Icon/native/redesign/generated/ExperimentalEpicIcon.tsx";
@@ -17,7 +17,7 @@ const View = fn(17).View;
 const jsxProd = fn(21);
 ({ jsx: closure_4, jsxs: hasOwnProperty } = jsxProd);
 let c6 = 0.24;
-const createStyles = fn(5044);
+const createStyles = fn(5151);
 let obj2 = {
   pill: {
     flexDirection: "row",

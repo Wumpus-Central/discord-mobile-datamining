@@ -4,6 +4,7 @@ import DispatcherDefault from "../../../Dispatcher.tsx";
 
 const map = new Map();
 const map1 = new Map();
+const set = new Set();
 const Store = initializeDefault.Store;
 class ConjureRemixStore extends Store {}
 const prototype = ConjureRemixStore.prototype;
@@ -17,15 +18,18 @@ prototype["getSetupStartedAt"] = function getSetupStartedAt(arg0) {
   }
   return value;
 };
+prototype["isStarting"] = function isStarting(arg0) {
+  return set.has(arg0);
+};
 const conjureRemixStore = new ConjureRemixStore(DispatcherDefault, {
   CONJURE_REMIX_STATE_SET: function handleRemixStateSet(pending) {
     ({ projectId, failed } = pending);
     if (pending.pending) {
-      let tmp5 = null == failed;
-      if (tmp5) {
-        tmp5 = null !== map.get(projectId);
+      let tmp6 = null == failed;
+      if (tmp6) {
+        tmp6 = null !== map.get(projectId);
       }
-      if (tmp5) {
+      if (tmp6) {
         const _Date = Date;
         const result = map1.set(projectId, Date.now());
       }
@@ -33,9 +37,24 @@ const conjureRemixStore = new ConjureRemixStore(DispatcherDefault, {
       let flag = true;
     } else {
       map1.delete(projectId);
-      flag = map.delete(projectId);
+      flag = map.delete(projectId) || tmp;
     }
     return flag;
+  },
+  CONJURE_REMIX_STARTING_SET: function handleRemixStartingSet(projectId) {
+    projectId = projectId.projectId;
+    if (projectId.starting) {
+      const hasItem = set.has(projectId);
+      let flag = !hasItem;
+      if (!hasItem) {
+        set.add(projectId);
+        flag = true;
+      }
+      let deleteResult = flag;
+    } else {
+      deleteResult = set.delete(projectId);
+    }
+    return deleteResult;
   },
 });
 const size = fn(2);

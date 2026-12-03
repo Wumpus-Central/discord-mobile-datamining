@@ -13,3 +13,14 @@ export function needsGiftSubscriptionAgreement(isSubscription) {
   }
   return tmp;
 }
+export function getIsRecurringGiftForAnalytics(giftCode) {
+  let isSubscription = giftCode.isSubscription;
+  if (isSubscription) {
+    let tmp3 = null;
+    if (undefined !== giftCode.giftSubscriptionAgreement) {
+      tmp3 = null != giftCode.giftSubscriptionAgreement;
+    }
+    isSubscription = tmp3;
+  }
+  return isSubscription;
+}

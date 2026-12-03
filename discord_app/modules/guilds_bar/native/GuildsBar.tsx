@@ -11,7 +11,7 @@ import noop from "../../../../_runtime/metro/00019__.js";
 require = fn;
 const jsxProd = fn(21);
 ({ jsx: closure_4, jsxs: hasOwnProperty } = jsxProd);
-const createStyles = fn(5044);
+const createStyles = fn(5151);
 let closure_6 = createStyles.createStyles({ wrapper: { position: "relative", overflow: "visible", flex: 1 } });
 const size = fn(2);
 let result = size.fileFinishedImporting("modules/guilds_bar/native/GuildsBar.tsx");
@@ -78,7 +78,7 @@ export default noop.memo(function GuildsBar(enableHome) {
   }, items1);
   let obj = { profile: null, children: null };
   const tmp5 = useGuildsBarPropsDefault(fastListRef);
-  obj.profile = fastListRef(12013).Profiles.Guilds;
+  obj.profile = fastListRef(11658).Profiles.Guilds;
   const obj2 = { gesture, children: null };
   const obj3 = { style: tmp.wrapper, collapsable: false, nativeID: "guilds-bar-view", children: null };
   const tmp10 = StartupProfilerDefault;
@@ -96,15 +96,14 @@ export default noop.memo(function GuildsBar(enableHome) {
   obj4.optimizeListItemRender = true;
   obj4.persistantKeys = persistantKeys;
   obj4.disableRecyclingOnFullCompute = true;
-  let obj5;
   if (flag) {
-    obj5 = { overflow: "visible" };
+    const obj5 = { overflow: "visible" };
   }
   obj4.style = obj5;
   obj4.nativeID = "guilds-bar-fast-list";
   const items2 = [closure_4(FastListDefault, obj4), closure_4(GuildsBarDragPreviewDefault, {})];
   obj3.children = items2;
   obj2.children = closure_5(tmp12, obj3);
-  obj.children = closure_4(fastListRef(5304).GestureDetector, obj2);
+  obj.children = closure_4(fastListRef(6923).GestureDetector, obj2);
   return closure_4(tmp10, obj);
 });

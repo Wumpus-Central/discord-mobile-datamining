@@ -2,25 +2,32 @@
 import nativeDefault from "../../../../discord_common/js/packages/tokens/native.tsx";
 import util from "../../../intl/index.native.tsx";
 import AnalyticsUtilsDefault from "../../../utils/AnalyticsUtils.tsx";
-import asyncRequireImpl from "../../../../_runtime/02121_asyncRequireImpl.js";
+import asyncRequireImpl from "../../../../_runtime/02122_asyncRequireImpl.js";
 import Text_Text from "../../../design/components/Text/native/Text.tsx";
 import ModalActionCreatorsDefault from "../../../actions/ModalActionCreators.tsx";
 import SafetyHubUtils from "../SafetyHubUtils.tsx";
 import SafetyHubModels from "../SafetyHubModels.tsx";
 import WarningIcon from "../../../design/components/Icon/native/redesign/generated/WarningIcon.tsx";
-import ChevronSmallDownIcon2 from "../../../design/components/Icon/native/redesign/generated/ChevronSmallDownIcon.tsx";
 import TouchableHitBoxDefault from "../../../design/void/TouchableHitBox/native/TouchableHitBox.tsx";
 import useSafetyHubClassifications from "../hooks/useSafetyHubClassifications.tsx";
+import ChevronSmallDownIcon2 from "../../../design/components/Icon/native/redesign/generated/ChevronSmallDownIcon.tsx";
 import ChevronSmallUpIcon from "../../../design/components/Icon/native/redesign/generated/ChevronSmallUpIcon.tsx";
 import _slicedToArray from "../../../../_runtime/metro/00032__.js";
 import noop from "../../../../_runtime/metro/00019__.js";
 import SafetyHubStore from "../SafetyHubStore.tsx";
 
 require = fn;
-function SafetyHubViolationsHeader(count) {
-  ({ onClick, opened, status } = count);
+function SafetyHubViolationsHeader(arg0) {
+  ({ count, opened } = arg0);
+  ({ onClick, status } = arg0);
   const tmp = closure_14();
-  const obj = { onPress: onClick, style: tmp.header, children: null };
+  const obj = {
+    onPress: onClick,
+    style: tmp.header,
+    accessibilityRole: "button",
+    accessibilityState: { expanded: opened },
+    children: null,
+  };
   const obj2 = { style: tmp.iconBackground, children: null };
   colors = nativeDefault.colors;
   obj2.children = closure_1_11(WarningIcon.WarningIcon, {
@@ -33,10 +40,10 @@ function SafetyHubViolationsHeader(count) {
   const formatToPlainString = intl.formatToPlainString;
   const t = util.t;
   if ("active" === status) {
-    const obj5 = { count: str.toString() };
+    const obj5 = { count: count.toString() };
     let formatToPlainStringResult = formatToPlainString(t.IeV2oY, obj5);
   } else {
-    const obj6 = { count: str.toString() };
+    const obj6 = { count: count.toString() };
     formatToPlainStringResult = formatToPlainString(t.fZAHBT, obj6);
   }
   const items1 = [
@@ -164,8 +171,9 @@ function ClassificationDetail(classification) {
   const obj3 = { style: items1, children: null };
   items1[1] = prop;
   let obj4 = {
+    accessibilityRole: "button",
     onPress() {
-      ModalActionCreatorsDefault.pushLazy(asyncRequireImpl(12546, dependencyMap.paths), {
+      ModalActionCreatorsDefault.pushLazy(asyncRequireImpl(12294, dependencyMap.paths), {
         classificationId: id,
         source: React5.StandingTab,
       });
@@ -282,7 +290,7 @@ class SafetyHubViolationsContainer {
         obj17 = { style: null, children: null };
         obj17.style = tmp.moreButtonContainer;
         tmp17 = closure_5;
-        obj18 = { style: null, onPress: null, children: null };
+        obj18 = { style: null, accessibilityRole: "button", onPress: null, children: null };
         obj18.style = tmp.moreButton;
         obj18.onPress = function onPress() {
           return closure_4((arg0) => arg0 + num);
@@ -330,12 +338,12 @@ class SafetyHubViolationsContainer {
 }
 get_ActivityIndicator = fn(17);
 ({ Pressable: hasOwnProperty, View: closure_6 } = get_ActivityIndicator);
-const SafetyHubConstants = fn(7887);
+const SafetyHubConstants = fn(7941);
 ({ SafetyHubAnalyticsActionSource: closure_8, SafetyHubAnalyticsActions: closure_9 } = SafetyHubConstants);
 const AnalyticEvents = fn(1071).AnalyticEvents;
 const jsxProd = fn(21);
 ({ jsx: closure_11, jsxs: closure_12, Fragment: map1 } = jsxProd);
-const createStyles = fn(5044);
+const createStyles = fn(5151);
 let obj2 = {
   connectedContainer: {
     display: "flex",

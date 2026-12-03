@@ -104,7 +104,7 @@ function openBuildInstallerUrl(install) {
     } else {
       const openURLExternally = Linking.default.openURLExternally;
       if (obj.isIOS()) {
-        openURLExternally(str.toString(), ConstantsIOS.WebBrowserType.SAFARI);
+        openURLExternally(str.toString(), ConstantsIOS.WebBrowserType.EXTERNAL);
       } else {
         openURLExternally(str.toString());
       }
@@ -112,7 +112,7 @@ function openBuildInstallerUrl(install) {
     }
   } catch (err) {}
 }
-const UPDATE_CONFIG = fn(5760).UPDATE_CONFIG;
+const UPDATE_CONFIG = fn(5893).UPDATE_CONFIG;
 const logger = new LoggerDefault("MobileNativeUpdateUtils");
 const size = fn(2);
 const result = size.fileFinishedImporting("modules/mobile_native_updater/MobileNativeUpdateUtils.tsx");

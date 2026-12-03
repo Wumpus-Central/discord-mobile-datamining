@@ -31,11 +31,11 @@ let closure_3 = ApexExperiment.createApexExperiment({
   variations: { 0: { enabled: false }, 1: { enabled: true } },
 });
 let ApexExperiment = ApexExperiment_mod;
-const config = ApexExperiment.createApexExperiment({
+let closure_4 = ApexExperiment.createApexExperiment({
   name: "2026-11-build-a-bear-images",
   kind: "user",
-  defaultConfig: { canSaveCharacter: false },
-  variations: { 0: { canSaveCharacter: false }, 1: { canSaveCharacter: true } },
+  defaultConfig: { canSaveImages: false },
+  variations: { 0: { canSaveImages: false }, 1: { canSaveImages: true } },
 });
 const result = size.fileFinishedImporting("modules/checkpoint/CheckpointExperiments.tsx");
 
@@ -57,11 +57,14 @@ export function useCheckpointQAMode(CheckpointProfileEntrypoint) {
 export function useIsCheckpointIntroEnabled(location) {
   return closure_3.useConfig({ location }).enabled;
 }
-export function isCheckpointCharacterSaveEnabled(location) {
-  let canSaveCharacter = closure_1.getConfig({ location }).enabled;
-  if (canSaveCharacter) {
+export function useIsCheckpointImageSaveEnabled(location) {
+  return closure_4.useConfig({ location }).canSaveImages;
+}
+export function isCheckpointImageSaveEnabled(location) {
+  let canSaveImages = closure_1.getConfig({ location }).enabled;
+  if (canSaveImages) {
     const obj2 = { location };
-    canSaveCharacter = config.getConfig(obj2).canSaveCharacter;
+    canSaveImages = closure_4.getConfig(obj2).canSaveImages;
   }
-  return canSaveCharacter;
+  return canSaveImages;
 }

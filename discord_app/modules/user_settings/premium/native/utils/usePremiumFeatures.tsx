@@ -2,14 +2,14 @@
 import util from "../../../../../intl/index.native.tsx";
 import user from "../../../../../../discord_common/js/packages/protos/discord_protos/users/v1/user.tsx";
 import PremiumUtils from "../../../../../utils/PremiumUtils.tsx";
-import _modDef3692 from "../../../../premium/premium_group/PremiumGroup.messages.js";
+import _modDef3769 from "../../../../premium/premium_group/PremiumGroup.messages.js";
 import FriendsIcon from "../../../../../design/components/Icon/native/redesign/generated/FriendsIcon.tsx";
 import ScreenStreamIcon from "../../../../../design/components/Icon/native/redesign/generated/ScreenStreamIcon.tsx";
-import BoostGemIcon from "../../../../../design/components/Icon/native/redesign/generated/BoostGemIcon.tsx";
-import SuperReactionIcon from "../../../../../design/components/Icon/native/redesign/generated/SuperReactionIcon.tsx";
 import NitroWheelIcon from "../../../../../design/components/Icon/native/redesign/generated/NitroWheelIcon.tsx";
-import UploadIcon from "../../../../../design/components/Icon/native/redesign/generated/UploadIcon.tsx";
 import ReactionIcon from "../../../../../design/components/Icon/native/redesign/generated/ReactionIcon.tsx";
+import UploadIcon from "../../../../../design/components/Icon/native/redesign/generated/UploadIcon.tsx";
+import SuperReactionIcon from "../../../../../design/components/Icon/native/redesign/generated/SuperReactionIcon.tsx";
+import BoostGemIcon from "../../../../../design/components/Icon/native/redesign/generated/BoostGemIcon.tsx";
 import UserSquareIcon from "../../../../../design/components/Icon/native/redesign/generated/UserSquareIcon.tsx";
 import noop from "../../../../../../_runtime/metro/00019__.js";
 
@@ -18,7 +18,7 @@ const require = globalThis.__r;
 require = fn;
 const PremiumConstants = fn(1390);
 ({ NUM_FREE_GUILD_BOOSTS_WITH_PREMIUM: closure_4, PremiumTypes: hasOwnProperty } = PremiumConstants);
-const TOTAL_PREMIUM_GROUP_USERS = fn(2188).TOTAL_PREMIUM_GROUP_USERS;
+const TOTAL_PREMIUM_GROUP_USERS = fn(2189).TOTAL_PREMIUM_GROUP_USERS;
 const size = fn(2);
 const result = size.fileFinishedImporting("modules/user_settings/premium/native/utils/usePremiumFeatures.tsx");
 
@@ -42,7 +42,7 @@ export default function usePremiumFeatures(arg0) {
       availableOnFractional: false,
     };
     const intl = util.intl;
-    obj.label = intl.formatToPlainString(_modDef3692.gsE005, { totalSeats: TOTAL_PREMIUM_GROUP_USERS });
+    obj.label = intl.formatToPlainString(_modDef3769.gsE005, { totalSeats: TOTAL_PREMIUM_GROUP_USERS });
     items = [hasOwnProperty.TIER_2];
     obj.premiumTypes = new Set(items);
     const items1 = [user.PremiumSubscriptionGroupRole.PRIMARY];
@@ -56,7 +56,7 @@ export default function usePremiumFeatures(arg0) {
       availableOnFractional: false,
     };
     const intl2 = util.intl;
-    obj3.label = intl2.string(_modDef3692["G6K/+s"]);
+    obj3.label = intl2.string(_modDef3769["G6K/+s"]);
     const items3 = [hasOwnProperty.TIER_2];
     const obj2 = { totalSeats: TOTAL_PREMIUM_GROUP_USERS };
     set = new Set(items);
@@ -163,7 +163,7 @@ export default function usePremiumFeatures(arg0) {
       availableOnFractional: false,
     };
     const intl8 = util.intl;
-    obj11.label = intl8.formatToPlainString(_modDef3692.HVCRVf, { numBoosts });
+    obj11.label = intl8.formatToPlainString(_modDef3769.HVCRVf, { numBoosts });
     const items15 = [hasOwnProperty.TIER_2];
     const obj12 = { numBoosts };
     const set6 = new Set(items13);

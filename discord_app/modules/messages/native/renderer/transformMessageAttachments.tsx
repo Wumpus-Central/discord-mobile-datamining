@@ -5,15 +5,15 @@ import PlatformUtils from "../../../../utils/PlatformUtils.tsx";
 import FlagUtils from "../../../../../discord_common/js/shared/utils/FlagUtils.tsx";
 import MediaFormatTesters from "../../MediaFormatTesters.tsx";
 import MediaFormatParamUtils from "../../../media/MediaFormatParamUtils.tsx";
-import noConflictDefault from "../../../../../_runtime/08135_noConflict.js";
+import noConflictDefault from "../../../../../_runtime/06482_noConflict.js";
 import RowGeneratorConstants from "RowGeneratorConstants.tsx";
-import getDisplayFilenameDefault from "../../getDisplayFilename.tsx";
+import sanitizeMediaDimension from "sanitizeMediaDimension.tsx";
+import RowGeneratorUtilsDefault from "RowGeneratorUtils.tsx";
 import ExplicitMediaUtils from "ExplicitMediaUtils.tsx";
 import SuspiciousDownloadUtils from "../../../suspicious_downloads/SuspiciousDownloadUtils.tsx";
-import RowGeneratorUtilsDefault from "RowGeneratorUtils.tsx";
-import sanitizeMediaDimension from "sanitizeMediaDimension.tsx";
-import PlaintextFilePreviewHelpers from "../../PlaintextFilePreviewHelpers.tsx";
+import getDisplayFilenameDefault from "../../getDisplayFilename.tsx";
 import MediaPlaybackFacts from "../../MediaPlaybackFacts.tsx";
+import PlaintextFilePreviewHelpers from "../../PlaintextFilePreviewHelpers.tsx";
 import size from "../../../../../_runtime/metro/00002__.js";
 
 const AttachmentType = RowGeneratorConstants.AttachmentType;
@@ -61,13 +61,13 @@ export default function transformMessageAttachments(arg0) {
     if (flags == null) {
       num = 0;
     }
-    const tmpResult = FlagUtils;
+    const hasFlagResult = FlagUtils.hasFlag(num, MessageAttachmentFlags.IS_ANIMATED);
     MediaFormatTesters;
     if (isImageFileResult) {
       if (null != width) {
         if (null != height) {
           const obj8 = RowGeneratorUtilsDefault;
-          let imageSrc = obj8.getImageSrc(proxy_url, width, height, !dependencyMap);
+          let imageSrc = obj8.getImageSrc(proxy_url, width, height, !dependencyMap, hasFlagResult);
         }
         let str4 = "default";
         if (tmpResult11.isAndroid()) {
@@ -118,7 +118,7 @@ export default function transformMessageAttachments(arg0) {
         if (flags == null) {
           flags = 0;
         }
-        let tmp29;
+        let tmp30;
         if (tmpResult14.hasFlag(flags, MessageAttachmentFlags.IS_CLIP)) {
           const obj6 = {
             attachmentTagText: null,
@@ -132,7 +132,7 @@ export default function transformMessageAttachments(arg0) {
             clipTagBackgroundColor: obj13.attachmentTagBackgroundColor,
             clipTagTextColor: obj13.attachmentTagTextColor,
           } = closure_1_9);
-          tmp29 = obj6;
+          tmp30 = obj6;
         }
         let localUri = imageSrc;
         if (null != size2) {
@@ -203,12 +203,12 @@ export default function transformMessageAttachments(arg0) {
           srcIsAnimated: null,
           inlinePlaybackDisabled: null,
         };
-        let tmp32 = null != localUri;
-        if (tmp32) {
-          tmp32 = null != SuspiciousDownloadUtils.isSuspiciousDownload(localUri);
+        let tmp33 = null != localUri;
+        if (tmp33) {
+          tmp33 = null != SuspiciousDownloadUtils.isSuspiciousDownload(localUri);
           const tmpResult16 = SuspiciousDownloadUtils;
         }
-        size1.isSuspiciousDownload = tmp32;
+        size1.isSuspiciousDownload = tmp33;
         let stringResult;
         if (result3) {
           const intl2 = util.intl;
@@ -286,7 +286,7 @@ export default function transformMessageAttachments(arg0) {
         const str6 = intl4.string(util.t.jCV1Tz);
         const obj7 = { attachment, shouldObscureSpoiler, enabledContentHarmTypeFlags, shouldAgeVerify };
         const merged = Object.assign(ExplicitMediaUtils.getAttachmentObscurityProps(obj7));
-        const merged1 = Object.assign(tmp29);
+        const merged1 = Object.assign(tmp30);
         return size1;
       }
     }
@@ -315,6 +315,6 @@ export default function transformMessageAttachments(arg0) {
       imageSrc = withMediaFormatResult;
       tmp17 = tmp19;
     }
-    hasFlagResult = FlagUtils.hasFlag(num, MessageAttachmentFlags.IS_ANIMATED);
+    const tmpResult = FlagUtils;
   });
 }

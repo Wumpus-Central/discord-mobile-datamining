@@ -1,8 +1,8 @@
 // discord_app/modules/user_profile/native/UserProfileEmbedCard.tsx
 import UserSettings from "../../user_settings/UserSettings.tsx";
-import useDisplayProfile from "../hooks/useDisplayProfile.tsx";
 import NicknameUtilsDefault from "../../../utils/NicknameUtils.tsx";
 import renderer_EmbedUtils from "../../messages/native/renderer/EmbedUtils.tsx";
+import useDisplayProfile from "../hooks/useDisplayProfile.tsx";
 import RelationshipStore from "../../../stores/RelationshipStore.tsx";
 import UserStore from "../../../stores/UserStore.tsx";
 import UserProfileStore from "../UserProfileStore.tsx";

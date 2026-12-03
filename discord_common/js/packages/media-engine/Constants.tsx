@@ -198,7 +198,6 @@ export const ExperimentFlags = {
   RESET_DECODER_ON_ERRORS: "reset_decoder_on_errors",
   SOFTWARE_FALLBACK_ON_ERRORS: "software_fallback_on_errors",
   SOFTWARE_FALLBACK_ON_CONSECUTIVE_ERRORS: "software_fallback_on_consecutive_errors",
-  BROWSER_HEVC: "browser_hevc",
   LOW_LATENCY_RATE_CONTROL: "low_latency_rate_control",
   H265_DISABLE_ENCODE: "h265_disable_encode",
   H265_HARDWARE_DECODE_AVAILABLE: "h265_hardware_decode_available",

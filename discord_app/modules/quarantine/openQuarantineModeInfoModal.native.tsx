@@ -1,6 +1,6 @@
 // discord_app/modules/quarantine/openQuarantineModeInfoModal.native.tsx
-import ChatInputUtils from "../../utils/native/ChatInputUtils.tsx";
 import actions_AlertActionCreatorsDefault from "../../actions/native/AlertActionCreators.tsx";
+import ChatInputUtils from "../../utils/native/ChatInputUtils.tsx";
 import noop from "../../../_runtime/metro/00019__.js";
 
 const require = globalThis.__r;

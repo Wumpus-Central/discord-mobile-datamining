@@ -1,14 +1,14 @@
 // discord_app/modules/emoji_picker/native/components/EmojiPickerList.tsx
 import util from "../../../../intl/index.native.tsx";
 import EmojiUtilsDefault from "../../../../utils/EmojiUtils.tsx";
-import ChatInputUtils from "../../../../utils/native/ChatInputUtils.tsx";
 import HapticUtils from "../../../haptics/HapticUtils.native.tsx";
 import haptics_HapticFeedbackTypesDefault from "../../../haptics/HapticFeedbackTypes.tsx";
+import ChatInputUtils from "../../../../utils/native/ChatInputUtils.tsx";
 import ToastActionCreatorsDefault from "../../../toast/native/ToastActionCreators.tsx";
 import AnalyticsLocationDefault from "../../../app_analytics/AnalyticsLocation.tsx";
-import EmojiPickerUtils from "../../EmojiPickerUtils.tsx";
-import TopEmojisActionCreators from "../../../emojis/top_emojis/TopEmojisActionCreators.tsx";
 import PremiumUpsellUtilsDefault from "../../../../utils/native/PremiumUpsellUtils.tsx";
+import TopEmojisActionCreators from "../../../emojis/top_emojis/TopEmojisActionCreators.tsx";
+import EmojiPickerUtils from "../../EmojiPickerUtils.tsx";
 import RoleSubscriptionUpsellUtilsDefault from "../../../guild_role_subscriptions/native/RoleSubscriptionUpsellUtils.tsx";
 import trackEmojiSuggestionSelectedDefault from "../../../chat_input/native/trackEmojiSuggestionSelected.tsx";
 import useEmojiPickerData from "data/useEmojiPickerData.tsx";
@@ -20,8 +20,8 @@ import EmojiPickerPremiumSearchUpsell from "EmojiPickerPremiumSearchUpsell.tsx";
 import noop from "../../../../../_runtime/metro/00019__.js";
 
 require = fn;
-const EmojiCategoryTypes = fn(6887).EmojiCategoryTypes;
-const IMAGE_SIZE = fn(9541).IMAGE_SIZE;
+const EmojiCategoryTypes = fn(6027).EmojiCategoryTypes;
+const IMAGE_SIZE = fn(10864).IMAGE_SIZE;
 const Constants = fn(1071);
 ({
   AnalyticsObjects: closure_6,

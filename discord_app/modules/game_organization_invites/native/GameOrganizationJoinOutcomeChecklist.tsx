@@ -1,8 +1,8 @@
 // discord_app/modules/game_organization_invites/native/GameOrganizationJoinOutcomeChecklist.tsx
 import nativeDefault from "../../../../discord_common/js/packages/tokens/native.tsx";
+import Stack_Stack from "../../../design/components/Stack/native/Stack.native.tsx";
 import Text_Text from "../../../design/components/Text/native/Text.tsx";
 import ClockIcon from "../../../design/components/Icon/native/redesign/generated/ClockIcon.tsx";
-import Stack_Stack from "../../../design/components/Stack/native/Stack.native.tsx";
 import CircleErrorIcon from "../../../design/components/Icon/native/redesign/generated/CircleErrorIcon.tsx";
 import CircleCheckIcon from "../../../design/components/Icon/native/redesign/generated/CircleCheckIcon.tsx";
 import useGameOrganizationJoinOutcome from "../useGameOrganizationJoinOutcome.tsx";
@@ -25,7 +25,7 @@ function RowIcon(status) {
 const View = fn(17).View;
 const jsxProd = fn(21);
 ({ jsx: closure_4, jsxs: hasOwnProperty } = jsxProd);
-const createStyles = fn(5044);
+const createStyles = fn(5151);
 let obj2 = {
   card: {
     padding: nativeDefault.space.PX_24,
@@ -51,7 +51,7 @@ export default function GameOrganizationJoinOutcomeChecklist(rows) {
   rows = rows.rows;
   const tmp = closure_6();
   importDefault = tmp;
-  return closure_4(rows(6116).Stack, {
+  return closure_4(rows(5669).Stack, {
     spacing: nativeDefault.space.PX_16,
     style: tmp.card,
     children: rows.map((subtitle, index) => {

@@ -1,11 +1,11 @@
 // discord_app/modules/voice_panel/native/controls/VoicePanelFloatingCTAContainer.tsx
 import nativeDefault from "../../../../../discord_common/js/packages/tokens/native.tsx";
-import _modDef1655 from "../../../../../_runtime/metro/01655__.js";
+import _modDef1656 from "../../../../../_runtime/metro/01656__.js";
 import native from "../../../../../discord_common/js/packages/design/native.tsx";
 import Stack_Stack from "../../../../design/components/Stack/native/Stack.native.tsx";
 import RowButton from "../../../../design/components/TableRow/native/RowButton.native.tsx";
-import roundToNearestPixelDefault from "../utils/roundToNearestPixel.tsx";
 import VoicePanelStateContextDefault from "../VoicePanelStateContext.tsx";
+import roundToNearestPixelDefault from "../utils/roundToNearestPixel.tsx";
 import MobileVisualRefreshExperiment from "../../../themes/experiments/MobileVisualRefreshExperiment.tsx";
 import VoicePanelFloatingCTAUtils from "utils/VoicePanelFloatingCTAUtils.tsx";
 import useChannelFloatingCTAContentDefault from "../../../video_calls/native/useChannelFloatingCTAContent.tsx";
@@ -187,11 +187,11 @@ class VoicePanelFloatingCTAContainer {
     return tmp27(tmp2(tmp3[19]).View, obj1);
   }
 }
-const UI_SHOW_HIDE_PHYSICS = fn(11792).UI_SHOW_HIDE_PHYSICS;
-const CALL_TILE_GUTTER = fn(11795).CALL_TILE_GUTTER;
+const UI_SHOW_HIDE_PHYSICS = fn(11424).UI_SHOW_HIDE_PHYSICS;
+const CALL_TILE_GUTTER = fn(11427).CALL_TILE_GUTTER;
 const ThemeTypes = fn(1082).ThemeTypes;
 let jsx = fn(21).jsx;
-const createStyles = fn(5044);
+const createStyles = fn(5151);
 let obj2 = { container: null };
 const rect = {
   zIndex: 1,

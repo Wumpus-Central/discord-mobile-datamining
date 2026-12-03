@@ -11,9 +11,9 @@ import QuestStore from "../../../quests/QuestStore.tsx";
 
 require = fn;
 const RPCEvents = fn(1071).RPCEvents;
-const ActivityScreenOrientation = fn(2146).ActivityScreenOrientation;
-const FrameLayoutModes = fn(6938).FrameLayoutModes;
-const ActivityLayoutMode = fn(10193).ActivityLayoutMode;
+const ActivityScreenOrientation = fn(2147).ActivityScreenOrientation;
+const FrameLayoutModes = fn(5347).FrameLayoutModes;
+const ActivityLayoutMode = fn(11999).ActivityLayoutMode;
 const size = fn(2);
 const result = size.fileFinishedImporting("modules/rpc/server/events/subscriptionHelpers.tsx");
 

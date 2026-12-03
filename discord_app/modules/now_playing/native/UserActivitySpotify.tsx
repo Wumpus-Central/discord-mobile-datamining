@@ -3,13 +3,13 @@ import native from "../../../design/void/native.tsx";
 import HTTPUtils from "../../../../discord_common/js/packages/http-utils/HTTPUtils.tsx";
 import ClientInfoUtilsAll from "../../../utils/native/ClientInfoUtils.tsx";
 import LinkingDefault from "../../../lib/native/Linking.tsx";
-import _modDef8846 from "../../../../_runtime/metro/08846__.js";
+import _modDef8592 from "../../../../_runtime/metro/08592__.js";
 import noop from "../../../../_runtime/metro/00019__.js";
 
 require = fn;
 get_ActivityIndicator = fn(17);
 ({ Linking: closure_4, View: hasOwnProperty } = get_ActivityIndicator);
-const SpotifyConstants = fn(7633);
+const SpotifyConstants = fn(7679);
 ({
   SPOTIFY_APP_PROTOCOL: closure_6,
   SpotifyEndpoints: metroImportDefault,
@@ -263,7 +263,7 @@ export function SpotifyPlayButton(activity) {
   activity = activity.activity;
   let obj = { style: activity.style, children: null };
   let obj2 = {
-    icon: closure_9(activity(5642).Button.Icon, { source: _modDef8846 }),
+    icon: closure_9(activity(5684).Button.Icon, { source: _modDef8592 }),
     text: null,
     size: "sm",
     onPress: null,
@@ -292,7 +292,7 @@ export function SpotifyPlayButton(activity) {
       })
       .catch(() => {});
   };
-  obj.children = closure_9(activity(5642).Button, obj2);
+  obj.children = closure_9(activity(5684).Button, obj2);
   return closure_9(closure_5, obj);
 }
 export { SpotifyTrack };

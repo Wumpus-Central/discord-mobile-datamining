@@ -4,10 +4,10 @@ import DispatcherDefault from "../Dispatcher.tsx";
 import HTTPUtils from "../../discord_common/js/packages/http-utils/HTTPUtils.tsx";
 import StreamQualityUtils from "../utils/StreamQualityUtils.tsx";
 import ChannelRTCActionCreatorsDefault from "ChannelRTCActionCreators.tsx";
+import StreamKeyUtils from "../modules/go_live/utils/StreamKeyUtils.tsx";
+import ChannelUtils from "../utils/ChannelUtils.tsx";
 import TrackedHTTPUtilsDefault from "../utils/TrackedHTTPUtils.tsx";
 import SelectedChannelActionCreatorsDefault from "SelectedChannelActionCreators.tsx";
-import ChannelUtils from "../utils/ChannelUtils.tsx";
-import StreamKeyUtils from "../modules/go_live/utils/StreamKeyUtils.tsx";
 import ChannelActionCreatorsDefault from "ChannelActionCreators.tsx";
 import CallActionCreatorsDefault from "CallActionCreators.tsx";
 import GuildRoomActionCreators from "../modules/guild_rooms/GuildRoomActionCreators.native.tsx";
@@ -219,7 +219,7 @@ let closure_21 = async function _notifyStreamStart(arg0) {
 };
 const Constants = fn(1071);
 ({ Endpoints: closure_14, AppContext: closure_15, PopoutWindowKeys: closure_16 } = Constants);
-const StreamTypes = fn(6815).StreamTypes;
+const StreamTypes = fn(5727).StreamTypes;
 const size = fn(2);
 let result = size.fileFinishedImporting("actions/StreamActionCreators.tsx");
 
@@ -392,15 +392,15 @@ export function joinPrivateChannelAndWatchStream(arg0, streamKey) {
           windowOpen = voiceChannelId.getVoiceChannelId() === channelId;
         }
         if (!windowOpen) {
-          closure_1(8450)(closure_1_1);
+          closure_1(11777)(closure_1_1);
         }
       } else {
         channel = channel.getChannel(channelId);
         closure_1(38)(null != channel, "Cannot join a null voice channel");
         const isInChannelResult = inChannel.isInChannel(channelId);
         if (!isInChannelResult) {
-          closure_0(6802).isChannelFull(channel, inChannel, GuildStore);
-          const obj = closure_0(6802);
+          closure_0(5757).isChannelFull(channel, inChannel, GuildStore);
+          const obj = closure_0(5757);
         }
       }
     };

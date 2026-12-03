@@ -1,6 +1,8 @@
 // discord_app/modules/search/managers/AbstractSearchSessionAnalyticsManager.tsx
 import v1 from "../../../../_runtime/01270_v1.js";
+import isSupportedSearchContext from "../../intelligence_layer/search/isSupportedSearchContext.tsx";
 import SearchUtils from "../SearchUtils.tsx";
+import SmartSearchExperiments from "../../intelligence_layer/search/SmartSearchExperiments.tsx";
 import size from "../../../../_runtime/metro/00002__.js";
 
 let result = size.fileFinishedImporting("modules/search/managers/AbstractSearchSessionAnalyticsManager.tsx");
@@ -66,11 +68,28 @@ prototype["refreshQueryId"] = function refreshQueryId(searchContext) {
   const obj = { searchQueryId: v1.v4() };
   this.setSession(searchContext, obj);
 };
-prototype["initialize"] = function initialize(arg0) {
-  items = [arg0, ...HermesBuiltin.copyRestArgs()];
+prototype["initialize"] = function initialize(guildId) {
+  const substr = [...arguments].slice();
+  let enabled = isSupportedSearchContext.isSupportedSearchContext(guildId);
+  if (enabled) {
+    enabled = SmartSearchExperiments.guildIsDiscoverable(guildId.guildId);
+    const tmp2Result = SmartSearchExperiments;
+  }
+  if (enabled) {
+    const NlpSearchGuildExperiment = SmartSearchExperiments.NlpSearchGuildExperiment;
+    const obj2 = { guildId: guildId.guildId, location: "guild_search_opened" };
+    enabled = NlpSearchGuildExperiment.getConfig(obj2, { autoTrackExposure: false }).enabled;
+  }
+  if (enabled) {
+    const NlpSearchUserExperiment = SmartSearchExperiments.NlpSearchUserExperiment;
+    const config = NlpSearchUserExperiment.getConfig({ location: "guild_search_opened" });
+  }
+  items = [guildId, ...substr];
   this._initialize.apply(items);
-  const obj = { sessionId: v1.v4(), searchQueryId: null };
-  this.setSession(arg0, obj);
+  const obj3 = { sessionId: null, searchQueryId: null };
+  obj3.sessionId = v1.v4();
+  this.setSession(guildId, obj3);
+  const tmp2Result2 = v1;
 };
 prototype["terminate"] = function terminate(searchContext) {
   this._terminate(searchContext);

@@ -1,6 +1,6 @@
 // discord_app/modules/go_live/utils/StreamPermissionUtils.tsx
-import ChannelUtils from "../../../utils/ChannelUtils.tsx";
 import canJoinVoiceChannelDefault from "../../channel/canJoinVoiceChannel.tsx";
+import ChannelUtils from "../../../utils/ChannelUtils.tsx";
 import shouldAgeVerifyForAgeGate from "../../age_gate/shouldAgeVerifyForAgeGate.tsx";
 import AgeGateUtils from "../../age_gate/AgeGateUtils.tsx";
 import GameConsoleStore from "../../game_console/GameConsoleStore.tsx";
@@ -104,8 +104,8 @@ function canWatchStream(basicChannel1, VoiceStateStore, GuildStore, PermissionSt
     return items1;
   }
 }
-const ChannelRecordBase = fn(4897).ChannelRecordBase;
-const GUILD_VOCAL_CHANNELS_KEY = fn(4974).GUILD_VOCAL_CHANNELS_KEY;
+const ChannelRecordBase = fn(5004).ChannelRecordBase;
+const GUILD_VOCAL_CHANNELS_KEY = fn(5081).GUILD_VOCAL_CHANNELS_KEY;
 const Permissions = fn(1071).Permissions;
 const StreamUnavailableReasons = {
   REMOTE_MODE: 0,

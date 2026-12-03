@@ -1,7 +1,7 @@
 // discord_app/modules/conjure/background_frames/isConjureAppChannelFrame.tsx
 import EmbeddedSurfaceType from "../../../../discord_common/js/shared/shared-constants/EmbeddedSurfaceType.tsx";
-import isConjureApplicationDefault from "../shared/isConjureApplication.tsx";
 import conjurePreviewSurface from "../preview/conjurePreviewSurface.tsx";
+import isConjureApplicationDefault from "../shared/isConjureApplication.tsx";
 import size from "../../../../_runtime/metro/00002__.js";
 
 const result = size.fileFinishedImporting("modules/conjure/background_frames/isConjureAppChannelFrame.tsx");

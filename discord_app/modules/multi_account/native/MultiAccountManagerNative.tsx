@@ -1,8 +1,8 @@
 // discord_app/modules/multi_account/native/MultiAccountManagerNative.tsx
 import LoggerDefault from "../../debug/Logger.tsx";
 import DurationsDefault from "../../../utils/Durations.tsx";
-import ToastActionCreatorsDefault from "../../toast/native/ToastActionCreators.tsx";
 import ModalActionCreatorsDefault from "../../../actions/ModalActionCreators.tsx";
+import ToastActionCreatorsDefault from "../../toast/native/ToastActionCreators.tsx";
 import Constants2 from "../Constants.tsx";
 import Constants from "../../../Constants.tsx";
 import MultiAccountManager from "../MultiAccountManager.tsx";
@@ -20,7 +20,7 @@ let obj = Object.create(
     obj.cancelled = false;
     obj.push = function push() {
       obj = ModalActionCreatorsDefault;
-      obj.pushLazy(obj(2121)(19811, dependencyMap.paths), {}, c7);
+      obj.pushLazy(obj(2122)(19988, dependencyMap.paths), {}, c7);
       if (obj.cancelled) {
         ModalActionCreatorsDefault.popWithKey(c7);
         const tmpResult = ModalActionCreatorsDefault;
@@ -28,7 +28,7 @@ let obj = Object.create(
     };
     obj.enqueue = function enqueue() {
       obj.cancelled = false;
-      obj = obj(5221);
+      obj = obj(5328);
       const rootNavigationRef = obj.getRootNavigationRef();
       if (null != rootNavigationRef) {
         if (rootNavigationRef.isReady()) {
@@ -54,7 +54,7 @@ let obj = Object.create(
 obj.cancelled = false;
 obj.push = function push() {
   obj = ModalActionCreatorsDefault;
-  obj.pushLazy(obj(2121)(19811, dependencyMap.paths), {}, c7);
+  obj.pushLazy(obj(2122)(19988, dependencyMap.paths), {}, c7);
   if (obj.cancelled) {
     ModalActionCreatorsDefault.popWithKey(c7);
     const tmpResult = ModalActionCreatorsDefault;
@@ -62,7 +62,7 @@ obj.push = function push() {
 };
 obj.enqueue = function enqueue() {
   obj.cancelled = false;
-  obj = obj(5221);
+  obj = obj(5328);
   const rootNavigationRef = obj.getRootNavigationRef();
   if (null != rootNavigationRef) {
     if (rootNavigationRef.isReady()) {
@@ -104,13 +104,13 @@ prototype["onSwitchSuccess"] = function onSwitchSuccess(currentUser, navigateHom
   if (navigateHome) {
     const self = this;
     if (!this.transitionToLastChannel(currentUser.id)) {
-      user(8602).transitionToGuild(closure_5);
-      obj = user(8602);
+      user(8896).transitionToGuild(closure_5);
+      obj = user(8896);
     }
-    const MobileHomeDrawerExperiment = user(5226).MobileHomeDrawerExperiment;
+    const MobileHomeDrawerExperiment = user(15624).MobileHomeDrawerExperiment;
     if (MobileHomeDrawerExperiment.getConfig({ location: "multi-account" }).enableHome) {
-      tmp5(5220).setHomeDrawerState(false);
-      const tmp5Result = tmp5(5220);
+      tmp5(5327).setHomeDrawerState(false);
+      const tmp5Result = tmp5(5327);
     }
     tmp5 = user;
   }
@@ -119,7 +119,7 @@ prototype["onSwitchSuccess"] = function onSwitchSuccess(currentUser, navigateHom
     const obj2 = { text: null, icon: null };
     const intl = obj(1112).intl;
     obj2.text = intl.formatToPlainString(obj(1112).t.wx7O3L, { username: user.username });
-    obj2.icon = obj(19813).ArrowsLeftRightIcon;
+    obj2.icon = obj(19990).ArrowsLeftRightIcon;
     obj.open("SWITCH_ACCOUNTS_TOAST_LOGIN_SUCCESS", obj2);
   }, 100);
 };
@@ -128,7 +128,7 @@ prototype["onSwitchError"] = function onSwitchError() {
   const obj2 = { text: null, icon: null };
   const intl = obj(1112).intl;
   obj2.text = intl.string(obj(1112).t.pqvKWA);
-  obj2.icon = obj(19813).ArrowsLeftRightIcon;
+  obj2.icon = obj(19990).ArrowsLeftRightIcon;
   obj.open("SWITCH_ACCOUNTS_TOAST_LOGIN_ERROR", obj2);
 };
 prototype["onSwitchComplete"] = function onSwitchComplete() {

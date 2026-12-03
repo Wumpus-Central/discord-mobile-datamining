@@ -3,15 +3,15 @@ import apply from "../../../../../_runtime/00012_apply.js";
 import nativeDefault from "../../../../../discord_common/js/packages/tokens/native.tsx";
 import Text_Text from "../../../../design/components/Text/native/Text.tsx";
 import components_Button_Button from "../../../../design/components/Button/native/Button.native.tsx";
-import _modDef5754 from "../../../../../_runtime/metro/05754__.js";
+import _modDef5887 from "../../../../../_runtime/metro/05887__.js";
 import Card from "../../../../design/components/Card/native/Card.native.tsx";
-import _modDef7450 from "../../../../../_runtime/metro/07450__.js";
-import _modDef9626 from "../../../../../_runtime/metro/09626__.js";
-import _modDef12054 from "../../../../../_runtime/metro/12054__.js";
-import _modDef12059 from "../../../../../_runtime/metro/12059__.js";
-import _modDef13820 from "../../../../../_runtime/metro/13820__.js";
-import _modDef17448 from "../../../../../_runtime/metro/17448__.js";
-import _modDef17449 from "../../../../../_runtime/metro/17449__.js";
+import _modDef7363 from "../../../../../_runtime/metro/07363__.js";
+import _modDef8367 from "../../../../../_runtime/metro/08367__.js";
+import _modDef11693 from "../../../../../_runtime/metro/11693__.js";
+import _modDef11698 from "../../../../../_runtime/metro/11698__.js";
+import _modDef13580 from "../../../../../_runtime/metro/13580__.js";
+import _modDef17615 from "../../../../../_runtime/metro/17615__.js";
+import _modDef17616 from "../../../../../_runtime/metro/17616__.js";
 import noop from "../../../../../_runtime/metro/00019__.js";
 
 require = fn;
@@ -51,7 +51,7 @@ function DemoContextMenu(align) {
             IconComponent: "Array",
             iconSource: length2[index % length2.length],
             variant: true,
-            action: "secondary",
+            action: "stopTracking",
           };
           let str = "default";
           if (index === closure_0 - 1) {
@@ -75,7 +75,7 @@ function DemoContextMenu(align) {
           IconComponent: "Array",
           iconSource: length2[index % length2.length],
           variant: true,
-          action: "secondary",
+          action: "stopTracking",
         };
         let str = "default";
         if (index === closure_0 - 1) {
@@ -110,14 +110,14 @@ get_ActivityIndicator = fn(17);
 const jsxProd = fn(21);
 ({ jsx: hasOwnProperty, jsxs: closure_6 } = jsxProd);
 let items = [
-  _modDef13820,
-  _modDef7450,
-  _modDef9626,
-  _modDef12059,
-  _modDef5754,
-  _modDef17448,
-  _modDef17449,
-  _modDef12054,
+  _modDef13580,
+  _modDef7363,
+  _modDef8367,
+  _modDef11698,
+  _modDef5887,
+  _modDef17615,
+  _modDef17616,
+  _modDef11693,
 ];
 let closure_8 = [
   "Launch Probe!",
@@ -132,7 +132,7 @@ let closure_8 = [
   "Unleash Space Vortex",
   "Activate Cloaking Device",
 ];
-const createStyles = fn(5044);
+const createStyles = fn(5151);
 let obj2 = {
   container: { flexDirection: "column", gap: 12, padding: 16 },
   card: { gap: 12 },

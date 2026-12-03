@@ -1,7 +1,7 @@
 // discord_app/modules/voice_panel/native/controls/buttons/VoicePanelConnectButton.tsx
 import nativeDefault from "../../../../../../discord_common/js/packages/tokens/native.tsx";
-import Text_Text from "../../../../../design/components/Text/native/Text.tsx";
 import useAlertStore from "../../../../../design/components/AlertModal/native/useAlertStore.native.tsx";
+import Text_Text from "../../../../../design/components/Text/native/Text.tsx";
 import SelectedChannelActionCreatorsDefault from "../../../../../actions/SelectedChannelActionCreators.tsx";
 import StageChannelModalActionCreators from "../../../../stage_channels/StageChannelModalActionCreators.tsx";
 import VoicePanelSpoilerAlert from "../../../../spoiler_channels/native/VoicePanelSpoilerAlert.tsx";
@@ -19,7 +19,7 @@ const VoicePanelNsfwAlertDefault = VoicePanelNsfwAlert;
 
 require = fn;
 const jsx = fn(21).jsx;
-const createStyles = fn(5044);
+const createStyles = fn(5151);
 let obj2 = {
   connectButton: {
     backgroundColor: nativeDefault.unsafe_rawColors.GREEN_360,

@@ -1,234 +1,207 @@
 // discord_app/modules/conjure/remix/ConjureRemix.tsx
-import _modDef4246 from "../intl/ConjureUntranslated.messages.js";
 import ConjureProjectTypes from "../projects/ConjureProjectTypes.tsx";
 import ConjureActionCreators from "../projects/ConjureActionCreators.tsx";
+import ConjureCreateErrors from "../create/ConjureCreateErrors.tsx";
 import ConjureWorkerTickets from "../connection/ConjureWorkerTickets.tsx";
-import conjureRemixConnection from "conjureRemixConnection.tsx";
 import asyncGeneratorStep from "../../../../_runtime/00005_asyncGeneratorStep.js";
 import GuildStore from "../../../stores/GuildStore.tsx";
 import Dispatcher from "../../../Dispatcher.tsx";
 
 require = fn;
-function startRemix(id, guildId, arg2, arg3) {
+function startRemix(id, guildId, arg2, onReserved) {
+  _require = id;
   ({ name, copy } = arg2);
-  ({ preloadPreview: importDefault, shareTicket, onReserved: dependencyMap } = arg3);
-  GuildStore = undefined;
+  ({ preloadPreview: dependencyMap, shareTicket } = onReserved);
+  onReserved = onReserved.onReserved;
   closure_5 = undefined;
-  closure_6 = undefined;
-  map = undefined;
-  c8 = undefined;
-  c9 = undefined;
-  closure_11 = undefined;
+  closure_12 = undefined;
   let nonce;
-  function accept(comma) {
-    timestampProducer(comma);
-    if (closure_6 == null) {
-      closure_6 = conjureRemixConnection.acceptRemix(c4, comma, copy).catch(() => "rejected");
-      const acceptRemixResult = conjureRemixConnection.acceptRemix(c4, comma, copy);
-    }
-    return closure_6;
-  }
-  closure_14 = async function _open() {
-    if (c3 === 2) {
-      c3 = 3;
-      throw new TypeError("Generator functions may not be called on executing generators");
-    } else if (tmp3 === 3) {
+  closure_15 = async function _open() {
+    const v0 = 0;
+    await value;
+    if (1 === tmp4) {
       if (arg0 === 1) {
+        c3 = 3;
         throw value;
       } else if (arg0 === 2) {
-        const obj2 = { value, done: true };
-        return obj2;
+        c3 = 3;
+        return { value, done: true };
       } else {
-        return { value: "JSON", done: "JSON" };
+        closure_128_0 = value;
+        if (null == closure_128_0) {
+          c3 = 3;
+          return { value: { ok: false, message: closure_129_7, kept: false }, done: true };
+        } else if (true !== closure_128_0.remix_accepted) {
+          dependencyMap = 2;
+          c3 = 1;
+          return {
+            value: (function acceptOnOlderServer(id) {
+              if (closure_8 == null) {
+                const obj2 = c0(10596);
+                let tmp;
+                if (null != closure_1_3) {
+                  const obj = { share_ticket: tmp7 };
+                  tmp = obj;
+                }
+                const obj3 = c0(7722);
+                closure_8 = obj2
+                  .acceptRemix(c0(7722).mintRemixTicket(v0.id, tmp), id, closure_1_1)
+                  .catch(() => "rejected");
+                const acceptRemixResult = obj2.acceptRemix(c0(7722).mintRemixTicket(v0.id, tmp), id, closure_1_1);
+              }
+              return closure_8;
+            })(closure_128_0.id),
+            done: false,
+          };
+        }
       }
+    } else if (2 === tmp4) {
+      if (arg0 === 1) {
+        c3 = 3;
+        throw value;
+      } else if (arg0 === 2) {
+        c3 = 3;
+        return { value, done: true };
+      } else {
+        closure_128_1 = value;
+        if ("unreachable" === closure_128_1) {
+          closure_129_8 = null;
+          closure_129_10 = false;
+          c3 = 3;
+          return { value: { ok: false, message: closure_129_6, kept: true }, done: true };
+        } else if ("rejected" === closure_128_1) {
+          if (closure_129_5 != null) {
+            tmp36();
+          }
+          closure_1_5(closure_128_0.id);
+          v0(dependencyMap[11]);
+          dependencyMap = 3;
+          c3 = 1;
+          return {
+            value: v0(dependencyMap[11])
+              .deleteProject(closure_128_0.id)
+              .catch(() => {}),
+            done: false,
+          };
+        }
+      }
+    } else if (arg0 === 1) {
+      c3 = 3;
+      throw value;
+    } else if (arg0 === 2) {
+      c3 = 3;
+      return { value, done: true };
     } else {
-      try {
-        c3 = 2;
-        if (0 === dependencyMap) {
-          if (arg0 === 1) {
-            c3 = 3;
-            throw value;
-          } else if (arg0 === 2) {
-            c3 = 3;
-            const obj4 = { value, done: true };
-            return obj4;
-          } else {
-            closure_1 = tmp4;
-            const v0 = 0;
-            closure_128_0 = undefined;
-            closure_128_1 = undefined;
-            c8 = true;
-            dependencyMap = 1;
-            c3 = 1;
-            const obj5 = { value, done: false };
-            return obj5;
-          }
-        } else if (1 === tmp4) {
-          if (arg0 === 1) {
-            c3 = 3;
-            throw value;
-          } else if (arg0 === 2) {
-            c3 = 3;
-            const obj6 = { value, done: true };
-            return obj6;
-          } else {
-            closure_128_0 = value;
-            if (null == closure_128_0) {
-              const obj7 = { ok: false, message: closure_129_3, kept: false };
-              c3 = 3;
-              const obj8 = { value: obj7, done: true };
-              return obj8;
-            } else {
-              dependencyMap = 2;
-              c3 = 1;
-              const obj9 = { value: closure_129_10(closure_128_0.id), done: false };
-              return obj9;
-            }
-          }
-        } else if (2 === tmp4) {
-          if (arg0 === 1) {
-            c3 = 3;
-            throw value;
-          } else if (arg0 === 2) {
-            c3 = 3;
-            const obj10 = { value, done: true };
-            return obj10;
-          } else {
-            closure_128_1 = value;
-            if ("unreachable" === closure_128_1) {
-              closure_129_6 = null;
-              closure_129_8 = false;
-              const obj11 = { ok: false, message: closure_129_3, kept: true };
-              c3 = 3;
-            } else if ("rejected" !== closure_128_1) {
-              const obj12 = { ok: true, projectId: closure_128_0.id, guildId: closure_129_11 };
-            }
-            if (closure_129_5 != null) {
-              tmp12();
-            }
-            closure_1_5(closure_128_0.id);
-            const obj3 = v0(dependencyMap[11]);
-            dependencyMap = 3;
-            c3 = 1;
-            const obj13 = {
-              value: v0(dependencyMap[11]).deleteProject(closure_128_0.id).catch(() => {
-
-                      }),
-              done: false
-            };
-            return obj13;
-          }
-        } else if (arg0 === 1) {
-          c3 = 3;
-          throw value;
-        } else if (arg0 === 2) {
-          c3 = 3;
-          const obj = { value, done: true };
-          return obj;
-        } else {
-          { ok: false, message: null, kept: false }[1] = closure_129_3;
-        }
-      } catch (tmp36) {
-        c3 = tmp;
-        throw tmp36;
-      }
+      c3 = 3;
+      return { value: { ok: false, message: closure_129_6, kept: false }, done: true };
     }
+    return { ok: true, projectId: closure_128_0.id, guildId: closure_129_12 };
   };
-  const intl = copy(1112).intl;
-  closure_3 = intl.string(_modDef4246.Cn8H0Y);
-  let tmp3;
-  if (null != shareTicket) {
-    let obj2 = { share_ticket: shareTicket };
-    tmp3 = obj2;
-  }
-  const mintRemixTicketResult = copy(7675).mintRemixTicket(id.id, tmp3);
-  GuildStore = mintRemixTicketResult;
-  mintRemixTicketResult.catch(() => {
-
-  });
-  closure_6 = null;
-  map = null;
-  c8 = false;
-  c9 = false;
-  let tmp5 = null;
+  const intl = require("util").intl;
+  const stringResult = intl.string(copy(4353).Cn8H0Y);
+  c6 = stringResult;
+  map = stringResult;
+  c8 = null;
+  closure_9 = null;
+  c10 = false;
+  c11 = false;
+  let tmp4 = null;
   if (null != guildId) {
-    guild = GuildStore.getGuild(guildId);
-    let tmp8 = null;
+    guild = onReserved.getGuild(guildId);
+    let tmp7 = null;
     if (null != guild) {
-      tmp8 = null;
+      tmp7 = null;
       if (tmpResult.canStartConjureProject(guild, "ConjureRemix")) {
-        tmp8 = guildId;
+        tmp7 = guildId;
       }
-      tmpResult = copy(7603);
+      tmpResult = tmp(7635);
     }
-    tmp5 = tmp8;
+    tmp4 = tmp7;
   }
-  closure_11 = tmp5;
-  let obj = copy(7675);
-  nonce = copy(10072).createNonce();
-  let result = map.set(nonce, (id, ws_ticket) => {
+  closure_12 = tmp4;
+  nonce = require("createNonce").createNonce();
+  let result = map.set(nonce, (projectId, ws_ticket) => {
     map.delete(nonce);
-    closure_7 = id;
-    set.add(id);
-    const result = ConjureWorkerTickets.rememberCreatedProjectTicket(id, ws_ticket);
-    timestampProducer(id);
-    if (closure_6 == null) {
-      const tmp3Result = conjureRemixConnection;
-      closure_6 = conjureRemixConnection.acceptRemix(c4, id, copy).catch(() => "rejected");
-      const acceptRemixResult = conjureRemixConnection.acceptRemix(c4, id, copy);
+    closure_9 = projectId;
+    set.add(projectId);
+    const result = ConjureWorkerTickets.rememberCreatedProjectTicket(projectId, ws_ticket);
+    closure_0 = projectId;
+    Dispatcher.dispatch({ type: "CONJURE_REMIX_STARTING_SET", projectId, starting: true });
+    const timerId = setTimeout(
+      () => copy(572).dispatch({ type: "CONJURE_REMIX_STARTING_SET", projectId: id, starting: false }),
+      30000,
+    );
+    timestampProducer(projectId);
+    if (onReserved != null) {
+      tmp7(projectId, closure_12);
     }
-    if (dependencyMap != null) {
-      tmp9(id, closure_11);
-    }
+    const obj3 = { type: "CONJURE_REMIX_STARTING_SET", projectId, starting: true };
   });
-  const tmpResult3 = copy(10072);
-  let obj3 = { name };
-  if (null != tmp5) {
-    let obj4 = { guild_id: tmp5 };
-    let obj5 = obj4;
+  const tmpResult3 = require("createNonce");
+  let obj = { name };
+  if (null != tmp4) {
+    let obj2 = { guild_id: tmp4 };
+    let obj3 = obj2;
   } else {
-    obj5 = {};
+    obj3 = {};
   }
-  const merged = Object.assign(obj5);
-  obj3.remix_source_project_id = id.id;
-  obj3.remix_share_ticket = shareTicket;
-  obj3.nonce = nonce;
-  const remix = copy(7668).createRemix(obj3);
-  remix.then((id) => {
-    map.delete(nonce);
-    set.delete(id.id);
-    if (null != id.remix_preview) {
-      ConjureActionCreators.applyRemixPreview(id.id, id.remix_preview);
-      if (!c9) {
-        let tmp7;
-        if (importDefault != null) {
-          tmp7 = importDefault(id);
+  const merged = Object.assign(obj3);
+  obj.remix_source_project_id = id.id;
+  obj.remix_share_ticket = shareTicket;
+  obj.remix_copy = copy;
+  obj.nonce = nonce;
+  const remix = require("ConjureActionCreators").createRemix(obj);
+  remix.then(
+    (id) => {
+      map.delete(nonce);
+      set.delete(id.id);
+      if (null != id.remix_preview) {
+        ConjureActionCreators.applyRemixPreview(id.id, id.remix_preview);
+        if (!c11) {
+          let tmp7;
+          if (dependencyMap != null) {
+            tmp7 = dependencyMap(id);
+          }
+          closure_5 = tmp7;
         }
-        closure_5 = tmp7;
       }
-    }
-    id = id.id;
-    timestampProducer(id);
-    if (closure_6 == null) {
-      closure_6 = conjureRemixConnection.acceptRemix(c4, id, copy).catch(() => "rejected");
-      const acceptRemixResult = conjureRemixConnection.acceptRemix(c4, id, copy);
-    }
-    return id;
-  }, () => {
-    map.delete(nonce);
-    if (null != closure_7) {
-      set.delete(closure_7);
-      hasOwnProperty(closure_7);
-    }
-    return null;
-  });
+      if (null == closure_9) {
+        id = id.id;
+        const obj3 = { type: "CONJURE_REMIX_STARTING_SET", projectId: id, starting: true };
+        Dispatcher.dispatch(obj3);
+        const _setTimeout = setTimeout;
+        const timerId = setTimeout(
+          () => copy(572).dispatch({ type: "CONJURE_REMIX_STARTING_SET", projectId: id, starting: false }),
+          30000,
+        );
+      }
+      timestampProducer(id.id);
+      return id;
+    },
+    (reason) => {
+      let tmp3 = reason instanceof ConjureCreateErrors.ConjureCreateError;
+      if (tmp3) {
+        tmp3 = "project_limit" === reason.reason;
+      }
+      if (tmp3) {
+        const conjureCreateErrorMessage = ConjureCreateErrors.getConjureCreateErrorMessage(reason);
+        const tmpResult = ConjureCreateErrors;
+      }
+      map.delete(nonce);
+      if (null != closure_9) {
+        set.delete(closure_9);
+        hasOwnProperty(closure_9);
+      }
+      return null;
+    },
+  );
   return {
     guildId,
     name,
     copy,
     open() {
       const self = this;
-      const apply = closure_14.apply;
+      const apply = closure_15.apply;
       if (typeof apply === "unknown") {
         let applyArgumentsResult = HermesBuiltin.applyArguments(self);
       } else {
@@ -237,12 +210,12 @@ function startRemix(id, guildId, arg2, arg3) {
       return applyArgumentsResult;
     },
     abandon() {
-      let tmp = c8;
-      if (!c8) {
-        tmp = c9;
+      let tmp = c10;
+      if (!c10) {
+        tmp = c11;
       }
       if (!tmp) {
-        c9 = true;
+        c11 = true;
         promise.then((id) => {
           if (closure_1_5 != null) {
             tmp();
@@ -252,10 +225,10 @@ function startRemix(id, guildId, arg2, arg3) {
           }
         });
       }
-    }
+    },
   };
 }
-const ConjureConnectionStore = fn(7694);
+const ConjureConnectionStore = fn(7758);
 ({ closeConnection: hasOwnProperty, ensureConnection: closure_6 } = ConjureConnectionStore);
 let map = new Map();
 const set = new Set();
@@ -273,8 +246,9 @@ export function isValidCopyName(str) {
   return str.trim().length >= ConjureProjectTypes.MIN_PROJECT_NAME_LENGTH;
 }
 export function conjureCopyChangesType(install_scope, id) {
-  return "guild" === install_scope.install_scope !== (null != id);
+  return ("guild" === install_scope.install_scope) !== (null != id);
 }
+export const CONJURE_REMIX_STARTING_MAX_MS = 30000;
 export function isConjureRemixCreating(c1) {
   return set.has(c1);
 }
@@ -421,6 +395,6 @@ export function createConjureRemix(project, arg1, shareTicket) {
         abandonResult = _null.abandon();
       }
       return abandonResult;
-    }
+    },
   };
 }

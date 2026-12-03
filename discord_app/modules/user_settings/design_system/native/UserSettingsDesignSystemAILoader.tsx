@@ -1,6 +1,6 @@
 // discord_app/modules/user_settings/design_system/native/UserSettingsDesignSystemAILoader.tsx
-import Text_Text from "../../../../design/components/Text/native/Text.tsx";
 import Stack_Stack from "../../../../design/components/Stack/native/Stack.native.tsx";
+import Text_Text from "../../../../design/components/Text/native/Text.tsx";
 import Card from "../../../../design/components/Card/native/Card.native.tsx";
 import AILoader from "../../../../design/visual-identities/ai/AILoader/AILoader.native.tsx";
 import noop from "../../../../../_runtime/metro/00019__.js";
@@ -17,7 +17,7 @@ get_ActivityIndicator = fn(17);
 ({ ScrollView: c2, View: c3 } = get_ActivityIndicator);
 const jsxProd = fn(21);
 ({ jsx: closure_4, jsxs: hasOwnProperty } = jsxProd);
-const createStyles = fn(5044);
+const createStyles = fn(5151);
 let closure_6 = createStyles.createStyles({
   container: { padding: 16 },
   row: { flexDirection: "row", alignItems: "center", justifyContent: "space-between" },

@@ -2,10 +2,10 @@
 import nativeDefault from "../../../../discord_common/js/packages/tokens/native.tsx";
 import util from "../../../intl/index.native.tsx";
 import AvatarUtilsDefault from "../../../utils/AvatarUtils.tsx";
-import Text_Text from "../../../design/components/Text/native/Text.tsx";
 import Stack_Stack from "../../../design/components/Stack/native/Stack.native.tsx";
-import Card from "../../../design/components/Card/native/Card.native.tsx";
+import Text_Text from "../../../design/components/Text/native/Text.tsx";
 import GuildIcon from "../../guild/native/GuildIcon.tsx";
+import Card from "../../../design/components/Card/native/Card.native.tsx";
 import noop from "../../../../_runtime/metro/00019__.js";
 
 const GuildIconDefault = GuildIcon;
@@ -14,8 +14,8 @@ require = fn;
 const View = fn(17).View;
 const jsxProd = fn(21);
 ({ jsx: closure_4, jsxs: hasOwnProperty } = jsxProd);
-const XLARGE = fn(7053).GuildIconSizes.XLARGE;
-const createStyles = fn(5044);
+const XLARGE = fn(6609).GuildIconSizes.XLARGE;
+const createStyles = fn(5151);
 const obj2 = {
   card: { padding: nativeDefault.space.PX_16 },
   icon: null,

@@ -4,8 +4,8 @@ import util from "../../../intl/index.native.tsx";
 import native from "../../../design/void/native.tsx";
 import FastImageDefault from "../../../components_native/common/FastImage.tsx";
 import Pressables from "../../../design/void/Pressables/native/Pressables.tsx";
-import _modDef19943 from "../../../../_runtime/metro/19943__.js";
-import _modDef19944 from "../../../../_runtime/metro/19944__.js";
+import AssetChooserGradientImage from "AssetChooserGradientImage.tsx";
+import _modDef20125 from "../../../../_runtime/metro/20125__.js";
 import asyncGeneratorStep from "../../../../_runtime/00005_asyncGeneratorStep.js";
 import noop from "../../../../_runtime/metro/00019__.js";
 
@@ -15,7 +15,7 @@ get_ActivityIndicator = fn(17);
 const UPLOAD_MEDIUM_SIZE = fn(1071).UPLOAD_MEDIUM_SIZE;
 const jsxProd = fn(21);
 ({ jsx: metroImportDefault, jsxs: closure_8, Fragment: closure_9 } = jsxProd);
-const createStyles = fn(5044);
+const createStyles = fn(5151);
 let obj2 = {
   assetWrapper: { width: "100%", alignItems: "center" },
   asset: null,
@@ -161,39 +161,41 @@ prototype["render"] = function render() {
   obj.onPress = this.handleChooseAsset;
   obj.disabled = disabled;
   const obj2 = { style: tmp.asset, children: null };
-  let tmp9Result = source;
-  if (null == source) {
-    tmp9Result = _modDef19943;
+  if (null != source) {
+    const obj3 = { source, style: tmp.assetImage };
+    let tmp5Result = metroImportDefault(FastImageDefault, obj3);
+  } else {
+    const obj4 = { style: tmp.assetImage };
+    tmp5Result = metroImportDefault(AssetChooserGradientImage.AssetChooserGradientImage, obj4);
   }
-  items = [metroImportDefault(FastImageDefault, { source: tmp9Result, style: tmp.assetImage })];
-  let tmp5Result = null;
+  items = [tmp5Result];
+  let tmp5Result3 = null;
   if (!disabled) {
-    const obj4 = { style: tmp.uploadIconWrapper, children: null };
-    const obj5 = { style: tmp.uploadIcon, source: _modDef19944 };
-    obj4.children = metroImportDefault(FastImageDefault, obj5);
-    tmp5Result = metroImportDefault(React4, obj4);
-    const tmp9Result2 = FastImageDefault;
+    const obj5 = { style: tmp.uploadIconWrapper, children: null };
+    const obj6 = { style: tmp.uploadIcon, source: _modDef20125 };
+    obj5.children = metroImportDefault(FastImageDefault, obj6);
+    tmp5Result3 = metroImportDefault(React4, obj5);
   }
-  items[1] = tmp5Result;
+  items[1] = tmp5Result3;
   obj2.children = items;
   obj.children = React5(React4, obj2);
   const children = [metroImportDefault(Pressables.PressableOpacity, obj)];
-  let tmp5Result2 = null;
+  let tmp5Result4 = null;
   if (null != source) {
-    tmp5Result2 = null;
+    tmp5Result4 = null;
     if (!disabled) {
-      const obj6 = { accessibilityRole: "button", onPress: this.handleRemoveAsset, children: null };
-      const obj7 = { style: tmp.remove, children: null };
+      const obj7 = { accessibilityRole: "button", onPress: this.handleRemoveAsset, children: null };
+      const obj8 = { style: tmp.remove, children: null };
       const intl2 = util.intl;
-      obj7.children = intl2.string(util.t.N86XcP);
-      obj6.children = metroImportDefault(native.LegacyText, obj7);
-      tmp5Result2 = metroImportDefault(hasOwnProperty, obj6);
+      obj8.children = intl2.string(util.t.N86XcP);
+      obj7.children = metroImportDefault(native.LegacyText, obj8);
+      tmp5Result4 = metroImportDefault(hasOwnProperty, obj7);
     }
   }
-  children[1] = tmp5Result2;
+  children[1] = tmp5Result4;
   return React5(React6, { children });
 };
-AssetChooser.contextType = fn(5105).ThemeContext;
+AssetChooser.contextType = fn(5212).ThemeContext;
 size = fn(2);
 const result = size.fileFinishedImporting("modules/guild_settings/native/AssetChooser.tsx");
 

@@ -1,7 +1,7 @@
 // discord_app/utils/native/MessagesUtils.tsx
+import MediaPostEmbedUtils from "../../modules/media_channel/MediaPostEmbedUtils.tsx";
 import CodedLink from "../../modules/coded_links/CodedLink.tsx";
 import ExperimentEmbedUtils from "../../modules/experiments/ExperimentEmbedUtils.tsx";
-import MediaPostEmbedUtils from "../../modules/media_channel/MediaPostEmbedUtils.tsx";
 import GuildTemplatesConstants from "../../modules/guild_templates/GuildTemplatesConstants.tsx";
 import GameOrganizationInviteConstants from "../../modules/game_organization_invites/GameOrganizationInviteConstants.tsx";
 import Constants from "../../Constants.tsx";

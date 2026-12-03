@@ -26,7 +26,7 @@ function Emoji(guildEmoji) {
   );
 }
 const jsx = fn(21).jsx;
-const createStyles = fn(5044);
+const createStyles = fn(5151);
 let obj2 = { gridEmojiFastImage: null, gridEmojiText: null, emojiGridRowContainer: null, emojiGridContainer: null };
 let size = { height: 40, width: 40, borderRadius: nativeDefault.radii.sm };
 obj2.gridEmojiFastImage = size;
@@ -51,7 +51,7 @@ export function EmojiGrid(numberToShow) {
     num2 = 5;
   }
   let obj = {};
-  const merged = Object.assign(doNotDisplayEmojiIds(9759).useSharedMessageEmojiStyles());
+  const merged = Object.assign(doNotDisplayEmojiIds(10908).useSharedMessageEmojiStyles());
   const merged1 = Object.assign(closure_4());
   let emojis;
   if (expressionSourceGuild != null) {
@@ -63,14 +63,14 @@ export function EmojiGrid(numberToShow) {
   const substr = emojis.slice(0, num + 1);
   const found = substr.filter((id) => !doNotDisplayEmojiIds.includes(id.id));
   const substr1 = found.slice(0, num);
-  const obj2 = doNotDisplayEmojiIds(9759);
+  const obj2 = doNotDisplayEmojiIds(10908);
   const tmp = doNotDisplayEmojiIds;
-  const arr4 = obj(9775)(substr1, num2);
-  return jsx(tmp(6116).Stack, {
+  const arr4 = obj(10921)(substr1, num2);
+  return jsx(tmp(5669).Stack, {
     spacing: 8,
     align: "center",
     style: obj.emojiGridContainer,
-    children: obj(9775)(substr1, num2).map((arr, index) => {
+    children: obj(10921)(substr1, num2).map((arr, index) => {
       obj = {
         direction: "horizontal",
         spacing: 32,

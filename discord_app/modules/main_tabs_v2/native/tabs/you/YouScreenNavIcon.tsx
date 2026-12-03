@@ -3,8 +3,8 @@ import nativeDefault from "../../../../../../discord_common/js/packages/tokens/n
 import util from "../../../../../intl/index.native.tsx";
 import mergeProps from "../../../../../design/utils/native/mergeProps.native.tsx";
 import Text_Text from "../../../../../design/components/Text/native/Text.tsx";
-import native from "../../../../../design/components/experimental/native.tsx";
 import ClipViewDefault from "../../../../../design/components/Icon/native/ClipView.tsx";
+import native from "../../../../../design/components/experimental/native.tsx";
 import YouScreenNavIconMeasurer from "YouScreenNavIconMeasurer.tsx";
 import noop from "../../../../../../_runtime/metro/00019__.js";
 
@@ -12,12 +12,12 @@ require = fn;
 const View = fn(17).View;
 const jsxProd = fn(21);
 ({ jsx: closure_4, jsxs: hasOwnProperty } = jsxProd);
-const md = fn(14283).ICON_SIZE.md;
+const md = fn(14303).ICON_SIZE.md;
 const padding = (nativeDefault.space.PX_32 - md) / 2;
 const TEXT_DEFAULT = nativeDefault.colors.TEXT_DEFAULT;
-const point = { shape: fn(9421).CutoutShape.Circle, x: md - 8 - 4, y: -4, size: 16 };
+const point = { shape: fn(8726).CutoutShape.Circle, x: md - 8 - 4, y: -4, size: 16 };
 let items = [point];
-const createStyles = fn(5044);
+const createStyles = fn(5151);
 let closure_9 = createStyles.createStyles((width) => {
   const obj = {
     borderRadius: nativeDefault.modules.button.BORDER_RADIUS,

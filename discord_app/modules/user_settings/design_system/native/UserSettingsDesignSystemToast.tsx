@@ -1,13 +1,13 @@
 // discord_app/modules/user_settings/design_system/native/UserSettingsDesignSystemToast.tsx
 import nativeDefault from "../../../../../discord_common/js/packages/tokens/native.tsx";
 import EmojiUtils from "../../../../utils/EmojiUtils.tsx";
+import Stack_Stack from "../../../../design/components/Stack/native/Stack.native.tsx";
 import Text_Text from "../../../../design/components/Text/native/Text.tsx";
 import components_Button_Button from "../../../../design/components/Button/native/Button.native.tsx";
 import ToastActionCreatorsDefault from "../../../toast/native/ToastActionCreators.tsx";
 import toastUtils from "../../../../design/mana/components/Toast/toastUtils.native.tsx";
 import CopyIcon from "../../../../design/components/Icon/native/redesign/generated/CopyIcon.tsx";
 import CircleInformationIcon from "../../../../design/components/Icon/native/redesign/generated/CircleInformationIcon.tsx";
-import Stack_Stack from "../../../../design/components/Stack/native/Stack.native.tsx";
 import Card from "../../../../design/components/Card/native/Card.native.tsx";
 import Toast from "../../../../design/mana/components/Toast/Toast.native.tsx";
 import noop from "../../../../../_runtime/metro/00019__.js";
@@ -89,7 +89,7 @@ const jsxProd = fn(21);
 let c6 = "This is a toast message";
 let c7 = "https://cdn.discordapp.com/embed/avatars/0.png";
 let sum2 = 0;
-const createStyles = fn(5044);
+const createStyles = fn(5151);
 let obj2 = { container: { padding: nativeDefault.space.PX_16 }, previews: { alignItems: "center" } };
 let closure_9 = createStyles.createStyles(obj2);
 let items = [

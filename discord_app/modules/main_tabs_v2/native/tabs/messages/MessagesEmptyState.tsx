@@ -3,8 +3,8 @@ import util from "../../../../../intl/index.native.tsx";
 import discord_common_AnalyticsUtils from "../../../../../../discord_common/js/packages/analytics-utils/AnalyticsUtils.tsx";
 import useNavigation from "../../../../../design/components/Navigator/native/useNavigation.native.tsx";
 import Text_Text from "../../../../../design/components/Text/native/Text.tsx";
-import components_Button_Button from "../../../../../design/components/Button/native/Button.native.tsx";
 import useTrackImpressionDefault from "../../../../app_analytics/useTrackImpression.tsx";
+import components_Button_Button from "../../../../../design/components/Button/native/Button.native.tsx";
 import useIsScreenLandscape from "../../../../screen/useIsScreenLandscape.native.tsx";
 import useYouBarTotalHeight from "../../you_bar/hooks/useYouBarTotalHeight.tsx";
 import ActivitiesTogetherSpotIllustration from "../../../../../design/components/mana-assets/native/generated/ActivitiesTogetherSpotIllustration.native.tsx";
@@ -15,7 +15,7 @@ get_ActivityIndicator = fn(17);
 ({ View: closure_4, ScrollView: hasOwnProperty } = get_ActivityIndicator);
 const jsxProd = fn(21);
 ({ jsx: closure_6, jsxs: metroImportDefault } = jsxProd);
-const createStyles = fn(5044);
+const createStyles = fn(5151);
 let closure_8 = createStyles.createStyles({
   container: { flex: 1, justifyContent: "center" },
   scrollViewContentContainer: { flexGrow: 2 },

@@ -1,6 +1,6 @@
 // discord_app/modules/share/native/showSearchableDestinationListModal.tsx
-import ChatInputUtils from "../../../utils/native/ChatInputUtils.tsx";
 import ModalActionCreatorsDefault from "../../../actions/ModalActionCreators.tsx";
+import ChatInputUtils from "../../../utils/native/ChatInputUtils.tsx";
 import useIsWindowLarge from "../../screen/native/useIsWindowLarge.tsx";
 import size from "../../../../_runtime/metro/00002__.js";
 

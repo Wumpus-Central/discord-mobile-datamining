@@ -58,7 +58,7 @@ function canManageResource(arg0, stateFromStores, canResult1, c0) {
   }
   return tmp;
 }
-const PermissionsConstants = fn(8474);
+const PermissionsConstants = fn(9036);
 ({
   CREATE_GUILD_EVENT_CORE_PERMISSIONS: metroImportDefault,
   CREATE_GUILD_EVENT_STAGE_CHANNEL_PERMISSIONS: closure_8,

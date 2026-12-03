@@ -1,5 +1,6 @@
 // discord_app/modules/embedded_apps/csp/EmbeddedAppCSPActionCreators.tsx
 import HTTPUtils from "../../../../discord_common/js/packages/http-utils/HTTPUtils.tsx";
+import withTraceGrant from "../../frames/timing/withTraceGrant.tsx";
 import asyncGeneratorStep from "../../../../_runtime/00005_asyncGeneratorStep.js";
 
 require = fn;
@@ -37,7 +38,7 @@ let closure_6 = async function _readPolicy(arg0) {
           let body;
           c4 = 2;
           const HTTP = HTTPUtils.HTTP;
-          const obj5 = { url: getEmbeddedAppCSPURL(closure_0), rejectWithError: true };
+          const obj5 = { url: withTraceGrant.withTraceGrant(getEmbeddedAppCSPURL(closure_0)), rejectWithError: true };
           c5 = 3;
           c6 = 1;
           const obj6 = { value: HTTP.get(obj5), done: false };
@@ -50,7 +51,7 @@ let closure_6 = async function _readPolicy(arg0) {
       } else if (2 === tmp8) {
         c4 = 1;
         closure_129_2 = closure_3;
-        closure_130_1(closure_130_2[3]).captureException(closure_129_2);
+        closure_130_1(closure_130_2[4]).captureException(closure_129_2);
         throw closure_129_2;
       } else if (arg0 === 1) {
         c6 = 3;
@@ -64,18 +65,18 @@ let closure_6 = async function _readPolicy(arg0) {
       } else {
         body = value.body;
         const obj8 = { type: "EMBEDDED_APP_CSP_FETCH_SUCCESS", routerOrigin: closure_129_0, policy: body };
-        closure_130_1(closure_130_2[2]).dispatch(obj8);
+        closure_130_1(closure_130_2[3]).dispatch(obj8);
         c4 = 0;
         closure_130_4.delete(closure_129_0);
         c6 = 3;
         return { value: "JSON", done: "JSON" };
       }
-    } catch (tmp46) {
-      closure_3 = tmp46;
+    } catch (tmp42) {
+      closure_3 = tmp42;
       if (tmp5 === c4) {
         c6 = tmp3;
-        throw tmp46;
-      } else if (tmp2 === tmp48) {
+        throw tmp42;
+      } else if (tmp2 === tmp44) {
         c5 = tmp2;
       } else {
         c5 = tmp;

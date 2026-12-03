@@ -3,8 +3,8 @@ import LoggerDefault from "../../debug/Logger.tsx";
 import byteLengthDefault from "../../../../_runtime/00206_byteLength.js";
 import AnalyticsUtilsDefault from "../../../utils/AnalyticsUtils.tsx";
 import PlatformUtils from "../../../utils/PlatformUtils.tsx";
-import HapticUtils from "../../haptics/HapticUtils.native.tsx";
 import BaseConnectionEvent from "../../../../discord_common/js/packages/media-engine/index.tsx";
+import HapticUtils from "../../haptics/HapticUtils.native.tsx";
 import downsampleWaveformDefault from "../downsampleWaveform.tsx";
 import asyncGeneratorStep from "../../../../_runtime/00005_asyncGeneratorStep.js";
 import MediaEngineStore from "../../../stores/MediaEngineStore.tsx";
@@ -267,7 +267,7 @@ let closure_28 = async function _stopAndCacheAudioRecording() {
     }
   }
 };
-const VoiceMessagesUIStore = fn(12967);
+const VoiceMessagesUIStore = fn(12714);
 ({
   addVoiceMessageWave: hasOwnProperty,
   resetVoiceMessageState: closure_6,
@@ -278,7 +278,7 @@ const VoiceMessagesUIStore = fn(12967);
   useVoiceMessagesUIStore: closure_11,
   VoiceMessageRecordingStatus: closure_12,
 } = VoiceMessagesUIStore);
-const VoiceMessageConstants = fn(12968);
+const VoiceMessageConstants = fn(12715);
 ({
   WAVEFORM_WAVE_MAX_VALUE: map1,
   VOICE_RECORDING_MIN_DB: closure_14,
@@ -306,10 +306,10 @@ let closure_21 = apply.throttle((arg0) => {
 const size = fn(2);
 let result = size.fileFinishedImporting("modules/voice_messages/native/VoiceMessageUtils.tsx");
 
-export function generateBase64EncodedWaveform(items) {
-  let arr = items;
-  if (items.length > closure_1_16) {
-    arr = downsampleWaveformDefault(items, tmp);
+export function generateBase64EncodedWaveform(arg0) {
+  let arr = arg0;
+  if (arg0.length > closure_1_16) {
+    arr = downsampleWaveformDefault(arg0, tmp);
   }
   const mapped = arr.map((item) => Math.min(item, closure_1_13));
   const uint8Array = new Uint8Array(mapped);

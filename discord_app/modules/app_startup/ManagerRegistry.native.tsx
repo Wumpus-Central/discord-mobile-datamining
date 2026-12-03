@@ -67,6 +67,7 @@ const obj = {
   CommunicationDisabledManager: null,
   ConjureBackgroundFramesManager: null,
   ConjureProjectReconnectManager: null,
+  ConjureProjectRemovalManager: null,
   ConjureTurnNotificationManager: null,
   ContactSyncLifecycleManager: null,
   CustomStatusManager: null,
@@ -297,6 +298,12 @@ obj.ConjureProjectReconnectManager = {
   actions: ["POST_CONNECTION_OPEN"],
   inlineRequire() {
     return require("ConjureProjectReconnectManager").default;
+  },
+};
+obj.ConjureProjectRemovalManager = {
+  actions: ["CONJURE_PROJECT_UPDATE"],
+  inlineRequire() {
+    return require("ConjureProjectRemovalManager").default;
   },
 };
 obj.ConjureTurnNotificationManager = {
@@ -945,6 +952,7 @@ obj.FavoriteManager = {
     "LOGOUT",
     "THREAD_MEMBERS_UPDATE",
     "THREAD_MEMBER_UPDATE",
+    "THREAD_UPDATE",
   ],
   inlineRequire() {
     return require("FavoriteManager").default;

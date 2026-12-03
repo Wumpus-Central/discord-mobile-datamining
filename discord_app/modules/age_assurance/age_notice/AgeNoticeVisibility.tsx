@@ -1,7 +1,7 @@
 // discord_app/modules/age_assurance/age_notice/AgeNoticeVisibility.tsx
 import Server from "../../../flow/Server.tsx";
-import RegionalFeatureConfigUtils from "../../regional_feature_config/RegionalFeatureConfigUtils.tsx";
 import AgeGatedFeature from "../../../../discord_common/js/shared/shared-constants/AgeGatedFeature.tsx";
+import RegionalFeatureConfigUtils from "../../regional_feature_config/RegionalFeatureConfigUtils.tsx";
 import UserStore from "../../../stores/UserStore.tsx";
 
 require = fn;

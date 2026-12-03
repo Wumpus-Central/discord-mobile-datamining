@@ -4,8 +4,8 @@ import util from "../../../../intl/index.native.tsx";
 import ActionSheetActionCreatorsDefault from "../../../action_sheet/native/ActionSheetActionCreators.tsx";
 import Text_Text from "../../../../design/components/Text/native/Text.tsx";
 import Search_SearchBar from "../../../../design/components/Search/native/SearchBar.native.tsx";
-import openEmojiPickerActionSheet from "../openEmojiPickerActionSheet.tsx";
 import EmojiPickerUtils from "../../EmojiPickerUtils.tsx";
+import openEmojiPickerActionSheet from "../openEmojiPickerActionSheet.tsx";
 import DoubleTapReminderToast from "../../../double_tap_to_react/native/DoubleTapReminderToast.tsx";
 import BurstReactionToggleDefault from "../../../reactions/native/BurstReactionToggle.tsx";
 import _slicedToArray from "../../../../../_runtime/metro/00032__.js";
@@ -14,13 +14,13 @@ import UserStore from "../../../../stores/UserStore.tsx";
 
 require = fn;
 const View = fn(17).View;
-const EmojiPickerSource = fn(9541).EmojiPickerSource;
+const EmojiPickerSource = fn(10864).EmojiPickerSource;
 const EXPRESSION_FOOTER_HEIGHT = fn(1071).EXPRESSION_FOOTER_HEIGHT;
 const EmojiIntention = fn(1391).EmojiIntention;
 const jsxProd = fn(21);
 ({ jsx: closure_10, jsxs: closure_11 } = jsxProd);
 const EmojiPickerActionSheet = "EmojiPickerActionSheet";
-const createStyles = fn(5044);
+const createStyles = fn(5151);
 let obj2 = {
   header: { flexDirection: "column" },
   searchContainer: { display: "flex", flexDirection: "row", marginBottom: -nativeDefault.space.PX_16 },

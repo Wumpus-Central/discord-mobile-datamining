@@ -3,7 +3,7 @@ import CollectiblesShopConstants from "../../collectibles/CollectiblesShopConsta
 import util from "../../../intl/index.native.tsx";
 import BillingError from "../../../errors/BillingError.tsx";
 import OrderConstraintUtils from "../../payments/OrderConstraintUtils.tsx";
-import OrderActionCreators from "../../payments/OrderActionCreators.tsx";
+import payments_OrderActionCreators from "../../payments/OrderActionCreators.tsx";
 import Constants from "../../../Constants.tsx";
 import size from "../../../../_runtime/metro/00002__.js";
 
@@ -52,38 +52,51 @@ export function getOrbCheckoutDisclaimerMessage(skuId) {
   items = [intl.format(util.t["5qdUrO"], obj), " ", stringResult];
   return items;
 }
-export function getOrbConstraintMessage(result) {
+export function getOrbConstraintMessage(reason_code) {
   const intl = util.intl;
-  return OrderConstraintUtils.getOrderConstraintMessage(result, intl.string(util.t.fqJZ11));
+  return OrderConstraintUtils.getOrderConstraintMessage(reason_code, intl.string(util.t.fqJZ11));
 }
-export function resolveOrbCheckoutErrorMessage(orbRedemptionError, result) {
+export function resolveOrbCheckoutErrorMessage(orbRedemptionError, reason_code) {
   if (null == orbRedemptionError) {
     return null;
   } else if (orbRedemptionError.code === BillingError.ErrorCodes.BILLING_PURCHASE_BLOCKED_BY_RESTRICTION) {
-    let message = orbRedemptionError.message;
+    return orbRedemptionError.message;
   } else {
-    if (orbRedemptionError instanceof OrderActionCreators.OrderSigningFailedWithConstraintsError) {
-      if (null != result) {
+    if (orbRedemptionError instanceof payments_OrderActionCreators.OrderSigningFailedWithConstraintsError) {
+      let tmp = reason_code;
+      if (reason_code == null) {
+        let prop = orbRedemptionError.order.unsatisfied_constraints;
+        if (prop == null) {
+          prop = [];
+        }
+        const found = prop.find((reason_code) => !OrderConstraintUtils.isOrderDriftReasonCode(reason_code.reason_code));
+        reason_code = null;
+        if (null != found) {
+          reason_code = found.reason_code;
+        }
+        tmp = reason_code;
+      }
+      if (null != tmp) {
         const intl6 = util.intl;
-        message = OrderConstraintUtils.getOrderConstraintMessage(result, intl6.string(util.t.fqJZ11));
-        const tmpResult = OrderConstraintUtils;
+        return OrderConstraintUtils.getOrderConstraintMessage(tmp, intl6.string(util.t.fqJZ11));
       }
     }
-    if (orbRedemptionError instanceof OrderActionCreators.OrderProcessingPendingError) {
+    if (orbRedemptionError instanceof payments_OrderActionCreators.OrderProcessingPendingError) {
       const intl5 = util.intl;
-      message = intl5.string(util.t["2BmwgV"]);
+      let stringResult = intl5.string(util.t["2BmwgV"]);
     } else if (orbRedemptionError.code === BillingError.ErrorCodes.VIRTUAL_CURRENCY_INSUFFICIENT_BALANCE) {
       const intl4 = util.intl;
-      message = intl4.string(util.t.keFvXM);
+      stringResult = intl4.string(util.t.keFvXM);
     } else if (orbRedemptionError.code === BillingError.ErrorCodes.ALREADY_PURCHASED) {
       const intl3 = util.intl;
-      message = intl3.string(util.t.m371Mx);
+      stringResult = intl3.string(util.t.m371Mx);
     } else if (orbRedemptionError.code === BillingError.ErrorCodes.BILLING_ORDER_NOT_SIGNABLE) {
       const intl2 = util.intl;
-      message = intl2.string(util.t.ZHgEG7);
+      stringResult = intl2.string(util.t.ZHgEG7);
     } else {
       const intl = util.intl;
-      message = intl.string(util.t.fqJZ11);
+      stringResult = intl.string(util.t.fqJZ11);
     }
+    return stringResult;
   }
 }

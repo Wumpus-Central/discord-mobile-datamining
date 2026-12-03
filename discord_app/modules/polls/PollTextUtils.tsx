@@ -10,6 +10,11 @@ export function getPollPlainText(questionText) {
   markup_MarkupParser.walkAst(parsePollToASTResult, (type) => {
     if ("timestamp" === type.type) {
       type.content = type.formatted;
+    } else {
+      if (tmp) {
+        type.content = type.surrogate;
+      }
+      tmp = "emoji" === type.type && typeof type.surrogate === "string";
     }
   });
   return markup_MarkupParser.astToString(parsePollToASTResult);

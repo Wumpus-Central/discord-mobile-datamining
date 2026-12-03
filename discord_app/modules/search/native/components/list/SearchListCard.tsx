@@ -5,9 +5,9 @@ import native from "../../../../../design/void/native.tsx";
 import UserUtilsDefault from "../../../../../utils/UserUtils.tsx";
 import Text_Text from "../../../../../design/components/Text/native/Text.tsx";
 import useChannelNameDefault from "../../../../channel/useChannelName.tsx";
-import Card from "../../../../../design/components/Card/native/Card.native.tsx";
 import utils_ChannelUtils from "../../../../../utils/native/ChannelUtils.tsx";
 import ForumIcon from "../../../../../design/components/Icon/native/redesign/generated/ForumIcon.tsx";
+import Card from "../../../../../design/components/Card/native/Card.native.tsx";
 import GroupDMAvatarDefault from "../../../../group_dm/native/GroupDMAvatar.tsx";
 import noop from "../../../../../../_runtime/metro/00019__.js";
 
@@ -103,7 +103,7 @@ class SearchListGuildChannel {
 const View = fn(17).View;
 const jsxProd = fn(21);
 ({ jsx: hasOwnProperty, jsxs: closure_6 } = jsxProd);
-const createStyles = fn(5044);
+const createStyles = fn(5151);
 let obj2 = {
   channelName: { flexShrink: 1, marginStart: 4 },
   channelIcon: { color: nativeDefault.colors.INTERACTIVE_TEXT_DEFAULT },

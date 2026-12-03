@@ -1,8 +1,9 @@
 // discord_app/modules/user_profile/maybeFetchUserProfile.tsx
+import utils_FunctionUtils from "../../../discord_common/js/shared/utils/FunctionUtils.tsx";
+import ConnectionsUtils from "../connections/ConnectionsUtils.tsx";
 import UserActionCreators from "../../actions/UserActionCreators.tsx";
 import CollectiblesActionCreators from "../collectibles/CollectiblesActionCreators.tsx";
 import useAvatarColor from "../avatar/useAvatarColor.tsx";
-import ConnectionsUtils from "../connections/ConnectionsUtils.tsx";
 import preloadUserBannerImageDefault from "preloadUserBannerImage.tsx";
 import ChannelStore from "../../stores/ChannelStore.tsx";
 import GuildMemberStore from "../../stores/GuildMemberStore.tsx";
@@ -153,7 +154,9 @@ export default function maybeFetchUserProfile(id, guildIconURL, arg2) {
     if (tmp18) {
       resolved = profile;
       if (!flag3) {
+        utils_FunctionUtils.ignoreErrors(profile);
         resolved = Promise.resolve();
+        const tmp41Result = utils_FunctionUtils;
       }
     }
     return resolved;

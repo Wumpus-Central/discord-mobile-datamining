@@ -6,14 +6,14 @@ import util from "../../../../intl/index.native.tsx";
 import PlatformUtils from "../../../../utils/PlatformUtils.tsx";
 import DateUtils from "../../../../utils/DateUtils.tsx";
 import MediaFormatTesters from "../../MediaFormatTesters.tsx";
-import EmbedUtils from "../../../../utils/EmbedUtils.tsx";
 import AgeVerificationUtils from "../../../age_assurance/AgeVerificationUtils.tsx";
+import EmbedUtils from "../../../../utils/EmbedUtils.tsx";
+import renderer_EmbedUtils from "EmbedUtils.tsx";
+import MarkupParsers from "MarkupParsers.tsx";
 import ObscuredMediaUtils from "../../../explicit_media_redaction/ObscuredMediaUtils.tsx";
 import ExplicitMediaRedactionModels from "../../../explicit_media_redaction/ExplicitMediaRedactionModels.tsx";
-import renderer_EmbedUtils from "EmbedUtils.tsx";
-import RowGeneratorUtilsDefault from "RowGeneratorUtils.tsx";
 import sanitizeMediaDimension from "sanitizeMediaDimension.tsx";
-import MarkupParsers from "MarkupParsers.tsx";
+import RowGeneratorUtilsDefault from "RowGeneratorUtils.tsx";
 import utils from "../../../interaction_components/content_inventory_entry/utils.tsx";
 import isConjureProjectLinkEmbedDefault from "../../../conjure/share/isConjureProjectLinkEmbed.tsx";
 import NativeChatCapabilities from "../../../chat/native/NativeChatCapabilities.tsx";
@@ -42,7 +42,7 @@ export default function transformEmbeds(arg0) {
     transformComponents: closure_13,
   } = arg0);
   function renderEmbedMedia(image) {
-    ({ proxyURL, width, height } = image);
+    ({ proxyURL, width, height, srcIsAnimated } = image);
     const obj = {};
     const merged = Object.assign(image);
     obj.width = sanitizeMediaDimension.sanitizeMediaDimension(width);
@@ -50,13 +50,13 @@ export default function transformEmbeds(arg0) {
     let imageSrc = proxyURL;
     if (null != proxyURL) {
       const obj4 = RowGeneratorUtilsDefault;
-      imageSrc = obj4.getImageSrc(proxyURL, width, height, !closure_1_1);
+      imageSrc = obj4.getImageSrc(proxyURL, width, height, !closure_1_1, srcIsAnimated);
     }
     obj.proxyURL = imageSrc;
     if (proxyURL == null) {
       proxyURL = image.url;
     }
-    obj.url = RowGeneratorUtilsDefault.getImageSrc(proxyURL, width, height, !closure_1_1);
+    obj.url = RowGeneratorUtilsDefault.getImageSrc(proxyURL, width, height, !closure_1_1, srcIsAnimated);
     return obj;
   }
   return embeds.flatMap((type) => {
@@ -94,7 +94,7 @@ export default function transformEmbeds(arg0) {
                         tmp8 = null;
                         if (null != type.thumbnail) {
                           const thumbnail = type.thumbnail;
-                          ({ proxyURL, width, height } = thumbnail);
+                          ({ proxyURL, width, height, srcIsAnimated } = thumbnail);
                           let obj2 = {};
                           let merged = Object.assign(thumbnail);
                           obj2.width = sanitizeMediaDimension.sanitizeMediaDimension(width);
@@ -102,24 +102,24 @@ export default function transformEmbeds(arg0) {
                           obj2.height = sanitizeMediaDimension.sanitizeMediaDimension(height);
                           let imageSrc = proxyURL;
                           if (null != proxyURL) {
-                            const obj4Result = obj4(8849);
-                            imageSrc = obj4Result.getImageSrc(proxyURL, width, height, !closure_1_1);
+                            const obj4Result = obj4(8560);
+                            imageSrc = obj4Result.getImageSrc(proxyURL, width, height, !closure_1_1, srcIsAnimated);
                           }
                           obj2.proxyURL = imageSrc;
-                          const obj4Result3 = obj4(8849);
+                          const obj4Result3 = obj4(8560);
                           if (proxyURL == null) {
                             proxyURL = thumbnail.url;
                           }
-                          obj2.url = obj4Result3.getImageSrc(proxyURL, width, height, !closure_1_1);
+                          obj2.url = obj4Result3.getImageSrc(proxyURL, width, height, !closure_1_1, srcIsAnimated);
                           tmp8 = obj2;
                           const tmp3Result18 = sanitizeMediaDimension;
                         }
                       }
-                      let tmp23 = null;
+                      let tmp25 = null;
                       if (closure_1_4) {
-                        tmp23 = null;
+                        tmp25 = null;
                         if (null != type.image) {
-                          tmp23 = renderEmbedMedia(type.image);
+                          tmp25 = renderEmbedMedia(type.image);
                         }
                       }
                       if (closure_1_4) {
@@ -127,9 +127,9 @@ export default function transformEmbeds(arg0) {
                           const images = type.images;
                           let mapped = images.map(renderEmbedMedia);
                         }
-                        let tmp29 = tmp8;
+                        let tmp31 = tmp8;
                         if (null != tmp8) {
-                          tmp29 = tmp8;
+                          tmp31 = tmp8;
                           if (null != type.video) {
                             let isWebviewVideoResult =
                               type.type === MessageEmbedTypes.VIDEO ||
@@ -137,75 +137,75 @@ export default function transformEmbeds(arg0) {
                               type.type === MessageEmbedTypes.ARTICLE;
                             if (type.type !== MessageEmbedTypes.GIFV) {
                               if (isWebviewVideoResult) {
-                                let tmp41 = tmp32;
-                                if (!tmp40) {
+                                let tmp43 = tmp34;
+                                if (!tmp42) {
                                   let obj3 = {};
-                                  const merged1 = Object.assign(tmp32);
+                                  const merged1 = Object.assign(tmp34);
                                   ({ proxyURL: proxyURL3, url: url2 } = type.video);
-                                  let tmp45 = url2;
+                                  let tmp47 = url2;
                                   if (null != proxyURL3) {
-                                    tmp45 = url2;
+                                    tmp47 = url2;
                                     if ("" !== proxyURL3) {
-                                      tmp45 = proxyURL3;
+                                      tmp47 = proxyURL3;
                                     }
                                   }
-                                  obj3.gifvUrlForPortal = tmp45;
-                                  tmp41 = obj3;
+                                  obj3.gifvUrlForPortal = tmp47;
+                                  tmp43 = obj3;
                                 }
                                 ({ proxyURL: proxyURL4, url: url3 } = type.video);
-                                let tmp46 = url3;
+                                let tmp48 = url3;
                                 if (null != proxyURL4) {
-                                  tmp46 = url3;
+                                  tmp48 = url3;
                                   if ("" !== proxyURL4) {
-                                    tmp46 = proxyURL4;
+                                    tmp48 = proxyURL4;
                                   }
                                 }
-                                tmp29 = tmp41;
-                                if (tmp3Result19.isWebPlayerVideoUrl(tmp46)) {
+                                tmp31 = tmp43;
+                                if (tmp3Result19.isWebPlayerVideoUrl(tmp48)) {
                                   const obj5 = {};
-                                  const merged2 = Object.assign(tmp41);
+                                  const merged2 = Object.assign(tmp43);
                                   obj5.inlinePlaybackDisabled = true;
-                                  tmp29 = obj5;
+                                  tmp31 = obj5;
                                 }
                                 tmp3Result19 = MediaFormatTesters;
-                                tmp40 = type.type !== MessageEmbedTypes.GIFV || closure_1_1;
+                                tmp42 = type.type !== MessageEmbedTypes.GIFV || closure_1_1;
                               }
                               if (isWebviewVideoResult) {
                                 isWebviewVideoResult = renderer_EmbedUtils.isWebviewVideo(type);
                                 const tmp3Result20 = renderer_EmbedUtils;
                               }
-                              tmp32 = tmp8;
+                              tmp34 = tmp8;
                               if (isWebviewVideoResult) {
                                 const obj6 = {};
                                 const merged3 = Object.assign(tmp8);
                                 obj6.showPlayButton = true;
-                                tmp32 = obj6;
+                                tmp34 = obj6;
                               }
                             }
                             const obj7 = {};
                             const merged4 = Object.assign(tmp8);
                             obj7.gifv = type.type === MessageEmbedTypes.GIFV;
                             ({ proxyURL: proxyURL2, url } = type.video);
-                            let tmp39 = url;
+                            let tmp41 = url;
                             if (null != proxyURL2) {
-                              tmp39 = url;
+                              tmp41 = url;
                               if ("" !== proxyURL2) {
-                                tmp39 = proxyURL2;
+                                tmp41 = proxyURL2;
                               }
                             }
-                            obj7.videoUrl = tmp39;
-                            tmp32 = obj7;
+                            obj7.videoUrl = tmp41;
+                            tmp34 = obj7;
                           }
                         }
-                        let tmp51 = tmp29;
-                        if (tmp50) {
+                        let tmp53 = tmp31;
+                        if (tmp52) {
                           const obj8 = {};
-                          const merged5 = Object.assign(tmp29);
+                          const merged5 = Object.assign(tmp31);
                           const intl = util.intl;
                           obj8.role = intl.string(util.t.OBp3V3);
                           const intl2 = util.intl;
                           obj8.hint = intl2.string(util.t.IPzNKE);
-                          tmp51 = obj8;
+                          tmp53 = obj8;
                         }
                         embedBorderLeftColor = embedBorderLeftColor.embedBorderLeftColor;
                         if (null != type.color) {
@@ -250,8 +250,8 @@ export default function transformEmbeds(arg0) {
                             const mapped1 = fields.map((rawName) => {
                               let result = null;
                               if (null != rawName.rawName) {
-                                result = channelId(14425).parseEmbedTitleMarkup(rawName.rawName, channelId);
-                                const obj = channelId(14425);
+                                result = channelId(8457).parseEmbedTitleMarkup(rawName.rawName, channelId);
+                                const obj = channelId(8457);
                               }
                               let result1 = null;
                               if (null != rawName.rawValue) {
@@ -264,8 +264,8 @@ export default function transformEmbeds(arg0) {
                                   showListsAndHeaders,
                                   showMaskedLinks,
                                 };
-                                result1 = channelId(14425).parseEmbedDescriptionMarkup(obj3);
-                                const obj2 = channelId(14425);
+                                result1 = channelId(8457).parseEmbedDescriptionMarkup(obj3);
+                                const obj2 = channelId(8457);
                               }
                               const obj4 = {};
                               const merged = Object.assign(rawName);
@@ -292,17 +292,17 @@ export default function transformEmbeds(arg0) {
                                 if ("" !== type.footer.iconProxyURL) {
                                   let iconURL = type.footer.iconProxyURL;
                                 }
-                                let tmp64 = obj10;
+                                let tmp66 = obj10;
                                 if (null != iconURL) {
-                                  const obj4Result4 = obj4(8849);
+                                  const obj4Result4 = obj4(8560);
                                   obj10.iconURL = obj4Result4.getImageSrc(iconURL, 16, 16, !closure_1_1);
-                                  tmp64 = obj10;
+                                  tmp66 = obj10;
                                 }
                               }
                               iconURL = type.footer.iconURL;
                             } else if (null != calendarFormatResult) {
                               const obj11 = { content: calendarFormatResult, text: "" };
-                              tmp64 = obj11;
+                              tmp66 = obj11;
                             }
                             if (null == type.author) {
                               if (type.type !== MessageEmbedTypes.COMPONENTS) {
@@ -321,14 +321,14 @@ export default function transformEmbeds(arg0) {
                                   isMediaScanPendingResult = ObscuredMediaUtils.isMediaScanPending(obj13, closure_1_9);
                                   const tmp3Result25 = ObscuredMediaUtils;
                                 }
-                                let isVerifiedTeenResult = tmp86;
+                                let isVerifiedTeenResult = tmp88;
                                 if (mediaObscuredReasonFromBitmask.length > 0) {
                                   isVerifiedTeenResult = AgeVerificationUtils.isVerifiedTeen();
                                   const tmp3Result26 = AgeVerificationUtils;
                                 }
-                                let tmp88 = type.type === MessageEmbedTypes.AUDIO;
-                                if (tmp88) {
-                                  tmp88 = !NativeChatCapabilities.nativeChatSupportsAudioEmbeds();
+                                let tmp90 = type.type === MessageEmbedTypes.AUDIO;
+                                if (tmp90) {
+                                  tmp90 = !NativeChatCapabilities.nativeChatSupportsAudioEmbeds();
                                   const tmp3Result27 = NativeChatCapabilities;
                                 }
                                 let str9 = type.id;
@@ -366,7 +366,7 @@ export default function transformEmbeds(arg0) {
                                   referenceId: null,
                                   backgroundColor: null,
                                 };
-                                if (tmp88) {
+                                if (tmp90) {
                                   const RICH = MessageEmbedTypes.RICH;
                                 }
                                 obj14.type = RICH;
@@ -389,11 +389,11 @@ export default function transformEmbeds(arg0) {
                                   str10 = intl5.string(util.t.MRdR7z);
                                 }
                                 obj14.obscureAwaitingScan = str10;
-                                let tmp91 = tmp86;
+                                let tmp93 = tmp88;
                                 if (mediaObscuredReasonFromBitmask.length > 0) {
-                                  tmp91 = closure_1_12;
+                                  tmp93 = closure_1_12;
                                 }
-                                obj14.verifyAge = tmp91;
+                                obj14.verifyAge = tmp93;
                                 obj14.obscureHideControls = isVerifiedTeenResult;
                                 obj14.obscureIsOpaque = mediaObscuredReasonFromBitmask.length > 0;
                                 const provider = type.provider;
@@ -405,16 +405,16 @@ export default function transformEmbeds(arg0) {
                                 obj14.url = url4;
                                 obj14.rawDescription = type.rawDescription;
                                 obj14.description = rawDescription;
-                                obj14.thumbnail = tmp51;
-                                obj14.image = tmp23;
+                                obj14.thumbnail = tmp53;
+                                obj14.image = tmp25;
                                 obj14.images = mapped;
                                 obj14.fields = mapped1;
-                                obj14.components = tmp78;
-                                obj14.footer = tmp64;
+                                obj14.components = tmp80;
+                                obj14.footer = tmp66;
                                 const video = type.video;
                                 obj14.video = video;
                                 let audio;
-                                if (!tmp88) {
+                                if (!tmp90) {
                                   audio = type.audio;
                                 }
                                 obj14.audio = audio;
@@ -423,7 +423,7 @@ export default function transformEmbeds(arg0) {
                                   embedProviderColor: obj32.providerColor,
                                   embedHeaderTextColor: obj32.headerTextColor,
                                   embedBodyTextColor: obj32.bodyTextColor,
-                                } = tmp55);
+                                } = tmp57);
                                 const referenceId = type.referenceId;
                                 obj14.referenceId = referenceId;
                                 obj14.backgroundColor = backgroundColor;
@@ -450,7 +450,7 @@ export default function transformEmbeds(arg0) {
                                 if (null != iconURL2) {
                                   const obj15 = {};
                                   const merged7 = Object.assign(type.author);
-                                  obj4 = obj4(8849);
+                                  obj4 = obj4(8560);
                                   obj15.iconURL = obj4.getImageSrc(iconURL2, 16, 16, !closure_1_1);
                                   let author = obj15;
                                 } else {
@@ -463,23 +463,23 @@ export default function transformEmbeds(arg0) {
                           rawTitle = type.rawTitle;
                         }
                         parseEmbedTitleMarkup = MarkupParsers.parseEmbedTitleMarkup;
-                        tmp50 = null != tmp29 && type.type === MessageEmbedTypes.GIFV;
-                        tmp55 = embedBorderLeftColor;
+                        tmp52 = null != tmp31 && type.type === MessageEmbedTypes.GIFV;
+                        tmp57 = embedBorderLeftColor;
                       }
-                      let tmp25 = null == tmp23;
-                      if (!tmp25) {
-                        tmp25 = !PlatformUtils.isIOS();
+                      let tmp27 = null == tmp25;
+                      if (!tmp27) {
+                        tmp27 = !PlatformUtils.isIOS();
                         const tmp3Result28 = PlatformUtils;
                       }
-                      let tmp26 = !tmp25;
-                      if (!tmp25) {
-                        tmp26 = null == type.thumbnail;
+                      let tmp28 = !tmp27;
+                      if (!tmp27) {
+                        tmp28 = null == type.thumbnail;
                       }
                       mapped = null;
-                      if (tmp26) {
+                      if (tmp28) {
                         mapped = null;
-                        if (null != tmp23) {
-                          items = [tmp23];
+                        if (null != tmp25) {
+                          items = [tmp25];
                           mapped = items;
                         }
                       }

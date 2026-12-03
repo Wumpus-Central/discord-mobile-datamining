@@ -1,10 +1,10 @@
 // discord_app/modules/video_calls/native/components/CameraPreview.tsx
 import useSafeAreaInsetsDefault from "../../../safe_area/useSafeAreaInsets.native.tsx";
-import _modDef1655 from "../../../../../_runtime/metro/01655__.js";
-import _mod1708 from "../../../../../_runtime/metro/01708__.js";
-import LegacyBaseButton from "../../../../../_runtime/05304_LegacyBaseButton.js";
-import NavigatorConstants from "../../../../design/components/Navigator/native/NavigatorConstants.native.tsx";
+import _modDef1656 from "../../../../../_runtime/metro/01656__.js";
+import _mod1709 from "../../../../../_runtime/metro/01709__.js";
 import usePreviousDefault from "../../../../hooks/usePrevious.tsx";
+import NavigatorConstants from "../../../../design/components/Navigator/native/NavigatorConstants.native.tsx";
+import LegacyBaseButton from "../../../../../_runtime/06923_LegacyBaseButton.js";
 import useIsActivityFocusedDefault from "../../../activities/useIsActivityFocused.tsx";
 import usePipPositionDefault from "usePipPosition.tsx";
 import PictureInPicture from "PictureInPicture.tsx";
@@ -127,9 +127,9 @@ function CameraPreview(arg0) {
   CameraPreviewTsx2.__closure = items5;
   CameraPreviewTsx2.__workletHash = 12303259660253;
   CameraPreviewTsx2.__initData = tmp24;
-  const animatedStyle = require("../../../../../_runtime/metro/01655__.js").useAnimatedStyle(CameraPreviewTsx2);
+  const animatedStyle = require("../../../../../_runtime/metro/01656__.js").useAnimatedStyle(CameraPreviewTsx2);
   const ref = noop.useRef(null);
-  const tmpResult = require("../../../../../_runtime/metro/01655__.js");
+  const tmpResult = require("../../../../../_runtime/metro/01656__.js");
   [tmp32, c13] = noop.useState(null);
   if (constants3.HIDE_PIP === tmp32) {
     const obj7 = { text: null, onClick: null };
@@ -145,7 +145,7 @@ function CameraPreview(arg0) {
     const obj8 = { text: null, onClick: null };
     const intl = tmp(1112).intl;
     obj8.text = intl.string(tmp(1112).t["1fRDnT"]);
-    obj8.onClick = tmp(10046).openIgnoreThermalStateAlert;
+    obj8.onClick = tmp(9856).openIgnoreThermalStateAlert;
     const items7 = [obj8];
     items8 = items7;
   } else {
@@ -158,7 +158,7 @@ function CameraPreview(arg0) {
     const obj9 = { gesture: tmp34, children: null };
     const obj10 = { style: closure_5.absoluteFill };
     obj9.children = closure_21(closure_6, obj10);
-    tmp37 = closure_21(tmp(5304).GestureDetector, obj9);
+    tmp37 = closure_21(tmp(6923).GestureDetector, obj9);
   }
   const items9 = [tmp37];
   const obj11 = { style: closure_5.absoluteFill, pointerEvents: "box-none", children: null };
@@ -202,16 +202,16 @@ function CameraPreview(arg0) {
     str = "landscape";
   }
   const obj16 = { children: null };
-  obj11.children = closure_21(_modDef1655.View, obj12, str);
+  obj11.children = closure_21(_modDef1656.View, obj12, str);
   items9[1] = closure_21(tmp42, obj11);
   obj16.children = items9;
   return closure_23(closure_22, obj16);
 }
 get_ActivityIndicator = fn(17);
 ({ StyleSheet: hasOwnProperty, View: closure_6 } = get_ActivityIndicator);
-let closure_9 = fn(9091).useBestActiveChatInputContainerHeight;
-const useChannelCallStore = fn(10010).useChannelCallStore;
-const ChannelCallConstants = fn(10011);
+let closure_9 = fn(9832).useBestActiveChatInputContainerHeight;
+const useChannelCallStore = fn(9813).useChannelCallStore;
+const ChannelCallConstants = fn(9814);
 ({
   VoiceChatDrawerState: closure_14,
   VOICE_CALL_OVERLAY_HORIZONTAL_MARGIN: closure_15,
@@ -219,7 +219,7 @@ const ChannelCallConstants = fn(10011);
   VoiceCallOverlayType: closure_17,
 } = ChannelCallConstants);
 const ApplicationStreamStates = fn(1071).ApplicationStreamStates;
-const CallConstants = fn(5694);
+const CallConstants = fn(5359);
 ({ ParticipantTypes: closure_19, isStreamParticipant: closure_20 } = CallConstants);
 const jsxProd = fn(21);
 ({ jsx: closure_21, Fragment: closure_22, jsxs: closure_23 } = jsxProd);
@@ -246,7 +246,7 @@ export default function CameraPreviewContainer(channel) {
   }
   closure_3 = undefined;
   let id;
-  const tmp3 = flag(10013)(channel);
+  const tmp3 = flag(9816)(channel);
   dependencyMap = tmp3;
   items = [ChannelRTCStore, AuthenticationStore, ApplicationStreamingStore];
   const stateFromStores = channel(504).useStateFromStores(items, () => {
@@ -312,11 +312,11 @@ export default function CameraPreviewContainer(channel) {
     tmp12 = stateFromStores1;
   }
   const obj3 = channel(504);
-  const isStreamFocused = channel(10255).useIsStreamFocused(channel.id);
-  const tmp4Result = channel(10255);
-  const isViewingActivity = channel(10031).useIsViewingActivity({ channelId: channel.id });
+  const isStreamFocused = channel(14062).useIsStreamFocused(channel.id);
+  const tmp4Result = channel(14062);
+  const isViewingActivity = channel(9840).useIsViewingActivity({ channelId: channel.id });
   const obj4 = { channelId: channel.id };
-  const tmp4Result7 = channel(10031);
+  const tmp4Result7 = channel(9840);
   const items2 = [ChannelRTCStore, AuthenticationStore];
   const stateFromStores2 = channel(504).useStateFromStores(items2, () => {
     id = AuthenticationStore.getId();
@@ -369,7 +369,7 @@ export default function CameraPreviewContainer(channel) {
   const items3 = [AuthenticationStore, ChannelRTCStore];
   id = channel.id;
   const stateFromStores3 = channel(504).useStateFromStores(items3, () => {
-    const tmp2 = set(user);
+    const tmp2 = dependencyMap(user);
     let type;
     if (user != null) {
       type = user.type;
@@ -430,7 +430,7 @@ export default function CameraPreviewContainer(channel) {
   const stateFromStores5 = channel(504).useStateFromStores(items5, () =>
     ChannelRTCStore.getSelectedParticipant(channel.id),
   );
-  const tmp19 = flag(10028)(channel.id);
+  const tmp19 = flag(9837)(channel.id);
   let tmp20 = null;
   if (null != tmp19) {
     tmp20 = null;
@@ -473,7 +473,7 @@ export default function CameraPreviewContainer(channel) {
   if (flag2) {
     flag2 = flag;
   }
-  flag(10256)(channel);
+  flag(14063)(channel);
   if (tmp9) {
     if (!stateFromStores6) {
       let tmp25 = null;

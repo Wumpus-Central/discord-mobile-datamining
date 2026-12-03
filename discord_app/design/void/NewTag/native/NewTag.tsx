@@ -1,8 +1,8 @@
 // discord_app/design/void/NewTag/native/NewTag.tsx
 import nativeDefault from "../../../../../discord_common/js/packages/tokens/native.tsx";
 import util from "../../../../intl/index.native.tsx";
-import LinearGradientDefault from "../../../../../_runtime/05599_LinearGradient.js";
 import Text_Text from "../../../components/Text/native/Text.tsx";
+import LinearGradientDefault from "../../../../../_runtime/05697_LinearGradient.js";
 import noop from "../../../../../_runtime/metro/00019__.js";
 
 require = fn;
@@ -10,7 +10,7 @@ get_ActivityIndicator = fn(17);
 ({ View: c3, Platform } = get_ActivityIndicator);
 const HorizontalGradient = fn(1071).HorizontalGradient;
 const jsx = fn(21).jsx;
-const createStyles = fn(5044);
+const createStyles = fn(5151);
 let obj2 = {
   tagContainer: {
     height: "auto",

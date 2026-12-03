@@ -2,13 +2,13 @@
 import nativeDefault from "../../../../../../../discord_common/js/packages/tokens/native.tsx";
 import util from "../../../../../../intl/index.native.tsx";
 import PlatformUtils from "../../../../../../utils/PlatformUtils.tsx";
-import Text_Text from "../../../../../../design/components/Text/native/Text.tsx";
-import ApplicationCommandTypes from "../../../../../application_commands/ApplicationCommandTypes.tsx";
 import AppAnalyticsUtils from "../../../../../app_analytics/AppAnalyticsUtils.tsx";
+import Text_Text from "../../../../../../design/components/Text/native/Text.tsx";
 import TableRow from "../../../../../../design/components/TableRow/native/TableRow.native.tsx";
 import ApplicationCommandUtils from "../../../../../application_commands/ApplicationCommandUtils.tsx";
-import AppLauncherUtils from "../../../../utils/AppLauncherUtils.tsx";
+import ApplicationCommandTypes from "../../../../../application_commands/ApplicationCommandTypes.tsx";
 import AppLauncherContext from "../../../AppLauncherContext.tsx";
+import AppLauncherUtils from "../../../../utils/AppLauncherUtils.tsx";
 import AppLauncherNativeUtils from "../../../AppLauncherNativeUtils.tsx";
 import usePlaceholderSize from "../../../hooks/usePlaceholderSize.tsx";
 import CommandRowButtonDefault from "../../../base_components/CommandRowButton.tsx";
@@ -204,18 +204,18 @@ class CommandRow {
   }
 }
 const View = fn(17).View;
-const ApplicationCommandIndexStore = fn(10049);
+const ApplicationCommandIndexStore = fn(9859);
 ({ useContextIndexState: metroImportDefault, useUserIndexState: closure_8 } = ApplicationCommandIndexStore);
-const AppLauncherNativeConstants = fn(1501);
+const AppLauncherNativeConstants = fn(1502);
 const DEFAULT_CONTENT_PADDING = AppLauncherNativeConstants.DEFAULT_CONTENT_PADDING;
 const useAppLauncherNavigation = AppLauncherNativeConstants.useAppLauncherNavigation;
 const AnalyticEvents = fn(1071).AnalyticEvents;
-let closure_12 = fn(7074).DISCOVERY_COMMANDS_QUERY_LIMIT;
+let closure_12 = fn(6631).DISCOVERY_COMMANDS_QUERY_LIMIT;
 const jsxProd = fn(21);
 ({ jsx: map1, jsxs: closure_14, Fragment: closure_15 } = jsxProd);
-const createStyles = fn(5044);
+const createStyles = fn(5151);
 let obj2 = {
-  headerSpacer: { height: fn(13099).EXPANDED_HEADER_HEIGHT - fn(13099).SHEET_HANDLE_CONTAINER_HEIGHT },
+  headerSpacer: { height: fn(12851).EXPANDED_HEADER_HEIGHT - fn(12851).SHEET_HANDLE_CONTAINER_HEIGHT },
   list: { paddingHorizontal: DEFAULT_CONTENT_PADDING },
   commandsHeaderContainer: {
     flexDirection: "row",
@@ -233,7 +233,7 @@ let obj2 = {
   loadingTextPlaceholderSmall: null,
   noCommandsTextContainer: null,
 };
-let obj3 = { height: fn(13099).EXPANDED_HEADER_HEIGHT - fn(13099).SHEET_HANDLE_CONTAINER_HEIGHT };
+let obj3 = { height: fn(12851).EXPANDED_HEADER_HEIGHT - fn(12851).SHEET_HANDLE_CONTAINER_HEIGHT };
 obj2.viewContainerStyle = { borderRadius: nativeDefault.radii.lg };
 let obj4 = { borderRadius: nativeDefault.radii.lg };
 obj2.mainContainerStyle = {

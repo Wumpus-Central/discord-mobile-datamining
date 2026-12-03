@@ -8,8 +8,8 @@ require = fn;
 const size = fn(2);
 const result = size.fileFinishedImporting("modules/conjure/preview/releaseConjurePreviewFrame.tsx");
 
-export default function releaseConjurePreviewFrame(arg0) {
-  const conjureBuilderPreviewFrames = conjurePreviewSurface.getConjureBuilderPreviewFrames(arg0);
+export default function releaseConjurePreviewFrame(prop) {
+  const conjureBuilderPreviewFrames = conjurePreviewSurface.getConjureBuilderPreviewFrames(prop);
   for (const item10013 of conjureBuilderPreviewFrames) {
     if (!frameRunsInBackgroundDefault(item10013, UnsyncedUserSettingsStore)) {
       let obj2 = leaveFrame;

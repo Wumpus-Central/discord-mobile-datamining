@@ -18,24 +18,28 @@ let closure_11 = async function _fetchDefaultSoundsFromApi2() {
   });
   if (1 === tmp7) {
     c3 = 0;
-    closure_128_1 = closure_2;
+    closure_128_3 = dependencyMap;
     closure_129_1(closure_129_2[7]).dispatch({ type: "SOUNDBOARD_FETCH_DEFAULT_SOUNDS_FAILURE" });
     closure_129_1(closure_129_2[7]);
     const result = closure_129_0(closure_129_2[8]).captureOrIgnoreApiError(
-      new closure_129_1(closure_129_2[9])(closure_128_1),
+      new closure_129_1(closure_129_2[9])(closure_128_3),
     );
     c5 = 3;
     closure_129_0(closure_129_2[8]);
-    new closure_129_1(closure_129_2[9])(closure_128_1);
+    new closure_129_1(closure_129_2[9])(closure_128_3);
   } else if (arg0 === 1) {
     c5 = 3;
     throw value;
   } else if (arg0 !== 2) {
-    const default_sounds = value.body.default_sounds;
-    closure_128_0 = default_sounds.map((item) => closure_1_0(closure_1_2[6]).soundboardSoundFromAPI(item, closure_1_5));
+    const body = value.body;
+    const default_sounds = body.default_sounds;
+    closure_128_1 = default_sounds.map((item) => closure_1_0(6648).soundboardSoundFromAPI(item, closure_1_5));
+    const premium_sounds = body.premium_sounds;
+    closure_128_2 = premium_sounds.map((item) => closure_1_0(6648).soundboardSoundFromAPI(item, closure_1_5));
     closure_129_1(closure_129_2[7]).dispatch({
       type: "SOUNDBOARD_FETCH_DEFAULT_SOUNDS_SUCCESS",
-      soundboardSounds: closure_128_0,
+      soundboardSounds: closure_128_1,
+      premiumSounds: closure_128_2,
     });
     c3 = 0;
     closure_129_1(closure_129_2[7]);
@@ -450,7 +454,7 @@ let closure_18 = async function _fetchSoundGuildData(arg0) {
     }
   }
 };
-const DEFAULT_SOUND_GUILD_ID = fn(6926).DEFAULT_SOUND_GUILD_ID;
+const DEFAULT_SOUND_GUILD_ID = fn(6646).DEFAULT_SOUND_GUILD_ID;
 const Constants = fn(1071);
 ({ Endpoints: closure_6, AnalyticEvents: metroImportDefault } = Constants);
 const UserSettingsConstants = fn(1081);

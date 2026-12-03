@@ -1,7 +1,7 @@
 // discord_app/modules/guild_settings/integrations/native/GuildSettingsModalIntegrationPermissionList.tsx
 import nativeDefault from "../../../../../discord_common/js/packages/tokens/native.tsx";
-import Text_Text from "../../../../design/components/Text/native/Text.tsx";
 import Stack_Stack from "../../../../design/components/Stack/native/Stack.native.tsx";
+import Text_Text from "../../../../design/components/Text/native/Text.tsx";
 import TableRowGroup from "../../../../design/components/TableRow/native/TableRowGroup.native.tsx";
 import getGuildPermissionNameDefault from "../../../permissions/getGuildPermissionName.tsx";
 import PermissionSpecUtilsDefault from "../../../../utils/PermissionSpecUtils.tsx";
@@ -61,7 +61,7 @@ class PermissionItems {
 }
 const jsxProd = fn(21);
 ({ jsx: closure_4, jsxs: hasOwnProperty } = jsxProd);
-const createStyles = fn(5044);
+const createStyles = fn(5151);
 const timestampProducer = createStyles.createStyles({ permissionName: { flexShrink: 1 } });
 const size = fn(2);
 const result = size.fileFinishedImporting(

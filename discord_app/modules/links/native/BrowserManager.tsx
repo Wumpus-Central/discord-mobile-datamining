@@ -67,9 +67,6 @@ if (PlatformUtils.isAndroid()) {
   importDefaultResult = NativeBrowserManagerModuleIOSDefault;
 }
 const hasOwnProperty = importDefaultResult;
-function getBrowserManagerIsChromeInstalled() {
-  return closure_6.getState().isChromeInstalled;
-}
 function getBrowserManagerSelectedBrowser() {
   return closure_6.getState().selectedBrowser;
 }
@@ -84,10 +81,6 @@ let c7 = null;
 const size = fn(2);
 let result = size.fileFinishedImporting("modules/links/native/BrowserManager.tsx");
 
-export function useBrowserManagerIsChromeInstalled() {
-  return closure_6((isChromeInstalled) => isChromeInstalled.isChromeInstalled);
-}
-export { getBrowserManagerIsChromeInstalled };
 export function useBrowserManagerSupportsInAppBrowser() {
   return closure_6((supportsInAppBrowser) => supportsInAppBrowser.supportsInAppBrowser);
 }
@@ -110,77 +103,72 @@ export function subscribeToIsInAppBrowserOpen(arg0) {
   });
 }
 export function browserManagerOpenUrl(href) {
-  let selectedBrowser = CHROME;
-  if (CHROME === undefined) {
+  let selectedBrowser = EXTERNAL;
+  if (EXTERNAL === undefined) {
     selectedBrowser = state.getState().selectedBrowser;
   }
-  if (selectedBrowser !== ConstantsIOS.WebBrowserType.SAFARI) {
-    if (selectedBrowser !== ConstantsIOS.WebBrowserType.CHROME) {
-      if (selectedBrowser === ConstantsIOS.WebBrowserType.IN_APP) {
-        PlatformUtils2;
-      }
-      if (ConstantsIOS.WebBrowserType.IN_APP === selectedBrowser) {
-        return importDefaultResult.openInAppURL(href).then((result) => {
-          if (false !== result) {
-            state.setState({ isInAppBrowserOpen: true });
-            if (_null != null) {
-              obj4.remove();
-            }
-            _null = null;
-            if (obj.isIOS()) {
-              _null = NativeBrowserManagerModuleIOSDefault.onSafariViewControllerDidFinish(() => {
-                state.setState({ isInAppBrowserOpen: false });
-                if (_null != null) {
-                  _null.remove();
-                }
-                _null = null;
-              });
-            } else {
-              if (tmp2Result.isAndroid()) {
-                _null = AppState.addEventListener("change", (event) => {
-                  let isInAppBrowserOpen = "active" === event;
-                  if (isInAppBrowserOpen) {
-                    isInAppBrowserOpen = state.getState().isInAppBrowserOpen;
-                  }
-                  if (isInAppBrowserOpen) {
-                    state.setState({ isInAppBrowserOpen: false });
-                    if (c7 != null) {
-                      obj.remove();
-                    }
-                    c7 = null;
-                    obj = c7;
-                  }
-                });
-              }
-              tmp2Result = PlatformUtils2;
-            }
-            obj = PlatformUtils2;
-            obj4 = _null;
+  let openExternalURL = dependencyMap;
+  if (selectedBrowser !== ConstantsIOS.WebBrowserType.EXTERNAL) {
+    PlatformUtils2;
+    if (selectedBrowser === ConstantsIOS.WebBrowserType.IN_APP) {
+      let nextPromise = importDefaultResult.openInAppURL(href).then((result) => {
+        if (false !== result) {
+          state.setState({ isInAppBrowserOpen: true });
+          if (_null != null) {
+            obj4.remove();
           }
-        });
-      } else if (ConstantsIOS.WebBrowserType.CHROME === selectedBrowser) {
-        if (tmp2Result3.isAndroid()) {
-          let openInChromeURLResult = NativeBrowserManagerModuleDefault.openInChromeURL(href);
-          const tmp6Result = NativeBrowserManagerModuleDefault;
-        } else {
-          openInChromeURLResult = NativeBrowserManagerModuleIOSDefault.openInChromeURL(href, true);
-          const tmp6Result2 = NativeBrowserManagerModuleIOSDefault;
+          _null = null;
+          if (obj.isIOS()) {
+            _null = NativeBrowserManagerModuleIOSDefault.onSafariViewControllerDidFinish(() => {
+              state.setState({ isInAppBrowserOpen: false });
+              if (_null != null) {
+                _null.remove();
+              }
+              _null = null;
+            });
+          } else {
+            if (tmp2Result.isAndroid()) {
+              _null = AppState.addEventListener("change", (event) => {
+                let isInAppBrowserOpen = "active" === event;
+                if (isInAppBrowserOpen) {
+                  isInAppBrowserOpen = state.getState().isInAppBrowserOpen;
+                }
+                if (isInAppBrowserOpen) {
+                  state.setState({ isInAppBrowserOpen: false });
+                  if (c7 != null) {
+                    obj.remove();
+                  }
+                  c7 = null;
+                  obj = c7;
+                }
+              });
+            }
+            tmp2Result = PlatformUtils2;
+          }
+          obj = PlatformUtils2;
+          obj4 = _null;
         }
-        return openInChromeURLResult;
-      } else {
-        return GlobalUtils.assertNever(selectedBrowser);
-      }
+      });
+      const openInAppURLResult = importDefaultResult.openInAppURL(href);
+    } else {
+      nextPromise = GlobalUtils.assertNever(selectedBrowser);
+      const tmp2Result3 = GlobalUtils;
     }
+    return nextPromise;
   }
-  LinkingDefault.performURLNavigation(href);
-  return Promise.resolve();
+  if (!tmp2Result4.isAndroid()) {
+    LinkingDefault.performURLNavigation(href);
+    let resolved = Promise.resolve();
+  }
+  tmp2Result4 = PlatformUtils2;
+  openExternalURL = NativeBrowserManagerModuleDefault.openExternalURL;
+  resolved = openExternalURL(href);
 }
 export function browserManagerSelectBrowser(selectedBrowser) {
   if (obj.isAndroid()) {
     const obj3 = {};
-    obj3[ConstantsIOS.WebBrowserType.SAFARI] = NativeBrowserManagerModule.BrowserType.SAFARI;
+    obj3[ConstantsIOS.WebBrowserType.EXTERNAL] = NativeBrowserManagerModule.BrowserType.EXTERNAL;
     obj3[ConstantsIOS.WebBrowserType.IN_APP] = NativeBrowserManagerModule.BrowserType.IN_APP;
-    obj3[ConstantsIOS.WebBrowserType.CHROME] = NativeBrowserManagerModule.BrowserType.CHROME;
     if (null != obj3[selectedBrowser]) {
       const browser = NativeBrowserManagerModuleDefault.selectBrowser(tmp5);
     }

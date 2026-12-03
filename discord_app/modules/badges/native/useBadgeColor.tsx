@@ -8,7 +8,7 @@ import noop from "../../../../_runtime/metro/00019__.js";
 const require = fn;
 const NEUTRAL_35 = nativeDefault.unsafe_rawColors.NEUTRAL_35;
 let closure_7 = new privDefault({ max: 50 });
-const promiseDeduper = new fn(5164).PromiseDeduper();
+const promiseDeduper = new fn(5271).PromiseDeduper();
 const size = fn(2);
 let result = size.fileFinishedImporting("modules/badges/native/useBadgeColor.tsx");
 
@@ -56,9 +56,9 @@ export function useBadgeColor(rasterUrl) {
                   uri,
                   asyncGeneratorStep(async () => {
                     closure_3 = tmp2;
-                    const tmp14 = value(13862);
+                    const tmp14 = value(13746);
                     const pickBadgeColor = tmp14.pickBadgeColor;
-                    await pickBadgeColor(2025).getDominantColors({ uri });
+                    await pickBadgeColor(2026).getDominantColors({ uri });
                     const tmp8 = pickBadgeColor(value);
                     value = tmp8;
                     if (tmp8 == null) {

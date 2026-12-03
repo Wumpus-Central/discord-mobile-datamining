@@ -10,7 +10,7 @@ const View = fn(17).View;
 const constants = fn(1071).PriceSetAssignmentPurchaseTypes;
 const jsxProd = fn(21);
 ({ jsx: closure_6, jsxs: metroImportDefault } = jsxProd);
-const createStyles = fn(5044);
+const createStyles = fn(5151);
 const obj2 = {
   container: {
     flexDirection: "row",
@@ -53,9 +53,9 @@ export default function SocialLayerStorefrontGiftProductDetails(sku) {
   sku = sku.sku;
   let getOrFetchApplication;
   const tmp = closure_8();
-  getOrFetchApplication = getOrFetchApplication(7516).useGetOrFetchApplication(sku.applicationId);
-  let obj = getOrFetchApplication(7516);
-  const userPrice = getOrFetchApplication(11659).useFormattedSKUPrice({
+  getOrFetchApplication = getOrFetchApplication(7572).useGetOrFetchApplication(sku.applicationId);
+  let obj = getOrFetchApplication(7572);
+  const userPrice = getOrFetchApplication(10330).useFormattedSKUPrice({
     sku,
     priceSetAssignmentPurchaseType: constants.GIFT,
   }).userPrice;
@@ -82,20 +82,20 @@ export default function SocialLayerStorefrontGiftProductDetails(sku) {
     }
     const items2 = [tmp8Result];
     const obj8 = { variant: "body-sm/medium", color: "text-muted", children: getOrFetchApplication.name };
-    items2[1] = closure_6(tmp2(5635).Text, obj8);
+    items2[1] = closure_6(tmp2(5670).Text, obj8);
     obj6.children = items2;
     tmp6Result = closure_7(View, obj6);
   }
   const items3 = [
     tmp6Result,
-    closure_6(getOrFetchApplication(5635).Text, { variant: "body-md/semibold", children: sku.name }),
+    closure_6(getOrFetchApplication(5670).Text, { variant: "body-md/semibold", children: sku.name }),
   ];
   obj5.children = items3;
   items1[1] = closure_7(View, obj5);
   let tmp8Result2 = null != userPrice;
   if (tmp8Result2) {
     const obj10 = { variant: "body-md/semibold", children: userPrice };
-    tmp8Result2 = closure_6(tmp2(5635).Text, obj10);
+    tmp8Result2 = closure_6(tmp2(5670).Text, obj10);
   }
   items1[2] = tmp8Result2;
   obj4.children = items1;

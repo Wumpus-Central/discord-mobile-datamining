@@ -4,11 +4,11 @@ import nativeDefault from "../../../../discord_common/js/packages/tokens/native.
 import util from "../../../intl/index.native.tsx";
 import native from "../../../design/void/native.tsx";
 import AvatarUtilsDefault from "../../../utils/AvatarUtils.tsx";
-import asyncRequireImpl from "../../../../_runtime/02121_asyncRequireImpl.js";
+import asyncRequireImpl from "../../../../_runtime/02122_asyncRequireImpl.js";
 import Text_Text from "../../../design/components/Text/native/Text.tsx";
-import isForwardMessageDefault from "../../forwarding/isForwardMessage.tsx";
 import transitionToChannel from "../../routing/transitionToChannel.tsx";
 import ModalActionCreatorsDefault from "../../../actions/ModalActionCreators.tsx";
+import isForwardMessageDefault from "../../forwarding/isForwardMessage.tsx";
 import GuildIcon from "../../guild/native/GuildIcon.tsx";
 import EmojiDefault from "../../emojis/native/Emoji.tsx";
 import GroupDMAvatarDefault from "../../group_dm/native/GroupDMAvatar.tsx";
@@ -80,9 +80,9 @@ function ReactionNotificationBodyWrapper(arg0) {
   dependencyMap = tmp3;
   const tmp4 = closure_13();
   noop = tmp4;
-  const AnimateEmoji = message(4869).AnimateEmoji;
+  const AnimateEmoji = message(4976).AnimateEmoji;
   const setting = AnimateEmoji.useSetting();
-  const previewableMedia = message(10660).usePreviewableMedia(message);
+  const previewableMedia = message(10728).usePreviewableMedia(message);
   items = [setting, reaction, , ,];
   ({ imageEmoji: arr[2], textEmoji: arr[3], italic: arr[4] } = tmp4);
   const emojiHook = noop.useCallback(() => {
@@ -223,9 +223,9 @@ function ReactionNotificationBodyWrapper(arg0) {
     return { text, secondaryText: null };
   }, items1);
   ({ secondaryText, text } = memo);
-  let obj = message(10660);
-  const hasPreviewableMedia = message(10628).useHasPreviewableMedia(message);
-  let obj2 = message(10628);
+  let obj = message(10728);
+  const hasPreviewableMedia = message(10688).useHasPreviewableMedia(message);
+  let obj2 = message(10688);
   if (hasPreviewableMedia) {
     message = obj3.useGetInitialMessagePreview({ message });
   }
@@ -252,7 +252,7 @@ function ReactionNotificationBodyWrapper(arg0) {
     let obj9 = { text, secondaryText, hasMessageContent: tmp3, messagePreview: message };
     return closure_10(ReactionNotificationBody, obj9);
   }
-  obj3 = message(10666);
+  obj3 = message(10734);
 }
 function ReactorNotificationIcon(notification) {
   ({ user, guild, channel } = notification.notification);
@@ -279,7 +279,7 @@ function ReactorNotificationIcon(notification) {
   tmp = closure_13();
 }
 const View = fn(17).View;
-const InAppNotificationConstants = fn(10629);
+const InAppNotificationConstants = fn(10689);
 ({ IN_APP_NOTIFICATION_MAX_HEIGHT: closure_6, NOTIFICATION_PREVIEW_LINE_CLAMP: metroImportDefault } =
   InAppNotificationConstants);
 const Constants = fn(1071);
@@ -287,7 +287,7 @@ const Constants = fn(1071);
 const Fonts = fn(1082).Fonts;
 const jsxProd = fn(21);
 ({ jsx: closure_10, Fragment: closure_11, jsxs: closure_12 } = jsxProd);
-const createStyles = fn(5044);
+const createStyles = fn(5151);
 let obj2 = {
   newContainerRoleDot: { paddingRight: 4, paddingTop: 0 },
   container: { flexDirection: "column" },
@@ -434,7 +434,7 @@ export default function ReactionNotification(notification) {
   const callback1 = obj2.useCallback(
     () =>
       ModalActionCreatorsDefault.pushLazy(
-        asyncRequireImpl(10668, dependencyMap.paths),
+        asyncRequireImpl(10736, dependencyMap.paths),
         { channelId: id },
         "in-app-notification-settings-modal",
       ),

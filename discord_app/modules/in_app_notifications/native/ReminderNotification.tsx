@@ -2,8 +2,8 @@
 import nativeDefault from "../../../../discord_common/js/packages/tokens/native.tsx";
 import native from "../../../design/void/native.tsx";
 import AnalyticsUtilsDefault from "../../../utils/AnalyticsUtils.tsx";
-import ClockIcon from "../../../design/components/Icon/native/redesign/generated/ClockIcon.tsx";
 import ModalActionCreatorsDefault from "../../../actions/ModalActionCreators.tsx";
+import ClockIcon from "../../../design/components/Icon/native/redesign/generated/ClockIcon.tsx";
 import MessagePreviewTextDefault from "MessagePreviewText.tsx";
 import MessageNotificationHeaderDefault from "MessageNotificationHeader.tsx";
 import MediaPreviewRightAccessory from "MediaPreviewRightAccessory.tsx";
@@ -35,15 +35,15 @@ function NotificationBody(channel) {
   const items1 = [ChannelStore];
   const stateFromStores1 = channel(504).useStateFromStores(items1, () => ChannelStore.getChannel(channel.parent_id));
   const obj2 = channel(504);
-  const hasPreviewableMedia = channel(10628).useHasPreviewableMedia(message);
+  const hasPreviewableMedia = channel(10688).useHasPreviewableMedia(message);
   const tmp6 = channel.type === channel(1092).ChannelTypes.DM;
   let num = 1;
   if (tmp6) {
     num = closure_8;
   }
-  obj3 = channel(10628);
+  obj3 = channel(10688);
   let tmp10 = null;
-  const messagePreviewTextVariant = channel(10628).getMessagePreviewTextVariant();
+  const messagePreviewTextVariant = channel(10688).getMessagePreviewTextVariant();
   if (!tmp6) {
     const obj4 = { channel, parentChannel: stateFromStores1, guild: stateFromStores, author: null };
     tmp10 = closure_10(MessageNotificationHeaderDefault, obj4);
@@ -55,12 +55,12 @@ function NotificationBody(channel) {
         channel,
         message,
         color: "text-default",
-        layout: tmp(5705).ChannelListLayoutTypes.COZY,
+        layout: tmp(8996).ChannelListLayoutTypes.COZY,
         variant: messagePreviewTextVariant,
         muted: false,
         lineClamp: num,
       };
-      let tmp14 = closure_10(tmp(10640).ChannelRowPreview, obj5);
+      let tmp14 = closure_10(tmp(10708).ChannelRowPreview, obj5);
     }
     const obj6 = { children: null };
     items2[1] = tmp14;
@@ -69,10 +69,10 @@ function NotificationBody(channel) {
   }
   tmp14 = closure_10(MessagePreviewTextDefault, { message, lineClamp: num, showMessageAuthor: true, maxHeight });
   const obj7 = { message, lineClamp: num, showMessageAuthor: true, maxHeight };
-  const tmpResult = channel(10628);
+  const tmpResult = channel(10688);
 }
 const View = fn(17).View;
-const InAppNotificationConstants = fn(10629);
+const InAppNotificationConstants = fn(10689);
 ({
   IN_APP_NOTIFICATION_MAX_HEIGHT: metroImportDefault,
   NOTIFICATION_PREVIEW_LINE_CLAMP: closure_8,
@@ -81,7 +81,7 @@ const InAppNotificationConstants = fn(10629);
 const AnalyticEvents = fn(1071).AnalyticEvents;
 const jsxProd = fn(21);
 ({ jsx: closure_10, jsxs: closure_11, Fragment: closure_12 } = jsxProd);
-const createStyles = fn(5044);
+const createStyles = fn(5151);
 let closure_13 = createStyles.createStyles({
   cutoutIconContainer: { position: "absolute", right: 0, bottom: 0 },
   avatarContainer: { position: "relative" },
@@ -117,7 +117,7 @@ export default noop.memo(function ReminderNotification(notification) {
   }, []);
   let obj = { user: notification.author, guildId: channel.guild_id };
   const tmp2 = closure_10(NotificationAvatar, { user: notification.author, guildId: channel.guild_id });
-  handleDismissNotification = notification(10667).useInAppNotificationContext().handleDismissNotification;
+  handleDismissNotification = notification(10735).useInAppNotificationContext().handleDismissNotification;
   items = [handleDismissNotification, notification];
   const callback = noop.useCallback(() => {
     handleDismissNotification("click");
@@ -130,8 +130,8 @@ export default noop.memo(function ReminderNotification(notification) {
       notification_type: "IN_APP",
     });
   }, items);
-  let obj2 = notification(10667);
-  return closure_10(notification(10677).NotificationPressable, {
+  let obj2 = notification(10735);
+  return closure_10(notification(10745).NotificationPressable, {
     icon: tmp2,
     header: memo,
     onPress: callback,

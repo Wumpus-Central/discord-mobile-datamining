@@ -1,13 +1,13 @@
 // discord_app/modules/guild_boosting/native/GuildBoostingGuildList.tsx
 import initialize from "../../../../discord_common/js/packages/flux/index.tsx";
 import nativeDefault from "../../../../discord_common/js/packages/tokens/native.tsx";
-import useThemeDefault from "../../../hooks/useTheme.tsx";
 import FastImageDefault from "../../../components_native/common/FastImage.tsx";
+import useThemeDefault from "../../../hooks/useTheme.tsx";
 import GuildIconDefault from "../../guild/native/GuildIcon.tsx";
 import UserSettingsModalActionCreatorsDefault from "../../../actions/UserSettingsModalActionCreators.tsx";
-import transitionToGuild from "../../routing/transitionToGuild.native.tsx";
 import useGuildPowerupsBoostCountDefault from "../../premium/powerups/hooks/useGuildPowerupsBoostCount.tsx";
-import _modDef10857 from "../../../../_runtime/metro/10857__.js";
+import transitionToGuild from "../../routing/transitionToGuild.native.tsx";
+import _modDef10993 from "../../../../_runtime/metro/10993__.js";
 import TouchableHitBoxDefault from "../../../design/void/TouchableHitBox/native/TouchableHitBox.tsx";
 import BoostedGuildTierProgressCircleDefault from "../../premium/native/BoostedGuildTierProgressCircle.tsx";
 import noop from "../../../../_runtime/metro/00019__.js";
@@ -39,23 +39,23 @@ function GuildBoostingGuildListItem(guildId) {
     };
     const obj3 = { guild: stateFromStores, size: null, style: null, selected: false };
     const tmp2Result = TouchableHitBoxDefault;
-    obj3.size = tmp5(7053).GuildIconSizes.LARGE;
+    obj3.size = tmp5(6609).GuildIconSizes.LARGE;
     obj3.style = tmp.guildIcon;
     const items1 = [closure_7(GuildIconDefault, obj3), ,];
     const obj4 = { style: tmp.guildCardDescription, children: null };
     const obj5 = { variant: "body-md/semibold", children: stateFromStores.name };
-    const items2 = [closure_7(tmp5(5635).Text, obj5)];
+    const items2 = [closure_7(tmp5(5670).Text, obj5)];
     const obj6 = { style: tmp.subscriptionInfo, children: null };
     const obj7 = { source: null, style: null, resizeMode: "contain", resizeMethod: "resize" };
     const tmp2Result3 = GuildIconDefault;
-    obj7.source = _modDef10857;
+    obj7.source = _modDef10993;
     obj7.style = tmp.premiumGuildImage;
     const items3 = [closure_7(FastImageDefault, obj7)];
     const obj8 = { variant: "body-xs/medium", children: null };
     const intl = tmp5(1112).intl;
     const obj9 = { subscriberCount: tmp8 };
     obj8.children = intl.format(tmp5(1112).t.If4iTS, obj9);
-    items3[1] = closure_7(tmp5(5635).Text, obj8);
+    items3[1] = closure_7(tmp5(5670).Text, obj8);
     obj6.children = items3;
     items2[1] = closure_8(View, obj6);
     obj4.children = items2;
@@ -72,7 +72,7 @@ const View = fn(17).View;
 let closure_6 = fn(1071).NUMBER_OF_GUILDS_TO_RECOMMEND_BOOSTING;
 const jsxProd = fn(21);
 ({ jsx: metroImportDefault, jsxs: closure_8 } = jsxProd);
-const createStyles = fn(5044);
+const createStyles = fn(5151);
 let obj2 = {
   guildCard: {
     padding: 12,

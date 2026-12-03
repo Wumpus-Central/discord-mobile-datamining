@@ -1,5 +1,5 @@
 // discord_app/modules/parent_tools/native/ParentalConsentWarningManager.tsx
-import asyncRequireImpl from "../../../../_runtime/02121_asyncRequireImpl.js";
+import asyncRequireImpl from "../../../../_runtime/02122_asyncRequireImpl.js";
 import ActionSheetActionCreatorsDefault from "../../action_sheet/native/ActionSheetActionCreators.tsx";
 import ParentalConsentWarningTypes from "../ParentalConsentWarningTypes.tsx";
 import ParentalConsentWarningActionCreators from "../ParentalConsentWarningActionCreators.tsx";
@@ -45,13 +45,13 @@ function maybePresentModal(daysRemaining) {
   if (tmp5) {
     const obj = { daysRemaining };
     ActionSheetActionCreatorsDefault.openLazy(
-      asyncRequireImpl(19862, dependencyMap.paths),
+      asyncRequireImpl(20039, dependencyMap.paths),
       "ParentalConsentWarningModal",
       obj,
     );
   }
 }
-const FamilyCenterConstants = fn(8215);
+const FamilyCenterConstants = fn(8236);
 ({ UserLinkStatus: metroImportDefault, UserLinkType: closure_8 } = FamilyCenterConstants);
 const AppStates = fn(1071).AppStates;
 const prototype = function ParentalConsentWarningManager() {

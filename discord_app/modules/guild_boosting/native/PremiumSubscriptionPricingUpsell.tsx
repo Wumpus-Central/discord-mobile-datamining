@@ -228,7 +228,7 @@ const PremiumConstants = fn(1390);
 } = PremiumConstants);
 const jsxProd = fn(21);
 ({ jsx: closure_18, Fragment: closure_19, jsxs: closure_20 } = jsxProd);
-const createStyles = fn(5044);
+const createStyles = fn(5151);
 let closure_21 = createStyles.createStyles({
   title: { marginTop: 16 },
   pricingSection: { alignItems: "center" },
@@ -258,5 +258,5 @@ export default function PremiumSubscriptionPricingUpsell() {
   }
   items[1] = tmp5Result;
   obj2.children = items;
-  return set(View, obj2);
+  return dependencyMap(View, obj2);
 }

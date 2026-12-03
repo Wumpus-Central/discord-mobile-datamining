@@ -4,6 +4,7 @@ import AttachmentImageLadderExperiment from "AttachmentImageLadderExperiment.tsx
 import AttachmentImageLadder from "AttachmentImageLadder.tsx";
 import privDefault from "../../../_runtime/01456_priv.js";
 import _modDef1490 from "../../../_runtime/metro/01490__.js";
+import MediaAnimationUtils from "../media/MediaAnimationUtils.tsx";
 import ImageUtils from "../../utils/ImageUtils.tsx";
 import getDevicePixelRatioDefault from "../../utils/getDevicePixelRatio.native.tsx";
 import _slicedToArray from "../../../_runtime/metro/00032__.js";
@@ -14,7 +15,7 @@ function handleImageLoad(arg0, callbacks, arg2) {
   c0 = true;
   closure_1 = callbacks;
   callbacks = callbacks.callbacks;
-  closure_10.del(callbacks.url);
+  closure_8.del(callbacks.url);
   if (null != callbacks) {
     const item = callbacks.forEach((fn) => fn(c0, size));
   }
@@ -53,26 +54,25 @@ function getSrcWithWidthAndHeight(quality) {
         tmp13.quality = quality;
       }
       if (flag) {
-        flag = flag2;
-      }
-      if (flag) {
-        let isMatch = re7.test(src);
-        if (!isMatch) {
-          isMatch = re8.test(src);
-        }
-        flag = isMatch;
+        flag = MediaAnimationUtils.needsAnimatedMediaProxyParam(src, flag2);
       }
       if (flag) {
         tmp13.animated = true;
+        if (obj4.needsAnimatedWebPFormat(src)) {
+          tmp13.format = "webp";
+        }
+        obj4 = MediaAnimationUtils;
       }
-      if (re8.test(src)) {
+      const IMAGE_AVIF_RE = MediaAnimationUtils.IMAGE_AVIF_RE;
+      if (IMAGE_AVIF_RE.test(src)) {
         tmp13.format = "webp";
       }
       const tmp11 = _slicedToArray(items, 2);
       const size1 = { width: targetWidth, height: targetHeight, maxWidth: maxHeight, maxHeight };
+      const tmp17Result = ImageUtils;
       ({ width, height } = ImageUtils.fit(size1));
       if (width !== sourceWidth) {
-        const tmp22 = (function getAttachmentLadderConfig(arg0) {
+        const tmp20 = (function getAttachmentLadderConfig(arg0) {
           try {
             const obj = { location: "ImageLoaderUtils.getSrcWithWidthAndHeight" };
             const attachmentImageLadderConfig = AttachmentImageLadderExperiment.getAttachmentImageLadderConfig(obj);
@@ -86,25 +86,25 @@ function getSrcWithWidthAndHeight(quality) {
           }
         })("ImageLoaderUtils.getSrcWithWidthAndHeight");
         let size = { width, height };
-        if (null != tmp22) {
+        if (null != tmp20) {
           const obj2 = { targetWidth: width, targetHeight: height, sourceWidth, sourceHeight, maxUpscale: null, ladder: null };
-          const tmp19Result = AttachmentImageLadder;
-          obj2.maxUpscale = AttachmentImageLadder.getSnapDownMaxUpscale(tmp22, getDevicePixelRatioDefault());
-          obj2.ladder = tmp22.ladder;
-          size = tmp19Result.snapAttachmentDimensions(obj2);
-          const tmp19Result2 = AttachmentImageLadder;
+          const tmp17Result3 = AttachmentImageLadder;
+          obj2.maxUpscale = AttachmentImageLadder.getSnapDownMaxUpscale(tmp20, getDevicePixelRatioDefault());
+          obj2.ladder = tmp20.ladder;
+          size = tmp17Result3.snapAttachmentDimensions(obj2);
+          const tmp17Result4 = AttachmentImageLadder;
         }
-        if (!tmp23) {
+        if (!tmp21) {
           tmp13.width = size.width | 0;
           tmp13.height = size.height | 0;
         }
-        tmp23 = size.width === sourceWidth && size.height === sourceHeight;
+        tmp21 = size.width === sourceWidth && size.height === sourceHeight;
       }
       const fitResult = ImageUtils.fit(size1);
       let text = tmp12;
       if (!tmp4Result3.isEmpty(tmp13)) {
         _modDef1490;
-        text = `${tmp12}?${obj9.stringify(tmp13)}`;
+        text = `${tmp12}?${obj11.stringify(tmp13)}`;
       }
       return text;
     }
@@ -114,20 +114,18 @@ function getSrcWithWidthAndHeight(quality) {
 }
 const Constants = fn(1071);
 ({ NOOP: hasOwnProperty, MEDIA_PROXY_MAX_TARGET_RESOLUTION: closure_6 } = Constants);
-const re7 = /\.webp($|\?|#)/i;
-const re8 = /\.avif($|\?|#)/i;
-let closure_9 = [16, 20, 22, 24, 28, 32, 40, 44, 48, 56, 60, 64, 80, 96, 100, 128, 160, 240, 256, 300, 320, 480, 512, 600, 640, 1024, 1280, 1536, 2048, 3072, 4096];
-let closure_10 = new privDefault({ max: 1000 });
+let closure_7 = [16, 20, 22, 24, 28, 32, 40, 44, 48, 56, 60, 64, 80, 96, 100, 128, 160, 240, 256, 300, 320, 480, 512, 600, 640, 1024, 1280, 1536, 2048, 3072, 4096];
+let closure_8 = new privDefault({ max: 1000 });
 let size = fn(2);
 let result = size.fileFinishedImporting("modules/image_upload/ImageLoaderUtils.tsx");
 
 export const getDevicePixelRatio = getDevicePixelRatioDefault;
 export function isImageLoaded(arg0) {
-  value = closure_10.get(arg0);
+  value = closure_8.get(arg0);
   return null != value && value.loaded;
 }
 export function loadImage(url, bind) {
-  value = closure_10.get(url);
+  value = closure_8.get(url);
   let obj3 = value;
   if (null != value) {
     if (value.loaded) {
@@ -155,7 +153,7 @@ export function loadImage(url, bind) {
   }
   if (null == value) {
     obj3 = { url, loaded: false };
-    const result = closure_10.set(url, obj3);
+    const result = closure_8.set(url, obj3);
     image = new globalThis.Image();
     closure_129_0 = obj3;
     closure_129_1 = image;
@@ -261,12 +259,12 @@ export function loadImage(url, bind) {
                               tmp.backoff = tmp7;
                             }
                             backoff = tmp.backoff;
-                            image.onerror = closure_2_4(/* F122679 */ function() { ... });
+                            image.onerror = closure_2_4(/* F123388 */ function() { ... });
                             image.onload = function onload() { ... };
                             image.src = backoff.url;
                           });
                         } else {
-                          closure_1_11(true, closure_129_0, closure_129_1);
+                          closure_1_9(true, closure_129_0, closure_129_1);
                         }
                         c3 = 3;
                       }
@@ -284,7 +282,7 @@ export function loadImage(url, bind) {
                   c0 = false;
                   ({ callbacks, url } = backoff);
                   const size = { url, loaded: true, width: image.width, height: image.height };
-                  const result = closure_2_10.set(url, size);
+                  const result = closure_2_8.set(url, size);
                   if (null != callbacks) {
                     const item = callbacks.forEach((fn) => fn(c0, size));
                   }
@@ -292,7 +290,7 @@ export function loadImage(url, bind) {
                 image.src = backoff.url;
               });
             } else {
-              closure_1_11(true, closure_129_0, closure_129_1);
+              closure_1_9(true, closure_129_0, closure_129_1);
             }
             c3 = 3;
           }
@@ -310,7 +308,7 @@ export function loadImage(url, bind) {
       c0 = false;
       ({ callbacks, url } = backoff);
       const size = { url, loaded: true, width: image.width, height: image.height };
-      const result = closure_2_10.set(url, size);
+      const result = closure_2_8.set(url, size);
       if (null != callbacks) {
         const item = callbacks.forEach((fn) => fn(c0, size));
       }
@@ -353,7 +351,7 @@ export function getBestMediaProxySize(size, arg1) {
     flag = false;
   }
   if (flag) {
-    const found = closure_9.filter((item) => item <= closure_0);
+    const found = closure_7.filter((item) => item <= closure_0);
     const arr = found.pop();
     if (null != arr) {
       if (size / arr <= 1.25) {
@@ -361,9 +359,9 @@ export function getBestMediaProxySize(size, arg1) {
       }
     }
   }
-  let found1 = closure_9.find((item) => closure_0 <= item);
+  let found1 = closure_7.find((item) => closure_0 <= item);
   if (found1 == null) {
-    found1 = closure_9[closure_9.length - 1];
+    found1 = closure_7[closure_7.length - 1];
   }
   return found1;
 }

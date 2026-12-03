@@ -156,8 +156,8 @@ export default function useCreatorMonetizationEligibilityItems(arg0) {
       let handleContactSupportClick;
       if (!noRecentViolations) {
         handleContactSupportClick = function handleContactSupportClick() {
-          const tmp = onEligibilityBecameStale(5719);
-          return tmp(onEligibilityBecameStale(2189).getSubmitRequestURL());
+          const tmp = onEligibilityBecameStale(5852);
+          return tmp(onEligibilityBecameStale(2190).getSubmitRequestURL());
         };
       }
       obj2.actionHandler = handleContactSupportClick;

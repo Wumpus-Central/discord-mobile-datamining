@@ -1,16 +1,16 @@
 // discord_app/modules/saved_messages/native/ForLaterIntro.tsx
 import nativeDefault from "../../../../discord_common/js/packages/tokens/native.tsx";
 import util from "../../../intl/index.native.tsx";
-import ActionSheetConstants from "../../action_sheet/native/ActionSheetConstants.tsx";
 import Text_Text from "../../../design/components/Text/native/Text.tsx";
 import FastImageDefault from "../../../components_native/common/FastImage.tsx";
 import ClockIcon from "../../../design/components/Icon/native/redesign/generated/ClockIcon.tsx";
+import ActionSheetConstants from "../../action_sheet/native/ActionSheetConstants.tsx";
 import ChevronSmallRightIcon from "../../../design/components/Icon/native/redesign/generated/ChevronSmallRightIcon.tsx";
 import SavedMessagesTypes from "../SavedMessagesTypes.tsx";
 import BookmarkIcon from "../../../design/components/Icon/native/redesign/generated/BookmarkIcon.tsx";
 import ReminderWatchSpotIllustration from "../../../design/components/mana-assets/native/generated/ReminderWatchSpotIllustration.native.tsx";
 import BookmarksSpotIllustration2 from "../../../design/components/mana-assets/native/generated/BookmarksSpotIllustration.native.tsx";
-import _modDef11758 from "../../../../discord_assets/assets/premium/wumpus-avatar.png.js";
+import _modDef11383 from "../../../../discord_assets/assets/premium/wumpus-avatar.png.js";
 import get_ActivityIndicator from "../../../../_runtime/metro/00017__.js";
 import jsxProd from "../../../../_runtime/react/00021_jsxProd.js";
 import createStyles from "../../../design/components/Styles/native/createStyles.tsx";
@@ -27,7 +27,7 @@ function IntroDemo(isReminder) {
   };
   const obj2 = { style: tmp.messages, children: null };
   const obj3 = { source: null, style: null };
-  const obj4 = { uri: _modDef11758 };
+  const obj4 = { uri: _modDef11383 };
   obj3.source = obj4;
   obj3.style = tmp.avatar;
   items = [hasOwnProperty(FastImageDefault, obj3)];

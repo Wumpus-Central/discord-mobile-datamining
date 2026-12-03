@@ -1,7 +1,7 @@
 // discord_app/modules/voice_panel/native/alerts/VoicePanelVideoGuardErrorAlert.tsx
 import util from "../../../../intl/index.native.tsx";
-import Text_Text from "../../../../design/components/Text/native/Text.tsx";
 import AlertModal from "../../../../design/components/AlertModal/native/AlertModal.native.tsx";
+import Text_Text from "../../../../design/components/Text/native/Text.tsx";
 import VideoGuardExperiment from "../../../media_engine/VideoGuardExperiment.tsx";
 import noop from "../../../../../_runtime/metro/00019__.js";
 

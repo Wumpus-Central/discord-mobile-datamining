@@ -39,7 +39,7 @@ function ConjureUnpublishUserAppAlert(project) {
             importDefault(null);
             dependencyMap = 1;
             c3 = 1;
-            const obj4 = { value: tmp2(11483).unpublishLiveApp(project), done: false };
+            const obj4 = { value: tmp2(10625).unpublishLiveApp(project), done: false };
             return obj4;
           }
         } else if (arg0 === 1) {
@@ -53,13 +53,13 @@ function ConjureUnpublishUserAppAlert(project) {
           const obj7 = { text: null, variant: "success" };
           const intl2 = tmp2(1112).intl;
           const obj8 = { app: closure_129_2 };
-          obj7.text = intl2.formatToPlainString(tmp5(4246).b8LN7N, obj8);
-          tmp5(5726).open("CONJURE_USER_APP_UNPUBLISHED", obj7);
+          obj7.text = intl2.formatToPlainString(tmp5(4353).b8LN7N, obj8);
+          tmp5(5859).open("CONJURE_USER_APP_UNPUBLISHED", obj7);
           c3 = 3;
           return { value: "JSON", done: "JSON" };
         } else {
           const intl = tmp2(1112).intl;
-          closure_128_0 = intl.string(tmp5(4246)["rE/0SD"]);
+          closure_128_0 = intl.string(tmp5(4353)["rE/0SD"]);
           closure_129_1(closure_128_0);
           const _Error = Error;
           const error = new Error(closure_128_0);

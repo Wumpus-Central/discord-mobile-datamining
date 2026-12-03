@@ -1,8 +1,8 @@
 // discord_app/modules/soundboard/native/SoundboardSoundPreviewActionSheet.tsx
 import nativeDefault from "../../../../discord_common/js/packages/tokens/native.tsx";
 import AnalyticsUtilsDefault from "../../../utils/AnalyticsUtils.tsx";
-import SoundboardUtils from "../SoundboardUtils.tsx";
 import SoundboardActionCreators from "../SoundboardActionCreators.tsx";
+import SoundboardUtils from "../SoundboardUtils.tsx";
 import _slicedToArray from "../../../../_runtime/metro/00032__.js";
 import noop from "../../../../_runtime/metro/00019__.js";
 import ChannelStore from "../../../stores/ChannelStore.tsx";
@@ -15,7 +15,7 @@ const Constants = fn(1071);
 ({ AnalyticEvents: closure_9, AnalyticsObjects: closure_10 } = Constants);
 const jsxProd = fn(21);
 ({ jsx: closure_11, jsxs: closure_12 } = jsxProd);
-const createStyles = fn(5044);
+const createStyles = fn(5151);
 let obj2 = {
   soundPresentation: {
     borderWidth: 2,
@@ -29,7 +29,7 @@ let obj2 = {
   emojiText: null,
   text: null,
   buttonContainer: null,
-  star: null,
+  icon: null,
   primaryIcon: null,
 };
 let obj3 = {
@@ -51,9 +51,9 @@ obj2.emojiText = { fontSize: num, lineHeight: 74 };
 let obj4 = { borderColor: nativeDefault.colors.REDESIGN_INPUT_CONTROL_SELECTED };
 obj2.text = { marginTop: nativeDefault.space.PX_16, alignSelf: "center" };
 let obj5 = { marginTop: nativeDefault.space.PX_16, alignSelf: "center" };
-obj2.buttonContainer = { gap: nativeDefault.space.PX_8, marginTop: nativeDefault.space.PX_24 };
+obj2.buttonContainer = { marginTop: nativeDefault.space.PX_24 };
 const size1 = { width: 16, height: 16, tintColor: nativeDefault.colors.TEXT_DEFAULT };
-obj2.star = size1;
+obj2.icon = size1;
 const size2 = { width: 16, height: 16, tintColor: nativeDefault.colors.CONTROL_PRIMARY_TEXT_DEFAULT };
 obj2.primaryIcon = size2;
 let closure_13 = createStyles.createStyles(obj2);
@@ -199,14 +199,42 @@ export default function SoundboardSoundPreviewActionSheet(analyticsSource) {
     closure_11(sound(id[20]).Text, { style: tmp.text, variant: "heading-lg/semibold", children: sound.name }),
   ];
   obj7.children = items12;
-  const items13 = [closure_12(c5, obj7)];
-  const obj11 = { style: tmp.buttonContainer, children: null };
-  if (isLocked) {
-    let PlayIcon = sound(tmp3[22]).LockIcon;
+  const items13 = [closure_12(c5, obj7), ,];
+  if (stateFromStores1) {
+    let StarOutlineIcon = sound(tmp3[23]).StarIcon;
   } else {
-    PlayIcon = sound(tmp3[23]).PlayIcon;
+    StarOutlineIcon = sound(tmp3[24]).StarOutlineIcon;
   }
-  const obj12 = {
+  const obj11 = { icon: closure_11(StarOutlineIcon, { style: tmp.icon }), label: null, onPress: null };
+  const intl2 = sound(tmp3[17]).intl;
+  const string = intl2.string;
+  const t = sound(tmp3[17]).t;
+  if (stateFromStores1) {
+    let stringResult = string(t.eFWBML);
+  } else {
+    stringResult = string(t.GljgLJ);
+  }
+  const obj13 = { hasIcons: true, children: null };
+  obj11.label = stringResult;
+  obj11.onPress = callback;
+  const items14 = [closure_11(sound(id[22]).TableRow, obj11)];
+  const obj14 = { label: null, icon: null, onPress: null };
+  const intl3 = sound(tmp3[17]).intl;
+  obj14.label = intl3.string(sound(id[17]).t.SKNnqq);
+  obj14.icon = closure_11(sound(id[25]).WaveformIcon, { style: tmp.icon });
+  obj14.onPress = callback1;
+  items14[1] = closure_11(sound(id[22]).TableRow, obj14);
+  obj13.children = items14;
+  items13[1] = closure_12(sound(id[21]).TableRowGroup, obj13);
+  const obj16 = { style: tmp.buttonContainer, children: null };
+  if (isLocked) {
+    let PlayIcon = sound(tmp3[27]).LockIcon;
+  } else {
+    PlayIcon = sound(tmp3[28]).PlayIcon;
+  }
+  const obj17 = { startExpanded: true, children: null };
+  const obj18 = { children: null };
+  const obj19 = {
     variant: "primary",
     icon: closure_11(PlayIcon, { style: tmp.primaryIcon }),
     text: null,
@@ -215,54 +243,15 @@ export default function SoundboardSoundPreviewActionSheet(analyticsSource) {
     onPress: null,
     onPressDisabled: null,
   };
-  const intl2 = sound(tmp3[17]).intl;
-  obj12.text = intl2.string(sound(id[17]).t.RscU7I);
-  obj12.disabled = isLocked;
-  obj12.accessibilityHint = lockedAccessibilityHint;
-  obj12.onPress = callback2;
-  obj12.onPressDisabled = onLockedPress;
-  const items14 = [closure_11(sound(id[21]).Button, obj12), ,];
-  if (tmp10) {
-    const obj14 = { style: tmp.star };
-    let tmp15Result = closure_11(sound(tmp3[24]).WaveformIcon, obj14);
-  } else {
-    const obj15 = { style: tmp.star, source: tmp20(tmp3[26]) };
-    tmp15Result = closure_11(tmp20(tmp3[25]), obj15);
-    const tmp20Result = tmp20(tmp3[25]);
-  }
-  const obj16 = { variant: "secondary", icon: tmp15Result, text: null, onPress: null };
-  const intl3 = sound(tmp3[17]).intl;
-  const t = sound(tmp3[17]).t;
-  obj16.text = intl3.string(tmp10 ? t.diasud : t.Kd4uxG);
-  obj16.onPress = callback1;
-  items14[1] = closure_11(sound(id[21]).Button, obj16);
-  if (stateFromStores1) {
-    let StarOutlineIcon = sound(tmp3[27]).StarIcon;
-  } else {
-    StarOutlineIcon = sound(tmp3[28]).StarOutlineIcon;
-  }
-  const obj17 = {
-    variant: "secondary",
-    icon: closure_11(StarOutlineIcon, { style: tmp.star }),
-    text: null,
-    onPress: null,
-  };
   const intl4 = sound(tmp3[17]).intl;
-  const string = intl4.string;
-  const t2 = sound(tmp3[17]).t;
-  if (stateFromStores1) {
-    let stringResult = string(t2.aBUcp3);
-  } else {
-    stringResult = string(t2.yZFibY);
-  }
-  const obj19 = { startExpanded: true, children: null };
-  const obj20 = { children: null };
-  obj17.text = stringResult;
-  obj17.onPress = callback;
-  items14[2] = closure_11(sound(id[21]).Button, obj17);
-  obj11.children = items14;
-  items13[1] = closure_12(c5, obj11);
-  obj20.children = items13;
-  obj19.children = closure_12(c5, obj20);
-  return closure_11(sound(id[16]).ActionSheet, obj19);
+  obj19.text = intl4.string(sound(id[17]).t.RscU7I);
+  obj19.disabled = isLocked;
+  obj19.accessibilityHint = lockedAccessibilityHint;
+  obj19.onPress = callback2;
+  obj19.onPressDisabled = onLockedPress;
+  obj16.children = closure_11(sound(id[26]).Button, obj19);
+  items13[2] = closure_11(c5, obj16);
+  obj18.children = items13;
+  obj17.children = closure_12(c5, obj18);
+  return closure_11(sound(id[16]).ActionSheet, obj17);
 }

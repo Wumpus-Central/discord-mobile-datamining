@@ -2,17 +2,17 @@
 import _modDef38 from "../../../../_runtime/metro/00038__.js";
 import AnalyticsUtilsDefault from "../../../utils/AnalyticsUtils.tsx";
 import ActionSheetActionCreatorsDefault from "../../action_sheet/native/ActionSheetActionCreators.tsx";
-import ToastUtils from "../../toast/native/ToastUtils.tsx";
 import InviteCodeUtils from "../InviteCodeUtils.tsx";
 import InviteTargetTypes from "../../../../discord_common/js/shared/shared-constants/InviteTargetTypes.tsx";
-import ClipboardUtils from "../../../utils/ClipboardUtils.native.tsx";
-import StreamerApplicationSelectors from "../../go_live/utils/StreamerApplicationSelectors.tsx";
 import DCDSendUtils from "DCDSendUtils.tsx";
+import ToastUtils from "../../toast/native/ToastUtils.tsx";
+import ClipboardUtils from "../../../utils/ClipboardUtils.native.tsx";
 import showShareActionSheet from "../../action_sheet/native/showShareActionSheet.tsx";
+import StreamerApplicationSelectors from "../../go_live/utils/StreamerApplicationSelectors.tsx";
+import getInviteURLDefault from "../getInviteURL.tsx";
 import utils_InstantInviteUtils from "../../../utils/native/InstantInviteUtils.tsx";
 import CreateInviteModalActionCreatorsDefault from "../../../actions/CreateInviteModalActionCreators.tsx";
 import openInstantInviteActionSheetDefault from "components/openInstantInviteActionSheet.tsx";
-import getInviteURLDefault from "../getInviteURL.tsx";
 import GuildTemplateStore from "../../guild_templates/GuildTemplateStore.tsx";
 import ChannelStore from "../../../stores/ChannelStore.tsx";
 import CreateInviteModalStore from "../../../stores/CreateInviteModalStore.tsx";
@@ -182,8 +182,8 @@ function trackOptionClicked(code, channel, COPY, _location) {
   obj2.track(constants.INSTANT_INVITE_OPTION_CLICKED, obj3);
   const tmpResult = InviteCodeUtils;
 }
-const ChannelRecordBase = fn(4897).ChannelRecordBase;
-const IOS_COPY_TO_PASTEBOARD = fn(10436).IOS_COPY_TO_PASTEBOARD;
+const ChannelRecordBase = fn(5004).ChannelRecordBase;
+const IOS_COPY_TO_PASTEBOARD = fn(10504).IOS_COPY_TO_PASTEBOARD;
 const Constants = fn(1071);
 ({ AnalyticEvents: map1, InviteOptionsType: closure_14, Permissions: closure_15 } = Constants);
 const size = fn(2);

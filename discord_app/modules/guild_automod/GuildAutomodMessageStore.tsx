@@ -38,16 +38,16 @@ function handleLoadMessages(messages) {
         if (embeds != null) {
           someResult = embeds.some((type) => type.type === constants.AUTO_MODERATION_NOTIFICATION);
         }
-        let tmp3 = acc;
+        let id = acc;
         if (someResult) {
           if (null == acc) {
-            const id = type.id;
+            id = type.id;
           } else {
             SnowflakeUtilsDefault;
+            id = acc;
           }
-          tmp3 = id;
         }
-        return tmp3;
+        return id;
       } else {
         return acc;
       }

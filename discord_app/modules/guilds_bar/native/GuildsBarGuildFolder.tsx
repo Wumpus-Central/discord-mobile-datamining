@@ -9,7 +9,7 @@ import useToken from "../../../design/tokens/native/useToken.tsx";
 import FastImageDefault from "../../../components_native/common/FastImage.tsx";
 import GuildIcon from "../../guild/native/GuildIcon.tsx";
 import NativeViewDefault from "../../core/native/NativeView.tsx";
-import _modDef7100 from "../../../../_runtime/metro/07100__.js";
+import _modDef6658 from "../../../../_runtime/metro/06658__.js";
 import ListUtils from "../../../utils/ListUtils.tsx";
 import GuildsBarFolderMenuItems from "GuildsBarFolderMenuItems.tsx";
 import GuildsBarAnimatedItemWrapperDefault from "GuildsBarAnimatedItemWrapper.tsx";
@@ -25,7 +25,7 @@ import SortedGuildStore from "../../../stores/SortedGuildStore.tsx";
 const require = globalThis.__r;
 const GuildIconDefault = GuildIcon;
 
-const _modDef1655 = tmp3(1655);
+const _modDef1656 = tmp3(1656);
 require = fn;
 function MiniGuildIcon(arg0) {
   ({ guildId: require, position, selected } = arg0);
@@ -77,8 +77,8 @@ function TransitionWrapper(children) {
   } else {
     num = 0;
   }
-  const sharedValue = require("../../../../_runtime/metro/01655__.js").useSharedValue(num);
-  let obj3 = require("../../../../_runtime/metro/01655__.js");
+  const sharedValue = require("../../../../_runtime/metro/01656__.js").useSharedValue(num);
+  let obj3 = require("../../../../_runtime/metro/01656__.js");
   let items1 = [
     closure_25,
     require("spring/spring").withSpring,
@@ -87,7 +87,7 @@ function TransitionWrapper(children) {
     closure_24,
     state,
     require("native").TransitionStates,
-    require("../../../../_runtime/metro/01708__.js").scheduleOnRN,
+    require("../../../../_runtime/metro/01709__.js").scheduleOnRN,
     cleanUp,
     flag,
     token,
@@ -178,7 +178,7 @@ function TransitionWrapper(children) {
   GuildsBarGuildFolderTsx4.__workletHash = 7096753639625;
   GuildsBarGuildFolderTsx4.__initData = tmp8;
   const items3 = [state, sharedValue, stateFromStores, cleanUp];
-  const animatedStyle = require("../../../../_runtime/metro/01655__.js").useAnimatedStyle(GuildsBarGuildFolderTsx4);
+  const animatedStyle = require("../../../../_runtime/metro/01656__.js").useAnimatedStyle(GuildsBarGuildFolderTsx4);
   const effect = noop.useEffect(() => {
     if (c2) {
       if (c1 === native.TransitionStates.YEETED) {
@@ -194,7 +194,7 @@ function TransitionWrapper(children) {
   let obj4 = { style: null, children: children.children };
   const items4 = [animatedStyle, tmp5.folderScaleContainer];
   obj4.style = items4;
-  return closure_17(_modDef1655.View, obj4);
+  return closure_17(_modDef1656.View, obj4);
 }
 function getItemKey(type) {
   return type.type;
@@ -203,7 +203,7 @@ function GuildFolderIcon(item) {
   item = item.item;
   let tmp = null;
   if ("icon" === item.type) {
-    const obj = { source: _modDef7100, style: item.tintStyle };
+    const obj = { source: _modDef6658, style: item.tintStyle };
     tmp = closure_1_17(FastImageDefault, obj);
   }
   return tmp;
@@ -242,20 +242,20 @@ function renderGuildFolderContent(arg0, type, state, cleanUp) {
     return closure_17(TransitionWrapper, obj, arg0);
   }
 }
-const GuildsNodeType = fn(6165).GuildsNodeType;
-const GuildsBarDnDStore = fn(18089);
+const GuildsNodeType = fn(6003).GuildsNodeType;
+const GuildsBarDnDStore = fn(18256);
 ({ useItemDragState: closure_10, useFolderBGHeightOffset: closure_11 } = GuildsBarDnDStore);
-let GuildsBarConstants = fn(18094);
+let GuildsBarConstants = fn(18261);
 ({
   DEFAULT_FOLDER_COLOR: closure_12,
   isDefaultFolderColor: map1,
   normalizeFolderColor: closure_14,
 } = GuildsBarConstants);
-GuildsBarConstants = fn(18086);
+GuildsBarConstants = fn(17903);
 ({ TRANSITION_PHYSICS: closure_15, FOLDER_SPRING_PHYSICS: closure_16 } = GuildsBarConstants);
 const jsxProd = fn(21);
 ({ jsx: closure_17, jsxs: closure_18 } = jsxProd);
-const createStyles = fn(5044);
+const createStyles = fn(5151);
 let closure_19 = createStyles.createStyles(() => {
   let num = arg0;
   if (arg0 === undefined) {
@@ -379,7 +379,7 @@ const memoResult = noop.memo(function FolderBGInner(color) {
   GuildsBarGuildFolderTsx2.__closure = items4;
   GuildsBarGuildFolderTsx2.__workletHash = 14463623001088;
   GuildsBarGuildFolderTsx2.__initData = tmp15;
-  const animatedStyle = require("../../../../_runtime/metro/01655__.js").useAnimatedStyle(GuildsBarGuildFolderTsx2);
+  const animatedStyle = require("../../../../_runtime/metro/01656__.js").useAnimatedStyle(GuildsBarGuildFolderTsx2);
   const obj5 = { pointerEvents: "none", collapsable: false, layout: callback, style: null };
   const items5 = [
     tmp6.folderBackground,
@@ -623,10 +623,10 @@ export default noop.memo(function GuildsBarGuildFolder(id) {
             const result = closure_1_5.set(set);
           }
         }
-        const result1 = c0(5260).triggerHapticFeedback(c0(5260).HapticFeedbackTypes.IMPACT_LIGHT);
-        const obj4 = c0(5260);
-        const result2 = c1(6992).toggleGuildFolderExpand(_undefined);
-        const obj5 = c1(6992);
+        const result1 = c0(5581).triggerHapticFeedback(c0(5581).HapticFeedbackTypes.IMPACT_LIGHT);
+        const obj4 = c0(5581);
+        const result2 = c1(6539).toggleGuildFolderExpand(_undefined);
+        const obj5 = c1(6539);
       },
     }),
     items7,
@@ -690,7 +690,7 @@ export default noop.memo(function GuildsBarGuildFolder(id) {
   }, items10);
   ({ accessibilityActions, onAccessibilityAction } = memo4);
   const obj7 = require("useToken");
-  const sharedValue = require("../../../../_runtime/metro/01655__.js").useSharedValue("" + id);
+  const sharedValue = require("../../../../_runtime/metro/01656__.js").useSharedValue("" + id);
   const items11 = [
     closure_30,
     dragDropInProgress,
@@ -781,7 +781,7 @@ export default noop.memo(function GuildsBarGuildFolder(id) {
     expandedChildren: null,
     children: null,
   };
-  const obj8 = require("../../../../_runtime/metro/01655__.js");
+  const obj8 = require("../../../../_runtime/metro/01656__.js");
   obj9.id = "" + id;
   obj9.draggedItemSize = itemSize;
   obj9.accessibilityActions = accessibilityActions;
@@ -815,10 +815,10 @@ export default noop.memo(function GuildsBarGuildFolder(id) {
   let tmp28Result2;
   if (!flag2) {
     const obj11 = { folderId: id, expanded };
-    tmp28Result2 = closure_17(tmp3(18109), obj11);
+    tmp28Result2 = closure_17(tmp3(18276), obj11);
   }
   obj9.expandedChildren = tmp28Result2;
-  obj9.children = closure_17(tmp(5105).TransitionGroup, {
+  obj9.children = closure_17(tmp(5212).TransitionGroup, {
     renderItem: renderGuildFolderContent,
     getItemKey,
     items: memo3,

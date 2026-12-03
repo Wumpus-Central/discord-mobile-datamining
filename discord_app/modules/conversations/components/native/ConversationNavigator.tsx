@@ -1,8 +1,8 @@
 // discord_app/modules/conversations/components/native/ConversationNavigator.tsx
 import nativeDefault from "../../../../../discord_common/js/packages/tokens/native.tsx";
 import RootNavigationRef from "../../../main_tabs_v2/RootNavigationRef.native.tsx";
-import ConversationsActionCreators from "../../ConversationsActionCreators.tsx";
 import useSelectedConversationDefault from "../../useSelectedConversation.tsx";
+import ConversationsActionCreators from "../../ConversationsActionCreators.tsx";
 import _slicedToArray from "../../../../../_runtime/metro/00032__.js";
 import noop from "../../../../../_runtime/metro/00019__.js";
 import SelectedConversationStore from "../../SelectedConversationStore.tsx";
@@ -12,7 +12,7 @@ const require = globalThis.__r;
 require = fn;
 const jsxProd = fn(21);
 ({ jsx: closure_6, jsxs: metroImportDefault } = jsxProd);
-const NativeStackNavigator = fn(9048);
+const NativeStackNavigator = fn(10465);
 const Navigator = NativeStackNavigator.createNativeStackNavigator();
 const size = fn(2);
 const result = size.fileFinishedImporting("modules/conversations/components/native/ConversationNavigator.tsx");
@@ -44,9 +44,9 @@ export default function ConversationNavigator(route) {
     children: null,
   };
   if (null != first) {
-    let LIST = tmp(9059).ConversationNavigatorScreens.FOCUS;
+    let LIST = tmp(11722).ConversationNavigatorScreens.FOCUS;
   } else {
-    LIST = tmp(9059).ConversationNavigatorScreens.LIST;
+    LIST = tmp(11722).ConversationNavigatorScreens.LIST;
   }
   obj2.initialRouteName = LIST;
   let obj = require("Navigator");
@@ -56,13 +56,13 @@ export default function ConversationNavigator(route) {
       name: require("ConversationNavigatorUtils").ConversationNavigatorScreens.LIST,
       options(arg0) {
         ({ route, navigation } = arg0);
-        const obj = closure_0(9060);
+        const obj = closure_0(11723);
         return obj.conversationNavigatorListHeaderOptions(route, navigation, {
           backgroundColor: nativeDefault.colors.MOBILE_ACTIONSHEET_BACKGROUND,
         });
       },
       getComponent() {
-        return closure_0(9073).default;
+        return closure_0(11729).default;
       },
     }),
   ];
@@ -81,13 +81,13 @@ export default function ConversationNavigator(route) {
   obj4.initialParams = tmp8;
   obj4.options = function options(arg0) {
     ({ route, navigation } = arg0);
-    const obj = closure_0(9060);
+    const obj = closure_0(11723);
     return obj.conversationNavigatorFocusHeaderOptions(route, navigation, {
       backgroundColor: nativeDefault.colors.MOBILE_ACTIONSHEET_BACKGROUND,
     });
   };
   obj4.getComponent = function getComponent() {
-    return closure_0(9085).default;
+    return closure_0(11735).default;
   };
   items[1] = closure_6(Navigator.Screen, obj4);
   obj2.children = items;

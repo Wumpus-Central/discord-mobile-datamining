@@ -1,4 +1,6 @@
 // discord_app/modules/rpc/server/commands/crossPlatformRPCCommands.tsx
+import Constants from "../../../../Constants.tsx";
+import unavailableCommand from "../../helpers/unavailableCommand.tsx";
 import applicationDefault from "application.tsx";
 import certifiedDevicesDefault from "certifiedDevices.tsx";
 import channelsDefault from "channels.tsx";
@@ -29,7 +31,9 @@ import conjureVoiceDefault from "conjureVoice.tsx";
 import activitiesDefault from "activities.tsx";
 import questsDefault from "quests.tsx";
 import voiceChannelChatDefault from "voiceChannelChat.tsx";
+import size from "../../../../../_runtime/metro/00002__.js";
 
+({ GET_LOCAL_CLIPS, REQUEST_LOCAL_CLIPS_ACCESS, READ_LOCAL_CLIP_VIDEO } = Constants.RPCCommands);
 const application = Object.assign(applicationDefault);
 const certifiedDevices = Object.assign(certifiedDevicesDefault);
 const channels = Object.assign(channelsDefault);
@@ -60,7 +64,10 @@ const conjureVoice = Object.assign(conjureVoiceDefault);
 const activities = Object.assign(activitiesDefault);
 const quests = Object.assign(questsDefault);
 const voiceChannelChat = Object.assign(voiceChannelChatDefault);
-const size = fn(2);
 const result = size.fileFinishedImporting("modules/rpc/server/commands/crossPlatformRPCCommands.tsx");
 
-export const crossPlatformCommands = {};
+export const crossPlatformCommands = {
+  [GET_LOCAL_CLIPS]: unavailableCommand.unsupportedCommand,
+  [REQUEST_LOCAL_CLIPS_ACCESS]: unavailableCommand.unsupportedCommand,
+  [READ_LOCAL_CLIP_VIDEO]: unavailableCommand.unsupportedCommand,
+};

@@ -2,9 +2,9 @@
 import nativeDefault from "../../../../../discord_common/js/packages/tokens/native.tsx";
 import util from "../../../../intl/index.native.tsx";
 import useMountEffectDefault from "../../../../hooks/useMountEffect.tsx";
+import WebAuthnActionCreators from "../../../webauthn/WebAuthnActionCreators.tsx";
 import FastImageDefault from "../../../../components_native/common/FastImage.tsx";
 import TableRowGroup from "../../../../design/components/TableRow/native/TableRowGroup.native.tsx";
-import WebAuthnActionCreators from "../../../webauthn/WebAuthnActionCreators.tsx";
 import MFAUtils from "../../../../utils/MFAUtils.tsx";
 import SafetyHubActionCreatorsAll from "../../../safety_hub/SafetyHubActionCreators.tsx";
 import AgeNoticeSettingsPredicate from "../../../age_assurance/age_notice/native/AgeNoticeSettingsPredicate.tsx";
@@ -24,7 +24,7 @@ function PasswordlessUpsell() {
   const obj5 = { style: { width: 70, height: 70 }, children: null };
   const obj6 = { source: null, resizeMode: "contain", style: null };
   const obj = require("useNavigation");
-  obj6.source = require("../../../../../_runtime/metro/16192__.js");
+  obj6.source = require("../../../../../_runtime/metro/16356__.js");
   obj6.style = tmp.upsellImagePasswordless;
   obj5.children = closure_10(FastImageDefault, obj6);
   items = [closure_10(View, obj5)];
@@ -68,7 +68,7 @@ function AccountTwoFALabel() {
   first = tmp3[0];
   closure_1 = tmp5;
   let obj = first(504);
-  const isUserVerified = first(16193).useIsUserVerified();
+  const isUserVerified = first(16357).useIsUserVerified();
   const items1 = [tmp3[1], first, isUserVerified];
   const memo = noop.useMemo(() => {
     let tmp = MFAUtils.hasWebAuthn && isUserVerified && closure_1;
@@ -92,7 +92,7 @@ function AccountTwoFALabel() {
   const obj4 = { title: null };
   const intl = tmp(1112).intl;
   obj4.title = intl.string(first(1112).t.fuTmEJ);
-  items3[1] = closure_10(first(6141).TableRowGroupTitle, obj4);
+  items3[1] = closure_10(first(6847).TableRowGroupTitle, obj4);
   obj3.children = items3;
   return closure_11(closure_12, obj3);
 }
@@ -153,11 +153,11 @@ function AccountSecurityPage() {
   return refs(SettingLayoutDefault, { node });
 }
 const View = fn(17).View;
-const MobileUserSettings = fn(9556).MobileUserSettings;
+const MobileUserSettings = fn(8375).MobileUserSettings;
 const UserSettingsSections = fn(1071).UserSettingsSections;
 const jsxProd = fn(21);
 ({ jsx: closure_10, jsxs: closure_11, Fragment: closure_12 } = jsxProd);
-const createStyles = fn(5044);
+const createStyles = fn(5151);
 let obj = {
   upsellPasswordless: {
     marginBottom: 16,

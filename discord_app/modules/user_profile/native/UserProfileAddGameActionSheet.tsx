@@ -8,9 +8,9 @@ import ActionSheetActionCreatorsDefault from "../../action_sheet/native/ActionSh
 import FastImageDefault from "../../../components_native/common/FastImage.tsx";
 import TableRow from "../../../design/components/TableRow/native/TableRow.native.tsx";
 import UserProfileGameWidgetTypes from "../UserProfileGameWidgetTypes.tsx";
-import UserProfileAnalyticsUtils from "../UserProfileAnalyticsUtils.tsx";
 import UnknownGameIcon from "../../../design/components/Icon/native/redesign/generated/UnknownGameIcon.tsx";
-import _mod9214 from "../../../../_runtime/metro/09214__.js";
+import UserProfileAnalyticsUtils from "../UserProfileAnalyticsUtils.tsx";
+import _mod9571 from "../../../../_runtime/metro/09571__.js";
 import GamePlatformBadgeRowDefault from "../../games/native/GamePlatformBadgeRow.tsx";
 import openUserProfileAddGameActionSheet from "openUserProfileAddGameActionSheet.tsx";
 import WidgetUtils from "../WidgetUtils.tsx";
@@ -21,10 +21,10 @@ import WidgetStore from "../WidgetStore.tsx";
 
 require = fn;
 const View = fn(17).View;
-let closure_8 = fn(6138).TrackUserProfileEditActions;
+let closure_8 = fn(8674).TrackUserProfileEditActions;
 const jsxProd = fn(21);
 ({ jsx: closure_9, jsxs: closure_10 } = jsxProd);
-const createStyles = fn(5044);
+const createStyles = fn(5151);
 let obj = {
   searchBar: { paddingHorizontal: nativeDefault.space.PX_16, paddingBottom: nativeDefault.space.PX_12 },
   list: null,
@@ -300,7 +300,7 @@ export default function UserProfileAddGameActionSheet(widgetType) {
     if (!closure_5) {
       if ("" !== query.trim()) {
         const obj2 = { keys: ["label"] };
-        length = _mod9214.matchSorter(memo1, query, obj2).length;
+        length = _mod9571.matchSorter(memo1, query, obj2).length;
       }
       return length;
     }

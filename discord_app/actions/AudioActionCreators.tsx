@@ -4,6 +4,7 @@ import debounceDefault from "../../_runtime/00551_debounce.js";
 import DispatcherDefault from "../Dispatcher.tsx";
 import AnalyticsUtilsDefault from "../utils/AnalyticsUtils.tsx";
 import trackVoiceAndVideoSettingsUpdateDefault from "../modules/user_settings/voice/trackVoiceAndVideoSettingsUpdate.tsx";
+import sanitizeAudioDeviceHardwareIdDefault from "../modules/media_engine/sanitizeAudioDeviceHardwareId.tsx";
 import AudioSettingsUtils from "../modules/user_settings/voice/AudioSettingsUtils.tsx";
 import applyBackgroundOption from "../modules/video_backgrounds/applyBackgroundOption.tsx";
 import StreamQualityUtils from "../utils/StreamQualityUtils.tsx";
@@ -36,6 +37,8 @@ function trackDeviceChanged(inputDevices, inputDeviceId, found, Video) {
     obj = {
       device_from_name: CertifiedDeviceStore.getCertifiedDeviceName(inputDeviceId, str2),
       device_to_name: null,
+      device_from_hardware_id: null,
+      device_to_hardware_id: null,
       device_type: null,
       device_is_certified: null,
       location: null,
@@ -48,6 +51,26 @@ function trackDeviceChanged(inputDevices, inputDeviceId, found, Video) {
       str = tmp7.name;
     }
     obj.device_to_name = CertifiedDeviceStore.getCertifiedDeviceName(found, str);
+    let tmp11ResultResult = null;
+    if ("Video" !== Video) {
+      let hardwareId;
+      if (tmp6 != null) {
+        hardwareId = tmp6.hardwareId;
+      }
+      tmp11ResultResult = sanitizeAudioDeviceHardwareIdDefault(hardwareId);
+      const tmp11Result = sanitizeAudioDeviceHardwareIdDefault;
+    }
+    obj.device_from_hardware_id = tmp11ResultResult;
+    let tmp11Result1Result = null;
+    if ("Video" !== Video) {
+      let hardwareId1;
+      if (tmp7 != null) {
+        hardwareId1 = tmp7.hardwareId;
+      }
+      tmp11Result1Result = sanitizeAudioDeviceHardwareIdDefault(hardwareId1);
+      const tmp11Result2 = sanitizeAudioDeviceHardwareIdDefault;
+    }
+    obj.device_to_hardware_id = tmp11Result1Result;
     obj.device_type = Video;
     obj.device_is_certified = CertifiedDeviceStore.isCertified(found);
     obj.location = tmp;
@@ -64,8 +87,8 @@ function trackDeviceChanged(inputDevices, inputDeviceId, found, Video) {
 }
 const Constants = fn(1071);
 ({ InputModes: closure_11, AnalyticEvents: closure_12 } = Constants);
-const SoundOutputChannel = fn(6002).SoundOutputChannel;
-const MediaEngineContextTypes = fn(5856).MediaEngineContextTypes;
+const SoundOutputChannel = fn(5520).SoundOutputChannel;
+const MediaEngineContextTypes = fn(5363).MediaEngineContextTypes;
 let obj = new LoggerDefault("AudioActionCreators");
 obj.enableNativeLogger(true);
 let closure_16 = debounceDefault((target_user_id, context, volume) => {
@@ -321,16 +344,13 @@ export default {
           channel = ChannelStore.getChannel(voiceChannelId);
         }
         const inputDevices = MediaEngineStore.getInputDevices();
-        const tmp29 = inputDevices[MediaEngineStore.getInputDeviceId(MediaEngineStore)];
-        let str2 = "";
-        if (null != tmp29) {
-          str2 = tmp29.name;
-        }
+        const tmp31 = inputDevices[MediaEngineStore.getInputDeviceId(MediaEngineStore)];
         const obj7 = {
           mode,
           location_stack: analyticsLocations,
           voice_channel_type: null,
           input_device_name: null,
+          input_device_hardware_id: null,
           audio_subsystem: null,
           audio_layer: null,
         };
@@ -339,11 +359,24 @@ export default {
           type = channel.type;
         }
         obj7.voice_channel_type = type;
+        let str2;
+        if (tmp31 != null) {
+          str2 = tmp31.name;
+        }
+        if (str2 == null) {
+          str2 = "";
+        }
         obj7.input_device_name = str2;
+        let hardwareId;
+        const tmp5Result = AnalyticsUtilsDefault;
+        if (tmp31 != null) {
+          hardwareId = tmp31.hardwareId;
+        }
+        obj7.input_device_hardware_id = sanitizeAudioDeviceHardwareIdDefault(hardwareId);
         obj7.audio_subsystem = audioSubsystem;
         obj7.audio_layer = audioLayer;
-        AnalyticsUtilsDefault.track(constants2.VOICE_ACTIVATION_MODE_CHANGED, obj7);
-        const tmp5Result = AnalyticsUtilsDefault;
+        tmp5Result.track(constants2.VOICE_ACTIVATION_MODE_CHANGED, obj7);
+        const tmp5Result4 = sanitizeAudioDeviceHardwareIdDefault;
       } else if (mode === constants.VOICE_ACTIVITY) {
         if (modeOptions !== obj) {
           const mediaEngine2 = MediaEngineStore.getMediaEngine();
@@ -357,14 +390,11 @@ export default {
           }
           const inputDevices1 = MediaEngineStore.getInputDevices();
           const tmp17 = inputDevices1[MediaEngineStore.getInputDeviceId(MediaEngineStore)];
-          let str = "";
-          if (null != tmp17) {
-            str = tmp17.name;
-          }
           const obj8 = {
             location_stack: analyticsLocations,
             voice_channel_type: null,
             input_device_name: null,
+            input_device_hardware_id: null,
             audio_subsystem: null,
             audio_layer: null,
             old_threshold: null,
@@ -377,15 +407,28 @@ export default {
             type1 = channel1.type;
           }
           obj8.voice_channel_type = type1;
+          let str;
+          if (tmp17 != null) {
+            str = tmp17.name;
+          }
+          if (str == null) {
+            str = "";
+          }
           obj8.input_device_name = str;
+          let hardwareId1;
+          const tmp5Result5 = AnalyticsUtilsDefault;
+          if (tmp17 != null) {
+            hardwareId1 = tmp17.hardwareId;
+          }
+          obj8.input_device_hardware_id = sanitizeAudioDeviceHardwareIdDefault(hardwareId1);
           obj8.audio_subsystem = audioSubsystem1;
           obj8.audio_layer = audioLayer1;
           obj8.old_threshold = modeOptions.threshold;
           obj8.new_threshold = obj.threshold;
           obj8.old_auto_threshold = modeOptions.autoThreshold;
           obj8.new_auto_threshold = obj.autoThreshold;
-          AnalyticsUtilsDefault.track(constants2.VOICE_ACTIVITY_THRESHOLD_CHANGED, obj8);
-          const tmp5Result2 = AnalyticsUtilsDefault;
+          tmp5Result5.track(constants2.VOICE_ACTIVITY_THRESHOLD_CHANGED, obj8);
+          const tmp5Result6 = sanitizeAudioDeviceHardwareIdDefault;
         }
       }
     } else {
@@ -689,7 +732,7 @@ export default {
               v1 = 1;
               dependencyMap = 1;
               const obj4 = {
-                value: v1(5960)("debug_logging_enabled", closure_0, debugLogging.getDebugLogging()),
+                value: v1(5477)("debug_logging_enabled", closure_0, debugLogging.getDebugLogging()),
                 done: false,
               };
               return obj4;
@@ -781,7 +824,7 @@ export default {
               v1 = 1;
               dependencyMap = 1;
               const obj4 = {
-                value: v1(5960)("audio_subsystem", closure_0, audioSubsystem.getAudioSubsystem()),
+                value: v1(5477)("audio_subsystem", closure_0, audioSubsystem.getAudioSubsystem()),
                 done: false,
               };
               return obj4;

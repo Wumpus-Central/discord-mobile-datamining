@@ -6,85 +6,72 @@ import asyncGeneratorStep from "../../../../../_runtime/00005_asyncGeneratorStep
 import _slicedToArray from "../../../../../_runtime/metro/00032__.js";
 import noop from "../../../../../_runtime/metro/00019__.js";
 import ProfileCustomizationNavigationStore from "../../../profile_customization/ProfileCustomizationNavigationStore.tsx";
-import WidgetStore from "../../../user_profile/WidgetStore.tsx";
 
 require = fn;
 function discardPendingChanges() {
   UserSettingsAccountActionCreators.resetAllPending();
   WidgetActionCreatorsDefault.clearPendingWidgets();
 }
-let closure_8 = fn(1081).ProfileCustomizationSubsection;
-const RootNavigatorScreen = fn(9430).RootNavigatorScreen;
-const UserProfileSections = fn(6138).UserProfileSections;
+const RootNavigatorScreen = fn(10211).RootNavigatorScreen;
 const size = fn(2);
 let result = size.fileFinishedImporting("modules/user_settings/profiles/native/useProfileEditorExitHandling.tsx");
 
-export default function useProfileEditorExitHandling(location) {
-  const _location = location.location;
-  let hasUnsavedChanges = location.hasUnsavedChanges;
-  ({ isSubmitting, shouldBlockExit } = location);
+export default function useProfileEditorExitHandling(hasUnsavedChanges) {
+  hasUnsavedChanges = hasUnsavedChanges.hasUnsavedChanges;
+  ({ isSubmitting, shouldBlockExit } = hasUnsavedChanges);
+  const getReturnSection = hasUnsavedChanges.getReturnSection;
   let first;
   let onSave;
-  const nativeStackNavigation = _location(shouldBlockExit[12]).useNativeStackNavigation();
+  const nativeStackNavigation = hasUnsavedChanges(getReturnSection[9]).useNativeStackNavigation();
   const tmp2 = nativeStackNavigation(first.useState(false), 2);
   first = tmp2[0];
   closure_6 = tmp2[1];
   const effect = first.useEffect(
     () => () => {
-      const result = _location(7339).resetAndCloseUserProfileForm();
+      const result = hasUnsavedChanges(7255).resetAndCloseUserProfileForm();
       closure_1_6.resetState();
-      const obj = _location(7339);
-      hasUnsavedChanges(14580).clearPendingWidgets();
+      const obj = hasUnsavedChanges(7255);
+      shouldBlockExit(14671).clearPendingWidgets();
     },
     [],
   );
-  items = [onSave];
+  items = [onSave, getReturnSection];
   onSave = first.useCallback(
     onSave(function* () {
       closure_0 = tmp2;
-      closure_128_0 = (function hasPendingBoardChangesOnBoardTab() {
-        state = state.getState();
-        let hasUnsavedChangesResult = state.subsection === constants.USER_PROFILE;
-        if (hasUnsavedChangesResult) {
-          hasUnsavedChangesResult = tmp2 === constants2.WIDGETS;
-        }
-        if (hasUnsavedChangesResult) {
-          hasUnsavedChangesResult = closure_1_7.hasUnsavedChanges();
-        }
-        return hasUnsavedChangesResult;
-      })();
+      closure_128_0 = getReturnSection();
       yield onSave();
       closure_128_1 = value;
       let tmp8 = true === closure_128_1;
       if (tmp8) {
-        tmp8 = closure_128_0;
+        tmp8 = null != closure_128_0;
       }
       if (tmp8) {
-        (function selectYouScreenBoardTab() {
-          const rootNavigationRef = closure_1_0(dependencyMap[10]).getRootNavigationRef();
+        (function selectYouScreenTab(initialTab) {
+          const rootNavigationRef = closure_1_0(dependencyMap[7]).getRootNavigationRef();
           if (null != rootNavigationRef) {
             if (rootNavigationRef.isReady()) {
               const routes = rootNavigationRef.getRootState().routes;
               const found = routes.find((name) => name.name === constants.YOU);
               if (null != found) {
                 const obj2 = {};
-                const CommonActions = closure_1_0(dependencyMap[11]).CommonActions;
-                const obj3 = { initialTab: constants2.WIDGETS };
+                const CommonActions = closure_1_0(dependencyMap[8]).CommonActions;
+                const obj3 = { initialTab };
                 const merged = Object.assign(CommonActions.setParams(obj3));
                 obj2.source = found.key;
                 rootNavigationRef.dispatch(obj2);
               }
             }
           }
-          const obj = closure_1_0(dependencyMap[10]);
-        })();
+          const obj = closure_1_0(dependencyMap[7]);
+        })(closure_128_0);
       }
       return closure_128_1;
     }),
     items,
   );
   const items1 = [onSave];
-  const items2 = [_location, hasUnsavedChanges, onSave];
+  const items2 = [hasUnsavedChanges, onSave];
   const saveAndClose = first.useCallback(
     onSave(function* () {
       closure_1 = tmp5;
@@ -99,15 +86,9 @@ export default function useProfileEditorExitHandling(location) {
     items1,
   );
   const guardUnsavedChanges = first.useCallback((onContinue) => {
-    maybeShowUnsavedChangesAlertDefault({
-      location: _location,
-      hasUnsavedChanges,
-      onReset: discardPendingChanges,
-      onContinue,
-      onSave,
-    });
+    maybeShowUnsavedChangesAlertDefault({ hasUnsavedChanges, onReset: discardPendingChanges, onContinue, onSave });
   }, items2);
-  let obj = _location(shouldBlockExit[12]);
+  let obj = hasUnsavedChanges(getReturnSection[9]);
   let obj2 = first;
   if (hasUnsavedChanges) {
     let tmp8 = !isSubmitting;
@@ -119,19 +100,18 @@ export default function useProfileEditorExitHandling(location) {
   if (hasUnsavedChanges) {
     hasUnsavedChanges = !first;
   }
-  const preventRemove = _location(shouldBlockExit[11]).usePreventRemove(hasUnsavedChanges, (data) => {
+  const preventRemove = hasUnsavedChanges(getReturnSection[8]).usePreventRemove(hasUnsavedChanges, (data) => {
     const action = data.data.action;
     if (!shouldBlockExit) {
       const obj = {
-        location: action,
-        hasUnsavedChanges,
+        hasUnsavedChanges: action,
         onReset,
         onContinue() {
           return nativeStackNavigation.dispatch(action);
         },
         onSave,
       };
-      hasUnsavedChanges(shouldBlockExit[13])(obj);
+      shouldBlockExit(getReturnSection[10])(obj);
     }
   });
   const items3 = [first, nativeStackNavigation];

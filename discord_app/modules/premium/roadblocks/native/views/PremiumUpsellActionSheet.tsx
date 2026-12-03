@@ -2,9 +2,9 @@
 import nativeDefault from "../../../../../../discord_common/js/packages/tokens/native.tsx";
 import AnalyticsUtilsDefault from "../../../../../utils/AnalyticsUtils.tsx";
 import PremiumUtils from "../../../../../utils/PremiumUtils.tsx";
-import ChatInputUtils from "../../../../../utils/native/ChatInputUtils.tsx";
 import ActionSheetActionCreatorsDefault from "../../../../action_sheet/native/ActionSheetActionCreators.tsx";
-import LinearGradientDefault from "../../../../../../_runtime/05599_LinearGradient.js";
+import LinearGradientDefault from "../../../../../../_runtime/05697_LinearGradient.js";
+import ChatInputUtils from "../../../../../utils/native/ChatInputUtils.tsx";
 import FastImageDefault from "../../../../../components_native/common/FastImage.tsx";
 import openPremiumUpsellActionSheet from "../utils/openPremiumUpsellActionSheet.tsx";
 import noop from "../../../../../../_runtime/metro/00019__.js";
@@ -16,62 +16,65 @@ import UserStore from "../../../../../stores/UserStore.tsx";
 
 require = fn;
 function PremiumUpsellImage(arg0) {
-  ({ image, style, useReducedMotion } = arg0);
-  return collapsedCategories(FastImageDefault, {
-    source: image,
-    resizeMode: "contain",
-    style,
-    enableAnimation: !useReducedMotion,
-    accessible: false,
-  });
+  ({ ImageComponent, style } = arg0);
+  if (null != ImageComponent) {
+    const obj2 = { resizeMode: "contain", style, accessible: false };
+    let tmp6 = collapsedCategories(ImageComponent, obj2);
+  } else {
+    const obj = { source: tmp, resizeMode: "contain", style, enableAnimation: !tmp2, accessible: false };
+    tmp6 = collapsedCategories(FastImageDefault, obj);
+  }
+  return tmp6;
 }
 function PremiumUpsellHero(arg0) {
   ({ pageConfig, styles, useReducedMotion } = arg0);
   if (null != pageConfig.illustration) {
     const obj2 = { style: styles.hero, children: pageConfig.illustration };
-    let tmp13 = collapsedCategories(View, obj2);
+    let tmp = collapsedCategories(View, obj2);
   } else {
-    tmp13 = null;
-    if (null != pageConfig.image) {
-      if (null != pageConfig.imageGradientBackground) {
-        const obj3 = { style: styles.imageGradientBackgroundContainer, children: null };
-        const obj4 = {
-          colors: pageConfig.imageGradientBackground.colors,
-          start: pageConfig.imageGradientBackground.start,
-          end: pageConfig.imageGradientBackground.end,
-          style: styles.imageGradientBackground,
-          children: null,
-        };
-        const obj5 = { image: pageConfig.image, style: null, useReducedMotion: null };
-        items = [, ,];
-        ({ hero: arr2[0], image: arr2[1], imageInGradientBackground: arr2[2] } = styles);
-        obj5.style = items;
-        obj5.useReducedMotion = useReducedMotion;
-        obj4.children = collapsedCategories(PremiumUpsellImage, obj5);
-        obj3.children = collapsedCategories(LinearGradientDefault, obj4);
-        let tmp3 = collapsedCategories(View, obj3);
-      } else {
-        const obj = { image: pageConfig.image, style: null, useReducedMotion: null };
-        const items1 = [,];
-        ({ hero: arr[0], image: arr[1] } = styles);
-        obj.style = items1;
-        obj.useReducedMotion = useReducedMotion;
-        tmp3 = collapsedCategories(PremiumUpsellImage, obj);
-      }
+    if (null == pageConfig.image) {
+      tmp = null;
+    }
+    if (null != pageConfig.imageGradientBackground) {
+      const obj3 = { style: styles.imageGradientBackgroundContainer, children: null };
+      const obj5 = {
+        colors: pageConfig.imageGradientBackground.colors,
+        start: pageConfig.imageGradientBackground.start,
+        end: pageConfig.imageGradientBackground.end,
+        style: styles.imageGradientBackground,
+        children: null,
+      };
+      const obj9 = { image: null, ImageComponent: null, style: null, useReducedMotion: null };
+      ({ image: obj4.image, ImageComponent: obj4.ImageComponent } = pageConfig);
+      items = [, ,];
+      ({ hero: arr2[0], image: arr2[1], imageInGradientBackground: arr2[2] } = styles);
+      obj9.style = items;
+      obj9.useReducedMotion = useReducedMotion;
+      obj5.children = collapsedCategories(PremiumUpsellImage, obj9);
+      obj3.children = collapsedCategories(LinearGradientDefault, obj5);
+      let tmp4 = collapsedCategories(View, obj3);
+    } else {
+      const obj = { image: null, ImageComponent: null, style: null, useReducedMotion: null };
+      ({ image: obj.image, ImageComponent: obj.ImageComponent } = pageConfig);
+      const items1 = [,];
+      ({ hero: arr[0], image: arr[1] } = styles);
+      obj.style = items1;
+      obj.useReducedMotion = useReducedMotion;
+      tmp4 = collapsedCategories(PremiumUpsellImage, obj);
     }
   }
-  return tmp13;
+  return tmp;
 }
 const View = fn(17).View;
 const PremiumConstants = fn(1390);
 ({ PremiumSubscriptionSKUs: closure_10, PremiumTypes: closure_11, PremiumUpsellTypes: closure_12 } = PremiumConstants);
 const Constants = fn(1071);
 ({ AnalyticEvents: map1, AnalyticsPages: closure_14, ThemeTypes: closure_15 } = Constants);
-const ApplicationStreamFPS = fn(5944).ApplicationStreamFPS;
-const premiumMax = fn(9597).MAX_SCHEDULED_MESSAGES_PER_USER;
+const ApplicationStreamFPS = fn(5459).ApplicationStreamFPS;
+const premiumMax = fn(9893).MAX_SCHEDULED_MESSAGES_PER_USER;
 const jsxProd = fn(21);
 ({ jsx: closure_18, Fragment: closure_19, jsxs: closure_20 } = jsxProd);
-const createStyles = fn(5044);
+const createStyles = fn(5151);
 let obj2 = {
   hero: { alignSelf: "center", marginTop: nativeDefault.space.PX_16 },
   image: { width: 240, height: 144 },
@@ -308,7 +311,7 @@ export default function PremiumUpsellActionSheet(analyticsLocations) {
     description: null,
     analyticsPage: null,
     upsellType: null,
-    image: null,
+    ImageComponent: null,
     imageGradientBackground: null,
   };
   const intl16 = legacyProps(tmp3[19]).intl;
@@ -319,7 +322,7 @@ export default function PremiumUpsellActionSheet(analyticsLocations) {
   });
   obj19.analyticsPage = constants3.PREMIUM_UPSELL_STREAM_HIGH_QUALITY;
   obj19.upsellType = constants.STREAM_QUALITY_UPSELL;
-  obj19.image = analyticsLocations(tmp3[28]);
+  obj19.ImageComponent = legacyProps(tmp3[28]).WhatYouLoseHdVideoImage;
   const obj21 = {
     colors: null,
     start: legacyProps(tmp3[29]).HorizontalGradient.START,

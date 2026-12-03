@@ -2,8 +2,8 @@
 import nativeDefault from "../../../discord_common/js/packages/tokens/native.tsx";
 import util from "../../intl/index.native.tsx";
 import native from "../../design/void/native.tsx";
-import Text_Text from "../../design/components/Text/native/Text.tsx";
 import AlertActionCreatorsDefault from "../../actions/AlertActionCreators.tsx";
+import Text_Text from "../../design/components/Text/native/Text.tsx";
 import ActivityAnnouncementDefault from "native/ActivityAnnouncement.tsx";
 import noop from "../../../_runtime/metro/00019__.js";
 
@@ -21,7 +21,7 @@ function ConfirmActivityGateContent(children) {
 const View = fn(17).View;
 const jsxProd = fn(21);
 ({ jsx: closure_4, jsxs: hasOwnProperty } = jsxProd);
-const createStyles = fn(5044);
+const createStyles = fn(5151);
 const obj2 = {
   alertContainer: { display: "flex", alignItems: "center", padding: 8 },
   alertBodyText: {

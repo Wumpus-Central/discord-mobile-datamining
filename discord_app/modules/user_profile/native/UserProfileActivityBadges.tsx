@@ -1,15 +1,15 @@
 // discord_app/modules/user_profile/native/UserProfileActivityBadges.tsx
 import nativeDefault from "../../../../discord_common/js/packages/tokens/native.tsx";
-import Text_Text from "../../../design/components/Text/native/Text.tsx";
 import ActivityTypes from "../../../../discord_common/js/shared/shared-constants/ActivityTypes.tsx";
+import Text_Text from "../../../design/components/Text/native/Text.tsx";
 import GroupIcon from "../../../design/components/Icon/native/redesign/generated/GroupIcon.tsx";
 import AppsIcon2 from "../../../design/components/Icon/native/redesign/generated/AppsIcon.tsx";
 import conjurePresenceActivity from "../../conjure/presence/conjurePresenceActivity.tsx";
 import GameControllerIcon from "../../../design/components/Icon/native/redesign/generated/GameControllerIcon.tsx";
-import isEmbeddedActivityDefault from "../../activities/utils/isEmbeddedActivity.tsx";
 import utils from "../../content_inventory/utils.tsx";
-import MusicIcon from "../../../design/components/Icon/native/redesign/generated/MusicIcon.tsx";
+import isEmbeddedActivityDefault from "../../activities/utils/isEmbeddedActivity.tsx";
 import TvIcon from "../../../design/components/Icon/native/redesign/generated/TvIcon.tsx";
+import MusicIcon from "../../../design/components/Icon/native/redesign/generated/MusicIcon.tsx";
 import TopicsIcon from "../../../design/components/Icon/native/redesign/generated/TopicsIcon.tsx";
 import HourglassIcon from "../../../design/components/Icon/native/redesign/generated/HourglassIcon.tsx";
 import shouldShowActivityTimeBarDefault from "../utils/shouldShowActivityTimeBar.tsx";
@@ -20,7 +20,7 @@ require = fn;
 const View = fn(17).View;
 const jsxProd = fn(21);
 ({ jsx: closure_4, jsxs: hasOwnProperty } = jsxProd);
-const createStyles = fn(5044);
+const createStyles = fn(5151);
 let closure_6 = createStyles.createStyles({
   container: { display: "flex", flexDirection: "row", alignItems: "center", gap: 4 },
   bold: { fontWeight: "bold" },

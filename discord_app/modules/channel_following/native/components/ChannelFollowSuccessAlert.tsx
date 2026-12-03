@@ -1,9 +1,9 @@
 // discord_app/modules/channel_following/native/components/ChannelFollowSuccessAlert.tsx
 import applyDefault from "../../../../../_runtime/00012_apply.js";
 import util from "../../../../intl/index.native.tsx";
-import useThemeDefault from "../../../../hooks/useTheme.tsx";
-import FastImageDefault from "../../../../components_native/common/FastImage.tsx";
 import common_AlertDefault from "../../../../components_native/common/Alert.tsx";
+import FastImageDefault from "../../../../components_native/common/FastImage.tsx";
+import useThemeDefault from "../../../../hooks/useTheme.tsx";
 import noop from "../../../../../_runtime/metro/00019__.js";
 
 const require = globalThis.__r;
@@ -11,8 +11,8 @@ const require = globalThis.__r;
 require = fn;
 const jsxProd = fn(21);
 ({ jsx: c3, jsxs: closure_4 } = jsxProd);
-let items = [fn(11777), fn(11778), fn(11779)];
-let items1 = [fn(11780), fn(11781), fn(11782)];
+let items = [fn(11407), fn(11408), fn(11409)];
+let items1 = [fn(11410), fn(11411), fn(11412)];
 const items2 = [
   () => {
     const intl = util.intl;
@@ -55,7 +55,7 @@ const items2 = [
     return intl.string(util.t.jgC65t);
   },
 ];
-const createStyles = fn(5044);
+const createStyles = fn(5151);
 let closure_8 = createStyles.createStyles({
   text: { marginTop: 16, lineHeight: 20, textAlign: "center" },
   header: { textAlign: "center" },

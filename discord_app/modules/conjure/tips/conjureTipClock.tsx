@@ -33,18 +33,18 @@ export function nextConjureTipClockDelay(arg0, arr, arg2, arg3) {
     return diff;
   }
 }
-export function useConjureTipClock(entryActivityAtResult, arg1) {
-  _slicedToArray = entryActivityAtResult;
-  noop = arg1;
+export function useConjureTipClock(bound, memo) {
+  _slicedToArray = bound;
+  noop = memo;
   [first, closure_3] = noop.useState(() => Date.now());
-  items = [entryActivityAtResult, arg1, first];
+  items = [bound, memo, first];
   const effect = noop.useEffect(() => {
     if (null != timeout) {
       const _Date = Date;
       const timestamp = Date.now();
       timeout = tmp;
-      closure_1 = timestamp;
-      const mapped = closure_1.map((item) => closure_0 + item);
+      memo = timestamp;
+      const mapped = memo.map((item) => closure_0 + item);
       let num2 = 0;
       if (
         !mapped.some((item) => {

@@ -1,16 +1,16 @@
 // discord_app/modules/video_backgrounds/native/VideoBackgroundOptions.tsx
 import nativeDefault from "../../../../discord_common/js/packages/tokens/native.tsx";
-import FastImageDefault from "../../../components_native/common/FastImage.tsx";
 import getDefaultBackgroundDataDefault from "../getDefaultBackgroundData.native.tsx";
+import FastImageDefault from "../../../components_native/common/FastImage.tsx";
 import noop from "../../../../_runtime/metro/00019__.js";
 
 const require = globalThis.__r;
 
 const require = fn;
-const BLUR_BACKGROUND_OPTION = fn(6009).BLUR_BACKGROUND_OPTION;
+const BLUR_BACKGROUND_OPTION = fn(5528).BLUR_BACKGROUND_OPTION;
 const jsx = fn(21).jsx;
 const none = "none";
-const createStyles = fn(5044);
+const createStyles = fn(5151);
 let obj2 = { imageThumbnail: null };
 let size = {
   width: nativeDefault.modules.mobile.TABLE_ROW_ICON_SIZE,

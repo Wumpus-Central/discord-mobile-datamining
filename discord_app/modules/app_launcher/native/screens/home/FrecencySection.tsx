@@ -2,12 +2,12 @@
 import nativeDefault from "../../../../../../discord_common/js/packages/tokens/native.tsx";
 import util from "../../../../../intl/index.native.tsx";
 import GlobalUtils from "../../../../../utils/GlobalUtils.tsx";
-import _modDef1655 from "../../../../../../_runtime/metro/01655__.js";
-import Text_Text from "../../../../../design/components/Text/native/Text.tsx";
+import _modDef1656 from "../../../../../../_runtime/metro/01656__.js";
 import AppAnalyticsUtils from "../../../../app_analytics/AppAnalyticsUtils.tsx";
-import ChevronSmallDownIcon from "../../../../../design/components/Icon/native/redesign/generated/ChevronSmallDownIcon.tsx";
-import AppLauncherUtils from "../../../utils/AppLauncherUtils.tsx";
+import Text_Text from "../../../../../design/components/Text/native/Text.tsx";
 import AppLauncherTypes from "../../../AppLauncherTypes.tsx";
+import AppLauncherUtils from "../../../utils/AppLauncherUtils.tsx";
+import ChevronSmallDownIcon from "../../../../../design/components/Icon/native/redesign/generated/ChevronSmallDownIcon.tsx";
 import usePlaceholderSize from "../../hooks/usePlaceholderSize.tsx";
 import FrecencySectionStoreActionCreators from "FrecencySectionStoreActionCreators.tsx";
 import _slicedToArray from "../../../../../../_runtime/metro/00032__.js";
@@ -117,7 +117,7 @@ function FrecentApp(app) {
   if (null == app.section) {
     return null;
   } else {
-    const appLauncherIconSource = app(13023).getAppLauncherIconSource(app.section.application);
+    const appLauncherIconSource = app(12770).getAppLauncherIconSource(app.section.application);
     let obj = {
       style: disabled ? tmp.appContainerDisabled : tmp.appContainer,
       disabled,
@@ -149,22 +149,22 @@ function FrecentApp(app) {
     let tmp3 = null != appLauncherIconSource;
     if (tmp3) {
       const obj2 = { style: tmp.appIcon, source: appLauncherIconSource };
-      tmp3 = closure_11(onAppSelected(5731), obj2);
+      tmp3 = closure_11(onAppSelected(5864), obj2);
     }
     items = [tmp3];
     const obj3 = { submitting, style: tmp.submittingOverlay };
-    items[1] = closure_11(app(13032).SubmittingOverlay, obj3);
+    items[1] = closure_11(app(12782).SubmittingOverlay, obj3);
     obj.children = items;
-    return closure_12(app(6153).PressableOpacity, obj, app.applicationId);
+    return closure_12(app(6765).PressableOpacity, obj, app.applicationId);
   }
 }
 get_ActivityIndicator = fn(17);
 ({ View: hasOwnProperty, ScrollView: closure_6 } = get_ActivityIndicator);
-let FrecencySectionSelection = fn(13025).FrecencySectionSelection;
+let FrecencySectionSelection = fn(12772).FrecencySectionSelection;
 const AnalyticEvents = fn(1071).AnalyticEvents;
 const jsxProd = fn(21);
 ({ jsx: closure_11, jsxs: closure_12 } = jsxProd);
-const createStyles = fn(5044);
+const createStyles = fn(5151);
 let obj2 = {
   container: { marginBottom: nativeDefault.space.PX_16 },
   headerContainer: { flexDirection: "row", justifyContent: "space-between", alignItems: "center" },
@@ -536,7 +536,7 @@ export default function FrecencySection(loading) {
               const obj3 = { style, children: null };
               const obj4 = { color: "interactive-text-default", style: selection.contextMenuIcon };
               obj3.children = closure_2_11(ChevronSmallDownIcon.ChevronSmallDownIcon, obj4);
-              tmp5Result = closure_2_11(_modDef1655.View, obj3);
+              tmp5Result = closure_2_11(_modDef1656.View, obj3);
             }
           }
           items[1] = tmp5Result;

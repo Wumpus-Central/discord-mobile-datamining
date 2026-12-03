@@ -4,7 +4,7 @@ import useUploadDisabledDefault from "../useUploadDisabled.tsx";
 import noop from "../../../../../_runtime/metro/00019__.js";
 
 require = fn;
-let MediaKeyboardTarget = fn(1626).MediaKeyboardTarget;
+let MediaKeyboardTarget = fn(1627).MediaKeyboardTarget;
 const Constants = fn(1071);
 ({ ChannelTypesSets: hasOwnProperty, MAX_UPLOAD_COUNT: closure_6 } = Constants);
 const size = fn(2);
@@ -14,12 +14,12 @@ export default function useMediaKeyboardConfig(arg0) {
   ({ channel, context } = arg0);
   MediaKeyboardTarget = undefined;
   let mediaKeyboardDraftType;
-  const tmp4 = context(12240).useCanPostPollsInChannel(channel) && context.target !== MediaKeyboardTarget.COMMAND;
+  const tmp4 = context(8344).useCanPostPollsInChannel(channel) && context.target !== MediaKeyboardTarget.COMMAND;
   importDefault = tmp4;
   const tmp5 = useUploadDisabledDefault(channel);
   dependencyMap = tmp5;
-  let obj = context(12240);
-  let canStartThread = context(7629).useCanStartThread(channel);
+  let obj = context(8344);
+  let canStartThread = context(7675).useCanStartThread(channel);
   if (canStartThread) {
     const GUILD_THREADS_ONLY = mediaKeyboardDraftType.GUILD_THREADS_ONLY;
     canStartThread = !GUILD_THREADS_ONLY.has(channel.type);
@@ -30,11 +30,11 @@ export default function useMediaKeyboardConfig(arg0) {
   if (canStartThread) {
     canStartThread = !tmp;
   }
-  const tmp2Result = context(7629);
-  const tmp8 = context(10110).useIsAppLauncherEnabled(channel.id) && context.target !== MediaKeyboardTarget.COMMAND;
+  const tmp2Result = context(7675);
+  const tmp8 = context(12017).useIsAppLauncherEnabled(channel.id) && context.target !== MediaKeyboardTarget.COMMAND;
   MediaKeyboardTarget = tmp8;
-  const tmp2Result3 = context(10110);
-  mediaKeyboardDraftType = context(11089).getMediaKeyboardDraftType(context.target);
+  const tmp2Result3 = context(12017);
+  mediaKeyboardDraftType = context(11233).getMediaKeyboardDraftType(context.target);
   items = [context, tmp4, tmp5, mediaKeyboardDraftType, canStartThread, tmp8];
   return canStartThread.useMemo(() => {
     const target = context.target;

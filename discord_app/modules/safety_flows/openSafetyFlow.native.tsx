@@ -38,6 +38,7 @@ let closure_6 = async function _openSafetyFlow() {
           requiredAction = obj6.requiredAction;
           closure_130_1 = undefined;
           closure_130_2 = undefined;
+          closure_130_3 = undefined;
           c6 = 1;
           c7 = 1;
           return { value: "formatToPlainString", done: true };
@@ -56,29 +57,36 @@ let closure_6 = async function _openSafetyFlow() {
             if (requiredAction == null) {
               action = closure_131_4.getAction();
             }
-            if (action === closure_131_5.REQUIRE_SAFETY_FLOWS) {
-              c5 = 1;
-              c6 = 3;
-              c7 = 1;
-              const obj9 = { value: closure_131_0(closure_131_2[6]).settleAppStoreConsentReinstatement(), done: false };
-              return obj9;
-            } else {
-              closure_131_1(closure_131_2[4]).popWithKey(closure_131_0(closure_131_2[5]).SAFETY_FLOWS_MODAL_KEY);
-              const obj15 = closure_131_1(closure_131_2[4]);
+            closure_130_1 = action;
+            if (closure_130_1 !== closure_131_5.REQUIRE_SAFETY_FLOWS) {
+              const obj9 = {
+                location: closure_131_0(closure_131_2[5]).LEGACY_REQUIRED_ACTIONS_LOCATION_NATIVE,
+                requiredAction: closure_130_1,
+              };
+              if (!obj23.shouldUseSafetyFlowsForRequiredAction(obj9)) {
+                closure_131_1(closure_131_2[6]).popWithKey(closure_131_0(closure_131_2[5]).SAFETY_FLOWS_MODAL_KEY);
+                const obj15 = closure_131_1(closure_131_2[6]);
+              }
+              obj23 = closure_131_0(closure_131_2[4]);
             }
+            c5 = 1;
+            c6 = 3;
+            c7 = 1;
+            const obj11 = { value: closure_131_0(closure_131_2[7]).settleAppStoreConsentReinstatement(), done: false };
+            return obj11;
           }
         } else {
           if (2 === tmp7) {
             c5 = 0;
-            const obj11 = { task: null, initialScreen: null };
-            const obj13 = closure_131_1(closure_131_2[4]);
-            obj11.initialScreen = closure_131_0(closure_131_2[3]).SafetyFlowScreens.ERROR;
+            const obj12 = { task: null, initialScreen: null };
+            const obj13 = closure_131_1(closure_131_2[6]);
+            obj12.initialScreen = closure_131_0(closure_131_2[3]).SafetyFlowScreens.ERROR;
             obj13.pushLazy(
-              closure_131_0(closure_131_2[10])(closure_131_2[9], closure_131_2.paths),
-              obj11,
+              closure_131_0(closure_131_2[11])(closure_131_2[10], closure_131_2.paths),
+              obj12,
               closure_131_0(closure_131_2[5]).SAFETY_FLOWS_MODAL_KEY,
             );
-            const tmp46 = closure_131_0(closure_131_2[10])(closure_131_2[9], closure_131_2.paths);
+            const tmp46 = closure_131_0(closure_131_2[11])(closure_131_2[10], closure_131_2.paths);
           } else if (3 === tmp7) {
             if (arg0 === 1) {
               c7 = 3;
@@ -86,13 +94,13 @@ let closure_6 = async function _openSafetyFlow() {
             } else if (arg0 === 2) {
               c5 = 0;
               c7 = 3;
-              const obj12 = { value, done: true };
-              return obj12;
+              const obj14 = { value, done: true };
+              return obj14;
             } else if (value) {
               c6 = 4;
               c7 = 1;
-              const obj14 = { value: closure_131_0(closure_131_2[7]).getCurrentTask(), done: false };
-              return obj14;
+              const obj17 = { value: closure_131_0(closure_131_2[8]).getCurrentTask(), done: false };
+              return obj17;
             } else {
               c5 = 0;
               c7 = 3;
@@ -106,25 +114,25 @@ let closure_6 = async function _openSafetyFlow() {
               } else if (arg0 === 2) {
                 c5 = 0;
                 c7 = 3;
-                const obj17 = { value, done: true };
-                return obj17;
+                const obj18 = { value, done: true };
+                return obj18;
               } else {
-                closure_130_1 = value;
-                if (null != closure_130_1) {
+                closure_130_2 = value;
+                if (null != closure_130_2) {
                   if (!obj22.isAppStoreConsentReinstatementEnabledForSession()) {
                     if (
-                      closure_130_1.task_type === closure_131_0(closure_131_2[3]).TaskType.APP_STORE_PARENTAL_REVOCATION
+                      closure_130_2.task_type === closure_131_0(closure_131_2[3]).TaskType.APP_STORE_PARENTAL_REVOCATION
                     ) {
                       c6 = 5;
                       c7 = 1;
-                      const obj18 = {
-                        value: closure_131_0(closure_131_2[8]).settleAppStoreAgeSignalReport(),
+                      const obj19 = {
+                        value: closure_131_0(closure_131_2[9]).settleAppStoreAgeSignalReport(),
                         done: false,
                       };
-                      return obj18;
+                      return obj19;
                     }
                   }
-                  obj22 = closure_131_0(closure_131_2[6]);
+                  obj22 = closure_131_0(closure_131_2[7]);
                 }
               }
             } else if (5 === tmp7) {
@@ -134,13 +142,13 @@ let closure_6 = async function _openSafetyFlow() {
               } else if (arg0 === 2) {
                 c5 = 0;
                 c7 = 3;
-                const obj19 = { value, done: true };
-                return obj19;
+                const obj20 = { value, done: true };
+                return obj20;
               } else {
                 c6 = 6;
                 c7 = 1;
-                const obj20 = { value: closure_131_0(closure_131_2[7]).getCurrentTask(), done: false };
-                return obj20;
+                const obj21 = { value: closure_131_0(closure_131_2[8]).getCurrentTask(), done: false };
+                return obj21;
               }
             } else if (arg0 === 1) {
               c7 = 3;
@@ -151,14 +159,14 @@ let closure_6 = async function _openSafetyFlow() {
               const obj = { value, done: true };
               return obj;
             } else {
-              closure_130_1 = value;
+              closure_130_2 = value;
               if (null == value) {
                 c5 = 0;
                 c7 = 3;
                 return { value: "JSON", done: "JSON" };
               }
             }
-            closure_130_2 = (function getInitialScreenForTask(task_type) {
+            closure_130_3 = (function getInitialScreenForTask(task_type) {
               if (task_type.task_type === closure_1_0(dependencyMap[3]).TaskType.AGE_VERIFICATION) {
                 let UPDATE_APP = closure_1_0(dependencyMap[3]).SafetyFlowScreens.AGE_VERIFICATION;
               } else if (task_type.task_type === closure_1_0(dependencyMap[3]).TaskType.PARENTAL_CONSENT_CONNECTION) {
@@ -171,16 +179,16 @@ let closure_6 = async function _openSafetyFlow() {
                 UPDATE_APP = closure_1_0(dependencyMap[3]).SafetyFlowScreens.UPDATE_APP;
               }
               return UPDATE_APP;
-            })(closure_130_1);
-            const obj21 = { task: closure_130_1, initialScreen: closure_130_2 };
-            const obj7 = closure_131_1(closure_131_2[4]);
+            })(closure_130_2);
+            const obj24 = { task: closure_130_2, initialScreen: closure_130_3 };
+            const obj7 = closure_131_1(closure_131_2[6]);
             obj7.pushLazy(
-              closure_131_0(closure_131_2[10])(closure_131_2[9], closure_131_2.paths),
-              obj21,
+              closure_131_0(closure_131_2[11])(closure_131_2[10], closure_131_2.paths),
+              obj24,
               closure_131_0(closure_131_2[5]).SAFETY_FLOWS_MODAL_KEY,
             );
             c5 = 0;
-            const tmp29 = closure_131_0(closure_131_2[10])(closure_131_2[9], closure_131_2.paths);
+            const tmp29 = closure_131_0(closure_131_2[11])(closure_131_2[10], closure_131_2.paths);
           }
           c5 = 0;
           c7 = 3;
@@ -188,11 +196,11 @@ let closure_6 = async function _openSafetyFlow() {
         }
         c7 = 3;
       }
-    } catch (tmp66) {
-      closure_4 = tmp66;
+    } catch (tmp68) {
+      closure_4 = tmp68;
       if (tmp4 === c5) {
         c7 = tmp2;
-        throw tmp66;
+        throw tmp68;
       } else {
         c6 = tmp;
       }

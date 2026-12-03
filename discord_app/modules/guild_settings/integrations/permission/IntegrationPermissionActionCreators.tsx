@@ -1,9 +1,9 @@
 // discord_app/modules/guild_settings/integrations/permission/IntegrationPermissionActionCreators.tsx
 import applyDefault from "../../../../../_runtime/00012_apply.js";
 import DispatcherDefault from "../../../../Dispatcher.tsx";
-import ApplicationCommandTypes from "../../../application_commands/ApplicationCommandTypes.tsx";
 import ApplicationCommandUtils from "../../../application_commands/ApplicationCommandUtils.tsx";
 import IntegrationPermissionUtils from "IntegrationPermissionUtils.tsx";
+import ApplicationCommandTypes from "../../../application_commands/ApplicationCommandTypes.tsx";
 import asyncGeneratorStep from "../../../../../_runtime/00005_asyncGeneratorStep.js";
 
 const require = globalThis.__r;

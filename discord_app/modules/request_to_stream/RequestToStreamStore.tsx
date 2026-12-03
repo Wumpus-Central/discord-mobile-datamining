@@ -1,8 +1,8 @@
 // discord_app/modules/request_to_stream/RequestToStreamStore.tsx
 import initializeDefault from "../../../discord_common/js/packages/flux/index.tsx";
 import DispatcherDefault from "../../Dispatcher.tsx";
-import MessageRecordUtils from "../messages/MessageRecordUtils.tsx";
 import StreamKeyUtilsAll from "../go_live/utils/StreamKeyUtils.tsx";
+import MessageRecordUtils from "../messages/MessageRecordUtils.tsx";
 import RequestToStreamNewEntryPointExperimentDefault from "RequestToStreamNewEntryPointExperiment.tsx";
 import _slicedToArray from "../../../_runtime/metro/00032__.js";
 import AuthenticationStore from "../../stores/AuthenticationStore.tsx";

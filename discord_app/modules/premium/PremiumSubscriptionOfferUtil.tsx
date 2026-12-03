@@ -1,12 +1,12 @@
 // discord_app/modules/premium/PremiumSubscriptionOfferUtil.tsx
 import initialize from "../../../discord_common/js/packages/flux/index.tsx";
 import Server from "../../flow/Server.tsx";
-import _modDef2170 from "../../../_runtime/metro/02170__.js";
+import _modDef2171 from "../../../_runtime/metro/02171__.js";
 import usePremiumTrialOffer from "hooks/usePremiumTrialOffer.android.tsx";
-import hooks_usePremiumDiscountOffer from "hooks/usePremiumDiscountOffer.android.tsx";
+import PremiumSubscriptionTrialUtil from "PremiumSubscriptionTrialUtil.tsx";
+import usePremiumDiscountOffer from "hooks/usePremiumDiscountOffer.android.tsx";
 import useDiscountOfferDefault from "hooks/useDiscountOffer.tsx";
 import UserOfferActionCreators from "UserOfferActionCreators.tsx";
-import PremiumSubscriptionTrialUtil from "PremiumSubscriptionTrialUtil.tsx";
 import ReverseTrialUtils from "ReverseTrialUtils.native.tsx";
 import _slicedToArray from "../../../_runtime/metro/00032__.js";
 import noop from "../../../_runtime/metro/00019__.js";
@@ -29,7 +29,7 @@ function getDiscountInfo(active_discount_id) {
           if (gesture !== active_discount_id) {
             if (colors !== active_discount_id) {
               if (state !== active_discount_id) {
-                if (set !== active_discount_id) {
+                if (dependencyMap !== active_discount_id) {
                   if (timestampProducer === active_discount_id) {
                     const obj4 = { duration: 1, percentage: 20, discountId: active_discount_id };
                     return obj4;
@@ -95,8 +95,8 @@ function useHasDiscountApplied() {
   let tmp4 = null != prop;
   if (tmp4) {
     const _Date = Date;
-    tmp4 = _modDef2170(Date.now()) <= _modDef2170(prop);
-    const tmp6Result = _modDef2170(Date.now());
+    tmp4 = _modDef2171(Date.now()) <= _modDef2171(prop);
+    const tmp6Result = _modDef2171(Date.now());
   }
   return tmp4;
 }
@@ -106,7 +106,7 @@ const result = size.fileFinishedImporting("modules/premium/PremiumSubscriptionOf
 export function useIsInPremiumOfferExperience() {
   const premiumTrialOffer = usePremiumTrialOffer.usePremiumTrialOffer();
   const hasActiveTrial = PremiumSubscriptionTrialUtil.useHasActiveTrial();
-  hooks_usePremiumDiscountOffer;
+  usePremiumDiscountOffer;
   if (typeof useHasDiscountApplied === "function") {
     items = [SubscriptionStore];
     const stateFromStores = initialize.useStateFromStores(items, () => SubscriptionStore.getPremiumTypeSubscription());
@@ -120,8 +120,8 @@ export function useIsInPremiumOfferExperience() {
     let tmp11 = null != prop;
     if (tmp11) {
       const _Date = Date;
-      tmp11 = _modDef2170(Date.now()) <= _modDef2170(prop);
-      const tmp13Result = _modDef2170(Date.now());
+      tmp11 = _modDef2171(Date.now()) <= _modDef2171(prop);
+      const tmp13Result = _modDef2171(Date.now());
     }
     return null != premiumTrialOffer || hasActiveTrial || null != tmp6 || tmp11;
   } else {
@@ -149,7 +149,7 @@ export function useFetchChurnUserDiscountOffer(arg0) {
   const tmp3 = useDiscountOfferDefault(collapsedCategories);
   const tmp4 = useDiscountOfferDefault(closure_1_19);
   const tmp5 = useDiscountOfferDefault(closure_1_11);
-  const tmp6 = useDiscountOfferDefault(set);
+  const tmp6 = useDiscountOfferDefault(dependencyMap);
   [tmp8, require] = noop.useState(false);
   const tmp7 = _slicedToArray(noop.useState(false), 2);
   [tmp10, tmp11] = noop.useState(false);
@@ -224,8 +224,8 @@ export function useShouldFetchChurnOffer() {
     let tmp8 = null != prop;
     if (tmp8) {
       const _Date = Date;
-      tmp8 = _modDef2170(Date.now()) <= _modDef2170(prop);
-      const tmp10Result = _modDef2170(Date.now());
+      tmp8 = _modDef2171(Date.now()) <= _modDef2171(prop);
+      const tmp10Result = _modDef2171(Date.now());
     }
     let tmp13 = null !== stateFromStores && stateFromStores.hasPremiumNitroMonthly && !tmp8;
     if (tmp13) {

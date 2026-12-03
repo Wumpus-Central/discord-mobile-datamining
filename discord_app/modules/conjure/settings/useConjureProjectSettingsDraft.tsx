@@ -693,7 +693,7 @@ export default function useConjureProjectSettingsDraft(arg0, arg1) {
                         obj6.guild_id = guild_id;
                       }
                       closure_21(true);
-                      dependencyMap(null);
+                      dependencyMap2(null);
                       closure_2_25(null);
                       c3 = 2;
                       if (changed) {

@@ -1,6 +1,6 @@
 // discord_app/modules/media_keyboard/native/useUploadDisabled.tsx
-import FakePlaceholderPrivateChannel from "../../channel/FakePlaceholderPrivateChannel.tsx";
 import DraftStore from "../../../stores/DraftStore.tsx";
+import FakePlaceholderPrivateChannel from "../../channel/FakePlaceholderPrivateChannel.tsx";
 import PermissionStore from "../../../stores/PermissionStore.tsx";
 import UploadAttachmentStore from "../../../stores/UploadAttachmentStore.tsx";
 import Constants from "../../../Constants.tsx";

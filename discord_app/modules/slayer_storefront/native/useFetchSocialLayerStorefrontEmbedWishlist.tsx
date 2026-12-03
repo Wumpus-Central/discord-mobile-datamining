@@ -1,7 +1,7 @@
 // discord_app/modules/slayer_storefront/native/useFetchSocialLayerStorefrontEmbedWishlist.tsx
-import maybeFetchUserProfileDefault from "../../user_profile/maybeFetchUserProfile.tsx";
 import WishlistFetchSource from "../../wishlists/WishlistFetchSource.tsx";
 import WishlistActionCreatorsDefault from "../../wishlists/WishlistActionCreators.tsx";
+import maybeFetchUserProfileDefault from "../../user_profile/maybeFetchUserProfile.tsx";
 import noop from "../../../../_runtime/metro/00019__.js";
 import UserProfileStore from "../../user_profile/UserProfileStore.tsx";
 import WishlistStore from "../../wishlists/WishlistStore.tsx";
@@ -15,11 +15,11 @@ let closure_8 = {
   user: "Array",
   profile: "formatToPlainString",
   wishlistId: "defineProperty",
-  wishlist: "nl-SX",
-  updatedAt: "nl",
-  storedUpdatedAt: false,
-  fetching: null,
-  error: null,
+  wishlist: null,
+  updatedAt: null,
+  storedUpdatedAt: null,
+  fetching: "hidden",
+  error: "center",
 };
 const size = fn(2);
 const result = size.fileFinishedImporting(

@@ -6,10 +6,10 @@ import ChannelStore from "../../stores/ChannelStore.tsx";
 const require = fn;
 let set = new Set();
 let obj = {
-  layoutType: fn(4903).ForumLayout.LIST,
-  sortOrder: fn(4902).ThreadSortOrder.CREATION_DATE,
+  layoutType: fn(5010).ForumLayout.LIST,
+  sortOrder: fn(5009).ThreadSortOrder.CREATION_DATE,
   tagFilter: set,
-  tagSetting: fn(4904).ThreadSearchTagSetting.MATCH_SOME,
+  tagSetting: fn(5011).ThreadSearchTagSetting.MATCH_SOME,
 };
 let closure_6 = function ForumChannelStoreState(set, get) {
   obj = Object.create(new.target.prototype);

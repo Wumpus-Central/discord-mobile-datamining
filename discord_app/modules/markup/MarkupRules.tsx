@@ -23,7 +23,7 @@ import ChannelStore from "../../stores/ChannelStore.tsx";
 import GuildRoleStore from "../../stores/GuildRoleStore.tsx";
 import GuildStore from "../../stores/GuildStore.tsx";
 import UserStore from "../../stores/UserStore.tsx";
-import t_mod from "../../../_runtime/metro/02070__.js";
+import t_mod from "../../../_runtime/metro/02071__.js";
 import combineMarkupRules_mod from "combineMarkupRules.tsx";
 import "apply";
 import apply_mod from "../../../_runtime/00012_apply.js";
@@ -38,7 +38,7 @@ function parseLink(arg0) {
     const obj2 = { type: "text", content: arg0[1] };
     let obj3 = obj2;
   } else {
-    obj3 = { type: "link", content: null, target: null, title: "code" };
+    obj3 = { type: "link", content: null, target: null, title: "color" };
     const obj4 = { type: "text", content: punycodeLinkResult.displayTarget };
     items = [obj4];
     obj3.content = items;
@@ -249,8 +249,8 @@ const Constants = fn(1071);
   MARKDOWN_SPOILER_REGEXP: closure_10,
   MARKDOWN_STATIC_ROUTE_NAME_REGEXP: closure_11,
 } = Constants);
-const SUB_COMMAND_KEY_SEPARATOR = fn(7074).SUB_COMMAND_KEY_SEPARATOR;
-const GAME_MENTION_RAW_RE = fn(7075).GAME_MENTION_RAW_RE;
+const SUB_COMMAND_KEY_SEPARATOR = fn(6631).SUB_COMMAND_KEY_SEPARATOR;
+const GAME_MENTION_RAW_RE = fn(6632).GAME_MENTION_RAW_RE;
 const re14 = /^( *>>> +([\s\S]*))|^( *>(?!>>) +[^\n]*(\n *>(?!>>) +[^\n]*)*\n?)/;
 const re15 = /^$|\n *$/;
 const re16 = /^ *>>> ?/;
@@ -1057,9 +1057,32 @@ const omitResult5 = apply.omit(importDefaultResult3Result, [
   "soundboard",
 ]);
 let apply = apply_mod;
+const obj25 = {};
 const omitResult6 = apply.omit(importDefaultResult3Result, ["codeBlock", "blockQuote", "br"]);
 let apply = apply_mod;
-const omitResult7 = apply.omit(importDefaultResult3Result, ["codeBlock", "br", "inlineCode"]);
+const merged7 = Object.assign(
+  apply.pick(importDefaultResult3Result, [
+    "escape",
+    "emoticon",
+    "text",
+    "strong",
+    "em",
+    "u",
+    "s",
+    "inlineCode",
+    "timestamp",
+  ]),
+);
+const obj26 = {};
+const merged8 = Object.assign(importDefaultResult3Result.emoji);
+obj26.match = function match(arg0, nested, arg2) {
+  let match = null;
+  if (nested.nested) {
+    match = importDefaultResult3Result.emoji.match(arg0, nested, arg2);
+  }
+  return match;
+};
+obj25.emoji = obj26;
 let items2 = [
   {
     highlightWord: {
@@ -1162,7 +1185,7 @@ let items2 = [
 let combineMarkupRules = combineMarkupRules_mod;
 let apply = apply_mod;
 items2[1] = apply.omit(importDefaultResult3Result, ["url"]);
-const obj25 = {
+const obj27 = {
   highlightWord: {
     order: -1,
     match(arr, parseDepth) {
@@ -1259,17 +1282,7 @@ const obj25 = {
     },
   },
 };
-const pickResult = apply.pick(importDefaultResult3Result, [
-  "escape",
-  "emoticon",
-  "text",
-  "strong",
-  "em",
-  "u",
-  "s",
-  "inlineCode",
-  "timestamp",
-]);
+const omitResult7 = apply.omit(importDefaultResult3Result, ["codeBlock", "br", "inlineCode"]);
 const size = fn(2);
 let result = size.fileFinishedImporting("modules/markup/MarkupRules.tsx");
 
@@ -1283,18 +1296,8 @@ export default {
   GUILD_EVENT_RULES: omitResult6,
   PROFILE_BIO_RULES: omitResult5,
   AUTO_MODERATION_SYSTEM_MESSAGE_RULES: combineMarkupRules(items2),
-  NATIVE_SEARCH_RESULT_LINK_RULES: omitResult7,
-  POLL_RULES: apply.pick(importDefaultResult3Result, [
-    "escape",
-    "emoticon",
-    "text",
-    "strong",
-    "em",
-    "u",
-    "s",
-    "inlineCode",
-    "timestamp",
-  ]),
+  NATIVE_SEARCH_RESULT_LINK_RULES: apply.omit(importDefaultResult3Result, ["codeBlock", "br", "inlineCode"]),
+  POLL_RULES: obj25,
 };
 export { hydrateRoleMention };
 export { hydrateUserMention };

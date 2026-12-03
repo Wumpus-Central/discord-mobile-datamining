@@ -1,6 +1,6 @@
 // discord_app/modules/payments/OrderSigningErrors.tsx
-import PaymentConstants from "PaymentConstants.tsx";
 import BillingErrorDefault from "../../errors/BillingError.tsx";
+import PaymentConstants from "PaymentConstants.tsx";
 import OrderConstants from "OrderConstants.tsx";
 import size from "../../../_runtime/metro/00002__.js";
 
@@ -8,8 +8,8 @@ const ConstraintReasonCode = OrderConstants.ConstraintReasonCode;
 const OrderClientErrorCode = PaymentConstants.OrderClientErrorCode;
 const result = size.fileFinishedImporting("modules/payments/OrderSigningErrors.tsx");
 
-export function getOrderSigningError(body2) {
-  const unsatisfied_constraints = body2.unsatisfied_constraints;
+export function getOrderSigningError(unsatisfied_constraints) {
+  unsatisfied_constraints = unsatisfied_constraints.unsatisfied_constraints;
   let someResult;
   if (unsatisfied_constraints != null) {
     someResult = unsatisfied_constraints.some(
@@ -20,7 +20,7 @@ export function getOrderSigningError(body2) {
     const tmp102 = new BillingErrorDefault("", BillingErrorDefault.ErrorCodes.BILLING_PURCHASE_BLOCKED_BY_RESTRICTION);
     return tmp102;
   } else {
-    const error = body2.error;
+    const error = unsatisfied_constraints.error;
     let tmp2 = null;
     if (null != error) {
       tmp2 = null;

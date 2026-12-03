@@ -25,6 +25,22 @@ const result = size.fileFinishedImporting("modules/intelligence_layer/search/Sma
 
 export const NlpSearchUserExperiment = apexExperiment;
 export const NlpSearchGuildExperiment = apexExperiment1;
+export function guildIsDiscoverable(guildId) {
+  let obj = arg1;
+  if (arg1 === undefined) {
+    obj = GuildStore;
+  }
+  guild = obj.getGuild(guildId);
+  let flag;
+  if (guild != null) {
+    const features = guild.features;
+    flag = features.has(GuildFeatures.DISCOVERABLE);
+  }
+  if (flag == null) {
+    flag = false;
+  }
+  return flag;
+}
 export function isNlpSearchEnabled(guildId, suggested_searches) {
   guild = GuildStore.getGuild(guildId);
   let flag;
@@ -40,10 +56,10 @@ export function isNlpSearchEnabled(guildId, suggested_searches) {
       return true;
     } else {
       const obj2 = { location: suggested_searches };
-      let enabled = apexExperiment.getConfig(obj2).enabled;
+      let enabled = apexExperiment.getConfig(obj2, { autoTrackExposure: false }).enabled;
       const obj3 = { guildId, location: suggested_searches };
       if (enabled) {
-        enabled = apexExperiment1.getConfig(obj3).enabled;
+        enabled = apexExperiment1.getConfig(obj3, { autoTrackExposure: false }).enabled;
       }
       return enabled;
     }
@@ -61,16 +77,18 @@ export function useIsNlpSearchEnabled(guildId, fetch_answer) {
     () => {
       let tmp2 = null != closure_0;
       if (tmp2) {
-        guild = GuildStore.getGuild(tmp);
-        let flag;
-        if (guild != null) {
-          const features = guild.features;
-          flag = features.has(GuildFeatures.DISCOVERABLE);
+        if (GuildStore !== undefined) {
+          guild = GuildStore.getGuild(tmp);
+          let flag;
+          if (guild != null) {
+            const features = guild.features;
+            flag = features.has(GuildFeatures.DISCOVERABLE);
+          }
+          if (flag == null) {
+            flag = false;
+          }
+          tmp2 = flag;
         }
-        if (flag == null) {
-          flag = false;
-        }
-        tmp2 = flag;
       }
       return tmp2;
     },
@@ -81,14 +99,14 @@ export function useIsNlpSearchEnabled(guildId, fetch_answer) {
     guildId,
     fetch_answer,
   );
-  let enabled = apexExperiment.useConfig({ location: fetch_answer }).enabled;
+  let enabled = apexExperiment.useConfig({ location: fetch_answer }, { autoTrackExposure: false }).enabled;
   if (guildId == null) {
     const str = "";
   }
   if (stateFromStores) {
     if (!isConversationDebugUXEnabled) {
       if (enabled) {
-        enabled = apexExperiment1.useConfig(obj4).enabled;
+        enabled = apexExperiment1.useConfig(obj4, { autoTrackExposure: false }).enabled;
       }
       isConversationDebugUXEnabled = enabled;
     }

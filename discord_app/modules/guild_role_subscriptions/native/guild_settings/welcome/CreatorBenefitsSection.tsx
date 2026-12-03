@@ -2,8 +2,8 @@
 import nativeDefault from "../../../../../../discord_common/js/packages/tokens/native.tsx";
 import util from "../../../../../intl/index.native.tsx";
 import shared from "../../../../../design/shared.tsx";
-import useThemeDefault from "../../../../../hooks/useTheme.tsx";
 import Text_Text from "../../../../../design/components/Text/native/Text.tsx";
+import useThemeDefault from "../../../../../hooks/useTheme.tsx";
 import AvatarRoseExample from "../../../../../design/components/mana-assets/native/generated/AvatarRoseExample.native.tsx";
 import AvatarLokyExample from "../../../../../design/components/mana-assets/native/generated/AvatarLokyExample.native.tsx";
 import AvatarGraggleExample from "../../../../../design/components/mana-assets/native/generated/AvatarGraggleExample.native.tsx";
@@ -123,10 +123,10 @@ function BenefitAvatar(Avatar) {
   return hasOwnProperty(View, obj);
 }
 const View = fn(17).View;
-let closure_4 = fn(16831).CREATOR_REVENUE_SHARE_PERCENTAGE;
+let closure_4 = fn(16999).CREATOR_REVENUE_SHARE_PERCENTAGE;
 const jsxProd = fn(21);
 ({ jsx: hasOwnProperty, jsxs: closure_6 } = jsxProd);
-const createStyles = fn(5044);
+const createStyles = fn(5151);
 let obj2 = {
   horizontalContainer: { flex: 1, flexDirection: "row" },
   benefitAvatarContainer: {

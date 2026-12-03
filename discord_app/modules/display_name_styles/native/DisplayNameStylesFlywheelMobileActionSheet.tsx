@@ -11,10 +11,10 @@ require = fn;
 const View = fn(17).View;
 const Constants = fn(1071);
 ({ UserSettingsSections: closure_6, Fonts: metroImportDefault } = Constants);
-const ContentDismissActionType = fn(4890).ContentDismissActionType;
+const ContentDismissActionType = fn(4997).ContentDismissActionType;
 const jsxProd = fn(21);
 ({ jsx: closure_9, jsxs: closure_10 } = jsxProd);
-const createStyles = fn(5044);
+const createStyles = fn(5151);
 let closure_11 = createStyles.createStyles(() => {
   const obj = {
     content: { alignItems: "center", paddingHorizontal: nativeDefault.space.PX_16 },
@@ -62,20 +62,22 @@ export default function DisplayNameStylesFlywheelMobileActionSheet(markAsDismiss
   markAsDismissed = markAsDismissed.markAsDismissed;
   let enabled2;
   const ref = enabled2.useRef(null);
-  const enabled = enabled2.useContext(markAsDismissed(5058).AccessibilityPreferencesContext).reducedMotion.enabled;
-  const isThemeDarkResult = markAsDismissed(5051).isThemeDark(ref(5253)());
+  const enabled = enabled2.useContext(markAsDismissed(5165).AccessibilityPreferencesContext).reducedMotion.enabled;
+  const isThemeDarkResult = markAsDismissed(5158).isThemeDark(ref(5956)());
   const tmp6 = closure_11();
-  let obj2 = markAsDismissed(5051);
+  let obj2 = markAsDismissed(5158);
   items = [UserStore];
   const stateFromStores = markAsDismissed(504).useStateFromStores(items, () => currentUser.getCurrentUser());
   let obj3 = markAsDismissed(504);
-  let result = ref(2175).canUsePremiumProfileCustomization(stateFromStores);
+  let result = ref(2176).canUsePremiumProfileCustomization(stateFromStores);
   dependencyMap = result;
-  let obj4 = ref(2175);
-  enabled2 = markAsDismissed(9153).useTryItOutMobileRefreshConfig("DisplayNameStylesFlywheelMobileActionSheet").enabled;
+  let obj4 = ref(2176);
+  enabled2 = markAsDismissed(14959).useTryItOutMobileRefreshConfig(
+    "DisplayNameStylesFlywheelMobileActionSheet",
+  ).enabled;
   const intl = markAsDismissed(1112).intl;
   const string = intl.string;
-  const tmp9 = ref(3304);
+  const tmp9 = ref(3381);
   if (result) {
     let stringResult = string(tmp9.TyUdka);
   } else {
@@ -98,11 +100,11 @@ export default function DisplayNameStylesFlywheelMobileActionSheet(markAsDismiss
     openUserSettings.openUserSettings(
       { screen: c2 ? timestampProducer.PROFILE_CUSTOMIZATION : timestampProducer.PROFILE_CUSTOMIZATION_TRY_IT_OUT },
       () => {
-        markAsDismissed(7395).runAfterInteractions(() => {
-          markAsDismissed(8110).openUserSettings({ screen: constants.DISPLAY_NAME_STYLES }, () => {
+        markAsDismissed(7307).runAfterInteractions(() => {
+          markAsDismissed(8164).openUserSettings({ screen: constants.DISPLAY_NAME_STYLES }, () => {
             closure_1_0(constants.TAKE_ACTION);
-            const result = closure_2_0(5076).UNSAFE_markDismissibleContentAsDismissed(
-              closure_2_0(4877).DismissibleContent.DISPLAY_NAME_STYLES_FLYWHEEL_MOBILE_PROFILE_COACHMARK,
+            const result = closure_2_0(5183).UNSAFE_markDismissibleContentAsDismissed(
+              closure_2_0(4984).DismissibleContent.DISPLAY_NAME_STYLES_FLYWHEEL_MOBILE_PROFILE_COACHMARK,
               { dismissAction: constants.INDIRECT_ACTION },
             );
           });
@@ -121,7 +123,7 @@ export default function DisplayNameStylesFlywheelMobileActionSheet(markAsDismiss
   const obj6 = { ref, onDismiss: callback2, startExpanded: true, handleDisabled: true, children: null };
   const obj7 = { style: tmp6.content, children: null };
   const items4 = [
-    closure_9(markAsDismissed(5607).ActionSheetHeaderBar, {
+    closure_9(markAsDismissed(7557).ActionSheetHeaderBar, {
       onPress() {
         const current = ref.current;
         if (current != null) {
@@ -137,17 +139,17 @@ export default function DisplayNameStylesFlywheelMobileActionSheet(markAsDismiss
   const obj9 = { style: tmp6.imageContainer, children: null };
   let tmp14Result = enabled;
   if (enabled) {
-    tmp14Result = closure_9(tmp2(19311).DisplayNameStylesV2AbstractUI, { resizeMode: "contain" });
+    tmp14Result = closure_9(tmp2(19492).DisplayNameStylesV2AbstractUI, { resizeMode: "contain" });
   }
   const items5 = [tmp14Result];
   let tmp14Result2 = !enabled;
   if (!enabled) {
     const obj10 = { source: null, style: null, resizeMode: "contain" };
-    const obj11 = { uri: tmp4(19315) };
+    const obj11 = { uri: tmp4(19496) };
     obj10.source = obj11;
     obj10.style = tmp6.image;
-    tmp14Result2 = closure_9(tmp4(5731), obj10);
-    const tmp4Result = tmp4(5731);
+    tmp14Result2 = closure_9(tmp4(5864), obj10);
+    const tmp4Result = tmp4(5864);
   }
   items5[1] = tmp14Result2;
   obj9.children = items5;
@@ -160,8 +162,8 @@ export default function DisplayNameStylesFlywheelMobileActionSheet(markAsDismiss
   }
   obj12.color = str2;
   const intl2 = tmp2(1112).intl;
-  obj12.children = intl2.string(ref(3304).Uzms61);
-  items4[2] = closure_9(markAsDismissed(5635).Text, obj12);
+  obj12.children = intl2.string(ref(3381).Uzms61);
+  items4[2] = closure_9(markAsDismissed(5670).Text, obj12);
   const obj13 = { variant: "body-lg/medium", style: tmp6.subtitle, color: null, children: null };
   if (isThemeDarkResult) {
     str = "text-overlay-light";
@@ -169,22 +171,22 @@ export default function DisplayNameStylesFlywheelMobileActionSheet(markAsDismiss
   const obj14 = { bottom: true, children: null };
   obj13.color = str;
   obj13.children = stringResult;
-  items4[3] = closure_9(markAsDismissed(5635).Text, obj13);
+  items4[3] = closure_9(markAsDismissed(5670).Text, obj13);
   const obj15 = { style: tmp6.actions, children: null };
   const obj16 = { text: null, variant: "primary", size: "lg", onPress: null };
   const intl3 = tmp2(1112).intl;
   obj16.text = intl3.string(markAsDismissed(1112).t["4P5I8V"]);
   obj16.onPress = callback;
-  const items6 = [closure_9(markAsDismissed(5642).Button, obj16)];
+  const items6 = [closure_9(markAsDismissed(5684).Button, obj16)];
   const obj17 = { text: null, variant: "secondary", size: "lg", onPress: null };
   const intl4 = tmp2(1112).intl;
   obj17.text = intl4.string(markAsDismissed(1112).t.TulDPl);
   obj17.onPress = callback1;
-  items6[1] = closure_9(markAsDismissed(5642).Button, obj17);
+  items6[1] = closure_9(markAsDismissed(5684).Button, obj17);
   obj15.children = items6;
   items4[4] = closure_10(View, obj15);
   obj7.children = items4;
   obj14.children = closure_10(View, obj7);
-  obj6.children = closure_9(markAsDismissed(7481).SafeAreaPaddingView, obj14);
-  return closure_9(markAsDismissed(5272).BottomSheet, obj6);
+  obj6.children = closure_9(markAsDismissed(7524).SafeAreaPaddingView, obj14);
+  return closure_9(markAsDismissed(7552).BottomSheet, obj6);
 }

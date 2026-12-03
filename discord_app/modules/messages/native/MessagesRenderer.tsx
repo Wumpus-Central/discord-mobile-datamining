@@ -7,17 +7,17 @@ import PlatformUtils from "../../../utils/PlatformUtils.tsx";
 import KeyboardTypes from "../../keyboard/native/KeyboardTypes.tsx";
 import CodedLink from "../../coded_links/CodedLink.tsx";
 import InviteTypeUtils from "../../instant_invite/InviteTypeUtils.tsx";
-import Client from "../../../flow/Client.tsx";
-import QuestTypes from "../../quests/QuestTypes.tsx";
 import MessageActionCreatorsDefault from "../../../actions/MessageActionCreators.tsx";
-import messages_MessagesUtils from "MessagesUtils.tsx";
+import QuestTypes from "../../quests/QuestTypes.tsx";
+import Client from "../../../flow/Client.tsx";
 import QuestActionCreators from "../../quests/QuestActionCreators.tsx";
+import messages_MessagesUtils from "MessagesUtils.tsx";
+import computeScrollData from "../../chat/native/computeScrollData.tsx";
+import NativeChatUtilsDefault from "../../chat/native/NativeChatUtils.tsx";
+import ChatChangesetUpdateTracker from "../../chat/native/ChatChangesetUpdateTracker.tsx";
 import MessageImpressionAnalyticsHelpers from "MessageImpressionAnalyticsHelpers.tsx";
 import useSocialLayerStorefrontEmbedData from "../../slayer_storefront/native/useSocialLayerStorefrontEmbedData.tsx";
 import openMediaModalOverlayAltTextSheetDefault from "../../media_viewer/native/components/overlay/openMediaModalOverlayAltTextSheet.tsx";
-import NativeChatUtilsDefault from "../../chat/native/NativeChatUtils.tsx";
-import ChatChangesetUpdateTracker from "../../chat/native/ChatChangesetUpdateTracker.tsx";
-import computeScrollData from "../../chat/native/computeScrollData.tsx";
 import MessagesHandlers from "MessagesHandlers.tsx";
 import MessageDataSnowflakeUtils from "snowflake/MessageDataSnowflakeUtils.tsx";
 import NavigationSpanTrackerDefault from "../../tti_analytics/native/navigation/NavigationSpanTracker.tsx";
@@ -52,9 +52,9 @@ function isLoadingAtTop(arg0, arg1) {
     return false;
   }
 }
-let closure_6 = fn(9091).updateShouldShowJumpToPresentButton;
-let closure_7 = fn(4956).getUserCommunicationDisabledVersion;
-const Changeset = fn(8226).Changeset;
+let closure_6 = fn(9832).updateShouldShowJumpToPresentButton;
+let closure_7 = fn(5063).getUserCommunicationDisabledVersion;
+const Changeset = fn(8305).Changeset;
 const Constants = fn(1071);
 ({
   ActivityActionTypes: closure_11,
@@ -114,35 +114,41 @@ class MessagesRenderer {
       if (visibleMessages.length > 0) {
         const obj3 = { visibleMessages, source };
         const result = QuestActionCreators.questsVisibleMobileMessagesChanged(obj3);
-        const tmp2Result5 = MessageImpressionAnalyticsHelpers;
-        const result1 = tmp2Result5.handleAnnouncementMessageViewTracking(
+        const tmp2Result6 = MessageImpressionAnalyticsHelpers;
+        const result1 = tmp2Result6.handleAnnouncementMessageViewTracking(
           visibleMessages,
           merged.shouldTrackAnnouncementMessageViews,
           merged.guildId,
           merged.channel,
         );
-        const tmp2Result6 = MessageImpressionAnalyticsHelpers;
-        const result2 = tmp2Result6.handleOfficialMessageViewTracking(
+        const tmp2Result7 = MessageImpressionAnalyticsHelpers;
+        const result2 = tmp2Result7.handleOfficialMessageViewTracking(
           visibleMessages,
           merged.shouldTrackOfficialMessageViews,
           merged.guildId,
           merged.channel,
         );
-        const tmp2Result7 = MessageImpressionAnalyticsHelpers;
-        const result3 = tmp2Result7.handleRichPresenceInviteEmbedViewTracking(
+        const tmp2Result8 = MessageImpressionAnalyticsHelpers;
+        const result3 = tmp2Result8.handleRichPresenceInviteEmbedViewTracking(
           visibleMessages,
           merged.shouldTrackRichPresenceInviteEmbedViews,
           merged.guildId,
           merged.channel,
         );
-        const tmp2Result8 = MessageImpressionAnalyticsHelpers;
-        const result4 = tmp2Result8.handleVoiceInviteEmbedViewTracking(
+        const tmp2Result9 = MessageImpressionAnalyticsHelpers;
+        const result4 = tmp2Result9.handleVoiceInviteEmbedViewTracking(
           visibleMessages,
           merged.shouldTrackVoiceInviteEmbedViews,
           merged.guildId,
           merged.channel,
         );
         const tmp2Result = QuestActionCreators;
+        const result5 = MessageImpressionAnalyticsHelpers.handleGameOrganizationInviteEmbedViewTracking(
+          visibleMessages,
+          merged.guildId,
+          merged.channel,
+        );
+        const tmp2Result10 = MessageImpressionAnalyticsHelpers;
       }
       const obj2 = {
         firstVisibleMessageRowIndex,

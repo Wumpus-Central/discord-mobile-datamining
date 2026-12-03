@@ -2,15 +2,15 @@
 import nativeDefault from "../../../../discord_common/js/packages/tokens/native.tsx";
 import util from "../../../intl/index.native.tsx";
 import LinkUtils from "../../links/LinkUtils.tsx";
-import MediaFormatTesters from "../../messages/MediaFormatTesters.tsx";
 import MediaPostEmbedUtils from "../MediaPostEmbedUtils.tsx";
 import MediaPostThumbnailUtils from "../MediaPostThumbnailUtils.tsx";
+import MediaFormatTesters from "../../messages/MediaFormatTesters.tsx";
 import MediaFormatParamUtils from "../../media/MediaFormatParamUtils.tsx";
 import AgeVerificationUtils from "../../age_assurance/AgeVerificationUtils.tsx";
-import ExplicitMediaRedactionUtils from "../../explicit_media_redaction/ExplicitMediaRedactionUtils.tsx";
-import MediaPostEmbedStore2 from "../MediaPostEmbedStore.tsx";
 import useAuthorWithProcessedColor from "../../messages/native/renderer/system_messages/useAuthorWithProcessedColor.tsx";
 import formatUsernameOnClickDefault from "../../messages/native/renderer/system_messages/formatUsernameOnClick.tsx";
+import ExplicitMediaRedactionUtils from "../../explicit_media_redaction/ExplicitMediaRedactionUtils.tsx";
+import MediaPostEmbedStore2 from "../MediaPostEmbedStore.tsx";
 import get_ActivityIndicator from "../../../../_runtime/metro/00017__.js";
 import DevSettingsStore from "../../devtools/dev_settings/DevSettingsStore.tsx";
 import ChannelStore from "../../../stores/ChannelStore.tsx";
@@ -110,7 +110,7 @@ export default function createMediaPostPreviewEmbedContent(message, roleStyle, u
             if (mediaPostEmbedCommonData.shouldShowBlurredThumbnailImage) {
               const obj5 = {};
               const merged = Object.assign(mediaPostEmbedCommonData);
-              obj5.blurredCoverImage = React3.resolveAssetSource(tmp10(14555)).uri;
+              obj5.blurredCoverImage = React3.resolveAssetSource(tmp10(14646)).uri;
               obj5.footer = formatToPartsResult;
               obj5.ctaButtonColor = tmp11;
               return obj5;
@@ -122,9 +122,13 @@ export default function createMediaPostPreviewEmbedContent(message, roleStyle, u
               if (!value) {
                 value = DevSettingsStore.get("obscure_blur_effect_self_harm_content_enabled");
               }
-              const isPendingScanVersionResult = ExplicitMediaRedactionUtils.isPendingScanVersion(
-                mediaPostEmbedCommonData.contentScanVersion,
-              );
+              let isPendingScanVersionResult = value;
+              if (value) {
+                isPendingScanVersionResult = ExplicitMediaRedactionUtils.isPendingScanVersion(
+                  mediaPostEmbedCommonData.contentScanVersion,
+                );
+                const tmpResult13 = ExplicitMediaRedactionUtils;
+              }
               let result = value;
               if (value) {
                 result = ExplicitMediaRedactionUtils.shouldAgeVerifyForExplicitMedia();
@@ -187,7 +191,6 @@ export default function createMediaPostPreviewEmbedContent(message, roleStyle, u
               obj7.obscureHideControls = isVerifiedTeenResult;
               obj7.obscureIsOpaque = value;
               obj7.ctaButtonColor = tmp11;
-              const tmpResult13 = ExplicitMediaRedactionUtils;
             }
             tmp15 =
               null != mediaPostEmbedCommonData.coverImage &&

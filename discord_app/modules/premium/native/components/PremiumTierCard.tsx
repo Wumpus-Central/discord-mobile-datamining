@@ -2,24 +2,24 @@
 import nativeDefault from "../../../../../discord_common/js/packages/tokens/native.tsx";
 import ConstantsIOS from "../../../../ConstantsIOS.tsx";
 import PremiumUtils from "../../../../utils/PremiumUtils.tsx";
-import LinearGradientDefault from "../../../../../_runtime/05599_LinearGradient.js";
+import LinearGradientDefault from "../../../../../_runtime/05697_LinearGradient.js";
 import FastImageDefault from "../../../../components_native/common/FastImage.tsx";
 import Card from "../../../../design/components/Card/native/Card.native.tsx";
-import _modDef9148 from "../../../../../_runtime/metro/09148__.js";
-import _modDef9149 from "../../../../../_runtime/metro/09149__.js";
-import _modDef9240 from "../../../../../_runtime/metro/09240__.js";
-import _modDef9245 from "../../../../../_runtime/metro/09245__.js";
-import _modDef14057 from "../../../../../_runtime/metro/14057__.js";
-import _modDef14058 from "../../../../../_runtime/metro/14058__.js";
+import _modDef8517 from "../../../../../_runtime/metro/08517__.js";
+import _modDef10023 from "../../../../../_runtime/metro/10023__.js";
+import _modDef10077 from "../../../../../_runtime/metro/10077__.js";
+import _modDef10078 from "../../../../../_runtime/metro/10078__.js";
+import _modDef13937 from "../../../../../_runtime/metro/13937__.js";
+import _modDef13938 from "../../../../../_runtime/metro/13938__.js";
 import noop from "../../../../../_runtime/metro/00019__.js";
 
 require = fn;
 const View = fn(17).View;
 const PremiumTypes = fn(1390).PremiumTypes;
-const getPremiumGradientColor = fn(9127).getPremiumGradientColor;
+const getPremiumGradientColor = fn(5949).getPremiumGradientColor;
 const jsxProd = fn(21);
 ({ jsx: closure_6, Fragment: metroImportDefault, jsxs: closure_8 } = jsxProd);
-const createStyles = fn(5044);
+const createStyles = fn(5151);
 let obj2 = {
   header: { marginTop: 24, padding: 16 },
   textLogoTier0: { width: 158, height: 32 },
@@ -63,11 +63,11 @@ export default function _default(premiumType) {
   }
   obj2.style = textLogoTier2;
   if (PremiumTypes.TIER_0 === premiumType) {
-    let tmp5Result = _modDef14057;
+    let tmp5Result = _modDef13937;
   } else if (PremiumTypes.TIER_1 === premiumType) {
-    tmp5Result = _modDef14058;
+    tmp5Result = _modDef13938;
   } else if (PremiumTypes.TIER_2 === premiumType) {
-    tmp5Result = _modDef9245;
+    tmp5Result = _modDef8517;
   }
   obj2.source = tmp5Result;
   obj.children = timestampProducer(tmp9, obj2);
@@ -83,11 +83,11 @@ export default function _default(premiumType) {
   const obj4 = { accessible: false, importantForAccessibility: "no", style: items1, source: null };
   items1[1] = wumpusLogoTier2;
   if (PremiumTypes.TIER_0 === premiumType) {
-    let tmp5Result4 = _modDef9148;
+    let tmp5Result4 = _modDef10023;
   } else if (PremiumTypes.TIER_1 === premiumType) {
-    tmp5Result4 = _modDef9149;
+    tmp5Result4 = _modDef10077;
   } else if (PremiumTypes.TIER_2 === premiumType) {
-    tmp5Result4 = _modDef9240;
+    tmp5Result4 = _modDef10078;
   }
   const obj5 = { children: null };
   obj4.source = tmp5Result4;

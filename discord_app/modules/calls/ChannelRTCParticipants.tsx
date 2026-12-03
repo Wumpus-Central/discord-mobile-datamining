@@ -1,12 +1,12 @@
 // discord_app/modules/calls/ChannelRTCParticipants.tsx
 import apply from "../../../_runtime/00012_apply.js";
-import ContentClassificationEmbeddedActivityFilterExperiment2 from "../activities/ContentClassificationEmbeddedActivityFilterExperiment.tsx";
-import ContentClassificationReference from "../content_classification/ContentClassificationReference.tsx";
 import ActivityTypes from "../../../discord_common/js/shared/shared-constants/ActivityTypes.tsx";
-import NicknameUtilsDefault from "../../utils/NicknameUtils.tsx";
 import StreamKeyUtils from "../go_live/utils/StreamKeyUtils.tsx";
+import NicknameUtilsDefault from "../../utils/NicknameUtils.tsx";
 import getParticipantUserKeyDefault from "getParticipantUserKey.tsx";
 import useIsSpeaking from "../../hooks/useIsSpeaking.tsx";
+import ContentClassificationEmbeddedActivityFilterExperiment2 from "../activities/ContentClassificationEmbeddedActivityFilterExperiment.tsx";
+import ContentClassificationReference from "../content_classification/ContentClassificationReference.tsx";
 import useAvatarDecoration from "../collectibles/avatar_decorations/useAvatarDecoration.tsx";
 import EmbeddedActivitiesStore from "../activities/EmbeddedActivitiesStore.tsx";
 import FramesStore from "../frames/FramesStore.tsx";
@@ -62,12 +62,12 @@ function sortKey(type) {
     return "" + str4 + getParticipantUserKeyDefault(type.userNick, type.user) + "\u0003";
   }
 }
-const CallConstants = fn(5694);
+const CallConstants = fn(5359);
 ({ isStreamParticipant: closure_15, ParticipantTypes: closure_16 } = CallConstants);
 const ChannelTypes = fn(1071).ChannelTypes;
-const FramesConstants = fn(6938);
+const FramesConstants = fn(5347);
 ({ asLaunched, getFrameLaunchChannelId } = FramesConstants);
-const Constants = fn(5856);
+const Constants = fn(5363);
 ({ MediaEngineContextTypes: closure_18, Features: closure_19 } = Constants);
 const __EMBEDDED_ACTIVITIES__ = "__EMBEDDED_ACTIVITIES__";
 const ChannelRTCParticipantsIndexes = {
@@ -256,11 +256,11 @@ prototype["updateStageSpeaker"] = function updateStageSpeaker(id) {
   const stageSpeakerIds2 = self.stageSpeakerIds;
   stageSpeakerIds2.delete(id);
 };
-prototype["updateParticipantSpeaking"] = function updateParticipantSpeaking(f90724) {
+prototype["updateParticipantSpeaking"] = function updateParticipantSpeaking(f88566) {
   const self = this;
-  const userId = f90724;
+  const userId = f88566;
   let flag;
-  if (this.participants[f90724] != null) {
+  if (this.participants[f88566] != null) {
     flag = arr.reduce((acc, type) => {
       let flag = acc;
       if (type.type === constants.USER) {
@@ -302,10 +302,10 @@ prototype["updateParticipantSpeaking"] = function updateParticipantSpeaking(f907
   }
   return flag;
 };
-prototype["updateParticipantQuality"] = function updateParticipantQuality(f90730, maxResolution, maxFrameRate) {
+prototype["updateParticipantQuality"] = function updateParticipantQuality(f88572, maxResolution, maxFrameRate) {
   const self = this;
   let flag;
-  if (this.participants[f90730] != null) {
+  if (this.participants[f88572] != null) {
     flag = arr.reduce((acc, type) => {
       let flag = acc;
       if (type.type === constants.STREAM) {

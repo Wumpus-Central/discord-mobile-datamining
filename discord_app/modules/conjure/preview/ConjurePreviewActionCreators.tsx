@@ -2,6 +2,7 @@
 import DispatcherDefault from "../../../Dispatcher.tsx";
 import HTTPUtils from "../../../../discord_common/js/packages/http-utils/HTTPUtils.tsx";
 import ConjureProjectTypes from "../projects/ConjureProjectTypes.tsx";
+import conjurePreviewSurface from "conjurePreviewSurface.tsx";
 import leaveFrame from "../../frames/leaveFrame.tsx";
 import ConjurePlatformUtilsDefault from "../shared/ConjurePlatformUtils.native.tsx";
 import conjurePausedPreviewViews from "conjurePausedPreviewViews.tsx";
@@ -10,7 +11,22 @@ import ConjureProjectStore from "../projects/ConjureProjectStore.tsx";
 import ConjurePreviewPauseStore from "ConjurePreviewPauseStore.tsx";
 
 require = fn;
-let closure_8 = async function _loadConjurePreviewDm() {
+function leaveConjureBuilderPreviewFrames(projectId) {
+  const project = ConjureProjectStore.getProject(projectId);
+  let prop;
+  if (project != null) {
+    prop = project.preview_application_id;
+  }
+  if (null != prop) {
+    const conjureBuilderPreviewFrames = conjurePreviewSurface.getConjureBuilderPreviewFrames(prop);
+    for (const item10017 of conjureBuilderPreviewFrames) {
+      let obj2 = leaveFrame;
+      let leaveFrameResult = obj2.leaveFrame(item10017.id);
+      continue;
+    }
+  }
+}
+let closure_9 = async function _loadConjurePreviewDm() {
   closure_2 = tmp2;
   closure_1 = tmp5;
   const HTTP = HTTPUtils.HTTP;
@@ -20,7 +36,7 @@ let closure_8 = async function _loadConjurePreviewDm() {
   closure_130_1(closure_130_2[7]).dispatch({ type: "CHANNEL_CREATE", channel: closure_129_1 });
   return closure_129_1.id;
 };
-let closure_4 = fn(4897).createChannelRecordFromServer;
+let closure_4 = fn(5004).createChannelRecordFromServer;
 const Endpoints = fn(1071).Endpoints;
 const size = fn(2);
 const result = size.fileFinishedImporting("modules/conjure/preview/ConjurePreviewActionCreators.tsx");
@@ -59,7 +75,9 @@ export function pauseConjurePreview(projectId, id) {
   DispatcherDefault.dispatch({ type: "CONJURE_PREVIEW_PAUSED_SET", projectId, paused: true });
   const obj2 = { type: "CONJURE_PREVIEW_PAUSED_SET", projectId, paused: true };
   leaveFrame.leaveFrame(id);
+  leaveConjureBuilderPreviewFrames(projectId);
 }
+export { leaveConjureBuilderPreviewFrames };
 export function resumeConjurePreview(projectId) {
   if (ConjurePreviewPauseStore.isPaused(projectId)) {
     const obj2 = { type: "CONJURE_PREVIEW_PAUSED_SET", projectId, paused: false };
@@ -77,7 +95,7 @@ export function wakeConjurePreview(projectId) {
 }
 export function loadConjurePreviewDm() {
   const self = this;
-  const apply = closure_8.apply;
+  const apply = closure_9.apply;
   if (typeof apply === "unknown") {
     let applyArgumentsResult = HermesBuiltin.applyArguments(self);
   } else {

@@ -11,7 +11,7 @@ import noop from "../../../../../_runtime/metro/00019__.js";
 import AuthenticationStore from "../../../../stores/AuthenticationStore.tsx";
 import ChannelStore from "../../../../stores/ChannelStore.tsx";
 
-const _modDef10323 = tmp4(10323);
+const _modDef14107 = tmp4(14107);
 require = fn;
 function ManageSelfSpeakerRow(channel) {
   channel = channel.channel;
@@ -24,7 +24,7 @@ function ManageSelfSpeakerRow(channel) {
     id = channel.id;
   }
   const tmp8 =
-    useAudienceRequestToSpeakStateDefault(stateFromStores, id) === channel(6804).RequestToSpeakStates.ON_STAGE;
+    useAudienceRequestToSpeakStateDefault(stateFromStores, id) === channel(5759).RequestToSpeakStates.ON_STAGE;
   importDefault = tmp8;
   const intl = tmp(1112).intl;
   const string = intl.string;
@@ -35,9 +35,9 @@ function ManageSelfSpeakerRow(channel) {
     stringResult = string(t["8Joh+p"]);
   }
   if (tmp8) {
-    let MicrophoneArrowRightIcon = tmp(10319).GroupArrowDownIcon;
+    let MicrophoneArrowRightIcon = tmp(14103).GroupArrowDownIcon;
   } else {
-    MicrophoneArrowRightIcon = tmp(10321).MicrophoneArrowRightIcon;
+    MicrophoneArrowRightIcon = tmp(14105).MicrophoneArrowRightIcon;
   }
   let obj2 = {
     onPress: function handleSetSelfSpeaker() {
@@ -59,14 +59,14 @@ function ManageSelfSpeakerRow(channel) {
     trailing: null,
   };
   const tmp5Result = useAudienceRequestToSpeakStateDefault(stateFromStores, id);
-  obj2.trailing = closure_9(channel(1187).Icon, { source: _modDef10323 });
-  return closure_9(channel(6145).TableRow, obj2);
+  obj2.trailing = closure_9(channel(1187).Icon, { source: _modDef14107 });
+  return closure_9(channel(6756).TableRow, obj2);
 }
 const View = fn(17).View;
-let closure_8 = fn(6801).REQUEST_TO_SPEAK_SHEET_KEY;
+let closure_8 = fn(5983).REQUEST_TO_SPEAK_SHEET_KEY;
 const jsxProd = fn(21);
 ({ jsx: closure_9, jsxs: closure_10 } = jsxProd);
-const createStyles = fn(5044);
+const createStyles = fn(5151);
 let obj2 = { container: { backgroundColor: nativeDefault.colors.BACKGROUND_SURFACE_HIGH } };
 let closure_11 = createStyles.createStyles(obj2);
 const size = fn(2);
@@ -77,20 +77,20 @@ export default function RequestToSpeakActionSheet(channelId) {
   let first;
   let first1;
   noop = undefined;
-  const token = channelId(5608).useToken(first(575).modules.mobile.TABLE_ROW_PADDING);
-  const obj = channelId(5608);
+  const token = channelId(5661).useToken(first(575).modules.mobile.TABLE_ROW_PADDING);
+  const obj = channelId(5661);
   const tmp3 = first;
   items = [];
   const tmp5 = closure_11();
-  const tmp6 = first(6380);
-  items[HermesBuiltin.arraySpread(channelId.analyticsLocations, 0)] = first(6381).REQUEST_TO_SPEAK;
+  const tmp6 = first(7566);
+  items[HermesBuiltin.arraySpread(channelId.analyticsLocations, 0)] = first(7593).REQUEST_TO_SPEAK;
   const arraySpreadResult = HermesBuiltin.arraySpread(channelId.analyticsLocations, 0);
   const items1 = [ChannelStore];
   const stateFromStores = channelId(504).useStateFromStores(items1, () => ChannelStore.getChannel(channelId));
   const obj2 = channelId(504);
-  const stageParticipantsCount = channelId(6862).useStageParticipantsCount(
+  const stageParticipantsCount = channelId(5996).useStageParticipantsCount(
     channelId,
-    channelId(6856).StageChannelParticipantNamedIndex.ALL_REQUESTED_TO_SPEAK,
+    channelId(5990).StageChannelParticipantNamedIndex.ALL_REQUESTED_TO_SPEAK,
   );
   const tmp10 = first1(noop.useState(0), 2);
   first = tmp10[0];
@@ -133,11 +133,11 @@ export default function RequestToSpeakActionSheet(channelId) {
     };
     const obj9 = { hasIcons: true, children: null };
     const obj10 = { channel: stateFromStores };
-    const items2 = [closure_9(tmp(10324).RequestToSpeakSwitchRow, obj10)];
+    const items2 = [closure_9(tmp(14108).RequestToSpeakSwitchRow, obj10)];
     const obj11 = { channel: stateFromStores };
     items2[1] = closure_9(ManageSelfSpeakerRow, obj11);
     obj9.children = items2;
-    const items3 = [closure_10(tmp(6141).TableRowGroup, obj9)];
+    const items3 = [closure_10(tmp(6847).TableRowGroup, obj9)];
     const obj12 = { style: null, children: null };
     const obj13 = { paddingHorizontal: token };
     obj12.style = obj13;
@@ -147,20 +147,20 @@ export default function RequestToSpeakActionSheet(channelId) {
     const _HermesInternal = HermesInternal;
     obj15.numHands = "" + stageParticipantsCount;
     obj14.children = intl.format(tmp(1112).t["5z7q5a"], obj15);
-    obj12.children = closure_9(tmp(5635).Text, obj14);
+    obj12.children = closure_9(tmp(5670).Text, obj14);
     items3[1] = closure_9(View, obj12);
     obj8.children = items3;
-    const items4 = [closure_10(tmp(6116).Stack, obj8)];
+    const items4 = [closure_10(tmp(5669).Stack, obj8)];
     const obj16 = { channel: stateFromStores, height: null };
     const _Math = Math;
     obj16.height = Math.max(first1 - first - 8, 0);
-    items4[1] = closure_9(tmp3(10329), obj16);
+    items4[1] = closure_9(tmp3(14113), obj16);
     obj7.children = items4;
-    obj6.children = closure_10(tmp(6116).Stack, obj7);
-    obj5.children = closure_9(tmp(5276).BottomSheetScrollView, obj6);
-    obj4.children = closure_9(tmp(5272).BottomSheet, obj5);
-    tmp14 = closure_9(tmp(6380).AnalyticsLocationProvider, obj4);
-    const tmp3Result = tmp3(10329);
+    obj6.children = closure_10(tmp(5669).Stack, obj7);
+    obj5.children = closure_9(tmp(6895).BottomSheetScrollView, obj6);
+    obj4.children = closure_9(tmp(7552).BottomSheet, obj5);
+    tmp14 = closure_9(tmp(7566).AnalyticsLocationProvider, obj4);
+    const tmp3Result = tmp3(14113);
   }
   return tmp14;
 }

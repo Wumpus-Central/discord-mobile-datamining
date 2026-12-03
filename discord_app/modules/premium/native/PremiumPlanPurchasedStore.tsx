@@ -1,7 +1,7 @@
 // discord_app/modules/premium/native/PremiumPlanPurchasedStore.tsx
 import ReactBatchUpdates from "../../../../discord_common/js/shared/utils/ReactBatchUpdates.native.tsx";
-import AnalyticsLocationDefault from "../../app_analytics/AnalyticsLocation.tsx";
 import openPremiumPlanSelectionActionSheetDefault from "openPremiumPlanSelectionActionSheet.tsx";
+import AnalyticsLocationDefault from "../../app_analytics/AnalyticsLocation.tsx";
 import ActionSheetStore from "../../action_sheet/native/ActionSheetStore.tsx";
 
 const require = globalThis.__r;
@@ -95,7 +95,7 @@ export function reset() {
       isPaymentSuccess: false,
       mobileWebRedirectCheckoutStatus: str,
       onPaymentSuccess: "isArray",
-      onPaymentDismiss: "code",
+      onPaymentDismiss: "backgroundColor",
     });
   });
 }

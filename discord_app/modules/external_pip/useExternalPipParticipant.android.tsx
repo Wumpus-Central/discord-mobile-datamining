@@ -56,14 +56,14 @@ function getExternalPipSelectedParticipant(batchedStoreListener, selectedPartici
     obj = closure_9;
   }
 }
-const ParticipantTypes = fn(5694).ParticipantTypes;
-const VoicePanelModes = fn(11792).VoicePanelModes;
+const ParticipantTypes = fn(5359).ParticipantTypes;
+const VoicePanelModes = fn(11424).VoicePanelModes;
 let closure_9 = {
   participantType: "formatToPlainString",
   selectedParticipantId: "delete",
   selectedParticipantSpeaking: 0,
   selectedParticipantStreamId: null,
-  selectedParticipantUserId: "Force self harm content obscure blur effect on for message media and embeds",
+  selectedParticipantUserId: "normalize",
 };
 let items = [ChannelRTCStore, ApplicationStreamingStore, AuthenticationStore, MediaEngineStore];
 const size = fn(2);

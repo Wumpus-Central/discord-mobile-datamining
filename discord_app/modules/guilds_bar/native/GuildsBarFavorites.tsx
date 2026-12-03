@@ -31,10 +31,10 @@ export default noop.memo(function GuildsBarFavorites() {
   const memo = noop.useMemo(
     () => ({
       onPress() {
-        closure_1_1(18051)(closure_1_5);
+        closure_1_1(18219)(closure_1_5);
       },
       onLongPress() {
-        closure_1_1(17877)();
+        closure_1_1(18045)();
       },
     }),
     [],
@@ -64,8 +64,8 @@ export default noop.memo(function GuildsBarFavorites() {
     config: memo,
     accessibilityActions,
     onAccessibilityAction,
-    label: 0,
-    externalChildren: null,
+    label: null,
+    externalChildren: "box-none",
     expandedChildren: null,
     children: null,
   };
@@ -88,8 +88,8 @@ export default noop.memo(function GuildsBarFavorites() {
     config: memo,
     accessibilityActions,
     onAccessibilityAction,
-    label: 0,
-    externalChildren: null,
+    label: null,
+    externalChildren: "box-none",
     expandedChildren: null,
     children: null,
   });

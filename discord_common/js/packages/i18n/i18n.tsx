@@ -1,11 +1,10 @@
 // discord_common/js/packages/i18n/i18n.tsx
 import getSystemLocale from "getSystemLocale.tsx";
-import _modDef2031 from "../../../../_runtime/metro/02031__.js";
+import _modDef2032 from "../../../../_runtime/metro/02032__.js";
 import parse from "parse.tsx";
 
 require = fn;
-global.IntlMessageFormat = _modDef2031;
-const module_2040 = fn(2040);
+global.IntlMessageFormat = _modDef2032;
 const module_2041 = fn(2041);
 const module_2042 = fn(2042);
 const module_2043 = fn(2043);
@@ -33,6 +32,7 @@ const module_2064 = fn(2064);
 const module_2065 = fn(2065);
 const module_2066 = fn(2066);
 const module_2067 = fn(2067);
+const module_2068 = fn(2068);
 delete tmp2[tmp];
 const React2 = "en-US";
 class Provider {
@@ -135,10 +135,10 @@ _instance_members_initializer_I18N_ = function () {
       return _createProxy(obj3);
     } else {
       try {
-        return self(2068).getMessage(tmp4, locale);
+        return self(2069).getMessage(tmp4, locale);
       } catch (err) {
         if (typeof tmp3[tmp2] === "string") {
-          return self(2068).getMessage(tmp7, tmp);
+          return self(2069).getMessage(tmp7, tmp);
         } else {
           return "";
         }

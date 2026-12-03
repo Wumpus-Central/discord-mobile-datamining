@@ -5,7 +5,7 @@ import BackoffDefault from "../../../discord_common/js/packages/backoff/Backoff.
 import DispatcherDefault from "../../Dispatcher.tsx";
 import DurationsDefault from "../../utils/Durations.tsx";
 import AnalyticsUtilsDefault from "../../utils/AnalyticsUtils.tsx";
-import _modDef2170 from "../../../_runtime/metro/02170__.js";
+import _modDef2171 from "../../../_runtime/metro/02171__.js";
 import UserSettings from "../user_settings/UserSettings.tsx";
 import FrecencyDefault from "../../lib/Frecency.tsx";
 import PerceptualVolumeUtils from "../../utils/PerceptualVolumeUtils.tsx";
@@ -73,31 +73,32 @@ function syncLocalSoundboardMutesFromUserSettings(proto) {
   }
   tmp2 = entries[Symbol.iterator]();
 }
-const SoundboardConstants = fn(6926);
-({ DEFAULT_SOUND_GUILD_ID: closure_8, EMPTY_SOUND_ID_LIST: closure_9 } = SoundboardConstants);
+const SoundboardConstants = fn(6646);
+({ DEFAULT_SOUND_GUILD_ID: closure_8, EMPTY_SOUND_ID_LIST: closure_9, EMPTY_SOUND_LIST } = SoundboardConstants);
 const AnalyticEvents = fn(1071).AnalyticEvents;
 const UserSettingsTypes = fn(1081).UserSettingsTypes;
 const FetchState = { NOT_FETCHED: 0, [0]: "NOT_FETCHED", FETCHING: 1, [1]: "FETCHING", FETCHED: 2, [2]: "FETCHED" };
 let map = new Map();
+let premiumSounds = EMPTY_SOUND_LIST;
 const map1 = new Map();
 const map2 = new Map();
 let set = new Set();
 let NOT_FETCHED = FetchState.NOT_FETCHED;
 let result = 5 * DurationsDefault.Millis.SECOND;
 let result1 = 5 * DurationsDefault.Millis.MINUTE;
-let closure_18 = new BackoffDefault(result, result1);
-let closure_19 = null;
+let closure_20 = new BackoffDefault(result, result1);
+let closure_21 = null;
 let FETCHED = FetchState.NOT_FETCHED;
 let set1 = new Set();
 set = set1;
 const map3 = new Map();
-let closure_23 = Date.UTC(2026, 5, 29);
+let closure_25 = Date.UTC(2026, 5, 29);
 let obj2 = {
   computeBonus() {
     return 100;
   },
   computeWeight(arg0) {
-    if (arg0 > obj.diff(closure_23, "days")) {
+    if (arg0 > obj.diff(closure_25, "days")) {
       return 0;
     } else {
       let num2 = 100;
@@ -118,7 +119,7 @@ let obj2 = {
       }
       return num2;
     }
-    obj = _modDef2170();
+    obj = _modDef2171();
   },
   lookupKey(arg0) {
     return arg0;
@@ -126,12 +127,12 @@ let obj2 = {
   afterCompute() {},
 };
 let tmp9 = new BackoffDefault(result, result1);
-let closure_24 = new FrecencyDefault({
+let closure_26 = new FrecencyDefault({
   computeBonus() {
     return 100;
   },
   computeWeight(arg0) {
-    if (arg0 > obj.diff(closure_23, "days")) {
+    if (arg0 > obj.diff(closure_25, "days")) {
       return 0;
     } else {
       let num2 = 100;
@@ -152,23 +153,23 @@ let closure_24 = new FrecencyDefault({
       }
       return num2;
     }
-    obj = _modDef2170();
+    obj = _modDef2171();
   },
   lookupKey(arg0) {
     return arg0;
   },
   afterCompute() {},
 });
-let closure_25 = [];
-let c26 = false;
-let closure_27 = false;
+let closure_27 = [];
+let c28 = false;
+let closure_29 = false;
 let apply = apply_mod;
-let closure_28 = apply.debounce((volume) => {
+let closure_30 = apply.debounce((volume) => {
   const SoundboardSettings = UserSettings.SoundboardSettings;
   SoundboardSettings.updateSetting({ volume });
 }, 1000);
 let apply = apply_mod;
-let closure_29 = apply.debounce((effectiveVolume, location_stack) => {
+let closure_31 = apply.debounce((effectiveVolume, location_stack) => {
   const obj2 = { volume: null, location_stack: null, voice_guild_id: null };
   const obj = AnalyticsUtilsDefault;
   obj2.volume = Math.round(PerceptualVolumeUtils.amplitudeToPerceptual(effectiveVolume));
@@ -192,7 +193,7 @@ prototype["initialize"] = function initialize() {
   if (setting != null) {
     volume = setting.volume;
   }
-  closure_27 = 0 === volume;
+  closure_29 = 0 === volume;
 };
 prototype["getOverlaySerializedState"] = function getOverlaySerializedState() {
   return {
@@ -206,6 +207,9 @@ prototype["getSounds"] = function getSounds() {
 };
 prototype["getSoundsForGuild"] = function getSoundsForGuild(guildId) {
   return map.get(guildId);
+};
+prototype["getPremiumSounds"] = function getPremiumSounds() {
+  return premiumSounds;
 };
 prototype["getSound"] = function getSound(arg0, arg1) {
   closure_0 = arg1;
@@ -235,10 +239,10 @@ prototype["isFetching"] = function isFetching() {
 prototype["shouldFetchDefaultSounds"] = function shouldFetchDefaultSounds() {
   let tmp = NOT_FETCHED === obj.NOT_FETCHED;
   if (tmp) {
-    let tmp4 = null == closure_19;
+    let tmp4 = null == closure_21;
     if (!tmp4) {
       const _Date = Date;
-      tmp4 = Date.now() >= closure_19;
+      tmp4 = Date.now() >= closure_21;
     }
     tmp = tmp4;
   }
@@ -265,7 +269,7 @@ prototype["getFavorites"] = function getFavorites() {
   return set;
 };
 prototype["getFrequentlyUsedSoundIds"] = function getFrequentlyUsedSoundIds() {
-  return closure_24.frequently;
+  return closure_26.frequently;
 };
 prototype["getTopSoundboardSoundsMetadata"] = function getTopSoundboardSoundsMetadata(id) {
   return map1.get(id);
@@ -290,11 +294,11 @@ prototype["getTopSoundboardSoundIds"] = function getTopSoundboardSoundIds(id) {
   }
 };
 prototype["hasPendingUsage"] = function hasPendingUsage() {
-  return closure_25.length > 0;
+  return closure_27.length > 0;
 };
 Object.defineProperty(prototype, "playedSoundFrecencyWithoutFetchingLatest", {
   get: function playedSoundFrecencyWithoutFetchingLatest() {
-    return closure_24;
+    return closure_26;
   },
   set: undefined,
 });
@@ -302,10 +306,10 @@ prototype["isLocalSoundboardMuted"] = function isLocalSoundboardMuted(id) {
   return set1.has(id);
 };
 prototype["isSoundboardVolumeMuted"] = function isSoundboardVolumeMuted() {
-  return closure_27;
+  return closure_29;
 };
 prototype["hasHadOtherUserPlaySoundInSession"] = function hasHadOtherUserPlaySoundInSession() {
-  return c26;
+  return c28;
 };
 prototype["hasFetchedAllSounds"] = function hasFetchedAllSounds() {
   let tmp2 = FETCHED === obj.FETCHED;
@@ -325,16 +329,17 @@ SoundboardStore.displayName = "SoundboardStore";
 const soundboardStore = new SoundboardStore(DispatcherDefault, {
   LOGOUT: function handleReset() {
     map.clear();
+    premiumSounds = EMPTY_SOUND_LIST;
     map1.clear();
     map2.clear();
     map3.clear();
-    c26 = false;
+    c28 = false;
     ({ NOT_FETCHED: FETCHED, NOT_FETCHED } = obj);
-    closure_18.succeed();
-    closure_19 = null;
-    closure_27 = false;
-    closure_25 = [];
-    closure_24.overwriteHistory({});
+    closure_20.succeed();
+    closure_21 = null;
+    closure_29 = false;
+    closure_27 = [];
+    closure_26.overwriteHistory({});
   },
   GUILD_SOUNDBOARD_FETCH: function handleSoundboardFetch() {
     FETCHED = obj.FETCHING;
@@ -379,7 +384,7 @@ const soundboardStore = new SoundboardStore(DispatcherDefault, {
       id = currentUser.id;
     }
     if (userId !== id) {
-      c26 = true;
+      c28 = true;
     }
   },
   GUILD_SOUNDBOARD_SOUND_PLAY_END: function handleSoundPlayEnd(arg0) {
@@ -410,18 +415,18 @@ const soundboardStore = new SoundboardStore(DispatcherDefault, {
   },
   USER_SOUNDBOARD_SET_VOLUME: function handleSetLocalVolume(volume) {
     volume = volume.volume;
-    closure_27 = 0 === volume;
-    closure_28(volume);
-    closure_29(volume, volume.location);
-    if (closure_27 !== closure_27) {
-      closure_28.flush();
+    closure_29 = 0 === volume;
+    closure_30(volume);
+    closure_31(volume, volume.location);
+    if (closure_29 !== closure_29) {
+      closure_30.flush();
     }
   },
   SOUNDBOARD_TRACK_USAGE: function handleTrackUsage(soundId) {
     soundId = soundId.soundId;
-    closure_24.track(soundId);
-    closure_25.push({ key: soundId, timestamp: Date.now() });
-    closure_24.compute();
+    closure_26.track(soundId);
+    closure_27.push({ key: soundId, timestamp: Date.now() });
+    closure_26.compute();
   },
   VOICE_CHANNEL_SELECT: function handleVoiceChannelSelect() {
     map2.clear();
@@ -441,7 +446,7 @@ const soundboardStore = new SoundboardStore(DispatcherDefault, {
         soundIds = [];
       }
       if (tmp) {
-        closure_25 = [];
+        closure_27 = [];
       }
       let playedSoundFrecency;
       if (proto != null) {
@@ -452,7 +457,7 @@ const soundboardStore = new SoundboardStore(DispatcherDefault, {
         if (playedSounds == null) {
           playedSounds = {};
         }
-        closure_24.overwriteHistory(
+        closure_26.overwriteHistory(
           apply.mapValues(playedSounds, (recentUses) => {
             const obj = {};
             const merged = Object.assign(recentUses);
@@ -461,7 +466,7 @@ const soundboardStore = new SoundboardStore(DispatcherDefault, {
             obj.recentUses = mapped.filter((item) => item > 0);
             return obj;
           }),
-          closure_25,
+          closure_27,
         );
       }
       set = new Set(soundIds);
@@ -473,7 +478,7 @@ const soundboardStore = new SoundboardStore(DispatcherDefault, {
       if (setting != null) {
         volume = setting.volume;
       }
-      closure_27 = 0 === volume;
+      closure_29 = 0 === volume;
     }
   },
   SOUNDBOARD_FETCH_DEFAULT_SOUNDS: function handleFetchDefaultSounds() {
@@ -481,14 +486,15 @@ const soundboardStore = new SoundboardStore(DispatcherDefault, {
   },
   SOUNDBOARD_FETCH_DEFAULT_SOUNDS_SUCCESS: function handleFetchDefaultSoundsSuccess(soundboardSounds) {
     const result = map.set(React5, soundboardSounds.soundboardSounds);
+    premiumSounds = soundboardSounds.premiumSounds;
     NOT_FETCHED = obj.FETCHED;
-    closure_18.succeed();
-    closure_19 = null;
+    closure_20.succeed();
+    closure_21 = null;
   },
   SOUNDBOARD_FETCH_DEFAULT_SOUNDS_FAILURE: function handleFetchDefaultSoundsFailure() {
     NOT_FETCHED = obj.NOT_FETCHED;
     const timestamp = Date.now();
-    closure_19 = timestamp + closure_18.fail();
+    closure_21 = timestamp + closure_20.fail();
   },
   SOUNDBOARD_SOUNDS_RECEIVED: function handleSoundboardSoundsReceived(updates) {
     updates = updates.updates;
@@ -519,8 +525,8 @@ const soundboardStore = new SoundboardStore(DispatcherDefault, {
   TOP_SOUNDBOARD_SOUNDS_FETCH_SUCCESS: function handleTopSoundboardSoundsLoaded(topSoundsMetadata) {
     topSoundsMetadata = topSoundsMetadata.topSoundsMetadata;
     const obj = { soundIds: topSoundsMetadata.map((soundId) => soundId.soundId), topSoundsTTL: null };
-    const obj2 = _modDef2170();
-    obj.topSoundsTTL = _modDef2170().add(1, "days").valueOf();
+    const obj2 = _modDef2171();
+    obj.topSoundsTTL = _modDef2171().add(1, "days").valueOf();
     const result = map1.set(topSoundsMetadata.guildId, obj);
   },
 });

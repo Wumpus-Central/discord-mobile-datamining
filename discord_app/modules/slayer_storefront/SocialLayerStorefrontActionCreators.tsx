@@ -327,15 +327,15 @@ let closure_15 = async function _fetchSocialLayerStorefrontSkuWithUrl2(arg0) {
           return obj8;
         } else {
           withGoogleSkuIds = closure_131_2.withGoogleSkuIds;
-          let tmp35 = undefined !== withGoogleSkuIds;
-          if (tmp35) {
-            tmp35 = withGoogleSkuIds;
+          let tmp37 = undefined !== withGoogleSkuIds;
+          if (tmp37) {
+            tmp37 = withGoogleSkuIds;
           }
-          closure_131_4 = tmp35;
+          closure_131_4 = tmp37;
           countryCode = closure_131_2.countryCode;
           paymentGateway = closure_131_2.paymentGateway;
           c6 = 1;
-          const obj10 = { type: "STORE_LISTINGS_FETCH_START", skuId: closure_131_0 };
+          const obj10 = { type: "STORE_LISTINGS_FETCH_START", skuId: closure_131_0, withGoogleSkuIds: closure_131_4 };
           closure_132_1(closure_132_2[5]).dispatch(obj10);
           closure_131_7 = {};
           if (closure_131_4) {
@@ -362,7 +362,7 @@ let closure_15 = async function _fetchSocialLayerStorefrontSkuWithUrl2(arg0) {
       } else {
         if (2 === tmp7) {
           c6 = 0;
-          const obj13 = { type: "STORE_LISTINGS_FETCH_FAIL", skuId: closure_131_0 };
+          const obj13 = { type: "STORE_LISTINGS_FETCH_FAIL", skuId: closure_131_0, withGoogleSkuIds: closure_131_4 };
           closure_132_1(closure_132_2[5]).dispatch(obj13);
           c8 = 3;
           const obj7 = closure_132_1(closure_132_2[5]);
@@ -403,7 +403,11 @@ let closure_15 = async function _fetchSocialLayerStorefrontSkuWithUrl2(arg0) {
               const obj3 = closure_132_0(closure_132_2[6]);
             }
             const obj18 = closure_132_1(closure_132_2[5]);
-            const obj17 = { type: "STORE_LISTING_FETCH_SUCCESS", storeListing: store_listing };
+            const obj17 = {
+              type: "STORE_LISTING_FETCH_SUCCESS",
+              storeListing: store_listing,
+              withGoogleSkuIds: closure_131_4,
+            };
             closure_132_1(closure_132_2[5]).dispatch(obj17);
             c6 = 0;
             const obj4 = closure_132_1(closure_132_2[5]);
@@ -413,11 +417,11 @@ let closure_15 = async function _fetchSocialLayerStorefrontSkuWithUrl2(arg0) {
         const error = new Error("Failed to fetch social layer storefront SKU");
         throw error;
       }
-    } catch (tmp76) {
-      closure_5 = tmp76;
+    } catch (tmp79) {
+      closure_5 = tmp79;
       if (tmp4 === c6) {
         c8 = tmp2;
-        throw tmp76;
+        throw tmp79;
       } else {
         c7 = tmp;
       }
@@ -1028,14 +1032,14 @@ export function fetchSocialLayerStorefront(guildId, arg1) {
     obj,
   );
 }
-export function fetchSocialLayerStorefrontSkuForApplication(applicationId, id, arg2) {
+export function fetchSocialLayerStorefrontSkuForApplication(applicationId, skuId, arg2) {
   let obj = arg2;
   if (arg2 === undefined) {
     obj = {};
   }
   return _fetchSocialLayerStorefrontSkuWithUrl(
-    id,
-    Endpoints.SOCIAL_LAYER_APPLICATION_STOREFRONT_SKU_BY_APPLICATION_ID(applicationId, id),
+    skuId,
+    Endpoints.SOCIAL_LAYER_APPLICATION_STOREFRONT_SKU_BY_APPLICATION_ID(applicationId, skuId),
     obj,
   );
 }

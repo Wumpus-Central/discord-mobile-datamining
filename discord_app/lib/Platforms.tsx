@@ -2,134 +2,134 @@
 import Constants from "../Constants.tsx";
 import URLUtilsDefault from "../utils/URLUtils.tsx";
 import UserApplicationIdentityConstants from "../modules/user_application_identity/UserApplicationIdentityConstants.tsx";
-import _mod6180 from "../../_runtime/metro/06180__.js";
-import _mod6181 from "../../_runtime/metro/06181__.js";
-import _mod6182 from "../../_runtime/metro/06182__.js";
-import _mod6183 from "../../_runtime/metro/06183__.js";
-import _mod6184 from "../../_runtime/metro/06184__.js";
-import _mod6185 from "../../_runtime/metro/06185__.js";
-import _mod6186 from "../../_runtime/metro/06186__.js";
-import _mod6187 from "../../_runtime/metro/06187__.js";
-import _mod6188 from "../../_runtime/metro/06188__.js";
-import _mod6189 from "../../_runtime/metro/06189__.js";
-import _mod6190 from "../../_runtime/metro/06190__.js";
-import _mod6191 from "../../_runtime/metro/06191__.js";
-import _mod6192 from "../../_runtime/metro/06192__.js";
-import _mod6193 from "../../_runtime/metro/06193__.js";
-import _mod6194 from "../../_runtime/metro/06194__.js";
-import _mod6195 from "../../_runtime/metro/06195__.js";
-import _mod6196 from "../../_runtime/metro/06196__.js";
-import _mod6197 from "../../_runtime/metro/06197__.js";
-import _mod6198 from "../../_runtime/metro/06198__.js";
-import _mod6199 from "../../_runtime/metro/06199__.js";
-import _mod6200 from "../../_runtime/metro/06200__.js";
-import _mod6201 from "../../_runtime/metro/06201__.js";
-import _mod6202 from "../../_runtime/metro/06202__.js";
-import _mod6203 from "../../_runtime/metro/06203__.js";
-import _mod6204 from "../../_runtime/metro/06204__.js";
-import _mod6205 from "../../_runtime/metro/06205__.js";
-import _mod6206 from "../../_runtime/metro/06206__.js";
-import _mod6207 from "../../_runtime/metro/06207__.js";
-import _mod6208 from "../../_runtime/metro/06208__.js";
-import _mod6209 from "../../_runtime/metro/06209__.js";
-import _mod6210 from "../../_runtime/metro/06210__.js";
-import _mod6211 from "../../_runtime/metro/06211__.js";
-import _mod6212 from "../../_runtime/metro/06212__.js";
-import _mod6213 from "../../_runtime/metro/06213__.js";
-import _mod6214 from "../../_runtime/metro/06214__.js";
-import _mod6215 from "../../_runtime/metro/06215__.js";
-import _mod6216 from "../../_runtime/metro/06216__.js";
-import _mod6217 from "../../_runtime/metro/06217__.js";
-import _mod6218 from "../../_runtime/metro/06218__.js";
-import _mod6219 from "../../_runtime/metro/06219__.js";
-import _mod6220 from "../../_runtime/metro/06220__.js";
-import _mod6221 from "../../_runtime/metro/06221__.js";
-import _mod6222 from "../../_runtime/metro/06222__.js";
-import _mod6223 from "../../_runtime/metro/06223__.js";
-import _mod6224 from "../../_runtime/metro/06224__.js";
-import _mod6225 from "../../_runtime/metro/06225__.js";
-import _mod6226 from "../../_runtime/metro/06226__.js";
-import _mod6227 from "../../_runtime/metro/06227__.js";
-import _mod6228 from "../../_runtime/metro/06228__.js";
-import _mod6229 from "../../_runtime/metro/06229__.js";
-import _mod6230 from "../../_runtime/metro/06230__.js";
-import _mod6231 from "../../_runtime/metro/06231__.js";
-import _mod6232 from "../../_runtime/metro/06232__.js";
-import _mod6233 from "../../_runtime/metro/06233__.js";
-import _mod6234 from "../../_runtime/metro/06234__.js";
-import _mod6235 from "../../_runtime/metro/06235__.js";
-import _mod6236 from "../../_runtime/metro/06236__.js";
-import _mod6237 from "../../_runtime/metro/06237__.js";
-import _mod6238 from "../../_runtime/metro/06238__.js";
-import _mod6239 from "../../_runtime/metro/06239__.js";
-import _mod6240 from "../../_runtime/metro/06240__.js";
-import _mod6241 from "../../_runtime/metro/06241__.js";
-import _mod6242 from "../../_runtime/metro/06242__.js";
-import _mod6243 from "../../_runtime/metro/06243__.js";
-import _mod6244 from "../../_runtime/metro/06244__.js";
-import _mod6245 from "../../_runtime/metro/06245__.js";
-import _mod6246 from "../../_runtime/metro/06246__.js";
-import _mod6247 from "../../_runtime/metro/06247__.js";
-import _mod6248 from "../../_runtime/metro/06248__.js";
-import _mod6249 from "../../_runtime/metro/06249__.js";
-import _mod6250 from "../../_runtime/metro/06250__.js";
-import _mod6251 from "../../_runtime/metro/06251__.js";
-import _mod6252 from "../../_runtime/metro/06252__.js";
-import _mod6253 from "../../_runtime/metro/06253__.js";
-import _mod6254 from "../../_runtime/metro/06254__.js";
-import _mod6255 from "../../_runtime/metro/06255__.js";
-import _mod6256 from "../../_runtime/metro/06256__.js";
-import _mod6257 from "../../_runtime/metro/06257__.js";
-import _mod6258 from "../../_runtime/metro/06258__.js";
-import _mod6259 from "../../_runtime/metro/06259__.js";
-import _mod6260 from "../../_runtime/metro/06260__.js";
-import _mod6261 from "../../_runtime/metro/06261__.js";
-import _mod6262 from "../../_runtime/metro/06262__.js";
-import _mod6263 from "../../_runtime/metro/06263__.js";
-import _mod6264 from "../../_runtime/metro/06264__.js";
-import _mod6265 from "../../_runtime/metro/06265__.js";
-import _mod6266 from "../../_runtime/metro/06266__.js";
-import _mod6267 from "../../_runtime/metro/06267__.js";
-import _mod6268 from "../../_runtime/metro/06268__.js";
-import _mod6269 from "../../_runtime/metro/06269__.js";
-import _mod6270 from "../../_runtime/metro/06270__.js";
-import _mod6271 from "../../_runtime/metro/06271__.js";
-import _mod6272 from "../../_runtime/metro/06272__.js";
-import _mod6273 from "../../_runtime/metro/06273__.js";
-import _mod6274 from "../../_runtime/metro/06274__.js";
-import _mod6275 from "../../_runtime/metro/06275__.js";
-import _mod6276 from "../../_runtime/metro/06276__.js";
-import _mod6277 from "../../_runtime/metro/06277__.js";
-import _mod6278 from "../../_runtime/metro/06278__.js";
-import _mod6279 from "../../_runtime/metro/06279__.js";
-import _mod6280 from "../../_runtime/metro/06280__.js";
-import _mod6281 from "../../_runtime/metro/06281__.js";
-import _mod6282 from "../../_runtime/metro/06282__.js";
-import _mod6283 from "../../_runtime/metro/06283__.js";
-import _mod6284 from "../../_runtime/metro/06284__.js";
-import _mod6285 from "../../_runtime/metro/06285__.js";
-import _mod6286 from "../../_runtime/metro/06286__.js";
-import _mod6287 from "../../_runtime/metro/06287__.js";
-import _mod6288 from "../../_runtime/metro/06288__.js";
-import _mod6289 from "../../_runtime/metro/06289__.js";
-import _mod6290 from "../../_runtime/metro/06290__.js";
-import _mod6291 from "../../_runtime/metro/06291__.js";
-import _mod6292 from "../../_runtime/metro/06292__.js";
-import _mod6293 from "../../_runtime/metro/06293__.js";
-import _mod6294 from "../../_runtime/metro/06294__.js";
-import _mod6295 from "../../_runtime/metro/06295__.js";
-import _mod6296 from "../../_runtime/metro/06296__.js";
-import _mod6297 from "../../_runtime/metro/06297__.js";
-import _mod6298 from "../../_runtime/metro/06298__.js";
-import _mod6299 from "../../_runtime/metro/06299__.js";
-import _mod6300 from "../../_runtime/metro/06300__.js";
-import _mod6301 from "../../_runtime/metro/06301__.js";
-import _mod6302 from "../../_runtime/metro/06302__.js";
-import _mod6303 from "../../_runtime/metro/06303__.js";
-import _mod6304 from "../../_runtime/metro/06304__.js";
-import _mod6305 from "../../_runtime/metro/06305__.js";
-import _mod6306 from "../../_runtime/metro/06306__.js";
-import _mod6307 from "../../_runtime/metro/06307__.js";
+import _mod7378 from "../../_runtime/metro/07378__.js";
+import _mod7379 from "../../_runtime/metro/07379__.js";
+import _mod7380 from "../../_runtime/metro/07380__.js";
+import _mod7381 from "../../_runtime/metro/07381__.js";
+import _mod7382 from "../../_runtime/metro/07382__.js";
+import _mod7383 from "../../_runtime/metro/07383__.js";
+import _mod7384 from "../../_runtime/metro/07384__.js";
+import _mod7385 from "../../_runtime/metro/07385__.js";
+import _mod7386 from "../../_runtime/metro/07386__.js";
+import _mod7387 from "../../_runtime/metro/07387__.js";
+import _mod7388 from "../../_runtime/metro/07388__.js";
+import _mod7389 from "../../_runtime/metro/07389__.js";
+import _mod7390 from "../../_runtime/metro/07390__.js";
+import _mod7391 from "../../_runtime/metro/07391__.js";
+import _mod7392 from "../../_runtime/metro/07392__.js";
+import _mod7393 from "../../_runtime/metro/07393__.js";
+import _mod7394 from "../../_runtime/metro/07394__.js";
+import _mod7395 from "../../_runtime/metro/07395__.js";
+import _mod7396 from "../../_runtime/metro/07396__.js";
+import _mod7397 from "../../_runtime/metro/07397__.js";
+import _mod7398 from "../../_runtime/metro/07398__.js";
+import _mod7399 from "../../_runtime/metro/07399__.js";
+import _mod7400 from "../../_runtime/metro/07400__.js";
+import _mod7401 from "../../_runtime/metro/07401__.js";
+import _mod7402 from "../../_runtime/metro/07402__.js";
+import _mod7403 from "../../_runtime/metro/07403__.js";
+import _mod7404 from "../../_runtime/metro/07404__.js";
+import _mod7405 from "../../_runtime/metro/07405__.js";
+import _mod7406 from "../../_runtime/metro/07406__.js";
+import _mod7407 from "../../_runtime/metro/07407__.js";
+import _mod7408 from "../../_runtime/metro/07408__.js";
+import _mod7409 from "../../_runtime/metro/07409__.js";
+import _mod7410 from "../../_runtime/metro/07410__.js";
+import _mod7411 from "../../_runtime/metro/07411__.js";
+import _mod7412 from "../../_runtime/metro/07412__.js";
+import _mod7413 from "../../_runtime/metro/07413__.js";
+import _mod7414 from "../../_runtime/metro/07414__.js";
+import _mod7415 from "../../_runtime/metro/07415__.js";
+import _mod7416 from "../../_runtime/metro/07416__.js";
+import _mod7417 from "../../_runtime/metro/07417__.js";
+import _mod7418 from "../../_runtime/metro/07418__.js";
+import _mod7419 from "../../_runtime/metro/07419__.js";
+import _mod7420 from "../../_runtime/metro/07420__.js";
+import _mod7421 from "../../_runtime/metro/07421__.js";
+import _mod7422 from "../../_runtime/metro/07422__.js";
+import _mod7423 from "../../_runtime/metro/07423__.js";
+import _mod7424 from "../../_runtime/metro/07424__.js";
+import _mod7425 from "../../_runtime/metro/07425__.js";
+import _mod7426 from "../../_runtime/metro/07426__.js";
+import _mod7427 from "../../_runtime/metro/07427__.js";
+import _mod7428 from "../../_runtime/metro/07428__.js";
+import _mod7429 from "../../_runtime/metro/07429__.js";
+import _mod7430 from "../../_runtime/metro/07430__.js";
+import _mod7431 from "../../_runtime/metro/07431__.js";
+import _mod7432 from "../../_runtime/metro/07432__.js";
+import _mod7433 from "../../_runtime/metro/07433__.js";
+import _mod7434 from "../../_runtime/metro/07434__.js";
+import _mod7435 from "../../_runtime/metro/07435__.js";
+import _mod7436 from "../../_runtime/metro/07436__.js";
+import _mod7437 from "../../_runtime/metro/07437__.js";
+import _mod7438 from "../../_runtime/metro/07438__.js";
+import _mod7439 from "../../_runtime/metro/07439__.js";
+import _mod7440 from "../../_runtime/metro/07440__.js";
+import _mod7441 from "../../_runtime/metro/07441__.js";
+import _mod7442 from "../../_runtime/metro/07442__.js";
+import _mod7443 from "../../_runtime/metro/07443__.js";
+import _mod7444 from "../../_runtime/metro/07444__.js";
+import _mod7445 from "../../_runtime/metro/07445__.js";
+import _mod7446 from "../../_runtime/metro/07446__.js";
+import _mod7447 from "../../_runtime/metro/07447__.js";
+import _mod7448 from "../../_runtime/metro/07448__.js";
+import _mod7449 from "../../_runtime/metro/07449__.js";
+import _mod7450 from "../../_runtime/metro/07450__.js";
+import _mod7451 from "../../_runtime/metro/07451__.js";
+import _mod7452 from "../../_runtime/metro/07452__.js";
+import _mod7453 from "../../_runtime/metro/07453__.js";
+import _mod7454 from "../../_runtime/metro/07454__.js";
+import _mod7455 from "../../_runtime/metro/07455__.js";
+import _mod7456 from "../../_runtime/metro/07456__.js";
+import _mod7457 from "../../_runtime/metro/07457__.js";
+import _mod7458 from "../../_runtime/metro/07458__.js";
+import _mod7459 from "../../_runtime/metro/07459__.js";
+import _mod7460 from "../../_runtime/metro/07460__.js";
+import _mod7461 from "../../_runtime/metro/07461__.js";
+import _mod7462 from "../../_runtime/metro/07462__.js";
+import _mod7463 from "../../_runtime/metro/07463__.js";
+import _mod7464 from "../../_runtime/metro/07464__.js";
+import _mod7465 from "../../_runtime/metro/07465__.js";
+import _mod7466 from "../../_runtime/metro/07466__.js";
+import _mod7467 from "../../_runtime/metro/07467__.js";
+import _mod7468 from "../../_runtime/metro/07468__.js";
+import _mod7469 from "../../_runtime/metro/07469__.js";
+import _mod7470 from "../../_runtime/metro/07470__.js";
+import _mod7471 from "../../_runtime/metro/07471__.js";
+import _mod7472 from "../../_runtime/metro/07472__.js";
+import _mod7473 from "../../_runtime/metro/07473__.js";
+import _mod7474 from "../../_runtime/metro/07474__.js";
+import _mod7475 from "../../_runtime/metro/07475__.js";
+import _mod7476 from "../../_runtime/metro/07476__.js";
+import _mod7477 from "../../_runtime/metro/07477__.js";
+import _mod7478 from "../../_runtime/metro/07478__.js";
+import _mod7479 from "../../_runtime/metro/07479__.js";
+import _mod7480 from "../../_runtime/metro/07480__.js";
+import _mod7481 from "../../_runtime/metro/07481__.js";
+import _mod7482 from "../../_runtime/metro/07482__.js";
+import _mod7483 from "../../_runtime/metro/07483__.js";
+import _mod7484 from "../../_runtime/metro/07484__.js";
+import _mod7485 from "../../_runtime/metro/07485__.js";
+import _mod7486 from "../../_runtime/metro/07486__.js";
+import _mod7487 from "../../_runtime/metro/07487__.js";
+import _mod7488 from "../../_runtime/metro/07488__.js";
+import _mod7489 from "../../_runtime/metro/07489__.js";
+import _mod7490 from "../../_runtime/metro/07490__.js";
+import _mod7491 from "../../_runtime/metro/07491__.js";
+import _mod7492 from "../../_runtime/metro/07492__.js";
+import _mod7493 from "../../_runtime/metro/07493__.js";
+import _mod7494 from "../../_runtime/metro/07494__.js";
+import _mod7495 from "../../_runtime/metro/07495__.js";
+import _mod7496 from "../../_runtime/metro/07496__.js";
+import _mod7497 from "../../_runtime/metro/07497__.js";
+import _mod7498 from "../../_runtime/metro/07498__.js";
+import _mod7499 from "../../_runtime/metro/07499__.js";
+import _mod7500 from "../../_runtime/metro/07500__.js";
+import _mod7501 from "../../_runtime/metro/07501__.js";
+import _mod7502 from "../../_runtime/metro/07502__.js";
+import _mod7503 from "../../_runtime/metro/07503__.js";
+import _mod7504 from "../../_runtime/metro/07504__.js";
+import _mod7505 from "../../_runtime/metro/07505__.js";
 import shims_mod from "../../discord_common/js/packages/tokens/shims.native.tsx";
 import apply from "../../_runtime/00012_apply.js";
 import size from "../../_runtime/metro/00002__.js";
@@ -148,12 +148,12 @@ let obj = {
 let shims = shims_mod;
 obj.color = shims.unsafe_getRawColor("PLATFORM_TWITCH");
 obj.icon = {
-  lightPNG: _mod6180,
-  darkPNG: _mod6180,
-  whitePNG: _mod6181,
-  lightSVG: _mod6182,
-  darkSVG: _mod6182,
-  whiteSVG: _mod6183,
+  lightPNG: _mod7378,
+  darkPNG: _mod7378,
+  whitePNG: _mod7379,
+  lightSVG: _mod7380,
+  darkSVG: _mod7380,
+  whiteSVG: _mod7381,
 };
 obj.getPlatformUserUrl = function getPlatformUserUrl(name) {
   return "https://www.twitch.tv/" + encodeURIComponent(name.name);
@@ -172,20 +172,20 @@ const obj3 = {
 let shims = shims_mod;
 obj3.color = shims.unsafe_getRawColor("PLATFORM_YOUTUBE");
 const obj2 = {
-  lightPNG: _mod6180,
-  darkPNG: _mod6180,
-  whitePNG: _mod6181,
-  lightSVG: _mod6182,
-  darkSVG: _mod6182,
-  whiteSVG: _mod6183,
+  lightPNG: _mod7378,
+  darkPNG: _mod7378,
+  whitePNG: _mod7379,
+  lightSVG: _mod7380,
+  darkSVG: _mod7380,
+  whiteSVG: _mod7381,
 };
 obj3.icon = {
-  lightPNG: _mod6184,
-  darkPNG: _mod6184,
-  whitePNG: _mod6185,
-  lightSVG: _mod6186,
-  darkSVG: _mod6186,
-  whiteSVG: _mod6187,
+  lightPNG: _mod7382,
+  darkPNG: _mod7382,
+  whitePNG: _mod7383,
+  lightSVG: _mod7384,
+  darkSVG: _mod7384,
+  whiteSVG: _mod7385,
 };
 obj3.getPlatformUserUrl = function getPlatformUserUrl(id) {
   return "https://www.youtube.com/channel/" + encodeURIComponent(id.id);
@@ -203,21 +203,21 @@ const obj5 = {
 let shims = shims_mod;
 obj5.color = shims.unsafe_getRawColor("PLATFORM_BATTLENET");
 const obj4 = {
-  lightPNG: _mod6184,
-  darkPNG: _mod6184,
-  whitePNG: _mod6185,
-  lightSVG: _mod6186,
-  darkSVG: _mod6186,
-  whiteSVG: _mod6187,
+  lightPNG: _mod7382,
+  darkPNG: _mod7382,
+  whitePNG: _mod7383,
+  lightSVG: _mod7384,
+  darkSVG: _mod7384,
+  whiteSVG: _mod7385,
 };
 obj5.icon = {
-  lightPNG: _mod6188,
-  darkPNG: _mod6188,
-  whitePNG: _mod6189,
-  lightSVG: _mod6190,
-  darkSVG: _mod6190,
-  whiteSVG: _mod6191,
-  blackSVG: _mod6190,
+  lightPNG: _mod7386,
+  darkPNG: _mod7386,
+  whitePNG: _mod7387,
+  lightSVG: _mod7388,
+  darkSVG: _mod7388,
+  whiteSVG: _mod7389,
+  blackSVG: _mod7388,
 };
 const obj7 = {
   replacedBy: ApplicationIdentityAppIds.BATTLENET,
@@ -225,13 +225,13 @@ const obj7 = {
   deprecationDate: null,
 };
 const obj6 = {
-  lightPNG: _mod6188,
-  darkPNG: _mod6188,
-  whitePNG: _mod6189,
-  lightSVG: _mod6190,
-  darkSVG: _mod6190,
-  whiteSVG: _mod6191,
-  blackSVG: _mod6190,
+  lightPNG: _mod7386,
+  darkPNG: _mod7386,
+  whitePNG: _mod7387,
+  lightSVG: _mod7388,
+  darkSVG: _mod7388,
+  whiteSVG: _mod7389,
+  blackSVG: _mod7388,
 };
 obj7.deprecationDate = new Date("2026-09-22Z-07:00");
 obj5.migrationData = obj7;
@@ -247,12 +247,12 @@ const obj8 = {
 };
 const date = new Date("2026-09-22Z-07:00");
 obj8.icon = {
-  lightPNG: _mod6192,
-  darkPNG: _mod6192,
-  whitePNG: _mod6193,
-  lightSVG: _mod6194,
-  darkSVG: _mod6194,
-  whiteSVG: _mod6195,
+  lightPNG: _mod7390,
+  darkPNG: _mod7390,
+  whitePNG: _mod7391,
+  lightSVG: _mod7392,
+  darkSVG: _mod7392,
+  whiteSVG: _mod7393,
 };
 obj8.getPlatformUserUrl = function getPlatformUserUrl(id) {
   return "https://bsky.app/profile/" + encodeURIComponent(id.id).replaceAll("%3A", ":");
@@ -262,20 +262,20 @@ const obj10 = { type: PlatformTypes.BUNGIE, name: "Bungie.net", color: null, ico
 let shims = shims_mod;
 obj10.color = shims.unsafe_getRawColor("PLATFORM_BUNGIE");
 const obj9 = {
-  lightPNG: _mod6192,
-  darkPNG: _mod6192,
-  whitePNG: _mod6193,
-  lightSVG: _mod6194,
-  darkSVG: _mod6194,
-  whiteSVG: _mod6195,
+  lightPNG: _mod7390,
+  darkPNG: _mod7390,
+  whitePNG: _mod7391,
+  lightSVG: _mod7392,
+  darkSVG: _mod7392,
+  whiteSVG: _mod7393,
 };
 obj10.icon = {
-  lightPNG: _mod6196,
-  darkPNG: _mod6197,
-  whitePNG: _mod6198,
-  lightSVG: _mod6199,
-  darkSVG: _mod6200,
-  whiteSVG: _mod6201,
+  lightPNG: _mod7394,
+  darkPNG: _mod7395,
+  whitePNG: _mod7396,
+  lightSVG: _mod7397,
+  darkSVG: _mod7398,
+  whiteSVG: _mod7399,
 };
 items[4] = obj10;
 const obj12 = {
@@ -289,20 +289,20 @@ const obj12 = {
 let shims = shims_mod;
 obj12.color = shims.unsafe_getRawColor("PLATFORM_SKYPE");
 const obj11 = {
-  lightPNG: _mod6196,
-  darkPNG: _mod6197,
-  whitePNG: _mod6198,
-  lightSVG: _mod6199,
-  darkSVG: _mod6200,
-  whiteSVG: _mod6201,
+  lightPNG: _mod7394,
+  darkPNG: _mod7395,
+  whitePNG: _mod7396,
+  lightSVG: _mod7397,
+  darkSVG: _mod7398,
+  whiteSVG: _mod7399,
 };
 obj12.icon = {
-  lightPNG: _mod6202,
-  darkPNG: _mod6202,
-  whitePNG: _mod6203,
-  lightSVG: _mod6204,
-  darkSVG: _mod6204,
-  whiteSVG: _mod6205,
+  lightPNG: _mod7400,
+  darkPNG: _mod7400,
+  whitePNG: _mod7401,
+  lightSVG: _mod7402,
+  darkSVG: _mod7402,
+  whiteSVG: _mod7403,
 };
 obj12.getPlatformUserUrl = function getPlatformUserUrl(id) {
   return "skype:" + encodeURIComponent(id.id) + "?userinfo";
@@ -319,20 +319,20 @@ const obj14 = {
 let shims = shims_mod;
 obj14.color = shims.unsafe_getRawColor("PLATFORM_LOL");
 const obj13 = {
-  lightPNG: _mod6202,
-  darkPNG: _mod6202,
-  whitePNG: _mod6203,
-  lightSVG: _mod6204,
-  darkSVG: _mod6204,
-  whiteSVG: _mod6205,
+  lightPNG: _mod7400,
+  darkPNG: _mod7400,
+  whitePNG: _mod7401,
+  lightSVG: _mod7402,
+  darkSVG: _mod7402,
+  whiteSVG: _mod7403,
 };
 obj14.icon = {
-  lightPNG: _mod6206,
-  darkPNG: _mod6206,
-  whitePNG: _mod6207,
-  lightSVG: _mod6208,
-  darkSVG: _mod6208,
-  whiteSVG: _mod6209,
+  lightPNG: _mod7404,
+  darkPNG: _mod7404,
+  whitePNG: _mod7405,
+  lightSVG: _mod7406,
+  darkSVG: _mod7406,
+  whiteSVG: _mod7407,
 };
 const obj16 = {
   replacedBy: ApplicationIdentityAppIds.RIOT_GAMES,
@@ -340,12 +340,12 @@ const obj16 = {
   deprecationDate: null,
 };
 const obj15 = {
-  lightPNG: _mod6206,
-  darkPNG: _mod6206,
-  whitePNG: _mod6207,
-  lightSVG: _mod6208,
-  darkSVG: _mod6208,
-  whiteSVG: _mod6209,
+  lightPNG: _mod7404,
+  darkPNG: _mod7404,
+  whitePNG: _mod7405,
+  lightSVG: _mod7406,
+  darkSVG: _mod7406,
+  whiteSVG: _mod7407,
 };
 obj16.deprecationDate = new Date("2026-07-10Z-07:00");
 obj14.migrationData = obj16;
@@ -363,12 +363,12 @@ let shims = shims_mod;
 obj17.color = shims.unsafe_getRawColor("PLATFORM_STEAM");
 const date1 = new Date("2026-07-10Z-07:00");
 obj17.icon = {
-  lightPNG: _mod6210,
-  darkPNG: _mod6211,
-  whitePNG: _mod6211,
-  lightSVG: _mod6212,
-  darkSVG: _mod6213,
-  whiteSVG: _mod6213,
+  lightPNG: _mod7408,
+  darkPNG: _mod7409,
+  whitePNG: _mod7409,
+  lightSVG: _mod7410,
+  darkSVG: _mod7411,
+  whiteSVG: _mod7411,
 };
 obj17.getPlatformUserUrl = function getPlatformUserUrl(id) {
   return "https://steamcommunity.com/profiles/" + encodeURIComponent(id.id);
@@ -387,20 +387,20 @@ const obj19 = {
 let shims = shims_mod;
 obj19.color = shims.unsafe_getRawColor("PLATFORM_REDDIT");
 const obj18 = {
-  lightPNG: _mod6210,
-  darkPNG: _mod6211,
-  whitePNG: _mod6211,
-  lightSVG: _mod6212,
-  darkSVG: _mod6213,
-  whiteSVG: _mod6213,
+  lightPNG: _mod7408,
+  darkPNG: _mod7409,
+  whitePNG: _mod7409,
+  lightSVG: _mod7410,
+  darkSVG: _mod7411,
+  whiteSVG: _mod7411,
 };
 obj19.icon = {
-  lightPNG: _mod6214,
-  darkPNG: _mod6214,
-  whitePNG: _mod6215,
-  lightSVG: _mod6216,
-  darkSVG: _mod6216,
-  whiteSVG: _mod6217,
+  lightPNG: _mod7412,
+  darkPNG: _mod7412,
+  whitePNG: _mod7413,
+  lightSVG: _mod7414,
+  darkSVG: _mod7414,
+  whiteSVG: _mod7415,
 };
 obj19.domains = ["reddit.com"];
 obj19.getPlatformUserUrl = function getPlatformUserUrl(name) {
@@ -411,20 +411,20 @@ const obj21 = { type: PlatformTypes.FACEBOOK, name: "Facebook", color: null, ico
 let shims = shims_mod;
 obj21.color = shims.unsafe_getRawColor("PLATFORM_FACEBOOK");
 const obj20 = {
-  lightPNG: _mod6214,
-  darkPNG: _mod6214,
-  whitePNG: _mod6215,
-  lightSVG: _mod6216,
-  darkSVG: _mod6216,
-  whiteSVG: _mod6217,
+  lightPNG: _mod7412,
+  darkPNG: _mod7412,
+  whitePNG: _mod7413,
+  lightSVG: _mod7414,
+  darkSVG: _mod7414,
+  whiteSVG: _mod7415,
 };
 obj21.icon = {
-  lightPNG: _mod6218,
-  darkPNG: _mod6218,
-  whitePNG: _mod6219,
-  lightSVG: _mod6220,
-  darkSVG: _mod6220,
-  whiteSVG: _mod6221,
+  lightPNG: _mod7416,
+  darkPNG: _mod7416,
+  whitePNG: _mod7417,
+  lightSVG: _mod7418,
+  darkSVG: _mod7418,
+  whiteSVG: _mod7419,
 };
 obj21.domains = ["facebook.com"];
 items[9] = obj21;
@@ -441,20 +441,20 @@ const obj23 = {
 let shims = shims_mod;
 obj23.color = shims.unsafe_getRawColor("PLATFORM_TWITTER");
 const obj22 = {
-  lightPNG: _mod6218,
-  darkPNG: _mod6218,
-  whitePNG: _mod6219,
-  lightSVG: _mod6220,
-  darkSVG: _mod6220,
-  whiteSVG: _mod6221,
+  lightPNG: _mod7416,
+  darkPNG: _mod7416,
+  whitePNG: _mod7417,
+  lightSVG: _mod7418,
+  darkSVG: _mod7418,
+  whiteSVG: _mod7419,
 };
 obj23.icon = {
-  lightPNG: _mod6222,
-  darkPNG: _mod6222,
-  whitePNG: _mod6223,
-  lightSVG: _mod6224,
-  darkSVG: _mod6224,
-  whiteSVG: _mod6225,
+  lightPNG: _mod7420,
+  darkPNG: _mod7420,
+  whitePNG: _mod7421,
+  lightSVG: _mod7422,
+  darkSVG: _mod7422,
+  whiteSVG: _mod7423,
 };
 obj23.getPlatformUserUrl = function getPlatformUserUrl(name) {
   return "https://twitter.com/" + encodeURIComponent(name.name);
@@ -474,20 +474,20 @@ const obj25 = {
 let shims = shims_mod;
 obj25.color = shims.unsafe_getRawColor("PLATFORM_TWITTER");
 const obj24 = {
-  lightPNG: _mod6222,
-  darkPNG: _mod6222,
-  whitePNG: _mod6223,
-  lightSVG: _mod6224,
-  darkSVG: _mod6224,
-  whiteSVG: _mod6225,
+  lightPNG: _mod7420,
+  darkPNG: _mod7420,
+  whitePNG: _mod7421,
+  lightSVG: _mod7422,
+  darkSVG: _mod7422,
+  whiteSVG: _mod7423,
 };
 obj25.icon = {
-  lightPNG: _mod6226,
-  darkPNG: _mod6227,
-  whitePNG: _mod6228,
-  lightSVG: _mod6229,
-  darkSVG: _mod6230,
-  whiteSVG: _mod6231,
+  lightPNG: _mod7424,
+  darkPNG: _mod7425,
+  whitePNG: _mod7426,
+  lightSVG: _mod7427,
+  darkSVG: _mod7428,
+  whiteSVG: _mod7429,
 };
 obj25.getPlatformUserUrl = function getPlatformUserUrl(name) {
   return "https://x.com/" + encodeURIComponent(name.name);
@@ -505,20 +505,20 @@ const obj27 = {
 let shims = shims_mod;
 obj27.color = shims.unsafe_getRawColor("PLATFORM_SPOTIFY");
 const obj26 = {
-  lightPNG: _mod6226,
-  darkPNG: _mod6227,
-  whitePNG: _mod6228,
-  lightSVG: _mod6229,
-  darkSVG: _mod6230,
-  whiteSVG: _mod6231,
+  lightPNG: _mod7424,
+  darkPNG: _mod7425,
+  whitePNG: _mod7426,
+  lightSVG: _mod7427,
+  darkSVG: _mod7428,
+  whiteSVG: _mod7429,
 };
 obj27.icon = {
-  lightPNG: _mod6232,
-  darkPNG: _mod6232,
-  whitePNG: _mod6233,
-  lightSVG: _mod6234,
-  darkSVG: _mod6234,
-  whiteSVG: _mod6235,
+  lightPNG: _mod7430,
+  darkPNG: _mod7430,
+  whitePNG: _mod7431,
+  lightSVG: _mod7432,
+  darkSVG: _mod7432,
+  whiteSVG: _mod7433,
 };
 obj27.getPlatformUserUrl = function getPlatformUserUrl(id) {
   return "https://open.spotify.com/user/" + encodeURIComponent(id.id);
@@ -528,42 +528,42 @@ const obj29 = { type: PlatformTypes.XBOX, name: "Xbox", color: null, icon: null,
 let shims = shims_mod;
 obj29.color = shims.unsafe_getRawColor("PLATFORM_XBOX");
 const obj28 = {
-  lightPNG: _mod6232,
-  darkPNG: _mod6232,
-  whitePNG: _mod6233,
-  lightSVG: _mod6234,
-  darkSVG: _mod6234,
-  whiteSVG: _mod6235,
+  lightPNG: _mod7430,
+  darkPNG: _mod7430,
+  whitePNG: _mod7431,
+  lightSVG: _mod7432,
+  darkSVG: _mod7432,
+  whiteSVG: _mod7433,
 };
 obj29.icon = {
-  lightPNG: _mod6236,
-  darkPNG: _mod6237,
-  whitePNG: _mod6237,
-  lightSVG: _mod6238,
-  darkSVG: _mod6239,
-  whiteSVG: _mod6239,
-  customPNG: _mod6240,
+  lightPNG: _mod7434,
+  darkPNG: _mod7435,
+  whitePNG: _mod7435,
+  lightSVG: _mod7436,
+  darkSVG: _mod7437,
+  whiteSVG: _mod7437,
+  customPNG: _mod7438,
 };
 items[13] = obj29;
 const obj31 = { type: PlatformTypes.SAMSUNG, name: "Samsung Galaxy", color: null, icon: null, enabled: false };
 let shims = shims_mod;
 obj31.color = shims.unsafe_getRawColor("PLATFORM_SAMSUNG");
 const obj30 = {
-  lightPNG: _mod6236,
-  darkPNG: _mod6237,
-  whitePNG: _mod6237,
-  lightSVG: _mod6238,
-  darkSVG: _mod6239,
-  whiteSVG: _mod6239,
-  customPNG: _mod6240,
+  lightPNG: _mod7434,
+  darkPNG: _mod7435,
+  whitePNG: _mod7435,
+  lightSVG: _mod7436,
+  darkSVG: _mod7437,
+  whiteSVG: _mod7437,
+  customPNG: _mod7438,
 };
 obj31.icon = {
-  lightPNG: _mod6241,
-  darkPNG: _mod6241,
-  whitePNG: _mod6242,
-  lightSVG: _mod6243,
-  darkSVG: _mod6243,
-  whiteSVG: _mod6244,
+  lightPNG: _mod7439,
+  darkPNG: _mod7439,
+  whitePNG: _mod7440,
+  lightSVG: _mod7441,
+  darkSVG: _mod7441,
+  whiteSVG: _mod7442,
 };
 items[14] = obj31;
 const obj33 = {
@@ -578,20 +578,20 @@ const obj33 = {
 let shims = shims_mod;
 obj33.color = shims.unsafe_getRawColor("PLATFORM_GITHUB");
 const obj32 = {
-  lightPNG: _mod6241,
-  darkPNG: _mod6241,
-  whitePNG: _mod6242,
-  lightSVG: _mod6243,
-  darkSVG: _mod6243,
-  whiteSVG: _mod6244,
+  lightPNG: _mod7439,
+  darkPNG: _mod7439,
+  whitePNG: _mod7440,
+  lightSVG: _mod7441,
+  darkSVG: _mod7441,
+  whiteSVG: _mod7442,
 };
 obj33.icon = {
-  lightPNG: _mod6245,
-  darkPNG: _mod6246,
-  whitePNG: _mod6246,
-  lightSVG: _mod6247,
-  darkSVG: _mod6248,
-  whiteSVG: _mod6248,
+  lightPNG: _mod7443,
+  darkPNG: _mod7444,
+  whitePNG: _mod7444,
+  lightSVG: _mod7445,
+  darkSVG: _mod7446,
+  whiteSVG: _mod7446,
 };
 obj33.getPlatformUserUrl = function getPlatformUserUrl(name) {
   return "https://github.com/" + encodeURIComponent(name.name);
@@ -602,20 +602,20 @@ const obj35 = { type: PlatformTypes.PLAYSTATION, name: "PlayStation Network", co
 let shims = shims_mod;
 obj35.color = shims.unsafe_getRawColor("PLATFORM_PLAYSTATION");
 const obj34 = {
-  lightPNG: _mod6245,
-  darkPNG: _mod6246,
-  whitePNG: _mod6246,
-  lightSVG: _mod6247,
-  darkSVG: _mod6248,
-  whiteSVG: _mod6248,
+  lightPNG: _mod7443,
+  darkPNG: _mod7444,
+  whitePNG: _mod7444,
+  lightSVG: _mod7445,
+  darkSVG: _mod7446,
+  whiteSVG: _mod7446,
 };
 obj35.icon = {
-  lightPNG: _mod6249,
-  darkPNG: _mod6250,
-  whitePNG: _mod6250,
-  lightSVG: _mod6251,
-  darkSVG: _mod6252,
-  whiteSVG: _mod6252,
+  lightPNG: _mod7447,
+  darkPNG: _mod7448,
+  whitePNG: _mod7448,
+  lightSVG: _mod7449,
+  darkSVG: _mod7450,
+  whiteSVG: _mod7450,
 };
 items[16] = obj35;
 const obj37 = {
@@ -628,57 +628,57 @@ const obj37 = {
 let shims = shims_mod;
 obj37.color = shims.unsafe_getRawColor("PLATFORM_PLAYSTATION");
 const obj36 = {
-  lightPNG: _mod6249,
-  darkPNG: _mod6250,
-  whitePNG: _mod6250,
-  lightSVG: _mod6251,
-  darkSVG: _mod6252,
-  whiteSVG: _mod6252,
+  lightPNG: _mod7447,
+  darkPNG: _mod7448,
+  whitePNG: _mod7448,
+  lightSVG: _mod7449,
+  darkSVG: _mod7450,
+  whiteSVG: _mod7450,
 };
 obj37.icon = {
-  lightPNG: _mod6250,
-  darkPNG: _mod6249,
-  whitePNG: _mod6249,
-  lightSVG: _mod6252,
-  darkSVG: _mod6251,
-  whiteSVG: _mod6251,
+  lightPNG: _mod7448,
+  darkPNG: _mod7447,
+  whitePNG: _mod7447,
+  lightSVG: _mod7450,
+  darkSVG: _mod7449,
+  whiteSVG: _mod7449,
 };
 items[17] = obj37;
 const obj39 = { type: PlatformTypes.EPIC_GAMES, name: "Epic Games", icon: null, enabled: true };
 const obj38 = {
-  lightPNG: _mod6250,
-  darkPNG: _mod6249,
-  whitePNG: _mod6249,
-  lightSVG: _mod6252,
-  darkSVG: _mod6251,
-  whiteSVG: _mod6251,
+  lightPNG: _mod7448,
+  darkPNG: _mod7447,
+  whitePNG: _mod7447,
+  lightSVG: _mod7450,
+  darkSVG: _mod7449,
+  whiteSVG: _mod7449,
 };
 obj39.icon = {
-  lightPNG: _mod6253,
-  darkPNG: _mod6254,
-  whitePNG: _mod6254,
-  lightSVG: _mod6255,
-  darkSVG: _mod6256,
-  whiteSVG: _mod6256,
+  lightPNG: _mod7451,
+  darkPNG: _mod7452,
+  whitePNG: _mod7452,
+  lightSVG: _mod7453,
+  darkSVG: _mod7454,
+  whiteSVG: _mod7454,
 };
 items[18] = obj39;
 const obj41 = { type: PlatformTypes.RIOT_GAMES, name: "Riot Games", icon: null, enabled: true, migrationData: null };
 const obj40 = {
-  lightPNG: _mod6253,
-  darkPNG: _mod6254,
-  whitePNG: _mod6254,
-  lightSVG: _mod6255,
-  darkSVG: _mod6256,
-  whiteSVG: _mod6256,
+  lightPNG: _mod7451,
+  darkPNG: _mod7452,
+  whitePNG: _mod7452,
+  lightSVG: _mod7453,
+  darkSVG: _mod7454,
+  whiteSVG: _mod7454,
 };
 obj41.icon = {
-  lightPNG: _mod6257,
-  darkPNG: _mod6257,
-  whitePNG: _mod6258,
-  lightSVG: _mod6259,
-  darkSVG: _mod6259,
-  whiteSVG: _mod6260,
-  blackSVG: _mod6261,
+  lightPNG: _mod7455,
+  darkPNG: _mod7455,
+  whitePNG: _mod7456,
+  lightSVG: _mod7457,
+  darkSVG: _mod7457,
+  whiteSVG: _mod7458,
+  blackSVG: _mod7459,
 };
 const obj43 = {
   replacedBy: ApplicationIdentityAppIds.RIOT_GAMES,
@@ -686,13 +686,13 @@ const obj43 = {
   deprecationDate: null,
 };
 const obj42 = {
-  lightPNG: _mod6257,
-  darkPNG: _mod6257,
-  whitePNG: _mod6258,
-  lightSVG: _mod6259,
-  darkSVG: _mod6259,
-  whiteSVG: _mod6260,
-  blackSVG: _mod6261,
+  lightPNG: _mod7455,
+  darkPNG: _mod7455,
+  whitePNG: _mod7456,
+  lightSVG: _mod7457,
+  darkSVG: _mod7457,
+  whiteSVG: _mod7458,
+  blackSVG: _mod7459,
 };
 obj43.deprecationDate = new Date("2026-07-10Z-07:00");
 obj41.migrationData = obj43;
@@ -700,12 +700,12 @@ items[19] = obj41;
 const obj44 = { type: PlatformTypes.ROBLOX, name: "Roblox", icon: null, enabled: true, getPlatformUserUrl: null };
 const date2 = new Date("2026-07-10Z-07:00");
 obj44.icon = {
-  lightPNG: _mod6262,
-  darkPNG: _mod6263,
-  whitePNG: _mod6264,
-  lightSVG: _mod6265,
-  darkSVG: _mod6266,
-  whiteSVG: _mod6267,
+  lightPNG: _mod7460,
+  darkPNG: _mod7461,
+  whitePNG: _mod7462,
+  lightSVG: _mod7463,
+  darkSVG: _mod7464,
+  whiteSVG: _mod7465,
 };
 obj44.getPlatformUserUrl = function getPlatformUserUrl(id) {
   return "https://roblox.com/users/" + encodeURIComponent(id.id) + "/profile";
@@ -713,20 +713,20 @@ obj44.getPlatformUserUrl = function getPlatformUserUrl(id) {
 items[20] = obj44;
 const obj46 = { type: PlatformTypes.PAYPAL, name: "PayPal", icon: null, enabled: true, hasMetadata: true };
 const obj45 = {
-  lightPNG: _mod6262,
-  darkPNG: _mod6263,
-  whitePNG: _mod6264,
-  lightSVG: _mod6265,
-  darkSVG: _mod6266,
-  whiteSVG: _mod6267,
+  lightPNG: _mod7460,
+  darkPNG: _mod7461,
+  whitePNG: _mod7462,
+  lightSVG: _mod7463,
+  darkSVG: _mod7464,
+  whiteSVG: _mod7465,
 };
 obj46.icon = {
-  lightPNG: _mod6268,
-  darkPNG: _mod6268,
-  whitePNG: _mod6269,
-  lightSVG: _mod6270,
-  darkSVG: _mod6270,
-  whiteSVG: _mod6271,
+  lightPNG: _mod7466,
+  darkPNG: _mod7466,
+  whitePNG: _mod7467,
+  lightSVG: _mod7468,
+  darkSVG: _mod7468,
+  whiteSVG: _mod7469,
 };
 items[21] = obj46;
 const obj48 = {
@@ -738,20 +738,20 @@ const obj48 = {
   getPlatformUserUrl: null,
 };
 const obj47 = {
-  lightPNG: _mod6268,
-  darkPNG: _mod6268,
-  whitePNG: _mod6269,
-  lightSVG: _mod6270,
-  darkSVG: _mod6270,
-  whiteSVG: _mod6271,
+  lightPNG: _mod7466,
+  darkPNG: _mod7466,
+  whitePNG: _mod7467,
+  lightSVG: _mod7468,
+  darkSVG: _mod7468,
+  whiteSVG: _mod7469,
 };
 obj48.icon = {
-  lightPNG: _mod6272,
-  darkPNG: _mod6272,
-  whitePNG: _mod6273,
-  lightSVG: _mod6274,
-  darkSVG: _mod6274,
-  whiteSVG: _mod6275,
+  lightPNG: _mod7470,
+  darkPNG: _mod7470,
+  whitePNG: _mod7471,
+  lightSVG: _mod7472,
+  darkSVG: _mod7472,
+  whiteSVG: _mod7473,
 };
 obj48.getPlatformUserUrl = function getPlatformUserUrl(name) {
   return "https://www.ebay.com/usr/" + encodeURIComponent(name.name);
@@ -767,20 +767,20 @@ const obj50 = {
   getPlatformUserUrl: null,
 };
 const obj49 = {
-  lightPNG: _mod6272,
-  darkPNG: _mod6272,
-  whitePNG: _mod6273,
-  lightSVG: _mod6274,
-  darkSVG: _mod6274,
-  whiteSVG: _mod6275,
+  lightPNG: _mod7470,
+  darkPNG: _mod7470,
+  whitePNG: _mod7471,
+  lightSVG: _mod7472,
+  darkSVG: _mod7472,
+  whiteSVG: _mod7473,
 };
 obj50.icon = {
-  lightPNG: _mod6276,
-  darkPNG: _mod6277,
-  whitePNG: _mod6277,
-  lightSVG: _mod6278,
-  darkSVG: _mod6279,
-  whiteSVG: _mod6279,
+  lightPNG: _mod7474,
+  darkPNG: _mod7475,
+  whitePNG: _mod7475,
+  lightSVG: _mod7476,
+  darkSVG: _mod7477,
+  whiteSVG: _mod7477,
 };
 obj50.domains = ["tiktok.com"];
 obj50.getPlatformUserUrl = function getPlatformUserUrl(name) {
@@ -796,20 +796,20 @@ const obj52 = {
   getPlatformUserUrl: null,
 };
 const obj51 = {
-  lightPNG: _mod6276,
-  darkPNG: _mod6277,
-  whitePNG: _mod6277,
-  lightSVG: _mod6278,
-  darkSVG: _mod6279,
-  whiteSVG: _mod6279,
+  lightPNG: _mod7474,
+  darkPNG: _mod7475,
+  whitePNG: _mod7475,
+  lightSVG: _mod7476,
+  darkSVG: _mod7477,
+  whiteSVG: _mod7477,
 };
 obj52.icon = {
-  lightPNG: _mod6280,
-  darkPNG: _mod6280,
-  whitePNG: _mod6281,
-  lightSVG: _mod6282,
-  darkSVG: _mod6282,
-  whiteSVG: _mod6283,
+  lightPNG: _mod7478,
+  darkPNG: _mod7478,
+  whitePNG: _mod7479,
+  lightSVG: _mod7480,
+  darkSVG: _mod7480,
+  whiteSVG: _mod7481,
 };
 obj52.domains = ["instagram.com"];
 obj52.getPlatformUserUrl = function getPlatformUserUrl(name) {
@@ -826,20 +826,20 @@ const obj54 = {
   getPlatformUserUrl: null,
 };
 const obj53 = {
-  lightPNG: _mod6280,
-  darkPNG: _mod6280,
-  whitePNG: _mod6281,
-  lightSVG: _mod6282,
-  darkSVG: _mod6282,
-  whiteSVG: _mod6283,
+  lightPNG: _mod7478,
+  darkPNG: _mod7478,
+  whitePNG: _mod7479,
+  lightSVG: _mod7480,
+  darkSVG: _mod7480,
+  whiteSVG: _mod7481,
 };
 obj54.icon = {
-  lightPNG: _mod6284,
-  darkPNG: _mod6285,
-  whitePNG: _mod6286,
-  lightSVG: _mod6287,
-  darkSVG: _mod6288,
-  whiteSVG: _mod6289,
+  lightPNG: _mod7482,
+  darkPNG: _mod7483,
+  whitePNG: _mod7484,
+  lightSVG: _mod7485,
+  darkSVG: _mod7486,
+  whiteSVG: _mod7487,
 };
 obj54.domains = ["letterboxd.com"];
 obj54.getPlatformUserUrl = function getPlatformUserUrl(name) {
@@ -856,20 +856,20 @@ const obj56 = {
   hasMetadata: true,
 };
 const obj55 = {
-  lightPNG: _mod6284,
-  darkPNG: _mod6285,
-  whitePNG: _mod6286,
-  lightSVG: _mod6287,
-  darkSVG: _mod6288,
-  whiteSVG: _mod6289,
+  lightPNG: _mod7482,
+  darkPNG: _mod7483,
+  whitePNG: _mod7484,
+  lightSVG: _mod7485,
+  darkSVG: _mod7486,
+  whiteSVG: _mod7487,
 };
 obj56.icon = {
-  lightPNG: _mod6290,
-  darkPNG: _mod6290,
-  whitePNG: _mod6291,
-  lightSVG: _mod6292,
-  darkSVG: _mod6292,
-  whiteSVG: _mod6293,
+  lightPNG: _mod7488,
+  darkPNG: _mod7488,
+  whitePNG: _mod7489,
+  lightSVG: _mod7490,
+  darkSVG: _mod7490,
+  whiteSVG: _mod7491,
 };
 obj56.getPlatformUserUrl = function getPlatformUserUrl(id) {
   return id.id;
@@ -879,38 +879,38 @@ const obj58 = { type: PlatformTypes.CRUNCHYROLL, name: "Crunchyroll", color: nul
 let shims = shims_mod;
 obj58.color = shims.unsafe_getRawColor("PLATFORM_CRUNCHYROLL");
 const obj57 = {
-  lightPNG: _mod6290,
-  darkPNG: _mod6290,
-  whitePNG: _mod6291,
-  lightSVG: _mod6292,
-  darkSVG: _mod6292,
-  whiteSVG: _mod6293,
+  lightPNG: _mod7488,
+  darkPNG: _mod7488,
+  whitePNG: _mod7489,
+  lightSVG: _mod7490,
+  darkSVG: _mod7490,
+  whiteSVG: _mod7491,
 };
 obj58.icon = {
-  lightPNG: _mod6294,
-  darkPNG: _mod6294,
-  whitePNG: _mod6294,
-  lightSVG: _mod6295,
-  darkSVG: _mod6295,
-  whiteSVG: _mod6296,
+  lightPNG: _mod7492,
+  darkPNG: _mod7492,
+  whitePNG: _mod7492,
+  lightSVG: _mod7493,
+  darkSVG: _mod7493,
+  whiteSVG: _mod7494,
 };
 items[27] = obj58;
 const obj60 = { type: PlatformTypes.DOMAIN, name: "Domain", icon: null, getPlatformUserUrl: null, enabled: true };
 const obj59 = {
-  lightPNG: _mod6294,
-  darkPNG: _mod6294,
-  whitePNG: _mod6294,
-  lightSVG: _mod6295,
-  darkSVG: _mod6295,
-  whiteSVG: _mod6296,
+  lightPNG: _mod7492,
+  darkPNG: _mod7492,
+  whitePNG: _mod7492,
+  lightSVG: _mod7493,
+  darkSVG: _mod7493,
+  whiteSVG: _mod7494,
 };
 obj60.icon = {
-  lightPNG: _mod6297,
-  darkPNG: _mod6298,
-  whitePNG: _mod6298,
-  lightSVG: _mod6299,
-  darkSVG: _mod6300,
-  whiteSVG: _mod6300,
+  lightPNG: _mod7495,
+  darkPNG: _mod7496,
+  whitePNG: _mod7496,
+  lightSVG: _mod7497,
+  darkSVG: _mod7498,
+  whiteSVG: _mod7498,
 };
 obj60.getPlatformUserUrl = function getPlatformUserUrl(id) {
   return "https://" + id.id + "/";
@@ -918,38 +918,38 @@ obj60.getPlatformUserUrl = function getPlatformUserUrl(id) {
 items[28] = obj60;
 const obj62 = { type: PlatformTypes.AMAZON_MUSIC, name: "Amazon Music", icon: null, enabled: true };
 const obj61 = {
-  lightPNG: _mod6297,
-  darkPNG: _mod6298,
-  whitePNG: _mod6298,
-  lightSVG: _mod6299,
-  darkSVG: _mod6300,
-  whiteSVG: _mod6300,
+  lightPNG: _mod7495,
+  darkPNG: _mod7496,
+  whitePNG: _mod7496,
+  lightSVG: _mod7497,
+  darkSVG: _mod7498,
+  whiteSVG: _mod7498,
 };
 obj62.icon = {
-  lightPNG: _mod6301,
-  darkPNG: _mod6301,
-  whitePNG: _mod6301,
-  lightSVG: _mod6302,
-  darkSVG: _mod6302,
-  whiteSVG: _mod6302,
+  lightPNG: _mod7499,
+  darkPNG: _mod7499,
+  whitePNG: _mod7499,
+  lightSVG: _mod7500,
+  darkSVG: _mod7500,
+  whiteSVG: _mod7500,
 };
 items[29] = obj62;
 const obj64 = { type: PlatformTypes.META_QUEST_OR_HORIZON, name: "Meta Quest", icon: null, enabled: false };
 const obj63 = {
-  lightPNG: _mod6301,
-  darkPNG: _mod6301,
-  whitePNG: _mod6301,
-  lightSVG: _mod6302,
-  darkSVG: _mod6302,
-  whiteSVG: _mod6302,
+  lightPNG: _mod7499,
+  darkPNG: _mod7499,
+  whitePNG: _mod7499,
+  lightSVG: _mod7500,
+  darkSVG: _mod7500,
+  whiteSVG: _mod7500,
 };
 obj64.icon = {
-  lightPNG: _mod6303,
-  darkPNG: _mod6304,
-  whitePNG: _mod6305,
-  lightSVG: _mod6306,
-  darkSVG: _mod6307,
-  whiteSVG: _mod6307,
+  lightPNG: _mod7501,
+  darkPNG: _mod7502,
+  whitePNG: _mod7503,
+  lightSVG: _mod7504,
+  darkSVG: _mod7505,
+  whiteSVG: _mod7505,
 };
 items[30] = obj64;
 let closure_3 = apply.keyBy(items, "type");

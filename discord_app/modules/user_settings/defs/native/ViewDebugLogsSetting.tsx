@@ -4,8 +4,8 @@ import _mod19 from "../../../../../_runtime/metro/00019__.js";
 import util from "../../../../intl/index.native.tsx";
 import UserSettings from "../../UserSettings.tsx";
 import ActionSheetActionCreatorsDefault from "../../../action_sheet/native/ActionSheetActionCreators.tsx";
-import ClockIcon from "../../../../design/components/Icon/native/redesign/generated/ClockIcon.tsx";
 import ModalActionCreatorsDefault from "../../../../actions/ModalActionCreators.tsx";
+import ClockIcon from "../../../../design/components/Icon/native/redesign/generated/ClockIcon.tsx";
 import BottomSheetTitleHeader from "../../../../design/components/Sheet/native/BottomSheetTitleHeader.native.tsx";
 import ActionSheet from "../../../../design/components/Sheet/native/ActionSheet.native.tsx";
 import ActionSheetRow from "../../../../design/components/Sheet/native/ActionSheetRow.native.tsx";
@@ -23,7 +23,7 @@ import size from "../../../../../_runtime/metro/00002__.js";
 function ViewDebugLogsActionSheetRow(icon) {
   const title = icon.title;
   ({ screenKey: importDefault, render: dependencyMap } = icon);
-  return closure_5(title(7549).ActionSheetRow, {
+  return closure_5(title(7609).ActionSheetRow, {
     icon: icon.icon,
     label: title,
     onPress() {

@@ -3,8 +3,8 @@ import initializeDefault from "../../../discord_common/js/packages/flux/index.ts
 import DispatcherDefault from "../../Dispatcher.tsx";
 import _modDef1345 from "../../../_runtime/metro/01345__.js";
 import PermissionUtilsAll from "../../utils/PermissionUtils.tsx";
-import useChannelName from "../channel/useChannelName.tsx";
 import ActivityTypes2 from "../../../discord_common/js/shared/shared-constants/ActivityTypes.tsx";
+import useChannelName from "../channel/useChannelName.tsx";
 import StageMediaHooks from "StageMediaHooks.tsx";
 import StageChannelParticipants from "StageChannelParticipants.tsx";
 import StageChannelRichPresenceUtils from "StageChannelRichPresenceUtils.tsx";
@@ -128,7 +128,7 @@ function handleUpdateActivity() {
   }
   return flag;
 }
-const STAGE_APPLICATION_ID = fn(6801).STAGE_APPLICATION_ID;
+const STAGE_APPLICATION_ID = fn(5983).STAGE_APPLICATION_ID;
 const Constants = fn(1071);
 ({ GuildFeatures: map1, Permissions: closure_14, RTCConnectionStates: closure_15 } = Constants);
 let obj = null;

@@ -28,8 +28,8 @@ prototype["getScrollTop"] = function getScrollTop(arg0) {
   }
   return num;
 };
-prototype["getProjectView"] = function getProjectView(arg0) {
-  value = map1.get(arg0);
+prototype["getProjectView"] = function getProjectView(projectId) {
+  value = map1.get(projectId);
   if (value == null) {
     value = closure_0;
   }

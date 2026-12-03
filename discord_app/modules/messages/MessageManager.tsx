@@ -7,11 +7,11 @@ import router_utils from "../routing/router_utils.tsx";
 import util from "../../intl/index.native.tsx";
 import matchPathCompat from "../routing/matchPathCompat.tsx";
 import AlertActionCreatorsDefault from "../../actions/AlertActionCreators.tsx";
+import MessageActionCreatorsDefault from "../../actions/MessageActionCreators.tsx";
 import ChannelMessagesDefault from "../../lib/ChannelMessages.tsx";
 import Client from "../../flow/Client.tsx";
-import SidebarActionTypes from "../sidebar/SidebarActionTypes.tsx";
 import isChangelogChannelDefault from "../changelog/utils/isChangelogChannel.tsx";
-import MessageActionCreatorsDefault from "../../actions/MessageActionCreators.tsx";
+import SidebarActionTypes from "../sidebar/SidebarActionTypes.tsx";
 import getNitroMessagePrefetchKey from "getNitroMessagePrefetchKey.native.tsx";
 import AttachmentUrlUtilsAll from "AttachmentUrlUtils.tsx";
 import getAdaptiveMessageLimit from "getAdaptiveMessageLimit.native.tsx";
@@ -497,7 +497,7 @@ function handleAppWillBecomeActive() {
     const newLocalMessages = MessageActionCreatorsDefault.fetchNewLocalMessages(channelId, gesture);
   }
 }
-const isTextChannel = fn(4897).isTextChannel;
+const isTextChannel = fn(5004).isTextChannel;
 const Constants = fn(1071);
 ({
   MAX_MESSAGES_PER_CHANNEL: closure_14,
@@ -508,7 +508,7 @@ const Constants = fn(1071);
   Routes: closure_19,
   ChannelTypesSets: closure_20,
 } = Constants);
-const isStaticChannelRoute = fn(4900).isStaticChannelRoute;
+const isStaticChannelRoute = fn(5007).isStaticChannelRoute;
 let closure_22 = 10 * DurationsDefault.Millis.SECOND;
 const logger = new LoggerDefault("MessageManager");
 let closure_26 = 90 * DurationsDefault.Millis.DAY;

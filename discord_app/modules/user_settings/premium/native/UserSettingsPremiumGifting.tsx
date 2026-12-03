@@ -3,11 +3,11 @@ import applyDefault from "../../../../../_runtime/00012_apply.js";
 import nativeDefault from "../../../../../discord_common/js/packages/tokens/native.tsx";
 import GiftCodeUtils from "../../../../utils/GiftCodeUtils.tsx";
 import TableRowGroup from "../../../../design/components/TableRow/native/TableRowGroup.native.tsx";
-import EntitlementActionCreators from "../../../../actions/EntitlementActionCreators.tsx";
 import UserSettingsModalActionCreatorsDefault from "../../../../actions/UserSettingsModalActionCreators.tsx";
 import UserSettingsUtils from "../../../../utils/UserSettingsUtils.tsx";
-import BillingActionCreatorsDefault from "../../../../actions/native/BillingActionCreators.tsx";
+import EntitlementActionCreators from "../../../../actions/EntitlementActionCreators.tsx";
 import PremiumFeaturesCards from "PremiumFeaturesCards.tsx";
+import BillingActionCreatorsDefault from "../../../../actions/native/BillingActionCreators.tsx";
 import GiftedSubscriptionUtils from "../../../premium/gifting/GiftedSubscriptionUtils.tsx";
 import OutboundPromotionCardDefault from "../../../premium/promotions/native/OutboundPromotionCard.tsx";
 import EntitlementGiftGroupCardDefault from "../../gifting/native/EntitlementGiftGroupCard.tsx";
@@ -31,7 +31,7 @@ const PremiumConstants = fn(1390);
 ({ PremiumTypes: closure_12, SubscriptionPlans: map1 } = PremiumConstants);
 const jsxProd = fn(21);
 ({ jsx: closure_14, jsxs: closure_15, Fragment: closure_16 } = jsxProd);
-const createStyles = fn(5044);
+const createStyles = fn(5151);
 let obj2 = {
   scrollView: { paddingHorizontal: nativeDefault.modules.mobile.GIFTING_SETTINGS_PADDING_HORIZONTAL },
   giftingSettingsContainer: { flex: 1 },

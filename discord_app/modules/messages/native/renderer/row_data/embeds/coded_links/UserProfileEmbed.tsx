@@ -1,9 +1,9 @@
 // discord_app/modules/messages/native/renderer/row_data/embeds/coded_links/UserProfileEmbed.tsx
 import util from "../../../../../../../intl/index.native.tsx";
 import Constants from "../../../../../../instant_invite/Constants.tsx";
+import getEmbedThemeColorsDefault from "../getEmbedThemeColors.tsx";
 import UserProfileEmbedCard from "../../../../../../user_profile/native/UserProfileEmbedCard.tsx";
 import UserProfileEmbedRenderingMobileExperiment from "../../../../../../user_profile/experiments/UserProfileEmbedRenderingMobileExperiment.tsx";
-import getEmbedThemeColorsDefault from "../getEmbedThemeColors.tsx";
 import size from "../../../../../../../../_runtime/metro/00002__.js";
 
 const InviteTypes = Constants.InviteTypes;

@@ -2,6 +2,7 @@
 import StreamDrawingChannel from "StreamDrawingChannel.tsx";
 import ChannelStore from "../../stores/ChannelStore.tsx";
 import GuildStore from "../../stores/GuildStore.tsx";
+import RTCConnectionStore from "../../stores/RTCConnectionStore.tsx";
 
 const require = globalThis.__r;
 
@@ -28,7 +29,7 @@ export const StreamDrawingExperiment = apexExperiment;
 export const StreamDrawingGuildExperiment = apexExperiment1;
 export function useIsStreamDrawingEnabled(arg0, location) {
   _require = arg0;
-  items = [ChannelStore, GuildStore];
+  items = [ChannelStore, GuildStore, RTCConnectionStore];
   const items1 = [arg0];
   const stateFromStoresObject = require("initialize").useStateFromStoresObject(
     items,
@@ -43,7 +44,8 @@ export function useIsStreamDrawingEnabled(arg0, location) {
       if (channel != null) {
         guild_id1 = channel.guild_id;
       }
-      obj.supported = StreamDrawingChannel.supportsStreamDrawing(channel, GuildStore.getGuild(guild_id1));
+      guild = GuildStore.getGuild(guild_id1);
+      obj.supported = StreamDrawingChannel.supportsStreamDrawing(channel, guild, RTCConnectionStore.getRTCConnection());
       return obj;
     },
     items1,

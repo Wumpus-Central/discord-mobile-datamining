@@ -137,17 +137,6 @@ export const ActivityScreenOrientation = {
 export const DEFAULT_EMBEDDED_ACTIVITY_CONFIG = obj2;
 export const SUPPORTED_ACTIVITY_IN_TEXT_CHANNEL_TYPES = items4;
 export const SUPPORTED_ACTIVITIES_CHANNEL_TYPES = items5;
-export function getAppIntentScheme(arg0) {
-  if ("tiktok" === arg0) {
-    return "tiktok://";
-  } else if ("photos" === arg0) {
-    return "photos-redirect://";
-  } else if ("snapchat" === arg0) {
-    return "snapchat://";
-  } else if ("instagram" === arg0) {
-    return "instagram://";
-  }
-}
 export const PRIVATE_APPS_HELP_ARTICLE =
   "https://support-dev.discord.com/hc/en-us/articles/21692628851351-Private-Activity-Safety";
 export const ACTIVITY_LOCKED_ASPECT_RATIO = 0.5625;

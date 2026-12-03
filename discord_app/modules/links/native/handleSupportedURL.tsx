@@ -1,30 +1,30 @@
 // discord_app/modules/links/native/handleSupportedURL.tsx
 import DispatcherDefault from "../../../Dispatcher.tsx";
 import KeyboardManagerUtils from "../../../utils/native/KeyboardManagerUtils.tsx";
-import asyncRequireImpl from "../../../../_runtime/02121_asyncRequireImpl.js";
+import asyncRequireImpl from "../../../../_runtime/02122_asyncRequireImpl.js";
 import NavigationRouteUtils from "../../main_tabs_v2/helpers/NavigationRouteUtils.native.tsx";
 import ModalActionCreatorsDefault from "../../../actions/ModalActionCreators.tsx";
-import CollectiblesActionCreators from "../../collectibles/CollectiblesActionCreators.tsx";
-import AnalyticsLocationDefault from "../../app_analytics/AnalyticsLocation.tsx";
 import BoostingActionCreators from "../../../actions/native/BoostingActionCreators.tsx";
 import QuestContent from "../../../../discord_common/js/shared/shared-constants/QuestContent.tsx";
 import AdPlacement from "../../../../discord_common/js/shared/shared-constants/AdPlacement.tsx";
+import AnalyticsLocationDefault from "../../app_analytics/AnalyticsLocation.tsx";
 import openUserSettings from "../../user_settings/core/native/openUserSettings.tsx";
-import AnalyticsActions from "../../quests/lib/analytics/AnalyticsActions.tsx";
+import CollectiblesActionCreators from "../../collectibles/CollectiblesActionCreators.tsx";
 import GuildSettingsActionCreatorsDefault from "../../guild_settings/GuildSettingsActionCreators.tsx";
 import SecureFramesPlatformUtilsDefault from "../../rtc/SecureFramesPlatformUtils.native.tsx";
 import GameProfileActionCreators from "../../game_profile/GameProfileActionCreators.native.tsx";
 import GameProfileAnalyticUtils from "../../game_profile/GameProfileAnalyticUtils.tsx";
+import DisplayedInviteActionCreators from "../../../actions/native/DisplayedInviteActionCreators.tsx";
 import QuestUtils from "../../quests/native/QuestUtils.native.tsx";
+import AnalyticsActions from "../../quests/lib/analytics/AnalyticsActions.tsx";
 import closeVoicePanelsDefault from "../../voice_panel/native/utils/closeVoicePanels.tsx";
-import ApplicationUtils from "../../../utils/native/ApplicationUtils.tsx";
-import authorizeCallbackDefault from "../../oauth2/native/authorizeCallback.tsx";
 import instant_invite_InstantInviteUtils from "../../instant_invite/native/InstantInviteUtils.tsx";
 import guild_templates_GuildTemplateActionCreatorsDefault from "../../guild_templates/native/GuildTemplateActionCreators.tsx";
+import ApplicationUtils from "../../../utils/native/ApplicationUtils.tsx";
+import authorizeCallbackDefault from "../../oauth2/native/authorizeCallback.tsx";
 import FamilyCenterNativeUtils from "../../parent_tools/native/FamilyCenterNativeUtils.tsx";
 import CreateGuildModalActionCreatorsDefault from "../../create_guild/native/CreateGuildModalActionCreators.tsx";
 import BountyActionCreators from "../../quests/BountyActionCreators.tsx";
-import DisplayedInviteActionCreators from "../../../actions/native/DisplayedInviteActionCreators.tsx";
 import MidjourneyOnboardingUtils from "../../midjourney_onboarding/MidjourneyOnboardingUtils.tsx";
 import GuildSettingsPickerActionCreators from "../../guild_settings_picker/GuildSettingsPickerActionCreators.native.tsx";
 import AgeKeyReturnHandler from "../../age_assurance/native/AgeKeyReturnHandler.tsx";
@@ -37,8 +37,8 @@ import SelectedGuildStore from "../../../stores/SelectedGuildStore.tsx";
 
 require = fn;
 let closure_4 = ["code", "state"];
-fn(5848).addPostConnectionCallback;
-let closure_9 = fn(9116).handleMobileWebCheckoutStatus;
+fn(5722).addPostConnectionCallback;
+let closure_9 = fn(5929).handleMobileWebCheckoutStatus;
 const Constants = fn(1071);
 ({
   AnalyticEvents: map1,
@@ -48,14 +48,14 @@ const Constants = fn(1071);
   PlatformTypes: closure_17,
   ME: closure_18,
 } = Constants);
-const StaticChannelRoute = fn(4900).StaticChannelRoute;
-const StreamTypes = fn(6815).StreamTypes;
-const NativePermissionTypes = fn(7873).NativePermissionTypes;
-let closure_22 = fn(10114).OAUTH2_AUTHORIZE_MODAL_KEY;
-let closure_23 = fn(8215).FAMILY_CENTER_LINK_REQUEST_REGEX;
-let closure_24 = fn(5761).MobileWebRedirectCheckoutDeepLinkActions;
-const SHARE_SCREEN_MODAL_KEY = fn(15263).SHARE_SCREEN_MODAL_KEY;
-const MobileUserSettings = fn(9556).MobileUserSettings;
+const StaticChannelRoute = fn(5007).StaticChannelRoute;
+const StreamTypes = fn(5727).StreamTypes;
+const NativePermissionTypes = fn(6486).NativePermissionTypes;
+let closure_22 = fn(12143).OAUTH2_AUTHORIZE_MODAL_KEY;
+let closure_23 = fn(8236).FAMILY_CENTER_LINK_REQUEST_REGEX;
+let closure_24 = fn(5894).MobileWebRedirectCheckoutDeepLinkActions;
+const SHARE_SCREEN_MODAL_KEY = fn(14966).SHARE_SCREEN_MODAL_KEY;
+const MobileUserSettings = fn(8375).MobileUserSettings;
 const size = fn(2);
 let result = size.fileFinishedImporting("modules/links/native/handleSupportedURL.tsx");
 
@@ -256,19 +256,19 @@ export default function handleSupportedURL(payload) {
                 closure_128_0 = undefined;
                 closure_128_1 = undefined;
                 closure_128_2 = undefined;
-                tmp2(6131).popAll();
-                const tmp42 = tmp3(11655);
+                tmp2(5717).popAll();
+                const tmp42 = tmp3(10325);
                 const openSocialLayerStorefrontUnsupportedOnMobileAlert =
                   tmp42.openSocialLayerStorefrontUnsupportedOnMobileAlert;
                 closure_128_0 = openSocialLayerStorefrontUnsupportedOnMobileAlert;
                 closure_128_1 = tmp42.openSocialLayerStorefrontProductDetailsModal;
                 if (null != payload.skuId) {
-                  closure_128_2 = tmp3(6361).default;
+                  closure_128_2 = tmp3(6533).default;
                   ({ guildId, skuId } = payload);
                   c2 = 1;
                   dependencyMap = 1;
                   const obj4 = {
-                    value: tmp3(9409).fetchSocialLayerStorefrontSku(guildId, skuId, tmp3(15270).default()),
+                    value: tmp3(10199).fetchSocialLayerStorefrontSku(guildId, skuId, tmp3(10326).default()),
                     done: false,
                   };
                   return obj4;
@@ -276,7 +276,7 @@ export default function handleSupportedURL(payload) {
                   const result = openSocialLayerStorefrontUnsupportedOnMobileAlert();
                   dependencyMap = 3;
                 }
-                const obj7 = tmp2(6131);
+                const obj7 = tmp2(5717);
               }
             } else if (arg0 === 1) {
               dependencyMap = 3;
@@ -288,7 +288,7 @@ export default function handleSupportedURL(payload) {
             } else if (null != closure_128_2.get(closure_129_0.skuId)) {
               if (!closure_128_2.didFetchingSkuFail(closure_129_0.skuId)) {
                 const obj = { skuId: closure_129_0.skuId, analyticsLocations: null };
-                items = [tmp2(6381).URI_SCHEME];
+                items = [tmp2(7593).URI_SCHEME];
                 obj.analyticsLocations = items;
                 closure_128_1(obj);
               }
@@ -388,7 +388,7 @@ export default function handleSupportedURL(payload) {
             null != remoteAuthFingerprint
               ? () => {
                   ModalActionCreatorsDefault.pushLazy(
-                    asyncRequireImpl(15275, dependencyMap.paths),
+                    asyncRequireImpl(14977, dependencyMap.paths),
                     { remoteAuthFingerprint },
                     "REMOTE_AUTH_MODAL",
                   );
@@ -725,7 +725,7 @@ export default function handleSupportedURL(payload) {
                         closure_1 = tmp50;
                         const keys = Object.keys();
                         if (keys === undefined) {
-                          let dependencyMap2 = tmp12;
+                          dependencyMap2 = tmp12;
                           closure_2 = tmp11;
                           closure_1 = tmp50;
                           dependencyMap = keys;
@@ -759,15 +759,15 @@ export default function handleSupportedURL(payload) {
                         if (null != tmp19) {
                           obj7.openid_params = tmp19;
                         }
-                        closure_1(6131).popAll();
-                        const obj5 = closure_1(6131);
+                        closure_1(5717).popAll();
+                        const obj5 = closure_1(5717);
                         tmp10 = tmp50;
                         const obj10 = { screen: constants.CONNECTIONS };
-                        dependencyMap(8110).openUserSettings(obj10);
-                        const obj6 = dependencyMap(8110);
+                        dependencyMap(8164).openUserSettings(obj10);
+                        const obj6 = dependencyMap(8164);
                         c7 = 1;
                         c8 = 1;
-                        const obj11 = { value: closure_1(7533).callback(payload.provider, obj7), done: false };
+                        const obj11 = { value: closure_1(7589).callback(payload.provider, obj7), done: false };
                         return obj11;
                       } else {
                         c8 = 3;
@@ -785,8 +785,8 @@ export default function handleSupportedURL(payload) {
                     }
                     closure_133_1 = closure_1(1381).toURLSafe(redirect);
                     if (null != closure_133_1) {
-                      closure_1(5723).openURL(closure_133_1.toString());
-                      const obj13 = closure_1(5723);
+                      closure_1(5856).openURL(closure_133_1.toString());
+                      const obj13 = closure_1(5856);
                     }
                     const obj12 = closure_1(1381);
                   }

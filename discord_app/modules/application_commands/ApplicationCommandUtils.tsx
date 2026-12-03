@@ -5,10 +5,10 @@ import _modDef38 from "../../../_runtime/metro/00038__.js";
 import Constants2 from "../../../discord_common/js/shared/Constants.tsx";
 import Server from "../../flow/Server.tsx";
 import ChannelRecord from "../../records/ChannelRecord.tsx";
-import ApplicationCommandTypes from "ApplicationCommandTypes.tsx";
 import AppAnalyticsUtils from "../app_analytics/AppAnalyticsUtils.tsx";
 import DraftStore from "../../stores/DraftStore.tsx";
 import IntegrationPermissionUtils from "../guild_settings/integrations/permission/IntegrationPermissionUtils.tsx";
+import ApplicationCommandTypes from "ApplicationCommandTypes.tsx";
 import ApplicationCommandConstants from "ApplicationCommandConstants.tsx";
 import Constants from "../../Constants.tsx";
 import BigFlagUtils from "../../../discord_common/js/shared/utils/BigFlagUtils.tsx";
@@ -120,13 +120,13 @@ function buildCommand(arg0) {
                     choices = choices.choices;
                     let mapped;
                     if (choices != null) {
-                      mapped = choices.map(/* F126165 */ function() { ... });
+                      mapped = choices.map(/* F126906 */ function() { ... });
                     }
                     obj.choices = mapped;
                     let options = choices.options;
                     let mapped1;
                     if (options != null) {
-                      mapped1 = options.map(/* F93163 */ function() { ... });
+                      mapped1 = options.map(/* F93598 */ function() { ... });
                     }
                     obj.options = mapped1;
                     ({ name_localized: obj.serverLocalizedName, name_localized } = choices);

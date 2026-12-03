@@ -1,7 +1,7 @@
 // discord_app/modules/guild_role_subscriptions/native/components/FormDropdown.tsx
 import Text_Text from "../../../../design/components/Text/native/Text.tsx";
-import TableRow from "../../../../design/components/TableRow/native/TableRow.native.tsx";
 import LockIcon from "../../../../design/components/Icon/native/redesign/generated/LockIcon.tsx";
+import TableRow from "../../../../design/components/TableRow/native/TableRow.native.tsx";
 import noop from "../../../../../_runtime/metro/00019__.js";
 
 require = fn;

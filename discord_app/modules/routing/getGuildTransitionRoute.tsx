@@ -1,8 +1,8 @@
 // discord_app/modules/routing/getGuildTransitionRoute.tsx
 import FavoritesUtils from "../favorites/FavoritesUtils.tsx";
-import OnboardingHomeUtils from "../guild_onboarding_home/OnboardingHomeUtils.tsx";
-import SlayerStorefrontUtils from "../slayer_storefront/SlayerStorefrontUtils.tsx";
 import ConjureUtils from "../conjure/shared/ConjureUtils.tsx";
+import SlayerStorefrontUtils from "../slayer_storefront/SlayerStorefrontUtils.tsx";
+import OnboardingHomeUtils from "../guild_onboarding_home/OnboardingHomeUtils.tsx";
 import ConjureServerProjectRouteStore from "../conjure/server_workspace/ConjureServerProjectRouteStore.tsx";
 import FavoriteStore from "../favorites/FavoriteStore.tsx";
 import GuildOnboardingStore from "../guild_onboarding/GuildOnboardingStore.tsx";
@@ -15,7 +15,7 @@ import PrivateChannelSortStore from "../../stores/views/PrivateChannelSortStore.
 require = fn;
 const Constants = fn(1071);
 ({ ME: closure_10, WATERWHEELS: closure_11 } = Constants);
-const StaticChannelRoute = fn(4900).StaticChannelRoute;
+const StaticChannelRoute = fn(5007).StaticChannelRoute;
 const CONJURE_PROJECT = StaticChannelRoute.CONJURE_PROJECT;
 const size = fn(2);
 const result = size.fileFinishedImporting("modules/routing/getGuildTransitionRoute.tsx");

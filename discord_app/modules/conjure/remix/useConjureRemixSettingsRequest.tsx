@@ -10,11 +10,11 @@ require = fn;
 const size = fn(2);
 const result = size.fileFinishedImporting("modules/conjure/remix/useConjureRemixSettingsRequest.tsx");
 
-export default function useConjureRemixSettingsRequest(projectId, arg1, askId) {
+export default function useConjureRemixSettingsRequest(projectId, projectEvent1, askId) {
   _require = projectId;
-  dependencyMap = arg1;
+  dependencyMap = projectEvent1;
   noop = askId;
-  items = [arg1];
+  items = [projectEvent1];
   const memo = noop.useMemo(() => conjureRemixSettingsRequest.conjureRemixSettingsRequest(closure_1), items);
   const conjureSettingsAskSource = require("conjureSettingsAsks").useConjureSettingsAskSource(projectId, memo, askId);
   const saved = conjureSettingsAskSource.saved;

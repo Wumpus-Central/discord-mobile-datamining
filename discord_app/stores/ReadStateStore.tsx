@@ -6,24 +6,24 @@ import DurationsDefault from "../utils/Durations.tsx";
 import GlobalUtils from "../utils/GlobalUtils.tsx";
 import HTTPUtils from "../../discord_common/js/packages/http-utils/HTTPUtils.tsx";
 import AppStateStore from "native/AppStateStore.tsx";
-import asyncRequireImpl from "../../_runtime/02121_asyncRequireImpl.js";
+import asyncRequireImpl from "../../_runtime/02122_asyncRequireImpl.js";
 import TypeUtils from "../../discord_common/js/packages/type-utils/TypeUtils.tsx";
 import ThreadActionUtils from "../modules/threads/ThreadActionUtils.tsx";
 import BasicPermissionUtilsDefault from "../utils/BasicPermissionUtils.tsx";
 import RootNavigationRef from "../modules/main_tabs_v2/RootNavigationRef.native.tsx";
-import isMessageMentioned from "../modules/messages/isMessageMentioned.tsx";
 import NSFWContentGate from "../modules/age_gate/NSFWContentGate.tsx";
+import isMessageMentioned from "../modules/messages/isMessageMentioned.tsx";
+import isChangelogChannelDefault from "../modules/changelog/utils/isChangelogChannel.tsx";
+import GuildReadStateStore from "GuildReadStateStore.tsx";
+import isOptInEnabled from "../modules/opt_in_channels/isOptInEnabled.tsx";
+import DiscordAppStateDefault from "../modules/app_state/DiscordAppState.native.tsx";
+import ThreadNotificationSettings from "../modules/threads/ThreadNotificationSettings.tsx";
+import isChannelFocused from "../modules/panels/isChannelFocused.native.tsx";
 import networkAwareRetryDefault from "../modules/network/networkAwareRetry.tsx";
 import OverlaySupported from "../modules/overlay/OverlaySupported.tsx";
 import OverlayVisibility from "../modules/overlay/OverlayVisibility.native.tsx";
-import DiscordAppStateDefault from "../modules/app_state/DiscordAppState.native.tsx";
-import isChannelFocused from "../modules/panels/isChannelFocused.native.tsx";
 import MessageRequestUtils from "../modules/message_request/MessageRequestUtils.tsx";
-import isOptInEnabled from "../modules/opt_in_channels/isOptInEnabled.tsx";
-import GuildReadStateStore from "GuildReadStateStore.tsx";
 import visibleInlineChannels from "../modules/panels/visibleInlineChannels.tsx";
-import ThreadNotificationSettings from "../modules/threads/ThreadNotificationSettings.tsx";
-import isChangelogChannelDefault from "../modules/changelog/utils/isChangelogChannel.tsx";
 import asyncGeneratorStep from "../../_runtime/00005_asyncGeneratorStep.js";
 import _slicedToArray from "../../_runtime/metro/00032__.js";
 import EmbeddedActivitiesStore from "../modules/activities/EmbeddedActivitiesStore.tsx";
@@ -490,9 +490,9 @@ function mergeForGuild(guild) {
   }
   const value3 = obj.get(guild.id, tmp3.GUILD_HOME);
   const obj4 = id(11);
-  const tmp12 = id(2170);
-  const tmp12Result = id(2170)(Date.now());
-  value3.lastMessageId = obj4.fromTimestamp(id(2170)(Date.now()).subtract(24, "h").valueOf());
+  const tmp12 = id(2171);
+  const tmp12Result = id(2171)(Date.now());
+  value3.lastMessageId = obj4.fromTimestamp(id(2171)(Date.now()).subtract(24, "h").valueOf());
   guild = GuildStore.getGuild(guild.id);
   if (null != guild) {
     let prop2;
@@ -505,7 +505,7 @@ function mergeForGuild(guild) {
       value4.lastMessageId = prop2;
     }
   }
-  const subtractResult = id(2170)(Date.now()).subtract(24, "h");
+  const subtractResult = id(2171)(Date.now()).subtract(24, "h");
 }
 function mergeRelationships(relationships) {
   const currentUser = UserStore.getCurrentUser();
@@ -818,18 +818,18 @@ function handleGuildFeatureAck(id) {
   }
   return tmp;
 }
-const isEventUpcoming = fn(5776).isEventUpcoming;
-const ChannelRecord = fn(4897);
+const isEventUpcoming = fn(5780).isEventUpcoming;
+const ChannelRecord = fn(5004);
 ({ isChannelChatInSidebar: closure_17, isReadableType: closure_18, isThread: closure_19, isPrivate: closure_20, ALL_CHANNEL_TYPES: closure_21, THREAD_CHANNEL_TYPES: closure_22 } = ChannelRecord);
 const Constants = fn(1071);
 ({ AnalyticsObjectTypes: closure_37, AnalyticsObjects: closure_38, AnalyticsSections: closure_39, Endpoints: closure_40, ChannelLayouts: closure_41, OverlayWidgets, CURRENT_APP_CONTEXT: closure_42, ChannelTypes: closure_43, BasicPermissions } = Constants);
 ({ Permissions: closure_45, MessageTypes: closure_46, RelationshipTypes: closure_47, ChannelTypesSets: closure_48, UserNotificationSettings: closure_49, MessageTypesSets: closure_50, AppStates: closure_51 } = Constants);
-const ActivityPanelConstants = fn(5670);
+const ActivityPanelConstants = fn(5349);
 ({ ActivityPanelModes: closure_52, FocusedActivityLayouts: closure_53 } = ActivityPanelConstants);
-const ChannelConstants = fn(4900);
+const ChannelConstants = fn(5007);
 ({ ChannelFlags: closure_54, isStaticChannelRoute: closure_55 } = ChannelConstants);
-const GuildScheduledEventStatus = fn(4899).GuildScheduledEventStatus;
-const ReadStateTypes = fn(6169).ReadStateTypes;
+const GuildScheduledEventStatus = fn(5006).GuildScheduledEventStatus;
+const ReadStateTypes = fn(6007).ReadStateTypes;
 const ThreadMemberFlags = fn(1111).ThreadMemberFlags;
 const logger = new LoggerDefault("ReadStateStore");
 let closure_60 = BasicPermissions.VIEW_CHANNEL | BasicPermissions.READ_MESSAGE_HISTORY;
@@ -1923,14 +1923,14 @@ prototype2["_ack"] = function _ack(importDefault, ackMessageId) {
         }
         DispatcherDefault.dispatch({ type: "MESSAGE_ACKED" });
         if (closure_2) {
-          asyncRequireImpl(6981, dependencyMap.paths).then((result) => {
+          asyncRequireImpl(15622, dependencyMap.paths).then((result) => {
             let obj = importDefault;
             if (importDefault == null) {
               obj = {};
             }
             result.default(channelId.channelId, obj);
           });
-          const promise = asyncRequireImpl(6981, dependencyMap.paths);
+          const promise = asyncRequireImpl(15622, dependencyMap.paths);
         }
       }
     });
@@ -2112,7 +2112,7 @@ prototype2["shouldDeleteReadState"] = function shouldDeleteReadState(arg0) {
         const tmp6 = collapsedCategories(basicChannel.type);
         let tmp7 = !tmp6;
         if (tmp6) {
-          const tmp9 = closure_1_20(basicChannel.type);
+          const tmp9 = dependencyMap(basicChannel.type);
           let tmp10 = !tmp9;
           if (!tmp9) {
             const hasItem = set2.has(basicChannel.type);
@@ -3231,7 +3231,7 @@ const readStateStoreClass = new ReadStateStoreClass(DispatcherDefault, {
   },
   CHANNEL_LOCAL_ACK: function handleChannelLocalAck(channelId) {
     value = ReadState.get(channelId.channelId);
-    return value.ack({ messageId: "JSON", local: "JSON", immediate: "formatToPlainString", force: "auto.ai.google_genai", isExplicitUserAction: null, trackAnalytics: "\u0420\u0443\u0441\u0441\u043A\u0438\u0439" });
+    return value.ack({ messageId: "JSON", local: "JSON", immediate: "formatToPlainString", force: "onunhandledrejection", isExplicitUserAction: "swan", trackAnalytics: "dove" });
   },
   CHANNEL_PINS_ACK: function handleChannelPinsAck(channelId) {
     value = ReadState.get(channelId.channelId);
@@ -3618,7 +3618,7 @@ const readStateStoreClass = new ReadStateStoreClass(DispatcherDefault, {
     });
     const item = found.forEach((messageId) => {
       value = ReadState.get(messageId.channelId, messageId.readStateType);
-      value.ack({ messageId: messageId.messageId, local: true, immediate: "JSON", force: "formatToPlainString", isExplicitUserAction: "CONJURE_SETTINGS_SET", trackAnalytics: null });
+      value.ack({ messageId: messageId.messageId, local: true, immediate: "JSON", force: "formatToPlainString", isExplicitUserAction: "M6 2v1h1V2H6ZM5 3v1h1V3H5ZM6 4v1h1V4H6ZM4 4v1h1V4H4ZM3 5v1h1V5H3ZM2 6v2h1V6H2ZM1 8v2h1V8H1Z", trackAnalytics: null });
     });
     if (context === closure_1_42) {
       const push = navigation.push;

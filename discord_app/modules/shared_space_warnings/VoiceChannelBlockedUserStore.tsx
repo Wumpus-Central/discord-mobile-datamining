@@ -41,23 +41,26 @@ function processUserInChannel(channelId, userId) {
           let flag4 = true;
         }
         if (0 === set1.size) {
-          if (flag4) {
+          if (flag3) {
             delete tmp2[tmp];
           }
-          if (flag3) {
+          if (flag4) {
             handleBlockedOrIgnoredUserVoiceChannelJoinDefault(channelId, userId);
           }
-          return flag4;
+          if (!flag2) {
+            flag2 = flag3;
+          }
+          return flag2;
         }
-        if (flag4) {
+        if (flag3) {
           dependencyMap2[channelId] = set1;
         }
       }
-      flag3 = flag;
-      flag4 = flag2;
+      flag3 = false;
+      flag4 = flag;
       if (!isIgnoredResult) {
-        flag4 = set1.delete(userId);
-        flag3 = flag;
+        flag3 = set1.delete(userId);
+        flag4 = flag;
       }
     }
     if (flag2) {

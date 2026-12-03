@@ -5,19 +5,15 @@ import FrameRenderTargetDefault from "../../native/FrameRenderTarget.tsx";
 import ConjureFrameUpdateBarDefault from "../../../conjure/app_channel/native/ConjureFrameUpdateBar.tsx";
 import ActivityPanelFocusedView from "../../../activities/panel/native/ActivityPanelFocusedView.tsx";
 import FramePanelStateContextDefault from "FramePanelStateContext.tsx";
-import PlayableActivityFrameHeaderDefault from "PlayableActivityFrameHeader.tsx";
 import FramePanelHeaderDefault from "FramePanelHeader.tsx";
-import PlayableFrameImpressionTrackerDefault from "../../../quests/native/PlayableFrameImpressionTracker.tsx";
-import PlayableFrameBannerDefault from "../../../quests/native/PlayableFrameBanner.tsx";
 import noop from "../../../../../_runtime/metro/00019__.js";
 import FramesStore from "../../FramesStore.tsx";
 
 require = fn;
-const FramesConstants = fn(6938);
+const FramesConstants = fn(5347);
 ({ asLaunched: hasOwnProperty, FrameLayoutModes: closure_6 } = FramesConstants);
-const ActivityPanelModes = fn(5670).ActivityPanelModes;
-const jsxProd = fn(21);
-({ jsx: closure_8, jsxs: closure_9 } = jsxProd);
+const ActivityPanelModes = fn(5349).ActivityPanelModes;
+const jsx = fn(21).jsx;
 const size = fn(2);
 const result = size.fileFinishedImporting("modules/frames/panel/native/FramePanelFocusedView.tsx");
 
@@ -28,7 +24,7 @@ export default noop.memo(function FramePanelFocusedView(transitionState) {
   let landscapeSafeAreasConfig;
   items = [landscapeSafeAreasConfig];
   stateFromStores = transitionState(stateFromStores[5]).useStateFromStores(items, () => {
-    const tmp = closure_5(landscapeSafeAreasConfig.getMainFrame());
+    const tmp = callback(landscapeSafeAreasConfig.getMainFrame());
     let id;
     if (tmp != null) {
       id = tmp.id;
@@ -42,28 +38,14 @@ export default noop.memo(function FramePanelFocusedView(transitionState) {
   });
   const portraitSafeAreasConfig = baseActivityPanelFocusedView.portraitSafeAreasConfig;
   landscapeSafeAreasConfig = baseActivityPanelFocusedView.landscapeSafeAreasConfig;
-  const tmp3 = transitionCleanUp(stateFromStores[8])();
-  closure_5 = tmp3;
-  const items1 = [tmp3];
-  const memo = portraitSafeAreasConfig.useMemo(() => {
-    if (null != closure_5) {
-      const obj = { frameId: null, playable: null };
-      ({ frameId: obj.frameId, playable: obj.playable } = closure_5);
-      let tmp5 = React5(PlayableActivityFrameHeaderDefault, obj, closure_5.playable.id);
-    } else {
-      tmp5 = React5(FramePanelHeaderDefault, {});
-    }
-    return tmp5;
-  }, items1);
-  const items2 = [stateFromStores];
+  const items1 = [stateFromStores];
   const updateActivityPanelModeToPIP = portraitSafeAreasConfig.useCallback(() => {
     if (null != stateFromStores) {
       FramesActionCreatorsDefault.updateFramePanelMode(tmp, ActivityPanelModes.PIP);
     }
-  }, items2);
-  const items3 = [
+  }, items1);
+  const items2 = [
     stateFromStores,
-    memo,
     landscapeSafeAreasConfig,
     portraitSafeAreasConfig,
     transitionCleanUp,
@@ -77,10 +59,10 @@ export default noop.memo(function FramePanelFocusedView(transitionState) {
       updateActivityPanelModeToPIP,
       hasActivity: null != stateFromStores,
       context: FramePanelStateContextDefault,
-      header: memo,
+      header: jsx(FramePanelHeaderDefault, {}),
       children: null,
     };
-    let tmp5 = null;
+    let tmpResult = null;
     if (null != stateFromStores) {
       const obj2 = { frameId: stateFromStores, children: null };
       const obj3 = { frameId: stateFromStores, level: null, presentation: null };
@@ -88,17 +70,19 @@ export default noop.memo(function FramePanelFocusedView(transitionState) {
       obj3.level = FrameStackLevel.FrameStackLevel.AboveAppContent;
       const obj4 = { layoutMode: constants.FOCUSED, portraitSafeAreasConfig, landscapeSafeAreasConfig };
       obj3.presentation = obj4;
-      items = [React5(FrameRenderTargetDefault, obj3)];
-      const obj5 = { frameId: stateFromStores, children: null };
-      const tmp6Result3 = FrameRenderTargetDefault;
-      const obj6 = { frameId: stateFromStores };
-      obj5.children = React5(PlayableFrameBannerDefault, obj6);
-      items[1] = React5(PlayableFrameImpressionTrackerDefault, obj5, stateFromStores);
-      obj2.children = items;
-      tmp5 = React6(tmp6Result, obj2);
-      const tmp6Result4 = PlayableFrameImpressionTrackerDefault;
+      obj2.children = jsx(FrameRenderTargetDefault, { frameId: stateFromStores, level: null, presentation: null });
+      tmpResult = <tmp6Result frameId={stateFromStores}>{null}</tmp6Result>;
+      const tmp6Result2 = FrameRenderTargetDefault;
     }
-    obj.children = tmp5;
-    return React5(ActivityPanelFocusedView.BaseActivityPanelFocusedView, obj);
-  }, items3);
+    obj.children = tmpResult;
+    return jsx(ActivityPanelFocusedView.BaseActivityPanelFocusedView, {
+      transitionState,
+      transitionCleanUp,
+      updateActivityPanelModeToPIP,
+      hasActivity: null != stateFromStores,
+      context: FramePanelStateContextDefault,
+      header: jsx(FramePanelHeaderDefault, {}),
+      children: null,
+    });
+  }, items2);
 });

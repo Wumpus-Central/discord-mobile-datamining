@@ -1,6 +1,6 @@
 // discord_app/modules/rtc/native/SecureFramesCallVerificationBottomSheet.tsx
-import SecureFramesTracking from "../SecureFramesTracking.tsx";
 import showShareActionSheet from "../../action_sheet/native/showShareActionSheet.tsx";
+import SecureFramesTracking from "../SecureFramesTracking.tsx";
 import SecureFramesVerificationBottomSheetDefault from "SecureFramesVerificationBottomSheet.tsx";
 import noop from "../../../../_runtime/metro/00019__.js";
 import RTCConnectionStore from "../../../stores/RTCConnectionStore.tsx";
@@ -36,7 +36,7 @@ export default function SecureFramesCallVerificationBottomSheet(channelId) {
   obj2.subtitle = intl2.string(channelId(1112).t["MPp7+C"]);
   const intl3 = channelId(1112).intl;
   const obj3 = { helpArticle: null };
-  obj3.helpArticle = channelId(8682).getSecureFramesHelpdeskArticle();
+  obj3.helpArticle = channelId(9233).getSecureFramesHelpdeskArticle();
   obj2.footer = intl3.format(channelId(1112).t.wKxADe, obj3);
   obj2.epochAuthenticator = stateFromStores;
   obj2.onShareClick = callback;

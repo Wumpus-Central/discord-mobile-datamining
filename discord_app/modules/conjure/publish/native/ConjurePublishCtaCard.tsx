@@ -1,7 +1,7 @@
 // discord_app/modules/conjure/publish/native/ConjurePublishCtaCard.tsx
+import Stack_Stack from "../../../../design/components/Stack/native/Stack.native.tsx";
 import Text_Text from "../../../../design/components/Text/native/Text.tsx";
 import components_Button_Button from "../../../../design/components/Button/native/Button.native.tsx";
-import Stack_Stack from "../../../../design/components/Stack/native/Stack.native.tsx";
 import useConjurePublishActionDefault from "../useConjurePublishAction.tsx";
 import useConjureStartPublishDefault from "../useConjureStartPublish.tsx";
 import conjurePublishCard from "../conjurePublishCard.tsx";

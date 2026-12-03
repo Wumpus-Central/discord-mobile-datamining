@@ -3,18 +3,18 @@ import nativeDefault from "../../../../discord_common/js/packages/tokens/native.
 import util from "../../../intl/index.native.tsx";
 import native from "../../../design/void/native.tsx";
 import AnalyticsUtilsDefault from "../../../utils/AnalyticsUtils.tsx";
-import asyncRequireImpl from "../../../../_runtime/02121_asyncRequireImpl.js";
+import asyncRequireImpl from "../../../../_runtime/02122_asyncRequireImpl.js";
 import shared from "../../../design/shared.tsx";
-import ChatInputUtils from "../../../utils/native/ChatInputUtils.tsx";
 import ActionSheetActionCreatorsDefault from "../../action_sheet/native/ActionSheetActionCreators.tsx";
 import setAccessibilityFocus from "../../a11y/native/setAccessibilityFocus.android.tsx";
 import ModalActionCreatorsDefault from "../../../actions/ModalActionCreators.tsx";
+import ChatInputUtils from "../../../utils/native/ChatInputUtils.tsx";
 import Pressables from "../../../design/void/Pressables/native/Pressables.tsx";
 import NavigatorHeader from "../../../design/components/Navigator/native/NavigatorHeader.native.tsx";
-import _modDef7304 from "../../../../_runtime/metro/07304__.js";
+import _modDef7220 from "../../../../_runtime/metro/07220__.js";
+import openEmojiPickerActionSheet from "../../emoji_picker/native/openEmojiPickerActionSheet.tsx";
 import setCustomStatusDefault from "../setCustomStatus.tsx";
 import removeCustomStatusDefault from "../utils/removeCustomStatus.tsx";
-import openEmojiPickerActionSheet from "../../emoji_picker/native/openEmojiPickerActionSheet.tsx";
 import maybeShowUnsavedChangesAlertDefault from "../../user_settings/profiles/native/maybeShowUnsavedChangesAlert.tsx";
 import CustomStatusPreviewDefault from "CustomStatusPreview.tsx";
 import _slicedToArray from "../../../../_runtime/metro/00032__.js";
@@ -37,7 +37,7 @@ function ClearInputButton(onPress) {
   obj.hitSlop = { top: 8, bottom: 8, right: 8 };
   const tmp = closure_15();
   obj.children = state(native.Icon, {
-    source: _modDef7304,
+    source: _modDef7220,
     style: closure_15().closeIcon,
     size: native.Icon.Sizes.SMALL,
   });
@@ -132,7 +132,7 @@ function EditCustomStatusWithPreview(navigation) {
   const callback2 = obj.useCallback(() => {
     removeCustomStatusDefault();
     const timerId = setTimeout(() => {
-      const AccessibilityAnnouncer = navigation(5051).AccessibilityAnnouncer;
+      const AccessibilityAnnouncer = navigation(5158).AccessibilityAnnouncer;
       const intl = navigation(1112).intl;
       AccessibilityAnnouncer.announce(intl.string(navigation(1112).t.YdUwBS));
     }, 300);
@@ -200,13 +200,7 @@ function EditCustomStatusWithPreview(navigation) {
   }, items9);
   const items10 = [memo, onClose, onSave];
   callback8 = obj.useCallback(() => {
-    maybeShowUnsavedChangesAlertDefault({
-      location: "EditCustomStatusWithPreview",
-      hasUnsavedChanges: memo,
-      onReset,
-      onContinue: onClose,
-      onSave,
-    });
+    maybeShowUnsavedChangesAlertDefault({ hasUnsavedChanges: memo, onReset, onContinue: onClose, onSave });
   }, items10);
   const items11 = [stateFromStores, value, first1, labelResult];
   const items12 = [navigation, callback1, memo, callback8];
@@ -318,7 +312,7 @@ function EditCustomStatusWithPreview(navigation) {
     obj18.onPress = function handlePressClearAfter() {
       ChatInputUtils.dismissKeyboard();
       ActionSheetActionCreatorsDefault.openLazy(
-        asyncRequireImpl(13871, dependencyMap.paths),
+        asyncRequireImpl(14514, dependencyMap.paths),
         "ClearAfterOptionsActionSheet",
         { initialValue: first2, onChange },
       );
@@ -359,13 +353,13 @@ function EditCustomStatusWithPreview(navigation) {
 }
 get_ActivityIndicator = fn(17);
 ({ ScrollView: hasOwnProperty, View: closure_6 } = get_ActivityIndicator);
-const STATUS_MAX_LENGTH = fn(9532).STATUS_MAX_LENGTH;
+const STATUS_MAX_LENGTH = fn(14496).STATUS_MAX_LENGTH;
 const Constants = fn(1071);
 ({ AnalyticEvents: closure_9, AnalyticsSections: closure_10, NOOP: closure_11, Fonts } = Constants);
 const EmojiIntention = fn(1391).EmojiIntention;
 const jsxProd = fn(21);
 ({ jsx: map1, jsxs: closure_14 } = jsxProd);
-const createStyles = fn(5044);
+const createStyles = fn(5151);
 let obj2 = {
   container: { flexGrow: 1, padding: 16, rowGap: 24 },
   statusSection: { rowGap: 8 },
@@ -448,7 +442,7 @@ export default function EditCustomStatusWithPreviewModal(analyticsLocations) {
       const obj = { title: null };
       const intl = analyticsLocations(1112).intl;
       obj.title = intl.string(analyticsLocations(1112).t.Iuzg8R);
-      return closure_1_13(analyticsLocations(9005).GenericHeaderTitle, obj);
+      return closure_1_13(analyticsLocations(8973).GenericHeaderTitle, obj);
     };
     obj2.headerLeft = NavigatorHeader.getHeaderCloseButton(ModalActionCreatorsDefault.pop);
     obj2.render = function render(arg0, navigation) {
@@ -470,5 +464,5 @@ export default function EditCustomStatusWithPreviewModal(analyticsLocations) {
     obj3 = { height: 56 };
   }
   obj.headerStyle = obj3;
-  return closure_13(analyticsLocations(7356).Navigator, obj);
+  return closure_13(analyticsLocations(7268).Navigator, obj);
 }

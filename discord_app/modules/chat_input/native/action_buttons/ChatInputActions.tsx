@@ -3,9 +3,9 @@ import nativeDefault from "../../../../../discord_common/js/packages/tokens/nati
 import util from "../../../../intl/index.native.tsx";
 import AnalyticsUtilsDefault from "../../../../utils/AnalyticsUtils.tsx";
 import mergeProps from "../../../../design/utils/native/mergeProps.native.tsx";
+import ImagePickerUtils from "../../../image/native/ImagePickerUtils.tsx";
 import ImageIcon from "../../../../design/components/Icon/native/redesign/generated/ImageIcon.tsx";
 import AppsIcon from "../../../../design/components/Icon/native/redesign/generated/AppsIcon.tsx";
-import ImagePickerUtils from "../../../image/native/ImagePickerUtils.tsx";
 import AttachmentIcon from "../../../../design/components/Icon/native/redesign/generated/AttachmentIcon.tsx";
 import CalendarPlusIcon from "../../../../design/components/Icon/native/redesign/generated/CalendarPlusIcon.tsx";
 import PollsIcon from "../../../../design/components/Icon/native/redesign/generated/PollsIcon.tsx";
@@ -371,12 +371,12 @@ class ChatInputActions {
     return onAttachPress(photosButtonExternalRef, obj9);
   }
 }
-const ChatInputConstants = fn(12969);
+const ChatInputConstants = fn(12716);
 ({ ChatInputActionType: hasOwnProperty, ChatInputOmniButtonActionType: closure_6 } = ChatInputConstants);
 const AnalyticEvents = fn(1071).AnalyticEvents;
 const jsxProd = fn(21);
 ({ jsx: closure_8, Fragment: closure_9 } = jsxProd);
-const createStyles = fn(5044);
+const createStyles = fn(5151);
 let obj = {
   actions: { flexDirection: "row", alignItems: "center" },
   themedChatInput: { backgroundColor: nativeDefault.colors.CARD_SECONDARY_BG },
@@ -384,8 +384,8 @@ let obj = {
   activeBrand: null,
 };
 let obj3 = { backgroundColor: nativeDefault.colors.CARD_SECONDARY_BG };
-obj.buttonWrapper = { maxHeight: fn(5648).SMALL_BUTTON_HEIGHT + fn(5648).SMALL_BUTTON_PADDING };
-let obj4 = { maxHeight: fn(5648).SMALL_BUTTON_HEIGHT + fn(5648).SMALL_BUTTON_PADDING };
+obj.buttonWrapper = { maxHeight: fn(5689).SMALL_BUTTON_HEIGHT + fn(5689).SMALL_BUTTON_PADDING };
+let obj4 = { maxHeight: fn(5689).SMALL_BUTTON_HEIGHT + fn(5689).SMALL_BUTTON_PADDING };
 obj.activeBrand = { tintColor: nativeDefault.colors.CHAT_INPUT_ACTION_ICON_ACTIVE_TINT };
 let closure_10 = createStyles.createStyles(obj);
 let closure_11 = { code: "(function ChatInputActionsTsx1(){return{opacity:1};})" };

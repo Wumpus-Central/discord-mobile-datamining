@@ -19,7 +19,7 @@ function getTargetCardSize(windowWidth) {
   return Math.max(React5, (windowWidth - safeAreaLeft - safeAreaRight - gutter * (num - 1)) / num);
 }
 const PixelRatio = fn(17).PixelRatio;
-const VoicePanelConstants = fn(11792);
+const VoicePanelConstants = fn(11424);
 const VoicePanelCardItemType = VoicePanelConstants.VoicePanelCardItemType;
 ({
   BASE_TARGET_CARD_SIZE: closure_8,
@@ -27,9 +27,9 @@ const VoicePanelCardItemType = VoicePanelConstants.VoicePanelCardItemType;
   VoicePanelCTACardDimensions: closure_10,
   VOICE_PANEL_CHUNK_DIVISOR: closure_11,
 } = VoicePanelConstants);
-const VoicePanelCardConstants = fn(11795);
+const VoicePanelCardConstants = fn(11427);
 ({ EDGE_GUTTER: closure_12, CALL_TILE_GUTTER: map1 } = VoicePanelCardConstants);
-const ParticipantTypes = fn(5694).ParticipantTypes;
+const ParticipantTypes = fn(5359).ParticipantTypes;
 let closure_15 = {
   id: "invalid",
   type: VoicePanelCardItemType.PARTICIPANT,
@@ -852,7 +852,7 @@ export function useCardLayoutCoordsSubscription(id, layoutManager) {
     cardCoords = closure_15;
   }
   const merged = Object.assign(cardCoords);
-  sharedValue = require("../../../../../_runtime/metro/01655__.js").useSharedValue({});
+  sharedValue = require("../../../../../_runtime/metro/01656__.js").useSharedValue({});
   items = [id, layoutManager, sharedValue];
   const layoutEffect = noop.useLayoutEffect(() => {
     let cardCoords = layoutManager.getCardCoords(closure_0);
@@ -871,7 +871,7 @@ export function useCardLayoutCoordsSubscription(id, layoutManager) {
 export function useTargetDimensionsSubscription(participantId, layoutManager) {
   _require = participantId;
   const merged = Object.assign(layoutManager.getTargetDimensions(participantId));
-  sharedValue = require("../../../../../_runtime/metro/01655__.js").useSharedValue({});
+  sharedValue = require("../../../../../_runtime/metro/01656__.js").useSharedValue({});
   items = [participantId, layoutManager, sharedValue];
   const layoutEffect = noop.useLayoutEffect(() => {
     let targetDimensions = layoutManager.getTargetDimensions(closure_0);

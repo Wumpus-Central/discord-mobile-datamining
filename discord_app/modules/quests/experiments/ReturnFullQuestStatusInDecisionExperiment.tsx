@@ -2,7 +2,7 @@
 import ApexExperiment from "../../experiments/apex/index.tsx";
 import size from "../../../../_runtime/metro/00002__.js";
 
-const config = ApexExperiment.createApexExperiment({
+const apexExperiment = ApexExperiment.createApexExperiment({
   name: "2026-11-return-full-quest-status-in-decision",
   kind: "user",
   defaultConfig: { enabled: false },
@@ -21,6 +21,7 @@ const config = ApexExperiment.createApexExperiment({
 });
 const result = size.fileFinishedImporting("modules/quests/experiments/ReturnFullQuestStatusInDecisionExperiment.tsx");
 
+export const ReturnFullQuestStatusInDecisionExperiment = apexExperiment;
 export function getReturnFullQuestStatusInDecision(location) {
-  return config.getConfig({ location }).enabled;
+  return apexExperiment.getConfig({ location }).enabled;
 }

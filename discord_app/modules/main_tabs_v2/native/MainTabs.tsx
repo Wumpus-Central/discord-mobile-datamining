@@ -13,19 +13,35 @@ import noop from "../../../../_runtime/metro/00019__.js";
 require = fn;
 get_ActivityIndicator = fn(17);
 ({ StyleSheet: c3, View: closure_4 } = get_ActivityIndicator);
+const GUILD_LIST_WIDTH = fn(17903).GUILD_LIST_WIDTH;
 const jsxProd = fn(21);
-({ jsx: hasOwnProperty, jsxs: closure_6 } = jsxProd);
-const createStyles = fn(5044);
-let closure_7 = createStyles.createStyles((paddingLeft, paddingRight, top) => {
+({ jsx: closure_6, jsxs: metroImportDefault } = jsxProd);
+const createStyles = fn(5151);
+let closure_8 = createStyles.createStyles((paddingLeft, paddingRight, top, marginTop) => {
   const obj = {
     container: { flex: 1, backgroundColor: nativeDefault.colors.BACKGROUND_BASE_LOWER, paddingLeft, paddingRight },
     content: { flex: 1 },
+    edgeToEdgeContent: { marginTop: -marginTop, paddingTop: marginTop },
+    gradient: { top: marginTop },
+    gapCover: null,
     frameBorderClip: null,
     frameBorderOffset: null,
   };
+  const rect = {
+    position: "absolute",
+    top: 0,
+    left: GUILD_LIST_WIDTH,
+    right: -marginTop,
+    height: nativeDefault.radii.md + marginTop,
+    borderTopWidth: marginTop,
+    borderRightWidth: marginTop,
+    borderTopRightRadius: nativeDefault.radii.md + marginTop,
+    borderColor: nativeDefault.colors.BACKGROUND_BASE_LOWEST,
+  };
+  obj.gapCover = rect;
   const obj3 = {};
   const merged = Object.assign(absoluteFillObject.absoluteFillObject);
-  obj3.top = top;
+  obj3.top = marginTop + top;
   obj3.left = undefined;
   obj3.width = nativeDefault.radii.md;
   obj3.overflow = "hidden";
@@ -41,8 +57,13 @@ export default noop.memo(function MainTabs() {
   const isCustomThemeActive = useActiveTheme.useIsCustomThemeActive();
   const tmp5 = useAppFrameDefault();
   ({ left, right } = tmp5.insets);
-  const styles = tmp5.styles;
-  const tmp6 = closure_7(left, right, useToken.useToken(nativeDefault.modules.mobile.CHANNEL_DRAWER_DIVIDER_WIDTH));
+  ({ topGap, styles } = tmp5);
+  const tmp6 = closure_8(
+    left,
+    right,
+    useToken.useToken(nativeDefault.modules.mobile.CHANNEL_DRAWER_DIVIDER_WIDTH),
+    topGap,
+  );
   const obj3 = { style: null, children: null };
   items = [tmp6.container, styles.container];
   obj3.style = items;
@@ -50,42 +71,60 @@ export default noop.memo(function MainTabs() {
   if (left > 0) {
     let tmp10 = null;
     if (!tmp7) {
-      tmp10 = hasOwnProperty(ThemedGradientDefault, { absolute: true, mix: true });
+      tmp10 = timestampProducer(ThemedGradientDefault, { absolute: true, mix: true });
     }
   } else {
     tmp10 = null;
   }
   const items1 = [tmp10];
-  const obj5 = { style: null, children: null };
   const items2 = [tmp6.content, styles.content];
-  obj5.style = items2;
-  const items3 = [hasOwnProperty(ThemedGradientDefault, { absolute: true, mix: isCustomThemeActive }), ,];
-  const obj6 = {
+  let edgeToEdgeContent;
+  if (topGap > 0) {
+    edgeToEdgeContent = tmp6.edgeToEdgeContent;
+  }
+  const obj5 = { style: items2, children: null };
+  items2[2] = edgeToEdgeContent;
+  const items3 = [
+    timestampProducer(ThemedGradientDefault, {
+      absolute: true,
+      mix: isCustomThemeActive,
+      componentStyles: tmp6.gradient,
+    }),
+    ,
+    ,
+  ];
+  const obj7 = {
     style: null,
-    children: hasOwnProperty(MainTabsNavigatorPanelDefault, { showHeaderGradient: null == styles.container }),
+    children: timestampProducer(MainTabsNavigatorPanelDefault, { showHeaderGradient: null == styles.container }),
   };
   const items4 = [tmp6.content, styles.body];
-  obj6.style = items4;
-  items3[1] = hasOwnProperty(React4, obj6);
-  let tmp12Result = null;
+  obj7.style = items4;
+  items3[1] = timestampProducer(React4, obj7);
+  let tmp13Result = null;
+  if (topGap > 0) {
+    const obj9 = { style: tmp6.gapCover, pointerEvents: "none" };
+    tmp13Result = timestampProducer(React4, obj9);
+  }
+  items3[2] = tmp13Result;
+  let tmp13Result3 = null;
   if (null != styles.container) {
-    const obj8 = { style: tmp6.frameBorderClip, pointerEvents: "none", children: null };
-    const obj9 = { style: null };
+    const obj10 = { style: tmp6.frameBorderClip, pointerEvents: "none", children: null };
+    const obj11 = { style: null };
     const items5 = [styles.border, tmp6.frameBorderOffset];
-    obj9.style = items5;
-    obj8.children = hasOwnProperty(React4, obj9);
-    tmp12Result = hasOwnProperty(React4, obj8);
+    obj11.style = items5;
+    obj10.children = timestampProducer(React4, obj11);
+    tmp13Result3 = timestampProducer(React4, obj10);
   }
-  items3[2] = tmp12Result;
+  items3[3] = tmp13Result3;
   obj5.children = items3;
-  items1[1] = timestampProducer(React4, obj5);
+  items1[1] = metroImportDefault(React4, obj5);
   obj4.children = items1;
-  const items6 = [timestampProducer(native.ThemeContextProvider, obj4)];
-  let tmp12Result2 = null;
+  const items6 = [metroImportDefault(native.ThemeContextProvider, obj4)];
+  let tmp13Result4 = null;
   if (null != styles.container) {
-    tmp12Result2 = hasOwnProperty(AccountSwitcherRailDefault, {});
+    tmp13Result4 = timestampProducer(AccountSwitcherRailDefault, {});
   }
-  items6[1] = tmp12Result2;
+  items6[1] = tmp13Result4;
   obj3.children = items6;
-  return timestampProducer(React4, obj3);
+  return metroImportDefault(React4, obj3);
 });

@@ -4,10 +4,10 @@ import DurationsDefault from "../../../../utils/Durations.tsx";
 import SentryUtilsDefault from "../../../../utils/SentryUtils.native.tsx";
 import MarkupUtilsDefault from "../../../markup/MarkupUtils.tsx";
 import markup_MarkupParser from "../../../../../discord_common/js/packages/markup/MarkupParser.tsx";
-import renderMessageMarkup from "../../renderMessageMarkup.tsx";
 import NativeMarkdownExperiment from "../../../markup_v2/NativeMarkdownExperiment.tsx";
-import parseNativeMarkupDefault from "../../../markup_v2/native/parseNativeMarkup.tsx";
 import ChangeLogStandardTemplate from "../../../../components_native/ChangeLogStandardTemplate.tsx";
+import renderMessageMarkup from "../../renderMessageMarkup.tsx";
+import parseNativeMarkupDefault from "../../../markup_v2/native/parseNativeMarkup.tsx";
 import priv from "../../../../../_runtime/01456_priv.js";
 import size from "../../../../../_runtime/metro/00002__.js";
 

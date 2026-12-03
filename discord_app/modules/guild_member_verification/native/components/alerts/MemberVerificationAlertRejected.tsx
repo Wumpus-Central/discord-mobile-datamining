@@ -101,7 +101,7 @@ export default function MemberVerificationAlertRejected(guildId) {
               if (stateFromStores2 != null) {
                 isPending = stateFromStores2.isPending;
               }
-              const obj4 = v1(7006);
+              const obj4 = v1(6559);
               if (isPending) {
                 v1 = 2;
                 dependencyMap = 1;
@@ -135,7 +135,7 @@ export default function MemberVerificationAlertRejected(guildId) {
             if (closure_128_1 != null) {
               tmp6();
             }
-            const result = guildId(7032).openMemberVerificationModal(closure_128_0);
+            const result = guildId(6586).openMemberVerificationModal(closure_128_0);
             dependencyMap = 3;
             return { value: "JSON", done: "JSON" };
           }
@@ -197,7 +197,7 @@ export default function MemberVerificationAlertRejected(guildId) {
             if (stateFromStores2 != null) {
               isPending = stateFromStores2.isPending;
             }
-            const obj4 = v1(7006);
+            const obj4 = v1(6559);
             if (isPending) {
               v1 = 2;
               dependencyMap = 1;
@@ -231,7 +231,7 @@ export default function MemberVerificationAlertRejected(guildId) {
           if (closure_128_1 != null) {
             tmp6();
           }
-          const result = guildId(7032).openMemberVerificationModal(closure_128_0);
+          const result = guildId(6586).openMemberVerificationModal(closure_128_0);
           dependencyMap = 3;
           return { value: "JSON", done: "JSON" };
         }

@@ -8,9 +8,9 @@ import trackActivityProblemDefault from "../trackActivityProblem.tsx";
 import noop from "../../../../_runtime/metro/00019__.js";
 
 require = fn;
-const ActivityFeedbackReasons = fn(2146).ActivityFeedbackReasons;
+const ActivityFeedbackReasons = fn(2147).ActivityFeedbackReasons;
 const AnalyticEvents = fn(1071).AnalyticEvents;
-const FeedbackType = fn(12177).FeedbackType;
+const FeedbackType = fn(11787).FeedbackType;
 const jsx = fn(21).jsx;
 const items = [, ,];
 ({ OTHER: arr[0], ADS: arr[1], NOT_FUN: arr[2] } = ActivityFeedbackReasons);

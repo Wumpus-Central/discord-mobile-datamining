@@ -1,25 +1,22 @@
 // discord_app/modules/guild_themes/useGuildThemeNuxTrigger.tsx
 import dismissible_content from "../../../discord_common/js/packages/protos/discord_protos/discord_users/v1/dismissible_content.tsx";
-import GuildThemeResolver from "GuildThemeResolver.tsx";
 import useSelectedDismissibleContent from "../dismissible_content/hooks/useSelectedDismissibleContent.tsx";
+import GuildThemeResolver from "GuildThemeResolver.tsx";
 import _slicedToArray from "../../../_runtime/metro/00032__.js";
 import noop from "../../../_runtime/metro/00019__.js";
 
 require = fn;
-let constants = fn(4890).DismissibleContentGroupName;
+let constants = fn(4997).DismissibleContentGroupName;
 const size = fn(2);
 const result = size.fileFinishedImporting("modules/guild_themes/useGuildThemeNuxTrigger.tsx");
 
-export default function useGuildThemeNuxTrigger(guildId, isNuxOpen) {
-  closure_0 = guildId;
+export default function useGuildThemeNuxTrigger(arg0, isNuxOpen) {
+  closure_0 = arg0;
   isNuxOpen = isNuxOpen.isNuxOpen;
   const openNux = isNuxOpen.openNux;
   closure_3 = undefined;
   constants = undefined;
-  const enabledGuildThemeForGuildId = GuildThemeResolver.useEnabledGuildThemeForGuildId(
-    guildId,
-    "GuildThemeNuxTrigger",
-  );
+  const enabledGuildThemeForGuildId = GuildThemeResolver.useEnabledGuildThemeForGuildId(arg0, "GuildThemeNuxTrigger");
   if (null != enabledGuildThemeForGuildId) {
     items = [dismissible_content.DismissibleContent.GUILD_THEME_NUX];
     let items1 = items;
@@ -34,17 +31,17 @@ export default function useGuildThemeNuxTrigger(guildId, isNuxOpen) {
   const tmp6 = tmp4[0] === dismissible_content.DismissibleContent.GUILD_THEME_NUX;
   constants = tmp6;
   noop.useRef(false);
-  const items2 = [guildId];
+  const items2 = [arg0];
   const effect = noop.useEffect(() => {
     closure_5.current = false;
   }, items2);
-  const items3 = [tmp6, isNuxOpen, guildId, tmp4[1], openNux];
+  const items3 = [tmp6, isNuxOpen, arg0, tmp4[1], openNux];
   const effect1 = noop.useEffect(() => {
     if (closure_4) {
       if (!isNuxOpen) {
         if (!ref.current) {
           const _setTimeout = setTimeout;
-          guildId = setTimeout(() => {
+          let guildId = setTimeout(() => {
             closure_5.current = true;
             guildId = false;
             const resolved = Promise.resolve(

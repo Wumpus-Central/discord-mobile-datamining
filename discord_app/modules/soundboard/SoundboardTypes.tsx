@@ -18,16 +18,20 @@ export const AnalyticsChangeType = { ADDED: "added", UPDATED: "updated", REMOVED
 export const AnalyticsSoundSource = { DEFAULT: "default", CUSTOM: "custom" };
 export function soundboardSoundFromAPI(body, guild_id) {
   let flag = body.available;
-  ({ sound_id, emoji_id, emoji_name, user_id } = body);
+  ({ sound_id, emoji_id, emoji_name, user_id, sound_pack } = body);
   const obj = {};
   const merged = Object.assign(
-    Object.assign(body, Object.assign({ sound_id: 0, emoji_id: 0, emoji_name: 0, user_id: 0, available: 0 })),
+    Object.assign(
+      body,
+      Object.assign({ sound_id: 0, emoji_id: 0, emoji_name: 0, user_id: 0, sound_pack: 0, available: 0 }),
+    ),
   );
   obj.soundId = sound_id;
   obj.guildId = guild_id;
   obj.emojiId = emoji_id;
   obj.emojiName = emoji_name;
   obj.userId = user_id;
+  obj.soundPack = sound_pack;
   if (flag == null) {
     flag = true;
   }
@@ -35,16 +39,17 @@ export function soundboardSoundFromAPI(body, guild_id) {
   return obj;
 }
 export function soundboardSoundToAPI(item) {
-  ({ soundId, guildId, emojiId, emojiName, userId } = item);
+  ({ soundId, guildId, emojiId, emojiName, userId, soundPack } = item);
   const obj = {};
   const merged = Object.assign(
-    Object.assign(item, Object.assign({ soundId: 0, guildId: 0, emojiId: 0, emojiName: 0, userId: 0 })),
+    Object.assign(item, Object.assign({ soundId: 0, guildId: 0, emojiId: 0, emojiName: 0, userId: 0, soundPack: 0 })),
   );
   obj.sound_id = soundId;
   obj.guild_id = guildId;
   obj.emoji_id = emojiId;
   obj.emoji_name = emojiName;
   obj.user_id = userId;
+  obj.sound_pack = soundPack;
   return obj;
 }
 export const SoundboardSoundGridSectionType = {

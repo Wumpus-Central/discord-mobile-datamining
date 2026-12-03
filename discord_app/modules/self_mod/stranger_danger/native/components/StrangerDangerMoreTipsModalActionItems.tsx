@@ -4,15 +4,15 @@ import UserUtilsDefault from "../../../../../utils/UserUtils.tsx";
 import EyeSlashIcon2 from "../../../../../design/components/Icon/native/redesign/generated/EyeSlashIcon.tsx";
 import EyeIcon from "../../../../../design/components/Icon/native/redesign/generated/EyeIcon.tsx";
 import RelationshipActionCreatorsDefault from "../../../../../actions/RelationshipActionCreators.tsx";
-import DenyIcon from "../../../../../design/components/Icon/native/redesign/generated/DenyIcon.tsx";
 import SafetyWarningUtils from "../../../shared/SafetyWarningUtils.tsx";
+import DenyIcon from "../../../../../design/components/Icon/native/redesign/generated/DenyIcon.tsx";
 import _slicedToArray from "../../../../../../_runtime/metro/00032__.js";
 import noop from "../../../../../../_runtime/metro/00019__.js";
 import RelationshipStore from "../../../../../stores/RelationshipStore.tsx";
 import UserStore from "../../../../../stores/UserStore.tsx";
 
 require = fn;
-const SafetyWarningTypes = fn(11410).SafetyWarningTypes;
+const SafetyWarningTypes = fn(10455).SafetyWarningTypes;
 let jsx = fn(21).jsx;
 const size = fn(2);
 const result = size.fileFinishedImporting(

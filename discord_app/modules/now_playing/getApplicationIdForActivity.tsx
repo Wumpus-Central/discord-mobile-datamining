@@ -3,9 +3,9 @@ import Constants from "../activities/Constants.tsx";
 import isStreamingDefault from "../activities/utils/isStreaming.tsx";
 import isListeningOnSpotifyDefault from "../activities/utils/isListeningOnSpotify.tsx";
 import SpotifyApplicationRecord from "../../records/SpotifyApplicationRecord.tsx";
-import isOnXboxDefault from "../activities/utils/isOnXbox.tsx";
 import TwitchApplicationRecord from "../../records/TwitchApplicationRecord.tsx";
 import XboxApplicationRecord from "../../records/XboxApplicationRecord.tsx";
+import isOnXboxDefault from "../activities/utils/isOnXbox.tsx";
 import size from "../../../_runtime/metro/00002__.js";
 
 const SpotifyApplication = SpotifyApplicationRecord.SpotifyApplication;

@@ -3,11 +3,11 @@ import nativeDefault from "../../../../../discord_common/js/packages/tokens/nati
 import util from "../../../../intl/index.native.tsx";
 import AvatarUtils from "../../../../utils/AvatarUtils.tsx";
 import shared from "../../../../design/shared.tsx";
-import FastImageDefault from "../../../../components_native/common/FastImage.tsx";
 import actions_AlertActionCreatorsDefault from "../../../../actions/native/AlertActionCreators.tsx";
 import common_AlertDefault from "../../../../components_native/common/Alert.tsx";
-import TableRowGroup from "../../../../design/components/TableRow/native/TableRowGroup.native.tsx";
+import FastImageDefault from "../../../../components_native/common/FastImage.tsx";
 import TableRow from "../../../../design/components/TableRow/native/TableRow.native.tsx";
+import TableRowGroup from "../../../../design/components/TableRow/native/TableRowGroup.native.tsx";
 import PlatformsDefault from "../../../../lib/Platforms.tsx";
 import TableSwitchRow from "../../../../design/components/TableRow/native/TableSwitchRow.native.tsx";
 import openUserSettings from "../../../user_settings/core/native/openUserSettings.tsx";
@@ -29,7 +29,7 @@ const Constants = fn(1071);
 } = Constants);
 const jsxProd = fn(21);
 ({ jsx: closure_11, jsxs: closure_12, Fragment: map1 } = jsxProd);
-const createStyles = fn(5044);
+const createStyles = fn(5151);
 let obj2 = {
   form: { paddingTop: nativeDefault.space.PX_16 },
   trailingWrapper: { flexDirection: "row", alignItems: "center" },
@@ -199,15 +199,15 @@ const result = size.fileFinishedImporting(
 export default function GuildSettingsModalIntegrationPlatform(platformType) {
   platformType = platformType.platformType;
   const closeGuildSettings = platformType.closeGuildSettings;
-  const token = platformType(5608).useToken(closeGuildSettings(575).modules.mobile.TABLE_ROW_PADDING);
+  const token = platformType(5661).useToken(closeGuildSettings(575).modules.mobile.TABLE_ROW_PADDING);
   const tmp5 = closure_14();
   dependencyMap = tmp5;
-  let obj = platformType(5608);
-  const navigation = platformType(1502).useNavigation();
-  const obj2 = platformType(1502);
+  let obj = platformType(5661);
+  const navigation = platformType(1503).useNavigation();
+  const obj2 = platformType(1503);
   items = [GuildSettingsStore];
   const stateFromStores = platformType(504).useStateFromStores(items, () => GuildSettingsStore.getGuild(), []);
-  const theme = closeGuildSettings(5253)();
+  const theme = closeGuildSettings(5956)();
   const obj3 = platformType(504);
   const items1 = [GuildSettingsStore];
   const stateFromStores1 = platformType(504).useStateFromStores(
@@ -237,18 +237,18 @@ export default function GuildSettingsModalIntegrationPlatform(platformType) {
       const intl = tmp(1112).intl;
       const obj5 = {
         connectAction: onConectTap,
-        helpdeskArticle: tmp3(2189).getArticleURL(constants2.YOUTUBE_INTEGRATION),
+        helpdeskArticle: tmp3(2190).getArticleURL(constants2.YOUTUBE_INTEGRATION),
       };
       let formatResult = intl.format(tmp(1112).t["4OSAQ9"], obj5);
-      const tmp3Result = tmp3(2189);
+      const tmp3Result = tmp3(2190);
     } else if (tmp15.TWITCH === platformType) {
       const intl2 = tmp(1112).intl;
       const obj6 = {
         connectAction: onConectTap,
-        helpdeskArticle: tmp3(2189).getArticleURL(constants2.TWITCH_INTEGRATION),
+        helpdeskArticle: tmp3(2190).getArticleURL(constants2.TWITCH_INTEGRATION),
       };
       formatResult = intl2.format(tmp(1112).t.ro1jEN, obj6);
-      const tmp3Result2 = tmp3(2189);
+      const tmp3Result2 = tmp3(2190);
     }
     const obj7 = { style: tmp5.form, contentContainerStyle: platformType.contentContainerStyle, children: null };
     const obj8 = { style: null, spacing: null, children: null };
@@ -276,10 +276,10 @@ export default function GuildSettingsModalIntegrationPlatform(platformType) {
     const obj10 = { children: null };
     const items3 = [mapped];
     const obj11 = { variant: "body-sm/medium", color: "text-muted", children: formatResult };
-    items3[1] = closure_11(tmp(5635).Text, obj11);
+    items3[1] = closure_11(tmp(5670).Text, obj11);
     obj8.children = items3;
-    obj7.children = closure_12(tmp(6116).Stack, obj8);
-    const items4 = [closure_11(tmp(8089).Form, obj7), closure_11(tmp(5618).NavScrim, {})];
+    obj7.children = closure_12(tmp(5669).Stack, obj8);
+    const items4 = [closure_11(tmp(8143).Form, obj7), closure_11(tmp(7309).NavScrim, {})];
     obj10.children = items4;
     return closure_12(closure_13, obj10);
   }

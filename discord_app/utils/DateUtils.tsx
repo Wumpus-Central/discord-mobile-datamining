@@ -2,7 +2,7 @@
 import LoggerDefault from "../modules/debug/Logger.tsx";
 import util from "../intl/index.native.tsx";
 import preloaded_user_settings from "../../discord_common/js/packages/protos/discord_protos/discord_users/v1/preloaded_user_settings.tsx";
-import _modDef2170 from "../../_runtime/metro/02170__.js";
+import _modDef2171 from "../../_runtime/metro/02171__.js";
 import onTimezoneChangeDefault from "../modules/date/onTimezoneChange.android.tsx";
 import UserSettings from "../modules/user_settings/UserSettings.tsx";
 import SystemDateFormatter from "../modules/system_date_format/SystemDateFormatter.native.tsx";
@@ -12,7 +12,7 @@ import Dispatcher_mod from "../Dispatcher.tsx";
 
 require = fn;
 function resetCache() {
-  closure_5 = Object.create(null);
+  closure_6 = Object.create(null);
 }
 function syncHourCycleToIntlConfig() {
   const TimestampHourCycle = UserSettings.TimestampHourCycle;
@@ -65,7 +65,7 @@ function differenceInCalendarDays(date, date2) {
   const date1 = new Date(date);
   const time = date1.getTime();
   let tmp10 = typeof date2 === "string";
-  const result = Math.floor((time - 60000 * date1.getTimezoneOffset()) / c4) * c4;
+  const result = Math.floor((time - 60000 * date1.getTimezoneOffset()) / c5) * c5;
   if (typeof date2 !== "string") {
     tmp10 = typeof date2 === "number";
   }
@@ -81,23 +81,23 @@ function differenceInCalendarDays(date, date2) {
   }
   const date3 = new Date(date2);
   const time1 = date3.getTime();
-  return Math.floor((result - Math.floor((time1 - 60000 * date3.getTimezoneOffset()) / c4) * c4) / c4);
+  return Math.floor((result - Math.floor((time1 - 60000 * date3.getTimezoneOffset()) / c5) * c5) / c5);
 }
 function dateFormat(date, LL, setting) {
   let obj2 = date;
   if (!obj.isMoment(date)) {
-    obj2 = _modDef2170(date);
+    obj2 = _modDef2171(date);
   }
-  obj = _modDef2170;
+  obj = _modDef2171;
   if (setting == null) {
     const TimestampHourCycle = UserSettings.TimestampHourCycle;
     setting = TimestampHourCycle.getSetting();
   }
   const combined = "" + obj2.locale() + ":" + LL + ":" + setting;
-  let tmp7 = closure_5[combined];
+  let tmp7 = closure_6[combined];
   if (null == tmp7) {
     const tmp9 = makeDateFormatterDefault(LL);
-    closure_5[combined] = tmp9;
+    closure_6[combined] = tmp9;
     tmp7 = tmp9;
   }
   const localeResult = obj2.locale();
@@ -108,8 +108,8 @@ function dateFormat(date, LL, setting) {
   return tmp7(toDateResult);
 }
 const logger = new LoggerDefault("DateUtils");
-let c4 = 86400000;
-let closure_5 = Object.create(null);
+let c5 = 86400000;
+let closure_6 = Object.create(null);
 LocaleStore.addChangeListener(resetCache);
 onTimezoneChangeDefault(resetCache);
 let Dispatcher = Dispatcher_mod;
@@ -128,7 +128,7 @@ let result = size.fileFinishedImporting("utils/DateUtils.tsx");
 export { differenceInCalendarDays };
 export function differenceInDays(date, date1) {
   const time = date.getTime();
-  return (time - date1.getTime()) / c4;
+  return (time - date1.getTime()) / c5;
 }
 export function isSameHourMoment(toDate, toDate2) {
   const toDateResult = toDate.toDate();
@@ -141,7 +141,7 @@ export function isSameHourMoment(toDate, toDate2) {
   return tmp;
 }
 export function isSameDay(timestamp, timestamp2) {
-  let tmp = Math.abs(+timestamp - +timestamp2) <= c4;
+  let tmp = Math.abs(+timestamp - +timestamp2) <= c5;
   if (tmp) {
     tmp = timestamp.getDate() === timestamp2.getDate();
     const date = timestamp.getDate();
@@ -151,14 +151,39 @@ export function isSameDay(timestamp, timestamp2) {
 export function isWithinInterval(timestamp, timestamp2, arg2) {
   return Math.abs(timestamp.valueOf() - timestamp2.valueOf()) < arg2;
 }
+export function uses12HourClock() {
+  if (obj.supportsSystemDateFormatter()) {
+    const TimestampHourCycle = UserSettings.TimestampHourCycle;
+    const setting = TimestampHourCycle.getSetting();
+    let tmp5 = setting === preloaded_user_settings.TimestampHourCycle.H12;
+    if (!tmp5) {
+      let tmp6 = setting !== preloaded_user_settings.TimestampHourCycle.H23;
+      if (tmp6) {
+        const _Intl = Intl;
+        const dateTimeFormat = new Intl.DateTimeFormat(LocaleStore.locale, { hour: "numeric" });
+        let flag = dateTimeFormat.resolvedOptions().hour12;
+        if (flag == null) {
+          flag = false;
+        }
+        tmp6 = flag;
+      }
+      tmp5 = tmp6;
+    }
+    return tmp5;
+  } else {
+    const localeDataResult = _modDef2171.localeData();
+    return _modDef2171.localeData().longDateFormat("LT").includes("h");
+  }
+  obj = SystemDateFormatter;
+}
 export { dateFormat };
 export function calendarFormat(timestamp, arg1) {
   let flag = arg1;
   if (arg1 === undefined) {
     flag = false;
   }
-  const obj3 = _modDef2170();
-  const localeDataResult = _modDef2170.localeData();
+  const obj3 = _modDef2171();
+  const localeDataResult = _modDef2171.localeData();
   let toDateResult = timestamp;
   if (obj4.isMoment(timestamp)) {
     toDateResult = timestamp.toDate();
@@ -184,15 +209,15 @@ export function calendarFormat(timestamp, arg1) {
     }
     let tmp8 = timestamp;
     if (!tmpResult.isMoment(timestamp)) {
-      tmp8 = _modDef2170(timestamp);
+      tmp8 = _modDef2171(timestamp);
     }
     return dateFormat(timestamp, localeDataResult.calendar(str2, tmp8, obj3), setting);
   }
-  obj4 = _modDef2170;
+  obj4 = _modDef2171;
 }
 export function calendarFormatCompact(timestamp, arg1) {
-  const obj3 = _modDef2170();
-  const localeDataResult = _modDef2170.localeData();
+  const obj3 = _modDef2171();
+  const localeDataResult = _modDef2171.localeData();
   let toDateResult = timestamp;
   if (obj4.isMoment(timestamp)) {
     toDateResult = timestamp.toDate();
@@ -203,17 +228,17 @@ export function calendarFormatCompact(timestamp, arg1) {
   } else if (-1 === tmp2Result) {
     let tmp6 = timestamp;
     if (!tmpResult.isMoment(timestamp)) {
-      tmp6 = _modDef2170(timestamp);
+      tmp6 = _modDef2171(timestamp);
     }
     let str2 = localeDataResult.calendar("lastDay", tmp6, obj3);
-    tmpResult = _modDef2170;
+    tmpResult = _modDef2171;
   } else {
     str2 = "L";
     if (tmp2Result > -7) {
       str2 = "dddd";
     }
   }
-  obj4 = _modDef2170;
+  obj4 = _modDef2171;
 }
 export function dateStringToMoment(arg0) {
   if (arg0.length >= 200) {
@@ -221,7 +246,7 @@ export function dateStringToMoment(arg0) {
     const error = new Error("Date string exceeds maximum length");
     throw error;
   } else {
-    return _modDef2170(arg0);
+    return _modDef2171(arg0);
   }
 }
 export function accessibilityLabelCalendarFormat(timestamp) {
@@ -245,8 +270,8 @@ export function accessibilityLabelCalendarFormat(timestamp) {
   }
   let str5 = "LLL";
   if ("sameElse" !== str) {
-    str5 = localeDataResult.calendar(str, _modDef2170(timestamp), _modDef2170(date));
-    const tmp6 = _modDef2170(timestamp);
+    str5 = localeDataResult.calendar(str, _modDef2171(timestamp), _modDef2171(date));
+    const tmp6 = _modDef2171(timestamp);
   }
   return dateFormat(timestamp, str5);
 }
@@ -330,8 +355,8 @@ export function formatDateForDatetimeLocal(arg0) {
       const error = new Error("Date string exceeds maximum length");
       throw error;
     } else {
-      str = _modDef2170(arg0).format("YYYY-MM-DDTHH:mm");
-      const obj = _modDef2170(arg0);
+      str = _modDef2171(arg0).format("YYYY-MM-DDTHH:mm");
+      const obj = _modDef2171(arg0);
     }
   }
   return str;

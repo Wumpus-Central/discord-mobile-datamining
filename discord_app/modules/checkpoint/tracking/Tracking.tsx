@@ -90,6 +90,13 @@ export function trackCheckpoint2026MuteToggled(isMuted) {
   const merged = Object.assign(CheckpointSessionAnalyticsManagerDefault.getAnalyticsProperties());
   obj.track(AnalyticEvents.CHECKPOINT_2026_MUTE_TOGGLED, obj2);
 }
+export function trackCheckpoint2026ScreenshotTaken() {
+  const obj2 = { step_name: null };
+  const obj = AnalyticsUtilsDefault;
+  obj2.step_name = CheckpointSessionAnalyticsManagerDefault.getStepName();
+  const merged = Object.assign(CheckpointSessionAnalyticsManagerDefault.getAnalyticsProperties());
+  obj.track(AnalyticEvents.CHECKPOINT_2026_SCREENSHOT_TAKEN, obj2);
+}
 export function trackCheckpoint2026CharacterSaveClicked() {
   AnalyticsUtilsDefault.track(AnalyticEvents.CHECKPOINT_2026_CHARACTER_SAVE_CLICKED);
 }

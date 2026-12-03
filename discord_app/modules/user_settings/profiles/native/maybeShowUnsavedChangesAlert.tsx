@@ -1,6 +1,10 @@
 // discord_app/modules/user_settings/profiles/native/maybeShowUnsavedChangesAlert.tsx
 import util from "../../../../intl/index.native.tsx";
+import actions_AlertActionCreatorsDefault from "../../../../actions/native/AlertActionCreators.tsx";
+import ActionSheetActionCreatorsDefault from "../../../action_sheet/native/ActionSheetActionCreators.tsx";
+import useAlertStore2 from "../../../../design/components/AlertModal/native/useAlertStore.native.tsx";
 import AlertModal from "../../../../design/components/AlertModal/native/AlertModal.native.tsx";
+import ChatInputUtils from "../../../../utils/native/ChatInputUtils.tsx";
 import asyncGeneratorStep from "../../../../../_runtime/00005_asyncGeneratorStep.js";
 import _slicedToArray from "../../../../../_runtime/metro/00032__.js";
 import noop from "../../../../../_runtime/metro/00019__.js";
@@ -127,49 +131,15 @@ let c9 = "unsaved-changes-save-prompt";
 const size = fn(2);
 const result = size.fileFinishedImporting("modules/user_settings/profiles/native/maybeShowUnsavedChangesAlert.tsx");
 
-export default function maybeShowUnsavedChangesAlert(onReset) {
-  onReset = onReset.onReset;
-  const onContinue = onReset.onContinue;
-  if (onReset.hasUnsavedChanges) {
-    onReset(5229).dismissKeyboard();
-    const obj = onReset(5229);
-    if (obj2.getIsUserProfileMobileSavePromptEnabled(tmp)) {
-      tmp7(5258).hideActionSheet();
-      const tmp7Result = tmp7(5258);
-      tmp7(6048).close();
-      const tmp4Result = tmp4(6049);
-      const obj3 = { onReset, onContinue, onSave: tmp2 };
-      tmp4Result.openAlert(c9, closure_6(UnsavedChangesSavePromptAlert, obj3), undefined, { dismissable: true });
-      const tmp7Result3 = tmp7(6048);
-    } else {
-      const obj4 = {
-        title: null,
-        body: null,
-        confirmText: null,
-        cancelText: null,
-        onConfirm: null,
-        onCancel: null,
-        isDismissable: false,
-      };
-      const intl = tmp4(1112).intl;
-      obj4.title = intl.string(tmp4(1112).t.pvRCSu);
-      const intl2 = tmp4(1112).intl;
-      obj4.body = intl2.string(tmp4(1112).t.DRi46S);
-      const intl3 = tmp4(1112).intl;
-      obj4.confirmText = intl3.string(tmp4(1112).t["6GQDFu"]);
-      const intl4 = tmp4(1112).intl;
-      obj4.cancelText = intl4.string(tmp4(1112).t.DmDzZB);
-      obj4.onConfirm = function onConfirm() {
-        onReset();
-        onContinue();
-      };
-      obj4.onCancel = function onCancel() {
-        onContinue(dependencyMap[10]).close();
-      };
-      tmp7(6048).show(obj4);
-      const tmp7Result4 = tmp7(6048);
-    }
-    obj2 = onReset(9804);
+export default function maybeShowUnsavedChangesAlert(onContinue) {
+  onContinue = onContinue.onContinue;
+  if (onContinue.hasUnsavedChanges) {
+    ChatInputUtils.dismissKeyboard();
+    ActionSheetActionCreatorsDefault.hideActionSheet();
+    actions_AlertActionCreatorsDefault.close();
+    const obj4 = useAlertStore2;
+    const obj5 = { onReset: tmp, onContinue, onSave: tmp2 };
+    obj4.openAlert(c9, timestampProducer(UnsavedChangesSavePromptAlert, obj5), undefined, { dismissable: true });
   } else {
     onContinue();
   }

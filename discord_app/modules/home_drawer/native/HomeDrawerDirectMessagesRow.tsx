@@ -2,8 +2,8 @@
 import initialize from "../../../../discord_common/js/packages/flux/index.tsx";
 import nativeDefault from "../../../../discord_common/js/packages/tokens/native.tsx";
 import util from "../../../intl/index.native.tsx";
-import HomeDrawerExperiment from "HomeDrawerExperiment.tsx";
 import Text_Text from "../../../design/components/Text/native/Text.tsx";
+import HomeDrawerExperiment from "HomeDrawerExperiment.tsx";
 import HomeDrawerShared from "HomeDrawerShared.tsx";
 import noop from "../../../../_runtime/metro/00019__.js";
 import PresenceStore from "../../../stores/PresenceStore.tsx";
@@ -42,7 +42,7 @@ const View = fn(17).View;
 const StatusTypes = fn(1071).StatusTypes;
 const jsxProd = fn(21);
 ({ jsx: metroImportDefault, jsxs: closure_8 } = jsxProd);
-const createStyles = fn(5044);
+const createStyles = fn(5151);
 let obj2 = { subtitle: { flexDirection: "row", alignItems: "center", gap: 4 }, onlineDot: null };
 let size = {
   width: 8,

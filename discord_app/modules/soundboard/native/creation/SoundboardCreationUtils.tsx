@@ -1,8 +1,8 @@
 // discord_app/modules/soundboard/native/creation/SoundboardCreationUtils.tsx
 import util from "../../../../intl/index.native.tsx";
-import asyncRequireImpl from "../../../../../_runtime/02121_asyncRequireImpl.js";
-import ActionSheetActionCreatorsDefault from "../../../action_sheet/native/ActionSheetActionCreators.tsx";
+import asyncRequireImpl from "../../../../../_runtime/02122_asyncRequireImpl.js";
 import actions_AlertActionCreatorsDefault from "../../../../actions/native/AlertActionCreators.tsx";
+import ActionSheetActionCreatorsDefault from "../../../action_sheet/native/ActionSheetActionCreators.tsx";
 import _slicedToArray from "../../../../../_runtime/metro/00032__.js";
 import asyncGeneratorStep from "../../../../../_runtime/00005_asyncGeneratorStep.js";
 
@@ -69,15 +69,15 @@ let closure_9 = async function _pickSoundboardSoundFile() {
           closure_130_8 = undefined;
           let CacheDirPath;
           const obj4 = { pickMultiple: false, extensions, types: null, iosMode: "import" };
-          const obj22 = require("FilePickerUtils");
+          const obj21 = require("FilePickerUtils");
           items = undefined;
-          if (!obj24.isIOS()) {
+          if (!obj23.isIOS()) {
             items = ["audio/*", "application/ogg"];
           }
           obj4.types = items;
           c6 = 1;
           c7 = 1;
-          const obj6 = { value: obj22.handleDocumentSelection(obj4), done: false };
+          const obj6 = { value: obj21.handleDocumentSelection(obj4), done: false };
           return obj6;
         }
       } else if (1 === tmp9) {
@@ -127,8 +127,8 @@ let closure_9 = async function _pickSoundboardSoundFile() {
               obj10.files = items1;
               c6 = 4;
               c7 = 1;
-              const obj13 = { value: closure_131_0(closure_131_2[6]).keepLocalCopy(obj10), done: false };
-              return obj13;
+              const obj14 = { value: closure_131_0(closure_131_2[6]).keepLocalCopy(obj10), done: false };
+              return obj14;
             } else {
               closure_131_7();
               c7 = 3;
@@ -143,22 +143,33 @@ let closure_9 = async function _pickSoundboardSoundFile() {
         c7 = 3;
         return { value: null, done: true };
       } else if (3 === tmp9) {
-        closure_130_10 = closure_4;
+        c5 = 0;
+        let code;
+        if (tmp98 != null) {
+          code = tmp98.code;
+        }
+        if ("SOUNDBOARD_AUDIO_TOO_LONG" === code) {
+          const obj15 = { title: null, body: null };
+          const intl2 = closure_131_0(closure_131_2[2]).intl;
+          obj15.title = intl2.string(closure_131_0(closure_131_2[2]).t["/tGlcj"]);
+          const intl3 = closure_131_0(closure_131_2[2]).intl;
+          const obj16 = { limit: closure_131_0(closure_131_2[7]).MAX_SOUNDBOARD_SOURCE_DURATION_MS / 1000 };
+          obj15.body = intl3.formatToPlainString(closure_131_0(closure_131_2[2]).t["e12/z4"], obj16);
+          closure_131_1(closure_131_2[3]).show(obj15);
+          const obj8 = closure_131_1(closure_131_2[3]);
+        } else {
+          const intl = closure_131_0(closure_131_2[2]).intl;
+          closure_131_7(intl.string(closure_131_0(closure_131_2[2]).t["6w+Dyr"]));
+        }
         c5 = 3;
         CacheDirPath = closure_131_1(closure_131_2[8]).getConstants().CacheDirPath;
         const obj11 = closure_131_1(closure_131_2[8]);
         const _decodeURI = decodeURI;
         const obj12 = closure_131_0(closure_131_2[9]);
+        obj12.removeFile("cache", decodeURI(localUri.replace(/^file:\/\//, "")).slice(CacheDirPath.length + 1));
         c6 = 7;
         c7 = 1;
-        const obj15 = {
-          value: obj12.removeFile(
-            "cache",
-            decodeURI(localUri.replace(/^file:\/\//, "")).slice(CacheDirPath.length + 1),
-          ),
-          done: false,
-        };
-        return obj15;
+        const decodeURIResult = decodeURI(localUri.replace(/^file:\/\//, ""));
       } else if (4 === tmp9) {
         if (arg0 === 1) {
           c7 = 3;
@@ -166,8 +177,8 @@ let closure_9 = async function _pickSoundboardSoundFile() {
         } else if (arg0 === 2) {
           c5 = 0;
           c7 = 3;
-          const obj16 = { value, done: true };
-          return obj16;
+          const obj17 = { value, done: true };
+          return obj17;
         } else {
           closure_130_6 = value;
           closure_130_7 = closure_131_3(closure_130_6, 1)[0];
@@ -178,76 +189,57 @@ let closure_9 = async function _pickSoundboardSoundFile() {
           } else {
             localUri = closure_130_7.localUri;
             c5 = 2;
-            c6 = 6;
+            c6 = 5;
             c7 = 1;
-            const obj17 = {
+            const obj18 = {
               value: closure_131_0(closure_131_2[7]).loadSoundboardAudioPreview(
                 localUri,
                 closure_131_0(closure_131_2[7]).WAVEFORM_BAR_COUNT,
               ),
               done: false,
             };
-            return obj17;
+            return obj18;
           }
         }
-      } else {
-        if (5 === tmp9) {
-          c5 = 0;
-        } else if (6 === tmp9) {
-          if (arg0 === 1) {
-            c7 = 3;
-            throw value;
-          } else if (arg0 === 2) {
-            c5 = 0;
-            c7 = 3;
-            const obj18 = { value, done: true };
-            return obj18;
-          } else {
-            closure_130_8 = value;
-            const obj19 = { uri: localUri, isOgg: closure_131_5.has(closure_130_5), preview: closure_130_8 };
-            c5 = 0;
-            c7 = 3;
-            const obj20 = { value: obj19, done: true };
-            return obj20;
-          }
-        } else if (arg0 === 1) {
+      } else if (5 === tmp9) {
+        if (arg0 === 1) {
           c7 = 3;
           throw value;
         } else if (arg0 === 2) {
           c5 = 0;
           c7 = 3;
-          const obj = { value, done: true };
-          return obj;
+          const obj19 = { value, done: true };
+          return obj19;
         } else {
+          closure_130_8 = value;
+          const obj20 = { uri: localUri, isOgg: closure_131_5.has(closure_130_5), preview: closure_130_8 };
+          c5 = 0;
+          c7 = 3;
+          const obj22 = { value: obj20, done: true };
+          return obj22;
+        }
+      } else {
+        if (6 === tmp9) {
+          c5 = 0;
+          c7 = 3;
+        } else if (arg0 === 1) {
+          c7 = 3;
+          throw value;
+        } else if (arg0 !== 2) {
           c5 = 0;
         }
-        let code;
-        if (closure_130_10 != null) {
-          code = closure_130_10.code;
-        }
-        if ("SOUNDBOARD_AUDIO_TOO_LONG" === code) {
-          const obj21 = { title: null, body: null };
-          const intl2 = closure_131_0(closure_131_2[2]).intl;
-          obj21.title = intl2.string(closure_131_0(closure_131_2[2]).t["/tGlcj"]);
-          const intl3 = closure_131_0(closure_131_2[2]).intl;
-          const obj23 = { limit: closure_131_0(closure_131_2[7]).MAX_SOUNDBOARD_SOURCE_DURATION_MS / 1000 };
-          obj21.body = intl3.formatToPlainString(closure_131_0(closure_131_2[2]).t["e12/z4"], obj23);
-          closure_131_1(closure_131_2[3]).show(obj21);
-          const obj5 = closure_131_1(closure_131_2[3]);
-        } else {
-          const intl = closure_131_0(closure_131_2[2]).intl;
-          closure_131_7(intl.string(closure_131_0(closure_131_2[2]).t["6w+Dyr"]));
-        }
+        c5 = 0;
         c7 = 3;
+        const obj = { value, done: true };
+        return obj;
       }
-    } catch (tmp99) {
-      closure_4 = tmp99;
+    } catch (tmp98) {
       if (tmp5 === c5) {
         c7 = tmp3;
-        throw tmp99;
-      } else if (tmp2 === tmp101) {
+        throw tmp98;
+      } else if (tmp2 === tmp100) {
         c6 = tmp;
-      } else if (tmp === tmp101) {
+      } else if (tmp === tmp100) {
         c6 = tmp3;
       } else {
         c6 = tmp6;
@@ -412,7 +404,7 @@ export function showAddSoundboardSoundOptions(guildId) {
   obj4.label = intl2.string(require("util").t["/VJ/Sp"]);
   obj4.onPress = function onPress() {
     return ActionSheetActionCreatorsDefault.openLazy(
-      asyncRequireImpl(20046, dependencyMap.paths),
+      asyncRequireImpl(20227, dependencyMap.paths),
       "SoundboardRecordSoundActionSheet",
       { guildId, analyticsSource: "guild_settings_record" },
     );

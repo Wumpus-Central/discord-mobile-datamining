@@ -1,6 +1,6 @@
 // discord_app/modules/headless_tasks/android/ToggleSelfMute.tsx
-import useMuteStates from "../../video_calls/useMuteStates.tsx";
 import VoiceActionUtils from "../../video_calls/native/VoiceActionUtils.tsx";
+import useMuteStates from "../../video_calls/useMuteStates.tsx";
 import HeadlessTaskUtilsDefault from "../HeadlessTaskUtils.tsx";
 import ChannelStore from "../../../stores/ChannelStore.tsx";
 

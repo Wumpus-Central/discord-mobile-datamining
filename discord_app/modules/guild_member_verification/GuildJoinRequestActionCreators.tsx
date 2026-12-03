@@ -369,8 +369,8 @@ let closure_13 = async function _updateGuildJoinRequest() {
       obj2.title = intl.string(closure_1_0(1112).t.DxJj4e);
       const intl2 = closure_1_0(1112).intl;
       obj2.body = intl2.string(closure_1_0(1112).t.rSAOk9);
-      closure_1_1(6047).show(obj2);
-      const obj = closure_1_1(6047);
+      closure_1_1(5577).show(obj2);
+      const obj = closure_1_1(5577);
     }
     return Promise.reject(error);
   });
@@ -622,8 +622,8 @@ let closure_17 = async function _createOrEnterJoinRequestInterview(arg0) {
     }
   }
 };
-let closure_4 = fn(4897).createChannelRecordFromServer;
-const joinRequestFromServer = fn(5078).joinRequestFromServer;
+let closure_4 = fn(5004).createChannelRecordFromServer;
+const joinRequestFromServer = fn(5185).joinRequestFromServer;
 const Constants = fn(1071);
 ({ AbortCodes: metroImportDefault, Endpoints: closure_8 } = Constants);
 const size = fn(2);

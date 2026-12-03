@@ -79,8 +79,8 @@ function handleUpdate(arg0) {
   obj.prompts = mapped;
   dependencyMap[guildId] = obj;
 }
-const GuildOnboardingStatus = fn(7452).GuildOnboardingStatus;
-const GuildOnboardingMode = fn(7457).GuildOnboardingMode;
+const GuildOnboardingStatus = fn(5340).GuildOnboardingStatus;
+const GuildOnboardingMode = fn(7369).GuildOnboardingMode;
 const dependencyMap = {};
 const dependencyMap2 = {};
 const dependencyMap3 = {};

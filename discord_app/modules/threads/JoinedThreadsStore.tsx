@@ -154,9 +154,9 @@ prototype["initialize"] = function initialize() {
 prototype["hasJoined"] = function hasJoined(id) {
   return id in obj;
 };
-prototype["joinTimestamp"] = function joinTimestamp(id2) {
+prototype["joinTimestamp"] = function joinTimestamp(id) {
   let joinTimestamp;
-  if (obj[id2] != null) {
+  if (obj[id] != null) {
     joinTimestamp = tmp.joinTimestamp;
   }
   return joinTimestamp;

@@ -2,9 +2,9 @@
 import initializeDefault from "../../discord_common/js/packages/flux/index.tsx";
 import DispatcherDefault from "../Dispatcher.tsx";
 import AnalyticsUtilsDefault from "../utils/AnalyticsUtils.tsx";
-import DraftStore from "DraftStore.tsx";
 import CloudUpload from "../lib/uploader/CloudUpload.tsx";
 import uploader_UploadUtils from "../lib/uploader/UploadUtils.tsx";
+import DraftStore from "DraftStore.tsx";
 import Constants from "../Constants.tsx";
 import size from "../../_runtime/metro/00002__.js";
 

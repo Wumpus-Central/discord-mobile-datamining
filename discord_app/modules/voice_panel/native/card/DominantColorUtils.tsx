@@ -81,11 +81,11 @@ export function useDominantRGBFromImage(arg0) {
         let result = closure_1_7.set(str, value2);
         if (null != value2) {
           if (typeof value2 === "number") {
-            let dominantColorsLocalAsset = ref(2025).getDominantColorsLocalAsset(Image.resolveAssetSource(value2));
-            const obj3 = ref(2025);
+            let dominantColorsLocalAsset = ref(2026).getDominantColorsLocalAsset(Image.resolveAssetSource(value2));
+            const obj3 = ref(2026);
           } else {
-            dominantColorsLocalAsset = ref(2025).getDominantColors(Image.resolveAssetSource(value2));
-            const obj4 = ref(2025);
+            dominantColorsLocalAsset = ref(2026).getDominantColors(Image.resolveAssetSource(value2));
+            const obj4 = ref(2026);
           }
           dominantColorsLocalAsset
             .then((result) => {
@@ -165,11 +165,11 @@ export function useDominantColorFromImage(avatarURI) {
         let result = closure_1_7.set(str, value2);
         if (null != value2) {
           if (typeof value2 === "number") {
-            let dominantColorsLocalAsset = ref(2025).getDominantColorsLocalAsset(Image.resolveAssetSource(value2));
-            const obj3 = ref(2025);
+            let dominantColorsLocalAsset = ref(2026).getDominantColorsLocalAsset(Image.resolveAssetSource(value2));
+            const obj3 = ref(2026);
           } else {
-            dominantColorsLocalAsset = ref(2025).getDominantColors(Image.resolveAssetSource(value2));
-            const obj4 = ref(2025);
+            dominantColorsLocalAsset = ref(2026).getDominantColors(Image.resolveAssetSource(value2));
+            const obj4 = ref(2026);
           }
           dominantColorsLocalAsset
             .then((result) => {

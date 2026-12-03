@@ -21,7 +21,7 @@ export const USER_PROFILE_POPOUT_KEY = "user-profile-popout";
 export const UserProfileSections = {
   FEATURED: "FEATURED",
   USER_INFO: "USER_INFO",
-  BOT_INFO: "BOT_INFO",
+  BOT_COMMANDS: "BOT_COMMANDS",
   ACTIVITY: "ACTIVITY",
   MUTUALS: "MUTUALS",
   MUTUAL_GUILDS: "MUTUAL_GUILDS",

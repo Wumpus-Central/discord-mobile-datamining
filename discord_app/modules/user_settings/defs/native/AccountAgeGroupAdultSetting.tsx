@@ -1,7 +1,7 @@
 // discord_app/modules/user_settings/defs/native/AccountAgeGroupAdultSetting.tsx
 import util from "../../../../intl/index.native.tsx";
-import RegionalFeatureConfigUtils from "../../../regional_feature_config/RegionalFeatureConfigUtils.tsx";
 import AgeVerificationUtils from "../../../age_assurance/AgeVerificationUtils.tsx";
+import RegionalFeatureConfigUtils from "../../../regional_feature_config/RegionalFeatureConfigUtils.tsx";
 import SettingsConstants from "../../core/native/SettingsConstants.tsx";
 import AgeNoticeSettingsPredicate from "../../../age_assurance/age_notice/native/AgeNoticeSettingsPredicate.tsx";
 import SettingBuilders from "../../../settings/native/renderer/SettingBuilders.tsx";

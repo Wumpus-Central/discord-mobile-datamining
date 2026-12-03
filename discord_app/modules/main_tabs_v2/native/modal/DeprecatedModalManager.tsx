@@ -3,6 +3,7 @@ import NavigationRouteUtils from "../../helpers/NavigationRouteUtils.native.tsx"
 import RootNavigationRef from "../../RootNavigationRef.native.tsx";
 import getDeprecatedModalDataDefault from "../../../../utils/getDeprecatedModalData.tsx";
 import isFullScreenVerificationModalRequiredDefault from "../../../verification/native/isFullScreenVerificationModalRequired.tsx";
+import constants from "../../../safety_flows/constants.tsx";
 import GuildSettingsStore from "../../../guild_settings/GuildSettingsStore.tsx";
 import CreateInviteModalStore from "../../../../stores/CreateInviteModalStore.tsx";
 import NotificationSettingsModalStore from "../../../../stores/NotificationSettingsModalStore.tsx";
@@ -69,7 +70,7 @@ let closure_14 = {
     if (action == null) {
       action = UserRequiredActionStore.getAction();
     }
-    return isFullScreenVerificationModalRequiredDefault(action, "modal-manager-verification");
+    return isFullScreenVerificationModalRequiredDefault(action, constants.LEGACY_REQUIRED_ACTIONS_LOCATION_NATIVE);
   },
   getComponent() {
     return require("VerificationModal").default;

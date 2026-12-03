@@ -1,12 +1,12 @@
 // discord_app/modules/quests/native/QuestDock/QuestDockUnenrolledBody.tsx
 import QuestTypes from "../../QuestTypes.tsx";
-import AnalyticsTypes from "../../lib/analytics/AnalyticsTypes.tsx";
 import QuestUtils from "../QuestUtils.native.tsx";
+import AnalyticsTypes from "../../lib/analytics/AnalyticsTypes.tsx";
 import QuestPlatformUtils from "../../utils/QuestPlatformUtils.tsx";
 import noop from "../../../../../_runtime/metro/00019__.js";
 
 require = fn;
-const QuestsExperimentLocations = fn(6872).QuestsExperimentLocations;
+const QuestsExperimentLocations = fn(6012).QuestsExperimentLocations;
 const jsx = fn(21).jsx;
 const size = fn(2);
 const result = size.fileFinishedImporting("modules/quests/native/QuestDock/QuestDockUnenrolledBody.tsx");

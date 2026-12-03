@@ -16,7 +16,7 @@ import RTCControlSocket from "RTCControlSocket.tsx";
 import DiscordNativeDefault from "DiscordNative.tsx";
 import CrossPlatformNativeUtilsDefault from "../utils/CrossPlatformNativeUtils.native.tsx";
 import TimeUtils from "../../discord_common/js/packages/time-utils/TimeUtils.tsx";
-import flatRestDefault from "../../_runtime/05916_flatRest.js";
+import flatRestDefault from "../../_runtime/05431_flatRest.js";
 import DaveJoinTimerDefault from "../modules/rtc/DaveJoinTimer.tsx";
 import DaveRecipientTrackerDefault from "../modules/rtc/DaveRecipientTracker.tsx";
 import RTCMediaSinkWantsManagerDefault from "RTCMediaSinkWantsManager.tsx";
@@ -41,6 +41,7 @@ import getFrontierTuningConfigIfEligibleDefault from "../modules/go_live/utils/g
 import ServerLadderExperiment2 from "../modules/media_engine/ServerLadderExperiment.tsx";
 import AV1BitrateTuningExperiment from "../modules/media_engine/AV1BitrateTuningExperiment.tsx";
 import NativeMuteManagerDefault from "../modules/calls/NativeMuteManager.native.tsx";
+import sanitizeAudioDeviceHardwareIdDefault from "../modules/media_engine/sanitizeAudioDeviceHardwareId.tsx";
 import VoiceDurationDefault from "VoiceDuration.tsx";
 import SpatialAudioSessionStatsDefault from "../modules/spatial_audio/SpatialAudioSessionStats.tsx";
 import AVError from "../modules/errors/av_errors/AVError.tsx";
@@ -114,7 +115,7 @@ function getEventHistoryString() {
   }
   return JSON.stringify(items);
 }
-const getSystemAnalyticsInfo = fn(5863).getSystemAnalyticsInfo;
+const getSystemAnalyticsInfo = fn(5378).getSystemAnalyticsInfo;
 let Constants = fn(1071);
 ({
   AnalyticEvents: closure_18,
@@ -123,10 +124,10 @@ let Constants = fn(1071);
   RTCConnectionQuality: closure_21,
   BoostedGuildTiers: closure_22,
 } = Constants);
-const StreamSettingsConstants = fn(5944);
+const StreamSettingsConstants = fn(5459);
 ({ ApplicationStreamFPS: closure_23, ApplicationStreamResolutions: closure_24 } = StreamSettingsConstants);
-let closure_25 = fn(5945).BROWSER_SUPPORTS_UNIFIED_PLAN;
-Constants = fn(5856);
+let closure_25 = fn(5460).BROWSER_SUPPORTS_UNIFIED_PLAN;
+Constants = fn(5363);
 ({
   ExperimentFlags: closure_26,
   Features: closure_27,
@@ -275,8 +276,15 @@ class RTCConnection extends tmp5 {
               durationMs: obj3.duration_ms,
             } = nextResult);
             obj4.sequence_id = obj._voiceQualityPeriodicStatsSequenceId;
-            obj4.input_device = obj.getInputDeviceName();
-            obj4.output_device = obj.getOutputDeviceName();
+            let tmp13 = flatRestDefault;
+            let merged1 = Object.assign(
+              tmp13(obj.getAudioDeviceStates(), [
+                "input_device",
+                "input_device_hardware_id",
+                "output_device",
+                "output_device_hardware_id",
+              ]),
+            );
             let _Math = Math;
             obj4.ping_average = Math.round(obj.getAveragePing());
             ({ _pingBadCount: obj3.ping_bad_count, parentMediaSessionId: obj3.parent_media_session_id } = obj);
@@ -288,13 +296,40 @@ class RTCConnection extends tmp5 {
       }
     };
     obj.getAudioDeviceStates = function getAudioDeviceStates() {
-      obj = {
-        input_device: obj.getInputDeviceName(),
-        input_device_count: Object.keys(MediaEngineStore.getInputDevices()).length,
-        output_device: obj.getOutputDeviceName(),
-        output_device_count: Object.keys(MediaEngineStore.getOutputDevices()).length,
+      const inputDevices = MediaEngineStore.getInputDevices();
+      const tmp2 = inputDevices[MediaEngineStore.getInputDeviceId(MediaEngineStore)];
+      const outputDevices = MediaEngineStore.getOutputDevices();
+      const tmp4 = outputDevices[MediaEngineStore.getOutputDeviceId(MediaEngineStore)];
+      let name;
+      if (tmp2 != null) {
+        name = tmp2.name;
+      }
+      const obj2 = {
+        input_device: name,
+        input_device_hardware_id: null,
+        input_device_count: null,
+        output_device: null,
+        output_device_hardware_id: null,
+        output_device_count: null,
       };
-      return obj;
+      let hardwareId;
+      if (tmp2 != null) {
+        hardwareId = tmp2.hardwareId;
+      }
+      obj2.input_device_hardware_id = sanitizeAudioDeviceHardwareIdDefault(hardwareId);
+      obj2.input_device_count = Object.keys(MediaEngineStore.getInputDevices()).length;
+      let name1;
+      if (tmp4 != null) {
+        name1 = tmp4.name;
+      }
+      obj2.output_device = name1;
+      let hardwareId1;
+      if (tmp4 != null) {
+        hardwareId1 = tmp4.hardwareId;
+      }
+      obj2.output_device_hardware_id = sanitizeAudioDeviceHardwareIdDefault(hardwareId1);
+      obj2.output_device_count = Object.keys(MediaEngineStore.getOutputDevices()).length;
+      return obj2;
     };
     obj.getVideoDeviceStates = function getVideoDeviceStates() {
       obj = {
@@ -407,6 +442,7 @@ class RTCConnection extends tmp5 {
     obj._videoQuality = null;
     obj._videoHealthManager = null;
     obj._sentVideo = false;
+    obj._videoEncoderFallbackSuppressed = false;
     obj._videoDecoderFallbackSuppressed = false;
     obj._outboundLossRate = null;
     obj._connectStartTime = 0;
@@ -1603,7 +1639,7 @@ prototype["_handleDisconnect"] = function _handleDisconnect(arg0, arg1, code, re
     self._secureFramesLastExecutedTransitionId = undefined;
     const _daveJoinTimer = self._daveJoinTimer;
     _daveJoinTimer.socketLost();
-    const tmp49 = new self(5948)();
+    const tmp49 = new self(5463)();
     self._daveRecipientTracker = tmp49;
     self._daveRecipientsActive = false;
     if (null != self._connection) {
@@ -1623,8 +1659,8 @@ prototype["_handleDisconnect"] = function _handleDisconnect(arg0, arg1, code, re
     self.setState(constants3.DISCONNECTED, obj6);
   } else {
     if (code !== require("RTCControlSocket").RTCSocketCloseCode.REPEATED_MLS_INVALID_MESSAGES) {
-      if (code !== tmp11(2132).RTCSocketCloseCode.DAVE_DOWNGRADE_REFUSED) {
-        if (code !== tmp11(2132).RTCSocketCloseCode.DAVE_INVALID_MESSAGE) {
+      if (code !== tmp11(2133).RTCSocketCloseCode.DAVE_DOWNGRADE_REFUSED) {
+        if (code !== tmp11(2133).RTCSocketCloseCode.DAVE_INVALID_MESSAGE) {
           let _scheduleReconnectResult = self._scheduleReconnect();
         }
         const logger2 = self.logger;
@@ -2660,7 +2696,7 @@ prototype["_connectMediaEngineWithEndpoint"] = function _connectMediaEngineWithE
     if (tmp) {
       tmp = height <= 720;
     }
-    if (height === dependencyMap.RESOLUTION_1080) {
+    if (height === dependencyMap2.RESOLUTION_1080) {
       if (framerate === FPS_30.FPS_30) {
         const tmp6Result = getFrontierTuningConfigIfEligibleDefault(
           "RTCConnection",
@@ -2919,14 +2955,29 @@ prototype["_connectMediaEngineWithEndpoint"] = function _connectMediaEngineWithE
     logger2.warn("Ignoring connected event from stale RTC connection.");
   });
   connectResult.on(require("BaseConnectionEvent").BaseConnectionEvent.VideoEncoderFallback, (codecs) => {
-    const found = codecs.filter((type) => "video" === type.type);
-    const mapped = found.map((name) => name.name);
-    const logger = self.logger;
-    logger.info(
-      "The originally selected video encoder is not working, fallback to the other available encoders: " +
-        mapped.join(","),
-    );
-    socket.updateSession({ codecs });
+    const channel = ChannelStore.getChannel(self.channelId);
+    let type;
+    if (channel != null) {
+      type = channel.type;
+    }
+    if (type === constants2.GUILD_STAGE_VOICE) {
+      if (!self._videoEncoderFallbackSuppressed) {
+        const logger2 = self.logger;
+        logger2.info("Suppressing video encoder fallback: stage channel");
+        self._videoEncoderFallbackSuppressed = true;
+      }
+    } else {
+      const found = codecs.filter((type) => "video" === type.type);
+      const mapped = found.map((name) => name.name);
+      const logger = self.logger;
+      const _HermesInternal = HermesInternal;
+      logger.info(
+        "The originally selected video encoder is not working, fallback to the other available encoders: " +
+          mapped.join(","),
+      );
+      const obj = { codecs };
+      socket.updateSession(obj);
+    }
   });
   connectResult.on(require("BaseConnectionEvent").BaseConnectionEvent.VideoDecoderFallback, (codecs) => {
     const channel = ChannelStore.getChannel(self.channelId);
@@ -4428,7 +4479,7 @@ prototype["_handleMLSPrepareCommitTransition"] = function _handleMLSPrepareCommi
   dependencyMap = arg1;
   let logger = this.logger;
   logger.info("Received MLS commit for transition ID " + arg0);
-  const commitReceivedTime = _connection(5828).now();
+  const commitReceivedTime = _connection(5367).now();
   _connection = this._connection;
   if (null != _connection) {
     let _daveRecipientTracker = this._daveRecipientTracker;
@@ -4481,7 +4532,7 @@ prototype["_handleMLSWelcome"] = function _handleMLSWelcome(arg0, arg1) {
   dependencyMap = arg1;
   const logger = this.logger;
   logger.info("Received MLS welcome for transition ID " + arg0);
-  const welcomeReceivedTime = _connection(5828).now();
+  const welcomeReceivedTime = _connection(5367).now();
   _connection = this._connection;
   if (null != _connection) {
     let _daveRecipientTracker = this._daveRecipientTracker;
@@ -4751,24 +4802,6 @@ prototype["shouldReportPeriodicStats"] = function shouldReportPeriodicStats(peri
     shouldReportResult = this.shouldReport();
   }
   return shouldReportResult;
-};
-prototype["getInputDeviceName"] = function getInputDeviceName() {
-  const inputDeviceId = MediaEngineStore.getInputDeviceId();
-  const tmp2 = MediaEngineStore.getInputDevices()[inputDeviceId];
-  let name;
-  if (tmp2 != null) {
-    name = tmp2.name;
-  }
-  return name;
-};
-prototype["getOutputDeviceName"] = function getOutputDeviceName() {
-  const outputDeviceId = MediaEngineStore.getOutputDeviceId();
-  const tmp2 = MediaEngineStore.getOutputDevices()[outputDeviceId];
-  let name;
-  if (tmp2 != null) {
-    name = tmp2.name;
-  }
-  return name;
 };
 prototype["getVideoDeviceName"] = function getVideoDeviceName() {
   const videoDeviceId = MediaEngineStore.getVideoDeviceId();

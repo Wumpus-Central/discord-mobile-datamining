@@ -7,6 +7,7 @@ import shared from "../../../design/shared.tsx";
 import useTheme from "../../../hooks/useTheme.tsx";
 import ChatInputNativeComponent2 from "../../../../discord_common/js/packages/rtn-codegen/js/ChatInputNativeComponent.tsx";
 import MobileMarkdownFormatMenuExperiment from "../experiments/MobileMarkdownFormatMenuExperiment.tsx";
+import MobileMarkdownPreviewExperiment from "../experiments/MobileMarkdownPreviewExperiment.tsx";
 import noop from "../../../../_runtime/metro/00019__.js";
 import ClientThemesBackgroundStore from "../../client_themes/ClientThemesBackgroundStore.tsx";
 
@@ -79,13 +80,16 @@ class ChatInputNativeComponent {
     tmp13 = tmp9(tmp5[10])(onMaxHeightChanged);
     tmp4Result3 = tmp4(tmp5[11]);
     isMobileMarkdownFormatMenuEnabled = tmp4Result3.useIsMobileMarkdownFormatMenuEnabled("ChatInputNativeComponent");
-    tmp15 = jsx;
+    tmp4Result4 = tmp4(tmp5[12]);
+    isMobileMarkdownPreviewEnabled = tmp4Result4.useIsMobileMarkdownPreviewEnabled("ChatInputNativeComponent");
+    tmp16 = jsx;
     obj1 = {
       accessible,
       accessibilityLabel: tmp11,
       children: tmp12,
       editable,
       showFormatMenu: isMobileMarkdownFormatMenuEnabled,
+      markdownPreviewEnabled: isMobileMarkdownPreviewEnabled,
       keyboardAppearance: num2,
       keyboardType: str,
       markAsSpoilerTitle,
@@ -131,11 +135,11 @@ class ChatInputNativeComponent {
     obj1.style = tmp3.style;
     obj1.textColor = tmp3.textColor.color;
     obj1.verticalInset = verticalInset;
-    return tmp15(tmp4(tmp5[12]).default, obj1);
+    return tmp16(tmp4(tmp5[13]).default, obj1);
   }
 }
 const jsx = fn(21).jsx;
-const createStyles = fn(5044);
+const createStyles = fn(5151);
 let obj2 = { style: { flex: 1 }, textColor: { color: nativeDefault.colors.TEXT_DEFAULT }, placeholderColor: null };
 let obj3 = { color: nativeDefault.colors.TEXT_DEFAULT };
 obj2.placeholderColor = { color: nativeDefault.colors.TEXT_MUTED };
