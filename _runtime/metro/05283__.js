@@ -1,9 +1,7 @@
 // === Module 5283: ? ===
 
 // Module 5283
-import _mod19 from "module_19" /* 19 */;
+import registerAsset from "module_1118" /* 1118 */;
 
-const context = _mod19.createContext(null);
 
-export const BottomSheetContext = context;
-export const BottomSheetProvider = context.Provider;
+export default registerAsset.registerAsset({ __packager_asset: true, httpServerLocation: "/assets/../discord_common/js/packages/design/components/Rive/native/generated/rives", scales: [1], hash: "b7f6ea6e4538fcb1c7c5c3ea2e842351", name: "Camera", type: "riv" });

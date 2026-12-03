@@ -1,7 +1,7 @@
 // === Module 7099: ? ===
 
 // Module 7099
-import registerAsset from "module_1118" /* 1118 */;
+import _modDef7100 from "module_7100" /* 7100 */;
 
 
-export default registerAsset.registerAsset({ __packager_asset: true, httpServerLocation: "/assets/design/components/Icon/native/redesign/generated/images", width: 24, height: 24, scales: [2, 3], hash: "f5152f59510615cd9a196a52f24801ee", name: "ThreadIcon", type: "png" });
+export default _modDef7100;

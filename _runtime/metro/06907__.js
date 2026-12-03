@@ -1,7 +1,10 @@
 // === Module 6907: ? ===
 
 // Module 6907
-import registerAsset from "module_1118" /* 1118 */;
+import _mod19 from "module_19" /* 19 */;
 
+const createContext = _mod19.createContext;
+const context = createContext(null);
 
-export default registerAsset.registerAsset({ __packager_asset: true, httpServerLocation: "/assets/modules/emoji_terms", scales: [1], hash: "e24babdf82c399aced4a5a9eff703edf", name: "emoji-terms-ko", type: "jsona" });
+export const BottomSheetGestureHandlersContext = context;
+export const BottomSheetDraggableContext = createContext(null);

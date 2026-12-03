@@ -1,7 +1,9 @@
 // === Module 7101: ? ===
 
 // Module 7101
-import registerAsset from "module_1118" /* 1118 */;
+import BottomSheetFooter from "BottomSheetFooter" /* 7102 */;
+import BottomSheetFooterContainer from "BottomSheetFooterContainer" /* 7104 */;
 
 
-export default registerAsset.registerAsset({ __packager_asset: true, httpServerLocation: "/assets/design/components/Icon/native/redesign/generated/images", width: 24, height: 24, scales: [2, 3], hash: "fee15a76bef55eb0f2b368d5439c39b9", name: "TextIcon", type: "png" });
+export const BottomSheetFooter = BottomSheetFooter.BottomSheetFooter;
+export const BottomSheetFooterContainer = BottomSheetFooterContainer.BottomSheetFooterContainer;

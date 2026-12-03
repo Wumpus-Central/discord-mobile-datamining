@@ -1,9 +1,7 @@
 // === Module 5118: ? ===
 
 // Module 5118
-const require = globalThis.__r;
+import registerAsset from "module_1118" /* 1118 */;
 
-for (const key10013 in require("module_5119")) {
-  arg5[key10013] = require("module_5119")[key10013];
-  continue;
-}
+
+export default registerAsset.registerAsset({ __packager_asset: true, httpServerLocation: "/assets/images/burst_reactions", scales: [1], hash: "9563585026c6a85ddaa1d8f0a90df83c", name: "BurstReaction_PowerUp_v05", type: "lottiejson" });

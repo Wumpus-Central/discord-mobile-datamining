@@ -1,9 +1,7 @@
 // === Module 7998: ? ===
 
 // Module 7998
-import module_65 from "module_65" /* 65 */;
+import registerAsset from "module_1118" /* 1118 */;
 
-const __INTERNAL_VIEW_CONFIG = { uiViewClassName: "RNSVGFeGaussianBlur", validAttributes: { x: true, y: true, width: true, height: true, result: true, in1: true, stdDeviationX: true, stdDeviationY: true, edgeMode: true } };
 
-export default module_65.get("RNSVGFeGaussianBlur", () => obj);
-export { __INTERNAL_VIEW_CONFIG };
+export default registerAsset.registerAsset({ __packager_asset: true, httpServerLocation: "/assets/design/components/Icon/native/redesign/generated/images", width: 24, height: 24, scales: [2, 3], hash: "ef2e4520c6c90d142994f338601f4002", name: "WarningIcon", type: "png" });

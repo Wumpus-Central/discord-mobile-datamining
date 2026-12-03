@@ -237,9 +237,9 @@ let obj = {
       }
     }
   },
-  clearInterval(current) {
-    if (null != current) {
-      const index = closure_7.indexOf(current);
+  clearInterval(arg0) {
+    if (null != arg0) {
+      const index = closure_7.indexOf(arg0);
       if (-1 !== index) {
         closure_7[index] = null;
         closure_5[index] = null;
@@ -251,7 +251,7 @@ let obj = {
         }
         if (tmp) {
           _mod38(TimingDefault, "NativeTiming is available");
-          TimingDefault.deleteTimer(current);
+          TimingDefault.deleteTimer(arg0);
         }
       }
     }

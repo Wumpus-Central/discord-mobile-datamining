@@ -1,7 +1,12 @@
 // === Module 6918: ? ===
 
 // Module 6918
-import registerAsset from "module_1118" /* 1118 */;
+const global = arg0;
 
-
-export default registerAsset.registerAsset({ __packager_asset: true, httpServerLocation: "/assets/modules/emoji_terms", scales: [1], hash: "8c7921960737e4533cf877ea21bd1bf5", name: "emoji-terms-uk", type: "jsona" });
+export function isFabricInstalled() {
+  let prop;
+  if (global != null) {
+    prop = global.nativeFabricUIManager;
+  }
+  return null != prop;
+}

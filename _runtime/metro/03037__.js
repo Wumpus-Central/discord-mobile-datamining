@@ -4,4 +4,4 @@
 import registerAsset from "module_1118" /* 1118 */;
 
 
-export default registerAsset.registerAsset({ __packager_asset: true, httpServerLocation: "/assets/.cache/intl/bW9kdWxlcy9vdmVybGF5L3dlYi92Mw==", scales: [1], hash: "3becf3d00ba28354918c80437d0b26da", name: "pt-BR.messages.3becf3d00ba28354918c80437d0b26da.compiled.messages", type: "jsona" });
+export default registerAsset.registerAsset({ __packager_asset: true, httpServerLocation: "/assets/modules/premium/file_upload", scales: [1], hash: "067cc61b07694832d125fc742ff0cca3", name: "Heron.compiled.messages", type: "jsona" });

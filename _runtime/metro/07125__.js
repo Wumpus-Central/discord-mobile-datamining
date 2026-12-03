@@ -1,7 +1,8 @@
 // === Module 7125: ? ===
 
 // Module 7125
-import registerAsset from "module_1118" /* 1118 */;
+import _mod17 from "module_17" /* 17 */;
 
+const StyleSheet = _mod17.StyleSheet;
 
-export default registerAsset.registerAsset({ __packager_asset: true, httpServerLocation: "/assets/design/components/Icon/native/redesign/generated/images", width: 24, height: 24, scales: [2, 3], hash: "e0c0be280ef4e57b36ea99cdd95bd9e8", name: "AppsSpoilerIcon", type: "png" });
+export const styles = StyleSheet.create({ container: { flex: 1, overflow: "visible" } });

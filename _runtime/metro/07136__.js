@@ -1,7 +1,12 @@
 // === Module 7136: ? ===
 
 // Module 7136
-import registerAsset from "module_1118" /* 1118 */;
+import _mod7137 from "module_7137" /* 7137 */;
+import _mod7138 from "module_7138" /* 7138 */;
+import _mod7139 from "module_7139" /* 7139 */;
+import _mod7141 from "module_7141" /* 7141 */;
 
 
-export default registerAsset.registerAsset({ __packager_asset: true, httpServerLocation: "/assets/design/components/Icon/native/redesign/generated/images", width: 24, height: 24, scales: [2, 3], hash: "fd096310d044f29ce2db7e98b6b0b4d7", name: "AppsLockIcon", type: "png" });
+export default function _slicedToArray(arg0, arg1) {
+  return _mod7137(arg0) || _mod7138(arg0, arg1) || _mod7139(arg0, arg1) || _mod7141();
+};

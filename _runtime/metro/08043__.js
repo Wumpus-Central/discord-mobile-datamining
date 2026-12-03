@@ -1,15 +1,14 @@
 // === Module 8043: ? ===
 
 // Module 8043
-import _modDef7971 from "module_7971" /* 7971 */;
+import _modDef8040 from "module_8040" /* 8040 */;
 import _classCallCheck from "_classCallCheck" /* 41 */;
 import _createClass from "_createClass" /* 42 */;
 import c3 from "_possibleConstructorReturn" /* 93 */;
 import _getPrototypeOf from "_getPrototypeOf" /* 95 */;
 import _inherits from "_inherits" /* 98 */;
-import noop from "module_19" /* 19 */;
 
-const Symbol = importDefault;
+const FeComponentTransfer = arg1;
 function _isNativeReflectConstruct() {
   try {
     const _Boolean = Boolean;
@@ -29,15 +28,14 @@ function _isNativeReflectConstruct() {
   } catch (err) {
   }
 }
-const jsx = fn(21).jsx;
-class Symbol {
+class FeComponentTransfer {
   constructor() {
     self = this;
-    tmp = c2(this, Symbol);
+    tmp = c2(this, FeComponentTransfer);
     tmp2 = closure_4;
-    obj = closure_4(Symbol);
+    obj = closure_4(FeComponentTransfer);
     tmp3 = closure_3;
-    if (closure_6()) {
+    if (hasOwnProperty()) {
       tmp7 = globalThis;
       _Reflect = Reflect;
       tmp8 = arguments;
@@ -50,29 +48,18 @@ class Symbol {
     return tmp3(self, constructResult);
   }
 }
-_inherits(Symbol, _modDef7971);
+_inherits(FeComponentTransfer, _modDef8040);
 const entry = {
   key: "render",
   value: function render() {
-    const self = this;
-    const props = this.props;
-    const obj2 = {
-      ref(arg0) {
-        return self.refMethod(arg0);
-      }
-    };
-    const merged = Object.assign({ name: props.id });
-    const merged1 = Object.assign(Symbol(7960)(props));
-    obj2.children = props.children;
-    return jsx(Symbol(8044), {
-      ref(arg0) {
-        return self.refMethod(arg0);
-      }
-    });
+    const result = FeComponentTransfer(8017).warnUnimplementedFilter();
+    return null;
   }
 };
 const items = [entry];
-const importDefaultResultResult = _createClass(Symbol, items);
-importDefaultResultResult.displayName = "Symbol";
+const importDefaultResultResult = _createClass(FeComponentTransfer, items);
+importDefaultResultResult.displayName = "FeComponentTransfer";
+const merged = Object.assign(importDefaultResultResult.defaultPrimitiveProps);
+importDefaultResultResult.defaultProps = {};
 
 export default importDefaultResultResult;

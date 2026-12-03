@@ -1,18 +1,7 @@
 // === Module 7391: ? ===
 
 // Module 7391
-import GestureHandlerRefContext from "GestureHandlerRefContext" /* 7364 */;
-import noop from "module_19" /* 19 */;
+import registerAsset from "module_1118" /* 1118 */;
 
-require = arg1;
 
-export function useGestureHandlerRef() {
-  const context = noop.useContext(GestureHandlerRefContext.GestureHandlerRefContext);
-  if (undefined === context) {
-    const _Error = Error;
-    const error = new Error("Couldn't find a ref for gesture handler. Are you inside a screen in Stack?");
-    throw error;
-  } else {
-    return context;
-  }
-}
+export default registerAsset.registerAsset({ __packager_asset: true, httpServerLocation: "/assets/images/platforms", width: 255, height: 255, scales: [1], hash: "f42a65d76bbabdff3fd54cfb0d130cfb", name: "img_account_sync_bluesky_white", type: "png" });

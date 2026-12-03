@@ -1,50 +1,7 @@
 // === Module 6061: ? ===
 
 // Module 6061
-import get_synchronousScreenUpdatesEnabled from "get synchronousScreenUpdatesEnabled" /* 6062 */;
+import registerAsset from "module_1118" /* 1118 */;
 
-require = arg1;
-const dependencyMap = arg6;
 
-export const RNSLog = {
-  log(arg0) {
-    const substr = [...arguments].slice();
-    if (get_synchronousScreenUpdatesEnabled.featureFlags.stable.debugLogging) {
-      const _console = console;
-      items = [arg0];
-      HermesBuiltin.arraySpread(substr, 1);
-      const _console2 = console;
-      HermesBuiltin.apply(items, console);
-    }
-  },
-  warn(arg0) {
-    const substr = [...arguments].slice();
-    if (get_synchronousScreenUpdatesEnabled.featureFlags.stable.debugLogging) {
-      const _console = console;
-      items = [arg0];
-      HermesBuiltin.arraySpread(substr, 1);
-      const _console2 = console;
-      HermesBuiltin.apply(items, console);
-    }
-  },
-  error(arg0) {
-    const substr = [...arguments].slice();
-    if (get_synchronousScreenUpdatesEnabled.featureFlags.stable.debugLogging) {
-      const _console = console;
-      items = [arg0];
-      HermesBuiltin.arraySpread(substr, 1);
-      const _console2 = console;
-      HermesBuiltin.apply(items, console);
-    }
-  },
-  info(arg0) {
-    const substr = [...arguments].slice();
-    if (get_synchronousScreenUpdatesEnabled.featureFlags.stable.debugLogging) {
-      const _console = console;
-      items = [arg0];
-      HermesBuiltin.arraySpread(substr, 1);
-      const _console2 = console;
-      HermesBuiltin.apply(items, console);
-    }
-  }
-};
+export default registerAsset.registerAsset({ __packager_asset: true, httpServerLocation: "/assets/modules/emoji_terms", scales: [1], hash: "6f0b9e45baf7901e556bc7168da099a1", name: "emoji-terms-hi", type: "jsona" });

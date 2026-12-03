@@ -1,7 +1,7 @@
 // === Module 6897: ? ===
 
 // Module 6897
-import registerAsset from "module_1118" /* 1118 */;
+import BottomSheetDefault from "BottomSheet" /* 6898 */;
 
 
-export default registerAsset.registerAsset({ __packager_asset: true, httpServerLocation: "/assets/modules/emoji_terms", scales: [1], hash: "783ce28283671323cb2b86ea08558e8a", name: "emoji-terms-el", type: "jsona" });
+export default BottomSheetDefault;

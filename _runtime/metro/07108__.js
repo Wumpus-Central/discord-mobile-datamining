@@ -1,7 +1,12 @@
 // === Module 7108: ? ===
 
 // Module 7108
-import registerAsset from "module_1118" /* 1118 */;
+import _mod17 from "module_17" /* 17 */;
+import value2 from "value2" /* 6896 */;
 
+const StyleSheet = _mod17.StyleSheet;
+const obj = { container: { padding: 10, cursor: "grab" }, indicator: null };
+const size = { alignSelf: "center", width: 7.5 * value2.WINDOW_WIDTH / 100, height: 4, borderRadius: 4, backgroundColor: "rgba(0, 0, 0, 0.75)" };
+obj.indicator = size;
 
-export default registerAsset.registerAsset({ __packager_asset: true, httpServerLocation: "/assets/design/components/Icon/native/redesign/generated/images", width: 24, height: 24, scales: [2, 3], hash: "e3a50d090de2ca1d8928677d5f100909", name: "HubIcon", type: "png" });
+export const styles = StyleSheet.create(obj);

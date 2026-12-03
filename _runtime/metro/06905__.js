@@ -1,7 +1,16 @@
 // === Module 6905: ? ===
 
 // Module 6905
-import registerAsset from "module_1118" /* 1118 */;
+import _mod19 from "module_19" /* 19 */;
+import BottomSheetContext from "BottomSheetContext" /* 6906 */;
 
+const useContext = _mod19.useContext;
 
-export default registerAsset.registerAsset({ __packager_asset: true, httpServerLocation: "/assets/modules/emoji_terms", scales: [1], hash: "f6425c3cc2bc24074508c69930fb19ae", name: "emoji-terms-it", type: "jsona" });
+export () => {
+  const tmp = useContext(BottomSheetContext.BottomSheetModalContext);
+  if (null === tmp) {
+    throw "'BottomSheetModalContext' cannot be null!";
+  } else {
+    return tmp;
+  }
+}

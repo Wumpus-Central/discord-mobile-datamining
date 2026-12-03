@@ -1,49 +1,7 @@
 // === Module 5119: ? ===
 
 // Module 5119
-import _mod17 from "module_17" /* 17 */;
-import _mod5120 from "module_5120" /* 5120 */;
-import _mod5121 from "module_5121" /* 5121 */;
+import registerAsset from "module_1118" /* 1118 */;
 
-function getInstalledNitro() {
-  return global.NitroModulesProxy;
-}
-const TurboModuleRegistry = _mod17.TurboModuleRegistry;
-const installedNitro = getInstalledNitro();
-if (null != installedNitro) {
-  let installedNitro1 = installedNitro;
-  if (installedNitro.version !== _mod5120.version) {
-    const _Error2 = Error;
-    const version = installedNitro.version;
-    const _HermesInternal2 = HermesInternal;
-    const error = new Error("Nitro was installed twice: once with native version " + version + " and once with JS version " + _mod5120.version + ". This usually means react-native-nitro-modules exists multiple times in node_modules (e.g. in monorepos or double-linked setups).");
-    throw error;
-  }
-} else {
-  try {
-    const enforcing = TurboModuleRegistry.getEnforcing("NitroModules");
-    const installResult = enforcing.install();
-    if (null != installResult) {
-      const _Error = Error;
-      const _HermesInternal = HermesInternal;
-      const error1 = new Error("Failed to install Nitro: " + installResult);
-      throw error1;
-    } else {
-      installedNitro1 = getInstalledNitro();
-      if (null == installedNitro1) {
-        const _Error3 = Error;
-        const error2 = new Error("NitroModules was installed, but `global.NitroModulesProxy` was null!");
-        const moduleNotFoundError = new _mod5121.ModuleNotFoundError(error2);
-        throw moduleNotFoundError;
-      }
-    }
-  } catch (tmp13) {
-    const moduleNotFoundError1 = new tmp3(tmp[2]).ModuleNotFoundError(tmp13);
-    throw moduleNotFoundError1;
-  }
-}
 
-export const NitroModules = installedNitro1;
-export function isRuntimeAlive() {
-  return null != globalThis.__nitroJsiCache && null != globalThis.__nitroDispatcher;
-}
+export default registerAsset.registerAsset({ __packager_asset: true, httpServerLocation: "/assets/images/burst_reactions", scales: [1], hash: "2b6876deb34db8a2c2b4fa3c3c9a9411", name: "BurstReaction_StarBlast_v03", type: "lottiejson" });

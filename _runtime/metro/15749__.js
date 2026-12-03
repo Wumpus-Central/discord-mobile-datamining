@@ -1,9 +1,7 @@
 // === Module 15749: ? ===
 
 // Module 15749
-import _mod15747 from "module_15747" /* 15747 */;
+import registerAsset from "module_1118" /* 1118 */;
 
-let closure_0 = _mod15747({}.toString);
-let closure_1 = _mod15747("".slice);
 
-export default (arg0) => closure_1(closure_0(arg0), 8, -1);
+export default registerAsset.registerAsset({ __packager_asset: true, httpServerLocation: "/assets/images/native/status", width: 16, height: 16, scales: [2, 3], hash: "12a800ef241b26f28e2697e2835bd1ab", name: "StatusStreaming", type: "png" });

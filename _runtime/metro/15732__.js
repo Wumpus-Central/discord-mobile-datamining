@@ -1,25 +1,7 @@
 // === Module 15732: ? ===
 
 // Module 15732
-const require = globalThis.__r;
+import registerAsset from "module_1118" /* 1118 */;
 
-const require = arg1;
-const dependencyMap = arg6;
 
-export function getSupportedUnits(locale) {
-  _require = locale;
-  const units = require("module_15733").units;
-  return units.filter((item) => (function isSupported(unit, arg1) {
-    let str = arg1;
-    if (undefined === arg1) {
-      str = "en";
-    }
-    try {
-      const obj = { style: "unit", unit };
-      const memoizedNumberFormat = locale(closure_1_1[0]).createMemoizedNumberFormat(str, obj);
-      return memoizedNumberFormat.resolvedOptions().unit === unit;
-    } catch (err) {
-      return false;
-    }
-  })(item, closure_0));
-}
+export default registerAsset.registerAsset({ __packager_asset: true, httpServerLocation: "/assets/images/native/icons", width: 24, height: 24, scales: [2, 3], hash: "727899a26eec90f323c88c339b15535a", name: "ic_radio_square_24px", type: "png" });

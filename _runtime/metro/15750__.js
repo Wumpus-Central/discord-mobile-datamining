@@ -1,14 +1,7 @@
 // === Module 15750: ? ===
 
 // Module 15750
-import _mod15751 from "module_15751" /* 15751 */;
+import registerAsset from "module_1118" /* 1118 */;
 
 
-export default (arg0) => {
-  if (_mod15751(arg0)) {
-    const tmp4 = new TypeError("Can't call method on " + arg0);
-    throw tmp4;
-  } else {
-    return arg0;
-  }
-};
+export default registerAsset.registerAsset({ __packager_asset: true, httpServerLocation: "/assets/images/native/status", width: 36, height: 24, scales: [2, 3], hash: "48a492306912f6e40271e3f606596ed0", name: "StatusVROnline", type: "png" });

@@ -1,15 +1,7 @@
 // === Module 7387: ? ===
 
 // Module 7387
-import _mod17 from "module_17" /* 17 */;
+import registerAsset from "module_1118" /* 1118 */;
 
-const Platform = _mod17.Platform;
 
-export function getShadowStyle(color) {
-  let shadowColor = color.color;
-  ({ offset, radius, opacity } = color);
-  if (shadowColor === undefined) {
-    shadowColor = "#000";
-  }
-  return { shadowOffset, shadowRadius, shadowColor, shadowOpacity };
-}
+export default registerAsset.registerAsset({ __packager_asset: true, httpServerLocation: "/assets/images/platforms", width: 255, height: 255, scales: [1], hash: "74748dfcc94ad61e313c4e70aacf64f7", name: "img_account_sync_battlenet_white", type: "png" });

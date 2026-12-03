@@ -4,4 +4,4 @@
 import registerAsset from "module_1118" /* 1118 */;
 
 
-export default registerAsset.registerAsset({ __packager_asset: true, httpServerLocation: "/assets/modules/premium/nitro_sounds", scales: [1], hash: "62261e37527847d0abcbf6dc84e3c3cd", name: "NitroSounds.compiled.messages", type: "jsona" });
+export default registerAsset.registerAsset({ __packager_asset: true, httpServerLocation: "/assets/.cache/intl/bW9kdWxlcy9wcmVtaXVtL2ZpbGVfdXBsb2Fk", scales: [1], hash: "c6bf96c343ca512fbbc513ec37064194", name: "fi.messages.c6bf96c343ca512fbbc513ec37064194.compiled.messages", type: "jsona" });

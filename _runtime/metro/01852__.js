@@ -1,21 +1,9 @@
 // === Module 1852: ? ===
 
 // Module 1852
-const items = [{ code: "(function isValidRubberBandConfig_Pnpm_utilsCommonTs1(config){return!!config.rubberBandEffect&&Array.isArray(config.clamp)&&config.clamp.length===2;})" }];
-[tmp2] = items;
-function isValidRubberBandConfig(rubberBandEffect) {
-  let isArray = rubberBandEffect.rubberBandEffect;
-  if (isArray) {
-    const _Array = Array;
-    isArray = Array.isArray(rubberBandEffect.clamp);
-  }
-  if (isArray) {
-    isArray = 2 === rubberBandEffect.clamp.length;
-  }
-  return isArray;
-}
-isValidRubberBandConfig.__workletHash = 2508176012714;
-isValidRubberBandConfig.__initData = tmp2;
+import _mod1853 from "module_1853" /* 1853 */;
 
-export const SLOPE_FACTOR = 0.1;
-export { isValidRubberBandConfig };
+
+export const isValidRubberBandConfig = _mod1853.isValidRubberBandConfig;
+export const SLOPE_FACTOR = _mod1853.SLOPE_FACTOR;
+export const VELOCITY_EPS = 1;
