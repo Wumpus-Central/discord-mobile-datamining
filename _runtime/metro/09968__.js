@@ -1,7 +1,7 @@
 // === Module 9968: ? ===
 
 // Module 9968
-import registerAsset from "module_1118" /* 1118 */;
+import registerAsset from "module_1119" /* 1119 */;
 
 
-export default registerAsset.registerAsset({ __packager_asset: true, httpServerLocation: "/assets/images/native/custom_app_icons/BlurpleTwilightIcon", width: 60, height: 60, scales: [2, 3], hash: "f385b38a044809a0b451d707fc7cd058", name: "BlurpleTwilightIcon", type: "png" });
+export default registerAsset.registerAsset({ __packager_asset: true, httpServerLocation: "/assets/modules/premium/roadblocks/images", width: 488, height: 240, scales: [1], hash: "1653812d24f945a581bfdacd052d1cd9", name: "app_icons_upsell", type: "png" });

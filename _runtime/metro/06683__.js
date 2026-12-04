@@ -1,7 +1,7 @@
 // === Module 6683: ? ===
 
 // Module 6683
-import registerAsset from "module_1118" /* 1118 */;
+import registerAsset from "module_1119" /* 1119 */;
 
 
-export default registerAsset.registerAsset({ __packager_asset: true, httpServerLocation: "/assets/design/components/Icon/native/redesign/generated/images", width: 24, height: 24, scales: [2, 3], hash: "25920a620c4ba7278e587f1009b2fa3e", name: "ImageWarningIcon", type: "png" });
+export default registerAsset.registerAsset({ __packager_asset: true, httpServerLocation: "/assets/images/native/icons", width: 24, height: 24, scales: [2, 3], hash: "0e971a927dbdc3183654a0324b5f2831", name: "ic_partnered_guild_icon_black_24px", type: "png" });

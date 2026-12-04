@@ -1,14 +1,11 @@
 // === Module 5701: ? ===
 
 // Module 5701
-import _modDef5702 from "module_5702" /* 5702 */;
+import noop from "module_19" /* 19 */;
 
-const require = globalThis.__r;
+const jsxProd = fn(21);
+({ Fragment: closure_0, jsx: closure_1 } = jsxProd);
+const context = noop.createContext((children) => duration(React, { children: children.children }));
 
-for (const key10016 in require("module_5702")) {
-  arg5[key10016] = require("module_5702")[key10016];
-  continue;
-}
-
-export default _modDef5702;
-export const LinearGradient = _modDef5702;
+export const GHContext = context;
+export const RNSScreensRefContext = noop.createContext(null);

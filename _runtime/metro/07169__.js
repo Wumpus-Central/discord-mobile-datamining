@@ -1,23 +1,9 @@
 // === Module 7169: ? ===
 
 // Module 7169
-function _getPrototypeOf(arg0) {
-  if (Object.setPrototypeOf) {
-    let _Object = Object;
-    exports = getPrototypeOf.bind();
-  } else {
-    exports = (arg0) => {
-      let __proto__ = arg0.__proto__;
-      if (!__proto__) {
-        const _Object = Object;
-        __proto__ = Object.getPrototypeOf(arg0);
-      }
-      return __proto__;
-    };
-  }
-  module.exports = exports;
-  return exports(arg0);
-}
-let exports = _getPrototypeOf;
+import BottomSheetFooter from "BottomSheetFooter" /* 7170 */;
+import BottomSheetFooterContainer from "BottomSheetFooterContainer" /* 7172 */;
 
-export default _getPrototypeOf;
+
+export const BottomSheetFooter = BottomSheetFooter.BottomSheetFooter;
+export const BottomSheetFooterContainer = BottomSheetFooterContainer.BottomSheetFooterContainer;

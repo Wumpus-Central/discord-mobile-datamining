@@ -309,7 +309,7 @@ let items = [
       obj2.nextFocusRight = self.props.nextFocusRight;
       obj2.nextFocusUp = self.props.nextFocusUp;
       obj2.focusable = false !== self.props.focusable && undefined !== self.props.onPress && !self.props.disabled;
-      let nativeID = self.props.id;
+      nativeID = self.props.id;
       if (nativeID == null) {
         nativeID = self.props.nativeID;
       }

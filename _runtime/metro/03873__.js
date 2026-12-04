@@ -1,7 +1,7 @@
 // === Module 3873: ? ===
 
 // Module 3873
-import registerAsset from "module_1118" /* 1118 */;
+import registerAsset from "module_1119" /* 1119 */;
 
 
-export default registerAsset.registerAsset({ __packager_asset: true, httpServerLocation: "/assets/modules/premium/tenure_reward", scales: [1], hash: "68fd1257eed52bd73f2b4ddca518725b", name: "Norbs.compiled.messages", type: "jsona" });
+export default registerAsset.registerAsset({ __packager_asset: true, httpServerLocation: "/assets/.cache/intl/bW9kdWxlcy9wcmVtaXVtL3RlbnVyZV9yZXdhcmQ=", scales: [1], hash: "7596e8dad66baeb832af81502a92c834", name: "no.messages.7596e8dad66baeb832af81502a92c834.compiled.messages", type: "jsona" });

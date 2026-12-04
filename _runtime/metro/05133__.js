@@ -1,7 +1,10 @@
 // === Module 5133: ? ===
 
 // Module 5133
-import registerAsset from "module_1118" /* 1118 */;
+const require = globalThis.__r;
 
+const require = arg1;
+const dependencyMap = arg6;
 
-export default registerAsset.registerAsset({ __packager_asset: true, httpServerLocation: "/assets/images/burst_reactions/mobile", scales: [1], hash: "57f993d40355cee64d231afb10950d44", name: "SuperReactions_Mobile_Arcade_v1", type: "lottiejson" });
+export const shallow = require("module_5134").shallow;
+export const useShallow = require("module_5135").useShallow;

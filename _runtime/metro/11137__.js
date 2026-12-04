@@ -1,59 +1,12 @@
 // === Module 11137: ? ===
 
 // Module 11137
-import includeCommonConfiguration from "includeCommonConfiguration" /* 11067 */;
-import _mod11069 from "module_11069" /* 11069 */;
-import _mod11138 from "module_11138" /* 11138 */;
-import _mod11140 from "module_11140" /* 11140 */;
-import _mod11141 from "module_11141" /* 11141 */;
-import _mod11142 from "module_11142" /* 11142 */;
-import _mod11143 from "module_11143" /* 11143 */;
-import _mod11144 from "module_11144" /* 11144 */;
-import _mod11145 from "module_11145" /* 11145 */;
-import _mod11147 from "module_11147" /* 11147 */;
-import _mod11148 from "module_11148" /* 11148 */;
-import _mod11149 from "module_11149" /* 11149 */;
-import _mod11150 from "module_11150" /* 11150 */;
-import _mod11151 from "module_11151" /* 11151 */;
-import _mod11152 from "module_11152" /* 11152 */;
-import _mod11153 from "module_11153" /* 11153 */;
-import _mod11154 from "module_11154" /* 11154 */;
+import assignSimilarDate from "assignSimilarDate" /* 11104 */;
+import _classCallCheck from "_classCallCheck" /* 41 */;
+import _createClass from "_createClass" /* 42 */;
 
-const require = globalThis.__r;
-
-const self = this;
-function createConfiguration() {
-  const obj = { parsers: null, refiners: null };
-  items = [new closure_13.default(), , , , , , , , , ];
-  const _default = new closure_13.default();
-  items[1] = new closure_7.default();
-  const _default1 = new closure_7.default();
-  items[2] = new closure_15.default();
-  const _default2 = new closure_15.default();
-  items[3] = new closure_9.default();
-  const _default3 = new closure_9.default();
-  items[4] = new closure_17.default();
-  const _default4 = new closure_17.default();
-  items[5] = new closure_11.default();
-  const _default5 = new closure_11.default();
-  items[6] = new closure_16.default();
-  const _default6 = new closure_16.default();
-  items[7] = new closure_10.default();
-  const _default7 = new closure_10.default();
-  items[8] = new closure_14.default();
-  const _default8 = new closure_14.default();
-  items[9] = new closure_8.default();
-  obj.parsers = items;
-  const _default9 = new closure_8.default();
-  const items1 = [new closure_18.default(), ];
-  const _default10 = new closure_18.default();
-  items1[1] = new closure_19.default();
-  obj.refiners = items1;
-  const result = includeCommonConfiguration.includeCommonConfiguration(obj);
-  const refiners = result.refiners;
-  result.refiners = refiners.filter((item) => !(item instanceof closure_1_6.default));
-  return result;
-}
+let self = this;
+const ForwardDateRefiner = require;
 let self2 = this;
 if (this) {
   self2 = self.__createBinding;
@@ -115,120 +68,141 @@ if (self2) {
         return obj;
       };
     }
-    let fn2 = self;
-    if (self) {
-      fn2 = self.__importDefault;
-    }
-    if (!fn2) {
-      fn2 = (__esModule) => {
-        if (!__esModule) {
-          const obj = { default: __esModule };
-          let tmp = obj;
-        } else {
-          tmp = __esModule;
-        }
-        return tmp;
-      };
-    }
     const _Object3 = Object;
-    function createCasualConfiguration() {
-      const tmp = createConfiguration();
-      const parsers = tmp.parsers;
-      parsers.unshift(new fn2Result.default());
-      return tmp;
+    let closure_6 = fn(assignSimilarDate);
+    class ForwardDateRefiner {
+      constructor() {
+        tmp = closure_3(this, ForwardDateRefiner);
+        return;
+      }
     }
-    exports.hant = undefined;
-    exports.hans = undefined;
-    exports.Chrono = undefined;
-    exports.ParsingResult = undefined;
-    exports.ParsingComponents = undefined;
-    exports.ReferenceWithTimezone = undefined;
-    exports.Meridiem = undefined;
-    exports.Weekday = undefined;
-    exports.casual = undefined;
-    exports.strict = undefined;
-    exports.parse = function parse(arg0, arg1, arg2) {
-      const casual = exports.casual;
-      return casual.parse(arg0, arg1, arg2);
-    };
-    exports.parseDate = function parseDate(arg0, arg1, arg2) {
-      const casual = exports.casual;
-      return casual.parseDate(arg0, arg1, arg2);
-    };
-    exports.createCasualConfiguration = createCasualConfiguration;
-    exports.createConfiguration = createConfiguration;
-    const _Object4 = Object;
-    let obj = {
-      enumerable: true,
-      get() {
-            return require("module_11027").Chrono;
+    const entry = {
+      key: "refine",
+      value: function refine(option, arr) {
+            const self = this;
+            if (option.option.forwardDate) {
+              const item = arr.forEach((start) => {
+                option = start;
+                const reference = option.reference;
+                const dateWithAdjustedTimezone = reference.getDateWithAdjustedTimezone();
+                start = start.start;
+                if (start.isOnlyTime()) {
+                  const start2 = start.start;
+                  if (obj.reference.instant > start2.date()) {
+                    const reference2 = obj.reference;
+                    const dateWithAdjustedTimezone1 = reference2.getDateWithAdjustedTimezone();
+                    const _Date = Date;
+                    const date = new Date(dateWithAdjustedTimezone1);
+                    date.setDate(date.getDate() + 1);
+                    closure_1_6.implySimilarDate(start.start, date);
+                    obj.debug(() => {
+                      console.log("" + self.constructor.name + " adjusted " + closure_0 + " time from the ref date (" + dateWithAdjustedTimezone1 + ") to the following day (" + date + ")");
+                    });
+                    let end2 = start.end;
+                    if (end2) {
+                      const end = start.end;
+                      end2 = end.isOnlyTime();
+                    }
+                    if (end2) {
+                      closure_1_6.implySimilarDate(start.end, date);
+                      ({ start: start3, end: end3 } = start);
+                      if (dateResult > end3.date()) {
+                        date.setDate(date.getDate() + 1);
+                        closure_1_6.implySimilarDate(start.end, date);
+                      }
+                      dateResult = start3.date();
+                    }
+                  }
+                }
+                const start4 = start.start;
+                let tmp5 = dateWithAdjustedTimezone;
+                if (start4.isOnlyWeekdayComponent()) {
+                  const start5 = start.start;
+                  tmp5 = dateWithAdjustedTimezone;
+                  if (dateWithAdjustedTimezone > start5.date()) {
+                    const start11 = start.start;
+                    value = start11.get("weekday");
+                    const diff = value - dateWithAdjustedTimezone.getDay();
+                    let sum = diff;
+                    if (diff <= 0) {
+                      sum = diff + 7;
+                    }
+                    const obj2 = { day: sum };
+                    const addDurationResult = option(self[3]).addDuration(dateWithAdjustedTimezone, obj2);
+                    option(self[2]).implySimilarDate(start.start, addDurationResult);
+                    obj.debug(() => {
+                      console.log("" + self.constructor.name + " adjusted " + start + " weekday (" + start.start + ")");
+                    });
+                    tmp5 = addDurationResult;
+                    if (start.end) {
+                      const end4 = start.end;
+                      tmp5 = addDurationResult;
+                      if (end4.isOnlyWeekdayComponent()) {
+                        const end5 = start.end;
+                        const value2 = end5.get("weekday");
+                        const diff1 = value2 - addDurationResult.getDay();
+                        let sum1 = diff1;
+                        if (diff1 <= 0) {
+                          sum1 = diff1 + 7;
+                        }
+                        const obj3 = { day: sum1 };
+                        const addDurationResult1 = tmp7(self[3]).addDuration(addDurationResult, obj3);
+                        tmp7(self[2]).implySimilarDate(start.end, addDurationResult1);
+                        obj.debug(() => {
+                          console.log("" + self.constructor.name + " adjusted " + start + " weekday (" + start.end + ")");
+                        });
+                        tmp5 = addDurationResult1;
+                      }
+                    }
+                  }
+                }
+                const start6 = start.start;
+                if (start6.isDateWithUnknownYear()) {
+                  const start7 = start.start;
+                  if (tmp5 > start7.date()) {
+                    const start12 = start.start;
+                    let num3 = 0;
+                    if (tmp5 > start12.date()) {
+                      while (true) {
+                        ({ start: start8, start: start9 } = start);
+                        let implyResult = start8.imply("year", start9.get("year") + 1);
+                        let obj6 = option;
+                        let debugResult3 = option.debug(() => {
+                          console.log("" + self.constructor.name + " adjusted " + start + " year (" + start.start + ")");
+                        });
+                        let end6 = start.end;
+                        if (end6) {
+                          let end7 = start.end;
+                          end6 = !end7.isCertain("year");
+                        }
+                        if (end6) {
+                          ({ end: end8, end: end9 } = start);
+                          let implyResult1 = end8.imply("year", end9.get("year") + 1);
+                          let debugResult4 = obj6.debug(() => {
+                            console.log("" + self.constructor.name + " adjusted " + start + " month (" + start.start + ")");
+                          });
+                        }
+                        let sum2 = num3 + 1;
+                        if (sum2 >= 3) {
+                          break;
+                        } else {
+                          let start10 = start.start;
+                          num3 = sum2;
+                          if (tmp5 <= start10.date()) {
+                            break;
+                          }
+                        }
+                      }
+                    }
+                  }
+                }
+              });
+            }
+            return arr;
           }
     };
-    Object.defineProperty(exports, "Chrono", obj);
-    const _Object5 = Object;
-    const obj2 = {
-      enumerable: true,
-      get() {
-            return require("ReferenceWithTimezone").ParsingResult;
-          }
-    };
-    Object.defineProperty(exports, "ParsingResult", obj2);
-    const _Object6 = Object;
-    const obj3 = {
-      enumerable: true,
-      get() {
-            return require("ReferenceWithTimezone").ParsingComponents;
-          }
-    };
-    Object.defineProperty(exports, "ParsingComponents", obj3);
-    const _Object7 = Object;
-    const obj4 = {
-      enumerable: true,
-      get() {
-            return require("ReferenceWithTimezone").ReferenceWithTimezone;
-          }
-    };
-    Object.defineProperty(exports, "ReferenceWithTimezone", obj4);
-    const _Object8 = Object;
-    const obj5 = {
-      enumerable: true,
-      get() {
-            return require("Meridiem").Meridiem;
-          }
-    };
-    Object.defineProperty(exports, "Meridiem", obj5);
-    const _Object9 = Object;
-    const obj6 = {
-      enumerable: true,
-      get() {
-            return require("Meridiem").Weekday;
-          }
-    };
-    Object.defineProperty(exports, "Weekday", obj6);
-    let closure_6 = fn2(_mod11069);
-    let closure_7 = fn2(_mod11138);
-    let closure_8 = fn2(_mod11140);
-    let closure_9 = fn2(_mod11141);
-    let closure_10 = fn2(_mod11142);
-    let closure_11 = fn2(_mod11143);
-    const fn2Result = fn2(_mod11144);
-    let closure_13 = fn2(_mod11145);
-    let closure_14 = fn2(_mod11147);
-    let closure_15 = fn2(_mod11148);
-    let closure_16 = fn2(_mod11149);
-    let closure_17 = fn2(_mod11150);
-    let closure_18 = fn2(_mod11151);
-    let closure_19 = fn2(_mod11152);
-    exports.hant = fn(_mod11153);
-    exports.hans = fn(_mod11154);
-    const configuration = createConfiguration();
-    let parsers = configuration.parsers;
-    let _default = new fn2Result.default();
-    parsers.unshift(_default);
-    const chrono = new require("module_11027").Chrono(configuration);
-    exports.casual = chrono;
-    const chrono1 = new require("module_11027").Chrono(createConfiguration());
-    exports.strict = chrono1;
+    let items = [entry];
+    exports.default = _createClass(ForwardDateRefiner, items);
   } else {
     const _Object2 = Object;
   }

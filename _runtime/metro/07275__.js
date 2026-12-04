@@ -1,64 +1,64 @@
 // === Module 7275: ? ===
 
 // Module 7275
-import Link2 from "Link" /* 1505 */;
-import noop from "module_19" /* 19 */;
+import _mod17 from "module_17" /* 17 */;
+import jsxProd from "jsxProd" /* 21 */;
+import value2 from "value2" /* 6964 */;
+import _mod7276 from "module_7276" /* 7276 */;
+import noop_mod from "module_19" /* 19 */;
 
-require = fn;
-function StackNavigator(arg0) {
-  ({ id, initialRouteName, UNSTABLE_routeNamesChangeBehavior, children, layout, screenListeners, screenOptions, screenLayout, UNSTABLE_router } = arg0);
-  let merged = Object.assign(arg0, Object.assign({ id: 0, initialRouteName: 0, UNSTABLE_routeNamesChangeBehavior: 0, children: 0, layout: 0, screenListeners: 0, screenOptions: 0, screenLayout: 0, UNSTABLE_router: 0 }));
-  state = undefined;
-  let navigation;
-  let obj = state(navigation[2]);
-  const navigationBuilder = state(navigation[2]).useNavigationBuilder(state(navigation[2]).StackRouter, { id, initialRouteName, UNSTABLE_routeNamesChangeBehavior, children, layout, screenListeners, screenOptions, screenLayout, UNSTABLE_router });
-  state = navigationBuilder.state;
-  navigation = navigationBuilder.navigation;
-  items = [navigation, , ];
-  ({ index: arr[1], key: arr[2] } = state);
-  ({ describe, descriptors, NavigationContent } = navigationBuilder);
-  const effect = noop.useEffect(() => {
-    const addListener = navigation.addListener;
-    let addListenerResult;
-    if (addListener != null) {
-      addListenerResult = addListener("tabPress", (arg0) => {
-        const defaultPrevented = arg0;
-        closure_1 = closure_1.isFocused();
-        const animationFrame = requestAnimationFrame(() => {
-          let tmp2 = index.index > 0;
-          if (tmp2) {
-            tmp2 = closure_1;
-          }
-          if (tmp2) {
-            tmp2 = !defaultPrevented.defaultPrevented;
-          }
-          if (tmp2) {
-            const obj = {};
-            const StackActions = state(navigation[2]).StackActions;
-            const merged = Object.assign(StackActions.popToTop());
-            obj.target = index.key;
-            closure_2_1.dispatch(obj);
-          }
-        });
-      });
-    }
-    return addListenerResult;
+let noop = noop_mod;
+({ useEffect: c2, useCallback: c3, useMemo: closure_4 } = noop);
+let noop = noop_mod;
+const View = _mod17.View;
+const jsx = jsxProd.jsx;
+const memoResult = noop.memo(function BottomSheetViewComponent(focusHook) {
+  focusHook = focusHook.focusHook;
+  if (focusHook === undefined) {
+    focusHook = animatedScrollableType;
+  }
+  let flag = focusHook.enableFooterMarginAdjustment;
+  if (flag === undefined) {
+    flag = false;
+  }
+  const onLayout = focusHook.onLayout;
+  ({ style, children } = focusHook);
+  const merged = Object.assign(focusHook, Object.assign({ focusHook: 0, enableFooterMarginAdjustment: 0, onLayout: 0, style: 0, children: 0 }));
+  let animatedScrollableContentOffsetY;
+  const bottomSheetInternal = onLayout(animatedScrollableContentOffsetY[3]).useBottomSheetInternal();
+  animatedScrollableContentOffsetY = bottomSheetInternal.animatedScrollableContentOffsetY;
+  animatedScrollableType = bottomSheetInternal.animatedScrollableType;
+  const enableDynamicSizing = bottomSheetInternal.enableDynamicSizing;
+  const animatedContentHeight = bottomSheetInternal.animatedContentHeight;
+  const obj = onLayout(animatedScrollableContentOffsetY[3]);
+  const bottomSheetContentContainerStyle = onLayout(animatedScrollableContentOffsetY[3]).useBottomSheetContentContainerStyle(flag, style);
+  items = [bottomSheetContentContainerStyle];
+  const items1 = [animatedScrollableContentOffsetY, animatedScrollableType];
+  const obj2 = onLayout(animatedScrollableContentOffsetY[3]);
+  const items2 = [onLayout, animatedContentHeight, enableDynamicSizing];
+  const tmp4 = animatedContentHeight(() => {
+    items = [bottomSheetContentContainerStyle, _mod7276.styles.container];
+    return items;
   }, items);
-  const obj3 = { children: null };
-  const obj4 = {};
+  const tmp5 = enableDynamicSizing(() => {
+    animatedScrollableContentOffsetY.value = 0;
+    animatedScrollableType.value = value2.SCROLLABLE_TYPE.VIEW;
+  }, items1);
+  focusHook(tmp5);
+  const obj3 = {};
   const merged1 = Object.assign(merged);
-  obj4.direction = obj.useLocale().direction;
-  obj4.state = state;
-  obj4.describe = describe;
-  obj4.descriptors = descriptors;
-  obj4.navigation = navigation;
-  obj3.children = jsx(state(navigation[3]).StackView, {});
-  return <NavigationContent>{null}</NavigationContent>;
-}
-const jsx = fn(21).jsx;
-const Link = fn(1505);
+  obj3.onLayout = enableDynamicSizing((nativeEvent) => {
+    if (enableDynamicSizing) {
+      const result = animatedContentHeight.set(nativeEvent.nativeEvent.layout.height);
+    }
+    if (onLayout) {
+      tmp3(nativeEvent);
+    }
+  }, items2);
+  obj3.style = tmp4;
+  obj3.children = children;
+  return <bottomSheetContentContainerStyle />;
+});
+memoResult.displayName = "BottomSheetView";
 
-export function createStackNavigator(arg0) {
-  return Link2.createNavigatorFactory(StackNavigator)(arg0);
-}
-export const createStackScreen = Link.createScreenFactory();
+export default memoResult;

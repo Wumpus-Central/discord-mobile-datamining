@@ -1,25 +1,80 @@
 // === Module 6979: ? ===
 
 // Module 6979
-import _mod19 from "module_19" /* 19 */;
-import _modDef6962 from "module_6962" /* 6962 */;
-import _mod6974 from "module_6974" /* 6974 */;
+import _mod6980 from "module_6980" /* 6980 */;
+import noop from "module_19" /* 19 */;
 
-_mod19.useCallback;
+const require = globalThis.__r;
 
-export function useViewRefHandler(current, detectorUpdater) {
-  const previousViewTag = current;
-  items = [current, detectorUpdater];
-  return useCallback((viewRef) => {
-    if (null !== viewRef) {
-      previousViewTag.viewRef = viewRef;
-      if (-1 === previousViewTag.previousViewTag) {
-        const tmp4 = _modDef6962;
-        previousViewTag.previousViewTag = tmp4(_mod6974.resolveHostInstance(previousViewTag.viewRef));
-      }
-      if (!previousViewTag.firstRender) {
-        detectorUpdater(true);
-      }
+({ useCallback: c2, useRef: c3 } = noop);
+
+export () => {
+  const tmp = closure_3(null);
+  _require = tmp;
+  dependencyMap = closure_3(null);
+  const sharedValue = require("module_1658").useSharedValue(require("value2").SCROLLABLE_TYPE.UNDETERMINED);
+  let obj = require("module_1658");
+  const sharedValue1 = require("module_1658").useSharedValue(0);
+  const obj2 = require("module_1658");
+  const sharedValue2 = require("module_1658").useSharedValue(require("value2").SCROLLABLE_STATE.UNDETERMINED);
+  const obj3 = require("module_1658");
+  const sharedValue3 = require("module_1658").useSharedValue(false);
+  const obj4 = require("module_1658");
+  const tmp6 = closure_2((id) => {
+    const current = ref.current;
+    id = undefined;
+    if (current != null) {
+      id = current.id;
     }
-  }, items);
+    if (id == null) {
+      id = null;
+    }
+    if (id !== id.id) {
+      if (ref.current) {
+        closure_1.current = ref.current;
+      }
+      ref.current = id;
+    }
+  }, []);
+  return {
+    scrollableRef: tmp,
+    animatedScrollableType: sharedValue,
+    animatedScrollableContentOffsetY: sharedValue1,
+    animatedScrollableOverrideState: sharedValue2,
+    isScrollableRefreshable: sharedValue3,
+    setScrollableRef: closure_2((id) => {
+      const current = ref.current;
+      id = undefined;
+      if (current != null) {
+        id = current.id;
+      }
+      if (id == null) {
+        id = null;
+      }
+      if (id !== id.id) {
+        if (ref.current) {
+          closure_1.current = ref.current;
+        }
+        ref.current = id;
+      }
+    }, []),
+    removeScrollableRef: closure_2((current) => {
+      try {
+        const findNodeHandleResult = _mod6980.findNodeHandle(current.current);
+        current = ref.current;
+        let id;
+        if (current != null) {
+          id = current.id;
+        }
+        if (id == null) {
+          id = null;
+        }
+        if (findNodeHandleResult === id) {
+          ref.current = ref2.current;
+        }
+      } catch (err) {
+        return tmp;
+      }
+    }, [])
+  };
 }

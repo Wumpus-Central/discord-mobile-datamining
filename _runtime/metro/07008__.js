@@ -1,13 +1,13 @@
 // === Module 7008: ? ===
 
 // Module 7008
-import noop from "module_19" /* 19 */;
+import _mod17 from "module_17" /* 17 */;
+import _mod19 from "module_19" /* 19 */;
+import _modDef7009 from "module_7009" /* 7009 */;
 
-const use = noop.use;
-const context = noop.createContext(null);
+const use = _mod19.use;
+const Platform = _mod17.Platform;
 
-export const InterceptingDetectorMode = { DEFAULT: 0, [0]: "DEFAULT", ANIMATED: 1, [1]: "ANIMATED", REANIMATED: 2, [2]: "REANIMATED" };
-export const InterceptingDetectorContext = context;
-export function useInterceptingDetectorContext() {
-  return use(context);
+export function useEnsureGestureHandlerRootView() {
+  use(_modDef7009);
 }

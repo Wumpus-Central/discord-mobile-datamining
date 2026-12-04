@@ -1,30 +1,5 @@
 // === Module 5261: ? ===
 
 // Module 5261
-import c from "c" /* 5246 */;
-import _mod5259 from "module_5259" /* 5259 */;
-import _slicedToArray from "module_32" /* 32 */;
 
-require = arg1;
-function getStringProperty(stringProperty, arg1) {
-  return stringProperty.stringProperty(arg1);
-}
-
-export function useRiveString(LVL, instance) {
-  const cResult = c.c(4);
-  [tmp3, tmp4, tmp5] = _mod5259.useRiveProperty(instance, LVL, getStringProperty);
-  if (cResult[0] === tmp5) {
-    if (cResult[1] === tmp4) {
-      if (cResult[2] === tmp3) {
-        let tmp6 = cResult[3];
-      }
-      return tmp6;
-    }
-  }
-  const obj3 = { value: tmp3, setValue: tmp4, error: tmp5 };
-  cResult[0] = tmp5;
-  cResult[1] = tmp4;
-  cResult[2] = tmp3;
-  cResult[3] = obj3;
-  tmp6 = obj3;
-}
+export default "SECRET_DO_NOT_PASS_THIS_OR_YOU_WILL_BE_FIRED";

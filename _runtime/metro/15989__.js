@@ -1,7 +1,10 @@
 // === Module 15989: ? ===
 
 // Module 15989
-import _mod15990 from "module_15990" /* 15990 */;
+const require = globalThis.__r;
 
+const require = arg1;
+const dependencyMap = arg6;
 
-export default (arg0) => _mod15990(arg0.length);
+export const shouldPolyfill = require("module_15990").shouldPolyfill;
+export const supportedValuesOf = require("supportedValuesOf").supportedValuesOf;

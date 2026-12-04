@@ -1,7 +1,7 @@
 // === Module 4643: ? ===
 
 // Module 4643
-import registerAsset from "module_1118" /* 1118 */;
+import registerAsset from "module_1119" /* 1119 */;
 
 
-export default registerAsset.registerAsset({ __packager_asset: true, httpServerLocation: "/assets/modules/emojis/default_emojis", scales: [1], hash: "42fa967858ccf5cd0fc49ce9badfefd4", name: "DefaultEmojis.compiled.messages", type: "jsona" });
+export default registerAsset.registerAsset({ __packager_asset: true, httpServerLocation: "/assets/.cache/intl/bW9kdWxlcy9lbW9qaXMvZGVmYXVsdF9lbW9qaXM=", scales: [1], hash: "b04c6a7723c101a5f8f87ce6d6a4d813", name: "lt.messages.b04c6a7723c101a5f8f87ce6d6a4d813.compiled.messages", type: "jsona" });

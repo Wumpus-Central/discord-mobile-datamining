@@ -1,7 +1,19 @@
 // === Module 5135: ? ===
 
 // Module 5135
-import registerAsset from "module_1118" /* 1118 */;
+import noop from "module_19" /* 19 */;
 
 
-export default registerAsset.registerAsset({ __packager_asset: true, httpServerLocation: "/assets/images/burst_reactions/mobile", scales: [1], hash: "bbb79ec99b60b3175960b9efa0cd6722", name: "SuperReactions_Mobile_Crystal_v1", type: "lottiejson" });
+export function useShallow(arg0) {
+  closure_0 = arg0;
+  noop.useRef(undefined);
+  return (arg0) => {
+    let current = closure_0(arg0);
+    if (obj.shallow(ref.current, current)) {
+      current = ref.current;
+    } else {
+      ref.current = current;
+    }
+    return current;
+  };
+}

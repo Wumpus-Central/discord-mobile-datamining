@@ -1,7 +1,17 @@
 // === Module 10376: ? ===
 
 // Module 10376
-import registerAsset from "module_1118" /* 1118 */;
+import _mod19 from "module_19" /* 19 */;
 
+const useEffect = _mod19.useEffect;
 
-export default registerAsset.registerAsset({ __packager_asset: true, httpServerLocation: "/assets/../discord_common/js/shared/animations/app/gifts/seasonal/coffee", scales: [1], hash: "a1bebf37af244b24d59004fe7e027651", name: "coffee-loop", type: "lottiejson" });
+export (arg0, options) => {
+  closure_0 = arg0;
+  const enabled = options.enabled;
+  items = [enabled, arg0];
+  useEffect(() => {
+    if (undefined !== enabled) {
+      closure_0.enabled(tmp);
+    }
+  }, items);
+}

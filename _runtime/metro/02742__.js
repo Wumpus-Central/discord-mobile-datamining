@@ -1,7 +1,7 @@
 // === Module 2742: ? ===
 
 // Module 2742
-import registerAsset from "module_1118" /* 1118 */;
+import registerAsset from "module_1119" /* 1119 */;
 
 
-export default registerAsset.registerAsset({ __packager_asset: true, httpServerLocation: "/assets/modules/waterwheels", scales: [1], hash: "1e272d0ffa26aa89089fb4214e1b1e4d", name: "Waterwheels.compiled.messages", type: "jsona" });
+export default registerAsset.registerAsset({ __packager_asset: true, httpServerLocation: "/assets/.cache/intl/bW9kdWxlcy93YXRlcndoZWVscw==", scales: [1], hash: "d2599e999e1377476074b6d59b6c754c", name: "zh-TW.messages.d2599e999e1377476074b6d59b6c754c.compiled.messages", type: "jsona" });

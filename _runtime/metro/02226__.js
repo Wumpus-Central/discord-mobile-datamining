@@ -1,7 +1,7 @@
 // === Module 2226: ? ===
 
 // Module 2226
-import registerAsset from "module_1118" /* 1118 */;
+import registerAsset from "module_1119" /* 1119 */;
 
 
-export default registerAsset.registerAsset({ __packager_asset: true, httpServerLocation: "/assets/modules/stream_drawing/web", scales: [1], hash: "16eab52720ce912cf912515c66e56cba", name: "StreamDrawing.compiled.messages", type: "jsona" });
+export default registerAsset.registerAsset({ __packager_asset: true, httpServerLocation: "/assets/.cache/intl/bW9kdWxlcy9zdHJlYW1fZHJhd2luZy93ZWI=", scales: [1], hash: "ce38c20614638527264851f20b0ac805", name: "zh-TW.messages.ce38c20614638527264851f20b0ac805.compiled.messages", type: "jsona" });

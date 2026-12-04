@@ -1,7 +1,7 @@
 // === Module 4225: ? ===
 
 // Module 4225
-import registerAsset from "module_1118" /* 1118 */;
+import registerAsset from "module_1119" /* 1119 */;
 
 
-export default registerAsset.registerAsset({ __packager_asset: true, httpServerLocation: "/assets/modules/slayer_storefront/intl", scales: [1], hash: "10960215f0e34be09c00b9747b613992", name: "BlackFridayGameExitPromo.compiled.messages", type: "jsona" });
+export default registerAsset.registerAsset({ __packager_asset: true, httpServerLocation: "/assets/.cache/intl/bW9kdWxlcy9zbGF5ZXJfc3RvcmVmcm9udC9pbnRs", scales: [1], hash: "7c10df9445487eeb3fb02bb090d849b1", name: "lt.messages.7c10df9445487eeb3fb02bb090d849b1.compiled.messages", type: "jsona" });

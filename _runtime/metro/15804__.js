@@ -1,7 +1,7 @@
 // === Module 15804: ? ===
 
 // Module 15804
-import registerAsset from "module_1118" /* 1118 */;
+import _mod15797 from "module_15797" /* 15797 */;
 
 
-export default registerAsset.registerAsset({ __packager_asset: true, httpServerLocation: "/assets/images/native/status", width: 16, height: 16, scales: [2, 3], hash: "12a800ef241b26f28e2697e2835bd1ab", name: "StatusStreaming", type: "png" });
+export default (arg0, arg1, arg2) => _mod15797(arg0, arg1, arg2) < 0;

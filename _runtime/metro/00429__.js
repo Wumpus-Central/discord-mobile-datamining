@@ -302,7 +302,7 @@ let items = [
       obj3.accessibilityElementsHidden = accessibilityElementsHidden;
       items = [self.props.style, { opacity: self.state.anim }];
       obj3.style = items;
-      let nativeID = self.props.id;
+      nativeID = self.props.id;
       if (nativeID == null) {
         nativeID = self.props.nativeID;
       }

@@ -1,7 +1,7 @@
 // === Module 4867: ? ===
 
 // Module 4867
-import registerAsset from "module_1118" /* 1118 */;
+import registerAsset from "module_1119" /* 1119 */;
 
 
-export default registerAsset.registerAsset({ __packager_asset: true, httpServerLocation: "/assets/modules/user_settings/phoenix_launch", scales: [1], hash: "2f0b740d025d50faae5da4a6e14678ea", name: "PhoenixSettings.compiled.messages", type: "jsona" });
+export default registerAsset.registerAsset({ __packager_asset: true, httpServerLocation: "/assets/.cache/intl/bW9kdWxlcy91c2VyX3NldHRpbmdzL3Bob2VuaXhfbGF1bmNo", scales: [1], hash: "702cae71e43d1007008f9e6fcbb52209", name: "lt.messages.702cae71e43d1007008f9e6fcbb52209.compiled.messages", type: "jsona" });

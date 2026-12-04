@@ -307,7 +307,7 @@ let items = [
           obj3.hasTVPreferredFocus = self.props.hasTVPreferredFocus;
           obj3.hitSlop = self.props.hitSlop;
           obj3.focusable = false !== self.props.focusable && undefined !== self.props.onPress && !self.props.disabled;
-          let nativeID = self.props.id;
+          nativeID = self.props.id;
           if (nativeID == null) {
             nativeID = self.props.nativeID;
           }

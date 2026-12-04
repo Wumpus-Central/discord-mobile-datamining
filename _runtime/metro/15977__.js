@@ -1,17 +1,49 @@
 // === Module 15977: ? ===
 
 // Module 15977
-import _mod15946 from "module_15946" /* 15946 */;
-import element from "element" /* 15978 */;
-import getOwnPropertyDescriptor from "module_15945" /* 15945 */;
+import emitUnicodeLanguageId from "emitUnicodeLanguageId" /* 15978 */;
+import compareKV from "compareKV" /* 15979 */;
+import likelySubtags from "likelySubtags" /* 15982 */;
+import _mod15983 from "module_15983" /* 15983 */;
+import e_mod from "e" /* 1160 */;
 
-let tmp2 = !getOwnPropertyDescriptor;
-if (!getOwnPropertyDescriptor) {
-  tmp2 = !_mod15946(() => 7 !== Object.defineProperty(element("div"), "a", {
-    get() {
-      return 7;
+const require = globalThis.__r;
+
+let e = e_mod;
+e.__exportStar(emitUnicodeLanguageId, exports);
+let e = e_mod;
+e.__exportStar(_mod15983, exports);
+let e = e_mod;
+e.__exportStar(likelySubtags, exports);
+
+export function getCanonicalLocales(items) {
+  if (undefined === items) {
+    items = [];
+  } else {
+    let arr3 = items;
+    if (typeof items === "string") {
+      const items1 = [items];
+      arr3 = items1;
     }
-  }).a);
+    const items2 = [];
+    let num3 = 0;
+    items = items2;
+    if (0 < arr3.length) {
+      do {
+        let emitUnicodeLocaleIdResult = emitUnicodeLanguageId.emitUnicodeLocaleId(compareKV.CanonicalizeUnicodeLocaleId(require("module_15981").parseUnicodeLocaleId(arr3[num3])));
+        if (items2.indexOf(emitUnicodeLocaleIdResult) < 0) {
+          let arr = items2.push(emitUnicodeLocaleIdResult);
+        }
+        num3 = num3 + 1;
+        items = items2;
+      } while (num3 < arr3.length);
+    }
+  }
+  return items;
 }
-
-export default tmp2;
+export const isStructurallyValidLanguageTag = require("module_15981").isStructurallyValidLanguageTag;
+export const isUnicodeLanguageSubtag = require("module_15981").isUnicodeLanguageSubtag;
+export const isUnicodeRegionSubtag = require("module_15981").isUnicodeRegionSubtag;
+export const isUnicodeScriptSubtag = require("module_15981").isUnicodeScriptSubtag;
+export const parseUnicodeLanguageId = require("module_15981").parseUnicodeLanguageId;
+export const parseUnicodeLocaleId = require("module_15981").parseUnicodeLocaleId;

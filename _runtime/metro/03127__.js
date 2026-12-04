@@ -1,7 +1,7 @@
 // === Module 3127: ? ===
 
 // Module 3127
-import registerAsset from "module_1118" /* 1118 */;
+import registerAsset from "module_1119" /* 1119 */;
 
 
-export default registerAsset.registerAsset({ __packager_asset: true, httpServerLocation: "/assets/modules/overlay/web/v3", scales: [1], hash: "4a8cbd41ebc1637b2c2862ff5b040034", name: "OverlayWidgets.compiled.messages", type: "jsona" });
+export default registerAsset.registerAsset({ __packager_asset: true, httpServerLocation: "/assets/.cache/intl/bW9kdWxlcy9vdmVybGF5L3dlYi92Mw==", scales: [1], hash: "d5f00b99a41aff3c2814992f6c6b9bbd", name: "no.messages.d5f00b99a41aff3c2814992f6c6b9bbd.compiled.messages", type: "jsona" });

@@ -1,14 +1,25 @@
 // === Module 7044: ? ===
 
 // Module 7044
-import ComposedGestureName from "ComposedGestureName" /* 6988 */;
-import _mod7042 from "module_7042" /* 7042 */;
+import _mod19 from "module_19" /* 19 */;
+import _modDef7027 from "module_7027" /* 7027 */;
+import _mod7039 from "module_7039" /* 7039 */;
 
-require = arg1;
-const dependencyMap = arg6;
+_mod19.useCallback;
 
-export function useSimultaneousGestures() {
-  items = [...arguments];
-  const items1 = [ComposedGestureName.ComposedGestureName.Simultaneous, ...items];
-  return _mod7042.useComposedGesture.apply(items1);
+export function useViewRefHandler(current, detectorUpdater) {
+  const previousViewTag = current;
+  items = [current, detectorUpdater];
+  return useCallback((viewRef) => {
+    if (null !== viewRef) {
+      previousViewTag.viewRef = viewRef;
+      if (-1 === previousViewTag.previousViewTag) {
+        const tmp4 = _modDef7027;
+        previousViewTag.previousViewTag = tmp4(_mod7039.resolveHostInstance(previousViewTag.viewRef));
+      }
+      if (!previousViewTag.firstRender) {
+        detectorUpdater(true);
+      }
+    }
+  }, items);
 }

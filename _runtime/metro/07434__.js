@@ -1,7 +1,7 @@
 // === Module 7434: ? ===
 
 // Module 7434
-import registerAsset from "module_1118" /* 1118 */;
+import registerAsset from "module_1119" /* 1119 */;
 
 
-export default registerAsset.registerAsset({ __packager_asset: true, httpServerLocation: "/assets/images/platforms", width: 255, height: 255, scales: [1], hash: "e618f82890b6b33b5975b62fe527e027", name: "img_account_sync_spotify_white", type: "png" });
+export default registerAsset.registerAsset({ __packager_asset: true, httpServerLocation: "/assets/modules/guild_onboarding/native/animations", scales: [1], hash: "a2c13af4842f96250b032b9ee6a721c3", name: "landing", type: "lottiejson" });

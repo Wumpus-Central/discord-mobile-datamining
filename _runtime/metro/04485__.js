@@ -1,7 +1,7 @@
 // === Module 4485: ? ===
 
 // Module 4485
-import registerAsset from "module_1118" /* 1118 */;
+import registerAsset from "module_1119" /* 1119 */;
 
 
-export default registerAsset.registerAsset({ __packager_asset: true, httpServerLocation: "/assets/modules/voice_channel_apps", scales: [1], hash: "ca7c02c6161e21c214b1c1c8fec19b73", name: "VoiceChannelApps.compiled.messages", type: "jsona" });
+export default registerAsset.registerAsset({ __packager_asset: true, httpServerLocation: "/assets/.cache/intl/bW9kdWxlcw==", scales: [1], hash: "18e87a468718a51514ac8a01ecd6907b", name: "lt.messages.18e87a468718a51514ac8a01ecd6907b.compiled.messages", type: "jsona" });

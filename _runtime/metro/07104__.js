@@ -1,9 +1,13 @@
 // === Module 7104: ? ===
 
 // Module 7104
-import BottomSheetFooter from "BottomSheetFooter" /* 7105 */;
-import BottomSheetFooterContainer from "BottomSheetFooterContainer" /* 7107 */;
+const require = globalThis.__r;
 
-
-export const BottomSheetFooter = BottomSheetFooter.BottomSheetFooter;
-export const BottomSheetFooterContainer = BottomSheetFooterContainer.BottomSheetFooterContainer;
+for (const key10013 in require("module_7105")) {
+  arg5[key10013] = require("module_7105")[key10013];
+  continue;
+}
+for (const key10017 in require("transformTapProps")) {
+  arg5[key10017] = require("transformTapProps")[key10017];
+  continue;
+}

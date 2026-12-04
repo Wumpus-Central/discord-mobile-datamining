@@ -129,7 +129,7 @@ const items = [
     key: "id",
     get() {
       const currentProps = ReadOnlyElement(136).getCurrentProps(this);
-      let nativeID = currentProps.id;
+      nativeID = currentProps.id;
       if (nativeID == null) {
         nativeID = currentProps.nativeID;
       }

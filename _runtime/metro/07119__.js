@@ -1,5 +1,7 @@
 // === Module 7119: ? ===
 
 // Module 7119
+import PressableDefault from "Pressable" /* 7120 */;
 
-export (arg0) => arg0
+
+export default PressableDefault;

@@ -1,26 +1,7 @@
 // === Module 4921: ? ===
 
 // Module 4921
-if (Intl.ListFormat) {
-  const _Intl = Intl;
-  if (typeof Intl.ListFormat.__addLocaleData === "function") {
-    const _Intl2 = Intl;
-    const obj2 = { data: null, locale: "nl" };
-    const obj3 = { conjunction: null, disjunction: null, unit: null };
-    const obj4 = { long: { end: "{0} en {1}", middle: "{0}, {1}", pair: "{0} en {1}", start: "{0}, {1}" }, narrow: { end: "{0}, {1}", middle: "{0}, {1}", pair: "{0}, {1}", start: "{0}, {1}" }, short: { end: "{0} & {1}", middle: "{0}, {1}", pair: "{0} & {1}", start: "{0}, {1}" } };
-    obj3.conjunction = obj4;
-    const obj5 = { long: { end: "{0} of {1}", middle: "{0}, {1}", pair: "{0} of {1}", start: "{0}, {1}" }, narrow: { end: "{0} of {1}", middle: "{0}, {1}", pair: "{0} of {1}", start: "{0}, {1}" }, short: { end: "{0} of {1}", middle: "{0}, {1}", pair: "{0} of {1}", start: "{0}, {1}" } };
-    obj3.disjunction = obj5;
-    const obj6 = { long: { end: "{0} en {1}", middle: "{0}, {1}", pair: "{0} en {1}", start: "{0}, {1}" }, narrow: { end: "{0}, {1}", middle: "{0}, {1}", pair: "{0}, {1}", start: "{0}, {1}" }, short: { end: "{0}, {1}", middle: "{0}, {1}", pair: "{0}, {1}", start: "{0}, {1}" } };
-    obj3.unit = obj6;
-    obj2.data = obj3;
-    ListFormat.__addLocaleData(obj2);
-  }
-}
-let prop = globalThis.__FORMATJS_LISTFORMAT_DATA__;
-if (!prop) {
-  prop = [];
-}
-globalThis.__FORMATJS_LISTFORMAT_DATA__ = prop;
-const obj = { data: { conjunction: { long: { end: "{0} en {1}", middle: "{0}, {1}", pair: "{0} en {1}", start: "{0}, {1}" }, narrow: { end: "{0}, {1}", middle: "{0}, {1}", pair: "{0}, {1}", start: "{0}, {1}" }, short: { end: "{0} & {1}", middle: "{0}, {1}", pair: "{0} & {1}", start: "{0}, {1}" } }, disjunction: { long: { end: "{0} of {1}", middle: "{0}, {1}", pair: "{0} of {1}", start: "{0}, {1}" }, narrow: { end: "{0} of {1}", middle: "{0}, {1}", pair: "{0} of {1}", start: "{0}, {1}" }, short: { end: "{0} of {1}", middle: "{0}, {1}", pair: "{0} of {1}", start: "{0}, {1}" } }, unit: { long: { end: "{0} en {1}", middle: "{0}, {1}", pair: "{0} en {1}", start: "{0}, {1}" }, narrow: { end: "{0}, {1}", middle: "{0}, {1}", pair: "{0}, {1}", start: "{0}, {1}" }, short: { end: "{0}, {1}", middle: "{0}, {1}", pair: "{0}, {1}", start: "{0}, {1}" } } }, locale: "nl" };
-prop.push(obj);
+import registerAsset from "module_1119" /* 1119 */;
+
+
+export default registerAsset.registerAsset({ __packager_asset: true, httpServerLocation: "/assets/.cache/intl/bW9kdWxlcw==", scales: [1], hash: "4a0b3fe0392f620102fab86b739afd76", name: "es-419.messages.4a0b3fe0392f620102fab86b739afd76.compiled.messages", type: "jsona" });

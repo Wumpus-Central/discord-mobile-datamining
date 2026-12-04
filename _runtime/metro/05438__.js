@@ -1,17 +1,30 @@
 // === Module 5438: ? ===
 
 // Module 5438
-import identity from "identity" /* 549 */;
-import _mod668 from "module_668" /* 668 */;
-import constant from "constant" /* 5439 */;
+import baseIteratee from "baseIteratee" /* 583 */;
+import _mod5439 from "module_5439" /* 5439 */;
+import baseFindIndex from "baseFindIndex" /* 5441 */;
 
-if (_mod668) {
-  let fn = (arg0, arg1) => {
-    const obj = { configurable: true, enumerable: false, value: constant(arg1), writable: true };
-    return _mod668(arg0, "toString", obj);
-  };
-} else {
-  fn = identity;
-}
 
-export default fn;
+export default function findLastIndex(arg0, arg1, arg2) {
+  let num = 0;
+  if (null != arg0) {
+    num = arg0.length;
+  }
+  if (num) {
+    const diff = num - 1;
+    if (undefined === arg2) {
+      return baseFindIndex(arg0, baseIteratee(arg1, 3), diff, true);
+    } else {
+      let sum = _mod5439(arg2);
+      if (arg2 < 0) {
+        sum = num + sum;
+        let tmp7 = max(sum, 0);
+      } else {
+        tmp7 = min(sum, num - 1);
+      }
+    }
+  } else {
+    return -1;
+  }
+};

@@ -1,7 +1,21 @@
 // === Module 10124: ? ===
 
 // Module 10124
-import registerAsset from "module_1118" /* 1118 */;
+const require = globalThis.__r;
 
-
-export default registerAsset.registerAsset({ __packager_asset: true, httpServerLocation: "/assets/images/native/premium/logos", width: 179, height: 32, scales: [2, 3], hash: "ed5b973480dda2a9e5ec5c3384729f7b", name: "img_logo_bundle_horizontal_black", type: "png" });
+for (const key10013 in require("RNIapAmazonModule")) {
+  arg5[key10013] = require("RNIapAmazonModule")[key10013];
+  continue;
+}
+for (const key10017 in require("module_10117")) {
+  arg5[key10017] = require("module_10117")[key10017];
+  continue;
+}
+for (const key10021 in require("module_10118")) {
+  arg5[key10021] = require("module_10118")[key10021];
+  continue;
+}
+for (const key10025 in require("module_10125")) {
+  arg5[key10025] = require("module_10125")[key10025];
+  continue;
+}

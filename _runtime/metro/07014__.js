@@ -1,81 +1,86 @@
 // === Module 7014: ? ===
 
 // Module 7014
-import handlerIDToTag from "handlerIDToTag" /* 6929 */;
-import transformIntoHandlerTags from "transformIntoHandlerTags" /* 6957 */;
-import NativeProxy2 from "NativeProxy" /* 6972 */;
-import resolveInternalConfigProps from "resolveInternalConfigProps" /* 6997 */;
-import noop from "module_19" /* 19 */;
+import jsxProd from "jsxProd" /* 21 */;
+import _modDef7027 from "module_7027" /* 7027 */;
+import _mod7039 from "module_7039" /* 7039 */;
+import attachHandlers from "attachHandlers" /* 7042 */;
+import noop_mod from "module_19" /* 19 */;
 
-const require = globalThis.__r;
+let noop = noop_mod;
+({ useEffect: c3, useMemo: closure_4, useRef: hasOwnProperty } = noop);
+let noop = noop_mod;
+const jsx = jsxProd.jsx;
 
-({ useEffect: c2, useMemo: c3 } = noop);
-
-export function useGesture(Fling, clonedAndRemappedConfig) {
-  _require = Fling;
-  dependencyMap = clonedAndRemappedConfig;
-  const tmp2 = jsEventHandler(() => type(config[1]).getNextHandlerTag(), []);
-  const handlerTag = tmp2;
-  if (clonedAndRemappedConfig.disableReanimated !== jsEventHandler(() => config.disableReanimated, [])) {
-    const _Error2 = Error;
-    const error = new Error(require("tagMessage").tagMessage("The \"disableReanimated\" property must not be changed after the handler is created."));
-    throw error;
-  } else {
-    const gestureCallbacks = require("module_7015").useGestureCallbacks(tmp2, clonedAndRemappedConfig);
-    jsEventHandler = gestureCallbacks.jsEventHandler;
-    const reanimatedEventHandler = gestureCallbacks.reanimatedEventHandler;
-    const animatedEventHandler = gestureCallbacks.animatedEventHandler;
-    if (clonedAndRemappedConfig.shouldUseReanimatedDetector) {
-      if (!reanimatedEventHandler) {
-        const _Error = Error;
-        const error1 = new Error(require("tagMessage").tagMessage("Failed to create reanimated event handlers."));
-        throw error1;
-      }
-    }
-    items = [tmp2, , , ];
-    ({ simultaneousWith: arr[1], requireToFail: arr[2], block: arr[3] } = clonedAndRemappedConfig);
-    const tmpResult = tmp(() => resolveInternalConfigProps.prepareRelations({ simultaneousWith: config.simultaneousWith, requireToFail: config.requireToFail, block: config.block }, closure_2), items);
-    const gestureRelations = tmpResult;
-    const items1 = [tmp2, Fling, clonedAndRemappedConfig, jsEventHandler, reanimatedEventHandler, animatedEventHandler, tmpResult];
-    const tmpResult2 = tmp(() => {
-      const obj = { handlerTag, type, config, detectorCallbacks: { jsEventHandler, animatedEventHandler, reanimatedEventHandler }, gestureRelations };
-      Object.defineProperties(obj, { type: { enumerable: false }, config: { enumerable: false }, detectorCallbacks: { enumerable: false }, gestureRelations: { enumerable: false } });
-      return obj;
-    }, items1);
-    closure_7 = tmpResult2;
-    const items2 = [Fling, tmp2];
-    handlerTag(() => {
-      let NativeProxy = NativeProxy2.NativeProxy;
-      NativeProxy.createGestureHandler(closure_0, closure_2, {});
-      let result = transformIntoHandlerTags.scheduleFlushOperations();
-      return () => {
-        const NativeProxy = closure_0(6972).NativeProxy;
-        NativeProxy.dropGestureHandler(handlerTag);
-        const result = closure_0(6957).scheduleFlushOperations();
-      };
-    }, items2);
-    const items3 = [tmp2, clonedAndRemappedConfig, Fling, tmpResult2];
-    handlerTag(() => {
-      const result = type(config[4]).prepareConfigForNativeSide(c0, config);
-      const NativeProxy = type(config[5]).NativeProxy;
-      const result1 = NativeProxy.setGestureHandlerConfig(closure_2, result);
-      c0 = false;
-      let obj = type(config[4]);
-      const result2 = type(config[6]).scheduleOperationToBeFlushed(() => {
-        if (!c0) {
-          resolveInternalConfigProps.bindSharedValues(closure_1, closure_2);
+export (gesture) => {
+  if (gesture.gesture) {
+    gesture = gesture.gesture;
+    (function propagateDetectorConfig(gesture, gesture) {
+      items = ["userSelect", "enableContextMenu", "touchAction"];
+      for (const item10008 of items) {
+        let tmp2 = arg0[item10008];
+        if (undefined !== tmp2) {
+          let toGestureArrayResult = arg1.toGestureArray();
+          for (const item10018 of toGestureArrayResult) {
+            item10018.config[tmp] = tmp3;
+            continue;
+          }
         }
-      });
-      const obj2 = type(config[6]);
-      const result3 = type(config[6]).scheduleFlushOperations();
-      const obj3 = type(config[6]);
-      type(config[7]).registerGesture(closure_2, closure_7);
+        continue;
+      }
+    })(gesture, gesture);
+    items = [gesture];
+    let gesturesToAttach = current2(() => gesture.toGestureArray(), items);
+    const someResult = gesturesToAttach.some((shouldUseReanimated) => shouldUseReanimated.shouldUseReanimated);
+    webEventHandlers = gesture(webEventHandlers[2]).useWebEventHandlers();
+    const current = detectorUpdater({ firstRender: true, viewRef: null, previousViewTag: -1, forceRebuildReanimatedEvent: false }).current;
+    const obj3 = { attachedGestures: [], animatedEventHandler: null, animatedHandlers: null, shouldUseReanimated: someResult, isMounted: false, hasExternalRelations: true };
+    current2 = noop.useRef(obj3).current;
+    const obj4 = gesture(webEventHandlers[3]);
+    detectorUpdater = obj4.useDetectorUpdater(current, current2, gesturesToAttach, gesture, webEventHandlers);
+    const obj2 = gesture(webEventHandlers[2]);
+    const viewRefHandler = gesture(webEventHandlers[4]).useViewRefHandler(current, detectorUpdater);
+    let needsToReattachResult = current.firstRender || current.forceRebuildReanimatedEvent;
+    if (!needsToReattachResult) {
+      needsToReattachResult = tmp9(tmp10[5]).needsToReattach(current2, gesturesToAttach);
+      const tmp9Result = tmp9(tmp10[5]);
+    }
+    current.forceRebuildReanimatedEvent = false;
+    const obj5 = gesture(webEventHandlers[4]);
+    const animatedGesture = gesture(webEventHandlers[6]).useAnimatedGesture(current2, needsToReattachResult);
+    const tmp9Result5 = gesture(webEventHandlers[6]);
+    const isomorphicLayoutEffect = gesture(webEventHandlers[7]).useIsomorphicLayoutEffect(() => {
+      gesturesToAttach = _mod7039;
+      current2.isMounted = true;
+      const tmpResult = _modDef7027(gesturesToAttach.resolveHostInstance(current.viewRef));
+      attachHandlers.attachHandlers({ preparedGesture: current2, gestureConfig: gesture, gesturesToAttach, webEventHandlersRef: webEventHandlers, viewTag: tmpResult });
       return () => {
-        c0 = true;
-        resolveInternalConfigProps.unbindSharedValues(closure_1, closure_2);
-        handlerIDToTag.unregisterGesture(closure_2);
+        current2.isMounted = false;
+        gesture(webEventHandlers[11]).dropHandlers(current2);
       };
-    }, items3);
-    return tmpResult2;
+    }, []);
+    const items1 = [gesture];
+    current(() => {
+      if (current.firstRender) {
+        tmp.firstRender = false;
+      } else {
+        detectorUpdater();
+      }
+    }, items1);
+    const tmp9Result6 = gesture(webEventHandlers[7]);
+    const mountReactions = gesture(webEventHandlers[12]).useMountReactions(detectorUpdater, current2);
+    const tmp9Result8 = gesture(webEventHandlers[13]);
+    if (someResult) {
+      const obj6 = { ref: viewRefHandler, onGestureHandlerEvent: current2.animatedEventHandler, children: gesture.children };
+      let tmp28Result = <tmp9Result8.AnimatedWrap ref={viewRefHandler} onGestureHandlerEvent={current2.animatedEventHandler}>{gesture.children}</tmp9Result8.AnimatedWrap>;
+    } else {
+      const obj7 = { ref: viewRefHandler, children: gesture.children };
+      tmp28Result = <tmp9Result8.Wrap ref={viewRefHandler}>{gesture.children}</tmp9Result8.Wrap>;
+    }
+    return tmp28Result;
+  } else {
+    const _Error = Error;
+    const error = new Error("GestureDetector must have a gesture prop provided.");
+    throw error;
   }
 }

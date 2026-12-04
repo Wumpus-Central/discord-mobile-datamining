@@ -2,4 +2,4 @@
 
 // Module 1314
 
-export default Error;
+export default Function.prototype.apply;

@@ -1,44 +1,28 @@
 // === Module 5260: ? ===
 
 // Module 5260
-import noop from "module_19" /* 19 */;
+function emptyFunction() {
 
-({ useRef: closure_0, useEffect: closure_1 } = noop);
-let deps = Symbol("UNINITIALIZED");
+}
+function emptyFunctionWithReset() {
 
-export function useDisposableMemo(fn2, _temp, items, current2) {
-  const obj = { value: "isArray", deps, pendingDisposal: null };
-  const tmp2 = React(obj);
-  closure_0 = tmp2;
-  const obj2 = React(_temp);
-  obj2.current = _temp;
-  const tmp3 = React(current2);
-  deps = tmp3;
-  tmp3.current = current2;
-  if (tmp2.current.deps === deps) {
-    if (tmp2.current.deps !== deps) {
-      if (tmp3.current) {
-        tmp3.current.current = undefined;
-      }
-      try {
-        obj2.current(tmp2.current.value);
-      } catch (err) {
-      }
-    }
-    const obj3 = { value: fn2(), deps: items, pendingDisposal: null };
-    tmp2.current = obj3;
-    if (tmp3.current) {
-      tmp3.current.current = tmp2.current.value;
+}
+emptyFunctionWithReset.resetWarningCache = emptyFunction;
+
+export default () => {
+  function shim(arg0, arg1, arg2, arg3, arg4, arg5) {
+    if (arg5 !== shim(dependencyMap[0])) {
+      const _Error = Error;
+      const error = new Error("Calling PropTypes validators directly is not supported by the `prop-types` package. Use PropTypes.checkPropTypes() to call them. Read more at http://fb.me/use-check-prop-types");
+      error.name = "Invariant Violation";
+      throw error;
     }
   }
-  duration(() => () => {
-    if (ref3.current) {
-      ref3.current.current = undefined;
-    }
-    try {
-      ref2.current(ref.current.value);
-    } catch (err) {
-    }
-  }, []);
-  return tmp2.current.value;
-}
+  function getShim() {
+    return shim;
+  }
+  shim.isRequired = shim;
+  const obj = { array: shim, bool: shim, func: shim, number: shim, object: shim, string: shim, symbol: shim, any: shim, arrayOf: getShim, element: shim, elementType: shim, instanceOf: getShim, node: shim, objectOf: getShim, oneOf: getShim, oneOfType: getShim, shape: getShim, exact: getShim, checkPropTypes: emptyFunctionWithReset, resetWarningCache: emptyFunction };
+  obj.PropTypes = obj;
+  return obj;
+};

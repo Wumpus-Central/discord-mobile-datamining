@@ -1,7 +1,7 @@
 // === Module 11870: ? ===
 
 // Module 11870
-import registerAsset from "module_1118" /* 1118 */;
+import registerAsset from "module_1119" /* 1119 */;
 
 
-export default registerAsset.registerAsset({ __packager_asset: true, httpServerLocation: "/assets/design/components/Icon/native/redesign/generated/images", width: 24, height: 24, scales: [2, 3], hash: "21db92a27b93246affffebffc643fa50", name: "RobotIcon", type: "png" });
+export default registerAsset.registerAsset({ __packager_asset: true, httpServerLocation: "/assets/images/native/stream_feedback/light-theme-desaturated", width: 64, height: 64, scales: [2, 3], hash: "69e9e79e44fff2fca6c7a210e9bf5b9f", name: "feedback-modal-neutral-desaturated", type: "png" });

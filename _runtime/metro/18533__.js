@@ -1,17 +1,17 @@
 // === Module 18533: ? ===
 
 // Module 18533
-import module_18525_mod from "module_18525" /* 18525 */;
-import requiredArgs_mod from "requiredArgs" /* 18311 */;
+import _typeof_mod from "module_18374" /* 18374 */;
+import requiredArgs_mod from "requiredArgs" /* 18375 */;
 
-let module_18525 = module_18525_mod;
-if (!module_18525) {
-  const obj = { default: module_18525 };
+let _typeof = _typeof_mod;
+if (!_typeof) {
+  const obj = { default: _typeof };
   let tmp3 = obj;
 } else {
-  tmp3 = module_18525;
+  tmp3 = _typeof;
 }
-module_18525 = tmp3;
+_typeof = tmp3;
 let requiredArgs = requiredArgs_mod;
 if (!requiredArgs) {
   const obj2 = { default: requiredArgs };
@@ -21,8 +21,10 @@ if (!requiredArgs) {
 }
 requiredArgs = tmp5;
 
-export default function isThisMinute(arg0) {
-  requiredArgs.default(1, arguments);
-  return module_18525.default(Date.now(), arg0);
+export default function isAfter(arg0, arg1) {
+  requiredArgs.default(2, arguments);
+  const defaultResult1 = _typeof.default(arg0);
+  const time = defaultResult1.getTime();
+  return time > _typeof.default(arg1).getTime();
 };
 export default exports.default;

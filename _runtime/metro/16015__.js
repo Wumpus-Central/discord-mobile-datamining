@@ -2,8 +2,7 @@
 
 // Module 16015
 import _mod16016 from "module_16016" /* 16016 */;
-import _mod16023 from "module_16023" /* 16023 */;
+import _mod16020 from "module_16020" /* 16020 */;
 
 
-export const URL = _mod16016;
-export const URLSearchParams = _mod16023;
+export default (arg0) => _mod16016(_mod16020(arg0));

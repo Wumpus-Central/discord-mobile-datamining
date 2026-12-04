@@ -1,9 +1,7 @@
 // === Module 8056: ? ===
 
 // Module 8056
-import module_65 from "module_65" /* 65 */;
+import registerAsset from "module_1119" /* 1119 */;
 
-const __INTERNAL_VIEW_CONFIG = { uiViewClassName: "RNSVGFeGaussianBlur", validAttributes: { x: true, y: true, width: true, height: true, result: true, in1: true, stdDeviationX: true, stdDeviationY: true, edgeMode: true } };
 
-export default module_65.get("RNSVGFeGaussianBlur", () => obj);
-export { __INTERNAL_VIEW_CONFIG };
+export default registerAsset.registerAsset({ __packager_asset: true, httpServerLocation: "/assets/design/components/Icon/native/redesign/generated/images", width: 24, height: 24, scales: [2, 3], hash: "a568e12daf3f479ad26c9db6582fe1a2", name: "CreditCardIcon", type: "png" });

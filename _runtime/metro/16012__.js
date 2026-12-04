@@ -1,5 +1,31 @@
 // === Module 16012: ? ===
 
 // Module 16012
+import _mod16013 from "module_16013" /* 16013 */;
+import _mod16015 from "module_16015" /* 16015 */;
+import text from "text" /* 16022 */;
+import _mod16033 from "module_16033" /* 16033 */;
+import _mod16043 from "module_16043" /* 16043 */;
+import _mod16045 from "module_16045" /* 16045 */;
+import _mod16047 from "module_16047" /* 16047 */;
+import _mod16048 from "module_16048" /* 16048 */;
 
-export default { name: "react-native-url-polyfill", version: "2.0.0", description: "A lightweight and trustworthy URL polyfill for React Native", keywords: ["URL", "URLSearchParams", "polyfill", "react native", "whatwg-url"], bugs: { url: "https://github.com/charpeni/react-native-url-polyfill/issues" }, homepage: "https://github.com/charpeni/react-native-url-polyfill", readme: "https://github.com/charpeni/react-native-url-polyfill#readme", repository: { type: "git", url: "https://github.com/charpeni/react-native-url-polyfill.git" }, main: "index.js", types: "index.d.ts", scripts: { test: "jest", lint: "eslint .", prepare: "husky install", "bundle-size": "node scripts/bundle-size" }, author: "Nicolas Charpentier <nicolas.charpentier079@gmail.com>", license: "MIT", dependencies: { "whatwg-url-without-unicode": "8.0.0-3" }, devDependencies: { "@react-native-community/eslint-config": "3.2.0", detox: "20.9.1", eslint: "8.44.0", "eslint-plugin-prettier": "4.2.1", husky: "8.0.3", jest: "29.5.0", "lint-staged": "13.2.3", "metro-react-native-babel-preset": "0.76.7", nanoid: "3.3.6", prettier: "2.8.8", react: "18.2.0", "react-native": "0.72.1", "react-native-bundle-scale": "1.1.0", typescript: "5.1.6" }, peerDependencies: { "react-native": "*" }, jest: { preset: "react-native", testPathIgnorePatterns: ["/node_modules/", "./platforms/"] }, "lint-staged": { "*.js": ["eslint --fix"] } };
+if (!_mod16013) {
+  getOwnPropertyDescriptor = function getOwnPropertyDescriptor(arg0, arg1) {
+    const tmp3 = _mod16015(arg0);
+    const tmp4 = text(arg1);
+    if (!_mod16045) {
+      if (_mod16033(tmp3, tmp4)) {
+        const tmpResult = _mod16047;
+        return tmpResult(!_mod16043(_mod16048.f, tmp3, tmp4), tmp3[tmp4]);
+      }
+    } else {
+      try {
+        return getOwnPropertyDescriptor(tmp3, tmp4);
+      } catch (err) {
+      }
+    }
+  };
+}
+
+export const f = getOwnPropertyDescriptor;

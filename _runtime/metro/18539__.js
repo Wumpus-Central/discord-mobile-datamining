@@ -1,8 +1,8 @@
 // === Module 18539: ? ===
 
 // Module 18539
-import _typeof_mod from "module_18310" /* 18310 */;
-import requiredArgs_mod from "requiredArgs" /* 18311 */;
+import _typeof_mod from "module_18374" /* 18374 */;
+import requiredArgs_mod from "requiredArgs" /* 18375 */;
 
 let _typeof = _typeof_mod;
 if (!_typeof) {
@@ -21,8 +21,9 @@ if (!requiredArgs) {
 }
 requiredArgs = tmp5;
 
-export default function isThursday(arg0) {
+export default function isFuture(arg0) {
   requiredArgs.default(1, arguments);
-  return 4 === _typeof.default(arg0).getDay();
+  const time = _typeof.default(arg0).getTime();
+  return time > Date.now();
 };
 export default exports.default;

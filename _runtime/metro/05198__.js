@@ -1,7 +1,7 @@
 // === Module 5198: ? ===
 
 // Module 5198
-import _mod5199 from "module_5199" /* 5199 */;
+import registerAsset from "module_1119" /* 1119 */;
 
 
-export default _mod5199;
+export default registerAsset.registerAsset({ __packager_asset: true, httpServerLocation: "/assets/images/burst_reactions/mobile", scales: [1], hash: "d3b1a93b6c403640de12e8cae649e581", name: "SuperReactions_Mobile_BlackHoles_v1", type: "lottiejson" });

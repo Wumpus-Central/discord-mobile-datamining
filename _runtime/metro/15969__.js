@@ -1,18 +1,27 @@
 // === Module 15969: ? ===
 
 // Module 15969
-import _mod15960 from "module_15960" /* 15960 */;
-import _mod15968 from "module_15968" /* 15968 */;
-import _mod15970 from "module_15970" /* 15970 */;
-import _mod15971 from "module_15971" /* 15971 */;
+import e from "e" /* 1160 */;
 
-
-export default _mod15960 ? ((arg0) => typeof arg0 === "symbol") : ((arg0) => {
-  const tmp3 = _mod15970("Symbol");
-  let tmpResultResult = _mod15968(tmp3);
-  if (tmpResultResult) {
-    tmpResultResult = _mod15971(tmp3.prototype, Object(arg0));
-    const tmpResult = _mod15971;
+e.__extends(function MissingLocaleDataError() {
+  const self = this;
+  let tmp2 = null !== Error;
+  if (!tmp2) {
+    if (!tmp2) {
+      tmp2 = self;
+    }
+    tmp2.type = "MISSING_LOCALE_DATA";
+    return tmp2;
+  } else {
+    const apply = Error.apply;
+    if (typeof apply === "unknown") {
+      let applyArgumentsResult = HermesBuiltin.applyArguments(self);
+    } else {
+      applyArgumentsResult = apply(self, arguments);
+    }
   }
-  return tmpResultResult;
-});
+}, Error);
+
+export function isMissingLocaleDataError(type) {
+  return "MISSING_LOCALE_DATA" === type.type;
+}

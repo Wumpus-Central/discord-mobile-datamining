@@ -1,7 +1,7 @@
 // === Module 4389: ? ===
 
 // Module 4389
-import registerAsset from "module_1118" /* 1118 */;
+import registerAsset from "module_1119" /* 1119 */;
 
 
-export default registerAsset.registerAsset({ __packager_asset: true, httpServerLocation: "/assets/modules/custom_typing_indicator/intl", scales: [1], hash: "688d23f426aa3cb750726eba47cfb6a1", name: "CustomTypingIndicator.compiled.messages", type: "jsona" });
+export default registerAsset.registerAsset({ __packager_asset: true, httpServerLocation: "/assets/.cache/intl/bW9kdWxlcy9jdXN0b21fdHlwaW5nX2luZGljYXRvci9pbnRs", scales: [1], hash: "740e594a60c37da11dec9bf86447aa96", name: "lt.messages.740e594a60c37da11dec9bf86447aa96.compiled.messages", type: "jsona" });

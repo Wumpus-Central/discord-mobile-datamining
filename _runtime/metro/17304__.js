@@ -1,7 +1,7 @@
 // === Module 17304: ? ===
 
 // Module 17304
-import registerAsset from "module_1118" /* 1118 */;
+import registerAsset from "module_1119" /* 1119 */;
 
 
-export default registerAsset.registerAsset({ __packager_asset: true, httpServerLocation: "/assets/../discord_common/js/shared/images/flags", width: 70, height: 47, scales: [1], hash: "8e1cf1f1cf2a1a917002b8b583270c32", name: "tr", type: "png" });
+export default registerAsset.registerAsset({ __packager_asset: true, httpServerLocation: "/assets/design/components/Icon/native/redesign/generated/images", width: 24, height: 24, scales: [2, 3], hash: "82e1774e7b1dafde5756234a2c6c5214", name: "EmojiSalutingFaceIcon", type: "png" });

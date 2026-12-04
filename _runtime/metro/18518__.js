@@ -1,8 +1,8 @@
 // === Module 18518: ? ===
 
 // Module 18518
-import _typeof_mod from "module_18310" /* 18310 */;
-import requiredArgs_mod from "requiredArgs" /* 18311 */;
+import _typeof_mod from "module_18374" /* 18374 */;
+import requiredArgs_mod from "requiredArgs" /* 18375 */;
 
 let _typeof = _typeof_mod;
 if (!_typeof) {
@@ -21,8 +21,8 @@ if (!requiredArgs) {
 }
 requiredArgs = tmp5;
 
-export default function isMonday(arg0) {
+export default function getTime(arg0) {
   requiredArgs.default(1, arguments);
-  return 1 === _typeof.default(arg0).getDay();
+  return _typeof.default(arg0).getTime();
 };
 export default exports.default;
